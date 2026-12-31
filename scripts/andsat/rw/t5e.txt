@@ -1,0 +1,214 @@
+#WIC E
+P The baker kept her grandmother's recipe a secret for forty years. Last spring she finally decided to ______ it, printing the full list of ingredients on a card and handing one to every customer who came through the door.
++ share
+- forget || In ra và phát cho khách thì không phải là quên.
+- change || Bà in lại công thức, không nói gì về việc sửa.
+- sell || Bà phát cho mọi khách, không bán.
+E Giữ bí mật 40 năm, rồi phát thẻ cho khách: chia sẻ, share.
+#WIC E
+P Early bicycles were so uncomfortable to ride that people called them "boneshakers." The invention of the air-filled tire in the 1880s made riding far more ______, and within ten years millions of people owned a bicycle.
++ pleasant
+- dangerous || Nguy hiểm hơn thì người ta không đổ xô đi mua.
+- expensive || Đoạn nói về độ êm, không nói về giá.
+- unusual || Hàng triệu người đi thì không còn lạ.
+E Đối lập với "uncomfortable": đi xe trở nên dễ chịu, pleasant.
+#WIC E
+P Some birds build nests that last for many years, but the nest of the mourning dove is ______. It is only a loose pile of twigs, so thin that the eggs can sometimes be seen from below.
++ flimsy
+- hidden || Đoạn nói tổ mỏng, không nói tổ được giấu.
+- enormous || "Only a loose pile" trái với to lớn.
+- permanent || "But" cho biết tổ này không bền.
+E Đống que lỏng, mỏng tới mức nhìn xuyên qua: flimsy = mỏng manh, yếu.
+#WIC M
+P The two scientists had worked side by side for years, but their partnership began to ______ when a newspaper gave one of them all the credit for a discovery that they had made together.
++ deteriorate
+- originate || Bắt đầu: họ đã làm việc cùng nhau nhiều năm.
+- flourish || Phát triển tốt: trái với sự bất công ở vế sau.
+- resume || Tiếp tục lại: quan hệ chưa từng dừng.
+E "But" và chuyện một người được hết công lao: quan hệ xấu đi, deteriorate.
+#WIC M
+P The desert appears empty at noon, but this impression is ______. Beneath the sand, in cool burrows, hundreds of animals are waiting for the sun to go down.
++ misleading
+- comforting || Đoạn không nói về cảm giác an tâm.
+- widespread || Câu sau cho thấy ấn tượng ấy sai, không phải phổ biến.
+- unforgettable || Không liên quan tới động vật dưới cát.
+E Trông trống nhưng thật ra có hàng trăm con vật: ấn tượng đánh lừa, misleading.
+#TSP E
+P Why do onions make people cry? When a knife cuts an onion, it breaks open tiny cells and releases a gas. The gas rises, reaches the eyes, and mixes with the water there to form a weak acid. The eyes sting, and they produce tears to wash the acid away. Chilling an onion before cutting it slows the release of the gas.
+Q Which choice best describes the overall structure of the text?
++ It asks a question and then answers it by describing a series of events.
+- It presents a common belief and then gives reasons that the belief is false. || Không có niềm tin nào bị bác bỏ.
+- It compares two ways of doing something and then recommends one of them. || Chỉ có một mẹo ở cuối, không so sánh hai cách.
+- It describes a problem and then explains how scientists first discovered it. || Không nhắc tới việc phát hiện.
+E Mở bằng câu hỏi, rồi kể chuỗi: cắt, khí bay lên, tạo axit, chảy nước mắt.
+#TSP M
+P The following text is from Sarah Orne Jewett's 1896 book The Country of the Pointed Firs. The narrator is traveling with Mrs. Blackett, an elderly woman, when they meet a doctor on the road. The doctor seemed delighted to see our guest; they were evidently the warmest friends, and I saw a look of affectionate confidence in their eyes. The good man left his carriage to speak to us, but as he took Mrs. Blackett's hand he held it a moment, and, as if merely from force of habit, felt her pulse as they talked; then to my delight he gave the firm old wrist a commending pat.
+Q Which choice best states the main purpose of the text?
++ To show the warm relationship between two people through a small gesture
+- To suggest that an elderly woman is hiding an illness from her doctor || Ông bắt mạch rồi vỗ tay khen: bà khỏe.
+- To explain how the narrator came to know a doctor in a small village || Người kể chỉ quan sát, không nói mình quen ông ra sao.
+- To describe the kinds of treatment that a country doctor could provide || Không có việc chữa bệnh nào.
+E "The warmest friends", "affectionate confidence", rồi cử chỉ bắt mạch theo thói quen và vỗ tay: tình thân ấm áp.
+#CTC M
+P1 Later school start times help teenagers. When one district moved the first bell from 7:30 to 8:30, students slept about forty minutes more each night, and fewer of them fell asleep in class.
+P2 Before a school changes its hours, it should think about the whole day. A later start means a later finish. Teams must practice in the dark, students with jobs lose working hours, and older children may no longer be home in time to care for younger ones.
+Q Which choice best describes the relationship between the texts?
++ Text 1 describes a benefit of a change, while Text 2 points out problems that it may cause.
+- Text 1 describes how a change was made, while Text 2 explains why it was later reversed. || Text 2 không nói việc đổi giờ bị hủy.
+- Text 1 asks whether a change is needed, while Text 2 argues that it is needed right away. || Text 1 khẳng định, còn Text 2 dè dặt.
+- Text 1 warns against a change, while Text 2 gives several examples of schools that made it. || Text 1 ủng hộ, không cảnh báo.
+E Text 1: ngủ nhiều hơn. Text 2: tập trong bóng tối, mất giờ làm, không ai trông em.
+#CID E
+P Sweetgrass baskets have been made on the coast of South Carolina for more than three hundred years. The skill was brought there by enslaved people from West Africa, who first used the baskets to clean rice. Today the baskets are sewn mostly as works of art. Many makers learned from their mothers or grandmothers, and some of their baskets are displayed in museums.
+Q According to the text, how were the baskets first used in South Carolina?
++ To clean rice
+- To carry sweetgrass || Sweetgrass là nguyên liệu, không phải thứ được chở.
+- To decorate homes || Ngày nay mới là đồ nghệ thuật.
+- To teach children || Trẻ học cách làm giỏ, giỏ không dùng để dạy.
+E "Who first used the baskets to clean rice".
+#CID E
+P The following text is from Kenneth Grahame's 1908 novel The Wind in the Willows. The Mole and the Water Rat, two animals, have just met beside a river. The Rat said nothing, but stooped and unfastened a rope and hauled on it; then lightly stepped into a little boat which the Mole had not observed. It was painted blue outside and white within, and was just the size for two animals; and the Mole's whole heart went out to it at once, even though he did not yet fully understand its uses.
+Q Based on the text, how does the Mole react to the boat?
++ He is charmed by it right away.
+- He worries that it is too small. || Thuyền vừa cho hai con vật.
+- He wishes it were another color. || Chỉ tả màu, Mole không chê.
+- He asks how it was put together. || Mole chưa hiểu cách dùng, nhưng không hỏi về cách đóng thuyền.
+E "The Mole's whole heart went out to it at once": yêu thích ngay lập tức.
+#COT E
+P Zookeeper Marta Ruiz believes that the zoo's elephants are calmer on days when they are given puzzles that hide food inside.
+Q Which finding, if true, would most directly support Ruiz's belief?
++ The elephants pace and swing their heads much less on days with puzzles than on days without them.
+- The elephants eat about the same amount of food on days with puzzles as they do on days without them. || Lượng ăn không cho biết voi có bình tĩnh hay không.
+- The youngest elephant solves the puzzles more quickly than the two oldest elephants at the zoo do. || Nói về tốc độ giải, không nói về sự bình tĩnh.
+- Visitors to the zoo spend more time watching the elephants on days when the puzzles are being used. || Hành vi của khách, không phải của voi.
+E Cần so sánh ngày có và không có đồ chơi, theo dấu hiệu bồn chồn (đi tới đi lui, lắc đầu).
+#COT M
+P In Frances Hodgson Burnett's 1911 novel The Secret Garden, a lonely girl named Mary comes to live in her uncle's large house. A student claims that at first Mary treats other people as if they existed only to serve her.
+Q Which description of a scene, if it appeared in the novel, would best support the student's claim?
++ Mary waits for a maid to dress her and is astonished when the maid asks whether she can do it herself.
+- Mary walks around the outside of a walled garden and wonders why no one will tell her where its door is. || Tò mò về khu vườn, không phải thái độ với người khác.
+- Mary hears someone crying at night and is told by the maid that the sound is only the wind in the halls. || Không cho thấy Mary đòi được phục vụ.
+- Mary watches a robin on a branch and feels that it is the first creature that has ever been friendly to her. || Cho thấy cô đơn, không phải coi người khác là kẻ hầu.
+E Ngạc nhiên vì phải tự mặc áo: cô bé coi việc được hầu là đương nhiên.
+#COQ E
+G bar
+T Books Borrowed from a School Library in One Week
+R Grade|Fiction|Nonfiction
+R Grade 6|120|60
+R Grade 7|90|85
+R Grade 8|55|110
+P A librarian compared the books that three grades borrowed in one week. She noticed that younger students preferred fiction but that the oldest students did not. In fact, ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ grade 8 students borrowed 110 nonfiction books but only 55 books of fiction.
+- grade 6 students borrowed 120 books of fiction but only 60 nonfiction books. || Lớp 6 là nhỏ nhất, không phải lớn nhất.
+- grade 7 students borrowed 90 books of fiction and nearly as many nonfiction books. || Lớp 7 không phải lớp lớn nhất.
+- grade 8 students borrowed 55 books of fiction, fewer than grade 7 students borrowed. || Chưa so fiction với nonfiction của lớp 8.
+E "The oldest students" là lớp 8: nonfiction 110 nhiều hơn fiction 55.
+#INF E
+P Polar bears look white, but their skin is black, and each of their hairs is a clear, hollow tube. The hairs look white only because they scatter light in every direction, just as snow does. Polar bears kept in warm, damp zoos have sometimes turned green, because tiny plants called algae had grown inside the hollow hairs. The green color, then, ______
++ came from the algae and not from the hairs themselves.
+- helped the bears to hide among the plants of the zoo. || Không có thông tin về việc ẩn nấp.
+- showed that the bears had been eating too many plants. || Tảo mọc trong lông, không phải thức ăn.
+- appeared because the bears' skin had changed its color. || Da vẫn đen, chỉ tảo trong lông có màu.
+E Lông trong suốt; tảo xanh mọc bên trong: màu xanh là của tảo.
+#INF M
+P A town put up new streetlights on half of its streets. In the following year, the number of accidents on those streets fell by a third. It would be easy to give the lights all the credit. During the same year, however, the town also lowered the speed limit on every street, and accidents fell by almost as much on the streets that had not received new lights. This suggests that ______
++ most of the improvement was probably due to the lower speed limit.
+- the new streetlights had made driving in the town more dangerous. || Tai nạn vẫn giảm ở đường có đèn.
+- drivers in the town paid no attention to the lower speed limit. || Tai nạn giảm khắp nơi, nên có vẻ họ có tuân theo.
+- the town should have put its new lights on the other streets. || Không có cơ sở để nói nên lắp chỗ khác.
+E Đường không có đèn mới cũng giảm gần bằng; điểm chung của mọi đường là giới hạn tốc độ.
+#BOU E
+P The museum's oldest clock was built in 1386 and has no ______ it tells the time by striking a bell once every hour. Visitors often stand beside it with their phones in hand, waiting for the sound.
++ face;
+- face, || Hai mệnh đề độc lập nối bằng phẩy là comma splice.
+- face || Hai câu dính liền.
+- face, but, || Thừa dấu phẩy sau but.
+E "The... clock was built... and has no face" và "it tells the time" đều là câu đủ: dùng chấm phẩy.
+#BOU E
+P After the rain stopped, the children ran outside to look for ______ worms, and anything else that had come up out of the wet ground.
++ snails,
+- snails || Danh sách ba mục cần phẩy sau mục đầu.
+- snails; || Danh sách đơn giản không dùng chấm phẩy.
+- snails: || Hai chấm cắt đôi danh sách.
+E Danh sách A, B, and C: snails, worms, and anything else.
+#BOU M
+P The blue whale, which can grow to be thirty meters ______ feeds almost entirely on animals no larger than a person's thumb. In one day it may swallow several tons of them.
++ long,
+- long || Mệnh đề which mở bằng phẩy phải đóng bằng phẩy.
+- long; || Chấm phẩy cắt chủ ngữ khỏi động từ feeds.
+- long. || Tạo hai câu cụt.
+E "Which can grow... long" là phần chèn, cần phẩy hai đầu. Câu chính: The blue whale feeds...
+#BOU M
+P Because the soil on the island is too salty for most ______ farmers there grow a kind of rice that can live in seawater. Scientists are now testing the same rice in other countries.
++ crops,
+- crops || Mệnh đề Because đứng đầu cần dấu phẩy phía sau.
+- crops; || Mệnh đề phụ không đứng một mình trước chấm phẩy.
+- crops. || Tạo câu cụt bắt đầu bằng Because.
+E Mệnh đề phụ đứng trước, dấu phẩy, rồi mệnh đề chính "farmers there grow".
+#FSS E
+P Each of the paintings in the long hall upstairs ______ a small card beside it that gives the artist's name. Another line on the card tells visitors where the artist was born.
++ has
+- have || Chủ ngữ là Each (số ít), không phải paintings.
+- having || Không phải động từ chia.
+- are having || Sai số và sai nghĩa.
+E Each + of + danh từ số nhiều vẫn là số ít: Each... has.
+#FSS E
+P Yesterday the volunteers cleaned the beach, sorted the trash, and ______ the bottles to a recycling center. They plan to do the same thing every month until winter.
++ took
+- taking || Phá song song: cleaned, sorted, took.
+- take || Sai thì: yesterday cần quá khứ.
+- have taken || Hiện tại hoàn thành không đi với yesterday và phá song song.
+E Ba động từ song song ở quá khứ đơn: cleaned, sorted, took.
+#FSS M
+P When a chameleon changes color, ______ usually showing its mood or adjusting its temperature, not hiding from enemies as many people suppose.
++ it is
+- they are || A chameleon là số ít.
+- one is || "One" không thay cho con vật cụ thể vừa nêu.
+- its || Tính từ sở hữu, câu thiếu chủ ngữ và động từ.
+E Đại từ thay cho "a chameleon" (số ít): it is.
+#TRA E
+P Many people believe that lightning never strikes the same place twice. ______ tall buildings are struck again and again; the Empire State Building is hit about twenty times a year.
++ Actually,
+- Therefore, || Câu sau phản bác, không phải kết quả.
+- Similarly, || Hai câu trái nhau.
+- Next, || Không có trình tự.
+E Câu sau sửa lại niềm tin sai: Actually.
+#TRA E
+P The bookstore on Hill Street gives new readers a warm welcome. ______ it holds a story hour every Saturday, and it lets children choose one free book on their birthdays.
++ For example,
+- However, || Các việc sau minh họa cho câu đầu, không trái lại.
+- As a result, || Không phải hậu quả của sự chào đón.
+- In contrast, || Không có đối lập.
+E Giờ kể chuyện và sách tặng là ví dụ của "warm welcome".
+#TRA M
+P Glass is made mostly of sand, and sand seems to be everywhere. ______ the sand used for clear windows must be unusually pure, and beaches with sand of that quality are rare.
++ Still,
+- Thus, || Sand có khắp nơi không dẫn tới việc cát tốt hiếm.
+- Likewise, || Hai câu trái chiều.
+- For instance, || Câu sau không phải ví dụ của "everywhere".
+E Cát có khắp nơi, vậy mà cát đủ sạch lại hiếm: nhượng bộ, Still.
+#SYN E
+N Ants and termites both live in large colonies.
+N Ants have narrow waists.
+N Termites have thick, straight waists.
+N Ants have bent antennae.
+N Termites have straight antennae.
+Q The student wants to explain how to tell an ant from a termite. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ An ant has a narrow waist and bent antennae, while a termite has a thick waist and straight antennae.
+- Ants, which have narrow waists and bent antennae, live in colonies that contain large numbers of ants. || Không có thông tin về mối để phân biệt.
+- Both ants and termites have antennae and waists, and both of them live together in very large colonies. || Nêu điểm giống.
+- Termites are insects that have thick, straight waists, and like ants they are found in large colonies. || Thiếu đặc điểm của kiến.
+E Phân biệt cần đặc điểm của cả hai con: eo và râu.
+#SYN M
+N Katherine Johnson was a mathematician.
+N She worked for NASA.
+N In 1962, John Glenn prepared to become the first American to orbit Earth.
+N A computer had calculated the path of his flight.
+N Glenn asked that Johnson check the computer's numbers by hand before he flew.
+Q The student wants to emphasize how much Glenn trusted Johnson's work. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Before orbiting Earth, John Glenn asked that Katherine Johnson check the computer's numbers by hand.
+- In 1962, a computer calculated the path that John Glenn would follow when he orbited Earth for NASA. || Không nhắc tới Johnson.
+- Katherine Johnson was a mathematician who worked for NASA at the time of John Glenn's flight in 1962. || Không cho thấy sự tin tưởng.
+- John Glenn, who became the first American to orbit Earth, worked for NASA, as Katherine Johnson did. || Chỉ nêu điểm chung về nơi làm việc.
+E Ông muốn bà kiểm tra lại cả máy tính: bằng chứng của lòng tin.

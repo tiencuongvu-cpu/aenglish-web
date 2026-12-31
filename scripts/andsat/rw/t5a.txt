@@ -1,0 +1,214 @@
+#WIC E
+P Although the novelist Octavia E. Butler is now celebrated as a central figure in American science fiction, recognition did not come quickly. For years she rose at two in the morning to write before going to work at temporary jobs, and her early stories attracted ______ attention from publishers.
++ scant
+- eager || Hăm hở: trái với "recognition did not come quickly".
+- lasting || Lâu dài: đoạn nói giai đoạn đầu ít ai để ý.
+- critical || Mang tính phê bình hoặc then chốt: không khớp ý "chưa được công nhận".
+E "Did not come quickly" và phải làm việc tạm: lúc đầu hầu như không ai chú ý. Scant = ít ỏi.
+#WIC M
+P When the harbor froze in the winter of 1709, merchants who depended on shipping were ruined, but the town's ice cutters prospered. The same cold that ______ one trade gave another the best season it had ever known.
++ crippled
+- imitated || Bắt chước: cái lạnh không bắt chước nghề nào.
+- predicted || Dự báo: không hợp với "were ruined".
+- sheltered || Che chở: ngược nghĩa.
+E "Merchants... were ruined" tương ứng với vế "one trade": bị làm cho tê liệt, crippled.
+#WIC M
+P Unlike the paintings of her contemporaries, which announce their subjects at once, Agnes Martin's pale grids ask for patience. Visitors who glance and move on see almost nothing; only after several minutes do faint bands of color begin to ______.
++ emerge
+- collide || Va vào nhau: các dải màu không va chạm.
+- vanish || Biến mất: ngược, vì lúc đầu "see almost nothing".
+- multiply || Nhân lên: đoạn nói về việc nhìn thấy được, không phải số lượng.
+E Từ "almost nothing" tới nhìn thấy dải màu: chúng dần hiện ra, emerge.
+#WIC H
+P The report's authors were careful not to ______ the results of a single season. The new wheat had yielded well, they wrote, but rainfall that year had been unusually generous, and no farmer should replant an entire field on the strength of one good harvest.
++ overstate
+- duplicate || Lặp lại: họ không nói tới việc làm lại thí nghiệm.
+- conceal || Che giấu: họ công bố kết quả tốt, chỉ dặn đừng tin quá.
+- dispute || Tranh cãi: họ thừa nhận năng suất cao.
+E Toàn đoạn là lời dặn đừng thổi phồng kết quả một mùa: overstate = nói quá.
+#WIC H
+P Historian Tiya Miles has shown that an object with almost no written history can still be made to speak. A plain cotton sack, embroidered by the granddaughter of the woman who first carried it, becomes in her account a surprisingly ______ witness to the lives of people whom official records ignored.
++ eloquent
+- impartial || Vô tư: chiếc túi thuộc về một gia đình, đoạn không bàn tới tính khách quan.
+- reluctant || Miễn cưỡng: không có dấu hiệu nào.
+- fallible || Dễ sai: đoạn khen giá trị của chiếc túi, không nghi ngờ nó.
+E "Can still be made to speak" là manh mối: một nhân chứng "biết nói", eloquent = có sức diễn đạt.
+#TSP M
+P The following text is from L. M. Montgomery's 1908 novel Anne of Green Gables. Marilla was a tall, thin woman, with angles and without curves; her dark hair showed some gray streaks and was always twisted up in a hard little knot behind with two wire hairpins stuck aggressively through it. She looked like a woman of narrow experience and rigid conscience, which she was; but there was a saving something about her mouth which, if it had been ever so slightly developed, might have been considered indicative of a sense of humour.
+Q Which choice best states the main purpose of the text?
++ To portray a character's severity while hinting at a gentler quality
+- To explain how a character's difficult life has altered her appearance || Không nói cuộc đời đã làm bà thay đổi.
+- To suggest that a character is less strict than her neighbors believe || Không có hàng xóm; chính người kể nói bà cứng nhắc: "which she was".
+- To contrast a character's untidy appearance with her orderly mind || Tóc bà búi chặt, không hề luộm thuộm.
+E Gần như cả đoạn là góc cạnh và khắt khe; vế sau "but there was a saving something about her mouth" hé ra chút hài hước.
+#TSP M
+P For decades, engineers tried to make wind turbines quieter by changing the shape of the entire blade. **An owl suggested a smaller change.** The trailing edge of an owl's wing ends in a soft, uneven fringe that breaks the passing air into many weak swirls instead of a few strong ones. Turbine blades fitted with a similar fringe, a strip of plastic teeth no longer than a finger, have proved noticeably quieter while producing just as much power.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It introduces the source of an approach that the rest of the text explains.
+- It gives the reason that earlier attempts to quiet turbines were abandoned. || Đoạn không nói các cách cũ bị bỏ hay vì sao.
+- It presents a claim about owls that the sentences after it call into doubt. || Phần sau giải thích và ủng hộ, không nghi ngờ.
+- It summarizes the results of tests that are described later in the text. || Kết quả nằm ở câu cuối, câu in đậm chỉ mở ý.
+E Câu trước: cách cũ, đổi cả cánh. Câu in đậm: ý tưởng nhỏ hơn đến từ con cú. Phần sau: diềm lông cú và cách áp dụng.
+#CTC M
+P1 The city's plan to replace its printed bus schedules with a phone app is overdue. Printed schedules are wrong the moment a road closes, while the app is corrected within seconds. Riders deserve information that is accurate at the time they need it.
+P2 About one bus rider in five does not carry a phone that can run the city's new app, and those riders are, on average, older and poorer than the rest. For them the question is not whether a printed schedule is perfectly accurate. It is whether they will have any schedule at all.
+Q Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?
++ By noting that accuracy is of little use to riders who cannot reach the information
+- By claiming that printed schedules are corrected more often than Text 1 suggests || Text 2 không bênh độ chính xác của bản in.
+- By conceding that most older riders would rather use a phone than a schedule || Text 2 nói nhóm này thiếu điện thoại phù hợp, không nói sở thích.
+- By objecting that the app costs the city more than the printed schedules || Không ai bàn chi phí của thành phố.
+E Text 1 dựa vào độ chính xác. Text 2 đổi câu hỏi: "whether they will have any schedule at all", tức là khả năng tiếp cận.
+#CID E
+P The Great Green Wall began in 2007 as a plan to plant a band of trees across the full width of Africa, just south of the Sahara. Many of the first seedlings died for lack of water. The project has since changed its approach: in Niger and elsewhere, farmers protect the shoots that rise naturally from the roots and stumps of old trees. These need no watering, and because they are already suited to the soil, far more of them survive.
+Q According to the text, what advantage do the naturally rising shoots have over planted seedlings?
++ They survive at a higher rate.
+- They produce more seeds each year. || Không nhắc tới hạt.
+- They can be moved from field to field. || Chồi mọc từ gốc cũ, không nói tới di chuyển.
+- They grow taller than planted trees do. || Không so chiều cao.
+E Câu cuối: "far more of them survive".
+#CID M
+P The following text is from Charles Dickens's 1861 novel Great Expectations. The narrator, Pip, has recently learned that he will leave home to become a gentleman. Anyhow, I sat with my elbow on my knee and my face upon my hand, looking into the fire, as those two talked about my going away, and about what they should do without me, and all that. And whenever I caught one of them looking at me, though never so pleasantly (and they often looked at me—particularly Biddy), I felt offended: as if they were expressing some mistrust of me. Though Heaven knows they never did by word or sign.
+Q Based on the text, what is true about Pip?
++ He senses a criticism that he recognizes was not actually made.
+- He resents the others for discussing his departure so cheerfully. || Họ nhìn anh dễ chịu, nhưng điều anh bực là tưởng họ nghi ngờ mình.
+- He regrets having agreed to leave the home where he grew up. || Không có lời nào về hối tiếc.
+- He believes that Biddy distrusts him more than the others do. || Biddy nhìn anh nhiều hơn; chính Pip nói họ không hề tỏ ý nghi ngờ.
+E "I felt offended: as if they were expressing some mistrust", rồi "they never did by word or sign": anh tự cảm thấy lời trách không có thật.
+#COT M
+P Many flowering plants release scent only at certain hours. Botanist Leila Haddad hypothesizes that one species of tobacco plant times its scent to attract the hawk moths that pollinate it. In the plant's native range, the moths fly only after dark, and the flowers are most fragrant between nine in the evening and midnight.
+Q Which finding, if true, would most directly support Haddad's hypothesis?
++ In a region where the moths that pollinate the species fly at dawn, its flowers are most fragrant just before sunrise.
+- In a greenhouse without any moths, the flowers of the species continue to open every evening and to close every morning. || Nói về việc nở và khép, không nói về giờ tỏa hương hay thụ phấn.
+- Several other species of tobacco plant that grow in the same region as this one produce flowers with no scent at all. || Loài khác không mùi không cho biết vì sao loài này tỏa hương ban đêm.
+- Hawk moths in the plant's native range also visit the flowers of several other species that are fragrant all day long. || Cho thấy bướm tới cả hoa thơm suốt ngày, không ủng hộ việc canh giờ.
+E Nếu hương được canh theo giờ của bướm, thì nơi bướm bay lúc bình minh, hương cũng phải dời sang lúc đó. Kết quả này đúng dự đoán.
+#COT H
+P "The Clod and the Pebble" is a 1794 poem by William Blake. The poem presents two opposed views of love, one spoken by a clod of clay and one by a pebble in a brook. A student claims that the pebble regards love as essentially selfish.
+Q Which quotation from "The Clod and the Pebble" most effectively illustrates the student's claim?
++ "Love seeketh only Self to please, / To bind another to its delight"
+- "Love seeketh not itself to please, / Nor for itself hath any care" || Đây là quan điểm của cục đất: yêu là quên mình.
+- "So sung a little Clod of Clay, / Trodden with the cattle's feet" || Câu này chỉ cho biết ai đang nói, không nêu quan điểm.
+- "But for another gives its ease, / And builds a Heaven in Hell's despair" || Vẫn là cục đất, nói về hi sinh cho người khác.
+E "Seeketh only Self to please" và "bind another to its delight": yêu để làm vui cho chính mình, đúng ý selfish.
+#COQ M
+G bar
+T Average Number of Bird Species Counted per Site
+R Site type|Before planting|Five years after planting
+R Roadside|6|7
+R Schoolyard|5|11
+R Vacant lot|8|10
+P In one city, volunteers planted native shrubs at three types of sites and counted the bird species there before the planting and again five years later. The number of species rose at every type of site. The gain was far from uniform, however: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ the average at schoolyards rose from 5 species to 11, while the average at roadsides rose only from 6 to 7.
+- before the planting, vacant lots had an average of 8 species, more than either roadsides or schoolyards had. || Chỉ nói trước khi trồng, không nói mức tăng.
+- five years after the planting, the averages at schoolyards and at vacant lots differed by only a single species. || Đúng số nhưng cho thấy sự giống nhau, không phải mức tăng không đều.
+- roadsides had an average of 7 species five years after the planting, one more than they had had before it. || Chỉ một loại địa điểm thì chưa cho thấy sự không đồng đều.
+E "Far from uniform" cần hai mức tăng khác hẳn nhau: schoolyard +6, roadside +1.
+#INF M
+P The ink on certain medieval manuscripts has eaten small holes in the page. Chemists have traced the damage to an acid in ink made from oak galls and iron. Not every such manuscript is damaged, however: those kept in dry rooms are often whole, while those that spent centuries in damp cellars are full of holes, even when the same scribe copied both with ink from the same pot. The acid, it seems, ______
++ does its damage mainly where there is moisture.
+- was added to the ink by scribes who worked in cellars. || Cùng một người chép, cùng một lọ mực.
+- is weaker in manuscripts copied by the same scribe. || Cùng mực mà kết quả khác nhau, nên độ mạnh của mực không phải lý do.
+- can be removed by moving a manuscript to a dry room. || Đoạn không nói axit có thể bị loại bỏ.
+E Cùng mực, chỉ khác khô và ẩm, mà chỉ bản ở nơi ẩm bị thủng: axit cần độ ẩm để gây hại.
+#INF H
+P Economists studying a chain of coffee shops noticed that customers who paid with a stamp card, which offered the tenth cup free, bought coffee more often as the card filled up. In a second trial, some customers received a card requiring twelve stamps on which two had already been marked. These customers needed ten more purchases, exactly as many as customers with an empty ten-stamp card did, yet they filled their cards sooner. What spurs customers, the economists concluded, is not only how much remains to be done but also ______
++ the impression that they have already made a start.
+- the size of the reward that is waiting for them at the end. || Phần thưởng như nhau.
+- the number of purchases that they have made in the past. || Hai dấu là tặng sẵn, không phải mua trước đó.
+- the belief that a longer card is worth more than a short one. || Không có dữ liệu về giá trị thẻ.
+E Cùng cần 10 lần mua, khác biệt duy nhất là hai dấu có sẵn, tức là cảm giác đã bắt đầu.
+#BOU E
+P Mount Erebus, in Antarctica, is the southernmost active volcano on ______ crater holds a lake of molten rock that has been bubbling for at least fifty years.
++ Earth. Its
+- Earth, its || Hai mệnh đề độc lập nối bằng dấu phẩy: comma splice.
+- Earth its || Hai câu dính liền.
+- Earth, and, its || Thừa dấu phẩy sau and.
+E Hai câu đầy đủ ("Mount Erebus... is", "Its crater holds"), tách bằng dấu chấm.
+#BOU M
+P The quipu, a set of knotted cords used by the Inca to keep ______ could record numbers in the hundreds of thousands without a single written symbol.
++ accounts,
+- accounts || Cụm chú thích mở bằng phẩy sau quipu phải được đóng bằng phẩy.
+- accounts; || Chấm phẩy cắt chủ ngữ khỏi động từ could record.
+- accounts: || Hai chấm cắt chủ ngữ khỏi động từ.
+E "A set of knotted cords... accounts" là phần chèn giải thích quipu, cần phẩy hai đầu.
+#BOU M
+P Seismologist Inge Lehmann noticed that certain earthquake waves appeared where none should have ______ in 1936 she proposed that Earth's liquid core must contain a solid center.
++ been;
+- been, || Comma splice: hai câu đầy đủ.
+- been || Hai câu dính liền.
+- been, which || "Which in 1936 she proposed that..." sai cấu trúc.
+E Trước và sau chỗ trống đều là mệnh đề độc lập, không có liên từ: chấm phẩy.
+#BOU H
+P The translator faced a choice familiar to anyone who has carried a poem from one language into ______ keep the rhyme and lose the plainness of the original or keep the plainness and lose the rhyme.
++ another:
+- another; || Phần sau không phải câu có chủ ngữ mà là nội dung của "a choice"; chấm phẩy cần mệnh đề độc lập song song.
+- another, and || "And keep..." làm như thêm một việc nữa, trong khi đây là hai phương án của lựa chọn.
+- another || Thiếu dấu ngăn, câu dính liền.
+E Mệnh đề độc lập xong ("faced a choice..."), hai chấm mở ra chính lựa chọn đó.
+#FSS E
+P Every autumn, the leaves of the ginkgo trees that line the avenue ______ bright yellow within the space of a few days, and visitors come from across the city to photograph them.
++ turn
+- turns || Chủ ngữ là leaves (số nhiều), không phải avenue.
+- turning || Không phải động từ chia, câu thiếu động từ chính.
+- has turned || Số ít, không hợp với leaves.
+E Bỏ phần chèn: "the leaves... turn".
+#FSS M
+P In the early 1600s, Artemisia Gentileschi painted biblical heroines with a force that startled her audience. By the time she was admitted to the Academy of Design in Florence in 1616, she ______ several of the works for which she is best remembered.
++ had already completed
+- has already completed || Hiện tại hoàn thành không đi với mốc quá khứ 1616.
+- will already complete || Tương lai: sai thời gian.
+- already completes || Hiện tại: sai thời gian.
+E "By the time she was admitted" là mốc quá khứ; việc xong trước đó dùng quá khứ hoàn thành.
+#FSS H
+P Listeners in the courts of the old kingdom did not always arrive on time. Designed to be read aloud over several nights, ______
++ the epic repeats its most important scenes so that latecomers can follow the story.
+- the poet of the epic repeats its most important scenes so that latecomers can follow. || Nhà thơ không được "thiết kế để đọc to".
+- latecomers can follow the epic because the poet repeats its most important scenes. || Người đến muộn không được thiết kế để đọc.
+- there are repeated scenes in the epic, which allow latecomers to follow the story. || "There" không phải vật được thiết kế; cụm mở đầu treo lơ lửng.
+E Thứ được thiết kế để đọc to là the epic, nên nó phải đứng ngay sau dấu phẩy.
+#TRA E
+P Sea otters lack the thick layer of fat that keeps whales and seals warm in cold water. ______ they rely on their fur, the densest of any mammal, which traps a layer of air against the skin.
++ Instead,
+- Likewise, || Rái cá KHÁC cá voi, không giống.
+- For example, || Dựa vào lông không phải ví dụ của việc thiếu mỡ.
+- Meanwhile, || Không phải hai việc cùng lúc của hai đối tượng.
+E Không có mỡ, thay vào đó dùng lông: Instead.
+#TRA M
+P Early critics dismissed the building as a warehouse with windows. Its defenders answered that plainness was the point: every beam and pipe had been left visible so that anyone could see how the structure stood up. ______ what the critics took for a failure of design was, to the architects, the design itself.
++ In other words,
+- In addition, || Câu cuối không thêm ý mới, chỉ nói lại.
+- Nevertheless, || Không đối lập với câu ngay trước.
+- For instance, || Câu cuối khái quát hơn, không phải ví dụ.
+E Câu cuối diễn đạt lại ý "plainness was the point" ngắn gọn hơn: In other words.
+#TRA M
+P To date a wooden beam, researchers compare the pattern of its growth rings with a master pattern built up from thousands of trees. If the beam still has its bark, they can name the very year in which the tree was cut. ______ if the outer rings have been trimmed away, they can say only that the tree was cut after a certain date.
++ By contrast,
+- As a result, || Không phải hệ quả của trường hợp còn vỏ cây.
+- Similarly, || Hai trường hợp cho kết quả khác nhau.
+- In fact, || Câu sau không nhấn mạnh thêm câu trước.
+E Hai trường hợp đối nhau: còn vỏ thì biết đúng năm, mất vòng ngoài thì chỉ biết "sau năm nào".
+#SYN M
+N Shirakawa-go is a village in a snowy, mountainous part of Japan.
+N It is known for farmhouses built in a style called gassho-zukuri.
+N The phrase means "constructed like hands in prayer."
+N The roofs are made of thatch and slope very steeply.
+N The steep slope lets heavy snow slide off before it can crush the roof.
+Q The student wants to explain the practical purpose of a feature of the farmhouses. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The farmhouses' steep thatched roofs shed heavy snow before its weight can crush them.
+- The farmhouses' style is called gassho-zukuri, meaning "constructed like hands in prayer." || Nêu ý nghĩa tên, không nêu công dụng.
+- Shirakawa-go, a village in a mountainous part of Japan, is known for its thatched farmhouses. || Chỉ giới thiệu ngôi làng.
+- The farmhouses, found in a snowy part of Japan, have roofs that are both thatched and steep. || Có đặc điểm nhưng không nói để làm gì.
+E "Practical purpose of a feature": đặc điểm là mái dốc, công dụng là cho tuyết trượt xuống.
+#SYN M
+N The okapi and the giraffe are the only living members of the family Giraffidae.
+N The okapi lives in dense rain forests in the Democratic Republic of the Congo.
+N The giraffe lives in open savannas.
+N Both animals have long, dark tongues that they use to strip leaves from branches.
+N The okapi has striped legs like a zebra's.
+Q The student wants to emphasize a similarity between the okapi and the giraffe. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The okapi, like its relative the giraffe, strips leaves from branches with a long, dark tongue.
+- Although the okapi is related to the giraffe, its striped legs resemble those of the zebra. || Nêu điểm giống ngựa vằn, không phải hươu cao cổ.
+- The okapi lives in dense rain forests, whereas the giraffe makes its home in open savannas. || Đây là điểm khác.
+- The okapi, a member of the family Giraffidae, lives in the Democratic Republic of the Congo. || Chỉ nói về okapi.
+E Điểm giống có trong ghi chú: lưỡi dài, sẫm màu, dùng để tuốt lá.

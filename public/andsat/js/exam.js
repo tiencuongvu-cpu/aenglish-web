@@ -9,10 +9,24 @@ const md = s => String(s).replace(/(\$[^$]+\$)([?.,;:!)%]+)/g, '\u0001$1$2\u0002
 const figHtml = f => !f ? '' : f.startsWith('<svg') ? f : f.replace(/\$([^$<]+)\$/g, (m, t) => tex(t));
 const DN = { E: 'Dễ', M: 'Vừa', H: 'Khó', X: 'Cực khó' };
 const tags = q => `<span class="tag ${q.d}">${DN[q.d]}</span> <span class="tag">${C.SKILLS[q.skill][2]}</span>`;
+/* bar or line graph drawn from q.rows: first row = names, first column = categories */
+function chart(q) {
+  const [hd, ...R] = q.rows, S = hd.slice(1), V = R.map(r => r.slice(1).map(x => +String(x).replace(/[^\d.-]/g, ''))), mx = Math.max(...V.flat()), n = R.length, k = S.length;
+  const st = (() => { const p = 10 ** Math.floor(Math.log10(mx / 4)); return [1, 2, 2.5, 5, 10].map(m => m * p).find(s => mx / s <= 5); })(), top = Math.ceil(mx * 1.04 / st) * st;
+  const W = 440, x0 = 44, x1 = 432, y0 = 14, y1 = 214, y = v => y1 - (y1 - y0) * v / top, bw = (x1 - x0) / n, F = ['var(--b9)', 'var(--y)', '#8ea0fb'], num = v => +v.toFixed(6) + '';
+  let g = ''; for (let v = 0; v <= top + st / 9; v += st) g += `<path d="M${x0} ${y(v)}H${x1}" class="g"/><text x="${x0 - 7}" y="${y(v) + 4}" text-anchor="end">${(+num(v)).toLocaleString('en-US')}</text>`;
+  R.forEach((r, i) => { const L = [''], cx = x0 + bw * (i + .5); r[0].split(' ').forEach(w => { const t = L[L.length - 1]; if (t && (t + ' ' + w).length * 6.6 > bw - 4) L.push(w); else L[L.length - 1] = (t + ' ' + w).trim(); }); g += L.map((t, j) => `<text x="${cx}" y="${y1 + 18 + j * 15}" text-anchor="middle">${esc(t)}</text>`).join(''); });
+  if (q.g === 'bar') { const w = Math.min(34, bw * .76 / k); V.forEach((r, i) => r.forEach((v, j) => { const x = x0 + bw * (i + .5) + (j - k / 2) * w; g += `<rect x="${x}" y="${y(v)}" width="${w - 2}" height="${y1 - y(v)}" fill="${F[j]}" stroke="var(--ink)"/><text x="${x + w / 2 - 1}" y="${y(v) - 4}" text-anchor="middle">${esc(R[i][j + 1])}</text>`; })); }
+  else S.forEach((_, j) => { const P = V.map((r, i) => [x0 + bw * (i + .5), y(r[j])]); g += `<polyline points="${P.map(p => p.join()).join(' ')}" class="ln" ${j ? 'stroke-dasharray="' + (j > 1 ? '2 4' : '8 5') + '"' : ''}/>` + P.map((p, i) => { const up = !V[i].some((v, z) => z !== j && (v > V[i][j] || v === V[i][j] && z < j)); return (j ? `<rect x="${p[0] - 4}" y="${p[1] - 4}" width="8" height="8" fill="${F[j]}" stroke="var(--ink)"/>` : `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" class="pt"/>`) + `<text x="${p[0]}" y="${p[1] + (up ? -9 : 19)}" text-anchor="middle">${esc(R[i][j + 1])}</text>`; }).join(''); });
+  const H = y1 + 26 + 15 * Math.max(...R.map(r => Math.ceil(r[0].length * 6.6 / bw)));
+  const key = k > 1 ? `<div class="lgd">${S.map((s, j) => `<span><svg width="30" height="14" aria-hidden="true">${q.g === 'bar' ? `<rect x="8" y="1" width="13" height="12" fill="${F[j]}" stroke="var(--ink)"/>` : `<path d="M0 7H30" stroke="var(--ink)" stroke-width="1.8" ${j ? 'stroke-dasharray="' + (j > 1 ? '2 4' : '8 5') + '"' : ''}/>${j ? `<rect x="11" y="3" width="8" height="8" fill="${F[j]}" stroke="var(--ink)"/>` : '<circle cx="15" cy="7" r="4.5"/>'}`}</svg>${esc(s)}</span>`).join('')}</div>` : `<p class="lgd">${esc(S[0])}</p>`;
+  const alt = `${q.tt}. ` + R.map(r => `${r[0]}: ` + S.map((s, j) => `${s} ${r[j + 1]}`).join(', ')).join('; ');
+  return `<p class="dcap">${esc(q.tt || '')}</p><svg viewBox="0 0 ${W} ${H}" class="fig wide" role="img" aria-label="${esc(alt)}">${g}</svg>${key}`;
+}
 function passage(q) {
   if (q.sec === 'M') return '';
   let h = ''; if (q.p1) h += `<p class="txl">Text 1</p><p>${md(q.p1)}</p><p class="txl">Text 2</p><p>${md(q.p2)}</p>`;
-  if (q.rows) h += `<p class="dcap">${esc(q.tt || '')}</p><div class="scroll"><table class="dt"><tr>${q.rows[0].map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr>${q.rows.slice(1).map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`;
+  if (q.rows && q.g) h += chart(q); else if (q.rows) h += `<p class="dcap">${esc(q.tt || '')}</p><div class="scroll"><table class="dt"><tr>${q.rows[0].map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr>${q.rows.slice(1).map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`;
   if (q.notes) h += `<p>While researching a topic, a student has taken the following notes:</p><ul>${q.notes.map(n => `<li>${md(n)}</li>`).join('')}</ul>`;
   if (q.p) h += `<p>${md(q.p)}</p>`; return h;
 }

@@ -1,0 +1,216 @@
+#WIC M
+P The chemist's notebooks are nearly illegible, and for decades historians assumed that they held nothing of interest. A patient graduate student has now shown otherwise. Among the blots are careful accounts of experiments that ______ by twenty years the ones for which another scientist became famous.
++ anticipated
+- repeated || Lặp lại: thí nghiệm của ông có TRƯỚC, không lặp.
+- discredited || Làm mất uy tín: không có thông tin.
+- prolonged || Kéo dài: không hợp nghĩa.
+E "By twenty years": đi trước 20 năm: anticipated = làm trước.
+#WIC H
+P Economists once described the village's system of shared pastures as a tragedy in waiting, certain that each herder would graze too many animals. In fact the system has proved ______: it has outlasted three governments, two famines, and a good many economists.
++ resilient
+- lucrative || Sinh lời: đoạn nói về sự bền bỉ, không phải tiền.
+- contentious || Gây tranh cãi: phần giải thích nói nó tồn tại lâu.
+- improvised || Tùy hứng: không giải thích sự trường tồn.
+E "Outlasted": trụ được qua mọi biến cố: resilient.
+#WIC H
+P The two editions of the poem differ in only one word, yet that word is hardly ______. Where the first has the exile "longing" for home, the second has him "remembering" it, and the whole poem turns from a plea into a farewell.
++ incidental
+- pivotal || Then chốt: "hardly pivotal" thì ngược với phần giải thích.
+- legible || Dễ đọc: không liên quan.
+- ambiguous || Mơ hồ: đoạn không nói từ này rõ hay mơ hồ.
+E Một từ đổi cả bài thơ, nên nó "hardly incidental" = không hề phụ, không hề vặt.
+#WIC H
+P Lawyers for the company did not deny that the river had been polluted. They sought instead to ______ the claim, conceding the existence of the chemicals while arguing that three other factories might have released them.
++ deflect
+- substantiate || Chứng minh thêm: trái với mục đích của luật sư.
+- broadcast || Loan truyền: ngược lợi ích của họ.
+- appease || Xoa dịu: dùng cho người, không dùng cho lời cáo buộc.
+E Thừa nhận có chất độc nhưng đẩy trách nhiệm sang chỗ khác: deflect.
+#WIC X
+P Admirers of the general's memoirs praise their candor, but it is candor of a ______ kind. He confesses freely to vanity, bad temper, and a weakness for cards, and he says nothing whatever of the village that his troops burned.
++ calculated
+- reflexive || Theo phản xạ: ngược với việc chọn điều gì để thú nhận.
+- contagious || Dễ lây: vô nghĩa ở đây.
+- bracing || Sảng khoái: lời khen, không khớp với "but".
+E Thú nhận lỗi nhỏ, giấu lỗi lớn: sự thẳng thắn có tính toán: calculated.
+#TSP H
+P The following text is from Jane Austen's 1817 novel Northanger Abbey. Catherine is a guest in the home of General Tilney, who has invited her to dine with his family. She could not but observe that the abundance of the dinner did not seem to create the smallest astonishment in the General; nay, that he was even looking at the side-table for cold meat which was not there. His son and daughter's observations were of a different kind. They had seldom seen him eat so heartily at any table but his own, and never before known him so little disconcerted by the melted butter's being oiled.
+Q Which choice best states the main purpose of the text?
++ To show through small observations how the General differs away from home and at it
+- To suggest that the General is embarrassed by the poor quality of a particular meal || Ông "so little disconcerted": không hề ngượng.
+- To indicate that Catherine has found more to eat at the table than she had expected || Đoạn tập trung vào quan sát về ông tướng, không phải Catherine ăn ra sao.
+- To explain why the General's children have become reluctant to dine in his company || Không nói con ông miễn cưỡng.
+E Hai góc quan sát (Catherine và các con) cho thấy: ở nhà mình ông khó tính, ở bàn người khác lại ăn khỏe, không chê bơ. Austen khắc họa ông bằng chi tiết nhỏ.
+#TSP H
+P It is easy to laugh at the astronomer Percival Lowell, who spent fifteen years drawing canals on Mars that were not there. **It is harder to say exactly what he did wrong.** He observed carefully, on clear nights, with an excellent telescope. He recorded what he saw before he explained it. But the eye, straining at the limit of its powers, joins scattered dots into lines, and it does not report that it has done so. His error lay in an instrument that he had no reason to suspect.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It turns the text from a familiar judgment toward a closer look at the source of a mistake.
+- It suggests that the text's author does not know enough to explain why Lowell was mistaken. || Tác giả giải thích rất rõ ở cuối đoạn.
+- It argues that Lowell's drawings of Mars were more accurate than people have since believed. || "Canals... that were not there": vẫn sai.
+- It presents an objection to Lowell's methods that the sentences following it develop in detail. || Các câu sau KHEN phương pháp của ông.
+E Từ chuyện dễ cười sang câu hỏi khó: sai ở đâu? Trả lời: ở chính con mắt.
+#CTC X
+P1 A forgery deceives us about the past, and that is all that is wrong with it. If the forged painting was beautiful on Monday, when we thought it three centuries old, it cannot have grown ugly by Tuesday, when we learned that it was made last year. Nothing on the canvas has changed.
+P2 To see a painting is to see something done. The brushstroke that astonishes us in a painter of 1650 astonishes because no one had yet shown how to make it. In a copy made last year, the same stroke is an act of obedience. The canvas is as it was. What was achieved upon it is not.
+Q Based on the texts, the author of Text 2 would most likely object that the argument in Text 1
++ assumes that what is admired in a painting is contained entirely in its appearance.
+- exaggerates how closely a forged painting can resemble the painting that inspired it. || Text 2 thừa nhận "the same stroke", "the canvas is as it was".
+- fails to recognize that a painting's beauty may be judged differently as tastes change. || Text 2 không bàn thị hiếu thay đổi.
+- overlooks the harm that is done to living painters when forgeries are sold as originals. || Text 2 không nói về thiệt hại tiền bạc hay nghề nghiệp.
+E Text 1: mặt tranh không đổi thì giá trị không đổi. Text 2: ta ngưỡng mộ một thành tựu, "something done", không chỉ hình ảnh.
+#CID H
+P The following text is from Thomas Hardy's 1874 novel Far from the Madding Crowd. Gabriel Oak has been seated near Bathsheba, the woman whom he loves, earlier in the day. That night at Coggan's, Gabriel Oak, beneath the screen of closed eyelids, was busy with fancies, and full of movement, like a river flowing rapidly under its ice. Night had always been the time at which he saw Bathsheba most vividly, and through the slow hours of shadow he tenderly regarded her image now. It is rarely that the pleasures of the imagination will compensate for the pain of sleeplessness, but they possibly did with Oak tonight, for the delight of merely seeing her effaced for the time his perception of the great difference between seeing and possessing.
+Q Based on the text, what is true about Gabriel on the night described?
++ His pleasure in recalling Bathsheba makes him forget for a time that she is not his.
+- His wish to sleep is defeated by his worry that Bathsheba no longer thinks of him. || Không nói ông lo cô quên mình.
+- His memory of Bathsheba is less clear at night than it was while he was near her. || Ngược: ban đêm ông thấy cô "most vividly".
+- His delight in seeing Bathsheba leads him to believe that she will soon marry him. || Chỉ tạm quên khoảng cách, không tin sẽ cưới được.
+E Niềm vui "effaced for the time his perception of the great difference between seeing and possessing".
+#CID H
+P The philosopher Mary Midgley liked to compare philosophy to plumbing. Both, she said, are activities that arise because a complicated system lies beneath the life of a community, unnoticed until something goes wrong. No one calls a plumber to admire the pipes. When concepts that we have long relied on begin to leak, however, when "freedom" or "nature" starts to flood rooms that it was meant to serve, someone has to take up the floorboards.
+Q According to the text, what did Midgley mean to suggest by her comparison?
++ Philosophy is needed when ideas that people ordinarily take for granted stop working well.
+- Philosophy is a trade that, like plumbing, should be taught to every member of a community. || Không nói ai cũng phải học.
+- Philosophy deals with problems that people outside the field are seldom able to understand. || Trọng tâm là sự cần thiết, không phải sự khó hiểu.
+- Philosophy would be more widely admired if its practitioners worked on practical questions. || "No one calls a plumber to admire the pipes" không phải lời khuyên này.
+E Hệ thống ngầm không ai để ý cho tới khi rò rỉ: khái niệm quen dùng bị trục trặc thì cần triết học.
+#COT H
+P Linguist Ivo Marek argues that a certain ancient inscription records a poem and not, as has been thought, a list of offerings to a temple.
+Q Which finding, if true, would most directly support Marek's argument?
++ The text falls into lines of equal length whose final sounds alternate in a pattern, a feature absent from the temple lists that survive.
+- The text contains the names of several foods and animals that are also mentioned in poems that were written in the same language. || Danh sách lễ vật cũng có tên thức ăn và con vật.
+- The text was carved with unusual care by a person who must have been trained over many years in the shaping of such letters. || Cả thơ lẫn danh sách đều có thể khắc cẩn thận.
+- The text was found at some distance from the temple to which the offerings that it seems to describe would have been brought. || Vị trí làm yếu cách hiểu cũ một chút nhưng không cho thấy đây là thơ.
+E Dòng dài bằng nhau, âm cuối luân phiên = dấu hiệu của thơ, và danh sách đền thờ KHÔNG có.
+#COT X
+P When male fiddler crabs wave their claws in unison, females approach the group in greater numbers. Some biologists believe that the males cooperate in order to be seen from farther away. Ecologist Noor Rahimi suspects that there is no cooperation: females prefer whichever male waves first, she argues, so that each male tries to wave ahead of the rest, and near unison is merely the result.
+Q Which finding, if true, would most strongly support Rahimi's explanation over the other?
++ When a female is close by, a male that has just been beaten to a wave cuts his own wave short and quickly begins another.
+- Groups of males that wave in unison are visible to females from about twice as far away as groups that do not wave in unison. || Ủng hộ giả thuyết hợp tác.
+- Males wave more often when a female is close by than they do when there are only other males on the same stretch of the beach. || Cả hai giả thuyết đều dự đoán được.
+- Females that approach a group of waving males usually choose as a mate the male whose claw is larger than those of the others. || Nói về kích thước càng, trái với "whichever male waves first".
+E Nếu cạnh tranh để vẫy trước, thua thì bỏ dở và bắt đầu lại. Nếu hợp tác, con cua sẽ vẫy cho khớp nhịp.
+#COQ H
+G line
+T Average Price of Wheat in Two Markets (coins per sack)
+R Year|River market|Mountain market
+R 1770|20|34
+R 1780|22|35
+R 1790|21|24
+R 1800|23|25
+P Economic historians look for signs that separate markets have become one. High prices alone tell them little, since prices rise and fall for many reasons. What matters is whether prices in different places draw together. By this measure, the road built through the mountains in 1785 did its work: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ the gap between the two markets' prices shrank from 13 coins in 1780 to 3 coins in 1790 and remained small in 1800.
+- the price of wheat in the mountain market fell from 35 coins in 1780 to 24 in 1790, a drop of nearly a third in ten years. || Giá giảm ở một nơi; đoạn nói giá cao thấp tự nó không nói được gì.
+- the price of wheat in the river market changed very little, ranging only from 20 coins to 23 between 1770 and 1800. || Chỉ một chợ, không cho thấy hai giá xích lại.
+- in every year shown, wheat cost more in the mountain market than it did in the river market, from which it was carried. || Cho thấy còn chênh lệch, không phải thu hẹp; "from which it was carried" không có trong dữ liệu.
+E "Whether prices in different places draw together": chênh 35 − 22 = 13 (1780), 24 − 21 = 3 (1790), 25 − 23 = 2 (1800).
+#INF H
+P Doctors studying recovery from surgery found that patients whose windows faced a row of trees went home a day sooner, on average, than patients whose windows faced a wall. The hospital's rooms had been assigned as beds came free, so the two groups did not differ in age or health. Nor did nurses, who were unaware of the study, spend more time with one group than with the other. The most reasonable conclusion is that ______
++ something about the view itself contributed to the patients' recovery.
+- patients who were healthier to begin with had asked for the better rooms. || Phòng được phân theo giường trống, sức khỏe hai nhóm như nhau.
+- nurses preferred to look after patients whose rooms had a pleasant view. || Thời gian chăm sóc bằng nhau.
+- patients who faced a wall had undergone more serious kinds of surgery. || Hai nhóm không khác về sức khỏe.
+E Đoạn văn loại lần lượt các cách giải thích khác; còn lại chính khung cảnh.
+#INF X
+P Every surviving copy of a certain Greek treatise descends from a single manuscript, now lost, that was itself missing a page. We know this because all of the copies break off at the same word and resume in the middle of a later sentence. One copy, however, made in the twelfth century, contains in its margin a sentence that supplies exactly the sense that the gap requires, and in the author's own peculiar dialect, which no scribe of that century is known to have been able to imitate. The likeliest explanation is that the marginal sentence ______
++ was taken from a source that did not descend from the damaged manuscript.
+- was composed by the scribe in order to conceal that the page was missing. || Không thợ chép nào thời đó bắt chước được phương ngữ.
+- had been present in the damaged manuscript but was left out of other copies. || Bản gốc mất hẳn trang đó.
+- belongs to another treatise and has nothing to do with the gap in this one. || Nó khớp đúng nghĩa mà chỗ khuyết cần.
+E Mọi bản đều từ bản thiếu trang; câu ở lề đúng nghĩa, đúng phương ngữ tác giả, không thể bịa: phải đến từ một nguồn khác, còn nguyên trang.
+#BOU M
+P The lighthouse at Alexandria stood for more than fifteen hundred ______ of the world's ancient wonders, only the pyramid at Giza has stood longer.
++ years;
+- years, || Comma splice.
+- years || Hai câu dính liền.
+- years, and, || Dấu phẩy sau and không có cặp hợp lệ.
+E Hai mệnh đề độc lập không có liên từ: chấm phẩy.
+#BOU H
+P According to the ship's log, the captain ordered the anchor raised at ______ passengers, few of whom had been told of the storm, were still asleep.
++ dawn, while the
+- dawn; while the || "While..." là mệnh đề phụ, không đứng sau chấm phẩy.
+- dawn, the || Comma splice.
+- dawn the || Hai câu dính liền.
+E Mệnh đề phụ while nối vào mệnh đề chính bằng dấu phẩy.
+#BOU H
+P Among the questions that the committee did not address ______ who had authorized the payment, when it was made, and why no record of it could be found.
++ were
+- were: || Hai chấm cắt động từ be khỏi chủ ngữ đứng sau.
+- were, || Dấu phẩy cắt động từ khỏi chủ ngữ.
+- were; || Chấm phẩy cắt câu, vế sau không độc lập.
+E Câu đảo: các mệnh đề who, when, why là chủ ngữ của were; không dấu câu sau động từ.
+#BOU H
+P Young writers often asked her where to begin, and she never needed time to think. The novelist's advice to beginners was always the ______ "Write the scene you are afraid of."
++ same:
+- same; || Sau chấm phẩy cần mệnh đề nối ý ngang hàng; ở đây là nội dung của lời khuyên.
+- same || Thiếu dấu mở lời trích sau một câu trọn nghĩa.
+- same. That || "Same. That 'Write the scene...'" tạo câu cụt.
+E Câu trọn nghĩa + hai chấm + lời trích là nội dung của "advice".
+#FSS H
+P The discovery that some frogs survive being frozen, along with several experiments that explain how they do so, ______ led surgeons to wonder whether human organs might be stored in the same way.
++ has
+- have || Chủ ngữ là the discovery (số ít); "along with..." không làm thành số nhiều.
+- are || Số nhiều và sai cấu trúc với led.
+- having || Không phải động từ chia.
+E "The discovery... has led": cụm along with nằm giữa hai dấu phẩy không tính vào chủ ngữ.
+#FSS H
+P Neither of the witnesses was willing to say that it was the defendant ______ she had seen leaving the building. One had seen only a coat; the other had seen only a shadow.
++ whom
+- who || Cần tân ngữ của had seen: she had seen HIM.
+- whose || Sở hữu, không có danh từ theo sau.
+- which || Không dùng cho người.
+E "She had seen ___": tân ngữ chỉ người, dùng whom.
+#FSS H
+P If the glacier ______ at its present rate, geologists estimate, the lake below it will double in size by the middle of the century. Villages along the shore have already begun to move their boathouses uphill.
++ continues to melt
+- would continue to melt || Không dùng would trong mệnh đề if của điều kiện loại 1.
+- will continue to melt || Không dùng will trong mệnh đề if chỉ điều kiện.
+- had continued to melt || Trái quá khứ, không hợp với "will double".
+E Vế chính "will double": điều kiện loại 1, mệnh đề if dùng hiện tại đơn.
+#TRA H
+P Nineteenth-century reformers built the prison with a single window in each cell, placed too high to see through. Silence and a view of the sky, they believed, would turn prisoners toward reflection. ______ many went mad.
++ Instead,
+- Accordingly, || Đây không phải kết quả mà họ mong đợi theo lẽ tự nhiên của kế hoạch.
+- Moreover, || Không thêm ý cùng chiều.
+- In particular, || Không thu hẹp ý trước.
+E Mong đợi suy ngẫm, kết quả lại là phát điên: Instead.
+#TRA H
+P The word "nice" once meant "foolish," and "silly" once meant "blessed." Teachers who complain that students misuse words today are thus defending meanings that were themselves mistakes. This is no reason to give up correcting students. ______ it is a reason to correct them gently.
++ At most,
+- By contrast, || Hai câu cùng nói về một điều, câu sau giới hạn mức độ.
+- In addition, || Không phải thêm một lý do nữa để không sửa.
+- For example, || Không phải ví dụ.
+E Không phải lý do để bỏ; cùng lắm chỉ là lý do để nhẹ nhàng: At most.
+#TRA H
+P Bacteria that eat plastic have been found in several landfills, and headlines have announced the end of pollution. The bacteria do digest plastic. ______ a colony that covers a dinner plate needs six weeks to finish a scrap the size of a stamp.
++ Then again,
+- Hence, || Ăn được nhựa không dẫn tới ăn chậm.
+- Likewise, || Hai câu trái chiều.
+- In other words, || Câu sau thêm một sự thật khác, không diễn đạt lại.
+E Công nhận rồi đưa ra điều làm giảm kỳ vọng: Then again.
+#SYN H
+N In 1957, Laika became the first animal to orbit Earth.
+N She was a stray dog found on the streets of Moscow.
+N Soviet officials said that she had lived for several days in orbit.
+N In 2002, a scientist from the mission revealed that she had died within hours, from heat.
+N A monument to her was unveiled in Moscow in 2008.
+Q The student wants to contrast what was first reported about Laika's flight with what was later learned. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although Soviet officials said that Laika had lived for several days in orbit, a scientist revealed in 2002 that she had died within hours.
+- Laika, a stray dog who had been found on the streets of Moscow, became the first animal to orbit Earth in 1957 and was given a monument in 2008. || Không có sự đối lập giữa hai thông tin.
+- In 2002, a scientist from the mission revealed that Laika, who had become the first animal to orbit Earth in 1957, had died from heat. || Chỉ có điều biết sau.
+- Soviet officials said in 1957 that Laika, the first animal to orbit Earth, had lived for several days, and a monument to her was unveiled in 2008. || Chỉ có thông tin ban đầu.
+E Cần cả hai: ban đầu "vài ngày", sau này "vài giờ".
+#SYN H
+N Sound is absorbed by soft materials and reflected by hard ones.
+N Owls have soft fringes on the edges of their wing feathers.
+N The fringes break up the flow of air and reduce noise.
+N Most owls hunt at night by listening for small animals.
+N Fish owls hunt fish, which cannot hear them approach through the air.
+N Fish owls lack the fringes.
+Q The student wants to use fish owls as evidence that the fringes evolved to help owls hunt. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Fish owls, whose prey cannot hear them approach, lack the noise-reducing fringes found on the wings of owls that hunt small animals.
+- Most owls, which hunt small animals at night by listening for them, have soft fringes on their wing feathers that break up the flow of air. || Không dùng cú ăn cá.
+- Fish owls differ from most other owls in two ways: they hunt fish, and the edges of their wing feathers do not have any soft fringes. || Nêu hai điểm khác nhưng không nối chúng thành bằng chứng.
+- Because soft materials absorb sound, the fringes on the wing feathers of owls reduce noise, though fish owls are without such fringes. || Không nói vì sao cú ăn cá không cần diềm lông.
+E Lập luận: con mồi không nghe thấy thì không cần im lặng, và đúng là cú ăn cá không có diềm lông.

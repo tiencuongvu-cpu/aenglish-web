@@ -1,0 +1,214 @@
+#WIC M
+P The senator's memoir is oddly ______ about the one event for which readers will have bought it. The scandal of 1987, which ended her career in a week, receives a single sentence, and that sentence concerns the weather.
++ reticent
+- candid || Thẳng thắn: ngược.
+- inaccurate || Không nói bà viết sai, chỉ nói bà viết quá ít.
+- nostalgic || Hoài niệm: không liên quan.
+E Cả vụ bê bối chỉ một câu, lại nói về thời tiết: kín tiếng, reticent.
+#WIC H
+P Early accounts of the comet's impact on the dinosaurs treated the matter as settled. More recent work has ______ the picture without overturning it: the impact was decisive, but it fell on ecosystems already strained by a million years of volcanic eruptions.
++ complicated
+- vindicated || Chứng minh là đúng hoàn toàn: không giải thích phần "but" phía sau.
+- obscured || Làm mờ đi: nghiên cứu mới làm rõ thêm, không che khuất.
+- superseded || Thay thế: trái với "without overturning it".
+E Không lật đổ, nhưng thêm yếu tố núi lửa: làm bức tranh phức tạp hơn, complicated.
+#WIC H
+P In the archives of the trading company, the clerk's name appears on thousands of pages and his opinions on none. Only in the margins of one ledger, where he drew the captains with the heads of birds, does his ______ show through.
++ irreverence
+- diligence || Chăm chỉ: hàng nghìn trang đã cho thấy điều này, không phải ở lề sổ.
+- resentment || Oán giận: vẽ đầu chim là đùa cợt, chưa đủ bằng chứng cho sự oán hận.
+- erudition || Uyên bác: không liên quan tới bức vẽ.
+E Vẽ các thuyền trưởng đầu chim: giễu cợt, thiếu kính nể, irreverence.
+#WIC H
+P The museum's decision to display the forged painting beside the original was not, as some donors feared, an ______ of forgery. The label beneath it explains, inch by inch, how the deception was carried out and how it was found.
++ endorsement
+- admission || Thừa nhận: bảo tàng có thừa nhận đó là tranh giả, nên không phải điều các nhà tài trợ sợ.
+- indictment || Lên án: "was not an indictment" không khớp với nỗi lo của nhà tài trợ.
+- investigation || Điều tra: nhà tài trợ không sợ điều này.
+E Nhà tài trợ sợ bảo tàng cổ xúy tranh giả; bảng chú thích cho thấy không phải vậy: endorsement.
+#WIC X
+P Philosophers sometimes speak as if doubt were a kind of ______, a withholding of the self from every claim. But the doubter whom Montaigne admired was busier than any believer, forever testing, visiting, asking, and changing his seat in order to see the room from another side.
++ abstention
+- conviction || Niềm tin chắc: trái với "withholding".
+- affliction || Nỗi khổ: không khớp với phần giải thích sau dấu phẩy.
+- presumption || Sự tự phụ: "withholding of the self" không phải tự phụ.
+E Phần sau dấu phẩy định nghĩa: rút mình khỏi mọi khẳng định = kiêng, đứng ngoài: abstention. "Busier" đối lập với nó.
+#TSP H
+P The following text is from Thomas Hardy's 1874 novel Far from the Madding Crowd. That stillness, which struck casual observers more than anything else in his character and habit, and seemed so precisely like the rest of inanition, may have been the perfect balance of enormous antagonistic forces—positives and negatives in fine adjustment. His equilibrium disturbed, he was in extremity at once. If an emotion possessed him at all, it ruled him; a feeling not mastering him was entirely latent. Stagnant or rapid, it was never slow. He was always hit mortally, or he was missed.
+Q Which choice best states the main purpose of the text?
++ To propose that a character's outward calm results from strong forces held in check
+- To describe the event that caused a character to lose his habitual calmness of manner || Không kể sự kiện nào cụ thể.
+- To contrast the way a character sees himself with the way that observers regard him || Không nói ông tự nhìn mình ra sao.
+- To suggest that a character feels less deeply than those who know him well believe || Ngược: cảm xúc đã đến là chi phối hoàn toàn.
+E "The perfect balance of enormous antagonistic forces": yên lặng là thế cân bằng của các lực lớn; mất cân bằng là tới cực đoan ngay.
+#TSP X
+P The most famous sentence in the history of plant breeding may be one that was never written. Gregor Mendel, we are told, sent his paper on peas to Charles Darwin, who left its pages uncut. **The story is irresistible, and it is almost certainly false.** No copy was found among Darwin's books. What Darwin did own was a survey that summarized Mendel's work, and there the relevant pages are indeed uncut. A legend has moved a true detail a few inches along the shelf, to a place where it means a great deal more.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It grants the appeal of an account whose origin the text then traces to a real but lesser fact.
+- It dismisses an account in order to replace it with a new estimate of Darwin's debt to Mendel. || Đoạn không đánh giá Darwin nợ Mendel điều gì.
+- It expresses regret that an account cannot be confirmed because the evidence for it has been lost. || Bằng chứng không bị mất; sách của Darwin vẫn còn và không có bản nào.
+- It presents a judgment about an account that the discovery described at the end of the text reverses. || Phát hiện cuối giải thích nguồn gốc, không đảo ngược phán đoán "false".
+E "Irresistible" = hấp dẫn; "almost certainly false" = sai. Phần sau truy ra chi tiết thật (cuốn khảo sát có trang chưa rọc) đã bị dời chỗ.
+#CTC H
+P1 The decline of a language is usually blamed on schools and broadcasters. But in the villages I studied, parents who spoke the old language to one another spoke the national one to their children, and did so before any school or radio had arrived. Languages die at home.
+P2 A parent who chooses the national language for a child is seldom choosing freely. She has seen who is hired and who is not, whose letters are answered and whose are returned. That the choice is made at a kitchen table does not mean that it was made there first.
+Q Based on the texts, how would the author of Text 2 most likely regard the observation about parents in Text 1?
++ As correct about where the change occurs but mistaken about where its causes lie
+- As doubtful, because parents rarely remember which language they spoke to children || Text 2 không nghi ngờ quan sát.
+- As evidence that schools and broadcasters have done more harm than is supposed || Text 2 nói về việc làm và thư từ, không quy cho trường học hay đài.
+- As proof that parents value their children's success more than their own language || Text 2 nói lựa chọn ít khi tự do, không phải so sánh giá trị.
+E "Made at a kitchen table" (thừa nhận nơi xảy ra) nhưng "does not mean that it was made there first": nguyên nhân ở bên ngoài.
+#CID H
+P The following text is from Edith Wharton's 1905 novel The House of Mirth. Lily, who once belonged to wealthy society, now works in a hat shop. Lily slipped out last among the band of liberated work-women. She did not care to be mingled in their noisy dispersal: once in the street, she always felt an irresistible return to her old standpoint, an instinctive shrinking from all that was unpolished and promiscuous. In the days—how distant they now seemed!—when she had visited the Girls' Club with Gerty Farish, she had felt an enlightened interest in the working-classes; but that was because she looked down on them from above, from the happy altitude of her grace and her beneficence. Now that she was on a level with them, the point of view was less interesting.
+Q Based on the text, what is true of Lily's earlier interest in the working classes?
++ It rested on a sense of superiority that she can no longer enjoy.
+- It was stronger than that of Gerty Farish, who ran the Girls' Club. || Không so sánh hai người.
+- It led her to seek work that would let her live among poorer women. || Cô làm việc vì hoàn cảnh; còn ngại hòa vào họ.
+- It has deepened now that she has come to know such women herself. || "The point of view was less interesting": đã giảm.
+E "Because she looked down on them from above, from the happy altitude of her grace": hứng thú ấy dựa vào vị thế bề trên.
+#CID H
+P When a species of bird vanishes, its song may vanish first. On one Australian range, the regent honeyeater has become so rare that young males, which learn to sing from older ones, often have no elder to imitate. Some have been recorded singing the songs of other species entirely. Females, it appears, do not answer these. A decline in numbers has thus become a decline in culture, and the second hastens the first.
+Q Which choice best states the main idea of the text?
++ The rarity of the regent honeyeater has disrupted the passing on of its song, which in turn makes the species rarer.
+- Young male regent honeyeaters prefer the songs of other species to the songs that older males of their own kind sing. || Không phải thích hơn; chúng không có con già để học.
+- Species of birds that learn their songs from elders are more likely to vanish than species that sing by instinct are. || Không có so sánh với loài hót bẩm sinh.
+- The regent honeyeater can be saved only if young males are taught to sing by recordings of the songs of older males. || Đoạn không nêu giải pháp.
+E Vòng luẩn quẩn: ít chim, mất bài hót, chim mái không đáp, lại ít hơn: "the second hastens the first".
+#COT H
+P Historian Marta Kowalczyk contends that the sudden popularity of coffeehouses in one eighteenth-century city owed little to coffee itself. What drew customers, she argues, was access to newspapers, which few households could afford.
+Q Which finding, if true, would most directly support Kowalczyk's argument?
++ Coffeehouses that let their newspaper subscriptions lapse lost most of their trade, while those that began serving cheaper drinks but kept their papers did not.
+- The number of coffeehouses in the city rose at about the same rate as the number of newspapers printed there did between 1720 and 1750. || Tương quan; hai thứ có thể cùng tăng vì lý do khác.
+- Several of the city's newspapers were founded by the owners of coffeehouses, who printed them in the rooms above their shops. || Cho thấy liên hệ kinh doanh, không cho biết điều gì hút khách.
+- Coffee cost more in the city than in neighboring ones, where coffeehouses were fewer and drew most of their customers from merchants. || Không nói tới báo.
+E Bỏ báo thì mất khách; đổi đồ uống nhưng giữ báo thì không mất: báo mới là thứ giữ chân khách.
+#COT H
+P Botanist Kenji Arai hypothesizes that the sticky hairs on the stems of a desert plant benefit it by trapping sand, which makes its leaves unpleasant for caterpillars to eat. Skeptics suggest that the hairs simply reduce the loss of water.
+Q Which finding, if true, would most strongly support Arai's hypothesis?
++ Plants from which the sand was gently brushed suffered more caterpillar damage than plants left coated, though both had their hairs intact.
+- Plants whose hairs had been shaved off lost more water and suffered more caterpillar damage than plants whose hairs had been left alone. || Cạo lông thay đổi cả hai yếu tố, nên không tách được vai trò của cát.
+- Caterpillars placed on the desert plant ate less than they ate when they were placed on a plant of another species that has no hairs at all. || Có nhiều khác biệt giữa hai loài.
+- Plants growing in the sandiest parts of the desert have more hairs on their stems than plants of the same species growing in rocky parts. || Có thể chỉ là thích nghi với khô hạn.
+E Giữ nguyên lông, chỉ bỏ cát: sâu ăn nhiều hơn. Vậy chính CÁT bảo vệ cây.
+#COQ H
+T Mean Number of Words Recalled (out of 30)
+R Study method|After 5 minutes|After 1 week
+R Reread the list|21|8
+R Tested on the list|18|15
+R Reread, then tested|22|14
+P Students in an experiment studied a list of thirty words by one of three methods and were asked to recall it twice. The experimenters warn that a method's success shortly after study can be a poor guide to its lasting value. As evidence they note that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ students who reread the list recalled more words than those who were tested on it after 5 minutes (21 versus 18) but far fewer after 1 week (8 versus 15).
+- students who were tested on the list recalled 18 words after 5 minutes and 15 after 1 week, forgetting fewer words than either of the other groups did. || Cho thấy cách này bền, nhưng không cho thấy thứ hạng đảo chiều.
+- students who reread the list and were then tested on it recalled the most words after 5 minutes (22) and nearly the most after 1 week (14). || Ở đây thành công sớm lại báo đúng kết quả sau, trái với ý cần chứng minh.
+- students in all three groups recalled fewer words after 1 week than they had after 5 minutes, though every group had studied the same list of 30 words. || Ai cũng quên, không nói phương pháp nào bị đánh giá nhầm.
+E Cần sự đảo chiều: đọc lại hơn lúc đầu (21 so với 18), thua hẳn sau một tuần (8 so với 15).
+#INF H
+P Two villages share a river and a fishery. In the first, each family owns a stretch of the bank and may fish it as it likes. In the second, a council decides each spring how many nets may be used and fines those who use more. Biologists surveying the river expected to find more fish in the second village, and they did. But when they returned in a year when the council had failed to meet, fish were still more plentiful there: families had used no more nets than the year before, and when asked, most could not say exactly what the fine was. This suggests that ______
++ the council's limits had come to be observed as custom and not merely from fear of punishment.
+- the council's limits had been stricter than was necessary to protect the river's supply of fish. || Không có bằng chứng giới hạn quá chặt.
+- the families of the second village had less need of fish than the families of the first village did. || Không so nhu cầu.
+- the number of nets used in a village has little effect on how plentiful the fish near it will be. || Trái với dữ liệu: nơi ít lưới nhiều cá hơn.
+E Không họp, không ai nhớ mức phạt, mà vẫn giữ số lưới: giới hạn đã thành thói quen chung.
+#INF X
+P Critics have long noticed that the diaries of the explorer Jens Aarestrup grow more cheerful as his situation worsens. In March, with food for sixty days, he writes of hunger and dread; in May, with food for six, he writes of birds. It has been usual to call this courage. But in March, Aarestrup wrote for himself alone, in a notebook that he meant to burn. By May he had begun to number his pages and to address them to his daughters. If this change in his practice accounts for the change in his tone, then the cheerful entries ______
++ tell us less about what he felt than about what he wished his readers to feel.
+- were written later than the entries of March and altered by his daughters. || Không có chuyện con gái ông sửa nhật ký.
+- show that writing for others relieved the dread that he had felt in March. || Đi quá: đổi giọng văn không chứng minh cảm xúc thật đã đổi.
+- are less valuable to historians than the entries that he had meant to burn. || Đoạn không so giá trị sử liệu nói chung.
+E Giọng đổi khi người đọc đổi (từ chính mình sang các con gái), nên sự vui vẻ là dành cho họ, chưa chắc là tâm trạng thật.
+#BOU M
+P Composer Florence Price's First Symphony was performed by the Chicago Symphony Orchestra in ______ then, for decades after her death, it was almost never heard.
++ 1933;
+- 1933, || "Then" là trạng từ, không nối hai mệnh đề độc lập bằng phẩy được.
+- 1933 || Hai câu dính liền.
+- 1933, and, || Dấu phẩy sau and không đóng mở đúng cụm chèn "for decades...".
+E Hai mệnh đề độc lập, "then" không phải liên từ: chấm phẩy.
+#BOU H
+P Of the languages once spoken along the river, only two ______ and Awa, whose last fluent speakers are all over seventy. Linguists have begun recording both.
++ survive: Teno
+- survive, Teno || Dấu phẩy không mở được phần liệt kê sau một câu trọn nghĩa.
+- survive; Teno || Sau chấm phẩy phải là mệnh đề độc lập.
+- survive Teno || Thiếu dấu ngăn; "survive Teno" bị hiểu là sống lâu hơn Teno.
+E "Only two survive" là câu trọn nghĩa; hai chấm nêu tên hai ngôn ngữ.
+#BOU H
+P The engineers who inspected the dam after the flood found that the ______ not the concrete, had failed. Their report surprised the builders, who had tested the gates only a year earlier.
++ steel gates,
+- steel gates || Cụm chèn "not the concrete" cần phẩy mở để đi với phẩy đóng.
+- steel, gates || Phẩy chen giữa tính từ và danh từ.
+- steel gates; || Chấm phẩy cắt chủ ngữ khỏi động từ had failed.
+E "Not the concrete" là phần chèn tương phản, nằm giữa hai dấu phẩy.
+#BOU H
+P The poem was published anonymously in 1820. Its author—so the publisher later ______ had begged him to burn it. The only copy that survives is scorched along one edge.
++ claimed—
+- claimed, || Phần chèn mở bằng gạch ngang phải đóng bằng gạch ngang.
+- claimed; || Chấm phẩy cắt chủ ngữ khỏi động từ had begged.
+- claimed || Thiếu dấu đóng phần chèn.
+E Dấu gạch ngang phải đi thành cặp: "Its author—so the publisher later claimed—had begged".
+#FSS H
+P The curator's notes make clear that neither the date on the frame nor the signatures on the back of the canvas ______ added by the painter herself.
++ were
+- was || Với neither... nor, động từ theo chủ ngữ gần nhất: signatures (số nhiều).
+- has been || Số ít.
+- being || Không phải động từ chia.
+E Chủ ngữ gần động từ là "the signatures", số nhiều: were.
+#FSS H
+P Histories of technology have a weakness for the solitary genius. Although often credited to Edison alone, ______
++ the light bulb was improved by dozens of inventors in several countries.
+- dozens of inventors in several countries improved the light bulb. || Các nhà phát minh không được "credited to Edison".
+- there were dozens of inventors in several countries who improved the light bulb. || "There" không phải thứ được ghi công.
+- improving the light bulb took dozens of inventors in several countries. || "Improving" không phải thứ thường được gán cho riêng Edison trong câu này; cụm "credited to Edison" bổ nghĩa cho phát minh.
+E Thứ được gán cho Edison là the light bulb, nên nó phải là chủ ngữ.
+#FSS H
+P The researchers found that the crows not only recognized the masks of people who had trapped them ______ other crows to scold those people on sight.
++ but also taught
+- but also teaching || Phá song song: recognized ... taught.
+- and also taught || Not only phải đi với but also.
+- but they also teaching || Sai cấu trúc động từ.
+E Not only + recognized, but also + taught: cùng dạng quá khứ.
+#TRA H
+P The philosopher held that a promise binds only the person who makes it. Her critics replied that nations are bound by treaties signed centuries ago by people long dead. She did not dispute the fact. ______ she denied that a treaty is a promise.
++ Rather,
+- Therefore, || Việc không tranh cãi sự kiện không dẫn tới việc phủ nhận này.
+- Similarly, || Hai câu là "không làm A" và "làm B", không phải so sánh giống nhau.
+- For instance, || Không phải ví dụ.
+E "She did not dispute the fact" rồi nêu điều bà thật sự làm: Rather.
+#TRA H
+P A glacier appears to be the most solid of things. Set a line of stakes across one, though, and within a year the line will have bent into a curve, for the ice at the center moves faster than the ice at the edges. A glacier is, ______ a very slow river.
++ in effect,
+- in contrast, || Câu kết khái quát từ hiện tượng, không đối lập với nó.
+- for example, || "A slow river" không phải ví dụ.
+- even so, || Không phải nhượng bộ.
+E Từ cách băng chảy rút ra bản chất: trên thực tế nó là một dòng sông rất chậm: in effect.
+#TRA H
+P Because the drug had passed three trials, regulators were prepared to approve it. One reviewer noticed, however, that all three had excluded patients over seventy, the very people who would take it most. The approval was postponed. ______ a fourth trial, this one limited to older patients, found a dangerous side effect.
++ Subsequently,
+- Otherwise, || Nghĩa là "nếu không thì": không khớp.
+- Nonetheless, || Kết quả thử nghiệm không trái với việc hoãn; nó xác nhận việc hoãn là đúng.
+- That is, || Không diễn đạt lại câu trước.
+E Trình tự thời gian: hoãn, sau đó thử nghiệm thứ tư tìm ra tác dụng phụ.
+#SYN H
+N Emperor penguins breed on Antarctic sea ice in winter.
+N Until recently, colonies were counted by visiting them, which is dangerous and slow.
+N Satellites cannot make out single birds.
+N Satellites can detect the brown stains that a colony's droppings leave on the ice.
+N By searching for such stains, researchers have found dozens of colonies that no one had visited.
+Q The student wants to explain how researchers overcame a limitation of satellite images. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Though satellites cannot make out single penguins, researchers have located dozens of unvisited colonies by looking for the stains that droppings leave on the ice.
+- Because visiting emperor penguin colonies in winter is dangerous and slow, researchers have begun to use satellites to find colonies that no one had visited before. || Nêu hạn chế của việc ĐI THĂM, không phải của ảnh vệ tinh.
+- Satellites can detect the brown stains that droppings leave on sea ice, which is where emperor penguins gather in colonies in order to breed during the winter. || Không nêu hạn chế nào được khắc phục.
+- Emperor penguins breed on sea ice in winter, and although satellites pass over their colonies, single birds are too small to be made out in the satellites' images. || Chỉ nêu hạn chế, không nêu cách vượt qua.
+E Hạn chế: không thấy từng con. Cách vượt qua: tìm vết phân.
+#SYN H
+N Marie Tharp drew maps of the floor of the Atlantic Ocean in the 1950s.
+N Women were not allowed on the research ship that collected the measurements.
+N Tharp worked from measurements that her colleague Bruce Heezen brought back.
+N She noticed a deep valley running along the ridge in the middle of the ocean.
+N The valley was evidence that the seafloor was pulling apart.
+N Heezen at first dismissed her idea as "girl talk."
+Q The student wants to present Tharp's discovery and its significance to an audience already familiar with her career. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The deep valley that Tharp noticed along the mid-Atlantic ridge was evidence that the seafloor was pulling apart.
+- Marie Tharp, who drew maps of the Atlantic floor in the 1950s, worked from measurements brought back by a colleague. || Nêu điều người nghe đã biết, thiếu phát hiện.
+- When Tharp noticed a deep valley along the mid-Atlantic ridge, her colleague Bruce Heezen at first dismissed her idea. || Có phát hiện nhưng không nêu ý nghĩa khoa học.
+- Because women were not allowed on the research ship, Tharp was unable to collect the measurements for her maps herself. || Nói về hoàn cảnh làm việc.
+E Người nghe đã biết sự nghiệp của bà, nên chỉ cần phát hiện (thung lũng) và ý nghĩa (đáy biển tách ra).

@@ -1,0 +1,213 @@
+#WIC M
+P The two botanists collaborated for thirty years without ever agreeing on a method. He collected everything and sorted it later; she would walk past a hundred plants in order to study one. Their colleagues credit the success of the partnership to precisely this ______.
++ incompatibility
+- modesty || Khiêm tốn: không được tả.
+- secrecy || Bí mật: không được tả.
+- efficiency || Hiệu quả: hai cách làm trái nhau, không ai nói họ nhanh.
+E Hai cách làm hoàn toàn trái ngược, và "precisely this" chỉ lại điều đó: incompatibility.
+#WIC H
+P It was once assumed that the ruler's inscriptions, which boast of canals and temples, exaggerated his achievements. Excavation has ______ him. The canals were dug, the temples stand on the plans he describes, and one of them is larger than he claimed.
++ vindicated
+- humbled || Làm nhục: ngược.
+- eulogized || Ca tụng: khai quật cho bằng chứng, không đọc điếu văn.
+- superseded || Thay thế: không hợp.
+E Kênh có thật, đền có thật: ông được minh oan, vindicated.
+#WIC H
+P Critics accuse the filmmaker of sentimentality, but her endings are more ______ than that charge allows. The lost dog comes home, to be sure; it comes home to a house in which no one is speaking.
++ equivocal
+- triumphant || Khải hoàn: nhà không ai nói với ai.
+- predictable || Dễ đoán: gần với lời chê.
+- abrupt || Đột ngột: không khớp với nội dung vừa vui vừa buồn.
+E Chó về nhà (vui) nhưng nhà lạnh lẽo (buồn): kết thúc hai mặt, equivocal.
+#WIC H
+P Mathematicians distinguish between a proof that merely ______ and one that explains. The first compels us to admit that a statement is true; the second lets us see why it could hardly have been otherwise.
++ convinces
+- illuminates || Soi sáng: đồng nghĩa với explains.
+- speculates || Suy đoán: chứng minh thì không suy đoán.
+- simplifies || Đơn giản hóa: không khớp với "compels us to admit".
+E "Compels us to admit that a statement is true": chỉ thuyết phục, chưa giải thích.
+#WIC X
+P The critic's praise of the young poet was so hedged with conditions that its recipient was unsure whether to be flattered. "Promising," "not without music," "at moments almost original": each phrase seemed to ______ with one hand what it extended with the other.
++ withdraw
+- magnify || Phóng to: ngược.
+- solicit || Xin xỏ: không hợp với "extended".
+- fathom || Dò hiểu: không tạo cặp với extended.
+E "What it extended with the other (hand)": tay này đưa ra, tay kia rút lại: withdraw.
+#TSP H
+P The following text is from Jane Austen's 1817 novel Northanger Abbey. Isabella has recently become engaged to Catherine's brother James, though Catherine has begun to worry about Isabella's behavior toward another man. Henry is a friend who has told Catherine not to be concerned. James was in excellent spirits, and Isabella most engagingly placid. Her tenderness for her friend seemed rather the first feeling of her heart; but that at such a moment was allowable; and once she gave her lover a flat contradiction, and once she drew back her hand; but Catherine remembered Henry's instructions, and placed it all to judicious affection.
+Q Which choice best describes the function of the reference to Henry's instructions in the text as a whole?
++ It indicates that Catherine is setting aside signs that might otherwise have troubled her.
+- It suggests that Henry understands Isabella's true feelings less well than Catherine does. || Đoạn không so ai hiểu hơn.
+- It explains why Isabella has contradicted James and drawn back her hand in front of Catherine. || Lời dặn là cho Catherine, không ảnh hưởng tới Isabella.
+- It reveals that Catherine has decided to warn her brother about Isabella in spite of advice. || Cô nghe theo lời dặn, không cảnh báo.
+E Hai lần Isabella cãi lại và rụt tay: dấu hiệu đáng ngờ, nhưng Catherine nhớ lời Henry nên coi là "judicious affection".
+#TSP H
+P The word "scientist" is younger than the railway. When William Whewell proposed it in 1833, by analogy with "artist," many of the people whom it was meant to describe disliked it. **They called themselves philosophers, and they did not wish to be demoted.** To the modern ear the sequence sounds inverted: we expect the philosopher to envy the scientist's authority. That we hear it so is a measure of what happened in the century that followed.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It accounts for a reaction whose strangeness to modern readers the text then uses to make a point.
+- It describes a misunderstanding that Whewell attempted to correct after he had proposed the word. || Không có hiểu lầm hay việc sửa.
+- It offers evidence that philosophers of the time had little respect for artists or for their work. || "Demoted" là từ triết gia xuống scientist, không bàn về nghệ sĩ.
+- It introduces a debate about the meaning of a word that the text presents as still unresolved. || Không có tranh luận đang tiếp diễn.
+E Giải thích vì sao họ ghét từ mới; phần sau: người nay thấy ngược đời, và điều đó cho biết uy tín đã đổi chủ.
+#CTC H
+P1 In experiments, monkeys refuse a slice of cucumber if they see another monkey receive a grape for the same task. The monkeys, some researchers conclude, have a sense of fairness.
+P2 A monkey that has seen a grape may refuse cucumber simply because it now expects something better. Researchers tested this by placing grapes in an empty cage, where no monkey received them. The cucumbers were refused about as often as before.
+Q Based on the texts, the finding described in Text 2 most directly challenges the assumption in Text 1 that the monkeys
++ refuse the cucumber because of how another monkey has been treated.
+- prefer the taste of grapes to that of cucumber in most situations. || Cả hai text đều chấp nhận điều này.
+- understand that they must perform a task in order to receive food. || Không được bàn.
+- are able to see clearly what the monkeys in other cages are given. || Text 2 không nghi ngờ khả năng nhìn.
+E Lồng trống, không có con khỉ nào được nho, mà vẫn từ chối: vậy không phải vì "công bằng" so với con khác.
+#CID H
+P The following text is from Edith Wharton's 1905 novel The House of Mirth. Lily has recently suffered a serious misfortune. Lily had no heart to lean on. Her relation with her aunt was as superficial as that of chance lodgers who pass on the stairs. But even had the two been in closer contact, it was impossible to think of Mrs. Peniston's mind as offering shelter or comprehension to such misery as Lily's. As the pain that can be told is but half a pain, so the pity that questions has little healing in its touch. What Lily craved was the darkness made by enfolding arms, the silence which is not solitude, but compassion holding its breath.
+Q Based on the text, what kind of comfort does Lily desire?
++ Sympathy that asks for no account of her trouble
+- Advice from someone who has endured a similar loss || Không nói tới lời khuyên.
+- A period of solitude in which to recover her strength || "The silence which is not solitude".
+- A chance to describe her misery to a patient listener || "The pity that questions has little healing": cô không muốn kể.
+E "The pity that questions has little healing in its touch"; cô cần "compassion holding its breath": thương mà không hỏi.
+#CID H
+P The Icelandic horse has been bred in isolation since the tenth century, when the island forbade the import of horses. The law has kept the breed free of disease and preserved a smooth running gait that most other horses have lost. It has also had a stranger consequence. An Icelandic horse that travels abroad, even for a single competition, may never come home, since it might carry back an illness against which the others have no defense. The best of the breed are therefore often sold before they leave, by riders who know that they are competing for the last time together.
+Q Which choice best states the main idea of the text?
++ A law that has protected the Icelandic horse also imposes a painful cost on those who take horses abroad.
+- A law that was meant to protect the Icelandic horse has left the breed less able to compete than it once was. || Không nói khả năng thi đấu giảm.
+- Icelandic horses that compete abroad often fall ill because they have no defense against foreign diseases. || Lo ngại là mang bệnh VỀ, không phải ngựa ở nước ngoài hay ốm.
+- Riders of Icelandic horses have asked that the law be changed so that horses may return after competitions. || Không có thông tin.
+E Luật giữ giống sạch bệnh (lợi) nhưng ngựa đi là không được về (cái giá).
+#COT H
+P Political scientist Ana Beltrán claims that a city's new practice of printing the names of late taxpayers in the newspaper raised payments because residents feared embarrassment, and not because the notices reminded them that taxes were due.
+Q Which finding, if true, would most strongly support Beltrán's claim?
++ Payments rose sharply where names were printed but hardly at all where residents were mailed private notices of what they owed.
+- Payments rose both where names were printed in the newspaper and where residents were mailed private notices of what they owed. || Thư riêng cũng có tác dụng thì lời nhắc là đủ.
+- Payments rose most among residents who said that they read the newspaper every day and least among those who seldom looked at it. || Người đọc báo vừa được nhắc vừa sợ xấu hổ: không tách được.
+- Payments rose in the first year in which names were printed and rose again in the second, when the list of names was a good deal shorter. || Không cho biết cơ chế.
+E Thư riêng = nhắc mà không xấu hổ; đăng tên = nhắc + xấu hổ. Chỉ cách sau có tác dụng: do xấu hổ.
+#COT X
+P Archaeologist Dmitri Vasil proposes that a group of clay figurines, all found broken, were smashed deliberately in a ritual. Others suppose that they simply broke, as clay objects do, after being thrown away.
+Q Which finding, if true, would most strongly support Vasil's proposal over the alternative?
++ Nearly all of the figurines are broken at the neck, though in experiments dropped copies broke most often at the legs.
+- Nearly all of the figurines are in many pieces, and in experiments copies that were dropped also broke into many pieces. || Phù hợp với việc vỡ tự nhiên.
+- Many of the figurines were found in pits together with other broken objects, among them cooking pots, lamps, and storage jars. || Nghiêng về hố rác.
+- Many of the figurines were made with care from fine clay, which suggests that their owners would not have parted with them lightly. || Giá trị không cho biết vì sao vỡ.
+E Rơi tự nhiên thì gãy chân; ở đây lại gãy cổ hầu hết: có người cố ý bẻ.
+#COQ H
+T Hospital Patients Treated by Two Methods
+R Severity|Method A: recovered / treated|Method B: recovered / treated
+R Mild cases|90 / 100|340 / 400
+R Severe cases|210 / 400|40 / 100
+P Of all the patients in a study, 60% of those treated by Method A recovered, compared with 76% of those treated by Method B. A physician argues that this comparison is unfair to Method A, which was used mostly for the sickest patients. When patients are compared with others whose cases were equally severe, she notes, Method A does better: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ it was followed by recovery in 90 of 100 mild cases and 210 of 400 severe ones, as against 340 of 400 and 40 of 100 for Method B.
+- it was followed by recovery in 300 of the 500 patients who were treated by it, as against 380 of the 500 patients who were treated by Method B. || Đây chính là so sánh gộp mà bà cho là không công bằng.
+- it was used for 400 of the 500 severe cases in the study, whereas Method B was used for 400 of the 500 cases that were classified as being mild. || Giải thích vì sao so sánh lệch, nhưng chưa cho thấy A tốt hơn.
+- it was followed by recovery in 90 of 100 mild cases but in only 210 of the 400 severe ones, a rate of recovery that was a good deal lower. || Chỉ so A với chính nó.
+E Trong cùng mức độ: nhẹ 90% so với 85%; nặng 52,5% so với 40%. A hơn ở cả hai nhóm (nghịch lý Simpson).
+#INF H
+P Before the 1850s, sailors in the navy were given lemon juice to prevent scurvy, and the disease all but disappeared. The navy then switched to limes, which were cheaper. No outbreak followed, and the change was judged a success. We now know that lime juice, as the navy prepared it, contained almost none of the vitamin that prevents scurvy. But by the 1850s steamships had shortened voyages so much that sailors rarely went without fresh food for long enough to fall ill. The success of the limes was therefore ______
++ an illusion produced by a change that had nothing to do with them.
+- a discovery that the navy failed to share with sailors elsewhere. || Không có thành công thật để chia sẻ.
+- a consequence of the care with which the juice was then prepared. || Cách chế biến làm MẤT vitamin.
+- a sign that scurvy had been caused by something in lemon juice. || Nước chanh vàng ngừa bệnh.
+E Không có dịch là nhờ tàu hơi nước đi nhanh, có đồ tươi, không phải nhờ chanh xanh.
+#INF X
+P Two manuscripts preserve a medieval chronicle. In Manuscript A, the entry for 1187 breaks off with the words "and the king wept." Manuscript B, which its scribe says he copied in haste, has at the same place "and the king swept," which makes no sense. A third text, a Latin translation older than either manuscript, reads "and the king slept." In the chronicle's language, as in English, the three verbs differ by a single letter, and scribes working quickly are known to drop or alter letters but almost never to turn a sensible word into a nonsensical one on purpose. If B was copied directly from a manuscript that read as the translator's did, then the reading "swept" ______
++ is easily explained as a slip in a single letter of "slept."
+- shows that the scribe of B had also consulted Manuscript A. || Không cần A: từ "slept" sai một chữ cũng ra "swept".
+- must have stood in the chronicle as its author first wrote it. || "Swept" vô nghĩa ở đây.
+- proves that the translator had misread the word for "wept." || Giả thiết chỉ nói B chép từ bản có "slept"; không chứng minh người dịch sai.
+E Nếu bản gốc của B ghi "slept" thì chỉ cần nhầm l thành w là ra "swept"; đó là lỗi chép vội điển hình.
+#BOU M
+P In the 1920s, astronomer Cecilia Payne concluded that stars are made mostly of ______ her adviser persuaded her to call the result "almost certainly not real," and four years later published the same conclusion himself.
++ hydrogen;
+- hydrogen, || Comma splice.
+- hydrogen || Hai câu dính liền.
+- hydrogen, that || Mệnh đề that không nối được ở đây.
+E Hai mệnh đề độc lập: chấm phẩy.
+#BOU H
+P The playwright revised the last scene eleven times, and each version, she ______ was an attempt to avoid writing the one that she knew was coming.
++ admitted,
+- admitted || Phần chèn "she admitted" cần phẩy đóng.
+- admitted; || Chấm phẩy cắt chủ ngữ khỏi động từ was.
+- admitted that || Biến "each version" thành cụm lơ lửng: "each version, she admitted that was".
+E "She admitted" là phần chèn giữa chủ ngữ each version và động từ was: cặp phẩy.
+#BOU H
+P A note in the margin of the script asks whoever takes over the part of the ______ the last speech while looking at an empty chair and never at the audience.
++ messenger to deliver
+- messenger, to deliver || Phẩy cắt tân ngữ khỏi "to deliver" trong cấu trúc ask someone to do.
+- messenger; to deliver || Sau chấm phẩy không phải mệnh đề độc lập.
+- messenger: to deliver || Hai chấm cắt đôi cấu trúc ask someone to do.
+E Ask + (whoever takes over the part of the messenger) + to deliver: tân ngữ dài nhưng không có dấu câu.
+#BOU H
+P Three cities submitted bids to host the ______ Lyon, which had hosted it twice; Osaka, which had never applied before; and Quito, whose bid arrived a day late.
++ festival:
+- festival; || Chấm phẩy ngăn các mục, không mở danh sách.
+- festival, || Phẩy không mở được danh sách phức sau câu trọn nghĩa.
+- festival, including || Including không đi với danh sách đầy đủ cả ba và thiếu dấu mở.
+E Câu trọn nghĩa + hai chấm + danh sách ngăn bằng chấm phẩy.
+#FSS H
+P That the two poems were written by the same hand, a view that was once dismissed and that several scholars have lately revived, ______ still far from certain.
++ is
+- are || Chủ ngữ là cả mệnh đề "That the two poems were written...", tính là số ít.
+- were || Số nhiều và sai thì.
+- being || Không phải động từ chia.
+E Mệnh đề danh từ làm chủ ngữ: động từ số ít is.
+#FSS H
+P She has been called difficult, though never by the musicians who have worked with her. The conductor would sooner cancel the performance than ______ it without the rehearsal that she had been promised.
++ give
+- giving || Would sooner A than B: hai động từ nguyên mẫu song song.
+- to give || Không song song với cancel.
+- gave || Sai dạng.
+E Would sooner cancel ... than give: song song nguyên mẫu không to.
+#FSS H
+P The surgeon, whose hands had begun to tremble, trained her assistants so thoroughly that by the time she retired, they ______ operations that she herself had once thought impossible.
++ had been performing
+- perform || Hiện tại: sai với "retired".
+- have been performing || Hiện tại hoàn thành không đi với mốc quá khứ.
+- will have performed || Tương lai hoàn thành: sai.
+E "By the time she retired": việc đã diễn ra trước mốc quá khứ: quá khứ hoàn thành (tiếp diễn).
+#TRA H
+P The committee's report runs to nine hundred pages. It lists every meeting, names every witness, and reprints every letter. ______ on the question that the committee had been appointed to answer, it is silent.
++ Curiously,
+- Accordingly, || Đầy đủ không dẫn tới im lặng về câu hỏi chính.
+- Likewise, || Hai ý trái nhau.
+- For example, || Không phải ví dụ của sự đầy đủ.
+E Chi tiết mọi thứ mà bỏ câu hỏi chính: lạ thay, Curiously.
+#TRA H
+P To the untrained ear, the two bird calls are indistinguishable. Played back at a quarter of their speed, they prove to be quite unlike: one rises, the other falls. The birds themselves, ______ need no such help. Each ignores the other's call completely.
++ of course,
+- in contrast to this, || Đã có sự so sánh người và chim trong "themselves"; cụm này thừa và không diễn tả ý "đương nhiên".
+- therefore, || Việc phát chậm không phải nguyên nhân chim phân biệt được.
+- for instance, || Chim không phải ví dụ của tai người chưa luyện.
+E Điều hiển nhiên: chim nghe tiếng đồng loại thì phân biệt được ngay: of course.
+#TRA H
+P Museums used to clean ancient bronzes until they shone. The practice pleased visitors but destroyed the layer of corrosion in which traces of cloth, wood, and even fingerprints are sometimes preserved. ______ curators today would rather explain a green statue than display a bright one.
++ Hence
+- Nonetheless || Sự mất dấu vết là LÝ DO, không phải trở ngại.
+- Meanwhile || Không phải cùng lúc.
+- Specifically || Câu sau không chi tiết hóa câu trước.
+E Đánh bóng làm mất dấu vết, VÌ VẬY người phụ trách ngày nay để nguyên lớp xanh.
+#SYN H
+N Raga is the melodic framework used in Indian classical music.
+N A raga gives a performer a set of notes and characteristic phrases.
+N Performers improvise within a raga, sometimes for more than an hour.
+N In European classical music, a performer usually plays notes that a composer has written down.
+N Many ragas are associated with a particular time of day or season.
+Q The student wants to contrast a performer's role in Indian and European classical music for an audience already familiar with ragas. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Whereas a performer in the European tradition usually plays notes that a composer has written down, a performer of a raga improvises, sometimes for more than an hour.
+- A raga, the melodic framework used in Indian classical music, gives a performer a set of notes and characteristic phrases within which to improvise. || Giải thích điều người nghe đã biết, thiếu phía châu Âu.
+- In European classical music, a performer usually plays what a composer has written, but many ragas are associated with a particular time of day or season. || Vế sau không nói về vai trò người biểu diễn.
+- Raga, the melodic framework used in Indian classical music, asks something of a performer that is different from what European classical music usually asks. || Nói "khác" mà không nói khác thế nào, lại định nghĩa thừa.
+E Người nghe đã biết raga: không cần định nghĩa; nêu thẳng vai trò: ứng tấu và chơi theo bản viết.
+#SYN H
+N Sociologist Mark Granovetter studied how people in one city found their jobs.
+N His paper on the subject was published in 1973.
+N Many people had heard of their jobs through someone they knew.
+N Most often, that person was an acquaintance and not a close friend.
+N Granovetter reasoned that close friends tend to know the same things that we know.
+N Acquaintances move in other circles and so hear of other opportunities.
+Q The student wants to present Granovetter's explanation for his finding. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Acquaintances are more useful than close friends to people seeking jobs, Granovetter reasoned, because they move in other circles and hear of other opportunities.
+- Granovetter found that many people in one city had heard of their jobs through someone they knew and that this person was most often an acquaintance. || Chỉ có phát hiện, chưa có lời giải thích.
+- In a paper published in 1973, Granovetter, a sociologist, reported on a study in which he had asked how people in one city had found the jobs that they held. || Giới thiệu nghiên cứu.
+- Close friends tend to know the same things that we know, and yet Granovetter found that many people had heard of their jobs through a person whom they knew. || "And yet" nối sai logic, không nói về người quen.
+E "Explanation": VÌ người quen sống ở vòng khác nên biết cơ hội khác.

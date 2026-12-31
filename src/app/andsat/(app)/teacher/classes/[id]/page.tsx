@@ -8,7 +8,7 @@ import PickStudents from "@/components/andsat/PickStudents";
 import VForm from "@/components/andsat/VForm";
 import { NeedsUpdate, questionLine } from "@/components/andsat/bits";
 import { daysAgo, lastVi, latestScore, membersOf, progressOf, resultsOf, timeVi, week } from "@/lib/andsat/data";
-import { Content, Eng, readItem, SKILLS, skillName, type Mistake } from "@/lib/andsat/engine";
+import { BOOKS, Content, Eng, LONG, readItem, SKILLS, skillName, type Mistake } from "@/lib/andsat/engine";
 import { A } from "@/lib/andsat/site";
 import { studentCandidates } from "@/lib/class-roster";
 import { DSAT_COURSES } from "@/lib/class-course";
@@ -62,7 +62,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const domains = new Map<string, { id: string; name: string; vi: string }[]>();
   for (const [s, v] of Object.entries(SKILLS)) domains.set(v[1], [...(domains.get(v[1]) ?? []), { id: s, name: v[2], vi: v[3] }]);
   const mocks = Eng.mocks().map((t) => t.slice(1));
-  const tests = [...mocks.map((n) => `full:${n}`), ...mocks.map((n) => `rw:${n}`), ...Array.from({ length: 20 }, (_, i) => `math:${i + 1}`)].flatMap((v) => { const x = readItem(v); return x ? [{ value: v, label: x.text }] : []; });
+  const tests = [...mocks.map((n) => `full:${n}`), ...mocks.map((n) => `rw:${n}`), ...Array.from({ length: 20 }, (_, i) => `math:${i + 1}`), ...LONG.map((x) => `long:${x.k}`)].flatMap((v) => { const x = readItem(v); return x ? [{ value: v, label: x.text }] : []; });
   const cell = (t: Task, s: Sub | undefined) => (!s ? null : t.max_score === 10 ? `${s.score ?? 0}/10` : `${s.score ?? 0}`);
 
   return (
@@ -135,7 +135,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
         {manage && (
           <section id="giao-bai" className="scroll-mt-24">
             <h2 className="h2 text-2xl">Giao bài</h2>
-            <div className="card mt-4"><AssignForm action={assignDsat.bind(null, id)} courseName={DSAT_COURSES[course]} weeks={weeks} nextWeek={nextWeek} skills={[...domains].map(([domain, list]) => ({ domain, list }))} tests={tests} weak={weak} /></div>
+            <div className="card mt-4"><AssignForm action={assignDsat.bind(null, id)} courseName={DSAT_COURSES[course]} weeks={weeks} nextWeek={nextWeek} skills={[...domains].map(([domain, list]) => ({ domain, list }))} tests={tests} books={BOOKS} weak={weak} /></div>
           </section>
         )}
 

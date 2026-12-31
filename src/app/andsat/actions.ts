@@ -6,7 +6,8 @@ import { addStudentNote } from "@/app/teacher/ielts-actions";
 import { joinClass } from "@/app/student/actions";
 import { emailWork } from "@/lib/andsat/send-work";
 import { classDsat } from "@/lib/andsat/site";
-import { Content, Eng, readItem, SKILLS, skillName } from "@/lib/andsat/engine";
+import { BOOKS, Content, Eng, readItem, SKILLS, skillName } from "@/lib/andsat/engine";
+import { SITE } from "@/lib/mail";
 import { canManage, classRole } from "@/lib/class-access";
 import { isDsat } from "@/lib/class-course";
 import { fromVn } from "@/lib/schedule";
@@ -97,7 +98,13 @@ export async function assignDsat(classId: string, _prev: VState, f: FormData): P
   const d = str(f, "due_date");
   const due = d ? fromVn(d, str(f, "due_time") || "21:00") : null;
   if (d && !due) return { error: "Hạn nộp chưa đúng." };
-  const note = str(f, "note");
+  let note = str(f, "note");
+  const chapter = str(f, "chapter");
+  if (chapter) {
+    const b = BOOKS.find((x) => x.chapters.some((c) => c.value === chapter)), ch = b?.chapters.find((c) => c.value === chapter);
+    if (!b || !ch) return { error: "Hãy chọn lại chương sách." };
+    note = `${note ? `${note}\n\n` : ""}Đọc trước: ${b.name}, chương ${Number(chapter.split("-")[1])}: ${ch.name}\n${SITE}/andsat/index.html#sach-${chapter}`;
+  }
   const mode = str(f, "mode");
   const tasks: NewTask[] = [];
   if (mode === "week") {

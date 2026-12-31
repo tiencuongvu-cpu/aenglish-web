@@ -1,0 +1,409 @@
+#LE1 X
+Q $a(x - 4) + b(x + 2) = 7x - 10$\nIn the given equation, $a$ and $b$ are constants. The equation is true for all values of $x$. What is the value of $ab$?
++ $12$
+- $7$ || Đây là $a + b$, hệ số của $x$.
+- $4$ || Đây là $a$.
+- $3$ || Đây là $b$.
+S Đúng với mọi $x$ thì so hệ số: $a + b = 7$ và $-4a + 2b = -10$.
+S Chia phương trình hai cho 2: $-2a + b = -5$. Trừ khỏi phương trình một: $3a = 12$, nên $a = 4$.
+S $b = 3$, nên $ab = 12$.
+K Một phương trình, hai ẩn, nhưng "for all values of $x$" cho **hai** điều kiện. Hoặc chọn $x$ làm mất một ẩn.
+D Gõ x + y = 7 và -4x + 2y = -10, đọc giao điểm (4, 3).
+I Chọn $x = 4$: $6b = 18$. Chọn $x = -2$: $-6a = -24$. Ra $a$, $b$ trong hai dòng.
+V [5,-3,11].every(x=>4*(x-4)+3*(x+2)===7*x-10)&&(12)===12
+#LE1 X
+Q A cyclist plans to ride a certain route. If the cyclist rides at an average speed of 12 miles per hour, the ride will end exactly on time. If the cyclist rides at an average speed of 10 miles per hour, the ride will end 15 minutes late. At what average speed, in miles per hour, must the cyclist ride for the ride to end 15 minutes early?
++ $15$
+- $14$ || Cộng thêm 2 vì chậm hơn 2 thì trễ 15 phút; thời gian không thay đổi đều theo tốc độ.
+- $12.5$ || Tốc độ này chỉ giúp về sớm 3 phút: $15 \div 12.5 = 1.2$ giờ.
+- $20$ || Bớt 30 phút khỏi thời gian dự định thay vì 15 phút: $15 \div 0.75$.
+S Gọi quãng đường là $d$: $\frac{d}{10} - \frac{d}{12} = \frac{1}{4}$ giờ.
+S $\frac{d}{60} = \frac{1}{4}$, nên $d = 15$ dặm. Thời gian dự định: $15 \div 12 = 1.25$ giờ.
+S Muốn sớm 15 phút: đi trong 1 giờ, tốc độ $15 \div 1 = 15$.
+K Thứ không đổi là **quãng đường**. Tìm nó trước, rồi mới trả lời câu hỏi về tốc độ.
+D Gõ x/10 - x/12 = 1/4 để được quãng đường.
+I Ba thời gian 1.5, 1.25 và 1 giờ cách đều nhau, còn ba tốc độ 10, 12, 15 thì không.
+V 15/10-15/12===.25&&15/15===15/12-.25
+#LE1 X
+Q $\frac{kx - 3}{2} = 5x - \frac{3 - x}{2}$\nIn the given equation, $k$ is a constant and $k \ne 11$. Which statement about the equation is true?
++ It has exactly one solution, $x = 0$.
+- It has no solution. || Vô nghiệm cần hệ số của $x$ bằng nhau; ở đây $k \ne 11$ nên hai hệ số khác nhau.
+- It has infinitely many solutions. || Chỉ xảy ra khi $k = 11$, mà đề đã loại.
+- It has exactly one solution, $x = \frac{6}{k - 11}$. || Sai dấu khi khử mẫu: $-(3 - x) = -3 + x$, nên hằng số hai vế bằng nhau.
+S Nhân hai vế với 2: $kx - 3 = 10x - (3 - x) = 11x - 3$.
+S Cộng 3: $kx = 11x$, tức là $(k - 11)x = 0$.
+S $k \ne 11$ nên $x = 0$, và đây là nghiệm duy nhất.
+K $x = 0$ là một nghiệm thật sự, khác hẳn "no solution". Đề cực khó hay chơi đúng chỗ này.
+D Vẽ hai vế với thanh trượt k: hai đường luôn cắt nhau tại x = 0.
+I Hằng số hai vế giống nhau thì $x = 0$ luôn thỏa.
+V [2,7,-5].every(k=>(k*0-3)/2===5*0-(3-0)/2)
+#LE1 X
+Q A container holds 600 grams of a solution that is 8% salt by mass. After some of the water evaporates, 40 grams of pure salt is added to the container. The resulting solution is 22% salt by mass. How many grams of water evaporated?
+A 240
+- 200 || Lấy $600 - 400$, quên rằng 40 gam muối cũng làm tăng khối lượng.
+- 400 || Đây là khối lượng dung dịch lúc cuối.
+S Muối ban đầu: $0.08 \cdot 600 = 48$ gam. Nước bay hơi không mang muối đi. Sau khi thêm: $48 + 40 = 88$ gam.
+S 88 gam là 22%, nên dung dịch cuối nặng $88 \div 0.22 = 400$ gam.
+S $600 - w + 40 = 400$, nên $w = 240$.
+K Theo dõi **muối** trước, vì muối chỉ thay đổi một lần. Khối lượng tổng thay đổi hai lần.
+D Gõ 88/(640 - x) = .22.
+I Hai thay đổi ngược chiều: bay hơi thì trừ, thêm muối thì cộng.
+V 88/(640-A)===.22
+#LE2 X
+Q In the $xy$-plane, a line passes through the point $(2, 5)$ and has a positive $x$-intercept and a positive $y$-intercept. The triangle bounded by the line, the $x$-axis, and the $y$-axis has an area of 20 square units. What is the slope of the line?
++ $-\frac{5}{2}$
+- $-\frac{2}{5}$ || Lật ngược: hệ số góc là đoạn chắn $y$ chia cho đoạn chắn $x$.
+- $\frac{5}{2}$ || Hai đoạn chắn cùng dương thì đường phải đi xuống.
+- $-10$ || Lấy tung độ gốc 10 làm độ lớn của hệ số góc.
+S Gọi hai đoạn chắn là $p$ và $q$: $\frac{pq}{2} = 20$, nên $pq = 40$.
+S Đi qua $(2, 5)$: $\frac{2}{p} + \frac{5}{q} = 1$, tức là $2q + 5p = pq = 40$.
+S Thay $q = \frac{40}{p}$: $5p^2 - 40p + 80 = 0$, tức là $5(p - 4)^2 = 0$. Vậy $p = 4$, $q = 10$.
+S Hệ số góc: $-\frac{10}{4} = -\frac{5}{2}$.
+K Diện tích nói về hai đoạn chắn, nên viết đường thẳng theo hai đoạn chắn: $\frac{x}{p} + \frac{y}{q} = 1$.
+D Vẽ y - 5 = m(x - 2) với thanh trượt m, đọc hai giao điểm; hoặc thử từng đáp án rồi tính diện tích.
+I Thử đáp án rất nhanh: hệ số góc $-\frac{5}{2}$ cho $y = -\frac{5}{2}x + 10$, đoạn chắn 4 và 10, diện tích 20.
+V 2/4+5/10===1&&4*10/2===20
+#LE2 X
+Q In the $xy$-plane, the lines with equations $ax + 4y = 20$ and $3x - by = 6$, where $a$ and $b$ are constants, are perpendicular. The line with equation $3x - by = 6$ passes through the point $(6, 2)$. What is the value of $a + b$?
++ $14$
+- $8$ || Đây là $a$.
+- $4$ || Lấy hai đường song song: hệ số góc $\frac{1}{2}$ cho $a = -2$.
+- $6$ || Đây là $b$.
+S Thay $(6, 2)$: $18 - 2b = 6$, nên $b = 6$.
+S Đường $3x - 6y = 6$ có hệ số góc $\frac{3}{6} = \frac{1}{2}$. Đường kia có hệ số góc $-2$.
+S $-\frac{a}{4} = -2$, nên $a = 8$. Tổng: $8 + 6 = 14$.
+K Hai tham số, hai điều kiện. Bắt đầu từ điều kiện chỉ chứa **một** tham số.
+D Vẽ 3x - 6y = 6 và ax + 4y = 20 với thanh trượt a; nhìn tích hai hệ số góc bằng -1.
+I Với $Ax + By = C$ và $Dx + Ey = F$: vuông góc khi $AD + BE = 0$. Ở đây $3a - 4b = 0$.
+V 3*6-6*2===6&&3*8+4*(-6)===0&&(14)===14
+#LE2 X
+Q In the $xy$-plane, line $p$ has a $y$-intercept of $(0, 16)$. For every increase of 6 in the value of $x$ along line $p$, the value of $y$ decreases by 4. A triangle is bounded by line $p$, the line with equation $y = 2x$, and the $y$-axis. What is the area, in square units, of the triangle?
++ $48$
+- $36$ || Lấy đáy là 12 (tung độ của giao điểm); cạnh nằm trên trục $y$ dài 16.
+- $96$ || Quên hệ số $\frac{1}{2}$ trong diện tích tam giác.
+- $192$ || Dùng giao điểm của đường $p$ với trục $x$, tại $x = 24$; tam giác này không có cạnh trên trục $x$.
+S Hệ số góc: $\frac{-4}{6} = -\frac{2}{3}$, nên đường $p$ là $y = -\frac{2}{3}x + 16$.
+S Cắt $y = 2x$: $2x = -\frac{2}{3}x + 16$, nên $\frac{8}{3}x = 16$ và $x = 6$. Giao điểm $(6, 12)$.
+S Ba đỉnh: $(0, 0)$, $(0, 16)$, $(6, 12)$. Lấy đáy trên trục $y$: dài 16, chiều cao là hoành độ 6.
+S Diện tích: $\frac{1}{2}(16)(6) = 48$.
+K Tìm ba đỉnh trước: mỗi đỉnh là giao của hai cạnh. Rồi chọn đáy nằm trên trục để chiều cao đọc được ngay.
+D Vẽ y = -2x/3 + 16 và y = 2x, bấm giao điểm (6, 12).
+I Từ $(0, 16)$ sang phải 6, xuống 4 là tới đúng $(6, 12)$: thử bước nhảy đề cho trước khi giải.
+V 2*6===16-4&&.5*16*6===48
+#LE2 X
+Q In the $xy$-plane, line $\ell$ is translated 4 units to the left and then 3 units down. The resulting line is the same as line $\ell$. What is the slope of line $\ell$?
++ $\frac{3}{4}$
+- $-\frac{3}{4}$ || Sang **trái** và xuống **dưới** là đi ngược dọc theo một đường đi lên, nên hệ số góc dương.
+- $\frac{4}{3}$ || Lật ngược: thay đổi của $y$ phải ở trên tử.
+- $-\frac{4}{3}$ || Vừa lật ngược vừa sai dấu.
+S Mỗi điểm $(x, y)$ của $\ell$ dời tới $(x - 4, y - 3)$, và điểm này vẫn nằm trên $\ell$.
+S Hai điểm trên cùng một đường: hệ số góc là $\frac{-3}{-4} = \frac{3}{4}$.
+K "Same line" nghĩa là phép dịch trượt đường thẳng **dọc theo chính nó**. Vậy hướng dịch chính là hướng của đường.
+D Vẽ y = mx và y = m(x + 4) - 3 với thanh trượt m, kéo tới khi trùng khít.
+I Bằng đại số: $m(x + 4) + c - 3 = mx + c$ cho $4m = 3$.
+V 4*(3/4)-3===0
+#LF X
+Q For the linear function $f$, $f(x + 3) - f(x) = 12$ for all values of $x$. If $f(k) = 10$ and $f(2k) = 34$, where $k$ is a constant, what is the value of $f(0)$?
+A -14
+- 6 || Đây là $k$.
+- -62 || Lấy $10 - 12 \cdot 6$: 12 là mức tăng của **3** đơn vị $x$, không phải hệ số góc.
+S $x$ tăng 3 thì $f$ tăng 12: hệ số góc là 4.
+S Từ $k$ đến $2k$ là $k$ đơn vị: $4k = 34 - 10 = 24$, nên $k = 6$.
+S $f(0) = 10 - 4(6) = -14$.
+K Từ 0 đến $k$ cũng dài bằng từ $k$ đến $2k$. Vậy $f$ tăng hai lần như nhau, không cần biết $k$.
+D Gõ f(x) = 4x + b, rồi tìm k và b từ 4k + b = 10, 8k + b = 34.
+I Cách một dòng: $f(0) = 2f(k) - f(2k) = 20 - 34 = -14$.
+V 4*6+A===10&&4*12+A===34
+#LF X
+Q The functions $f$ and $g$ are linear. The function $g$ is defined by $g(x) = 2x + 3$, and $f(g(x)) = 6x + 11$ for all values of $x$. What is the value of $f(5)$?
++ $17$
+- $41$ || Thay $x = 5$ vào $6x + 11$: đó là $f(g(5))$, không phải $f(5)$.
+- $13$ || Đây là $g(5)$.
+- $26$ || Lấy $f(x) = 3x + 11$: hằng số 11 còn chứa phần do số 3 của $g$ tạo ra.
+S Cần đầu vào của $f$ bằng 5: $2x + 3 = 5$, nên $x = 1$.
+S $f(5) = f(g(1)) = 6(1) + 11 = 17$.
+K Đừng tìm công thức của $f$. Hỏi: "$x$ nào làm $g(x)$ bằng 5?".
+D Gõ f(x) = 3x + 2 và g(x) = 2x + 3, kiểm tra f(g(x)) trùng 6x + 11.
+I Tìm công thức cũng được: $6x + 11 = 3(2x + 3) + 2$, nên $f(x) = 3x + 2$.
+V 3*(2*7+3)+2===6*7+11&&3*5+2===17
+#LF X
+Q On a temperature scale called the W scale, water freezes at 30 degrees and boils at 180 degrees. On the Celsius scale, water freezes at 0 degrees and boils at 100 degrees. The relationship between the two scales is linear. At what temperature do the two scales show the same number of degrees?
++ $-60$
+- $-20$ || Đây là nhiệt độ Celsius khi thang W chỉ 0.
+- $60$ || Sai dấu khi chuyển vế: $1.5C + 30 = C$ cho $0.5C = -30$.
+- $30$ || Đây là số chỉ trên thang W khi nước đóng băng.
+S 100 độ C ứng với $180 - 30 = 150$ độ W: hệ số góc $1.5$. Vậy $W = 1.5C + 30$.
+S Hai thang chỉ cùng một số: $C = 1.5C + 30$.
+S $-0.5C = 30$, nên $C = -60$.
+K "Same number" nghĩa là đầu ra bằng đầu vào. Đó là giao điểm với đường $y = x$.
+D Vẽ y = 1.5x + 30 và y = x, bấm giao điểm.
+I Ở 0 độ C, thang W đang hơn 30. Mỗi độ giảm, khoảng cách rút 0.5. Cần giảm 60 độ.
+V 1.5*(-60)+30===-60
+#LF X
+Q In the $xy$-plane, the graph of the linear function $f$ passes through the points $(0, 20)$, $(t, 3t)$, and $(3t, t)$, where $t$ is a constant and $t \ne 0$. What is the value of $f(8)$?
++ $12$
+- $28$ || Lấy hệ số góc là $+1$: $t - 3t$ là số âm.
+- $5$ || Đây là $t$.
+- $15$ || Đây là $f(5)$, tung độ của điểm $(t, 3t)$.
+S Hệ số góc từ hai điểm chứa $t$: $\frac{t - 3t}{3t - t} = \frac{-2t}{2t} = -1$.
+S Tung độ gốc là 20, nên $f(x) = -x + 20$.
+S $f(8) = 12$.
+K Hai điểm chứa cùng một tham số: tính hệ số góc trước, tham số thường tự triệt tiêu.
+D Vẽ y = 20 - x và kiểm tra điểm (5, 15), (15, 5).
+I Ở cả hai điểm, tổng hai tọa độ là $4t$. Vậy đường có dạng $x + y = $ hằng số, và hằng số đó là 20.
+V 20-5===15&&20-15===5&&20-8===(12)
+#SYS X
+Q $(k - 2)x + 3y = 6$\n$8x + ky = 12$\nIn the given system of equations, $k$ is a constant. The system has no solution. What is the value of $k$?
++ $-4$
+- $6$ || Với $k = 6$ hai phương trình là $4x + 3y = 6$ và $8x + 6y = 12$: cùng một đường, vô số nghiệm.
+- $4$ || Sai dấu khi phân tích: $(k - 6)(k + 4) = 0$ cho $k = -4$.
+- $-6$ || Sai dấu khi phân tích: $k = 6$ mới là nghiệm, và nó cho vô số nghiệm.
+S Hai đường cùng hướng: $(k - 2) \cdot k = 3 \cdot 8$.
+S $k^2 - 2k - 24 = 0$, tức là $(k - 6)(k + 4) = 0$: $k = 6$ hoặc $k = -4$.
+S $k = 6$: phương trình hai gấp đôi phương trình một, kể cả hằng số, nên vô số nghiệm.
+S $k = -4$: $-6x + 3y = 6$ và $8x - 4y = 12$, tức là $y = 2x + 2$ và $y = 2x - 3$: song song, vô nghiệm.
+K Tham số nằm ở hai chỗ nên ra **hai** giá trị. Mỗi giá trị phải được thử lại với hằng số.
+D Vẽ hai đường với thanh trượt k, thử k = 6 và k = -4.
+I Câu có hai ứng viên thì luôn có một ứng viên là bẫy "vô số nghiệm".
+V (-4-2)*-4===24&&6*-4!==12*3
+#SYS X
+Q A theater sold a total of 100 tickets for a show for a total of ¤812. Adult tickets cost ¤12 each, student tickets cost ¤8 each, and child tickets cost ¤5 each. The number of student tickets sold was twice the number of adult tickets sold. How many child tickets were sold?
++ $28$
+- $24$ || Đây là số vé người lớn.
+- $48$ || Đây là số vé học sinh.
+- $52$ || Lấy $100 - 48$: trừ vé học sinh mà quên vé người lớn.
+S Gọi $a$ là số vé người lớn: có $2a$ vé học sinh và $100 - 3a$ vé trẻ em.
+S $12a + 8(2a) + 5(100 - 3a) = 812$.
+S $13a + 500 = 812$, nên $a = 24$. Vé trẻ em: $100 - 72 = 28$.
+K Ba ẩn nhưng có quan hệ gấp đôi, nên chỉ cần **một** ẩn. Đặt ẩn cho số nhỏ nhất trong quan hệ đó.
+D Gõ 12x + 16x + 5(100 - 3x) = 812, rồi tính 100 - 3x.
+I Gom "một bộ" gồm 1 vé người lớn và 2 vé học sinh: 3 vé, 28 đô. Nếu cả 100 vé là trẻ em: 500 đô. Mỗi bộ thêm $28 - 15 = 13$ đô.
+V 12*24+8*48+5*(28)===812&&24+48+(28)===100
+#SYS X
+Q $2x + 3y = 7k$\n$x - y = k$\nIn the given system of equations, $k$ is a positive constant. The solution to the system is $(x, y)$, and $xy = 32$. What is the value of $k$?
++ $4$
+- $8$ || Đây là $x$, bằng $2k$.
+- $16$ || Đây là $k^2$, chưa lấy căn.
+- $4\sqrt{2}$ || Coi $x = y = k$: nghiệm đúng là $x = 2k$ và $y = k$.
+S Từ phương trình hai: $x = y + k$. Thay vào: $2(y + k) + 3y = 7k$.
+S $5y = 5k$, nên $y = k$ và $x = 2k$.
+S $xy = 2k^2 = 32$, nên $k^2 = 16$ và $k = 4$.
+K Giải hệ theo $k$ như thể $k$ là một con số. Điều kiện $xy = 32$ để dành cho bước cuối.
+D Vẽ hai đường với thanh trượt k, kéo tới khi tích hai tọa độ giao điểm bằng 32.
+I Thử đáp án: $k = 4$ cho $x = 8$, $y = 4$, tích 32.
+V 2*8+3*4===28&&8-4===4&&8*4===32
+#SYS X
+Q When 4 is added to both the numerator and the denominator of a fraction, the resulting fraction is equal to $\frac{2}{3}$. When 1 is subtracted from both the numerator and the denominator of the original fraction, the resulting fraction is equal to $\frac{1}{2}$. What is the denominator of the original fraction?
+A 11
+- 6 || Đây là tử số.
+- 15 || Đây là mẫu số **sau khi** cộng 4.
+S Gọi phân số là $\frac{n}{d}$: $3(n + 4) = 2(d + 4)$ và $2(n - 1) = d - 1$.
+S Từ phương trình hai: $d = 2n - 1$. Thay vào: $3n + 12 = 2(2n + 3) = 4n + 6$.
+S $n = 6$, nên $d = 11$. Kiểm tra: $\frac{10}{15} = \frac{2}{3}$ và $\frac{5}{10} = \frac{1}{2}$.
+K Mỗi câu văn là một phương trình. Nhân chéo ngay để bỏ phân số.
+D Gõ 3(x + 4) = 2(y + 4) và 2(x - 1) = y - 1, đọc tung độ giao điểm.
+I Hiệu mẫu trừ tử không đổi khi cộng cùng một số. Ở $\frac{1}{2}$ và $\frac{2}{3}$, hiệu đó đều là 5.
+V 10/15===2/3&&(6-1)/(A-1)===.5&&(6+4)/(A+4)===2/3
+#INQ X
+Q $y > 2x + a$\n$y < -x + b$\nIn the given system of inequalities, $a$ and $b$ are constants. The point $(3, 4)$ is a solution to the system in the $xy$-plane. Which of the following must be true?
++ $a < -2$ and $b > 7$
+- $a > -2$ and $b > 7$ || Sai chiều ở $a$: $4 > 6 + a$ cho $a < -2$.
+- $a < -2$ and $b < 7$ || Sai chiều ở $b$: $4 < -3 + b$ cho $b > 7$.
+- $a < 10$ and $b > 1$ || Chuyển vế sai dấu ở cả hai: phải là $4 - 6$ và $4 + 3$.
+S Thay $(3, 4)$ vào bất phương trình một: $4 > 6 + a$, nên $a < -2$.
+S Thay vào bất phương trình hai: $4 < -3 + b$, nên $b > 7$.
+K Biết một nghiệm thì thay vào như thường. Ẩn bây giờ là $a$ và $b$.
+D Vẽ hệ với hai thanh trượt a, b và chấm điểm (3, 4), xem khi nào điểm nằm trong vùng chung.
+I Đọc $4 > 6 + a$ từ phải sang trái: $6 + a$ **nhỏ hơn** 4.
+V 4>6-3&&4<-3+8&&!(4>6-1)&&!(4<-3+6)
+#INQ X
+Q A truck can carry boxes with a total weight of at most 2,400 pounds. Each small box weighs 45 pounds, and each large box weighs 70 pounds. The truck must carry at least 40 boxes, and the number of small boxes must be at least twice the number of large boxes. What is the greatest number of large boxes the truck can carry?
++ $15$
+- $13$ || Cho tổng đúng 40 thùng: $40 \div 3$. Đề nói **ít nhất** 40, nên tổng được phép lớn hơn.
+- $24$ || Chỉ dùng tải trọng và 40 thùng, bỏ quên điều kiện gấp đôi.
+- $34$ || Chỉ chở thùng lớn: $2400 \div 70$.
+S Gọi $L$ và $S$ là số thùng lớn và nhỏ: $70L + 45S \le 2400$, $S \ge 2L$, $L + S \ge 40$.
+S Muốn $L$ lớn nhất thì $S$ nhỏ nhất: $S = 2L$. Khi đó $70L + 90L = 160L \le 2400$, nên $L \le 15$.
+S Kiểm tra điều kiện còn lại: $L = 15$, $S = 30$, tổng 45 thùng, đủ 40. Vậy đáp số là 15.
+K Ba điều kiện, nhưng thường chỉ **hai** điều kiện thật sự chặn. Tìm chúng rồi thử điều kiện thứ ba.
+D Vẽ cả ba bất phương trình, đọc hoành độ góc xa nhất bên phải.
+I Gom thành bộ: 1 thùng lớn và 2 thùng nhỏ nặng 160 pound. $2400 \div 160 = 15$ bộ.
+V 70*15+45*30===2400&&15+30>=40&&(70+90)*16>2400
+#INQ X
+Q $x > 2k - 5$\n$x < k + 4$\nIn the given system of inequalities, $k$ is an integer constant. Exactly 3 integer values of $x$ satisfy the system. What is the value of $k$?
+A 5
+- 6 || Lấy hiệu hai đầu mút bằng 3. Giữa hai số nguyên cách nhau 3 chỉ có 2 số nguyên.
+- 7 || Đếm cả hai đầu mút; hai dấu đều nghiêm ngặt nên không lấy đầu nào.
+S Hai đầu mút là số nguyên và không được lấy. Số các số nguyên nằm giữa: $(k + 4) - (2k - 5) - 1 = 8 - k$.
+S $8 - k = 3$, nên $k = 5$.
+S Kiểm tra: $5 < x < 9$ gồm 6, 7, 8.
+K Đếm số nguyên nằm **hẳn giữa** hai số nguyên: hiệu trừ 1. Thử với ví dụ nhỏ nếu không chắc.
+D Vẽ hai bất phương trình với thanh trượt k nguyên, đếm số nguyên trong vùng chung.
+I $k$ tăng 1 thì đầu trái tăng 2, đầu phải tăng 1: khoảng hẹp lại 1. Thử từ $k = 0$ có 8 số.
+V [...Array(60)].map((_,i)=>i-30).filter(x=>x>2*A-5&&x<A+4).length===3
+#INQ X
+Q If $-2 \le x \le 5$ and $-4 \le y \le 1$, what is the difference between the greatest possible value of $xy$ and the least possible value of $xy$?
++ $28$
+- $25$ || Lấy giá trị lớn nhất là $5 \cdot 1 = 5$; nhưng $(-2)(-4) = 8$ còn lớn hơn.
+- $12$ || Lấy $20 - 8$, bỏ dấu âm của giá trị nhỏ nhất: phải là $8 - (-20)$.
+- $10$ || Lấy $8 - (-2)$: bỏ sót tích nhỏ hơn là $5 \cdot (-4) = -20$.
+S Tích lớn nhất và nhỏ nhất nằm ở các đầu mút. Bốn tích: $(-2)(-4) = 8$, $(-2)(1) = -2$, $(5)(-4) = -20$, $(5)(1) = 5$.
+S Lớn nhất là 8, nhỏ nhất là $-20$. Hiệu: $8 - (-20) = 28$.
+K Có số âm thì "lớn nhân lớn" chưa chắc lớn nhất. Tính đủ **bốn** tích ở các góc.
+D Gõ bốn tích, hoặc gõ max(8, -2, -20, 5) - min(8, -2, -20, 5).
+I Âm nhân âm ra dương: luôn thử cặp hai số nhỏ nhất.
+V Math.max(8,-2,-20,5)-Math.min(8,-2,-20,5)===(28)
+#EQV X
+Q If $a + b = 7$ and $a^2 + b^2 = 29$, what is the value of $a^3 + b^3$?
++ $133$
+- $343$ || Đây là $(a + b)^3$, còn chứa các số hạng $3a^2b$ và $3ab^2$.
+- $203$ || Nhân $7 \cdot 29$: tích này còn thừa $ab(a + b)$.
+- $553$ || Sai dấu: phải **trừ** $3ab(a + b) = 210$ khỏi 343.
+S Bình phương tổng: $49 = 29 + 2ab$, nên $ab = 10$.
+S $(a + b)^3 = a^3 + b^3 + 3ab(a + b)$, tức là $343 = a^3 + b^3 + 3(10)(7)$.
+S $a^3 + b^3 = 343 - 210 = 133$.
+K Từ tổng và tổng bình phương luôn suy ra được **tích**. Có tổng và tích là có mọi thứ.
+D Gõ x + y = 7 và x^2 + y^2 = 29, lấy giao điểm (2, 5) rồi tính 2^3 + 5^3.
+I Đoán hai số: tổng 7, tích 10 là 2 và 5. $8 + 125 = 133$.
+V 2+5===7&&4+25===29&&8+125===133
+#EQV X
+Q $\frac{\sqrt[3]{x^2} \cdot x^a}{\sqrt{x}} = x^2$\nIn the given equation, $a$ is a constant, and the equation is true for all $x > 0$. What is the value of $a$?
++ $\frac{11}{6}$
+- $\frac{5}{6}$ || Cộng $\frac{1}{2}$ thay vì trừ: chia cho $\sqrt{x}$ là **trừ** số mũ.
+- $\frac{13}{6}$ || Đổi dấu cả hai: lấy $2 + \frac{2}{3} - \frac{1}{2}$.
+- $1$ || Viết $\sqrt[3]{x^2}$ thành $x^{\frac{3}{2}}$: bậc của căn phải ở **mẫu**.
+S Đổi căn ra số mũ: $\sqrt[3]{x^2} = x^{\frac{2}{3}}$ và $\sqrt{x} = x^{\frac{1}{2}}$.
+S So số mũ: $\frac{2}{3} + a - \frac{1}{2} = 2$.
+S $a = 2 - \frac{1}{6} = \frac{11}{6}$.
+K Đổi mọi căn thành số mũ phân số ngay từ đầu. Sau đó chỉ còn một phương trình bậc nhất.
+D Gõ 2/3 + x - 1/2 = 2.
+I Mẫu chung là 6: $\frac{4}{6} + a - \frac{3}{6} = \frac{12}{6}$.
+V Math.abs(2/3+11/6-1/2-2)<1e-9
+#EQV X
+Q The expression $x^4 + 6x^2 + 25$ is equivalent to $(x^2 + ax + 5)(x^2 - ax + 5)$, where $a$ is a positive constant. What is the value of $a$?
++ $2$
+- $4$ || Đây là $a^2$, chưa lấy căn.
+- $3$ || Lấy một nửa của 6 như khi hoàn thành bình phương $(x^2 + 3)^2$.
+- $\sqrt{6}$ || Cho $a^2 = 6$, bỏ quên hai tích $5x^2$.
+S Nhân ra, số hạng $x^2$ là $5x^2 - a^2x^2 + 5x^2 = (10 - a^2)x^2$.
+S $10 - a^2 = 6$, nên $a^2 = 4$.
+S $a > 0$ nên $a = 2$.
+K Hai đầu ($x^4$ và 25) đã khớp sẵn. Số hạng $x$ và $x^3$ tự triệt tiêu. Chỉ còn $x^2$ để so.
+D Vẽ hai biểu thức với thanh trượt a, kéo tới khi trùng khít.
+I Đây là hiệu hai bình phương: $(x^2 + 5)^2 - (ax)^2$.
+V [1,2,3].every(x=>(x*x+2*x+5)*(x*x-2*x+5)===x**4+6*x*x+25)
+#EQV X
+Q The polynomial $x^3 + ax^2 + bx + 6$, where $a$ and $b$ are constants, has $x - 1$ and $x + 2$ as factors. What is the value of $a - b$?
++ $3$
+- $-7$ || Đây là $a + b$.
+- $-2$ || Đây là $a$.
+- $-3$ || Sai thứ tự phép trừ: đây là $b - a$.
+S $x - 1$ là nhân tử nên giá trị tại $x = 1$ bằng 0: $1 + a + b + 6 = 0$, tức là $a + b = -7$.
+S $x + 2$ là nhân tử nên giá trị tại $x = -2$ bằng 0: $-8 + 4a - 2b + 6 = 0$, tức là $2a - b = 1$.
+S Cộng: $3a = -6$, nên $a = -2$, $b = -5$ và $a - b = 3$.
+K Mỗi nhân tử cho một phương trình. Hai nhân tử, hai ẩn: vừa đủ.
+D Gõ x + y = -7 và 4x - 2y = 2, lấy hoành độ trừ tung độ.
+I Nhân tử thứ ba là $x - 3$ vì $(-1)(2)(-3) = 6$. Nhân ra để có $a$ và $b$.
+V 1-2-5+6===0&&-8-8+10+6===0&&-2+5===(3)
+#NLE X
+Q $\sqrt{2x + k} = x$\nIn the given equation, $k$ is a constant. The equation has two distinct real solutions. Which of the following gives all possible values of $k$?
++ $-1 < k \le 0$
+- $k > -1$ || Chỉ xét biệt thức: khi $k > 0$ một nghiệm của phương trình bậc hai là số âm và bị loại.
+- $k \ge 0$ || Khi $k > 0$ hai nghiệm của phương trình bậc hai trái dấu, chỉ còn một nghiệm.
+- $k < -1$ || Khi đó phương trình bậc hai không có nghiệm thực.
+S Bình phương: $x^2 - 2x - k = 0$, với điều kiện $x \ge 0$.
+S Hai nghiệm phân biệt: $4 + 4k > 0$, nên $k > -1$.
+S Cả hai nghiệm phải không âm. Tổng là 2 (dương), tích là $-k$ phải không âm, nên $k \le 0$.
+S Kết hợp: $-1 < k \le 0$.
+K Phương trình có căn: đếm nghiệm của phương trình bậc hai xong còn phải đếm nghiệm **bị loại**.
+D Vẽ y = sqrt(2x + k) và y = x với thanh trượt k, đếm giao điểm khi k đi từ -2 đến 1.
+I Thử $k = 0$: $x = 0$ và $x = 2$, đều nhận. Thử $k = 3$: $x = 3$ và $x = -1$, loại một.
+V Math.sqrt(0)===0&&Math.sqrt(4)===2&&Math.abs(Math.sqrt(2*1.5-.75)-1.5)<1e-9&&Math.abs(Math.sqrt(2*.5-.75)-.5)<1e-9
+#NLE X
+Q The solutions to the equation $x^2 - 6x + 4 = 0$ are $r$ and $s$. What is the value of $\frac{r}{s} + \frac{s}{r}$?
++ $7$
+- $9$ || Lấy $\frac{36}{4}$: quên trừ $2rs$ khỏi $(r + s)^2$.
+- $28$ || Đây là $r^2 + s^2$, chưa chia cho $rs$.
+- $11$ || Sai dấu: lấy $r^2 + s^2 = 36 + 8$, phải là $36 - 8$.
+S Tổng $r + s = 6$, tích $rs = 4$.
+S Quy đồng: $\frac{r}{s} + \frac{s}{r} = \frac{r^2 + s^2}{rs}$.
+S $r^2 + s^2 = 6^2 - 2(4) = 28$, nên kết quả là $28 \div 4 = 7$.
+K Biểu thức đối xứng (đổi chỗ $r$ và $s$ không đổi gì) luôn viết được theo tổng và tích. Đừng giải ra nghiệm.
+D Gõ r = 3 + sqrt(5), s = 3 - sqrt(5), rồi gõ r/s + s/r.
+I Thuộc lòng: $r^2 + s^2 = (r + s)^2 - 2rs$.
+V Math.abs((3+Math.sqrt(5))/(3-Math.sqrt(5))+(3-Math.sqrt(5))/(3+Math.sqrt(5))-(7))<1e-9
+#NLE X
+Q In the $xy$-plane, the line with equation $y = mx - 9$, where $m$ is a constant, intersects the graph of $y = x^2 - 2x$ at exactly one point. What is the sum of all possible values of $m$?
++ $-4$
+- $4$ || Đây là một giá trị của $m$; còn $m = -8$.
+- $-8$ || Đây là một giá trị của $m$; còn $m = 4$.
+- $12$ || Cộng độ lớn $4 + 8$, quên dấu âm.
+S Cho hai vế bằng nhau: $x^2 - 2x = mx - 9$, tức là $x^2 - (m + 2)x + 9 = 0$.
+S Đúng một điểm chung: $(m + 2)^2 - 36 = 0$, nên $m + 2 = \pm 6$.
+S $m = 4$ hoặc $m = -8$. Tổng: $-4$.
+K Từ một điểm ở dưới parabol luôn kẻ được **hai** tiếp tuyến. Thấy "all possible values" thì phải tìm đủ hai.
+D Vẽ parabol và đường thẳng với thanh trượt m, tìm hai vị trí vừa chạm.
+I $x^2 - (m + 2)x + 9$ là bình phương đúng khi $m + 2 = \pm 6$. Hai giá trị đối xứng quanh $-2$, nên tổng là $-4$.
+V (4+2)**2===36&&(-8+2)**2===36&&4-8===-4
+#NLE X
+Q $|2x - 9| = x + k$\nIn the given equation, $k$ is a constant. The equation has exactly one real solution. What is the value of $k$?
+A -4.5
+- 4.5 || Đây là hoành độ của đỉnh chữ V; $k$ phải làm $4.5 + k = 0$.
+- -9 || Cho $k$ bằng hằng số trong dấu trị tuyệt đối.
+S Đồ thị $y = |2x - 9|$ là chữ V có đỉnh $(4.5, 0)$, hai nhánh có hệ số góc $2$ và $-2$.
+S Đường $y = x + k$ có hệ số góc 1, thoải hơn hai nhánh. Nó cắt chữ V tại hai điểm, trừ khi đi qua đúng **đỉnh** (một điểm) hoặc nằm dưới (không điểm nào).
+S Đi qua $(4.5, 0)$: $k = -4.5$.
+K Nghĩ bằng hình. Hệ số góc 1 nằm giữa $-2$ và $2$, nên trường hợp một nghiệm chỉ có thể ở đỉnh.
+D Vẽ y = |2x - 9| và y = x + k với thanh trượt k, kéo tới khi chỉ còn một giao điểm.
+I Bằng đại số: hai nghiệm $x = 9 + k$ và $x = \frac{9 - k}{3}$ trùng nhau khi $k = -4.5$.
+V 9+A===(9-A)/3
+#NLF X
+Q The function $f$ is defined by $f(x) = x^2 + bx + c$, where $b$ and $c$ are constants. The minimum value of $f$ is $-4$, and $f(-1) = f(7)$. What is the value of $f(10)$?
+A 45
+- 49 || Quên cộng giá trị nhỏ nhất $-4$.
+- 5 || Đây là $c$, tức là $f(0)$.
+S $f(-1) = f(7)$ nên trục đối xứng nằm giữa: $x = \frac{-1 + 7}{2} = 3$.
+S Hệ số của $x^2$ là 1, giá trị nhỏ nhất $-4$: $f(x) = (x - 3)^2 - 4$.
+S $f(10) = 49 - 4 = 45$.
+K Không cần tìm $b$ và $c$. Trục đối xứng và giá trị nhỏ nhất đã cho trọn dạng đỉnh.
+D Gõ f(x) = (x - 3)^2 - 4 rồi f(10); kiểm tra f(-1) = f(7).
+I Hai điểm cùng độ cao thì trục đối xứng ở **trung điểm** hoành độ.
+V (-1-3)**2===(7-3)**2&&(10-3)**2-4===A
+#NLF X
+Q For the exponential function $f$, $f(2) = 12$ and $f(5) = 96$. If $f(x + 4) = k \cdot f(x)$ for all values of $x$, what is the value of the constant $k$?
++ $16$
+- $8$ || Đây là hệ số nhân sau **3** đơn vị, $96 \div 12$.
+- $2$ || Đây là hệ số nhân sau 1 đơn vị.
+- $4$ || Đây là số đơn vị $x$ tăng thêm, không phải hệ số nhân.
+S Từ $x = 2$ đến $x = 5$ là 3 bước: $b^3 = \frac{96}{12} = 8$, nên $b = 2$.
+S Tăng $x$ thêm 4 thì nhân với $b^4 = 2^4 = 16$.
+K Với hàm mũ, "tăng $x$ thêm bao nhiêu" quyết định "nhân với bao nhiêu". Giá trị ban đầu không tham gia.
+D Gõ f(x) = 3*2^x, rồi f(4)/f(0).
+I Kiểm tra: $f(1) = 6$ và $f(5) = 96 = 16 \cdot 6$.
+V 3*4===12&&3*32===96&&2**4===16
+#NLF X
+Q A shop sells 120 lamps per week when the price is ¤20 per lamp. For each ¤1 increase in the price, the shop sells 4 fewer lamps per week. According to this model, what is the greatest possible weekly revenue, in dollars, from the sale of the lamps?
++ $2{,}500$
+- $2{,}400$ || Đây là doanh thu hiện tại, $20 \cdot 120$.
+- $25$ || Đây là **giá** cho doanh thu lớn nhất, không phải doanh thu.
+- $2{,}100$ || **Giảm** giá 5 đô thay vì tăng: $15 \cdot 140$.
+S Tăng giá $x$ đô: doanh thu $R(x) = (20 + x)(120 - 4x)$.
+S Hai nghiệm: $x = -20$ và $x = 30$. Đỉnh ở giữa: $x = 5$.
+S $R(5) = 25 \cdot 100 = 2{,}500$.
+K Doanh thu ở dạng nhân tử thì đọc ngay hai nghiệm. Đỉnh nằm chính giữa, không cần khai triển.
+D Vẽ y = (20 + x)(120 - 4x), bấm đỉnh, đọc tung độ.
+I Đọc lại câu hỏi: hỏi doanh thu, không hỏi giá (25) hay mức tăng (5).
+V 25*100===2500&&(20+4)*(120-16)<2500&&(20+6)*(120-24)<2500
+#NLF X
+Q The function $f$ is defined by $f(x) = a(x - 2)(x - 8)$, where $a$ is a nonzero constant. The function $g$ is defined by $g(x) = f(2x - 4)$. In the $xy$-plane, the graph of $y = g(x)$ crosses the $x$-axis at two points. What is the product of the $x$-coordinates of these two points?
++ $18$
+- $16$ || Đây là tích hai nghiệm của $f$, không phải của $g$.
+- $0$ || Thay 2 và 8 vào $2x - 4$; phải cho $2x - 4$ **bằng** 2 và 8.
+- $9$ || Đây là tổng hai hoành độ, đề hỏi tích.
+S $g(x) = 0$ khi đầu vào của $f$ là 2 hoặc 8.
+S $2x - 4 = 2$ cho $x = 3$. $2x - 4 = 8$ cho $x = 6$.
+S Tích: $3 \cdot 6 = 18$.
+K Hỏi "biểu thức trong ngoặc phải bằng bao nhiêu?", rồi giải ngược ra $x$.
+D Gõ f(x) = (x - 2)(x - 8) và g(x) = f(2x - 4), bấm hai giao điểm.
+I Hệ số $a$ không ảnh hưởng tới nghiệm.
+V [3,6].every(x=>(2*x-4-2)*(2*x-4-8)===0)&&3*6===(18)

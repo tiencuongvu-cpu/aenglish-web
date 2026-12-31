@@ -1,4 +1,4 @@
-/* solved.txt + the h*.txt hard questions -> public/andsat/js/mathpath.js: worked solutions and two fixed question sets for each math skill.
+/* solved.txt + the h*.txt hard questions -> public/andsat/js/mathpath.js: worked solutions and three fixed question sets for each math skill.
    solved.txt block: "@question id = correct answer", R how to read it, W name of a method, s its steps, X a typical wrong attempt, T what to remember.
    A set never changes once live: add a new set after the others instead. Run after build-rw.js. */
 const fs = require('fs'), path = require('path'), at = p => path.join(__dirname, p);
@@ -22,6 +22,17 @@ for (const s of Object.keys(SK)) for (const [d, t] of [['H', 'Bộ câu khó'], 
   const ids = []; for (let i = 0; i < 4; i++) { if (H[i]) ids.push(H[i]); if (T[i]) ids.push(T[i]); }
   if (H.length !== 4) err.push(s + d + ' hand ' + H.length); if (ids.some(id => !get(id) || !get(id).ok)) err.push(s + d + ' bad id'); if (new Set(ids).size !== ids.length) err.push(s + d + ' twice'); SK[s].sets.push({ t, d, ids });
 }
+/* u1-u3: harder than the real test, one more set for each skill */
+const over = RW.filter(q => /^r\.u[1-3]\./.test(q.id)), of = (L, s) => L.filter(q => q.skill === s).map(q => q.id);
+for (const s of Object.keys(SK)) { const ids = of(over, s); if (ids.length !== 4) err.push(s + ' over ' + ids.length); SK[s].sets.push({ t: 'Bộ vượt đề thật', d: 'X', ids }); }
+/* long modules: 30 questions in 50 minutes instead of 22 in 35, with the real test's share of each domain, all harder than the real test */
+const LONG = [0, 1].map(m => {
+  const spr = q => q.type === 'spr' ? 1 : 0, X = s => { const by = (a, b) => spr(a) - spr(b), L = of([...over].sort(by), s), H = of([...hand].filter(q => q.d === 'X').sort(by), s); return { L, H }; }, side = s => (Object.keys(SK).indexOf(s) + m) % 2, two = s => [X(s).L[side(s)], X(s).L[side(s) + 2]], one = s => X(s).L[side(s) + 2];
+  const A = ['LE1', 'LE2', 'LF', 'SYS', 'INQ'].flatMap(two), B = ['EQV', 'NLE', 'NLF'].flatMap((s, i) => [...two(s), ...(i ? [X(s).H[side(s)], X(s).H[side(s) + 2]] : [X(s).H[side(s)]])]), C = ['RAT', 'PCT', 'DAT1', 'DAT2', ['PRB', 'INFS'][m]].map(one), D = ['ARV', 'ANG', 'TRI', 'CIR'].map(one);
+  const all = [A, B, C, D].flatMap(g => g.map((id, i) => [(i * 7 % g.length + .5) / g.length, id])).sort((a, b) => a[0] - b[0] || (a[1] < b[1] ? -1 : 1)).map(x => x[1]);
+  if (all.length !== 30 || new Set(all).size !== 30) err.push('long ' + all.length);
+  return { t: 'Module Toán dài ' + (m + 1), min: 50, ids: all };
+});
 for (const s in SK) if (SK[s].solved.length !== 2) err.push(s + ' solved ' + SK[s].solved.length);
-fs.writeFileSync(at('../../public/andsat/js/mathpath.js'), `/* Written by scripts/andsat/build-mathpath.js: do not edit by hand. */\n(function (root) {\nconst api = { SK: {\n${Object.entries(SK).map(([k, v]) => k + ': ' + JSON.stringify(v)).join(',\n')}\n} };\nif (typeof module !== 'undefined') module.exports = api; else root.MathPath = api;\n})(typeof window !== 'undefined' ? window : globalThis);\n`);
+fs.writeFileSync(at('../../public/andsat/js/mathpath.js'), `/* Written by scripts/andsat/build-mathpath.js: do not edit by hand. */\n(function (root) {\nconst api = { SK: {\n${Object.entries(SK).map(([k, v]) => k + ': ' + JSON.stringify(v)).join(',\n')}\n}, LONG: ${JSON.stringify(LONG)} };\nif (typeof module !== 'undefined') module.exports = api; else root.MathPath = api;\n})(typeof window !== 'undefined' ? window : globalThis);\n`);
 console.log('worked solutions', Object.values(SK).reduce((a, x) => a + x.solved.length, 0), 'set sizes', Object.values(SK).map(x => x.sets.map(y => y.ids.length).join('+')).join(' ')); console.log(err); if (err.length) process.exitCode = 1;

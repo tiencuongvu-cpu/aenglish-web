@@ -1,0 +1,928 @@
+#BOU E
+P The library closes at ______ the reading room stays open until nine.
++ six;
+- six, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- six || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+- six, and, || Thừa dấu phẩy sau liên từ.
+E Trước và sau chỗ trống đều là câu đầy đủ, không có liên từ nối: dùng chấm phẩy. Thử thay bằng dấu chấm, nếu cả hai bên vẫn đứng được thì chấm phẩy đúng.
+#BOU E
+P Penguins cannot ______ their wings work like paddles in the water.
++ fly;
+- fly, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- fly || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+- fly, and, || Thừa dấu phẩy sau liên từ.
+E Trước và sau chỗ trống đều là câu đầy đủ, không có liên từ nối: dùng chấm phẩy. Thử thay bằng dấu chấm, nếu cả hai bên vẫn đứng được thì chấm phẩy đúng.
+#BOU M
+P The first printing of the novel sold only four hundred ______ the second, issued after the film appeared, sold two million.
++ copies;
+- copies, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- copies || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+- copies, and, || Thừa dấu phẩy sau liên từ.
+E Trước và sau chỗ trống đều là câu đầy đủ, không có liên từ nối: dùng chấm phẩy. Thử thay bằng dấu chấm, nếu cả hai bên vẫn đứng được thì chấm phẩy đúng.
+#BOU M
+P Sailors once steered by the stars on clear ______ on cloudy ones, they relied on a compass and a good memory.
++ nights;
+- nights, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- nights || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+- nights, and, || Thừa dấu phẩy sau liên từ.
+E Trước và sau chỗ trống đều là câu đầy đủ, không có liên từ nối: dùng chấm phẩy. Thử thay bằng dấu chấm, nếu cả hai bên vẫn đứng được thì chấm phẩy đúng.
+#BOU M
+P The two cities are only forty kilometers ______ their dialects, however, differ in hundreds of words.
++ apart;
+- apart, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- apart || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+- apart, and, || Thừa dấu phẩy sau liên từ.
+E Trước và sau chỗ trống đều là câu đầy đủ, không có liên từ nối: dùng chấm phẩy. Thử thay bằng dấu chấm, nếu cả hai bên vẫn đứng được thì chấm phẩy đúng.
+#BOU H
+P What the committee had approved was a ______ what the contractor built, to everyone's astonishment, was a road.
++ footbridge;
+- footbridge, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- footbridge || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+- footbridge, and, || Thừa dấu phẩy sau liên từ.
+E Trước và sau chỗ trống đều là câu đầy đủ, không có liên từ nối: dùng chấm phẩy. Thử thay bằng dấu chấm, nếu cả hai bên vẫn đứng được thì chấm phẩy đúng.
+#BOU H
+P The physicist never sought attention for her ______ indeed, she mentioned it to her own family only when a reporter telephoned.
++ discovery;
+- discovery, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- discovery || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+- discovery, and, || Thừa dấu phẩy sau liên từ.
+E Trước và sau chỗ trống đều là câu đầy đủ, không có liên từ nối: dùng chấm phẩy. Thử thay bằng dấu chấm, nếu cả hai bên vẫn đứng được thì chấm phẩy đúng.
+#BOU H
+P Some of the island's birds arrive in April and leave in ______ others, among them the small gray owl, never leave at all.
++ August;
+- August, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- August || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+- August, and, || Thừa dấu phẩy sau liên từ.
+E Trước và sau chỗ trống đều là câu đầy đủ, không có liên từ nối: dùng chấm phẩy. Thử thay bằng dấu chấm, nếu cả hai bên vẫn đứng được thì chấm phẩy đúng.
+#BOU M
+P The old theater needed a new ______ the town could not afford one until 1998.
++ roof; however,
+- roof, however, || However là trạng từ, không phải liên từ: hai phẩy vẫn là comma splice.
+- roof; however || Thiếu dấu phẩy sau however đứng đầu mệnh đề.
+- roof however, || Thiếu dấu ngăn giữa hai mệnh đề độc lập.
+E Hai mệnh đề độc lập trái ý nhau. However mở mệnh đề sau nên: chấm phẩy + however + phẩy.
+#BOU M
+P Most cacti grow slowly and live for many ______ a few bloom and die within a single year.
++ decades; however,
+- decades, however, || However là trạng từ, không phải liên từ: hai phẩy vẫn là comma splice.
+- decades; however || Thiếu dấu phẩy sau however đứng đầu mệnh đề.
+- decades however, || Thiếu dấu ngăn giữa hai mệnh đề độc lập.
+E Hai mệnh đề độc lập trái ý nhau. However mở mệnh đề sau nên: chấm phẩy + however + phẩy.
+#BOU H
+P The composer finished the symphony in six ______ revising it took her the rest of her life.
++ weeks; however,
+- weeks, however, || However là trạng từ, không phải liên từ: hai phẩy vẫn là comma splice.
+- weeks; however || Thiếu dấu phẩy sau however đứng đầu mệnh đề.
+- weeks however, || Thiếu dấu ngăn giữa hai mệnh đề độc lập.
+E Hai mệnh đề độc lập trái ý nhau. However mở mệnh đề sau nên: chấm phẩy + however + phẩy.
+#BOU E
+P The hikers packed only what they ______ water, a map, and dry socks.
++ needed:
+- needed; || Sau chấm phẩy phải là mệnh đề độc lập; ở đây chỉ là danh sách hoặc một cụm danh từ.
+- needed || Thiếu dấu báo hiệu phần giải thích.
+- needed. || Phần sau dấu chấm chỉ là cụm danh từ, thành câu cụt.
+E Trước chỗ trống là câu đầy đủ, sau là phần liệt kê hoặc giải thích: hai chấm.
+#BOU M
+P The chef's soup depends on three ______ smoked salt, green papaya, and patience.
++ ingredients:
+- ingredients; || Sau chấm phẩy phải là mệnh đề độc lập; ở đây chỉ là danh sách hoặc một cụm danh từ.
+- ingredients || Thiếu dấu báo hiệu phần giải thích.
+- ingredients. || Phần sau dấu chấm chỉ là cụm danh từ, thành câu cụt.
+E Trước chỗ trống là câu đầy đủ, sau là phần liệt kê hoặc giải thích: hai chấm.
+#BOU M
+P The survey asked residents about the services they used ______ buses, clinics, parks, and libraries.
++ most:
+- most; || Sau chấm phẩy phải là mệnh đề độc lập; ở đây chỉ là danh sách hoặc một cụm danh từ.
+- most || Thiếu dấu báo hiệu phần giải thích.
+- most. || Phần sau dấu chấm chỉ là cụm danh từ, thành câu cụt.
+E Trước chỗ trống là câu đầy đủ, sau là phần liệt kê hoặc giải thích: hai chấm.
+#BOU H
+P After months of testing, the engineers had identified the source of the ______ a single loose bolt in the left wing.
++ vibration:
+- vibration; || Sau chấm phẩy phải là mệnh đề độc lập; ở đây chỉ là danh sách hoặc một cụm danh từ.
+- vibration || Thiếu dấu báo hiệu phần giải thích.
+- vibration. || Phần sau dấu chấm chỉ là cụm danh từ, thành câu cụt.
+E Trước chỗ trống là câu đầy đủ, sau là phần liệt kê hoặc giải thích: hai chấm.
+#BOU H
+P The explorer's journal ends with a word that no one has been able to ______ "orchard."
++ explain:
+- explain; || Sau chấm phẩy phải là mệnh đề độc lập; ở đây chỉ là danh sách hoặc một cụm danh từ.
+- explain || Thiếu dấu báo hiệu phần giải thích.
+- explain. || Phần sau dấu chấm chỉ là cụm danh từ, thành câu cụt.
+E Trước chỗ trống là câu đầy đủ, sau là phần liệt kê hoặc giải thích: hai chấm.
+#BOU E
+P Before the invention of the ______ families in many towns bought ice from a cart.
++ refrigerator,
+- refrigerator || Thiếu dấu phẩy sau phần mở đầu, người đọc không biết mệnh đề chính bắt đầu ở đâu.
+- refrigerator; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- refrigerator. || Phần mở đầu thành câu cụt.
+E Cụm hoặc mệnh đề phụ đứng đầu câu ngăn với mệnh đề chính bằng dấu phẩy.
+#BOU E
+P If the soil is too ______ the seeds will not open.
++ dry,
+- dry || Thiếu dấu phẩy sau phần mở đầu, người đọc không biết mệnh đề chính bắt đầu ở đâu.
+- dry; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- dry. || Phần mở đầu thành câu cụt.
+E Cụm hoặc mệnh đề phụ đứng đầu câu ngăn với mệnh đề chính bằng dấu phẩy.
+#BOU M
+P Although the comet is visible to the naked ______ most people see it only in photographs.
++ eye,
+- eye || Thiếu dấu phẩy sau phần mở đầu, người đọc không biết mệnh đề chính bắt đầu ở đâu.
+- eye; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- eye. || Phần mở đầu thành câu cụt.
+E Cụm hoặc mệnh đề phụ đứng đầu câu ngăn với mệnh đề chính bằng dấu phẩy.
+#BOU M
+P Carved from a single piece of ______ the bowl is thin enough to let light through.
++ jade,
+- jade || Thiếu dấu phẩy sau phần mở đầu, người đọc không biết mệnh đề chính bắt đầu ở đâu.
+- jade; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- jade. || Phần mở đầu thành câu cụt.
+E Cụm hoặc mệnh đề phụ đứng đầu câu ngăn với mệnh đề chính bằng dấu phẩy.
+#BOU H
+P Because the ink that the monks used was made from iron and oak ______ many of their manuscripts have slowly been eaten away by their own words.
++ galls,
+- galls || Thiếu dấu phẩy sau phần mở đầu, người đọc không biết mệnh đề chính bắt đầu ở đâu.
+- galls; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- galls. || Phần mở đầu thành câu cụt.
+E Cụm hoặc mệnh đề phụ đứng đầu câu ngăn với mệnh đề chính bằng dấu phẩy.
+#BOU H
+P To reach the villages that had been cut off by the ______ doctors traveled for two days on foot.
++ landslide,
+- landslide || Thiếu dấu phẩy sau phần mở đầu, người đọc không biết mệnh đề chính bắt đầu ở đâu.
+- landslide; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- landslide. || Phần mở đầu thành câu cụt.
+E Cụm hoặc mệnh đề phụ đứng đầu câu ngăn với mệnh đề chính bằng dấu phẩy.
+#BOU M
+P Mount Kinabalu, the highest mountain on the island of ______ is home to more than five thousand kinds of plants.
++ Borneo,
+- Borneo || Phần chèn mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
+- Borneo; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- Borneo: || Hai chấm cắt chủ ngữ khỏi động từ.
+E Phần thông tin thêm nằm giữa hai dấu phẩy. Bỏ cả phần đó đi, câu vẫn đủ nghĩa.
+#BOU M
+P The company's first computer, which filled an entire ______ could store less information than a wristwatch does today.
++ room,
+- room || Phần chèn mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
+- room; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- room: || Hai chấm cắt chủ ngữ khỏi động từ.
+E Phần thông tin thêm nằm giữa hai dấu phẩy. Bỏ cả phần đó đi, câu vẫn đủ nghĩa.
+#BOU M
+P Poet Joy Harjo, a member of the Muscogee ______ served three terms as poet laureate of the United States.
++ Nation,
+- Nation || Phần chèn mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
+- Nation; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- Nation: || Hai chấm cắt chủ ngữ khỏi động từ.
+E Phần thông tin thêm nằm giữa hai dấu phẩy. Bỏ cả phần đó đi, câu vẫn đủ nghĩa.
+#BOU H
+P The letter, though addressed to the captain and marked with his private ______ had plainly been opened by someone else.
++ seal,
+- seal || Phần chèn mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
+- seal; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- seal: || Hai chấm cắt chủ ngữ khỏi động từ.
+E Phần thông tin thêm nằm giữa hai dấu phẩy. Bỏ cả phần đó đi, câu vẫn đủ nghĩa.
+#BOU H
+P The city's oldest bakery, founded in 1851 by two brothers who never agreed about ______ still sells two kinds of every loaf.
++ bread,
+- bread || Phần chèn mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
+- bread; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- bread: || Hai chấm cắt chủ ngữ khỏi động từ.
+E Phần thông tin thêm nằm giữa hai dấu phẩy. Bỏ cả phần đó đi, câu vẫn đủ nghĩa.
+#BOU E
+P My oldest ______ who lives in Hue, sends us lotus tea every summer.
++ cousin,
+- cousin || Phần chèn có phẩy đóng ở sau thì phải có phẩy mở.
+- cousin; || Chấm phẩy không mở được phần chèn giữa câu.
+- cousin: || Hai chấm không mở được phần chèn giữa câu.
+E Tìm dấu phẩy đóng ở phía sau: nó báo rằng chỗ này cần dấu phẩy mở.
+#BOU M
+P The town's only ______ a quiet woman from Lisbon, visited the lighthouse once a month.
++ doctor,
+- doctor || Phần chèn có phẩy đóng ở sau thì phải có phẩy mở.
+- doctor; || Chấm phẩy không mở được phần chèn giữa câu.
+- doctor: || Hai chấm không mở được phần chèn giữa câu.
+E Tìm dấu phẩy đóng ở phía sau: nó báo rằng chỗ này cần dấu phẩy mở.
+#BOU H
+P The study's most surprising ______ that patients slept better with the lights on, has not yet been repeated.
++ result,
+- result || Phần chèn có phẩy đóng ở sau thì phải có phẩy mở.
+- result; || Chấm phẩy không mở được phần chèn giữa câu.
+- result: || Hai chấm không mở được phần chèn giữa câu.
+E Tìm dấu phẩy đóng ở phía sau: nó báo rằng chỗ này cần dấu phẩy mở.
+#BOU M
+P The scientists who first described the ______ did not realize that it was still growing.
++ reef
+- reef, || Dấu phẩy cắt rời hai phần gắn chặt với nhau của câu.
+- reef; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- reef: || Hai chấm phải đứng sau một mệnh đề hoàn chỉnh; ở đây câu chưa trọn.
+E Hai bên chỗ trống là hai phần không được tách: chủ ngữ với động từ, động từ với tân ngữ, hoặc cụm danh từ liền khối. Không dùng dấu câu.
+#BOU M
+P The architect explained ______ the windows had been placed to catch the morning sun.
++ that
+- that, || Dấu phẩy cắt rời hai phần gắn chặt với nhau của câu.
+- that; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- that: || Hai chấm phải đứng sau một mệnh đề hoàn chỉnh; ở đây câu chưa trọn.
+E Hai bên chỗ trống là hai phần không được tách: chủ ngữ với động từ, động từ với tân ngữ, hoặc cụm danh từ liền khối. Không dùng dấu câu.
+#BOU M
+P Novelist ______ Ama Ata Aidoo was born in Ghana in 1942.
++ and playwright
+- and playwright, || Dấu phẩy cắt rời hai phần gắn chặt với nhau của câu.
+- and playwright; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- and playwright: || Hai chấm phải đứng sau một mệnh đề hoàn chỉnh; ở đây câu chưa trọn.
+E Hai bên chỗ trống là hai phần không được tách: chủ ngữ với động từ, động từ với tân ngữ, hoặc cụm danh từ liền khối. Không dùng dấu câu.
+#BOU H
+P One of the reasons that the old bridge survived the ______ was that its builders had left openings above the arches.
++ flood
+- flood, || Dấu phẩy cắt rời hai phần gắn chặt với nhau của câu.
+- flood; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- flood: || Hai chấm phải đứng sau một mệnh đề hoàn chỉnh; ở đây câu chưa trọn.
+E Hai bên chỗ trống là hai phần không được tách: chủ ngữ với động từ, động từ với tân ngữ, hoặc cụm danh từ liền khối. Không dùng dấu câu.
+#BOU H
+P Whoever designed the hidden staircase behind the library's east ______ wanted it to be found.
++ wall
+- wall, || Dấu phẩy cắt rời hai phần gắn chặt với nhau của câu.
+- wall; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- wall: || Hai chấm phải đứng sau một mệnh đề hoàn chỉnh; ở đây câu chưa trọn.
+E Hai bên chỗ trống là hai phần không được tách: chủ ngữ với động từ, động từ với tân ngữ, hoặc cụm danh từ liền khối. Không dùng dấu câu.
+#BOU H
+P The bird's habit of storing seeds in thousands of separate ______ requires an extraordinary memory.
++ places
+- places, || Dấu phẩy cắt rời hai phần gắn chặt với nhau của câu.
+- places; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- places: || Hai chấm phải đứng sau một mệnh đề hoàn chỉnh; ở đây câu chưa trọn.
+E Hai bên chỗ trống là hai phần không được tách: chủ ngữ với động từ, động từ với tân ngữ, hoặc cụm danh từ liền khối. Không dùng dấu câu.
+#BOU E
+P The bus was late, the rain was ______ nobody had brought an umbrella.
++ heavy, and
+- heavy and || Hai mệnh đề độc lập nối bằng and cần dấu phẩy trước and.
+- heavy, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- heavy || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+E Hai mệnh đề độc lập nối bằng liên từ kết hợp: dấu phẩy + and.
+#BOU E
+P Lan wanted to paint the door ______ her brother had already painted it green.
++ red, but
+- red but || Hai mệnh đề độc lập nối bằng but cần dấu phẩy trước but.
+- red, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- red || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+E Hai mệnh đề độc lập nối bằng liên từ kết hợp: dấu phẩy + but.
+#BOU M
+P The museum could not move the enormous ______ it built the new hall around it.
++ whale skeleton, so
+- whale skeleton so || Hai mệnh đề độc lập nối bằng so cần dấu phẩy trước so.
+- whale skeleton, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- whale skeleton || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+E Hai mệnh đề độc lập nối bằng liên từ kết hợp: dấu phẩy + so.
+#BOU M
+P The seeds may be planted in ______ they may be stored in a cool place until spring.
++ autumn, or
+- autumn or || Hai mệnh đề độc lập nối bằng or cần dấu phẩy trước or.
+- autumn, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- autumn || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+E Hai mệnh đề độc lập nối bằng liên từ kết hợp: dấu phẩy + or.
+#BOU H
+P The senator had promised to answer every ______ she left the stage after the third one had been asked.
++ question, yet
+- question yet || Hai mệnh đề độc lập nối bằng yet cần dấu phẩy trước yet.
+- question, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- question || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+E Hai mệnh đề độc lập nối bằng liên từ kết hợp: dấu phẩy + yet.
+#BOU M
+P Three of the dancers—Mina, Paulo, and ______ had never performed on a stage before.
++ Thuy—
+- Thuy, || Phần chèn mở bằng gạch ngang thì phải đóng bằng gạch ngang, không trộn với phẩy.
+- Thuy || Thiếu dấu đóng phần chèn.
+- Thuy; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+E Dấu mở và dấu đóng phải cùng loại: gạch ngang mở, gạch ngang đóng.
+#BOU H
+P The recipe's secret ingredient—a spoonful of strong black ______ cannot be tasted, only missed.
++ coffee—
+- coffee, || Phần chèn mở bằng gạch ngang thì phải đóng bằng gạch ngang, không trộn với phẩy.
+- coffee || Thiếu dấu đóng phần chèn.
+- coffee; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+E Dấu mở và dấu đóng phải cùng loại: gạch ngang mở, gạch ngang đóng.
+#BOU H
+P The treaty's shortest clause—it is only six words ______ caused more arguments than all the others combined.
++ long—
+- long, || Phần chèn mở bằng gạch ngang thì phải đóng bằng gạch ngang, không trộn với phẩy.
+- long || Thiếu dấu đóng phần chèn.
+- long; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+E Dấu mở và dấu đóng phải cùng loại: gạch ngang mở, gạch ngang đóng.
+#BOU M
+P Reporters asked the mayor when the station would ______ She said that she wished she knew.
++ open.
+- open? || Đây là câu hỏi gián tiếp (có asked/knew + từ để hỏi), không phải câu hỏi trực tiếp.
+- open, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- open || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+E Câu tường thuật chứa câu hỏi gián tiếp kết thúc bằng dấu chấm.
+#BOU M
+P Nobody knew who had left the piano in the ______ By noon, a line of people was waiting to play it.
++ square.
+- square? || Đây là câu hỏi gián tiếp (có asked/knew + từ để hỏi), không phải câu hỏi trực tiếp.
+- square, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- square || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+E Câu tường thuật chứa câu hỏi gián tiếp kết thúc bằng dấu chấm.
+#FSS E
+P The boxes on the top shelf of the closet ______ full of old photographs.
++ are
+- is || Chủ ngữ là boxes, số nhiều, nên động từ không hợp về số hoặc thì.
+- was || Chủ ngữ là boxes, số nhiều, nên động từ không hợp về số hoặc thì.
+- has been || Chủ ngữ là boxes, số nhiều, nên động từ không hợp về số hoặc thì.
+E Tìm chủ ngữ thật: boxes, số nhiều. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
+#FSS M
+P A series of small earthquakes ______ the region in the spring of 2011.
++ was felt across
+- were felt across || Chủ ngữ là a series, số ít, nên động từ không hợp về số hoặc thì.
+- are felt across || Chủ ngữ là a series, số ít, nên động từ không hợp về số hoặc thì.
+- have been felt across || Chủ ngữ là a series, số ít, nên động từ không hợp về số hoặc thì.
+E Tìm chủ ngữ thật: a series, số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
+#FSS M
+P The effect of the new rules on small farms ______ still being studied.
++ is
+- are || Chủ ngữ là the effect, số ít, nên động từ không hợp về số hoặc thì.
+- were || Chủ ngữ là the effect, số ít, nên động từ không hợp về số hoặc thì.
+- have been || Chủ ngữ là the effect, số ít, nên động từ không hợp về số hoặc thì.
+E Tìm chủ ngữ thật: the effect, số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
+#FSS M
+P Beneath the floorboards of the old school ______ hundreds of letters that had never been mailed.
++ were
+- was || Chủ ngữ là hundreds of letters, số nhiều, đứng sau động từ, nên động từ không hợp về số hoặc thì.
+- is || Chủ ngữ là hundreds of letters, số nhiều, đứng sau động từ, nên động từ không hợp về số hoặc thì.
+- has been || Chủ ngữ là hundreds of letters, số nhiều, đứng sau động từ, nên động từ không hợp về số hoặc thì.
+E Tìm chủ ngữ thật: hundreds of letters, số nhiều, đứng sau động từ. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
+#FSS H
+P Neither the paintings nor the frame that surrounds them ______ been insured.
++ has
+- have || Chủ ngữ là the frame, danh từ gần động từ nhất sau nor, số ít, nên động từ không hợp về số hoặc thì.
+- are || Chủ ngữ là the frame, danh từ gần động từ nhất sau nor, số ít, nên động từ không hợp về số hoặc thì.
+- were || Chủ ngữ là the frame, danh từ gần động từ nhất sau nor, số ít, nên động từ không hợp về số hoặc thì.
+E Tìm chủ ngữ thật: the frame, danh từ gần động từ nhất sau nor, số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
+#FSS H
+P The number of visitors who return to the island each year ______ steadily since the ferry began to run.
++ has grown
+- have grown || Chủ ngữ là the number, số ít, nên động từ không hợp về số hoặc thì.
+- are growing || Chủ ngữ là the number, số ít, nên động từ không hợp về số hoặc thì.
+- were growing || Chủ ngữ là the number, số ít, nên động từ không hợp về số hoặc thì.
+E Tìm chủ ngữ thật: the number, số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
+#FSS H
+P What the villagers remember most about the storm ______ the silence that followed it.
++ is
+- are || Chủ ngữ là cả mệnh đề What..., số ít, nên động từ không hợp về số hoặc thì.
+- were || Chủ ngữ là cả mệnh đề What..., số ít, nên động từ không hợp về số hoặc thì.
+- have been || Chủ ngữ là cả mệnh đề What..., số ít, nên động từ không hợp về số hoặc thì.
+E Tìm chủ ngữ thật: cả mệnh đề What..., số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
+#FSS H
+P Each of the maps drawn by the sisters, including the three that were lost in the fire, ______ signed in the lower left corner.
++ was
+- were || Chủ ngữ là each, số ít, nên động từ không hợp về số hoặc thì.
+- are || Chủ ngữ là each, số ít, nên động từ không hợp về số hoặc thì.
+- have been || Chủ ngữ là each, số ít, nên động từ không hợp về số hoặc thì.
+E Tìm chủ ngữ thật: each, số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
+#FSS E
+P In 1969, two astronauts ______ on the surface of the Moon for the first time.
++ walked
+- walk || Sai thì so với dấu hiệu thời gian trong câu.
+- have walked || Sai thì so với dấu hiệu thời gian trong câu.
+- will walk || Sai thì so với dấu hiệu thời gian trong câu.
+E Dấu hiệu thời gian: mốc In 1969 đã kết thúc.
+#FSS M
+P Since the park opened in 2005, its owners ______ more than nine thousand trees.
++ have planted
+- planted || Sai thì so với dấu hiệu thời gian trong câu.
+- plant || Sai thì so với dấu hiệu thời gian trong câu.
+- will plant || Sai thì so với dấu hiệu thời gian trong câu.
+E Dấu hiệu thời gian: Since 2005 kéo dài tới nay, cần hiện tại hoàn thành.
+#FSS M
+P By the time the firefighters arrived, neighbors ______ the fire with buckets of water.
++ had put out
+- have put out || Sai thì so với dấu hiệu thời gian trong câu.
+- put out || Sai thì so với dấu hiệu thời gian trong câu.
+- will put out || Sai thì so với dấu hiệu thời gian trong câu.
+E Dấu hiệu thời gian: việc dập lửa xong trước lúc arrived, cần quá khứ hoàn thành.
+#FSS M
+P Every spring, the river ______ its banks and leaves a layer of rich mud on the fields.
++ overflows
+- overflowed || Sai thì so với dấu hiệu thời gian trong câu.
+- had overflowed || Sai thì so với dấu hiệu thời gian trong câu.
+- will have overflowed || Sai thì so với dấu hiệu thời gian trong câu.
+E Dấu hiệu thời gian: Every spring và leaves đều ở hiện tại đơn.
+#FSS H
+P If the museum had known the statue's true age, it ______ it outdoors for sixty years.
++ would not have kept
+- will not have kept || Sai thì so với dấu hiệu thời gian trong câu.
+- did not keep || Sai thì so với dấu hiệu thời gian trong câu.
+- had not kept || Sai thì so với dấu hiệu thời gian trong câu.
+E Dấu hiệu thời gian: vế If dùng had known: điều kiện trái quá khứ.
+#FSS H
+P The historian argues that the painter, who died in 1610, ______ the portrait during his last winter.
++ completed
+- completes || Sai thì so với dấu hiệu thời gian trong câu.
+- has completed || Sai thì so với dấu hiệu thời gian trong câu.
+- will complete || Sai thì so với dấu hiệu thời gian trong câu.
+E Dấu hiệu thời gian: mốc trước 1610 đã kết thúc.
+#FSS E
+P The team celebrated ______ victory with a parade through the center of town.
++ its
+- it's || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- their's || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- they're || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+E Cần đại từ: team là danh từ tập hợp số ít, cần sở hữu its.
+#FSS M
+P A scientist who works alone may find it hard to notice errors in the methods that ______ uses every day.
++ she or he
+- they've || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- it || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- one's || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+E Cần đại từ: người (a scientist) làm chủ ngữ cho uses, số ít.
+#FSS M
+P The plants on the roof need less water than ______ in the garden do.
++ those
+- that || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- them || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- it || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+E Cần đại từ: thay cho the plants, số nhiều, có cụm bổ nghĩa theo sau.
+#FSS M
+P The sisters and ______ traveled together as far as the border.
++ I
+- me || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- myself || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- mine || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+E Cần đại từ: chủ ngữ của traveled, dùng đại từ chủ ngữ.
+#FSS H
+P The climate of the coast is milder than ______ of the mountains.
++ that
+- those || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- it || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- them || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+E Cần đại từ: thay cho the climate, số ít.
+#FSS H
+P The award went to the poet ______ first book had been rejected by eleven publishers.
++ whose
+- who's || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- whom || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- which || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+E Cần đại từ: sở hữu: cuốn sách của nhà thơ.
+#FSS M
+P The program teaches students to read closely, to write clearly, and ______ with care.
++ to listen
+- listening || Phá cấu trúc song song.
+- they listen || Phá cấu trúc song song.
+- listened || Phá cấu trúc song song.
+E Các thành phần trong chuỗi phải cùng dạng: song song với to read, to write.
+#FSS M
+P The new engine is lighter, cheaper, and ______ than the one it replaced.
++ quieter
+- more quietly || Phá cấu trúc song song.
+- it is quieter || Phá cấu trúc song song.
+- quiet || Phá cấu trúc song song.
+E Các thành phần trong chuỗi phải cùng dạng: song song với lighter, cheaper: tính từ so sánh.
+#FSS H
+P The coach was known less for winning championships than for ______ players who had been overlooked elsewhere.
++ developing
+- to develop || Phá cấu trúc song song.
+- she developed || Phá cấu trúc song song.
+- the development || Phá cấu trúc song song.
+E Các thành phần trong chuỗi phải cùng dạng: song song với for winning.
+#FSS M
+P Hidden beneath a layer of plaster for three centuries, ______
++ the mural was found by a student who was repairing the wall.
+- a student who was repairing the wall found the mural. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
+- it was a student repairing the wall who found the mural. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
+- the repair of the wall led a student to the mural. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
+E Ngay sau dấu phẩy phải là the mural: thứ bị giấu dưới lớp vữa.
+#FSS M
+P Running to catch the last ferry, ______
++ Tomas dropped the envelope that he had promised to deliver.
+- the envelope that Tomas had promised to deliver was dropped. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
+- Tomas's envelope fell before he could deliver it. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
+- it was the envelope that Tomas dropped. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
+E Ngay sau dấu phẩy phải là Tomas: người đang chạy.
+#FSS H
+P Unlike the desert's other foxes, ______
++ the fennec has fur on the soles of its feet.
+- the soles of the fennec's feet are covered with fur. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
+- there is fur on the soles of the fennec's feet. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
+- the fennec's feet have fur on their soles. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
+E Ngay sau dấu phẩy phải là the fennec: so cáo với cáo.
+#FSS H
+P Praised by critics but ignored by the public, ______
++ the film closed after only nine days.
+- theaters closed the film after only nine days. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
+- the film's run lasted for only nine days. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
+- nine days passed before the film closed. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
+E Ngay sau dấu phẩy phải là the film: thứ được khen và bị bỏ qua.
+#FSS M
+P The bridge, designed to sway slightly in strong winds, ______ a common sight on postcards of the city.
++ has become
+- having become || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
+- to become || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
+- becoming || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
+E Câu cần động từ chia: chủ ngữ The bridge chưa có động từ chia.
+#FSS M
+P Researchers studying the bones of the giant bird ______ that it could not have flown.
++ concluded
+- concluding || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
+- to conclude || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
+- having concluded || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
+E Câu cần động từ chia: chủ ngữ Researchers chưa có động từ chia.
+#FSS H
+P The idea that plants might respond to sound, long dismissed as a fantasy by most botanists, ______ serious attention in recent years.
++ has received
+- receiving || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
+- having received || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
+- to receive || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
+E Câu cần động từ chia: chủ ngữ The idea chưa có động từ chia.
+#TRA E
+P The bridge was closed for repairs. ______ drivers had to take a much longer route.
++ As a result,
+- However, || Báo hiệu đối lập hoặc nhượng bộ, không khớp quan hệ giữa hai câu này.
+- For example, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- Similarly, || Báo hiệu sự giống nhau, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là kết quả. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA E
+P The restaurant has no sign and no telephone. ______ it is full every night.
++ Nevertheless,
+- Therefore, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- For example, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- In addition, || Báo hiệu thêm ý cùng chiều, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là đối lập hoặc nhượng bộ. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA E
+P Many foods that we think of as vegetables are really fruits. ______ tomatoes, cucumbers, and pumpkins all grow from flowers and contain seeds.
++ For example,
+- However, || Báo hiệu đối lập hoặc nhượng bộ, không khớp quan hệ giữa hai câu này.
+- As a result, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- Afterward, || Báo hiệu trình tự thời gian, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là ví dụ hoặc chi tiết cụ thể. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA E
+P The company plans to lower its prices in May. ______ it will begin to offer free delivery.
++ In addition,
+- In contrast, || Báo hiệu đối lập hoặc nhượng bộ, không khớp quan hệ giữa hai câu này.
+- For example, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- Nevertheless, || Báo hiệu đối lập hoặc nhượng bộ, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là thêm ý cùng chiều. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA E
+P Fold the paper in half and crease it. ______ open it and turn it over.
++ Then,
+- However, || Báo hiệu đối lập hoặc nhượng bộ, không khớp quan hệ giữa hai câu này.
+- For example, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- In other words, || Báo hiệu diễn đạt lại, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là trình tự thời gian. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA M
+P Goldfish are said to forget everything within seconds. ______ experiments have shown that they can remember a sound for months.
++ In fact,
+- For example, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- As a result, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- Likewise, || Báo hiệu sự giống nhau, không khớp quan hệ giữa hai câu này.
+E Câu sau đưa dữ kiện thật để bác lời đồn hoặc nhấn mạnh.
+#TRA M
+P The first version of the software crashed several times a day. ______ the current version has run for two years without a failure.
++ By contrast,
+- Consequently, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- For instance, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- That is, || Báo hiệu diễn đạt lại, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là đối lập hoặc nhượng bộ. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA M
+P The desert receives less than two centimeters of rain a year. ______ its plants have developed unusual ways of collecting water from fog.
++ Accordingly,
+- Nevertheless, || Báo hiệu đối lập hoặc nhượng bộ, không khớp quan hệ giữa hai câu này.
+- For instance, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- Meanwhile, || Báo hiệu trình tự thời gian, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là kết quả. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA M
+P The architect did not want visitors to look at the building. ______ she wanted them to look through it, at the sea.
++ Rather,
+- Moreover, || Báo hiệu thêm ý cùng chiều, không khớp quan hệ giữa hai câu này.
+- Consequently, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- For example, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+E Câu trước phủ định một điều, câu sau nêu điều đúng thay cho nó.
+#TRA M
+P The town council spent the winter arguing about where to put the new clock. ______ the old one, forgotten in a storeroom, was quietly repaired by a volunteer.
++ Meanwhile,
+- Therefore, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- For example, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- In other words, || Báo hiệu diễn đạt lại, không khớp quan hệ giữa hai câu này.
+E Hai việc diễn ra cùng lúc ở hai nơi.
+#TRA M
+P Honey contains very little water, and it is slightly acidic. ______ bacteria have difficulty growing in it.
++ Consequently,
+- Nevertheless, || Báo hiệu đối lập hoặc nhượng bộ, không khớp quan hệ giữa hai câu này.
+- For example, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- Similarly, || Báo hiệu sự giống nhau, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là kết quả. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA M
+P A dolphin has a "signature whistle" that it develops when it is young and that others use to call it. ______ each dolphin has something like a name.
++ In other words,
+- However, || Báo hiệu đối lập hoặc nhượng bộ, không khớp quan hệ giữa hai câu này.
+- Afterward, || Báo hiệu trình tự thời gian, không khớp quan hệ giữa hai câu này.
+- Similarly, || Báo hiệu sự giống nhau, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là diễn đạt lại. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA M
+P Early bicycles had wheels of wood and iron. ______ in the 1880s, rubber tires filled with air made riding far more comfortable.
++ Later,
+- For example, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- Therefore, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- Likewise, || Báo hiệu sự giống nhau, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là trình tự thời gian. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA M
+P Trees in cities lower the temperature of the streets around them. ______ they absorb noise and slow the flow of rainwater into drains.
++ Moreover,
+- Nevertheless, || Báo hiệu đối lập hoặc nhượng bộ, không khớp quan hệ giữa hai câu này.
+- For example, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- Consequently, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là thêm ý cùng chiều. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA M
+P The two novels were written a century apart, in different languages. ______ they open with nearly the same sentence.
++ Still,
+- Therefore, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- For example, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- In addition, || Báo hiệu thêm ý cùng chiều, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là đối lập hoặc nhượng bộ. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA M
+P Bees warn one another of danger by releasing a scent. Ants do much the same thing. ______ some plants release chemicals that warn their neighbors of insects.
++ Similarly,
+- However, || Báo hiệu đối lập hoặc nhượng bộ, không khớp quan hệ giữa hai câu này.
+- Therefore, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- Finally, || Báo hiệu trình tự thời gian, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là sự giống nhau. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA H
+P The treatment works quickly and has few side effects. ______ it is so expensive that only a handful of hospitals offer it.
++ That said,
+- Accordingly, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- Specifically, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- Likewise, || Báo hiệu sự giống nhau, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là đối lập hoặc nhượng bộ. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA H
+P The studio's early films were made with borrowed cameras, unpaid actors, and no script. ______ they have a freshness that its later, costlier films never recovered.
++ Even so,
+- Specifically, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- Accordingly, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- Afterward, || Báo hiệu trình tự thời gian, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là đối lập hoặc nhượng bộ. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA H
+P The senator opposed the bill in committee, in the press, and on the floor. ______ when the final vote was called, she raised her hand in favor.
++ Yet,
+- Thus, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- Indeed, || Báo hiệu nhấn mạnh hoặc xác nhận, không khớp quan hệ giữa hai câu này.
+- Similarly, || Báo hiệu sự giống nhau, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là đối lập hoặc nhượng bộ. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA H
+P The chemist had not set out to invent a glue. ______ she had been trying to make a coating to which nothing would stick.
++ On the contrary,
+- As a result, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- For example, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- In addition, || Báo hiệu thêm ý cùng chiều, không khớp quan hệ giữa hai câu này.
+E Câu trước phủ định, câu sau nêu điều trái ngược mới là thật.
+#TRA H
+P Reviewers complained that the exhibition was poorly lit. ______ several of them were unable to read the labels beside the smallest paintings.
++ Specifically,
+- Nevertheless, || Báo hiệu đối lập hoặc nhượng bộ, không khớp quan hệ giữa hai câu này.
+- Consequently, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- Meanwhile, || Báo hiệu trình tự thời gian, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là ví dụ hoặc chi tiết cụ thể. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA H
+P The estimate assumes that rainfall will remain at its present level. ______ if the climate grows drier, the reservoir will empty much sooner.
++ Conversely,
+- Likewise, || Báo hiệu sự giống nhau, không khớp quan hệ giữa hai câu này.
+- For example, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- In addition, || Báo hiệu thêm ý cùng chiều, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là đối lập hoặc nhượng bộ. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA H
+P The new catalog lists every coin in the collection by date. ______ it is the first to record where each coin was found.
++ More important,
+- In contrast, || Báo hiệu đối lập hoặc nhượng bộ, không khớp quan hệ giữa hai câu này.
+- As a result, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- In other words, || Báo hiệu diễn đạt lại, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là thêm ý cùng chiều. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA H
+P Volunteers were told that the pill contained no medicine at all. ______ more than half reported that their headaches improved after they took it.
++ Nonetheless,
+- Accordingly, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- In other words, || Báo hiệu diễn đạt lại, không khớp quan hệ giữa hai câu này.
+- Moreover, || Báo hiệu thêm ý cùng chiều, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là đối lập hoặc nhượng bộ. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA H
+P Paper made from cotton can last for centuries. Paper made from wood, unless its acids are removed, turns brittle within decades. ______ many books printed in 1900 are in worse condition than books printed in 1600.
++ Thus,
+- Nevertheless, || Báo hiệu đối lập hoặc nhượng bộ, không khớp quan hệ giữa hai câu này.
+- Similarly, || Báo hiệu sự giống nhau, không khớp quan hệ giữa hai câu này.
+- Meanwhile, || Báo hiệu trình tự thời gian, không khớp quan hệ giữa hai câu này.
+E Quan hệ giữa hai câu là kết quả. Hãy che từ nối, tự nói quan hệ bằng tiếng Việt trước khi nhìn đáp án.
+#TRA H
+P Critics say that the poet repeats herself. ______ the word "river" appears in thirty of her forty poems. But no two of her rivers are alike.
++ To be sure,
+- By contrast, || Báo hiệu đối lập hoặc nhượng bộ, không khớp quan hệ giữa hai câu này.
+- Therefore, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- Afterward, || Báo hiệu trình tự thời gian, không khớp quan hệ giữa hai câu này.
+E Tác giả thừa nhận lời chê có phần đúng trước khi phản bác bằng "But".
+#WIC E
+P The instructions were so ______ that even a child could follow them.
++ simple
+- costly || costly = tốn kém: không khớp manh mối của câu.
+- distant || distant = xa xôi: không khớp manh mối của câu.
+- noisy || noisy = ồn ào: không khớp manh mối của câu.
+E Manh mối: trẻ con cũng làm theo được. simple = đơn giản.
+#WIC E
+P After three days without food, the lost hikers were ______.
++ famished
+- amused || amused = thích thú: không khớp manh mối của câu.
+- punctual || punctual = đúng giờ: không khớp manh mối của câu.
+- generous || generous = hào phóng: không khớp manh mối của câu.
+E Manh mối: ba ngày không ăn. famished = đói lả.
+#WIC E
+P The cat remained ______, not moving even its tail, until the bird had landed.
++ motionless
+- hungry || hungry = đói: không khớp manh mối của câu.
+- playful || playful = ham chơi: không khớp manh mối của câu.
+- visible || visible = nhìn thấy được: không khớp manh mối của câu.
+E Manh mối: không động đậy cả cái đuôi. motionless = bất động.
+#WIC E
+P The judge asked the witness to be more ______: "At what hour, exactly, did you see the car?"
++ specific
+- polite || polite = lịch sự: không khớp manh mối của câu.
+- creative || creative = sáng tạo: không khớp manh mối của câu.
+- patient || patient = kiên nhẫn: không khớp manh mối của câu.
+E Manh mối: hỏi chính xác mấy giờ. specific = cụ thể.
+#WIC M
+P Although the island looks ______ from the sea, more than three hundred families live in its hidden valleys.
++ uninhabited
+- inviting || inviting = hấp dẫn: không khớp manh mối của câu.
+- enormous || enormous = khổng lồ: không khớp manh mối của câu.
+- dangerous || dangerous = nguy hiểm: không khớp manh mối của câu.
+E Manh mối: although đối lập với có ba trăm gia đình. uninhabited = không có người ở.
+#WIC M
+P The vaccine must be kept cold at every stage of its journey; even an hour in the sun can ______ it useless.
++ render
+- declare || declare = tuyên bố: không khớp manh mối của câu.
+- consider || consider = xem là: không khớp manh mối của câu.
+- imagine || imagine = tưởng tượng: không khớp manh mối của câu.
+E Manh mối: cấu trúc render something useless. render = làm cho trở nên.
+#WIC M
+P The two witnesses' stories ______ on every point, even on the color of the driver's gloves.
++ coincided
+- collided || collided = va chạm: không khớp manh mối của câu.
+- expanded || expanded = mở rộng: không khớp manh mối của câu.
+- depended || depended = phụ thuộc: không khớp manh mối của câu.
+E Manh mối: khớp tới cả màu găng tay. coincided = trùng khớp.
+#WIC M
+P The mayor tried to ______ the crowd's anger by announcing that the tax would be delayed.
++ defuse
+- provoke || provoke = khơi lên: không khớp manh mối của câu.
+- imitate || imitate = bắt chước: không khớp manh mối của câu.
+- measure || measure = đo lường: không khớp manh mối của câu.
+E Manh mối: hoãn thuế để người ta bớt giận. defuse = xoa dịu.
+#WIC M
+P The evidence for the ship's location is ______: a single button, found on a beach forty kilometers away.
++ scant
+- conclusive || conclusive = có tính kết luận: không khớp manh mối của câu.
+- elaborate || elaborate = công phu: không khớp manh mối của câu.
+- abundant || abundant = dồi dào: không khớp manh mối của câu.
+E Manh mối: chỉ có một chiếc cúc áo. scant = ít ỏi.
+#WIC M
+P Once common throughout the region, the custom now ______ only in a few mountain villages.
++ persists
+- originates || originates = bắt nguồn: không khớp manh mối của câu.
+- vanishes || vanishes = biến mất: không khớp manh mối của câu.
+- competes || competes = cạnh tranh: không khớp manh mối của câu.
+E Manh mối: từng phổ biến, nay chỉ còn ở vài làng. persists = còn tồn tại.
+#WIC M
+P Rather than state her opinion openly, the critic ______ it, praising the costumes at length and saying nothing of the play.
++ implied
+- repeated || repeated = lặp lại: không khớp manh mối của câu.
+- abandoned || abandoned = từ bỏ: không khớp manh mối của câu.
+- defended || defended = bảo vệ: không khớp manh mối của câu.
+E Manh mối: không nói thẳng, chỉ khen trang phục. implied = ngụ ý.
+#WIC M
+P The bird's gray feathers are nearly ______ from the bark on which it rests; most hikers walk past without seeing it.
++ indistinguishable
+- detached || detached = tách rời: không khớp manh mối của câu.
+- protected || protected = được che chở: không khớp manh mối của câu.
+- absent || absent = vắng mặt: không khớp manh mối của câu.
+E Manh mối: người đi ngang không nhận ra. indistinguishable = không phân biệt được.
+#WIC M
+P The scientist's results could not be ______: three other laboratories followed her procedure and found nothing.
++ replicated
+- published || published = công bố: không khớp manh mối của câu.
+- summarized || summarized = tóm tắt: không khớp manh mối của câu.
+- purchased || purchased = mua: không khớp manh mối của câu.
+E Manh mối: ba phòng thí nghiệm khác làm lại không ra. replicated = lặp lại được.
+#WIC M
+P The committee's decision was ______; all nine members voted for the same design.
++ unanimous
+- hasty || hasty = vội vàng: không khớp manh mối của câu.
+- temporary || temporary = tạm thời: không khớp manh mối của câu.
+- controversial || controversial = gây tranh cãi: không khớp manh mối của câu.
+E Manh mối: cả chín người cùng một ý. unanimous = nhất trí hoàn toàn.
+#WIC M
+P A good editor removes only what is ______, leaving every sentence that does some work.
++ superfluous
+- essential || essential = thiết yếu: không khớp manh mối của câu.
+- original || original = độc đáo: không khớp manh mối của câu.
+- grammatical || grammatical = đúng ngữ pháp: không khớp manh mối của câu.
+E Manh mối: chỉ bỏ câu không có tác dụng. superfluous = thừa.
+#WIC H
+P The actor, ______ in private, became on stage a man who could not be silenced.
++ taciturn
+- flamboyant || flamboyant = phô trương: không khớp manh mối của câu.
+- wealthy || wealthy = giàu có: không khớp manh mối của câu.
+- eloquent || eloquent = hùng biện: không khớp manh mối của câu.
+E Manh mối: đối lập với người không ai bắt im được. taciturn = ít nói.
+#WIC H
+P Far from being ______, the painter's choice of blue was the result of forty trials recorded in her notebook.
++ arbitrary
+- deliberate || deliberate = có chủ ý: không khớp manh mối của câu.
+- expensive || expensive = đắt đỏ: không khớp manh mối của câu.
+- influential || influential = có ảnh hưởng: không khớp manh mối của câu.
+E Manh mối: far from + trái nghĩa với bốn mươi lần thử. arbitrary = tùy tiện.
+#WIC H
+P The general's memoir is ______ on the subject of the retreat: it gives the battle that preceded it ninety pages and the retreat itself a sentence.
++ reticent
+- eloquent || eloquent = hùng hồn: không khớp manh mối của câu.
+- accurate || accurate = chính xác: không khớp manh mối của câu.
+- repetitive || repetitive = lặp lại: không khớp manh mối của câu.
+E Manh mối: cuộc rút quân chỉ được một câu. reticent = kín tiếng.
+#WIC H
+P Economists disagree about whether the policy caused the recovery or merely ______ with it.
++ coincided
+- interfered || interfered = can thiệp: không khớp manh mối của câu.
+- competed || competed = cạnh tranh: không khớp manh mối của câu.
+- agreed || agreed = đồng ý: không khớp manh mối của câu.
+E Manh mối: merely đối lập với caused. coincided = trùng thời điểm.
+#WIC H
+P The discovery did not overturn the theory so much as ______ it, showing that the rule holds everywhere but at the smallest scales.
++ qualify
+- vindicate || vindicate = chứng minh hoàn toàn đúng: không khớp manh mối của câu.
+- refute || refute = bác bỏ: không khớp manh mối của câu.
+- popularize || popularize = phổ biến: không khớp manh mối của câu.
+E Manh mối: quy tắc vẫn đúng trừ ở cỡ nhỏ nhất. qualify = giới hạn lại phạm vi.
+#WIC H
+P His praise was so ______ that no one could be sure whether he had liked the performance or merely survived it.
++ ambiguous
+- effusive || effusive = nồng nhiệt: không khớp manh mối của câu.
+- insincere || insincere = không thành thật: không khớp manh mối của câu.
+- belated || belated = muộn màng: không khớp manh mối của câu.
+E Manh mối: không ai chắc ông thích hay không. ambiguous = mơ hồ.
+#WIC H
+P The company's records are ______ for the years of the scandal, though they are complete for every year before and after.
++ conspicuously sparse
+- remarkably thorough || remarkably thorough = đầy đủ đáng kể: không khớp manh mối của câu.
+- widely quoted || widely quoted = được trích dẫn rộng: không khớp manh mối của câu.
+- needlessly formal || needlessly formal = trang trọng thừa thãi: không khớp manh mối của câu.
+E Manh mối: though đối lập với complete. conspicuously sparse = thưa thớt lộ liễu.
+#WIC H
+P To call the village ______ is to overlook the ships' logs, which show that its merchants traded with ports on three continents.
++ insular
+- prosperous || prosperous = thịnh vượng: không khớp manh mối của câu.
+- cosmopolitan || cosmopolitan = giao lưu quốc tế: không khớp manh mối của câu.
+- ancient || ancient = cổ xưa: không khớp manh mối của câu.
+E Manh mối: sổ tàu cho thấy buôn bán với ba châu lục. insular = biệt lập.
+#WIC H
+P The reformer's gift was not for invention but for ______: she took ideas that others had proposed separately and made of them a single program.
++ synthesis
+- originality || originality = tính độc đáo: không khớp manh mối của câu.
+- persuasion || persuasion = thuyết phục: không khớp manh mối của câu.
+- secrecy || secrecy = giữ bí mật: không khớp manh mối của câu.
+E Manh mối: gộp ý người khác thành một. synthesis = tổng hợp.
+#WIC H
+P The drought ______ a crisis that had been building for years; it did not create it.
++ precipitated
+- averted || averted = ngăn được: không khớp manh mối của câu.
+- concealed || concealed = che giấu: không khớp manh mối của câu.
+- invented || invented = bịa ra: không khớp manh mối của câu.
+E Manh mối: khủng hoảng có sẵn, hạn hán chỉ kích hoạt. precipitated = làm bùng phát.
+#WIC H
+P Though the reviewer found the argument ______, she admitted that she could not say where, exactly, it went wrong.
++ unpersuasive
+- flawless || flawless = không tì vết: không khớp manh mối của câu.
+- familiar || familiar = quen thuộc: không khớp manh mối của câu.
+- concise || concise = ngắn gọn: không khớp manh mối của câu.
+E Manh mối: thấy sai mà không chỉ ra được chỗ sai. unpersuasive = không thuyết phục.
+#WIC X
+P The prime minister's candor was itself a kind of ______: by confessing freely to small errors, he kept anyone from asking about large ones.
++ concealment
+- integrity || integrity = sự chính trực: không khớp manh mối của câu.
+- naivete || naivete = sự ngây thơ: không khớp manh mối của câu.
+- contrition || contrition = sự ăn năn: không khớp manh mối của câu.
+E Manh mối: thú nhận lỗi nhỏ để giấu lỗi lớn. concealment = sự che giấu.
+K Che bốn đáp án, dịch câu bằng lời mình và tự điền một từ tiếng Việt. Manh mối quyết định nằm ở phần sau dấu câu giữa câu.
+#WIC X
+P The philosopher's prose is difficult, but its difficulty is not ______; each knotted sentence turns out, on rereading, to be the plainest way of saying what it says.
++ gratuitous
+- apparent || apparent = thấy rõ: không khớp manh mối của câu.
+- instructive || instructive = có tính giáo dục: không khớp manh mối của câu.
+- deliberate || deliberate = có chủ ý: không khớp manh mối của câu.
+E Manh mối: câu khó ấy hóa ra là cách nói giản dị nhất có thể. gratuitous = vô cớ, không cần thiết.
+K Che bốn đáp án, dịch câu bằng lời mình và tự điền một từ tiếng Việt. Manh mối quyết định nằm ở phần sau dấu câu giữa câu.
+#WIC X
+P It is a measure of how thoroughly her methods have been ______ that students now regard them as common sense and are surprised to learn that anyone had to invent them.
++ assimilated
+- contested || contested = bị tranh cãi: không khớp manh mối của câu.
+- neglected || neglected = bị bỏ quên: không khớp manh mối của câu.
+- simplified || simplified = bị đơn giản hóa: không khớp manh mối của câu.
+E Manh mối: sinh viên coi đó là lẽ thường. assimilated = tiếp thu trọn vẹn.
+K Che bốn đáp án, dịch câu bằng lời mình và tự điền một từ tiếng Việt. Manh mối quyết định nằm ở phần sau dấu câu giữa câu.
+#WIC X
+P The historian concedes that her sources are biased but denies that they are therefore ______; a lie, she observes, tells us precisely what someone wished to be believed.
++ worthless
+- partisan || partisan = thiên vị: không khớp manh mối của câu.
+- plentiful || plentiful = dồi dào: không khớp manh mối của câu.
+- corroborated || corroborated = được xác nhận: không khớp manh mối của câu.
+E Manh mối: lời nói dối vẫn cho biết điều có ích. worthless = vô giá trị.
+K Che bốn đáp án, dịch câu bằng lời mình và tự điền một từ tiếng Việt. Manh mối quyết định nằm ở phần sau dấu câu giữa câu.

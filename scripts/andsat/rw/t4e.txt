@@ -1,0 +1,213 @@
+#WIC E
+P The bakery's bread is so ______ that a line forms outside the door an hour before it opens.
++ popular
+- expensive || Đắt không giải thích vì sao có hàng người chờ.
+- fragile || Dễ vỡ không liên quan.
+- ordinary || Bình thường thì không ai xếp hàng.
+E Xếp hàng trước một giờ: được ưa chuộng.
+#WIC E
+P Dr. Alvarez asked her students not to ______ when they wrote about the experiment. "If only three plants died," she said, "do not write that most of them did."
++ exaggerate
+- hesitate || Ngập ngừng: ví dụ nói về nói quá, không phải chần chừ.
+- cooperate || Hợp tác là việc tốt, không liên quan.
+- memorize || Học thuộc: không khớp ví dụ.
+E Ba cây mà viết "phần lớn" là nói quá.
+#WIC M
+P The old map is not entirely ______: it shows the river in the right place, but it leaves out two of the region's largest towns.
++ reliable
+- ancient || "Not entirely ancient" không được giải thích bằng chi tiết sau.
+- visible || Bản đồ vẫn nhìn rõ.
+- colorful || Màu sắc không liên quan tới chỗ đúng, chỗ thiếu.
+E Có chỗ đúng, có chỗ thiếu, và câu kết thúc bằng thiếu sót: không hoàn toàn đáng tin.
+#WIC M
+P When rain finally came, the seeds that had lain ______ in the dry ground for eleven months began to grow within hours.
++ dormant
+- damaged || Hạt hỏng thì không nảy mầm.
+- exposed || "In the ground" không phải phơi ra ngoài.
+- plentiful || Số lượng không đối lập với việc bắt đầu mọc.
+E Nằm yên 11 tháng rồi mới mọc: ngủ, ngừng hoạt động (dormant).
+#WIC M
+P The two brothers have ______ habits. One is asleep by nine and awake before the sun; the other does his best work after midnight.
++ opposite
+- secret || Không có gì bí mật.
+- healthy || Không đánh giá sức khỏe.
+- similar || Ngược với chi tiết.
+E Một người ngủ sớm dậy sớm, một người thức khuya: trái ngược.
+#TSP E
+P Want to know how old a fish is? Look at its ear. Many fish have small stones in their ears that add a thin layer each day and a thicker one each year. By slicing a stone and counting the layers under a microscope, a scientist can tell a fish's age almost exactly.
+Q Which choice best states the main purpose of the text?
++ To describe a way of finding out the age of a fish
+- To explain how the ears of fish help them to hear || Không nói về nghe.
+- To argue that scientists should study more fish || Không có lời kêu gọi.
+- To compare the ages of several kinds of fish || Không so sánh loài.
+E Câu hỏi mở đầu và phần trả lời: đếm lớp đá tai để biết tuổi.
+#TSP M
+P The following text is from a story. Grandfather's watch had stopped years ago at ten past four. He wore it every day. "It's right twice a day," he liked to say, "which is more than I can say for the radio." **When he laughed, he covered the watch with his other hand, as if to keep it warm.**
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It suggests that the watch matters to the grandfather more than his joke implies.
+- It explains why the watch stopped working and has not yet been repaired. || Không nêu lý do hỏng.
+- It shows that the grandfather is embarrassed that he cannot tell the time. || Ông đùa thoải mái, không xấu hổ.
+- It indicates that the narrator does not understand the grandfather's joke. || Không có dấu hiệu.
+E Miệng thì đùa, tay thì che chở chiếc đồng hồ: tình cảm lớn hơn lời nói.
+#CTC M
+P1 Electric scooters are good for cities. A person who rides a scooter to work is one fewer person driving a car, and that means cleaner air and quieter streets.
+P2 A survey of scooter riders in one city asked how they would have made their most recent trip without a scooter. About a third said by car. Nearly half said that they would have walked.
+Q Based on the texts, how does the information in Text 2 relate to the claim in Text 1?
++ It suggests that scooters replace car trips less often than Text 1 assumes.
+- It shows that scooters are more dangerous for riders than cars are. || Không nói về an toàn.
+- It proves that scooters have made the air in one city cleaner. || Không có dữ liệu không khí.
+- It explains why many people in cities prefer scooters to cars. || Không hỏi về sở thích.
+E Text 1 cho rằng mỗi người đi scooter là bớt một xe hơi. Khảo sát: chỉ khoảng một phần ba, gần một nửa vốn sẽ đi bộ.
+#CID E
+P Most owls hunt at night, but the northern hawk owl hunts during the day. It sits at the top of a tall tree and watches the ground. Its eyesight is so sharp that it can spot a mouse from hundreds of meters away.
+Q According to the text, how is the northern hawk owl different from most owls?
++ It hunts in the daytime.
+- It has poor eyesight. || Mắt nó rất tinh.
+- It does not eat mice. || Nó săn chuột.
+- It lives on the ground. || Nó đậu trên ngọn cây.
+E Câu đầu có "but": đa số săn đêm, loài này săn ban ngày.
+#CID M
+P The first time Noor baked for the school fair, she followed the recipe exactly, and no one finished a slice. The second year she doubled the lemon. The third year she threw the recipe away. This year the cake was gone in ten minutes, and when people asked how she had made it, she honestly could not say.
+Q Which choice best states the main idea of the text?
++ Noor's baking improved as she relied less on written instructions.
+- Noor refuses to share her recipes with people who ask for them. || Cô thật sự không nói được, không phải từ chối.
+- School fairs are the best places to learn how to bake a cake. || Quá rộng.
+- Cakes with more lemon in them sell better than other cakes do. || Chỉ là một chi tiết.
+E Năm một theo đúng công thức thì dở; bỏ công thức thì bánh hết trong 10 phút.
+#COT M
+P A researcher claims that listening to birdsong can lower people's stress.
+Q Which finding, if true, would most directly support the researcher's claim?
++ Volunteers' stress levels fell more after ten minutes of recorded birdsong than after ten minutes of silence.
+- Volunteers who owned birds were more likely than others to take part in a study about birdsong and stress. || Nói về ai tham gia, không nói về tác dụng.
+- Volunteers could correctly name more kinds of birds after they had listened to ten minutes of recorded birdsong. || Đo kiến thức, không đo căng thẳng.
+- Volunteers' stress levels were higher on weekdays than on weekends, whether or not they had heard any birds. || Không cho thấy tác dụng của tiếng chim.
+E Có đo căng thẳng, có so sánh với im lặng.
+#COT E
+P In the poem, the speaker describes the city as a place that never rests.
+Q Which quotation from the poem most effectively illustrates the claim?
++ "At three the trams still sing, at four the bakers wake; / the windows pass their light from hand to hand."
+- "I came here with a suitcase and a name; / the river took no notice of us both." || Nói về người mới đến.
+- "The square is empty and the shutters down; / a single cat keeps watch above the well." || Ngược: yên tĩnh.
+- "My mother's village had one street, one bell, / and one old man who knew us all by sight." || Tả ngôi làng.
+E Ba giờ, bốn giờ sáng vẫn có tàu, thợ bánh và ánh đèn: không ngủ.
+#COQ E
+T Length of Four Rivers
+R River|Length (km)|Countries crossed
+R Danube|2,850|10
+R Mekong|4,350|6
+R Volga|3,530|1
+R Orange|2,200|4
+P A student says that a longer river does not always cross more countries. For example, ______
+Q Which choice most effectively uses data from the table to complete the example?
++ the Volga is longer than the Danube, but it crosses 1 country while the Danube crosses 10.
+- the Mekong is the longest of the four rivers in the table, with a length of 4,350 kilometers. || Chỉ có độ dài.
+- the Danube crosses 10 countries, which is more than any of the other rivers in the table does. || Chỉ có số nước.
+- the Mekong is longer than the Orange, and it crosses 6 countries while the Orange crosses 4. || Dài hơn và nhiều nước hơn: trái với ý cần minh họa.
+E Cần cặp sông dài hơn mà ít nước hơn: Volga và Danube.
+#INF E
+P Polar bears have thick white fur, but under the fur their skin is black. Black surfaces take in more heat from sunlight than white ones do. A polar bear's black skin may therefore help it to ______
++ stay warm in a cold place.
+- hide from other animals. || Da nằm dưới lông trắng nên không giúp ẩn nấp.
+- swim faster in icy water. || Không liên quan tới nhiệt.
+- grow fur more quickly. || Không có trong bài.
+E Màu đen hút nhiệt nhiều hơn: giúp giữ ấm.
+#INF M
+P A town built a new road to shorten the drive to the coast. For the first year, the trip took twenty minutes less. But the faster trip attracted more drivers, and by the third year the road was as crowded as the old one had been. The town's experience suggests that ______
++ making a road faster can lead more people to use it.
+- fewer people wanted to visit the coast after the third year. || Đường đông hơn chứ không vắng đi.
+- the old road should not have been closed to drivers. || Không nói đường cũ bị đóng.
+- roads to the coast are always more crowded than others. || Quá tuyệt đối.
+E Nhanh hơn, hút thêm xe, lại đông: đường nhanh tạo thêm nhu cầu.
+#BOU E
+P Honey never spoils if it is kept in a closed ______ jars found in ancient tombs still held honey that could be eaten.
++ container:
+- container, || Comma splice.
+- container || Hai câu dính liền.
+- container because, || Dấu phẩy sau because là sai.
+E Hai mệnh đề độc lập, câu sau minh chứng cho câu trước: hai chấm nối được.
+#BOU E
+P Did you know that the first computer mouse was made of ______
++ wood?
+- wood. || Đây là câu hỏi trực tiếp.
+- wood! || Không phải câu cảm thán.
+- wood, || Câu không thể kết thúc bằng phẩy.
+E Câu bắt đầu bằng "Did you know": câu hỏi trực tiếp, dấu hỏi.
+#BOU M
+P The author's newest ______ The Salt Road, took her nine years to write.
++ novel,
+- novel || Tên sách có dấu phẩy đóng phía sau nên phải có dấu phẩy mở.
+- novel: || Hai chấm cần mệnh đề độc lập phía trước.
+- novel; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+E "Newest novel" chỉ có một, tên sách là phần bổ sung, đặt giữa hai dấu phẩy.
+#BOU M
+P Solar ovens use no fuel and make no ______ they are useful in places where firewood is scarce.
++ smoke, so
+- smoke, || Thiếu liên từ: comma splice.
+- smoke so || Thiếu dấu phẩy trước so nối hai mệnh đề.
+- smoke || Hai câu dính liền.
+E Hai mệnh đề độc lập + quan hệ kết quả: ", so".
+#FSS E
+P Yesterday the children ______ a kite that they had made from old newspapers.
++ flew
+- fly || Yesterday cần quá khứ.
+- flown || Quá khứ phân từ cần trợ động từ.
+- are flying || Hiện tại tiếp diễn trái với yesterday.
+E Quá khứ của fly là flew.
+#FSS E
+P The dog wagged ______ tail when the mail carrier arrived.
++ its
+- it's || It's = it is.
+- its' || Dạng này không tồn tại.
+- their || Một con chó: số ít.
+E Sở hữu của it là its, không có dấu lược.
+#FSS M
+P To make the dye, workers first crush the leaves, then soak them in water, and finally ______ the liquid through cloth.
++ strain
+- straining || Phá song song với crush, soak.
+- strained || Sai thì so với crush, soak.
+- to strain || Nguyên mẫu có to không song song.
+E Ba động từ song song: crush, soak, strain.
+#TRA E
+P The theater has only sixty seats. ______ tickets for its plays are often hard to get.
++ As a result,
+- In contrast, || Không đối lập.
+- For example, || Không phải ví dụ.
+- Previously, || Không nói về thời gian trước.
+E Ít ghế nên khó mua vé: kết quả.
+#TRA M
+P Some animals change color to hide. ______ the snowshoe hare is brown in summer but white in winter, when snow covers the ground.
++ For example,
+- However, || Câu sau minh họa, không đối lập.
+- Therefore, || Không phải kết luận.
+- Instead, || Không thay thế.
+E Từ ý chung sang một con vật cụ thể: ví dụ.
+#TRA M
+P Marta speaks four languages and has worked as a guide for ten years. ______ she had never led a tour in her own hometown until last week.
++ Yet
+- Thus || Kinh nghiệm không dẫn tới việc chưa từng dẫn tour ở quê.
+- Similarly, || Không so sánh.
+- Meanwhile, || Không phải hai việc song song.
+E Nhiều kinh nghiệm mà chưa từng dẫn ở quê mình: bất ngờ, đối lập.
+#SYN E
+N Lake Baikal is in Siberia.
+N It is the deepest lake in the world.
+N It holds about one-fifth of the world's fresh surface water that is not frozen.
+N The Baikal seal lives there.
+Q The student wants to emphasize how much water Lake Baikal holds. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Lake Baikal holds about one-fifth of the world's unfrozen fresh surface water.
+- Lake Baikal, which is located in Siberia, is home to an animal called the Baikal seal. || Nói về hải cẩu.
+- Lake Baikal, the deepest lake in the world, is located in the part of Russia called Siberia. || Nói độ sâu và vị trí.
+- The Baikal seal lives in the deepest lake in the world, which is known as Lake Baikal. || Không nói lượng nước.
+E "How much water": một phần năm lượng nước ngọt bề mặt không đóng băng.
+#SYN M
+N Ukiyo-e is a type of Japanese woodblock print.
+N Hokusai's print The Great Wave was made around 1831.
+N An artist drew the design.
+N A carver cut the design into blocks of wood.
+N A printer pressed paper onto the inked blocks.
+Q The student wants to show that making a woodblock print required several people. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ To make a woodblock print, an artist drew the design, a carver cut it into wood, and a printer pressed the paper.
+- Hokusai, an artist who made ukiyo-e prints, is known for The Great Wave, a woodblock print made around 1831. || Chỉ một người.
+- Ukiyo-e prints were made by pressing sheets of paper onto blocks of wood that had been covered in ink. || Không nói ai làm.
+- The Great Wave, made around 1831, is an example of ukiyo-e, which is a type of Japanese woodblock print. || Định nghĩa và ví dụ.
+E "Several people": họa sĩ, thợ khắc, thợ in, mỗi người một việc.

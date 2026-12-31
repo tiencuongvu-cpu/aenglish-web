@@ -1,0 +1,256 @@
+#WIC X
+P Reviewers have called the novelist's prose "transparent," as if it were a window one looks through without noticing. The compliment is ______: her sentences are so carefully weighted that readers who slow down discover how much the supposed window has been arranging the view.
++ misplaced
+- gratuitous || Gratuitous = vô cớ, không cần thiết. Lời khen có lý do, chỉ là sai chỗ.
+- grudging || Grudging = miễn cưỡng. Người khen không hề miễn cưỡng.
+- prescient || Prescient = tiên tri, là lời đánh giá tích cực, trái với lập luận sau.
+K Bước 1: xác định tác giả đồng ý hay phản đối lời khen. Phần sau dấu hai chấm nói văn KHÔNG trong suốt. Bước 2: vậy lời khen sai. Bước 3: trong các từ chê, từ nào chê đúng lỗi "khen nhầm điểm"?
+E Văn được khen là "trong suốt" nhưng thật ra được sắp đặt rất kỹ. Lời khen nhắm sai đặc điểm: misplaced.
+#WIC X
+P The committee's report does not so much refute the earlier findings as ______ them, showing that they hold only for engines operating at sea level.
++ circumscribe
+- corroborate || Corroborate = xác nhận hoàn toàn, không khớp với "only".
+- obviate || Obviate = làm cho không cần thiết nữa.
+- supersede || Supersede = thay thế, gần với refute hơn là đối lập với nó.
+K "Not so much A as B": B nhẹ hơn hoặc khác hướng với A (bác bỏ). Phần sau cho định nghĩa của B: "hold only for...", tức là đúng nhưng trong phạm vi hẹp.
+E Circumscribe = giới hạn phạm vi. Gốc: circum (quanh) + scribe (vẽ): vẽ một vòng quanh.
+#WIC X
+P That the two chroniclers agree on the date of the battle is less telling than it seems, for neither account is ______ of the other: both draw on the same lost letter.
++ independent
+- critical || Phê phán nhau hay không chẳng liên quan tới việc trùng ngày.
+- worthy || Không bàn về giá trị.
+- representative || Không nói cái này đại diện cho cái kia.
+K Vì sao hai nguồn trùng nhau mà lại "ít ý nghĩa hơn ta tưởng"? Vì chúng cùng chép từ một nguồn. Từ cần điền phải phủ định đúng điều khiến sự trùng hợp có giá trị.
+E Hai nhân chứng chỉ củng cố nhau khi độc lập. Cùng lấy từ một bức thư thì không độc lập.
+#WIC X
+P Though often described as ______, the inventor in fact kept detailed records of every failed design and spoke of them freely to anyone who visited her workshop.
++ secretive
+- meticulous || Ghi chép tỉ mỉ xác nhận tính từ này, trong khi "Though... in fact" cần đối lập.
+- prolific || Số lượng phát minh không bị phản bác.
+- unsuccessful || Ghi lại thất bại không phủ định việc không thành công.
+K "Though often described as X, in fact..." nghĩa là phần sau phải bác bỏ X. Hỏi: "nói thoải mái với bất cứ ai" bác bỏ tính cách nào? Bẫy: meticulous khớp với "detailed records" nhưng ngược chiều logic.
+E Kể thất bại cho mọi người nghe trái với kín đáo, giữ bí mật.
+#TSP X
+P It is customary to say that the 1919 eclipse photographs proved Einstein right. The photographs did show starlight bending near the sun, and by roughly the predicted amount. But the plates were few, several were blurred, and the astronomers had to decide which to trust. That they decided well does not mean that they had no decision to make. A proof is a thing one is compelled to accept; what the astronomers had was a thing they were justified in accepting.
+Q Which choice best describes the function of the fourth sentence ("That... make") in the text as a whole?
++ It grants that the astronomers reached a sound conclusion while insisting that judgment was involved in reaching it.
+- It concedes that the astronomers may have allowed their expectations to determine which photographs they trusted. || Bài không cáo buộc thiên vị; nói "decided well".
+- It argues that the predicted amount of bending was too small to be measured with the equipment then available. || Bài nói đo được, gần đúng mức dự đoán.
+- It introduces a distinction between two kinds of photographic evidence that the final sentence goes on to reject. || Câu cuối phân biệt proof và justification, không bác bỏ phân biệt nào.
+K Câu dạng "That X does not mean Y" luôn làm hai việc: công nhận X, phủ nhận Y. Viết ra X và Y trước, rồi tìm đáp án có đủ cả hai vế.
+E X = họ quyết định đúng. Y = không có gì phải quyết định. Tác giả công nhận kết quả đúng, đồng thời khẳng định có phán đoán của con người.
+#TSP X
+P The following text is adapted from a novel. "He is improving," Miss Vail would say of any pupil whose father had called that week; and of the others she would say that they were "finding their feet." I had been finding mine for three terms. It was not until my uncle, who dealt in coal, sent the school a load of it in January that I was discovered to have been improving all along.
+Q Which choice best describes the main purpose of the text?
++ To convey wryly that a teacher's judgments depended on what pupils' families did for the school
+- To illustrate how a pupil's work gradually improved because of a relative's encouragement || Đọc nghĩa đen: người chú gửi than, không phải lời động viên.
+- To criticize a school for failing to keep its classrooms warm enough during the winter || Than là món quà, không phải chủ đề.
+- To suggest that a teacher was reluctant to give pupils' families honest news of their failures || Gần đúng nhưng bỏ sót mấu chốt: lời khen thay đổi theo quà tặng.
+K Văn châm biếm nói một đằng, ngụ ý một nẻo. Lập bảng: khi nào cô khen? Khi phụ huynh ghé, khi có xe than. Điều gì thay đổi ở học sinh? Không gì cả. "All along" là chỗ mỉa mai.
+E Học sinh "được phát hiện là đã tiến bộ từ lâu" ngay sau khi chú gửi than: nhận xét phụ thuộc vào quà của gia đình.
+#CTC X
+P1 Because languages lose speakers when younger generations stop using them at home, the most effective way to save an endangered language is to persuade parents to speak it to their children. Schools, however well funded, cannot substitute for the family.
+P2 In one island community, almost no parent under fifty spoke the local language. Preschools staffed by grandparents taught it to three-year-olds, who then began using it at home. Within a decade, many parents had enrolled in evening classes in order to keep up with their own children.
+Q Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?
++ By suggesting that where parents lack the language, instruction outside the home can be what brings it into the family
+- By denying that the use of a language in the home has any bearing on whether that language survives || Text 2 kể ngôn ngữ quay về nhà như một thành công, không phủ nhận vai trò gia đình.
+- By agreeing that schools are ineffective unless parents already speak the language to their children || Ngược: cha mẹ không nói được mà trường vẫn hiệu quả.
+- By claiming that grandparents rather than parents are the main reason that languages lose speakers in communities where schools offer instruction || Không ai quy lỗi cho ông bà.
+K Tìm điểm hai bài CÙNG chấp nhận (gia đình quan trọng) rồi tới điểm rẽ (trường học có thay đổi được gia đình không). Đáp án đúng chỉ bác phần rẽ; đáp án bẫy bác luôn cả phần chung.
+E Text 1: trường không thay được gia đình. Text 2: khi cha mẹ không biết tiếng, trường mầm non đưa ngôn ngữ vào gia đình.
+#CTC X
+P1 The composer's late quartets, written after he had lost his hearing, are strange because he could no longer check his ideas against actual sound. Freed from the ear, he followed logic wherever it led.
+P2 Sketchbooks from the composer's last years are crowded with revisions to the smallest details of tone color: a note moved from viola to second violin, a mute added and then struck out. A composer indifferent to how his music would sound has no reason to make such changes.
+Q Based on the texts, the author of Text 2 would most likely say that the account in Text 1
++ mistakes the loss of hearing for a loss of concern with sound.
+- overstates how unusual the late quartets are in comparison with the earlier ones. || Text 2 không bàn quartets có lạ hay không.
+- relies on sketchbooks that were not intended to be read by others. || Sketchbooks là bằng chứng của Text 2, không phải Text 1.
+- fails to explain why the composer continued to write after losing his hearing. || Text 2 không nêu thiếu sót này.
+K Viết lại từng bài thành một câu "vì... nên...". Text 1: điếc nên bỏ qua âm thanh. Text 2: sửa màu âm nên vẫn quan tâm âm thanh. Điểm va chạm chính là mắt xích "điếc → không quan tâm".
+E Các chỉnh sửa về màu âm chứng tỏ ông vẫn hình dung và quan tâm âm thanh dù không nghe được.
+#CID X
+P Critics of the city's free museums point out that most visitors are people who could easily afford a ticket. The observation is accurate, but the conclusion usually drawn from it, that free entry fails those it was meant to serve, is not. Before fees were dropped, visitors with low incomes made up four percent of a small total; they are now nine percent of a total three times as large.
+Q Based on the text, the author would most likely agree with which statement about the free museums?
++ They now serve many more people with low incomes than they did when they charged a fee.
+- They no longer attract visitors who could easily afford to pay for a ticket. || Bài công nhận đa số khách vẫn đủ tiền mua vé.
+- They have served their purpose, since people with low incomes are now a majority of visitors. || 9% không phải đa số.
+- They would attract even more people with low incomes if they charged others a small fee. || Tác giả không đề xuất thu phí.
+K Đây là câu kết hợp đọc và số học. Đừng dừng ở 4% và 9%: nhân với tổng. 4% của 1 phần là 4; 9% của 3 phần là 27. Số người thu nhập thấp tăng gần bảy lần.
+E Tỉ lệ tăng hơn gấp đôi trên tổng số gấp ba, nên số lượt khách thu nhập thấp tăng mạnh, dù họ vẫn là thiểu số.
+#CID X
+P The following text is adapted from an essay. I distrust the traveler who comes home full of answers. He has seen the market at dawn, he says, and now he understands the people. What he has understood is the market at dawn. The better traveler returns with her old certainties a little loosened, not only about the place she went but about the street she left.
+Q Based on the text, the author values travel chiefly because it can
++ unsettle what travelers had taken for granted, including about home.
+- provide travelers with a reliable understanding of other peoples. || Đây là điều tác giả NGHI NGỜ.
+- teach travelers to observe small details, such as a market at dawn. || Chi tiết chợ là ví dụ về hiểu biết hạn hẹp.
+- make travelers more content with the street on which they live. || "Certainties loosened" không phải hài lòng hơn.
+K Bài có hai nhân vật: người tác giả chê và người tác giả khen. Đáp án bẫy thường lấy đúng lời của người bị chê. Hãy khoanh "better traveler" và chỉ trả lời từ đó.
+E "Her old certainties a little loosened... about the street she left": giá trị là làm lung lay điều tưởng chắc chắn, kể cả về quê nhà.
+#COT X
+P Ecologist Ruth Okada noticed that wolves had returned to a valley and that, a few years later, willow trees along its streams had grown taller. She hypothesizes that the wolves helped the willows indirectly: elk, wary of being attacked, stopped lingering in the open areas beside streams, where they had been eating young willows.
+Q Which finding, if true, would most directly support Okada's hypothesis over the alternative that willows grew taller simply because wolves reduced the number of elk?
++ Willows grew taller beside open streams but not in dense cover where elk could hide, though the number of elk in the valley stayed about the same.
+- Willows grew taller throughout the valley in the years during which the number of elk declined most steeply, beside open streams and in dense cover alike. || Ủng hộ đúng giả thuyết ĐỐI LẬP (ít nai hơn).
+- Willows grew taller in several nearby valleys to which wolves had not yet returned during the same years. || Gợi ý nguyên nhân khác hẳn, không phải sói.
+- Elk in the valley were found to eat a wider variety of plants after the wolves returned than they had before. || Không nối với địa điểm, không phân biệt hai giả thuyết.
+K Câu hỏi có hai giả thuyết. Lập bảng dự đoán: H1 (sợ hãi) → thay đổi theo ĐỊA ĐIỂM, số nai không cần giảm. H2 (ít nai) → thay đổi khắp nơi, số nai giảm. Chọn bằng chứng mà H1 dự đoán còn H2 thì không.
+E Số nai không đổi loại H2; liễu chỉ cao ở nơi trống trải đúng như H1 dự đoán.
+#COT X
+P Art historian Nils Berg claims that a certain unsigned portrait, long attributed to a famous master, was painted by the master's daughter. He bases his claim on the brushwork in the sitter's hands.
+Q Which finding, if true, would most strongly undermine Berg's reasoning?
++ Hands in portraits from the master's workshop were routinely painted by assistants, whoever painted the rest.
+- The master's daughter is known to have signed all of the paintings that she sold to collectors. || Có thể làm yếu kết luận, nhưng không chạm tới lý lẽ dựa trên bàn tay; bức này có thể không phải bán.
+- The master painted several other portraits of the same sitter over a period of twenty years. || Không cho biết ai vẽ bức này.
+- Hands painted by the master's daughter closely resemble the hands in the unsigned portrait. || Củng cố lập luận của Berg.
+K "Undermine his REASONING" khác "undermine his CLAIM". Tìm giả định ngầm: người vẽ bàn tay là người vẽ cả bức tranh. Đánh vào giả định đó là mạnh nhất.
+E Nếu bàn tay thường do phụ tá vẽ, nét cọ ở bàn tay không cho biết ai là tác giả bức tranh.
+#COQ X
+T Applicants and Admissions at Two Programs
+R Program|Group|Applicants|Admitted
+R Design|X|80|48
+R Design|Y|20|14
+R Law|X|20|2
+R Law|Y|80|16
+P A journalist reported that a school admitted 50% of applicants from Group X but only 30% of those from Group Y and concluded that the school's programs favored Group X. A statistician disagreed, noting that ______
+Q Which choice most effectively uses data from the table to complete the statistician's point?
++ within each program, Group Y was admitted at a higher rate (70% versus 60% in Design, 20% versus 10% in Law), but most of Group Y applied to the more selective program.
+- Group X and Group Y each had a total of 100 applicants, of whom 50 from Group X and 30 from Group Y were admitted to one of the two programs. || Lặp lại số liệu của nhà báo, không phản bác.
+- the Design program admitted 62 of its 100 applicants, whereas the Law program admitted only 18 of its 100 applicants during the same period. || Cho thấy Law khó hơn nhưng chưa nói về hai nhóm.
+- Group Y had more applicants admitted to the Law program than Group X did, with 16 admitted from Group Y and only 2 from Group X. || So số lượng tuyệt đối trong khi số ứng viên khác nhau.
+K Tổng nói một đằng, từng phần nói một nẻo: nghịch lý Simpson. Hãy tính TỈ LỆ trong từng chương trình, rồi hỏi vì sao tổng lại đảo chiều (nhóm Y dồn vào chương trình khó).
+E Design: 48/80 = 60%, 14/20 = 70%. Law: 2/20 = 10%, 16/80 = 20%. Y cao hơn ở cả hai, nhưng 80 trong 100 người của Y nộp vào Law.
+#COQ X
+T Yield of Two Wheat Varieties (Tons per Hectare)
+R Variety|Wet year|Average year|Dry year
+R Sarno|6.8|5.1|1.9
+R Teva|5.0|4.6|3.8
+P An agronomist advising farmers in a region where the climate is becoming less predictable recommended Teva, even though Sarno has the higher average yield across the three kinds of years. She reasoned that for small farms, avoiding a disastrous season matters more than maximizing a good one.
+Q Which choice best describes data from the table that support the agronomist's reasoning?
++ In a dry year, Teva yields 3.8 tons per hectare, twice as much as Sarno, whose yield falls to 1.9.
+- In a wet year, Sarno yields 6.8 tons per hectare, whereas Teva yields only 5.0 tons per hectare. || Ủng hộ Sarno.
+- In an average year, the yields of Sarno and Teva differ by only half a ton per hectare. || Khác biệt nhỏ không nói về mùa thảm họa.
+- Across the three kinds of years, Sarno's average yield is 4.6, slightly higher than Teva's. || Đúng số liệu nhưng là điều cô ấy chấp nhận bỏ qua.
+K Đừng tìm số liệu "có lợi cho Teva" chung chung. Khoanh lý do cụ thể: "avoiding a disastrous season". Chỉ cột năm khô nói về mùa thảm họa.
+E Mùa tệ nhất là năm khô: 3.8 so với 1.9, gấp đôi.
+#INF X
+P A statistician studying returning warplanes was asked where armor should be added. The planes that came back had many holes in the wings and tail but few near the engine. The officers proposed reinforcing the wings and tail. The statistician pointed out that the sample included only planes that had survived. The scarcity of holes near the engine, he reasoned, therefore indicated that ______
++ planes that were hit near the engine seldom made it back.
+- enemy fire was rarely directed at the engine. || Đây là suy luận của người quên mất các máy bay không trở về.
+- the engine was already protected better than the wings and tail. || Không có thông tin này và không dùng tới ý "chỉ gồm máy bay sống sót".
+- planes with holes in the wings and tail should have been removed from the sample. || Không phải kết luận về động cơ.
+K Câu then chốt: "the sample included only planes that had survived". Hỏi: điều gì KHÔNG có trong mẫu? Những chiếc bị bắn vào động cơ. Sự vắng mặt là dữ liệu.
+E Ít lỗ gần động cơ trong số máy bay TRỞ VỀ nghĩa là bị bắn vào động cơ thì không về được. (Thiên lệch sống sót.)
+#INF X
+P In an experiment, participants who were asked to list three reasons for an opinion they held became more confident in it, while those asked to list ten became less confident. Both groups succeeded in producing the reasons requested. Since the second group had, if anything, assembled the stronger case, the researchers concluded that participants' confidence was shaped less by the reasons themselves than by ______
++ how easily the reasons came to mind.
+- how strongly they had held the opinion at first. || Hai nhóm được chia theo số lý do, không theo mức tin ban đầu.
+- how many reasons they were able to produce. || Nếu số lượng quyết định thì nhóm mười phải tin hơn.
+- how convincing others found their reasons. || Không có người khác trong thí nghiệm.
+K Loại trừ: nhóm 10 có nhiều lý do hơn, nên số lượng và sức nặng không giải thích được. Hai nhóm còn khác nhau ở đâu? Tìm 3 lý do thì dễ, tìm 10 thì vất vả.
+E Khó nghĩ ra lý do khiến người ta tưởng mình không chắc. Yếu tố quyết định là sự dễ dàng khi nhớ ra.
+#INF X
+P The law required every ship leaving the port to declare its cargo, and the port's records list no exports of tin in the 1640s. Yet customs books from three foreign ports describe tin arriving from this one in nearly every year of that decade. The foreign officials, who taxed goods on arrival, had no reason to invent shipments, whereas captains leaving the port paid a duty on every ton of tin they declared. The absence of tin from the port's records most likely reflects ______
++ a failure of captains to report the tin rather than a lack of trade in it.
+- an error by the foreign officials rather than a failure by the captains. || Bài nói họ không có lý do bịa.
+- a decline in the demand for tin during the 1640s. || Tin vẫn tới nơi gần như mỗi năm.
+- a decision by the port to stop taxing the export of tin. || Bài nói thuyền trưởng vẫn phải đóng thuế.
+K Hai nguồn mâu thuẫn: hỏi ai có ĐỘNG CƠ nói sai. Người nước ngoài không có. Thuyền trưởng khai ra là mất tiền.
+E Động cơ trốn thuế giải thích vì sao thiếc có thật mà không có trong sổ.
+#BOU X
+P The conductor had one unbreakable rule about the final ______ once it began, no one, not even a latecomer with a front-row seat, was to be let into the hall.
++ movement:
+- movement, || Comma splice: phần sau có mệnh đề chính "no one... was to be let in".
+- movement; and || Sau chấm phẩy không cần and; và mất quan hệ giải thích.
+- movement || Run-on.
+K Bỏ hết phần chen: "once it began" (mệnh đề phụ), "not even a latecomer..." (chen). Còn lại "no one was to be let into the hall": độc lập. Phần trước hứa "one rule", phần sau nêu quy tắc: hai chấm.
+E Hai mệnh đề độc lập, mệnh đề sau nêu nội dung của "one unbreakable rule".
+#BOU X
+P The botanist's notebooks, which she kept from 1921 until her ______ describe more than four hundred species, eleven of which have not been seen since.
++ death,
+- death || Phần chen "which she kept..." phải được đóng bằng dấu phẩy.
+- death; || Chấm phẩy cắt chủ ngữ notebooks khỏi động từ describe.
+- death, they || Thừa chủ ngữ: notebooks... they describe.
+K Tìm chủ ngữ và động từ chính trước: notebooks ... describe. Mọi thứ ở giữa là phần chen, đã mở bằng phẩy trước which, nên phải đóng.
+E Cặp dấu phẩy bao quanh mệnh đề quan hệ không hạn định.
+#BOU X
+P Whether the manuscript was lost in the fire or sold beforehand to pay the family's ______ a question that three generations of scholars have failed to settle.
++ debts is
+- debts, is || Cả mệnh đề Whether... là chủ ngữ; không đặt phẩy trước động từ.
+- debts; is || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- debts: is || Hai chấm cũng cắt chủ ngữ khỏi động từ.
+K Câu bắt đầu bằng Whether dễ bị tưởng là mệnh đề phụ + phẩy. Thử thay cả cụm bằng "This": "This is a question...". Vậy cụm Whether là CHỦ NGỮ.
+E Chủ ngữ dài đến đâu cũng không ngăn với động từ bằng dấu câu.
+#BOU X
+P The sculptor worked in stone, which was cheap; in bronze, when a patron could be ______ and, in her last years, in ice.
++ found;
+- found, || Các mục khác đã ngăn bằng chấm phẩy; mục cuối cũng phải vậy.
+- found || Thiếu dấu ngăn giữa hai mục của danh sách.
+- found: || Hai chấm không ngăn các mục trong danh sách.
+K Nhìn chấm phẩy đầu tiên (sau cheap): nó cho biết đây là danh sách có phẩy bên trong. Quy tắc nhất quán quyết định đáp án.
+E Danh sách ba mục: in stone...; in bronze...; and... in ice.
+#FSS X
+P Not one of the many theories that have been proposed to explain the disappearance of the settlers ______ for the abandoned tools.
++ accounts
+- account || Hòa hợp nhầm với theories hoặc settlers.
+- have accounted || Not one là số ít.
+- accounting || Câu thiếu động từ chính.
+K Gạch bỏ từng lớp: "of the many theories", "that have been proposed to explain...". Còn lại: "Not one ___". Not one = số ít.
+E Chủ ngữ thật là "Not one".
+#FSS X
+P Like those of many composers of her generation, ______
++ Boulanger's early works show the influence of older French music.
+- Boulanger showed the influence of older French music in her early works. || "Those" (các tác phẩm) không so được với một con người.
+- the influence of older French music can be heard in Boulanger's early works. || So "those" với "the influence".
+- older French music influenced the early works of Boulanger. || So "those" với "older French music".
+K "Those" thay cho danh từ nào? Danh từ đó phải xuất hiện ngay sau dấu phẩy. "Those of many composers" = works of many composers, nên sau phẩy phải là works.
+E So tác phẩm với tác phẩm: "Boulanger's early works".
+#FSS X
+P The restored theater, whose ceiling and balconies ______ painstakingly repainted by hand over six years, reopens tonight.
++ were
+- was || Hòa hợp nhầm với theater.
+- they were || Thừa chủ ngữ trong mệnh đề quan hệ.
+- being || Mệnh đề whose thiếu động từ chia.
+K Có hai mệnh đề: "The theater... reopens" và "whose ceiling and balconies ___". Chỗ trống thuộc mệnh đề thứ hai, có chủ ngữ riêng: hai thứ, số nhiều.
+E "Ceiling and balconies" là số nhiều: were.
+#TRA X
+P The study found that the new drug worked no better than a placebo in patients over sixty. ______ the researchers were encouraged, because the trial had been designed mainly to test the drug's safety, and on that score it had done very well.
++ Still,
+- Thus, || Kết quả kém không dẫn thẳng tới phấn khởi.
+- Specifically, || Câu 2 không nêu chi tiết của câu 1.
+- Meanwhile, || Không phải hai việc song song về thời gian.
+K Đọc tới "because" mới biết vì sao họ vui. Đừng chọn nhân quả chỉ vì thấy chữ because: because giải thích sự phấn khởi, còn từ cần điền nối "không hiệu quả" với "phấn khởi": trái chiều.
+E Kết quả đáng thất vọng, dù vậy vẫn phấn khởi: Still.
+#TRA X
+P A map that showed every feature of a landscape at full size would be as large as the landscape and of no use to anyone. ______ a map is valuable for what it leaves out.
++ In a sense, then,
+- On the other hand, || Câu 2 rút ra từ câu 1, không đối lập.
+- For example, || Câu 2 khái quát hơn câu 1, ví dụ phải cụ thể hơn.
+- At the same time, || Không phải ý song song hay trái chiều.
+K Hỏi chiều cụ thể/khái quát: câu 1 là một tình huống giả tưởng, câu 2 là bài học. Đi từ trường hợp tới kết luận: cần từ rút kết luận.
+E Bản đồ đầy đủ thì vô dụng, vậy giá trị nằm ở chỗ lược bỏ: "In a sense, then".
+#SYN X
+N Beatrix Potter (1866–1943) is best known as the author and illustrator of The Tale of Peter Rabbit.
+N In the 1890s she made hundreds of detailed drawings of fungi.
+N In 1897 a paper of hers on the germination of fungus spores was presented to the Linnean Society of London.
+N Women were not then permitted to attend the society's meetings.
+N Her drawings are still consulted by people who study fungi.
+Q The student wants to present Potter's scientific work to an audience that knows her only as a children's author, emphasizing its lasting value. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Beatrix Potter did more than create Peter Rabbit: the detailed drawings of fungi that she made in the 1890s are still consulted by people who study fungi.
+- Best known for The Tale of Peter Rabbit, Beatrix Potter wrote a paper that was presented to the Linnean Society of London in 1897, when women could not attend its meetings. || Có tác giả thiếu nhi + khoa học, nhưng nhấn vào rào cản, không phải giá trị lâu dài.
+- Beatrix Potter, who lived from 1866 to 1943, made hundreds of detailed drawings of fungi in the 1890s and also wrote a paper on the germination of fungus spores. || Thiếu liên hệ với điều người nghe đã biết và thiếu giá trị lâu dài.
+- The author and illustrator of The Tale of Peter Rabbit, Beatrix Potter, is still read by children and by adults around the world. || Không có công trình khoa học, và thông tin này không có trong notes.
+K Mục tiêu có BA điều kiện: công trình khoa học + nối với hình ảnh tác giả thiếu nhi + giá trị lâu dài. Lập bảng ba cột và đánh dấu từng đáp án. Đáp án bẫy đạt hai trong ba.
+E "Peter Rabbit" (điều đã biết) + "drawings of fungi" (khoa học) + "still consulted" (giá trị lâu dài).
+#SYN X
+N Lead was once added to gasoline to make engines run smoothly.
+N In the 1960s, geochemist Clair Patterson measured lead in ice layers from Greenland and Antarctica.
+N Ice formed after 1923, when leaded gasoline was first sold, contained far more lead than older ice.
+N The gasoline industry had claimed that lead levels in the environment were natural.
+N The United States began phasing out leaded gasoline in the 1970s.
+Q The student wants to explain how Patterson's measurements challenged a claim made by the gasoline industry. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ By showing that ice formed after leaded gasoline went on sale held far more lead than older ice, Patterson undercut the industry's claim that environmental lead levels were natural.
+- The gasoline industry claimed that lead levels were natural, but the United States began phasing out leaded gasoline in the 1970s, after Patterson had measured lead in polar ice. || Có claim và Patterson nhưng không nói phép đo CHỨNG MINH gì.
+- In the 1960s, geochemist Clair Patterson measured the lead in layers of ice from Greenland and Antarctica, some of which had formed before leaded gasoline was first sold in 1923. || Mô tả phép đo, không nối với luận điểm của ngành.
+- Lead, which was once added to gasoline to make engines run smoothly, was found in ice from Greenland and Antarctica by geochemist Clair Patterson. || Không nêu luận điểm bị phản bác.
+K "How X challenged Y": cần Y (lời khẳng định), X (kết quả đo) VÀ mối nối giữa hai điều. Đáp án bẫy đặt hai thứ cạnh nhau bằng "but" mà không giải thích.
+E Trước 1923 ít chì, sau 1923 nhiều chì: chì không phải tự nhiên.

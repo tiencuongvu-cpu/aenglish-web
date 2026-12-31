@@ -18,6 +18,9 @@ const eslintConfig = [
       "out/**",
       "build/**",
       "next-env.d.ts",
+      // AnDSAT is a plain static site with its own checks (scripts/andsat).
+      "public/andsat/**",
+      "scripts/andsat/**",
     ],
   },
 ];

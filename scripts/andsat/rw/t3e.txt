@@ -1,0 +1,214 @@
+#WIC E
+P The new library is easy to ______ because large signs in five languages show visitors where everything is.
++ navigate
+- forget || Biển chỉ dẫn không làm người ta quên.
+- purchase || Không ai mua thư viện.
+- describe || Biển báo giúp đi lại, không giúp mô tả.
+E Biển chỉ chỗ giúp tìm đường: navigate.
+#WIC E
+P At first the students were ______ about the new teacher, but her patience and humor soon won their trust.
++ wary
+- certain || Chắc chắn không trái với "won their trust".
+- excited || Nếu hào hứng sẵn thì không cần "but".
+- honest || Không hợp nghĩa với about the teacher.
+E "But... won their trust" cho biết lúc đầu các em chưa tin: wary = dè chừng.
+#WIC E
+P Because the recipe was written more than two hundred years ago, some of its instructions are ______. No one is sure, for example, how hot "a lively oven" was meant to be.
++ unclear
+- popular || Ví dụ cho thấy sự mơ hồ, không phải sự phổ biến.
+- delicious || Lời hướng dẫn không ngon hay dở.
+- strict || Nếu nghiêm ngặt thì đã có nhiệt độ rõ ràng.
+E "No one is sure" giải thích: hướng dẫn không rõ.
+#WIC M
+P The coach never criticized players in front of others. She would wait until practice ended and then offer her advice ______, one player at a time.
++ privately
+- angrily || Trái với hình ảnh huấn luyện viên tế nhị.
+- repeatedly || "One at a time" không có nghĩa lặp lại.
+- accidentally || Bà cố ý chờ hết buổi tập.
+E Không phê bình trước người khác, từng người một: riêng tư.
+#WIC M
+P The scientists did not expect the two rivers to ______ in chemistry, since they begin in the same mountains. Yet one carried ten times as much iron as the other.
++ differ
+- flow || Sông chảy, nhưng "flow in chemistry" vô nghĩa.
+- improve || Không có ý tốt lên.
+- agree || Họ mong hai sông GIỐNG nhau; "did not expect to agree" sẽ ngược.
+E "Yet" cho thấy điều bất ngờ là sự khác nhau. Họ không ngờ chúng khác: differ.
+#TSP E
+P Snow looks white, but each flake is clear. When light enters a pile of snow, it bounces among thousands of tiny surfaces and comes back out in every color at once. Our eyes see that mixture of colors as white.
+Q Which choice best states the main purpose of the text?
++ To explain why snow appears to be a certain color
+- To describe how snowflakes form high in the clouds || Không nói về cách hình thành.
+- To compare the snow of one region with that of another || Không có vùng nào được nhắc.
+- To argue that people should study light more carefully || Không có lời kêu gọi.
+E Cả đoạn trả lời câu hỏi: vì sao tuyết trông trắng.
+#TSP M
+P The following text is from a story. My brother packed for college in ten minutes. **Then he spent an hour in the kitchen, opening drawers he had opened all his life.** When Mother asked what he was looking for, he said, "Nothing. Just looking."
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It hints that the brother feels something about leaving that he does not say.
+- It shows that the brother has forgotten where he put some of his belongings. || Cậu nói không tìm gì cả.
+- It explains why the brother needed so little time to pack for his college. || Không giải thích việc gói đồ nhanh.
+- It suggests that the mother has moved things around in the family's kitchen. || Ngăn kéo quen thuộc cả đời, không có gì bị đổi.
+E Gói đồ 10 phút mà ở bếp một giờ, rồi nói "just looking": cậu lưu luyến mà không nói ra.
+#CTC M
+P1 School gardens are a fine way to teach science. Students who plant seeds and measure their growth learn how to observe closely, record results, and ask questions.
+P2 Many schools begin gardens with enthusiasm and abandon them within three years. The usual reason is simple: no one has been chosen to care for the plants during the summer. Schools that name a summer caretaker before planting are far more likely to keep their gardens.
+Q Which choice best describes the relationship between the texts?
++ Text 1 presents a benefit of school gardens, while Text 2 discusses what is needed to keep them going.
+- Text 1 describes a problem with school gardens, while Text 2 argues that the problem cannot be solved. || Text 1 chỉ khen; Text 2 có đưa giải pháp.
+- Text 1 explains how to plant a garden, while Text 2 explains how students should measure its growth. || Text 2 không nói về đo cây.
+- Text 1 argues against school gardens, while Text 2 lists several reasons that schools should have them. || Đảo ngược thái độ của Text 1.
+E Text 1: lợi ích học khoa học. Text 2: điều kiện để vườn không bị bỏ, đó là người chăm mùa hè.
+#CID E
+P Violins are often made from two kinds of wood. The front, which must vibrate easily, is usually spruce, a light wood. The back is usually maple, which is heavier and stronger and helps send the sound out toward the listeners.
+Q According to the text, why is spruce used for the front of a violin?
++ It vibrates easily.
+- It is stronger than maple. || Ngược: maple khỏe hơn.
+- It costs less than maple. || Không nói về giá.
+- It protects the violin's back. || Không có trong bài.
+E "The front, which must vibrate easily, is usually spruce".
+#CID E
+P When the bus route was cut, Mrs. Adeyemi began driving three neighbors to the market on Saturdays. Soon there were six neighbors and two cars, then a schedule taped to the wall of the laundry room. By spring, the group had a name, a waiting list, and a plan to buy a van.
+Q Which choice best states the main idea of the text?
++ One person's small act of help grew into an organized service.
+- Losing a bus route forced many residents to leave the area. || Không ai rời đi.
+- Markets are more crowded on Saturdays than on other days. || Không có so sánh.
+- Buying a van costs less than driving several different cars. || Không nói về chi phí.
+E Chuỗi phát triển: ba người, sáu người, lịch, tên nhóm, kế hoạch mua xe.
+#COT M
+P A teacher claims that students remember new vocabulary better when they use the words in their own sentences than when they copy definitions.
+Q Which finding, if true, would most directly support the teacher's claim?
++ A week later, students who had written their own sentences recalled more of the words than students who had copied definitions.
+- Students who wrote their own sentences said that they enjoyed the activity more than they enjoyed copying definitions from a book. || Thích hơn không phải nhớ hơn.
+- Students who copied definitions finished the activity in much less time than students who wrote their own sentences did. || Thời gian làm không phải trí nhớ.
+- Students who read many books usually know more words than students who seldom read, whichever activity they are given in class. || Không so sánh hai cách học.
+E Cần dữ liệu về NHỚ và so sánh đúng hai cách: viết câu và chép định nghĩa.
+#COT M
+P In a short story, a character named Bao is described by his neighbors as generous, though he tries to hide his kindness.
+Q Which quotation from the story most effectively illustrates the claim?
++ "He left the repaired bicycle at the boy's gate before sunrise and, when thanked, said that he knew nothing about it."
+- "He kept two dogs, a rooster, and a radio that played from morning until night, whether or not he was at home." || Không cho thấy lòng tốt.
+- "He told everyone at the market how much he had given to the school, and then he told them again." || Hào phóng nhưng khoe, trái với "tries to hide".
+- "He was the tallest man on the street, and children used to guess how old he was from the gray in his beard." || Chỉ tả ngoại hình.
+E Có đủ hai ý: tử tế (sửa xe) và giấu đi (để trước bình minh, chối).
+#COQ E
+T Languages Offered at Four Schools
+R School|Number of languages|Students studying a language
+R North|3|210
+R East|5|180
+R West|2|240
+R South|4|150
+P A student notes that offering more languages does not always mean that more students study one. For example, ______
+Q Which choice most effectively uses data from the table to complete the example?
++ West offers only 2 languages but has 240 language students, more than any other school.
+- East offers 5 languages, which is more than the number offered at any of the other schools. || Chỉ nói số ngôn ngữ, chưa nói số học sinh.
+- North offers 3 languages and has 210 language students, while South offers 4 languages in all. || Thiếu số học sinh của South.
+- South has 150 language students, the smallest number of students at any of the four schools. || Thiếu số ngôn ngữ.
+E Cần cặp dữ liệu ngược chiều: ít ngôn ngữ nhất (2) mà nhiều học sinh nhất (240).
+#INF M
+P Camels were once thought to store water in their humps. In fact, the humps are made of fat. When food is scarce, a camel's body uses this fat for energy, and the hump grows smaller. A camel with a small, drooping hump, therefore, ______
++ has probably not been eating enough for some time.
+- has probably just had a great deal of water to drink. || Bướu không chứa nước.
+- must be younger than the other camels in its group. || Không nói về tuổi.
+- will never again be able to store fat in its hump. || Đi quá xa.
+E Thiếu ăn làm bướu nhỏ lại, nên bướu nhỏ là dấu hiệu thiếu ăn.
+#INF M
+P In a study, people waiting in line were told either how long the wait would be or nothing at all. Both groups waited exactly ten minutes. Those who had been told the time rated the wait as much less unpleasant. This result suggests that ______
++ knowing how long a wait will last can make it easier to bear.
+- people usually guess that a wait will be shorter than it is. || Không có dữ liệu về việc đoán.
+- lines move faster when people are told how long they are. || Cả hai nhóm đều chờ đúng 10 phút.
+- most people would rather wait alone than wait with others. || Không được nghiên cứu.
+E Thời gian như nhau, chỉ khác thông tin, nên thông tin làm chờ đợi dễ chịu hơn.
+#BOU E
+P The hikers reached the cabin just before ______ snow had already covered the path behind them.
++ dark;
+- dark, || Hai mệnh đề độc lập nối bằng phẩy là comma splice.
+- dark || Hai câu dính liền.
+- dark, and, || Dấu phẩy thừa sau "and".
+E Hai câu đầy đủ, không có liên từ: chấm phẩy.
+#BOU E
+P The market sells fresh ______ bread, and flowers every morning except Monday.
++ fish,
+- fish || Danh sách ba món cần phẩy sau món đầu.
+- fish; || Danh sách đơn giản dùng phẩy, không dùng chấm phẩy.
+- fish: || Hai chấm cắt đôi danh sách.
+E Danh sách A, B, and C: fish, bread, and flowers.
+#BOU M
+P Lagos, Nigeria's largest ______ is home to one of the busiest film industries in the world.
++ city,
+- city || Cụm chú thích đã mở bằng dấu phẩy sau Lagos nên phải đóng.
+- city; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- city, it || Thừa chủ ngữ: Lagos ... it is.
+E "Nigeria's largest city" là phần chú thích cho Lagos, cần phẩy hai đầu.
+#BOU M
+P When the power went ______ the nurses switched on the lamps that they kept for storms.
++ out,
+- out || Mệnh đề phụ đứng trước cần dấu phẩy.
+- out; || Mệnh đề "When..." không độc lập.
+- out. || Tạo câu cụt bắt đầu bằng When.
+E Mệnh đề When đứng đầu câu, ngăn bằng dấu phẩy.
+#FSS E
+P The bird in the top branches ______ every morning at five o'clock.
++ sings
+- sing || Chủ ngữ là bird, số ít; "branches" chỉ gây nhiễu.
+- singing || Không phải động từ chia.
+- have sung || Sai số: bird has sung.
+E Bỏ "in the top branches": The bird sings.
+#FSS M
+P Neither of my sisters could find ______ passport on the morning of the trip.
++ her
+- their || Trong đề SAT, "Neither" là số ít nên đại từ số ít.
+- they're || They're = they are.
+- hers || Hers đứng một mình, không đi trước danh từ.
+E Chủ ngữ là Neither (số ít, nữ), cần tính từ sở hữu số ít: her.
+#FSS M
+P The museum's guides know a great deal about ______ history, and several were born there.
++ the town's
+- the towns || Danh từ số nhiều không có sở hữu.
+- the towns' || Số nhiều sở hữu, nhưng "there" chỉ một thị trấn.
+- the town || Thiếu dấu sở hữu trước history.
+E Một thị trấn + sở hữu: town's.
+#TRA E
+P Bamboo grows remarkably fast. ______ some kinds can grow almost a meter in a single day.
++ In fact,
+- However, || Câu sau củng cố câu trước, không đối lập.
+- Instead, || Không có sự thay thế.
+- Finally, || Không phải bước cuối của chuỗi.
+E Câu sau là dữ kiện mạnh hơn, xác nhận câu trước: In fact.
+#TRA E
+P First, soak the beans overnight. ______ rinse them and place them in a large pot with fresh water.
++ Next,
+- For example, || Không phải ví dụ.
+- In contrast, || Không đối lập.
+- Similarly, || Đây là bước tiếp theo, không phải điều tương tự.
+E Trình tự: First ... Next.
+#TRA M
+P Trains between the two cities take four hours. Flights take only one. ______ once travel to and from the airports is counted, the two trips take about the same time.
++ However,
+- Therefore, || Chuyến bay một giờ không dẫn tới kết quả "bằng nhau".
+- In other words, || Không phải diễn đạt lại.
+- For instance, || Không phải ví dụ.
+E Tưởng máy bay nhanh hơn, nhưng tính cả đường ra sân bay thì bằng nhau: đối lập.
+#SYN E
+N Sepak takraw is a sport played in Southeast Asia.
+N Players use their feet, knees, chests, and heads.
+N They hit a ball over a net.
+N The ball was traditionally woven from rattan.
+N Volleyball players use their hands.
+Q The student wants to emphasize a difference between sepak takraw and volleyball. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Volleyball players use their hands, but sepak takraw players use their feet, knees, chests, and heads.
+- Sepak takraw is a sport played in Southeast Asia with a ball that was traditionally woven from rattan. || Không nhắc volleyball.
+- In sepak takraw, as in volleyball, players on two teams try to hit a ball over a net that stands between them. || Nêu điểm giống.
+- Sepak takraw players hit a ball over a net by using several parts of the body, including the head and knees. || Không nhắc volleyball.
+E "A difference between" cần cả hai môn và điểm khác: tay và chân, gối, ngực, đầu.
+#SYN M
+N Beatrix Potter wrote and illustrated children's books.
+N She also studied fungi.
+N She made hundreds of detailed drawings of mushrooms.
+N In 1897, a paper of hers was presented to the Linnean Society of London.
+N Women could not attend the society's meetings at that time.
+Q The student wants to introduce Beatrix Potter's scientific work to readers who know only her children's books. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Known for her children's books, Beatrix Potter also studied fungi and made hundreds of detailed drawings of mushrooms.
+- Beatrix Potter wrote and illustrated many children's books, which are still loved by readers in many countries around the world. || Không có phần khoa học.
+- Women could not attend the meetings of the Linnean Society of London in 1897, when a paper was presented there. || Không giới thiệu công việc của bà.
+- In 1897, a paper about fungi was presented to the Linnean Society of London, whose meetings women could not attend. || Không nhắc tên bà hay phần độc giả đã biết.
+E Nối điều người đọc đã biết (sách thiếu nhi) với điều mới (nghiên cứu nấm).

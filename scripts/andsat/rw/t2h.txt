@@ -1,0 +1,212 @@
+#WIC H
+P The biography is admirably ______: although its author plainly admires her subject, she devotes an entire chapter to his failures as a father.
++ evenhanded
+- effusive || Effusive = khen ngợi dạt dào, trái với chương về thất bại.
+- concise || Độ dài không liên quan.
+- speculative || Không nói về suy đoán.
+E Ngưỡng mộ nhưng vẫn dành cả chương cho thất bại: công bằng, evenhanded.
+#WIC H
+P It would be ______ to attribute the city's recovery to any single policy; falling rents, a new rail line, and simple luck all played a part.
++ reductive
+- generous || Vấn đề là đơn giản hóa, không phải hào phóng.
+- customary || Bài không nói đó là thói quen.
+- impartial || Impartial là khen, trái với hàm ý phê phán.
+E Quy nhiều nguyên nhân về một: reductive = đơn giản hóa quá mức.
+#WIC H
+P The senator's opposition to the bill, once vocal, has grown ______ in recent weeks: she has declined interviews and removed the subject from her speeches.
++ muted
+- strident || Strident = gay gắt, trái với việc im lặng.
+- principled || Không nói về nguyên tắc.
+- predictable || Không giải thích việc từ chối phỏng vấn.
+E "Once vocal" đối lập với hiện tại; từ chối phỏng vấn, không nhắc tới: trở nên lặng lẽ, muted.
+#WIC H
+P Linguists had assumed that the inscription was purely ornamental, but the discovery of the same sequence of marks on forty unrelated objects ______ that view, implying that the marks carried meaning.
++ undermined
+- typified || Typified = tiêu biểu cho, không phản bác.
+- anticipated || Dự đoán trước, sai logic.
+- reiterated || Lặp lại quan điểm, trái với "but".
+E "But" + bằng chứng rằng ký hiệu có nghĩa: làm lung lay quan điểm cũ.
+#WIC M
+P In spoken conversation, pauses are not empty. A pause of even half a second can ______ hesitation, disagreement, or respect, depending on the culture of the speakers.
++ signal
+- prevent || Khoảng lặng không ngăn các điều này.
+- outlast || Không hợp nghĩa.
+- require || Khoảng lặng không đòi hỏi sự do dự.
+E "Not empty": khoảng lặng mang ý nghĩa, tức là báo hiệu.
+#TSP H
+P The following text is adapted from a short story. "You'll want the window seat," the stranger said, and Ada, who had wanted it since the platform, said that she did not mind either way. It was a thing she had learned young, this handing back of what she had not yet been given. She sat on the aisle for six hours and could have told you, afterward, the exact color of the stranger's sleeve.
+Q Which choice best describes the function of the second sentence in the text as a whole?
++ It presents Ada's response to the stranger as an instance of a long-standing habit.
+- It explains why the stranger offered Ada the window seat. || Không nói động cơ của người lạ.
+- It suggests that Ada regrets having boarded the train. || Tiếc chỗ ngồi, không phải tiếc chuyến đi.
+- It shows that Ada has met the stranger before and does not wish to speak to her. || Không có dấu hiệu quen biết.
+E "A thing she had learned young, this handing back": hành động vừa rồi là một thói quen hình thành từ nhỏ.
+#TSP H
+P Because glaciers flow, objects buried in them move. In 1991 hikers in the Alps found the body of a man who had died more than five thousand years earlier; he had been preserved because he fell into a hollow in the rock, over which the ice slid without dragging him along. Anyone hoping to find more such bodies should therefore look not where glaciers are largest but where the ground beneath them is most uneven.
+Q Which choice best describes how the text is organized?
++ It states a general fact, describes an exception and its cause, and draws a practical conclusion.
+- It poses a question, considers several answers, and rejects all of them. || Không có câu hỏi hay nhiều đáp án.
+- It narrates a discovery and then disputes its importance. || Không phủ nhận tầm quan trọng.
+- It describes a method, lists its flaws, and proposes a replacement that avoids each of those flaws. || Không có phương pháp bị thay thế.
+E Câu 1: quy luật (vật trong băng di chuyển). Câu 2: ngoại lệ và lý do (rơi vào hõm đá). Câu 3: "therefore" + nơi nên tìm.
+#CTC H
+P1 Literary critic Joan Pell argues that a translator should be invisible. The reader of a translated novel, she writes, ought to forget that it was ever written in another language.
+P2 Translator Kenji Arata leaves certain words in his translations untranslated and unexplained. A reader who stumbles over an unfamiliar word, he says, has been told something true: that the book comes from somewhere else and that not everything in it was made for them.
+Q Based on the texts, how would Arata (Text 2) most likely respond to Pell's argument (Text 1)?
++ By contending that making readers forget a work's origins hides something they ought to notice
+- By conceding that unexplained words are a flaw that translators should try to avoid || Ông cố ý giữ lại những từ đó.
+- By claiming that novels should be read only in the language in which they were written || Ông vẫn dịch.
+- By suggesting that readers seldom notice the choices that translators make || Ông muốn họ nhận ra.
+E Pell: độc giả nên QUÊN đây là bản dịch. Arata: vấp vào từ lạ cho độc giả biết "something true" về nguồn gốc. Hai quan điểm đối lập ở chỗ có nên che nguồn gốc hay không.
+#CID H
+P Physicists sometimes describe a theory as "beautiful," meaning roughly that it explains much with little. Historian of science Leah Abrams cautions against taking the word as a compliment to nature. The theories that seem beautiful to a generation, she notes, are the ones that resemble what that generation was trained on. Beauty in this sense may tell us less about whether a theory is true than about where its admirers went to school.
+Q Which choice best states the main idea of the text?
++ Judgments that a theory is beautiful may reflect physicists' training more than the theory's accuracy.
+- Physicists should be trained to recognize beautiful theories. || Trái hướng lời cảnh báo.
+- Theories that explain much with little are usually false, even when many physicists consider them to be beautiful. || Bài không nói chúng sai.
+- Each generation of physicists rejects the theories of the previous one. || Trái: họ thích cái giống những gì đã học.
+E Câu cuối: vẻ đẹp cho biết nơi người khen được đào tạo hơn là lý thuyết đúng hay sai.
+#CID M
+P Peat bogs form where dead plants pile up in wet ground faster than they can decay. Because the plants' carbon stays locked in the soil, bogs hold roughly twice as much carbon as all the world's forests, though they cover far less land. When a bog is drained for farming, air reaches the peat, decay resumes, and the carbon begins to escape.
+Q According to the text, what happens when a peat bog is drained?
++ Plant material that had been preserved starts to break down.
+- New plants begin to pile up more quickly than before. || Bài không nói cây mới tích tụ.
+- The soil absorbs more carbon from nearby forests and rivers. || Carbon thoát ra, không phải hút vào.
+- The land becomes too dry to be farmed. || Người ta rút nước để làm ruộng.
+E "Air reaches the peat, decay resumes": xác thực vật được giữ lại bắt đầu phân hủy.
+#COT H
+P Psychologist Nadia Karim proposes that people judge a task as harder when its instructions are printed in a font that is difficult to read, because they mistake the effort of reading for the effort of doing.
+Q Which finding, if true, would most directly support Karim's explanation?
++ When participants were told that the font was hard to read, their judgments of the task's difficulty no longer depended on the font.
+- Participants who read the hard-to-read font took longer to finish the task itself and made more mistakes than those who read the easier font. || Nếu việc thật sự khó hơn thì không còn là "nhầm lẫn".
+- Participants said that they disliked the hard-to-read font. || Không thích font không cho thấy sự nhầm lẫn.
+- Participants who had done the task before judged it easier than those who had not. || Kinh nghiệm là yếu tố khác.
+E Cơ chế là NHẦM LẪN nguồn gốc của sự vất vả. Khi được chỉ rõ nguồn gốc (do font), họ hết nhầm, và tác động biến mất. Đó là kiểm chứng thẳng vào cơ chế.
+#COT H
+P Historian Rafael Duarte claims that a port city's population grew in the 1700s primarily because people moved there from the countryside, not because more children were born in the city.
+Q Which finding, if true, would most directly support Duarte's claim?
++ In most years, burials in the city's records outnumbered baptisms, yet the number of households rose steadily.
+- The city's records list more baptisms in the 1700s than in the 1600s. || Gợi ý sinh nhiều hơn, nghiêng về giải thích đối lập.
+- Several rural villages near the city also grew during the 1700s. || Nếu làng cũng tăng thì không rõ có di cư.
+- Ships from the port carried more goods in the 1700s than ever before, and more merchants chose to live there. || Thương mại không trực tiếp cho biết nguồn dân số.
+E Chết nhiều hơn sinh mà số hộ vẫn tăng: phần tăng phải đến từ người nhập cư. Loại được giải thích đối lập.
+#COQ H
+T Mean Reaction Time (Milliseconds) by Hours of Sleep and Caffeine
+R Hours of sleep|No caffeine|Caffeine
+R 8|250|246
+R 6|281|262
+R 4|342|301
+P Researchers measured how quickly participants responded to a signal after different amounts of sleep, with and without caffeine. They concluded that caffeine is most helpful to people who have slept the least but does not fully make up for lost sleep. The data support both parts of this conclusion: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ caffeine shortened reaction time by 41 milliseconds after four hours of sleep but by only 4 after eight, and participants who slept four hours with caffeine (301) were still slower than those who slept eight without it (250).
+- participants who slept four hours without caffeine had the slowest mean reaction time, 342 milliseconds, and those who slept eight hours with caffeine had the fastest, 246. || Chỉ nêu hai cực, không cho thấy mức giúp của caffeine theo giờ ngủ.
+- caffeine shortened reaction time after eight, six, and four hours of sleep, and participants who slept six hours with caffeine (262) were faster than those who slept six hours without it, which shows how useful caffeine can be. || Chỉ nói có tác dụng, không chứng minh hai phần của kết luận.
+- participants who slept six hours with caffeine (262) were nearly as fast as those who slept eight hours without it (250). || Chỉ hỗ trợ một phần, và không so sánh mức giúp giữa các nhóm.
+E Kết luận có HAI phần. Phần 1: so mức giảm 342−301 = 41 với 250−246 = 4. Phần 2: 301 vẫn chậm hơn 250.
+#INF H
+P When a species of cricket arrived on an island about a century ago, its males sang to attract females. A parasitic fly that locates crickets by their song arrived later. Within about twenty generations, most males on the island had a wing shape that makes singing impossible. Silent males can mate only by waiting near a male that still sings and intercepting the females he attracts. If every male on the island became silent, then ______
++ the advantage that silence gives an individual male would come at the cost of his ability to find mates.
+- the flies would locate crickets more easily than before. || Ruồi tìm bằng tiếng hát; không còn tiếng thì khó hơn.
+- females would begin to sing in order to attract males that had stopped singing on the island. || Vô căn cứ.
+- the wing shape that prevents singing would provide greater protection than it does now. || Sự bảo vệ không phải điều thay đổi theo lập luận về ghép đôi.
+E Con câm phụ thuộc vào con còn hát để gặp con cái. Không còn con nào hát thì chiến lược "chặn đường" sụp đổ.
+#INF H
+P Forgers of old maps often artificially age the paper, but they rarely consider the ink. Iron-based ink, used for centuries, slowly eats into paper, so that on a genuine map the lines appear faintly on the back of the sheet. A certain map, said to date from 1540 and drawn in iron-based ink, shows no trace of its lines on the back. Taken by itself, this observation ______
++ gives reason to doubt that the map is as old as claimed.
+- proves that the map's paper was made recently. || "Proves" quá mạnh, và mực không cho biết tuổi giấy.
+- shows that the map was not drawn in iron-based ink. || Bài nói rõ là mực sắt.
+- confirms that the map was made in the sixteenth century. || Trái chiều bằng chứng.
+E Bản thật phải có vết mực thấm mặt sau; bản này không có. "Taken by itself" yêu cầu kết luận thận trọng: có lý do để nghi ngờ, không phải chứng minh.
+#BOU H
+P The archive holds letters, diaries, and ship ______ of these, the logs have proved the most useful to climate scientists.
++ logs;
+- logs, || Comma splice.
+- logs || Run-on.
+- logs: and || Không dùng hai chấm rồi "and" để nối hai câu.
+E "The archive holds..." và "of these, the logs have proved..." đều độc lập. "Of these" mở đầu câu thứ hai.
+#BOU H
+P Mathematician Emmy Noether's most famous result ______ that every symmetry in the laws of physics corresponds to a quantity that is conserved.
++ shows
+- shows, || Không đặt phẩy giữa động từ và mệnh đề that làm tân ngữ.
+- , shows || Không đặt phẩy giữa chủ ngữ và động từ.
+- shows: || Hai chấm không đứng giữa động từ và tân ngữ.
+E Chủ ngữ + shows + that-clause: liền mạch, không dấu.
+#BOU H
+P The fungus spreads in one of two ways ______ by releasing spores into the wind or by sending threads through the soil.
++ —either
+- ; either || Sau chấm phẩy phải là mệnh đề độc lập.
+- . Either || Tạo câu cụt.
+- either, || Dấu phẩy sau either sai chỗ và thiếu dấu ngắt trước nó.
+E Phần sau chỉ là cụm từ giải thích "two ways". Dấu gạch ngang (hoặc hai chấm) giới thiệu được phần giải thích này.
+#BOU H
+P Critics called the building ______ its architect, who had spent nine years on the design, called it finished.
++ "incomplete";
+- "incomplete", || Comma splice.
+- "incomplete" || Run-on.
+- "incomplete," and, || Dấu phẩy thừa sau and.
+E Hai mệnh đề độc lập đối nhau: Critics called... / its architect... called it finished. Dùng chấm phẩy.
+#FSS H
+P Neither the director nor the actors ______ aware that the final scene had been filmed with the wrong lens.
++ were
+- was || Với neither... nor, động từ theo chủ ngữ gần nhất: actors.
+- is || Sai số và sai thì.
+- has been || Sai số.
+E Neither A nor B: hòa hợp với B. B là "the actors", số nhiều.
+#FSS H
+P The archivist recommended that each photograph ______ in a separate sleeve before the collection was moved.
++ be stored
+- is stored || Sau recommend that dùng động từ nguyên thể (subjunctive).
+- was stored || Quá khứ đơn sai cấu trúc.
+- being stored || Mệnh đề that thiếu động từ chia.
+E Recommend / suggest / insist / require + that + S + động từ nguyên thể: "that each photograph be stored".
+#FSS H
+P The influence of the two teachers on her later work ______ in every essay she published after 1950.
++ is evident
+- are evident || Hòa hợp nhầm với teachers.
+- being evident || Câu thiếu động từ chính.
+- have been evident || Số nhiều.
+E Chủ ngữ là "The influence", số ít; gạch bỏ "of the two teachers on her later work".
+#TRA H
+P Many histories credit the printing press with creating the modern idea of an author. ______ readers had been collecting, comparing, and arguing about the works of named writers for centuries before the first press was built.
++ However,
+- Therefore, || Câu sau không phải kết quả của lời khẳng định mà làm nó yếu đi.
+- For example, || Đây là phản chứng, không phải ví dụ ủng hộ.
+- Likewise, || Hai câu ngược chiều nhau.
+E Nếu ý niệm tác giả có trước máy in thì máy in không tạo ra nó: đối lập, However.
+#TRA H
+P Desert soils often have a dark crust made of living bacteria and lichens. The crust holds sand in place and captures nitrogen from the air. ______ a single footprint can destroy a patch that took decades to form.
++ For all its usefulness, though,
+- Because of these benefits, || Lợi ích không phải nguyên nhân khiến nó dễ vỡ.
+- In much the same way, || Không có so sánh tương tự.
+- To that end, || Không nói về mục đích.
+E Hai câu đầu: hữu ích. Câu sau: mong manh. Cần cụm nhượng bộ "hữu ích là vậy, nhưng".
+#TRA H
+P The play closed after nine performances, and its reviews were savage. ______ it changed the career of its lighting designer, whose work on the production was noticed by three visiting directors.
++ Nonetheless,
+- Consequently, || Đánh giá tệ không dẫn tới thành công của nhà thiết kế.
+- Namely, || Không kể tên hay làm rõ điều vừa nêu.
+- Likewise, || Hai kết quả trái chiều.
+E Vở diễn thất bại, dù vậy vẫn đem lại cơ hội cho một người: nonetheless.
+#SYN H
+N Cartographer Marie Tharp (1920–2006) mapped the ocean floor from sound measurements.
+N In the early 1950s, she noticed a deep valley running along the middle of the Atlantic floor.
+N She believed the valley showed that the ocean floor was splitting apart.
+N Her colleague Bruce Heezen at first dismissed the idea as "girl talk."
+N Later evidence, including the locations of earthquakes along the valley, supported Tharp's view.
+Q The student wants to emphasize that Tharp's interpretation was eventually vindicated. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although Bruce Heezen at first dismissed Tharp's idea that the ocean floor was splitting apart, later evidence, including the locations of earthquakes, supported it.
+- Marie Tharp mapped the ocean floor from sound measurements, and in the early 1950s she noticed a deep valley running along the middle of the Atlantic floor, where earthquakes occur. || Không nói ý kiến của bà được chứng minh đúng.
+- Bruce Heezen, a colleague of Marie Tharp, dismissed her idea as "girl talk." || Chỉ có phần bị bác bỏ.
+- Earthquakes occur along a deep valley that runs along the middle of the Atlantic floor. || Không nhắc tới Tharp.
+E Vindicated = được chứng minh là đúng sau khi bị nghi ngờ. Cần cả hai nửa: bị bác bỏ → bằng chứng ủng hộ.
+#SYN H
+N Researchers studied two methods of removing salt from seawater.
+N Method A costs $0.80 per cubic meter and uses 3 kilowatt-hours of energy.
+N Method B costs $1.10 per cubic meter and uses 1 kilowatt-hour of energy.
+N Method B's equipment lasts about twice as long as Method A's.
+Q The student wants to make a case for Method B to an audience concerned mainly with energy use. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Method B removes salt from a cubic meter of seawater using one-third of the energy that Method A requires.
+- Method B costs $1.10 per cubic meter, while Method A costs only $0.80. || Nói về chi phí, còn bất lợi cho B.
+- Method B's equipment lasts about twice as long as Method A's does. || Lợi thế của B nhưng không phải điều người nghe quan tâm.
+- Methods A and B both remove salt from seawater, but they differ in cost and in energy use per cubic meter. || Trung lập, không thuyết phục cho B.
+E Người nghe quan tâm NĂNG LƯỢNG: 1 so với 3 kWh, tức là một phần ba.

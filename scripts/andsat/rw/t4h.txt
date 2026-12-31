@@ -1,0 +1,213 @@
+#WIC M
+P The surgeon's memoir is refreshingly ______. Where others in her position have written of their triumphs, she devotes entire chapters to operations that went wrong and to what she should have noticed sooner.
++ candid
+- triumphant || Bà làm ngược với những người viết về chiến thắng.
+- technical || Đoạn văn nói về sự thật thà, không phải chuyên môn.
+- detached || Tách biệt cảm xúc: bà tự trách mình, không thờ ơ.
+E Viết cả chương về sai lầm của mình: thẳng thắn (candid).
+#WIC H
+P Early reports that the vaccine was ineffective proved ______: they were based on samples that had been stored at the wrong temperature.
++ unfounded
+- unprecedented || Chưa từng có: không giải thích được bởi mẫu hỏng.
+- persuasive || Có thể từng thuyết phục, nhưng dấu hai chấm giải thích vì sao SAI.
+- redundant || Thừa: không hợp.
+E Mẫu bảo quản sai thì kết luận không có cơ sở: unfounded.
+#WIC H
+P It would be ______ to say that the treaty ended the conflict. Fighting did stop for a decade, but the terms of the peace all but guaranteed that it would begin again.
++ charitable
+- pessimistic || Nói hòa ước kết thúc xung đột là lạc quan, không phải bi quan.
+- unsurprising || Không ăn khớp với phần phản bác phía sau.
+- redundant || Không nói về sự lặp lại.
+E Nói nó "chấm dứt" xung đột là đánh giá rộng rãi quá mức, vì nó gieo mầm chiến tranh mới: charitable = nói cho có phần dễ dãi.
+#WIC H
+P Because the fresco was painted in a chapel that few outsiders ever entered, scholars long ______ its influence, treating it as an isolated curiosity. Recently discovered sketches show that artists from three countries had studied it closely.
++ discounted
+- documented || Nếu đã ghi nhận ảnh hưởng thì không coi là "isolated curiosity".
+- envied || Không ai ghen tị với ảnh hưởng của bức bích họa.
+- overstated || Ngược: họ coi nhẹ chứ không phóng đại.
+E Coi là vật lạ đơn độc = xem nhẹ ảnh hưởng của nó: discounted.
+#WIC H
+P The senator's change of position was not the sudden conversion that newspapers described. Her speeches from the previous three years, read in order, show a doubt that began as a qualification, grew into a reservation, and only at the end became ______.
++ dissent
+- indifference || Chuỗi tăng dần của sự phản đối không dẫn tới thờ ơ.
+- certitude || Chắc chắn: không nói chắc về điều gì, và phá vỡ thang doubt.
+- compromise || Thỏa hiệp là giảm đối đầu, trái với chuỗi tăng dần.
+E Thang tăng dần: qualification, reservation, rồi mức mạnh nhất là công khai bất đồng: dissent.
+#TSP H
+P The following text is adapted from a novel about a retired judge. It was his custom to be fair, and he was fair now: he gave the young man's proposal exactly as much attention as he would have given a proposal to repave the drive. He asked about costs. He asked about dates. He thanked the young man for his candor, and it was only when he rose to shut the window that he saw his daughter had been standing in the garden the whole time, not pretending to cut roses.
+Q Which choice best describes what the text suggests about the judge?
++ He handles as a formal matter something that deeply concerns a member of his family.
+- He opposes the young man's proposal but is unwilling to say so while his daughter is listening. || Ông không biết con gái đang nghe cho tới cuối, và không tỏ ý phản đối.
+- He is less interested in the young man's proposal than in the repairs that his house needs. || Việc lát đường chỉ là phép so sánh về mức độ chú ý.
+- He has arranged for his daughter to overhear a conversation that he believes will please her. || Ông chỉ thấy cô khi đứng dậy.
+E Người con trai xin cưới con gái ông; ông hỏi chi phí, ngày tháng như xét đơn. Cô con gái đứng ngoài vườn cho thấy chuyện này hệ trọng với cô.
+#TSP H
+P Most accounts of the invention of writing begin with literature or law. **The oldest tablets we can read, however, are receipts.** They record barley, beer, and sheep. This has disappointed some readers, but it should not. A receipt is a small argument with the future: it assumes that memory will fail, that people will disagree, and that something outside both of them ought to decide.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It presents a fact whose apparent dullness the text goes on to challenge.
+- It offers evidence that literature and law developed earlier than most accounts have claimed. || Ngược: biên nhận có trước.
+- It concedes a weakness in the text's own argument about the importance of written law. || Tác giả không bênh vực luật viết.
+- It identifies an error that readers of ancient tablets have made and that the text corrects. || Đọc ra biên nhận không phải là lỗi.
+E Biên nhận nghe tẻ nhạt ("disappointed some readers"), nhưng "it should not": phần sau cho thấy ý nghĩa sâu của chúng.
+#CTC H
+P1 Rewilding, the practice of letting farmland return to nature, is often praised for restoring wildlife. When a landowner in one region stopped plowing eight hundred hectares, nightingales, absent for decades, returned within six years.
+P2 The land that is easiest to give up is seldom the land that matters most to wildlife. Nor does the demand for food vanish when a farm does; it is met by plowing somewhere else, often in places richer in species than the fields that were abandoned. A count of birds on the rewilded land will not show this.
+Q Based on the texts, the author of Text 2 would most likely characterize the evidence in Text 1 as
++ accurate as far as it goes but too narrow to establish the overall effect of the practice.
+- unreliable, because the number of nightingales in any one place varies greatly from year to year. || Text 2 không nghi ngờ số đếm.
+- persuasive, because it demonstrates that wildlife can return to farmland that has been abandoned. || Bỏ qua lời phê bình của Text 2.
+- irrelevant, because rewilding is intended to produce food and not to increase numbers of birds. || Rewilding không nhằm sản xuất lương thực.
+E "A count of birds on the rewilded land will not show this": số đếm đúng, nhưng không thấy thiệt hại ở nơi khác.
+#CID H
+P The following text is adapted from an essay on collecting. The collector says that he wants the set complete, and he believes it. But watch him on the day that the last stamp arrives. He places it, closes the album, and by evening has discovered that he has always been interested in coins.
+Q Based on the text, what does the author suggest about collectors?
++ They are mistaken about which part of collecting they value.
+- They lose interest in objects that turn out to be easy to find. || Không nói về độ khó.
+- They prefer collections of coins to collections of stamps. || Hiểu sai ví dụ.
+- They seldom succeed in completing the collections that they begin. || Người này đã hoàn thành.
+E Ông tin mình muốn đủ bộ, nhưng đủ rồi thì tìm thú mới: thứ ông yêu là việc tìm kiếm.
+#CID M
+P Neurologist Asha Raman studies people who cannot recognize faces, including their own. Many, she has found, never suspected that anything was unusual about them. They had learned as children to know people by voice, walk, or hair, and they assumed that everyone else was doing the same. What astonished them was not learning what they lacked but learning what others had.
+Q Which choice best states the main idea of the text?
++ Some people who cannot recognize faces are unaware of it because they believe that their methods are universal.
+- People who cannot recognize faces are better than others at recognizing voices, walks, and styles of hair. || Không có so sánh năng lực.
+- Children who cannot recognize faces should be taught to identify other people by voice, walk, or hair. || Không có khuyến nghị.
+- People who learn that they cannot recognize faces are usually distressed by what they have been missing. || Họ ngạc nhiên về người khác, không phải buồn.
+E "They assumed that everyone else was doing the same" là lý do họ không biết.
+#COT H
+P Some linguists propose that languages spoken in high, dry regions have come to avoid certain sounds because dry air makes those sounds harder to produce. Critic Mei Tanaka argues that the pattern merely reflects history: a few ancestral languages happened to lack the sounds and happened to spread into dry regions.
+Q Which finding, if true, would most strongly support the linguists' proposal over Tanaka's explanation?
++ In several unrelated families, languages that moved from humid regions to dry ones lost the sounds, while related languages that stayed behind kept them.
+- The sounds are absent from nearly all of the languages now spoken in the world's driest regions, most of which descend from only three ancestral languages. || Đúng như Tanaka nói: vài tổ tiên chung.
+- Speakers of languages in humid regions produce the sounds more often in conversation than they do when they are reading aloud from a written text. || Không liên quan tới khí hậu khô.
+- Several ancestral languages that lacked the sounds are known to have been spoken in humid regions before they spread to dry ones. || Ủng hộ Tanaka: tổ tiên đã thiếu âm từ trước.
+E Cần bằng chứng mà "tình cờ lịch sử" không giải thích được: nhiều họ KHÔNG liên quan, cùng mất âm SAU khi chuyển tới vùng khô, còn nhánh ở lại thì giữ.
+#COT H
+P Historian Paul Ferreira argues that the guild's famous rule against working by candlelight was intended to protect the quality of its goods, not, as is usually said, to protect workers from long hours.
+Q Which finding, if true, would most directly support Ferreira's argument?
++ The rule applied to the cutting and joining of cloth but allowed workers to sweep, pack, and carry goods by candlelight until any hour.
+- The rule was adopted in the same year that workers in the guild complained to the city about the length of the working day. || Ủng hộ cách hiểu cũ.
+- The rule was seldom enforced in winter, when the days were short and the guild's masters had many orders to fill. || Không cho biết mục đích.
+- The rule was copied by guilds in several other cities, some of which gave no reason for having adopted it. || Không cho biết mục đích.
+E Nếu bảo vệ người lao động thì phải cấm mọi việc ban đêm. Chỉ cấm việc cần tinh mắt nghĩa là lo chất lượng.
+#COQ H
+T Percent of Seedlings Surviving One Year
+R Site|Planted alone|Planted under shrubs
+R Lower slope (mild)|64|41
+R Middle slope|48|50
+R Upper slope (harsh)|15|46
+P An ecologist hypothesizes that neighboring plants compete with one another where conditions are mild but protect one another where conditions are harsh. The data from three sites on a mountain are consistent with this hypothesis: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ growing under shrubs lowered survival from 64% to 41% on the lower slope but raised it from 15% to 46% on the upper slope.
+- seedlings planted alone survived at a rate of 64% on the lower slope but at a rate of only 15% on the harsher upper slope. || Chỉ cho thấy điều kiện khắc nghiệt, không cho thấy vai trò của bụi cây.
+- seedlings planted under shrubs survived at similar rates on all three slopes, ranging only from 41% to 50% of the seedlings. || Thiếu so sánh với trồng một mình.
+- on the middle slope, survival was nearly the same for seedlings planted alone (48%) and for those planted under shrubs (50%). || Chỉ là điểm giữa, không thể hiện cả hai đầu.
+E Giả thuyết đảo chiều: nơi dễ thì bụi cây gây hại (64 xuống 41), nơi khắc nghiệt thì có lợi (15 lên 46). Cần cả hai chiều.
+#INF H
+P In the 1920s, collectors recorded hundreds of folk songs in one mountain region and concluded that its singers preferred sad songs to cheerful ones: four of every five songs recorded were laments. The collectors' diaries, however, reveal that they paid singers by the song and routinely stopped anyone who began a dance tune, since such tunes were thought to be recent and of little value. The collection is therefore ______
++ better evidence of what the collectors sought than of what the singers preferred.
+- incomplete, since many of the region's singers were unwilling to sing for collectors. || Họ hát lấy tiền; không nói từ chối.
+- likely to include songs that are more recent than the collectors believed them to be. || Đoạn không nghi ngờ tuổi của bài đã thu.
+- proof that laments were older than the dance tunes sung in the same region. || Đó chỉ là niềm tin của người sưu tầm.
+E Người thu loại nhạc vui ngay từ đầu, nên tỉ lệ 4/5 bài buồn phản ánh cách chọn, không phản ánh sở thích người hát.
+#INF H
+P A bird called the honeyguide leads people to wild beehives; the people take the honey and leave the wax, which the bird eats. In places where people now buy sugar and no longer look for honey, honeyguides have mostly stopped approaching them. In places where the custom continues, young honeyguides, which are raised by birds of other species and never meet their parents, guide people as readily as adults do. Together these observations suggest that guiding is ______
++ an inherited tendency that nevertheless weakens where it goes unrewarded.
+- a skill that young honeyguides acquire by watching their parents. || Chim non không gặp bố mẹ.
+- a behavior that people deliberately taught to honeyguides long ago. || Không có bằng chứng dạy.
+- a habit that disappears once honeyguides find other sources of wax. || Không nói tới nguồn sáp khác.
+E Chim non làm được dù không gặp bố mẹ: bẩm sinh. Nơi người ta không lấy mật nữa thì thôi dẫn: yếu đi khi không được thưởng.
+#BOU H
+P The archive holds the letters of three generations of the ______ who built ships, traded in salt, and, in one memorable case, tried to raise ostriches.
++ family: people
+- family; people || Sau chấm phẩy phải là mệnh đề độc lập; "people who built..." chỉ là cụm danh từ.
+- family. People || Tạo câu cụt "People who built...".
+- family people || Hai danh từ đứng cạnh nhau không dấu câu.
+E Sau mệnh đề độc lập, một cụm danh từ giải thích "family" có thể đứng sau hai chấm.
+#BOU M
+P Although the comet will not return for four thousand ______ astronomers have already calculated the week in which it will next be visible.
++ years,
+- years; || Mệnh đề "Although..." không độc lập.
+- years. || Tạo câu cụt.
+- years || Thiếu phẩy sau mệnh đề phụ đứng đầu.
+E Mệnh đề Although đứng đầu, ngăn bằng dấu phẩy.
+#BOU H
+P The question that the committee must now ______ whether the bridge can be repaired while traffic continues to cross it.
++ answer is
+- answer, is || Dấu phẩy cắt chủ ngữ dài khỏi động từ.
+- answer is: || Hai chấm cắt động từ is khỏi bổ ngữ.
+- answer; is || Chấm phẩy cắt câu.
+E Chủ ngữ là "The question that the committee must now answer", động từ là is. Không dấu câu ở giữa dù chủ ngữ dài.
+#BOU H
+P Critics called the building a ______ its architect, delighted, had the word carved above the door.
++ warehouse;
+- warehouse, || Hai mệnh đề độc lập nối bằng phẩy.
+- warehouse || Hai câu dính liền.
+- warehouse, and, || Thừa dấu phẩy sau and.
+E "Critics called..." và "its architect ... had the word carved" đều độc lập: chấm phẩy.
+#FSS H
+P Not only the conductor but also the musicians ______ surprised when the audience began to sing along.
++ were
+- was || "Not only A but also B": động từ theo B (musicians), số nhiều.
+- is || Sai số và sai thì (began).
+- being || Không phải động từ chia.
+E Quy tắc gần nhất: chủ ngữ gần động từ là "the musicians".
+#FSS H
+P Had the expedition left a week earlier, it ______ the storm that trapped it for most of February.
++ would have avoided
+- will have avoided || Tương lai hoàn thành không đi với điều kiện trái quá khứ.
+- avoided || Vế chính của điều kiện loại 3 cần would have.
+- had avoided || Had + V3 thuộc vế if, không thuộc vế chính.
+E "Had the expedition left" = "If it had left": điều kiện loại 3, vế chính dùng would have + V3.
+#FSS H
+P Trained as an engineer but drawn to the stage, ______
++ Lena Osei designed sets that moved as quietly as the actors did.
+- the sets that Lena Osei designed moved as quietly as the actors did. || Bộ cảnh không được đào tạo làm kỹ sư.
+- Lena Osei's sets moved as quietly as the actors did. || Chủ ngữ là sets, không phải Lena Osei; bẫy sở hữu cách.
+- it was Lena Osei who designed sets that moved as quietly as the actors did. || Chủ ngữ là it.
+E Cụm phân từ mở đầu phải bổ nghĩa cho người: Lena Osei. Cẩn thận với "Lena Osei's sets".
+#TRA H
+P Restorers can now remove old varnish with lasers instead of solvents. The method is precise and leaves no chemical behind. ______ it reveals mistakes made by earlier restorers, which some museums would rather have left hidden.
++ At times, though,
+- For this reason, || Sự chính xác không phải mục đích dẫn tới việc lộ lỗi; hơn nữa đây là mặt trái, không phải lợi ích tiếp theo.
+- In other words, || Không phải diễn đạt lại câu trước.
+- For example, || Không phải ví dụ của sự sạch sẽ, chính xác.
+E Hai câu đầu là ưu điểm, câu sau là điều bảo tàng không muốn: đối lập, và chỉ thỉnh thoảng (At times, though).
+#TRA H
+P Linguists once expected that radio and television would erase regional accents. After a century of broadcasting, many accents are as distinct as ever, and a few have grown more so. People, ______ do not learn to speak from machines; they learn from those whose approval they want.
++ it seems,
+- on the contrary, || Câu này giải thích câu trước, không đối lập với nó.
+- for instance, || Đây là kết luận chung, không phải ví dụ.
+- in addition, || Không phải thêm một sự kiện nữa.
+E Từ kết quả quan sát rút ra nhận định dè dặt: it seems.
+#TRA M
+P Desalination plants turn seawater into drinking water, but they use a great deal of energy and leave behind salty waste. Some coastal cities have ______ turned first to a cheaper source: the water that leaks from their own aging pipes.
++ accordingly
+- nonetheless || Quay sang nguồn rẻ hơn là điều hợp lý vì nhược điểm vừa nêu, không phải bất chấp.
+- similarly || Không so sánh hai thành phố.
+- previously || Không nói về trình tự trước đó.
+E Khử mặn tốn kém, VÌ VẬY họ sửa rò rỉ trước: accordingly.
+#SYN H
+N Lea Brandt, an archaeologist, excavated a site at which tools had been found beneath a layer of volcanic ash.
+N The ash was dated to 74,000 years ago.
+N Some researchers had claimed that the eruption killed nearly everyone in the region.
+N Brandt found tools of the same kind above the ash as well.
+N The tools above the ash are nearly identical to those below it.
+Q The student wants to explain how Brandt's findings challenge the claim about the eruption. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Brandt found nearly identical tools below and above the volcanic ash, which suggests that the same population survived the eruption.
+- Brandt excavated a site at which tools had been found beneath a layer of volcanic ash that was dated to 74,000 years ago. || Chưa có phát hiện phía trên lớp tro.
+- Some researchers had claimed that an eruption 74,000 years ago killed nearly everyone in the region where Brandt excavated. || Chỉ nêu lại nhận định bị phản bác.
+- Brandt, an archaeologist, dated the tools at the site to 74,000 years ago, when a volcanic eruption is known to have occurred. || Sai: lớp tro được định tuổi, không phải công cụ.
+E Cùng loại công cụ dưới và trên lớp tro: cùng nhóm người vẫn sống sau vụ phun trào.
+#SYN H
+N The Hmong textile known as paj ntaub is made with embroidery and applique.
+N Traditional designs are geometric patterns.
+N In refugee camps in the 1970s, some makers began to stitch "story cloths."
+N Story cloths show people, animals, and scenes of village life and escape from war.
+N Many story cloths include words in English.
+Q The student wants to describe what distinguishes story cloths from traditional paj ntaub to an audience unfamiliar with either. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Traditional paj ntaub, a Hmong textile, has geometric designs, whereas story cloths, first stitched in refugee camps in the 1970s, show people and scenes.
+- Unlike traditional designs, story cloths, which some makers began to stitch in the 1970s, often include words in English as well as pictures of animals. || Không nói paj ntaub là gì cho người chưa biết.
+- Paj ntaub is a Hmong textile made with embroidery and applique, and some of its makers lived in refugee camps during the 1970s. || Không nêu điểm khác.
+- Story cloths show people, animals, and scenes of village life, and many of them include words in English along with the pictures. || Chỉ nói một bên.
+E Hai điều kiện: nêu điểm khác (hình học và cảnh người) và giải thích cho người chưa biết (a Hmong textile, first stitched...).

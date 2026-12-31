@@ -13,6 +13,9 @@ const NAV: [string, string, ("free" | "enrol")?][] = [
   ["/about", "About"],
 ];
 
+/** Left out of the top bar on laptops so the buttons fit; both are always in the footer. */
+const WIDE_ONLY = new Set(["/hall-of-fame", "/about"]);
+
 export default function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
@@ -20,13 +23,17 @@ export default function SiteHeader() {
         <Logo />
         <nav className="hidden items-center gap-0 text-[14px] font-semibold xl:flex 2xl:gap-0.5 2xl:text-[15px]" aria-label="Main">
           {NAV.map(([href, label, tag]) => (
-            <Link key={href} href={href} className="rounded-lg px-1.5 py-2 whitespace-nowrap text-ink-2 2xl:px-2.5 transition hover:bg-paper-2 hover:text-ink">
+            <Link key={href} href={href} className={`rounded-lg px-1.5 py-2 whitespace-nowrap text-ink-2 2xl:px-2.5 transition hover:bg-paper-2 hover:text-ink ${WIDE_ONLY.has(href) ? "max-[1700px]:hidden" : ""}`}>
               {label}
               {tag && <NavTag tag={tag} />}
             </Link>
           ))}
         </nav>
         <div className="flex items-center gap-2">
+          {/* AnDSAT is a separate static site (public/andsat), so a plain link, not next/link. */}
+          <a href="/andsat" className="inline-flex min-h-10 items-center rounded-xl border-2 border-ink bg-butter-300 px-3 text-[14px] font-extrabold whitespace-nowrap transition hover:-translate-y-0.5" aria-label="AnDSAT: Digital SAT practice">
+            AnDSAT
+          </a>
           <Link href="/login" className="hidden rounded-lg px-3.5 py-2 text-[15px] font-bold whitespace-nowrap hover:bg-paper-2 sm:inline-flex">Log in</Link>
           <Link href="/join" className="btn btn-accent hidden min-h-10 whitespace-nowrap sm:inline-flex">Start learning</Link>
           <details className="group relative xl:hidden">

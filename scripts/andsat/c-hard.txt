@@ -1,0 +1,344 @@
+#6 BOU H
+P What the committee had approved, after two years of meetings and over the objections of its own treasurer, was a ______ what the contractor built, while everyone who might have stopped him was away for the summer, was a road wide enough for two trucks.
++ footbridge;
+- footbridge, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- footbridge || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+- footbridge, with || Sau with không thể có mệnh đề có động từ chia (what the contractor built was a road).
+E Hai câu song song: "What the committee had approved was a footbridge" và "what the contractor built was a road". Không có liên từ: dùng chấm phẩy.
+K Mệnh đề What... làm chủ ngữ. Tìm hai chữ was chính: mỗi chữ thuộc một câu riêng.
+#7 BOU H
+P The physicist never sought attention for her ______ indeed, she mentioned it to her own family only when a reporter, who had learned of it from a rival laboratory, telephoned during dinner to ask how it felt to have settled a question that had divided the field for thirty years.
++ discovery;
+- discovery, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- discovery || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+- discovery: and || Hai chấm không đứng trước and.
+E Trước và sau chỗ trống đều là câu đầy đủ. Indeed là trạng từ, không nối được hai câu, nên phải có chấm phẩy đứng trước nó.
+K Indeed, however, therefore không phải liên từ. Gặp chúng ở đầu mệnh đề thứ hai, kiểm tra xem dấu đứng trước có đủ mạnh không.
+#8 BOU H
+P Not all of the island's birds are migrants, as its early visitors, who came only in summer, supposed. Some arrive in April and leave in ______ others, among them the small gray owl, whose feathers turn nearly white by November, never leave at all.
++ August;
+- August, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- August || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+- August, with || Sau with không thể có mệnh đề có động từ chia (others never leave).
+E "Some arrive... and leave in August" và "others... never leave at all" là hai câu đầy đủ, không có liên từ nối: dùng chấm phẩy.
+K Gạch phần giữa hai phẩy "among them... November". Còn "others never leave at all": câu đủ.
+#11 BOU H
+P The symphony that is played today differs from the original in nearly every measure. The composer had finished the first version in six ______ revising it, a task that she took up after every performance and sometimes during one, occupied the rest of her life.
++ weeks; however,
+- weeks, however, || However là trạng từ, không phải liên từ: hai phẩy vẫn là comma splice.
+- weeks; however || Thiếu dấu phẩy sau however đứng đầu mệnh đề.
+- weeks however, || Thiếu dấu ngăn giữa hai mệnh đề độc lập.
+E Hai mệnh đề độc lập trái ý nhau: viết xong rất nhanh, sửa cả đời. However mở mệnh đề sau (chủ ngữ là revising it) nên: chấm phẩy + however + phẩy.
+K However thuộc về vế nào? Ý trái ngược bắt đầu ở "revising it", nên dấu mạnh đứng trước however.
+#15 BOU H
+P After four months of testing, during which the airplane was taken apart and put together again three times, the engineers had at last identified the source of the ______ a single loose bolt in the left wing, which, once someone thought to look for it, took less than a minute to replace.
++ vibration:
+- vibration; || Sau chấm phẩy phải là mệnh đề độc lập; ở đây chỉ là danh sách hoặc một cụm danh từ.
+- vibration || Thiếu dấu báo hiệu phần giải thích.
+- vibration. || Phần sau dấu chấm chỉ là cụm danh từ, thành câu cụt.
+E Trước chỗ trống là câu đầy đủ. Phần sau chỉ là một cụm danh từ gọi tên "the source": hai chấm.
+K Phần sau có động từ took, nhưng took thuộc mệnh đề which. Cụm "a single loose bolt" không có động từ chính, nên không dùng chấm phẩy.
+#16 BOU H
+P The explorer's journal, which until its final page is a dry record of distances and temperatures, ends with a word that no one who has studied it has been able to ______ "orchard," written in large letters, underlined twice, and dated a week after her food ran out.
++ explain:
+- explain; || Sau chấm phẩy phải là mệnh đề độc lập; ở đây chỉ là danh sách hoặc một cụm danh từ.
+- explain || Thiếu dấu báo hiệu phần giải thích.
+- explain. || Phần sau dấu chấm chỉ là cụm danh từ, thành câu cụt.
+E Trước chỗ trống là câu đầy đủ, sau là chính từ đó: hai chấm giới thiệu "orchard".
+K Written, underlined, dated là phân từ, không phải động từ chính. Vế phải không phải câu, nên loại dấu chấm và chấm phẩy.
+#21 BOU H
+P Because the ink that the monks preferred was made by mixing iron salts with an acid drawn from oak ______ many of the manuscripts that they copied with such care have, over the centuries, been slowly eaten away by their own words.
++ galls,
+- galls || Thiếu dấu phẩy sau phần mở đầu, người đọc không biết mệnh đề chính bắt đầu ở đâu.
+- galls; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- galls. || Phần mở đầu thành câu cụt.
+E Mệnh đề Because kéo dài tới galls. Mệnh đề chính bắt đầu ở "many of the manuscripts... have been eaten away": ngăn bằng phẩy.
+K Không để độ dài đánh lừa: Because mở đầu thì trước chủ ngữ chính là dấu phẩy, không phải dấu mạnh hơn.
+#22 BOU H
+P To reach the villages that had been cut off by the ______ a team of doctors who had never before worked outside a hospital traveled for two days on foot, carrying in their backpacks the medicine that helicopters, grounded by fog, had been unable to deliver.
++ landslide,
+- landslide || Thiếu dấu phẩy sau phần mở đầu, người đọc không biết mệnh đề chính bắt đầu ở đâu.
+- landslide; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- landslide. || Phần mở đầu thành câu cụt.
+E "To reach the villages... by the landslide" là cụm mở đầu chỉ mục đích. Chủ ngữ chính là "a team of doctors": ngăn bằng phẩy.
+K Tìm động từ chính trước: traveled. Chủ ngữ của nó: a team of doctors. Mọi thứ đứng trước chủ ngữ đó là phần mở đầu.
+#26 BOU H
+P The letter, though it was addressed to the captain alone and closed with wax that bore the impression of his private ______ had plainly been opened by someone else, for the wax had been melted and pressed down again, and one corner of the page was missing.
++ seal,
+- seal || Phần chèn mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
+- seal; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- seal: || Hai chấm cắt chủ ngữ khỏi động từ.
+E Khung câu: "The letter had plainly been opened by someone else." Phần though... seal nằm giữa hai dấu phẩy.
+K Phẩy mở ở sau "The letter". Phẩy đóng phải nằm ngay trước động từ của letter: had been opened.
+#27 BOU H
+P The city's oldest bakery, founded in 1851 by two brothers who agreed about everything except how to make ______ still sells two kinds of every loaf: one, on the left side of the shop, with salt, and one, on the right, without.
++ bread,
+- bread || Phần chèn mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
+- bread; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- bread: || Hai chấm cắt chủ ngữ khỏi động từ.
+E Khung câu: "The city's oldest bakery still sells two kinds of every loaf." Phần founded... bread nằm giữa hai dấu phẩy.
+K Nối chủ ngữ bakery với động từ sells. Mọi thứ ở giữa là phần chèn: đã mở bằng phẩy, phải đóng bằng phẩy.
+#30 BOU H
+P The study's most surprising ______ that patients in the brightest rooms slept longer than those in the darkest, has yet to be repeated, although several laboratories, using different lamps and younger volunteers, have tried.
++ result,
+- result || Phần chèn có phẩy đóng ở sau thì phải có phẩy mở.
+- result; || Chấm phẩy không mở được phần chèn giữa câu.
+- result: || Hai chấm không mở được phần chèn giữa câu.
+E Dấu phẩy sau darkest đóng phần chèn, nên chỗ trống phải mở phần đó bằng phẩy. Khung: "The study's most surprising result has yet to be repeated."
+K "Result that patients..." nghe liền mạch nên dễ bỏ phẩy. Nhìn phẩy trước has: nó cần một phẩy mở đi cùng.
+#34 BOU H
+P One of the reasons that the old bridge survived the ______ that swept away three newer ones was that its builders had left openings above the arches, through which water that would otherwise have pushed against solid stone could simply pass.
++ flood
+- flood, || Dấu phẩy cắt rời hai phần gắn chặt với nhau của câu.
+- flood; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- flood: || Hai chấm phải đứng sau một mệnh đề hoàn chỉnh; ở đây câu chưa trọn.
+E "That swept away three newer ones" cho biết trận lũ nào: mệnh đề cần thiết, không có dấu nào trước that.
+K Trước that của mệnh đề hạn định không có phẩy. Kiểm tra bằng cách bỏ mệnh đề: "survived the flood" nào? Không rõ, vậy nó cần thiết.
+#35 BOU H
+P Whoever designed the staircase that is hidden behind the library's east ______ wanted it to be found by a reader rather than a thief: the only book on the third shelf that cannot be pulled out all the way is a history of doors.
++ wall
+- wall, || Dấu phẩy cắt rời hai phần gắn chặt với nhau của câu.
+- wall; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- wall: || Hai chấm phải đứng sau một mệnh đề hoàn chỉnh; ở đây câu chưa trọn.
+E Chủ ngữ là cả mệnh đề "Whoever designed the staircase... wall", động từ là wanted. Không đặt dấu giữa chủ ngữ và động từ.
+K Thay cả mệnh đề Whoever... bằng "She": "She wanted it to be found". Không có chỗ cho dấu phẩy.
+#36 BOU H
+P The bird's habit of burying its seeds one at a time in thousands of widely separated ______ demands so exact a memory that, in one test, birds that had not seen the ground for seven months, and that now found it under snow, went directly to nearly all of them.
++ places
+- places, || Dấu phẩy cắt rời hai phần gắn chặt với nhau của câu.
+- places; || Chấm phẩy và dấu chấm cần một mệnh đề độc lập ở mỗi bên; ở đây một bên không đứng riêng được.
+- places: || Hai chấm phải đứng sau một mệnh đề hoàn chỉnh; ở đây câu chưa trọn.
+E Khung câu: "The bird's habit... demands so exact a memory". Chủ ngữ dài nhưng không có phần chèn, nên không có dấu trước động từ.
+K Không có dấu phẩy nào đứng trước chỗ trống, nên một dấu phẩy ở đây sẽ đứng lẻ giữa habit và demands.
+#41 BOU H
+P The senator had promised the reporters, some of whom had waited in the rain since noon, that she would answer every ______ she left the stage after the third one had been asked, explaining that she was late for a flight that, the airport later reported, did not exist.
++ question, yet
+- question yet || Hai mệnh đề độc lập nối bằng yet cần dấu phẩy trước yet.
+- question, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy: lỗi comma splice.
+- question || Hai câu đầy đủ dính liền nhau: lỗi run-on.
+E Hai mệnh đề độc lập nối bằng liên từ kết hợp: dấu phẩy + yet.
+K Yet ở đây là liên từ như but. Hai bên đều có chủ ngữ và động từ (the senator had promised, she left): phẩy + yet.
+#43 BOU H
+P The recipe's secret ingredient—a single spoonful of strong, black ______ cannot be tasted, only missed: people who are given the cake without it say that something is wrong, but not one of them, in twenty years, has been able to say what.
++ coffee—
+- coffee, || Phần chèn mở bằng gạch ngang thì phải đóng bằng gạch ngang, không trộn với phẩy.
+- coffee || Thiếu dấu đóng phần chèn.
+- coffee; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+E Dấu mở và dấu đóng phải cùng loại: gạch ngang mở, gạch ngang đóng.
+K Dấu phẩy giữa strong và black chỉ ngăn hai tính từ, không mở phần chèn. Phần chèn mở bằng gạch ngang nên đóng bằng gạch ngang.
+#44 BOU H
+P The treaty's shortest clause—it is, in the English version, only six words ______ caused more arguments than the other forty combined, because one side, reading the French version, took it for a promise and the other took it for a wish.
++ long—
+- long, || Phần chèn mở bằng gạch ngang thì phải đóng bằng gạch ngang, không trộn với phẩy.
+- long || Thiếu dấu đóng phần chèn.
+- long; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+E Dấu mở và dấu đóng phải cùng loại: gạch ngang mở, gạch ngang đóng.
+K Hai dấu phẩy quanh "in the English version" là cặp riêng của chúng. Gạch ngang vẫn đang mở, và caused cần chủ ngữ clause.
+#51 FSS H
+P Neither the six small paintings, which a private collector lent to the museum on the condition that they never be separated, nor the carved frame that surrounds them ______ been insured, and until this is done, the gallery will stay closed.
++ has
+- have || Chủ ngữ là the frame, danh từ gần động từ nhất sau nor, số ít, nên động từ không hợp về số hoặc thì.
+- are || Chủ ngữ là the frame, danh từ gần động từ nhất sau nor, số ít, nên động từ không hợp về số hoặc thì.
+- were || Chủ ngữ là the frame, danh từ gần động từ nhất sau nor, số ít, nên động từ không hợp về số hoặc thì.
+E Tìm chủ ngữ thật: the frame, danh từ gần động từ nhất sau nor, số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
+K Neither A nor B: động từ theo B. B là the carved frame, còn them đứng sát chỗ trống chỉ là tân ngữ.
+#52 FSS H
+P The number of visitors who return to the island each year, many of them to the same hotel and even the same room, ______ steadily since the ferry began to run in 2004.
++ has grown
+- have grown || Chủ ngữ là the number, số ít, nên động từ không hợp về số hoặc thì.
+- are growing || Chủ ngữ là the number, số ít, nên động từ không hợp về số hoặc thì.
+- were growing || Chủ ngữ là the number, số ít, nên động từ không hợp về số hoặc thì.
+E Tìm chủ ngữ thật: the number, số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
+K Hai việc phải đúng: số ít (the number) và thì hiện tại hoàn thành (since). Loại theo từng việc.
+#53 FSS H
+P What the villagers who lived through the storm of 1987 remember most, more than the forty roofs torn off in an hour or the boats found in the fields, ______ the silence that followed: no birds sang, and even the sea seemed to have stopped moving.
++ is
+- are || Chủ ngữ là cả mệnh đề What..., số ít, nên động từ không hợp về số hoặc thì.
+- were || Chủ ngữ là cả mệnh đề What..., số ít, nên động từ không hợp về số hoặc thì.
+- have been || Chủ ngữ là cả mệnh đề What..., số ít, nên động từ không hợp về số hoặc thì.
+E Tìm chủ ngữ thật: cả mệnh đề What..., số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
+K Roofs, boats, fields nằm trong phần chèn "more than...". Chủ ngữ là cả mệnh đề What the villagers... remember most.
+#54 FSS H
+P Each of the maps drawn by the two sisters, including the three that were lost in the fire and are known only from photographs, ______ signed in the lower left corner in letters so small that for years they were mistaken for a stain.
++ was
+- were || Chủ ngữ là each, số ít, nên động từ không hợp về số hoặc thì.
+- are || Chủ ngữ là each, số ít, nên động từ không hợp về số hoặc thì.
+- have been || Chủ ngữ là each, số ít, nên động từ không hợp về số hoặc thì.
+E Tìm chủ ngữ thật: each, số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
+K "Were lost" và "are known" thuộc mệnh đề that, nói về ba tấm bản đồ. Chủ ngữ chính vẫn là each.
+#59 FSS H
+P If the museum's experts had known that the statue, which a donor had described to them as a modern copy, was nearly two thousand years old, they ______ it outdoors for sixty years, where rain softened its face and frost took two of its fingers.
++ would not have kept
+- will not have kept || Sai thì so với dấu hiệu thời gian trong câu.
+- did not keep || Sai thì so với dấu hiệu thời gian trong câu.
+- had not kept || Sai thì so với dấu hiệu thời gian trong câu.
+E Dấu hiệu thời gian: vế If dùng had known: điều kiện trái quá khứ.
+K Vế If có had known: giả định trái với quá khứ. Vế chính phải là would (not) have + V3.
+#60 FSS H
+P The historian argues that the painter, whose final illness is described in his daughter's letters and who died in the spring of 1610, ______ the portrait during his last winter, and she points as evidence to a bill for blue paint dated that January.
++ completed
+- completes || Sai thì so với dấu hiệu thời gian trong câu.
+- has completed || Sai thì so với dấu hiệu thời gian trong câu.
+- will complete || Sai thì so với dấu hiệu thời gian trong câu.
+E Dấu hiệu thời gian: mốc trước 1610 đã kết thúc.
+K Argues, points ở hiện tại là việc của nhà sử học. Việc của họa sĩ có mốc riêng: "during his last winter".
+#65 FSS H
+P The climate of the coast, where lemons grow in gardens beside the sea, is far milder than ______ of the mountain towns that lie only two hours away and that may be under snow until April.
++ that
+- those || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- it || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- them || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+E Cần đại từ: thay cho the climate, số ít.
+K So khí hậu với khí hậu: climate số ít nên là that. Towns số nhiều đứng ngay sau là mồi nhử cho those.
+#66 FSS H
+P The award went to Mara Lind, a poet ______ first book, which is now read in schools, had been rejected by eleven publishers, all of whom she thanked by name in her speech for having taught her to be patient.
++ whose
+- who's || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- whom || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- which || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+E Cần đại từ: sở hữu: cuốn sách của nhà thơ.
+K First book cần một từ sở hữu đứng trước. Who's = who is, nghe giống hệt whose.
+#69 FSS H
+P The coach was known less for winning championships, though she won nine of them, than for ______ players whom more famous coaches had overlooked or given up on, eleven of whom later became coaches themselves.
++ developing
+- to develop || Phá cấu trúc song song.
+- she developed || Phá cấu trúc song song.
+- the development || Phá cấu trúc song song.
+E Các thành phần trong chuỗi phải cùng dạng: song song với for winning.
+K Cặp "less for X than for Y": X là winning, Y phải cùng dạng. Bỏ phần though... để thấy hai vế.
+#72 FSS H
+P The fennec, a small desert fox, is active even when the sand of the Sahara is hot enough to burn. Unlike the dogs that travelers sometimes bring with them, which soon begin to limp, ______ Zoologists think that this helps it to cross the dunes at midday.
++ the fennec has fur on the soles of its feet.
+- the soles of the fennec's feet are covered with fur. || So những con chó với gan bàn chân: không cùng loại.
+- there is fur on the soles of the fennec's feet. || Sau phẩy là there, không có con vật nào để so với dogs.
+- the fennec's feet have fur on their soles. || So những con chó với bàn chân: chủ ngữ là feet, không phải the fennec.
+E Unlike the dogs phải đi với một con vật: the fennec đứng ngay sau dấu phẩy.
+K Fennec's feet không phải fennec. Đọc danh từ chính, bỏ qua danh từ ở dạng sở hữu.
+#73 FSS H
+P Praised by every critic who reviewed it, compared by two of them to the greatest works of the silent era, and ignored almost completely by the public, ______ Its director, who had spent nine years and all of her savings on it, lived to see it taught in film schools.
++ the film closed after only nine days.
+- theaters closed the film after only nine days. || Rạp phim không phải thứ được critics khen và đem so với tác phẩm khác.
+- the film's run lasted for only nine days. || Chủ ngữ là run (đợt chiếu), không phải the film.
+- nine days passed before the film closed. || "Nine days" không được ai khen.
+E Thứ được khen, được so sánh và bị công chúng bỏ qua là the film: nó phải đứng ngay sau dấu phẩy.
+K Ba cụm phân từ cùng bổ nghĩa cho một danh từ. "The film's run" có chữ film nhưng danh từ chính là run.
+#76 FSS H
+P The idea that plants might respond to sound, long dismissed as a fantasy by most botanists and kept alive mainly by gardeners who talk to their roses, ______ serious attention in recent years, as several laboratories have reported that roots grow toward the sound of running water.
++ has received
+- receiving || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
+- having received || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
+- to receive || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
+E Câu cần động từ chia: chủ ngữ The idea chưa có động từ chia.
+K Dismissed và kept ở đây là phân từ, talk thuộc mệnh đề who. The idea vẫn chưa có động từ chia.
+#93 TRA H
+P In every trial so far, the new treatment has worked more quickly than the drug that most doctors prescribe, and with fewer side effects. ______ it costs forty times as much, must be given in a hospital, and has never been tested in children, so it is unlikely to replace the older drug soon.
++ That said,
+- Accordingly, || Giá cao không phải hệ quả của việc thuốc tốt.
+- Specifically, || Câu sau không phải chi tiết của "worked more quickly".
+- Indeed, || Indeed củng cố lời khen, nhưng câu sau kể toàn hạn chế.
+E Câu trước khen, câu sau kể ba hạn chế: That said = tuy vậy.
+K Chữ so ở cuối nối bên trong câu sau, không phải quan hệ cần tìm. Chỉ so hai câu ở hai bên chỗ trống.
+#94 TRA H
+P By every ordinary standard, the studio's early films are badly made: the cameras were borrowed, the actors were unpaid, and the scripts were sometimes finished after the filming was. ______ they have a freshness that its later, far costlier productions never recovered, and it is the early films that schools now show to students.
++ Even so,
+- Specifically, || Câu sau không phải chi tiết của "badly made" mà trái chiều với nó.
+- In other words, || Câu sau nêu một ưu điểm mới, không diễn đạt lại sự vụng về.
+- For example, || "Freshness" không phải ví dụ của việc làm phim vụng.
+E Làm vụng mà vẫn có sức sống: Even so = dù vậy.
+K "By every ordinary standard" báo trước rằng sẽ có một thước đo khác. Câu sau chính là thước đo đó.
+#95 TRA H
+P The senator opposed the bill in committee, attacked it in the press, and spent most of an afternoon arguing against it on the floor. ______ when the final vote was called, she raised her hand in favor, and to the reporters who asked her why, she would say only that she had changed her mind.
++ Yet,
+- Thus, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- Indeed, || Báo hiệu nhấn mạnh hoặc xác nhận, không khớp quan hệ giữa hai câu này.
+- Similarly, || Báo hiệu sự giống nhau, không khớp quan hệ giữa hai câu này.
+E Phản đối đến cùng rồi lại bỏ phiếu thuận: đối lập, dùng Yet.
+K Ba việc cùng chiều dựng lên một chờ đợi, câu sau phá nó.
+#96 TRA H
+P The chemist is often said to have been searching for a glue, but she had no such aim. ______ she had been trying for two years to make a coating to which nothing would stick, and it was a colleague who first saw that her failure, which stuck to everything, might be sold.
++ On the contrary,
+- As a result, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- For example, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
+- Even so, || Even so báo nhượng bộ; câu sau không trái với "had no such aim" mà nói rõ thêm mục đích thật.
+E Câu trước phủ định (không tìm keo), câu sau nêu điều trái hẳn mới là thật (tìm thứ không dính).
+K Phân biệt: Even so = dù điều đó đúng, vẫn... On the contrary = điều người ta nói sai, sự thật ngược lại.
+#97 TRA H
+P Reviewers who otherwise admired the exhibition complained about the way in which it was lit. ______ several of them wrote that the labels beside the smallest drawings could not be read and that the glass over the largest ones reflected the lamps. The museum replied that stronger light would damage the paper.
++ Specifically,
+- Nevertheless, || Câu sau cùng chiều với lời phàn nàn.
+- Consequently, || Hai điều sau chính là lời phàn nàn, không phải hệ quả của nó.
+- Meanwhile, || Vẫn là những người phê bình đó và lời phê bình đó, không phải việc khác xảy ra cùng lúc.
+E Câu trước nói chung (phàn nàn về ánh sáng), câu sau nêu cụ thể hai điểm: Specifically.
+K Chữ otherwise ở câu đầu là mồi nhử cho nghĩa đối lập. Hỏi: câu sau có phải là nội dung của "complained" không?
+#98 TRA H
+P The calculation that the reservoir will supply the city for sixty years assumes that rainfall will stay at its present level. If the climate grows wetter, as some models predict, the city may never need another reservoir. ______ if it grows drier, as others predict, this one could be empty within a generation.
++ Conversely,
+- Likewise, || Hai kết quả ngược nhau, không giống nhau.
+- For example, || Khô hơn không phải ví dụ của ẩm hơn.
+- Consequently, || Trường hợp khô hơn không phải hệ quả của trường hợp ẩm hơn.
+E Hai giả định đảo ngược nhau (wetter / drier) cho hai kết quả ngược nhau: Conversely.
+K Cấu trúc hai câu giống hệt nhau (If..., as...) dễ kéo sang Likewise. So nội dung, không so cấu trúc.
+#99 TRA H
+P The new catalog does everything that the old one did, listing each coin in the collection by date, weight, and metal. ______ it is the first to record where each coin was found, and with that information scholars can trace the routes along which the coins traveled, something that dates alone could never reveal.
++ More important,
+- For instance, || Ghi nơi tìm thấy là điều danh mục cũ không làm, nên không phải ví dụ của "everything that the old one did".
+- As a result, || Việc ghi nơi tìm thấy không do việc liệt kê ngày tháng gây ra.
+- In other words, || Câu sau thêm một điểm mới, không nói lại.
+E Câu sau thêm một ưu điểm cùng chiều nhưng có giá trị lớn hơn: More important.
+K Phần cuối ("something that dates alone could never reveal") cho biết điểm thứ hai nặng hơn điểm thứ nhất.
+#100 TRA H
+P The volunteers were told plainly, both in writing and by the doctor who handed it to them, that the pill contained no medicine at all. ______ more than half reported that their headaches improved after they began to take it, which suggests that the act of taking something may have an effect of its own.
++ Nonetheless,
+- Accordingly, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
+- In other words, || Báo hiệu diễn đạt lại, không khớp quan hệ giữa hai câu này.
+- Moreover, || Báo hiệu thêm ý cùng chiều, không khớp quan hệ giữa hai câu này.
+E Biết thuốc giả mà vẫn đỡ: trái với chờ đợi, dùng Nonetheless.
+K Đừng đọc mệnh đề which vội. Chỉ so: biết là không có thuốc / vẫn thấy đỡ.
+#101 TRA H
+P Paper made from cotton can last for centuries, whereas paper made from wood, unless its acids are removed, turns brittle within decades. In the nineteenth century, most printers changed from the first to the second. ______ many books printed in 1900 are in worse condition today than books printed in 1600.
++ Thus,
+- Nevertheless, || Sách mới hỏng nhanh hơn nghe lạ, nhưng nó đúng là điều hai câu trước dẫn tới.
+- Similarly, || Câu sau không so một trường hợp giống.
+- Meanwhile, || Không có việc xảy ra song song.
+E Giấy gỗ mau giòn + thợ in chuyển sang giấy gỗ → sách 1900 hỏng hơn sách 1600: kết quả, dùng Thus.
+K Kết luận nghe ngược đời nên dễ chọn Nevertheless. Hỏi: hai câu trước có dẫn thẳng tới điều này không? Có.
+#102 TRA H
+P It is a mistake to call the poet repetitive. ______ the word "river" appears in thirty of her forty poems, and in some of them more than once. But no two of her rivers are alike: in one she is a road, in another a debt, and in a third a sister.
++ To be sure,
+- By contrast, || Không có hai đối tượng được đem so; tác giả đang nhượng bộ một điểm rồi quay lại bằng But.
+- Therefore, || Từ river lặp lại không phải hệ quả của câu đầu mà trông như trái với nó.
+- Afterward, || Không có trình tự thời gian.
+E Tác giả thừa nhận lời chê có phần đúng trước khi phản bác bằng "But".
+K Đọc tới chữ But ở câu ba. Mẫu: khẳng định, nhượng bộ (To be sure), rồi But quay lại khẳng định.
+#129 WIC X
+P The prime minister's candor was itself a kind of ______: by confessing freely to small errors, he kept anyone from asking about large ones. Reporters who came prepared to accuse him left with a list of missed meetings and misspelled names, charmed by his honesty.
++ concealment
+- integrity || integrity = sự chính trực: không khớp manh mối của câu.
+- naivete || naivete = sự ngây thơ: không khớp manh mối của câu.
+- contrition || contrition = sự ăn năn: không khớp manh mối của câu.
+E Manh mối: thú nhận lỗi nhỏ để giấu lỗi lớn. concealment = sự che giấu.
+K Câu nghịch lý: sự thẳng thắn lại là một kiểu ___. Phần sau hai chấm cho biết nó có tác dụng gì: không ai hỏi tới lỗi lớn. Integrity, contrition hợp với bề mặt nhưng bỏ mất tác dụng đó.
+#130 WIC X
+P The philosopher's prose is difficult, but its difficulty is not ______; each knotted sentence turns out, on rereading, to be the plainest way of saying what it says. Editors who have tried to simplify it have found that they changed its meaning.
++ gratuitous
+- apparent || apparent = thấy rõ: không khớp manh mối của câu.
+- instructive || instructive = có tính giáo dục: không khớp manh mối của câu.
+- unavoidable || unavoidable = không tránh được: không khớp manh mối của câu.
+E Manh mối: câu khó ấy hóa ra là cách nói giản dị nhất có thể. gratuitous = vô cớ, không cần thiết.
+K "Difficult, but its difficulty is not ___": but cho biết từ cần điền là lời chê bị phủ định. Phần sau nói câu khó nhất lại là cách nói đơn giản nhất, tức là khó có lý do. Vậy phủ định "khó vô cớ". Unavoidable cho nghĩa ngược hẳn.
+#131 WIC X
+P It is a measure of how thoroughly her methods have been ______ that students now regard them as common sense and are surprised to learn that anyone had to invent them. A first-year student who draws a graph of her data is following a practice that was once thought eccentric.
++ assimilated
+- contested || contested = bị tranh cãi: không khớp manh mối của câu.
+- neglected || neglected = bị bỏ quên: không khớp manh mối của câu.
+- simplified || simplified = bị đơn giản hóa: không khớp manh mối của câu.
+E Manh mối: sinh viên coi đó là lẽ thường. assimilated = tiếp thu trọn vẹn.
+K Cấu trúc "how thoroughly... ___ that students regard them as common sense": kết quả là phương pháp đã thành của chung, không ai còn thấy nó mới. Hỏi: điều gì xảy ra triệt để thì dẫn tới kết quả đó?
+#132 WIC X
+P The historian concedes that her sources are biased but denies that they are therefore ______; a lie, she observes, tells us precisely what someone wished to be believed. Even a forged letter, she argues, is evidence of something, if only of the forger's hopes.
++ worthless
+- partisan || partisan = thiên vị: không khớp manh mối của câu.
+- plentiful || plentiful = dồi dào: không khớp manh mối của câu.
+- corroborated || corroborated = được xác nhận: không khớp manh mối của câu.
+E Manh mối: lời nói dối vẫn cho biết điều có ích. worthless = vô giá trị.
+K "Concedes biased but denies ___": hai từ phải khác nhau. Partisan gần nghĩa với biased nên không thể vừa thừa nhận vừa phủ nhận. Phần sau cho thấy lời nói dối vẫn có ích.

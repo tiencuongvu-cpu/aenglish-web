@@ -181,12 +181,13 @@ P The researchers had expected the mice to avoid the bright side of the cage. __
 - In a similar fashion, || Không so sánh.
 E Kết quả trái mong đợi của nhà nghiên cứu.
 #TRA H
-P The mapmaker had never visited the coast that he drew. ______ his map of it was so accurate that ships used it for a century. He had worked entirely from the reports of fishermen, whom he questioned separately and whose answers he compared.
+P The mapmaker, who disliked boats, never visited the coast that he spent eleven years drawing; he worked entirely from the reports of fishermen, many of whom contradicted one another. ______ his map of it was so accurate that ships relied on it for a century, correcting it in only two places.
 + All the same,
 - To that end, || Không có mục đích nào ở câu trước.
 - By extension, || Không suy rộng.
 - In that case, || Không có điều kiện giả định.
 E Chưa từng tới mà vẫn chính xác: nhượng bộ. All the same = dù vậy.
+K Với cách làm như vậy, ta chờ một bản đồ sai. Kết quả ngược với điều ta chờ: nhượng bộ.
 #TRA H
 P To call the cave insect "blind" is not quite right. True, it cannot form images. ______ it can tell light from dark, and it uses that ability to avoid the mouth of the cave.
 + Nevertheless,

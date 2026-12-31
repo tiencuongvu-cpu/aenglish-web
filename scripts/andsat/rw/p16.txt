@@ -209,7 +209,7 @@ Q Which finding, if true, would most directly support the claim?
 - Crows on the island live longer than crows of the same species do on the mainland. || Nói về tuổi thọ.
 E Không có chim lớn để xem thì không làm được móc: phải học.
 #COT H
-P On a single morning in 1789, crowds broke into bakeries across the city and carried off flour and loaves. Officials called it a sudden outburst of anger. Historian Amara Obi contends that these famous riots were not spontaneous but were organized in advance.
+P On a single morning in 1789, crowds broke into bakeries across the city and carried off flour and loaves. Officials called it a sudden outburst of anger. Historian Amara Obi contends that these famous riots were not spontaneous but were organized in advance. The officials, he notes, had a reason to prefer their own account: a plan would have meant that someone in the city had known of it and failed to warn them.
 Q Which finding, if true, would most strongly support Obi's contention?
 + Crowds gathered at eleven bakeries, miles apart, within the same quarter of an hour.
 - Crowds were made up mostly of people who had not eaten any bread for several days. || Đói giải thích cả nổi dậy tự phát.
@@ -217,7 +217,7 @@ Q Which finding, if true, would most strongly support Obi's contention?
 - Crowds broke the windows of the bakeries but left most of the other shops untouched. || Giận tiệm bánh, tự phát hay tổ chức đều hợp.
 E Mười một nơi cách xa cùng lúc: tin không kịp truyền, nên phải hẹn trước.
 #COT H
-P Between the ages of two and four, children go from speaking single words to speaking in full sentences. It is often supposed that they do this by copying the adults around them. Linguist Pavel Dorn claims that children invent grammar rather than simply repeating what they hear.
+P Between the ages of two and four, children go from speaking single words to speaking in full sentences. It is often supposed that they do this by copying the adults around them. Linguist Pavel Dorn claims that children invent grammar rather than simply repeating what they hear. Copying undoubtedly plays a part, Dorn admits, since children learn the words of the language that is spoken around them and not of some other; what he denies is that it can explain how they put those words together.
 Q Which finding, if true, would most strongly support Dorn's claim?
 + Young children regularly say "goed" and "mouses," forms that adults around them never use.
 - Young children use the words "went" and "mice" correctly soon after hearing adults say them. || Lặp lại: chống luận điểm.
@@ -225,7 +225,7 @@ Q Which finding, if true, would most strongly support Dorn's claim?
 - Young children whose parents speak to them often know more words than other children do. || Lượng từ phụ thuộc điều nghe được.
 E Không thể bắt chước dạng chưa từng nghe: trẻ tự áp quy tắc.
 #COT H
-P For a century, the meadow above the village of Aldmoor was famous for its orchids and bluebells. Few remain today. An ecologist argues that the decline of the meadow's wildflowers was caused by the end of grazing, since sheep had kept the taller grasses short, and not by the dry summers that began at about the same time.
+P For a century, the meadow above the village of Aldmoor was famous for its orchids and bluebells. Few remain today. An ecologist argues that the decline of the meadow's wildflowers was caused by the end of grazing, since sheep had kept the taller grasses short, and not by the dry summers that began at about the same time. Both changes, she admits, would favor tall grasses over small flowers, so the timing of the decline cannot by itself decide the question.
 Q Which finding, if true, would most strongly support the ecologist's argument?
 + In a nearby meadow with the same weather, where sheep still graze, the wildflowers have not declined.
 - In a nearby meadow with wetter weather, where sheep still graze, the wildflowers have not declined. || Khác cả hai yếu tố: không phân biệt được.
@@ -483,12 +483,13 @@ Q Which choice best states the main purpose of the text?
 - To describe a quarrel between a character and his wife about a dog || Không có cãi nhau.
 E Nói cộc lốc, nhưng đào hai tiếng, hố to như cho ngựa: ông rất đau lòng.
 #BOU H
-P The archive's catalog lists the photograph simply as "Harbor, ______ the back of the print, however, bears a date, a time, and the name of a ship. With these, it took a volunteer less than an hour to discover where it had been taken.
+P The archive's catalog, which was compiled in a hurry and has never been revised, lists the photograph simply as "Harbor, ______ the back of the print, however, bears a date, a time, and the name of a ship, and with these a volunteer needed less than an hour to discover where it had been taken.
 + undated";
 - undated," || "The back of the print... bears a date" là câu đầy đủ: chỉ có phẩy là comma splice.
 - undated" || Hai câu dính liền: run-on.
 - undated": and || Hai chấm không đi cùng and.
 E Hai mệnh đề độc lập, however chèn giữa mệnh đề sau: chấm phẩy, đặt ngoài ngoặc kép.
+K Che phần ngoặc kép và chữ however. Còn lại: "The catalog lists the photograph" và "the back of the print bears a date". Hai câu đủ: chấm phẩy.
 #FSS E
 P My aunt has baked two kinds of cookies for the school fair. The cookies on the top plate ______ made without sugar. Those on the bottom plate contain nuts, so please ask before you give one to a child.
 + were
@@ -511,12 +512,13 @@ P For centuries, sailors navigated by the stars, but today most ships ______ on 
 - had relied || Quá khứ hoàn thành, trái với today.
 E Today + ships: hiện tại đơn, số nhiều.
 #FSS H
-P The choreographer's notebooks show that by 1950 she ______ most of the movements that would later make her famous. Critics who saw them on the stage ten years later assumed that they were new.
+P Critics who saw the choreographer's work on the stage in 1960 praised its movements as new. Her notebooks, which were found in a trunk after her death, show that by 1950, when she was still teaching children in a church basement, she ______ most of them.
 + had already developed
 - has already developed || Hiện tại hoàn thành không đi với mốc by 1950.
 - already develops || Hiện tại đơn, sai thời gian.
 - will already have developed || Tương lai hoàn thành.
-E By + mốc quá khứ: quá khứ hoàn thành. "Would later" cũng cho thấy đang nhìn từ quá khứ.
+E By + mốc quá khứ (by 1950): việc đã xong trước mốc đó, dùng quá khứ hoàn thành.
+K Show ở hiện tại chỉ là lời người viết. Mốc quyết định là "by 1950", được nhắc lại bằng "was still teaching".
 #TRA E
 P The hotel was in an old part of the city, where few of the streets had signs. Nam studied the map for an hour before the trip. ______ he was able to find the hotel without asking anyone.
 + Therefore,

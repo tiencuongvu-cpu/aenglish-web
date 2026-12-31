@@ -1,0 +1,241 @@
+#WIC H
+P The physicist liked to say that he had solved the mystery of the lake because he did not know enough to be put off by it. His daughter, a geologist, had shown him a thin layer of clay in the cliff above the shore. Any geologist would have known that clay of that kind takes ages to build up, and would have looked no further. He asked how long, exactly, and proposed to measure it. His ______ of the field, on this occasion, was worth more than a career in it.
++ ignorance
+- mastery || "he did not know enough": ông là người ngoài ngành.
+- dislike || Không có chi tiết nào nói ông ghét địa chất.
+- defense || Ông không bênh vực ngành này.
+E "he did not know enough to be put off": không biết nên dám hỏi. Sự thiếu hiểu biết lại có ích: ignorance.
+K Câu đầu và câu cuối diễn đạt cùng một nghịch lý. Từ cần điền là danh từ của "did not know enough".
+#WIC X
+P Reviewers who admire the poet's late work tend to say that she had simplified. The word is meant kindly, and it is misleading. The early poems were crowded with rare birds and Latin, but one could always say what they were about. The late ones use the words of a shopping list, and two readers seldom agree on what has happened by the last line. What the poet gave up was ornament. The difficulty, far from having been ______ along with it, had only then been let into the poems.
++ discarded
+- disguised || "far from having been disguised": nghĩa là nó lộ ra. Nhưng đoạn nói về việc BỎ đi hay THÊM vào, không phải giấu.
+- increased || "far from having been increased, had been let in" tự mâu thuẫn: cho vào thì là tăng.
+- explained || Đoạn không nói việc giải thích đi cùng với bỏ trang trí.
+E Bỏ trang trí ("gave up"), nhưng cái khó KHÔNG bị bỏ theo ("along with it"), trái lại lúc ấy mới vào thơ: discarded.
+K "along with it": "it" = ornament, thứ đã bị "gave up". Vậy từ cần điền phải đồng nghĩa với "gave up", rồi "far from" phủ định nó.
+#WIC H
+P A guide to the old quarter warns visitors that its streets have no plan. That is how they look to anyone who arrives on foot from the station. But climb the tower, and it can be seen that every lane, however it bends, runs downhill to the same small square, where there was once a well. People carrying water do not care for straight lines. They care for slopes. The quarter is not without order. Its order is only ______ to a person who is thinking about something other than water.
++ invisible
+- offensive || Đoạn không nói ai thấy khó chịu.
+- useful || Trái ý: người không nghĩ tới nước thì không thấy cái trật tự ấy.
+- familiar || Ngược lại, với khách lạ thì trật tự ấy không quen.
+E Trật tự có thật, nhưng phải nghĩ tới việc gánh nước mới nhận ra; với người khác thì không nhìn thấy: invisible.
+K Cặp "is not without order" và "looks to anyone...": có mà không thấy. Từ "only" ở đây nghĩa là "chỉ là, chẳng qua".
+#WIC X
+P It is often said in the senator's favor that she never changed her mind. Her diaries tell another story. She changed it about the railroad, about the schools, and, twice, about the war. What she never did was to say so. Each new position was announced as if it had been the old one, and her opponents, who had the old speeches in their files, found that nobody cared to hear them read. If she had a reputation for ______, it was not because she had stood still but because she had moved without a sound.
++ constancy
+- honesty || Bà giấu việc đổi ý; và "stood still" nói về không thay đổi, không về thật thà.
+- eloquence || Đoạn không khen tài ăn nói.
+- secrecy || Nếu người ta biết bà kín đáo thì đã biết bà đổi ý.
+E Người ta tin bà "never changed her mind": tiếng tăm về sự KIÊN ĐỊNH, không thay đổi: constancy.
+K Từ cần điền là điều người ta TIN (câu 1), không phải điều nhật ký cho thấy. "stood still" là hình ảnh của từ ấy.
+#WIC H
+P Surgeons who trained before the checklist came into use were not pleased by it. They had performed thousands of operations, and now they were to say aloud, each time, which knee they were about to cut. No one doubted that they knew. But the list had not been written for the days on which they knew. It was written for the one day in a thousand when a tired man is quite sure and quite wrong, and what makes such a day dangerous is that it is ______ from all the others until it is over.
++ indistinguishable
+- inseparable || Hai từ trông giống nhau; "inseparable" là không tách rời được, không phải không PHÂN BIỆT được.
+- independent || Đoạn không nói ngày ấy không phụ thuộc ngày khác.
+- protected || Ngày ấy không được bảo vệ khỏi các ngày khác.
+E Hôm đó bác sĩ vẫn "quite sure" như mọi hôm, nên không thể nhận ra ngày nguy hiểm cho tới khi xong việc: indistinguishable.
+K "quite sure and quite wrong": cảm giác giống hệt ngày thường. Từ cần điền phải nói về việc không nhận ra được sự khác biệt.
+#TSP H
+P The following text is from E. M. Forster's 1924 novel A Passage to India. Except for the Marabar Caves—and they are twenty miles off—the city of Chandrapore presents nothing extraordinary. Edged rather than washed by the river Ganges, it trails for a couple of miles along the bank, scarcely distinguishable from the rubbish it deposits so freely. There are no bathing-steps on the river front, as the Ganges happens not to be holy here; indeed there is no river front, and bazaars shut out the wide and shifting panorama of the stream.
+Q Which choice best describes the overall structure of the text?
++ It names one remarkable feature in passing and then gives a series of details that show how unremarkable the rest is.
+- It describes the poor condition of a city and then explains that the river is the cause of it. || Rác là do thành phố thải ra, sông không bị coi là nguyên nhân.
+- It presents a common opinion of a city and then offers details that call the opinion into question. || Không có ý kiến nào bị bác; các chi tiết đều ỦNG HỘ câu đầu.
+- It compares the caves near a city with the river that flows past it and then states a preference for the caves. || Hang chỉ được nhắc một lần rồi thôi, không có so sánh.
+E "Except for the Marabar Caves" nhắc qua một thứ đặc biệt; phần còn lại toàn "nothing", "no", "not", "scarcely".
+K Đếm từ phủ định: nothing, scarcely, no, not, no. Chúng cùng phục vụ một ý: thành phố chẳng có gì.
+#TSP X
+P Every textbook tells the story of the wall in Berlin that came down because of a mistake. An official who had been handed a note about new rules for travel read it out at a press conference and was asked when the rules would begin. He looked through his papers. "As far as I know," he said, "immediately." By midnight, the crossings were open. It is a good story, and it is true. **But people do not go to a guarded border in the middle of the night because a man has misread a note.** They go because they have been marching every Monday for two months, and because they are ready to believe him.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It grants that an event took place as it is usually told while suggesting that the usual telling leaves out what made it possible.
+- It casts doubt on whether an event took place as it is usually told by pointing out how unlikely some of its details are. || "it is true": tác giả công nhận câu chuyện có thật.
+- It criticizes an official for a mistake whose results he ought to have been able to foresee. || Đoạn không trách ông ta.
+- It argues that the results of an event were less important than the textbooks have made them seem. || Tác giả bàn về NGUYÊN NHÂN, không giảm nhẹ kết quả.
+E "It is a good story, and it is true. But...": công nhận rồi bổ sung. Câu cuối cho biết phần bị bỏ sót: hai tháng tuần hành.
+K Phân biệt "sai" với "chưa đủ". "it is true" loại ngay mọi đáp án nghi ngờ sự kiện.
+#CTC X
+P1 Languages borrow words, and people who love a language are right to mind. Each foreign word that is let in takes the place of one that was already there. A language that borrows long enough will find one morning that it has nothing left to call its own.
+P2 English took the word "beef" from French and did not lose "cow." It took "pork" and kept "pig." For three hundred years after the Norman Conquest, it borrowed as no language in Europe had borrowed before, and at the end of that time it had about twice as many words as at the beginning. What it had chiefly lost was its endings, and those it did not lose to French.
+Q Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?
++ By offering a case that shows that a borrowed word may be added to those that a language already has and need not replace one
+- By offering a case that shows that a language that borrows many words will lose some of its own, though fewer than it gains || Text 2 nhấn vào từ cũ VẪN CÒN ("did not lose", "kept"), và cái mất là đuôi từ, không phải do vay mượn.
+- By conceding that borrowed words replace older ones but insisting that the language is richer as a result || Tác giả 2 bác đúng tiền đề "takes the place of", không thừa nhận nó.
+- By arguing that people who love a language should mind the loss of its endings more than the loss of its words || Tác giả không khuyên người ta nên tiếc điều gì.
+E Text 1 dựa trên tiền đề: mỗi từ vào thì một từ ra. Text 2: vào "beef" mà vẫn còn "cow", số từ tăng gấp đôi.
+K Tìm TIỀN ĐỀ mà cả lập luận đứng trên đó ("takes the place of one that was already there"). Phản biện mạnh nhất đánh vào tiền đề, không phải vào kết luận.
+#CID H
+P The following text is from Walt Whitman's poem "Song of Myself," first published in 1855. The spotted hawk swoops by and accuses me, he complains of my gab and my loitering. / I too am not a bit tamed, I too am untranslatable, / I sound my barbaric yawp over the roofs of the world.
+Q Which choice best describes the speaker's response to the hawk?
++ He claims a likeness to the hawk and goes on being loud.
+- He accepts that the hawk is right and promises to be quieter. || Ngay sau lời trách, ông "sound my barbaric yawp", còn to hơn.
+- He tells the hawk that he does not understand its complaint. || Ông hiểu lời trách; "untranslatable" là nói về chính mình.
+- He says that the hawk is wilder than any person could be. || "I too am not a bit tamed": ông cũng hoang dã như nó.
+E "I too... I too...": ông nhận mình giống con diều hâu, rồi cất tiếng "yawp" trên khắp mái nhà.
+K Chữ "too" lặp lại hai lần là chìa khóa: không xin lỗi, không cãi, mà nói "tôi cũng vậy".
+#CID X
+P When a scientific paper is withdrawn because its results were wrong, one might expect other scientists to stop citing it. Mostly they do not. A librarian who studied several hundred withdrawn papers found that they went on being cited for years, nearly always with approval. She does not think that the authors who cited them were careless about truth. Most had read the paper before it was withdrawn and had a copy of their own. The journal had corrected its page. It had no way of correcting their desks, and it had not thought of telling them.
+Q Which choice best states the main idea of the text?
++ Withdrawn papers continue to be cited largely because the news of their withdrawal does not reach those who already have them.
+- Withdrawn papers continue to be cited because many scientists do not agree that the results in them were wrong. || Họ không biết bài đã bị rút, không phải họ bất đồng.
+- Scientists who cite withdrawn papers with approval show that they seldom read the papers that they cite. || "Most had read the paper before it was withdrawn".
+- Journals that withdraw papers should be blamed for having published results that turned out to be wrong. || Đoạn bàn về việc sau khi rút bài, không trách việc đăng.
+E Các tác giả có bản riêng từ trước; tạp chí sửa trang của mình mà không báo cho họ.
+K Loại từng đáp án bằng một câu trong đoạn: "had read the paper" loại C, "careless about truth" bị phủ nhận loại hướng trách nhà khoa học.
+#COT X
+P Swifts in a certain valley arrive from Africa about nine days earlier than they did fifty years ago. Many scientists have taken this as a sign that the birds are adjusting to warmer springs by setting off sooner. Ornithologist Pilar Egede suspects that no bird has adjusted at all. She proposes that each swift keeps to its own date throughout its life, and that the average has moved because the birds that happen to come early raise more young, which inherit the habit.
+Q Which finding, if true, would most directly support Egede's proposal over the scientists' view?
++ Swifts marked with rings came back on nearly the same date every year of their lives, although each generation came earlier, on average, than the one before.
+- Swifts that arrived early raised more young in warm springs, while those that arrived late raised more young in cold ones. || Cho thấy lợi thế tùy năm, nhưng không cho biết từng con có đổi ngày hay không.
+- Swifts marked with rings came back a little earlier in each year of their lives, and their young came back as early as they did. || Từng con đổi ngày: ủng hộ quan điểm của các nhà khoa học kia.
+- Swifts in other valleys, where the springs had not become warmer, came back on about the same dates as they had fifty years before. || Hợp với cả hai cách giải thích, nên không phân biệt được.
+E Khác nhau giữa hai giả thuyết: TỪNG CON có đổi ngày không? Egede: không; trung bình dịch là do thế hệ sau.
+K Với câu "support A over B", tìm chỗ hai giả thuyết dự đoán KHÁC nhau. Dữ liệu mà cả hai cùng dự đoán thì vô dụng.
+#COT H
+P "Sonnet 130" is a 1609 poem by William Shakespeare in which the speaker describes the woman he loves. A student claims that the poem's quarrel is less with the woman's looks than with other poets, whose praise the speaker considers untrue.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "I think my love as rare / As any she belied with false compare"
+- "My mistress' eyes are nothing like the sun; / Coral is far more red than her lips' red" || Chỉ thấy lời tả người yêu, chưa nhắc tới lời ca tụng dối trá của ai.
+- "I love to hear her speak, yet well I know / That music hath a far more pleasing sound" || Ông thừa nhận giọng nàng thua tiếng nhạc, không nói về nhà thơ khác.
+- "I grant I never saw a goddess go; / My mistress, when she walks, treads on the ground" || Có ý giễu lối so với nữ thần, nhưng không nói thẳng rằng lời khen ấy là SAI.
+E "belied with false compare" = bị nói sai đi bằng những so sánh giả dối: đúng mục tiêu của lời chê, là các nhà thơ khen quá lời.
+K Nhận định cần: lời khen CỦA NGƯỜI KHÁC + KHÔNG THẬT. Chỉ một trích dẫn có từ mang nghĩa dối trá: "belied", "false".
+#COQ X
+T Average Number of Errors in a Page of Typing
+R Typist|Quiet room|Noisy room|Noisy room, after two weeks
+R Beginners|14|22|21
+R Experts|3|9|4
+P An office manager moved the typists into a noisy room and was told that the noise had caused more errors. Everyone would get used to it, he replied. After two weeks he announced that he had been right, and he pointed out that the average for the whole office had come down. A clerk who had kept the two groups apart in her records said that he had been right about some of the typists and wrong about others: ______
+Q Which choice most effectively uses data from the table to complete the clerk's statement?
++ the experts, who had made 9 errors a page at first, made only 4 after two weeks, but the beginners, who had made 22, still made 21.
+- the experts made only 4 errors a page after two weeks in the noisy room, but the beginners made 21, which is more than five times as many. || So hai nhóm với nhau, không cho thấy ai ĐÃ QUEN; người mới vốn mắc nhiều lỗi hơn.
+- the beginners made 8 more errors a page in the noisy room than in the quiet one, while the experts made only 6 more. || Nói tác động ban đầu của tiếng ồn, không nói việc quen dần.
+- the experts made 4 errors a page after two weeks, nearly the same as the 3 that they had made in the quiet room. || Chỉ chứng minh phần ông ta ĐÚNG, thiếu nhóm mà ông ta sai.
+E "get used to it" = lỗi giảm từ lúc mới vào phòng ồn tới hai tuần sau. Chuyên gia 9 → 4 (đúng), người mới 22 → 21 (sai).
+K Hai yêu cầu: đúng CỘT (ồn lúc đầu so với sau hai tuần) và đủ HAI nhóm. Mỗi đáp án sai hỏng một trong hai.
+#INF X
+P Doctors in one country were asked to report every case of a rare illness of the skin. In the first year there were 40 reports, and in the third there were 400. The newspapers wrote of an epidemic. A statistician looked at the patients rather than the reports. If the illness were spreading, she reasoned, those who had it in the third year should have been, on the whole, people who had only just fallen ill. Most of them had had it for more than ten years. She did not conclude that the doctors were at fault for the alarm. She concluded that ______
+Q Which choice most logically completes the text?
++ doctors had become better at recognizing an illness that had long been there.
+- the illness had begun to spread ten years before doctors were asked to report it. || Cô lập luận chống lại chuyện "đang lan"; không có số liệu cho thấy nó bắt đầu lan khi nào.
+- patients had waited until the third year to tell their doctors that they were ill. || Không có bằng chứng rằng bệnh nhân giấu bệnh hay chờ đợi.
+- the newspapers had printed a number that was larger than the number of reports. || Con số 400 là đúng; vấn đề ở cách hiểu nó.
+E Người bệnh "mới" thật ra đã bệnh hơn mười năm: bệnh có từ trước, chỉ là nay mới được nhận ra và báo cáo.
+K Phân biệt số CA BỆNH với số BÁO CÁO. Dữ liệu (bệnh hơn mười năm) cho thấy chỉ báo cáo tăng.
+#INF H
+P In the ruins of a palace, archaeologists found a room whose walls were painted with a feast. There were roast birds, figs, and a large fish on a blue plate. One of the team suggested that the room had been used for dining. Another pointed out that it was reached only through a bedroom, that it was too small for a table, and that it had held several hundred oil jars, whose round marks could still be seen on the floor. She thought that the room had been a storeroom, and that the painting was there because the room had once been part of a larger one. If she is right, archaeologists should expect to find ______
+Q Which choice most logically completes the text?
++ that the painting continues on the far side of one of the walls.
+- that the oil jars were made at a later time than the blue plate. || Cái đĩa chỉ là hình VẼ trong tranh, không phải hiện vật.
+- another room in the palace that has a feast painted on its walls. || Giả thuyết của cô nói về chính phòng này, không cần phòng khác.
+- the remains of a table beneath the marks that the jars have left. || Đó là điều người thứ nhất mong đợi; phòng lại quá nhỏ cho cái bàn.
+E Nếu phòng nhỏ được ngăn ra từ một phòng lớn có tranh, bức tranh phải bị tường ngăn cắt ngang và còn tiếp ở bên kia.
+K "If she is right, ... expect to find": suy ra hệ quả kiểm chứng được của RIÊNG giả thuyết của cô, nhất là vế "part of a larger one".
+#BOU H
+P The treaty that ended the war was signed by men who had not fought in ______ who had, as the older of the two generals remarked to a reporter, were not invited, on the ground that they might be rude.
++ it; those
+- it, those || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
+- it those || Thiếu dấu câu giữa hai mệnh đề.
+- it, while, those || Dấu phẩy sau "while" sai.
+E Vế sau: "those who had ... were not invited" có đủ chủ ngữ, động từ: chấm phẩy.
+K "who had" là viết gọn của "who had fought in it". Nhận ra chỗ lược này thì thấy "those who had" là chủ ngữ mới.
+#BOU X
+P Whether the bell had been cracked by the ______ by the boys who used to climb up and hit it with a hammer was a matter on which the two churchwardens did not speak to each other for eleven years.
++ frost or, as the vicar believed,
+- frost, or as the vicar believed || Phần chèn không có dấu mở sau "or"; dấu phẩy lại tách "by the frost" khỏi "or by the boys".
+- frost or as the vicar believed, || Phần chèn đóng mà không mở.
+- frost; or, as the vicar believed, || Chấm phẩy cắt đôi cấu trúc "by the frost or by the boys".
+E "by the frost or ... by the boys": không cần phẩy trước "or". Phần chèn "as the vicar believed" cần đủ hai phẩy.
+K Bỏ phần chèn: "cracked by the frost or by the boys". Không có dấu nào ở đó, vậy dấu câu chỉ thuộc về phần chèn.
+#BOU H
+P The chess player's memory for games was perfect and her memory for everything else was ______ could play over, move by move, a match that she had lost at the age of nine, and she could not have told you what she had eaten for lunch.
++ dreadful: she
+- dreadful, she || Hai mệnh đề độc lập chỉ nối bằng phẩy: comma splice.
+- dreadful she || Thiếu dấu câu.
+- dreadful, and, she || Dấu phẩy sau "and" sai.
+E Vế sau minh họa cho cả hai nửa của vế trước: dấu hai chấm nối hai mệnh đề độc lập khi vế sau giải thích.
+K Dấu hai chấm không chỉ dùng cho danh sách. Điều kiện duy nhất: vế TRƯỚC phải là câu trọn vẹn.
+#BOU H
+P The three houses that the storm left standing, all of them built by the same carpenter in the ______ been the cheapest on the street, a fact that he mentioned to everyone he met for the rest of his life.
++ 1880s, had
+- 1880s had || Phần chèn "all of them built..." mở bằng phẩy thì phải đóng bằng phẩy.
+- 1880s; had || Chấm phẩy tách chủ ngữ "The three houses" khỏi động từ.
+- 1880s, and had || "and" làm "The three houses" mất động từ chính.
+E Khung câu: "The three houses that the storm left standing, [...], had been the cheapest on the street".
+K Mệnh đề "that the storm left standing" không có phẩy vì cần thiết; chỉ phần "all of them..." là phần chèn.
+#FSS X
+P What the inspectors objected to, once they had read the four reports that the owners had sent them, ______ not the cracks in the dam but the word "minor," which appeared beside every one of them.
++ was
+- were || Chủ ngữ là cả mệnh đề "What the inspectors objected to", tính là số ít; "cracks" đứng sau động từ.
+- being || Không phải động từ chia thì.
+- which was || Biến phần sau thành mệnh đề phụ, câu mất động từ chính.
+E "What the inspectors objected to ... was not the cracks ... but the word": mệnh đề "What..." làm chủ ngữ số ít.
+K Có hai bẫy số nhiều: "reports" đứng trước và "cracks" đứng sau. Động từ theo CHỦ NGỮ, không theo danh từ gần.
+#FSS H
+P Trained as a dentist and famous as a gambler, ______ His patients said that his hands had never shaken in either line of work.
++ the old man kept a drill and a deck of cards in the same drawer.
+- the same drawer held the old man's drill and his deck of cards. || Thành ra ngăn kéo học nghề nha sĩ.
+- a drill and a deck of cards were kept in the old man's drawer. || Mũi khoan và bộ bài không phải người "trained as a dentist".
+- the old man's drill and deck of cards were in the same drawer. || Chủ ngữ là "drill and deck"; "the old man's" chỉ là sở hữu.
+E Ai "Trained as a dentist"? Ông cụ: "the old man" phải là chủ ngữ ngay sau dấu phẩy.
+K Bẫy "the old man's drill": có nhắc người nhưng ở dạng sở hữu cách, chủ ngữ vẫn là đồ vật.
+#FSS X
+P The choir had rehearsed the piece for so long, and had come to dislike it so thoroughly, that by the evening of the concert not one of the singers who had begged for it in the spring ______ willing to admit to having done so.
++ was
+- were || Chủ ngữ là "not one", số ít; "singers" chỉ nằm trong cụm "of the singers".
+- have been || Số nhiều và sai thì.
+- to be || Nguyên mẫu, mệnh đề "that" thiếu động từ chia thì.
+E "not one of the singers ... was willing": "one" số ít, bất kể danh từ sau "of".
+K Bỏ mệnh đề "who had begged for it in the spring" và cụm "of the singers": còn lại "not one ____ willing".
+#TRA X
+P Nobody can say how many people have walked across the tightrope that hangs between the two cliffs, for no one was asked to write it down. We do know how many have fallen, since each of them is remembered by a small iron plate. ______ the place has a reputation for danger that it may not deserve. Eleven plates would mean one thing if there had been a hundred crossings and quite another if there had been fifty thousand.
++ Consequently,
+- Nevertheless, || Danh tiếng nguy hiểm là HỆ QUẢ của việc chỉ biết số người ngã, không trái với nó.
+- For example, || Danh tiếng không phải ví dụ cho việc ghi nhớ người ngã.
+- Conversely, || Không có mệnh đề đảo ngược nào ở đây.
+E Chỉ người ngã được ghi lại, người qua được thì không → nơi này mang tiếng nguy hiểm: Consequently.
+K Câu cuối giải thích vì sao tiếng xấu có thể oan: thiếu mẫu số. Tiếng xấu sinh RA TỪ chỗ thiếu ấy, nên là quan hệ kết quả.
+#TRA H
+P It would be easy to blame the failure of the play on the weather, and the producer did. Snow fell on the first night, and half of the audience stayed at home. ______ the half that came had gone home by the second act, in the same snow. The theater next door, which was showing a comedy about a plumber, had to put chairs in the aisles.
++ Still,
+- Therefore, || Khán giả bỏ về không phải kết quả của việc nửa kia ở nhà.
+- In that case, || Câu sau không nêu điều xảy ra trong một giả định.
+- More precisely, || Câu sau không nói lại câu trước cho chính xác hơn.
+E Tuyết giải thích được nửa vắng mặt; NHƯNG nửa có mặt cũng bỏ về, nên lỗi không chỉ do tuyết: Still.
+K "It would be easy to blame..." báo rằng lời giải thích ấy không đủ. Từ nối phải mở đầu bằng chứng chống lại nó.
+#TRA X
+P A map of the world must be flat, and the world is not. Something has to give. A mapmaker may keep the shapes of the countries and let their sizes go wrong, or may keep the sizes and let the shapes be stretched, and no cleverness will ever produce a flat map that keeps both. ______ the question to ask of a map is not whether it is distorted. It is what the distortion has been allowed to spoil, and whether the reader was told.
++ It follows that
+- Be that as it may, || Có nghĩa "dù thế nào đi nữa", gạt câu trước sang bên; ở đây câu trước là CĂN CỨ.
+- In much the same way, || Không có hai trường hợp tương tự được so sánh.
+- It is sometimes objected that || Đây là kết luận của tác giả, không phải lời phản đối của người khác.
+E Mọi bản đồ phẳng đều méo → vậy đừng hỏi "có méo không", mà hỏi "méo chỗ nào": suy ra trực tiếp, It follows that.
+K Câu trước là điều bắt buộc đúng ("must", "no cleverness will ever"). Câu sau rút ra hệ quả logic từ đó.
+#SYN X
+N A town replaced the grass beside its roads with wildflowers in 2021.
+N In 2020, volunteers counted butterflies of 9 kinds beside the roads.
+N In 2023, volunteers counted butterflies of 21 kinds beside the roads.
+N The 2020 count was made on one day in April, and the 2023 count was made on six days between May and August.
+N Many kinds of butterflies in the region cannot be seen before June.
+Q The student wants to caution readers against concluding that the wildflowers caused the increase. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although volunteers counted 21 kinds of butterflies in 2023 and only 9 in 2020, the earlier count was made on one day in April, before many kinds in the region can be seen.
+- Volunteers counted 9 kinds of butterflies in 2020 and 21 kinds in 2023, two years after the town had replaced the grass beside its roads with wildflowers. || Câu này khiến người đọc càng TIN rằng hoa là nguyên nhân.
+- Many kinds of butterflies in the region cannot be seen before June, so volunteers in 2023 made their count on six days between May and August. || Nêu khác biệt cách đếm nhưng không nối nó với con số tăng; và "so" là lý do tự thêm.
+- Although the town replaced the grass beside its roads with wildflowers, the number of kinds of butterflies there did not increase until 2023. || Ghi chú không có số liệu 2021, 2022, nên không thể nói "did not increase until".
+E Muốn cảnh báo thì phải đưa một lời giải thích KHÁC cho con số tăng: lần đếm trước chỉ một ngày, vào tháng bướm chưa ra.
+K "caution against concluding that X caused Y": cần (1) nêu Y, (2) nêu nguyên nhân cạnh tranh. Đáp án nào chỉ có một phần thì loại.
+#SYN H
+N The contralto Marian Anderson was refused permission to sing at Constitution Hall in Washington, DC, in 1939 because she was Black.
+N She sang instead on the steps of the Lincoln Memorial on April 9, 1939.
+N About 75,000 people came to hear her.
+N Constitution Hall had fewer than 4,000 seats.
+N In 1955, Anderson became the first Black singer to perform a leading role at the Metropolitan Opera.
+Q The student wants to emphasize that the refusal had the opposite of its intended effect. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Refused a hall with fewer than 4,000 seats because she was Black, Marian Anderson sang on the steps of the Lincoln Memorial instead, and about 75,000 people heard her.
+- Refused permission to sing at Constitution Hall in 1939 because she was Black, Marian Anderson sang on the steps of the Lincoln Memorial on April 9 of that year. || Có chuyện từ chối và nơi hát thay, nhưng không cho thấy tác dụng NGƯỢC (đông người nghe hơn hẳn).
+- When Marian Anderson sang on the steps of the Lincoln Memorial on April 9, 1939, about 75,000 people came, many times more than Constitution Hall could have held. || Có so sánh số người, nhưng không nhắc rằng bà đã bị TỪ CHỐI.
+- Although Marian Anderson was refused permission to sing at Constitution Hall, she became the first Black singer to perform a leading role at the Metropolitan Opera in 1955. || Thành công mười sáu năm sau không phải tác dụng của lời từ chối.
+E Ý định: ngăn bà hát cho công chúng nghe. Kết quả: từ dưới 4.000 chỗ thành 75.000 người. Cần đủ lời từ chối và hai con số.
+K "opposite of its intended effect" = có hành động (refusal) + kết quả trái ý. Đếm xem mỗi đáp án có đủ hai phần không.

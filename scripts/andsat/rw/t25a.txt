@@ -1,0 +1,216 @@
+#WIC E
+P Meerkats take turns at standing guard. While the others dig for insects with their heads in the sand, one climbs onto a rock or a dead tree and watches the sky for eagles. It makes a soft peeping sound the whole time, which tells the rest that somebody is looking out for them. If the peeping turns into a bark, they ______ into the nearest hole without looking up.
++ rush
+- stare || "without looking up": chúng không đứng nhìn.
+- wander || Có đại bàng thì không ai đi thong thả.
+- return || Đoạn không nói chúng vừa ở trong hang ra.
+E Tiếng sủa báo có đại bàng, và chúng chui vào hang ngay "without looking up": rush, lao đi.
+#WIC E
+P The first Ferris wheel was built for the Chicago fair of 1893. It was taller than any building most visitors had ever seen, and each of its thirty-six cars could hold sixty people. Newspapers warned that the first strong wind would knock it down. Then a storm came in from the lake one evening in July, and the wheel hardly moved. After that night, few people ______ that it was safe.
++ doubted
+- proved || Đoạn nói về niềm tin của công chúng, và "few people" sẽ đảo ngược nghĩa.
+- remembered || Không có gì cho thấy người ta quên.
+- agreed || "few people agreed" là ít người tin: ngược với chuyện bánh xe đứng vững.
+E Bánh xe đứng vững qua bão, nên còn ÍT người NGHI NGỜ: few people doubted. Chú ý chữ "few" mang nghĩa phủ định.
+#WIC M
+P Aphids are small, soft, and slow, and nearly everything in the garden eats them. They have an unusual way of staying alive. As they feed on a plant, they let fall drops of sweet liquid, and ants are very fond of it. An ant that has found a group of aphids will drive off any beetle that comes near. The aphids do not fight and do not flee. They have, in a way, ______ others to do the fighting.
++ hired
+- taught || Kiến tự đuổi bọ, không ai dạy.
+- begged || Rệp có trả công bằng giọt mật, không phải xin.
+- forced || Kiến tới vì thích mật, không bị ép.
+E Rệp cho mật, kiến canh gác: một kiểu trả công, nên "in a way" là đã THUÊ, hired.
+#WIC M
+P When the museum put up a sign asking visitors not to lean on the glass, more of them leaned on it than before. Most people had not thought of leaning until they read that they must not. The director took the sign away and placed a row of plants in front of the glass instead. The plants asked for nothing and explained nothing, and they were far more ______ than the sign had been.
++ effective
+- colorful || Có thể đúng ngoài đời, nhưng đoạn so sánh việc ngăn người ta dựa vào kính.
+- polite || Tấm biển không bị chê là bất lịch sự.
+- noticeable || Biển được chú ý nhiều, chính vì thế mới phản tác dụng.
+E Mục đích là để khách không dựa vào kính: biển thất bại, chậu cây thì được việc: effective.
+#WIC H
+P Reviewers have sometimes complained that the composer Scott Joplin's rags are "only" dance music. Joplin himself printed a warning at the top of several of them: "Do not play this piece fast." He was tired of hearing pianists race through his music to show off their fingers. What he had written with care, he believed, could be heard only by someone who was not in a hurry, and the warning was a way of asking to be taken ______.
++ seriously
+- literally || Ông muốn nhạc được nghe kỹ, không phải muốn câu chữ được hiểu theo nghĩa đen.
+- personally || Không ai xúc phạm riêng ông; vấn đề là nhạc của ông bị coi thường.
+- lightly || Ngược hẳn: "lightly" là bị coi thường, đúng điều ông không muốn.
+E Bị coi là "only" nhạc nhảy, ông muốn được coi trọng: to be taken seriously.
+#TSP M
+P The following text is from George Eliot's 1861 novel Silas Marner. In the days when the spinning-wheels hummed busily in the farmhouses—and even great ladies, clothed in silk and thread-lace, had their toy spinning-wheels of polished oak—there might be seen in districts far away among the lanes, or deep in the bosom of the hills, certain pallid undersized men, who, by the side of the brawny country-folk, looked like the remnants of a disinherited race.
+Q Which choice best states the main purpose of the text?
++ To describe a time and place and a group of men who seemed out of place there
+- To compare the spinning wheels of farmhouses with those of rich ladies || Guồng quay sợi chỉ để dựng bối cảnh thời gian.
+- To explain why certain men had been forced to leave the country || "looked like" một giống người mất quyền thừa kế, không nói họ bị đuổi.
+- To show that people in the hills were weaker than people in the towns || Dân quê ở đó "brawny", vạm vỡ; chỉ nhóm người kia nhỏ bé.
+E "In the days when..." đặt bối cảnh, rồi giới thiệu những người đàn ông xanh xao, lạc lõng bên cạnh dân quê khỏe mạnh.
+#TSP M
+P A thermometer in a car park told the drivers of one town that it was forty-one degrees on a mild day in May. The town had been about to spend money on machines to cool the buses. **Then someone noticed that the thermometer had been screwed to a black wall that faced south.** It had been measuring the wall. The machines were not bought, and the thermometer was moved to the shade of a tree, where it has been telling the truth ever since.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It gives the reason for a surprising measurement.
+- It describes a mistake that was made after some money had been spent. || Máy lạnh chưa được mua: "had been about to".
+- It presents a solution that a town decided to try. || Giải pháp (dời nhiệt kế) nằm ở câu cuối.
+- It gives an example of how hot a town can be in May. || Hôm đó trời mát: "a mild day".
+E 41 độ vào ngày mát là lạ; câu in đậm cho biết lý do: nhiệt kế gắn trên tường đen hướng nam.
+#CTC M
+P1 Children should be given a book and left alone with it. A story that is stopped every page for a question is no longer a story. Let them follow it to the end, and let them ask, if they want to, when it is over.
+P2 I have read to children for thirty years. I do not stop to test them. But when a child looks up at me with a puzzled face, I stop, because a child who has lost the thread on page three will not find it again by page ten.
+Q Based on the texts, how would the author of Text 2 most likely respond to Text 1?
++ By agreeing that a story should not be broken up with questions but adding that a confused child needs help at once
+- By arguing that children learn more from a story when they are tested on every page || "I do not stop to test them".
+- By claiming that children who are left alone with a book will not want to finish it || Lo ngại là em bé không hiểu, không phải không muốn đọc tiếp.
+- By agreeing that children should wait until the end of a story before they ask about it || Tác giả dừng ngay khi thấy trẻ bối rối.
+E Hai bên cùng chống việc hỏi kiểm tra. Khác ở chỗ: Text 1 đợi hết truyện, Text 2 dừng ngay khi trẻ không hiểu.
+#CID E
+P The following text is from H. G. Wells's 1895 novel The Time Machine. The speaker is describing his journey into the future. I saw the sun hopping swiftly across the sky, leaping it every minute, and every minute marking a day. I supposed the laboratory had been destroyed and I had come into the open air.
+Q According to the text, how does the speaker know that time is passing quickly?
++ He watches a day go by every minute.
+- He sees that his laboratory has been destroyed. || "I supposed": anh chỉ đoán về phòng thí nghiệm, không dùng nó để đo thời gian.
+- He notices that the air outside has changed. || Anh chỉ nói mình đã ra ngoài trời.
+- He counts the minutes on a clock in the open air. || Không có đồng hồ nào; mặt trời là đồng hồ.
+E "leaping it every minute, and every minute marking a day": mặt trời băng qua mỗi phút, tức mỗi phút là một ngày.
+#CID M
+P The giant redwoods of California can live for two thousand years, and people often suppose that fire is their enemy. A fire does kill the young trees. But the bark of an old redwood may be thirty centimeters thick, and it holds almost nothing that burns easily. Flames pass through the forest, clear away the dead leaves and the smaller plants, and leave the giants with black feet and more light. Their seeds need bare earth to grow in, and after a fire there is plenty of it.
+Q Which choice best states the main idea of the text?
++ Fire does old redwoods little harm and helps new ones to begin.
+- Fire is a danger to redwoods of every age because their bark burns easily. || Vỏ cây "holds almost nothing that burns easily".
+- Redwoods live longer than other trees because their forests seldom burn. || Đoạn không nói rừng ít cháy.
+- Redwoods need fire because it kills the insects that eat their seeds. || Đoạn không nhắc tới côn trùng.
+E Cây già có vỏ dày nên không sao, còn lửa dọn đất trống cho hạt nảy mầm.
+#COT M
+P Many teachers ask students to put away their phones during a lesson. Psychologist Hanna Lindqvist claims that a phone makes it harder to pay attention even when nobody is using it, simply because it can be seen.
+Q Which finding, if true, would most directly support Lindqvist's claim?
++ Students did worse on an attention test when a switched-off phone lay on the desk than when it lay in a bag.
+- Students who sent messages during an attention test did worse than students who did not. || Ở đây điện thoại ĐANG được dùng.
+- Students said that they would find it hard to spend a whole day without their phones. || Nói về cảm giác, không đo sự chú ý.
+- Students did as well on an attention test when a phone lay on the desk as when a book did. || Nếu vậy điện thoại không gây hại gì thêm.
+E Cần ba điều: không ai dùng (tắt máy), khác nhau ở chỗ NHÌN THẤY hay không, và đo sự chú ý.
+#COT M
+P "Stopping by Woods on a Snowy Evening" is a 1923 poem by Robert Frost. A student claims that the speaker is drawn to the woods but feels that he has duties elsewhere.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "The woods are lovely, dark and deep, / But I have promises to keep"
+- "Whose woods these are I think I know. / His house is in the village though" || Chỉ nói về người chủ khu rừng.
+- "My little horse must think it queer / To stop without a farmhouse near" || Nói về con ngựa thấy lạ.
+- "The only other sound's the sweep / Of easy wind and downy flake" || Tả cảnh yên tĩnh, không có bổn phận nào.
+E Cần đủ hai vế: rừng đẹp ("lovely") NHƯNG còn lời hứa phải giữ ("promises to keep").
+#COQ M
+T Umbrellas Left Behind on Three Bus Lines in One Month
+G bar
+R Line|Rainy mornings, dry evenings|Rainy all day
+R Line 4|46|12
+R Line 9|38|11
+R Line 15|29|8
+P The woman who runs the lost-property office of a bus company says that rain by itself does not make people lose umbrellas. People who still need an umbrella when they get off the bus tend to remember it. It is when the sun has come out that they walk away without it. Her records for one month bear her out: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ on Line 4, passengers left 46 umbrellas on days when the rain had stopped by evening but only 12 on days when it had not.
+- on days when it rained from morning to night, passengers left 12 umbrellas on Line 4 and 8 on Line 15. || Chỉ có loại ngày mưa cả ngày, không so được với ngày tạnh.
+- passengers on Line 4 left more umbrellas than passengers on Line 15, whether or not the rain had stopped. || So các tuyến với nhau, không so hai kiểu thời tiết.
+- on days when the rain had stopped by evening, passengers left 46 umbrellas on Line 4 and 38 on Line 9. || Chỉ có loại ngày tạnh về chiều.
+E Bà so ngày TẠNH với ngày MƯA CẢ NGÀY, nên bằng chứng phải có cả hai cột trên cùng một tuyến: 46 so với 12.
+#INF M
+P Homing pigeons can find their way back to a house that they have not seen for weeks. On a clear day, they seem to use the sun. Researchers fixed small magnets to the backs of some birds and bits of brass of the same size to the backs of others, and set them all free far from home. When the sun was out, both groups flew straight back. When the sky was covered with clouds, the birds with brass flew home and the birds with magnets were lost. This suggests that the pigeons ______
+Q Which choice most logically completes the text?
++ have a second way of finding home that a magnet can disturb.
+- fly home more quickly on cloudy days than on clear ones. || Không có số liệu về tốc độ.
+- find it hard to fly with anything that is fixed to their backs. || Nhóm mang đồng thau nặng như vậy vẫn bay về được.
+- cannot find their way home unless they can see the sun. || Nhóm mang đồng thau vẫn về được khi trời nhiều mây.
+E Có mặt trời thì nam châm không ảnh hưởng; mây che thì chỉ nhóm mang nam châm lạc. Vậy khi thiếu mặt trời, chim dùng một cách khác, liên quan tới từ trường.
+#INF H
+P Two villages stand on opposite banks of the same river, and the people of both say that the river's name means "the quiet one" in an old language. A scholar who studied the oldest maps found that the name was once written with a letter that has since been dropped. With that letter, it is an ordinary word for "ford," a place where a river can be crossed on foot. The villagers were not pleased. But the river, she pointed out, is loud enough to be heard from the road, while between the two villages it is seldom more than knee-deep. The older name, in other words, ______
+Q Which choice most logically completes the text?
++ describes the river better than the meaning that people have given it.
+- shows that the river was quieter in the past than it is at present. || Tên cũ nghĩa là "chỗ lội qua", không nói về tiếng động.
+- was given to the river by people who had never seen it. || Ngược lại: tên khớp với chỗ nước nông giữa hai làng.
+- was changed by the villagers because they disliked what it meant. || Dân làng không hề biết nghĩa cũ cho tới khi học giả nói.
+E Sông ồn, nên "the quiet one" không khớp; sông nông đúng chỗ hai làng, nên "ford" khớp. Nghĩa cũ tả con sông đúng hơn.
+#BOU E
+P The oldest known pair of ice skates was made from the leg bones of a ______ skaters stood on the flat bones and pushed themselves along with a stick.
++ horse. The
+- horse, the || Hai câu độc lập chỉ nối bằng dấu phẩy: comma splice.
+- horse the || Thiếu dấu câu giữa hai câu.
+- horse, and, the || Dấu phẩy sau "and" sai.
+E "The skaters stood..." là câu mới có đủ chủ ngữ và động từ: dùng dấu chấm.
+#BOU M
+P Jacob Lawrence, who painted the story of the Great Migration in sixty small ______ all of them at the same time so that the colors would match.
++ panels, worked on
+- panels worked on || Mệnh đề "who..." mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
+- panels; worked on || Chấm phẩy không được tách chủ ngữ với động từ.
+- panels, and worked on || "and" làm "Jacob Lawrence" mất động từ chính.
+E Phần chèn "who painted ... panels" nằm giữa hai dấu phẩy; động từ chính của câu là "worked".
+#BOU M
+P The recipe for a good night's sleep has not changed in a hundred ______ room, a quiet street, and nothing to worry about in the morning.
++ years: a dark
+- years; a dark || Sau chấm phẩy phải là mệnh đề độc lập; đây chỉ là danh sách.
+- years a dark || Thiếu dấu để mở danh sách.
+- years, and a dark || "and" nối danh sách với "years" thì câu vô nghĩa.
+E Mệnh đề trước đã trọn; phần sau kể ra "recipe" gồm những gì: dấu hai chấm.
+#BOU H
+P Silkworms are fed only on the leaves of the mulberry ______ the moths that they become are never fed at all, since a silk moth has no working mouth and lives for only a few days.
++ tree;
+- tree, || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
+- tree || Thiếu dấu câu giữa hai mệnh đề độc lập.
+- tree, while, || Dấu phẩy sau "while" sai.
+E Hai vế đều đủ chủ ngữ, động từ ("Silkworms are fed", "the moths ... are never fed"): nối bằng chấm phẩy.
+#FSS E
+P The smell of the pancakes that the twins were making in the kitchen ______ their father before the alarm clock did.
++ woke
+- wake || Chủ ngữ "The smell" số ít, và "did" cho biết là quá khứ.
+- waking || Không phải động từ chia thì, câu thiếu vị ngữ.
+- have woken || Chủ ngữ số ít không đi với "have".
+E Bỏ phần giữa: "The smell ... woke their father before the alarm clock did".
+#FSS M
+P Grasshoppers, which have their ears on the sides of the belly and not on the head, ______ one another across a field by the rhythm of their songs.
++ recognize
+- recognizing || Không phải động từ chia thì, câu thiếu động từ chính.
+- to recognize || Nguyên mẫu không làm vị ngữ được.
+- having recognized || Phân từ, không làm động từ chính.
+E "Grasshoppers, which..., ____ one another": cần động từ chính chia thì, recognize.
+#FSS H
+P Painted on the inside of a drawer where nobody was meant to look, ______ The buyer thought about it for a week, and then she had the drawer hung on the wall.
++ the portrait was finer than anything else in the shop.
+- the buyer found a portrait finer than anything else in the shop. || Thành ra người mua được vẽ trong ngăn kéo.
+- there was a portrait finer than anything else in the shop. || "there" không thể là thứ được vẽ.
+- the fineness of the portrait surprised everyone in the shop. || Thứ được vẽ là bức chân dung, không phải vẻ đẹp của nó.
+E Cụm mở đầu "Painted..." bổ nghĩa cho chủ ngữ đứng ngay sau: bức chân dung.
+#TRA M
+P Pufferfish are slow swimmers, and one that is being chased cannot hope to get away. ______ it swallows water until it is two or three times its usual size and covered with spines that stand straight out. A bigger fish that had been about to eat something the size of an egg now has a ball of needles in front of it, and it usually decides to look elsewhere.
++ Instead,
+- For example, || Nuốt nước không phải ví dụ của việc bỏ chạy.
+- Even so, || Việc phồng lên là cách thay thế, không phải điều trái mong đợi.
+- In other words, || Câu sau không nói lại câu trước.
+E Không chạy thoát được, nên THAY VÀO ĐÓ nó phồng lên: Instead.
+#TRA M
+P Nellie Bly wanted to know how patients were treated in a New York hospital for the mentally ill, and she knew that no reporter would be let in to find out. ______ she pretended to be ill. She was sent to the hospital in September 1887, stayed for ten days, and then wrote a report that made the city spend a good deal more on the care of its patients.
++ So
+- Still, || Giả bệnh là cách giải quyết, không trái với ý trước.
+- Similarly, || Giả bệnh không giống việc phóng viên không được vào; nó là cách vượt qua.
+- In short, || Câu sau không tóm tắt câu trước.
+E Phóng viên không được vào → giả làm bệnh nhân: quan hệ nguyên nhân, kết quả, So.
+#TRA H
+P It is true that a jigsaw puzzle teaches nothing that will ever be asked in an examination. The pieces make a picture that is already printed on the lid of the box. ______ a child who has spent an afternoon on one has practiced looking closely, trying again, and being wrong without minding it, and not many lessons can promise as much.
++ All the same,
+- By the same token, || Vế sau là mặt được, trái với mặt chưa được ở trước.
+- As a consequence, || Lợi ích không phải là kết quả của việc trò này không có trong đề thi.
+- To be specific, || Câu sau không nói rõ thêm mà đổi hướng.
+E "It is true that..." thừa nhận một điểm yếu, rồi lật lại bằng ưu điểm: All the same, = dù vậy.
+#SYN M
+N Matthew Henson was born in Maryland in 1866.
+N He went to sea as a cabin boy at the age of about twelve.
+N He traveled to the Arctic with Robert Peary several times between 1891 and 1909.
+N He learned to speak Inuktun, the language of the Inuit of northwest Greenland.
+N He was skilled at building sledges and driving dogs.
+Q The student wants to describe skills that made Henson useful in the Arctic. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Henson could speak Inuktun, build sledges, and drive dogs.
+- Henson, who was born in Maryland in 1866, went to sea as a cabin boy when he was about twelve. || Tiểu sử, không phải kỹ năng ở Bắc Cực.
+- Between 1891 and 1909, Henson traveled to the Arctic several times with Robert Peary. || Nói chuyến đi, không nói kỹ năng.
+- Inuktun is the language that is spoken by the Inuit of northwest Greenland. || Không nhắc tới Henson.
+E Mục tiêu là "skills": ngôn ngữ, đóng xe trượt, điều khiển chó. Chỉ một câu kể kỹ năng, dù nó ngắn nhất.
+#SYN H
+N A sundial and an hourglass are both old instruments for measuring time.
+N A sundial shows the hour of the day by the position of a shadow.
+N It does not work at night or under heavy clouds.
+N An hourglass shows that a fixed amount of time has passed, but it does not show the hour of the day.
+N An hourglass works in any light.
+Q The student wants to point out an advantage that an hourglass has over a sundial. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Unlike a sundial, which is of no use at night or under heavy clouds, an hourglass works in any light.
+- Unlike an hourglass, a sundial shows the hour of the day, which it does by the position of a shadow. || Đây là ưu điểm của ĐỒNG HỒ MẶT TRỜI.
+- An hourglass and a sundial are both old instruments, but they measure time in different ways. || Nêu khác nhau, không nêu ưu điểm.
+- An hourglass shows that a fixed amount of time has passed, but it does not show the hour of the day. || Đây là nhược điểm của đồng hồ cát.
+E "advantage that an hourglass has": đồng hồ cát làm được điều đồng hồ mặt trời không làm được, là chạy trong mọi điều kiện ánh sáng.

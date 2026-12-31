@@ -1,0 +1,242 @@
+#WIC H
+P The astronomer's sister, who was an astronomer herself, recorded in her journal the names of the visitors who came to see his telescope, the price of the mirrors, and the hours at which he was brought his meals. Of the comets that she had found herself, she says very little. Biographers have taken this silence for modesty. But the journal, as she explains on its first page, was kept so that the household accounts could be settled, and it is just as ______ about her brother's discoveries as it is about her own.
++ reticent
+- modest || "modesty" là cách giải thích mà đoạn đang bác bỏ; sổ không thể "khiêm tốn" thay cho anh trai bà.
+- inaccurate || Đoạn không nói sổ ghi sai, chỉ nói nó không ghi.
+- enthusiastic || Ngược lại: sổ nói rất ít về các khám phá.
+E "says very little", "silence": sổ kiệm lời với cả hai người, vì nó là sổ chi tiêu. Reticent = ít nói, kín tiếng.
+K Từ cần điền tả CÁI SỔ, và phải đúng cho cả hai anh em. "Modest" chỉ đúng nếu người viết đang nói về chính mình.
+#WIC H
+P It would be wrong to say that the new law was passed over the objections of the fishing towns, since the towns never had a chance to object. The hearings were announced in a newspaper that is not sold on the coast, and they were held in the week when the boats go out. Officials insist that the hearings were open to everyone. That is true, and it does nothing to make them less of a ______.
++ formality
+- secret || Phiên họp có được công bố, chỉ là ở nơi không ai đọc: "open to everyone" là đúng.
+- controversy || Dân biển không biết để tranh cãi.
+- compromise || Không bên nào nhượng bộ bên nào.
+E Họp mở cửa cho mọi người trên giấy tờ, nhưng xếp sao cho người liên quan không tới được: làm cho có, formality.
+K "That is true, and it does nothing to..." thừa nhận phiên họp mở, nên từ cần tìm phải KHÔNG mâu thuẫn với "open to everyone". Vì thế loại secret.
+#WIC H
+P Critics of the biography have called it cold. Its author describes the painter's lies to her children in the same even tone as her prices and her travels, and she never once tells us what to feel. But a reader who turns the last page knows exactly what the lies cost. The evenness is not a failure to judge. It is a refusal to do the reader's judging for him, and in a book about a woman who told everybody what to think, there is something almost ______ about it.
++ pointed
+- careless || "refusal" cho thấy đây là lựa chọn có chủ ý.
+- timid || Tác giả không né tránh: người đọc biết rõ cái giá của lời nói dối.
+- affectionate || Không có chi tiết nào cho thấy sự trìu mến.
+E Giọng đều đều, đặt trong cuốn sách về một người thích áp đặt, trở thành lời phê bình có chủ đích: pointed = nhắm thẳng vào ai đó.
+K Câu cuối so sánh cách viết của tác giả với tính cách của nhân vật. Sự trái ngược đó không ngẫu nhiên, nên cần từ nghĩa "có ẩn ý, nhắm vào".
+#WIC X
+P Physicians once tasted their patients' urine, and the practice is usually brought up to show how far medicine has come. It might as well be brought up to show how much of medicine was already there. The sweetness that a seventeenth-century doctor noted on his tongue is the same sugar that a strip of paper measures today, and he drew the same conclusion from it. What has changed is the instrument. To laugh at the doctor is to mistake a difference in ______ for a difference in understanding.
++ means
+- purpose || Mục đích cũng giống: tìm đường trong nước tiểu.
+- results || Kết quả giống nhau: "he drew the same conclusion".
+- standards || Đoạn không so chuẩn mực; nó so lưỡi với que thử.
+E "What has changed is the instrument": khác ở PHƯƠNG TIỆN (lưỡi hay que giấy), không khác ở hiểu biết. Means = phương tiện.
+K Dùng câu ngay trước: cái duy nhất đổi là "instrument". Từ cần điền là từ đồng nghĩa với nó.
+#WIC H
+P The committee's report on the bridge has been praised for its balance, and it is true that each side is given eleven pages. But one side was represented by forty engineers and the other by a man who had once built a shed. To give the two the same space is not balance. A scale that has been held level by a finger tells us about the finger, and the report, for all its fairness of tone, ______ how little the engineers were ever in doubt.
++ obscures
+- exaggerates || Báo cáo làm sự nghi ngờ có vẻ LỚN hơn thực tế, tức che đi sự chắc chắn, không thổi phồng nó.
+- acknowledges || Nếu báo cáo thừa nhận điều này thì tác giả đã không chê.
+- resents || Báo cáo có giọng công bằng, không có thái độ bực bội.
+E Chia đều trang giấy làm người đọc tưởng hai bên ngang nhau, nên CHE KHUẤT việc kỹ sư gần như không nghi ngờ gì: obscures.
+K Chú ý vật được nói tới: "how LITTLE the engineers were in doubt". Báo cáo làm điều đó khó thấy hơn, chứ không phóng đại nó.
+#TSP H
+P The following text is from Henry James's 1879 novella Daisy Miller. Winterbourne, a young American who has lived for years in Geneva, has just met Daisy. Never, indeed, since he had grown old enough to appreciate things, had he encountered a young American girl of so pronounced a type as this. Certainly she was very charming, but how deucedly sociable! Was she simply a pretty girl from New York State? Were they all like that, the pretty girls who had a good deal of gentlemen's society? Or was she also a designing, an audacious, an unscrupulous young person?
+Q Which choice best states the main purpose of the text?
++ To show a character's attempts to fit another person into a category that he understands
+- To show how a character's first good opinion of another person is replaced by a bad one || Anh vẫn thấy cô "very charming"; điều xấu chỉ là một câu hỏi.
+- To suggest that a character has met many people of the same kind as the one he describes || "Never... had he encountered": anh chưa từng gặp ai như vậy.
+- To present a character's explanation of why another person behaves as she does || Anh chỉ đặt câu hỏi, chưa giải thích được gì.
+E "of so pronounced a type", rồi ba câu hỏi liên tiếp "Was she simply...? Were they all...? Or was she also...?": anh loay hoay xếp cô vào một loại.
+K Đếm dấu hỏi: người kể chưa kết luận gì. Loại mọi đáp án nói anh đã đổi ý hay đã giải thích được.
+#TSP H
+P Horses that are about to race are weighed down with small bars of lead, so that the fastest of them carry the most. The rule is meant to give every horse an equal chance, and in one sense it works. The finishes are close. **But a trainer who knows that each win will add two kilos to the saddle has a reason to come in second.** The stewards have learned to watch not only the horse that wins but also the one that might have, and the rule that was made to keep the races interesting has made them, for the stewards at least, a good deal too interesting.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It identifies a temptation that is created by the rule described earlier in the text.
+- It explains why the rule described earlier in the text does not make races close. || Luật CÓ làm các cuộc đua sát nút: "The finishes are close."
+- It describes a change that has been made to the rule described earlier in the text. || Luật không đổi; câu này nói hệ quả của nó.
+- It reports an accusation that the stewards discussed later in the text have rejected. || Trọng tài coi chuyện này là nghiêm túc, họ canh chừng nó.
+E Thắng thì phải mang thêm chì, nên có lý do để cố tình về nhì: luật tạo ra một cám dỗ gian lận.
+K Chú ý "But" sau "in one sense it works": câu in đậm không phủ nhận luật có tác dụng, mà nêu tác dụng phụ.
+#CTC H
+P1 When a language loses its last speaker, we lose a way of seeing. Some languages have a dozen words for kinds of rain, and others give directions by the compass and never by left and right. To let such a language die is to brick up a window.
+P2 Linguists rightly mourn dying languages, but not always for the right reason. A person whose language has one word for rain can describe a dozen kinds of it perfectly well. She simply uses more words. What dies with a language is not something that could only be seen through it. It is what its speakers, and nobody else, had bothered to say.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in the first sentence of Text 1?
++ By agreeing that a loss occurs but disputing what it consists of
+- By agreeing that a way of seeing is lost but arguing that it can be recovered through other languages || Tác giả 2 phủ nhận chuyện mất "một cách nhìn", không chỉ nói là khôi phục được.
+- By denying that anything of value is lost when a language loses its last speaker || "Linguists rightly mourn": có mất mát thật.
+- By questioning whether languages really differ in the number of words that they have for rain || Text 2 chấp nhận sự khác nhau ấy, chỉ nói nó không quan trọng như vậy.
+E "rightly mourn... but not always for the right reason": có mất, nhưng cái mất là những điều người ta đã NÓI, không phải một "cửa sổ".
+K Tách hai tầng: có mất hay không (cả hai: có), mất CÁI GÌ (khác nhau). Đáp án đúng giữ cả hai tầng.
+#CID H
+P The following text is from James Weldon Johnson's 1912 novel The Autobiography of an Ex-Colored Man. I know that in writing the following pages I am divulging the great secret of my life, the secret which for some years I have guarded far more carefully than any of my earthly possessions; and it is a curious study to me to analyze the motives which prompt me to do it. I feel that I am led by the same impulse which forces the un-found-out criminal to take somebody into his confidence, although he knows that the act is likely, even almost certain, to lead to his undoing.
+Q According to the text, why does the narrator compare himself to a criminal?
++ He feels driven to reveal something although he expects that revealing it will harm him.
+- He feels guilty about a crime that he has kept secret for some years. || Đây là so sánh về sự THÔI THÚC, đoạn không nói anh phạm tội.
+- He has been found out and must now explain his actions to other people. || "un-found-out": chưa bị phát hiện.
+- He has told his secret to one person who he fears will not keep it. || Anh sắp kể bằng sách này, chưa kể riêng cho ai.
+E "the same impulse which forces the un-found-out criminal to take somebody into his confidence, although he knows...": bị thôi thúc phải nói dù biết sẽ hại mình.
+K Trong phép so sánh, tìm đúng điểm GIỐNG mà tác giả nêu ("the same impulse"), đừng kéo thêm nét khác của hình ảnh, như tội lỗi.
+#CID H
+P The passenger pigeon was once the most common bird in North America, and by 1914 it was gone. Hunters killed it by the million, and for a long time that seemed explanation enough. What puzzled biologists was the end of the story. Thousands of the birds were still alive when it no longer paid anybody to hunt them, and yet they went on disappearing. The pigeons had nested only in enormous crowds, so many together that hawks and foxes could eat all they wanted and make no difference. A flock of a few thousand laid its eggs in the same careless way, and there was no longer any crowd to hide them.
+Q Which choice best states the main idea of the text?
++ A way of life that had protected passenger pigeons while they were many made it impossible for them to recover once they were few.
+- Passenger pigeons were destroyed not by hunters, as biologists once believed, but by hawks and foxes. || Thợ săn vẫn giết hàng triệu con; câu hỏi chỉ là đoạn KẾT.
+- Passenger pigeons began to nest in enormous crowds because hunters had killed so many of them. || Chúng vốn làm tổ như vậy từ trước.
+- Biologists have not been able to explain why passenger pigeons went on disappearing after the hunting had stopped. || Phần sau của đoạn chính là lời giải thích.
+E Đông thì thú ăn thịt ăn không xuể; còn ít mà vẫn đẻ trứng hớ hênh thì hết: cùng một lối sống, lúc lợi, lúc hại.
+K Đáp án nói về ý chính phải gồm cả hai thời kỳ (đông, ít). Bẫy "not hunters but hawks" thay một nguyên nhân bằng nguyên nhân khác, trong khi đoạn CỘNG hai nguyên nhân.
+#COT H
+P Trees in cities are often said to live shorter lives than trees in forests. Ecologist Rosa Imanov doubts that the city itself is to blame. She claims that most of the difference comes from the first few years after planting, when young street trees are often left without water, and that a street tree that gets through those years will live about as long as a forest tree.
+Q Which finding, if true, would most directly support Imanov's claim?
++ Among trees that had reached the age of ten, those on streets and those in forests lived to almost the same average age.
+- Among trees that had been planted in the same year, more of those in forests than of those on streets were alive ten years later. || Chỉ cho thấy cây phố chết nhiều lúc đầu, chưa cho biết cây sống sót thì sao.
+- Street trees that were watered every week in their first summer grew taller than street trees that were not. || Nói về chiều cao, và không so với cây rừng.
+- The oldest trees on the city's streets were older than most of the trees in a forest nearby. || Vài cây già nhất không đại diện; rừng gần đó có thể mới trồng.
+E Phần quyết định của nhận định: qua được mấy năm đầu thì sống NGANG cây rừng. Chỉ một câu so hai nhóm sau khi đã bỏ những năm đầu.
+K Nhận định có hai vế. Vế 1 (chết sớm) dễ có bằng chứng, là bẫy. Vế làm nên lập luận "không phải lỗi thành phố" là vế 2.
+#COT H
+P Othello is a play by William Shakespeare from the early 1600s. Before the Duke of Venice, Othello explains how he won the love of Desdemona, who had listened to the stories of his life. A student claims that Othello presents the love between them as an exchange, in which each gave something in response to what the other gave.
+Q Which quotation from Othello's speech most effectively illustrates the student's claim?
++ "She loved me for the dangers I had pass'd, / And I loved her that she did pity them."
+- "Her father loved me; oft invited me; / Still question'd me the story of my life" || Nói về tình cảm của người CHA.
+- "My story being done, / She gave me for my pains a world of sighs" || Chỉ có phần cô đáp lại, chưa có phần của anh.
+- "She wish'd she had not heard it, yet she wish'd / That heaven had made her such a man" || Chỉ nói tâm trạng của cô.
+E "She loved me for..., And I loved her that...": hai vế song song, người này yêu vì điều người kia trao. Đó là sự trao đổi.
+K "each gave something": trích dẫn phải có cả SHE và I. "a world of sighs" rất hấp dẫn nhưng chỉ một chiều.
+#COQ H
+T Share of Patients Who Kept Their Appointments, by Type of Reminder
+R Reminder|Patients under 40|Patients 40 and over
+R None|61%|78%
+R Letter|63%|87%
+R Text message|82%|88%
+P A hospital sent some patients a letter to remind them of an appointment, some a text message, and some nothing at all. One manager looked at the figures for text messages, which are high for both age groups, and proposed that letters be given up altogether since text messages work better. A colleague agreed that this was right for the younger patients. For the older ones, she said, the reason for the change would have to be the price of the stamps, because ______
+Q Which choice most effectively uses data from the table to complete the colleague's argument?
++ 87% of patients 40 and over kept their appointments after a letter, almost as many as the 88% who did so after a text message.
+- 78% of patients 40 and over kept their appointments with no reminder, compared with only 61% of patients under 40. || So hai nhóm tuổi khi không nhắc, không so thư với tin nhắn.
+- 87% of patients 40 and over kept their appointments after a letter, compared with 78% of those who got no reminder. || Cho thấy thư có ích, nhưng không cho biết tin nhắn có hơn thư hay không.
+- 82% of patients under 40 kept their appointments after a text message, compared with 63% of those who got a letter. || Đây là lý do cho nhóm TRẺ, phần cô đã đồng ý.
+E Với người lớn tuổi, lý do không thể là "work better", vì thư 87% gần bằng tin nhắn 88%; chỉ còn lý do tiền tem.
+K Đọc ngược: "lý do phải là giá tem" nghĩa là hiệu quả KHÔNG khác. Cần đúng cặp thư, tin nhắn của nhóm 40 trở lên.
+#INF H
+P Two groups of volunteers were asked to taste a soup and to say how salty it was. The groups were given the same soup, but one group ate it from a heavy bowl and the other from a light one. Those with the heavy bowl said that the soup was saltier. When the test was repeated with volunteers who had been told beforehand that bowls of different weights were being used, the difference disappeared. The researchers concluded that the weight of the bowl affects the way people judge a soup, but that it does so only as long as ______
+Q Which choice most logically completes the text?
++ they are not aware that it might be playing a part.
+- they are given a soup that has a good deal of salt in it. || Cùng một món canh ở cả hai lần, độ mặn không thay đổi.
+- they are allowed to compare a heavy bowl with a light one. || Mỗi nhóm chỉ dùng một loại bát.
+- they do not know how salty the soup is supposed to be. || Người ta được báo về BÁT, không phải về độ mặn.
+E Lần hai chỉ khác một điều: người thử được báo trước về cân nặng của bát, và tác động biến mất. Vậy tác động cần sự không hay biết.
+K Tìm biến số DUY NHẤT thay đổi giữa hai lần thử: được báo trước hay không. Đáp án phải nói đúng biến số ấy.
+#INF X
+P Letters from soldiers of the First World War are full of cheerful remarks about the food. Historians used to quote them as proof that the food was better than its reputation. Then one historian compared the letters with the diaries that some of the same men had kept. In the diaries, the food is terrible. It might seem that the men were simply hiding the truth from their families. But officers read every letter before it was sent, and they had orders to strike out whatever might harm morale. What the cheerful remarks show, therefore, is not ______
+Q Which choice most logically completes the text?
++ necessarily what the men wanted their families to believe, since they may only have written what they knew would be allowed.
+- how officers felt about the food, since the officers and the men were served very different meals. || Đoạn không nói gì về bữa ăn của sĩ quan.
+- that the food was bad, since the diaries may have been written by men who complained about everything. || Đoạn dùng nhật ký làm bằng chứng đáng tin, không nghi ngờ nó.
+- that the letters were censored, since officers struck out only those remarks that could help the enemy. || Lệnh là gạch những gì "harm morale", gồm cả lời chê đồ ăn.
+E "It might seem that the men were hiding the truth... But officers read every letter": có một lời giải thích khác, là họ viết điều được phép viết. Vậy thư không chắc cho biết họ MUỐN gia đình tin gì.
+K "But" bác cách hiểu ngay trước nó (lính tự ý giấu). Kết luận phải làm yếu đúng cách hiểu đó.
+#BOU H
+P What the divers brought up from the wreck was not gold, as the newspapers had ______ the ship's owners had claimed all along, a cargo of wet wool.
++ promised, but, as
+- promised, but as || Phần chèn "as the ship's owners had claimed all along" đóng bằng phẩy thì phải mở bằng phẩy.
+- promised but, as || Phần chèn "as the newspapers had promised" mở bằng phẩy, thiếu phẩy đóng.
+- promised; but, as || Sau chấm phẩy không có mệnh đề độc lập ("a cargo of wet wool").
+E Khung câu: "was not gold, [as...], but, [as...], a cargo of wet wool". Mỗi phần chèn cần đủ hai dấu phẩy.
+K Bỏ cả hai phần chèn: "was not gold but a cargo of wet wool". Rồi trả từng phần chèn về, mỗi phần đủ một cặp phẩy.
+#BOU H
+P The museum's three oldest globes are kept in the dark: the one made in Nuremberg, because its paint is ______ one made in Venice, because its paper has begun to crack; and the smallest, because nobody knows what is wrong with it.
++ fading; the
+- fading, the || Danh sách có dấu phẩy bên trong; mục sau đã dùng chấm phẩy ("crack; and"), nên mục này cũng vậy.
+- fading: the || Dấu hai chấm không dùng để ngăn các mục trong danh sách.
+- fading. The || Phần sau không có động từ chính, không thành câu; danh sách bị cắt đôi.
+E Mỗi mục có dấu phẩy bên trong ("..., because..."), nên các mục ngăn nhau bằng chấm phẩy, như "crack; and the smallest".
+K Nhìn xuống cuối câu: chấm phẩy trước "and the smallest" cho biết kiểu dấu ngăn của cả danh sách.
+#BOU H
+P If the clock in the station had been right, the travelers would have had time for ______ it was, they ran the length of the platform with their coats over their arms and caught the last door as it closed.
++ coffee; as
+- coffee, as || Hai câu trọn vẹn chỉ nối bằng phẩy: comma splice. "as it was" ở đây mở đầu câu mới, nghĩa là "nhưng thực tế thì".
+- coffee as || Thiếu dấu câu giữa hai mệnh đề độc lập.
+- coffee; as, || Dấu phẩy không được cắt đôi cụm "as it was".
+E "As it was" = nhưng thực tế thì. Nó thuộc về vế sau: "as it was, they ran...". Hai vế độc lập: chấm phẩy.
+K Đọc dấu phẩy sau "it was": nó đóng cụm mở đầu của mệnh đề thứ hai, nên ranh giới nằm TRƯỚC "as".
+#BOU X
+P The question of who invented the ______ settled, at least in the opinion of the two families who had argued about it for a century, by a letter found inside a wall.
++ zipper was
+- zipper, was || Không đặt dấu phẩy giữa chủ ngữ (dù dài) và động từ.
+- zipper: was || Dấu hai chấm tách chủ ngữ khỏi động từ.
+- zipper? Was || Đây là câu hỏi gián tiếp nằm trong chủ ngữ, không phải câu hỏi; câu trần thuật kết thúc bằng dấu chấm.
+E Chủ ngữ là cả cụm "The question of who invented the zipper"; động từ là "was settled". Giữa hai phần không có dấu nào.
+K Bỏ phần chèn giữa hai dấu phẩy: "The question of who invented the zipper was settled by a letter". Câu liền mạch, không cần dấu.
+#FSS H
+P Neither the maps that the explorers had been given nor the guide who had drawn them ______ of any use once the river had changed its course.
++ was
+- were || Với "neither... nor...", động từ theo chủ ngữ GẦN nó nhất: "the guide", số ít.
+- have been || Số nhiều, và sai thì so với "had changed".
+- being || Không phải động từ chia thì.
+E "Neither A nor B": động từ hợp với B. B là "the guide who had drawn them", số ít: was.
+K Gạch bỏ mệnh đề "who had drawn them": "them" không phải chủ ngữ. Còn lại "nor the guide ____ of any use".
+#FSS H
+P The harbor pilot will not take a ship out unless its captain ______ the tide table, a rule that has annoyed three generations of captains and drowned none of them.
++ has read
+- will have read || Sau "unless" (điều kiện) không dùng "will" để nói tương lai.
+- had read || Quá khứ hoàn thành không khớp với "will not take".
+- reading || Không phải động từ chia thì, mệnh đề "unless" thiếu vị ngữ.
+E Mệnh đề điều kiện đi với "will" dùng hiện tại hoặc hiện tại hoàn thành: has read.
+K Nhìn động từ của mệnh đề chính ("will not take") rồi nhớ: if, unless, when không đi với "will".
+#FSS X
+P Of the many arguments for keeping the old theater, the one that finally persuaded the council, whose members had not agreed about anything since spring, ______ that nobody could remember where the keys were.
++ was
+- were || Chủ ngữ là "the one", số ít; "arguments" và "members" đều nằm trong phần phụ.
+- being || Câu sẽ không có động từ chính.
+- which was || Biến phần còn lại thành mệnh đề phụ, "the one" mất động từ chính.
+E Khung câu: "the one that finally persuaded the council ... was that nobody could remember...".
+K Đi tìm động từ cho "the one": "persuaded" thuộc mệnh đề "that", "had not agreed" thuộc mệnh đề "whose". Vậy chỗ trống phải là động từ chính.
+#TRA H
+P Nobody who works at the aquarium believes that a seahorse can recognize its keeper. Seahorses have poor memories, and they respond in the same way to anyone who holds a jar of shrimp. ______ the staff have noticed that they say good morning to them, and that on the days when they forget to do so, they feel that they have been rude.
++ Nonetheless,
+- Accordingly, || Chào hỏi không phải hệ quả của việc tin rằng cá ngựa không nhận ra ai.
+- Specifically, || Câu sau không làm rõ câu trước mà trái với nó.
+- Likewise, || Hai ý trái nhau.
+E Biết cá ngựa không nhận ra mình MÀ VẪN chào: Nonetheless.
+K Hỏi: tin điều ở câu trước thì có nên làm điều ở câu sau không? Không. Vậy cần từ chỉ sự trái ngược.
+#TRA H
+P The first sewing machines were sold on the promise that they would set women free from an endless task. A shirt that had taken fourteen hours by hand now took little more than one. But people did not go on owning two shirts. ______ they bought more clothes, changed them more often, and expected more tucks and ruffles on each, until sewing filled about as many hours as it had before.
++ Instead,
+- Similarly, || Câu sau không nêu một điều giống câu trước mà nêu điều đã thật sự xảy ra.
+- For all that, || Có nghĩa "dù vậy", nhưng câu trước đã phủ định rồi; câu sau tiếp ý ấy, không trái lại.
+- By contrast, || Dùng để so hai đối tượng khác nhau; ở đây là cùng những người ấy.
+E "did not go on owning two shirts. Instead, they bought more": không làm A, mà làm B.
+K Mẫu "did not... Instead,...": câu trước phủ định một khả năng, câu sau đưa ra điều thay thế nó.
+#TRA X
+P A translator who stays close to the words is blamed for being stiff, and a translator who does not is blamed for being free. Readers would like to have both faults corrected at once. ______ they would like a book that is exactly the original and that does not sound as if it had ever been in another language, and the only book that has ever met those terms is the original.
++ That is to say,
+- As a result, || Câu sau không phải hệ quả; nó diễn lại cùng một mong muốn cho rõ.
+- Even so, || Câu sau không trái với câu trước.
+- To begin with, || Câu sau không mở đầu một danh sách.
+E "Readers would like..." rồi "they would like...": nói lại cùng một ý cho rõ hơn, để lộ chỗ vô lý: That is to say.
+K Hai câu có cùng chủ ngữ và cùng động từ "would like": đó là dấu hiệu diễn giải lại, không phải nguyên nhân hay tương phản.
+#SYN H
+N Annie Jump Cannon worked at the Harvard College Observatory from 1896.
+N She sorted stars into classes by the pattern of lines in their light.
+N Earlier systems at Harvard had used more than fifteen classes, named with letters in alphabetical order.
+N Cannon kept only seven main classes and put them in order of temperature: O, B, A, F, G, K, M.
+N Astronomers still use these classes.
+Q The student wants to explain to an audience unfamiliar with Cannon how her system differed from earlier ones. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Earlier systems had sorted stars into more than fifteen classes named in alphabetical order; Annie Jump Cannon, an astronomer at Harvard, kept only seven and put them in order of temperature.
+- Annie Jump Cannon, who worked at the Harvard College Observatory from 1896, sorted stars into classes by the pattern of lines in their light. || Giới thiệu người, nhưng không so với hệ thống cũ.
+- Unlike earlier systems, which had used more than fifteen classes, Cannon's system is one that astronomers still use. || Có so sánh, nhưng không nói Cannon là ai, và điểm khác nêu ra là việc còn được dùng, không phải cách xếp.
+- Cannon's classes, which astronomers still use, are O, B, A, F, G, K, and M, and they are arranged in order of temperature. || Không nhắc hệ thống cũ, cũng không giới thiệu Cannon.
+E Hai yêu cầu: người đọc CHƯA BIẾT Cannon (phải giới thiệu), và nêu KHÁC BIỆT với hệ thống trước (số lớp, thứ tự).
+K Gạch hai điều kiện trong đề rồi chấm từng đáp án theo từng điều kiện. Ba đáp án sai đều thiếu ít nhất một.
+#SYN H
+N A stained-glass artist wanted to know how the color of a window affects the plants in a church courtyard.
+N She grew beans for six weeks under red, blue, green, and clear glass.
+N Beans under clear glass grew to an average of 31 centimeters and those under red glass to 34 centimeters.
+N Beans under blue glass grew to 22 centimeters and those under green glass to 12 centimeters.
+N The beans under red glass had thin, weak stems, and those under blue glass had thick ones.
+Q The student wants to emphasize that a taller plant is not always a stronger one. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Beans under red glass grew to an average of 34 centimeters but had thin, weak stems, while those under blue glass reached only 22 centimeters and had thick ones.
+- Beans under red glass grew to an average of 34 centimeters, while those under green glass reached only 12 centimeters. || Chỉ so chiều cao, không nói tới độ khỏe.
+- Beans under red glass had thin, weak stems, while those under blue glass had thick ones. || Chỉ so thân cây, không cho biết cây nào cao hơn.
+- Beans that were grown for six weeks under glass of different colors differed both in height and in the strength of their stems. || Nói chung chung, không cho thấy cây CAO lại YẾU.
+E Cần đủ cả hai số đo cho hai nhóm: cao mà yếu (đỏ), thấp mà khỏe (xanh dương).
+K "taller... not always stronger" là quan hệ giữa HAI đặc điểm. Đáp án chỉ có một đặc điểm thì không chứng minh được.

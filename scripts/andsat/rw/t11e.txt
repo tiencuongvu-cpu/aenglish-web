@@ -75,7 +75,7 @@ Q Based on the text, why does the narrator try to appear strong?
 - He knows that no one in the town will believe he is innocent. || Ông nghĩ dễ chứng minh vô tội.
 E "That no physical debility might be construed into apprehension or conscious guilt": sợ người ta hiểu sự yếu ớt là có tội.
 #COT E
-P A coach claims that her players make better decisions when they have slept at least eight hours.
+P Basketball players must often decide in less than a second whether to pass or to shoot. A coach claims that her players make better decisions when they have slept at least eight hours.
 Q Which finding, if true, would most directly support the coach's claim?
 + Players who had slept eight hours or more passed to an open teammate more often than players who had slept less.
 - Players who had slept eight hours or more arrived at practice later than the players who had slept less did. || Đến muộn không phải ra quyết định tốt.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the coach's claim?
 - Players who had slept less than eight hours were just as tall and strong as the players who had slept longer. || Thể hình không phải quyết định.
 E Chuyền cho đồng đội trống là một quyết định tốt, so theo giờ ngủ.
 #COT M
-P Biologist Tom Keller thinks that a kind of moth makes clicking sounds in order to warn bats that it tastes bad.
+P Many moths can hear the calls of the bats that hunt them, and a few answer with sounds of their own. Biologist Tom Keller thinks that a kind of moth makes clicking sounds in order to warn bats that it tastes bad.
 Q Which finding, if true, would most directly support Keller's idea?
 + Bats that had once tasted the moth turned away from its clicks, even when the clicks were played by a machine.
 - Bats that heard the moth's clicks for the first time flew toward it as quickly as they flew toward other moths. || Dơi chưa biết vị nên không cho thấy tác dụng cảnh báo đã học.
@@ -169,21 +169,21 @@ P A ranger stopped the group at the bottom of the trail. The hikers were told th
 - themselves || Đại từ phản thân không làm chủ ngữ.
 E Cần chủ ngữ của should carry: they.
 #TRA E
-P Potatoes grow under the ground. ______ they are not roots. A potato is the swollen part of an underground stem, and its "eyes" are buds.
+P Potatoes grow under the ground. ______ they are not roots. A potato is the swollen part of an underground stem, and its "eyes" are buds. New plants can grow from them.
 + Even so,
 - As a result, || Ở dưới đất không dẫn tới "không phải rễ".
 - For example, || Không phải ví dụ.
 - Likewise, || Không so sánh.
 E Mọc dưới đất nhưng không phải rễ: Even so.
 #TRA E
-P The library's new reading program was a success. ______ in its first month, children borrowed three times as many books as they had the month before.
+P The library's new reading program was a success. ______ in its first month, children borrowed three times as many books as they had the month before. The staff had to order more shelves.
 + In fact,
 - Otherwise, || Nghĩa "nếu không thì": sai.
 - Instead, || Không thay thế.
 - However, || Câu sau chứng minh, không đối lập.
 E Dữ kiện củng cố lời khẳng định: In fact.
 #TRA M
-P Glaciers look as if they never move. ______ surveyors who place markers on the ice find them, a year later, many meters down the valley.
+P Glaciers look as if they never move. ______ surveyors who place markers on the ice find them, a year later, many meters down the valley. The ice carries the markers along as it flows.
 + Yet
 - So || Trông đứng yên không dẫn tới việc mốc dời đi.
 - Also || Câu sau trái với câu trước.

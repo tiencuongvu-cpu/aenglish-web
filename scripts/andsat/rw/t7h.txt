@@ -118,7 +118,7 @@ P When a city replaced the stairs of one subway station with a wide ramp, planne
 - people in a crowd prefer to keep to the right even when no sign tells them to. || Đây là điều camera thấy, không phải giả định của họ.
 E Từng người thì nhanh hơn, cả đám thì chậm hơn: sai ở chỗ suy từ cá nhân ra tập thể.
 #BOU M
-P Although the manuscript is unsigned, its handwriting matches that of two letters known to be ______ the library has accordingly listed her as its probable author.
+P Although the manuscript is unsigned, its handwriting matches that of two letters known to be ______ the library has accordingly listed her as its probable author. Not every scholar is convinced, but no better candidate has been proposed.
 + Sor Juana's;
 - Sor Juana's, || Comma splice: hai mệnh đề độc lập.
 - Sor Juanas'; || Sở hữu số nhiều, nhưng Sor Juana là một người.
@@ -160,7 +160,7 @@ P Of the two proposals that the council is considering, the one that calls for r
 - being || Không phải động từ chia.
 E Bỏ mệnh đề "that calls for...": the one is likely.
 #FSS H
-P Some poets are nearly unknown until after their deaths. Like Emily Dickinson, ______
+P Some poets are nearly unknown until after their deaths. Fame, when it comes, may depend on a friend who has kept the manuscripts. Like Emily Dickinson, ______
 + Gerard Manley Hopkins published almost none of his poems during his lifetime.
 - Gerard Manley Hopkins's poems were almost all unpublished during his lifetime. || So một nhà thơ với các bài thơ.
 - almost none of Gerard Manley Hopkins's poems were published in his lifetime. || So nhà thơ với "almost none of... poems".

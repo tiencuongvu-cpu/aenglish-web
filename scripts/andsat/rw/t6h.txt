@@ -118,14 +118,14 @@ P Critics have long noticed that the diaries of the explorer Jens Aarestrup grow
 - are less valuable to historians than the entries that he had meant to burn. || Đoạn không so giá trị sử liệu nói chung.
 E Giọng đổi khi người đọc đổi (từ chính mình sang các con gái), nên sự vui vẻ là dành cho họ, chưa chắc là tâm trạng thật.
 #BOU M
-P Composer Florence Price's First Symphony was performed by the Chicago Symphony Orchestra in ______ then, for decades after her death, it was almost never heard.
+P Composer Florence Price's First Symphony was performed by the Chicago Symphony Orchestra in ______ then, for decades after her death, it was almost never heard. Several of her other works were found in an empty house in 2009.
 + 1933;
 - 1933, || "Then" là trạng từ, không nối hai mệnh đề độc lập bằng phẩy được.
 - 1933 || Hai câu dính liền.
 - 1933, and, || Dấu phẩy sau and không đóng mở đúng cụm chèn "for decades...".
 E Hai mệnh đề độc lập, "then" không phải liên từ: chấm phẩy.
 #BOU H
-P Of the languages once spoken along the river, only two ______ and Awa, whose last fluent speakers are all over seventy. Linguists have begun recording both.
+P Of the languages once spoken along the river, only two ______ and Awa, whose last fluent speakers are all over seventy. Linguists have begun recording both. They hope to publish a dictionary of each within ten years.
 + survive: Teno
 - survive, Teno || Dấu phẩy không mở được phần liệt kê sau một câu trọn nghĩa.
 - survive; Teno || Sau chấm phẩy phải là mệnh đề độc lập.
@@ -153,14 +153,14 @@ P The curator's notes make clear that neither the date on the frame nor the sign
 - being || Không phải động từ chia.
 E Chủ ngữ gần động từ là "the signatures", số nhiều: were.
 #FSS H
-P Histories of technology have a weakness for the solitary genius. Although often credited to Edison alone, ______
+P Histories of technology have a weakness for the solitary genius. We remember one name for each machine and forget the crowd behind it. Although often credited to Edison alone, ______
 + the light bulb was improved by dozens of inventors in several countries.
 - dozens of inventors in several countries improved the light bulb. || Các nhà phát minh không được "credited to Edison".
 - there were dozens of inventors in several countries who improved the light bulb. || "There" không phải thứ được ghi công.
 - improving the light bulb took dozens of inventors in several countries. || "Improving" không phải thứ thường được gán cho riêng Edison trong câu này; cụm "credited to Edison" bổ nghĩa cho phát minh.
 E Thứ được gán cho Edison là the light bulb, nên nó phải là chủ ngữ.
 #FSS H
-P The researchers found that the crows not only recognized the masks of people who had trapped them ______ other crows to scold those people on sight.
+P The researchers found that the crows not only recognized the masks of people who had trapped them ______ other crows to scold those people on sight. Some of the birds that scolded had never been trapped themselves.
 + but also taught
 - but also teaching || Phá song song: recognized ... taught.
 - and also taught || Not only phải đi với but also.

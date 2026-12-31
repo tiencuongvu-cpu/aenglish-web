@@ -162,7 +162,7 @@ P The physicist's notebooks contain sketches of machines that no one of her time
 - being || Không phải động từ chia.
 E Đảo ngữ: "among them is a drawing".
 #FSS H
-P The staff of a great dictionary do not measure their progress in pages. Having spent eleven years on a single dictionary entry, ______
+P The staff of a great dictionary do not measure their progress in pages. A single short word may have hundreds of separate senses to sort. Having spent eleven years on a single dictionary entry, ______
 + the editor could be forgiven for taking the rest of the week off.
 - it was forgivable that the editor took the rest of the week off. || "It" không phải người bỏ ra 11 năm.
 - the rest of the week off was something the editor had earned. || "The rest of the week" không làm việc đó.

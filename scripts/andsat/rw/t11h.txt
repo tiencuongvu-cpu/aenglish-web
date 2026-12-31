@@ -124,7 +124,7 @@ P In the 1920s, astronomer Cecilia Payne concluded that stars are made mostly of
 - hydrogen, that || Mệnh đề that không nối được ở đây.
 E Hai mệnh đề độc lập: chấm phẩy.
 #BOU H
-P The playwright revised the last scene eleven times, and each version, she ______ was an attempt to avoid writing the one that she knew was coming.
+P The playwright revised the last scene eleven times, and each version, she ______ was an attempt to avoid writing the one that she knew was coming. She destroyed all but two of the versions.
 + admitted,
 - admitted || Phần chèn "she admitted" cần phẩy đóng.
 - admitted; || Chấm phẩy cắt chủ ngữ khỏi động từ was.

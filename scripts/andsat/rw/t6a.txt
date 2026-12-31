@@ -119,7 +119,7 @@ P A museum asked visitors to stand before a painting and press a button whenever
 - helped visitors to understand why the painter had chosen to portray the woman at all. || Họ hầu như không nhắc tới người phụ nữ.
 E Nhìn lâu hơn, tả màu kỹ hơn, nhưng ít xúc động và quên nhân vật: chú ý dồn vào kỹ thuật, cảm xúc giảm.
 #BOU E
-P Most desert plants store water in their stems or ______ the baobab stores it in a trunk that can swell to more than ten meters across.
+P Most desert plants store water in their stems or ______ the baobab stores it in a trunk that can swell to more than ten meters across. Its wood is soft and full of tiny spaces that hold the water.
 + leaves, but
 - leaves but || Hai mệnh đề độc lập nối bằng but cần dấu phẩy.
 - leaves, || Comma splice: thiếu liên từ.
@@ -154,7 +154,7 @@ P Archaeologists working at the site last summer ______ a set of bone needles so
 - finding || Không phải động từ chia; câu thiếu động từ chính.
 E "Last summer" đòi quá khứ đơn: found.
 #FSS M
-P The theater company, which performs in parks, train stations, and once even a swimming pool, ______ its audiences to follow the actors from place to place.
+P The theater company, which performs in parks, train stations, and once even a swimming pool, ______ its audiences to follow the actors from place to place. No two performances of the same play are quite alike.
 + invites
 - invite || Chủ ngữ là company (số ít).
 - inviting || Câu thiếu động từ chính.

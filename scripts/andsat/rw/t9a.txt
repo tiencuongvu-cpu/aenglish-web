@@ -146,7 +146,7 @@ P When she was asked how she had managed to photograph so many wild cats, the bi
 - to: patience, coffee, || Hai chấm cắt giới từ to khỏi tân ngữ.
 E Danh sách ba mục: patience, coffee, and a very comfortable chair.
 #FSS E
-P The glass flowers in the museum's collection, made by a father and son in Germany, ______ so lifelike that visitors often bend down to smell them.
+P The glass flowers in the museum's collection, made by a father and son in Germany, ______ so lifelike that visitors often bend down to smell them. The flowers were made to teach botany to students in the winter, when no real ones were in bloom.
 + are
 - is || Chủ ngữ là flowers (số nhiều).
 - was || Số ít.

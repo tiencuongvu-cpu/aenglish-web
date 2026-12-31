@@ -160,7 +160,7 @@ P The evening had been noisy, and no one had paid much attention to the walls. O
 - noticed the owner || Đảo sai: cần trợ động từ did.
 E Only after + mệnh đề ở đầu: đảo ngữ did + chủ ngữ + động từ.
 #FSS H
-P Ancient writers did not always separate what had happened from what ought to have been said. Less a historian than a storyteller, ______
+P Ancient writers did not always separate what had happened from what ought to have been said. The same freedom can be found in many histories written before the modern age. Less a historian than a storyteller, ______
 + Livy gave his Roman heroes speeches that no one could have recorded.
 - Livy's Roman heroes were given speeches that no one could have recorded. || Chủ ngữ là heroes, không phải Livy.
 - speeches that no one could have recorded were given by Livy to his heroes. || Chủ ngữ là speeches.

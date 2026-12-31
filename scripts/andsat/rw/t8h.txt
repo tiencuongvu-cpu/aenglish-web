@@ -75,7 +75,7 @@ Q According to the text, what did Midgley mean to suggest by her comparison?
 - Philosophy would be more widely admired if its practitioners worked on practical questions. || "No one calls a plumber to admire the pipes" không phải lời khuyên này.
 E Hệ thống ngầm không ai để ý cho tới khi rò rỉ: khái niệm quen dùng bị trục trặc thì cần triết học.
 #COT H
-P Linguist Ivo Marek argues that a certain ancient inscription records a poem and not, as has been thought, a list of offerings to a temple.
+P An ancient inscription, cut into a stone found near the ruins of a temple, has never been fully translated. Linguist Ivo Marek argues that it records a poem and not, as has been thought, a list of offerings to a temple.
 Q Which finding, if true, would most directly support Marek's argument?
 + The text falls into lines of equal length whose final sounds alternate in a pattern, a feature absent from the temple lists that survive.
 - The text contains the names of several foods and animals that are also mentioned in poems that were written in the same language. || Danh sách lễ vật cũng có tên thức ăn và con vật.
@@ -120,14 +120,14 @@ P Every surviving copy of a certain Greek treatise descends from a single manusc
 - belongs to another treatise and has nothing to do with the gap in this one. || Nó khớp đúng nghĩa mà chỗ khuyết cần.
 E Mọi bản đều từ bản thiếu trang; câu ở lề đúng nghĩa, đúng phương ngữ tác giả, không thể bịa: phải đến từ một nguồn khác, còn nguyên trang.
 #BOU M
-P The lighthouse at Alexandria stood for more than fifteen hundred ______ of the world's ancient wonders, only the pyramid at Giza has stood longer.
+P The lighthouse at Alexandria stood for more than fifteen hundred ______ of the world's ancient wonders, only the pyramid at Giza has stood longer. Earthquakes damaged the lighthouse several times before it finally fell.
 + years;
 - years, || Comma splice.
 - years || Hai câu dính liền.
 - years, and, || Dấu phẩy sau and không có cặp hợp lệ.
 E Hai mệnh đề độc lập không có liên từ: chấm phẩy.
 #BOU H
-P According to the ship's log, the captain ordered the anchor raised at ______ passengers, few of whom had been told of the storm, were still asleep.
+P According to the ship's log, the captain ordered the anchor raised at ______ passengers, few of whom had been told of the storm, were still asleep. The ship had left the harbor before most of them awoke.
 + dawn, while the
 - dawn; while the || "While..." là mệnh đề phụ, không đứng sau chấm phẩy.
 - dawn, the || Comma splice.

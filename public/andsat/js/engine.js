@@ -28,7 +28,19 @@ const PLAN = {
 /* harder than the real test, same skills and places: mock tests 9 to 12, then every even one from 14; the others stay at real-test level. app.js writes the label from hardMock */
 const hardMock = k => (k >= 9 && k <= 12) || (k > 12 && k < 100 && k % 2 === 0);
 const HARDER = { 1: 'EEEEMMMMMMMMHHHHHHHHXX', E: 'EEEEEEMMMMMMMMMMHHHHHH', H: 'MMHHHHHHHHHHXXXXXXXXXX' }, harder = seed => seed > 100 && seed < 200 && hardMock(seed - 100);
+/* Math of mock tests from MOCK1 on: fixed lists of templates (two characters each: place in the template list, base 36), in the order Module 1, easier and harder Module 2.
+   Written by scripts/andsat/mock-math.js, which only adds tests; a test that is in the list never changes. Older mock tests and the math tests draw from bank release 1. */
+const MOCK1 = 25;
+const MOCKM = {
+  25: '5f693r716m060m0g82959r94018r9o9e291k8i8l9uaf 0b1y0q623y7j4v0a043h8q727b8p965na79p9s8s8y7x 9g839pa78p9q725p8g8w7y9x878vaeab8c8k6z2f4e67',
+  26: '1i1p5f6s4c929q8o8s819f9g5pad9w9j8b9ya88j9786 4v1y7m0m1m061v299s848q3i9e743b8p917va5909k8n 84858d8e8h8n6w8x8z9v8m9z6l9t2k2n7r6pac687846'
+};
+const MIX2 = { 1: 0, E: 1, H: 2 };
+/* template list -> question ids; at most 6 of them with a typed answer */
+const seal = (tpls, seed, which, r) => { const ids = tpls.map((t, i) => mathId(t, seed * 100 + i + (which === 1 ? 0 : 40), true)); const s = ids.map((id, i) => id.endsWith('.s') ? i : -1).filter(i => i >= 0); const keep = new Set(r.sh(s).slice(0, 6)); return ids.map((id, i) => id.endsWith('.s') && !keep.has(i) ? id.slice(0, -2) : id); };
 function buildMath(seed, which, used = new Set()) {
+  const fix = seed >= 100 + MOCK1 && seed < 200 && MOCKM[seed - 100];
+  if (fix) return seal(fix.split(' ')[MIX2[which]].match(/../g).map(c => MG.templates[parseInt(c, 36)].id), seed, which, MG.kit(MG.rng(seed * 31 + MIX2[which])));
   const r = MG.kit(MG.rng(seed * 31 + ORDER.length + (which === 1 ? 1 : which === 'E' ? 2 : 3))), P = PLAN[which];
   const ps = MG.kit(MG.rng(seed * 77 + 5)).sh(['RAT', 'PCT', 'DAT1', 'DAT2', 'PRB', 'INFS', 'CLM']), gs = r.sh(['ARV', 'ANG', 'TRI', 'CIR']);
   const slots = r.sh(P.sk.map(s => s[0] === 'P' && s.length === 2 ? ps[+s[1] - 1] : s[0] === 'G' && s.length === 2 ? gs[+s[1] - 1] : s)), ds = (harder(seed) ? HARDER[which] : P.d).split('');
@@ -39,8 +51,7 @@ function buildMath(seed, which, used = new Set()) {
     const best = Math.min(...pool.map(t => Math.abs(ORDER.indexOf(t.d) - w) + (easyX && t.d === 'X' ? 3 : 0))); const t = r.p(pool.filter(t => Math.abs(ORDER.indexOf(t.d) - w) + (easyX && t.d === 'X' ? 3 : 0) === best)); used.add(t.id); out.push(t);
   });
   out.sort((a, b) => ORDER.indexOf(a.d) - ORDER.indexOf(b.d));
-  const ids = out.map((t, i) => mathId(t.id, seed * 100 + i + (which === 1 ? 0 : 40), true)); const s = ids.map((id, i) => id.endsWith('.s') ? i : -1).filter(i => i >= 0); const keep = new Set(r.sh(s).slice(0, 6));
-  return ids.map((id, i) => id.endsWith('.s') && !keep.has(i) ? id.slice(0, -2) : id);
+  return seal(out.map(t => t.id), seed, which, r);
 }
 const LIM = { R: 32 * 60, M: 35 * 60 };
 const mod = (sec, title, qs, limit) => ({ sec, title, qs, limit, ans: {}, mark: {}, elim: {}, time: {}, left: limit });
@@ -178,6 +189,13 @@ function summary(data) {
   } finally { D = keep; }
 }
 const useKey = k => { KEY = k; return load(); }, drop = k => { try { root.localStorage.removeItem(k); } catch (e) { /* storage blocked */ } };
-const api = { hardMock, trial, merge, insight, guessed, weeks, summary, useKey, drop, put, onsave: null, isDirty: false, setRW, get, buildMath, start, next, route, score, result, right, parseSpr, sprErr, pick, practice, codeOf, readCode, mocks, count, load, save, record, mastery, LV, due, streak, weakest, day, plus, blank, hash, TB, get D() { return D; }, set D(x) { D = { ...blank(), ...x }; save(); }, set raw(x) { D = { ...blank(), ...x }; put(); }, get ok() { return okStore; }, get RW() { return RW; }, isMock, setOf };
+/* one number for each thing that must never change once it is live: every math module of each mock test, math tests 1 to 20, and sample practice codes of each bank release */
+function fingerprints() {
+  const o = {}, f = (k, a) => { o[k] = hash(a.join()); }, both = (k, s) => { const m = buildMath(s, 1), u = new Set(m.map(i => i.split('.')[1])); f(k + '-1', m); f(k + '-E', buildMath(s, 'E', u)); f(k + '-H', buildMath(s, 'H', u)); };
+  mocks().forEach(t => both('full' + t.slice(1), 100 + +t.slice(1))); for (let k = 1; k <= 20; k++) both('math' + k, 200 + k);
+  for (let v = 1; v <= NOW; v++) for (const c of ['LE1-LE2-LF-SYS-INQ-MIX-30-7', 'EQV-NLE-NLF-HX-30-8', 'ARV-ANG-TRI-CIR-PRB-ALL-30-9', 'WIC-CID-INF-BOU-TRA-SYN-ALL-30-10']) f('code-' + c + '-V' + v, pick(readCode(c + (v > 1 ? '-V' + v : ''))));
+  return o;
+}
+const api = { mockMath: { FIRST: MOCK1, PLAN, HARDER, table: MOCKM }, fingerprints, hardMock, trial, merge, insight, guessed, weeks, summary, useKey, drop, put, onsave: null, isDirty: false, setRW, get, buildMath, start, next, route, score, result, right, parseSpr, sprErr, pick, practice, codeOf, readCode, mocks, count, load, save, record, mastery, LV, due, streak, weakest, day, plus, blank, hash, TB, get D() { return D; }, set D(x) { D = { ...blank(), ...x }; save(); }, set raw(x) { D = { ...blank(), ...x }; put(); }, get ok() { return okStore; }, get RW() { return RW; }, isMock, setOf };
 if (typeof module !== 'undefined') module.exports = api; else root.Eng = api;
 })(typeof window !== 'undefined' ? window : globalThis);

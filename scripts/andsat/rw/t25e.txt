@@ -1,0 +1,215 @@
+#WIC E
+P Wallabies carry their young in a pouch for about nine months. At first the little animal never comes out. Then it puts out its head, then one foot, and at last it falls out altogether and looks surprised. For weeks afterward it hops about in the grass by day and climbs back in at the first loud noise. It leaves the pouch, one might say, only ______.
++ gradually
+- once || Nó ra vào nhiều lần: "climbs back in".
+- angrily || Không có chi tiết nào về tức giận.
+- suddenly || Trái với chuỗi "at first... then... at last".
+E Thò đầu, rồi một chân, rồi ra hẳn, rồi lại chui vào: rời túi từ từ, gradually.
+#WIC E
+P Mary Seacole learned about medicine from her mother, who kept a house for sick soldiers in Jamaica. When war broke out in the Crimea in 1853, she offered to go there as a nurse, and the War Office in London said no. She did not give up. She paid for the journey herself, opened a house near the front, and ______ soldiers there until the war was over.
++ treated
+- joined || Bà chăm sóc lính chứ không nhập ngũ.
+- trained || Bà không huấn luyện lính.
+- questioned || Không có chi tiết nào về hỏi han, tra xét.
+E Bà muốn làm y tá, mở nhà gần mặt trận: bà CHỮA TRỊ cho lính, treated.
+#WIC E
+P Rubber bands last longer if they are kept in a refrigerator. Rubber slowly goes hard and cracks when it meets heat and light, and a cold, dark place holds that back for years. A band that has been lying on a sunny windowsill since summer looks as good as new, but it will ______ the first time that anyone tries to stretch it.
++ break
+- grow || Dây khô nứt thì không dài ra.
+- bend || Uốn cong không có gì đáng cảnh báo.
+- bounce || Không liên quan tới cao su đã giòn.
+E Nắng nóng làm cao su "goes hard and cracks", nên kéo một cái là đứt: break.
+#WIC M
+P The writer of this cookbook does not believe in secrets. Other cooks will tell you that their grandmother's sauce has something in it that they cannot mention. She tells you everything, and then she tells you what went wrong the first four times. Her readers trust her because she is so ______ about her failures.
++ open
+- worried || Bà kể ra thoải mái, không lo lắng.
+- modest || Khiêm tốn không phải điểm chính; điểm chính là không giấu gì.
+- forgetful || Bà nhớ rõ cả bốn lần hỏng.
+E "does not believe in secrets", "tells you everything": thẳng thắn, open.
+#WIC M
+P For a year, the people on the third floor blamed the people on the fourth for the knocking in the walls. The people on the fourth floor blamed the wind. Then a plumber came and found a loose pipe. The family on the third floor, who had written eleven angry letters about their neighbors, were the last in the building to ______ that a pipe could have made so much noise.
++ accept
+- hope || Họ không mong đó là ống nước; họ tin là do hàng xóm.
+- pretend || Không ai giả vờ rằng ống nước gây ồn.
+- complain || Họ than phiền về hàng xóm, không than về ống nước.
+E Đã viết mười một lá thư trách hàng xóm nên họ là người cuối cùng CHỊU THỪA NHẬN mình nhầm: accept.
+#TSP E
+P The following text is from Johanna Spyri's novel Heidi, first published in 1881. Heidi, a little girl, is spending her first night in her grandfather's hut on the mountain. It was a wild, stormy night; the hut was shaking in the gusts and all the boards were creaking.
+Q Which choice best describes what the text does?
++ It describes a stormy night.
+- It explains why a girl has come to a mountain. || Đoạn chỉ cho biết đêm đầu tiên cô ở đó, không nói lý do tới.
+- It compares two houses. || Chỉ có một túp lều.
+- It describes how a hut was built. || Ván gỗ chỉ được nhắc vì nó kêu.
+E "shaking in the gusts", "creaking": gió giật, lều rung, ván kêu cót két: tả một đêm gió bão.
+#TSP M
+P Everyone in our street has an opinion about the piano on the corner. It has stood there since the music school moved. **Some people say that it should be taken away before the rain ruins it.** Others say that the rain has ruined it already, so there is no hurry. And every evening, whatever has been said during the day, an old man in a gray hat sits down and plays it for ten minutes, and nobody closes a window.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It presents one of the opinions that people have about an object.
+- It explains how an object came to be in a certain place. || Câu trước đó nói: trường nhạc dời đi.
+- It shows that an object is played by many people. || Chỉ có một ông cụ chơi đàn.
+- It gives the reason that nobody closes a window. || Điều này nằm ở cuối đoạn, vì tiếng đàn.
+E "Everyone ... has an opinion" → "Some people say..." → "Others say...": câu in đậm là một trong các ý kiến.
+#CTC M
+P1 A garden should be planted with flowers from the region where it is. They need less water, and the local bees know what to do with them. A rose from the other side of the world is a guest that never helps with the dishes.
+P2 My garden is full of plants from other countries, and it is also full of bees. They do not ask where a flower was born. I do water my roses more than my neighbor waters her wild asters, and I have never counted it as work.
+Q Which point in Text 1 would the author of Text 2 most likely disagree with?
++ The idea that plants from far away are of little use to local bees
+- The idea that plants from far away need more water than local ones || Text 2 công nhận: "I do water my roses more".
+- The idea that gardens should have flowers in them || Cả hai đều trồng hoa.
+- The idea that bees are good for a garden || Cả hai coi việc có ong là tốt.
+E "full of plants from other countries, and it is also full of bees. They do not ask where a flower was born": bác ý ong bản địa cần hoa bản địa.
+#CID E
+P The following text is from Henry Wadsworth Longfellow's 1855 poem The Song of Hiawatha. Hiawatha is a child. At the door on summer evenings / Sat the little Hiawatha; / Heard the whispering of the pine-trees, / Heard the lapping of the waters, / Sounds of music, words of wonder;
+Q According to the text, what does Hiawatha do on summer evenings?
++ He sits and listens to the sounds around him.
+- He walks among the pine trees by the water. || Cậu ngồi ở cửa: "At the door... Sat".
+- He plays music for the people of his house. || "Sounds of music" là tiếng cây và nước.
+- He tells stories that are full of wonder. || Cậu nghe, không kể.
+E "Sat", "Heard... Heard...": ngồi và nghe tiếng thông, tiếng nước.
+#CID M
+P Rainbows are never where they seem to be. Each one is made by sunlight that has bent inside drops of rain and come back toward the person who is looking. If you take a step to the left, the light reaches your eye from other drops, and the rainbow takes a step with you. Two people who stand side by side and point at the same rainbow are, strictly speaking, pointing at two different ones. This is why nobody has ever walked to the end of one.
+Q Which choice best states the main idea of the text?
++ A rainbow depends on where the person who sees it is standing.
+- A rainbow can be seen only by people who are standing still. || Bước đi thì cầu vồng đi theo, vẫn thấy.
+- A rainbow is made by light that comes from drops of rain and not from the sun. || Ánh sáng là ánh nắng: "made by sunlight".
+- A rainbow looks nearer to one person than it does to another. || Đoạn nói hai người thấy hai cầu vồng khác nhau, không nói gần xa.
+E Bước một bước là cầu vồng khác; mỗi người thấy một cái riêng: tùy chỗ đứng của người nhìn.
+#COT M
+P A school wants its students to drink more water. The school nurse claims that students will drink more if the water is colder.
+Q Which finding, if true, would most directly support the nurse's claim?
++ Students drank more from a fountain in the week when its water was cooled than in the week before.
+- Students drank more from the fountain near the gym than from the one near the library. || Khác chỗ đặt, không biết có khác nhiệt độ hay không.
+- Students said that they knew that drinking water was good for them. || Biết là một chuyện, uống nhiều hơn vì lạnh là chuyện khác.
+- Students drank more water in June than in January from the same fountain. || Khác mùa, không phải khác nhiệt độ của nước.
+E Cùng một vòi, chỉ đổi nhiệt độ nước, và lượng uống tăng lên: đúng điều y tá nói.
+#COT M
+P "Crossing the Bar" is an 1889 poem by Alfred, Lord Tennyson, in which the speaker imagines his death as a journey out to sea. A student claims that the speaker does not want others to grieve for him.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "And may there be no sadness of farewell, / When I embark"
+- "Sunset and evening star, / And one clear call for me!" || Tả lúc lên đường, chưa nói tới người ở lại.
+- "I hope to see my Pilot face to face / When I have crost the bar." || Nói điều ông mong gặp sau khi đi.
+- "Twilight and evening bell, / And after that the dark!" || Tả cảnh tối dần.
+E "no sadness of farewell" = xin đừng buồn khi tôi ra đi.
+#COQ M
+T Time Needed to Boil One Liter of Water (in Minutes)
+R Pot|With a lid|Without a lid
+R Thin steel|6|8
+R Cast iron|9|13
+R Glass|8|11
+P Mina's class wanted to know how much time a lid saves when water is boiled. The students tested three pots, each with the same amount of water on the same stove. They found that a lid helped with every pot, and that it saved the most time with the one made of cast iron, ______
+Q Which choice most effectively uses data from the table to complete the text?
++ in which water boiled after 9 minutes with a lid but after 13 minutes without one.
+- in which water with a lid boiled after 9 minutes, one minute later than it did in glass. || So hai nồi với nhau, không cho thấy cái nắp tiết kiệm bao nhiêu.
+- in which water without a lid boiled after 13 minutes, the longest time of all. || Chỉ có số không nắp.
+- in which water boiled after 6 minutes with a lid but after 8 minutes without one. || Đây là số của nồi thép mỏng.
+E "saved the most time" = hiệu số CÓ nắp và KHÔNG nắp của nồi gang: 13 − 9 = 4 phút.
+#INF E
+P The bakery on Mill Road throws away about thirty loaves on most days of the week. On Mondays, it throws away none. The owner bakes the same number of loaves every day, and her prices never change. But the only other bakery in the town is closed on Mondays. It seems likely, then, that on Mondays ______
+Q Which choice most logically completes the text?
++ some of the other bakery's customers come to her shop.
+- she bakes fewer loaves than she does on other days. || "the same number of loaves every day".
+- she sells her bread for less than she does on other days. || "her prices never change".
+- the people of the town eat less bread than on other days. || Nếu vậy bánh phải thừa nhiều hơn.
+E Tiệm kia đóng cửa thứ Hai, khách phải mua ở đây, nên bánh hết sạch.
+#INF M
+P Walruses have a mustache of about five hundred stiff hairs, and they feed on the floor of cold seas where there is very little light. A trainer covered the eyes of a tame walrus and gave it small plastic shapes to feel. The animal could tell a triangle from a circle no larger than a coin, and it did so by touching the shapes only with its mustache. In the wild, it is likely that walruses use these hairs to ______
+Q Which choice most logically completes the text?
++ find shellfish that they cannot see.
+- keep their faces warm in the cold sea. || Thí nghiệm cho thấy ria dùng để CẢM NHẬN hình dạng.
+- see shapes in water that is very dark. || Ria để chạm, không để nhìn.
+- show other walruses how old they are. || Không có thông tin nào về giao tiếp hay tuổi.
+E Đáy biển tối + ria phân biệt được hình rất nhỏ: dùng ria để dò tìm thức ăn không nhìn thấy.
+#BOU E
+P The marionette in the window has no strings anymore, but the old puppet maker will not sell ______ says that it is resting.
++ it. He
+- it, he || Hai câu độc lập nối bằng dấu phẩy: comma splice.
+- it he || Thiếu dấu câu giữa hai câu.
+- it. He, || Không đặt dấu phẩy giữa chủ ngữ và động từ.
+E "He says that it is resting" là một câu mới: dùng dấu chấm.
+#BOU E
+P When the snow had ______ children found the sled that they had lost in December.
++ melted, the
+- melted. The || "When the snow had melted" chưa thành câu, không đứng riêng được.
+- melted; the || Chấm phẩy cần mệnh đề độc lập ở cả hai bên.
+- melted the || Mệnh đề "When..." đứng đầu câu phải có dấu phẩy sau nó.
+E Mệnh đề phụ "When..." đứng trước mệnh đề chính: ngăn bằng dấu phẩy.
+#BOU M
+P Reindeer, the only deer in which the females also grow ______ their antlers at different times: the males in early winter and the females in spring.
++ antlers, lose
+- antlers lose || Phần chèn mở bằng dấu phẩy sau "Reindeer" phải đóng bằng dấu phẩy.
+- antlers. Lose || "Lose..." đứng riêng thành câu mệnh lệnh, và phần trước không có động từ chính.
+- antlers; lose || Chấm phẩy không được tách chủ ngữ với động từ.
+E "the only deer ... antlers" là phần chèn giữa hai dấu phẩy; câu chính: "Reindeer lose their antlers".
+#BOU M
+P The swimmer had crossed the lake a dozen times before, but never in the ______ she had not told anyone that she was going.
++ dark, and
+- dark and || Trước "and" nối hai mệnh đề độc lập cần dấu phẩy.
+- dark, || Chỉ có dấu phẩy: comma splice.
+- dark and, || Dấu phẩy phải đứng trước "and", không phải sau.
+E "she had not told anyone..." là mệnh đề độc lập mới: dấu phẩy + and.
+#FSS E
+P The keys to the old greenhouse ______ hanging on a nail behind the door.
++ are
+- is || Chủ ngữ là "The keys", số nhiều; "greenhouse" chỉ nằm trong cụm giới từ.
+- was || Vẫn là số ít.
+- being || Không phải động từ chia thì.
+E "The keys ... are hanging". Đừng để danh từ đứng gần nhất đánh lừa.
+#FSS M
+P By the time the firefighters reached the barn, the farmer and her sons ______ all the horses out.
++ had led
+- lead || Hiện tại, không khớp với "reached".
+- will lead || Tương lai, không khớp với "reached".
+- are leading || Hiện tại, không khớp với "reached".
+E Việc dắt ngựa xong TRƯỚC khi lính cứu hỏa tới: quá khứ hoàn thành, had led.
+#FSS E
+P The two skunks that live under our porch are polite neighbors, and nobody has yet given them a reason to raise ______ tails.
++ their
+- its || Chủ ngữ "the two skunks" số nhiều.
+- it's || Viết tắt của "it is", không phải sở hữu.
+- they're || Viết tắt của "they are", không phải sở hữu.
+E Đuôi của "the two skunks" (số nhiều): their.
+#TRA M
+P Parachutes were tried out long before there were airplanes. ______ in 1797, a Frenchman named André-Jacques Garnerin jumped from a balloon over a park in Paris. His parachute was made of silk and had no hole at the top, so it swung wildly all the way down. Garnerin was ill when he landed, but he was alive, and he did it again.
++ For example,
+- Nevertheless, || Cú nhảy khớp với câu trước, không trái ngược.
+- Because of this, || Câu trước không phải nguyên nhân của cú nhảy.
+- In contrast, || Hai câu cùng một ý.
+E Câu đầu nói chung "were tried out long before...", rồi đưa ra một trường hợp cụ thể năm 1797: For example.
+#TRA E
+P To make a print from a block of wood, the artist first draws a picture on the flat side of the block. ______ she cuts away the wood around the lines, so that they stand up. Finally, she rolls ink over them and presses the block onto paper.
++ Next,
+- However, || Không có gì trái ngược; đây là các bước.
+- Instead, || Cắt gỗ không thay cho việc vẽ.
+- Similarly, || Đây là bước tiếp theo, không phải điều tương tự.
+E "first... ____ ... Finally": bước ở giữa, Next.
+#TRA M
+P A walk of twenty minutes after dinner lowers the amount of sugar in the blood. It costs nothing, and it needs no special shoes. ______ it gives people who live in the same house a chance to talk without a screen in front of them.
++ In addition,
+- Otherwise, || Câu sau không nêu hậu quả nếu không đi bộ.
+- On the contrary, || Câu sau thêm một lợi ích, không trái lại.
+- For this reason, || Trò chuyện không phải kết quả của việc không tốn tiền.
+E Thêm một ích lợi nữa vào danh sách: In addition.
+#SYN M
+N The sculptor El Anatsui was born in Ghana in 1944 and has worked for many years in Nigeria.
+N He makes large hangings that look like cloth.
+N They are made of thousands of metal bottle caps and strips.
+N The pieces are joined with copper wire.
+N The hangings can be folded, and they look different each time they are hung.
+Q The student wants to explain what Anatsui's hangings are made of. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Anatsui's hangings are made of thousands of metal bottle caps and strips that are joined with copper wire.
+- Anatsui, who was born in Ghana in 1944, makes large hangings that look like cloth. || "look like cloth" là trông giống, không phải chất liệu.
+- Anatsui's hangings can be folded, and they look different each time they are hung. || Nói cách treo, không nói chất liệu.
+- Anatsui makes his large hangings in Nigeria, where he has worked for many years. || Nói nơi làm việc.
+E "made of": nắp chai, dải kim loại và dây đồng.
+#SYN M
+N Surfing and ice skating are both sports in which balance is important.
+N Surfing began among the peoples of the Pacific islands.
+N Ice skating began in northern Europe.
+N Surfers stand on a board that is carried by a moving wave.
+N Skaters push themselves forward with their own legs.
+Q The student wants to make a comparison between where the two sports began. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Surfing began in the Pacific islands, while ice skating began in northern Europe.
+- Surfing and ice skating are both sports in which balance is important. || Điểm giống, không nói nơi bắt đầu.
+- Surfers are carried by a wave, while skaters push themselves forward. || So cách di chuyển, không so nơi bắt đầu.
+- Surfing began among peoples who lived on islands in the Pacific. || Chỉ nói một môn.
+E "where the two sports began": phải có nơi bắt đầu của cả hai.

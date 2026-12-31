@@ -1,0 +1,216 @@
+#WIC H
+P Procrastination is usually treated as a fault in managing time, and the cures that are sold for it are lists, timers, and calendars. Yet people who put things off can plan as well as anybody. Psychologists who asked them what they were avoiding found that it was seldom the longest task or the least urgent one. It was the letter to an angry client, or the test result that had been waiting in its envelope for a week. What such people are managing, not very well, is not time but ______.
++ discomfort
+- priorities || Đoạn nói họ vẫn lập kế hoạch tốt; việc bị tránh không phải việc ít gấp nhất.
+- information || Lá thư chưa mở không phải vì thiếu cách xử lý thông tin mà vì sợ.
+- boredom || Thư cho khách đang giận, kết quả xét nghiệm: đáng sợ chứ không chán.
+E Hai ví dụ đều là việc gây lo sợ: họ đang né cảm giác khó chịu, discomfort.
+#WIC H
+P The new life of the senator runs to nine hundred pages, and its subject is never out of sight. We are told what he paid for his gloves and which of his horses was lame in the spring of 1851. We are told that in that same spring he changed his mind about the great question of his age, and on the next page he is buying a hat. When the last page is turned, one knows everything that he did and has no idea why he did any of it. The book is exhaustive without being ______.
++ illuminating
+- meticulous || Giá đôi găng tay, con ngựa què: sách rất tỉ mỉ.
+- long-winded || 900 trang mà gồm cả giá găng tay thì không thể nói là "không dài dòng".
+- laudatory || Đoạn không phàn nàn việc sách thiếu lời khen.
+E "knows everything that he did and has no idea why": đủ hết mà không soi sáng điều gì.
+#WIC H
+P Mistletoe grows on the branches of other trees and drinks from them, and foresters have long called it a thief. When ecologists removed it from some woodlands in Australia and left it in others, they expected the trees to benefit and little else to change. Within three years, the woodlands without mistletoe had lost more than a quarter of the kinds of birds that lived there. Its berries, and the insects in its fallen leaves, had been feeding half the forest. To call the plant a thief is not false, but it is ______: it reports one of its dealings and is silent about the rest.
++ partial
+- malicious || Lời gọi ấy không sai; đoạn không nói người gọi có ác ý.
+- outdated || Vẫn đúng tới nay ("not false"), chỉ là chưa đủ.
+- metaphorical || Vế giải thích sau dấu hai chấm nói về việc thiếu sót, không về phép ẩn dụ.
+E Sau dấu hai chấm: kể một chuyện, im lặng về những chuyện còn lại: chỉ đúng một phần, partial.
+#WIC H
+P The minister's statement was reported everywhere as an apology. "It is regretted," it began, "that some people may have been hurt by decisions that were taken at that time." Read slowly, it is a remarkable piece of grammar. No one regrets; it is regretted. No one decided; decisions were taken. Even the injury is only a possibility. A sentence so ______ would be admired in a textbook on how to walk across a room full of glass, and it left those who had been hurt precisely where they were.
++ evasive
+- blunt || Trái hẳn: câu này né mọi điều cụ thể.
+- contrite || Nếu thật lòng hối lỗi thì đã có người nhận trách nhiệm.
+- ungrammatical || "a remarkable piece of grammar": ngữ pháp được dùng rất khéo.
+E Không ai hối tiếc, không ai quyết định, tổn thương chỉ là "có thể": câu nói lảng tránh.
+#WIC X
+P Are the birds on the two sides of the valley one species or two? Ornithologists have argued the matter for thirty years, sometimes rudely. What is odd about the argument is how much the two camps have in common. They accept the same recordings, the same DNA, and the same few pairs that have mated across the river. A visitor from another field proposed that they stop looking at birds for a week and each write down what they meant by "species." The papers did not match. The quarrel, she suggested, had been largely ______, and no feather could have settled it.
++ semantic
+- personal || "sometimes rudely" là cách cãi, còn nguyên nhân là hai bên hiểu khác nhau về một từ.
+- empirical || Trái ngược: họ đồng ý về mọi dữ kiện quan sát được.
+- insincere || Không có gì cho thấy họ giả vờ.
+E Dữ kiện giống nhau, định nghĩa "species" thì khác: cãi nhau về nghĩa của từ, semantic.
+#TSP H
+P The following text is from Booker T. Washington's 1901 autobiography, Up from Slavery. In later years, I confess that I do not envy the white boy as I once did. I have learned that success is to be measured not so much by the position that one has reached in life as by the obstacles which he has overcome while trying to succeed.
+Q Which choice best describes the overall structure of the text?
++ It admits a feeling that has changed and then gives the principle that accounts for the change.
+- It describes an obstacle that the author faced and then explains how he was able to overcome it. || Không có trở ngại cụ thể nào được kể.
+- It states a principle that others believe and then gives a reason for which the author rejects it. || Nguyên tắc ở đây là điều chính tác giả tin.
+- It compares two boys who faced the same obstacles and then explains why only one of them succeeded. || Hai người không gặp cùng trở ngại, và không nói ai thất bại.
+E Câu 1: ngày trước ghen tị, nay không. Câu 2: bài học đã làm anh đổi cảm xúc ấy.
+#TSP X
+P Kabuki, the Japanese theater in which men play every part, was founded by a woman. Izumo no Okuni danced in a dry riverbed in Kyoto in about 1603, sometimes dressed as a man, and companies of women were soon copying her. In 1629, the government forbade women to appear on the stage. **The ban was meant to protect public morals; what it produced was an art.** Men who had to play women could not rely on being women. They had to work out how a woman turns her head, or what she does with a sleeve when she is about to lie, until the gestures had become a language with its own rules, which is still handed down from one actor to the next.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It contrasts the aim of a measure with an unintended result that the rest of the text describes.
+- It argues that a measure was unjust by pointing out that the people whom it affected had founded an art. || Câu không phán xét công bằng hay không; "an art" ở đây là nghệ thuật của nam diễn viên SAU lệnh cấm.
+- It explains that a measure failed because actors found a way of appearing on the stage in spite of it. || Phụ nữ vẫn bị cấm; không ai lách luật.
+- It shows that a measure achieved its aim by making the theater more serious than it had been before. || Mục đích là "public morals", đoạn không nói đạt được hay chưa.
+E "was meant to... ; what it produced was...": mục đích đối lập kết quả ngoài ý muốn, rồi các câu sau kể nghệ thuật ấy hình thành thế nào.
+#CTC X
+P1 History is written by the winners. Those who lose a war have no presses and no schools, and what they might have said about it is lost with everything else.
+P2 The best account that we have of the war between Athens and Sparta was written by an Athenian, a general who had failed and been sent into exile, and Athens lost. It is no great exception. The defeated have more to explain than the victors, and they have more time in which to do so. If you want to know what winning is good for, do not look at the library. Look at the statues in the square.
+Q Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?
++ By suggesting that winners have more control over public monuments than over the writing of history
+- By suggesting that the writings of the defeated are more accurate because they have had more time to prepare them || Chỉ nói họ có nhiều điều phải giải thích, không nói chính xác hơn.
+- By conceding that history is generally written by the winners but noting a single exception to the rule || "It is no great exception": không phải ngoại lệ lẻ loi.
+- By conceding that the defeated are seldom able to write but denying that their accounts have been lost || Text 2 nói ngược: người thua viết nhiều.
+E "do not look at the library. Look at the statues in the square": chiến thắng cho quyền dựng tượng, không cho quyền độc chiếm sách sử.
+#CID H
+P The following text is from William Shakespeare's Sonnet 73, published in 1609. "That time of year thou mayst in me behold / When yellow leaves, or none, or few, do hang / Upon those boughs which shake against the cold, / Bare ruin'd choirs, where late the sweet birds sang. / . . . / This thou perceivest, which makes thy love more strong, / To love that well which thou must leave ere long." ("Ere long" means "soon.")
+Q Based on the text, what does the speaker suggest about the person whom he addresses?
++ That person loves the speaker more because the speaker is growing old.
+- That person will soon stop loving the speaker because the speaker is growing old. || "makes thy love more strong": tình yêu mạnh hơn.
+- That person has failed to notice that the speaker is growing old. || "This thou perceivest": người ấy có thấy.
+- That person is growing old more quickly than the speaker is. || Mùa lá rụng ở "in me", tức người nói.
+E Lá vàng = tuổi già của người nói; "This thou perceivest, which makes thy love more strong": biết sắp mất nên yêu hơn.
+#CID H
+P Cassava comes in two sorts, sweet and bitter, and the bitter sort contains enough poison to kill. Before it can be eaten, it must be peeled, grated, soaked, and pressed, which may take several days. Development workers who came to one region of the Amazon were surprised to find that families had both and planted mostly the bitter. They took it for a habit and offered sweeter plants. The families were polite about it. A field of sweet cassava, one woman finally explained, is planted for the pigs, the rats, and the neighbors. Nobody robs a field of the other kind.
+Q Which choice best states the main idea of the text?
++ Families preferred bitter cassava because the poison that made it hard to prepare also kept it from being eaten or stolen.
+- Families preferred bitter cassava because they had never been offered a kind that was safer and quicker to prepare. || Họ có cả hai loại sẵn: "families had both".
+- Families planted sweet cassava for their animals and their neighbors and kept the bitter cassava for themselves. || Bà ấy nói mỉa: trồng loại ngọt thì lợn, chuột, hàng xóm ăn mất.
+- Families planted bitter cassava out of habit, though it took them several days to make it fit to eat. || Đó là điều các cán bộ TƯỞNG.
+E Chất độc là phiền toái khi nấu nhưng cũng là hàng rào giữ ruộng: "Nobody robs a field of the other kind".
+#COT H
+P Why do some people give up on a long line while others stay? Sociologist Amadou Keita claims that people judge a line not only by how long they have still to wait but also by how many others have joined it after them, although those people can do nothing to make the wait shorter.
+Q Which finding, if true, would most directly support Keita's claim?
++ Among people with the same time still to wait, those with many people behind them were less likely to leave than those with few.
+- Among people who had just joined a line, those with many people ahead of them were more likely to leave than those with few. || Người đứng TRƯỚC làm việc chờ dài hơn: đây là lý do thông thường.
+- Among people who had stayed in a line until the end, most said afterward that the wait had been shorter than they had expected. || Không nói gì về người đứng sau.
+- Among people who had left a line, those with many people behind them were more likely to join it again on another day. || Nói về hôm khác, và chỉ xét người đã bỏ đi.
+E Phải giữ nguyên thời gian còn phải chờ, chỉ thay số người ĐỨNG SAU, rồi xem ai bỏ hàng.
+#COT H
+P "Mending Wall" is a 1914 poem by Robert Frost in which the speaker and his neighbor repair the wall between their farms. A student claims that the neighbor holds to an inherited belief without questioning it.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "He will not go behind his father's saying, / And he likes having thought of it so well / He says again, 'Good fences make good neighbors.'"
+- "Before I built a wall I'd ask to know / What I was walling in or walling out, / And to whom I was like to give offense." || Đây là NGƯỜI NÓI đang chất vấn, không phải ông hàng xóm.
+- "Something there is that doesn't love a wall, / That sends the frozen-ground-swell under it, / And spills the upper boulders in the sun" || Nói về cái gì đó làm đổ tường.
+- "My apple trees will never get across / And eat the cones under his pines, I tell him. / He only says, 'Good fences make good neighbors.'" || Có câu tục ngữ, nhưng không cho biết nó được thừa hưởng từ cha.
+E "his father's saying" = thừa hưởng; "will not go behind" = không xét lại điều ở phía sau câu nói.
+#COQ X
+T Average Maize Harvest, by Amount of Fertilizer Used
+R Fertilizer (kilograms per hectare)|Harvest (tons per hectare)
+R 0|1.9
+R 50|3.3
+R 100|4.1
+R 150|4.4
+P A program gives each farmer in a district 100 kilograms of fertilizer, and the leaflet that comes with it says that this is the right amount for a hectare. Most of the farmers have two hectares. They follow the leaflet, feed one field, and leave the other as it is. An agronomist agrees that a field that receives 100 kilograms gives more than one that receives 50. She argues, nevertheless, that a farmer with two hectares would do better to ignore the leaflet, because ______
+Q Which choice most effectively uses data from the table to complete the agronomist's argument?
++ 50 kilograms on each hectare would give 6.6 tons in all, while 100 kilograms on one of them and none on the other would give 6.0.
+- 100 kilograms on one hectare would give 4.1 tons, while 50 kilograms on the same hectare would give only 3.3. || Đây là điều bà ĐỒNG Ý với tờ hướng dẫn, chưa tính ruộng thứ hai.
+- 150 kilograms on one hectare would give 4.4 tons, which is more than the 4.1 tons that the farmer would get from 100. || Nông dân chỉ có 100 kg.
+- 50 kilograms on one hectare would give 3.3 tons, which is 1.4 tons more than the same hectare would give with none. || Đúng, nhưng chưa so hai cách chia 100 kg.
+E Chia đều: 3,3 + 3,3 = 6,6. Dồn một ruộng: 4,1 + 1,9 = 6,0. Phải cộng cả HAI ruộng.
+#INF H
+P People who suffer from insomnia often say in the morning that they have slept for three hours when the machines beside the bed have recorded six. It is easy to conclude that they are exaggerating. Researchers tried something else. They woke people in the middle of what the machines showed to be sound sleep and asked them whether they had been asleep. Good sleepers nearly always said that they had. Many of the people with insomnia said that they had been lying awake. If these answers are honest, the patients' morning reports are not exaggerations but ______
+Q Which choice most logically completes the text?
++ faithful descriptions of a sleep that does not feel to them like sleep.
+- signs that the machines record sleep where there is none. || Máy vẫn đúng với người ngủ tốt; vấn đề là cảm nhận của bệnh nhân.
+- memories of the hours before they fell asleep and not of those after. || Họ bị đánh thức GIỮA giấc và vẫn bảo đang thức.
+- guesses that are no better than those that good sleepers would make. || Người ngủ tốt trả lời khớp với máy.
+E Ngay giữa giấc ngủ, họ cảm thấy mình thức: họ nói thật về cảm nhận của mình.
+#INF X
+P Companies that wish to drill for oil in a piece of the sea must bid for it, and none of them can know how much oil is there. Each asks its own experts for an estimate and bids a little less than the oil would be worth. An economist collected the estimates that had been made for a hundred such pieces. Taken together, they were excellent: the average of the estimates was very close to the amount that was later found. Yet the companies that had won the bidding had lost money on most of the hundred. She saw no contradiction in this. Even when the estimates are right on average, she explained, the one that wins ______
+Q Which choice most logically completes the text?
++ is likely to be the one that is furthest above the truth.
+- has usually been made by the least experienced of the experts. || Không có dữ kiện về kinh nghiệm; sai số xảy ra với bất kỳ ai.
+- is chosen before the average of all of them can be known. || Biết trung bình muộn hay sớm không giải thích vì sao người THẮNG lỗ.
+- must be lowered until it is a little less than the oil is worth. || Họ đã bớt "a little" rồi mà vẫn lỗ.
+E Trung bình đúng, nhưng người thắng là người trả CAO nhất, tức người ước lượng lố nhiều nhất.
+#BOU H
+P The tuning fork—invented in 1711 by John Shore, who played the trumpet for the king and the ______ a note so pure that it can be used to test a doctor's hearing or a pianist's patience.
++ lute for himself—gives
+- lute for himself, gives || Phần chèn mở bằng gạch ngang thì phải đóng bằng gạch ngang.
+- lute for himself gives || Thiếu dấu đóng phần chèn.
+- lute for himself; gives || Chấm phẩy tách chủ ngữ "The tuning fork" khỏi động từ "gives".
+E Cặp gạch ngang: "The tuning fork—...—gives a note so pure".
+#BOU H
+P The treaty ended the war in December, as every textbook ______ the textbooks leave out is that the two armies went on fighting for six more weeks because nobody had told them.
++ says. What
+- says, what || "What the textbooks leave out is that..." là một câu trọn: comma splice.
+- says what || Thiếu dấu; người đọc hiểu nhầm "says what".
+- says; and what || Đã có chấm phẩy thì "and" thừa và làm gãy nhịp hai câu độc lập.
+E "What the textbooks leave out" là chủ ngữ của câu thứ hai, động từ là "is".
+#BOU H
+P Neither the mayor nor the engineer who had sworn to the newspapers that the new bridge would ______ willing to be the first to walk across it.
++ hold was
+- hold, was || Không tách chủ ngữ với động từ bằng một dấu phẩy.
+- hold; was || Phần sau chấm phẩy không phải mệnh đề độc lập.
+- hold: was || Dấu hai chấm cũng cắt chủ ngữ khỏi động từ.
+E Mệnh đề "who had sworn... hold" là thiết yếu, không có phẩy mở nên không có phẩy đóng.
+#BOU X
+P The inspector, who had expected to be offered money, was offered a chair ______ it was the first time in eleven years, he wrote in his report, that anyone in the building had noticed that he limped.
++ instead;
+- instead, || "it was the first time..." là mệnh đề độc lập: comma splice.
+- instead || Thiếu dấu câu giữa hai mệnh đề độc lập.
+- instead, and, || Dấu phẩy sau "and" sai.
+E Hai mệnh đề độc lập: "The inspector... was offered a chair instead" và "it was the first time...".
+#FSS H
+P Beneath the wooden floor of the old theater, among the pipes and the forgotten umbrellas, ______ a row of clay jars that was put there four hundred years ago to improve the sound of the actors' voices.
++ lies
+- lie || Chủ ngữ là "a row", số ít, đứng SAU động từ.
+- have lain || Số nhiều, sai với "a row".
+- lying || Không phải động từ chia thì.
+E Câu đảo: "a row of clay jars ... lies beneath the floor"; "was put" cũng cho thấy số ít.
+#FSS H
+P With one engine silent and the light going, the pilot had only two choices, to land in a field that she could not see or ______ for a lake that she could.
++ to make
+- making || Phải song song với "to land".
+- made || Không song song, và biến thành hành động đã xảy ra.
+- she would make || Mệnh đề không song song với nguyên mẫu "to land".
+E Hai lựa chọn song song: "to land... or to make for...".
+#FSS X
+P Long dismissed by experts as a copy, ______ The cleaner's own signature, which is on the back, was discovered a year later and has caused more argument than the painter's.
++ the portrait proved to be signed when it was cleaned in 1998.
+- a signature was found on the portrait when it was cleaned in 1998. || Thứ bị coi là bản sao là bức tranh, không phải chữ ký.
+- the cleaning of the portrait in 1998 revealed a signature. || Việc lau chùi không phải bản sao.
+- it was in 1998 that the portrait was cleaned and a signature found. || "it" ở đây là chủ ngữ hình thức, không phải bức tranh.
+E "Long dismissed... as a copy" phải bổ nghĩa cho chủ ngữ đứng ngay sau: the portrait.
+#TRA H
+P The word "nostalgia" was made up in 1688 by a Swiss doctor, who needed a name for the illness of soldiers who were far from home. He recommended leeches. Today, psychologists bring the feeling on deliberately, by asking people to remember a holiday or a kitchen, and find that those who have been made nostalgic report that they feel less lonely and more hopeful than others do. ______ the word has traveled from the name of an illness to the name of something rather like a cure.
++ In three centuries, then,
+- On the contrary, || Câu cuối tóm lại chứ không phủ nhận câu trước.
+- To take one example, || Đây là kết luận chung, không phải ví dụ.
+- Until that time, || Sự thay đổi là kết quả của cả quãng thời gian, không phải trước một mốc.
+E Từ 1688 là bệnh, nay gần như thuốc: câu cuối đúc kết quãng đường ba thế kỷ.
+#TRA H
+P When a cat is cold or frightened, its hair stands up, which keeps it warmer and makes it look larger. Human beings have the same tiny muscles at the root of every hair, but the hair on our arms is much too thin to warm us and has never frightened anyone. ______ the muscles go on working. A cold wind will set them off, and so, in many people, will the last minute of a symphony.
++ All the same,
+- Consequently, || Lông mỏng không phải NGUYÊN NHÂN khiến cơ vẫn chạy.
+- To be more exact, || Câu sau không nói chính xác hơn ý trước.
+- For this purpose, || Đoạn nói chúng không còn mục đích.
+E Không còn tác dụng mà vẫn hoạt động: nhượng bộ, All the same.
+#TRA X
+P Proofreaders sometimes read a page backward, from the last word to the first. The reason is that a reader who is following the meaning sees what ought to be there and not what is; the eye supplies the missing "the" and moves on. A page that is read backward has no meaning to follow. ______ the better a person knows a text, the worse that person is placed to correct it, and that the worst placed of all is its author.
++ It follows that
+- It is nevertheless true that || Không có gì trái ngược; đây là hệ quả của lập luận.
+- It was once believed that || Đoạn khẳng định điều này, không coi là niềm tin cũ.
+- It is less often noticed, however, that || "however" báo ý ngược, nhưng câu sau thuận theo câu trước.
+E Biết nghĩa → mắt tự điền → càng thuộc càng khó thấy lỗi: suy ra, It follows that.
+#SYN H
+N In 1969, Tu Youyou was asked to find a new treatment for malaria.
+N Her team tested sweet wormwood, a plant that was used in traditional Chinese medicine, but the results were not steady.
+N The team had been preparing the plant with heat.
+N A text from the fourth century said to soak the plant in water and wring out the juice.
+N Tu then prepared the plant at a low temperature, and the medicine worked in every one of the infected mice.
+Q The student wants to explain how an old text helped Tu to solve a problem. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A fourth-century text that said to soak sweet wormwood rather than heat it led Tu to prepare the plant at a low temperature, after which her medicine worked steadily.
+- Tu, who was asked in 1969 to find a new treatment for malaria, tested sweet wormwood, a plant that is mentioned in a text from the fourth century. || Không nói văn bản cổ giúp giải quyết điều gì.
+- Tu's team had been preparing sweet wormwood with heat, and the results were not steady until the plant was prepared at a low temperature. || Có vấn đề và cách giải, nhưng thiếu vai trò của văn bản cổ.
+- A text from the fourth century said to soak sweet wormwood in water and wring out the juice, as was usual in traditional Chinese medicine. || Chỉ thuật nội dung văn bản, và "as was usual" không có trong ghi chú.
+E Cần đủ chuỗi: vấn đề (đun nóng, kết quả thất thường) → văn bản nói NGÂM → Tu hạ nhiệt độ → thuốc hiệu quả.
+#SYN X
+N A town wanted fewer drivers to go through red lights.
+N In March, it raised the fine for doing so at every crossing.
+N In the same month, it made the yellow light longer at the crossing on Mill Street but not at the one on Lake Street.
+N By June, the number of drivers who went through red lights had fallen by 38 percent on Mill Street.
+N It had fallen by 31 percent on Lake Street.
+Q The student wants to judge how much of the change on Mill Street was due to the longer yellow light. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Since the number also fell by 31 percent on Lake Street, where only the fine had changed, the longer yellow light can probably be credited with only a small part of the 38 percent fall on Mill Street.
+- Since the number fell by 38 percent on Mill Street after the yellow light was made longer there, a longer yellow light should be tried at every other crossing in the town. || Quên rằng mức phạt cũng tăng cùng tháng.
+- Since the fine was raised at every crossing in the same month, it is impossible to say anything about the effect of the longer yellow light on Mill Street. || Lake Street chính là chỗ để so sánh.
+- Since the number fell by 38 percent on Mill Street and by 31 percent on Lake Street, the higher fine must have worked better on Mill Street than it did on Lake Street. || Khác biệt giữa hai nơi là đèn vàng, không phải mức phạt.
+E Lake Street chỉ bị tăng phạt mà vẫn giảm 31%; phần thêm nhờ đèn vàng chỉ khoảng 38 − 31 = 7 điểm.

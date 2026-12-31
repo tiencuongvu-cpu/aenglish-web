@@ -1,0 +1,215 @@
+#WIC E
+P In 1968, a scientist who wanted to make a very strong glue made a very weak one by mistake. It stuck to paper, came off again, and left no mark. For years, nobody could think of a use for it. Then a man in the same company grew tired of losing his place in a book of songs, because the slips of paper in it kept falling out. What he needed was a slip of paper that would stay where he put it, but not ______.
++ forever
+- outside || Không liên quan: ông dùng trong cuốn sách.
+- quietly || Không ai nói tới tiếng động.
+- again || "không lại nữa" không có nghĩa trong câu này.
+E Dính được mà vẫn gỡ ra được: dính, nhưng không phải mãi mãi.
+#WIC E
+P A dragonfly catches nearly every insect that it chases. It does not simply follow a fly around the pond. It looks at how fast the fly is moving and in which direction, and then it flies to the place where the fly will be a moment later. To hunt in this way, a dragonfly must be able to ______ where its food is going.
++ predict
+- forget || Quên thì không bắt được mồi.
+- choose || Con ruồi tự chọn đường bay, không phải chuồn chuồn.
+- change || Chuồn chuồn không đổi được đường bay của ruồi.
+E Bay tới chỗ con ruồi SẼ tới: đoán trước, predict.
+#WIC E
+P On a hot day, there may seem to be water on the road in front of a car. Drive toward it, and it moves away. There is no water there. What the driver sees is a piece of blue sky, because the hot air just above the road bends the light. The driver's eyes are not playing a trick, for the light is quite real, and a camera will ______ it too.
++ record
+- cool || Máy ảnh không làm mát ánh sáng.
+- hide || Ngược lại: máy ảnh cũng chụp được.
+- imagine || Máy ảnh không tưởng tượng; ý câu là ánh sáng có thật.
+E Ánh sáng có thật nên máy ảnh cũng ghi lại được.
+#WIC M
+P The anglerfish carries a small light on a rod above its mouth, and other fish swim up to look at it. The fish does not make the light. Tiny living things called bacteria make it, inside the tip of the rod. They get food and a safe home there, and the fish gets a lamp that brings in its dinner. The arrangement ______ them both.
++ suits
+- tires || Đoạn nói cả hai được lợi.
+- surprises || Không ai ngạc nhiên ở đây.
+- separates || Chúng sống cùng nhau.
+E Vi khuẩn có thức ăn và nhà, cá có đèn: cả hai đều có lợi, suits.
+#WIC M
+P When a sumo match ends, it may be hard to tell from the wrestlers' faces which of them has won. The winner does not smile or lift his arms. He bows, and his face shows nothing. A great champion was once criticized all over Japan because he had raised his fists after a victory. To celebrate in front of a man who has just lost, people said, is to ______ him.
++ insult
+- defeat || Người kia đã thua rồi.
+- copy || Ăn mừng không phải bắt chước.
+- thank || Cúi chào mới là tôn trọng, ăn mừng thì không.
+E Nhà vô địch bị chê vì ăn mừng: đó là xúc phạm người thua.
+#TSP M
+P The following text is from Paul Laurence Dunbar's 1895 poem "We Wear the Mask." "We wear the mask that grins and lies, / It hides our cheeks and shades our eyes,— / This debt we pay to human guile; / With torn and bleeding hearts we smile, / And mouth with myriad subtleties." (Guile is dishonesty.)
+Q Which choice best states the main purpose of the text?
++ To describe people who hide their pain behind a cheerful look
+- To describe people who put on masks in order to make others laugh || Chiếc mặt nạ là hình ảnh, không phải trò vui.
+- To suggest that people who smile are happier than those who do not || Họ cười khi tim "torn and bleeding".
+- To suggest that people should stop trusting those who have been hurt || Không có lời khuyên nào.
+E "With torn and bleeding hearts we smile": nụ cười là mặt nạ che nỗi đau.
+#TSP M
+P Most streets in Japan have no names. It is the blocks between the streets that have numbers, and the buildings on a block were often numbered in the order in which they were built. **Number 3 may stand between number 12 and number 7.** Visitors get lost, and so do taxi drivers. People who invite a guest to dinner often send a little map, and police officers in many neighborhoods spend a good part of the day telling people where to go.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It gives an example of the result of a system that has just been described.
+- It gives a reason for which a system was chosen. || Không nói vì sao chọn cách này.
+- It describes a way in which visitors can find a building. || Trái lại, nó cho thấy vì sao khó tìm.
+- It describes a mistake that was made by taxi drivers. || Tài xế lạc là hậu quả nói ở câu sau.
+E Đánh số theo thứ tự xây → số 3 nằm giữa số 12 và số 7: ví dụ về kết quả của cách đánh số ấy.
+#CTC M
+P1 If you want to speak a new language, start when you are a child. Children pick up a language much faster than adults do.
+P2 We gave the same lessons in Dutch to a group of children and a group of adults. After three months, the adults could say and understand more than the children could. After a year, the children had caught up with them, and after that the children went ahead.
+Q Based on the texts, what would the author of Text 2 most likely say about the claim in Text 1?
++ It is not true of the first months of learning.
+- It is not true of children who are given lessons. || Trẻ có học và cuối cùng vượt lên.
+- It is true only of children who are learning Dutch. || Text 2 không so tiếng Hà Lan với tiếng khác.
+- It is true from the first lesson to the last. || Ba tháng đầu người lớn giỏi hơn.
+E Sau 3 tháng người lớn hơn, sau một năm trẻ mới bắt kịp rồi vượt: lúc đầu câu của Text 1 không đúng.
+#CID E
+P The following text is Alfred, Lord Tennyson's 1851 poem "The Eagle." "He clasps the crag with crooked hands; / Close to the sun in lonely lands, / Ringed with the azure world, he stands. / The wrinkled sea beneath him crawls; / He watches from his mountain walls, / And like a thunderbolt he falls." (A crag is a steep rock.)
+Q Based on the text, where is the eagle at the beginning of the poem?
++ On a high rock above the sea
+- On a wall beside a house || "mountain walls" là vách núi.
+- In the air above a storm || "thunderbolt" chỉ là so sánh khi nó lao xuống.
+- On a beach where the waves come in || Biển ở phía dưới nó: "beneath him".
+E "clasps the crag" và "The wrinkled sea beneath him": trên vách đá cao nhìn xuống biển.
+#CID M
+P A blue moon is not blue. It is the second full moon in a single month, and since this happens only about once in two and a half years, people say "once in a blue moon" when they mean "hardly ever." But the moon has sometimes looked blue. In 1883, a volcano called Krakatoa threw so much dust into the air that the light of the moon was changed all over the world. For many nights, people in different countries looked up and saw a moon that was truly blue. It was not the second in the month. It was just the moon.
+Q Which choice best states the main idea of the text?
++ The moon that is called blue is not blue, but dust in the air has made the moon look blue.
+- The moon looks blue about once in two and a half years, when there are two full moons in a month. || Trăng tròn thứ hai không có màu xanh.
+- The people who saw a blue moon in 1883 did not know that it was the second in the month. || "It was not the second in the month".
+- The words "once in a blue moon" were first used after a volcano threw dust into the air. || Đoạn không nói câu ấy ra đời từ núi lửa.
+E Hai nửa nối bằng "But": "blue moon" theo tên gọi thì không xanh, còn bụi núi lửa từng làm trăng xanh thật.
+#COT E
+P Coconut trees grow on beaches all over the Pacific, even on small islands that are far from any other land. Biologist Mele Taufa claims that some of these trees grew from coconuts that had floated there across the sea.
+Q Which finding, if true, would most directly support Taufa's claim?
++ Coconuts that had been in seawater for a hundred days grew into trees when they were planted.
+- Coconuts that were kept in a dry room for a hundred days were too hard to open by hand. || Phòng khô không giống mặt biển.
+- Coconut trees on small islands were often shorter than those on large islands. || Chiều cao không cho biết cây tới bằng cách nào.
+- Coconut trees grew better on a beach than they did on a high mountain. || Nói nơi mọc tốt, không nói chuyện trôi biển.
+E Muốn tin dừa trôi biển rồi mọc thì cần biết: ngâm nước biển lâu mà vẫn mọc được.
+#COT M
+P "The Tyger" is a 1794 poem by William Blake. A student claims that the speaker wonders whether the maker of the fierce tiger also made gentle animals.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Did he smile his work to see? / Did he who made the Lamb make thee?"
+- "Tyger Tyger, burning bright, / In the forests of the night" || Chỉ tả con hổ.
+- "What the hammer? what the chain, / In what furnace was thy brain?" || Hỏi hổ được làm bằng dụng cụ gì.
+- "In what distant deeps or skies / Burnt the fire of thine eyes?" || Hỏi lửa trong mắt hổ từ đâu ra.
+E Con vật hiền là "the Lamb": cùng một người đã tạo ra cừu và hổ chăng?
+#COQ E
+T Time Needed to Reach the City Center (in Minutes)
+R Distance|On foot|By bicycle|By bus, with waiting
+R 1 kilometer|12|5|15
+R 3 kilometers|36|13|21
+R 8 kilometers|96|34|28
+P Many people in the city take the bus for every trip, however short. A newspaper compared three ways of reaching the center. It found that the best choice depends on the distance. For someone who lives only a kilometer away, the bus is the slowest choice of all, slower even than walking. For someone who lives eight kilometers away, however, the bus is the fastest: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ it takes 28 minutes, while a bicycle takes 34 minutes.
+- it takes 21 minutes, while a bicycle takes 13 minutes. || Số của 3 km, và ở đó xe đạp nhanh hơn.
+- it takes 15 minutes, while walking takes 12 minutes. || Số của 1 km.
+- walking takes 96 minutes, while a bicycle takes 34 minutes. || Không có xe buýt trong phép so này.
+E Hàng 8 km: buýt 28, xe đạp 34, đi bộ 96. Buýt nhanh nhất.
+#INF E
+P The owner of a small restaurant wrote "the cook's favorite" beside the soup on her menu. That week, she sold twice as much soup as before. The next week, she took the words away from the soup and wrote them beside the salad. Now she sold twice as much salad, and the soup went back to its old number. The food had not changed at all. Many of her guests, it seems, choose a dish because ______
+Q Which choice most logically completes the text?
++ the menu tells them that somebody likes it.
+- the cook has learned to make it better. || "The food had not changed at all".
+- it costs less than the other dishes do. || Không nói tới giá.
+- they ate it when they came the week before. || Món bán chạy đổi theo tờ thực đơn, không theo thói quen.
+E Mấy chữ ấy ở đâu thì món đó bán chạy: khách chọn theo lời khen trên thực đơn.
+#INF M
+P The mayor wanted to close a small park. A man whom he had sent to count the visitors had gone there every day at eleven in the morning for a month, and he had never found more than two people in it. At the meeting, a girl of nine put up her hand. She went to the park every day, she said, and so did everyone in her class, but never at eleven. The mayor's count was not a good reason to close the park, because ______
+Q Which choice most logically completes the text?
++ it had been made while the children were at school.
+- it had been made by a man who did not like the park. || Không nói ông ấy thích hay ghét.
+- it had been made in only one month of the year. || Vấn đề nằm ở giờ đếm, không phải tháng.
+- it had left out people who came to the park at eleven. || Đúng giờ ấy thì ông đếm đủ.
+E Cả lớp ra công viên, "but never at eleven": lúc đếm thì trẻ em đang ở trường.
+#BOU E
+P Table tennis began in England as a game for rainy ______ hit a ball made of cork across the dinner table, with a row of books for a net.
++ evenings. Players
+- evenings, players || Hai câu độc lập nối bằng phẩy: comma splice.
+- evenings players || Thiếu dấu câu.
+- evenings, and, players || Dấu phẩy sau "and" sai.
+E "Players hit a ball..." là câu mới: dấu chấm và viết hoa.
+#BOU E
+P An avocado tree can live for hundreds of ______ it may not give any fruit for the first ten.
++ years, but
+- years but, || Dấu phẩy phải đứng TRƯỚC "but".
+- years, || Hai mệnh đề độc lập chỉ nối bằng phẩy: comma splice.
+- years || Thiếu cả dấu lẫn từ nối.
+E Hai mệnh đề độc lập nối bằng ", but".
+#BOU M
+P The American inventor ______ built her first dishwasher because she was tired of finding broken plates, sold many of the machines to hotels.
++ Josephine Cochrane, who
+- Josephine Cochrane who || Mở phần chèn phải có phẩy, vì phía sau có dấu phẩy đóng ("plates,").
+- Josephine Cochrane; who || Chấm phẩy không đứng trước mệnh đề quan hệ.
+- Josephine Cochrane. Who || Cắt câu thành hai mảnh không trọn.
+E Phần "who built... plates" được đóng bằng dấu phẩy sau "plates", nên cũng phải mở bằng dấu phẩy.
+#BOU M
+P When a geode is broken ______ looked like a plain round stone turns out to be full of purple crystals.
++ open, what
+- open; what || Trước chấm phẩy phải là mệnh đề độc lập, "When..." thì không.
+- open. What || "When a geode is broken open." chỉ là mảnh câu.
+- open what || Thiếu phẩy sau mệnh đề phụ đứng đầu câu.
+E Mệnh đề phụ "When..." đứng đầu, sau nó là dấu phẩy.
+#FSS E
+P The two old dogs that live at the fire station near our school ______ every time the bell rings.
++ howl
+- howls || Chủ ngữ "dogs" số nhiều, không phải "station" hay "school".
+- howling || Không phải động từ chia thì.
+- has howled || "has" dùng cho số ít.
+E Bỏ phần giữa: "The two old dogs ... howl".
+#FSS E
+P A seahorse is a poor swimmer. It curls its tail around a piece of sea grass so that the water cannot carry ______ away.
++ it
+- them || "A seahorse" là số ít.
+- one || Cần đại từ chỉ đúng con cá ngựa ấy.
+- those || Số nhiều, sai với "A seahorse".
+E Đại từ thay cho "A seahorse" (its tail): it.
+#FSS M
+P Tired and hungry after nine hours on the mountain, ______ Their guide covered them with blankets and ate the soup himself.
++ the climbers fell asleep at the table.
+- the soup was not touched by the climbers. || Thành ra món súp mệt và đói.
+- there was nobody who wanted the soup. || "there" không thể mệt và đói.
+- the climbers' heads fell onto the table. || Người mệt và đói là người leo núi, không phải cái đầu.
+E "Tired and hungry" phải nói về chủ ngữ ngay sau: the climbers.
+#TRA E
+P In 1905, an eleven-year-old boy in California mixed himself a drink, stirred it with a stick, and forgot about it. The cup stood outside all through a very cold night. ______ he found that his drink had frozen hard around the stick. He pulled it out and tasted it. Eighteen years later, he began to sell frozen drinks on sticks to other people.
++ In the morning,
+- For example, || Câu sau không phải ví dụ.
+- Even so, || Không có ý trái ngược.
+- In other words, || Đây là việc xảy ra tiếp theo, không phải nói lại.
+E Qua đêm lạnh rồi tới sáng: trình tự thời gian.
+#TRA M
+P Water does not help when a chili burns the tongue. The part of a chili that burns does not mix with water, so a drink of water only spreads it around the mouth. ______ milk can carry it away, and a spoonful of yogurt will do more good than a whole bottle of water.
++ By contrast,
+- For instance, || Sữa không phải ví dụ cho nước.
+- As a result, || Không phải hệ quả của việc nước vô dụng.
+- In the same way, || Sữa giúp được, nước thì không: trái nhau.
+E Nước không giúp, sữa giúp: By contrast.
+#TRA M
+P The earth takes a little more than 365 days to go around the sun, about a quarter of a day more. That is why a day is added to February every four years. ______ the calendar would move slowly away from the seasons, and after seven hundred years, children in Canada would be playing in the snow in July.
++ Otherwise,
+- Likewise, || Không so hai điều giống nhau.
+- At first, || Không kể diễn biến.
+- In addition, || Câu sau nói chuyện sẽ xảy ra nếu KHÔNG thêm ngày.
+E "nếu không thì": Otherwise, khớp với "would move", "would be playing".
+#SYN E
+N The Frisbie Pie Company sold pies in Connecticut.
+N Its pies came in round metal pans.
+N Students found that the empty pans could be thrown a long way.
+N In 1957, a toy company began to sell a round plastic toy for throwing.
+N The company named the toy the Frisbee after it heard what the students called their game.
+Q The student wants to explain where the name of the Frisbee came from. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The Frisbee got its name from the Frisbie Pie Company, whose empty pans students had thrown for fun.
+- The Frisbee, a round plastic toy for throwing, was first sold by a toy company in 1957. || Nói năm bán, không nói tên từ đâu.
+- The Frisbie Pie Company sold pies in Connecticut that came in round metal pans. || Không nhắc tới món đồ chơi.
+- Students found that the empty pans of a pie company could be thrown a long way. || Không nói tới cái tên.
+E Tên đồ chơi ← tên hãng bánh có những chiếc khuôn được sinh viên ném chơi.
+#SYN M
+N Frogs have smooth, wet skin.
+N Toads have dry skin that is covered with small bumps.
+N Frogs have long back legs and move in big jumps.
+N Toads have short back legs and move in small hops.
+N Frogs and toads usually lay their eggs in water.
+Q The student wants to emphasize a similarity between frogs and toads. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Though their skins are different, frogs and toads are alike in that they usually lay their eggs in water.
+- Though both have back legs, frogs move in big jumps, while toads move in small hops. || Trọng tâm là chỗ khác nhau.
+- Frogs have smooth, wet skin, unlike toads, whose skin is dry and covered with small bumps. || Nêu điểm khác.
+- Toads, which have dry skin with small bumps, usually lay their eggs in water. || Chỉ nói cóc, không so với ếch.
+E "a similarity": cả hai đều đẻ trứng dưới nước.

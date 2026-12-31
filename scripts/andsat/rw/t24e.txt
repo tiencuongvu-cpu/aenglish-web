@@ -1,0 +1,215 @@
+#WIC M
+P Before there were telephones, a Dutch miller could send news across the fields with his windmill. If he stopped the sails when one of them was just short of the top, it meant that there had been a birth or a wedding; if it was just past the top, there had been a death. During the Second World War, millers used the same trick for a more dangerous purpose. When soldiers were on their way to search a village, the position of the sails served to ______ people who were in hiding there.
++ alert
+- amuse || Tin lính tới lục soát không phải trò vui.
+- arrest || Người thợ xay giúp họ, không bắt họ.
+- deceive || Cánh quạt báo tin thật.
+E Báo cho người đang trốn biết lính sắp tới: alert.
+#WIC M
+P A Venus flytrap has no brain, but it can wait. When something touches one of the hairs inside its leaf, nothing happens. It may have been a drop of rain or a dead leaf. Only if a hair is touched again within about twenty seconds does the trap snap shut. To close and open again costs the plant a great deal of strength, and a trap that has closed several times on nothing will die. A plant in poor soil cannot afford to be ______.
++ hasty
+- selective || Ngược lại: nó cần chọn lọc.
+- motionless || Phần lớn thời gian nó vẫn đứng yên chờ.
+- patient || "it can wait": kiên nhẫn chính là điều nó cần.
+E Đóng bẫy nhầm thì tốn sức và có thể chết: không được hấp tấp, hasty.
+#WIC M
+P In 1918, a sheet of American stamps was printed with the airplane upside down. The post office tried to buy it back and failed. One stamp from that sheet has since been sold for more than a million dollars. The same sort of thing has happened many times. A coat with its sleeves on backward is worth less than a good one, but a stamp that has been badly printed may be worth a thousand good ones. In this market, it is perfection that is ______.
++ commonplace
+- priceless || Ngược lại: con tem hoàn hảo thì rẻ.
+- suspicious || Không ai nghi ngờ tem in đúng.
+- unattainable || Tem in đúng có hàng nghìn, dễ có vô cùng.
+E Tem lỗi hiếm nên đắt; tem đúng thì ở đâu cũng có: commonplace.
+#WIC H
+P Biologists who study the manatees of Florida seldom need to put tags on them. Each animal can be recognized by its scars: a white line across the back, three short ones beside the tail. There are photographs of thousands of manatees on file, some of them going back to the 1970s, and a trained eye can find the right one in a few minutes. Nearly all of the scars were made by the propellers of boats. It is an excellent catalog, and a ______ one.
++ grim
+- faulty || "It is an excellent catalog".
+- playful || Vết sẹo do chân vịt tàu không có gì vui đùa.
+- disputed || Không ai tranh cãi về danh mục này; mắt quen nhìn tìm ra ngay.
+E Danh mục rất tốt, nhưng dựng nên từ những vết thương: ảm đạm, grim.
+#WIC H
+P The new teacher believed in praise. Every essay came back with "wonderful" at the top, and for a week or two the students glowed. By the end of the month, they had worked out that "wonderful" meant that she had read it. One boy got "good" and asked whether he was in trouble. She had wanted to give them something of value, and she had given it so freely that she had ______ it, as a government does that prints too much money.
++ debased
+- withheld || Cô cho lời khen quá nhiều, không giữ lại.
+- counterfeited || Lời khen là của cô và cô thật lòng; vấn đề là quá nhiều.
+- replenished || Giá trị giảm đi, không được bổ sung.
+E In quá nhiều tiền thì tiền mất giá: khen quá nhiều thì lời khen mất giá, debased.
+#TSP M
+P The following text is from Robert Louis Stevenson's 1887 poem "Requiem." "Under the wide and starry sky, / Dig the grave and let me lie. / Glad did I live and gladly die, / And I laid me down with a will. / This be the verse you grave for me: / Here he lies where he longed to be; / Home is the sailor, home from sea, / And the hunter home from the hill." ("Grave" in the fifth line means "carve.")
+Q Which choice best states the main purpose of the text?
++ To express contentment at the thought of dying
+- To express regret for a life that was spent far from home || "Glad did I live".
+- To describe the death of a sailor who was lost at sea || Người thủy thủ VỀ nhà; đây là hình ảnh cho sự yên nghỉ.
+- To ask that a grave be hidden where nobody will find it || Người nói muốn có bài thơ khắc trên mộ.
+E "gladly die", "where he longed to be", "home": cái chết như được về nhà, bình thản và mãn nguyện.
+#TSP M
+P The marathon at the 1904 Olympic Games was run in Missouri in August, on roads so dusty that several men had to stop because they could not breathe. There were only two places on the way where a runner could get water. The first man to reach the stadium was Fred Lorz of New York, and the crowd stood up and cheered. **He had ridden eleven miles of the way in a car.** The medal went instead to Thomas Hicks, whose helpers had kept him on his feet with egg whites and small amounts of a strong poison. That was allowed.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It reveals why a man who seemed to have won did not receive the medal.
+- It gives an example of the help that runners were allowed to receive on the way. || Thứ được phép là lòng trắng trứng và thuốc cho Hicks.
+- It explains how a man was able to run well on roads that were hot and dusty. || Anh ta không chạy quãng đó, anh ta ngồi xe.
+- It shows that the crowd had known more about the race than the judges did. || Đám đông reo hò vì không biết.
+E Đám đông reo hò → anh ta đi xe 11 dặm → huy chương sang tay người khác: câu này lật ngược "chiến thắng".
+#CTC H
+P1 The best place to work is a silent one. Every sound takes a little of the mind away from what it is doing, and nobody has ever been helped to think by the noise of other people's cups.
+P2 We gave two tasks to people in a silent room and to people in a room with the steady noise of a café. In one, they had to find spelling mistakes on a page, and the people in the silent room found more. In the other, they had to think of new uses for a brick. Here the café won, though not when we turned the noise up until it was as loud as a busy street.
+Q Based on the texts, what would the author of Text 2 most likely say about the claim in Text 1?
++ It holds for work that needs close attention but not for all work that needs new ideas.
+- It holds for work that needs new ideas but not for work that needs close attention. || Đảo ngược kết quả: tìm lỗi chính tả thì phòng im lặng hơn.
+- It holds for neither kind of work, provided that the noise is as loud as a busy street. || Ồn như phố đông thì quán cà phê hết lợi thế.
+- It holds for both kinds of work, provided that the noise comes from a street and not from a café. || Với việc nghĩ ý mới, tiếng quán cà phê vừa phải lại có ích.
+E Tìm lỗi: im lặng tốt hơn. Nghĩ công dụng mới: tiếng ồn vừa phải tốt hơn. Tùy loại việc.
+#CID H
+P The following text is from Sinclair Lewis's 1922 novel Babbitt. The towers of Zenith aspired above the morning mist; austere towers of steel and cement and limestone, sturdy as cliffs and delicate as silver rods. They were neither citadels nor churches, but frankly and beautifully office-buildings. (A citadel is a fortress.)
+Q Based on the text, what is true of the towers?
++ They are impressive although they were built for an ordinary purpose.
+- They are impressive because they were made to look like fortresses. || "neither citadels nor churches": chúng không giả làm thứ khác.
+- They are so delicate that they seem unlikely to stand for long. || "sturdy as cliffs": vững như vách đá.
+- They are hidden by the mist, so that their purpose cannot be known. || Chúng vươn lên TRÊN sương, và công dụng rất rõ: tòa nhà văn phòng.
+E "frankly and beautifully office-buildings": thẳng thắn là nhà văn phòng (việc bình thường), mà vẫn đẹp.
+#CID M
+P A stalagmite grows from the floor of a cave, where water has dripped on the same spot for thousands of years. Each drop leaves behind a little of the stone that it carried. In a wet year the layer is thick, and in a dry year it is thin, so that a stalagmite that has been sawed in half can be read like the rings of a tree. One from a cave in China covers eighteen hundred years. When scientists set its thin layers beside the history books, they found that three great dynasties had come to an end in times of weak summer rain.
+Q Which choice best states the main idea of the text?
++ The layers of a stalagmite keep a record of rainfall that can be compared with human history.
+- The layers of a stalagmite are thicker than the rings of a tree that has grown in the same place. || Chỉ so cách "đọc", không so độ dày.
+- The layers of a stalagmite in China show that history books have been wrong about three dynasties. || Hai nguồn khớp với nhau.
+- The layers of a stalagmite are formed only in years when there is a great deal of summer rain. || Năm khô vẫn có lớp, chỉ là mỏng.
+E Lớp dày, mỏng ghi lại năm mưa, năm khô; đặt cạnh sách sử thì thấy các triều đại đổ vào thời mưa ít.
+#COT H
+P To blush is embarrassing, and nobody can do it on purpose. Psychologist Erik Sandvik claims that this is why blushing is useful: people take it as a sign of real regret, and they forgive a person who blushes more readily.
+Q Which finding, if true, would most directly support Sandvik's claim?
++ People who were shown a photograph of a man who had broken a vase forgave him more often when the color of his cheeks had been made redder.
+- People who were shown a photograph of a man who had broken a vase forgave him more often when the vase was said to have been cheap. || Đổi giá chiếc bình, không đổi việc đỏ mặt.
+- People who had broken something themselves said that they had blushed more when they were seen than when they were alone. || Nói khi nào người ta đỏ mặt, không nói người khác có tha thứ hay không.
+- People who blushed often said that they were more easily forgiven by their friends than by people whom they did not know. || So bạn với người lạ, không so đỏ mặt với không đỏ mặt.
+E Cùng một người, cùng một lỗi, chỉ đổi màu má: được tha thứ nhiều hơn khi má đỏ.
+#COT H
+P "The Second Coming" is a 1920 poem by William Butler Yeats, written soon after the First World War. A student claims that the speaker is troubled that good people have lost their resolve while harmful ones have not.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "The best lack all conviction, while the worst / Are full of passionate intensity."
+- "Things fall apart; the centre cannot hold; / Mere anarchy is loosed upon the world" || Nói về hỗn loạn chung, không so người tốt với người xấu.
+- "Turning and turning in the widening gyre / The falcon cannot hear the falconer" || Hình ảnh con chim không còn nghe lời chủ.
+- "And what rough beast, its hour come round at last, / Slouches towards Bethlehem to be born?" || Nói về một điều đáng sợ sắp tới.
+E "The best" thiếu niềm tin; "the worst" thì đầy nhiệt huyết: đúng hai vế của nhận định.
+#COQ H
+T Average Number of Passengers and Seats on Three Ferry Trips
+R Trip|Passengers|Seats
+R Friday evening|190|200
+R Saturday noon|310|500
+R Sunday afternoon|420|700
+P A ferry company has bought a larger boat and must decide which of its three trips to use it for. The manager chose the trip on Sunday afternoon, since it carries the most passengers. The captain said that this was the wrong way to look at it. What matters, she told him, is not how many people a boat carries but how many more it could take. She wanted the new boat for Friday evening, because that trip ______
+Q Which choice most effectively uses data from the table to complete the captain's argument?
++ had only 10 seats empty, whereas the trip on Sunday afternoon had 280.
+- carried only 190 passengers, whereas the trip on Sunday afternoon carried 420. || Đây là cách nhìn của người quản lý, và lại chống ý của thuyền trưởng.
+- had 200 seats, whereas the trip on Saturday noon had 500 and the trip on Sunday afternoon had 700. || Chỉ so số ghế, chưa nói tàu đầy hay vơi.
+- carried 120 passengers fewer than the trip on Saturday noon did. || Đúng số nhưng không cho thấy cần tàu lớn hơn.
+E "how many more it could take" = số ghế TRỐNG: 200 − 190 = 10, còn 700 − 420 = 280.
+#INF M
+P Each evening, a cleaner at a museum wipes the marks of fingers from the glass boxes in one of the halls. After some weeks, she began to notice where they were. On the box that holds a Roman sword, there were dozens of marks every day, nearly all of them about a meter from the floor. On the box beside it, which holds a gold crown, there were very few, and those were much higher up. She told the director that if he wanted to know what children liked best in the hall, he need not ask them. They were much more interested in ______
+Q Which choice most logically completes the text?
++ the sword than in the crown.
+- the crown than in the sword. || Vết tay trên hộp vương miện vừa ít vừa cao: của người lớn.
+- the glass boxes than in what they held. || Nếu vậy hai hộp đã có số vết như nhau.
+- the hall than their parents were. || Không có dữ kiện so trẻ em với cha mẹ về cả phòng.
+E Vết cao một mét là tay trẻ em, và chúng ở trên hộp thanh kiếm.
+#INF H
+P Obsidian is a black volcanic glass that was used for knives. A single mountain in Turkey supplied it to villages all over the region some nine thousand years ago. Archaeologists counted how much of it there was in each village. Within two hundred kilometers of the mountain, nearly every stone knife was made of it. Beyond that, the share fell by about half for every fifty kilometers, steadily and in every direction. If traders had carried loads of it straight to distant towns, one would expect to find some places far away that had a great deal. The archaeologists concluded that obsidian must have been ______
+Q Which choice most logically completes the text?
++ passed on from each village to the next, with some of it kept at every step.
+- found by the distant villages on mountains that were closer to them. || Tất cả lấy từ "A single mountain".
+- carried by traders who sold the largest loads in the towns that were furthest away. || Khi đó nơi xa phải có nhiều.
+- less useful for knives than the kinds of stone that distant villages had. || Không giải thích vì sao lượng giảm ĐỀU theo khoảng cách.
+E Giảm đều theo khoảng cách, không có nơi xa nào nhiều: hàng chuyền tay từ làng này sang làng kia, mỗi nơi giữ lại một ít.
+#BOU M
+P Pineapples were once so rare in England that a family could rent one for an ______ it in the middle of the table, admire it with their guests, and give it back the next morning.
++ evening, set
+- evening; set || Danh sách động từ đơn giản dùng dấu phẩy, và "set it..." không phải mệnh đề độc lập.
+- evening set || Thiếu phẩy giữa các mục "rent", "set", "admire", "give".
+- evening. Set || Tách thành mảnh câu mệnh lệnh, làm gãy chuỗi "could rent, set, admire, and give".
+E Bốn động từ sau "could": rent..., set..., admire..., and give...: ngăn bằng dấu phẩy.
+#BOU M
+P Nobody had thought to ask the night guard what he had seen on the evening of the ______ mentioned it himself, a month later, while he was buying stamps from the detective's wife.
++ theft; he
+- theft? He || Đây là câu kể có câu hỏi gián tiếp ("what he had seen"), không dùng dấu hỏi.
+- theft, he || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
+- theft he || Thiếu dấu câu.
+E "Nobody had thought to ask..." là câu kể: chấm phẩy nối hai mệnh đề độc lập, không phải dấu hỏi.
+#BOU H
+P The kettledrum, unlike the smaller drums that stand beside ______ be tuned to a definite note, and a player may have to change that note, with one ear against the skin, while the rest of the orchestra is playing.
++ it, can
+- it can || Phần chèn "unlike..." mở bằng phẩy thì phải đóng bằng phẩy.
+- it; can || Chấm phẩy tách chủ ngữ khỏi động từ.
+- it, it can || Chủ ngữ "The kettledrum" bị lặp lại bằng "it".
+E "The kettledrum, unlike..., can be tuned".
+#BOU H
+P The island's only doctor, a woman named Ana ______ two bicycles, a small boat, and a mule that had to be told in advance if a patient lived uphill.
++ Ferreira, kept
+- Ferreira kept || Phần chèn mở bằng phẩy sau "doctor" nên phải có phẩy đóng.
+- Ferreira; kept || Chấm phẩy tách chủ ngữ khỏi động từ.
+- Ferreira, who kept || "who kept" làm câu mất động từ chính cho "The island's only doctor".
+E "The island's only doctor, a woman named Ana Ferreira, kept...".
+#FSS M
+P The number of visitors who ask to be shown the smallest of the painter's three portraits of her brothers ______ every year, although it hangs in a corner next to the coats.
++ rises
+- rise || Chủ ngữ là "The number", số ít.
+- rising || Không phải động từ chia thì.
+- have risen || "have" số nhiều, sai với "The number".
+E "The number of..." + động từ số ít: rises. (Khác với "A number of...".)
+#FSS H
+P The two men had been friends since school. If the note of apology had reached the inn even an hour earlier than it did, the duel ______.
++ would never have been fought
+- had never been fought || Mệnh đề chính của câu điều kiện loại 3 cần "would have".
+- will never be fought || Chuyện đã xảy ra trong quá khứ.
+- was never fought || Trái với sự thật: cuộc đấu đã diễn ra.
+E "If ... had reached" (trái với quá khứ) → "would never have been fought".
+#FSS H
+P Unable to read the script in which the old book was written, ______ Every line of his copy is in the right place, and three of the pages are upside down.
++ the monk copied it as if it were a set of drawings.
+- the book was copied by the monk as if it were a set of drawings. || Thành ra cuốn sách không biết đọc.
+- the monk's copy was made as if from a set of drawings. || Người không đọc được là nhà sư, không phải bản chép.
+- it was copied by the monk as if it were a set of drawings. || "it" là cuốn sách, không phải người không biết đọc.
+E "Unable to read..." phải bổ nghĩa cho người: the monk.
+#TRA M
+P Through a small telescope, the rings of Saturn look as smooth and solid as the brim of a hat. ______ they turn out to be made of countless pieces of ice, some as small as a grain of sugar and some as large as a house, each of them going around the planet on its own.
++ Seen from close by, however,
+- For the same reason, || Câu sau trái với vẻ ngoài, không cùng lý do.
+- In addition to this, || Không bổ sung mà lật lại điều vừa nói.
+- Not long afterward, || Không kể theo thời gian.
+E Nhìn qua kính nhỏ: liền khối. Nhìn gần: vô số mảnh băng.
+#TRA H
+P A mango tree that has borne a heavy crop has used up most of what it had stored, and it will bear very little the next year. The year after that, having rested, it will bear heavily again. ______ a farmer who is looking at the best harvest of his life has good reason to be careful with the money.
++ Accordingly,
+- Nevertheless, || Câu sau là hệ quả của quy luật ấy, không trái với nó.
+- By comparison, || Không so sánh hai thứ.
+- In the meantime, || Không nói việc diễn ra trong lúc chờ.
+E Được mùa → năm sau thất thu → nên phải dè dặt với tiền: hệ quả, Accordingly.
+#TRA H
+P Speed bumps are cheap, they never sleep, and there are fewer accidents on the streets where they have been built. ______ they slow down everybody, and that includes the ambulance. One city worked out that every bump added about ten seconds to the journey, and that there were fourteen of them between the hospital and the school.
++ At the same time,
+- As a consequence, || Làm chậm xe cứu thương không phải hệ quả của việc ít tai nạn.
+- To put it another way, || Đây là mặt hại, không phải nói lại mặt lợi.
+- In much the same way, || Mặt lợi và mặt hại không giống nhau.
+E Kể lợi rồi kể hại: At the same time ở đây nghĩa là "nhưng đồng thời".
+#SYN M
+N Maria Mitchell worked as a librarian on the island of Nantucket.
+N At night, she studied the sky with a telescope from the roof of a bank.
+N On October 1, 1847, she discovered a comet that nobody had recorded before.
+N The king of Denmark had promised a gold medal to anyone who discovered a comet with a telescope.
+N Mitchell later became a professor of astronomy at Vassar College.
+Q The student wants to explain why Mitchell received a medal from a king. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The king of Denmark had promised a gold medal to anyone who discovered a comet with a telescope, and Mitchell did so in 1847.
+- Mitchell, who studied the sky from the roof of a bank, discovered a comet in 1847 that nobody had recorded before. || Nói bà phát hiện sao chổi nhưng không giải thích vì sao có huy chương của vua.
+- The king of Denmark gave a gold medal to Mitchell, who worked as a librarian and later became a professor of astronomy. || Có huy chương nhưng không nói vì sao.
+- Mitchell became a professor of astronomy at Vassar College after she had worked as a librarian on the island of Nantucket. || Không nhắc tới huy chương.
+E Hai ý ghép lại: lời hứa của vua + việc bà làm đúng điều ấy.
+#SYN H
+N A water clock measures time by the steady dripping of water from a vessel.
+N The dripping becomes uneven when the vessel is rocked, and it stops when the water freezes.
+N An hourglass measures time by the falling of sand from one glass bulb into another.
+N Its sand runs at nearly the same rate even when it is rocked, and it cannot freeze.
+N An hourglass has to be turned over by hand each time it runs out.
+Q The student wants to explain why sailors preferred the hourglass while acknowledging a drawback. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Though it had to be turned over by hand each time it ran out, an hourglass kept steady time on a rocking ship and could not freeze, as a water clock could.
+- Though it could not freeze, an hourglass had to be turned over by hand each time it ran out, unlike a water clock, which dripped steadily from a vessel. || Trọng tâm thành ra chê đồng hồ cát, và quên chuyện tàu lắc.
+- A water clock measures time by the dripping of water, whereas an hourglass measures it by the falling of sand from one glass bulb into another. || Chỉ nói hai cách đo khác nhau.
+- An hourglass was better than a water clock at sea, since its sand ran at nearly the same rate when it was rocked and could not freeze. || Có lý do nhưng thiếu điểm bất lợi.
+E Cần CẢ lý do (tàu lắc, trời lạnh) và điểm bất lợi (phải lật bằng tay).

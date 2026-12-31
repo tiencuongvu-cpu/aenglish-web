@@ -1,0 +1,215 @@
+#WIC H
+P Publishers of maps have been known to put in a street that does not exist. It is short, it leads nowhere that matters, and it has a name that nobody will miss. If the same street appears one day on a rival's map, the publisher can go to court. It could not have done so over the real ones. The shape of a city is a fact, and a fact belongs to whoever takes the trouble to look at it. Out of ten thousand streets, all of them drawn with care, only the lie is ______.
++ proprietary
+- conspicuous || Con phố giả được chọn để không ai để ý.
+- negligible || Nó nhỏ, nhưng lại là thứ quan trọng nhất trước tòa.
+- plausible || Phố thật thì càng hợp lý; điều riêng của phố giả là nó có chủ.
+E Phố thật là sự thật, không ai sở hữu; chỉ thứ bịa ra mới là của riêng nhà xuất bản: proprietary.
+#WIC X
+P Visitors to the new library are told that it is an honest building. Nothing has been covered up: the pipes run across the ceiling, the bolts can be counted, and the concrete still shows the grain of the boards into which it was poured. It is handsome, and one would like to believe it. But the pipes have been painted in four colors by a consultant, two of them are connected to nothing, and the boards were chosen for their grain. This is candor that has been to drama school. It is not exactly false, but it is ______.
++ staged
+- grudging || Tòa nhà phô bày rất nhiệt tình, không miễn cưỡng.
+- unadorned || Ống sơn bốn màu, có ống không nối vào đâu: không hề mộc mạc.
+- naive || Mọi thứ đều được tính toán kỹ.
+E "candor that has been to drama school": vẻ thật thà được dàn dựng, staged.
+#WIC X
+P Historians of the family once noticed how little parents of the seventeenth century wrote when a child died. One man gives half a page to the price of hay and, beneath it, a single line: "Buried Anne today. Rain." Some scholars concluded that when so many children died, parents did not allow themselves to care very much. But people are also silent about what they cannot bear to look at, and a line may be short because the hand has stopped. The brevity of the entry is a fact. As evidence of what the father felt, it is ______.
++ equivocal
+- fabricated || "The brevity of the entry is a fact": không ai bịa ra.
+- damning || Cách hiểu thứ hai cho thấy không thể kết tội ông vô tâm.
+- redundant || Không có bằng chứng nào khác nói cùng điều đó.
+E Một dòng ngắn có thể là vô tâm, cũng có thể là quá đau: bằng chứng hiểu được hai cách, equivocal.
+#WIC X
+P Those who defend the old law point out that nobody has been charged under it for eleven years, and they ask what harm it can be doing. The argument would be a good one if laws worked only in courtrooms. An editor who knows that a certain kind of article may send her to prison does not publish it and wait to see. She finds something else to print. A law of this kind that is often used is a law that is failing. That this one has gathered dust for eleven years may be the best proof that we have of its ______.
++ potency
+- leniency || Hình phạt là tù giam; ít dùng không có nghĩa là nhẹ.
+- obsolescence || Đó là ý của người BÊNH luật: lâu không dùng nên vô hại.
+- ambiguity || Người biên tập biết rõ điều gì bị cấm.
+E Không ai bị buộc tội vì không ai dám vi phạm: luật có hiệu lực mạnh, potency.
+#WIC X
+P The chemist's memoir is a modest book. The word "luck" occurs in it, by one reviewer's count, sixty-one times. It was luck that the flask had been left by the window; it was luck that she happened to look at it again. The reader who keeps an eye on the calendar will notice that this piece of luck took place at four in the morning, on the third Sunday in a row that she had spent in the laboratory, and that she had written down the temperature of that window every hour since Friday. She tells the story against herself, and the story quietly ______ her.
++ contradicts
+- humiliates || Câu chuyện làm bà đáng phục hơn, không bẽ mặt.
+- entertains || Không nói bà thấy vui; vấn đề là chi tiết trái với lời bà.
+- condemns || Chi tiết không buộc tội bà; chúng cho thấy bà đã làm việc rất kỹ.
+E Bà bảo là may, chi tiết lại cho thấy công sức: câu chuyện nói ngược lời bà.
+#TSP X
+P The following text is from an 1857 speech by Frederick Douglass. If there is no struggle there is no progress. Those who profess to favor freedom and yet deprecate agitation are men who want crops without plowing up the ground; they want rain without thunder and lightning. They want the ocean without the awful roar of its many waters. ("Deprecate" means "express disapproval of.")
+Q Which choice best describes the overall structure of the text?
++ It states a principle and then uses a series of comparisons to show the inconsistency of those who do not accept it.
+- It states a principle and then uses a series of comparisons to show how those who do not accept it might be persuaded. || Không có cách thuyết phục nào; ông vạch ra chỗ vô lý của họ.
+- It describes a series of natural events and then draws from them a principle that applies to human life. || Nguyên tắc đứng ĐẦU, không phải rút ra ở cuối.
+- It describes the demands of a group of people and then concedes that some of them are reasonable. || Không có sự nhượng bộ nào.
+E Câu 1 là nguyên tắc; các câu sau là so sánh (mùa màng, mưa, biển) cho thấy muốn kết quả mà chê phương tiện là vô lý.
+#TSP X
+P The city of Königsberg had seven bridges, and it was a Sunday amusement to look for a walk that would cross each of them exactly once. Nobody had found one, and nobody could say why. In 1736, the mathematician Leonhard Euler took up the question by throwing nearly all of it away: the streets, the distances, the river, the shape of the island. **What remained was four points and the seven lines that joined them.** It was then easy to show that there was no such walk, an answer that disappointed a few people for one Sunday. The four points and seven lines have been of use ever since, to those who plan the routes of trucks, of electricity, and of messages.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It describes the product of a simplification that proved more valuable than the answer to which it led.
+- It describes the obstacle that had prevented people from finding a walk that would cross each bridge once. || Lý do là không tồn tại lối đi ấy; bốn điểm, bảy đường là cách NHÌN bài toán.
+- It describes a drawing that Euler made in order to help people in the city to find their way more easily. || Bản rút gọn bỏ cả đường phố và khoảng cách, không giúp ai tìm đường.
+- It describes the details that Euler had overlooked when he first took up the question. || Ông bỏ chúng có chủ ý: "by throwing nearly all of it away".
+E Bỏ hết chi tiết → còn 4 điểm, 7 đường → đáp án chỉ đáng một Chủ nhật, còn cách rút gọn ấy hữu ích tới nay.
+#CTC X
+P1 When you give money away, do the arithmetic. The sum that repairs the roof of your local museum might have saved forty lives in another country. However warm it makes you feel, to give it to the museum is simply a mistake.
+P2 I have no quarrel with the arithmetic. But I have spent my life asking people for money, and I have noticed that those who now give generously to strangers nearly all began with something down the road: a team, a choir, a roof. Tell them that this first gift was a mistake, and you will not get the second. A ladder on which only the top step is any use is not a good ladder.
+Q Based on the texts, how would the author of Text 2 most likely characterize the advice in Text 1?
++ As sound in its calculations but likely to discourage the habit on which the giving that it recommends depends
+- As sound in its calculations but too demanding to be followed by people who already give generously to strangers || Người ấy lo cho người MỚI bắt đầu cho, không phải người đã cho nhiều.
+- As mistaken in its calculations, because gifts to museums and choirs do as much good as gifts to other countries || "I have no quarrel with the arithmetic".
+- As mistaken in its calculations, because it overlooks the pleasure that people take in giving to something nearby || Text 1 đã nhắc tới cảm giác ấm lòng, và Text 2 không cãi phép tính.
+E Chấp nhận phép tính; nhưng người ta học cho từ món quà gần nhà, gọi nó là sai thì sẽ không có món thứ hai.
+#CID X
+P The following text is from Thomas Hardy's 1900 poem "The Darkling Thrush." On a bleak winter evening, the speaker hears a bird begin to sing. "So little cause for carolings / Of such ecstatic sound / Was written on terrestrial things / Afar or nigh around, / That I could think there trembled through / His happy good-night air / Some blessed Hope, whereof he knew / And I was unaware."
+Q Based on the text, what does the speaker suggest about the bird's song?
++ It is so out of keeping with the scene that the bird might know of a hope that the speaker does not.
+- It is so out of keeping with the scene that the speaker suspects the bird of being unaware of the winter. || Chính người nói mới "unaware", còn con chim "knew".
+- It is so joyful that the speaker has begun to share the hope that he hears in it. || "And I was unaware": ông không cảm được hy vọng ấy.
+- It is so joyful that the speaker now notices signs of hope in the land around him. || "So little cause... Afar or nigh around": quanh ông không có gì đáng vui.
+E Cảnh vật không có lý do gì để hót vui → có lẽ chim biết một niềm hy vọng mà ông không biết.
+#CID X
+P In 1931, an editor at a dictionary company filled in a card to say that "D or d" could stand for "density." The card was put in the wrong box, and three years later the great new dictionary told its readers that there was a word "dord" and that it meant density. It passed between "Dorcopsis" and "doré" without remark. Physicists and students owned the book, and none of them wrote to complain. In 1939, an editor who was looking for something else noticed that one entry had no origin. Every other word had come from somewhere. "Dord" was not found out by those who might have known that it was wrong; it was found out by a man who knew what an entry ought to look like.
+Q Which choice best states the main idea of the text?
++ A mistake in a dictionary was detected not through knowledge of its subject but through attention to the form that entries take.
+- A mistake in a dictionary went unnoticed for years because the word was one that physicists and students seldom had to look up. || Đoạn không đưa ra lý do ấy; chỉ nói không ai viết thư.
+- A mistake in a dictionary was made because an editor did not know that a letter could be used to stand for a word. || Người ấy biết rõ; tấm thẻ chỉ bị bỏ nhầm hộp.
+- A mistake in a dictionary shows that readers should not rely on books whose editors are not experts in every subject. || Kết luận khái quát quá, đoạn không khuyên như vậy.
+E Người đọc am hiểu không phát hiện; người biên tập phát hiện vì mục từ thiếu phần nguồn gốc.
+#COT X
+P In a tone language, the same syllable may mean different things when it is said on a high note and on a low one. Such languages are rare in dry parts of the world. Some linguists claim that this is no accident: dry air stiffens the vocal cords, which makes it harder to hold a note exactly, so that languages that rely on exact notes do not last there.
+Q Which finding, if true, would most directly support the reason that these linguists give?
++ Speakers who had breathed dry air for fifteen minutes missed the notes at which they were aiming by more than they did after they had breathed moist air.
+- Speakers of tone languages who were given a test of musical hearing did better on it, on average, than speakers of languages without tones. || Nói về tai nghe, không về không khí khô.
+- Most of the tone languages in moist parts of the world belong to a few large families that spread there from two or three early centers. || Đây là lời giải thích KHÁC (lịch sử lan truyền), làm yếu nhận định.
+- Several tone languages that are spoken in moist parts of the world have fewer tones today than they had a thousand years ago. || Mất thanh ngay ở vùng ẩm thì không ủng hộ lý do khô.
+E "the reason that these linguists give" = không khí khô làm khó giữ đúng nốt: cần thí nghiệm khô so với ẩm đo độ lệch nốt.
+#COT X
+P "Ode to the West Wind" is an 1820 poem by Percy Bysshe Shelley. A student claims that the speaker hopes that his writing, though it may seem spent, can still stir other people.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Scatter, as from an unextinguish'd hearth / Ashes and sparks, my words among mankind!"
+- "O wild West Wind, thou breath of Autumn's being, / Thou, from whose unseen presence the leaves dead / Are driven, like ghosts from an enchanter fleeing" || Tả gió cuốn lá chết, không nói tới lời thơ.
+- "Oh, lift me as a wave, a leaf, a cloud! / I fall upon the thorns of life! I bleed!" || Nói nỗi đau của người nói, không nói tới tác phẩm hay người đọc.
+- "Wild Spirit, which art moving everywhere; / Destroyer and preserver; hear, oh hear!" || Lời gọi ngọn gió.
+E "Ashes" = có vẻ đã tàn; "sparks" từ bếp "unextinguish'd" = vẫn nhóm lửa được; "my words among mankind" = lời thơ tới mọi người.
+#COQ X
+T Price of a Movie Ticket and Average Pay in One City
+R Year|Ticket (dollars)|Average pay (dollars per hour)
+R 1980|3|6
+R 2000|6|15
+R 2020|10|30
+P Residents complained that the owner of the city's oldest movie theater had grown greedy, since a ticket in 2020 cost more than three times what it had cost in 1980. The owner did not deny it. She asked them to put away the price list and to look at the clock instead. What a ticket really costs, she argued, is the time that a person must work in order to buy it, and measured in this way her tickets had become cheaper, for ______
+Q Which choice most effectively uses data from the table to complete the owner's argument?
++ a person with average pay had to work for half an hour to buy one in 1980 but for only twenty minutes in 2020.
+- a person with average pay earned 6 dollars an hour in 1980 but earned five times as much, 30 dollars, in 2020. || Đúng, nhưng chưa nói gì về vé, nên chưa đo vé bằng thời gian.
+- the price of one rose by 3 dollars between 1980 and 2000 and by only 4 dollars between 2000 and 2020. || Vẫn nhìn bảng giá, và 4 còn lớn hơn 3.
+- a person with average pay had 3 dollars left after buying one with an hour's pay in 1980 but had 20 dollars left in 2020. || Đúng số nhưng đo bằng tiền còn lại, không đo bằng thời gian phải làm.
+E 1980: 3 ÷ 6 = nửa giờ. 2020: 10 ÷ 30 = một phần ba giờ = 20 phút.
+#INF X
+P Potters often leave fingerprints in wet clay, and the ridges in a man's print are, on average, a little wider than those in a woman's. In one canyon in the American Southwest, it was long taken for granted that pottery had been the work of women, who had taught it to their daughters. Archaeologists measured the prints on nearly a thousand pieces. On the oldest, the ridges were narrow, as expected. On pieces from the following century, when jars were being made in far greater numbers and were being carried to towns a hundred kilometers away, about half of the prints had wide ridges. It would seem that the making of pottery ______
+Q Which choice most logically completes the text?
++ was taken up by men as well when there came to be a large demand for it.
+- had been the work of men from the beginning, though women carried the jars to other towns. || Mảnh cổ nhất có vân hẹp, "as expected": là của phụ nữ.
+- passed from women to men when jars began to be carried to other towns. || "about half": phụ nữ vẫn làm một nửa.
+- was so hard when jars were made in great numbers that women's fingers grew wider. || Không giải thích vì sao chỉ một nửa số vân rộng ra.
+E Trước: toàn vân hẹp. Khi nhu cầu tăng: nửa hẹp, nửa rộng. Vậy nam giới THAM GIA cùng, không thay thế.
+#INF X
+P Certain regions are famous for the number of their people who live to be more than a hundred and ten, and doctors have gone there to study the diet. A researcher tried a different approach. He looked at when each region had begun to issue birth certificates. In the United States, the number of people who were said to have reached that age fell by more than two-thirds in the years after a state began to issue them. The food had not changed, nor had the climate. He suggested that before the doctors asked what these people ate, they should consider the possibility that many of them ______
+Q Which choice most logically completes the text?
++ were not as old as they were said to be.
+- had moved to those regions late in life. || Chuyển nhà không làm con số giảm khi có giấy khai sinh.
+- had not told the doctors the truth about their diet. || Vấn đề là tuổi, không phải thức ăn.
+- would have lived even longer with a birth certificate. || Hiểu ngược: giấy tờ làm số NGƯỜI ĐƯỢC GHI NHẬN giảm.
+E Có giấy khai sinh thì số cụ "trên 110 tuổi" giảm hai phần ba: nhiều cụ thật ra không già đến thế.
+#BOU H
+P Everything that the expedition would need—rope, lamps, a cook, and at least one person who could read the ______ to be on the dock by dawn, and at dawn there was nothing on the dock but the cook.
++ map—had
+- map, had || Phần chèn mở bằng gạch ngang thì phải đóng bằng gạch ngang.
+- map had || Thiếu dấu đóng danh sách chèn.
+- map; had || Chấm phẩy tách chủ ngữ "Everything" khỏi động từ "had".
+E "Everything that the expedition would need—...—had to be on the dock".
+#BOU X
+P What he could not explain, and what nobody who has read the letter has been able to explain ______ why a man with no children should have signed it "your loving father."
++ since, is
+- since is || Phần chèn mở bằng phẩy sau "explain" nên phải có phẩy đóng.
+- since; is || Chấm phẩy tách chủ ngữ khỏi động từ.
+- since, it is || Chủ ngữ "What he could not explain" bị lặp lại bằng "it".
+E "What he could not explain, and what nobody... since, is why...": hai dấu phẩy ôm phần chèn.
+#BOU X
+P There were three things, the old captain used ______ a ship could not do without: a good cook, a dry deck, and a reason to come home.
++ to say, that
+- to say that || Phần chèn mở bằng phẩy sau "things" nên phải có phẩy đóng sau "say".
+- to say: that || Dấu hai chấm cắt "things" khỏi mệnh đề "that a ship could not do without".
+- to say; that || Phần sau chấm phẩy không phải mệnh đề độc lập.
+E Bỏ phần chèn: "There were three things that a ship could not do without". Phần chèn "the old captain used to say" cần hai dấu phẩy.
+#BOU X
+P The violin that the collector had bought for the price of a house was never played ______ above the kitchen stove, where one winter did to it what two centuries had not.
++ again but hung
+- again; but hung || Sau chấm phẩy phải là mệnh đề độc lập, "but hung..." thì không có chủ ngữ.
+- again but, hung || Không đặt dấu phẩy sau "but".
+- again. But hung || "But hung above the kitchen stove..." là mảnh câu, thiếu chủ ngữ.
+E Một chủ ngữ "The violin", hai động từ "was never played... but hung": nối trực tiếp.
+#FSS H
+P Inside the old piano, wrapped in a page of a newspaper that no longer exists, ______ a recipe for plum cake and two tickets to a concert that had been canceled on the night when the war began.
++ were
+- was || Chủ ngữ đứng sau là "a recipe... AND two tickets", số nhiều.
+- being || Không phải động từ chia thì.
+- has been || Số ít, sai với chủ ngữ ghép.
+E Câu đảo: "a recipe for plum cake and two tickets ... were inside the old piano".
+#FSS X
+P Had the captain ______ the second message before he turned north, the two ships would have met by noon, and the one that was sinking would have been found.
++ received
+- receive || "Had" + quá khứ phân từ, không dùng nguyên mẫu.
+- been receiving || Hành động nhận tin là một lần, không kéo dài.
+- to receive || "Had the captain to receive" không phải câu điều kiện.
+E Đảo ngữ của "If the captain had received..., the ships would have met".
+#FSS X
+P Like those of many composers who wrote for the stage, ______ The few that mention music at all were written to a copyist who had lost the second act.
++ Ferrand's letters are mostly about money.
+- Ferrand wrote letters that are mostly about money. || "those" (= letters) lại bị so với một con người.
+- the subject of Ferrand's letters is mostly money. || "those" bị so với "the subject".
+- money is mostly what Ferrand's letters are about. || "those" bị so với "money".
+E "Like those of many composers" = giống những LÁ THƯ của họ, nên chủ ngữ phải là "Ferrand's letters".
+#TRA X
+P About one person in ten is left-handed, but among the best boxers and fencers the figure is far higher. The usual explanation is that everybody practices against right-handed opponents, so that a left-handed one comes as a surprise. ______ in swimming and in darts, where there is nobody in front of the player to be surprised, left-handed people are no more common among the best than they are in the street.
++ As this would lead one to expect,
+- Contrary to what this suggests, || Kết quả KHỚP với lời giải thích: không có đối thủ thì không có lợi thế.
+- Until quite recently, || Không có mốc thời gian nào; câu sau nói về hiện tại.
+- To give a simpler example, || Đây không phải ví dụ về người thuận tay trái có lợi thế.
+E Lợi thế đến từ sự bất ngờ → môn không có đối thủ trước mặt thì hết lợi thế: đúng như dự đoán.
+#TRA X
+P The moon is never so large as when it has just risen behind the houses. ______ a coin that is held at arm's length will cover it there exactly as well as it does when the moon is overhead, and photographs show the same small disk in both places. What needs to be explained, then, is not anything that happens in the sky.
++ Or so it seems:
+- There is a simple reason: || Câu sau không nêu lý do trăng to mà cho thấy trăng không hề to hơn.
+- It is then nearest to us: || Đồng xu che vừa như nhau, vậy kích thước không đổi.
+- In winter it is larger still: || Câu sau không nói gì tới mùa đông.
+E Nhìn thì to, đo thì bằng nhau: Or so it seems, và lời giải nằm ở mắt người chứ không ở bầu trời.
+#TRA X
+P One would think that the more a prize is worth, the better the work that it will buy. In many experiments, that is what happens: people who are offered more will peel more potatoes. But when the task is a puzzle that has to be looked at in a new way, those who are offered the most take the longest to solve it, as if the money were standing in the light. ______ a rule that is sensible in the kitchen of a hotel may be a mistake in its design office.
++ It depends on the work, in short, and
+- It makes little difference what the work is, and || Trái hẳn: khoai tây và câu đố cho kết quả ngược nhau.
+- It is the size of the prize, then, that decides, and || Cùng phần thưởng lớn mà kết quả khác nhau tùy loại việc.
+- It has yet to be tested, however, whether || Các thí nghiệm đã được kể ngay phía trên.
+E Gọt khoai: thưởng nhiều thì tốt. Câu đố: thưởng nhiều thì tệ. Tóm lại: tùy loại việc.
+#SYN X
+N Vertical farms grow lettuce indoors on shelves, under electric lights.
+N They use about 95 percent less water than fields do.
+N Lettuce from fields is often carried thousands of kilometers by truck.
+N When a vertical farm's electricity comes from coal, its lettuce causes more emissions than lettuce that is grown in fields and carried by truck.
+N When the electricity comes from wind, its lettuce causes less.
+Q The student wants to argue that vertical farms are not always the better choice for the climate, while conceding an advantage that does not depend on the source of their electricity. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Vertical farms always save a great deal of water, but when their electricity comes from coal, their lettuce causes more emissions than lettuce that is trucked from distant fields.
+- Vertical farms cause less in the way of emissions than distant fields when their electricity comes from wind, but they cause more when it comes from coal. || Lợi thế nêu ra ở đây LẠI phụ thuộc nguồn điện.
+- Vertical farms use about 95 percent less water than fields do, and their lettuce does not have to be carried thousands of kilometers by truck. || Chỉ có ưu điểm, thiếu lập luận "không phải lúc nào cũng tốt hơn".
+- Vertical farms need electric lights, whereas fields do not, so lettuce that is grown in fields causes fewer emissions even when it is carried by truck. || Sai khi điện từ gió, và không có nhượng bộ nào.
+E Ưu điểm không phụ thuộc nguồn điện = tiết kiệm nước; điểm yếu cho khí hậu = khi dùng điện than.
+#SYN X
+N A town has two libraries, one on Hill Road and one in the center.
+N The library on Hill Road lent 1,000 books in May and 1,400 in June.
+N The library in the center lent 20,000 books in May and 22,000 in June.
+N Both had started to open on Sundays at the beginning of June.
+N A newspaper reported that opening on Sundays had "worked four times as well on Hill Road."
+Q The student wants to challenge the newspaper's conclusion. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Though lending grew by 40 percent on Hill Road and by only 10 percent in the center, the center lent 2,000 more books in June than in May, five times the increase on Hill Road.
+- Though both libraries had started to open on Sundays at the beginning of June, lending grew by 40 percent on Hill Road and by only 10 percent in the center. || Đây chính là phép tính của tờ báo.
+- Though the library on Hill Road lent 400 more books in June than it had lent in May, it still lent far fewer than the 22,000 that were lent in the center. || So tổng số sách, không so phần TĂNG THÊM, nên không bác được kết luận.
+- Though the library in the center lent 20,000 books in May, twenty times as many as the library on Hill Road, it had not been open on Sundays during that month. || Cả hai đều chưa mở Chủ nhật vào tháng Năm; không nói tới kết quả.
+E Báo so phần trăm (40 với 10). Phản bác bằng số tuyệt đối: 2.000 cuốn tăng thêm so với 400, gấp năm lần.

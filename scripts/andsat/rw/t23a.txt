@@ -1,0 +1,216 @@
+#WIC E
+P A porcupine cannot throw its quills, though people have said so for centuries. The quills are loose, and they come out at a touch. A dog that bites a porcupine goes home with a nose full of them, and the dog's owner, who saw only the end of the meeting, is ready to believe the old story. But the porcupine did not attack anyone. It simply turned its back and ______.
++ waited
+- aimed || Nhím không bắn được lông nên không "ngắm".
+- charged || "did not attack anyone": nó không lao tới.
+- fled || Nếu nó bỏ chạy thì chó đã không cắn trúng.
+E "did not attack anyone. It simply turned its back": nó chỉ đứng yên chờ, chính con chó tự chuốc lấy.
+#WIC E
+P In 1879, a French mailman named Ferdinand Cheval tripped over a stone. He liked its shape, and he put it in his pocket. The next day he picked up another. He walked thirty kilometers a day to deliver the mail, and he carried home stones from every trip, first in his pockets, then in a basket, and at last in a wheelbarrow. At night he built. His neighbors laughed, but Cheval was ______. Thirty-three years later, there was a palace in his garden.
++ patient
+- lonely || Đoạn không nói về nỗi cô đơn.
+- careless || Vấp hòn đá chỉ là khởi đầu; nhặt đá suốt 33 năm thì không phải cẩu thả.
+- wealthy || Ông là người đưa thư, tự đi nhặt đá.
+E Mỗi ngày vài hòn đá, suốt 33 năm: kiên nhẫn, patient.
+#WIC M
+P A house made of snow sounds like a cold place to sleep. But snow is full of air, and air that cannot move is one of the best things for keeping heat where it is. With a small lamp and three or four people inside, the air in a snow house can stay above freezing while it is forty degrees below zero outside. The snow does not warm the people. The people warm the house, and the snow ______ what they give it.
++ preserves
+- doubles || Tuyết không tạo thêm nhiệt.
+- replaces || Nhiệt vẫn là nhiệt của người, không bị thay.
+- refuses || Ngược lại: tuyết giữ nhiệt lại.
+E "keeping heat where it is": tuyết giữ lại hơi ấm, preserves.
+#WIC M
+P László Bíró, who edited a newspaper in Budapest, envied his printers. Their ink dried at once, while the ink in his pen ran all over his fingers. He tried putting printer's ink in his pen, but it was too thick to flow. With his brother, a chemist, he at last fitted a tiny ball into the tip of a pen, so that it rolled the ink onto the paper as it turned. The right ink had existed for years. What had been ______ was a way to write with it.
++ lacking
+- obvious || Nếu đã rõ ràng thì Bíró không phải loay hoay.
+- expensive || Đoạn không nói tới giá.
+- forgotten || Chưa từng có cách ấy nên không thể bị quên.
+E Mực đã có, cái CHƯA có là cách viết bằng loại mực ấy: lacking.
+#WIC H
+P We think of laughter as what happens when something is funny. Robert Provine, a psychologist, sent his students out to write down what people had said just before somebody laughed. Very little of it was funny. People laughed at "I'll see you later" and "Are you sure?" They hardly ever laughed when they were by themselves, and the person who was speaking laughed more often than the person who was listening. Laughter, he concluded, is less a judgment about jokes than a ______ signal, like a nod or a wave.
++ social
+- critical || "less a judgment": không phải lời phê bình.
+- deliberate || Đoạn không bàn chuyện cố ý hay không.
+- private || Ngược lại: người ta hầu như không cười khi ở một mình.
+E Người ta cười khi có người khác, "like a nod or a wave": tín hiệu giao tiếp, social.
+#TSP M
+P The following text is from Charles Dickens's 1850 novel David Copperfield. Whether I shall turn out to be the hero of my own life, or whether that station will be held by anybody else, these pages must show. To begin my life with the beginning of my life, I record that I was born (as I have been informed and believe) on a Friday, at twelve o'clock at night. It was remarked that the clock began to strike, and I began to cry, simultaneously.
+Q Which choice best states the main purpose of the text?
++ To introduce a narrator who is about to tell the story of his life from its start
+- To explain why a narrator believes that he will be the hero of his own life || Anh nói chưa biết: "Whether... or whether...".
+- To show that a narrator remembers clearly the hour at which he was born || "as I have been informed": anh nghe kể lại.
+- To suggest that a narrator has been unhappy ever since the day of his birth || Tiếng khóc chỉ là của trẻ mới sinh.
+E "To begin my life with the beginning of my life, I record...": người kể tự giới thiệu và bắt đầu câu chuyện đời mình.
+#TSP M
+P The oldest vending machine that we know of sold holy water. Hero of Alexandria described it nearly two thousand years ago. A coin fell onto a small plate, the plate tipped, and water ran out until the coin slid off. **Visitors to the temple, it seems, had been taking more water than they paid for.** The machine gave everyone the same amount. Little has changed since then. The machine that sells us chocolate is polite to everybody, but it does not hand over anything until it has seen the money.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It gives a likely reason for which a device was made.
+- It explains how the parts of a device worked together. || Việc này do câu đứng trước làm (đồng xu, cái đĩa).
+- It shows that a device was not as fair as it seemed to be. || Máy cho ai cũng như nhau.
+- It gives an example of a modern device that works like an old one. || Máy bán sô-cô-la xuất hiện ở cuối đoạn.
+E Khách lấy quá phần đã trả, nên mới cần cái máy "gave everyone the same amount": đó là lý do làm ra nó.
+#CTC M
+P1 A shop should have one long line that leads to all of its counters. Nobody is served before a person who came earlier, and nobody is stuck behind a slow customer. It is the fairest way to wait, and shoppers will be happier for it.
+P2 Last spring, our supermarket changed from eight short lines to a single long one. It moved quickly, and nobody was served out of turn. But every evening I watched people come in, look at the length of it, and go out again.
+Q Based on the texts, how would the author of Text 2 most likely respond to Text 1?
++ By agreeing that one long line is fair but adding that the sight of it can drive shoppers away
+- By arguing that shoppers in a single long line are often served out of turn || "nobody was served out of turn".
+- By claiming that a single long line moves more slowly than eight short ones do || "It moved quickly".
+- By agreeing that shoppers will be happier with one long line than with several short ones || Nhiều người nhìn thấy hàng dài liền bỏ đi.
+E Text 2 công nhận hàng nhanh và công bằng ("nobody was served out of turn"), "But" người ta nhìn thấy dài là bỏ về.
+#CID E
+P The following text is from Jack London's 1906 novel White Fang. Dark spruce forest frowned on either side the frozen waterway. The trees had been stripped by a recent wind of their white covering of frost, and they seemed to lean towards each other, black and ominous, in the fading light. A vast silence reigned over the land.
+Q According to the text, what is true of the trees?
++ They look dark because the wind has blown the frost from them.
+- They are covered in frost that shines in the last of the light. || Lớp sương đã bị gió thổi đi: "stripped".
+- They are making a loud noise as they lean in the wind. || "A vast silence reigned".
+- They have fallen across the river and stopped the water. || Cây đứng hai bên bờ, sông thì đóng băng.
+E "stripped by a recent wind of their white covering of frost" nên chúng "black and ominous".
+#CID M
+P In films, quicksand swallows people whole. In life, it cannot. Quicksand is ordinary sand with so much water in it that the grains no longer hold one another up. A person who steps into it will sink to about the waist and then stop, because the human body is lighter than the mixture around it. That does not make it safe. The sand packs tightly around the legs, and to pull a foot straight out takes as much force as it takes to lift a car. People have died in quicksand by the sea, not because they went under the sand, but because they were still there when the tide came in.
+Q Which choice best states the main idea of the text?
++ Quicksand is dangerous because it holds people in place and not because it swallows them.
+- Quicksand is not as dangerous as films suggest, since the human body is too light to sink into it at all. || Người vẫn lún tới thắt lưng, và "That does not make it safe".
+- Quicksand is found mostly by the sea, where the tide mixes sand with a large amount of water. || Đoạn không nói nó thường ở đâu.
+- Quicksand can be escaped easily by a person who is strong enough to pull a foot straight out. || Lực ấy bằng lực nhấc một chiếc ô tô.
+E Không nuốt chửng được, nhưng giữ chặt chân cho tới khi thủy triều lên.
+#COT M
+P Seeing somebody yawn can make a person yawn too. Psychologist Ines Carvalho claims that yawns spread more easily between people who are close to each other than between strangers.
+Q Which finding, if true, would most directly support Carvalho's claim?
++ People who were shown videos of friends and of strangers yawned more often after a friend had yawned.
+- People who were shown videos of strangers yawned more often in the evening than they did in the morning. || So giờ trong ngày, không so thân với lạ.
+- People who had slept badly yawned more often than people who had slept well, whoever was with them. || Nói về thiếu ngủ, không về mức thân.
+- People who were shown videos of friends laughed more often than people who were shown videos of strangers. || Nói về cười, không phải ngáp.
+E Cần so BẠN với NGƯỜI LẠ và đo việc NGÁP theo: chỉ một câu có cả hai.
+#COT M
+P "Sea Fever" is a 1902 poem by John Masefield. A student claims that the speaker feels that he has no choice about returning to the sea.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "for the call of the running tide / Is a wild call and a clear call that may not be denied"
+- "And all I ask is a tall ship and a star to steer her by" || Nói điều anh muốn có, không phải điều không cưỡng được.
+- "And all I ask is a merry yarn from a laughing fellow-rover, / And quiet sleep and a sweet dream when the long trick's over." || Cũng là điều ước cho chuyến đi.
+- "And the wheel's kick and the wind's song and the white sail's shaking, / And a grey mist on the sea's face, and a grey dawn breaking." || Tả cảnh trên tàu.
+E "no choice" = "may not be denied": tiếng gọi không thể chối từ.
+#COQ M
+T Temperature of Three Playground Surfaces on a Summer Afternoon (in Degrees Celsius)
+G bar
+R Surface|In sun|In shade
+R Asphalt|61|37
+R Wood chips|52|35
+R Grass|38|28
+P A city has money to plant only twenty trees in its playgrounds, and everyone agrees that shade makes a surface cooler. The question is where the shade will do the most good. The city's gardener has measured three kinds of ground on a hot afternoon. She recommends that all twenty trees be planted beside the playgrounds that are covered with asphalt, since ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ shade lowers the temperature of asphalt by 24 degrees but lowers that of grass by only 10.
+- asphalt in the shade, at 37 degrees, is still warmer than wood chips in the shade, at 35 degrees. || So các mặt sân lúc đã có bóng, không cho thấy bóng mát giúp được bao nhiêu.
+- wood chips have a temperature of 52 degrees in the sun but of only 35 degrees in the shade. || Đúng nhưng nói về dăm gỗ, không phải nhựa đường.
+- grass is the coolest of the three surfaces both in the sun and in the shade. || Không nói gì tới nơi nên trồng cây.
+E "where the shade will do the most good" = nơi nhiệt độ GIẢM nhiều nhất: nhựa đường 61 − 37 = 24, cỏ 38 − 28 = 10.
+#INF M
+P Chili peppers burn the tongue, and one might think that the plant would do better if nobody minded eating them. Mice and other small mammals do mind. When they are given peppers that have been bred without the heat, they chew them up, seeds and all, and the seeds never grow. Birds cannot taste the heat at all. They swallow the peppers whole, and the seeds pass through them unharmed and are dropped far away. The heat, then, seems to help the plant by ______
+Q Which choice most logically completes the text?
++ keeping away the animals that would destroy its seeds.
+- teaching birds which of the peppers are ready to be eaten. || Chim không nếm được vị cay.
+- making its seeds too hard for a mouse to chew. || Chuột nhai được hạt; vị cay làm chúng tránh quả.
+- preventing any animal from eating its peppers. || Chim vẫn ăn, và nhờ vậy hạt được gieo.
+E Chuột phá hạt thì sợ cay, chim phát tán hạt thì không cảm thấy cay: vị cay đuổi đúng kẻ gây hại.
+#INF H
+P Guides in old castles like to explain why the spiral stairs turn to the right as they go up. A defender coming down, they say, had room to swing his sword, while an attacker coming up did not. One historian made a list of several hundred staircases. Some of the castles that had been attacked most often had stairs that turned to the left. Many stairs that turned to the right were in church towers and in houses that nobody had ever thought of defending. And no writer of the time says a word about swords. The guides' explanation, she concluded, ______
+Q Which choice most logically completes the text?
++ was more likely thought of by later visitors than by the builders.
+- was true of church towers but was not true of castles. || Nhà thờ không cần phòng thủ, càng không khớp với lý do ấy.
+- was kept secret by the builders so that attackers would not learn of it. || Không có bằng chứng nào về bí mật.
+- was correct only for the castles that had been attacked most often. || Chính những lâu đài ấy lại có cầu thang rẽ trái.
+E Ba bằng chứng đều nói người xây không nghĩ tới gươm: lời giải thích là do người đời sau nghĩ ra.
+#BOU E
+P In 1889, a baker in Naples is said to have made a pizza in the three colors of the Italian ______ gave it the red, cheese the white, and basil the green.
++ flag. Tomatoes
+- flag, tomatoes || Hai câu độc lập nối bằng dấu phẩy: comma splice.
+- flag tomatoes || Thiếu dấu câu giữa hai câu.
+- flag, and, tomatoes || Dấu phẩy sau "and" sai.
+E "Tomatoes gave it the red..." là câu mới có đủ chủ ngữ, động từ: dùng dấu chấm.
+#BOU M
+P The didgeridoo, which Aboriginal Australians have played for more than a thousand ______ made from a branch that termites have eaten hollow.
++ years, is
+- years is || Mệnh đề "which..." mở bằng phẩy thì phải đóng bằng phẩy.
+- years; is || Chấm phẩy không được tách chủ ngữ với động từ.
+- years, and is || "and" làm câu mất động từ chính cho "The didgeridoo".
+E Phần chèn "which... years" cần hai dấu phẩy; động từ chính là "is made".
+#BOU M
+P Before the lights go out, the guide in the cave asks visitors not to touch three ______ the walls, the water, and the bats that are asleep above their heads.
++ things:
+- things; || Sau chấm phẩy phải là mệnh đề độc lập, đây chỉ là danh sách.
+- things, and || Biến danh sách thành các thứ khác ngoài "three things".
+- things || Thiếu dấu để mở danh sách.
+E Mệnh đề trước đã trọn, sau là danh sách kể ra "three things": dấu hai chấm.
+#BOU H
+P The best flamenco singers do not warm up before a show, or so the young singer told ______ teacher, who was listening at the door, laughed so loudly that the interview had to stop.
++ reporters; her
+- reporters, her || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
+- reporters her || Thiếu dấu câu.
+- reporters, and, her || Dấu phẩy sau "and" sai.
+E "her teacher... laughed" là mệnh đề độc lập thứ hai: chấm phẩy.
+#FSS E
+P The row of foreign stamps that my grandfather stuck inside the covers of his old books ______ worth more today than the books themselves.
++ is
+- are || Chủ ngữ là "The row", số ít; "stamps" chỉ nằm trong cụm giới từ.
+- were || Vừa số nhiều, vừa sai với "today".
+- being || Không phải động từ chia thì, câu sẽ thiếu vị ngữ.
+E Bỏ phần giữa: "The row ... is worth more today".
+#FSS M
+P Dominoes, which reached Europe from China in the eighteenth century, ______ at first by gluing thin pieces of bone to dark wood.
++ were made
+- having been made || Câu sẽ không có động từ chính.
+- being made || Không phải động từ chia thì.
+- to be made || Nguyên mẫu không làm vị ngữ được.
+E "Dominoes, which..., ____ at first": cần động từ chính chia thì, were made.
+#FSS H
+P Buried for six hundred years in the mud beside a London river, ______ The boy who had found it handed it to a museum, where it is kept in a box of cold water.
++ the small leather shoe was still soft.
+- a boy found the small leather shoe still soft. || Thành ra cậu bé bị chôn 600 năm.
+- there was a small leather shoe that was still soft. || "there" không thể là thứ bị chôn.
+- the softness of the small leather shoe was surprising. || Thứ bị chôn là chiếc giày, không phải độ mềm.
+E Cụm mở đầu "Buried..." phải bổ nghĩa ngay cho chủ ngữ đứng sau: chiếc giày.
+#TRA M
+P People used to say that dogs see only in black and white. ______ dogs can see blue and yellow quite well. What they cannot easily do is tell red from green, so that a red ball that has been thrown onto a lawn is, to a dog, a ball of very nearly the same color as the grass.
++ In reality,
+- For example, || Câu sau không minh họa mà bác bỏ câu trước.
+- As a result, || Không có quan hệ nhân quả.
+- In the same way, || Hai ý trái nhau.
+E "People used to say..." rồi tới sự thật khác: In reality.
+#TRA M
+P Dry ice is not made of water. It is carbon dioxide that has been frozen, and it has one habit that ordinary ice does not have. When it grows warm, it turns straight into a gas without becoming a liquid first. ______ a box of fish that has been packed in it arrives cold and perfectly dry.
++ That is why
+- Even so, || Hộp khô là kết quả, không phải điều trái ngược.
+- Before that, || Không kể theo thứ tự thời gian.
+- In other words, || Câu sau nêu hệ quả, không nói lại ý trước.
+E Không hóa lỏng → hộp khô ráo: quan hệ nhân quả, That is why.
+#TRA H
+P Tungsten melts at a higher temperature than any other metal, and the makers of electric lamps saw at once that it would be ideal for the thin wire that glows inside. ______ it broke whenever anyone tried to bend it. It took an engineer named William Coolidge years of work to find out how it could be drawn into a wire, and tungsten lamps did not become common until after 1910.
++ Unfortunately,
+- Accordingly, || Gãy không phải kết quả của việc nó lý tưởng.
+- In particular, || Câu sau không phải trường hợp cụ thể của câu trước.
+- Likewise, || Ưu điểm và nhược điểm trái nhau.
+E Lý tưởng NHƯNG giòn: từ chỉ điều đáng tiếc, trái mong đợi.
+#SYN M
+N Before 1840, a letter in Britain was usually paid for by the person who received it.
+N The price depended on the distance and on the number of sheets of paper.
+N The Penny Black, the first postage stamp, went on sale in Britain in May 1840.
+N It cost one penny and was bought by the person who sent the letter.
+N It showed the head of Queen Victoria.
+Q The student wants to explain how the Penny Black changed who paid for a letter. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ With the Penny Black, the cost of a letter, which had usually been paid by the person who received it, was paid by the person who sent it.
+- The Penny Black, which went on sale in Britain in May 1840 and showed the head of Queen Victoria, was the first postage stamp. || Không nói ai trả tiền.
+- Before the Penny Black went on sale, the price of a letter in Britain depended on the distance and on the number of sheets. || Nói cách tính giá, không nói ai trả.
+- The person who sent a letter could buy a Penny Black for one penny when it went on sale in Britain in May 1840. || Chỉ có phần SAU, thiếu trước đó ai trả.
+E "changed who paid": phải có cả TRƯỚC (người nhận) và SAU (người gửi).
+#SYN H
+N Tofu and tempeh are both foods that are made from soybeans.
+N Tofu is made by adding a salt to soy milk, which turns it into soft white blocks.
+N Tempeh is made by letting a mold grow on whole cooked beans until it holds them together.
+N Tofu was first made in China, and tempeh was first made in Indonesia.
+N Both are good sources of protein.
+Q The student wants to emphasize a difference in the way the two foods are made. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Tofu is formed by adding a salt to soy milk, whereas tempeh is formed by a mold that holds whole beans together.
+- Tofu was first made in China, whereas tempeh was first made in Indonesia, though both are made from soybeans. || Khác về nơi ra đời, không phải cách làm.
+- Tofu and tempeh, which are both made from soybeans, are both good sources of protein. || Nêu điểm giống.
+- Tempeh is made by letting a mold grow on whole cooked beans until it holds them together. || Chỉ nói một món, không so sánh.
+E "a difference in the way... made": phải nêu cách làm của CẢ HAI món.

@@ -79,14 +79,14 @@ function frame() {
 }
 const bar = () => { const t = P.au.currentTime; $('.vpr i').style.width = t / P.d.dur * 100 + '%'; $('.vtm').textContent = `${clock(t)} / ${clock(P.d.dur)}`; const r = $('.vpr input'); if (document.activeElement !== r || !P.au.paused) r.value = Math.round(t); r.setAttribute('aria-valuetext', clock(t)); };
 const chap = () => { const t = P.d.ev[P.i] ? P.d.ev[P.i].a : 0, s = P.ch.filter(c => c.a <= t + .02).pop() || P.ch[0]; $('.vct').textContent = s ? s.h : ''; };
-function ui() { const w = !!P.wait, on = !P.au.paused; const b = $('[data-v=play]'); b.innerHTML = ico(on ? 'pause' : 'play'); b.setAttribute('aria-label', on ? 'Dừng' : 'Phát'); b.disabled = w; P.o.classList.toggle('wait', w); $('.vbig').hidden = on || w || P.end || !!P.started; $('.vcc').hidden = !pref.cc || w; $('[data-v=cc]').setAttribute('aria-pressed', !!pref.cc); $('[data-v=sp]').textContent = pref.sp + '×'; }
+function ui() { const w = !!P.wait, on = !P.au.paused; const b = $('footer [data-v=play]'); b.innerHTML = ico(on ? 'pause' : 'play'); b.setAttribute('aria-label', on ? 'Dừng' : 'Phát'); b.disabled = w; P.o.classList.toggle('wait', w); $('.vbig').hidden = on || w || P.end || !!P.started; $('.vcc').hidden = !pref.cc || w; $('[data-v=cc]').setAttribute('aria-pressed', !!pref.cc); $('[data-v=sp]').textContent = pref.sp + '×'; }
 function save(done) { const m = mine(), o = m[P.v.id] = m[P.v.id] || {}; o.t = Math.floor(P.au.currentTime); o.at = Date.now(); if (done) { o.done = E.day(); o.t = 0; } E.save(); }
 const play = () => { if (P.wait) return; if (P.end) { seek(0); } P.started = true; const me = P; P.au.playbackRate = pref.sp; P.au.play().then(() => me === P && ui()).catch(e => { if (me !== P) return; if (e.name !== 'AbortError') P.started = false; ui(); }); };
 function answer(i) {
   const e = P.wait; if (!e) return; const d = $('.vr').lastElementChild;
   if (e.k === 'sat') { P.ans[e.id] = i; const q = VD.qs[e.id]; if (i >= 0) E.record(e.id, i === q.ans, (Date.now() - P.t0) / 1000, i, 'Video: ' + P.v.t); else E.record(e.id, false, (Date.now() - P.t0) / 1000, undefined, 'Video: ' + P.v.t); if (i >= 0) E.save(); P.first[e.id] = i === q.ans; E.save(); drawSat(e, d); }
   else { P.ans[e.key] = i; P.first[e.key] = !!(e.c[i] && e.c[i][2]); drawAsk(e, d); }
-  P.wait = null; const go = document.createElement('p'); go.className = 'row vgo'; go.innerHTML = `<button type="button" class="btn y" data-v="go">${e.k === 'sat' ? 'Nghe chữa câu này' : 'Nghe tiếp'}</button>`; d.appendChild(go); reveal(go, $('.vr')); ui(); $('[data-v=play]').disabled = false; go.firstChild.focus({ preventScroll: true });
+  P.wait = null; const go = document.createElement('p'); go.className = 'row vgo'; go.innerHTML = `<button type="button" class="btn y" data-v="go">${e.k === 'sat' ? 'Nghe chữa câu này' : 'Nghe tiếp'}</button>`; d.appendChild(go); reveal(go, $('.vr')); ui(); $('footer [data-v=play]').disabled = false; go.firstChild.focus({ preventScroll: true });
 }
 function finish() {
   P.end = true; save(true); setCC(null); const sat = P.d.ev.filter(e => e.k === 'sat'), ok = sat.filter(e => P.first[e.id]).length, tried = sat.filter(e => P.first[e.id] !== undefined).length, i = ALL.findIndex(v => v.id === P.v.id), nx = ALL[i + 1];

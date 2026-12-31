@@ -1,0 +1,127 @@
+[
+ {
+  "id": "np",
+  "t": "Ngữ pháp cho DSAT",
+  "s": "Từ câu đơn tới câu khó nhất của đề",
+  "g": ";",
+  "who": "Cho cả hai khóa, đọc trước tiên.",
+  "d": "Mọi quy tắc mà Digital SAT kiểm tra, và chỉ những quy tắc đó, giảng từ gốc cho người nói tiếng Việt.",
+  "q": 84,
+  "pdf": "adsat-np.pdf",
+  "mb": 1.7,
+  "ch": [
+   {
+    "n": "01",
+    "f": "01-ban-do.md",
+    "t": "Bản đồ ngữ pháp của Digital SAT",
+    "p": "Phần 1: Nền móng",
+    "d": "Đề hỏi gì, không hỏi gì, và vì sao đây là phần dễ lấy điểm tuyệt đối nhất"
+   },
+   {
+    "n": "02",
+    "f": "02-loi-cau.md",
+    "t": "Tìm lõi câu: chủ ngữ và động từ chính",
+    "p": "Phần 1: Nền móng",
+    "d": "Kỹ năng gốc của mọi câu ngữ pháp và của cả việc đọc hiểu câu dài"
+   },
+   {
+    "n": "03",
+    "f": "03-menh-de.md",
+    "t": "Câu đủ, mệnh đề phụ và mảnh câu",
+    "p": "Phần 1: Nền móng",
+    "d": "Trả lời một câu hỏi duy nhất: chỗ này có đứng một mình thành câu được không?"
+   },
+   {
+    "n": "04",
+    "f": "04-noi-hai-cau.md",
+    "t": "Nối hai câu: chấm, chấm phẩy, phẩy + FANBOYS",
+    "p": "Phần 2: Boundaries, ranh giới câu",
+    "d": "Dạng hỏi nhiều nhất về dấu câu và lỗi số một của học sinh Việt"
+   },
+   {
+    "n": "05",
+    "f": "05-hai-cham.md",
+    "t": "Dấu hai chấm và gạch ngang",
+    "p": "Phần 2: Boundaries, ranh giới câu",
+    "d": "Hai dấu báo hiệu \"sau đây là lời giải thích\""
+   },
+   {
+    "n": "06",
+    "f": "06-phan-chen.md",
+    "t": "Phần chen: hai đầu cùng một loại dấu",
+    "p": "Phần 2: Boundaries, ranh giới câu",
+    "d": "Phẩy với phẩy, gạch với gạch, và khi nào không được có dấu"
+   },
+   {
+    "n": "07",
+    "f": "07-khong-dau.md",
+    "t": "Chỗ không được có dấu, và danh sách",
+    "p": "Phần 2: Boundaries, ranh giới câu",
+    "d": "Bốn chỗ cấm dấu câu; cách ngăn danh sách đơn giản và phức tạp"
+   },
+   {
+    "n": "08",
+    "f": "08-however.md",
+    "t": "However, therefore và câu hỏi gián tiếp",
+    "p": "Phần 2: Boundaries, ranh giới câu",
+    "d": "Trạng từ nối không nối được hai câu; câu kể không mang dấu hỏi"
+   },
+   {
+    "n": "09",
+    "f": "09-hoa-hop.md",
+    "t": "Hòa hợp chủ ngữ và động từ",
+    "p": "Phần 3: Form, Structure, and Sense",
+    "d": "Bốn đáp án lẫn cả số ít và số nhiều: đi tìm chủ ngữ thật"
+   },
+   {
+    "n": "10",
+    "f": "10-thi.md",
+    "t": "Thì của động từ",
+    "p": "Phần 3: Form, Structure, and Sense",
+    "d": "Đề chỉ hỏi một điều: việc này xảy ra khi nào so với những việc khác trong đoạn?"
+   },
+   {
+    "n": "11",
+    "f": "11-dong-tu-chia.md",
+    "t": "Động từ chia hay V-ing, to V, V-ed?",
+    "p": "Phần 3: Form, Structure, and Sense",
+    "d": "Mỗi câu cần đúng một động từ chính cho mỗi chủ ngữ"
+   },
+   {
+    "n": "12",
+    "f": "12-dai-tu.md",
+    "t": "Đại từ",
+    "p": "Phần 3: Form, Structure, and Sense",
+    "d": "Thay cho ai, mấy người, và có rõ ràng không"
+   },
+   {
+    "n": "13",
+    "f": "13-so-huu.md",
+    "t": "Sở hữu cách và số nhiều",
+    "p": "Phần 3: Form, Structure, and Sense",
+    "d": "Dấu phẩy trên đặt ở đâu, và khi nào không cần"
+   },
+   {
+    "n": "14",
+    "f": "14-bo-ngu.md",
+    "t": "Cụm mở đầu và bổ ngữ treo",
+    "p": "Phần 3: Form, Structure, and Sense",
+    "d": "Bốn đáp án là bốn câu dài khác trật tự: chỉ cần đọc ba chữ đầu"
+   },
+   {
+    "n": "15",
+    "f": "15-song-song.md",
+    "t": "Song song, so sánh và lời đề nghị",
+    "p": "Phần 3: Form, Structure, and Sense",
+    "d": "Các quy tắc nhỏ còn lại, mỗi quy tắc đáng giá một câu"
+   },
+   {
+    "n": "16",
+    "f": "16-tong-hop.md",
+    "t": "Quy trình 15 giây, bảng tra và bài tổng hợp",
+    "p": "Phần 4: Tổng hợp",
+    "d": "Gom 15 chương vào một trang, rồi kiểm tra bằng 12 câu trộn"
+   }
+  ]
+ }
+]

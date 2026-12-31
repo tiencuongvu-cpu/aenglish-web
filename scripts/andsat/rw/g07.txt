@@ -1,0 +1,35 @@
+#BOU E
+P The narrow streets that wind through the oldest quarter of the ______ designed to confuse invaders, according to local legend.
++ city were
+- city, were || Dấu phẩy chen giữa chủ ngữ (streets...) và động từ (were).
+- city; were || Chấm phẩy cắt câu làm đôi mà bên phải không có chủ ngữ.
+- city: were || Dấu hai chấm cũng không được chen giữa chủ ngữ và động từ.
+E Chủ ngữ dài vẫn là chủ ngữ. Không dấu nào đứng giữa nó và động từ.
+#BOU M
+P The team's analysis of pollen trapped in the lake ______ the valley had been farmed at least two thousand years earlier than anyone had supposed.
++ bed suggests that
+- bed suggests, that || Không đặt dấu phẩy giữa động từ và mệnh đề that làm tân ngữ.
+- bed suggests: that || Không đặt dấu hai chấm giữa động từ và tân ngữ.
+- bed, suggests that || Dấu phẩy chen giữa chủ ngữ "analysis" và động từ.
+E Động từ + that + mệnh đề: nối liền.
+#BOU M
+P Visitors to the archive may consult the diaries of a lighthouse keeper from ______ a schoolteacher from Cork; and a ship's doctor whose name has been lost.
++ Galway;
+- Galway, || Các mục khác được ngăn bằng chấm phẩy (sau "Cork"), nên mục này cũng vậy.
+- Galway: || Hai chấm không ngăn các mục của danh sách.
+- Galway || Thiếu dấu ngăn mục.
+E Danh sách đã dùng chấm phẩy ở chỗ khác thì phải dùng chấm phẩy ở mọi chỗ ngăn.
+#BOU H
+P The three sites chosen for the experiment were Lima, Peru; ______ and Nairobi, Kenya.
++ Quito, Ecuador;
+- Quito; Ecuador, || Đảo vai trò hai dấu: phẩy nối thành phố với nước, chấm phẩy ngăn các mục.
+- Quito, Ecuador, || Mục trước dùng chấm phẩy, mục này lại dùng phẩy.
+- Quito, Ecuador: || Hai chấm không ngăn các mục.
+E Trong mỗi mục đã có dấu phẩy, nên giữa các mục dùng chấm phẩy.
+#BOU H
+P Critics have long wondered why a painter so celebrated for ______ his final decade working almost entirely in gray.
++ color spent
+- color, spent || "A painter so celebrated for color" là chủ ngữ của "spent", không ngăn.
+- color; spent || Bên phải không có chủ ngữ, nên không phải câu đủ.
+- color spent: || Dấu hai chấm chen giữa động từ và tân ngữ "his final decade".
+E Bên trong mệnh đề "why...", trật tự vẫn là chủ ngữ + động từ + tân ngữ, không dấu.

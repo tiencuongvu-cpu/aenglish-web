@@ -1,0 +1,35 @@
+#FSS E
+P The apprentice learned to grind the pigments, to stretch the canvas, and ______ the brushes without damaging their hairs.
++ to clean
+- cleaning || Hai mục trước dùng to V.
+- she cleaned || Chen một câu vào danh sách to V.
+- the cleaning of || Danh từ, không song song.
+E Song song: to grind, to stretch, and to clean.
+#FSS M
+P The wings of the common swift are longer in proportion to its body than ______
++ those of most other birds its size.
+- most other birds its size. || So sánh wings với birds: khác loại.
+- most other birds of its size are. || Vẫn so wings với birds.
+- that of most other birds its size. || That thay cho danh từ số ít; wings là số nhiều.
+E So wings với wings: those = the wings.
+#FSS H
+P The safety board recommended that every ferry ______ enough rafts for all passengers and that crews practice launching them monthly.
++ carry
+- carries || Sau recommend that dùng động từ nguyên thể, không chia.
+- carried || Không phải thuật lại việc đã xảy ra.
+- will carry || Không dùng will trong mệnh đề đề nghị.
+E Recommend / suggest / insist / require that + S + V nguyên thể. "Practice" ở vế sau cũng ở dạng này.
+#FSS M
+P Of the two routes across the pass, the northern one is the ______ but by far the more dangerous in winter.
++ shorter,
+- shortest, || So sánh hai đối tượng dùng so sánh hơn.
+- more short, || Tính từ một âm tiết thêm -er.
+- short, || Có "of the two ... the" cần dạng so sánh.
+E Of the two... the shorter. Ba trở lên mới dùng the shortest.
+#FSS H
+P The critic admired the pianist less for the speed of her playing than ______
++ for the clarity with which she shaped each phrase.
+- the clarity with which she shaped each phrase. || Thiếu "for" song song với "for the speed".
+- because she shaped each phrase clearly. || "Less for X than because Y" không song song.
+- shaping each phrase with clarity. || Không song song với "for the speed".
+E Less for X than for Y: hai vế cùng cấu trúc.

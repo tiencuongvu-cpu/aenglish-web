@@ -1,0 +1,28 @@
+#FSS E
+P Because the ink on the scroll had faded almost completely, the conservators ______ it under infrared light, which made the characters visible again.
++ photographed
+- photographing || Mệnh đề chính cần động từ chia. "Photographing" biến cả câu thành mảnh câu.
+- having photographed || Dạng phân từ, không làm động từ chính.
+- to photograph || To V không làm động từ chính.
+E "Because..., " là mệnh đề phụ thuộc, nên phần sau dấu phẩy phải là một câu hoàn chỉnh: the conservators photographed it.
+#BOU M
+P Although the violin maker left no written account of his ______ the tool marks inside his instruments allow researchers to reconstruct the order in which he worked.
++ methods,
+- methods. || Tách "Although..." thành câu riêng: một mệnh đề phụ thuộc không đứng một mình được.
+- methods; || Dấu chấm phẩy cũng cần câu hoàn chỉnh ở cả hai bên. Bên trái chỉ là mệnh đề phụ thuộc.
+- methods, and || Đã có "Although" thì không thêm "and" hay "but" nữa.
+E Mệnh đề phụ thuộc đứng đầu + dấu phẩy + câu chính.
+#BOU M
+P The museum's newest gallery is devoted to objects that ordinary people ______ no curator a century ago would have thought them worth keeping.
++ discarded because
+- discarded. Because || Sau dấu chấm chỉ còn mệnh đề "Because..." đứng lẻ, là mảnh câu.
+- discarded; because || Bên phải dấu chấm phẩy phải là câu hoàn chỉnh; "because..." thì không.
+- discarded, because: || Không có quy tắc nào đặt dấu hai chấm sau "because".
+E Mệnh đề because đứng sau câu chính thì nối thẳng, không cần dấu.
+#FSS H
+P The architect's proposal to replace the market's iron roof with one of laminated bamboo, a material that had never before been used at such a scale and that several members of the committee openly distrusted, ______ after a full-size section survived six months of storms.
++ was approved
+- approved || Đề án không tự phê duyệt; nó được phê duyệt nên cần bị động.
+- being approved || Không phải động từ chia. Câu vẫn thiếu động từ chính.
+- which was approved || Thêm "which" biến phần này thành mệnh đề phụ, chủ ngữ "proposal" mất động từ.
+E Gạch phần chen "a material that ... distrusted": "The architect's proposal to replace the roof ______ after...". Cần động từ chia ở thể bị động.

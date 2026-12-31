@@ -1,0 +1,35 @@
+#FSS E
+P When a honeybee colony outgrows ______ hive, about half of the workers leave with the old queen to look for a new site.
++ its
+- their || "A honeybee colony" là số ít.
+- it's || It's = it is.
+- they're || They're = they are.
+E Colony (một đàn) → its, sở hữu, không có dấu phẩy trên.
+#FSS M
+P Marine biologists once thought that the deep sea was too dark for color to matter, but recent dives have shown that many species there are brilliantly red. ______ appear black at depth, where no red light reaches.
++ These animals
+- They || Mơ hồ: they có thể là biologists, dives, hay species.
+- It || Số ít, không có danh từ số ít nào hợp lý.
+- This || Số ít, không khớp động từ "appear".
+E Khi có nhiều danh từ số nhiều phía trước, đáp án gọi tên rõ ràng là đáp án đúng.
+#FSS M
+P A good translator must do more than replace words; ______ must decide which of a sentence's several meanings the author would least want to lose.
++ he or she
+- you || Đổi ngôi giữa chừng: câu trước nói về "a translator".
+- we || Đổi ngôi.
+- it || Translator là người.
+E Đại từ phải cùng ngôi, cùng số với "a good translator".
+#FSS H
+P The two sisters founded the press in 1922, and it was Ada, not her sister, ______ set the type for the first forty books by hand.
++ who
+- whom || Whom làm tân ngữ. Ở đây từ cần điền là chủ ngữ của "set".
+- which || Which dùng cho vật.
+- whose || Whose cần một danh từ theo ngay sau.
+E Thử thay: SHE set the type → who. Nếu thay bằng HER mới dùng whom.
+#FSS H
+P Unlike the paintings of her contemporaries, ______ depict mostly battles and coronations, Moreau's canvases show laundresses, bakers, and sleeping dogs.
++ which
+- they || Tạo thành câu chen vào giữa câu: sai ranh giới.
+- those || Cũng tạo một câu mới chen vào giữa.
+- whom || Whom dùng cho người, làm tân ngữ.
+E Phần chen giữa hai dấu phẩy cần đại từ quan hệ. Which thay cho "the paintings".

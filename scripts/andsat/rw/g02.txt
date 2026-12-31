@@ -1,0 +1,28 @@
+#FSS E
+P The oldest of the bells hanging in the cathedral's three towers ______ cast in 1411, long before the towers themselves were finished.
++ was
+- were || Chủ ngữ là "The oldest" (chiếc cổ nhất, số ít), không phải "bells" hay "towers".
+- are || Vừa sai số (số nhiều), vừa sai thì: mốc 1411 đòi quá khứ.
+- have been || Số nhiều, và hiện tại hoàn thành không đi với mốc đã kết thúc 1411.
+E Bỏ cụm giới từ "of the bells..." còn: "The oldest ______ cast in 1411". Số ít, quá khứ: was.
+#FSS M
+P A set of nineteen letters exchanged by the two astronomers between 1822 and 1840 ______ how slowly the idea of a variable star won acceptance.
++ reveals
+- reveal || Hòa hợp nhầm với "letters" hoặc "astronomers". Chủ ngữ thật là "A set".
+- revealing || Câu mất động từ chính, chỉ còn một cụm danh từ rất dài.
+- to reveal || To V cũng không làm động từ chính được.
+E Lõi câu: "A set ... reveals how slowly...". "exchanged" là quá khứ phân từ bổ nghĩa cho letters, không phải động từ chính, nên câu vẫn cần một động từ chia.
+#FSS H
+P What historians of the canal have only recently begun to appreciate ______ the number of workers who arrived from neighboring islands, a figure that company records consistently understated.
++ is
+- are || "What ... appreciate" là chủ ngữ số ít. Danh từ đứng sau động từ không quyết định số.
+- being || Không phải động từ chia, câu thành mảnh câu.
+- having been || Vẫn không phải động từ chia.
+E Cả mệnh đề "What historians ... appreciate" làm chủ ngữ và được tính là số ít: What they have begun to appreciate is the number...
+#FSS M
+P In the shallow lakes left behind by the retreating glacier ______ a species of shrimp found nowhere else on the continent.
++ lives
+- live || Câu đảo ngữ. Chủ ngữ là "a species" (số ít) đứng sau động từ, không phải "lakes".
+- living || Mất động từ chính.
+- have lived || Số nhiều, không khớp "a species".
+E Đảo lại cho xuôi: "A species of shrimp ... lives in the shallow lakes". Mở đầu bằng cụm giới từ là dấu hiệu chủ ngữ nằm phía sau.

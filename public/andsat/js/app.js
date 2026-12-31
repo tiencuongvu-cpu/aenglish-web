@@ -2,7 +2,7 @@
 (function (root) {
 'use strict';
 const E = root.Eng, C = root.Content, Q = root.Exam, { md, esc, mmss, DN } = Q; const $ = s => document.querySelector(s), M = $('#main');
-const NAV = [['hoc', 'Bài học'], ['luyen', 'Luyện chủ đề'], ['thi-thu', 'Thi thử'], ['khoa-1600', 'Khóa 1600'], ['de-chinh-thuc', 'Đề chính thức'], ['tips', 'Tips'], ['tu-vung', 'Từ vựng'], ['tien-do', 'Tiến độ'], ['giao-vien', 'Giáo viên']];
+const NAV = [['hoc', 'Bài học'], ['luyen', 'Luyện chủ đề'], ['thi-thu', 'Thi thử'], ['khoa-1600', 'Khóa 1600'], ['de-chinh-thuc', 'Đề chính thức'], ['sach', 'Sách'], ['tips', 'Tips'], ['tu-vung', 'Từ vựng'], ['tien-do', 'Tiến độ'], ['giao-vien', 'Giáo viên']];
 const SK = Object.keys(C.SKILLS), vn = d => new Date(d).toLocaleDateString('vi-VN'), dv = s => { const [y, m, d] = s.split('-'); return `${+d}/${+m}/${y}`; };
 let toastT; const App = root.App = {
   go(h) { if (location.hash === '#' + h) draw(); else location.hash = h; },
@@ -20,7 +20,7 @@ function begin(fn) { const c = E.D.cur; if (c && c.phase !== undefined && Object
 const V = {};
 /* ---------- home ---------- */
 const HQ = 'm.nec.12'; let ha;
-V.home = () => { const c = E.D.cur, due = E.due().length, st = E.streak(), q = E.get(HQ), nT = root.MathGen.templates.length, rw = E.RW.length, mk = E.mocks().length;
+V.home = () => { const c = E.D.cur, due = E.due().length, st = E.streak(), q = E.get(HQ), nT = root.MathGen.templates.length, rw = E.RW.filter(q => q.sec === 'R').length, mk = E.mocks().length;
   const back = c || due || Object.keys(E.D.days).length;
   return `<section class="hero"><div class="wrap"><div><h1>Học Digital SAT để chạm 1500, rồi 1600</h1><p class="lead">Bài học bằng tiếng Việt, phòng thi thích ứng hai module như thi thật, và mỗi câu đều chỉ rõ vì sao từng đáp án sai.</p><div class="row"><a class="btn y" href="#chan-doan">Làm bài chẩn đoán</a><a class="btn" href="#thi-thu">Vào phòng thi thử</a></div></div>
   <div class="hq" id="hq">${heroQ(q)}</div></div></section>
@@ -137,11 +137,11 @@ const pn = () => { const q = E.get(pr.ids[pr.i]), top = q.type === 'spr' ? 1 : 2
 V.nguon = () => `<div class="wrap nar pgh" style="padding-bottom:60px"><h1>Nguồn và nguyên tắc</h1><p class="lead">Trang này được viết dựa trên tài liệu công khai của College Board và tham khảo cách dạy ở Trung Quốc, Hàn Quốc, Việt Nam.</p><ul>${C.SOURCES.map(s => `<li><a href="${s[1]}">${s[0]}</a></li>`).join('')}</ul><h2 style="font-size:23px;margin:28px 0 10px">Câu hỏi từ đâu ra</h2><p>Mọi câu trong phần luyện và thi thử do AnDSAT tự viết với sự hỗ trợ của AI. Câu Toán được máy tính ra đáp án và kiểm tra tự động. Nhân vật, nghiên cứu và tác phẩm trong phần đọc phần lớn là hư cấu để luyện kỹ năng, không dùng để trích dẫn.</p><h2 style="font-size:23px;margin:28px 0 10px">Điểm số</h2><p>Điểm trên AnDSAT là ước lượng, không phải điểm SAT và không phải cam kết đầu ra.</p></div>`;
 
 /* ---------- router and events ---------- */
-const ALIAS = { '': 'home' };
+const ALIAS = { '': 'home' }; Object.assign(V, root.Books ? root.Books.pages : {});
 function draw() {
-  let h = decodeURIComponent(location.hash.slice(1)); h = ALIAS[h] ?? h; let v = V[h], a; if (!v) for (const p of ['ket-qua', 'bai', 'tip', 'de', 'phieu']) if (h.startsWith(p + '-') && V[p] && h !== 'de-chinh-thuc') { v = V[p]; a = h.slice(p.length + 1); break; }
+  let h = decodeURIComponent(location.hash.slice(1)); h = ALIAS[h] ?? h; let v = V[h], a; if (!v) for (const p of ['sach', 'ket-qua', 'bai', 'tip', 'de', 'phieu']) if (h.startsWith(p + '-') && V[p] && h !== 'de-chinh-thuc') { v = V[p]; a = h.slice(p.length + 1); break; }
   if (!v) { v = V.home; h = 'home'; } if (h === 'home') ha = undefined; if (h.startsWith('ket-qua')) rv = 'w';
-  M.innerHTML = v(a); const cur = { bai: 'hoc', tip: 'tips', 'ket-qua': 'tien-do', phieu: 'giao-vien' }; const key = Object.keys(cur).find(k => h.startsWith(k + '-')); document.querySelectorAll('.nav a').forEach(x => { const on = x.getAttribute('href') === '#' + (key ? cur[key] : h); on ? x.setAttribute('aria-current', 'page') : x.removeAttribute('aria-current'); }); $('.nav').classList.remove('on'); $('.mb').setAttribute('aria-expanded', false); scrollTo(0, 0);
+  M.innerHTML = v(a); const cur = { sach: 'sach', bai: 'hoc', tip: 'tips', 'ket-qua': 'tien-do', phieu: 'giao-vien' }; const key = Object.keys(cur).find(k => h.startsWith(k + '-')); document.querySelectorAll('.nav a').forEach(x => { const on = x.getAttribute('href') === '#' + (key ? cur[key] : h); on ? x.setAttribute('aria-current', 'page') : x.removeAttribute('aria-current'); }); $('.nav').classList.remove('on'); $('.mb').setAttribute('aria-expanded', false); scrollTo(0, 0);
   const t = M.querySelector('h1'); document.title = (h === 'home' || !t ? 'AnDSAT: học và luyện Digital SAT' : t.textContent + ' · AnDSAT');
 }
 const redraw = () => { const y = scrollY; const h = location.hash; M.innerHTML = (V[h.slice(1)] || V.home)(); scrollTo(0, y); };

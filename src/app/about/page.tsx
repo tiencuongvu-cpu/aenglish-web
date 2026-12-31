@@ -6,8 +6,9 @@ import BookPromo from "@/components/BookPromo";
 import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
-import { COURSES, SERIES_NAME, introHref, vnd } from "@/lib/course/catalogue";
-import { offerLabel, offerOpen, offerPrice } from "@/lib/course/pricing";
+import { COURSES, introHref, vnd } from "@/lib/course/catalogue";
+import { andList, capital, COURSES_DETAIL, COURSES_TEXT, numberWord, SERIES } from "@/lib/course/series";
+import { offerLabel, offerOpen, offerPrice, shownPrice } from "@/lib/course/pricing";
 import { getPricing } from "@/lib/course/pricing-server";
 import { CONTACT } from "@/lib/content/site";
 
@@ -16,7 +17,7 @@ export const revalidate = 600;
 
 export const metadata = {
   title: "About us",
-  description: "Aenglish is a small online English school from Vietnam: free weekly News Lessons on real stories, Core English courses from A1 to C2, Academic IELTS courses up to Band 8+ and a Grade 10 entrance exam course.",
+  description: `Aenglish is a small online English school from Vietnam: free weekly News Lessons on real stories, and courses with a teacher: ${COURSES_TEXT}.`,
 };
 
 const BELIEFS: [string, string, string][] = [
@@ -29,8 +30,8 @@ const BELIEFS: [string, string, string][] = [
 const PROMISES = [
   "Lessons are written by our own teachers and checked against the CEFR.",
   "Small online classes, so the teacher knows every student by name.",
-  "Exam practice in the style of Cambridge English at every level (A2 Key, B1 Preliminary, B2 First, C1 Advanced, C2 Proficiency) and Academic IELTS, with full mock tests at real exam timing, never copied material.",
-  "Our own books: the six-book Academic IELTS series and a Core English book for every level from A1 to C2. Read them online or download the PDF, free for every member and updated whenever we add new material.",
+  `Exam practice in the style of ${andList(SERIES.map((s) => s.exam))}, with full mock tests at real exam timing, never copied material.`,
+  `Our own books: ${andList(SERIES.map((s) => s.books))}. Read them online or download the PDF. The Academic IELTS series, Grammar and Vocabulary are free for every member; each course book opens with its class.`,
   "A free app for Android, iPhone, iPad, Mac and Windows, with the same account and the same progress as the website.",
   "Writing and Speaking marked at once by a panel of AI examiners against the IELTS band descriptors, with the reason for every mark. When they disagree, a third examiner marks it, and on our courses your teacher checks it too.",
   "We only celebrate students in the Hall of Fame when they (or their parents) agree.",
@@ -53,7 +54,7 @@ export default async function AboutPage() {
                 We teach English with at least one true story a week.
               </h1>
               <p className="mt-6 max-w-xl text-lg text-white/85">
-                Aenglish is a small online school from Vietnam for teenagers and adults, from A1 to C2 and on to Academic IELTS. We believe the best way to learn a language is to use it for things that matter.
+                Aenglish is a small online school from Vietnam for teenagers and adults: {COURSES_TEXT}. We believe the best way to learn a language is to use it for things that matter.
               </p>
             </div>
             <figure className=" rounded-3xl border border-line bg-paper p-6 text-ink shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
@@ -115,11 +116,11 @@ export default async function AboutPage() {
                 <p className="chip bg-butter-100">Courses</p>
                 <h3 className="mt-3 font-display text-2xl font-bold">A full programme with a teacher</h3>
                 <p className="mt-3 text-ink-2">
-                  {SERIES_NAME.core}: {vnd(pricing.core)} a course. {SERIES_NAME.ielts}: {vnd(pricing.ielts)} a course. Grade 10 Entrance English: {vnd(pricing.exam10)} a course. Live classes, a day-by-day plan, homework on the site, tests and a certificate when you finish.
+                  {SERIES.map((s) => `${s.name}: ${vnd(shownPrice(s.id, pricing))} a course. `).join("")}Live classes, a day-by-day plan, homework on the site, tests and a certificate when you finish.
                 </p>
                 {offerOpen(pricing) && (
                   <p className="mt-3 rounded-2xl bg-tang-100 p-3 text-sm font-semibold" data-about-offer>
-                    {pricing.offer.name}: register by {offerLabel(pricing)} for {pricing.offer.pct}% off ({vnd(offerPrice(pricing.core, pricing))}, {vnd(offerPrice(pricing.ielts, pricing))} and {vnd(offerPrice(pricing.exam10, pricing))}){pricing.pointsMax > 0 && <>, plus up to {pricing.pointsMax}% more with your Aenglish points</>}.
+                    {pricing.offer.name}: register by {offerLabel(pricing)} for {pricing.offer.pct}% off ({andList(SERIES.map((s) => `${s.name} ${vnd(offerPrice(shownPrice(s.id, pricing), pricing))}`))}){pricing.pointsMax > 0 && <>, plus up to {pricing.pointsMax}% more with your Aenglish points</>}.
                   </p>
                 )}
                 <div className="mt-5 flex flex-wrap gap-2">
@@ -187,7 +188,7 @@ export default async function AboutPage() {
             </Link>
             <Link href="/courses" className="group rounded-3xl border border-line bg-sky-100 p-7 transition hover:-translate-y-1 ">
               <p className="font-display text-2xl font-bold">See the courses</p>
-              <p className="mt-2 text-ink-2">Ten courses: Core English A1 to C2, Academic IELTS up to Band 8+ and Grade 10 Entrance English for the Hà Nội entrance exam.</p>
+              <p className="mt-2 text-ink-2">{capital(numberWord(COURSES.length))} courses: {COURSES_DETAIL}.</p>
               <p className="mt-6 font-bold">Compare courses →</p>
             </Link>
             <Link href="/contact" className="group rounded-3xl border border-line bg-lilac-100 p-7 transition hover:-translate-y-1 ">

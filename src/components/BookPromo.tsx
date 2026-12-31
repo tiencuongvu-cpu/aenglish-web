@@ -1,8 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { BOOK_FILES } from "@/lib/book/files";
-import { refHref } from "@/lib/book/reference";
+import { REF_BOOKS, refHref } from "@/lib/book/reference";
 import { coreBookHref } from "@/lib/book/web";
+import { COURSES, coursesIn } from "@/lib/course/catalogue";
+import { capital, EXTRA_SERIES, numberWord } from "@/lib/course/series";
 import { IELTS_FRAMEWORK } from "@/lib/course/framework-ielts";
 
 const IELTS_BOOKS: [string, string][] = [
@@ -18,6 +20,9 @@ const CORE_BOOKS: [string, string][] = [
   ["Grammar A1–C2", refHref("grammar")],
   ["Vocabulary A1–C2", refHref("vocabulary")],
 ];
+const EXTRA_SHELVES = EXTRA_SERIES.map((s) => ({ s, books: coursesIn(s.id).map((c) => [c.short, coreBookHref(c.level)] as [string, string]) }));
+/** The six IELTS books, Grammar and Vocabulary, and one book for each course. */
+const BOOK_COUNT = IELTS_BOOKS.length + REF_BOOKS.length + COURSES.length;
 const COURSE_BOOKS: [string, string][] = IELTS_FRAMEWORK.map((l) => [l.name, coreBookHref(l.code)]);
 
 function Shelf({ title, note, books }: { title: string; note: string; books: [string, string][] }) {
@@ -57,13 +62,16 @@ export default function BookPromo({ from = "home" }: { from?: "home" | "about" }
         <p className="eyebrow">{from === "about" ? "Written by An and the Aenglish team" : "Free with an account"}</p>
         <h2 className="section-title mt-3">Our books, from A1 to Band 9</h2>
         <p className="mt-4 max-w-2xl text-lg text-ink-2">
-          Seventeen books we wrote ourselves, to read on the web or download as PDF, plus a homework book for each of our ten courses. They show not just the right answer but why it is right, so you can do the same.
+          {capital(numberWord(BOOK_COUNT))} books we wrote ourselves, to read on the web or download as PDF, plus a homework book for each of our {numberWord(COURSES.length)} courses. They show not just the right answer but why it is right, so you can do the same.
           {pages ? ` The Academic IELTS Writing & Speaking book alone runs to ${pages.toLocaleString("en-US")} pages.` : ""}
         </p>
         <div className="mt-6 space-y-5">
           <Shelf title="Academic IELTS series" note="Six books, one for each paper plus Vocabulary and Grammar, with Band 9 answers explained." books={IELTS_BOOKS} />
           <Shelf title="Core English A1–C2" note="A book for each level of the Core English course, and a Grammar and a Vocabulary book for all six levels." books={CORE_BOOKS} />
           <Shelf title="Academic IELTS course books" note="One for each IELTS course: a Starter unit, 12 units, reviews and a final test." books={COURSE_BOOKS} />
+          {EXTRA_SHELVES.map(({ s, books }) => (
+            <Shelf key={s.id} title={s.name} note={capital(s.page.book)} books={books} />
+          ))}
         </div>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <Link href="/books" className="btn btn-accent btn-lg">See all books</Link>

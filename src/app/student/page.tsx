@@ -1,3 +1,4 @@
+import { andList, SERIES } from "@/lib/course/series";
 import Link from "next/link";
 import PlacementCard from "@/components/placement/PlacementCard";
 import { placementLine, placementsOf } from "@/lib/placement/store";
@@ -272,7 +273,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   <Link href={`/student?tab=${tab}`} className={`chip ${!courseFilter ? "bg-ink text-white" : "bg-white"}`} aria-current={!courseFilter ? "page" : undefined}>All my courses</Link>
                   {myCourses.map((code) => (
                     <Link key={code} href={`/student?tab=${tab}&course=${code}`} className={`chip ${courseFilter === code ? "bg-ink text-white" : "bg-white"}`} aria-current={courseFilter === code ? "page" : undefined}>
-                      {code.startsWith("I") ? `IELTS ${courseOfLevel(code)?.short ?? code}` : code === "G9" ? "Grade 10 Entrance" : `Core English ${code}`}
+                      {code.startsWith("I") ? `IELTS ${courseOfLevel(code)?.short ?? code}` : courseOfLevel(code)?.series === "core" ? `Core English ${code}` : (courseOfLevel(code)?.name ?? code)}
                     </Link>
                   ))}
                 </nav>
@@ -391,7 +392,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   </li>
                   <li className="rounded-2xl border border-line bg-white p-4">
                     <p className="text-xs font-extrabold text-mute uppercase">3 · Join a course</p>
-                    <p className="mt-1 font-bold">{myLevel && courseOfLevel(myLevel) ? courseOfLevel(myLevel)!.name : "Core English A1–C2 or Academic IELTS"}</p>
+                    <p className="mt-1 font-bold">{myLevel && courseOfLevel(myLevel) ? courseOfLevel(myLevel)!.name : andList(SERIES.map((s) => s.tag), "or")}</p>
                     <Link href={myLevel && courseOfLevel(myLevel) ? `/courses/${courseOfLevel(myLevel)!.slug}` : "/courses"} className="mt-2 inline-block text-sm font-bold text-brand-600 hover:underline">See the course →</Link>
                   </li>
                 </ol>

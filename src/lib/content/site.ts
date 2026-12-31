@@ -68,7 +68,7 @@ export const WEEKLY_LOOP = [
 export const FAQ = [
   {
     q: "What level do I need to start?",
-    a: "Any level. Core English runs at all six CEFR levels, from A1 (Beginner) to C2 (Proficiency), and Academic IELTS has three courses: Band 5–7, Band 7–8 and Band 8+. Not sure where you are? Take a free level check and we will suggest a course.",
+    a: "Any level. We have {courseCount} courses: {courseDetails}. Not sure where you are? Take a free level check and we will suggest a course.",
   },
   {
     q: "Is Aenglish an official Cambridge or IELTS centre?",
@@ -80,7 +80,7 @@ export const FAQ = [
   },
   {
     q: "What is free, and what costs money?",
-    a: "Free for everyone: the weekly News Lessons, the IELTS lessons, the level check and the word game. A free account saves your progress and earns Aenglish points, and once we approve it you also get the Academic IELTS, Grammar and Vocabulary books, the practice and mock tests, and AI marking for Writing and Speaking. Courses with a teacher cost {core} (Core English A1–C2), {ielts} (Academic IELTS) or {exam10} (Grade 10 Entrance English) per course.{offer}{points}",
+    a: "Free for everyone: the weekly News Lessons, the IELTS lessons, the level check and the word game. A free account saves your progress and earns Aenglish points, and once we approve it you also get the Academic IELTS, Grammar and Vocabulary books, the practice and mock tests, and AI marking for Writing and Speaking. Courses with a teacher cost {coursePrices} per course.{offer}{points}",
   },
   {
     q: "Can I study online?",

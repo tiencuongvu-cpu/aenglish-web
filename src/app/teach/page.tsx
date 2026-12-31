@@ -4,6 +4,7 @@ import AuthPanel from "@/components/AuthPanel";
 import Logo from "@/components/Logo";
 import { getSessionProfile, homeFor } from "@/lib/auth";
 import { COURSES } from "@/lib/course/catalogue";
+import { COURSES_TEXT } from "@/lib/course/series";
 import { testCounts } from "@/lib/ielts-tests/ready";
 
 export const metadata = {
@@ -15,13 +16,12 @@ export default async function TeachPage() {
   const { profile } = await getSessionProfile();
   if (profile) redirect(homeFor(profile));
   const counts = testCounts();
-  const ielts = COURSES.filter((c) => c.series === "ielts").length;
 
   const offers: { icon: string; title: string; text: string }[] = [
     {
       icon: "📚",
       title: "Materials ready to teach",
-      text: `${COURSES.length} full courses (Core English A1 to C2, ${ielts} Academic IELTS courses and Grade 10 Entrance English) with units, books and homework books, two new News Lessons every week, ${counts.reading} Reading and ${counts.listening} Listening tests and a growing set of full mock tests, with every answer explained.`,
+      text: `${COURSES.length} full courses (${COURSES_TEXT}) with units, books and homework books, two new News Lessons every week, ${counts.reading} Reading and ${counts.listening} Listening tests and a growing set of full mock tests, with every answer explained.`,
     },
     {
       icon: "✨",

@@ -19,8 +19,19 @@ export const PRICE_TOKEN_HELP: [string, string][] = [
   ["{pointsMax}", "most per cent off with points, e.g. 20"],
 ];
 
+/** Codes for the courses themselves (from src/lib/course/series.ts): a new course appears in the text by itself. */
+export const COURSE_TOKEN_HELP: [string, string][] = [
+  ["{courses}", "all the courses in one line"],
+  ["{courseTags}", "short names of the courses"],
+  ["{courseDetails}", "all the courses, with who they are for"],
+  ["{courseCount}", "how many courses there are"],
+  ["{newCourse}", "the newest course"],
+  ["{coursePrices}", "the price of each course"],
+  ["{courseOffers}", "the offer price of each course"],
+];
+
 /** Codes that only make sense while the offer runs: text with one of them hides when the offer is off. */
-const OFFER_CODES = /\{(pct|ends|name|coreNow|ieltsNow|grade10Now)\}/;
+const OFFER_CODES = /\{(pct|ends|name|coreNow|ieltsNow|grade10Now|courseOffers)\}/;
 export const usesOffer = (text: string) => OFFER_CODES.test(text);
 
 export type PriceTokens = { values: Record<string, string>; offerOpen: boolean; pointsMax: number };

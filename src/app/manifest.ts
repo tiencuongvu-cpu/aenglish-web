@@ -1,11 +1,12 @@
 import type { MetadataRoute } from "next";
+import { COURSES_TEXT } from "@/lib/course/series";
 
 /** Lets phones add the website to the home screen with the Aenglish icon. */
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Aenglish",
     short_name: "Aenglish",
-    description: "Aenglish: English courses from A1 to C2, Academic IELTS and Grade 10 Entrance English, with free IELTS practice.",
+    description: `Aenglish: ${COURSES_TEXT}, with free IELTS practice.`,
     id: "/", // keep: it is how phones recognise the installed app
     start_url: "/start",
     display: "standalone",

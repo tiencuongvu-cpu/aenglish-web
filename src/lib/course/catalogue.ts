@@ -16,8 +16,9 @@ import { languageOf, shortRefs } from "./ielts-language";
 const CAMBRIDGE_EXAM: Record<string, string> = { A1: "A2 Key", A2: "A2 Key", B1: "B1 Preliminary", B2: "B2 First", C1: "C1 Advanced", C2: "C2 Proficiency" };
 import type { Level } from "./types";
 import { levelColor } from "@/lib/format";
+import { SERIES, seriesInfo, type Series } from "./series";
 
-export type Series = "core" | "ielts" | "exam10";
+export type { Series };
 
 export type Course = {
   slug: string;
@@ -36,9 +37,10 @@ export type Course = {
   plan: LevelPlan;
 };
 
-export const SERIES_NAME: Record<Series, string> = { core: "Aenglish Core English", ielts: "Aenglish Academic IELTS", exam10: "Aenglish Exam English" };
-
-export const PRICE: Record<Series, number> = { core: 3_000_000, ielts: 6_000_000, exam10: 3_000_000 };
+const bySeries = <T,>(pick: (s: (typeof SERIES)[number]) => T) => Object.fromEntries(SERIES.map((s) => [s.id, pick(s)])) as Record<Series, T>;
+/** Names and first prices come from the one list of series in series.ts. */
+export const SERIES_NAME = bySeries<string>((s) => s.school);
+export const PRICE = bySeries<number>((s) => s.price);
 
 /** Spring offer: 30% off for registrations before the end of 31 Mar 2027 (Hà Nội time). */
 export const OFFER = { pct: 30, ends: "2027-03-31T23:59:59+07:00", label: "31 March 2027", pointsMax: 20 } as const;
@@ -131,8 +133,10 @@ function exam10(plan: LevelPlan): Course {
   };
 }
 
+/** Every course on sale. A new series: one entry in series.ts, then its courses here; every introduction follows by itself. */
 export const COURSES: Course[] = [...COURSE_FRAMEWORK.map(core), ...IELTS_FRAMEWORK.map(ielts), ...EXAM10_FRAMEWORK.map(exam10)];
 export const courseBySlug = (slug: string) => COURSES.find((c) => c.slug === slug);
+export const coursesIn = (series: Series) => COURSES.filter((c) => c.series === series);
 export const courseOfLevel = (level: string) => COURSES.find((c) => c.level === level.toUpperCase());
 export const learnHref = (c: Course) => `/course/${c.level.toLowerCase()}`;
 export const introHref = (c: Course) => `/courses/${c.slug}`;
@@ -427,7 +431,7 @@ function exam10CheckWeek(level: Level, kind: "R1" | "R2" | "T", week: number): W
 
 const scheduleCache = new Map<string, Week[]>();
 
-/** The whole course, week by week and day by day. */
+/** The whole course, week by week and day by day. A new series needs its own weeks here; until then the list is empty. */
 export function schedule(c: Course): Week[] {
   if (scheduleCache.has(c.slug)) return scheduleCache.get(c.slug)!;
   const out: Week[] = [];
@@ -446,7 +450,7 @@ export function schedule(c: Course): Week[] {
     for (let n = 7; n <= 12; n++) out.push(exam10UnitWeek(c.level, n, w++));
     out.push(exam10CheckWeek(c.level, "R2", w++));
     out.push(exam10CheckWeek(c.level, "T", w++));
-  } else {
+  } else if (c.series === "ielts") {
     let w = 1;
     out.push(ieltsStarterWeek(c.level, w++));
     for (let n = 1; n <= 6; n++) out.push(ieltsUnitWeek(c.level, n, w++));
@@ -462,13 +466,15 @@ export function schedule(c: Course): Week[] {
 /** Minutes of homework a week, on average, from the schedule. */
 export function homeworkPerWeek(c: Course): number {
   const s = schedule(c);
+  if (!s.length) return 0;
   const total = s.reduce((n, w) => n + w.days.filter((d) => d.kind === "homework").reduce((m, d) => m + d.minutes, 0), 0);
   return Math.round(total / s.length / 5) * 5;
 }
 
 /** Card colours: Core English uses the level colours; the IELTS courses have their own. */
 export function courseColor(c: Course): { solid: string; soft: string; text: string } {
-  if (c.series === "exam10") return { solid: "bg-tang-600", soft: "bg-butter-100", text: "text-tang-600" };
+  const own = seriesInfo(c.series).page?.colour;
+  if (own) return own;
   if (c.series === "ielts")
     return ({ I5: { solid: "bg-brand-600", soft: "bg-brand-50", text: "text-brand-700" }, I7: { solid: "bg-lv-c1", soft: "bg-rose-100", text: "text-rose-500" }, I8: { solid: "bg-ink", soft: "bg-paper-2", text: "text-ink" } } as Record<string, { solid: string; soft: string; text: string }>)[c.level];
   return levelColor(c.level);

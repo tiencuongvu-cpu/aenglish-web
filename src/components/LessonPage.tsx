@@ -8,7 +8,8 @@ import SiteHeader from "@/components/SiteHeader";
 import { ListenBar } from "@/components/Speak";
 import { parseLesson, readingText } from "@/lib/lesson";
 import { enrichVocab } from "@/lib/dictionary/enrich";
-import { KIND_LABEL, postDate, readingMinutes, type Post } from "@/lib/posts";
+import CoursesNow from "@/components/CoursesNow";
+import { HELLO_SLUG, KIND_LABEL, postDate, readingMinutes, type Post } from "@/lib/posts";
 import { COURSE_LABEL, readTags, SKILL_LABEL, TYPE_LABEL } from "@/lib/tips/taxonomy";
 
 /** A study tip's skill, question type and courses, each linking to the matching /tips filter. */
@@ -113,6 +114,7 @@ export default async function LessonPage({ post }: { post: Post }) {
             )}
             {post.kind === "news" && listenText && <StoryPracticeLoader text={listenText} />}
             <LessonBody blocks={enrichVocab(blocks)} dropCap={post.kind === "news"} letters={post.kind === "news"} />
+            {post.slug === HELLO_SLUG && <CoursesNow />}
           </article>
 
           <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">

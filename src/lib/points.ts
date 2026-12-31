@@ -1,4 +1,4 @@
-import { SERIES_NAME } from "./course/catalogue";
+import { SERIES } from "./course/series";
 import type { Pricing } from "./course/pricing";
 /**
  * Aenglish points (migration 020). Students earn points for study and good results, and can turn them into
@@ -137,8 +137,4 @@ export function boardSince(range: "month" | "week" | "all", today = new Date(Dat
 }
 
 /** Prices and the offer come from Admin > Prices and offers, so /points always matches the course pages. */
-export const examplePrices = (p: Pricing) => [
-  { name: `${SERIES_NAME.core} (A1–C2), one level`, list: p.core },
-  { name: `${SERIES_NAME.ielts} course`, list: p.ielts },
-  { name: "Grade 10 Entrance English course", list: p.exam10 },
-];
+export const examplePrices = (p: Pricing) => SERIES.map((s) => ({ name: s.id === "core" ? `${s.school} (A1–C2), one level` : `${s.name} course`, list: p[s.id] }));

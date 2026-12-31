@@ -25,6 +25,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Every course is in every introduction
+        run: JITI_ALIAS="{\"@\":\"$PWD/src\"}" npx jiti scripts/check-course-intros.ts
       - name: Types
         run: npx tsc --noEmit
       - name: Lint

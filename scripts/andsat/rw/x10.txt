@@ -31,7 +31,7 @@ P The expedition's cook, whose diary is the only one to have ______ no heroes: t
 E Khung: "The expedition's cook records no heroes".
 K Records ở đây là ĐỘNG TỪ. Bỏ phần whose... giữa hai phẩy rồi đọc lại khung để kiểm tra.
 #BOU X
-P Only when the paint was examined under ultraviolet light did the restorers see what the artist had ______ beneath the bowl of fruit lay a second face.
+P Only when the paint was examined under ultraviolet light did the restorers see what the artist had ______ beneath the bowl of fruit lay a second face. It was that of a young man, and he appeared to be laughing.
 + hidden:
 - hidden || Đọc thành "hidden beneath the bowl", rồi "lay" không có chỗ bám: run-on.
 - hidden, || Comma splice, vì "beneath the bowl of fruit lay a second face" là câu đảo đầy đủ.
@@ -55,7 +55,7 @@ P Critics who had called the first building cold called the second, which was bu
 E Khung: "Critics... called the second 'warm as a summer afternoon.'" Trích dẫn là bổ ngữ nên chỉ có dấu phẩy đóng phần chèn.
 K Phẩy ở đây KHÔNG phải để mở lời trích; nó đóng phần which... Bỏ phần chèn: "called the second 'warm...'", không cần dấu nào.
 #BOU X
-P It is not the length of the marathon that defeats most ______ rather, it is the speed at which they run the first five kilometers.
+P It is not the length of the marathon that defeats most ______ rather, it is the speed at which they run the first five kilometers. A runner who feels strong at the start is the one most likely to be walking at the end.
 + runners;
 - runners, || Comma splice, vì "it is the speed" là câu đầy đủ.
 - runners, but || But rather, với phẩy sau rather và chủ ngữ mới: thừa từ nối.
@@ -63,7 +63,7 @@ P It is not the length of the marathon that defeats most ______ rather, it is th
 E Rather là trạng từ nối như however: chấm phẩy trước, phẩy sau.
 K So với "not A but rather B" (B là cụm từ, dùng phẩy). Ở đây sau rather là câu đầy đủ "it is the speed...", nên phải tách bằng chấm phẩy.
 #BOU X
-P To those who asked how a deaf woman could compose, she had an answer ______ in its patience: "I hear everything. It is only the outside that is quiet."
+P To those who asked how a deaf woman could compose, she had an answer ______ in its patience: "I hear everything. It is only the outside that is quiet." She would then return to the piano and play, without a single mistake, whatever they had asked about.
 + remarkable
 - , remarkable || Phẩy lẻ, và cụm tính từ ở đây gắn chặt với answer.
 - : remarkable || Hai chấm thứ hai trong câu, và chưa tới lời đáp.
@@ -71,7 +71,7 @@ P To those who asked how a deaf woman could compose, she had an answer ______ in
 E "an answer remarkable in its patience" là cụm danh từ có tính từ đứng sau, liền khối.
 K Tính từ có phần bổ sung (remarkable in its patience) đứng SAU danh từ. Thay bằng "an answer that was remarkable in...": không có dấu nào.
 #BOU X
-P The trees along the avenue were planted in 1911 and, as the drought of 2022 made ______ been watered by an underground stream that no one had suspected.
+P The trees along the avenue were planted in 1911 and, as the drought of 2022 made ______ been watered by an underground stream that no one had suspected. Its course was mapped that autumn by following the greenest leaves.
 + clear, had
 - clear had || Phần chèn "as the drought..." mở bằng phẩy sau and thì phải đóng bằng phẩy.
 - clear: had || Hai chấm không đóng được phần chèn mở bằng phẩy.

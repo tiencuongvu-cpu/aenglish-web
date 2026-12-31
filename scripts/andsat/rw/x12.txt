@@ -39,7 +39,7 @@ P A chess computer examines millions of positions and chooses the best. A grandm
 E "Đáng ngạc nhiên" rồi tới ý còn quan trọng hơn: More to the point.
 K Hai câu cùng nói về "việc bà ấy từng thắng": (1) lạ, (2) có ý nghĩa gì. Câu 2 đi vào trọng tâm hơn câu 1, nên cần từ báo tăng mức quan trọng.
 #TRA X
-P It would be convenient to believe that the two sisters quarreled over their father's will. The letters show no such thing. They show, ______ a disagreement about a dog.
+P It would be convenient to believe that the two sisters quarreled over their father's will. The letters show no such thing. They show, ______ a disagreement about a dog. The dog, a brown spaniel, is mentioned in eleven of the letters; the will is mentioned in none.
 + rather,
 - moreover, || "No such thing" đã phủ định; cần từ thay thế, không phải thêm ý.
 - accordingly, || Không phải hệ quả.

@@ -73,7 +73,7 @@ T Lengths of Rivers' Main Channels Measured with Different Rulers
 R River|100-km ruler|10-km ruler|1-km ruler
 R Osk|610|640|655
 R Vell|520|690|910
-P Two rivers may trade places in a list of lengths, geographer Pia Storm notes, depending on how finely they are measured. The effect is greatest for rivers that wind. The Vell illustrates her point: ______
+P A river follows every bend in its bed, but a long ruler laid along a map does not. Two rivers may trade places in a list of lengths, geographer Pia Storm notes, depending on how finely they are measured. The effect is greatest for rivers that wind. The Vell illustrates her point: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + it is shorter than the Osk by the coarsest measure but longer by the other two.
 - it is longer than the Osk by the finest measure, at 910 kilometers rather than 655. || Chỉ một thước, chưa thấy "đổi chỗ".
@@ -157,7 +157,7 @@ R Voters|First choice|Second choice|Third choice
 R 120|Lake|Garden|Plaza
 R 100|Plaza|Garden|Lake
 R 80|Garden|Plaza|Lake
-P In a vote for a single favorite, the Lake design won. A mathematician remarked that the result was a peculiar one, since if the Lake had faced either of the other designs alone, ______
+P Three hundred residents were asked to rank three designs for a new park, but only their first choices were counted. In a vote for a single favorite, the Lake design won. A mathematician remarked that the result was a peculiar one, since if the Lake had faced either of the other designs alone, ______
 Q Which choice most effectively uses data from the table to complete the text?
 + it would have lost, with 180 of the 300 voters preferring the other design.
 - it would have won, with 120 of the 300 voters naming it as their first choice. || 120 trên 300 là thiểu số khi chỉ có hai lựa chọn.

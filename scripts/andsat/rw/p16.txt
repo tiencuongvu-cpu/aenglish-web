@@ -153,7 +153,7 @@ Q What does the text most strongly suggest about the mothers?
 - They are pleased that the children have become quieter than before. || "Began to listen for a noise": họ nhớ tiếng ồn.
 E Trước than ồn, nay lắng nghe tiếng ồn đó: họ tiếc sự vui vẻ của trẻ.
 #COT E
-P A farmer claims that playing music helps her cows to give more milk.
+P Dairy farmers have long looked for simple ways to raise the amount of milk that their herds produce. Some change the food, and others change the hours of milking. A farmer claims that playing music helps her cows to give more milk. She plays slow piano pieces in the barn.
 Q Which finding, if true, would most directly support the farmer's claim?
 + The cows gave 3% more milk in weeks with music than in weeks without it.
 - The cows gave the most milk in spring, when there was fresh grass to eat. || Do cỏ tươi.
@@ -161,7 +161,7 @@ Q Which finding, if true, would most directly support the farmer's claim?
 - The cows on a nearby farm, where no music is played, are of another breed. || Khác giống nên không so được.
 E Cùng đàn bò, chỉ khác có nhạc hay không, và đo đúng lượng sữa.
 #COT E
-P "The Mountain Road" is a poem by an imagined writer. In the poem, the speaker describes feeling small in the presence of nature.
+P "The Mountain Road" is a poem by an imagined writer. In the poem, the speaker describes feeling small in the presence of nature. The poem follows a traveler who climbs for a whole day to reach a village on the other side of a pass, stopping often to look up.
 Q Which quotation from the poem most effectively illustrates the claim?
 + "Beneath that wall of stone and cloud I stood, / a single ant beside a giant's shoe."
 - "The road was long, but I had bread and tea, / and walked it singing till the sun went down." || Vui vẻ, không thấy nhỏ bé.
@@ -169,7 +169,7 @@ Q Which quotation from the poem most effectively illustrates the claim?
 - "I know each turn, each bridge, each fallen tree; / this mountain holds no secrets now for me." || Tự tin, làm chủ thiên nhiên.
 E Con kiến bên chiếc giày khổng lồ: hình ảnh nhỏ bé.
 #COT E
-P Scientists claim that wearing a hat in summer keeps a person's body cooler.
+P On hot days, the body can take in heat from the sun faster than it can get rid of it. Doctors therefore advise people to rest in the shade. Scientists claim that wearing a hat in summer keeps a person's body cooler. The scientists plan to test this claim in a city park.
 Q Which finding, if true, would most directly support the claim?
 + Walkers who wore hats had lower temperatures after an hour in the sun.
 - Walkers who wore hats said that they had bought them for their color. || Lý do mua mũ.
@@ -177,7 +177,7 @@ Q Which finding, if true, would most directly support the claim?
 - Walkers who wore hats walked in the park more often than others did. || Nói về số lần đi.
 E Đo nhiệt độ cơ thể sau khi ra nắng, có mũ và không mũ.
 #COT M
-P Geographer Ruth Anand argues that the shape of one country's railway network, in which nearly every line leads to a port, shows that it was built to export goods rather than to connect the country's own towns.
+P A map can sometimes reveal what its makers intended. Geographer Ruth Anand argues that the shape of one country's railway network, in which nearly every line leads to a port, shows that it was built to export goods rather than to connect the country's own towns.
 Q Which finding, if true, would most directly support Anand's argument?
 + The first lines ran from mines straight to harbors, passing large towns without stopping.
 - The first lines were built by workers who came from many different parts of the country. || Ai xây không cho biết mục đích.
@@ -185,7 +185,7 @@ Q Which finding, if true, would most directly support Anand's argument?
 - The first lines carried so many passengers between towns that new stations were added. || Ngược: phục vụ nối các thị trấn.
 E Từ mỏ thẳng ra cảng, bỏ qua thị trấn lớn: đúng mục đích xuất hàng.
 #COT M
-P Psychologist Ola Brandt proposes that people enjoy a meal more when they have waited for it.
+P Restaurants usually try to bring food to the table as quickly as they can. This may be a mistake. Psychologist Ola Brandt proposes that people enjoy a meal more when they have waited for it. A short delay, Brandt suggests, gives anticipation time to grow.
 Q Which finding, if true, would most directly support Brandt's proposal?
 + Diners served the same soup rated it higher after a wait of fifteen minutes than after none.
 - Diners who waited fifteen minutes were served larger bowls of soup than those who had not waited. || Lượng súp khác nhau: biến gây nhiễu.
@@ -193,7 +193,7 @@ Q Which finding, if true, would most directly support Brandt's proposal?
 - Diners rated the soup higher when it was made with fresh vegetables than when it was made with frozen. || Yếu tố nguyên liệu.
 E Cùng món súp, chỉ khác thời gian chờ.
 #COT M
-P In the imagined writer Marta Kell's novel "Low Tide," a critic claims, the sea is presented as something that takes without malice.
+P In the imagined writer Marta Kell's novel "Low Tide," a critic claims, the sea is presented as something that takes without malice. The story is told by Ada Finn, whose family has fished from the same small harbor for four generations and has paid dearly for it.
 Q Which quotation from "Low Tide" most effectively illustrates the claim?
 + "The sea had her brother's boat, as it had had her father's. It meant nothing by it. It was only being the sea."
 - "The sea hated them. You could hear it at night, dragging its chains up the beach and calling each man by name." || Biển ác ý.
@@ -201,7 +201,7 @@ Q Which quotation from "Low Tide" most effectively illustrates the claim?
 - "The sea was flat that morning and as gray as a plate, and the boats sat on it like crumbs that no one had cleared." || Chỉ tả cảnh.
 E "Had her brother's boat" (lấy đi) + "meant nothing by it" (không ác ý).
 #COT M
-P Researchers claim that crows on one island learn to make tools by watching their parents rather than being born with the skill.
+P On a remote island, crows use hooked sticks to pull insects from holes in trees. No other birds in the region do this. Researchers claim that crows on one island learn to make tools by watching their parents rather than being born with the skill. Young crows stay near their parents for almost two years.
 Q Which finding, if true, would most directly support the claim?
 + Crows raised apart from adults poked at sticks but never shaped them into hooks.
 - Crows raised apart from adults made hooks as quickly as wild crows of the same age did. || Tự làm được thì là bẩm sinh: chống luận điểm.
@@ -209,7 +209,7 @@ Q Which finding, if true, would most directly support the claim?
 - Crows on the island live longer than crows of the same species do on the mainland. || Nói về tuổi thọ.
 E Không có chim lớn để xem thì không làm được móc: phải học.
 #COT H
-P Historian Amara Obi contends that the city's famous bread riots of 1789 were not spontaneous but were organized in advance.
+P On a single morning in that year, crowds broke into bakeries across the city and carried off flour and loaves. Officials called it a sudden outburst of anger. Historian Amara Obi contends that the city's famous bread riots of 1789 were not spontaneous but were organized in advance.
 Q Which finding, if true, would most strongly support Obi's contention?
 + Crowds gathered at eleven bakeries, miles apart, within the same quarter of an hour.
 - Crowds were made up mostly of people who had not eaten any bread for several days. || Đói giải thích cả nổi dậy tự phát.
@@ -217,7 +217,7 @@ Q Which finding, if true, would most strongly support Obi's contention?
 - Crowds broke the windows of the bakeries but left most of the other shops untouched. || Giận tiệm bánh, tự phát hay tổ chức đều hợp.
 E Mười một nơi cách xa cùng lúc: tin không kịp truyền, nên phải hẹn trước.
 #COT H
-P Linguist Pavel Dorn claims that children invent grammar rather than simply repeating what they hear.
+P Between the ages of two and four, children go from speaking single words to speaking in full sentences. It is often supposed that they do this by copying the adults around them. Linguist Pavel Dorn claims that children invent grammar rather than simply repeating what they hear.
 Q Which finding, if true, would most strongly support Dorn's claim?
 + Young children regularly say "goed" and "mouses," forms that adults around them never use.
 - Young children use the words "went" and "mice" correctly soon after hearing adults say them. || Lặp lại: chống luận điểm.
@@ -225,7 +225,7 @@ Q Which finding, if true, would most strongly support Dorn's claim?
 - Young children whose parents speak to them often know more words than other children do. || Lượng từ phụ thuộc điều nghe được.
 E Không thể bắt chước dạng chưa từng nghe: trẻ tự áp quy tắc.
 #COT H
-P An ecologist argues that the decline of a meadow's wildflowers was caused by the end of grazing, since sheep had kept the taller grasses short, and not by the dry summers that began at about the same time.
+P For a century, the meadow above the village of Aldmoor was famous for its orchids and bluebells. Few remain today. An ecologist argues that the decline of a meadow's wildflowers was caused by the end of grazing, since sheep had kept the taller grasses short, and not by the dry summers that began at about the same time.
 Q Which finding, if true, would most strongly support the ecologist's argument?
 + In a nearby meadow with the same weather, where sheep still graze, the wildflowers have not declined.
 - In a nearby meadow with wetter weather, where sheep still graze, the wildflowers have not declined. || Khác cả hai yếu tố: không phân biệt được.
@@ -239,7 +239,7 @@ R Aldo|12|25
 R Brill|18|17
 R Corin|22|9
 R Dell|15|15
-P A band is planning an outdoor concert for the autumn and wants the city with the fewest rainy days. It should choose ______
+P Weather can ruin an evening of music under the open sky. A band is planning an outdoor concert for the autumn and wants the city with the fewest rainy days. It should choose ______
 Q Which choice most effectively uses data from the table to complete the text?
 + Corin, which has 9 rainy days in the autumn.
 - Aldo, which has 12 rainy days in the spring. || Sai mùa; mùa thu Aldo có 25.
@@ -252,7 +252,7 @@ R Animal|In the wild|In zoos
 R Lion|12|18
 R Rabbit|2|8
 R Parrot|40|55
-P Many animals live longer in zoos than in the wild. Rabbits, for example, live an average of ______
+P Animals in the wild must find food, escape from hunters, and survive disease without any help. Many animals live longer in zoos than in the wild. Rabbits, for example, live an average of ______
 Q Which choice most effectively uses data from the table to complete the text?
 + 8 years in zoos but only 2 in the wild.
 - 2 years in zoos but as many as 8 in the wild. || Đảo hai cột.
@@ -265,7 +265,7 @@ R Class|Bake sale|Car wash
 R 7A|140|210
 R 7B|230|90
 R 7C|160|165
-P The three classes raised money in two ways. Only one class raised more from its bake sale than from its car wash: ______
+P Three classes at Hill School are raising money for a trip to the science museum in the capital. The three classes raised money in two ways. Only one class raised more from its bake sale than from its car wash: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + 7B, which raised $230 from its bake sale and $90 from its car wash.
 - 7A, which raised $140 from its bake sale and $210 from its car wash. || Rửa xe nhiều hơn.
@@ -278,7 +278,7 @@ R Light|Lettuce|Basil
 R Red|14|9
 R Blue|10|15
 R White|13|13
-P A greenhouse owner can install only one kind of light and must grow both lettuce and basil beneath it. A botanist recommends white light, which is not the best for either plant but ______
+P Plants use some colors of light better than others, and not every plant prefers the same color. A greenhouse owner can install only one kind of light and must grow both lettuce and basil beneath it. A botanist recommends white light, which is not the best for either plant but ______
 Q Which choice most effectively uses data from the table to complete the text?
 + produces 13 centimeters of growth in each, whereas red and blue light each favor one plant over the other.
 - produces 13 centimeters of growth in lettuce, which is only 1 centimeter less than the growth under red light. || Chỉ nói về rau diếp.
@@ -291,7 +291,7 @@ R Age|Election held alone|Election held on a national election day
 R 18–29|9|41
 R 30–64|28|60
 R 65 and over|52|71
-P A political scientist argues that moving local elections to national election days would do more than increase turnout: it would also make voters more representative of the whole population. She notes that ______
+P In one country, some cities choose their mayors on a day when nothing else is being decided. A political scientist argues that moving local elections to national election days would do more than increase turnout: it would also make voters more representative of the whole population. She notes that ______
 Q Which choice most effectively uses data from the table to support the argument?
 + turnout among the youngest residents would rise from about a sixth of the rate for the oldest to more than half of it.
 - turnout among the oldest residents would rise from 52% to 71%, which would still be the highest rate of any age group. || Cho thấy người già vẫn dẫn đầu.
@@ -304,7 +304,7 @@ R Telephone|New|After two years
 R Arc|20|11
 R Beam|17|15
 R Crest|22|12
-P A reviewer advises readers who keep a telephone for a long time not to choose by battery life when new. Data from the table support this advice: ______
+P A telephone's battery holds a little less energy each time that it is charged. A reviewer advises readers who keep a telephone for a long time not to choose by battery life when new. Data from the table support this advice: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + the Beam has the shortest battery life when new but the longest after two years.
 - the Crest has the longest battery life when new, lasting 5 hours more than the Beam. || Đúng thứ mà người viết khuyên đừng dựa vào.
@@ -316,7 +316,7 @@ T Speed at Which Participants Solved a Puzzle (Seconds)
 R Condition|First attempt|Second attempt
 R Rested between attempts|95|61
 R Practiced between attempts|96|70
-P Psychologist Dov Harel expected that participants who practiced between two attempts at a puzzle would improve more than those who rested. The results surprised him: ______
+P People who are stuck on a problem often find the answer after they have put it aside for a while. Psychologist Dov Harel expected that participants who practiced between two attempts at a puzzle would improve more than those who rested. The results surprised him: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + those who rested improved by 34 seconds, while those who practiced improved by 26.
 - those who rested took 95 seconds at first, about the same as those who practiced. || Hai nhóm xuất phát ngang nhau, không bất ngờ.
@@ -329,7 +329,7 @@ R Decade|"horseless carriage"|"automobile"
 R 1890s|14|6
 R 1900s|11|58
 R 1910s|3|120
-P New inventions are often named at first for what they lack. Linguist Mei Tan observes that such names tend to fade once the invention becomes familiar. The phrase "horseless carriage" follows this pattern: ______
+P New inventions are often named at first for what they lack. Linguist Mei Tan observes that such names tend to fade once the invention becomes familiar. The phrase "horseless carriage" follows this pattern: ______ A name that says what is missing makes sense only to people who still expect to find it.
 Q Which choice most effectively uses data from the table to complete the text?
 + it was more common than "automobile" in the 1890s but appeared in only 3 of every 10,000 books by the 1910s.
 - it appeared in 11 of every 10,000 books in the 1900s, when "automobile" appeared in 58 of every 10,000 of them. || Một thời điểm, chưa thấy phai dần từ vị trí đầu.
@@ -342,7 +342,7 @@ R Year|Passengers (millions)|Complaints
 R 2015|4|2,000
 R 2020|2|1,400
 R 2025|8|3,200
-P A newspaper reported that the airline's service had never been worse than in 2025, when complaints reached a record 3,200. A more careful reading of the figures suggests that ______
+P An airline's reputation depends heavily on how its passengers feel that they have been treated. A newspaper reported that the airline's service had never been worse than in 2025, when complaints reached a record 3,200. A more careful reading of the figures suggests that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + service was at its worst in 2020, when there were 700 complaints for every million passengers.
 - service was at its worst in 2015, when there were 500 complaints for every million passengers. || Tính đúng 500, nhưng 2020 là 700.
@@ -354,7 +354,7 @@ T Average Hours of Sleep before and after a School Changed Its Starting Time
 R School|Before|After
 R Changed from 7:30 to 8:30|6.9|7.6
 R Did not change|7.0|7.2
-P Parents at the first school credit the later start with the whole of the increase in their children's sleep. A researcher suggests a smaller figure for the effect of the change, noting that ______
+P Two years ago, one of the two high schools in a town began to start its lessons an hour later. Parents at the first school credit the later start with the whole of the increase in their children's sleep. A researcher suggests a smaller figure for the effect of the change, noting that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + sleep also rose by 0.2 hours at the other school, so the change may account for only 0.5 of the 0.7 hours gained.
 - sleep rose by 0.7 hours at the first school, a gain of more than forty minutes for each of the students every night. || Đó là con số của phụ huynh.
@@ -380,7 +380,7 @@ R Group|School A|School B
 R Students from low-income families|62|66
 R Other students|81|84
 R All students|77|71
-P A magazine ranked School A above School B because its students' average score was higher. A principal replied that any given student might be better served at School B, since ______
+P Every year, a national magazine publishes a list of the country's best schools. A magazine ranked School A above School B because its students' average score was higher. A principal replied that any given student might be better served at School B, since ______
 Q Which choice most effectively uses data from the table to complete the text?
 + students from low-income families and other students alike scored higher there.
 - students from low-income families scored lower than other students at both of the schools. || Đúng ở cả hai trường, không ủng hộ B.
@@ -483,70 +483,70 @@ Q Which choice best states the main purpose of the text?
 - To describe a quarrel between a character and his wife about a dog || Không có cãi nhau.
 E Nói cộc lốc, nhưng đào hai tiếng, hố to như cho ngựa: ông rất đau lòng.
 #BOU H
-P The archive's catalog lists the photograph simply as "Harbor, ______ the back of the print, however, bears a date, a time, and the name of a ship.
+P The archive's catalog lists the photograph simply as "Harbor, ______ the back of the print, however, bears a date, a time, and the name of a ship. With these, it took a volunteer less than an hour to discover where it had been taken.
 + undated";
 - undated," || "The back of the print... bears a date" là câu đầy đủ: chỉ có phẩy là comma splice.
 - undated" || Hai câu dính liền: run-on.
 - undated": and || Hai chấm không đi cùng and.
 E Hai mệnh đề độc lập, however chèn giữa mệnh đề sau: chấm phẩy, đặt ngoài ngoặc kép.
 #FSS E
-P The cookies on the top plate ______ made without sugar.
+P My aunt has baked two kinds of cookies for the school fair. The cookies on the top plate ______ made without sugar. Those on the bottom plate contain nuts, so please ask before you give one to a child.
 + were
 - was || Số ít; chủ ngữ là cookies.
 - is || Số ít.
 - has been || Số ít.
 E Bỏ "on the top plate": The cookies were made.
 #FSS M
-P The pilot, like most of the passengers, ______ surprised when the clouds suddenly parted.
+P The flight had been dark and rough for nearly three hours. The pilot, like most of the passengers, ______ surprised when the clouds suddenly parted. Below lay the whole city, lit from one end to the other.
 + was
 - were || "Like most of the passengers" không làm chủ ngữ thành số nhiều.
 - have been || Số nhiều và sai thì.
 - being || Không phải động từ chia.
 E Chủ ngữ là the pilot, số ít. Cụm like... nằm giữa hai phẩy.
 #FSS M
-P For centuries, sailors navigated by the stars, but today most ships ______ on satellites.
+P For centuries, sailors navigated by the stars, but today most ships ______ on satellites. Some navies still teach the older method, however, in case the newer one should fail.
 + rely
 - relied || Quá khứ, trái với today.
 - relies || Số ít; ships là số nhiều.
 - had relied || Quá khứ hoàn thành, trái với today.
 E Today + ships: hiện tại đơn, số nhiều.
 #FSS H
-P The choreographer's notebooks show that by 1950 she ______ most of the movements that would later make her famous.
+P The choreographer's notebooks show that by 1950 she ______ most of the movements that would later make her famous. Critics who saw them on the stage ten years later assumed that they were new.
 + had already developed
 - has already developed || Hiện tại hoàn thành không đi với mốc by 1950.
 - already develops || Hiện tại đơn, sai thời gian.
 - will already have developed || Tương lai hoàn thành.
 E By + mốc quá khứ: quá khứ hoàn thành. "Would later" cũng cho thấy đang nhìn từ quá khứ.
 #TRA E
-P Nam studied the map for an hour before the trip. ______ he was able to find the hotel without asking anyone.
+P The hotel was in an old part of the city, where few of the streets had signs. Nam studied the map for an hour before the trip. ______ he was able to find the hotel without asking anyone.
 + Therefore,
 - However, || Hai câu thuận chiều.
 - For example, || Tìm được khách sạn là kết quả, không phải ví dụ.
 - Similarly, || Không so hai điều giống nhau.
 E Xem kỹ bản đồ nên tìm được đường.
 #TRA E
-P Many people think that spiders are insects. ______ they belong to a different group, along with scorpions and ticks.
+P Many people think that spiders are insects. ______ they belong to a different group, along with scorpions and ticks. An insect has six legs and a body in three parts, whereas a spider has eight legs and a body in two.
 + Actually,
 - As a result, || Không phải hệ quả của việc nghĩ sai.
 - Likewise, || Không giống nhau.
 - Next, || Không có trình tự.
 E Sửa một hiểu lầm: Actually = thật ra.
 #TRA M
-P A sundial tells the time only when the sun is shining. ______ it is useless at night and on cloudy days.
+P A sundial tells the time only when the sun is shining. ______ it is useless at night and on cloudy days. People who depended on one often kept a water clock as well, which worked in any weather.
 + In other words,
 - Nevertheless, || Câu sau không trái câu trước.
 - By contrast, || Không so hai thứ.
 - For instance, || Câu sau nói lại toàn bộ ý, không nêu một trường hợp nhỏ.
 E "Only when the sun is shining" = vô dụng khi không có nắng: diễn đạt lại.
 #TRA M
-P The first edition of the dictionary took seventy years to complete. The second, ______ was finished in just five, thanks to computers.
+P The first edition of the dictionary took seventy years to complete. The second, ______ was finished in just five, thanks to computers. Editors no longer had to sort millions of paper slips by hand, as their predecessors had done.
 + by comparison,
 - as a result, || Bản hai nhanh nhờ máy tính, không phải do bản một chậm.
 - for example, || Không phải ví dụ.
 - in addition, || Không phải thêm ý cùng chiều.
 E So bảy mươi năm với năm năm: by comparison.
 #TRA M
-P The restaurant was praised in three newspapers last spring. ______ it has been almost impossible to get a table.
+P The Lotus House seats only thirty people and does not accept reservations. The restaurant was praised in three newspapers last spring. ______ it has been almost impossible to get a table. On Saturdays, the line outside begins to form at four o'clock.
 + Since then,
 - Even so, || Khen thì đông khách là thuận, không ngược.
 - In contrast, || Không đối lập.
@@ -571,6 +571,7 @@ N The Sahara is the largest hot desert in the world.
 N It covers about 9 million square kilometers.
 N It has not always been dry.
 N About 6,000 years ago, it had lakes and grassland.
+N It stretches across the northern part of Africa.
 Q The student wants to describe how the Sahara has changed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The Sahara is a desert today, but it had lakes and grassland about 6,000 years ago.
 - The Sahara, which covers 9 million square kilometers, is the largest hot desert. || Không có thay đổi.
@@ -582,6 +583,7 @@ N Giraffes have very long necks.
 N A giraffe's neck has seven bones.
 N A human neck also has seven bones.
 N Each bone in a giraffe's neck can be 25 centimeters long.
+N Giraffes use their long necks to reach leaves high in trees.
 Q The student wants to point out a surprising similarity between giraffes and humans. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Despite its great length, a giraffe's neck has seven bones, just as a human's does.
 - A giraffe's neck is much longer than a human's because its bones are very long. || Điểm khác.
@@ -593,6 +595,8 @@ N The Moon has almost no air.
 N There is no wind or rain on its surface.
 N Astronauts left footprints there in 1969.
 N The footprints are still there today.
+N Six missions landed people there between 1969 and 1972.
+N Rocks that they brought back are kept in Houston, Texas.
 Q The student wants to explain why the footprints have lasted. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The footprints have lasted because the Moon has no wind or rain to wear them away.
 - The footprints were left on the surface of the Moon by astronauts in the year 1969. || Không có lý do.
@@ -616,6 +620,7 @@ N Sound travels at about 340 meters per second in air.
 N It travels at about 1,500 meters per second in water.
 N It travels at about 5,000 meters per second in steel.
 N Particles in steel are packed closely and joined firmly.
+N The speed also changes with temperature.
 Q The student wants to make a generalization supported by the data. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Sound seems to travel faster in a liquid than in a gas and faster still in a solid.
 - Sound travels at about 5,000 meters per second in steel, which is a very hard material. || Một dữ kiện, không khái quát.
@@ -707,7 +712,7 @@ Q The student wants to argue that the public's view of who gave the world penici
 - Florey, Chain, and Heatley began their work at Oxford in 1939, and by 1941 they had treated a patient. || Có đóng góp, thiếu cách nhìn chưa đầy đủ.
 E Cách nhìn của công chúng (Fleming) + phần bị thiếu (nhóm Oxford biến thành thuốc).
 #COT M
-P Gardener Ines Falk claims that marigolds planted beside tomatoes keep whiteflies away from the tomatoes by their smell.
+P Whiteflies are tiny insects that feed on tomato leaves and can ruin a crop within weeks. Many gardeners try to control them without using poison. Gardener Ines Falk claims that marigolds planted beside tomatoes keep whiteflies away from the tomatoes by their smell.
 Q Which finding, if true, would most directly support the claim?
 + Tomatoes beside a cloth that had been soaked in marigold scent attracted fewer whiteflies than those beside a plain cloth.
 - Tomatoes beside marigolds received more water during the summer than tomatoes that had been planted alone in the garden. || Khác về nước tưới, không nói mùi.
@@ -719,7 +724,7 @@ T Visitors to a Museum on Free and Paid Days
 R Day|Visitors|Share visiting for the first time (%)
 R Paid (Saturday)|800|15
 R Free (Sunday)|1,000|40
-P A trustee says that free Sundays merely give regular visitors a day without paying. The museum's director disagrees, pointing out that ______
+P A small art museum charges for admission on six days of the week and opens its doors to everyone on the seventh. A trustee says that free Sundays merely give regular visitors a day without paying. The museum's director disagrees, pointing out that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + 400 people came for the first time on the free day, compared with 120 on the paid day.
 - 1,000 people came on the free day, which was 200 more than the number on the paid day. || Người đến thêm có thể là khách quen.

@@ -75,7 +75,7 @@ Q Based on the text, how has Martin's opinion of the picture on the wall changed
 - He used to dislike it, but now it reminds him of home. || Ngược.
 E "He had always liked it, but... It was cheap": trước thích, nay thấy rẻ tiền.
 #COT E
-P A teacher believes that her students learn more from their mistakes when they correct the mistakes themselves.
+P After a test, some teachers mark every mistake and write in the right answer. A teacher believes that her students learn more from their mistakes when they correct the mistakes themselves.
 Q Which finding, if true, would most directly support the teacher's belief?
 + Students who corrected their own tests did better on the next test than students whose tests were corrected by the teacher.
 - Students who corrected their own tests said that the work was harder than having the teacher correct their tests for them. || Khó hơn chưa chắc học được nhiều hơn.
@@ -162,21 +162,21 @@ P By the time the fire truck arrived, the neighbors ______ the fire out with buc
 - have put || Hiện tại hoàn thành không đi với mốc quá khứ.
 E Dập lửa xong TRƯỚC khi xe tới: had put.
 #FSS M
-P The boat had turned over, but the shore was not far away. Swimming across the cold lake at night, ______
+P The boat had turned over, but the shore was not far away. It was the last night of the camping trip. Swimming across the cold lake at night, ______
 + the scouts could see the campfire on the far shore.
 - the campfire could be seen on the far shore. || Lửa trại không bơi.
 - there was a campfire on the far shore. || "There" không bơi.
 - it was easy to see the campfire on the far shore. || "It" không bơi.
 E Người bơi phải là chủ ngữ: the scouts.
 #TRA E
-P Tortoises move slowly, sleep a great deal, and eat very little. ______ they use up energy more slowly than almost any other animal their size.
+P Tortoises move slowly, sleep a great deal, and eat very little. ______ they use up energy more slowly than almost any other animal their size. This may be one reason that some of them live for more than a hundred years.
 + As a result,
 - However, || Câu sau thuận theo câu trước.
 - Instead, || Không có sự thay thế.
 - For example, || Đây là hệ quả, không phải ví dụ.
 E Chậm, ngủ nhiều, ăn ít: KẾT QUẢ là tốn ít năng lượng.
 #TRA E
-P Some foods last for years if they are kept dry. Rice and dried beans, ______ can be stored for decades without spoiling.
+P Some foods last for years if they are kept dry. Rice and dried beans, ______ can be stored for decades without spoiling. Scientists have cooked and eaten rice that was thirty years old.
 + for example,
 - however, || Câu sau minh họa, không đối lập.
 - instead, || Không thay thế.

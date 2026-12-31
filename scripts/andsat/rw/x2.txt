@@ -1,5 +1,5 @@
 #WIC X
-P Though the biographer professes to have no thesis, her neutrality is ______: the chapters are arranged so that each of the general's victories is followed at once by an account of what it cost.
+P Though the biographer professes to have no thesis, her neutrality is ______: the chapters are arranged so that each of the general's victories is followed at once by an account of what it cost. No reader reaches the final page in any doubt as to what she thinks of him.
 + illusory
 - exemplary || Khen ngợi sự trung lập, trong khi dấu hai chấm chứng minh nó không có thật.
 - inadvertent || Vô ý: việc sắp xếp chương cho thấy chủ ý.
@@ -7,7 +7,7 @@ P Though the biographer professes to have no thesis, her neutrality is ______: t
 E Bà nói không có luận điểm, nhưng cách sắp chương cho thấy có: sự trung lập chỉ là ảo.
 K Hai đáp án gần nghĩa nhau (exemplary, laudable) thường cùng sai. Đọc phần sau hai chấm trước: đó là bằng chứng. Hỏi: bằng chứng này ủng hộ hay lật tẩy sự trung lập?
 #WIC X
-P The minister's critics accuse him of vacillation, but the record suggests something closer to ______: at every stage he adopted whichever position his audience of the moment preferred.
+P The minister's critics accuse him of vacillation, but the record suggests something closer to ______: at every stage he adopted whichever position his audience of the moment preferred. He spoke for the tax to teachers and against it to shopkeepers, and he was never seen to hesitate before either.
 + opportunism
 - indecision || Đồng nghĩa với vacillation, trong khi "but" đòi một thứ khác.
 - obstinacy || Cố chấp: ngược với việc đổi theo người nghe.
@@ -78,7 +78,7 @@ Q Which finding, if true, would best answer the colleague's objection?
 E Lời phản bác: người bình tĩnh tự chọn viết. Chia nhóm ngẫu nhiên loại bỏ việc tự chọn.
 K Gọi tên lời phản bác: nhân quả ngược (hoặc tự chọn mẫu). Thuốc chữa chuẩn là phân nhóm ngẫu nhiên. Đáp án "giữ thói quen 10 năm" nghe mạnh nhưng dính đúng lỗi đó.
 #COT X
-P In a famous essay, critic Dora Whitcombe claims that the novelist's narrators are least reliable when they sound most certain.
+P In a famous essay, critic Dora Whitcombe claims that the novelist's narrators are least reliable when they sound most certain. Whitcombe reaches this conclusion after comparing what the narrators of nine novels tell the reader with what the plots of those novels later reveal to be the case.
 Q Which observation about the novels, if true, would most directly support Whitcombe's claim?
 + Statements that a narrator introduces with "without question" or "as everyone knows" are usually contradicted by later events.
 - Narrators who admit to having a poor memory often give accounts that are contradicted by those of other characters. || Đây là người kể KHÔNG chắc chắn.
@@ -127,7 +127,7 @@ P The orchestra's oldest instrument, a cello made in 1690 and rebuilt at least f
 E Khung câu: The orchestra's oldest instrument, [a cello ... times], is less remarkable.
 K Gạch bỏ phần chèn để thấy khung: "The oldest instrument ___ less remarkable". Cần đúng một dấu phẩy đóng và một động từ.
 #BOU X
-P Most of the letters are short and practical. The last ______ written the night before the voyage, runs to thirty pages and mentions the ship only once.
+P Most of the letters are short and practical. The last ______ written the night before the voyage, runs to thirty pages and mentions the ship only once. It was the only one that he asked his sister not to show to anyone.
 + one, however,
 - one, however || Thiếu phẩy đóng: however chèn cần hai dấu, và sau đó là cụm phân từ chèn.
 - one; however, || Chấm phẩy cắt "The last one" khỏi động từ runs.
@@ -135,7 +135,7 @@ P Most of the letters are short and practical. The last ______ written the night
 E "However" chèn giữa câu cần phẩy hai bên; phẩy sau however đồng thời mở cụm "written the night before the voyage", đóng sau voyage.
 K However không phải lúc nào cũng cần chấm phẩy. Kiểm tra bên trái: "The last one" không phải mệnh đề độc lập, nên chỉ có thể dùng phẩy.
 #FSS X
-P Among the papers left by the two botanists ______ a sketch of a flower that neither of them ever managed to find again.
+P Among the papers left by the two botanists ______ a sketch of a flower that neither of them ever managed to find again. It has six petals, two of them striped, and a note beside it says only, "Near the second waterfall."
 + was
 - were || Chủ ngữ đứng SAU động từ: a sketch (số ít), không phải papers hay botanists.
 - being || Không phải động từ chia.

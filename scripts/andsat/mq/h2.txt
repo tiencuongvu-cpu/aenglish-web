@@ -1,0 +1,302 @@
+#EQV H
+Q The expression $(3x - 4)(2x + 5) - (x - 2)^2$ is equivalent to $ax^2 + bx + c$, where $a$, $b$, and $c$ are constants. What is the value of $b$?
++ $11$
+- $3$ || Trừ bình phương mà quên đổi dấu $-4x$: phải là $7x + 4x$.
+- $7$ || Chỉ lấy hệ số từ tích đầu; bình phương cũng đóng góp $4x$.
+- $-20$ || Đây là hằng số của tích đầu.
+S $(3x - 4)(2x + 5) = 6x^2 + 7x - 20$.
+S $(x - 2)^2 = x^2 - 4x + 4$.
+S Hệ số của $x$: $7 - (-4) = 11$.
+K Chỉ hỏi $b$ thì chỉ tính các số hạng chứa $x$. Bỏ qua phần còn lại.
+I Tích đầu cho $15x - 8x = 7x$; bình phương cho $-4x$; trừ đi thành cộng.
+D Vẽ biểu thức f(x), rồi gõ (f(1) - f(-1))/2: đó chính là b.
+V (f=>(f(1)-f(-1))/2===(11))(x=>(3*x-4)*(2*x+5)-(x-2)**2)
+#EQV H
+Q Which expression is equivalent to $\frac{4}{x - 3} - \frac{2}{x + 1}$, where $x > 3$?
++ $\frac{2x + 10}{(x - 3)(x + 1)}$
+- $\frac{2x - 2}{(x - 3)(x + 1)}$ || Quên đổi dấu khi trừ $2(x - 3)$: phải là $-2x + 6$.
+- $\frac{2}{(x - 3)(x + 1)}$ || Trừ thẳng hai tử số mà không quy đồng.
+- $\frac{6x - 2}{(x - 3)(x + 1)}$ || Cộng hai phân thức thay vì trừ.
+S Quy đồng: $\frac{4(x + 1) - 2(x - 3)}{(x - 3)(x + 1)}$.
+S Tử số: $4x + 4 - 2x + 6 = 2x + 10$.
+K Mẫu chung là tích hai mẫu. Mỗi tử nhân với mẫu **của phân thức kia**.
+I Thử $x = 4$: đề cho $4 - 0.4 = 3.6$; đáp án đúng cho $\frac{18}{5} = 3.6$.
+D Vẽ biểu thức đề và từng đáp án, tìm đồ thị trùng khít.
+V [4,5,9].every(x=>abs(4/(x-3)-2/(x+1)-(2*x+10)/((x-3)*(x+1)))<1e-9)
+#EQV H
+Q Which expression is equivalent to $\frac{(16x^8)^{\frac{3}{4}}}{2x^2}$, where $x > 0$?
++ $4x^4$
+- $6x^4$ || Lấy $16 \cdot \frac{3}{4} = 12$: số 16 cũng phải **lũy thừa**, không nhân.
+- $4x^3$ || Chia số mũ $6 \div 2$; khi chia hai lũy thừa cùng cơ số thì trừ số mũ.
+- $8x^4$ || Quên chia hệ số cho 2.
+S $16^{\frac{3}{4}} = (\sqrt[4]{16})^3 = 2^3 = 8$.
+S $(x^8)^{\frac{3}{4}} = x^6$.
+S $\frac{8x^6}{2x^2} = 4x^4$.
+K Tách hệ số và phần chữ làm hai việc riêng. Số mũ phân số: lấy căn trước, lũy thừa sau.
+I Thử $x = 1$: đề cho $\frac{8}{2} = 4$, loại ngay hai đáp án có hệ số khác 4.
+D Gõ biểu thức đề và từng đáp án với x > 0.
+V [1,2,3].every(x=>abs((16*x**8)**.75/(2*x*x)-4*x**4)<1e-6)
+#EQV H
+Q The expression $12x^2 + kx - 15$, where $k$ is a constant, can be rewritten as $(3x + 5)(4x + h)$, where $h$ is a constant. What is the value of $k$?
+A 11
+- -3 || Đây là $h$.
+- 29 || Sai dấu khi nhân $3x \cdot h$: với $h = -3$ số hạng này là $-9x$.
+S Hằng số: $5h = -15$, nên $h = -3$.
+S Hệ số của $x$: $3x(-3) + 5(4x) = -9x + 20x = 11x$.
+S $k = 11$.
+K So từng loại số hạng: hằng số cho $h$, rồi hệ số của $x$ cho $k$.
+I Chỉ cần hai tích chéo: "ngoài với ngoài" và "trong với trong".
+D Vẽ hai biểu thức với thanh trượt k, kéo tới khi trùng nhau.
+V [0,1,2].every(x=>12*x*x+A*x-15===(3*x+5)*(4*x-3))
+#EQV X
+Q If $x - \frac{3}{x} = 5$, where $x \ne 0$, what is the value of $x^2 + \frac{9}{x^2}$?
++ $31$
+- $25$ || Bình phương vế phải nhưng quên số hạng giữa $-6$.
+- $19$ || Sai dấu số hạng giữa: phải **cộng** 6 sang vế phải.
+- $34$ || Cộng 9 vào 25: số hạng giữa là 6, không phải 9.
+S Bình phương hai vế: $x^2 - 2 \cdot x \cdot \frac{3}{x} + \frac{9}{x^2} = 25$.
+S Số hạng giữa bằng $-6$, vì $x$ triệt tiêu.
+S $x^2 + \frac{9}{x^2} = 25 + 6 = 31$.
+K Hai số hạng có tích là hằng số: bình phương lên là xong, không cần tìm $x$.
+I Giải ra $x$ vẫn được nhưng $x$ là số vô tỉ, mất thời gian và dễ sai.
+D Gõ x - 3/x = 5, lấy một nghiệm gần đúng, thay vào biểu thức rồi làm tròn.
+V (()=>{const x=(5+sqrt(37))/2;return abs(x*x+9/x/x-(31))<1e-9})()
+#EQV X
+Q $(px + 5)(2x^2 + 3x - q) = 8x^3 + 22x^2 + rx - 15$\nThe given equation is true for all values of $x$, where $p$, $q$, and $r$ are constants. What is the value of $r$?
+A 3
+- 27 || Quên dấu trừ trước $q$: phải là $-pq$, không phải $+pq$.
+- 15 || Chỉ lấy tích $5 \cdot 3x$, bỏ sót $px \cdot (-q)$.
+S Hệ số của $x^3$: $2p = 8$, nên $p = 4$.
+S Hằng số: $-5q = -15$, nên $q = 3$.
+S Hệ số của $x$: $r = -pq + 15 = -12 + 15 = 3$.
+S Kiểm tra hệ số của $x^2$: $3p + 10 = 22$, đúng.
+K "True for all values of $x$": hệ số từng lũy thừa ở hai vế bằng nhau. Bắt đầu từ hai đầu ($x^3$ và hằng số) vì mỗi chỗ chỉ có một ẩn.
+I Số hạng $x$ đến từ đúng hai tích: $px \cdot (-q)$ và $5 \cdot 3x$.
+D Thay x = 1 vào hai vế sau khi có p và q: $(9)(2) = 18 = 15 + r$.
+V [0,1,2,-3].every(x=>(4*x+5)*(2*x*x+3*x-3)===8*x**3+22*x*x+A*x-15)
+#EQV X
+Q $\frac{6x^2 + 7x - 9}{x + 2} = 6x - 5 + \frac{R}{x + 2}$\nIn the given equation, $R$ is a constant, and the equation is true for all $x \ne -2$. What is the value of $R$?
+A 1
+- -19 || Lấy $-9 - 10$: sai dấu của $-5 \cdot 2$.
+- -9 || Giữ nguyên hằng số ở tử, quên rằng $(6x - 5)(x + 2)$ cũng có hằng số.
+S Nhân hai vế với $x + 2$: $6x^2 + 7x - 9 = (6x - 5)(x + 2) + R$.
+S $(6x - 5)(x + 2) = 6x^2 + 7x - 10$.
+S $R = -9 - (-10) = 1$.
+K Số dư khi chia cho $x + 2$ là giá trị của tử tại $x = -2$. Đó là cách một dòng.
+I $6(4) + 7(-2) - 9 = 24 - 14 - 9 = 1$.
+D Gõ f(x) = 6x^2 + 7x - 9 rồi f(-2).
+V 6*4-14-9===A
+#EQV X
+Q If $3^{a} \cdot 9^{b} = 81$ and $\frac{2^{a}}{2^{b}} = 2$, what is the value of $a$?
+A 2
+- 1 || Đây là $b$ (và cũng là $a - b$).
+- 5/2 || Coi $9^b$ là $3^b$: được $a + b = 4$ thay vì $a + 2b = 4$.
+S Đưa về cơ số 3: $3^{a + 2b} = 3^4$, nên $a + 2b = 4$.
+S Cơ số 2: $2^{a - b} = 2^1$, nên $a - b = 1$.
+S Trừ hai phương trình: $3b = 3$, nên $b = 1$ và $a = 2$.
+K Phương trình mũ: đưa về cùng cơ số, rồi so số mũ. Bài mũ biến thành hệ bậc nhất.
+I Kiểm tra: $3^2 \cdot 9 = 81$ và $\frac{4}{2} = 2$.
+D Gõ x + 2y = 4 và x - y = 1, đọc hoành độ giao điểm.
+V 3**A*9**1===81 && 2**A/2**1===2
+#NLE H
+Q $\sqrt{4x + 13} = x - 2$\nWhat is the solution to the given equation?
++ $9$
+- $-1$ || Nghiệm ngoại lai: tại $x = -1$ vế phải là $-3$, mà căn bậc hai không âm.
+- $8$ || Đây là tổng hai nghiệm của phương trình bậc hai, chưa loại nghiệm ngoại lai.
+- $-9$ || Đây là tích hai nghiệm của phương trình bậc hai.
+S Bình phương: $4x + 13 = x^2 - 4x + 4$.
+S $x^2 - 8x - 9 = 0$, tức là $(x - 9)(x + 1) = 0$.
+S Thử lại: $x = 9$ cho $\sqrt{49} = 7 = 9 - 2$, nhận. $x = -1$ cho $3 \ne -3$, loại.
+K Bình phương hai vế có thể sinh nghiệm giả. Luôn thay lại vào phương trình **gốc**.
+I Vế phải phải không âm nên $x \ge 2$: loại $-1$ ngay.
+D Vẽ hai vế, chỉ có một giao điểm.
+V sqrt(4*(9)+13)===(9)-2 && sqrt(4*-1+13)!==-1-2
+#NLE H
+Q $x^2 - 12x + k = 0$\nIn the given equation, $k$ is an integer constant. If the equation has no real solutions, what is the least possible value of $k$?
+A 37
+- 36 || Với $k = 36$ phương trình có đúng một nghiệm, $x = 6$.
+- 35 || Sai chiều: $k < 36$ cho hai nghiệm.
+S Vô nghiệm thực: $b^2 - 4ac < 0$, tức là $144 - 4k < 0$.
+S $k > 36$.
+S Số nguyên nhỏ nhất là 37.
+K "No real solutions" là biệt thức **âm**, không phải bằng 0. Để ý đầu mút.
+I Hoàn thành bình phương: $(x - 6)^2 = 36 - k$, vế phải phải âm.
+D Vẽ y = x^2 - 12x + k với thanh trượt k, xem khi nào parabol rời trục x.
+V 144-4*A<0 && 144-4*(A-1)>=0
+#NLE H
+Q $\frac{3}{x} + \frac{5}{x + 4} = 1$\nWhat is the positive solution to the given equation?
++ $6$
+- $2$ || Cộng thẳng tử với tử, mẫu với mẫu: $\frac{8}{2x + 4} = 1$.
+- $4$ || Đây là tổng hai nghiệm.
+- $-2$ || Đây là nghiệm âm; đề hỏi nghiệm dương.
+S Nhân hai vế với $x(x + 4)$: $3(x + 4) + 5x = x(x + 4)$.
+S $8x + 12 = x^2 + 4x$, nên $x^2 - 4x - 12 = 0$.
+S $(x - 6)(x + 2) = 0$. Nghiệm dương: 6.
+K Khử mẫu bằng cách nhân **mọi** số hạng với mẫu chung, kể cả số 1 ở vế phải.
+I Kiểm tra: $\frac{3}{6} + \frac{5}{10} = 1$.
+D Gõ nguyên phương trình, đọc đường đứng bên phải trục y.
+V 3/(6)+5/((6)+4)===1
+#NLE H
+Q $y = x^2 + 3x - 7$\n$y = x + b$\nIn the given system of equations, $b$ is a constant. The graphs of the equations intersect at exactly one point in the $xy$-plane. What is the value of $b$?
++ $-8$
+- $-6$ || Sai dấu khi gom hằng số: phải là $-7 - b$, nên $b = -7 - 1$.
+- $-1$ || Đây là hoành độ của điểm tiếp xúc.
+- $8$ || Sai dấu ở bước cuối: $-7 - b = 1$ cho $b = -8$.
+S Cho hai vế bằng nhau: $x^2 + 2x + (-7 - b) = 0$.
+S Đúng một điểm chung: $4 - 4(-7 - b) = 0$.
+S $-7 - b = 1$, nên $b = -8$.
+K Đường thẳng chạm parabol tại một điểm: gom về một vế rồi cho biệt thức bằng 0.
+I $x^2 + 2x + 1$ là bình phương đúng, nên hằng số phải bằng 1.
+D Vẽ hai đồ thị với thanh trượt b, kéo tới khi đường thẳng vừa chạm parabol.
+V 4-4*(-7-(-8))===0
+#NLE X
+Q $x(x - 10) = -k$\nIn the given equation, $k$ is a constant. The equation has two distinct solutions, and one solution is 4 more than the other. What is the value of $k$?
++ $21$
+- $7$ || Đây là nghiệm lớn.
+- $3$ || Đây là nghiệm nhỏ.
+- $25$ || Coi hai nghiệm bằng nhau: $5 \cdot 5$.
+S $x^2 - 10x + k = 0$: tổng hai nghiệm là 10, tích là $k$.
+S Hai nghiệm cách nhau 4 và có tổng 10: $3$ và $7$.
+S $k = 3 \cdot 7 = 21$.
+K Biết tổng và hiệu thì tìm được hai số ngay: nửa tổng cộng trừ nửa hiệu.
+I Tâm của hai nghiệm là 5, mỗi bên cách 2: $k = 5^2 - 2^2 = 21$.
+D Vẽ y = x^2 - 10x + k với thanh trượt k, kéo tới khi hai giao điểm cách nhau 4.
+V [3,7].every(x=>x*(x-10)===-(21))
+#NLE X
+Q $(x^2 - 5)^2 + (x^2 - 5) - 20 = 0$\nHow many distinct real solutions does the given equation have?
++ Three
+- Two || Dừng ở hai giá trị của $x^2 - 5$, chưa giải tiếp để tìm $x$.
+- Four || Tưởng mỗi giá trị của $x^2$ đều cho hai nghiệm; $x^2 = 0$ chỉ cho một.
+- One || Bỏ mất trường hợp $x^2 = 9$.
+S Đặt $u = x^2 - 5$: $u^2 + u - 20 = (u + 5)(u - 4) = 0$, nên $u = -5$ hoặc $u = 4$.
+S $x^2 - 5 = -5$ cho $x^2 = 0$: một nghiệm, $x = 0$.
+S $x^2 - 5 = 4$ cho $x^2 = 9$: hai nghiệm, $x = \pm 3$. Tổng cộng ba nghiệm.
+K Tìm được $u$ chưa phải là xong. Quay về $x$ và đếm: $x^2$ dương cho 2 nghiệm, bằng 0 cho 1, âm cho 0.
+I Hàm chỉ chứa $x^2$ nên đồ thị đối xứng qua trục $y$. Số nghiệm lẻ nghĩa là có nghiệm $x = 0$.
+D Vẽ vế trái rồi đếm giao điểm với trục x; để ý chỗ đồ thị chỉ chạm trục tại gốc tọa độ.
+V [0,3,-3].every(x=>(x*x-5)**2+(x*x-5)-20===0)
+#NLE X
+Q $2x^2 + 8y = 0$\n$y = 2x + c$\nIn the given system of equations, $c$ is a constant. For what value of $c$ does the system have exactly one real solution $(x, y)$?
+A 4
+- -4 || Sai dấu: thay $y$ rồi quên rằng $8c$ nằm cùng vế với $2x^2$.
+- 16 || Đây là $4c$, chưa chia cho 4.
+S Thay $y$: $2x^2 + 8(2x + c) = 0$, tức là $x^2 + 8x + 4c = 0$.
+S Đúng một nghiệm: $64 - 16c = 0$.
+S $c = 4$.
+K Đơn giản phương trình (chia cho 2) trước khi tính biệt thức: số nhỏ, ít sai.
+I $x^2 + 8x + 4c$ là bình phương đúng khi $4c = 16$.
+D Vẽ y = -x^2/4 và y = 2x + c, kéo thanh trượt c tới khi vừa chạm.
+V 64-16*A===0
+#NLE X
+Q $|x^2 - 10| = 6$\nWhat is the product of all real solutions to the given equation?
+A 64
+- -16 || Chỉ xét trường hợp $x^2 - 10 = 6$: $(4)(-4)$.
+- 8 || Chỉ nhân hai nghiệm dương $4$ và $2$.
+S Trường hợp 1: $x^2 - 10 = 6$, $x^2 = 16$, $x = \pm 4$.
+S Trường hợp 2: $x^2 - 10 = -6$, $x^2 = 4$, $x = \pm 2$.
+S Tích: $(4)(-4)(2)(-2) = (-16)(-4) = 64$.
+K Trị tuyệt đối tách hai trường hợp, mỗi trường hợp lại có hai nghiệm. Đếm đủ bốn.
+I Đồ thị đối xứng qua trục $y$ nên nghiệm đi theo cặp $\pm$.
+D Vẽ y = |x^2 - 10| và y = 6: thấy bốn giao điểm.
+V [4,-4,2,-2].every(x=>abs(x*x-10)===6) && 4*-4*2*-2===A
+#NLF H
+Q The function $f$ is defined by $f(x) = 2(x - 3)^2 - 18$. The graph of $y = f(x)$ in the $xy$-plane crosses the $x$-axis at $(p, 0)$ and $(q, 0)$, where $p < q$. What is the value of $q - p$?
++ $6$
+- $3$ || Đây là hoành độ của đỉnh, cũng là nửa khoảng cách.
+- $9$ || Đây là $(x - 3)^2$, chưa lấy căn.
+- $18$ || Đây là độ sâu của đỉnh, không phải khoảng cách ngang.
+S $2(x - 3)^2 = 18$, nên $(x - 3)^2 = 9$.
+S $x = 3 \pm 3$: $p = 0$, $q = 6$.
+S $q - p = 6$.
+K Từ dạng đỉnh, giải bằng căn bậc hai, đừng khai triển.
+I Khoảng cách hai nghiệm là hai lần căn: $2\sqrt{9} = 6$.
+D Vẽ hàm, bấm hai giao điểm với trục x.
+V [0,6].every(x=>2*(x-3)**2-18===0)
+#NLF H
+Q A machine was purchased for ¤48,000. Its value decreases by 25% every 3 years. Which function gives the value, in dollars, of the machine $t$ years after it was purchased?
++ $V(t) = 48{,}000(0.75)^{\frac{t}{3}}$
+- $V(t) = 48{,}000(0.75)^{3t}$ || Số mũ phải tăng 1 sau 3 năm, không phải tăng 3 sau mỗi năm.
+- $V(t) = 48{,}000(0.25)^{\frac{t}{3}}$ || Giảm 25% thì còn lại 75%: cơ số là 0.75.
+- $V(t) = 48{,}000(0.92)^t$ || Chia 25% cho 3 năm: giảm theo phần trăm không chia đều như vậy.
+S Sau mỗi 3 năm nhân với $1 - 0.25 = 0.75$.
+S Số chu kỳ sau $t$ năm: $\frac{t}{3}$.
+S $V(t) = 48{,}000(0.75)^{\frac{t}{3}}$.
+K Hai câu hỏi: mỗi chu kỳ **nhân** với bao nhiêu, và $t$ năm có bao nhiêu chu kỳ.
+I Thử $t = 3$: phải còn 36,000.
+D Gõ từng đáp án rồi tính giá trị tại t = 3.
+V 48000*.75**(3/3)===36000 && abs(48000*.92**3-36000)>100
+#NLF H
+Q The table gives values of the polynomial function $p$ for some values of $x$. Which of the following must be a factor of $p(x)$?
+G =table([['$x$','$p(x)$'],['$-4$','$0$'],['$-1$','$6$'],['$0$','$-4$'],['$2$','$5$']])
++ $x + 4$
+- $x - 4$ || Sai dấu: $p(-4) = 0$ cho nhân tử $x - (-4)$.
+- $x$ || $x$ là nhân tử khi $p(0) = 0$; ở đây $p(0) = -4$.
+- $x - 2$ || $p(2) = 5$, khác 0.
+S $x - c$ là nhân tử khi và chỉ khi $p(c) = 0$.
+S Bảng cho $p(-4) = 0$, nên $x - (-4) = x + 4$ là nhân tử.
+K Tìm số 0 ở cột **giá trị hàm**, không phải ở cột $x$.
+I Giá trị $-4$ ở hàng $x = 0$ được đặt ra để gây nhầm.
+D Câu này đọc bảng, không cần máy tính.
+V (x=>x+4)(-4)===0
+#NLF H
+Q The function $h(t) = -16t^2 + 64t + 80$ gives the height, in feet, of an object above the ground $t$ seconds after it is launched. For how many seconds is the object higher than its launch height?
+A 4
+- 5 || Đây là lúc vật chạm đất, $h(t) = 0$.
+- 2 || Đây là lúc vật lên tới điểm cao nhất.
+S Độ cao lúc phóng: $h(0) = 80$.
+S Giải $-16t^2 + 64t + 80 > 80$: $-16t(t - 4) > 0$.
+S $0 < t < 4$: kéo dài 4 giây.
+K "Launch height" là $h(0)$, không phải mặt đất. Vật cao hơn mốc này cho tới khi rơi trở lại đúng mốc.
+I Đỉnh ở $t = 2$, đối xứng nên trở lại độ cao ban đầu ở $t = 4$.
+D Vẽ h và đường y = 80, đọc hai giao điểm.
+V -16*A*A+64*A+80===80 && -16*4+64*2+80>80
+#NLF X
+Q The function $f$ is defined by $f(x) = a(x - 2)(x - 10)$, where $a$ is a negative constant. The maximum value of $f$ is 48. What is the value of $f(3)$?
++ $21$
+- $-3$ || Đây là $a$.
+- $-7$ || Đây là $(3 - 2)(3 - 10)$, chưa nhân với $a$.
+- $-21$ || Sai dấu: tích của $-3$ và $-7$ là số dương.
+S Đỉnh ở giữa hai nghiệm: $x = \frac{2 + 10}{2} = 6$.
+S $f(6) = a(4)(-4) = -16a = 48$, nên $a = -3$.
+S $f(3) = -3(1)(-7) = 21$.
+K Dạng nhân tử cho nghiệm; nghiệm cho trục đối xứng; giá trị lớn nhất cho $a$.
+I $\frac{f(3)}{f(6)} = \frac{(1)(-7)}{(4)(-4)} = \frac{7}{16}$, nên $f(3) = 48 \cdot \frac{7}{16} = 21$, không cần tìm $a$.
+D Vẽ f với thanh trượt a, kéo tới khi đỉnh cao 48, rồi gõ f(3).
+V (f=>f(6)===48&&f(3)===(21))(x=>-3*(x-2)*(x-10))
+#NLF X
+Q For the function $f$, $f(x) = 5(4)^x$. The function $g$ is defined by $g(x) = f(x + 1) - f(x)$. Which equation defines $g$?
++ $g(x) = 15(4)^x$
+- $g(x) = 20$ || $f(x + 1) - f(x)$ chỉ là hằng số khi hàm bậc nhất; ở đây hàm là mũ.
+- $g(x) = 5(4)$ || Trừ thẳng hai số mũ: $4^{x+1} - 4^x$ không bằng $4^1$.
+- $g(x) = 20(4)^x$ || Đây là $f(x + 1)$, quên trừ $f(x)$.
+S $f(x + 1) = 5 \cdot 4^{x + 1} = 20 \cdot 4^x$.
+S $g(x) = 20 \cdot 4^x - 5 \cdot 4^x = 15 \cdot 4^x$.
+K Đưa về cùng lũy thừa $4^x$ rồi mới trừ hệ số.
+I Thử $x = 0$: $f(1) - f(0) = 20 - 5 = 15$. Chỉ một đáp án cho 15.
+D Gõ f(x), rồi f(x+1) - f(x), so đồ thị với từng đáp án.
+V [0,1,2].every(x=>5*4**(x+1)-5*4**x===15*4**x)
+#NLF X
+Q The quadratic function $f$ satisfies $f(0) = 7$, $f(4) = 7$, and $f(1) = 1$. What is the minimum value of $f$?
++ $-1$
+- $2$ || Đây là hoành độ của đỉnh.
+- $1$ || Đây là $f(1)$, chưa phải điểm thấp nhất.
+- $7$ || Đây là giá trị tại $x = 0$ và $x = 4$.
+S $f(0) = f(4)$ nên trục đối xứng là $x = 2$: $f(x) = a(x - 2)^2 + k$.
+S $f(0) = 4a + k = 7$ và $f(1) = a + k = 1$. Trừ: $3a = 6$, nên $a = 2$.
+S $k = 1 - 2 = -1$.
+K Hai điểm cùng độ cao thì trục đối xứng nằm chính giữa. Viết ngay dạng đỉnh.
+I Dạng đỉnh chỉ còn hai ẩn thay vì ba.
+D Nhập ba điểm vào bảng, gõ y1 ~ a x1^2 + b x1 + c, bấm đỉnh.
+V (f=>f(0)===7&&f(4)===7&&f(1)===1)(x=>2*(x-2)**2+(-1))
+#NLF X
+Q The function $f$ is defined by $f(x) = x^2 - 6x$. The function $g$ is defined by $g(x) = f(x + h) + k$, where $h$ and $k$ are constants. In the $xy$-plane, the vertex of the graph of $y = g(x)$ is $(0, 0)$. What is the value of $h + k$?
+A 12
+- 6 || Lấy $h = -3$ rồi cộng 9: $f(x + h)$ dịch sang **trái**, nên $h = 3$.
+- -6 || Đây là tổng hai tọa độ đỉnh của $f$, chưa đổi sang phép dịch ngược lại.
+S Đỉnh của $f$: $x = 3$, $f(3) = -9$, tức là $(3, -9)$.
+S Muốn đỉnh về $x = 0$: dịch sang trái 3, nên $h = 3$.
+S Muốn đỉnh lên $y = 0$: dịch lên 9, nên $k = 9$. Tổng: $12$.
+K Hỏi "phải dịch bao nhiêu để về gốc tọa độ?". Ngang thì ngược dấu trong ngoặc, dọc thì đúng dấu.
+I $f(x + 3) + 9 = (x + 3)^2 - 6(x + 3) + 9 = x^2$. Ra $x^2$ là đúng.
+D Vẽ g với hai thanh trượt h, k và kéo đỉnh về gốc tọa độ.
+V [0,1,-2].every(x=>(x+3)**2-6*(x+3)+9===x*x) && 3+9===A

@@ -1,0 +1,501 @@
+#LE1 H
+Q $\frac{3x - 5}{4} - \frac{x + 1}{6} = 2$\nWhat value of $x$ is the solution to the given equation?
+A 41/7
+- 37/7 || Trừ phân thức thứ hai mà quên đổi dấu số 1: được $7x - 13$ thay vì $7x - 17$.
+- 19/7 || Nhân vế trái với 12 nhưng quên nhân vế phải: để nguyên số 2.
+S Nhân hai vế với 12: $3(3x - 5) - 2(x + 1) = 24$.
+S Khai triển: $9x - 15 - 2x - 2 = 24$, tức là $7x - 17 = 24$.
+S $7x = 41$, nên $x = \frac{41}{7}$.
+K Thấy mẫu số thì khử mẫu trước. Dấu trừ đứng trước một phân thức áp dụng cho **cả tử số**.
+D Gõ nguyên phương trình, bấm đường thẳng đứng rồi đổi số thập phân sang phân số.
+I Viết ngoặc quanh từng tử số ngay khi khử mẫu. Mất 2 giây, tránh được lỗi dấu.
+V abs((3*A-5)/4-(A+1)/6-2)<1e-9
+#LE1 H
+Q A plumber charges a fixed fee for each visit plus an hourly rate. A visit that lasted 2 hours cost ¤145, and a visit that lasted 5 hours cost ¤280. At these rates, how many hours did a visit that cost ¤415 last?
++ $8$
+- $5.7$ || Lấy $415 \div 72.5$: coi giá tỉ lệ thuận với số giờ, bỏ quên phí cố định.
+- $9$ || Lấy $415 \div 45$ rồi làm tròn: quên trừ phí cố định 55 đô.
+- $3$ || Đây là số giờ **thêm** so với chuyến 5 giờ.
+S Giá mỗi giờ: $\frac{280 - 145}{5 - 2} = 45$.
+S Phí cố định: $145 - 2(45) = 55$.
+S $55 + 45h = 415$, nên $45h = 360$ và $h = 8$.
+K Có hai lần đo thì phần cố định triệt tiêu khi trừ. Tìm giá mỗi giờ trước, phí cố định sau.
+I Từ 280 lên 415 cũng tăng đúng 135, bằng mức tăng của 3 giờ. Vậy $5 + 3 = 8$.
+D Nhập hai điểm (2, 145), (5, 280) vào bảng, gõ y1 ~ mx1 + b, rồi vẽ thêm y = 415.
+V 55+45*2===145 && 55+45*5===280 && 55+45*(8)===415
+#LE1 H
+Q If $5(2x - 3) - 4 = 3(2x - 3) + 18$, what is the value of $4x - 6$?
+A 22
+- 11 || Đây là giá trị của $2x - 3$; đề hỏi $4x - 6$, gấp đôi.
+- 7 || Đây là giá trị của $x$.
+S Đặt $u = 2x - 3$: $5u - 4 = 3u + 18$.
+S $2u = 22$, nên $u = 11$.
+S $4x - 6 = 2(2x - 3) = 2u = 22$.
+K Đề không hỏi $x$. So biểu thức được hỏi với biểu thức lặp lại trong đề: nó gấp mấy lần?
+I Thật ra $2u$ xuất hiện ngay ở bước hai: không cần chia.
+D Gõ phương trình theo x để được $x = 7$, rồi tính 4(7) - 6.
+V 5*(2*7-3)-4===3*(2*7-3)+18 && 4*7-6===A
+#LE1 H
+Q $6(x + p) = 4x + 2(x + 15)$\nIn the given equation, $p$ is a constant. For which value of $p$ does the equation have infinitely many solutions?
++ $5$
+- $15$ || So $p$ với 15 mà quên các hệ số 6 và 2 đứng trước ngoặc.
+- $30$ || Đây là $6p$, chưa chia cho 6.
+- $0$ || Với $p = 0$ phương trình thành $0 = 30$: vô nghiệm.
+S Khai triển: $6x + 6p = 6x + 30$.
+S Hệ số của $x$ đã bằng nhau. Vô số nghiệm khi hằng số cũng bằng nhau: $6p = 30$.
+S $p = 5$. Mọi giá trị khác của $p$ đều làm phương trình vô nghiệm.
+K "Infinitely many" nghĩa là hai vế giống hệt nhau. So hệ số của $x$, rồi so hằng số.
+I Hệ số của $x$ bằng nhau sẵn thì chỉ có hai khả năng: vô nghiệm hoặc vô số nghiệm. Không bao giờ có đúng một nghiệm.
+D Thay từng đáp án vào $p$ rồi vẽ hai vế: hai đường trùng khít là đáp án đúng.
+V [0,1,9].every(x=>6*(x+5)===4*x+2*(x+15))
+#LE1 X
+Q $ax + 7 = 3(x - b) + 2x$\nIn the given equation, $a$ and $b$ are constants. The equation has no solution. Which of the following must be true?
++ $a = 5$ and $b \ne -\frac{7}{3}$
+- $a = 5$ and $b = -\frac{7}{3}$ || Khi đó hai vế giống hệt nhau: vô số nghiệm.
+- $a \ne 5$ and $b = -\frac{7}{3}$ || $a \ne 5$ thì luôn có đúng một nghiệm.
+- $a = 3$ and $b \ne -\frac{7}{3}$ || Bỏ quên $2x$: hệ số của $x$ ở vế phải là 5, không phải 3.
+S Vế phải: $3x - 3b + 2x = 5x - 3b$.
+S Vô nghiệm cần hệ số của $x$ bằng nhau: $a = 5$.
+S Và hằng số khác nhau: $7 \ne -3b$, tức là $b \ne -\frac{7}{3}$.
+K Vô nghiệm luôn là **hai** điều kiện: cùng hệ số, khác hằng số. Đáp án thiếu điều kiện thứ hai là chưa đủ.
+I Loại ngay các đáp án không có $a = 5$, rồi chỉ còn phân biệt dấu $=$ và $\ne$.
+D Vẽ hai vế với $a = 5$ và thanh trượt $b$: hai đường song song, chỉ trùng nhau tại đúng một giá trị của $b$.
+V abs(7+3*(-7/3))<1e-9 && [1,2].every(x=>5*x+7!==5*x-3*2)
+#LE1 X
+Q A chemist mixed $x$ milliliters of a 12% acid solution with 200 milliliters of a 30% acid solution and then added 50 milliliters of pure water. The resulting mixture was 18% acid by volume. What is the value of $x$?
+A 250
+- 400 || Quên 50 mL nước trong tổng thể tích.
+- 350 || Coi 50 mL nước cũng mang 12% axit; nước nguyên chất có 0% axit.
+S Lượng axit: $0.12x + 0.30(200) + 0 = 0.12x + 60$.
+S Tổng thể tích: $x + 200 + 50 = x + 250$.
+S $0.12x + 60 = 0.18(x + 250) = 0.18x + 45$.
+S $15 = 0.06x$, nên $x = 250$.
+K Bài pha trộn: theo dõi **chất tan**, không theo dõi nồng độ. Nước đóng góp 0 axit nhưng vẫn làm tăng thể tích.
+I Cân bằng quanh 18%: phần 30% thừa $200 \cdot 12 = 2400$; nước thiếu $50 \cdot 18 = 900$; còn 1500 cho phần 12%, mỗi mL thiếu 6. $1500 \div 6 = 250$.
+D Gõ .12x + 60 = .18(x + 250).
+V abs(.12*A+60-.18*(A+250))<1e-9
+#LE1 X
+Q $\frac{x - 2k}{3} + \frac{x + k}{5} = x - 7$\nIn the given equation, $k$ is a constant. If the solution to the equation is $x = 3k$, what is the value of $k$?
++ $\frac{15}{4}$
+- $\frac{1}{4}$ || Khi nhân hai vế với 15, quên nhân số 7: phải là $45k - 105$.
+- $\frac{45}{4}$ || Đây là giá trị của $x = 3k$, không phải của $k$.
+- $\frac{105}{62}$ || Cộng $17k$ với $45k$ thay vì trừ khi chuyển vế.
+S Thay $x = 3k$: $\frac{3k - 2k}{3} + \frac{3k + k}{5} = 3k - 7$.
+S $\frac{k}{3} + \frac{4k}{5} = 3k - 7$. Nhân với 15: $5k + 12k = 45k - 105$.
+S $28k = 105$, nên $k = \frac{105}{28} = \frac{15}{4}$.
+K Đề cho sẵn dạng của nghiệm thì **thay vào ngay**. Phương trình hai chữ biến thành phương trình một chữ.
+I Có thể gõ đáp án 15/4 hoặc 3.75; không cần đổi sang hỗn số.
+D Gõ (x)/3 + 4x/5 = 3x - 7 với x đóng vai k.
+V abs((3*(15/4)-2*(15/4))/3+(4*(15/4))/5-(3*(15/4)-7))<1e-9
+#LE1 X
+Q Two candles are lit at the same time. Candle A is 24 centimeters tall and burns down completely in 6 hours. Candle B is 18 centimeters tall and burns down completely in 9 hours. If each candle burns at a constant rate, after how many hours is candle B twice as tall as candle A?
+A 5
+- 3 || Đây là lúc hai cây nến cao **bằng nhau**.
+- 15 || Chỉ nhân đôi 24, quên nhân đôi $4t$: phải nhân 2 cho cả $24 - 4t$.
+S Tốc độ: nến A cháy $24 \div 6 = 4$ cm/giờ, nến B cháy $18 \div 9 = 2$ cm/giờ.
+S Chiều cao sau $t$ giờ: A là $24 - 4t$, B là $18 - 2t$.
+S B gấp đôi A: $18 - 2t = 2(24 - 4t) = 48 - 8t$.
+S $6t = 30$, nên $t = 5$. Kiểm tra: A còn 4 cm, B còn 8 cm.
+K Viết từng đại lượng theo $t$ trước, rồi dịch câu cuối: "B is twice as tall as A" là $B = 2A$.
+I Đáp số phải nhỏ hơn 6 vì sau 6 giờ nến A đã cháy hết.
+D Vẽ y = 18 - 2x và y = 2(24 - 4x), bấm giao điểm.
+V 18-2*A===2*(24-4*A) && A<6
+#LE2 H
+Q In the $xy$-plane, line $\ell$ passes through $(2, -1)$ and is perpendicular to the line with equation $4x - 6y = 15$. What is the $x$-coordinate of the $x$-intercept of line $\ell$?
+A 4/3
+- 2 || Đây là tung độ gốc của $\ell$, không phải hoành độ của giao điểm với trục $x$.
+- 7/2 || Dùng hệ số góc $\frac{2}{3}$ của đường đã cho, tức là đường song song.
+S Đường đã cho: $y = \frac{2}{3}x - \frac{5}{2}$, hệ số góc $\frac{2}{3}$.
+S $\ell$ vuông góc nên hệ số góc là $-\frac{3}{2}$: $y + 1 = -\frac{3}{2}(x - 2)$.
+S Cho $y = 0$: $1 = -\frac{3}{2}(x - 2)$, nên $x - 2 = -\frac{2}{3}$ và $x = \frac{4}{3}$.
+K Bốn việc nối nhau: hệ số góc, đổi sang vuông góc, viết đường, cho $y = 0$. Ghi từng việc ra nháp, đừng nhảy bước.
+I Đường vuông góc với $4x - 6y = c$ có dạng $6x + 4y = d$. Thay điểm: $d = 12 - 4 = 8$, nên $x = \frac{8}{6}$.
+D Gõ 6x + 4y = 8 và bấm điểm cắt trục x.
+V abs(6*A-8)<1e-9 && 6*2+4*(-1)===8
+#LE2 H
+Q A theater sells floor seats for ¤40 each and balcony seats for ¤25 each. The equation $40f + 25b = 6{,}000$ gives the possible numbers of floor seats, $f$, and balcony seats, $b$, sold for a total of ¤6,000. If the number of floor seats sold increases by 10, how must the number of balcony seats sold change for the total to stay the same?
++ It must decrease by 16.
+- It must decrease by 10. || Chỉ đúng khi hai loại vé cùng giá.
+- It must decrease by 6. || Lấy $\frac{25}{40}$ của 10 rồi làm tròn: lật ngược tỉ số giá.
+- It must increase by 16. || Đúng con số, sai chiều: thêm tiền ở loại này thì phải bớt ở loại kia.
+S Thêm 10 vé floor là thêm $10 \cdot 40 = 400$ đô.
+S Số vé balcony phải giảm để bớt đúng 400 đô: $400 \div 25 = 16$.
+K Tổng không đổi: tiền thêm vào phải bằng tiền bớt đi. Con số 6,000 không cần dùng tới.
+I Hệ số góc của $b$ theo $f$ là $-\frac{40}{25} = -1.6$. Nhân với 10 là xong.
+D Vẽ 40x + 25y = 6000 và đọc hai điểm có hoành độ cách nhau 10.
+V 40*10===25*16
+#LE2 H
+Q In the $xy$-plane, the points $(-3, 10)$, $(1, k)$, and $(5, -6)$ lie on the same line. What is the value of $k$?
++ $2$
+- $4$ || Lấy tổng $10 + (-6)$ mà quên chia đôi.
+- $-2$ || Đây là hệ số góc của đường thẳng.
+- $8$ || Chỉ đi một đơn vị từ $x = -3$; phải đi 4 đơn vị.
+S Hệ số góc từ hai điểm đã biết: $\frac{-6 - 10}{5 - (-3)} = \frac{-16}{8} = -2$.
+S Từ $(-3, 10)$ sang $x = 1$: tăng 4, nên $k = 10 - 2(4) = 2$.
+K Thẳng hàng nghĩa là hệ số góc giữa mọi cặp điểm đều bằng nhau.
+I $x = 1$ là trung điểm của $-3$ và $5$, nên $k$ là trung bình cộng của $10$ và $-6$.
+D Nhập hai điểm vào bảng, gõ y1 ~ mx1 + b rồi thay x = 1.
+V ((2)-10)/(1+3)===(-6-(2))/(5-1)
+#LE2 H
+Q The equation $9x + 12y = 540$ gives the possible combinations of $x$ minutes of jogging and $y$ minutes of cycling that burn exactly 540 calories for one person. What is the best interpretation of the $x$-intercept of the graph of this equation in the $xy$-plane?
++ The person must jog for 60 minutes to burn 540 calories if the person does not cycle.
+- The person must cycle for 45 minutes to burn 540 calories if the person does not jog. || Đây là ý nghĩa của giao điểm với trục $y$, tại đó $x = 0$.
+- The person burns 60 calories for each minute of jogging. || Số calo mỗi phút chạy là hệ số 9, không phải giao điểm.
+- The person must jog and cycle for a total of 60 minutes to burn 540 calories. || Tại giao điểm với trục $x$ thì $y = 0$: hoàn toàn không đạp xe.
+S Giao điểm với trục $x$ có $y = 0$: $9x = 540$, nên $x = 60$.
+S $y = 0$ nghĩa là không đạp xe; $x = 60$ là số phút chạy bộ.
+K Dịch từng tọa độ sang lời. Một tọa độ bằng 0 là một hoạt động không diễn ra.
+I Loại trước đáp án nói về **tốc độ** (calories for each minute): giao điểm không bao giờ là tốc độ.
+D Vẽ phương trình, bấm vào giao điểm với trục x để đọc (60, 0).
+V 9*60===540 && 12*45===540
+#LE2 X
+Q In the $xy$-plane, the graph of $3x + 4y = 48$ intersects the $x$-axis at point $A$ and the $y$-axis at point $B$. Point $C$ lies on segment $AB$ such that $AC$ is 3 times $CB$. What is the $x$-coordinate of point $C$?
++ $4$
+- $12$ || Đi từ $B$ thay vì từ $A$: điểm này ở gần $A$ hơn.
+- $\frac{16}{3}$ || Chia đoạn thành 3 phần; tỉ lệ $3 : 1$ phải chia thành 4 phần.
+- $8$ || Lấy trung điểm của $AB$, tức là coi $AC = CB$.
+S $A = (16, 0)$ và $B = (0, 12)$.
+S $AC = 3 \cdot CB$ nên $AC$ chiếm $\frac{3}{4}$ đoạn $AB$: đi từ $A$ được ba phần tư đường tới $B$.
+S Hoành độ: $16 - \frac{3}{4}(16) = 4$.
+K Tỉ lệ $3 : 1$ có 4 phần. Vẽ phác đoạn thẳng, đánh dấu xem $C$ gần đầu nào.
+I $C$ gần $B$ hơn, mà $B$ có hoành độ 0, nên đáp số phải nhỏ hơn 8.
+D Vẽ đường thẳng rồi gõ điểm (4, 9): điểm nằm trên đường, cách hai trục đúng tỉ lệ.
+V (()=>{const y=(48-3*(4))/4;return abs(hypot((4)-16,y)-3*hypot((4),y-12))<1e-9})()
+#LE2 X
+Q In the $xy$-plane, line $m$ passes through the point $(6, 4)$ and has a positive $x$-intercept and a positive $y$-intercept. If the $y$-intercept is twice the $x$-intercept, what is the $y$-coordinate of the $y$-intercept?
+A 16
+- 8 || Đây là đoạn chắn trên trục $x$.
+- -8 || Dùng hệ số góc $+2$: đường đi lên thì hai đoạn chắn trái dấu nhau.
+S Gọi giao điểm với trục $x$ là $(c, 0)$, với trục $y$ là $(0, 2c)$. Hệ số góc: $\frac{2c - 0}{0 - c} = -2$.
+S Đường đi qua $(6, 4)$: $4 = -2(6) + b$.
+S $b = 16$. Kiểm tra: $c = 8$, và $16 = 2 \cdot 8$.
+K Tỉ số hai đoạn chắn cho ngay hệ số góc: $-\frac{\text{đoạn chắn } y}{\text{đoạn chắn } x}$. Không cần biết $c$.
+I Cả hai đoạn chắn dương thì đường phải đi xuống, hệ số góc âm. Kiểm tra dấu trước khi tính.
+D Vẽ y = -2(x - 6) + 4 và đọc hai giao điểm.
+V 4===-2*6+A && A===2*(A/2) && A/2===8
+#LE2 X
+Q $(a + 2)x + 3y = 12$\nIn the given equation, $a$ is a constant. The graph of the equation in the $xy$-plane is a line that passes through the point $(a, 4 - a)$. If $a \ne 0$, what is the slope of the line?
++ $-1$
+- $1$ || Đây là giá trị của $a$ (và cũng là lỗi quên dấu trừ trong $-\frac{A}{B}$).
+- $-3$ || Đây là $-(a + 2)$, quên chia cho hệ số 3 của $y$.
+- $-\frac{1}{3}$ || Dùng hệ số $a$ thay vì $a + 2$.
+S Thay điểm: $(a + 2)a + 3(4 - a) = 12$.
+S $a^2 + 2a + 12 - 3a = 12$, nên $a^2 - a = 0$, tức là $a(a - 1) = 0$.
+S $a \ne 0$ nên $a = 1$. Đường thẳng: $3x + 3y = 12$, hệ số góc $-1$.
+K Điểm có chứa tham số vẫn chỉ là một điểm: thay vào phương trình như thay số.
+I Đề nói $a \ne 0$ là gợi ý rằng phương trình tìm $a$ có nghiệm 0 cần loại.
+D Dùng thanh trượt a, vẽ đường thẳng và điểm (a, 4 - a), kéo tới khi điểm nằm trên đường.
+V (1+2)*1+3*(4-1)===12 && -(1+2)/3===(-1)
+#LE2 X
+Q In the $xy$-plane, line $r$ has equation $y = 2x + 3$, and line $s$ is parallel to line $r$. The horizontal distance between the two lines is 5 units, and line $s$ is to the right of line $r$. What is the $y$-intercept of line $s$?
++ $(0, -7)$
+- $(0, -2)$ || Trừ 5 vào tung độ gốc: đó là khoảng cách theo chiều **dọc**, không phải chiều ngang.
+- $(0, 8)$ || Cộng 5 vào tung độ gốc: dịch lên, không phải sang phải.
+- $(0, 13)$ || Đúng độ dịch $2 \cdot 5 = 10$ nhưng sai chiều: đường này nằm bên trái.
+S Dịch sang phải 5 đơn vị: thay $x$ bằng $x - 5$.
+S $y = 2(x - 5) + 3 = 2x - 7$.
+S Tung độ gốc là $-7$.
+K Dịch ngang và dịch dọc của một đường thẳng liên hệ qua hệ số góc: sang phải 5 giống hệt xuống $5 \cdot 2 = 10$.
+I Đường đi lên mà dịch sang phải thì tung độ gốc phải **giảm**. Loại ngay hai đáp án dương.
+D Vẽ y = 2x + 3 và y = 2(x - 5) + 3, bấm giao điểm với trục y.
+V 2*(0-5)+3===-7 && [0,1].every(y=>abs((y+7)/2-(y-3)/2-5)<1e-9)
+#LF H
+Q The function $f$ is linear. If $f(4) = 11$ and $f(10) = 2$, for what value of $x$ does $f(x) = -4$?
++ $14$
+- $17$ || Đây là $f(0)$, không phải giá trị $x$ cần tìm.
+- $23$ || Thay $-4$ vào chỗ của $x$: đó là $f(-4)$.
+- $4$ || Đây là số đơn vị phải đi **thêm** từ $x = 10$.
+S Hệ số góc: $\frac{2 - 11}{10 - 4} = -\frac{3}{2}$.
+S Từ $f(10) = 2$ xuống $-4$ là giảm 6. Mỗi đơn vị $x$ giảm $\frac{3}{2}$, nên cần thêm $6 \div \frac{3}{2} = 4$ đơn vị.
+S $x = 10 + 4 = 14$.
+K Số nằm **sau dấu bằng** là đầu ra. Đề cho đầu ra, hỏi đầu vào.
+I Đi tiếp từ điểm gần nhất, không cần tìm phương trình.
+D Nhập hai điểm, gõ y1 ~ mx1 + b, vẽ thêm y = -4 và bấm giao điểm.
+V (2-11)/(10-4)===(-4-2)/((14)-10)
+#LF H
+Q A company models its monthly profit, in dollars, with a linear function of the number of units sold. The company loses ¤1,200 in a month when it sells 100 units and earns a profit of ¤2,400 in a month when it sells 300 units. According to the model, what is the least number of whole units the company must sell in a month to earn a profit greater than ¤0?
+A 167
+- 166 || Làm tròn xuống: bán 166 chiếc vẫn còn lỗ 12 đô.
+- 301 || Lấy $\frac{2400 - 1200}{200} = 6$ làm lãi mỗi chiếc rồi tính $100 + 200$: quên rằng lỗ là số **âm**.
+S Lãi mỗi chiếc bán thêm: $\frac{2400 - (-1200)}{300 - 100} = 18$ đô.
+S Từ 100 chiếc cần bù 1,200 đô: $1200 \div 18 = 66.67$ chiếc nữa.
+S $x > 166.67$, nên số nguyên nhỏ nhất là 167.
+K "Loses" là đầu ra âm. Ghi hai điểm $(100, -1200)$ và $(300, 2400)$ trước khi tính.
+I Sau khi có số lẻ, thử cả hai số nguyên hai bên để chọn đúng chiều làm tròn.
+D Vẽ y = 18(x - 100) - 1200, bấm giao điểm với trục x rồi làm tròn lên.
+V 18*(A-100)-1200>0 && 18*(A-1-100)-1200<=0 && (2400+1200)/200===18
+#LF H
+Q For the linear function $g$, the table shows three values of $x$ and their corresponding values of $g(x)$, where $n$ is a constant. What is the value of $n$?
+G =table([['$x$','$g(x)$'],['$-2$','$n + 9$'],['$1$','$n$'],['$5$','$2n - 19$']])
+A 7
+- 10 || Lấy mức giảm giữa hai hàng bằng nhau ($9$ và $9$), quên rằng $x$ tăng 3 rồi tăng 4.
+- -5 || Đây là $g(5)$, không phải $n$.
+S Từ $x = -2$ đến $x = 1$: hệ số góc $\frac{n - (n + 9)}{3} = -3$.
+S Từ $x = 1$ đến $x = 5$: $g$ thay đổi $-3 \cdot 4 = -12$.
+S $2n - 19 - n = -12$, nên $n = 7$.
+K Chữ $n$ triệt tiêu ở cặp điểm đầu, cho ngay hệ số góc. Luôn tìm cặp nào làm mất tham số.
+I Nhìn cột $x$ trước: các bước nhảy không đều nhau là bẫy quen thuộc.
+D Dùng thanh trượt n với bảng ba điểm, kéo tới khi ba điểm thẳng hàng.
+V (A-(A+9))/3===(2*A-19-A)/4
+#LF H
+Q The function $P(t) = 1{,}250 - 18t$ gives the number of liters of water in a tank $t$ minutes after it begins to drain. The function $Q(h)$ gives the number of liters of water in the same tank $h$ hours after it begins to drain. Which equation defines $Q$?
++ $Q(h) = 1{,}250 - 1{,}080h$
+- $Q(h) = 1{,}250 - 0.3h$ || Chia 18 cho 60: đổi ngược. Một giờ dài hơn một phút nên mỗi giờ phải mất **nhiều** nước hơn.
+- $Q(h) = 75{,}000 - 1{,}080h$ || Nhân cả lượng nước ban đầu với 60; lượng ban đầu không phụ thuộc đơn vị thời gian.
+- $Q(h) = 1{,}250 - 18h$ || Chỉ đổi tên biến, chưa đổi đơn vị.
+S $h$ giờ bằng $60h$ phút, nên $Q(h) = P(60h)$.
+S $P(60h) = 1{,}250 - 18(60h) = 1{,}250 - 1{,}080h$.
+K Đổi đơn vị là thay biến: viết $t = 60h$ rồi thế vào. Không cần đoán nhân hay chia.
+I Thử $h = 1$: sau 60 phút còn $1250 - 1080 = 170$ lít.
+D Gõ P(t), rồi tính P(60) và so với từng đáp án tại h = 1.
+V 1250-18*60===1250-1080
+#LF X
+Q For the linear function $f$, $f(3) - f(1) = 8$ and $f(f(0)) = 15$. What is the value of $f(0)$?
++ $3$
+- $4$ || Đây là hệ số góc.
+- $15$ || Lẫn $f(f(0))$ với $f(0)$.
+- $5$ || Lấy $f(b) = 4b - b$: sai dấu khi cộng $b$.
+S Hệ số góc: $\frac{8}{3 - 1} = 4$, nên $f(x) = 4x + b$ với $b = f(0)$.
+S $f(f(0)) = f(b) = 4b + b = 5b$.
+S $5b = 15$, nên $b = 3$.
+K $f(0)$ chính là $b$. Thay từ trong ra ngoài: $f(f(0))$ là $f(b)$.
+I Với hàm $mx + b$: $f(f(0)) = b(m + 1)$. Nhớ công thức nhỏ này là tính nhẩm được.
+D Vẽ f(x) = 4x + b với thanh trượt b, gõ f(f(0)) và chỉnh tới khi bằng 15.
+V (f=>f(3)-f(1)===8&&f(f(0))===15)(x=>4*x+(3))
+#LF X
+Q In the $xy$-plane, the graph of the linear function $f$ passes through the points $(a, 5)$ and $(a + 4, 17)$, where $a$ is a constant. The function $g$ is defined by $g(x) = f(x) - 3x$. What must be true about the graph of $y = g(x)$?
++ It is a horizontal line.
+- It is a line with slope 3. || Đây là hệ số góc của $f$; $g$ đã trừ đi đúng $3x$.
+- It is a line with slope $-3$. || Lấy hệ số góc của phần bị trừ mà bỏ quên phần của $f$.
+- It passes through the origin. || $g(x)$ là một hằng số phụ thuộc $a$, không chắc bằng 0.
+S Hệ số góc của $f$: $\frac{17 - 5}{(a + 4) - a} = 3$, nên $f(x) = 3x + b$.
+S $g(x) = 3x + b - 3x = b$, một hằng số.
+S Đồ thị của hàm hằng là đường nằm ngang.
+K $a$ chưa biết nhưng **hiệu** hai hoành độ thì biết. Hệ số góc chỉ cần hiệu.
+I Trừ hai hàm bậc nhất thì trừ hệ số góc: $3 - 3 = 0$.
+D Chọn a = 0, vẽ f qua (0, 5) và (4, 17), rồi vẽ f(x) - 3x.
+V (17-5)/4===3
+#LF X
+Q A parking garage charges ¤6 for the first hour or less and ¤4 for each additional hour or part of an hour. The function $C(n) = 4n + k$, where $k$ is a constant, gives the total charge, in dollars, for parking that is billed as $n$ hours, where $n \ge 1$. A car is parked for 5 hours and 20 minutes. What is the total charge, in dollars?
+A 26
+- 22 || Tính 5 giờ: 20 phút lẻ vẫn bị tính thành một giờ.
+- 30 || Lấy $k = 6$; nhưng 6 đô là giá của giờ đầu, không phải khoản cộng thêm.
+S Giờ đầu giá 6: $C(1) = 4 + k = 6$, nên $k = 2$.
+S 5 giờ 20 phút được tính là 6 giờ.
+S $C(6) = 4(6) + 2 = 26$.
+K "First hour" và "each additional hour" có giá khác nhau, nên $k$ không phải giá giờ đầu. Tìm $k$ bằng cách thay $n = 1$.
+I Tính thẳng: $6 + 5 \cdot 4 = 26$. Hai cách phải ra cùng một số.
+D Gõ C(n) = 4n + 2, tính C(1) để kiểm tra rồi tính C(6).
+V 6+4*(ceil(5+20/60)-1)===A
+#LF X
+Q The linear functions $f$ and $g$ satisfy $f(x) = g(x) + 6$ for all values of $x$. In the $xy$-plane, the graph of $y = g(x)$ passes through the point $(8, 0)$, and the graph of $y = f(x)$ passes through the point $(12, 0)$. What is the slope of the graph of $y = f(x)$?
++ $-\frac{3}{2}$
+- $\frac{3}{2}$ || Đúng độ lớn, sai dấu: đồ thị dịch **lên** 6 mà giao điểm chạy sang phải thì đường phải đi xuống.
+- $-\frac{2}{3}$ || Lật ngược: hệ số góc là thay đổi của $y$ chia cho thay đổi của $x$.
+- $\frac{2}{3}$ || Vừa lật ngược vừa sai dấu.
+S $f$ và $g$ cùng hệ số góc $m$. Tại $x = 8$: $f(8) = g(8) + 6 = 6$.
+S $f$ đi qua $(8, 6)$ và $(12, 0)$.
+S $m = \frac{0 - 6}{12 - 8} = -\frac{3}{2}$.
+K Chuyển thông tin về một hàm duy nhất: điểm của $g$ cộng thêm 6 thành điểm của $f$.
+I Vẽ phác hai đường song song cách nhau 6 theo chiều dọc và 4 theo chiều ngang: $\frac{6}{4}$, rồi đặt dấu.
+D Nhập hai điểm (8, 6), (12, 0) vào bảng, gõ y1 ~ mx1 + b.
+V (g=>abs(g(8))<1e-9&&abs(g(12)+6)<1e-9)(x=>(-3/2)*(x-8))
+#SYS H
+Q $4x - 3y = 19$\n$6x + 5y = 0$\nThe solution to the given system of equations is $(x, y)$. What is the value of $10x + 2y$?
+A 19
+- 5/2 || Đây là $x$, đề hỏi một biểu thức.
+- -3 || Đây là $y$, đề hỏi một biểu thức.
+S Cộng hai vế của hai phương trình: $(4x + 6x) + (-3y + 5y) = 19 + 0$.
+S $10x + 2y = 19$.
+K Trước khi giải, thử **cộng** và **trừ** hai phương trình. Nếu ra đúng biểu thức được hỏi thì xong.
+I Hệ số 10 là $4 + 6$, hệ số 2 là $-3 + 5$: dấu hiệu của phép cộng.
+D Vẽ hai đường, bấm giao điểm (2.5, -3), rồi tính 10(2.5) + 2(-3).
+V 4*2.5+9===19 && 6*2.5-15===0 && 10*2.5-6===A
+#SYS H
+Q A caterer prepared 85 meals for an event. Each vegetarian meal cost ¤9 to prepare, and each chicken meal cost ¤13 to prepare. The caterer spent ¤115 more on chicken meals than on vegetarian meals. How many chicken meals did the caterer prepare?
+A 40
+- 45 || Đây là số suất chay.
+- 100 || Coi 115 là hiệu của số suất rồi chia đôi tổng $85 + 115$; 115 là hiệu số **tiền**.
+S Gọi $v$, $c$ là số suất chay và suất gà: $v + c = 85$ và $13c - 9v = 115$.
+S Thay $v = 85 - c$: $13c - 765 + 9c = 115$, tức là $22c = 880$.
+S $c = 40$. Kiểm tra: $13(40) - 9(45) = 520 - 405 = 115$.
+K "Spent ¤115 more on A than on B" là một phép **trừ** hai số tiền, không phải hai số suất.
+I Thử đáp án: 42 suất gà cho hiệu $546 - 387 = 159$, quá lớn, nên số gà phải ít hơn.
+D Gõ x + y = 85 và 13y - 9x = 115, đọc tung độ giao điểm.
+V 13*A-9*(85-A)===115
+#SYS H
+Q $3x + 2y = 18$\n$kx - 6y = -54$\nIn the given system of equations, $k$ is a constant. The system has infinitely many solutions. What is the value of $k$?
++ $-9$
+- $9$ || Đúng độ lớn, sai dấu: phương trình hai là phương trình một nhân với $-3$.
+- $-3$ || Đây là tỉ lệ giữa hai phương trình, chưa nhân với 3.
+- $-18$ || Nhân 3 với $-6$; tỉ lệ giữa hai phương trình là $-3$.
+S Tỉ lệ theo $y$: $-6 \div 2 = -3$. Theo hằng số: $-54 \div 18 = -3$. Khớp nhau.
+S Vô số nghiệm thì hệ số của $x$ cũng cùng tỉ lệ: $k = 3 \cdot (-3) = -9$.
+K Vô số nghiệm: một phương trình là bội của phương trình kia. Tìm bội số từ cặp hệ số đã biết đủ.
+I Dùng hằng số để kiểm tra lại tỉ lệ, đỡ sai dấu.
+D Vẽ cả hai với thanh trượt k, kéo tới khi hai đường trùng khít.
+V 3*(-3)===(-9) && 2*(-3)===-6 && 18*(-3)===-54
+#SYS H
+Q At a farm stand, 4 bags of apples and 3 bags of pears weigh a total of 41 pounds, and 2 bags of apples and 5 bags of pears weigh a total of 45 pounds. All bags of apples have the same weight, and all bags of pears have the same weight. What is the total weight, in pounds, of 1 bag of apples and 1 bag of pears?
+A 12
+- 5 || Đây là khối lượng một túi táo.
+- 7 || Đây là khối lượng một túi lê.
+S Gọi $a$, $p$: $4a + 3p = 41$ và $2a + 5p = 45$.
+S Nhân phương trình hai với 2 rồi trừ phương trình một: $7p = 49$, nên $p = 7$.
+S $2a = 45 - 35 = 10$, nên $a = 5$. Tổng: $5 + 7 = 12$.
+K Đọc câu cuối: đề hỏi tổng của **một** túi mỗi loại, nên giải xong phải cộng lại.
+I Không có cách cộng trừ nào ra ngay $a + p$ với hệ số đẹp, nên khử một ẩn là nhanh nhất.
+D Gõ 4x + 3y = 41 và 2x + 5y = 45, cộng hai tọa độ giao điểm.
+V 4*5+3*7===41 && 2*5+5*7===45 && 5+7===A
+#SYS X
+Q $ax + by = 10$\n$bx + ay = 14$\nIn the given system of equations, $a$ and $b$ are constants. The solution to the system is $(1, 3)$. What is the value of $a - b$?
++ $2$
+- $-2$ || Sai thứ tự phép trừ: đây là $b - a$.
+- $6$ || Đây là $a + b$.
+- $4$ || Đây là $2(a - b)$, chưa chia cho 2.
+S Thay $(1, 3)$: $a + 3b = 10$ và $3a + b = 14$.
+S Trừ phương trình một khỏi phương trình hai: $2a - 2b = 4$.
+S $a - b = 2$.
+K Biết nghiệm thì thay vào: hệ theo $x$, $y$ biến thành hệ theo $a$, $b$.
+I Cộng hai phương trình cho $4(a + b)$, trừ cho $2(a - b)$. Hỏi hiệu thì chỉ cần trừ.
+D Gõ x + 3y = 10 và 3x + y = 14, với x đóng vai a, y đóng vai b.
+V 4*1+2*3===10 && 2*1+4*3===14 && 4-2===(2)
+#SYS X
+Q $\frac{2}{x} + \frac{3}{y} = 2$\n$\frac{4}{x} - \frac{3}{y} = 1$\nIf $(x, y)$ is the solution to the given system of equations, what is the value of $y$?
+A 3
+- 2 || Đây là $x$.
+- 1/3 || Đây là $\frac{1}{y}$, chưa lật lại.
+S Đặt $u = \frac{1}{x}$, $v = \frac{1}{y}$: $2u + 3v = 2$ và $4u - 3v = 1$.
+S Cộng: $6u = 3$, nên $u = \frac{1}{2}$.
+S $3v = 2 - 1 = 1$, nên $v = \frac{1}{3}$ và $y = 3$.
+K Ẩn nằm dưới mẫu theo cùng một kiểu: đặt ẩn phụ để trở về hệ bậc nhất quen thuộc.
+I Đừng quy đồng: quy đồng sinh ra số hạng $xy$ và bài khó lên hẳn.
+D Gõ nguyên hai phương trình, bấm giao điểm (2, 3).
+V 2/2+3/A===2 && 4/2-3/A===1
+#SYS X
+Q A family drove 330 miles in 6 hours. During the first part of the trip, the average speed was 65 miles per hour, and during the rest of the trip, the average speed was 45 miles per hour. How many miles did the family drive during the first part of the trip?
++ $195$
+- $3$ || Đây là số giờ của chặng đầu.
+- $165$ || Chia đôi quãng đường: hai chặng có thời gian bằng nhau, không phải quãng đường bằng nhau.
+- $135$ || Đây là quãng đường của chặng **sau**.
+S Gọi $t$ là số giờ của chặng đầu: $65t + 45(6 - t) = 330$.
+S $20t + 270 = 330$, nên $t = 3$.
+S Quãng đường chặng đầu: $65 \cdot 3 = 195$ dặm.
+K Hai ẩn thời gian, hai điều kiện (tổng giờ và tổng dặm). Tìm thời gian trước, rồi đổi sang thứ được hỏi.
+I Tốc độ trung bình cả chuyến là 55, đúng chính giữa 45 và 65, nên hai chặng dài bằng nhau về **thời gian**.
+D Gõ x + y = 6 và 65x + 45y = 330, lấy 65 nhân hoành độ.
+V 65*3+45*3===330 && 65*3===(195)
+#SYS X
+Q $y = 2x + 1$\n$y = -x + 10$\n$y = mx + 4$\nIn the $xy$-plane, the graphs of the three given equations, where $m$ is a constant, intersect at a single point. What is the value of $m$?
+A 1
+- 3 || Đây là hoành độ của điểm chung.
+- 7 || Đây là tung độ của điểm chung.
+S Hai đường đầu cắt nhau: $2x + 1 = -x + 10$, nên $x = 3$ và $y = 7$.
+S Đường thứ ba đi qua $(3, 7)$: $7 = 3m + 4$.
+S $m = 1$.
+K Ba đường đồng quy: giải hai đường không có tham số trước, rồi thay điểm vào đường thứ ba.
+I $m$ là hệ số góc từ $(0, 4)$ tới $(3, 7)$: $\frac{3}{3} = 1$.
+D Vẽ hai đường đầu, bấm giao điểm, rồi kéo thanh trượt m.
+V 2*3+1===7 && -3+10===7 && 3*A+4===7
+#INQ H
+Q A craft shop has 90 hours of labor available in one week. Each table takes 6 hours to make, and each chair takes 2.5 hours to make. The shop must make at least 4 chairs for each table. What is the greatest number of tables the shop can make in one week?
++ $5$
+- $15$ || Chỉ làm bàn: quên rằng mỗi bàn phải kèm ít nhất 4 ghế.
+- $10$ || Chỉ tính một ghế cho mỗi bàn rồi làm tròn.
+- $36$ || Đây là số ghế nếu chỉ làm ghế.
+S Mỗi bàn kèm ít nhất 4 ghế: $6 + 4(2.5) = 16$ giờ cho một bộ.
+S $16t \le 90$, nên $t \le 5.625$.
+S Số bàn là số nguyên: nhiều nhất 5.
+K Muốn một thứ nhiều nhất thì thứ kia lấy đúng mức **tối thiểu** cho phép.
+I Gom thành "bộ" một bàn bốn ghế, rồi chia.
+D Vẽ 6x + 2.5y <= 90 và y >= 4x, đọc hoành độ của góc bên phải.
+V 16*(5)<=90 && 16*((5)+1)>90
+#INQ H
+Q $-3 \le \frac{5 - 2x}{3} < 7$\nWhat is the sum of the greatest integer and the least integer that satisfy the given inequality?
++ $0$
+- $-1$ || Lấy cả $x = -8$; dấu $<$ không lấy đầu mút đó.
+- $15$ || Đây là số lượng số nguyên thỏa mãn.
+- $7$ || Đây mới là số nguyên lớn nhất, chưa cộng số nhỏ nhất.
+S Nhân ba vế với 3: $-9 \le 5 - 2x < 21$.
+S Trừ 5: $-14 \le -2x < 16$. Chia cho $-2$ và **đổi chiều**: $-8 < x \le 7$.
+S Số nguyên lớn nhất là 7, nhỏ nhất là $-7$. Tổng: 0.
+K Chia cho số âm: cả hai dấu bất đẳng thức cùng đổi chiều. Viết lại từ nhỏ đến lớn cho dễ đọc.
+I Kiểm tra đầu mút: $x = 7$ cho $-3$ (được lấy); $x = -8$ cho $7$ (không được lấy).
+D Gõ -3 <= (5 - 2x)/3 < 7 và đọc hai đầu mút, để ý đầu nào nét đứt.
+V (()=>{const s=[];for(let x=-50;x<=50;x++){const v=(5-2*x)/3;if(v>=-3&&v<7)s.push(x)}return s[0]+s[s.length-1]===(0)&&s.length===15})()
+#INQ H
+Q $y < 2x + 5$\n$y > -\frac{1}{2}x$\nWhich point $(x, y)$ is a solution to the given system of inequalities in the $xy$-plane?
++ $(-1, 2)$
+- $(-2, 1)$ || Nằm đúng trên cả hai đường biên; hai dấu đều nghiêm ngặt nên không lấy biên.
+- $(-3, 2)$ || $2 < 2(-3) + 5 = -1$ là sai.
+- $(2, -2)$ || $-2 > -1$ là sai.
+S Thử $(-1, 2)$: $2 < 2(-1) + 5 = 3$ đúng.
+S $2 > -\frac{1}{2}(-1) = 0.5$ đúng. Cả hai bất phương trình đều thỏa.
+K Nghiệm phải thỏa **cả hai**. Điểm nằm trên đường nét đứt không được tính.
+I Thử bất phương trình có số nguyên trước; loại được là dừng, không thử tiếp.
+D Vẽ hệ rồi gõ bốn điểm, xem điểm nào nằm hẳn trong vùng chung.
+V 2<2*(-1)+5 && 2>.5 && !(1<2*(-2)+5) && !(2<2*(-3)+5) && !(-2>-1)
+#INQ H
+Q Lena has ¤60 to spend on notebooks and pens. Notebooks cost ¤4.50 each, and pens cost ¤1.25 each. Lena will buy exactly 8 notebooks. Which inequality represents the possible numbers of pens, $p$, that Lena can buy?
++ $0 \le p \le 19$
+- $0 \le p \le 24$ || Lấy $60 - 4.50 \cdot 8 = 24$ là số **tiền** còn lại, chưa chia cho giá một cây bút.
+- $0 \le p \le 20$ || Làm tròn 19.2 lên: 20 cây bút sẽ vượt ngân sách.
+- $19 \le p \le 48$ || Sai chiều: ngân sách đặt giới hạn **trên**. $48$ là số bút khi không mua vở.
+S Tiền còn lại sau 8 quyển vở: $60 - 36 = 24$ đô.
+S $1.25p \le 24$, nên $p \le 19.2$.
+S Số bút là số nguyên không âm: từ 0 đến 19.
+K Ngân sách cho giới hạn trên, và số lượng thật thì không âm, không lẻ.
+I Thử con số ở biên: 19 cây tốn 23.75 đô, 20 cây tốn 25 đô.
+D Gõ 4.5*8 + 1.25x <= 60 và đọc đầu mút.
+V 36+1.25*19<=60 && 36+1.25*20>60
+#INQ X
+Q $y \le -x + 9$\n$y \ge 2x - 3$\n$x \ge 1$\nThe point $(x, y)$ is a solution to the given system of inequalities in the $xy$-plane. What is the greatest possible value of $x + 2y$?
++ $17$
+- $14$ || Tính tại giao điểm $(4, 5)$ của hai đường nghiêng: đây chưa phải góc cho giá trị lớn nhất.
+- $9$ || Đây là giá trị lớn nhất của $x + y$.
+- $-1$ || Đây là giá trị **nhỏ nhất**, tại góc $(1, -1)$.
+S Ba góc của miền nghiệm: $(1, 8)$, $(1, -1)$ và $(4, 5)$.
+S Tính $x + 2y$: $1 + 16 = 17$; $1 - 2 = -1$; $4 + 10 = 14$.
+S Giá trị lớn nhất là 17.
+K Giá trị lớn nhất, nhỏ nhất của một biểu thức bậc nhất luôn nằm ở **góc** của miền. Tìm hết các góc rồi thay.
+I $x + 2y$ ưu tiên $y$ lớn, nên góc cao nhất $(1, 8)$ đáng thử đầu tiên.
+D Vẽ hệ, bấm ba góc; hoặc vẽ thêm x + 2y = k với thanh trượt k.
+V (()=>{let m=-99;for(let x=1;x<=9;x+=.25)for(let y=-20;y<=20;y+=.25)if(y<=-x+9&&y>=2*x-3)m=max(m,x+2*y);return m===(17)})()
+#INQ X
+Q $2a - b > 7$\n$a < 5$\nIf $a$ and $b$ satisfy the given system of inequalities, what is the greatest possible integer value of $b$?
+A 2
+- 3 || Đây là đầu mút: $b < 3$ là nghiêm ngặt nên không lấy 3.
+- 0 || Thay $a = 4$ như thể $a$ phải là số nguyên, rồi lấy $b < 1$; đề chỉ nói $b$ là số nguyên.
+S Từ bất phương trình đầu: $b < 2a - 7$.
+S $a < 5$ nên $2a - 7 < 3$. Vậy $b < 3$.
+S Số nguyên lớn nhất là 2, đạt được khi chẳng hạn $a = 4.9$: $2(4.9) - 7 = 2.8 > 2$.
+K Đẩy biến kia tới giới hạn của nó, rồi xem dấu ở đầu mút có lấy hay không.
+I Đọc kỹ biến nào bị buộc là số nguyên. Ở đây chỉ có $b$.
+D Vẽ 2x - y > 7 và x < 5, xem góc trên cùng của vùng chung nằm ở tung độ nào.
+V 2*4.9-A>7 && !(2*5-(A+1)>7)
+#INQ X
+Q A streaming service charges ¤12 per month. A second service charges ¤7 per month plus ¤1.50 for each movie watched after the first 4 movies in a month. For what numbers of movies, $m$, watched in one month is the second service less expensive than the first?
++ $0 \le m \le 7$
+- $0 \le m \le 3$ || Bất phương trình này đếm số phim **sau** 4 phim đầu, quên cộng lại 4.
+- $0 \le m \le 8$ || Ở 8 phim, dịch vụ thứ hai tốn $7 + 6 = 13$ đô, đắt hơn.
+- $m \ge 8$ || Sai chiều: xem càng nhiều phim thì dịch vụ thứ hai càng đắt.
+S Với $m \le 4$: dịch vụ thứ hai giá 7 đô, rẻ hơn 12.
+S Với $m > 4$: $7 + 1.5(m - 4) < 12$, nên $m - 4 < 3.33$ và $m < 7.33$.
+S Gộp lại: $m$ là số nguyên từ 0 đến 7.
+K Giá có hai đoạn thì xét từng đoạn. "After the first 4" nghĩa là nhân với $m - 4$.
+I Thử hai số ở biên: 7 phim tốn 11.50, 8 phim tốn 13.
+D Vẽ y = 7 + 1.5(x - 4) và y = 12, đọc hoành độ giao điểm.
+V [0,4,5,7].every(m=>7+1.5*max(0,m-4)<12) && 7+1.5*4>12
+#INQ X
+Q $ax - 5 > 3x + b$\nIn the given inequality, $a$ and $b$ are constants. The inequality is true for all real values of $x$. Which of the following must be true?
++ $a = 3$ and $b < -5$
+- $a = 3$ and $b > -5$ || Khi đó bất phương trình sai với **mọi** $x$: vô nghiệm.
+- $a > 3$ and $b < -5$ || Với $a > 3$ thì $x$ rất âm sẽ làm bất phương trình sai.
+- $a = 3$ and $b = -5$ || Hai vế bằng nhau; dấu $>$ nghiêm ngặt nên không giá trị nào thỏa.
+S Chuyển vế: $(a - 3)x > b + 5$.
+S Đúng với mọi $x$ thì vế trái không được phụ thuộc $x$: $a = 3$.
+S Khi đó cần $0 > b + 5$, tức là $b < -5$.
+K Hình ảnh: đường thẳng này nằm **hẳn trên** đường thẳng kia ở mọi nơi. Chỉ hai đường song song mới làm được vậy.
+I Tung độ gốc của vế trái là $-5$, của vế phải là $b$. Đường trên có tung độ gốc lớn hơn: $-5 > b$.
+D Vẽ hai vế với a = 3 và thanh trượt b, xem khi nào đường trái nằm trên.
+V [-9,0,9].every(x=>3*x-5>3*x-6)

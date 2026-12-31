@@ -6,7 +6,7 @@ P Kangaroos cannot walk backward easily. Their long tails and large feet, which 
 - eat || Không liên quan.
 E Không đi lùi được thì phải quay người: turn around.
 #WIC E
-P The two brothers looked so ______ that their own teacher tied a red string to the older one's desk so that she could tell them apart.
+P The two brothers looked so ______ that their own teacher tied a red string to the older one's desk so that she could tell them apart. By the end of the week, however, they had begun to trade seats.
 + alike
 - tired || Mệt không khiến cô giáo nhầm.
 - different || Khác nhau thì không cần dây đỏ.
@@ -75,7 +75,7 @@ Q Based on the text, how does Carol feel about her trip?
 - It was longer than she had wanted it to be. || Không được nhắc tới.
 E "She had never been away. California? Had she seen it?"
 #COT E
-P A nurse believes that music helps patients feel less pain.
+P Hospitals have tried many ways to make patients more comfortable, from softer beds to brighter rooms. A nurse believes that music helps patients feel less pain.
 Q Which finding, if true, would most directly support the nurse's belief?
 + Patients who listened to music asked for less pain medicine than similar patients who did not.
 - Patients who listened to music chose songs that they had known when they were very young. || Nói về lựa chọn bài hát.
@@ -125,7 +125,7 @@ P The world's smallest country is Vatican ______ has fewer than a thousand citiz
 - City, and, it || Dấu phẩy sau and thừa.
 E Hai câu đầy đủ: dấu chấm.
 #BOU E
-P To build the model bridge, the class used only string, ______ and three hundred wooden sticks. It was strong enough to hold a small child.
+P To build the model bridge, the class used only string, ______ and three hundred wooden sticks. It was strong enough to hold a small child. Their teacher hung a photograph of it in the hall.
 + glue,
 - glue || Danh sách ba mục cần phẩy trước and để rõ các mục.
 - glue; || Danh sách đơn giản dùng phẩy.
@@ -153,14 +153,14 @@ P The children in the front row ______ laughing so hard that the clown forgot wh
 - being || Không phải động từ chia.
 E The children... were laughing.
 #FSS E
-P Tomorrow morning, the astronauts ______ their suits one last time before they step outside the station. A single small hole could put their lives in danger.
+P Tomorrow morning, the astronauts ______ their suits one last time before they step outside the station. A single small hole could put their lives in danger. The work outside will take about six hours.
 + will check
 - checked || Quá khứ: sai với tomorrow.
 - have checked || Hiện tại hoàn thành: sai với tomorrow.
 - had checked || Quá khứ hoàn thành: sai.
 E Tomorrow: tương lai, will check.
 #FSS M
-P High in the mountains there is a village that has no road. Covered in snow from November to May, ______
+P High in the mountains there is a village that has no road. Its people store food and firewood in the autumn. Covered in snow from November to May, ______
 + the village can be reached only by sled.
 - people can reach the village only by sled. || Người không bị tuyết phủ suốt sáu tháng.
 - a sled is the only way to reach the village. || Xe trượt không phải thứ bị tuyết phủ.
@@ -181,7 +181,7 @@ P Trees help to keep cities quiet. Their leaves soften the sound of traffic, and
 - In other words, || Lợi ích khác, không phải diễn đạt lại.
 E Thêm một lợi ích nữa: In addition.
 #TRA M
-P Some animals sleep for most of the winter. Bears, ______ may not eat or drink for as long as seven months.
+P Some animals sleep for most of the winter. Bears, ______ may not eat or drink for as long as seven months. During this time they live on the fat that they stored in the fall.
 + for example,
 - however, || Gấu là ví dụ, không phải ngoại lệ.
 - therefore, || Không phải kết luận.

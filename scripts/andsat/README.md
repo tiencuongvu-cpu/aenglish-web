@@ -8,6 +8,9 @@ Site: `public/andsat` (static). Open `/andsat`.
 - Build: `node scripts/andsat/compact.js && node scripts/andsat/build-rw.js`.
 - Checks: `lint.js`, `check-math.js`, `check-engine.js`; with the site running on port 3000, `check-pages.js` and `check-exam-flow.js` (need Playwright).
 - Saved progress uses question ids (`r.<file>.<n>`): add new questions at the end of a file or in a new file, never in the middle.
+- Passages are 25 to 150 words, like the real test (notes count for synthesis). Most conventions and transitions questions run 30 to 45, vocabulary and evidence 40 to 60, reading 60 to 90. The added sentences must not give the answer away or make a second choice right.
+- To edit a live question, change only its passage, notes, explanation or the wording of a wrong choice. Never change its skill, difficulty, correct answer or order of choices: the build shuffles by the text of the correct answer, and saved answers point to a position. `node scripts/andsat/check-stable.js` compares with main and fails if any of these moved.
+- `c-ctx.txt` holds the extra sentences for `p3` (question number | before | after).
 - All questions are original. No College Board questions, no leaked tests.
 
 ## Bank releases (codes and tests keep their questions)
@@ -22,6 +25,8 @@ Site: `public/andsat` (static). Open `/andsat`.
 - New template: `t(id, skill, 'E|M|H|X', k => ({ q, fig, a, w: [[wrong, why], ...], s: [steps], tip, d: desmos, think, spr, ok }))`. Every wrong choice says why it is wrong; `ok` checks the answer a second way; `k.need(...)` retries with other numbers. `MORE` adds a quick method, Desmos method or way of thinking to older templates.
 - Never rename or reuse a template id: saved mistakes and set codes point to it. New templates go at the very end of the list.
 - `node scripts/andsat/check-math.js` makes 600 questions per template; `check-math.js 0/4` ... `3/4` run a quarter each, side by side.
+
+- Hard sets and worked solutions: `mq/h1.txt` … `h4.txt` hold 4 Hard and 4 Extreme hand-written questions for each skill (`G =expr` in a block draws a figure with `MathGen.figs`); `solved.txt` holds 2 long worked solutions for each skill. `build-mathpath.js` (after `build-rw.js`) checks them and writes `public/andsat/js/mathpath.js`: `MathPath.SK[skill] = { solved, sets }`. Never change the questions of a set that is live, and keep the order in the `h` files.
 
 ## Books (`#sach`)
 

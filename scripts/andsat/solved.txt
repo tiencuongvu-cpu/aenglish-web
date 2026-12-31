@@ -1,0 +1,438 @@
+@m.le1j.9 = $4$
+R Cụm $x - 6$ xuất hiện hai lần, và câu hỏi cũng hỏi đúng cụm đó. Đề đang mời bạn coi nó là **một ẩn**.
+W Đặt ẩn phụ
+s Đặt $u = x - 6$. Phương trình thành $11u - 7 = 5u + 17$.
+s Chuyển vế: $6u = 24$, nên $u = 4$. Đó chính là $x - 6$.
+W Khai triển, để kiểm tra
+s $11x - 66 - 7 = 5x - 30 + 17$, tức là $11x - 73 = 5x - 13$.
+s $6x = 60$, nên $x = 10$, và $x - 6 = 4$. Đúng nhưng dài gấp đôi.
+W Desmos
+s Gõ nguyên phương trình, đường thẳng đứng hiện ở $x = 10$. Nhớ trừ 6.
+X Khai triển ra $x = 10$ rồi chọn luôn 10. Phép tính đúng hết, chỉ sai ở chỗ không đọc lại câu hỏi. Trên đề thật, 10 luôn có mặt trong bốn đáp án.
+T Đề hỏi một biểu thức thì tìm biểu thức đó trong đề trước khi khai triển.
+@m.le1x2.9 = $60$
+R Cùng quãng đường, hai tốc độ, biết **tổng thời gian**. Đại lượng chung là quãng đường, nên đặt ẩn cho nó.
+W Lập phương trình theo quãng đường
+s Gọi $d$ là quãng đường một chiều: thời gian đi $\frac{d}{30}$, thời gian về $\frac{d}{60}$.
+s $\frac{d}{30} + \frac{d}{60} = 3$. Nhân với 60: $2d + d = 180$.
+s $d = 60$ dặm.
+W Dùng tỉ lệ thời gian
+s Tốc độ về gấp đôi nên thời gian về bằng một nửa: thời gian đi và về theo tỉ lệ $2 : 1$.
+s Tổng 3 giờ chia 3 phần: đi mất 2 giờ. Quãng đường: $30 \cdot 2 = 60$.
+W Thử đáp án
+s Thử 60: đi 2 giờ, về 1 giờ, tổng 3 giờ. Khớp ngay.
+X Lấy trung bình hai tốc độ: $\frac{30 + 60}{2} = 45$, rồi $45 \cdot 3 \div 2 = 67.5$. Hỏng ở chỗ xe chạy chậm **lâu hơn** nên tốc độ trung bình phải nghiêng về 30. Tốc độ trung bình thật là $120 \div 3 = 40$.
+T Cùng quãng đường thì thời gian tỉ lệ nghịch với tốc độ. Không lấy trung bình cộng hai tốc độ.
+@m.le2k.52 = $-7$
+R Chữ $k$ nằm ở hai chỗ: tung độ của điểm thứ nhất, hoành độ của điểm thứ hai. Đề cho hệ số góc, vậy viết công thức hệ số góc.
+W Công thức hệ số góc
+s $\frac{-16 - k}{k - (-4)} = 3$.
+s Nhân chéo: $-16 - k = 3k + 12$.
+s $-28 = 4k$, nên $k = -7$.
+W Thử đáp án
+s Với $k = -7$: hai điểm $(-4, -7)$ và $(-7, -16)$.
+s Hệ số góc: $\frac{-16 - (-7)}{-7 - (-4)} = \frac{-9}{-3} = 3$. Đúng.
+W Desmos
+s Gõ $(-16 - x)/(x + 4) = 3$, đọc đường thẳng đứng.
+X Viết mẫu là $k - 4$ thay vì $k - (-4) = k + 4$. Trừ một số âm là lỗi phổ biến nhất ở dạng này, nên hãy viết cả ngoặc ra giấy.
+T Điểm chứa chữ vẫn chỉ là điểm. Thay vào công thức như với số, có ngoặc quanh mọi số âm.
+@m.le2x1.9 = $4$
+R "Translating" cả một đường thẳng, rồi hỏi giao điểm với trục $x$ của đường **mới**. Giao điểm cũ không giúp trực tiếp.
+W Viết phương trình mới
+s Sang phải 2: thay $x$ bằng $x - 2$. Lên 7: cộng 7.
+s $y = -2(x - 2) - 3 + 7 = -2x + 8$.
+s Cho $y = 0$: $x = 4$.
+W Dịch một điểm
+s Đường cũ đi qua $(0, -3)$. Điểm này dịch thành $(2, 4)$.
+s Hệ số góc vẫn là $-2$. Từ $(2, 4)$ xuống 4 đơn vị thì sang phải 2: tới $(4, 0)$.
+W Desmos
+s Gõ $f(x) = -2x - 3$ và $g(x) = f(x - 2) + 7$, bấm điểm $g$ cắt trục $x$.
+X Lấy giao điểm cũ $-1.5$ cộng 2, được $0.5$. Điểm đó sau khi dịch còn bị đẩy **lên 7**, nên không còn nằm trên trục $x$ nữa.
+T Dịch hình thì dịch cả hình. Tìm phương trình mới rồi mới hỏi giao điểm.
+@m.lfi.9 = $171$
+R Đề hỏi nhiệt độ **tăng bao nhiêu**, không hỏi nhiệt độ bằng bao nhiêu. Hỏi mức thay đổi thì chỉ hệ số góc lên tiếng.
+W Hệ số góc nhân mức thay đổi
+s Hệ số góc là $\frac{9}{5}$: mỗi kelvin tăng thêm ứng với $\frac{9}{5}$ độ Fahrenheit.
+s $\frac{9}{5} \cdot 95 = 171$.
+W Lấy hai nhiệt độ cụ thể
+s $F(273.15) = 32$ và $F(368.15) = \frac{9}{5}(95) + 32 = 203$.
+s Hiệu: $203 - 32 = 171$. Hằng số 32 biến mất khi trừ.
+W Desmos
+s Gõ hàm $F(x)$ rồi gõ $F(95) - F(0)$.
+X Thay 95 vào rồi cộng 32, được 203. Đó là một **nhiệt độ**, không phải một mức tăng. Khi trừ hai nhiệt độ thì số 32 bị trừ đi chính nó.
+T Mức thay đổi của hàm bậc nhất = hệ số góc × mức thay đổi của $x$. Hằng số không tham gia.
+@m.lfx1.9 = $28$
+R $f(f(x))$ nghĩa là đưa cả $f(x)$ vào chỗ của $x$. Kết quả vẫn là hàm bậc nhất, nên so hệ số hai bên.
+W So hệ số
+s $f(f(x)) = a(ax + b) + b = a^2x + ab + b$.
+s $a^2 = 36$ và $a > 0$, nên $a = 6$.
+s $ab + b = 7b = -14$, nên $b = -2$.
+s $f(5) = 6(5) - 2 = 28$.
+W Dùng điểm bất động
+s Có một giá trị $x$ mà $f(x) = x$; tại đó $f(f(x)) = x$: $36x - 14 = x$, nên $x = 0.4$.
+s Đường $f$ có hệ số góc 6 và đi qua $(0.4, 0.4)$: $f(5) = 0.4 + 6(4.6) = 28$.
+X Cho $b = -14$ vì thấy $-14$ đứng ở vị trí hằng số. Nhưng $b$ đi qua hàm **hai lần**: một lần được nhân với $a$, một lần được cộng thẳng. Hằng số phải là $ab + b$.
+T Hàm lồng hàm: thay từ trong ra ngoài, khai triển hết, rồi mới so hệ số.
+@m.syk.52 = $4$
+R Hai chuyến cùng quãng đường, một chuyến xuôi, một chuyến ngược. Đổi mỗi chuyến ra tốc độ là có hệ hai phương trình.
+W Hệ phương trình
+s Xuôi dòng: $b + c = 60 \div 3 = 20$. Ngược dòng: $b - c = 60 \div 5 = 12$.
+s Trừ: $2c = 8$, nên $c = 4$ (và $b = 16$).
+W Lập luận không cần ẩn
+s Dòng nước cộng vào một chiều, trừ đi ở chiều kia. Vậy hai tốc độ cách nhau đúng **hai lần** tốc độ dòng.
+s $(20 - 12) \div 2 = 4$.
+X Lấy $20 - 12 = 8$ rồi dừng. Con số 8 là chênh lệch giữa hai chiều, mà chênh lệch này chứa dòng nước hai lần.
+T Tốc độ dòng = nửa hiệu. Tốc độ thuyền = nửa tổng. Kiểm tra: $16 + 4 = 20$ và $16 - 4 = 12$.
+@m.syx1.9 = $-8$
+R Vô số nghiệm nghĩa là hai phương trình cùng tả **một** đường thẳng: phương trình này là bội của phương trình kia.
+W Tìm bội số
+s Hệ số của $x$: $10 = 2 \cdot 5$, nên phương trình hai gấp 2 lần phương trình một.
+s Hệ số của $y$: $8 = 2k$, nên $k = 4$. Hằng số: $m = 2 \cdot (-6) = -12$.
+s $k + m = 4 + (-12) = -8$.
+W Đưa hai phương trình về cùng dạng
+s Chia phương trình hai cho 2: $5x + 4y = \frac{m}{2}$.
+s So với $5x + ky = -6$: $k = 4$ và $\frac{m}{2} = -6$.
+W Desmos
+s Gõ hai phương trình với hai thanh trượt $k$, $m$. Chỉnh $k = 4$, $m = -12$ thì hai đường trùng khít.
+X Nhân 2 cho cả hai ẩn: $k = 16$. Để ý $k$ nằm ở phương trình **nhỏ**, còn $m$ nằm ở phương trình **lớn**: một ẩn phải chia, một ẩn phải nhân.
+T Viết hai phương trình thẳng cột rồi vẽ mũi tên "×2" từ trên xuống. Mũi tên cho biết nhân hay chia.
+@m.inj.9 = $24$
+R Có tổng số món **bằng đúng** 28 và một ngân sách **tối đa**. Phương trình cho phép bỏ một ẩn, bất phương trình cho đáp số.
+W Thay ẩn
+s Gọi $y$ là số magnet, số postcard là $28 - y$.
+s $8(28 - y) + 15y \le 398$, tức là $224 + 7y \le 398$.
+s $y \le 24.86$, nên nhiều nhất 24 cái.
+W Đổi từng món
+s Mua toàn postcard: 28 món tốn 224 đô, còn dư 174 đô.
+s Mỗi lần đổi một postcard thành magnet tốn thêm 7 đô: $174 \div 7 = 24.86$. Đổi được 24 lần.
+W Desmos
+s Gõ $8(28 - x) + 15x \le 398$ và đọc đầu mút bên phải.
+X Làm tròn 24.86 thành 25. Thử lại: 25 magnet và 3 postcard tốn $375 + 24 = 399$ đô, vượt đúng 1 đô. Đề cố tình đặt con số sát như vậy.
+T "At most" với đồ vật thì làm tròn **xuống**, rồi thử lại số vừa làm tròn và số kế tiếp.
+@m.inx3.9 = $89$
+R Hỏi điểm **thấp nhất** của một bài. Muốn một bài thấp nhất thì bài kia phải cao nhất có thể, tức là 100.
+W Tính bằng tổng
+s Tổng cần cho 7 bài: $7 \cdot 87 = 609$. Đã có: $5 \cdot 84 = 420$.
+s Hai bài còn lại cần $609 - 420 = 189$ điểm.
+s Cho một bài đạt 100: bài kia cần $189 - 100 = 89$.
+W Tính bằng độ lệch
+s So với mốc 87, năm bài đầu thiếu $5 \cdot 3 = 15$ điểm.
+s Bài 100 điểm bù được 13. Còn thiếu 2, nên bài cuối phải là $87 + 2 = 89$.
+X Chia đều $189 \div 2 = 94.5$. Con số này là trung bình của hai bài còn lại. Đề không nói hai bài bằng điểm nhau, mà hỏi mức thấp nhất của **một** bài.
+T Giá trị nhỏ nhất của một phần: đẩy mọi phần còn lại lên mức lớn nhất được phép.
+@m.eqj.9 = $34$
+R Chỉ hỏi $p$, hệ số của $x$. Không cần tính hằng số.
+W Chỉ tính số hạng chứa $x$
+s $(x + 8)^2$ cho $16x$. $(x - 9)^2$ cho $-18x$.
+s Trừ: $16x - (-18x) = 34x$, nên $p = 34$.
+W Hiệu hai bình phương
+s $[(x + 8) - (x - 9)] \cdot [(x + 8) + (x - 9)] = 17(2x - 1)$.
+s $= 34x - 17$, nên $p = 34$.
+W Desmos
+s Vẽ biểu thức: ra một **đường thẳng**. Hệ số góc là $p$; đọc bằng cách trừ giá trị tại $x = 1$ và $x = 0$.
+X Tính $16x - 18x = -2x$. Dấu trừ đứng trước cả bình phương thứ hai, nên $-18x$ đổi thành $+18x$.
+T Chỉ hỏi một hệ số thì chỉ tính số hạng đó. Viết ngoặc quanh biểu thức bị trừ.
+@m.eqx3.9 = $4$
+R Một phân thức bị tách thành hai phân thức đơn giản. Đẳng thức đúng với **mọi** $x$, nên ta được chọn $x$ nào có lợi nhất.
+W Chọn $x$ làm mất một ẩn
+s Nhân hai vế với $(x - 1)(x + 4)$: $9x + 11 = A(x + 4) + B(x - 1)$.
+s Chọn $x = 1$: số hạng chứa $B$ bằng 0, còn $20 = 5A$.
+s $A = 4$.
+W So hệ số
+s $9x + 11 = (A + B)x + (4A - B)$.
+s $A + B = 9$ và $4A - B = 11$. Cộng lại: $5A = 20$, nên $A = 4$.
+X Ngại chọn $x = 1$ vì tại đó mẫu bằng 0. Sau khi nhân khử mẫu, ta có một đẳng thức **đa thức** đúng với mọi $x$, kể cả $x = 1$.
+T Muốn tìm hằng số nằm trên mẫu nào, thay nghiệm của chính mẫu đó.
+@m.nex2.9 = $5$
+R Trị tuyệt đối ở một vế, biểu thức chứa $x$ ở vế kia. Có hai trường hợp, và vế phải **không được âm**.
+W Tách hai trường hợp
+s $3x - 3 = x + 11$: $2x = 14$, $x = 7$.
+s $3x - 3 = -(x + 11)$: $4x = -8$, $x = -2$.
+s Thử lại: $x = 7$ cho $18 = 18$; $x = -2$ cho $9 = 9$. Nhận cả hai. Tổng: $5$.
+W Desmos
+s Vẽ $y = |3x - 3|$ và $y = x + 11$: hình chữ V bị đường thẳng cắt tại hai điểm.
+s Cộng hai hoành độ: $7 + (-2) = 5$.
+X Lấy hai lần tâm của chữ V: $2 \cdot 1 = 2$. Mẹo này chỉ đúng khi vế phải là **hằng số**. Ở đây đường cắt nằm nghiêng nên hai giao điểm không đối xứng qua tâm.
+T Giải hai trường hợp, thử lại cả hai, rồi mới làm điều đề hỏi (ở đây là tổng).
+@m.nex3.9 = $288$
+R Biết quan hệ giữa hai nghiệm, không biết $c$. Hai công thức nối nghiệm với hệ số là **tổng** và **tích**.
+W Tổng và tích nghiệm
+s Gọi hai nghiệm là $r$ và $4r$. Tổng: $5r = \frac{60}{2} = 30$, nên $r = 6$.
+s Tích: $6 \cdot 24 = 144 = \frac{c}{2}$.
+s $c = 288$.
+W Thay nghiệm trở lại
+s Có $r = 6$ thì thay thẳng vào: $2(36) - 60(6) + c = 0$.
+s $72 - 360 + c = 0$, nên $c = 288$.
+X Lấy tích hai nghiệm $144$ làm $c$. Công thức tích là $\frac{c}{a}$, và ở đây $a = 2$.
+T Có hệ số $a$ khác 1 thì chia cả phương trình cho $a$ trước: $x^2 - 30x + \frac{c}{2} = 0$. Khi đó khó quên.
+@m.nfl.51 = $f(x) = (x + 4)^2 - 4$
+R Cả bốn đáp án đều **tương đương**. Đề hỏi dạng nào cho thấy giá trị nhỏ nhất **ngay trên mặt chữ**.
+W Tìm giá trị nhỏ nhất rồi nhận mặt
+s Đỉnh ở $x = -\frac{8}{2} = -4$. Giá trị nhỏ nhất: $16 - 32 + 12 = -4$.
+s Tìm đáp án có đúng số $-4$ đứng một mình: $(x + 4)^2 - 4$.
+W Nhận dạng
+s Dạng nhân tử cho nghiệm. Dạng khai triển cho tung độ gốc. Chỉ dạng đỉnh $(x - h)^2 + k$ cho giá trị nhỏ nhất, là $k$.
+s Đáp án $(x + 4)^2 - 2(2)$ giấu số 4 trong một tích, nên không "displays as a constant".
+X Khai triển cả bốn đáp án để kiểm tra tương đương, thấy đáp án nào cũng đúng rồi bối rối. Câu này không hỏi đúng sai, mà hỏi **hình thức**.
+T Gạch chân "as a constant or coefficient". Con số được hỏi phải đứng nguyên trong đáp án.
+@m.nfx1.9 = $155$
+R Biết đỉnh và một điểm. Đỉnh gợi dạng đỉnh. Còn $a + b + c$ là giá trị của hàm tại $x = 1$.
+W Dạng đỉnh và $f(1)$
+s $y = a(x + 5)^2 + 11$. Thay $(-4, 15)$: $15 = a + 11$, nên $a = 4$.
+s $a + b + c = f(1) = 4(6)^2 + 11 = 155$.
+W Khai triển
+s $4(x + 5)^2 + 11 = 4x^2 + 40x + 111$.
+s $a + b + c = 4 + 40 + 111 = 155$. Cùng đáp số, nhiều phép tính hơn.
+W Desmos
+s Vẽ $f(x) = 4(x + 5)^2 + 11$ rồi gõ $f(1)$.
+X Cộng $4 + (-5) + 11 = 10$: lấy tọa độ đỉnh làm $b$ và $c$. Đỉnh cho $h$ và $k$, còn $b$ và $c$ chỉ hiện ra sau khi khai triển.
+T $a + b + c = f(1)$; $a - b + c = f(-1)$; $c = f(0)$.
+@m.rai.9 = $2$
+R Tàu nhanh xuất phát **sau**. Khi nó khởi hành, tàu hàng đã đi trước một đoạn. Đề hỏi số giờ tính từ lúc **tàu nhanh** rời ga.
+W Khoảng cách và hiệu tốc độ
+s Tàu hàng đi trước: $50 \cdot 1 = 50$ dặm.
+s Mỗi giờ khoảng cách rút ngắn $75 - 50 = 25$ dặm.
+s $50 \div 25 = 2$ giờ.
+W Phương trình
+s Gọi $t$ là số giờ của tàu nhanh; tàu hàng đi $t + 1$ giờ.
+s $75t = 50(t + 1)$, nên $25t = 50$ và $t = 2$.
+W Thử đáp án
+s Sau 2 giờ: tàu nhanh đi 150 dặm; tàu hàng đi 3 giờ được 150 dặm. Khớp.
+X Trả lời 3. Đó là thời gian của tàu **hàng**. Cả hai con số đều đúng, chỉ khác mốc tính giờ.
+T Đặt ẩn cho đúng thứ đề hỏi, và ghi ngay cạnh ẩn: "tính từ lúc nào".
+@m.rax1.9 = $225$
+R Có hai lần đổi đơn vị: mét khối sang lít, giây sang phút. Viết đơn vị vào từng bước.
+W Từng bước có đơn vị
+s Thể tích: $9 \cdot 4 \cdot 3 = 108 \text{ m}^3 = 108{,}000$ lít.
+s Thời gian: $108{,}000 \div 8 = 13{,}500$ giây.
+s $13{,}500 \div 60 = 225$ phút.
+W Đổi tốc độ trước
+s 8 lít mỗi giây là $480$ lít mỗi phút, tức $0.48 \text{ m}^3$ mỗi phút.
+s $108 \div 0.48 = 225$ phút.
+X Dừng ở $13{,}500$. Đó là số **giây**. Con số to đẹp và nằm sẵn trong đáp án, nên rất dễ bấm nhầm.
+T Trước khi chọn đáp án, đọc lại đơn vị trong câu hỏi: "How many **minutes**".
+@m.pci.9 = $500$
+R Hai phần trăm nối đuôi: 20% **của** nhóm 10%. Nhóm nhỏ nhất có 10 người. Đi ngược từ 10 lên tổng.
+W Gộp hai phần trăm
+s $0.10 \cdot 0.20 = 0.02$: nhóm cuối chiếm 2% cả trường.
+s $0.02N = 10$, nên $N = 500$.
+W Đi ngược từng tầng
+s 10 người là 20% của số ở ký túc xá: $10 \div 0.2 = 50$ người.
+s 50 người là 10% của cả trường: $50 \div 0.1 = 500$.
+W Thử đáp án
+s Thử 500: 10% là 50, và 20% của 50 là 10. Đúng.
+X Cộng $10\% + 20\% = 30\%$ rồi lấy $10 \div 0.3$. Hai phần trăm này có **gốc khác nhau** nên không cộng được. "Of the students who live on campus" đã đổi gốc.
+T Gạch chân chữ đứng sau "of" ở mỗi phần trăm. Gốc khác nhau thì nhân, không cộng.
+@m.pcx3.9 = $80$
+R Hai nhóm có tỉ lệ khác nhau, biết tỉ lệ chung. Đây là bài pha trộn, chỉ thay dung dịch bằng học sinh.
+W Phương trình
+s Gọi $j$ là số juniors: $0.5j + 0.3(320 - j) = 0.35 \cdot 320$.
+s $0.2j + 96 = 112$, nên $0.2j = 16$.
+s $j = 80$.
+W Đường chéo
+s 35% cách 50% là 15, cách 30% là 5.
+s Tỉ lệ juniors : seniors là $5 : 15 = 1 : 3$ (nhóm ở **xa** hơn thì ít người hơn).
+s Juniors: $\frac{1}{4} \cdot 320 = 80$.
+W Desmos
+s Gõ $50x + 30(320 - x) = 35 \cdot 320$.
+X Chia đôi 320. Nếu hai khối bằng nhau thì tỉ lệ chung phải là 40%. Ở đây 35% gần 30% hơn, nên seniors phải đông hơn.
+T Ước lượng trước: tỉ lệ chung nghiêng về nhóm nào thì nhóm đó đông hơn.
+@m.d1x1.9 = $93$
+R Biết trung bình nhóm A và trung bình **chung**. Trung bình không cộng trừ được, tổng thì được.
+W Tính bằng tổng
+s Tổng cả hai nhóm: $11 \cdot 89 = 979$. Tổng nhóm A: $4 \cdot 82 = 328$.
+s Tổng nhóm B: $979 - 328 = 651$. Trung bình: $651 \div 7 = 93$.
+W Cân bằng quanh trung bình chung
+s Mỗi người nhóm A thấp hơn 89 là 7; bốn người thiếu $28$.
+s Nhóm B phải thừa đúng 28, chia cho 7 người: mỗi người thừa 4. Trung bình: $89 + 4 = 93$.
+X Lấy $2 \cdot 89 - 82 = 96$, tức là coi hai nhóm bằng số người. Nhóm B đông hơn nên chỉ cần thừa ít hơn mỗi người.
+T Thấy "mean" thì viết ngay tổng = mean × số lượng.
+@m.d1x2.9 = $36$
+R Tổng cố định, muốn số lớn nhất **thật lớn** thì các số còn lại phải **thật nhỏ**. Chữ khóa: "different integers".
+W Dồn các số nhỏ
+s Tổng: $7 \cdot 15 = 105$.
+s Sáu số còn lại nhỏ nhất có thể, bắt đầu từ 9 và khác nhau: $9, 10, 11, 12, 13, 14$. Tổng: 69.
+s Số lớn nhất: $105 - 69 = 36$.
+W Cân bằng quanh 15
+s Sáu số nhỏ thiếu so với 15: $6 + 5 + 4 + 3 + 2 + 1 = 21$.
+s Số lớn nhất phải bù cả 21: $15 + 21 = 36$.
+X Cho sáu số đều bằng 9: $105 - 54 = 51$. Bỏ sót chữ "different". Một chữ đổi hẳn đáp số.
+T Trước khi tính, liệt kê các ràng buộc: nguyên? dương? khác nhau? có cho sẵn số nhỏ nhất không?
+@m.d2h.9 = $y = 35(2)^x$
+R Bảng số liệu thật nên không khớp tuyệt đối. Hỏi mô hình **tốt nhất**: kiểu tăng trước, con số sau.
+W Kiểm tra tỉ số
+s Tỉ số liên tiếp là $2.03$, $1.96$, $2.01$: đều xấp xỉ 2. Hàm mũ, cơ số 2.
+s Giá trị tại $x = 0$ là 35. Vậy $y = 35(2)^x$.
+W Thử hai đầu bảng
+s Tại $x = 0$: đáp án có hệ số 70 cho 70, sai. Đáp án có cơ số 35 cho 2, sai.
+s Tại $x = 3$: hàm bậc nhất cho 140 trong khi bảng khoảng 280, sai. Còn lại một đáp án.
+W Desmos
+s Nhập bảng, gõ $y_1 \sim ab^{x_1}$, đọc $a$ và $b$ gần 35 và 2.
+X Chọn $y = 35x + 35$ vì hai cột đầu khớp. Hai điểm thì đường nào cũng vẽ qua được. Phải thử cột **cuối**.
+T Hiệu đều nhau là bậc nhất, tỉ số đều nhau là mũ. Kiểm tra ở cột xa nhất.
+@m.d2x2.9 = $42$
+R Giảm 50% mỗi 6 giờ, hỏi khi nào còn $\frac{1}{128}$. Số 128 là lũy thừa của 2: đếm số lần chia đôi.
+W Đếm số lần chia đôi
+s $128 = 2^7$, nên cần 7 lần giảm một nửa.
+s Mỗi lần 6 giờ: $7 \cdot 6 = 42$ giờ.
+W Phương trình mũ
+s $(0.5)^{\frac{t}{6}} = \frac{1}{128} = (0.5)^7$.
+s So số mũ: $\frac{t}{6} = 7$, nên $t = 42$.
+W Desmos
+s Gõ $0.5^{x/6} = 1/128$, đọc đường thẳng đứng.
+X Trả lời 7. Đó là số **lần** giảm một nửa, chưa đổi ra giờ. Số mũ đếm chu kỳ, không đếm giờ.
+T Hàm mũ theo chu kỳ: tìm số chu kỳ trước, rồi nhân với độ dài một chu kỳ.
+@m.prg.9 = $\frac{1}{4}$
+R Câu "If one of the people who…" giới hạn nhóm được chọn. Mẫu số là nhóm đó, không phải cả 500 người.
+W Đổi ra số người
+s Nurses: $10\%$ của 500 là 50 người; $60\%$ trong số đó là 30 người nói ngôn ngữ thứ hai.
+s Nhân viên khác: 450 người; $20\%$ là 90 người.
+s Nói ngôn ngữ thứ hai: $30 + 90 = 120$. Xác suất là nurse: $\frac{30}{120} = \frac{1}{4}$.
+W Chỉ dùng phần trăm
+s $\frac{0.1 \cdot 0.6}{0.1 \cdot 0.6 + 0.9 \cdot 0.2} = \frac{0.06}{0.24} = \frac{1}{4}$. Con số 500 thật ra không cần.
+X Trả lời $60\%$, tức $\frac{3}{5}$. Đó là xác suất một nurse nói ngôn ngữ thứ hai. Đề hỏi chiều **ngược lại**: người nói ngôn ngữ thứ hai có phải nurse không.
+T Viết xác suất thành câu "trong nhóm ___, bao nhiêu là ___". Chỗ trống đầu tiên là mẫu số.
+@m.prx1.9 = $22$
+R Thêm bi đỏ thì số đỏ và tổng cùng tăng. Thứ **không đổi** là 16 viên xanh. Dựa vào nó.
+W Dùng phần không đổi
+s Sau khi thêm, đỏ chiếm $\frac{3}{5}$ nên xanh chiếm $\frac{2}{5}$.
+s 16 viên là $\frac{2}{5}$ tổng mới: tổng mới $= 40$.
+s Lúc đầu có 18 viên, nên đã thêm $40 - 18 = 22$ viên.
+W Phương trình
+s $\frac{2 + x}{18 + x} = \frac{3}{5}$. Nhân chéo: $10 + 5x = 54 + 3x$.
+s $2x = 44$, nên $x = 22$.
+W Desmos
+s Gõ $(2 + x)/(18 + x) = 3/5$.
+X Lấy $\frac{3}{5} \cdot 18 = 10.8$ rồi trừ 2, được $8.8$. Cách này giữ tổng ở 18, trong khi mỗi viên thêm vào làm tổng tăng theo. Kết quả lẻ cũng là dấu hiệu sai: số bi phải nguyên.
+T Bài thêm bớt: tìm đại lượng không đổi và viết nó theo tổng mới.
+@m.ise.51 = $3{,}408$
+R Biên sai số tính bằng phần trăm, còn đáp án là **số cây**. Phải đổi khoảng phần trăm thành khoảng số lượng.
+W Tính hai đầu mút
+s Khoảng phần trăm: $70\% \pm 3\%$, từ 67% đến 73%.
+s Nhân với 4,800 cây: từ $3{,}216$ đến $3{,}504$.
+s Chỉ $3{,}408$ nằm trong khoảng này.
+W Đổi đáp án ra phần trăm
+s $3{,}408 \div 4{,}800 = 71\%$: trong khoảng.
+s $3{,}024$ là 63%, $3{,}648$ là 76%: ngoài khoảng.
+X Chọn 140. Đó là 70% của **200 cây trong mẫu**. Câu hỏi nói "all trees in Hollow Forest", nên phải nhân với 4,800.
+T Khoanh hai con số người hoặc vật trong đề: cỡ mẫu và cỡ tổng thể. Ước lượng tổng thể thì nhân với số lớn.
+@m.isx1.9 = It is plausible that the mean for all students at Lakeside College is between 45.5 and 48.5.
+R Khoảng hợp lý là $47 \pm 1.5$. Phần khó là tiếng Anh: khoảng này nói về **ai** và về **cái gì**.
+W Ba câu hỏi loại trừ
+s Về cái gì? Về **mean**, không về từng sinh viên. Loại đáp án có "every one".
+s Về ai? Về **all students**, không về mẫu 200 người. Trung bình của mẫu đã biết chắc là 47. Loại đáp án nói về mẫu.
+s Chắc tới đâu? Chỉ "plausible". Loại đáp án có "exactly".
+W Dịch câu đúng sang tiếng Việt
+s "Có thể tin rằng trung bình của toàn bộ sinh viên nằm giữa 45.5 và 48.5." Đủ cả ba ý: trung bình, toàn bộ, có thể.
+X Chọn câu về "every one of the students" vì hai con số khớp. Trung bình 47 không ngăn một sinh viên học 10 giờ và một sinh viên khác học 80 giờ.
+T Biên sai số nói về **một** con số chưa biết: trung bình (hoặc tỉ lệ) của cả tổng thể.
+@m.clf.9 = A stretching routine caused the difference among the volunteers in the study.
+R Đọc hai cụm: "recruited volunteers" (cách chọn người) và "assigned at random" (cách chia nhóm). Mỗi cụm trả lời một câu hỏi khác nhau.
+W Bảng hai câu hỏi
+s Chia nhóm ngẫu nhiên? **Có**: kết luận nhân quả được.
+s Chọn người ngẫu nhiên? **Không**, họ là tình nguyện viên: không suy rộng ra mọi người được.
+s Ghép lại: nhân quả, nhưng chỉ cho những người trong nghiên cứu.
+W Loại trừ
+s "All adults": suy rộng quá mức. "No evidence of cause" và "association only": bỏ qua việc chia nhóm ngẫu nhiên.
+X Nghĩ rằng tình nguyện viên thì không chứng minh được gì. Tình nguyện viên chỉ hạn chế việc **suy rộng**. Vì họ được chia nhóm ngẫu nhiên nên so sánh giữa hai nhóm vẫn công bằng.
+T Chia ngẫu nhiên → nguyên nhân. Chọn ngẫu nhiên → suy rộng. Hai việc độc lập.
+@m.clx1.9 = There is an association for employees throughout Norwell Company, but cause is not shown.
+R Cũng hai câu hỏi như trên, nhưng lần này câu trả lời **đảo lại**: chọn người thì ngẫu nhiên, chia nhóm thì người tham gia tự quyết.
+W Bảng hai câu hỏi
+s "Selected 120 employees at random from all employees": suy rộng ra cả công ty được.
+s "Each participant decided": không phải chia ngẫu nhiên, nên chỉ kết luận được mối liên hệ.
+s Ghép lại: association, cho cả Norwell Company.
+W Tìm lời giải thích khác
+s Người chủ động chọn bàn đứng có thể vốn chăm vận động hơn, nên ít đau lưng hơn từ trước. Chỉ cần nghĩ ra một khả năng như vậy là đủ để bác bỏ "caused".
+X Thấy chữ "at random" ở câu đầu là kết luận nhân quả ngay. Phải hỏi: ngẫu nhiên ở khâu **nào**?
+T Gạch chân động từ đi với "at random": *selected* hay *assigned*.
+@m.avi.9 = $810$
+R Không cho bán kính hay chiều cao, chỉ cho thể tích và **tỉ lệ thay đổi**. Vậy chỉ cần xem công thức bị nhân bao nhiêu.
+W Thay vào công thức
+s $V = \pi r^2 h$. Hình mới: $\pi(3r)^2 \cdot \frac{h}{2} = \frac{9}{2}\pi r^2 h$.
+s $\frac{9}{2} \cdot 180 = 810$.
+W Chọn số
+s Cho $r = 1$, $h = 2$: thể tích cũ $2\pi$. Hình mới $r = 3$, $h = 1$: $9\pi$.
+s Gấp $4.5$ lần: $4.5 \cdot 180 = 810$.
+X Nhân $180 \cdot 3 \div 2 = 270$. Bán kính vào công thức dưới dạng **bình phương**, nên gấp 3 lần bán kính là gấp 9 lần thể tích.
+T Đại lượng nào có số mũ trong công thức thì hệ số thay đổi cũng mang số mũ đó.
+@m.avx4.9 = $2$
+R Nước chuyển từ nón sang trụ: hình đổi, **thể tích không đổi**. Cho hai thể tích bằng nhau.
+W Hai thể tích bằng nhau
+s Nón: $\frac{1}{3}\pi(2)^2(24) = 32\pi$.
+s Trụ: $\pi(4)^2 h = 16\pi h$.
+s $16\pi h = 32\pi$, nên $h = 2$.
+W So sánh tỉ lệ
+s Nếu là hình trụ cùng đáy với nón thì mực nước cao $24 \div 3 = 8$.
+s Bán kính gấp đôi thì đáy rộng gấp 4: $8 \div 4 = 2$.
+X Được 4 vì chỉ chia cho 2 khi bán kính gấp đôi. Diện tích đáy tăng theo **bình phương** bán kính, nên mực nước hạ xuống 4 lần.
+T Đổ nước từ hình này sang hình kia: viết hai thể tích, gạch $\pi$, giải.
+@m.anx3.9 = $9$
+R Có hai cặp cạnh bằng nhau, tức là **hai tam giác cân** lồng nhau. Vẽ hình, đánh dấu cạnh bằng nhau, rồi lần theo góc.
+W Lần theo góc
+s Tam giác $ABC$ cân tại $A$: $\angle B = \angle C = \frac{180 - 54}{2} = 63^\circ$.
+s Tam giác $BCD$ có $BD = BC$: $\angle BDC = \angle C = 63^\circ$, nên $\angle DBC = 54^\circ$.
+s $\angle ABD = 63 - 54 = 9^\circ$.
+W Góc ngoài
+s Góc $BDC$ là góc ngoài của tam giác $ABD$: $\angle BDC = \angle A + \angle ABD$.
+s $63 = 54 + \angle ABD$, nên $\angle ABD = 9^\circ$. Chỉ một phép trừ.
+X Coi $BD$ là tia phân giác của góc $B$, được $31.5$. Đề chỉ cho $BD = BC$, không nói gì về phân giác. Không được đoán từ hình vẽ.
+T Hai cạnh bằng nhau → hai góc đối diện bằng nhau. Ghi số đo vào hình ngay khi tìm được.
+@m.anx2.9 = $32$
+R $AD : DB = 3 : 2$ là tỉ số hai **đoạn** trên một cạnh. Tỉ số đồng dạng phải dùng cả cạnh: $AD : AB = 3 : 5$.
+W Đồng dạng
+s Tam giác $ADE$ đồng dạng với $ABC$, tỉ số $\frac{3}{5}$. Tỉ số diện tích: $\frac{9}{25}$.
+s Diện tích $ABC$: $18 \cdot \frac{25}{9} = 50$.
+s Tứ giác: $50 - 18 = 32$.
+W Đếm phần
+s Tam giác nhỏ 9 phần, tam giác lớn 25 phần, tứ giác 16 phần.
+s 9 phần là 18, nên một phần là 2: $16 \cdot 2 = 32$.
+X Dùng $\left(\frac{2}{3}\right)^2$ cho tứ giác, được 8. Tứ giác **không** đồng dạng với tam giác, nên không có tỉ số bình phương nào giữa chúng. Phải đi qua tam giác lớn.
+T Diện tích phần còn lại = lớn trừ nhỏ. Đếm phần cho nhanh.
+@m.trx2.9 = $39\sqrt{3}$
+R Hai góc nâng 30° và 60° nhìn cùng một đỉnh. Hai góc này tạo ra một tam giác **cân** rất tiện.
+W Tam giác cân
+s $\angle PQT = 180 - 60 = 120^\circ$, nên $\angle PTQ = 30^\circ$, bằng góc $P$.
+s Tam giác $PQT$ cân: $QT = PQ = 78$.
+s Tam giác 30-60-90 có cạnh huyền $QT = 78$: $QR = 39$ và $TR = 39\sqrt{3}$.
+W Hai tang
+s Gọi chiều cao là $h$: $PR = h\sqrt{3}$ và $QR = \frac{h}{\sqrt{3}}$.
+s $h\sqrt{3} - \frac{h}{\sqrt{3}} = 78$, tức là $\frac{2h}{\sqrt{3}} = 78$, nên $h = 39\sqrt{3}$.
+W Desmos
+s Chuyển sang chế độ độ, gõ $x/\tan(30) - x/\tan(60) = 78$. Được khoảng 67.55, bằng $39\sqrt{3}$.
+X Coi $QR = 78$ rồi nhân $\sqrt{3}$. 78 là khoảng cách giữa **hai điểm đứng nhìn**, không phải từ $Q$ tới chân cột.
+T Hai điểm nhìn, một đỉnh: viết hai khoảng cách theo cùng chiều cao $h$, rồi trừ.
+@m.trx4.9 = $5$
+R Tang chỉ cho **tỉ số** hai cạnh góc vuông. Diện tích cho kích thước thật. Ghép hai thông tin bằng một hệ số $k$.
+W Hệ số tỉ lệ
+s Hai cạnh góc vuông: $3k$ và $4k$.
+s Diện tích: $\frac{1}{2}(3k)(4k) = 6k^2 = 6$, nên $k = 1$.
+s Cạnh huyền: $5k = 5$.
+W Hai phương trình
+s Gọi hai cạnh là $a$, $b$: $\frac{a}{b} = \frac{3}{4}$ và $ab = 12$.
+s Nhân lại: $a^2 = 9$, nên $a = 3$, $b = 4$, cạnh huyền 5.
+X Thấy 3 và 4 là kết luận ngay cạnh huyền 5 mà không dùng diện tích. Lần này may mắn vì $k = 1$. Nếu diện tích là 24 thì $k = 2$ và cạnh huyền là 10.
+T Tỉ số lượng giác cho hình dạng, không cho kích thước. Luôn viết cạnh kèm $k$.
+@m.cix1.9 = $240$
+R "Tangent" là tín hiệu **vẽ bán kính**: $OA \perp PA$ và $OB \perp PB$. Tứ giác tách thành hai tam giác vuông bằng nhau.
+W Hai tam giác vuông
+s $OP = 26$ là cạnh huyền: $PA = \sqrt{26^2 - 24^2} = \sqrt{100} = 10$.
+s Diện tích tam giác $OAP$: $\frac{1}{2}(24)(10) = 120$.
+s Tứ giác: $2 \cdot 120 = 240$.
+W Ghép thành hình chữ nhật
+s Hai tam giác vuông bằng nhau có tổng diện tích bằng hình chữ nhật $24 \times 10 = 240$.
+X Dùng 26 làm cạnh góc vuông. Góc vuông nằm ở **tiếp điểm** $A$, nên $OP$ đối diện góc vuông và là cạnh dài nhất.
+T Tiếp tuyến → vẽ bán kính → góc vuông tại tiếp điểm. Bộ ba 10-24-26 là 5-12-13 nhân đôi.
+@m.cix2.9 = $-21$
+R Diện tích cho $r^2$. Phương trình sau khi hoàn thành bình phương cũng cho $r^2$. Cho hai cái bằng nhau.
+W Hoàn thành bình phương
+s Diện tích $64\pi = \pi r^2$, nên $r^2 = 64$.
+s Cộng $6^2 = 36$ và $7^2 = 49$ vào hai vế: $(x + 6)^2 + (y + 7)^2 = k + 85$.
+s $k + 85 = 64$, nên $k = -21$.
+W Thay một điểm của đường tròn
+s Tâm $(-6, -7)$, bán kính 8: điểm $(2, -7)$ nằm trên đường tròn.
+s $k = 4 + 24 + 49 - 98 = -21$.
+W Desmos
+s Gõ phương trình với thanh trượt $k$, kéo tới khi đường tròn chạy từ $x = -14$ đến $x = 2$.
+X Trả lời $k = 64$ vì thấy vế phải là $k$. Vế phải chỉ bằng $r^2$ **sau khi** hoàn thành bình phương, và lúc đó nó đã là $k + 85$.
+T Phương trình đường tròn chưa có ngoặc bình phương thì chưa đọc được gì. Hoàn thành bình phương trước.

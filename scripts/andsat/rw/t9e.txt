@@ -6,7 +6,7 @@ P Elephants seem to ______ old friends. When two that had once lived together me
 - fear || Ngược với cảnh vui mừng.
 E Hai mươi năm sau gặp lại vẫn mừng rỡ: chúng nhớ bạn cũ, remember.
 #WIC E
-P The soil in the valley is so ______ that farmers there can grow three crops in a single year without adding anything to it.
+P The soil in the valley is so ______ that farmers there can grow three crops in a single year without adding anything to it. Families there have farmed the same fields for hundreds of years.
 + rich
 - deep || Độ sâu không giải thích ba vụ một năm mà không cần bón.
 - cold || Đất lạnh thì khó trồng.
@@ -75,7 +75,7 @@ Q Based on the text, what effect does Colin have on the people who listen to him
 - They wonder whether he is really ten years old. || Tuổi chỉ để cho thấy cậu còn nhỏ.
 E "It seemed as if you believed him almost in spite of yourself".
 #COT E
-P A farmer thinks that the hens on her farm lay more eggs when they have more hours of light.
+P Hens often stop laying in the winter, when the days are short. A farmer thinks that the hens on her farm lay more eggs when they have more hours of light.
 Q Which finding, if true, would most directly support the farmer's idea?
 + Hens in a barn with lamps that stayed on in the evening laid more eggs than hens in a barn without them.
 - Hens in a barn with lamps that stayed on in the evening ate their food more slowly than the other hens did. || Nói về tốc độ ăn.
@@ -120,7 +120,7 @@ P Workers building a road in Mexico found the bones of dozens of mammoths in a g
 - were probably made by the workers building the road. || Xương đã nằm trong hố từ trước.
 E Loại voi ma mút, loại lũ; vách thẳng, nơi voi hay tới: bẫy do người đào.
 #BOU E
-P Most spiders have eight ______ but some kinds that live in dark caves have none at all. These spiders find their way by touch.
+P Most spiders have eight ______ but some kinds that live in dark caves have none at all. These spiders find their way by touch. They can also feel small movements in the air.
 + eyes,
 - eyes || Hai mệnh đề độc lập nối bằng but cần dấu phẩy.
 - eyes: || Hai chấm không đứng trước but ở đây.
@@ -162,7 +162,7 @@ P If you leave the milk outside tonight, it ______ by morning, because the tempe
 - would have frozen || Trái quá khứ: không hợp với "if you leave".
 E Điều kiện loại 1: if + hiện tại, will + động từ.
 #FSS M
-P My sister speaks three languages, plays two instruments, and ______ her own clothes. She says that she would like to learn to fly next.
+P My sister speaks three languages, plays two instruments, and ______ her own clothes. She says that she would like to learn to fly next. I can hardly keep up with her.
 + makes
 - making || Phá song song với speaks, plays.
 - she makes || Thêm chủ ngữ làm hỏng danh sách động từ.

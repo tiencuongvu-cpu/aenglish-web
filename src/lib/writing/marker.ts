@@ -287,12 +287,14 @@ async function scoreWith(prov: ExProvider, system: string, user: string, wait: b
  * 4. Any real attempt keeps at least Band 1; 1–20 words is Band 1 on every criterion.
  * Task 2 (recalibrated 25 Dec 2026 against the benchmark essays, which were marked about half a band low at Band 7–9):
  * the lean is halved on a criterion an examiner marked 8 or 9, because the free models do not over-mark strong essays the
- * way they over-mark weak ones; and a criterion mean of x.75 or more gives the band above, not the floor. Weak essays and
+ * way they over-mark weak ones; and a criterion mean is a whole band by rounding to the nearest when two or three examiners
+ * marked it; with one examiner, and in Task 1, only x.75 or more gives the band above (31 Dec 2026). The overall band is
+ * always the average of the four whole bands the student sees, never of the hidden averages. Weak essays and
  * Task 1 are unchanged (scripts/check-ai-marking.ts replays both).
  */
 export function combineWritingMarks(counted: { model: string; bands: Record<Criterion, number>; errors: { gra: number; lex: number } }[], essay: string, task: 1 | 2 = 2) {
   const t2 = task === 2;
-  const lift = t2 ? 0.25 : 0;
+  const lift = t2 && counted.length > 1 ? 0.5 : 0.25;
   const overallOf = (x: Record<Criterion, number>) => taskBand(x)!;
   const words = countWords(essay);
   const leans = counted.map((g) => writingLean(g.model));
@@ -315,7 +317,8 @@ export function combineWritingMarks(counted: { model: string; bands: Record<Crit
     bands = Object.fromEntries(CRITERIA.map((k) => [k, 1])) as Record<Criterion, number>;
     mean = bands;
   }
-  const overall = Math.max(minBand, taskBand(mean)!);
+  // The band comes from the four whole bands the student sees, as in IELTS (8, 8, 8, 8 is always 8.0).
+  const overall = Math.max(minBand, taskBand(bands)!);
   return { bands, overall, mean, adjusted, plain, c, limited, leans };
 }
 

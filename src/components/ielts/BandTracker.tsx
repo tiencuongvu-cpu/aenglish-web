@@ -1,5 +1,6 @@
 "use client";
 
+import { roundBand } from "@/lib/ielts-rounding";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
@@ -34,7 +35,7 @@ export default function BandTracker({ series }: { series: SkillSeries[] }) {
   }, []);
   const latest = series.map((s) => (s.bands.length ? s.bands[s.bands.length - 1] : null));
   const all = latest.every((b) => b != null);
-  const overall = all ? Math.round(((latest as number[]).reduce((a, b) => a + b, 0) / 4) * 2) / 2 : null;
+  const overall = all ? roundBand((latest as number[]).reduce((a, b) => a + b, 0) / 4) : null;
 
   return (
     <section className="card-pop p-5 sm:p-6" id="bands">

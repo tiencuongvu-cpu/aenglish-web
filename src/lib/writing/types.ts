@@ -1,3 +1,4 @@
+import { criteriaBand } from "../ielts-rounding";
 import type { Study } from "../study";
 
 /**
@@ -179,12 +180,11 @@ export const CRITERION_LABEL = (task: TaskNo): Record<Criterion, string> => ({
 });
 export const CRITERION_SHORT = (task: TaskNo): Record<Criterion, string> => ({ ta: task === 1 ? "TA" : "TR", cc: "CC", lr: "LR", gra: "GRA" });
 
-/** Task band = mean of the four criteria, rounded DOWN to the nearest half band (the usual examiner convention). */
+/** Task band = mean of the four criteria, rounded down to the half band (see ielts-rounding.ts). */
 export function taskBand(b: Pick<Attempt, Criterion>) {
   const v = CRITERIA.map((c) => b[c]);
   if (v.some((x) => x == null)) return null;
-  const mean = (v as number[]).reduce((a, x) => a + x, 0) / 4;
-  return Math.floor(mean * 2) / 2;
+  return criteriaBand(v as number[]);
 }
 
 export const countWords = (s: string) => (s.match(/[A-Za-z0-9][A-Za-z0-9'’\-%.,]*/g) ?? []).length;

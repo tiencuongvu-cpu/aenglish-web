@@ -1,3 +1,4 @@
+import { criteriaBand } from "../ielts-rounding";
 import type { Study } from "../study";
 /** IELTS Speaking practice: question bank types, marking types and helpers. */
 
@@ -140,8 +141,7 @@ export const MODE_LABEL: Record<SpeakMode, string> = { part1: "Part 1", part23: 
 export function speakBand(b: Record<SpeakCriterion, number | null>) {
   const v = SPEAK_CRITERIA.map((c) => b[c]);
   if (v.some((x) => x == null)) return null;
-  const mean = (v as number[]).reduce((a, x) => a + x, 0) / 4;
-  return Math.floor(mean * 2) / 2;
+  return criteriaBand(v as number[]);
 }
 
 export const wordCount = (s: string) => (s.match(/[A-Za-z0-9][A-Za-z0-9'’\-%.,]*/g) ?? []).length;

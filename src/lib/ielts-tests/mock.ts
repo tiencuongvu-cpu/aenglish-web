@@ -126,10 +126,4 @@ export function stepHref(m: MockTest, s: MockStep) {
   return `/speaking/mock?set=${m.speaking}&${q}`;
 }
 
-/** IELTS rounding: to the nearest half band, with .25 going up to .5 and .75 up to the next band. */
-export const roundBand = (x: number) => Math.round(x * 2) / 2;
-
-/** Writing: Task 2 counts twice as much as Task 1. */
-export const writingBand = (t1: number, t2: number) => roundBand((t1 + 2 * t2) / 3);
-
-export const overallBand = (l: number, r: number, w: number, s: number) => roundBand((l + r + w + s) / 4);
+export { overallBand, roundBand, writingBand } from "../ielts-rounding";

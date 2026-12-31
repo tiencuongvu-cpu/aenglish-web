@@ -22,4 +22,6 @@ rd('c-tra.txt').forEach(([d,s,a,...w])=>{const t=x=>{if(!T[x])throw x;return T[x
 rd('c-wic.txt').forEach(([d,s,a,b,c,e,h])=>{const g=x=>x.split('=');add('WIC',d,s,g(a)[0],[b,c,e].map(x=>[g(x)[0],`${g(x)[0]} = ${g(x)[1]}: không khớp manh mối của câu.`]),`Manh mối: ${h}. ${g(a)[0]} = ${g(a)[1]}.`);if(d==='X')o=o.trimEnd()+`\nK Che bốn đáp án, dịch câu bằng lời mình và tự điền một từ tiếng Việt. Manh mối quyết định nằm ở phần sau dấu câu giữa câu.\n`});
 /* c-ctx.txt: question number in p3 | sentences before the passage | sentences after it. Lengthens passages without moving anything. */
 const B=o.split(/^(?=#)/m);rd('c-ctx.txt').forEach(([n,b,a])=>{if(!B[n-1])throw 'c-ctx '+n;B[n-1]=B[n-1].replace(/^P (.*)$/m,(_,p)=>'P '+[b,p,a].filter(Boolean).join(' '))});
+/* c-hard.txt: whole blocks that replace a question of p3 (#number SKILL D ...), for questions rewritten to be harder. Same skill, level and correct answer. */
+fs.readFileSync(__dirname+'/c-hard.txt','utf8').split(/^(?=#)/m).filter(Boolean).forEach(b=>{const[,n,h]=b.match(/^#(\d+) (.*)/),t='#'+h+b.slice(b.indexOf('\n')),g=x=>x.split('\n').filter((l,i)=>!i||l[0]==='+').join();if(g(t)!==g(B[n-1]))throw 'c-hard '+n;B[n-1]=t});
 fs.writeFileSync(__dirname+'/rw/p3.txt',B.join(''));

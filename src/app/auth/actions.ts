@@ -7,6 +7,7 @@ import { homeFor, loginToEmail, type Profile } from "@/lib/auth";
 import { FX_PROFILES } from "@/lib/demo/fixtures";
 import { adsatHome, isAdsat, SITE_COOKIE } from "@/lib/andsat/site";
 import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
+import { adsatNewStudent } from "@/lib/andsat/mail";
 import { notifyNewStudent, notifyNewTeacher } from "@/lib/mail";
 import { allow, allowForm, HOUR, MINUTE, visitorIp } from "@/lib/ops/rate-limit";
 import { checkCv, hasCv, saveCv } from "@/lib/teacher-cv";
@@ -103,7 +104,7 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
   }
   // New students wait for the teacher: email her a request.
   if (role === "student" && data.user) {
-    await notifyNewStudent({ id: data.user.id, full_name, email });
+    await (formData.get("site") === "andsat" ? adsatNewStudent({ full_name, email }) : notifyNewStudent({ id: data.user.id, full_name, email }));
   }
   // New teachers: save the CV (private, admin only) and tell the admin.
   if (role === "teacher" && data.user) {

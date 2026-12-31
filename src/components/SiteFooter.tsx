@@ -25,7 +25,7 @@ export default function SiteFooter() {
             {links.map(([href, label]) => {
               const cls = "block text-paper/85 transition hover:text-tang-400";
               // ADSAT is a static site outside the app, so it needs a normal page load.
-              return href === "/andsat" ? <a key={label} href={href} className={cls}>{label}</a> : <Link key={label} href={href} className={cls}>{label}</Link>;
+              return href === "/andsat" ? <a key={label} href={href} target="_blank" rel="noopener" className={cls}>{label}</a> : <Link key={label} href={href} className={cls}>{label}</Link>;
             })}
           </div>
         ))}

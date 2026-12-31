@@ -11,12 +11,11 @@ import { isDsat } from "@/lib/class-course";
 export const SITE_COOKIE = "site";
 export const isAdsat = async () => (await cookies()).get(SITE_COOKIE)?.value === "andsat";
 
-/** ADSAT's own pages inside the static site. */
-export const A = (hash = "home") => `/andsat/index.html#${hash}`;
+export { A } from "./links";
 
 export function adsatHome(p: Pick<Profile, "role" | "status">) {
-  if (p.role === "student") return p.status === "rejected" ? "/pending" : "/andsat/student";
-  if (p.status !== "active") return "/pending";
+  if (p.role === "student") return p.status === "rejected" ? "/andsat/cho-duyet" : "/andsat/student";
+  if (p.status !== "active") return "/andsat/cho-duyet";
   return p.role === "admin" ? "/andsat/admin" : "/andsat/teacher";
 }
 

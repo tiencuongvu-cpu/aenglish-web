@@ -43,7 +43,9 @@ function buildMath(seed, which, used = new Set()) {
 }
 const LIM = { R: 32 * 60, M: 35 * 60 };
 const mod = (sec, title, qs, limit) => ({ sec, title, qs, limit, ans: {}, mark: {}, elim: {}, time: {}, left: limit });
-const rwSet = s => RW.filter(q => setOf(q) === s).map(q => q.id);
+/* College Board's order: the two Standard English Conventions skills are mixed, easiest first; every other skill keeps its own group. */
+const isSEC = q => CT.SKILLS[q.skill][1] === 'Standard English Conventions';
+const rwSet = s => { const L = RW.filter(q => setOf(q) === s), c = L.filter(isSEC).sort((a, b) => ORDER.indexOf(a.d) - ORDER.indexOf(b.d)); return L.map(q => (isSEC(q) ? c.shift() : q).id); };
 const mocks = () => { const n = [...new Set(RW.filter(isMock).map(q => setOf(q).match(/^t\d+/)[0]))]; return n.filter(s => ['a', 'e', 'h'].every(x => RW.some(q => setOf(q) === s + x))).sort((a, b) => a.slice(1) - b.slice(1)); };
 function start(kind, key) {
   const base = { kind, key, id: kind + '-' + key + '-' + Date.now().toString(36), began: Date.now(), mi: 0, qi: 0, practice: false, phase: 'intro' };
@@ -58,9 +60,12 @@ function parseSpr(s) { s = String(s).trim().replace(',', '.'); if (!/^-?(\d+\.?\
 function sprOk(ans, v, raw) { if (Math.abs(v - ans) < 1e-9) return true; raw = String(raw).trim().replace(',', '.'); if (raw.includes('/') || !raw.includes('.')) return false; const body = raw.replace('-', ''); if (body.replace(/^0(?=\.)/, '').length < 5 && !(body[0] === '0' && body.length >= 5)) return false; const d = body.split('.')[1].length, k = 10 ** d; return Math.abs(v - Math.round(ans * k) / k) < 1e-9 || Math.abs(v - Math.trunc(ans * k) / k) < 1e-9; }
 const sprErr = s => { s = String(s).trim(); if (!s) return ''; if (/[^\d./-]/.test(s.replace(',', '.'))) return 'Chỉ nhập số, dấu trừ, dấu chấm và dấu /'; if (s.replace('-', '').length > 5) return 'Tối đa 5 ký tự (6 nếu là số âm)'; return parseSpr(s) === null ? 'Chưa phải là một số hợp lệ' : ''; };
 const B = { E: -1.3, M: 0, H: 1.2, X: 2 };
+/* As on the real test, two questions in every full module are tryouts and earn no points; which ones is only told after the test. */
+const trial = m => (m.qs.length === 27 || m.qs.length === 22) ? m.qs.filter(id => { const q = get(id); return q && q.d !== 'E' && q.d !== 'X'; }).sort((a, b) => hash('tr' + a) - hash('tr' + b)).slice(0, 2) : [];
+const real = m => { const t = trial(m); return m.qs.filter(id => !t.includes(id)); };
 const count = m => m.qs.filter(id => right(get(id), m.ans[id])).length;
 /* Our own rule: weighted share of module 1. College Board does not publish its threshold. */
-const route = m => { let a = 0, b = 0; m.qs.forEach(id => { const q = get(id), w = { E: 1, M: 1.15, H: 1.3, X: 1.4 }[q.d]; b += w; if (right(q, m.ans[id])) a += w; }); return a / b >= .6 ? 'H' : 'E'; };
+const route = m => { let a = 0, b = 0; real(m).forEach(id => { const q = get(id), w = { E: 1, M: 1.15, H: 1.3, X: 1.4 }[q.d]; b += w; if (right(q, m.ans[id])) a += w; }); return a / b >= .6 ? 'H' : 'E'; };
 function next(S) {
   const m = S.mods[S.mi], n = S.mods.length, k = S.kind;
   if (k === 'full') {
@@ -76,8 +81,8 @@ function next(S) {
 function eap(items) { let a = 0, b = 0; for (let t = -4; t <= 4.001; t += .1) { let l = -t * t / (2 * 1.7 * 1.7); for (const [d, c, ok] of items) { const p = c + (1 - c) / (1 + Math.exp(-1.25 * (t - d))); l += Math.log(ok ? p : 1 - p); } const w = Math.exp(l); a += t * w; b += w; } return a / b; }
 /* estimate on the 200-800 scale: 800 needs every question right on the harder route */
 function score(mods, hard) {
-  const it = mods.flatMap(m => m.qs.map(id => { const q = get(id); return [B[q.d], q.type === 'spr' ? .02 : .2, right(q, m.ans[id])]; }));
-  const all = n => Array.from({ length: n }, (_, i) => i); const N = mods[0].qs.length, lo = -4.3;
+  const it = mods.flatMap(m => real(m).map(id => { const q = get(id); return [B[q.d], q.type === 'spr' ? .02 : .2, right(q, m.ans[id])]; }));
+  const all = n => Array.from({ length: n }, (_, i) => i); const N = real(mods[0]).length, lo = -4.3;
   const ref = all(N).map(i => [i < N * .32 ? -1.3 : i < N * .75 ? 0 : 1.2, .18, true]).concat(all(N).map(i => [i < N * .3 ? 0 : i < N * .82 ? 1.2 : 2, .18, true])); const hi = eap(ref);
   const th = eap(it), n = it.filter(x => x[2]).length; let s = 200 + 600 * (th - lo) / (hi - lo);
   if (n === it.length && hard) s = 800; else if (hard) s = Math.min(s, 790); else s = Math.min(s, 620); if (n === 0) s = 200;
@@ -172,6 +177,6 @@ function summary(data) {
   } finally { D = keep; }
 }
 const useKey = k => { KEY = k; return load(); }, drop = k => { try { root.localStorage.removeItem(k); } catch (e) { /* storage blocked */ } };
-const api = { merge, insight, guessed, weeks, summary, useKey, drop, put, onsave: null, isDirty: false, setRW, get, buildMath, start, next, route, score, result, right, parseSpr, sprErr, pick, practice, codeOf, readCode, mocks, count, load, save, record, mastery, LV, due, streak, weakest, day, plus, blank, hash, TB, get D() { return D; }, set D(x) { D = { ...blank(), ...x }; save(); }, set raw(x) { D = { ...blank(), ...x }; put(); }, get ok() { return okStore; }, get RW() { return RW; }, isMock, setOf };
+const api = { trial, merge, insight, guessed, weeks, summary, useKey, drop, put, onsave: null, isDirty: false, setRW, get, buildMath, start, next, route, score, result, right, parseSpr, sprErr, pick, practice, codeOf, readCode, mocks, count, load, save, record, mastery, LV, due, streak, weakest, day, plus, blank, hash, TB, get D() { return D; }, set D(x) { D = { ...blank(), ...x }; save(); }, set raw(x) { D = { ...blank(), ...x }; put(); }, get ok() { return okStore; }, get RW() { return RW; }, isMock, setOf };
 if (typeof module !== 'undefined') module.exports = api; else root.Eng = api;
 })(typeof window !== 'undefined' ? window : globalThis);

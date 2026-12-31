@@ -5,7 +5,7 @@ R No diploma|10.0|11.0
 R Diploma|6.0|6.6
 R Degree|3.0|3.3
 R All workers|6.5|5.4
-P In one country, the overall unemployment rate fell between 2000 and 2020, and officials credited their job programs. An economist replies that a worker of any given level of education was in fact more likely to be unemployed in 2020. Both statements can be true, because ______
+P In one country, the overall unemployment rate fell between 2000 and 2020, and officials credited their job programs. Newspapers printed the two figures side by side, and the minister of labor was invited to explain the success to other governments. An economist replies that a worker of any given level of education was in fact more likely to be unemployed in 2020. Both statements can be true, because ______
 Q Which choice best explains how the data in the table are possible?
 + a larger share of workers in 2020 belonged to the groups with lower rates.
 - a larger share of workers in 2020 belonged to the groups with higher rates. || Khi đó tỉ lệ chung sẽ tăng, không giảm.
@@ -18,7 +18,7 @@ T Results of a Screening Test for a Rare Condition (10,000 People)
 R Group|Test positive|Test negative
 R Have the condition|90|10
 R Do not have it|495|9,405
-P The makers of a test state that it detects 90% of people with the condition and wrongly flags only 5% of people without it. A physician accepts these figures but warns patients not to panic at a positive result, since ______
+P A rare disease can be treated if it is caught early, and a town has offered a free test for it to every resident, whether or not the person has any symptoms. The makers of the test state that it detects 90% of people with the condition and wrongly flags only 5% of people without it. A physician accepts these figures but warns patients not to panic at a positive result, since ______
 Q Which choice most effectively uses data from the table to complete the text?
 + of the 585 people who tested positive, only 90 actually had the condition.
 - of the 100 people who had the condition, 10 received a negative result. || Nói về bỏ sót, không nói về kết quả dương tính.
@@ -31,7 +31,7 @@ T Average Yield of Coffee Farms (Kilograms per Hectare)
 R Farm type|No pest year|Pest year
 R Full sun|1,500|600
 R Shaded|1,150|990
-P Agronomist Beatriz Lemos advises growers on whether to plant coffee in full sun or beneath shade trees. If a pest strikes about one year in two, she tells them, shade is the better choice even for a grower who cares only about total yield. She bases this advice on the fact that ______
+P Agronomist Beatriz Lemos advises growers on whether to plant coffee in full sun or beneath shade trees. Many of them choose sun, having seen what a field in full sun can produce in a good season, and regard shade as a luxury for people who like birds. If a pest strikes about one year in two, she tells them, shade is the better choice even for a grower who cares only about total yield. She bases this advice on the fact that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + over one year of each kind, a shaded farm would yield 2,140 kilograms and a farm in full sun 2,100.
 - in a year without pests, a farm in full sun would yield 350 kilograms more than a shaded farm would. || Ủng hộ trồng nắng.
@@ -46,7 +46,7 @@ R 1|20|400|400
 R 2|25|400|400
 R 3|30|400|400
 R 4|35|310|400
-P After four seasons, a theater's manager concluded that raising prices has no effect on demand until the price passes $30. A trustee objected that the data from the first three seasons cannot show this. The trustee most likely reasoned that ______
+P After four seasons, a theater's manager concluded that raising prices has no effect on demand until the price passes $30. He recommended that every ticket next season be sold for exactly that price. A trustee objected that the data from the first three seasons cannot show this. The trustee most likely reasoned that ______
 Q Which choice best uses the table to complete the trustee's reasoning?
 + since every seat was filled in those seasons, a fall in the number of people wanting tickets would not have appeared.
 - since attendance was the same in those seasons, the number of people wanting tickets must also have been the same. || Đây là lập luận của người quản lý, đúng chỗ mà người ủy viên phản bác.
@@ -60,7 +60,7 @@ R Group|First race (minutes)|Second race (minutes)
 R Slowest 20 runners in first race, given program|58|54
 R Slowest 20 runners in first race, not given program|58|54
 R Fastest 20 runners in first race, not given program|39|41
-P A coach gave a training program to twenty of the slowest runners in a race and was pleased when their average time improved by four minutes. A statistician was not persuaded that the program had worked, pointing out that ______
+P Anyone's time in a race depends partly on training and partly on luck: a cold, a bad night's sleep, a stone in the shoe. A coach gave a training program to twenty of the slowest runners in a race and was pleased when their average time improved by four minutes. A statistician was not persuaded that the program had worked, pointing out that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + equally slow runners who were not given the program also improved by four minutes.
 - the runners who were given the program were still slower than the fastest runners. || 54 so với 41: đúng nhưng không nói tác dụng chương trình.
@@ -73,7 +73,7 @@ T Lengths of Rivers' Main Channels Measured with Different Rulers
 R River|100-km ruler|10-km ruler|1-km ruler
 R Osk|610|640|655
 R Vell|520|690|910
-P A river follows every bend in its bed, but a long ruler laid along a map does not. Two rivers may trade places in a list of lengths, geographer Pia Storm notes, depending on how finely they are measured. The effect is greatest for rivers that wind. The Vell illustrates her point: ______
+P A river follows every bend in its bed, but a long ruler laid along a map does not. With a shorter ruler, more of the bends are followed, and the river on paper grows, though not a drop of water has been added to it. Two rivers may trade places in a list of lengths, geographer Pia Storm notes, depending on how finely they are measured. The effect is greatest for rivers that wind. The Vell illustrates her point: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + it is shorter than the Osk by the coarsest measure but longer by the other two.
 - it is longer than the Osk by the finest measure, at 910 kilometers rather than 655. || Chỉ một thước, chưa thấy "đổi chỗ".
@@ -86,7 +86,7 @@ T Share of Correct Answers on a Memory Task (%)
 R Group|Quiet room|Noisy room
 R Studied in quiet|78|61
 R Studied in noise|60|75
-P Students are commonly advised to study in silence. Psychologist Ravi Doan's data suggest different advice: what matters is that the conditions of study match those of the test. The best evidence for this in the table is that ______
+P Students are commonly advised to study in silence. The advice is usually given without a second thought, along with a glass of water and a tidy desk, and few of those who give it say where the test will be held. Psychologist Ravi Doan's data suggest different advice: what matters is that the conditions of study match those of the test. The best evidence for this in the table is that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + those who studied in noise did better in the noisy room, and those who studied in quiet did better in the quiet one.
 - those who studied in quiet and were tested in quiet had the highest score of all, answering 78% of the items correctly. || Hợp cả với lời khuyên cũ "học yên lặng".
@@ -100,7 +100,7 @@ R Horn size of male|Few rivals present|Many rivals present
 R Small|14|6
 R Medium|15|13
 R Large|9|20
-P Large horns help male beetles to fight, but growing them uses energy that could otherwise be spent on mating. Biologist Eva Strand therefore predicted that no single horn size would be best in every setting. The table bears out her prediction, since ______
+P Large horns help male beetles to fight, but growing them uses energy that could otherwise be spent on mating. If a single size were ideal, one would expect it to have replaced the others long ago, yet males with horns of every size can be found in the same field. Biologist Eva Strand therefore predicted that no single horn size would be best in every setting. The table bears out her prediction, since ______
 Q Which choice most effectively uses data from the table to complete the text?
 + large-horned males had the most offspring among many rivals but the fewest among few.
 - large-horned males had 20 offspring among many rivals, more than any other group had. || Chỉ một môi trường, nghe như sừng to là tốt nhất.
@@ -115,7 +115,7 @@ R Fenn|91|22
 R Garrow|74|41
 R Holt|70|38
 R Ives|88|20
-P Surveys are often used to judge how well recycling campaigns are working. An analyst comparing surveys with the contents of trash trucks concluded that survey answers are not merely inflated but can point in the wrong direction altogether.
+P People like to be thought well of, even by a stranger with a clipboard, and they tend to remember their good intentions as deeds. Surveys are often used to judge how well recycling campaigns are working. An analyst comparing surveys with the contents of trash trucks concluded that survey answers are not merely inflated but can point in the wrong direction altogether.
 Q Which choice best describes data from the table that support the analyst's conclusion?
 + The two towns where the most residents say that they recycle are the two that recycle the least.
 - In each of the four towns, the share of residents who say they recycle exceeds the share of trash recycled. || Chỉ chứng minh "inflated"; hơn nữa hai cột đo hai thứ khác nhau.
@@ -128,7 +128,7 @@ T Average Growth of Coral Fragments over One Year (Millimeters)
 R Water|Alone|Beside sponge
 R Normal|12|7
 R Warm|5|6
-P In normal conditions, a certain sponge competes with coral for space. Marine biologist Yara Haddad argues that rising temperatures can turn a rival into a neutral neighbor or even a helpful one, perhaps because the sponge shades the coral. Haddad's argument is best supported by the finding that ______
+P In normal conditions, a certain sponge competes with coral for space. A diver who saw the two side by side would take them for enemies, and in most years the diver would be right. Marine biologist Yara Haddad argues that rising temperatures can turn a rival into a neutral neighbor or even a helpful one, perhaps because the sponge shades the coral. Haddad's argument is best supported by the finding that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + a neighboring sponge reduced coral growth by 5 millimeters in normal water but not at all in warm water.
 - coral that grew alone in normal water grew more than coral did in any other condition in the study. || Chỉ nói điều kiện tốt nhất.
@@ -143,7 +143,7 @@ R 7|2018|100|20|40,000
 R 7|2022|80|15|24,000
 R 9|2018|100|18|30,000
 R 9|2022|100|18|36,000
-P When the speed limit on Highway 7 was lowered, deaths fell by a quarter, and the change was declared a success. A traffic researcher argues that the comparison with Highway 9, whose limit did not change, points the other way once traffic is taken into account.
+P When the speed limit on Highway 7 was lowered, deaths fell by a quarter, and the change was declared a success. Other towns asked for copies of the plan. In the same years, however, a new bridge had led many drivers to change their routes. A traffic researcher argues that the comparison with Highway 9, whose limit did not change, points the other way once traffic is taken into account.
 Q Which choice best uses data from the table to support the researcher's argument?
 + Deaths per vehicle rose on Highway 7, where traffic fell by more than deaths did, but fell on Highway 9.
 - Deaths fell from 20 to 15 on Highway 7, whereas the number of deaths on Highway 9 remained at 18. || Chưa tính lưu lượng, và lại ủng hộ việc giảm tốc độ.
@@ -157,7 +157,7 @@ R Voters|First choice|Second choice|Third choice
 R 120|Lake|Garden|Plaza
 R 100|Plaza|Garden|Lake
 R 80|Garden|Plaza|Lake
-P Three hundred residents were asked to rank three designs for a new park, but only their first choices were counted, and the Lake design won. A mathematician remarked that the result was a peculiar one, since if the Lake had faced either of the other designs alone, ______
+P Three hundred residents were asked to rank three designs for a new park, but only their first choices were counted, and the Lake design won. The supporters of the Lake congratulated themselves on having persuaded the town. A mathematician remarked that the result was a peculiar one, since if the Lake had faced either of the other designs alone, ______
 Q Which choice most effectively uses data from the table to complete the text?
 + it would have lost, with 180 of the 300 voters preferring the other design.
 - it would have won, with 120 of the 300 voters naming it as their first choice. || 120 trên 300 là thiểu số khi chỉ có hai lựa chọn.

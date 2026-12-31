@@ -1,5 +1,5 @@
 #TSP X
-P It has been said that the historian's first duty is to doubt her sources. I would put it second. A source must be understood before it can usefully be doubted, and the scholar who arrives already suspicious will find lies everywhere, including in the places where a frightened clerk was merely being vague. **Doubt is a fine servant to curiosity; it makes a poor substitute for it.**
+P It has been said that the historian's first duty is to doubt her sources. I would put it second. A source must be understood before it can usefully be doubted, and the scholar who arrives already suspicious will find lies everywhere, including in the places where a frightened clerk was merely being vague. She will be right now and then, as a stopped clock is, and will take each success for a method. What she will not find is anything that she did not suspect before she came. **Doubt is a fine servant to curiosity; it makes a poor substitute for it.**
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It condenses the author's view of how two attitudes should be ranked.
 - It qualifies the author's view by conceding that doubt is seldom needed. || "A fine servant" nghĩa là vẫn cần, chỉ đứng sau.
@@ -8,7 +8,7 @@ Q Which choice best describes the function of the bolded sentence in the text as
 K Hỏi: câu này THÊM ý gì hay GÓI ý cũ? Tác giả đã xếp hạng: hiểu trước (1), nghi sau (2). "Servant/substitute" chỉ nói lại thứ hạng đó bằng hình ảnh.
 E Curiosity đứng trên, doubt đứng dưới: câu đúc kết thứ tự mà tác giả đề ra từ câu 2.
 #TSP X
-P The following text is from a novel. Mr. Harcourt was not a proud man. He told people so constantly. He had refused a title, and the letter in which he refused it hung in the hall, where the light was good. He dined with his gardener every Christmas, and spoke of it every Easter.
+P The following text is from a novel. Mr. Harcourt was not a proud man. He told people so constantly. He told the vicar, who agreed, and the doctor, who was busy. He had refused a title, and the letter in which he refused it hung in the hall, where the light was good. He gave to the poor of the parish without letting them know whose money it was, a thing upon which the whole parish remarked. He dined with his gardener every Christmas, and spoke of it every Easter.
 Q Which choice best describes the overall structure of the text?
 + It makes an assertion about a character and then offers details that quietly undo it.
 - It makes an assertion about a character and then offers details that patiently confirm it. || Chỉ đúng nếu đọc bề mặt; chi tiết nào cũng có phần khoe khoang.
@@ -17,7 +17,7 @@ Q Which choice best describes the overall structure of the text?
 K Đây là giọng mỉa: người kể nói A, chi tiết nói không-A. Kiểm tra từng chi tiết bằng câu hỏi "người thật sự khiêm tốn có làm thế không?": treo thư nơi sáng nhất, nhắc bữa ăn suốt năm.
 E "Not a proud man", nhưng mọi chi tiết đều là khoe sự khiêm tốn.
 #TSP X
-P Mathematicians distinguish between a proof that convinces and a proof that explains. The first may run through thousands of cases by computer and leave no doubt; the second lets one see why the thing could not have been otherwise. A journal will print either. **But watch what happens after the first kind appears: people go on looking for the second, as though nothing had been settled.**
+P Mathematicians distinguish between a proof that convinces and a proof that explains. The first may run through thousands of cases by computer and leave no doubt; the second lets one see why the thing could not have been otherwise. Of the first kind is the proof that four colors are enough for any map, which rests on a list of cases so long that no one reads it through; of the second are the short arguments that teachers sketch on the backs of envelopes. A journal will print either. **But watch what happens after the first kind appears: people go on looking for the second, as though nothing had been settled.**
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It offers behavior as evidence that certainty is not all that mathematicians want.
 - It offers behavior as evidence that mathematicians distrust results found by computer. || Loại một "leave no doubt": họ tin, nhưng vẫn muốn hiểu.
@@ -26,7 +26,7 @@ Q Which choice best describes the function of the bolded sentence in the text as
 K Cụm "as though" rất quan trọng: như thể chưa xong, tức là thật ra ĐÃ xong về mặt chắc chắn. Vậy họ tìm tiếp vì cái gì khác ngoài sự chắc chắn?
 E Đã hết nghi ngờ mà vẫn tìm: điều còn thiếu là lời giải thích.
 #TSP X
-P For a century, restorers cleaned the ancient marbles until they shone, since white was the color of antiquity. Then microscopes found traces of blue in the folds of the robes and red on the lips. The statues had been painted, and brightly. Museums now display colored copies beside the originals, and visitors, by and large, dislike them. We had not merely lost the colors, it seems; we had learned to need their absence.
+P For a century, restorers cleaned the ancient marbles until they shone, since white was the color of antiquity. Sculptors took the lesson, and for generations a serious statue was a pale one; schools and banks were given white columns to show that they were serious too. Then microscopes found traces of blue in the folds of the robes and red on the lips. The statues had been painted, and brightly. Museums now display colored copies beside the originals, and visitors, by and large, dislike them. We had not merely lost the colors, it seems; we had learned to need their absence.
 Q Which choice best states the main purpose of the text?
 + To show how a mistaken belief shaped a taste that outlasted the belief itself
 - To show how careful restoration has allowed an ancient taste to be revived || Việc chùi rửa đã xóa màu; và khách không thích màu.
@@ -35,7 +35,7 @@ Q Which choice best states the main purpose of the text?
 K Câu cuối có cấu trúc "not merely A; B". B mới là ý tác giả muốn nói. Dịch B: ta đã quen tới mức CẦN sự vắng màu. Tìm đáp án có cả niềm tin sai và sở thích còn sót lại.
 E Tin rằng tượng vốn trắng là sai, đã được sửa; nhưng gu thích trắng vẫn còn.
 #TSP X
-P Suppose that a traveler asks the way and is told, "I would not start from here." The reply is an old joke, but planners ought to frame it. Every scheme for an ideal city assumes empty ground. No city has ever had any. The planner's real materials are the roads already in the wrong place, the houses already lived in, and the people already late for work.
+P Suppose that a traveler asks the way and is told, "I would not start from here." The reply is an old joke, but planners ought to frame it. Every scheme for an ideal city assumes empty ground. No city has ever had any. The schemes are beautiful, with their broad avenues and their parks at equal distances, and they hang on the walls of people who have spent whole careers failing to build them. The planner's real materials are the roads already in the wrong place, the houses already lived in, and the people already late for work.
 Q Which choice best describes the function of the reference to the joke in the text as a whole?
 + It introduces the text's claim that planning must begin with existing conditions.
 - It illustrates the text's claim that residents rarely give useful directions. || Hiểu theo nghĩa đen của câu chuyện cười.
@@ -44,7 +44,7 @@ Q Which choice best describes the function of the reference to the joke in the t
 K Câu chuyện cười buồn cười vì ai cũng phải xuất phát từ chỗ mình đang đứng. Nối ý đó với "materials already...": quy hoạch cũng vậy.
 E Không ai được chọn điểm xuất phát; thành phố thì luôn có sẵn đường, nhà, người.
 #TSP X
-P The following text is from a memoir. When I was nine I stole a pear, and my mother walked me back to the orchard to confess. The farmer listened gravely, thanked me, and gave me the pear. I have told this story often, and always as a story about his kindness. Only lately has it struck me that my mother, on the road home, did not say a word, and that she was the one who had wanted a lesson taught.
+P The following text is from a memoir. When I was nine I stole a pear, and my mother walked me back to the orchard to confess. The farmer listened gravely, thanked me, and gave me the pear. It was not a very good one. He asked me whether I would like to see the pigs, and I saw them. I have told this story often, and always as a story about his kindness. My children can recite it, pigs and all. Only lately has it struck me that my mother, on the road home, did not say a word, and that she was the one who had wanted a lesson taught.
 Q Which choice best states the main purpose of the text?
 + To reconsider a familiar memory by noticing a person it had left out
 - To confess to a theft that the narrator had concealed for many years || Cậu thú nhận ngay, và đã kể chuyện này nhiều lần.
@@ -53,7 +53,7 @@ Q Which choice best states the main purpose of the text?
 K "I have told this story often, and always as..." rồi "Only lately": cấu trúc cách hiểu cũ, cách hiểu mới. Mục đích nằm ở cách hiểu MỚI.
 E Trước nay chuyện xoay quanh người nông dân; giờ người kể nhận ra mẹ, người có bài học bị lấy mất.
 #TSP X
-P Critics who praise the poet for "giving a voice to the voiceless" mean well. But the miners she wrote about had voices; they had songs, a newspaper, and a union whose minutes run to nine volumes. What they lacked was not speech but an audience, and it was the critics' own class that had declined to be one. **The phrase turns a failure of listening into a failure of speaking.**
+P Critics who praise the poet for "giving a voice to the voiceless" mean well. But the miners she wrote about had voices; they had songs, a newspaper, and a union whose minutes run to nine volumes. They had a choir that was known in three counties and a habit, much complained of by the mine's owners, of writing to the newspapers. What they lacked was not speech but an audience, and it was the critics' own class that had declined to be one. **The phrase turns a failure of listening into a failure of speaking.**
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It pinpoints how a compliment shifts responsibility from one group to another.
 - It pinpoints how a poet misrepresented the lives of the people she wrote about. || Lời chê nhắm vào cụm từ của giới phê bình, không vào nhà thơ.
@@ -62,7 +62,7 @@ Q Which choice best describes the function of the bolded sentence in the text as
 K "The phrase" = "giving a voice to the voiceless". Ai không nghe? Giới phê bình. Ai không nói? Thợ mỏ, theo cụm từ đó. Vậy lỗi bị chuyển từ ai sang ai?
 E Lỗi của người không nghe bị biến thành lỗi của người không nói.
 #TSP X
-P Two facts about the cuckoo are well known: it lays its eggs in other birds' nests, and the other birds raise the chick. A third is less so. In some regions the host birds have begun to recognize the foreign eggs and throw them out, and cuckoos there lay eggs that match the hosts' more closely than cuckoos elsewhere do. The deception, in other words, is only as good as it has had to be.
+P Two facts about the cuckoo are well known: it lays its eggs in other birds' nests, and the other birds raise the chick. A third is less so. In some regions the host birds have begun to recognize the foreign eggs and throw them out, and cuckoos there lay eggs that match the hosts' more closely than cuckoos elsewhere do. Where the hosts have only lately been troubled by cuckoos, and will sit on almost anything, the match is careless: an egg of the wrong color, or half again too large, is accepted and hatched. The deception, in other words, is only as good as it has had to be.
 Q Which choice best describes the function of the last sentence in the text as a whole?
 + It generalizes that the quality of the cuckoo's trick depends on the resistance it meets.
 - It generalizes that the cuckoo's trick is less effective than most people have assumed. || Không đánh giá hiệu quả nói chung, mà nói nó tương ứng với sức ép.
@@ -71,7 +71,7 @@ Q Which choice best describes the function of the last sentence in the text as a
 K "Only as good as it has had to be" = tốt đúng bằng mức cần thiết. Mức cần thiết do ai quyết định? Chim chủ. So hai vùng để kiểm tra.
 E Nơi chim chủ tinh hơn, trứng cu cu giống hơn: mức tinh vi tùy vào sự chống trả.
 #TSP X
-P A good index is an act of criticism. To enter "Pride, see Fear" is to have understood something about a book that its author may not have. The indexer of one Victorian biography, working for a few shillings, listed under its hero's name "generosity, p. 12" and "remarks on his own generosity, pp. 14, 31, 77, 102–9." No reviewer of the day put the case so well.
+P A good index is an act of criticism. To enter "Pride, see Fear" is to have understood something about a book that its author may not have. The entries must be chosen, after all, and what is chosen is an opinion about what matters, set out in the humblest form that an opinion can take. The indexer of one Victorian biography, working for a few shillings, listed under its hero's name "generosity, p. 12" and "remarks on his own generosity, pp. 14, 31, 77, 102–9." No reviewer of the day put the case so well.
 Q Which choice best describes the function of the discussion of the Victorian biography in the text as a whole?
 + It provides an instance in which an index delivers a sly judgment on a book's subject.
 - It provides an instance in which an index misled the readers of a well-known biography. || Bảng tra này sắc sảo, không gây hiểu lầm.
@@ -80,7 +80,7 @@ Q Which choice best describes the function of the discussion of the Victorian bi
 K So số trang: rộng lượng 1 trang, nói về sự rộng lượng của mình 11 trang trở lên. Bảng tra không bình luận gì mà vẫn chê. Nối với câu 1: "act of criticism".
 E Chỉ bằng cách liệt kê số trang, người lập bảng tra đã cười nhân vật chính.
 #TSP X
-P Opponents of the early railways warned that the human body could not survive speeds above fifty kilometers an hour. It is a favorite example of foolish fear. Yet no physician of standing seems to have said it. The quotation surfaces decades later, in books celebrating the railway's success. Progress, having won, had supplied itself with enemies worth defeating.
+P Opponents of the early railways warned that the human body could not survive speeds above fifty kilometers an hour. It is a favorite example of foolish fear. Lecturers use it to open talks about computers, vaccines, and whatever else is being feared that year, and audiences laugh, since it is pleasant to be wiser than the dead. Yet no physician of standing seems to have said it. Searches of the medical journals of the time turn up complaints about the smoke, the noise, and the price of the tickets. The quotation surfaces decades later, in books celebrating the railway's success. Progress, having won, had supplied itself with enemies worth defeating.
 Q Which choice best describes the overall structure of the text?
 + It presents a well-known anecdote, casts doubt on its origin, and suggests why it was invented.
 - It presents a well-known anecdote, confirms it with documents, and explains why it is now forgotten. || Đoạn bác giai thoại, và nó vẫn được ưa kể.
@@ -89,7 +89,7 @@ Q Which choice best describes the overall structure of the text?
 K Đánh dấu chỗ ngoặt "Yet". Trước đó: chuyện ai cũng kể. Sau đó: không tìm thấy nguồn, chỉ xuất hiện về sau. Câu cuối: ai được lợi khi có câu chuyện này?
 E Giai thoại nổi tiếng, nguồn gốc đáng ngờ, và lý do bịa: tiến bộ cần kẻ thù ngốc nghếch để tôn mình lên.
 #TSP X
-P I do not say that the painter was indifferent to money. Her letters are full of it. I say only that the usual account, in which she abandoned portraits for landscapes to please a richer class of buyer, has the sequence backward. The landscapes came first, in 1871, and hung unsold in her kitchen for six years. The buyers came when they were ready.
+P I do not say that the painter was indifferent to money. Her letters are full of it. I say only that the usual account, in which she abandoned portraits for landscapes to please a richer class of buyer, has the sequence backward. The landscapes came first, in 1871, and hung unsold in her kitchen for six years. She sold portraits all that time, and disliked painting them, and said so in a letter to her sister that has been in print for decades. The buyers came when they were ready.
 Q Which choice best describes the function of the first two sentences ("I do not... of it") in the text as a whole?
 + They concede a point in order to narrow the claim that the author goes on to dispute.
 - They concede a point that the author will later show to be based on forged letters. || Không nhắc thư giả.
@@ -98,7 +98,7 @@ Q Which choice best describes the function of the first two sentences ("I do not
 K "I do not say... I say only...": thừa nhận một điều để khoanh đúng điều mình cãi. Điều bị cãi là gì? Trình tự thời gian, không phải việc bà có thích tiền hay không.
 E Thừa nhận bà quan tâm tiền, rồi thu hẹp tranh luận vào thứ tự: tranh phong cảnh có trước người mua.
 #TSP X
-P The physician Ignaz Semmelweis showed that washing hands saved lives, and his colleagues mocked him. So runs the legend, and its moral is that institutions are stupid. Look closer and the moral blurs. Semmelweis published late, explained little, and called those who disagreed with him murderers. **He was right. It did not make him persuasive, and he seems to have thought that it should.**
+P The physician Ignaz Semmelweis showed that washing hands saved lives, and his colleagues mocked him. So runs the legend, and its moral is that institutions are stupid. Look closer and the moral blurs. Semmelweis published late, explained little, and called those who disagreed with him murderers. Friends begged him for years to set down what he had found, and when at last he did, he produced a long and angry book that few readers finished. **He was right. It did not make him persuasive, and he seems to have thought that it should.**
 Q Which choice best describes the function of the bolded sentences in the text as a whole?
 + They separate the truth of a claim from the skill with which it was presented.
 - They question whether the discovery credited to Semmelweis was really his. || "He was right": không nghi ngờ gì.

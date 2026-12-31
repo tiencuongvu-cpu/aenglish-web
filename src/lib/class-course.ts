@@ -7,7 +7,7 @@ export const COURSE_CODES = ["A1", "A2", "B1", "B2", "C1", "C2", "I5", "I7", "I8
 export type CourseCode = (typeof COURSE_CODES)[number];
 export const OTHER_CLASS = "NONE";
 /** Digital SAT classes (ADSAT, update 039). Kept apart from COURSE_CODES: they have no Aenglish book, units or certificate. */
-export const DSAT_COURSES = { S15: "ADSAT 1500", S16: "ADSAT Intensive 1600" } as const;
+export const DSAT_COURSES = { S15: "ADSAT Basic 1400", S16: "ADSAT Intensive 1600" } as const;
 export type DsatCourse = keyof typeof DSAT_COURSES;
 export const isDsat = (v: unknown): v is DsatCourse => typeof v === "string" && Object.hasOwn(DSAT_COURSES, v);
 export const dsatName = (v: unknown) => (isDsat(v) ? DSAT_COURSES[v] : null);

@@ -1,10 +1,10 @@
 #WIC M
-P The conductor's instructions to the orchestra were ______ to the point of comedy. "Play it," she told the cellos, "as if you had just remembered something and then decided not to mention it."
+P The conductor's instructions to the cellos were ______ to the point of comedy. They were to breathe in on the third beat, lift their bows exactly two inches, wait for as long as it takes to say "Lisbon," and only then begin to play.
 + precise
-- vague || Mơ hồ: lời dặn cụ thể tới mức buồn cười.
-- stern || Nghiêm khắc: giọng hài hước.
-- repetitive || Lặp lại: chỉ có một câu.
-E Lời dặn chi tiết tới từng sắc thái: chính xác tới mức buồn cười, precise.
+- vague || Mơ hồ: lời dặn rõ tới từng nhịp, từng inch.
+- stern || Nghiêm khắc: không có chi tiết nào về sự giận dữ hay đe nẹt.
+- repetitive || Lặp lại: mỗi lời dặn là một việc khác nhau.
+E Dặn tới nhịp nào, bao nhiêu inch, chờ bao lâu: chính xác tới mức buồn cười, precise.
 #WIC H
 P Geneticists had hoped that a single gene would explain the trait. What they found was a great many genes, each with an influence so slight as to be almost ______, which together accounted for no more than half of the variation observed.
 + negligible
@@ -29,7 +29,7 @@ E Từ "vấn đề khẩu vị" sang chỗ kiểm chứng được bằng dữ 
 #WIC X
 P The historian does not excuse the emperor's cruelty, but neither does she ______ it. She records the burnings in the same even tone in which she records the harvests, and she leaves the reader to discover, with a start, that the tone is itself an accusation.
 + belabor
-- condone || Dung túng: đồng nghĩa với excuse, nên "neither" không tạo ý mới.
+- anticipate || Đoán trước: sử gia ghi lại chuyện đã qua, không dự báo.
 - corroborate || Chứng thực: bà có ghi lại, và ý này không khớp với "even tone".
 - mitigate || Giảm nhẹ: gần với excuse, không cân với vế sau.
 E Hai vế: không bào chữa, cũng không nói đi nói lại, không nhấn mạnh; giọng đều đều: belabor = nhấn quá mức.

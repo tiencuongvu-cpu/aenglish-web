@@ -134,12 +134,12 @@ P New words arrive in the language faster than any committee can judge them. The
 - word: and || Hai chấm rồi and là sai.
 E "In the end" mở đầu mệnh đề độc lập thứ hai: chấm phẩy đứng trước.
 #BOU H
-P Physicist Ibn Sahl described the bending of light in a treatise written around 984, more than six hundred years before the Dutch ______ whose name the law now bears.
+P Physicist Ibn Sahl described the bending of light in a treatise written around 984, more than six hundred years before the work of the very ______ whose name the law now bears.
 + astronomer
 - astronomer, || Mệnh đề whose ở đây xác định người nào, không ngăn bằng phẩy.
 - astronomer; || Mệnh đề whose không đứng sau chấm phẩy.
 - astronomer: || Hai chấm cắt danh từ khỏi mệnh đề bổ nghĩa.
-E "The Dutch astronomer whose name the law now bears": mệnh đề hạn định cho biết là ai, nên không có dấu phẩy.
+E "The very astronomer whose name the law now bears": mệnh đề hạn định cho biết là ai, nên không có dấu phẩy.
 #BOU H
 P The island's three ______ Halla, whose crater holds a lake; Sanbang, which rises beside the sea; and Seongsan, where crowds gather at dawn—draw more visitors than its beaches do.
 + peaks—

@@ -169,7 +169,7 @@ P The baby elephants in the park are fed by hand because ______ mothers were kil
 - its || Số ít, trong khi elephants là số nhiều.
 E Mẹ CỦA CHÚNG, số nhiều: their.
 #TRA E
-P It is also the only way to see the falls from below. The path to the waterfall is steep and slippery. ______ visitors should wear strong shoes and carry a stick.
+P The path to the waterfall is the only way to see the falls from below, and it is steep and slippery. ______ visitors should wear strong shoes and carry a stick.
 + Therefore,
 - However, || Lời khuyên thuận theo câu trước.
 - Meanwhile, || Không phải cùng lúc.

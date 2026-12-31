@@ -3,7 +3,7 @@ P The tower's famous lean is not ______. The ground beneath one side is softer t
 + intentional
 - noticeable || Độ nghiêng nổi tiếng thì ai cũng thấy.
 - dangerous || Đoạn nói về nguyên nhân, không nói về nguy hiểm.
-- recent || Đúng là không mới, nhưng phần giải thích nêu nguyên nhân là đất mềm, không ai chủ định.
+- costly || Tốn kém: đoạn không nói gì về tiền.
 E Nghiêng vì đất mềm, ngay khi đang xây: không phải cố ý, intentional.
 #WIC M
 P Whole milk separates if it is left standing, with the cream rising to the top. Machines that force the milk through tiny openings ______ this by breaking the fat into drops too small to rise.

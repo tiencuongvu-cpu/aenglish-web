@@ -182,11 +182,11 @@ P The island's lizards were once thought to be a single species, since all of th
 E Từ bằng chứng rút kết luận: rõ ràng là giống nhau chưa chắc họ hàng.
 #TRA H
 P The town voted against the new bridge in 1965 and again in 1971. Each time, opponents warned that it would bring traffic, noise, and strangers. The bridge was finally built in 1980. The traffic came, and so did the noise. The strangers, ______ turned out to be mostly the townspeople's own children, coming home for the weekend.
-+ as for them,
++ though,
 - therefore, || Không phải hệ quả của tiếng ồn.
 - in addition, || "Strangers" không phải mục thêm; câu chuyển sang bàn riêng về họ.
 - similarly, || Khác với hai điều kia: điều này không đúng như lời cảnh báo.
-E Traffic đúng, noise đúng, còn "strangers" thì là chuyện khác: as for them chuyển sang đối tượng thứ ba.
+E Lời cảnh báo về traffic và noise đều đúng, nhưng "strangers" hoá ra lại là con em trong thị trấn: hai vế trái ngược nên cần though.
 #SYN H
 N The Wari culture flourished in Peru before the Inca.
 N Archaeologists excavated a Wari brewery at a site called Cerro Baúl.

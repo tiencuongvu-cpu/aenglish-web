@@ -1,0 +1,284 @@
+#WIC M
+P Mining the asteroid is technically possible, but at a cost of billions for a few grams of metal, no one considers it economically ______.
++ feasible
+- finite || Hữu hạn, sai nghĩa.
+- stringent || Nghiêm ngặt, dùng cho quy định.
+- redundant || Thừa, không khớp với tương phản possible, but.
+E "Possible, but" + giá quá đắt: không khả thi về kinh tế.
+#WIC H
+P The short growing season is ______ by the length of the northern summer day, during which cabbages may receive nineteen hours of sun.
++ compensated for
+- attributed to || Mùa ngắn không phải do ngày dài gây ra.
+- aggravated by || Làm tệ hơn, ngược chiều; và thừa "by".
+- distinguished from || Không có sự phân biệt nào.
+E Bất lợi (mùa ngắn) được bù bằng lợi thế (ngày dài).
+#WIC M
+P In a society so concerned with rank, the ferry was unusually ______: ministers and fishmongers sat on the same wet bench and paid the same coin.
++ egalitarian
+- hierarchical || Có thứ bậc, ngược chiều.
+- secular || Thế tục, không liên quan.
+- cosmopolitan || Đa văn hóa: câu nói về địa vị, không phải quốc tịch.
+E Mọi tầng lớp ngồi như nhau: bình đẳng.
+#WIC H
+P Dante's choice to write his great poem in the ______ rather than in Latin meant that a merchant's daughter could follow it as easily as a priest.
++ vernacular
+- archaic || Tính từ, và nghĩa ngược: cổ xưa.
+- parody || Sự nhại, không đối lập với Latin.
+- allegorical || Tính từ, không phải tên một thứ tiếng.
+E Đối lập với Latin, ai cũng hiểu: tiếng nói thường ngày.
+#WIC M
+P The set designer's work is anything but ______: velvet, gilt, and forty chandeliers compete for the audience's attention.
++ restrained
+- ornate || "Anything but ornate" thành giản dị, ngược với 40 đèn chùm.
+- innovative || Không có thông tin mới hay cũ.
+- contemporary || Không nói về thời đại.
+E "Anything but X": không hề tiết chế.
+#WIC H
+P Early critics dismissed the quartet as ______, hearing in it only echoes of Haydn. Later listeners noticed what had been done to those echoes, which arrive late, in the wrong key, and upside down.
++ derivative
+- discordant || Chói tai: lời chê là "only echoes of Haydn", tức là bắt chước.
+- avant-garde || Tiên phong, ngược với lời chê.
+- flamboyant || Phô trương, không được hỗ trợ.
+E "Only echoes of Haydn" = bắt chước, thiếu sáng tạo.
+#WIC M
+P The fables were meant to be ______, and each ends by spelling out its lesson; yet children have always skipped the lesson and remembered the fox.
++ didactic
+- whimsical || Ngộ nghĩnh: trái với "spelling out its lesson".
+- literal || Nghĩa đen, không nói về mục đích dạy dỗ.
+- anonymous || Khuyết danh, không được hỗ trợ.
+E Mỗi truyện kết bằng bài học: mang tính dạy dỗ.
+#WIC H
+P Readers who take the pamphlet at its word miss the ______. Its author did not want the poor sold as food; he wanted to shame those who already treated them as livestock.
++ satire
+- anecdote || Giai thoại, không phải thứ bị bỏ lỡ khi hiểu theo nghĩa đen.
+- excerpt || Đoạn trích.
+- stanza || Khổ thơ.
+E Nói một đằng, ý một nẻo để phê phán: văn trào phúng.
+#WIC M
+P Electric light was once a marvel that drew crowds. Within two generations it had become so ______ that people noticed it only when it failed.
++ commonplace
+- sporadic || Lác đác: trái với việc ai cũng có.
+- extravagant || Xa hoa, vẫn sẽ được chú ý.
+- controversial || Không có tranh cãi nào.
+E Từ kỳ quan thành thứ không ai để ý: thường thấy.
+#WIC H
+P The storm was not ______, as early reports claimed. Church records describe floods in 1703 and 1824 that covered the same streets to a greater depth.
++ unprecedented
+- devastating || Lũ trước sâu hơn không có nghĩa trận này không tàn phá.
+- inevitable || Tránh được hay không không phải điều đang bàn.
+- widespread || Phạm vi rộng không bị hồ sơ cũ phủ nhận.
+E Đã từng có hai trận tương tự: không phải "chưa từng có".
+#WIC M
+P The final chapter could be cut without loss. It restates the argument of the first, adding nothing but footnotes, and is therefore largely ______.
++ redundant
+- pivotal || Then chốt, ngược chiều.
+- coherent || Mạch lạc: có thể đúng nhưng không giải thích vì sao cắt được.
+- premature || Quá sớm, không hợp.
+E Chỉ nhắc lại chương một: thừa.
+#WIC H
+P Although the author treats the river trade as ______ to her story, mentioning it only in passing, the documents she reprints suggest that it paid for nearly everything the family did.
++ peripheral
+- integral || Không thể thiếu: trái với "only in passing".
+- analogous || Tương tự, không khớp.
+- detrimental || Có hại, không được nói tới.
+E "Mentioning it only in passing": coi là chuyện bên lề.
+#WIC M
+P The dictionary's first edition was hardly ______. It omitted every word its editor considered vulgar, along with most of the vocabulary of farming.
++ comprehensive
+- concise || Bỏ bớt từ thì có thể ngắn gọn; "hardly concise" ngược lý.
+- objectionable || "Hardly objectionable" không ăn khớp với phần thiếu sót.
+- obsolete || Lỗi thời không phải điều được chứng minh.
+E Thiếu nhiều từ: khó gọi là toàn diện.
+#WIC H
+P There is no ______ of theories about why the city was abandoned; what is missing is evidence that would allow anyone to choose among them.
++ dearth
+- plethora || "No plethora" = không có nhiều, ngược với vế sau.
+- semblance || Vẻ ngoài: "no semblance of theories" nghĩa là không có giả thuyết nào.
+- consensus || Consensus of theories không dùng; và vế sau nói về bằng chứng.
+E "No dearth of" = không thiếu. Giả thuyết thì thừa, bằng chứng thì thiếu.
+#WIC M
+P The two inventions were nearly ______: the patent applications, filed on different continents, are dated only four days apart.
++ simultaneous
+- identical || Ngày nộp gần nhau không nói gì về việc giống nhau.
+- obsolete || Lỗi thời, không hợp.
+- successive || Nối tiếp nhau: câu nhấn vào gần như cùng lúc.
+E Cách nhau bốn ngày: gần như đồng thời.
+#WIC H
+P In 1895 the motion picture was still a ______ art. It had no stars, no theaters of its own, and no agreement about whether a film should last one minute or ten.
++ nascent
+- perennial || Lâu năm, trái chiều.
+- belated || Muộn màng: không có gì để so là muộn.
+- moribund || Sắp chết, ngược với đang bắt đầu.
+E Chưa có gì định hình: mới hình thành.
+#WIC M
+P After forty letters and no reply, even his sister called the campaign ______ and advised him to spend his stamps on something else.
++ futile
+- hazardous || Nguy hiểm: viết thư không nguy hiểm.
+- lucrative || Sinh lời, ngược chiều.
+- ominous || Báo điềm xấu, không hợp.
+E Bốn mươi thư không ai trả lời: vô ích.
+#WIC H
+P The regulations were not unfair, merely ______. A baker who wished to sell cakes on Sunday had to fill out nine forms, each in triplicate, at an office open only on Thursday.
++ onerous
+- treacherous || Nguy hiểm, phản trắc: quá mạnh.
+- inequitable || Đồng nghĩa với unfair, điều câu này phủ nhận.
+- ineffectual || Không hiệu quả: không được nói tới.
+E Chín mẫu đơn, ba bản, chỉ mở thứ Năm: phiền hà, nặng nhọc.
+#WIC M
+P The knife was designed for grafting trees, but sailors, cooks, and even dentists adopted it. Few tools have been so ______.
++ versatile
+- fragile || Mong manh, không hợp với nhiều người dùng.
+- specialized || Chuyên biệt, ngược chiều.
+- decorative || Trang trí, không liên quan.
+E Nhiều nghề cùng dùng: đa năng.
+#WIC H
+P The benefits of the program are real but not easily counted. Because they cannot point to anything ______, such as a building or a sum of money, its supporters struggle to defend it at budget time.
++ tangible
+- beneficial || Lợi ích đã được công nhận là có thật.
+- potent || Mạnh, không khớp ví dụ building, money.
+- prospective || Trong tương lai, không khớp.
+E Ví dụ "a building or a sum of money": cụ thể, sờ được.
+#WIC M
+P The calm surface of the bay is ______. Just below it runs a current strong enough to carry a swimmer out to sea in minutes.
++ deceptive
+- genuine || Thật, trái chiều.
+- picturesque || Đẹp: không liên quan tới dòng chảy ngầm.
+- perpetual || Vĩnh viễn, không được hỗ trợ.
+E Bề mặt lặng, bên dưới nguy hiểm: đánh lừa.
+#WIC H
+P The ______ purpose of the expedition was to collect butterflies. That its members carried surveying tools and sketched every fort along the coast suggests another aim.
++ ostensible
+- ultimate || Mục đích cuối cùng mới là thứ được giấu.
+- altruistic || Vị tha, không được hỗ trợ.
+- unanimous || Nhất trí, không đi với purpose theo nghĩa này.
+E Mục đích nói ra khác mục đích thật: bề ngoài là.
+#WIC M
+P For years engineers had tried to seal the leak. It was a janitor who finally ______ a solution, using candle wax and a bicycle tube.
++ devised
+- dismantled || Tháo dỡ, ngược nghĩa.
+- discarded || Vứt bỏ, trái với "finally".
+- embodied || Là hiện thân, không hợp.
+E Nghĩ ra giải pháp.
+#WIC H
+P Later excavations did not simply add to the old account of the town's founding; they ______ it, showing that people had been living on the hill for six centuries before the supposed founder was born.
++ demolished
+- supplemented || Đồng nghĩa với add to, điều câu này phủ nhận.
+- exemplified || Là ví dụ cho, không phải lật đổ.
+- anticipated || Đoán trước, sai thứ tự thời gian.
+E "Not simply add to; they..." cần từ mạnh hơn và ngược hướng: phá sập.
+#WIC M
+P Before the auction, two experts were asked to ______ the violin. Their estimates of its worth differed by a factor of ten.
++ appraise
+- purchase || Người mua thì không chỉ đưa ra ước tính.
+- embellish || Trang trí thêm.
+- replicate || Làm bản sao.
+E "Estimates of its worth": định giá.
+#WIC H
+P The village's experience ______ a pattern seen across the region: when the school closes, the shop follows within five years, and the bus within ten.
++ exemplifies
+- disrupts || Phá vỡ, trong khi làng này đúng với mô hình.
+- predates || Có trước, không được hỗ trợ.
+- obscures || Che khuất, ngược chiều.
+E Làng là một ví dụ điển hình cho mô hình chung.
+#WIC M
+P The movement began as scattered groups with different demands. Over the winter they ______ into a single party with a single list.
++ coalesced
+- dispersed || Phân tán, ngược chiều.
+- detached || Tách ra, ngược chiều.
+- lapsed || Lapse into = rơi vào tình trạng xấu, không hợp "a single party".
+E Từ rải rác thành một: hợp lại.
+#WIC H
+P Respect between the two rivals was ______: each kept the other's portrait in his study, and each gave the other credit for his own best work.
++ reciprocal
+- grudging || Miễn cưỡng: trái với việc treo ảnh và ghi công.
+- one-sided || Một phía, trái với "each... each".
+- superficial || Hời hợt, trái với hành động cụ thể.
+E "Each... each": qua lại hai chiều.
+#WIC M
+P The first maps of the cave were ______, little more than pencil lines and guesses, but they kept later explorers from getting lost.
++ rudimentary
+- intricate || Phức tạp, tinh xảo: ngược chiều.
+- misleading || Nếu gây nhầm thì không giúp khỏi lạc.
+- redundant || Thừa: chúng có ích.
+E "Little more than pencil lines": sơ khai.
+#WIC H
+P The essayist resists ______ answers. Asked whether progress has made people happier, she spends forty pages on what each of the words in the question might mean.
++ facile
+- nuanced || Tinh tế nhiều sắc thái: đó là điều bà theo đuổi.
+- convoluted || Rối rắm: bà không né sự phức tạp.
+- candid || Thẳng thắn, không đối lập với việc phân tích kỹ.
+E Bà từ chối câu trả lời dễ dãi và đào sâu câu hỏi.
+#WIC M
+P The new reservoir ______ some four hundred families, most of whom were moved to a town forty miles downstream.
++ displaced
+- enclosed || Bao quanh.
+- infiltrated || Thâm nhập.
+- employed || Thuê làm: "were moved" không khớp.
+E Phải dời đi: buộc rời chỗ ở.
+#WIC H
+P Year by year the forest ______ on the abandoned fields, first with thistles, then with birch, until only a gate stood to show where the farm had been.
++ encroached
+- retreated || Rút lui, ngược chiều.
+- converged || Hội tụ từ nhiều hướng; "converged on" nghĩa là nhiều thứ cùng đổ về, không phải một khu rừng lấn dần.
+- reflected || Suy ngẫm hoặc phản chiếu, không hợp.
+E Lấn dần từng bước: encroach on.
+#WIC H
+P A cold spring can ______ the growth of the mosquito population, though it seldom prevents an outbreak altogether.
++ check
+- foster || Nuôi dưỡng, ngược chiều.
+- monitor || Theo dõi: mùa xuân không theo dõi.
+- register || Ghi nhận, không hợp.
+E Nghĩa thứ hai của check: kìm hãm. "Though it seldom prevents altogether" cho biết là hạn chế một phần.
+#WIC H
+P Asked about a merger, the director said she would not even ______ the idea, and changed the subject to the weather.
++ entertain
+- amuse || Làm vui: bẫy nghĩa quen của entertain.
+- publicize || Công bố: "not even" cần mức thấp nhất là cân nhắc.
+- finalize || Hoàn tất: "not even finalize" ngược thang mức độ.
+E Entertain an idea = cân nhắc một ý.
+#WIC H
+P Reviewers gave the opera ______ praise: the singing was superb, they agreed, so long as one did not mind the plot, the sets, or the length.
++ qualified
+- expert || Bẫy nghĩa quen "có trình độ".
+- lavish || Hết lời, trái với các điều kiện kèm theo.
+- unanimous || "They agreed" gợi nhất trí, nhưng phần sau dấu hai chấm nói lời khen có điều kiện.
+E "So long as one did not mind...": khen có điều kiện.
+#WIC H
+P The committee's statement did not ______ the central complaint. It thanked residents for their interest, praised the staff, and announced a new logo.
++ address
+- deliver || Bẫy nghĩa quen của address (đọc diễn văn, gửi).
+- inflame || Làm gay gắt thêm, không được nói tới.
+- anticipate || Đoán trước: lời than phiền đã có rồi.
+E Address a complaint = giải quyết, bàn tới.
+#WIC X
+P The senator's defenders say that the letter ______ him, since it shows that he ordered an inquiry. But an order that no one was given the means to carry out seems a slender basis on which to declare a man blameless.
++ exculpates
+- implicates || Cho thấy có dính líu: người bênh vực không nói vậy.
+- circumscribes || Giới hạn, không hợp.
+- antagonizes || Gây thù ghét: phần lý do "since it shows that he ordered an inquiry" không nói tới cảm xúc.
+K Chủ ngữ là "defenders", lý do là "ordered an inquiry", và câu sau nhắc lại bằng chữ "declare a man blameless". Từ cần điền đồng nghĩa với cụm đó.
+E Exculpate = giải tội, chứng minh vô can.
+#WIC X
+P It is a ______ of the plan's success, though not one its authors foresaw, that the clinics it made unnecessary have closed, leaving the few patients who still need them farther from help than before.
++ corollary
+- precondition || Điều kiện có trước, trong khi việc đóng cửa đến sau.
+- repudiation || Sự phủ nhận: kế hoạch vẫn thành công.
+- semblance || Vẻ ngoài, không hợp nghĩa.
+K Xếp thứ tự thời gian: kế hoạch thành công, phòng khám thừa, phòng khám đóng cửa. Từ cần điền chỉ hệ quả kéo theo.
+E Corollary = hệ quả tất yếu đi kèm.
+#WIC X
+P Rather than settle the question, the new translation ______ it: the footnotes multiply, the key term is rendered four different ways, and the reader closes the book less sure than ever of what the poet meant.
++ obfuscates
+- obviates || Làm cho không cần nữa: tức là hết câu hỏi, ngược chiều.
+- elucidates || Làm sáng tỏ, đồng hướng với settle.
+- supersedes || Thay thế hẳn, không hợp với tân ngữ là câu hỏi.
+K "Rather than settle" cho chiều ngược. Phần sau dấu hai chấm mô tả sự rối. Chú ý cặp nhìn giống nhau: obviate và obfuscate.
+E Obfuscate = làm rối, làm mờ.
+#WIC X
+P The argument is ______: each step seems to follow from the last, and only on a second reading does one see that the word "free" has quietly changed its meaning between the first line and the third.
++ specious
+- cogent || Chặt chẽ thật sự: lần đọc hai cho thấy không phải.
+- recondite || Uyên áo, khó hiểu: lập luận này lại có vẻ dễ theo.
+- desultory || Rời rạc: "each step seems to follow".
+K Hai lần đọc cho hai ấn tượng: nghe hợp lý, rồi lộ ra sai. Cần từ chứa cả hai nét.
+E Specious = nghe hay nhưng sai.

@@ -13,7 +13,7 @@ Bộ khung gần như cố định:
 > tip Tên chất, tên loài, tên phương pháp đọc lạ nhưng không cần hiểu. Thay bằng chữ cái: "loài X tiết ra chất Y". Câu hỏi luôn xoay quanh quan hệ, không hỏi định nghĩa.
 ## 2. Lịch sử và khoa học xã hội
 Khung thường gặp là **người ta vẫn nghĩ A, nhưng bằng chứng cho thấy B**. Từ báo hiệu: *long assumed, conventional view, traditionally held*. Ý chính nằm sau *but, yet, however, in fact*.
-> think Nếu câu đầu đoạn bắt đầu bằng "Historians have long assumed that...", hãy đoán ngay tác giả sắp phản bác. Chín trên mười lần bạn đúng, và bạn đọc phần sau nhanh gấp đôi.
+> think Nếu câu đầu đoạn bắt đầu bằng "Historians have long assumed that...", hãy đoán ngay tác giả sắp phản bác. Phần lớn trường hợp bạn sẽ đúng, và đọc phần sau nhanh hơn nhiều.
 ## 3. Nhân văn: nghệ thuật, phê bình
 Khung: **nhận định về một tác phẩm, rồi chi tiết làm ví dụ**. Tìm câu nhận định trước; các chi tiết chỉ minh họa cho nó. Để ý tính từ khen chê vì đề hay hỏi thái độ của người viết.
 ## 4. Văn học: truyện và thơ

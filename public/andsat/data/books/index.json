@@ -576,5 +576,318 @@
     "d": "Đúng thứ tự và số câu của một module thật"
    }
   ]
+ },
+ {
+  "id": "math",
+  "t": "Math",
+  "s": "19 kỹ năng, từ công thức tới bài khó",
+  "g": "x²",
+  "who": "Sách chính của khóa 1500.",
+  "d": "Đủ 19 kỹ năng Toán của đề, kèm từ vựng Toán tiếng Anh và cách dùng máy tính đồ thị.",
+  "q": 174,
+  "pdf": "adsat-math.pdf",
+  "mb": 3.3,
+  "ch": [
+   {
+    "n": "01",
+    "f": "01-ban-do.md",
+    "t": "Bản đồ phần Math",
+    "p": "Phần 1: Nền móng",
+    "d": "44 câu, 70 phút, 19 kỹ năng. Toán không khó bằng cách hỏi"
+   },
+   {
+    "n": "02",
+    "f": "02-tieng-anh.md",
+    "t": "Tiếng Anh trong đề Toán",
+    "p": "Phần 1: Nền móng",
+    "d": "Hơn 100 từ và cụm từ quyết định phương trình"
+   },
+   {
+    "n": "03",
+    "f": "03-desmos.md",
+    "t": "Desmos: khi nào dùng, dùng thế nào",
+    "p": "Phần 1: Nền móng",
+    "d": "Bảy thao tác đủ dùng cho cả kỳ thi, và khi nào giải tay nhanh hơn"
+   },
+   {
+    "n": "04",
+    "f": "04-le1.md",
+    "t": "Linear equations in one variable",
+    "p": "Phần 2: Algebra",
+    "d": "Phương trình bậc nhất một ẩn, và câu hỏi về số nghiệm"
+   },
+   {
+    "n": "05",
+    "f": "05-le2.md",
+    "t": "Linear equations in two variables",
+    "p": "Phần 2: Algebra",
+    "d": "Đường thẳng: hệ số góc, giao điểm, song song, vuông góc"
+   },
+   {
+    "n": "06",
+    "f": "06-lf.md",
+    "t": "Linear functions",
+    "p": "Phần 2: Algebra",
+    "d": "Hàm bậc nhất: đọc ký hiệu, đọc bảng, hiểu ý nghĩa con số"
+   },
+   {
+    "n": "07",
+    "f": "07-sys.md",
+    "t": "Systems of two linear equations",
+    "p": "Phần 2: Algebra",
+    "d": "Hệ hai phương trình: ba cách giải, và ba khả năng về số nghiệm"
+   },
+   {
+    "n": "08",
+    "f": "08-inq.md",
+    "t": "Linear inequalities",
+    "p": "Phần 2: Algebra",
+    "d": "Bất phương trình, làm tròn đúng chiều, và vùng nghiệm"
+   },
+   {
+    "n": "09",
+    "f": "09-eqv.md",
+    "t": "Equivalent expressions",
+    "p": "Phần 3: Advanced Math",
+    "d": "Khai triển, phân tích thành nhân tử, lũy thừa, phân thức"
+   },
+   {
+    "n": "10",
+    "f": "10-nle.md",
+    "t": "Nonlinear equations and systems",
+    "p": "Phần 3: Advanced Math",
+    "d": "Phương trình bậc hai, căn, giá trị tuyệt đối, hệ có parabol"
+   },
+   {
+    "n": "11",
+    "f": "11-nlf.md",
+    "t": "Nonlinear functions",
+    "p": "Phần 3: Advanced Math",
+    "d": "Parabol ba dạng, hàm mũ, đa thức và đồ thị"
+   },
+   {
+    "n": "12",
+    "f": "12-rat.md",
+    "t": "Ratios, rates, and units",
+    "p": "Phần 4: Data Analysis",
+    "d": "Tỉ lệ, tốc độ và đổi đơn vị không bao giờ nhầm nhân với chia"
+   },
+   {
+    "n": "13",
+    "f": "13-pct.md",
+    "t": "Percentages",
+    "p": "Phần 4: Data Analysis",
+    "d": "Mọi bài phần trăm là một phép nhân. Câu hỏi duy nhất: phần trăm của cái gì?"
+   },
+   {
+    "n": "14",
+    "f": "14-dat1.md",
+    "t": "One-variable data",
+    "p": "Phần 4: Data Analysis",
+    "d": "Mean, median, standard deviation và ảnh hưởng của giá trị lạ"
+   },
+   {
+    "n": "15",
+    "f": "15-dat2.md",
+    "t": "Two-variable data",
+    "p": "Phần 4: Data Analysis",
+    "d": "Đồ thị phân tán, đường khớp nhất, tuyến tính hay mũ"
+   },
+   {
+    "n": "16",
+    "f": "16-prb.md",
+    "t": "Probability",
+    "p": "Phần 4: Data Analysis",
+    "d": "Xác suất từ bảng: chọn đúng mẫu số là xong"
+   },
+   {
+    "n": "17",
+    "f": "17-infs.md",
+    "t": "Inference and margin of error",
+    "p": "Phần 4: Data Analysis",
+    "d": "Từ mẫu suy ra tổng thể, và hiểu đúng biên sai số"
+   },
+   {
+    "n": "18",
+    "f": "18-clm.md",
+    "t": "Evaluating statistical claims",
+    "p": "Phần 4: Data Analysis",
+    "d": "Hai chữ random quyết định được kết luận đến đâu"
+   },
+   {
+    "n": "19",
+    "f": "19-arv.md",
+    "t": "Area and volume",
+    "p": "Phần 5: Geometry and Trigonometry",
+    "d": "Diện tích, thể tích, và quy tắc tỉ lệ bình phương, lập phương"
+   },
+   {
+    "n": "20",
+    "f": "20-ang.md",
+    "t": "Lines, angles, and triangles",
+    "p": "Phần 5: Geometry and Trigonometry",
+    "d": "Song song, góc ngoài, tam giác cân và đồng dạng"
+   },
+   {
+    "n": "21",
+    "f": "21-tri.md",
+    "t": "Right triangles and trigonometry",
+    "p": "Phần 5: Geometry and Trigonometry",
+    "d": "Pythagoras, hai tam giác đặc biệt, sin và cos của góc phụ nhau"
+   },
+   {
+    "n": "22",
+    "f": "22-cir.md",
+    "t": "Circles",
+    "p": "Phần 5: Geometry and Trigonometry",
+    "d": "Phương trình đường tròn, cung, hình quạt, radian"
+   },
+   {
+    "n": "23",
+    "f": "23-spr.md",
+    "t": "Câu tự điền và cách kiểm tra",
+    "p": "Phần 6: Vào phòng thi",
+    "d": "Quy tắc nhập đáp án, và bốn phép thử 10 giây"
+   },
+   {
+    "n": "24",
+    "f": "24-bai-tron.md",
+    "t": "Bài trộn 22 câu, 35 phút",
+    "p": "Phần 6: Vào phòng thi",
+    "d": "Đúng số câu và thời gian của một module thật"
+   }
+  ]
+ },
+ {
+  "id": "x",
+  "t": "Intensive 1600",
+  "s": "Câu cực khó và cách nghĩ",
+  "g": "1600",
+  "who": "Sách chính của khóa 1600.",
+  "d": "Những câu phân loại 1500 và 1600: mỗi câu có phần cách nghĩ, lời giải và lý do đáp án á quân vẫn thua.",
+  "q": 192,
+  "pdf": "adsat-x.pdf",
+  "mb": 3.5,
+  "ch": [
+   {
+    "n": "01",
+    "f": "01-khoang-cach.md",
+    "t": "From 1500 to 1600",
+    "p": "Part 1: Tư duy của điểm tuyệt đối",
+    "d": "100 điểm cuối không nằm ở kiến thức mới mà ở độ chính xác khi suy nghĩ"
+   },
+   {
+    "n": "02",
+    "f": "02-doc-giong.md",
+    "t": "Reading tone, irony, and restraint",
+    "p": "Part 1: Tư duy của điểm tuyệt đối",
+    "d": "Đoạn khó không khó vì từ mà vì người viết không nói thẳng"
+   },
+   {
+    "n": "03",
+    "f": "03-wic.md",
+    "t": "Words in Context at the top level",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Khi cả bốn từ đều hợp chủ đề, chỉ logic của câu quyết định"
+   },
+   {
+    "n": "04",
+    "f": "04-tsp.md",
+    "t": "Purpose and structure when the text turns twice",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Nêu ý, bác lại, rồi bác cả lời bác"
+   },
+   {
+    "n": "05",
+    "f": "05-ctc.md",
+    "t": "Two texts, one precise disagreement",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Hai tác giả đồng ý nhiều hơn bạn tưởng. Điểm nằm ở chỗ họ rẽ nhau"
+   },
+   {
+    "n": "06",
+    "f": "06-cid.md",
+    "t": "Central ideas behind images",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Bỏ hình ảnh đi, tác giả đang nói một điều rất đơn giản"
+   },
+   {
+    "n": "07",
+    "f": "07-cot.md",
+    "t": "Evidence that separates two stories",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Bằng chứng chỉ có giá trị khi câu chuyện kia không giải thích được nó"
+   },
+   {
+    "n": "08",
+    "f": "08-coq.md",
+    "t": "Data that argues",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Hai hiệu số, tỉ lệ bên trong nhóm, và nghịch lý Simpson"
+   },
+   {
+    "n": "09",
+    "f": "09-inf.md",
+    "t": "Inference with no spare facts",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Mỗi dữ kiện là một ràng buộc. Kết luận đúng dùng hết mọi ràng buộc"
+   },
+   {
+    "n": "10",
+    "f": "10-sec.md",
+    "t": "Grammar under camouflage",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Quy tắc vẫn cũ, chỉ có câu dài hơn và giấu kỹ hơn"
+   },
+   {
+    "n": "11",
+    "f": "11-eoi.md",
+    "t": "Transitions and synthesis with a twist",
+    "p": "Part 2: Reading and Writing, câu cực khó",
+    "d": "Từ nối hiếm gặp và mục tiêu có ba điều kiện"
+   },
+   {
+    "n": "12",
+    "f": "12-nam-nuoc.md",
+    "t": "Five moves for hard math",
+    "p": "Part 3: Math, câu cực khó",
+    "d": "Năm nước đi mở được gần như mọi câu cuối module"
+   },
+   {
+    "n": "13",
+    "f": "13-dai-so.md",
+    "t": "Algebra at the limit",
+    "p": "Part 3: Math, câu cực khó",
+    "d": "Tham số, số nghiệm, hàm lồng nhau và bài toán lời văn nhiều điều kiện"
+   },
+   {
+    "n": "14",
+    "f": "14-nang-cao.md",
+    "t": "Advanced Math at the limit",
+    "p": "Part 3: Math, câu cực khó",
+    "d": "Parabol, tham số trong delta, hàm mũ và đa thức"
+   },
+   {
+    "n": "15",
+    "f": "15-du-lieu-hinh.md",
+    "t": "Data and geometry at the limit",
+    "p": "Part 3: Math, câu cực khó",
+    "d": "Phần trăm lồng nhau, ép giá trị, tỉ lệ diện tích, đường tròn và tam giác ẩn"
+   },
+   {
+    "n": "16",
+    "f": "16-module-kho.md",
+    "t": "Running the hard module",
+    "p": "Part 4: Ngày thi",
+    "d": "Ba lượt, quy tắc 60 giây, và sổ lỗi của học sinh 1500"
+   },
+   {
+    "n": "17",
+    "f": "17-mo-phong.md",
+    "t": "Hard simulation: 22 câu Math, 35 phút",
+    "p": "Part 4: Ngày thi",
+    "d": "Khó hơn module khó thật. Mục tiêu: 18 câu"
+   }
+  ]
  }
 ]

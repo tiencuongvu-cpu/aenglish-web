@@ -1,0 +1,332 @@
+#LE1 M
+Q A water tank holds 540 liters. A pump removes water at a constant rate of 18 liters per minute. After how many minutes will the tank hold exactly 144 liters?
+A 22
+- 30 || Đây là thời gian để bồn cạn hết: $540 \div 18$.
+- 8 || Lấy $144 \div 18$: đó là thời gian bơm phần còn lại, không phải phần đã bơm.
+S Lượng nước sau $t$ phút: $540 - 18t$.
+S $540 - 18t = 144$, nên $18t = 396$ và $t = 22$.
+K "Will hold exactly 144" là lượng **còn lại**. Lập phương trình cho lượng còn lại, đừng chia 144 cho tốc độ.
+V 540-18*A===144
+#LE1 H
+Q $a(x - 3) + 5x = 2x + 12$\nIn the given equation, $a$ is a constant. If $x = 5$ is the solution to the equation, what is the value of $a$?
+A -3/2
+- 3/2 || Sai dấu khi chuyển vế: $2a = 22 - 25 = -3$.
+- 47/2 || Cộng 25 thay vì trừ khi chuyển vế.
+S Thay $x = 5$: $a(2) + 25 = 10 + 12$.
+S $2a = 22 - 25 = -3$, nên $a = -\frac{3}{2}$.
+K Đề cho sẵn nghiệm thì thay vào ngay. Đừng cố giải $x$ theo $a$.
+V A*(5-3)+25===22
+#LE2 M
+Q A bakery uses 3 eggs for each cake and 2 eggs for each tray of cookies. One morning the bakery used 48 eggs to make $c$ cakes and $t$ trays of cookies. If the bakery made 9 trays of cookies, how many cakes did it make?
+A 10
+- 16 || Lấy $48 \div 3$: quên trừ số trứng dùng cho bánh quy.
+- 7 || Lấy $\frac{48 - 27}{3}$: nhân 9 khay với 3 trứng thay vì 2.
+S Phương trình: $3c + 2t = 48$.
+S Với $t = 9$: $3c = 48 - 18 = 30$, nên $c = 10$.
+V 3*A+18===48
+#LE2 H
+Q In the $xy$-plane, line $k$ passes through the points $(-2, 7)$ and $(4, -5)$. Line $m$ is parallel to line $k$ and passes through the point $(3, 1)$. What is the $y$-intercept of line $m$?
++ $(0, 7)$
+- $(0, 3)$ || Đây là giao điểm với trục $y$ của line $k$, không phải line $m$.
+- $(0, -5)$ || Tính $1 - 6$ thay vì $1 + 6$: sai dấu hệ số góc.
+- $(0, -\frac{1}{2})$ || Dùng hệ số góc $\frac{1}{2}$ của đường vuông góc.
+S Hệ số góc của $k$: $\frac{-5 - 7}{4 - (-2)} = -2$. Song song nên $m$ cũng có hệ số góc $-2$.
+S $1 = -2(3) + b$, nên $b = 7$.
+D Gõ $y = -2x + b$, tạo thanh trượt $b$ rồi kéo cho đường đi qua $(3, 1)$.
+V (-5-7)/(4+2)===-2 && 1+2*3===7
+#LF M
+Q The function $C$ is defined by $C(n) = 45 + 12n$ and gives the total cost, in dollars, of renting a boat for $n$ hours. Which statement is the best interpretation of $C(4) = 93$ in this context?
++ Renting the boat for 4 hours costs a total of ¤93.
+- Renting the boat for 93 hours costs a total of ¤4. || Đảo đầu vào và đầu ra.
+- The boat costs ¤93 more for each additional 4 hours. || Mỗi 4 giờ thêm chỉ tốn $4 \cdot 12 = 48$ đô.
+- The boat can be rented for 4 hours at ¤93 per hour. || 93 là tổng tiền, không phải giá mỗi giờ.
+S Số trong ngoặc là đầu vào $n$, tức số giờ. Kết quả là $C$, tức tổng tiền.
+S Vậy $C(4) = 93$: thuê 4 giờ hết 93 đô.
+V 45+12*4===93
+#LF H
+Q For the linear function $h$, $h(0) = b$ and $h(3) = 5b$, where $b$ is a positive constant. If $h(k) = 13b$, what is the value of $k$?
+A 9
+- 12 || Lấy $13 - 1$: đó là số lần $b$ cần tăng, chưa đổi ra $x$.
+- 3 || Dừng ở số lần tăng $12b \div 4b = 3$, quên nhân với 3 đơn vị $x$.
+S Từ $x = 0$ tới $x = 3$, $h$ tăng $4b$. Hệ số góc: $\frac{4b}{3}$.
+S Cần tăng từ $b$ tới $13b$, tức $12b$. Số đơn vị $x$: $12b \div \frac{4b}{3} = 9$.
+K Tham số $b$ sẽ tự triệt tiêu. Có thể thay $b = 1$ để làm nhanh: $h(0) = 1$, $h(3) = 5$, tìm $h(k) = 13$.
+V 1+4/3*A===13
+#SYS M
+Q A museum sold 210 tickets in one day. Adult tickets cost ¤15 each, and student tickets cost ¤9 each. The total sales were ¤2,610. How many more adult tickets than student tickets were sold?
+A 30
+- 120 || Đây là số vé người lớn, đề hỏi hiệu số.
+- 90 || Đây là số vé học sinh, đề hỏi hiệu số.
+S $a + s = 210$ và $15a + 9s = 2610$.
+S Nhân phương trình đầu với 9 rồi trừ: $6a = 2610 - 1890 = 720$, nên $a = 120$ và $s = 90$.
+S Hiệu: $120 - 90 = 30$.
+I Gạch chân "how many more". Hai con số 120 và 90 đều là bẫy có sẵn.
+V 15*120+9*90===2610 && 120-90===A
+#SYS H
+Q $\frac{1}{2}x + \frac{1}{3}y = 7$\n$ax + 4y = 60$\nIn the given system of equations, $a$ is a constant. For what value of $a$ does the system have no solution?
+A 6
+- 2 || Lấy $4 \cdot \frac{1}{2}$: phải nhân phương trình đầu với 12, không phải với 4.
+- 8 || Lấy $4 \div \frac{1}{2}$: so hệ số chéo nhau.
+S Nhân phương trình đầu với 12 để hệ số của $y$ bằng 4: $6x + 4y = 84$.
+S Vô nghiệm khi vế trái giống nhau mà vế phải khác: $a = 6$, và $84 \ne 60$. Đúng.
+K No solution là hai đường thẳng song song. Làm cho hệ số của $y$ bằng nhau rồi so hệ số của $x$, sau đó kiểm tra vế phải **khác** nhau.
+V 12/2===A && 12/3===4 && 84!==60
+#INQ M
+Q A delivery van can carry at most 1,200 kilograms. It is already loaded with 14 boxes that weigh 35 kilograms each. What is the greatest number of additional boxes, each weighing 42 kilograms, that the van can carry?
+A 16
+- 17 || Làm tròn lên: 17 hộp nặng 714 kg, vượt quá 710 kg còn lại.
+- 28 || Quên trừ khối lượng đã xếp sẵn.
+S Đã xếp $14 \cdot 35 = 490$ kg, còn $1200 - 490 = 710$ kg.
+S $42n \le 710$, nên $n \le 16{,}9$. Số hộp là số nguyên: $n = 16$.
+K "At most" với vật đếm được thì **làm tròn xuống**. "At least" thì làm tròn lên.
+V 490+42*A<=1200 && 490+42*(A+1)>1200
+#INQ H
+Q $y \ge 3x - 4$\n$y \le -2x + 11$\nIn the $xy$-plane, the point $(a, b)$ is a solution to the given system of inequalities. What is the greatest possible value of $a$?
+A 3
+- 5 || Đây là tung độ $b$ tại giao điểm.
+- 7/5 || Lấy $11 - 4$ thay vì $11 + 4$ khi chuyển vế.
+S Cần $3a - 4 \le b \le -2a + 11$, nên $3a - 4 \le -2a + 11$.
+S $5a \le 15$, vậy $a \le 3$.
+D Gõ cả hai bất phương trình. Điểm xa nhất bên phải của vùng chung là giao điểm $(3, 5)$.
+V 3*A-4===-2*A+11
+#EQV M
+Q Which expression is equivalent to $6x^2 - 11x - 10$?
++ $(2x - 5)(3x + 2)$
+- $(2x + 5)(3x - 2)$ || Số hạng giữa là $+11x$: sai dấu.
+- $(6x - 5)(x + 2)$ || Số hạng giữa là $12x - 5x = 7x$.
+- $(3x - 5)(2x + 2)$ || Số hạng giữa là $6x - 10x = -4x$.
+S Nhân thử: $(2x - 5)(3x + 2) = 6x^2 + 4x - 15x - 10 = 6x^2 - 11x - 10$.
+D Gõ biểu thức gốc và từng đáp án. Đồ thị nào trùng khít thì đúng.
+V [0,1,2,7].every(x=>(2*x-5)*(3*x+2)===6*x*x-11*x-10)
+#EQV H
+Q $\frac{x^2 - 9}{x^2 + 2x - 15}$\nFor $x > 3$, the given expression is equivalent to $\frac{x + a}{x + b}$, where $a$ and $b$ are constants. What is the value of $a + b$?
+A 8
+- -2 || Phân tích mẫu thành $(x + 3)(x - 5)$ rồi rút gọn nhầm.
+- 15 || Nhân $a$ với $b$ thay vì cộng.
+S $x^2 - 9 = (x - 3)(x + 3)$ và $x^2 + 2x - 15 = (x + 5)(x - 3)$.
+S Rút gọn $(x - 3)$: $\frac{x + 3}{x + 5}$, nên $a + b = 3 + 5 = 8$.
+V abs((49-9)/(49+14-15)-(7+3)/(7+5))<1e-9
+#NLE M
+Q A ball is thrown upward from a platform. Its height above the ground, in feet, $t$ seconds after it is thrown is given by $h(t) = -16t^2 + 48t + 64$. How many seconds after it is thrown does the ball hit the ground?
+A 4
+- 1 || Nghiệm còn lại là $t = -1$, bỏ dấu trừ đi cũng không có nghĩa.
+- 3/2 || Đây là lúc bóng lên cao nhất.
+S Chạm đất khi $h = 0$: $-16t^2 + 48t + 64 = 0$. Chia cho $-16$: $t^2 - 3t - 4 = 0$.
+S $(t - 4)(t + 1) = 0$. Thời gian dương nên $t = 4$.
+D Vẽ $y = -16x^2 + 48x + 64$ và bấm vào giao điểm với trục $x$ ở bên phải.
+V -16*A*A+48*A+64===0
+#NLE H
+Q $x^2 - 6x + y^2 = 16$\n$y = x + 2$\nThe graphs of the given equations intersect in the $xy$-plane at two points, $(x_1, y_1)$ and $(x_2, y_2)$. What is the value of $x_1x_2$?
+A -6
+- 6 || Quên dấu: tích hai nghiệm là $\frac{c}{a}$ với $c = -12$, $a = 2$.
+- 1 || Đây là tổng hai nghiệm $x_1 + x_2$.
+S Thay $y = x + 2$: $x^2 - 6x + x^2 + 4x + 4 = 16$.
+S $2x^2 - 2x - 12 = 0$, tức $x^2 - x - 6 = 0$. Tích hai nghiệm là $-6$.
+K Chỉ cần tích thì không cần tìm từng nghiệm: với $ax^2 + bx + c = 0$, tích là $\frac{c}{a}$, tổng là $-\frac{b}{a}$.
+V [3,-2].every(x=>x*x-6*x+(x+2)**2===16) && 3*-2===A
+#NLF M
+Q The function $f$ is defined by $f(x) = 80(0.75)^x$, where $f(x)$ is the number of grams of a substance that remain $x$ days after a study began. By what percent does the amount of the substance decrease each day?
+A 25
+- 75 || 75% là phần **còn lại** mỗi ngày, không phải phần mất đi.
+- 80 || 80 là lượng ban đầu, tính bằng gam.
+S Mỗi ngày nhân với $0{,}75$, tức còn lại 75%.
+S Phần mất đi: $100\% - 75\% = 25\%$.
+V 100-75===A
+#NLF H
+Q The function $g$ is defined by $g(x) = (x - a)(x - 14)$, where $a$ is a constant. The minimum value of $g$ occurs at $x = 9$. What is the minimum value of $g$?
+A -25
+- 4 || Đây là giá trị của $a$.
+- 9 || Đây là hoành độ của đỉnh, không phải giá trị nhỏ nhất.
+S Đỉnh nằm chính giữa hai nghiệm: $\frac{a + 14}{2} = 9$, nên $a = 4$.
+S $g(9) = (9 - 4)(9 - 14) = 5 \cdot (-5) = -25$.
+K Dạng tích cho nghiệm. Trục đối xứng là trung bình cộng của hai nghiệm. Hai ý này giải được hầu hết câu parabol khó.
+V (4+14)/2===9 && (9-4)*(9-14)===A
+#RAT M
+Q A machine fills 84 bottles in 3.5 minutes. At this rate, how many bottles does the machine fill in 2 hours?
+A 2880
+- 48 || Tính cho 2 phút thay vì 2 giờ.
+- 1440 || Tính cho 1 giờ.
+S Tốc độ: $84 \div 3{,}5 = 24$ chai mỗi phút.
+S 2 giờ là 120 phút: $24 \cdot 120 = 2880$.
+V 84/3.5*120===A
+#RAT H
+Q A car's fuel efficiency is 32 miles per gallon. Fuel costs ¤3.60 per gallon. At this rate, what is the cost of fuel, in dollars, for a trip of 400 miles?
+A 45
+- 12.5 || Đây là số gallon, chưa nhân giá tiền.
+- 111 || Lấy $400 \div 3{,}60$: nhầm giá tiền với mức tiêu thụ.
+S Số gallon: $400 \div 32 = 12{,}5$.
+S Tiền: $12{,}5 \cdot 3{,}60 = 45$ đô.
+K Viết đơn vị thành phân số và cho triệt tiêu: miles × (1 gallon / 32 miles) × (3,60 đô / 1 gallon) = đô.
+V abs(400/32*3.6-A)<1e-9
+#PCT M
+Q A store increased the price of a lamp by 20% and later reduced the new price by 20%. The final price was ¤48. What was the original price, in dollars, of the lamp?
+A 50
+- 48 || Tăng 20% rồi giảm 20% không về giá cũ, vì hai lần tính trên hai số khác nhau.
+- 40 || Chỉ tính một lần tăng: $48 \div 1{,}2$.
+S Gọi giá gốc là $p$: $p \cdot 1{,}2 \cdot 0{,}8 = 0{,}96p$.
+S $0{,}96p = 48$, nên $p = 50$.
+V abs(A*1.2*0.8-48)<1e-9
+#PCT H
+Q In 2020, 40% of the employees of a company worked remotely. By 2024, the number of employees had increased by 25%, and the number of remote employees had increased by 50%. What percent of the employees worked remotely in 2024?
+A 48
+- 65 || Cộng 40% với 25%: hai phần trăm này tính trên hai đại lượng khác nhau.
+- 60 || $40 \cdot 1{,}5 = 60$ là số người, phải chia cho tổng mới là 125.
+S Cho năm 2020 có 100 người: 40 người làm từ xa.
+S Năm 2024: tổng $125$, làm từ xa $60$. Tỉ lệ: $\frac{60}{125} = 48\%$.
+K Bài phần trăm không cho số cụ thể thì đặt tổng ban đầu là 100.
+V 60/125*100===A
+#DAT1 M
+Q The mean height of the 12 players on a team is 180 centimeters. One player, who is 169 centimeters tall, leaves the team. What is the mean height, in centimeters, of the remaining 11 players?
+A 181
+- 179 || Người thấp hơn trung bình rời đi thì trung bình phải tăng.
+- 191 || Lấy phần dư 11 cm cộng thẳng vào, chưa chia cho 11 người.
+S Tổng ban đầu: $12 \cdot 180 = 2160$. Sau khi một người rời đi: $2160 - 169 = 1991$.
+S $1991 \div 11 = 181$.
+K Mọi bài trung bình đổi thành bài **tổng**.
+V (12*180-169)/11===A
+#DAT1 H
+Q Data set P consists of 50 values with a mean of 20 and a standard deviation of 4. Each value in data set Q is 3 more than the corresponding value in data set P. Which statement about data set Q is true?
++ Its mean is 23, and its standard deviation is 4.
+- Its mean is 23, and its standard deviation is 7. || Cộng thêm một hằng số không đổi độ phân tán.
+- Its mean is 20, and its standard deviation is 4. || Mọi giá trị tăng 3 thì trung bình cũng tăng 3.
+- Its mean is 20, and its standard deviation is 7. || Đảo ngược cả hai tác dụng.
+S Cộng 3 vào mọi giá trị: cả dãy dời sang phải 3 đơn vị nên mean là $23$.
+S Khoảng cách giữa các giá trị không đổi nên standard deviation vẫn là $4$.
+V 20+3===23
+#DAT2 M
+Q A line of best fit for a set of data is $y = -1.5x + 62$, where $x$ is the age, in years, of a machine and $y$ is its efficiency, as a percent. What does the slope of the line predict?
++ Efficiency drops by about 1.5 percentage points for each year of age.
+- Efficiency drops by about 62 percentage points for each year of age. || 62 là giá trị khi $x = 0$, không phải hệ số góc.
+- A new machine has an efficiency of about 1.5 percent. || Máy mới ($x = 0$) có hiệu suất khoảng 62%.
+- A machine loses 1 percentage point of efficiency every 1.5 years. || Đảo ngược tử và mẫu của hệ số góc.
+S Hệ số góc là thay đổi của $y$ khi $x$ tăng 1: giảm 1,5 điểm phần trăm mỗi năm.
+V (-1.5*11+62)-(-1.5*10+62)===-1.5
+#DAT2 H
+Q The number of subscribers to a newsletter was 500 in its first month and grew by the same percent each month. In its third month, the newsletter had 720 subscribers. How many subscribers did it have in its second month?
+A 600
+- 610 || Đây là trung bình cộng, chỉ đúng nếu tăng tuyến tính (cùng **số lượng** mỗi tháng).
+- 864 || Đây là số người ở tháng thứ tư.
+S Gọi hệ số mỗi tháng là $r$: $500r^2 = 720$, nên $r^2 = 1{,}44$ và $r = 1{,}2$.
+S Tháng thứ hai: $500 \cdot 1{,}2 = 600$.
+K "Same percent" là hàm mũ, nhân. "Same number" là tuyến tính, cộng.
+V 500*1.2===A && 600*1.2===720
+#PRB M
+Q A bag contains 5 red marbles, 8 blue marbles, and some green marbles. If one marble is selected at random, the probability that it is green is $\frac{7}{20}$. How many green marbles are in the bag?
+A 7
+- 13 || Đây là số bi không phải màu green.
+- 20 || Đây là tổng số bi.
+S Xác suất không phải green là $1 - \frac{7}{20} = \frac{13}{20}$, ứng với $5 + 8 = 13$ viên.
+S Vậy tổng là 20 viên, và green có $20 - 13 = 7$ viên.
+V A/(13+A)===7/20
+#PRB H
+Q At a school, 60% of students play a sport. Of the students who play a sport, 35% also play an instrument. Of the students who do not play a sport, 45% play an instrument. If a student who plays an instrument is selected at random, what is the probability that the student plays a sport?
+A 7/13
+- 0.21 || Đây là tỉ lệ trên toàn trường, chưa chia cho nhóm chơi nhạc.
+- 0.35 || Đây là điều kiện ngược: chơi nhạc, biết rằng chơi thể thao.
+S Cho trường có 100 học sinh: 60 chơi thể thao, 40 không.
+S Chơi nhạc: $0{,}35 \cdot 60 = 21$ và $0{,}45 \cdot 40 = 18$, tổng $39$.
+S Biết là chơi nhạc, xác suất chơi thể thao: $\frac{21}{39} = \frac{7}{13}$.
+K "If a student who plays an instrument is selected" cho biết **mẫu số** là nhóm chơi nhạc.
+V abs(21/39-A)<1e-9
+#INFS M
+Q A random sample of 250 of the 4,000 trees in a forest was examined, and 30 of the sampled trees were found to have a certain fungus. Based on the sample, what is the best estimate of the number of trees in the forest that have the fungus?
+A 480
+- 120 || Nhân 30 với 4: tỉ số $4000 \div 250$ là 16, không phải 4.
+- 3520 || Đây là số cây không bị nấm.
+S Tỉ lệ trong mẫu: $\frac{30}{250} = 0{,}12$.
+S Ước lượng: $0{,}12 \cdot 4000 = 480$.
+V 30/250*4000===A
+#INFS H
+Q From a random sample of 300 households in a town, researchers estimated that households use a mean of 410 liters of water per day, with an associated margin of error of 15 liters. Which conclusion is most appropriate?
++ It is plausible that the mean daily use for all households in the town is between 395 and 425 liters.
+- It is certain that every household in the town uses between 395 and 425 liters of water on each day. || Biên sai số nói về **trung bình**, không nói về từng hộ.
+- It is plausible that most households in the sample use between 395 and 425 liters of water per day. || Không có thông tin về phân bố của từng hộ trong mẫu.
+- It is certain that the mean daily use for all households in the town is exactly 410 liters. || Mẫu chỉ cho ước lượng, không cho con số chính xác.
+S Khoảng hợp lý: $410 \pm 15$, tức từ 395 tới 425, và đó là khoảng cho **mean của cả thị trấn**.
+V 410-15===395 && 410+15===425
+#CLM M
+Q To learn whether students at a university favor a longer library schedule, a researcher surveyed 200 students as they left the library on a weekday evening. A majority favored the longer schedule. Which statement best describes the survey?
++ The results may be biased, since students who use the library in the evening were more likely to be surveyed.
+- The results can be applied to all students at the university, since more than 100 of them were surveyed. || Cỡ mẫu lớn không chữa được cách chọn mẫu lệch.
+- The results show that a longer schedule would cause more students to use the library in the evening. || Khảo sát ý kiến không cho kết luận nhân quả.
+- The results are of no use, since every one of the students at the university would need to be surveyed. || Không cần hỏi tất cả; cần chọn **ngẫu nhiên**.
+S Mẫu lấy ở cửa thư viện buổi tối nên toàn người vốn dùng thư viện buổi tối. Mẫu không đại diện cho cả trường.
+V true
+#CLM H
+Q Of 300 volunteers from one town who had trouble sleeping, half were chosen at random to walk for 30 minutes each day, and the other half did not change their routine. After six weeks, the walkers slept significantly longer. Which conclusion is best supported?
++ Walking likely caused longer sleep among volunteers like those in the study.
+- Walking likely causes longer sleep among all adults who have trouble sleeping. || Người tham gia là tình nguyện viên của một thị trấn, không phải mẫu ngẫu nhiên của mọi người lớn.
+- Walking and longer sleep are associated, but no cause can be concluded for anyone. || Có chia nhóm **ngẫu nhiên** nên được kết luận nhân quả, trong phạm vi nhóm này.
+- Walking likely causes longer sleep among all adults who live in the town. || Tình nguyện viên khó ngủ không đại diện cho cả thị trấn.
+S Chia nhóm ngẫu nhiên (random assignment) → được nói nhân quả.
+S Không chọn mẫu ngẫu nhiên (random selection) → chỉ áp dụng cho người giống như người tham gia.
+K Hai chữ random khác nhau: **selection** cho phép suy rộng, **assignment** cho phép kết luận nguyên nhân.
+V true
+#ARV M
+Q A cylindrical can has a radius of 4 centimeters and a height of 15 centimeters. Juice is poured from the full can into cone-shaped cups, each with a radius of 4 centimeters and a height of 5 centimeters. How many cups can be filled completely?
+A 9
+- 3 || Chỉ so chiều cao $15 \div 5$, quên hệ số $\frac{1}{3}$ của hình nón.
+- 1 || Nhân hệ số $\frac{1}{3}$ vào hình trụ thay vì hình nón.
+S Hình trụ: $\pi \cdot 16 \cdot 15 = 240\pi$. Hình nón: $\frac{1}{3}\pi \cdot 16 \cdot 5 = \frac{80\pi}{3}$.
+S $240 \div \frac{80}{3} = 9$.
+V abs(16*15/(16*5/3)-A)<1e-9
+#ARV H
+Q The length of a rectangle is increased by 20%, and its width is decreased by $k$%. The area of the new rectangle is 10% less than the area of the original rectangle. What is the value of $k$?
+A 25
+- 30 || Cộng trừ phần trăm: $20 - 30 = -10$. Phần trăm phải **nhân**, không cộng.
+- 75 || Đây là phần trăm chiều rộng còn lại.
+S Diện tích mới bằng $0{,}9$ diện tích cũ: $1{,}2 \cdot w = 0{,}9$, nên $w = 0{,}75$. Chiều rộng còn 75%.
+S Giảm $100 - 75 = 25$ phần trăm.
+V abs(1.2*(1-A/100)-0.9)<1e-9
+#ANG M
+Q In triangle $ABC$, the measure of angle $A$ is $(2x + 10)^\circ$, the measure of angle $B$ is $(3x - 5)^\circ$, and the measure of angle $C$ is $(x + 25)^\circ$. What is the measure, in degrees, of the largest angle?
+A 70
+- 25 || Đây là giá trị của $x$, không phải góc.
+- 60 || Đây là góc $A$, chưa phải góc lớn nhất.
+S Tổng ba góc: $6x + 30 = 180$, nên $x = 25$.
+S $A = 60$, $B = 70$, $C = 50$. Góc lớn nhất là $70$.
+V 2*25+10+3*25-5+25+25===180 && 3*25-5===A
+#ANG H
+Q In triangle $ABC$, point $D$ lies on $\overline{AB}$ and point $E$ lies on $\overline{AC}$ such that $\overline{DE}$ is parallel to $\overline{BC}$. If $AD = 6$, $DB = 9$, and $DE = 8$, what is the length of $\overline{BC}$?
+A 20
+- 12 || Dùng tỉ số $\frac{AD}{DB}$ thay vì $\frac{AD}{AB}$.
+- 16/5 || Đặt ngược tỉ số giữa hai tam giác.
+S $DE$ song song $BC$ nên tam giác $ADE$ đồng dạng tam giác $ABC$.
+S $AB = 6 + 9 = 15$. $\frac{DE}{BC} = \frac{AD}{AB} = \frac{6}{15}$.
+S $BC = 8 \cdot \frac{15}{6} = 20$.
+K Cạnh của tam giác lớn là **cả đoạn** $AB$, không phải $DB$. Đây là lỗi phổ biến nhất của dạng này.
+V 8*15/6===A
+#TRI M
+Q A ladder 13 feet long leans against a vertical wall. The bottom of the ladder is 5 feet from the wall on level ground. What is the sine of the angle that the ladder makes with the ground?
++ $\frac{12}{13}$
+- $\frac{5}{13}$ || Đây là cosin: 5 là cạnh **kề** góc với mặt đất.
+- $\frac{5}{12}$ || Đây là tan của góc giữa thang và tường.
+- $\frac{12}{5}$ || Đây là tan của góc với mặt đất. Sin không bao giờ lớn hơn 1.
+S Độ cao trên tường: $\sqrt{13^2 - 5^2} = 12$.
+S Sin là đối trên huyền: $\frac{12}{13}$.
+V sqrt(169-25)===12
+#TRI H
+Q In right triangle $ABC$, angle $C$ is the right angle, $\tan A = \frac{3}{4}$, and the length of $\overline{AB}$ is 30. What is the perimeter of triangle $ABC$?
+A 72
+- 12 || Đây là chu vi của tam giác 3-4-5, chưa nhân hệ số 6.
+- 42 || Đây là tổng hai cạnh góc vuông, quên cộng cạnh huyền.
+S $\tan A = \frac{3}{4}$ nên hai cạnh góc vuông là $3k$, $4k$ và cạnh huyền $5k$.
+S $5k = 30$, $k = 6$. Chu vi: $12k = 72$.
+V 18*18+24*24===900 && 18+24+30===A
+#CIR M
+Q A circle has center $O$ and radius 12. The measure of central angle $AOB$ is $75^\circ$. What is the area of the sector formed by angle $AOB$?
++ $30\pi$
+- $5\pi$ || Đây là độ dài cung: $\frac{75}{360} \cdot 24\pi$.
+- $60\pi$ || Dùng $\frac{75}{180}$ thay vì $\frac{75}{360}$.
+- $144\pi$ || Đây là diện tích cả hình tròn.
+S Diện tích hình tròn: $144\pi$. Phần quạt: $\frac{75}{360} \cdot 144\pi = 30\pi$.
+V 75/360*144===30
+#CIR H
+Q $x^2 + y^2 - 10x + 6y = 15$\nThe graph of the given equation in the $xy$-plane is a circle. If the circle is translated 4 units up, what is the greatest $y$-coordinate of a point on the new circle?
+A 8
+- 4 || Đây là điểm cao nhất của đường tròn **cũ**.
+- 1 || Đây là tung độ tâm mới, chưa cộng bán kính.
+S Hoàn thành bình phương: $(x - 5)^2 + (y + 3)^2 = 15 + 25 + 9 = 49$.
+S Tâm $(5, -3)$, bán kính $7$. Dời lên 4: tâm $(5, 1)$.
+S Điểm cao nhất: $1 + 7 = 8$.
+V 15+25+9===49 && -3+4+7===A

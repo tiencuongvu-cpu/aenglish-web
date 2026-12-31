@@ -87,7 +87,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             {manage && <a href="#giao-bai" className="btn btn-accent">Giao bài</a>}
             <Link href={`/teacher/classes/${id}/schedule`} className="btn-soft">Lịch học và điểm danh</Link>
             <Link href={`/teacher/classes/${id}`} className="btn-soft">Tài liệu, phòng học online, email</Link>
-            <a href={A(course === "S16" ? "khoa-1600" : "khoa-1500")} className="btn-soft">Giáo trình của khóa</a>
+            <a href={A(course === "S16" ? "khoa-1600" : "khoa-1400")} className="btn-soft">Giáo trình của khóa</a>
           </nav>
         </div>
         {!ready && <NeedsUpdate />}

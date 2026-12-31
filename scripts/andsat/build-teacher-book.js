@@ -1,0 +1,39 @@
+/* Writes the teacher's book data/books/gv: lesson plans for ADSAT 1500 (12 weeks) and Intensive 1600 (8 weeks), two 90-minute lessons a week.
+   Weeks follow the two courses of the site; the lesson texts are in teacher-lessons.js; class questions are ones that no other book uses. */
+const fs = require('fs'), path = require('path'), P = path.join(__dirname, '../../public/andsat'), D = P + '/data/books';
+const C = require(P + '/js/content.js'), G = require(P + '/js/mathgen.js'), bank = JSON.parse(fs.readFileSync(P + '/data/rw.json')), L = require('./teacher-lessons.js');
+const used = new Set(); for (const b of fs.readdirSync(D)) if (b !== 'gv' && !b.endsWith('.json')) for (const f of fs.readdirSync(`${D}/${b}`)) for (const m of fs.readFileSync(`${D}/${b}/${f}`, 'utf8').matchAll(/\b[rm]\.[\w.]+/g)) used.add(m[0]);
+const num = id => id.match(/\d+/g).map(Number), R = Object.keys(C.SKILLS).filter(k => C.SKILLS[k][0] === 'R'), M = Object.keys(C.SKILLS).filter(k => C.SKILLS[k][0] === 'M'), n2 = n => String(n).padStart(2, '0');
+const free = bank.filter(q => q.sec === 'R' && !used.has(q.id) && (/^r\.(c1|p[5-9]|p1[0-6])\./.test(q.id) || /^r\.x([3-9]|1[0-3])\./.test(q.id))).sort((a, b) => num(a.id)[0] - num(b.id)[0] || num(a.id)[1] - num(b.id)[1]);
+const near = { E: 'EMHX', M: 'MHEX', H: 'HXME', X: 'XHME' }, seen = new Set(); let c = 0;
+const pick = s => { const d = s.slice(-1), k = s.slice(0, -1); if (C.SKILLS[k][0] === 'R') { for (const e of near[d]) { const i = free.findIndex(q => q.skill === k && q.d === e); if (i >= 0) return free.splice(i, 1)[0].id; } throw Error('no question ' + s); }
+  const T = G.templates.filter(t => t.skill === k && t.d === d); for (let z = 900 + ++c * 3; ; z++) { const id = T[c % T.length].id, q = G.make(id, z, 0); if (!seen.has(q.q + q.fig)) { seen.add(q.q + q.fig); return `m.${id}.${z}`; } } };
+const practice = sk => [['Reading & Writing', R], ['Math', M]].map(([b, l]) => { const n = [...new Set(sk)].filter(k => l.includes(k)).map(k => l.indexOf(k) + 2).sort((a, z) => a - z); return n.length ? `sách Bài tập ${b} chương ${n.join(', ')}` : ''; }).filter(Boolean).join('; ');
+const TIME = [['10', 'Ôn sổ lỗi', 'Mỗi bạn chọn một câu sai trong tuần, nói **killer word** (từ làm đáp án sai) trong 30 giây'], ['10', 'Mở bài', 'Câu hỏi mở đầu bên dưới. Cho cả lớp gõ câu trả lời vào chat **cùng lúc**, rồi mới bàn'], ['20', 'Giảng', 'Theo mục Giảng. Dừng sau mỗi ý để một bạn nói lại bằng lời của mình'], ['25', 'Làm chung', 'Câu trên lớp, bấm **Trình chiếu**. Mỗi câu: làm một mình, giơ đáp án cùng lúc, hai bạn khác đáp án tranh luận'], ['15', 'Luyện tính giờ', 'Mở phần luyện của kỹ năng này trên trang, 10 câu, đồng hồ 12 phút, không ai được hỏi'], ['10', 'Chốt bài', 'Câu hỏi cuối giờ. Mỗi bạn viết một dòng "lần sau khi thấy ... mình sẽ ..."']];
+/* the Intensive course chooses first, so that it gets the hardest questions */
+for (const wk of [...L.c1600, ...L.c1500]) for (const x of [wk.a, wk.b]) x.ids = x.q.split(' ').map(pick);
+const lesson = (x, label) => `## ${label}: ${x.t}
+> tip **Mục tiêu.** ${x.goal}
+### Câu hỏi mở đầu
+${x.hook}
+### Giảng
+${x.teach.map((t, i) => `${i + 1}. ${t}`).join('\n')}
+### Học sinh hay mắc
+| Học sinh nói hoặc làm | Thầy cô hỏi lại |
+${x.slips.map(s => `| ${s[0]} | ${s[1]} |`).join('\n')}
+@qs Câu trên lớp, ${label.toLowerCase()}: ${x.ids.join(' ')}
+> think **Câu hỏi cuối giờ.** ${x.exit}
+`;
+fs.mkdirSync(D + '/gv', { recursive: true }); let n = 0; const w = (slug, s) => fs.writeFileSync(`${D}/gv/${n2(++n)}-${slug}.md`, s.trim() + '\n');
+L.front.forEach(([slug, s]) => w(slug, s.replace('@TIME', '| Phút | Phần | Làm gì |\n' + TIME.map(r => `| ${r.join(' | ')} |`).join('\n'))));
+for (const [key, name, part, arr] of [['k1500', '1500', 'Phần 2: Khóa ADSAT 1500, 12 tuần', L.c1500], ['k1600', '1600', 'Phần 3: Khóa Intensive 1600, 8 tuần', L.c1600]]) arr.forEach((wk, i) => w(`${key}-tuan-${i + 1}`, `# ${name}, tuần ${i + 1}: ${wk.t}
+% part: ${part}
+% desc: ${wk.d}
+> en ${wk.en}
+${lesson(wk.a, 'Buổi 1')}
+${lesson(wk.b, 'Buổi 2')}
+## Bài về nhà
+${wk.hw.map(h => `- ${h}`).join('\n')}
+- Luyện: ${practice(wk.sk)}. ${name === '1500' ? 'Làm nhóm Khởi động và Vừa sức; bạn nào đúng trên hai phần ba thì làm thêm nhóm Khó.' : 'Làm thẳng nhóm Khó và Cực khó.'}
+- Sổ lỗi: 10 phút mỗi ngày, làm lại các câu tới hạn.${wk.mock ? `\n- **Thi thử:** ${wk.mock}` : ''}`));
+L.back.forEach(([slug, s]) => w(slug, s)); console.log('gv', n, 'chapters');

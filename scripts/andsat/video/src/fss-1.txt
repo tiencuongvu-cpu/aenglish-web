@@ -15,7 +15,7 @@ V Nhìn bốn đáp án trước, để biết đề đang hỏi câu nào trong
 
 ## Who? Cross out the middle
 P {a:The collection} {b:of letters written by the two sisters during the wars} ______ {c:now on display.}
-V Câu một. Subject là ai? Đừng nhìn cái noun đứng sát chỗ trống.
+V Câu hỏi thứ nhất: chủ ngữ là ai? Đừng nhìn danh từ đứng sát chỗ trống nhé.
 > hl b x
 E Cross out everything that begins with a preposition. || Gạch bỏ mọi cụm bắt đầu bằng giới từ.
 > hl a g
@@ -48,7 +48,7 @@ V D thì làm câu mất luôn main verb.
 > ch C g
 
 ## When? Find the time marker
-V Câu hai. Khi nào? Trong text luôn có time marker, hoặc có một verb khác để so.
+V Câu hỏi thứ hai: việc đó xảy ra khi nào? Trong text luôn có time marker, hoặc có một verb khác để so.
 P {a:By the time} the museum opened in 1901, {b:the curator} ______ {c:the paintings for nearly a decade.}
 > hl a y
 E By the time it opened. So the collecting came first. || Việc sưu tầm xảy ra trước khi mở cửa.
@@ -84,13 +84,13 @@ K Hỏi: ai được đào tạo làm nhà hóa học? Rồi tìm người đó 
 > hl a y
 E Who was trained as a chemist? A person. || Ai được đào tạo làm nhà hóa học? Một con người.
 > ch A C x
-V A bắt đầu bằng dyes, C bắt đầu bằng silk. Loại cả hai.
+V Đáp án A mở đầu bằng thuốc nhuộm, đáp án C mở đầu bằng lụa. Loại cả hai.
 V Còn B và D, đều bắt đầu bằng tên người. Nhìn thật kỹ nhé.
 > ch B y
 E In B, the subject is dyes. Okoye's is only a possessive. || Ở B, chủ ngữ là dyes. Okoye's chỉ là sở hữu cách.
 > ch B x
 > ch D g
-V Cái [['s|apostrophe S]] đã biến người thành vật rồi. Đây là trap hay nhất của dạng này.
+V Dấu sở hữu đã biến người thành vật rồi. Đây là cái bẫy hay nhất của dạng này.
 C Thấy **tên người có [['s|apostrophe S]]** ngay sau opening phrase, thì **subject là vật**, không phải người.
 
 ## Recap in English

@@ -12,7 +12,7 @@ N Ý của Text 1 có dạng: **Vì A nên B**
 L Text 2 có thể nghi ngờ **A**
 L hoặc nghi ngờ chữ **nên**
 L hoặc nói B chỉ đúng **trong một số trường hợp**
-V Tóm Text 1 lại thành một câu: vì A nên B. Rồi xem Text 2 chạm vào chỗ nào.
+V Bạn tóm đoạn thứ nhất lại thành một câu. Rồi xem đoạn thứ hai chạm vào chỗ nào.
 V Text 2 có thể nghi ngờ A, hoặc nghi ngờ cái link giữa A và B, hoặc chỉ narrow down phạm vi thôi.
 R Find the exact link the second author questions. || Tìm đúng mắt xích mà tác giả thứ hai nghi ngờ.
 
@@ -26,7 +26,7 @@ V A là ngủ thêm, B là grades cao hơn.
 > hl c g
 E Text two accepts the grades. || Text 2 chấp nhận chuyện điểm cao hơn.
 > hl d r
-V Nhưng mấy trường đổi được giờ học lại cũng là trường có small classes. Biết đâu chính small classes mới kéo grades lên.
+V Nhưng mấy trường đổi được giờ học lại cũng là trường có small classes. Biết đâu lớp ít người mới là thứ kéo điểm lên.
 ? Tác giả Text 2 nghi ngờ điều gì ở Text 1?
 - Rằng điểm thật sự cao hơn || Text 2 nói rõ điểm có cao hơn: "do go hand in hand".
 + Rằng ngủ thêm là nguyên nhân || Đúng: có một yếu tố khác, lớp nhỏ, có thể giải thích kết quả.
@@ -59,7 +59,7 @@ E Text two says yes, they are born with a tendency. || Text 2 đồng ý: có kh
 V Nhưng con chim lại quen với tiếng gọi của từng vùng. Cái đó thì không thể có sẵn từ lúc sinh ra.
 V Vậy điểm disagree nằm đúng ở chữ entirely.
 > ch A B C x
-V Đáp án C là runner-up. Text nói far more often, tức là thường xuyên hơn nhiều. C đổi thành only, chỉ ở đó thôi. Too strong.
+V Đáp án C là runner-up. Trong bài viết là far more often, tức là thường xuyên hơn nhiều. C đổi thành only, chỉ ở đó thôi. Too strong.
 > ch D g
 R Attack the strongest word in Text 1. || Nhìn vào từ mạnh nhất trong Text 1: đó thường là chỗ bị phản bác.
 
@@ -84,14 +84,14 @@ V Mỗi đáp án phải qua hai cửa: author một gật đầu, và author ha
 > hl f r
 V Hai người chỉ khác nhau chuyện nên làm gì trước: diệt chuột, hay restore đàn cá.
 > ch B x
-V Đáp án B: author hai lắc đầu.
+V Đáp án B thì tác giả thứ hai không đồng ý.
 > ch C x
 V Đáp án C: author một chưa bao giờ nhắc tới warm water.
 > ch D x
 > hl d g
 E Removing rats helps. So rats do some harm. || Diệt chuột có ích, vậy chuột có gây hại.
 > ch A g
-V Đáp án A chỉ nói chuột `may` contribute, có thể góp phần. Nhẹ nhàng, và cả hai đều accept được.
+V Đáp án A chỉ nói chuột `may` contribute, có thể góp phần. Nhẹ nhàng thôi, nên cả hai tác giả đều chấp nhận được.
 
 ## Recap in English
 N **1.** Sum up Text 1: because A, therefore B.

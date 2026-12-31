@@ -30,7 +30,7 @@ R Flip the signs, and take the square root. || Đổi dấu tọa độ, và l�
 
 ## Completing the square
 M $x^2 + y^2 - 6x + 8y = 11$
-V Câu hard không cho standard form. Họ expand nó ra thế này. Cách xử lý là completing the square.
+V Mấy câu khó sẽ không cho sẵn dạng này. Họ khai triển nó ra như thế này. Cách xử lý là completing the square.
 E Group the x terms, and group the y terms. || Gom x với x, gom y với y.
 M $(x^2 - 6x\quad) + (y^2 + 8y\quad) = 11$
 V Lấy nửa coefficient của x: âm ba. Bình phương lên: chín. Lấy nửa coefficient của y: bốn. Bình phương lên: mười sáu.
@@ -119,15 +119,15 @@ tx !B k | -5.909,1.042 | B | -20,0
 V Phần cuối: arc là cung tròn, còn sector là hình quạt.
 > show e
 M $s = r\theta$
-V Arc length bằng r nhân theta, với theta tính bằng radian.
+V Độ dài cung bằng r nhân theta, với góc theta tính bằng radian.
 > show s
 M $A = \dfrac{1}{2}r^2\theta$
 V Sector area bằng một nửa [[r²θ|r bình phương nhân theta]].
-V Nhìn kỹ nhé. Trong [[r²θ|r bình phương theta]] có sẵn r theta, tức là chính arc length.
+V Bạn nhìn kỹ nhé. Trong công thức diện tích có sẵn r nhân theta, tức là chính độ dài cung.
 M[m] $A = \dfrac{1}{2} \cdot r \cdot s$
 > hl m y
 E The sector area is one half times radius times arc length. || Diện tích quạt bằng một nửa bán kính nhân độ dài cung.
-V Giống hệt area của triangle, một nửa base nhân height. Formula này bỏ hẳn bước tìm góc.
+V Giống hệt diện tích tam giác: một nửa đáy nhân chiều cao. Công thức này bỏ hẳn bước tìm góc.
 ?sat 3 X
 Q In a circle with center $O$ and radius $12$, arc $AB$ has length $10\pi$. What is the area of the sector bounded by radii $OA$ and $OB$ and arc $AB$?
 - $120\pi$ || Quên nhân $\frac{1}{2}$.
@@ -139,7 +139,7 @@ X Kiểm tra bằng tỉ lệ: cung chiếm $\dfrac{10\pi}{24\pi} = \dfrac{5}{12
 K Có cung và bán kính, cần diện tích: đi thẳng, không cần góc.
 
 M $A = \dfrac{1}{2}(12)(10\pi) = 60\pi$
-V Một nửa nhân mười hai nhân mười pi, bằng sáu mươi pi. Năm giây.
+V Một nửa nhân mười hai nhân mười pi, bằng sáu mươi pi. Xong trong năm giây.
 > ch A B D x
 > ch C g
 E Let us check. The arc is five twelfths of the whole circle. || Kiểm tra bằng tỉ lệ: cung chiếm 5/12 cả đường tròn.

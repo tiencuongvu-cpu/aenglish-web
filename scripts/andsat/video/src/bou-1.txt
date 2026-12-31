@@ -29,15 +29,15 @@ V Vế nào đứng một mình được thì gọi là independent clause, mệ
 + Dấu phẩy || Dấu phẩy một mình quá yếu để nối hai câu. Lỗi này tên là comma splice.
 - Dấu chấm phẩy || Dấu chấm phẩy sinh ra để nối hai câu độc lập.
 
-V Một mình comma thì quá yếu. Lỗi này tên là comma splice.
+V Chỉ một dấu phẩy thì quá yếu. Lỗi này tên là comma splice.
 R A comma alone cannot join two independent clauses. || Một dấu phẩy đứng một mình không nối được hai câu độc lập.
 V Tiếng Việt mình nối thoải mái: trời mưa, tôi ở nhà, tôi đọc sách. Cho nên đây là lỗi số một của học sinh Việt.
 N Hai câu độc lập được nối bằng:
 L **.** hoặc **;**
 L **:** hoặc **—** khi vế sau giải thích vế trước
 L **, + and / but / so / or / yet / for / nor**
-V Có ba cách nối đúng. Một là period hoặc semicolon. Hai là colon hoặc dash, khi vế sau explain vế trước. Ba là comma đi kèm and, but, so, or, yet, for, nor.
-V Quay lại cái telescope. Vế sau trả lời câu hỏi vì sao không có signal. Nó explain vế trước, nên colon là đáp án đúng.
+V Có ba cách nối đúng. Một là period hoặc semicolon. Hai là colon hoặc dash, khi vế sau giải thích vế trước. Ba là dấu phẩy đi kèm một trong bảy từ nối này.
+V Quay lại câu ví dụ đầu bài nhé. Vế sau trả lời câu hỏi vì sao không có tín hiệu. Nó giải thích vế trước, nên colon là đáp án đúng.
 
 V Tới lượt bạn. Che cái punctuation đi, rồi check từng side trước khi chọn.
 ?sat 1 H

@@ -39,7 +39,7 @@ V However chỉ cần hai ý contrast với nhau. Còn instead thì đòi nhiề
 E Instead means one thing did not happen, and another took its place. || Instead: việc này không xảy ra, việc khác thế chỗ.
 > hl a r
 > hl b g
-V Không sửa cái theater cũ, thay vào đó xây cái mới. Câu trước có not, câu sau thế chỗ. Dùng instead.
+V Người ta không sửa nhà hát cũ, mà xây một cái mới. Câu trước phủ định, câu sau thế chỗ. Vậy mình dùng chữ instead.
 C Câu trước có **not** và câu sau **thế chỗ** cho nó, thì chọn **instead** hoặc **rather**.
 ?sat 1 H
 P {a:Many visitors assume that the garden's designer planned every detail in advance.} {b:Her notebooks contain no such plan.} ______ {c:they show page after page of changes made as the plants grew.}
@@ -87,7 +87,7 @@ E It sold poorly. We expect it to disappear. || Sách bán chậm. Ta chờ đ�
 E But it shaped young writers. || Nhưng nó lại ảnh hưởng tới các nhà văn trẻ.
 V Ngược với expectation, mà vẫn là cùng một cuốn sách.
 > ch A x
-V By contrast bị loại vì chỉ có một subject. Cụm compared with ở đầu text là mồi nhử đó.
+V By contrast bị loại, vì cả hai câu nói về cùng một đối tượng. Cụm compared with ở đầu bài chỉ là mồi nhử thôi.
 > ch B C x
 > ch D g
 V Even so cùng family với still và nevertheless: dù vậy, vẫn.

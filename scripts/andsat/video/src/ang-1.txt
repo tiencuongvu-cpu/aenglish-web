@@ -20,7 +20,7 @@ tx b1 g | 10,0 | × | -30,-6
 tx b2 g | 7.6,3.2 | × | -28,-6
 
 E Before you calculate, mark every equal angle. || Trước khi tính, hãy đánh dấu mọi góc bằng nhau.
-V DE parallel với BC. Có parallel là có equal angles.
+V Đề cho hai đường thẳng song song, tức là parallel. Có song song là có góc bằng nhau.
 > show a1 a2
 V Góc ở D bằng góc ở B.
 > show b1 b2
@@ -74,7 +74,7 @@ N $AB = AC$ and $AD = BD = BC$
 > show x1
 V Góc A là x.
 > show x2
-V AD bằng BD, nên góc ABD cũng bằng x.
+V Đoạn AD bằng đoạn BD, nên góc ABD cũng bằng x nhé.
 > show y1
 E The exterior angle is the sum of the two far angles. So it is two x. || Góc ngoài bằng tổng hai góc trong không kề, vậy là 2x.
 > show y2
@@ -92,7 +92,7 @@ X Góc $BDC = x + x = 2x$ (góc ngoài). Vì $BD = BC$, góc $C = 2x$.
 X $AB = AC$ nên góc $ABC = 2x$. Tổng: $x + 2x + 2x = 180$, $x = 36$.
 K Mỗi cặp cạnh bằng nhau cho một cặp góc bằng nhau. Có ba cặp, dùng cả ba.
 
-V Còn một fact chưa dùng: AB bằng AC. Nên góc ABC bằng góc C, bằng hai x.
+V Còn một dữ kiện chưa dùng, đó là AB bằng AC. Vậy góc ABC bằng góc C, và bằng hai x.
 M $x + 2x + 2x = 180$
 E Five x equals one hundred eighty. || Năm x bằng 180.
 M $x = 36$

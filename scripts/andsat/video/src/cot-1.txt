@@ -13,7 +13,7 @@ V Đề đưa một hypothesis, rồi hỏi finding nào support nó mạnh nh�
 > hl e b
 M $X \to Y \text{ because } Z$
 E X is the music. Y is the slow walking. Z is the reason: they match the beat. || X là nhạc, Y là đi chậm, Z là lý do: bước theo nhịp.
-V Good evidence phải chạm vào mũi tên từ X sang Y. Nếu hypothesis có thêm Z, nó nên chạm luôn cả Z.
+V Bằng chứng tốt phải chạm vào mũi tên từ X sang Y. Nếu hypothesis có thêm Z, nó nên chạm luôn cả Z.
 ? Phát hiện nào ủng hộ mạnh nhất giả thuyết này?
 - Người mua sắm nói rằng họ thích có nhạc || Thích nhạc không liên quan tới tốc độ đi.
 + Nhạc nhịp nhanh làm khách đi nhanh hơn, nhạc nhịp chậm làm khách đi chậm hơn || Đúng: đổi nhịp thì bước chân đổi theo, chạm vào đúng lý do Z.
@@ -39,11 +39,11 @@ K Giả thuyết có chữ rather than: bằng chứng tốt nhất phải ủng
 
 > hl a g
 > hl b r
-V Hypothesis có hai vế: đếm steps, chứ không phải đo energy. Cụm rather than cực kỳ quan trọng.
+V Giả thuyết này có hai vế: đếm bước chân, chứ không phải đo năng lượng. Bạn để ý kỹ cụm rather than nhé.
 E If ants count steps, longer legs will take them too far. || Nếu ant đếm bước, chân dài hơn sẽ đưa chúng đi quá xa.
 V Còn nếu ant đo energy, thì con nào mang nặng sẽ mệt sớm và dừng sớm.
 > ch C g
-V Đáp án C cho thấy cả hai: chân dài thì đi lố cái nest, còn mang nặng vẫn dừng đúng chỗ. Vừa support vế một, vừa rule out vế hai.
+V Đáp án C cho thấy cả hai: chân dài thì đi quá tổ, còn mang nặng vẫn dừng đúng chỗ. Nó ủng hộ vế một, và loại luôn vế hai.
 > ch A B D x
 V Ba đáp án kia đều nói đúng về loài ant này, nhưng không cái nào phân biệt được steps với energy.
 C Hypothesis có **rather than**, thì best evidence phải **loại được vế bị bác**.

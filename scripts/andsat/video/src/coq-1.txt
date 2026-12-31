@@ -25,7 +25,7 @@ V Fastest là so sánh nhất, nên phải có cái để compare.
 R A claim with a comparison needs data with a comparison. || Luận điểm có so sánh thì số liệu cũng phải có so sánh.
 
 ## Read the claim first
-V Thứ tự đọc là chìa khóa. Đừng có lao vào table ngay.
+V Thứ tự đọc là chìa khóa. Đừng vội nhìn vào bảng số liệu.
 L **1.** Đọc luận điểm, gạch từ then chốt
 L **2.** Đoán cần hàng nào, cột nào
 L **3.** Loại đáp án sai số

@@ -15,7 +15,7 @@ N[m] **Nêu** quan niệm cũ
 V Sentence một đưa ra một old belief.
 > hl b y
 N[n] **Phản bác** bằng quan sát mới
-V Sentence hai có however. Nó phản bác bằng một observation mới.
+V Câu thứ hai mở đầu bằng however. Nó phản bác bằng một observation mới.
 > hl c g
 N[o] **Giới hạn** điều đã biết
 V Sentence ba thừa nhận cái mình chưa biết. Nó đặt ra một cái limit.

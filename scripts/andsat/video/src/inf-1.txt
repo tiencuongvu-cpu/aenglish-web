@@ -92,7 +92,7 @@ N[z] Kinh nghiệm một tuần tại bãi: **khác nhau**
 > hl d c y
 V Khả năng nhận biết giống nhau, nên loại B. Lựa chọn xung quanh cũng giống nhau, nên loại C.
 > ch B C x
-V Còn A và D. Runner-up là A: con ong vốn loyal với mọi bãi hoa. Nghe hay lắm.
+V Vậy là còn đáp án A và đáp án D. Đáp án A nói ong vốn trung thành với mọi bãi hoa. Nghe hay lắm.
 > hl b r
 E But the new bees left. || Nhưng ong mới lại bỏ đi.
 V Nếu loài ong này vốn loyal, thì mấy con ong mới cũng phải ở lại chứ.

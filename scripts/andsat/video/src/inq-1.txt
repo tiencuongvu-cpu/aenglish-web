@@ -61,7 +61,7 @@ fn a b dash | 3*x+8
 fn b r dash | 3*x-2
 poly d r fill | -1.667,-7 3.667,9 5,9 5,-7
 
-V Giờ tới system hai inequalities. Solution là vùng mà hai region overlap.
+V Bây giờ mình có hai bất phương trình cùng lúc. Nghiệm là phần mà hai vùng chồng lên nhau, tức là overlap.
 > show a u
 E Above this line. || Phía trên đường này.
 > show b d

@@ -47,9 +47,9 @@ E Certain quipus suggest. Not all quipus. That is the same careful tone. || Cert
 V A nói các scholars đã đọc được rồi. Text nói chưa ai đọc được.
 > hl c y
 > ch C x
-V C copy nguyên fourteen colors và six animals. Right words, wrong idea.
+V Đáp án C chép lại nguyên các chữ colors và animals trong bài. Right words, wrong idea.
 > ch D x
-V D thì too broad. Một ngôi làng không đại diện cho cả đế chế Inca được.
+V Đáp án D thì quá rộng, too broad. Một ngôi làng không thể đại diện cho cả một đế chế được.
 
 ## The detail question
 L **main idea** → bao cả đoạn
@@ -67,12 +67,12 @@ X Hội đồng nghi ngờ nước không giữ được ấm. Holloway không t
 K Câu trả lời cho why thường nằm ở câu ngay trước hành động.
 
 > hl c y
-V Cái action nằm ở câu ba. Còn reason thường nằm ngay câu phía trước.
+V Hành động nằm ở câu ba. Còn lý do thường nằm ngay câu phía trước.
 > hl b g
 E The council doubted that the water would stay warm. || Hội đồng nghi ngờ nước không giữ được ấm.
 > ch D g
 > ch A C x
-V Runner-up là B. Nghe rất hợp lý: thử xem mùn cưa có giữ ấm được không.
+V Đáp án dễ nhầm nhất là B. Nghe rất hợp lý: thử xem mùn cưa có giữ ấm được không.
 E But she invited the council to feel the water. She wanted to convince them. || Nhưng cô mời hội đồng tới sờ nước. Cô muốn thuyết phục họ.
 > ch B x
 V Text đâu có nói chính cô ấy còn nghi ngờ. Tự thêm chi tiết đó vào là đi quá xa.

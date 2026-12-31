@@ -199,7 +199,7 @@ Q Which finding, if true, would most strongly support Sato's argument?
 - Fish bones are most common in the houses near the shore, which were also the first houses to be built. || Nói vị trí, không nói thay đổi theo địa vị.
 E Nhà giàu bỏ trước (dấu hiệu địa vị) mà lưới vẫn còn (cá không hiếm).
 #COT H
-P "The Tenant" is a novel by an imagined writer, Clement Ashe. A critic claims that Ashe's narrator is unreliable: he presents himself as uninterested in his neighbors while revealing that he watches them closely. The narrator, a retired clerk, describes his days in a rented room on the second floor of a large house.
+P "The Tenant" is a novel by an imagined writer, Clement Ashe. A critic claims that Ashe's narrator is unreliable: he presents himself as uninterested in his neighbors while revealing that he watches them closely. The narrator, a retired clerk, describes his days in a rented room on the second floor of a large house. He tells us that he has no curiosity, that he considers curiosity a kind of illness, and that he has been entirely free of it since he retired. The critic suggests that a reader who wishes to know him should attend to his details and not to his declarations.
 Q Which quotation from "The Tenant" most effectively illustrates the critic's claim?
 + "I pay no attention to the people upstairs, whose light goes out at ten past eleven, except on Fridays."
 - "I pay no attention to the people upstairs, and they, I am glad to say, pay none to me in return." || Không để lộ việc theo dõi.
@@ -207,7 +207,7 @@ Q Which quotation from "The Tenant" most effectively illustrates the critic's cl
 - "I was told by the landlord that the people upstairs had once complained about the noise that I made." || Không nói thái độ của anh ta.
 E Nói "không để ý" mà biết chính xác giờ tắt đèn và ngoại lệ thứ Sáu.
 #COT H
-P One small region of the brain becomes active within a fifth of a second when a person looks at a face. Some researchers doubt that faces are what it detects. Neuroscientist Paul Oduya claims that the region responds to faces themselves and not merely to round shapes with features arranged in a certain way. The difficulty, he admits, is that nearly everything that looks like a face to the eye also has the shape of one.
+P One small region of the brain becomes active within a fifth of a second when a person looks at a face. Some researchers doubt that faces are what it detects. Neuroscientist Paul Oduya claims that the region responds to faces themselves and not merely to round shapes with features arranged in a certain way. The difficulty, he admits, is that nearly everything that looks like a face to the eye also has the shape of one. A photograph of a house with two windows above a door, for example, might be expected to please either kind of detector.
 Q Which finding, if true, would most strongly support Oduya's claim?
 + The region was active when viewers saw a pattern as a face and quiet when they saw the same pattern as a vase.
 - The region was active when viewers saw a face and also when they saw a clock with two dials above a slot. || Đồng hồ có hình giống mặt: ủng hộ giả thuyết bị bác.
@@ -215,7 +215,7 @@ Q Which finding, if true, would most strongly support Oduya's claim?
 - The region was quiet when viewers saw a square, a tree, or a word printed in letters of a similar size. || Các hình này không tròn, không thử được giả thuyết đối thủ.
 E Cùng một hình, chỉ khác cách người xem hiểu: vùng não theo "khuôn mặt", không theo hình dạng.
 #COT H
-P Those who heard the politician's famous speech of 1848 remembered it for the rest of their lives. He always said that the words had come to him as he stood up. Historian Dieter Voss argues that the speech was not improvised, as its author claimed, but carefully prepared. The story of the sudden inspiration was repeated in every biography, and it did the politician no harm: voters who distrust a polished speech will forgive almost anything in one that seems to come from the heart.
+P Those who heard the politician's famous speech of 1848 remembered it for the rest of their lives. He always said that the words had come to him as he stood up. Historian Dieter Voss argues that the speech was not improvised, as its author claimed, but carefully prepared. The story of the sudden inspiration was repeated in every biography, and it did the politician no harm: voters who distrust a polished speech will forgive almost anything in one that seems to come from the heart. Voss does not accuse him of lying. A man who has told a story for forty years, he remarks, is usually the first person to believe it.
 Q Which finding, if true, would most strongly support Voss's argument?
 + A letter written by the speaker two weeks earlier quotes three of the speech's best-known sentences.
 - A newspaper report printed the day after the speech praised how smoothly the words had been delivered. || Trôi chảy cũng có thể do tài ứng khẩu.
@@ -223,7 +223,7 @@ Q Which finding, if true, would most strongly support Voss's argument?
 - A friend of the speaker recalled in old age that he had been nervous on the morning of the speech. || Hồi hộp không chứng minh đã soạn sẵn.
 E Câu nổi tiếng đã có trong thư hai tuần TRƯỚC: đã soạn từ trước.
 #COT H
-P Ornithologists noticed that a species of finch on one island has larger beaks than it did forty years ago. Biologist Carmen Ruiz attributes the change to a drought in 1977, which left only large, hard seeds to eat. In that year, she explains, birds whose beaks were too small to crack such seeds starved, while birds with larger beaks survived and passed the trait on to their young. A skeptic has suggested that the finches may instead have been growing larger, year by year, for some other reason.
+P Ornithologists noticed that a species of finch on one island has larger beaks than it did forty years ago. Biologist Carmen Ruiz attributes the change to a drought in 1977, which left only large, hard seeds to eat. In that year, she explains, birds whose beaks were too small to crack such seeds starved, while birds with larger beaks survived and passed the trait on to their young. A skeptic has suggested that the finches may instead have been growing larger, year by year, for some other reason. Both agree that the beaks have changed and that the change has been inherited.
 Q Which finding, if true, would most strongly support Ruiz's explanation?
 + Beak size rose abruptly between 1976 and 1978 and has stayed nearly level in the years since.
 - Beak size rose slowly and steadily during each of the four decades for which there are records. || Tăng đều thì không do một trận hạn.
@@ -231,7 +231,7 @@ Q Which finding, if true, would most strongly support Ruiz's explanation?
 - Beak size varies among the finches, and those with the largest beaks tend to have large bodies too. || Đúng quanh năm, không gắn với 1977.
 E Nguyên nhân xảy ra năm 1977 thì thay đổi phải tập trung quanh 1977.
 #COT H
-P A literary scholar claims that in the poems of the imagined writer Edda Lind, winter is treated not as an ending but as a form of preparation. Lind lived on a northern farm where snow covered the ground for half of the year, and she wrote most of her poems between November and March.
+P A literary scholar claims that in the poems of the imagined writer Edda Lind, winter is treated not as an ending but as a form of preparation. Lind lived on a northern farm where snow covered the ground for half of the year, and she wrote most of her poems between November and March. Readers who know only her two or three most famous poems tend to think of her as a poet of endurance or of loss. The scholar does not deny that the cold in her work is real, or that it is felt as cold, but she hears in it something other than grief.
 Q Which quotation from a poem by Lind most effectively illustrates the claim?
 + "Say nothing yet, white field. You hold your breath / as singers do, the moment before song."
 - "The snow has laid its sheet on field and stone, / as one draws linen over what is gone." || Hình ảnh khăn liệm: mùa đông là kết thúc.
@@ -239,7 +239,7 @@ Q Which quotation from a poem by Lind most effectively illustrates the claim?
 - "Spring will undo you, winter, inch by inch, / and no one will remember where you stood." || Mùa đông bị xóa đi, không chuẩn bị cho gì.
 E Nín thở như ca sĩ ngay trước khi hát: im lặng để chuẩn bị.
 #COT H
-P In several studies, students who wrote their notes on paper did better on later tests than students who typed them. Education researcher Nora Feld claims that students who take notes by hand learn more because writing slowly forces them to choose what matters, not because laptops offer distractions. Someone typing can record a lecture nearly word for word, she notes, and a person who is able to write down everything has no need to decide anything.
+P In several studies, students who wrote their notes on paper did better on later tests than students who typed them. Education researcher Nora Feld claims that students who take notes by hand learn more because writing slowly forces them to choose what matters, not because laptops offer distractions. Someone typing can record a lecture nearly word for word, she notes, and a person who is able to write down everything has no need to decide anything. The makers of laptops, who had feared that their machines would be banned from lecture halls, have shown no interest in the distinction.
 Q Which finding, if true, would most strongly support Feld's claim over the alternative that she rejects?
 + Students who typed on laptops with no internet access copied more words but still learned less than those who wrote by hand.
 - Students who typed on laptops visited websites unrelated to the lecture for about a third of the time that it lasted. || Ủng hộ giả thuyết xao lãng.
@@ -247,7 +247,7 @@ Q Which finding, if true, would most strongly support Feld's claim over the alte
 - Students who wrote by hand learned more when they were allowed to review their notes on the night before the test. || Yếu tố ôn bài.
 E Bỏ internet là loại xao lãng, mà gõ máy vẫn kém và chép nhiều chữ hơn (không chọn lọc).
 #COT H
-P Eels hatch in the middle of the Atlantic Ocean and then travel thousands of kilometers to the rivers of Europe. No adult guides them. Marine biologist Ada Holm hypothesizes that young eels find their way across the ocean by sensing Earth's magnetic field, rather than by simply drifting with the current. The two ideas are hard to tell apart at sea, she admits, because the current itself flows toward Europe, and an eel that did nothing at all would in time be carried in the right direction.
+P Eels hatch in the middle of the Atlantic Ocean and then travel thousands of kilometers to the rivers of Europe. No adult guides them. Marine biologist Ada Holm hypothesizes that young eels find their way across the ocean by sensing Earth's magnetic field, rather than by simply drifting with the current. The two ideas are hard to tell apart at sea, she admits, because the current itself flows toward Europe, and an eel that did nothing at all would in time be carried in the right direction. A current, moreover, is easy to measure, and what a creature the size of a matchstick can sense is not.
 Q Which finding, if true, would most strongly support Holm's hypothesis?
 + In still water, eels changed direction when the magnetic field around their tank was altered to match that of a distant place.
 - In the open ocean, eels were found in greatest numbers in the places where the current was strongest. || Hợp với trôi theo dòng.
@@ -255,7 +255,7 @@ Q Which finding, if true, would most strongly support Holm's hypothesis?
 - In the open ocean, eels took more than a year to complete a journey that some larger and stronger fish have been known to complete in months. || Tốc độ chậm không cho biết chúng định hướng bằng gì.
 E Nước đứng yên (loại dòng chảy), đổi từ trường thì cá đổi hướng.
 #COT H
-P Between 1600 and 1650, hundreds of people in one region were tried as witches; in the fifty years that followed, there were fewer than twenty trials. Historian Lucia Bianchi claims that this drop in the number of trials was due to a change in what courts would accept as evidence, not to a decline in popular belief in witches. The belief itself, she argues, was as strong as ever; it had merely lost its power to send anyone to prison.
+P Between 1600 and 1650, hundreds of people in one region were tried as witches; in the fifty years that followed, there were fewer than twenty trials. Historian Lucia Bianchi claims that this drop in the number of trials was due to a change in what courts would accept as evidence, not to a decline in popular belief in witches. The belief itself, she argues, was as strong as ever; it had merely lost its power to send anyone to prison. Earlier historians, who read the falling number of trials as a sign that reason was spreading, had in her view mistaken a change in the law for a change of mind.
 Q Which finding, if true, would most strongly support Bianchi's claim?
 + Accusations brought to the courts were as frequent after 1650 as before, but judges dismissed most of them.
 - Accusations brought to the courts fell by half after 1650, and judges convicted nearly all who were tried. || Người dân bớt tố cáo: ủng hộ giả thuyết niềm tin giảm.
@@ -263,7 +263,7 @@ Q Which finding, if true, would most strongly support Bianchi's claim?
 - Judges appointed after 1650 were better paid than earlier judges and served for longer periods of time. || Không nói về tiêu chuẩn bằng chứng.
 E Dân vẫn tố nhiều như trước (niềm tin còn), tòa bác bỏ (đổi tiêu chuẩn).
 #COT H
-P In one experiment, sentences such as "Lima is in Peru" were printed either in sharp black letters or in pale, blurred ones. A psychologist proposes that people judge a statement as truer when it is easy to read, even when they know that ease of reading has nothing to do with truth. The effect, if he is right, is not a matter of ignorance.
+P In one experiment, sentences such as "Lima is in Peru" were printed either in sharp black letters or in pale, blurred ones. A psychologist proposes that people judge a statement as truer when it is easy to read, even when they know that ease of reading has nothing to do with truth. The effect, if he is right, is not a matter of ignorance. It would resemble instead one of those drawings in which two equal lines appear to differ in length: a person may measure them, be satisfied that they are equal, and go on seeing one of them as longer.
 Q Which finding, if true, would most strongly support the psychologist's proposal?
 + Readers warned about the effect of clear print still rated clearly printed statements as truer than blurred ones.
 - Readers who were not warned rated clearly printed statements as truer, but readers who were warned did not. || Biết rồi thì hết tác dụng: trái vế "even when they know".
@@ -271,7 +271,7 @@ Q Which finding, if true, would most strongly support the psychologist's proposa
 - Readers who rated the statements as true were more likely than others to remember them on the next day. || Đo trí nhớ.
 E Phải có người ĐÃ biết mà vẫn bị ảnh hưởng.
 #COT H
-P In 1880, Arden was a market town of four thousand people. Twenty years later, its population had nearly doubled. An economist claims that the opening of a new railway caused this growth and that the town would not have grown as quickly without it. A rival view holds that the whole region was prospering in those years, and that the railway company, which was not in the habit of losing money, built its line to towns that were already growing.
+P In 1880, Arden was a market town of four thousand people. Twenty years later, its population had nearly doubled. An economist claims that the opening of a new railway caused this growth and that the town would not have grown as quickly without it. A rival view holds that the whole region was prospering in those years, and that the railway company, which was not in the habit of losing money, built its line to towns that were already growing. The town's museum, which is housed in the old station, has adopted the first of these views and has printed it on the tickets.
 Q Which finding, if true, would most seriously weaken the economist's claim?
 + A neighboring town that resembled Arden but was never reached by the railway grew just as quickly.
 - A neighboring town that was reached by the railway in the same year grew even more quickly than Arden. || Ủng hộ tác dụng của đường sắt.

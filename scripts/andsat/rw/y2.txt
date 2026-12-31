@@ -125,7 +125,7 @@ Q Based on the text, what is most likely true of the Vell tree frog?
 E Chín đêm trong năm mươi năm, đều vào mùa khô khi ếch im lặng. Mùa mưa thì ồn đến mất ngủ.
 K Câu cuối là câu đùa mang thông tin: "unable to sleep" vì ếch kêu. Ghép với "in the dry season, when tree frogs are silent".
 #CID X
-P The critic Paulo Mendes disliked the word "masterpiece," which he thought was used mainly by people who wished to stop talking. Call a novel good, he wrote, and someone will ask you why; call it a masterpiece and they will lower their voices. In forty years of reviewing he used the word twice. The first time was in 1958, of a book that is now forgotten. The second was in 1983, of the same book, in an essay that begins, "Since no one asked me why."
+P The critic Paulo Mendes disliked the word "masterpiece," which he thought was used mainly by people who wished to stop talking. Call a novel good, he wrote, and someone will ask you why; call it a masterpiece and they will lower their voices. It was a word, he said, for the covers of books and not for the discussion of them. In forty years of reviewing he used the word twice. The first time was in 1958, of a book that is now forgotten. The second was in 1983, of the same book, in an essay that begins, "Since no one asked me why."
 Q Based on the text, what is most likely true of Mendes's 1983 essay?
 + It gave reasons for a judgment that Mendes had stated years before.
 - It withdrew praise that Mendes had come to consider too generous. || Ông dùng lại đúng từ đó cho đúng cuốn sách: không rút lại.
@@ -210,7 +210,7 @@ R Distance|Seeds landing per square meter|Seedlings surviving per square meter
 R 5 meters|200|2
 R 15 meters|60|6
 R 30 meters|10|3
-P Ecologists Moreau and Sato studied where the seeds of a rain forest tree take root. Seeds fall most thickly close to the parent, but so do the insects that eat its seedlings. A seed's own chance of survival therefore grows with its distance from the parent, although the number of survivors per square meter is greatest at a middle distance. Both parts of this conclusion are illustrated by the fact that ______
+P Ecologists Moreau and Sato studied where the seeds of a rain forest tree take root. Seeds fall most thickly close to the parent, but so do the insects that eat its seedlings. Mice, too, do most of their searching where a meal is likeliest. A seed's own chance of survival therefore grows with its distance from the parent, although the number of survivors per square meter is greatest at a middle distance. Both parts of this conclusion are illustrated by the fact that ______
 Q Which choice most effectively uses data from the table to complete the statement?
 + 30% of seeds survived at 30 meters, 10% at 15 meters, and 1% at 5 meters, yet survivors were densest at 15 meters.
 - 200 seeds landed per square meter at 5 meters, 60 at 15 meters, and only 10 at 30 meters from the parent tree. || Chỉ nói mật độ hạt rơi, không nói sống sót.
@@ -284,7 +284,7 @@ P Of the letters that the two friends exchanged over forty years, only those of 
 E Khung: "those that she sent went into her friend's stove". Phần chen lớn: ", and which, to judge from the replies, must have been..., ".
 K Có phần chen **trong** phần chen. Gạch lớp trong trước: "to judge from the replies" cần hai dấu phẩy. Rồi lớp ngoài: từ *and which* tới *correspondence*.
 #BOU X
-P What the surveyors had taken for a natural hill turned out, when a trench was finally cut through it, to have been built in three stages by three different ______ each had covered the work of the one before with a layer of white clay.
+P What the surveyors had taken for a natural hill turned out, when a trench was finally cut through it, to have been built in three stages by three different ______ each had covered the work of the one before with a layer of white clay. The clay had come from a riverbank four kilometers away, and since the site had good earth of its own, it must have been chosen for its color.
 + peoples;
 - peoples || Hai câu đủ dính liền: run-on.
 - peoples, || Hai câu đủ nối bằng dấu phẩy: comma splice.
@@ -292,7 +292,7 @@ P What the surveyors had taken for a natural hill turned out, when a trench was 
 E "Each had covered the work..." có chủ ngữ *each* và động từ *had covered*: câu đủ. Cần chấm phẩy.
 K *Each* trông như phần bổ sung (three peoples, each covering...) nhưng ở đây đi với *had covered*, động từ chia. *Each covering* thì dùng phẩy; *each had covered* thì không.
 #BOU X
-P The committee had asked for three things: a budget, which it received; a schedule, which it received in ______ explanation of why neither the budget nor the schedule bore any relation to the plan, which it did not receive at all.
+P The committee had asked for three things: a budget, which it received; a schedule, which it received in ______ explanation of why neither the budget nor the schedule bore any relation to the plan, which it did not receive at all. It was said afterward that the committee had been deceived. A more careful reading of the letters suggests that it had been told everything, politely and in the wrong order.
 + part; and an
 - part, and an || Các mục trong danh sách này được ngăn bằng chấm phẩy.
 - part and, an || Dấu phẩy đứng sai sau *and*, và thiếu ranh giới giữa hai mục.
@@ -316,7 +316,7 @@ P Trained as a chemist and employed for most of her life as a clerk, ______ in t
 E Cụm mở đầu mô tả một **người**, nên danh từ ngay sau dấu phẩy phải là Ottilie Renner.
 K *Renner's discoveries* là bẫy mạnh nhất vì có tên người đứng đầu. Nhưng danh từ chính của cụm đó là *discoveries*.
 #FSS X
-P The conductor insisted that the final movement, which most orchestras of the day took at a cheerful pace, ______ so slowly that the audience would begin to wonder whether it was going to end at all.
+P The conductor insisted that the final movement, which most orchestras of the day took at a cheerful pace, ______ so slowly that the audience would begin to wonder whether it was going to end at all. The players objected that the composer had marked it "fast." She replied that he had marked it so for the halls of his own time, which were small, and that in theirs the notes would need longer to arrive.
 + be played
 - is played || Sau *insisted that* mang nghĩa yêu cầu: dùng động từ nguyên thể.
 - was played || Đây là khẳng định một sự thật; câu nói về yêu cầu của nhạc trưởng.
@@ -324,7 +324,7 @@ P The conductor insisted that the final movement, which most orchestras of the d
 E Insist that + S + động từ nguyên thể: "that the final movement be played".
 K *Insist* có hai nghĩa: khăng khăng là đúng (thì thường) và **đòi hỏi** (nguyên thể). *So slowly that the audience would begin to wonder* cho thấy đây là điều ông muốn xảy ra.
 #FSS X
-P The habits of the island's owls are far better known than ______ of its bats, chiefly because the owls nest in the lighthouse, where a succession of bored keepers has had little else to look at.
+P The habits of the island's owls are far better known than ______ of its bats, chiefly because the owls nest in the lighthouse, where a succession of bored keepers has had little else to look at. The bats leave from the far side of the tower at dusk, which is exactly when a keeper must climb the stairs and light the lamp, and so for a century they went almost unrecorded.
 + those
 - that || *Habits* số nhiều, *that* số ít.
 - they || *They of its bats* không đúng: đại từ này không nhận cụm *of*.

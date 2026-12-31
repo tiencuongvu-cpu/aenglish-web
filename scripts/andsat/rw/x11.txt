@@ -1,5 +1,5 @@
 #FSS X
-P Not only the eleven small paintings, which hung for years above a leaking pipe, but also the frame that the artist carved for them ______ been damaged by the damp, and specialists have decided to treat the wood first, since it has begun to split along the lines of the carving.
+P Not only the eleven small paintings, which hung for years above a leaking pipe, but also the frame that the artist carved for them ______ been damaged by the damp, and specialists have decided to treat the wood first, since it has begun to split along the lines of the carving. The paintings will have to wait until the spring. They have waited for longer than that already, the director of the museum observed, and they are at least no longer waiting under the pipe.
 + has
 - have || Bẫy: paintings và them số nhiều, nhưng động từ theo danh từ sau but also.
 - are || Số nhiều, và are been là sai.
@@ -7,7 +7,7 @@ P Not only the eleven small paintings, which hung for years above a leaking pipe
 E Not only A but also B: chia theo B. B là the frame, số ít.
 K Coi nó như either/or, neither/nor: danh từ GẦN động từ quyết định. Rồi gạch bỏ mệnh đề "that the artist carved for them" để khỏi bị them đánh lừa.
 #FSS X
-P She is one of those rare teachers who, in a profession that rewards the quick answer and the confident voice, ______ silence as carefully as speech: when a student gives a wrong answer, she waits, and more often than not the student finds the right one without help.
+P She is one of those rare teachers who, in a profession that rewards the quick answer and the confident voice, ______ silence as carefully as speech: when a student gives a wrong answer, she waits, and more often than not the student finds the right one without help. Visitors to her classroom find these pauses hard to bear. One inspector, who had been asked to record everything that happened in the lesson, admitted that he had nearly answered a question himself.
 + use
 - uses || Bẫy: who thay cho teachers, không thay cho one.
 - using || Không phải động từ chia.
@@ -15,7 +15,7 @@ P She is one of those rare teachers who, in a profession that rewards the quick 
 E Who = those rare teachers (số nhiều): those teachers who use.
 K Hỏi: có bao nhiêu giáo viên dùng sự im lặng khéo như vậy? Cả nhóm "those teachers", và cô là một trong số đó. Vậy động từ số nhiều. (So với "the only one of the teachers who uses": số ít.)
 #FSS X
-P Had the letter, which was carried on foot across two mountain passes by a messenger who could not read it, not been addressed to the wrong one of two towns with the same name, the treaty ______ signed a year earlier, and a great many people on both sides would have been spared.
+P Had the letter, which was carried on foot across two mountain passes by a messenger who could not read it, not been addressed to the wrong one of two towns with the same name, the treaty ______ signed a year earlier, and a great many people on both sides would have been spared. The messenger, when the mistake was explained to him, is reported to have asked only which of the two towns would be paying for his boots.
 + would have been
 - had been || Vế chính của điều kiện trái quá khứ cần would have.
 - will have been || Tương lai hoàn thành.
@@ -23,7 +23,7 @@ P Had the letter, which was carried on foot across two mountain passes by a mess
 E Had the letter not been = If the letter had not been. Mệnh đề which... chen giữa letter và not. Vế chính: would have been.
 K Had đứng đầu câu mà không có dấu hỏi: đảo ngữ của If. Vế thứ hai "would have been spared" cho sẵn mẫu phải theo.
 #FSS X
-P The sculptor, who twice refused to replace a chisel that had been sharpened almost to nothing, said of her tools that she trusted those that had belonged to her teacher more than ______ that she had bought herself, however fine the steel and however famous the maker.
+P The sculptor, who twice refused to replace a chisel that had been sharpened almost to nothing, said of her tools that she trusted those that had belonged to her teacher more than ______ that she had bought herself, however fine the steel and however famous the maker. When a dealer offered to replace the whole set in return for one small bronze, she thanked him, sold him the bronze, and asked for the money.
 + any
 - it || Số ít, trong khi đang nói về dụng cụ nói chung.
 - them || Them không nhận mệnh đề that... theo sau.

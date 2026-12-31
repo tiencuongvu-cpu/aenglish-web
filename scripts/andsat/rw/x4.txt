@@ -8,7 +8,7 @@ Q Which choice best describes the function of the bolded sentence in the text as
 K Hỏi: câu này THÊM ý gì hay GÓI ý cũ? Tác giả đã xếp hạng: hiểu trước (1), nghi sau (2). "Servant/substitute" chỉ nói lại thứ hạng đó bằng hình ảnh.
 E Curiosity đứng trên, doubt đứng dưới: câu đúc kết thứ tự mà tác giả đề ra từ câu 2.
 #TSP X
-P The following text is from a novel. Mr. Harcourt was not a proud man. He told people so constantly. He told the vicar, who agreed, and the doctor, who was busy. He had refused a title, and the letter in which he refused it hung in the hall, where the light was good. He gave to the poor of the parish without letting them know whose money it was, a thing upon which the whole parish remarked. He dined with his gardener every Christmas, and spoke of it every Easter.
+P The following text is from a novel. Mr. Harcourt was not a proud man. He told people so constantly. He told the vicar, who agreed, and the doctor, who was busy. He had refused a title, and the letter in which he refused it hung in the hall, where the light was good. He gave to the poor of the parish without letting them know whose money it was, a thing upon which the whole parish remarked. He dined with his gardener every Christmas, and spoke of it every Easter. When a stranger once praised his modesty, he begged that the subject might be dropped, and he came back to it himself at tea.
 Q Which choice best describes the overall structure of the text?
 + It makes an assertion about a character and then offers details that quietly undo it.
 - It makes an assertion about a character and then offers details that patiently confirm it. || Chỉ đúng nếu đọc bề mặt; chi tiết nào cũng có phần khoe khoang.
@@ -35,7 +35,7 @@ Q Which choice best states the main purpose of the text?
 K Câu cuối có cấu trúc "not merely A; B". B mới là ý tác giả muốn nói. Dịch B: ta đã quen tới mức CẦN sự vắng màu. Tìm đáp án có cả niềm tin sai và sở thích còn sót lại.
 E Tin rằng tượng vốn trắng là sai, đã được sửa; nhưng gu thích trắng vẫn còn.
 #TSP X
-P Suppose that a traveler asks the way and is told, "I would not start from here." The reply is an old joke, but planners ought to frame it. Every scheme for an ideal city assumes empty ground. No city has ever had any. The schemes are beautiful, with their broad avenues and their parks at equal distances, and they hang on the walls of people who have spent whole careers failing to build them. The planner's real materials are the roads already in the wrong place, the houses already lived in, and the people already late for work.
+P Suppose that a traveler asks the way and is told, "I would not start from here." The reply is an old joke, but planners ought to frame it. Every scheme for an ideal city assumes empty ground. No city has ever had any. Even the marsh on which a capital was once laid out had its fishermen, who were surprised to hear that they were living nowhere. The schemes are beautiful, with their broad avenues and their parks at equal distances, and they hang on the walls of people who have spent whole careers failing to build them. The planner's real materials are the roads already in the wrong place, the houses already lived in, and the people already late for work.
 Q Which choice best describes the function of the reference to the joke in the text as a whole?
 + It introduces the text's claim that planning must begin with existing conditions.
 - It illustrates the text's claim that residents rarely give useful directions. || Hiểu theo nghĩa đen của câu chuyện cười.

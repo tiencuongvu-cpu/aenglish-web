@@ -296,6 +296,8 @@ N She described it in a paper published in 1985.
 N The method is now used in laser eye surgery.
 N She was the third woman to win the physics prize; the first was Marie Curie, in 1903.
 N She shared the prize with Gérard Mourou, who had supervised her research, and Arthur Ashkin.
+N The method is called chirped pulse amplification.
+N She was a student at the University of Rochester at the time.
 Q The student wants to emphasize the length of time between Strickland's work and its recognition by the Nobel committee. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Strickland received the Nobel Prize in 2018 for work that she had described in a paper 33 years earlier.
 - Strickland, whose work was recognized in 2018, was only the third woman to win since Curie did in 1903. || Khoảng thời gian khác: giữa các nhà khoa học nữ.
@@ -310,6 +312,8 @@ N Layers of gypsum in the mud form when water evaporates in dry periods.
 N The thickest gypsum layers date to between 800 and 1000.
 N Some cities far from the lake were not abandoned in this period.
 N Wars between Maya cities also became more frequent in the ninth century.
+N The lake lies in the north of the Yucatán Peninsula.
+N Hodell and his colleagues published their findings in 1995.
 Q The student wants to use Hodell's evidence to support a possible explanation for the departures while acknowledging a limitation. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Gypsum in lake mud suggests that drought drove people from Maya cities, though some distant cities were not abandoned.
 - Gypsum in lake mud shows that the driest period fell between 800 and 1000, when many Maya cities were abandoned. || Có giải thích, thiếu hạn chế.
@@ -324,6 +328,8 @@ N The cities are grouped under 11 themes, such as memory and desire.
 N Near the end, Polo suggests that all of the cities are versions of Venice.
 N Architects often cite the book as an inspiration.
 N The novel was first published in Italian.
+N Calvino was born in Cuba in 1923 and grew up in Italy.
+N The descriptions are short; many of them fill only a page or two.
 Q The student wants to describe the book's structure to an audience unfamiliar with it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Italo Calvino's Invisible Cities consists of Marco Polo's descriptions of 55 cities, grouped under 11 themes.
 - Italo Calvino's Invisible Cities, which was published in 1972, is often cited by architects as an inspiration. || Nói ảnh hưởng, không nói cấu trúc.
@@ -338,6 +344,8 @@ N Team B watched sea stars on a rocky shore for five years.
 N Team B found that they ate fewer mussels in warm years, because many had died.
 N Both teams studied the same species.
 N Neither team knew of the other's work.
+N Team A gave its sea stars as many mussels as they could eat.
+N The shore that Team B watched was in Canada.
 Q The student wants to explain why the teams' results differed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Team A measured feeding over only two weeks, whereas Team B's five years included the deaths that warm water caused.
 - Team A found that sea stars ate more mussels in warmer water, whereas Team B found that they ate fewer in warm years. || Nêu khác biệt, không giải thích.
@@ -352,6 +360,8 @@ N By the 1500s, it could mean "precise" or "careful."
 N By the late 1700s, it commonly meant "pleasant."
 N Linguists call a shift toward a more positive meaning "amelioration."
 N Not every word shifts in this way: "silly" once meant "blessed."
+N The opposite shift, toward a more negative meaning, is called "pejoration."
+N Shifts of both kinds usually take several generations.
 Q The student wants to use the word "nice" to illustrate the concept of amelioration. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + In a case of amelioration, or a shift toward a more positive meaning, "nice" went from meaning "foolish" to meaning "pleasant."
 - Linguists, who study how the meanings of words change over the centuries, call a shift toward a more positive meaning "amelioration." || Có khái niệm, không có ví dụ nice.
@@ -366,6 +376,8 @@ N They used bold colors and unusual shapes, such as spirals.
 N Designers today note their resemblance to modern art of the 1920s.
 N The charts are kept in the Library of Congress.
 N Students at Atlanta University helped him to prepare them.
+N The exhibit to which the charts belonged won a gold medal.
+N One chart uses a spiral to compare the number of people living in cities with the number living in the country.
 Q The student wants to emphasize that the charts' design was ahead of its time. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + With bold colors and spirals, the charts that Du Bois prepared in 1900 resemble modern art made two decades later.
 - With bold colors and spirals, the charts that Du Bois prepared for the Paris Exposition showed how Black Americans had progressed. || Có thiết kế và nội dung, thiếu so sánh thời gian.
@@ -380,6 +392,8 @@ N The nets need no electricity.
 N They must be repaired often, since wind tears them.
 N In one Moroccan village, women once spent three hours a day fetching water.
 N Since nets were installed there, water has come by pipe.
+N Fog catchers work best on high ground near the sea.
+N The water must be tested before it is used for drinking.
 Q The student wants to argue that fog catchers can improve daily life. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + In a Moroccan village where women once spent three hours a day fetching water, fog catchers now supply it by pipe.
 - In Chile, a fog catcher that covers 40 square meters can collect about 200 liters of water on a day when there is fog. || Số liệu kỹ thuật, chưa nói đời sống ai thay đổi.
@@ -394,6 +408,8 @@ N He and Francis Crick published their model of DNA that year.
 N Their paper mentions Franklin only briefly.
 N Franklin died in 1958; Watson, Crick, and Maurice Wilkins won the Nobel Prize in 1962.
 N It was Wilkins, a colleague of Franklin's, who showed Watson the image.
+N Franklin's own paper, with its X-ray evidence, appeared in the same issue of the journal as theirs.
+N The Nobel Prize is not normally awarded to people who have died.
 Q The student wants to suggest that Franklin did not receive full credit for her contribution. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Watson saw Franklin's image of DNA without her knowledge, yet the paper presenting his model barely mentions her.
 - Watson and Crick published their model of DNA in 1953, the year after Franklin had taken the image known as Photo 51. || Trình tự thời gian, chưa nói thiếu ghi nhận.
@@ -408,6 +424,8 @@ N Some corals in the Red Sea survive temperatures that kill corals elsewhere.
 N Scientists think that their ancestors passed through very hot water at the sea's entrance.
 N Only corals able to stand the heat got through.
 N The northern Red Sea is warming faster than the global average.
+N Many of the world's reefs are expected to bleach more often as the oceans warm.
+N The Red Sea is also saltier than most seas.
 Q The student wants to present a hypothesis about why Red Sea corals tolerate heat. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Red Sea corals may tolerate heat because only ancestors that could stand very hot water made it into the sea.
 - Red Sea corals survive temperatures that kill corals elsewhere, such as those on the Great Barrier Reef in 2016. || Nêu hiện tượng, không có giả thuyết.
@@ -422,6 +440,8 @@ N They found that the arrangement changed several times in the 1870s.
 N Many changes followed suggestions from telegraph operators.
 N The operators needed to write down Morse code messages quickly.
 N The arrangement spread widely after a large company began to sell typewriters that used it.
+N Other arrangements have since been designed, but none has replaced it.
+N The Yasuokas published their findings in both Japanese and English.
 Q The student wants to present the Yasuokas' findings as a challenge to a common belief. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Far from being meant to slow typists, the arrangement of keys was shaped by telegraph operators' need for speed, the Yasuokas found.
 - Koichi and Motoko Yasuoka examined early typewriters and patents in order to learn how the arrangement of the keys had come about. || Nói cách làm, không có kết quả hay niềm tin bị bác.
@@ -436,6 +456,8 @@ N Its five floors are not tightly fastened to one another.
 N During an earthquake, each floor can sway in a direction opposite to the one below it.
 N A central pillar limits how far the floors can move.
 N Engineers of modern towers have studied the design.
+N It is about 32 meters tall.
+N The wood of its central pillar is thought to have been cut about the year 594.
 Q The student wants to explain how the pagoda's design helps it to survive earthquakes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Its loosely joined floors sway in opposite directions during an earthquake, while a central pillar limits their movement.
 - Having survived dozens of strong earthquakes in about 1,300 years, its design has been studied by engineers of modern towers. || Nói thành tích và ảnh hưởng, không nói cơ chế (và cụm mở đầu bị treo).
@@ -450,6 +472,8 @@ N Supporters say that the loans allow people to start businesses.
 N A review of six studies found that such loans raised average incomes only slightly.
 N The same review found that they gave borrowers more freedom in choosing how to earn and spend.
 N Some borrowers in the studies took new loans in order to repay old ones.
+N Most of the bank's borrowers are women.
+N Yunus and the bank shared the Nobel Peace Prize in 2006.
 Q The student wants to present a balanced view of small loans. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Small loans appear to raise incomes only slightly, but they do give borrowers more freedom in earning and spending.
 - Small loans, according to their supporters, allow people who are too poor to borrow elsewhere to start businesses. || Chỉ một phía.

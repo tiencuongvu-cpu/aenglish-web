@@ -215,7 +215,7 @@ Q Which choice best describes how Text 2 adds to the information in Text 1?
 - It gives a reason for the Vikings' decision to leave the settlement. || Không có lý do.
 E "Around the year 1000" thành đúng năm 1021.
 #CTC H
-P1 We remember what we repeat. A student who reads a chapter four times will know it better than one who has read it once; the point hardly needs proving.
+P1 We remember what we repeat. A student who reads a chapter four times will know it better than one who has read it once; the point hardly needs proving. Repetition wears a path in the mind as feet wear a path across a field, and no clever method has ever been found to replace it.
 P2 In one experiment, a group read a passage four times while another read it once and then tried three times to write down what they recalled. Five minutes later, the rereaders were ahead. A week later, they had forgotten more than half of what they knew, and the others had forgotten very little. Asked to predict their scores, the rereaders had been the more confident of the two groups.
 Q Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?
 + By noting that the advantage of rereading seems to depend on when memory is tested
@@ -235,7 +235,7 @@ Q Based on the texts, the author of Text 2 would most likely regard the feature 
 E Renn chê nhiều ý kiến lẫn lộn. Text 2 khen chính điều đó: nhờ vậy mà trung thực.
 K Hai người nhìn cùng một đặc điểm (nhiều ý trái nhau). Một chê, một khen. Tìm lời khen: "managed to be so honest".
 #CTC H
-P1 Moral progress is real. Practices that our ancestors accepted without a thought now strike nearly everyone as monstrous, and no one argues for bringing them back. If that is not evidence of improvement, it is hard to say what would be.
+P1 Moral progress is real. Practices that our ancestors accepted without a thought now strike nearly everyone as monstrous, and no one argues for bringing them back. If that is not evidence of improvement, it is hard to say what would be. Nor do we feel this as a mere change of fashion. We read their laws with horror, and we are right to.
 P2 Every age has judged its ancestors by its own standards and found them wanting. This is not surprising, since the standards are its own. A runner who draws the finish line wherever he happens to be standing will always have won.
 Q The author of Text 2 would most likely say that the evidence offered in Text 1
 + would look the same whether or not progress had occurred.
@@ -246,7 +246,7 @@ E Người vẽ vạch đích ở chỗ mình đứng thì luôn "thắng", dù 
 K Thử bằng chứng: nếu KHÔNG có tiến bộ thì ta có thấy tổ tiên sai không? Theo Text 2 là vẫn thấy. Vậy bằng chứng không chứng minh gì.
 #CTC H
 P1 Geneticist Olu Fashola's team compared the DNA of village dogs around the world and found the greatest variety in Central Asia. Because variety builds up over time, he argues, dogs must have lived there longest. The pattern holds across hundreds of villages, and variety falls off steadily with distance from the region.
-P2 Variety is a guide to age only where populations have been left alone. Trade routes crossed Central Asia for thousands of years, and traders brought their dogs. A crossroads collects what it did not create.
+P2 Variety is a guide to age only where populations have been left alone. Trade routes crossed Central Asia for thousands of years, and traders brought their dogs. A crossroads collects what it did not create. The most varied collection of coins in the country, after all, may be found not at the mint but at the railway station.
 Q Based on the texts, the author of Text 2 would most likely object that Fashola
 + has not ruled out another way in which the variety could have arisen.
 - has compared village dogs rather than the breeds kept by early traders. || Text 2 không đòi so giống khác.
@@ -256,7 +256,7 @@ E Đa dạng có thể do buôn bán mang tới, không nhất thiết do sống
 K Text 2 không cãi số liệu mà đưa một cách khác tạo ra cùng số liệu. Kiểu phản biện này gọi là "alternative explanation".
 #CTC H
 P1 A constitution should be hard to change. A people that can rewrite its basic law in a moment of anger has no basic law at all. The difficulty is the point: it reminds each generation that the document does not belong to that generation alone.
-P2 My country's constitution has been amended more than a hundred times, and visitors are amused. But each amendment sent us back to ask what the document was for. The constitutions that are never touched, I have noticed, are often the ones that are never read.
+P2 My country's constitution has been amended more than a hundred times, and visitors are amused. But each amendment sent us back to ask what the document was for. The constitutions that are never touched, I have noticed, are often the ones that are never read. Ours is untidy, and schoolchildren complain of its length; but they have at least been made to find out how long it is.
 Q Which choice best describes a point on which the authors of the two texts differ?
 + Whether frequent revision weakens a people's connection to its constitution
 - Whether a constitution should be written in language that everyone can read || "Never read" nói về việc không ai quan tâm, không nói về ngôn ngữ.
@@ -265,7 +265,7 @@ Q Which choice best describes a point on which the authors of the two texts diff
 E Text 1: dễ sửa thì mất nền tảng. Text 2: mỗi lần sửa là một lần dân nghĩ lại về hiến pháp.
 K Điểm khác nhau phải là điều CẢ HAI tác giả có nói tới. Kiểm từng đáp án: Text 1 nói gì? Text 2 nói gì? Thiếu một bên là loại.
 #CTC H
-P1 Composer Elias Thorne wrote that a recording is to a performance "as a pressed flower is to a garden." What is alive in music, he believed, dies when it is fixed. The flower keeps its shape and loses everything for which one would have crossed the garden.
+P1 Composer Elias Thorne wrote that a recording is to a performance "as a pressed flower is to a garden." What is alive in music, he believed, dies when it is fixed. The flower keeps its shape and loses everything for which one would have crossed the garden. We may keep it for years between the pages of a book, and be glad that we have it, but no one ever mistook it for June.
 P2 The first time I heard the sonata was on a scratched disc, in a village with no piano. I have since heard it played in great halls. The disc has not changed in thirty years; I have, and each time it is a different piece.
 Q Based on the texts, the author of Text 2 would most likely challenge Thorne's comparison by arguing that
 + a fixed recording can remain alive through a changing listener.
@@ -275,7 +275,7 @@ Q Based on the texts, the author of Text 2 would most likely challenge Thorne's 
 E Đĩa không đổi nhưng người nghe đổi, nên mỗi lần nghe là một bản khác: chưa hề "chết".
 K "The disc has not changed...; I have": hai vế ngăn bằng dấu chấm phẩy là toàn bộ lập luận. Cái sống nằm ở người nghe.
 #CTC H
-P1 Wolves returned to Yellowstone in 1995, and the willows returned after them. With wolves about, elk no longer dared to linger by the streams and eat the young trees. A single predator had rebuilt a landscape. The roots of the willows held the banks, and songbirds came back to the branches.
+P1 Wolves returned to Yellowstone in 1995, and the willows returned after them. With wolves about, elk no longer dared to linger by the streams and eat the young trees. A single predator had rebuilt a landscape. The roots of the willows held the banks, and songbirds came back to the branches. The story has been told in films and classrooms ever since.
 P2 Twenty years after the wolves' return, researchers fenced small plots of willow to keep every elk out. The plants still stayed short where the water table was low. Beavers had left decades before, their dams had crumbled, and the streams had cut down deep into the soil.
 Q Based on the texts, the research in Text 2 most directly suggests that the account in Text 1
 + credits wolves with a recovery that also depends on other conditions.
@@ -286,7 +286,7 @@ E Rào hết nai mà liễu vẫn thấp vì thiếu nước: chỉ bớt nai (n
 K Hàng rào làm việc của sói (chặn nai). Nếu Text 1 đúng thì liễu trong rào phải cao. Liễu không cao, vậy còn thiếu điều kiện khác.
 #CTC H
 P1 To understand the past, begin with its great events. Wars, treaties, and revolutions are the hinges on which everything else turns. The rest is scenery, and the historian who lingers over it has lost the plot.
-P2 In the week that the Bastille fell, a farmer eighty kilometers from Paris recorded in his diary the price of oats, a sick mare, and rain. He was not ignorant of the news. He mentions it on the ninth day, between the oats and the mare.
+P2 In the week that the Bastille fell, a farmer eighty kilometers from Paris recorded in his diary the price of oats, a sick mare, and rain. He was not ignorant of the news. He mentions it on the ninth day, between the oats and the mare. The mare, one is glad to learn, recovered by the end of the month; about Paris there is nothing further.
 Q Based on the texts, the author of Text 2 most likely includes the diary in order to suggest that great events
 + did not necessarily dominate the lives of those who lived through them.
 - were usually misunderstood by people who lived far from the capital. || "He was not ignorant of the news".
@@ -295,7 +295,7 @@ Q Based on the texts, the author of Text 2 most likely includes the diary in ord
 E Nhà nông xếp cách mạng giữa yến mạch và con ngựa ốm: với ông, nó không phải "bản lề" của mọi thứ.
 K Chú ý vị trí: tin Bastille nằm "between the oats and the mare", vào ngày thứ chín. Thứ tự đó là lập luận của tác giả.
 #CTC H
-P1 Nutritionist Bea Lindqvist praises the diet of the island's fishermen, who eat little but fish, greens, and barley and who often live past ninety. She has published their recipes for readers on the mainland and advises a chain of restaurants.
+P1 Nutritionist Bea Lindqvist praises the diet of the island's fishermen, who eat little but fish, greens, and barley and who often live past ninety. She has published their recipes for readers on the mainland and advises a chain of restaurants. Their secret, she writes, is no secret at all: it is on the plate, and anyone may copy it.
 P2 Before asking what the oldest islanders eat, one might ask how we know that they are old. When officials checked the island's birth records against its pension rolls, they found that many of the people listed as over ninety had been born later than they claimed, and some had died years before.
 Q The information in Text 2 most directly calls into question
 + the fact that Lindqvist's praise is meant to explain.
@@ -306,7 +306,7 @@ E Lindqvist giải thích VÌ SAO họ sống lâu. Text 2 hỏi họ có thật
 K Phân biệt điều được giải thích (sống lâu) và lời giải thích (ăn uống). Text 2 đánh vào cái nào?
 #CTC H
 P1 A good city is a legible one. Its streets run straight, its districts are clearly marked, and a stranger can find the station without asking. Beauty is a luxury; clarity is a courtesy extended to everyone who arrives.
-P2 I lived for a year in a city with numbered streets and spoke to almost no one. Then I moved to one whose alleys defeat every map. In my first week I was walked to my door by a baker, two schoolgirls, and a man carrying a ladder.
+P2 I lived for a year in a city with numbered streets and spoke to almost no one. Then I moved to one whose alleys defeat every map. In my first week I was walked to my door by a baker, two schoolgirls, and a man carrying a ladder. I still could not draw the route for anyone. But I know where the baker's daughter is studying, and what the ladder was for.
 Q Based on the texts, the author of Text 2 would most likely say that the quality praised in Text 1
 + can come at the cost of contact among people.
 - is found more often in small cities than in large ones. || Không so kích thước.
@@ -315,7 +315,7 @@ Q Based on the texts, the author of Text 2 would most likely say that the qualit
 E Dễ tìm đường thì khỏi hỏi ai, và cả năm không quen ai; lạc đường thì được người ta dắt về.
 K So hai thành phố: số người tác giả đã gặp trong một NĂM và trong một TUẦN. Sự chênh đó là cái giá của "legible".
 #CTC H
-P1 Physicist Ann Okoro argues that scientists should publish failed experiments. If a method does not work, others deserve to know, so that they need not waste years discovering it again. The present silence, she says, is a kind of waste for which no one is ever charged.
+P1 Physicist Ann Okoro argues that scientists should publish failed experiments. If a method does not work, others deserve to know, so that they need not waste years discovering it again. The present silence, she says, is a kind of waste for which no one is ever charged. A map that shows only the roads that lead somewhere is not an honest map.
 P2 A result can be negative because an idea is false or because a tube was dirty, and the paper will seldom tell you which. The young researcher who reads that a method "fails" may abandon it one clean tube short of success.
 Q Based on the texts, the author of Text 2 is most concerned that Okoro's proposal could
 + discourage work that might have succeeded.

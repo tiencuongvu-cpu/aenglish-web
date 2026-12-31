@@ -215,7 +215,7 @@ Q Which choice best states the main idea of the text?
 - Forest fires were less frequent in earlier centuries than they are today. || "Once cleared by frequent light fires".
 E Dập hết lửa nhỏ, củi khô dồn lại, lửa lớn giết cả cây già.
 #CID H
-P The following text is from a novel. Whenever a visitor admired the house, Mrs. Dalby would say that it was really far too large for them, in a voice that invited contradiction and generally got it. The view would be mentioned, and the ceilings, and the number of her relations. One evening a young man, new to the district, agreed with her. There was a pause. He was not, it was afterward observed, a person of much feeling.
+P The following text is from a novel. Whenever a visitor admired the house, Mrs. Dalby would say that it was really far too large for them, in a voice that invited contradiction and generally got it. The view would be mentioned, and the ceilings, and the number of her relations. By the time that the tea had cooled, the house was generally found to be a little small. One evening a young man, new to the district, agreed with her. There was a pause. He was not, it was afterward observed, a person of much feeling.
 Q What does the text most strongly suggest about Mrs. Dalby's remark?
 + She does not expect or want anyone to agree with it.
 - She makes it in order to persuade her family to move. || Không có ý chuyển nhà.
@@ -224,7 +224,7 @@ Q What does the text most strongly suggest about Mrs. Dalby's remark?
 E "Invited contradiction": bà mong người ta cãi lại rằng nhà vừa đẹp. Người đồng ý bị coi là vô cảm.
 K "Invited contradiction": bà nói một điều để người ta cãi lại. Vậy người đồng ý là người làm sai luật chơi.
 #CID H
-P Botanists have long wondered why bamboo of a given species, planted on different continents, will flower in the same year, sometimes after more than a century without a bloom, and then die. The plants cannot be responding to local weather, which differs, or to one another, with an ocean between them. They seem to be counting. One proposal is that a species began with an ordinary cycle of a few years and that mutations multiplied it, since a plant that flowered out of step with its neighbors would have every seed eaten.
+P Botanists have long wondered why bamboo of a given species, planted on different continents, will flower in the same year, sometimes after more than a century without a bloom, and then die. The plants cannot be responding to local weather, which differs, or to one another, with an ocean between them. They seem to be counting. How they count, and what it is that they count, no one can yet say. One proposal is that a species began with an ordinary cycle of a few years and that mutations multiplied it, since a plant that flowered out of step with its neighbors would have every seed eaten.
 Q According to the text, what is the significance of the fact that bamboo flowers in the same year on different continents?
 + It indicates that the timing is controlled from within the plant.
 - It indicates that weather patterns on the continents are linked. || Bài nói thời tiết địa phương khác nhau.
@@ -233,7 +233,7 @@ Q According to the text, what is the significance of the fact that bamboo flower
 E Thời tiết khác nhau mà nở cùng năm, vậy cây "seem to be counting": đồng hồ nằm trong cây.
 K Bài loại dần các nguyên nhân bên ngoài (thời tiết, cây khác) rồi mới nói "counting". Ý nghĩa của sự kiện là thứ còn lại: bên trong cây.
 #CID H
-P Literary prizes are supposed to find good books, and sometimes they do. Their less noticed effect is to end conversations. In the weeks before a prize is announced, readers quarrel over the shortlist, defend a favorite, and pick up a novel they would not otherwise have opened. In the weeks after, they buy the winner. The other five books, which had been contenders, are now losers, and one hears no more of them. The sales figures, which are all that the organizers publish, record this as a success.
+P Literary prizes are supposed to find good books, and sometimes they do. Their less noticed effect is to end conversations. In the weeks before a prize is announced, readers quarrel over the shortlist, defend a favorite, and pick up a novel they would not otherwise have opened. In the weeks after, they buy the winner. The other five books, which had been contenders, are now losers, and one hears no more of them. Several of them, a year later, cannot be found in any bookshop. The sales figures, which are all that the organizers publish, record this as a success.
 Q Which choice best states the main idea of the text?
 + Prizes draw attention to several books only to narrow it abruptly to one.
 - Prizes increase the sales of every book that appears on the shortlist. || Sau giải, người ta chỉ mua cuốn thắng.
@@ -242,7 +242,7 @@ Q Which choice best states the main idea of the text?
 E Trước giải: sáu cuốn được bàn. Sau giải: chỉ còn một. "End conversations."
 K "Sometimes they do. Their less noticed effect is...": ý chính là tác dụng ít ai để ý. So sáu cuốn trước giải với một cuốn sau giải.
 #CID H
-P The following text is from an essay. I distrust the phrase "a born teacher." It is what visitors say on leaving a certain classroom down the hall, as if the matter were closed. I have worked beside the person most often called that in our school, and I have seen her notebook. Beside each lesson she had written what went wrong. The entries for her first year ran over into a second book. What people admire in her, and call a gift, is a debt that she has been paying off for thirty years.
+P The following text is from an essay. I distrust the phrase "a born teacher." It is what visitors say on leaving a certain classroom down the hall, as if the matter were closed. I have worked beside the person most often called that in our school, and I have seen her notebook. Beside each lesson she had written what went wrong. The entries for her first year ran over into a second book. Some of the lessons had been crossed out and written again five times. What people admire in her, and call a gift, is a debt that she has been paying off for thirty years.
 Q Based on the text, what does the author believe about the teacher?
 + Her skill is the result of long and deliberate correction of mistakes.
 - Her skill is less impressive than most people in the school believe. || Tác giả khâm phục, chỉ không gọi là bẩm sinh.
@@ -251,7 +251,7 @@ Q Based on the text, what does the author believe about the teacher?
 E Sổ ghi lỗi từng bài suốt ba mươi năm: rèn mà có, không phải trời cho.
 K Người khác gọi là "gift", tác giả gọi là "debt". Hai chữ đối nhau: trời cho và tự trả dần.
 #CID H
-P Economists once explained the high price of diamonds by their rarity and left it there. Rarity is a poor explanation by itself: there are rarer stones that no one wants. In the 1930s, few young men in America gave diamond rings when they proposed. A company with a large supply of diamonds hired an advertising agency, which placed the stones in films, lent them to actresses, and coined a slogan. Twenty years later the custom was thought to be ancient, as customs generally are by those who grew up with them.
+P Economists once explained the high price of diamonds by their rarity and left it there. Rarity is a poor explanation by itself: there are rarer stones that no one wants. In the 1930s, few young men in America gave diamond rings when they proposed. A company with a large supply of diamonds hired an advertising agency, which placed the stones in films, lent them to actresses, and coined a slogan. Reporters were told which star had been given how large a stone. Twenty years later the custom was thought to be ancient, as customs generally are by those who grew up with them.
 Q What does the text imply about the custom of giving diamond rings?
 + It is more recent and more deliberately created than people came to believe.
 - It is older than the advertising agency realized when it coined the slogan. || Ngược lại: người ta TƯỞNG là xưa.
@@ -260,7 +260,7 @@ Q What does the text imply about the custom of giving diamond rings?
 E Thập niên 1930 còn ít người làm, quảng cáo tạo ra, hai mươi năm sau tưởng là tục cổ.
 K Đặt lên trục thời gian: 1930s còn hiếm, quảng cáo, rồi 1950s "thought to be ancient". Chữ thought báo rằng điều đó sai.
 #CID H
-P The following text is from a novel. It was generally agreed that Uncle Osbert had a good heart. The heart was mentioned at funerals, and to new members of the family, usually by way of explaining something else. The phrase was used of him as one speaks of a well at the bottom of a garden, which everyone is glad to know about and no one has actually drunk from.
+P The following text is from a novel. It was generally agreed that Uncle Osbert had a good heart. The heart was mentioned at funerals, and to new members of the family, usually by way of explaining something else. The phrase was used of him as one speaks of a well at the bottom of a garden, which everyone is glad to know about and no one has actually drunk from. When my father's shop failed, it was remembered that Uncle Osbert had a good heart, and someone was sent to tell him. He was extremely sorry to hear it. He said so twice, and saw the messenger to the gate himself.
 Q What does the comparison in the text suggest about Uncle Osbert?
 + His goodness is widely accepted but has not been experienced.
 - His goodness is so well known that people take advantage of it. || "No one has actually drunk from": chưa ai được nhờ.
@@ -269,7 +269,7 @@ Q What does the comparison in the text suggest about Uncle Osbert?
 E Cái giếng ai cũng biết là có mà chưa ai uống: tiếng tốt không có bằng chứng.
 K Với phép so sánh, ghép từng phần: cái giếng = lòng tốt, "glad to know about" = ai cũng nhắc, "drunk from" = được nhờ.
 #CID H
-P In the 1960s, psychologists reported that people in noisy rooms were less likely to help a stranger who had dropped some books. The finding was first explained by irritation: noise puts people in a bad temper. This satisfied readers for a decade, perhaps because most of them had at some time been in a bad temper in a noisy room. Later work suggested something else. In noise, people narrow their attention to what is directly before them. They had not refused to help. Asked afterward, many could not recall that any books had fallen.
+P In the 1960s, psychologists reported that people in noisy rooms were less likely to help a stranger who had dropped some books. The finding was first explained by irritation: noise puts people in a bad temper. This satisfied readers for a decade, perhaps because most of them had at some time been in a bad temper in a noisy room. It also had the advantage of being easy to teach. Later work suggested something else. In noise, people narrow their attention to what is directly before them. They had not refused to help. Asked afterward, many could not recall that any books had fallen.
 Q According to the text, how did later work change the understanding of the original finding?
 + It suggested that people in noisy rooms had failed to notice the need for help.
 - It suggested that people in noisy rooms had been embarrassed to offer any help. || Không nhắc ngại ngùng.
@@ -278,7 +278,7 @@ Q According to the text, how did later work change the understanding of the orig
 E Không phải bực mình mà từ chối; họ không để ý thấy sách rơi.
 K Kết quả giữ nguyên (ít giúp), chỉ lời giải thích đổi. "They had not refused to help": loại mọi đáp án nói họ cố ý.
 #CID H
-P Historians of printing like to tell how scribes, thrown out of work by the press, protested in the streets. The scribes of Paris did nothing of the sort. Many became printers; others found that the flood of cheap books created a demand for beautiful ones, and charged more than before, since a customer who can buy print cheaply will pay a great deal for something that is not print. Those who suffered were the parchment makers, about whom there are no stories, perhaps because they could not write.
+P Historians of printing like to tell how scribes, thrown out of work by the press, protested in the streets. The scribes of Paris did nothing of the sort. The picture of an angry crowd with ink on its fingers is a pleasing one, but no document from the city supports it. Many became printers; others found that the flood of cheap books created a demand for beautiful ones, and charged more than before, since a customer who can buy print cheaply will pay a great deal for something that is not print. Those who suffered were the parchment makers, about whom there are no stories, perhaps because they could not write.
 Q Which choice best states the main idea of the text?
 + The usual story about who was harmed by the printing press is misleading.
 - The usual story about scribes was invented by the printers who hired them. || Không nói ai bịa.
@@ -287,7 +287,7 @@ Q Which choice best states the main idea of the text?
 E Người ta kể scribes bị thiệt; thật ra họ xoay xở được, người khổ là thợ làm giấy da.
 K "Like to tell... did nothing of the sort": bài sửa một câu chuyện quen. Ý chính phải nhắc cả câu chuyện và chỗ sai của nó.
 #CID H
-P A star that explodes as a supernova can outshine its whole galaxy for weeks. Yet the light is a small part of what is released, about one percent. Nearly all the rest leaves in neutrinos, particles so indifferent to matter that they pass through Earth as if it were not there. In 1987, when such an explosion was seen nearby, detectors on three continents caught two dozen of them, some hours before the light arrived. Astronomers were as delighted as if they had caught them all.
+P A star that explodes as a supernova can outshine its whole galaxy for weeks. Yet the light is a small part of what is released, about one percent. Nearly all the rest leaves in neutrinos, particles so indifferent to matter that they pass through Earth as if it were not there. Trillions of them are said to pass through a human body every second, and no one has ever complained. In 1987, when such an explosion was seen nearby, detectors on three continents caught two dozen of them, some hours before the light arrived. Astronomers were as delighted as if they had caught them all.
 Q According to the text, what is true of the light produced by a supernova?
 + It represents only a small share of the energy that is released.
 - It reaches Earth before any of the neutrinos can be detected. || Neutrino tới trước vài giờ.
@@ -296,7 +296,7 @@ Q According to the text, what is true of the light produced by a supernova?
 E "The light is a small part of what is released, about one percent."
 K Câu có hai thứ (ánh sáng và neutrino): ghi hai cột chi tiết. Bẫy thường lấy chi tiết của cột này gán cho cột kia.
 #CID H
-P The following text is from a novel. The committee received Miss Adeyemi's proposal with every courtesy. They thanked her for it, praised its thoroughness, and voted unanimously to give it the most careful consideration at some later date. One member asked whether he might keep his copy, as he had enjoyed the maps. She had been attending meetings for twenty years, and she went home and unpacked her suitcase.
+P The following text is from a novel. The committee received Miss Adeyemi's proposal with every courtesy. They thanked her for it, praised its thoroughness, and voted unanimously to give it the most careful consideration at some later date. One member asked whether he might keep his copy, as he had enjoyed the maps. Another remarked that it was a pleasure to see a thing so well typed. She had been attending meetings for twenty years, and she went home and unpacked her suitcase.
 Q What does the text most strongly suggest about Miss Adeyemi at the end?
 + She understands that the proposal will not be acted upon.
 - She is encouraged by how warmly the committee treated her. || Cô dỡ va li vì biết sẽ không đi đâu.
@@ -305,7 +305,7 @@ Q What does the text most strongly suggest about Miss Adeyemi at the end?
 E "At some later date" là từ chối lịch sự. Hai mươi năm họp nên cô hiểu ngay và dỡ hành lý.
 K Va li cho biết cô đã mong được đi. Dỡ va li nghĩa là không đi nữa. Đọc hành động cuối như một câu trả lời.
 #CID H
-P Sculptor Ruth Asawa learned to loop wire in a Mexican village where the technique was used to make egg baskets. Critics of the 1950s, unsure what to do with her hanging, transparent forms, called them craft, or decoration, or women's work, and having named them felt free to look away. Asawa did not argue. She was interested, she said, in what a line could do when it was allowed to enclose space without shutting anything out. The critics' categories, by contrast, were made to shut things out.
+P Sculptor Ruth Asawa learned to loop wire in a Mexican village where the technique was used to make egg baskets. The wire passes in and out of itself in one continuous line, so that a finished form may hold another form, and that one a third, each of them visible through the rest. Critics of the 1950s, unsure what to do with her hanging, transparent forms, called them craft, or decoration, or women's work, and having named them felt free to look away. Asawa did not argue. She was interested, she said, in what a line could do when it was allowed to enclose space without shutting anything out. The critics' categories, by contrast, were made to shut things out.
 Q Which choice best describes the contrast that the text draws in its last two sentences?
 + Asawa's forms remained open, while her critics' terms were meant to exclude.
 - Asawa's forms were simple, while her critics' terms were needlessly complex. || Đối lập là mở và đóng, không phải đơn giản và phức tạp.

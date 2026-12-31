@@ -1,5 +1,5 @@
 #TRA X
-P The philosopher held that no one does wrong willingly: whoever does wrong is mistaken about what is good, as a person who takes the wrong road is mistaken about the way. If he was right, punishment is a strange response to crime. ______ we do not punish a child for adding badly; we show her the error and ask her to try again.
+P The philosopher held that no one does wrong willingly: whoever does wrong is mistaken about what is good, as a person who takes the wrong road is mistaken about the way. If he was right, punishment is a strange response to crime. ______ we do not punish a child for adding badly; we show her the error and ask her to try again. The objection that a thief knows perfectly well that stealing is wrong would not have troubled him. The thief, he would have said, knows only that it is called so.
 + After all,
 - Even so, || Ví dụ đứa trẻ ủng hộ ý "strange response", không nhượng bộ.
 - As a result, || Việc không phạt đứa trẻ không phải hệ quả của lý thuyết này.
@@ -7,7 +7,7 @@ P The philosopher held that no one does wrong willingly: whoever does wrong is m
 E Câu sau đưa điều ai cũng công nhận để làm lý do cho câu trước: After all.
 K Phân biệt hướng lập luận: "A. As a result, B" (A sinh ra B) với "A. After all, B" (B là lý do để tin A). Ở đây việc với đứa trẻ là thứ đã biết, dùng để chống đỡ kết luận.
 #TRA X
-P Reviewers who found the biography dull were quick to excuse its author. They blamed his subject, a man who rose at six, answered his mail, and died in the house where he was born. The same author's life of a pirate who changed sides three times and was twice reported dead, ______ is no livelier.
+P Reviewers who found the biography dull were quick to excuse its author. They blamed his subject, a man who rose at six, answered his mail, and died in the house where he was born. The same author's life of a pirate who changed sides three times and was twice reported dead, ______ is no livelier. Its hero is captured in one chapter and released in the next, and in both he appears chiefly to be waiting for the author to look up a date.
 + however,
 - in short, || Câu sau không tóm tắt lời của giới phê bình.
 - accordingly, || Câu sau không thuận theo lời đổ lỗi cho nhân vật mà làm lời đó khó đứng vững.
@@ -15,7 +15,7 @@ P Reviewers who found the biography dull were quick to excuse its author. They b
 E Giới phê bình đổ lỗi cho nhân vật; nhân vật cướp biển mà sách vẫn chán thì lỗi là của tác giả: câu sau phản bác.
 K Đừng chỉ so hai cuốn sách (đều chán: giống nhau). Hãy so câu sau với LUẬN ĐIỂM ở câu trước: "chán là do nhân vật". Câu sau bác luận điểm đó.
 #TRA X
-P The treaty was signed in a railway car, and the car was later put in a museum. When the losing side won the next war, it had the car brought back to the same spot and dictated its own terms inside. ______ furniture can be made to say things that no diplomat would.
+P The treaty was signed in a railway car, and the car was later put in a museum. When the losing side won the next war, it had the car brought back to the same spot and dictated its own terms inside. ______ furniture can be made to say things that no diplomat would. The car was afterward destroyed, and another of the same kind now stands in its place. Visitors are told this, and they lower their voices in it all the same.
 + Sometimes, it seems,
 - Until then, || Không nói về mốc thời gian.
 - By comparison, || Không so sánh hai bên.
@@ -23,7 +23,7 @@ P The treaty was signed in a railway car, and the car was later put in a museum.
 E Câu cuối là nhận xét khái quát rút từ câu chuyện, nói dè dặt: Sometimes, it seems.
 K Khi câu sau chuyển từ chuyện cụ thể (quá khứ) sang phát biểu chung (hiện tại, "can be made"), hãy tìm từ báo khái quát hóa, không phải nhân quả hay đối lập.
 #TRA X
-P Nothing in the contract, which runs to ninety pages and mentions the river eleven times, obliged the company to clean the water that its factory had fouled. Nothing in it, ______ prevented the company from doing so, and by the third summer the townspeople had begun to ask why it had not.
+P Nothing in the contract, which runs to ninety pages and mentions the river eleven times, obliged the company to clean the water that its factory had fouled. Nothing in it, ______ prevented the company from doing so, and by the third summer the townspeople had begun to ask why it had not. The company's lawyers replied to the letters promptly and in a friendly tone, enclosing on each occasion a copy of the contract, with the word "river" underlined wherever it occurred.
 + for that matter,
 - as a result, || Không cấm không phải hệ quả của không bắt buộc.
 - in contrast, || Hai câu cùng cấu trúc "Nothing in...", cùng nói hợp đồng im lặng: không phải đối lập giữa hai nội dung hợp đồng.

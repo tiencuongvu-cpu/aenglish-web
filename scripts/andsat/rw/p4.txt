@@ -15,21 +15,23 @@ Q Which choice best describes the main purpose of the text?
 - To explain why a student is unable to see the page that he is asked to read || Lý do kính là cái cớ.
 E Cậu bé không biết đọc nên lấy cớ. Thầy nhận ra (không có vết kính) mà vẫn giữ thể diện cho cậu.
 #TSP H
-P Popular histories of the potato describe its arrival in Europe as a triumph of common sense: a cheap, filling food was offered to hungry people, and they ate it. **The people in question did nothing of the kind.** For the better part of two centuries, farmers in many regions fed the plant to pigs, blamed it for disease, or refused to touch it. What changed their minds was seldom an argument. It was war, since soldiers who burned or stole a field of grain rarely troubled to dig.
+P Popular histories of the potato describe its arrival in Europe as a triumph of common sense: a cheap, filling food was offered to hungry people, and they ate it. Such accounts flatter the teller, who would of course have eaten it too. **The people in question did nothing of the kind.** For the better part of two centuries, farmers in many regions fed the plant to pigs, blamed it for disease, or refused to touch it. What changed their minds was seldom an argument. It was war, since soldiers who burned or stole a field of grain rarely troubled to dig.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It rejects the account just given and prepares for a different one.
 - It adds a detail that makes the account just given more convincing. || "Did nothing of the kind" là phủ định.
 - It identifies the group of people who wrote popular histories of the potato. || "The people in question" là người ăn, không phải người viết sử.
-- It explains why soldiers seldom dug up the potatoes that farmers had planted. || Lý do này ở câu cuối.
+- It concedes a point to popular histories before the text defends them on other grounds. || Đoạn không bênh vực câu chuyện quen thuộc ở chỗ nào.
 E Câu đầu kể câu chuyện quen thuộc; câu in đậm bác bỏ; phần sau đưa lý do thật là chiến tranh.
+K Câu ngắn ngay sau một câu chuyện "ai cũng biết": hỏi nó đồng ý hay phản đối. "Nothing of the kind" là phản đối, và phần sau phải đưa ra câu chuyện khác.
 #TSP H
-P A bridge that does not move is a bridge that will break. Steel lengthens in the heat of the afternoon and shrinks again at night; wind pushes, trucks press down, and the ground itself shifts. Engineers therefore cut gaps into the roadway and set its ends on rollers, so that a structure weighing thousands of tons can breathe by a few centimeters. Drivers feel these gaps as a small bump and sometimes complain. The bump is the sound of the bridge doing its job.
+P A bridge that does not move is a bridge that will break. Steel lengthens in the heat of the afternoon and shrinks again at night; wind pushes, trucks press down, and the ground itself shifts. Engineers therefore cut gaps into the roadway and set its ends on rollers, so that a structure weighing thousands of tons can breathe by a few centimeters. On the longest spans, the largest of these joints open and close by more than a meter in the course of a year. Drivers feel these gaps as a small bump and sometimes complain. The bump is the sound of the bridge doing its job.
 Q Which choice best describes the overall structure of the text?
 + It makes a surprising claim, explains the reason for it, and then reinterprets a familiar experience.
 - It describes a problem with bridges, lists several solutions, and then recommends the least expensive one. || Không có so sánh chi phí.
 - It presents a complaint made by drivers, investigates its cause, and then proposes a way to remove it. || Lời phàn nàn ở cuối, và không cần sửa.
-- It defines a technical term, gives several examples of it, and then notes an exception to the definition. || Không có định nghĩa thuật ngữ.
-E Câu 1 nghe ngược đời; câu 2–3 giải thích; hai câu cuối nhìn lại cú xóc quen thuộc theo nghĩa mới.
+- It states a general rule about bridges, gives several exceptions to it, and then explains why drivers seldom notice them. || Không có ngoại lệ, và tài xế có nhận ra cú xóc.
+E Câu đầu nghe ngược đời; phần giữa giải thích vì sao; hai câu cuối nhìn lại cú xóc quen thuộc theo nghĩa mới.
+K Với câu cấu trúc, đặt tên cho từng phần: nói ngược đời, giải thích, nhìn lại điều quen. Đáp án phải khớp cả ba và đúng thứ tự.
 #TSP E
 P Many visitors to the coast collect seashells without thinking about who might need them. Hermit crabs do not grow shells of their own. They live in the empty shells of sea snails and must find larger ones as they grow. On beaches where shells have become scarce, crabs have been seen living in bottle caps. Leaving a few good shells behind costs a visitor nothing and may give a crab a home.
 Q Which choice best states the main purpose of the text?
@@ -66,7 +68,7 @@ Q Which choice best describes how Text 2 relates to the claim in Text 1 that "ev
 - It has little bearing on the claim, since it concerns cities that did not plant new trees. || Mười hai thành phố đều có trồng cây.
 E Cây không được tưới thì chết; "món quà" phụ thuộc vào chăm sóc sau trồng.
 #CTC H
-P1 Literary historians have long taken the printed text of a play as the closest thing we have to its author's intentions. Where the early editions disagree, they argue, the scholar's task is to work out which reading the author wrote.
+P1 Literary historians have long taken the printed text of a play as the closest thing we have to its author's intentions. Where the early editions disagree, they argue, the scholar's task is to work out which reading the author wrote and to set the others aside as the blunders of actors and printers.
 P2 In the theater of the period, a script was a proposal. Actors cut speeches that bored audiences, added jokes that pleased them, and returned the altered pages to the author, who often revised again. An edition that differs from another may record not a printer's error but a different Tuesday.
 Q Based on the texts, the author of Text 2 would most likely say that the task described in Text 1
 + rests on the doubtful assumption that a play had a single correct version.
@@ -74,8 +76,9 @@ Q Based on the texts, the author of Text 2 would most likely say that the task d
 - should be carried out by actors rather than by historians of literature. || Đi quá xa.
 - has been completed for most of the plays that were printed in the period. || Không có thông tin.
 E Text 1 tìm "bản tác giả viết". Text 2: kịch bản thay đổi liên tục, tác giả cũng sửa lại, nên không có một bản duy nhất đúng.
+K Hỏi: nhiệm vụ ở Text 1 chỉ có nghĩa nếu điều gì đúng? Phải có MỘT bản gốc. Text 2 phá đúng điều đó.
 #CTC H
-P1 When the lake's perch grew smaller over several decades, biologists blamed a shortage of food. Fewer insects were hatching along the shore, and a hungry fish, they reasoned, is a small fish.
+P1 When the lake's perch grew smaller over several decades, biologists blamed a shortage of food. Fewer insects were hatching along the shore, and a hungry fish, they reasoned, is a small fish. The decline in insects was real, and it has been well documented.
 P2 Fishing nets let small fish slip through. Where nets are used heavily for many years, fish that mature early and stay small leave more young behind than fish that grow large, and the whole population shrinks in size. Perch from such lakes stay small even when they are raised in tanks with unlimited food.
 Q Which choice best describes how the information in Text 2 could be used to challenge the biologists' explanation in Text 1?
 + It indicates that small size in perch can be an inherited result of fishing rather than a direct effect of hunger.
@@ -83,6 +86,7 @@ Q Which choice best describes how the information in Text 2 could be used to cha
 - It indicates that fishing nets catch the insects that perch would otherwise have been able to feed on. || Không có trong bài.
 - It indicates that perch raised in tanks grow larger than perch that live in lakes where nets are used. || Ngược: chúng vẫn nhỏ.
 E Cho ăn không giới hạn mà vẫn nhỏ: do di truyền qua chọn lọc của lưới, không phải do đói.
+K Câu quyết định là câu cuối Text 2: cho ăn thoải mái mà vẫn nhỏ. Nó tách "đói" khỏi "nhỏ".
 #CTC E
 P1 Reading on paper is best for learning. In several studies, students who read a chapter on paper answered more questions correctly than students who read it on a screen.
 P2 Students often read faster on screens and notice less. But when teachers asked students to stop after each page and write one sentence about it, those who read on screens did just as well as those who read on paper.
@@ -119,13 +123,14 @@ Q Which choice best states the main idea of the text?
 - Operators who worked during wartime tried to hide their identities from enemy listeners. || Không nói họ che giấu.
 E Mọi ví dụ (nhận ra nhau, biết ốm mệt, yêu, theo dõi quân địch) đều cho thấy nhịp gõ mang thông tin riêng.
 #CID H
-P The following text is adapted from an essay. We praise the first person to reach a summit and forget the one who, a week earlier, stood fifty meters below it, looked at the sky, and went down. The second decision is the harder. Anyone can want to go up. To turn around within sight of the thing you came for, with no one to blame and nothing to show, requires a person to value her judgment more than her story.
+P The following text is adapted from an essay. We praise the first person to reach a summit and forget the one who, a week earlier, stood fifty meters below it, looked at the sky, and went down. There is no photograph of that moment and no flag to mark it. The second decision is the harder. Anyone can want to go up. To turn around within sight of the thing you came for, with no one to blame and nothing to show, requires a person to value her judgment more than her story.
 Q Based on the text, why does the author consider turning back to be difficult?
 + It means giving up a chance for a story of success in order to trust one's own judgment.
 - It means going down a mountain in weather that is worse than it was on the way up. || Thời tiết chỉ là chi tiết.
 - It means admitting to other climbers that one has made a mistake in planning the climb. || "No one to blame" không phải thừa nhận lỗi kế hoạch.
 - It means allowing someone else to be the first person to reach the summit of a mountain. || Không phải trọng tâm.
 E "Value her judgment more than her story": phải coi phán đoán quan trọng hơn câu chuyện để kể.
+K Câu hỏi "why difficult": lý do nằm sau chữ requires. "Her story" là câu chuyện thành công để kể.
 #CID H
 P Ecologists use the term "shifting baseline" for a problem of memory. Each generation of researchers, asked what a healthy sea looks like, describes the one it knew when it began to work. The next generation begins with fewer fish, takes that number as normal, and measures its losses from there. No one in the chain is careless or dishonest, and every one of the reports is accurate. It is only when old menus, diaries, and photographs of docks are laid side by side that the size of what has gone becomes visible.
 Q Which choice best states the main idea of the text?
@@ -134,6 +139,7 @@ Q Which choice best states the main idea of the text?
 - Old menus and diaries give more accurate counts of fish than researchers' reports do. || Chúng giúp nhìn dài hạn, không nói chính xác hơn.
 - The number of fish in the sea falls fastest when researchers fail to agree on what is normal. || Nhầm nhân quả.
 E Từng báo cáo đúng, nhưng mốc so sánh cứ trượt đi, nên mất mát tổng cộng bị che khuất.
+K "No one is careless... every report is accurate. It is only when...": từng phần đúng mà cả chuỗi vẫn che mất sự thật. Ý chính phải giữ cả hai vế.
 #CID E
 P Every winter, the town of Harbin, in northeastern China, builds a city out of ice. Workers cut thick blocks from the frozen river and stack them into towers, bridges, and slides. Lights placed inside the blocks make the buildings glow at night. By March, the warm weather has begun to melt them, and the ice city disappears.
 Q According to the text, where does the ice for the buildings come from?
@@ -225,13 +231,14 @@ R 0|6.4|6.1
 R 5|5.0|5.9
 R 10|1.8|5.3
 R 15|0.3|2.6
-P Agronomists advising farmers near a river must weigh the cost of a new flood-tolerant variety, S, against that of the traditional variety, K. They conclude that S is worth its higher price only on land that floods for more than a few days. Which statement best uses the table to support this conclusion?
+P Agronomists advising farmers near a river must weigh the cost of a new flood-tolerant variety, S, against that of the traditional variety, K. They conclude that S is worth its higher price only on land that floods for more than a few days. Seed for S costs nearly twice as much.
 Q Which choice best describes data from the table that support the agronomists' conclusion?
 + With no flooding K yields slightly more than S (6.4 versus 6.1), but after ten days under water S yields 5.3 and K only 1.8.
 - After fifteen days under water, S yields 2.6 tons per hectare, less than half of the 6.1 tons that it yields without any flooding. || Cho thấy S cũng giảm, không so với K.
 - S yields more than K after five, ten, and fifteen days under water, and the difference is always at least two tons per hectare. || Sai: ngày thứ 5 chỉ chênh 0,9.
 - Without flooding, both varieties yield more than six tons per hectare, so farmers on dry land may plant whichever one they prefer. || Chỉ nửa đầu của kết luận.
 E Kết luận có hai nửa: đất không ngập thì không đáng (K nhỉnh hơn), ngập lâu thì đáng (5,3 so với 1,8).
+K Kết luận có chữ only, nên có hai nửa: ngập lâu thì đáng, không ngập thì không đáng. Cần số cho cả hai.
 #COQ H
 T Commuters' Main Reason for Choosing a Route (percent)
 R Reason|Drivers|Cyclists|Walkers
@@ -239,13 +246,14 @@ R Shortest time|68|31|44
 R Safety|9|47|21
 R Pleasant surroundings|7|15|28
 R Other|16|7|7
-P Traffic apps usually offer every traveler the route that takes the least time. City planners designing a network of routes want to know whether one principle can serve everyone. The survey suggests that it cannot: ______
+P Traffic apps usually offer every traveler the route that takes the least time. Speed, the makers of such apps assume, is what everyone wants. City planners designing a network of routes want to know whether one principle can serve everyone. The survey suggests that it cannot: ______
 Q Which choice most effectively uses data from the table to complete the statement?
 + most drivers (68%) choose a route for speed, whereas cyclists more often choose one for safety (47%) than for speed (31%).
 - drivers (68%) and walkers (44%) both name the shortest time more often than they name any other reason for choosing a route. || Cho thấy điểm chung.
 - walkers name pleasant surroundings (28%) more often than cyclists do (15%), though both groups also care about safety. || Có khác, nhưng không phải lý do hàng đầu; yếu hơn nhiều.
 - only 9% of drivers name safety as their main reason, while 16% of drivers name reasons that the survey did not list. || Chỉ nói một nhóm.
 E "Một nguyên tắc không phục vụ được tất cả": lý do hàng đầu của hai nhóm phải KHÁC nhau.
+K "It cannot serve everyone": tìm hai nhóm có lý do ĐỨNG ĐẦU khác nhau, không chỉ khác vài phần trăm.
 #COQ E
 T Books Borrowed in One Week
 R Day|Children's books|Adult books
@@ -280,13 +288,15 @@ P An economist studying two neighboring towns found that the one with more docto
 - residents there became sick more often after visiting a doctor. || Mẫu ngẫu nhiên cho thấy mức bệnh như nhau.
 - the traveling nurses overlooked illnesses in the second town. || Họ khám cả hai nơi như nhau, không có lý do nghi ngờ.
 E Bệnh thật bằng nhau, hồ sơ khác nhau: nhiều bác sĩ hơn thì ghi nhận nhiều hơn.
+K Hai con số: hồ sơ (khác nhau) và khám ngẫu nhiên (bằng nhau). Bệnh thật bằng nhau, nên cái khác là việc GHI bệnh.
 #INF H
 P The painter's early landscapes are signed in the lower right corner. After 1880 her signature moves to the lower left, and the brushstrokes, which had slanted from upper right to lower left, begin to slant the other way. Her letters from these years mention no change in technique, though they do complain of a fall from a horse and of the clumsiness of "my new apprentice," a joke whose meaning her friends seem to have understood. Taken together, the evidence suggests that after 1880 the painter ______
 + worked with her other hand.
 - allowed an apprentice to finish her paintings. || Bẫy: "apprentice" là câu đùa về bàn tay kia, và chữ ký vẫn của bà.
 - gave up painting landscapes for portraits. || Không có thông tin.
-- wanted her new paintings to look like someone else's. || Không có động cơ nào được nhắc.
+- had grown dissatisfied with her earlier style. || Thư không nhắc đổi kỹ thuật, và điều này không giải thích cú ngã ngựa hay "my new apprentice".
 E Ngã ngựa + nét cọ đổi hướng + chữ ký đổi góc + "người học việc mới" vụng về: bà đổi tay vẽ.
+K Đừng tin nghĩa đen của "my new apprentice": bài nói đó là a joke. Tìm một điều giải thích được cả bốn manh mối.
 #INF E
 P Woodpeckers hit trees with their beaks thousands of times a day. Scientists once thought that a woodpecker's skull must be soft enough to absorb the shock. New video shows that the skull hardly gives way at all; it moves as stiffly as the head of a hammer. A stiff skull means that less energy is lost and more goes into the wood. This suggests that the woodpecker's skull is suited to ______
 + striking the tree with as much force as possible.
@@ -324,24 +334,28 @@ N Group A practiced for 60 minutes in one session each day.
 N Group B practiced in three 20-minute sessions each day.
 N Judges who did not know the groups rated Group B's playing higher.
 N Students in Group A reported feeling more confident.
+N Both groups played the same two pieces for the judges.
 Q The student wants to point out a discrepancy between how students felt and how they performed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Students who practiced in one long session reported more confidence, yet judges gave higher ratings to those who divided their practice.
 - Students who practiced in three short sessions each day were rated higher than students who practiced in one long session each day. || Thiếu cảm nhận.
 - Judges who did not know which group each student belonged to rated the playing of two groups that had practiced for the same total time. || Không nêu kết quả.
 - Students in both groups practiced for sixty minutes each day, but only one group divided the time into sessions of twenty minutes. || Chỉ nêu thiết kế nghiên cứu.
 E Mâu thuẫn giữa cảm thấy (nhóm A tự tin hơn) và làm được (nhóm B điểm cao hơn).
+K Discrepancy = hai điều không khớp: cảm thấy và làm được. Phải có cả confidence lẫn ratings.
 #SYN H
 N Architect Minette de Silva was born in Sri Lanka in 1918.
 N In the 1950s she designed public housing in the city of Kandy.
 N Before designing it, she asked future residents about their habits and needs.
 N She included spaces for traditional crafts.
 N Asking residents was unusual for architects at the time.
+N De Silva was the first Sri Lankan woman to become an associate of the Royal Institute of British Architects.
 Q The student wants to emphasize what was distinctive about de Silva's approach to housing. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + At a time when architects rarely did so, Minette de Silva asked future residents about their habits and needs before designing their housing.
-- Minette de Silva, an architect who was born in Sri Lanka in 1918, designed public housing in the city of Kandy during the 1950s. || Tiểu sử.
-- The public housing that Minette de Silva designed in the 1950s was located in Kandy, a city in Sri Lanka, where crafts were traditional. || Vị trí, không phải cách làm.
+- Minette de Silva, the first Sri Lankan woman to become an associate of the Royal Institute of British Architects, designed housing in Kandy. || Nét riêng của con người bà, không phải của cách làm nhà ở.
+- The public housing that Minette de Silva designed in Kandy in the 1950s included spaces in which residents could practice traditional crafts. || Một nét hay, nhưng ghi chú không nói điều đó hiếm.
 - Architects in the 1950s, including Minette de Silva, designed public housing that was meant to meet the habits and needs of its residents. || Gộp bà với số đông, mất nét riêng.
 E "Distinctive" cần cả việc bà làm VÀ việc đó hiếm vào thời ấy.
+K "Distinctive about her approach": phải là cách làm, và phải nói rõ người khác KHÔNG làm vậy.
 #SYN E
 N The baobab is a tree that grows in Africa.
 N Its trunk can store thousands of liters of water.

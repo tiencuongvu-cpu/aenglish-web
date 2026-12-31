@@ -1,0 +1,35 @@
+#FSS E
+P Working from a single jawbone and a handful of teeth, the paleontologist ______ the animal's size, its diet, and even the climate in which it had lived.
++ estimated
+- estimating || Mệnh đề chính chưa có động từ chia.
+- to estimate || To V không làm động từ chính.
+- having estimated || Phân từ không làm động từ chính.
+E "Working from..." là cụm phân từ mở đầu, không phải động từ chính. Câu cần: the paleontologist estimated.
+#FSS M
+P The desert tortoise survives long droughts by storing water in its bladder, ______ as much as forty percent of its body weight in fluid.
++ carrying
+- carries || Comma splice kiểu ẩn: "survives..., carries..." là hai động từ chia không có liên từ.
+- it carries || Thêm chủ ngữ thì thành hai câu nối bằng dấu phẩy.
+- carried || Quá khứ, và vẫn thiếu liên từ.
+E Câu đã có động từ chính "survives". Phần bổ sung sau dấu phẩy dùng V-ing.
+#FSS H
+P The treaty, drafted in haste by diplomats who had not slept in two days and signed before a complete translation could be prepared, ______ a phrase that each side would later interpret to its own advantage.
++ contained
+- containing || "Drafted" và "signed" là quá khứ phân từ, không phải động từ chính. Câu vẫn thiếu động từ.
+- and contained || "And" cần một động từ chính ở phía trước để nối; ở đây không có.
+- which contained || Đẩy phần còn lại vào mệnh đề phụ, "The treaty" mất động từ.
+E Lõi câu: The treaty contained a phrase. Bẫy: drafted, signed trông như động từ quá khứ.
+#FSS M
+P To ______ how sound travels through ice, the researchers lowered microphones into holes drilled at ten-meter intervals across the frozen lake.
++ determine
+- determining || Sau "To" chỉ mục đích là động từ nguyên thể.
+- determined || Không dùng quá khứ sau "to" chỉ mục đích.
+- have determined || Diễn tả việc đã xong, trong khi đây là mục đích của việc làm.
+E To + V nguyên thể ở đầu câu = để làm gì.
+#FSS H
+P Among the first to recognize the value of the weavers' account books was the historian Lena Aho, ______ them in the attic of a parish hall in 1951 and spent the next decade deciphering the abbreviations.
++ who found
+- found || Hai động từ chia "was" và "found" không có từ nối.
+- finding || Song song hỏng: "finding ... and spent".
+- she found || Comma splice.
+E "and spent" đòi một động từ quá khứ song song phía trước, và cần từ nối vào câu chính: who found ... and spent.

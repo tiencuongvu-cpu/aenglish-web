@@ -1,0 +1,42 @@
+#FSS E
+P The number of languages spoken in the city's public schools ______ grown from forty to more than one hundred since the 1980s.
++ has
+- have || "The number of" luôn số ít, dù danh từ theo sau là số nhiều.
+- are || Sai số, và "are grown" sai nghĩa.
+- having || Không phải động từ chia.
+E The NUMBER has grown. So sánh: A number of languages HAVE disappeared.
+#FSS M
+P Neither the original manuscript nor the two copies made by the author's sister ______ the final chapter that readers know today.
++ contain
+- contains || Neither... nor: động từ theo chủ ngữ gần hơn, là "the two copies".
+- containing || Câu mất động từ chính.
+- has contained || Số ít, không khớp "copies".
+E Với either... or và neither... nor, động từ theo phần đứng gần nó: copies contain.
+#FSS M
+P Each of the instruments that the ensemble uses on tour ______ rebuilt from parts of older ones.
++ has been
+- have been || Chủ ngữ là "Each", không phải "instruments".
+- are || Số nhiều.
+- were || Số nhiều.
+E Each, every, either, neither, one of...: số ít.
+#FSS H
+P The curator, together with four conservators and a specialist in Tang dynasty textiles, ______ to unroll the banner next spring, provided that humidity can be controlled.
++ plans
+- plan || "Together with" chỉ là phần đi kèm, không cộng thêm chủ ngữ như "and".
+- planning || Mất động từ chính.
+- have planned || Số nhiều.
+E Gạch phần chen: The curator plans. Tương tự: along with, as well as, in addition to, accompanied by.
+#FSS H
+P She is one of the few choreographers who ______ their dances by writing them out as musical scores before a single dancer enters the studio.
++ develop
+- develops || Who thay cho "choreographers", không phải "one". Đại từ "their" xác nhận điều đó.
+- is developing || Số ít.
+- has developed || Số ít.
+E One of the X who + động từ số nhiều. Trong X đó ai cũng làm vậy, và cô ấy là một người trong số họ.
+#FSS H
+P Not only the shape of the leaves but also the arrangement of the veins within them ______ to botanists trying to tell the two species apart.
++ matters
+- matter || Danh từ gần động từ là "veins, them" nhưng chủ ngữ là "the arrangement".
+- mattering || Không phải động từ chia.
+- have mattered || Số nhiều.
+E Not only A but also B: theo B. B = the arrangement (số ít).

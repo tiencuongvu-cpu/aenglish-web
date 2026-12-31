@@ -3,7 +3,7 @@
    Used by ADSAT (index.html) and by Aenglish (src/app/layout.tsx). In a normal browser tab links work as before. */
 (() => {
   const me = document.currentScript.src, LIB = new URL('../vendor/pdfjs/', me).href;
-  const vi = document.documentElement.lang === 'vi', L = (v, e) => vi ? v : e;
+  let vi = document.documentElement.lang === 'vi'; const L = (v, e) => vi ? v : e;
   const app = () => navigator.standalone === true || matchMedia('(display-mode: standalone)').matches || /[?&]fileview=1/.test(location.search);
   const isFile = (a, u) => u.protocol !== 'blob:' && u.origin === location.origin && !/\.apk$/i.test(u.pathname) &&
     (a.hasAttribute('download') || /\.(pdf|docx?|pptx?|xlsx?|csv|zip)$/i.test(u.pathname) || /\/(file|cv|csv|export)(\/|$)/.test(u.pathname) || /^\/downloads\/./.test(u.pathname) || /^\/course\/[^/]+\/book$/.test(u.pathname));
@@ -15,7 +15,7 @@
 .fv .fv-save{background:#ffc83d}.fv-t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:center}
 .fv-b{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:10px 0 90px}.fv-p{position:relative;margin:0 auto 10px;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.25)}.fv-p canvas{display:block;width:100%;height:100%}.fv-p a{position:absolute}
 .fv-m{max-width:26rem;margin:18vh auto 0;padding:0 20px;text-align:center;font-weight:500}.fv-m b{display:block;font-size:20px;margin-bottom:8px}.fv-m progress{width:100%;margin-top:14px}
-.fv-f{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 12px);display:flex;gap:6px;align-items:center;background:#fff;border:2px solid #121117;border-radius:16px;padding:5px}.fv-f input{width:4.2em;min-height:44px;font:inherit;text-align:center;border:2px solid #c9c9d2;border-radius:10px}.fv-f[hidden]{display:none}.fv-f button{padding:0;width:44px}`;
+.fv-f{position:absolute;white-space:nowrap;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 12px);display:flex;gap:6px;align-items:center;background:#fff;border:2px solid #121117;border-radius:16px;padding:5px}.fv-f input{width:4.2em;min-height:44px;font:inherit;text-align:center;border:2px solid #c9c9d2;border-radius:10px}.fv-f[hidden]{display:none}.fv-f button{padding:0;width:44px}`;
 
   const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
   function shut() { if (!box) return; stop.abort(); box.remove(); box = null; document.documentElement.style.overflow = ''; }
@@ -96,7 +96,7 @@
   document.addEventListener('click', e => {
     const a = e.target.closest && e.target.closest('a[href]'); if (!a || a.dataset.fv === 'off' || e.defaultPrevented || !app()) return;
     let u; try { u = new URL(a.href); } catch { return; } if (!isFile(a, u)) return;
-    e.preventDefault(); e.stopPropagation(); open(a.href, a.getAttribute('download'));
+    vi = a.closest('[lang]').lang === 'vi'; e.preventDefault(); e.stopPropagation(); open(a.href, a.getAttribute('download'));
   }, true);
   /* For files a page makes itself: openFile(blob, name) is true when the viewer took it. */
   window.openFile = (href, name) => app() ? (open(href, name), true) : false;

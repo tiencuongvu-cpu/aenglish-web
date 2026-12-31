@@ -1,0 +1,217 @@
+#WIC E
+P Permafrost, the frozen ground of the far north, is full of old plants that have never decayed. Farther south, dead leaves disappear within a year or two because tiny living things in the soil break them down. In frozen ground, such creatures cannot work. Leaves that fell there thirty thousand years ago are still ______, and some can even be recognized as belonging to a particular kind of willow.
++ intact
+- alive || Sống: lá đã rụng ba mươi nghìn năm trước, chỉ là chưa phân hủy.
+- valuable || Có giá trị: đoạn không nói về giá trị.
+- scarce || Hiếm: đoạn nói đất băng "full of old plants".
+E "Never decayed" và "can even be recognized": lá còn nguyên vẹn, intact.
+#WIC E
+P When the painter was asked to teach at the academy, she accepted on one condition. She would not give marks. Marks, she said, made students paint to please their teachers. The academy was unhappy with her demand, but it wanted her badly, and in the end it ______. For twenty years, hers was the only class in the building without them.
++ agreed
+- refused || Từ chối: nếu vậy thì lớp bà đã phải chấm điểm.
+- apologized || Xin lỗi: không có lỗi nào để xin.
+- complained || Phàn nàn: học viện có không vui, nhưng "in the end" cho biết quyết định cuối cùng.
+E Lớp bà suốt hai mươi năm không có điểm: học viện đã chấp nhận, agreed.
+#WIC M
+P Sailors in the 1700s believed that a barrel of oil poured on a rough sea would calm the waves. Benjamin Franklin, who had heard the story, decided to test it on a pond in London. He expected little to happen. To his surprise, a single teaspoon of oil spread across the water at once and made half an acre of it as ______ as a mirror.
++ smooth
+- bright || Sáng: gương sáng thật, nhưng câu chuyện là về việc làm lặng sóng.
+- deep || Sâu: dầu không làm đổi độ sâu.
+- fragile || Dễ vỡ: gương dễ vỡ nhưng mặt nước thì không.
+E Thí nghiệm kiểm tra dầu có làm lặng sóng không; "as ___ as a mirror" là phẳng lặng: smooth.
+#WIC M
+P The tailorbird makes its nest inside a living leaf. With its beak, the bird pierces a row of holes along both edges, and then it pulls threads of spider silk or cotton through them until the edges meet. The work requires ______: if a hole is made too close to the edge, the leaf tears, and the bird must begin again with another.
++ precision
+- strength || Sức mạnh: chỗ khó là đục lỗ đúng vị trí, không phải dùng lực.
+- company || Bạn đồng hành: chỉ có một con chim làm.
+- imagination || Trí tưởng tượng: chim lặp lại một cách làm, không sáng tạo.
+E Phần sau hai chấm: đục lệch một chút là rách, tức là cần chính xác: precision.
+#WIC M
+P The two brothers told the reporter very different stories about how their restaurant began. The older said that it had been planned for years; the younger said that it had begun with a wrong telephone number. The reporter found that she could not ______ the two accounts, and in the end she printed both, side by side, and let her readers choose.
++ reconcile
+- remember || Nhớ: bà in được cả hai thì hẳn vẫn nhớ.
+- publish || Đăng: bà đã đăng cả hai.
+- distinguish || Phân biệt: hai câu chuyện "very different", phân biệt được dễ dàng.
+E Hai chuyện quá khác nhau, không thể làm cho khớp: reconcile.
+#TSP M
+P The following text is from O. Henry's 1905 short story "The Gift of the Magi." One dollar and eighty-seven cents. That was all. And sixty cents of it was in pennies. Pennies saved one and two at a time by bulldozing the grocer and the vegetable man and the butcher until one's cheeks burned with the silent imputation of parsimony that such close dealing implied. Three times Della counted it. One dollar and eighty-seven cents. And the next day would be Christmas.
+Q Which choice best states the main purpose of the text?
++ To show how little money Della has managed to save and how much it matters to her
+- To suggest that Della has been treated unfairly by the shops from which she buys food || Chính cô mặc cả gắt với họ tới mức đỏ mặt.
+- To explain how Della came to earn the money that she plans to spend on Christmas || Tiền do dành dụm từng xu, không phải kiếm được.
+- To describe the gifts that Della hopes to receive from her family on the next day || Đoạn không nhắc tới món quà nào.
+E Số tiền ít ỏi được nhắc hai lần, cô đếm ba lần, và mai là Giáng sinh: ít mà rất quan trọng với cô.
+#TSP M
+P For years, people who lost a hand were given a hook or a stiff wooden hand. Engineers then built hands with motors, and they worked well in tests, but many patients put them away in a drawer. **Asked why, the patients said that they could not feel what they were holding.** They had to watch the hand constantly to avoid crushing a cup or dropping an egg. The newest hands press lightly on the skin of the arm when the fingers touch something, and patients wear them all day.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It gives the reason for a problem that later designs have addressed.
+- It gives an example of a task that patients can perform with a motorized hand. || Câu nói điều họ KHÔNG làm được.
+- It explains why hooks and wooden hands were replaced by hands with motors. || Câu nói về nhược điểm của tay có mô tơ, không phải của móc sắt.
+- It describes a test in which the first hands with motors were found to work well. || Kết quả thử tốt nằm ở câu trước.
+E Vấn đề: bệnh nhân bỏ tay giả vào ngăn kéo. Câu in đậm nêu lý do; câu cuối nêu mẫu mới giải quyết nó.
+#CTC M
+P1 A team of historians has shown that the fishing village was founded in 1652. The oldest document that mentions it, a letter from a priest, bears that date, and no earlier record of the village has been found in any archive.
+P2 Records tell us when someone first wrote about a place, not when people first lived there. In the village described by the historians, divers have now found the remains of a wooden pier. The wood was cut in the 1580s.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1?
++ By arguing that the village is probably older than the letter that mentions it
+- By suggesting that the letter from the priest was written later than its date || Text 2 không nghi ngờ ngày của lá thư.
+- By agreeing that the village was founded in 1652 but not that it was a fishing village || Text 2 đưa chứng cứ có người ở trước 1652.
+- By claiming that the pier was built by people who lived in another village nearby || Text 2 không nói vậy; điều đó còn làm yếu lý lẽ của chính nó.
+E "When someone first wrote... not when people first lived there" cộng gỗ chặt từ những năm 1580: làng có trước lá thư.
+#CID M
+P The following text is from Louisa May Alcott's 1868 novel Little Women. The four March sisters are at home in December. "Christmas won't be Christmas without any presents," grumbled Jo, lying on the rug. "It's so dreadful to be poor!" sighed Meg, looking down at her old dress. "I don't think it's fair for some girls to have plenty of pretty things, and other girls nothing at all," added little Amy, with an injured sniff. "We've got Father and Mother, and each other," said Beth contentedly from her corner.
+Q Based on the text, how does Beth differ from her sisters?
++ She is satisfied with what the family has.
+- She expects to receive a present at Christmas. || Không chị em nào mong có quà.
+- She has more pretty things than the others have. || Câu của Amy nói về các cô gái khác, không phải Beth.
+- She is unaware that the family has little money. || Đoạn không nói cô không biết; cô chỉ thấy mình vẫn đủ.
+E Ba chị em phàn nàn; Beth nói "contentedly" rằng họ có cha mẹ và có nhau.
+#CID M
+P Snow is often thought of as cold, but to many small animals it is a blanket. A deep layer of it traps the heat of the ground, and beneath it the temperature stays near freezing even when the air above is forty degrees colder. Mice spend the winter there in long tunnels, eating seeds and grass. The danger comes in years with little snow. Then the ground freezes hard, and far fewer mice are alive in spring than after a winter of storms.
+Q Which choice best states the main idea of the text?
++ Deep snow helps small animals to survive the winter by keeping the ground beneath it warmer than the air.
+- Small animals survive the winter by digging tunnels in the snow in which they store seeds and grass. || Đoạn nói chúng ăn hạt và cỏ, không nói cất trữ; và bỏ mất vai trò giữ ấm.
+- Winters with many storms are dangerous to mice because snow covers the seeds and grass that they eat. || Ngược lại: mùa đông nhiều bão tuyết thì chuột sống nhiều hơn.
+- The ground beneath the snow is warm enough for small animals to grow and raise their young all winter. || Đoạn không nói tới việc sinh sản, và nhiệt độ chỉ gần mức đóng băng.
+E Tuyết là "blanket": giữ hơi đất; năm ít tuyết chuột chết nhiều. Cả hai chi tiết nâng đỡ một ý.
+#COT M
+P Psychologist Kerem Aksoy argues that people remember a story better when they are interrupted before its end, because an unfinished story stays active in the mind.
+Q Which finding, if true, would most directly support Aksoy's argument?
++ Volunteers who were stopped before the last page recalled more details of the story a day later than volunteers who finished it.
+- Volunteers who were stopped before the last page asked the researchers more questions about the story than volunteers who finished it. || Cho thấy sự tò mò, chưa cho thấy nhớ tốt hơn.
+- Volunteers who finished the story said that they had enjoyed it more than volunteers who were stopped before the last page. || Nói về sự thích thú, không về trí nhớ.
+- Volunteers who read the story twice recalled more of its details a day later than volunteers who read it only once. || Nói về việc đọc lại, không về việc bị ngắt.
+E Cần so sánh trí nhớ giữa nhóm bị ngắt và nhóm đọc hết: nhóm bị ngắt nhớ nhiều hơn.
+#COT M
+P Emily Dickinson's poem beginning "'Hope' is the thing with feathers" was written around 1861 and compares hope to a bird. A student claims that the poem presents hope as something that asks nothing in return for the comfort it gives.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Yet – never – in Extremity, / It asked a crumb – of me."
+- "That perches in the soul – / And sings the tune without the words" || Hy vọng ở trong tâm hồn và hát, chưa nói tới việc đòi hỏi.
+- "And sore must be the storm – / That could abash the little Bird" || Nói hy vọng khó bị dập tắt.
+- "I've heard it in the chillest land – / And on the strangest Sea" || Nói hy vọng có ở khắp nơi.
+E "Never... asked a crumb of me": chưa bao giờ xin một mẩu bánh nào, tức là không đòi trả công.
+#COQ M
+G line
+T Number of Visitors to a Botanical Garden (in thousands)
+R Month|2023|2024
+R April|12|13
+R May|20|21
+R June|24|38
+R July|22|35
+P A botanical garden began to stay open until ten o'clock at night in June of 2024. The director believes that the new hours brought in more visitors. She points out that before the change, the number of visitors in 2024 was nearly the same as in the year before. After the change, however, ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ it was much higher, rising to 38,000 in June, compared with 24,000 in June of 2023.
+- it was only slightly higher, with 21,000 visitors in May, compared with 20,000 in May of 2023. || Tháng 5 là TRƯỚC khi đổi giờ.
+- it fell from 38,000 in June to 35,000 in July, just as it had fallen between June and July of 2023. || Số đúng, nhưng không cho thấy giờ mới có tác dụng.
+- it was much higher, rising to 38,000 in June, compared with 13,000 in April of 2024. || So tháng 4 với tháng 6 cùng năm: năm 2023 cũng tăng theo mùa, nên không phải bằng chứng cho giờ mới.
+E Phải so cùng tháng của hai năm, sau khi đổi: tháng 6, 38 so với 24.
+#INF M
+P In the 1600s, tulips with striped petals were the most expensive flowers in Europe. A grower could not produce them at will: a plain bulb might suddenly give striped flowers one spring, and no one knew why. The bulbs of striped tulips were also small and weak, and in time they died out. Scientists learned in the 1920s that the stripes were caused by a virus that insects carried from plant to plant. The weakness of the striped tulips was therefore ______
+Q Which choice most logically completes the text?
++ a result of the same disease that made them beautiful.
+- a sign that growers had watered them more than plain ones. || Đoạn không nói tới cách tưới.
+- the reason that insects preferred them to plain tulips. || Đoạn không nói côn trùng thích loại nào hơn.
+- something that growers could have cured by selling fewer bulbs. || Bán ít đi không chữa được bệnh do virus.
+E Một nguyên nhân (virus) gây ra cả sọc đẹp lẫn củ yếu.
+#INF M
+P A teacher wondered whether her students learned more from the textbook or from the videos that she had made. She let each student choose. At the end of the month, the students who had chosen the videos earned lower scores, and she concluded that the videos were not very good. A colleague asked to see the students' scores from the month before. The students who had chosen the videos, it turned out, had been behind the others from the start. The videos, then, ______
+Q Which choice most logically completes the text?
++ may not have been the cause of the lower scores.
+- had helped the students more than the textbook had. || Chưa đủ dữ liệu để nói video tốt hơn.
+- were chosen by students who had already read the textbook. || Đoạn không có chi tiết này.
+- would have been better if the students had helped to make them. || Không liên quan tới bằng chứng.
+E Nhóm chọn video vốn đã kém hơn từ trước: điểm thấp có thể không do video.
+#BOU M
+P Dancer Katherine Dunham studied anthropology at the University of Chicago, and in 1935 she traveled to the Caribbean to learn its ______ what she saw there shaped the technique that she later taught in New York and that dancers still study today.
++ dances;
+- dances, || Hai câu đủ nối bằng phẩy: comma splice.
+- dances || Hai câu dính liền.
+- dances; that || "That what she saw there shaped..." không thành câu.
+E "What she saw there shaped the technique" là câu đủ (chủ ngữ là mệnh đề "what"): chấm phẩy.
+#BOU M
+P The stone heads of Easter Island were long believed to be only heads. In fact, most of them have ______ shoulders, arms, and carved hands lie hidden beneath the soil that has washed down from the hills over the centuries.
++ bodies:
+- bodies, || Hai câu đủ nối bằng phẩy: comma splice.
+- bodies || Hai câu dính liền.
+- bodies: with || "With shoulders, arms, and carved hands lie" không thành câu.
+E Câu đủ + hai chấm + câu đủ giải thích: thân tượng có vai, tay, bàn tay nằm dưới đất.
+#BOU M
+P Before the invention of the lawn mower in 1830, grass was cut by men with ______ sheep were also used, and on some large estates a flock was brought up to the house every evening so that guests could watch it at work.
++ scythes;
+- scythes, || Comma splice.
+- scythes || Hai câu dính liền.
+- scythes: and || Không đặt hai chấm trước "and".
+E "Grass was cut by men with scythes" và "sheep were also used" là hai câu đủ: chấm phẩy.
+#BOU M
+P Photographer Dorothea Lange was driving home in the rain in 1936 when she passed a sign that said "Pea Pickers Camp." She drove on for twenty miles. Then she turned ______ she could not have said why—and took the pictures for which she is best known.
++ back—
+- back || Phần chêm "she could not have said why" cần được tách ở cả hai đầu.
+- back, || Phía sau đóng bằng gạch ngang thì phía trước không mở bằng phẩy.
+- back; || Sau chấm phẩy, "and took the pictures" không còn nối được với "she turned".
+E Phần chêm là cả một câu, phía sau đóng bằng gạch ngang nên phía trước cũng mở bằng gạch ngang.
+#FSS M
+P The paintings that cover the walls of the small chapel, which a farmer discovered in 1952 when he moved a wardrobe, ______ now protected by glass and seen by a few hundred visitors a year.
++ are
+- is || Bị "chapel" và "wardrobe" đánh lừa; chủ ngữ là "The paintings".
+- was || Số ít.
+- being || Không phải động từ chính.
+E Chủ ngữ "The paintings", số nhiều, "now": are.
+#FSS E
+P The museum's guards know the collection better than most visitors suppose. One of them, who has worked in the same room for eighteen years, ______ that he still finds something new in the large painting by the door every week.
++ says
+- say || Chủ ngữ là "One", số ít.
+- saying || Không phải động từ chính.
+- to say || Không phải động từ chính.
+E "One of them ... says": One số ít.
+#FSS M
+P Afraid of heights since childhood, ______ She began with the lowest, a hill of three hundred meters behind her house, and seven years later she stood on the last of them in tears.
++ Ingrid Solberg decided to climb every mountain in her county.
+- Ingrid Solberg's decision was to climb every mountain in her county. || "Afraid of heights" không tả "decision".
+- every mountain in her county was climbed by Ingrid Solberg. || "Afraid of heights" sẽ tả các ngọn núi.
+- it was decided by Ingrid Solberg to climb every mountain in her county. || "It" không sợ độ cao.
+E Người sợ độ cao là Ingrid Solberg: tên cô phải đứng ngay sau phẩy.
+#TRA E
+P Many plants bend toward the light as they grow. In a dark box with a small hole in one side, a bean plant will grow straight toward the hole. ______ if the box is turned around, the plant will slowly change direction and grow toward the hole again.
++ Moreover,
+- Nevertheless, || Hai câu cùng minh họa một điều, không đối lập.
+- For this reason, || Quay hộp không phải hệ quả của câu trước.
+- Until then, || Không có mốc thời gian nào để chờ.
+E Câu sau thêm một quan sát nữa cùng chiều: Moreover.
+#TRA M
+P Letters sent across the United States in 1850 usually went by ship and took more than three weeks. In April 1860, a company called the Pony Express began to carry mail on horseback, changing riders every hundred miles or so. ______ a letter could cross the western half of the country in about ten days.
++ Now
+- Earlier, || Thư nhanh hơn là SAU khi có Pony Express.
+- Otherwise, || Nghĩa là "nếu không thì", trái với kết quả của việc phi ngựa.
+- Even so, || Câu sau là kết quả mong đợi, không phải điều trái ngược.
+E Trước: hơn ba tuần. Sau tháng 4 năm 1860: mười ngày. Now đánh dấu sự thay đổi.
+#TRA M
+P The giant armadillo weighs as much as a grown person and digs a new burrow for itself almost every other night. It uses each burrow for a short time and then moves on, leaving behind a tunnel five meters long. ______ a single armadillo provides hundreds of homes over the years for lizards, foxes, and wild pigs, which cannot dig such tunnels for themselves.
++ In this way,
+- By contrast, || Câu sau là kết quả của việc đào hang, không đối lập.
+- Until recently, || Đoạn không nói tới sự thay đổi theo thời gian.
+- For instance, || Câu sau là hệ quả chung, không phải một ví dụ.
+E Đào rồi bỏ, đào rồi bỏ: bằng cách ấy nó để lại chỗ ở cho nhiều loài khác: In this way.
+#SYN M
+N Sarah E. Goode was born into slavery in 1855.
+N She later owned a furniture store in Chicago.
+N Many of her customers lived in small apartments and had no room for a bed.
+N She designed a desk that unfolded into a bed.
+N She received a patent for it in 1885.
+Q The student wants to show how Goode's design met a need of her customers. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ For customers whose small apartments had no room for a bed, Sarah E. Goode designed a desk that could be unfolded into one.
+- Sarah E. Goode, who owned a furniture store in Chicago, received a patent in 1885 for a desk that could be unfolded into a bed. || Có thiết kế nhưng không nói nhu cầu của khách.
+- Many of the customers of Sarah E. Goode's furniture store in Chicago lived in apartments that were too small to have room for a bed. || Có nhu cầu nhưng không nói thiết kế.
+- Sarah E. Goode, who was born into slavery in 1855, became the owner of a furniture store and received a patent thirty years after her birth. || Nói về cuộc đời bà, không về nhu cầu của khách.
+E Cần nối nhu cầu (nhà chật, không có chỗ kê giường) với thiết kế (bàn mở ra thành giường).
+#SYN M
+N Ruffed grouse are birds that live in northern forests.
+N In winter they dive into deep snow to spend the night.
+N The snow keeps them warmer than the air outside.
+N It also hides them from owls.
+N Rain sometimes freezes on top of the snow and makes a hard crust that the birds cannot break.
+Q The student wants to explain why ruffed grouse spend winter nights in the snow. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ By diving into deep snow at night, ruffed grouse stay warmer than they would in the open air and are hidden from owls.
+- Ruffed grouse, which live in northern forests, dive into deep snow in winter and stay there until the night has ended. || Tả hành vi, không nêu lý do.
+- Ruffed grouse are sometimes unable to dive into the snow at night, because rain has frozen on top of it and made a hard crust. || Nói khi nào chúng KHÔNG làm được.
+- The snow in northern forests is often deep, and owls hunt there on winter nights, when the air is much colder than it is by day. || Không nhắc tới gà gô và cách chúng dùng tuyết.
+E Hai lý do trong ghi chú: ấm hơn ngoài trời và tránh được cú.

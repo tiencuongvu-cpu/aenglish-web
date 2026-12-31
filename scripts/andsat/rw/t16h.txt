@@ -1,0 +1,214 @@
+#WIC H
+P The orchestra's recordings from the 1930s are often said to be of only historical interest. The sound is thin, the strings slide from note to note, and the tempo shifts in ways that no conductor today would permit. But the composer himself was present at several of the sessions, and he wrote afterward that he had nothing to correct. If we find the playing undisciplined, it may be our own idea of discipline that is ______ and not the performances, which gave the composer exactly what he had imagined.
++ parochial
+- lenient || Dễ dãi: nếu chuẩn của ta dễ dãi thì ta đã không chê lối chơi này là thiếu kỷ luật.
+- venerable || Đáng kính, lâu đời: chuẩn ngày nay mới có, không lâu đời.
+- dispassionate || Vô tư: ngược lại, ta đang phán xét theo thói quen của mình.
+E Ta tưởng tiêu chuẩn của mình là chung, thật ra chỉ là của thời mình: hẹp trong phạm vi quen thuộc, parochial.
+#WIC X
+P Of the two brothers, it was the younger who was celebrated for his generosity. He gave in public, he gave large sums, and his name is still to be read above the doors of half the buildings in the town. The elder gave nothing, or so it was believed until his death, when it emerged that he had for forty years been paying the rents of eleven families who had never learned the name of their benefactor. The contrast is instructive. Generosity that is seen may be perfectly genuine, but it is never altogether ______.
++ disinterested
+- extravagant || Hoang phí: đoạn không chê số tiền lớn.
+- uninformed || Thiếu hiểu biết: không liên quan tới việc được nhìn thấy.
+- ungrateful || Vô ơn: người cho không phải là người cần biết ơn.
+E Cho công khai thì luôn được đáp lại bằng danh tiếng, nên không bao giờ hoàn toàn vô tư, không vụ lợi: disinterested (khác uninterested).
+#WIC H
+P The surveyor's report on the harbor was meant to settle the matter, and the council passed it from hand to hand with evident relief. It ran to ninety pages. It established the depth of the water, the strength of the currents, and the cost of stone to the nearest cent. Only when the vote was called did someone observe that the council had asked whether the harbor ought to be built, and that on this question the report was ______. Precision about everything else had concealed the omission.
++ mute
+- adamant || Kiên quyết: ngược lại, báo cáo không nói gì.
+- ambivalent || Lưỡng lự: báo cáo bỏ sót câu hỏi, không phải cân nhắc hai phía.
+- erroneous || Sai: không phải trả lời sai mà là không trả lời.
+E "The omission" (sự bỏ sót): báo cáo im lặng về câu hỏi chính: mute.
+#WIC H
+P A popular history of the canal explains its construction by the vision of one man, who is said to have seen it in a dream. The company's own archives suggest something less ______. There were four rival plans, two lawsuits, and a committee that met for eleven years; the visionary joined it in the ninth. His dream, if he had one, is first mentioned in an interview that he gave long afterward, when everyone who might have contradicted him was dead.
++ romantic
+- litigious || Hay kiện tụng: hồ sơ cho thấy có hai vụ kiện, tức NHIỀU kiện tụng hơn.
+- tedious || Tẻ nhạt: ủy ban họp mười một năm còn tẻ nhạt hơn giấc mơ.
+- plausible || Hợp lý: hồ sơ thật đáng tin hơn chuyện giấc mơ, không kém.
+E "Something less ___" so với chuyện một người mơ thấy con kênh: ít lãng mạn hơn: romantic.
+#WIC H
+P Few sentences in the treaty have been quoted more often than the one that promises the islanders "the undisturbed possession of their lands." In the language in which the islanders signed it, the word for possession is one that was used of guests, who may stay in a house as long as the host allows. The translator was fluent, and he had lived on the island for twenty years. It is therefore difficult to believe that his choice of word was ______, and several of the chiefs, on having the English text read back to them, said as much.
++ inadvertent
+- calculated || Có tính toán: đó là điều tác giả NGỜ là đúng, nên không thể "khó tin".
+- consequential || Có hệ quả lớn: rõ ràng là có, không khó tin.
+- intelligible || Dễ hiểu: vấn đề là cố ý hay không.
+E Người dịch thạo tiếng, ở đó hai mươi năm: khó tin ông chọn nhầm từ do sơ ý: inadvertent. Chú ý "difficult to believe" đã mang nghĩa phủ định.
+#TSP X
+P The following text is from Nathaniel Hawthorne's 1850 novel The Scarlet Letter. The founders of a new colony, whatever Utopia of human virtue and happiness they might originally project, have invariably recognised it among their earliest practical necessities to allot a portion of the virgin soil as a cemetery, and another portion as the site of a prison.
+Q Which choice best states the main purpose of the text?
++ To observe that even communities founded on high hopes must provide for death and wrongdoing
+- To argue that the founders of colonies care less about human virtue than they claim to at first || Câu không nghi ngờ lòng thành của họ, chỉ nói thực tế buộc phải có nghĩa địa và nhà tù.
+- To explain why new colonies seldom have enough soil for the practical needs of their founders || "Virgin soil" là đất mới; không nói tới việc thiếu đất.
+- To describe a colony whose founders succeeded in creating the ideal society that they had planned || Ngược lại: "whatever Utopia they might project" đi với sự tồn tại của nhà tù.
+E "Whatever Utopia... " (ước mơ) đối với "invariably... cemetery... prison" (thực tế): lý tưởng nào cũng phải tính tới cái chết và tội lỗi.
+#TSP X
+P It is commonly said that the invention of printing fixed the texts of books, since every copy of an edition is the same as every other. Bibliographer Ottilie Brandt has compared 80 copies of a single edition printed in 1623. No two of them agree in every line. Corrections were made while the press was running, and sheets already printed were too costly to throw away. **What printing introduced, she remarks, was not the identical copy but the expectation of it.** A reader of manuscripts knew that every copy had its errors and corrected them as she read; a reader of printed books was the first to be deceived.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It restates the significance of printing in a way that the final sentence goes on to develop.
+- It summarizes the common view of printing that Brandt's comparison of copies was meant to test. || Quan niệm chung ở câu 1; câu in đậm sửa lại nó.
+- It offers an explanation of why the copies of the edition of 1623 differ from one another. || Lời giải thích (sửa trong khi in, giấy đắt) nằm ở câu trước.
+- It suggests that Brandt values printed books less highly than she values books copied by hand. || Không có đánh giá hơn kém nào.
+E Câu in đậm: in ấn không tạo bản giống hệt mà tạo NIỀM TIN rằng chúng giống hệt. Câu cuối khai triển: độc giả sách in là người đầu tiên bị lừa.
+#CTC X
+P1 Ecologist Lars Tennant points out that the lake's water has grown clearer in every year since the mussels arrived. Mussels feed by straining the water, and a single one can clean a liter in an hour. Here, he concludes, is a rare case in which an invading species has improved the health of an ecosystem.
+P2 Clear water is pleasant to look at. In the lakes that I study, it is clear because the mussels have eaten the tiny floating plants on which young fish depend. Sunlight now reaches the bottom, where thick weeds have begun to grow, and in autumn the weeds decay and use up the oxygen. The fish are fewer each year, and one can see every one of them.
+Q Based on the texts, how would the author of Text 2 most likely characterize Tennant's conclusion?
++ As resting on a sign of health that is in this case produced by a loss of life in the lake
+- As based on measurements of the water's clearness that were made too soon after the mussels arrived || Text 2 đồng ý nước trong hơn, không chê phép đo.
+- As correct about the lakes that Tennant has studied but not about lakes in which weeds are common || Text 2 không chia hồ thành hai loại như vậy.
+- As mistaken about the reason that the water has become clearer since the mussels were introduced || Cả hai đồng ý trai lọc nước làm nước trong.
+E Text 2 chấp nhận nước trong và chấp nhận trai là nguyên nhân, nhưng nước trong VÌ thức ăn của cá đã mất. Dấu hiệu "khỏe" ấy là dấu hiệu của sự nghèo đi.
+#CID H
+P The following text is from H. G. Wells's 1898 novel The War of the Worlds. No one would have believed in the last years of the nineteenth century that this world was being watched keenly and closely by intelligences greater than man's and yet as mortal as his own; that as men busied themselves about their various concerns they were scrutinised and studied, perhaps almost as narrowly as a man with a microscope might scrutinise the transient creatures that swarm and multiply in a drop of water.
+Q Based on the text, what does the comparison with a man using a microscope suggest about human beings?
++ They were as unaware of their observers as creatures in a drop of water are of the man who studies them.
+- They were studied by observers who, like the creatures in a drop of water, lived for only a short time. || "As mortal as his own" nói kẻ quan sát cũng chết, nhưng sinh vật trong giọt nước là hình ảnh của CON NGƯỜI, không phải của kẻ quan sát.
+- They were as eager to study other worlds as a man with a microscope is to study a drop of water. || Trong phép so sánh, con người ở phía bị nhìn, không ở phía nhìn.
+- They were so numerous by the end of the century that observers could no longer tell them apart. || "Swarm and multiply" tả sinh vật trong nước; không nói tới việc không phân biệt được.
+E Con người ứng với sinh vật dưới kính hiển vi: bận rộn, bị soi mà không biết. "No one would have believed" xác nhận họ không hay biết.
+#CID X
+P It is easy to suppose that a city's oldest streets were laid out by people who had no plan. They wind, they narrow without warning, and they meet at angles that would shame a modern engineer. Geographer Yusuf Karaca has walked one such quarter with a thermometer. In August the winding streets are as much as eight degrees cooler than the straight avenues built beside them in 1880, because no part of them is in the sun for more than an hour; in January the same bends stop the wind from the sea. The builders left no drawings. What they left, Karaca suggests, is a plan that can be read only by someone who stays for the whole year.
+Q Which choice best states the main idea of the text?
++ Streets that appear disorderly may embody a purpose that becomes evident only when they are experienced over time.
+- Streets that were built without drawings are usually more comfortable than streets that were planned by engineers. || Khái quát quá: đoạn nói về một khu phố, và ý chính là con phố ấy CÓ kế hoạch.
+- Modern engineers have learned to copy the winding streets of older quarters in order to protect cities from heat. || Đoạn không nói ai bắt chước.
+- The builders of the oldest streets did not realize that the bends in them would provide shade and stop the wind. || Trái với Karaca: ông cho rằng đó là chủ ý.
+E Câu đầu: tưởng không có kế hoạch. Câu cuối: có kế hoạch, nhưng phải ở cả năm mới đọc ra (mát mùa hè, chắn gió mùa đông).
+#COT X
+P Neuroscientist Paolo Ferrante observed that people who speak two languages from childhood show the symptoms of a certain disease of memory about four years later than people who speak only one. He proposes that managing two languages strengthens the brain against the disease. His critics have a different explanation: in the city where he worked, most of those who spoke two languages were immigrants, and people healthy enough to emigrate may be healthier than others in the first place.
+Q Which finding, if true, would most effectively answer the critics while supporting Ferrante's proposal?
++ In a region where families have spoken two languages for centuries, those who speak both show symptoms about four years later than neighbors who speak one.
+- In the city where Ferrante worked, immigrants who spoke only one language showed symptoms about four years later than people who had been born there. || Ủng hộ phe chỉ trích: chính việc nhập cư đi với sức khỏe tốt.
+- In the city where Ferrante worked, people who had learned a second language as adults showed symptoms no later than people who spoke only one. || Nói về người học muộn; không loại được yếu tố nhập cư ở nhóm nói hai thứ tiếng từ nhỏ.
+- In a region where most people speak two languages, the disease is less common among those who have emigrated than among those who have remained. || Lại cho thấy người di cư khỏe hơn, đúng ý phe chỉ trích.
+E Phải loại yếu tố nhập cư: chọn nơi người nói hai thứ tiếng KHÔNG phải dân nhập cư. Nếu khoảng cách bốn năm vẫn còn thì ngôn ngữ mới là nguyên nhân.
+#COT H
+P Julius Caesar is a tragedy written by William Shakespeare around 1599. A critic argues that Cassius tries to persuade Brutus that their inferior position is something for which they alone are responsible.
+Q Which quotation from Julius Caesar, spoken by Cassius to Brutus, most effectively illustrates the critic's argument?
++ "Men at some time are masters of their fates: / The fault, dear Brutus, is not in our stars, / But in ourselves, that we are underlings."
+- "Why, man, he doth bestride the narrow world / Like a Colossus, and we petty men / Walk under his huge legs and peep about / To find ourselves dishonourable graves." || Tả vị thế thấp kém của họ, nhưng chưa nói lỗi tại ai.
+- "I was born free as Caesar; so were you: / We both have fed as well, and we can both / Endure the winter's cold as well as he." || Nói họ ngang với Caesar, chưa nói trách nhiệm.
+- "Upon what meat doth this our Caesar feed, / That he is grown so great?" || Hỏi vì sao Caesar vĩ đại, không nói về lỗi của họ.
+E "Not in our stars, but in ourselves, that we are underlings": thân phận kẻ dưới là do chính mình.
+#COQ X
+T Results of a Program to Help Smokers Quit
+R Group|Joined the program|Finished the program|Had quit after one year
+R Offered text messages|200|180|36
+R Offered weekly meetings|200|60|30
+P Researchers offered two kinds of help to people who wished to stop smoking. A magazine reported that weekly meetings were far more effective, since half of those who finished the meetings had quit after one year, compared with only a fifth of those who finished the program of messages. A physician replied that the magazine had asked the wrong question. A health department choosing a program, she said, needs to know how many of the people who begin it will quit, and by this measure ______
+Q Which choice most effectively uses data from the table to complete the physician's reply?
++ the messages did better, since 36 of the 200 people who joined that program quit, compared with 30 of the 200 who joined the meetings.
+- the meetings did better, since 30 of the 60 people who finished them quit, compared with 36 of the 180 who finished the program of messages. || Đây là cách tính của tờ báo mà bác sĩ bác bỏ.
+- the two programs did equally well, since 200 people joined each of them and more than 25 people in each group had quit after one year. || 36 và 30 không bằng nhau; bác sĩ hỏi số người bỏ được thuốc.
+- the messages did better, since 180 of the 200 people who joined that program finished it, compared with 60 of the 200 who joined the meetings. || Số đúng nhưng đo việc HỌC HẾT, không phải bỏ thuốc.
+E "How many of the people who BEGIN it will quit": mẫu số là người tham gia, tử số là người bỏ được: 36/200 so với 30/200.
+#INF X
+P A dictionary published in 1755 defines hundreds of words by quoting authors who had used them, and its editor marked with a cross the words that he considered too low for polite use. Later dictionaries copied his crosses. A century afterward, scholars who studied polite writing found that the marked words were indeed almost never used in it, and they praised the editor's ear. They did not consider that three generations of polite writers had learned to write with his dictionary at their elbow. The rarity of the marked words in polite writing may thus be ______
+Q Which choice most logically completes the text?
++ less a proof of the editor's judgment than an effect of it.
+- a sign that polite writers seldom consulted dictionaries. || Trái với chi tiết "with his dictionary at their elbow".
+- evidence that the editor had not read many polite authors. || Đoạn không cho căn cứ nào để nghĩ vậy; ông trích dẫn hàng trăm tác giả.
+- an indication that the words had been rare long before 1755. || Đoạn gợi ý chiều ngược lại: hiếm đi SAU khi bị đánh dấu.
+E Học giả lấy sự hiếm làm bằng chứng ông có tai tinh. Nhưng người viết tránh các từ ấy VÌ ông đánh dấu: lời đánh giá tự tạo ra kết quả của nó.
+#INF H
+P When a city placed large mirrors beside its elevators, complaints about long waits fell by more than half, though the elevators ran no faster than before. The city's engineers, who had spent a year trying to shorten the wait by a few seconds, were at first embarrassed and then curious. They removed the mirrors from half of the buildings and put up screens showing the news. Complaints in those buildings stayed low. When the screens went dark for a week, complaints returned at once. What people had objected to, the engineers concluded, was ______
+Q Which choice most logically completes the text?
++ having nothing to occupy them while they waited.
+- being unable to see themselves before they went to work. || Màn hình tin tức cũng có tác dụng, nên không phải do cần soi gương.
+- having to wait longer than people did in other buildings. || Thời gian chờ không đổi trong mọi trường hợp.
+- not being told how much longer the elevator would take. || Gương và màn hình tin không cho biết thời gian chờ.
+E Gương và tin tức có điểm chung duy nhất: cho người ta việc để làm. Tắt màn hình thì lại phàn nàn. Vậy cái khó chịu là chờ mà không có gì làm.
+#BOU X
+P Archivists were puzzled by a note in the margin of the ship's log that read, simply, "as before." The entry above it describes a calm sea; the one above that, a calm ______ it was only when they turned back eleven pages that they found the words to which the captain was referring, a single line about a sail that had appeared at dawn and kept its distance.
++ sea; and
+- sea: and || Không đặt hai chấm trước "and".
+- sea and || Mệnh đề độc lập nối bằng "and" không có dấu nào phía trước.
+- sea; and, || Phẩy sau "and" cắt liên từ khỏi mệnh đề.
+E Chuỗi ba mệnh đề: "The entry above it describes a calm sea; the one above that, a calm sea; and it was only when...". Phẩy trong mục hai thay cho "describes", nên các mục cần chấm phẩy.
+#BOU X
+P Whether the bridge was destroyed by the retreating army, as the official history maintains, or by the townspeople themselves, as their grandchildren will tell anyone who ______ a question to which the river, when it is low, supplies part of the answer: the charges had been laid on the side of the town.
++ asks, is
+- asks is || Phần chêm "as their grandchildren will tell anyone who asks" mở bằng phẩy phải đóng bằng phẩy.
+- asks, is, || Phẩy thừa cắt "is" khỏi "a question".
+- asks: is || Hai chấm cắt chủ ngữ khỏi động từ.
+E Xương câu: "Whether the bridge was destroyed by the army or by the townspeople is a question...". Phần chêm thứ hai đóng bằng phẩy rồi tới "is".
+#BOU H
+P The poet kept two notebooks. In the first she wrote down what people said on trains, in shops, and at funerals, exactly as they had said it. The second she showed to no one, and it was found only after her death, locked in a drawer to which she had left the ______ it contained the same sentences, with a word or two changed.
++ key;
+- key, || Hai mệnh đề độc lập nối chỉ bằng phẩy.
+- key || Hai câu dính liền.
+- key, which || "Which it contained" sai cấu trúc.
+E "It was found only after her death..." và "it contained the same sentences" đều đủ câu: chấm phẩy.
+#BOU X
+P The gardener's rule was that nothing should be watered that could be left ______ nothing that could be left should be pitied, and that nothing that was pitied should be planted again. Her employers thought it harsh, but in the drought of 1976 hers was the only green garden in the county.
++ alone, that
+- alone that || Các mục trong chuỗi cần phẩy ngăn nhau.
+- alone; that || Chuỗi ba mệnh đề "that" ngăn bằng phẩy: trước "and that" đã là phẩy, và "that nothing..." không phải câu đủ để đứng sau chấm phẩy.
+- alone. That || "That nothing... should be pitied, and that nothing... planted again" đứng riêng là câu cụt.
+E Chuỗi ba vế song song: "that nothing should be watered..., that nothing... should be pitied, and that nothing... should be planted again". Cùng một loại dấu: phẩy.
+#FSS X
+P What the inspectors discovered behind the wall of the old mill, after the plaster had been removed and the dust had been allowed to settle, ______ three hundred pairs of children's shoes, none of them matching, arranged by size along a shelf that ran the length of the building.
++ was
+- were || Chủ ngữ là mệnh đề "What the inspectors discovered", tính là số ít; "shoes" là bổ ngữ.
+- being || Không phải động từ chính.
+- have been || Số nhiều, và thì không hợp với "discovered".
+E Mệnh đề "What..." làm chủ ngữ đi với động từ số ít: was.
+#FSS H
+P The conductor asked that the final chord ______ until the sound had entirely left the hall, a matter of nine or ten seconds in an empty room, and that no one in the audience be told beforehand to expect it. At the first performance, somebody applauded after four.
++ be held
+- is held || Sau "asked that" (yêu cầu) dùng dạng nguyên thể; vế song song "no one... BE told" cho thấy điều đó.
+- was held || Quá khứ biến yêu cầu thành sự việc đã xảy ra.
+- will be held || Sau động từ yêu cầu không dùng will.
+E Thức giả định sau "asked that": "the final chord be held... and that no one be told".
+#FSS H
+P Denied a place at every medical school to which she applied except one, ______ The faculty of that school, it is said, had put the question to the students as a joke, and the students had voted yes in the same spirit. She graduated first in her class.
++ Elizabeth Blackwell arrived in Geneva, New York, in the autumn of 1847.
+- the town of Geneva, New York, received Elizabeth Blackwell in the autumn of 1847. || "Denied a place" sẽ tả thị trấn.
+- it was in Geneva, New York, that Elizabeth Blackwell arrived in the autumn of 1847. || "It" là chủ ngữ giả.
+- Elizabeth Blackwell's studies began in Geneva, New York, in the autumn of 1847. || Người bị từ chối là Blackwell, không phải "studies".
+E "Denied a place at every medical school..." tả người: Elizabeth Blackwell đứng ngay sau phẩy.
+#TRA H
+P The surest way to make a rumor believed, one editor used to say, is to deny it on the front page. Readers who had not heard it hear it then, and those who had begin to wonder why a denial was needed. ______ a newspaper that says nothing is in no better position, for the same readers will ask what it is hiding. The editor drew no moral from this. He merely observed that he had never known a rumor to be killed by anything but a better one.
++ Then again,
+- Consequently, || Im lặng cũng tệ không phải là hệ quả của việc đính chính có hại; nó là mặt bên kia của vấn đề.
+- In particular, || Câu sau nêu trường hợp ngược lại, không phải chi tiết của câu trước.
+- To that end, || Không có mục đích nào vừa được nêu.
+E Đính chính thì hại; mà im lặng cũng không hơn. Then again mở ra cân nhắc ngược chiều.
+#TRA X
+P Biologists have found that a certain parrot can be taught to choose the larger of two numbers written on cards. It would be a mistake to conclude that the parrot understands numbers. It may have learned only which card, in each pair that it was shown, was followed by a nut. Shown pairs that it had never seen, however, the parrot chose correctly nine times out of ten. ______ what it had learned was not a list of pairs but something about the order in which the numbers stand.
++ Whatever we call it, then,
+- Just as before, then, || Kết luận mới khác với nghi ngờ ban đầu.
+- For lack of evidence, then, || Câu trước vừa đưa ra chứng cứ.
+- Contrary to this result, then, || Câu sau rút ra TỪ kết quả ấy.
+E Kết quả với cặp mới loại bỏ khả năng học thuộc. Tác giả thận trọng (không khẳng định "understands") nhưng kết luận: dù gọi nó là gì, cái nó học là thứ tự.
+#TRA H
+P The town's records of births and deaths were lost in the fire of 1794, and genealogists have long regretted it. They might have regretted it less if they had looked in the church at the top of the hill. The priest there, a quarrelsome man who trusted no official, had copied the town's records every month into a book of his own, with remarks. ______ we know not only when the people of the town were born and when they died but what he thought of them in between.
++ Thanks to his distrust,
+- In spite of his remarks, || Lời nhận xét chính là lý do ta biết ông nghĩ gì, không phải trở ngại.
+- Since the fire, moreover, || Câu sau là kết quả của việc sao chép, không phải ý thêm về đám cháy.
+- By the same token, || Không có hai trường hợp nào song song.
+E Ông không tin quan chức nên tự chép lại: nhờ sự ngờ vực ấy mà ta biết. Thanks to his distrust.
+#SYN X
+N Linguist Mirela Dobrev studied the speech of children in 30 families over five years.
+N Parents in 12 of the families corrected their children's grammar often.
+N Children whose grammar was often corrected made as many errors at age five as the others.
+N Children whose parents asked them many questions used longer sentences at age five.
+N Parents who corrected often did not ask fewer questions than other parents.
+Q The student wants to advise parents, on the basis of Dobrev's study, about what is and is not likely to help their children's speech. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Parents who hope to help their children speak may do better to ask them questions, which went with longer sentences at age five, than to correct their grammar, which did not reduce errors.
+- Parents who correct their children's grammar often should not worry that they are asking too few questions, since Dobrev found that they ask as many as other parents do. || Không cho biết điều gì giúp ích cho việc nói của trẻ.
+- In Dobrev's study of 30 families over five years, children whose grammar was often corrected made as many errors at age five as children whose grammar was not. || Chỉ có phần không giúp ích, và không khuyên gì.
+- Parents should ask their children many questions and correct their grammar often, since children who are treated in this way use longer sentences and make fewer errors by age five. || Sai dữ kiện: sửa ngữ pháp không làm giảm lỗi.
+E Lời khuyên cần hai vế: điều có ích (hỏi nhiều, câu dài hơn) và điều không có ích (sửa ngữ pháp, lỗi vẫn thế).
+#SYN X
+N The Antikythera mechanism is a Greek device from about the first century BCE.
+N It was found in 1901 in a shipwreck and consists of at least 30 bronze gears.
+N It predicted eclipses and the positions of the Sun and Moon.
+N Nothing of comparable complexity is known from the next thousand years.
+N Few bronze objects survive, because bronze was often melted down and used again.
+Q The student wants to present the mechanism as unique among surviving objects while cautioning that it may not have been the only one of its kind. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Nothing as complex as the Antikythera mechanism is known from the thousand years that followed it, but because bronze was often melted down, similar devices may have existed and been lost.
+- Few bronze objects as old as the Antikythera mechanism survive, because bronze was often melted down and used again, but this device was preserved in a shipwreck until it was found in 1901. || Giải thích vì sao nó còn, nhưng không nói nó độc nhất về độ phức tạp cũng không nói có thể còn cái khác.
+- The Antikythera mechanism, which predicted eclipses and the positions of the Sun and Moon, was the only device of its kind that was ever made, for nothing of comparable complexity is known. || Khẳng định nó là duy nhất, đúng điều cần tránh.
+- Although the Antikythera mechanism consists of at least 30 bronze gears and predicted eclipses, devices of comparable complexity were not made until more than a thousand years later. || Khẳng định không ai làm được, bỏ mất lời cảnh báo rằng chúng có thể đã mất.
+E Hai vế: độc nhất trong những gì CÒN LẠI, và lý do để dè dặt (đồng hay bị nấu lại nên những cái khác có thể đã mất).

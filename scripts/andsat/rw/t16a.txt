@@ -1,0 +1,217 @@
+#WIC H
+P For most of the twentieth century, the cave's paintings were admired as the work of a single gifted artist. The attribution rested on the style of the animals, which is remarkably uniform. Analysis of the pigments has since shown that the paintings were made over at least two thousand years. The uniformity that once argued for one hand must now be explained in another way, and it is hard to resist the conclusion that the style was ______: each generation of painters learned it from the last and saw no reason to depart from it.
++ traditional
+- idiosyncratic || Riêng của một người: đó là cách hiểu cũ bị bác bỏ.
+- rudimentary || Thô sơ: tranh được ca ngợi là của nghệ sĩ có tài.
+- inimitable || Không bắt chước được: ngược với "each generation learned it".
+E Sau hai chấm: học từ đời trước và không thay đổi, tức là truyền thống: traditional.
+#WIC H
+P Engineers once believed that a bridge ought to be as stiff as possible. The collapse of several stiff bridges in high winds taught them otherwise. Modern long bridges are designed to move, and a driver who stops in the middle on a windy day may feel the road rise and fall. Many find the motion alarming. An engineer would tell them that it is the ______ of the structure's safety: a bridge that did not give way a little would sooner or later give way altogether.
++ price
+- opposite || Trái lại: sự chuyển động giúp cầu an toàn, không đối nghịch với an toàn.
+- result || Kết quả: an toàn không gây ra chuyển động; phần sau hai chấm nói chuyển động là điều kiện để có an toàn.
+- limit || Giới hạn: đoạn không nói an toàn dừng ở đâu.
+E Sự rung lắc khó chịu là cái giá phải trả để cầu không sập: the price of the structure's safety.
+#WIC H
+P The biographer insists that she has no wish to judge her subject, and she keeps her word in a manner of speaking. She never calls the banker dishonest. She merely sets each of his public statements beside the private letter that he wrote on the same day and passes on without a word. After three hundred pages of this, the reader has reached a verdict that the biographer can claim, quite accurately, not to have ______.
++ pronounced
+- anticipated || Lường trước: cách sắp đặt có chủ ý của bà cho thấy bà biết trước kết luận.
+- contested || Phản đối: đoạn không nói tới chuyện bà bác hay không bác kết luận.
+- deserved || Đáng nhận: kết luận nhắm vào chủ ngân hàng, không vào bà.
+E Bà không nói ra lời phán xét nào, chỉ sắp đặt để người đọc tự kết luận: a verdict that she has not pronounced (tuyên).
+#WIC H
+P It was long supposed that the language of the mountain villages was a corrupted form of the language of the plain, and that its odd verb endings were the errors of people without schooling. Comparison with texts of the ninth century has reversed the picture. The odd endings are found in those texts; it is the plain that has lost them. What had been taken for decay was in fact ______, and the villagers turn out to have been the more conservative speakers.
++ preservation
+- innovation || Đổi mới: vùng đồng bằng mới là nơi thay đổi.
+- ignorance || Dốt nát: đó là định kiến cũ.
+- assimilation || Đồng hóa: làng giữ khác biệt, không hòa vào tiếng đồng bằng.
+E Đuôi động từ cổ còn ở làng, mất ở đồng bằng. Cái tưởng là suy thoái hóa ra là sự gìn giữ: preservation.
+#WIC X
+P The philosopher's admirers have done him a disservice. By insisting that every one of his predictions has come true, they invite the reader to check, and the reader who checks will find that about half have not. His critics, meanwhile, dwell on the failures and suppose that they have disposed of him. Neither party has noticed that he never set much store by prediction. The forecasts were offered as illustrations of a method, and a method is not ______ by the failure of an example chosen in haste.
++ discredited
+- exemplified || Minh họa: ví dụ sai thì đương nhiên không minh họa tốt; câu cần ý mạnh hơn là phương pháp không bị đánh đổ.
+- vindicated || Được chứng minh đúng: câu đang bênh phương pháp trước lời chê, không nói nó được chứng minh nhờ thất bại.
+- superseded || Bị thay thế: không có phương pháp nào mới hơn được nhắc.
+E Phe chê nghĩ rằng dự báo sai là đủ để "disposed of him". Tác giả đáp: phương pháp không mất uy tín vì một ví dụ sai: discredited.
+#TSP H
+P The following text is from Emily Brontë's 1847 novel Wuthering Heights. The narrator has just rented a house from Mr. Heathcliff. This is certainly a beautiful country! In all England, I do not believe that I could have fixed on a situation so completely removed from the stir of society. A perfect misanthropist's Heaven—and Mr. Heathcliff and I are such a suitable pair to divide the desolation between us. A capital fellow! He little imagined how my heart warmed towards him when I beheld his black eyes withdraw so suspiciously under their brows, as I rode up, and when his fingers sheltered themselves, with a jealous resolution, still further in his waistcoat, as I announced my name.
+Q Which choice best states the main purpose of the text?
++ To show the narrator taking pleasure in an unfriendly welcome that he believes reflects his own nature
+- To show the narrator regretting that he has chosen a house so far from the society that he is used to || Ông khen nơi hẻo lánh là "Heaven".
+- To suggest that Mr. Heathcliff has concealed his dislike of visitors behind a show of good manners || Heathcliff không giấu: mắt nghi ngờ, tay đút sâu vào áo.
+- To suggest that the narrator has come to know Mr. Heathcliff well enough to look past his rough manner || Hai người mới gặp; người kể chỉ tưởng họ hợp nhau.
+E "My heart warmed towards him" ngay khi Heathcliff tỏ vẻ nghi ngờ, và "such a suitable pair": người kể thích sự lạnh nhạt vì nghĩ mình cũng ghét giao du.
+#TSP H
+P Languages are said to die when their last speaker does, and the death is usually given a date. Linguist Oriane Lefebvre finds the convention misleading. By the time only one speaker is left, she observes, the language has long since ceased to be used for quarrels, jokes, or lullabies, since each of these requires someone who can answer. **What dies with the last speaker is a memory of the language, and what killed the language itself was a series of small decisions, none of them recorded, about what to say to the children.** The date on the monument marks the end of a story whose important chapters were over fifty years before.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It replaces a common account of an event with one that places the cause of the event much earlier.
+- It concedes that a common account of an event is correct in some of the cases that Lefebvre has studied. || Không có nhượng bộ; cả câu bác cách hiểu quen thuộc.
+- It gives an example of a language whose last speaker had no one with whom she could tell jokes. || Không có ví dụ cụ thể nào.
+- It explains why the date on which a language dies is so seldom recorded by the people who speak it. || Đoạn nói ngày chết thường ĐƯỢC ghi; cái không được ghi là các quyết định nhỏ.
+E Câu tách "what dies with the last speaker" khỏi "what killed the language": nguyên nhân nằm ở những quyết định từ mấy chục năm trước.
+#CTC X
+P1 Legal scholar Edwin Marchetti holds that judges should interpret a law according to what its words meant when it was passed. Otherwise, he argues, citizens could never know what the law requires of them, since its meaning would shift with the opinions of whichever judge happened to be reading it.
+P2 A ban on "vehicles" in a park, passed in 1910, was written by people who had never seen a motor scooter. To ask what they thought about scooters is to ask a question that has no answer. Two judges who are equally faithful to the meaning of 1910 may well disagree about it, and whichever of them prevails will have made a choice that the words did not make for her.
+Q Based on the texts, the author of Text 2 would most likely object to Marchetti's position on the grounds that
++ the method he recommends does not remove the uncertainty that he fears.
+- the opinions of modern judges are a better guide to a law than its original words. || Text 2 không nói ý kiến thẩm phán ngày nay tốt hơn, chỉ nói cách kia vẫn phải lựa chọn.
+- the people who passed older laws seldom agreed about what their words meant. || Text 2 nói họ chưa từng nghĩ tới xe scooter, không nói họ bất đồng.
+- the citizens of 1910 were no better able to know the law than citizens are today. || Text 2 không so sánh người dân hai thời.
+E Marchetti sợ nghĩa của luật tùy thẩm phán. Text 2: ngay cả hai thẩm phán trung thành với nghĩa 1910 vẫn bất đồng. Cách của ông không chữa được điều ông sợ.
+#CID H
+P The following text is from Edith Wharton's 1911 novel Ethan Frome. The narrator has been driving through the countryside with Ethan. He seemed a part of the mute melancholy landscape, an incarnation of its frozen woe, with all that was warm and sentient in him fast bound below the surface; but there was nothing unfriendly in his silence. I simply felt that he lived in a depth of moral isolation too remote for casual access.
+Q Based on the text, how does the narrator interpret Ethan's silence?
++ As the sign of a loneliness so deep that others cannot easily reach him
+- As a warning that he does not wish to be asked about his past || "Nothing unfriendly in his silence": không phải lời cảnh cáo.
+- As proof that he has lost the capacity for warmth that he once had || Hơi ấm vẫn còn, "fast bound below the surface".
+- As an effect of the cold weather through which they have been driving || Cái lạnh là hình ảnh ẩn dụ, không phải nguyên nhân.
+E "A depth of moral isolation too remote for casual access": cô độc sâu tới mức người lạ không chạm tới được.
+#CID H
+P The Swedish engineer who gave the world the zipper was not trying to replace the button. Gideon Sundback had been hired in 1906 by a company whose earlier fastener, sold to people with high boots, came open at the least strain. He improved it for years, and by 1914 he had one that held. Tailors would not touch it. It was bought at last by the makers of money belts, tobacco pouches, and rubber boots, for whom a fastener had only to be quick and strong, and not until the 1930s, when a generation had grown used to it on such things, did it find its way into dresses and trousers.
+Q Which choice best states the main idea of the text?
++ The zipper was accepted in clothing only after it had become familiar through humbler uses.
+- The zipper was rejected by tailors because it came open whenever it was put under strain. || Đó là mẫu cũ; khi thợ may từ chối, mẫu 1914 đã chắc.
+- The zipper was designed for money belts and tobacco pouches and was later adapted for high boots. || Đảo thứ tự: bản đầu tiên dành cho ủng cao cổ.
+- The zipper replaced the button in clothing sooner than the engineer who perfected it had expected. || Đoạn nói mất rất lâu, và không cho biết ông mong đợi gì.
+E Cấu trúc: hoàn thiện (1914), thợ may từ chối, dùng cho đồ thô, rồi mới vào quần áo (những năm 1930) vì người ta đã quen.
+#COT H
+P Employees at companies that allow them to work from home report that they get more done there than in the office, and records of completed tasks bear them out. Economist Dagny Solheim suspects that the location has little to do with it. At most companies, she notes, employees must ask for permission to work from home, and managers are more likely to give it to those who were already the most productive.
+Q Which finding, if true, would most directly support Solheim's suspicion?
++ At a company that chose by lottery which employees would work from home, those chosen completed no more tasks than the others did.
+- At a company that gave permission to every employee who asked, those who worked from home completed more tasks than the others did. || Vẫn có thể do người chăm mới xin, hoặc do ở nhà thật sự tốt: không ủng hộ riêng Solheim.
+- At a company that closed its offices for a year, employees reported that they missed the company of the people they had worked with. || Nói về cảm xúc, không về năng suất.
+- At a company that allowed no one to work from home, the most productive employees completed twice as many tasks as the average employee did. || Người giỏi làm nhiều hơn là chuyện thường, không cho biết tác dụng của chỗ làm.
+E Bốc thăm loại bỏ việc chọn sẵn người giỏi. Nếu khi đó chỗ làm không tạo khác biệt thì nghi ngờ của Solheim đúng.
+#COT H
+P A Vindication of the Rights of Woman is a 1792 book by Mary Wollstonecraft, who wrote it in answer to authors who held that girls should be educated chiefly to please. A student claims that Wollstonecraft presents women's concern with their appearance as the effect of their upbringing and not of their nature.
+Q Which quotation from the book most effectively illustrates the student's claim?
++ "Taught from their infancy, that beauty is woman's sceptre, the mind shapes itself to the body, and, roaming round its gilt cage, only seeks to adorn its prison."
+- "Strengthen the female mind by enlarging it, and there will be an end to blind obedience; but, as blind obedience is ever sought for by power, tyrants and sensualists are in the right when they endeavour to keep women in the dark." || Nói về sự vâng lời và quyền lực, không về ngoại hình.
+- "I do not wish them to have power over men; but over themselves." || Nói về quyền tự chủ, không về ngoại hình hay cách nuôi dạy.
+- "I earnestly wish to point out in what true dignity and human happiness consists." || Lời mở đầu chung, không nhắc tới ngoại hình.
+E "Taught from their infancy" là do được dạy từ nhỏ; "only seeks to adorn its prison" là mối bận tâm về vẻ ngoài.
+#COQ H
+T Bicycle Accidents in Four Cities, 2024
+R City|Accidents|Trips by bicycle (millions)|Accidents per million trips
+R Arden|420|60|7
+R Bellmore|180|12|15
+R Corby|300|50|6
+R Dunmere|90|5|18
+P A magazine advised cyclists to avoid Arden, which had more bicycle accidents than any of the other cities it studied. A statistician replied that a city where many people cycle will have many accidents even if each trip is quite safe, and that a cyclist deciding where to ride should ask how likely an accident is on any one trip. Judged by that standard, she argued, the magazine had chosen the wrong city, for ______
+Q Which choice most effectively uses data from the table to complete the statistician's argument?
++ Dunmere had 18 accidents for every million trips, whereas Arden, with four times as many accidents in all, had only 7.
+- Corby had 300 accidents and Arden had 420, although the number of trips made in the two cities was nearly the same. || Lại dùng tổng số vụ, và số này làm Arden trông tệ hơn.
+- Arden had 420 accidents and 60 million trips, whereas Bellmore had 180 accidents and only 12 million trips. || Có số chuyến nhưng chưa nêu tỉ lệ, và không chỉ ra thành phố nguy hiểm nhất.
+- Corby had 6 accidents for every million trips, which was the lowest rate of any of the four cities in the study. || Cho biết nơi an toàn nhất, không cho thấy Arden bị chọn nhầm.
+E Tiêu chuẩn là số vụ trên mỗi triệu chuyến: Dunmere 18, Arden chỉ 7. Vậy nơi cần tránh là Dunmere. (420 lớn hơn 4 lần 90.)
+#INF H
+P Historians have wondered why the mapmaker placed a large island in the northern sea where no island exists. Some call it an invention meant to fill an empty space. The mapmaker's notebook suggests otherwise. In it he copied reports from three ships, each of which had sighted land at the same position in different years, and beside the third he wrote, "At last I may draw it." In certain weather, light bends over cold water in such a way that distant ice appears as a range of dark hills. The island on the map is therefore best understood as ______
+Q Which choice most logically completes the text?
++ an honest record of what several observers believed that they had seen.
+- a sign that the mapmaker trusted the captains less than he should have. || Ngược lại, ông tin khi có đủ ba báo cáo.
+- proof that an island once existed there and later sank beneath the sea. || Đoạn giải thích bằng ảo ảnh do ánh sáng, không bằng đảo chìm.
+- a decoration of the kind that mapmakers often used to fill empty spaces. || Đó là giả thuyết cũ mà sổ tay bác bỏ.
+E Ông chờ đủ ba báo cáo rồi mới vẽ; các tàu thấy ảo ảnh. Sai nhưng trung thực.
+#INF H
+P In the 1850s, a physician reported that patients in the hospital's upper wards recovered from surgery more often than patients in the lower wards, and he credited the purer air of the upper floors. The hospital moved as many patients as it could upstairs. Recovery rates on the upper floors promptly fell to the level of those below. The physician was at a loss. He had not mentioned, because it had not seemed to him important, that the upper wards had until then been reserved for patients who could climb the stairs unaided. The earlier difference had most likely reflected ______
+Q Which choice most logically completes the text?
++ the condition of the patients who had been placed in the upper wards.
+- the greater skill of the surgeons who worked on the upper floors. || Đoạn không nói tới tay nghề bác sĩ hai nơi.
+- the benefit that patients received from climbing the stairs each day. || Leo cầu thang là điều kiện để được lên tầng, không phải cách chữa; chuyển lên thì tỉ lệ giảm.
+- the purer air, which was spoiled when so many patients were moved upstairs. || Giữ giả thuyết cũ; chi tiết về người tự leo được cầu thang cho lời giải thích đơn giản hơn.
+E Ai leo được cầu thang thì vốn khỏe hơn. Khi chuyển cả người yếu lên, sự khác biệt biến mất.
+#BOU H
+P Of the letters that the explorer is known to have sent from the ice, one is lost, two are illegible, and the fourth, which was found in 1930 in the pocket of a coat that had been used for years to stuff a broken ______ describes a dinner. He seems to have had a great deal to say about the soup.
++ window,
+- window; || Chấm phẩy cắt chủ ngữ "the fourth" khỏi động từ "describes".
+- window || Mệnh đề "which was found..." mở bằng phẩy phải đóng bằng phẩy.
+- window: || Hai chấm cắt chủ ngữ khỏi động từ.
+E Xương câu: "the fourth describes a dinner". Mệnh đề "which..." dài nằm giữa hai dấu phẩy.
+#BOU H
+P Visitors who admire the garden's perfect wildness are surprised to learn how much work it takes. The meadow is mown once a year with a scythe; the fallen branches are arranged, photographed, and rearranged; and the ______ appear to have grown where they fell were planted by hand from a drawing.
++ poppies that
+- poppies, that || "That appear..." là mệnh đề giới hạn, không có phẩy trước.
+- poppies; that || Chấm phẩy cắt chủ ngữ khỏi mệnh đề bổ nghĩa của nó.
+- poppies, they || Tạo hai động từ chính cho hai chủ ngữ, câu hỏng: "the poppies, they appear... were planted".
+E "The poppies that appear to have grown where they fell" là cả chủ ngữ của "were planted": không dấu.
+#BOU X
+P The tribunal's report runs to nine volumes, and few people have read it. Those who have disagree about nearly everything else that it ______ that its authors were divided among themselves, however, is evident on every page, and no one who has compared the first volume with the last would think of denying it.
++ contains;
+- contains, || Hai mệnh đề độc lập nối chỉ bằng phẩy: "Those who have disagree..." và "that its authors were divided... is evident...".
+- contains || Hai câu dính liền: "it contains that its authors..." đọc sai cấu trúc, rồi "is evident" mất chủ ngữ.
+- contains: and || Không đặt hai chấm trước "and".
+E Mệnh đề hai có chủ ngữ là cả cụm "that its authors were divided among themselves", động từ "is". Trước nó cần chấm phẩy.
+#BOU H
+P The recipe calls for "a sufficiency of butter," a phrase that has troubled everyone who has tried to follow it. How much butter the cook had in ______ is a question that the rest of the book does nothing to settle, since the same phrase is used of flour, of salt, and, in one alarming passage, of vinegar.
++ mind
+- mind, || Phẩy cắt chủ ngữ (mệnh đề "How much butter...") khỏi "is".
+- mind? || Câu hỏi gián tiếp làm chủ ngữ, không dùng dấu hỏi giữa câu.
+- mind: || Hai chấm cắt chủ ngữ khỏi động từ.
+E "[How much butter the cook had in mind] is a question...": mệnh đề làm chủ ngữ, đi thẳng tới động từ, không dấu.
+#FSS H
+P The committee's findings, which were released on a Friday evening in August and which, as several newspapers remarked, seemed to have been timed to attract as little notice as possible, ______ the conclusion that the former director had known about the leak for at least two years.
++ support
+- supports || Bị "August" hay "as little notice" đánh lừa; chủ ngữ là "findings", số nhiều.
+- supporting || Không phải động từ chính, câu bị cụt.
+- has supported || Số ít.
+E Bỏ hai mệnh đề "which...": "The committee's findings support the conclusion".
+#FSS H
+P The violinist did not choose the instrument; it was lent to her by a collector who had heard her play once, in a school gymnasium, when she was eleven. By the time he asked for its return, she ______ it for so long that she could no longer say, of certain qualities in her playing, whether they belonged to her or to it.
++ had been using
+- has been using || Mốc "By the time he asked" ở quá khứ cần quá khứ hoàn thành.
+- uses || Hiện tại không hợp với chuỗi quá khứ.
+- would be using || Tương lai trong quá khứ, trong khi việc dùng đã kéo dài trước đó.
+E Việc kéo dài TRƯỚC một mốc quá khứ: had been using.
+#FSS H
+P Though dismissed by the emperor's engineers as a peasant's trick, ______ A layer of river reeds was spread between every two courses of brick, and when the ground shook, the reeds gave way a little and the bricks above them settled back into place.
++ the method had kept the towers of the valley standing through a dozen earthquakes.
+- the towers of the valley had been kept standing by the method through a dozen earthquakes. || Thứ bị coi là "mẹo của nông dân" là phương pháp, không phải các tòa tháp.
+- the people of the valley had used the method to keep their towers standing through a dozen earthquakes. || "Dismissed as a peasant's trick" không tả người dân.
+- a dozen earthquakes had failed to bring down the towers that were built by the method. || "Dismissed" sẽ tả các trận động đất.
+E "Dismissed... as a peasant's trick" phải tả "the method".
+#TRA H
+P The first people to describe the platypus in Europe had only a dried skin to examine, and one of them took scissors to it, looking for the stitches by which some joker had sewn a duck's bill to a mole. It is easy to laugh at him now. ______ sailors returning from the East had for years been selling "mermaids" made of monkeys and fish, and a naturalist who trusted every skin that reached him would soon have had a very strange museum.
++ In his defense,
+- As a result, || Việc thủy thủ bán đồ giả có trước, không phải hệ quả của việc ta cười ông.
+- By the same token, || Câu sau bênh ông, không đi cùng hướng với việc cười ông.
+- In other words, || Câu sau thêm lý do mới, không diễn đạt lại.
+E "Easy to laugh at him" rồi tới lý do ông nghi ngờ là hợp lý: In his defense (nói công bằng cho ông).
+#TRA H
+P Every spring, the village elects a mayor, and every spring it elects the same man, who is ninety and has not left his house for six years. Outsiders have written to the newspapers about it. The villagers explain that the mayor has no duties, since all decisions are taken at a meeting that anyone may attend. ______ the election is not a means of choosing who will govern but a yearly occasion for thanking someone who once did.
++ Properly understood,
+- To make matters worse, || Câu sau không nêu điều tệ hơn.
+- All the same, || Câu sau rút ra từ lời giải thích, không nhượng bộ rồi đối lập.
+- At one time, || Câu nói về ý nghĩa hiện nay của cuộc bầu.
+E Lời giải thích của dân làng dẫn tới cách hiểu đúng về cuộc bầu cử: Properly understood.
+#TRA X
+P It has been objected that the novel's detective solves the crime by luck, since the decisive letter is delivered to him by mistake. The objection would be fair if the letter told him anything that he did not know. ______ he has named the murderer to his sister a full chapter earlier, and the letter does no more than confirm, to everyone but the reader who has been attending, what the pattern of the footprints had already made plain.
++ As it happens,
+- For that reason, || Việc ông nói tên hung thủ trước không phải hệ quả của điều kiện nêu ra.
+- Failing that, || Nghĩa là "nếu không được thế", không hợp với một sự kiện đã có.
+- Even so, || Báo hiệu nhượng bộ lời chê, trong khi câu sau bác thẳng tiền đề của nó.
+E "Would be fair IF..." đặt giả định trái thực tế; câu sau nói thực tế ra sao: As it happens.
+#SYN H
+N Chemist Percy Julian studied the calabar bean, which contains physostigmine.
+N Physostigmine is used to treat glaucoma, a disease of the eye.
+N In the 1930s, chemist Robert Robinson of Oxford published a method for making part of the substance.
+N Julian announced that Robinson's results were wrong.
+N In 1935, Julian and Josef Pikl made physostigmine by their own method.
+N Their method proved to be correct.
+Q The student wants to emphasize that Julian was right to challenge a respected scientist. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Percy Julian announced that the results published by Robert Robinson of Oxford were wrong, and in 1935 he proved his point by making physostigmine by a method of his own.
+- Percy Julian and Robert Robinson of Oxford both studied physostigmine, a substance found in the calabar bean and used in the treatment of glaucoma, a disease of the eye. || Không có sự bất đồng.
+- In the 1930s, Robert Robinson of Oxford published a method for making part of physostigmine, and in 1935 Percy Julian and Josef Pikl published another. || Hai phương pháp đứng cạnh nhau, không nói ai đúng.
+- Although Robert Robinson of Oxford was a respected chemist, Percy Julian announced in the 1930s that the results that Robinson had published were wrong. || Có thách thức nhưng chưa cho thấy ông đúng.
+E Cần cả lời thách thức và bằng chứng ông đúng: phương pháp của ông thành công.
+#SYN H
+N Urban planner Rosalind Achterberg studied 12 cities that built new highways to reduce traffic.
+N In the first year, average driving times fell in all 12 cities.
+N Within ten years, driving times in 10 of the cities were as long as before.
+N New roads encourage people to drive more often and to live farther from work.
+N In the other two cities, a toll was charged on the new highways.
+Q The student wants to explain why new highways often fail to reduce traffic and to suggest a possible exception. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ New highways often bring no lasting relief, because they encourage people to drive more and to live farther from work, but charging a toll may prevent this effect.
+- In 10 of the 12 cities that Achterberg studied, driving times were as long as before within ten years, although they had fallen in every city in the first year. || Có kết quả nhưng không giải thích vì sao, cũng không gợi ý ngoại lệ.
+- New highways encourage people to drive more often and to live farther from work, and in 12 cities that built them, average driving times fell in the first year. || Có nguyên nhân nhưng nối với kết quả năm đầu, không nói thất bại hay ngoại lệ.
+- Achterberg found that a toll was charged on the new highways in two of the 12 cities, while in the other 10 drivers could use them without paying. || Chỉ nêu ngoại lệ, không giải thích.
+E Hai việc: giải thích (đường mới khiến người ta lái nhiều hơn) và ngoại lệ (hai thành phố thu phí).

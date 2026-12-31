@@ -75,7 +75,7 @@ Q Based on the text, what is true about Marilla?
 - She worries that Anne loves Matthew more than she loves her. || Không có so sánh hay ghen tị.
 E "Nature and habit had willed it otherwise": bà không nói ra được, chỉ ôm chặt Anne.
 #COT E
-P A city council member says that the new bicycle lanes have made riding in the city safer.
+P Last year, a city painted bicycle lanes along twelve of its busiest streets. A city council member says that the new bicycle lanes have made riding in the city safer.
 Q Which finding, if true, would most directly support the council member's statement?
 + The number of injuries for every thousand bicycle trips has fallen by half since the lanes were added.
 - The number of shops that sell bicycles in the city has almost doubled since the new lanes were added. || Nhiều cửa hàng không có nghĩa là an toàn hơn.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the council member's state
 - The new lanes are used more often by people who ride to work than by people who ride for pleasure. || Mục đích đi xe không cho biết độ an toàn.
 E An toàn hơn = ít bị thương hơn trên mỗi chuyến đi.
 #COT M
-P Ravens sometimes hide food and return for it later. Biologist Sara Lind thinks that ravens can guess what other ravens are able to see.
+P Ravens sometimes hide food and return for it later. Biologist Sara Lind thinks that ravens can guess what other ravens are able to see. A raven that is being watched may lose its food to a thief.
 Q Which finding, if true, would most directly support Lind's idea?
 + Ravens hid their food more carefully when a small window through which another raven could watch them was open than when it was closed.
 - Ravens hid more food in the fall, when there was plenty of it, than they did in the spring, when there was much less of it to be found. || Mùa vụ không liên quan tới việc bị nhìn.
@@ -141,14 +141,14 @@ P Before the actors go on stage each ______ they stand in a circle, hold hands, 
 - night and || And không nối mệnh đề phụ với mệnh đề chính.
 E Mệnh đề phụ "Before... night" + phẩy + mệnh đề chính.
 #BOU M
-P The gardener planted three kinds of trees along the ______ maples, for their color in the fall; oaks, for their shade; and cherries, for their flowers.
+P The gardener planted three kinds of trees along the ______ maples, for their color in the fall; oaks, for their shade; and cherries, for their flowers. In twenty years the road will be covered with leaves.
 + road:
 - road; || Trước danh sách dùng hai chấm, chấm phẩy đã dùng để ngăn các mục.
 - road, || Phẩy không đủ để mở danh sách sau một câu trọn nghĩa.
 - road || Thiếu dấu mở danh sách.
 E Câu trọn nghĩa, rồi hai chấm mở danh sách ba loại cây.
 #FSS E
-P The oldest of the three brothers ______ in the same small house where all of them were born. His brothers visit him there every Sunday.
+P The oldest of the three brothers ______ in the same small house where all of them were born. His brothers visit him there every Sunday. He has never wanted to live anywhere else.
 + lives
 - live || Chủ ngữ là the oldest (số ít).
 - living || Không phải động từ chia.
@@ -162,14 +162,14 @@ P While she was cleaning the attic, my aunt discovered a box of letters that her
 - has written || Hiện tại hoàn thành không hợp với mốc quá khứ.
 E Việc viết thư xảy ra trước việc tìm thấy: quá khứ hoàn thành.
 #FSS M
-P Violins need bows, trumpets need mouthpieces, and drums need sticks. Unlike the other instruments in the orchestra, ______
+P Violins need bows, trumpets need mouthpieces, and drums need sticks. Almost every musician who plays in an orchestra has something to carry besides an instrument. Unlike the other instruments in the orchestra, ______
 + the harp is played without a bow, a mouthpiece, or a stick.
 - playing the harp requires no bow, mouthpiece, or stick. || So "instruments" với "playing": không cùng loại.
 - a harpist does not need a bow, a mouthpiece, or a stick. || So nhạc cụ với người chơi.
 - the harp's strings are played with no bow, mouthpiece, or stick. || So nhạc cụ với dây đàn, không phải với cây đàn.
 E "Unlike the other instruments" phải so với một nhạc cụ: the harp.
 #TRA E
-P Bats sleep hanging upside down. This position may look uncomfortable. ______ it lets them drop into the air and begin to fly at once.
+P Bats sleep hanging upside down. This position may look uncomfortable. ______ it lets them drop into the air and begin to fly at once. Their wings are not strong enough to lift them easily from the ground.
 + However,
 - For this reason, || Trông khó chịu không phải lý do để bay nhanh.
 - Similarly, || Không so sánh hai điều giống nhau.

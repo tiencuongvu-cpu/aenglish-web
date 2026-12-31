@@ -75,7 +75,7 @@ Q Based on the text, what does the explorer expect that he will have to do durin
 - Persuade others to turn back if the danger is too great || Không nói quay về.
 E "Not only to raise the spirits of others, but sometimes to sustain my own": vừa vực người khác, vừa vực chính mình.
 #COT E
-P A scientist believes that sea turtles use Earth's magnetic field to find their way across the ocean.
+P Young sea turtles swim thousands of kilometers through open water, where there is no land to guide them. A scientist believes that sea turtles use Earth's magnetic field to find their way across the ocean.
 Q Which finding, if true, would most directly support the scientist's belief?
 + Turtles in a tank turned and swam in a new direction when magnets changed the field around the tank.
 - Turtles in a tank swam more slowly when the water in the tank was colder than the water in the ocean. || Nói về nhiệt độ, không nói về từ trường.
@@ -118,7 +118,7 @@ P Doctors in one hospital were reminded to wash their hands by signs of two kind
 - believed that patients should wash their hands more often than doctors do. || Không nói bệnh nhân rửa tay.
 E Biển "bảo vệ bạn" vô tác dụng, biển "bảo vệ bệnh nhân" có tác dụng: họ quan tâm tới bệnh nhân hơn.
 #BOU E
-P The train was three hours ______ nobody on the platform complained, because the station's cat had climbed into the stationmaster's hat and fallen asleep.
+P The train was three hours ______ nobody on the platform complained, because the station's cat had climbed into the stationmaster's hat and fallen asleep. Someone took a photograph, and it was in the newspaper the next day.
 + late, but
 - late but || Hai mệnh đề độc lập nối bằng but cần dấu phẩy.
 - late, || Comma splice.
@@ -132,7 +132,7 @@ P Chocolate is made from the seeds of the cacao ______ which grows only in warm,
 - tree: || Hai chấm không dùng trước mệnh đề which.
 E Mệnh đề which bổ sung thông tin: ngăn bằng dấu phẩy.
 #BOU M
-P The team's youngest ______ had never seen snow before the tournament in Norway. She scooped some up, tasted it, and laughed.
+P The team's youngest ______ had never seen snow before the tournament in Norway. She scooped some up, tasted it, and laughed. Then she ran back inside to call her mother.
 + player, Amina Diallo,
 - player, Amina Diallo || Tên là phần chú thích mở bằng phẩy, phải đóng bằng phẩy.
 - player Amina Diallo, || Thiếu phẩy mở.

@@ -119,7 +119,7 @@ P Linguists compared the speech of grandparents and grandchildren in a remote va
 - had spent more time with grandparents than with strangers. || Không giải thích vì sao mạnh hơn cả ông bà.
 E Mạnh hơn ông bà, và mạnh nhất trước người lạ: họ dùng nó để thể hiện quê quán.
 #BOU E
-P Bamboo is often mistaken for a ______ in fact, it is a giant grass, and it can be cut again and again without being replanted.
+P Bamboo is often mistaken for a ______ in fact, it is a giant grass, and it can be cut again and again without being replanted. Some kinds grow almost a meter in a single day.
 + tree;
 - tree, || Comma splice: "in fact" không phải liên từ.
 - tree || Hai câu dính liền.
@@ -133,14 +133,14 @@ P Nobody at the auction recognized the small gray painting until a ______ who ha
 - student: || Hai chấm cắt chủ ngữ khỏi mệnh đề bổ nghĩa.
 E Phần chèn "who had come in only to escape the rain" cần cặp phẩy.
 #BOU M
-P The biologist Ynes Mexia began her career at fifty-five and collected more than 145,000 plant ______ about five hundred of them were new to science.
+P The biologist Ynes Mexia began her career at fifty-five and collected more than 145,000 plant ______ about five hundred of them were new to science. She went on collecting until shortly before her death in 1938.
 + specimens;
 - specimens, || Comma splice.
 - specimens || Hai câu dính liền.
 - specimens, of which || "Of which about five hundred of them" thừa.
 E Hai mệnh đề độc lập: chấm phẩy.
 #BOU H
-P Not all of the city's ______ the ones that carried trams, for instance, had steel plates hidden beneath the stone—were strong enough to support a tank.
+P Not all of the city's ______ the ones that carried trams, for instance, had steel plates hidden beneath the stone—were strong enough to support a tank. Engineers discovered the plates only by accident.
 + bridges—
 - bridges, || Phần chèn đóng bằng gạch ngang thì mở bằng gạch ngang.
 - bridges; || Chấm phẩy cắt chủ ngữ khỏi động từ were.
@@ -161,7 +161,7 @@ P An octopus has three hearts. Two of them pump blood through the gills, and the
 - the animal || Thiếu sở hữu trước body.
 E Cơ thể CỦA con vật (một con): the animal's.
 #FSS H
-P Most of the cards in a person's wallet say something about who that person is. Unlike a passport, which proves a person's nationality, ______
+P Most of the cards in a person's wallet say something about who that person is. A bank card says that a certain bank has agreed to trust its owner. Unlike a passport, which proves a person's nationality, ______
 + a library card proves only that its owner has promised to return things.
 - library card holders prove only that they have promised to return things. || So hộ chiếu với người.
 - the owner of a library card proves only a promise to return things. || So hộ chiếu với người chủ thẻ.

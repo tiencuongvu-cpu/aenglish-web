@@ -75,7 +75,7 @@ Q Based on the text, how does the Mole react to the boat?
 - He asks how it was put together. || Mole chưa hiểu cách dùng, nhưng không hỏi về cách đóng thuyền.
 E "The Mole's whole heart went out to it at once": yêu thích ngay lập tức.
 #COT E
-P Zookeeper Marta Ruiz believes that the zoo's elephants are calmer on days when they are given puzzles that hide food inside.
+P Animals in zoos can become restless when they have nothing to do. Zookeeper Marta Ruiz believes that the zoo's elephants are calmer on days when they are given puzzles that hide food inside.
 Q Which finding, if true, would most directly support Ruiz's belief?
 + The elephants pace and swing their heads much less on days with puzzles than on days without them.
 - The elephants eat about the same amount of food on days with puzzles as they do on days without them. || Lượng ăn không cho biết voi có bình tĩnh hay không.
@@ -126,7 +126,7 @@ P The museum's oldest clock was built in 1386 and has no ______ it tells the tim
 - face, but, || Thừa dấu phẩy sau but.
 E "The... clock was built... and has no face" và "it tells the time" đều là câu đủ: dùng chấm phẩy.
 #BOU E
-P After the rain stopped, the children ran outside to look for ______ worms, and anything else that had come up out of the wet ground.
+P After the rain stopped, the children ran outside to look for ______ worms, and anything else that had come up out of the wet ground. They put everything back before dinner.
 + snails,
 - snails || Danh sách ba mục cần phẩy sau mục đầu.
 - snails; || Danh sách đơn giản không dùng chấm phẩy.
@@ -161,7 +161,7 @@ P Yesterday the volunteers cleaned the beach, sorted the trash, and ______ the b
 - have taken || Hiện tại hoàn thành không đi với yesterday và phá song song.
 E Ba động từ song song ở quá khứ đơn: cleaned, sorted, took.
 #FSS M
-P When a chameleon changes color, ______ usually showing its mood or adjusting its temperature, not hiding from enemies as many people suppose.
+P When a chameleon changes color, ______ usually showing its mood or adjusting its temperature, not hiding from enemies as many people suppose. Some chameleons can change color in less than half a minute.
 + it is
 - they are || A chameleon là số ít.
 - one is || "One" không thay cho con vật cụ thể vừa nêu.

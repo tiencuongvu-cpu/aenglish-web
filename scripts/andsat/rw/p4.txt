@@ -39,7 +39,7 @@ Q Which choice best states the main purpose of the text?
 - To suggest that bottle caps make better homes than shells do || Nắp chai là dấu hiệu thiếu vỏ.
 E Câu cuối là lời khuyên; các câu trước là lý do.
 #TSP X
-P The following text is adapted from an essay on letters. My great-aunt answered every letter on the day that it arrived, and answered it completely: each question in its order, each kindness thanked for, the weather given last. I have a drawer of these replies. They are models of attention, and I cannot read three of them in a row. It has taken me years to see what is missing. She never once, in forty years, asked me anything.
+P The following text is adapted from an essay on letters. My great-aunt answered every letter on the day that it arrived, and answered it completely: each question in its order, each kindness thanked for, the weather given last. If I wrote that I had a cold, she hoped that it was better; if I wrote that I had moved, she copied out the new address to show that she had it. I have a drawer of these replies. They are models of attention, and I cannot read three of them in a row. My cousins, who had letters of the same kind, say the same, and there was nothing in them to which anyone could object. It has taken me years to see what is missing. She never once, in forty years, asked me anything.
 Q Which choice best describes the main purpose of the text?
 + To consider how a correspondent's faithful replies concealed a kind of distance
 - To praise a relative for habits of courtesy that people today have mostly abandoned || Dừng lại ở nửa đầu; câu cuối đảo chiều.
@@ -93,8 +93,8 @@ Q Based on the texts, what would the author of Text 2 most likely say about the 
 - Their results are based on chapters that were too short to be useful. || Không nói độ dài.
 E Text 2: khi buộc dừng lại viết một câu, đọc màn hình cũng tốt như giấy.
 #CTC X
-P1 Why do people help strangers whom they will never meet again? Economist Yusuf Adan answers that such help is a habit formed in small communities, where a kindness was usually returned. In a city of millions the habit no longer pays, but habits outlive their reasons.
-P2 In an experiment in nine countries, players could give money anonymously to a stranger. Those who gave the most came not from the smallest communities but from the societies in which people most often traded with outsiders.
+P1 Why do people help strangers whom they will never meet again? Economist Yusuf Adan answers that such help is a habit formed in small communities, where a kindness was usually returned. In a city of millions the habit no longer pays, but habits outlive their reasons. We hold doors for strangers, he says, as we salt our food before tasting it.
+P2 In an experiment in nine countries, players could give money anonymously to a stranger. They were told, truthfully, that no one, not even the researchers, would know who had given what, and that they would never be asked to play again. Those who gave the most came not from the smallest communities but from the societies in which people most often traded with outsiders.
 Q Which choice best describes the significance of the finding in Text 2 for Adan's explanation?
 + It is difficult to reconcile with the explanation, since those from small communities should have been the most generous.
 - It confirms the explanation, since it shows that people will help strangers even when no one knows that they have done so. || Đúng một phần (ẩn danh), nhưng bỏ qua ai cho nhiều nhất.
@@ -159,7 +159,7 @@ Q Which quotation from the poem most effectively illustrates the claim?
 - "Learn which boards creak, and step across them late, / so that the baby sleeps and you can read." || Mẹo thực tế trong nhà.
 E Chăm đồ cũ (tra dầu bản lề) + gắn với người từng dùng (my mother's hand is in that door).
 #COT H
-P In the early 1700s, people in one country began to wash their floors and walls more often than before. Historian Clara Nwosu argues that the spread of cheap window glass, not a change in religious belief, was the reason: once rooms were bright, dirt could be seen.
+P In the early 1700s, people in one country began to wash their floors and walls more often than before. Historian Clara Nwosu argues that the spread of cheap window glass, not a change in religious belief, was the reason: once rooms were bright, dirt could be seen. Other historians have pointed out that sermons of the time praised cleanliness as a duty, and that a person who believed them might have reached for a broom in the dark.
 Q Which finding, if true, would most strongly support Nwosu's argument?
 + In regions that shared the same religious practices, sales of brooms and soap rose first in towns where glass windows had become common.
 - Religious leaders throughout the country gave more sermons about cleanliness in the years after glass became cheap than in the years before. || Ủng hộ cách giải thích đối thủ.
@@ -167,7 +167,7 @@ Q Which finding, if true, would most strongly support Nwosu's argument?
 - People in regions without glass windows described their own houses as clean in letters written before and after glass became cheap. || Không cho thấy kính gây thay đổi.
 E Giữ tôn giáo như nhau, chỉ khác có kính hay không, và chổi, xà phòng bán chạy trước ở nơi có kính.
 #COT H
-P On a hill above the river stand the remains of forty stone houses in which no one has lived for more than three thousand years. No written record explains why the people left. A researcher claims that the ancient settlement was abandoned gradually and by choice, rather than suddenly in response to a disaster.
+P On a hill above the river stand the remains of forty stone houses in which no one has lived for more than three thousand years. No written record explains why the people left. A researcher claims that the ancient settlement was abandoned gradually and by choice, rather than suddenly in response to a disaster. Visitors usually prefer the second idea and ask the guide which disaster it was; the guide, who has worked there for years, has learned to say that several have been suggested.
 Q Which finding from the site, if true, would most directly support the researcher's claim?
 + Valuable tools are missing from nearly every house, and the dates of the last repairs differ from house to house by as much as forty years.
 - Valuable tools were left on the floors of many houses, along with meals that appear to have been prepared but never eaten by anyone. || Dấu hiệu bỏ chạy đột ngột.
@@ -183,7 +183,7 @@ Q Which finding, if true, would most directly support the student's claim?
 - Bean plants stopped growing when the weather became too cold for them in autumn. || Nói về nhiệt độ.
 E Chỉ một nguồn sáng và cây đều nghiêng về phía đó.
 #COT X
-P Linguist Hana Petrov claims that children learn the word for a new object from the direction of a speaker's gaze: hearing an unknown word, a child assumes that it names whatever the speaker is looking at, not whatever the child is looking at.
+P Infants are surrounded by talk about things that are out of sight, out of reach, or of no interest to them, and yet by the age of two most have attached hundreds of words to the right objects. Linguist Hana Petrov claims that children learn the word for a new object from the direction of a speaker's gaze: hearing an unknown word, a child assumes that it names whatever the speaker is looking at, not whatever the child is looking at. On an ordinary day the two usually coincide, since parents tend to name what a child is already watching, and for that reason recordings made at home cannot settle the question.
 Q Which experimental result, if true, would most directly support Petrov's claim over the alternative that children attach new words to the object they themselves are attending to?
 + When a speaker said "dax" while looking into a bucket and the child was holding a toy, the child later used "dax" for the object in the bucket.
 - When a speaker said "dax" while looking at the toy that the child was holding, the child later used "dax" for that toy rather than for others. || Hai giả thuyết cho cùng kết quả: người nói và đứa trẻ nhìn cùng một vật.

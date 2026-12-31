@@ -116,7 +116,7 @@ E Kỷ luật (sáu giờ, sai năm phút là hết) + bát canh mỗi tối mà
 P Archivists speak of "silences" in historical records: the farm workers who appear only as numbers in an account book, the servants named only when they were dismissed. Historian Celia Marsh argues that such silences are themselves a kind of evidence. To notice that a household listed the names of its horses but not of its cooks is to learn something about that household which no letter would have stated.
 Q Which choice best states the main idea of the text?
 + What historical records leave out can reveal the attitudes of those who made them.
-- Historians should rely on account books more than on personal letters. || Không so sánh giá trị hai loại tài liệu.
+- Historians who study workers and servants should rely on account books more than on personal letters. || Marsh không so độ tin cậy của hai loại tài liệu.
 - Missing records make it impossible to study the lives of workers and servants. || Trái: Marsh nói sự vắng mặt cũng là bằng chứng.
 - Wealthy households usually kept better records of animals than of land. || Chi tiết con ngựa bị bóp méo.
 E "Silences are themselves a kind of evidence"; ví dụ ghi tên ngựa mà không ghi tên người nấu bếp cho biết thái độ của gia đình.
@@ -137,10 +137,10 @@ Q Which finding, if true, would most directly support Haddad's argument?
 - Benches in the city's parks are used most often by younger residents who are waiting for friends. || Nói về nhóm khác và mục đích khác.
 E Lập luận có hai mắt xích: người lớn tuổi đi xa hơn VÀ nhờ ghế để nghỉ. Đáp án có cả hai.
 #COT H
-P When a large employer shuts its doors, the damage spreads well beyond the people who worked there. Economist Lena Fischer hypothesizes that when a town's only factory closes, local restaurants suffer mainly because remaining residents grow cautious about spending, not because residents move away.
+P When a large employer shuts its doors, the damage spreads well beyond the people who worked there. Economist Lena Fischer hypothesizes that when a town's only factory closes, local restaurants suffer mainly because remaining residents grow cautious about spending, not because residents move away. Residents who still have jobs, she reasons, see their neighbors' misfortune and begin to put money aside, and eating out is the first pleasure that they give up.
 Q Which finding about a town whose factory closed, if true, would most directly support Fischer's hypothesis?
 + Restaurant sales fell by a third in the first year, although the town's population and the average income of those still employed barely changed.
-- Restaurant sales fell by a third in the first year, during which time nearly a third of the town's residents left for other cities. || Ủng hộ giả thuyết đối lập: dân chuyển đi.
+- Restaurant sales fell by a third in the first year, during which nearly a third of the town's residents, most of them former factory workers, left to look for work in other cities. || Ủng hộ đúng giả thuyết mà Fischer bác bỏ: người dân bỏ đi.
 - Restaurant sales recovered in the third year, when a new company bought the factory and rehired most of its workers. || Không phân biệt được hai cách giải thích.
 - Restaurant sales had been falling slowly for several years before the factory announced that it would close. || Gợi ý nguyên nhân có từ trước.
 E Giữ dân số và thu nhập không đổi mà doanh thu vẫn giảm: chỉ còn sự dè dặt chi tiêu giải thích được. Đáp án phải loại được "people move away".
@@ -236,19 +236,21 @@ P The painter Amrita Sher-Gil, the subject of a recent ______ worked quickly and
 - exhibition— || Mở bằng phẩy thì đóng bằng phẩy, không đổi sang gạch ngang.
 E Hai dấu ngăn phần chen phải cùng loại: phẩy và phẩy.
 #BOU H
-P Some of the letters were damaged by ______ others, stored in a metal box on an upper shelf, looked as if they had been written the week before.
+P The flood damaged fewer of the archive's letters than the curators had feared. Those on the lower shelves were stained by ______ others, stored in a metal box that a careful assistant had placed near the ceiling decades earlier, looked as if they had been written the week before.
 + water;
 - water, || Comma splice: hai vế đều có chủ ngữ và động từ (others... looked).
 - water || Run-on.
-- water: and || Sai cách dùng hai chấm.
+- water, with || Sau with không thể có mệnh đề có động từ chia (others looked).
 E Vế 2 có phần chen dài "stored in a metal box..."; bỏ đi còn "others looked..." là mệnh đề độc lập.
+K Đừng dừng ở "others, stored": đọc tiếp tới động từ looked. Vế sau có chủ ngữ + động từ, vậy là hai câu đầy đủ.
 #BOU H
-P Few people outside the profession know the name of the engineer ______ the bridge that carries half the city to work each day. Yet every spring she walks across it alone, listening for the small sounds that would tell her that a bolt had loosened.
+P Few of the commuters who pass over it each morning know the name of the engineer ______ the bridge that, by carrying the railway above the river rather than beside it, made the eastern half of the city possible; fewer still know that she inspected its bolts herself until she was eighty.
 + who designed
 - , who designed || Mệnh đề quan hệ cần thiết để biết kỹ sư nào, không dùng phẩy.
 - who, designed || Phẩy cắt chủ ngữ who khỏi động từ.
 - who designed, || Phẩy cắt động từ khỏi tân ngữ.
 E Bỏ "who designed the bridge..." thì không còn biết "the engineer" nào: mệnh đề hạn định, không có dấu phẩy.
+K Hỏi: bỏ mệnh đề who đi, người đọc còn biết "the engineer" nào không? Không biết thì mệnh đề cần thiết, không dùng phẩy.
 #FSS E
 P Drivers of heavy vehicles must take the long road around the lake this month. Neither of the two bridges ______ open to trucks. Repairs are expected to last until the end of June.
 + is
@@ -271,19 +273,21 @@ P Scientists tracking the whales noticed that the animals dived deeper, stayed d
 - were surfacing || Không cùng dạng với dived, stayed.
 E Ba động từ song song: dived, stayed, surfaced.
 #FSS H
-P Rachel Carson's Silent Spring describes what happens to birds, fish, and people when farm chemicals enter the water and the soil. Published in 1962 and quickly translated into a dozen languages, ______
+P Rachel Carson's Silent Spring describes what happens to birds, fish, and people when farm chemicals enter the water and the soil. Published in 1962, attacked at once by companies whose products it criticized, and quickly translated into many languages, ______
 + the book changed how the public thought about pesticides.
 - the public's view of pesticides was changed by the book. || Quan điểm không được "xuất bản".
-- its author changed how the public thought about pesticides. || Tác giả không được "dịch sang" các thứ tiếng.
+- its author changed how the public thought about pesticides. || Tác giả có thể bị công kích, nhưng không được "xuất bản" hay "dịch" ra nhiều thứ tiếng.
 - pesticides were viewed differently by the public because of the book. || Thuốc trừ sâu không được xuất bản.
-E Thứ được xuất bản và dịch là cuốn sách: "the book" phải đứng ngay sau dấu phẩy.
+E Thứ được xuất bản, bị công kích và được dịch là cuốn sách: "the book" phải đứng ngay sau dấu phẩy.
+K Một cụm có thể hợp với cả sách lẫn tác giả (attacked). Thử đủ ba cụm: chỉ cuốn sách hợp với cả ba.
 #FSS H
-P The number of visitors to the island ______ each summer, and a number of residents have begun renting out their homes. Some longtime inhabitants are pleased with the extra income, while others complain that they no longer know their neighbors.
+P Although the ferry runs less often than it used to, the number of visitors to the island ______ each summer, and a number of residents, including some who once campaigned against new hotels, have begun to rent out their homes.
 + grows
 - grow || "The number of" là số ít.
 - have grown || "The number of" là số ít.
 - are growing || "The number of" là số ít.
 E THE number of + danh từ số nhiều → động từ số ít. A number of → số nhiều (xem "have begun" ở vế sau).
+K Hai cụm gần giống nhau trong một câu: THE number of (số ít) và A number of (số nhiều). "Have begun" ở vế sau là mồi nhử.
 #TRA E
 P The trail through the forest is long, and it divides in several places. The hikers forgot to bring a map. ______ one of them had walked the trail many times before.
 + Fortunately,
@@ -306,12 +310,13 @@ P A blue powder turned red when it was placed under a hot lamp. The chemist want
 - On the contrary, || Không phủ định câu 1.
 E Câu 1 nêu MỤC ĐÍCH (wanted to be sure); câu 2 là việc làm để đạt mục đích.
 #TRA H
-P The poem has been praised for its simplicity. ______ its fourteen lines contain only one word of more than two syllables, and none of its sentences is longer than a line. The effect is of someone speaking quietly across a table.
+P Admirers of the poem have always spoken of its simplicity, and for once the critics agree with the admirers. ______ a linguist who analyzed it found that its fourteen lines contain only one word of more than two syllables and no sentence longer than a line. Simplicity of this kind, as her students discovered when they tried to imitate it, is very hard to achieve.
 + Indeed,
 - Nevertheless, || Chi tiết sau ủng hộ lời khen, không đối lập.
 - Consequently, || Đặc điểm bài thơ không phải hệ quả của lời khen.
-- Alternatively, || Không đưa ra lựa chọn khác.
+- By contrast, || Kết quả của nhà ngôn ngữ học cùng chiều với lời khen, không trái ngược.
 E Câu 2 đưa bằng chứng nhấn mạnh thêm điều vừa nói: Indeed.
+K Câu sau thêm bằng chứng mạnh hơn cho điều câu trước vừa nói. Đừng để câu cuối (very hard) kéo sang nghĩa đối lập.
 #SYN M
 N The okapi lives in the rain forests of the Democratic Republic of the Congo.
 N Its striped legs make it look like a zebra.

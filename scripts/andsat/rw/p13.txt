@@ -188,121 +188,138 @@ P The house had belonged to an instrument maker who died in 1962. Hanging from t
 - repairs were needed by dozens of violins. || "Repairs" không treo được.
 E Thứ treo trên trần phải đứng ngay sau dấu phẩy: dozens of violins.
 #FSS H
-P A museum in Vienna lets visitors listen to recordings of two pianists playing the same short piece. What makes the two recordings so different ______ not the notes, which are the same, but the silences between them.
+P The two recordings were made by the same pianist, in the same room, forty years apart. What makes them so different, according to museum guides who have listened to them every day for a decade, ______ not the notes, the speeds, or even the pianos but the lengths of the silences.
 + is
-- are || Bẫy: recordings, notes, silences đều số nhiều nhưng chủ ngữ là cả mệnh đề What...
+- are || Bẫy: recordings, guides, notes, lengths đều số nhiều, nhưng chủ ngữ là cả mệnh đề What...
 - have been || Số nhiều.
 - being || Không phải động từ chia.
 E Mệnh đề "What makes..." là chủ ngữ số ít: is.
+K Thay "What makes them so different" bằng "This": This is not the notes but... Danh từ số nhiều ở hai bên đều là nhiễu.
 #FSS H
-P The report found that the reliability of the city's older buses, some of which have been in service for thirty years, ______ higher than that of the buses bought last spring.
+P The report found that the reliability of the city's older buses, some of which had been in service for thirty years and most of which had been repaired with parts taken from others, ______ higher than that of the electric buses bought last spring.
 + was
 - were || Chủ ngữ là the reliability, không phải buses.
 - are || Số nhiều.
 - having been || Không phải động từ chia.
 E Bỏ "of the city's older buses" và phần giữa hai phẩy: the reliability was higher.
+K Chữ "that of" ở cuối là manh mối: that thay cho một danh từ số ít, chính là reliability.
 #FSS H
-P Political scientist Elinor Ostrom showed that communities can manage shared forests and fisheries well, a finding that ______ the common belief that shared resources are always ruined.
+P Elinor Ostrom studied forests, fisheries, and irrigation systems that communities manage together, and she showed that many of them have lasted for centuries, a finding that, as those who teach her work to economics students like to point out, ______ the belief that shared resources are always ruined.
 + contradicts
 - contradict || Chủ ngữ của that là a finding, số ít.
 - contradicting || Mệnh đề that... thiếu động từ chia.
 - to contradict || Không phải động từ chia.
 E A finding that contradicts: số ít, hiện tại vì phát hiện này vẫn có giá trị.
+K Gạch phần giữa hai phẩy "as those who teach...". Còn: a finding that ___ the belief. Students và those không phải chủ ngữ.
 #FSS H
-P The conductor requested that the soloist, whose flight had been delayed, ______ given an hour to rest before the rehearsal. He used it, she noticed, to walk quietly around the empty hall, clapping his hands and listening.
+P The conductor, who was herself known for rehearsing until midnight, surprised the orchestra by requesting that the soloist, whose flights had been delayed and whose luggage had been lost, ______ given an hour to rest before anyone asked her to play.
 + be
 - was || Request that (yêu cầu) dùng động từ nguyên mẫu, không chia quá khứ.
 - were || Sai dạng trong cấu trúc này.
 - is || Sai như was.
-E Request that + chủ ngữ + nguyên mẫu. Phần whose... giữa hai phẩy chỉ để che chỗ nối.
+E Request that + chủ ngữ + nguyên mẫu: requesting that the soloist be given. Phần whose... giữa hai phẩy chỉ để che chỗ nối.
+K Nhóm động từ yêu cầu (request, demand, insist, recommend) + that: động từ sau giữ nguyên mẫu dù cả câu ở quá khứ.
 #FSS H
-P The two arts are often compared, but they treat time in different ways. Unlike a photograph, which records a single instant, ______ The light on a painted wall may be that of morning, while the shadows are those of dusk.
+P The two arts are often compared, but they treat time in different ways. Unlike a photograph, which, however long the photographer may have waited for it, records a single instant of light, ______ In one famous harbor scene, the light on the walls is that of morning, while the shadows are those of dusk.
 + a painting may contain the changes of an entire afternoon.
 - painters may record the changes of an entire afternoon. || So một tấm ảnh với các họa sĩ: không cùng loại.
 - the changes of an entire afternoon may be contained in a painting. || So tấm ảnh với những thay đổi.
 - in a painting, an entire afternoon may change. || So sai đối tượng và sai nghĩa.
 E Unlike A, B: A và B phải cùng loại. A photograph so với a painting.
+K Khoanh từ đứng ngay sau Unlike: a photograph, không phải the photographer. Danh từ đầu tiên của đáp án phải cùng loại với nó.
 #FSS H
-P The island's birds, having evolved with no predators to fear, ______ visitors to walk within a meter of their nests. Biologists who come to count them must sometimes lift a curious bird out of their equipment bags.
+P The island's birds, having evolved over millions of years in the absence of any animal that might have taught them to be afraid, ______ visitors to walk within a meter of their nests, a trust that early sailors, who found them easy to catch, repaid badly.
 + allow
 - allows || Số ít; birds số nhiều.
 - allowing || Câu không còn động từ chính.
 - to allow || Không phải động từ chia.
-E Bỏ cụm having evolved...: The birds allow visitors.
+E Bỏ phần giữa hai phẩy: The birds allow visitors to walk within a meter.
+K Gạch cụm having evolved... afraid. Chủ ngữ birds chưa có động từ chia, và any animal (số ít) đứng gần chỗ trống là mồi nhử.
 #FSS H
-P Each of the poems that the critics had dismissed as childish ______ later set to music, some of them more than once. The poet, who could not read music, attended every performance and always sat near the door.
+P Each of the eleven poems that the critics of the day had dismissed as childish, and that the poet's own publisher had advised her to leave out of the book, ______ later set to music, some of them by composers who had never agreed about anything else.
 + was
 - were || Chủ ngữ là each, số ít.
 - have been || Số nhiều.
 - being || Không phải động từ chia.
 E Each... was. Poems và critics nằm trong phần bổ nghĩa.
+K Hai mệnh đề that đều bổ nghĩa cho poems. Gạch cả hai, còn "Each ___ later set to music".
 #FSS H
-P The physicist's notes suggest that she ______ the equation months before her rivals announced it, but she told no one at the time. Asked about it many years later, she said that she had wanted to be certain.
+P The physicist's notebooks, which her family released last year, suggest that she ______ the equation months before her rivals announced their solution in 1931, but a line in the margin, "not yet certain," may explain why she told no one at the time.
 + had solved
 - has solved || Hiện tại hoàn thành không đặt trước một mốc quá khứ.
 - solves || Hiện tại.
 - will have solved || Tương lai.
 E Việc giải xong trước lúc announced (quá khứ): quá khứ hoàn thành.
+K Suggest ở hiện tại chỉ là lời người viết. Việc giải xong xảy ra trước một mốc quá khứ khác (announced in 1931).
 #FSS H
-P The editors chose the photograph less for its beauty than for ______ it revealed about the crowd. In the background, behind the smiling winner, a dozen people are looking at something else.
+P The editors chose the photograph less for its beauty, which none of them defended, than for ______ it revealed about the crowd: behind the smiling winner, a dozen people are looking at something else.
 + what
 - that || "For that it revealed" sai: revealed thiếu tân ngữ.
 - how || How không làm tân ngữ cho revealed.
 - which || Thiếu danh từ để which thay thế.
 E Revealed cần tân ngữ; what = the thing that.
+K Revealed thiếu tân ngữ. Chỉ what vừa làm tân ngữ cho for, vừa làm tân ngữ cho revealed.
 #FSS H
-P Neither of the proposals that the architects submitted in May ______ into account the noise from the railway. Trains pass within sixty meters of the site every eight minutes, and the bedrooms in both designs face the tracks.
+P Neither of the proposals that the architects submitted in May, after a series of public meetings at which residents spoke of little else, ______ into account the noise from the railway, whose trains pass within sixty meters of the site every eight minutes.
 + takes
 - take || Neither là số ít.
 - are taking || Số nhiều.
 - having taken || Không phải động từ chia.
 E Chủ ngữ là neither (không cái nào trong hai): số ít.
+K Gạch hai mệnh đề và cụm "of the proposals". Còn "Neither ___ into account": neither là số ít.
 #FSS H
-P The town's founders, few of ______ had ever seen the sea, named its streets after ships. Visitors who walk along Schooner Street today are surprised to learn that the nearest harbor is nine hundred kilometers away.
+P The town's founders, farmers and shopkeepers from the interior, few of ______ had ever seen the sea, named its streets after ships, so that visitors who walk along Schooner Street today are nine hundred kilometers from the nearest harbor.
 + whom
 - who || Sau giới từ of cần dạng tân ngữ.
 - them || "Few of them had..." là câu độc lập, tạo comma splice.
 - which || Which không chỉ người.
 E Mệnh đề quan hệ sau giới từ, chỉ người: few of whom.
+K Động từ chính là named. Vậy "few of ___ had ever seen the sea" phải là mệnh đề phụ, them sẽ biến nó thành câu độc lập.
 #FSS H
-P Because the enzyme works only at low temperatures, researchers keep samples on ice, ______ them to the microscope just before each test. At room temperature, it stops working in less than two minutes and cannot be made to start again.
+P Because the enzyme stops working within two minutes at room temperature and cannot be made to start again, the researchers keep every sample on ice until the microscope has been focused, ______ it to the slide only when the camera is already running.
 + transferring
 - transferred || Đọc như động từ chia thứ hai mà không có liên từ, lại lệch thì.
 - they transfer || Tạo mệnh đề độc lập sau phẩy: comma splice.
 - transfers || Số ít, thiếu liên từ.
 E Cụm V-ing sau phẩy bổ nghĩa cho cách làm của researchers.
+K Mệnh đề chính là "the researchers keep every sample on ice". Phần sau phẩy không có liên từ nên không thể là động từ chia.
 #FSS H
-P The poet kept two drafts of her best-known poem, so readers can see exactly which lines she cut. Of the two drafts, the second is the ______, though it says nearly everything that the first one does.
+P Of the dozens of drafts that the poet burned, nothing is known, but two drafts of her best-known poem survive, and readers who set them side by side can see exactly which lines she cut. Of these two, the second is by far the ______, though it says nearly everything that the first one does.
 + shorter
 - shortest || So sánh nhất cần từ ba thứ trở lên.
 - more short || Tính từ ngắn thêm -er.
 - most short || Sai cả dạng lẫn cấp so sánh.
 E Chỉ có hai bản nháp: so sánh hơn, the shorter.
+K "Dozens of drafts" là mồi nhử kéo về so sánh nhất. Phạm vi so sánh thật là "of these two".
 #FSS H
-P Marine biologists report that the reef's recovery, which many had thought would take a century, ______ after only fifteen years. They credit a ban on fishing and an unusual run of cool summers.
+P Marine biologists report that the recovery of the reefs, which a survey of the damage had predicted would take at least a century, ______ after only fifteen years, a result that they credit to a ban on fishing and an unusual run of cool summers.
 + was nearly complete
 - were nearly complete || Chủ ngữ là recovery, số ít.
 - nearly completing || Không có động từ chia.
 - nearly complete || Thiếu động từ to be.
-E Khung: the reef's recovery was nearly complete.
+E Khung: the recovery of the reefs was nearly complete.
+K Động từ chia trong câu đều thuộc mệnh đề khác. Chủ ngữ chưa có động từ là the recovery, không phải the reefs.
 #FSS H
-P The bridge had carried traffic for only four months when it fell into the river on a windy morning. To understand why the bridge failed, ______ They placed it in a tunnel and slowly increased the speed of the air.
+P The bridge had carried traffic for only four months when, on a windy but not extraordinary morning, it twisted itself apart. To understand why a structure that had met every standard of its day had failed, ______ They placed it in a tunnel and slowly increased the speed of the air.
 + engineers built a model one-tenth its size.
 - a model one-tenth its size was built. || Mô hình không muốn "hiểu"; cần người làm việc đó.
 - the failure was studied using a model. || "The failure" không tìm hiểu gì.
 - building a model was the engineers' first step. || Chủ ngữ "building" không phải người muốn hiểu.
 E To understand... là mục đích của ai? Của engineers. Danh từ đó phải đứng ngay sau phẩy.
+K Bỏ hết phần why..., chỉ hỏi: ai muốn understand? Phải là người, và chữ They ở câu sau cũng cần chỉ người đó.
 #FSS H
-P The Lantern Festival has grown so popular that visitors can hardly move between the stalls. The festival's organizers have announced that ______ considering a move to a larger park. A decision is expected before the end of the year.
+P The organizers of the Lantern Festival, which has grown so popular that visitors can hardly move between its stalls, have announced that ______ considering a move to a larger park, though not, they added, before next year.
 + they're
 - their || Their = của họ, cần danh từ theo sau.
 - there || There = ở đó.
 - theirs || Theirs = cái của họ.
 E They're = they are: they are considering.
+K Thử thay bằng they are: "they are considering a move" đọc được, vậy là they're.
 #FSS H
-P The spread of coffeehouses in the seventeenth century, along with cheaper printing and faster mail, ______ to have changed how merchants shared news. Prices that had once taken weeks to travel from one port to another were being discussed over breakfast.
+P The spread of coffeehouses in the late seventeenth century, along with cheaper printing, faster mail, and the habit of reading newspapers aloud, ______ to have changed how merchants shared news: prices that had once taken weeks to travel between ports were soon being discussed over breakfast.
 + seems
 - seem || Chủ ngữ là the spread; "along with..." không cộng vào chủ ngữ.
 - seeming || Không phải động từ chia.
 - have seemed || Số nhiều.
 E Bỏ mọi cụm giới từ và phần giữa hai phẩy: The spread seems.
+K Along with, as well as, together with không cộng vào chủ ngữ như and. Danh sách dài phía sau chỉ là nhiễu.

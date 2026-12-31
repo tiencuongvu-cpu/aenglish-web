@@ -1,5 +1,5 @@
 #FSS X
-P Not only the paintings but also the frame that the artist carved for them ______ been damaged by the damp. Specialists will treat the wood first, since it has begun to split along the lines of the carving.
+P Not only the eleven small paintings, which hung for years above a leaking pipe, but also the frame that the artist carved for them ______ been damaged by the damp, and specialists have decided to treat the wood first, since it has begun to split along the lines of the carving.
 + has
 - have || Bẫy: paintings và them số nhiều, nhưng động từ theo danh từ sau but also.
 - are || Số nhiều, và are been là sai.
@@ -7,7 +7,7 @@ P Not only the paintings but also the frame that the artist carved for them ____
 E Not only A but also B: chia theo B. B là the frame, số ít.
 K Coi nó như either/or, neither/nor: danh từ GẦN động từ quyết định. Rồi gạch bỏ mệnh đề "that the artist carved for them" để khỏi bị them đánh lừa.
 #FSS X
-P She is one of those rare teachers who ______ silence as carefully as speech. When a student gives a wrong answer, she waits, and more often than not the student finds the right one without help.
+P She is one of those rare teachers who, in a profession that rewards the quick answer and the confident voice, ______ silence as carefully as speech: when a student gives a wrong answer, she waits, and more often than not the student finds the right one without help.
 + use
 - uses || Bẫy: who thay cho teachers, không thay cho one.
 - using || Không phải động từ chia.
@@ -15,15 +15,15 @@ P She is one of those rare teachers who ______ silence as carefully as speech. W
 E Who = those rare teachers (số nhiều): those teachers who use.
 K Hỏi: có bao nhiêu giáo viên dùng sự im lặng khéo như vậy? Cả nhóm "those teachers", và cô là một trong số đó. Vậy động từ số nhiều. (So với "the only one of the teachers who uses": số ít.)
 #FSS X
-P Had the letter not been misaddressed, the treaty ______ signed a year earlier, and a great many people would have been spared. The messenger, it was later discovered, had carried it to a town of the same name on the other side of the river.
+P Had the letter, which was carried on foot across two mountain passes by a messenger who could not read it, not been addressed to the wrong one of two towns with the same name, the treaty ______ signed a year earlier, and a great many people on both sides would have been spared.
 + would have been
 - had been || Vế chính của điều kiện trái quá khứ cần would have.
 - will have been || Tương lai hoàn thành.
 - was || Khẳng định sự thật, trong khi câu nói điều không xảy ra.
-E Had the letter not been = If the letter had not been. Vế chính: would have been.
+E Had the letter not been = If the letter had not been. Mệnh đề which... chen giữa letter và not. Vế chính: would have been.
 K Had đứng đầu câu mà không có dấu hỏi: đảo ngữ của If. Vế thứ hai "would have been spared" cho sẵn mẫu phải theo.
 #FSS X
-P The sculptor said of her tools that she trusted those that had belonged to her teacher more than ______ that she had bought herself, however fine. Twice she refused to replace a chisel that had been sharpened almost to nothing.
+P The sculptor, who twice refused to replace a chisel that had been sharpened almost to nothing, said of her tools that she trusted those that had belonged to her teacher more than ______ that she had bought herself, however fine the steel and however famous the maker.
 + any
 - it || Số ít, trong khi đang nói về dụng cụ nói chung.
 - them || Them không nhận mệnh đề that... theo sau.
@@ -31,15 +31,15 @@ P The sculptor said of her tools that she trusted those that had belonged to her
 E "Any that she had bought herself" = bất kỳ dụng cụ nào cô tự mua; hợp với "however fine".
 K Sau chỗ trống có mệnh đề "that she had bought": từ cần điền phải là từ có thể được mệnh đề quan hệ bổ nghĩa (those, any, one), không phải đại từ nhân xưng.
 #FSS X
-P Behind the success of the two expeditions ______ years of planning by people whose names appear in neither official report. They arranged the ships, bought the food, and calculated how much of it each person would eat on each day of the journey.
+P Behind the success of the two expeditions, for which the leaders were given medals, a parade, and a street in the capital, ______ years of planning by people whose names appear in neither official report: they arranged the ships, bought the food, and calculated how much of it each person would eat each day.
 + lie
-- lies || Bẫy: success số ít, nhưng nó nằm sau giới từ Behind.
+- lies || Bẫy: success và "a street" đều số ít, nhưng cả hai nằm trong phần mở đầu, không phải chủ ngữ.
 - lying || Không phải động từ chia.
 - has lain || Số ít.
 E Câu đảo: "Years of planning lie behind the success." Chủ ngữ là years.
 K Câu mở bằng giới từ: chủ ngữ chưa xuất hiện. Đảo lại câu, tìm danh từ sau động từ: years of planning, số nhiều.
 #FSS X
-P The librarian had kept the old book on a low shelf, where it held a window open in summer. Having been told for years that the manuscript was worthless, ______
+P The librarian had kept the old book on a low shelf, where, in summer, it was used to hold a window open. Having been told for years, by two directors and a visiting professor, that the manuscript was worthless and that the shelf would be better given to a plant, ______
 + the librarian was slow to believe the expert who valued it at a million dollars.
 - the expert's valuation of a million dollars was slow to convince the librarian. || "The expert's valuation" không phải người được bảo suốt nhiều năm.
 - a million dollars was a value that the librarian was slow to believe. || "A million dollars" không được ai bảo gì.
@@ -47,7 +47,7 @@ P The librarian had kept the old book on a low shelf, where it held a window ope
 E Ai đã "been told"? The librarian. Người đó phải đứng ngay sau dấu phẩy.
 K Cả bốn câu đều đúng ngữ pháp nếu đứng một mình. Lỗi nằm ở chỗ nối. Gạch chân người làm hành động trong cụm mở đầu, rồi chỉ đọc danh từ ĐẦU TIÊN của mỗi đáp án.
 #FSS X
-P The committee, whose members rarely agree on anything, ______ unanimous in its praise of the design. At the meeting, not one of the seven asked for a change, and the chair wondered aloud whether they were feeling well.
+P The hospital's design committee, whose members, drawn from four departments that compete for the same money, rarely agree on anything, ______ unanimous in its praise of the plan: not one of the seven asked for a change, and the chair wondered aloud whether they were all feeling well.
 + was
 - were || Its cho biết committee được coi là số ít.
 - have been || Số nhiều.
@@ -55,15 +55,15 @@ P The committee, whose members rarely agree on anything, ______ unanimous in its
 E Danh từ tập hợp + its: số ít, was.
 K Members nằm trong mệnh đề whose, đừng chia theo nó. Từ "its" ở phía sau là bằng chứng chắc chắn rằng câu coi committee là số ít.
 #FSS X
-P The astronomer calculated that the comet, last seen in 1910, ______ in 1986, and when that year came, crowds gathered on hillsides to look for it. They saw only a faint smudge, for it passed much farther from Earth than it had the time before.
+P In 1911, using nothing but a pencil and the records of earlier visits, the astronomer calculated that the comet, which had just faded from view, ______ in 1986, a year that she knew she would not live to see, and she left a sealed note for whoever would be watching.
 + would return
-- will return || Người tính ở quá khứ (calculated), và 1986 đã qua.
+- will return || Người tính ở quá khứ (calculated), nên will phải lùi thành would.
 - returns || Hiện tại, lệch với cả câu.
 - has returned || Hiện tại hoàn thành không đi với mốc 1986.
 E Tương lai nhìn từ quá khứ: would + V.
 K Đặt mình vào lúc "calculated": 1986 còn ở phía trước, nên là tương lai; nhưng kể bằng quá khứ, nên will thành would.
 #FSS X
-P The rules forbid anyone but the two archivists and ______ to open the case. In the forty years since the case was sealed, it has been opened only twice, and on both occasions she was the one who held the key.
+P The rules that the founder wrote for the archive, and that no director since has dared to change, forbid anyone but the two senior archivists and ______ to open the case, which is why, on the only two occasions when it has been opened, she was the one who held the key.
 + her
 - she || Sau but (= except, giới từ) cần dạng tân ngữ.
 - hers || Hers = cái của cô ấy.
@@ -71,15 +71,15 @@ P The rules forbid anyone but the two archivists and ______ to open the case. In
 E "Anyone but the archivists and her": but là giới từ, theo sau là tân ngữ.
 K Bỏ phần "the two archivists and" rồi đọc: "forbid anyone but ___ to open". But mang nghĩa "trừ", nên dùng her.
 #FSS X
-P In the 1950s, scholars believed that they had nearly deciphered the writing on the island's stone tablets. The more closely the inscriptions are studied, ______
+P In the 1950s, after a prize had been offered and a dozen solutions had been published, scholars believed that they had nearly deciphered the writing on the island's stone tablets. The more closely the inscriptions are studied and the more of them are found, ______
 + the less certain their meaning becomes.
 - their meaning becomes less certain. || The more... phải đi với the + so sánh hơn ở vế sau.
 - the less their meaning becomes certain than before. || Thừa than before, sai trật tự.
 - and their meaning becomes less certain. || Vế đầu không độc lập nên không nối bằng and.
-E Cấu trúc sóng đôi: The more..., the less....
+E Cấu trúc sóng đôi: The more..., the less.... Vế đầu có hai phần (the more closely..., and the more of them...).
 K Thấy The + so sánh hơn đứng đầu câu thì vế sau bắt buộc cũng mở bằng The + so sánh hơn. Sau đó tính từ (certain) đi ngay sau less.
 #FSS X
-P The critics' complaint, that the play has no plot, and the audience's, that it has too much, ______ in the program side by side. The author, who chose the quotations himself, printed them without any comment.
+P The critics' complaint, that the play has no plot, and the audience's, that it has far too much and that most of it takes place offstage, ______ side by side in the program, where the author, who chose the quotations himself, printed them without any comment.
 + appear
 - appears || Có hai lời than nên chủ ngữ số nhiều.
 - appearing || Không phải động từ chia.
@@ -87,7 +87,7 @@ P The critics' complaint, that the play has no plot, and the audience's, that it
 E Chủ ngữ ghép: "The critics' complaint and the audience's (complaint) appear".
 K Gạch hai mệnh đề that... nằm giữa phẩy. Còn lại: "The critics' complaint and the audience's ___". Audience's = audience's complaint, tức là hai lời than.
 #FSS X
-P It was the violinist, not the composers whose works she played, ______ to be remembered. Her recordings still sell in every country where there are shops to sell them, while most of their names have to be looked up.
+P Although the posters printed their names in larger letters than hers, it was the violinist, not the composers whose works she played, ______ to be remembered: her recordings still sell in every country where there are shops to sell them, while most of their names have to be looked up.
 + who was
 - who were || Bẫy: composers số nhiều nằm trong phần "not...", bị loại khỏi chủ ngữ.
 - which was || Which không chỉ người.

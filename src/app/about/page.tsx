@@ -1,6 +1,7 @@
 import AnAvatar from "@/components/AnAvatar";
 import { HELLO_SLUG } from "@/lib/posts";
 import { publishedPosts } from "@/lib/content/cache";
+import AppPromo from "@/components/AppPromo";
 import BookPromo from "@/components/BookPromo";
 import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
@@ -30,6 +31,7 @@ const PROMISES = [
   "Small online classes, so the teacher knows every student by name.",
   "Exam practice in the style of Cambridge English at every level (A2 Key, B1 Preliminary, B2 First, C1 Advanced, C2 Proficiency) and Academic IELTS, with full mock tests at real exam timing, never copied material.",
   "Our own books: the six-book Academic IELTS series and a Core English book for every level from A1 to C2. Read them online or download the PDF, free for every member and updated whenever we add new material.",
+  "A free app for Android, iPhone, iPad, Mac and Windows, with the same account and the same progress as the website.",
   "Writing and Speaking marked at once by a panel of AI examiners against the IELTS band descriptors, with the reason for every mark. When they disagree, a third examiner marks it, and on our courses your teacher checks it too.",
   "We only celebrate students in the Hall of Fame when they (or their parents) agree.",
   "Honest advice: if a course is not right for you, we will tell you.",
@@ -170,6 +172,10 @@ export default async function AboutPage() {
           <div className="container-x">
             <BookPromo from="about" />
           </div>
+        </section>
+
+        <section className="container-x pt-16 sm:pt-20 [@media(display-mode:standalone)]:hidden">
+          <AppPromo />
         </section>
 
         <section className="container-x py-16 sm:py-20">

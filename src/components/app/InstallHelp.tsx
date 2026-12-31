@@ -25,12 +25,12 @@ export function YourDevice() {
 }
 
 /** "Install now": only shown when Chrome or Edge offers its own one-tap install. */
-export function InstallButton() {
+export function InstallButton({ label = "Install now" }: { label?: string }) {
   const ready = useSyncExternalStore(onInstallChange, canInstall, () => false);
   if (!ready) return null;
   return (
     <button type="button" className="btn btn-blue mt-4" onClick={() => void askInstall()} data-install-now>
-      Install now
+      {label}
     </button>
   );
 }

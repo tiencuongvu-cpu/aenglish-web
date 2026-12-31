@@ -1,6 +1,26 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": { "namespace": "android_app", "package_name": "online.aenglish.app", "sha256_cert_fingerprints": ["B9:17:1C:05:31:D9:74:91:F1:0A:10:10:BA:52:45:5F:97:84:28:FC:4C:CA:3D:3D:22:49:A2:CF:C0:D8:36:6D"] }
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "online.aenglish.app",
+      "sha256_cert_fingerprints": [
+        "B9:17:1C:05:31:D9:74:91:F1:0A:10:10:BA:52:45:5F:97:84:28:FC:4C:CA:3D:3D:22:49:A2:CF:C0:D8:36:6D"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "online.aenglish.adsat",
+      "sha256_cert_fingerprints": [
+        "5B:55:F2:7A:60:30:09:8A:C9:26:55:55:34:D3:49:73:11:B7:92:DA:0B:49:D2:7C:58:4A:6A:49:41:48:3E:95"
+      ]
+    }
   }
 ]

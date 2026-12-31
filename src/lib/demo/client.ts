@@ -15,6 +15,7 @@ import {
   FX_CLASSES,
   FX_MATERIALS,
   FX_MEMBERS,
+  FX_ADSAT,
   FX_PROFILES,
   FX_SUBMISSIONS,
 } from "./fixtures";
@@ -34,7 +35,7 @@ function db(): Record<string, Row[]> {
     // `email` is the sign-in (auth) email; username accounts have none (the internal address is used).
     // contact_email = "Email for tasks and messages": two username students already added one, so the
     // task emails and the weekly story email can be tried; the other username students have none yet.
-    profiles: FX_PROFILES.map((p) => ({ ...p, contact_email: DEMO_STUDENT_EMAILS[p.username ?? ""] ?? null, can_create_classes: true, is_test: false, created_at: iso(-24 * 20) })),
+    profiles: [...FX_PROFILES, ...FX_ADSAT].map((p) => ({ ...p, school: p.school ?? "aenglish", contact_email: DEMO_STUDENT_EMAILS[p.username ?? ""] ?? null, can_create_classes: true, is_test: false, created_at: iso(-24 * 20) })),
     classes: FX_CLASSES.map((c) => ({ ...c, course: c.id === C1 ? "B2" : c.id === C3 ? "A2" : null, created_at: iso(-24 * 20), ...(c.id === C1 ? { fee_amount: 1_500_000, fee_cycle: "month", fee_due_day: 5, fee_early_until: "2026-12-31", fee_early_percent: 30, teacher_share: 40 } : {}) })),
     ...demoFees(),
     // Aenglish points (migration 020): two teacher awards; and last month's teacher pay for An.
@@ -489,11 +490,23 @@ class Query implements PromiseLike<{ data: unknown; error: null; count: number |
     this.filters.push((r) => String(get(r, c) ?? "").toLowerCase().includes(needle));
     return this;
   }
+  not(c: string, op: string, v: unknown) {
+    this.filters.push((r) => {
+      const x = get(r, c) ?? null;
+      if (op === "is") return x !== v;
+      if (op === "in") return x != null && !String(v).slice(1, -1).split(",").includes(String(x));
+      if (op === "ilike") return x != null && !String(x).toLowerCase().startsWith(String(v).replace(/%/g, "").toLowerCase());
+      return x !== v;
+    });
+    return this;
+  }
   or(expr: string) {
-    const parts = expr.split(",").map((p) => p.split("."));
+    const parts = splitTop(expr).map((p) => p.split("."));
     this.filters.push((r) =>
       parts.some(([c, op, ...rest]) => {
         const v = rest.join(".");
+        if (op === "is") return (r[c] ?? null) === (v === "null" ? null : v);
+        if (op === "not" && rest[0] === "in") return r[c] != null && !v.slice(4, -1).split(",").includes(String(r[c]));
         if (op === "ilike") return String(r[c] ?? "").toLowerCase().includes(v.replace(/%/g, "").toLowerCase());
         return String(r[c]) === v;
       }),
@@ -786,6 +799,7 @@ export function createDemoClient(uid: string | null) {
             role: meta.role === "teacher" ? "teacher" : "student",
             status: "pending", // like the real trigger: everyone who signs up waits for approval
             bio: "",
+            school: meta.school === "adsat" ? "adsat" : "aenglish",
             contact_email: null,
             created_at: new Date().toISOString(),
           });

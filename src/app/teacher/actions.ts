@@ -5,6 +5,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { loginToEmail } from "@/lib/auth";
+import { belongs, classSchool, type School } from "@/lib/school";
 import { cleanEmail, MIGRATION_HINT, missingColumn } from "@/lib/contact-email";
 import { OTHER_CLASS, readCourseChoice } from "@/lib/class-course";
 import { canManage, classRole } from "@/lib/class-access";
@@ -87,15 +88,16 @@ export async function deleteClass(classId: string) {
 
 type NewStudent = { full_name: string; username: string; password: string };
 
-async function createOrFindStudent(s: NewStudent): Promise<{ id?: string; error?: string }> {
+async function createOrFindStudent(s: NewStudent, school: School): Promise<{ id?: string; error?: string }> {
   const admin = createAdminClient();
   const username = s.username.toLowerCase();
   if (!/^[a-z0-9._-]{3,30}$/.test(username)) {
     return { error: `Username "${s.username}" can only use lowercase letters, numbers, dots, dashes and underscores (3–30 characters).` };
   }
-  const { data: existing } = await admin.from("profiles").select("id, role").eq("username", username).maybeSingle();
+  const { data: existing } = await admin.from("profiles").select("*").eq("username", username).maybeSingle();
   if (existing) {
     if (existing.role !== "student") return { error: `"${username}" is not a student account.` };
+    if (!belongs(existing, school)) return { error: `The username "${username}" is already taken. Please choose another one.` };
     return { id: existing.id };
   }
   if (s.password.length < 6) return { error: `The password for ${username} needs at least 6 characters.` };
@@ -103,12 +105,18 @@ async function createOrFindStudent(s: NewStudent): Promise<{ id?: string; error?
     email: loginToEmail(username),
     password: s.password,
     email_confirm: true,
-    user_metadata: { full_name: s.full_name, username, role: "student" },
+    user_metadata: { full_name: s.full_name, username, role: "student", school },
   });
   if (error || !data.user) return { error: `Could not create ${username}: ${error?.message ?? "unknown error"}` };
   // New sign-ups start as "pending"; a student made by their teacher is approved straight away.
   await admin.from("profiles").update({ status: "active" }).eq("id", data.user.id).eq("role", "student");
   return { id: data.user.id };
+}
+
+/** New students belong to the school of the class they are made in. */
+async function schoolOfClass(supabase: Awaited<ReturnType<typeof createClient>>, classId: string): Promise<School> {
+  const { data } = await supabase.from("classes").select("*").eq("id", classId).maybeSingle();
+  return classSchool((data ?? {}) as { course?: string | null; course_request?: string | null });
 }
 
 async function assertOwnsClass(supabase: Awaited<ReturnType<typeof createClient>>, classId: string) {
@@ -144,7 +152,7 @@ export async function addStudent(classId: string, _prev: unknown, formData: Form
     full_name: str(formData, "full_name"),
     username: str(formData, "username"),
     password: str(formData, "password"),
-  });
+  }, await schoolOfClass(supabase, classId));
   if (res.error || !res.id) return { error: res.error };
   await supabase.from("class_members").upsert({ class_id: classId, student_id: res.id });
   revalidatePath(`/teacher/classes/${classId}`);
@@ -183,6 +191,7 @@ export async function setStudentEmail(studentId: string, _prev: unknown, formDat
 export async function addExistingStudents(classId: string, _prev: unknown, formData: FormData) {
   const supabase = await teacherClient();
   if (!canManage(await classRole(supabase, classId))) return { error: "You do not manage this class." };
+  const school = await schoolOfClass(supabase, classId);
   const ids = [...new Set(formData.getAll("student_id").map((v) => String(v).trim()).filter(Boolean))];
   if (!ids.length) return { error: "Tick at least one student first." };
   if (ids.length > 500) return { error: "Please add at most 500 students at a time." };
@@ -192,8 +201,8 @@ export async function addExistingStudents(classId: string, _prev: unknown, formD
   // In batches of 100 so the request address stays short.
   const admin = createAdminClient();
   const batches = Array.from({ length: Math.ceil(ids.length / 100) }, (_, i) => ids.slice(i * 100, i * 100 + 100));
-  const people = (await Promise.all(batches.map((b) => admin.from("profiles").select("id, role, status").in("id", b)))).flatMap((r) => r.data ?? []);
-  const ok = new Set(people.filter((p) => p.role === "student" && p.status === "active").map((p) => p.id as string));
+  const people = (await Promise.all(batches.map((b) => admin.from("profiles").select("*").in("id", b)))).flatMap((r) => r.data ?? []);
+  const ok = new Set(people.filter((p) => p.role === "student" && p.status === "active" && belongs(p, school)).map((p) => p.id as string));
   const bad = ids.filter((x) => !ok.has(x)).length;
   if (bad) return { error: `${bad} of the chosen accounts ${bad === 1 ? "is" : "are"} not an active student account. Nothing was added. Reload the page and try again.` };
 
@@ -214,6 +223,7 @@ export async function addExistingStudents(classId: string, _prev: unknown, formD
 export async function importStudents(classId: string, _prev: unknown, formData: FormData) {
   const supabase = await teacherClient();
   await assertOwnsClass(supabase, classId);
+  const school = await schoolOfClass(supabase, classId);
   const lines = str(formData, "csv")
     .split(/\r?\n/)
     .map((l) => l.trim())
@@ -234,7 +244,7 @@ export async function importStudents(classId: string, _prev: unknown, formData: 
       errors.push(`${username}: ${twoAccounts(other.full_name, mail.email!)} This line was skipped.`);
       continue;
     }
-    const res = await createOrFindStudent({ full_name, username, password });
+    const res = await createOrFindStudent({ full_name, username, password }, school);
     if (res.error || !res.id) {
       errors.push(res.error ?? line);
       continue;

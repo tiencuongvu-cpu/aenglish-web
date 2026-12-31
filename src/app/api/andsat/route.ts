@@ -5,6 +5,7 @@
 import { NextResponse } from "next/server";
 import { cleanProgress, Eng, readItem, type Progress } from "@/lib/andsat/engine";
 import { getSessionProfile } from "@/lib/auth";
+import { belongs } from "@/lib/school";
 import { logStudy } from "@/lib/progress/study";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
@@ -41,8 +42,9 @@ export async function PUT(req: Request) {
   try { mine = cleanProgress(JSON.parse(raw).data); } catch { /* answered below */ }
   if (!mine) return no("Bad data.", 400);
   const admin = createAdminClient();
-  const [{ data: me }, old] = await Promise.all([admin.from("profiles").select("role, status").eq("id", user.id).maybeSingle(), admin.from("andsat_progress").select("data").eq("user_id", user.id).maybeSingle()]);
+  const [{ data: me }, old] = await Promise.all([admin.from("profiles").select("*").eq("id", user.id).maybeSingle(), admin.from("andsat_progress").select("data").eq("user_id", user.id).maybeSingle()]);
   if (!me || me.status === "rejected") return no("This account is closed.", 403);
+  if (!belongs(me, "adsat")) return no("Please sign in.", 401);
   if (old.error) return no("Progress can't be saved just now.", 503);
   let data: Progress, stats: ReturnType<typeof Eng.summary>;
   try {

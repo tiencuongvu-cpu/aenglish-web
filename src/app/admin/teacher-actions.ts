@@ -133,7 +133,7 @@ export async function addTeacher(_prev: Result, formData: FormData): Promise<Res
     email,
     password: randomBytes(24).toString("base64url"),
     email_confirm: true,
-    user_metadata: { full_name, role: "teacher", added_by_admin: true },
+    user_metadata: { full_name, role: "teacher", added_by_admin: true, school: (await isAdsat()) ? "adsat" : "aenglish" },
   });
   if (error || !made?.user) return { error: `The account could not be made: ${error?.message ?? "unknown error"}` };
   const id = made.user.id;

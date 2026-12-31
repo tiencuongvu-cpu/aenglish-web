@@ -14,9 +14,9 @@ export async function GET(request: NextRequest) {
     if (data.user) {
       const { data: profile } = await supabase
         .from("profiles")
-        .select("role, status")
+        .select("*")
         .eq("id", data.user.id)
-        .single<Pick<Profile, "role" | "status">>();
+        .single<Profile>();
       return NextResponse.redirect(new URL(profile ? homeFor(profile) : "/", base));
     }
   }

@@ -1,5 +1,4 @@
 import ActionForm from "@/components/ActionForm";
-import { DSAT_COURSES } from "@/lib/class-course";
 import { COURSES } from "@/lib/course/catalogue";
 
 /** Admin only: which course a class studies. Its students can open that course (and no other paid course). */
@@ -11,9 +10,6 @@ export default function ClassCoursePicker({ action, course, compact = false }: {
         <option value="">Other class (no course)</option>
         {COURSES.map((c) => (
           <option key={c.level} value={c.level}>{c.name}</option>
-        ))}
-        {Object.entries(DSAT_COURSES).map(([v, n]) => (
-          <option key={v} value={v}>{n}</option>
         ))}
       </select>
       <button className="btn-soft min-h-9 py-1">Save</button>

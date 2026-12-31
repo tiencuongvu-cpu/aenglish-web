@@ -24,6 +24,7 @@ const HIDE_ON = [
   "/teach",
   "/pending",
   "/student",
+  "/get-app",
 ];
 
 /** Little pig face used on buttons. */

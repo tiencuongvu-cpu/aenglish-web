@@ -1,0 +1,42 @@
+plugins { id "com.android.application" }
+
+// The Aenglish Android app: a thin shell that opens https://aenglish.online full screen in Chrome
+// (a "Trusted Web Activity"). Website changes show up in the app at once; rebuild only when this
+// folder changes, and raise versionCode + versionName each time.
+android {
+    namespace "online.aenglish.app"
+    compileSdk 36
+    defaultConfig {
+        applicationId "online.aenglish.app"
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+    }
+    // The signing key is NOT in the repository. mobile/README.md says where it is kept.
+    def ks = System.getenv("AENGLISH_KEYSTORE")
+    signingConfigs {
+        release {
+            if (ks) {
+                storeFile file(ks)
+                storePassword System.getenv("AENGLISH_KEYSTORE_PASSWORD")
+                keyAlias "aenglish"
+                keyPassword System.getenv("AENGLISH_KEYSTORE_PASSWORD")
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt")
+            if (ks) signingConfig signingConfigs.release
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies { implementation "com.google.androidbrowserhelper:androidbrowserhelper:2.8.0" }

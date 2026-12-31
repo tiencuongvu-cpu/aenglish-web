@@ -30,11 +30,15 @@ const SECURITY_HEADERS = [
   { key: "Permissions-Policy", value: "camera=(), microphone=(self), geolocation=(), payment=(), usb=()" },
 ];
 
+// One name per build, so the installed app can tell that the website has been updated (AppShell). Kept in
+// process.env because Next.js reads this file again in its build workers, which must get the same name.
+process.env.NEXT_PUBLIC_BUILD ??= Date.now().toString(36);
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   // Always written into the browser code (empty on the live site), so the build can leave the
   // demo data out of the JavaScript that phones download.
-  env: { NEXT_PUBLIC_DEMO_MODE: process.env.NEXT_PUBLIC_DEMO_MODE ?? "" },
+  env: { NEXT_PUBLIC_DEMO_MODE: process.env.NEXT_PUBLIC_DEMO_MODE ?? "", NEXT_PUBLIC_BUILD: process.env.NEXT_PUBLIC_BUILD },
   // Admin "Add an IELTS question" sends up to 3 photos (shrunk in the browser) to a server action.
   experimental: { serverActions: { bodySizeLimit: "6mb" } },
   // Plain /library (no filter or search) is served from the ready-made /lesson-index page.
@@ -58,6 +62,7 @@ const nextConfig: NextConfig = {
       { source: "/book/:path*", headers: keep(7) },
       { source: "/academic-listening/:path*", headers: keep(7) },
       { source: "/icons/:path*", headers: keep(30) },
+      { source: "/android/:path*", headers: [...keep(0), { key: "Content-Type", value: "application/vnd.android.package-archive" }] },
       { source: "/tv/:path*", headers: keep(1) },
     ];
   },

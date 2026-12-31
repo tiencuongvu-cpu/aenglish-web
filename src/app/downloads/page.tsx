@@ -139,6 +139,14 @@ export default async function DownloadsPage() {
             </section>
           )}
 
+          <section className="card flex flex-wrap items-center justify-between gap-4 bg-brand-50 p-6" data-app-download>
+            <div>
+              <h2 className="text-xl font-extrabold">The Aenglish app</h2>
+              <p className="mt-1 text-ink-2">Free for Android, iPhone, iPad, Mac and Windows.</p>
+            </div>
+            <Link href="/get-app" className="btn btn-accent">Download the app</Link>
+          </section>
+
           <section aria-labelledby="core-books" data-core-books>
             <p className="eyebrow">A1 to C2 · Aenglish Core English</p>
             <h2 id="core-books" className="section-title mt-1">Core English course books</h2>

@@ -88,11 +88,12 @@ export function markResult(raw: unknown): (Marked & { clientId: string; date: nu
   const key = text(kind === "code" ? r.code : r.key, 200).toUpperCase();
   let rw: number | null = null, math: number | null = null, rR: string | undefined, rM: string | undefined;
   if (kind === "full" || kind === "rw" || kind === "math") {
-    // A real test: the right number of modules, the test's own first module, and the score worked out here.
+    // A real test: the right number of modules, a first module of the right size, and the score worked out here.
     if (mods.length !== (kind === "full" ? 4 : 2)) return null;
-    let first: string[];
-    try { first = Eng.start(kind, key).mods[0].qs; } catch { return null; }
-    if (first.join() !== mods[0].qs.join()) return null;
+    // The same size as that test, not the same questions: a bank update may land while someone is mid-test.
+    let first: number;
+    try { first = Eng.start(kind, key).mods[0].qs.length; } catch { return null; }
+    if (first !== mods[0].qs.length) return null;
     if (kind !== "math") { rR = Eng.route(mods[0]); rw = Eng.score(mods.slice(0, 2), rR === "H"); }
     if (kind !== "rw") { const m = kind === "full" ? mods.slice(2) : mods; rM = Eng.route(m[0]); math = Eng.score(m, rM === "H"); }
   }

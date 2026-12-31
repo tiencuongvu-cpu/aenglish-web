@@ -22,7 +22,7 @@ disprove|disproof (n)|rebut, invalidate|prove, confirm|disprove a theory|One bla
 empirical|empirically (adv), empiricism (n)|observational, experimental|theoretical|empirical data, empirical research|The model is elegant, but it lacks empirical support.|Dựa trên quan sát và đo đạc, đối lập với *theoretical*.
 falsify|falsification (n), falsifiable (adj)|refute; forge|verify, prove|falsify a hypothesis|A useful theory must be open to being falsified by observation.|Hai nghĩa: **làm giả** giấy tờ; trong khoa học là **chứng minh sai**.
 scant|scanty (adj), scantily (adv)|insufficient, sparse|ample, abundant|scant evidence, scant regard|There is scant evidence that the two poets ever met.|*Scant* đứng trước danh từ và mang ý "ít đến mức đáng tiếc".
-testify|testimony (n), testament (n)|bear witness, attest|deny|testify in court, testify to the skill of|The worn steps testify to centuries of use.|Đồ vật cũng *testify to* được: là bằng chứng cho.
+testify|testimony (n), testament (n)|bear witness, attest|deny|testify in court, testify to the skill of|Three neighbors testified that the lamp had been lit all night.|Đồ vật cũng *testify to* được: là bằng chứng cho.
 infer|inference (n), inferential (adj)|conclude, gather|state directly|infer a meaning, reasonably infer|From the pollen, scientists infer that the valley was once forested.|Người đọc *infer*; người viết *imply*.
 surmise|surmise (n)|suppose, conjecture|know for certain|one can only surmise|Historians surmise that the letter was never sent.|Đoán khi thiếu bằng chứng, yếu hơn *infer*.
 speculate|speculation (n), speculative (adj)|conjecture, hypothesize|confirm|speculate that, pure speculation|Some astronomers speculate that the moon once had two companions.|Nghĩa khác: **đầu cơ** (speculate in land).
@@ -212,11 +212,11 @@ contrast|contrast (v), contrasting (adj)|opposition, distinction|similarity|by c
 converge|convergence (n), convergent (adj)|come together, unite|diverge|converge at a point|Three independent studies converged on the same date.|
 correspond|correspondence (n), corresponding (adj)|agree, be equivalent|differ|correspond exactly to|Each notch on the bone corresponds to one night of the moon's cycle.|Nghĩa khác: **trao đổi thư từ** (*correspond with*).
 differentiate|differentiation (n), different (adj)|tell apart, separate|confuse, conflate|differentiate A from B|The test cannot differentiate between the two illnesses.|
-discrete|discretely (adv)|distinct, individual|continuous, connected|discrete stages|The process has four discrete stages.|Phân biệt *discreet* (kín đáo): hai chữ **e** đứng cạnh nhau.
+discrete|discretely (adv)|distinct, individual|continuous, connected|discrete stages|The process can be divided into four discrete steps.|Phân biệt *discreet* (kín đáo): hai chữ **e** đứng cạnh nhau.
 dissimilar|dissimilarity (n)|different, distinct|similar, alike|not dissimilar to|The two languages are not as dissimilar as they first appear.|*Not dissimilar* nghĩa là khá giống.
 distinct|distinction (n), distinctive (adj), distinctly (adv)|different, clear|similar; vague|a distinct advantage|The survey found two distinct groups of readers.|*Distinct* là riêng biệt; *distinctive* là có nét riêng dễ nhận.
 distinguish|distinction (n), distinguished (adj), distinguishable (adj)|tell apart, set apart|confuse|distinguish between fact and opinion|What distinguishes the potter's work is its thin blue line.|*Distinguished* là lỗi lạc: *a distinguished scientist*.
-diverse|diversity (n), diversify (v), diversely (adv)|mixed, assorted|uniform, similar|a diverse audience|The reef supports a diverse community of fish.|
+diverse|diversity (n), diversify (v), diversely (adv)|mixed, assorted|uniform, similar|a diverse audience|The market attracts a diverse crowd of farmers, students, and cooks.|
 equivalent|equivalence (n), equivalent (n)|identical, matching|unequal, different|the equivalent of|One of these coins was equivalent to a week's wages.|
 heterogeneous|heterogeneity (n)|diverse, varied|homogeneous|a heterogeneous population|The sample was heterogeneous, so averages hide a great deal.|hetero là khác, homo là giống, gen là loại.
 homogeneous|homogeneity (n), homogenize (v)|alike, unvaried|heterogeneous, diverse|a homogeneous group|Because the subjects were so homogeneous, the results may not apply to others.|Mẫu quá đồng nhất là lý do **khó suy rộng** kết quả.

@@ -27,6 +27,30 @@ Người ra đề thường đặt một đầu ở xa chỗ trống. Hãy lần
 | Tên đứng trước, mô tả đứng sau | hai dấu phẩy | Alice Ball, a chemist, developed... |
 > tip Với tên riêng, chỉ có hai khả năng đúng: **không dấu nào** hoặc **đủ hai dấu**. Đáp án có đúng một dấu phẩy luôn sai, vì một dấu phẩy lẻ sẽ tách chủ ngữ khỏi động từ.
 > vn Tiếng Việt viết "Nhà thơ Xuân Diệu, sinh năm 1916, ..." cũng dùng hai dấu phẩy, nên phần này bạn đã có sẵn cảm giác. Chỗ hay sai là quên dấu đóng khi phần chen quá dài.
+%deep
+## Phần chen có những hình dạng nào
+| Loại | Ví dụ |
+| đồng vị ngữ | Hoang, **a retired pilot**, repairs clocks. |
+| mệnh đề which, who | The bell, **which weighs two tons**, still rings. |
+| cụm phân từ | The letter, **written in haste**, was never sent. |
+| trạng từ, từ nối | The plan, **however**, failed. |
+| cụm giới từ dài | The town, **like many on the coast**, depends on fishing. |
+@vs Mở loại nào, đóng loại đó
+- The bell, which weighs two tons still rings. => The bell, which weighs two tons, still rings. || Mở phẩy thì phải đóng phẩy.
+- The bell — which weighs two tons, still rings. => The bell — which weighs two tons — still rings. || Không trộn gạch với phẩy.
+- The pilot, Hoang repairs clocks. => The pilot Hoang repairs clocks. || Tên cần để biết phi công nào: không phẩy.
+## Tên riêng sau danh từ chung
+Phép thử: **bỏ tên đi, người đọc còn biết là ai không?**
+- *The novelist Toni Morrison wrote ...* Bỏ tên thì không biết ai: **không phẩy**.
+- *The author of Beloved, Toni Morrison, wrote ...* Bỏ tên vẫn biết: **hai phẩy**.
+:::solve Giải một câu kiểu đề
+" The physicist Chien-Shiung ______ whose experiment overturned a basic assumption about nature, was not included in the prize that followed.
+1. *whose ... nature* là phần chen, đã đóng bằng dấu phẩy sau *nature*.
+2. Vậy phải **mở** bằng dấu phẩy sau *Wu*.
+3. *The physicist Chien-Shiung Wu*: tên cần thiết, không phẩy trước tên.
+**Đáp án: Wu,.** Bẫy: *Wu —* mở bằng gạch mà đóng bằng phẩy.
+:::
+%end
 @drill Thêm dấu phẩy nếu cần
 - The violinist Clara Haskil never owned a car. => không dấu
 - Clara Haskil a pianist born in Bucharest performed until 1960. => Clara Haskil, a pianist born in Bucharest, performed until 1960.
@@ -36,4 +60,11 @@ Người ra đề thường đặt một đầu ở xa chỗ trống. Hãy lần
 - The city's first library built in 1790 burned in 1812. => The city's first library, built in 1790, burned in 1812.
 ## Câu mẫu
 @ex r.g06.4
+%deep
+:::sum Nhớ sau chương này
+- Bỏ phần chen, câu vẫn đủ và đúng.
+- Mở và đóng **cùng loại dấu**.
+- Tên cần thiết thì không có phẩy.
+:::
+%end
 @qs Bài luyện chương 6: r.g06.1 r.g06.3 r.g06.2 r.g06.5 r.g06.6

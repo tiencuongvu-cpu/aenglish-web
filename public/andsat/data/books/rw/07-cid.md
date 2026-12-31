@@ -21,6 +21,29 @@
 ## Truyện: cảm xúc phải có bằng chứng
 Câu hỏi về nhân vật không hỏi bạn tưởng tượng. Mỗi tính từ trong đáp án cần một hành động trong đoạn. Đáp án có hai tính từ như *strict but kind* thì phải tìm **hai** bằng chứng.
 > think Với đoạn ẩn dụ hoặc thơ, hỏi: nếu bỏ hình ảnh đi, tác giả đang nói một điều gì đơn giản? "Every silence has an author" bỏ hình ảnh đi là: có người đã quyết định không ghi lại.
+%deep
+## Ba câu giải mẫu, từng bước nghĩ
+:::type Câu 1: ý chính của đoạn khoa học
+" A spider's web is usually described as a trap. For the orb weaver, it is also an ear. Vibrations from the air travel along the threads, and by tightening or loosening them the spider can tune the web to particular sounds. In effect, an animal without ears has built a pair larger than its own body.
+1. Câu một nêu cách hiểu thường. Câu hai có *also*: ý chính bắt đầu.
+| Lựa chọn | Xét |
+| An orb weaver's web serves not only to catch prey but also to detect sound. | **Đúng.** Che được cả bốn câu. |
+| Orb weavers tighten their webs to hold larger prey. | Đoạn nói siết tơ để **nghe**. |
+| Spiders without ears cannot catch prey. | Đoạn không nói. |
+| Webs are more sensitive to sound than ears are. | So sánh này đoạn không đưa ra. |
+:::
+:::type Câu 2: chi tiết
+" The first printed guides to the city were not written for tourists. They listed the hours of mail coaches, the location of wells, and the names of honest moneylenders, and they were bought chiefly by merchants who came twice a year.
+" According to the text, what is true about the guides?
+1. Tìm dòng nói về người mua: *bought chiefly by merchants*.
+**Đáp án**: *They were useful mainly to people visiting on business.* Đây là cách nói lại của *merchants*. Bẫy: *They encouraged tourists to visit twice a year*, dùng lại chữ của đoạn nhưng sai quan hệ.
+:::
+:::type Câu 3: nhân vật trong truyện
+" Mr. Adeyemi corrected the boy's sums without a word of praise, as he always did. But when the lamp burned low, he turned it so that the light fell on the boy's side of the table, and went on reading his own page in the dark.
+1. Hành động một: không khen. Hành động hai: nhường ánh sáng.
+**Đáp án**: *He shows concern for the boy through his actions rather than his words.* Mỗi nửa có một bằng chứng. Bẫy: *He is disappointed in the boy's work.* Không khen không có nghĩa là thất vọng: *as he always did*.
+:::
+%end
 @drill Ý chính bằng một câu tiếng Việt
 - Ice floats, which seems ordinary. But if ice sank, lakes would freeze from the bottom up, and few fish would survive the winter. => Việc băng nổi giúp cá sống qua mùa đông
 - Early reviewers called the building ugly. Within ten years, it was on the city's postcards. => Thái độ với tòa nhà đổi từ chê sang tự hào
@@ -28,4 +51,11 @@ Câu hỏi về nhân vật không hỏi bạn tưởng tượng. Mỗi tính t�
 ## Câu mẫu
 @ex r.p1.15
 @ex r.b1.9
+%deep
+:::sum Nhớ sau chương này
+- Ý chính che được mọi câu, và thường nằm sau *but, also, in fact*.
+- Chi tiết: chỉ tay vào dòng, rồi tìm câu nói lại.
+- Truyện: mỗi tính từ trong đáp án cần một hành động.
+:::
+%end
 @qs Bài luyện chương 7: r.p1.14 r.p4.17 r.p4.13 r.b1.10 r.p4.14 r.p1.16 r.p4.15 r.b1.11

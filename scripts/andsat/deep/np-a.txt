@@ -1,0 +1,274 @@
+=== 04-noi-hai-cau
+## Bảy cách nối hai câu, cùng một ý
+Hai câu gốc: *The river froze. The barges stopped.* Đề có thể đưa bất kỳ cách nào dưới đây làm đáp án đúng.
+| Cách | Câu | Điều kiện |
+| dấu chấm | The river froze. The barges stopped. | hai câu đủ |
+| chấm phẩy | The river froze; the barges stopped. | hai câu đủ, ý gần nhau |
+| phẩy + FANBOYS | The river froze, so the barges stopped. | đủ cả phẩy lẫn từ nối |
+| chấm phẩy + trạng từ | The river froze; as a result, the barges stopped. | phẩy sau trạng từ |
+| hai chấm | The river froze: the barges stopped. | vế sau giải thích vế trước |
+| mệnh đề phụ | When the river froze, the barges stopped. | phẩy khi mệnh đề phụ đứng trước |
+| cụm phân từ | The river having frozen, the barges stopped. | vế đầu không còn động từ chia |
+@vs Sai ở đâu, sửa thế nào
+- The river froze, the barges stopped. => The river froze, and the barges stopped. || **Comma splice**: phẩy một mình không nối được hai câu.
+- The river froze the barges stopped. => The river froze; the barges stopped. || **Run-on**: không có gì ngăn hai câu.
+- When the river froze; the barges stopped. => When the river froze, the barges stopped. || Vế có *when* không phải câu đủ.
+- The river froze and, the barges stopped. => The river froze, and the barges stopped. || Phẩy đứng **trước** từ nối.
+:::solve Giải một câu kiểu đề
+" The museum's oldest clock has no numbers on its ______ visitors must guess the hour from the position of the sun painted above it.
+1. Bên trái: *The museum's oldest clock has no numbers on its face*. Câu đủ.
+2. Bên phải: *visitors must guess the hour*. Câu đủ.
+3. Cần dấu chấm, chấm phẩy, hoặc phẩy + từ nối.
+| Lựa chọn | Xét |
+| face, | phẩy một mình: comma splice |
+| face | không có dấu: run-on |
+| face; | **Đúng** |
+| face and | *and* nối hai câu đủ thì cần phẩy trước nó |
+:::
+:::sum Nhớ sau chương này
+- Hỏi trái, hỏi phải: câu đủ hay không?
+- Hai câu đủ: chấm, chấm phẩy, hoặc **phẩy + FANBOYS**.
+- *However, therefore, thus* không phải FANBOYS.
+:::
+=== 05-hai-cham
+## Bốn việc của dấu hai chấm
+| Việc | Ví dụ |
+| mở danh sách | The kit holds three tools: a file, a brush, and a hook. |
+| giải thích | The reason was simple: the bridge had never been finished. |
+| nêu đúng một thứ | Only one island was spared: Rapa. |
+| dẫn lời | The sign gave one instruction: "Knock twice." |
+@vs Vế trái phải là câu đủ
+- The kit holds: a file, a brush, and a hook. => The kit holds a file, a brush, and a hook. || *The kit holds* chưa đủ, còn thiếu tân ngữ.
+- The tools include: a file and a brush. => The tools include a file and a brush. || Sau *include* đi thẳng vào danh sách.
+- She studied birds, such as: owls and hawks. => She studied birds, such as owls and hawks. || Không đặt hai chấm sau *such as*.
+:::solve Giải một câu kiểu đề
+" The fort had been built with a single ______ its only gate faced the river, where enemy ships were most likely to land.
+1. Trái: *The fort had been built with a single flaw*. Câu đủ.
+2. Phải: *its only gate faced the river*. Câu đủ, và nói rõ *flaw* là gì.
+| Lựa chọn | Xét |
+| flaw, | comma splice |
+| flaw: | **Đúng.** Vế sau giải thích vế trước. |
+| flaw | run-on |
+| flaw, and, | sai cả ý lẫn dấu |
+Nếu cả *flaw:* và *flaw;* cùng xuất hiện, hãy tìm lỗi khác ở phần sau của từng lựa chọn, vì đề không cho hai đáp án cùng đúng.
+:::
+:::sum Nhớ sau chương này
+- Trái của hai chấm luôn là câu đủ. Phải là gì cũng được.
+- Một gạch ngang làm được việc của hai chấm.
+- Không đặt hai chấm ngay sau động từ, giới từ, *such as, including*.
+:::
+=== 06-phan-chen
+## Phần chen có những hình dạng nào
+| Loại | Ví dụ |
+| đồng vị ngữ | Hoang, **a retired pilot**, repairs clocks. |
+| mệnh đề which, who | The bell, **which weighs two tons**, still rings. |
+| cụm phân từ | The letter, **written in haste**, was never sent. |
+| trạng từ, từ nối | The plan, **however**, failed. |
+| cụm giới từ dài | The town, **like many on the coast**, depends on fishing. |
+@vs Mở loại nào, đóng loại đó
+- The bell, which weighs two tons still rings. => The bell, which weighs two tons, still rings. || Mở phẩy thì phải đóng phẩy.
+- The bell — which weighs two tons, still rings. => The bell — which weighs two tons — still rings. || Không trộn gạch với phẩy.
+- The pilot, Hoang repairs clocks. => The pilot Hoang repairs clocks. || Tên cần để biết phi công nào: không phẩy.
+## Tên riêng sau danh từ chung
+Phép thử: **bỏ tên đi, người đọc còn biết là ai không?**
+- *The novelist Toni Morrison wrote ...* Bỏ tên thì không biết ai: **không phẩy**.
+- *The author of Beloved, Toni Morrison, wrote ...* Bỏ tên vẫn biết: **hai phẩy**.
+:::solve Giải một câu kiểu đề
+" The physicist Chien-Shiung ______ whose experiment overturned a basic assumption about nature, was not included in the prize that followed.
+1. *whose ... nature* là phần chen, đã đóng bằng dấu phẩy sau *nature*.
+2. Vậy phải **mở** bằng dấu phẩy sau *Wu*.
+3. *The physicist Chien-Shiung Wu*: tên cần thiết, không phẩy trước tên.
+**Đáp án: Wu,.** Bẫy: *Wu —* mở bằng gạch mà đóng bằng phẩy.
+:::
+:::sum Nhớ sau chương này
+- Bỏ phần chen, câu vẫn đủ và đúng.
+- Mở và đóng **cùng loại dấu**.
+- Tên cần thiết thì không có phẩy.
+:::
+=== 09-hoa-hop
+## Bảy chỗ giấu chủ ngữ thật
+| Chỗ giấu | Ví dụ đúng | Chủ ngữ thật |
+| cụm of | The **collection** of letters **is** small. | collection |
+| mệnh đề chen | The **roads**, which cross the hill, **are** steep. | roads |
+| along with, as well as | The **captain**, along with two sailors, **was** saved. | captain |
+| đảo ngữ | In the drawer **were** three **keys**. | keys |
+| each, every, either | **Each** of the towers **has** a bell. | each |
+| danh động từ | **Repairing** old clocks **takes** patience. | repairing |
+| mệnh đề làm chủ ngữ | **What the letters show** **is** clear. | cả mệnh đề |
+## Or, nor và danh từ tập hợp
+- *Neither the teacher nor the **students** **were** ready.* Động từ theo danh từ **gần nhất**.
+- *The team **is** ready.* Trong tiếng Anh Mỹ, *team, committee, family, government* là số ít.
+- *A number of seeds **are** missing*, nhưng *The number of seeds **is** small*.
+:::solve Giải một câu kiểu đề
+" The pattern of ridges on the shells ______ from one bay to the next.
+| Lựa chọn | Xét |
+| varies | **Đúng.** Chủ ngữ là *pattern*, số ít. |
+| vary | bị *ridges, shells* kéo đi |
+| have varied | số nhiều |
+| are varying | số nhiều |
+**Mẹo**: khi ba lựa chọn là số nhiều và một là số ít, đề đang hỏi hòa hợp. Gạch cụm *of ridges on the shells* rồi đọc lại.
+:::
+:::sum Nhớ sau chương này
+- Gạch bỏ cụm giới từ và phần chen, rồi mới chia động từ.
+- *Along with, as well as* không làm chủ ngữ thành số nhiều.
+- *Each, every, either, neither* đi với số ít.
+:::
+=== 10-thi
+## Thì nào, dấu hiệu nào
+| Thì | Dùng cho | Dấu hiệu trong đoạn |
+| hiện tại đơn | sự thật chung, nội dung tác phẩm | *In the novel, the hero returns* |
+| quá khứ đơn | việc đã xong, có mốc | *in 1920, last year* |
+| hiện tại hoàn thành | từ trước tới nay | *since 1990, over the past decade* |
+| quá khứ hoàn thành | xảy ra **trước** một việc quá khứ khác | *by the time, had already* |
+| tương lai trong quá khứ | nhìn từ quá khứ về sau | *would later become* |
+@vs Cùng một ý, khác thời gian
+- Since 1990, the lake shrank by half. => Since 1990, the lake has shrunk by half. || *Since* kéo tới hiện tại.
+- By 1900, the town lost its port. => By 1900, the town had lost its port. || *By* + mốc quá khứ: việc xong trước mốc.
+- In the poem, the speaker walked home and finds the door open. => In the poem, the speaker walks home and finds the door open. || Kể nội dung tác phẩm: hiện tại, và đều nhau.
+:::solve Giải một câu kiểu đề
+" In 1911, the young clerk filed a patent for a device that ______ the way ships were steered.
+1. Mốc là 1911. Việc thay đổi xảy ra **sau** đó, vẫn trong quá khứ.
+**Đáp án: would change.** Bẫy: *had changed* nghĩa là đã đổi trước 1911; *changes* kéo về hiện tại.
+:::
+:::sum Nhớ sau chương này
+- Tìm động từ khác trong đoạn và mốc thời gian trước khi chọn.
+- *Since* + mốc: has/have + V3. *By* + mốc quá khứ: had + V3.
+- Đoạn đang ở thì nào thì giữ thì đó, trừ khi có lý do.
+:::
+=== 11-dong-tu-chia
+## Phép đếm: mỗi câu một động từ chia
+Số động từ chia trong câu = số từ nối (and, when, which, that ...) + 1. Đếm xong sẽ biết chỗ trống cần động từ chia hay dạng khác.
+| Dạng | Chia được không | Ví dụ |
+| writes, wrote, has written, will write | **chia** | She writes. |
+| writing, having written | không | writing letters |
+| to write, to have written | không | to write letters |
+| written | không, nếu thiếu be, have | letters written in haste |
+:::solve Giải hai câu ngược nhau
+" The coral, which turns white when the water warms, ______ within weeks if the heat passes.
+1. Động từ đã có: *turns* (thuộc *which*), *warms* (thuộc *when*), *passes* (thuộc *if*). Chủ ngữ chính *The coral* **chưa** có động từ.
+2. Cần động từ chia: **recovers**.
+" The coral, ______ within weeks, astonished the divers who had declared it dead.
+1. Chủ ngữ *The coral* đã có *astonished*.
+2. Chỗ trống nằm giữa hai phẩy, không được chia: **recovering** hoặc *having recovered*.
+:::
+@vs Mảnh câu và câu đủ
+- The engineer, testing the valve before dawn. => The engineer tested the valve before dawn. || Thiếu động từ chia: **fragment**.
+- The map, drawn in 1702, showing no roads. => The map, drawn in 1702, shows no roads. || Bỏ phần chen: *The map showing no roads* chưa thành câu.
+- She opened the box, found a key. => She opened the box, finding a key. || Hai động từ chia mà không có từ nối.
+:::sum Nhớ sau chương này
+- *-ing* và *to* + V **không bao giờ** làm động từ chính.
+- Chủ ngữ chính chưa có động từ: chọn dạng chia.
+- Đã có rồi: chọn *-ing*, V3 hoặc *to*.
+:::
+=== 12-dai-tu
+## Bốn bước cho mọi câu đại từ
+1. Thấy *it, its, they, their, this, those* trong đáp án: tìm **danh từ được thay**.
+2. Một hay nhiều?
+3. Chủ ngữ, tân ngữ, hay sở hữu?
+4. Nếu có hai danh từ đều có thể thay: chọn đáp án nêu **rõ tên**.
+@vs Những lỗi đề hỏi nhiều nhất
+- The company raised their prices. => The company raised its prices. || *Company* là số ít trong tiếng Anh Mỹ.
+- Its clear that the bird lost it's nest. => It's clear that the bird lost its nest. || *It's* = it is. *Its* = của nó.
+- When Lan met Mai, she was ill. => When Lan met Mai, Mai was ill. || *She* là ai? Phải nói rõ.
+- The climate of Peru is drier than Brazil. => The climate of Peru is drier than that of Brazil. || So khí hậu với khí hậu: *that of*.
+- The laws of Rome were older than that of Athens. => The laws of Rome were older than those of Athens. || Số nhiều: *those of*.
+:::solve Giải một câu kiểu đề
+" Unlike the feathers of most land birds, ______ are coated with a thick layer of oil that repels water.
+1. *Unlike the feathers of X*: vế sau cũng phải là **feathers**.
+| Lựa chọn | Xét |
+| those of the duck | **Đúng.** *those* = the feathers |
+| ducks | so lông với con vịt |
+| that of the duck | số ít, không hợp với *feathers* và *are* |
+| the duck, whose feathers | để lại câu không có động từ chính đúng chỗ |
+:::
+:::sum Nhớ sau chương này
+- *It's* luôn đọc được thành *it is* hoặc *it has*.
+- So sánh cùng loại: *that of, those of*.
+- Mơ hồ thì gọi tên.
+:::
+=== 13-so-huu
+## Ba câu hỏi, một đáp án
+1. Có **sở hữu** không? Đổi thử sang *of*: *the roof of the house*.
+2. Một chủ hay nhiều chủ?
+3. Danh từ số nhiều đã có *s* chưa?
+| Trường hợp | Viết | Ví dụ |
+| một chủ | 's | the artist's studio |
+| nhiều chủ, có s | s' | the artists' studios |
+| nhiều chủ, không có s | 's | the children's books |
+| không sở hữu | s | The artists left. |
+| hai chủ, chung một vật | 's ở tên sau | Lan and Mai's shop |
+| hai chủ, vật riêng | 's ở cả hai | Lan's and Mai's desks |
+@vs Sai và đúng
+- The rivers banks are steep. => The river's banks are steep. || Bờ **của** con sông.
+- The scientist's agreed to meet. => The scientists agreed to meet. || Không sở hữu, chỉ là số nhiều.
+- the womens' team => the women's team || *Women* đã là số nhiều, thêm *'s*.
+- Two year's work => Two years' work || Công việc **của** hai năm.
+:::solve Giải một câu kiểu đề, hai chỗ cùng lúc
+" The ______ depend on the temperature of the sand.
+Bốn lựa chọn: *turtle's eggs development*, *turtles' eggs' development*, *turtle eggs' rates of development*, *turtle's eggs' rate's of development*.
+1. Động từ *depend* số nhiều: chủ ngữ phải số nhiều. *Development* số ít, loại hai câu đầu.
+2. *Rate's of development*: *rates* không sở hữu gì, loại.
+**Đáp án: turtle eggs' rates of development.** Tốc độ **của** những quả trứng.
+:::
+:::sum Nhớ sau chương này
+- Đổi sang *of* để thử sở hữu.
+- *s'* khi nhiều chủ; *'s* khi một chủ hoặc số nhiều bất quy tắc.
+- Mỗi danh từ trong cụm xét riêng.
+:::
+=== 14-bo-ngu
+## Cụm đứng đầu câu phải nói về chủ ngữ
+Ngay sau dấu phẩy phải là **người hoặc vật** thực hiện cụm mở đầu. Đọc cụm mở đầu, hỏi "ai?", rồi nhìn từ đầu tiên sau dấu phẩy.
+@vs Ai làm việc đó?
+- Carved from a single stone, visitors admire the statue. => Carved from a single stone, the statue attracts many visitors. || Khách không được đẽo từ đá.
+- After reading the report, the decision was easy. => After reading the report, the board decided easily. || Quyết định không biết đọc.
+- To reach the summit, two ropes were needed. => To reach the summit, the climbers needed two ropes. || Dây không leo núi.
+- As a child, her uncle taught her chess. => When she was a child, her uncle taught her chess. || Ông chú không phải đứa trẻ.
+- Hanging from the ceiling, she noticed a lamp. => She noticed a lamp hanging from the ceiling. || Cô ấy không treo trên trần.
+:::solve Giải một câu kiểu đề
+" Known for its ability to survive without water for years, ______
+| Lựa chọn | Xét |
+| the resurrection plant can revive within hours of a rainfall. | **Đúng.** Cây được biết tới vì khả năng đó. |
+| rainfall can revive the resurrection plant within hours. | Mưa không sống sót thiếu nước. |
+| the resurrection plant's leaves can revive within hours of a rainfall. | *leaves* số nhiều, không khớp *its*, và cả cây mới nổi tiếng. |
+| scientists study how the resurrection plant revives after a rainfall. | Nhà khoa học không phải là thứ được nói tới. |
+:::
+:::sum Nhớ sau chương này
+- Cụm mở đầu, dấu phẩy, rồi **đúng chủ**.
+- Bẫy sở hữu: *the plant's leaves* là lá, không phải cây.
+- Bốn đáp án dài khác nhau ở từ đầu tiên: đây chắc chắn là câu bổ ngữ.
+:::
+=== 15-song-song
+## Song song ở ba nơi
+| Nơi | Ví dụ đúng |
+| danh sách | to plant, to water, and to harvest |
+| cặp từ nối | not only **cheap** but also **durable** |
+| so sánh | **Growing** rice is harder than **growing** beans. |
+@vs Cùng dạng mới đi cùng nhau
+- She likes hiking, to swim, and boats. => She likes hiking, swimming, and boating. || Ba việc, ba *-ing*.
+- The tool is light, cheap, and it lasts. => The tool is light, cheap, and durable. || Ba tính từ.
+- He was praised not only for his speed but also his care. => He was praised not only for his speed but also for his care. || Lặp lại *for* ở cả hai vế.
+- The job requires both patience and to be exact. => The job requires both patience and precision. || Danh từ với danh từ.
+- They would rather repair the bridge than replacing it. => They would rather repair the bridge than replace it. || *rather V than V*.
+## Cặp từ nối phải đủ đôi
+| Mở | Đóng |
+| not only | but also |
+| either | or |
+| neither | nor |
+| both | and |
+| between | and |
+| from | to |
+| as | as |
+| so | that |
+:::solve Giải một câu kiểu đề
+" The curator's duties include cataloging new objects, repairing damaged frames, and ______
+| Lựa chọn | Xét |
+| to train volunteers. | *to* + V, lệch |
+| she trains volunteers. | cả một câu, lệch |
+| training volunteers. | **Đúng.** *-ing* như hai mục trước |
+| the training of volunteers. | danh từ có *the*, lệch |
+:::
+:::sum Nhớ sau chương này
+- Tìm *and, or, than, but also*, rồi nhìn dạng của vế trước.
+- Cặp từ nối thiếu một nửa là sai.
+- Danh sách có *; ;* thì mọi mục đều ngăn bằng chấm phẩy.
+:::

@@ -127,10 +127,10 @@
  {
   "id": "tv",
   "t": "Từ vựng 1.000 từ",
-  "s": "40 bài theo chủ đề",
+  "s": "Học theo họ từ, đồng nghĩa, trái nghĩa",
   "g": "Aa",
   "who": "Cho cả hai khóa, mỗi ngày một bài.",
-  "d": "Một nghìn từ học thuật chia theo chủ đề, có ví dụ, từ gần nghĩa, bài nhớ lại và câu hỏi kiểu đề thi.",
+  "d": "Một nghìn từ học thuật chia 40 bài theo chủ đề. Mỗi từ có phiên âm, họ từ, đồng nghĩa, trái nghĩa, collocation và hai câu ví dụ. Có 40 gốc từ và các nhóm từ dễ nhầm.",
   "q": 106,
   "pdf": "adsat-tv.pdf",
   "mb": 5,
@@ -449,6 +449,41 @@
     "t": "Kiểm tra cuối sách: 26 câu Words in Context",
     "p": "Phần 10: Công cụ",
     "d": "Ba chặng từ dễ tới khó, có tính giờ"
+   },
+   {
+    "n": "46",
+    "f": "46-ho-tu-hau-to.md",
+    "t": "Họ từ: học một từ, được năm từ",
+    "p": "Phần 11: Họ từ, đồng nghĩa, trái nghĩa",
+    "d": "Đuôi từ cho biết từ loại, và cách nhân vốn từ lên nhiều lần"
+   },
+   {
+    "n": "47",
+    "f": "47-ho-tu-goc-1.md",
+    "t": "Họ từ theo gốc: 20 gia đình đầu tiên",
+    "p": "Phần 11: Họ từ, đồng nghĩa, trái nghĩa",
+    "d": "Mỗi gốc sinh ra 5 đến 8 từ học thuật hay gặp trong bài đọc"
+   },
+   {
+    "n": "48",
+    "f": "48-ho-tu-goc-2.md",
+    "t": "Họ từ theo gốc: 20 gia đình tiếp theo",
+    "p": "Phần 11: Họ từ, đồng nghĩa, trái nghĩa",
+    "d": "Gốc về ánh sáng, thời gian, con người, số lượng và xây dựng"
+   },
+   {
+    "n": "49",
+    "f": "49-dong-nghia.md",
+    "t": "Đồng nghĩa mà không thay nhau được",
+    "p": "Phần 11: Họ từ, đồng nghĩa, trái nghĩa",
+    "d": "16 nhóm từ gần nghĩa và điểm khác quyết định"
+   },
+   {
+    "n": "50",
+    "f": "50-trai-nghia.md",
+    "t": "Trái nghĩa: 60 cặp làm clue trong đề",
+    "p": "Phần 11: Họ từ, đồng nghĩa, trái nghĩa",
+    "d": "Đề đặt từ trái nghĩa ở nửa kia của câu, nên hãy nhớ theo cặp"
    }
   ]
  },
@@ -586,7 +621,7 @@
   "d": "Đủ 19 kỹ năng Toán của đề, kèm từ vựng Toán tiếng Anh và cách dùng máy tính đồ thị.",
   "q": 174,
   "pdf": "adsat-math.pdf",
-  "mb": 3.3,
+  "mb": 3.8,
   "ch": [
    {
     "n": "01",
@@ -763,7 +798,7 @@
   "t": "Intensive 1600",
   "s": "Câu cực khó và cách nghĩ",
   "g": "1600",
-  "who": "Sách chính của khóa 1600.",
+  "who": "Sách chính của khóa Intensive 1600.",
   "d": "Những câu phân loại 1500 và 1600: mỗi câu có phần cách nghĩ, lời giải và lý do đáp án á quân vẫn thua.",
   "q": 192,
   "pdf": "adsat-x.pdf",
@@ -772,9 +807,9 @@
    {
     "n": "01",
     "f": "01-khoang-cach.md",
-    "t": "From 1500 to 1600",
+    "t": "From 1400 to 1600",
     "p": "Part 1: Tư duy của điểm tuyệt đối",
-    "d": "100 điểm cuối không nằm ở kiến thức mới mà ở độ chính xác khi suy nghĩ"
+    "d": "Những điểm cuối không nằm ở kiến thức mới mà ở độ chính xác khi suy nghĩ"
    },
    {
     "n": "02",
@@ -879,7 +914,7 @@
     "f": "16-module-kho.md",
     "t": "Running the hard module",
     "p": "Part 4: Ngày thi",
-    "d": "Ba lượt, quy tắc 60 giây, và sổ lỗi của học sinh 1500"
+    "d": "Ba lượt, quy tắc 60 giây, và sổ lỗi của người nhắm 1600"
    },
    {
     "n": "17",
@@ -1230,141 +1265,141 @@
    },
    {
     "n": "04",
-    "f": "04-k1500-tuan-1.md",
-    "t": "1500, tuần 1: Khởi động",
-    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "f": "04-k1400-tuan-1.md",
+    "t": "Basic 1400, tuần 1: Khởi động",
+    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
     "d": "Words in Context, ranh giới câu, phương trình và hàm bậc nhất"
    },
    {
     "n": "05",
-    "f": "05-k1500-tuan-2.md",
-    "t": "1500, tuần 2: Câu và đường thẳng",
-    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "f": "05-k1400-tuan-2.md",
+    "t": "Basic 1400, tuần 2: Câu và đường thẳng",
+    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
     "d": "Chấm phẩy, hai chấm, ý chính; hệ số góc trong đời thực"
    },
    {
     "n": "06",
-    "f": "06-k1500-tuan-3.md",
-    "t": "1500, tuần 3: Từ nối và hệ phương trình",
-    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "f": "06-k1400-tuan-3.md",
+    "t": "Basic 1400, tuần 3: Từ nối và hệ phương trình",
+    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
     "d": "Transitions, Words in Context mức khó, hệ và bất phương trình"
    },
    {
     "n": "07",
-    "f": "07-k1500-tuan-4.md",
-    "t": "1500, tuần 4: Hòa hợp và biểu thức",
-    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "f": "07-k1400-tuan-4.md",
+    "t": "Basic 1400, tuần 4: Hòa hợp và biểu thức",
+    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
     "d": "Chủ ngữ thật, mục đích đoạn văn, phân tích nhân tử, phần trăm"
    },
    {
     "n": "08",
-    "f": "08-k1500-tuan-5.md",
-    "t": "1500, tuần 5: Tổng hợp ghi chú và tỉ lệ",
-    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "f": "08-k1400-tuan-5.md",
+    "t": "Basic 1400, tuần 5: Tổng hợp ghi chú và tỉ lệ",
+    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
     "d": "Rhetorical Synthesis, đại từ và bổ ngữ, đổi đơn vị"
    },
    {
     "n": "09",
-    "f": "09-k1500-tuan-6.md",
-    "t": "1500, tuần 6: Bằng chứng và phương trình bậc hai",
-    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "f": "09-k1400-tuan-6.md",
+    "t": "Basic 1400, tuần 6: Bằng chứng và phương trình bậc hai",
+    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
     "d": "Command of Evidence, delta, mean và median"
    },
    {
     "n": "10",
-    "f": "10-k1500-tuan-7.md",
-    "t": "1500, tuần 7: Suy luận và hàm số",
-    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "f": "10-k1400-tuan-7.md",
+    "t": "Basic 1400, tuần 7: Suy luận và hàm số",
+    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
     "d": "Inferences, chi tiết trong truyện, parabol và hàm mũ"
    },
    {
     "n": "11",
-    "f": "11-k1500-tuan-8.md",
-    "t": "1500, tuần 8: Hai đoạn văn và hình học",
-    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "f": "11-k1400-tuan-8.md",
+    "t": "Basic 1400, tuần 8: Hai đoạn văn và hình học",
+    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
     "d": "Cross-Text Connections, diện tích, thể tích, đồng dạng"
    },
    {
     "n": "12",
-    "f": "12-k1500-tuan-9.md",
-    "t": "1500, tuần 9: Tam giác, đường tròn",
-    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "f": "12-k1400-tuan-9.md",
+    "t": "Basic 1400, tuần 9: Tam giác, đường tròn",
+    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
     "d": "Ôn Words in Context và Transitions, lượng giác, đường tròn"
    },
    {
     "n": "13",
-    "f": "13-k1500-tuan-10.md",
-    "t": "1500, tuần 10: Xác suất, thống kê",
-    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "f": "13-k1400-tuan-10.md",
+    "t": "Basic 1400, tuần 10: Xác suất, thống kê",
+    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
     "d": "Bằng chứng và suy luận mức khó, xác suất, biên sai số, kết luận nghiên cứu"
    },
    {
     "n": "14",
-    "f": "14-k1500-tuan-11.md",
-    "t": "1500, tuần 11: Trộn đề, tăng tốc",
-    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "f": "14-k1400-tuan-11.md",
+    "t": "Basic 1400, tuần 11: Trộn đề, tăng tốc",
+    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
     "d": "Ngữ pháp và Synthesis không sai câu nào, Toán trộn dạng"
    },
    {
     "n": "15",
-    "f": "15-k1500-tuan-12.md",
-    "t": "1500, tuần 12: Tổng duyệt",
-    "p": "Phần 2: Khóa ADSAT 1500, 12 tuần",
+    "f": "15-k1400-tuan-12.md",
+    "t": "Basic 1400, tuần 12: Tổng duyệt",
+    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
     "d": "Giữ phong độ, ôn sổ lỗi, chuẩn bị ngày thi"
    },
    {
     "n": "16",
     "f": "16-k1600-tuan-1.md",
-    "t": "1600, tuần 1: Định vị",
+    "t": "Intensive 1600, tuần 1: Định vị",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
     "d": "Biết chính xác mất điểm ở đâu; quy tắc đáp án á quân"
    },
    {
     "n": "17",
     "f": "17-k1600-tuan-2.md",
-    "t": "1600, tuần 2: Tham số",
+    "t": "Intensive 1600, tuần 2: Tham số",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
     "d": "Structure khi đoạn rẽ hai lần; tham số trong hệ và phương trình"
    },
    {
     "n": "18",
     "f": "18-k1600-tuan-3.md",
-    "t": "1600, tuần 3: Chuỗi lập luận",
+    "t": "Intensive 1600, tuần 3: Chuỗi lập luận",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
     "d": "Bằng chứng, suy luận, số liệu; mean và xác suất mức khó"
    },
    {
     "n": "19",
     "f": "19-k1600-tuan-4.md",
-    "t": "1600, tuần 4: Dấu câu tầng sâu",
+    "t": "Intensive 1600, tuần 4: Dấu câu tầng sâu",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
     "d": "Ngữ pháp đạt 100%, hàm số và biến đổi đồ thị"
    },
    {
     "n": "20",
     "f": "20-k1600-tuan-5.md",
-    "t": "1600, tuần 5: Hình học ghép tầng",
+    "t": "Intensive 1600, tuần 5: Hình học ghép tầng",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
     "d": "Cross-Text mức khó; tam giác vuông ẩn"
    },
    {
     "n": "21",
     "f": "21-k1600-tuan-6.md",
-    "t": "1600, tuần 6: Giọng văn và văn chương",
+    "t": "Intensive 1600, tuần 6: Giọng văn và văn chương",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
     "d": "Mỉa mai, ẩn dụ, nói giảm; phần trăm và tốc độ mức khó"
    },
    {
     "n": "22",
     "f": "22-k1600-tuan-7.md",
-    "t": "1600, tuần 7: Tốc độ có kiểm soát",
+    "t": "Intensive 1600, tuần 7: Tốc độ có kiểm soát",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
     "d": "Transitions và Synthesis mức khó, ba lượt trong một module"
    },
    {
     "n": "23",
     "f": "23-k1600-tuan-8.md",
-    "t": "1600, tuần 8: Tổng duyệt",
+    "t": "Intensive 1600, tuần 8: Tổng duyệt",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
     "d": "Lặp lại phong độ, sổ lỗi, ngày thi"
    },

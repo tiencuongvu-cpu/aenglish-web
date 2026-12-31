@@ -34,6 +34,29 @@ Lõi: *The map turned out to be the original.* Phần giữa cho biết vì sao 
 - **Dè dặt:** suggest, may, appear to, is consistent with
 - **Xa cách, không tin lắm:** claim, purport, so-called, supposedly
 Khi đoạn chỉ nói *suggest* mà đáp án nói *prove*, đáp án đó sai vì **too strong**.
+%deep
+## Ba mẫu câu dài đề dùng đi dùng lại
+:::solve Mẫu 1: chủ ngữ bị kéo dài
+" [S:The discovery] that several of the tablets had been baked twice, once by the scribes and once by the fire that destroyed the palace, [V:explains] why so many of them survived.
+1. *The discovery* là chủ ngữ. *that ... palace* nói rõ phát hiện gì.
+2. Trong phần đó lại có một cặp dấu phẩy: *once by ..., once by ...* kể hai lần nung. Gấp lại.
+3. Còn: *The discovery explains why many tablets survived.*
+**Hiểu gọn**: đất sét bị nung hai lần nên bền, vì thế còn tới nay.
+:::
+:::solve Mẫu 2: so sánh có điều kiện
+" The bees returned [V:more often] to feeders that offered weak syrup at a steady rate [V:than] to those that offered strong syrup unpredictably.
+1. Thấy *more ... than*: tìm ngay **hai vế** được so.
+2. Vế một: weak, steady. Vế hai: strong, unpredictable.
+3. Kết quả nghiêng về vế một.
+**Hiểu gọn**: ong thích chỗ ngọt ít mà đều hơn chỗ ngọt nhiều mà thất thường. Câu hỏi sau đó gần như chắc chắn hỏi về *tính ổn định*.
+:::
+:::solve Mẫu 3: đảo ngữ
+" Only after the river had been dredged [V:did engineers realize] how unstable [S:the foundations] had become.
+1. *Only after* đứng đầu câu, nên trợ động từ *did* nhảy lên trước chủ ngữ.
+2. Trật tự thường: *Engineers realized how unstable the foundations had become only after the river had been dredged.*
+**Hiểu gọn**: nạo sông xong mới biết móng yếu. Trước đó **chưa** biết.
+:::
+%end
 @drill Tìm lõi câu: chủ ngữ và động từ chính
 - The letters that the captain wrote during his second voyage survive only in translation. => The letters survive || "that the captain wrote" là mệnh đề phụ.
 - What surprised the engineers most was the silence of the machine. => What surprised the engineers most was || Cả mệnh đề What... làm chủ ngữ.
@@ -48,3 +71,10 @@ Khi đoạn chỉ nói *suggest* mà đáp án nói *prove*, đáp án đó sai 
 - Few critics have failed to notice the debt he owes to his teacher. => Gần như nhà phê bình nào cũng thấy ông chịu ơn thầy mình. || Few + fail: hai lần phủ định.
 ## Bài tập mỗi ngày, 5 phút
 Lấy một đoạn bất kỳ trong phần luyện. Với mỗi câu dài hơn 20 từ, nói to chủ ngữ và động từ chính, rồi nói lại cả câu trong tối đa 10 từ tiếng Việt. Sau hai tuần, tốc độ đọc tăng mà không cần cố đọc nhanh.
+%deep
+:::sum Nhớ sau chương này
+- Động từ chính trước, chủ ngữ sau, phần còn lại gấp lại.
+- *Hardly, few, fail to, far from, only after* đảo nghĩa hoặc đảo trật tự.
+- So sánh thì tìm đủ hai vế rồi mới hiểu.
+:::
+%end

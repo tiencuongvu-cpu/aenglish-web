@@ -1,0 +1,432 @@
+=== 12-rat
+## Năm dạng câu trong đề
+:::type Dạng 1: Tỉ lệ đơn giản
+**Dấu hiệu**: *at this rate*, *is proportional to*.
+" A machine fills 84 bottles in 6 minutes. At this rate, how many bottles does it fill in 25 minutes?
+1. $84 \div 6 = 14$ chai mỗi phút.
+2. $14 \cdot 25 = 350$.
+**Đáp án: 350.** Tìm **unit rate** trước là đường an toàn nhất.
+:::
+:::type Dạng 2: Đổi đơn vị hai tầng
+**Dấu hiệu**: tốc độ, cả hai đơn vị đều đổi.
+" A cheetah runs at 28 meters per second. What is this speed in kilometers per minute?
+1. $28 \cdot 60 = 1680$ mét mỗi phút.
+2. $1680 \div 1000 = 1.68$.
+**Đáp án: 1.68.** Đổi từng đơn vị một, đừng gộp.
+:::
+:::type Dạng 3: Đổi đơn vị diện tích
+**Dấu hiệu**: chữ *square* đứng cạnh đơn vị.
+" A floor has an area of 45 square yards. What is the area in square feet? (1 yard = 3 feet)
+1. 1 square yard $= 3 \cdot 3 = 9$ square feet.
+2. $45 \cdot 9 = 405$.
+**Đáp án: 405.** Bẫy: $45 \cdot 3 = 135$.
+:::
+:::type Dạng 4: Chia theo tỉ lệ
+**Dấu hiệu**: *ratio of a to b*, cho tổng hoặc cho hiệu.
+" The ratio of oak trees to pine trees in a park is 5 to 8. There are 36 more pine trees than oak trees. How many oak trees are there?
+1. Hiệu là 3 phần: $3k = 36$, nên $k = 12$.
+2. Oak: $5k = 60$.
+**Đáp án: 60.** Bẫy: lấy $36 \cdot \frac{5}{13}$, coi hiệu là tổng.
+:::
+:::type Dạng 5: Khối lượng riêng
+**Dấu hiệu**: *density*, *grams per cubic centimeter*.
+" A cube of metal has edge length 4 centimeters and a mass of 448 grams. What is its density, in grams per cubic centimeter?
+1. Thể tích: $4^3 = 64$.
+2. $448 \div 64 = 7$.
+**Đáp án: 7.**
+:::
+:::sum Nhớ sau chương này
+- Viết đơn vị thành phân số rồi triệt tiêu.
+- Square: hệ số bình phương. Cubic: hệ số lập phương.
+- Đề cho **tổng** thì chia cho tổng số phần; cho **hiệu** thì chia cho hiệu số phần.
+:::
+=== 13-pct
+## Năm dạng câu trong đề
+:::type Dạng 1: Tìm phần, tìm tổng, tìm phần trăm
+**Dấu hiệu**: một trong ba ô bị thiếu trong **phần = phần trăm × tổng**.
+" 34% of the 650 members of a club are teachers. How many members are not teachers?
+1. Không phải giáo viên: $100\% - 34\% = 66\%$.
+2. $0.66 \cdot 650 = 429$.
+**Đáp án: 429.** Bẫy: 221, là số giáo viên.
+:::
+:::type Dạng 2: Tìm giá gốc
+**Dấu hiệu**: cho số **sau** khi tăng hoặc giảm.
+" After a 15% discount, a jacket costs ¤102. What was the original price?
+1. $0.85p = 102$.
+2. $p = 120$.
+**Đáp án: 120.** Bẫy: $102 \cdot 1.15 = 117.30$.
+:::
+:::type Dạng 3: Hai lần thay đổi
+**Dấu hiệu**: *then*, *followed by*.
+" A price was increased by 20% and then decreased by 35%. The final price is what percent of the original price?
+1. $1.2 \cdot 0.65 = 0.78$.
+**Đáp án: 78%.** Bẫy: 85%, do lấy $+20 - 35 = -15$.
+:::
+:::type Dạng 4: So sánh hai số
+**Dấu hiệu**: *what percent greater than*, *what percent less than*.
+" Town A has 2,400 residents and Town B has 3,000. The population of Town A is what percent less than that of Town B?
+1. Gốc là số đứng sau *than*: 3,000.
+2. $\frac{3000 - 2400}{3000} = 0.2$.
+**Đáp án: 20%.** Bẫy: 25%, do chia cho 2,400.
+:::
+:::type Dạng 5: Chữ thay số
+**Dấu hiệu**: *x is 260% greater than y*.
+" The number $a$ is 260% greater than the number $b$. If $b = 15$, what is $a$?
+1. *260% greater than* là $100\% + 260\% = 360\%$.
+2. $a = 3.6 \cdot 15 = 54$.
+**Đáp án: 54.** Bẫy: 39, là *260% of* 15.
+:::
+> desmos Gõ `15% of 240` được luôn: Desmos hiểu chữ *of* sau dấu phần trăm.
+:::sum Nhớ sau chương này
+- Mọi thay đổi phần trăm thành **một số nhân**.
+- Đi ngược thì **chia** cho số nhân.
+- *% of* khác *% greater than* đúng 100%.
+:::
+=== 14-dat1
+## Năm dạng câu trong đề
+:::type Dạng 1: Tìm giá trị thiếu từ mean
+**Dấu hiệu**: *the mean of the ... is*, thiếu một số.
+" The mean of five numbers is 14. Four of the numbers are 9, 11, 16, and 20. What is the fifth number?
+1. Tổng: $5 \cdot 14 = 70$.
+2. $70 - (9 + 11 + 16 + 20) = 70 - 56 = 14$.
+**Đáp án: 14.**
+:::
+:::type Dạng 2: Median từ bảng tần số
+**Dấu hiệu**: bảng *value* và *frequency*.
+| Number of pets | 0 | 1 | 2 | 3 |
+| Frequency | 9 | 7 | 4 | 3 |
+" What is the median number of pets for the 23 households in the table?
+1. 23 giá trị, median là giá trị thứ 12.
+2. Cộng dồn: 9 giá trị là 0, tới 16 giá trị là 0 hoặc 1. Giá trị thứ 12 là 1.
+**Đáp án: 1.** Bẫy: 1.5, trung bình của cột 0, 1, 2, 3 mà quên tần số.
+:::
+:::type Dạng 3: So sánh độ lệch chuẩn
+**Dấu hiệu**: hai dot plot hoặc hai dãy, *which statement about the standard deviations*.
+" Data set A is 10, 10, 11, 12, 12. Data set B is 1, 6, 11, 16, 21. Which has the greater standard deviation?
+1. Cả hai có mean 11.
+2. B trải xa mean hơn.
+**Đáp án: B.** Không cần tính số nào ngoài việc nhìn khoảng cách tới mean.
+:::
+:::type Dạng 4: Thêm, bớt, hoặc sửa một giá trị
+**Dấu hiệu**: *if the greatest value is removed, which measure changes the most*.
+" The numbers 3, 5, 6, 8, and 9 have the number 95 added. Which increases more, the mean or the median?
+1. Mean cũ $\frac{31}{5} = 6.2$; mean mới $\frac{126}{6} = 21$.
+2. Median cũ 6; median mới $\frac{6 + 8}{2} = 7$.
+**Đáp án: the mean.**
+:::
+:::type Dạng 5: Gộp hai nhóm
+**Dấu hiệu**: hai nhóm có mean riêng, hỏi mean chung.
+" In one class, 12 students have a mean score of 80. In another, 18 students have a mean score of 90. What is the mean score of all 30 students?
+1. Tổng: $12 \cdot 80 + 18 \cdot 90 = 960 + 1620 = 2580$.
+2. $2580 \div 30 = 86$.
+**Đáp án: 86.** Bẫy: 85, chỉ đúng khi hai nhóm bằng nhau.
+:::
+> desmos Gõ `mean([9,11,16,20,14])`, `median([...])`, `stdev([...])`. Cặp ngoặc vuông là danh sách.
+:::sum Nhớ sau chương này
+- Mean thì nghĩ **tổng**. Median thì nghĩ **vị trí**.
+- Standard deviation: nhìn độ trải quanh mean.
+- Gộp nhóm: cộng tổng, đừng lấy trung bình của hai trung bình.
+:::
+=== 15-dat2
+## Bốn dạng câu trong đề
+:::type Dạng 1: Dự đoán từ đường khớp nhất
+**Dấu hiệu**: *line of best fit*, *predicted*.
+" A line of best fit for a scatterplot is $y = 1.8x + 12$, where $x$ is the age of a tree, in years, and $y$ is its height, in feet. What height does the line predict for a tree that is 25 years old?
+1. $1.8 \cdot 25 + 12 = 45 + 12 = 57$.
+**Đáp án: 57 feet.**
+:::
+:::type Dạng 2: Thực tế trừ dự đoán
+**Dấu hiệu**: *how much greater is the actual ... than the predicted ...*
+" Using the line $y = 1.8x + 12$, a tree that is 10 years old has an actual height of 34 feet. How much greater is the actual height than the predicted height?
+1. Dự đoán: $18 + 12 = 30$.
+2. $34 - 30 = 4$.
+**Đáp án: 4 feet.**
+:::
+:::type Dạng 3: Ước lượng phương trình từ đồ thị
+**Dấu hiệu**: bốn phương trình, một đồ thị phân tán.
+" Points in a scatterplot fall steadily from about $(0, 60)$ to about $(12, 24)$. Which equation is the best model: $y = 60 - 3x$, $y = 60 + 3x$, $y = 24 - 3x$, or $y = 60 - 36x$?
+1. Giao điểm trục $y$ khoảng 60, nên loại $y = 24 - 3x$.
+2. Đi xuống, nên loại $60 + 3x$.
+3. Hệ số góc: $\frac{24 - 60}{12} = -3$.
+**Đáp án: $y = 60 - 3x$.** Nhìn **dấu** và **giao điểm** trước, độ dốc sau.
+:::
+:::type Dạng 4: Tuyến tính hay mũ
+**Dấu hiệu**: *which type of function best models the data*.
+| x | 0 | 1 | 2 | 3 |
+| y | 80 | 120 | 180 | 270 |
+" Which model best fits the data in the table?
+1. Hiệu: 40, 60, 90. Không đều, không phải tuyến tính.
+2. Tỉ số: $1.5$, $1.5$, $1.5$.
+**Đáp án: exponential, $y = 80(1.5)^x$.**
+:::
+> desmos Nhập bảng, rồi gõ `y_1 ~ mx_1 + b` cho đường thẳng, hoặc `y_1 ~ a*b^{x_1}` cho hàm mũ. Máy cho hệ số ngay.
+:::sum Nhớ sau chương này
+- Chấm là *actual*, đường là *predicted*.
+- Residual $=$ actual $-$ predicted.
+- Hiệu đều: linear. Tỉ số đều: exponential.
+:::
+=== 16-prb
+## Bốn dạng câu trong đề
+:::type Dạng 1: Chọn từ toàn bộ
+**Dấu hiệu**: *one of the ... is selected at random*, không kèm điều kiện.
+" A box holds 14 red, 10 blue, and 16 green tiles. If one tile is selected at random, what is the probability that it is not green?
+1. Tổng 40. Không green: 24.
+2. $\frac{24}{40} = \frac{3}{5}$.
+**Đáp án: 3/5.**
+:::
+:::type Dạng 2: Có điều kiện
+**Dấu hiệu**: *given that*, *if a ... who ... is selected*.
+| | Passed | Failed | Total |
+| Morning | 45 | 15 | 60 |
+| Evening | 27 | 13 | 40 |
+| Total | 72 | 28 | 100 |
+" If one of the students who passed is selected at random, what is the probability that the student was in the evening group?
+1. Nhóm được chọn: những người **passed**, 72 người.
+2. Trong đó evening: 27.
+3. $\frac{27}{72} = \frac{3}{8}$.
+**Đáp án: 3/8.** Bẫy: $\frac{27}{40}$ trả lời câu ngược lại, và $\frac{27}{100}$ dùng cả bảng.
+:::
+:::type Dạng 3: Tìm số chưa biết từ xác suất
+**Dấu hiệu**: xác suất đã cho, thiếu một ô.
+" A bag has 18 white marbles and some black marbles. The probability of selecting a white marble at random is $\frac{3}{7}$. How many black marbles are there?
+1. $\frac{18}{T} = \frac{3}{7}$, nên $T = 42$.
+2. $42 - 18 = 24$.
+**Đáp án: 24.** Bẫy: 42, là tổng.
+:::
+:::type Dạng 4: Xác suất bằng diện tích
+**Dấu hiệu**: một điểm được chọn ngẫu nhiên trong hình.
+" A square garden with side length 10 meters contains a circular pond with radius 3 meters. A point in the garden is selected at random. What is the probability that it is in the pond?
+1. $\frac{9\pi}{100}$.
+**Đáp án: $\frac{9\pi}{100}$**, khoảng $0.283$.
+:::
+:::sum Nhớ sau chương này
+- Mẫu số là **nhóm đang được chọn**.
+- *Given that* thu hẹp nhóm về một hàng hoặc một cột.
+- *Not A*: lấy 1 trừ đi.
+:::
+=== 17-infs
+## Ba dạng câu trong đề
+:::type Dạng 1: Ước lượng số lượng trong tổng thể
+**Dấu hiệu**: *based on the sample, how many ... in the population*.
+" In a random sample of 150 voters from a town of 12,000 voters, 57 support a new park. Which is the best estimate of the number of voters in the town who support the park?
+1. $\frac{57}{150} = 0.38$.
+2. $0.38 \cdot 12000 = 4560$.
+**Đáp án: 4,560.**
+:::
+:::type Dạng 2: Đọc margin of error
+**Dấu hiệu**: *margin of error*, *which conclusion is most appropriate*.
+" A random sample of a city's bakeries has a mean loaf price of ¤4.20, with an associated margin of error of ¤0.35. Which is the most appropriate conclusion?
+1. Khoảng tin được: $4.20 - 0.35 = 3.85$ tới $4.20 + 0.35 = 4.55$.
+2. Khoảng này nói về **mean** của **mọi** tiệm bánh trong thành phố.
+**Đáp án**: it is plausible that the mean loaf price for all bakeries in the city is between ¤3.85 and ¤4.55. Bẫy: *all bakeries charge between ...*, vì khoảng không nói về từng tiệm.
+:::
+:::type Dạng 3: Làm biên sai số nhỏ lại
+**Dấu hiệu**: *which would most likely result in a smaller margin of error*.
+" A researcher surveyed 200 randomly selected residents. Which change would most likely decrease the margin of error?
+**Đáp án**: surveying a larger random sample of residents. Bẫy: hỏi nhiều người hơn nhưng **không ngẫu nhiên**, hoặc hỏi cùng 200 người thêm lần nữa.
+:::
+:::sum Nhớ sau chương này
+- Mẫu ngẫu nhiên từ nhóm nào thì chỉ nói về nhóm đó.
+- estimate ± margin là khoảng cho **con số của tổng thể**.
+- Mẫu ngẫu nhiên lớn hơn, biên nhỏ hơn.
+:::
+=== 18-clm
+## Ba dạng câu trong đề
+:::type Dạng 1: Kết luận nào được phép
+**Dấu hiệu**: bốn đáp án là bốn câu kết luận dài.
+" From all 900 employees of a company, 120 were selected at random. Each was randomly assigned to work standing or sitting for a month. The standing group reported less back pain on average. Which is the most appropriate conclusion?
+1. Chọn mẫu ngẫu nhiên từ nhân viên công ty: được nói về **mọi nhân viên công ty**.
+2. Chia nhóm ngẫu nhiên: được nói **nguyên nhân**.
+**Đáp án**: standing likely caused a reduction in reported back pain on average for employees of this company. Bẫy: *for all office workers*.
+:::
+:::type Dạng 2: Cách lấy mẫu có lỗi gì
+**Dấu hiệu**: *which factor makes it least likely that a reliable conclusion can be drawn*.
+" To learn how many residents of a city support longer library hours, a volunteer asked 300 people leaving the main library. What is the main weakness of this method?
+1. Nhóm muốn biết: **mọi cư dân**. Nhóm được hỏi: người vừa dùng thư viện.
+**Đáp án**: the way the sample was selected. Bẫy: *the sample size*. 300 người là đủ, lỗi ở **cách chọn**.
+:::
+:::type Dạng 3: Chọn thiết kế nghiên cứu
+**Dấu hiệu**: *which study design is most appropriate to determine whether X causes Y*.
+" Which design would best show whether a new fertilizer causes tomato plants to grow taller?
+**Đáp án**: randomly assign half of a group of similar plants to receive the fertilizer, then compare the mean heights of the two groups. Bẫy: so sánh hai trang trại đã tự chọn dùng hoặc không dùng, vì đất, nước và người trồng cũng khác nhau.
+:::
+:::sum Hai câu hỏi, hai chữ random
+- **Random selection?** Có thì được nói về cả nhóm lớn.
+- **Random assignment?** Có thì được nói *cause*.
+- Không có cả hai: chỉ được nói về những người đã tham gia, và chỉ là *association*.
+:::
+=== 19-arv
+## Năm dạng câu trong đề
+:::type Dạng 1: Đi ngược từ thể tích
+**Dấu hiệu**: cho thể tích, hỏi một kích thước.
+" A right circular cylinder has a volume of $588\pi$ cubic inches and a height of 12 inches. What is the radius of its base?
+1. $\pi r^2 \cdot 12 = 588\pi$, nên $r^2 = 49$.
+2. $r = 7$.
+**Đáp án: 7.** Bẫy: 49 và 14.
+:::
+:::type Dạng 2: Tỉ lệ của hai hình đồng dạng
+**Dấu hiệu**: *similar*, *each dimension is multiplied by*.
+" The volume of cube B is 64 times the volume of cube A. The surface area of cube A is 24 square centimeters. What is the surface area of cube B?
+1. Cạnh gấp $\sqrt[3]{64} = 4$.
+2. Diện tích gấp $4^2 = 16$: $24 \cdot 16 = 384$.
+**Đáp án: 384.** Bẫy: $24 \cdot 64$.
+:::
+:::type Dạng 3: Hình ghép
+**Dấu hiệu**: *consists of a cylinder and a hemisphere*.
+" A silo is a cylinder with radius 3 meters and height 10 meters, topped by a hemisphere with radius 3 meters. What is its volume?
+1. Trụ: $9\pi \cdot 10 = 90\pi$.
+2. Nửa cầu: $\frac{1}{2} \cdot \frac{4}{3}\pi \cdot 27 = 18\pi$.
+**Đáp án: $108\pi$.**
+:::
+:::type Dạng 4: Diện tích khi biết chu vi
+**Dấu hiệu**: *perimeter* và *area* cùng một câu.
+" The length of a rectangle is 5 centimeters more than its width. The perimeter is 58 centimeters. What is the area?
+1. $2(w + w + 5) = 58$, nên $2w + 5 = 29$, $w = 12$.
+2. Dài 17. Diện tích $12 \cdot 17 = 204$.
+**Đáp án: 204.**
+:::
+:::type Dạng 5: Đổ nước, đổi mức
+**Dấu hiệu**: một vật thả vào nước, hoặc rót từ bình này sang bình kia.
+" A rectangular tank has a base of 50 centimeters by 20 centimeters. A stone is fully submerged and the water rises 3 centimeters. What is the volume of the stone?
+1. Thể tích đá bằng thể tích nước dâng lên: $50 \cdot 20 \cdot 3 = 3000$.
+**Đáp án: 3,000 cubic centimeters.**
+:::
+:::sum Nhớ sau chương này
+- Quay về **cạnh** hoặc **bán kính** trước mọi thứ khác.
+- Dài $k$, diện tích $k^2$, thể tích $k^3$.
+- Đánh dấu ngay: radius hay diameter.
+:::
+=== 20-ang
+## Năm dạng câu trong đề
+:::type Dạng 1: Góc bằng biểu thức
+**Dấu hiệu**: các góc là $(3x + 10)^\circ$ và tương tự.
+" In triangle $ABC$, the measures of the angles are $(2x)^\circ$, $(3x + 10)^\circ$, and $(x + 20)^\circ$. What is the measure of the largest angle?
+1. $6x + 30 = 180$, nên $x = 25$.
+2. Ba góc: 50, 85, 45.
+**Đáp án: 85°.** Bẫy: 25 là $x$.
+:::
+:::type Dạng 2: Hai đường song song
+**Dấu hiệu**: *line m is parallel to line n*, một đường cắt.
+" Lines $m$ and $n$ are parallel and are cut by a transversal. One angle measures $118^\circ$. Which could be the measure of another angle formed?
+1. Chỉ có hai cỡ góc: $118^\circ$ và $180^\circ - 118^\circ = 62^\circ$.
+**Đáp án: 62°** (hoặc 118°). Tám góc, nhưng chỉ có **hai** số.
+:::
+:::type Dạng 3: Tam giác lồng nhau
+**Dấu hiệu**: một đoạn thẳng song song với một cạnh.
+" In triangle $ABC$, point $D$ lies on $AB$ and point $E$ lies on $AC$ so that $DE$ is parallel to $BC$. If $AD = 6$, $DB = 9$, and $DE = 8$, what is $BC$?
+1. $AB = 6 + 9 = 15$.
+2. $\frac{DE}{BC} = \frac{AD}{AB} = \frac{6}{15} = \frac{2}{5}$.
+3. $BC = 20$.
+**Đáp án: 20.** Bẫy: 12, do dùng $\frac{6}{9}$, tức là lấy $DB$ thay cho $AB$.
+:::
+:::type Dạng 4: Điều kiện đủ để đồng dạng hay bằng nhau
+**Dấu hiệu**: *which additional information is sufficient to prove*.
+" In triangles $PQR$ and $XYZ$, angle $P$ and angle $X$ both measure $40^\circ$. Which additional fact is sufficient to prove the triangles are similar?
+1. Cần thêm **một cặp góc bằng nhau** (AA), hoặc hai cặp cạnh **kẹp** góc đó cùng tỉ lệ (SAS).
+**Đáp án**: ví dụ *angle Q and angle Y both measure 75°*. Bẫy: chỉ cho một cặp cạnh bằng nhau.
+:::
+:::type Dạng 5: Tổng góc đa giác
+**Dấu hiệu**: hình năm, sáu cạnh.
+" Four angles of a pentagon measure $110^\circ$, $95^\circ$, $120^\circ$, and $100^\circ$. What is the measure of the fifth angle?
+1. Tổng: $(5 - 2) \cdot 180 = 540$.
+2. $540 - 425 = 115$.
+**Đáp án: 115°.**
+:::
+:::sum Nhớ sau chương này
+- Viết số đo lên hình, từng góc một.
+- Có song song trong tam giác: nghĩ tới đồng dạng, và lấy **cả cạnh**, không lấy một đoạn.
+- Đa giác $n$ cạnh: tổng góc trong $(n - 2) \cdot 180^\circ$.
+:::
+=== 21-tri
+## Năm dạng câu trong đề
+:::type Dạng 1: Tỉ số lượng giác từ cạnh
+**Dấu hiệu**: tam giác vuông, cho hai cạnh.
+" In right triangle $JKL$, angle $K$ is a right angle, $JK = 20$, and $KL = 21$. What is $\sin J$?
+1. Huyền: $\sqrt{400 + 441} = 29$.
+2. Đối góc $J$ là $KL = 21$.
+3. $\sin J = \frac{21}{29}$.
+**Đáp án: 21/29.** Bẫy: $\frac{20}{29}$, là $\cos J$.
+:::
+:::type Dạng 2: Góc phụ nhau
+**Dấu hiệu**: $\sin(\ldots) = \cos(\ldots)$.
+" If $\sin(3x + 5)^\circ = \cos(2x + 15)^\circ$, where both angles are acute, what is $x$?
+1. Tổng bằng 90: $5x + 20 = 90$.
+2. $x = 14$.
+**Đáp án: 14.**
+:::
+:::type Dạng 3: Tam giác 30-60-90
+**Dấu hiệu**: góc 30° hoặc 60°, tam giác đều, đáp án có $\sqrt{3}$.
+" An equilateral triangle has side length 12. What is its area?
+1. Đường cao chia đôi đáy: cạnh 6, cao $6\sqrt{3}$.
+2. $\frac{1}{2} \cdot 12 \cdot 6\sqrt{3} = 36\sqrt{3}$.
+**Đáp án: $36\sqrt{3}$.**
+:::
+:::type Dạng 4: Đồng dạng và lượng giác
+**Dấu hiệu**: *triangle ABC is similar to triangle DEF*, hỏi sin, cos, tan.
+" Right triangles $ABC$ and $DEF$ are similar, where $A$ corresponds to $D$ and angles $C$ and $F$ are right angles. If $\tan A = \frac{8}{15}$, what is $\cos D$?
+1. $D = A$, nên cùng tỉ số.
+2. Cạnh 8, 15, huyền 17.
+3. $\cos D = \frac{15}{17}$.
+**Đáp án: 15/17.**
+:::
+:::type Dạng 5: Bài thực tế với góc
+**Dấu hiệu**: thang, bóng cây, *angle of elevation*.
+" A 20-foot ladder leans against a wall and makes a $60^\circ$ angle with the ground. How high up the wall does it reach?
+1. Thang là cạnh huyền. Chiều cao đối diện góc 60°.
+2. $20 \cdot \sin 60^\circ = 10\sqrt{3}$.
+**Đáp án: $10\sqrt{3}$ feet**, khoảng 17.3.
+:::
+> desmos Máy tính Desmos trong phòng thi có hai chế độ. Trước khi gõ `sin(60)`, bấm cờ lê và chọn **Degrees**. Để Radians thì mọi kết quả đều sai.
+:::sum Nhớ sau chương này
+- Đánh dấu đối, kề, huyền **từ góc đang xét**.
+- $\sin = \cos$ thì tổng hai góc là 90°.
+- Đồng dạng: tỉ số lượng giác không đổi.
+:::
+=== 22-cir
+## Sáu dạng câu trong đề
+:::type Dạng 1: Đọc tâm và bán kính
+**Dấu hiệu**: phương trình đã ở dạng bình phương.
+" A circle has equation $(x - 4)^2 + (y + 1)^2 = 81$. What is the length of its diameter?
+1. $r^2 = 81$, nên $r = 9$.
+2. Đường kính: 18.
+**Đáp án: 18.** Bẫy: 9 và 81.
+:::
+:::type Dạng 2: Hoàn thành bình phương
+**Dấu hiệu**: có cả $x^2 + bx$ và $y^2 + cy$.
+" What is the radius of the circle with equation $x^2 + y^2 - 10x + 4y = 7$?
+1. Cộng 25 và 4 vào hai vế: $(x - 5)^2 + (y + 2)^2 = 36$.
+2. $r = 6$.
+**Đáp án: 6.**
+:::
+:::type Dạng 3: Viết phương trình từ hai đầu đường kính
+**Dấu hiệu**: *endpoints of a diameter*.
+" The points $(-1, 2)$ and $(7, 8)$ are the endpoints of a diameter of a circle. Which equation represents the circle?
+1. Tâm là trung điểm: $(3, 5)$.
+2. $r^2 = (7 - 3)^2 + (8 - 5)^2 = 25$.
+**Đáp án: $(x - 3)^2 + (y - 5)^2 = 25$.**
+:::
+:::type Dạng 4: Cung và hình quạt
+**Dấu hiệu**: *arc length*, *sector*, *central angle*.
+" A circle has a circumference of 90 centimeters. What is the length of an arc with a central angle of $64^\circ$?
+1. Phần: $\frac{64}{360} = \frac{8}{45}$.
+2. $90 \cdot \frac{8}{45} = 16$.
+**Đáp án: 16.** Không cần tìm bán kính.
+:::
+:::type Dạng 5: Radian
+**Dấu hiệu**: góc có $\pi$, hoặc chữ *radians*.
+" A central angle of $\frac{5\pi}{12}$ radians intercepts an arc in a circle with radius 24. What is the length of the arc?
+1. $s = r\theta = 24 \cdot \frac{5\pi}{12} = 10\pi$.
+**Đáp án: $10\pi$.**
+:::
+:::type Dạng 6: Tiếp tuyến
+**Dấu hiệu**: *tangent to the circle at point P*.
+" A circle has center $(2, 1)$. A line is tangent to the circle at $(6, 3)$. What is the slope of the line?
+1. Bán kính tới $(6, 3)$ có hệ số góc $\frac{3 - 1}{6 - 2} = \frac{1}{2}$.
+2. Tiếp tuyến vuông góc: $-2$.
+**Đáp án: −2.**
+:::
+:::sum Nhớ sau chương này
+- Tâm ngược dấu, vế phải là $r^2$.
+- Mọi bài cung, quạt: tìm **phần** của đường tròn trước.
+- Tiếp tuyến vuông góc với bán kính.
+:::

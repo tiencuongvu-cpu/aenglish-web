@@ -23,6 +23,32 @@
 - **Hiệu và tỉ lệ**: "gấp đôi" là chia, "hơn 20" là trừ.
 - **Đúng số, sai chiều**: đảo tên hai nhóm.
 > warn Đáp án đúng về số nhưng **chống lại** luận điểm xuất hiện ở hầu hết câu khó. Đọc xong một đáp án, hỏi: "tác giả đoạn này có vui khi thấy câu này không?"
+%deep
+## Hai câu giải mẫu, từng bước nghĩ
+:::type Câu 1: so sánh hai hiệu số
+| Crop | Yield without cover (tons) | Yield with cover (tons) |
+| Beans | 2.0 | 3.1 |
+| Corn | 5.2 | 5.4 |
+| Squash | 4.0 | 4.9 |
+" An agronomist claims that a straw cover benefits some crops far more than others. Which choice best uses data from the table to support the claim?
+1. Luận điểm so **mức tăng** giữa các cây: cần **hai hiệu số**.
+2. Beans tăng 1.1, corn tăng 0.2.
+| Lựa chọn | Xét |
+| Cover raised the yield of beans by 1.1 tons but that of corn by only 0.2 tons. | **Đúng.** Hai hiệu số, hai cây. |
+| With cover, corn yielded 5.4 tons, more than any other crop. | Số đúng, nhưng nói về cây nào cao nhất. |
+| Beans yielded 3.1 tons with cover and 2.0 tons without it. | Chỉ một cây, chưa so *more than others*. |
+| All three crops yielded more with cover than without it. | Đúng, nhưng nói điều **giống nhau**. |
+:::
+:::type Câu 2: phần trăm và số lượng
+| School | Students | Percent in a club |
+| North | 400 | 45% |
+| South | 1,000 | 30% |
+" A student claims that South has more students in clubs even though club membership is less common there.
+1. Hai vế: *more students* (số lượng) và *less common* (phần trăm).
+2. North: $0.45 \cdot 400 = 180$. South: $0.30 \cdot 1000 = 300$.
+**Đáp án**: *About 300 students at South are in clubs, compared with about 180 at North, though the rates are 30% and 45%, respectively.* Bẫy: câu chỉ nêu 45% và 30%, vì mới chứng minh một vế.
+:::
+%end
 @drill Cần so sánh những số nào?
 - Fertilizer helped wheat but not barley. => Lúa mì có và không có phân; lúa mạch có và không có phân
 - The older the bridge, the more repairs it needed. => Tuổi và số lần sửa của nhiều cầu, xếp theo tuổi
@@ -32,4 +58,11 @@
 @ex r.p1.20
 @ex r.b1.16
 @ex r.b1.18
+%deep
+:::sum Nhớ sau chương này
+- Đọc luận điểm trước, bảng sau.
+- Đúng số chưa đủ: số đó phải **chứng minh đúng điều** luận điểm nói.
+- *More than*, *effect of*, *gap*: đếm xem cần hai số hay bốn số.
+:::
+%end
 @qs Bài luyện chương 9: r.p4.28 r.p1.21 r.b1.17 r.p4.24 r.p4.25 r.p1.22 r.p4.26

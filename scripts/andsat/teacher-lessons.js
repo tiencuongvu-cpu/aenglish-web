@@ -5,7 +5,7 @@ const front = [
 % part: Phần 1: Trước khi vào lớp
 % desc: Khung một buổi 90 phút, và ba nguyên tắc giữ cho lớp học thật sự làm việc
 > en The student who does the thinking does the learning. Plan every lesson so that the students talk about their reasons.
-Cuốn này có giáo án cho hai khóa: **ADSAT 1500** (12 tuần) và **Intensive 1600** (8 tuần), mỗi tuần hai buổi 90 phút: buổi 1 Reading and Writing, buổi 2 Math. Tên tuần và kỹ năng khớp với phần giao bài theo tuần trên trang, nên thầy cô có thể giao bài đúng tuần chỉ bằng một lần bấm.
+Cuốn này có giáo án cho hai khóa: **Basic 1400** (12 tuần) và **Intensive 1600** (8 tuần), mỗi tuần hai buổi 90 phút: buổi 1 Reading and Writing, buổi 2 Math. Tên tuần và kỹ năng khớp với phần giao bài theo tuần trên trang, nên thầy cô có thể giao bài đúng tuần chỉ bằng một lần bấm.
 ## Khung một buổi 90 phút
 @TIME
 Lớp 60 phút thì bỏ phần luyện tính giờ trên lớp và giao về nhà. Dạy kèm một học sinh thì giữ nguyên, phần tranh luận do thầy cô đóng vai người chọn đáp án á quân.
@@ -36,9 +36,9 @@ Học sinh làm **bài chẩn đoán** trên trang, đúng giờ, không trợ g
 > think Nghe học sinh nghĩ thành tiếng cho nhiều thông tin hơn mọi bảng điểm. Hai bạn cùng sai một câu có thể vì hai lý do khác hẳn: một bạn không biết từ, một bạn hiểu nhưng dính bẫy.
 ## Chọn khóa nào?
 | Điểm chẩn đoán | Nên học |
-| Dưới khoảng 1000 | Học sách Ngữ pháp và Từ vựng 4 đến 6 tuần trước, rồi vào khóa 1500 |
-| Khoảng 1000 đến 1350 | Khóa ADSAT 1500 |
-| Khoảng 1350 đến 1400 | Khóa 1500, bắt đầu từ tuần 6, tự ôn các tuần trước |
+| Dưới khoảng 1000 | Học sách Ngữ pháp và Từ vựng 4 đến 6 tuần trước, rồi vào khóa Basic 1400 |
+| Khoảng 1000 đến 1350 | Khóa Basic 1400 |
+| Khoảng 1350 đến 1400 | Khóa Basic 1400, bắt đầu từ tuần 6, tự ôn các tuần trước |
 | Trên 1400 và vững | Khóa Intensive 1600 |
 Điểm trên trang là ước lượng, nên coi các mốc này là gợi ý. Khi phân vân, chọn khóa thấp hơn: học chắc rồi chuyển lên dễ hơn là hụt rồi quay lại.
 ## Thỏa thuận lớp học
@@ -68,7 +68,7 @@ Mỗi nhận xét có ba phần: **việc làm tốt, cụ thể**; **một lỗ
 > warn Tránh "cố gắng hơn nhé" và "cẩn thận hơn". Hai câu này không cho học sinh biết phải làm gì khác đi.
 ## Khi học sinh nản
 Điểm thi thử lên xuống 30 đến 50 điểm là bình thường. Hãy cho bạn ấy xem **bản đồ kỹ năng** thay vì tổng điểm: bao nhiêu kỹ năng đã từ Yếu lên Khá trong tháng này.`]];
-const c1500 = [
+const c1400 = [
 { t: 'Khởi động', d: 'Words in Context, ranh giới câu, phương trình và hàm bậc nhất', en: 'Read the question first. Know what you are looking for before you look.', sk: ['WIC', 'BOU', 'LE1', 'LF'], hw: ['Đọc: Reading & Writing chương 1, 2, 4; Math chương 1, 2, 4; Ngữ pháp chương 1 đến 3', 'Từ vựng bài 1 đến 5, mỗi ngày một bài'],
  a: S('Từ của mình trước, từ của đề sau', 'Học sinh đặt được từ của mình vào chỗ trống trước khi mở đáp án.', '" Though the instructions looked ______, even a child could follow them.\nChe đáp án. Mỗi bạn gõ một từ, tiếng Việt cũng được. Vì sao gần như ai cũng nghĩ tới "khó"? Từ nào trong câu bắt mình nghĩ như vậy?', ['Bốn loại **clue**: giải thích, tương phản, nguyên nhân, ví dụ. Mỗi loại cho một câu mẫu, học sinh tự tìm clue.', 'Hai câu hỏi loại nhanh: chỗ trống **tốt hay xấu**? **cùng chiều hay ngược chiều** với phần còn lại?', 'Giới thiệu Boundaries: thế nào là một câu đủ. Cho năm chuỗi từ, lớp phân loại **sentence** hay **fragment**.', 'Chốt quy trình: đọc câu hỏi, tìm clue, đặt từ, so đáp án, đọc lại cả câu.'], [['Chọn từ "nghe hợp chủ đề"', 'Clue ở đâu? Nếu không chỉ được clue thì đây là đoán.'], ['Chọn từ lạ vì nghĩ đề khó', 'Từ quen kia sai ở điểm nào?'], ['Dịch cả đoạn sang tiếng Việt', 'Chỉ cần hiểu câu có chỗ trống và một câu cạnh nó. Câu nào?']], 'WICE WICM WICM WICH BOUE BOUM', 'Trong câu cuối cùng, clue thuộc loại nào trong bốn loại?'),
  b: S('Đề hỏi gì mới tính nấy', 'Đọc đúng thứ được hỏi, lập được phương trình bậc nhất từ lời văn.', '" If 5x + 9 = 44, what is the value of 10x + 18?\nCho lớp 10 giây, không được giải x. Ai thấy đường ngắn?', ['**Ask for less**: đề hỏi biểu thức thì tìm bội số trước khi tìm $x$.', 'Khung lời văn: số ban đầu + tốc độ × số lần. Tìm *per, each, one-time, already*.', 'Ba khả năng về số nghiệm, giải thích bằng hai đường thẳng: cắt nhau, song song, trùng nhau.', 'Desmos: gõ hai vế thành hai đường, đọc giao điểm.'], [['Tìm ra $x$ rồi chọn luôn', 'Đọc lại câu cuối giúp cô: đề hỏi gì?'], ['Nhầm $f(3)$ với $f(x) = 3$', 'Số 3 nằm trong ngoặc hay ngoài ngoặc? Trong ngoặc là x hay y?'], ['Nói "no solution" khi ra $x = 0$', 'Thay 0 vào thử xem. Vậy 0 có phải là nghiệm không?']], 'LE1E LE1M LE1M LE1H LFE LFM', 'Một phương trình vô số nghiệm thì đồ thị hai vế trông thế nào?') },
@@ -96,7 +96,7 @@ const c1500 = [
 { t: 'Tam giác, đường tròn', d: 'Ôn Words in Context và Transitions, lượng giác, đường tròn', en: 'Look for the hidden right triangle.', sk: ['WIC', 'TRA', 'TRI', 'CIR'], hw: ['Đọc: Math chương 21, 22; xem lại Reading & Writing chương 4, 12', 'Từ vựng: ôn các từ tới hạn, làm chương 42 đến 45 (nghĩa phụ, từ hay nhầm, bài tổng hợp)'], mock: 'mock test 3 đúng giờ, chữa trong hai buổi của tuần sau.',
  a: S('Nâng tốc độ hai dạng dễ lấy điểm', 'Làm Words in Context trong 40 giây và Transitions trong 40 giây mà vẫn chắc.', 'Đấu tốc độ: chiếu một câu, 40 giây, cả lớp trả lời cùng lúc. Sai thì phải nói clue bị bỏ qua.', ['Ôn khung **not X but Y**, *less X than Y*.', 'Từ quen nghĩa lạ: *qualify, check, novel, reserve, address*. Mỗi bạn đặt một câu.', 'Transitions: ôn các cặp dễ nhầm, thêm *that said, even so, in turn*.', 'Dạy cách bỏ câu: quá 60 giây thì chọn, đánh dấu, đi tiếp.'], [['Biết một nghĩa của từ là chọn', 'Từ này còn nghĩa nào khác không? Thử nghĩa đó vào câu.'], ['Làm nhanh nhưng bỏ bước đặt từ', 'Từ của em lúc đầu là gì?'], ['Dừng quá lâu ở một câu', 'Câu này đáng mấy điểm? Bằng câu tiếp theo.']], 'WICM WICH WICH TRAM TRAH TRAH', 'Từ nào hôm nay có nghĩa thứ hai em chưa biết? Đặt một câu.'),
  b: S('Kẻ thêm một đường', 'Tìm tam giác vuông ẩn trong hình và viết phương trình đường tròn.', 'Vẽ đường tròn bán kính 10, dây cung dài 16. Khoảng cách từ tâm tới dây? Không ai được tính trước khi kẻ thêm **hai** đường.', ['SOH CAH TOA, bắt đầu bằng ghi *opposite, adjacent, hypotenuse* theo góc đang xét.', '$\\sin x = \\cos(90 - x)$: hai góc cộng lại 90 độ.', 'Hoàn thành bình phương, nhớ cộng vào **hai** vế.', 'Cung và hình quạt là một phần của cả đường tròn: góc chia 360.'], [['Tâm của $(x + 2)^2$ là 2', 'x bằng mấy thì ngoặc bằng 0?'], ['Quên lấy căn của vế phải', 'Vế phải là r hay r bình phương?'], ['Nghĩ phóng to tam giác thì sin tăng', 'Hai cạnh cùng gấp 5 thì tỉ số đổi không?']], 'TRIE TRIM TRIH CIRE CIRM CIRH', 'Tiếp tuyến và bán kính tại tiếp điểm có quan hệ gì? Điều đó cho mình công cụ nào?') },
-{ t: 'Xác suất, thống kê', d: 'Bằng chứng và suy luận mức khó, xác suất, biên sai số, kết luận nghiên cứu', en: 'Find the group you are choosing from. That is your denominator.', sk: ['COT', 'INF', 'PRB', 'INFS', 'CLM'], hw: ['Đọc: Math chương 16, 17, 18; làm lại các câu sai của Reading & Writing chương 8, 10', 'Từ vựng: 15 phút mỗi ngày cho từ tới hạn'],
+{ t: 'Xác suất, thống kê', d: 'Bằng chứng và suy luận mức khó, xác suất, biên sai số, kết luận nghiên cứu', en: 'Find the group you are choosing from. That is your denominator.', sk: ['COT', 'INF', 'PRB', 'INFS', 'CLM'], hw: ['Đọc: Math chương 16, 17, 18; làm lại các câu sai của Reading & Writing chương 8, 10', 'Từ vựng: 15 phút mỗi ngày cho từ tới hạn, thêm chương 46 đến 50 (họ từ, gốc từ, đồng nghĩa, trái nghĩa)'],
  a: S('Câu chuyện đối thủ', 'Với mỗi giả thuyết, nêu được một lời giải thích khác và chọn bằng chứng phân biệt được hai câu chuyện.', '"Học sinh ăn sáng có điểm cao hơn. Vậy ăn sáng làm tăng điểm." Ai nghĩ ra lời giải thích khác?', ['Bốn đối thủ quen: đảo chiều, tự chọn, yếu tố thứ ba, phép đo.', 'Bằng chứng mà **cả hai** câu chuyện đều dự đoán thì vô dụng.', '*Randomly assigned* loại bỏ yếu tố tự chọn.', 'Suy luận: dữ kiện nói "bằng nhau" là dữ kiện bị gạch bỏ.'], [['Coi tương quan là nhân quả', 'Có thể chiều ngược lại không?'], ['Chọn đáp án có thiết kế đẹp', 'Kết quả của nghiên cứu đó đi về phía nào?'], ['Nói quá trong suy luận', 'Đoạn nói may hay must?']], 'COTM COTH COTH INFM INFH INFH', 'Nêu một lời giải thích khác cho: "nơi nhiều bác sĩ có nhiều bệnh hơn".'),
  b: S('Mẫu số là ai', 'Đọc đúng mẫu số từ câu chữ, và nói đúng một kết quả khảo sát cho phép kết luận gì.', 'Chiếu bảng 80 học sinh. "If a bus rider is selected..." Mẫu số là 80, 50 hay 32? Bỏ phiếu cùng lúc.', ['Khoanh cụm sau *If a ...*, *given that*, *of those who*: đó là mẫu số.', 'Margin of error: khoảng hợp lý cho **tổng thể**, không nói về từng người.', 'Bảng 2 × 2: random selection cho suy rộng, random assignment cho nhân quả.', 'Mẫu lớn mà lệch vẫn là mẫu lệch.'], [['Luôn lấy tổng cuối bảng làm mẫu số', 'Mình đang chọn trong nhóm nào?'], ['"21% cộng trừ 5% nên mỗi người có 21%"', 'Khoảng này nói về một người hay về cả thành phố?'], ['Tin khảo sát vì hỏi 1.000 người', '1.000 người đó được chọn thế nào?']], 'PRBE PRBM PRBH INFSM INFSH CLMM CLMH', 'Tình nguyện viên, bốc thăm chia nhóm: được kết luận gì, cho ai?') },
 { t: 'Trộn đề, tăng tốc', d: 'Ngữ pháp và Synthesis không sai câu nào, Toán trộn dạng', en: 'In Module 1, being sure matters more than being fast.', sk: ['BOU', 'FSS', 'SYN', 'NLE', 'NLF', 'SYS'], hw: ['Đọc: Reading & Writing chương 11, 14; Math chương 23', 'Bài tập Reading & Writing: module trộn 1 và 2; Bài tập Math: module trộn 1 và 2, tính giờ'], mock: 'đề Toán 2 đúng giờ, mỗi module còn dư 3 phút để soát.',
@@ -141,7 +141,7 @@ const back = [
 | Mỗi tuần | Số câu đã chữa kỹ, số lỗi tới hạn còn lại | Biết ai đang hụt nhịp |
 | Ba tuần một lần | Mock test | Xem bản đồ kỹ năng, chỉnh kế hoạch |
 | Cuối khóa | Đề chính thức trên Bluebook | So với mục tiêu |
-> warn Đừng cho thi thử dày hơn hai tuần một lần trong khóa 1500. Đề mới chỉ đo, không dạy. Tiến bộ đến từ phần chữa.
+> warn Đừng cho thi thử dày hơn hai tuần một lần trong khóa Basic 1400. Đề mới chỉ đo, không dạy. Tiến bộ đến từ phần chữa.
 ## Khi một học sinh đứng yên ba tuần
 1. Xem **thời gian học thật**, không phải thời gian hứa.
 2. Xem sổ lỗi: lỗi mới hay lỗi cũ lặp lại? Lỗi cũ nghĩa là chữa chưa tới.
@@ -180,4 +180,4 @@ Bốn dòng là đủ, tránh thuật ngữ:
 - Máy học sinh mở được phòng thi thử và máy tính đồ thị.
 - Có giấy nháp và bút. Toán trên màn hình vẫn cần viết tay.
 - Bài về nhà của tuần đã giao, hạn nộp trước buổi sau một ngày.`]];
-module.exports = { front, c1500, c1600, back };
+module.exports = { front, c1400, c1600, back };

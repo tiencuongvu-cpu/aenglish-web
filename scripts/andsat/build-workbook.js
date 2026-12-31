@@ -22,7 +22,7 @@ const how = (book, n) => `## Cách dùng
 3. Nhóm nào sai quá một phần ba số câu thì dừng, học lại chương lý thuyết trước khi sang nhóm khó hơn.
 4. Trên web, câu sai tự vào sổ lỗi và được hẹn ngày làm lại.
 | Khóa | Làm nhóm nào |
-| Khóa 1500 | Khởi động, Vừa sức, Khó. Nhóm Cực khó để dành cho tháng cuối |
+| Khóa Basic 1400 | Khởi động, Vừa sức, Khó. Nhóm Cực khó để dành cho tháng cuối |
 | Khóa 1600 | Làm thẳng nhóm Khó và Cực khó. Sai câu Khó nào thì quay lại nhóm Vừa sức của dạng đó |
 > think Làm ít câu mà nói được lý do của từng câu thì tiến nhanh hơn làm nhiều câu rồi chỉ đếm điểm. Đặt mục tiêu theo **số câu đã chữa kỹ**, không theo số câu đã làm.
 > en Do one group, check it, and explain every mistake before you go on.

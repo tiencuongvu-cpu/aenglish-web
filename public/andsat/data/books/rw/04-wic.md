@@ -23,6 +23,41 @@
 - **Bẫy chủ đề**: từ thuộc đúng chủ đề của đoạn nhưng sai nghĩa trong câu. Đoạn về âm nhạc luôn có một đáp án nghe rất "âm nhạc".
 - **Bẫy từ khó**: chọn từ không biết vì nghĩ đề khó thì đáp án khó. Cách đúng: nếu một từ quen khớp hoàn toàn thì chọn nó. Nếu cả ba từ quen đều chắc chắn sai thì từ lạ là đáp án, dù bạn không biết nghĩa.
 - **Bẫy gần nghĩa**: từ đúng hướng nhưng mạnh quá hoặc nhẹ quá. *Disliked* và *despised* không thay nhau được.
+%deep
+## Ba câu giải mẫu, từng bước nghĩ
+:::type Câu 1: manh mối nằm sau dấu hai chấm
+" The committee's instructions were ______: applicants could not tell whether one letter was required or three.
+| Lựa chọn | Xét |
+| ambiguous | **Đúng.** Hiểu được hai cách: một hay ba. |
+| lengthy | Dài không làm người ta phân vân giữa một và ba. |
+| strict | Trái với clue: strict thì phải rõ. |
+| familiar | Không liên quan tới việc không hiểu. |
+**Từ của tôi trước khi mở đáp án**: "không rõ ràng".
+:::
+:::type Câu 2: manh mối là từ tương phản ở xa
+" Although the composer is remembered today for a handful of grand symphonies, she regarded them as ______ works, devoting her energy and her pride to the short songs she wrote each morning.
+| Lựa chọn | Xét |
+| minor | **Đúng.** *Although* báo ngược: người đời nhớ giao hưởng, còn bà coi là phụ. |
+| ambitious | Cùng chiều với *grand*, nên trái với *although*. |
+| unfinished | Đoạn không nói tác phẩm dở dang. |
+| popular | Đúng với người đời, không phải với cách **bà nhìn**. |
+**Từ của tôi**: "không quan trọng". Chú ý chủ thể: ai *regarded*?
+:::
+:::type Câu 3: hai từ gần nghĩa, khác mức độ
+" The new measurements do not ______ the theory; they merely suggest that one of its assumptions needs adjusting.
+| Lựa chọn | Xét |
+| overturn | **Đúng.** *do not ... merely* đòi một từ mạnh để đối lại với *needs adjusting*. |
+| address | Số liệu có bàn tới lý thuyết, nên *do not address* sai sự thật. |
+| support | *Do not support* không đối lập với *merely suggest an adjustment*. |
+| describe | Trung tính, không tạo được thế "không tới mức". |
+**Khung**: *not X; merely Y* thì X phải **mạnh hơn** Y, cùng hướng.
+:::
+## Khi còn lại hai từ
+Hỏi lần lượt ba câu, dừng ngay khi có câu trả lời:
+1. **Đi với gì?** *Mitigate* đi với tác hại, không đi với người. *Placate* đi với người.
+2. **Mạnh hay nhẹ?** Đoạn văn viết *somewhat, slightly* thì loại từ mạnh.
+3. **Khen hay chê?** *Thrifty* khen, *stingy* chê.
+%end
 @drill Che chỗ trống, đặt từ của bạn vào trước
 - Though the instructions looked ______, even a child could follow them. => phức tạp || though: ngược với "trẻ con cũng làm được".
 - The two accounts are ______: each supplies details that the other leaves out. => bổ sung cho nhau (complementary)
@@ -35,4 +70,11 @@
 ## Kiểu "most nearly mean"
 Bỏ từ được hỏi đi, coi như chỗ trống, rồi làm y hệt. Đáp án sai thường là **nghĩa phổ biến nhất** của từ đó. Nếu nghĩa quen thuộc nhất quá hiển nhiên, đề đã không hỏi.
 > tip Mỗi câu Words in Context nên xong trong 30 đến 45 giây. Thời gian tiết kiệm được ở đây sẽ dành cho Cross-Text và Command of Evidence.
+%deep
+:::sum Nhớ sau chương này
+- Đặt từ của mình trước, mở đáp án sau.
+- Dấu hai chấm, chấm phẩy: cùng ý. *Although, but, unlike*: ngược ý.
+- *not X; merely Y*, *X, if not Y*: để ý mức độ.
+:::
+%end
 @qs Bài luyện chương 4: r.p1.1 r.p1.2 r.p1.4 r.p1.7

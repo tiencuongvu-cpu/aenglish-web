@@ -20,6 +20,44 @@ $\frac{30 \text{ km}}{1 \text{ h}} \cdot \frac{1000 \text{ m}}{1 \text{ km}} \cd
 ## Khối lượng riêng
 density = mass ÷ volume. Muốn khối lượng thì nhân, muốn thể tích thì chia. Đơn vị g/cm³ nhắc bạn điều đó.
 > think Kiểm tra độ lớn: đổi sang đơn vị **nhỏ hơn** thì con số phải **lớn hơn**. 2 giờ thành 120 phút. Nếu ra 0,03 là đã chia nhầm.
+%deep
+## Năm dạng câu trong đề
+:::type Dạng 1: Tỉ lệ đơn giản
+**Dấu hiệu**: *at this rate*, *is proportional to*.
+" A machine fills 84 bottles in 6 minutes. At this rate, how many bottles does it fill in 25 minutes?
+1. $84 \div 6 = 14$ chai mỗi phút.
+2. $14 \cdot 25 = 350$.
+**Đáp án: 350.** Tìm **unit rate** trước là đường an toàn nhất.
+:::
+:::type Dạng 2: Đổi đơn vị hai tầng
+**Dấu hiệu**: tốc độ, cả hai đơn vị đều đổi.
+" A cheetah runs at 28 meters per second. What is this speed in kilometers per minute?
+1. $28 \cdot 60 = 1680$ mét mỗi phút.
+2. $1680 \div 1000 = 1.68$.
+**Đáp án: 1.68.** Đổi từng đơn vị một, đừng gộp.
+:::
+:::type Dạng 3: Đổi đơn vị diện tích
+**Dấu hiệu**: chữ *square* đứng cạnh đơn vị.
+" A floor has an area of 45 square yards. What is the area in square feet? (1 yard = 3 feet)
+1. 1 square yard $= 3 \cdot 3 = 9$ square feet.
+2. $45 \cdot 9 = 405$.
+**Đáp án: 405.** Bẫy: $45 \cdot 3 = 135$.
+:::
+:::type Dạng 4: Chia theo tỉ lệ
+**Dấu hiệu**: *ratio of a to b*, cho tổng hoặc cho hiệu.
+" The ratio of oak trees to pine trees in a park is 5 to 8. There are 36 more pine trees than oak trees. How many oak trees are there?
+1. Hiệu là 3 phần: $3k = 36$, nên $k = 12$.
+2. Oak: $5k = 60$.
+**Đáp án: 60.** Bẫy: lấy $36 \cdot \frac{5}{13}$, coi hiệu là tổng.
+:::
+:::type Dạng 5: Khối lượng riêng
+**Dấu hiệu**: *density*, *grams per cubic centimeter*.
+" A cube of metal has edge length 4 centimeters and a mass of 448 grams. What is its density, in grams per cubic centimeter?
+1. Thể tích: $4^3 = 64$.
+2. $448 \div 64 = 7$.
+**Đáp án: 7.**
+:::
+%end
 @drill Tính nhanh
 - Red to blue is 2 to 5, có 35 viên. Mấy viên red? => 10
 - 90 km/h ra m/s => 25
@@ -27,4 +65,11 @@ density = mass ÷ volume. Muốn khối lượng thì nhân, muốn thể tích 
 - 12 trang trong 8 phút. 30 trang mất? => 20 phút
 @ex r.ma.17
 @ex r.ma.18
+%deep
+:::sum Nhớ sau chương này
+- Viết đơn vị thành phân số rồi triệt tiêu.
+- Square: hệ số bình phương. Cubic: hệ số lập phương.
+- Đề cho **tổng** thì chia cho tổng số phần; cho **hiệu** thì chia cho hiệu số phần.
+:::
+%end
 @qs Bài luyện chương 12: m.raa.11.s m.rab.12.s m.rac.13.s m.raa.14 m.rab.15 m.xq.16.s

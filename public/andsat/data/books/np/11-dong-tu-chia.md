@@ -23,6 +23,27 @@ Câu đã đủ; phần sau dấu phẩy nói thêm về kết quả hoặc các
 - Sau tính từ, danh từ: the first **to recognize**, an attempt **to climb**.
 - "To" có khi là giới từ, đi với V-ing: be used to, look forward to, contribute to, devoted to + **V-ing**.
 > vn Tiếng Việt cho phép chuỗi động từ: "Anh ấy đến lấy sách mang về đọc". Tiếng Anh chỉ cho một động từ chia, các động từ sau phải đổi dạng hoặc có từ nối: He came to pick up the book **and** took it home **to read**.
+%deep
+## Phép đếm: mỗi câu một động từ chia
+Số động từ chia trong câu = số từ nối (and, when, which, that ...) + 1. Đếm xong sẽ biết chỗ trống cần động từ chia hay dạng khác.
+| Dạng | Chia được không | Ví dụ |
+| writes, wrote, has written, will write | **chia** | She writes. |
+| writing, having written | không | writing letters |
+| to write, to have written | không | to write letters |
+| written | không, nếu thiếu be, have | letters written in haste |
+:::solve Giải hai câu ngược nhau
+" The coral, which turns white when the water warms, ______ within weeks if the heat passes.
+1. Động từ đã có: *turns* (thuộc *which*), *warms* (thuộc *when*), *passes* (thuộc *if*). Chủ ngữ chính *The coral* **chưa** có động từ.
+2. Cần động từ chia: **recovers**.
+" The coral, ______ within weeks, astonished the divers who had declared it dead.
+1. Chủ ngữ *The coral* đã có *astonished*.
+2. Chỗ trống nằm giữa hai phẩy, không được chia: **recovering** hoặc *having recovered*.
+:::
+@vs Mảnh câu và câu đủ
+- The engineer, testing the valve before dawn. => The engineer tested the valve before dawn. || Thiếu động từ chia: **fragment**.
+- The map, drawn in 1702, showing no roads. => The map, drawn in 1702, shows no roads. || Bỏ phần chen: *The map showing no roads* chưa thành câu.
+- She opened the box, found a key. => She opened the box, finding a key. || Hai động từ chia mà không có từ nối.
+%end
 @drill Chọn dạng đúng
 - The crew, exhausted by the storm, (sleeping / slept) for two days. => slept
 - The engine overheated, (forced / forcing) the pilot to land. => forcing
@@ -33,4 +54,11 @@ Câu đã đủ; phần sau dấu phẩy nói thêm về kết quả hoặc các
 - Raised in a fishing village, the painter (returning / returned) there each summer. => returned
 ## Câu mẫu
 @ex r.g11.3
+%deep
+:::sum Nhớ sau chương này
+- *-ing* và *to* + V **không bao giờ** làm động từ chính.
+- Chủ ngữ chính chưa có động từ: chọn dạng chia.
+- Đã có rồi: chọn *-ing*, V3 hoặc *to*.
+:::
+%end
 @qs Bài luyện chương 11: r.g11.1 r.g11.4 r.g11.2 r.g11.5

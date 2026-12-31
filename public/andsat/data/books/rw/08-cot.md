@@ -29,6 +29,33 @@ Luận điểm: *Benches increase the time older residents spend outdoors by giv
 ## Câu trích thơ và truyện
 Luận điểm thường có **hai ý** nối bằng *and, but, even though*. Câu trích phải thể hiện cả hai. Đọc bốn câu trích, cạnh mỗi câu ghi "ý 1", "ý 2" hoặc "cả hai".
 > vn Đừng chọn câu trích đẹp nhất hoặc câu bạn hiểu rõ nhất. Câu hỏi này chấm độ khớp với luận điểm, không chấm độ hay.
+%deep
+## Ba câu giải mẫu, từng bước nghĩ
+:::type Câu 1: bằng chứng ủng hộ
+" Archaeologist Ines Duarte hypothesizes that the shells found in the inland village were used as money rather than as jewelry.
+**Nếu là tiền thì ta sẽ thấy**: vỏ cùng cỡ, đếm theo số tròn, cất chung một chỗ, không có dấu đeo.
+| Which finding would most directly support Duarte's hypothesis? | Xét |
+| Most of the shells lay in pouches of exactly 40, and none showed wear from being strung. | **Đúng.** Có cả *đếm được* lẫn *không đeo*. |
+| The shells came from a coast 300 kilometers away. | Hợp với cả tiền lẫn trang sức, nên không phân biệt được. |
+| Several shells were found around the necks of skeletons. | Ủng hộ **trang sức**. |
+| Shells were used as money in other parts of the world. | Nơi khác không chứng minh được nơi này. |
+:::
+:::type Câu 2: bằng chứng làm yếu
+" A researcher claims that the town's new streetlights caused the drop in accidents that followed their installation.
+**Điều làm yếu**: tai nạn cũng giảm ở nơi **không** có đèn mới, hoặc giảm **trước** khi có đèn.
+**Đáp án**: *Accidents fell by a similar amount in neighboring towns that installed no new lights.* Bẫy: *Some residents complained that the lights were too bright.* Đúng là chê đèn, nhưng không nói gì tới tai nạn.
+:::
+:::type Câu 3: câu trích minh họa
+" A student claims that in the poem the speaker both admires the sea and refuses to trust it.
+**Hai ý cần có**: ngưỡng mộ **và** không tin.
+| Câu trích | Ý |
+| "O silver field no plow has ever torn" | chỉ ngưỡng mộ |
+| "I praise your shining, but I tie my boat" | **cả hai: praise, và tie my boat** |
+| "The gulls go out and do not all return" | nguy hiểm, không có ngưỡng mộ |
+| "My father taught me every star by name" | không ý nào |
+**Đáp án: câu thứ hai.**
+:::
+%end
 @drill Nếu giả thuyết đúng thì ta sẽ thấy gì?
 - Ants find their way home by counting steps. => Kiến bị nối dài chân sẽ đi quá tổ
 - Customers buy more when slow music plays. => Cùng cửa hàng, ngày mở nhạc chậm bán được nhiều hơn
@@ -38,4 +65,11 @@ Luận điểm thường có **hai ý** nối bằng *and, but, even though*. C�
 @ex r.p1.18
 @ex r.b1.13
 @ex r.b1.14
+%deep
+:::sum Nhớ sau chương này
+- "Nếu đúng thì sẽ thấy gì?" Trả lời xong mới nhìn đáp án.
+- Bằng chứng hợp với cả hai giả thuyết thì vô dụng.
+- Câu trích phải thể hiện **đủ** các ý trong luận điểm.
+:::
+%end
 @qs Bài luyện chương 8: r.p1.17 r.p4.22 r.b1.12 r.p4.18 r.p4.19 r.p1.19 r.p4.20 r.b1.15

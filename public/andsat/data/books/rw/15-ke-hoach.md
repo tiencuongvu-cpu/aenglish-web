@@ -29,5 +29,5 @@ Mỗi ngày thêm một bài trong sách Từ vựng, 15 phút, và phần từ 
 | Hiểu câu hỏi | Trả lời đúng cho câu hỏi khác | Gạch động từ trong câu hỏi trước khi đọc đoạn |
 | Bị bẫy | Còn hai đáp án, chọn sai | Gọi tên một trong năm kiểu sai ở chương 1 |
 | Thời gian | Năm câu cuối làm vội | Chương 14, luyện nhóm 9 câu trong 10 phút |
-> think Mục tiêu theo khóa: khóa 1500 cần khoảng 720 trở lên ở phần này, tức sai khoảng 5 đến 7 câu trên 54. Với học sinh Việt, đường ngắn nhất là không sai câu ngữ pháp, Transitions và Synthesis nào, rồi mới lên điểm đọc.
+> think Mục tiêu theo khóa: khóa Basic 1400 cần khoảng 670 trở lên ở phần này, còn khóa Intensive 1600 nhắm từ 750 trở lên. Đây là ước lượng, vì bảng quy đổi mỗi đề một khác. Với học sinh Việt, đường ngắn nhất là không sai câu ngữ pháp, Transitions và Synthesis nào, rồi mới lên điểm đọc.
 Các con số ở trên là ước lượng để định hướng. Bảng quy đổi điểm thật thay đổi theo từng đề.

@@ -1,6 +1,6 @@
 # Running the hard module
 % part: Part 4: Ngày thi
-% desc: Ba lượt, quy tắc 60 giây, và sổ lỗi của học sinh 1500
+% desc: Ba lượt, quy tắc 60 giây, và sổ lỗi của người nhắm 1600
 > en A perfect module is not solved faster. It is solved in the right order, with time left to check.
 ## Three passes
 | Pass | Việc | Thời gian (Math, 35 phút) |

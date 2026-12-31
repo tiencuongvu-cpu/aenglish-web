@@ -23,6 +23,30 @@
 | emphasize the **order** or **duration** | mốc thời gian, trước và sau |
 > warn Thông tin lạ: có câu thêm nguyên nhân hoặc so sánh mà ghi chú không có, ví dụ *because, the first, the most*. Đúng mục tiêu nhưng sai sự thật thì vẫn sai.
 > vn Học sinh Việt hay chọn câu có nhiều thông tin nhất vì thấy "đủ ý". Ở dạng này, thông tin thừa không làm câu tốt hơn.
+%deep
+## Hai câu giải mẫu, từng bước nghĩ
+:::type Câu 1: mục tiêu có hai yêu cầu
+" Notes:
+" • The kora is a string instrument from West Africa.
+" • It has 21 strings and a body made from half of a large gourd.
+" • The oud is a string instrument from Western Asia and North Africa.
+" • It usually has 11 strings and a body made from thin strips of wood.
+" The student wants to emphasize a difference between the two instruments' bodies.
+1. Hai yêu cầu: *difference* **và** *bodies*.
+| Lựa chọn | Xét |
+| While the body of the kora is made from a gourd, that of the oud is made from strips of wood. | **Đúng.** |
+| The kora has 21 strings, whereas the oud usually has 11. | Có khác nhau, nhưng về **số dây**. |
+| Both the kora and the oud are string instruments. | Điểm **giống**. |
+| The kora, a West African instrument, has a body made from half of a large gourd. | Chỉ một nhạc cụ. |
+:::
+:::type Câu 2: người nghe đã biết hay chưa
+" Notes: Ruth Asawa was an American sculptor. She is known for hanging forms of looped wire. She learned the looping technique from basket makers in Toluca, Mexico, in 1947.
+" The student wants to explain the origin of Asawa's technique to an audience already familiar with her work.
+1. *Already familiar*: không giới thiệu lại bà là ai.
+2. *Origin of technique*: học từ đâu, khi nào.
+**Đáp án**: *Asawa learned her looping technique in 1947 from basket makers in Toluca, Mexico.* Bẫy: *Ruth Asawa, an American sculptor known for hanging wire forms, learned ...* Đúng sự thật, nhưng giải thích thừa cho người đã biết.
+:::
+%end
 @drill Mục tiêu này cần thấy gì trong đáp án?
 - emphasize how long the project took => năm bắt đầu và năm kết thúc, hoặc số năm
 - contrast the two methods => cả hai phương pháp và một từ chỉ sự khác
@@ -33,4 +57,11 @@
 @ex r.p1.41
 @ex r.b1.30
 @ex r.b1.32
+%deep
+:::sum Nhớ sau chương này
+- Đọc mục tiêu trước, ghi chú sau.
+- Mục tiêu có hai yêu cầu thì đáp án phải đạt **cả hai**.
+- *Unfamiliar*: giới thiệu. *Familiar*: đi thẳng vào ý mới.
+:::
+%end
 @qs Bài luyện chương 13: r.p4.38 r.b1.29 r.p1.42 r.p4.34 r.b1.31 r.p4.35 r.p1.43 r.p4.37

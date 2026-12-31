@@ -212,7 +212,7 @@ E "Anything but" = hoàn toàn không. Giai đoạn này cho nhiều chất li�
 P The two theories are usually presented as rivals, but the physicist regarded the contest as ______. Each theory, she noted, made exactly the same predictions in every case that anyone had thought to test; to prefer one was to express a taste, not to report a discovery.
 + illusory
 - momentous || Momentous = trọng đại. Bà cho rằng chọn bên nào cũng chỉ là sở thích.
-- unwinnable || Unwinnable = không thể thắng. Bẫy gần đúng, nhưng từ này vẫn coi có một cuộc đua thật; "but" bác chính cái nhìn coi chúng là đối thủ.
+- lopsided || Lopsided = chênh lệch hẳn về một bên. Hai lý thuyết dự đoán y như nhau, không bên nào trội hơn.
 - productive || Productive = hữu ích. Không có kết quả nào từ cuộc tranh luận.
 E Hai lý thuyết dự đoán y như nhau thì cuộc cạnh tranh chỉ là bề ngoài. Illusory = hão, không có thật.
 #WIC H

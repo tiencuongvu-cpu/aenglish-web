@@ -209,12 +209,12 @@ P Political scientist Elinor Ostrom showed that communities can manage shared fo
 - to contradict || Không phải động từ chia.
 E A finding that contradicts: số ít, hiện tại vì phát hiện này vẫn có giá trị.
 #FSS H
-P The conductor insisted that the soloist, whose flight had been delayed, ______ given an hour to rest before the rehearsal.
+P The conductor requested that the soloist, whose flight had been delayed, ______ given an hour to rest before the rehearsal.
 + be
-- was || Insist that (đòi hỏi) dùng nguyên mẫu; was biến câu thành khẳng định sự thật.
+- was || Request that (yêu cầu) dùng động từ nguyên mẫu, không chia quá khứ.
 - were || Sai dạng trong cấu trúc này.
 - is || Sai như was.
-E Insist that + chủ ngữ + nguyên mẫu. Phần whose... giữa hai phẩy chỉ để che chỗ nối.
+E Request that + chủ ngữ + nguyên mẫu. Phần whose... giữa hai phẩy chỉ để che chỗ nối.
 #FSS H
 P Unlike a photograph, which records a single instant, ______
 + a painting may contain the changes of an entire afternoon.

@@ -90,7 +90,7 @@ E Có cấm tức là có nhiều người dùng.
 P Engineers wished to know whether warning lights in a cockpit were being noticed. They reviewed every accident of the past decade and found that in 80 percent of them the pilot had overlooked a warning. They recommended brighter lights. A critic observed that flights on which a warning was noticed and acted upon would seldom appear in such a review. From these data alone, she concluded, one cannot tell ______
 + how often pilots overlook the warnings that they are given.
 - how many accidents of the decade involved an overlooked warning. || Tính được: 80 phần trăm.
-- whether any pilot has ever noticed a warning and avoided an accident. || Nhà phê bình ngụ ý có, nhưng câu hỏi của kỹ sư là TỈ LỆ bỏ sót.
-- whether an overlooked warning can contribute to an accident. || Dữ liệu gợi ý là có thể.
+- whether any pilot in the review had overlooked a warning. || Biết được: 80 phần trăm số vụ có chuyện này.
+- whether overlooked warnings were common in the accidents reviewed. || Biết được: rất phổ biến, 80 phần trăm.
 K Kỹ sư muốn biết: trong tất cả cảnh báo, bao nhiêu % bị bỏ sót? Họ lại chỉ xem các vụ TAI NẠN. Những lần cảnh báo có tác dụng không gây tai nạn nên vắng mặt. Tỉ lệ cần tìm thiếu mẫu số.
 E Mẫu chỉ gồm tai nạn nên không cho biết tỉ lệ bỏ sót cảnh báo nói chung.

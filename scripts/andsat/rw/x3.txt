@@ -51,8 +51,8 @@ P It is tempting to call the settlement's demise sudden, since the final layer o
 + consummated
 - averted || Averted = ngăn chặn. Lửa không ngăn sự suy tàn.
 - exposed || Exposed = phơi bày. "What neglect had begun" cần động từ chỉ việc kết thúc quá trình đã khởi đầu.
-- hastened || Hastened = đẩy nhanh. Bẫy mạnh nhất, nhưng lớp tro là "final layer": lửa đặt dấu chấm hết, và "begun" gọi từ cặp đôi "hoàn tất".
-K Có begun thì tìm từ chỉ finished. Kiểm tra từng từ với "the final layer": sau lửa không còn gì nữa, nên không chỉ là "nhanh hơn".
+- initiated || Initiated = khởi đầu. Bẫy: "begun" gọi nghĩa này, nhưng chính sự bỏ bê đã khởi đầu, lửa đến sau cùng.
+K Có begun thì tìm từ chỉ finished. Kiểm tra thứ tự thời gian: bỏ bê trước, lửa sau, và lớp tro là "the final layer".
 E Bỏ bê bắt đầu, lửa kết thúc. Consummated = hoàn tất.
 #WIC X
 P Admirers of the explorer cite his maps as proof of his rigor. The maps are indeed exquisite. Yet where his route crossed territory he had not seen, he drew mountains with the same assurance as elsewhere, and it is this ______ of the known and the supposed, rather than any single error, that makes his work so hard to use.

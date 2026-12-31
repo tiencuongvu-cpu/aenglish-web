@@ -28,7 +28,7 @@ Q Which finding, if true, would most directly support the gardener's hypothesis?
 + Slugs ate the lettuce in open beds but not in beds ringed with sharp gravel.
 - Slugs ate more lettuce on rainy nights than they did on dry ones. || Yếu tố là mưa, không phải mặt đất.
 - Slugs ate young lettuce more quickly than they ate older plants. || Yếu tố là tuổi cây.
-- Slugs were seen in gardens as well as in the nearby forest. || Chỉ nói nơi sống.
+- Slugs were seen in gardens as well as in the nearby forest during most of the summer. || Chỉ nói nơi sống.
 E Hai luống chỉ khác nhau có vòng sỏi nhọn; ốc sên không băng qua.
 #COT E
 P A writer argues that the town of Millbrook has become quieter since trucks were banned from its main street.
@@ -36,7 +36,7 @@ Q Which finding, if true, would most directly support the writer's argument?
 + Sound levels measured on the main street fell sharply after the ban began.
 - Several truck drivers said that they had always liked visiting Millbrook. || Ý kiến tài xế không đo tiếng ồn.
 - The main street was widened several years before the ban on trucks began. || Xảy ra trước lệnh cấm.
-- The number of people living in Millbrook has not changed since the ban. || Không nói về tiếng ồn.
+- The number of people who live in Millbrook has not changed very much since the ban began. || Không nói về tiếng ồn.
 E Phải đo tiếng ồn trước và sau lệnh cấm.
 #COT E
 P In a short story by an imagined writer, the narrator says that his friend Paulo is brave but hides his fear.
@@ -50,7 +50,7 @@ E Vẫn xuống (dũng cảm), huýt sáo (giấu), tay trắng bệch (sợ).
 P Scientists studying crows claim that the birds can remember the faces of people who have bothered them.
 Q Which finding, if true, would most directly support the claim?
 + Crows called loudly at a man who had once trapped them but ignored other people.
-- Crows called loudly whenever a large group of people walked through the park. || Phản ứng với đám đông, không phân biệt mặt.
+- Crows called loudly whenever a large group of people walked through the park in the evening. || Phản ứng với đám đông, không phân biệt mặt.
 - Crows in the park were less afraid of people than crows in the forest were. || So hai nơi, không nói nhận mặt.
 - Crows learned to open boxes of food after watching other crows open them. || Nói về học hỏi.
 E Chỉ kêu với đúng người từng bẫy chúng.
@@ -67,7 +67,7 @@ P Ecologist Priya Raman hypothesizes that the small fish known as damselfish act
 Q Which finding, if true, would most directly support Raman's hypothesis?
 + When damselfish were removed from a patch, kinds of algae that they do not eat soon spread through it.
 - When damselfish were placed in a tank, they ate algae more quickly than fish of other species did. || Tốc độ ăn không cho thấy việc nhổ bỏ.
-- When larger fish approached a patch, the damselfish hid in the coral until the larger fish had gone. || Không bảo vệ mảng tảo.
+- When larger fish approached a patch, the damselfish hid in the coral and waited there until the larger fish had gone. || Không bảo vệ mảng tảo.
 - When the water grew warmer, damselfish and algae were both found at greater depths than before. || Nói về nhiệt độ.
 E Có cá thì loại tảo "cỏ dại" không mọc; bỏ cá đi thì chúng lan ra: chính cá đã dọn.
 #COT M
@@ -132,7 +132,7 @@ Q Which finding, if true, would most directly support Eide's claim?
 + People given equal portions felt fuller and stopped sooner when the plate was small.
 - People given small plates returned to the kitchen for more food than others did. || Cho thấy ăn thêm, trái với ý "ăn ít".
 - People given small plates ate less only when the plates had been filled just once. || Gợi ý lý do là đĩa chứa ít, tức cách giải thích đối thủ.
-- People given large plates ate more quickly when they were dining with friends. || Yếu tố bạn bè.
+- People given large plates ate more quickly when they were dining with friends than when they ate alone. || Yếu tố bạn bè.
 E Lượng thức ăn bằng nhau, chỉ khác cỡ đĩa: loại được lý do "đĩa chứa ít".
 #COT M
 P In her essay on city life, an imagined writer, Ines Fortuna, suggests that strangers in a crowd can offer one another a kind of comfort without speaking.
@@ -147,7 +147,7 @@ P Climate scientists claim that the forests of one mountain range are moving uph
 Q Which finding, if true, would most directly support the claim?
 + Seedlings now grow well above the highest of the old trees, while few grow at the forest's lower edge.
 - Trees near the top of the range grow more slowly than trees of the same species near the bottom. || Luôn đúng ở núi cao, không cho thấy di chuyển.
-- Trees at every height produced more seeds in the past ten years than in the ten years before. || Khắp nơi đều tăng, không có hướng lên.
+- Trees at every height on the range produced more seeds in the past ten years than they had in the ten years before. || Khắp nơi đều tăng, không có hướng lên.
 - The highest villages in the range have cut fewer trees for fuel since the arrival of electricity. || Giải thích khác: bớt chặt cây.
 E Cây con mọc ở trên cao, vắng ở dưới thấp: cả rừng đang dịch lên.
 #COT M
@@ -162,7 +162,7 @@ E Nơi khách dễ bỏ sang quán khác thì quán sợ mất khách nhất, v�
 P Linguist Akua Mensah claims that adults who speak to infants in a high, singing tone help them to learn words, and not merely to pay attention.
 Q Which finding, if true, would most directly support Mensah's claim?
 + Infants who heard new words in that tone recognized more of the words a week later.
-- Infants who heard that tone looked at the speaker longer than those who did not. || Chỉ là chú ý, đúng thứ mà "not merely" muốn vượt qua.
+- Infants who heard that tone looked at the speaker longer than infants who heard ordinary speech. || Chỉ là chú ý, đúng thứ mà "not merely" muốn vượt qua.
 - Infants who heard that tone often fell asleep sooner than infants who did not. || Nói về giấc ngủ.
 - Infants who heard new words began to use the same tone when they spoke later. || Bắt chước giọng, không phải học từ.
 E "Learn words" đo bằng nhận ra từ sau một tuần, không đo bằng thời gian nhìn.
@@ -172,7 +172,7 @@ Q Which finding, if true, would most directly support the scholar's argument?
 + The sonata avoids wide stretches in the left hand, which Weiss had injured the year before.
 - The sonata was performed by Weiss and by several other pianists in the year it appeared. || Nhiều người cùng chơi, không cho thấy viết riêng.
 - The sonata is considered to be more difficult than either of the two that came before it. || Khó không gắn với Weiss.
-- The sonata was dedicated to a publisher who had often lent money to the composer. || Đề tặng người khác.
+- The sonata was dedicated to a publisher who had often lent money to the composer in the years before it appeared. || Đề tặng người khác.
 E Tránh đúng điểm yếu của tay trái Weiss, và chấn thương xảy ra trước khi viết.
 #COT M
 P Biologist Wen Li hypothesizes that desert ants find their way home by counting their steps.
@@ -188,7 +188,7 @@ Q Which finding, if true, would most directly support the sociologist's claim?
 + Trust rose in blocks chosen by lottery to receive gardens but not in similar blocks that were not chosen.
 - Trust was higher in blocks that had gardens than it was in blocks where no one had asked for a garden. || Có thể vì họ vốn tin nhau sẵn: chính cách giải thích đối thủ.
 - Trust was highest among the residents who had spent the most time working in their block's garden. || Người dễ tin có thể thích làm vườn hơn.
-- Trust fell in several blocks after the residents argued about who should be allowed to use the garden. || Cho thấy tác động ngược.
+- Trust fell in several blocks after the residents argued about who should be allowed to use the garden on weekends. || Cho thấy tác động ngược.
 E Bốc thăm bảo đảm hai nhóm ban đầu như nhau, nên niềm tin tăng là do khu vườn.
 #COT H
 P Archaeologist Miriam Sato argues that the people of a coastal settlement stopped eating fish not because fish became scarce but because eating it came to be seen as a mark of poverty.
@@ -283,7 +283,7 @@ P Primatologist Ken Amari claims that when a chimpanzee comforts another that ha
 Q Which finding, if true, would most strongly support Amari's claim?
 + Chimpanzees approached losers that were screaming far more often than losers that sat quietly.
 - Chimpanzees approached losers more often than they approached the winners of the same fights. || Kẻ thua có thể chỉ an toàn hơn để lại gần.
-- Chimpanzees that approached losers were groomed by them for several minutes afterward. || Kẻ an ủi được lợi: ủng hộ giả thuyết bị bác.
+- Chimpanzees that approached losers were usually groomed by them for several minutes afterward in return. || Kẻ an ủi được lợi: ủng hộ giả thuyết bị bác.
 - Chimpanzees that approached losers had themselves lost a fight at some time in the past. || Từng thua không cho thấy đang đáp lại nỗi đau của bạn.
 E Biến thay đổi là mức đau khổ (la hét hay ngồi im); an ủi tăng theo nỗi đau.
 #COT H

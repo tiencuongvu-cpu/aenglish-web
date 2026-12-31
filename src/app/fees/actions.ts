@@ -11,6 +11,8 @@ import { z } from "zod";
 import { createClient } from "@/lib/supabase/server";
 import { canManage, classRole } from "@/lib/class-access";
 import { aiProviders, askJson, takeBudget } from "@/lib/ai/chat";
+import { joinBi } from "@/lib/bilingual";
+import { translateText } from "@/lib/translate";
 import { applyDiscount, billState, earlyBirdOff, dmy, owed, templateReminder, vnd, vnToday, type Bill, type Discount, type FeeCycle, type Payment } from "@/lib/fees";
 
 type Result = { ok?: string; error?: string };
@@ -268,9 +270,9 @@ const ReminderSchema = z.object({ message: z.string().min(60).max(1500) });
 
 /**
  * Draft a fee reminder for one student. The AI writes it; the teacher or admin reads, edits and sends it
- * themselves. Nothing is sent from here. When the free AI is busy, a ready-made polite message is used.
+ * themselves. Nothing is sent from here. "both" = one message in English, then Vietnamese (for parents). When the free AI is busy, a ready-made polite message is used.
  */
-export async function draftReminder(studentId: string, classId: string | null, lang: "en" | "vi"): Promise<Result & { text?: string; byAi?: boolean; feeIds?: string[] }> {
+export async function draftReminder(studentId: string, classId: string | null, lang: "en" | "vi" | "both"): Promise<Result & { text?: string; byAi?: boolean; feeIds?: string[] }> {
   try {
     const { supabase } = classId ? await managerOf(classId) : await ctx();
     let q = supabase.from("fee_records").select("*").eq("student_id", studentId).eq("status", "due");
@@ -314,9 +316,16 @@ export async function draftReminder(studentId: string, classId: string | null, l
     });
     const text = r?.data.message.trim();
     // Keep the AI draft only if every amount it must mention is there; otherwise use the safe template.
-    const plain = (text ?? "").replace(/(\d)[.,\s](?=\d{3}(?!\d))/g, "$1");
-    const amountsOk = !!text && items.every((i) => plain.includes(String(i.owed)));
-    if (!text || !amountsOk) return { ok: "Draft ready.", text: fallback, byAi: false, feeIds };
+    const amountsIn = (t: string) => {
+      const plain = t.replace(/(\d)[.,\s](?=\d{3}(?!\d))/g, "$1");
+      return items.every((i) => plain.includes(String(i.owed)));
+    };
+    if (!text || !amountsIn(text)) return { ok: "Draft ready.", text: fallback, byAi: false, feeIds };
+    if (lang === "both") {
+      const tr = await translateText(text, "vi");
+      const vi = tr && !tr.notes.length && amountsIn(tr.text) ? tr.text : templateReminder({ ...base, lang: "vi" });
+      return { ok: "Draft ready.", text: joinBi({ en: text, vi }), byAi: true, feeIds };
+    }
     return { ok: "Draft ready.", text, byAi: true, feeIds };
   } catch (e) {
     return { error: (e as Error).message };

@@ -197,7 +197,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
         <section className="card space-y-4" id="parent-report">
           <div>
             <h2 className="h2">Monthly report for parents</h2>
-            <p className="mt-1 text-sm text-mute">The AI writes a short letter from {fname}&apos;s saved work for the month. You read and edit it; nothing is sent until you press Send.</p>
+            <p className="mt-1 text-sm text-mute">The AI writes a short letter in English and Vietnamese from {fname}&apos;s saved work for the month. You read and edit it; nothing is sent until you press Send.</p>
           </div>
           <div className="max-w-md">
             <ContactEmailForm action={setParentEmail.bind(null, id)} id="parent-email" label={(st as { parent_email?: string | null }).parent_email ? "👪 Parent's email" : "👪 Parent's email: not set yet"} initial={(st as { parent_email?: string | null }).parent_email ?? ""} placeholder="e.g. parent@gmail.com" compact />

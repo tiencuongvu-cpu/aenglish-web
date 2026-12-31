@@ -14,7 +14,7 @@ export default function ParentLinkCard({ studentId, firstName, initialToken, sit
   return (
     <div className="rounded-2xl border border-line bg-paper-2 p-4">
       <p className="font-bold">🔗 Progress link for parents</p>
-      <p className="mt-1 text-sm text-mute">A private page that shows {firstName}&apos;s study this month, task marks, your notes and the monthly report. Parents open it without signing in. Anyone with the link can see it, so send it only to the parents.</p>
+      <p className="mt-1 text-sm text-mute">A private page that shows {firstName}&apos;s study this month, task marks, your notes and the monthly report. It is in English and Vietnamese, and parents open it without signing in. Anyone with the link can see it, so send it only to the parents.</p>
       {token ? (
         <div className="mt-3 space-y-2">
           <input className="input text-sm" readOnly value={url} onFocus={(e) => e.currentTarget.select()} aria-label="Parent link" />

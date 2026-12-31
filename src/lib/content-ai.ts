@@ -10,6 +10,7 @@
  * ready-made text comes back instead, so the button always gives something to edit.
  * Nothing here saves, publishes or sends anything: the person reads the result and decides.
  */
+import { translateText } from "@/lib/translate";
 import { tipBrief, TIP_STYLE, type TipChoice } from "./tips/guides";
 import { SKILL_LABEL, TYPE_LABEL } from "./tips/taxonomy";
 import { z } from "zod";
@@ -23,7 +24,7 @@ export type Tone = "friendly" | "neutral" | "fun" | "serious";
 export type ImproveHow = "rewrite" | "shorten" | "grammar" | "simpler";
 
 /** What every helper returns. ai = false means the ready-made text was used; notes = things to check. */
-export type AiDraft = { ai: boolean; title?: string; excerpt?: string; subject?: string; body: string; notes: string[] };
+export type AiDraft = { ai: boolean; title?: string; excerpt?: string; subject?: string; body: string; /** The same text in Vietnamese (replies to Contact messages, often from parents). */ vi?: string; notes: string[] };
 
 export const FALLBACK_NOTE = "Ready-made text: the AI is busy, not set up or today's AI limit is used up. Edit it, or try again in a minute.";
 
@@ -452,16 +453,21 @@ Do NOT invent prices, dates, times, class places or promises. Where the answer n
 Subject: short, starting with "Re: ". Return {"subject":"","body":""}.`;
 }
 
+export const REPLY_SUBJECT = "Re: your message to Aenglish | Trả lời tin nhắn của bạn";
+
 export function fallbackReply(r: ReplyRequest, site: string): AiDraft {
   const first = r.name.trim().split(/\s+/).pop() || "there";
+  const course = r.topic.toLowerCase().includes("level") || r.topic.toLowerCase().includes("course");
+  const extraVi = course ? `\n\nBước đầu tiên nên làm là bài kiểm tra trình độ miễn phí (tiếng Anh A1 đến C2, hoặc IELTS): ${site}/level-test. Trang sẽ gợi ý khóa học phù hợp và giáo viên cũng xem được kết quả.` : "";
   const extra =
-    r.topic.toLowerCase().includes("level") || r.topic.toLowerCase().includes("course")
+    course
       ? `\n\nA good first step is our free level check (English A1 to C2, or IELTS): ${site}/level-test. It recommends the right course, and your teacher sees the result.`
       : "";
   return {
     ai: false,
-    subject: "Re: your message to Aenglish",
+    subject: REPLY_SUBJECT,
     body: `Hi ${first},\n\nThank you for your message to Aenglish.\n\n[Write your answer here.]${extra}\n\nBest wishes,\n${r.signer}`,
+    vi: `Chào ${first},\n\nCảm ơn bạn đã nhắn cho Aenglish.\n\n[Viết câu trả lời ở đây.]${extraVi}\n\nTrân trọng,\n${r.signer}`,
     notes: [FALLBACK_NOTE],
   };
 }
@@ -473,7 +479,9 @@ export async function draftReply(r: ReplyRequest, site: string): Promise<AiDraft
     const subject = d.subject.replace(/\s+/g, " ").trim().slice(0, 120);
     if (words(body) >= 15) {
       const notes = /\[[^\]]+\]/.test(body) ? ["Fill in the parts in [square brackets] before you send."] : [];
-      return { ai: true, subject: /^re:/i.test(subject) ? subject : `Re: ${subject}`, body, notes: ["Drafted by AI. Check every fact before you send.", ...notes] };
+      const tr = await translateText(body, "vi");
+      const viNotes = tr ? tr.notes : ["The Vietnamese translation didn't work this time: press Translate into Vietnamese again in a minute."];
+      return { ai: true, subject: /^re:/i.test(subject) ? subject : `Re: ${subject}`, body, vi: tr?.text ?? "", notes: ["Drafted by AI. Check every fact before you send.", ...notes, ...viNotes] };
     }
   }
   return fallbackReply(r, site);

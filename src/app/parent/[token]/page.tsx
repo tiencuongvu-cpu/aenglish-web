@@ -1,53 +1,90 @@
+import { Suspense, type ReactNode } from "react";
 import { latestPlacement, placementLine } from "@/lib/placement/store";
 import { notFound } from "next/navigation";
 import { monthFacts, monthName, vnMonth, type MonthFacts } from "@/lib/parent-report";
 import { createAdminClient } from "@/lib/supabase/server";
 import { firstName, fmtDate } from "@/lib/format";
 import HowToUse from "@/components/HowToUse";
-import AssessmentList, { ScaleNote } from "@/components/assess/AssessmentList";
+import AssessmentList, { assessmentTexts, ScaleNote } from "@/components/assess/AssessmentList";
 import type { EntryRow } from "@/lib/assessment-entries";
 import ParentNoticeSwitch from "@/components/ParentNoticeSwitch";
 import StudentFees from "@/components/fees/StudentFees";
 import { getSettings } from "@/lib/content/settings";
-import { billState, owed, vnd, type Bill, type Payment } from "@/lib/fees";
+import { billState, owed, vnd, vndVi, type Bill, type Payment } from "@/lib/fees";
+import { looksVietnamese, splitBi, viPeriod } from "@/lib/bilingual";
+import { translateMany } from "@/lib/translate";
 import { courseOfLevel } from "@/lib/course/catalogue";
 
 /**
  * A student's progress for their parents, opened from the private link a teacher made (migration 013).
+ * Everything is in English with Vietnamese (Vu, 31 Dec 2026): our own words are written here in both; what
+ * the teacher wrote is translated by the free AI and streamed in, so the page never waits for it.
  * No sign-in: the long random token is the key. Read with the service role, only for that one student.
  */
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Progress report", description: "A private progress report from Aenglish: lessons, homework, test scores and teacher notes for one student.", robots: { index: false, follow: false } };
 
-function MonthCard({ f, highlight }: { f: MonthFacts; highlight?: boolean }) {
+type Tr = Promise<Map<string, string>>;
+
+/** Our own fixed words: English with Vietnamese below. */
+function Vi({ children, className = "" }: { children: ReactNode; className?: string }) {
+  return <span lang="vi" className={`block text-[0.95em] font-normal text-ink-2 ${className}`}>{children}</span>;
+}
+
+/** The AI translation of something the teacher wrote; nothing at all when there is none. */
+async function Translated({ text, all }: { text: string; all: Tr }) {
+  const t = (await all).get(text.trim());
+  return t ? <span lang={looksVietnamese(t) ? "vi" : "en"} className="mt-1 block text-[0.95em] leading-6 whitespace-pre-wrap text-ink-2 italic" data-auto-vi>{t}</span> : null;
+}
+function T({ text, all }: { text: string; all: Tr }) {
+  return (
+    <Suspense fallback={null}>
+      <Translated text={text} all={all} />
+    </Suspense>
+  );
+}
+async function AutoNote({ all }: { all: Tr }) {
+  return (await all).size ? (
+    <p className="text-sm text-mute" data-auto-note>
+      The words in italics are translated automatically, so small mistakes are possible.
+      <Vi>Phần chữ nghiêng được dịch tự động nên có thể có sai sót nhỏ.</Vi>
+    </p>
+  ) : null;
+}
+
+function MonthCard({ f, highlight, all }: { f: MonthFacts; highlight?: boolean; all: Tr }) {
   const t = f.tasks;
-  const rows: [string, string][] = [
-    ["Days studied", String(f.studyDays)],
-    ["Lessons practised", String(f.lessons)],
-    ["Class tasks handed in", t.set ? `${t.handedIn} (of ${t.set} set)` : String(t.handedIn)],
-    ["On time / late", `${t.onTime} / ${t.late}`],
-    ...(t.missing ? ([["Not handed in yet", String(t.missing)]] as [string, string][]) : []),
-    ...(t.avgPct != null ? ([["Average task mark", `${t.avgPct}%`]] as [string, string][]) : []),
-    ...(f.writing.n ? ([["IELTS Writing practice", `${f.writing.n} essays, average band ${f.writing.avg}`]] as [string, string][]) : []),
-    ...(f.speaking.n ? ([["IELTS Speaking practice", `${f.speaking.n} tries, average band ${f.speaking.avg}`]] as [string, string][]) : []),
+  // [English, Vietnamese, value, value in Vietnamese when it has words in it]
+  const rows: [string, string, string, string?][] = [
+    ["Days studied", "Số ngày đã học", String(f.studyDays)],
+    ["Lessons practised", "Số bài đã luyện", String(f.lessons)],
+    ["Class tasks handed in", "Bài tập lớp đã nộp", t.set ? `${t.handedIn} (of ${t.set} set)` : String(t.handedIn), t.set ? `${t.handedIn} (trên ${t.set} bài được giao)` : undefined],
+    ["On time / late", "Đúng hạn / muộn", `${t.onTime} / ${t.late}`],
+    ...(t.missing ? ([["Not handed in yet", "Chưa nộp", String(t.missing)]] as [string, string, string][]) : []),
+    ...(t.avgPct != null ? ([["Average task mark", "Điểm bài tập trung bình", `${t.avgPct}%`]] as [string, string, string][]) : []),
+    ...(f.writing.n ? ([["IELTS Writing practice", "Luyện viết IELTS", `${f.writing.n} essays, average band ${f.writing.avg}`, `${f.writing.n} bài, band trung bình ${f.writing.avg}`]] as [string, string, string, string][]) : []),
+    ...(f.speaking.n ? ([["IELTS Speaking practice", "Luyện nói IELTS", `${f.speaking.n} tries, average band ${f.speaking.avg}`, `${f.speaking.n} lần, band trung bình ${f.speaking.avg}`]] as [string, string, string, string][]) : []),
   ];
   return (
     <section className={`card ${highlight ? "card-pop" : ""}`}>
-      <h2 className="h2">{f.month}</h2>
+      <h2 className="h2">
+        {f.month}
+        <Vi>{viPeriod(f.month).replace(/^t/, "T")}</Vi>
+      </h2>
       <dl className="mt-3 divide-y divide-line">
-        {rows.map(([k, v]) => (
+        {rows.map(([k, kv, v, vv]) => (
           <div key={k} className="flex justify-between gap-4 py-2 text-sm">
-            <dt className="text-ink-2">{k}</dt>
-            <dd className="text-right font-bold">{v}</dd>
+            <dt className="text-ink-2">{k}<Vi>{kv}</Vi></dt>
+            <dd className="text-right font-bold">{v}{vv && <Vi>{vv}</Vi>}</dd>
           </div>
         ))}
       </dl>
       {f.teacherNotes.length > 0 && (
         <div className="mt-4">
-          <p className="text-sm font-bold">Notes from the teacher</p>
+          <p className="text-sm font-bold">Notes from the teacher<Vi>Lời nhắn của giáo viên</Vi></p>
           <ul className="mt-2 space-y-2">
             {f.teacherNotes.map((n, i) => (
-              <li key={i} className="rounded-xl bg-paper-2 px-3 py-2 text-sm leading-6 whitespace-pre-wrap">{n}</li>
+              <li key={i} className="rounded-xl bg-paper-2 px-3 py-2 text-sm leading-6 whitespace-pre-wrap">{n}<T text={n} all={all} /></li>
             ))}
           </ul>
         </div>
@@ -97,19 +134,24 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
   const toPay = open.reduce((t, x) => t + owed(x, payments), 0);
   const late = open.some((x) => billState(x, payments) === "overdue");
   const t = a.tasks;
-  const glance: [string, string, string][] = [
-    ["Days studied this month", String(a.studyDays), a.studyDays ? "bg-lime-100" : "bg-white"],
-    ["Homework handed in", t.set ? `${t.handedIn} of ${t.set}` : String(t.handedIn), t.missing ? "bg-butter-100" : "bg-sky-100"],
-    ["Fees", open.length ? `${vnd(toPay)} to pay` : bills.length ? "All paid" : "No bills", late ? "bg-rose-100" : "bg-white"],
+  const glance: [string, string, string, string, string?][] = [
+    ["Days studied this month", "Số ngày học trong tháng", String(a.studyDays), a.studyDays ? "bg-lime-100" : "bg-white"],
+    ["Homework handed in", "Bài tập đã nộp", t.set ? `${t.handedIn} of ${t.set}` : String(t.handedIn), t.missing ? "bg-butter-100" : "bg-sky-100", t.set ? `${t.handedIn} trên ${t.set} bài` : undefined],
+    ["Fees", "Học phí", open.length ? `${vnd(toPay)} to pay` : bills.length ? "All paid" : "No bills", late ? "bg-rose-100" : "bg-white", open.length ? `Còn ${vndVi(toPay)}` : bills.length ? "Đã đóng đủ" : "Chưa có khoản nào"],
   ];
   const strengths = a.strengths.length ? a.strengths : b.strengths;
   const next = a.nextSteps.length ? a.nextSteps : b.nextSteps;
+  const words = letter ? splitBi(letter.body) : null;
+  // A letter in one language only (written before letters had both) is translated here too.
+  const oneLetter = words && !(words.en && words.vi) ? words.en || words.vi : "";
+  const howToPay = open.length ? settings.fees.howToPay.trim() : "";
+  const all: Tr = translateMany([oneLetter, ...a.teacherNotes, ...b.teacherNotes, ...strengths, ...next, howToPay, ...assessmentTexts(assessed)]).catch(() => new Map<string, string>());
 
   return (
     <main className="paper-grid min-h-screen">
       <div className="container-x max-w-3xl space-y-6 py-10 sm:py-14">
         <header>
-          <p className="eyebrow">Aenglish · Progress report</p>
+          <p className="eyebrow">Aenglish · Progress report · Báo cáo học tập</p>
           <h1 className="section-title mt-3">{name}</h1>
           {classes.length > 0 && (
             <p className="mt-2 text-ink-2">
@@ -119,33 +161,42 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
           {check && (
             <p className="mt-1 text-sm text-mute" data-parent-check>
               Latest level check ({fmtDate(check.taken_at)}): <b className="text-ink">{placementLine(check)}</b>
+              <Vi>Kết quả kiểm tra trình độ gần nhất</Vi>
             </p>
           )}
         </header>
         <div className="grid grid-cols-3 gap-3" data-parent-glance>
-          {glance.map(([k, v, bg]) => (
+          {glance.map(([k, kv, v, bg, vv]) => (
             <a key={k} href={k === "Fees" && bills.length ? "#fees" : "#months"} className={`rounded-2xl border border-line p-3 sm:p-4 ${bg}`}>
-              <p className="text-xs font-bold text-mute">{k}</p>
-              <p className="mt-1 font-display text-lg font-bold sm:text-2xl">{v}</p>
+              <p className="text-xs font-bold text-mute">{k}<Vi>{kv}</Vi></p>
+              <p className="mt-1 font-display text-base font-bold break-words sm:text-2xl">{v}</p>
+              {vv && <Vi className="text-[13px] sm:text-sm">{vv}</Vi>}
             </a>
           ))}
         </div>
-        {letter && (
+        {letter && words && (
           <section className="card">
-            <h2 className="h2">Teacher&apos;s letter for {monthName(letter.period)}</h2>
-            <p className="mt-3 text-sm leading-7 whitespace-pre-wrap">{letter.body}</p>
+            <h2 className="h2">Teacher&apos;s letter for {monthName(letter.period)}<Vi>Thư của giáo viên, {viPeriod(letter.period)}</Vi></h2>
+            {words.en && <p lang="en" className="mt-3 text-sm leading-7 whitespace-pre-wrap">{words.en}</p>}
+            {words.vi && (
+              <div lang="vi" className={words.en ? "mt-5 border-t-2 border-ink pt-4" : "mt-3"}>
+                {words.en && <p className="text-sm font-bold">Bản tiếng Việt</p>}
+                <p className="mt-1 text-sm leading-7 whitespace-pre-wrap">{words.vi}</p>
+              </div>
+            )}
+            {oneLetter && <div className="mt-4 text-sm"><T text={oneLetter} all={all} /></div>}
           </section>
         )}
         <div className="grid scroll-mt-6 gap-6 sm:grid-cols-2" id="months">
-          <MonthCard f={a} highlight />
-          <MonthCard f={b} />
+          <MonthCard f={a} highlight all={all} />
+          <MonthCard f={b} all={all} />
           {assessed.length > 0 && (
             <section className="card space-y-3">
               <h2 className="h2">
                 The teacher&apos;s assessments
                 <span className="block text-base font-normal text-mute">Đánh giá của giáo viên</span>
               </h2>
-              <AssessmentList rows={assessed} />
+              <AssessmentList rows={assessed} tr={(x) => <T text={x} all={all} />} />
               <ScaleNote />
             </section>
           )}
@@ -154,30 +205,32 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
           <section className="card grid gap-6 sm:grid-cols-2">
             {strengths.length > 0 && (
               <div>
-                <h2 className="font-display text-lg font-bold">Doing well</h2>
-                <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-6">{strengths.map((x) => <li key={x}>{x}</li>)}</ul>
+                <h2 className="font-display text-lg font-bold">Doing well<Vi>Con đang làm tốt</Vi></h2>
+                <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-6">{strengths.map((x) => <li key={x}>{x}<T text={x} all={all} /></li>)}</ul>
               </div>
             )}
             {next.length > 0 && (
               <div>
-                <h2 className="font-display text-lg font-bold">Next steps</h2>
-                <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-6">{next.map((x) => <li key={x}>{x}</li>)}</ul>
+                <h2 className="font-display text-lg font-bold">Next steps<Vi>Bước tiếp theo</Vi></h2>
+                <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-6">{next.map((x) => <li key={x}>{x}<T text={x} all={all} /></li>)}</ul>
               </div>
             )}
           </section>
         )}
-        {bills.length > 0 && <StudentFees bills={bills} payments={payments} classNames={{}} points={null} howToPay={settings.fees.howToPay} who={firstName(name)} />}
+        {bills.length > 0 && <StudentFees bills={bills} payments={payments} classNames={{}} points={null} howToPay={settings.fees.howToPay} who={firstName(name)} bilingual howToPayVi={howToPay ? <div className="text-sm"><T text={howToPay} all={all} /></div> : null} />}
         {notices && (
           <section id="email-notices" className="card scroll-mt-6 space-y-2" data-parent-notices>
-            <h2 className="font-display text-lg font-bold">Email notices</h2>
+            <h2 className="font-display text-lg font-bold">Email notices<Vi>Email nhắc</Vi></h2>
             <p className="text-sm text-mute">
               {notices.email ? `We send a short email to ${notices.email}` : "When the teacher adds your email, we send a short email"} if homework is late, a fee is due or a new monthly report is ready. Switch it off to stop these emails.
+              <Vi>{notices.email ? `Nhà trường gửi email ngắn tới ${notices.email}` : "Khi giáo viên thêm email của phụ huynh, nhà trường sẽ gửi email ngắn"} nếu con nộp bài muộn, có học phí đến hạn hoặc có báo cáo tháng mới. Phụ huynh tắt nút này nếu không muốn nhận nữa.</Vi>
             </p>
             <ParentNoticeSwitch token={token} initial={notices.on} />
           </section>
         )}
         <HowToUse role="parent" />
-        <p className="text-xs text-mute">This page updates every time {firstName(name)} studies. It is private: please do not share the link. Questions? Reply to the teacher&apos;s email or message.</p>
+        <p className="text-sm text-mute">This page updates every time {firstName(name)} studies. It is private: please do not share the link. Questions? Reply to the teacher&apos;s email or message.<Vi>Trang này tự cập nhật mỗi khi {firstName(name)} học bài. Đây là trang riêng của gia đình, xin đừng chia sẻ đường dẫn. Nếu có câu hỏi, phụ huynh cứ trả lời email hoặc tin nhắn của giáo viên.</Vi></p>
+        <Suspense fallback={null}><AutoNote all={all} /></Suspense>
       </div>
     </main>
   );

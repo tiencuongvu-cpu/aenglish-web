@@ -1,0 +1,216 @@
+#WIC E
+P A gecko can run up a window without slipping. Its toes carry no glue. Each one is covered with hundreds of thousands of fine hairs, which split at the ends into still finer tips, and these come so close to the glass that a weak natural force between the two surfaces holds them together. The force at a single tip is tiny, but the sum of all of them is great enough to ______ the animal's whole weight.
++ support
+- increase || Tăng: lực bám không làm con vật nặng thêm.
+- conceal || Che giấu: không ai giấu cân nặng.
+- measure || Đo: lực giữ con vật, không đo nó.
+E "holds them together" và "great enough": lực đủ để đỡ cả thân con tắc kè, support.
+#WIC M
+P The town's only cinema closed in 1998, and nobody bought the building. Twenty years later, when workers went in to see whether the roof was safe, they found the last film still in the projector and the last tickets still on the counter. A thin layer of dust covered everything. Nothing had been moved. The place, one of them said, had been ______ rather than emptied, as if the staff had meant to return the next day.
++ abandoned
+- improved || Cải thiện: bụi phủ và phim cũ cho thấy không ai làm gì.
+- repaired || Sửa chữa: thợ mới chỉ vào xem mái nhà.
+- advertised || Quảng cáo: không ai mua, và đoạn không nói đến việc rao bán.
+E Đối lập với "emptied" (dọn sạch): mọi thứ còn nguyên, người ta bỏ đi mà không dọn, abandoned.
+#WIC M
+P Before the 1890s, a singer who wished to be heard in another city had to travel there. The phonograph changed this. Some performers feared that no one would buy a ticket to hear a voice that could be played at home. The opposite happened. People who had worn out a recording lined up to see the person who had made it, and the machine that was expected to ______ concerts filled the halls instead.
++ replace
+- announce || Thông báo: không ai chờ cái máy báo lịch diễn.
+- resemble || Giống: nỗi lo là mất khán giả, không phải sự giống nhau.
+- attend || Tham dự: máy không đi xem hòa nhạc.
+E Nỗi lo: không ai mua vé vì đã nghe được ở nhà. Vậy cái máy bị tưởng sẽ thay thế buổi hòa nhạc: replace.
+#WIC M
+P The two scientists had worked in the same building for eleven years, and their colleagues took them for friends. In fact, they had hardly spoken since the day when one of them questioned the other's results at a public lecture. Neither ever mentioned the matter. Their politeness in the corridor was so ______ that visitors admired it, and only those who had been at the lecture knew what it was worth.
++ convincing
+- sincere || Chân thành: đoạn cho thấy sự lịch sự chỉ là bề ngoài.
+- rare || Hiếm: họ gặp nhau và chào nhau trong hành lang; vấn đề là nó đánh lừa được người khác.
+- brief || Ngắn: ngắn thì không giải thích vì sao khách khen.
+E Khách khen và đồng nghiệp tưởng họ là bạn: vẻ lịch sự khiến người ta tin, convincing.
+#WIC H
+P The emoji that a Japanese phone company introduced in 1999 were each drawn on a grid of only twelve dots by twelve. Their designer could not show a face in detail, and he did not try. He asked what was the least that a reader would need in order to see rain, or a heart, or a train. The small grid is often described as an obstacle that he overcame. A recent history of design argues instead that it was ______, since it kept him from adding anything that was not needed.
++ beneficial
+- insurmountable || Không vượt qua được: ông đã làm được.
+- irrelevant || Không liên quan: lưới nhỏ quyết định cách ông vẽ.
+- temporary || Tạm thời: đoạn không nói về việc lưới được thay sau này.
+E Người khác coi là trở ngại; cuốn lịch sử thiết kế cho rằng nó giúp ông bỏ những gì thừa: beneficial.
+#TSP M
+P The following text is from L. M. Montgomery's 1908 novel Anne of Green Gables. Anne, a young girl, is speaking to a man who has just met her at a railway station. "Isn't it splendid to think of all the things there are to find out about? It just makes me feel glad to be alive—it's such an interesting world. It wouldn't be half so interesting if we know all about everything, would it? There'd be no scope for imagination then, would there?"
+Q Which choice best states the main purpose of the text?
++ To convey a character's delight in the fact that much is unknown to her
+- To show a character asking for information about the place where she has arrived || Các câu hỏi của Anne không cần câu trả lời.
+- To suggest that a character is ashamed of how little she has learned || Cô vui vì còn nhiều điều chưa biết, không xấu hổ.
+- To describe a character's plans for the things that she will study || Không có kế hoạch cụ thể nào.
+E "splendid", "glad to be alive", và "It wouldn't be half so interesting if we know all about everything": niềm vui vì còn nhiều điều để khám phá.
+#TSP H
+P A person who loses a hand often goes on feeling it, and some patients feel that the missing hand is clenched and cannot be opened. Doctors could do little for them. In the 1990s, the neurologist V. S. Ramachandran set a mirror upright on a table and asked a patient to put his good hand in front of it. **What the patient saw was two hands.** When he opened the real one, the one in the mirror opened as well, and the cramp in the hand that was not there let go for the first time in years.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It describes the illusion on which the success of a treatment depended.
+- It presents a symptom that a doctor had been unable to explain. || Triệu chứng là cảm giác nắm chặt; câu này nói về hình trong gương.
+- It gives the reason that patients feel a hand that they have lost. || Đoạn không giải thích vì sao có cảm giác ấy.
+- It shows that a patient did not understand what he was asked to do. || Bệnh nhân làm đúng và khỏi.
+E Gương tạo ảo giác có hai bàn tay; nhờ thế khi tay thật mở, tay "ma" cũng mở.
+#CTC M
+P1 Parents should not let children win at games. A child who always wins learns nothing, and one who discovers that her victories were gifts may stop trusting praise of any kind.
+P2 A chess teacher in Lagos plays every new pupil without her queen, the strongest piece, and tells the pupil so. She plays as well as she can. The pupils sometimes win, and they know exactly what the victory is worth. As they improve, the queen returns to the board, and they are proud to have lost the advantage.
+Q Based on the texts, what would the author of Text 1 most likely say about the teacher described in Text 2?
++ That she lets beginners win without deceiving them about how they did it
+- That she harms her pupils by praising them for games that they did not win || Đoạn không có chuyện khen người thua.
+- That she should play with all her pieces so that her pupils always lose || Text 1 chê việc nhường giấu giếm, không đòi trẻ phải luôn thua.
+- That she teaches her pupils to value winning more than playing well || Học trò tự hào vì mất lợi thế: họ coi trọng tiến bộ.
+E Text 1 lo hai điều: không học được gì và mất niềm tin khi biết mình được nhường. Cô giáo nói trước và chơi hết sức, nên tránh được cả hai.
+#CID M
+P The following text is from Washington Irving's 1819 short story "Rip Van Winkle." The great error in Rip's composition was an insuperable aversion to all kinds of profitable labor. It could not be from the want of assiduity or perseverance; for he would sit on a wet rock, with a rod as long and heavy as a Tartar's lance, and fish all day without a murmur, even though he should not be encouraged by a single nibble.
+Q Based on the text, what is true of Rip?
++ He can be very patient when he is doing something that brings him no profit.
+- He would work harder if he were better paid for the things that he does. || Ông ghét chính những việc sinh lợi.
+- He gives up fishing when he finds that the fish are not biting. || "fish all day without a murmur, even though... a single nibble".
+- He is too weak to do the kinds of work that his neighbors do. || Cần câu nặng như ngọn giáo cho thấy ông không yếu.
+E Ông không thiếu kiên nhẫn: câu cá cả ngày không than. Ông chỉ ghét "profitable labor".
+#CID M
+P Banyan trees begin their lives in the air. A bird drops a seed in the branches of another tree, and the young banyan sends roots down to the ground. The roots thicken into trunks, new branches grow, and these send down roots of their own. One banyan near Kolkata has more than three thousand such trunks and covers an area larger than a city block. Its first trunk was removed in 1925, after a disease had rotted it, and the rest of the tree went on growing as before.
+Q Which choice best states the main idea of the text?
++ The way in which banyans grow allows a single tree to spread widely and to survive even the loss of its first trunk.
+- Banyans harm the trees in which they begin to grow and take their place within a few years. || Đoạn không nói về số phận của cây chủ.
+- A banyan near Kolkata was saved from a disease when its first trunk was removed in 1925. || Đây là một chi tiết, và đoạn không nói việc cắt đã cứu cây.
+- Birds help banyans to spread from one city to another by dropping their seeds in the branches of trees. || Chỉ là bước đầu của quá trình.
+E Rễ thành thân, thân thêm cành, cành thêm rễ: một cây lan rộng, mất thân đầu vẫn sống.
+#COT M
+P Archaeologist Dilek Aras claims that the clay whistles found in the ruins of a mountain village were used by shepherds to signal to one another and were not toys.
+Q Which finding, if true, would most directly support Aras's claim?
++ Most of the whistles were found on the slopes where sheep were grazed, and their sound can be heard two kilometers away.
+- Most of the whistles were made of the same clay as the cooking pots that were used in the village. || Chất liệu không nói lên công dụng.
+- Some of the whistles were decorated with the shapes of birds and other animals that lived near the village. || Trang trí hình thú hợp với đồ chơi không kém.
+- Some of the whistles were found in houses beside small clay carts and figures of horses. || Nằm cùng xe nhỏ và ngựa đất: ủng hộ giả thuyết đồ chơi.
+E Nơi tìm thấy (bãi chăn cừu) và âm thanh vang xa đều hợp với việc báo hiệu cho nhau.
+#COT H
+P "The Raven" is an 1845 poem by Edgar Allan Poe. A student claims that when the speaker first hears a noise at night, he tries to calm himself by thinking of an ordinary cause for it.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "''Tis some visitor,' I muttered, 'tapping at my chamber door— / Only this and nothing more.'"
+- "Ah, distinctly I remember it was in the bleak December; / And each separate dying ember wrought its ghost upon the floor." || Tả khung cảnh, không giải thích tiếng động.
+- "And the silken, sad, uncertain rustling of each purple curtain / Thrilled me—filled me with fantastic terrors never felt before" || Nỗi sợ, trái với việc tự trấn an.
+- "Deep into that darkness peering, long I stood there wondering, fearing, / Doubting, dreaming dreams no mortal ever dared to dream before" || Nghi ngờ và sợ, không có nguyên nhân bình thường nào.
+E "some visitor" là nguyên nhân bình thường, "Only this and nothing more" là lời tự trấn an.
+#COQ M
+T Average Time Spent Waiting at a Clinic (in minutes)
+G bar
+R Time of arrival|Before the change|After the change
+R 8 a.m.|55|25
+R 11 a.m.|30|28
+R 3 p.m.|10|24
+P A clinic used to let patients come whenever they liked. Last year, it began to give each patient a time. A nurse argued that the new system had not simply made waiting shorter for everyone. What it had done, she said, was to spread the waiting more evenly over the day, for ______
+Q Which choice most effectively uses data from the graph to complete the nurse's argument?
++ waits had ranged from 10 to 55 minutes before the change, but they ranged only from 24 to 28 minutes after it.
+- patients who arrived at 8 a.m. waited 55 minutes before the change but only 25 minutes after it. || Chỉ cho thấy chờ ngắn hơn vào buổi sáng, chưa cho thấy đều hơn.
+- patients who arrived at 11 a.m. waited 30 minutes before the change and 28 minutes after it. || Hầu như không đổi; không nói gì về độ đều.
+- waits after the change were longest for patients who arrived at 11 a.m. and shortest for those who arrived at 3 p.m. || Đúng số liệu nhưng nhấn vào chênh lệch, không so với trước.
+E "spread more evenly": khoảng dao động từ 10–55 thu lại còn 24–28.
+#INF M
+P Toads near a village used to cross the road each spring to reach the pond where they lay their eggs, and many were killed by cars. The village built a tunnel under the road. In the first spring, hardly any toads used it; they went on crossing above. The next year, workers put low fences along the road that led toward the mouth of the tunnel. Nearly all of the toads went through. The trouble in the first year had probably been that ______
+Q Which choice most logically completes the text?
++ the toads had not been guided to the tunnel.
+- the tunnel had been too narrow for the toads to enter. || Năm sau vẫn đường hầm ấy mà chúng đi qua hết.
+- the toads had been laying their eggs in another pond. || Chúng vẫn băng qua đường tới ao ấy.
+- there had been more cars on the road than there were in the second year. || Đoạn không so số xe.
+E Khác biệt duy nhất là hàng rào dẫn tới miệng hầm: năm đầu cóc không được dẫn tới đó.
+#INF H
+P Teachers at a school in Osaka found that pupils who sat in the front row got better marks than those who sat at the back. The head of the school supposed that they heard and saw better there. She had the pupils change places every week for a year, so that each sat at the front as often as at the back. The pupils who had formerly chosen the front row still got the better marks, wherever they were sitting, and nobody's marks went up in the weeks when they sat there. It would seem that ______
+Q Which choice most logically completes the text?
++ good pupils had chosen the front row and had not been made good by it.
+- pupils at the back of the room had been unable to hear the teacher well. || Nếu vậy điểm đã đổi khi đổi chỗ.
+- pupils learn more when they change their places than when they do not. || Không ai tăng điểm nhờ đổi chỗ.
+- the marks of good pupils had fallen when they were moved to the back. || Họ vẫn được điểm cao "wherever they were sitting".
+E Chỗ ngồi đổi mà điểm không đổi theo: học sinh giỏi chọn ngồi trước, chứ hàng đầu không làm ai giỏi lên.
+#BOU M
+P Leonhard Euler lost the sight of both his eyes, but he went on producing mathematics at a remarkable ______ dictated his papers to his sons and assistants, and he did long calculations in his head.
++ rate. He
+- rate, he || Lỗi comma splice.
+- rate he || Thiếu dấu giữa hai câu.
+- rate and, he || Dấu phẩy phải đứng trước "and".
+E Hai câu độc lập: "he went on producing..." và "He dictated his papers".
+#BOU M
+P Yurts, the round tents of Central Asia, can be taken down in an hour and carried on two or three ______ frames are made of light wooden bars that fold together, and their walls are made of felt.
++ camels; their
+- camels, their || Lỗi comma splice.
+- camels their || Thiếu dấu giữa hai mệnh đề độc lập.
+- camels; and, their || Dấu phẩy sau "and" cắt sai chỗ.
+E Hai mệnh đề độc lập có ý liên quan: chấm phẩy.
+#BOU M
+P In her cookbook, which first appeared in 1896 and is still in print, Fannie Farmer gives the advice for which she is best ______ measure everything, and measure it level.
++ remembered:
+- remembered; || Phần sau là lời khuyên được giới thiệu, không phải một ý ngang hàng; hai chấm mới giới thiệu được nội dung.
+- remembered || Cần dấu để giới thiệu lời khuyên.
+- remembered, and || "and" biến lời khuyên thành một hành động nối thêm, sai cấu trúc.
+E "gives the advice..." rồi nội dung lời khuyên: hai chấm.
+#BOU H
+P The capybara, the largest rodent in the ______ shares its riverbanks with monkeys, birds, and even small crocodiles, which seem to find it as restful to sit beside as visitors to zoos do.
++ world,
+- world || Phần chèn "the largest rodent in the world" mở bằng phẩy thì phải đóng bằng phẩy.
+- world— || Mở bằng phẩy mà đóng bằng gạch ngang là sai cặp.
+- world; || Chấm phẩy cắt chủ ngữ khỏi động từ "shares".
+E Phần chèn giữa chủ ngữ và động từ: hai dấu phẩy.
+#FSS M
+P Each of the bricks in the oldest walls of the city ______ stamped with the name of the king who ordered it to be made, so that a wall that has fallen into a heap can still be given a date.
++ is
+- are || Chủ ngữ là "Each", số ít; "bricks" và "walls" nằm trong cụm giới từ.
+- have been || Số nhiều.
+- being || Không phải động từ chính.
+E "Each of the bricks... is stamped".
+#FSS M
+P For most of the nineteenth century, sailors who fell ill at sea had to wait until their ship reached a port. In 1921, a school for sailors in New York ______ to give medical advice to ships by radio, and within a few years captains were asking doctors on land what to do for a broken leg.
++ began
+- begins || Hiện tại không hợp với mốc 1921.
+- has begun || Hiện tại hoàn thành không đi với "In 1921".
+- beginning || Không phải động từ chính.
+E "In 1921" và "were asking": quá khứ, began.
+#FSS H
+P Taught by her father to repair clocks when she was nine, ______ She liked to say that a watch was only a clock that had learned to keep still in a pocket. The workshop that she opened at the age of twenty is still in business today.
++ Agnes Lindahl found watches easy.
+- watches were easy for Agnes Lindahl. || Cụm mở đầu tả người; đồng hồ không được cha dạy.
+- it was easy for Agnes Lindahl to repair watches. || "it" không phải người được dạy.
+- Agnes Lindahl's skill with watches came easily. || Chủ ngữ là "skill", không phải Agnes.
+E Người "Taught by her father" là Agnes Lindahl: tên phải đứng ngay sau dấu phẩy.
+#TRA M
+P Most birds build one nest and defend it. The European cuckoo builds none. The female watches until another bird leaves its nest, and she then lays an egg there in about ten seconds. ______ the other bird does the work of raising the young cuckoo, which may grow to be four times its size.
++ As a result,
+- Nevertheless, || Câu sau là hệ quả của việc đẻ nhờ, không trái với nó.
+- Similarly, || Không có hai việc giống nhau.
+- Previously, || Việc nuôi con đến sau, không phải trước.
+E Đẻ nhờ vào tổ chim khác, nên chim ấy phải nuôi: hệ quả.
+#TRA M
+P Traffic lights with three colors were first used in Detroit in 1920, and they have changed little since. ______ the lights in Japan look slightly different. The green there is as close to blue as the law allows, because the Japanese word for the color of the signal has traditionally been the word for blue.
++ In one country, however,
+- For this reason, || Việc ít thay đổi không phải lý do để đèn ở Nhật khác đi.
+- In other words, || Câu sau nêu một ngoại lệ, không diễn đạt lại.
+- Before that time, || Đoạn nói về hiện tại, không nói trước 1920.
+E Câu trước: đèn ít thay đổi. Câu sau: một ngoại lệ là Nhật Bản. Cần từ nối tương phản và báo trước một nơi cụ thể.
+#TRA H
+P Travelers in the Sahara have long told of dunes that sing. The sound is a deep hum, like that of a distant airplane, and it can last for several minutes. Early visitors blamed the wind. ______ the wind is not needed at all: researchers who slid down a dune on a still day set off the same hum, and they showed that it comes from grains of one size rubbing together as they fall.
++ As it turns out,
+- For example, || Câu sau bác lời giải thích cũ, không minh họa nó.
+- Accordingly, || Câu sau không phải hệ quả của việc đổ cho gió.
+- Even then, || Không có mốc thời gian hay nhượng bộ nào phù hợp.
+E Người xưa cho là gió; nghiên cứu cho thấy không phải: As it turns out.
+#SYN M
+N Tap dance developed in the United States in the nineteenth century.
+N It combined African rhythms with Irish and English step dances.
+N In the 1920s, dancers began to fix metal plates to their shoes.
+N The plates made the steps louder.
+N In 1989, the birthday of the dancer Bill Robinson, May 25, was named National Tap Dance Day.
+Q The student wants to explain the origins of tap dance. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Tap dance developed in the United States in the nineteenth century from a combination of African rhythms and Irish and English step dances.
+- Tap dancers fixed metal plates to their shoes in the 1920s in order to make their steps louder. || Đây là thay đổi về sau, không phải nguồn gốc.
+- National Tap Dance Day is held on May 25, which is the birthday of the dancer Bill Robinson. || Nói về ngày kỷ niệm.
+- Tap dance, which became louder in the 1920s, has had a national day of its own since 1989. || Không cho biết điệu nhảy từ đâu mà ra.
+E "origins" cần thời điểm, nơi chốn và các nguồn hợp thành.
+#SYN H
+N Architect I. M. Pei designed a glass pyramid for the courtyard of the Louvre, a museum in Paris.
+N The design was made public in 1984.
+N Many critics complained that a modern pyramid did not belong beside an old palace.
+N The pyramid was completed in 1989 and is 21.6 meters high.
+N It is now one of the best-loved landmarks in Paris.
+Q The student wants to emphasize the change in how Pei's design has been received. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although many critics complained that it did not belong beside an old palace, Pei's glass pyramid is now one of the best-loved landmarks in Paris.
+- The glass pyramid that I. M. Pei designed for the courtyard of the Louvre was made public as a design in 1984 and completed in 1989. || Có trình tự thời gian nhưng không nói cách đón nhận.
+- I. M. Pei's glass pyramid, which stands 21.6 meters high in the courtyard of the Louvre, is one of the best-loved landmarks in Paris. || Chỉ có sự yêu thích hiện nay.
+- When Pei's design was made public in 1984, many critics complained that a modern pyramid did not belong beside an old palace. || Chỉ có phản ứng ban đầu.
+E "change" cần cả trước (bị chê) và nay (được yêu).

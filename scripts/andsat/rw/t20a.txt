@@ -1,0 +1,217 @@
+#WIC H
+P The word "hurricane" reached English from the Taíno people of the Caribbean, by way of Spanish. So did "hammock," "canoe," and "barbecue." English speakers use these words every day without any sense that they are foreign, and most would be surprised to learn that they come from a language that few have heard of. Borrowed words often travel this way. At first they are printed in italics and explained; then the italics go, and the explanation goes; and in the end the word is so thoroughly ______ that only a dictionary remembers where it was born.
++ assimilated
+- translated || Dịch: từ được mượn nguyên, không phải được dịch.
+- scrutinized || Xem xét kỹ: ngược lại, không ai còn để ý tới gốc của nó.
+- discredited || Mất uy tín: từ được dùng hằng ngày.
+E Mất chữ nghiêng, mất lời giải thích, không ai thấy lạ: từ đã hòa nhập hoàn toàn, assimilated.
+#WIC H
+P Michael Faraday left school at thirteen and never learned much mathematics. He was apologetic about it, and some of his contemporaries thought his papers on electricity were ______ for that reason: full of remarkable experiments, they said, but without a single equation in which a law could be tested. James Clerk Maxwell read the same papers and disagreed. Faraday's drawings of curved lines in empty space, he said, were mathematics already, and of a high order. They had only not been written down in the usual symbols.
++ deficient
+- impenetrable || Khó hiểu: họ chê thiếu phương trình, không chê khó đọc.
+- plagiarized || Đạo văn: không ai nghi ông chép.
+- superfluous || Thừa: họ công nhận thí nghiệm của ông rất đáng chú ý.
+E "without a single equation" là lời chê thiếu sót: deficient. Maxwell bác lại rằng toán đã có sẵn trong hình vẽ.
+#WIC H
+P Voters often say that they would like politicians to change their minds when the evidence changes, and voters are often as good as their word, provided that the politician explains the reason. What they rarely forgive is a change that is denied. A senator who says "I was wrong about the dam" may lose a few points in the polls for a week. One who insists that she has always held her present opinion, when the newspapers have printed the old one, is remembered for years. It is not inconsistency that voters ______, it seems, so much as the pretense that there has been none.
++ resent
+- encourage || Khuyến khích: trái với "rarely forgive".
+- overlook || Bỏ qua: ngược với việc nhớ nhiều năm.
+- practice || Thực hành: người không nhất quán là chính trị gia.
+E "What they rarely forgive": thứ cử tri bực là sự chối, không phải việc đổi ý. Từ cần mang nghĩa bực bội: resent.
+#WIC H
+P A theremin is played without being touched. The performer moves her hands in the air near two metal rods, one of which governs the pitch and the other the volume, and there is nothing to show her where a note lies: no key, no string, no mark. A violinist who misses a note by a millimeter can feel the string and correct it. A theremin player has only her ear. It is for this reason, and not because of its strange voice, that the instrument is called ______ by those who have tried to learn it.
++ unforgiving
+- monotonous || Đơn điệu: đoạn không nói âm thanh nhàm chán.
+- antiquated || Lỗi thời: không có chi tiết về tuổi của nhạc cụ.
+- unobtrusive || Kín đáo: không liên quan tới việc khó tìm nốt.
+E Không có gì để bám vào mà sửa sai: nhạc cụ không tha thứ lỗi nhỏ, unforgiving.
+#WIC X
+P Because the poet burned her letters, biographers have been obliged to draw her character from the poems, and the poems are full of storms. The result is a figure of permanent anguish. Two recently discovered account books tell another story. She bought good cheese, lent money at sensible rates, and wrote "excellent day" in the margin no fewer than sixty times. None of this proves that the storms were ______. A person may be content on most days and still know what despair is. It does suggest that she visited it more often than she lived in it.
++ feigned
+- recurrent || Lặp lại: hai cuốn sổ không ai dùng để bàn chuyện bão có trở lại hay không; vấn đề là thật hay giả.
+- eloquent || Hùng hồn: không ai nghi ngờ chất thơ.
+- justified || Có lý do chính đáng: đoạn bàn việc cảm xúc có thật hay không, không bàn nó có chính đáng.
+E Câu sau: người thường vui vẫn có thể hiểu tuyệt vọng. Vậy sổ sách không chứng minh nỗi đau trong thơ là giả vờ: feigned.
+#TSP H
+P The following text is from Jerome K. Jerome's 1889 novel Three Men in a Boat. It always does seem to me that I am doing more work than I should do. It is not that I object to the work, mind you; I like work: it fascinates me. I can sit and look at it for hours. I love to keep it by me: the idea of getting rid of it nearly breaks my heart.
+Q Which choice best states the main purpose of the text?
++ To amuse readers with a speaker whose professed love of work reveals his unwillingness to do it
+- To win readers' sympathy for a speaker who has been given more work than he is able to finish || Lời than ở câu đầu bị chính các câu sau làm cho buồn cười.
+- To persuade readers that work is best enjoyed by those who take the time to reflect on it || Đọc theo nghĩa đen mà bỏ qua giọng đùa.
+- To contrast a speaker's present laziness with the enthusiasm for work that he once had || Không có sự so sánh xưa và nay.
+E "I can sit and look at it for hours" và "the idea of getting rid of it nearly breaks my heart": ông yêu việc tới mức... không làm. Đó là hài.
+#TSP H
+P When Carl Friedrich Gauss was a schoolboy, his teacher is said to have told the class to add up all the whole numbers from 1 to 100. Gauss gave the answer, 5,050, almost at once. He had seen that 1 and 100 make 101, that 2 and 99 make 101, and that there are fifty such pairs. **The story has been told in more than a hundred versions, and hardly two of them agree.** In some the numbers are different; in some the teacher is a brute, and in others he is kind. What never varies is the point at which the boy stops adding and starts to look. Perhaps that is all that the story was ever meant to preserve.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It raises a doubt about the details of a story in order to bring out what its tellers have found essential.
+- It casts doubt on the method that a boy is said to have used in order to add up a series of numbers. || Phương pháp ghép cặp đúng và không bị nghi ngờ.
+- It offers evidence that a famous event took place by noting how many writers have described it. || Các bản kể khác nhau làm yếu chứ không chứng minh sự việc.
+- It explains why a teacher who is a brute in some versions of a story is kind in others. || Câu này không giải thích nguyên nhân.
+E Các bản kể khác nhau về chi tiết, chỉ một điều không đổi ("What never varies"): đó là phần cốt lõi.
+#CTC H
+P1 A forest that has burned looks like a loss, but for many forests of the American West, fire is part of the order of things. The cones of some pines open only in great heat. Where every fire is put out, dead wood gathers on the ground, and the fire that comes at last is far worse. The wise course is to let small fires burn.
+P2 The advice to let small fires burn was sound for the forests in which it was first given. Those forests were cooler and wetter than they are now. In several places where a severe fire has passed in recent years, the seedlings that once would have followed it have not survived the hot, dry summers, and grass has taken the place of trees.
+Q Based on the texts, how would the author of Text 2 most likely regard the recommendation at the end of Text 1?
++ As one that rested on a recovery that can no longer be taken for granted
+- As one that was mistaken from the start, since seedlings seldom survive a fire || "was sound for the forests in which it was first given".
+- As one that will be easier to follow as forests become hotter and drier || Ngược lại: rừng khó mọc lại hơn.
+- As one that applies to grassland rather than to the forests of the West || Cỏ là hậu quả khi rừng không mọc lại, không phải nơi áp dụng.
+E Lời khuyên dựa trên việc rừng tự mọc lại sau cháy; nay ở nhiều nơi cây non không sống nổi, nên không còn chắc.
+#CID H
+P The following text is from Daniel Defoe's 1719 novel Robinson Crusoe. The narrator has lived alone on an island for many years. It happened one day, about noon, going towards my boat, I was exceedingly surprised with the print of a man's naked foot on the shore, which was very plain to be seen on the sand. I stood like one thunderstruck, or as if I had seen an apparition. I listened, I looked round me, but I could hear nothing, nor see anything; I went up to a rising ground to look farther; I went up the shore and down the shore, but it was all one; I could see no other impression but that one.
+Q Which choice best describes what happens in the text?
++ The narrator comes upon a sign of another person and searches, without success, for anything more.
+- The narrator comes upon a sign of another person and concludes that he must have imagined it. || Dấu chân "very plain to be seen"; "as if I had seen an apparition" chỉ tả cú sốc.
+- The narrator recognizes a footprint as his own after he has looked at it from a rising ground. || Ông không hề nhận đó là dấu chân mình trong đoạn này.
+- The narrator follows a line of footprints along the shore until he can no longer see them. || Chỉ có MỘT dấu chân.
+E Thấy một dấu chân, sững người, nghe ngóng, đi tìm khắp bờ và không thấy dấu nào khác.
+#CID H
+P In 1887, a doctor in Warsaw published a language that he had made. L. L. Zamenhof hoped that Esperanto, whose grammar can be learned in an afternoon, would be everyone's second language and would make neighbors of enemies. By that measure it failed. Yet none of the hundreds of other invented languages of the period has lived as Esperanto has. It has poets, jokes, and slang; it has quarrels about usage; and there are people who learned it from their parents. Linguists who study it are less interested in its regular grammar than in the places where its speakers, without anyone's permission, have made it irregular.
+Q Which choice best states the main idea of the text?
++ Though Esperanto did not become what its inventor had hoped, it has come to behave as living languages do.
+- Though Esperanto was meant to be simple, its speakers have made it too irregular to be learned quickly. || Có vài chỗ bất quy tắc, không nói nó trở nên khó học.
+- Esperanto failed because the hundreds of other languages that were invented in the same period competed with it. || Các ngôn ngữ kia không sống được như nó.
+- Linguists regard the regular grammar of Esperanto as the chief reason for which it has survived. || Họ ít quan tâm tới ngữ pháp đều đặn hơn.
+E "By that measure it failed. Yet none... has lived as Esperanto has": thất bại về mục tiêu nhưng thành một ngôn ngữ sống (thơ, tiếng lóng, người nói từ nhỏ, bất quy tắc).
+#COT H
+P Turkey vultures and black vultures live side by side in much of the Americas and feed on the same carcasses. Turkey vultures have an excellent sense of smell, and black vultures have a poor one. Zoologist Renata Quiroz claims that black vultures find much of their food in forests by watching where turkey vultures go down.
+Q Which finding, if true, would most directly support Quiroz's claim?
++ In forests where turkey vultures were kept away, black vultures found few of the carcasses that they found in similar forests where turkey vultures were present.
+- In open country, where carcasses can be seen from the air, black vultures arrived at them as early as turkey vultures did. || Nơi trống trải, không cần ai chỉ đường; không nói gì về rừng.
+- In forests where both were present, black vultures drove turkey vultures away from most of the carcasses at which the two met. || Cho biết ai thắng khi gặp nhau, không cho biết chúng tìm ra bằng cách nào.
+- In forests where black vultures were kept away, turkey vultures found as many carcasses as they did in similar forests where black vultures were present. || Cho thấy kền kền gà tây không cần kền kền đen, chứ không phải chiều ngược lại.
+E Bỏ kền kền gà tây đi mà kền kền đen không còn tìm được xác: chúng dựa vào loài kia.
+#COT H
+P "Richard Cory" is an 1897 poem by Edwin Arlington Robinson about a wealthy man and the townspeople who watch him. A student claims that the poem shows the townspeople's admiration for Cory making them discontented with their own lives.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "In fine, we thought that he was everything / To make us wish that we were in his place."
+- "Whenever Richard Cory went down town, / We people on the pavement looked at him" || Họ nhìn ông, nhưng chưa thấy bất mãn với đời mình.
+- "He was a gentleman from sole to crown, / Clean favored, and imperially slim." || Chỉ có sự ngưỡng mộ.
+- "And he was rich—yes, richer than a king— / And admirably schooled in every grace" || Ngưỡng mộ sự giàu có và phong thái, không nói về đời của người dân.
+E "he was everything" là ngưỡng mộ; "make us wish that we were in his place" là không bằng lòng với đời mình.
+#COQ H
+T Mean Reaction Time of Drivers in a Simulator (milliseconds)
+R Condition|Under 30|30 to 59|60 and over
+R Quiet road|610|660|790
+R Listening to radio|615|670|800
+R Talking to a passenger|650|690|815
+R Talking on a hands-free phone|820|870|1,010
+P Laws in many places forbid drivers to hold a phone but let them talk on one that is hands-free. Psychologist Tomasz Wielgosz doubts that such laws address the real danger. It might be thought that any conversation distracts a driver, and that a phone is no worse than a companion. The simulator suggests otherwise. A passenger can see the road and falls silent when it is difficult, whereas a caller goes on talking. The data are consistent with this account, since ______
+Q Which choice most effectively uses data from the table to complete the argument?
++ in every age group, talking to a passenger slowed drivers by 40 milliseconds or less compared with a quiet road, but talking on a hands-free phone slowed them by more than 200.
+- drivers aged 60 and over reacted more slowly than drivers under 30 did, both when they were talking to a passenger and when they were talking on a hands-free phone. || Đúng nhưng so sánh tuổi, không so hai kiểu trò chuyện.
+- in every age group, drivers reacted more slowly when they were talking, whether to a passenger or on a hands-free phone, than they did on a quiet road. || Đúng nhưng ủng hộ ý "mọi cuộc trò chuyện đều gây xao nhãng", là ý bị bác.
+- drivers under 30 who were talking on a hands-free phone took 820 milliseconds to react, while those aged 60 and over took 815 when they were talking to a passenger. || Đúng số liệu nhưng so chéo hai nhóm tuổi nên không tách được tác động của điện thoại.
+E Cần cho thấy điện thoại tệ hơn hẳn người ngồi cùng: +40, +30, +25 so với +210, +210, +220.
+#INF H
+P An auction house wished to know whether its guests bid more in a warm room. It heated one of its two halls to 25 degrees, left the other at 19, and held sales in both every evening for a month. Prices in the warm hall were higher by a tenth. The manager was about to have the second hall heated when a clerk pointed out that the sales of jewelry, which always attract the richest guests, had been held in the warm hall, since its display cases had better locks. The month's figures, the clerk said, could not show that warmth raised prices, because ______
+Q Which choice most logically completes the text?
++ the halls had differed in what was sold as well as in temperature.
+- the richest guests would have paid the same prices in either of the halls. || Người thư ký không thể biết điều đó; đây chính là điều chưa kiểm tra được.
+- the cooler hall had been used on fewer evenings than the warm one. || Cả hai mở "every evening for a month".
+- the sales of jewelry had brought in less than the sales in the cooler hall. || Trái dữ kiện: giá ở phòng ấm cao hơn.
+E Hai yếu tố thay đổi cùng lúc (nhiệt độ và loại hàng, khách giàu): không tách được nguyên nhân.
+#INF X
+P Some locusts of the same species live alone and avoid one another, while others gather in swarms of millions. The two kinds differ in color and in shape, and they were once taken for separate species. A solitary locust that is put into a crowd begins to seek company within hours. Researchers wished to know what it was about a crowd that worked the change. Solitary locusts that could see and smell a crowd through a screen but could not touch it changed only slightly. Others were kept quite alone, but their hind legs were stroked with a brush for a few hours. These became as sociable as locusts that had lived in a crowd. What works the change, then, is apparently ______
+Q Which choice most logically completes the text?
++ the jostling that takes place in a crowd rather than the presence of the crowd as such.
+- the sight and smell of a crowd when these are combined with its touch. || Con bị chải chân hoàn toàn không thấy và không ngửi đám đông mà vẫn đổi.
+- the relief from being alone that a locust feels when it is touched by another. || Con vật được chải bằng chổi, không có con nào khác; "relief" là suy diễn.
+- the color and shape of the other locusts that a locust meets when it joins a crowd. || Nhìn qua màn chỉ gây thay đổi nhẹ.
+E Nhìn và ngửi mà không chạm: hầu như không đổi. Chỉ chạm (bằng chổi) mà không có đám đông: đổi hẳn. Vậy là va chạm.
+#BOU H
+P In 1936, Alan Turing described a machine that could carry out any calculation for which there are exact ______ the machine did not exist, and it was not meant to be built, for its purpose was to show that there are questions that no such machine can answer.
++ instructions;
+- instructions, || Lỗi comma splice.
+- instructions || Thiếu dấu giữa hai mệnh đề độc lập.
+- instructions, and, || Dấu phẩy sau "and" cắt sai khi không có phần chèn đóng lại.
+E Hai mệnh đề độc lập: chấm phẩy.
+#BOU H
+P Three things, the judge wrote, had persuaded her that the will was genuine: the ink, which had faded evenly; the signature, which was as bad as the old man's signature had always ______ the insults, which nobody else in the family could have invented.
++ been; and
+- been, and || Hai mục trước ngăn bằng chấm phẩy, nên mục cuối cũng phải vậy.
+- been: and || Hai chấm đã mở danh sách, không dùng để ngăn mục.
+- been and || Thiếu dấu ngăn giữa hai mục phức tạp.
+E Danh sách mục có dấu phẩy bên trong: "the ink, which...; the signature, which...; and the insults, which...".
+#BOU H
+P The blue of denim comes from indigo, a dye that does not soak into cotton but only coats ______ jeans grow pale at the knees, where the coat is rubbed away, and stay dark in the seams, where it is not.
++ it; that is why
+- it, that is why || Lỗi comma splice.
+- it that is why || Thiếu dấu giữa hai mệnh đề độc lập.
+- it; that is why, || Dấu phẩy sau "why" cắt đôi mệnh đề "why jeans grow pale".
+E "that is why jeans grow pale..." là mệnh đề độc lập: chấm phẩy, không có phẩy sau "why".
+#BOU X
+P Whoever wrote in the margins of the old cookbook that the soup was "fit for enemies" and the cake "a triumph, if ______ to have cooked every dish in it at least twice.
++ hidden" seems
+- hidden," seems || Mệnh đề "Whoever wrote..." là chủ ngữ của "seems"; không đặt phẩy trước động từ.
+- hidden"; seems || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- hidden"—seems || Gạch ngang đơn cắt chủ ngữ khỏi động từ.
+E Chủ ngữ là cả mệnh đề dài "Whoever wrote... 'a triumph, if hidden'", động từ là "seems": không có dấu nào ở giữa.
+#FSS H
+P The number of people who can still read the shorthand in which the diaries were written, never large even among the clerks who were trained in it, ______ to fewer than a dozen, all of them over eighty.
++ has fallen
+- have fallen || Chủ ngữ là "The number", số ít; "people" và "diaries" nằm trong phần bổ nghĩa.
+- are falling || Số nhiều.
+- falling || Không phải động từ chính.
+E "The number... has fallen": số ít, bỏ qua phần chèn giữa hai dấu phẩy.
+#FSS H
+P Had the baker who found the coins behind his oven taken them to a dealer, as his brother advised, and not to the museum, they ______ one by one, and nobody would have known that they had been buried together.
++ would have been sold
+- will have been sold || "Had... taken" là điều kiện không có thật trong quá khứ, cần "would have".
+- had been sold || Đây là vế kết quả, không phải vế điều kiện.
+- were sold || Nói như việc có thật, trái với giả định.
+E "Had the baker... taken" = "If the baker had taken": vế chính dùng "would have been sold", song song với "would have known".
+#FSS X
+P After listening to the same eight bars of the recording more than two hundred times, ______ The singer had not missed the note at all. She had been warned by the pianist, whose foot can be heard on the floor, that he was about to change the key.
++ the critic withdrew what he had written about the singer's mistake.
+- what the critic had written about the singer's mistake was withdrawn. || Người nghe là nhà phê bình, không phải bài viết.
+- the critic's article about the singer's mistake was withdrawn. || Chủ ngữ là "article", không nghe được.
+- it became clear to the critic that he had been wrong about the singer. || "it" không phải người nghe.
+E Cụm "After listening..." cần chủ ngữ là người nghe: "the critic".
+#TRA H
+P It is often said that nobody reads the terms of service that must be accepted before a program can be used. The claim is nearly right. In one experiment, 98 percent of the students who joined an invented social network failed to notice that its terms required them to give up their first child. ______ the few who did object are worth attention. They suggest that a term need only be strange enough to catch the eye of a reader who is in a hurry, and a company with something to hide would do well to make its worst terms dull.
++ Still,
+- Accordingly, || Câu sau không phải hệ quả của con số 98 phần trăm.
+- In other words, || Câu sau chuyển sang nhóm nhỏ còn lại, không diễn đạt lại.
+- Likewise, || Nhóm nhỏ này hành xử khác nhóm lớn.
+E Hầu hết không nhận ra, nhưng số ít nhận ra vẫn đáng chú ý: nhượng bộ, Still.
+#TRA H
+P An aurora is caused by particles from the Sun that strike the upper air near the poles, and its color depends on what they strike, and how high. Oxygen at about 100 kilometers gives off green. ______ oxygen above 200 kilometers gives off red. The red is rarely seen, because the gas is so thin at that height that the light is faint, but it is what people see when an aurora is visible from places much farther south than usual.
++ The same gas behaves differently higher up:
+- The color therefore has little to do with height: || Trái với "and how high" và với chính ví dụ sau.
+- Other gases, by contrast, give off no light: || Phần sau vẫn nói về oxy, không phải khí khác.
+- To put it another way, green is the higher color: || Sai dữ kiện: màu đỏ mới ở cao hơn.
+E Cùng là oxy, cao hơn thì ra màu khác: câu nối phải báo cùng một khí và sự khác theo độ cao.
+#TRA X
+P Economists who study tipping have trouble explaining it. A diner who will never come back to a restaurant gains nothing by leaving money on the table, for the service is over and cannot be improved. One explanation is that people tip in order to be thought well of by those who are eating with them. ______ people who eat alone in towns that they are only passing through leave very nearly as much as anyone else. Whatever moves them, it is not an audience.
++ But if that were the whole of it, solitary travelers would tip little;
+- And since that is the whole of it, solitary travelers tip little; || Phần sau nói ngược lại: họ vẫn cho gần bằng người khác.
+- That may be why solitary travelers tip as they do; || Người đi một mình không có ai ăn cùng để gây ấn tượng.
+- What is more, the food in such places is seldom good; || Lạc đề, không nối tới phần sau.
+E Nêu giả thuyết, rút ra điều phải xảy ra nếu nó đủ ("would tip little"), rồi dữ kiện bác nó: họ vẫn cho gần như nhau.
+#SYN H
+N Denim jeans are often given a worn look before they are sold.
+N One way to do this is to blast the cloth with fine sand.
+N Workers who breathe in the dust can develop silicosis, a disease of the lungs.
+N Turkey banned the practice in 2009.
+N Lasers can produce the same worn look without dust, but the machines are costly.
+Q The student wants to recommend an alternative to sandblasting while acknowledging a drawback of that alternative. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Though the machines are costly, lasers should be used in place of sand, since they give jeans the same worn look without the dust that can cause silicosis.
+- Because sandblasting can cause silicosis in workers who breathe in the dust, other countries should ban the practice, as Turkey did in 2009. || Đề nghị cấm chứ không nêu cách thay thế.
+- Lasers, which produce no dust, can give jeans the same worn look that is produced by blasting the cloth with fine sand. || Có cách thay thế nhưng thiếu nhược điểm.
+- Though sandblasting gives jeans the worn look that buyers want, it produces a dust that can cause a disease of the lungs. || Nhược điểm của phun cát, không phải của cách thay thế.
+E Hai yêu cầu: khuyên dùng laser VÀ thừa nhận máy đắt.
+#SYN X
+N Linguist Paulo Verás recorded 40 people in a fishing town in 1985.
+N The older people used an old word for "net," and the younger people used a new one.
+N Verás concluded that the old word would soon disappear.
+N In 2015, a second linguist recorded the same people again.
+N Those who had used the new word in 1985 now mostly used the old one.
+N The second linguist concluded that people in the town take up the old word as they grow older.
+Q The student wants to explain how the second study called the conclusion of the first into question. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Verás took a difference between old and young for a sign that a word was dying, but when the same people were recorded thirty years later, those who had once used the new word had mostly taken up the old one.
+- Verás concluded in 1985 that the old word for "net" would soon disappear, but a second linguist, who recorded people in the same town in 2015, came to a different conclusion. || Nói có bất đồng nhưng không cho biết bằng chứng nào làm lung lay kết luận đầu.
+- In 1985, the older people in a fishing town used an old word for "net" and the younger people used a new one, and thirty years later both words were still in use. || Không nói chính những người trẻ đã đổi sang từ cũ, là mấu chốt.
+- A second linguist recorded the 40 people whom Verás had recorded in 1985 and found that the older people in the town still used the old word for "net." || Điều này hợp với cả hai kết luận.
+E Mấu chốt: khác biệt theo tuổi năm 1985 bị hiểu là từ đang chết; cùng những người ấy, 30 năm sau, đã chuyển sang từ cũ.

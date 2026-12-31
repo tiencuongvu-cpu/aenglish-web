@@ -6,25 +6,25 @@ P The violinist's recording of the sonata has been faulted for its rough edges, 
 - incoherent || Rời rạc: máy thì không rời rạc.
 E Không rủi ro thì như máy: vô hồn, khô cứng, sterile.
 #WIC H
-P The senator's biographers agree on little, but none disputes that her influence was ______ to her office. She never led a committee and seldom spoke in debate, yet presidents of both parties telephoned her before they telephoned their own advisers.
+P The senator's biographers agree on little, but none disputes that her influence was ______ to her office. She never led a committee and seldom spoke in debate, yet presidents of both parties telephoned her before they telephoned their own advisers. One of them, asked late in life whose advice he had missed most after leaving office, gave her name before the question was finished.
 + disproportionate
 - indebted || Mang ơn: ảnh hưởng của bà không nhờ chức vụ.
 - detrimental || Có hại: không có dấu hiệu.
 - equivalent || Tương đương: ngược với ví dụ.
 E Chức nhỏ mà ảnh hưởng lớn: không tương xứng, disproportionate to.
 #WIC H
-P Textbooks often present the experiment as a sudden triumph. The laboratory's accounts tell a more ______ story, in which eleven years of broken glass, borrowed money, and results that would not repeat themselves precede the famous afternoon.
+P Textbooks often present the experiment as a sudden triumph. The laboratory's accounts tell a more ______ story, in which eleven years of broken glass, borrowed money, and results that would not repeat themselves precede the famous afternoon. Not one of the photographs that now accompany the story was taken before the twelfth year.
 + halting
 - jubilant || Hân hoan: gần nghĩa với triumph, trong khi cần khác.
 - implausible || Khó tin: sổ sách đáng tin hơn sách giáo khoa.
 - succinct || Ngắn gọn: mười một năm chi tiết thì không ngắn.
 E Mười một năm trục trặc: câu chuyện chật vật, ngắc ngứ, halting.
 #WIC H
-P To translate a joke is nearly always to ______ it. The translator who explains the pun has killed it, and the one who replaces it with another has told a different joke, though perhaps a good one.
+P A theater company that took a comedy on tour through nine countries kept a record of the lines at which each audience laughed. The best line in the original appears nowhere on the list. To translate a joke is nearly always to ______ it. The translator who explains the pun has killed it, and the one who replaces it with another has told a different joke, though perhaps a good one.
 + forfeit
 - prolong || Kéo dài: không phải hậu quả được nêu ở cả hai trường hợp.
 - enhance || Làm hay hơn: ngược.
-- plagiarize || Đạo văn: dịch không phải đạo.
+- belabor || Nói dài dòng: chỉ đúng với người giải thích trò chơi chữ, không đúng với người thay bằng truyện khác.
 E Cả hai cách đều mất câu đùa gốc: forfeit = đánh mất.
 #WIC X
 P That the two physicists reached the same result in the same month has struck many as an extraordinary coincidence. It was nothing of the kind. Both had read the same three papers, both had access to the new instruments, and the problem had by then been so narrowed by others that its solution was all but ______.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - The residents disagreed with visitors about whether the new settlement resembled the capital that had been lost. || Khách thấy khó hiểu tên đường, không tranh luận về sự giống nhau.
 E Câu cuối: tên đường là cách "finding one another": giữ mối liên hệ giữa người với người.
 #COT H
-P Literary scholar Deborah Lin argues that the poet's use of dashes was a deliberate system, in which dashes of different lengths marked pauses of different lengths, and not, as early editors believed, a habit of careless handwriting.
+P The poet's manuscripts are crowded with dashes, some hardly longer than a dot and others running halfway to the margin. The first editors of the poems replaced them all with ordinary punctuation. Literary scholar Deborah Lin argues that the poet's use of dashes was a deliberate system, in which dashes of different lengths marked pauses of different lengths, and not, as early editors believed, a habit of careless handwriting.
 Q Which finding, if true, would most directly support Lin's argument?
 + In clean copies that the poet made of a poem years apart, dashes of the same lengths appear in the same places.
 - In letters to friends, the poet used dashes almost as often as she did in poems and seldom used any other mark. || Dùng nhiều trong thư có thể chỉ là thói quen.
@@ -117,76 +117,76 @@ P Theorists have long asked why peacocks bear tails that make them slower and mo
 - produce sons whose tails were as long as their fathers'. || Không phải hệ quả của lập luận.
 - choose mates that were less visible to tigers than others. || Không phải điều con mái đang làm theo thuyết này.
 E Đuôi dài có ích cho con mái chỉ vì nó TỐN KÉM nên báo đúng sức khỏe. Hết tốn kém thì hết thông tin, chọn đuôi dài chẳng được gì.
-#BOU M
-P Chemist Alice Ball was only twenty-three when she developed the first effective treatment for leprosy, but she died before she could publish her ______ credit went for years to the president of her college.
-+ results, and the
-- results and the || Hai mệnh đề độc lập nối bằng and cần dấu phẩy.
-- results, the || Comma splice.
-- results the || Hai câu dính liền.
-E Mệnh đề độc lập + , and + mệnh đề độc lập.
 #BOU H
-P The museum returned the bronze to Nigeria in 2022, a decision that its trustees had debated for ______ it then invited Nigerian curators to choose what would hang in the empty case.
-+ years;
-- years, || Hai mệnh đề độc lập nối bằng phẩy, thêm "then" không đủ.
-- years || Hai câu dính liền.
-- years: which || Cấu trúc which sai.
-E Mệnh đề độc lập thứ hai "it then invited": cần chấm phẩy.
+P Chemist Alice Ball was only twenty-three when she developed the first effective treatment for leprosy that could be injected. She died the next year, before she had published it, and the president of her college went on with the ______ her name appeared nowhere in his articles, and it was decades before the university acknowledged whose method it had been.
++ work;
+- work, || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
+- work || Hai câu dính liền.
+- work, however, || "However" không nối được hai mệnh đề độc lập bằng phẩy: vẫn là comma splice.
+E "The president... went on with the work" và "her name appeared nowhere in his articles" đều là câu đủ: chấm phẩy.
 #BOU H
-P The sentence that lawyers have quoted most often from the judge's ______ "We are not final because we are infallible"—was, according to her clerk, added at the last minute.
-+ opinion—
-- opinion, || Phần chèn đóng bằng gạch ngang, phải mở bằng gạch ngang.
-- opinion; || Chấm phẩy cắt chủ ngữ khỏi động từ was.
-- opinion: || Mở bằng hai chấm thì không đóng bằng gạch ngang giữa câu.
-E Cặp gạch ngang bao phần chèn là câu trích.
+P It is often said that the medieval guilds existed to protect their members from competition, and so, in part, they did. But the guild of the town's bakers, whose records run without a break from 1420 to ______ far more of its time to quarrels over the weight of loaves than to quarrels over who might bake them.
++ 1610, devoted
+- 1610 devoted || Mệnh đề "whose records run..." mở bằng phẩy phải đóng bằng phẩy.
+- 1610; devoted || Chấm phẩy cắt chủ ngữ "the guild" khỏi động từ "devoted".
+- 1610, devoted, || Phẩy sau "devoted" cắt động từ khỏi tân ngữ "far more of its time".
+E Xương câu: "the guild of the town's bakers devoted far more of its time". Mệnh đề whose ở giữa cần đúng hai dấu phẩy.
 #BOU H
-P Early accounts of the region are full of admiration for its fruit, which seemed to grow without human help. Few of the travelers who described the valley's "wild" ______ the trees had been planted, pruned, and grafted for a thousand years.
-+ orchards understood that
-- orchards understood, that || Không đặt phẩy trước mệnh đề that làm tân ngữ.
-- orchards, understood that || Phẩy cắt chủ ngữ khỏi động từ.
-- orchards understood: that || Hai chấm cắt động từ khỏi tân ngữ.
-E Chủ ngữ "Few of the travelers who described..." + understood that: không dấu câu.
+P Of all the sentences that Justice Robert Jackson wrote in his years on the Supreme Court, the one that lawyers quote most often is a joke. It comes from an opinion of 1953 on the limits of the Court's own power, and it concerns the justices ______ "We are not final because we are infallible," he wrote, "but we are infallible only because we are final."
++ themselves.
+- themselves, || Phần trích là câu độc lập có "he wrote" riêng; phẩy tạo comma splice.
+- themselves || Hai câu dính liền.
+- themselves, that || "That" không dẫn được lời trích trực tiếp kèm "he wrote".
+E "It concerns the justices themselves" là câu đủ, và câu trích tự có chủ ngữ, động từ và "he wrote": tách bằng dấu chấm.
+#BOU X
+P Early accounts of the region are full of admiration for its fruit, which seemed to the travelers to grow without labor in an open forest. They were mistaken about the labor. The trees had been planted, pruned, and even ______ the evidence is in the genes of their descendants—by people whose villages the travelers had passed without recognizing them as such.
++ bred—
+- bred, || Phần chêm đóng bằng gạch ngang phải mở bằng gạch ngang.
+- bred: || Hai chấm không ghép cặp được với gạch ngang phía sau.
+- bred || Thiếu dấu mở phần chêm.
+E Phần chêm "the evidence is in the genes of their descendants" đóng bằng gạch ngang trước "by people", nên phải mở cũng bằng gạch ngang. Bỏ nó đi: "even bred by people".
 #FSS H
-P The council's decision to close the two smallest schools, which was announced without warning and which parents have since challenged in court, ______ families in every part of the district.
-+ has angered
-- have angered || Chủ ngữ là decision (số ít).
-- angering || Câu thiếu động từ chính.
-- are angering || Số nhiều.
-E Bỏ hai mệnh đề which: "The council's decision... has angered".
+P The council announced in June, without warning and by means of a notice on its website, that the two smallest schools in the valley would close. What angered the parents, many of whom had attended the schools themselves, ______ the closing, which they had long expected, so much as the manner in which they had been told.
++ was not
+- were not || Chủ ngữ là mệnh đề "What angered the parents", số ít; "parents" và "schools" là mồi nhử.
+- not being || Không phải động từ chính, câu bị cụt.
+- have not been || Số nhiều, và thì không hợp với "angered".
+E "What angered the parents was not X so much as Y": mệnh đề what làm chủ ngữ, động từ số ít.
 #FSS H
-P The evening had been noisy, and no one had paid much attention to the walls. Only after the last guests had gone ______ that the portrait over the fireplace was missing.
-+ did the owner notice
-- the owner noticed || "Only after..." đứng đầu câu đòi đảo ngữ.
-- the owner did notice || Chưa đảo trợ động từ lên trước chủ ngữ.
-- noticed the owner || Đảo sai: cần trợ động từ did.
-E Only after + mệnh đề ở đầu: đảo ngữ did + chủ ngữ + động từ.
-#FSS H
-P Ancient writers did not always separate what had happened from what ought to have been said. The same freedom can be found in many histories written before the modern age. Less a historian than a storyteller, ______
-+ Livy gave his Roman heroes speeches that no one could have recorded.
-- Livy's Roman heroes were given speeches that no one could have recorded. || Chủ ngữ là heroes, không phải Livy.
-- speeches that no one could have recorded were given by Livy to his heroes. || Chủ ngữ là speeches.
-- the speeches of Livy's Roman heroes could not have been recorded by anyone. || Chủ ngữ là speeches.
-E "Less a historian than a storyteller" tả Livy, nên Livy đứng ngay sau dấu phẩy.
+P The evening had been noisy, and no one had paid much attention to the walls. Only after the last of the guests had gone, and the lamps had been turned up so that the glasses could be collected, ______ that the smallest of the paintings was missing.
++ did the host notice
+- the host noticed || "Only after..." đứng đầu câu bắt buộc đảo trợ động từ lên trước chủ ngữ.
+- the host did notice || Có "did" nhưng chưa đảo.
+- noticed the host || Không đảo động từ thường; phải dùng trợ động từ "did".
+E "Only after + mệnh đề, DID + chủ ngữ + động từ". Phép đảo nằm ở mệnh đề CHÍNH, không ở mệnh đề after.
+#FSS X
+P Ancient writers did not always separate what had happened from what ought to have been said. The historian Thucydides admits as much: unable to recall the exact words of the speeches that he had heard, he made each speaker say what the situation, in his opinion, ______ and he left later readers to wonder which sentences belonged to the statesman and which to the author.
++ demanded,
+- demanded || Cần phẩy trước "and" vì nó nối hai mệnh đề độc lập (he made..., and he left...).
+- demanding, || "What the situation ___" thiếu động từ chia.
+- to demand, || Cũng không phải động từ chia cho chủ ngữ "the situation".
+E Cần động từ chia thì quá khứ cho "the situation", rồi phẩy trước "and he left" vì sau đó là mệnh đề độc lập mới.
 #TRA H
-P Reviewers often say that the actor disappears into his roles. The compliment is meant to be the highest that an actor can receive. ______ there is something odd about praising an artist for leaving no trace of himself.
-+ And yet
-- Hence || Lời khen cao nhất không dẫn tới sự kỳ lạ.
-- In other words, || Câu sau nghi ngờ, không diễn đạt lại.
-- For example, || Không phải ví dụ.
-E Lời khen lớn, vậy mà có gì đó lạ: And yet.
+P Reviewers often say that the actor disappears into his roles. The compliment is meant to be high, but it describes only half of what he does. The voice changes, the walk changes, and for an hour one forgets whom one is watching. ______ at some moment of no obvious importance, he lets one see the actor deciding, and the performance becomes something better than a disguise.
++ Then,
+- Therefore, || Khoảnh khắc đó không phải hệ quả của việc quên người diễn.
+- In short, || Câu cuối thêm nửa còn lại, không tóm tắt nửa đầu.
+- To begin with, || Đây là bước sau, không phải bước đầu.
+E Trình tự trong buổi diễn: suốt một giờ ta quên, RỒI đến một khoảnh khắc ông để lộ. Then vừa chỉ thời gian vừa đánh dấu bước ngoặt.
 #TRA H
-P The island's lizards were once thought to be a single species, since all of them look alike. Genetic tests have divided them into five, some of which parted ways three million years ago. Resemblance, ______ is a poor guide to relationship.
-+ evidently,
-- by contrast, || Câu sau rút ra bài học từ câu trước, không đối lập.
-- for instance, || Đây là kết luận chung, không phải ví dụ.
-- nonetheless, || Kết luận thuận theo bằng chứng.
-E Từ bằng chứng rút kết luận: rõ ràng là giống nhau chưa chắc họ hàng.
-#TRA H
-P The town voted against the new bridge in 1965 and again in 1971. Each time, opponents warned that it would bring traffic, noise, and strangers. The bridge was finally built in 1980. The traffic came, and so did the noise. The strangers, ______ turned out to be mostly the townspeople's own children, coming home for the weekend.
-+ though,
-- therefore, || Không phải hệ quả của tiếng ồn.
-- in addition, || "Strangers" không phải mục thêm; câu chuyển sang bàn riêng về họ.
-- similarly, || Khác với hai điều kia: điều này không đúng như lời cảnh báo.
-E Lời cảnh báo về traffic và noise đều đúng, nhưng "strangers" hoá ra lại là con em trong thị trấn: hai vế trái ngược nên cần though.
+P The island's lizards were once thought to be a single species, since all of them look alike and all of them live in the same kind of tree. Genetic tests have divided them into four, which last shared an ancestor some five million years ago. That they have remained so similar in appearance for so long is the real puzzle. ______ it is their sameness, and not their variety, that now needs explaining.
++ In other words,
+- By contrast, || Hai câu cuối cùng ý, không đối lập.
+- Nevertheless, || Không có gì bị đi ngược: câu cuối nói lại câu trước.
+- Similarly, || Không so sánh với một trường hợp khác.
+E "Similar for so long is the real puzzle" bằng "their sameness needs explaining": nói lại cùng một ý, In other words.
+#TRA X
+P The town voted against the new bridge in 1965 and again in 1971. Each time, opponents warned that it would bring traffic, noise, and strangers. It was built at last in 1980, by order of the state. Traffic, noise, and strangers duly arrived. So did a hospital, a college, and most of the grandchildren of those who had voted no. The opponents, ______ had been right in every particular and wrong about the whole.
++ in short,
+- by comparison, || Không so họ với nhóm nào khác.
+- in addition, || Câu cuối tổng kết, không thêm một sự việc mới.
+- similarly, || Câu cuối đánh giá chung về phe phản đối, không nêu một trường hợp giống họ.
+E Câu cuối gói cả hai danh sách: đúng từng chi tiết (ồn, xe, người lạ), sai về toàn cục (bệnh viện, trường). In short.
 #SYN H
 N The Wari culture flourished in Peru before the Inca.
 N Archaeologists excavated a Wari brewery at a site called Cerro Baúl.

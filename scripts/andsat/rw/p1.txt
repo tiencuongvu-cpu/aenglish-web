@@ -88,14 +88,15 @@ Q Based on the texts, what would the author of Text 2 most likely say about the 
 - They show that traveling to work makes employees more productive. || Không ai kết luận vậy.
 E Text 2 mở đầu: điều người lao động BÁO CÁO không phải lúc nào cũng là điều họ LÀM RA.
 #CTC H
-P1 Bird populations on small islands lose species over time because small areas simply cannot support many individuals, and small populations are easily wiped out by chance events such as storms.
-P2 When Rhea Stanton surveyed forty islands, she found that small islands close to the mainland kept nearly as many bird species as islands ten times their size. New birds, she suggests, arrive often enough to replace those that are lost.
+P1 Bird populations on small islands lose species over time because small areas simply cannot support many individuals, and small populations are easily wiped out by chance events such as storms. The smaller the island, ecologists have concluded, the fewer species it will keep in the end, however many it begins with.
+P2 When Rhea Stanton surveyed forty islands, she found that small islands close to the mainland kept nearly as many bird species as islands ten times their size. New birds, she suggests, arrive often enough to replace those that are lost. The poorest of the forty islands was not the smallest but the most remote.
 Q Based on the texts, how would Stanton (Text 2) most likely characterize the account in Text 1?
 + It overlooks the role that distance from the mainland plays in maintaining species.
 - It exaggerates the damage that storms do to birds on large islands. || Text 1 nói về đảo nhỏ, Text 2 không bàn về bão.
 - It correctly predicts what she observed on islands close to the mainland. || Đảo nhỏ gần bờ giữ được nhiều loài, trái dự đoán.
 - It confuses the number of individual birds with the number of species. || Text 2 không nêu lỗi này.
 E Text 1 chỉ xét DIỆN TÍCH. Text 2 cho thấy KHOẢNG CÁCH tới đất liền bù được, vì chim mới liên tục bay tới.
+K Tìm biến số mà Text 2 thêm vào. Text 1 chỉ có diện tích; Text 2 nhắc khoảng cách ba lần.
 #CID E
 P Many people believe that camels store water in their humps. In fact, a camel's hump is made mostly of fat, which the animal uses for energy when food is hard to find. Camels survive without water for long periods for other reasons: they lose very little moisture in their breath, and they can drink more than one hundred liters at a time.
 Q According to the text, what is the main function of a camel's hump?
@@ -113,13 +114,14 @@ Q Based on the text, Mrs. Dao is best described as
 - generous at first but increasingly unfriendly. || Không có sự thay đổi theo thời gian.
 E Kỷ luật (sáu giờ, sai năm phút là hết) + bát canh mỗi tối mà bà chối: nghiêm bên ngoài, tốt bên trong.
 #CID H
-P Archivists speak of "silences" in historical records: the farm workers who appear only as numbers in an account book, the servants named only when they were dismissed. Historian Celia Marsh argues that such silences are themselves a kind of evidence. To notice that a household listed the names of its horses but not of its cooks is to learn something about that household which no letter would have stated.
+P Archivists speak of "silences" in historical records: the farm workers who appear only as numbers in an account book, the servants named only when they were dismissed. The usual response is to regret such gaps and to look elsewhere. Historian Celia Marsh argues that such silences are themselves a kind of evidence. To notice that a household listed the names of its horses but not of its cooks is to learn something about that household which no letter would have stated.
 Q Which choice best states the main idea of the text?
 + What historical records leave out can reveal the attitudes of those who made them.
 - Historians who study workers and servants should rely on account books more than on personal letters. || Marsh không so độ tin cậy của hai loại tài liệu.
 - Missing records make it impossible to study the lives of workers and servants. || Trái: Marsh nói sự vắng mặt cũng là bằng chứng.
-- Wealthy households usually kept better records of animals than of land. || Chi tiết con ngựa bị bóp méo.
+- Historians should look elsewhere when a household's records say little about its workers. || Đó là "the usual response"; Marsh đề nghị ngược lại.
 E "Silences are themselves a kind of evidence"; ví dụ ghi tên ngựa mà không ghi tên người nấu bếp cho biết thái độ của gia đình.
+K Tách ý người khác ("the usual response") khỏi ý của Marsh ("argues that"). Ý chính là của Marsh; con ngựa chỉ là ví dụ.
 #COT E
 P Marigolds give off a strong smell, and gardeners in many countries plant them among their vegetables. Some do so only for the color. Gardener Lila Brandt believes that planting marigolds near tomato plants protects the tomatoes from insects. She has decided to test her idea during the coming summer.
 Q Which finding, if true, would most directly support Brandt's belief?
@@ -179,13 +181,14 @@ R Brisco|9|7
 R Corvin|15|12
 R Delmar|22|13
 R Estes|8|14
-P Many cities hope to persuade people to leave their cars at home. A planner claims that building protected bike lanes is the only way for a city to achieve a high share of trips by bicycle. A critic says that data from the five cities in the table weaken this claim.
+P Many cities hope to persuade people to leave their cars at home. A planner claims that building protected bike lanes is the only way for a city to achieve a high share of trips by bicycle. Drivers, she argues, will not become cyclists as long as they fear the traffic. A critic says that data from the five cities in the table weaken this claim.
 Q Which choice best describes data from the table that weaken the planner's claim?
 + Estes had the highest share of trips by bicycle despite having fewer kilometers of protected lanes per 100,000 residents than three of the other cities.
 - Delmar had the most kilometers of protected lanes per 100,000 residents and a higher share of trips by bicycle than Corvin did. || Phù hợp với luận điểm.
 - Aldea had the fewest kilometers of protected lanes per 100,000 residents and the lowest share of trips by bicycle. || Phù hợp với luận điểm.
 - Corvin and Delmar had similar shares of trips by bicycle, although Delmar had more kilometers of protected lanes per 100,000 residents. || Cho thấy hiệu quả giảm dần, chưa bác được "only way".
 E "The only way" bị bác bởi một thành phố đạt tỉ lệ cao mà có ÍT làn đường: Estes, 14% với 8 km.
+K "The only way" bị bác bởi một trường hợp: ít làn mà vẫn nhiều người đi xe đạp. Tìm đúng một thành phố như vậy.
 #INF E
 P Sea turtles return to lay eggs on the beach where they themselves hatched. A hotel recently built a wall across one such beach. Biologists worry that turtles hatched there years ago will ______
 + come back and find no place to lay their eggs.
@@ -201,12 +204,13 @@ P Ancient builders in one region used a type of concrete that grows stronger in 
 - question whether ancient builders used concrete near the sea. || Bài đã khẳng định điều đó.
 E Bê tông cổ bền hơn trong nước biển + cần tường chắn biển → học công thức cổ.
 #INF H
-P Two manuscripts of the same poem survive. In Manuscript A, line 40 makes perfect sense; in Manuscript B, the same line contains a word so strange that it seems to be an error. Scholars who study copying have found that scribes often replaced puzzling words with familiar ones but very seldom did the reverse. When the two versions of line 40 are compared, therefore, it is likely that ______
+P Two manuscripts of the same poem survive. In Manuscript A, line 40 makes perfect sense; in Manuscript B, the same line contains a word so strange that it seems to be an error. For two centuries, editors accordingly printed the version in A and mentioned B only in a note. Scholars who study copying have found that scribes often replaced puzzling words with familiar ones but very seldom did the reverse. When the two versions of line 40 are compared, therefore, it is likely that ______
 + Manuscript B preserves what the poet originally wrote.
 - Manuscript A was copied by a more careful scribe. || Ngược: A có thể là bản bị "sửa" cho dễ hiểu.
 - the poet revised the line after Manuscript B was made. || Không có thông tin về việc nhà thơ sửa.
 - neither manuscript was copied from an older version. || Không suy ra được.
 E Người chép hay đổi từ LẠ thành từ QUEN, hiếm khi ngược lại. Từ lạ ở B nhiều khả năng là bản gốc.
+K Quy luật: người chép đổi LẠ thành QUEN. Vậy thấy một bản quen, một bản lạ, bản nào có thể sinh ra bản kia?
 #BOU E
 P The soil behind the house is dark and rich, and it holds water well. We planted tomatoes in ______ by July the vines were taller than the fence. Our neighbors asked us for the seeds.
 + April;
@@ -346,9 +350,11 @@ N Floating solar panels are installed on lakes and reservoirs.
 N Water keeps floating panels cooler than panels on land.
 N In one study, floating panels produced 11% more electricity than similar panels on land.
 N Floating panels also reduce evaporation from the water beneath them.
+N Floating panels usually cost more to install than panels on land do.
 Q The student wants to explain why floating panels can outperform panels on land. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Because water keeps floating panels cooler and heat makes panels less efficient, they can generate more electricity than similar panels on land.
 - In one study, floating solar panels installed on water produced 11% more electricity than similar panels that were installed on land. || Nêu kết quả, không nêu lý do.
 - Floating solar panels, which are installed on lakes and reservoirs, both generate electricity and reduce evaporation from the water. || Lợi ích khác, không giải thích hiệu suất.
-- Solar panels can be installed either on land or on lakes and reservoirs, but in both places they lose efficiency when hot. || Không giải thích vì sao trên nước tốt hơn.
+- Floating panels, which stay cooler than similar panels on land do, also reduce evaporation from the water beneath them. || Có "mát hơn" nhưng không nối với lượng điện.
 E "Explain WHY": cần chuỗi nhân quả: nước làm mát → nóng làm giảm hiệu suất → nên trên nước hiệu quả hơn.
+K "Explain why" cần chuỗi đủ: mát hơn, nóng làm giảm hiệu suất, nên nhiều điện hơn. Thiếu một mắt là chưa giải thích.

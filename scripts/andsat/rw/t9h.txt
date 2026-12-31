@@ -6,28 +6,28 @@ P The conductor's instructions to the cellos were ______ to the point of comedy.
 - repetitive || Lặp lại: mỗi lời dặn là một việc khác nhau.
 E Dặn tới nhịp nào, bao nhiêu inch, chờ bao lâu: chính xác tới mức buồn cười, precise.
 #WIC H
-P Geneticists had hoped that a single gene would explain the trait. What they found was a great many genes, each with an influence so slight as to be almost ______, which together accounted for no more than half of the variation observed.
+P For most of a decade, laboratories on three continents competed to find the cause of the inherited condition, and more than one announced too early that it had won. Geneticists had hoped that a single gene would explain the trait. What they found was a great many genes, each with an influence so slight as to be almost ______, which together accounted for no more than half of the variation observed.
 + negligible
 - inheritable || Di truyền được: gen nào cũng vậy, không diễn tả sự nhỏ bé.
 - decisive || Quyết định: ngược với "so slight".
-- reversible || Đảo ngược được: không liên quan.
+- inexplicable || Không giải thích được: đoạn đo ĐỘ LỚN của ảnh hưởng ("so slight"), không nói tới chuyện có hiểu được hay không.
 E "So slight as to be almost": nhỏ tới mức gần như không đáng kể, negligible.
 #WIC H
-P The novelist's portrait of village life has been called affectionate, and so it is, but affection has not made her ______. She knows which of the kindly old men cheated his brother, and she tells us the sum.
+P The novelist's portrait of village life has been called affectionate, and so it is, but affection has not made her ______. She knows which of the kindly old men cheated his brother, and she tells us the sum. She knows, too, which of the village's celebrated friendships were founded on a debt, and in every case she has kept the receipt.
 + credulous
 - observant || Tinh ý: bà CÓ tinh ý, nên "has not made her observant" sai.
 - unforgiving || Không khoan dung: câu sau cho thấy bà biết sự thật, nhưng ý cần là "không bị lừa".
-- prolific || Viết nhiều: không liên quan.
+- sardonic || Mỉa mai cay độc: tình cảm quý mến vốn không làm ai cay độc, nên "has not made her" vô nghĩa.
 E Yêu mến nhưng không cả tin: bà biết rõ ai lừa ai, credulous = nhẹ dạ.
 #WIC H
-P The two theories make identical predictions for every experiment that has so far been performed. Choosing between them is therefore, for the present, a matter of taste, though a satellite to be launched next year may at last make the question ______.
+P Both theories explain why the universe is expanding, and each has distinguished defenders who regard the other as needlessly complicated. The two theories make identical predictions for every experiment that has so far been performed. Choosing between them is therefore, for the present, a matter of taste, though a satellite to be launched next year may at last make the question ______.
 + empirical
 - aesthetic || Thẩm mỹ: đó là tình trạng hiện nay ("a matter of taste").
 - academic || Chỉ có tính lý thuyết: ngược với việc sắp kiểm chứng được.
 - irrelevant || Không liên quan: vệ tinh giúp trả lời, không làm câu hỏi mất nghĩa.
 E Từ "vấn đề khẩu vị" sang chỗ kiểm chứng được bằng dữ liệu: empirical = thực nghiệm.
 #WIC X
-P The historian does not excuse the emperor's cruelty, but neither does she ______ it. She records the burnings in the same even tone in which she records the harvests, and she leaves the reader to discover, with a start, that the tone is itself an accusation.
+P Readers of the new history have complained that its author is too calm about her subject, a ruler who burned eleven towns. The historian does not excuse the emperor's cruelty, but neither does she ______ it. She records the burnings in the same even tone in which she records the harvests, and she leaves the reader to discover, with a start, that the tone is itself an accusation.
 + belabor
 - anticipate || Đoán trước: sử gia ghi lại chuyện đã qua, không dự báo.
 - corroborate || Chứng thực: bà có ghi lại, và ý này không khớp với "even tone".
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Aymara speakers have adopted a way of speaking about time that is now found in many of the languages of the Andes. || Không nói lan sang ngôn ngữ khác.
 E Cái đã biết thì nhìn thấy được, nên ở trước mặt: logic nối hiểu biết với thị giác.
 #COT H
-P Economist Tomasz Zielinski argues that a town's farmers' market lowered prices in nearby supermarkets, not by drawing customers away but by letting shoppers see what vegetables could cost.
+P When a farmers' market opened beside a town's railway station, prices in the two nearest supermarkets fell within a month. Most observers assumed that the supermarkets had lost customers and were trying to win them back. Economist Tomasz Zielinski argues instead that the market lowered prices, not by drawing customers away but by letting shoppers see what vegetables could cost.
 Q Which finding, if true, would most directly support Zielinski's argument?
 + Supermarkets near the market lowered the prices of the vegetables sold there, though the number of their customers did not change.
 - Supermarkets near the market lost customers on the days when it was open and lowered the prices of nearly everything they sold. || Mất khách là cơ chế mà ông BÁC BỎ.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Zielinski's argument?
 - Supermarkets in towns without a market charged more for vegetables than the market did but less than they charged for fruit. || Không cho thấy tác động lên siêu thị gần chợ.
 E Hai điều: giá giảm ở đúng các món chợ bán (khách biết giá), và khách KHÔNG giảm.
 #COT X
-P Musicologist Clara Venn holds that audiences in the 1820s applauded between the movements of a symphony, and even during them, as a mark of close attention, and that the silence of modern audiences reflects not greater attention but greater formality.
+P Modern concertgoers sit in silence until a symphony is over, and many suppose that the noisier audiences of the past were simply paying less attention to the music. Musicologist Clara Venn holds that audiences in the 1820s applauded between the movements of a symphony, and even during them, as a mark of close attention, and that the silence of modern audiences reflects not greater attention but greater formality.
 Q Which finding, if true, would most strongly support Venn's view of audiences in the 1820s?
 + Letters written after concerts report applause at particular modulations and solos and describe those passages in detail.
 - Reviews from the period complain that audiences talked with their neighbors and walked about while the music was being played. || Cho thấy họ KHÔNG chú ý.
@@ -116,76 +116,76 @@ P Critics who date the painting to 1510 point to its costumes, which were fashio
 - that the family's papers give the wrong year for her death. || Giả thiết này không cho phép kết luận giấy tờ sai.
 - what was fashionable in the year in which it was painted. || Đây là giả định cũ mà đoạn văn đang bác bỏ.
 E Tranh vẽ người đã mất theo bản vẽ cũ: trang phục thuộc về thời của BẢN VẼ, không phải của bức tranh.
-#BOU M
-P Inside the pyramid, robots have photographed a narrow shaft that ends at a small stone door with two copper ______ what lies behind it, no one yet knows.
-+ pins;
-- pins, || Comma splice.
-- pins || Hai câu dính liền.
-- pins, and, || Dấu phẩy sau and thừa.
-E Hai mệnh đề độc lập ("no one yet knows what lies behind it" đảo tân ngữ): chấm phẩy.
 #BOU H
-P The composer left instructions that the last page of the score, on which he had written only a single ______ be played as slowly as the performers could bear.
-+ chord,
-- chord || Mệnh đề "on which..." cần phẩy đóng.
-- chord; || Chấm phẩy cắt chủ ngữ khỏi động từ be played.
-- chord— || Mở bằng phẩy thì phải đóng bằng phẩy, không phải gạch ngang.
-E Mệnh đề chèn "on which... chord" nằm giữa hai dấu phẩy.
+P When the choir's director retired after forty years, the singers asked which of the hundreds of works that they had performed together she had loved ______ She answered that she had loved whichever one they happened to be rehearsing on a wet Tuesday in February, when no audience was near and nothing depended on it.
++ most.
+- most? || Câu hỏi GIÁN TIẾP ("asked which... she had loved") kết thúc bằng dấu chấm, không phải dấu hỏi.
+- most, || Hai câu độc lập nối bằng phẩy: comma splice.
+- most || Hai câu dính liền, không có dấu.
+E "The singers asked which of the works... she had loved most" là câu kể có câu hỏi gián tiếp: giữ trật tự từ câu kể và dùng dấu chấm.
 #BOU H
-P Not until the scaffolding came down did anyone ______ the stonemasons had carved their own faces among the saints. The discovery delighted the bishop and embarrassed the historians, who had been describing the figures as apostles for years.
-+ notice that
-- notice, that || Không đặt phẩy trước mệnh đề that làm tân ngữ.
-- notice: that || Hai chấm cắt động từ khỏi tân ngữ.
-- notice that, || Dấu phẩy sau that thừa.
-E Notice + that + mệnh đề: không có dấu câu.
+P Anthropologists who live among the people whom they study face a difficulty that no training can remove: the longer they stay, the more they understand and the less they notice. What seemed remarkable in the first ______ hardly worth writing down by the end of the first year, which is why many of them treasure their earliest and most ignorant notes.
++ week seems
+- week, seems || Phẩy tách chủ ngữ "What seemed remarkable in the first week" khỏi động từ "seems".
+- week; seems || Chấm phẩy cũng cắt chủ ngữ khỏi động từ.
+- week—seems || Gạch ngang cắt chủ ngữ khỏi động từ.
+E Cả mệnh đề "What seemed remarkable in the first week" là CHỦ NGỮ của "seems". Không đặt dấu giữa chủ ngữ và động từ.
+#BOU X
+P The archive holds three versions of the treaty. The first, in Latin, was signed; the second, in French, was read aloud to the crowd; and the third, in the language of the people whose land it ______ in a clerk's drawer, where it was discovered, still folded, more than a century after the fields had been fenced.
++ concerned, was left
+- concerned was left || Cụm chêm "in the language... concerned" mở bằng phẩy phải đóng bằng phẩy.
+- concerned; was left || Chấm phẩy cắt chủ ngữ "the third" khỏi động từ "was left".
+- concerned, was left, || Phẩy đầu đúng, nhưng phẩy sau "left" cắt động từ khỏi cụm nơi chốn cần thiết "in a clerk's drawer".
+E So với hai vế trước: "The first, in Latin, was signed; the second, in French, was read". Vế ba cũng vậy: "the third, in the language..., was left in a drawer".
 #BOU H
-P The economist offered an unwelcome ______ the shortage had been caused not by the drought but by the price controls that were meant to relieve it. The officials who had set the prices did not thank her.
-+ conclusion:
-- conclusion, || Comma splice.
-- conclusion || Hai câu dính liền.
-- conclusion; that || Mệnh đề that không đứng độc lập sau chấm phẩy.
-E Câu trọn nghĩa + hai chấm + nội dung kết luận.
+P Visitors to the observatory are sometimes disappointed to learn that its astronomers seldom look through the telescope. The work is done by detectors and computers, and the results arrive as columns of figures. The director, however, keeps one old instrument on the roof for a single ______ to remind her staff, once a month and in any weather, that the figures are about something.
++ purpose:
+- purpose; || Sau chấm phẩy phải là mệnh đề độc lập; "to remind her staff..." chỉ là cụm động từ nguyên mẫu.
+- purpose. || Biến "to remind her staff..." thành câu cụt.
+- purpose, and || "And" không nối được "a single purpose" với "to remind".
+E Trước chỗ trống là câu đủ, sau đó nêu cụ thể mục đích ấy là gì: dấu hai chấm.
 #FSS H
-P The jury found the photographs, which the defense had asked it to disregard, more convincing than ______ of either witness. One juror said later that a picture, unlike a person, had no reason to lie.
-+ the testimony
-- testifying || So photographs (danh từ) với testifying: không song song và thiếu mạo từ.
-- they found the testimony || Jury được gọi là it; thêm mệnh đề làm hỏng so sánh.
-- what testified || Sai nghĩa và cấu trúc với "of either witness".
-E So sánh danh từ với danh từ: photographs ... than the testimony of either witness.
+P The biographer had access to eleven thousand letters, and she quotes from nearly a thousand of them. It is a measure of her tact that the number of letters that she read but judged too private to print, though it must have been considerable, ______ nowhere in the book except in one brief note, where a careful reader may find it.
++ is mentioned
+- are mentioned || Bị "letters" đánh lừa; chủ ngữ là "the number", số ít.
+- have been mentioned || Cũng số nhiều.
+- being mentioned || Không phải động từ chính, mệnh đề "that the number..." bị cụt.
+E "THE number of letters" luôn số ít ("A number of letters" mới số nhiều). Bỏ phần chen giữa: "the number is mentioned nowhere".
 #FSS H
-P Scattered across the floor of the workshop, as though the carpenter had only just stepped out, ______ chisels, curls of cedar, and a half-finished oar. Dust lay over all of them, for he had been gone for thirty years.
-+ lay
-- lies || Chủ ngữ là danh sách số nhiều đứng sau.
-- was lying || Số ít.
-- lying || Không phải động từ chia; câu thiếu động từ chính.
-E Câu đảo: "chisels, curls of cedar, and a half-finished oar lay scattered".
-#FSS H
-P The study's authors caution that their findings, although consistent with those of earlier trials, ______ interpreted as proof that the treatment is safe for children. They have asked for a larger trial.
-+ should not be
-- has not been || Số ít, trong khi findings là số nhiều, và sai nghĩa của lời dặn.
-- not being || Không phải động từ chia.
-- to not be || Câu thiếu động từ chính trong mệnh đề that.
-E Mệnh đề that cần động từ chia: "their findings should not be interpreted".
+P Few engineers of the period left so clear a record of their doubts as the designer of the harbor wall did. Convinced that the foundations were too shallow but unable to persuade the harbor's owners, ______ The wall gave way in the first winter, and the letters were read aloud in court.
++ he set down his objections in a series of letters and kept copies of them all.
+- his objections were set down in a series of letters, of which he kept copies. || "His objections" không thể tự "convinced".
+- a series of letters set down his objections, and he kept copies of them all. || "A series of letters" không thể tự "convinced".
+- there were a series of letters in which he set down his objections and which he copied. || "There" không phải người bị thuyết phục.
+E "Convinced... but unable to persuade" tả một NGƯỜI: chủ ngữ ngay sau dấu phẩy phải là "he".
+#FSS X
+P The rules of the old library, painted on a board beside the door, are strict about ink and silent about nearly everything else. Among the few that concern the reader's conduct is one requiring that anyone who finds an error in a book ______ it to the librarian in writing and on no account correct it.
++ report
+- reports || Sau "requiring that" dùng dạng nguyên mẫu (subjunctive), không chia ngôi thứ ba.
+- reported || Không phải thì quá khứ; vế song song là "correct".
+- will report || "Requiring that" không đi với "will".
+E Cấu trúc "require that someone DO something": report. Dấu hiệu xác nhận: vế song song "and on no account correct it" cũng là nguyên mẫu.
 #TRA H
-P Economists long treated the household as if it were a single person with a single purse. Studies of how families spend a windfall have undermined the assumption. Money given to mothers, ______ goes disproportionately to food and schooling, while the same sum given to fathers does not.
-+ for instance,
-- nevertheless, || Câu sau minh họa cho câu trước, không đối lập.
-- in contrast, || Sự tương phản nằm trong câu, không phải giữa hai câu.
-- consequently, || Đây là phát hiện của nghiên cứu, không phải hệ quả.
-E Tiền cho mẹ, tiền cho cha tiêu khác nhau: ví dụ cho thấy giả định sai.
+P Economists long treated the household as if it were a single person with a single purse. The convenience was obvious, and for many purposes the harm was slight. Then researchers began to ask who in the family received the money. In several countries, payments made to mothers were spent on children's food and clothing far more often than equal payments made to fathers. ______ the purse had more than one owner, and it mattered whose hand was in it.
++ Evidently,
+- Admittedly, || Mở đầu một điều phải nhượng bộ; ở đây là kết luận rút từ số liệu.
+- Instead, || Không có phương án bị thay thế ở câu ngay trước.
+- Subsequently, || Câu cuối không phải sự kiện xảy ra sau, mà là điều số liệu cho thấy.
+E Số liệu: tiền vào tay mẹ và tay cha được tiêu khác nhau. Câu cuối suy ra: Evidently (rõ ràng là).
 #TRA H
-P The poet burned most of her drafts and asked her executor to burn the rest. He did not. Readers have been grateful to him ever since. ______ one may wonder whether gratitude settles the matter, since the promise that he broke was not made to them.
+P The poet burned most of her drafts and asked her executor to burn the rest. He did not. Scholars have been grateful to him ever since, and it is hard to blame them, for the drafts show a great mind changing course again and again. ______ gratitude is not the same as justification, and those who cite the drafts might spare a footnote for the promise that was broken to preserve them.
 + Still,
-- Thus, || Lòng biết ơn không dẫn tới sự băn khoăn.
-- Similarly, || Hai ý trái chiều.
-- In short, || Không phải tóm tắt mà là nghi vấn mới.
-E Người đọc biết ơn, dù vậy vẫn có câu hỏi về lời hứa: Still.
-#TRA H
-P Under the old law, a widow could inherit her husband's shop but could not sign a contract to supply it. Some widows hired a man to sign for them. Others simply signed their husbands' names. ______ the shops stayed open, and the law's authors could go on believing that it was obeyed.
-+ Either way,
-- On the contrary, || Không bác bỏ câu trước.
-- By comparison, || Không so sánh.
-- To begin with, || Không phải ý đầu danh sách.
-E Hai cách lách luật, cùng một kết quả: Either way.
+- Accordingly, || Câu cuối không phải hệ quả của lòng biết ơn, mà đặt giới hạn cho nó.
+- In fact, || Sẽ nhấn mạnh thêm lý do biết ơn, trong khi câu cuối đặt giới hạn cho nó.
+- Moreover, || Câu cuối quay sang phía phê phán, không cộng thêm lý do để biết ơn.
+E Nhượng bộ ("hard to blame them") rồi quay lại điều đáng ngại: Still.
+#TRA X
+P Under the old law, a widow could inherit her husband's shop but could not sign a contract. Historians have sometimes concluded that such women owned businesses in name alone. The guild's own records suggest otherwise. Suppliers dealt with widows for decades, and when debts went unpaid it was the widows whom they pursued. ______ whatever the law declared a widow's signature to be worth, the merchants of the town had formed their own opinion.
++ Clearly,
+- Nevertheless, || Câu cuối cùng chiều với bằng chứng ngay trước; cái đối lập (luật) đã có "whatever" lo.
+- Previously, || Không nói về thời điểm sớm hơn.
+- Likewise, || Không so sánh hai trường hợp giống nhau.
+E Bẫy: "whatever the law declared" nghe đối lập nên dễ chọn Nevertheless. Nhưng quan hệ với câu TRƯỚC là kết luận từ bằng chứng: Clearly.
 #SYN H
 N In 1864, John Newlands noticed that chemical elements arranged by weight show similar properties at every eighth place.
 N His pattern broke down after the first few rows.

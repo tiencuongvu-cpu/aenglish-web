@@ -50,7 +50,7 @@ M $2ax - 5a = 14x - 20$
 E No solution means same x-terms, different constants. || Vô nghiệm: cùng hệ số của x, khác hằng số.
 M $2a = 14 \Rightarrow a = 7$
 > ch A x
-V Trap là đáp án bốn. Bốn làm cho hai constant bằng nhau, đúng cái mà mình không muốn.
+V Cái bẫy là đáp án bốn. Số bốn làm cho hai hằng số bằng nhau, đúng cái mà mình không muốn.
 M $-5(7) = -35 \ne -20$
 > ch C D x
 > ch B g

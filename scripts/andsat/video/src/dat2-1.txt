@@ -51,7 +51,7 @@ M $39 - 4 = 35$
 V Cây thật thấp hơn bốn, vậy là ba mươi lăm.
 
 ## What the slope means
-V Line này có slope hai phẩy bốn. Câu hỏi interpretation sẽ có một đáp án nói quá chắc chắn.
+V Đường thẳng này có slope là hai phẩy bốn. Mấy câu hỏi về ý nghĩa của nó sẽ có một đáp án nói quá chắc chắn.
 E On average, the height increases by about two point four centimeters per week. || Trung bình, chiều cao tăng khoảng 2.4 cm mỗi tuần.
 V Để ý chữ on average và about. Đáp án nào nói every plant grows exactly là sai.
 R A model describes a trend, not every plant. || Mô hình mô tả xu hướng, không mô tả từng cây.

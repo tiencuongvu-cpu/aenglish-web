@@ -8,7 +8,7 @@
 ## One idea: multiply
 N increase by 20% → **× 1.2**
 N decrease by 20% → **× 0.8**
-V Cả bài hôm nay chỉ có một ý. Mỗi lần percent change là một phép nhân.
+V Cả bài hôm nay chỉ có một ý. Mỗi lần tăng hay giảm phần trăm là một phép nhân.
 E An increase of twenty percent means multiply by one point two. || Tăng 20% là nhân với 1.2.
 E A decrease of twenty percent means multiply by zero point eight. || Giảm 20% là nhân với 0.8.
 ? Giá tăng 20%, sau đó giảm 20%. So với ban đầu thì sao?
@@ -62,7 +62,7 @@ X $x = 1.4(0.75z) = 1.05z$.
 X $1.05 = 1 + 0.05$, nên $p = 5$.
 K Chọn $z = 100$ thì mọi thứ thành số: $y = 75$, $x = 105$.
 
-E Let z be one hundred. || Cho z bằng 100.
+E Choose one hundred for z. || Cho z bằng 100.
 M $z = 100$
 M $y = 0.75 \times 100 = 75$
 V Less than hai mươi lăm phần trăm, còn bảy mươi lăm.

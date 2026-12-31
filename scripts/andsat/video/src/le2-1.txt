@@ -21,7 +21,7 @@ E For perpendicular lines, flip the slope and change the sign. || Vuông góc: n
 + $-\dfrac{2}{3}$ || Đúng: $-\frac{4}{6} = -\frac{2}{3}$.
 - $-\dfrac{3}{2}$ || Bạn lấy $-B/A$.
 
-V Âm bốn phần sáu, simplify thành âm hai phần ba.
+V Âm bốn phần sáu, rút gọn thành âm hai phần ba.
 
 ## Perpendicular, then intercept
 G x=-2..14 y=-3..9 lx=2 ly=2 alt=Hai_đường_thẳng_vuông_góc
@@ -36,7 +36,7 @@ E Here is line p. It is steep and rising. || Đây là đường p, dốc lên.
 > show a q
 V Line q perpendicular với p và đi qua điểm mười, một.
 > show i
-V Đề hỏi x-intercept, tức là chỗ q cắt trục x. Ở đó y bằng không.
+V Đề hỏi x-intercept, tức là điểm mà đường thẳng cắt trục x. Tại điểm đó, y bằng không.
 R At the x-intercept, y is zero. At the y-intercept, x is zero. || Cắt trục x thì y bằng 0. Cắt trục y thì x bằng 0.
 ?sat 1 H
 Q Line $p$ has equation $5x - 2y = 8$. Line $q$ is perpendicular to line $p$ and passes through the point $(10, 1)$. What is the x-coordinate of the x-intercept of line $q$?
@@ -77,7 +77,7 @@ X Đường thẳng đi qua $(6, 12)$: $12 = -\dfrac{1}{3}(6) + b$, nên $b = 14
 K Hai bước: dùng độ dốc để tìm $t$, rồi dùng một điểm để tìm $b$.
 
 M $\dfrac{t - 12}{4t - t} = -\dfrac{1}{3}$
-V Mẫu số là ba t. Cross multiply lên, ba t triệt tiêu rất gọn.
+V Mẫu số là ba nhân t. Bạn nhân chéo lên, ba t triệt tiêu rất gọn.
 M $t - 12 = -t$
 M $t = 6$
 > ch A y

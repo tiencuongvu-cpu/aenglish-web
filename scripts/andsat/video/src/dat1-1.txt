@@ -82,14 +82,14 @@ N **Median**: the 11th number → same
 V Median là số thứ mười một. Mình chỉ đổi số thứ hai mươi mốt, nên median đứng yên.
 > ch A x
 N **Standard deviation**: wider → up
-V Điểm xa nhất lại xa thêm, data trải rộng ra. Vậy standard deviation tăng.
+V Điểm xa nhất lại xa thêm, dữ liệu trải rộng ra. Vì vậy standard deviation cũng tăng.
 > ch C x
 > ch B g
 C Câu compare statistics: **xét từng measure một**, mỗi lần loại được một, hai đáp án.
 
 ## Recap in English
 N **1.** Mean? Think total.
-E One. See a mean? Think total. || Thấy trung bình thì nghĩ tới tổng.
+E One. When you see a mean, think of the total. || Thấy trung bình thì nghĩ tới tổng.
 N **2.** Outliers move the mean, not the median.
 E Two. Outliers move the mean, not the median. || Ngoại lai kéo trung bình, không kéo trung vị.
 N **3.** Standard deviation is spread.

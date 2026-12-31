@@ -1,0 +1,280 @@
+#WIC M
+P Divers had long claimed that the wreck was older than records suggested. Wood samples dated in 2019 ______ their claim, placing the ship nearly a century earlier than the harbor's logs do.
++ corroborated
+- contradicted || Mẫu gỗ cũng cho thấy tàu cổ hơn, tức là ủng hộ, không mâu thuẫn.
+- falsified || Falsify = chứng minh sai. Ngược chiều.
+- overlooked || Bỏ sót thì không thể "placing the ship earlier".
+E Cụm sau dấu phẩy cho kết quả cùng chiều với lời thợ lặn: xác nhận thêm.
+#WIC H
+P The biographer's account of the quarrel is vivid but ______: she names no source for the dialogue, and the only two people in the room left no record of it.
++ dubious
+- irrefutable || Không nguồn thì không thể "không bác được".
+- conclusive || Ngược với phần giải thích sau dấu hai chấm.
+- empirical || Empirical = dựa trên quan sát, đúng thứ đang thiếu.
+E Sau dấu hai chấm là lý do: không nguồn, không nhân chứng. Đáng ngờ.
+#WIC M
+P Because no written plan of the garden survives, historians can only ______ its layout from the positions of the oldest trees.
++ infer
+- ascertain || Ascertain = xác định chắc chắn, mâu thuẫn với "can only".
+- dictate || Người viết sử không ra lệnh cho khu vườn.
+- concoct || Bịa ra: người viết sử dựa vào vị trí cây, không bịa.
+E Không có bằng chứng trực tiếp, chỉ có dấu vết: suy ra.
+#WIC H
+P The team stresses that its findings are ______. Only eleven patients took part, and a larger trial, already under way, may well point in another direction.
++ provisional
+- unequivocal || Dứt khoát, trái với "may well point in another direction".
+- hypothetical || Kết quả đã có thật trên 11 người, không phải giả định.
+- fallacious || Nhóm không nói kết quả sai, chỉ nói chưa chắc.
+E Mẫu nhỏ, thử nghiệm lớn đang chạy: kết quả tạm thời.
+#WIC M
+P Though she had voted against the plan, the engineer ______ that it had one real advantage: it could be built with materials already in the warehouse.
++ conceded
+- denied || Denied thì không đưa ra ưu điểm ngay sau đó.
+- lauded || Lauded that không dùng được, và nghĩa quá mạnh.
+- complained || Ưu điểm không phải điều để than phiền.
+E "Though she had voted against" + công nhận một điểm tốt: conceded.
+#WIC H
+P Few present-day linguists ______ the view that a language's grammar determines what its speakers are able to think, though many accept that it can influence what they habitually notice.
++ subscribe to
+- object to || Đảo nghĩa: ít người phản đối tức là đa số đồng ý, trái với vế sau.
+- account for || Account for = giải thích lý do; câu đang nói về việc tin hay không.
+- abstain from || Kiêng, không tham gia; không đi với "the view".
+E Ít người tin vế mạnh (determines), nhiều người nhận vế nhẹ (influence).
+#WIC M
+P The new parking rules proved so ______ that the town council had to hold four public meetings, each louder than the last, before a vote could be taken.
++ contentious
+- unanimous || Nhất trí thì không cần bốn cuộc họp ồn ào.
+- perfunctory || Chiếu lệ, qua loa: không gây ồn ào.
+- lenient || Nhẹ tay; không giải thích được sự ồn ào.
+E Bốn cuộc họp ngày càng ồn: gây tranh cãi.
+#WIC H
+P Even the architect's ______ grudgingly admitted that the station worked: the crowds they had predicted would clog its narrow stairs never materialized.
++ detractors
+- proponents || Người ủng hộ thì không "grudgingly admitted".
+- patrons || Người bảo trợ không đi với dự đoán xấu.
+- successors || Không liên quan tới việc chê hay khen.
+E Họ từng dự đoán điều xấu và giờ miễn cưỡng công nhận: những người chê.
+#WIC M
+P The arrival of the railway did more than carry goods. It ______ the growth of a dozen towns that had been little more than wells and a post office.
++ stimulated
+- escalated || Escalate dùng cho xung đột, chi phí leo thang; không nói "escalate the growth of towns".
+- curbed || Kìm hãm, ngược chiều.
+- commemorated || Tưởng niệm, sai nghĩa.
+E Từ "wells and a post office" thành thị trấn: kích thích sự phát triển.
+#WIC H
+P Critics worried that subtitles would keep viewers from learning to listen. If anything, the opposite occurred: exposure to subtitled films appears to have ______ comprehension of spoken dialogue.
++ enhanced
+- exacerbated || Exacerbate chỉ dùng cho điều xấu trở nên xấu hơn.
+- supplanted || Thay thế; người viết nói kết quả tốt cho việc nghe.
+- presupposed || Giả định trước, không phải tác động.
+E "The opposite occurred": thay vì cản trở, phụ đề nâng cao khả năng nghe.
+#WIC M
+P A windbreak does not stop the wind, but it can ______ its force enough to keep topsoil from blowing away.
++ diminish
+- preclude || Preclude = ngăn hẳn, trái với "does not stop the wind".
+- replenish || Bổ sung cho đầy, ngược chiều.
+- verify || Xác minh, không hợp nghĩa.
+E "Not stop, but" + "enough to": giảm bớt.
+#WIC H
+P The governor's plan was not so much defeated as ______: each committee removed one provision, until what reached her desk no longer required anyone to do anything.
++ attenuated
+- thwarted || Thwarted gần nghĩa defeated, mà câu nói "not so much defeated".
+- galvanized || Thúc đẩy hành động, ngược chiều.
+- promulgated || Ban bố, sai chiều.
+E "Not so much A as B": B nhẹ hơn A. Mỗi lần cắt một điều: bị làm yếu dần.
+#WIC M
+P Coastal dunes are anything but ______. A single winter of storms can move one of them the length of a football field.
++ static
+- volatile || "Anything but volatile" sẽ có nghĩa là rất ổn định, ngược với câu sau.
+- scenic || Không liên quan tới di chuyển.
+- barren || Không liên quan tới di chuyển.
+E "Anything but X" = hoàn toàn không X. Đụn cát di chuyển nên không tĩnh.
+#WIC H
+P Popular taste in names is ______: a name shared by three children in every classroom may, within a generation, belong only to their grandparents' friends.
++ fickle
+- entrenched || Ăn sâu, khó đổi: ngược chiều.
+- uniform || Đồng đều, không nói về thay đổi theo thời gian.
+- discerning || Tinh tường, không được câu sau hỗ trợ.
+E Tên thịnh hành rồi biến mất nhanh: hay thay đổi.
+#WIC M
+P The bridge's design has proved remarkably ______. Built for carts, it now carries buses, and inspectors have found no reason to replace a single beam.
++ durable
+- ornate || Trang trí cầu kỳ, không liên quan tới sức chịu.
+- transient || Thoáng qua, ngược chiều.
+- conventional || Thông thường, không giải thích được sự ngạc nhiên.
+E Chở nặng hơn dự tính mà không hỏng: bền.
+#WIC H
+P Schoolbooks have ______ the notion that medieval sailors feared falling off the edge of the earth, repeating a story that nineteenth-century novelists seem to have invented.
++ perpetuated
+- dispelled || Xua tan thì không "repeating a story".
+- originated || Tiểu thuyết gia mới là người nghĩ ra.
+- scrutinized || Nếu xem xét kỹ thì đã không lặp lại.
+E Lặp đi lặp lại một câu chuyện sai: làm nó sống mãi.
+#WIC M
+P The two dialects sound so different that visitors assume they are unrelated, yet their grammars ______ in nearly every detail.
++ correspond
+- diverge || Khác nhau: cùng chiều với vế đầu, trong khi "yet" cần ngược chiều.
+- fluctuate || Dao động, không nói về giống hay khác.
+- compete || Cạnh tranh, không hợp.
+E "Yet" đảo chiều: âm khác nhưng ngữ pháp khớp nhau.
+#WIC H
+P It is easy to ______ popularity with quality, but the history of the bestseller list, crowded with titles no one now remembers, suggests that the two have little to do with each other.
++ conflate
+- contrast || Đối chiếu thì đã thấy khác nhau; câu nói về lỗi coi chúng là một.
+- juxtapose || Đặt cạnh nhau để so sánh, không phải nhầm lẫn.
+- reconcile || Dung hòa hai thứ xung khắc, không phải lỗi dễ mắc.
+E "Easy to..., but ... have little to do with each other": lỗi gộp lẫn hai thứ.
+#WIC M
+P The museum's labels are models of ______ writing: a visitor with no background in chemistry can learn in two sentences why the glass is red.
++ lucid
+- cryptic || Khó hiểu, ngược chiều.
+- technical || Chuyên môn: trái với "no background in chemistry".
+- figurative || Nghĩa bóng, không được hỗ trợ.
+E Người không chuyên hiểu trong hai câu: sáng rõ.
+#WIC H
+P Nothing in the contract mentions the arrangement, and neither partner ever spoke of it in public. It was a ______ understanding, honored for thirty years.
++ tacit
+- nebulous || Mơ hồ: nhưng hai bên giữ đúng suốt 30 năm, vậy họ hiểu rất rõ.
+- contentious || Gây tranh cãi, trái với "honored for thirty years".
+- provisional || Tạm thời, trái với 30 năm.
+E Không viết, không nói, mà ai cũng giữ: ngầm hiểu.
+#WIC M
+P Her reports were famously ______. One, on a flood that had closed three factories, read in full: "Wet. Reopening Tuesday."
++ terse
+- verbose || Dài dòng, ngược chiều.
+- evasive || Né tránh: báo cáo vẫn trả lời đúng điều cần.
+- eloquent || Hùng hồn, không hợp với bốn chữ.
+E Báo cáo chỉ vài chữ: cộc, ngắn gọn.
+#WIC H
+P The minister did not withdraw her statement, but she did ______ it, explaining that it applied only to the northern ports and only in winter.
++ qualify
+- reiterate || Nhắc lại y nguyên thì không thêm giới hạn.
+- repudiate || Phủ nhận hẳn: gần với withdraw, điều bà không làm.
+- embellish || Thêm thắt cho hay, không phải giới hạn.
+E Nghĩa thứ hai của qualify: thêm điều kiện, thu hẹp phạm vi.
+#WIC M
+P Asked whether he preferred the city or the farm, the old man seemed genuinely ______, praising the noise of one and the silence of the other in the same breath.
++ ambivalent
+- indifferent || Thờ ơ: nhưng ông khen cả hai, tức là có quan tâm.
+- adamant || Kiên quyết, ngược chiều.
+- resentful || Oán giận, ngược với praising.
+E Khen cả hai cùng lúc: nửa nọ nửa kia, không phải không quan tâm.
+#WIC H
+P The inspector's visit was ______: he glanced at the boilers from the doorway, signed the form, and was gone before the kettle had boiled.
++ perfunctory
+- meticulous || Tỉ mỉ, ngược chiều.
+- unannounced || Có thể đúng ngoài đời nhưng chi tiết sau dấu hai chấm không nói tới.
+- cordial || Thân mật, không được hỗ trợ.
+E Nhìn từ cửa, ký, đi: làm cho có.
+#WIC M
+P The company offered each passenger a free ticket, but the gesture did little to ______ those who had spent the night on the airport floor.
++ placate
+- enthrall || Mê hoặc, không hợp với người đang giận.
+- exasperate || Làm bực thêm: "did little to exasperate" ngược ý.
+- commend || Khen, không hợp.
+E Tặng vé để xoa dịu người giận: placate.
+#WIC H
+P What gives the final scene its power is restraint. The mother folds a small coat, puts it in a drawer, and says nothing, and the moment is more ______ than any speech could be.
++ poignant
+- melodramatic || Cường điệu, trái với restraint.
+- serene || Yên bình: bỏ qua nỗi đau trong hình ảnh chiếc áo nhỏ.
+- ambiguous || Không có gợi ý rằng cảnh khó hiểu.
+E Cảm xúc sâu được nén lại: xúc động, chua xót.
+#WIC M
+P Never one to waste a scrap, the ______ cook turned yesterday's rice into today's dumplings and saved the water from both.
++ frugal
+- lavish || Hoang phí, ngược chiều.
+- gullible || Cả tin, không liên quan.
+- eccentric || Lập dị: tận dụng đồ ăn không phải lập dị, câu nhấn vào tiết kiệm.
+E "Never one to waste a scrap": tiết kiệm.
+#WIC H
+P Reviewers expected the prizewinner to be proud, even difficult. They found instead an ______ woman who asked more questions than she answered and seemed surprised that anyone had read the book.
++ unassuming
+- insular || Khép kín, thiển cận: trái với việc hỏi nhiều.
+- obstinate || Cố chấp, cùng chiều với "difficult".
+- astute || Tinh tường: có thể đúng nhưng không đối lập với proud.
+E "Instead" đối lập với proud, difficult: khiêm nhường.
+#WIC M
+P The decline of the fishery cannot be ______ to a single cause; warmer water, new nets, and a disease among the young fish all played a part.
++ attributed
+- confined || Confined to = giới hạn trong; "decline confined to a cause" sai nghĩa.
+- opposed || Phản đối, sai nghĩa.
+- allocated || Phân bổ nguồn lực, không dùng cho nguyên nhân.
+E Attribute A to B: quy A cho nguyên nhân B.
+#WIC H
+P Whether the orchard survives is ______ on the rain: if none falls before May, no amount of care will save the younger trees.
++ contingent
+- bent || Bent on = quyết tâm; sự sống còn không quyết tâm.
+- founded || Founded on = dựa trên nền tảng, không phải phụ thuộc điều kiện.
+- intent || Intent on = chăm chú, dùng cho người.
+E Mệnh đề if ngay sau giải thích: phụ thuộc vào mưa.
+#WIC M
+P Three laboratories tried to ______ the experiment, following the published steps exactly. None obtained the original result.
++ replicate
+- calibrate || Hiệu chỉnh dụng cụ, không phải thí nghiệm.
+- refute || Họ làm lại đúng từng bước, chưa có ý định bác bỏ.
+- simplify || "Following the steps exactly" trái với đơn giản hóa.
+E Làm lại đúng quy trình: lặp lại thí nghiệm.
+#WIC H
+P At first the astronomers took the reading for a flaw in the instrument. When a second telescope recorded the same ______, they began to suspect that the star itself was behaving strangely.
++ anomaly
+- correlation || Mối tương quan cần hai đại lượng.
+- criterion || Tiêu chí, không phải thứ ghi nhận được.
+- remedy || Cách khắc phục, sai nghĩa.
+E Thứ trông như lỗi, rồi hóa ra là điều bất thường thật.
+#WIC M
+P Seeds buried in the lake bed can remain ______ for hundreds of years, sprouting only when the water recedes and light reaches them.
++ dormant
+- extinct || Tuyệt chủng thì không nảy mầm lại được.
+- invasive || Xâm lấn, không hợp với việc nằm yên.
+- abundant || Nhiều; không đối lập với "sprouting only when".
+E Nằm yên rồi mới nảy mầm: ngủ, tạm ngừng hoạt động.
+#WIC H
+P The relationship between the bird and the buffalo was once thought to be ______, with the bird gaining food and the buffalo losing ticks. Closer study shows that the birds also keep the buffalo's wounds open in order to feed.
++ symbiotic
+- predatory || Săn mồi: quan niệm cũ là hai bên cùng lợi.
+- incidental || Ngẫu nhiên, không khớp phần giải thích lợi ích đôi bên.
+- seasonal || Theo mùa, không được hỗ trợ.
+E Phần "with..." định nghĩa từ cần điền: hai bên cùng có lợi.
+#WIC E
+P Little rain falls on the plateau, and the soil is thin. Yet farmers have coaxed barley from this ______ land for a thousand years.
++ arid
+- verdant || Xanh tươi, ngược chiều.
+- fertile || Màu mỡ, ngược với "soil is thin".
+- remote || Xa xôi: không phải điều được mô tả ở câu một.
+E Ít mưa: khô cằn.
+#WIC H
+P The smell of the tannery did not stay by the river; it ______ the whole quarter, settling into curtains, bread, and hair.
++ permeated
+- eroded || Xói mòn, dùng cho đất đá hay lòng tin.
+- irrigated || Tưới tiêu.
+- evaded || Né tránh, ngược chiều.
+E Lan và ngấm vào mọi thứ.
+#WIC M
+P No one alive could read the script until 1952, when an amateur ______ it by noticing that certain signs appeared only at the ends of words.
++ deciphered
+- commemorated || Tưởng niệm.
+- excavated || Khai quật: chữ viết không phải địa điểm.
+- embellished || Thêm thắt.
+E Từ không đọc được tới đọc được: giải mã.
+#WIC H
+P The film gives its Roman senators wristwatches, an ______ so obvious that viewers assumed, correctly, that the director was joking.
++ anachronism
+- allegory || Truyện ngụ ý, không phải một chi tiết sai thời.
+- artifact || Hiện vật thật của thời xưa, trái nghĩa.
+- inscription || Chữ khắc.
+E Đồng hồ đeo tay ở La Mã: lệch thời đại.
+#WIC M
+P The guild had little power to ______ its own rules. Members who broke them were scolded at the yearly dinner and otherwise left alone.
++ enforce
+- amend || Sửa đổi: câu sau nói về việc xử phạt, không phải sửa luật.
+- ratify || Phê chuẩn, không liên quan tới người vi phạm.
+- comprehend || Hiểu, không cần "power".
+E Vi phạm mà chỉ bị mắng: không thi hành được.
+#WIC H
+P The coach's decisions about who would play often seemed ______. She offered no reasons, and players who asked for them were told only that the list was final.
++ arbitrary
+- lenient || Nhẹ tay, không hợp với "the list was final".
+- unanimous || Nhất trí: chỉ có một người quyết.
+- predictable || Nếu đoán được thì không cần hỏi lý do.
+E Không có lý do nào được nêu: tùy tiện.

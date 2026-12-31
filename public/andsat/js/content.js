@@ -175,217 +175,1048 @@ const COURSE = {
   ['Tiếp tuyến', '"tangent to the circle at the point"', 'Vuông góc với bán kính', 'xc']]
 };
 
-/* word | nghĩa | example with the word */
-const VOCAB = `abate|giảm bớt|The storm finally abated before dawn.
-aberration|sự khác thường|One low score was an aberration in a strong year.
-abstract|trừu tượng|The idea stayed abstract until she drew it.
-accessible|dễ hiểu, dễ tiếp cận|His book makes physics accessible to beginners.
-acclaim|ca ngợi|The film was acclaimed by critics everywhere.
-adhere|tuân theo, bám vào|The team adhered strictly to the plan.
-advocate|ủng hộ, người ủng hộ|She advocates for longer library hours.
-affirm|khẳng định|The new data affirm the earlier result.
-allude|nhắc khéo|The poem alludes to an ancient war.
-ambiguous|mơ hồ, nhiều nghĩa|The ambiguous rule was read in two ways.
-ambivalent|vừa thích vừa không|He felt ambivalent about leaving home.
-ameliorate|cải thiện|New drains ameliorated the flooding.
-anachronism|sự lệch thời đại|A clock in ancient Rome would be an anachronism.
-analogous|tương tự|The heart is analogous to a pump.
-anomaly|điều bất thường|Researchers checked the anomaly twice.
-anticipate|đoán trước|Few people anticipated the result.
-apathy|sự thờ ơ|Voter apathy kept turnout low.
-arbitrary|tùy tiện|The limit of ten seemed arbitrary.
-articulate|diễn đạt rõ|She articulated the problem in one sentence.
-ascertain|xác định chắc|Divers ascertained the ship's age.
-assert|khẳng định|He asserts that the map is genuine.
-assuage|làm dịu|The doctor's words assuaged her fears.
-attribute|quy cho; thuộc tính|Many attribute the change to climate.
-augment|tăng thêm|Volunteers augmented the small staff.
-austere|giản dị, khắc khổ|The austere room held only a bed.
-authentic|thật|Tests showed that the letter was authentic.
-bolster|củng cố|Fresh evidence bolstered the theory.
-candid|thẳng thắn|Her candid memoir surprised the family.
-capricious|thất thường|Mountain weather is capricious.
-circumspect|thận trọng|Be circumspect about unsigned sources.
-circumvent|lách, đi vòng|A new route circumvents the city.
-coalesce|hợp lại|Small groups coalesced into a movement.
-coherent|mạch lạc|The notes became a coherent essay.
-coincide|trùng khớp|The festival coincides with the harvest.
-compelling|thuyết phục, lôi cuốn|They made a compelling case for change.
-complacent|tự mãn|Success made the team complacent.
-complement|bổ sung cho|The sauce complements the fish.
-concede|thừa nhận|She conceded that the data were limited.
-concise|ngắn gọn|A concise answer saves time.
-concur|đồng tình|Two other experts concurred.
-confine|giới hạn|The disease is confined to one island.
-conflate|gộp lẫn|The article conflates cost with value.
-conform|tuân theo|The roof must conform to the new code.
-conjecture|phỏng đoán|Without records, this is only conjecture.
-consensus|sự đồng thuận|A consensus formed among biologists.
-conspicuous|dễ thấy|The tower is conspicuous from the sea.
-constrain|hạn chế|A small budget constrained the design.
-contend|cho rằng|Some historians contend that he never went.
-contentious|gây tranh cãi|The contentious law was repealed.
-contingent|phụ thuộc vào|The trip is contingent on good weather.
-convey|truyền đạt|The colors convey a sense of calm.
-corroborate|xác nhận thêm|A second witness corroborated the story.
-credible|đáng tin|The report came from a credible source.
-culminate|lên tới đỉnh điểm|The protest culminated in a march.
-cumulative|tích lũy|The damage is cumulative over years.
-curtail|cắt giảm|Rain curtailed the ceremony.
-debunk|vạch trần|The study debunked a popular myth.
-deference|sự tôn trọng, nhường|He spoke with deference to his elders.
-delineate|vạch rõ|The map delineates each district.
-denounce|lên án|Writers denounced the new tax.
-depict|mô tả|The mural depicts a fishing village.
-derive|bắt nguồn|The word derives from Latin.
-detrimental|có hại|Too much water is detrimental to cacti.
-deviate|lệch khỏi|The results deviate from the model.
-didactic|mang tính dạy dỗ|The story is lively, never didactic.
-discern|nhận ra|You can discern a face in the rock.
-discrepancy|sự chênh lệch|Auditors found a discrepancy of ten dollars.
-disparate|khác hẳn nhau|She joined disparate styles in one song.
-dispel|xua tan|The tour dispelled their doubts.
-disseminate|phổ biến|The press disseminated new ideas.
-distort|bóp méo|The lens distorts the edges.
-diverge|rẽ ra, khác đi|The two accounts diverge at this point.
-dubious|đáng ngờ|The claim rests on dubious evidence.
-eclectic|đa dạng, chọn lọc|The museum has an eclectic collection.
-elicit|khơi ra|The question elicited a long silence.
-elucidate|làm sáng tỏ|Diagrams elucidate the process.
-elusive|khó nắm bắt|The elusive cat was filmed at last.
-embellish|thêm thắt|He embellished the story each time.
-emulate|noi theo|Young players emulate her style.
-endorse|tán thành|The council endorsed the plan.
-engender|gây ra|The rule engendered resentment.
-enigmatic|bí ẩn|Her enigmatic smile gave nothing away.
-ephemeral|chóng tàn|Desert flowers are ephemeral.
-equivocal|nước đôi|The test gave equivocal results.
-eradicate|xóa bỏ hẳn|Vaccines eradicated smallpox.
-erroneous|sai|The date on the sign is erroneous.
-evoke|gợi lên|The scent evokes childhood summers.
-exacerbate|làm tệ hơn|Drought exacerbated the shortage.
-exemplify|là ví dụ điển hình|This bridge exemplifies modern design.
-exhaustive|đầy đủ mọi mặt|They made an exhaustive list of species.
-explicit|rõ ràng|The rules are explicit on this point.
-exploit|khai thác|Vines exploit gaps in the canopy.
-facilitate|tạo thuận lợi|Bridges facilitate trade.
-feasible|khả thi|The plan is feasible but costly.
-fluctuate|dao động|Prices fluctuate with the season.
-foster|nuôi dưỡng|Clubs foster friendship.
-futile|vô ích|Efforts to save the ship were futile.
-galvanize|thúc đẩy hành động|The speech galvanized the crowd.
-hackneyed|sáo mòn|Avoid hackneyed phrases.
-hinder|cản trở|Heavy boots hinder climbers.
-hypothetical|giả định|Consider a hypothetical town.
-idiosyncratic|riêng biệt, khác người|Her idiosyncratic spelling delights fans.
-illuminate|làm rõ|Letters illuminate his early years.
-immutable|bất biến|Few customs are immutable.
-impartial|công bằng|A judge must be impartial.
-impede|cản trở|Fallen trees impeded the search.
-implausible|khó tin|The excuse was implausible.
-implicit|ngầm|There was an implicit warning in her tone.
-impulsive|bốc đồng|An impulsive purchase is often regretted.
-inadvertent|vô ý|An inadvertent error changed the total.
-incongruous|không ăn khớp|A palm tree looked incongruous in the snow.
-indifferent|thờ ơ|He seemed indifferent to praise.
-indigenous|bản địa|The plant is indigenous to Vietnam.
-inevitable|không tránh được|Some delay is inevitable.
-infer|suy ra|We can infer the date from the ink.
-ingenious|tài tình|It was an ingenious use of bamboo.
-inherent|vốn có|Risk is inherent in exploration.
-innate|bẩm sinh|Birds have an innate sense of direction.
-innocuous|vô hại|The snake looks deadly but is innocuous.
-intricate|phức tạp, tinh xảo|The lace has an intricate pattern.
-intrinsic|thuộc bản chất|Gold has little intrinsic use to farmers.
-invoke|viện dẫn|Both sides invoked the treaty.
-irrefutable|không thể bác bỏ|The fossil was irrefutable proof.
-lament|than tiếc|The poet laments the lost forest.
-latent|tiềm ẩn|The virus can remain latent for years.
-lucid|sáng sủa, dễ hiểu|His lucid prose suits a hard topic.
-malleable|dễ uốn|Copper is soft and malleable.
-meager|ít ỏi|They lived on a meager income.
-meticulous|tỉ mỉ|She kept meticulous notes.
-mitigate|giảm nhẹ|Trees mitigate summer heat.
-mundane|tầm thường, hằng ngày|He finds beauty in mundane objects.
-negligible|không đáng kể|The difference in cost is negligible.
-nostalgic|hoài niệm|The song made them nostalgic.
-notorious|khét tiếng|The road is notorious for accidents.
-novel|mới lạ|They tried a novel approach.
-nuance|sắc thái|Translation loses some nuance.
-obscure|ít người biết; che khuất|The source is an obscure pamphlet.
-obsolete|lỗi thời|Phones made the device obsolete.
-ominous|báo điềm xấu|Ominous clouds gathered.
-opaque|đục, khó hiểu|The contract was opaque even to lawyers.
-paradox|nghịch lý|It is a paradox that ice can keep plants warm.
-partial|một phần; thiên vị|The judge was partial to local players.
-perfunctory|chiếu lệ|She gave a perfunctory nod.
-peripheral|bên lề|Cost was a peripheral concern.
-persist|kéo dài, kiên trì|The myth persists despite the evidence.
-pervasive|lan khắp|Plastic is pervasive in the ocean.
-plausible|hợp lý|It is a plausible explanation.
-postulate|đặt giả thiết|He postulated a ninth planet.
-pragmatic|thực tế|A pragmatic plan beats a perfect one.
-precarious|bấp bênh|The house stood in a precarious position.
-precede|đi trước|A drought preceded the famine.
-preclude|ngăn không cho xảy ra|Fog precluded landing.
-predominant|chiếm ưu thế|Red is the predominant color.
-prevalent|phổ biến|The habit is prevalent among teenagers.
-prolific|sáng tác nhiều|A prolific writer, she published 60 books.
-prosaic|bình thường, khô khan|The truth was more prosaic than the legend.
-provisional|tạm thời|This is a provisional estimate.
-prudent|khôn ngoan, cẩn trọng|It is prudent to book early.
-qualify|thêm điều kiện, làm nhẹ đi|She qualified her claim with two exceptions.
-reconcile|hòa giải, dung hòa|The theory reconciles both findings.
-redundant|thừa|The second lock is redundant.
-refute|bác bỏ|New dates refute the old story.
-reiterate|nhắc lại|He reiterated his main point.
-relinquish|từ bỏ|She relinquished her seat.
-reluctant|miễn cưỡng|He was reluctant to speak.
-repudiate|phủ nhận, từ bỏ|The author repudiated her early work.
-resilient|bền bỉ, phục hồi nhanh|Bamboo is light and resilient.
-restrained|tiết chế|The acting is quiet and restrained.
-reticent|kín tiếng|He was reticent about his past.
-rigorous|nghiêm ngặt|The drug passed rigorous tests.
-robust|vững chắc|The result is robust across samples.
-rudimentary|sơ khai|They used rudimentary tools.
-scarce|khan hiếm|Water is scarce in summer.
-scrutinize|xem xét kỹ|Experts scrutinized the signature.
-skeptical|hoài nghi|Reviewers were skeptical at first.
-solitary|đơn độc|Tigers are solitary hunters.
-speculate|suy đoán|Scholars speculate about its use.
-sporadic|lác đác|Sporadic rain fell all day.
-stagnant|trì trệ|Wages remained stagnant.
-static|tĩnh, không đổi|Language is never static.
-subsequent|tiếp sau|Subsequent studies found no effect.
-substantiate|chứng minh|He could not substantiate the claim.
-subtle|tinh tế|There is a subtle change in tone.
-subvert|lật đổ, đảo ngược|The novel subverts the usual ending.
-succinct|súc tích|Her summary was succinct.
-superficial|hời hợt, bề mặt|The likeness is only superficial.
-supplant|thay thế|Streaming supplanted discs.
-suppress|kìm nén|He suppressed a laugh.
-surmise|phỏng đoán|From the ash, they surmised a fire.
-susceptible|dễ bị ảnh hưởng|Young plants are susceptible to frost.
-tacit|ngầm hiểu|They had a tacit agreement.
-tangible|cụ thể, sờ được|The program produced tangible gains.
-tedious|tẻ nhạt|Copying the data was tedious.
-tenacious|kiên trì, bám chặt|A tenacious reporter found the file.
-tentative|chưa chắc chắn|These are tentative conclusions.
-tenuous|mong manh|The link between the two is tenuous.
-transient|thoáng qua|The pain was transient.
-trivial|không quan trọng|The error was not trivial.
-ubiquitous|có mặt khắp nơi|Coffee shops are ubiquitous here.
-undermine|làm suy yếu|Rumors undermined trust.
-underscore|nhấn mạnh|The case underscores the need for care.
-unequivocal|dứt khoát|The answer was an unequivocal no.
-unprecedented|chưa từng có|The flood was unprecedented.
-validate|xác nhận|Later tests validated the method.
-versatile|đa năng|Rice is a versatile grain.
-viable|khả thi, sống được|Only two seeds were viable.
-vindicate|minh oan, chứng minh là đúng|Time vindicated her prediction.
-volatile|dễ biến động|The market is volatile.
-warrant|đáng được|The finding warrants further study.
-yield|cho ra; nhường|The field yields two crops a year.`.split('\n').map(l => { const [w, m, x] = l.split('|'); return { w, m, x }; });
+/* word | nghĩa | example | near synonyms, collocations. "#Vietnamese unit name|English unit name" starts a unit. GENERATED by scripts/andsat/build-vocab.js */
+const UNITS = [], VOCAB = [];
+`#Bằng chứng và chứng minh|Evidence and proof
+corroborate|(v) xác nhận thêm|A second witness corroborated the story.|confirm; corroborate a claim
+substantiate|(v) chứng minh|He could not substantiate the claim.|support, prove; substantiate an accusation
+validate|(v) xác nhận|Later tests validated the method.|confirm; validate a method
+irrefutable|(adj) không thể bác bỏ|The fossil was irrefutable proof.|undeniable; irrefutable evidence
+refute|(v) bác bỏ|New dates refute the old story.|disprove, rebut; refute a theory
+debunk|(v) vạch trần|The study debunked a popular myth.|discredit; debunk a myth
+bolster|(v) củng cố|Fresh evidence bolstered the theory.|strengthen; bolster an argument
+undermine|(v) làm suy yếu|Rumors undermined trust.|weaken; undermine confidence
+credible|(adj) đáng tin|The report came from a credible source.|believable; a credible witness
+dubious|(adj) đáng ngờ|The claim rests on dubious evidence.|doubtful; dubious claims
+plausible|(adj) hợp lý|It is a plausible explanation.|reasonable; a plausible theory
+implausible|(adj) khó tin|The excuse was implausible.|unlikely; an implausible excuse
+erroneous|(adj) sai|The date on the sign is erroneous.|mistaken; an erroneous belief
+discrepancy|(n) sự chênh lệch|Auditors found a discrepancy of ten dollars.|inconsistency; a discrepancy between A and B
+authenticate|(v) xác thực là thật|Experts authenticated the signature with a microscope.|verify; authenticate a painting
+bear out|(v) chứng minh là đúng|The later data bear out her first guess.|confirm; borne out by evidence
+buttress|(v) chống đỡ, củng cố|He buttressed the claim with new measurements.|support, reinforce
+compile|(v) biên soạn, tập hợp|She compiled a list of every eclipse since 1600.|gather; compile data
+conclusive|(adj) có tính quyết định, dứt khoát|The test was not conclusive.|decisive; conclusive proof
+contradict|(v) mâu thuẫn với|The two witnesses contradict each other.|conflict with; contradict a finding
+disprove|(v) bác bỏ, chứng minh sai|One black swan disproved the rule.|refute; disprove a hypothesis
+empirical|(adj) dựa trên quan sát, thực nghiệm|The theory lacks empirical support.|observed; empirical evidence
+falsify|(v) làm giả; chứng minh sai|A single result can falsify a theory.|disprove; falsify records
+scant|(adj) ít ỏi, không đủ|There is scant evidence of a second voyage.|meager; scant attention
+testify|(v) làm chứng, chứng tỏ|The worn steps testify to centuries of use.|attest; testify to
+#Suy đoán và kết luận|Reasoning
+infer|(v) suy ra|We can infer the date from the ink.|deduce; infer from
+surmise|(v) phỏng đoán|From the ash, they surmised a fire.|guess; surmise that
+speculate|(v) suy đoán|Scholars speculate about its use.|theorize; speculate about
+conjecture|(n) phỏng đoán|Without records, this is only conjecture.|guess; mere conjecture
+postulate|(v) đặt giả thiết|He postulated a ninth planet.|propose, assume; postulate that
+hypothetical|(adj) giả định|Consider a hypothetical town.|imagined; a hypothetical case
+ascertain|(v) xác định chắc|Divers ascertained the ship's age.|determine; ascertain the cause
+discern|(v) nhận ra|You can discern a face in the rock.|detect, perceive; discern a pattern
+tentative|(adj) chưa chắc chắn|These are tentative conclusions.|provisional; a tentative conclusion
+provisional|(adj) tạm thời|This is a provisional estimate.|temporary; provisional results
+unequivocal|(adj) dứt khoát|The answer was an unequivocal no.|clear, definite; unequivocal support
+equivocal|(adj) nước đôi|The test gave equivocal results.|ambiguous; equivocal results
+warrant|(v) đáng được|The finding warrants further study.|justify; warrant further study
+deduce|(v) suy ra bằng lập luận|From the ash she deduced the date of the fire.|infer; deduce from
+extrapolate|(v) ngoại suy|It is risky to extrapolate from three cases.|project; extrapolate from data
+assumption|(n) giả định|The model rests on one bold assumption.|premise; challenge an assumption
+premise|(n) tiền đề|The argument begins with a false premise.|assumption; a basic premise
+rationale|(n) lý do, cơ sở|The rationale for the rule was safety.|reason; the rationale behind
+inference|(n) sự suy ra|That inference goes beyond the text.|conclusion; draw an inference
+attributable|(adj) có thể quy cho|The drop is attributable to a mild winter.|due; attributable to
+presume|(v) cho là, coi như|Scientists presumed the species was extinct.|assume; presumed lost
+gauge|(v) đo lường, ước định|It is hard to gauge public opinion.|assess; gauge interest
+construe|(v) hiểu là, diễn giải|His silence was construed as consent.|interpret; construe as
+misconception|(n) quan niệm sai|It is a common misconception that bats are blind.|fallacy; dispel a misconception
+fallacy|(n) lập luận sai, ngụy biện|The fallacy lies in the first step.|error; a logical fallacy
+#Đồng tình, ủng hộ|Agreement and support
+advocate|(v) ủng hộ, người ủng hộ|She advocates for longer library hours.|champion, support; advocate for change
+endorse|(v) tán thành|The council endorsed the plan.|approve; endorse a plan
+concur|(v) đồng tình|Two other experts concurred.|agree; concur with
+consensus|(n) sự đồng thuận|A consensus formed among biologists.|general agreement; reach a consensus
+affirm|(v) khẳng định|The new data affirm the earlier result.|confirm, assert; affirm a right
+acclaim|(v) ca ngợi|The film was acclaimed by critics everywhere.|praise; widely acclaimed
+concede|(v) thừa nhận|She conceded that the data were limited.|admit, grant; concede that
+adhere|(v) tuân theo, bám vào|The team adhered strictly to the plan.|stick, follow; adhere to
+conform|(v) tuân theo|The roof must conform to the new code.|comply; conform to
+reconcile|(v) hòa giải, dung hòa|The theory reconciles both findings.|harmonize; reconcile A with B
+vindicate|(v) minh oan, chứng minh là đúng|Time vindicated her prediction.|justify, clear; be vindicated by
+assent|(n) sự tán thành|She nodded her assent.|agreement; give assent
+champion|(v) đấu tranh cho, bênh vực|He championed the rights of tenants.|advocate; champion a cause
+commend|(v) khen ngợi|The jury commended her restraint.|praise; commend for
+extol|(v) ca tụng|Travel writers extol the island's beaches.|praise; extol the virtues of
+laud|(v) tán dương|The bridge was lauded as a triumph.|praise; laud for
+proponent|(n) người đề xướng, ủng hộ|Proponents of the tax point to cleaner air.|advocate; a proponent of
+sanction|(v) cho phép; trừng phạt|The council sanctioned the new market.|authorize; official sanction
+subscribe to|(v) tin theo, tán thành một quan điểm|Few historians subscribe to that view today.|believe in; subscribe to a theory
+sympathetic|(adj) đồng cảm, ủng hộ|The editor was sympathetic to young poets.|supportive; sympathetic to
+uphold|(v) giữ vững, ủng hộ|Judges uphold most of the rulings they review.|maintain; uphold a decision
+unanimous|(adj) nhất trí hoàn toàn|The vote was unanimous.|united; a unanimous decision
+accord|(n) sự hòa hợp, thỏa thuận|The two reports are in accord.|agreement; in accord with
+compatible|(adj) tương thích, hợp nhau|The new part is compatible with older machines.|consistent; compatible with
+rapport|(n) quan hệ hòa hợp|She built a rapport with the villagers.|connection; establish rapport
+#Phản đối, chỉ trích|Opposition and criticism
+denounce|(v) lên án|Writers denounced the new tax.|condemn; denounce a policy
+repudiate|(v) phủ nhận, từ bỏ|The author repudiated her early work.|reject, disown; repudiate a claim
+contentious|(adj) gây tranh cãi|The contentious law was repealed.|controversial; a contentious issue
+contend|(v) cho rằng|Some historians contend that he never went.|argue, claim; contend that
+skeptical|(adj) hoài nghi|Reviewers were skeptical at first.|doubtful; skeptical of
+subvert|(v) lật đổ, đảo ngược|The novel subverts the usual ending.|undermine, overturn; subvert expectations
+lament|(v) than tiếc|The poet laments the lost forest.|mourn; lament the loss of
+castigate|(v) chỉ trích gay gắt|The report castigated the company for its delays.|criticize; castigate for
+censure|(v) khiển trách chính thức|The senator was censured by her peers.|reprimand; censure for
+condemn|(v) lên án|Doctors condemned the practice as unsafe.|denounce; condemn as
+contest|(v) phản bác, tranh chấp|Several scholars contest the date.|dispute; contest a claim
+decry|(v) chê bai công khai|Critics decried the building as ugly.|denounce; decry as
+deride|(v) chế nhạo|His first poems were derided as childish.|mock; deride as
+detractor|(n) người chê bai|Even her detractors admired her energy.|critic; silence detractors
+disparage|(v) coi rẻ, chê bai|Do not disparage a tool you have never used.|belittle; disparaging remarks
+dissent|(n) sự bất đồng chính kiến|The judge wrote a famous dissent.|disagreement; voice dissent
+object|(v) phản đối|Neighbors objected to the noise.|protest; object to
+oppose|(v) chống lại|Farmers opposed the new dam.|resist; oppose a plan
+reproach|(v) trách móc|She reproached herself for the error.|blame; beyond reproach
+scathing|(adj) gay gắt (lời phê)|The play received scathing reviews.|harsh; a scathing critique
+rebuke|(v) quở trách|The coach rebuked the players for arriving late.|scold; a sharp rebuke
+rebut|(v) phản bác bằng lý lẽ|He rebutted each charge in turn.|refute; rebut an argument
+antagonize|(v) gây thù ghét|The new rule antagonized longtime members.|anger; antagonize voters
+vilify|(v) bôi nhọ|The press vilified the reformer.|slander; vilified as
+objection|(n) lời phản đối|The main objection was the cost.|protest; raise an objection
+#Tăng lên, phát triển|Growth and increase
+augment|(v) tăng thêm|Volunteers augmented the small staff.|increase; augment income
+galvanize|(v) thúc đẩy hành động|The speech galvanized the crowd.|spur; galvanize support
+foster|(v) nuôi dưỡng|Clubs foster friendship.|encourage; foster growth
+facilitate|(v) tạo thuận lợi|Bridges facilitate trade.|ease, enable; facilitate trade
+culminate|(v) lên tới đỉnh điểm|The protest culminated in a march.|peak; culminate in
+cumulative|(adj) tích lũy|The damage is cumulative over years.|accumulated; a cumulative effect
+prolific|(adj) sáng tác nhiều|A prolific writer, she published 60 books.|productive; a prolific writer
+yield|(v) cho ra; nhường|The field yields two crops a year.|produce; surrender; yield results
+exacerbate|(v) làm tệ hơn|Drought exacerbated the shortage.|worsen; exacerbate a problem
+accelerate|(v) tăng tốc|Warm water accelerated the melting.|speed up; accelerate growth
+accumulate|(v) tích tụ|Dust accumulated on the shelves.|gather; accumulate wealth
+amplify|(v) khuếch đại|The dome amplifies the faintest whisper.|intensify; amplify a signal
+burgeon|(v) nở rộ, phát triển nhanh|Trade burgeoned after the canal opened.|flourish; a burgeoning industry
+catalyst|(n) chất xúc tác|The strike was a catalyst for reform.|trigger; a catalyst for change
+cultivate|(v) trồng trọt; vun đắp|He cultivated friendships with sailors.|nurture; cultivate a skill
+enhance|(v) nâng cao|Salt enhances the taste of fruit.|improve; enhance quality
+escalate|(v) leo thang|The dispute escalated into a lawsuit.|intensify; escalating costs
+flourish|(v) phát triển rực rỡ|Orchids flourish in humid air.|thrive; flourish under
+germinate|(v) nảy mầm; hình thành|The idea germinated during a long train ride.|sprout; seeds germinate
+multiply|(v) sinh sôi, nhân lên|Bacteria multiply quickly in warm milk.|increase; multiply rapidly
+proliferate|(v) tăng nhanh về số lượng|Small theaters proliferated in the 1920s.|multiply; proliferate across
+propagate|(v) nhân giống; truyền bá|Gardeners propagate roses from cuttings.|spread; propagate an idea
+prosper|(v) thịnh vượng|The port prospered for two centuries.|thrive; prosper from
+stimulate|(v) kích thích|Light stimulates the growth of leaves.|encourage; stimulate demand
+surge|(n) sự tăng vọt|A surge in demand emptied the shelves.|jump; a surge in
+#Giảm đi, hạn chế|Decline and limits
+abate|(v) giảm bớt|The storm finally abated before dawn.|subside; the storm abated
+curtail|(v) cắt giảm|Rain curtailed the ceremony.|reduce; curtail spending
+constrain|(v) hạn chế|A small budget constrained the design.|restrict; constrained by
+confine|(v) giới hạn|The disease is confined to one island.|limit; confined to
+impede|(v) cản trở|Fallen trees impeded the search.|hinder; impede progress
+hinder|(v) cản trở|Heavy boots hinder climbers.|obstruct; hinder development
+preclude|(v) ngăn không cho xảy ra|Fog precluded landing.|prevent; preclude the possibility
+mitigate|(v) giảm nhẹ|Trees mitigate summer heat.|lessen; mitigate the effects
+suppress|(v) kìm nén|He suppressed a laugh.|restrain; suppress a yawn
+meager|(adj) ít ỏi|They lived on a meager income.|scanty; meager resources
+scarce|(adj) khan hiếm|Water is scarce in summer.|rare; scarce resources
+stagnant|(adj) trì trệ|Wages remained stagnant.|still, unmoving; stagnant wages
+negligible|(adj) không đáng kể|The difference in cost is negligible.|insignificant; a negligible effect
+attenuate|(v) làm suy yếu, làm mỏng|Thick walls attenuate the sound.|weaken; attenuate a signal
+deplete|(v) làm cạn kiệt|Overfishing depleted the stock of cod.|exhaust; deplete reserves
+deter|(v) ngăn cản, làm nản lòng|Bright lights deter the moths.|discourage; deter from
+diminish|(v) giảm bớt|Her influence never diminished.|decrease; diminishing returns
+dwindle|(v) teo dần|The crowd dwindled as rain fell.|shrink; dwindling supplies
+erode|(v) xói mòn|Waves eroded the base of the cliff.|wear away; erode trust
+inhibit|(v) kìm hãm, ức chế|Cold inhibits the growth of mold.|restrain; inhibit growth
+obstruct|(v) gây cản trở|A fallen tree obstructed the road.|block; obstruct the view
+recede|(v) lùi xa, rút đi|The flood receded within a week.|withdraw; receding waters
+subside|(v) lắng xuống|The pain subsided after an hour.|abate; subside gradually
+thwart|(v) cản phá|Fog thwarted the rescue attempt.|foil; thwart an effort
+wane|(v) suy yếu dần|Interest in the game waned by spring.|decline; wax and wane
+#Thay đổi|Change
+fluctuate|(v) dao động|Prices fluctuate with the season.|vary; fluctuate between
+deviate|(v) lệch khỏi|The results deviate from the model.|stray; deviate from
+diverge|(v) rẽ ra, khác đi|The two accounts diverge at this point.|differ, separate; diverge from
+supplant|(v) thay thế|Streaming supplanted discs.|replace; supplanted by
+volatile|(adj) dễ biến động|The market is volatile.|unstable; a volatile market
+transient|(adj) thoáng qua|The pain was transient.|fleeting; a transient effect
+ephemeral|(adj) chóng tàn|Desert flowers are ephemeral.|short-lived; ephemeral fame
+malleable|(adj) dễ uốn|Copper is soft and malleable.|flexible; malleable minds
+adapt|(v) thích nghi; chuyển thể|The fox adapted quickly to city life.|adjust; adapt to
+alter|(v) thay đổi|The dam altered the course of the river.|change; alter the balance
+convert|(v) chuyển đổi|The plant converts sunlight into sugar.|transform; convert into
+evolve|(v) tiến hóa, phát triển dần|The sport evolved from a harvest ritual.|develop; evolve into
+flux|(n) sự biến động liên tục|The border was in constant flux.|change; in a state of flux
+fickle|(adj) hay thay đổi|Fame is fickle.|changeable; fickle weather
+metamorphosis|(n) sự biến đổi hình thái|The old mill's metamorphosis into a library took a year.|transformation; undergo a metamorphosis
+mutable|(adj) có thể thay đổi|Language is more mutable than law.|changeable; mutable forms
+revise|(v) sửa đổi|She revised the ending six times.|amend; revise an estimate
+revert|(v) trở lại trạng thái cũ|The field soon reverted to forest.|return; revert to
+revolutionize|(v) cách mạng hóa|The telegraph revolutionized news.|transform; revolutionize medicine
+shift|(n) sự dịch chuyển|There was a shift in public taste.|change; a shift toward
+transform|(v) biến đổi hẳn|Paint transformed the dull hallway.|convert; transform into
+transition|(n) sự chuyển tiếp|The transition from steam to diesel was slow.|change; a transition from A to B
+unstable|(adj) không ổn định|The slope became unstable after the rain.|shaky; chemically unstable
+vary|(v) thay đổi, khác nhau|Prices vary from town to town.|differ; vary widely
+modify|(v) điều chỉnh|He modified the engine to burn less fuel.|adjust; genetically modified
+#Giữ nguyên, bền vững|Stability and endurance
+static|(adj) tĩnh, không đổi|Language is never static.|unchanging; remain static
+immutable|(adj) bất biến|Few customs are immutable.|unchangeable; immutable laws
+persist|(v) kéo dài, kiên trì|The myth persists despite the evidence.|continue; persist in
+resilient|(adj) bền bỉ, phục hồi nhanh|Bamboo is light and resilient.|hardy; a resilient economy
+robust|(adj) vững chắc|The result is robust across samples.|strong; a robust system
+tenacious|(adj) kiên trì, bám chặt|A tenacious reporter found the file.|persistent; a tenacious grip
+inherent|(adj) vốn có|Risk is inherent in exploration.|built-in; inherent in
+intrinsic|(adj) thuộc bản chất|Gold has little intrinsic use to farmers.|essential; intrinsic value
+innate|(adj) bẩm sinh|Birds have an innate sense of direction.|inborn; an innate ability
+abiding|(adj) lâu dài, bền vững|She had an abiding love of maps.|lasting; an abiding interest
+conserve|(v) bảo tồn, tiết kiệm|Cacti conserve water in thick stems.|preserve; conserve energy
+constant|(adj) không đổi, liên tục|The cave stays at a constant temperature.|steady; constant speed
+durable|(adj) bền|Bronze is more durable than clay.|long-lasting; durable goods
+endure|(v) chịu đựng, tồn tại lâu|The custom endured for centuries.|last; endure hardship
+enduring|(adj) trường tồn|The novel has enduring appeal.|lasting; an enduring legacy
+entrenched|(adj) ăn sâu, khó thay đổi|The habit was too entrenched to break.|established; deeply entrenched
+equilibrium|(n) trạng thái cân bằng|The pond returned to equilibrium.|balance; reach equilibrium
+inert|(adj) trơ, không hoạt động|The gas is chemically inert.|inactive; an inert substance
+perennial|(adj) lâu năm, lặp lại mãi|Flooding is a perennial problem here.|recurring; a perennial favorite
+perpetual|(adj) vĩnh viễn, không ngừng|The peak lies under perpetual snow.|endless; perpetual motion
+perpetuate|(v) làm kéo dài mãi|The film perpetuates an old stereotype.|prolong; perpetuate a myth
+rigid|(adj) cứng nhắc|The rules were rigid and rarely questioned.|inflexible; a rigid structure
+steadfast|(adj) kiên định|He remained steadfast in his refusal.|loyal; steadfast support
+sustain|(v) duy trì, chống đỡ|The small garden sustained the family.|maintain; sustain growth
+uniform|(adj) đồng đều|The bricks are uniform in size.|consistent; uniform in
+#Giống nhau và khác nhau|Similarity and difference
+analogous|(adj) tương tự|The heart is analogous to a pump.|comparable; analogous to
+disparate|(adj) khác hẳn nhau|She joined disparate styles in one song.|dissimilar; disparate groups
+conflate|(v) gộp lẫn|The article conflates cost with value.|confuse, merge; conflate A with B
+coincide|(v) trùng khớp|The festival coincides with the harvest.|overlap; coincide with
+complement|(v) bổ sung cho|The sauce complements the fish.|complete; complement each other
+incongruous|(adj) không ăn khớp|A palm tree looked incongruous in the snow.|out of place; incongruous with
+eclectic|(adj) đa dạng, chọn lọc|The museum has an eclectic collection.|varied; eclectic tastes
+idiosyncratic|(adj) riêng biệt, khác người|Her idiosyncratic spelling delights fans.|peculiar; an idiosyncratic style
+akin|(adj) giống, có họ với|His method is akin to cooking.|similar; akin to
+comparable|(adj) tương đương|The two cities are comparable in size.|similar; comparable to
+contrast|(n) sự tương phản|In contrast, the second group improved.|difference; in stark contrast
+converge|(v) hội tụ|Three rivers converge below the town.|meet; converge on
+correspond|(v) tương ứng|Each color corresponds to a season.|match; correspond to
+differentiate|(v) phân biệt|Few people can differentiate the two calls.|distinguish; differentiate between
+discrete|(adj) rời rạc, riêng biệt|The process has four discrete stages.|separate; discrete units
+dissimilar|(adj) khác nhau|Twins can have dissimilar tastes.|unlike; dissimilar to
+distinct|(adj) khác biệt, rõ rệt|The island has two distinct seasons.|separate; distinct from
+distinguish|(v) phân biệt|A thin stripe distinguishes the male.|differentiate; distinguish A from B
+diverse|(adj) đa dạng|The reef supports a diverse community of fish.|varied; a diverse range
+equivalent|(adj) tương đương|One cup is equivalent to eight ounces.|equal; equivalent to
+heterogeneous|(adj) không đồng nhất|The class was heterogeneous in age.|mixed; a heterogeneous group
+homogeneous|(adj) đồng nhất|Factory milk is remarkably homogeneous.|uniform; a homogeneous mixture
+juxtapose|(v) đặt cạnh nhau để so sánh|The exhibit juxtaposes old and new maps.|place side by side; juxtapose A with B
+parallel|(v) tương tự, song hành với|Her career parallels that of her teacher.|resemble; draw a parallel
+resemble|(v) giống với|The seed resembles a tiny umbrella.|look like; closely resemble
+#Rõ ràng và mơ hồ|Clear and unclear
+lucid|(adj) sáng sủa, dễ hiểu|His lucid prose suits a hard topic.|clear; lucid prose
+elucidate|(v) làm sáng tỏ|Diagrams elucidate the process.|clarify; elucidate a concept
+illuminate|(v) làm rõ|Letters illuminate his early years.|clarify; illuminate a problem
+explicit|(adj) rõ ràng|The rules are explicit on this point.|clearly stated; explicit instructions
+implicit|(adj) ngầm|There was an implicit warning in her tone.|implied; implicit bias
+tacit|(adj) ngầm hiểu|They had a tacit agreement.|unspoken; tacit approval
+ambiguous|(adj) mơ hồ, nhiều nghĩa|The ambiguous rule was read in two ways.|unclear; an ambiguous phrase
+obscure|(adj) ít người biết; che khuất|The source is an obscure pamphlet.|unknown, hidden; an obscure poet
+opaque|(adj) đục, khó hiểu|The contract was opaque even to lawyers.|cloudy, unclear; opaque language
+enigmatic|(adj) bí ẩn|Her enigmatic smile gave nothing away.|mysterious; an enigmatic smile
+elusive|(adj) khó nắm bắt|The elusive cat was filmed at last.|hard to find; an elusive goal
+conspicuous|(adj) dễ thấy|The tower is conspicuous from the sea.|noticeable; conspicuous by its absence
+subtle|(adj) tinh tế|There is a subtle change in tone.|slight, delicate; a subtle difference
+apparent|(adj) rõ ràng; có vẻ như|The reason soon became apparent.|obvious; for no apparent reason
+cryptic|(adj) khó hiểu, bí ẩn|He left a cryptic note on the door.|puzzling; a cryptic message
+evident|(adj) hiển nhiên|Her talent was evident from the first scene.|obvious; evident in
+imperceptible|(adj) không thể nhận thấy|The clock's hand moves at an imperceptible rate.|undetectable; almost imperceptible
+inconspicuous|(adj) kín đáo, khó thấy|The entrance is inconspicuous.|unnoticeable; remain inconspicuous
+intelligible|(adj) có thể hiểu được|The recording was barely intelligible.|understandable; intelligible to
+manifest|(v) biểu lộ|Stress often manifests as tiredness.|show; manifest itself in
+nebulous|(adj) mơ hồ|The plan was still nebulous.|vague; a nebulous idea
+overt|(adj) công khai, lộ rõ|There was no overt sign of anger.|open; overt hostility
+covert|(adj) bí mật|The letters describe a covert meeting.|secret; covert operations
+salient|(adj) nổi bật, đáng chú ý nhất|She listed the salient points in one minute.|prominent; salient features
+vague|(adj) mập mờ|His directions were too vague to follow.|unclear; a vague memory
+#Nói và viết|Speaking and writing
+articulate|(v) diễn đạt rõ|She articulated the problem in one sentence.|express; articulate a vision
+convey|(v) truyền đạt|The colors convey a sense of calm.|communicate; convey meaning
+assert|(v) khẳng định|He asserts that the map is genuine.|claim; assert that
+allude|(v) nhắc khéo|The poem alludes to an ancient war.|refer indirectly; allude to
+reiterate|(v) nhắc lại|He reiterated his main point.|repeat; reiterate a point
+underscore|(v) nhấn mạnh|The case underscores the need for care.|emphasize; underscore the importance
+delineate|(v) vạch rõ|The map delineates each district.|outline; delineate a boundary
+depict|(v) mô tả|The mural depicts a fishing village.|portray; depict as
+evoke|(v) gợi lên|The scent evokes childhood summers.|call up; evoke a feeling
+elicit|(v) khơi ra|The question elicited a long silence.|draw out; elicit a response
+invoke|(v) viện dẫn|Both sides invoked the treaty.|call upon; invoke a law
+qualify|(v) thêm điều kiện, làm nhẹ đi|She qualified her claim with two exceptions.|limit, moderate; qualify a statement
+succinct|(adj) súc tích|Her summary was succinct.|brief; a succinct summary
+concise|(adj) ngắn gọn|A concise answer saves time.|brief; a concise account
+candid|(adj) thẳng thắn|Her candid memoir surprised the family.|frank; a candid interview
+reticent|(adj) kín tiếng|He was reticent about his past.|reserved; reticent about
+eloquent|(adj) hùng hồn, giàu sức biểu cảm|She gave an eloquent speech on patience.|expressive; an eloquent plea
+emphasize|(v) nhấn mạnh|The guide emphasized safety.|stress; emphasize the need
+enumerate|(v) liệt kê|The letter enumerates his debts.|list; enumerate the reasons
+garrulous|(adj) nói nhiều|A garrulous barber knows all the news.|talkative; a garrulous neighbor
+paraphrase|(v) diễn đạt lại|Paraphrase the claim before you judge it.|restate; paraphrase a passage
+recount|(v) kể lại|The diary recounts a winter at sea.|narrate; recount a story
+terse|(adj) ngắn gọn, cộc lốc|His reply was terse: "No."|brief; a terse reply
+verbose|(adj) dài dòng|The contract is verbose and confusing.|wordy; verbose prose
+laconic|(adj) kiệm lời|The laconic farmer answered with a shrug.|brief; a laconic style
+#Thái độ|Attitudes
+ambivalent|(adj) vừa thích vừa không|He felt ambivalent about leaving home.|undecided; ambivalent about
+apathy|(n) sự thờ ơ|Voter apathy kept turnout low.|indifference; public apathy
+indifferent|(adj) thờ ơ|He seemed indifferent to praise.|unconcerned; indifferent to
+complacent|(adj) tự mãn|Success made the team complacent.|self-satisfied; grow complacent
+reluctant|(adj) miễn cưỡng|He was reluctant to speak.|unwilling; reluctant to
+nostalgic|(adj) hoài niệm|The song made them nostalgic.|longing for the past; nostalgic for
+deference|(n) sự tôn trọng, nhường|He spoke with deference to his elders.|respect; in deference to
+impartial|(adj) công bằng|A judge must be impartial.|unbiased; an impartial judge
+partial|(adj) một phần; thiên vị|The judge was partial to local players.|biased; incomplete; partial to
+perfunctory|(adj) chiếu lệ|She gave a perfunctory nod.|routine, careless; a perfunctory apology
+capricious|(adj) thất thường|Mountain weather is capricious.|unpredictable; capricious decisions
+impulsive|(adj) bốc đồng|An impulsive purchase is often regretted.|rash; an impulsive decision
+circumspect|(adj) thận trọng|Be circumspect about unsigned sources.|cautious; circumspect about
+prudent|(adj) khôn ngoan, cẩn trọng|It is prudent to book early.|wise; a prudent investment
+pragmatic|(adj) thực tế|A pragmatic plan beats a perfect one.|practical; a pragmatic approach
+adamant|(adj) kiên quyết không đổi ý|She was adamant that the date was wrong.|firm; adamant about
+aloof|(adj) xa cách, lạnh nhạt|He seemed aloof at first.|distant; remain aloof
+cynical|(adj) hoài nghi lòng tốt của người khác|Voters grew cynical about promises.|distrustful; a cynical view
+diffident|(adj) rụt rè, thiếu tự tin|The diffident student rarely raised a hand.|shy; a diffident manner
+disdain|(n) sự khinh thường|She looked at the menu with disdain.|contempt; disdain for
+earnest|(adj) nghiêm túc, chân thành|He made an earnest attempt to help.|sincere; in earnest
+empathy|(n) sự thấu cảm|Good nurses combine skill with empathy.|understanding; show empathy
+receptive|(adj) sẵn sàng tiếp nhận|The audience was receptive to new music.|open; receptive to
+reverence|(n) sự tôn kính|They spoke of the old teacher with reverence.|respect; reverence for
+wary|(adj) cảnh giác|Deer are wary of open ground.|cautious; wary of
+#Cảm xúc|Emotions
+assuage|(v) làm dịu|The doctor's words assuaged her fears.|soothe; assuage guilt
+dispel|(v) xua tan|The tour dispelled their doubts.|drive away; dispel doubts
+engender|(v) gây ra|The rule engendered resentment.|cause; engender trust
+alleviate|(v) làm nhẹ bớt|Cold cloths alleviate the itch.|relieve; alleviate pain
+anguish|(n) nỗi thống khổ|The letters reveal his anguish.|suffering; mental anguish
+apprehension|(n) sự lo sợ|She opened the envelope with apprehension.|anxiety; apprehension about
+bewilder|(v) làm bối rối|The maze of streets bewildered visitors.|confuse; bewildered by
+content|(adj) hài lòng|He was content to watch from the shore.|satisfied; content with
+dejected|(adj) chán nản|The team walked home dejected.|sad; look dejected
+despondent|(adj) tuyệt vọng, ủ rũ|He grew despondent after the third rejection.|hopeless; despondent over
+elated|(adj) vui sướng tột độ|They were elated by the news.|overjoyed; elated at
+enthrall|(v) mê hoặc|The storyteller enthralled the children.|captivate; enthralled by
+exasperate|(v) làm bực tức|The endless delays exasperated passengers.|irritate; exasperated by
+exhilarating|(adj) gây phấn khích|The descent was short but exhilarating.|thrilling; an exhilarating ride
+fervent|(adj) nồng nhiệt|She was a fervent supporter of free schools.|passionate; a fervent believer
+forlorn|(adj) bơ vơ, đáng thương|A forlorn dog waited at the station.|abandoned; a forlorn hope
+melancholy|(n) nỗi buồn man mác|A gentle melancholy runs through the song.|sadness; a sense of melancholy
+placate|(v) xoa dịu, làm nguôi giận|A refund did not placate the customer.|appease; placate critics
+poignant|(adj) xúc động, chua xót|The final letter is brief and poignant.|moving; a poignant scene
+remorse|(n) sự hối hận|He showed no remorse for the lie.|regret; feel remorse
+resentment|(n) sự oán giận|The unequal pay caused resentment.|bitterness; harbor resentment
+serene|(adj) thanh thản, yên bình|The lake was serene at dawn.|calm; a serene expression
+trepidation|(n) sự run sợ|They entered the cave with trepidation.|fear; with some trepidation
+wistful|(adj) bâng khuâng, nuối tiếc|She gave the old house a wistful look.|longing; a wistful smile
+zeal|(n) lòng nhiệt thành|He collected beetles with great zeal.|enthusiasm; zeal for
+#Tính cách|Character
+meticulous|(adj) tỉ mỉ|She kept meticulous notes.|careful, thorough; meticulous records
+ingenious|(adj) tài tình|It was an ingenious use of bamboo.|clever; an ingenious solution
+austere|(adj) giản dị, khắc khổ|The austere room held only a bed.|plain, strict; an austere life
+altruistic|(adj) vị tha|Her motives were not purely altruistic.|unselfish; an altruistic act
+ambitious|(adj) tham vọng|The plan was ambitious but clear.|determined; an ambitious goal
+amiable|(adj) dễ mến|The amiable captain knew every passenger.|friendly; an amiable host
+arrogant|(adj) kiêu ngạo|His arrogant tone lost him friends.|conceited; an arrogant assumption
+astute|(adj) tinh tường, sắc sảo|She was an astute judge of horses.|shrewd; an astute observation
+audacious|(adj) táo bạo|It was an audacious plan to cross alone.|bold; an audacious claim
+benevolent|(adj) nhân từ|A benevolent uncle paid for his schooling.|kind; a benevolent ruler
+conscientious|(adj) tận tâm, chu đáo|A conscientious worker checks twice.|careful; a conscientious student
+diligent|(adj) siêng năng|Years of diligent practice paid off.|hardworking; a diligent search
+docile|(adj) ngoan ngoãn, dễ bảo|The breed is docile and patient.|obedient; a docile animal
+eccentric|(adj) lập dị|The eccentric owner kept bees indoors.|odd; an eccentric habit
+frugal|(adj) tiết kiệm, đạm bạc|They lived on frugal meals of rice and greens.|thrifty; a frugal life
+gregarious|(adj) thích giao du, sống bầy đàn|Starlings are gregarious birds.|sociable; a gregarious host
+gullible|(adj) cả tin|The trick fooled only gullible tourists.|naive; a gullible audience
+industrious|(adj) cần cù|Industrious ants rebuilt the nest overnight.|hardworking; an industrious people
+insular|(adj) khép kín, thiển cận|The village was proud and insular.|narrow; an insular community
+intrepid|(adj) gan dạ|The intrepid climber set out at midnight.|fearless; an intrepid explorer
+magnanimous|(adj) hào hiệp|She was magnanimous in victory.|generous; a magnanimous gesture
+obstinate|(adj) cố chấp|The obstinate mule would not move.|stubborn; an obstinate refusal
+pretentious|(adj) khoa trương|The menu was pretentious, but the soup was good.|showy; pretentious language
+shrewd|(adj) khôn ngoan, tính toán giỏi|A shrewd trader never shows surprise.|clever; a shrewd investor
+unassuming|(adj) khiêm nhường|The unassuming clerk had written three novels.|modest; an unassuming manner
+#Nguyên nhân và kết quả|Cause and effect
+derive|(v) bắt nguồn|The word derives from Latin.|come from; derive from
+attribute|(v) quy cho; thuộc tính|Many attribute the change to climate.|credit; attribute to
+contingent|(adj) phụ thuộc vào|The trip is contingent on good weather.|dependent; contingent on
+inevitable|(adj) không tránh được|Some delay is inevitable.|unavoidable; an inevitable result
+inadvertent|(adj) vô ý|An inadvertent error changed the total.|unintentional; an inadvertent error
+arise|(v) nảy sinh|New questions arise from every answer.|emerge; arise from
+consequence|(n) hệ quả|The drought had serious consequences.|result; as a consequence
+determinant|(n) yếu tố quyết định|Rainfall is the main determinant of yield.|factor; a key determinant
+evade|(v) né tránh|The spider evades wasps by dropping on a thread.|avoid; evade capture
+factor|(n) yếu tố|Cost was one factor among many.|element; a contributing factor
+hinge on|(v) phụ thuộc hoàn toàn vào|The case hinges on one witness.|depend on; hinge on whether
+impetus|(n) động lực thúc đẩy|The fire gave impetus to stricter codes.|stimulus; provide impetus for
+implicate|(v) cho thấy có liên quan (điều xấu)|The study implicates diet in the disease.|involve; implicated in
+incentive|(n) sự khuyến khích|Lower fees gave students an incentive to apply.|motivation; a financial incentive
+induce|(v) gây ra, xui khiến|Warm milk may induce sleep.|cause; induce a reaction
+motive|(n) động cơ|The motive for the theft was never found.|reason; an ulterior motive
+outcome|(n) kết cục|No one could predict the outcome.|result; a positive outcome
+precipitate|(v) làm xảy ra đột ngột|A bank failure precipitated the crisis.|trigger; precipitate a crisis
+prompt|(v) thúc đẩy, khiến|The letter prompted an inquiry.|cause; prompt a response
+provoke|(v) khiêu khích; gây ra|The cartoon provoked laughter and anger.|arouse; provoke debate
+ramification|(n) hệ lụy|The ruling had ramifications far beyond the town.|consequence; legal ramifications
+repercussion|(n) hậu quả lan rộng|The strike had repercussions for years.|effect; serious repercussions
+spur|(v) thúc đẩy|The prize spurred a decade of research.|encourage; spur growth
+stem from|(v) bắt nguồn từ|His fear stems from an early accident.|arise from; stem from
+trigger|(v) kích hoạt|Dust can trigger an attack.|set off; trigger an event
+#Thí nghiệm khoa học|Scientific experiments
+anomaly|(n) điều bất thường|Researchers checked the anomaly twice.|irregularity; detect an anomaly
+aberration|(n) sự khác thường|One low score was an aberration in a strong year.|deviation; a mere aberration
+rigorous|(adj) nghiêm ngặt|The drug passed rigorous tests.|strict, thorough; rigorous testing
+exhaustive|(adj) đầy đủ mọi mặt|They made an exhaustive list of species.|complete; an exhaustive search
+calibrate|(v) hiệu chỉnh|The scale was calibrated each morning.|adjust; calibrate an instrument
+catalog|(v) lập danh mục|She cataloged more than 900 mosses.|record; catalog specimens
+component|(n) thành phần|Salt is a key component of the mixture.|part; an essential component
+composition|(n) thành phần cấu tạo; tác phẩm|The composition of the soil varies.|makeup; chemical composition
+control|(n) nhóm đối chứng|The plants in the control group got no light.|comparison; a control group
+correlation|(n) mối tương quan|There is a correlation between height and age.|link; a strong correlation
+detect|(v) phát hiện|Dogs can detect faint odors.|discover; detect a change
+fluid|(n) chất lỏng, chất lưu|The fluid turned blue when heated.|liquid; fluid dynamics
+magnitude|(n) độ lớn|They misjudged the magnitude of the task.|size; order of magnitude
+mechanism|(n) cơ chế|The mechanism behind the glow is unknown.|process; a defense mechanism
+molecule|(n) phân tử|A water molecule has three atoms.|particle; organic molecules
+observe|(v) quan sát, nhận thấy|They observed the nest for a month.|watch; observe that
+phenomenon|(n) hiện tượng|The phenomenon occurs only at high altitude.|occurrence; a natural phenomenon
+precise|(adj) chính xác|The cut must be precise.|exact; precise measurements
+procedure|(n) quy trình|The procedure takes four hours.|method; follow a procedure
+proportional|(adj) tỉ lệ với|The cost is proportional to the distance.|relative; proportional to
+replicate|(v) lặp lại (thí nghiệm); sao chép|Two teams failed to replicate the result.|repeat; replicate a study
+specimen|(n) mẫu vật|The specimen is kept in alcohol.|sample; a rare specimen
+synthesize|(v) tổng hợp|Chemists synthesized the dye in 1868.|combine; synthesize information
+variable|(n) biến số|Temperature was the only variable they changed.|factor; control for a variable
+yielding|(adj) mềm, dễ uốn; nhượng bộ|The moss is soft and yielding.|soft; a yielding surface
+#Sinh vật và hệ sinh thái|Living things and ecosystems
+indigenous|(adj) bản địa|The plant is indigenous to Vietnam.|native; indigenous to
+susceptible|(adj) dễ bị ảnh hưởng|Young plants are susceptible to frost.|vulnerable; susceptible to
+viable|(adj) khả thi, sống được|Only two seeds were viable.|workable; a viable option
+latent|(adj) tiềm ẩn|The virus can remain latent for years.|hidden, dormant; latent talent
+abundant|(adj) dồi dào|Fish are abundant near the reef.|plentiful; abundant rainfall
+adverse|(adj) bất lợi|The drug had few adverse effects.|harmful; adverse conditions
+aquatic|(adj) sống dưới nước|The pond is full of aquatic plants.|water-based; aquatic life
+biodiversity|(n) đa dạng sinh học|Hedges increase biodiversity on farms.|variety of life; protect biodiversity
+camouflage|(n) sự ngụy trang|Its spots serve as camouflage.|disguise; natural camouflage
+dormant|(adj) ngủ yên, tạm ngừng hoạt động|The seeds lay dormant for a century.|inactive; lie dormant
+extinct|(adj) tuyệt chủng|The bird has been extinct since 1844.|vanished; become extinct
+fauna|(n) hệ động vật|The island's fauna includes a tiny deer.|animals; flora and fauna
+forage|(v) kiếm ăn|Bees forage within a few miles of the hive.|search for food; forage for
+habitat|(n) môi trường sống|The marsh is a habitat for cranes.|home; habitat loss
+hibernate|(v) ngủ đông|Bears hibernate through the coldest months.|sleep; hibernate until
+hybrid|(n) giống lai; vật kết hợp|The rose is a hybrid of two wild kinds.|cross; a hybrid of
+invasive|(adj) xâm lấn|An invasive vine covers the fence.|spreading; an invasive species
+lush|(adj) xanh tươi, um tùm|Lush grass grows by the spring.|thick; lush vegetation
+nocturnal|(adj) hoạt động về đêm|Owls are mostly nocturnal.|night-active; nocturnal animals
+omnivorous|(adj) ăn tạp|Crows are omnivorous and clever.|eating everything; an omnivorous diet
+organism|(n) sinh vật|A single drop holds thousands of organisms.|living thing; a living organism
+predator|(n) động vật săn mồi|The snail has few predators.|hunter; a natural predator
+prey|(n) con mồi|The owl hears its prey under the snow.|victim; prey on
+symbiotic|(adj) cộng sinh|The ant and the tree have a symbiotic bond.|mutually helpful; a symbiotic relationship
+thrive|(v) phát triển mạnh|Ferns thrive in shade.|flourish; thrive on
+#Trái đất và khí hậu|Earth and climate
+arid|(adj) khô cằn|Few crops grow in this arid valley.|dry; an arid climate
+barren|(adj) cằn cỗi|The slope is barren above the tree line.|infertile; a barren landscape
+canopy|(n) tán rừng|Monkeys rarely leave the canopy.|leaf cover; the forest canopy
+climatic|(adj) thuộc khí hậu|Tree rings record climatic changes.|of climate; climatic conditions
+crater|(n) miệng núi lửa, hố|Rain filled the crater long ago.|hole; an impact crater
+desolate|(adj) hoang vắng|The road crosses a desolate plain.|empty; a desolate landscape
+drought|(n) hạn hán|The drought lasted three years.|dry spell; severe drought
+emission|(n) khí thải, sự phát ra|Emissions fell after the plant closed.|release; carbon emissions
+fertile|(adj) màu mỡ|Ash made the soil fertile.|productive; fertile ground for
+fossil|(n) hóa thạch|The fossil shows a feathered tail.|remains; the fossil record
+glacial|(adj) thuộc băng hà; rất chậm|Talks moved at a glacial pace.|icy; glacial melt
+immense|(adj) mênh mông|An immense sheet of ice covered the land.|huge; immense pressure
+inundate|(v) làm ngập; dồn dập|Spring floods inundate the lower fields.|flood; inundated with
+irrigate|(v) tưới tiêu|Farmers irrigate with water from the canal.|water; irrigate crops
+mineral|(n) khoáng chất|The spring water is rich in minerals.|inorganic matter; mineral deposits
+permeate|(v) thấm qua, lan khắp|Smoke permeated every room.|penetrate; permeate through
+porous|(adj) xốp, có lỗ|Water drains through the porous rock.|absorbent; porous material
+precipitation|(n) lượng mưa, tuyết|Annual precipitation is under ten inches.|rain, snow; heavy precipitation
+sediment|(n) trầm tích|Sediment settled on the lake floor.|deposit; layers of sediment
+seismic|(adj) thuộc địa chấn; rất lớn|The device records seismic waves.|of earthquakes; a seismic shift
+temperate|(adj) ôn hòa|The coast has a temperate climate.|mild; temperate regions
+terrain|(n) địa hình|The terrain is too steep for carts.|ground; rough terrain
+torrential|(adj) như trút (mưa)|Torrential rain closed the pass.|heavy; torrential downpour
+verdant|(adj) xanh mướt|Verdant hills surround the town.|green; a verdant valley
+vast|(adj) rộng lớn|The vast desert has only two wells.|enormous; a vast majority
+#Lịch sử và khảo cổ|History and archaeology
+anachronism|(n) sự lệch thời đại|A clock in ancient Rome would be an anachronism.|misplaced in time; an obvious anachronism
+authentic|(adj) thật|Tests showed that the letter was authentic.|genuine; an authentic document
+notorious|(adj) khét tiếng|The road is notorious for accidents.|infamous; notorious for
+antiquity|(n) thời cổ đại|The road dates from antiquity.|ancient times; in antiquity
+archaic|(adj) cổ xưa|The law uses archaic language.|old-fashioned; an archaic term
+artifact|(n) hiện vật|The artifact was found near the hearth.|object; ancient artifacts
+chronicle|(v) ghi chép theo thời gian|The book chronicles a failed expedition.|record; chronicle the rise of
+commemorate|(v) tưởng niệm|A plaque commemorates the rescue.|honor; commemorate an event
+conquest|(n) cuộc chinh phục|The conquest lasted twenty years.|victory; military conquest
+decipher|(v) giải mã|She deciphered the faded letters.|decode; decipher a code
+descendant|(n) hậu duệ|His descendants still own the mill.|offspring; a descendant of
+dynasty|(n) triều đại|The dynasty ruled for three centuries.|ruling family; the Ming dynasty
+excavate|(v) khai quật|They excavated the well by hand.|dig; excavate a site
+exile|(n) sự lưu đày|He wrote his best work in exile.|banishment; live in exile
+heritage|(n) di sản|The songs are part of the town's heritage.|legacy; cultural heritage
+inscription|(n) chữ khắc|The inscription names the builder.|engraving; a stone inscription
+legacy|(n) di sản để lại|Her legacy is a network of free clinics.|inheritance; leave a legacy
+monumental|(adj) đồ sộ, to lớn|The wall was a monumental effort.|massive; a monumental task
+nomadic|(adj) du mục|Nomadic herders cross the plain each spring.|wandering; a nomadic people
+pioneer|(n) người tiên phong|She was a pioneer of underwater film.|innovator; a pioneer in
+relic|(n) di vật|The bell is a relic of the old chapel.|remnant; a relic of the past
+remnant|(n) tàn dư|Only a remnant of the forest survives.|remainder; remnants of
+revolt|(n) cuộc nổi dậy|A tax on salt caused the revolt.|uprising; a peasant revolt
+settlement|(n) khu định cư; sự dàn xếp|The settlement grew around a ford.|colony; reach a settlement
+unearth|(v) đào lên, khám phá|Builders unearthed a Roman floor.|dig up; unearth evidence
+#Luật pháp và chính quyền|Law and government
+relinquish|(v) từ bỏ|She relinquished her seat.|give up; relinquish control
+arbitrary|(adj) tùy tiện|The limit of ten seemed arbitrary.|random; an arbitrary decision
+abolish|(v) bãi bỏ|The state abolished the tax in 1910.|end; abolish a law
+amend|(v) sửa đổi (luật)|The council amended the charter.|revise; amend the constitution
+authority|(n) quyền lực; chuyên gia|He is an authority on medieval law.|power; an authority on
+autonomy|(n) quyền tự trị|The region gained autonomy.|independence; have autonomy
+coerce|(v) ép buộc|No one coerced her to sign.|force; coerce into
+comply|(v) tuân thủ|Factories must comply with the new rules.|obey; comply with
+constituent|(n) cử tri; thành phần|The senator wrote to every constituent.|voter; a constituent part
+enact|(v) ban hành|The city enacted a ban on loud engines.|pass; enact legislation
+enforce|(v) thực thi|The rule was rarely enforced.|impose; enforce a law
+exempt|(adj) được miễn|Small farms are exempt from the tax.|excused; exempt from
+impose|(v) áp đặt|The king imposed a tax on windows.|force; impose restrictions
+jurisdiction|(n) quyền tài phán|The island lies outside their jurisdiction.|authority; within the jurisdiction of
+legislation|(n) pháp luật, việc lập pháp|The legislation passed by one vote.|law; propose legislation
+legitimate|(adj) hợp pháp, chính đáng|She had a legitimate complaint.|lawful; a legitimate concern
+mandate|(n) sự ủy nhiệm, mệnh lệnh|The mayor claimed a mandate for reform.|order; a clear mandate
+oversight|(n) sự giám sát; sơ suất|Because of an oversight, no one was paid.|error; supervision; under the oversight of
+petition|(n) đơn kiến nghị|The petition carried two thousand names.|appeal; sign a petition
+prohibit|(v) cấm|Signs prohibit fishing here.|ban; prohibit from
+ratify|(v) phê chuẩn|Nine states ratified the treaty.|approve; ratify an agreement
+regime|(n) chế độ|The old regime fell without a shot.|government; a strict regime
+repeal|(v) hủy bỏ (luật)|The unpopular law was repealed.|cancel; repeal a law
+sovereignty|(n) chủ quyền|The treaty recognized the island's sovereignty.|independence; national sovereignty
+unilateral|(adj) đơn phương|It was a unilateral decision.|one-sided; unilateral action
+#Kinh tế và công việc|Economy and work
+feasible|(adj) khả thi|The plan is feasible but costly.|possible; economically feasible
+affluent|(adj) giàu có|The canal passes an affluent suburb.|wealthy; an affluent family
+allocate|(v) phân bổ|The city allocated funds for parks.|assign; allocate resources
+commerce|(n) thương mại|The river carried most of the region's commerce.|trade; international commerce
+commodity|(n) hàng hóa|Salt was once a precious commodity.|good; a valuable commodity
+compensate|(v) bù đắp, đền bù|Longer days compensate for the short season.|make up; compensate for
+competent|(adj) có năng lực|She was a competent rather than a brilliant pilot.|capable; a competent worker
+consume|(v) tiêu thụ|The furnace consumes a ton of coal a day.|use up; time-consuming
+deficit|(n) sự thâm hụt|The museum ran a small deficit.|shortage; a budget deficit
+endeavor|(n) nỗ lực, công cuộc|Mapping the cave was a joint endeavor.|effort; a scientific endeavor
+enterprise|(n) doanh nghiệp; sự nghiệp|The bakery was a family enterprise.|venture; private enterprise
+expenditure|(n) chi tiêu|Expenditure on roads doubled.|spending; public expenditure
+finite|(adj) hữu hạn|Coal is a finite resource.|limited; a finite number
+impoverished|(adj) nghèo khó|He grew up in an impoverished district.|poor; an impoverished region
+inflate|(v) thổi phồng; làm tăng giá|Dealers inflated the price.|swell; inflate a claim
+lucrative|(adj) sinh lời nhiều|The trade in dyes was lucrative.|profitable; a lucrative career
+merchant|(n) thương nhân|A silk merchant paid for the chapel.|trader; a wealthy merchant
+obligation|(n) nghĩa vụ|The loan came with no obligation.|duty; a moral obligation
+optimal|(adj) tối ưu|Seventy degrees is the optimal temperature.|best; optimal conditions
+prosperity|(n) sự thịnh vượng|The harbor brought prosperity.|wealth; economic prosperity
+revenue|(n) doanh thu|Ticket revenue covered half the cost.|income; generate revenue
+stringent|(adj) nghiêm ngặt|The factory follows stringent rules.|strict; stringent standards
+subsidize|(v) trợ cấp|The state subsidizes the ferry.|fund; heavily subsidized
+surplus|(n) phần dư|They sold the surplus grain.|excess; a trade surplus
+vocation|(n) nghề nghiệp, thiên hướng|Teaching was her true vocation.|calling; find one's vocation
+#Xã hội và văn hóa|Society and culture
+assimilate|(v) đồng hóa, hòa nhập|New words assimilate quickly into a language.|absorb; assimilate into
+communal|(adj) chung, cộng đồng|They cook in a communal kitchen.|shared; communal land
+convention|(n) quy ước, tập quán|She ignored the conventions of the sonnet.|custom; by convention
+cosmopolitan|(adj) đa văn hóa, thế giới|The port was noisy and cosmopolitan.|worldly; a cosmopolitan city
+demographic|(adj) thuộc nhân khẩu học|A demographic change emptied the schools.|of population; demographic data
+diaspora|(n) cộng đồng xa xứ|Recipes traveled with the diaspora.|scattered people; the Vietnamese diaspora
+disparity|(n) sự chênh lệch|The disparity in pay is shrinking.|inequality; a disparity between
+egalitarian|(adj) bình đẳng|The crew was unusually egalitarian.|equal; an egalitarian society
+elite|(n) tầng lớp tinh hoa|Only the elite could afford sugar.|upper class; the ruling elite
+ethnic|(adj) thuộc dân tộc|The valley is home to five ethnic groups.|cultural; ethnic minorities
+folklore|(n) văn học dân gian|Foxes are clever in local folklore.|legends; local folklore
+hierarchy|(n) hệ thống thứ bậc|Wolves live in a strict hierarchy.|ranking; a social hierarchy
+hospitable|(adj) hiếu khách; dễ sống|Few planets are hospitable to life.|welcoming; hospitable to
+integrate|(v) hội nhập, kết hợp|The course integrates music and math.|combine; integrate into
+kinship|(n) quan hệ họ hàng|Kinship decided who could farm the land.|family ties; a sense of kinship
+marginalize|(v) gạt ra bên lề|The new law marginalized small tenants.|exclude; marginalized groups
+norm|(n) chuẩn mực|Early marriage was the norm.|standard; social norms
+ostracize|(v) tẩy chay|The village ostracized the informer.|exclude; ostracized by
+prejudice|(n) định kiến|The jury set aside its prejudice.|bias; overcome prejudice
+rite|(n) nghi lễ|The dance is part of a harvest rite.|ceremony; a rite of passage
+secular|(adj) thế tục|He wrote both sacred and secular music.|nonreligious; a secular state
+stereotype|(n) khuôn mẫu rập khuôn|The film breaks an old stereotype.|cliché; a common stereotype
+stigma|(n) sự kỳ thị, vết nhơ|There is less stigma attached to debt now.|shame; a social stigma
+urban|(adj) thuộc đô thị|Urban foxes have shorter snouts.|city; urban planning
+vernacular|(n) tiếng nói bản địa, thường ngày|He chose to write in the vernacular.|everyday language; in the vernacular
+#Nghệ thuật|The arts
+aesthetic|(adj) thuộc thẩm mỹ|The choice was aesthetic, not practical.|artistic; aesthetic appeal
+abstract|(adj) trừu tượng|The idea stayed abstract until she drew it.|theoretical; abstract art
+emulate|(v) noi theo|Young players emulate her style.|imitate; emulate a hero
+hackneyed|(adj) sáo mòn|Avoid hackneyed phrases.|overused; a hackneyed plot
+restrained|(adj) tiết chế|The acting is quiet and restrained.|controlled; a restrained performance
+nuance|(n) sắc thái|Translation loses some nuance.|subtlety; nuances of meaning
+acoustic|(adj) thuộc âm thanh|The hall has fine acoustic qualities.|of sound; acoustic design
+avant-garde|(adj) tiên phong, thể nghiệm|The avant-garde troupe performed in the dark.|experimental; avant-garde art
+choreograph|(v) biên đạo múa|She choreographed the dance in silence.|arrange; choreograph a ballet
+connoisseur|(n) người sành sỏi|A connoisseur can date a vase by touch.|expert; a connoisseur of
+contemporary|(adj) đương đại; cùng thời|The museum shows contemporary glass.|modern; a contemporary of
+derivative|(adj) bắt chước, thiếu sáng tạo|Critics called the design derivative.|unoriginal; a derivative work
+discordant|(adj) chói tai, không hòa hợp|The piece ends on a discordant note.|clashing; discordant voices
+ensemble|(n) nhóm biểu diễn; tổng thể|The ensemble has no conductor.|group; a string ensemble
+flamboyant|(adj) phô trương, rực rỡ|His costumes were flamboyant.|showy; a flamboyant style
+genre|(n) thể loại|She invented a new genre of comic.|type; a literary genre
+improvise|(v) ứng biến|The pianist improvised for an hour.|make up; improvise a solution
+innovative|(adj) sáng tạo, đổi mới|The innovative stage could turn in seconds.|original; an innovative approach
+masterpiece|(n) kiệt tác|The altar is a masterpiece of carving.|great work; a masterpiece of
+medium|(n) chất liệu, phương tiện|Clay was her favorite medium.|material; the medium of film
+mural|(n) tranh tường|The mural covers the whole station.|wall painting; paint a mural
+ornate|(adj) trang trí cầu kỳ|The gate is ornate and heavy.|decorated; an ornate frame
+repertoire|(n) vốn tiết mục, vốn kỹ năng|The bird has a repertoire of forty songs.|collection; a wide repertoire
+vibrant|(adj) sống động|The market is loud and vibrant.|lively; vibrant colors
+virtuoso|(n) bậc thầy biểu diễn|The violin virtuoso practiced scales daily.|master; a piano virtuoso
+#Văn chương|Literature
+didactic|(adj) mang tính dạy dỗ|The story is lively, never didactic.|instructive; a didactic tone
+embellish|(v) thêm thắt|He embellished the story each time.|decorate, exaggerate; embellish a story
+prosaic|(adj) bình thường, khô khan|The truth was more prosaic than the legend.|ordinary; a prosaic explanation
+allegory|(n) truyện ngụ ý|The tale is an allegory about greed.|symbolic story; an allegory of
+anecdote|(n) giai thoại|He opened with an anecdote about a goat.|short story; a personal anecdote
+connotation|(n) nghĩa hàm ẩn|The word has a negative connotation.|implication; a positive connotation
+critique|(n) bài phê bình|Her critique of the novel was fair.|review; a critique of
+epic|(adj) hoành tráng, mang tính sử thi|It was an epic journey across the ice.|grand; an epic poem
+excerpt|(n) đoạn trích|He read an excerpt from the diary.|passage; an excerpt from
+figurative|(adj) theo nghĩa bóng|She meant "drowning" in a figurative sense.|metaphorical; figurative language
+genius|(n) thiên tài|Her genius lay in making hard things plain.|brilliance; a stroke of genius
+irony|(n) sự trớ trêu, mỉa mai|The irony is that the lock had no key.|opposite of expected; a touch of irony
+literal|(adj) theo nghĩa đen|A literal translation loses the joke.|exact; in the literal sense
+memoir|(n) hồi ký|The memoir covers only one summer.|life story; publish a memoir
+motif|(n) họa tiết, mô-típ lặp lại|Birds are a motif in his poems.|theme; a recurring motif
+narrative|(n) câu chuyện, lối kể|The narrative moves backward in time.|story; a first-person narrative
+parody|(n) sự nhại|The sketch is a parody of a news show.|spoof; a parody of
+prose|(n) văn xuôi|His prose is plain and quick.|ordinary writing; prose style
+protagonist|(n) nhân vật chính|The protagonist never gives her name.|main character; the novel's protagonist
+rhetoric|(n) thuật hùng biện; lời hoa mỹ|Behind the rhetoric there was no plan.|persuasive language; political rhetoric
+satire|(n) văn trào phúng|The play is a satire on polite manners.|mockery; political satire
+sentimental|(adj) ủy mị, nặng tình cảm|The ending is sentimental.|emotional; sentimental value
+stanza|(n) khổ thơ|The last stanza has only two lines.|verse; the opening stanza
+transcend|(v) vượt lên trên|The song transcends its simple words.|go beyond; transcend boundaries
+whimsical|(adj) ngộ nghĩnh, bay bổng|The chairs have whimsical bird feet.|playful; a whimsical tale
+#Phổ biến và hiếm gặp|Common and rare
+ubiquitous|(adj) có mặt khắp nơi|Coffee shops are ubiquitous here.|everywhere; ubiquitous in
+pervasive|(adj) lan khắp|Plastic is pervasive in the ocean.|widespread; a pervasive problem
+prevalent|(adj) phổ biến|The habit is prevalent among teenagers.|widespread; prevalent among
+predominant|(adj) chiếm ưu thế|Red is the predominant color.|main; the predominant view
+unprecedented|(adj) chưa từng có|The flood was unprecedented.|new, unmatched; unprecedented growth
+sporadic|(adj) lác đác|Sporadic rain fell all day.|occasional; sporadic rain
+solitary|(adj) đơn độc|Tigers are solitary hunters.|alone; a solitary figure
+novel|(adj) mới lạ|They tried a novel approach.|new, original; a novel idea
+mundane|(adj) tầm thường, hằng ngày|He finds beauty in mundane objects.|ordinary; mundane tasks
+atypical|(adj) không điển hình|The case was atypical of the disease.|unusual; atypical behavior
+commonplace|(adj) thường thấy|Glass was not yet commonplace.|ordinary; become commonplace
+conventional|(adj) theo thông lệ|She rejected the conventional layout.|traditional; conventional wisdom
+customary|(adj) theo lệ|It is customary to remove one's shoes.|usual; as is customary
+endemic|(adj) đặc hữu|The lemur is endemic to Madagascar.|native; endemic to
+exotic|(adj) ngoại lai, lạ|Exotic fruit filled the stall.|foreign; an exotic plant
+extraordinary|(adj) phi thường|The child had an extraordinary memory.|remarkable; an extraordinary feat
+infrequent|(adj) không thường xuyên|Trains here are infrequent.|rare; infrequent visits
+intermittent|(adj) ngắt quãng|The signal was weak and intermittent.|periodic; intermittent noise
+peculiar|(adj) kỳ lạ; riêng có của|The custom is peculiar to one valley.|odd; peculiar to
+rampant|(adj) lan tràn không kiểm soát|Rumors were rampant that week.|unchecked; run rampant
+singular|(adj) độc nhất, phi thường|It was a night of singular beauty.|unique; a singular achievement
+sparse|(adj) thưa thớt|Trees are sparse on the plateau.|thin; sparse vegetation
+unconventional|(adj) phá lệ|Her unconventional grip won matches.|unusual; an unconventional method
+uncanny|(adj) kỳ lạ đến khó tin|He has an uncanny sense of time.|eerie; an uncanny ability
+widespread|(adj) lan rộng|The damage was widespread.|extensive; widespread support
+#Quan trọng và không quan trọng|Important and unimportant
+trivial|(adj) không quan trọng|The error was not trivial.|unimportant; a trivial matter
+peripheral|(adj) bên lề|Cost was a peripheral concern.|secondary; peripheral to
+superficial|(adj) hời hợt, bề mặt|The likeness is only superficial.|shallow; a superficial resemblance
+redundant|(adj) thừa|The second lock is redundant.|unnecessary; redundant information
+central|(adj) trung tâm, cốt yếu|Water is central to the story.|key; central to
+crucial|(adj) cực kỳ quan trọng|Timing is crucial in the final act.|vital; a crucial step
+dispensable|(adj) có thể bỏ đi|The second chapter is dispensable.|unnecessary; easily dispensable
+eminent|(adj) lỗi lạc|An eminent surgeon examined the bones.|distinguished; an eminent scholar
+extraneous|(adj) không liên quan, thừa|She cut every extraneous word.|irrelevant; extraneous details
+fundamental|(adj) căn bản|There is a fundamental flaw in the design.|basic; fundamental to
+imperative|(adj) bắt buộc, cấp thiết|It is imperative that the valve stay shut.|essential; an imperative need
+inconsequential|(adj) không đáng kể|The delay was inconsequential.|minor; an inconsequential detail
+indispensable|(adj) không thể thiếu|The dog was indispensable to the shepherd.|essential; indispensable to
+integral|(adj) không thể tách rời|Music is integral to the festival.|essential; an integral part
+irrelevant|(adj) không liên quan|His age is irrelevant to the question.|unrelated; irrelevant to
+momentous|(adj) trọng đại|It was a momentous day for the town.|historic; a momentous decision
+paramount|(adj) tối quan trọng|Safety is paramount at this height.|supreme; of paramount importance
+pivotal|(adj) then chốt, bản lề|She played a pivotal role in the talks.|key; a pivotal moment
+primary|(adj) chính, đầu tiên|The primary goal was speed.|main; the primary source
+prominent|(adj) nổi bật|A prominent scar crossed his chin.|noticeable; a prominent figure
+renowned|(adj) nổi tiếng|The town is renowned for its bells.|famous; renowned for
+significant|(adj) đáng kể; có ý nghĩa|There was a significant drop in noise.|important; a significant difference
+subordinate|(adj) phụ, cấp dưới|Cost was subordinate to beauty.|secondary; subordinate to
+trifling|(adj) vặt vãnh|They quarreled over a trifling sum.|trivial; a trifling matter
+vital|(adj) sống còn|Bees play a vital role in farming.|essential; vital to
+#Mức độ và số lượng|Degree and quantity
+ample|(adj) dư dả|There was ample time to repair the net.|plenty of; ample evidence
+approximate|(adj) xấp xỉ|The dates are approximate.|rough; an approximate figure
+aggregate|(n) tổng gộp|In aggregate, the small gifts paid for a school.|total; in aggregate
+colossal|(adj) khổng lồ|A colossal statue guards the harbor.|huge; a colossal mistake
+comprehensive|(adj) toàn diện|It is the most comprehensive guide to mosses.|complete; a comprehensive review
+considerable|(adj) đáng kể|The move took considerable effort.|large; considerable influence
+copious|(adj) dồi dào|He took copious notes in tiny script.|abundant; copious amounts
+disproportionate|(adj) không cân xứng|A few cars cause a disproportionate share of the smoke.|unequal; disproportionate to
+dearth|(n) sự khan hiếm|There is a dearth of records from that decade.|scarcity; a dearth of
+excessive|(adj) quá mức|Excessive heat warps the wood.|too much; excessive force
+exponential|(adj) theo cấp số nhân|The colony showed exponential growth.|very rapid; exponential growth
+extensive|(adj) rộng, bao quát|Fire caused extensive damage.|wide; extensive research
+incremental|(adj) tăng dần từng chút|The gains were small and incremental.|gradual; incremental progress
+infinite|(adj) vô hạn|She has infinite patience with beginners.|endless; an infinite number
+marginal|(adj) rất nhỏ; bên lề|The new engine brought only a marginal gain.|slight; a marginal improvement
+minuscule|(adj) nhỏ xíu|The text is minuscule but legible.|tiny; a minuscule amount
+minute|(adj) cực nhỏ, chi tiết|The jar held minute traces of oil.|tiny; in minute detail
+multitude|(n) vô số|A multitude of insects circled the lamp.|crowd; a multitude of
+myriad|(adj) vô vàn|The reef shelters myriad small fish.|countless; myriad ways
+nominal|(adj) trên danh nghĩa; không đáng kể|Visitors pay a nominal fee.|token; a nominal charge
+paucity|(n) sự ít ỏi|The paucity of trees surprised the settlers.|shortage; a paucity of
+plethora|(n) sự thừa thãi|A plethora of signs confused drivers.|excess; a plethora of
+profuse|(adj) nhiều, tuôn tràn|He offered profuse apologies.|abundant; profuse thanks
+sufficient|(adj) đủ|One lamp was sufficient for the room.|enough; sufficient to
+substantial|(adj) lớn, đáng kể|They paid a substantial fine.|large; a substantial increase
+#Thời gian và thứ tự|Time and order
+precede|(v) đi trước|A drought preceded the famine.|come before; precede a noun
+subsequent|(adj) tiếp sau|Subsequent studies found no effect.|following; subsequent to
+anticipate|(v) đoán trước|Few people anticipated the result.|expect, foresee; anticipate a problem
+obsolete|(adj) lỗi thời|Phones made the device obsolete.|outdated; render obsolete
+antecedent|(n) điều có trước, tiền thân|The dance has antecedents in older rituals.|forerunner; historical antecedents
+antiquated|(adj) cổ lỗ|The office used an antiquated switchboard.|outdated; antiquated equipment
+belated|(adj) muộn màng|She received belated praise.|late; a belated apology
+brevity|(n) sự ngắn ngủi, ngắn gọn|The brevity of summer makes it precious.|shortness; for brevity
+chronological|(adj) theo trình tự thời gian|The letters are in chronological order.|time-ordered; chronological order
+concurrent|(adj) đồng thời|She held two concurrent posts.|simultaneous; concurrent with
+decade|(n) thập kỷ|The repairs took a decade.|ten years; over the past decade
+era|(n) thời đại|The invention opened a new era.|period; the postwar era
+imminent|(adj) sắp xảy ra|The sailors knew a storm was imminent.|approaching; imminent danger
+inception|(n) sự khởi đầu|The club has had one rule since its inception.|beginning; since its inception
+incipient|(adj) mới chớm|He noticed an incipient crack in the beam.|beginning; an incipient crisis
+initiate|(v) khởi xướng|The nurses initiated the reform.|start; initiate a project
+interim|(adj) tạm thời, lâm thời|An interim director ran the zoo.|temporary; in the interim
+interval|(n) khoảng cách, quãng nghỉ|Bells rang at intervals of an hour.|gap; at regular intervals
+nascent|(adj) mới hình thành|The nascent film industry needed light.|emerging; a nascent movement
+postpone|(v) hoãn|They postponed the launch twice.|delay; postpone until
+predecessor|(n) người tiền nhiệm, vật có trước|The new bridge is lighter than its predecessor.|forerunner; its immediate predecessor
+premature|(adj) quá sớm|It would be premature to celebrate.|too early; a premature conclusion
+prolong|(v) kéo dài|Cool air prolongs the life of cut flowers.|extend; prolong the debate
+simultaneous|(adj) đồng thời|The two flashes were nearly simultaneous.|concurrent; simultaneous with
+successive|(adj) liên tiếp|Rain fell on six successive days.|consecutive; successive generations
+#Khó khăn và nguy hiểm|Difficulty and danger
+precarious|(adj) bấp bênh|The house stood in a precarious position.|risky, unstable; a precarious balance
+tedious|(adj) tẻ nhạt|Copying the data was tedious.|boring; a tedious task
+futile|(adj) vô ích|Efforts to save the ship were futile.|pointless; a futile attempt
+ominous|(adj) báo điềm xấu|Ominous clouds gathered.|threatening; an ominous silence
+detrimental|(adj) có hại|Too much water is detrimental to cacti.|harmful; detrimental to
+adversity|(n) nghịch cảnh|The crew showed calm in adversity.|hardship; overcome adversity
+arduous|(adj) gian khổ|The arduous climb took nine days.|difficult; an arduous journey
+burdensome|(adj) nặng nề|The paperwork became burdensome.|heavy; a burdensome duty
+catastrophe|(n) thảm họa|A single spark could cause a catastrophe.|disaster; avert a catastrophe
+cumbersome|(adj) cồng kềnh|The old camera was cumbersome.|bulky; a cumbersome process
+daunting|(adj) làm nản lòng|The list of tasks was daunting.|intimidating; a daunting challenge
+dilemma|(n) tình thế tiến thoái lưỡng nan|He faced a dilemma: leave or lie.|hard choice; a moral dilemma
+dire|(adj) thảm khốc, cấp bách|The warning was dire but accurate.|terrible; dire consequences
+exacting|(adj) đòi hỏi khắt khe|She was an exacting teacher.|demanding; exacting standards
+formidable|(adj) đáng gờm|The wall was a formidable barrier.|impressive; a formidable opponent
+grueling|(adj) kiệt sức|The race is a grueling test.|exhausting; a grueling schedule
+hazardous|(adj) nguy hiểm|Ice made the steps hazardous.|dangerous; hazardous waste
+jeopardize|(v) gây nguy hiểm cho|One error could jeopardize the mission.|endanger; jeopardize a career
+lethal|(adj) gây chết người|The berries are lethal to dogs.|deadly; a lethal dose
+onerous|(adj) nặng nhọc, phiền hà|The lease had onerous terms.|burdensome; an onerous task
+peril|(n) hiểm họa|They ignored the peril of thin ice.|danger; in peril
+plight|(n) cảnh ngộ khốn khó|The film drew attention to the miners' plight.|hardship; the plight of
+predicament|(n) tình thế khó xử|She laughed at her own predicament.|difficulty; a financial predicament
+treacherous|(adj) nguy hiểm khôn lường; phản trắc|The path is treacherous after dark.|dangerous; treacherous waters
+vulnerable|(adj) dễ bị tổn thương|Young trees are vulnerable to wind.|exposed; vulnerable to
+#Hiệu quả và thành công|Effectiveness and success
+compelling|(adj) thuyết phục, lôi cuốn|They made a compelling case for change.|convincing; compelling evidence
+versatile|(adj) đa năng|Rice is a versatile grain.|adaptable; a versatile tool
+tangible|(adj) cụ thể, sờ được|The program produced tangible gains.|concrete; tangible benefits
+ameliorate|(v) cải thiện|New drains ameliorated the flooding.|improve; ameliorate conditions
+accomplish|(v) hoàn thành|She accomplished in a day what took others a week.|achieve; accomplish a goal
+adept|(adj) thành thạo|He is adept at reading old maps.|skilled; adept at
+advantageous|(adj) có lợi|The timing was advantageous.|beneficial; advantageous to
+beneficial|(adj) có ích|Shade is beneficial to young coffee plants.|helpful; beneficial to
+capitalize on|(v) tận dụng|The town capitalized on its hot springs.|exploit; capitalize on
+effective|(adj) có hiệu quả|The simplest trap was the most effective.|successful; effective against
+efficacy|(n) hiệu lực|Doctors tested the drug's efficacy.|effectiveness; the efficacy of
+efficient|(adj) năng suất, ít hao phí|Birds are efficient gliders.|economical; an efficient system
+expedite|(v) đẩy nhanh|A second crew expedited the repairs.|speed up; expedite the process
+fruitful|(adj) có kết quả tốt|The meeting was brief but fruitful.|productive; a fruitful discussion
+instrumental|(adj) đóng vai trò quan trọng|She was instrumental in saving the hall.|crucial; instrumental in
+overcome|(v) vượt qua|They overcame the lack of wood by using bone.|conquer; overcome an obstacle
+potent|(adj) mạnh, có hiệu lực|The spice is potent in tiny amounts.|powerful; a potent symbol
+practical|(adj) thực tiễn|The design is elegant but not practical.|useful; practical advice
+proficient|(adj) thông thạo|He became proficient in three dialects.|skilled; proficient in
+remedy|(n) phương thuốc, cách khắc phục|Honey is an old remedy for coughs.|cure; a remedy for
+resourceful|(adj) tháo vát|A resourceful cook wastes nothing.|inventive; a resourceful leader
+streamline|(v) tinh gọn|The new form streamlined the process.|simplify; streamline production
+surpass|(v) vượt trội hơn|The copy surpassed the original.|exceed; surpass expectations
+surmount|(v) vượt qua (trở ngại)|She surmounted every obstacle but one.|overcome; surmount a difficulty
+utilize|(v) sử dụng|The mill utilizes the force of the tide.|use; utilize resources
+#Thật và giả|True and false
+distort|(v) bóp méo|The lens distorts the edges.|misrepresent; distort the truth
+paradox|(n) nghịch lý|It is a paradox that ice can keep plants warm.|contradiction; an apparent paradox
+artificial|(adj) nhân tạo, giả tạo|The lake is artificial.|man-made; artificial light
+bias|(n) thiên kiến|The survey had a bias toward city dwellers.|prejudice; without bias
+bogus|(adj) giả mạo|The certificate turned out to be bogus.|fake; a bogus claim
+counterfeit|(adj) giả (tiền, hàng)|The coin was counterfeit.|forged; counterfeit money
+deceptive|(adj) đánh lừa|The calm surface is deceptive.|misleading; deceptively simple
+delusion|(n) ảo tưởng|He was under the delusion that he could sing.|false belief; under the delusion
+disguise|(v) cải trang, che giấu|Paint disguised the cracks.|hide; disguise as
+exaggerate|(v) phóng đại|The poster exaggerates the mountain's height.|overstate; exaggerate the importance
+fabricate|(v) bịa đặt; chế tạo|He fabricated the entire interview.|invent; fabricate evidence
+feign|(v) giả vờ|She feigned surprise at the party.|pretend; feign interest
+forge|(v) làm giả; tạo dựng|He forged the signature of a dead king.|fake; build; forge an alliance
+genuine|(adj) thật, chân thành|The laughter was genuine.|real; genuine concern
+hoax|(n) trò lừa|The famous photograph was a hoax.|trick; an elaborate hoax
+hypocrisy|(n) đạo đức giả|The novel mocks the hypocrisy of the rich.|insincerity; accuse of hypocrisy
+illusory|(adj) ảo, không thật|The sense of safety was illusory.|unreal; an illusory benefit
+legitimize|(v) hợp thức hóa|The award legitimized the new sport.|justify; legitimize a practice
+misleading|(adj) gây hiểu lầm|The title is misleading.|deceptive; a misleading label
+objective|(adj) khách quan|A good referee must be objective.|unbiased; objective criteria
+ostensible|(adj) bề ngoài là, trên danh nghĩa|The ostensible purpose of the trip was trade.|apparent; the ostensible reason
+purported|(adj) được cho là|The purported author denied writing it.|alleged; the purported cause
+sham|(n) trò giả dối|The election was a sham.|fraud; a sham trial
+spurious|(adj) giả, không xác đáng|The link between the two is spurious.|false; a spurious correlation
+veracity|(n) tính xác thực|Few doubted the veracity of her account.|truthfulness; the veracity of
+#Tạo ra và phá bỏ|Making and breaking
+eradicate|(v) xóa bỏ hẳn|Vaccines eradicated smallpox.|eliminate; eradicate a disease
+accessible|(adj) dễ hiểu, dễ tiếp cận|His book makes physics accessible to beginners.|reachable; clear; accessible to
+abandon|(v) từ bỏ|They abandoned the mine in 1930.|leave; abandon a plan
+assemble|(v) lắp ráp, tập hợp|The crew assembled the crane overnight.|build; assemble a team
+construct|(v) xây dựng|Wasps construct nests from chewed wood.|build; construct a model
+demolish|(v) phá hủy|The old station was demolished.|destroy; demolish a building
+devise|(v) nghĩ ra|She devised a test for fresh eggs.|invent; devise a method
+devoid|(adj) hoàn toàn không có|The room was devoid of furniture.|lacking; devoid of
+discard|(v) vứt bỏ|He discarded the first draft.|throw away; discard an idea
+dismantle|(v) tháo dỡ|Workers dismantled the stage by dawn.|take apart; dismantle a system
+eliminate|(v) loại bỏ|The filter eliminates most of the dust.|remove; eliminate the need
+embed|(v) gắn vào, khảm|Shells were embedded in the clay.|fix; embedded in
+embody|(v) là hiện thân của|The building embodies the spirit of its age.|represent; embody a principle
+establish|(v) thành lập; chứng minh|The study established that the paint was newer.|found; establish that
+exterminate|(v) tiêu diệt|Cats nearly exterminated the island's birds.|wipe out; exterminate pests
+fashion|(v) tạo hình, làm ra|They fashioned hooks from bone.|make; fashion from
+formulate|(v) xây dựng, phát biểu có hệ thống|He formulated the law in one line.|develop; formulate a theory
+generate|(v) tạo ra|The falls generate enough power for the town.|produce; generate interest
+implement|(v) triển khai|The school implemented the plan in May.|carry out; implement a policy
+nullify|(v) vô hiệu hóa|The rain nullified a week of work.|cancel; nullify an agreement
+obliterate|(v) xóa sạch dấu vết|Sand obliterated the footprints.|wipe out; obliterate all trace
+originate|(v) bắt nguồn|The game originated in a prison yard.|begin; originate in
+restore|(v) phục hồi|Volunteers restored the clock.|repair; restore order
+shatter|(v) đập tan|The discovery shattered an old belief.|smash; shatter an illusion
+underlie|(v) nằm dưới, là nền tảng của|A simple idea underlies the design.|support; the principle underlying
+#Nghiên cứu và xem xét|Study and analysis
+scrutinize|(v) xem xét kỹ|Experts scrutinized the signature.|examine closely; scrutinize the data
+exploit|(v) khai thác|Vines exploit gaps in the canopy.|use; exploit a weakness
+exemplify|(v) là ví dụ điển hình|This bridge exemplifies modern design.|illustrate; exemplify a trend
+disseminate|(v) phổ biến|The press disseminated new ideas.|spread; disseminate information
+acknowledge|(v) thừa nhận|The author acknowledges the gap in her data.|admit; acknowledge that
+analyze|(v) phân tích|They analyzed soil from ten farms.|study; analyze data
+appraise|(v) định giá, đánh giá|An expert appraised the violin.|evaluate; appraise the value
+assess|(v) đánh giá|Engineers assessed the damage.|evaluate; assess the impact
+criterion|(n) tiêu chí (số nhiều: criteria)|Weight was the only criterion.|standard; meet a criterion
+derivation|(n) nguồn gốc|The derivation of the word is uncertain.|origin; the derivation of
+encompass|(v) bao gồm|The park encompasses three lakes.|include; encompass a range of
+evaluate|(v) đánh giá|The panel evaluates each entry twice.|judge; evaluate a claim
+examine|(v) kiểm tra, xem xét|She examined the thread under a lens.|inspect; examine closely
+explicate|(v) giải thích cặn kẽ|The final chapter explicates the symbol.|explain; explicate a text
+hypothesis|(n) giả thuyết|The hypothesis explains only half the data.|theory; test a hypothesis
+inquiry|(n) sự điều tra, tìm hiểu|The inquiry lasted two years.|investigation; scientific inquiry
+interpret|(v) diễn giải|Scholars interpret the mark as a signature.|explain; interpret as
+methodology|(n) phương pháp luận|Critics questioned the study's methodology.|method; research methodology
+peruse|(v) đọc kỹ|He perused the contract over breakfast.|read; peruse a document
+probe|(v) thăm dò|The interviewer probed for details.|investigate; probe into
+rubric|(n) bảng tiêu chí|The essays are marked with a rubric.|guide; a scoring rubric
+statistic|(n) số liệu thống kê|One statistic surprised everyone.|figure; a striking statistic
+survey|(v) khảo sát|They surveyed two hundred farmers.|poll; survey the land
+theoretical|(adj) thuộc lý thuyết|The danger is real, not theoretical.|abstract; a theoretical framework
+verify|(v) xác minh|Two clerks verified the count.|confirm; verify a result
+#Kết hợp và tách rời|Joining and separating
+coalesce|(v) hợp lại|Small groups coalesced into a movement.|unite, merge; coalesce into
+coherent|(adj) mạch lạc|The notes became a coherent essay.|logical, unified; a coherent argument
+adjacent|(adj) liền kề|The two gardens are adjacent.|next to; adjacent to
+affiliate|(v) liên kết|The clinic is affiliated with a university.|associate; affiliated with
+alienate|(v) làm xa lánh|His jokes alienated the audience.|estrange; alienate voters
+amalgam|(n) hỗn hợp|The style is an amalgam of three traditions.|blend; an amalgam of
+cohesive|(adj) gắn kết|The team was small and cohesive.|united; a cohesive group
+collaborate|(v) hợp tác|The two poets collaborated by mail.|work together; collaborate on
+comprise|(v) bao gồm|The set comprises twelve cups.|consist of; be comprised of
+consolidate|(v) hợp nhất, củng cố|The town consolidated its three schools.|combine; consolidate power
+detach|(v) tách rời|The lizard can detach its tail.|separate; detach from
+disband|(v) giải tán|The orchestra disbanded after the war.|break up; disband a group
+disperse|(v) phân tán|Wind disperses the seeds.|scatter; the crowd dispersed
+fragment|(n) mảnh vỡ|A fragment of the jar bore a name.|piece; a fragment of
+fusion|(n) sự hợp nhất|The music is a fusion of jazz and folk.|blend; a fusion of
+incorporate|(v) kết hợp, đưa vào|She incorporated old photographs into the quilt.|include; incorporate into
+interact|(v) tương tác|The two drugs interact badly.|affect each other; interact with
+intermingle|(v) trộn lẫn|Two languages intermingle at the border.|mix; intermingle with
+isolate|(v) cô lập, tách ra|Snow isolated the farm for a month.|separate; isolate a variable
+merge|(v) sáp nhập|The two streams merge below the mill.|combine; merge with
+partition|(v) chia cắt|The hall was partitioned into offices.|divide; partition into
+reciprocal|(adj) qua lại, có đi có lại|Their respect was reciprocal.|mutual; a reciprocal agreement
+sever|(v) cắt đứt|The storm severed the cable.|cut; sever ties
+solidarity|(n) tình đoàn kết|Shops closed in solidarity with the strikers.|unity; in solidarity with
+unify|(v) thống nhất|A common song unified the crowd.|join; unify a country
+#Đơn giản và phức tạp|Simple and complex
+intricate|(adj) phức tạp, tinh xảo|The lace has an intricate pattern.|complex, detailed; an intricate design
+rudimentary|(adj) sơ khai|They used rudimentary tools.|basic; a rudimentary knowledge
+circumvent|(v) lách, đi vòng|A new route circumvents the city.|bypass, avoid; circumvent a rule
+tenuous|(adj) mong manh|The link between the two is tenuous.|weak, thin; a tenuous connection
+innocuous|(adj) vô hại|The snake looks deadly but is innocuous.|harmless; an innocuous remark
+complexity|(n) sự phức tạp|The complexity of the knot is astonishing.|intricacy; the complexity of
+complicate|(v) làm phức tạp thêm|New dates complicate the story.|make harder; complicate matters
+convoluted|(adj) rối rắm|The plot is too convoluted to retell.|tangled; a convoluted explanation
+crude|(adj) thô sơ|The first map was crude but useful.|rough; a crude estimate
+elaborate|(adj) công phu|The dance has elaborate footwork.|detailed; elaborate on
+elegant|(adj) thanh nhã; gọn mà hay|She found an elegant proof.|graceful; an elegant solution
+elementary|(adj) sơ cấp|The mistake was elementary.|basic; elementary principles
+entangle|(v) làm vướng, rối|Nets entangle turtles.|trap; entangled in
+facile|(adj) dễ dãi, hời hợt|That is a facile answer to a hard question.|simplistic; a facile comparison
+nuanced|(adj) tinh tế, nhiều sắc thái|He offers a nuanced view of the war.|subtle; a nuanced argument
+painstaking|(adj) cần mẫn, kỳ công|Painstaking work revealed the lower image.|careful; painstaking research
+perplex|(v) làm khó hiểu|The second clue perplexed the police.|puzzle; perplexed by
+rigor|(n) sự nghiêm ngặt, chặt chẽ|The proof lacks rigor.|strictness; academic rigor
+simplistic|(adj) quá đơn giản hóa|The model is simplistic but popular.|oversimplified; a simplistic view
+sophisticated|(adj) tinh vi|Octopuses have sophisticated eyes.|advanced; a sophisticated system
+straightforward|(adj) đơn giản, thẳng thắn|The recipe is straightforward.|simple; a straightforward answer
+subtlety|(n) sự tinh tế|The subtlety of the joke escaped him.|delicacy; with subtlety
+transparent|(adj) trong suốt; minh bạch|The process was slow but transparent.|clear; a transparent system
+unadorned|(adj) không trang trí|The church is white and unadorned.|plain; unadorned prose
+unravel|(v) gỡ rối, làm sáng tỏ|It took years to unravel the mystery.|solve; unravel a mystery
+#Chuyển động và không gian|Movement and space
+ascend|(v) đi lên|The balloon ascended without a sound.|climb; ascend to
+adjoin|(v) tiếp giáp|The kitchen adjoins the garden.|border; adjoining rooms
+approach|(n) cách tiếp cận; sự đến gần|Her approach to teaching was playful.|method; an approach to
+boundary|(n) ranh giới|A hedge marks the boundary.|border; push the boundaries
+channel|(v) dẫn, hướng vào|He channeled his anger into work.|direct; channel into
+confluence|(n) nơi hợp lưu|The fort stands at the confluence of two rivers.|meeting point; the confluence of
+descend|(v) đi xuống|Fog descended on the harbor.|go down; descended from
+displace|(v) chiếm chỗ, buộc rời đi|The dam displaced four villages.|move; displaced by
+emanate|(v) tỏa ra|A sweet smell emanated from the shed.|come from; emanate from
+emerge|(v) nổi lên, xuất hiện|The turtles emerge at night.|appear; emerge from
+encroach|(v) lấn chiếm|The desert encroaches on the farms.|intrude; encroach on
+enclose|(v) bao quanh|A stone wall encloses the yard.|surround; enclosed by
+expanse|(n) dải rộng lớn|Beyond lay a white expanse of salt.|area; a vast expanse of
+infiltrate|(v) thâm nhập|Water infiltrated the old walls.|penetrate; infiltrate a group
+intersect|(v) giao nhau|The roads intersect at the well.|cross; intersect with
+migrate|(v) di cư|Cranes migrate in long lines.|move; migrate to
+navigate|(v) định hướng, điều hướng|Beetles navigate by the stars.|steer; navigate a system
+oscillate|(v) dao động|The needle oscillated between two marks.|swing; oscillate between
+penetrate|(v) xuyên qua|Little light penetrates the deep water.|pass through; penetrate into
+remote|(adj) xa xôi|The remote station gets mail twice a year.|distant; a remote possibility
+retreat|(v) rút lui|The glacier has retreated a mile.|withdraw; retreat from
+saturate|(v) làm bão hòa|Days of rain saturated the ground.|soak; saturated with
+stationary|(adj) đứng yên|The stars seem stationary.|still; remain stationary
+traverse|(v) băng qua|The path traverses a swamp.|cross; traverse a distance
+vicinity|(n) vùng lân cận|No other house stood in the vicinity.|area; in the vicinity of
+#Nghĩa thứ hai của từ quen|Familiar words, second meanings
+arrest|(v) chặn lại (không chỉ là bắt giữ)|The new drug arrested the disease.|stop; arrest the decline
+appreciate|(v) nhận thức rõ; tăng giá|Few appreciate how cold space is.|understand; appreciate in value
+bear|(v) mang, chịu|The letter bears no date.|carry; bear a resemblance to
+check|(v) kìm hãm|Wolves check the growth of the herd.|restrain; keep in check
+column|(n) cột; cột báo; đoàn|She wrote a weekly column on birds.|article; a newspaper column
+command|(v) chiếm được, xứng đáng có|The rare stamp commands a high price.|receive; command respect
+conduct|(v) dẫn (điện, nhiệt); tiến hành|Copper conducts heat well.|carry; conduct a study
+discriminating|(adj) sành, tinh tường|He has a discriminating palate.|refined; a discriminating reader
+entertain|(v) cân nhắc (một ý)|She would not entertain the idea.|consider; entertain a possibility
+exercise|(v) sử dụng, vận dụng|Exercise caution on the stairs.|use; exercise control
+exhaust|(v) dùng cạn|We exhausted every other option.|use up; exhaust a supply
+grave|(adj) nghiêm trọng|It was a grave mistake.|serious; grave concern
+grounds|(n) căn cứ, lý do|He was refused on the grounds of age.|basis; on the grounds that
+harbor|(v) ôm ấp; chứa chấp|She harbored a doubt about the map.|hold; harbor a grudge
+intimate|(v) nói bóng gió|He intimated that he would soon retire.|hint; intimate that
+moderate|(v) làm dịu bớt|The sea moderates the climate.|lessen; moderate one's views
+novelty|(n) sự mới lạ|The novelty of the phone soon faded.|newness; wear off
+occupy|(v) chiếm; làm bận rộn|One question occupied her for years.|fill; be occupied with
+plastic|(adj) dễ uốn nắn|A child's brain is highly plastic.|flexible; plastic material
+pronounced|(adj) rõ rệt|He walked with a pronounced limp.|noticeable; a pronounced effect
+reflect|(v) phản ánh; suy ngẫm|Prices reflect the cost of transport.|show; reflect on
+reservation|(n) sự dè dặt|I support the plan without reservation.|doubt; have reservations about
+sound|(adj) vững, hợp lý|Her advice was sound.|valid; sound reasoning
+temper|(v) làm dịu, tiết chế|Humor tempers the sadness of the play.|soften; tempered by
+want|(n) sự thiếu thốn|The plan failed for want of money.|lack; for want of
+#Nghĩa thứ hai của từ quen (2)|Familiar words, second meanings, set 2
+acute|(adj) gay gắt; nhạy bén|The shortage of teachers is acute.|severe; an acute sense of smell
+address|(v) giải quyết, bàn tới|The report fails to address the cost.|deal with; address a problem
+afford|(v) mang lại, tạo cho|The tower affords a view of the bay.|provide; afford an opportunity
+alien|(adj) xa lạ|The idea of private land was alien to them.|foreign; alien to
+assume|(v) đảm nhận; mang (vẻ)|She assumed control of the paper in 1905.|take on; assume responsibility
+cast|(v) đặt vào một ánh nhìn; phủ (bóng)|The letters cast doubt on the official story.|throw; cast doubt on
+consequential|(adj) có hệ quả lớn|It was the most consequential vote of the decade.|important; a consequential decision
+deliberate|(adj) cố ý; thong thả, cân nhắc|The silence was deliberate.|intentional; a deliberate choice
+economy|(n) sự tiết kiệm, kiệm lời|He writes with great economy.|efficiency; economy of language
+engage|(v) thu hút; tham gia|The puzzle engaged them for hours.|involve; engage with
+explore|(v) khảo sát một ý|The essay explores the meaning of home.|examine; explore an idea
+fix|(v) cố định; ấn định|Salt fixes the dye in the cloth.|set; fix a date
+liberal|(adj) rộng rãi, hào phóng|Add a liberal amount of pepper.|generous; a liberal interpretation
+objectionable|(adj) gây khó chịu, đáng phản đối (khác objective)|The smell was strong but not objectionable.|unpleasant; find something objectionable
+patent|(adj) rành rành|It was a patent lie.|obvious; patently false
+pedestrian|(adj) tầm thường, thiếu sáng tạo|The dialogue is pedestrian.|dull; pedestrian prose
+project|(v) dự đoán; chiếu|Officials project a small rise in rent.|forecast; projected growth
+qualified|(adj) có điều kiện, dè dặt|The plan won qualified approval.|limited; qualified praise
+render|(v) làm cho trở thành; thể hiện|Rust rendered the lock useless.|make; render obsolete
+resolve|(n) sự quyết tâm|The defeat strengthened her resolve.|determination; test one's resolve
+sensible|(adj) hợp lý, biết điều|Boots were the sensible choice.|reasonable; a sensible plan
+spare|(adj) thanh đạm, gọn|The room is spare and bright.|simple; a spare style
+table|(v) gác lại (Anh Mỹ)|The board tabled the motion until June.|postpone; table a proposal
+tax|(v) bắt gánh nặng, thử thách|The climb taxed even the guides.|strain; tax one's patience
+volume|(n) khối lượng; tập sách|The volume of mail doubled in a month.|amount; a slim volume
+#Từ khó mức 1600 (1)|Harder words, set 1
+abstruse|(adj) khó hiểu, thâm sâu|The abstruse lecture lost most of the room.|obscure; abstruse theory
+accretion|(n) sự bồi đắp dần|The hill grew by slow accretion.|gradual growth; an accretion of
+acumen|(n) sự nhạy bén|Her business acumen saved the paper.|insight; political acumen
+adumbrate|(v) phác họa, báo trước|The first scene adumbrates the ending.|foreshadow; adumbrate a theory
+anodyne|(adj) vô thưởng vô phạt|He gave an anodyne answer to avoid a quarrel.|bland; an anodyne statement
+apocryphal|(adj) không có thật dù được kể nhiều|The story of the apple may be apocryphal.|doubtful; an apocryphal tale
+assiduous|(adj) chuyên cần|She was an assiduous collector of proverbs.|diligent; assiduous research
+axiomatic|(adj) hiển nhiên, khỏi chứng minh|It was axiomatic that heavier things fell faster.|self-evident; it is axiomatic that
+belie|(v) cho thấy là sai, che giấu|His calm voice belied his fear.|contradict; belie the fact
+circumscribe|(v) giới hạn phạm vi|The charter circumscribes the mayor's power.|limit; circumscribed by
+cogent|(adj) chặt chẽ, thuyết phục|She made a cogent case in five minutes.|convincing; a cogent argument
+commensurate|(adj) tương xứng|The pay was not commensurate with the risk.|proportionate; commensurate with
+contrived|(adj) gượng gạo|The happy ending feels contrived.|artificial; a contrived plot
+corollary|(n) hệ quả tất yếu|A corollary of cheap paper was cheap news.|consequence; a corollary of
+deleterious|(adj) có hại|Salt has a deleterious effect on the stone.|harmful; deleterious to
+desultory|(adj) rời rạc, không mục đích|After a desultory search, they gave up.|aimless; a desultory conversation
+dogmatic|(adj) giáo điều|He was dogmatic about grammar.|rigid; dogmatic in
+esoteric|(adj) chỉ ít người hiểu|The club debates esoteric points of chess.|specialized; esoteric knowledge
+exculpate|(v) giải tội|The letter exculpated the clerk.|clear; exculpate from
+expedient|(adj) tiện lợi trước mắt|It was expedient to blame the weather.|convenient; politically expedient
+fastidious|(adj) kỹ tính|He was fastidious about his tools.|fussy; fastidious about
+fortuitous|(adj) tình cờ (may mắn)|A fortuitous storm hid the ship.|accidental; a fortuitous meeting
+gratuitous|(adj) không cần thiết, vô cớ|The insult was gratuitous.|unnecessary; gratuitous violence
+hegemony|(n) sự bá quyền|The city's hegemony lasted a century.|dominance; cultural hegemony
+iconoclast|(n) người phá bỏ lề lối|The iconoclast painted on doors.|rebel; an artistic iconoclast
+#Từ khó mức 1600 (2)|Harder words, set 2
+incontrovertible|(adj) không thể chối cãi|The photograph was incontrovertible.|undeniable; incontrovertible proof
+ineffable|(adj) không tả nổi bằng lời|The view filled him with ineffable joy.|inexpressible; an ineffable quality
+inexorable|(adj) không lay chuyển được|The inexorable tide filled the trench.|unstoppable; inexorable progress
+insidious|(adj) âm thầm gây hại|Rust is slow and insidious.|sneaky; an insidious disease
+intractable|(adj) nan giải, khó trị|The dispute proved intractable.|stubborn; an intractable problem
+inveterate|(adj) thâm căn, thành tật|She is an inveterate reader of labels.|habitual; an inveterate liar
+myopic|(adj) thiển cận|It was a myopic decision to sell the land.|shortsighted; a myopic view
+obfuscate|(v) làm rối, làm mờ nghĩa|Long words obfuscate a simple point.|confuse; obfuscate the issue
+obviate|(v) làm cho không còn cần thiết|The new valve obviates the need for a pump.|remove; obviate the need for
+palliate|(v) làm giảm nhẹ (không chữa gốc)|The loan palliated the crisis but did not end it.|ease; palliate symptoms
+paragon|(n) hình mẫu|He was held up as a paragon of patience.|model; a paragon of virtue
+parsimonious|(adj) hà tiện; tối giản|Scientists prefer the most parsimonious explanation.|frugal; a parsimonious theory
+partisan|(adj) thiên về một phe|The paper was openly partisan.|biased; partisan politics
+pedantic|(adj) câu nệ tiểu tiết|His pedantic notes outnumber the poems.|fussy; pedantic about
+prescient|(adj) nhìn xa thấy trước|Her warning now seems prescient.|farsighted; a prescient remark
+propitious|(adj) thuận lợi|They waited for a propitious wind.|favorable; a propitious time
+quixotic|(adj) viển vông mà cao thượng|It was a quixotic plan to save every tree.|idealistic; a quixotic quest
+recalcitrant|(adj) ngang bướng|A recalcitrant goat blocked the road.|disobedient; a recalcitrant child
+recondite|(adj) uyên áo, ít người biết|The book cites recondite sources.|obscure; recondite knowledge
+sanguine|(adj) lạc quan|Investors were sanguine about the harvest.|optimistic; sanguine about
+specious|(adj) nghe hay nhưng sai|The argument is neat but specious.|misleading; specious reasoning
+supersede|(v) thay thế hẳn|The second edition supersedes the first.|replace; superseded by
+trenchant|(adj) sắc bén|Her trenchant essay ended the debate.|incisive; trenchant criticism
+vacillate|(v) lưỡng lự|He vacillated between the two offers.|waver; vacillate between
+vestige|(n) dấu tích còn lại|The tail is a vestige of an earlier form.|trace; the last vestiges of`.split('\n').forEach(l => { if (l[0] === '#') { const [t, en] = l.slice(1).split('|'); UNITS.push({ n: UNITS.length + 1, t, en }); } else { const [w, m, x, s] = l.split('|'); VOCAB.push({ w, m, x, s, u: UNITS.length }); } });
 
 const CB = 'https://satsuite.collegeboard.org/media/pdf/';
 const OFFICIAL = [4, 5, 6, 7, 8, 9, 10, 11].map(n => ({ n, test: `${CB}sat-practice-test-${n}-digital.pdf`, ans: `${CB}sat-practice-test-${n}-answers-digital.pdf`, score: `${CB}scoring-sat-practice-test-${n}-digital.pdf` }));
@@ -400,6 +1231,6 @@ const SOURCES = [
  ['TestDaily (Trung Quốc): chiến lược câu sai trên đề máy tính', 'https://www.testdaily.cn/103844/'],
  ['Tân Đông Phương (Trung Quốc): chiến lược cho đề thích ứng', 'https://liuxue.xdf.cn/blog/blog_7772233.shtml'],
  ['Korea Daily (Hàn Quốc): chiến lược nâng điểm SAT', 'https://www.koreadaily.com/article/20260907200055827']];
-const api = { SKILLS, LESSONS, TIPS, COURSE, COURSE15, VOCAB, OFFICIAL, DATES, CAUSES, SOURCES };
+const api = { SKILLS, LESSONS, TIPS, COURSE, COURSE15, VOCAB, UNITS, OFFICIAL, DATES, CAUSES, SOURCES };
 if (typeof module !== 'undefined') module.exports = api; else root.Content = api;
 })(typeof window !== 'undefined' ? window : globalThis);

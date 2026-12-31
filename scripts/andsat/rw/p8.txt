@@ -1,0 +1,320 @@
+#CID E
+P Bamboo is a kind of grass, not a tree, and some species grow faster than any other plant on Earth. In warm, wet conditions, a new shoot of one species can rise almost a meter in a single day. The shoot does this not by making many new cells but by stretching the cells that it already has.
+Q According to the text, how does a bamboo shoot grow so quickly?
++ It stretches cells that already exist.
+- It produces new cells every few minutes. || Bài nói "not by making many new cells".
+- It takes in water from nearby trees. || Không được nhắc tới.
+- It rests for several days between bursts. || Không được nhắc tới.
+E Câu cuối: "by stretching the cells that it already has".
+#CID E
+P The following text is from a short story. Every evening at six, Mr. Kim closed his bakery and set the unsold bread on a chair outside the door. He never put up a sign. In the morning the chair was always empty, and once, in winter, someone had left a pair of gloves on it.
+Q Based on the text, what is most likely true about the bread that Mr. Kim leaves outside?
++ People in need take it during the night.
+- Mr. Kim takes it home after he closes. || Ông để nó trên ghế, sáng ra mới hết.
+- Customers have complained that it is old. || Không có lời phàn nàn nào.
+- Mr. Kim forgets it when he is in a hurry. || Ông làm vậy "every evening", có chủ ý.
+E Ghế trống mỗi sáng, và có người để lại đôi găng để cảm ơn.
+#CID E
+P Most people know that bees make honey, but few know how little each bee makes. In her whole life of about six weeks, a worker bee produces roughly one-twelfth of a teaspoon. To fill a single jar, the bees of a hive must visit about two million flowers. Honey is the result of thousands of small efforts added together.
+Q Which choice best states the main idea of the text?
++ Honey is produced by the combined work of a great many bees.
+- Worker bees live for only about six weeks in most hives. || Chi tiết đúng nhưng chỉ là một phần nhỏ.
+- Bees prefer to visit flowers that grow close to their hive. || Không được nhắc tới.
+- Honey is more expensive today than it was in earlier times. || Không nói về giá.
+E Câu cuối tóm lại: "thousands of small efforts added together".
+#CID E
+P In the 1950s, the city of Curitiba, in Brazil, had wide avenues but few parks. When floods struck, engineers advised building concrete canals. The city chose instead to turn low land near the rivers into parks with lakes. When the rivers rise, the lakes fill and the houses stay dry. For the rest of the year, people walk, fish, and picnic there.
+Q According to the text, what is one benefit of the parks?
++ They hold water when the rivers rise.
+- They provide the city with drinking water. || Không được nhắc tới.
+- They have made the avenues less crowded. || Không nói về giao thông.
+- They cost less to build than houses do. || Không so chi phí với nhà.
+E "When the rivers rise, the lakes fill and the houses stay dry."
+#CID E
+P The word "robot" is about a hundred years old. It first appeared in a 1920 play by the Czech writer Karel Čapek, in which a factory makes artificial workers. Čapek had planned to call them "labori," but he did not like the sound of it. His brother Josef suggested "roboti," from a Czech word for forced work.
+Q According to the text, who thought of the word that became "robot"?
++ Josef Čapek
+- Karel Čapek || Karel viết vở kịch, nhưng từ này do anh trai gợi ý.
+- A factory worker || Nhà máy chỉ có trong vở kịch.
+- An English translator || Không được nhắc tới.
+E "His brother Josef suggested 'roboti.'"
+#CID E
+P Some trees talk to one another, in a way. When caterpillars begin to eat the leaves of a willow, the tree releases chemicals into the air. Nearby willows detect them and fill their own leaves with a bitter substance before any caterpillar arrives. The insects then find the leaves unpleasant and go elsewhere.
+Q Which choice best states the main idea of the text?
++ Chemical signals from one willow can help its neighbors protect themselves.
+- Caterpillars prefer the leaves of willows to the leaves of any other trees. || Không so với cây khác.
+- Willows that grow far apart are healthier than willows that grow together. || Bài gợi ý cây gần nhau có lợi.
+- Bitter leaves are harmful to most of the insects that live in the forest. || Chỉ nói côn trùng thấy khó ăn rồi bỏ đi.
+E Cây bị ăn báo tin bằng hóa chất, cây bên cạnh chuẩn bị trước.
+#CID E
+P The following text is from a novel. Lan had practiced the speech so often that she no longer heard the words. But when she stepped onto the stage and saw her father in the third row, wearing the tie he saved for weddings, she forgot every one of them. She smiled at him, took a breath, and began to talk about the shop.
+Q According to the text, what happens when Lan sees her father?
++ She can no longer remember her speech.
+- She decides to leave the stage at once. || Cô ở lại và bắt đầu nói.
+- She realizes that he is late for a wedding. || Cà vạt đám cưới chỉ cho thấy ông ăn mặc trang trọng.
+- She becomes angry that he has come. || Cô mỉm cười với ông.
+E "She forgot every one of them": quên hết từng chữ của bài nói.
+#CID E
+P Pencils do not contain lead. The mistake goes back to the 1500s, when people in England found a dark, soft mineral that left marks on paper and took it for a kind of lead. It was in fact graphite, a form of carbon. By the time chemists learned the truth, the name "lead" had stuck.
+Q According to the text, why is the inside of a pencil called "lead"?
++ People once confused graphite with lead.
+- Pencils were made of lead until chemists changed them. || Bút chì chưa bao giờ có chì theo đoạn này.
+- Graphite is mined in the same places as lead. || Không được nhắc tới.
+- Chemists wanted a name that was easy to remember. || Các nhà hóa học chỉ phát hiện ra sự nhầm lẫn.
+E "Took it for a kind of lead": tưởng nhầm là một loại chì.
+#CID E
+P A wind farm at sea needs careful planning. Workers must know where the seabed is firm, where ships travel, and where birds fly in spring. In one northern country, the engineers also asked local fishermen where they set their nets. The answers changed the plan: ten turbines were moved, and the fishing went on as before.
+Q According to the text, what was the result of asking the fishermen?
++ Some of the turbines were placed elsewhere.
+- The wind farm was built on land instead. || Vẫn ở biển, chỉ dời mười cột.
+- The fishermen agreed to use smaller nets. || Việc đánh cá "went on as before".
+- The engineers canceled their work in spring. || Mùa xuân chỉ liên quan tới chim.
+E "Ten turbines were moved."
+#CID E
+P Sleep is not the same for all animals. A giraffe may sleep less than two hours a day, a few minutes at a time, while a brown bat sleeps nearly twenty. Scientists think that the difference has much to do with safety and food. A bat in a dark cave has little to fear, but a giraffe lying down is an easy meal for a lion.
+Q Which choice best states the main idea of the text?
++ How much an animal sleeps depends partly on the dangers it faces.
+- Animals that live in caves need more food than other animals do. || Không so lượng thức ăn.
+- Giraffes would live longer if they were able to sleep in caves. || Suy diễn không có căn cứ.
+- Scientists have not yet measured how long most animals sleep. || Bài đưa ra số liệu cụ thể.
+E Hươu cao cổ gặp nguy hiểm thì ngủ ít, dơi an toàn thì ngủ nhiều.
+#CID M
+P When the first subway lines opened in London in the 1860s, the trains were pulled by steam engines, and passengers rode through tunnels thick with smoke. The company insisted that the air was healthy, even good for the lungs. Its own employees asked for permission to grow beards, hoping that the hair would filter what they breathed.
+Q What does the text suggest about the company's claim regarding the air?
++ It was not believed by the people who worked in the tunnels.
+- It was supported by doctors who studied the passengers' lungs. || Không có bác sĩ nào.
+- It was made only after electric trains had replaced steam engines. || Lúc đó vẫn là đầu máy hơi nước.
+- It was withdrawn when the employees began to grow their beards. || Không nói công ty rút lại lời.
+E Nhân viên xin để râu để lọc khói: họ không tin không khí lành.
+#CID M
+P The following text is from a novel. My grandmother could not abide a clock in the room where she slept. It was not the ticking, she explained, but the opinion. "It sits there thinking that I ought to be up," she said, and turned its face to the wall, where, she maintained, it could think whatever it pleased.
+Q According to the text, why does the grandmother object to the clock?
++ She feels that it is judging her for staying in bed.
+- She finds that its ticking prevents her from sleeping. || "It was not the ticking".
+- She believes that it no longer shows the correct time. || Không nói đồng hồ sai.
+- She prefers to be woken by a member of her family. || Không được nhắc tới.
+E "It sits there thinking that I ought to be up": bà thấy như bị chê trách.
+#CID M
+P For years, shipping companies painted the undersides of their vessels with poisons to keep barnacles from attaching. The paint worked, but the poisons spread through harbors and harmed shellfish. A newer approach borrows from sharks. Their skin is covered with tiny ridges on which small organisms find it hard to settle. Coatings printed with a similar pattern stay nearly clean and release nothing into the water.
+Q Which choice best states the main idea of the text?
++ A texture modeled on shark skin may replace harmful paints on ships.
+- Sharks are now used to remove barnacles from the undersides of ships. || Hiểu sai: chỉ mượn kiểu bề mặt da.
+- Shipping companies were slow to admit that their paints were poisonous. || Không nói chậm thừa nhận.
+- Barnacles cause more damage to ships than to the shellfish in harbors. || Không so sánh như vậy.
+E Vấn đề: sơn độc. Giải pháp: lớp phủ có gờ như da cá mập, sạch mà không thải chất độc.
+#CID M
+P In medieval Europe, animals were sometimes put on trial. Court records describe pigs accused of murder and rats summoned for eating barley. The rats' lawyer, Bartholomew Chassenée, argued that his clients could not be expected to appear, since cats waited along every road to the court. Such cases are often quoted as jokes, but the records were kept with care, and the lawyers were paid.
+Q According to the text, how did Chassenée defend the rats?
++ He claimed that the journey to court was too dangerous for them.
+- He claimed that they had not eaten the barley that was missing. || Ông không bàn chuyện có ăn hay không.
+- He claimed that cats had been responsible for eating the barley. || Mèo chỉ là mối nguy trên đường.
+- He claimed that a court had no right to put animals on trial. || Ông không dùng lập luận này.
+E "Cats waited along every road to the court": đi hầu tòa thì nguy hiểm tính mạng.
+#CID M
+P Baker Rosa Lindholm keeps her sourdough starter in a jar labeled with a year: 1923. The yeast and bacteria inside must be fed flour and water every day, and they have been, by four generations. Yet when microbiologists compared old starters with new ones, they found that the mix of organisms in any starter soon comes to reflect the flour and the kitchen in which it is kept. Lindholm was not disappointed. "Then it is the feeding that is old," she said.
+Q Based on the text, what does Lindholm most likely mean by her remark?
++ What her family has truly passed down is a practice.
+- What her family has fed the starter has never changed. || Cô không nói về loại bột.
+- The scientists have misjudged how old her starter is. || "Not disappointed": cô chấp nhận kết quả.
+- The starter should be replaced now that it is so old. || Không có ý bỏ đi.
+E Vi sinh vật thì mới, nhưng việc cho ăn mỗi ngày qua bốn đời thì vẫn là việc cũ.
+#CID M
+P Early in her career, geologist Marie Tharp was not allowed on research ships, so she worked on shore, turning thousands of depth measurements into a map of the Atlantic floor. In the middle of the ocean she noticed a long valley running along the top of an underwater mountain range. A colleague dismissed it as "girl talk." The valley proved to be a place where the seafloor is pulling apart, strong evidence that continents move.
+Q What does the text indicate about the valley that Tharp noticed?
++ It turned out to support an important idea about the continents.
+- It was discovered during Tharp's first voyage on a research ship. || Bà không được lên tàu.
+- It was first measured by the colleague who dismissed Tharp's map. || Đồng nghiệp chỉ gạt đi.
+- It appeared on earlier maps that Tharp had been asked to correct. || Không nói có bản đồ trước đó.
+E "Strong evidence that continents move".
+#CID M
+P The following text is from a memoir. The summer that I was ten, my brother taught me to swim by explaining it. We sat on the dock with our feet in the water while he described the proper angle of the elbow. By August I knew everything about swimming and had not yet been wet above the knee. It was my sister who pushed me in.
+Q Which choice best states the main idea of the text?
++ The narrator's careful lessons were no substitute for getting into the water.
+- The narrator's sister was a better swimmer than the narrator's brother was. || Không so tài bơi của hai người.
+- The narrator learned to swim quickly because the brother explained it so well. || Cả mùa hè chưa ướt quá đầu gối.
+- The narrator was afraid of the water because of an accident at the dock. || Không có tai nạn nào trước đó.
+E "Knew everything about swimming and had not yet been wet above the knee": lý thuyết không thay được thực hành.
+#CID M
+P The Inca kept no written books, but they kept records. Officials tied knots in colored cords, and the type and position of each knot stood for a number. The cords, called khipus, registered taxes, harvests, and the size of villages. Some khipus, however, contain knots that do not fit the number system. A few researchers believe that these may record names or even stories, though no one has yet been able to read them.
+Q What does the text say about the khipus whose knots do not fit the number system?
++ They may hold information of a kind that is not numerical.
+- They were tied by people who had not learned the system. || Không có giả thuyết này trong bài.
+- They have been shown to contain the names of villages. || "No one has yet been able to read them".
+- They are the oldest examples that have been discovered. || Không nói về tuổi.
+E "May record names or even stories": thông tin không phải số, và mới chỉ là khả năng.
+#CID M
+P Because mirrors reverse left and right, or so we say, people are puzzled that they do not also reverse up and down. The puzzle dissolves when one points at the glass. Point left, and the image points left. Point up, and it points up. Point at the mirror, and the image points back at you. What a mirror reverses is front and back; the rest is our habit of imagining the image as a person who has turned around to face us.
+Q Which choice best states the main idea of the text?
++ A common belief about what mirrors do rests on a mistaken way of picturing the image.
+- A mirror reverses left and right for some people but up and down for others. || Gương không đảo cái nào trong hai cái đó.
+- People who point at a mirror are often surprised by how quickly the image moves. || Không nói về tốc độ.
+- Scientists have not been able to explain why mirrors reverse left and right. || Đoạn giải thích trọn vẹn.
+E Gương đảo trước sau. Tưởng đảo trái phải vì ta hình dung ảnh là một người quay lại.
+#CID M
+P In 1977, the space probe Voyager 1 left Earth carrying a golden record with greetings in fifty-five languages, the sound of rain, and music from many nations. No one on the team expected that it would soon be played. The probe will not pass near another star for some forty thousand years. "The launching of this bottle into the cosmic ocean," wrote Carl Sagan, "says something very hopeful about life on this planet."
+Q Based on the text, how did Sagan view the record?
++ As an expression of hope more than a practical means of contact
+- As a scientific instrument for measuring the distance to a star || Chi tiết khoảng cách chỉ cho thấy khó có ai nghe.
+- As proof that life exists somewhere beyond the planet Earth || Ông nói về sự sống "on this planet".
+- As a mistake, since the languages on it would soon be forgotten || Không có ý này.
+E So với cái chai thả ra biển, và "very hopeful": giá trị ở niềm hy vọng.
+#CID M
+P When a honeybee colony outgrows its hive, thousands of bees leave with the queen and gather on a branch. Scouts fly out to look for a new home. A scout that finds a good one returns and dances, and the better the site, the longer she dances. Others visit the sites being advertised and dance in turn. Once enough scouts have gathered at one site, the swarm departs for it. The queen has no part in the choice.
+Q According to the text, what determines how long a scout dances?
++ The quality of the site that she has found
+- The number of scouts who are watching her || Số trinh sát quyết định lúc bay đi, không quyết định độ dài điệu nhảy.
+- The distance between the branch and the hive || Không được nhắc tới.
+- The signals that she receives from the queen || Ong chúa không tham gia.
+E "The better the site, the longer she dances."
+#CID M
+P It is often said that the Great Wall of China can be seen from the Moon. Astronauts report that it cannot, and arithmetic agrees: though the wall is thousands of kilometers long, it is only a few meters wide, and seeing it from the Moon would be like seeing a single hair from more than two kilometers away. The claim was in print decades before anyone had been to the Moon to check.
+Q According to the text, why can the wall not be seen from the Moon?
++ It is too narrow to be visible at such a distance.
+- It is too short to stand out from the hills around it. || Bài nói nó dài hàng nghìn kilômét.
+- It has the same color as the ground on either side. || Lý do có thật ngoài đời hay nêu, nhưng bài không nói.
+- It is hidden by clouds during most months of the year. || Không được nhắc tới.
+E "Only a few meters wide", so với sợi tóc.
+#CID M
+P The following text is from a novel. The new doctor was younger than the town had hoped, and she knew it. She let them bring her their small complaints, a splinter, a cough, a dream that kept returning. She treated each as though it were rare and interesting. By the first snow they had begun to bring her the things that were really the matter.
+Q Which choice best states the main idea of the text?
++ The doctor earned the town's trust by taking minor concerns seriously.
+- The doctor discovered that the town's people were seldom really ill. || Câu cuối nói họ có bệnh thật, giấu lúc đầu.
+- The doctor grew tired of treating complaints that were not important. || Cô coi việc nào cũng "rare and interesting".
+- The doctor was asked to leave the town because of how young she was. || Không có chi tiết này.
+E Từ chuyện nhỏ (mảnh dằm) tới "things that were really the matter": người dân dần tin cô.
+#CID M
+P Mangrove trees grow where few others can, in salty mud that is flooded twice a day. Their arching roots rise above the surface and take in air through small pores. The same roots slow the waves, so mud settles among them, and young fish hide where large ones cannot follow. After a tsunami struck in 2004, some villages that stood behind thick mangroves lost fewer houses than villages whose trees had been cut.
+Q Which choice best describes something the text says about mangrove roots?
++ They help the trees to survive and also benefit other living things.
+- They grow more quickly in salty mud than they do in fresh water. || Không so tốc độ mọc.
+- They were planted beside villages after the tsunami that struck in 2004. || Rừng đã có trước sóng thần.
+- They take in air only during the hours when the mud is not flooded. || Bài không nêu giới hạn này.
+E Rễ lấy không khí (cho cây), che cá con, chắn sóng (cho loài khác và con người).
+#CID M
+P Statistician Florence Nightingale is remembered as a nurse, but some of her most effective work was done with colored ink. Returning from the Crimean War, she knew that far more soldiers had died of disease than of wounds. She knew also that officials would not read her tables. So she drew a diagram shaped like a flower, in which the blue petals of preventable disease dwarfed the red ones of battle. Reform followed.
+Q According to the text, why did Nightingale draw the diagram?
++ She thought that officials would ignore the same information in tables.
+- She had discovered that the tables given to her contained many errors. || Không nói bảng sai.
+- She wanted to show that nurses had saved a great number of soldiers. || Biểu đồ nói về bệnh có thể ngăn.
+- She had been asked by officials to describe the wounds of the soldiers. || Không ai yêu cầu.
+E "She knew also that officials would not read her tables. So she drew..."
+#CID M
+P A chef in Lima cooks with ingredients arranged by altitude. One dish uses only what grows below sea level; another, what is found at four thousand meters. Diners sometimes meet a potato that they have never seen or a clay that is safe to eat. The point, the chef has said, is not to surprise anyone. It is to let people taste how many countries there are inside one.
+Q What does the text indicate is the chef's goal?
++ To make diners aware of the variety within a single country
+- To make diners try foods that they would usually refuse || "Not to surprise anyone".
+- To show that food grown at high altitudes tastes better || Không so ngon dở.
+- To bring together ingredients from many foreign nations || Hiểu sai câu cuối: "nhiều nước trong một nước".
+E "How many countries there are inside one": sự đa dạng của riêng Peru.
+#CID M
+P Fire was long treated as the enemy of the forest. Through most of the twentieth century, crews in the American West put out every blaze they could reach. Small trees and dead branches, once cleared by frequent light fires, piled up. When fires came anyway, they had so much to burn that they killed the old trees, which earlier fires had merely scorched.
+Q Which choice best states the main idea of the text?
++ Efforts to prevent all fires made the fires that did occur more destructive.
+- Old trees are more likely to be killed by small fires than by large ones. || Ngược: cháy nhỏ chỉ làm sém.
+- Crews in the American West were unable to put out most of the forest fires. || Họ dập được rất nhiều, và đó là vấn đề.
+- Forest fires were less frequent in earlier centuries than they are today. || "Once cleared by frequent light fires".
+E Dập hết lửa nhỏ, củi khô dồn lại, lửa lớn giết cả cây già.
+#CID H
+P The following text is from a novel. Whenever a visitor admired the house, Mrs. Dalby would say that it was really far too large for them, in a voice that invited contradiction and generally got it. One evening a young man, new to the district, agreed with her. There was a pause. He was not, it was afterward observed, a person of much feeling.
+Q What does the text most strongly suggest about Mrs. Dalby's remark?
++ She does not expect or want anyone to agree with it.
+- She makes it in order to persuade her family to move. || Không có ý chuyển nhà.
+- She makes it only when she has young men as visitors. || "Whenever a visitor admired the house".
+- She has come to regret it because of how often she says it. || Không hối tiếc gì.
+E "Invited contradiction": bà mong người ta cãi lại rằng nhà vừa đẹp. Người đồng ý bị coi là vô cảm.
+#CID H
+P Botanists have long wondered why bamboo of a given species, planted on different continents, will flower in the same year, sometimes after more than a century without a bloom, and then die. The plants cannot be responding to local weather, which differs. They seem to be counting. One proposal is that a species began with an ordinary cycle of a few years and that mutations multiplied it, since a plant that flowered out of step with its neighbors would have every seed eaten.
+Q According to the text, what is the significance of the fact that bamboo flowers in the same year on different continents?
++ It indicates that the timing is controlled from within the plant.
+- It indicates that weather patterns on the continents are linked. || Bài nói thời tiết địa phương khác nhau.
+- It indicates that the plants all died in the previous century. || Chết sau khi ra hoa, không phải trước.
+- It indicates that seeds were carried between the continents. || Bài không dùng sự kiện này để nói chuyện vận chuyển hạt.
+E Thời tiết khác nhau mà nở cùng năm, vậy cây "seem to be counting": đồng hồ nằm trong cây.
+#CID H
+P Literary prizes are supposed to find good books, and sometimes they do. Their less noticed effect is to end conversations. In the weeks before a prize is announced, readers quarrel over the shortlist, defend a favorite, and pick up a novel they would not otherwise have opened. In the weeks after, they buy the winner. The other five books, which had been contenders, are now losers, and one hears no more of them.
+Q Which choice best states the main idea of the text?
++ Prizes draw attention to several books only to narrow it abruptly to one.
+- Prizes are usually awarded to books that readers would not have chosen. || Không nói người đọc bất đồng với kết quả.
+- Prizes would be more useful if they were announced a few weeks earlier. || Không có đề nghị nào.
+- Prizes encourage readers to quarrel instead of reading the novels listed. || Họ cãi nhau và còn mở sách ra đọc.
+E Trước giải: sáu cuốn được bàn. Sau giải: chỉ còn một. "End conversations."
+#CID H
+P The following text is from an essay. I distrust the phrase "a born teacher." I have worked beside the person most often called that in our school, and I have seen her notebook. Beside each lesson she had written what went wrong. The entries for her first year ran over into a second book. What people admire in her, and call a gift, is a debt that she has been paying off for thirty years.
+Q Based on the text, what does the author believe about the teacher?
++ Her skill is the result of long and deliberate correction of mistakes.
+- Her skill is less impressive than most people in the school believe. || Tác giả khâm phục, chỉ không gọi là bẩm sinh.
+- Her first year of teaching was so difficult that she nearly gave it up. || Có nhiều lỗi, nhưng không nói muốn bỏ.
+- Her notebook shows that she was criticized unfairly by her colleagues. || Chính cô tự ghi lỗi.
+E Sổ ghi lỗi từng bài suốt ba mươi năm: rèn mà có, không phải trời cho.
+#CID H
+P Economists once explained the high price of diamonds by their rarity and left it there. Rarity is a poor explanation by itself: there are rarer stones that no one wants. In the 1930s, few young men in America gave diamond rings when they proposed. A company with a large supply of diamonds hired an advertising agency, which placed the stones in films, lent them to actresses, and coined a slogan. Twenty years later the custom was thought to be ancient.
+Q What does the text imply about the custom of giving diamond rings?
++ It is more recent and more deliberately created than people came to believe.
+- It is older than the advertising agency realized when it coined the slogan. || Ngược lại: người ta TƯỞNG là xưa.
+- It began when diamonds became rarer than the other stones used in rings. || Công ty có nguồn cung lớn.
+- It spread first among actresses and only later among the makers of films. || Lẫn chi tiết quảng cáo.
+E Thập niên 1930 còn ít người làm, quảng cáo tạo ra, hai mươi năm sau tưởng là tục cổ.
+#CID H
+P The following text is from a novel. It was generally agreed that Uncle Osbert had a good heart. The phrase was used of him as one speaks of a well at the bottom of a garden, which everyone is glad to know about and no one has actually drunk from.
+Q What does the comparison in the text suggest about Uncle Osbert?
++ His goodness is widely accepted but has not been experienced.
+- His goodness is so well known that people take advantage of it. || "No one has actually drunk from": chưa ai được nhờ.
+- His goodness has been hidden from everyone except his family. || "Generally agreed": ai cũng nói tới.
+- His goodness was greater in the past than it has been recently. || Không so sánh thời gian.
+E Cái giếng ai cũng biết là có mà chưa ai uống: tiếng tốt không có bằng chứng.
+#CID H
+P In the 1960s, psychologists reported that people in noisy rooms were less likely to help a stranger who had dropped some books. The finding was first explained by irritation: noise puts people in a bad temper. Later work suggested something else. In noise, people narrow their attention to what is directly before them. They had not refused to help. Asked afterward, many could not recall that any books had fallen.
+Q According to the text, how did later work change the understanding of the original finding?
++ It suggested that people in noisy rooms had failed to notice the need for help.
+- It suggested that people in noisy rooms had been embarrassed to offer any help. || Không nhắc ngại ngùng.
+- It suggested that people in quiet rooms were just as unlikely to help a stranger. || Phát hiện ban đầu không bị bác.
+- It suggested that people in quiet rooms were better at remembering what they read. || Sách rơi, không phải đọc sách.
+E Không phải bực mình mà từ chối; họ không để ý thấy sách rơi.
+#CID H
+P Historians of printing like to tell how scribes, thrown out of work by the press, protested in the streets. The scribes of Paris did nothing of the sort. Many became printers; others found that the flood of cheap books created a demand for beautiful ones, and charged more than before. Those who suffered were the parchment makers, about whom there are no stories, perhaps because they could not write.
+Q Which choice best states the main idea of the text?
++ The usual story about who was harmed by the printing press is misleading.
+- The usual story about scribes was invented by the printers who hired them. || Không nói ai bịa.
+- The scribes of Paris produced more beautiful books than the printers did. || Chi tiết phụ, và không so sánh như vậy.
+- The parchment makers of Paris were taught to write after they lost their work. || "Because they could not write": không có chuyện dạy.
+E Người ta kể scribes bị thiệt; thật ra họ xoay xở được, người khổ là thợ làm giấy da.
+#CID H
+P A star that explodes as a supernova can outshine its whole galaxy for weeks. Yet the light is a small part of what is released, about one percent. Nearly all the rest leaves in neutrinos, particles so indifferent to matter that they pass through Earth as if it were not there. In 1987, when such an explosion was seen nearby, detectors on three continents caught two dozen of them, some hours before the light arrived. Astronomers were as delighted as if they had caught them all.
+Q According to the text, what is true of the light produced by a supernova?
++ It represents only a small share of the energy that is released.
+- It reaches Earth before any of the neutrinos can be detected. || Neutrino tới trước vài giờ.
+- It passes through Earth without being absorbed by any matter. || Đó là neutrino.
+- It is usually too faint to be compared with that of a galaxy. || Nó sáng hơn cả thiên hà.
+E "The light is a small part of what is released, about one percent."
+#CID H
+P The following text is from a novel. The committee received Miss Adeyemi's proposal with every courtesy. They thanked her for it, praised its thoroughness, and voted unanimously to give it the most careful consideration at some later date. She had been attending meetings for twenty years, and she went home and unpacked her suitcase.
+Q What does the text most strongly suggest about Miss Adeyemi at the end?
++ She understands that the proposal will not be acted upon.
+- She is encouraged by how warmly the committee treated her. || Cô dỡ va li vì biết sẽ không đi đâu.
+- She has decided that she will not attend another meeting. || Không có thông tin này.
+- She has forgotten which day her journey is supposed to begin. || Không liên quan.
+E "At some later date" là từ chối lịch sự. Hai mươi năm họp nên cô hiểu ngay và dỡ hành lý.
+#CID H
+P Sculptor Ruth Asawa learned to loop wire in a Mexican village where the technique was used to make egg baskets. Critics of the 1950s, unsure what to do with her hanging, transparent forms, called them craft, or decoration, or women's work. Asawa did not argue. She was interested, she said, in what a line could do when it was allowed to enclose space without shutting anything out. The critics' categories, by contrast, were made to shut things out.
+Q Which choice best describes the contrast that the text draws in its last two sentences?
++ Asawa's forms remained open, while her critics' terms were meant to exclude.
+- Asawa's forms were simple, while her critics' terms were needlessly complex. || Đối lập là mở và đóng, không phải đơn giản và phức tạp.
+- Asawa's forms were traditional, while her critics preferred modern sculpture. || Không nói sở thích của giới phê bình.
+- Asawa's forms were made of wire, while her critics admired stone and wood. || Không nhắc đá hay gỗ.
+E "Without shutting anything out" so với "made to shut things out".
+#CID H
+P We are apt to think of darkness as the absence of something, but for the plants called short-day plants it is the thing itself. A chrysanthemum will not flower until the nights are long enough. It was named for its response to short days, before anyone thought to interrupt its night. A single minute of light at midnight, researchers found, and the plant behaves as though summer had returned.
+Q According to the text, what did researchers learn by interrupting the plant's night?
++ That the plant responds to unbroken darkness rather than to short days
+- That the plant requires at least a minute of light during every night || Phút sáng đó làm cây KHÔNG ra hoa.
+- That the plant can flower in summer if its days are made longer || Ngược: nó cần đêm dài.
+- That the plant was given its name by the people who first grew it || Tên gọi chỉ được nhắc để cho thấy sự hiểu lầm.
+E Ngày vẫn ngắn, chỉ ngắt đêm một phút là cây tưởng mùa hè: yếu tố thật là đêm dài liên tục.
+#CID H
+P The following text is from an essay. I am often asked for the secret of a long friendship, and I have disappointed many people by replying that we live four hundred kilometers apart. They suppose that I am joking. But I have noticed that we tell each other only what is worth the stamp.
+Q Based on the text, how does the author believe that distance has affected the friendship?
++ It has led the friends to share only things that matter.
+- It has made the friends unwilling to discuss their problems. || Không nói né chuyện buồn.
+- It has made it too costly for the friends to write very often. || "Worth the stamp" là nói ví về giá trị, không phải than tiền tem.
+- It has led the friends to joke about things that are serious. || Người khác tưởng tác giả đùa, không phải hai người bạn.
+E Ở xa, viết thư, nên chỉ kể điều đáng kể.

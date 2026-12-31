@@ -1,0 +1,296 @@
+#COT E
+P A student claims that people are more willing to use the stairs when the stairs are made attractive.
+Q Which finding, if true, would most directly support the claim?
++ After a staircase was painted in bright colors, twice as many people used it.
+- After an elevator was repaired, it carried people up more quickly than before. || Nói về thang máy.
+- Most people in one building said that they knew where the staircase was. || Biết chỗ không phải là chịu đi.
+- Most staircases in the city are made of either concrete or polished wood. || Nói về vật liệu.
+E Làm đẹp cầu thang rồi số người dùng tăng gấp đôi.
+#COT E
+P Researcher Lila Moreau claims that baby songbirds learn their songs by listening to adults.
+Q Which finding, if true, would most directly support Moreau's claim?
++ Young birds raised where they could hear no adults never sang normal songs.
+- Young birds raised by their parents ate more seeds than other birds did. || Nói về thức ăn.
+- Adult birds sang more often in the early morning than in the afternoon. || Nói về giờ hót.
+- Adult birds of some species do not sing at all during the winter months. || Nói về mùa.
+E Không được nghe chim lớn thì không hót được đúng: phải nhờ nghe mới học được.
+#COT E
+P "The Lamp" is a poem by an imagined writer. In the poem, the speaker feels grateful for a small object that others would throw away.
+Q Which quotation from "The Lamp" most effectively illustrates the claim?
++ "They call it junk. I call it company, / this crooked light that waited up for me."
+- "The shop had lamps of silver and of glass, / and people stopped to stare as they went past." || Tả cửa hàng, không có lòng biết ơn.
+- "I turned the switch. The room was dark again. / Outside, the road was shining from the rain." || Chỉ tả cảnh.
+- "A lamp needs oil or current for its flame; / without them, every lamp is much the same." || Nhận xét chung.
+E "They call it junk" (người khác vứt đi) + "company... waited up for me" (biết ơn).
+#COT E
+P A gardener hypothesizes that slugs avoid crossing rough surfaces.
+Q Which finding, if true, would most directly support the gardener's hypothesis?
++ Slugs ate the lettuce in open beds but not in beds ringed with sharp gravel.
+- Slugs ate more lettuce on rainy nights than they did on dry ones. || Yếu tố là mưa, không phải mặt đất.
+- Slugs ate young lettuce more quickly than they ate older plants. || Yếu tố là tuổi cây.
+- Slugs were seen in gardens as well as in the nearby forest. || Chỉ nói nơi sống.
+E Hai luống chỉ khác nhau có vòng sỏi nhọn; ốc sên không băng qua.
+#COT E
+P A writer argues that the town of Millbrook has become quieter since trucks were banned from its main street.
+Q Which finding, if true, would most directly support the writer's argument?
++ Sound levels measured on the main street fell sharply after the ban began.
+- Several truck drivers said that they had always liked visiting Millbrook. || Ý kiến tài xế không đo tiếng ồn.
+- The main street was widened several years before the ban on trucks began. || Xảy ra trước lệnh cấm.
+- The number of people living in Millbrook has not changed since the ban. || Không nói về tiếng ồn.
+E Phải đo tiếng ồn trước và sau lệnh cấm.
+#COT E
+P In a short story by an imagined writer, the narrator says that his friend Paulo is brave but hides his fear.
+Q Which quotation from the story most effectively illustrates the claim?
++ "He went down the ladder whistling, and only I saw how white his knuckles were."
+- "He went down the ladder first because he had left his hat at the bottom of it." || Xuống trước vì cái mũ, không phải dũng cảm.
+- "He told everyone that he would not go down the ladder for any amount of money." || Nói thẳng nỗi sợ, không giấu.
+- "He had built the ladder himself, and he was proud of how straight it stood." || Tự hào, không phải can đảm.
+E Vẫn xuống (dũng cảm), huýt sáo (giấu), tay trắng bệch (sợ).
+#COT E
+P Scientists studying crows claim that the birds can remember the faces of people who have bothered them.
+Q Which finding, if true, would most directly support the claim?
++ Crows called loudly at a man who had once trapped them but ignored other people.
+- Crows called loudly whenever a large group of people walked through the park. || Phản ứng với đám đông, không phân biệt mặt.
+- Crows in the park were less afraid of people than crows in the forest were. || So hai nơi, không nói nhận mặt.
+- Crows learned to open boxes of food after watching other crows open them. || Nói về học hỏi.
+E Chỉ kêu với đúng người từng bẫy chúng.
+#COT E
+P A teacher believes that students write longer stories when they are allowed to choose the topic.
+Q Which finding, if true, would most directly support the teacher's belief?
++ Stories on topics that students chose averaged 400 words; stories on assigned topics averaged 250.
+- Stories that were written by hand contained fewer spelling mistakes than stories that were typed. || So viết tay với đánh máy.
+- Stories about animals were chosen more often than stories about sports or about famous people. || Chủ đề nào được chuộng, không nói độ dài.
+- Stories that students read aloud were enjoyed more by the class than those that were read silently. || Nói về cách đọc.
+E So đúng hai điều kiện (tự chọn, được giao) và đúng kết quả (độ dài).
+#COT M
+P Ecologist Priya Raman hypothesizes that the small fish known as damselfish act as farmers, protecting patches of algae by removing the kinds that they do not eat.
+Q Which finding, if true, would most directly support Raman's hypothesis?
++ When damselfish were removed from a patch, kinds of algae that they do not eat soon spread through it.
+- When damselfish were placed in a tank, they ate algae more quickly than fish of other species did. || Tốc độ ăn không cho thấy việc nhổ bỏ.
+- When larger fish approached a patch, the damselfish hid in the coral until the larger fish had gone. || Không bảo vệ mảng tảo.
+- When the water grew warmer, damselfish and algae were both found at greater depths than before. || Nói về nhiệt độ.
+E Có cá thì loại tảo "cỏ dại" không mọc; bỏ cá đi thì chúng lan ra: chính cá đã dọn.
+#COT M
+P Art historian Nils Aberg contends that the painter known as the Master of the Blue Room was not one person but a workshop of several artists.
+Q Which finding, if true, would most directly support Aberg's contention?
++ Brushstrokes in the paintings are of three distinct types, one of them made by a left-handed painter.
+- Brushstrokes in the paintings are unusually fine, suggesting that a great deal of time was spent on them. || Tỉ mỉ thì một người cũng làm được.
+- The blue in the paintings came from a mineral that was sold in only one city during the period. || Nói nguồn màu.
+- The paintings were owned by several families before they were collected in a single museum. || Nói chủ sở hữu, không nói người vẽ.
+E Ba kiểu nét bút, có cả người thuận tay trái: nhiều người vẽ.
+#COT M
+P "Harvest" is a 1920s poem by an imagined writer, Lena Orchard. In the poem, Orchard presents work as something that joins the living to the dead.
+Q Which quotation from "Harvest" most effectively illustrates the claim?
++ "I bend, and bending, feel a hundred backs / long under grass bend with me down the row."
+- "The wheat is high, the wheat is nearly gold; / we shall be done before the days turn cold." || Chỉ nói vụ mùa.
+- "My brother sings, my sister carries tea, / and no one works a field as fast as we." || Nối những người đang sống.
+- "The graves are on the hill, the field below, / and no one climbs from one to the other now." || Người sống và người chết tách nhau: ngược lại.
+E "A hundred backs long under grass" (người đã khuất) cùng cúi xuống làm với người nói.
+#COT M
+P Psychologist Emre Aydin argues that people overestimate how much others notice about them. In one study, he asked students to wear a shirt with an embarrassing picture into a room full of their classmates.
+Q Which result, if true, would most directly support Aydin's argument?
++ The students guessed that half of their classmates had noticed the shirt, but only a quarter had.
+- The students said that they felt more embarrassed in a full room than they did in an empty one. || Đo cảm giác ngượng, không đo chênh lệch giữa đoán và thật.
+- Half of the classmates noticed the shirt, and nearly all of these remembered what the picture was. || Thiếu lời đoán của người mặc áo.
+- The classmates who knew the students well noticed the shirt more often than those who did not. || Nói về mức quen biết.
+E "Overestimate" cần hai con số: đoán (một nửa) lớn hơn thật (một phần tư).
+#COT M
+P A historian claims that the medieval bridge at Oster was built mainly to serve pilgrims and not, as has been thought, to serve merchants.
+Q Which finding, if true, would most directly support the historian's claim?
++ The bridge lies on the road to a shrine and is far from any of the towns that held markets.
+- The bridge was wide enough to allow two loaded wagons to pass each other at the same time. || Hợp với thương nhân hơn.
+- The bridge was built of the same stone as many churches and houses found in the region. || Đá phổ biến, không phân biệt được.
+- The bridge was repaired in the sixteenth century with money that was left by a rich merchant. || Sửa về sau, và là tiền thương nhân.
+E Gần đền, xa chợ: ủng hộ người hành hương và loại bỏ thương nhân.
+#COT M
+P Entomologist Sofia Brandão proposes that a certain moth's hairy wings protect it from bats by absorbing the sounds that bats use to find their prey.
+Q Which finding, if true, would most directly support Brandão's proposal?
++ Bats caught moths whose hairs had been removed far more often than they caught untreated moths.
+- Bats caught fewer moths on nights when the moon was full than on nights when the sky was dark. || Yếu tố ánh trăng.
+- Moths whose hairs had been removed lost heat more quickly than untreated moths did in cold weather. || Gợi ý công dụng khác là giữ ấm.
+- Moths with hairy wings are found in nearly every region of the world in which bats are also found. || Cùng nơi sống không chứng minh lông hấp thụ âm.
+E Bỏ lông thì bị bắt nhiều hơn: lông giúp tránh dơi.
+#COT M
+P Some critics say that the novelist Anya Petrossian is indifferent to politics. A scholar disputes this, arguing that Petrossian's descriptions of ordinary objects often carry political meaning.
+Q Which quotation from a novel by Petrossian would best support the scholar's argument?
++ "The new coins were lighter than the old. You could throw a handful at a minister and he would hardly feel it."
+- "The kettle had been her mother's. It boiled slowly, and she would not have exchanged it for any other." || Đồ vật mang tình cảm gia đình, không phải chính trị.
+- "He read the speech in the newspaper twice, folded the page, and said that the government would surely fall." || Có chính trị nhưng không qua đồ vật thường ngày.
+- "On the table lay a knife, a lemon, and a blue cup, arranged as if someone were about to paint them." || Đồ vật không mang ý chính trị.
+E Cần cả hai: đồ vật thường (đồng xu nhẹ đi) và ý chính trị (tiền mất giá, bộ trưởng).
+#COT M
+P Researchers hypothesize that the giant statues on one island were moved upright, "walking" from side to side with the help of ropes, rather than being dragged on their backs.
+Q Which finding, if true, would most directly support the researchers' hypothesis?
++ Statues abandoned along the roads have bases worn at the edges, as if they had been rocked.
+- Statues abandoned along the roads are somewhat smaller than those that reached the coast. || Kích thước không cho biết cách di chuyển.
+- Tools made for carving stone have been found in large numbers near the island's quarry. || Nói việc đục đẽo.
+- Large trees, whose trunks could have served as rollers, once covered most of the island. || Hợp với cách kéo nằm.
+E Đế mòn ở mép: do lắc qua lắc lại khi đứng thẳng.
+#COT M
+P Nutrition researcher Jon Eide claims that people eat less when food is served on small plates because the food looks more plentiful, not because the plates hold less.
+Q Which finding, if true, would most directly support Eide's claim?
++ People given equal portions felt fuller and stopped sooner when the plate was small.
+- People given small plates returned to the kitchen for more food than others did. || Cho thấy ăn thêm, trái với ý "ăn ít".
+- People given small plates ate less only when the plates had been filled just once. || Gợi ý lý do là đĩa chứa ít, tức cách giải thích đối thủ.
+- People given large plates ate more quickly when they were dining with friends. || Yếu tố bạn bè.
+E Lượng thức ăn bằng nhau, chỉ khác cỡ đĩa: loại được lý do "đĩa chứa ít".
+#COT M
+P In her essay on city life, an imagined writer, Ines Fortuna, suggests that strangers in a crowd can offer one another a kind of comfort without speaking.
+Q Which quotation from the essay most effectively illustrates the claim?
++ "On the last bus we were nine people and nine silences, and not one of us was alone."
+- "On the last bus a man told me the story of his life, and I was sorry when he got off." || Có nói chuyện.
+- "On the last bus I always choose the seat behind the driver, who never says good night." || Không có an ủi.
+- "On the last bus everyone looks at the floor, as if ashamed to be seen by the others." || Im lặng nhưng xa cách.
+E "Nine silences" (không nói) và "not one of us was alone" (an ủi).
+#COT M
+P Climate scientists claim that the forests of one mountain range are moving uphill as temperatures rise.
+Q Which finding, if true, would most directly support the claim?
++ Seedlings now grow well above the highest of the old trees, while few grow at the forest's lower edge.
+- Trees near the top of the range grow more slowly than trees of the same species near the bottom. || Luôn đúng ở núi cao, không cho thấy di chuyển.
+- Trees at every height produced more seeds in the past ten years than in the ten years before. || Khắp nơi đều tăng, không có hướng lên.
+- The highest villages in the range have cut fewer trees for fuel since the arrival of electricity. || Giải thích khác: bớt chặt cây.
+E Cây con mọc ở trên cao, vắng ở dưới thấp: cả rừng đang dịch lên.
+#COT M
+P Economist Ravi Menon argues that when a city publishes restaurants' hygiene scores, restaurants become cleaner because they fear losing customers.
+Q Which finding, if true, would most directly support Menon's explanation?
++ Scores rose most in neighborhoods where diners had many other restaurants to choose from.
+- Scores rose equally in the restaurants of cities that did and did not publish the results. || Bác luôn tác dụng của việc công bố.
+- Scores were usually higher in the restaurants that charged the highest prices for a meal. || Giá cao, không liên quan nỗi sợ mất khách.
+- Scores were given by inspectors who had been trained by the city for at least six months. || Nói về thanh tra.
+E Nơi khách dễ bỏ sang quán khác thì quán sợ mất khách nhất, và ở đó sạch lên nhiều nhất.
+#COT M
+P Linguist Akua Mensah claims that adults who speak to infants in a high, singing tone help them to learn words, and not merely to pay attention.
+Q Which finding, if true, would most directly support Mensah's claim?
++ Infants who heard new words in that tone recognized more of the words a week later.
+- Infants who heard that tone looked at the speaker longer than those who did not. || Chỉ là chú ý, đúng thứ mà "not merely" muốn vượt qua.
+- Infants who heard that tone often fell asleep sooner than infants who did not. || Nói về giấc ngủ.
+- Infants who heard new words began to use the same tone when they spoke later. || Bắt chước giọng, không phải học từ.
+E "Learn words" đo bằng nhận ra từ sau một tuần, không đo bằng thời gian nhìn.
+#COT M
+P A music scholar argues that the composer Tomas Varga wrote his Third Sonata with a particular pianist, Klara Weiss, in mind.
+Q Which finding, if true, would most directly support the scholar's argument?
++ The sonata avoids wide stretches in the left hand, which Weiss had injured the year before.
+- The sonata was performed by Weiss and by several other pianists in the year it appeared. || Nhiều người cùng chơi, không cho thấy viết riêng.
+- The sonata is considered to be more difficult than either of the two that came before it. || Khó không gắn với Weiss.
+- The sonata was dedicated to a publisher who had often lent money to the composer. || Đề tặng người khác.
+E Tránh đúng điểm yếu của tay trái Weiss, và chấn thương xảy ra trước khi viết.
+#COT M
+P Biologist Wen Li hypothesizes that desert ants find their way home by counting their steps.
+Q Which finding, if true, would most directly support Li's hypothesis?
++ Ants whose legs were lengthened after they had found food walked past their nest on the way back.
+- Ants whose nest was covered with sand after they had left it took longer to go inside on their return. || Nói về che tổ.
+- Ants that found food close to the nest made more trips in a day than ants that found it far away. || Quãng ngắn thì đi nhiều lần, không nói đếm bước.
+- Ants that lost their way were often helped by others that had come from the same nest. || Gợi ý cách tìm đường khác.
+E Chân dài hơn mà vẫn đếm đúng số bước cũ thì đi quá tổ. Chính điều xảy ra.
+#COT M
+P A sociologist claims that neighborhood gardens increase trust among residents, rather than simply appearing in places where residents already trust one another.
+Q Which finding, if true, would most directly support the sociologist's claim?
++ Trust rose in blocks chosen by lottery to receive gardens but not in similar blocks that were not chosen.
+- Trust was higher in blocks that had gardens than it was in blocks where no one had asked for a garden. || Có thể vì họ vốn tin nhau sẵn: chính cách giải thích đối thủ.
+- Trust was highest among the residents who had spent the most time working in their block's garden. || Người dễ tin có thể thích làm vườn hơn.
+- Trust fell in several blocks after the residents argued about who should be allowed to use the garden. || Cho thấy tác động ngược.
+E Bốc thăm bảo đảm hai nhóm ban đầu như nhau, nên niềm tin tăng là do khu vườn.
+#COT H
+P Archaeologist Miriam Sato argues that the people of a coastal settlement stopped eating fish not because fish became scarce but because eating it came to be seen as a mark of poverty.
+Q Which finding, if true, would most strongly support Sato's argument?
++ Fish bones vanish first from the largest houses, while nets and hooks remain common throughout the settlement.
+- Fish bones become less common in every house at the same time that nets and hooks disappear from the settlement. || Hợp với cả việc cá hiếm đi, không phân biệt được.
+- Fish bones found in the upper layers of the settlement come from smaller fish than those found in the lower layers. || Dấu hiệu cá cạn kiệt: ủng hộ cách giải thích bị bác.
+- Fish bones are most common in the houses near the shore, which were also the first houses to be built. || Nói vị trí, không nói thay đổi theo địa vị.
+E Nhà giàu bỏ trước (dấu hiệu địa vị) mà lưới vẫn còn (cá không hiếm).
+#COT H
+P "The Tenant" is a novel by an imagined writer, Clement Ashe. A critic claims that Ashe's narrator is unreliable: he presents himself as uninterested in his neighbors while revealing that he watches them closely.
+Q Which quotation from "The Tenant" most effectively illustrates the critic's claim?
++ "I pay no attention to the people upstairs, whose light goes out at ten past eleven, except on Fridays."
+- "I pay no attention to the people upstairs, and they, I am glad to say, pay none to me in return." || Không để lộ việc theo dõi.
+- "I have often watched the people upstairs, for a man who lives alone must take an interest in something." || Thú nhận thẳng, không có mâu thuẫn.
+- "I was told by the landlord that the people upstairs had once complained about the noise that I made." || Không nói thái độ của anh ta.
+E Nói "không để ý" mà biết chính xác giờ tắt đèn và ngoại lệ thứ Sáu.
+#COT H
+P Neuroscientist Paul Oduya claims that the brain region he studies responds to faces themselves and not merely to round shapes with features arranged in a certain way.
+Q Which finding, if true, would most strongly support Oduya's claim?
++ The region was active when viewers saw a pattern as a face and quiet when they saw the same pattern as a vase.
+- The region was active when viewers saw a face and also when they saw a clock with two dials above a slot. || Đồng hồ có hình giống mặt: ủng hộ giả thuyết bị bác.
+- The region was more active when viewers saw a familiar face than when they saw the face of a stranger. || Không loại trừ yếu tố hình dạng.
+- The region was quiet when viewers saw a square, a tree, or a word printed in letters of a similar size. || Các hình này không tròn, không thử được giả thuyết đối thủ.
+E Cùng một hình, chỉ khác cách người xem hiểu: vùng não theo "khuôn mặt", không theo hình dạng.
+#COT H
+P Historian Dieter Voss argues that a famous 1848 speech was not improvised, as its author claimed, but carefully prepared.
+Q Which finding, if true, would most strongly support Voss's argument?
++ A letter written by the speaker two weeks earlier quotes three of the speech's best-known sentences.
+- A newspaper report printed the day after the speech praised how smoothly the words had been delivered. || Trôi chảy cũng có thể do tài ứng khẩu.
+- A copy of the speech in the speaker's handwriting contains many corrections and is dated a week later. || Viết sau khi nói, không chứng minh chuẩn bị trước.
+- A friend of the speaker recalled in old age that he had been nervous on the morning of the speech. || Hồi hộp không chứng minh đã soạn sẵn.
+E Câu nổi tiếng đã có trong thư hai tuần TRƯỚC: đã soạn từ trước.
+#COT H
+P Ornithologists noticed that a species of finch on one island has larger beaks than it did forty years ago. Biologist Carmen Ruiz attributes the change to a drought in 1977, which left only large, hard seeds to eat.
+Q Which finding, if true, would most strongly support Ruiz's explanation?
++ Beak size rose abruptly between 1976 and 1978 and has stayed nearly level in the years since.
+- Beak size rose slowly and steadily during each of the four decades for which there are records. || Tăng đều thì không do một trận hạn.
+- Beak size is greater in finches that live on this island than in finches that live on the mainland. || So nơi chốn, không so trước và sau hạn.
+- Beak size varies among the finches, and those with the largest beaks tend to have large bodies too. || Đúng quanh năm, không gắn với 1977.
+E Nguyên nhân xảy ra năm 1977 thì thay đổi phải tập trung quanh 1977.
+#COT H
+P A literary scholar claims that in the poems of the imagined writer Edda Lind, winter is treated not as an ending but as a form of preparation.
+Q Which quotation from a poem by Lind most effectively illustrates the claim?
++ "Say nothing yet, white field. You hold your breath / as singers do, the moment before song."
+- "The snow has laid its sheet on field and stone, / as one draws linen over what is gone." || Hình ảnh khăn liệm: mùa đông là kết thúc.
+- "I have loved winter for its honest light, / that hides no crack and flatters nothing bright." || Mùa đông là sự thật thà, không phải chuẩn bị.
+- "Spring will undo you, winter, inch by inch, / and no one will remember where you stood." || Mùa đông bị xóa đi, không chuẩn bị cho gì.
+E Nín thở như ca sĩ ngay trước khi hát: im lặng để chuẩn bị.
+#COT H
+P Education researcher Nora Feld claims that students who take notes by hand learn more because writing slowly forces them to choose what matters, not because laptops offer distractions.
+Q Which finding, if true, would most strongly support Feld's claim over the alternative that she rejects?
++ Students who typed on laptops with no internet access copied more words but still learned less than those who wrote by hand.
+- Students who typed on laptops visited websites unrelated to the lecture for about a third of the time that it lasted. || Ủng hộ giả thuyết xao lãng.
+- Students who wrote by hand said that they enjoyed the lecture more than students who typed on laptops said they did. || Đo sự thích thú.
+- Students who wrote by hand learned more when they were allowed to review their notes on the night before the test. || Yếu tố ôn bài.
+E Bỏ internet là loại xao lãng, mà gõ máy vẫn kém và chép nhiều chữ hơn (không chọn lọc).
+#COT H
+P Marine biologist Ada Holm hypothesizes that young eels find their way across the ocean by sensing Earth's magnetic field, rather than by simply drifting with the current.
+Q Which finding, if true, would most strongly support Holm's hypothesis?
++ In still water, eels changed direction when the magnetic field around their tank was altered to match that of a distant place.
+- In the open ocean, eels were found in greatest numbers in the places where the current was strongest. || Hợp với trôi theo dòng.
+- In still water, eels swam in every direction and showed no preference for one side of the tank over another. || Không có định hướng: chống giả thuyết.
+- In the open ocean, eels took more than a year to complete a journey that some fish complete in months. || Thời gian không cho biết cơ chế.
+E Nước đứng yên (loại dòng chảy), đổi từ trường thì cá đổi hướng.
+#COT H
+P Historian Lucia Bianchi claims that a drop in the number of witchcraft trials in one region after 1650 was due to a change in what courts would accept as evidence, not to a decline in popular belief in witches.
+Q Which finding, if true, would most strongly support Bianchi's claim?
++ Accusations brought to the courts were as frequent after 1650 as before, but judges dismissed most of them.
+- Accusations brought to the courts fell by half after 1650, and judges convicted nearly all who were tried. || Người dân bớt tố cáo: ủng hộ giả thuyết niềm tin giảm.
+- Sermons and pamphlets printed after 1650 mention witches less often than those that were printed earlier. || Dấu hiệu niềm tin giảm.
+- Judges appointed after 1650 were better paid than earlier judges and served for longer periods of time. || Không nói về tiêu chuẩn bằng chứng.
+E Dân vẫn tố nhiều như trước (niềm tin còn), tòa bác bỏ (đổi tiêu chuẩn).
+#COT H
+P A psychologist proposes that people judge a statement as truer when it is easy to read, even when they know that ease of reading has nothing to do with truth.
+Q Which finding, if true, would most strongly support the psychologist's proposal?
++ Readers warned about the effect of clear print still rated clearly printed statements as truer than blurred ones.
+- Readers who were not warned rated clearly printed statements as truer, but readers who were warned did not. || Biết rồi thì hết tác dụng: trái vế "even when they know".
+- Readers warned about the effect of clear print took more time to rate blurred statements than clear ones. || Đo thời gian, không đo mức tin.
+- Readers who rated the statements as true were more likely than others to remember them on the next day. || Đo trí nhớ.
+E Phải có người ĐÃ biết mà vẫn bị ảnh hưởng.
+#COT H
+P An economist claims that the opening of a new railway caused the town of Arden to grow, and that Arden would not have grown as quickly without it.
+Q Which finding, if true, would most seriously weaken the economist's claim?
++ A neighboring town that resembled Arden but was never reached by the railway grew just as quickly.
+- A neighboring town that was reached by the railway in the same year grew even more quickly than Arden. || Ủng hộ tác dụng của đường sắt.
+- The population of Arden continued to increase for several decades after the railway line was opened. || Hợp với luận điểm.
+- The railway carried more goods than passengers during the first ten years in which it served Arden. || Chở gì không quyết định nguyên nhân.
+E Câu hỏi là WEAKEN. Nơi giống Arden, không có đường sắt, vẫn lớn nhanh như vậy: đường sắt không phải nguyên nhân cần thiết.
+#COT H
+P Primatologist Ken Amari claims that when a chimpanzee comforts another that has lost a fight, it is responding to the other's distress and not simply seeking contact for itself.
+Q Which finding, if true, would most strongly support Amari's claim?
++ Chimpanzees approached losers that were screaming far more often than losers that sat quietly.
+- Chimpanzees approached losers more often than they approached the winners of the same fights. || Kẻ thua có thể chỉ an toàn hơn để lại gần.
+- Chimpanzees that approached losers were groomed by them for several minutes afterward. || Kẻ an ủi được lợi: ủng hộ giả thuyết bị bác.
+- Chimpanzees that approached losers had themselves lost a fight at some time in the past. || Từng thua không cho thấy đang đáp lại nỗi đau của bạn.
+E Biến thay đổi là mức đau khổ (la hét hay ngồi im); an ủi tăng theo nỗi đau.
+#COT H
+P In the imagined writer Rosa Quill's play "The Auction," a woman sells the contents of her late father's house. A critic argues that the woman's practical manner conceals grief.
+Q Which quotation from "The Auction" most effectively illustrates the critic's argument?
++ "The clock is sound. It loses four minutes a day. He used to say it was giving them to us. Forty dollars."
+- "The clock is sound, and so is the piano. I have the receipts for both, and I will not take less than half." || Chỉ có vẻ thực tế.
+- "I cannot sell the clock. I cannot stand here and let a stranger carry off the sound of my father's evenings." || Nỗi đau nói thẳng, không bị che.
+- "The clock was never any good. He bought it to annoy my mother, and it has annoyed everyone since." || Bực bội, không phải thương tiếc.
+E Giọng bán hàng ("sound", "Forty dollars") bị ngắt bởi một kỷ niệm dịu dàng về cha.

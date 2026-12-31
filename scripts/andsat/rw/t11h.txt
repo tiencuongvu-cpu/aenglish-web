@@ -6,32 +6,32 @@ P The two botanists collaborated for thirty years without ever agreeing on a met
 - efficiency || Hiệu quả: hai cách làm trái nhau, không ai nói họ nhanh.
 E Hai cách làm hoàn toàn trái ngược, và "precisely this" chỉ lại điều đó: incompatibility.
 #WIC H
-P It was once assumed that the ruler's inscriptions, which boast of canals and temples, exaggerated his achievements. Excavation has ______ him. The canals were dug, the temples stand on the plans he describes, and one of them is larger than he claimed.
+P The inscriptions were carved on cliffs too high for anyone on the road below to read, and scholars long joked that the king had put them there for that reason. It was once assumed that the ruler's inscriptions, which boast of canals and temples, exaggerated his achievements. Excavation has ______ him. The canals were dug, the temples stand on the plans he describes, and one of them is larger than he claimed.
 + vindicated
 - humbled || Làm nhục: ngược.
 - eulogized || Ca tụng: khai quật cho bằng chứng, không đọc điếu văn.
 - superseded || Thay thế: không hợp.
 E Kênh có thật, đền có thật: ông được minh oan, vindicated.
 #WIC H
-P Critics accuse the filmmaker of sentimentality, but her endings are more ______ than that charge allows. The lost dog comes home, to be sure; it comes home to a house in which no one is speaking.
+P Critics accuse the filmmaker of sentimentality, but her endings are more ______ than that charge allows. The lost dog comes home, to be sure; it comes home to a house in which no one is speaking. In another film the lovers are reunited at a station, and the camera stays on the face of the one who had been hoping to leave.
 + equivocal
 - triumphant || Khải hoàn: nhà không ai nói với ai.
 - predictable || Dễ đoán: gần với lời chê.
-- abrupt || Đột ngột: không khớp với nội dung vừa vui vừa buồn.
+- abrupt || Đột ngột: các cái kết vẫn trọn vẹn (chó về, đôi tình nhân gặp lại), chỉ là mang hai mặt.
 E Chó về nhà (vui) nhưng nhà lạnh lẽo (buồn): kết thúc hai mặt, equivocal.
 #WIC H
-P Mathematicians distinguish between a proof that merely ______ and one that explains. The first compels us to admit that a statement is true; the second lets us see why it could hardly have been otherwise.
+P Mathematicians distinguish between a proof that merely ______ and one that explains. The first compels us to admit that a statement is true; the second lets us see why it could hardly have been otherwise. A proof of the first kind may run to a thousand pages of cases, each checked by a computer, and leave its own authors no wiser than before.
 + convinces
 - illuminates || Soi sáng: đồng nghĩa với explains.
 - speculates || Suy đoán: chứng minh thì không suy đoán.
 - simplifies || Đơn giản hóa: không khớp với "compels us to admit".
 E "Compels us to admit that a statement is true": chỉ thuyết phục, chưa giải thích.
 #WIC X
-P The critic's praise of the young poet was so hedged with conditions that its recipient was unsure whether to be flattered. "Promising," "not without music," "at moments almost original": each phrase seemed to ______ with one hand what it extended with the other.
+P The young poet kept the review for the rest of his life, folded inside a dictionary, and could never decide whether he had done so out of pride or resentment. The critic's praise of the young poet was so hedged with conditions that its recipient was unsure whether to be flattered. "Promising," "not without music," "at moments almost original": each phrase seemed to ______ with one hand what it extended with the other.
 + withdraw
 - magnify || Phóng to: ngược.
 - solicit || Xin xỏ: không hợp với "extended".
-- fathom || Dò hiểu: không tạo cặp với extended.
+- embellish || Tô điểm: không đi với "one hand... the other", vốn đòi cặp đưa ra và rút lại.
 E "What it extended with the other (hand)": tay này đưa ra, tay kia rút lại: withdraw.
 #TSP H
 P The following text is from Jane Austen's 1817 novel Northanger Abbey. Isabella has recently become engaged to Catherine's brother James, though Catherine has begun to worry about Isabella's behavior toward another man. Henry is a friend who has told Catherine not to be concerned. James was in excellent spirits, and Isabella most engagingly placid. Her tenderness for her friend seemed rather the first feeling of her heart; but that at such a moment was allowable; and once she gave her lover a flat contradiction, and once she drew back her hand; but Catherine remembered Henry's instructions, and placed it all to judicious affection.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Riders of Icelandic horses have asked that the law be changed so that horses may return after competitions. || Không có thông tin.
 E Luật giữ giống sạch bệnh (lợi) nhưng ngựa đi là không được về (cái giá).
 #COT H
-P Political scientist Ana Beltrán claims that a city's new practice of printing the names of late taxpayers in the newspaper raised payments because residents feared embarrassment, and not because the notices reminded them that taxes were due.
+P In the first year after the city began to print the names of late taxpayers in the newspaper, late payments fell by a third. City officials offered no explanation, but the newspapers offered several. Political scientist Ana Beltrán claims that the new practice raised payments because residents feared embarrassment, and not because the notices reminded them that taxes were due.
 Q Which finding, if true, would most strongly support Beltrán's claim?
 + Payments rose sharply where names were printed but hardly at all where residents were mailed private notices of what they owed.
 - Payments rose both where names were printed in the newspaper and where residents were mailed private notices of what they owed. || Thư riêng cũng có tác dụng thì lời nhắc là đủ.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most strongly support Beltrán's claim?
 - Payments rose in the first year in which names were printed and rose again in the second, when the list of names was a good deal shorter. || Không cho biết cơ chế.
 E Thư riêng = nhắc mà không xấu hổ; đăng tên = nhắc + xấu hổ. Chỉ cách sau có tác dụng: do xấu hổ.
 #COT X
-P Archaeologist Dmitri Vasil proposes that a group of clay figurines, all found broken, were smashed deliberately in a ritual. Others suppose that they simply broke, as clay objects do, after being thrown away.
+P A group of about four hundred clay figurines comes from a site that was occupied for only a few generations. Each shows a standing figure with its arms folded. Archaeologist Dmitri Vasil proposes that the figurines, all found broken, were smashed deliberately in a ritual. Others suppose that they simply broke, as clay objects do, after being thrown away.
 Q Which finding, if true, would most strongly support Vasil's proposal over the alternative?
 + Nearly all of the figurines are broken at the neck, though in experiments dropped copies broke most often at the legs.
 - Nearly all of the figurines are in many pieces, and in experiments copies that were dropped also broke into many pieces. || Phù hợp với việc vỡ tự nhiên.
@@ -116,76 +116,76 @@ P Two manuscripts preserve a medieval chronicle. In Manuscript A, the entry for 
 - must have stood in the chronicle as its author first wrote it. || "Swept" vô nghĩa ở đây.
 - proves that the translator had misread the word for "wept." || Giả thiết chỉ nói B chép từ bản có "slept"; không chứng minh người dịch sai.
 E Nếu bản gốc của B ghi "slept" thì chỉ cần nhầm l thành w là ra "swept"; đó là lỗi chép vội điển hình.
-#BOU M
-P In the 1920s, astronomer Cecilia Payne concluded that stars are made mostly of ______ her adviser persuaded her to call the result "almost certainly not real," and four years later published the same conclusion himself.
-+ hydrogen;
-- hydrogen, || Comma splice.
-- hydrogen || Hai câu dính liền.
-- hydrogen, that || Mệnh đề that không nối được ở đây.
-E Hai mệnh đề độc lập: chấm phẩy.
 #BOU H
-P The playwright revised the last scene eleven times, and each version, she ______ was an attempt to avoid writing the one that she knew was coming. She destroyed all but two of the versions.
-+ admitted,
-- admitted || Phần chèn "she admitted" cần phẩy đóng.
-- admitted; || Chấm phẩy cắt chủ ngữ khỏi động từ was.
-- admitted that || Biến "each version" thành cụm lơ lửng: "each version, she admitted that was".
-E "She admitted" là phần chèn giữa chủ ngữ each version và động từ was: cặp phẩy.
+P In her thesis of 1925, astronomer Cecilia Payne concluded that the stars are made mostly of hydrogen and helium. An older colleague persuaded her to describe the result as almost certainly not ______ four years later, having reached the same conclusion by another method, he published it himself, with a brief acknowledgment of her earlier work.
++ real;
+- real, || Comma splice: hai mệnh đề độc lập nối bằng phẩy.
+- real || Hai câu dính liền.
+- real: and || Không đặt hai chấm trước "and".
+E Câu một: "An older colleague persuaded her...". Câu hai: "four years later... he published it himself". Hai câu đủ, chấm phẩy.
+#BOU X
+P The playwright revised the last scene eleven times. Each version, she ______ was an improvement on the one before; each, her director replied, was also a page longer. The play that finally opened, after a compromise that neither of them would ever discuss, ended in the middle of a sentence.
++ insisted,
+- insisted || "She insisted" là phần chêm giữa chủ ngữ "Each version" và động từ "was", phải có phẩy hai bên.
+- insisted that || "That" biến phần sau thành mệnh đề thiếu chủ ngữ ("that was an improvement"), và "Each version" mất động từ.
+- insisted; || Chấm phẩy cắt chủ ngữ khỏi "was".
+E Vế song song ngay sau là khuôn: "each, her director replied, was also a page longer". Hai phẩy quanh phần chêm.
+#BOU X
+P The script of the old farce has passed through so many hands that its margins are more interesting than its text. A note in the third act asks whoever takes over the part of the ______ the laugh, which the writer of the note had apparently been denied on forty consecutive nights, and not to look at the audience while doing so.
++ butler to wait for
+- butler, to wait for || Phẩy cắt "asks whoever..." khỏi "to wait", mà cấu trúc là "ask someone to do".
+- butler: to wait for || Hai chấm phải đứng sau câu đủ; "A note asks whoever takes over the part" còn thiếu phần to-V.
+- butler; to wait for || Chấm phẩy cần mệnh đề độc lập ở cả hai bên.
+E "Asks [whoever takes over the part of the butler] to wait for the laugh": cả cụm trong ngoặc là tân ngữ, không có dấu nào giữa tân ngữ và to-V.
 #BOU H
-P A note in the margin of the script asks whoever takes over the part of the ______ the last speech while looking at an empty chair and never at the audience.
-+ messenger to deliver
-- messenger, to deliver || Phẩy cắt tân ngữ khỏi "to deliver" trong cấu trúc ask someone to do.
-- messenger; to deliver || Sau chấm phẩy không phải mệnh đề độc lập.
-- messenger: to deliver || Hai chấm cắt đôi cấu trúc ask someone to do.
-E Ask + (whoever takes over the part of the messenger) + to deliver: tân ngữ dài nhưng không có dấu câu.
-#BOU H
-P Three cities submitted bids to host the ______ Lyon, which had hosted it twice; Osaka, which had never applied before; and Quito, whose bid arrived a day late.
-+ festival:
-- festival; || Chấm phẩy ngăn các mục, không mở danh sách.
-- festival, || Phẩy không mở được danh sách phức sau câu trọn nghĩa.
-- festival, including || Including không đi với danh sách đầy đủ cả ba và thiếu dấu mở.
-E Câu trọn nghĩa + hai chấm + danh sách ngăn bằng chấm phẩy.
+P The archive's catalog is a monument to three temperaments. Its first keeper, who distrusted categories, filed everything by date; its second, who distrusted dates, filed everything by ______ its third, inheriting both systems and trusting neither, wrote a guide of six hundred pages that explains where nothing is.
++ subject; and
+- subject, and || Các vế đã ngăn bằng chấm phẩy ("by date;") và chứa phẩy bên trong, nên vế cuối cũng cần chấm phẩy.
+- subject and || Thiếu dấu ngăn giữa hai vế độc lập dài có phẩy bên trong.
+- subject: and || Hai chấm không ngăn các vế ngang hàng.
+E Ba vế song song, mỗi vế có phẩy bên trong: ngăn bằng chấm phẩy nhất quán, kể cả trước "and".
 #FSS H
-P That the two poems were written by the same hand, a view that was once dismissed and that several scholars have lately revived, ______ still far from certain.
-+ is
-- are || Chủ ngữ là cả mệnh đề "That the two poems were written...", tính là số ít.
-- were || Số nhiều và sai thì.
-- being || Không phải động từ chia.
-E Mệnh đề danh từ làm chủ ngữ: động từ số ít is.
-#FSS H
-P She has been called difficult, though never by the musicians who have worked with her. The conductor would sooner cancel the performance than ______ it without the rehearsal that she had been promised.
+P Scholars have argued for a century about the two unsigned poems in the old manuscript. That they were written by the same hand, a view that was once dismissed and that rests on nothing more than a shared taste for certain rare words, now ______ to be confirmed by a computer analysis of their grammar.
++ appears
+- appear || Bị "words" và "poems" đánh lừa; chủ ngữ là cả mệnh đề "That they were written by the same hand".
+- appearing || Không phải động từ chính.
+- have appeared || Số nhiều, không hợp với chủ ngữ là một mệnh đề.
+E Mệnh đề "That they were written by the same hand" làm chủ ngữ, luôn số ít: appears.
+#FSS X
+P Critics have called the soprano difficult, a word that seems to be reserved for women who know what they want. No one who has worked with her uses it. The conductor of her last three operas says that she asked more of herself than of anyone else in the building and that she would sooner cancel a performance than ______ one that she thought unworthy of the audience.
 + give
-- giving || Would sooner A than B: hai động từ nguyên mẫu song song.
-- to give || Không song song với cancel.
-- gave || Sai dạng.
-E Would sooner cancel ... than give: song song nguyên mẫu không to.
+- giving || Vế kia là "cancel" (nguyên mẫu), không phải "canceling".
+- to give || "Would sooner cancel than give": cả hai vế đều là nguyên mẫu không "to".
+- she gave || Phá song song: động từ sau "than" phải cùng dạng với "cancel".
+E Cấu trúc "would sooner DO A than DO B": cancel đi với give.
 #FSS H
-P The surgeon, whose hands had begun to tremble, trained her assistants so thoroughly that by the time she retired, they ______ operations that she herself had once thought impossible.
-+ had been performing
-- perform || Hiện tại: sai với "retired".
-- have been performing || Hiện tại hoàn thành không đi với mốc quá khứ.
-- will have performed || Tương lai hoàn thành: sai.
-E "By the time she retired": việc đã diễn ra trước mốc quá khứ: quá khứ hoàn thành (tiếp diễn).
+P The surgeon's hands had begun to tremble in her sixtieth year, and she told no one but her assistants. She trained them so thoroughly in the months that followed that, by the time she put down her instruments for good, they ______ every one of her operations at least twice without her help.
++ had performed
+- have performed || Hiện tại hoàn thành không đi với mốc quá khứ "by the time she put down".
+- perform || Hiện tại đơn sai thời gian.
+- will have performed || Tương lai hoàn thành cần mốc ở tương lai.
+E "By the time she put down (quá khứ)", việc đã xong TRƯỚC mốc đó: quá khứ hoàn thành.
 #TRA H
-P The committee's report runs to nine hundred pages. It lists every meeting, names every witness, and reprints every letter. ______ on the question that the committee had been appointed to answer, it is silent.
+P The committee's report runs to nine hundred pages. It lists every meeting, names every witness, and prints in full the menus of the lunches at which the most delicate questions were discussed. One learns the price of the cable, the thickness of the steel, and the weather on the day of the opening. ______ it nowhere says who gave the order to open the bridge before the tests were finished.
 + Curiously,
-- Accordingly, || Đầy đủ không dẫn tới im lặng về câu hỏi chính.
-- Likewise, || Hai ý trái nhau.
-- For example, || Không phải ví dụ của sự đầy đủ.
-E Chi tiết mọi thứ mà bỏ câu hỏi chính: lạ thay, Curiously.
+- Consequently, || Sự im lặng không phải hệ quả của việc báo cáo dài.
+- Similarly, || Câu cuối nói thứ THIẾU, không giống các thứ có.
+- Specifically, || Không phải chi tiết hóa ý trước.
+E Báo cáo ghi đủ cả thực đơn mà thiếu điều quan trọng nhất: người viết báo hiệu sự lạ lùng, Curiously.
 #TRA H
-P To the untrained ear, the two bird calls are indistinguishable. Played back at a quarter of their speed, they prove to be quite unlike: one rises, the other falls. The birds themselves, ______ need no such help. Each ignores the other's call completely.
-+ of course,
-- in contrast to this, || Đã có sự so sánh người và chim trong "themselves"; cụm này thừa và không diễn tả ý "đương nhiên".
-- therefore, || Việc phát chậm không phải nguyên nhân chim phân biệt được.
-- for instance, || Chim không phải ví dụ của tai người chưa luyện.
-E Điều hiển nhiên: chim nghe tiếng đồng loại thì phân biệt được ngay: of course.
-#TRA H
-P Museums used to clean ancient bronzes until they shone. The practice pleased visitors but destroyed the layer of corrosion in which traces of cloth, wood, and even fingerprints are sometimes preserved. ______ curators today would rather explain a green statue than display a bright one.
-+ Hence
-- Nonetheless || Sự mất dấu vết là LÝ DO, không phải trở ngại.
-- Meanwhile || Không phải cùng lúc.
-- Specifically || Câu sau không chi tiết hóa câu trước.
-E Đánh bóng làm mất dấu vết, VÌ VẬY người phụ trách ngày nay để nguyên lớp xanh.
+P To the untrained ear, the two bird calls are indistinguishable, and for years the guidebooks said that they were one call. Played back at a quarter of their normal speed, they separate at once: one rises at the end, and the other falls. The birds need no such help. A female who hears the wrong call does not so much as turn her head. ______ a difference that escaped ornithologists for a century is, to those whom it concerns, perfectly plain.
++ Thus
+- However, || Câu cuối cùng chiều với phản ứng của chim mái, không đối lập.
+- Otherwise, || Không có điều kiện "nếu không thì".
+- Meanwhile, || Không phải hai việc cùng lúc, mà là kết luận.
+E Bằng chứng (chim mái không thèm quay đầu) dẫn tới kết luận: với chim thì khác biệt rất rõ. Thus.
+#TRA X
+P Museums used to clean ancient bronzes until they shone. The practice pleased visitors but removed, along with the dirt, every trace of what the objects had once held or touched. Conservators today would rather leave a crust in place than lose what it might tell them. A dirty bowl can be cleaned next year or in the next century. ______ a clean one can never be made dirty again in the way that matters.
++ By contrast,
+- For this reason, || Câu cuối không phải hệ quả của câu trước; hai câu là hai trường hợp trái nhau.
+- In fact, || Sẽ báo hiệu nhấn mạnh cùng một ý, trong khi hai chiếc bát có tính chất ngược nhau.
+- In the end, || Không có trình tự thời gian dẫn tới kết cục.
+E Bát bẩn: còn sửa được (rửa lúc nào cũng được). Bát sạch: không đảo lại được. Hai vế đối nhau, By contrast.
 #SYN H
 N Raga is the melodic framework used in Indian classical music.
 N A raga gives a performer a set of notes and characteristic phrases.

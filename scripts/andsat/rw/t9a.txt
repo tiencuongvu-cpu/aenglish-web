@@ -1,38 +1,38 @@
-#WIC E
-P Bees do not see the world as people do. A flower that looks plain white to us may carry bright lines in ultraviolet light, a color that is ______ to our eyes but as clear to a bee as the markings on a runway are to a pilot.
-+ invisible
-- unpleasant || Khó chịu: không nói về cảm giác.
-- familiar || Quen thuộc: ngược với "looks plain white to us".
-- harmful || Gây hại: không được nhắc tới.
-E Mắt người chỉ thấy trắng trơn: vạch tia cực tím không nhìn thấy được, invisible.
 #WIC M
-P The committee had expected a brief report. What arrived was ______: six volumes, with maps, that traced the history of every well in the county back to the day it was dug.
-+ exhaustive
-- hasty || Vội vàng: sáu tập có bản đồ thì không vội.
-- confidential || Bí mật: không liên quan.
-- persuasive || Thuyết phục: báo cáo không tranh luận điều gì.
-E Từng cái giếng, sáu tập: đầy đủ tới mức cạn kiệt, exhaustive.
-#WIC M
-P Although the sculptor Ruth Asawa worked in wire, a material associated with fences and factories, her hanging forms seem almost ______. They turn with the slightest movement of air and throw shadows as soft as smoke.
-+ weightless
-- industrial || Công nghiệp: "Although" cần ý trái với hàng rào và nhà máy.
-- unfinished || Dang dở: không có dấu hiệu.
-- identical || Giống hệt nhau: không nói tới.
-E Xoay theo gió nhẹ, bóng mềm như khói: nhẹ như không có trọng lượng, weightless.
+P Reviewers of the exhibition praised its restraint. The curator had been given forty rooms and used only six, and in each of them a single object stood alone under a plain light. Visitors accustomed to crowded cases were at first uneasy, but the emptiness proved ______: with nothing else to look at, people stayed with each object for minutes and noticed the marks that its maker's tools had left.
++ instructive
+- wasteful || Lãng phí: trái với "praised" và với việc khách nhìn ra dấu dụng cụ.
+- disorienting || Gây bối rối: khách chỉ khó chịu "at first"; sau dấu hai chấm là điều họ HỌC được.
+- temporary || Tạm thời: đoạn không nói về việc phòng trống bao lâu.
+E Sau dấu hai chấm là bằng chứng: khoảng trống giúp khách nhìn kỹ và học được, instructive.
 #WIC H
-P Physicians of the time believed that fever was itself a disease, to be brought down at any cost. The idea that it might be the body's own defense struck them as ______, and the young doctor who proposed it was advised to choose another profession.
-+ preposterous
-- venerable || Đáng kính vì lâu đời: ý này là mới.
-- expedient || Tiện lợi: không giải thích lời khuyên bỏ nghề.
-- redundant || Thừa: không hợp.
-E Khuyên bác sĩ trẻ đổi nghề: họ thấy ý tưởng đó vô lý hết sức, preposterous.
+P In her study of medieval guilds, historian Oda Brandt resists the habit of treating their rules as mere obstacles to trade. The rules did limit how many looms a weaver could own. But they also obliged each member to contribute to a fund for the sick, and the same meeting that fined a careless dyer might vote to feed his widow. Restriction and care, she argues, were ______ and cannot be studied apart.
++ intertwined
+- incompatible || Không thể cùng tồn tại: ngược với ví dụ cùng một cuộc họp làm cả hai.
+- negligible || Không đáng kể: Brandt coi cả hai đều quan trọng.
+- interchangeable || Thay thế được cho nhau: hai việc đi cùng nhau nhưng không phải là một.
+E "Cannot be studied apart" và ví dụ cùng một cuộc họp: hai điều đan vào nhau, intertwined.
 #WIC H
-P The diplomat's reputation for patience was well earned but incomplete. Colleagues recall that she could wait for months while a proposal ripened, and that when the moment came she acted with a ______ that left her opponents still reading the first page.
-+ swiftness
-- caution || Thận trọng: không khiến đối thủ trở tay không kịp.
-- generosity || Hào phóng: không liên quan.
-- reluctance || Miễn cưỡng: ngược.
-E Đối thủ còn đang đọc trang đầu: bà hành động rất nhanh, swiftness.
+P The physicist's autobiography is a disappointing guide to her discoveries. It devotes a page to the experiment that made her famous and thirty to a quarrel over laboratory keys. Yet historians would be wrong to ______ it on that account. The quarrel shows, as no scientific paper could, how little space and trust a young woman was granted in the building where she did her finest work.
++ dismiss
+- emulate || Bắt chước: không ai đang nói đến việc viết theo cuốn này.
+- corroborate || Chứng thực: "wrong to" chứng thực thì không khớp với câu sau vốn khen giá trị của sách.
+- embellish || Tô vẽ thêm: đoạn bàn về việc coi thường hay coi trọng cuốn sách.
+E Yet đảo hướng: sách gây thất vọng, nhưng câu cuối nêu giá trị của nó, nên không được gạt đi, dismiss.
+#WIC H
+P Physicians of the time believed that fever was itself a disease, to be brought down at any cost. When a young doctor suggested that it might be the body's own defense, his seniors did not trouble to answer him. They did not call the idea dangerous, for that would have been to take it seriously. They told it at dinners, with variations. A view that is now printed in every medical textbook was, for thirty years, regarded as merely ______.
++ risible
+- pernicious || Nguy hại: đoạn nói rõ họ KHÔNG gọi nó là nguy hiểm.
+- contentious || Gây tranh cãi: họ không buồn tranh cãi, chỉ đem ra kể cho vui.
+- orthodox || Chính thống: đó là địa vị của ý này NGÀY NAY, không phải suốt ba mươi năm ấy.
+E "They told it at dinners, with variations": ý tưởng bị kể như chuyện cười, nên risible (đáng cười).
+#WIC H
+P Colleagues of the diplomat speak first of her patience. She could wait for months while a proposal ripened, and she never seemed to mind being thought slow. The description is accurate, but it leaves out what the waiting was for. When the moment came she moved with such ______ that her opponents were still reading the first page of the agreement when the last was signed.
++ dispatch
+- deliberation || Sự cân nhắc chậm rãi: đó là phần "patience" ở trước, không phải lúc hành động.
+- discretion || Sự kín đáo: đoạn đo TỐC ĐỘ (trang đầu, trang cuối), không đo sự kín đáo.
+- trepidation || Sự lo sợ: không có dấu hiệu nào.
+E "Dispatch" ở đây là danh từ nghĩa nhanh gọn, một nghĩa ít gặp của từ quen. Bằng chứng: đối thủ mới đọc trang đầu thì trang cuối đã ký.
 #TSP M
 P The following text is from Willa Cather's 1918 novel My Ántonia. The narrator is recalling his childhood in Nebraska. All those fall afternoons were the same, but I never got used to them. As far as we could see, the miles of copper-red grass were drenched in sunlight that was stronger and fiercer than at any other time of the day. The blond cornfields were red gold, the haystacks turned rosy and threw long shadows. The whole prairie was like the bush that burned with fire and was not consumed. That hour always had the exultation of victory, of triumphant ending, like a hero's death—heroes who died young and gloriously. It was a sudden transfiguration, a lifting-up of day.
 Q Which choice best states the main purpose of the text?
@@ -41,31 +41,31 @@ Q Which choice best states the main purpose of the text?
 - To describe the damage that a great fire had done to the prairie || Lửa chỉ là hình ảnh so sánh.
 - To compare the narrator's childhood with the lives of heroes || Anh hùng là ẩn dụ cho giờ hoàng hôn.
 E Chiều nào cũng thế mà vẫn "exultation of victory", "sudden transfiguration": vẻ hùng tráng của việc thường ngày.
-#TSP M
-P In 1954, the fastest runners in the world had been trying for years to run a mile in under four minutes, and some doctors warned that the attempt was dangerous. Then Roger Bannister did it. **Within two months, a second man had run even faster.** It is tempting to conclude that the barrier had been only in the mind. But training methods had been improving for a decade, and several runners had come within three seconds of the mark. Someone was going to break it soon, and others were bound to follow.
+#TSP H
+P When a forest burns, the loss is counted in trees. Ecologist Pilar Ansaldo has spent a decade counting something else. Beneath the soil of a burned pine forest, she has found, threads of fungi that once linked the roots of living trees may survive for years with nothing to feed on. **Seedlings that sprout within reach of these threads grow markedly faster than seedlings that do not.** A forest that looks dead may therefore be less a ruin than an interrupted conversation, and planting crews that plow the ground before setting out new trees may be cutting the line.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
-+ It presents a fact that invites an explanation the text goes on to question.
-- It provides evidence that doctors' warnings about the race had been correct. || Nhiều người chạy được thì lời cảnh báo sai.
-- It shows that Bannister's record was less impressive than is often believed. || Đoạn không hạ thấp thành tích.
-- It introduces a runner whose training methods are described later in the text. || Người thứ hai không được tả thêm.
-E Người thứ hai phá kỷ lục ngay sau đó khiến ta dễ nghĩ "rào cản tâm lý"; "But" cho thấy tác giả nghi ngờ cách hiểu ấy.
-#CTC M
-P1 A city's old trees deserve the same protection as its old buildings. A two-hundred-year-old oak cannot be replaced within any human lifetime. To cut one down for a parking lot is to spend in an afternoon what took two centuries to save.
-P2 The owner of a historic house may repair it for as long as there are carpenters. A tree is different: it grows old and dies, whatever the law may say. A city that wishes to have old trees in the future should worry less about guarding each one it has and more about planting young ones where they will be left alone.
-Q Which choice best describes how Text 2 relates to Text 1?
-+ Text 2 questions a comparison made in Text 1 and proposes a different priority.
-- Text 2 supplies evidence for a prediction that is made at the end of Text 1. || Text 1 không có dự đoán.
-- Text 2 accepts the goal of Text 1 but argues that it would cost too much. || Không bàn chi phí.
-- Text 2 describes the history of a practice that Text 1 urges cities to adopt. || Không có lịch sử nào được kể.
-E Text 1 ví cây với công trình cổ. Text 2: "A tree is different", nên hãy ưu tiên trồng cây non.
-#CID E
-P The Antikythera mechanism, a set of bronze gears about the size of a large book, was pulled from a Greek shipwreck in 1901. For decades no one knew what it was. X-ray images have since revealed that by turning a handle on its side, a user could make its dials show the positions of the Sun and Moon on any date and even predict eclipses. Nothing so complex is known to have been built again for more than a thousand years.
-Q According to the text, what did the X-ray images reveal about the mechanism?
-+ What it could be used to do
-- Where it had been built || Không có thông tin nơi chế tạo.
-- Why the ship had sunk || Không được nhắc tới.
-- Who had first owned it || Không được nhắc tới.
-E "X-ray images have since revealed that by turning a handle... show the positions of the Sun and Moon": cách dùng.
++ It reports a finding that gives practical importance to the survival described just before it.
+- It explains how the threads are able to survive for years without any living trees to feed them. || Đoạn nói sợi nấm sống sót nhưng không giải thích bằng cách nào.
+- It qualifies the claim that fungi link the roots of trees by limiting it to very young forests. || Câu này không thu hẹp nhận định nào.
+- It presents the evidence that first led Ansaldo to look for fungi beneath burned forests. || Đoạn không nói điều gì khiến bà bắt đầu nghiên cứu.
+E Câu trước: sợi nấm còn sống. Câu in đậm: nhờ vậy cây con lớn nhanh hơn, và hai câu sau rút ra hệ quả cho việc trồng rừng.
+#CTC H
+P1 Historian Felix Aldana attributes the rapid spread of printed almanacs in the 1600s to their usefulness. Farmers needed to know when to sow, sailors when the tide would turn. An almanac cost less than a loaf of bread and answered both questions for a year.
+P2 Farmers of the 1600s knew when to sow; their grandparents had taught them. What the surviving almanacs show, in their owners' handwriting, is a different use. Between the printed days people noted debts, births, quarrels, and the deaths of cows. The almanac was the first cheap book with room in it, and people bought the room.
+Q Based on the texts, how would the author of Text 2 most likely respond to Aldana's explanation in Text 1?
++ By arguing that buyers valued the almanac less for what it told them than for what it let them record
+- By objecting that almanacs were too expensive for most of the farmers whom Aldana has in mind || Text 2 gọi almanac là "cheap", đồng ý với Text 1 về giá.
+- By suggesting that the printed information in almanacs was often wrong and was corrected by hand || Chữ viết tay là ghi nợ, ghi sinh tử, không phải sửa lỗi in.
+- By claiming that sailors made more use of the printed information in almanacs than farmers ever did || Text 2 không nhắc đến thủy thủ.
+E Text 2 bác lý do "cần thông tin" (nông dân đã biết) và đưa lý do khác: người ta mua chỗ trống để ghi chép.
+#CID H
+P The Voyager 1 spacecraft, launched in 1977, passed beyond the bubble of particles blown outward by the Sun in 2012. That it had done so was not obvious at once. The instrument designed to detect the change directly had stopped working in 1980. The evidence came instead by luck: bursts from the Sun, arriving months after they had left it, set the thin gas around the craft vibrating, and the pitch of the vibration showed that the gas was some forty times denser than any that Voyager had met before.
+Q According to the text, how did scientists learn that Voyager 1 had passed beyond the bubble?
++ They inferred the density of the surrounding gas from the way that it vibrated.
+- They repaired an instrument that had been designed to detect the change directly. || Thiết bị hỏng từ năm 1980, đoạn không nói được sửa.
+- They measured how long bursts from the Sun had taken to arrive at the spacecraft. || Thời gian tới nơi chỉ là chi tiết phụ, không phải bằng chứng.
+- They noticed that particles blown outward by the Sun had stopped striking the craft. || Đó là điều thiết bị hỏng lẽ ra đo được, không phải cách đã dùng.
+E Dãy suy luận: vụ bùng nổ làm khí rung, cao độ của rung cho biết khí đặc gấp khoảng 40 lần, tức là đã ra ngoài.
 #CID M
 P The following text is from Willa Cather's 1913 novel O Pioneers! Alexandra, the older sister of Oscar and Lou, has asked a neighbor named Ivar for advice about raising pigs. They did not mind hard work, but they hated experiments and could never see the use of taking pains. Even Lou, who was more elastic than his older brother, disliked to do anything different from their neighbors. He felt that it made them conspicuous and gave people a chance to talk about them.
 Q According to the text, why does Lou object to doing things in a new way?
@@ -74,14 +74,14 @@ Q According to the text, why does Lou object to doing things in a new way?
 - He thinks that Oscar should have been consulted. || Không có thông tin.
 - He knows that such methods have failed before. || Không nhắc tới lần thất bại nào.
 E "It made them conspicuous and gave people a chance to talk about them".
-#COT M
-P Chimpanzees in one forest use stones to crack nuts, while those in a similar forest across a wide river do not. Primatologist Ama Darko argues that the difference is cultural: the skill is passed from mother to young, and it has simply never crossed the river.
-Q Which finding, if true, would most directly support Darko's argument?
-+ The same nuts and suitable stones are plentiful on both sides of the river, and chimpanzees with nut-cracking mothers learn the skill soonest.
-- Chimpanzees on the side of the river without nut-cracking use sticks to take insects from logs more often than those on the other side do. || Nói về một kỹ năng khác.
-- The nuts that chimpanzees crack with stones contain more fat than any of the fruits that grow on either side of the river that divides them. || Giá trị dinh dưỡng không giải thích sự khác nhau.
-- Nut-bearing trees are common on the side of the river where the chimpanzees crack nuts but are extremely rare on the other side of it. || Khi đó khác biệt là do môi trường, không phải văn hóa.
-E Phải loại nguyên nhân môi trường (hai bên đều có hạt và đá) và cho thấy học từ mẹ.
+#COT H
+P Bowerbirds build elaborate structures of twigs and decorate the ground before them with stones and shells. In one species, males place small objects near the entrance and larger ones farther away. Biologist Rhea Castellanos proposes that this arrangement is an optical trick: seen by a female from inside, the graded objects appear equal in size, which makes the court look smaller and the male who stands on it look larger.
+Q Which finding, if true, would most directly support Castellanos's proposal?
++ When researchers reversed the order of the objects, females watched the males for less time, and the males soon restored the original order.
+- Males that collected the greatest number of stones and shells attracted more females than males that collected only a few of them. || Nói về số lượng, không nói về cách xếp theo cỡ.
+- Males that built the largest structures of twigs were usually older and heavier than males whose structures were small. || Nói về tuổi và công trình, không phải ảo giác thị giác.
+- Females visited several structures before choosing a mate, and they often returned to a structure that they had visited earlier. || Hành vi chọn bạn nói chung, không liên quan thứ tự đồ vật.
+E Giả thuyết đặt vào THỨ TỰ cỡ đồ vật. Đảo thứ tự thì hiệu quả giảm và con đực xếp lại: thứ tự có tác dụng thật.
 #COT M
 P "There Was a Child Went Forth" is a poem by Walt Whitman that first appeared in 1855. In the poem, Whitman suggests that people are formed by whatever they encounter in the world when they are young.
 Q Which quotation from the poem most effectively illustrates the claim?
@@ -90,26 +90,26 @@ Q Which quotation from the poem most effectively illustrates the claim?
 - "The streets themselves and the facades of houses, and goods in the windows, / Vehicles, teams, the heavy-plank'd wharves" || Chỉ liệt kê cảnh phố.
 - "The strata of color'd clouds, the long bar of maroon-tint away solitary by itself" || Chỉ tả mây.
 E "That object he became... became part of him": điều gặp phải trở thành một phần con người.
-#COQ M
-T Results of Two Kinds of Reminders Sent to Patients
-R Reminder|Patients|Percent who kept appointment
-R None|400|71
-R Date and time only|400|78
-R Date, time, and cost of a missed visit|400|87
-P A clinic loses money whenever a patient fails to appear. In a trial, it sent some patients no reminder, some a message giving the date and time, and some a message that also told them what a missed visit costs the clinic. The director concluded that reminding patients helps but that telling them the cost helps more, noting that ______
+#COQ H
+P A museum tested three kinds of labels beside the same painting and recorded how long visitors looked and how many could later describe a detail of the work. The staff had assumed that visitors who looked longer would remember more. The results do not bear this out: ______
+T Effect of Three Kinds of Labels on Visitors
+R Label|Mean viewing time (seconds)|Percent recalling a detail
+R Title only|18|22
+R Long history|64|25
+R One question|31|58
 Q Which choice most effectively uses data from the table to complete the text?
-+ 78% of patients who were sent the date and time kept their appointments, compared with 71% of those sent nothing and 87% of those also told the cost.
-- 87% of the patients who were told the cost of a missed visit kept their appointments, more than the 71% of patients who had been sent no reminder at all. || Thiếu nhóm chỉ nhắc giờ, nên không tách được tác dụng của việc nêu chi phí.
-- 78% of the patients who were sent only the date and time kept their appointments, which means that 22% of the patients in that group failed to appear. || Chỉ một nhóm.
-- 400 patients were assigned to each of the three groups, and in every one of the groups more than 70% of the patients kept their appointments. || Không so sánh các loại tin nhắn.
-E Kết luận có hai bậc: nhắc (78 so với 71) và nêu chi phí (87 so với 78). Cần cả ba con số.
-#INF M
-P Researchers examined the teeth of people buried in two medieval cemeteries. In the first, most adults had grooves worn into their front teeth; in the second, almost none did. Both groups had eaten the same foods. The first cemetery, however, belonged to a town known for making nets and sails, work in which thread was often held in the mouth. The grooves are therefore best explained as ______
-+ marks left by the work that the townspeople did.
-- signs that the townspeople had gone without food. || Hai nhóm ăn như nhau.
-- evidence that the town had been richer than others. || Không có thông tin về của cải.
-- damage done to the teeth after they had been buried. || Nghĩa trang kia không có, và giả thuyết nghề nghiệp giải thích tốt hơn.
-E Loại trừ thức ăn; nghề ngậm chỉ: rãnh răng do công việc.
++ visitors given the long history looked about twice as long as those given one question, yet far fewer of them recalled a detail (25% versus 58%).
+- visitors given only the title looked for the shortest time (18 seconds), and the percentage of them who recalled a detail was also the lowest (22%). || Nhìn ít, nhớ ít: khớp với giả định của nhân viên, không bác bỏ.
+- visitors given one question looked longer than those given only the title (31 seconds versus 18), and more of them recalled a detail. || Nhìn lâu hơn, nhớ nhiều hơn: cũng ủng hộ giả định.
+- visitors given the long history looked for a mean of 64 seconds, more than three times as long as those who were given only the title. || Chỉ có thời gian nhìn, thiếu phần trí nhớ.
+E Muốn bác "nhìn lâu thì nhớ nhiều" cần một cặp nhìn LÂU hơn mà nhớ ÍT hơn: 64 giây và 25% so với 31 giây và 58%.
+#INF H
+P Many species of cicada spend thirteen or seventeen years underground and then emerge all at once. Both numbers are prime. One explanation concerns predators whose populations rise and fall in shorter cycles. A predator that peaks every four years would meet a cicada that emerges every twelve years at each emergence. The same predator would meet a cicada that emerges every thirteen years at its peak only once in fifty-two. Long prime cycles would therefore benefit cicadas by ______
++ making it rare for an emergence to coincide with a peak in the number of predators.
+- giving young cicadas more time underground in which to grow larger than predators. || Lập luận dựa vào số nguyên tố, không dựa vào kích thước.
+- causing predators to adopt cycles of their own that are just as long as the cicadas'. || Nếu chu kỳ trùng nhau thì cicada bị hại, ngược với lợi ích.
+- ensuring that predators have disappeared altogether by the time that cicadas emerge. || Quá mạnh: 52 năm vẫn gặp một lần, thú săn không biến mất.
+E Ví dụ số: 12 năm thì lần nào cũng gặp đỉnh, 13 năm thì 52 năm mới gặp một lần. Lợi ích là hiếm khi trùng đỉnh.
 #INF H
 P For years, a famous portrait was believed to show a queen, because a label on its back gave her name. Conservators recently found that the label had been glued over an older one, now unreadable, and that the paper of the newer label was made around 1890. The dealer who sold the painting in 1892 had bought it as "a portrait of a lady." Portraits of queens, his account books show, brought him about ten times the price of others. None of this proves that the sitter was not the queen, but it does suggest that ______
 + the name on the label should not by itself be taken as evidence of who she was.
@@ -117,97 +117,97 @@ P For years, a famous portrait was believed to show a queen, because a label on 
 - the portrait must have been painted many years later than has been believed. || Nhãn mới không nói gì về tuổi tranh.
 - the older label had also stated that the portrait showed the very same queen. || Nhãn cũ không đọc được, và ông mua dưới tên "a lady".
 E Nhãn làm ngay trước khi bán, người bán có lợi khi ghi tên hoàng hậu: không đáng tin. Nhưng chưa chứng minh được điều ngược lại.
-#BOU E
-P The cook on the research ship has only one ______ no one may enter the galley while the bread is rising. The rest of the time, scientists and sailors come and go as they please.
-+ rule:
-- rule || Hai mệnh đề dính liền.
-- rule, || Comma splice.
-- rule, that || "Rule, that no one" tách sai mệnh đề bổ nghĩa bằng dấu phẩy.
-E Hai chấm giới thiệu nội dung của "one rule".
-#BOU M
-P Gwendolyn Brooks was the first Black writer to win a Pulitzer ______ she received the prize in 1950 for Annie Allen, a book of poems about a girl growing up in Chicago.
-+ Prize;
-- Prize, || Comma splice.
-- Prize || Hai câu dính liền.
-- Prize, which || "Which she received the prize" sai cấu trúc.
-E Hai mệnh đề độc lập, không liên từ: chấm phẩy.
-#BOU M
-P Every evening the lamplighter, carrying a ladder and a long brass ______ walked the same eleven streets in the same order. Children followed him as far as the bridge.
-+ pole,
-- pole || Cụm carrying mở bằng phẩy phải đóng bằng phẩy.
-- pole; || Chấm phẩy cắt chủ ngữ khỏi động từ walked.
-- pole, and || And nối cụm phân từ với động từ chính: sai.
-E Cụm chèn "carrying... pole" nằm giữa hai dấu phẩy.
 #BOU H
-P When she was asked how she had managed to photograph so many wild cats, the biologist said that she owed her success ______ and a very comfortable chair.
-+ to patience, coffee,
-- to patience; coffee, || Danh sách đơn giản không trộn chấm phẩy với phẩy.
-- to patience, coffee; || Chấm phẩy trước and trong danh sách đơn giản: sai.
-- to: patience, coffee, || Hai chấm cắt giới từ to khỏi tân ngữ.
-E Danh sách ba mục: patience, coffee, and a very comfortable chair.
-#FSS E
-P The glass flowers in the museum's collection, made by a father and son in Germany, ______ so lifelike that visitors often bend down to smell them. The flowers were made to teach botany to students in the winter, when no real ones were in bloom.
-+ are
-- is || Chủ ngữ là flowers (số nhiều).
-- was || Số ít.
-- being || Không phải động từ chia.
-E "The glass flowers... are".
-#FSS M
-P In 1962, Rachel Carson published Silent Spring, a book that ______ the dangers of pesticides to an audience far beyond the scientists who already knew of them.
-+ revealed
-- would have revealed || Trái quá khứ: sách thật sự đã làm vậy.
-- had been revealing || Không có hành động kéo dài trước mốc 1962.
-- will reveal || Tương lai: sai.
-E Sự việc quá khứ đơn, cùng thời với published: revealed.
+P Astronomer Cecilia Payne-Gaposchkin wrote in her memoir that no one should become a scientist for the sake of fame or money, since both may come too late or not at ______ widening of the horizon, she said, was reward enough. She herself waited more than thirty years to be made a full professor.
++ all. The
+- all, the || Nối hai mệnh đề độc lập chỉ bằng phẩy: comma splice.
+- all the || Hai mệnh đề dính liền, không có dấu: run-on.
+- all and the || Thiếu dấu: hai mệnh đề độc lập nối bằng "and" cần phẩy đứng trước.
+E Trước chỗ trống là một câu đủ, sau là câu mới có chủ ngữ "The widening of the horizon". Cần dấu chấm.
+#BOU H
+P The dam's engineers had planned for floods, for earthquakes, and even for war. What they had not planned for, as they admitted to the inquiry ______ was the patience of a colony of burrowing crabs, which had spent forty years moving the riverbank, a spoonful at a time, from one side of the wall to the other.
++ afterward,
+- afterward || Cụm chen "as they admitted... afterward" mở bằng phẩy thì phải đóng bằng phẩy.
+- afterward; || Chấm phẩy cắt chủ ngữ "What they had not planned for" khỏi động từ "was".
+- afterward— || Mở bằng phẩy không đóng bằng gạch ngang.
+E Chủ ngữ là cả cụm "What they had not planned for", động từ là "was". Cụm chen ở giữa cần phẩy hai đầu.
+#BOU H
+P Critics of the novel complain that nothing happens in it. A great deal happens; it simply happens offstage. A marriage ends between two chapters, a war begins and is lost in a subordinate ______ and the death of the narrator's brother, on which the whole plot turns, is reported in a letter that no one in the book ever opens.
++ clause,
+- clause; || Các mục trước ngăn bằng phẩy, mục cuối không đổi sang chấm phẩy.
+- clause || Thiếu phẩy trước "and" khi nối mệnh đề độc lập cuối của chuỗi ba.
+- clause: || Hai chấm không đứng giữa hai mục của một chuỗi.
+E Chuỗi ba mệnh đề: A marriage ends..., a war begins and is lost..., and the death... is reported. Dùng phẩy trước and.
+#BOU X
+P The biologist has photographed more wild cats than anyone living, and beginners write to her for the names of her cameras. She answers every letter, but the answer is always the same. She owes her success, she tells ______ which cannot be bought; to coffee, which can; and to a folding chair that has outlasted three marriages, none of them hers.
++ them, to patience,
+- them to patience, || Phần chêm "she tells them" mở bằng phẩy phải đóng bằng phẩy.
+- them; to patience, || Chấm phẩy cắt "She owes her success" khỏi "to patience".
+- them, to patience; || Chuỗi ngăn bằng chấm phẩy SAU mỗi mục; ở đây "which cannot be bought" vẫn thuộc mục "patience".
+E Khuôn: "to patience, which...; to coffee, which...; and to a chair...". Phần chêm "she tells them" cần phẩy hai bên.
 #FSS H
-P The violin, along with three of the bows that were stolen with it, ______ found last week in the attic of a house only two streets from the concert hall.
+P The value of the shipwreck lies less in its gold than in its ordinary cargo. Every one of the jars that divers have raised from the hull over the past nine summers, including those broken by the anchors of modern fishing boats, ______ traces of what it once held, from olive oil to a paste of fermented fish.
++ retains
+- retain || Chủ ngữ là "Every one", số ít; "jars" chỉ nằm trong cụm of.
+- retaining || Cần động từ chính, dạng -ing làm câu thiếu vị ngữ.
+- have retained || Số nhiều, không hợp với "Every one".
+E Bỏ cụm chen: "Every one of the jars... retains traces". "Every one" luôn số ít, và "it once held" cũng số ít.
+#FSS H
+P Volcanologist Haroun Tazieff filmed eruptions from distances that his colleagues considered suicidal. By the time television stations began to compete for such pictures in the 1960s, he ______ into so many craters that he could describe, from memory, how the sound of one volcano differed from that of another.
++ had descended
+- has descended || Mốc "By the time... began" ở quá khứ cần quá khứ hoàn thành.
+- descends || Hiện tại không hợp với mốc thập niên 1960.
+- will have descended || Tương lai hoàn thành trái với mốc quá khứ.
+E "By the time" + quá khứ đơn: việc xảy ra trước mốc đó dùng had + V3.
+#FSS H
+P The theft was planned with care and carried out in four minutes. The violin, along with three of the bows and all of the letters that the thieves had taken from the case beside it, ______ found last week by a plumber in the attic of a house only two streets from the concert hall.
 + was
-- were || "Along with..." không làm chủ ngữ thành số nhiều; chủ ngữ là the violin.
-- have been || Số nhiều, và không đi với last week.
-- being || Không phải động từ chia.
-E Chủ ngữ the violin (số ít) + last week: was found.
-#TRA E
-P Many plants open their flowers at sunrise. The moonflower does the opposite. ______ its large white blossoms unfold at dusk and close before noon the next day.
-+ Specifically,
-- However, || Câu sau giải thích rõ "the opposite", không trái với nó.
-- Similarly, || Câu trước nói nó làm ngược lại.
-- As a result, || Không phải hệ quả mà là chi tiết.
-E Câu sau nói rõ "the opposite" là gì: Specifically.
-#TRA M
-P Copper pans heat quickly and evenly, which is why many chefs prefer them. They are also costly, heavy, and quick to tarnish. ______ most home cooks are content with steel.
-+ Understandably,
-- Nevertheless, || Các nhược điểm khiến việc chọn thép là hợp lý, không phải bất chấp.
-- For example, || Không phải ví dụ về nhược điểm.
-- Likewise, || Không so sánh hai điều giống nhau.
-E Đắt, nặng, dễ xỉn: dễ hiểu là người nấu ở nhà chọn thép.
-#TRA M
-P Astronomers cannot visit a distant star to learn what it is made of. They can, ______ spread its light into a rainbow and look for dark lines, each of which is the signature of a particular element.
-+ however,
-- therefore, || Không tới được không phải lý do làm được việc kia.
-- for example, || Không phải ví dụ của việc "cannot visit".
-- in short, || Không phải tóm tắt.
-E Không thể tới, NHƯNG có thể phân tích ánh sáng: however.
-#SYN M
-N Beadwork is a traditional art of the Lakota people.
-N Artist Thomas "Red Owl" Haukaas makes beaded objects.
-N He uses traditional materials and methods.
-N Some of his works show present-day subjects.
-N One of his beaded cradleboards honors fathers who raise children on their own.
-Q The student wants to illustrate how Haukaas combines tradition with modern life. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-+ Using traditional materials and methods, Haukaas beaded a cradleboard that honors fathers who raise children on their own.
-- Haukaas is an artist who makes beaded objects, and beadwork is one of the traditional arts of the Lakota people. || Chỉ có truyền thống.
-- Some of the beaded works that Haukaas has made show present-day subjects and not subjects from the distant past. || Chỉ có hiện đại, không có ví dụ cụ thể.
-- Haukaas, who works in the Lakota tradition, has made cradleboards and other beaded objects by traditional methods. || Không có đề tài hiện đại.
-E Cần cả truyền thống (vật liệu, cách làm) và hiện đại (người cha đơn thân).
-#SYN M
-N Leafcutter ants cut pieces of leaves and carry them to their nests.
-N They do not eat the leaves.
-N They use the leaves to grow a fungus.
-N The fungus is the ants' main food.
-N A large colony may contain several million ants.
-Q The student wants to correct the mistaken belief that leafcutter ants eat the leaves they carry. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-+ Leafcutter ants do not eat the leaves they carry but use them to grow a fungus, which is their main food.
-- Leafcutter ants, whose colonies may contain several million members, carry pieces of leaves to their nests. || Không sửa niềm tin sai.
-- Leafcutter ants cut leaves into pieces that are small enough for a single ant to carry back to the nest. || Không nói lá dùng làm gì.
-- Leafcutter ants live in very large colonies, and the main food of the ants in these colonies is a fungus. || Không nói rõ chúng không ăn lá.
-E Bác bỏ (không ăn lá) và nêu sự thật (trồng nấm để ăn).
+- were || Bị "bows" và "letters" đánh lừa; "along with..." không cộng vào chủ ngữ.
+- have been || Số nhiều; thêm nữa, mốc "last week" cần quá khứ đơn.
+- being || Không phải động từ chính.
+E Chủ ngữ là "The violin", số ít; "along with..." chỉ là phần chêm. Mốc "last week" dùng quá khứ đơn: was found.
+#TRA H
+P Classical economists assumed that people value a thing the same whether they are buying it or selling it. In a famous kind of experiment, half of a group is given coffee mugs and the other half is invited to buy them. The sellers typically demand about twice what the buyers will pay. ______ merely owning a mug for a few minutes appears to raise its worth in the owner's eyes.
++ In other words,
+- Even so, || Câu cuối không đi ngược kết quả, nó diễn giải kết quả.
+- For example, || Câu cuối là ý nghĩa chung, không phải một ví dụ.
+- By contrast, || Không có hai vế trái ngược giữa câu 3 và câu 4.
+E Người bán đòi gấp đôi = sở hữu làm tăng giá trị. Câu sau nói lại kết quả bằng ý nghĩa của nó.
+#TRA H
+P Early navigators in the Indian Ocean left few charts, and European historians long took the absence of charts as proof of an absence of method. The navigators' knowledge was in fact exact. It was kept in verse, hundreds of lines giving the heights of stars above particular harbors, and a pilot was expected to know it by heart. ______ the lack of charts tells us how the knowledge was stored, not whether it existed.
++ Thus,
+- Nevertheless, || Câu cuối là kết luận từ các câu trước, không phải nhượng bộ.
+- Meanwhile, || Không có hai việc diễn ra song song.
+- For instance, || Câu cuối khái quát, không phải ví dụ.
+E Bằng chứng (kiến thức nằm trong thơ) dẫn tới kết luận về việc thiếu bản đồ: Thus.
+#TRA H
+P The committee that awarded the prize was asked whether it had known that the winner's two assistants had done much of the work. It replied that the rules allowed only one name. The reply was accurate, and it was reprinted without comment in most newspapers. ______ it was not an answer to the question that had been asked.
++ Still,
+- Accordingly, || Câu cuối không phải hệ quả của việc báo đăng lại.
+- Similarly, || Không có hai điều giống nhau được so sánh.
+- In particular, || Câu cuối không thu hẹp vào một chi tiết.
+E Công nhận "accurate" rồi quay lại chỉ trích: câu trả lời đúng nhưng né câu hỏi. Still là chữ nhượng bộ.
+#SYN H
+N The Antarctic icefish is the only vertebrate whose blood contains no hemoglobin.
+N Hemoglobin is the protein that carries oxygen in the blood of other vertebrates.
+N Cold water holds more dissolved oxygen than warm water does.
+N The icefish's heart is several times larger than the hearts of fish of similar size.
+N It pumps a large volume of blood at low pressure.
+Q The student wants to explain how a feature of the icefish's body helps to make up for its lack of hemoglobin. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although its blood lacks the protein that carries oxygen in other vertebrates, the icefish has an unusually large heart that pumps a great volume of blood.
+- The icefish can live without hemoglobin because the cold water around Antarctica holds more dissolved oxygen than warm water does. || Đây là đặc điểm của NƯỚC, không phải của cơ thể cá.
+- The icefish, whose heart is several times larger than those of fish of similar size, is the only vertebrate that has no hemoglobin in its blood. || Đặt hai sự thật cạnh nhau, không cho thấy cái này bù cái kia.
+- Hemoglobin carries oxygen in the blood of vertebrates, but the blood of the Antarctic icefish contains none of this protein at all. || Chỉ nêu sự thiếu, chưa nêu cách bù.
+E Đề đòi hai thứ: đặc điểm CƠ THỂ và cách nó bù. Tim to bơm nhiều máu đáp ứng cả hai.
+#SYN H
+N Chinua Achebe published the novel Things Fall Apart in 1958.
+N It describes an Igbo community in Nigeria before and after the arrival of British missionaries.
+N Achebe wrote the novel in English.
+N The writer Ngũgĩ wa Thiong'o argued that African literature should be written in African languages.
+N Achebe replied that English could be altered to carry the weight of his African experience.
+Q The student wants to present Achebe's justification for a choice that another writer questioned. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Answering Ngũgĩ wa Thiong'o's view that African literature belongs in African languages, Achebe held that English could be altered to carry his African experience.
+- Achebe, whose novel Things Fall Apart was published in 1958, wrote in English, although Ngũgĩ wa Thiong'o argued that African writers should use African languages. || Có lựa chọn và lời phản đối, thiếu lý lẽ của Achebe.
+- Things Fall Apart, which Achebe wrote in English, describes an Igbo community in Nigeria both before and after British missionaries arrived there. || Tóm tắt nội dung truyện.
+- Achebe and Ngũgĩ wa Thiong'o were both African writers who held strong views about the languages in which African literature ought to be written. || Quá chung, không nêu lý lẽ nào.
+E "Justification" là lý lẽ bảo vệ. Câu đúng có cả người phản đối và lý lẽ đáp lại.

@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import INTRO from "@/lib/tv/intro.json";
 import TIMING from "@/lib/tv/intro-timing.json";
 import type { TvVideo } from "@/lib/tv/videos";
+import { LogoMark } from "@/components/Logo";
 
 /**
  * Aenglish TV: a small floating screen on the home page only. It plays a 60-second animated intro (the site's natural
@@ -220,7 +221,7 @@ export default function HomeTV({ videos, offerEnds, autoplay }: { videos: TvVide
           role="group"
           aria-label="Move the screen: drag, or use the arrow keys"
         >
-          <span className="flex h-6 w-6 items-center justify-center rounded-md bg-tang-400 font-display text-sm font-black text-ink" aria-hidden="true">A</span>
+          <LogoMark size={24} light />
           <span className="font-display text-sm font-bold tracking-wide">Aenglish <span className="text-tang-400">TV</span></span>
           <span className="ml-auto flex gap-1">
             <TvBtn label="Change size" onClick={nextSize}>⤢</TvBtn>

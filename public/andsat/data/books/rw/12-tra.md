@@ -1,0 +1,46 @@
+# Transitions
+% part: Phần 4: Writing
+% desc: Chọn từ nối theo quan hệ giữa hai câu, không theo cảm giác
+> en Cover the choices. Name the relationship between the two sentences first, then find the word for it.
+Mỗi module có khoảng hai đến ba câu Transitions, và đây là điểm rất dễ lấy nếu làm đúng thứ tự: **đặt tên quan hệ trước, nhìn từ sau**.
+## Bảng từ nối theo quan hệ
+| Quan hệ | Từ thường gặp | Từ khó hơn |
+| **Ngược** | However, But, By contrast | Nevertheless, Even so, That said, Still |
+| **Thay thế** (không phải X mà Y) | Instead, Rather | On the contrary |
+| **Kết quả** | Therefore, As a result, Thus | Accordingly, Hence, Consequently |
+| **Thêm** | In addition, Also, Moreover | Furthermore, What is more |
+| **Giống** | Similarly, Likewise | By the same token |
+| **Ví dụ, cụ thể** | For example, For instance | Specifically, In particular |
+| **Diễn đạt lại** | In other words | That is, Put differently |
+| **Nhấn mạnh, xác nhận** | In fact, Indeed | To be sure |
+| **Mục đích** | To that end | To do so |
+| **Thời gian** | Then, Next, Meanwhile | Subsequently, Previously, In turn |
+| **Tổng kết** | In short, Overall | In sum, Ultimately |
+| **Dù vậy** | Regardless | In any case, At any rate |
+## Cách nghĩ
+1. Đọc câu trước và câu sau, **bỏ hẳn** từ nối.
+2. Nói quan hệ bằng một từ tiếng Việt: *nhưng, vì thế, ví dụ, thay vào đó, hơn nữa, tức là*.
+3. Loại theo nhóm. Hai đáp án cùng nhóm nghĩa thì cả hai đều sai, vì chỉ có một đáp án đúng.
+> think *However* và *Nevertheless* cùng có mặt mà không khác gì về nghĩa ở câu này? Cả hai bị loại. Đây là mẹo logic, dùng được khi chúng thật sự thay nhau được.
+## Các cặp dễ nhầm
+| Cặp | Khác nhau |
+| **However** và **Instead** | However: hai điều trái nhau. Instead: không làm A, làm B thay cho A. |
+| **In fact** và **In addition** | In fact: cùng một ý, nói mạnh hơn. In addition: một ý mới. |
+| **For example** và **Specifically** | For example: một trong nhiều. Specifically: nói rõ chính điều đó. |
+| **Therefore** và **To that end** | Therefore: kết quả tự đến. To that end: hành động để đạt mục tiêu vừa nêu. |
+| **Nevertheless** và **By contrast** | Nevertheless: dù có A, B vẫn xảy ra. By contrast: đặt hai đối tượng cạnh nhau. |
+| **Similarly** và **Moreover** | Similarly: hai đối tượng giống nhau. Moreover: thêm lý do cho cùng một ý. |
+> vn "Thật ra" trong tiếng Việt vừa dùng để đính chính vừa dùng để nhấn mạnh. *In fact* cũng vậy: đính chính một quan niệm sai, hoặc nói mạnh hơn câu trước. Hãy xem câu sau có **cùng chiều và mạnh hơn** không.
+> warn Đừng chọn từ nối vì nghe trang trọng. Câu khó thường đặt hai câu có vẻ cùng chủ đề, cùng từ ngữ, nhưng câu sau **phá** ý câu trước.
+@drill Đặt tên quan hệ, rồi chọn từ
+- He did not sell the farm. ______ he gave it to the village. => Thay thế: Instead
+- The bird cannot fly. ______ it runs at 70 kilometers an hour. => Ngược hoặc bù lại: However
+- The team wanted to reduce noise. ______ they replaced the metal wheels with rubber. => Mục đích: To that end
+- The soup was popular. ______ it sold out by noon every day. => Nhấn mạnh: In fact, Indeed
+- Lan paints in oils. ______ her sister works only in pencil. => Đặt cạnh nhau: By contrast
+- The road was closed. ______ the buses went through the village. => Kết quả: As a result
+## Câu mẫu
+@ex r.p1.39
+@ex r.b1.26
+@ex r.b1.28
+@qs Bài luyện chương 12: r.p1.37 r.b1.25 r.p1.38 r.b1.24 r.p1.40 r.b1.27

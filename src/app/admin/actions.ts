@@ -7,6 +7,8 @@ import { PIG_TAG, POSTS_TAG, SETTINGS_TAG } from "@/lib/content/cache";
 import { redirect } from "next/navigation";
 import { contactEmailFor } from "@/lib/contact-email";
 import { DEFAULT_SETTINGS, SETTING_KEYS, type Settings } from "@/lib/content/settings";
+import { adsatDecision } from "@/lib/andsat/mail";
+import { isAdsat } from "@/lib/andsat/site";
 import { notifyStudentDecision, notifyTeacherDecision } from "@/lib/mail";
 import { NEW_PEN } from "@/lib/pig/engine";
 import { slugify } from "@/lib/posts";
@@ -46,7 +48,8 @@ export async function setTeacherStatus(teacherId: string, status: "active" | "re
   await supabase.from("profiles").update({ status }).eq("id", teacherId).eq("role", "teacher");
   // Tell an applicant the decision (only when it changes from waiting, so re-pressing sends nothing).
   if (before && before.status === "pending" && status !== "pending") {
-    await notifyTeacherDecision({ full_name: String(before.full_name ?? ""), email: await emailOf(teacherId) }, status === "active");
+    const who = { full_name: String(before.full_name ?? ""), email: await emailOf(teacherId) }, ok = status === "active";
+    await ((await isAdsat()) ? adsatDecision(who, "teacher", ok) : notifyTeacherDecision(who, ok));
   }
   revalidatePath("/admin", "layout");
 }
@@ -75,7 +78,8 @@ export async function approveStudent(studentId: string, formData: FormData) {
   }
   const { error } = await supabase.from("profiles").update({ status: "active" }).eq("id", studentId).eq("role", "student");
   if (error) throw new Error(error.message);
-  await notifyStudentDecision({ full_name: p.full_name, email: await emailOf(studentId) }, true, className);
+  const who = { full_name: p.full_name as string, email: await emailOf(studentId) };
+  await ((await isAdsat()) ? adsatDecision(who, "student", true, className) : notifyStudentDecision(who, true, className));
   revalidatePath("/admin", "layout");
 }
 
@@ -84,7 +88,10 @@ export async function rejectStudent(studentId: string) {
   const { data: p } = await supabase.from("profiles").select("full_name, role, status").eq("id", studentId).maybeSingle();
   if (!p || p.role !== "student") throw new Error("This account is not a student.");
   await supabase.from("profiles").update({ status: "rejected" }).eq("id", studentId).eq("role", "student");
-  if (p.status === "pending") await notifyStudentDecision({ full_name: p.full_name, email: await emailOf(studentId) }, false);
+  if (p.status === "pending") {
+    const who = { full_name: p.full_name as string, email: await emailOf(studentId) };
+    await ((await isAdsat()) ? adsatDecision(who, "student", false) : notifyStudentDecision(who, false));
+  }
   revalidatePath("/admin", "layout");
 }
 

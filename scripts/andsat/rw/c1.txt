@@ -1,0 +1,56 @@
+#WIC E
+P The baker's hands never seemed to ______. She shaped one loaf, reached for the next, and shaped that one too, from four in the morning until the shop opened at seven.
++ rest
+- ache || Có thể tay bà mỏi thật, nhưng câu sau tả việc làm liên tục, không tả đau.
+- shake || Không có dấu hiệu nào về run tay.
+- matter || Đôi tay rõ ràng quan trọng; câu sau nói về việc không dừng.
+E Câu sau là lời giải thích: hết ổ này tới ổ khác suốt ba tiếng, tức là tay không **nghỉ**.
+#WIC E
+P At first, only two or three neighbors came to the evening concerts in the garden. By the end of the summer, the audience had become so ______ that people had to stand in the street.
++ large
+- quiet || Yên lặng không khiến người ta phải đứng ra đường.
+- young || Đoạn không nói tới tuổi.
+- familiar || Quen mặt nhau không làm hết chỗ.
+E "At first, only two or three" rồi "had to stand in the street": khán giả đã đông lên. Clue là kết quả của "so ... that".
+#WIC M
+P The two brothers told the story of the storm differently, but their versions do not ______ each other. One had watched from the harbor and the other from the hill, and each simply described what he could see.
++ contradict
+- resemble || Hai câu chuyện khác nhau, nên "không giống nhau" thì không cần chữ "but".
+- complete || Mỗi người kể phần mình thấy, vậy hai câu chuyện **có** bổ sung cho nhau.
+- mention || Việc có nhắc tới nhau hay không không phải điều đang bàn.
+E "Differently, but" báo hiệu: khác nhưng không **mâu thuẫn**. Câu sau giải thích vì sao: mỗi người đứng một chỗ.
+#WIC M
+P Because the museum cannot show all of its forty thousand photographs at once, visitors see only a small ______ of them, chosen anew each spring.
++ selection
+- improvement || Không có gì được cải thiện.
+- description || Khách xem ảnh, không xem lời mô tả ảnh.
+- majority || Trái với "cannot show all" và "only a small".
+E "Only a small ... chosen": một phần nhỏ được chọn ra là a selection.
+#WIC M
+P Engineers expected the new pump to fail within a year. Instead it has proved remarkably ______: after eleven years of daily use, not one part has been replaced.
++ durable
+- affordable || Đoạn không nói giá tiền.
+- complicated || Phức tạp không giải thích việc không phải thay bộ phận nào.
+- adjustable || Không có thông tin về điều chỉnh.
+E Sau dấu hai chấm là bằng chứng: 11 năm, không thay gì. Vậy là **bền**.
+#WIC M
+P The judge asked the witness to ______ her answer, since "a while" might have meant ten minutes or two hours.
++ clarify
+- defend || Quan tòa không phản đối câu trả lời, chỉ thấy nó chưa rõ.
+- repeat || Lặp lại "a while" thì vẫn không rõ.
+- withdraw || Rút lại lời khai không giải quyết việc từ mơ hồ.
+E Lý do nằm sau "since": cụm "a while" có thể hiểu nhiều cách, nên cần **làm rõ**.
+#WIC M
+P Unlike most birds of its size, the swift rarely lands. It eats, drinks, and even sleeps in the air, and its legs, which it hardly ever uses, are correspondingly ______.
++ weak
+- useful || Trái với "hardly ever uses".
+- numerous || Số chân không phụ thuộc vào việc ít dùng.
+- visible || Đoạn không bàn việc có nhìn thấy chân hay không.
+E "Correspondingly" nghĩa là tương ứng với điều vừa nói: ít dùng nên **yếu**.
+#WIC M
+P Some readers find the novel's many letters tedious. For the historian, however, they are ______, since they record the prices, illnesses, and quarrels that official documents leave out.
++ invaluable
+- fictional || Đúng là truyện, nhưng "however" cần một đánh giá trái với "tedious".
+- repetitive || Cùng chiều với tedious, trong khi "however" đòi ngược chiều.
+- incomplete || Lý do sau "since" là lời khen: chúng ghi lại điều nơi khác bỏ sót.
+E Chú ý: *invaluable* là **vô giá, cực kỳ quý**, không phải "không có giá trị". "However" lật từ chê sang khen.

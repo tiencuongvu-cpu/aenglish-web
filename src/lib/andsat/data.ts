@@ -46,7 +46,8 @@ export async function resultsOf(supabase: Supa, ids: string[] | null, limit = 30
 export const VN = "Asia/Ho_Chi_Minh";
 const fmt = (o: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat("vi-VN", { timeZone: VN, ...o });
 export const dayVi = (iso: string) => fmt({ day: "numeric", month: "numeric" }).format(new Date(iso));
-export const timeVi = (iso: string) => fmt({ weekday: "long", day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit" }).format(new Date(iso));
+/** "Thứ Năm 31/12, 20:09" */
+export const timeVi = (iso: string) => `${fmt({ weekday: "long" }).format(new Date(iso))} ${dayVi(iso)}, ${fmt({ hour: "2-digit", minute: "2-digit" }).format(new Date(iso))}`;
 export const today = () => new Date(Date.now() + 7 * 3600_000).toISOString().slice(0, 10);
 export const daysAgo = (n: number) => new Date(Date.now() + 7 * 3600_000 - n * 86_400_000).toISOString().slice(0, 10);
 export const scoreText = (r: Pick<Result, "total" | "rw" | "math" | "correct" | "questions">) => (r.total ? `${r.total}/1600` : r.rw || r.math ? `${r.rw ?? r.math}/800` : `${r.correct}/${r.questions} câu`);

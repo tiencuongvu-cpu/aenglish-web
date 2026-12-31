@@ -5,6 +5,12 @@
  * The rules live in Aenglish's own actions (one set of checks for both schools); this file only says the answers in Vietnamese.
  */
 import { revalidatePath } from "next/cache";
+import { backupNow, testRestore } from "@/app/admin/backup-actions";
+import { noticeAction, saveNotices } from "@/app/admin/notice-actions";
+import { setParentNotices } from "@/app/parent/notice-actions";
+import { setNotices } from "@/app/student/email-actions";
+import { sendAdsat } from "@/lib/andsat/mail";
+import { sampleAdsatNotices } from "@/lib/notices";
 import { saveMyEmail } from "@/app/account/actions";
 import { approveStudent, rejectStudent, setMessageHandled, setTeacherStatus } from "@/app/admin/actions";
 import { addClassTeacher, addTeacher, removeClassTeacher, setCanCreateClasses } from "@/app/admin/teacher-actions";
@@ -246,4 +252,45 @@ export async function registerDsat(_p: VState, f: FormData): Promise<VState> {
     await sendMail(approvalEmail(), `ADSAT: ${learner || name} đăng ký ${DSAT_COURSES[course]}`, `${body}\n${phone}\n${email}\n\n${url}`, layout("Đăng ký khóa ADSAT", `<p style="white-space:pre-wrap">${esc(body)}</p><p>${esc(phone)}, ${esc(email)}</p>`, ["Mở trong ADSAT", url]), email);
   }
   return { ok: `Cảm ơn ${name.split(" ").pop()}! ADSAT sẽ liên hệ qua số ${phone} trong một ngày làm việc.` };
+}
+
+// ---------------------------------------------------------------- emails and backups
+
+export async function saveNoticeSettings(_p: VState, f: FormData): Promise<VState> {
+  return say(await saveNotices(undefined, f), f.get("enabled") === "on" ? "Đã lưu. Email đi mỗi giờ một lượt, từ 8 giờ tới 20 giờ." : "Đã lưu. Email tự động đang tắt.");
+}
+export async function sendDueNotices(): Promise<VState> {
+  const f = new FormData();
+  f.set("do", "send");
+  return say(await noticeAction(undefined, f), "Đã gửi.");
+}
+export async function testNotices(): Promise<VState> {
+  const ctx = await teacherCtx();
+  if (!ctx.isAdmin) return { error: "Chỉ quản trị làm được việc này." };
+  const to = await contactEmailFor(ctx.userId);
+  if (!to) return { error: "Hãy lưu email của bạn ở mục Tài khoản trước." };
+  if (DEMO || !mailReady()) return { ok: `Bản thử không gửi thật. Bốn email mẫu sẽ tới ${to}.` };
+  let n = 0;
+  for (const m of sampleAdsatNotices()) if ((await sendAdsat(to, { ...m, subject: `[Thử] ${m.subject}` })).sent) n++;
+  return n ? { ok: `Đã gửi ${n} email mẫu tới ${to}.` } : { error: "Máy chủ email chưa gửi được. Hãy thử lại sau." };
+}
+export async function makeBackup(): Promise<VState> {
+  const r = await backupNow();
+  refresh();
+  return r.ok ? { ok: "Đã sao lưu xong." } : { error: /6 backups/.test(r.error ?? "") ? "Hôm nay đã sao lưu tay 6 lần. Bản tự động vẫn chạy hằng ngày." : "Chưa sao lưu được. Xem lý do ở danh sách bên dưới." };
+}
+export async function checkBackup(): Promise<VState> {
+  const r = await testRestore();
+  refresh();
+  return r.ok ? { ok: "Bản mới nhất khôi phục được." } : { error: "Bản mới nhất chưa khôi phục được. Hãy tạo bản mới rồi kiểm tra lại." };
+}
+export async function switchNotices(on: boolean): Promise<VState> {
+  const r = await setNotices(on);
+  refresh();
+  return r.error ? { error: "Chưa lưu được. Hãy thử lại." } : { ok: "Đã lưu." };
+}
+export async function switchParentNotices(token: string, on: boolean): Promise<VState> {
+  const r = await setParentNotices(token, on);
+  refresh();
+  return r.error ? { error: "Chưa lưu được, vui lòng thử lại. · Could not save, please try again." } : { ok: "OK" };
 }

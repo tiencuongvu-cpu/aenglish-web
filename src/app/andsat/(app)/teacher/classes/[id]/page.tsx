@@ -1,13 +1,16 @@
 import Link from "next/link";
-import { addDsatStudent, assignDsat, deleteDsatTask } from "@/app/andsat/actions";
+import { addDsatStudent, addOldStudents, assignDsat, deleteDsatTask, remindDsat } from "@/app/andsat/actions";
 import AssignForm from "@/components/andsat/AssignForm";
 import ClassFrame, { loadClass } from "@/components/andsat/ClassFrame";
+import Act from "@/components/andsat/Act";
 import DeleteTask from "@/components/andsat/DeleteTask";
+import PickStudents from "@/components/andsat/PickStudents";
 import VForm from "@/components/andsat/VForm";
 import { NeedsUpdate, questionLine } from "@/components/andsat/bits";
-import { lastVi, latestScore, membersOf, progressOf, resultsOf, timeVi, week } from "@/lib/andsat/data";
+import { daysAgo, lastVi, latestScore, membersOf, progressOf, resultsOf, timeVi, week } from "@/lib/andsat/data";
 import { Content, Eng, readItem, SKILLS, skillName, type Mistake } from "@/lib/andsat/engine";
 import { A } from "@/lib/andsat/site";
+import { studentCandidates } from "@/lib/class-roster";
 import { DSAT_COURSES } from "@/lib/class-course";
 
 export const metadata = { title: "Lớp" };
@@ -18,11 +21,12 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const { id } = await params;
   const c = await loadClass(id);
   const { supabase, cls, course, manage } = c;
-  const [students, { data: taskRows }] = await Promise.all([
+  const [students, pool, { data: taskRows }] = await Promise.all([
     membersOf(supabase, [id]),
+    manage ? studentCandidates(supabase, id) : null,
     supabase.from("assignments").select("id, title, ielts_item, max_score, due_at").eq("class_id", id).eq("ielts_kind", "dsat").order("created_at", { ascending: false }).limit(60),
   ]);
-  const ids = students.map((s) => s.id);
+  const ids = students.map((s) => s.id), days = Array.from({ length: 14 }, (_, i) => daysAgo(13 - i));
   const tasks = (taskRows ?? []) as Task[];
   const [{ ready, map }, results, { data: subRows }, { data: books }] = await Promise.all([
     progressOf(supabase, ids),
@@ -68,6 +72,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
           {manage && <a href="#giao-bai" className="btn btn-accent">Giao bài</a>}
           <a href={A(course === "S16" ? "khoa-1600" : "khoa-1400")} className="btn-soft">Giáo trình của khóa</a>
           <a href={A("giao-vien")} className="btn-soft">Ra đề và in phiếu</a>
+          {students.length > 0 && <a href={`/andsat/teacher/classes/${id}/bang-diem`} download className="btn-soft">Tải bảng điểm</a>}
         </p>
         {!ready && <NeedsUpdate />}
 
@@ -104,10 +109,28 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                 <div><label className="label" htmlFor="st-pass">Mật khẩu (từ 6 ký tự)</label><input id="st-pass" name="password" className="input" required minLength={6} autoComplete="off" /></div>
                 <div><label className="label" htmlFor="st-mail">Email nhận bài (không bắt buộc)</label><input id="st-mail" name="contact_email" type="email" className="input" autoComplete="off" /></div>
               </VForm>
-              <p className="mt-3 text-sm text-mute">Học sinh đã có tài khoản Aenglish thì chỉ cần đăng nhập ADSAT rồi nhập mã lớp.</p>
+            </details>
+          )}
+          {manage && pool && pool.list.length > 0 && (
+            <details className="card mt-4">
+              <summary className="cursor-pointer font-bold">Thêm em đã có tài khoản</summary>
+              <PickStudents list={pool.list.map((s) => ({ id: s.id, name: s.full_name, note: s.username ?? s.hint ?? "" }))} action={addOldStudents.bind(null, id)} />
             </details>
           )}
         </section>
+
+        {students.length > 0 && (
+          <section>
+            <h2 className="h2 text-2xl">Học đều mỗi ngày</h2>
+            <p className="mt-2">Số câu mỗi em làm trong 14 ngày qua. Ô trống là ngày không học.</p>
+            <div className="card mt-4 overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead><tr className="text-mute"><th className="py-2 pr-4 text-left font-semibold">Tên</th>{days.map((d) => <th key={d} className="px-0.5 py-2 text-center font-semibold">{Number(d.slice(8))}/{Number(d.slice(5, 7))}</th>)}<th className="py-2 pl-3 text-right font-semibold">Số ngày</th></tr></thead>
+                <tbody>{students.map((s) => { const D = map.get(s.id)?.stats.days ?? {}; return <tr key={s.id}><td className="py-1 pr-4 font-bold whitespace-nowrap">{s.full_name}</td>{days.map((d) => <td key={d} className="p-0.5"><span className={`flex h-9 min-w-9 items-center justify-center rounded-lg ${!D[d] ? "bg-paper-2" : D[d] >= 30 ? "bg-lime-300 font-bold" : D[d] >= 10 ? "bg-lime-100 font-bold" : "bg-butter-100"}`}>{D[d] || <span className="sr-only">Không học</span>}</span></td>)}<td className="pl-3 text-right font-bold">{days.filter((d) => D[d]).length}/14</td></tr>; })}</tbody>
+              </table>
+            </div>
+          </section>
+        )}
 
         {manage && (
           <section id="giao-bai" className="scroll-mt-24">
@@ -125,7 +148,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                 <tbody className="divide-y divide-line">
                   {tasks.map((t) => (
                     <tr key={t.id}>
-                      <td className="py-2.5 pr-4"><b>{t.title}</b><span className="mt-0.5 block text-mute">{t.due_at ? `Hạn ${timeVi(t.due_at)}` : "Không có hạn"}</span>{manage && <DeleteTask action={deleteDsatTask.bind(null, id, t.id)} />}</td>
+                      <td className="py-2.5 pr-4"><b>{t.title}</b><span className="mt-0.5 block text-mute">{t.due_at ? `Hạn ${timeVi(t.due_at)}` : "Không có hạn"}</span>{manage && students.some((s) => !subs.has(`${t.id} ${s.id}`)) && <span className="mr-3"><Act action={remindDsat.bind(null, id, t.id)} label="Nhắc em chưa nộp" tell className="text-xs font-semibold text-mute underline" /></span>}{manage && <DeleteTask action={deleteDsatTask.bind(null, id, t.id)} />}</td>
                       {students.map((s) => {
                         const x = subs.get(`${t.id} ${s.id}`), v = cell(t, x), late = !x && t.due_at && Date.parse(t.due_at) < Date.now();
                         const share = x ? (x.score ?? 0) / t.max_score : 0;

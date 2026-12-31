@@ -15,7 +15,7 @@ function get(id) {
 const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } h ^= h >>> 15; h = Math.imul(h, 2246822507); h ^= h >>> 13; return h >>> 0; };
 /* The bank grows, but a code or a test must keep its questions. BANK[v] = how many math templates release v has;
    a Reading & Writing question added after release 1 carries its release in `v`. Written by scripts/andsat/freeze.js. */
-const BANK = [0, 281], NOW = BANK.length - 1; const TIX = {}; MG.templates.forEach((t, i) => { TIX[t.id] = i; });
+const BANK = [0, 281, 281], NOW = BANK.length - 1; const TIX = {}; MG.templates.forEach((t, i) => { TIX[t.id] = i; });
 const TB = {}; MG.templates.forEach(t => { (TB[t.skill] = TB[t.skill] || []).push(t); });
 const ORDER = 'EMHX';
 /* one math question id for a skill; tries to give a student-produced response when asked */
@@ -41,7 +41,9 @@ function buildMath(seed, which, used = new Set()) {
 }
 const LIM = { R: 32 * 60, M: 35 * 60 };
 const mod = (sec, title, qs, limit) => ({ sec, title, qs, limit, ans: {}, mark: {}, elim: {}, time: {}, left: limit });
-const rwSet = s => RW.filter(q => setOf(q) === s).map(q => q.id);
+/* College Board's order: the two Standard English Conventions skills are mixed, easiest first; every other skill keeps its own group. */
+const isSEC = q => CT.SKILLS[q.skill][1] === 'Standard English Conventions';
+const rwSet = s => { const L = RW.filter(q => setOf(q) === s), c = L.filter(isSEC).sort((a, b) => ORDER.indexOf(a.d) - ORDER.indexOf(b.d)); return L.map(q => (isSEC(q) ? c.shift() : q).id); };
 const mocks = () => { const n = [...new Set(RW.filter(isMock).map(q => setOf(q).match(/^t\d+/)[0]))]; return n.filter(s => ['a', 'e', 'h'].every(x => RW.some(q => setOf(q) === s + x))).sort((a, b) => a.slice(1) - b.slice(1)); };
 function start(kind, key) {
   const base = { kind, key, id: kind + '-' + key + '-' + Date.now().toString(36), began: Date.now(), mi: 0, qi: 0, practice: false, phase: 'intro' };

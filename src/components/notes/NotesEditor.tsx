@@ -126,14 +126,16 @@ export default function NotesEditor({
   const [status, setStatus] = useState<string>(savedAt ? L("Saved", "Đã lưu") : "");
   const [error, setError] = useState<string | null>(null);
   const last = useRef(initial);
+  // The autosave timer started before the tick must not save the old choice over it.
+  const share = useRef(initialShared);
   const area = useRef<HTMLTextAreaElement>(null);
 
-  async function save(body: string, share?: boolean) {
+  async function save(body: string) {
     setStatus(L("Saving…", "Đang lưu…"));
     const r = await saveLessonNote(
       sessionId,
       body,
-      teacher ? share : undefined,
+      teacher ? share.current : undefined,
     );
     if (r.error) {
       setError(L(r.error, "Chưa lưu được. Hãy kiểm tra mạng rồi thử lại."));
@@ -152,7 +154,7 @@ export default function NotesEditor({
   useEffect(() => {
     if (text === last.current) return;
     setStatus(L("Not saved yet", "Chưa lưu"));
-    const t = setTimeout(() => void save(text, shared), 1500);
+    const t = setTimeout(() => void save(text), 1500);
     return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [text]);
@@ -232,7 +234,7 @@ export default function NotesEditor({
           value={text}
           maxLength={20000}
           onChange={(e) => setText(e.target.value)}
-          onBlur={() => text !== last.current && void save(text, shared)}
+          onBlur={() => text !== last.current && void save(text)}
           className="input min-h-72 font-mono text-sm leading-6"
           placeholder={
             teacher
@@ -260,7 +262,8 @@ export default function NotesEditor({
             checked={shared}
             onChange={(e) => {
               setShared(e.target.checked);
-              void save(text, e.target.checked);
+              share.current = e.target.checked;
+              void save(text);
             }}
           />
           {L("Share these notes with the class", "Cho cả lớp xem")}{" "}

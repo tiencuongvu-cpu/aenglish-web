@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useRef } from "react";
 
 type Item = [href: string, label: string, badge?: "waiting" | "messages"];
 const GROUPS: [string, Item[]][] = [
@@ -9,15 +10,21 @@ const GROUPS: [string, Item[]][] = [
   ["Con người", [["/andsat/admin/people", "Học sinh, giáo viên", "waiting"], ["/andsat/admin/students", "Tiến độ học sinh"]]],
   ["Lớp và học phí", [["/andsat/admin/classes", "Lớp ADSAT"], ["/andsat/admin/fees", "Học phí, doanh thu"]]],
   ["Học liệu", [["/andsat/admin/bank", "Ngân hàng câu hỏi"], ["/andsat/index.html#khoa-hoc", "Hai khóa học"], ["/andsat/index.html#giao-vien", "Ra đề và in phiếu"], ["/andsat/index.html#de-chinh-thuc", "Đề chính thức"]]],
-  ["Hệ thống chung", [["/admin/notices", "Email tự động"], ["/admin/backups", "Sao lưu"]]],
+  ["Hệ thống", [["/andsat/admin/email", "Email tự động"], ["/andsat/admin/sao-luu", "Sao lưu"]]],
 ];
 
 export default function AdsatAdminNav({ waiting, messages }: { waiting: number; messages: number }) {
   const path = usePathname();
   const n = { waiting, messages };
+  const row = useRef<HTMLUListElement>(null);
+  // On a phone the menu is one long row: bring the current page into view.
+  useEffect(() => {
+    const ul = row.current, on = ul?.querySelector<HTMLElement>("[aria-current]");
+    if (ul && on) ul.scrollLeft = on.getBoundingClientRect().left - ul.getBoundingClientRect().left + ul.scrollLeft - 16;
+  }, [path]);
   return (
     <nav aria-label="Quản trị ADSAT" lang="vi" className="lg:sticky lg:top-24 lg:self-start">
-      <ul className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 lg:mx-0 lg:block lg:space-y-5 lg:overflow-visible lg:px-0">
+      <ul ref={row} className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 lg:mx-0 lg:block lg:space-y-5 lg:overflow-visible lg:px-0">
         {GROUPS.map(([group, items]) => (
           <li key={group} className="shrink-0">
             <p className="mb-2 hidden text-sm font-bold text-mute lg:block">{group}</p>

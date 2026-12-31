@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import Switch from "@/components/andsat/Switch";
+import { switchParentNotices } from "@/app/andsat/ops";
 import { LogoMark } from "@/components/Logo";
 import { money, parentFacts, type Lang } from "@/lib/andsat/parent";
 import { VN } from "@/lib/andsat/data";
-import { looksVietnamese } from "@/lib/bilingual";
+import { looksVietnamese, viPeriod } from "@/lib/bilingual";
 import { DSAT_COURSES } from "@/lib/class-course";
 import { dmy } from "@/lib/fees";
 import { createAdminClient, type createClient } from "@/lib/supabase/server";
@@ -13,9 +15,12 @@ export const dynamic = "force-dynamic";
 export const metadata = { title: { absolute: "Báo cáo học tập · ADSAT" }, robots: { index: false, follow: false } };
 
 const T = {
-  vi: { report: "Báo cáo cho phụ huynh", other: "English", score: "Điểm thi thử gần nhất", none: "Chưa thi", goal: "Mục tiêu", month: "Học trong 30 ngày qua", days: (d: number, n: number) => `${d} ngày, ${n} câu`, att: "Đi học", of: (a: number, b: number) => `${a} trên ${b} buổi`, noatt: "Chưa có buổi nào", hw: "Bài đã nộp", hwof: (a: number, b: number) => `${a} trên ${b} bài`, nohw: "Chưa giao bài", scores: "Điểm các lần thi thử", est: "Điểm do ADSAT ước tính theo thang 400 đến 1600, không phải điểm chính thức của College Board.", strong: "Làm tốt", weak: "Cần luyện thêm", focus: "Sổ lỗi của em cho thấy", late: "Bài quá hạn chưa nộp", notes: "Thầy cô nhắn", next: "Buổi học tới", min: "phút", fees: "Học phí", paid: "Đã đóng đủ các khoản.", due: "hạn", over: "đã quá hạn", help: "Phụ huynh giúp em bằng cách nào", helps: ["Giữ một giờ học cố định mỗi ngày, từ 25 tới 40 phút là đủ.", "Hỏi em: hôm nay sai câu nào, vì sao sai? Nói lại được lý do thì mới nhớ lâu.", "Khi thi thử, cho em ngồi yên tĩnh đủ 2 giờ 14 phút như thi thật."], auto: "Dịch tự động" },
-  en: { report: "Report for parents", other: "Tiếng Việt", score: "Latest practice test", none: "Not taken yet", goal: "Goal", month: "Study in the last 30 days", days: (d: number, n: number) => `${d} days, ${n} questions`, att: "Attendance", of: (a: number, b: number) => `${a} of ${b} lessons`, noatt: "No lessons yet", hw: "Homework handed in", hwof: (a: number, b: number) => `${a} of ${b} tasks`, nohw: "None set yet", scores: "Practice test scores", est: "Scores are ADSAT's estimates on the 400 to 1600 scale, not official College Board scores.", strong: "Doing well", weak: "Needs more practice", focus: "What the mistake log shows", late: "Overdue homework", notes: "Messages from the teacher", next: "Next lesson", min: "minutes", fees: "Fees", paid: "Everything is paid.", due: "due", over: "overdue", help: "How you can help", helps: ["Keep one fixed study time each day. 25 to 40 minutes is enough.", "Ask: which question did you miss today, and why? Saying the reason aloud makes it stick.", "For a practice test, give a quiet room for the full 2 hours 14 minutes."], auto: "Translated automatically" },
+  vi: { report: "Báo cáo cho phụ huynh", other: "English", score: "Điểm thi thử gần nhất", none: "Chưa thi", goal: "Mục tiêu", month: "Học trong 30 ngày qua", days: (d: number, n: number) => `${d} ngày, ${n} câu`, att: "Đi học", of: (a: number, b: number) => `${a} trên ${b} buổi`, noatt: "Chưa có buổi nào", hw: "Bài đã nộp", hwof: (a: number, b: number) => `${a} trên ${b} bài`, nohw: "Chưa giao bài", scores: "Điểm các lần thi thử", est: "Điểm do ADSAT ước tính theo thang 400 đến 1600, không phải điểm chính thức của College Board.", strong: "Làm tốt", weak: "Cần luyện thêm", focus: "Sổ lỗi của em cho thấy", late: "Bài quá hạn chưa nộp", notes: "Thầy cô nhắn", next: "Buổi học tới", min: "phút", fees: "Học phí", paid: "Đã đóng đủ các khoản.", due: "hạn", over: "đã quá hạn", help: "Phụ huynh giúp em bằng cách nào", helps: ["Giữ một giờ học cố định mỗi ngày, từ 25 tới 40 phút là đủ.", "Hỏi em: hôm nay sai câu nào, vì sao sai? Nói lại được lý do thì mới nhớ lâu.", "Khi thi thử, cho em ngồi yên tĩnh đủ 2 giờ 14 phút như thi thật."], auto: "Dịch tự động", mail: "Email nhắc", mailx: "ADSAT gửi email ngắn khi con nộp bài muộn hoặc học phí tới hạn. Phụ huynh tắt ở đây nếu không muốn nhận.", sw: ["Đang bật", "Đang tắt"] as [string, string] },
+  en: { report: "Report for parents", other: "Tiếng Việt", score: "Latest practice test", none: "Not taken yet", goal: "Goal", month: "Study in the last 30 days", days: (d: number, n: number) => `${d} days, ${n} questions`, att: "Attendance", of: (a: number, b: number) => `${a} of ${b} lessons`, noatt: "No lessons yet", hw: "Homework handed in", hwof: (a: number, b: number) => `${a} of ${b} tasks`, nohw: "None set yet", scores: "Practice test scores", est: "Scores are ADSAT's estimates on the 400 to 1600 scale, not official College Board scores.", strong: "Doing well", weak: "Needs more practice", focus: "What the mistake log shows", late: "Overdue homework", notes: "Messages from the teacher", next: "Next lesson", min: "minutes", fees: "Fees", paid: "Everything is paid.", due: "due", over: "overdue", help: "How you can help", helps: ["Keep one fixed study time each day. 25 to 40 minutes is enough.", "Ask: which question did you miss today, and why? Saying the reason aloud makes it stick.", "For a practice test, give a quiet room for the full 2 hours 14 minutes."], auto: "Translated automatically", mail: "Email reminders", mailx: "ADSAT sends a short email when homework is late or a fee is due. Switch it off here if you don't want them.", sw: ["On", "Off"] as [string, string] },
 };
+
+/** Fee names are typed in Vietnamese: "Tháng 1/2027" reads "January 2027" in English. */
+const enPeriod = (p: string) => p.replace(/(?:học phí\s+)?tháng\s*(\d{1,2})\s*[/-]\s*(\d{4})/i, (_, m, y) => new Date(Date.UTC(+y, +m - 1, 1)).toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" }));
 
 /** Opened from the private link a teacher made; the long random token is the key. Everything is in Vietnamese and in English. */
 export default async function ParentPage({ params, searchParams }: { params: Promise<{ token: string }>; searchParams: Promise<{ lang?: string }> }) {
@@ -26,6 +31,7 @@ export default async function ParentPage({ params, searchParams }: { params: Pro
   if (!link) notFound();
   const { data: s } = await db.from("profiles").select("full_name, role").eq("id", link.student_id).maybeSingle();
   if (!s || s.role !== "student") notFound();
+  const { data: pref, error: noPref } = await db.from("email_prefs").select("parent_notices").eq("student_id", link.student_id).maybeSingle();
   const f = await parentFacts(db, link.student_id as string);
   // Teachers write in one language; the other one is translated, and says so.
   const wrong = (x: string) => looksVietnamese(x) !== (lang === "vi");
@@ -55,8 +61,9 @@ export default async function ParentPage({ params, searchParams }: { params: Pro
         )}
         {f.tasks.late.length > 0 && <section><h2 className="h2 text-2xl">{t.late}</h2><ul className="card mt-4 divide-y divide-line">{f.tasks.late.slice(0, 8).map((x) => <li key={x.id} className="py-2.5"><b>{x.title}</b> <span className="text-mute">{t.due} {day(x.due_at!)}</span></li>)}</ul></section>}
         {tests.length > 0 && <section><h2 className="h2 text-2xl">{t.scores}</h2><ol className="card mt-4 space-y-2">{tests.map((r) => <li key={r.id} className="grid grid-cols-[52px_1fr_48px] items-center gap-3 text-sm"><span className="text-mute">{day(r.created_at)}</span><span className="h-3 rounded-full bg-paper-2"><span className="block h-full rounded-full bg-brand-500" style={{ width: `${((r.total! - 400) / 1200) * 100}%` }} /></span><b>{r.total}</b></li>)}</ol><p className="mt-3 text-sm text-mute">{t.est}</p></section>}
-        {f.fees.any && <section><h2 className="h2 text-2xl">{t.fees}</h2>{f.fees.list.length ? <ul className="card mt-4 divide-y divide-line">{f.fees.list.map((b) => <li key={b.id} className="flex flex-wrap justify-between gap-3 py-2.5"><span>{b.period}{b.due ? `, ${t.due} ${dmy(b.due)}` : ""}{b.late ? <b className="text-rose-500"> ({t.over})</b> : null}</span><b>{money(b.owed, lang)}</b></li>)}</ul> : <p className="mt-3">{t.paid}</p>}</section>}
+        {f.fees.any && <section><h2 className="h2 text-2xl">{t.fees}</h2>{f.fees.list.length ? <ul className="card mt-4 divide-y divide-line">{f.fees.list.map((b) => <li key={b.id} className="flex flex-wrap justify-between gap-3 py-2.5"><span>{lang === "vi" ? viPeriod(b.period) : enPeriod(b.period)}{b.due ? `, ${t.due} ${dmy(b.due)}` : ""}{b.late ? <b className="text-rose-500"> ({t.over})</b> : null}</span><b>{money(b.owed, lang)}</b></li>)}</ul> : <p className="mt-3">{t.paid}</p>}</section>}
         <section><h2 className="h2 text-2xl">{t.help}</h2><ul className="mt-3 list-disc space-y-2 pl-5 leading-7">{t.helps.map((x) => <li key={x}>{x}</li>)}</ul></section>
+        {!noPref && <section id="email-nhac"><h2 className="h2 text-2xl">{t.mail}</h2><p className="mt-2 mb-3">{t.mailx}</p><Switch initial={pref?.parent_notices !== false} action={switchParentNotices.bind(null, token)} words={t.sw} /></section>}
       </main>
     </div>
   );

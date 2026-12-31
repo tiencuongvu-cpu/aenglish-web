@@ -1,0 +1,216 @@
+#WIC E
+P When salmon leave the ocean to spawn, they travel hundreds of kilometers upstream without eating, living entirely on the fat stored in their muscles. By the time they reach the gravel beds where they will lay their eggs, many have lost more than a third of their body weight. Biologists therefore describe the journey as an extraordinarily ______ one, and only a small share of the fish that begin it live long enough to finish it.
++ demanding
+- familiar || Quen thuộc: đoạn không nói cá đã đi đường này nhiều lần.
+- gradual || Từ từ: đoạn nhấn mạnh cái giá phải trả, không nhấn mạnh tốc độ.
+- promising || Hứa hẹn: trái với việc phần lớn cá chết trên đường.
+E Không ăn, sụt hơn một phần ba cân nặng, ít con tới đích: chuyến đi đòi hỏi sức rất nhiều, demanding.
+#WIC M
+P Textile historian Ruta Vaitkus spent four years studying a set of eighteenth-century quilts whose maker had never been identified. By comparing the stitching with that of quilts signed by known makers, and by matching the fabrics with the account books of a local shop, she was at last able to ______ all eleven quilts to a single woman, a farmer's widow who had never signed her work.
++ attribute
+- donate || Tặng: bà là người nghiên cứu, không phải chủ nhân tặng chăn.
+- compare || So sánh là CÁCH làm; "at last able to" cần kết quả của việc so sánh.
+- adapt || Điều chỉnh cho hợp: không ai sửa những chiếc chăn.
+E Từ bằng chứng, bà xác định ai là tác giả: attribute... to (quy cho). Đây là mẫu "động từ + to" hay gặp trong đề.
+#WIC M
+P The city's plan for a new tram line has been praised for its low cost, but transport engineer Idris Bello considers the estimate ______. It assumes that no pipes or cables will have to be moved, that no work will stop for bad weather, and that the price of steel will not rise in the next six years. If even one of these assumptions fails, he argues, the line will cost far more than the public has been told.
++ unrealistic
+- confidential || Bí mật: con số đã được công bố và khen ngợi.
+- excessive || Quá cao: Bello cho rằng con số quá THẤP.
+- comprehensive || Đầy đủ: trái ý, bản ước tính bỏ sót nhiều khả năng.
+E Ba giả định đều quá lạc quan nên ước tính không thực tế, unrealistic. Bẫy là excessive, đúng hướng chê nhưng sai chiều.
+#WIC M
+P Many plants that grow in the shade of a forest have leaves that are dark red underneath. One proposed explanation is that the red layer reflects light back into the green tissue above it, giving the leaf a second chance to use light that would otherwise pass through. Recent measurements, however, ______ this explanation: leaves without the red layer used light just as efficiently as leaves that had it.
++ undermine
+- clarify || Làm rõ: số liệu không giải thích thêm mà làm mất chỗ dựa của giả thuyết.
+- illustrate || Minh họa: "however" báo hiệu đi ngược.
+- anticipate || Đoán trước: số đo không dự báo lời giải thích.
+E "However" cộng với kết quả hai loại lá hiệu quả như nhau: lời giải thích bị lung lay, undermine.
+#WIC H
+P Architect Minnette de Silva is now recognized as a founder of modern building in Sri Lanka, but for decades her work received little attention abroad. Visitors who saw her houses of the 1950s admired their open courtyards and described the woven mats set into the doors as charming local touches. The description missed the point. De Silva had studied how village weavers worked and had written that a building without their skill would be incomplete. The mats were not decoration but an ______ part of her design.
++ integral
+- incidental || Phụ, tình cờ: đó chính là cách hiểu của khách mà đoạn nói là sai.
+- inconspicuous || Khó nhận ra: khách đã nhận ra và khen những tấm chiếu.
+- innovative || Mới mẻ: có thể đúng, nhưng câu cần từ trái với "decoration", tức là không thể thiếu.
+E "Not decoration but..." và "a building without their skill would be incomplete": không thể thiếu, integral.
+#TSP M
+P The following text is from James Joyce's 1914 short story "Araby." The narrator is describing the street where he lived as a boy. North Richmond Street, being blind, was a quiet street except at the hour when the Christian Brothers' School set the boys free. An uninhabited house of two storeys stood at the blind end, detached from its neighbours in a square ground. The other houses of the street, conscious of decent lives within them, gazed at one another with brown imperturbable faces.
+Q Which choice best states the main purpose of the text?
++ To convey the still and self-satisfied character of a place
+- To explain why the narrator was eager to leave the street where he lived || Người kể không nói muốn rời đi.
+- To contrast the narrator's house with the houses of his neighbors || Đoạn không chỉ ra nhà của người kể.
+- To describe how a street changed after one of its houses was abandoned || Không có sự thay đổi trước và sau.
+E Phố cụt, yên tĩnh; nhà cửa "conscious of decent lives", "imperturbable": tĩnh lặng và tự mãn. "Blind street" nghĩa là phố cụt.
+#TSP M
+P For decades, engineers who wished to make concrete stronger tried to keep it from cracking. A team led by materials scientist Hana Okafor has taken another approach. The team mixes into the concrete the spores of a bacterium that can lie inactive for years. **When a crack forms and water seeps in, the bacteria awaken and begin to produce limestone.** Within weeks, the limestone fills the crack. The team's test walls have now sealed themselves repeatedly over five winters, although cracks wider than a millimeter remain beyond the bacteria's reach.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It explains how a material described in the text responds to damage.
+- It identifies a weakness that limits the usefulness of the new material. || Giới hạn nằm ở câu cuối (vết nứt rộng hơn một milimét).
+- It describes the problem that engineers had previously failed to solve. || Vấn đề cũ là ngăn nứt, nêu ở câu đầu.
+- It presents the results of a test that the team conducted over several years. || Kết quả thử là câu về "five winters".
+E Trước đó: trộn bào tử vào bê tông. Câu in đậm: cơ chế hoạt động khi có vết nứt. Sau đó: kết quả và giới hạn.
+#CTC M
+P1 Sociologists have long worried that people who move often have weaker friendships than people who stay in one place. In a survey of 3,000 adults, those who had moved at least four times since childhood named fewer close friends than those who had never moved.
+P2 When sociologist Mireille Fontaine interviewed people who had moved often, she found that they indeed named few close friends when first asked. But when she asked them to list everyone they had telephoned or written to in the past month, their lists were as long as anyone's. Many explained that they had hesitated to call someone who lived far away a "close" friend.
+Q Based on the texts, how would Fontaine (Text 2) most likely respond to the survey discussed in Text 1?
++ She would suggest that its results may reflect how people understood the question.
+- She would argue that it included too few people who had moved since childhood. || Fontaine không bàn về cỡ mẫu.
+- She would claim that people who move often telephone their friends less than others do. || Trái với kết quả: danh sách dài như mọi người.
+- She would question whether people who have never moved really have any close friends. || Không có thông tin về nhóm này để nghi ngờ.
+E Người hay chuyển nhà hiểu "close" là ở gần nên khai ít. Khi hỏi cách khác thì số bạn bằng nhau. Vấn đề nằm ở CÁCH HIỂU câu hỏi.
+#CID M
+P The following text is from Jane Austen's 1811 novel Sense and Sensibility. Elinor, this eldest daughter, whose advice was so effectual, possessed a strength of understanding, and coolness of judgment, which qualified her, though only nineteen, to be the counsellor of her mother, and enabled her frequently to counteract, to the advantage of them all, that eagerness of mind in Mrs. Dashwood which must generally have led to imprudence. She had an excellent heart;—her disposition was affectionate, and her feelings were strong; but she knew how to govern them: it was a knowledge which her mother had yet to learn; and which one of her sisters had resolved never to be taught.
+Q According to the text, in what way does Elinor differ from her mother?
++ She is able to keep her strong feelings under control.
+- She feels less affection for the members of her family. || Elinor "affectionate", tình cảm "were strong".
+- She is unwilling to follow advice that she has been given. || Elinor là người CHO lời khuyên.
+- She has resolved not to learn from her family's mistakes. || Đó là một người em gái, không phải Elinor.
+E "She knew how to govern them: it was a knowledge which her mother had yet to learn": khác nhau ở khả năng làm chủ cảm xúc.
+#CID M
+P Every spring, sandhill cranes gather along a short stretch of the Platte River in Nebraska on their way north. More than half a million birds may stop there within a few weeks. They come for two things. By day they feed on corn left in the fields after the harvest, adding up to a fifth of their body weight. By night they stand in the river's wide, shallow channels, where the sound of splashing warns them of any coyote that approaches. In places where the river has grown narrow and overhung with trees, the cranes no longer stop, even when there is corn nearby.
+Q Which choice best states the main idea of the text?
++ The cranes depend on a stretch of the river that offers both food and safe places to spend the night.
+- The cranes have learned to protect themselves from coyotes by feeding in the fields only by day. || Chúng tránh sói nhờ đứng dưới nước ban đêm.
+- The cranes are declining in number because parts of the river have become narrow and overgrown. || Đoạn nói chúng không dừng ở đó nữa, không nói số lượng giảm.
+- The cranes gain more weight in Nebraska than at any other place where they stop on the way north. || Không so với nơi khác.
+E "They come for two things": ngô ban ngày, nước nông ban đêm. Câu cuối củng cố: thiếu nước nông thì có ngô cũng không dừng.
+#COT M
+P Archaeologist Tomás Arrieta studies the remains of a village that was abandoned suddenly about 3,000 years ago. Some researchers have proposed that the villagers fled an attack. Arrieta argues instead that they left because of a flood and that they had enough warning to take what they valued most.
+Q Which finding, if true, would most directly support Arrieta's argument?
++ The houses contain heavy grinding stones but almost no metal tools or jewelry, and a layer of river mud covers their floors.
+- The houses contain many metal tools and pieces of jewelry, and several of them show signs of having been burned. || Dấu cháy và đồ quý bỏ lại hợp với bị tấn công, không hợp với Arrieta.
+- The village stood near a river in which its inhabitants fished, as fishhooks and nets found in the houses show. || Ở gần sông chưa có nghĩa là có lũ.
+- The village was surrounded by a wall that had been repaired several times in the years before it was abandoned. || Hợp với nỗi lo bị tấn công.
+E Lập luận có hai phần: lũ (bùn sông trên sàn) và kịp mang đồ quý đi (chỉ còn đá xay nặng). Chỉ một đáp án có cả hai.
+#COT M
+P "Sympathy" is an 1899 poem by Paul Laurence Dunbar. In the poem, the speaker explains that a caged bird's song is not an expression of happiness but an appeal for freedom.
+Q Which quotation from "Sympathy" most effectively illustrates the claim?
++ "It is not a carol of joy or glee, / But a prayer that he sends from his heart's deep core, / But a plea, that upward to Heaven he flings"
+- "I know what the caged bird feels, alas! / When the sun is bright on the upland slopes" || Nói người kể hiểu nỗi lòng con chim, chưa nói tới tiếng hót.
+- "When the first bird sings and the first bud opes; / And the faint perfume from its chalice steals" || Tả con chim tự do và mùa xuân.
+- "I know why the caged bird beats his wing / Till its blood is red on the cruel bars" || Nói về việc đập cánh, không nói về ý nghĩa tiếng hót.
+E "Not a carol of joy" (không vui) và "a prayer... a plea" (lời cầu xin): khớp cả hai vế của nhận định.
+#COQ M
+G bar
+T Percent of Seedlings Surviving After One Year
+R Site|Planted alone|Planted beside shrubs
+R Valley|62|60
+R Hillside|41|58
+R Ridge|18|49
+P Foresters planted young pines at three sites, some of them alone and some beside shrubs. The foresters had expected the shrubs to harm the pines by competing with them for water. Instead, shrubs seem to shelter young trees from wind and sun, and the benefit is greatest where conditions are harshest. For example, ______
+Q Which choice most effectively uses data from the graph to complete the statement?
++ on the exposed ridge, 49% of seedlings planted beside shrubs survived, compared with only 18% of those planted alone.
+- in the valley, 62% of seedlings planted alone survived, compared with 60% of those planted beside shrubs. || Ở thung lũng cây bụi không giúp gì; số này không minh họa lợi ích.
+- seedlings planted beside shrubs survived at a higher rate in the valley than on the hillside or the ridge. || So các nơi với nhau, không cho thấy cây bụi giúp bao nhiêu.
+- on the hillside, 41% of seedlings planted alone survived, more than twice the percentage that did so on the ridge. || Chỉ có cây trồng một mình.
+E Nhận định cần: có cây bụi thì tốt hơn, và rõ nhất ở nơi khắc nghiệt nhất. Đỉnh núi: 49 so với 18, chênh nhiều nhất.
+#INF M
+P Economists studying a chain of bookstores noticed that stores that let customers read in armchairs sold more books than stores that did not. The chain's managers planned to put armchairs in every store. The economists pointed out, however, that armchairs had been placed only in the largest stores, which also carried the widest selection of books and stood on the busiest streets. The difference in sales, the economists concluded, ______
+Q Which choice most logically completes the text?
++ might have nothing to do with the armchairs themselves.
+- showed that customers preferred to read books at home. || Không có dữ liệu về việc đọc ở nhà.
+- would disappear if the chain opened stores on busier streets. || Suy quá xa; kết luận nằm ở nguyên nhân của chênh lệch.
+- proved that armchairs discourage customers from buying books. || Tiệm có ghế bán nhiều hơn; không có gì chứng minh điều ngược lại.
+E Tiệm có ghế còn lớn hơn, nhiều sách hơn, ở phố đông hơn. Không tách được tác dụng của ghế: chênh lệch có thể do yếu tố khác.
+#INF H
+P In many species of frogs, males gather at a pond and call to attract females. Calling is costly: a male that calls all night may use as much energy as he does in three days of feeding. In one species, some males do not call at all. They sit silently near a calling male and try to intercept females that approach him. Researchers found that when they removed the calling males, most of the silent ones began to call within minutes. This suggests that the silent males ______
+Q Which choice most logically completes the text?
++ are able to call but avoid the cost of doing so when another male's calls will serve.
+- are too young or too weak to produce the calls that would attract a female. || Chúng kêu được ngay trong vài phút, nên không phải vì yếu.
+- are usually more successful at attracting females than the calling males are. || Không có số liệu về mức thành công.
+- have learned to call by listening to the males that the researchers removed. || Bắt đầu trong vài phút cho thấy đã biết kêu từ trước.
+E Bỏ con kêu đi thì con im lặng kêu ngay: chúng có khả năng nhưng chọn không tốn sức khi có con khác kêu hộ.
+#BOU M
+P Most spiders catch their prey by waiting in a web. The bolas spider of the Americas hunts in another ______ hanging from a single thread, it swings a drop of glue on a line at passing moths, which it attracts by imitating the scent of a female moth.
++ way:
+- way, || Comma splice: "it swings a drop of glue" là câu độc lập.
+- way || Hai câu dính liền.
+- way: by || "By hanging..., it swings" đọc được, nhưng "by" không hợp vì treo mình không phải cách để vung giọt keo; và cụm "by hanging" không giải thích "another way" một mình.
+E Câu đủ + hai chấm + câu giải thích cách săn ấy là gì.
+#BOU M
+P In 1903, inventor Mary Anderson received a patent for a device that would let the operator of a streetcar clear snow from the window without stepping outside. The ______ a swinging arm with a rubber blade, was moved by a lever inside the car. Manufacturers saw no value in it at the time, but similar devices were standard on automobiles within twenty years.
++ device,
+- device || Phần đồng vị "a swinging arm..." đóng bằng phẩy thì phải mở bằng phẩy.
+- device: || Hai chấm phải đứng sau một câu đủ; "The device" chưa phải câu.
+- device— || Mở bằng gạch ngang phải đóng bằng gạch ngang, nhưng ở đây đóng bằng phẩy.
+E "The device, a swinging arm with a rubber blade, was moved...": đồng vị kẹp giữa hai dấu phẩy.
+#BOU M
+P Linguist Amara Diallo has recorded more than forty speakers of a language that is no longer taught to children. Her recordings include songs, recipes, and jokes, but what she values most are ordinary ______ people arguing about a fence or deciding what to cook, she says, use forms of speech that never appear when a speaker is asked to tell a story.
++ conversations:
+- conversations, || Comma splice: phần sau "people... use forms of speech" là câu độc lập.
+- conversations || Hai câu dính liền.
+- conversations, because, || Phẩy sau "because" cắt liên từ khỏi mệnh đề của nó.
+E Câu trước nêu điều bà quý nhất; câu sau giải thích vì sao. Hai chấm dùng để dẫn vào lời giải thích.
+#BOU H
+P The museum's conservators faced a difficult decision when they removed the painting from its frame. Beneath the edge, where light had never reached it, the sky was a deep violet; everywhere else, it had faded to gray. Whether the painting should be restored to its original ______ a question on which the conservators still disagree.
++ color is
+- color, is || Phẩy cắt chủ ngữ (mệnh đề Whether) khỏi động từ "is".
+- color? Is || "Whether..." không phải câu hỏi trực tiếp, và phần sau thành câu cụt.
+- color; is || Chấm phẩy cũng tách chủ ngữ khỏi động từ.
+E Cả mệnh đề "Whether the painting should be restored to its original color" là chủ ngữ của "is". Không có dấu giữa chủ ngữ và động từ.
+#FSS E
+P Unlike most mammals, the platypus lays eggs. The female digs a long burrow in a riverbank, seals the entrance with soil, and curls around her eggs for about ten days until they hatch. The young, which are born blind and hairless, ______ in the burrow for another three or four months, feeding on their mother's milk.
++ remain
+- remains || Chủ ngữ "The young" ở đây là số nhiều (những con non), xác nhận bởi "which are born" và "their mother's".
+- remaining || Không phải động từ chính, câu bị cụt.
+- to remain || Cũng không phải động từ chính.
+E "The young" chỉ các con non, số nhiều: remain. Dấu hiệu: "are born", "their mother's".
+#FSS M
+P Photographer Berenice Abbott began her project on New York in 1929, when she returned from Paris and saw how quickly the city was changing. By the time the project was published ten years later, many of the buildings that she had photographed ______ down, and her pictures had become the best record of what they looked like.
++ had been torn
+- have been torn || Hiện tại hoàn thành không đi với mốc quá khứ "By the time the project was published".
+- are torn || Hiện tại đơn sai thời gian.
+- will be torn || Tương lai trái với "By the time... was published".
+E Việc phá nhà xảy ra TRƯỚC mốc quá khứ "was published": quá khứ hoàn thành, bị động.
+#FSS M
+P Leafcutter ants carry pieces of leaves to their nests, but they do not eat them. They chew the leaves into a paste and grow a fungus on it, which is the only food of their young. Unable to survive without the ants that tend it, ______
++ the fungus is carried by each new queen when she leaves to start a nest.
+- each new queen carries the fungus when she leaves to start a nest. || Con chúa không phải thứ "không sống được nếu thiếu kiến chăm".
+- a piece of the fungus is taken by each new queen when she leaves to start a nest. || Chủ ngữ là "a piece", không phải cả loài nấm đang được tả.
+- it is with the fungus that each new queen leaves to start a nest. || "It" là chủ ngữ giả.
+E "Unable to survive without the ants that tend it" tả nấm: chủ ngữ phải là "the fungus".
+#TRA E
+P The kakapo, a parrot found only in New Zealand, cannot fly, and it freezes in place when it is frightened. These habits protected it well when its only enemies were eagles that hunted by sight. ______ they were of no use against the rats and cats that arrived with settlers, for those animals hunt mainly by smell.
++ However,
+- Similarly, || Hai tình huống trái nhau, không giống nhau.
+- For example, || Câu sau không phải ví dụ cho việc được bảo vệ tốt.
+- As a result, || Việc vô dụng với chuột không phải hệ quả của việc tránh được đại bàng.
+E Trước: có ích với đại bàng. Sau: vô ích với chuột và mèo. Đối lập: However.
+#TRA M
+P In the 1950s, a typical container of cargo was unloaded by hand, box by box, and a ship might spend as long in port as it did at sea. The adoption of standard steel containers changed this. Cranes could now move an entire container from a ship to a truck in a few minutes. ______ a ship that had once needed a week in port could be unloaded and on its way within a day.
++ Consequently,
+- Nevertheless, || Câu sau thuận theo câu trước, không ngược lại.
+- Previously, || Câu sau nói về giai đoạn SAU khi có container.
+- In other words, || Câu sau nêu kết quả mới, không diễn đạt lại.
+E Cần cẩu bốc cả container trong vài phút, nên tàu chỉ nằm cảng một ngày: quan hệ nguyên nhân, kết quả.
+#TRA M
+P Early maps of the ocean floor were made by lowering a weighted rope from a ship and measuring how much of it was needed to reach the bottom. A single measurement in deep water could take most of a day, so a map of an entire ocean might rest on only a few thousand points. ______ the maps showed the floor as a smooth plain, since nothing between the points could be known.
++ Not surprisingly,
+- On the contrary, || Không có ý nào bị phủ định.
+- In the meantime, || Không nói về khoảng thời gian song song.
+- More recently, || Vẫn nói về các bản đồ thời đầu.
+E Ít điểm đo nên bản đồ trơn phẳng là điều dễ hiểu; "since nothing between the points could be known" xác nhận: Not surprisingly.
+#SYN M
+N Quinoa is a crop first grown in the Andes.
+N Its seeds are coated with bitter substances called saponins.
+N The coating keeps birds from eating the seeds.
+N Farmers wash the seeds before they are sold.
+N Quinoa is grown today in more than 70 countries.
+Q The student wants to explain how the coating on quinoa seeds benefits the plant. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Quinoa seeds are coated with bitter saponins, which protect them by keeping birds from eating them.
+- Quinoa seeds are coated with bitter substances called saponins, which farmers wash off before the seeds are sold. || Nói về việc của nông dân, không phải lợi ích cho cây.
+- Quinoa, a crop that was first grown in the Andes and is now grown in more than 70 countries, has seeds that are coated with saponins. || Có lớp vỏ nhưng không nói tác dụng.
+- Because its seeds are washed before they are sold, quinoa can be grown today in more than 70 countries. || Bịa quan hệ nhân quả.
+E Lợi ích cho CÂY: vị đắng khiến chim không ăn hạt.
+#SYN H
+N In 1923, geologist J Harlen Bretz proposed that enormous floods had carved the dry channels of eastern Washington.
+N The channels contain giant ripples and waterfalls that no longer have water.
+N Most geologists rejected the idea, partly because Bretz could not say where so much water had come from.
+N Later research showed that an ancient lake in Montana had repeatedly burst through a dam of ice.
+N In 1979, Bretz received geology's highest award in the United States.
+Q The student wants to explain how an objection to Bretz's proposal was eventually answered. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Bretz could not say where the water for his floods had come from, but later research identified a source: an ancient lake in Montana that had repeatedly burst through a dam of ice.
+- Most geologists rejected the floods that Bretz proposed in 1923, but in 1979 he received geology's highest award in the United States for his work. || Cho thấy ông được công nhận, nhưng không nói sự phản đối là gì và được giải đáp ra sao.
+- Bretz proposed that enormous floods had carved the dry channels of eastern Washington, which contain giant ripples and waterfalls that no longer have water. || Nêu giả thuyết và dấu vết, không có sự phản đối.
+- Although Bretz proposed in 1923 that floods had carved the channels, most geologists rejected the idea, partly because he could not say where so much water had come from. || Có sự phản đối, thiếu lời giải đáp.
+E Cần cả hai: phản đối (nước ở đâu ra?) và lời giải đáp về sau (hồ cổ ở Montana vỡ đập băng).

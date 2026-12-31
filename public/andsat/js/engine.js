@@ -25,8 +25,9 @@ const PLAN = {
   E: { sk: ['LE1', 'LE2', 'LE2', 'LF', 'SYS', 'INQ', 'LF', 'EQV', 'EQV', 'NLE', 'NLE', 'NLE', 'NLF', 'NLF', 'NLF', 'P5', 'P6', 'P7', 'G1', 'G2', 'G3', 'G4'], d: 'EEEEEEEEEEMMMMMMMMMMHH' },
   H: { sk: ['LE1', 'LE2', 'LE2', 'LF', 'SYS', 'INQ', 'LF', 'EQV', 'EQV', 'NLE', 'NLE', 'NLE', 'NLF', 'NLF', 'NLF', 'P5', 'P6', 'P7', 'G1', 'G2', 'G3', 'G4'], d: 'MMMMMMMHHHHHHHHHHHXXXX' }
 };
-/* mock tests from 9 on are harder than the real test: same skills and places, harder questions (HARD_FROM in app.js writes the label) */
-const HARDER = { 1: 'EEEEMMMMMMMMHHHHHHHHXX', E: 'EEEEEEMMMMMMMMMMHHHHHH', H: 'MMHHHHHHHHHHXXXXXXXXXX' }, harder = seed => seed >= 109 && seed < 200;
+/* harder than the real test, same skills and places: mock tests 9 to 12, then every even one from 14; the others stay at real-test level. app.js writes the label from hardMock */
+const hardMock = k => (k >= 9 && k <= 12) || (k > 12 && k < 100 && k % 2 === 0);
+const HARDER = { 1: 'EEEEMMMMMMMMHHHHHHHHXX', E: 'EEEEEEMMMMMMMMMMHHHHHH', H: 'MMHHHHHHHHHHXXXXXXXXXX' }, harder = seed => seed > 100 && seed < 200 && hardMock(seed - 100);
 function buildMath(seed, which, used = new Set()) {
   const r = MG.kit(MG.rng(seed * 31 + ORDER.length + (which === 1 ? 1 : which === 'E' ? 2 : 3))), P = PLAN[which];
   const ps = MG.kit(MG.rng(seed * 77 + 5)).sh(['RAT', 'PCT', 'DAT1', 'DAT2', 'PRB', 'INFS', 'CLM']), gs = r.sh(['ARV', 'ANG', 'TRI', 'CIR']);
@@ -177,6 +178,6 @@ function summary(data) {
   } finally { D = keep; }
 }
 const useKey = k => { KEY = k; return load(); }, drop = k => { try { root.localStorage.removeItem(k); } catch (e) { /* storage blocked */ } };
-const api = { trial, merge, insight, guessed, weeks, summary, useKey, drop, put, onsave: null, isDirty: false, setRW, get, buildMath, start, next, route, score, result, right, parseSpr, sprErr, pick, practice, codeOf, readCode, mocks, count, load, save, record, mastery, LV, due, streak, weakest, day, plus, blank, hash, TB, get D() { return D; }, set D(x) { D = { ...blank(), ...x }; save(); }, set raw(x) { D = { ...blank(), ...x }; put(); }, get ok() { return okStore; }, get RW() { return RW; }, isMock, setOf };
+const api = { hardMock, trial, merge, insight, guessed, weeks, summary, useKey, drop, put, onsave: null, isDirty: false, setRW, get, buildMath, start, next, route, score, result, right, parseSpr, sprErr, pick, practice, codeOf, readCode, mocks, count, load, save, record, mastery, LV, due, streak, weakest, day, plus, blank, hash, TB, get D() { return D; }, set D(x) { D = { ...blank(), ...x }; save(); }, set raw(x) { D = { ...blank(), ...x }; put(); }, get ok() { return okStore; }, get RW() { return RW; }, isMock, setOf };
 if (typeof module !== 'undefined') module.exports = api; else root.Eng = api;
 })(typeof window !== 'undefined' ? window : globalThis);

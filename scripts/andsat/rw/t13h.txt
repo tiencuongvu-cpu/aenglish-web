@@ -1,0 +1,215 @@
+#WIC M
+P Marine biologists had assumed that the glow of the vampire squid served only to startle predators. New footage from a submersible suggests a more ______ purpose. In the recordings, the squid lights the tips of its arms and waves them while its body stays dark, so that an attacker is drawn toward parts of the animal that can be bitten off and regrown. The display, in other words, misdirects an enemy rather than merely alarming it.
++ subtle
+- urgent || Cấp bách: so sánh ở đây là giữa dọa thẳng và đánh lừa khéo, không phải về độ gấp.
+- familiar || Quen thuộc: giả thuyết cũ mới là điều quen thuộc.
+- peaceful || Hòa bình: con mực vẫn đang chống kẻ săn mồi.
+E Mục đích cũ: dọa. Mục đích mới: dụ địch cắn vào chỗ mọc lại được. Tinh vi hơn, subtle.
+#WIC H
+P Because the medieval scribe who copied the poem did not understand its dialect, he changed many of its words to forms that he knew. For most purposes these changes are a nuisance to modern editors. They have proved ______ in one respect, however: wherever a rhyme no longer works, editors can be sure that the scribe has altered a word, and they can often tell from the broken rhyme what the original must have been.
++ serviceable
+- inevitable || Không tránh khỏi: "in one respect" cộng "however" cần một ưu điểm, không phải tính tất yếu.
+- deceptive || Gây hiểu lầm: phần sau cho thấy chúng giúp tìm ra bản gốc.
+- irreversible || Không đảo lại được: biên tập viên khôi phục được từ gốc.
+E "A nuisance... however": quay sang mặt có ích, vì vần hỏng chỉ ra chỗ bị sửa: serviceable.
+#WIC H
+P Political scientists often explain a government's decision by listing the interests that it served. Historian Leopold Achterberg warns that the method can be too easy. Almost any decision serves some interest, he observes, and a scholar who looks for one after the fact will find it. An explanation that could have accounted equally well for the opposite decision is not wrong, exactly, but it is ______: it tells us nothing that we did not already know.
++ vacuous
+- partisan || Thiên vị phe phái: ông không chê học giả đứng về phe nào.
+- convoluted || Rối rắm: phương pháp bị chê là QUÁ DỄ.
+- implausible || Khó tin: "not wrong, exactly" cho thấy vẫn có thể đúng.
+E Sau hai chấm: "it tells us nothing". Rỗng, không có nội dung: vacuous.
+#WIC H
+P Astronomers classify most small bodies in the solar system as either asteroids, which are rocky, or comets, which release gas as they near the Sun. In recent decades they have found objects that ______ this division. One such body, discovered in 1979 and listed for years as an asteroid, was later found to have had a tail in photographs taken thirty years earlier; others release gas for a few months and then behave as ordinary rocks for decades.
++ defy
+- necessitate || Đòi hỏi phải có: các vật thể này làm sự phân chia khó giữ, không làm nó cần thiết.
+- exemplify || Làm ví dụ cho: chúng không thuộc gọn vào nhóm nào.
+- predate || Có trước: không nói về thời điểm.
+E Vật thể vừa giống tiểu hành tinh vừa có đuôi: không xếp gọn được vào hai loại, tức là thách thức cách phân chia, defy.
+#WIC X
+P Reviewers have called the translator's preface modest, and in tone it is. She describes her version as "one attempt among many" and thanks nine predecessors by name. But the claims that the preface makes are anything but ______. She asserts that every earlier translator misread the poem's central image, that the error shaped a century of criticism, and that hers is the first English text from which the poem's argument can be followed.
++ diffident
+- flattering || Tâng bốc: đoạn đối lập khiêm tốn với tự tin, không nói về khen người khác.
+- substantiated || Có chứng cứ: đoạn không bàn bà có chứng minh được hay không.
+- immoderate || Thái quá: "anything but immoderate" thành ra khiêm tốn, ngược ý.
+E "Modest in tone... But the claims are anything but ___": cần từ đồng nghĩa với modest, vì "anything but" đảo nghĩa: diffident (rụt rè).
+#TSP H
+P The following text is from Herman Melville's 1851 novel Moby-Dick. Whenever I find myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul; whenever I find myself involuntarily pausing before coffin warehouses, and bringing up the rear of every funeral I meet; and especially whenever my hypos get such an upper hand of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people's hats off—then, I account it high time to get to sea as soon as I can.
+Q Which choice best states the main purpose of the text?
++ To describe the states of mind that lead the narrator to go to sea
+- To explain why the narrator prefers the company of sailors to that of people on land || Không nhắc tới thủy thủ hay sự so sánh.
+- To show how the narrator learned to control the anger that he felt toward strangers || Cách của anh là đi biển, không phải học kiềm chế.
+- To suggest that the narrator is afraid of the dangers that he will meet on a voyage || Biển là lối thoát, không phải nỗi sợ.
+E Cấu trúc: "Whenever..., whenever..., whenever...—then, I account it high time to get to sea". Các vế whenever liệt kê tâm trạng, vế then là kết quả. "Hypos" là chứng u uất.
+#TSP H
+P It has long been known that people judge a wine to be better when they are told that it is expensive. Researchers led by psychologist Oren Castellan wished to learn whether the price changes what people say or what they taste. They gave volunteers the same wine twice, with different prices, while recording activity in the brain. **Regions that register the taste itself responded identically to the two glasses.** A region associated with the expectation of pleasure, however, was far more active when the price was high. The higher rating, Castellan concludes, is sincere, but the wine is only partly responsible for it.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It reports one of two contrasting results on which the researchers' conclusion depends.
+- It presents a result that led the researchers to doubt that the volunteers were being sincere. || Kết luận là lời đánh giá "sincere".
+- It describes a finding of earlier studies that the researchers' own experiment failed to confirm. || Đây là kết quả của chính thí nghiệm này.
+- It explains why the researchers chose to give the volunteers the same wine on two occasions. || Lý do thiết kế là câu "wished to learn".
+E Kết quả một: vùng vị giác như nhau. Kết quả hai (however): vùng mong đợi khác nhau. Kết luận cần cả hai.
+#CTC H
+P1 Some historians hold that the potato made possible the growth of European cities after 1750. An acre of potatoes feeds far more people than an acre of wheat, and by one estimate the crop accounts for about a quarter of the increase in the continent's population between 1700 and 1900.
+P2 In the province that economic historian Signe Dahl has studied, towns began to grow rapidly around 1740. Farmers there had grown potatoes since the 1690s, but only in gardens, and for animals. Tax records show that potatoes were first planted in fields in the 1770s, when grain prices, driven up by the demand of the growing towns, had put bread beyond the reach of the poor.
+Q Based on the texts, Dahl's findings suggest that the relationship described by the historians in Text 1 may, in some places,
++ have run in the opposite direction, with the growth of towns encouraging farmers to grow potatoes.
+- have begun much earlier than 1750, since farmers had been growing potatoes since the 1690s. || Trước 1770 khoai chỉ trồng trong vườn cho gia súc, không nuôi đô thị.
+- have been weaker than the estimate suggests, because potatoes were less productive than grain. || Text 2 không nói năng suất khoai thấp.
+- have depended on grain prices, which had to fall before towns could begin to grow rapidly. || Giá ngũ cốc TĂNG, và tăng vì thành phố đã lớn.
+E Text 1: khoai rồi mới tới thành phố lớn. Text 2: thành phố lớn từ 1740, đẩy giá ngũ cốc lên, rồi mới trồng khoai đại trà (1770s). Chiều nhân quả đảo lại.
+#CID H
+P The following text is from Robert Louis Stevenson's 1886 novella Strange Case of Dr. Jekyll and Mr. Hyde. Mr. Utterson the lawyer was a man of a rugged countenance that was never lighted by a smile; cold, scanty and embarrassed in discourse; backward in sentiment; lean, long, dusty, dreary and yet somehow lovable. At friendly meetings, and when the wine was to his taste, something eminently human beaconed from his eye; something indeed which never found its way into his talk, but which spoke not only in these silent symbols of the after-dinner face, but more often and loudly in the acts of his life.
+Q Based on the text, how does Mr. Utterson chiefly reveal the warmer side of his nature?
++ Through what he does rather than through what he says
+- Through his conversation at dinners with close friends || "Never found its way into his talk".
+- Through a smile that appears only when he has drunk wine || "Never lighted by a smile"; chỉ ánh mắt thay đổi.
+- Through the pity that he expresses for lonely people || Không có trong đoạn.
+E "Not only in... the after-dinner face, but more often and loudly in the acts of his life": rõ nhất là qua hành động.
+#CID H
+P Until recently, linguists who wished to know how fast languages change had to compare written texts from different centuries. This method overlooks most of the world's languages, which have seldom been written. Linguist Paulo Quintanilha has proposed another. He recorded the oldest and the youngest speakers in 30 villages and measured how often they used different words for the same thing. In villages whose residents often marry outsiders, he found, the generations differ far more than in villages whose residents do not. The size of a village, which earlier researchers had thought to be decisive, made little difference once marriage was taken into account.
+Q Which choice best states the main idea of the text?
++ A method that does not rely on writing indicates that contact with outsiders matters more to language change than the size of a community does.
+- Languages that have seldom been written change faster than languages whose earlier forms are preserved in texts from different centuries. || Không so tốc độ giữa hai loại ngôn ngữ này.
+- Earlier researchers believed that small villages preserve old words because their residents rarely marry people from other communities. || Người trước coi KÍCH THƯỚC là quyết định, không nói về hôn nhân.
+- Comparing the speech of old and young people is a less reliable way to study language change than comparing texts from different centuries. || Tác giả nêu nhược điểm của cách so văn bản.
+E Hai ý chính: phương pháp mới (không cần chữ viết) và kết quả (kết hôn với người ngoài quan trọng, quy mô làng thì không). Chỉ một câu gom cả hai.
+#COT H
+P Ecologist Nadia Brandt observed that wildflowers beside roads that carry heavy traffic produce fewer seeds than wildflowers of the same species a few hundred meters away. Pollution from vehicles might be thought to harm the plants directly. Brandt hypothesizes, however, that the plants themselves are healthy and that the noise of traffic drives away the bees on which they depend.
+Q Which finding, if true, would most strongly support Brandt's hypothesis?
++ Plants beside the busiest roads produced as many seeds as plants elsewhere when researchers carried pollen to them by hand.
+- Plants beside the busiest roads had more dust and metal on their leaves than plants that grew a few hundred meters away. || Ủng hộ lời giải thích ô nhiễm mà Brandt không theo.
+- Plants beside roads that had been closed for a year produced more seeds than they had produced when the roads were open. || Đóng đường bớt cả ồn lẫn ô nhiễm nên không phân biệt được hai giả thuyết.
+- Plants beside the busiest roads were visited by several species of bees, some of which were rarely seen near other roads. || Có ong tới, trái với việc tiếng ồn đuổi ong.
+E Thụ phấn bằng tay mà hạt bình thường: cây khỏe, chỉ thiếu ong. Bẫy: đóng đường cũng cho nhiều hạt hơn, nhưng hợp với CẢ hai giả thuyết.
+#COT H
+P Narrative of the Life of Frederick Douglass is an 1845 autobiography by Frederick Douglass. In describing how he learned to read while enslaved, Douglass suggests that his new ability brought him suffering as well as power.
+Q Which quotation from Narrative of the Life of Frederick Douglass most effectively illustrates the claim?
++ "I would at times feel that learning to read had been a curse rather than a blessing. It had given me a view of my wretched condition, without the remedy."
+- "The plan which I adopted, and the one by which I was most successful, was that of making friends of all the little white boys whom I met in the street." || Kể cách học chữ, không nói về nỗi khổ.
+- "From that moment, I understood the pathway from slavery to freedom." || Chỉ có sức mạnh, thiếu nỗi khổ.
+- "I set out with high hope, and a fixed purpose, at whatever cost of trouble, to learn how to read." || Quyết tâm trước khi biết đọc.
+E "A curse rather than a blessing", "a view of my wretched condition, without the remedy": biết đọc cho ông cái nhìn (sức mạnh) mà cũng làm ông đau khổ.
+#COQ H
+T Results of a Program to Reduce Food Waste in Three School Districts
+R District|Waste per student before (kg/year)|Waste per student after (kg/year)|Cost per student (dollars)
+R Alder|40|28|6
+R Birch|24|18|2
+R Cedar|36|27|9
+P Three school districts tried the same program to reduce food waste. An official in Alder claimed that her district's program had been the most successful, since it achieved the largest reduction for each student. An economist replied that a district with less money would do better to study Birch. The economist's reasoning is supported by the fact that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ Birch reduced waste by 3 kilograms for each dollar spent, whereas Alder reduced it by 2 kilograms for each dollar.
+- Birch produced only 24 kilograms of waste per student before the program, whereas Alder produced 40 kilograms. || Mức ban đầu thấp không cho thấy chương trình đáng tiền.
+- Birch reduced waste per student by a quarter, which is the same proportion by which Cedar reduced it. || Đúng (6/24 và 9/36) nhưng không so với Alder và không nói tới chi phí.
+- Birch spent 2 dollars per student, the lowest cost of any district, and produced 18 kilograms of waste per student afterward. || Có chi phí nhưng chưa nối chi phí với mức GIẢM.
+E "A district with less money": cần hiệu quả trên mỗi đô la. Birch: (24 - 18)/2 = 3 kg. Alder: (40 - 28)/6 = 2 kg.
+#INF H
+P Archaeologists digging at a Bronze Age port found hundreds of clay jars of a kind made only on an island 600 kilometers away. The jars had been used to ship wine, and it was assumed that the port's residents were fond of the island's wine. Chemical tests have now shown that the jars contain traces of two substances. The lower layer, absorbed into the clay, is wine. Above it lies a thicker layer of fish sauce, a product for which the port itself was known, and the jars were found near its docks, sealed and stacked. The presence of the jars therefore ______
+Q Which choice most logically completes the text?
++ is better explained by the port's own trade in fish sauce than by a local taste for the island's wine.
+- shows that the residents of the port preferred to mix the island's wine with the sauce that they made. || Hai lớp tách nhau, lớp dưới có trước; không phải trộn.
+- suggests that the island's residents had stopped making wine by the time that the jars reached the port. || Không có dữ liệu về việc ngừng làm rượu.
+- indicates that the jars had been made at the port in imitation of those produced on the distant island. || Đề nói loại bình này CHỈ làm ở đảo.
+E Rượu là lần dùng đầu; sau đó bình được dùng lại, đựng nước mắm của cảng, niêm phong xếp cạnh bến để xuất đi. Số bình phản ánh việc xuất hàng, không phải sở thích rượu.
+#INF X
+P Many people can hum a familiar song at very nearly the pitch of the original recording, even if they have no musical training. Some psychologists take this as evidence that ordinary listeners store the exact pitch of songs in memory. Others object that singers may be remembering not a sound but a feeling: the position of the throat that they use whenever they sing the song. In one experiment, volunteers who had heard a song often but had never sung or hummed it were asked to choose the correct version from several that had been shifted slightly higher or lower. If the objection were sufficient to account for people's accuracy, one would expect these volunteers to ______
+Q Which choice most logically completes the text?
++ choose no more accurately than they would by guessing.
+- choose the version that was easiest for them to sing. || Lập luận không nói người ta chọn bản dễ hát; nó nói họ không có gì để dựa vào.
+- choose as accurately as people who had often sung the song. || Đó là điều phe thứ NHẤT (nhớ cao độ) sẽ dự đoán.
+- choose correctly only if they had some musical training. || Đề nói khả năng này không cần luyện nhạc.
+E Phe phản đối: chính xác là nhờ nhớ cảm giác ở cổ họng. Người chưa từng hát thì không có cảm giác đó, nên phải đoán mò.
+#BOU M
+P When surveyors measured the height of a peak in the Himalayas in 1856, their calculations gave exactly 29,000 feet. They feared that so round a number would be taken for a rough ______ according to a story that has often been repeated, they announced a height of 29,002 feet instead.
++ guess;
+- guess, || Hai mệnh đề độc lập nối chỉ bằng phẩy: comma splice.
+- guess || Hai câu dính liền.
+- guess, and, || Phẩy sau "and" rồi lại phẩy sau "repeated" có thể kẹp phần chêm, nhưng phần chêm ở đây bắt đầu bằng "according to", nên "and," tách sai chỗ.
+E "They feared that..." và "they announced..." là hai câu đủ. "According to a story..." mở đầu câu thứ hai. Dùng chấm phẩy.
+#BOU H
+P The oldest known star map, a scroll found in a cave near the Chinese town of Dunhuang, shows more than 1,300 stars. Its makers grouped the stars into small clusters unlike the constellations of the Greeks, and they marked them in three ______ black, red, and white correspond to the catalogs of three ancient astronomers whose own works have been lost.
++ colors:
+- colors, || Comma splice: phần sau "black, red, and white correspond to..." là câu độc lập.
+- colors || Hai câu dính liền.
+- colors: which are || "Which are black, red, and white correspond" thừa động từ.
+E Câu đủ + hai chấm + câu giải thích: ba màu ứng với ba danh mục. Bẫy: "black, red, and white" ở đây là CHỦ NGỮ của "correspond", không chỉ là danh sách.
+#BOU H
+P The committee that chose the site for the new observatory considered eleven mountains in four countries. What finally persuaded its members to recommend the least accessible of ______ they later admitted, neither the clarity of the air nor the low cost of the land but a photograph of the night sky that one of them had taken there by accident.
++ them was,
+- them, was || Phẩy đặt sai: cắt chủ ngữ "What finally persuaded..." khỏi "was", mà không mở phần chêm "they later admitted".
+- them was || Phần chêm "they later admitted" thiếu dấu phẩy mở.
+- them; was, || Chấm phẩy cắt chủ ngữ khỏi động từ.
+E Bỏ phần chêm: "What finally persuaded its members to recommend the least accessible of them was neither X nor Y but Z". Phần chêm nằm sau "was", kẹp giữa hai phẩy.
+#BOU X
+P Ornithologist Salim Ali spent more than sixty years counting the birds of India, often on foot and with little money. His first employers had expected him to write reports. What the forests of Kerala taught ______ that a report was worth nothing unless its author had sat still in one place long enough for the birds to forget that he was there.
++ him was
+- him, was || Phẩy cắt chủ ngữ (cả mệnh đề What) khỏi động từ "was".
+- him was, || Phẩy cắt "was" khỏi mệnh đề "that...".
+- him was: || Hai chấm không đặt giữa động từ "was" và phần bổ nghĩa của nó.
+E "[What the forests of Kerala taught him] was [that a report was worth nothing...]": chủ ngữ, động từ, bổ ngữ liền mạch, không dấu.
+#FSS H
+P Economists have long debated whether raising the price of a public service reduces its use. A review of 34 studies conducted in 12 countries found that the effect of such increases, which vary widely from one country to another and are often introduced together with other changes, ______ smaller than either side in the debate had supposed.
++ is
+- are || Bị "increases" và "changes" đánh lừa; chủ ngữ là "the effect".
+- being || Không phải động từ chính của mệnh đề "that the effect...".
+- have been || Số nhiều, không hợp với "the effect".
+E Bỏ phần chêm: "the effect of such increases is smaller". Chủ ngữ "effect" số ít.
+#FSS H
+P The architect Paul Revere Williams designed more than two thousand buildings in and around Los Angeles. Some of his clients were unwilling to sit beside a Black architect. Having taught himself to draw upside down, ______ from across the table, so that the sketch took shape right side up before their eyes.
++ Williams could show such clients his ideas
+- such clients could be shown Williams's ideas || Chủ ngữ là "clients", nhưng người học vẽ ngược là Williams.
+- Williams's ideas could be shown to such clients || "Ideas" không thể tự học vẽ.
+- there was a way for Williams to show such clients his ideas || "There" không phải người đã học vẽ ngược.
+E "Having taught himself to draw upside down" tả Williams: chủ ngữ ngay sau dấu phẩy phải là Williams, không phải "Williams's ideas".
+#FSS X
+P Among the questions that the study leaves unanswered ______ the reason that the older patients, who had been expected to benefit least from the treatment, improved more quickly than the younger ones and the length of time for which the improvement would last. The authors plan to follow both groups for another five years.
++ are
+- is || Chủ ngữ đứng SAU động từ và có hai phần nối bằng "and": "the reason... and the length of time...", số nhiều.
+- being || Không phải động từ chính, câu bị cụt.
+- has been || Số ít, và thì không hợp.
+E Câu đảo: "Among the questions... are [the reason that...] and [the length of time...]". Hai chủ ngữ nối bằng "and" thành số nhiều.
+#TRA H
+P When the first railways were built in Britain, each town kept its own time, set by the sun, and the clocks of Bristol ran about ten minutes behind those of London. Travelers by coach had hardly noticed the difference. Railway companies could not ignore it, since a timetable in which every station kept a different hour was useless and possibly dangerous. ______ by the late 1840s most of the companies had adopted London time at all of their stations, decades before the law required them to do so.
++ Accordingly,
+- Even so, || Câu cuối thuận theo lý do vừa nêu, không đi ngược nó.
+- By comparison, || Không so sánh hai đối tượng.
+- For instance, || Đây là kết quả chung, không phải ví dụ.
+E Lịch tàu không thể có nhiều giờ khác nhau, nên các hãng dùng giờ London: quan hệ hệ quả, Accordingly.
+#TRA H
+P The pigment known as Maya blue has kept its color for more than a thousand years in the heat and damp of Central America, where most dyes fade within decades. Chemists knew that it was made of indigo, a plant dye, and a white clay, but simply mixing the two produced a blue that washed away. In the 1990s, researchers found that when the mixture was heated, the dye entered tiny channels in the clay and was held there. ______ it is not the dye alone that accounts for the pigment's endurance but the way in which the two materials are joined.
++ In short,
+- Conversely, || Câu cuối không nêu ý ngược lại.
+- Moreover, || Câu cuối tóm ý, không thêm phát hiện mới.
+- At any rate, || Dùng khi bỏ qua điều chưa chắc; ở đây kết luận chắc chắn từ bằng chứng.
+E Câu cuối cô đọng các chi tiết hóa học thành một kết luận: In short.
+#TRA X
+P Critics of standardized recipes argue that cooking cannot be reduced to measurements, since flour differs from one mill to another and ovens from one kitchen to the next. The point is a fair one, and no experienced baker would deny it. ______ it does not follow that measurements are useless. A baker who knows how much water she added yesterday can add a little less today; one who never measured can only guess what went wrong.
++ All the same,
+- Hence, || Câu sau KHÔNG suy ra từ câu trước; chính nó nói "it does not follow".
+- Indeed, || Sẽ nhấn mạnh thêm cho phe phê phán, trong khi câu sau chặn lại.
+- Specifically, || Không chi tiết hóa ý trước.
+E Công nhận ("a fair one"), rồi giới hạn: "it does not follow that...". Nhượng bộ rồi quay lại: All the same.
+#SYN H
+N Researchers studied 60 species of birds in a Brazilian forest that had been divided by roads.
+N Some species refused to fly across even a narrow road.
+N These species usually feed on insects near the forest floor.
+N Species that feed on fruit crossed roads freely.
+N Researchers planted strips of trees over tunnels to connect parts of the forest.
+Q The student wants to make a generalization about which birds are most affected by roads. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Birds that feed on insects near the forest floor are more likely than fruit-eating birds to be confined by roads, which they often refuse to cross.
+- In a Brazilian forest that had been divided by roads, researchers found that some of the 60 species of birds that they studied would not fly across even a narrow road. || Chưa nói LOẠI chim nào.
+- Researchers planted strips of trees over tunnels in order to help birds that feed on insects and birds that feed on fruit to move between parts of the forest. || Nói về giải pháp, không phân biệt mức ảnh hưởng.
+- Because roads had divided the forest, birds that feed on fruit crossed them more freely than they had crossed the forest before the roads were built. || Bịa so sánh trước và sau.
+E Khái quát hóa cần nêu đặc điểm chung của nhóm bị ảnh hưởng: ăn côn trùng gần mặt đất, trái với nhóm ăn quả.
+#SYN X
+N Historian Ibram Osei studied the letters of 200 emigrants who left one Norwegian valley between 1860 and 1890.
+N Earlier historians had argued that people left the valley because they were poor.
+N Osei found that the poorest families in the valley seldom emigrated.
+N A ticket to North America cost about half of a farmworker's yearly wages.
+N Most emigrants came from families that owned a small amount of land.
+Q The student wants to present Osei's findings as a challenge to earlier historians and to offer a possible explanation for them. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although earlier historians had held that poverty drove people from the valley, Osei found that its poorest families seldom left, perhaps because a ticket cost about half of a farmworker's yearly wages.
+- Although earlier historians had argued that people left the valley because they were poor, Osei, who studied the letters of 200 emigrants, found that most came from families that owned a small amount of land. || Có thách thức nhưng thiếu lời giải thích.
+- A ticket to North America cost about half of a farmworker's yearly wages, which may explain why most of the emigrants whose letters Osei studied came from families that owned a small amount of land. || Có giải thích nhưng không nhắc các sử gia trước.
+- Osei found that the poorest families seldom left the valley, although earlier historians had argued that poor people were the most likely to write letters to relatives who had emigrated. || Bịa quan điểm của sử gia trước.
+E Hai yêu cầu: thách thức (sử gia trước nói vì nghèo, mà người nghèo nhất ít đi) VÀ giải thích (vé quá đắt). Hai câu sai đầu mỗi câu thiếu một nửa.

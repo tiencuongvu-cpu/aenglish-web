@@ -3,34 +3,34 @@ P The philosopher wrote as though ______ were a form of courtesy. Where others w
 + brevity
 - candor || Thẳng thắn: phần giải thích nói về độ ngắn.
 - humility || Khiêm nhường: "thanked no one" không cho thấy điều này.
-- repetition || Lặp lại: ngược.
+- clarity || Rõ ràng: đoạn đo ĐỘ DÀI ("a page longer", "stopped"), không đo độ dễ hiểu.
 E Người khác cần một trang, bà nói luôn rồi dừng: ngắn gọn, brevity.
 #WIC H
-P Forecasters can say with confidence that a major earthquake will strike the region within a century, but this knowledge is less ______ than it sounds. It tells a builder how strong to make a wall; it does not tell a family whether to sleep at home tonight.
+P Forecasters can say with confidence that a major earthquake will strike the region within a century, but this knowledge is less ______ than it sounds. It tells a builder how strong to make a wall; it does not tell a family whether to sleep at home tonight. Officials who are asked for a date have learned to answer with a list of supplies.
 + actionable
 - alarming || Đáng sợ: phần sau bàn nó dùng được cho việc gì.
 - disputed || Bị tranh cãi: "with confidence".
-- technical || Mang tính kỹ thuật: không phải điểm được giải thích.
+- reassuring || Làm yên lòng: tin chắc sẽ có động đất vốn không nghe yên lòng, nên "less reassuring than it sounds" không hợp.
 E Dùng được cho thợ xây, không dùng được cho gia đình tối nay: ít hữu ích để hành động, actionable.
 #WIC H
-P The emperor's letters to his generals are full of commands; his letters to his gardener are full of questions. It is in the second group that the historian finds him ______, a man who wanted to know why the pears had failed and who believed that someone other than himself might be able to tell him.
+P The emperor's letters to his generals are full of commands; his letters to his gardener are full of questions. It is in the second group that the historian finds him ______, a man who wanted to know why the pears had failed and who believed that someone other than himself might be able to tell him. The generals received no such compliment, and several of them are known to have resented the pears.
 + teachable
 - imperious || Hống hách: hợp với thư gửi tướng, không phải nhóm này.
 - inscrutable || Khó hiểu: ở đây ông rất rõ ràng.
 - vindictive || Hay trả thù: không có dấu hiệu.
 E Hỏi vì sao, tin người khác biết hơn mình: chịu học hỏi, teachable.
 #WIC H
-P Because the fossil combines the skull of one kind of animal with the limbs of another, its first describers were suspected of ______. A second specimen, found with every bone in place, has cleared them.
+P The animal seemed to have been assembled by someone with a sense of humor. It had the narrow snout of a fish eater, the claws of a digger, and a tail that belonged to neither. Because the fossil combines the skull of one kind of animal with the limbs of another, its first describers were suspected of ______. A second specimen, found with every bone in place, has cleared them.
 + fabrication
 - plagiarism || Đạo văn: không liên quan tới xương ghép.
 - negligence || Cẩu thả: "suspected... cleared" bởi mẫu thứ hai nguyên vẹn chứng tỏ con vật có thật, tức là nghi ngờ bịa.
-- favoritism || Thiên vị: không liên quan.
+- exaggeration || Phóng đại: nghi ngờ là họ GHÉP hai con vật, không phải thổi phồng một con có thật.
 E Đầu con này, chân con kia: bị ngờ là ghép giả. Mẫu thứ hai nguyên vẹn minh oan: fabrication = ngụy tạo.
 #WIC X
-P Economists who study happiness are sometimes accused of measuring the unmeasurable. The charge is less ______ than those who bring it suppose. Temperature, too, was once only a feeling, and the first thermometers were calibrated by asking people whether they were warm.
+P Economists who study happiness are sometimes accused of measuring the unmeasurable. The charge is less ______ than those who bring it suppose. Temperature, too, was once only a feeling, and the first thermometers were calibrated by asking people whether they were warm. No one now objects that a thermometer reports only an opinion.
 + damning
 - flattering || Tâng bốc: lời buộc tội thì vốn không khen.
-- familiar || Quen thuộc: ví dụ nhiệt kế không bàn điều này.
+- original || Độc đáo: đoạn không bàn lời buộc tội mới hay cũ, mà bàn nó có nặng không.
 - intelligible || Dễ hiểu: lời buộc tội dễ hiểu, chỉ là không nặng như tưởng.
 E Nhiệt độ từng cũng chỉ là cảm giác mà vẫn đo được: lời buộc tội không nặng ký như người ta nghĩ: damning.
 #TSP H
@@ -75,7 +75,7 @@ Q According to the text, what did the exchange of necklaces accomplish?
 - It distracted partners from the bargaining that went on nearby. || Không có ý đánh lạc hướng.
 E "The shells bought nothing; they made it safe to land": quà tạo quan hệ, nhờ đó buôn bán được.
 #COT H
-P Ecologist Freya Holm argues that the return of sea otters to a stretch of coast allowed kelp forests to recover there, because otters eat the sea urchins that feed on kelp.
+P Along one stretch of coast, sea otters were hunted until none remained, and the kelp forests offshore thinned until divers could find only scattered plants. The otters have since returned, and so has the kelp. Ecologist Freya Holm argues that it was the return of the otters that allowed the kelp forests to recover, because otters eat the sea urchins that feed on kelp.
 Q Which finding, if true, would most seriously weaken Holm's argument?
 + Kelp began to recover along the coast several years before the otters returned, just after a disease had killed most of the urchins.
 - Kelp recovered more slowly along parts of the coast where the water was deep than along parts of it where the water was shallow. || Tốc độ khác nhau theo độ sâu không bác vai trò của rái cá.
@@ -119,76 +119,76 @@ P Researchers taught one group of rats to run a maze and then found that the rat
 - had been both born to trained mothers and afterward raised by trained mothers. || Sau khi đổi lứa thì không con nào thuộc cả hai nhóm.
 - had been raised by untrained mothers after being born to untrained mothers. || Đã đổi lứa nên nhóm này không tồn tại, và nó không có lợi thế.
 E "Instead" phủ định dự đoán di truyền: lợi thế đi theo người mẹ NUÔI, tức là do chăm sóc.
-#BOU M
-P The orchestra's oldest member, a bassoonist of ninety-one, has played under eleven ______ he remembers only three of them, he says, with any pleasure. The rest, he adds, were in too great a hurry.
-+ conductors;
-- conductors, || Comma splice.
-- conductors || Hai câu dính liền.
-- conductors, of whom || "Of whom he remembers only three of them" thừa of them.
-E Hai mệnh đề độc lập: chấm phẩy.
 #BOU H
-P New words arrive in the language faster than any committee can judge them. The dictionary's editors debated for a month whether to include the ______ in the end, a single letter from a retired sailor persuaded them.
-+ word;
-- word, || Comma splice.
-- word || Hai câu dính liền, dễ đọc nhầm "the word in the end".
-- word: and || Hai chấm rồi and là sai.
-E "In the end" mở đầu mệnh đề độc lập thứ hai: chấm phẩy đứng trước.
+P The orchestra's oldest member, a bassoonist of ninety-one, has played under eleven conductors. Asked which of them was the greatest, he always gives the same ______ the one who, in the slow movement of a symphony that he declines to name, put down his baton and let the players listen to one another.
++ answer:
+- answer; || Phần sau "the one who..." là cụm danh từ, không phải mệnh đề độc lập.
+- answer || Thiếu dấu giữa "answer" và nội dung câu trả lời.
+- answer. || Biến "the one who..." thành câu cụt.
+E Câu đủ, rồi nêu câu trả lời đó là gì (một cụm danh từ): dấu hai chấm.
 #BOU H
-P Physicist Ibn Sahl described the bending of light in a treatise written around 984, more than six hundred years before the work of the very ______ whose name the law now bears.
-+ astronomer
-- astronomer, || Mệnh đề whose ở đây xác định người nào, không ngăn bằng phẩy.
-- astronomer; || Mệnh đề whose không đứng sau chấm phẩy.
-- astronomer: || Hai chấm cắt danh từ khỏi mệnh đề bổ nghĩa.
-E "The very astronomer whose name the law now bears": mệnh đề hạn định cho biết là ai, nên không có dấu phẩy.
-#BOU H
-P The island's three ______ Halla, whose crater holds a lake; Sanbang, which rises beside the sea; and Seongsan, where crowds gather at dawn—draw more visitors than its beaches do.
-+ peaks—
-- peaks: || Mở bằng hai chấm thì không đóng bằng gạch ngang giữa câu.
-- peaks, || Phẩy không cân với gạch ngang đóng và lẫn với danh sách có chấm phẩy.
-- peaks; || Chấm phẩy cắt chủ ngữ khỏi động từ draw.
-E Cặp gạch ngang bao danh sách chèn giữa chủ ngữ peaks và động từ draw.
+P New words arrive in the language faster than any committee can judge them. The dictionary's editors, who once waited ten years before admitting a ______ now watch its spread day by day on their screens, and they confess that they are no better than their predecessors were at guessing which of the newcomers will last.
++ word,
+- word || Mệnh đề "who once waited... a word" mở bằng phẩy phải đóng bằng phẩy.
+- word; || Chấm phẩy cắt chủ ngữ "editors" khỏi động từ "watch".
+- word, and || "And" khiến "The dictionary's editors" không còn động từ chính đúng.
+E Xương câu: "The dictionary's editors now watch its spread". Mệnh đề who cần phẩy hai đầu.
+#BOU X
+P Physicist Ibn Sahl described the bending of light in a treatise written in Baghdad around 984, more than six centuries before the law that bears another man's name was stated in Europe. Whether anyone in Europe had read the ______ a question that historians, who long assumed that the answer was no, have lately begun to ask again.
++ treatise is
+- treatise, is || Phẩy cắt chủ ngữ (cả mệnh đề "Whether anyone... the treatise") khỏi động từ "is".
+- treatise? Is || "Whether..." không đứng riêng thành câu hỏi được, và phần sau cũng không phải câu hỏi.
+- treatise; is || Chấm phẩy cũng cắt chủ ngữ khỏi động từ.
+E Cả mệnh đề "Whether anyone in Europe had read the treatise" là chủ ngữ của "is a question": không có dấu ở giữa.
+#BOU X
+P The museum's most popular object is also its least authentic. The throne, bought in 1898 from a dealer who swore that it had come out of a royal ______ which is to say, not very old at all, was carved in the dealer's own cellar by a nephew who later wrote a cheerful book about it.
++ tomb and that it was "as old as it looked,"
+- tomb and that it was "as old as it looked" || Mệnh đề chêm "bought in 1898... looked" mở bằng phẩy, và "which is to say" cũng cần phẩy phía trước.
+- tomb, and that it was "as old as it looked" || Phẩy đặt sai chỗ: cắt đôi hai mệnh đề that song song, mà lại thiếu phẩy trước "which".
+- tomb; and that it was "as old as it looked," || Chấm phẩy đòi mệnh đề độc lập, nhưng "and that it was..." chỉ là vế thứ hai của "swore".
+E "Swore THAT it had come... AND THAT it was...": hai mệnh đề song song, không dấu ở giữa. Trước "which is to say" thì cần phẩy.
 #FSS H
-P The new edition of the letters, which restores passages that the poet's sister had crossed out and adds notes by three scholars, ______ readers to see for the first time how often the two quarreled.
-+ allows
-- allow || Chủ ngữ là edition (số ít).
-- allowing || Câu thiếu động từ chính.
-- to allow || Câu thiếu động từ chính.
-E Bỏ mệnh đề which: "The new edition... allows readers to see".
+P For ninety years readers knew the poet's letters only in the edition prepared by her sister, who had crossed out whatever she found embarrassing. The new edition restores those passages. Each of the letters that the sister marked, even the ones in which only a word or two was struck out, ______ with a photograph of the original page.
++ is printed
+- are printed || "Letters" và "ones" là mồi nhử; chủ ngữ là "Each", số ít.
+- printed || Thành "Each printed", chủ động, sai nghĩa: lá thư không tự in.
+- have been printed || Số nhiều, không hợp với "Each".
+E "EACH of the letters... is printed": Each luôn số ít, dù phía sau có bao nhiêu danh từ số nhiều.
+#FSS X
+P The physicist's notebooks from the 1930s are full of machines that could not have been built with the materials of her time. Next to one of the drawings she wrote that if she ______ a metal that would not melt at such a temperature, she would have built the thing in her kitchen. Such a metal was announced eleven years after her death.
++ had possessed
+- possessed || Vế chính "would have built" cần điều kiện loại 3: had + V3.
+- would have possessed || Không dùng "would have" trong vế IF.
+- has possessed || Hiện tại hoàn thành không hợp với điều kiện trái sự thật ở quá khứ.
+E "She would have built" là vế chính của điều kiện trái với quá khứ, nên vế if là "had possessed".
 #FSS H
-P The physicist's notebooks contain sketches of machines that no one of her time could have built, and among them ______ a drawing of something very like a modern battery.
-+ is
-- are || Chủ ngữ đứng sau là a drawing (số ít).
-- were || Số nhiều.
-- being || Không phải động từ chia.
-E Đảo ngữ: "among them is a drawing".
-#FSS H
-P The staff of a great dictionary do not measure their progress in pages. A single short word may have hundreds of separate senses to sort. Having spent eleven years on a single dictionary entry, ______
-+ the editor could be forgiven for taking the rest of the week off.
-- it was forgivable that the editor took the rest of the week off. || "It" không phải người bỏ ra 11 năm.
-- the rest of the week off was something the editor had earned. || "The rest of the week" không làm việc đó.
-- the editor's decision to take the rest of the week off was forgivable. || Chủ ngữ là decision, không phải the editor.
-E Người bỏ ra mười một năm là the editor.
+P The staff of a great dictionary do not measure their progress in pages. The word "set" alone, with its hundreds of senses, can occupy an editor for months, and a colleague's cheerful report that the team has reached the letter T may conceal the fact that several words beginning with S, among them some of the commonest in the language, ______ to be finished.
++ remain
+- remains || Chủ ngữ là "several words", số nhiều; "the letter T" và "language" là mồi nhử.
+- remaining || Không phải động từ chính, mệnh đề "that several words..." bị cụt.
+- has remained || Số ít, không hợp với "words".
+E Bỏ cụm chêm: "the fact that several words beginning with S remain to be finished".
 #TRA H
-P The explorers' own journals record that they were lost for most of the winter. The official history, published a year later, says that they "chose to remain" in the valley in order to study its birds. ______ the journals do not mention a single bird.
-+ Tellingly,
-- Accordingly, || Lịch sử chính thức không khiến nhật ký không nhắc tới chim.
-- Similarly, || Hai nguồn trái nhau.
-- Afterward, || Nhật ký viết trước, không phải sau.
-E Chi tiết vạch trần lời nói dối: điều này nói lên tất cả: Tellingly.
-#TRA H
-P Some translators hold that a translation should read as though it had been written in the reader's own language. Others would have the reader feel, in every sentence, the strangeness of the original. Most working translators, ______ do a little of each and are scolded by both sides.
-+ in practice,
-- as a result, || Làm mỗi thứ một ít không phải hệ quả của hai lý thuyết.
-- for example, || Đa số này không thuộc hẳn phe nào nên không phải ví dụ.
-- in other words, || Không diễn đạt lại hai quan điểm.
-E Hai lý thuyết đối nhau, còn trên thực tế thì pha trộn: in practice.
-#TRA H
-P No one has ever seen a wild eel lay eggs. Eels are known to leave the rivers of Europe each autumn and to swim toward the Sargasso Sea, and newborn eels are found drifting there each spring. ______ it is all but certain that they breed in that sea, though the event itself has gone unwitnessed since Aristotle first wondered about it.
-+ From this,
-- Despite this, || Hai dữ kiện ủng hộ kết luận, không cản trở.
-- Besides this, || Câu sau là kết luận, không phải thông tin thêm.
-- Unlike this, || Không so sánh hai vật.
-E Đi về đó mùa thu, con non ở đó mùa xuân: TỪ ĐÓ suy ra chúng sinh sản ở đấy.
+P The explorers' own journals record that they were lost for most of the winter, quarreled over the last of the flour, and were found by the people whose land they later claimed to have discovered. The official account, which was prepared for the men who had paid for the journey, speaks of "a season of careful survey." ______ it does not mention the flour, the quarrel, or the rescue.
++ Unsurprisingly,
+- Regardless, || Không có trở ngại nào bị bỏ qua ở đây.
+- In contrast, || Câu cuối nói tiếp về CÙNG bản báo cáo chính thức, cùng chiều với "careful survey".
+- Likewise, || Không có báo cáo thứ hai nào để so là giống.
+E Báo cáo viết cho người bỏ tiền, đã tô hồng, nên việc nó giấu chuyện xấu là điều dễ đoán: Unsurprisingly. Bẫy: đối lập nằm giữa nhật ký và báo cáo, không nằm giữa hai câu cuối.
+#TRA X
+P Some translators hold that a translation should read as though it had been written in the reader's own language. Others would have the reader feel, on every page, that the book has come from somewhere else. Each side accuses the other of betraying the author, the one by erasing what is foreign in the book and the other by exaggerating it. ______ most working translators do both, sometimes within a single sentence, and leave the theory to their critics.
++ In practice,
+- As a result, || Việc làm cả hai không phải do cuộc cãi nhau gây ra.
+- By the same logic, || Câu cuối không áp lý lẽ của phe nào.
+- In particular, || Không phải trường hợp cụ thể của ý trước.
+E Lý thuyết chia hai phe; còn khi làm việc thật thì người ta làm cả hai. In practice đối với "the theory".
+#TRA X
+P No one has ever seen a wild European eel lay its eggs. The eels are known to leave the rivers of Europe each autumn, and the smallest larvae ever caught, only days old, come from the Sargasso Sea, thousands of kilometers away. No expedition has found so much as a single egg there. ______ few biologists doubt where the eels are going, for larvae so young cannot have drifted far from the place where they hatched.
++ All the same,
+- In turn, || Không có chuỗi tác động lần lượt.
+- For that reason, || Việc KHÔNG tìm thấy trứng không thể là lý do để ít nghi ngờ.
+- To that end, || Không nêu mục đích.
+E Không tìm được trứng, mà vẫn ít người nghi ngờ: nhượng bộ, All the same.
 #SYN H
 N The Great Zimbabwe ruins are in southern Africa.
 N The city's stone walls were built without mortar between about 1100 and 1450.

@@ -32,6 +32,7 @@ export const viewport = { themeColor: "#ffffff" };
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://aenglish.online"),
   // iPhone and iPad: open from the home screen as an app called Aenglish
+  manifest: "/manifest.webmanifest",
   appleWebApp: { capable: true, title: "Aenglish", statusBarStyle: "default" },
   openGraph: { siteName: "Aenglish", type: "website", locale: "en_GB" },
   twitter: { card: "summary_large_image" },

@@ -2,6 +2,7 @@
 <resources>
     <string name="app_name">Aenglish</string>
     <string name="launch_url" translatable="false">https://aenglish.online/start?android=1</string>
+    <string name="path_prefix" translatable="false">/</string>
     <string name="file_provider" translatable="false">online.aenglish.app.fileprovider</string>
     <string name="asset_statements" translatable="false">[{\"relation\":[\"delegate_permission/common.handle_all_urls\"],\"target\":{\"namespace\":\"web\",\"site\":\"https://aenglish.online\"}}]</string>
     <color name="bar">#FFFFFF</color>

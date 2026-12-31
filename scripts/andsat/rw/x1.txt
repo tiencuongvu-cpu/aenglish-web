@@ -7,7 +7,7 @@ P Reviewers have called the novelist's prose "transparent," as if it were a wind
 K Bước 1: xác định tác giả đồng ý hay phản đối lời khen. Phần sau dấu hai chấm nói văn KHÔNG trong suốt. Bước 2: vậy lời khen sai. Bước 3: trong các từ chê, từ nào chê đúng lỗi "khen nhầm điểm"?
 E Văn được khen là "trong suốt" nhưng thật ra được sắp đặt rất kỹ. Lời khen nhắm sai đặc điểm: misplaced.
 #WIC X
-P The committee's report does not so much refute the earlier findings as ______ them, showing that they hold only for engines operating at sea level.
+P The committee's report does not so much refute the earlier findings as ______ them, showing that they hold only for engines operating at sea level. Within that range, the authors note, every one of the original measurements was correct, and engineers near the coast have no reason to stop relying on them.
 + circumscribe
 - corroborate || Corroborate = xác nhận hoàn toàn, không khớp với "only".
 - obviate || Obviate = làm cho không cần thiết nữa.
@@ -15,7 +15,7 @@ P The committee's report does not so much refute the earlier findings as ______ 
 K "Not so much A as B": B nhẹ hơn hoặc khác hướng với A (bác bỏ). Phần sau cho định nghĩa của B: "hold only for...", tức là đúng nhưng trong phạm vi hẹp.
 E Circumscribe = giới hạn phạm vi. Gốc: circum (quanh) + scribe (vẽ): vẽ một vòng quanh.
 #WIC X
-P That the two chroniclers agree on the date of the battle is less telling than it seems, for neither account is ______ of the other: both draw on the same lost letter.
+P That the two chroniclers agree on the date of the battle is less telling than it seems, for neither account is ______ of the other: both draw on the same lost letter. Where that letter was mistaken, both of them will be mistaken too, and in the same way.
 + independent
 - critical || Phê phán nhau hay không chẳng liên quan tới việc trùng ngày.
 - worthy || Không bàn về giá trị.
@@ -23,7 +23,7 @@ P That the two chroniclers agree on the date of the battle is less telling than 
 K Vì sao hai nguồn trùng nhau mà lại "ít ý nghĩa hơn ta tưởng"? Vì chúng cùng chép từ một nguồn. Từ cần điền phải phủ định đúng điều khiến sự trùng hợp có giá trị.
 E Hai nhân chứng chỉ củng cố nhau khi độc lập. Cùng lấy từ một bức thư thì không độc lập.
 #WIC X
-P Though often described as ______, the inventor in fact kept detailed records of every failed design and spoke of them freely to anyone who visited her workshop.
+P Though often described as ______, the inventor in fact kept detailed records of every failed design and spoke of them freely to anyone who visited her workshop. The rumor seems to have begun with a rival who had asked to see her plans before a patent was granted and had been told to wait.
 + secretive
 - meticulous || Ghi chép tỉ mỉ xác nhận tính từ này, trong khi "Though... in fact" cần đối lập.
 - prolific || Số lượng phát minh không bị phản bác.
@@ -96,7 +96,7 @@ Q Which finding, if true, would most directly support Okada's hypothesis over th
 K Câu hỏi có hai giả thuyết. Lập bảng dự đoán: H1 (sợ hãi) → thay đổi theo ĐỊA ĐIỂM, số nai không cần giảm. H2 (ít nai) → thay đổi khắp nơi, số nai giảm. Chọn bằng chứng mà H1 dự đoán còn H2 thì không.
 E Số nai không đổi loại H2; liễu chỉ cao ở nơi trống trải đúng như H1 dự đoán.
 #COT X
-P Art historian Nils Berg claims that a certain unsigned portrait, long attributed to a famous master, was painted by the master's daughter. He bases his claim on the brushwork in the sitter's hands.
+P Art historian Nils Berg claims that a certain unsigned portrait, long attributed to a famous master, was painted by the master's daughter. He bases his claim on the brushwork in the sitter's hands. No document from the period mentions the picture, and scientific tests have shown only that its paint and canvas date from the right decade.
 Q Which finding, if true, would most strongly undermine Berg's reasoning?
 + Hands in portraits from the master's workshop were routinely painted by assistants, whoever painted the rest.
 - The master's daughter is known to have signed all of the paintings that she sold to collectors. || Có thể làm yếu kết luận, nhưng không chạm tới lý lẽ dựa trên bàn tay; bức này có thể không phải bán.
@@ -165,7 +165,7 @@ P The conductor had one unbreakable rule about the final ______ once it began, n
 K Bỏ hết phần chen: "once it began" (mệnh đề phụ), "not even a latecomer..." (chen). Còn lại "no one was to be let into the hall": độc lập. Phần trước hứa "one rule", phần sau nêu quy tắc: hai chấm.
 E Hai mệnh đề độc lập, mệnh đề sau nêu nội dung của "one unbreakable rule".
 #BOU X
-P The botanist's notebooks, which she kept from 1921 until her ______ describe more than four hundred species, eleven of which have not been seen since.
+P The botanist's notebooks, which she kept from 1921 until her ______ describe more than four hundred species, eleven of which have not been seen since. Botanists return to her careful maps each spring in the hope of finding one of them again.
 + death,
 - death || Phần chen "which she kept..." phải được đóng bằng dấu phẩy.
 - death; || Chấm phẩy cắt chủ ngữ notebooks khỏi động từ describe.
@@ -173,7 +173,7 @@ P The botanist's notebooks, which she kept from 1921 until her ______ describe m
 K Tìm chủ ngữ và động từ chính trước: notebooks ... describe. Mọi thứ ở giữa là phần chen, đã mở bằng phẩy trước which, nên phải đóng.
 E Cặp dấu phẩy bao quanh mệnh đề quan hệ không hạn định.
 #BOU X
-P Whether the manuscript was lost in the fire or sold beforehand to pay the family's ______ a question that three generations of scholars have failed to settle.
+P Whether the manuscript was lost in the fire or sold beforehand to pay the family's ______ a question that three generations of scholars have failed to settle. The account books that might have settled it end, unhelpfully, a week before the fire.
 + debts is
 - debts, is || Cả mệnh đề Whether... là chủ ngữ; không đặt phẩy trước động từ.
 - debts; is || Chấm phẩy cắt chủ ngữ khỏi động từ.
@@ -181,7 +181,7 @@ P Whether the manuscript was lost in the fire or sold beforehand to pay the fami
 K Câu bắt đầu bằng Whether dễ bị tưởng là mệnh đề phụ + phẩy. Thử thay cả cụm bằng "This": "This is a question...". Vậy cụm Whether là CHỦ NGỮ.
 E Chủ ngữ dài đến đâu cũng không ngăn với động từ bằng dấu câu.
 #BOU X
-P The sculptor worked in stone, which was cheap; in bronze, when a patron could be ______ and, in her last years, in ice.
+P The sculptor worked in stone, which was cheap; in bronze, when a patron could be ______ and, in her last years, in ice. The last of these works survive only in photographs, which she took herself, one each hour, until nothing was left.
 + found;
 - found, || Các mục khác đã ngăn bằng chấm phẩy; mục cuối cũng phải vậy.
 - found || Thiếu dấu ngăn giữa hai mục của danh sách.
@@ -189,7 +189,7 @@ P The sculptor worked in stone, which was cheap; in bronze, when a patron could 
 K Nhìn chấm phẩy đầu tiên (sau cheap): nó cho biết đây là danh sách có phẩy bên trong. Quy tắc nhất quán quyết định đáp án.
 E Danh sách ba mục: in stone...; in bronze...; and... in ice.
 #FSS X
-P Not one of the many theories that have been proposed to explain the disappearance of the settlers ______ for the abandoned tools.
+P Not one of the many theories that have been proposed to explain the disappearance of the settlers ______ for the abandoned tools. These were found in a neat row beside the path, cleaned and sharpened, as if someone had meant to use them again the next day.
 + accounts
 - account || Hòa hợp nhầm với theories hoặc settlers.
 - have accounted || Not one là số ít.
@@ -197,7 +197,7 @@ P Not one of the many theories that have been proposed to explain the disappeara
 K Gạch bỏ từng lớp: "of the many theories", "that have been proposed to explain...". Còn lại: "Not one ___". Not one = số ít.
 E Chủ ngữ thật là "Not one".
 #FSS X
-P Like those of many composers of her generation, ______
+P Nadia Boulanger is remembered chiefly as a teacher, but she also wrote music when she was young. Like those of many composers of her generation, ______
 + Boulanger's early works show the influence of older French music.
 - Boulanger showed the influence of older French music in her early works. || "Those" (các tác phẩm) không so được với một con người.
 - the influence of older French music can be heard in Boulanger's early works. || So "those" với "the influence".
@@ -205,7 +205,7 @@ P Like those of many composers of her generation, ______
 K "Those" thay cho danh từ nào? Danh từ đó phải xuất hiện ngay sau dấu phẩy. "Those of many composers" = works of many composers, nên sau phẩy phải là works.
 E So tác phẩm với tác phẩm: "Boulanger's early works".
 #FSS X
-P The restored theater, whose ceiling and balconies ______ painstakingly repainted by hand over six years, reopens tonight.
+P The restored theater, whose ceiling and balconies ______ painstakingly repainted by hand over six years, reopens tonight. Workers matched the original colors by examining flakes of paint that had fallen behind the seats.
 + were
 - was || Hòa hợp nhầm với theater.
 - they were || Thừa chủ ngữ trong mệnh đề quan hệ.

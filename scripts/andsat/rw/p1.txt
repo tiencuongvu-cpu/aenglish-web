@@ -1,40 +1,40 @@
 #WIC E
-P The desert fox's large ears are not only for hearing; they also help the animal ______ heat, keeping its body cool in the afternoon sun.
+P Animals that live in very hot places must find ways to avoid overheating. The desert fox's large ears are not only for hearing; they also help the animal ______ heat, keeping its body cool in the afternoon sun.
 + release
 - create || Tạo nhiệt thì cơ thể nóng hơn.
 - ignore || Không giải thích vì sao cơ thể mát.
 - measure || Đo nhiệt không làm mát.
 E Kết quả là cơ thể mát, nên tai giúp tỏa nhiệt: release.
 #WIC E
-P After the storm, the village was completely ______: the only road had been washed away, and the phone lines were down.
+P After the storm, the village was completely ______: the only road had been washed away, and the phone lines were down. Food and medicine had to be brought in by boat for the next nine days.
 + isolated
 - crowded || Không có chi tiết về đông người.
 - celebrated || Không hợp với hậu quả của bão.
 - modernized || Trái ngữ cảnh.
 E Mất đường và mất liên lạc: bị cô lập.
 #WIC M
-P The professor's lectures were famously ______. Students joked that she could begin with Roman roads, pass through beekeeping, and end with the invention of the zipper.
+P The professor's lectures were famously ______. Students joked that she could begin with Roman roads, pass through beekeeping, and end with the invention of the zipper. Few complained, for each stop on the way turned out to be fascinating in itself.
 + wide-ranging
 - well-attended || Câu đùa nói về nội dung, không nói về số người.
 - repetitive || Trái nghĩa: chủ đề luôn thay đổi.
 - persuasive || Không nói về khả năng thuyết phục.
 E Từ đường La Mã tới khóa kéo: chủ đề trải rộng.
 #WIC M
-P Though the medicine relieves pain, its effects are ______; most patients need another dose within three hours.
+P Though the medicine relieves pain, its effects are ______; most patients need another dose within three hours. Doctors therefore advise people to keep a supply at home and to write down the time of every tablet they take.
 + temporary
 - beneficial || Có lợi thì không đối lập với "Though... relieves pain".
 - unknown || Tác dụng đã biết rõ.
 - cumulative || Tích lũy thì không cần thêm liều sớm.
 E Cần liều mới sau ba giờ: tác dụng chỉ tạm thời.
 #WIC M
-P The architect did not want the new wing to compete with the old palace, so she chose plain gray stone that would ______ the original building rather than draw attention to itself.
+P The architect did not want the new wing to compete with the old palace, so she chose plain gray stone that would ______ the original building rather than draw attention to itself. Seen from the square, the two seem to belong together.
 + complement
 - overshadow || Trái mục tiêu: lấn át tòa nhà cũ.
 - duplicate || Đá xám trơn không phải bản sao cung điện.
 - conceal || Mục tiêu không phải che giấu.
 E Không cạnh tranh, không gây chú ý: bổ trợ, làm nền. Complement (bổ sung) khác compliment (khen).
 #WIC H
-P The minister's apology struck many listeners as ______: it was delivered promptly and in the proper form, but it named no mistake and promised no change.
+P The minister's apology struck many listeners as ______: it was delivered promptly and in the proper form, but it named no mistake and promised no change. A reporter noted that it had taken the minister forty seconds to read.
 + perfunctory
 - heartfelt || Trái nghĩa: không nêu lỗi, không hứa sửa.
 - belated || Trái với "promptly".
@@ -48,7 +48,7 @@ P Rather than treating the myth as a corrupted memory of real events, the anthro
 - skeptical || Thần thoại không mang giọng nghi ngờ.
 E "Meant to explain why..." định nghĩa thẳng từ cần điền.
 #WIC H
-P Because the two species never occur in the same valley, their nearly identical markings cannot be explained by one having ______ the other's.
+P Because the two species never occur in the same valley, their nearly identical markings cannot be explained by one having ______ the other's. Biologists now think that the pattern developed separately in each valley, since on both sides of the mountains it hides a resting animal among the same gray stones.
 + mimicked
 - outcompeted || Cạnh tranh không giải thích hoa văn giống nhau.
 - preceded || Đi trước không cần ở cùng nơi.
@@ -121,7 +121,7 @@ Q Which choice best states the main idea of the text?
 - Wealthy households usually kept better records of animals than of land. || Chi tiết con ngựa bị bóp méo.
 E "Silences are themselves a kind of evidence"; ví dụ ghi tên ngựa mà không ghi tên người nấu bếp cho biết thái độ của gia đình.
 #COT E
-P Gardener Lila Brandt believes that planting marigolds near tomato plants protects the tomatoes from insects.
+P Marigolds give off a strong smell, and gardeners in many countries plant them among their vegetables. Some do so only for the color. Gardener Lila Brandt believes that planting marigolds near tomato plants protects the tomatoes from insects. She has decided to test her idea during the coming summer.
 Q Which finding, if true, would most directly support Brandt's belief?
 + Tomato plants near marigolds had fewer insects than tomato plants grown alone in the same garden.
 - Marigolds and tomato plants both grow well in soil that receives six hours of sun each day. || Nói về điều kiện trồng, không nói về côn trùng.
@@ -129,7 +129,7 @@ Q Which finding, if true, would most directly support Brandt's belief?
 - Some insects that visit marigolds are attracted to the bright color of their petals. || Hoa hút côn trùng: không cho thấy sự bảo vệ.
 E So sánh có và không có cúc vạn thọ, cùng khu vườn, theo số côn trùng.
 #COT M
-P Sociologist Amir Haddad argues that public benches increase the amount of time older residents spend outdoors by letting them rest during longer walks.
+P Many older people say that they would like to walk more but worry about becoming tired far from home. Sociologist Amir Haddad argues that public benches increase the amount of time older residents spend outdoors by letting them rest during longer walks. The city has asked him for evidence before it pays for more of them.
 Q Which finding, if true, would most directly support Haddad's argument?
 + After benches were added along a path, older residents walked farther along it and stopped at the benches on the way.
 - After benches were added along a path, the city received more requests for benches in other neighborhoods. || Yêu cầu không cho biết thời gian ở ngoài trời.
@@ -137,7 +137,7 @@ Q Which finding, if true, would most directly support Haddad's argument?
 - Benches in the city's parks are used most often by younger residents who are waiting for friends. || Nói về nhóm khác và mục đích khác.
 E Lập luận có hai mắt xích: người lớn tuổi đi xa hơn VÀ nhờ ghế để nghỉ. Đáp án có cả hai.
 #COT H
-P Economist Lena Fischer hypothesizes that when a town's only factory closes, local restaurants suffer mainly because remaining residents grow cautious about spending, not because residents move away.
+P When a large employer shuts its doors, the damage spreads well beyond the people who worked there. Economist Lena Fischer hypothesizes that when a town's only factory closes, local restaurants suffer mainly because remaining residents grow cautious about spending, not because residents move away.
 Q Which finding about a town whose factory closed, if true, would most directly support Fischer's hypothesis?
 + Restaurant sales fell by a third in the first year, although the town's population and the average income of those still employed barely changed.
 - Restaurant sales fell by a third in the first year, during which time nearly a third of the town's residents left for other cities. || Ủng hộ giả thuyết đối lập: dân chuyển đi.
@@ -151,7 +151,7 @@ R January|18|95
 R April|60|72
 R July|210|31
 R October|130|80
-P A student is comparing rainfall in two cities. The student notes that the two cities have opposite wet seasons: ______
+P Some cities receive most of their rain in the summer, while others receive it in the winter. A student is comparing rainfall in two cities. The student notes that the two cities have opposite wet seasons: ______
 Q Which choice most effectively uses data from the table to complete the statement?
 + City A receives the most rain in July, while City B receives the most in January.
 - City A receives 60 millimeters of rain in April, while City B receives 72. || Tháng 4 gần bằng nhau, không cho thấy mùa ngược nhau.
@@ -179,7 +179,7 @@ R Brisco|9|7
 R Corvin|15|12
 R Delmar|22|13
 R Estes|8|14
-P A planner claims that building protected bike lanes is the only way for a city to achieve a high share of trips by bicycle.
+P Many cities hope to persuade people to leave their cars at home. A planner claims that building protected bike lanes is the only way for a city to achieve a high share of trips by bicycle. A critic says that data from the five cities in the table weaken this claim.
 Q Which choice best describes data from the table that weaken the planner's claim?
 + Estes had the highest share of trips by bicycle despite having fewer kilometers of protected lanes per 100,000 residents than three of the other cities.
 - Delmar had the most kilometers of protected lanes per 100,000 residents and a higher share of trips by bicycle than Corvin did. || Phù hợp với luận điểm.
@@ -208,28 +208,28 @@ P Two manuscripts of the same poem survive. In Manuscript A, line 40 makes perfe
 - neither manuscript was copied from an older version. || Không suy ra được.
 E Người chép hay đổi từ LẠ thành từ QUEN, hiếm khi ngược lại. Từ lạ ở B nhiều khả năng là bản gốc.
 #BOU E
-P We planted tomatoes in ______ by July the vines were taller than the fence.
+P The soil behind the house is dark and rich, and it holds water well. We planted tomatoes in ______ by July the vines were taller than the fence. Our neighbors asked us for the seeds.
 + April;
 - April || Run-on.
 - April, || Comma splice.
 - April, by, || Phẩy đặt sai chỗ.
 E Hai mệnh đề độc lập: chấm phẩy.
 #BOU M
-P The committee considered three locations for the new ______ the old train station, the empty lot on Pine Street, and the former school.
+P The committee considered three locations for the new ______ the old train station, the empty lot on Pine Street, and the former school. Each had room for parking, but only one was within walking distance of a bus stop.
 + clinic:
 - clinic; || Sau chấm phẩy là danh sách danh từ, không phải mệnh đề.
 - clinic || Thiếu dấu giới thiệu danh sách.
 - clinic. || Phần sau thành câu cụt.
 E Mệnh đề hoàn chỉnh + danh sách: hai chấm.
 #BOU M
-P Painter Amrita ______ studied in Paris before returning to India, where she developed the style for which she is best known.
+P Painter Amrita ______ studied in Paris before returning to India, where she developed the style for which she is best known. Her paintings of village life are now treated as national treasures, and by law they may not be taken out of India to be sold.
 + Sher-Gil
 - Sher-Gil, || Không ngăn chủ ngữ với động từ.
 - , Sher-Gil, || "Painter" là danh hiệu đứng trước tên, tên này cần thiết nên không đặt giữa hai phẩy.
 - , Sher-Gil || Phẩy cắt danh hiệu khỏi tên.
 E Danh hiệu + tên riêng (Painter Amrita Sher-Gil): không dùng dấu phẩy.
 #BOU M
-P The painter Amrita Sher-Gil, the subject of a recent ______ worked quickly and rarely made preliminary sketches.
+P The painter Amrita Sher-Gil, the subject of a recent ______ worked quickly and rarely made preliminary sketches. She preferred to begin directly in color and to correct her mistakes as she went along.
 + exhibition,
 - exhibition || Phần chen mở bằng phẩy sau tên thì phải đóng lại.
 - exhibition; || Chấm phẩy cắt chủ ngữ khỏi động từ.
@@ -243,70 +243,70 @@ P Some of the letters were damaged by ______ others, stored in a metal box on an
 - water: and || Sai cách dùng hai chấm.
 E Vế 2 có phần chen dài "stored in a metal box..."; bỏ đi còn "others looked..." là mệnh đề độc lập.
 #BOU H
-P Few people outside the profession know the name of the engineer ______ the bridge that carries half the city to work each day.
+P Few people outside the profession know the name of the engineer ______ the bridge that carries half the city to work each day. Yet every spring she walks across it alone, listening for the small sounds that would tell her that a bolt had loosened.
 + who designed
 - , who designed || Mệnh đề quan hệ cần thiết để biết kỹ sư nào, không dùng phẩy.
 - who, designed || Phẩy cắt chủ ngữ who khỏi động từ.
 - who designed, || Phẩy cắt động từ khỏi tân ngữ.
 E Bỏ "who designed the bridge..." thì không còn biết "the engineer" nào: mệnh đề hạn định, không có dấu phẩy.
 #FSS E
-P Neither of the two bridges ______ open to trucks.
+P Drivers of heavy vehicles must take the long road around the lake this month. Neither of the two bridges ______ open to trucks. Repairs are expected to last until the end of June.
 + is
 - are || Hòa hợp nhầm với bridges.
 - were || Neither là số ít.
 - have been || Số nhiều.
 E "Neither of..." làm chủ ngữ: số ít.
 #FSS M
-P The committee will announce ______ decision after reviewing all forty applications.
+P The city has set aside money for one new playground, and forty neighborhoods have asked for it. The committee will announce ______ decision after reviewing all forty applications. The result will be posted on the city's website in the first week of May.
 + its
 - it's || It's = it is.
 - their || Trong văn viết chuẩn của SAT, committee (một tập thể) là số ít.
 - there || Nghĩa là "ở đó".
 E Committee là danh từ tập hợp, số ít: its.
 #FSS M
-P Scientists tracking the whales noticed that the animals dived deeper, stayed down longer, and ______ less often when ships were nearby.
+P Scientists tracking the whales noticed that the animals dived deeper, stayed down longer, and ______ less often when ships were nearby. When the engines were turned off, the whales went back to their usual habits within an hour.
 + surfaced
 - surfacing || Phá vỡ cấu trúc song song.
 - to surface || Phá vỡ cấu trúc song song.
 - were surfacing || Không cùng dạng với dived, stayed.
 E Ba động từ song song: dived, stayed, surfaced.
 #FSS H
-P Published in 1962 and quickly translated into a dozen languages, ______
+P Rachel Carson's Silent Spring describes what happens to birds, fish, and people when farm chemicals enter the water and the soil. Published in 1962 and quickly translated into a dozen languages, ______
 + the book changed how the public thought about pesticides.
 - the public's view of pesticides was changed by the book. || Quan điểm không được "xuất bản".
 - its author changed how the public thought about pesticides. || Tác giả không được "dịch sang" các thứ tiếng.
 - pesticides were viewed differently by the public because of the book. || Thuốc trừ sâu không được xuất bản.
 E Thứ được xuất bản và dịch là cuốn sách: "the book" phải đứng ngay sau dấu phẩy.
 #FSS H
-P The number of visitors to the island ______ each summer, and a number of residents have begun renting out their homes.
+P The number of visitors to the island ______ each summer, and a number of residents have begun renting out their homes. Some longtime inhabitants are pleased with the extra income, while others complain that they no longer know their neighbors.
 + grows
 - grow || "The number of" là số ít.
 - have grown || "The number of" là số ít.
 - are growing || "The number of" là số ít.
 E THE number of + danh từ số nhiều → động từ số ít. A number of → số nhiều (xem "have begun" ở vế sau).
 #TRA E
-P The hikers forgot to bring a map. ______ one of them had walked the trail many times before.
+P The trail through the forest is long, and it divides in several places. The hikers forgot to bring a map. ______ one of them had walked the trail many times before.
 + Fortunately,
 - As a result, || Đi quen đường không phải do quên bản đồ.
 - For example, || Không phải ví dụ.
 - Similarly, || Không có so sánh.
 E Quên bản đồ là chuyện không may; có người quen đường là may mắn.
 #TRA M
-P Some birds build a new nest every year. ______ others return to the same nest again and again, adding fresh sticks each spring.
+P Birds differ a great deal in the way they prepare to raise their young. Some birds build a new nest every year. ______ others return to the same nest again and again, adding fresh sticks each spring.
 + By contrast,
 - Therefore, || Không có nhân quả.
 - For instance, || Nhóm thứ hai làm khác, không phải ví dụ.
 - Moreover, || Không bổ sung cùng chiều.
 E Some... others với hành vi trái nhau: tương phản.
 #TRA M
-P The chemist wanted to be sure that the color change was caused by heat rather than by light. ______ she repeated the experiment in complete darkness.
+P A blue powder turned red when it was placed under a hot lamp. The chemist wanted to be sure that the color change was caused by heat rather than by light. ______ she repeated the experiment in complete darkness.
 + To that end,
 - In spite of this, || Việc lặp lại phục vụ mục đích đó, không phải bất chấp.
 - In other words, || Câu 2 là hành động, không diễn đạt lại.
 - On the contrary, || Không phủ định câu 1.
 E Câu 1 nêu MỤC ĐÍCH (wanted to be sure); câu 2 là việc làm để đạt mục đích.
 #TRA H
-P The poem has been praised for its simplicity. ______ its fourteen lines contain only one word of more than two syllables, and none of its sentences is longer than a line.
+P The poem has been praised for its simplicity. ______ its fourteen lines contain only one word of more than two syllables, and none of its sentences is longer than a line. The effect is of someone speaking quietly across a table.
 + Indeed,
 - Nevertheless, || Chi tiết sau ủng hộ lời khen, không đối lập.
 - Consequently, || Đặc điểm bài thơ không phải hệ quả của lời khen.
@@ -328,6 +328,7 @@ N Mary Anning (1799–1847) collected fossils along the coast of England.
 N In 1823 she found the first complete skeleton of a plesiosaur.
 N Male scientists often bought her fossils and wrote about them.
 N Their papers frequently did not mention her name.
+N She sold them to visitors from a small shop near the sea.
 Q The student wants to emphasize that Anning did not receive proper credit for her work. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Scientists who bought Mary Anning's fossils often wrote papers about them without mentioning her name.
 - Mary Anning, who lived from 1799 to 1847, collected fossils along the coast of England. || Giới thiệu chung.

@@ -8,6 +8,9 @@ Site: `public/andsat` (static). Open `/andsat`.
 - Build: `node scripts/andsat/compact.js && node scripts/andsat/build-rw.js`.
 - Checks: `lint.js`, `check-math.js`, `check-engine.js`; with the site running on port 3000, `check-pages.js` and `check-exam-flow.js` (need Playwright).
 - Saved progress uses question ids (`r.<file>.<n>`): add new questions at the end of a file or in a new file, never in the middle.
+- Passages are 25 to 150 words, like the real test (notes count for synthesis). Most conventions and transitions questions run 30 to 45, vocabulary and evidence 40 to 60, reading 60 to 90. The added sentences must not give the answer away or make a second choice right.
+- To edit a live question, change only its passage, notes, explanation or the wording of a wrong choice. Never change its skill, difficulty, correct answer or order of choices: the build shuffles by the text of the correct answer, and saved answers point to a position. `node scripts/andsat/check-stable.js` compares with main and fails if any of these moved.
+- `c-ctx.txt` holds the extra sentences for `p3` (question number | before | after).
 - All questions are original. No College Board questions, no leaked tests.
 
 ## Bank releases (codes and tests keep their questions)

@@ -3,6 +3,7 @@ N The axolotl is a salamander found in lakes near Mexico City.
 N It can regrow a lost leg in a few weeks.
 N It can also regrow parts of its heart and brain.
 N Scientists study it to learn how healing works.
+N It spends its whole life in water.
 Q The student wants to describe what makes the axolotl unusual. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The axolotl can regrow a lost leg and even parts of its heart and brain.
 - The axolotl is a salamander, and it is found in lakes near Mexico City. || Nơi sống không phải điều khác thường.
@@ -14,6 +15,8 @@ N The Danyang–Kunshan Grand Bridge is in China.
 N It carries high-speed trains.
 N It is about 165 kilometers long.
 N It opened in 2011.
+N It is part of the railway between Beijing and Shanghai.
+N Much of it crosses rice fields, lakes, and canals.
 Q The student wants to emphasize the length of the bridge. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Stretching about 165 kilometers, China's Danyang–Kunshan Grand Bridge carries high-speed trains.
 - Opened in 2011, China's Danyang–Kunshan Grand Bridge was designed to carry high-speed trains. || Không có con số chiều dài.
@@ -25,6 +28,7 @@ N Mary Anning was born in Lyme Regis, England, in 1799.
 N She collected fossils from the cliffs near her home.
 N In 1823 she found the first complete skeleton of a plesiosaur.
 N Her brother Joseph also collected fossils.
+N She sold many of the fossils to visitors and scientists.
 Q The student wants to introduce Mary Anning's 1823 discovery to someone who has never heard of her. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + In 1823, English fossil collector Mary Anning found the first complete skeleton of a plesiosaur.
 - In 1823, Mary Anning made her discovery in the cliffs that were near her home in Lyme Regis. || Không nói phát hiện ra cái gì, cũng không giới thiệu bà là ai.
@@ -36,6 +40,7 @@ N Green tea and black tea come from the same plant.
 N Leaves for green tea are heated soon after they are picked.
 N Leaves for black tea are left to react with the air for hours.
 N Both kinds of tea contain caffeine.
+N Both were first grown in Asia.
 Q The student wants to explain a difference between the two teas. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Leaves for green tea are heated soon after picking, but those for black tea are first left in the air for hours.
 - Leaves for both green tea and black tea come from the same plant, and both kinds of tea contain caffeine. || Đây là hai điểm giống.
@@ -47,6 +52,7 @@ N Emperor penguins breed during the Antarctic winter.
 N The female lays one egg and returns to the sea to feed.
 N The male holds the egg on his feet for about two months.
 N He does not eat during this time.
+N Males stand close together to stay warm.
 Q The student wants to describe the role of the male in caring for the egg. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The male holds the egg on his feet for about two months, during which he does not eat.
 - The female lays a single egg and then goes back to the sea in order to find food. || Vai trò của con cái.
@@ -70,6 +76,7 @@ N Basketball was invented by James Naismith in 1891.
 N He needed an indoor game for his students in winter.
 N The first baskets were used for carrying peaches.
 N Someone had to climb a ladder to get the ball out.
+N He taught at a school in Springfield, Massachusetts.
 Q The student wants to explain why basketball was invented. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + James Naismith invented basketball in 1891 because his students needed an indoor game for winter.
 - James Naismith invented basketball in 1891, and the first baskets were ones used to carry peaches. || Không có lý do.
@@ -81,6 +88,8 @@ N Ferns do not produce seeds or flowers.
 N They reproduce by means of tiny spores.
 N Spores are carried by the wind.
 N Ferns existed before the first flowering plants.
+N Many ferns grow in damp, shady places.
+N There are more than 10,000 species of ferns.
 Q The student wants to explain how ferns reproduce. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Ferns reproduce by means of tiny spores that are carried by the wind.
 - Ferns, which have no flowers, existed before the first flowering plants. || Nói về lịch sử.
@@ -141,6 +150,7 @@ N Both are rocky planets.
 N Earth's average surface temperature is about 15°C.
 N Venus's average surface temperature is about 465°C.
 N Venus's atmosphere is mostly carbon dioxide, which traps heat.
+N Venus is the second planet from the Sun, and Earth is the third.
 Q The student wants to emphasize a similarity between the two planets. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Venus and Earth are both rocky planets, and they are nearly the same size.
 - Venus is far hotter than Earth because its atmosphere traps a great deal of heat. || Đây là khác biệt.

@@ -5,7 +5,7 @@ R January|210
 R April|95
 R July|12
 R October|60
-P Port Lina has a very wet season and a very dry one. Travelers who hope to avoid rain should plan their visit for July, when ______
+P Port Lina is a popular town on a warm coast, and many people visit its beaches every year. The town has a very wet season and a very dry one. Travelers who hope to avoid rain should plan their visit for July, when ______
 Q Which choice most effectively uses data from the table to complete the text?
 + the city receives an average of only 12 millimeters of rain.
 - the city receives an average of 210 millimeters of rain. || Đó là số của tháng Một.
@@ -18,7 +18,7 @@ R Type of book|2015|2025
 R Novels|4,200|4,100
 R Cookbooks|600|1,500
 R Travel guides|900|350
-P The librarians at Hill Street Library noticed that readers' interests changed between 2015 and 2025. For example, the number of cookbooks borrowed ______
+P Hill Street Library has kept a record of every book that it has lent since it opened. Its librarians noticed that readers' interests changed between 2015 and 2025. For example, the number of cookbooks borrowed ______
 Q Which choice most effectively uses data from the table to complete the text?
 + rose from 600 to 1,500.
 - fell from 900 to 350. || Đó là sách du lịch.
@@ -32,7 +32,7 @@ R Bus|50
 R Train|35
 R Bicycle|70
 R Car|40
-P Many residents of Alden assume that a car is the fastest way to reach Bray. In fact, ______
+P Alden and Bray are neighboring towns, and hundreds of people travel from one to the other every morning. Many residents of Alden assume that a car is the fastest way to reach Bray. In fact, ______
 Q Which choice most effectively uses data from the table to complete the text?
 + the train takes 35 minutes, 5 fewer than a car does.
 - the bus takes 50 minutes, 10 fewer than a car does. || Xe buýt chậm hơn ô tô 10 phút.
@@ -46,7 +46,7 @@ R Mount Fuji|Japan|3,776
 R Cotopaxi|Ecuador|5,897
 R Mount Etna|Italy|3,403
 R Kilimanjaro|Tanzania|5,895
-P A student preparing a report wants to name the tallest volcano in the table. The student should write about ______
+P Volcanoes are found on every continent, and some of them are among the highest mountains in the countries where they stand. A student preparing a report wants to name the tallest volcano in the table. The student should write about ______
 Q Which choice most effectively uses data from the table to complete the text?
 + Cotopaxi, which is 5,897 meters high.
 - Kilimanjaro, which is 5,895 meters high. || Kém Cotopaxi 2 mét.
@@ -60,7 +60,7 @@ R Chess|18|25
 R Drama|40|22
 R Robotics|15|38
 R Music|30|31
-P The principal wants to know which club gained the most members between Grade 9 and Grade 10. According to the table, that club is ______
+P Every student at Marlow School joins one club in Grade 9 and may change to a different one in Grade 10. The principal wants to know which club gained the most members between Grade 9 and Grade 10. According to the table, that club is ______
 Q Which choice most effectively uses data from the table to complete the text?
 + robotics, which has 15 students in Grade 9 and 38 in Grade 10.
 - chess, which has 18 students in Grade 9 and 25 in Grade 10. || Chỉ tăng 7.
@@ -74,7 +74,7 @@ R 5|61
 R 6|68
 R 7|77
 R 8|83
-P A teacher tells her class that sleeping more before a test may help. In her class, students who slept 8 hours ______
+P Many students stay up late to study on the night before an important test. A teacher tells her class that sleeping more before a test may help. In her class, students who slept 8 hours ______
 Q Which choice most effectively uses data from the table to complete the text?
 + had an average score of 83, compared with 61 for those who slept 5.
 - had an average score of 77, compared with 68 for those who slept 6. || 77 là của nhóm ngủ 7 tiếng.
@@ -88,7 +88,7 @@ R Sandy Cove|120|45
 R Gull Point|80|82
 R East Bay|60|150
 R Pine Beach|95|90
-P In June, volunteers at only one of the four beaches began a weekly cleanup. The trash collected there had fallen by more than half by September. The volunteers must have worked at ______
+P Plastic bottles, bags, and fishing nets wash up on the coast near the town throughout the year. In June, volunteers at only one of the four beaches began a weekly cleanup. The trash collected there had fallen by more than half by September. The volunteers must have worked at ______
 Q Which choice most effectively uses data from the table to complete the text?
 + Sandy Cove, where the weight fell from 120 kilograms to 45.
 - Pine Beach, where the weight fell from 95 kilograms to 90. || Có giảm nhưng chưa tới một nửa.
@@ -100,7 +100,7 @@ T Languages Spoken at Home by Students in Two Schools
 R School|One language|Two or more languages
 R Northside|310|190
 R Riverside|220|280
-P At Riverside, unlike at Northside, ______
+P Two schools in the same city asked all of their students how many languages they speak with their families. Each school has 500 students. At Riverside, unlike at Northside, ______
 Q Which choice most effectively uses data from the table to complete the text?
 + more students speak two or more languages at home than speak only one.
 - more students speak only one language at home than speak two or more. || Đó là Northside (310 so với 190).
@@ -139,7 +139,7 @@ R Region|2000|2010|2020
 R North|35|58|91
 R Central|72|85|94
 R South|28|33|41
-P Officials often describe the country's electrification as a success shared by all. The national average has indeed risen quickly. The figures for the South, however, tell a different story: ______
+P Since 2000, millions of homes in the country have received electric light for the first time. Officials often describe the country's electrification as a success shared by all. The national average has indeed risen quickly. The figures for the South, however, tell a different story: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + access there rose only from 28% to 41% in twenty years, while the North went from 35% to 91%.
 - access there rose from 28% to 41% in twenty years, showing that every region has made progress. || Số đúng nhưng kết luận trái với "however".
@@ -177,7 +177,7 @@ R 2005|140|60
 R 2010|132|75
 R 2015|90|118
 R 2020|64|151
-P Ecologists have suggested that night herons are gradually replacing gray herons in the wetland. The table is consistent with this suggestion: between 2005 and 2020, ______
+P Two kinds of heron build their nests in the same trees at the edge of Lake Tamar, and there is room for only so many. Ecologists have suggested that night herons are gradually replacing gray herons in the wetland. The table is consistent with this suggestion: between 2005 and 2020, ______
 Q Which choice most effectively uses data from the table to complete the text?
 + gray heron nests fell from 140 to 64 while night heron nests rose from 60 to 151.
 - gray heron nests outnumbered night heron nests by 80 in 2005 and by 57 in 2010. || Đúng, nhưng chỉ tới 2010 và chưa cho thấy đổi chỗ.
@@ -190,7 +190,7 @@ R Format|Price ($)|Copies sold
 R Hardcover|28|3,000
 R Paperback|14|9,000
 R E-book|10|5,000
-P A publisher assumed that the cheapest format of a novel would sell the most copies. This did not prove to be the case: ______
+P In the spring, a publisher released a new novel in three formats on the same day. She assumed that the cheapest of the three would sell the most copies. This did not prove to be the case: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + the paperback, at $14, sold 9,000 copies, while the e-book, at $10, sold 5,000.
 - the hardcover, at $28, sold 3,000 copies, fewer than either of the other formats. || Hợp với ý "đắt thì bán ít", không bác giả định.
@@ -202,7 +202,7 @@ T Survival of Young Oaks after Five Years (%)
 R Planting site|Fenced|Unfenced
 R Near forest|82|31
 R Open field|79|76
-P Foresters wondered whether fences, which keep out deer, are worth their cost. The data suggest that fences are most useful near the forest, where ______
+P Young trees planted to restore a forest often die in their first few years, many of them eaten by animals. Foresters wondered whether fences, which keep out deer, are worth their cost. The data suggest that fences are most useful near the forest, where ______
 Q Which choice most effectively uses data from the table to complete the text?
 + 82% of fenced oaks survived but only 31% of unfenced ones did.
 - 82% of fenced oaks survived, a higher share than in the open field. || 82 so với 79 không cho thấy ích lợi của rào.
@@ -242,7 +242,7 @@ R Vehicle|Half full|Full
 R Airplane|36|18
 R Bus|9|4.5
 R Car|14|7
-P It is often said that flying is always the least efficient way to travel. A transportation analyst points out that this depends on how many seats are occupied. For instance, ______
+P Engineers compare vehicles by asking how much fuel is burned to carry one person a certain distance. It is often said that flying is always the least efficient way to travel. A transportation analyst points out that this depends on how many seats are occupied. For instance, ______
 Q Which choice best uses data from the table to evaluate the analyst's point for airplanes and cars?
 + an airplane uses more fuel per passenger than a car does even when the airplane is full and the car is half full.
 - an airplane uses less fuel per passenger when it is full than a car does when the car is only half full. || 18 lớn hơn 14, nên sai.
@@ -255,7 +255,7 @@ R Surface|Dry room|Humid room
 R Steel|82|88
 R Plastic|79|90
 R Copper|6|4
-P Hospitals are considering replacing steel door handles with copper ones. Researchers note that copper's advantage does not seem to depend on the conditions of the room, given that ______
+P Bacteria can survive for hours on the objects that patients and nurses touch many times a day. Hospitals are considering replacing steel door handles with copper ones. Researchers note that copper's advantage does not seem to depend on the conditions of the room, given that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + no more than 6% of bacteria remained on copper in either room, while at least 82% remained on steel.
 - no more than 6% of bacteria remained on copper in the dry room, where 79% remained on plastic. || Chỉ một phòng, nên không nói được về điều kiện.
@@ -268,7 +268,7 @@ R Method|Words per minute|Questions correct (%)
 R Normal reading|240|81
 R Skimming|450|58
 R Speed-reading course|430|59
-P Advertisements for a speed-reading course promise that readers will "read twice as fast and miss nothing." A researcher who tested its graduates disagrees, noting that ______
+P Most adults read between 200 and 300 words per minute, and many wish that they could read faster. Advertisements for a speed-reading course promise that readers will "read twice as fast and miss nothing." A researcher who tested its graduates disagrees, noting that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + graduates answered 59% of questions correctly, about the same as untrained people who skimmed.
 - graduates read 430 words per minute, a good deal faster than people who were reading normally. || Ủng hộ quảng cáo phần nhanh.
@@ -282,7 +282,7 @@ R Dark roof|66
 R White roof|44
 R Planted roof|33
 R Air|32
-P An architect wants to convince a city that planted roofs do more than white paint to keep buildings cool. She should point out that at noon ______
+P On a sunny day, the roof of a building can become far hotter than the air around it, and the rooms below grow hot as well. An architect wants to convince a city that planted roofs do more than white paint to keep buildings cool. She should point out that at noon ______
 Q Which choice most effectively uses data from the table to complete the text?
 + a planted roof is about as cool as the air, while a white roof is 12 degrees warmer than the air.
 - a white roof is 22 degrees cooler than a dark one, although both of them receive the same sunlight. || Ủng hộ sơn trắng.
@@ -295,7 +295,7 @@ R Country|1990–1999|2010–2019
 R Country A|2|5
 R Country B|3|19
 R Country C|6|8
-P A film scholar claims that Country B's decision in 2005 to fund training for women composers had an effect that cannot be explained by worldwide trends alone.
+P For most of the history of cinema, nearly all of the music written for films was the work of men. A film scholar claims that Country B's decision in 2005 to fund training for women composers had an effect that cannot be explained by worldwide trends alone.
 Q Which choice best describes data from the table that support the scholar's claim?
 + The percentage rose by 16 points in Country B but by only 2 or 3 points in the other two countries.
 - The percentage rose in all three of the countries between the 1990s and the decade that began in 2010. || Đó chính là "xu hướng chung".
@@ -347,7 +347,7 @@ T Wages and Rents in Two Cities (Average per Month)
 R City|Wage 2010|Wage 2020|Rent 2010|Rent 2020
 R Ashford|$3,000|$3,600|$900|$1,080
 R Belmar|$3,000|$4,200|$900|$1,890
-P Between 2010 and 2020, average wages rose twice as much in Belmar as in Ashford. A journalist nevertheless argues that workers in Belmar did not come out ahead, because ______
+P A raise in pay is of little use if the cost of living rises even faster. Between 2010 and 2020, average wages rose twice as much in Belmar as in Ashford. A journalist nevertheless argues that workers in Belmar did not come out ahead, because ______
 Q Which choice most effectively uses data from the table to complete the text?
 + rent took 45% of the average wage there by 2020, compared with 30% in Ashford.
 - rent there was the same in 2010 as it was in Ashford, at $900 for each month. || Điểm xuất phát, chưa cho thấy ai thiệt.
@@ -359,7 +359,7 @@ T Average Number of Insect Species Found per Garden
 R Garden type|Small gardens|Large gardens
 R Mostly lawn|11|14
 R Mostly flowers|31|46
-P Conservationists used to say that only large gardens could be of real help to insects. Ecologist Tam Ngo's survey suggests that what is planted matters more than how much space there is: ______
+P Private gardens cover a larger area in some cities than all of the public parks together. Conservationists used to say that only large gardens could be of real help to insects. Ecologist Tam Ngo's survey suggests that what is planted matters more than how much space there is: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + small gardens of mostly flowers had 31 species, more than twice as many as large ones of mostly lawn.
 - large gardens of mostly flowers had 46 species, the highest average of the four kinds in the survey. || Cả hai yếu tố đều thuận lợi nên không cho biết yếu tố nào mạnh hơn.
@@ -373,7 +373,7 @@ R 1|96|96
 R 5|84|89
 R 10|55|68
 R 15|51|52
-P (On this measure, guessing at random gives 50%.) A company advertises that its machine-learning model "outperforms traditional forecasting at every range." A meteorologist objects that the claim is misleading, since ______
+P Predicting whether a day will be wetter or drier than usual becomes harder the further ahead one looks. (On this measure, guessing at random gives 50%.) A company advertises that its machine-learning model "outperforms traditional forecasting at every range." A meteorologist objects that the claim is misleading, since ______
 Q Which choice most effectively uses data from the table to complete the text?
 + the two models are equally accurate one day ahead, and at fifteen days neither does much better than chance.
 - the traditional model is 84% accurate five days ahead, which is good enough for the needs of most people. || Không bác lời quảng cáo.
@@ -424,7 +424,7 @@ R Age group|Screen time (hours)|Sleep (hours)
 R 10–12|3.1|9.2
 R 13–15|5.0|8.1
 R 16–18|6.2|7.0
-P A newspaper used these data to claim that screens are robbing teenagers of sleep. A pediatrician pointed out that the table cannot establish this, because ______
+P Doctors recommend that teenagers sleep for at least eight hours a night, but many of them sleep less. A newspaper used these data to claim that screens are robbing teenagers of sleep. A pediatrician pointed out that the table cannot establish this, because ______
 Q Which choice best completes the pediatrician's argument?
 + older groups might sleep less because of their age, whatever their screen time.
 - the group with the most screen time, aged 16–18, is also the one that sleeps least. || Đây là số liệu mà tờ báo dựa vào.
@@ -450,7 +450,7 @@ R Year|Average rating (out of 5)|Number of reviews
 R 2021|4.8|12
 R 2022|4.5|160
 R 2023|4.4|910
-P The restaurant's owner worries that its falling average rating shows that the food has become worse. A consultant thinks that the 2021 rating is a poor standard of comparison.
+P On the website where the table's figures were collected, anyone who has eaten at a restaurant may give it a score. The owner of one restaurant worries that its falling average rating shows that the food has become worse. A consultant thinks that the 2021 rating is a poor standard of comparison.
 Q Which choice best uses data from the table to support the consultant's view?
 + The 2021 rating rests on only 12 reviews, whereas the ratings since then rest on 160 and 910.
 - The 2021 rating of 4.8 is higher than the rating in either of the two years that came after it. || Đó là lý do người chủ lo.

@@ -33,7 +33,10 @@ V Chỉ có random assignment: nói được cause, nhưng chỉ cho những ng�
 - Người ở mọi nơi uống trà đều ngủ ngon hơn || Mẫu chỉ lấy từ một thành phố.
 
 ## Volunteers
+L **volunteers** → không phải random selection
+L **randomly assigned** → được nói cause
 V Chữ quan trọng nhất trong đề thường là volunteers, tức là người tình nguyện.
+L Hai chuyện này có thể cùng có trong một đề
 E Volunteers are not a random sample. || Người tình nguyện không phải mẫu ngẫu nhiên.
 ?sat 1 H
 Q To study the effect of a breathing exercise on blood pressure, researchers recruited 150 volunteers with high blood pressure from one clinic. Each volunteer was randomly assigned either to do the exercise daily or to continue as usual. After 8 weeks, the exercise group had significantly lower blood pressure on average than the other group did. Which conclusion is most appropriate?
@@ -54,6 +57,7 @@ V Vậy không được nói all people. Loại A và D.
 V Còn C: có cause, và chỉ nói về participants.
 
 ## How far can you generalize?
+N sample lấy từ nhóm nào → suy rộng ra **đúng nhóm đó**
 V Câu cực khó thì có random selection, nhưng bạn phải để ý sample được lấy từ đâu.
 E You can generalize only to the group the sample came from. || Chỉ được suy rộng ra đúng nhóm mà mẫu được lấy từ đó.
 ?sat 2 X

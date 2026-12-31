@@ -50,7 +50,10 @@ M $\dfrac{5}{3} - \dfrac{1}{2} = \dfrac{7}{6}$
 V Chia thì trừ exponent: mười phần sáu trừ ba phần sáu, còn bảy phần sáu.
 
 ## Matching coefficients
+M $(x + a)(x + b) = x^2 + (a + b)x + ab$
+L số hạng tự do: chỉ từ $a \cdot b$
 V Câu cực khó cho một equation có chữ, rồi hỏi một chữ. Đừng expand hết ra, chỉ nhân cái mình cần thôi.
+L hệ số của $x$: từ $a$ và $b$
 E You do not need every term. You need the right term. || Không cần mọi số hạng, chỉ cần đúng số hạng.
 ?sat 2 X
 Q The equation $(2x + p)(x^2 + qx + 5) = 2x^3 + 11x^2 + 22x + 15$ is true for all $x$, where $p$ and $q$ are constants. What is the value of $q$?

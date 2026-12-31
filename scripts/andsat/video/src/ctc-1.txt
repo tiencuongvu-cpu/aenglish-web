@@ -36,6 +36,8 @@ V Đây là kiểu disagree hay gặp nhất: đồng ý với facts, nhưng ngh
 C Thấy Text 2 mở đầu bằng lời **đồng ý**, thì turning point nằm ngay sau chữ **but** hoặc **however**.
 
 ## Now a real one
+L Text 1: vì A nên B, từ mạnh nhất là gì?
+L Text 2: đồng ý ở đâu, rẽ ở đâu?
 V Tới lượt bạn. Đọc question trước để biết ai đang respond với ai.
 ?sat 1 H
 P1 {a:Honeyguide birds lead people to bees' nests and then feed on the wax that is left behind.} {b:Because young honeyguides are raised by other species and never meet their parents, the behavior must be entirely inborn.}
@@ -62,6 +64,9 @@ V Đáp án C là runner-up. Text nói far more often, tức là thường xuyê
 R Attack the strongest word in Text 1. || Nhìn vào từ mạnh nhất trong Text 1: đó thường là chỗ bị phản bác.
 
 ## When they would agree
+N Author 1: **yes** hoặc no
+N Author 2: **yes** hoặc no
+L Chỉ chọn đáp án có hai chữ yes
 V Đôi khi đề hỏi hai author agree ở điểm nào. Lúc đó đáp án đúng thường rất nhẹ nhàng.
 ?sat 2 X
 P1 {a:The fall in the island's seabird numbers began in the decade when rats arrived with trading ships.} {b:Wherever rats have been removed from similar islands, seabirds have returned.} {c:Removing the rats should be the first priority.}

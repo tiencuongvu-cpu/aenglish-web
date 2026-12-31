@@ -1,0 +1,76 @@
+@id inf-2
+@sk INF
+@sec R
+@lv 1600
+@t Cực khó: khi thiếu bằng chứng và khi có hai cách giải thích
+@d Hai kiểu lập luận khó nhất của Inferences và cách loại đáp án á quân.
+
+## Two hard patterns
+V Bài một mình đã đánh số facts rồi. Bài này lên hẳn hai kiểu reasoning khó nhất.
+L **Missing evidence**: không tìm thấy, có phải là không có?
+L **Rival explanation**: còn cách giải thích nào khác không?
+E Not finding something is different from proving that it was never there. || Không tìm thấy khác với chứng minh là chưa từng có.
+V Nhớ câu này nha, vì text đầu tiên chơi đúng trò đó.
+?sat 1 X
+P {a:Stone fishhooks are almost absent from the earliest layers of Arel Cave, and some archaeologists concluded that the cave's first occupants did not fish.} {b:Yet the same layers contain many bones of tuna and other fast, open-water fish, which cannot be caught by hand from the shore,} {c:and nothing in them points to contact with other communities.} {d:Objects of wood or plant fiber, which rot quickly in the cave's damp soil, are missing from these layers as well; stone and bone survive there for thousands of years.} The findings therefore suggest that the cave's first occupants ______
+Q Which choice most logically completes the text?
+- acquired most of their fish by trading with neighboring groups. || Đáp án á quân. Nhưng dữ kiện 3 nói không có dấu hiệu tiếp xúc với cộng đồng khác.
+- depended on fish more heavily than the cave's later occupants did. || Đoạn văn không nói gì về những người ở sau, nên không so sánh được.
++ probably fished with equipment made of materials that did not survive.
+- stopped making stone fishhooks after they learned to use nets. || Không có dấu hiệu nào cho thấy họ từng làm móc câu đá trước đó.
+X Có xương cá ngừ, không thể bắt tay không, không có trao đổi. Vậy họ đánh cá. Không thấy dụng cụ vì gỗ và sợi đã mục.
+K Câu cuối trước chỗ trống nói về đồ gỗ và sợi bị mục. Đáp án phải dùng tới nó.
+
+> hl a r
+V Fact một: không thấy fishhook bằng đá, nên có người kết luận là họ không fish.
+> hl b g
+E But there are tuna bones. Somebody caught those fish. || Nhưng có xương cá ngừ. Ai đó đã bắt số cá ấy.
+V Mà tuna thì không ai đứng trên bờ thò tay xuống bắt được cả.
+> hl c b
+> ch A x
+V Fact ba giết đáp án A: không có contact với ai hết, thì trade với ai?
+> hl d y
+E Now the key. Wood and fiber rot, and stone survives. || Chìa khóa đây: gỗ và sợi thì mục, đá thì còn.
+> ch B D x
+> ch C g
+V Vậy họ có đồ nghề, chỉ là đồ nghề đã mục mất rồi. Đáp án C dùng đủ cả bốn facts.
+R Missing evidence proves nothing if the evidence could not survive. || Thiếu bằng chứng không nói lên điều gì nếu bằng chứng đó vốn không thể còn lại.
+
+## Kill the rival explanation
+V Kiểu thứ hai: đề đưa ra một explanation, rồi cho facts để gạt nó đi.
+L A và B đi cùng nhau
+L Có người nói: do C gây ra cả hai
+L Facts sau đó cho thấy: không phải C
+E When a rival is removed, the claim gets stronger, but it is not proved. || Khi cách giải thích khác bị loại, luận điểm mạnh lên, nhưng chưa được chứng minh.
+?sat 2 X
+P {a:In a study of forty villages, school attendance was higher in villages with a paved road than in villages without one.} {b:Skeptics replied that wealthier villages could simply afford both roads and schooling.} {c:But the roads had been laid by the national government along the shortest route between two ports, with no regard to the villages' wealth,} {d:and attendance in the two groups of villages had been nearly identical before the roads were built.} It is therefore reasonable to conclude that ______
+Q Which choice most logically completes the text?
++ the difference in attendance was probably not caused by differences in wealth that existed before the roads.
+- paving a road will raise school attendance in any village that lacks one. || Đi quá xa: mới có bốn mươi làng trong một nghiên cứu, không phải mọi làng.
+- the government chose to build roads near villages that valued education. || Trái với dữ kiện 3: đường đi theo tuyến ngắn nhất, không xét tới làng.
+- attendance fell in the villages without roads after the roads were built. || Không có dữ kiện nào nói nhóm không có đường bị giảm.
+X Đường được đặt không theo mức giàu, và trước khi có đường hai nhóm ngang nhau. Vậy khó đổ cho sự giàu có sẵn từ trước.
+K Đáp án đúng trả lời thẳng cho những người hoài nghi ở dữ kiện 2, không hứa hẹn thêm.
+
+> hl a b
+> hl b r
+V Skeptics nói: do giàu thôi. Làng giàu thì vừa có road, vừa có tiền cho con đi học.
+> hl c d g
+E Two facts answer them. The route ignored wealth, and the villages started out equal. || Hai dữ kiện trả lời họ: tuyến đường không xét giàu nghèo, và các làng xuất phát ngang nhau.
+> ch C D x
+V Đáp án C cãi lại text. Đáp án D thì tự bịa thêm.
+V Còn A với B. Đáp án B nghe rất hay, rất tích cực, nhưng có chữ any.
+E Any village is far too strong. The study covers forty villages. || Any village là quá mạnh. Nghiên cứu chỉ có bốn mươi làng.
+> ch B x
+> ch A g
+V Đáp án A chỉ nói: probably không phải do giàu. Khiêm tốn vậy thôi, và đúng.
+C Đoạn văn có người **object** thì đáp án đúng thường **trả lời chính người đó**.
+
+## Recap in English
+N **1.** Could the evidence survive?
+E One. Could the missing evidence survive? || Bằng chứng bị thiếu có thể còn lại không?
+N **2.** Which rival does the text remove?
+E Two. Which rival does the text remove? || Đoạn văn loại cách giải thích nào?
+N **3.** Watch for **any**, **all**, **only**.
+E Three. Watch for any, all and only. || Cẩn thận với any, all, only.
+V Khi còn hai đáp án, chọn câu nào hứa ít hơn nhé.

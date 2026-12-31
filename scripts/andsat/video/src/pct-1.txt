@@ -20,7 +20,9 @@ V Một phẩy hai nhân không phẩy tám bằng không phẩy chín sáu. T�
 R Never add percents that have different bases. || Đừng bao giờ cộng trừ các phần trăm khác gốc.
 
 ## Going backward
+M $\text{original} \times \text{multiplier} = \text{final}$
 V Dạng đi ngược: biết final price, tìm original price. Đi xuôi là nhân, vậy đi ngược là chia.
+M $\text{original} = \text{final} \div \text{multiplier}$
 E Forward, you multiply. Backward, you divide. || Đi xuôi thì nhân, đi ngược thì chia.
 ?sat 1 H
 Q The price of a jacket was reduced by 15%, and then an 8% sales tax was added to the reduced price. If the final cost was ¤45.90, what was the original price of the jacket?

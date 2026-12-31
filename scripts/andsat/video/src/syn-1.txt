@@ -57,6 +57,9 @@ E C does both jobs. || C làm được cả hai việc.
 C Đáp án **hay nhất, nhiều thông tin nhất** thường là trap. Chỉ hỏi một câu: **đủ condition chưa?**
 
 ## The hidden condition
+L **and** → hai việc
+L **both** → đủ cả hai đối tượng
+L **unfamiliar** → phải giải thích
 V Câu hard sẽ giấu một condition trong một chữ rất nhỏ.
 ?sat 2 X
 N Glass frogs live in the rainforests of Central and South America.

@@ -20,7 +20,9 @@ E Two point five liters per day. The word per tells you it is the rate. || Hai p
 R Read every number with its unit. || Đọc mọi con số kèm đơn vị của nó.
 
 ## Two values are enough
+M $m = \dfrac{f(b) - f(a)}{b - a}$
 V Chỉ cần hai giá trị bất kỳ là dựng được cả function.
+M $f(0) = f(a) - m \cdot a$
 E First the slope, then the starting value. || Trước là độ dốc, sau là giá trị ban đầu.
 ?sat 1 H
 Q For the linear function $f$, $f(2) = 17$ and $f(8) = -1$. If $f(c) = 0$, what is the value of $c$?

@@ -63,9 +63,11 @@ E D has both halves and the baseline. || D có đủ hai nửa và mốc so sán
 C Claim có chữ **but** hoặc **and**, thì **đếm số nửa**, rồi đòi data cho từng nửa.
 
 ## The exception question
+N pattern: A tăng thì B tăng
+N exception: A tăng mà **B không tăng**
 V Câu cực khó thường dựng lên một pattern, rồi hỏi về exception.
 ?sat 2 X
-P {a:In most of the lakes studied, water clarity and fish numbers rose together between 2005 and 2015.} {b:One lake, however, suggests that clear water alone does not guarantee more fish:} ______
+P Researchers measured four lakes to find out whether clearer water supports larger fish populations. {a:In most of the lakes studied, water clarity and fish numbers rose together between 2005 and 2015.} {b:One lake, however, suggests that clear water alone does not guarantee more fish:} ______
 T Changes from 2005 to 2015
 R Lake | Clarity | Fish numbers
 R Orrin | +40% | +22%

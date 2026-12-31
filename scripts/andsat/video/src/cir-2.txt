@@ -1,0 +1,109 @@
+@id cir-2
+@sk CIR
+@sec M
+@lv 1600
+@t Cực khó: đường tròn giấu bán kính
+@d Đường kính, trục tọa độ và phần diện tích bị cắt: ba cách đề giấu r.
+
+## Where is the radius hiding?
+V Câu circle cực khó gần như luôn giấu radius. Tìm được radius là xong bảy mươi percent.
+L cho **diameter** → tâm là midpoint
+L **tangent to an axis** → bán kính là khoảng cách tới trục
+L cho **central angle** → sector trừ triangle
+E Find the center first. Then find the radius. || Tìm tâm trước, rồi tìm bán kính.
+?sat 1 X
+Q In the xy-plane, a circle has a diameter with endpoints $(-1, 4)$ and $(7, 10)$. The point $(6, k)$ lies on the circle, and $k > 7$. What is the value of $k$?
+- $3$ || Đây là nghiệm còn lại, nhưng đề cho $k > 7$.
+- $4$ || Đây là $k - 7$, chưa phải $k$.
+- $7 + \sqrt{91}$ || Bạn dùng đường kính 10 thay cho bán kính 5.
++ $11$
+X Tâm là trung điểm: $(3, 7)$. Đường kính: $\sqrt{8^2 + 6^2} = 10$, nên $r = 5$.
+X $(6 - 3)^2 + (k - 7)^2 = 25$, nên $(k - 7)^2 = 16$ và $k = 11$ vì $k > 7$.
+K Tâm từ trung điểm, bán kính bằng nửa đường kính.
+
+E The center is the midpoint, three, seven. || Tâm là trung điểm (3, 7).
+M $\left(\dfrac{-1 + 7}{2}, \dfrac{4 + 10}{2}\right) = (3, 7)$
+M $d = \sqrt{8^2 + 6^2} = 10,\quad r = 5$
+V Diameter là mười, nên radius là năm. Ai quên chia đôi sẽ rơi vào đáp án C.
+> ch C x
+M $(6 - 3)^2 + (k - 7)^2 = 25$
+M $(k - 7)^2 = 16$
+V Vậy k trừ bảy bằng bốn, hoặc âm bốn. Đề nói k lớn hơn bảy, nên mình lấy bốn.
+> ch A B x
+> ch D g
+V k bằng mười một. Đừng dừng lại ở số bốn nha.
+C Tính xong, hỏi lại: đề cần **k** hay [[**k − 7**|k trừ bảy]]?
+
+## Tangent to an axis
+G x=-2..12 y=-9..5 h=400 alt=Đường_tròn_tiếp_xúc_trục_hoành
+circ !c b | 5,-3 3
+pt !o r | 5,-3 | (5, −3) | 10,18
+ln r g dash | 5,-3 5,0
+
+V Dạng hai: circle vừa chạm x-axis, tức là tangent to the x-axis.
+> show r
+E The radius goes straight up from the center to the axis. || Bán kính đi thẳng từ tâm lên trục.
+V Vậy radius chính là khoảng cách từ center tới axis. Nhìn y của center là biết.
+?sat 2 X
+Q In the xy-plane, the graph of $x^2 + y^2 - 10x + 6y + c = 0$ is a circle that is tangent to the x-axis. What is the value of $c$?
+- $-25$ || Bạn sai dấu khi chuyển vế: $34 - c = 9$ chứ không phải $34 + c = 9$.
+- $9$ || Đây là $r^2$. Nó cũng là giá trị $c$ khi đường tròn tiếp xúc với trục $y$.
++ $25$
+- $34$ || Với $c = 34$ thì $r = 0$, đồ thị chỉ là một điểm.
+X Hoàn thành bình phương: $(x - 5)^2 + (y + 3)^2 = 34 - c$.
+X Tâm $(5, -3)$ cách trục $x$ là 3, nên $34 - c = 9$ và $c = 25$.
+K Tiếp xúc trục $x$ thì nhìn tung độ của tâm.
+
+V Complete the square trước đã.
+M $(x - 5)^2 + (y + 3)^2 = 25 + 9 - c$
+E The center is five, negative three. So the radius is three. || Tâm là (5, −3), nên bán kính bằng 3.
+M $34 - c = 9$
+> ch A D x
+M $c = 25$
+V Đáp án B là radius bình phương, chưa phải c. Đọc lại xem đề hỏi gì nhé.
+> ch B x
+> ch C g
+R Tangent to the x-axis: the radius is the distance from the center to the axis. || Tiếp xúc trục x: bán kính là khoảng cách từ tâm tới trục.
+
+## The piece between the chord and the arc
+G x=-8..8 y=-8..8 plain h=360 alt=Phần_hình_giữa_dây_và_cung
+circ !c b | 0,0 6
+arc !s y fill | 0,0 6 30 150
+ln !oa k | 0,0 5.196,3
+ln !ob k | 0,0 -5.196,3
+ln !ab r | -5.196,3 5.196,3
+tx !t1 k | 6.2,3.6 | A
+tx !t2 k | -6.2,3.6 | B
+tx !t3 k | 0,-1.3 | O
+
+V Dạng cuối: diện tích phần nằm giữa chord và arc. Không có formula riêng cho nó đâu.
+E Take the sector, and subtract the triangle. || Lấy hình quạt trừ đi tam giác.
+?sat 3 X
+Q A circle has center $O$ and radius $6$. Points $A$ and $B$ lie on the circle, and the measure of angle $AOB$ is $\dfrac{2\pi}{3}$ radians. What is the area of the region between chord $AB$ and minor arc $AB$?
+- $12\pi$ || Đây là diện tích cả hình quạt, chưa trừ tam giác.
++ $12\pi - 9\sqrt{3}$
+- $12\pi - 18\sqrt{3}$ || Quên nhân $\dfrac{1}{2}$ khi tính diện tích tam giác.
+- $4\pi - 9\sqrt{3}$ || $4\pi$ là độ dài cung, không phải diện tích hình quạt.
+X Hình quạt: $\dfrac{1}{2} \cdot 6^2 \cdot \dfrac{2\pi}{3} = 12\pi$.
+X Tam giác $OAB$: đường cao từ $O$ là $6\cos 60^\circ = 3$, đáy $AB = 6\sqrt{3}$, diện tích $9\sqrt{3}$.
+K Hình lạ thì viết thành hiệu của hai hình quen.
+
+M $\dfrac{1}{2} \cdot 6^2 \cdot \dfrac{2\pi}{3} = 12\pi$
+V Sector có diện tích là mười hai pi.
+E Split the triangle into two thirty, sixty, ninety triangles. || Chia tam giác thành hai tam giác 30, 60, 90.
+M $h = 3,\quad AB = 6\sqrt{3}$
+M $\dfrac{1}{2} \cdot 6\sqrt{3} \cdot 3 = 9\sqrt{3}$
+V Height bằng ba, base bằng sáu căn ba, nên triangle là chín căn ba.
+> ch A C D x
+> ch B g
+V Lấy mười hai pi trừ chín căn ba. Đáp án D gài bạn bằng độ dài arc thay cho diện tích.
+R A strange shape is two familiar shapes, subtracted. || Hình lạ là hiệu của hai hình quen.
+
+## Recap in English
+N **1.** Center first, then radius.
+E One. Find the center first, then the radius. || Tâm trước, bán kính sau.
+N **2.** Tangent to an axis: measure straight to it.
+E Two. For a tangent axis, measure straight to it. || Tiếp xúc trục thì đo thẳng tới trục.
+N **3.** Sector minus triangle.
+E Three. Sector minus triangle. || Hình quạt trừ tam giác.
+V Mỗi câu nên vẽ một hình nhỏ ra giấy nháp. Mười giây thôi mà đỡ sai nhiều lắm.

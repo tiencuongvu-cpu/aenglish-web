@@ -57,7 +57,10 @@ V Đáp án A đảo ngược condition: chọn từ grade mười hai rồi m�
 E Bus, then grade twelve, is not the same as grade twelve, then bus. || Đảo điều kiện là đổi mẫu số.
 
 ## No table? Make one
+L Bước 1: chia 100 người thành các nhóm
+L Bước 2: tính số người ở từng ô
 V Câu cực khó chỉ cho percent, không cho table. Vậy mình tự lập table với một trăm người.
+L Bước 3: tìm nhóm được chọn
 E Imagine one hundred people. || Hãy tưởng tượng có 100 người.
 ?sat 2 X
 Q In a cycling club, 70% of the members are adults and the rest are teenagers. Of the adults, 20% own a racing bike, and of the teenagers, 40% own a racing bike. If a member who owns a racing bike is selected at random, what is the probability that the member is an adult?

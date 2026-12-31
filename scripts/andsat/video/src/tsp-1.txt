@@ -26,7 +26,9 @@ R Label each sentence with a verb. || Gắn cho mỗi câu một động từ: n
 - Chứng minh octopus là loài sống bầy đàn || Quá mạnh. Một bãi vỏ sò chưa chứng minh được điều đó.
 
 ## The function question
+N câu trước → **câu gạch chân** → câu sau
 V Gặp câu hỏi function của underlined sentence, bí quyết là đọc câu ngay trước và câu ngay sau.
+L explain, illustrate, challenge, limit: động từ hay gặp trong đáp án
 E Read one sentence before and one sentence after. || Đọc một câu trước và một câu sau.
 V Rồi tự hỏi: nếu delete câu này đi, cái text mất gì?
 ?sat 1 H
@@ -53,7 +55,10 @@ V Đáp án D mô tả đúng một câu trong text, nhưng mà là câu một. 
 C Hỏi function thì **thử delete câu đó đi**, xem cái text mất gì.
 
 ## The half-right answer
+N It presents X, **then** it does Y.
+L nửa đầu: đúng hay sai?
 V Hỏi về overall structure thì đáp án thường dài và có hai nửa. Trap là một nửa đúng, một nửa sai.
+L nửa sau: đúng hay sai?
 E Check each half on its own. || Kiểm tra riêng từng nửa.
 ?sat 2 X
 P {a:In 1911 the painter Ilse Brandt destroyed nearly all of her canvases, an act biographers have long blamed on despair over poor sales.} {b:Her account books, recently made public, show that sales that year were the best of her career.} {c:They also record large purchases of linen and pigment within a week of the fire.} {d:Brandt, it seems, was not giving up on painting; she may have been clearing room to start again.}

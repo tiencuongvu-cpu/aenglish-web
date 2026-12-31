@@ -1,0 +1,95 @@
+@id nlf-2
+@sk NLF
+@sec M
+@lv 1600
+@t Cực khó: dựng lại hàm số từ vài manh mối
+@d Từ hai nghiệm, một phần trăm hoặc một điểm, tìm lại cả hàm số.
+
+## Choose the right form
+V Câu function cực khó hiếm khi cho sẵn formula. Đề cho vài clue, còn bạn phải tự dựng function.
+N biết **zeros** → $f(x) = a(x - p)(x - q)$
+N biết **vertex** → $f(x) = a(x - h)^2 + k$
+E Let the clues choose the form. || Để manh mối chọn dạng cho bạn.
+V Có zeros thì viết factored form. Có vertex thì viết vertex form. Còn chữ a thì tìm sau cùng.
+?sat 1 X
+Q The quadratic function $f$ has zeros $-3$ and $9$, and its maximum value is $18$. What is the value of $f(5)$?
+- $32$ || Bạn lấy $a = -1$. Giá trị $a$ phải tính từ giá trị lớn nhất.
+- $-16$ || Sai dấu của $a$. Hàm có giá trị lớn nhất thì $a$ âm.
++ $16$
+- $18$ || Đây là giá trị lớn nhất, đạt tại $x = 3$, không phải tại $x = 5$.
+X Đỉnh nằm giữa hai nghiệm: $x = \dfrac{-3 + 9}{2} = 3$.
+X $f(3) = a(6)(-6) = -36a = 18$, nên $a = -\dfrac{1}{2}$.
+X $f(5) = -\dfrac{1}{2}(8)(-4) = 16$.
+K Hai nghiệm cho hoành độ đỉnh, giá trị lớn nhất cho $a$.
+
+M $f(x) = a(x + 3)(x - 9)$
+V Zeros là âm ba và chín, nên mình viết factored form. Còn thiếu mỗi a.
+E The vertex is halfway between the zeros, at x equals three. || Đỉnh nằm chính giữa hai nghiệm, tại x bằng 3.
+M $f(3) = a(6)(-6) = 18$
+M $a = -\dfrac{1}{2}$
+V Maximum bằng mười tám, vậy âm ba mươi sáu a bằng mười tám, a bằng âm một phần hai.
+> ch A B x
+M $f(5) = -\dfrac{1}{2}(8)(-4) = 16$
+> ch D x
+> ch C g
+V Thay năm vào, được mười sáu. Nhỏ hơn mười tám một chút, hợp lý, vì năm nằm gần vertex.
+R A maximum means a is negative. || Có giá trị lớn nhất nghĩa là a âm.
+
+## Change the time unit
+M $P(t) = 12000\,(0.64)^{t/4}$
+V Dạng hai: exponential, mà đề hỏi percent change trong một khoảng thời gian khác.
+E Every four years, multiply by zero point six four. || Cứ 4 năm thì nhân với 0,64.
+?sat 2 X
+Q The function $P(t) = 12000(0.64)^{\frac{t}{4}}$ models the population of a town $t$ years after 2010. According to the model, by what percent does the population decrease every 2 years?
+- $18\%$ || Bạn chia đôi 36%. Phần trăm của hàm mũ không chia đều theo thời gian.
++ $20\%$
+- $36\%$ || Đây là mức giảm sau 4 năm.
+- $80\%$ || Đây là phần còn lại sau 2 năm, không phải phần giảm.
+X Sau 2 năm, số mũ tăng thêm $\dfrac{2}{4} = \dfrac{1}{2}$.
+X Hệ số nhân: $(0.64)^{1/2} = 0.8$, tức là còn 80%, giảm 20%.
+K Tìm hệ số nhân của khoảng thời gian mới, rồi mới đổi ra phần trăm.
+D Tính $P(2) \div P(0)$.
+
+V Bốn năm giảm ba mươi sáu percent. Vậy hai năm giảm mười tám? Không nha, trap đó.
+> ch A x
+E Half the time means the square root of the factor, not half of the percent. || Một nửa thời gian nghĩa là căn bậc hai của hệ số, không phải một nửa phần trăm.
+M $(0.64)^{2/4} = \sqrt{0.64} = 0.8$
+V Nhân với không phẩy tám, tức là còn lại tám mươi percent.
+> ch C D x
+> ch B g
+V Còn tám mươi, vậy giảm hai mươi. Đề hỏi decrease chứ không hỏi phần còn lại.
+C Đổi khoảng thời gian thì đổi **factor** trước, rồi mới tính percent.
+
+## Follow the shift
+V Dạng cuối trộn exponential với translation, tức là dịch chuyển graph.
+E Read g of zero as f of three. || Đọc g(0) thành f(3).
+M $g(x) = f(x + 3) \;\Rightarrow\; g(0) = f(3)$
+?sat 3 X
+Q The function $f$ is defined by $f(x) = 5b^x$, where $b$ is a positive constant. The function $g$ is defined by $g(x) = f(x + 3)$, and the graph of $y = g(x)$ in the xy-plane has a y-intercept of $(0, 40)$. What is the value of $f(5)$?
++ $160$
+- $80$ || Đây là $f(4)$.
+- $320$ || Đây là $f(6)$.
+- $1280$ || Đây là $g(5)$, tức là $f(8)$. Đề hỏi $f(5)$.
+X $g(0) = f(3) = 5b^3 = 40$, nên $b^3 = 8$ và $b = 2$.
+X $f(5) = 5 \cdot 2^5 = 160$.
+K Dịch mọi thông tin về $g$ thành thông tin về $f$ trước.
+
+M $5b^3 = 40$
+V Y-intercept của g là bốn mươi, nên f của ba bằng bốn mươi.
+M $b^3 = 8 \;\Rightarrow\; b = 2$
+V Chia năm, b mũ ba bằng tám, vậy b bằng hai.
+M $f(5) = 5 \cdot 2^5 = 160$
+E Now go back to f, not g. || Giờ quay lại f, không phải g.
+> ch B C D x
+> ch A g
+V Đáp án D là g của năm. Bạn nào tính đúng hết mà đọc vội sẽ mất điểm ở đây.
+R Translate everything about g into f first. || Đổi mọi thông tin về g sang f trước.
+
+## Recap in English
+N **1.** Let the clues choose the form.
+E One. Let the clues choose the form. || Để manh mối chọn dạng.
+N **2.** Change the factor, not the percent.
+E Two. Change the factor, not the percent. || Đổi hệ số nhân, đừng chia phần trăm.
+N **3.** Translate $g$ into $f$.
+E Three. Translate g into f. || Đổi g về f.
+V Trước khi chọn, đọc lại xem đề hỏi f hay g nhé.

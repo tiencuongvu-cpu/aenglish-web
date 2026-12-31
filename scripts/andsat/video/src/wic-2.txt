@@ -1,0 +1,96 @@
+@id wic-2
+@sk WIC
+@sec R
+@lv 1600
+@t Cực khó: bốn từ đều quen, chỉ một từ khít
+@d Ba câu cần từ chính xác tuyệt đối: đọc phần giải thích sau dấu hai chấm, sau although và sau but.
+
+## Fit every clue
+V Câu Words in Context cực khó không dùng từ lạ. Nó dùng bốn từ bạn đều biết, mà chỉ một từ khớp hết clue.
+E The right word must fit every clue, not just the nearest one. || Từ đúng phải khớp mọi manh mối, không chỉ manh mối gần nhất.
+L clue 1: chiều nghĩa
+L clue 2: phần giải thích sau **:** hoặc **although**
+V Mỗi câu sau đây có hai clue. Bạn gạch cả hai trước khi nhìn đáp án nhé.
+?sat 1 H
+P {a:Though the two striped desert foxes are often mistaken for each other,} their resemblance is ______ {b:genetic tests place them in branches of the family that separated ten million years ago, and each developed its stripes on its own.}
+Q Which choice completes the text with the most logical and precise word or phrase?
+- negligible: || Trái với manh mối 1: hai loài hay bị nhầm, nên giống nhau rất nhiều.
++ superficial:
+- inherited: || Trái với manh mối 2: mỗi loài tự có sọc riêng, không thừa hưởng chung.
+- deliberate: || Loài vật không cố ý trông giống nhau, và đoạn văn không nói gì tới ý định.
+X Nhìn rất giống (manh mối 1) nhưng không cùng nguồn gốc (manh mối 2): giống ở bề ngoài, tức là superficial.
+K Đọc hết phần sau dấu hai chấm rồi mới điền.
+
+> hl a y
+V Clue một: người ta hay nhầm hai loài với nhau. Vậy là giống lắm.
+> ch A x
+E Negligible means too small to matter. That fights the first clue. || Negligible nghĩa là nhỏ không đáng kể, trái với manh mối đầu.
+> hl b g
+V Clue hai: mỗi loài tự có stripes riêng, không liên quan gì tới nhau.
+> ch C D x
+E Alike on the surface, different underneath. Superficial. || Giống ở bề mặt, khác ở bên trong: superficial.
+> ch B g
+C Dấu hai chấm sau chỗ trống nghĩa là: **phần sau giải thích chính từ đó**.
+
+## Silent, unsure, or wrong?
+T Ba từ hay nhầm
+Word | Nghĩa
+reticent | biết mà ít nói
+ambivalent | vừa thích vừa không
+mistaken | nói sai
+
+V Ba từ này học sinh hay trộn vào nhau. Câu tiếp theo sẽ bắt bạn tách chúng ra.
+E Reticent means unwilling to say much. || Reticent nghĩa là không muốn nói nhiều.
+?sat 2 X
+P For a book of nine hundred pages, Senator Ilse Brandt's memoir is strangely ______ about the failed Baltic treaty. {a:It mentions the negotiations once, in a footnote,} {b:although her letters show that she led them for two years and knew every detail.}
+Q Which choice completes the text with the most logical and precise word or phrase?
+- candid || Ngược chiều: candid là nói thẳng, nói hết.
+- ambivalent || Không có dấu hiệu nào cho thấy bà vừa ủng hộ vừa phản đối. Manh mối nói về việc nói ít.
+- mistaken || Đoạn văn không nói bà viết sai, chỉ nói bà viết rất ít.
++ reticent
+X Chín trăm trang mà chỉ một chú thích, dù biết rõ mọi chi tiết: biết mà không nói, tức là reticent.
+K Hỏi: đoạn văn cho bằng chứng về việc nói ít, nói sai, hay phân vân?
+
+> hl a y
+V Cả một cuốn sách dày như vậy mà nhắc đúng một lần, lại còn ở footnote.
+> ch A x
+> hl b g
+V Mà bà ấy biết hết đấy chứ, chính bà dẫn dắt cơ mà.
+E She knew, and she said almost nothing. || Bà ấy biết, và gần như không nói gì.
+V Ambivalent là trap đẹp nhất. Nhưng text đâu có nói bà thấy phân vân.
+> ch B C x
+> ch D g
+R Choose the word the text proves, not the word you can imagine. || Chọn từ mà đoạn văn chứng minh, không chọn từ bạn tưởng tượng ra.
+
+## Keep it, but limit it
+V Câu cuối dùng một verb mà nghĩa thứ hai mới là nghĩa hay thi.
+E Look for did not, and then but. || Tìm did not, rồi tìm but.
+N did **not** abandon ... **but** she did ______ it
+?sat 3 X
+P In the later editions of her history, Ama Osei {a:did not abandon her claim that the canal caused the town's growth,} but she did ______ it, {b:adding that the canal mattered only in the decades when the river was too low for ships.}
+Q Which choice completes the text with the most logical and precise word or phrase?
++ qualify
+- retract || Retract là rút lại, trái với "did not abandon".
+- reiterate || Reiterate là nhắc lại y nguyên, nhưng bà đã thêm một giới hạn.
+- substantiate || Substantiate là đưa thêm bằng chứng. Ở đây bà thu hẹp luận điểm, không chứng minh thêm.
+X Bà giữ luận điểm nhưng thêm điều kiện "chỉ trong những thập niên". Qualify nghĩa là giới hạn một phát biểu.
+K Chữ only cho biết luận điểm bị thu hẹp lại.
+
+> hl a y
+V Bà ấy không bỏ claim, nên retract bị loại.
+> ch B x
+> hl b g
+E Only in some decades. The claim is smaller now. || Chỉ trong vài thập niên. Luận điểm đã hẹp lại.
+> ch C D x
+V Giữ lại, nhưng thêm condition cho nó. Trong academic English, đó là qualify.
+> ch A g
+R To qualify a claim is to limit it. || Qualify một luận điểm là giới hạn nó.
+
+## Recap in English
+N **1.** Underline two clues.
+E One. Underline two clues. || Gạch chân hai manh mối.
+N **2.** Kill a word with one clue.
+E Two. One clue is enough to kill a word. || Một manh mối đủ để loại một từ.
+N **3.** Learn verbs that change a claim.
+E Three. Learn the verbs that change a claim. || Học các động từ làm thay đổi một luận điểm.
+V Ghi bốn verb này vào sổ nhé: qualify, retract, reiterate, substantiate. Rất hay gặp.

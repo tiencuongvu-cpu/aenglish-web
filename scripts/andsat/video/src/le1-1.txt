@@ -57,7 +57,9 @@ M $-5(7) = -35 \ne -20$
 V Check lại: âm ba mươi lăm khác âm hai mươi. Vậy đúng là no solution.
 
 ## Solve for what they ask
+M $3(\,x + 2\,) + 5(\,x + 2\,) = 40$
 V Trick thứ hai của câu hard: đề hỏi một expression, chứ không hỏi x.
+M $8(\,x + 2\,) = 40 \;\Rightarrow\; x + 2 = 5$
 E See the repeated block, and treat it as one thing. || Thấy một cụm lặp lại thì coi nó là một khối.
 ?sat 2 X
 Q If $6(4x - 5) + 8 = 2(4x - 5) + 40$, what is the value of $12x - 15$?

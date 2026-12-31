@@ -29,7 +29,7 @@ V Loại hai là opposite direction: but, although, rather than, far from. Ý sa
 E Find the signal word, then decide: same direction or opposite direction? || Tìm từ tín hiệu, rồi quyết định: cùng chiều hay ngược chiều?
 V Câu hard sẽ đặt hai cái signal ngược chiều sát nhau. Thử một câu nhé.
 ?sat 1 H
-P The committee's report is {a:hardly the sweeping condemnation} that newspapers {b:claimed} it to be. {c:Its criticisms are few, and nearly every one is followed by an acknowledgment of what the agency did well.} The tone, on the whole, is ______
+P Last spring a state committee published its review of the water agency. The committee's report is {a:hardly the sweeping condemnation} that newspapers {b:claimed} it to be. {c:Its criticisms are few, and nearly every one is followed by an acknowledgment of what the agency did well.} The tone, on the whole, is ______
 - scathing. || Scathing là chê gay gắt, chính là điều mà báo chí nói sai.
 - indifferent. || Báo cáo có khen có chê, tức là có quan tâm, không hề thờ ơ.
 + measured.
@@ -61,6 +61,9 @@ E A novel solution is a new one. For want of rain means because there was no rai
 R Learn the second meaning inside a sentence. || Học nghĩa thứ hai trong một câu, đừng học rời.
 
 ## Strength matters
+N Cùng chiều, khác độ mạnh:
+L question → doubt → **reject**
+L admire → praise → **worship**
 V Bước cuối là cân cái strength. Hai đáp án có thể cùng direction, nhưng một cái mạnh quá mức.
 ?sat 2 X
 P Because the only surviving copies of the poem were made two centuries after it was composed, {a:and because the copyists are known to have altered other works}, scholars treat the wording of the text as {b:______: they cite it, but seldom without a warning.}

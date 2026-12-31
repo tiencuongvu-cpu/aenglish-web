@@ -1,0 +1,71 @@
+@id cot-2
+@sk COT
+@sec R
+@lv 1600
+@t Cực khó: tách hai nguyên nhân dính vào nhau
+@d Tìm bằng chứng mà chỉ một trong hai giả thuyết giải thích được.
+
+## Two causes at the same time
+V Câu evidence cực khó luôn có hai cause đi chung với nhau. Ngoài phố thì vừa ồn, vừa đông người.
+N noise ↑ và people ↑ cùng lúc → **không biết do cái nào**
+E To choose between two causes, find a place where they separate. || Muốn chọn giữa hai nguyên nhân, tìm nơi chúng tách nhau ra.
+N noise ↓ nhưng people ↑ → **giờ mới biết**
+V Bạn cần một tình huống có cái này mà không có cái kia. Đó chính là đáp án.
+?sat 1 X
+P Males of a small songbird sing from much higher perches in cities than in forests. {a:Biologist Tomas Reyes claims that city males move up because the noise of traffic, which is loudest near the ground, drowns out songs sung from low perches,} {b:and not because the birds are avoiding people on the ground.}
+Q Which finding, if true, would most directly support Reyes's claim?
+- City males that sing from high perches attract more mates than city males that sing from low perches. || Có lợi cho chim, nhưng không cho biết chúng lên cao vì ồn hay vì người.
+- Males in large city parks sing from higher perches than males in forests far from any road. || Chỉ nhắc lại hiện tượng đã biết. Công viên vừa ồn hơn vừa đông hơn rừng.
+- The loudest hours of traffic in the city are also the hours when its sidewalks are most crowded. || Hai nguyên nhân dính vào nhau, nên càng khó phân biệt.
++ On holidays, when sidewalks are crowded but roads are nearly empty, city males sing from perches as low as those used in forests.
+X Ngày lễ: đông người nhưng không ồn. Chim xuống thấp. Vậy chúng lên cao vì tiếng ồn, không phải vì người.
+K Tìm đáp án có một nguyên nhân thay đổi, nguyên nhân kia giữ nguyên.
+
+> hl a g
+> hl b r
+V Claim có hai nửa: vì noise, và không phải vì people. Đáp án phải chạm cả hai.
+E Choice B only repeats the observation. || Đáp án B chỉ nhắc lại hiện tượng.
+> ch A B x
+V Đáp án C mới hiểm. Nó nhắc cả traffic lẫn đám đông, nhưng hai thứ lại tăng cùng lúc, nên chẳng giúp gì.
+> ch C x
+E On holidays, the people stay and the noise disappears. || Ngày lễ, người vẫn đông nhưng tiếng ồn biến mất.
+V Người vẫn đông mà chim hạ xuống thấp. Vậy people không phải là lý do rồi.
+> ch D g
+R Good evidence separates the two causes. || Bằng chứng tốt tách được hai nguyên nhân.
+
+## Weaken the reason, not the fact
+V Giờ làm ngược lại: weaken một claim. Rất nhiều bạn đi weaken nhầm chỗ.
+N **Fact**: họ đã đổi sang smalt
+N **Reason**: vì ultramarine lên giá
+E Do not attack the fact. Attack the word because. || Đừng tấn công sự kiện. Hãy tấn công chữ because.
+?sat 2 X
+P Painters in the port of Delmare used ultramarine, an expensive blue pigment, until about 1650, {a:when nearly all of them changed to smalt, a cheaper blue made from glass.} {b:A historian argues that they changed because the price of ultramarine rose sharply at that time.}
+Q Which finding, if true, would most seriously weaken the historian's argument?
+- Records show that ultramarine cost twice as much in Delmare in 1655 as it had in 1645. || Cái này ủng hộ luận điểm: giá đúng là có tăng.
++ Delmare painters whose patrons supplied them with ultramarine free of charge changed to smalt at the same time as the others.
+- Paintings made with smalt lose their color faster than paintings made with ultramarine. || Nhược điểm của smalt không cho biết vì sao họ đổi.
+- A few Delmare painters had tried mixing smalt with ultramarine before 1650. || Vài người thử trước đó không phủ nhận được lý do giá tăng.
+X Những họa sĩ không phải trả tiền vẫn đổi cùng lúc. Với họ giá không quan trọng, nên phải có lý do khác.
+K Tìm nhóm người mà nguyên nhân không tác động tới. Nếu họ vẫn làm y như vậy thì nguyên nhân sai.
+
+> hl a b
+> hl b y
+V Historian nói: vì giá tăng. Vậy hỏi: ai là người không quan tâm tới giá?
+E Find people who never felt the cause. || Tìm những người không hề chịu tác động của nguyên nhân.
+> ch A x
+V Đáp án A là support, ngược chiều. Đọc vội là chọn nhầm ngay.
+> ch C D x
+V Đáp án C nói smalt dở hơn. Nghe lạ thật đấy, nhưng nó không trả lời câu hỏi vì sao.
+E Choice B. They paid nothing, and they still changed. || Đáp án B: họ không trả đồng nào mà vẫn đổi.
+> ch B g
+V Không tốn tiền mà vẫn đổi, thì price đâu còn là lý do nữa.
+R If the effect appears without the cause, the reason is in trouble. || Có kết quả mà không có nguyên nhân thì lý do đó lung lay.
+
+## Recap in English
+N **1.** Name both causes.
+E One. Name both causes. || Gọi tên cả hai nguyên nhân.
+N **2.** Find where they separate.
+E Two. Find the place where they separate. || Tìm chỗ chúng tách nhau.
+N **3.** Attack the reason, not the fact.
+E Three. Attack the reason, not the fact. || Tấn công lý do, không tấn công sự kiện.
+V Mỗi đáp án, hỏi đúng một câu: nó giúp mình phân biệt hai cause không?

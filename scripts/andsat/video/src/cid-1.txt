@@ -52,7 +52,9 @@ V C copy nguyên fourteen colors và six animals. Right words, wrong idea.
 V D thì too broad. Một ngôi làng không đại diện cho cả đế chế Inca được.
 
 ## The detail question
+L **main idea** → bao cả đoạn
 V Detail question thì ngược lại. Đừng summarize, mà đi tìm đúng một câu.
+L **According to the text** → đúng một dòng
 E According to the text means put your finger on the line. || According to the text nghĩa là phải chỉ được tay vào đúng dòng.
 ?sat 2 X
 P {a:In 1889 the engineer Mira Holloway proposed heating the town's library with water from a hot spring two miles away.} {b:The council admired the plan but doubted that the water would stay warm over such a distance.} {c:Holloway did not argue; she buried a hundred yards of pipe packed in sawdust and invited the council to feel the water at both ends.} {d:The library was warm by the following winter.}

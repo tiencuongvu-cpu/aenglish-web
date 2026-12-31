@@ -1,0 +1,88 @@
+@id eqv-2
+@sk EQV
+@sec M
+@lv 1600
+@t Cực khó: biến đổi mà không cần tìm x
+@d Hằng đẳng thức, định lý nhân tử và phép chia đa thức trong vài dòng.
+
+## Never solve for x and y
+M $(x + y)^2 = (x - y)^2 + 4xy$
+V Đề cho x trừ y, cho x nhân y, rồi hỏi x cộng y. Đừng đi tìm từng số nha.
+E Use an identity, and stay with the whole expression. || Dùng hằng đẳng thức, giữ nguyên cả biểu thức.
+?sat 1 H
+Q If $x - y = 5$ and $xy = 14$, what is the value of $(x + y)^2$?
+- $25$ || Đây là $(x - y)^2$.
+- $53$ || Đây là $x^2 + y^2$. Bạn còn thiếu $2xy$.
+- $39$ || Bạn chỉ cộng $xy$ một lần, trong khi cần $4xy$.
++ $81$
+X $(x + y)^2 = (x - y)^2 + 4xy = 25 + 56 = 81$.
+K Từ $(x-y)^2$ sang $(x+y)^2$, số hạng giữa đi từ $-2xy$ tới $+2xy$, chênh nhau $4xy$.
+
+M $(x - y)^2 = x^2 - 2xy + y^2$
+M $(x + y)^2 = x^2 + 2xy + y^2$
+V So hai dòng này đi. Chỉ khác nhau ở middle term: từ âm hai [[xy|ích i]] lên dương hai [[xy|ích i]].
+E The difference is four x y. || Chênh lệch là 4xy.
+> ch A B C x
+M $25 + 4(14) = 81$
+> ch D g
+V Hai mươi lăm cộng năm mươi sáu, bằng tám mươi mốt.
+R When you see a sum and a product, think of an identity. || Thấy tổng và tích thì nghĩ tới hằng đẳng thức.
+
+## A factor gives you a zero
+V Dạng hai: đề cho biết một factor của polynomial, rồi hỏi constant.
+E If x minus two is a factor, then two is a zero. || Nếu x − 2 là nhân tử thì 2 là nghiệm.
+M $(x - 2) \text{ is a factor} \;\Rightarrow\; p(2) = 0$
+?sat 2 X
+Q The function $p$ is defined by $p(x) = 2x^3 - 5x^2 + kx + 6$, where $k$ is a constant. If $x - 2$ is a factor of $p(x)$, what is the value of $k$?
++ $-1$
+- $1$ || Sai dấu ở bước cuối: $2k = -2$.
+- $2$ || Bạn bỏ quên số hạng $+6$.
+- $-15$ || Bạn thay $x = -2$. Nhân tử $x - 2$ cho nghiệm $x = 2$.
+X $p(2) = 16 - 20 + 2k + 6 = 2 + 2k = 0$, nên $k = -1$.
+K Không cần chia đa thức. Chỉ cần thay nghiệm vào.
+D Vẽ $p(x)$ với thanh trượt $k$, kéo tới khi đồ thị đi qua $(2, 0)$.
+
+V Factor là x trừ hai, thì zero là dương hai. Đừng thay âm hai vào nhé.
+> ch D x
+M $p(2) = 16 - 20 + 2k + 6 = 0$
+M $2k + 2 = 0$
+V Hai k cộng hai bằng không, vậy k bằng âm một.
+> ch B C x
+> ch A g
+E No long division. Just one substitution. || Không cần chia đa thức. Chỉ một phép thay số.
+
+## Make the top look like the bottom
+M $\dfrac{6x + 5}{2x - 1}$
+V Dạng cuối nhìn đáng sợ hơn thực tế. Mục tiêu là làm numerator, tức là tử số, giống denominator.
+E Six x is three times two x. || 6x bằng 3 lần 2x.
+?sat 3 X
+Q The expression $\dfrac{6x + 5}{2x - 1}$ is equivalent to $a + \dfrac{b}{2x - 1}$, where $a$ and $b$ are constants. What is the value of $a + b$?
+- $5$ || Bạn tính $b = 5 - 3 = 2$. Phải cộng bù 3, không phải trừ.
++ $11$
+- $8$ || Đây chỉ là $b$.
+- $24$ || Đây là $ab$.
+X $6x + 5 = 3(2x - 1) + 8$, nên biểu thức bằng $3 + \dfrac{8}{2x - 1}$.
+X $a + b = 3 + 8 = 11$.
+K Viết tử số thành một số lần mẫu số, cộng phần dư.
+D Thay $x = 1$: vế trái bằng 11, vế phải là $a + b$. Ra ngay đáp án.
+
+M $6x + 5 = 3(2x - 1) + 8$
+V Ba lần mẫu số cho ra sáu x trừ ba. Mình cần cộng năm, nên phải bù thêm tám.
+> ch A x
+M $= 3 + \dfrac{8}{2x - 1}$
+V a bằng ba, b bằng tám, tổng là mười một.
+> ch C D x
+> ch B g
+E Here is a faster way. Let x equal one. || Có cách nhanh hơn: cho x bằng 1.
+M $x = 1:\ \dfrac{6 + 5}{2 - 1} = 11 = a + b$
+V Khi x bằng một, denominator bằng một, nên right side chính là a cộng b. Mười một, năm giây.
+C Đề hỏi [[**a + b**|a cộng b]] thì tìm giá trị x làm biểu thức biến thành đúng [[**a + b**|a cộng b]].
+
+## Recap in English
+N **1.** Sum and product: use an identity.
+E One. For a sum and a product, use an identity. || Tổng và tích thì dùng hằng đẳng thức.
+N **2.** A factor gives you a zero.
+E Two. A factor gives you a zero. || Nhân tử cho bạn nghiệm.
+N **3.** Choose a smart value for $x$.
+E Three. Choose a smart value for x. || Chọn x khéo.
+V Đừng expand theo thói quen. Dừng ba giây nhìn xem đề đang cần cái gì.

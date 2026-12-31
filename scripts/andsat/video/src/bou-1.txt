@@ -41,7 +41,7 @@ V Quay lại cái telescope. Vế sau trả lời câu hỏi vì sao không có 
 
 V Tới lượt bạn. Che cái punctuation đi, rồi check từng side trước khi chọn.
 ?sat 1 H
-P {a:Early maps of the region show a lake where none exists} ______ {b:the surveyors}, {c:modern geographers now believe}, {d:had mistaken a salt flat for open water.}
+P Cartographers in the 1800s often drew what they saw from a distance, and errors could survive for decades. {a:Early maps of the region show a lake where none exists} ______ {b:the surveyors}, {c:modern geographers now believe}, {d:had mistaken a salt flat for open water.}
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
 - today, || Hai vế đều là câu hoàn chỉnh, nên một dấu phẩy tạo ra comma splice.
 + today;
@@ -71,7 +71,7 @@ V Cứ nghĩ tới dấu ngoặc đơn. Đã open thì phải close, và close b
 R Open and close an interruption with the same mark. || Mở phần chen bằng dấu nào thì đóng bằng đúng dấu đó: phẩy với phẩy, gạch ngang với gạch ngang.
 V Câu hard sẽ giấu cái opening mark ở rất xa, rồi rải thêm vài comma ở giữa cho bạn rối.
 ?sat 2 X
-P The ceramicist Lucie Adeyemi{a:—}{b:whose studio, a converted boathouse, sits on the edge of a tidal} ______ {c:her glazes from seaweed ash.}
+P Many potters buy commercial glazes, which give the same color every time. The ceramicist Lucie Adeyemi{a:—}{b:whose studio, a converted boathouse, sits on the edge of a tidal} ______ {c:her glazes from seaweed ash.}
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
 - river, makes || Phần chen mở bằng gạch ngang thì không thể đóng bằng dấu phẩy.
 - river makes || Phần chen đã mở mà không đóng, nên chủ ngữ bị tách khỏi động từ makes.
@@ -102,7 +102,7 @@ E In the first pattern, the second sentence brings the contrast. || Kiểu thứ
 V Pattern thứ hai: câu trước contrast với một ý nằm trước nó nữa. Câu sau chỉ explain thêm.
 R Put "however" in the sentence that brings the contrast. || However nằm trong câu mang ý trái ngược.
 ?sat 3 X
-P {a:Critics expected the reissued novel to sell poorly, given its length and its unfashionable} ______ {b:it went through nine printings in a single year.}
+P First published in 1911, Harold Penn's long sea novel was out of print for sixty years. {a:Critics expected the reissued novel to sell poorly, given its length and its unfashionable} ______ {b:it went through nine printings in a single year.}
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
 - subject, however; || However bị nhốt vào câu đầu, trong khi câu đầu không trái ngược với điều gì trước nó. Ý trái ngược nằm ở câu sau.
 - subject, however, || Hai câu độc lập chỉ được nối bằng dấu phẩy: comma splice.

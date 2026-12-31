@@ -48,7 +48,9 @@ V Hai trăm bốn mươi tám là số người trong sample, không phải củ
 V Chỉ có bảy nghìn hai trăm nằm trong khoảng đó.
 
 ## Bigger is not always better
+N random + lớn → margin of error nhỏ
 E A larger random sample gives a smaller margin of error. || Mẫu ngẫu nhiên lớn hơn thì biên sai số nhỏ hơn.
+N không random + lớn → **vẫn lệch**
 V Nhưng chỉ khi sample là random. Sample lớn mà bias thì vẫn bias.
 E If the sample is not random, size cannot save it. || Mẫu không ngẫu nhiên thì lớn đến mấy cũng không cứu được.
 ?sat 2 X

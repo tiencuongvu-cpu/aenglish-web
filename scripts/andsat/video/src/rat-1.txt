@@ -54,7 +54,9 @@ M $20 \times 27 = 540$
 V Nhân với hai mươi bảy, được năm trăm bốn mươi đô.
 
 ## Net rate
+N liters per **minute** ≠ liters per **hour**
 V Câu cực khó trộn hai rate có unit khác nhau. Việc đầu tiên là đưa về cùng unit.
+M $\text{net rate} = \text{rate in} - \text{rate out}$
 E Same units first. Then add or subtract the rates. || Cùng đơn vị trước, rồi mới cộng trừ tốc độ.
 ?sat 2 X
 Q A 450-liter tank contains 90 liters of water. A pump adds water at a rate of 12 liters per minute while a drain removes water at a rate of 540 liters per hour. How many hours will it take to fill the tank?

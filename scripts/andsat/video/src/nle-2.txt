@@ -1,0 +1,94 @@
+@id nle-2
+@sk NLE
+@sec M
+@lv 1600
+@t Cực khó: phương trình có tham số
+@d Ba câu có chữ k và b mà bạn không cần giải ra nghiệm.
+
+## Work backward from the solutions
+V Bài này toàn câu cực khó. Mấy câu này không cho equation đầy đủ, mà giấu một constant bên trong.
+E Do not hunt for the constant. Describe the solutions first. || Đừng lao vào tìm hằng số. Hãy tả hai nghiệm trước.
+M $x_1 + x_2 = -\dfrac{b}{a} \qquad x_1 x_2 = \dfrac{c}{a}$
+V Có sum và product rồi thì constant tự lộ ra. Thử câu đầu tiên nhé.
+?sat 1 X
+Q In the equation $x^2 + bx + 36 = 0$, $b$ is a constant. For how many values of $b$ does the equation have two distinct integer solutions?
+- $4$ || Bạn chỉ đếm các cặp số dương. Hai nghiệm cùng âm vẫn có tích bằng 36.
+- $5$ || Đây là số cặp dương kể cả cặp $6, 6$. Cặp đó cho hai nghiệm trùng nhau.
++ $8$
+- $10$ || Bạn tính cả $6, 6$ và $-6, -6$, nhưng đề cần hai nghiệm khác nhau.
+X Tích hai nghiệm bằng $36$, nên hai nghiệm là một cặp số nguyên cùng dấu nhân ra $36$.
+X Cặp dương khác nhau: $(1, 36), (2, 18), (3, 12), (4, 9)$. Có 4 cặp, thêm 4 cặp âm là 8.
+X Mỗi cặp cho một tổng khác nhau, nên cho một giá trị $b$ khác nhau.
+K Đếm nghiệm trước, rồi mới nghĩ tới $b$.
+
+E The product is thirty-six, so the two solutions have the same sign. || Tích bằng 36 nên hai nghiệm cùng dấu.
+M $36 = 1 \cdot 36 = 2 \cdot 18 = 3 \cdot 12 = 4 \cdot 9$
+V Mình có bốn cặp số dương. Còn cặp sáu nhân sáu thì bỏ, vì đề nói distinct, tức là hai solution phải khác nhau.
+> ch B D x
+V Tới đây nhiều bạn chọn bốn. Nhưng hai số âm nhân nhau cũng ra ba mươi sáu mà.
+M $36 = (-1)(-36) = (-2)(-18) = \dots$
+> ch A x
+> ch C g
+V Vậy bốn cặp dương cộng bốn cặp âm, tổng cộng tám giá trị.
+C Thấy chữ **integer** thì nhớ đếm cả **negative integer**.
+
+## When the solutions are related
+N One solution is 2 greater than the other.
+V Dạng thứ hai: đề không cho solution, chỉ kể hai solution liên hệ với nhau ra sao.
+E Turn the sentence into a second equation. || Biến câu chữ thành phương trình thứ hai.
+?sat 2 X
+Q In the equation $3x^2 - 24x + k = 0$, $k$ is a constant. If one solution of the equation is 2 greater than the other, what is the value of $k$?
+- $15$ || Đây là tích hai nghiệm, tức là $k/3$. Bạn quên nhân lại với 3.
++ $45$
+- $48$ || Với $k = 48$, hai nghiệm bằng nhau và cùng bằng 4.
+- $143$ || Bạn lấy tổng nghiệm là 24, quên chia cho $a = 3$.
+X Tổng nghiệm: $24/3 = 8$. Hiệu hai nghiệm: $2$. Suy ra hai nghiệm là $5$ và $3$.
+X Tích nghiệm: $15 = k/3$, nên $k = 45$.
+K Tổng và hiệu cho ra ngay hai nghiệm. Tích cho ra $k$.
+D Vẽ $y = 3x^2 - 24x + 45$ để kiểm tra: cắt trục $x$ tại 3 và 5.
+
+E The sum is twenty-four over three, which is eight. || Tổng bằng 24 chia 3, tức là 8.
+M $x_1 + x_2 = 8,\quad x_1 - x_2 = 2$
+V Hai số có tổng bằng tám, hiệu bằng hai, thì là năm và ba.
+M $x_1 = 5,\quad x_2 = 3$
+> ch D x
+V Product là mười lăm. Đáp án A ngồi chờ sẵn ở đó đấy.
+M $\dfrac{k}{3} = 15 \;\Rightarrow\; k = 45$
+V Nhưng product bằng c trên a, tức là k chia ba. Vậy k phải bằng bốn mươi lăm.
+> ch A C x
+> ch B g
+R The product is c over a, not c. || Tích bằng c chia a, không phải bằng c.
+
+## No solution without a discriminant
+V Dạng cuối: fraction. Ở đây no solution không liên quan gì tới discriminant cả.
+E A fraction equation has no solution when its only answer makes a denominator zero. || Phương trình phân thức vô nghiệm khi nghiệm duy nhất tìm được làm mẫu bằng 0.
+N mẫu là $x - 3$ → $x$ không được bằng $3$
+?sat 3 X
+Q In the equation $\dfrac{x}{x - 3} + 2 = \dfrac{k}{x - 3}$, $k$ is a constant. For what value of $k$ does the equation have no solution?
+- $-6$ || Với $k = -6$, $x = 0$. Đây là nghiệm hợp lệ vì mẫu bằng $-3$.
+- $0$ || Với $k = 0$, $x = 2$. Mẫu khác 0 nên phương trình vẫn có nghiệm.
+- $5$ || Bạn quên nhân số 2 với $(x - 3)$, nên ra $x + 2 = k$.
++ $3$
+X Nhân hai vế với $x - 3$: $x + 2(x - 3) = k$, nên $3x - 6 = k$.
+X Phương trình vô nghiệm khi giá trị tìm được là $x = 3$: $k = 3(3) - 6 = 3$.
+K Hỏi: giá trị nào của $x$ bị cấm? Bắt nghiệm rơi đúng vào đó.
+
+V Nhân cả hai side với x trừ ba. Nhớ nhân luôn số hai ở giữa nha.
+M $x + 2(x - 3) = k$
+> ch C x
+M $3x - 6 = k$
+E Now force the answer to be the forbidden value, three. || Giờ ép đáp án rơi đúng vào giá trị bị cấm là 3.
+M $k = 3(3) - 6 = 3$
+V Thay x bằng ba, k ra ba. Lúc đó solution duy nhất bị loại, nên equation không còn solution nào.
+> ch A B x
+> ch D g
+R No solution can mean that the only solution is forbidden. || Vô nghiệm có thể là vì nghiệm duy nhất bị cấm.
+
+## Recap in English
+N **1.** Describe the solutions first.
+E One. Describe the solutions before you look for the constant. || Tả nghiệm trước khi tìm hằng số.
+N **2.** Product is $\dfrac{c}{a}$. Do not forget $a$.
+E Two. The product is c over a. || Tích bằng c chia a.
+N **3.** Fractions have forbidden values.
+E Three. Fractions have forbidden values. || Phân thức có giá trị bị cấm.
+V Làm được ba câu này là bạn đã vượt phần lớn module hai rồi. Mai làm lại một lần nữa nhé.

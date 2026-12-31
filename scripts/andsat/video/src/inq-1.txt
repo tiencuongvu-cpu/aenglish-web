@@ -24,7 +24,10 @@ V Nghe chữ less nên nhiều bạn viết dấu nhỏ hơn. Đó là trap về
 R When you multiply or divide by a negative number, flip the sign. || Nhân hoặc chia cho số âm thì đổi chiều.
 
 ## At most, at least, how many?
+N **at most** 500 kg
+N **at least** twice as many
 V Dạng word problem khó nhất là có hai condition buộc vào nhau.
+L điều kiện 2 cho biết thứ kia ít nhất là bao nhiêu
 E To get the most of one thing, use the least of the other. || Muốn thứ này nhiều nhất thì dùng thứ kia ít nhất.
 ?sat 1 X
 Q A truck can carry at most 500 kilograms. Small boxes weigh 4 kilograms each, and large boxes weigh 10 kilograms each. The truck must carry at least twice as many small boxes as large boxes. What is the greatest number of large boxes the truck can carry?

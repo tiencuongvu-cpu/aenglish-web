@@ -22,7 +22,10 @@ V Good evidence phải chạm vào mũi tên từ X sang Y. Nếu hypothesis có
 R Good evidence changes one thing and watches the result. || Bằng chứng tốt chỉ thay đổi một thứ rồi xem kết quả.
 
 ## Predict before you read
+N If X → Y is true, we should see ...
+L đổi X thì Y đổi theo
 V Trước khi đọc đáp án, tự hỏi: nếu hypothesis đúng thì mình sẽ thấy gì?
+L giữ nguyên X thì Y đứng yên
 E If the claim is true, what would we expect to see? || Nếu giả thuyết đúng, ta sẽ thấy gì?
 ?sat 1 H
 P Some desert ants find their way home after long, winding searches for food. {a:Biologist Lena Moritz hypothesizes that the ants measure distance by counting their own steps} {b:rather than by judging how much energy they have used.}
@@ -46,10 +49,12 @@ V Ba đáp án kia đều nói đúng về loài ant này, nhưng không cái n�
 C Hypothesis có **rather than**, thì best evidence phải **loại được vế bị bác**.
 
 ## How to weaken a claim
+N X, but **no Y**
 V Khi đề đổi thành weaken, thì tìm trường hợp có X mà không có Y, hoặc có Y mà chẳng cần X.
+N Y, but **no X**
 E To weaken a claim, show the cause without the effect. || Muốn làm yếu giả thuyết, hãy đưa ra trường hợp có nguyên nhân mà không có kết quả.
 ?sat 2 X
-P {a:In the 1600s, the price of books in the city of Marlow fell by half.} {b:A historian argues that the fall was caused by the opening of a paper mill just outside the city, which gave printers a cheaper supply of paper.}
+P Before 1600, few families in the city of Marlow could afford to own more than a single book. {a:In the 1600s, the price of books there fell by half.} {b:A historian argues that the fall was caused by the opening of a paper mill just outside the city, which gave printers a cheaper supply of paper.}
 Q Which finding, if true, would most seriously weaken the historian's argument?
 - Printers in Marlow bought most of their paper from the new mill. || Điều này còn ủng hộ giả thuyết.
 + Book prices fell just as sharply in distant cities whose printers continued to use expensive imported paper.

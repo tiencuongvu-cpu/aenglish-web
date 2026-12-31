@@ -33,7 +33,7 @@ export async function signIn(_prev: AuthState, formData: FormData): Promise<Auth
     const v = login.toLowerCase();
     const p = [...FX_PROFILES, ...FX_ADSAT].find((x) => x.email === v || x.username === v);
     if (!p) return { error: "Demo mode: use one of the demo accounts shown below." };
-    if (!belongs(p, school)) return { error: otherSchool(school) };
+    if (!belongs({ role: p.role, school: p.school ?? "aenglish" }, school)) return { error: otherSchool(school) };
     (await cookies()).set(DEMO_COOKIE, p.id, { path: "/", httpOnly: true, sameSite: "lax" });
     // Lets static pages know (in the browser) that someone is signed in, like the real Supabase cookie does.
     (await cookies()).set("an_demo_hint", "1", { path: "/", sameSite: "lax" });

@@ -26,7 +26,7 @@ import { boardName, computePoints, percentFor } from "@/lib/points";
 const T = (n: number) => `d0000000-0000-4000-8000-00000000000${n}`;
 
 type Row = Record<string, unknown>;
-const DEMO_STUDENT_EMAILS: Record<string, string> = { minhanh: "minhanh.nguyen@example.com", ducthang: "thang.tran@example.com" };
+const DEMO_STUDENT_EMAILS: Record<string, string> = { minhanh: "minhanh.nguyen@example.com", ducthang: "thang.tran@example.com", "nam.adsat": "nam.vu@example.com" };
 const HOUR = 3600_000;
 const iso = (hoursFromNow: number) => new Date(Date.now() + hoursFromNow * HOUR).toISOString();
 

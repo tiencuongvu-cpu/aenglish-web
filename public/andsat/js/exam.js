@@ -5,7 +5,8 @@ const E = root.Eng, C = root.Content, L = 'ABCD';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const tex = s => { try { return root.katex.renderToString(s, { throwOnError: false, strict: false }); } catch (e) { return esc(s); } };
 /* text -> html: $TeX$, **bold**, ______ , ¤ */
-const md = s => String(s).replace(/(\$[^$]+\$)([?.,;:!)%]+)/g, '\u0001$1$2\u0002').split(/(\$[^$]+\$)/).map(p => p.length > 2 && p[0] === '$' && p.endsWith('$') ? tex(p.slice(1, -1)) : esc(p).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/_{4,}/g, '<span class="blank" role="img" aria-label="chỗ trống"></span>').replace(/\n/g, '<br>')).join('').replace(/\u0001/g, '<span class="nw">').replace(/\u0002/g, '</span>').replace(/¤/g, '$');
+/* a formula alone on its line is drawn in display style, so fractions stay readable on a phone */
+const md = s => String(s).replace(/(^|\n)\$([^$\n]+)\$(?=[.,]?(\n|$))/g, '$1$\\displaystyle $2$').replace(/(\$[^$]+\$)([?.,;:!)%]+)/g, '\u0001$1$2\u0002').split(/(\$[^$]+\$)/).map(p => p.length > 2 && p[0] === '$' && p.endsWith('$') ? tex(p.slice(1, -1)) : esc(p).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/_{4,}/g, '<span class="blank" role="img" aria-label="chỗ trống"></span>').replace(/\n/g, '<br>')).join('').replace(/\u0001/g, '<span class="nw">').replace(/\u0002/g, '</span>').replace(/¤/g, '$');
 const figHtml = f => !f ? '' : f.startsWith('<svg') ? f : f.replace(/\$([^$<]+)\$/g, (m, t) => tex(t));
 const DN = { E: 'Dễ', M: 'Vừa', H: 'Khó', X: 'Cực khó' };
 const tags = q => `<span class="tag ${q.d}">${DN[q.d]}</span> <span class="tag">${C.SKILLS[q.skill][2]}</span>`;

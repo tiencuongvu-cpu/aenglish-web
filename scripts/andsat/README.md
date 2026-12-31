@@ -1,4 +1,4 @@
-# AnDSAT: how the question bank is made
+# ADSAT: how the question bank is made
 
 Site: `public/andsat` (static). Open `/andsat`.
 

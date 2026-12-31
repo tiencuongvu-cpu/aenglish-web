@@ -1,4 +1,4 @@
-/* AnDSAT graphing calculator: own code, no outside service. Handles y=..., equations in x and y,
+/* ADSAT graphing calculator: own code, no outside service. Handles y=..., equations in x and y,
    inequalities, plain arithmetic, sliders for letters, and finds intersections, zeros and vertices. */
 (function (root) {
 'use strict';

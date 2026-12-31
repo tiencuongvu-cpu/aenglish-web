@@ -269,7 +269,7 @@ function demoPens(): Row[] {
 }
 
 /** Primary keys, for upserts and new rows. */
-const PK: Record<string, string> = { lesson_results: "student_id,slug", study_log: "student_id,day,kind,ref", pig_pens: "student_id", progress_summaries: "student_id", site_settings: "key", class_members: "class_id,student_id", class_teachers: "class_id,teacher_id", email_prefs: "student_id", notify_log: "kind,ref,student_id,recipient", word_bank: "student_id,word", attendance: "session_id,student_id", lesson_notes: "session_id,author_id", class_rooms: "class_id" };
+const PK: Record<string, string> = { lesson_results: "student_id,slug", study_log: "student_id,day,kind,ref", pig_pens: "student_id", progress_summaries: "student_id", site_settings: "key", class_members: "class_id,student_id", class_teachers: "class_id,teacher_id", email_prefs: "student_id", notify_log: "kind,ref,student_id,recipient", word_bank: "student_id,word", attendance: "session_id,student_id", lesson_notes: "session_id,author_id", class_rooms: "class_id", andsat_progress: "user_id" };
 
 // relation name -> [table, local key, foreign key, one|many]
 const REL: Record<string, Record<string, [string, string, string, "one" | "many"]>> = {
@@ -281,6 +281,7 @@ const REL: Record<string, Record<string, [string, string, string, "one" | "many"
     profiles: ["profiles", "teacher_id", "id", "one"],
     class_teachers: ["class_teachers", "id", "class_id", "many"],
   },
+  andsat_results: { profiles: ["profiles", "user_id", "id", "one"] },
   class_teachers: { classes: ["classes", "class_id", "id", "one"], profiles: ["profiles", "teacher_id", "id", "one"] },
   assignments: { submissions: ["submissions", "id", "assignment_id", "many"], classes: ["classes", "class_id", "id", "one"] },
   submissions: { assignments: ["assignments", "assignment_id", "id", "one"], profiles: ["profiles", "student_id", "id", "one"] },
@@ -351,6 +352,10 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
       return row.sender_id === uid;
     case "pig_pens":
       return row.student_id === uid;
+    case "andsat_comments":
+      return row.student_id === uid || (me?.role === "teacher" && demoTeaches(data, String(uid), String(row.student_id)));
+    case "andsat_progress":
+    case "andsat_results":
     case "writing_attempts":
     case "speaking_attempts":
       return row.user_id === uid || (me?.role === "teacher" && data.class_members.some((m) => m.student_id === row.user_id && myClasses.includes(m.class_id)));
@@ -520,6 +525,8 @@ class Query implements PromiseLike<{ data: unknown; error: null; count: number |
   private embed(row: Row): Row {
     const out: Row = { ...row };
     for (const token of splitTop(this.cols)) {
+      const j = token.match(/^(\w+):(\w+)->(\w+)$/); // alias:column->key reads one part of a JSON column
+      if (j) out[j[1]] = (row[j[2]] as Row | null)?.[j[3]] ?? null;
       const m = token.match(/^(\w+)(?:!\w+)?\((.*)\)$/);
       if (!m) continue;
       const [, rel, inner] = m;
@@ -537,6 +544,7 @@ class Query implements PromiseLike<{ data: unknown; error: null; count: number |
     const row: Row = { ...r };
     const key = PK[this.table] ?? "id";
     if (key === "id" && !row.id) row.id = crypto.randomUUID();
+    if (this.table === "classes" && !row.join_code) row.join_code = crypto.randomUUID().slice(0, 6).toUpperCase();
     if (!("created_at" in row) && this.table !== "pig_pens" && this.table !== "site_settings") row.created_at = new Date().toISOString();
     return row;
   }
@@ -662,6 +670,12 @@ export function createDemoClient(uid: string | null) {
   return {
     from: (table: string) => new Query(data, table, uid),
     rpc: async (name: string, args: Record<string, unknown>) => {
+      if (name === "join_class") {
+        const cls = data.classes.find((c) => c.join_code === args.code);
+        if (!uid || me?.role !== "student" || !cls) return { data: null, error: { message: "No class with this code" } };
+        if (!data.class_members.some((m) => m.class_id === cls.id && m.student_id === uid)) data.class_members.push({ class_id: cls.id, student_id: uid, joined_at: new Date().toISOString() });
+        return { data: cls.id, error: null };
+      }
       if (name === "class_staff") {
         const cid = String(args.cid);
         const cls = data.classes.find((c) => c.id === cid);

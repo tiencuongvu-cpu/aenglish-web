@@ -25,6 +25,7 @@ const HIDE_ON = [
   "/pending",
   "/student",
   "/get-app",
+  "/andsat",
 ];
 
 /** Little pig face used on buttons. */

@@ -30,9 +30,9 @@ export default function SiteHeader() {
           ))}
         </nav>
         <div className="flex items-center gap-2">
-          {/* AnDSAT is a separate static site (public/andsat), so a plain link, not next/link. */}
-          <a href="/andsat" className="inline-flex min-h-10 items-center rounded-xl border-2 border-ink bg-butter-300 px-3 text-[14px] font-extrabold whitespace-nowrap transition hover:-translate-y-0.5" aria-label="AnDSAT: Digital SAT practice">
-            AnDSAT
+          {/* ADSAT is a separate static site (public/andsat), so a plain link, not next/link. */}
+          <a href="/andsat" className="inline-flex min-h-10 items-center rounded-xl border-2 border-ink bg-butter-300 px-3 text-[14px] font-extrabold whitespace-nowrap transition hover:-translate-y-0.5" aria-label="ADSAT: Digital SAT practice">
+            ADSAT
           </a>
           <Link href="/login" className="hidden rounded-lg px-3.5 py-2 text-[15px] font-bold whitespace-nowrap hover:bg-paper-2 sm:inline-flex">Log in</Link>
           <Link href="/join" className="btn btn-accent hidden min-h-10 whitespace-nowrap sm:inline-flex">Start learning</Link>

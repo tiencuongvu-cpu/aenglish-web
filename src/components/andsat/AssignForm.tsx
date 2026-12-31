@@ -68,6 +68,7 @@ export default function AssignForm({ action, courseName, weeks, nextWeek, skills
         <div><label className="label" htmlFor="as-time">Giờ</label><input id="as-time" name="due_time" type="time" className="input" defaultValue="21:00" /></div>
       </div>
       <div><label className="label" htmlFor="as-note">Lời dặn (không bắt buộc)</label><textarea id="as-note" name="note" className="input min-h-20" maxLength={2000} placeholder="Ví dụ: làm liền một mạch, sai câu nào ghi nguyên nhân vào sổ lỗi." /></div>
+      <label className="flex min-h-11 items-center gap-2 text-sm font-semibold"><input type="checkbox" name="email" defaultChecked className="h-5 w-5" />Gửi email báo cho cả lớp</label>
     </VForm>
   );
 }

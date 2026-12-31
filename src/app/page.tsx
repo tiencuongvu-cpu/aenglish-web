@@ -26,6 +26,7 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { SayButton } from "@/components/Speak";
 import PigBoard from "@/components/pig/PigBoard";
+import { LogoMark } from "@/components/Logo";
 import { introOfferMatches } from "@/lib/tv/intro-offer";
 import { getSettings, promoView } from "@/lib/content/settings";
 import { levelColor } from "@/lib/format";
@@ -505,12 +506,13 @@ export default async function Home() {
           <div className="container-x">
             <div className="card-pop flex flex-col gap-6 bg-ink p-8 text-paper md:flex-row md:items-center md:justify-between md:p-10">
               <div className="max-w-2xl space-y-3">
+                <p className="flex items-center gap-1.5 font-display text-[22px] leading-none font-extrabold tracking-[-0.03em] text-white" aria-label="ADSAT"><LogoMark light />DSAT</p>
                 <h2 className="font-display text-3xl font-extrabold tracking-tight">Taking the Digital SAT? Open ADSAT.</h2>
                 <p className="text-paper/80">
                   30 skill lessons explained in Vietnamese, adaptive mock tests in English, and a 1600 course for the hardest questions. Free to use.
                 </p>
               </div>
-              <a href="/andsat" className="btn btn-lg btn-accent shrink-0">Go to ADSAT</a>
+              <a href="/andsat" target="_blank" rel="noopener" className="btn btn-lg btn-accent shrink-0">Go to ADSAT</a>
             </div>
           </div>
         </section>

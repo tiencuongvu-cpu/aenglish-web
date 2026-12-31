@@ -1,0 +1,48 @@
+import Link from "next/link";
+import { notFound, redirect } from "next/navigation";
+import AdsatHeader from "@/components/andsat/AdsatHeader";
+import { ATT_VI, timeVi } from "@/lib/andsat/data";
+import { A, classDsat, requireAdsat } from "@/lib/andsat/site";
+import { DSAT_COURSES } from "@/lib/class-course";
+
+export const metadata = { title: "Lớp học" };
+
+/** A student's own view of one class: every task with its mark, every lesson with its notes and files. */
+export default async function MyClass({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  const { supabase, user, profile } = await requireAdsat("student");
+  if (profile.status !== "active") redirect("/andsat/student");
+  const { data: cls } = await supabase.from("classes").select("*").eq("id", id).maybeSingle();
+  const course = cls ? classDsat(cls) : null;
+  if (!cls || !course) notFound();
+  const [{ data: tasks }, { data: sessions }, { data: notes }, { data: files }] = await Promise.all([
+    supabase.from("assignments").select("id, title, max_score, due_at").eq("class_id", id).eq("ielts_kind", "dsat").order("created_at", { ascending: false }),
+    supabase.from("class_sessions").select("id, starts_at, minutes, topic").eq("class_id", id).order("starts_at", { ascending: false }).limit(200),
+    supabase.from("lesson_notes").select("session_id, author_id, shared").eq("class_id", id),
+    supabase.from("session_files").select("session_id").eq("class_id", id),
+  ]);
+  const [{ data: subs }, { data: att }] = await Promise.all([
+    supabase.from("submissions").select("assignment_id, score, attempt_path").eq("student_id", user.id),
+    supabase.from("attendance").select("session_id, status").eq("student_id", user.id),
+  ]);
+  const done = new Map((subs ?? []).map((s) => [s.assignment_id as string, s])), came = new Map((att ?? []).map((a) => [a.session_id as string, a.status as string]));
+  return (
+    <>
+      <AdsatHeader name={profile.full_name} role="student" />
+      <main className="container-x space-y-10 py-8 sm:py-10">
+        <div><Link href="/andsat/student" className="text-sm font-bold text-brand-700 hover:underline">Trang của tôi</Link><h1 className="h1 mt-2">{cls.name}</h1><p className="mt-2 text-mute">{DSAT_COURSES[course]}{cls.description ? `. ${cls.description}` : ""}</p></div>
+        <section>
+          <h2 className="h2 text-2xl">Các buổi học</h2>
+          {(sessions ?? []).length ? <ul className="card mt-4 divide-y divide-line">{(sessions ?? []).map((s) => {
+            const has = [(notes ?? []).some((n) => n.session_id === s.id && n.shared && n.author_id !== user.id) && "có bài giảng", (files ?? []).filter((f) => f.session_id === s.id).length && `${(files ?? []).filter((f) => f.session_id === s.id).length} tài liệu`, came.get(s.id) && (ATT_VI[came.get(s.id)!] ?? "").toLowerCase()].filter(Boolean).join(", ");
+            return <li key={s.id} className="flex flex-wrap items-center justify-between gap-3 py-3"><div><Link href={`/andsat/buoi-hoc/${s.id}`} className="font-bold text-brand-700 underline">{s.topic || "Buổi học"}</Link><p className="text-sm text-mute first-letter:uppercase">{timeVi(s.starts_at)}</p></div><span className="text-sm">{Date.parse(s.starts_at) > Date.now() ? "Sắp học" : has}</span></li>;
+          })}</ul> : <p className="mt-3">Thầy cô chưa xếp lịch.</p>}
+        </section>
+        <section>
+          <h2 className="h2 text-2xl">Bài thầy cô giao</h2>
+          {(tasks ?? []).length ? <ul className="card mt-4 divide-y divide-line">{(tasks ?? []).map((t) => { const d = done.get(t.id); return <li key={t.id} className="flex flex-wrap items-center justify-between gap-3 py-3"><div><b>{t.title}</b><p className="text-sm text-mute">{t.due_at ? `Hạn ${timeVi(t.due_at)}` : "Không có hạn"}</p></div>{d ? <a href={(d.attempt_path as string | null) ?? A(`giao-${t.id}`)} className="btn-soft">{t.max_score === 10 ? `${d.score ?? 0}/10` : `${d.score ?? 0} điểm`}, xem chữa bài</a> : <a href={A(`giao-${t.id}`)} className="btn">Làm bài</a>}</li>; })}</ul> : <p className="mt-3">Chưa có bài nào.</p>}
+        </section>
+      </main>
+    </>
+  );
+}

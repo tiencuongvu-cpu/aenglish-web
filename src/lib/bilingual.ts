@@ -55,3 +55,6 @@ export function viPeriod(p: string) {
   const i = m ? MONTHS.indexOf(m[1].toLowerCase()) : -1;
   return i >= 0 ? `tháng ${i + 1}/${m![2]}` : p;
 }
+
+/** Fee names are typed in Vietnamese: "Tháng 1/2027" reads "January 2027" in English. */
+export const enPeriod = (p: string) => p.replace(/(?:học phí\s+)?tháng\s*(\d{1,2})\s*[/-]\s*(\d{4})/i, (_, m, y) => new Date(Date.UTC(+y, +m - 1, 1)).toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" }));

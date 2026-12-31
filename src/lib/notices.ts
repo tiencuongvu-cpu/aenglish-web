@@ -12,6 +12,8 @@
  * Students turn them off on their dashboard, parents on their private page (email_prefs).
  * Parents get emails only when they have a private parent link, so every email can carry a stop link.
  */
+import { adsatLateList, adsatNotice, BRAND } from "@/lib/andsat/mail";
+import { isDsat } from "@/lib/class-course";
 import { DEMO } from "@/lib/demo/mode";
 import { owed, vnd, dmy, type Bill, type Payment } from "@/lib/fees";
 import { loadContactEmails } from "@/lib/contact-email";
@@ -66,6 +68,8 @@ export type Notice = {
   subject: string;
   text: string;
   html: string;
+  /** About an ADSAT class: ADSAT's wording, links and sender name. */
+  dsat?: boolean;
   /** Why it will not be sent, if it won't. */
   skip?: string;
 };
@@ -111,8 +115,10 @@ export async function collectNotices(cfg: NoticeConfig, now = Date.now()): Promi
   if (logCheck.error) return { items: [], error: "Email notices need database update 024 first." };
   const done = new Set(((logCheck.data ?? []) as { kind: string; ref: string; student_id: string; recipient: string }[]).map((r) => `${r.kind}|${r.ref}|${r.student_id}|${r.recipient}`));
 
-  type Raw = { kind: NoticeKind; ref: string; sid: string; about: string; detail: Record<string, string> };
+  type Raw = { kind: NoticeKind; ref: string; sid: string; about: string; detail: Record<string, string>; dsat: boolean };
   const raw: Raw[] = [];
+  const { data: courses } = await db.from("classes").select("*").limit(5000);
+  const dsatClass = new Set(((courses ?? []) as { id: string; course?: string | null; course_request?: string | null }[]).filter((c) => isDsat(c.course) || (!c.course && isDsat(c.course_request))).map((c) => c.id));
 
   // 1) Late homework: due in the last 7 days, not handed in.
   if (cfg.homework) {
@@ -135,7 +141,7 @@ export async function collectNotices(cfg: NoticeConfig, now = Date.now()): Promi
       for (const t of ts) {
         for (const m of ((members ?? []) as { class_id: string; student_id: string }[]).filter((x) => x.class_id === t.class_id)) {
           if (handed.has(`${t.id}|${m.student_id}`)) continue;
-          raw.push({ kind: "homework_late", ref: t.id, sid: m.student_id, about: t.title, detail: { title: t.title, due: dmy(vnDay(Date.parse(t.due_at))), cls: className.get(t.class_id) ?? "your class", link: `${SITE}/student/assignments/${t.id}` } });
+          raw.push({ kind: "homework_late", dsat: dsatClass.has(t.class_id), ref: t.id, sid: m.student_id, about: t.title, detail: { title: t.title, due: dmy(vnDay(Date.parse(t.due_at))), cls: className.get(t.class_id) ?? "your class", link: `${SITE}/student/assignments/${t.id}` } });
         }
       }
     }
@@ -159,7 +165,7 @@ export async function collectNotices(cfg: NoticeConfig, now = Date.now()): Promi
         // A teacher reminded them by hand in the last 3 days: don't add another email.
         if (b.reminded_at && Date.parse(b.reminded_at) > now - 3 * DAY) continue;
         const late = b.due_date < today;
-        raw.push({ kind: late ? "fee_late" : "fee_soon", ref: b.id, sid: b.student_id, about: `${b.period}: ${vnd(left)}`, detail: { period: b.period, left: vnd(left), due: dmy(b.due_date) } });
+        raw.push({ kind: late ? "fee_late" : "fee_soon", dsat: dsatClass.has(b.class_id ?? ""), ref: b.id, sid: b.student_id, about: `${b.period}: ${vnd(left)}`, detail: { period: b.period, left: vnd(left), due: dmy(b.due_date) } });
       }
     }
   }
@@ -175,7 +181,7 @@ export async function collectNotices(cfg: NoticeConfig, now = Date.now()): Promi
       .limit(300);
     for (const r of (reps ?? []) as { id: string; student_id: string; period: string; body: string }[]) {
       if (!r.body.trim()) continue;
-      raw.push({ kind: "report_new", ref: r.id, sid: r.student_id, about: `Report for ${r.period}`, detail: { period: r.period } });
+      raw.push({ kind: "report_new", dsat: false, ref: r.id, sid: r.student_id, about: `Report for ${r.period}`, detail: { period: r.period } });
     }
   }
 
@@ -203,7 +209,7 @@ export async function collectNotices(cfg: NoticeConfig, now = Date.now()): Promi
         const clock = new Date(t + 7 * 3600_000).toISOString().slice(11, 16);
         const when = vnDay(t) === today ? `today at ${clock}` : `tomorrow at ${clock}`;
         for (const m of ((members ?? []) as { class_id: string; student_id: string }[]).filter((x) => x.class_id === l.class_id)) {
-          raw.push({ kind: "class_soon", ref: l.id, sid: m.student_id, about: `${className.get(l.class_id) ?? "Class"} ${when}`, detail: { cls: className.get(l.class_id) ?? "your class", when, topic: l.topic ?? "", link: `${SITE}/lesson/${l.id}` } });
+          raw.push({ kind: "class_soon", dsat: dsatClass.has(l.class_id), ref: l.id, sid: m.student_id, about: `${className.get(l.class_id) ?? "Class"} ${when}`, detail: { cls: className.get(l.class_id) ?? "your class", when, topic: l.topic ?? "", link: `${SITE}/lesson/${l.id}` } });
         }
       }
     }
@@ -233,7 +239,7 @@ export async function collectNotices(cfg: NoticeConfig, now = Date.now()): Promi
     const recipients: ("student" | "parent")[] = r.kind === "report_new" ? ["parent"] : r.kind === "class_soon" ? ["student"] : ["student", "parent"];
     for (const rc of recipients) {
       if (done.has(`${r.kind}|${r.ref}|${r.sid}|${rc}`)) continue;
-      const base = { kind: r.kind, ref: r.ref, studentId: r.sid, student: name, recipient: rc, about: r.about };
+      const base = { kind: r.kind, ref: r.ref, studentId: r.sid, student: name, recipient: rc, about: r.about, dsat: r.dsat };
       let skip: string | undefined;
       const to = rc === "student" ? (emails.get(r.sid)?.email ?? null) : (p.parent_email ?? null);
       if (p.is_test) skip = "test account";
@@ -246,7 +252,7 @@ export async function collectNotices(cfg: NoticeConfig, now = Date.now()): Promi
       else if (rc === "student" && pr && pr.notices === false) skip = "student turned them off";
       // Parent copies of late homework only if the parent has a page to look at.
       const footer = rc === "student" ? studentFooter() : parentFooter(tok ?? "");
-      const m = noticeMessage(r.kind, rc, name, r.detail, footer, tok);
+      const m = r.dsat ? adsatNotice(r.kind, rc, name, r.detail, tok) : noticeMessage(r.kind, rc, name, r.detail, footer, tok);
       items.push({ ...base, to, ...m, skip, detail: r.detail, tok } as Notice & { detail: Record<string, string>; tok?: string });
     }
   }
@@ -262,7 +268,7 @@ function groupHomework(items: (Notice & { detail: Record<string, string>; tok?: 
       out.push(strip(n));
       continue;
     }
-    const k = `${n.studentId}|${n.recipient}`;
+    const k = `${n.studentId}|${n.recipient}|${n.dsat ? "adsat" : ""}`;
     groups.set(k, [...(groups.get(k) ?? []), n]);
   }
   for (const g of groups.values()) {
@@ -272,8 +278,8 @@ function groupHomework(items: (Notice & { detail: Record<string, string>; tok?: 
     }
     const n = g[0];
     const footer = n.recipient === "student" ? studentFooter() : parentFooter(n.tok ?? "");
-    const m = lateListMessage(n.recipient, n.student, g.map((x) => `${x.detail.title} (${x.detail.cls}, ${n.recipient === "parent" ? "due · hạn" : "due"} ${x.detail.due})`), footer, n.tok);
-    out.push({ ...strip(n), ...m, about: `${g.length} tasks`, refs: g.map((x) => x.ref) });
+    const m = n.dsat ? adsatLateList(n.recipient, n.student, g.map((x) => `${x.detail.title} (${x.detail.cls}, ${n.recipient === "parent" ? "hạn · due" : "hạn"} ${x.detail.due})`), n.tok) : lateListMessage(n.recipient, n.student, g.map((x) => `${x.detail.title} (${x.detail.cls}, ${n.recipient === "parent" ? "due · hạn" : "due"} ${x.detail.due})`), footer, n.tok);
+    out.push({ ...strip(n), ...m, about: `${g.length} ${n.dsat ? "bài" : "tasks"}`, refs: g.map((x) => x.ref) });
   }
   return out;
 }
@@ -366,7 +372,7 @@ export async function runNotices(opts: { force?: boolean } = {}): Promise<{ sent
     if (!n.skip) {
       if (DEMO || !mailReady()) note = DEMO ? "demo mode: not sent" : "email is not set up on the server";
       else {
-        const r = await sendMail(n.to!, n.subject, n.text, n.html, approvalEmail() || undefined);
+        const r = await sendMail(n.to!, n.subject, n.text, n.html, approvalEmail() || undefined, n.dsat ? BRAND : undefined);
         status = r.sent ? "sent" : "failed";
         note = r.sent ? null : String(r.reason ?? "could not send").slice(0, 300);
       }
@@ -419,5 +425,16 @@ export function sampleNotices(): { subject: string; text: string; html: string }
     noticeMessage("fee_late", "parent", name, { period: "December 2026", left: "1,000,000đ", due: "10/12/2026" }, pf, "sample-link"),
     noticeMessage("report_new", "parent", name, { period: "2026-12" }, pf, "sample-link"),
     noticeMessage("class_soon", "student", name, { cls: "Class B1", when: "today at 18:30", topic: "Unit 5: describing trends", link: `${SITE}/student` }, sf),
+  ];
+}
+
+/** The same for ADSAT classes. */
+export function sampleAdsatNotices(): { subject: string; text: string; html: string }[] {
+  const name = "Nguyễn Minh Anh", hw = { title: "Tuần 3 · Math: Phương trình bậc hai", due: "15/12/2026", cls: "Basic 1400" };
+  return [
+    adsatNotice("homework_late", "student", name, hw),
+    adsatLateList("parent", name, ["Tuần 3 · Math (Basic 1400, hạn 15/12/2026)", "Mock test 2 (Basic 1400, hạn 16/12/2026)"], "sample-link"),
+    adsatNotice("fee_soon", "parent", name, { period: "January 2027", left: "2,100,000đ", due: "05/01/2027" }, "sample-link"),
+    adsatNotice("class_soon", "student", name, { cls: "Basic 1400", when: "today at 18:30", topic: "Transitions", link: `${SITE}/lesson/sample` }),
   ];
 }

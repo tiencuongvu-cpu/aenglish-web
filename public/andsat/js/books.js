@@ -33,7 +33,7 @@ function render(src, P) {
     else if (/^> (vn|tip|warn|think|en) /.test(l)) { const [, k, t] = /^> (\w+) (.*)$/.exec(l), H = { vn: 'Học sinh Việt Nam hay vấp', tip: 'Mẹo', warn: 'Cẩn thận', en: 'In English', think: 'Cách nghĩ' }; out.push(`<div class="co ${k}"><b>${H[k]}.</b> ${inl(t)}</div>`); i++; }
     else if (l.startsWith('<svg')) { out.push(l); i++; }
     else if (l.startsWith('@words ')) { const W = words(+l.slice(7)); out.push(`<div class="scroll"><table class="tb bt wt"><tr><th>Từ</th><th>Nghĩa</th><th>Ví dụ</th><th>Gần nghĩa, đi kèm</th></tr>${W.map(v => `<tr><td lang="en"><b>${v.w}</b></td><td>${esc(v.m)}</td><td lang="en">${esc(v.x)}</td><td lang="en">${esc(v.s || '')}</td></tr>`).join('')}</table></div>`); i++; }
-    else if (l.startsWith('@recall ')) { const W = words(+l.slice(8)); drill('Nhớ lại không nhìn bảng', W.map(v => [gap(v), v.w, v.m])); i++; }
+    else if (l.startsWith('@recall ')) { const W = words(+l.slice(8)); drill('Nhớ lại không nhìn bảng', W.map(v => { const [g, f] = gap(v); return [g, f, f === v.w ? v.m : `${v.w} ${v.m}`]; })); i++; }
     else if (l.startsWith('@drill ')) { i++; drill(l.slice(7), take(x => x.startsWith('- ')).map(x => { const [a, r] = x.slice(2).split(' => '), [b, w] = (r || '').split(' || '); return [a, b, w]; })); }
     else if (l.startsWith('@ex ')) { const q = E.get(l.slice(4).trim()); i++; if (q) out.push(`<div class="card wex"><p class="row"><b>Câu mẫu</b> ${Q.tags(q)}</p>${body(q)}${chs(q)}${P ? noId(Q.explain(q, undefined, { neutral: 1 })) : `<details><summary class="btn s">Xem lời giải</summary>${noId(Q.explain(q, undefined, { neutral: 1 }))}</details>`}</div>`); else out.push(`<p class="err">Thiếu câu ${esc(l)}</p>`); }
     else if (l.startsWith('@qs ')) { i++; const [t, r] = l.slice(4).split(/: (?=[rm]\.)/), ids = r.trim().split(/\s+/); if (P) { out.push(`<h3 class="qh2">${inl(t)}</h3>` + ids.map(id => { const q = E.get(id); if (!q) return ''; qn++; key.push(`<div class="kq"><p><b class="qn">${qn}</b> ${Q.tags(q)}</p>${noId(Q.explain(q, undefined, { neutral: 1 }))}</div>`); return `<div class="pq"><p><b class="qn">${qn}</b></p>${body(q)}${chs(q)}</div>`; }).join('')); }
@@ -45,8 +45,8 @@ function render(src, P) {
   const K = (key.d || []).join('') + key.join(''); return { html: out.join('\n'), key: K };
 }
 /* example sentence with the word blanked: first letter and length stay as the cue */
-const IRR = { arise: 'arose', forgo: 'forgoes', undergo: 'underwent', undertake: 'undertook', withdraw: 'withdrew', withhold: 'withheld', overthrow: 'overthrew', foresee: 'foresaw', mislead: 'misled', bind: 'bound', seek: 'sought' };
-const gap = v => { const st = v.w.replace(/(e|y)$/, ''), re = new RegExp(`\\b(${IRR[v.w] ? IRR[v.w] + '|' : ''}${st}[a-z]*)`, 'i'), m = re.exec(v.x); return m ? v.x.replace(m[0], m[0][0] + '_____') : `${v.w[0]}_____: ${v.m}`; };
+const IRR = { overcome: 'overcame', arise: 'arose', forgo: 'forgoes', undergo: 'underwent', undertake: 'undertook', withdraw: 'withdrew', withhold: 'withheld', overthrow: 'overthrew', foresee: 'foresaw', mislead: 'misled', bind: 'bound', seek: 'sought' };
+const gap = v => { const w = v.w.split(' ')[0], st = w.replace(/(e|y)$/, ''), re = new RegExp(`\\b(${IRR[w] ? IRR[w] + '|' : ''}${st}[a-z-]*)`, 'i'), m = re.exec(v.x); return m ? [v.x.replace(m[0], m[0][0] + '_____'), m[0]] : [v.m, v.w]; };
 
 const cover = (b, big) => `<div class="bcv c-${b.id}${big ? ' big' : ''}"><span class="bg1" aria-hidden="true">${b.g}</span><span class="bt1">${b.t}</span><span class="bs1">${b.s}</span><span class="bl1">ADSAT</span></div>`;
 const wrap = '<div class="wrap boot" id="bkp"><p>Đang mở sách…</p></div>';

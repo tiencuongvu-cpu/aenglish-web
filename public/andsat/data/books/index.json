@@ -123,5 +123,333 @@
     "d": "Gom 15 chương vào một trang, rồi kiểm tra bằng 12 câu trộn"
    }
   ]
+ },
+ {
+  "id": "tv",
+  "t": "Từ vựng 1.000 từ",
+  "s": "40 bài theo chủ đề",
+  "g": "Aa",
+  "who": "Cho cả hai khóa, mỗi ngày một bài.",
+  "d": "Một nghìn từ học thuật chia theo chủ đề, có ví dụ, từ gần nghĩa, bài nhớ lại và câu hỏi kiểu đề thi.",
+  "q": 106,
+  "pdf": "adsat-tv.pdf",
+  "mb": 5,
+  "ch": [
+   {
+    "n": "01",
+    "f": "01-cach-hoc.md",
+    "t": "Học 1.000 từ để dùng được, không phải để thuộc",
+    "p": "Phần 1: Lập luận",
+    "d": "Vì sao đúng 1.000 từ này, và 25 phút mỗi ngày nên trôi qua thế nào"
+   },
+   {
+    "n": "02",
+    "f": "02-bai-1.md",
+    "t": "Bài 1: Bằng chứng và chứng minh",
+    "p": "Phần 1: Lập luận",
+    "d": "Evidence and proof"
+   },
+   {
+    "n": "03",
+    "f": "03-bai-2.md",
+    "t": "Bài 2: Suy đoán và kết luận",
+    "p": "Phần 1: Lập luận",
+    "d": "Reasoning"
+   },
+   {
+    "n": "04",
+    "f": "04-bai-3.md",
+    "t": "Bài 3: Đồng tình, ủng hộ",
+    "p": "Phần 1: Lập luận",
+    "d": "Agreement and support"
+   },
+   {
+    "n": "05",
+    "f": "05-bai-4.md",
+    "t": "Bài 4: Phản đối, chỉ trích",
+    "p": "Phần 1: Lập luận",
+    "d": "Opposition and criticism"
+   },
+   {
+    "n": "06",
+    "f": "06-bai-5.md",
+    "t": "Bài 5: Tăng lên, phát triển",
+    "p": "Phần 2: Thay đổi và so sánh",
+    "d": "Growth and increase"
+   },
+   {
+    "n": "07",
+    "f": "07-bai-6.md",
+    "t": "Bài 6: Giảm đi, hạn chế",
+    "p": "Phần 2: Thay đổi và so sánh",
+    "d": "Decline and limits"
+   },
+   {
+    "n": "08",
+    "f": "08-bai-7.md",
+    "t": "Bài 7: Thay đổi",
+    "p": "Phần 2: Thay đổi và so sánh",
+    "d": "Change"
+   },
+   {
+    "n": "09",
+    "f": "09-bai-8.md",
+    "t": "Bài 8: Giữ nguyên, bền vững",
+    "p": "Phần 2: Thay đổi và so sánh",
+    "d": "Stability and endurance"
+   },
+   {
+    "n": "10",
+    "f": "10-bai-9.md",
+    "t": "Bài 9: Giống nhau và khác nhau",
+    "p": "Phần 2: Thay đổi và so sánh",
+    "d": "Similarity and difference"
+   },
+   {
+    "n": "11",
+    "f": "11-bai-10.md",
+    "t": "Bài 10: Rõ ràng và mơ hồ",
+    "p": "Phần 3: Con người",
+    "d": "Clear and unclear"
+   },
+   {
+    "n": "12",
+    "f": "12-bai-11.md",
+    "t": "Bài 11: Nói và viết",
+    "p": "Phần 3: Con người",
+    "d": "Speaking and writing"
+   },
+   {
+    "n": "13",
+    "f": "13-bai-12.md",
+    "t": "Bài 12: Thái độ",
+    "p": "Phần 3: Con người",
+    "d": "Attitudes"
+   },
+   {
+    "n": "14",
+    "f": "14-bai-13.md",
+    "t": "Bài 13: Cảm xúc",
+    "p": "Phần 3: Con người",
+    "d": "Emotions"
+   },
+   {
+    "n": "15",
+    "f": "15-bai-14.md",
+    "t": "Bài 14: Tính cách",
+    "p": "Phần 3: Con người",
+    "d": "Character"
+   },
+   {
+    "n": "16",
+    "f": "16-bai-15.md",
+    "t": "Bài 15: Nguyên nhân và kết quả",
+    "p": "Phần 4: Khoa học và tự nhiên",
+    "d": "Cause and effect"
+   },
+   {
+    "n": "17",
+    "f": "17-bai-16.md",
+    "t": "Bài 16: Thí nghiệm khoa học",
+    "p": "Phần 4: Khoa học và tự nhiên",
+    "d": "Scientific experiments"
+   },
+   {
+    "n": "18",
+    "f": "18-bai-17.md",
+    "t": "Bài 17: Sinh vật và hệ sinh thái",
+    "p": "Phần 4: Khoa học và tự nhiên",
+    "d": "Living things and ecosystems"
+   },
+   {
+    "n": "19",
+    "f": "19-bai-18.md",
+    "t": "Bài 18: Trái đất và khí hậu",
+    "p": "Phần 4: Khoa học và tự nhiên",
+    "d": "Earth and climate"
+   },
+   {
+    "n": "20",
+    "f": "20-bai-19.md",
+    "t": "Bài 19: Lịch sử và khảo cổ",
+    "p": "Phần 5: Lịch sử và xã hội",
+    "d": "History and archaeology"
+   },
+   {
+    "n": "21",
+    "f": "21-bai-20.md",
+    "t": "Bài 20: Luật pháp và chính quyền",
+    "p": "Phần 5: Lịch sử và xã hội",
+    "d": "Law and government"
+   },
+   {
+    "n": "22",
+    "f": "22-bai-21.md",
+    "t": "Bài 21: Kinh tế và công việc",
+    "p": "Phần 5: Lịch sử và xã hội",
+    "d": "Economy and work"
+   },
+   {
+    "n": "23",
+    "f": "23-bai-22.md",
+    "t": "Bài 22: Xã hội và văn hóa",
+    "p": "Phần 5: Lịch sử và xã hội",
+    "d": "Society and culture"
+   },
+   {
+    "n": "24",
+    "f": "24-bai-23.md",
+    "t": "Bài 23: Nghệ thuật",
+    "p": "Phần 6: Nghệ thuật",
+    "d": "The arts"
+   },
+   {
+    "n": "25",
+    "f": "25-bai-24.md",
+    "t": "Bài 24: Văn chương",
+    "p": "Phần 6: Nghệ thuật",
+    "d": "Literature"
+   },
+   {
+    "n": "26",
+    "f": "26-bai-25.md",
+    "t": "Bài 25: Phổ biến và hiếm gặp",
+    "p": "Phần 7: Mức độ, thời gian, đánh giá",
+    "d": "Common and rare"
+   },
+   {
+    "n": "27",
+    "f": "27-bai-26.md",
+    "t": "Bài 26: Quan trọng và không quan trọng",
+    "p": "Phần 7: Mức độ, thời gian, đánh giá",
+    "d": "Important and unimportant"
+   },
+   {
+    "n": "28",
+    "f": "28-bai-27.md",
+    "t": "Bài 27: Mức độ và số lượng",
+    "p": "Phần 7: Mức độ, thời gian, đánh giá",
+    "d": "Degree and quantity"
+   },
+   {
+    "n": "29",
+    "f": "29-bai-28.md",
+    "t": "Bài 28: Thời gian và thứ tự",
+    "p": "Phần 7: Mức độ, thời gian, đánh giá",
+    "d": "Time and order"
+   },
+   {
+    "n": "30",
+    "f": "30-bai-29.md",
+    "t": "Bài 29: Khó khăn và nguy hiểm",
+    "p": "Phần 7: Mức độ, thời gian, đánh giá",
+    "d": "Difficulty and danger"
+   },
+   {
+    "n": "31",
+    "f": "31-bai-30.md",
+    "t": "Bài 30: Hiệu quả và thành công",
+    "p": "Phần 7: Mức độ, thời gian, đánh giá",
+    "d": "Effectiveness and success"
+   },
+   {
+    "n": "32",
+    "f": "32-bai-31.md",
+    "t": "Bài 31: Thật và giả",
+    "p": "Phần 8: Hành động và cấu trúc",
+    "d": "True and false"
+   },
+   {
+    "n": "33",
+    "f": "33-bai-32.md",
+    "t": "Bài 32: Tạo ra và phá bỏ",
+    "p": "Phần 8: Hành động và cấu trúc",
+    "d": "Making and breaking"
+   },
+   {
+    "n": "34",
+    "f": "34-bai-33.md",
+    "t": "Bài 33: Nghiên cứu và xem xét",
+    "p": "Phần 8: Hành động và cấu trúc",
+    "d": "Study and analysis"
+   },
+   {
+    "n": "35",
+    "f": "35-bai-34.md",
+    "t": "Bài 34: Kết hợp và tách rời",
+    "p": "Phần 8: Hành động và cấu trúc",
+    "d": "Joining and separating"
+   },
+   {
+    "n": "36",
+    "f": "36-bai-35.md",
+    "t": "Bài 35: Đơn giản và phức tạp",
+    "p": "Phần 8: Hành động và cấu trúc",
+    "d": "Simple and complex"
+   },
+   {
+    "n": "37",
+    "f": "37-bai-36.md",
+    "t": "Bài 36: Chuyển động và không gian",
+    "p": "Phần 8: Hành động và cấu trúc",
+    "d": "Movement and space"
+   },
+   {
+    "n": "38",
+    "f": "38-bai-37.md",
+    "t": "Bài 37: Nghĩa thứ hai của từ quen",
+    "p": "Phần 9: Từ khó",
+    "d": "Familiar words, second meanings"
+   },
+   {
+    "n": "39",
+    "f": "39-bai-38.md",
+    "t": "Bài 38: Nghĩa thứ hai của từ quen (2)",
+    "p": "Phần 9: Từ khó",
+    "d": "Familiar words, second meanings, set 2"
+   },
+   {
+    "n": "40",
+    "f": "40-bai-39.md",
+    "t": "Bài 39: Từ khó mức 1600 (1)",
+    "p": "Phần 9: Từ khó",
+    "d": "Harder words, set 1"
+   },
+   {
+    "n": "41",
+    "f": "41-bai-40.md",
+    "t": "Bài 40: Từ khó mức 1600 (2)",
+    "p": "Phần 9: Từ khó",
+    "d": "Harder words, set 2"
+   },
+   {
+    "n": "42",
+    "f": "42-goc-tu.md",
+    "t": "Gốc từ: đoán một từ chưa gặp",
+    "p": "Phần 10: Công cụ",
+    "d": "60 gốc và tiền tố giúp đoán chiều nghĩa của từ lạ"
+   },
+   {
+    "n": "43",
+    "f": "43-sac-thai.md",
+    "t": "Sắc thái: khen hay chê, mạnh hay nhẹ",
+    "p": "Phần 10: Công cụ",
+    "d": "Khi hai đáp án gần nghĩa nhau, hãy hỏi về chiều và cường độ"
+   },
+   {
+    "n": "44",
+    "f": "44-cap-nham.md",
+    "t": "Những cặp từ dễ nhầm",
+    "p": "Phần 10: Công cụ",
+    "d": "24 cặp nhìn giống nhau mà nghĩa khác hẳn"
+   },
+   {
+    "n": "45",
+    "f": "45-kiem-tra.md",
+    "t": "Kiểm tra cuối sách: 26 câu Words in Context",
+    "p": "Phần 10: Công cụ",
+    "d": "Ba chặng từ dễ tới khó, có tính giờ"
+   }
+  ]
  }
 ]

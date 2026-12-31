@@ -2,7 +2,7 @@
 (function (root) {
 'use strict';
 const E = root.Eng, C = root.Content, Q = root.Exam, { md, esc, mmss, DN } = Q; const $ = s => document.querySelector(s), M = $('#main');
-const NAV = [['hoc', 'Bài học'], ['luyen', 'Luyện chủ đề'], ['thi-thu', 'Thi thử'], ['khoa-1600', 'Khóa 1600'], ['de-chinh-thuc', 'Đề chính thức'], ['tips', 'Tips'], ['tu-vung', 'Từ vựng'], ['tien-do', 'Tiến độ'], ['giao-vien', 'Giáo viên']];
+const NAV = [['hoc', 'Bài học'], ['video', 'Video'], ['luyen', 'Luyện chủ đề'], ['thi-thu', 'Thi thử'], ['khoa-1600', 'Khóa 1600'], ['de-chinh-thuc', 'Đề chính thức'], ['tips', 'Tips'], ['tu-vung', 'Từ vựng'], ['tien-do', 'Tiến độ'], ['giao-vien', 'Giáo viên']];
 const SK = Object.keys(C.SKILLS), vn = d => new Date(d).toLocaleDateString('vi-VN'), dv = s => { const [y, m, d] = s.split('-'); return `${+d}/${+m}/${y}`; };
 let toastT; const App = root.App = {
   go(h) { if (location.hash === '#' + h) draw(); else location.hash = h; },

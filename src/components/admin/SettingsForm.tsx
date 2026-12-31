@@ -6,7 +6,7 @@ import AiTextHelper from "@/components/ai/AiTextHelper";
 import PromoAiBox from "@/components/admin/PromoAiBox";
 import PromoBanner, { type PromoStats } from "@/components/PromoBanner";
 import type { Promo } from "@/lib/content/settings";
-import { PRICE_TOKEN_HELP, fillLines, fillTokens, usesOffer, type PriceTokens } from "@/lib/course/price-tokens";
+import { COURSE_TOKEN_HELP, PRICE_TOKEN_HELP, fillLines, fillTokens, usesOffer, type PriceTokens } from "@/lib/course/price-tokens";
 import { stateLabel, useFormAction } from "@/lib/use-action";
 import { TITLE_MAX, toItem, youtubeId } from "@/lib/tv/videos";
 import type { TvVideoItem } from "@/lib/content/settings";
@@ -51,11 +51,11 @@ const SECTIONS: Record<string, Section> = {
   home: {
     fields: [
       { k: "announcement", label: "Announcement bar (top of the home page)", type: "text", ai: true, help: "e.g. “Enrolment for the January course is open!” Leave empty to hide it." },
-      { k: "chip", label: "Small label above the headline", type: "text", ai: true },
+      { k: "chip", label: "Small label above the headline", type: "text", ai: true, help: "{courseTags} shows the short names of all the courses; a new course appears by itself." },
       { k: "headline", label: "Big headline", type: "text", ai: true },
       { k: "highlight", label: "Word to highlight in the headline", type: "text", help: "Must be a word that appears in the headline. Leave empty for no highlight." },
-      { k: "subline", label: "Text under the headline", type: "textarea" },
-      { k: "ticker", label: "Moving news ticker (one message per line)", type: "lines", help: "This week's story, the word of the week and the newest Hall of Fame note are added automatically." },
+      { k: "subline", label: "Text under the headline", type: "textarea", help: "{courses} shows all the courses in one line; a new course appears by itself." },
+      { k: "ticker", label: "Moving news ticker (one message per line)", type: "lines", help: "This week's story, the word of the week and the newest Hall of Fame note are added automatically. {newCourse} shows the newest course." },
     ],
   },
   word: {
@@ -394,7 +394,7 @@ export default function SettingsForm({ sectionKey, initial, isDefault, promoStat
             <div className="mb-3 rounded-2xl border border-line bg-paper p-3 text-sm">
               <p className="font-bold">Price codes: they fill themselves in from Admin › Prices and offers</p>
               <ul className="mt-1 grid gap-x-4 gap-y-0.5 sm:grid-cols-2">
-                {PRICE_TOKEN_HELP.map(([code, what]) => (
+                {[...PRICE_TOKEN_HELP, ...COURSE_TOKEN_HELP].map(([code, what]) => (
                   <li key={code}>
                     <code className="font-bold">{code}</code> {what}: <b>{fillTokens(code, promoPrices)}</b>
                   </li>

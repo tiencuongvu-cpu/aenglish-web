@@ -4,9 +4,10 @@ import { useState } from "react";
 import { applyPromoDraft, savePricing } from "@/app/admin/price-actions";
 import PromoAiBox from "@/components/admin/PromoAiBox";
 import { offerOpen, offerPrice, seriesPrice, type Pricing } from "@/lib/course/pricing";
+import { COURSES_TEXT, SERIES, type Series } from "@/lib/course/series";
 import { stateLabel, useFormAction } from "@/lib/use-action";
 
-type CourseRow = { slug: string; name: string; series: "core" | "ielts" | "exam10" };
+type CourseRow = { slug: string; name: string; series: Series };
 
 const vnd = (n: number) => `${n.toLocaleString("en-US")}đ`;
 
@@ -31,7 +32,7 @@ function MoneyInput({ id, value, onChange, placeholder }: { id: string; value: n
 }
 
 /**
- * Admin > Prices and offers. One form for the series prices (Core English, Academic IELTS, Grade 10 Entrance English), optional prices for single
+ * Admin > Prices and offers. One form for the series prices (series.ts), optional prices for single
  * courses, the early-registration offer and the points limit. The table on the right shows
  * what every course will cost before anything is saved.
  */
@@ -45,7 +46,7 @@ export default function PriceForm({ initial, courses, bannerText, tvNote = "", c
 
   const brief = open
     ? `Announce the ${p.offer.name}: ${p.offer.pct}% off every Aenglish course for anyone who registers by the last day. Give the new prices. ${p.pointsMax > 0 ? `Mention up to ${p.pointsMax}% more off with Aenglish points.` : ""} Friendly and exciting, for students and parents.`
-    : `Promote the Aenglish courses with a teacher: Core English A1 to C2, Academic IELTS and Grade 10 Entrance English. Give the prices. ${p.pointsMax > 0 ? `Mention up to ${p.pointsMax}% off with Aenglish points.` : ""} Friendly, for students and parents.`;
+    : `Promote the Aenglish courses with a teacher: ${COURSES_TEXT}. Give the prices. ${p.pointsMax > 0 ? `Mention up to ${p.pointsMax}% off with Aenglish points.` : ""} Friendly, for students and parents.`;
 
   return (
     <div className="space-y-6">
@@ -54,18 +55,12 @@ export default function PriceForm({ initial, courses, bannerText, tvNote = "", c
 
         <fieldset className="grid gap-4 sm:grid-cols-3">
           <legend className="mb-2 font-display text-xl font-extrabold">Course prices</legend>
-          <div>
-            <label className="label" htmlFor="price-core">Core English (A1 to C2), per course</label>
-            <MoneyInput id="price-core" value={p.core} onChange={(n) => setP({ ...p, core: n === "" ? 0 : n })} />
-          </div>
-          <div>
-            <label className="label" htmlFor="price-ielts">Academic IELTS (Band 5–7, 7–8, 8+), per course</label>
-            <MoneyInput id="price-ielts" value={p.ielts} onChange={(n) => setP({ ...p, ielts: n === "" ? 0 : n })} />
-          </div>
-          <div>
-            <label className="label" htmlFor="price-exam10">Grade 10 Entrance English, per course</label>
-            <MoneyInput id="price-exam10" value={p.exam10} onChange={(n) => setP({ ...p, exam10: n === "" ? 0 : n })} />
-          </div>
+          {SERIES.map((x) => (
+            <div key={x.id}>
+              <label className="label" htmlFor={`price-${x.id}`}>{x.priceName}, per course</label>
+              <MoneyInput id={`price-${x.id}`} value={p[x.id]} onChange={(n) => setP({ ...p, [x.id]: n === "" ? 0 : n })} />
+            </div>
+          ))}
         </fieldset>
 
         <details className="rounded-2xl border border-line bg-paper p-4" open={Object.keys(p.overrides).length > 0}>

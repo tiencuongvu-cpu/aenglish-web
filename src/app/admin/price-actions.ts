@@ -5,6 +5,7 @@ import { revalidatePath, revalidateTag } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { SETTINGS_TAG } from "@/lib/content/cache";
 import { normalizePricing, offerOpen } from "@/lib/course/pricing";
+import { SERIES } from "@/lib/course/series";
 import { getSettings } from "@/lib/content/settings";
 
 type Result = { ok?: string; error?: string } | undefined;
@@ -26,7 +27,7 @@ export async function savePricing(_prev: Result, formData: FormData): Promise<Re
     return { error: "Something went wrong reading the form. Please try again." };
   }
   const value = normalizePricing(raw);
-  if (value.core < 1000 || value.ielts < 1000 || value.exam10 < 1000) return { error: "Each course price must be at least 1,000đ." };
+  if (SERIES.some((s) => value[s.id] < 1000)) return { error: "Each course price must be at least 1,000đ." };
   if (value.offer.enabled && value.offer.starts && value.offer.starts > value.offer.ends) return { error: "The offer's last day must be on or after its first day." };
 
   // The points limit is also checked by the database when a student uses points (redeem_points).

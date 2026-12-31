@@ -3,12 +3,17 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { getSessionProfile } from "@/lib/auth";
 import { placementLine, placementsOf, type PlacementRow } from "@/lib/placement/store";
+import { andList, SERIES } from "@/lib/course/series";
 import { resultHref } from "@/lib/placement/types";
 
 export const metadata = {
   title: "Free level checks",
   description: "Two free level checks: General English (A1 to C2) and Academic IELTS. Get your level, a report on each skill and the course that fits you.",
 };
+
+/** The courses each check is for, and who takes it, from the one list of courses (series.ts). */
+const tagOf = (check: "english" | "ielts") => SERIES.filter((s) => s.check === check).map((s) => s.checkTag).join(" · ");
+const whoOf = (check: "english" | "ielts") => SERIES.flatMap((s) => (s.check === check && "checkWho" in s ? [s.checkWho] : []));
 
 const date = (iso: string) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Ho_Chi_Minh" });
 
@@ -19,19 +24,19 @@ export default async function LevelChecks() {
   const cards = [
     {
       href: "/level-test/english",
-      tag: "Core English A1 to C2 · Grade 10 Entrance",
+      tag: tagOf("english"),
       title: "English level check",
       time: "20 to 30 minutes",
-      who: "For anyone choosing a Core English course, from beginner to advanced, and for Grade 9 students choosing Grade 10 Entrance English.",
+      who: `For ${andList(["anyone choosing a Core English course, from beginner to advanced", ...whoOf("english")])}.`,
       parts: ["Grammar and vocabulary, level by level, stopping when it gets too hard", "One reading text and one recording at your level"],
       bg: "bg-lime-100",
     },
     {
       href: "/level-test/ielts",
-      tag: "Academic IELTS Band 5–7, 7–8, 8+",
+      tag: tagOf("ielts"),
       title: "IELTS level check",
       time: "About 45 minutes",
-      who: "For learners at about B1 or above who are preparing for Academic IELTS.",
+      who: `For ${andList(["learners at about B1 or above who are preparing for Academic IELTS", ...whoOf("ielts")])}.`,
       parts: ["Grammar and vocabulary from B2 to C2", "IELTS Listening Parts 2 to 4", "One Academic Reading passage, 20 minutes"],
       bg: "bg-sky-100",
     },

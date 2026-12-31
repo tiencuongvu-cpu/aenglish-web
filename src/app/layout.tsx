@@ -1,3 +1,4 @@
+import { COURSES_TEXT, COURSES_TITLE } from "@/lib/course/series";
 import type { Metadata } from "next";
 import { Patrick_Hand, Plus_Jakarta_Sans } from "next/font/google";
 import AppShell from "@/components/app/AppShell";
@@ -34,9 +35,9 @@ export const metadata: Metadata = {
   appleWebApp: { capable: true, title: "Aenglish", statusBarStyle: "default" },
   openGraph: { siteName: "Aenglish", type: "website", locale: "en_GB" },
   twitter: { card: "summary_large_image" },
-  title: { default: "Aenglish – English courses A1–C2, Academic IELTS and Grade 10 Entrance", template: "%s · Aenglish" },
+  title: { default: `Aenglish – ${COURSES_TITLE}`, template: "%s · Aenglish" },
   description:
-    "Aenglish is an online English school from Vietnam: Core English courses from A1 to C2, Academic IELTS courses up to Band 8+ and Grade 10 Entrance English, with your own teacher. Free level check, free IELTS practice with detailed marking, and a dashboard that shows your progress.",
+    `Aenglish is an online English school from Vietnam: ${COURSES_TEXT}, with your own teacher. Free level check, free IELTS practice with detailed marking, and a dashboard that shows your progress.`,
 };
 
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

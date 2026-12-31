@@ -1,8 +1,9 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { ImageResponse } from "next/og";
+import { COURSES_TEXT, SERIES } from "@/lib/course/series";
 
-export const alt = "Aenglish – English courses from A1 to C2, Academic IELTS and Grade 10 Entrance English";
+export const alt = `Aenglish – ${COURSES_TEXT}`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -27,11 +28,7 @@ async function fonts() {
  */
 export default async function OgImage() {
   const font = await fonts();
-  const courses: [string, string][] = [
-    ["Core English A1–C2", "#2643f5"],
-    ["Academic IELTS to Band 8+", "#e83d72"],
-    ["Grade 10 Entrance", "#22b573"],
-  ];
+  const courses = SERIES.map((s) => [s.tag, s.hex] as const);
   return new ImageResponse(
     (
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: "#fff6d9", padding: 64, fontFamily: font ? "Jakarta" : "sans-serif", color: INK }}>
@@ -47,7 +44,7 @@ export default async function OgImage() {
           <div style={{ display: "flex", fontSize: 64, fontWeight: 800, lineHeight: 1.08, letterSpacing: -2 }}>Real English, real progress.</div>
           <div style={{ display: "flex", fontSize: 34, fontWeight: 800, color: "#4a4957", marginTop: 14 }}>Online courses with your own teacher, from Vietnam.</div>
         </div>
-        <div style={{ display: "flex", alignItems: "center", gap: 14, fontSize: 28, fontWeight: 800 }}>
+        <div style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: 14, fontSize: 28, fontWeight: 800 }}>
           {courses.map(([t, c]) => (
             <div key={t} style={{ display: "flex", background: c, color: "#fff", borderRadius: 14, padding: "10px 20px", whiteSpace: "nowrap" }}>{t}</div>
           ))}

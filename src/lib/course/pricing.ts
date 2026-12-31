@@ -4,15 +4,12 @@
  * owner's prices from 15 Dec 2026 (Vu), the same as PRICE and OFFER in catalogue.ts.
  * Every page that shows a price reads getPricing() and the helpers here, so one save changes the whole site.
  */
-import { COURSES, OFFER, PRICE, type Course, type Series } from "./catalogue";
+import { COURSES, coursesIn, OFFER, PRICE, type Course, type Series } from "./catalogue";
+import { andList, COURSES_DETAIL, COURSES_TAGS, COURSES_TEXT, NEWEST_COURSE, numberWord, SERIES } from "./series";
 import { fillTokens, type PriceTokens } from "./price-tokens";
 
-export type Pricing = {
-  /** List price of one course in each series, in VND. */
-  core: number;
-  ielts: number;
-  /** Grade 10 Entrance English. */
-  exam10: number;
+/** List price of one course in each series (series.ts), in VND, plus: */
+export type Pricing = Record<Series, number> & {
   /** Optional price for one course (by slug) that differs from its series price. */
   overrides: Record<string, number>;
   offer: {
@@ -29,9 +26,7 @@ export type Pricing = {
 };
 
 export const DEFAULT_PRICING: Pricing = {
-  core: PRICE.core,
-  ielts: PRICE.ielts,
-  exam10: PRICE.exam10,
+  ...PRICE,
   overrides: {},
   offer: { enabled: true, name: "Spring offer", pct: OFFER.pct, starts: "", ends: OFFER.ends.slice(0, 10) },
   pointsMax: OFFER.pointsMax,
@@ -58,9 +53,7 @@ export function normalizePricing(saved: unknown): Pricing {
     if (/^[a-z0-9-]{2,40}$/.test(k) && n > 0) overrides[k] = n;
   }
   return {
-    core: money(s.core, d.core),
-    ielts: money(s.ielts, d.ielts),
-    exam10: money(s.exam10, d.exam10),
+    ...(Object.fromEntries(SERIES.map((x) => [x.id, money(s[x.id], d[x.id])])) as Record<Series, number>),
     overrides,
     offer: {
       enabled: typeof o.enabled === "boolean" ? o.enabled : d.offer.enabled,
@@ -73,10 +66,16 @@ export function normalizePricing(saved: unknown): Pricing {
   };
 }
 
-/** The list price of a course in each series: Core English, Academic IELTS, Grade 10 Entrance English (exam10). */
-export const seriesPrice = (series: Series, p: Pricing) => (series === "ielts" ? p.ielts : series === "exam10" ? p.exam10 : p.core);
+/** The list price of a course in each series. */
+export const seriesPrice = (series: Series, p: Pricing) => p[series];
 /** The list price of one course: its own price if the admin set one, else its series price. */
 export const listPrice = (c: Pick<Course, "slug" | "series">, p: Pricing) => p.overrides[c.slug] ?? seriesPrice(c.series, p);
+
+/** The price to show for a whole series: a series with one course shows that course's own price. */
+export function shownPrice(series: Series, p: Pricing) {
+  const list = coursesIn(series);
+  return list.length === 1 ? listPrice(list[0], p) : seriesPrice(series, p);
+}
 
 /** Today in Vietnam time, YYYY-MM-DD. */
 const vnDay = (now: Date) => new Date(now.getTime() + 7 * 3600_000).toISOString().slice(0, 10);
@@ -101,8 +100,7 @@ export const offerLabel = (p: Pricing) =>
 export function priceTokens(p: Pricing, now = new Date()): PriceTokens {
   const vnd = (n: number) => `${n.toLocaleString("en-US")}đ`;
   const open = offerOpen(p, now);
-  const g10 = COURSES.find((c) => c.series === "exam10");
-  const g10Price = g10 ? listPrice(g10, p) : p.core;
+  const g10Price = shownPrice("exam10", p);
   const now$ = (n: number) => vnd(open ? offerPrice(n, p) : n);
   return {
     offerOpen: open,
@@ -118,6 +116,14 @@ export function priceTokens(p: Pricing, now = new Date()): PriceTokens {
       ends: offerLabel(p),
       name: p.offer.name,
       pointsMax: String(p.pointsMax),
+      // The courses themselves, from series.ts: a new series appears in every text that uses these codes.
+      courses: COURSES_TEXT,
+      courseTags: COURSES_TAGS,
+      courseCount: numberWord(COURSES.length),
+      courseDetails: COURSES_DETAIL,
+      newCourse: NEWEST_COURSE,
+      coursePrices: andList(SERIES.map((s) => `${vnd(shownPrice(s.id, p))} (${s.id === "core" ? s.tag : s.name})`), "or"),
+      courseOffers: SERIES.map((s) => `${s.priceName} now ${now$(shownPrice(s.id, p))} (was ${vnd(shownPrice(s.id, p))}).`).join(" "),
     },
   };
 }
@@ -134,8 +140,6 @@ export function fillPrices(text: string, p: Pricing, now = new Date()) {
   const points = p.pointsMax > 0 ? ` Active learners can take up to ${p.pointsMax}% ${open ? "more " : ""}off with Aenglish points.` : "";
   return fillTokens(
     text
-      .replaceAll("{core}", vnd(p.core))
-      .replaceAll("{ielts}", vnd(p.ielts))
       .replaceAll("{exam10}", vnd(p.exam10))
       .replaceAll("{offer}", offer)
       .replaceAll("{points}", points),
@@ -149,7 +153,7 @@ export function priceFacts(p: Pricing, now = new Date()) {
   const open = offerOpen(p, now);
   const line = (name: string, list: number) => (open ? `${name}: ${vnd(offerPrice(list, p))} (was ${vnd(list)})` : `${name}: ${vnd(list)}`);
   const parts = [
-    `Aenglish courses with a teacher (prices per course): ${line("Core English A1, A2, B1, B2, C1 or C2", p.core)}; ${line("Grade 10 Entrance English", p.exam10)}; ${line("Academic IELTS Band 5–7, 7–8 or 8+", p.ielts)}.`,
+    `Aenglish courses with a teacher (prices per course): ${SERIES.map((s) => line(s.priceName, shownPrice(s.id, p))).join("; ")}.`,
   ];
   const own = Object.entries(p.overrides);
   if (own.length) parts.push(`Courses with their own price: ${own.map(([slug, n]) => line(COURSES.find((c) => c.slug === slug)?.name ?? slug, n)).join("; ")}.`);

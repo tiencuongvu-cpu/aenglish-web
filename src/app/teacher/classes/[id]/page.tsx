@@ -1,3 +1,4 @@
+import { SERIES } from "@/lib/course/series";
 import { createClient } from "@/lib/supabase/server";
 import ClassCodeCard from "@/components/teacher/ClassCodeCard";
 import { SITE_URL } from "@/lib/story-email-format";
@@ -394,11 +395,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                 discounts={fees.discounts}
                 manage={manage}
                 isAdmin={profile.role === "admin"}
-                presets={[
-                  { label: `Core English course: ${pricing.core.toLocaleString("en-US")} đ`, amount: pricing.core, earlyPercent: offerOpen(pricing) ? pricing.offer.pct : 0, earlyUntil: pricing.offer.ends },
-                  { label: `Academic IELTS course: ${pricing.ielts.toLocaleString("en-US")} đ`, amount: pricing.ielts, earlyPercent: offerOpen(pricing) ? pricing.offer.pct : 0, earlyUntil: pricing.offer.ends },
-                  { label: `Grade 10 Entrance English course: ${pricing.exam10.toLocaleString("en-US")} đ`, amount: pricing.exam10, earlyPercent: offerOpen(pricing) ? pricing.offer.pct : 0, earlyUntil: pricing.offer.ends },
-                ]}
+presets={SERIES.map((x) => ({ label: `${x.name} course: ${pricing[x.id].toLocaleString("en-US")} đ`, amount: pricing[x.id], earlyPercent: offerOpen(pricing) ? pricing.offer.pct : 0, earlyUntil: pricing.offer.ends }))}
               />
             ) : (
               <p className="rounded-2xl bg-butter-100 p-4 text-sm font-semibold">Fee tracking is ready but not switched on yet: it needs database update 017.</p>

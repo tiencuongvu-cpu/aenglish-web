@@ -4,9 +4,10 @@ import SiteHeader from "@/components/SiteHeader";
 import RegisterForm from "./RegisterForm";
 import { COURSES, SERIES_NAME, vnd } from "@/lib/course/catalogue";
 import { listPrice, offerLabel, offerOpen, offerPrice } from "@/lib/course/pricing";
+import { COURSES_TITLE } from "@/lib/course/series";
 import { getPricing } from "@/lib/course/pricing-server";
 
-export const metadata = { title: "Register for a course", description: "Register for an Aenglish Core English or Academic IELTS course. We confirm your place, class times and fee by email within one working day." };
+export const metadata = { title: "Register for a course", description: `Register for an Aenglish course: ${COURSES_TITLE}. We confirm your place, class times and fee by email within one working day.` };
 export const dynamic = "force-dynamic";
 
 export default async function RegisterPage({ searchParams }: { searchParams: Promise<{ course?: string }> }) {

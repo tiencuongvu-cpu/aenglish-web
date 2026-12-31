@@ -6,11 +6,12 @@ import BookPromo from "@/components/BookPromo";
 import PromoBanner from "@/components/PromoBanner";
 import HomeTV from "@/components/tv/HomeTV";
 import { parseVideos } from "@/lib/tv/videos";
-import { fillPrices, listPrice, offerEndsAt, offerLabel, offerOpen, offerPrice, priceTokens, type Pricing } from "@/lib/course/pricing";
-import { COURSES, courseColor, introHref, vnd } from "@/lib/course/catalogue";
+import { fillPrices, offerEndsAt, offerLabel, offerOpen, offerPrice, priceTokens, shownPrice, type Pricing } from "@/lib/course/pricing";
+import { COURSES, courseColor, coursesIn, introHref, vnd } from "@/lib/course/catalogue";
+import { capital, EXTRA_SERIES, numberWord, SERIES } from "@/lib/course/series";
+import { fillLines, fillTokens } from "@/lib/course/price-tokens";
 
 const IELTS_COURSES = COURSES.filter((c) => c.series === "ielts");
-const EXAM10_COURSE = COURSES.find((c) => c.series === "exam10");
 /** "3,000,000đ a course · 2,100,000đ if you register by 31 March 2027" (follows Admin > Prices and offers). */
 const seriesPriceLine = (price: number, p: Pricing) =>
   offerOpen(p) ? `${vnd(price)} a course · ${vnd(offerPrice(price, p))} if you register by ${offerLabel(p)}` : `${vnd(price)} a course`;
@@ -77,7 +78,8 @@ function Highlight({ text, word }: { text: string; word: string }) {
 export default async function Home() {
   const [{ posts, helloHref }, settings] = await Promise.all([loadPosts(), getSettings()]);
   // Banner words follow Admin > Prices and offers (price codes filled in; hides when its offer ends).
-  const banner = promoView(settings.promo, priceTokens(settings.pricing));
+  const tokens = priceTokens(settings.pricing);
+  const banner = promoView(settings.promo, tokens);
   // The TV's spoken offer ending plays only while the prices still match the recording.
   const tvOffer = offerOpen(settings.pricing) && introOfferMatches(settings.pricing);
   const { home, faq: FAQ, levels: LEVEL_INFO, loop: WEEKLY_LOOP, word: WORD_OF_THE_WEEK, game } = settings;
@@ -105,7 +107,7 @@ export default async function Home() {
           lead ? `This week: ${lead.title}` : "Two new News Lessons every week",
           `Word of the week: ${w.word} ${w.ipa}`,
           shoutouts[0] ? `Hall of Fame: ${shoutouts[0].title}` : "Celebrate your progress in the Hall of Fame",
-          ...home.ticker.filter(Boolean),
+          ...fillLines(home.ticker.filter(Boolean), tokens),
         ]}
       />
       {home.announcement.trim() && (
@@ -135,12 +137,12 @@ export default async function Home() {
                     <span key={c} className={`h-2 w-2 rounded-full ${c}`} />
                   ))}
                 </span>
-                {home.chip}
+                {fillTokens(home.chip, tokens)}
               </p>
               <h1 className="mt-6 font-display text-[44px] leading-[1.02] font-extrabold tracking-[-0.035em] text-balance sm:text-[56px] lg:text-[60px]">
                 <Highlight text={home.headline} word={home.highlight} />
               </h1>
-              <p className="mt-6 max-w-xl text-lg leading-8 text-ink-2">{home.subline}</p>
+              <p className="mt-6 max-w-xl text-lg leading-8 text-ink-2">{fillTokens(home.subline, tokens)}</p>
 
               {/* Level finder: the first thing a new student does */}
               <div className="mt-8 max-w-xl rounded-2xl border border-line bg-white p-2 shadow-[0_2px_4px_rgba(18,17,23,0.04),0_16px_40px_-20px_rgba(18,17,23,0.28)]">
@@ -505,15 +507,18 @@ export default async function Home() {
           </div>
         </section>
 
-        {/* COURSES: Core English A1–C2, Academic IELTS (Vu, 17 Dec 2026) and Grade 10 Entrance English (Vu, 24 Dec 2026) */}
+        {/* COURSES: every series in src/lib/course/series.ts; a new one appears here by itself */}
         <section id="courses" className="scroll-mt-24 border-t border-line bg-paper-2 py-20">
           <div className="container-x">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div className="max-w-2xl">
                 <p className="eyebrow">Courses</p>
-                <h2 className="section-title mt-3">Ten courses, three clear paths</h2>
+                <h2 className="section-title mt-3">{capital(numberWord(COURSES.length))} courses, {numberWord(SERIES.length)} clear paths</h2>
                 <p className="mt-4 text-lg text-mute">
-                  <b className="text-ink">Core English</b> takes you through the six CEFR levels from A1 to C2, with lessons set in the UK and practice in the Cambridge English exam formats at every level, from A2 Key to C2 Proficiency. <b className="text-ink">Academic IELTS</b> trains you for the exam in three steps, from Band 5 to Band 9. <b className="text-ink">Grade 10 Entrance English</b> prepares Grade 9 students for the Hà Nội entrance exam. Every course has small online classes with a teacher, a unit online each week and homework for every day.
+                  {SERIES.map((x) => (
+                    <span key={x.id}><b className="text-ink">{x.name}</b> {x.lead} </span>
+                  ))}
+                  Every course has small online classes with a teacher, a unit online each week and homework for every day.
                 </p>
               </div>
               <Link href="/courses" className="btn-soft">Compare all courses →</Link>
@@ -588,26 +593,31 @@ export default async function Home() {
               })}
             </div>
 
-            {EXAM10_COURSE && (
-              <>
-                <div className="mt-14 flex flex-wrap items-baseline justify-between gap-2" id="grade-10">
-                  <h3 className="font-display text-2xl font-bold">Grade 10 Entrance English</h3>
-                  <p className="text-sm font-semibold text-ink-2" data-home-price="exam10">{seriesPriceLine(listPrice(EXAM10_COURSE, settings.pricing), settings.pricing)}</p>
+            {EXTRA_SERIES.map((x) => {
+              const list = coursesIn(x.id);
+              return (
+                <div key={x.id}>
+                  <div className="mt-14 flex flex-wrap items-baseline justify-between gap-2 scroll-mt-24" id={x.anchor}>
+                    <h3 className="font-display text-2xl font-bold">{x.name}</h3>
+                    <p className="text-sm font-semibold text-ink-2" data-home-price={x.id}>{seriesPriceLine(shownPrice(x.id, settings.pricing), settings.pricing)}</p>
+                  </div>
+                  {list.map((c) => (
+                    <Link key={c.slug} href={introHref(c)} className="mt-5 grid overflow-hidden rounded-3xl border border-line bg-white transition hover:-translate-y-1 md:grid-cols-[220px_1fr]" data-home-series-course={x.id}>
+                      <div className={`flex flex-col justify-end p-6 text-white ${courseColor(c).solid}`}>
+                        <span className="font-display text-4xl font-bold">{c.short}</span>
+                        <span className="mt-1 text-sm font-bold text-white/90">{x.page.cover}</span>
+                      </div>
+                      <div className="p-6">
+                        <p className="font-display text-xl font-bold">{x.page.aim}</p>
+                        <p className="text-sm font-semibold text-mute">{c.weeks} weeks · {c.classes} classes of {c.classMinutes} minutes · {x.page.extra}</p>
+                        <p className="mt-3 text-sm text-ink-2">{c.plan.aim}</p>
+                        <p className={`mt-4 inline-block rounded-xl px-3 py-2 text-xs font-bold ${courseColor(c).soft}`}>For: {c.entry[0]}</p>
+                      </div>
+                    </Link>
+                  ))}
                 </div>
-                <Link href={introHref(EXAM10_COURSE)} className="mt-5 grid overflow-hidden rounded-3xl border border-line bg-white transition hover:-translate-y-1 md:grid-cols-[220px_1fr]" data-home-exam10-course>
-                  <div className={`flex flex-col justify-end p-6 text-white ${courseColor(EXAM10_COURSE).solid}`}>
-                    <span className="font-display text-4xl font-bold">Grade 10</span>
-                    <span className="mt-1 text-sm font-bold text-white/90">Hà Nội entrance exam</span>
-                  </div>
-                  <div className="p-6">
-                    <p className="font-display text-xl font-bold">Aim: 9 points or more</p>
-                    <p className="text-sm font-semibold text-mute">{EXAM10_COURSE.weeks} weeks · {EXAM10_COURSE.classes} classes of {EXAM10_COURSE.classMinutes} minutes · 6 full mock exams</p>
-                    <p className="mt-3 text-sm text-ink-2">{EXAM10_COURSE.plan.aim}</p>
-                    <p className={`mt-4 inline-block rounded-xl px-3 py-2 text-xs font-bold ${courseColor(EXAM10_COURSE).soft}`}>For: {EXAM10_COURSE.entry[0]}</p>
-                  </div>
-                </Link>
-              </>
-            )}
+              );
+            })}
             <p className="mt-8 text-center text-xs text-mute">
               Not sure which course? <Link href="/level-test" className="font-semibold underline">Take a free level check</Link> for English (A1 to C2) or IELTS. Courses are written by Aenglish to the CEFR and the IELTS band descriptors. Aenglish is not an official Cambridge or IELTS exam centre.
             </p>

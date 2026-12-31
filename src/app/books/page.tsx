@@ -8,18 +8,18 @@ import { CoverArt } from "@/components/academic-book/AcademicBook";
 import { BOOK_FILES, BOOK_INFO, pdfIsOutdated } from "@/lib/book/files";
 import { COURSE_FRAMEWORK } from "@/lib/course/framework";
 import { IELTS_FRAMEWORK } from "@/lib/course/framework-ielts";
-import { EXAM10_FRAMEWORK } from "@/lib/course/framework-exam10";
 import { coreBookHref } from "@/lib/book/web";
 import { grammarCount, REF_BOOKS, REF_INFO, refHref, refPdf, wordCount } from "@/lib/book/reference";
-import { courseOfLevel, introHref } from "@/lib/course/catalogue";
+import { courseOfLevel, coursesIn, introHref } from "@/lib/course/catalogue";
+import { andList, COURSES_TITLE, EXTRA_SERIES, SERIES } from "@/lib/course/series";
 import { canOpenCourse, courseAccess } from "@/lib/course-access";
 import { BOOK_ORDER, bookOf, bookStats } from "@/lib/academic-books/web";
 import type { LangBook } from "@/lib/academic-books/types";
 import { LANG_BOOK_FILES } from "@/lib/academic-books/files";
 
 export const metadata = {
-  title: "Books: Academic IELTS series, Core English A1–C2 and Grade 10 Entrance English",
-  description: "All Aenglish books in one place: the six-book Academic IELTS series, the Core English books from A1 to C2 with Grammar and Vocabulary, the three Academic IELTS course books, the Grade 10 Entrance English book with six mock exams, and a homework book for every course. For members.",
+  title: `Books: ${COURSES_TITLE}`,
+  description: `All Aenglish books in one place: ${andList(SERIES.map((s) => s.books))}, Grammar and Vocabulary, and a homework book for every course. For members.`,
   robots: { index: false },
 };
 
@@ -176,7 +176,7 @@ export default async function BooksPage() {
           <div className="container-x py-10 sm:py-14">
             <p className="text-xs font-extrabold tracking-[0.14em] text-tang-400 uppercase">Members · Books</p>
             <h1 className="mt-3 max-w-3xl font-display text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl">All our books in one place.</h1>
-            <p className="mt-4 max-w-2xl text-lg text-white/85">The six-book Academic IELTS series aimed at Band 9, and the Core English course books from A1 to C2. Every book can be read online and downloaded as a PDF. The IELTS series, Core Grammar and Core Vocabulary are free with an account; each course book opens for the students and teachers of a class on that course. Free IELTS lessons, practice and tests are in IELTS practice; the full programmes are in the Courses.</p>
+            <p className="mt-4 max-w-2xl text-lg text-white/85">The six-book Academic IELTS series aimed at Band 9, and a course book for every course: {andList(SERIES.map((x) => x.inText))}. Every book can be read online and downloaded as a PDF. The IELTS series, Core Grammar and Core Vocabulary are free with an account; each course book opens for the students and teachers of a class on that course. Free IELTS lessons, practice and tests are in IELTS practice; the full programmes are in the Courses.</p>
             <nav className="mt-6 flex flex-wrap gap-2" aria-label="Book sections">
               <a href="#ielts" className="btn btn-white">
                 Academic IELTS (6 books)
@@ -184,6 +184,11 @@ export default async function BooksPage() {
               <a href="#core" className="btn btn-white">
                 Core English A1–C2
               </a>
+              {EXTRA_SERIES.map((x) => (
+                <a key={x.id} href={`#${x.anchor}`} className="btn btn-white">
+                  {x.name}
+                </a>
+              ))}
             </nav>
           </div>
         </section>
@@ -303,27 +308,29 @@ export default async function BooksPage() {
           </div>
         </section>
 
-        <section id="grade-10" className="scroll-mt-24 border-t border-line bg-white">
+        {EXTRA_SERIES.map((x, i) => (
+        <section key={x.id} id={x.anchor} className="scroll-mt-24 border-t border-line bg-white">
           <div className="container-x py-10 sm:py-12">
-            <p className="eyebrow">Series 4</p>
-            <h2 className="h2 mt-1">Grade 10 Entrance English</h2>
+            <p className="eyebrow">Series {i + 4}</p>
+            <h2 className="h2 mt-1">{x.name}</h2>
             <p className="mt-2 max-w-2xl text-ink-2">
               The book of the{" "}
-              <Link href="/courses/grade-10-entrance" className="font-semibold text-brand-600 underline">
-                Grade 10 Entrance English course
+              <Link href={`/courses#${x.anchor}`} className="font-semibold text-brand-600 underline">
+                {x.name} course
               </Link>
-              : a Starter unit on the Hà Nội paper, 12 units with exam practice, two reviews, an end-of-course test and six full mock exams of 40 questions, with answers and explanations, and a homework book.
+              : {x.page.book}
             </p>
             <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {EXAM10_FRAMEWORK.map((l) => {
+              {coursesIn(x.id).map((c) => {
+                const l = c.plan;
                 const lv = l.code.toLowerCase();
                 return (
                   <article key={l.code} className="card flex flex-col p-5">
                     <div className="flex items-center gap-2">
                       <LevelChip level={l.code} />
-                      <span className="text-sm font-semibold text-mute">40 questions · 60 minutes</span>
+                      <span className="text-sm font-semibold text-mute">{x.page.facts}</span>
                     </div>
-                    <h3 className="mt-3 font-display text-xl font-extrabold">Grade 10 Entrance English</h3>
+                    <h3 className="mt-3 font-display text-xl font-extrabold">{c.name}</h3>
                     <p className="mt-1 text-[15px] text-ink-2">{l.aim}</p>
                     {can(l.code) ? (
                       <BookActions read={coreBookHref(l.code)} pdf={`/course/${lv}/book`} homework={`/course/${lv}/book?part=homework`} practice={`/course/${lv}`} practiceLabel="Learn the course online" />
@@ -336,6 +343,7 @@ export default async function BooksPage() {
             </div>
           </div>
         </section>
+        ))}
       </main>
     </WritingShell>
   );

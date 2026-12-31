@@ -1,7 +1,7 @@
 # Phần chen: hai đầu cùng một loại dấu
 % part: Phần 2: Boundaries, ranh giới câu
 % desc: Phẩy với phẩy, gạch với gạch, và khi nào không được có dấu
-> en Extra information needs matching punctuation on both sides: two commas, two dashes, or two parentheses. Essential information gets none.
+> en Extra information needs matching punctuation on both sides: two commas, two dashes, or two parentheses. Essential information gets none. || Thông tin thêm cần hai dấu cùng loại ở hai đầu. Thông tin cần thiết thì không dấu nào.
 ## Phép thử bỏ đi
 Bỏ phần đang xét ra khỏi câu. Nếu câu vẫn đủ ngữ pháp **và** vẫn chỉ đúng đối tượng đó, phần ấy là phần chen và cần dấu ở hai đầu.
 " The poet Wisława Szymborska[X:, who received the Nobel Prize in 1996,] worked for a literary magazine.

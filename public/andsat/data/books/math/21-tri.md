@@ -1,15 +1,17 @@
 # Right triangles and trigonometry
 % part: Phần 5: Geometry and Trigonometry
 % desc: Pythagoras, hai tam giác đặc biệt, sin và cos của góc phụ nhau
-> en Label the sides from the angle you are using: opposite, adjacent, hypotenuse.
+> en Label the sides from the angle you are using: opposite, adjacent, hypotenuse. || Đặt tên cạnh theo góc đang dùng: đối, kề, huyền.
 ## Pythagoras và các bộ số nên nhớ
 $a^2 + b^2 = c^2$. Bộ số: 3-4-5, 5-12-13, 8-15-17, 7-24-25 và các bội của chúng như 6-8-10.
 ## Hai tam giác đặc biệt
+<figure class="bf"><svg viewBox="0 0 400 160" class="fig" role="img" aria-label="A 45-45-90 triangle and a 30-60-90 triangle with side ratios"><path d="M30 130H130V30Z" class="sh"/><path d="M118 130V118H130" class="ln"/><text x="80" y="148" text-anchor="middle">s</text><text x="138" y="84" text-anchor="start">s</text><text x="72" y="74" text-anchor="end" style="fill:#2643f5;font-weight:700">s√2</text><text x="58" y="126" text-anchor="middle">45°</text><path d="M200 130H364V35Z" class="sh"/><path d="M352 130V118H364" class="ln"/><text x="282" y="148" text-anchor="middle" style="fill:#2643f5;font-weight:700">x√3</text><text x="372" y="88" text-anchor="start">x</text><text x="274" y="74" text-anchor="end">2x</text><text x="240" y="126" text-anchor="middle">30°</text><text x="347" y="62" text-anchor="middle">60°</text></svg><figcaption>Trái: 45-45-90. Phải: 30-60-90, cạnh ngắn x đối diện góc 30°.</figcaption></figure>
 | Góc | Cạnh |
 | 45-45-90 | $x$, $x$, $x\sqrt{2}$ |
 | 30-60-90 | $x$ (đối 30°), $x\sqrt{3}$ (đối 60°), $2x$ (huyền) |
 Bảng công thức trong phần mềm có cả hai.
 ## SOH CAH TOA
+<figure class="bf"><svg viewBox="0 0 400 190" class="fig" role="img" aria-label="A right triangle with the sides named from angle A"><path d="M40 160H250V30Z" class="sh"/><path d="M236 160V146H250" class="ln"/><text x="76" y="154" text-anchor="middle" style="fill:#c4244f;font-weight:700">A</text><text x="145" y="178" text-anchor="middle">adjacent: kề A</text><text x="258" y="100" text-anchor="start">opposite: đối A</text><text x="132" y="84" text-anchor="end">hypotenuse</text><text x="262" y="140" text-anchor="start" style="fill:#2643f5;font-weight:700">sin A = opp / hyp</text><text x="262" y="157" text-anchor="start" style="fill:#2643f5;font-weight:700">cos A = adj / hyp</text><text x="262" y="174" text-anchor="start" style="fill:#2643f5;font-weight:700">tan A = opp / adj</text></svg><figcaption>Đổi góc thì opposite và adjacent đổi chỗ. Hypotenuse không đổi.</figcaption></figure>
 | Tỉ số | Bằng |
 | $\sin$ | opposite ÷ hypotenuse (đối trên huyền) |
 | $\cos$ | adjacent ÷ hypotenuse (kề trên huyền) |
@@ -75,3 +77,8 @@ $\sin x^\circ = \cos(90 - x)^\circ$. Trong tam giác vuông tại $C$: $\sin A =
 :::
 %end
 @qs Bài luyện chương 21: m.tra.11.s m.trd.12 m.trb.13 m.trc.14 m.tra.15 m.xh.16.s
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
+@qs Vượt đề thật: r.h4.21 r.h4.22 r.h4.23 r.h4.24
+%end

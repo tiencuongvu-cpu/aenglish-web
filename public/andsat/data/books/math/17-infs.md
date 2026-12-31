@@ -1,11 +1,12 @@
 # Inference and margin of error
 % part: Phần 4: Data Analysis
 % desc: Từ mẫu suy ra tổng thể, và hiểu đúng biên sai số
-> en A sample gives an estimate for the whole group, plus or minus the margin of error.
+> en A sample gives an estimate for the whole group, plus or minus the margin of error. || Mẫu cho một ước lượng về cả nhóm lớn, cộng trừ margin of error.
 Kỹ năng này gần như không có trong chương trình Việt Nam, nhưng chỉ có ba ý:
 ## 1. Ước lượng
 Tỉ lệ trong mẫu × số lượng tổng thể. 12 bóng hỏng trong 40, lô hàng 3.200 bóng: $\frac{12}{40} \cdot 3200 = 960$.
 ## 2. Khoảng hợp lý
+<figure class="bf"><svg viewBox="0 0 380 96" class="fig" role="img" aria-label="A number line from 38 to 48 percent with the interval 40 to 46 marked"><path d="M20 50H360" class="ax"/><path d="M30 45V55" class="ax"/><text x="30" y="72" text-anchor="middle">38%</text><path d="M94 45V55" class="ax"/><text x="94" y="72" text-anchor="middle">40%</text><path d="M158 45V55" class="ax"/><text x="158" y="72" text-anchor="middle">42%</text><path d="M222 45V55" class="ax"/><text x="222" y="72" text-anchor="middle">44%</text><path d="M286 45V55" class="ax"/><text x="286" y="72" text-anchor="middle">46%</text><path d="M350 45V55" class="ax"/><text x="350" y="72" text-anchor="middle">48%</text><path d="M94 50H286" class="cv" style="stroke-width:7;stroke-opacity:.5"/><circle cx="190" cy="50" r="4" style="fill:#c4244f"/><text x="190" y="34" text-anchor="middle" style="fill:#c4244f;font-weight:700">mẫu: 43%</text><text x="142" y="34" text-anchor="end">− 3</text><text x="238" y="34" text-anchor="start">+ 3</text><text x="190" y="90" text-anchor="middle" style="fill:#2643f5;font-weight:700">cả nhóm lớn: hợp lý từ 40% đến 46%</text></svg><figcaption>Ví dụ: mẫu cho 43%, margin of error 3 điểm phần trăm.</figcaption></figure>
 estimate ± margin of error. Ước lượng 21%, biên 5%: khoảng **plausible** (có thể tin) từ 16% tới 26%.
 | Cách nói | Đúng hay sai |
 | It is plausible that the true percent is between 16% and 26%. | Đúng |
@@ -52,3 +53,8 @@ estimate ± margin of error. Ước lượng 21%, biên 5%: khoảng **plausible
 :::
 %end
 @qs Bài luyện chương 17: m.isb.11.s m.isa.12 m.isc.13 m.isb.14 m.isa.15
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
+@qs Vượt đề thật: r.h3.45 r.h3.46 r.h3.47 r.h3.48
+%end

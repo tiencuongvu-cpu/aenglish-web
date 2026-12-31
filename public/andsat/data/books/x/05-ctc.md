@@ -1,7 +1,7 @@
 # Two texts, one precise disagreement
 % part: Part 2: Reading and Writing, câu cực khó
 % desc: Hai tác giả đồng ý nhiều hơn bạn tưởng. Điểm nằm ở chỗ họ rẽ nhau
-> en List what both authors accept. Whatever is left is the disagreement.
+> en List what both authors accept. Whatever is left is the disagreement. || Liệt kê điều cả hai tác giả cùng chấp nhận. Phần còn lại chính là chỗ bất đồng.
 Trước khi tìm chỗ khác nhau, hãy liệt kê chỗ **giống nhau**. Với câu cực khó, hai tác giả cùng chấp nhận số liệu, thậm chí cùng chấp nhận cách làm. Họ chỉ khác nhau ở một mắt xích:
 | Mắt xích | Text 2 sẽ nói |
 | Fact | Việc đó không xảy ra |

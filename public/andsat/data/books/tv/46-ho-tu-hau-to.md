@@ -2,7 +2,7 @@
 % part: Phần 11: Họ từ, đồng nghĩa, trái nghĩa
 % desc: Đuôi từ cho biết từ loại, và cách nhân vốn từ lên nhiều lần
 Bạn học *skeptic*. Nếu dừng ở đó, bạn có một từ. Nếu học cả họ, bạn có *skeptic, skeptical, skeptically, skepticism*, tức là bốn từ với công của một từ. Bài đọc DSAT đổi dạng từ liên tục: đoạn văn viết *skepticism*, đáp án viết *skeptical*. Ai chỉ thuộc một dạng sẽ khựng lại.
-> en Learn the family, not just the word. The passage may use the noun while the answer uses the adjective.
+> en Learn the family, not just the word. The passage may use the noun while the answer uses the adjective. || Học cả họ từ, đừng chỉ học một từ. Đoạn văn có thể dùng danh từ còn đáp án dùng tính từ.
 :::rule Cách học một họ từ trong 60 giây
 1. Đọc to từ gốc và nghĩa của nó.
 2. Hỏi: **ai** làm (người), **việc** đó gọi là gì (danh từ), **như thế nào** (tính từ), **một cách** thế nào (trạng từ).

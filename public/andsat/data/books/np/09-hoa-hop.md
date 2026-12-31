@@ -1,7 +1,7 @@
 # Hòa hợp chủ ngữ và động từ
 % part: Phần 3: Form, Structure, and Sense
 % desc: Bốn đáp án lẫn cả số ít và số nhiều: đi tìm chủ ngữ thật
-> en Match the verb to the true subject, not to the nearest noun.
+> en Match the verb to the true subject, not to the nearest noun. || Chia động từ theo chủ ngữ thật, đừng theo danh từ đứng gần nhất.
 ## Dấu hiệu nhận ra
 Bốn đáp án là cùng một động từ, trong đó có ít nhất một dạng số ít (has, is, contains) và một dạng số nhiều (have, are, contain). Lúc này chưa cần nghĩ về thì. Tìm chủ ngữ trước, thường loại được ngay hai đáp án.
 ## Bảng các chủ ngữ gây nhầm

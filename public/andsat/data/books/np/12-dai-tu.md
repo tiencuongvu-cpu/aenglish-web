@@ -1,7 +1,7 @@
 # Đại từ
 % part: Phần 3: Form, Structure, and Sense
 % desc: Thay cho ai, mấy người, và có rõ ràng không
-> en A pronoun must match its noun in number and must point to exactly one noun.
+> en A pronoun must match its noun in number and must point to exactly one noun. || Đại từ phải hợp số với danh từ của nó, và chỉ được trỏ tới đúng một danh từ.
 ## Ba điều kiện
 1. **Cùng số**: colony → its; colonies → their.
 2. **Rõ ràng**: nếu it, they, this có thể chỉ hai thứ, đáp án đúng là đáp án gọi tên danh từ.

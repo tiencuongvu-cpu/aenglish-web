@@ -1,7 +1,7 @@
 # Cụm mở đầu và bổ ngữ treo
 % part: Phần 3: Form, Structure, and Sense
 % desc: Bốn đáp án là bốn câu dài khác trật tự: chỉ cần đọc ba chữ đầu
-> en The noun right after the comma must be the person or thing that the opening phrase describes.
+> en The noun right after the comma must be the person or thing that the opening phrase describes. || Danh từ đứng ngay sau dấu phẩy phải là người hoặc vật mà cụm mở đầu mô tả.
 ## Quy tắc
 Câu mở đầu bằng cụm **không có chủ ngữ** (V-ing, V-ed, To V, tính từ, mệnh đề rút gọn), rồi đến dấu phẩy. Danh từ đứng ngay sau dấu phẩy phải là chủ thể của cụm đó.
 " [X:Built entirely without nails,] [S:the temple] has survived many earthquakes.

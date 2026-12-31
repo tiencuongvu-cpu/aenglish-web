@@ -1,0 +1,131 @@
+=== 02-loi-cau
+## Bốn kiểu câu dài và cách bóc từng lớp
+:::type Kiểu 1: Chủ ngữ bị kéo xa động từ
+**Dấu hiệu**: ngay sau danh từ đầu là *of, in, for*.
+" The collection of hand-painted maps in the library's basement rooms ______ to the public once a year.
+1. Gạch *of hand-painted maps*, gạch *in the library's basement rooms*.
+2. Còn: The collection ______ to the public.
+**Lõi: collection + opens.** Bẫy: *open*, chia theo *rooms*.
+:::
+:::type Kiểu 2: Phần chen có hai dấu
+**Dấu hiệu**: dấu phẩy hoặc gạch ngang mở ra rồi đóng lại.
+" Basalt, which forms when lava cools quickly, ______ most of the ocean floor.
+1. Gạch từ dấu phẩy này tới dấu phẩy kia.
+2. Còn: Basalt ______ most of the ocean floor.
+**Lõi: Basalt + covers.** *Forms* và *cools* đã bị gạch cùng phần chen.
+:::
+:::type Kiểu 3: V-ed trông như động từ chính
+**Dấu hiệu**: danh từ + V-ed + *by, in, for*, rồi lại có một động từ nữa.
+" The seeds carried by the wind landed on bare rock.
+1. Hạt giống **được** gió mang: *carried by the wind* là bổ nghĩa.
+2. Hạt giống **đã rơi**: *landed* là động từ chính.
+**Lõi: seeds + landed.** Phép thử: thêm *that were* trước V-ed. "The seeds that were carried" nghe được, vậy đó là bổ nghĩa.
+:::
+:::type Kiểu 4: Hai động từ chung một chủ ngữ
+**Dấu hiệu**: có *and* giữa hai động từ.
+" The curator catalogued the coins and, after months of research, identified their origin.
+1. Gạch *after months of research*.
+2. Curator làm hai việc: *catalogued* **and** *identified*.
+**Lõi: curator + catalogued and identified.** Hai động từ này phải cùng dạng.
+:::
+:::solve Bóc một câu 34 từ
+" Among the most surprising results of the survey, conducted over nine winters by a team of volunteers, was the discovery that several species thought to have left the valley had simply changed the hours at which they fed.
+| Lớp | Gạch hoặc giữ |
+| Among the most surprising results of the survey | cụm giới từ, gạch |
+| conducted over nine winters by a team of volunteers | phần chen, gạch |
+| **was the discovery** | động từ đứng trước chủ ngữ: giữ |
+| that several species ... had simply changed the hours | nội dung của discovery |
+| thought to have left the valley | V-ed bổ nghĩa cho species |
+| at which they fed | mệnh đề quan hệ cho hours |
+Lõi: **the discovery was among the results**. Cả câu nói: các loài ấy không bỏ đi, chúng chỉ đổi giờ ăn.
+:::
+:::sum Nhớ sau chương này
+- Gạch cụm giới từ, phần chen, mệnh đề quan hệ, V-ing và V-ed bổ nghĩa.
+- Danh từ sau *of* không bao giờ là chủ ngữ.
+- Câu mở bằng nơi chốn: tìm chủ ngữ **sau** động từ.
+:::
+=== 03-menh-de
+## Bốn kiểu mảnh câu, và bốn cách chữa
+:::type Kiểu 1: Từ phụ thuộc đứng đầu
+" Although the harbor had been dredged twice.
+**Chữa**: bỏ *Although*, hoặc nối vào câu chính: "Although the harbor had been dredged twice**, large ships still avoided it**."
+:::
+:::type Kiểu 2: Động từ thành V-ing
+" The volunteers sorting shells by color and size.
+**Chữa**: cho V-ing thành động từ chia: "The volunteers **sorted** shells by color and size."
+:::
+:::type Kiểu 3: Which hoặc that nuốt mất động từ
+" The lantern that guided ships into the bay.
+**Chữa**: bỏ *that*: "The lantern **guided** ships into the bay." Hoặc thêm động từ chính: "The lantern that guided ships into the bay **still works**."
+:::
+:::type Kiểu 4: Danh từ được giải thích rồi hết câu
+" A small island known for its white cliffs and rare orchids.
+**Chữa**: thêm động từ hoặc gắn vào câu khác bằng dấu phẩy: "We sailed to Ren, a small island known for its white cliffs and rare orchids."
+:::
+:::solve Giải một câu kiểu đề
+" The physicist Chien-Shiung Wu, whose 1956 experiment overturned a long-held assumption about symmetry in nature, ______ the first woman to lead the American Physical Society.
+| Lựa chọn | Xét |
+| becoming | V-ing, câu không có động từ chính |
+| became | **Đúng.** Wu ... became |
+| who became | *who* nuốt mất động từ |
+| having become | V-ing, thiếu động từ chính |
+Bước quyết định: gạch từ *whose* tới *nature*. Còn "The physicist Chien-Shiung Wu, ______ the first woman". Chỗ trống phải là động từ chia.
+:::
+:::sum Nhớ sau chương này
+- Câu đủ = chủ ngữ + động từ chia, và không có từ phụ thuộc đứng đầu.
+- *However, therefore* **không** làm câu thành mệnh đề phụ. *Although, because* thì có.
+- Câu dài chưa chắc đủ. Câu ngắn như *Few survived.* lại đủ.
+:::
+=== 07-khong-dau
+## Ba dạng câu trong đề
+:::type Dạng 1: Bốn đáp án, một đáp án không dấu
+**Dấu hiệu**: bốn đáp án giống chữ, khác dấu, và có một đáp án trống trơn.
+" Marine biologists studying the reef have ______ the corals recover faster in shaded water.
+- found, that · found: that · found that, · **found that**
+1. *Have found* cần tân ngữ. Tân ngữ là cả mệnh đề *that the corals recover*.
+2. Giữa động từ và tân ngữ: không dấu.
+**Đáp án: found that.**
+:::
+:::type Dạng 2: Danh sách mà mỗi mục đã có dấu phẩy
+**Dấu hiệu**: tên thành phố kèm tên nước, tên người kèm nghề, năm kèm sự kiện.
+" The tour stops in Da Nang, Vietnam; Penang, ______ and Galle, Sri Lanka.
+- Malaysia, · Malaysia · Malaysia: · **Malaysia;**
+**Đáp án: Malaysia;** vì ranh giới trước đó, sau *Vietnam*, đã là chấm phẩy.
+:::
+:::type Dạng 3: Hai tính từ trước danh từ
+**Phép thử**: chèn *and* vào giữa, hoặc đổi chỗ hai tính từ.
+- a **cold, rainy** morning: *cold and rainy* nghe được, vậy **có** dấu phẩy.
+- a **large wooden** boat: *wooden large boat* nghe sai, vậy **không** dấu phẩy.
+:::
+:::sum Nhớ sau chương này
+- Chủ ngữ | động từ | tân ngữ: giữa chúng 0 hoặc 2 dấu.
+- Sau *and* của danh sách: không dấu phẩy.
+- Danh sách phức tạp: mọi ranh giới dùng chấm phẩy.
+:::
+=== 08-however
+:::solve However thuộc về câu nào?
+" The first lighthouse on the point was destroyed by a storm in 1839. Its foundation ______ a second tower was built on it four years later.
+| Lựa chọn | Xét |
+| survived, however, | hai câu đủ nối bằng dấu phẩy |
+| survived; however, | gắn tương phản cho câu *a second tower was built*. Nhưng xây tháp mới **không** trái ngược với việc nền còn lại |
+| survived, however; | **Đúng.** Nền còn lại thì **trái ngược** với việc hải đăng bị phá |
+| survived however | thiếu ranh giới giữa hai câu |
+Đọc câu **trước đó** mới trả lời được. Đây là lý do đề hay cho thêm một câu ở đầu.
+:::
+:::type Bảng chữa nhanh: một ý, ba cách viết đúng
+| Cách | Câu |
+| liên từ FANBOYS | The road was closed**, but** we found a path. |
+| trạng từ nối | The road was closed**; however,** we found a path. |
+| từ phụ thuộc | **Although** the road was closed**,** we found a path. |
+Học thuộc **cả ba**. Đề chỉ thay đổi cách viết, ý không đổi.
+:::
+:::type Câu hỏi thật hay câu hỏi gián tiếp?
+" The committee asked ______
+- where should the statue stand? · where the statue should stand? · where should the statue stand. · **where the statue should stand.**
+Hai điều kiện cùng lúc: **không đảo** và **dấu chấm**. Loại hai đáp án có dấu hỏi trước, rồi loại đáp án đảo ngữ.
+:::
+:::sum Nhớ sau chương này
+- *However* không nối được hai câu. Trước nó phải có chấm hoặc chấm phẩy.
+- Câu nào tạo ra sự ngược chiều thì *however* thuộc câu đó.
+- *Asked, wondered* + từ hỏi: không đảo, kết thúc bằng dấu chấm.
+:::

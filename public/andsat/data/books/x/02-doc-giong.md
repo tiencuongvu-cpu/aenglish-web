@@ -1,7 +1,7 @@
 # Reading tone, irony, and restraint
 % part: Part 1: Tư duy của điểm tuyệt đối
 % desc: Đoạn khó không khó vì từ mà vì người viết không nói thẳng
-> en In hard passages the writer's attitude lives in small words. Learn to hear them.
+> en In hard passages the writer's attitude lives in small words. Learn to hear them. || Ở đoạn khó, thái độ của người viết nằm trong những từ nhỏ. Tập nghe ra chúng.
 Module khó hay dùng văn xuôi nghị luận và truyện, nơi người viết **không nói ra** thái độ. Bốn hiện tượng cần nghe được:
 ## 1. Irony: nói một đằng, ý một nẻo
 " Mr. Vane was the most modest of men, and saw to it that this was known.

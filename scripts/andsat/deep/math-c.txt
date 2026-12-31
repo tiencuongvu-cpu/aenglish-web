@@ -1,0 +1,78 @@
+=== 03-desmos
+## Tám bài giải bằng Desmos, từng phím một
+:::desmos 1. Hệ phương trình
+" If $4x + 3y = 27$ and $2x - y = 1$, what is the value of $x + y$?
+1. Dòng 1: `4x+3y=27`. Dòng 2: `2x-y=1`.
+2. Bấm giao điểm: $(3, 5)$.
+**Đáp án: 8.** Đề hỏi **tổng**, không hỏi $x$.
+:::
+:::desmos 2. Số nghiệm có tham số
+" For what positive value of $k$ does $x^2 + 6x + k = 0$ have exactly one real solution?
+1. Gõ `y=x^2+6x+k`, bấm **add slider: k**.
+2. Kéo tới khi parabol **chạm** trục $x$.
+**Đáp án: 9.** Kiểm tra bằng delta: $36 - 4k = 0$.
+:::
+:::desmos 3. Phương trình căn
+" What is the solution to $\sqrt{3x + 7} = x - 1$?
+1. Dòng 1: `y=sqrt(3x+7)`. Dòng 2: `y=x-1`.
+2. Chỉ có **một** giao điểm: $x = 6$.
+**Đáp án: 6.** Máy tự loại nghiệm ngoại lai $x = -1$, vì hai đồ thị không cắt nhau ở đó.
+:::
+:::desmos 4. Parabol qua ba điểm
+" A quadratic function $f$ satisfies $f(0) = 5$, $f(1) = 2$, and $f(4) = 5$. What is $f(6)$?
+1. Tạo bảng ba điểm.
+2. Gõ `y1 ~ a x1^2 + b x1 + c`: $a = 1$, $b = -4$, $c = 5$.
+3. Gõ `36a+6b+c`.
+**Đáp án: 17.**
+:::
+:::desmos 5. Đường tròn: tâm và bán kính
+" What is the radius of the circle $x^2 + y^2 - 6x + 8y = 0$?
+1. Gõ nguyên phương trình.
+2. Đọc điểm cao nhất $(3, 1)$ và thấp nhất $(3, -9)$.
+3. Đường kính 10.
+**Đáp án: 5.**
+:::
+:::desmos 6. Bất phương trình
+" Which point satisfies $y > 2x - 3$ and $y \le -x + 6$?
+1. Gõ hai bất phương trình, tìm vùng **chồng màu**.
+2. Gõ bốn điểm đáp án, ví dụ `(1,2)`: điểm nằm trong vùng chồng là đúng.
+Cẩn thận: đường **nét đứt** không thuộc nghiệm.
+:::
+:::desmos 7. Giá trị lớn nhất
+" The function $P(x) = -2x^2 + 80x - 350$ gives a shop's daily profit. What is the maximum profit?
+1. Gõ `y=-2x^2+80x-350`.
+2. Không thấy đỉnh? Bấm hình cờ lê, đặt $x$ từ 0 đến 50, $y$ từ $-400$ đến 600.
+3. Đỉnh $(20, 450)$.
+**Đáp án: 450.** Bẫy: 20 là số tạo ra lợi nhuận đó.
+:::
+:::desmos 8. Kiểm tra biểu thức tương đương
+" Which expression is equivalent to $\frac{x^2 - 9}{x^2 + 3x}$ for $x > 0$?
+1. Dòng 1: biểu thức gốc.
+2. Dòng 2: từng đáp án. `(x-3)/x` đè khít.
+**Đáp án: $\frac{x - 3}{x}$.**
+:::
+:::sum Nhớ sau chương này
+- Trước khi gõ, nói được mình tìm **điểm nào**.
+- Không thấy đồ thị: chỉnh khung nhìn, đừng kết luận vô nghiệm.
+- Giao điểm có hai số. Đọc lại đề hỏi số nào.
+:::
+=== 23-spr
+:::type Bốn câu tự điền hay sai, và lý do
+| Đề hỏi | Kết quả tính | Nhập sai | Nhập đúng |
+| What is the value of $2x$? | $x = 3.5$ | 3.5 | 7 |
+| What is the perimeter, in inches? | 2 feet 3 inches | 2.3 | 27 |
+| What fraction of the total? | 12 trên 30 | 12 | 2/5 hoặc 12/30 |
+| What is a possible value of $x$? | $x = 2$ hoặc $x = -\frac{5}{3}$ | 2, -5/3 | 2 |
+:::
+:::solve Kiểm tra một câu trong 10 giây
+" A rectangle's length is 4 more than twice its width. Its area is 48. What is its length?
+1. $w(2w + 4) = 48$, nên $w^2 + 2w - 24 = 0$, $w = 4$.
+2. **Đọc lại câu cuối**: hỏi *length*. $2 \cdot 4 + 4 = 12$.
+3. **Thay ngược**: $4 \cdot 12 = 48$. Đúng.
+**Đáp án: 12.** Người vội nhập 4, và mọi phép tính của họ đều đúng.
+:::
+:::sum Nhớ sau chương này
+- Phân số nhập được thì nhập phân số.
+- Hỗn số không nhập được: đổi ra phân số.
+- Trước khi rời câu: đọc lại **câu cuối** của đề.
+:::

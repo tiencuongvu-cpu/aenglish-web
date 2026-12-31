@@ -1,7 +1,7 @@
 # Sắc thái: khen hay chê, mạnh hay nhẹ
 % part: Phần 10: Công cụ
 % desc: Khi hai đáp án gần nghĩa nhau, hãy hỏi về chiều và cường độ
-> en When two choices share a meaning, compare their charge (positive or negative) and their strength.
+> en When two choices share a meaning, compare their charge (positive or negative) and their strength. || Khi hai đáp án cùng nghĩa, so sắc thái khen chê và độ mạnh nhẹ.
 ## Cùng sự việc, khác lời khen chê
 | Khen | Trung tính | Chê |
 | thrifty | frugal | stingy, parsimonious |

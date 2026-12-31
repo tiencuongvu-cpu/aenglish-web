@@ -1,7 +1,7 @@
 # Transitions and synthesis with a twist
 % part: Part 2: Reading and Writing, câu cực khó
 % desc: Từ nối hiếm gặp và mục tiêu có ba điều kiện
-> en When the usual connector is missing, ask how the writer feels about the second sentence.
+> en When the usual connector is missing, ask how the writer feels about the second sentence. || Khi không có từ nối quen thuộc, hỏi người viết cảm thấy thế nào về câu thứ hai.
 ## Từ nối ít gặp
 | Từ | Dùng khi |
 | If anything, | ý trước đã sai, sự thật còn ngược lại |

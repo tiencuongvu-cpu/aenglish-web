@@ -1,7 +1,7 @@
 # Purpose and structure when the text turns twice
 % part: Part 2: Reading and Writing, câu cực khó
 % desc: Nêu ý, bác lại, rồi bác cả lời bác
-> en Hard passages turn more than once. Label every turn before you look at the choices.
+> en Hard passages turn more than once. Label every turn before you look at the choices. || Đoạn khó rẽ hướng nhiều hơn một lần. Đánh dấu mọi chỗ rẽ trước khi nhìn đáp án.
 Đoạn thường có một cú rẽ. Đoạn khó có hai: quan niệm → phản bác → **khoanh lại chỗ phản bác đúng**. Học sinh giỏi mất điểm vì dừng ở cú rẽ thứ nhất.
 ## Verb ladder
 Các động từ dưới đây xếp từ nhẹ tới mạnh. Đáp án á quân thường lệch đúng một bậc.

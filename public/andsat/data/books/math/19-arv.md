@@ -1,7 +1,7 @@
 # Area and volume
 % part: Phần 5: Geometry and Trigonometry
 % desc: Diện tích, thể tích, và quy tắc tỉ lệ bình phương, lập phương
-> en Scale lengths by k, and areas grow by k squared, volumes by k cubed.
+> en Scale lengths by k, and areas grow by k squared, volumes by k cubed. || Cạnh nhân k thì diện tích nhân k bình phương, thể tích nhân k lập phương.
 Bảng công thức có sẵn trong phần mềm thi. Vẫn nên thuộc để khỏi mở ra.
 | Hình | Công thức |
 | rectangle, triangle | $A = lw$, $A = \frac{1}{2}bh$ |
@@ -12,6 +12,7 @@ Bảng công thức có sẵn trong phần mềm thi. Vẫn nên thuộc để k
 | pyramid | $V = \frac{1}{3}lwh$ |
 | sphere | $V = \frac{4}{3}\pi r^3$ |
 ## Tỉ lệ
+<figure class="bf"><svg viewBox="-22 0 380 180" class="fig" role="img" aria-label="Squares with sides 1, 2 and 3 made of 1, 4 and 9 unit squares"><rect x="14" y="88" width="34" height="34" class="sh"/><text x="31" y="138" text-anchor="middle" style="font-weight:700">cạnh × 1</text><text x="31" y="155" text-anchor="middle">diện tích × 1</text><text x="31" y="172" text-anchor="middle">thể tích × 1</text><rect x="110" y="88" width="34" height="34" class="sh"/><rect x="110" y="54" width="34" height="34" class="sh"/><rect x="144" y="88" width="34" height="34" class="sh"/><rect x="144" y="54" width="34" height="34" class="sh"/><text x="144" y="138" text-anchor="middle" style="font-weight:700">cạnh × 2</text><text x="144" y="155" text-anchor="middle">diện tích × 4</text><text x="144" y="172" text-anchor="middle">thể tích × 8</text><rect x="240" y="88" width="34" height="34" class="sh"/><rect x="240" y="54" width="34" height="34" class="sh"/><rect x="240" y="20" width="34" height="34" class="sh"/><rect x="274" y="88" width="34" height="34" class="sh"/><rect x="274" y="54" width="34" height="34" class="sh"/><rect x="274" y="20" width="34" height="34" class="sh"/><rect x="308" y="88" width="34" height="34" class="sh"/><rect x="308" y="54" width="34" height="34" class="sh"/><rect x="308" y="20" width="34" height="34" class="sh"/><text x="291" y="138" text-anchor="middle" style="font-weight:700">cạnh × 3</text><text x="291" y="155" text-anchor="middle">diện tích × 9</text><text x="291" y="172" text-anchor="middle">thể tích × 27</text></svg><figcaption>Đếm ô vuông: cạnh gấp 3 thì cần 9 ô.</figcaption></figure>
 | Cạnh nhân với | Diện tích nhân với | Thể tích nhân với |
 | 2 | 4 | 8 |
 | 3 | 9 | 27 |
@@ -72,3 +73,8 @@ Bảng công thức có sẵn trong phần mềm thi. Vẫn nên thuộc để k
 :::
 %end
 @qs Bài luyện chương 19: m.ava.11.s m.avd.12.s m.avb.13.s m.avc.14.s m.avb.15 m.xm.16.s
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
+@qs Vượt đề thật: r.h4.5 r.h4.6 r.h4.7 r.h4.8
+%end

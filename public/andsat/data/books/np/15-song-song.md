@@ -2,7 +2,7 @@
 % part: Phần 3: Form, Structure, and Sense
 % desc: Các quy tắc nhỏ còn lại, mỗi quy tắc đáng giá một câu
 ## Song song
-> en Items in a list, and the two halves of a pair, must have the same form.
+> en Items in a list, and the two halves of a pair, must have the same form. || Các mục trong danh sách, và hai vế của một cặp, phải cùng dạng.
 | Cấu trúc | Đúng |
 | A, B, and C | to grind, to stretch, and **to clean** |
 | not only A but also B | not only **for** its speed but also **for** its silence |
@@ -15,7 +15,7 @@ So cánh với cánh, giá với giá. Dùng **that of** (số ít) hoặc **tho
 " The climate of Lima is milder than [C:that of] Cusco.
 Với hai đối tượng dùng so sánh hơn (the shorter of the two), từ ba trở lên dùng so sánh nhất.
 ## Động từ nguyên thể sau lời đề nghị
-> en After recommend, suggest, insist, demand, require, or propose + that, use the base form of the verb.
+> en After recommend, suggest, insist, demand, require, or propose + that, use the base form of the verb. || Sau các động từ yêu cầu, đề nghị + that, dùng động từ nguyên thể không to.
 " The board recommended that every ferry [V:carry] enough rafts.
 Không carries, không carried, kể cả khi câu ở quá khứ. Bị động: that the bridge **be** closed. Phủ định: that he **not** speak. Cũng áp dụng sau it is essential that, it is important that.
 Ngoại lệ về nghĩa: suggest và insist khi mang nghĩa "cho thấy" và "khẳng định" thì chia bình thường. "The data suggest that the valley **was** farmed."

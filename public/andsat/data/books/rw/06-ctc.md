@@ -1,7 +1,7 @@
 # Cross-Text Connections
 % part: Phần 2: Craft and Structure
 % desc: Hai đoạn ngắn, hai ý kiến: tác giả đoạn 2 sẽ nói gì về đoạn 1?
-> en Say each author's position in one short sentence. Then ask exactly where the two positions meet or split.
+> en Say each author's position in one short sentence. Then ask exactly where the two positions meet or split. || Nói quan điểm của mỗi tác giả bằng một câu ngắn. Rồi hỏi hai quan điểm gặp nhau hay tách nhau ở đâu.
 Mỗi module thường chỉ có một câu, nhưng nó dài và nhiều học sinh sợ. Thực ra đây là dạng có quy trình rõ nhất.
 ## Bốn bước
 1. **Đọc câu hỏi trước.** Xem ai sẽ đáp lại ai. Đa số hỏi: *how would the author of Text 2 most likely respond to ... in Text 1?*
@@ -60,3 +60,8 @@ Mỗi module thường chỉ có một câu, nhưng nó dài và nhiều học s
 :::
 %end
 @qs Bài luyện chương 6: r.p4.11 r.b1.6 r.p4.7 r.p4.8 r.p1.13 r.b1.8 r.p4.10
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Không bấm giờ ở lần đầu: làm chậm, và nói được vì sao **từng** đáp án sai.
+@qs Vượt đề thật: r.y2.9 r.y2.10
+%end

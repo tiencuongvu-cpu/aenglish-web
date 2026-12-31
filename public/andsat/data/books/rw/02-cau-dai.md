@@ -1,7 +1,7 @@
 # Đọc câu dài không bị lạc
 % part: Phần 1: Nền móng
 % desc: Tìm lõi câu, gấp phần chen, và đọc theo cụm
-> en Find the main subject and the main verb first. Everything else only adds detail.
+> en Find the main subject and the main verb first. Everything else only adds detail. || Tìm chủ ngữ chính và động từ chính trước. Mọi thứ khác chỉ thêm chi tiết.
 Câu tiếng Anh học thuật dài vì nó nhét nhiều thông tin phụ vào giữa. Tiếng Việt thích nhiều câu ngắn nối nhau. Bởi vậy học sinh Việt thường biết hết từ mà vẫn không hiểu câu. Kỹ năng cần luyện là **gấp phần phụ lại**.
 ## Ba bước tháo một câu
 1. **Tìm động từ chia đầu tiên không nằm trong mệnh đề phụ.** Đó là động từ chính.

@@ -2,7 +2,7 @@
 % part: Phần 11: Họ từ, đồng nghĩa, trái nghĩa
 % desc: 16 nhóm từ gần nghĩa và điểm khác quyết định
 Khi hai đáp án "đều đúng nghĩa tiếng Việt", câu trả lời nằm ở **điểm khác**. Chương này tách từng nhóm bằng đúng một câu hỏi.
-> en Synonyms overlap, but they are never identical. Ask what each one adds.
+> en Synonyms overlap, but they are never identical. Ask what each one adds. || Từ đồng nghĩa trùng nhau một phần, không bao giờ y hệt. Hỏi xem mỗi từ thêm điều gì.
 ## Làm giảm
 | Từ | Dùng khi | Ví dụ |
 | mitigate | giảm tác hại | mitigate the damage |

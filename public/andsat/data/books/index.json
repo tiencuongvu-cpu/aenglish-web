@@ -6,9 +6,9 @@
   "g": ";",
   "who": "Cho cả hai khóa, đọc trước tiên.",
   "d": "Mọi quy tắc mà Digital SAT kiểm tra, và chỉ những quy tắc đó, giảng từ gốc cho người nói tiếng Việt.",
-  "q": 84,
+  "q": 88,
   "pdf": "adsat-np.pdf",
-  "mb": 1.7,
+  "mb": 2.8,
   "ch": [
    {
     "n": "01",
@@ -121,6 +121,20 @@
     "t": "Quy trình 15 giây, bảng tra và bài tổng hợp",
     "p": "Phần 4: Tổng hợp",
     "d": "Gom 15 chương vào một trang, rồi kiểm tra bằng 12 câu trộn"
+   },
+   {
+    "n": "17",
+    "f": "17-goc-hiem.md",
+    "t": "Bảy quy tắc ít gặp nhưng dễ mất điểm",
+    "p": "Phần 5: Sổ tay",
+    "d": "Restrictive và nonrestrictive, such as, so sánh sai đối tượng, đại từ không rõ, whom, giả định, hơn kém"
+   },
+   {
+    "n": "18",
+    "f": "18-loi-nguoi-viet.md",
+    "t": "Mười hai lỗi do thói quen tiếng Việt",
+    "p": "Phần 5: Sổ tay",
+    "d": "Vì sao học sinh Việt sai khác học sinh Mỹ, và cách sửa từng lỗi"
    }
   ]
  },
@@ -133,7 +147,7 @@
   "d": "Một nghìn từ học thuật chia 40 bài theo chủ đề. Mỗi từ có phiên âm, họ từ, đồng nghĩa, trái nghĩa, collocation và hai câu ví dụ. Có 40 gốc từ và các nhóm từ dễ nhầm.",
   "q": 106,
   "pdf": "adsat-tv.pdf",
-  "mb": 5,
+  "mb": 12.6,
   "ch": [
    {
     "n": "01",
@@ -494,9 +508,9 @@
   "g": "¶",
   "who": "Sách chính của khóa Basic 1400.",
   "d": "Mỗi dạng câu một chương: dấu hiệu nhận ra, cách nghĩ từng bước, câu mẫu mổ xẻ kỹ, rồi bài luyện từ dễ tới khó.",
-  "q": 127,
+  "q": 145,
   "pdf": "adsat-rw.pdf",
-  "mb": 2.5,
+  "mb": 3.7,
   "ch": [
    {
     "n": "01",
@@ -609,6 +623,13 @@
     "t": "Bài trộn 27 câu, 32 phút",
     "p": "Phần 5: Vào phòng thi",
     "d": "Đúng thứ tự và số câu của một module thật"
+   },
+   {
+    "n": "17",
+    "f": "17-bay.md",
+    "t": "Từ điển đáp án sai",
+    "p": "Phần 6: Sổ tay",
+    "d": "Mười kiểu đáp án sai lặp lại trong mọi dạng, cách nhận ra và cách gọi tên"
    }
   ]
  },
@@ -619,9 +640,9 @@
   "g": "x²",
   "who": "Sách chính của khóa Basic 1400.",
   "d": "Đủ 19 kỹ năng Toán của đề, kèm từ vựng Toán tiếng Anh và cách dùng máy tính đồ thị.",
-  "q": 174,
+  "q": 250,
   "pdf": "adsat-math.pdf",
-  "mb": 3.8,
+  "mb": 6.5,
   "ch": [
    {
     "n": "01",
@@ -790,6 +811,20 @@
     "t": "Bài trộn 22 câu, 35 phút",
     "p": "Phần 6: Vào phòng thi",
     "d": "Đúng số câu và thời gian của một module thật"
+   },
+   {
+    "n": "25",
+    "f": "25-goc-nho.md",
+    "t": "Mười hai góc nhỏ hay bị bỏ qua",
+    "p": "Phần 7: Sổ tay",
+    "d": "Các ý ít ra nhưng vẫn ra: căn thức, hàm hợp, đọc hàm từ bảng, lãi kép, histogram, box plot, đường khớp, lượng giác radian"
+   },
+   {
+    "n": "26",
+    "f": "26-so-tay-cong-thuc.md",
+    "t": "Sổ tay công thức: đề cho gì, phải thuộc gì",
+    "p": "Phần 7: Sổ tay",
+    "d": "Hai trang để in ra dán góc học tập, kèm bảng dịch câu hỏi sang phép tính"
    }
   ]
  },
@@ -800,9 +835,9 @@
   "g": "1600",
   "who": "Sách chính của khóa Intensive 1600.",
   "d": "Những câu phân loại 1500 và 1600: mỗi câu có phần cách nghĩ, lời giải và lý do đáp án á quân vẫn thua.",
-  "q": 192,
+  "q": 238,
   "pdf": "adsat-x.pdf",
-  "mb": 3.5,
+  "mb": 5.2,
   "ch": [
    {
     "n": "01",
@@ -922,6 +957,20 @@
     "t": "Hard simulation: 22 câu Math, 35 phút",
     "p": "Part 4: Ngày thi",
     "d": "Khó hơn module khó thật. Mục tiêu: 18 câu"
+   },
+   {
+    "n": "18",
+    "f": "18-doan-dai.md",
+    "t": "Long passages: đoạn dài hơn đề thật",
+    "p": "Part 5: Vượt đề thật",
+    "d": "16 đoạn, trung bình hơn 170 từ, dài hơn mức tối đa 150 từ của đề"
+   },
+   {
+    "n": "19",
+    "f": "19-toan-vuot-suc.md",
+    "t": "Math overload: 30 câu cực khó, 50 phút",
+    "p": "Part 5: Vượt đề thật",
+    "d": "Dài hơn module thật 8 câu, và mọi câu đều ở mức cực khó"
    }
   ]
  },
@@ -931,17 +980,17 @@
   "s": "11 dạng, bốn mức khó, có lời giải",
   "g": "✓",
   "who": "Bài về nhà cho cả hai khóa.",
-  "d": "Hơn 390 câu khác với sách chính, xếp theo dạng và mức khó, cộng bốn module trộn tính giờ. Câu nào cũng giải thích từng đáp án sai.",
-  "q": 394,
+  "d": "Hơn 450 câu khác với sách chính, xếp theo dạng và mức khó, cộng bốn module trộn và hai module dài hơn đề thật, tính giờ. Câu nào cũng giải thích từng đáp án sai.",
+  "q": 460,
   "pdf": "adsat-bt.pdf",
-  "mb": 5.3,
+  "mb": 6.8,
   "ch": [
    {
     "n": "01",
     "f": "01-cach-dung.md",
     "t": "Cách dùng tập bài tập này",
     "p": "Mở đầu",
-    "d": "11 dạng, bốn mức khó, rồi bốn module trộn tính giờ"
+    "d": "11 dạng, bốn mức khó, bốn module trộn tính giờ, rồi hai module vượt sức dài và khó hơn đề thật"
    },
    {
     "n": "02",
@@ -1047,6 +1096,20 @@
     "t": "Module trộn 4: mức khó",
     "p": "Phần 5: Module trộn tính giờ",
     "d": "27 câu, 32 phút, đúng thứ tự dạng câu của đề thật"
+   },
+   {
+    "n": "17",
+    "f": "17-vuot-suc-1.md",
+    "t": "Module vượt sức 1: 33 câu, 40 phút",
+    "p": "Phần 6: Vượt đề thật",
+    "d": "Dài hơn và khó hơn module thật (27 câu, 32 phút), để ngày thi thấy đề thật nhẹ hơn"
+   },
+   {
+    "n": "18",
+    "f": "18-vuot-suc-2.md",
+    "t": "Module vượt sức 2: 33 câu, 40 phút",
+    "p": "Phần 6: Vượt đề thật",
+    "d": "Dài hơn và khó hơn module thật (27 câu, 32 phút), để ngày thi thấy đề thật nhẹ hơn"
    }
   ]
  },
@@ -1056,17 +1119,17 @@
   "s": "19 kỹ năng, bốn mức khó, có lời giải",
   "g": "±",
   "who": "Bài về nhà cho cả hai khóa.",
-  "d": "Hơn 370 câu theo từng kỹ năng và bốn module trộn tính giờ, lời giải từng bước và cách bấm máy khi nhanh hơn.",
-  "q": 373,
+  "d": "Hơn 500 câu theo từng kỹ năng, bốn module trộn và hai module dài hơn đề thật, lời giải từng bước và cách bấm máy khi nhanh hơn.",
+  "q": 509,
   "pdf": "adsat-bm.pdf",
-  "mb": 6,
+  "mb": 8.4,
   "ch": [
    {
     "n": "01",
     "f": "01-cach-dung.md",
     "t": "Cách dùng tập bài tập này",
     "p": "Mở đầu",
-    "d": "19 kỹ năng, bốn mức khó, rồi bốn module trộn tính giờ"
+    "d": "19 kỹ năng, bốn mức khó, bốn module trộn tính giờ, rồi hai module vượt sức dài và khó hơn đề thật"
    },
    {
     "n": "02",
@@ -1228,6 +1291,20 @@
     "t": "Module trộn 4: mức khó",
     "p": "Phần 5: Module trộn tính giờ",
     "d": "22 câu, 35 phút, từ dễ tới khó như đề thật"
+   },
+   {
+    "n": "25",
+    "f": "25-vuot-suc-1.md",
+    "t": "Module vượt sức 1: 30 câu, 50 phút",
+    "p": "Phần 6: Vượt đề thật",
+    "d": "Dài hơn và khó hơn module thật (22 câu, 35 phút), để ngày thi thấy đề thật nhẹ hơn"
+   },
+   {
+    "n": "26",
+    "f": "26-vuot-suc-2.md",
+    "t": "Module vượt sức 2: 30 câu, 50 phút",
+    "p": "Phần 6: Vượt đề thật",
+    "d": "Dài hơn và khó hơn module thật (22 câu, 35 phút), để ngày thi thấy đề thật nhẹ hơn"
    }
   ]
  },
@@ -1237,10 +1314,10 @@
   "s": "Giáo án khóa Basic 1400 và khóa 1600",
   "g": "GV",
   "who": "Cho thầy cô dạy trực tuyến hoặc tại lớp.",
-  "d": "Giáo án từng buổi: mục tiêu, thời lượng, câu hỏi gợi mở, lỗi học sinh sẽ mắc và bài về nhà.",
+  "d": "Giáo án từng buổi: mục tiêu, thời lượng, câu hỏi gợi mở có đáp án, lời dẫn, lỗi học sinh sẽ mắc, cách chia trình độ và bài về nhà.",
   "q": 238,
   "pdf": "adsat-gv.pdf",
-  "mb": 4.5,
+  "mb": 7.8,
   "ch": [
    {
     "n": "01",

@@ -1,7 +1,7 @@
 # Transitions
 % part: Phần 4: Writing
 % desc: Chọn từ nối theo quan hệ giữa hai câu, không theo cảm giác
-> en Cover the choices. Name the relationship between the two sentences first, then find the word for it.
+> en Cover the choices. Name the relationship between the two sentences first, then find the word for it. || Che đáp án. Gọi tên quan hệ giữa hai câu trước, rồi mới tìm từ hợp với nó.
 Mỗi module có khoảng hai đến ba câu Transitions, và đây là điểm rất dễ lấy nếu làm đúng thứ tự: **đặt tên quan hệ trước, nhìn từ sau**.
 ## Bảng từ nối theo quan hệ
 | Quan hệ | Từ thường gặp | Từ khó hơn |
@@ -73,3 +73,8 @@ Mỗi module có khoảng hai đến ba câu Transitions, và đây là điểm 
 :::
 %end
 @qs Bài luyện chương 12: r.p1.37 r.b1.25 r.p1.38 r.b1.24 r.p1.40 r.b1.27
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Không bấm giờ ở lần đầu: làm chậm, và nói được vì sao **từng** đáp án sai.
+@qs Vượt đề thật: r.y2.37 r.y2.38
+%end

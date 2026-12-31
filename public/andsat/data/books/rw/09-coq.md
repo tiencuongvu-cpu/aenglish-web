@@ -1,7 +1,7 @@
 # Command of Evidence: bảng và biểu đồ
 % part: Phần 3: Information and Ideas
 % desc: Số liệu đúng chưa đủ, phải là số liệu chứng minh đúng ý
-> en Most wrong choices report the numbers correctly. They are wrong because they do not support the point.
+> en Most wrong choices report the numbers correctly. They are wrong because they do not support the point. || Phần lớn đáp án sai báo đúng số liệu. Chúng sai vì không đỡ cho ý cần nói.
 Đây là điều quan trọng nhất của chương: **đọc đúng bảng không đủ để chọn đúng**. Thường hai hoặc ba đáp án có số liệu chính xác. Chỉ một đáp án phục vụ luận điểm.
 ## Thứ tự làm, tiết kiệm nhất
 1. **Đọc câu cuối của đoạn**, chỗ có luận điểm. Gạch từ chìa khóa: *largest, only, regardless of, opposite, over time*.
@@ -66,3 +66,8 @@
 :::
 %end
 @qs Bài luyện chương 9: r.p4.28 r.p1.21 r.b1.17 r.p4.24 r.p4.25 r.p1.22 r.p4.26
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Không bấm giờ ở lần đầu: làm chậm, và nói được vì sao **từng** đáp án sai.
+@qs Vượt đề thật: r.y2.21 r.y2.22
+%end

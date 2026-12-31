@@ -1,7 +1,7 @@
 # Evaluating statistical claims
 % part: Phần 4: Data Analysis
 % desc: Hai chữ random quyết định được kết luận đến đâu
-> en Random selection lets you generalize. Random assignment lets you claim a cause.
+> en Random selection lets you generalize. Random assignment lets you claim a cause. || Chọn mẫu ngẫu nhiên thì được nói cho cả nhóm lớn. Chia nhóm ngẫu nhiên thì được nói nguyên nhân.
 | | Có chia nhóm ngẫu nhiên (random assignment) | Không chia nhóm |
 | **Có chọn mẫu ngẫu nhiên** (random selection) | Nguyên nhân, cho cả tổng thể | Chỉ có liên hệ, cho cả tổng thể |
 | **Không chọn mẫu ngẫu nhiên** | Nguyên nhân, chỉ cho người giống người tham gia | Chỉ có liên hệ, chỉ trong nhóm này |
@@ -47,3 +47,8 @@ Hỏi người vừa ra khỏi phòng gym về thói quen tập thể dục củ
 :::
 %end
 @qs Bài luyện chương 18: m.clc.11 m.cla.12 m.clb.13 m.cla.14 m.clb.15
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
+@qs Vượt đề thật: r.h3.53 r.h3.54 r.h3.55 r.h3.56
+%end

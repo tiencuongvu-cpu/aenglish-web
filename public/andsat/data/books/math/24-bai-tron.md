@@ -1,7 +1,7 @@
 # Bài trộn 22 câu, 35 phút
 % part: Phần 6: Vào phòng thi
 % desc: Đúng số câu và thời gian của một module thật
-> en One sitting, 35 minutes. Use the calculator only when it is the shorter way.
+> en One sitting, 35 minutes. Use the calculator only when it is the shorter way. || Làm một mạch, 35 phút. Chỉ dùng máy khi đó là đường ngắn hơn.
 Đặt đồng hồ 35 phút. Làm hết rồi mới xem lời giải.
 @qs Câu 1 đến 8, dễ: m.le1e.31.s m.lfa.32 m.pca.33 m.sya.34 m.ava.35 m.eqa.36 m.nfa.37 m.pra.38
 @qs Câu 9 đến 16, vừa: m.le2c.31 m.inc.32 m.nfc.33 m.neb.34 m.pcb.35.s m.d1d.36 m.cic.37 m.trb.38

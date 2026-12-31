@@ -1,7 +1,7 @@
 # Động từ chia hay V-ing, to V, V-ed?
 % part: Phần 3: Form, Structure, and Sense
 % desc: Mỗi câu cần đúng một động từ chính cho mỗi chủ ngữ
-> en Count the clauses. Each clause needs exactly one finite verb. An extra verb needs a connector; a missing verb leaves a fragment.
+> en Count the clauses. Each clause needs exactly one finite verb. An extra verb needs a connector; a missing verb leaves a fragment. || Đếm mệnh đề. Mỗi mệnh đề cần đúng một động từ chia. Thừa động từ thì cần từ nối, thiếu thì thành mảnh câu.
 ## Dấu hiệu nhận ra
 Bốn đáp án trộn dạng chia (estimated, estimates) với dạng không chia (estimating, to estimate, having estimated). Đề không hỏi thì. Đề hỏi: chỗ này **có cần** động từ chính không?
 ## Hai trường hợp

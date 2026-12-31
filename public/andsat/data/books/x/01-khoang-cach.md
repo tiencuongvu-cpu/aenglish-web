@@ -1,7 +1,7 @@
 # From 1400 to 1600
 % part: Part 1: Tư duy của điểm tuyệt đối
 % desc: Những điểm cuối không nằm ở kiến thức mới mà ở độ chính xác khi suy nghĩ
-> en At 1400 you know most of the material. The last two hundred points come from precision: seeing exactly why the second-best answer loses.
+> en At 1400 you know most of the material. The last two hundred points come from precision: seeing exactly why the second-best answer loses. || Ở mức 1400 bạn đã biết gần hết kiến thức. 200 điểm cuối đến từ sự chính xác: thấy rõ vì sao đáp án đứng thứ hai vẫn thua.
 Cuốn này viết cho học sinh đã đạt khoảng 1400 trở lên, hoặc đã xong khóa Basic 1400. Phần giảng dùng nhiều tiếng Anh hơn vì ở mức này bạn cần **nghĩ bằng tiếng Anh** khi làm bài. Chỗ nào ý tinh tế mới giải thích bằng tiếng Việt.
 ## Con số để hình dung
 Mỗi đề có 98 câu, trong đó vài câu thử nghiệm không tính điểm. Bảng quy đổi mỗi đề một khác, nhưng để đạt gần 1600 thì thường chỉ được sai khoảng 0 đến 2 câu mỗi phần. Vì vậy cách học khác hẳn:

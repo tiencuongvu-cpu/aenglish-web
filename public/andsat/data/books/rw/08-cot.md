@@ -1,7 +1,7 @@
 # Command of Evidence: bằng chứng bằng lời
 % part: Phần 3: Information and Ideas
 % desc: Tìm phát hiện ủng hộ, làm yếu, hoặc minh họa cho một luận điểm
-> en Break the claim into parts. The right evidence matches every part, not just one.
+> en Break the claim into parts. The right evidence matches every part, not just one. || Tách luận điểm thành từng phần. Bằng chứng đúng khớp với mọi phần, không chỉ một phần.
 | Câu hỏi | Việc phải làm |
 | Which finding, if true, would most directly **support** the hypothesis? | Chọn điều sẽ xảy ra nếu giả thuyết đúng |
 | Which finding, if true, would most directly **weaken/undermine**? | Chọn điều không thể xảy ra nếu giả thuyết đúng |
@@ -73,3 +73,8 @@ Luận điểm thường có **hai ý** nối bằng *and, but, even though*. C�
 :::
 %end
 @qs Bài luyện chương 8: r.p1.17 r.p4.22 r.b1.12 r.p4.18 r.p4.19 r.p1.19 r.p4.20 r.b1.15
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Không bấm giờ ở lần đầu: làm chậm, và nói được vì sao **từng** đáp án sai.
+@qs Vượt đề thật: r.y2.17 r.y2.18
+%end

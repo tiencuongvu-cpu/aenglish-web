@@ -1,7 +1,7 @@
 # Inferences
 % part: Phần 3: Information and Ideas
 % desc: Hoàn thành lập luận: kết luận nào bắt buộc phải theo sau?
-> en An inference is not a guess. It is the smallest step that the facts force you to take.
+> en An inference is not a guess. It is the smallest step that the facts force you to take. || Suy luận không phải là đoán. Đó là bước nhỏ nhất mà dữ kiện buộc bạn phải đi.
 Câu hỏi luôn là: *Which choice most logically completes the text?* Chỗ trống nằm cuối đoạn. Nhiệm vụ của bạn là nói nốt câu mà tác giả sắp nói.
 ## Cách nghĩ: gom dữ kiện rồi cộng
 1. Đánh số từng dữ kiện trong đoạn. Thường có ba.
@@ -64,3 +64,8 @@ Dữ kiện: đèn tắt, xe không ở sân, thư nằm ngoài cửa.
 :::
 %end
 @qs Bài luyện chương 10: r.p1.23 r.p4.33 r.b1.19 r.p4.29 r.p4.30 r.p1.25 r.b1.21 r.p4.31 r.b1.23
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Không bấm giờ ở lần đầu: làm chậm, và nói được vì sao **từng** đáp án sai.
+@qs Vượt đề thật: r.y2.25 r.y2.26
+%end

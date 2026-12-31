@@ -14,7 +14,7 @@ const open = (k, part, book) => { const s = C.SKILLS[k], l = C.LESSONS[k], r = R
 ${dash(l.what)}
 ${l.steps.map((x, i) => `${i + 1}. ${dash(x)}`).join('\n')}
 > warn ${l.traps.map(dash).join(' ')}
-> tip Học lại lý thuyết: chương ${r[0]} sách ${book}${k === 'BOU' || k === 'FSS' ? ' và sách Ngữ pháp cho DSAT' : ''}. Câu cực khó: chương ${r[1]} sách Intensive 1600. Thời gian gợi ý cho cả chương: ${r[2]} phút, chưa kể chữa bài.
+> tip Học lại lý thuyết: chương ${r[0]} sách ${book}${k === 'BOU' || k === 'FSS' ? ' và sách Ngữ pháp cho DSAT' : ''}. Câu cực khó: chương ${r[1]} sách Intensive 1600. Thời gian gợi ý cho cả chương: ${Math.round(r[2] * (book === 'Math' ? 1.35 : 1) / 5) * 5} phút, chưa kể chữa bài.
 `; };
 const how = (book, n) => `## Cách dùng
 1. Làm xong **một nhóm** (ví dụ Khởi động) rồi mới xem lời giải của nhóm đó.
@@ -23,7 +23,7 @@ const how = (book, n) => `## Cách dùng
 4. Trên web, câu sai tự vào sổ lỗi và được hẹn ngày làm lại.
 | Khóa | Làm nhóm nào |
 | Khóa Basic 1400 | Khởi động, Vừa sức, Khó. Nhóm Cực khó để dành cho tháng cuối |
-| Khóa 1600 | Làm thẳng nhóm Khó và Cực khó. Sai câu Khó nào thì quay lại nhóm Vừa sức của dạng đó |
+| Khóa 1600 | Làm thẳng nhóm Khó và Cực khó, cuối khóa làm hai **module vượt sức**. Sai câu Khó nào thì quay lại nhóm Vừa sức của dạng đó |
 > think Làm ít câu mà nói được lý do của từng câu thì tiến nhanh hơn làm nhiều câu rồi chỉ đếm điểm. Đặt mục tiêu theo **số câu đã chữa kỹ**, không theo số câu đã làm.
 > en Do one group, check it, and explain every mistake before you go on.
 ## Bảng theo dõi
@@ -32,12 +32,15 @@ Ghi số câu đúng vào ô, làm lại sau hai tuần và ghi cạnh số cũ.
 ${n}`;
 // ---------- Reading & Writing
 const R = Object.keys(C.SKILLS).filter(k => C.SKILLS[k][0] === 'R'), M = Object.keys(C.SKILLS).filter(k => C.SKILLS[k][0] === 'M'), num = id => id.match(/\d+/g).map(Number);
-const pool = {}; for (const k of R) { pool[k] = {}; for (const d of 'EMHX') pool[k][d] = bank.filter(q => q.skill === k && q.d === d && (/^r\.p([5-9]|1[0-6])\./.test(q.id) || /^r\.x([3-9]|1[0-3])\./.test(q.id))).sort((a, b) => num(a.id)[0] - num(b.id)[0] || num(a.id)[1] - num(b.id)[1]).map(q => q.id); }
+const taken = new Set(['rw', 'np', 'x', 'tv'].flatMap(b => fs.readdirSync(`${D}/${b}`).flatMap(f => fs.readFileSync(`${D}/${b}/${f}`, 'utf8').match(/\br\.[a-z]+\d*\.\d+/g) || [])));
+const old = id => /^r\.(p[1-4]|b\d|x[12])\./.test(id);
+const pool = {}; for (const k of R) { pool[k] = {}; for (const d of 'EMHX') pool[k][d] = bank.filter(q => q.skill === k && q.d === d && !taken.has(q.id) && (/^r\.p([5-9]|1[0-6])\./.test(q.id) || /^r\.x([3-9]|1[0-3])\./.test(q.id) || old(q.id))).sort((a, b) => old(a.id) - old(b.id) || num(a.id)[0] - num(b.id)[0] || num(a.id)[1] - num(b.id)[1]).map(q => q.id); }
+for (const k of R) pool[k].Y = bank.filter(q => q.skill === k && /^r\.y2\./.test(q.id) && !taken.has(q.id)).map(q => q.id);
 const take = (k, d, n) => { const p = pool[k][d]; if (p.length < n) throw Error(`${k} ${d}: only ${p.length}`); return p.splice(0, n); };
 const cnt = { E: 6, M: 9, H: 7, X: 4 }, part = k => ({ 'Craft and Structure': 1, 'Information and Ideas': 2, 'Standard English Conventions': 3, 'Expression of Ideas': 4 })[C.SKILLS[k][1]];
 w('bt', '01-cach-dung', `# Cách dùng tập bài tập này
 % part: Mở đầu
-% desc: 11 dạng, bốn mức khó, rồi bốn module trộn tính giờ
+% desc: 11 dạng, bốn mức khó, bốn module trộn tính giờ, rồi hai module vượt sức dài và khó hơn đề thật
 Tập này đi kèm sách Reading & Writing. Mỗi chương là một dạng câu, chia bốn nhóm từ dễ tới cực khó. Câu nào cũng có lời giải và lý do từng đáp án sai.
 ${how('Reading & Writing', R.map((k, i) => `| ${i + 2}. ${C.SKILLS[k][2]} | __/6 | __/9 | __/7 | __/4 |`).join('\n'))}`);
 R.forEach((k, i) => w('bt', `${n2(i + 2)}-${k.toLowerCase()}`, open(k, `Phần ${part(k)}: ${C.SKILLS[k][1]}`, 'Reading & Writing') + Object.keys(cnt).map(d => `@qs ${LV[d]}: ${take(k, d, cnt[d]).join(' ')}`).join('\n')));
@@ -53,16 +56,29 @@ ${G4.map(([dom, t]) => `@qs ${dom}, ${t}: ${R.filter(k => C.SKILLS[k][1] === dom
 1. Đếm số câu sai theo **dạng**, không theo tổng.
 2. Dạng nào sai từ hai câu trở lên: làm lại nhóm ${name === 'khó' ? 'Khó' : 'Vừa sức'} của dạng đó ở phần trên.
 3. Viết một dòng "lần sau khi thấy ... mình sẽ ..." cho mỗi câu sai.`));
+/* longer and harder than the real module: 33 questions, 40 minutes */
+const overload = (n, qs, min, real, body) => `# Module vượt sức ${n}: ${qs} câu, ${min} phút
+% part: Phần 6: Vượt đề thật
+% desc: Dài hơn và khó hơn module thật (${real}), để ngày thi thấy đề thật nhẹ hơn
+> en Longer and harder than the real thing, on purpose. Train heavy, race light.
+Module thật có ${real}. Module này có **${qs} câu trong ${min} phút**, chỉ gồm câu Khó và Cực khó. Làm khi bạn đã đúng từ hai phần ba nhóm Khó trở lên.
+> warn Đừng lấy số câu đúng ở đây để đoán điểm thi. Đúng ${Math.round(qs * .6)} câu đã là tốt; mục tiêu là giữ được sự tỉnh táo tới câu cuối.
+${body}
+## Chữa bài
+1. Chia bài làm ba đoạn: đầu, giữa, cuối. Sai dồn vào đoạn cuối là do **sức bền**: tuần sau lại làm một module vượt sức. Sai rải đều là do **kiến thức**: quay về chương của dạng đó.
+2. Mỗi câu Cực khó sai: viết ra dấu hiệu mà đáng lẽ bạn phải thấy.
+3. Hai tuần sau làm lại đúng module này, đặt mục tiêu hơn 5 câu.`;
+[1, 2].forEach(i => w('bt', `${16 + i}-vuot-suc-${i}`, overload(i, 33, 40, '27 câu, 32 phút', G4.map(([dom]) => `@qs ${dom}: ${R.filter(k => C.SKILLS[k][1] === dom).flatMap(k => [...take(k, 'H', { CTC: 1, CID: 1, COT: 1, INF: 1, BOU: 4, FSS: 3, TRA: 3 }[k] ?? 2), ...take(k, 'Y', 1)]).join(' ')}`).join('\n'))));
 // ---------- Math
 const T = {}; for (const k of M) { T[k] = { E: [], M: [], H: [], X: [] }; G.templates.filter(t => t.skill === k).forEach(t => T[k][t.d].push(t.id)); }
 const use = {}, mk = (k, d) => { const L = T[k][d], c = use[k + d] = (use[k + d] || 0) + 1, id = L[(c - 1) % L.length], base = 200 + c * 7; for (let s = base; ; s++) { const spr = c % 3 === 0; const q = G.make(id, s, spr ? 1 : 0); const got = `m.${id}.${s}${spr && q.type === 'spr' ? '.s' : ''}`; const key = q.q + q.fig; if (!mk.seen.has(key)) { mk.seen.add(key); return got; } } }; mk.seen = new Set();
-const mc = { E: 3, M: 5, H: 4, X: 3 }, mpart = { Algebra: 1, 'Advanced Math': 2, 'Problem-Solving and Data Analysis': 3, 'Geometry and Trigonometry': 4 };
+const PATH = require(P + '/js/mathpath.js').SK, hand = (k, d) => PATH[k].sets.find(s => s.d === d).ids.filter(id => /^r\./.test(id)), mc = { E: 3, M: 5, H: 4, X: 3 }, mpart = { Algebra: 1, 'Advanced Math': 2, 'Problem-Solving and Data Analysis': 3, 'Geometry and Trigonometry': 4 };
 w('bm', '01-cach-dung', `# Cách dùng tập bài tập này
 % part: Mở đầu
-% desc: 19 kỹ năng, bốn mức khó, rồi bốn module trộn tính giờ
+% desc: 19 kỹ năng, bốn mức khó, bốn module trộn tính giờ, rồi hai module vượt sức dài và khó hơn đề thật
 Tập này đi kèm sách Math. Mỗi chương là một kỹ năng. Câu nào cũng có lời giải từng bước, lỗi dẫn tới từng đáp án sai, và cách làm trên máy tính đồ thị khi nó nhanh hơn.
-${how('Math', M.map((k, i) => `| ${i + 2}. ${C.SKILLS[k][2]} | __/3 | __/5 | __/4 | __/3 |`).join('\n'))}`);
-M.forEach((k, i) => w('bm', `${n2(i + 2)}-${k.toLowerCase()}`, open(k, `Phần ${mpart[C.SKILLS[k][1]]}: ${C.SKILLS[k][1]}`, 'Math') + Object.keys(mc).map(d => `@qs ${LV[d]}: ${Array.from({ length: mc[d] }, () => mk(k, d)).join(' ')}`).join('\n')));
+${how('Math', M.map((k, i) => `| ${i + 2}. ${C.SKILLS[k][2]} | __/3 | __/5 | __/8 | __/3 |`).join('\n'))}`);
+M.forEach((k, i) => w('bm', `${n2(i + 2)}-${k.toLowerCase()}`, open(k, `Phần ${mpart[C.SKILLS[k][1]]}: ${C.SKILLS[k][1]}`, 'Math') + Object.keys(mc).map(d => `@qs ${LV[d]}: ${[...Array.from({ length: mc[d] }, () => mk(k, d)), ...(d === 'H' ? hand(k, 'H') : [])].join(' ')}`).join('\n')));
 const soft = ['LE1E LFE PCTE SYSE ARVE EQVE NLFE', 'LE2M INQM NLEM NLFM PCTM DAT1M CIRM TRIM', 'SYSH NLEH NLFH ANGH EQVH LFH PRBM'], hard = ['LE2M EQVM RATM DAT2M TRIM INQM NLEM', 'LE1H LFH EQVH NLFH PCTH ARVH CIRH INFSH', 'SYSX NLEX NLFX EQVX DAT1X CIRX TRIX'];
 [[soft, 'vừa sức'], [soft, 'vừa sức'], [hard, 'khó'], [hard, 'khó']].forEach(([m, name], i) => w('bm', `${21 + i}-module-${i + 1}`, `# Module trộn ${i + 1}: mức ${name}
 % part: Phần 5: Module trộn tính giờ
@@ -74,4 +90,6 @@ ${m.map((s, j) => `@qs ${['Câu 1 đến 7', 'Câu 8 đến 15', 'Câu 16 đến
 1. Với mỗi câu sai, ghi loại lỗi: đọc đề, kiến thức, hay tính toán.
 2. Lỗi đọc đề từ hai câu trở lên: ôn chương 2 sách Math trước khi làm module tiếp theo.
 3. Câu đúng mà quá hai phút: đọc phần Mẹo và Trên máy tính đồ thị để tìm đường ngắn hơn.`));
+const over = [['Câu 1 đến 10', 'H'], ['Câu 11 đến 20', 'H'], ['Câu 21 đến 30', 'X']], heavy = ['LE1 LF SYS EQV NLE NLF PCT DAT1 TRI CIR', 'LE2 INQ EQV NLF RAT INFS ARV ANG NLE CIR', 'SYS LE1 EQV NLE NLF PCT ARV TRI CIR LF'];
+[1, 2].forEach(i => w('bm', `${24 + i}-vuot-suc-${i}`, overload(i, 30, 50, '22 câu, 35 phút', over.map(([t, d], j) => `@qs ${t}: ${heavy[j].split(' ').map(k => mk(k, d)).join(' ')}`).join('\n'))));
 console.log('bt', fs.readdirSync(D + '/bt').length, 'bm', fs.readdirSync(D + '/bm').length);

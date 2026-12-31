@@ -2,7 +2,7 @@
 % part: Phần 11: Họ từ, đồng nghĩa, trái nghĩa
 % desc: Đề đặt từ trái nghĩa ở nửa kia của câu, nên hãy nhớ theo cặp
 Câu Words in Context rất hay có hai vế ngược nhau: *although, but, unlike, far from, rather than*. Vế kia chứa đúng **từ trái nghĩa** với từ cần điền. Ai nhớ theo cặp sẽ thấy đáp án trước khi nhìn bốn lựa chọn.
-> en Find the contrast word, find the opposite, and the blank fills itself.
+> en Find the contrast word, find the opposite, and the blank fills itself. || Tìm từ báo tương phản, tìm từ trái nghĩa, và chỗ trống tự lộ ra.
 ## Lập luận và bằng chứng
 | Từ | Trái nghĩa |
 | corroborate, substantiate | refute, undermine |

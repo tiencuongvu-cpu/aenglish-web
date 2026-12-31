@@ -1,7 +1,7 @@
 # Ratios, rates, and units
 % part: Phần 4: Data Analysis
 % desc: Tỉ lệ, tốc độ và đổi đơn vị không bao giờ nhầm nhân với chia
-> en Write units as fractions and cancel them. If the units come out right, the operation was right.
+> en Write units as fractions and cancel them. If the units come out right, the operation was right. || Viết đơn vị thành phân số rồi triệt tiêu. Đơn vị ra đúng thì phép tính đúng.
 ## Phần và tổng
 Tỉ lệ 3 to 4 nghĩa là $3k$ và $4k$, tổng $7k$. Hỏi kỹ: đề so **phần với phần** (3:4) hay **phần với tổng** ($\frac{3}{7}$)?
 ## Đổi đơn vị bằng triệt tiêu
@@ -73,3 +73,8 @@ density = mass ÷ volume. Muốn khối lượng thì nhân, muốn thể tích 
 :::
 %end
 @qs Bài luyện chương 12: m.raa.11.s m.rab.12.s m.rac.13.s m.raa.14 m.rab.15 m.xq.16.s
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
+@qs Vượt đề thật: r.h3.5 r.h3.6 r.h3.7 r.h3.8
+%end

@@ -1,7 +1,7 @@
 # Grammar under camouflage
 % part: Part 2: Reading and Writing, câu cực khó
 % desc: Quy tắc vẫn cũ, chỉ có câu dài hơn và giấu kỹ hơn
-> en No new rules appear in hard grammar questions. The old rules are hidden behind longer sentences.
+> en No new rules appear in hard grammar questions. The old rules are hidden behind longer sentences. || Câu ngữ pháp khó không có quy tắc mới. Quy tắc cũ nấp sau câu dài hơn.
 Muốn trên 1500, bạn phải đúng **100%** nhóm này. Mọi câu khó đều là một quy tắc cũ cộng một lớp ngụy trang:
 | Ngụy trang | Cách lột |
 | Chủ ngữ là cả mệnh đề (*What..., Whether...*) | Tìm động từ chia đầu tiên ngoài mệnh đề |

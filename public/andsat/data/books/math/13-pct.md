@@ -1,7 +1,7 @@
 # Percentages
 % part: Phần 4: Data Analysis
 % desc: Mọi bài phần trăm là một phép nhân. Câu hỏi duy nhất: phần trăm của cái gì?
-> en Turn every percent change into one multiplier. Then multiply.
+> en Turn every percent change into one multiplier. Then multiply. || Đổi mọi thay đổi phần trăm thành một số nhân, rồi nhân.
 | Câu chữ | Số nhân |
 | 18% of | 0,18 |
 | increased by 18% | 1,18 |
@@ -72,3 +72,8 @@ $\frac{\text{mới} - \text{cũ}}{\text{cũ}} \cdot 100$. Mẫu số luôn là s
 :::
 %end
 @qs Bài luyện chương 13: m.pca.11.s m.pcb.12.s m.pcd.13.s m.pcc.14 m.pcb.15 m.xe.16.s
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
+@qs Vượt đề thật: r.h3.13 r.h3.14 r.h3.15 r.h3.16
+%end

@@ -1,7 +1,7 @@
 # Rhetorical Synthesis
 % part: Phần 4: Writing
 % desc: Ghi chú của học sinh và một mục tiêu: chỉ mục tiêu quyết định đáp án
-> en Read the goal first. The right choice does exactly what the goal asks, and every fact in it comes from the notes.
+> en Read the goal first. The right choice does exactly what the goal asks, and every fact in it comes from the notes. || Đọc mục tiêu trước. Đáp án đúng làm đúng điều mục tiêu yêu cầu, và mọi dữ kiện đều lấy từ ghi chú.
 Đây là dạng trông dài nhất và làm nhanh nhất nếu biết chỗ nhìn. Câu nằm cuối module, khi bạn mệt, nên hãy làm theo máy.
 ## Quy trình 40 giây
 1. **Bỏ qua ghi chú.** Đọc thẳng câu hỏi, tìm mục tiêu: *The student wants to ...*
@@ -65,3 +65,8 @@
 :::
 %end
 @qs Bài luyện chương 13: r.p4.38 r.b1.29 r.p1.42 r.p4.34 r.b1.31 r.p4.35 r.p1.43 r.p4.37
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Không bấm giờ ở lần đầu: làm chậm, và nói được vì sao **từng** đáp án sai.
+@qs Vượt đề thật: r.y2.41 r.y2.42
+%end

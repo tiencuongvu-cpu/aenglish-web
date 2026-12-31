@@ -1,7 +1,7 @@
 # Data that argues
 % part: Part 2: Reading and Writing, câu cực khó
 % desc: Hai hiệu số, tỉ lệ bên trong nhóm, và nghịch lý Simpson
-> en All four choices may be true. Only one does the job the sentence needs done.
+> en All four choices may be true. Only one does the job the sentence needs done. || Cả bốn đáp án có thể đều đúng sự thật. Chỉ một cái làm đúng việc mà câu văn cần.
 ## Ba công việc khó nhất của số liệu
 1. **Difference of differences.** "X matters more in A than in B" cần **bốn** con số, hai hiệu.
 2. **Rates within groups.** Tỉ lệ chung có thể ngược với tỉ lệ trong từng nhóm. Đó là **Simpson's paradox**: nhóm nộp nhiều vào phòng khó sẽ có tỉ lệ chung thấp dù phòng nào cũng nhận họ nhiều hơn.

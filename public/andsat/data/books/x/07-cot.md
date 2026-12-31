@@ -1,7 +1,7 @@
 # Evidence that separates two stories
 % part: Part 2: Reading and Writing, câu cực khó
 % desc: Bằng chứng chỉ có giá trị khi câu chuyện kia không giải thích được nó
-> en Evidence supports a claim only if the rival explanation cannot predict the same thing.
+> en Evidence supports a claim only if the rival explanation cannot predict the same thing. || Bằng chứng chỉ ủng hộ một luận điểm khi lời giải thích đối thủ không dự đoán được đúng điều ấy.
 ## The rival-story method
 Với mọi câu hỏi *support* hay *weaken*, viết hai câu chuyện:
 - **Story A**: điều nhà nghiên cứu nói.

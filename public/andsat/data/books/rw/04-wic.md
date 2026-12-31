@@ -1,7 +1,7 @@
 # Words in Context
 % part: Phần 2: Craft and Structure
 % desc: Chọn từ hợp nghĩa nhất với chỗ trống, hoặc giải nghĩa một từ trong đoạn
-> en Predict your own word for the blank before you look at the choices. Then pick the choice closest to your word.
+> en Predict your own word for the blank before you look at the choices. Then pick the choice closest to your word. || Tự đoán một từ cho chỗ trống trước khi nhìn đáp án. Rồi chọn đáp án gần từ đó nhất.
 Đây là dạng đông câu nhất và mở đầu mỗi module. Có hai kiểu:
 | Kiểu | Câu hỏi | Tỉ lệ |
 | **Điền chỗ trống** | Which choice completes the text with the most logical and precise word or phrase? | Rất nhiều |
@@ -78,3 +78,8 @@ Bỏ từ được hỏi đi, coi như chỗ trống, rồi làm y hệt. Đáp 
 :::
 %end
 @qs Bài luyện chương 4: r.p1.1 r.p1.2 r.p1.4 r.p1.7
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Không bấm giờ ở lần đầu: làm chậm, và nói được vì sao **từng** đáp án sai.
+@qs Vượt đề thật: r.y2.1 r.y2.2
+%end

@@ -1,7 +1,7 @@
 # Thì của động từ
 % part: Phần 3: Form, Structure, and Sense
 % desc: Đề chỉ hỏi một điều: việc này xảy ra khi nào so với những việc khác trong đoạn?
-> en Let the time clues and the surrounding verbs choose the tense for you.
+> en Let the time clues and the surrounding verbs choose the tense for you. || Để từ chỉ thời gian và các động từ xung quanh chọn thì giúp bạn.
 ## Chỉ cần sáu thì
 | Thì | Dùng khi | Manh mối |
 | simple present: flies | thói quen, sự thật, kể nội dung sách, phim | every autumn, often, in the novel |

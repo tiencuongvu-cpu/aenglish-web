@@ -18,7 +18,7 @@ const body = q => `<div class="q" lang="en">${Q.passage(q)}</div>${Q.stem(q)}`;
 const noId = h => h.replace(/ id="(ex|spr|sprp)"/g, '').replace(/ for="spr"/g, '');
 const live = (id, n) => { const q = E.get(id); return q ? `<div class="card bq" data-bq="${id}"><p class="row"><b class="qn">${n}</b>${Q.tags(q)}</p>${body(q)}<div class="ba">${noId(Q.choices(q, {}))}${q.type === 'spr' ? '<p><button type="button" class="btn s" data-bk="spr">Kiểm tra</button></p>' : ''}</div></div>` : ''; };
 /* coloured boxes: "> kind text" for one line, ":::kind Title" ... ":::" for several blocks */
-const BOX = { vn: ['VN', 'Học sinh Việt Nam hay vấp'], tip: ['★', 'Mẹo'], warn: ['!', 'Cẩn thận'], en: ['EN', 'In English'], think: ['?', 'Cách nghĩ'], rule: ['§', 'Quy tắc'], sum: ['✓', 'Nhớ nhanh'], desmos: ['∿', 'Trên Desmos'], type: ['#', 'Dạng bài'], solve: ['▸', 'Giải mẫu'], cmp: ['⇄', 'So sánh'] };
+const BOX = { vn: ['VN', 'Học sinh Việt Nam hay vấp'], tip: ['★', 'Mẹo'], warn: ['!', 'Cẩn thận'], en: ['EN', 'In English'], think: ['?', 'Cách nghĩ'], rule: ['§', 'Quy tắc'], sum: ['✓', 'Nhớ nhanh'], desmos: ['∿', 'Trên Desmos'], type: ['#', 'Dạng bài'], solve: ['▸', 'Giải mẫu'], key: ['✎', 'Đáp án'], cmp: ['⇄', 'So sánh'] };
 const box = (k, t, h) => `<div class="co ${k}"><p class="bxh"><i aria-hidden="true">${BOX[k][0]}</i>${inl(t || BOX[k][1])}</p>${h}</div>`;
 let DEEP = {}; const deep = () => Object.keys(DEEP).length ? Promise.resolve() : get('data/books/words.json', 'json').then(d => { DEEP = d; });
 const wcard = v => { const d = DEEP[v.w] || {}, m = /^\((.*?)\) (.*)$/.exec(v.m) || [0, '', v.m], [sy, co] = (v.s || '').split('; '), row = (k, t) => t ? `<div><dt>${k}</dt><dd lang="en">${inl(t)}</dd></div>` : '';
@@ -36,10 +36,11 @@ function render(src, P) {
     else if (/^\d+\. /.test(l)) out.push(`<ol class="st">${take(x => /^\d+\. /.test(x)).map(x => `<li><span>${inl(x.replace(/^\d+\. /, ''))}</span></li>`).join('')}</ol>`);
     else if (l.startsWith('|')) out.push(table(take(x => x.startsWith('|')).map(x => x.replace(/^\|\s*|\s*\|$/g, '').split(/\s*\|\s*/))));
     else if (l.startsWith('" ')) out.push(`<blockquote class="q" lang="en">${take(x => x.startsWith('" ')).map(x => `<p>${inl(x.slice(2))}</p>`).join('')}</blockquote>`);
+    else if (l.startsWith('> en ')) { const [e, v] = l.slice(5).split(' || '); out.push(box('en', '', `<p lang="en">${inl(e)}</p>${v ? `<p class="mu">${inl(v)}</p>` : ''}`)); i++; }
     else if (/^> [a-z]+ /.test(l)) { const [, k, t] = /^> (\w+) (.*)$/.exec(l), h = /^\*\*([^*]+?)[.:]?\*\* (.+)$/.exec(t); out.push(box(k, h && h[1].length < 60 ? h[1] : '', `<p>${inl(h && h[1].length < 60 ? h[2] : t)}</p>`)); i++; }
     else if (l.startsWith(':::')) { const [, k, t] = /^:::(\w+) ?(.*)$/.exec(l); i++; const a = take(x => x.trim() !== ':::'); i++; const r = render(a.join('\n'), P && {}); out.push(box(k, t, r.html)); }
     else if (l.startsWith('@vs ')) { i++; out.push(`<h4>${inl(l.slice(4))}</h4><div class="vs">${take(x => x.startsWith('- ')).map(x => { const [a, r] = x.slice(2).split(' => '), [b, w] = r.split(' || '); return `<div><p class="no" lang="en"><i>✗</i><span>${inl(a)}</span></p><p class="ok" lang="en"><i>✓</i><span>${inl(b)}</span></p>${w ? `<p class="wy2">${inl(w)}</p>` : ''}</div>`; }).join('')}</div>`); }
-    else if (l.startsWith('<svg')) { out.push(l); i++; }
+    else if (/^<(svg|figure)/.test(l)) { out.push(l); i++; }
     else if (l.startsWith('@words ')) { out.push(`<div class="wds">${words(+l.slice(7)).map(wcard).join('')}</div>`); i++; }
     else if (l.startsWith('@recall2 ')) { const W = words(+l.slice(9)).filter(v => (DEEP[v.w] || {}).x); drill('Dùng từ trong câu học thuật', W.map(v => { const [g, f] = gap({ ...v, x: DEEP[v.w].x }); return [g, f, f === v.w ? '' : `Từ gốc: ${v.w}`]; })); i++; }
     else if (l.startsWith('@opp ')) { const W = words(+l.slice(5)).filter(v => (DEEP[v.w] || {}).a); drill('Tìm từ trái nghĩa trong bài', W.slice(0, 12).map(v => [`Từ nào trong bài trái nghĩa với *${DEEP[v.w].a.split(', ')[0]}*?`, v.w, v.m])); i++; }

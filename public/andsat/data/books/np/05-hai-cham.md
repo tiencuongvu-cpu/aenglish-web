@@ -1,7 +1,7 @@
 # Dấu hai chấm và gạch ngang
 % part: Phần 2: Boundaries, ranh giới câu
 % desc: Hai dấu báo hiệu "sau đây là lời giải thích"
-> en A colon must follow a complete sentence. What comes after it explains, lists, or names what came before.
+> en A colon must follow a complete sentence. What comes after it explains, lists, or names what came before. || Trước dấu hai chấm phải là câu đủ. Phần sau nó giải thích, liệt kê, hoặc gọi tên điều vừa nói.
 ## Quy tắc hai chấm chỉ có một nửa bắt buộc
 Phần **trước** dấu hai chấm phải là câu đủ. Phần **sau** là gì cũng được: một từ, một cụm, một danh sách, hoặc cả một câu, miễn nó làm rõ phần trước.
 | Sau hai chấm là | Ví dụ |

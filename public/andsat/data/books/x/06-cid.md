@@ -1,7 +1,7 @@
 # Central ideas behind images
 % part: Part 2: Reading and Writing, câu cực khó
 % desc: Bỏ hình ảnh đi, tác giả đang nói một điều rất đơn giản
-> en Strip the images and restate the point in plain words. The right answer sounds plain too.
+> en Strip the images and restate the point in plain words. The right answer sounds plain too. || Gỡ hết hình ảnh, nói lại ý bằng lời thường. Đáp án đúng nghe cũng rất bình thường.
 ## Three steps for essays
 1. **Underline the turn.** Thường là *but, yet, I would rather, what matters is*.
 2. **Translate the image.** Cây cầu, người phục vụ, câu văn khập khiễng: mỗi hình ảnh thay cho một ý trơn.

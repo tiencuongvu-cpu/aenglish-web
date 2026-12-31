@@ -1,13 +1,14 @@
 # Data and geometry at the limit
 % part: Part 3: Math, câu cực khó
 % desc: Phần trăm lồng nhau, ép giá trị, tỉ lệ diện tích, đường tròn và tam giác ẩn
-> en Draw it, label it, and look for a hidden right triangle.
+> en Draw it, label it, and look for a hidden right triangle. || Vẽ ra, ghi số vào, và tìm tam giác vuông đang nấp.
 ## Dữ liệu
 - **Phần trăm không có số**: đặt tổng 100. Hai phần trăm trên hai gốc khác nhau thì **không** cộng được.
 - **Greatest possible value**: ép mọi số khác về mức nhỏ nhất **được phép**. Đọc kỹ *distinct*, *positive*, *integer*.
 - **Làm chung**: tốc độ cộng được, thời gian thì không.
 - **Tổng đổi khi lấy ra**: viết mẫu số mới.
 ## Hình học
+<figure class="bf"><svg viewBox="0 0 412 190" class="fig" role="img" aria-label="A chord of length 16 at distance 6 from the center of a circle with radius 10"><circle cx="110" cy="95" r="80" class="ln"/><path d="M46 143H174" class="cv"/><path d="M110 95V143" class="ln" style="stroke:#c4244f;stroke-width:2.5"/><path d="M110 95L174 143" class="ln" style="stroke:#0f7446;stroke-width:2.5"/><path d="M110 133H120V143" class="ln"/><circle cx="110" cy="95" r="4" style="fill:#c4244f"/><text x="102" y="122" text-anchor="end" style="fill:#c4244f;font-weight:700">6</text><text x="150" y="114" text-anchor="start" style="fill:#0f7446;font-weight:700">10</text><text x="142" y="158" text-anchor="middle" style="fill:#2643f5;font-weight:700">8</text><text x="222" y="80" text-anchor="start">Bán kính 10, dây cách tâm 6</text><text x="222" y="98" text-anchor="start" style="fill:#2643f5;font-weight:700">6² + 8² = 10²</text><text x="222" y="116" text-anchor="start">dây dài 2 · 8 = 16</text></svg><figcaption>Hidden right triangle: bán kính, nửa dây cung, khoảng cách từ tâm.</figcaption></figure>
 | Thấy | Vẽ thêm |
 | dây cung | đường vuông góc từ tâm, chia đôi dây |
 | tiếp tuyến | bán kính tới tiếp điểm, góc 90° |

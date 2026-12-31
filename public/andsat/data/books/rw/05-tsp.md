@@ -1,7 +1,7 @@
 # Text Structure and Purpose
 % part: Phần 2: Craft and Structure
 % desc: Đoạn này để làm gì, được dựng thế nào, và câu gạch chân giữ vai trò gì
-> en This question asks what the text does, not what it says.
+> en This question asks what the text does, not what it says. || Câu này hỏi đoạn văn làm gì, không hỏi nó nói gì.
 Ba cách hỏi, một cách nghĩ:
 | Câu hỏi | Phải trả lời |
 | Which choice best states the **main purpose** of the text? | Viết đoạn này **để làm gì** |
@@ -74,3 +74,8 @@ Câu "Bees also visit flowers in winter" **nói** rằng ong đi hoa cả mùa �
 :::
 %end
 @qs Bài luyện chương 5: r.p1.10 r.p1.11 r.p4.1 r.b1.2 r.p4.2 r.b1.5 r.p4.3 r.b1.4
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Không bấm giờ ở lần đầu: làm chậm, và nói được vì sao **từng** đáp án sai.
+@qs Vượt đề thật: r.y2.5 r.y2.6
+%end

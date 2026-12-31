@@ -1,7 +1,7 @@
 # Words in Context at the top level
 % part: Part 2: Reading and Writing, câu cực khó
 % desc: Khi cả bốn từ đều hợp chủ đề, chỉ logic của câu quyết định
-> en At this level the clue is a relationship, not a synonym. Find the logic, then the word.
+> en At this level the clue is a relationship, not a synonym. Find the logic, then the word. || Ở mức này, gợi ý là một quan hệ chứ không phải từ đồng nghĩa. Tìm logic trước, tìm từ sau.
 Ở câu dễ, manh mối là một từ gần nghĩa. Ở câu khó, manh mối là một **quan hệ**: đối lập, nghịch lý, đính chính. Ba khung hay gặp:
 | Khung | Chỗ trống phải là |
 | not X but ______ / less X than ______ | thứ **khác** X, dù X rất hợp chủ đề |

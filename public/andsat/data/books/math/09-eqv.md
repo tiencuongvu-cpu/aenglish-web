@@ -1,7 +1,7 @@
 # Equivalent expressions
 % part: Phần 3: Advanced Math
 % desc: Khai triển, phân tích thành nhân tử, lũy thừa, phân thức
-> en Two expressions are equivalent when they give the same value for every x. Test one value and you can eliminate.
+> en Two expressions are equivalent when they give the same value for every x. Test one value and you can eliminate. || Hai biểu thức tương đương khi cho cùng giá trị với mọi x. Thử một giá trị là loại được đáp án.
 ## Hằng đẳng thức phải thuộc
 | Tên trong tiếng Anh | Công thức |
 | difference of squares | $a^2 - b^2 = (a - b)(a + b)$ |
@@ -94,3 +94,8 @@ Chỉ được rút gọn **nhân tử**, không rút gọn số hạng. $\frac{
 :::
 %end
 @qs Bài luyện chương 9: m.eqa.11 m.eqb.12 m.eqc.13 m.eqe.14.s m.eqd.15 m.eqf.16
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
+@qs Vượt đề thật: r.h2.5 r.h2.6 r.h2.7 r.h2.8
+%end

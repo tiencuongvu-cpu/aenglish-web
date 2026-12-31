@@ -2,7 +2,7 @@
 % part: Phần 1: Lập luận
 % desc: Vì sao đúng 1.000 từ này, và 25 phút mỗi ngày nên trôi qua thế nào
 Mỗi đề Digital SAT thường có khoảng 10 câu Words in Context, đứng đầu cả hai module. Từ vựng còn quyết định tốc độ đọc của 40 câu còn lại. Nhưng đề không hỏi định nghĩa. Đề đưa một đoạn văn thiếu một chữ và hỏi: chữ nào **khớp logic** của đoạn?
-> en The SAT never asks "What does this word mean?" It asks "Which word fits this exact context?"
+> en The SAT never asks "What does this word mean?" It asks "Which word fits this exact context?" || SAT không bao giờ hỏi "từ này nghĩa là gì". Đề hỏi "từ nào vừa khít với ngữ cảnh này".
 ## 1.000 từ này được chọn thế nào
 - Từ học thuật dùng được trong nhiều ngành: khoa học, lịch sử, nghệ thuật, xã hội. Không có thuật ngữ hẹp.
 - 40 bài theo chủ đề, mỗi bài 25 từ, và 5 chương cuối học theo **họ từ**, gốc từ, đồng nghĩa, trái nghĩa. Từ cùng chủ đề đứng cạnh nhau để bạn thấy sắc thái khác nhau giữa chúng.

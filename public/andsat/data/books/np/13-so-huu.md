@@ -1,7 +1,7 @@
 # Sở hữu cách và số nhiều
 % part: Phần 3: Form, Structure, and Sense
 % desc: Dấu phẩy trên đặt ở đâu, và khi nào không cần
-> en First ask how many. Then ask whether the noun owns the word after it.
+> en First ask how many. Then ask whether the noun owns the word after it. || Hỏi "mấy?" trước. Rồi hỏi danh từ đó có sở hữu từ đứng sau không.
 ## Hai câu hỏi cho mỗi danh từ
 1. Một hay nhiều?
 2. Danh từ này có sở hữu danh từ đứng ngay sau không?

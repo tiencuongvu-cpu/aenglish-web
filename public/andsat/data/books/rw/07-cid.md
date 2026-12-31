@@ -1,7 +1,7 @@
 # Central Ideas and Details
 % part: Phần 3: Information and Ideas
 % desc: Ý chính của cả đoạn, hoặc một chi tiết đoạn nói rõ
-> en The central idea covers the whole text. A detail answers only what the question asks, in the words of the text.
+> en The central idea covers the whole text. A detail answers only what the question asks, in the words of the text. || Ý chính phủ cả đoạn. Câu hỏi chi tiết thì trả lời đúng điều được hỏi, theo lời của đoạn.
 | Câu hỏi | Kiểu |
 | Which choice best states the **main idea** of the text? | Ý chính |
 | **According to the text**, what is true about ...? | Chi tiết |
@@ -59,3 +59,8 @@ Câu hỏi về nhân vật không hỏi bạn tưởng tượng. Mỗi tính t�
 :::
 %end
 @qs Bài luyện chương 7: r.p1.14 r.p4.17 r.p4.13 r.b1.10 r.p4.14 r.p1.16 r.p4.15 r.b1.11
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Không bấm giờ ở lần đầu: làm chậm, và nói được vì sao **từng** đáp án sai.
+@qs Vượt đề thật: r.y2.13 r.y2.14
+%end

@@ -6,7 +6,7 @@ Khi cả hai bên chỗ trống đều là câu đủ, chỉ có ba cách nối 
 | dấu chấm **.** | The dam broke. The valley flooded. |
 | chấm phẩy **;** | The dam broke; the valley flooded. |
 | phẩy + liên từ **, and** | The dam broke, and the valley flooded. |
-> en Two complete sentences need a period, a semicolon, or a comma plus a FANBOYS conjunction. A comma alone is never enough.
+> en Two complete sentences need a period, a semicolon, or a comma plus a FANBOYS conjunction. A comma alone is never enough. || Hai câu đủ cần dấu chấm, chấm phẩy, hoặc dấu phẩy cộng FANBOYS. Một mình dấu phẩy không bao giờ đủ.
 **FANBOYS** là bảy liên từ duy nhất: for, and, nor, but, or, yet, so. Không có từ nào khác. However, therefore, then, thus, also **không** nằm trong nhóm này.
 ## Ba lỗi đề luôn đưa ra
 | Lỗi | Tên | Ví dụ sai |

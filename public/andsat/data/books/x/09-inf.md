@@ -1,7 +1,7 @@
 # Inference with no spare facts
 % part: Part 2: Reading and Writing, câu cực khó
 % desc: Mỗi dữ kiện là một ràng buộc. Kết luận đúng dùng hết mọi ràng buộc
-> en Treat each fact as a constraint. The answer is the only choice that satisfies all of them.
+> en Treat each fact as a constraint. The answer is the only choice that satisfies all of them. || Coi mỗi dữ kiện là một ràng buộc. Đáp án là lựa chọn duy nhất thỏa tất cả.
 ## Constraint table
 Với đoạn khó, kẻ một bảng nhỏ trong đầu hoặc trên nháp: bốn đáp án, và mỗi dữ kiện một cột. Đánh dấu dữ kiện nào đáp án **giải thích được**. Đáp án đúng có đủ dấu.
 Ví dụ với bài những chiếc bình có đóng dấu tên:

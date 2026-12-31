@@ -1,7 +1,7 @@
 # Probability
 % part: Phần 4: Data Analysis
 % desc: Xác suất từ bảng: chọn đúng mẫu số là xong
-> en Find the group you are choosing from. That group is the denominator.
+> en Find the group you are choosing from. That group is the denominator. || Tìm nhóm mà bạn đang chọn từ đó. Nhóm ấy là mẫu số.
 Xác suất = số trường hợp cần ÷ số trường hợp trong nhóm được chọn.
 | | Grade 11 | Grade 12 | Total |
 | Bus | 30 | 20 | 50 |
@@ -67,3 +67,8 @@ P(không A) $= 1 -$ P(A). Có $\frac{7}{20}$ là green thì $\frac{13}{20}$ là 
 :::
 %end
 @qs Bài luyện chương 16: m.pra.11 m.prb.12 m.prc.13.s m.pra.14 m.prb.15 m.xp.16.s
+%deep
+## Vượt đề thật
+Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
+@qs Vượt đề thật: r.h3.37 r.h3.38 r.h3.39 r.h3.40
+%end

@@ -1,7 +1,7 @@
 # Advanced Math at the limit
 % part: Part 3: Math, câu cực khó
 % desc: Parabol, tham số trong delta, hàm mũ và đa thức
-> en Before you expand anything, look for a factor, a vertex, or a common base.
+> en Before you expand anything, look for a factor, a vertex, or a common base. || Trước khi khai triển, hãy tìm nhân tử chung, đỉnh, hoặc cơ số chung.
 ## Bản đồ phản xạ
 | Đề nói | Viết ngay |
 | exactly one solution, tangent, touches | $b^2 - 4ac = 0$ |

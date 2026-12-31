@@ -1,7 +1,7 @@
 # Algebra at the limit
 % part: Part 3: Math, câu cực khó
 % desc: Tham số, số nghiệm, hàm lồng nhau và bài toán lời văn nhiều điều kiện
-> en Parameters are just numbers you have not met yet. Treat them as numbers.
+> en Parameters are just numbers you have not met yet. Treat them as numbers. || Tham số chỉ là con số mình chưa biết. Hãy đối xử với nó như một con số.
 ## Số nghiệm, viết gọn
 | Điều kiện | Một ẩn $ax + b = cx + d$ | Hệ hai đường thẳng |
 | một nghiệm | $a \ne c$ | hệ số góc khác nhau |

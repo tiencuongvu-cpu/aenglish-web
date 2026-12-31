@@ -1,0 +1,160 @@
+#SYN X
+N Astronomer Vera Rubin measured how fast stars move around the centers of galaxies.
+N Stars far from the center were expected to move more slowly than those near it.
+N Rubin found that they move at about the same speed.
+N Many astronomers explain this by unseen "dark matter," whose gravity pulls on the stars.
+N A few propose instead that gravity itself works differently at large distances.
+N No one has yet detected dark matter directly.
+Q The student wants to present Rubin's finding and make clear that its explanation is still debated. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Rubin found that outer stars move as fast as inner ones, which most astronomers attribute to dark matter but a few to gravity's behaving differently.
+- Rubin found that outer stars move as fast as inner ones, which proved to astronomers that galaxies contain large amounts of unseen dark matter. || "Proved" trái với "still debated"; ghi chú nói chưa ai phát hiện trực tiếp.
+- Many astronomers believe in dark matter, although no one has detected it directly and a few propose that gravity works differently at large distances. || Có tranh luận, nhưng thiếu phát hiện của Rubin.
+- Rubin measured the speeds of stars, which had been expected to move more slowly far from the center of a galaxy than they do near the center of it. || Có kỳ vọng, không có kết quả hay tranh luận.
+K Mục tiêu có hai vế: (1) finding, (2) still debated. Chấm từng đáp án theo hai ô. Chú ý động từ quá mạnh: proved, showed that... contain. Một từ sai mức chắc chắn là loại.
+E Kết quả (sao ngoài nhanh bằng sao trong) + hai cách giải thích còn cạnh tranh.
+#SYN X
+N The dodo was a flightless bird on the island of Mauritius.
+N Dutch sailors reached the island in 1598; the last accepted sighting of a dodo was in 1662.
+N The bird is often said to have been hunted to extinction for food.
+N Several sailors wrote that its meat was tough and unpleasant.
+N Rats and pigs brought by ships ate its eggs.
+N Few dodo bones have been found among the food remains at the Dutch settlement.
+Q The student wants to challenge the common account of the dodo's extinction and offer a more likely cause. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ With few dodo bones among the settlers' food remains, egg-eating rats and pigs are a likelier cause of the extinction than hunting is.
+- With few dodo bones among the settlers' food remains, it is unlikely that the birds were hunted to extinction in order to provide meat. || Bác thuyết cũ, thiếu nguyên nhân mới.
+- Rats and pigs that came on ships ate the eggs of the dodo, which disappeared from the island within 64 years of the first Dutch landing. || Có nguyên nhân, không cho biết đang bác điều gì.
+- Although several sailors wrote that its meat was tough and unpleasant, the dodo was hunted for food until the last of the birds had died. || Giữ nguyên thuyết cũ.
+K Hai việc: CHALLENGE (cần nhắc thuyết săn bắn + bằng chứng chống lại) và OFFER (cần nguyên nhân thay thế). Đáp án làm một nửa rất tốt vẫn là đáp án sai.
+E Ít xương trong rác thức ăn (chống thuyết săn) + chuột, lợn ăn trứng (nguyên nhân thay).
+#SYN X
+N Psychologists tested whether handwriting helps children learn letters.
+N Group 1 wrote letters by hand; Group 2 typed them; Group 3 traced them.
+N After four weeks, Group 1 recognized 87% of letters, Group 2 recognized 64%, and Group 3 recognized 66%.
+N The psychologists had predicted that writing and tracing would work equally well because both involve moving a pencil.
+N They now suggest that producing imperfect, varied letters is what helps.
+Q The student wants to explain how one result led the psychologists to revise their thinking. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because tracing helped far less than writing did, they now credit the making of varied letters, not the movement of a pencil.
+- Because typing helped far less than writing did, they now credit the movement of a pencil, not the making of varied letters. || Đảo ngược kết luận mới; và gõ máy kém không bất ngờ với dự đoán của họ.
+- Although writing helped more than typing or tracing did, they had predicted that all three of the methods would work equally well. || Họ chỉ dự đoán viết và đồ bằng nhau, không phải cả ba.
+- Although they had predicted that writing and tracing would work equally well, writing led children to recognize 87% of letters. || Thiếu kết quả của tô theo nét và thiếu suy nghĩ mới.
+K Tìm kết quả nào LÀM VỠ dự đoán: dự đoán "viết = đồ". Kết quả 87 so với 66 làm vỡ. Vậy đáp án phải có tracing, và phải có suy nghĩ cũ (cử động bút) lẫn mới (chữ đa dạng).
+E Đồ theo nét cũng cử động bút mà kém xa: cử động bút không phải nguyên nhân.
+#SYN X
+N The Bayeux Tapestry shows the Norman conquest of England in 1066.
+N It is about 70 meters long.
+N It is made of colored wool sewn onto linen.
+N In a true tapestry, the picture is woven into the cloth itself.
+N It was probably made in England, although it has been kept in France for centuries.
+Q The student wants to explain why the name "Bayeux Tapestry" is not strictly accurate. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The Bayeux Tapestry is not a true tapestry, since its picture is sewn onto the cloth rather than woven into it.
+- The Bayeux Tapestry was probably not made in Bayeux, since it is believed to have been produced in England. || Hấp dẫn nhưng ghi chú không nói Bayeux ở đâu hay tên ngụ ý nơi làm ra; nó được giữ ở Pháp nên phần "Bayeux" vẫn có lý.
+- The Bayeux Tapestry is a cloth about 70 meters long that shows the conquest of England by the Normans in 1066. || Không bàn tới tên gọi.
+- The Bayeux Tapestry is made of colored wool and linen, materials that were also used for weaving at the time. || Không có trong ghi chú và không nói sai ở đâu.
+K Ghi chú có một câu định nghĩa: "In a true tapestry...". Câu định nghĩa trong SYN hầu như luôn là chìa khóa. Đặt nó cạnh câu "sewn onto linen".
+E Thêu lên vải, không dệt vào vải: đúng ra là tranh thêu.
+#SYN X
+N Urban planner Jane Jacobs published The Death and Life of Great American Cities in 1961.
+N She argued that busy sidewalks make streets safe because many people are watching.
+N She called this "eyes on the street."
+N A 2015 study compared streets in one city.
+N Streets with many shops open at night had less crime than quiet residential ones.
+N Streets with many bars had more crime than either.
+Q The student wants to use the study to qualify Jacobs's argument. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Streets busy with shoppers do tend to be safer, as Jacobs argued, but a 2015 study found more crime on those busy with bars.
+- Streets with many shops open at night had less crime than residential ones, a finding that supports what Jacobs argued in 1961. || Ủng hộ, không phải qualify.
+- Streets with many bars had more crime than any others in a 2015 study, which shows that Jacobs's argument about cities was wrong. || Bác bỏ hẳn, quá mạnh so với qualify, và lờ kết quả ủng hộ.
+- Streets are made safe by what Jacobs called "eyes on the street," though the 2015 study compared streets in only one city. || Hạn chế của nghiên cứu, không phải của lập luận Jacobs.
+K Qualify = đồng ý một phần, thu hẹp phạm vi. Khác với support (đồng ý hết) và refute (bác hết). Tìm câu có hai nửa: "đúng khi..., nhưng không khi...".
+E Đông người thì an toàn (cửa hàng), nhưng không phải kiểu đông nào cũng vậy (quán bar).
+#SYN X
+N Sequoyah, a Cherokee silversmith, could not read any language.
+N Around 1809 he began to create a writing system for Cherokee.
+N He first tried to make one symbol for each word but found that there were too many.
+N He then made one symbol for each syllable, 86 in all.
+N The system was adopted by the Cherokee Nation in 1825.
+N Within a few years, thousands of Cherokee could read.
+Q The student wants to show how solving a problem contributed to the success of Sequoyah's system. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Finding that symbols for whole words were too numerous, Sequoyah used just 86 for syllables, and thousands soon learned to read.
+- Although he could not read any language himself, Sequoyah created a writing system that thousands of Cherokee soon learned to read. || Có thành công và nghịch cảnh, nhưng không có vấn đề được giải quyết trong hệ thống.
+- Sequoyah first tried to make a symbol for each word, and he then created 86 symbols, each of which represents a single syllable. || Có vấn đề và cách giải, thiếu thành công.
+- Sequoyah's system, which has one symbol for each syllable, was adopted by the Cherokee Nation about sixteen years after he began. || Có kết quả, thiếu vấn đề.
+K Chuỗi ba mắt xích: VẤN ĐỀ (quá nhiều ký hiệu), CÁCH GIẢI (theo âm tiết, 86), THÀNH CÔNG (hàng nghìn người đọc được). Mỗi đáp án sai thiếu đúng một mắt xích.
+E Ít ký hiệu thì dễ học, nên hàng nghìn người học được nhanh.
+#SYN X
+N A 2020 survey asked 2,000 adults how many hours they work each week.
+N The average answer was 46 hours.
+N The same adults then kept time diaries for a month.
+N The diaries showed an average of 39 hours.
+N The gap was largest among people who said that they worked more than 60 hours.
+Q The student wants to caution readers about relying on surveys of working hours. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Adults who reported working 46 hours a week on average recorded only 39 in diaries, which suggests that such surveys can overstate hours.
+- Adults who recorded their hours in diaries for a month were found to work an average of 39 hours a week, according to a study of 2,000 people. || Không có so sánh với khảo sát nên không cảnh báo gì.
+- Adults in a 2020 survey said that they worked an average of 46 hours a week, and some said that they worked more than 60 hours every week. || Chính là thứ không nên tin.
+- Adults who say that they work more than 60 hours a week work fewer hours than those who say that they work 46, according to their diaries. || Ghi chú không nói điều này; chỉ nói chênh lệch của nhóm này lớn nhất.
+K Muốn cảnh báo về phương pháp A, phải đặt A cạnh một thước đo tốt hơn B trên CÙNG những người đó. Đáp án D nghe giống dòng cuối: kiểm tra lại, "gap largest" không có nghĩa "làm ít hơn".
+E 46 (khai) so với 39 (ghi nhật ký), cùng một nhóm người.
+#SYN X
+N The painter Hilma af Klint completed abstract works as early as 1906.
+N Wassily Kandinsky, often called the first abstract painter, made his first abstract work around 1911.
+N Af Klint rarely showed her abstract paintings.
+N She asked that they not be shown until twenty years after her death.
+N She died in 1944; the works were first widely exhibited in 1986.
+Q The student wants to explain why Kandinsky rather than af Klint was long credited as the first abstract painter. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Af Klint's abstract works, though begun by 1906, were not widely exhibited until 1986, so few people knew that they came before Kandinsky's.
+- Af Klint completed abstract works about five years before Kandinsky made his first, so she and not he should be called the first abstract painter. || Lập luận ai xứng đáng, không giải thích vì sao người ta lầm.
+- Af Klint asked that her abstract works not be shown until twenty years after her death, and in fact they were not widely exhibited until 1986. || Có lý do nhưng không nối với Kandinsky hay danh hiệu.
+- Kandinsky made his first abstract work around 1911, and he has often been called the first painter to have made works of an abstract kind. || Nhắc lại danh hiệu, không giải thích.
+K "Explain why X rather than Y was credited": câu trả lời phải nhắc cả X lẫn Y và chỉ ra cơ chế (không ai thấy tranh). Phân biệt với "argue that Y deserves credit".
+E Tranh bị giấu tới 1986 nên không ai biết bà đi trước.
+#SYN X
+N Ecologist Suzanne Simard studied how trees exchange carbon through fungi in the soil.
+N She covered fir seedlings with cloth to shade them.
+N The shaded firs received more carbon from nearby birches than unshaded firs did.
+N Some scientists say that this shows trees helping one another.
+N Others say that the fungi, not the trees, may control where the carbon goes.
+Q The student wants to describe Simard's result without favoring either interpretation of it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In Simard's study, fir seedlings that had been shaded received more carbon from nearby birches than unshaded ones did.
+- In Simard's study, birches responded to the needs of shaded fir seedlings by sending more carbon to them through the soil. || "Responded to the needs", "sending": đứng về phe cây giúp nhau.
+- In Simard's study, fungi in the soil directed more carbon to fir seedlings that had been shaded than to unshaded ones. || "Fungi directed": đứng về phe nấm.
+- In Simard's study, scientists disagreed about whether trees help one another or are controlled by fungi in the soil. || Nói về tranh cãi, không tả kết quả; lại sai nơi xảy ra tranh cãi.
+K Tìm CHỦ NGỮ và ĐỘNG TỪ của từng đáp án: ai đang chủ động? Birches sending, fungi directed đều ngầm chọn phe. Chỉ "seedlings received" là trung lập.
+E Received không nói ai điều khiển.
+#SYN X
+N The city of Oslen tested free bus travel for one year.
+N The number of bus trips rose by 38%.
+N Surveys showed that most of the new trips replaced walking or cycling.
+N Car traffic fell by 1%.
+N The city's stated goal had been to reduce car traffic.
+Q The student wants to evaluate the test in terms of the city's goal. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Free travel did little to meet Oslen's goal, since car traffic fell by just 1% and most new bus trips replaced walking or cycling.
+- Free travel was a clear success for Oslen, since the number of bus trips rose by 38% in the single year during which the test was held. || Đo bằng số chuyến xe buýt, không phải mục tiêu của thành phố.
+- Free travel led to a rise of 38% in bus trips and a fall of 1% in car traffic, according to figures from the test that Oslen held. || Nêu số, không đánh giá.
+- Free travel should be offered by Oslen for longer than one year, since people need time to change the way that they travel in a city. || Kiến nghị, lý do không có trong ghi chú.
+K "Evaluate in terms of the goal": (1) mục tiêu là gì? giảm xe hơi, (2) con số nào đo nó? 1%, (3) phán xét. Con số lớn nhất (38%) là mồi nhử.
+E Mục tiêu là giảm ô tô: chỉ giảm 1%, khách mới vốn đi bộ hoặc đạp xe.
+#SYN X
+N Poet Phillis Wheatley was brought to Boston in slavery in 1761, at about age seven.
+N She published Poems on Various Subjects, Religious and Moral in London in 1773.
+N Boston printers had refused to publish it.
+N Many doubted that an enslaved woman could have written the poems.
+N The book opens with a statement, signed by eighteen Boston men, that she was the author.
+Q The student wants to use a detail about the book itself to illustrate the prejudice that Wheatley faced. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Wheatley's book opens with a statement by eighteen men confirming her authorship, evidence of how widely it was doubted.
+- Wheatley's book was published in London in 1773 because printers in Boston, where she was living, had refused to publish it. || Cho thấy định kiến, nhưng là lịch sử xuất bản, không phải chi tiết trong chính cuốn sách.
+- Wheatley, who was brought to Boston in slavery as a child, published a book of poems when she was still a young woman. || Cho thấy thành tựu, không có định kiến.
+- Wheatley's book, Poems on Various Subjects, Religious and Moral, contains poems that many people admired at the time. || "Admired" không có trong ghi chú.
+K Hai đáp án cùng cho thấy định kiến. Phân xử bằng cụm "a detail about the book ITSELF": trang mở đầu có lời chứng nhận nằm trong sách; việc nhà in từ chối nằm ngoài sách.
+E Phải có mười tám người đàn ông ký xác nhận thì sách mới được tin là của bà.
+#SYN X
+N Linguists disagree about when humans first used language.
+N Some point to 100,000-year-old engraved pieces of ochre as evidence of symbolic thought.
+N Others note that symbols can be made without language.
+N The shape of the throat needed for modern speech may be more than 200,000 years old.
+N Sign languages show that language does not require speech.
+Q The student wants to argue that neither engravings nor throat shape can settle when language began. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Symbols can be made without language, and language can exist without speech, so neither kind of evidence is decisive.
+- Engraved ochre is 100,000 years old, but the throat needed for speech may be twice that age, so language must be older. || Dùng chính hai bằng chứng để kết luận, trái mục tiêu.
+- Linguists disagree about when humans first used language, and some of them point to pieces of ochre that were engraved. || Nêu bất đồng, không lập luận.
+- Sign languages show that language does not require speech, so the shape of the throat cannot settle when language began. || Chỉ bác được một trong hai bằng chứng.
+K "Neither A nor B" cần hai lý do, mỗi lý do đánh vào một bằng chứng. Ghép: ochre bị bác bởi dòng 3, cổ họng bị bác bởi dòng 5. D đúng hoàn toàn nhưng chỉ xong một nửa.
+E Ký hiệu không cần ngôn ngữ (bác ochre); ngôn ngữ không cần tiếng nói (bác cổ họng).

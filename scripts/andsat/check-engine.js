@@ -11,3 +11,8 @@ const G=require('../../public/andsat/js/mathgen.js');let un=0;for(const t of G.t
 const p=E.pick({skills:['LE1','BOU'],diff:'MIX',n:10,seed:42});console.log(p,E.readCode(E.codeOf({skills:['LE1','BOU'],diff:'MIX',n:10,seed:42})));a(JSON.stringify(p)===JSON.stringify(E.pick({skills:['LE1','BOU'],diff:'MIX',n:10,seed:42})),'stable');
 for(const s of Object.keys(C.SKILLS))for(const d of['MIX','X','HX']){const n=E.pick({skills:[s],diff:d,n:10,seed:7}).length;if(n<10)process.stdout.write(s+d+':'+n+' ')}
 console.log('\nbad',bad,'untypeable',un);
+/* bank releases: math only ever added at the end, and old codes keep their questions */
+{const R=require('./bank.json'),ids=G.templates.map(t=>t.id),src=require('fs').readFileSync(__dirname+'/../../public/andsat/js/engine.js','utf8').match(/const BANK = \[([^\]]*)\]/)[1].split(',').map(Number);
+const ok=R.every((r,i)=>r.math.length===src[i+1]&&r.math.every((id,j)=>ids[j]===id))&&src.length===R.length+1&&ids.length===R[R.length-1].math.length;
+const keep=E.pick(E.readCode('LE1-CIR-WIC-ALL-20-42')).join();const h=E.hash(keep);
+if(!ok||h!==1126078127||E.readCode('LE1-MIX-5-1-V'+(R.length+1))){console.log('BANK RELEASE FAIL',ok,h);process.exitCode=1}else console.log('bank release',R.length,'ok');if(bad||un)process.exitCode=1}

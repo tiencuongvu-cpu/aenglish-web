@@ -4,6 +4,7 @@
  * Built from live tables on each request, so it is always up to date and already in the daily backup.
  * Admin only: the page and the export both call requireRole("admin") / check the admin role.
  */
+import { dsatName } from "@/lib/class-course";
 import { formView, ratingSummary } from "@/lib/assessment-entries";
 import { createAdminClient, type createClient } from "@/lib/supabase/server";
 import { courseOfLevel } from "@/lib/course/catalogue";
@@ -66,7 +67,7 @@ const ageOf = (birth: string | null, today = vnToday()) => {
   return ty - y - (tm < m || (tm === m && td < d) ? 1 : 0);
 };
 
-export const courseName = (code: string | null | undefined) => (code ? courseOfLevel(code)?.name ?? code : "No course");
+export const courseName = (code: string | null | undefined) => (code ? courseOfLevel(code)?.name ?? dsatName(code) ?? code : "No course");
 
 /** Every sign-in email and last sign-in, by user id (the admin client; server only). */
 async function signInEmails(): Promise<Map<string, { email: string; last: string | null }>> {

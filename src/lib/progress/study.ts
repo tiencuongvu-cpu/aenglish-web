@@ -6,7 +6,7 @@
 import { gapRight, parseLesson, type Block, type GapItem, type QuizItem } from "@/lib/lesson";
 import { dayDiff, vnDay, vnWeek } from "@/lib/pig/engine";
 
-export type StudyKind = "lesson" | "writing" | "speaking" | "pig" | "level" | "review" | "game";
+export type StudyKind = "lesson" | "writing" | "speaking" | "pig" | "level" | "review" | "game" | "dsat";
 
 /** What a student aims for each week (Monday to Sunday, Vietnam time). */
 export const WEEKLY_GOAL = { lesson: 2, writing: 1, speaking: 1 } as const;

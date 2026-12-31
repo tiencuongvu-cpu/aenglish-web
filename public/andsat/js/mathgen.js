@@ -1,4 +1,4 @@
-/* AnDSAT math question engine. Every question = template id + seed, so the same id always
+/* ADSAT math question engine. Every question = template id + seed, so the same id always
    gives the same question. The answer is computed, never typed in by hand.
    In text: $...$ is TeX, ¤ is a dollar sign. */
 (function (root) {

@@ -6,7 +6,7 @@
  * Every action checks that the caller is the admin; the database checks it again (migration 012).
  */
 import { revalidatePath } from "next/cache";
-import { readCourseChoice } from "@/lib/class-course";
+import { readCourseChoice, dsatName } from "@/lib/class-course";
 import { courseOfLevel } from "@/lib/course/catalogue";
 import { randomBytes } from "node:crypto";
 import { DEMO } from "@/lib/demo/mode";
@@ -57,7 +57,7 @@ export async function createClassFor(_prev: unknown, formData: FormData): Promis
     .insert({ name, level: pick.level, teacher_id: t.id, description: str(formData, "description"), ...(pick.course ? { course: pick.course } : { course_request: "NONE" }) });
   if (error) return { error: `Could not create the class: ${error.message}` };
   refresh();
-  const what = pick.course ? (courseOfLevel(pick.course)?.name ?? pick.course) : "extra practice, no course";
+  const what = pick.course ? (courseOfLevel(pick.course)?.name ?? dsatName(pick.course) ?? pick.course) : "extra practice, no course";
   return { ok: `Class "${name}" (${what}) created for ${t.full_name}. Students you add open this course straight away.` };
 }
 

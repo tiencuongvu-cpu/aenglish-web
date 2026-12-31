@@ -1,11 +1,11 @@
-/* AnDSAT bookshelf: reads data/books/<book>/<NN-slug>.md and shows it on the page or as a printable book.
+/* ADSAT bookshelf: reads data/books/<book>/<NN-slug>.md and shows it on the page or as a printable book.
    Routes: #sach (shelf), #sach-<book> (contents), #sach-<book>-<NN> (chapter), #sach-in-<book> (print view used by build-books-pdf.js).
    Chapter format: see scripts/andsat/README.md. */
 (function (root) {
 'use strict';
 const E = root.Eng, C = root.Content, Q = root.Exam, { md, esc } = Q, L = 'ABCD';
 let IX = null; const TXT = {};
-const get = (u, k) => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r[k](); });
+const get = (u, k) => fetch(u, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r[k](); });
 const index = () => IX ? Promise.resolve(IX) : get('data/books/index.json', 'json').then(a => (IX = a));
 const text = (b, c) => { const k = `${b}/${c.f}`; return TXT[k] ? Promise.resolve(TXT[k]) : get(`data/books/${k}`, 'text').then(t => (TXT[k] = t)); };
 const rkey = (b, c) => `sach-${b}-${c.n}`;

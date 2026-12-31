@@ -1,0 +1,90 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { commentMistake, deleteMistakeComment, noteDsat } from "@/app/andsat/actions";
+import AdsatHeader from "@/components/andsat/AdsatHeader";
+import VForm from "@/components/andsat/VForm";
+import { MistakeHead, mistakes, NeedsUpdate, ResultTable, ScoreBars, SkillMap } from "@/components/andsat/bits";
+import { dayVi, dsatClasses, lastVi, latestScore, resultsOf, week } from "@/lib/andsat/data";
+import { Eng, type Progress, type Stats } from "@/lib/andsat/engine";
+import { requireAdsat } from "@/lib/andsat/site";
+
+export const metadata = { title: "Học sinh" };
+const UUID = /^[0-9a-f]{8}-[0-9a-f-]{27}$/i;
+type Comment = { id: string; qid: string; author_id: string | null; author_name: string; body: string; created_at: string };
+const NOTE: Record<string, string> = { praise: "Khen", advice: "Lời khuyên", reminder: "Nhắc" };
+
+export default async function StudentPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ loi?: string }> }) {
+  const { supabase, user, profile } = await requireAdsat("teacher");
+  const { id } = await params;
+  const all = (await searchParams).loi === "tat-ca";
+  if (!UUID.test(id)) notFound();
+  const [{ data: s }, { data: prog, error }, results, { data: com }, { data: notes }, { data: mem }, classes] = await Promise.all([
+    supabase.from("profiles").select("id, full_name, username, role").eq("id", id).maybeSingle(),
+    supabase.from("andsat_progress").select("data, stats").eq("user_id", id).maybeSingle(),
+    resultsOf(supabase, [id], 60),
+    supabase.from("andsat_comments").select("id, qid, author_id, author_name, body, created_at").eq("student_id", id).order("created_at"),
+    supabase.from("student_notes").select("id, kind, body, author_name, created_at").eq("student_id", id).order("created_at", { ascending: false }).limit(8),
+    supabase.from("class_members").select("class_id").eq("student_id", id),
+    dsatClasses(supabase),
+  ]);
+  if (!s || s.role !== "student") notFound();
+  const data = (prog?.data ?? null) as Progress | null;
+  const st = (prog?.stats ?? {}) as Partial<Stats>;
+  const w = week(st), sc = latestScore(results);
+  const says = data ? Eng.insight(data) : [];
+  const list = mistakes(data?.err);
+  const open = list.filter((m) => !m.done);
+  const shown = all ? list.slice(0, 200) : open.slice(0, 12);
+  const mine = classes.filter((c) => (mem ?? []).some((m) => m.class_id === c.id));
+  return (
+    <>
+      <AdsatHeader name={profile.full_name} role={profile.role} />
+      <main className="container-x space-y-10 py-8 sm:py-10">
+        <div>
+          {mine.map((c) => <Link key={c.id} href={`/andsat/teacher/classes/${c.id}`} className="mr-4 text-sm font-bold text-brand-700 hover:underline">{c.name}</Link>)}
+          <h1 className="h1 mt-2">{s.full_name}</h1>
+          <p className="mt-2">{sc ? <>Điểm gần nhất <b>{sc.total}</b> (Reading and Writing {sc.rw}, Math {sc.math}). </> : "Chưa thi thử lần nào. "}{st.plan?.goal ? `Mục tiêu ${st.plan.goal}. ` : ""}7 ngày qua làm {w.n} câu trong {w.days} ngày. Học lần cuối: {lastVi(w.last).toLowerCase()}.</p>
+        </div>
+        {error && <NeedsUpdate />}
+        {says.length > 0 && <section className="card-pop"><h2 className="font-display text-2xl font-bold">Sổ lỗi cho thấy</h2><ul className="mt-3 list-disc space-y-2 pl-5 leading-7">{says.map((x) => <li key={x[1]}>{x[1]}</li>)}</ul></section>}
+
+        <div className="grid gap-8 lg:grid-cols-2">
+          <section><h2 className="h2 text-2xl">Điểm mock test</h2><div className="card mt-4"><ScoreBars list={results} goal={st.plan?.goal} /></div></section>
+          <section>
+            <h2 className="h2 text-2xl">Nhận xét cho em</h2>
+            <div className="card mt-4">
+              <VForm action={noteDsat.bind(null, id)} label="Gửi nhận xét" busyLabel="Đang gửi…">
+                <div className="flex flex-wrap gap-4">{Object.entries(NOTE).map(([v, l]) => <label key={v} className="flex min-h-10 items-center gap-2 text-sm font-semibold"><input type="radio" name="kind" value={v} defaultChecked={v === "advice"} className="h-5 w-5" />{l}</label>)}</div>
+                <textarea name="body" required maxLength={2000} className="input min-h-24" aria-label="Nhận xét" placeholder="Em làm tốt điều gì, tuần này nên tập trung vào đâu" />
+              </VForm>
+              {(notes ?? []).length > 0 && <ul className="mt-5 divide-y divide-line border-t border-line">{(notes ?? []).map((n) => <li key={n.id} className="py-3 text-sm"><b>{NOTE[n.kind] ?? "Nhận xét"}</b> <span className="text-mute">{n.author_name}, {dayVi(n.created_at)}</span><p className="mt-1 whitespace-pre-line">{n.body}</p></li>)}</ul>}
+            </div>
+          </section>
+        </div>
+
+        <section>
+          <h2 className="h2 text-2xl">Sổ lỗi</h2>
+          <p className="mt-2">{list.length ? `${open.length} câu đang phải sửa, ${list.length - open.length} câu đã sửa xong${st.due ? `, ${st.due} câu tới hạn làm lại` : ""}. Lời thầy cô viết dưới mỗi câu hiện ngay trong sổ lỗi của em.` : "Chưa có câu sai nào."}</p>
+          <ul className="mt-4 space-y-4">
+            {shown.map((m) => {
+              const cs = ((com ?? []) as Comment[]).filter((c) => c.qid === m.id);
+              return (
+                <li key={m.id} className="card">
+                  <MistakeHead m={m} />
+                  {cs.map((c) => <div key={c.id} className="mt-3 rounded-xl bg-butter-100 px-3 py-2 text-sm"><b>{c.author_name}</b> <span className="text-mute">{dayVi(c.created_at)}</span><p className="whitespace-pre-line">{c.body}</p>{(c.author_id === user.id || profile.role === "admin") && <form action={deleteMistakeComment.bind(null, c.id)}><button className="text-xs font-semibold underline">Xóa</button></form>}</div>)}
+                  <details className="mt-3"><summary className="cursor-pointer text-sm font-bold">Nhận xét câu này</summary>
+                    <VForm action={commentMistake.bind(null, id, m.id)} label="Gửi" busyLabel="Đang gửi…" className="mt-3 space-y-3" button="btn-soft"><textarea name="body" required maxLength={2000} className="input min-h-20" aria-label="Nhận xét câu này" placeholder="Em nghĩ sai ở bước nào, lần sau nhìn vào đâu trước" /></VForm>
+                  </details>
+                </li>
+              );
+            })}
+          </ul>
+          {!all && list.length > shown.length && <Link href="?loi=tat-ca" className="btn-soft mt-4 inline-block">Xem cả {list.length} câu</Link>}
+        </section>
+
+        {results.length > 0 && <section><h2 className="h2 text-2xl">Các bài đã làm</h2><div className="card mt-4"><ResultTable list={results} /></div></section>}
+        <section><h2 className="h2 text-2xl">30 kỹ năng</h2><div className="card mt-4"><SkillMap sk={st.sk} /></div></section>
+      </main>
+    </>
+  );
+}

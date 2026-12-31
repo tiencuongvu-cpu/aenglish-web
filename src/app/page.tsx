@@ -26,6 +26,7 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { SayButton } from "@/components/Speak";
 import PigBoard from "@/components/pig/PigBoard";
+import { LogoMark } from "@/components/Logo";
 import { introOfferMatches } from "@/lib/tv/intro-offer";
 import { getSettings, promoView } from "@/lib/content/settings";
 import { levelColor } from "@/lib/format";

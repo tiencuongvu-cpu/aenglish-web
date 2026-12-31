@@ -1,0 +1,63 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { LogoMark } from "@/components/Logo";
+import { money, parentFacts, type Lang } from "@/lib/andsat/parent";
+import { VN } from "@/lib/andsat/data";
+import { looksVietnamese } from "@/lib/bilingual";
+import { DSAT_COURSES } from "@/lib/class-course";
+import { dmy } from "@/lib/fees";
+import { createAdminClient, type createClient } from "@/lib/supabase/server";
+import { translateMany } from "@/lib/translate";
+
+export const dynamic = "force-dynamic";
+export const metadata = { title: { absolute: "Báo cáo học tập · ADSAT" }, robots: { index: false, follow: false } };
+
+const T = {
+  vi: { report: "Báo cáo cho phụ huynh", other: "English", score: "Điểm thi thử gần nhất", none: "Chưa thi", goal: "Mục tiêu", month: "Học trong 30 ngày qua", days: (d: number, n: number) => `${d} ngày, ${n} câu`, att: "Đi học", of: (a: number, b: number) => `${a} trên ${b} buổi`, noatt: "Chưa có buổi nào", hw: "Bài đã nộp", hwof: (a: number, b: number) => `${a} trên ${b} bài`, nohw: "Chưa giao bài", scores: "Điểm các lần thi thử", est: "Điểm do ADSAT ước tính theo thang 400 đến 1600, không phải điểm chính thức của College Board.", strong: "Làm tốt", weak: "Cần luyện thêm", focus: "Sổ lỗi của em cho thấy", late: "Bài quá hạn chưa nộp", notes: "Thầy cô nhắn", next: "Buổi học tới", min: "phút", fees: "Học phí", paid: "Đã đóng đủ các khoản.", due: "hạn", over: "đã quá hạn", help: "Phụ huynh giúp em bằng cách nào", helps: ["Giữ một giờ học cố định mỗi ngày, từ 25 tới 40 phút là đủ.", "Hỏi em: hôm nay sai câu nào, vì sao sai? Nói lại được lý do thì mới nhớ lâu.", "Khi thi thử, cho em ngồi yên tĩnh đủ 2 giờ 14 phút như thi thật."], auto: "Dịch tự động" },
+  en: { report: "Report for parents", other: "Tiếng Việt", score: "Latest practice test", none: "Not taken yet", goal: "Goal", month: "Study in the last 30 days", days: (d: number, n: number) => `${d} days, ${n} questions`, att: "Attendance", of: (a: number, b: number) => `${a} of ${b} lessons`, noatt: "No lessons yet", hw: "Homework handed in", hwof: (a: number, b: number) => `${a} of ${b} tasks`, nohw: "None set yet", scores: "Practice test scores", est: "Scores are ADSAT's estimates on the 400 to 1600 scale, not official College Board scores.", strong: "Doing well", weak: "Needs more practice", focus: "What the mistake log shows", late: "Overdue homework", notes: "Messages from the teacher", next: "Next lesson", min: "minutes", fees: "Fees", paid: "Everything is paid.", due: "due", over: "overdue", help: "How you can help", helps: ["Keep one fixed study time each day. 25 to 40 minutes is enough.", "Ask: which question did you miss today, and why? Saying the reason aloud makes it stick.", "For a practice test, give a quiet room for the full 2 hours 14 minutes."], auto: "Translated automatically" },
+};
+
+/** Opened from the private link a teacher made; the long random token is the key. Everything is in Vietnamese and in English. */
+export default async function ParentPage({ params, searchParams }: { params: Promise<{ token: string }>; searchParams: Promise<{ lang?: string }> }) {
+  const { token } = await params, lang: Lang = (await searchParams).lang === "en" ? "en" : "vi", t = T[lang];
+  if (!/^[A-Za-z0-9_-]{24,64}$/.test(token)) notFound();
+  const db = createAdminClient() as unknown as Awaited<ReturnType<typeof createClient>>;
+  const { data: link } = await db.from("parent_links").select("student_id").eq("token", token).maybeSingle();
+  if (!link) notFound();
+  const { data: s } = await db.from("profiles").select("full_name, role").eq("id", link.student_id).maybeSingle();
+  if (!s || s.role !== "student") notFound();
+  const f = await parentFacts(db, link.student_id as string);
+  // Teachers write in one language; the other one is translated, and says so.
+  const wrong = (x: string) => looksVietnamese(x) !== (lang === "vi");
+  const tr = await translateMany([...f.notes.map((n) => n.body), ...(lang === "en" ? f.says : [])].filter(wrong)).catch(() => new Map<string, string>());
+  const when = (iso: string) => new Intl.DateTimeFormat(lang === "vi" ? "vi-VN" : "en-GB", { timeZone: VN, weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }).format(new Date(iso));
+  const day = (iso: string) => new Intl.DateTimeFormat(lang === "vi" ? "vi-VN" : "en-GB", { timeZone: VN, day: "numeric", month: "numeric" }).format(new Date(iso));
+  const tests = f.results.filter((r) => r.total).slice(0, 8).reverse();
+  const tiles: [string, string, string?][] = [
+    [t.score, f.score ? `${f.score.total}/1600` : t.none, f.score ? `R&W ${f.score.rw}, Math ${f.score.math}${f.st.plan?.goal ? `. ${t.goal} ${f.st.plan.goal}` : ""}` : undefined],
+    [t.month, t.days(f.month.days, f.month.n)],
+    [t.att, f.marked ? t.of(f.came, f.marked) : t.noatt],
+    [t.hw, f.tasks.set ? t.hwof(f.tasks.done, f.tasks.set) : t.nohw],
+  ];
+  return (
+    <div lang={lang} className="min-h-screen">
+      <header className="container-x flex h-16 max-w-4xl items-center justify-between"><span className="flex items-center gap-1.5"><LogoMark /><span className="font-display text-[22px] font-extrabold tracking-[-0.03em]">DSAT</span></span><Link href={lang === "vi" ? "?lang=en" : "?"} className="btn-soft" lang={lang === "vi" ? "en" : "vi"}>{t.other}</Link></header>
+      <main className="container-x max-w-4xl space-y-10 py-8">
+        <div><p className="font-bold text-mute">{t.report}</p><h1 className="h1 mt-1">{s.full_name}</h1><p className="mt-2">{f.classes.map((c) => `${c.name} (${DSAT_COURSES[c.course]})`).join(", ")}</p></div>
+        <dl className="grid gap-3 sm:grid-cols-2">{tiles.map(([k, v, x]) => <div key={k} className="card p-5"><dt className="text-sm text-mute">{k}</dt><dd className="mt-1 font-display text-2xl font-bold">{v}</dd>{x && <dd className="text-sm">{x}</dd>}</div>)}</dl>
+        {f.next && <p className="rounded-2xl bg-lilac-100 p-4"><b>{t.next}:</b> {when(f.next.starts_at)}, {f.next.minutes} {t.min}{f.next.topic ? `. ${f.next.topic}` : ""}</p>}
+        {f.notes.length > 0 && <section><h2 className="h2 text-2xl">{t.notes}</h2><ul className="mt-4 space-y-3">{f.notes.map((n) => <li key={n.id} className="card"><p className="text-sm text-mute">{n.author_name}, {day(n.created_at)}</p><p className="mt-1 whitespace-pre-line">{tr.get(n.body.trim()) ?? n.body}</p>{tr.has(n.body.trim()) && <p className="mt-1 text-sm text-mute">{t.auto}</p>}</li>)}</ul></section>}
+        {(f.strong.length > 0 || f.weak.length > 0 || f.says.length > 0) && (
+          <section className="card-pop grid gap-6 sm:grid-cols-2">
+            {([[t.strong, f.strong], [t.weak, f.weak]] as [string, string[]][]).map(([h, L]) => L.length > 0 && <div key={h}><h2 className="font-display text-xl font-bold">{h}</h2><ul lang="en" className="mt-2 space-y-1">{L.map((x) => <li key={x}>{x}</li>)}</ul></div>)}
+            {(lang === "vi" ? f.says : f.says.flatMap((x) => tr.get(x.trim()) ?? [])).length > 0 && <div className="sm:col-span-2"><h2 className="font-display text-xl font-bold">{t.focus}</h2><ul className="mt-2 list-disc space-y-1.5 pl-5">{(lang === "vi" ? f.says : f.says.flatMap((x) => tr.get(x.trim()) ?? [])).map((x) => <li key={x}>{x}</li>)}</ul></div>}
+          </section>
+        )}
+        {f.tasks.late.length > 0 && <section><h2 className="h2 text-2xl">{t.late}</h2><ul className="card mt-4 divide-y divide-line">{f.tasks.late.slice(0, 8).map((x) => <li key={x.id} className="py-2.5"><b>{x.title}</b> <span className="text-mute">{t.due} {day(x.due_at!)}</span></li>)}</ul></section>}
+        {tests.length > 0 && <section><h2 className="h2 text-2xl">{t.scores}</h2><ol className="card mt-4 space-y-2">{tests.map((r) => <li key={r.id} className="grid grid-cols-[52px_1fr_48px] items-center gap-3 text-sm"><span className="text-mute">{day(r.created_at)}</span><span className="h-3 rounded-full bg-paper-2"><span className="block h-full rounded-full bg-brand-500" style={{ width: `${((r.total! - 400) / 1200) * 100}%` }} /></span><b>{r.total}</b></li>)}</ol><p className="mt-3 text-sm text-mute">{t.est}</p></section>}
+        {f.fees.any && <section><h2 className="h2 text-2xl">{t.fees}</h2>{f.fees.list.length ? <ul className="card mt-4 divide-y divide-line">{f.fees.list.map((b) => <li key={b.id} className="flex flex-wrap justify-between gap-3 py-2.5"><span>{b.period}{b.due ? `, ${t.due} ${dmy(b.due)}` : ""}{b.late ? <b className="text-rose-500"> ({t.over})</b> : null}</span><b>{money(b.owed, lang)}</b></li>)}</ul> : <p className="mt-3">{t.paid}</p>}</section>}
+        <section><h2 className="h2 text-2xl">{t.help}</h2><ul className="mt-3 list-disc space-y-2 pl-5 leading-7">{t.helps.map((x) => <li key={x}>{x}</li>)}</ul></section>
+      </main>
+    </div>
+  );
+}

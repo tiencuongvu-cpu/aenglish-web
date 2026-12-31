@@ -1,32 +1,25 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
 import { addDsatStudent, assignDsat, deleteDsatTask } from "@/app/andsat/actions";
-import AdsatHeader from "@/components/andsat/AdsatHeader";
 import AssignForm from "@/components/andsat/AssignForm";
+import ClassFrame, { loadClass } from "@/components/andsat/ClassFrame";
 import DeleteTask from "@/components/andsat/DeleteTask";
 import VForm from "@/components/andsat/VForm";
 import { NeedsUpdate, questionLine } from "@/components/andsat/bits";
 import { lastVi, latestScore, membersOf, progressOf, resultsOf, timeVi, week } from "@/lib/andsat/data";
 import { Content, Eng, readItem, SKILLS, skillName, type Mistake } from "@/lib/andsat/engine";
-import { A, classDsat, requireAdsat } from "@/lib/andsat/site";
-import { canManage, classRole } from "@/lib/class-access";
-import { DSAT_COURSES, type DsatCourse } from "@/lib/class-course";
+import { A } from "@/lib/andsat/site";
+import { DSAT_COURSES } from "@/lib/class-course";
 
 export const metadata = { title: "Lớp" };
-const UUID = /^[0-9a-f]{8}-[0-9a-f-]{27}$/i;
 type Task = { id: string; title: string; ielts_item: string; max_score: number; due_at: string | null };
 type Sub = { assignment_id: string; student_id: string; score: number | null; attempt_path: string | null };
 
 export default async function ClassPage({ params }: { params: Promise<{ id: string }> }) {
-  const { supabase, profile } = await requireAdsat("teacher");
   const { id } = await params;
-  if (!UUID.test(id)) notFound();
-  const { data: cls } = await supabase.from("classes").select("*").eq("id", id).maybeSingle();
-  const course = cls ? (classDsat(cls) as DsatCourse | null) : null;
-  if (!cls || !course) notFound();
-  const [students, manage, { data: taskRows }] = await Promise.all([
+  const c = await loadClass(id);
+  const { supabase, cls, course, manage } = c;
+  const [students, { data: taskRows }] = await Promise.all([
     membersOf(supabase, [id]),
-    classRole(supabase, id).then(canManage),
     supabase.from("assignments").select("id, title, ielts_item, max_score, due_at").eq("class_id", id).eq("ielts_kind", "dsat").order("created_at", { ascending: false }).limit(60),
   ]);
   const ids = students.map((s) => s.id);
@@ -70,26 +63,12 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
 
   return (
     <>
-      <AdsatHeader name={profile.full_name} role={profile.role} />
-      <main className="container-x space-y-10 py-8 sm:py-10">
-        <div>
-          <Link href="/andsat/teacher" className="text-sm font-bold text-brand-700 hover:underline">Tất cả lớp</Link>
-          <div className="mt-3 flex flex-wrap items-start justify-between gap-6">
-            <div>
-              <span className={`badge ${course === "S16" ? "bg-ink text-white" : "bg-butter-300"}`}>{DSAT_COURSES[course]}</span>
-              <h1 className="h1 mt-2">{cls.name}</h1>
-              {cls.description && <p className="mt-1 text-mute">{cls.description}</p>}
-              {cls.course !== course && <p className="mt-2 rounded-2xl bg-butter-100 px-3 py-2 text-sm">Đang chờ quản trị xác nhận khóa. Bạn vẫn giao bài được bình thường.</p>}
-            </div>
-            <div className="rounded-2xl border-2 border-ink bg-butter-100 px-5 py-3"><p className="text-sm">Mã vào lớp</p><p className="font-mono text-2xl font-bold tracking-widest">{cls.join_code}</p></div>
-          </div>
-          <nav className="mt-5 flex flex-wrap gap-2 text-sm" aria-label="Công cụ của lớp">
-            {manage && <a href="#giao-bai" className="btn btn-accent">Giao bài</a>}
-            <Link href={`/teacher/classes/${id}/schedule`} className="btn-soft">Lịch học và điểm danh</Link>
-            <Link href={`/teacher/classes/${id}`} className="btn-soft">Tài liệu, phòng học online, email</Link>
-            <a href={A(course === "S16" ? "khoa-1600" : "khoa-1400")} className="btn-soft">Giáo trình của khóa</a>
-          </nav>
-        </div>
+      <ClassFrame c={c} tab="">
+        <p className="flex flex-wrap gap-2 text-sm">
+          {manage && <a href="#giao-bai" className="btn btn-accent">Giao bài</a>}
+          <a href={A(course === "S16" ? "khoa-1600" : "khoa-1400")} className="btn-soft">Giáo trình của khóa</a>
+          <a href={A("giao-vien")} className="btn-soft">Ra đề và in phiếu</a>
+        </p>
         {!ready && <NeedsUpdate />}
 
         <section>
@@ -180,7 +159,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             </ul>
           </section>
         )}
-      </main>
+      </ClassFrame>
     </>
   );
 }

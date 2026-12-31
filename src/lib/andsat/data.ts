@@ -70,3 +70,33 @@ export function latestScore(list: Result[]) {
   if (rw?.rw && m?.math) return { total: rw.rw + m.math, rw: rw.rw, math: m.math };
   return full ? { total: full.total!, rw: full.rw!, math: full.math! } : null;
 }
+export const ATT_VI: Record<string, string> = { present: "Có mặt", late: "Muộn", absent: "Vắng", excused: "Có phép" };
+
+export type Lesson = { id: string; class_id: string; starts_at: string; minutes: number; topic: string | null; place: string | null };
+/** Lessons of these classes between two instants, earliest first. */
+export async function lessonsOf(supabase: Supa, classIds: string[], from: string, to: string): Promise<Lesson[]> {
+  if (!classIds.length) return [];
+  const { data } = await supabase.from("class_sessions").select("id, class_id, starts_at, minutes, topic, place").in("class_id", classIds).gte("starts_at", from).lt("starts_at", to).order("starts_at").limit(500);
+  return (data ?? []) as Lesson[];
+}
+/** Vietnam midnight of a day, as an instant. */
+export const dayStart = (d: string) => new Date(`${d}T00:00:00+07:00`).toISOString();
+export const plusDays = (d: string, n: number) => new Date(Date.parse(`${d}T00:00:00Z`) + n * 86_400_000).toISOString().slice(0, 10);
+export const hourVi = (iso: string) => fmt({ hour: "2-digit", minute: "2-digit" }).format(new Date(iso));
+export const vnDate = (iso: string) => new Date(Date.parse(iso) + 7 * 3600_000).toISOString().slice(0, 10);
+
+/** The ADSAT classes this person teaches, and their role in each (the admin sees every class, so RLS alone is not enough). */
+export async function myClasses(supabase: Supa, userId: string) {
+  const [all, { data: co }] = await Promise.all([dsatClasses(supabase), supabase.from("class_teachers").select("class_id, role").eq("teacher_id", userId)]);
+  const role = new Map((co ?? []).map((r) => [r.class_id as string, r.role as string]));
+  return { list: all.filter((c) => c.teacher_id === userId || role.has(c.id)), assists: (id: string) => role.get(id) === "marking" };
+}
+
+/** Lessons of the last two weeks that are over and have no register taken by a teacher. */
+export async function untaken(supabase: Supa, classIds: string[]): Promise<Lesson[]> {
+  const past = (await lessonsOf(supabase, classIds, new Date(Date.now() - 14 * 86_400_000).toISOString(), new Date().toISOString())).filter((l) => Date.parse(l.starts_at) + l.minutes * 60_000 < Date.now());
+  if (!past.length) return [];
+  const { data } = await supabase.from("attendance").select("session_id, source").in("session_id", past.map((l) => l.id));
+  const done = new Set((data ?? []).filter((a) => a.source !== "join").map((a) => a.session_id as string));
+  return past.filter((l) => !done.has(l.id)).reverse();
+}

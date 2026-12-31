@@ -3,7 +3,8 @@ import { createDsatClass } from "@/app/andsat/actions";
 import AdsatHeader from "@/components/andsat/AdsatHeader";
 import NewClassForm from "@/components/andsat/NewClassForm";
 import { ResultTable } from "@/components/andsat/bits";
-import { dsatClasses, lastVi, latestScore, membersOf, progressOf, resultsOf, week, daysAgo } from "@/lib/andsat/data";
+import TodayLessons from "@/components/andsat/TodayLessons";
+import { myClasses, lastVi, latestScore, membersOf, progressOf, resultsOf, week, daysAgo, dayStart, lessonsOf, plusDays, today, untaken } from "@/lib/andsat/data";
 import { requireAdsat } from "@/lib/andsat/site";
 import { DSAT_COURSES } from "@/lib/class-course";
 
@@ -11,12 +12,11 @@ export const metadata = { title: "Lớp của tôi" };
 
 export default async function TeacherHome() {
   const { supabase, user, profile } = await requireAdsat("teacher");
-  const [all, { data: co }] = await Promise.all([dsatClasses(supabase), supabase.from("class_teachers").select("class_id").eq("teacher_id", user.id)]);
-  const added = new Set((co ?? []).map((r) => r.class_id as string));
-  const list = all.filter((c) => c.teacher_id === user.id || added.has(c.id));
+  const { list, assists } = await myClasses(supabase, user.id);
   const members = await membersOf(supabase, list.map((c) => c.id));
   const ids = [...new Set(members.map((m) => m.id))];
-  const [{ map }, results] = await Promise.all([progressOf(supabase, ids), resultsOf(supabase, ids, 200)]);
+  const [{ map }, results, lessons, toMark] = await Promise.all([progressOf(supabase, ids), resultsOf(supabase, ids, 200), lessonsOf(supabase, list.map((c) => c.id), dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, list.map((c) => c.id))]);
+  const cname = new Map(list.map((c) => [c.id, c.name]));
   const names = new Map(members.map((m) => [m.id, m.full_name]));
   const quiet = [...names].filter(([id]) => (week(map.get(id)?.stats).last ?? "") < daysAgo(3)).slice(0, 8);
   const late = [...names].map(([id, name]) => ({ id, name, due: map.get(id)?.stats.due ?? 0 })).filter((x) => x.due >= 10).sort((a, b) => b.due - a.due).slice(0, 5);
@@ -29,8 +29,9 @@ export default async function TeacherHome() {
             <h1 className="h1">Lớp của tôi</h1>
             <p className="mt-2 text-mute">{list.length ? `${list.length} lớp, ${ids.length} học sinh.` : "Mở lớp đầu tiên ở bên dưới, rồi thêm học sinh."}</p>
           </div>
-          <a href="#mo-lop" className="btn">Mở lớp mới</a>
+          <div className="flex gap-2"><Link href="/andsat/teacher/calendar" className="btn-soft">Lịch dạy cả tuần</Link><a href="#mo-lop" className="btn">Mở lớp mới</a></div>
         </div>
+        {(lessons.length > 0 || toMark.length > 0) && <TodayLessons lessons={lessons} toMark={toMark} names={cname} />}
         {list.length > 0 && (
           <div className="grid gap-4 md:grid-cols-2">
             {list.map((c) => {
@@ -39,7 +40,7 @@ export default async function TeacherHome() {
               const scores = mine.map((m) => latestScore(results.filter((r) => r.user_id === m.id))?.total).filter((x): x is number => !!x);
               return (
                 <Link key={c.id} href={`/andsat/teacher/classes/${c.id}`} className="card block transition hover:-translate-y-0.5 hover:border-ink">
-                  <span className={`badge ${c.course === "S16" ? "bg-ink text-white" : "bg-butter-300"}`}>{DSAT_COURSES[c.course]}</span>
+                  <span className={`badge ${c.course === "S16" ? "bg-ink text-white" : "bg-butter-300"}`}>{DSAT_COURSES[c.course]}</span> <span className="badge bg-sky-100">{assists(c.id) ? "Trợ giảng" : "Giáo viên chính"}</span>
                   <h2 className="mt-2 font-display text-2xl font-bold">{c.name}</h2>
                   {c.description && <p className="mt-1 text-sm text-mute">{c.description}</p>}
                   <p className="mt-3 text-sm">{mine.length} học sinh, {active} em có học trong 7 ngày qua{scores.length ? `, điểm trung bình ${Math.round(scores.reduce((a, b) => a + b, 0) / scores.length / 10) * 10}` : ""}</p>

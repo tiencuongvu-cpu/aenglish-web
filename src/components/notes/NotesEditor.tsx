@@ -16,6 +16,19 @@ const TEMPLATE = `## What we did today
 ## Homework before next lesson
 1. `;
 
+const TEMPLATE_VI = `## Hôm nay học gì
+-
+
+## Quy tắc cần nhớ
+>
+
+## Câu lớp hay sai
+-
+
+## Việc trước buổi sau
+1. `;
+const TOOLS_VI: Record<string, string> = { Heading: "Tiêu đề", Bold: "Đậm", Italic: "Nghiêng", "Bullet list": "Danh sách", "Numbered list": "Danh sách số", Tip: "Ghi nhớ", Link: "Đường dẫn", Table: "Bảng" };
+
 type Tool = {
   label: string;
   title: string;
@@ -94,39 +107,43 @@ export default function NotesEditor({
   teacher,
   initialShared = false,
   savedAt,
+  vi = false,
 }: {
   sessionId: string;
   initial: string;
   teacher: boolean;
   initialShared?: boolean;
   savedAt?: string | null;
+  /** ADSAT pages are in Vietnamese. */
+  vi?: boolean;
 }) {
+  const L = (en: string, v: string) => (vi ? v : en);
   const [text, setText] = useState(initial);
   const [shared, setShared] = useState(initialShared);
   const [tab, setTab] = useState<"write" | "preview">(
     initial.trim() ? "preview" : "write",
   );
-  const [status, setStatus] = useState<string>(savedAt ? "Saved" : "");
+  const [status, setStatus] = useState<string>(savedAt ? L("Saved", "Đã lưu") : "");
   const [error, setError] = useState<string | null>(null);
   const last = useRef(initial);
   const area = useRef<HTMLTextAreaElement>(null);
 
   async function save(body: string, share?: boolean) {
-    setStatus("Saving…");
+    setStatus(L("Saving…", "Đang lưu…"));
     const r = await saveLessonNote(
       sessionId,
       body,
       teacher ? share : undefined,
     );
     if (r.error) {
-      setError(r.error);
+      setError(L(r.error, "Chưa lưu được. Hãy kiểm tra mạng rồi thử lại."));
       setStatus("");
       return false;
     }
     setError(null);
     last.current = body;
     setStatus(
-      `Saved ${new Date(r.at ?? Date.now()).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}`,
+      `${L("Saved", "Đã lưu")} ${new Date(r.at ?? Date.now()).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}`,
     );
     return true;
   }
@@ -134,7 +151,7 @@ export default function NotesEditor({
   // Autosave 1.5 seconds after the last change.
   useEffect(() => {
     if (text === last.current) return;
-    setStatus("Not saved yet");
+    setStatus(L("Not saved yet", "Chưa lưu"));
     const t = setTimeout(() => void save(text, shared), 1500);
     return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -172,18 +189,18 @@ export default function NotesEditor({
               onClick={() => setTab(t)}
               className={`rounded-full px-3 py-1 ${tab === t ? "bg-ink text-paper" : "text-mute"}`}
             >
-              {t === "write" ? "Write" : "Preview"}
+              {t === "write" ? L("Write", "Viết") : L("Preview", "Xem trước")}
             </button>
           ))}
         </div>
         {tab === "write" && (
-          <div className="flex flex-wrap gap-1" aria-label="Formatting">
+          <div className="flex flex-wrap gap-1" aria-label={L("Formatting", "Định dạng")}>
             {TOOLS.map((t) => (
               <button
                 key={t.title}
                 type="button"
-                title={t.title}
-                aria-label={t.title}
+                title={L(t.title, TOOLS_VI[t.title] ?? t.title)}
+                aria-label={L(t.title, TOOLS_VI[t.title] ?? t.title)}
                 onClick={() => apply(t)}
                 className="min-w-9 rounded-lg border border-line bg-white px-2 py-1 text-sm font-bold hover:bg-lilac-100"
               >
@@ -193,10 +210,10 @@ export default function NotesEditor({
             {teacher && !text.trim() && (
               <button
                 type="button"
-                onClick={() => setText(TEMPLATE)}
+                onClick={() => setText(L(TEMPLATE, TEMPLATE_VI))}
                 className="rounded-lg border border-line bg-butter-100 px-2 py-1 text-sm font-bold"
               >
-                Use the lesson template
+                {L("Use the lesson template", "Dùng mẫu bài giảng")}
               </button>
             )}
           </div>
@@ -219,10 +236,10 @@ export default function NotesEditor({
           className="input min-h-72 font-mono text-sm leading-6"
           placeholder={
             teacher
-              ? "What you covered, new words, tips, homework… Use the buttons above for headings, lists, tables and links."
-              : "Your own notes for this lesson. Only you can see them."
+              ? L("What you covered, new words, tips, homework… Use the buttons above for headings, lists, tables and links.", "Nội dung buổi học, quy tắc, câu hay sai, bài về nhà")
+              : L("Your own notes for this lesson. Only you can see them.", "Ghi chép riêng của bạn cho buổi này")
           }
-          aria-label={teacher ? "Lesson notes for the class" : "My notes"}
+          aria-label={teacher ? L("Lesson notes for the class", "Bài giảng của buổi học") : L("My notes", "Ghi chép của tôi")}
         />
       ) : (
         <div className="min-h-32 rounded-2xl border-2 border-line bg-white p-4">
@@ -230,7 +247,7 @@ export default function NotesEditor({
             <NoteText text={text} />
           ) : (
             <p className="text-mute">
-              Nothing written yet. Press Write to start.
+              {L("Nothing written yet. Press Write to start.", "Chưa có gì. Bấm Viết để bắt đầu.")}
             </p>
           )}
         </div>
@@ -246,10 +263,10 @@ export default function NotesEditor({
               void save(text, e.target.checked);
             }}
           />
-          Share these notes with the class{" "}
+          {L("Share these notes with the class", "Cho cả lớp xem")}{" "}
           {shared
-            ? "(students can read them now)"
-            : "(only teachers see them until you tick this)"}
+            ? L("(students can read them now)", "(học sinh đang đọc được)")
+            : L("(only teachers see them until you tick this)", "(chưa chọn thì chỉ giáo viên thấy)")}
         </label>
       )}
       {error && (

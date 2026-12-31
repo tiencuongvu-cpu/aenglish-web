@@ -5,11 +5,11 @@ import { usePathname } from "next/navigation";
 
 type Item = [href: string, label: string, badge?: "waiting" | "messages"];
 const GROUPS: [string, Item[]][] = [
-  ["Hôm nay", [["/andsat/admin", "Tổng quan"], ["/admin/calendar", "Lịch dạy"], ["/admin/registrations", "Đăng ký học"], ["/admin/messages", "Tin nhắn", "messages"]]],
-  ["Con người", [["/admin/people", "Chờ duyệt", "waiting"], ["/admin/teachers", "Giáo viên"], ["/admin/directory", "Học sinh, phụ huynh"]]],
-  ["Lớp và học phí", [["/andsat/admin/classes", "Lớp ADSAT"], ["/andsat/admin/students", "Tiến độ học sinh"], ["/admin/report", "Báo cáo lớp"], ["/admin/fees", "Học phí, doanh thu"]]],
+  ["Hôm nay", [["/andsat/admin", "Tổng quan"], ["/andsat/admin/calendar", "Lịch dạy"], ["/andsat/admin/messages", "Đăng ký, tin nhắn", "messages"]]],
+  ["Con người", [["/andsat/admin/people", "Học sinh, giáo viên", "waiting"], ["/andsat/admin/students", "Tiến độ học sinh"]]],
+  ["Lớp và học phí", [["/andsat/admin/classes", "Lớp ADSAT"], ["/andsat/admin/fees", "Học phí, doanh thu"]]],
   ["Học liệu", [["/andsat/admin/bank", "Ngân hàng câu hỏi"], ["/andsat/index.html#khoa-hoc", "Hai khóa học"], ["/andsat/index.html#giao-vien", "Ra đề và in phiếu"], ["/andsat/index.html#de-chinh-thuc", "Đề chính thức"]]],
-  ["Hệ thống", [["/admin/notices", "Email tự động"], ["/admin/backups", "Sao lưu"]]],
+  ["Hệ thống chung", [["/admin/notices", "Email tự động"], ["/admin/backups", "Sao lưu"]]],
 ];
 
 export default function AdsatAdminNav({ waiting, messages }: { waiting: number; messages: number }) {

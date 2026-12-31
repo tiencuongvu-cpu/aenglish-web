@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Logo from "./Logo";
+import Logo, { LogoMark } from "./Logo";
 
 /** Main menu. A badge says who it is for: "Free" (free to use) or "Enrol" (a paid course you register for). */
 const NAV: [string, string, ("free" | "enrol")?][] = [

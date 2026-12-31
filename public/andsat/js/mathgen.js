@@ -1133,6 +1133,6 @@ function make(id, seed, spr) {
   }
   throw new Error('no question for ' + id + ' ' + seed);
 }
-const api = { templates: T.map(({ id, skill, d }) => ({ id, skill, d })), make, rng, kit, table, graph };
+const api = { templates: T.map(({ id, skill, d }) => ({ id, skill, d })), make, rng, kit, table, graph, figs: { table, graph, svg, L, rtri, para, bars, dots, boxes, triPar, crossL, extT, bowT, twoAng, inscr, NTS } };
 if (typeof module !== 'undefined') module.exports = api; else root.MathGen = api;
 })(typeof window !== 'undefined' ? window : globalThis);

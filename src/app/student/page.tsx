@@ -4,7 +4,7 @@ import PlacementCard from "@/components/placement/PlacementCard";
 import { placementLine, placementsOf } from "@/lib/placement/store";
 import { resultHref } from "@/lib/placement/types";
 import { coursesStarted, courseTitle, statusFromRows, type Row as CourseRow } from "@/lib/course/certificate";
-import { byCourseOrder, isCourseCode, type CourseCode } from "@/lib/class-course";
+import { byCourseOrder, isCourseCode, type CourseCode, dsatName } from "@/lib/class-course";
 import { isPlanTask, todayLine } from "@/lib/course/homework-plan";
 import AppHeader from "@/components/AppHeader";
 import EmailReminderCard from "@/components/EmailReminderCard";
@@ -273,7 +273,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   <Link href={`/student?tab=${tab}`} className={`chip ${!courseFilter ? "bg-ink text-white" : "bg-white"}`} aria-current={!courseFilter ? "page" : undefined}>All my courses</Link>
                   {myCourses.map((code) => (
                     <Link key={code} href={`/student?tab=${tab}&course=${code}`} className={`chip ${courseFilter === code ? "bg-ink text-white" : "bg-white"}`} aria-current={courseFilter === code ? "page" : undefined}>
-                      {code.startsWith("I") ? `IELTS ${courseOfLevel(code)?.short ?? code}` : courseOfLevel(code)?.series === "core" ? `Core English ${code}` : (courseOfLevel(code)?.name ?? code)}
+                      {code.startsWith("I") ? `IELTS ${courseOfLevel(code)?.short ?? code}` : courseOfLevel(code)?.series === "core" ? `Core English ${code}` : (courseOfLevel(code)?.name ?? dsatName(code) ?? code)}
                     </Link>
                   ))}
                 </nav>
@@ -285,7 +285,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 {courseCards.filter((c) => !courseFilter || c.code === courseFilter).map((c) => (
                   <div key={c.code} className="rounded-3xl border-2 border-ink bg-white p-5 shadow-[4px_4px_0_0_var(--color-ink)]" data-course-card={c.code}>
                     <p className="text-xs font-extrabold tracking-[0.12em] text-mute uppercase">{c.classNames.join(" · ")}</p>
-                    <p className="mt-1 font-display text-xl font-bold">{courseOfLevel(c.code)?.name ?? c.code}</p>
+                    <p className="mt-1 font-display text-xl font-bold">{courseOfLevel(c.code)?.name ?? dsatName(c.code) ?? c.code}</p>
                     <div className="mt-3 h-2 overflow-hidden rounded-full bg-paper-2" aria-hidden="true">
                       <div className="h-full bg-lime-300" style={{ width: `${Math.round((c.status.doneUnits / c.status.units.length) * 100)}%` }} />
                     </div>
@@ -310,7 +310,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
             ))}
             {tab === "today" && courseCards.filter((c) => !courseFilter || c.code === courseFilter).map((c) => (
               <details key={`m-${c.code}`} id={`materials-${c.code.toLowerCase()}`} className="scroll-mt-24 rounded-3xl border border-line bg-white" data-student-materials={c.code}>
-                <summary className="cursor-pointer p-4 font-bold">📚 All materials for {courseOfLevel(c.code)?.name ?? c.code}: units, Listening, books, practice</summary>
+                <summary className="cursor-pointer p-4 font-bold">📚 All materials for {courseOfLevel(c.code)?.name ?? dsatName(c.code) ?? c.code}: units, Listening, books, practice</summary>
                 <ClassCourseMaterials course={c.code} teacher={false} className="border-0 shadow-none" />
               </details>
             ))}

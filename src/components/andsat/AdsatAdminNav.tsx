@@ -1,0 +1,37 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+
+type Item = [href: string, label: string, badge?: "waiting" | "messages"];
+const GROUPS: [string, Item[]][] = [
+  ["Hôm nay", [["/andsat/admin", "Tổng quan"], ["/admin/calendar", "Lịch dạy"], ["/admin/registrations", "Đăng ký học"], ["/admin/messages", "Tin nhắn", "messages"]]],
+  ["Con người", [["/admin/people", "Chờ duyệt", "waiting"], ["/admin/teachers", "Giáo viên"], ["/admin/directory", "Học sinh, phụ huynh"]]],
+  ["Lớp và học phí", [["/andsat/admin/classes", "Lớp ADSAT"], ["/andsat/admin/students", "Tiến độ học sinh"], ["/admin/report", "Báo cáo lớp"], ["/admin/fees", "Học phí, doanh thu"]]],
+  ["Học liệu", [["/andsat/admin/bank", "Ngân hàng câu hỏi"], ["/andsat/index.html#khoa-hoc", "Hai khóa học"], ["/andsat/index.html#giao-vien", "Ra đề và in phiếu"], ["/andsat/index.html#de-chinh-thuc", "Đề chính thức"]]],
+  ["Hệ thống", [["/admin/notices", "Email tự động"], ["/admin/backups", "Sao lưu"]]],
+];
+
+export default function AdsatAdminNav({ waiting, messages }: { waiting: number; messages: number }) {
+  const path = usePathname();
+  const n = { waiting, messages };
+  return (
+    <nav aria-label="Quản trị ADSAT" lang="vi" className="lg:sticky lg:top-24 lg:self-start">
+      <ul className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 lg:mx-0 lg:block lg:space-y-5 lg:overflow-visible lg:px-0">
+        {GROUPS.map(([group, items]) => (
+          <li key={group} className="shrink-0">
+            <p className="mb-2 hidden text-sm font-bold text-mute lg:block">{group}</p>
+            <ul className="flex gap-2 lg:flex-col lg:gap-1" aria-label={group}>
+              {items.map(([href, label, b]) => {
+                const on = href === "/andsat/admin" ? path === href : path.startsWith(href);
+                const cls = `flex items-center gap-2 rounded-2xl border-2 px-3.5 py-2 text-sm font-bold whitespace-nowrap transition ${on ? "border-ink bg-ink text-paper" : "border-transparent hover:border-ink hover:bg-white"}`;
+                const inner = <><span className="flex-1">{label}</span>{b && n[b] > 0 && <span className={`rounded-full px-2 py-0.5 text-xs ${on ? "bg-tang-500 text-white" : "bg-tang-100 text-ink"}`}>{n[b]}</span>}</>;
+                return <li key={href} className="shrink-0">{href.includes("index.html") ? <a href={href} className={cls}>{inner}</a> : <Link href={href} className={cls} aria-current={on ? "page" : undefined}>{inner}</Link>}</li>;
+              })}
+            </ul>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}

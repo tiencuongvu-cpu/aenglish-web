@@ -1,4 +1,4 @@
-/* AnDSAT lessons, strategy guides, 1600 course, vocabulary and official test list.
+/* ADSAT lessons, strategy guides, 1600 course, vocabulary and official test list.
    Text may use $TeX$ and **bold**. */
 (function (root) {
 'use strict';
@@ -73,7 +73,7 @@ const TIPS = [
 ['p', 'Mỗi phần thi có hai module. Module 1 trộn câu dễ, vừa, khó. Làm tốt Module 1 thì Module 2 khó hơn và mở ra mức điểm cao; làm chưa tốt thì Module 2 dễ hơn và điểm tối đa bị chặn lại.'],
 ['h', 'Việc cần làm'],
 ['l', ['**Module 1 ưu tiên chính xác.** Dùng gần hết giờ, soát lại mọi câu đã đánh dấu.', '**Module 2 khó là tin tốt.** Thấy khó hẳn lên thì đừng hoảng: bạn đang ở nhánh điểm cao.', '**Không bỏ trống.** College Board không trừ điểm câu sai, và khuyên nên đoán thay vì bỏ trống.', '**Đừng đoán xem mình ở nhánh nào.** Mỗi module còn có 2 câu thử nghiệm không tính điểm, trộn lẫn, không ai nhận ra được.']],
-['n', 'College Board không công bố ngưỡng chuyển nhánh. Con số "được sai mấy câu" trên mạng đều là phỏng đoán. Phòng thi của AnDSAT dùng ngưỡng riêng và ghi rõ đó là ước lượng.']] },
+['n', 'College Board không công bố ngưỡng chuyển nhánh. Con số "được sai mấy câu" trên mạng đều là phỏng đoán. Phòng thi của ADSAT dùng ngưỡng riêng và ghi rõ đó là ước lượng.']] },
 { id: 'pacing-rw', t: 'Nhịp làm bài Reading & Writing: 27 câu trong 32 phút', min: 4, b: [
 ['p', 'Trung bình 71 giây một câu, nhưng không nên chia đều. Câu hỏi được xếp theo nhóm kỹ năng, nên có thể lập kế hoạch trước.'],
 ['t', [['Nhóm câu', 'Vị trí thường gặp', 'Nhịp gợi ý'], ['Words in Context', 'Đầu module', '30 đến 45 giây'], ['Structure, Cross-Text', 'Kế tiếp', '75 đến 100 giây'], ['Ý chính, bằng chứng, suy luận', 'Giữa module', '75 đến 100 giây'], ['Ngữ pháp', 'Nửa sau', '25 đến 40 giây'], ['Transitions, Synthesis', 'Cuối module', '30 đến 50 giây']]],
@@ -88,11 +88,11 @@ const TIPS = [
 ['p', 'Học sinh Trung Quốc gọi là 错题本, học sinh Hàn gọi là 오답노트. Hai nơi luyện thi mạnh nhất châu Á cùng dựa vào một việc: không để một lỗi xảy ra hai lần.'],
 ['h', 'Mỗi lỗi ghi bốn thứ'],
 ['l', ['**Mình đã nghĩ gì** khi chọn sai, viết một câu.', '**Nguyên nhân**: thiếu kiến thức, đọc sai đề, tính sai, dính bẫy, hết giờ, hoặc đoán.', '**Quy tắc mới** cho lần sau, bắt đầu bằng "Khi thấy... thì...".', '**Dấu hiệu nhận ra** dạng này.']],
-['h', 'Lịch ôn'], ['p', 'AnDSAT tự đưa câu sai vào sổ và nhắc làm lại sau 2, 7 và 21 ngày. Đúng ba lần liên tiếp thì câu được nghỉ hưu; sai một lần thì quay về đầu.'],
+['h', 'Lịch ôn'], ['p', 'ADSAT tự đưa câu sai vào sổ và nhắc làm lại sau 2, 7 và 21 ngày. Đúng ba lần liên tiếp thì câu được nghỉ hưu; sai một lần thì quay về đầu.'],
 ['h', 'Ghi cả câu đúng'], ['p', 'Câu đoán trúng và câu đúng nhưng quá chậm cũng là lỗi. Ghi lại như câu sai.'],
 ['n', 'Nghiên cứu tổng hợp của Dunlosky và cộng sự (2013) xếp hai cách học hiệu quả nhất là tự kiểm tra và ôn giãn cách. Đọc lại và tô màu bị xếp nhóm kém hiệu quả.']] },
 { id: 'desmos', t: 'Máy tính đồ thị: 10 chiêu tiết kiệm thời gian', min: 6, b: [
-['p', 'Phòng thi thật có sẵn máy tính đồ thị Desmos trong ứng dụng Bluebook, dùng được suốt phần Math. AnDSAT có máy tính đồ thị riêng để bạn tập thao tác; hãy tập thêm trên Desmos trước ngày thi.'],
+['p', 'Phòng thi thật có sẵn máy tính đồ thị Desmos trong ứng dụng Bluebook, dùng được suốt phần Math. ADSAT có máy tính đồ thị riêng để bạn tập thao tác; hãy tập thêm trên Desmos trước ngày thi.'],
 ['l', ['**Giải phương trình**: gõ mỗi vế thành một đồ thị, bấm giao điểm.', '**Giải hệ**: gõ nguyên hai phương trình.', '**Nghiệm bậc hai**: vẽ, bấm điểm cắt trục $x$.', '**Đỉnh parabol**: bấm vào đỉnh.', '**Biểu thức tương đương**: vẽ đề và đáp án, đồ thị trùng nhau là đúng.', '**Tham số**: gõ $k$ hoặc $c$, tạo thanh trượt, kéo tới khi tiếp xúc hoặc song song.', '**Đường tròn**: gõ nguyên phương trình khai triển, đọc tâm và bán kính.', '**Thống kê**: mean(…), median(…).', '**Hồi quy**: nhập bảng, gõ $y_1 \\sim mx_1 + b$.', '**Hệ bất phương trình**: gõ cả hai, nhìn vùng chồng nhau.']],
 ['h', 'Khi nào KHÔNG nên dùng'], ['p', 'Câu một bước, câu hỏi khái niệm, câu toàn chữ. Gõ máy mất 15 giây; nhẩm được trong 5 giây thì nhẩm.'],
 ['n', 'Máy tính cầm tay có CAS (tự giải đại số) bị cấm. Kiểm tra quy định của College Board trước khi mang máy riêng.']] },
@@ -101,13 +101,13 @@ const TIPS = [
 ['l', ['Tối đa 5 ký tự cho số dương, 6 ký tự cho số âm (tính cả dấu trừ).', 'Phân số nhập bằng dấu /: 3/4. Không nhập hỗn số: 3 1/2 phải thành 7/2 hoặc 3.5.', 'Số thập phân dài: điền kín chỗ, cắt hoặc làm tròn ở chữ số cuối. 2/3 nhập .6666 hoặc .6667, không nhập .67.', 'Không nhập ký hiệu ¤, %, dấu phẩy hàng nghìn.', 'Có nhiều đáp án đúng thì chỉ nhập một.']]] },
 { id: 'traps', t: 'Bảy loại bẫy của người ra đề', min: 5, b: [
 ['l', ['**Đúng nhưng không trả lời câu hỏi.** Hay gặp ở câu số liệu và tổng hợp ghi chú.', '**Trùng từ.** Chép từ trong bài nhưng đổi ý.', '**Quá mạnh.** always, only, prove, impossible.', '**Đúng một nửa.** Nửa đầu chính xác để ru ngủ.', '**Đảo chiều.** Nhầm nguyên nhân với kết quả, tăng với giảm.', '**Bước giữa chừng.** Ở Toán, giá trị của $x$ nằm sẵn trong đáp án khi đề hỏi $2x + 1$.', '**Hợp lý ngoài đời.** Đúng theo hiểu biết chung nhưng bài không nói.']],
-['p', 'Mỗi lời chữa trên AnDSAT đều ghi rõ từng đáp án sai dính loại bẫy nào. Hãy đọc cả ba đáp án sai, kể cả khi bạn làm đúng.']] },
+['p', 'Mỗi lời chữa trên ADSAT đều ghi rõ từng đáp án sai dính loại bẫy nào. Hãy đọc cả ba đáp án sai, kể cả khi bạn làm đúng.']] },
 { id: 'vietnam', t: 'Chín lỗi riêng của học sinh Việt Nam', min: 5, b: [
 ['p', 'Danh sách này dựa trên khác biệt giữa tiếng Việt và tiếng Anh và trên chương trình phổ thông Việt Nam.'],
 ['l', ['Nối hai câu bằng dấu phẩy, vì tiếng Việt cho phép.', 'Bỏ sót -s, -ed, vì tiếng Việt không chia động từ.', 'Hòa hợp động từ với danh từ đứng gần nhất.', 'Dịch từng từ, mất logic cả câu.', 'Học một từ một nghĩa.', 'Đọc hết bài rồi mới đọc câu hỏi.', 'Giải tay mọi câu Toán, không dùng đồ thị.', 'Mất điểm Toán vì từ vựng: at most, no less than, twice as many as, per.', 'Luyện nhiều đề nhưng chữa ít.']]] },
 { id: 'asia', t: 'Trung Quốc, Hàn Quốc, Việt Nam luyện SAT khác nhau thế nào', min: 6, b: [
-['t', [['', 'Mạnh ở đâu', 'Rủi ro', 'AnDSAT lấy gì'], ['Trung Quốc', 'Sổ lỗi phân loại nguyên nhân, làm lại lần hai và ba, báo cáo thời gian từng câu', 'Khối lượng rất lớn, nhiều nơi dùng đề rò rỉ', 'Phân loại lỗi, làm lại theo lịch, đo thời gian từng câu'], ['Hàn Quốc', 'Sổ lỗi, quản lý học tập chặt, phân lớp theo trình độ', 'Dễ kiệt sức với lịch trại dày', 'Kế hoạch ngày, ôn sau 2, 7, 21 ngày'], ['Việt Nam', 'Nền Toán tốt, lớp nhỏ, giáo viên kèm sát', 'Thiếu từ vựng học thuật, ít luyện trên máy', 'Chữa bằng tiếng Việt, luyện trong phòng thi mô phỏng']]],
-['n', 'AnDSAT không dùng đề rò rỉ. Ai dùng tài liệu thi bị lộ có thể bị hủy điểm, và đề đó cũng không lặp lại nguyên vẹn. Mọi câu ở đây do AnDSAT tự viết.']] },
+['t', [['', 'Mạnh ở đâu', 'Rủi ro', 'ADSAT lấy gì'], ['Trung Quốc', 'Sổ lỗi phân loại nguyên nhân, làm lại lần hai và ba, báo cáo thời gian từng câu', 'Khối lượng rất lớn, nhiều nơi dùng đề rò rỉ', 'Phân loại lỗi, làm lại theo lịch, đo thời gian từng câu'], ['Hàn Quốc', 'Sổ lỗi, quản lý học tập chặt, phân lớp theo trình độ', 'Dễ kiệt sức với lịch trại dày', 'Kế hoạch ngày, ôn sau 2, 7, 21 ngày'], ['Việt Nam', 'Nền Toán tốt, lớp nhỏ, giáo viên kèm sát', 'Thiếu từ vựng học thuật, ít luyện trên máy', 'Chữa bằng tiếng Việt, luyện trong phòng thi mô phỏng']]],
+['n', 'ADSAT không dùng đề rò rỉ. Ai dùng tài liệu thi bị lộ có thể bị hủy điểm, và đề đó cũng không lặp lại nguyên vẹn. Mọi câu ở đây do ADSAT tự viết.']] },
 { id: 'test-day', t: 'Tuần cuối và ngày thi', min: 4, b: [
 ['h', 'Bảy ngày trước'], ['l', ['Một mock test cuối trước ngày thi 5 đến 7 ngày, đúng giờ thi thật.', 'Sau đó chỉ ôn sổ lỗi và công thức, 45 đến 60 phút mỗi ngày.', 'Cài Bluebook, đăng nhập thử, tạo admission ticket (mở khoảng 5 ngày trước ngày thi).']],
 ['h', 'Đêm trước'], ['l', ['Sạc đầy máy, chuẩn bị sạc, giấy tờ tùy thân còn hạn, bút.', 'Ngủ đủ. Không học thêm.']],
@@ -122,6 +122,29 @@ const TIPS = [
 ['l', ['**15 phút**: xem báo cáo, ghi ba kỹ năng yếu nhất.', '**45 phút**: làm lại mọi câu sai mà KHÔNG xem đáp án. Làm được: lỗi thời gian hoặc cẩu thả. Không làm được: lỗi kiến thức.', '**40 phút**: đọc lời chữa, viết quy tắc "khi thấy... thì...".', '**20 phút**: câu đúng nhưng chậm hoặc đoán.', '**14 phút**: chọn bài luyện cho tuần tới.']]] }
 ];
 
+/* ADSAT 1500: twelve weeks through all 30 skills. mock: a class task the teacher can set that week ("full:1"). */
+const COURSE15 = {
+ intro: 'Khóa nền tảng đầy đủ cho người đang ở khoảng 1000 tới 1350. Mười hai tuần đi hết 30 kỹ năng, mỗi tuần hai mảng Reading and Writing và Math, bốn mock test, và sổ lỗi được ôn đều mỗi ngày.',
+ gate: ['Đã làm bài chẩn đoán trên ADSAT', 'Học được khoảng 60 phút mỗi ngày, năm ngày một tuần', 'Chấp nhận làm lại câu sai trước khi làm câu mới'],
+ method: [
+  ['1. Học', 'Đọc bài học của kỹ năng, tự làm hai câu mẫu trước khi mở lời chữa.'],
+  ['2. Luyện', 'Làm bộ câu của tuần, chữa ngay từng câu. Sai thì ghi nguyên nhân và một quy tắc "khi thấy… thì…".'],
+  ['3. Ôn lỗi', 'Mỗi ngày mở sổ lỗi, làm lại các câu tới hạn. Mười phút là đủ.'],
+  ['4. Thi thử', 'Cứ ba tuần một đề đúng giờ, chữa trong hai buổi rồi mới học tiếp.']],
+ weeks: [
+  { t: 'Tuần 1: Khởi động', goal: 'Quen cách đọc câu hỏi và quen máy tính đồ thị', rw: ['WIC', 'BOU'], m: ['LE1', 'LF'], think: 'Reading and Writing: đọc câu hỏi trước, đoạn văn sau. Math: gạch chân thứ đề hỏi, vì nhiều câu hỏi 2x + 1 chứ không hỏi x.', task: 'Làm bài chẩn đoán, chọn ba kỹ năng yếu nhất để để ý' },
+  { t: 'Tuần 2: Câu và đường thẳng', goal: 'Phân biệt câu đủ và mảnh câu; đọc được hệ số góc trong bài toán có lời', rw: ['BOU', 'CID'], m: ['LE2', 'LF'], think: 'Mỗi dấu câu có một nhiệm vụ. Trước khi chọn, hỏi: hai bên dấu câu, bên nào là câu đủ?', task: 'Viết lại năm câu sai trong tuần bằng quy tắc của mình' },
+  { t: 'Tuần 3: Từ nối và hệ phương trình', goal: 'Gọi tên quan hệ giữa hai câu trước khi nhìn đáp án', rw: ['TRA', 'WIC'], m: ['SYS', 'INQ'], think: 'Che bốn từ nối lại, tự nói quan hệ: thêm ý, trái ý, kết quả hay ví dụ. Rồi mới mở ra chọn.', task: 'Mock test 1 đúng giờ, chữa trong hai buổi', mock: 'full:1' },
+  { t: 'Tuần 4: Hòa hợp và biểu thức', goal: 'Tìm đúng chủ ngữ dù câu dài; tách nhân tử thành thạo', rw: ['FSS', 'TSP'], m: ['EQV', 'PCT'], think: 'Chủ ngữ không bao giờ nằm sau giới từ. Gạch bỏ phần chen giữa rồi nối chủ ngữ với động từ.', task: 'Học thuộc các hằng đẳng thức và luyện 10 câu EQV mỗi ngày' },
+  { t: 'Tuần 5: Tổng hợp ghi chú và tỉ lệ', goal: 'Chọn đáp án theo mục tiêu đề nêu, không theo câu hay nhất', rw: ['SYN', 'FSS'], m: ['RAT', 'PCT'], think: 'Câu Rhetorical Synthesis luôn nêu mục tiêu. Đáp án đúng là đáp án làm đúng mục tiêu đó, kể cả khi ba câu kia đều đúng sự thật.', task: 'Mỗi câu sai ghi rõ mình bỏ qua chữ nào trong đề' },
+  { t: 'Tuần 6: Bằng chứng và phương trình bậc hai', goal: 'Đọc bảng số liệu không vội; giải bậc hai bằng ba cách', rw: ['COQ', 'COT'], m: ['NLE', 'DAT1'], think: 'Câu số liệu: đọc nhận định trước, rồi tìm đúng hàng và cột. Số đúng mà không chứng minh nhận định thì vẫn là đáp án sai.', task: 'Đề Reading and Writing 2 đúng giờ', mock: 'rw:2' },
+  { t: 'Tuần 7: Suy luận và hàm số', goal: 'Kết luận vừa đủ, không nói quá', rw: ['INF', 'CID'], m: ['NLF', 'DAT2'], think: 'Đáp án suy luận đúng thường nhạt và dè dặt. Thấy always, only, prove thì đòi bằng chứng ngay.', task: 'Vẽ lại năm parabol từ phương trình, ghi đỉnh và nghiệm' },
+  { t: 'Tuần 8: Hai đoạn văn và hình học', goal: 'Tóm mỗi tác giả bằng một câu', rw: ['CTC', 'TSP'], m: ['ARV', 'ANG'], think: 'Viết cạnh mỗi đoạn một câu "tác giả tin rằng…". Câu hỏi so sánh chỉ là hỏi hai câu đó gặp nhau ở đâu.', task: 'Đề Toán 1 đúng giờ', mock: 'math:1' },
+  { t: 'Tuần 9: Tam giác, đường tròn', goal: 'Thấy tam giác vuông trong mọi hình', rw: ['WIC', 'TRA'], m: ['TRI', 'CIR'], think: 'Kẻ thêm bán kính hoặc đường cao trước khi tính. Hình trong đề không phải lúc nào cũng đúng tỉ lệ.', task: 'Mock test 3 đúng giờ, chữa trong hai buổi', mock: 'full:3' },
+  { t: 'Tuần 10: Xác suất, thống kê', goal: 'Không nhầm mẫu số', rw: ['COT', 'INF'], m: ['PRB', 'INFS', 'CLM'], think: 'Chữ "given that" hoặc "of those who" đổi mẫu số. Khoanh nhóm được nói tới trước khi chia.', task: 'Ôn toàn bộ câu trong sổ lỗi của nguyên nhân hay gặp nhất' },
+  { t: 'Tuần 11: Trộn đề, tăng tốc', goal: 'Module 1 gần như không sai', rw: ['BOU', 'FSS', 'SYN'], m: ['NLE', 'NLF', 'SYS'], think: 'Vào được Module 2 khó mới có điểm cao. Ở Module 1, chắc chắn quan trọng hơn nhanh.', task: 'Hai đề Toán đúng giờ, mỗi module còn dư 3 phút để soát', mock: 'math:2' },
+  { t: 'Tuần 12: Tổng duyệt', goal: 'Giữ phong độ, không học kiến thức mới', rw: ['WIC', 'COQ', 'TRA'], m: ['EQV', 'PCT', 'TRI'], think: 'Tuần này chỉ ôn sổ lỗi và ngủ đủ. Làm một đề đúng giờ thi thật, đúng thứ tự làm bài của mình.', task: 'Mock test 4 đúng giờ, sau đó một đề chính thức trên Bluebook', mock: 'full:4' }]
+};
 const COURSE = {
  intro: 'Khóa dành cho người đã ổn định từ khoảng 1400. Từ 1500 lên 1600 không còn là học thêm kiến thức, mà là không để mất câu nào vì đọc vội, chọn cách dài, hoặc dính bẫy tinh vi.',
  gate: ['Mock test gần nhất từ 1400 trở lên', 'Mọi kỹ năng Toán đạt mức Khá trên bản đồ kỹ năng', 'Có sổ lỗi và đã ôn ít nhất hai tuần'],
@@ -131,13 +154,13 @@ const COURSE = {
   ['3. Dự đoán', 'Tự nghĩ ra đáp án hoặc bước đầu tiên trước khi nhìn bốn lựa chọn.'],
   ['4. Đối chứng', 'Chọn xong, nói được vì sao BA đáp án kia sai. Chưa nói được là chưa xong.']],
  weeks: [
-  { t: 'Tuần 1: Định vị', goal: 'Biết chính xác mình mất điểm ở đâu', rw: ['WIC', 'INF'], m: ['NLE', 'EQV'], think: 'Ở mức 1500, phần lớn câu sai không phải vì không biết. Tuần này chỉ quan sát: mỗi câu sai thuộc loại nào trong sáu nguyên nhân?', task: 'Mock test 1 đúng giờ, chữa trong hai buổi' },
+  { t: 'Tuần 1: Định vị', goal: 'Biết chính xác mình mất điểm ở đâu', rw: ['WIC', 'INF'], m: ['NLE', 'EQV'], think: 'Ở mức 1500, phần lớn câu sai không phải vì không biết. Tuần này chỉ quan sát: mỗi câu sai thuộc loại nào trong sáu nguyên nhân?', task: 'Mock test 1 đúng giờ, chữa trong hai buổi', mock: 'full:1' },
   { t: 'Tuần 2: Tham số', goal: 'Không còn sợ câu có k, a, b, c', rw: ['TSP'], m: ['SYS', 'LE1', 'NLE'], think: 'Câu tham số không hỏi "x bằng mấy" mà hỏi "khi nào". Dịch ngay điều kiện: vô nghiệm, một nghiệm, vô số nghiệm thành phương trình của tham số.', task: 'Luyện 20 câu cực khó nhóm Algebra và Advanced Math' },
   { t: 'Tuần 3: Chuỗi lập luận', goal: 'Suy luận và bằng chứng không sai câu nào', rw: ['COT', 'INF', 'COQ'], m: ['DAT1', 'PRB'], think: 'Viết giả thuyết thành mũi tên X → Y. Bằng chứng mạnh nhất vừa ủng hộ mũi tên, vừa chặn mũi tên khác.', task: 'Với mỗi câu, viết một câu giải thích vì sao đáp án á quân thua' },
-  { t: 'Tuần 4: Dấu câu tầng sâu', goal: 'Ngữ pháp đạt 100%', rw: ['BOU', 'FSS'], m: ['NLF', 'LF'], think: 'Câu dài chỉ là câu ngắn có vật cản. Gạch phần chen, tìm chủ ngữ và động từ chính, rồi mới nhìn dấu câu.', task: 'Mock test 2 đúng giờ, chữa trong hai buổi' },
+  { t: 'Tuần 4: Dấu câu tầng sâu', goal: 'Ngữ pháp đạt 100%', rw: ['BOU', 'FSS'], m: ['NLF', 'LF'], think: 'Câu dài chỉ là câu ngắn có vật cản. Gạch phần chen, tìm chủ ngữ và động từ chính, rồi mới nhìn dấu câu.', task: 'Mock test 2 đúng giờ, chữa trong hai buổi', mock: 'full:2' },
   { t: 'Tuần 5: Hình học ghép tầng', goal: 'Nhìn ra tam giác vuông ẩn', rw: ['CTC'], m: ['ARV', 'ANG', 'TRI', 'CIR'], think: 'Câu hình khó là hai câu dễ ghép lại. Tìm đại lượng trung gian: chiều cao, bán kính, cạnh chung.', task: 'Mỗi câu thử hai cách giải, ghi cách ngắn hơn' },
   { t: 'Tuần 6: Giọng văn và văn chương', goal: 'Đọc được mỉa mai, ẩn dụ, nói giảm', rw: ['TSP', 'CID', 'WIC'], m: ['PCT', 'RAT'], think: 'Khi chữ nói một đằng mà chi tiết nói một nẻo, tin vào chi tiết. Hỏi: ai được khen, vào lúc nào, vì cái gì?', task: 'Đọc một truyện ngắn tiếng Anh, viết ba câu tóm giọng văn' },
-  { t: 'Tuần 7: Tốc độ có kiểm soát', goal: 'Còn dư 15% thời gian để soát', rw: ['TRA', 'SYN', 'WIC'], m: ['LE2', 'INQ', 'NLF'], think: 'Nhanh hơn nhờ bỏ bước thừa, không nhờ đọc vội. Xem báo cáo thời gian, chọn ba dạng chậm nhất để rút gọn.', task: 'Hai đề Toán liên tiếp, mỗi module kết thúc trước 5 phút' },
+  { t: 'Tuần 7: Tốc độ có kiểm soát', goal: 'Còn dư 15% thời gian để soát', rw: ['TRA', 'SYN', 'WIC'], m: ['LE2', 'INQ', 'NLF'], think: 'Nhanh hơn nhờ bỏ bước thừa, không nhờ đọc vội. Xem báo cáo thời gian, chọn ba dạng chậm nhất để rút gọn.', task: 'Hai đề Toán liên tiếp, mỗi module kết thúc trước 5 phút', mock: 'math:10' },
   { t: 'Tuần 8: Tổng duyệt', goal: 'Lặp lại được phong độ', rw: ['COT', 'CTC', 'BOU'], m: ['NLE', 'CIR', 'EQV'], think: 'Điểm 1600 là một ngày không mắc lỗi. Dựng lại đúng giờ thi, đúng chỗ ngồi, đúng thứ tự làm bài.', task: 'Một mock test chính thức trên Bluebook, sau đó chỉ ôn sổ lỗi' }],
  patterns: [
   ['Tiếp xúc', 'đường thẳng và parabol có đúng một điểm chung', 'Gộp thành một phương trình bậc hai, cho biệt thức bằng 0', 'xa'],
@@ -1208,6 +1231,6 @@ const SOURCES = [
  ['TestDaily (Trung Quốc): chiến lược câu sai trên đề máy tính', 'https://www.testdaily.cn/103844/'],
  ['Tân Đông Phương (Trung Quốc): chiến lược cho đề thích ứng', 'https://liuxue.xdf.cn/blog/blog_7772233.shtml'],
  ['Korea Daily (Hàn Quốc): chiến lược nâng điểm SAT', 'https://www.koreadaily.com/article/20260907200055827']];
-const api = { SKILLS, LESSONS, TIPS, COURSE, VOCAB, UNITS, OFFICIAL, DATES, CAUSES, SOURCES };
+const api = { SKILLS, LESSONS, TIPS, COURSE, COURSE15, VOCAB, UNITS, OFFICIAL, DATES, CAUSES, SOURCES };
 if (typeof module !== 'undefined') module.exports = api; else root.Content = api;
 })(typeof window !== 'undefined' ? window : globalThis);

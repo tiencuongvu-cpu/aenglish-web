@@ -1,4 +1,4 @@
-/* AnDSAT engine: question lookup, test assembly, adaptive routing, scoring, saved progress. No page code here. */
+/* ADSAT engine: question lookup, test assembly, adaptive routing, scoring, saved progress. No page code here. */
 (function (root) {
 'use strict';
 const MG = root.MathGen || require('./mathgen.js'), CT = root.Content || require('./content.js');
@@ -7,11 +7,15 @@ const setRW = a => { RW = a; RI = Object.fromEntries(a.map(q => [q.id, q])); };
 const setOf = q => q.id.split('.')[1];
 const isMock = q => /^t\d/.test(setOf(q));
 function get(id) {
+  if (id[0] === 'v') return root.Videos && root.Videos.q ? root.Videos.q(id) || null : null;
   if (id[0] === 'r') return RI[id] || null;
   if (!cache.has(id)) { const [, t, s, spr] = id.split('.'); let q = null; try { q = MG.make(t, +s, !!spr); } catch (e) {} if (cache.size > 800) cache.clear(); cache.set(id, q); }
   return cache.get(id);
 }
 const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } h ^= h >>> 15; h = Math.imul(h, 2246822507); h ^= h >>> 13; return h >>> 0; };
+/* The bank grows, but a code or a test must keep its questions. BANK[v] = how many math templates release v has;
+   a Reading & Writing question added after release 1 carries its release in `v`. Written by scripts/andsat/freeze.js. */
+const BANK = [0, 281], NOW = BANK.length - 1; const TIX = {}; MG.templates.forEach((t, i) => { TIX[t.id] = i; });
 const TB = {}; MG.templates.forEach(t => { (TB[t.skill] = TB[t.skill] || []).push(t); });
 const ORDER = 'EMHX';
 /* one math question id for a skill; tries to give a student-produced response when asked */
@@ -28,7 +32,7 @@ function buildMath(seed, which, used = new Set()) {
   /* the skills with the fewest free templates choose first */
   const out = []; const want = r.sh(ds);
   slots.forEach((sk, i) => {
-    const free = TB[sk].filter(t => !used.has(t.id)); const pool = free.length ? free : TB[sk]; const w = ORDER.indexOf(want[i]);
+    const all = TB[sk].filter(t => TIX[t.id] < BANK[1]), free = all.filter(t => !used.has(t.id)); const pool = free.length ? free : all; const w = ORDER.indexOf(want[i]);
     const best = Math.min(...pool.map(t => Math.abs(ORDER.indexOf(t.d) - w) + (which !== 'H' && t.d === 'X' ? 3 : 0))); const t = r.p(pool.filter(t => Math.abs(ORDER.indexOf(t.d) - w) + (which !== 'H' && t.d === 'X' ? 3 : 0) === best)); used.add(t.id); out.push(t);
   });
   out.sort((a, b) => ORDER.indexOf(a.d) - ORDER.indexOf(b.d));
@@ -83,40 +87,89 @@ function result(S) {
   if (['full', 'rw'].includes(S.kind)) R.rw = score(r, S.rR === 'H'); if (['full', 'math'].includes(S.kind)) R.math = score(m, S.rM === 'H'); if (R.rw && R.math) R.total = R.rw + R.math; return R;
 }
 /* practice sets */
-const poolRW = (sk, D) => RW.filter(q => !isMock(q) && sk.includes(q.skill) && D.includes(q.d));
-function pick(o) { /* {skills, diff:'MIX'|'E'..|'X'|'HX', n, seed, avoid:Set} : stable for one seed */
+const poolRW = (sk, D, v) => RW.filter(q => !isMock(q) && (q.v || 1) <= v && sk.includes(q.skill) && D.includes(q.d));
+function pick(o) { /* {skills, diff:'MIX'|'E'..|'X'|'HX', n, seed, v, avoid:Set} : stable for one seed and bank release v */
+  const v = o.v || NOW, TV = s => TB[s].filter(t => TIX[t.id] < BANK[v]);
   const D = o.diff === 'MIX' ? 'EMH' : o.diff === 'ALL' ? 'EMHX' : o.diff; const sk = o.skills, out = [], used = new Set(); const rs = sk.filter(s => CT.SKILLS[s][0] === 'R'), ms = sk.filter(s => CT.SKILLS[s][0] === 'M');
-  const rp = {}; rs.forEach(s => { rp[s] = poolRW([s], D).map(q => q.id).sort((a, b) => { const x = o.avoid ? (o.avoid.has(a) ? 1 : 0) - (o.avoid.has(b) ? 1 : 0) : 0; return x || hash(o.seed + a) - hash(o.seed + b); }); });
-  const mp = {}; ms.forEach(s => { let c = TB[s].filter(t => D.includes(t.d)); if (!c.length) c = TB[s].filter(t => t.d === 'H'); mp[s] = c.sort((a, b) => hash(o.seed + a.id) - hash(o.seed + b.id)); });
+  const rp = {}; rs.forEach(s => { rp[s] = poolRW([s], D, v).map(q => q.id).sort((a, b) => { const x = o.avoid ? (o.avoid.has(a) ? 1 : 0) - (o.avoid.has(b) ? 1 : 0) : 0; return x || hash(o.seed + a) - hash(o.seed + b); }); });
+  const mp = {}; ms.forEach(s => { let c = TV(s).filter(t => D.includes(t.d)); if (!c.length) c = TV(s).filter(t => t.d === 'H'); mp[s] = c.sort((a, b) => hash(o.seed + a.id) - hash(o.seed + b.id)); });
   let i = 0, miss = 0; const ord = sk.slice().sort((a, b) => hash(o.seed + a) - hash(o.seed + b));
   while (out.length < o.n && miss < ord.length * 2) { const s = ord[i % ord.length], round = Math.floor(i / ord.length); i++; if (rp[s]) { const id = rp[s][round]; if (id) { out.push(id); miss = 0; } else miss++; } else { const t = mp[s][round % mp[s].length]; const id = mathId(t.id, 1000 + (hash(o.seed + ':' + s + round) % 89999), hash('s' + o.seed + round) % 4 === 0); if (!used.has(id)) { used.add(id); out.push(id); } miss = 0; } }
   const rank = id => { const q = get(id); return (q.sec === 'R' ? 0 : 100) + ORDER.indexOf(q.d); }; return out.sort((a, b) => rank(a) - rank(b));
 }
 function practice(name, ids, o = {}) { return { kind: o.kind || 'practice', key: o.key || '', code: o.code || '', id: 'p-' + Date.now().toString(36), began: Date.now(), name, mi: 0, qi: 0, practice: !o.timed, phase: 'run', shown: {}, mods: [mod('P', name, ids, o.timed || 0)] }; }
-const codeOf = o => [...o.skills, o.diff, o.n, o.seed].join('-');
-function readCode(s) { const p = String(s).trim().toUpperCase().replace(/^#?(SET-)?/, '').split('-').filter(Boolean); if (p.length < 4) return null; const seed = +p.pop(), n = +p.pop(), diff = p.pop(); if (!Number.isInteger(seed) || seed < 0 || seed > 999999 || !(n > 0 && n <= 40) || !['MIX', 'ALL', 'E', 'M', 'H', 'X', 'HX'].includes(diff) || !p.length || p.some(x => !CT.SKILLS[x])) return null; return { skills: [...new Set(p)], diff, n, seed }; }
+const codeOf = o => [...o.skills, o.diff, o.n, o.seed, ...((o.v || NOW) > 1 ? ['V' + (o.v || NOW)] : [])].join('-');
+function readCode(s) { const p = String(s).trim().toUpperCase().replace(/^#?(SET-)?/, '').split('-').filter(Boolean); const v = /^V\d+$/.test(p[p.length - 1]) ? +p.pop().slice(1) : 1; if (p.length < 4 || v < 1 || v > NOW) return null; const seed = +p.pop(), n = +p.pop(), diff = p.pop(); if (!Number.isInteger(seed) || seed < 0 || seed > 999999 || !(n > 0 && n <= 40) || !['MIX', 'ALL', 'E', 'M', 'H', 'X', 'HX'].includes(diff) || !p.length || p.some(x => !CT.SKILLS[x])) return null; return { skills: [...new Set(p)], diff, n, seed, v }; }
 
 /* ---------- saved progress (this browser) ---------- */
-const KEY = 'andsat.v1', blank = () => ({ v: 1, name: '', att: {}, log: {}, err: {}, tests: [], cur: null, voc: {}, days: {}, plan: null, off: {}, read: {}, wk: {}, qt: {} });
+let KEY = 'andsat.v1'; const blank = () => ({ v: 1, name: '', att: {}, log: {}, err: {}, tests: [], cur: null, voc: {}, days: {}, plan: null, off: {}, read: {}, wk: {}, qt: {}, vid: {}, ep: 0, ct: 0, ci: '' });
 let D = blank(), okStore = true;
-const load = () => { try { const s = root.localStorage.getItem(KEY); if (s) D = { ...blank(), ...JSON.parse(s) }; } catch (e) { okStore = false; } return D; };
-const save = () => { try { root.localStorage.setItem(KEY, JSON.stringify(D)); okStore = true; } catch (e) { okStore = false; } };
+const load = () => { D = blank(); try { const s = root.localStorage.getItem(KEY); if (s) D = { ...blank(), ...JSON.parse(s) }; } catch (e) { okStore = false; } return D; };
+const save = () => { const c = D.cur ? D.cur.id : ''; if (c || c !== D.ci) { D.ci = c; D.ct = Date.now(); } if (api.onsave) api.onsave(); return put(); };
+const put = () => { try { root.localStorage.setItem(KEY, JSON.stringify(D)); okStore = true; } catch (e) { okStore = false; } };
 const day = (t = Date.now()) => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 const plus = n => { const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + n); return day(d.getTime()); };
 const STEP = [2, 7, 21];
-function record(id, ok, secs) {
+/* ans = the answer given, src = where the question was met; a wrong answer keeps both in the error log */
+function record(id, ok, secs, ans, src) {
   const q = get(id); if (!q) return; const a = D.att[id] || { n: 0, c: 0 }; a.n++; if (ok) a.c++; a.ok = ok; a.t = Date.now(); D.att[id] = a;
-  const L = D.log[q.skill] = D.log[q.skill] || []; L.push([ORDER.indexOf(q.d), ok ? 1 : 0, Math.round(secs || 0)]); if (L.length > 40) L.shift();
+  const L = D.log[q.skill] = D.log[q.skill] || []; L.push([ORDER.indexOf(q.d), ok ? 1 : 0, Math.round(secs || 0), Date.now()]); if (L.length > 40) L.shift();
   D.days[day()] = (D.days[day()] || 0) + 1; const e = D.err[id];
-  if (!ok) D.err[id] = { cause: e ? e.cause : null, note: e ? e.note : '', box: 0, due: plus(STEP[0]), t: e ? e.t : Date.now(), back: e ? (e.back || 0) + 1 : 0 };
-  else if (e && !e.done && e.due <= day()) { e.box++; if (e.box >= STEP.length) e.done = true; else e.due = plus(STEP[e.box]); }
+  if (!ok) D.err[id] = { cause: e ? e.cause : null, note: e ? e.note : '', box: 0, due: plus(STEP[0]), u: Date.now(), t: e ? e.t : Date.now(), back: e ? (e.back || 0) + 1 : 0, w: ans, src: src ? String(src).slice(0, 80) : e ? e.src : '', sec: Math.round(secs || 0) };
+  else if (e && !e.done && e.due <= day()) { e.u = Date.now(); e.box++; if (e.box >= STEP.length) e.done = true; else e.due = plus(STEP[e.box]); }
 }
+/* right, but only by guessing: it goes into the error log like a wrong answer */
+function guessed(id, src) { const q = get(id); if (!q) return; const e = D.err[id]; D.err[id] = { cause: 5, note: e ? e.note : '', box: 0, due: plus(STEP[0]), u: Date.now(), t: e ? e.t : Date.now(), back: e ? e.back || 0 : 0, src: src ? String(src).slice(0, 80) : '', sec: 0 }; save(); }
+/* % right per week, oldest first, from the last 40 answers of each skill: [monday, answers, right] */
+function weeks() { const o = {}; Object.values(D.log).flat().forEach(x => { if (!x[3]) return; const d = new Date(x[3]); d.setDate(d.getDate() - (d.getDay() + 6) % 7); const k = day(d.getTime()), r = o[k] = o[k] || [k, 0, 0]; r[1]++; r[2] += x[1]; }); return Object.values(o).sort((a, b) => a[0] < b[0] ? -1 : 1).slice(-8); }
 const W = [.6, .85, 1.1, 1.25];
 function mastery(s) { const L = (D.log[s] || []).slice(-20); if (L.length < 4) return { n: L.length, p: null, lv: 0 }; let a = 0, b = 0; L.forEach(([d, ok], i) => { const w = W[d] * (.5 + .5 * (i + 1) / L.length); a += ok ? w : 0; b += ok ? w : 1.7 - W[d] > .4 ? (1.7 - W[d]) * (.5 + .5 * (i + 1) / L.length) : .4; }); const p = a / b, hard = L.filter(x => x[0] >= 2 && x[1]).length; let lv = p < .5 ? 1 : p < .7 ? 2 : p < .87 ? 3 : 4; if (lv === 4 && hard < 3) lv = 3; return { n: L.length, p, lv }; }
 const LV = ['Chưa đủ dữ liệu', 'Yếu', 'Đang lên', 'Khá', 'Vững'];
 const due = () => Object.entries(D.err).filter(([id, e]) => !e.done && e.due <= day() && get(id)).map(([id]) => id);
 const streak = () => { let n = 0; const d = new Date(); if (!D.days[day(d)]) d.setDate(d.getDate() - 1); while (D.days[day(d)]) { n++; d.setDate(d.getDate() - 1); } return n; };
 const weakest = (sec, n = 3) => Object.keys(CT.SKILLS).filter(s => !sec || CT.SKILLS[s][0] === sec).map(s => ({ s, ...mastery(s) })).sort((a, b) => (a.p === null ? .62 : a.p) - (b.p === null ? .62 : b.p)).slice(0, n);
-const api = { setRW, get, buildMath, start, next, route, score, result, right, parseSpr, sprErr, pick, practice, codeOf, readCode, mocks, count, load, save, record, mastery, LV, due, streak, weakest, day, plus, blank, hash, TB, get D() { return D; }, set D(x) { D = { ...blank(), ...x }; save(); }, get ok() { return okStore; }, get RW() { return RW; }, isMock, setOf };
+/* joins two copies of one person's progress (this device and the account), so studying on two devices loses nothing.
+   A copy that was wiped on purpose has a higher ep and wins whole. */
+function merge(a, b) {
+  a = { ...blank(), ...a }; b = { ...blank(), ...b }; if ((a.ep || 0) !== (b.ep || 0)) return (a.ep || 0) > (b.ep || 0) ? a : b;
+  const by = (x, y, f) => { const o = { ...x }; for (const k in y) o[k] = k in o ? f(o[k], y[k]) : y[k]; return o; }, last = (x, y) => ((y.u || y.t || 0) > (x.u || x.t || 0) ? y : x);
+  const o = { ...a, ...b }; o.name = b.name || a.name;
+  o.att = by(a.att, b.att, (x, y) => { const n = last(x, y); return { ...n, n: Math.max(x.n, y.n), c: Math.max(x.c, y.c) }; });
+  o.log = by(a.log, b.log, (x, y) => { const s = new Set(), L = []; [...x, ...y].forEach((r, i) => { const k = r[3] ? r.join() : 'i' + i; if (!s.has(k)) { s.add(k); L.push(r); } }); const old = x.filter(r => !r[3]).length >= y.filter(r => !r[3]).length ? x : y; return [...old.filter(r => !r[3]), ...L.filter(r => r[3]).sort((p, q) => p[3] - q[3])].slice(-40); });
+  o.vid = by(a.vid, b.vid, (x, y) => { const n = (y.at || 0) > (x.at || 0) ? y : x; return { ...n, done: x.done || y.done }; });
+  o.err = by(a.err, b.err, (x, y) => { const n = last(x, y), m = n === x ? y : x; return { ...n, cause: n.cause ?? m.cause, note: n.note || m.note }; });
+  const T = {}; [...a.tests, ...b.tests].forEach(t => { T[t.id] = { ...T[t.id], ...t }; }); o.tests = Object.values(T).sort((x, y) => x.date - y.date).slice(-60);
+  o.voc = by(a.voc, b.voc, (x, y) => (y.due > x.due ? y : x)); o.days = by(a.days, b.days, Math.max); o.off = by(a.off, b.off, (x, y) => ((y.t || '') >= (x.t || '') ? y : x)); o.read = { ...b.read, ...a.read };
+  o.wk = by(a.wk, b.wk, (x, y) => x || y); o.plan = !a.plan ? b.plan : !b.plan ? a.plan : (a.plan.u || 0) > (b.plan.u || 0) ? a.plan : b.plan;
+  const c = (a.ct || 0) > (b.ct || 0) ? a : b; o.cur = c.cur; o.ct = c.ct; o.ci = c.ci; if (o.cur && T[o.cur.id]) o.cur = null; return o;
+}
+/* what the error log says, in plain sentences: used on the student's page and on the teacher's. [level, text, skill] */
+const CAUSE_FIX = ['Mở bài học của kỹ năng đó, đọc lại "Cách làm từng bước", rồi mới làm thêm câu.', 'Trước khi chọn, nói lại bằng lời mình: đề hỏi gì, có mấy điều kiện. Gạch chân chữ quyết định.', 'Viết từng bước ra giấy, thử lại đáp số vào đề. Câu có máy tính đồ thị thì kiểm bằng đồ thị.', 'Với mỗi câu, nói được vì sao ba đáp án kia sai rồi mới chuyển câu.', 'Luyện bộ 10 câu có tính giờ. Quá 90 giây chưa có hướng thì đánh dấu và đi tiếp.', 'Câu đoán vẫn phải vào sổ lỗi, kể cả khi đoán đúng. Coi như chưa biết và học lại.'];
+function insight(data) {
+  const keep = D; D = { ...blank(), ...data }; try {
+    const out = [], er = Object.entries(D.err).map(([id, e]) => ({ id, e, q: get(id) })).filter(x => x.q), open = er.filter(x => !x.e.done), by = (L, f) => { const o = {}; L.forEach(x => { const k = f(x); if (k !== null && k !== undefined) o[k] = (o[k] || 0) + 1; }); return Object.entries(o).sort((a, b) => b[1] - a[1]); };
+    if (!er.length) return out;
+    const cz = by(open, x => x.e.cause), nc = open.filter(x => x.e.cause === null || x.e.cause === undefined).length, tot = open.length - nc;
+    if (tot >= 4 && cz[0][1] / tot >= .3) out.push(['cause', `Nguyên nhân hay gặp nhất là "${CT.CAUSES[cz[0][0]]}" (${cz[0][1]} trên ${tot} câu đã ghi). ${CAUSE_FIX[cz[0][0]]}`]);
+    by(open, x => x.q.skill).slice(0, 2).filter(x => x[1] >= 3).forEach(([s, n]) => out.push(['skill', `${n} câu sai chưa sửa xong ở ${CT.SKILLS[s][2]}.`, s]));
+    const back = open.filter(x => x.e.back >= 1).length; if (back >= 2) out.push(['back', `${back} câu làm lại vẫn sai. Đừng làm lại ngay lần nữa: đọc lời chữa, viết quy tắc "khi thấy… thì…", hôm sau mới thử.`]);
+    const easy = open.filter(x => x.q.d === 'E').length; if (easy >= 3) out.push(['easy', `${easy} câu sai là câu mức Dễ. Đây là điểm lấy lại nhanh nhất: chậm lại ở Module 1 và soát trước khi nộp.`]);
+    const slow = Object.entries(D.log).map(([s, L]) => [s, L.length >= 6 ? L.reduce((a, x) => a + x[2], 0) / L.length : 0]).filter(([s, t]) => t > (CT.SKILLS[s][0] === 'M' ? 130 : 100)).sort((a, b) => b[1] - a[1])[0]; if (slow) out.push(['slow', `Kỹ năng chậm nhất là ${CT.SKILLS[slow[0]][2]}, trung bình ${Math.round(slow[1])} giây một câu.`, slow[0]]);
+    const late = open.filter(x => x.e.due < day()).length; if (late >= 5) out.push(['late', `${late} câu đã quá hẹn làm lại. Mỗi ngày làm 10 câu là hết sau ${Math.ceil(late / 10)} ngày.`]);
+    if (nc >= 5) out.push(['nocause', `${nc} câu chưa ghi nguyên nhân. Ghi nguyên nhân thì sổ lỗi mới chỉ ra được thói quen sai.`]);
+    const fixed = er.length - open.length; if (fixed) out.push(['good', `Đã sửa xong ${fixed} câu, tức là làm đúng ba lần cách ngày.`]); return out;
+  } finally { D = keep; }
+}
+/* small summary for teachers' and parents' pages; uses a copy, never the open progress */
+function summary(data) {
+  const keep = D; D = { ...blank(), ...data }; try {
+    const sk = {}; Object.keys(CT.SKILLS).forEach(s => { const m = mastery(s); if (m.n) { const L = D.log[s]; sk[s] = [m.lv, m.p === null ? null : Math.round(m.p * 100), m.n, Math.round(L.reduce((a, x) => a + x[2], 0) / L.length)]; } });
+    const er = Object.values(D.err).filter(e => !e.done), cz = {}; er.forEach(e => { if (e.cause !== null && e.cause !== undefined) cz[e.cause] = (cz[e.cause] || 0) + 1; });
+    const ds = Object.entries(D.days).sort((a, b) => (a[0] < b[0] ? -1 : 1)); const att = Object.values(D.att);
+    return { sk, fixed: Object.values(D.err).length - er.length, err: er.length, due: er.filter(e => e.due <= day()).length, cz, days: Object.fromEntries(ds.slice(-60)), n: att.reduce((a, x) => a + x.n, 0), c: att.reduce((a, x) => a + x.c, 0), voc: Object.values(D.voc).filter(v => v.box >= 3).length, plan: D.plan, off: D.off, read: Object.keys(D.read).length };
+  } finally { D = keep; }
+}
+const useKey = k => { KEY = k; return load(); }, drop = k => { try { root.localStorage.removeItem(k); } catch (e) { /* storage blocked */ } };
+const api = { merge, insight, guessed, weeks, summary, useKey, drop, put, onsave: null, isDirty: false, setRW, get, buildMath, start, next, route, score, result, right, parseSpr, sprErr, pick, practice, codeOf, readCode, mocks, count, load, save, record, mastery, LV, due, streak, weakest, day, plus, blank, hash, TB, get D() { return D; }, set D(x) { D = { ...blank(), ...x }; save(); }, set raw(x) { D = { ...blank(), ...x }; put(); }, get ok() { return okStore; }, get RW() { return RW; }, isMock, setOf };
 if (typeof module !== 'undefined') module.exports = api; else root.Eng = api;
 })(typeof window !== 'undefined' ? window : globalThis);

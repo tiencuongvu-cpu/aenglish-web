@@ -1,0 +1,96 @@
+#INF X
+P Archaeologists once supposed that the island's early inhabitants ate little seafood, since few fish bones are found in their villages. Then a team sifted the soil through a finer screen, and fish bones appeared by the thousand. Bones of large animals had been found in both cases in the same amounts. The earlier estimate of how much meat people ate, relative to fish, was therefore ______
++ too high, although the amount of animal bone had been measured correctly.
+- too high, because the amount of animal bone had been measured incorrectly. || "In the same amounts": xương thú đo đúng.
+- too low, although the amount of fish bone had been measured correctly. || Tỉ lệ thịt bị thổi phồng, và xương cá đo sai.
+- too low, because fish bones had been mistaken for bones of other animals. || Xương cá lọt qua lưới, không bị nhầm.
+K Tỉ lệ = thịt / cá. Tử số đo đúng, mẫu số đo thiếu, vậy tỉ lệ cao giả. Làm từng bước: cái gì sai? theo hướng nào? kéo tỉ lệ đi đâu?
+E Cá bị đếm thiếu nên phần thịt trông lớn hơn thật.
+#INF X
+P A philosopher imagines a village in which everyone always tells the truth. A stranger who arrives there and asks the way to the well will be told it correctly. But he will gain nothing from the villagers' honesty that he would not have gained elsewhere unless he also ______
++ knows that they are honest.
+- tells them the truth in return. || Lợi ích của người khách không phụ thuộc việc anh nói thật.
+- asks more than one of them. || Hỏi nhiều người là cách làm ở nơi KHÔNG biết ai thật.
+- has been to the well before. || Khi đó thì đã khỏi hỏi.
+K Câu hỏi lạ: họ nói thật, vậy khách còn thiếu gì để HƯỞNG LỢI từ sự thật thà đó? Nếu không biết họ thật thà, anh vẫn phải nghi, phải kiểm tra như ở bất kỳ đâu.
+E Lời thật chỉ có ích hơn khi người nghe có lý do để tin.
+#INF X
+P Among patients admitted to a hospital, those with disease A were found to have disease B less often than patients without A. It was proposed that A protects against B. A statistician was doubtful. In the population at large, she observed, the two diseases are unrelated; but a person without A must have had some other reason to be admitted, and B is a common one. The pattern in the hospital could thus arise ______
++ entirely from the way in which people come to be patients.
+- only if disease A made people less likely to enter a hospital. || Bệnh A chính là một lý do nhập viện.
+- only if disease B were rare among people outside the hospital. || Không cần; cô nói ngoài dân số hai bệnh không liên quan.
+- entirely from errors made in identifying patients with disease B. || Không có chẩn đoán sai.
+K Ai vào viện? Người có A, hoặc người có lý do khác (thường là B). Vậy trong nhóm KHÔNG có A, B nhiều bất thường. Nhìn ngược lại sẽ tưởng A "ngừa" B. Quy luật sinh ra từ cửa vào.
+E Thiên lệch chọn mẫu: chỉ xét người đã nhập viện.
+#INF X
+P The two surviving copies of the treatise share eleven errors, among them a line repeated by accident. It would be extraordinary for two scribes to make the same eleven mistakes independently. Yet neither can have copied the other, for each contains passages that the other lacks and that no scribe could have invented. It follows that both ______
++ descend from a lost copy that already contained the errors.
+- were written by a single scribe at two different times. || Không giải thích đoạn chỉ có ở bản này mà không có ở bản kia và các lỗi chung.
+- descend directly from the author's own corrected copy. || Bản của tác giả đã sửa thì không có 11 lỗi (lặp dòng do vô ý).
+- were corrected against each other by a later reader. || Nếu đối chiếu thì các đoạn thiếu đã được bổ sung.
+K Hai dữ kiện kéo hai hướng: lỗi chung (có họ hàng) và đoạn riêng (không chép của nhau). Mô hình nào thỏa cả hai? Hai anh em cùng một cha: một bản thứ ba đã mất, đầy đủ hơn nhưng có sẵn lỗi.
+E Bản gốc chung mang 11 lỗi; mỗi người chép bỏ sót những đoạn khác nhau.
+#INF X
+P Advocates of a new teaching method point out that nearly every school to adopt it has seen test scores rise. Schools, however, generally adopt new methods after an unusually bad year. Because scores vary from year to year for many reasons, an unusually bad year is likely to be followed by a better one whatever is done. The advocates' evidence, then, ______
++ is what one would expect to see even if the method were useless.
+- shows that the method works only in schools with low test scores. || Không cho thấy nó có tác dụng ở đâu cả.
+- shows that the method is worse than the one that it replaced. || Quá xa: bằng chứng không nói theo hướng nào.
+- is unreliable because test scores do not vary from year to year. || Trái với bài.
+K Hỏi "nếu phương pháp vô dụng thì ta sẽ thấy gì?" Sau năm quá tệ là năm khá hơn (hồi quy về trung bình). Đó đúng là thứ ta đang thấy. Bằng chứng không phân biệt được. Cẩn thận: không có nghĩa phương pháp dở.
+E Điểm tăng có thể chỉ do năm trước tệ bất thường.
+#INF X
+P A certain butterfly tastes foul to birds, and a second, harmless species resembles it so closely that birds avoid both. The protection has a limit. A bird learns to avoid the pattern by tasting it, and each harmless butterfly that it eats teaches it the opposite lesson. One would predict that the harmless species is best protected where it is ______
++ much rarer than the species that it resembles.
+- much more common than the species it resembles. || Khi đó chim gặp toàn con ngon, học rằng hoa văn này ăn được.
+- found together with birds that have never tasted it. || Chim chưa nếm gì thì chưa học tránh.
+- easiest to tell apart from the foul-tasting species. || Phân biệt được là mất ngụy trang.
+K Con chim học từ TỈ LỆ các lần nếm. Muốn nó học "tránh", phần lớn lần nếm phải dở. Vậy con giả phải ít hay nhiều so với con thật?
+E Con giả ít thì chim hầu như chỉ nếm phải con dở, và tránh cả hai.
+#INF X
+P Asked why no one had reported the leaking pipe, each of the nine tenants said that he had assumed another would. None was lying, and none was lazy; several had telephoned promptly, in the past, about leaks in their own kitchens. The pipe was in the shared hallway, and everyone passed it daily. Had it been passed by a single tenant, it would in all likelihood ______
++ have been reported at once.
+- have gone unnoticed for longer. || Vấn đề không phải không thấy.
+- have leaked less than it did. || Số người đi qua không đổi lượng nước rò.
+- have been repaired by the tenant. || Bài chỉ cho thấy họ gọi báo, không tự sửa.
+K Điều gì thay đổi khi chín người thành một? Hết người để trông chờ. Bằng chứng trong bài: với bếp nhà mình (một người chịu trách nhiệm) họ gọi ngay. Bẫy "repaired" đi xa hơn dữ liệu.
+E Chỉ một người biết thì không thể nghĩ "người khác sẽ báo".
+#INF X
+P In the archives of a certain village, the names of men who could not write are followed by a cross. Between 1700 and 1750, the share of crosses in the marriage register falls from 70 percent to 40, and historians have spoken of a revolution in literacy. The register of 1750, however, was kept by a new priest, whose handwriting is unmistakable, and in it a good many of the "signatures" are in that same hand. It may be that ______
++ the priest signed for some men instead of having them make a cross.
+- the priest taught many of the men in the village to write their names. || Nếu họ tự viết thì nét chữ phải khác nhau.
+- the men of the village had been able to write since before 1700. || Không có gì gợi ý điều này.
+- the priest replaced crosses that had been made in the register of 1700. || Chữ của ông ở sổ 1750, không phải 1700.
+K Chi tiết quyết định: các "chữ ký" cùng MỘT nét chữ, của linh mục. Ai cầm bút? Vậy số dấu thập giảm phản ánh thói quen người ghi sổ, không phản ánh dân biết chữ.
+E Linh mục ký thay, nên dấu thập giảm mà chưa chắc người biết viết tăng.
+#INF X
+P The economist who first proposed the tax expected it to raise a great deal of money and to discourage smoking. She was reminded that it could not do both equally well. The money would come from cigarettes that people went on buying. The more completely the tax succeeded as a discouragement, ______
++ the less it would bring in as revenue.
+- the higher it would have to be set. || Có thể đúng ngoài đời, nhưng lập luận là hai mục tiêu xung khắc.
+- the more people would object to it. || Không bàn phản đối.
+- the less it would affect heavy smokers. || Không chia loại người hút.
+K "Could not do both equally well" + cấu trúc "The more X, ___": điền vế xung khắc. Tiền đến từ người VẪN mua. Bỏ thuốc nhiều thì tiền...
+E Ai cũng bỏ thuốc thì không còn ai nộp thuế.
+#INF X
+P Sleepers who are awakened during a certain stage of sleep usually report a dream; those awakened in other stages usually do not. It was long inferred that dreams occur only in that stage. But a report requires that a dream be not only had but remembered, and the stage in question is also the one from which people wake with their memory most intact. The evidence is therefore also consistent with the view that dreams ______
++ occur throughout sleep but are forgotten when they occur in other stages.
+- occur only in that stage but are seldom remembered by those who have them. || Người bị đánh thức ở giai đoạn này THƯỜNG kể lại được.
+- occur in every stage except the one from which people wake most easily. || Trái dữ kiện: giai đoạn đó có nhiều lời kể nhất.
+- occur more often in people whose memory is better than that of others. || So các giai đoạn, không so người.
+K "Also consistent with": tìm một thế giới KHÁC cho ra cùng dữ liệu. Lời kể = có mơ VÀ nhớ được. Nếu mơ lúc nào cũng có mà chỉ một giai đoạn nhớ được, ta sẽ thấy y như vậy.
+E Không kể được chưa chắc không mơ; có thể đã quên.
+#INF X
+P A dictionary of 1806 marks forty words as "vulgar, not to be used." Social historians treasure the list. No one troubles to forbid what no one does. Each entry, meant to keep a word out of the language, has become ______
++ evidence that the word was in common use.
+- the reason that the word survives today. || Không nói các từ này còn dùng tới nay.
+- proof that the dictionary was seldom read. || "No one does" nói về dùng từ, không về đọc từ điển.
+- a sign that the word had just been invented. || Không có thông tin về từ mới.
+K Câu then chốt: "No one troubles to forbid what no one does." Lật lại: đã cấm thì phải có người làm. Vậy mỗi lời cấm chứng tỏ điều gì? Mỉa mai: mục đích và tác dụng ngược nhau.
+E Có cấm tức là có nhiều người dùng.
+#INF X
+P Engineers wished to know whether warning lights in a cockpit were being noticed. They reviewed every accident of the past decade and found that in 80 percent of them the pilot had overlooked a warning. They recommended brighter lights. A critic observed that flights on which a warning was noticed and acted upon would seldom appear in such a review. From these data alone, she concluded, one cannot tell ______
++ how often pilots overlook the warnings that they are given.
+- how many accidents of the decade involved an overlooked warning. || Tính được: 80 phần trăm.
+- whether any pilot in the review had overlooked a warning. || Biết được: 80 phần trăm số vụ có chuyện này.
+- whether overlooked warnings were common in the accidents reviewed. || Biết được: rất phổ biến, 80 phần trăm.
+K Kỹ sư muốn biết: trong tất cả cảnh báo, bao nhiêu % bị bỏ sót? Họ lại chỉ xem các vụ TAI NẠN. Những lần cảnh báo có tác dụng không gây tai nạn nên vắng mặt. Tỉ lệ cần tìm thiếu mẫu số.
+E Mẫu chỉ gồm tai nạn nên không cho biết tỉ lệ bỏ sót cảnh báo nói chung.

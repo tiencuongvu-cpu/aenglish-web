@@ -1,0 +1,167 @@
+#COQ X
+T Unemployment Rate by Education in Two Years (%)
+R Education|2000|2020
+R No diploma|10.0|11.0
+R Diploma|6.0|6.6
+R Degree|3.0|3.3
+R All workers|6.5|5.4
+P In one country, the overall unemployment rate fell between 2000 and 2020, and officials credited their job programs. An economist replies that a worker of any given level of education was in fact more likely to be unemployed in 2020. Both statements can be true, because ______
+Q Which choice best explains how the data in the table are possible?
++ a larger share of workers in 2020 belonged to the groups with lower rates.
+- a larger share of workers in 2020 belonged to the groups with higher rates. || Khi đó tỉ lệ chung sẽ tăng, không giảm.
+- the job programs were offered only to workers who had not earned a degree. || Nếu có tác dụng thì tỉ lệ nhóm đó phải giảm; bảng cho thấy tăng.
+- the rate rose by a smaller amount among workers with a degree than among others. || Đúng số liệu, nhưng nhóm nào cũng tăng thì vẫn chưa giải thích được vì sao tổng giảm.
+K Nghịch lý Simpson: từng nhóm đều tăng mà tổng giảm. Tổng là trung bình CÓ TRỌNG SỐ. Nếu từng số đều tăng thì chỉ còn một thứ có thể kéo tổng xuống: trọng số dồn sang nhóm thấp.
+E Nhiều người có bằng hơn (3.3%) nên trung bình chung giảm dù mỗi nhóm đều tệ đi.
+#COQ X
+T Results of a Screening Test for a Rare Condition (10,000 People)
+R Group|Test positive|Test negative
+R Have the condition|90|10
+R Do not have it|495|9,405
+P The makers of a test state that it detects 90% of people with the condition and wrongly flags only 5% of people without it. A physician accepts these figures but warns patients not to panic at a positive result, since ______
+Q Which choice most effectively uses data from the table to complete the text?
++ of the 585 people who tested positive, only 90 actually had the condition.
+- of the 100 people who had the condition, 10 received a negative result. || Nói về bỏ sót, không nói về kết quả dương tính.
+- of the 9,900 people who did not have it, 9,405 received a negative result. || Ủng hộ độ chính xác, không giải thích lời khuyên.
+- of the 10,000 people who were tested, only 585 received a positive result. || Chưa cho biết bao nhiêu trong số đó bệnh thật.
+K Phân biệt hai câu hỏi: "Nếu bệnh, bao nhiêu % dương tính?" (90%) và "Nếu dương tính, bao nhiêu % bệnh?" Người bệnh nhân cần câu thứ hai. Đọc theo CỘT: 90 + 495 = 585.
+E 90/585 khoảng 15%: dương tính mà phần lớn vẫn không bệnh, vì bệnh hiếm.
+#COQ X
+T Average Yield of Coffee Farms (Kilograms per Hectare)
+R Farm type|No pest year|Pest year
+R Full sun|1,500|600
+R Shaded|1,150|990
+P Agronomist Beatriz Lemos advises growers on whether to plant coffee in full sun or beneath shade trees. If a pest strikes about one year in two, she tells them, shade is the better choice even for a grower who cares only about total yield. She bases this advice on the fact that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ over one year of each kind, a shaded farm would yield 2,140 kilograms and a farm in full sun 2,100.
+- in a year without pests, a farm in full sun would yield 350 kilograms more than a shaded farm would. || Ủng hộ trồng nắng.
+- in a year with pests, a shaded farm would yield 990 kilograms, only 160 fewer than in a year without. || Cho thấy ổn định, nhưng người trồng này "cares only about total yield".
+- in a year with pests, a farm in full sun would lose 900 kilograms, more than half of its usual yield. || Rủi ro lớn, nhưng chưa so tổng hai năm.
+K Khoanh điều kiện: "one year in two" và "only about total yield". Vậy phải CỘNG hai cột: bóng râm 1,150+990, nắng 600+1,500. Các đáp án nói về ổn định đúng mà lạc tiêu chí.
+E Bóng râm: 1,150 + 990 = 2,140. Nắng: 1,500 + 600 = 2,100.
+#COQ X
+T Ticket Prices and Attendance at a Theater
+R Season|Average price ($)|Average attendance|Seats available
+R 1|20|400|400
+R 2|25|400|400
+R 3|30|400|400
+R 4|35|310|400
+P After four seasons, a theater's manager concluded that raising prices has no effect on demand until the price passes $30. A trustee objected that the data from the first three seasons cannot show this. The trustee most likely reasoned that ______
+Q Which choice best uses the table to complete the trustee's reasoning?
++ since every seat was filled in those seasons, a fall in the number of people wanting tickets would not have appeared.
+- since attendance was the same in those seasons, the number of people wanting tickets must also have been the same. || Đây là lập luận của người quản lý, đúng chỗ mà người ủy viên phản bác.
+- since the price rose by $5 in each of those seasons, attendance should have fallen by the same number each time. || Không có lý do phải giảm đều.
+- since attendance fell to 310 in the fourth season, the price must have been too high in the first three as well. || Mùa 1–3 kín chỗ nên không thể nói giá quá cao.
+K Nhìn cột cuối: 400/400/400. Số vé bán bị CHẶN TRÊN ở 400. Nếu cầu giảm từ 900 xuống 500 thì bảng vẫn ghi 400. Tìm đáp án nói tới giới hạn chỗ ngồi.
+E Kín chỗ thì không thấy được cầu giảm.
+#COQ X
+T Performance of Runners before and after a Training Program
+R Group|First race (minutes)|Second race (minutes)
+R Slowest 20 runners in first race, given program|58|54
+R Slowest 20 runners in first race, not given program|58|54
+R Fastest 20 runners in first race, not given program|39|41
+P A coach gave a training program to twenty of the slowest runners in a race and was pleased when their average time improved by four minutes. A statistician was not persuaded that the program had worked, pointing out that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ equally slow runners who were not given the program also improved by four minutes.
+- the runners who were given the program were still slower than the fastest runners. || 54 so với 41: đúng nhưng không nói tác dụng chương trình.
+- the fastest runners in the first race were two minutes slower in the second one. || Gợi ý hiện tượng hồi quy, nhưng chưa trực tiếp bằng nhóm chậm không tập.
+- the runners who were given the program improved from 58 minutes to 54 minutes. || Đó là điều huấn luyện viên dựa vào.
+K Người được chọn VÌ chạy tệ hôm đó thường khá lên lần sau dù không làm gì (hồi quy về trung bình). So sánh đúng nhất là nhóm giống hệt mà KHÔNG được tập. C đúng hướng nhưng gián tiếp.
+E Không tập cũng nhanh hơn 4 phút: chương trình không thêm gì.
+#COQ X
+T Lengths of Rivers' Main Channels Measured with Different Rulers
+R River|100-km ruler|10-km ruler|1-km ruler
+R Osk|610|640|655
+R Vell|520|690|910
+P Two rivers may trade places in a list of lengths, geographer Pia Storm notes, depending on how finely they are measured. The effect is greatest for rivers that wind. The Vell illustrates her point: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ it is shorter than the Osk by the coarsest measure but longer by the other two.
+- it is longer than the Osk by the finest measure, at 910 kilometers rather than 655. || Chỉ một thước, chưa thấy "đổi chỗ".
+- it grows by 390 kilometers as the ruler becomes finer, while the Osk grows by only 45. || Đúng và cho thấy Vell uốn khúc, nhưng ý "trade places" chưa được minh họa.
+- it is 520 kilometers long by the coarsest measure, the smallest figure in the whole table. || Một con số, không có so sánh theo thước.
+K "Her point" là câu nào? Câu đầu: đổi CHỖ trong danh sách. Câu hai chỉ nói thêm. Đáp án phải cho thấy thứ hạng đảo: có lúc ngắn hơn, có lúc dài hơn.
+E 520 < 610, nhưng 690 > 640 và 910 > 655.
+#COQ X
+T Share of Correct Answers on a Memory Task (%)
+R Group|Quiet room|Noisy room
+R Studied in quiet|78|61
+R Studied in noise|60|75
+P Students are commonly advised to study in silence. Psychologist Ravi Doan's data suggest different advice: what matters is that the conditions of study match those of the test. The best evidence for this in the table is that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ those who studied in noise did better in the noisy room, and those who studied in quiet did better in the quiet one.
+- those who studied in quiet and were tested in quiet had the highest score of all, answering 78% of the items correctly. || Hợp cả với lời khuyên cũ "học yên lặng".
+- those who studied in quiet did better in the quiet room than those who had studied in noise did in the same quiet room. || Cũng hợp với lời khuyên cũ.
+- those who studied in noise had nearly the same average across the two rooms as those who had studied in quiet did. || 67.5 so với 69.5: cho thấy yên lặng không hơn, nhưng không cho thấy sự KHỚP.
+K Hai giả thuyết: "yên tốt hơn" và "khớp tốt hơn". Ô nào hai giả thuyết nói khác nhau? Ô học ồn, thi ồn. Bằng chứng tốt nhất phải có ô đó và cho thấy chiều đảo.
+E 75 > 60 cho nhóm học ồn; 78 > 61 cho nhóm học yên: ai cũng tốt nhất khi điều kiện khớp.
+#COQ X
+T Average Number of Offspring per Pair of Beetles
+R Horn size of male|Few rivals present|Many rivals present
+R Small|14|6
+R Medium|15|13
+R Large|9|20
+P Large horns help male beetles to fight, but growing them uses energy that could otherwise be spent on mating. Biologist Eva Strand therefore predicted that no single horn size would be best in every setting. The table bears out her prediction, since ______
+Q Which choice most effectively uses data from the table to complete the text?
++ large-horned males had the most offspring among many rivals but the fewest among few.
+- large-horned males had 20 offspring among many rivals, more than any other group had. || Chỉ một môi trường, nghe như sừng to là tốt nhất.
+- medium-horned males had nearly as many offspring among many rivals as among few. || Cho thấy sừng vừa ổn định, dễ hiểu thành "sừng vừa luôn tốt".
+- small-horned males had fewer offspring among many rivals than they did among few. || Không so cỡ sừng với nhau.
+K Dự đoán: tốt nhất THAY ĐỔI theo hoàn cảnh. Cần đủ hai cột và thứ hạng đảo. Đọc cột 1: to là chót. Cột 2: to là nhất.
+E 9 là thấp nhất khi ít đối thủ, 20 là cao nhất khi nhiều đối thủ.
+#COQ X
+T Reported and Actual Recycling in Four Towns
+R Town|Residents who say they recycle (%)|Trash that is recycled (%)
+R Fenn|91|22
+R Garrow|74|41
+R Holt|70|38
+R Ives|88|20
+P Surveys are often used to judge how well recycling campaigns are working. An analyst comparing surveys with the contents of trash trucks concluded that survey answers are not merely inflated but can point in the wrong direction altogether.
+Q Which choice best describes data from the table that support the analyst's conclusion?
++ The two towns where the most residents say that they recycle are the two that recycle the least.
+- In each of the four towns, the share of residents who say they recycle exceeds the share of trash recycled. || Chỉ chứng minh "inflated"; hơn nữa hai cột đo hai thứ khác nhau.
+- In Fenn, 91% of residents say that they recycle, yet only 22% of the trash there is actually recycled. || Một thị trấn: chênh lớn nhưng chưa cho thấy ngược chiều.
+- In Garrow and Holt, similar shares of residents say that they recycle, and similar shares of trash are recycled. || Khảo sát và thực tế đi cùng nhau: chống kết luận.
+K "Not merely A but B": đáp án A (inflated) là bẫy. B = "wrong direction": nơi NÓI nhiều hơn lại LÀM ít hơn. Xếp hạng hai cột rồi so.
+E Fenn, Ives nói nhiều nhất (91, 88) mà tái chế ít nhất (22, 20).
+#COQ X
+T Average Growth of Coral Fragments over One Year (Millimeters)
+R Water|Alone|Beside sponge
+R Normal|12|7
+R Warm|5|6
+P In normal conditions, a certain sponge competes with coral for space. Marine biologist Yara Haddad argues that rising temperatures can turn a rival into a neutral neighbor or even a helpful one, perhaps because the sponge shades the coral. Haddad's argument is best supported by the finding that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ a neighboring sponge reduced coral growth by 5 millimeters in normal water but not at all in warm water.
+- coral that grew alone in normal water grew more than coral did in any other condition in the study. || Chỉ nói điều kiện tốt nhất.
+- coral growing beside a sponge grew almost as much in warm water as it grew in normal water. || 6 và 7: chưa so với khi đứng một mình nên không biết sponge hại hay lợi.
+- coral growing alone grew by 7 fewer millimeters in warm water than it grew in normal water. || Tác hại của nhiệt, không nói về sponge.
+K Tác dụng của sponge = (có sponge) trừ (một mình), tính RIÊNG cho từng loại nước: thường 7−12 = −5; ấm 6−5 = +1. Đáp án phải so theo hàng ngang.
+E Từ hại 5 mm thành không hại (thậm chí hơn 1 mm).
+#COQ X
+T Speed Limits and Deaths on Two Highways
+R Highway|Year|Speed limit (km/h)|Deaths|Vehicles per day
+R 7|2018|100|20|40,000
+R 7|2022|80|15|24,000
+R 9|2018|100|18|30,000
+R 9|2022|100|18|36,000
+P When the speed limit on Highway 7 was lowered, deaths fell by a quarter, and the change was declared a success. A traffic researcher argues that the comparison with Highway 9, whose limit did not change, points the other way once traffic is taken into account.
+Q Which choice best uses data from the table to support the researcher's argument?
++ Deaths per vehicle rose on Highway 7, where traffic fell by more than deaths did, but fell on Highway 9.
+- Deaths fell from 20 to 15 on Highway 7, whereas the number of deaths on Highway 9 remained at 18. || Chưa tính lưu lượng, và lại ủng hộ việc giảm tốc độ.
+- Traffic fell on Highway 7, which suggests that drivers avoided it because of the lower speed limit. || Giải thích lưu lượng, chưa nói mức nguy hiểm.
+- Traffic rose by 6,000 vehicles per day on Highway 9, although its speed limit was never changed. || Thiếu số tử vong.
+K "Once traffic is taken into account" = chia số tử vong cho lưu lượng. Đường 7: 20/40 = 0.50, rồi 15/24 = 0.625, TĂNG. Đường 9: 18/30 = 0.60, rồi 18/36 = 0.50, GIẢM.
+E Xe giảm 40% mà tử vong chỉ giảm 25%, nên tính trên mỗi xe thì nguy hiểm hơn.
+#COQ X
+T Preferences of 300 Voters for Three Park Designs
+R Voters|First choice|Second choice|Third choice
+R 120|Lake|Garden|Plaza
+R 100|Plaza|Garden|Lake
+R 80|Garden|Plaza|Lake
+P In a vote for a single favorite, the Lake design won. A mathematician remarked that the result was a peculiar one, since if the Lake had faced either of the other designs alone, ______
+Q Which choice most effectively uses data from the table to complete the text?
++ it would have lost, with 180 of the 300 voters preferring the other design.
+- it would have won, with 120 of the 300 voters naming it as their first choice. || 120 trên 300 là thiểu số khi chỉ có hai lựa chọn.
+- it would have lost to the Plaza but won against the Garden by a small margin. || Với Garden: 100 + 80 = 180 người thích Garden hơn Lake.
+- it would have tied, since equal numbers of voters ranked it first and third. || 120 xếp nhất, 180 xếp chót.
+K Dựng từng trận đấu đôi. Lake gặp Garden: ai xếp Garden trên Lake? Nhóm 100 và nhóm 80. Lake gặp Plaza: ai xếp Plaza trên Lake? Cũng nhóm 100 và nhóm 80.
+E Cả hai trận Lake đều thua 120–180, vì 180 người xếp Lake cuối bảng.

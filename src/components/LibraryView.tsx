@@ -1,3 +1,4 @@
+import Form from "next/form";
 import Link from "next/link";
 import PostCard from "@/components/PostCard";
 import SiteFooter from "@/components/SiteFooter";
@@ -97,7 +98,7 @@ export default async function LibraryView({ sp }: { sp: LibrarySearch }) {
                   </Link>
                 ))}
               </nav>
-              <form className="flex gap-2" action="/library">
+              <Form className="flex gap-2" action="/library">
                 {kind && <input type="hidden" name="type" value={kind} />}
                 {level && <input type="hidden" name="level" value={level} />}
                 {topic && <input type="hidden" name="topic" value={topic} />}
@@ -110,7 +111,7 @@ export default async function LibraryView({ sp }: { sp: LibrarySearch }) {
                   aria-label="Search lessons by keyword"
                 />
                 <button className="btn">Search</button>
-              </form>
+              </Form>
             </div>
             <div className="mt-4 flex flex-wrap items-center gap-2 text-sm font-semibold">
               <span className="text-mute">Level:</span>

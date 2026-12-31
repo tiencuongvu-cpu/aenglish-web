@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import { Patrick_Hand, Plus_Jakarta_Sans } from "next/font/google";
 import AppShell from "@/components/app/AppShell";
 import DemoBanner from "@/components/DemoBanner";
+import NavProgress from "@/components/NavProgress";
 import PigLauncher from "@/components/pig/PigLauncher";
 import { getSettings } from "@/lib/content/settings";
+import { Suspense } from "react";
 import "./globals.css";
 
 // Only the basic Latin files are preloaded (the site is in English); Vietnamese and other
@@ -42,6 +44,9 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   return (
     <html lang="en" className={`${sans.variable} ${hand.variable}`}>
       <body className="min-h-screen">
+        <Suspense fallback={null}>
+          <NavProgress />
+        </Suspense>
         <DemoBanner />
         {children}
         <AppShell />

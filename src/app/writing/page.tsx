@@ -1,3 +1,5 @@
+import Form from "next/form";
+import MoreLink, { FIRST_CARDS } from "@/components/MoreLink";
 import { membersGate } from "@/components/MembersOnly";
 import Link from "next/link";
 import { BandPill, PromptTags, WritingShell, WritingTabs } from "@/components/writing/parts";
@@ -11,7 +13,7 @@ export const metadata = {
   description: `${TASK1.length + TASK2.length} original Academic IELTS Writing Task 1 and Task 2 questions, sorted by question type and topic, each with a plan, two Band 9 samples with examiner notes, and AI marking for members.`,
 };
 
-type SP = { task?: string; type?: string; topic?: string; q?: string };
+type SP = { task?: string; type?: string; topic?: string; q?: string; all?: string };
 
 function href(sp: SP, patch: Partial<SP>) {
   const next = { ...sp, ...patch };
@@ -30,6 +32,7 @@ export default async function WritingHub({ searchParams }: { searchParams: Promi
   const topic = WRITING_TOPICS.some((t) => t.id === sp.topic) ? (sp.topic as WritingTopic) : null;
   const q = (sp.q ?? "").trim().slice(0, 60);
   const list = filterPrompts({ task, type, topic, q });
+  const shown = sp.all ? list : list.slice(0, FIRST_CARDS);
   const clean: SP = { task: task ? String(task) : undefined, type: type ?? undefined, topic: topic ?? undefined, q: q || undefined };
 
   const session = await getSessionProfile();
@@ -94,7 +97,7 @@ export default async function WritingHub({ searchParams }: { searchParams: Promi
 
           {/* Filters */}
           <section className="card space-y-4" aria-label="Filters">
-            <form action="/writing" className="flex flex-wrap gap-2">
+            <Form action="/writing" className="flex flex-wrap gap-2">
               {clean.task && <input type="hidden" name="task" value={clean.task} />}
               {clean.type && <input type="hidden" name="type" value={clean.type} />}
               {clean.topic && <input type="hidden" name="topic" value={clean.topic} />}
@@ -102,7 +105,7 @@ export default async function WritingHub({ searchParams }: { searchParams: Promi
               <input id="wq" name="q" defaultValue={q} placeholder="Search, e.g. tourism, recycling, online learning" className="input max-w-md flex-1" />
               <button className="btn">Search</button>
               {(task || type || topic || q) && <Link prefetch={false} href="/writing" className="btn-ghost">Clear all</Link>}
-            </form>
+            </Form>
             <div className="flex flex-wrap items-center gap-2">
               <span className="w-16 text-xs font-extrabold text-mute uppercase">Task</span>
               {([null, 1, 2] as const).map((t) => (
@@ -139,7 +142,7 @@ export default async function WritingHub({ searchParams }: { searchParams: Promi
 
           <p className="text-sm font-bold text-mute">{list.length} question{list.length === 1 ? "" : "s"}</p>
           <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {list.map((p) => {
+            {shown.map((p) => {
               const b = best.get(p.id);
               return (
                 <li key={p.id}>
@@ -156,6 +159,7 @@ export default async function WritingHub({ searchParams }: { searchParams: Promi
               );
             })}
           </ul>
+          <MoreLink href={href(clean, { all: "1" })} shown={shown.length} total={list.length} />
           {!list.length && <p className="card text-center">No questions match. <Link prefetch={false} href="/writing" className="font-bold underline">Show all questions</Link></p>}
         </div>
       </main>

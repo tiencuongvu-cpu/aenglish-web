@@ -100,6 +100,12 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   const feesAndPoints = Promise.all([loadFees(supabase, { studentId: user.id }), loadPoints(supabase), loadBoard(supabase, "month", 5), getSettings()]);
   const study = loadAchievements(supabase, user.id);
   const parentInfo = loadParentState(supabase, user.id);
+  const myPlacements = placementsOf(supabase, user.id, 10);
+  // These cards read their own data. Starting them here (not when the page is drawn, after everything else)
+  // saves several trips to the database one after the other.
+  const emailReminder = EmailReminderCard();
+  const weeklyEmail = tab === "work" ? WeeklyEmailCard() : null;
+  const notices = tab === "work" ? NoticesCard() : null;
 
   const { data: memberships } = await supabase.from("class_members").select("classes(*)").eq("student_id", user.id);
   const allClasses = (memberships ?? []).map((m) => m.classes as unknown as Cls | null).filter((c): c is Cls => !!c);
@@ -109,6 +115,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   const classes = courseFilter ? allClasses.filter((c) => c.course === courseFilter) : allClasses;
   const classIds = allClasses.map((c) => c.id);
   const shownIds = new Set(classes.map((c) => c.id));
+  const nextLesson = NextLesson({ userId: user.id, classes });
 
   const [[{ data: assignments }, { data: materials }, board], [{ data: subs }, { data: latest }, { data: pigRow }, { data: writingRows }, { data: speakingRows }, { data: summaryRow }, { data: noteRows }]] =
     await Promise.all([
@@ -124,7 +131,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
       mine,
     ]);
   const parent = await parentInfo;
-  const [[{ stats, badges, words, latestLevel: levelCheck, lessons }], [fees, myPoints, pointsBoard, settings], placements] = await Promise.all([Promise.all([study, customIelts]), feesAndPoints, placementsOf(supabase, user.id, 10)]);
+  const [[{ stats, badges, words, latestLevel: levelCheck, lessons }], [fees, myPoints, pointsBoard, settings], placements] = await Promise.all([Promise.all([study, customIelts]), feesAndPoints, myPlacements]);
   const lastPlacement = placements.find((r) => r.result) ?? null;
   const pig = pigRow as { pig_name: string; kg: number; streak: number; talks: number } | null;
   const writing = (writingRows ?? []) as { id: string; task: number; prompt_id: string; overall: number; created_at: string }[];
@@ -360,7 +367,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
 
         {tab === "today" && (
           <div className="space-y-8" data-tab="today">
-            <EmailReminderCard />
+            {emailReminder}
             {fees.enabled && (
               <StudentFees bills={fees.bills} payments={fees.payments} classNames={Object.fromEntries(classes.map((c) => [c.id, c.name]))} points={myPoints} howToPay={settings.fees.howToPay} />
             )}
@@ -506,7 +513,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 <span><span aria-hidden="true">📘</span> My course: {courseLevel ? courseTitle(courseLevel) : "Aenglish Core English"}</span>
                 <span className="text-sm text-brand-600">Open the units →</span>
               </Link>)}
-              <NextLesson userId={user.id} classes={classes} />
+              {nextLesson}
             </section>
 
             <section className="grid gap-6 lg:grid-cols-[1.5fr_1fr] [&>*]:min-w-0">
@@ -787,8 +794,8 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   <Link href="/word-game" className="btn-soft">Play the Word of the Week →</Link>
                 </div>
               </div>
-              <WeeklyEmailCard />
-              <NoticesCard />
+              {weeklyEmail}
+              {notices}
               {!parent.state.required && (
                 <section id="parent-details" className="card scroll-mt-24 space-y-3" data-parent-details>
                   <div>

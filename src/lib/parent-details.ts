@@ -62,8 +62,7 @@ export async function paidClassIds(db: SupabaseClient, studentId: string): Promi
 
 /** The student's parent details and whether they still need filling in. Never throws (before migration 027 it reports nothing needed). */
 export async function loadParentState(db: SupabaseClient, studentId: string): Promise<{ fields: ParentFields | null; state: ParentState; paidIds: string[] }> {
-  const paidIds = await paidClassIds(db, studentId);
-  const { data, error } = await db.from("profiles").select("birth_date, parent_name, parent_email, parent_phone").eq("id", studentId).maybeSingle();
+  const [paidIds, { data, error }] = await Promise.all([paidClassIds(db, studentId), db.from("profiles").select("birth_date, parent_name, parent_email, parent_phone").eq("id", studentId).maybeSingle()]);
   if (error) return { fields: null, state: { paid: paidIds.length > 0, age: null, required: false, complete: false }, paidIds };
   const fields = data as ParentFields | null;
   return { fields, state: parentState(fields, paidIds.length > 0), paidIds };

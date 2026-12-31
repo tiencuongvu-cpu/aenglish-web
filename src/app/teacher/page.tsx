@@ -30,8 +30,11 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
   // "All classes" shows every class she manages (Vu, 17 Dec 2026: one account, two views).
   const isAdmin = profile.role === "admin";
   const showAll = isAdmin && (await searchParams).view === "all";
-  const toCheck = (await loadReviewQueue(supabase, user.id, 100)).length;
-  const [{ data: classes }, { data: queueRows, count: toMarkAll }, { data: assignments }, { data: subs }, { data: me }, { data: coRows }] = await Promise.all([
+  // Read at the same time as the rest, not after the page is drawn.
+  const emailReminder = EmailReminderCard();
+  const pointsBoard = PointsBoardCard();
+  const [reviewQueue, { data: classes }, { data: queueRows, count: toMarkAll }, { data: assignments }, { data: subs }, { data: me }, { data: coRows }] = await Promise.all([
+    loadReviewQueue(supabase, user.id, 100),
     supabase
       .from("classes")
       .select("id, name, level, description, join_code, teacher_id, class_members(count), assignments(count)")
@@ -47,6 +50,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
     supabase.from("profiles").select("can_create_classes").eq("id", profile.id).maybeSingle(),
     supabase.from("class_teachers").select("class_id, role").eq("teacher_id", profile.id),
   ]);
+  const toCheck = reviewQueue.length;
   // Classes the admin added this teacher to (not their own): show how they help there.
   const coRole = new Map((coRows ?? []).map((r) => [r.class_id as string, r.role as "full" | "marking"]));
   const canCreate = profile.role === "admin" || (me as { can_create_classes?: boolean } | null)?.can_create_classes !== false;
@@ -60,15 +64,17 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
   const toMark = isAdmin && !showAll ? queueAll.length : (toMarkAll ?? 0);
   const ids = list.map((c) => c.id);
   // Who has been quiet for a week, what is overdue and which course each class studies (update 021), for "Needs you today".
-  const [{ data: memberRows }, { data: courseRows }, fees] = await Promise.all([
-    ids.length ? supabase.from("class_members").select("class_id, student_id").in("class_id", ids) : Promise.resolve({ data: [] as { class_id: string; student_id: string }[] }),
+  const [{ members, study }, { data: courseRows }, fees] = await Promise.all([
+    (async () => {
+      const { data } = ids.length ? await supabase.from("class_members").select("class_id, student_id").in("class_id", ids) : { data: [] };
+      const members = (data ?? []) as { class_id: string; student_id: string }[];
+      return { members, study: await loadStudyStats(supabase, [...new Set(members.map((m) => m.student_id))]) };
+    })(),
     ids.length ? supabase.from("classes").select("id, course, course_request").in("id", ids).then((r) => (r.error ? supabase.from("classes").select("id, course").in("id", ids) : r)) : Promise.resolve({ data: [] as { id: string; course: string | null }[] }),
     loadFees(supabase, { classIds: ids }),
   ]);
-  const members = (memberRows ?? []) as { class_id: string; student_id: string }[];
   const courseOf = new Map(((courseRows ?? []) as { id: string; course?: string | null }[]).map((c) => [c.id, c.course ?? null]));
   const requestOf = new Map(((courseRows ?? []) as { id: string; course_request?: string | null }[]).map((c) => [c.id, c.course_request ?? null]));
-  const study = await loadStudyStats(supabase, [...new Set(members.map((m) => m.student_id))]);
   const today = vnToday();
   const quietIn = (classId: string) =>
     members.filter((m) => m.class_id === classId && (() => {
@@ -96,7 +102,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
     <>
       <AppHeader name={profile.full_name} role={profile.role} />
       <main className="container-x space-y-8 py-8 sm:py-10">
-        <EmailReminderCard />
+        {emailReminder}
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="font-hand text-2xl text-tang-600">Hello, {firstName(profile.full_name)}!</p>
@@ -232,7 +238,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
             <input className="input" id="description" name="description" placeholder="Schedule, goals of the course…" />
           </div>
         </ActionForm>}
-        <PointsBoardCard />
+        {pointsBoard}
         <HowToUse role="teacher" />
       </main>
     </>

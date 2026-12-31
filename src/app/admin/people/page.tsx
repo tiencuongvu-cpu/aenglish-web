@@ -1,3 +1,4 @@
+import Form from "next/form";
 import Link from "next/link";
 import { cvOwners } from "@/lib/teacher-cv";
 import { latestPlacements, placementLine, type PlacementRow } from "@/lib/placement/store";
@@ -132,11 +133,11 @@ export default async function People({ searchParams }: { searchParams: Promise<{
           {ROLES.map(([v, l]) => (
             <Link key={v} href={`/admin/people${v ? `?role=${v}` : ""}`} className={`chip ${role === v ? "bg-ink text-paper" : "bg-white"}`}>{l}</Link>
           ))}
-          <form className="ml-auto flex gap-2" action="/admin/people">
+          <Form className="ml-auto flex gap-2" action="/admin/people">
             {role && <input type="hidden" name="role" value={role} />}
             <input name="q" defaultValue={q} placeholder="Search names…" className="input min-h-10 w-56 py-1.5" aria-label="Search names" />
             <button className="btn-soft">Search</button>
-          </form>
+          </Form>
         </div>
         <p className="text-sm text-mute">{people.length} {people.length === 1 ? "person" : "people"}</p>
         <ul className="divide-y divide-line">

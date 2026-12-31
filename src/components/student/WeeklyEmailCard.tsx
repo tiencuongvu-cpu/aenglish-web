@@ -10,9 +10,11 @@ import { contactEmailOf } from "@/lib/contact-email";
 export default async function WeeklyEmailCard() {
   const { supabase, user, profile } = await getSessionProfile();
   if (!user || profile?.role !== "student" || profile.status !== "active") return null;
-  const { data, error } = await supabase.from("email_prefs").select("weekly").eq("student_id", user.id).maybeSingle();
+  const [{ data, error }, { data: me }] = await Promise.all([
+    supabase.from("email_prefs").select("weekly").eq("student_id", user.id).maybeSingle(),
+    supabase.from("profiles").select("contact_email").eq("id", user.id).maybeSingle(),
+  ]);
   if (error) return null; // migration 010 not run yet: show nothing
-  const { data: me } = await supabase.from("profiles").select("contact_email").eq("id", user.id).maybeSingle();
   const address = contactEmailOf(me as { contact_email?: string | null } | null, user.email);
   return (
     <section id="weekly-email" className="card scroll-mt-24 space-y-2">

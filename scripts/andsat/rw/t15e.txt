@@ -1,0 +1,218 @@
+#WIC E
+P For most of the year, the streets of the island town are quiet, and many of its shops are closed. In August, however, ferries arrive every hour, and visitors fill the hotels and beaches. The town's population of 900 ______ to more than 10,000 for a few weeks before it falls again.
++ swells
+- adjusts || Điều chỉnh: không nói được sự tăng vọt từ 900 lên 10.000.
+- returns || Quay về: 900 mới là mức thường ngày.
+- shrinks || Co lại: ngược nghĩa.
+E Từ 900 lên hơn 10.000 rồi "falls again": tăng phồng lên, swells.
+#WIC E
+P Baby sea otters cannot swim well enough to follow their mothers when they dive for food. A mother therefore wraps her pup in long strands of seaweed before she leaves. The seaweed is rooted to the sea floor, and it ______ the pup from drifting away while she is gone.
++ keeps
+- learns || Học: rong biển không học được.
+- frees || Giải thoát: ngược lại, rong giữ con non tại chỗ.
+- hides || Giấu: "hides ... from drifting away" vô nghĩa.
+E Rong mọc rễ dưới đáy, giữ con non khỏi trôi: keeps the pup from drifting away.
+#WIC E
+P Obsidian is a black glass that forms when lava cools quickly. When a piece of it is struck, it breaks into flakes with edges thinner than those of a steel razor. Because the edges are so ______, a few surgeons have used blades of obsidian for very delicate operations.
++ sharp
+- dark || Đen: đúng về màu đá nhưng không phải lý do bác sĩ dùng.
+- heavy || Nặng: lưỡi mỏng thì không nặng.
+- common || Phổ biến: chỉ "a few surgeons" dùng.
+E "Thinner than those of a steel razor": rất sắc, sharp.
+#WIC M
+P The librarian could have given the boy the answer in a moment. Instead, she asked him what he had already tried, led him to a shelf, and waited while he turned the pages. It took him half an hour. Years later, when he had become a historian, he said that her ______ had taught him more than any answer could have.
++ patience
+- knowledge || Hiểu biết: bà có biết câu trả lời, nhưng điều dạy cậu là bà KHÔNG nói ra mà chờ.
+- haste || Vội vàng: ngược nghĩa.
+- silence || Im lặng: bà có hỏi và chỉ dẫn cậu.
+E "Waited while he turned the pages... half an hour": sự kiên nhẫn, patience.
+#WIC M
+P When the desert city of Timbuktu was threatened by war in 2012, its libraries held hundreds of thousands of old manuscripts. Librarians and their neighbors packed them into metal boxes at night and carried them out of the city by truck and boat. Most of the manuscripts were saved. Those that were left behind were ______, and only photographs of a few of them remain.
++ destroyed
+- returned || Trả lại: nếu vậy thì không chỉ còn ảnh.
+- translated || Dịch: không giải thích vì sao chỉ còn lại ảnh.
+- discovered || Được tìm ra: ngược với "only photographs... remain".
+E "Only photographs of a few of them remain": bản gốc đã mất, destroyed.
+#TSP E
+P The following text is from J. M. Barrie's 1911 novel Peter and Wendy. All children, except one, grow up. They soon know that they will grow up, and the way Wendy knew was this. One day when she was two years old she was playing in a garden, and she plucked another flower and ran with it to her mother.
+Q Which choice best states the main purpose of the text?
++ To introduce the occasion on which a child learned that she would grow up
+- To describe a garden in which a child and her mother often played together || Khu vườn chỉ là nơi xảy ra chuyện, một lần duy nhất.
+- To explain why one child was unable to grow up as other children do || "Except one" được nhắc nhưng chưa giải thích.
+- To show that a child wished to remain two years old for ever || Đoạn không nói Wendy muốn gì.
+E "The way Wendy knew was this" mở đầu câu chuyện hôm ấy: giới thiệu dịp cô bé biết mình sẽ lớn.
+#TSP M
+P The northern lights are usually described as silent. For centuries, however, people who live in the far north have reported hearing faint claps and crackles on nights when the lights are bright. Scientists doubted the reports, since the lights shine at least eighty kilometers above the ground. In 2012, Finnish researchers recorded the sounds. They came from a layer of air only seventy meters up, where they seem to be caused by the same disturbances that produce the lights.
+Q Which choice best describes the overall structure of the text?
++ It mentions reports that were long doubted and then presents research that supports them.
+- It describes a beautiful sight and then warns readers of the dangers that it presents. || Không có cảnh báo nguy hiểm.
+- It compares two kinds of sound and then explains which of them is easier to record. || Chỉ có một hiện tượng âm thanh.
+- It presents a scientific theory and then lists several reasons for which it was abandoned. || Không có lý thuyết nào bị bỏ; lời kể của người dân được xác nhận.
+E Lời kể, sự nghi ngờ, rồi bản ghi âm năm 2012 xác nhận.
+#CTC M
+P1 Zoos should give their animals puzzles to solve. In one zoo, bears that had to open a box to reach their food paced back and forth less than bears that were simply fed, and pacing is a sign of boredom.
+P2 Puzzles can help animals in zoos, but only if they are changed often. In a study of four zoos, animals that were given a new puzzle paced much less during the first week. By the fourth week, they had learned how to solve it, and they paced as much as before.
+Q Based on the texts, what would the author of Text 2 most likely say about the zoo described in Text 1?
++ It should replace the boxes from time to time if it wants their effect to last.
+- It should give the bears their food without boxes, since puzzles make them pace. || Text 2 nói câu đố có ích lúc đầu, không gây hại.
+- It should test the boxes on other animals before it gives them to the bears. || Text 2 không khuyên thử trên con vật khác.
+- It should allow the bears four weeks to learn how to open the boxes. || Bốn tuần là lúc câu đố hết tác dụng.
+E Text 2: "only if they are changed often". Vậy vườn thú nên đổi hộp.
+#CID E
+P The following text is from L. Frank Baum's 1900 novel The Wonderful Wizard of Oz. Dorothy lived in the midst of the great Kansas prairies, with Uncle Henry, who was a farmer, and Aunt Em, who was the farmer's wife. Their house was small, for the lumber to build it had to be carried by wagon many miles.
+Q According to the text, why was the house small?
++ The wood for it had to be brought from far away.
+- The farmer had not finished building it. || Đoạn không nói nhà xây dở.
+- The family owned only a small piece of land. || Không nói về diện tích đất.
+- The winds of the prairie made large houses unsafe. || Đoạn này không nhắc tới gió.
+E "For the lumber to build it had to be carried by wagon many miles": "for" ở đây nghĩa là "vì".
+#CID M
+P In the early 1700s, paper was made from old rags, and there were never enough of them. A French scientist, René de Réaumur, noticed that wasps build their nests from a kind of paper, which they make by chewing wood. He suggested that people might learn from the wasps and make paper from trees. He never tried it himself, and no one took up his idea during his lifetime. More than a century later, mills in Europe and America began to turn wood into paper, and it is made in this way today.
+Q Which choice best states the main idea of the text?
++ A scientist who watched wasps foresaw a way of making paper that was adopted only long after his time.
+- A scientist who studied wasps persuaded the mills of his day to make their paper from wood and not from rags. || Không ai làm theo ý ông khi ông còn sống.
+- A shortage of rags forced people in the early 1700s to make their paper from the nests that wasps had built. || Đoạn không nói ai dùng tổ ong bắp cày làm giấy.
+- A machine for making paper from wood was built by a scientist but was forgotten for more than a century. || Ông chỉ gợi ý, "never tried it himself".
+E Hai vế: ông nghĩ ra nhờ quan sát ong; hơn một thế kỷ sau người ta mới làm.
+#COT E
+P Some birds hide seeds in autumn and dig them up in winter. Biologist Anton Weiss claims that one such bird, the nutcracker, finds its seeds by remembering where they are and not by smelling them.
+Q Which finding, if true, would most directly support Weiss's claim?
++ Nutcrackers dug at the right places even when researchers had secretly removed the seeds.
+- Nutcrackers hid more seeds in years when the trees produced a large number of cones. || Nói về số lượng, không về cách tìm lại.
+- Nutcrackers found seeds that other birds had hidden as easily as they found their own. || Nếu vậy thì chúng không dựa vào trí nhớ: làm yếu nhận định.
+- Nutcrackers searched for seeds more often in the morning than they did in the afternoon. || Thời điểm không cho biết cách tìm.
+E Hạt đã bị lấy đi thì không còn mùi. Chim vẫn đào đúng chỗ: chúng nhớ.
+#COT M
+P "I Wandered Lonely as a Cloud" is an 1807 poem by William Wordsworth. A student claims that the memory of the daffodils continues to give the speaker pleasure long after he has seen them.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "They flash upon that inward eye / Which is the bliss of solitude"
+- "Ten thousand saw I at a glance, / Tossing their heads in sprightly dance" || Tả lúc đang nhìn thấy hoa.
+- "Beside the lake, beneath the trees, / Fluttering and dancing in the breeze" || Tả nơi hoa mọc.
+- "Continuous as the stars that shine / And twinkle on the milky way" || So sánh số lượng hoa với sao.
+E "Inward eye" là con mắt bên trong, tức trí nhớ; "bliss" là niềm vui. Hoa hiện về trong đầu, không phải trước mắt.
+#COQ M
+T Average Monthly Cost of Lighting a House (in dollars)
+G bar
+R Kind of bulb|Cost
+R Incandescent|14
+R Halogen|10
+R Fluorescent|4
+R LED|3
+P A family wanted to spend less on lighting. A shop owner advised them to change from incandescent bulbs to LED bulbs, although fluorescent bulbs were cheaper to buy. The family replied that they would save money each month with either kind and that the difference between the two was small. The graph supports the family's reply: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ fluorescent bulbs cost 4 dollars a month and LED bulbs cost 3, while incandescent bulbs cost 14.
+- LED bulbs cost 3 dollars a month, while halogen bulbs, which use more electricity, cost 10. || Không nhắc tới bóng huỳnh quang mà gia đình đang so.
+- incandescent bulbs cost 14 dollars a month, which is 4 dollars more than halogen bulbs cost. || Halogen không nằm trong cuộc bàn bạc.
+- fluorescent bulbs cost 10 dollars a month and LED bulbs cost 4, while incandescent bulbs cost 14. || Đọc nhầm cột của halogen và fluorescent.
+E Lời gia đình có hai vế: cả hai loại đều rẻ hơn (14 so với 4 và 3) và hai loại gần như nhau (4 so với 3).
+#INF M
+P Runes are letters that were used in northern Europe before the Latin alphabet arrived. They are made almost entirely of straight lines, and none of the lines run from side to side. Most early runes were cut into wood. Wood has a grain, that is, lines of its own that run along its length, and a cut made in the same direction as the grain is hard to see and may split the wood. The shapes of runes were probably chosen ______
+Q Which choice most logically completes the text?
++ to suit the material on which they were written.
+- to make them difficult for strangers to read. || Đoạn không nói tới việc giữ bí mật.
+- to resemble the letters of the Latin alphabet. || Runes có trước khi bảng chữ Latin tới.
+- to allow people to write as quickly as possible. || Không có chi tiết nào về tốc độ.
+E Không có nét ngang vì nét ngang trùng thớ gỗ: hình chữ hợp với vật liệu.
+#INF M
+P A bakery noticed that it sold more bread on days when it left its door open. The owner thought that passersby liked to see inside. One week, she covered the open doorway with a curtain, so that no one could look in, but the air could still move through. Sales stayed as high as they had been with the door open. It seems that customers had been attracted ______
+Q Which choice most logically completes the text?
++ by the smell of the bread and not by the sight of the shop.
+- by the curtain, which made people curious about the shop. || Sales chỉ giữ nguyên, không tăng khi có rèm.
+- by the low price of the bread on days when the door was open. || Không có chi tiết về giá.
+- by the friendly way in which the owner greeted passersby. || Không nhắc tới việc chào khách.
+E Che mắt mà vẫn bán được: không phải nhờ nhìn thấy. Thứ còn lọt ra là không khí, tức mùi bánh.
+#BOU E
+P Europa, a moon of Jupiter, is covered with ice that is many kilometers ______ the ice there may be an ocean that holds more water than all the oceans of Earth.
++ thick. Beneath
+- thick, beneath || Hai câu đủ nối bằng phẩy: comma splice.
+- thick beneath || Hai câu dính liền.
+- thick and, beneath || Phẩy sau "and" đặt sai chỗ và thiếu phẩy trước "and".
+E "Europa... is covered with ice" và "there may be an ocean" là hai câu đủ: chấm rồi viết hoa.
+#BOU E
+P The first chewing gum sold in the United States was made from the sap of spruce trees. Later makers used chicle, a natural gum from ______ today most chewing gum is made from materials produced in factories.
++ Mexico;
+- Mexico, || Comma splice.
+- Mexico || Hai câu dính liền.
+- Mexico: and || Không đặt hai chấm trước "and".
+E Hai câu đủ nói về hai thời kỳ: chấm phẩy.
+#BOU M
+P Sculptor Augusta Savage opened a studio in Harlem in 1932 and taught hundreds of students there without charge. Her best-known ______ a sixteen-foot harp whose strings were singing children, was made for the World's Fair of 1939. It was destroyed when the fair closed.
++ work,
+- work || Phần đồng vị cần phẩy ở cả hai đầu; phía sau đã có phẩy trước "was".
+- work; || Chấm phẩy cắt chủ ngữ khỏi động từ "was made".
+- work: || Hai chấm cắt chủ ngữ khỏi động từ.
+E Bỏ phần chêm: "Her best-known work was made for the World's Fair". Phần chêm nằm giữa hai dấu phẩy.
+#BOU M
+P Visitors to the aquarium often ask the keepers how an eel can live in both fresh water and the ______ answer, the keepers admit, is still not fully understood, although it is known that the eel's kidneys change as it travels.
++ sea. The
+- sea, the || Comma splice.
+- sea? The || Đây là câu hỏi gián tiếp ("ask how an eel can live"), không dùng dấu hỏi.
+- sea the || Hai câu dính liền.
+E Câu hỏi gián tiếp kết thúc bằng dấu chấm, sau đó là câu mới "The answer... is still not fully understood".
+#FSS E
+P Each of the eleven lighthouses along this part of the coast ______ painted with a different pattern of stripes, so that sailors who saw one in daylight would know exactly where they were.
++ was
+- were || Bị "lighthouses" đánh lừa; chủ ngữ là "Each".
+- have been || Số nhiều.
+- are || Số nhiều.
+E Chủ ngữ "Each (of the eleven lighthouses)" luôn số ít: was.
+#FSS E
+P Every Sunday morning, the members of a small choir climb to the top of the church tower and sing to the town below. The choir has done this for three hundred years, and people who live nearby say that they set ______ clocks by the first song.
++ their
+- its || "People" là số nhiều.
+- there || "There" chỉ nơi chốn, không chỉ sở hữu.
+- they're || "They're" là "they are".
+E Đồng hồ của "people who live nearby" (số nhiều), dạng sở hữu: their.
+#FSS M
+P Completed in 1914 after ten years of work by tens of thousands of laborers, ______ Ships that had once sailed around the southern tip of South America could now cross from one ocean to the other in less than a day.
++ the Panama Canal joined the Atlantic and Pacific oceans.
+- engineers joined the Atlantic and Pacific oceans with the Panama Canal. || "Completed" sẽ tả các kỹ sư.
+- it was the Panama Canal that joined the Atlantic and Pacific oceans. || "It" là chủ ngữ giả, không phải thứ được hoàn thành.
+- the Atlantic and Pacific oceans were joined by the Panama Canal. || "Completed" sẽ tả hai đại dương.
+E "Completed in 1914..." tả con kênh: chủ ngữ phải là "the Panama Canal".
+#TRA E
+P Ostriches cannot fly, and they do not hide their heads in the sand, as many people believe. When a lion comes near, an ostrich usually runs, and it can run faster than a horse. ______ if it cannot escape, it can kill the lion with a single kick.
++ And
+- Because || "Because if it cannot escape..." không thành câu trọn vẹn.
+- For example, || Đá sư tử không phải ví dụ của việc chạy.
+- In short, || Câu sau thêm ý mới, không tóm tắt.
+E Câu sau thêm một cách tự vệ nữa cho trường hợp không chạy được: And.
+#TRA E
+P The first typewriters were slow, and their keys often stuck together. Inventors kept improving them for years. ______ by 1890, a trained typist could write more than twice as fast as a person with a pen.
++ Eventually,
+- Instead, || Không có sự thay thế nào.
+- In contrast, || Kết quả nối tiếp việc cải tiến, không đối lập.
+- In particular, || Không phải chi tiết của ý trước mà là kết cục sau nhiều năm.
+E "Kept improving them for years" rồi tới kết quả năm 1890: Eventually.
+#TRA M
+P Amber is hardened tree resin, and insects that were trapped in it millions of years ago look as if they had died yesterday. Many people imagine that scientists can easily take ancient DNA from these insects. ______ DNA breaks down quickly even in amber, and no one has yet recovered any from an insect of that age.
++ In reality,
+- As a result, || DNA phân hủy không phải hệ quả của điều người ta tưởng.
+- In addition, || Câu sau bác bỏ câu trước, không bổ sung.
+- For example, || Câu sau không phải ví dụ cho việc lấy DNA dễ dàng.
+E "Many people imagine..." rồi sự thật ngược lại: In reality.
+#SYN E
+N Kites were used in China more than 2,000 years ago.
+N In 1901, Guglielmo Marconi used a kite in Newfoundland.
+N The kite lifted a long wire about 150 meters into the air.
+N The wire received a radio signal sent from England.
+N It was the first radio signal known to have crossed the Atlantic.
+Q The student wants to describe how Marconi used a kite. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In 1901, Marconi used a kite to lift a long wire, which received a radio signal sent from England.
+- Kites, which were used in China more than 2,000 years ago, were still being used in 1901. || Không nói Marconi làm gì với diều.
+- In 1901, the first radio signal known to have crossed the Atlantic was received in Newfoundland. || Không nhắc tới chiếc diều.
+- Marconi was in Newfoundland in 1901, and he had with him a kite and about 150 meters of wire. || Có diều và dây nhưng không nói dùng để làm gì.
+E Cần cách dùng: diều nâng dây, dây bắt sóng.
+#SYN M
+N Biologist Lena Hartmann studied two groups of tomato plants.
+N One group was watered every day.
+N The other group was watered deeply once a week.
+N Both groups received the same amount of water in all.
+N Plants watered once a week had roots twice as long.
+N Plants watered once a week survived a dry month better.
+Q The student wants to recommend a way of watering tomato plants in a dry region. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In a dry region, tomatoes should be watered deeply once a week, which gives them longer roots and helps them survive a dry month.
+- Lena Hartmann studied two groups of tomato plants, one watered every day and the other once a week, to compare their roots. || Chỉ mô tả nghiên cứu, không khuyên gì.
+- Tomato plants that are watered every day receive the same amount of water in all as those that are watered once a week. || Đúng dữ kiện nhưng không khuyên cách nào.
+- In a dry region, tomatoes should be watered every day, since their roots will not grow long enough to find water by themselves. || Khuyên ngược với kết quả nghiên cứu.
+E Lời khuyên cần đi kèm lý do lấy từ kết quả: rễ dài hơn, sống qua tháng khô tốt hơn.

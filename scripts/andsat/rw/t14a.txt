@@ -1,0 +1,216 @@
+#WIC H
+P Visitors to the battlefield are told that a drummer boy of nine saved the army by beating the signal to retreat when every officer had fallen. Regimental records list no drummer younger than sixteen, and they show that the order to retreat was given by a colonel who lived for another thirty years. Local guides know this perfectly well. They tell the story anyway, one of them explained, because it is ______: it gathers the terror and confusion of three days into a single small figure whom no listener forgets.
++ economical
+- verifiable || Kiểm chứng được: sổ sách cho thấy ngược lại.
+- controversial || Gây tranh cãi: phần sau hai chấm nói về sự gọn, không nói về tranh cãi.
+- cautionary || Có tính răn dạy: không có bài học nào để tránh.
+E Sau hai chấm: "gathers... three days into a single small figure", tức là cô đọng. "Economical" ở đây nghĩa là gọn, ít mà nói được nhiều, không phải rẻ.
+#WIC H
+P Behavioral scientists have found that people who are asked to donate a small sum every month give more over ten years than people who are asked for one large gift. The usual explanation is that small payments are painless. Economist Petra Lindqvist offers a different account. Monthly donors, she finds, seldom remember the amount that they give, but nearly all of them describe themselves as supporters of the charity. What the monthly request secures, on her view, is less a stream of payments than a sense of ______, from which the payments follow.
++ affiliation
+- thrift || Tiết kiệm: gần với cách giải thích "painless" mà bà không theo.
+- obligation || Nghĩa vụ: người cho tự gọi mình là người ủng hộ, không nói họ thấy bị buộc.
+- accomplishment || Thành tựu: không có dấu hiệu họ coi đó là thành tích.
+E Bằng chứng: họ không nhớ số tiền nhưng "describe themselves as supporters". Đó là cảm giác thuộc về, affiliation. Bẫy mạnh nhất là obligation.
+#WIC H
+P When the first volume of the historian's work appeared, reviewers complained that she had buried her argument under evidence. She took the criticism to heart, and the second volume errs, if anything, in the other direction. Its thesis is announced on the first page, repeated at the head of every chapter, and printed once more on the cover. Readers who had found the first book hard to follow may feel that they are now being led by the hand. Between reticence and ______, she has yet to find a middle course.
++ insistence
+- obscurity || Tối nghĩa: đó là lỗi của tập MỘT, cùng phía với reticence.
+- impartiality || Vô tư: không phải cực đối lập với kín tiếng.
+- erudition || Uyên bác: đoạn nói về cách nêu luận điểm, không về học vấn.
+E "Between X and ___" cần hai cực trái nhau: tập một kín tiếng (reticence), tập hai nhắc đi nhắc lại luận điểm: insistence.
+#WIC H
+P The island's giant tortoises were once thought to have grown large only after they arrived, since many animals become larger on islands where they have no enemies. Fossils found on the mainland now suggest a different order of events. Tortoises of enormous size lived there millions of years before the island rose from the sea. Large bodies, which float well and can go for months without food or fresh water, may therefore have been a ______ of the voyage and not a consequence of its success.
++ precondition
+- byproduct || Sản phẩm phụ: đồng nghĩa với "consequence", mà câu cần từ trái với nó.
+- reminder || Lời nhắc: không hợp với quan hệ nhân quả đang bàn.
+- hindrance || Trở ngại: thân to nổi tốt, nhịn đói lâu, nên giúp chứ không cản.
+E "May have been a ___ of the voyage and NOT a consequence": to lớn có TRƯỚC và giúp vượt biển, tức là điều kiện tiên quyết.
+#WIC X
+P The minister's memoirs contain few outright falsehoods. Where the record contradicts him he falls silent, and where it is silent he grows eloquent. Of the vote that ended his career he writes only that "the matter was resolved in the spring." Of a conversation at which no one else was present he gives us eleven pages, with gestures. A reader who checks every statement that can be checked will come away with a high opinion of his honesty, and that reader will have been thoroughly ______.
++ misled
+- vindicated || Được chứng minh là đúng: tác giả nói người đọc đó đã bị dắt.
+- edified || Được mở mang: có thể dùng mỉa, nhưng không diễn tả được việc niềm tin của họ là SAI.
+- alienated || Bị xa lánh: người đọc này lại có thiện cảm.
+E Ông chỉ nói dài ở chỗ không ai kiểm được. Kiểm chỗ kiểm được thì thấy thật, nên người cẩn thận lại bị lừa: misled.
+#TSP H
+P The following text is from Jane Austen's 1817 novel Persuasion. Vanity was the beginning and the end of Sir Walter Elliot's character; vanity of person and of situation. He had been remarkably handsome in his youth; and, at fifty-four, was still a very fine man. Few women could think more of their personal appearance than he did, nor could the valet of any new made lord be more delighted with the place he held in society. He considered the blessing of beauty as inferior only to the blessing of a baronetcy; and the Sir Walter Elliot, who united these gifts, was the constant object of his warmest respect and devotion.
+Q Which choice best describes the overall structure of the text?
++ It names a character's ruling trait, traces it to two sources, and then presents him as an admirer of himself.
+- It praises a character's appearance and rank and then reveals that he is ashamed of the pleasure he takes in them. || Ông không hề xấu hổ; ông tôn thờ chính mình.
+- It contrasts a character's youth with his later years and then explains how the loss of his beauty has changed him. || Năm 54 tuổi vẫn "a very fine man".
+- It compares a character with others of his rank and then suggests that they regard him with respect and devotion. || Người kính trọng ông là chính ông.
+E Câu 1 nêu tính khoe khoang và hai nguồn (person, situation: ngoại hình, địa vị). Câu cuối châm biếm: người được ông kính trọng nhất là "the Sir Walter Elliot".
+#TSP H
+P Why do people cooperate with strangers whom they will never meet again? One answer is that cooperation evolved when humans lived in small groups, in which hardly anyone was a stranger; our generosity toward the traveler on the train is, on this view, a habit that has outlived its use. Anthropologist Ines Okonjo has questioned the premise. In the foraging societies for which records exist, she reports, adults could expect to meet hundreds of outsiders in a lifetime, at markets, feasts, and funerals. **If that was so in the distant past as well, then kindness to strangers was never a mistake.** It was a practice, and those who were good at it did well.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It draws out what Okonjo's evidence would imply about the explanation presented earlier in the text.
+- It acknowledges that Okonjo's evidence is too recent to be used in questioning the earlier explanation. || Câu nêu điều kiện "if", nhưng để rút ra hệ quả, không để thừa nhận bằng chứng vô dụng.
+- It restates the earlier explanation in terms that take account of the evidence that Okonjo has collected. || Nó bác lời giải thích cũ, không nói lại.
+- It offers a moral judgment that the text as a whole then presents evidence to justify. || Câu nói về tiến hóa ("mistake" là thói quen lỗi thời), không phải phán xét đạo đức.
+E Lời giải thích cũ: tử tế với người lạ là thói quen hết tác dụng, một "sai lầm". Số liệu của Okonjo: ngày xưa cũng gặp nhiều người lạ. Câu in đậm rút hệ quả: vậy thì chưa bao giờ là sai lầm.
+#CTC H
+P1 Philosopher Rhys Calloway argues that a perfect copy of a painting ought to be valued exactly as the original is. If no one can tell the two apart by looking, he reasons, then whatever pleasure or insight the original gives, the copy must give as well. To prefer the original is to admire a signature and not a work of art.
+P2 We may care about what a thing is as well as about how it looks. A letter from a friend is not improved by being typed out neatly, nor would we be content with a perfect forgery of it. In a painting we see decisions: that someone, facing a blank canvas, risked this line. The copyist, however skillful, faced no blank canvas.
+Q Based on the texts, how would the author of Text 2 most likely respond to Calloway's reasoning in Text 1?
++ By rejecting its assumption that the value of a painting lies entirely in what can be perceived by looking
+- By denying its claim that a copy of a painting could ever be made that no one could distinguish from the original || Text 2 chấp nhận có bản giả hoàn hảo ("a perfect forgery").
+- By accepting its conclusion for paintings but arguing that personal letters should be judged by another standard || Bức thư là phép so sánh để nói về CHÍNH tranh.
+- By suggesting that it gives too little credit to the skill that is required of those who copy famous paintings || "However skillful": tay nghề không phải điều tác giả bàn.
+E Calloway ngầm cho rằng giá trị nằm hết ở cái nhìn thấy được. Text 2: ta còn quý vật vì nó LÀ gì (một quyết định đã được liều).
+#CID H
+P The following text is from Henry James's 1881 novel The Portrait of a Lady. The narrator is describing a tea held outdoors. The implements of the little feast had been disposed upon the lawn of an old English country-house, in what I should call the perfect middle of a splendid summer afternoon. Part of the afternoon had waned, but much of it was left, and what was left was of the finest and rarest quality. Real dusk would not arrive for many hours; but the flood of summer light had begun to ebb, the air had grown mellow, the shadows were long upon the smooth, dense turf.
+Q According to the text, what is true about the time at which the tea takes place?
++ The best part of the afternoon still lies ahead.
+- The guests must hurry, since dusk is about to fall. || "Real dusk would not arrive for many hours".
+- The light is as strong as it was in the middle of the day. || "The flood of summer light had begun to ebb": nắng đã dịu.
+- The narrator would have preferred an earlier hour. || Ông gọi đó là "the perfect middle" của buổi chiều.
+E "Much of it was left, and what was left was of the finest and rarest quality": phần còn lại là phần đẹp nhất. Bẫy: "waned", "ebb" nghe như sắp hết.
+#CID H
+P A species of cuckoo lays its eggs in the nests of smaller birds, which then raise the young cuckoos as their own. In one valley the smaller birds have grown skilled at recognizing the foreign eggs and throwing them out. Biologist Aurelia Stanescu expected to find that the cuckoos there had responded by laying eggs that were better imitations. The eggs had scarcely changed. What had changed was the cuckoos' behavior: females now returned to a nest from which an egg had been thrown and destroyed everything in it. Birds that tolerated the foreign egg were left alone, and in time they raised more young of their own than did the birds that rejected it.
+Q Which choice best states the main idea of the text?
++ Rather than improving the disguise of their eggs, cuckoos in one valley came to penalize birds that refused them.
+- Cuckoos in one valley lay eggs that smaller birds can recognize easily, and as a result few young cuckoos survive there. || Đoạn không nói ít chim cu con sống sót; hành vi mới giúp chúng.
+- Smaller birds in one valley have learned to tolerate foreign eggs because they can no longer tell them from their own. || Chúng nhận ra rất giỏi; việc chịu đựng là vì bị trả đũa.
+- Smaller birds that throw out the eggs of cuckoos usually raise more young than birds that allow such eggs to remain. || Ngược với câu cuối.
+E Dự đoán: trứng giống hơn. Thực tế: trứng không đổi, cu quay lại phá tổ nào vứt trứng. Ý chính gồm cả hai vế "rather than... came to".
+#COT H
+P In a well-known experiment, children who were promised a reward for drawing later drew less in their free time than children who had been promised nothing. Many psychologists conclude that rewards of any kind weaken a child's interest in an activity. Psychologist Selim Aksoy disagrees. What weakens interest, he argues, is not the reward but the bargain: a child who has agreed to draw in exchange for something comes to think of drawing as work.
+Q Which finding, if true, would most directly support Aksoy's argument over the more common view?
++ Children who were given a reward after drawing, without having been told to expect one, later drew as much as children who received nothing.
+- Children who were promised a large reward for drawing later drew even less in their free time than children who were promised a small one. || Hợp với cả hai: phần thưởng lớn hơn hại nhiều hơn.
+- Children who were promised a reward for drawing said that they enjoyed drawing less than children who had been promised nothing did. || Lặp lại kết quả đã biết, không phân biệt hai cách giải thích.
+- Children who were promised a reward for drawing but did not receive it later refused to take part in other activities with the researchers. || Nói về việc bị thất hứa, không tách phần thưởng khỏi thỏa thuận.
+E Tách hai yếu tố: CÓ phần thưởng nhưng KHÔNG có thỏa thuận trước. Nếu hứng thú không giảm thì thủ phạm là sự thỏa thuận, đúng ý Aksoy.
+#COT H
+P "Self-Reliance" is an 1841 essay by Ralph Waldo Emerson. A student claims that Emerson regards the willingness to contradict one's own earlier opinions as a mark of strength and not of weakness.
+Q Which quotation from "Self-Reliance" most effectively illustrates the student's claim?
++ "A foolish consistency is the hobgoblin of little minds, adored by little statesmen and philosophers and divines. With consistency a great soul has simply nothing to do."
+- "Whoso would be a man, must be a nonconformist. He who would gather immortal palms must not be hindered by the name of goodness, but must explore if it be goodness." || Nói về việc không theo NGƯỜI KHÁC, không phải tự mâu thuẫn với mình.
+- "There is a time in every man's education when he arrives at the conviction that envy is ignorance; that imitation is suicide." || Nói về đố kỵ và bắt chước.
+- "In every work of genius we recognize our own rejected thoughts; they come back to us with a certain alienated majesty." || Nói về ý nghĩ bị ta gạt bỏ, không nói thay đổi quan điểm là mạnh.
+E Nhất quán máy móc là của "little minds"; "a great soul" không bận tâm tới nó. Tức là dám trái với mình hôm qua là dấu hiệu của tâm hồn lớn.
+#COQ H
+T Average Yield of Two Varieties of Wheat (tons per hectare)
+R Year|Rainfall|Variety K|Variety N
+R 2019|normal|6.4|5.1
+R 2020|low|2.2|4.3
+R 2021|normal|6.6|5.0
+R 2022|low|2.0|4.4
+P Agronomists compared two varieties of wheat over four years. Farmers in the region had preferred Variety K, which was known for its large harvests. The agronomists recommended Variety N to farmers who could not afford a single bad year, even though its average yield over the whole period was only slightly higher. Their recommendation rests on the observation that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ in years of low rainfall, the yield of Variety N never fell below 4.3 tons per hectare, whereas that of Variety K dropped to 2.2 tons and then to 2.0.
+- in years of normal rainfall, the yield of Variety K was 6.4 tons per hectare and then 6.6 tons, whereas that of Variety N was 5.1 tons and then 5.0. || Đây là lý do nông dân thích K, không phải lý do khuyên dùng N.
+- the yield of Variety N was higher in the dry year of 2022 than it had been in the dry year of 2020, whereas that of Variety K was slightly lower. || Chênh lệch 0,1 và 0,2 rất nhỏ; không phải lý do chính về rủi ro.
+- the average yield of Variety N over the four years was 4.7 tons per hectare, whereas the average yield of Variety K over the same years was 4.3 tons. || Đúng số nhưng đề đã nói mức trung bình không phải lý do ("even though... only slightly higher").
+E "Could not afford a single bad year": điều cần là năm TỆ NHẤT vẫn chấp nhận được. N thấp nhất 4,3; K rơi xuống 2,0.
+#INF H
+P Museums once dated ancient bronze mirrors by their decoration, on the assumption that a style, once abandoned, was not taken up again. A group of mirrors decorated in a manner typical of the third century was dated accordingly. Recent measurements of the metal tell another story. The bronze contains lead from a mine that was first worked in the eleventh century, eight hundred years after the style was supposed to have disappeared. The mirrors show no sign of having been made to deceive: several are stamped, on the back, with the name of an eleventh-century workshop. It seems reasonable to conclude that ______
+Q Which choice most logically completes the text?
++ makers in the eleventh century openly revived a style that had been out of use for centuries.
+- the mine must have been worked in the third century, long before any record of it was made. || Tem của xưởng thế kỷ 11 trên lưng gương loại bỏ khả năng này.
+- the workshop produced mirrors in an old style in order to sell them as ancient objects. || "No sign of having been made to deceive": có đóng tên xưởng.
+- the style of the third century had never in fact been abandoned by the makers of mirrors. || Không có gương nào thuộc các thế kỷ ở giữa để nói vậy.
+E Chì từ mỏ thế kỷ 11 và tem xưởng thế kỷ 11: gương làm vào thế kỷ 11 theo kiểu cũ. Có tem nên không phải đồ giả: làm lại kiểu xưa một cách công khai.
+#INF H
+P A company that delivers groceries asked its customers to rate their drivers from one to five stars. Nearly every driver received an average above 4.8, and the managers, unable to tell good drivers from poor ones, replaced the stars with a single question: "Is there anything that we should know about this delivery?" Fewer than one customer in twenty wrote anything. Yet those few answers identified, within a month, four drivers who regularly left food in the sun, each of whom had held an average of 4.9. The experience suggests that the high ratings had reflected ______
+Q Which choice most logically completes the text?
++ customers' reluctance to give a low score more than their satisfaction with the service.
+- the care that most drivers took to keep food cool until customers could collect it. || Không giải thích được vì sao bốn tài xế để đồ ngoài nắng vẫn được 4,9.
+- the customers' belief that drivers were paid according to the scores that they received. || Có thể đúng ngoài đời nhưng đoạn không cho thông tin nào về lương.
+- a small number of customers who had rated their drivers much more often than others did. || Không có dữ liệu về ai chấm nhiều.
+E Tài xế tệ vẫn được 4,9, nhưng khi hỏi mở thì khách kể ra. Khách biết có vấn đề mà không cho điểm thấp: điểm cao phản ánh sự ngại chấm thấp.
+#BOU H
+P The chemist had expected the two samples to be identical, since they had been cut from the same block. One dissolved in seconds. The other was still whole after an ______ which could be explained only if someone had confused the labels, she threw both away, cut two more from the same block, and began again.
++ hour. Faced with a result
+- hour, faced with a result || Comma splice: "The other was still whole..." và "she threw both away" là hai câu đủ, chỉ có phẩy ở giữa.
+- hour; a result || Sau chấm phẩy là "a result which..., she threw both away": cụm danh từ treo trước câu mới.
+- hour, a result || "A result which could be explained" gắn được vào câu trước, nhưng rồi "she threw" lại nối bằng phẩy: comma splice.
+E Đóng câu đầu bằng dấu chấm, rồi mở câu hai bằng cụm "Faced with a result which..., she threw...". Phải đọc tới hết câu mới thấy vế "she threw".
+#BOU H
+P Most of the letters that the two mathematicians exchanged concern a single problem, on which they worked for eleven years without ever meeting. Their last letters are brief. The older of the two, whose eyesight was failing and who had come to rely on his ______ to write down what he dictated, confined himself to a few lines: he had found the error, he said, and it was his own.
++ daughter
+- daughter, || Phẩy cắt cụm "rely on his daughter to write down", vốn là một cấu trúc liền.
+- daughter; || Chấm phẩy đòi mệnh đề độc lập hai bên.
+- daughter— || Gạch ngang mở phần chêm mà không có gạch đóng, và cũng cắt cấu trúc rely on... to.
+E "Rely on someone to do something" đi liền, không có dấu. Hai dấu phẩy của mệnh đề "whose eyesight... dictated," đã đủ.
+#BOU H
+P The plant's name, given to it by a botanist who had seen only a dried specimen, means "without scent." Anyone who has walked past it in the evening knows better. Its flowers open at dusk; by nine o'clock they can be smelled from the far side of a field; and by ______ having been visited by moths and emptied of nectar, they have closed and smell of nothing at all, which is no doubt how the botanist found them.
++ morning,
+- morning; || Chấm phẩy đang ngăn ba mệnh đề lớn; đặt ở đây sẽ cắt "by morning" khỏi mệnh đề của nó.
+- morning || Phần chêm "having been visited..." đóng bằng phẩy nên phải mở bằng phẩy.
+- morning: || Hai chấm phải đứng sau câu đủ; "by morning" chưa phải câu.
+E Mệnh đề thứ ba: "by morning, [having been visited... nectar], they have closed". Cụm phân từ chêm vào giữa cần phẩy hai bên.
+#BOU X
+P Reviewers of the biography have asked how its author could know what the general was thinking on the night before the battle. The answer is in the notes at the back, where each such passage is traced to a letter or a diary. What the notes do not reveal, and what the author has been slow to ______ that the diary is known only from a copy made by the general's nephew, who had reasons of his own for improving it.
++ admit, is
+- admit is || Phần chêm "and what the author has been slow to admit" mở bằng phẩy phải đóng bằng phẩy.
+- admit: is || Hai chấm cắt chủ ngữ khỏi động từ.
+- admit, is, || Phẩy thừa sau "is" cắt động từ khỏi mệnh đề "that...".
+E Xương câu: "What the notes do not reveal is that the diary...". Phần chêm bắt đầu bằng "and what..." cần phẩy hai đầu.
+#FSS H
+P Curators once arranged the gallery by date, so that visitors walked from the oldest paintings to the newest. The new arrangement, which places works from different centuries side by side whenever they treat the same subject and which has divided critics since the day that it was unveiled, ______ visitors to notice what the old one concealed: that painters have borrowed from one another across great stretches of time.
++ encourages
+- encourage || Bị "works" và "critics" đánh lừa; chủ ngữ là "The new arrangement".
+- encouraging || Không phải động từ chính, câu bị cụt.
+- have encouraged || Số nhiều, không hợp với "arrangement".
+E Bỏ hai mệnh đề which: "The new arrangement encourages visitors to notice...". Chủ ngữ số ít.
+#FSS H
+P Navigators in the Marshall Islands read the ocean by feel. Swells bend as they pass an island, and the bending can be sensed long before the land is in sight. Lying in the bottom of the canoe with their eyes closed, ______ Charts made of sticks and shells were used to teach the patterns on shore, but no navigator took one to sea.
++ they could tell from the motion of the hull where an island must lie.
+- the motion of the hull told them where an island must lie. || "The motion" không nằm nhắm mắt trong thuyền.
+- the position of an island could be told from the motion of the hull. || "The position" cũng không nằm nhắm mắt.
+- it was possible to tell from the motion of the hull where an island must lie. || "It" là chủ ngữ giả, không phải người.
+E "Lying... with their eyes closed" tả người đi biển, nên chủ ngữ phải là "they" (navigators ở câu đầu).
+#FSS X
+P The report on the collapse of the bridge runs to six hundred pages and blames no one. It notes that a crack had been photographed two years earlier, that the photograph had been filed correctly, and that the engineer to whom it ought to have been sent had by then retired. It recommends that every such photograph ______ by a second person within a week and that the name of that person be recorded.
++ be examined
+- is examined || Sau "recommends that" dùng subjunctive (nguyên mẫu "be"), không dùng "is".
+- will be examined || "Recommends that" không đi với "will".
+- was examined || Quá khứ sai: đây là lời khuyên cho tương lai.
+E "Recommend that X be done". Vế song song sau đó xác nhận: "and that the name... BE recorded".
+#TRA H
+P Biologists long believed that a forest recovers from fire in a fixed order: grasses first, then shrubs, then trees. The order was observed so often that it entered every textbook. But the forests in which it had been observed had nearly all been burned in summer. When researchers began to study forests that had burned in spring, they found shrubs, grasses, and seedlings of trees coming up together. ______ what had been taken for a law of forests was a fact about the season in which most of the fires occurred.
++ It seems, then, that
+- It is true, however, that || Câu cuối không nhượng bộ mà rút kết luận từ phát hiện mới.
+- For the same reason, || Không có lý do nào được áp sang trường hợp thứ hai.
+- By way of example, || Câu cuối khái quát, không nêu ví dụ.
+E Bằng chứng (cháy mùa xuân cho kết quả khác) dẫn tới cách hiểu mới về quy luật cũ: It seems, then, that.
+#TRA H
+P The composer's notebooks show him hesitating over a single chord for the better part of a year. He tried it in three keys, crossed it out, restored it, and at last wrote beside it, "Enough." Scholars have sometimes taken the word as a sign of exhaustion. The page that follows makes this reading hard to accept, for on it he begins a new movement in the same ink and the same firm hand. ______ "Enough" was not a cry of defeat but a verdict: the chord was right.
++ More plausibly,
+- Nonetheless, || Câu cuối thuận theo việc bác bỏ ở câu trước, không đi ngược nó.
+- To a lesser extent, || Không so mức độ.
+- In the same way, || Hai cách hiểu trái nhau, không giống nhau.
+E Đoạn bác cách hiểu thứ nhất ("hard to accept") rồi đưa cách hiểu khác hợp lý hơn: More plausibly.
+#TRA H
+P The city's first public clock had no hands. It struck the hours, and people who wished to know the time had to listen for it. When a dial was added in 1420, it carried an hour hand and nothing more, for no one yet had any use for minutes. The minute hand arrived with the railway. ______ each addition to the clock tells us less about the skill of its makers than about the kind of time that the citizens needed.
++ Seen in this way,
+- Before that, || Câu cuối không kể việc xảy ra trước.
+- On the other hand, || Câu cuối khái quát các ví dụ, không đối lập với chúng.
+- Even then, || Hàm ý bất chấp điều vừa nêu, trong khi câu cuối rút ra từ nó.
+E Ba bước thêm của đồng hồ đều theo nhu cầu của dân. Câu cuối nhìn chúng theo góc đó: Seen in this way.
+#SYN H
+N In 1928, archaeologist Dorothy Garrod led an excavation at Shukbah Cave, near Jerusalem.
+N She found stone tools of a culture that had not been described before.
+N She named the culture Natufian.
+N The Natufians lived in settled villages before they began to farm.
+N Many scholars had believed that people settled in villages only after they had learned to farm.
+Q The student wants to emphasize the significance of the Natufians for scholars' understanding of early villages. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The Natufians, who lived in villages before they farmed, contradict the view of many scholars that people settled in villages only after learning to farm.
+- Dorothy Garrod, who led an excavation at Shukbah Cave in 1928, gave the name Natufian to a culture whose stone tools had not been described before. || Nói về việc phát hiện và đặt tên, không nói ý nghĩa với hiểu biết về làng.
+- Many scholars had believed that people settled in villages only after they had learned to farm, a view that was common before the excavation of 1928. || Chỉ có quan điểm cũ, thiếu người Natufian.
+- The Natufians lived in settled villages near Jerusalem, where Dorothy Garrod discovered the stone tools that they had used before they began to farm. || Có dữ kiện nhưng không nối với quan điểm của học giả.
+E Ý nghĩa nằm ở chỗ TRÁI với quan điểm cũ: ở làng trước, trồng trọt sau. Cần cả dữ kiện lẫn quan điểm bị bác.
+#SYN X
+N Economist Farida Rahmani studied small shops in a city that banned cars from its center in 2015.
+N Shop owners had predicted that they would lose customers.
+N The number of customers rose by 18 percent in two years.
+N Average spending per visit fell by 9 percent.
+N Total sales rose by about 7 percent.
+Q The student wants to acknowledge a negative effect of the ban while making clear that it did not outweigh the benefit to shops. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although customers spent 9 percent less on each visit after cars were banned, there were so many more of them that total sales rose by about 7 percent.
+- Although shop owners had predicted that they would lose customers after the ban, the number of customers rose by 18 percent in the first two years. || "Dự đoán" không phải tác động xấu đã xảy ra.
+- After the city banned cars from its center in 2015, average spending per visit fell by 9 percent, while the number of customers rose by 18 percent. || Có cả hai mặt nhưng chưa cho thấy mặt nào nặng hơn: thiếu tổng doanh số.
+- Total sales in the shops that Rahmani studied rose by about 7 percent, even though their owners had expected the ban on cars to do them harm. || Không có tác động xấu thực tế.
+E Hai yêu cầu: tác động xấu (mỗi lần mua ít đi 9%) và kết quả ròng vẫn dương (tổng doanh số tăng 7%). Bẫy là câu có 9% và 18% nhưng không kết luận.

@@ -1,0 +1,215 @@
+#WIC E
+P The narwhal's long tusk was once sold in Europe as the horn of a unicorn, and kings paid fortunes for it. The tusk is in fact a tooth that grows through the animal's lip, and it is not solid. Millions of tiny tubes run from its surface to a nerve at its center, which makes the tusk extremely ______ to changes in the water: a narwhal can detect with it whether the sea around it is about to freeze.
++ sensitive
+- harmful || Gây hại: đoạn nói cái ngà cảm nhận nước, không làm hại nước.
+- similar || Giống: không có sự so sánh nào giữa ngà và nước.
+- resistant || Chống chịu, trơ: ngược lại với "can detect with it".
+E Dây thần kinh ở giữa và "can detect with it" cho thấy cái ngà cảm nhận được thay đổi: sensitive to.
+#WIC M
+P Porcelain made in China in the fourteenth century was so thin that light could pass through it, and for four hundred years European potters failed to discover how it was done. They tried adding ground glass, eggshells, and even bones to their clay. Their products sometimes looked like porcelain, but they cracked when boiling water was poured into them. No one in Europe was able to ______ the genuine material until 1708.
++ replicate
+- purchase || Mua: đồ sứ thật vẫn được bán sang châu Âu; vấn đề là làm ra nó.
+- conceal || Che giấu: không ai ở châu Âu muốn giấu.
+- evaluate || Đánh giá: họ thất bại ở việc chế tạo, không ở việc xét chất lượng.
+E Thợ gốm "failed to discover how it was done", thử nhiều cách mà không ra: không ai làm lại được, replicate.
+#WIC M
+P The manager of the orchestra had expected the players to object to the shorter season, and she arrived at the meeting with pages of figures to defend it. She never had to use them. The players had seen the empty seats for themselves, and several had already proposed the same change to one another. They ______ to the plan within ten minutes and spent the rest of the hour discussing which pieces to perform.
++ assented
+- objected || Phản đối: đó là điều bà chờ đợi mà không xảy ra.
+- contributed || Đóng góp: đoạn nói họ chấp nhận kế hoạch, chưa góp gì vào nó.
+- alluded || Nhắc bóng gió: "within ten minutes" rồi chuyển việc khác cho thấy đã quyết định xong.
+E Bà không cần tới số liệu vì họ đã nghĩ giống bà: họ đồng ý, assented to the plan.
+#WIC M
+P Batik cloth is made by drawing on fabric with hot wax before it is dyed. The wax keeps the color from reaching the threads beneath it, so the pattern appears where the dye did not go. Fine lines of color often cross the finished cloth where the wax has cracked. Factories once printed batik without these lines, supposing that they were flaws. Buyers complained, for they had come to regard the lines as ______ of work done by hand.
++ evidence
+- criticism || Sự chê trách: những đường nứt không chê ai cả.
+- a rejection || Sự chối bỏ: ngược lại, người mua muốn có chúng.
+- an imitation || Sự bắt chước: người mua coi các đường nứt là dấu của đồ làm tay thật, không phải bản nhái.
+E Người mua coi đường nứt là dấu hiệu chứng tỏ vải làm bằng tay: evidence of work done by hand.
+#WIC H
+P Early reviewers described the poet's collection as spontaneous, as though the lines had been set down in the order in which they came to her. Her notebooks give a different impression. One poem of eleven lines went through forty versions in two years, and the phrase that reviewers singled out as the freshest was the last to be found. The ease that they admired was not natural but ______.
++ contrived
+- exaggerated || Phóng đại: sự nhẹ nhàng có thật trong bài thơ, chỉ là do công phu mà có.
+- deserved || Xứng đáng: không đối lập với "natural".
+- fleeting || Thoáng qua: đoạn không nói về thời gian vẻ nhẹ nhàng kéo dài.
+E "Not natural but ___": từ trái với tự nhiên, là được dàn dựng có chủ ý qua bốn mươi bản nháp: contrived.
+#TSP M
+P The following text is from Stephen Crane's 1895 novel The Red Badge of Courage. The cold passed reluctantly from the earth, and the retiring fogs revealed an army stretched out on the hills, resting. As the landscape changed from brown to green, the army awakened, and began to tremble with eagerness at the noise of rumors.
+Q Which choice best describes the overall structure of the text?
++ It presents a quiet scene in the early morning and then shows the scene coming to life with expectation.
+- It describes an army at rest and then explains what the army had done on the day before. || Không có chuyện hôm trước.
+- It contrasts the beauty of a landscape with the damage that an army has done to it. || Đoạn không nói quân đội phá hoại cảnh vật.
+- It introduces a rumor and then follows the way in which the rumor spreads among the soldiers. || Tin đồn chỉ xuất hiện ở cuối câu, không được kể nội dung hay đường đi.
+E Câu 1: sương tan, đạo quân nằm nghỉ. Câu 2: quân thức dậy, "tremble with eagerness". Từ tĩnh sang háo hức.
+#TSP M
+P Wombats are the only animals known to produce droppings in the shape of cubes. For years, people supposed that the animals pressed the droppings into shape. In 2018, a team of engineers examined the intestines of wombats that had been killed on roads. **They found that the walls of the intestine stretch unevenly, with stiff bands beside soft ones.** As the material moves slowly past these bands, it is squeezed into flat sides and sharp corners. The engineers hope to borrow the method for shaping objects in factories without cutting them.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It presents the observation on which the explanation that follows is based.
+- It states the common assumption that the engineers set out to disprove. || Giả định cũ nằm ở câu 2 ("people supposed").
+- It describes a practical use to which the engineers' discovery could be put. || Ứng dụng nằm ở câu cuối.
+- It explains why the engineers decided to examine animals killed on roads. || Đoạn không nêu lý do chọn những con này.
+E Câu in đậm nêu điều quan sát được (vách ruột co giãn không đều); câu sau dùng nó để giải thích hình khối.
+#CTC M
+P1 The Nazca Lines, enormous figures of animals and plants drawn on the desert floor of southern Peru, are clearly visible only from the air. Some writers have therefore supposed that they were made for gods in the sky to look at, since the people who drew them could never have seen their own work.
+P2 Archaeologists have found broken pots along the edges of many of the Nazca figures, and the soil inside the lines has been pressed hard by feet. Each figure is drawn as a single line that never crosses itself. Several can be made out quite well, moreover, from hills nearby.
+Q Based on the texts, how would the author of Text 2 most likely respond to the supposition described in Text 1?
++ By suggesting that people walked along the figures and could see some of them from the ground
+- By arguing that the figures were made too recently to have been intended for ancient gods || Text 2 không bàn về niên đại.
+- By agreeing that the figures were made for viewers in the sky but denying that they show animals || Text 2 không đồng ý cũng không bàn về hình con vật.
+- By claiming that the figures were made by people who used the hills nearby to store their pots || Ghép sai hai chi tiết: gốm vỡ nằm dọc hình vẽ, đồi là nơi nhìn thấy hình.
+E Text 2 có hai chứng cứ: đất bị giẫm chặt, đường vẽ một nét (để đi theo), và nhìn thấy được từ đồi. Cả hai trái với "could never have seen".
+#CID M
+P The following text is from Charlotte Perkins Gilman's 1892 short story "The Yellow Wallpaper." The narrator is spending the summer in a rented house. It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer. A colonial mansion, a hereditary estate, I would say a haunted house, and reach the height of romantic felicity—but that would be asking too much of fate! Still I will proudly declare that there is something queer about it. Else, why should it be let so cheaply? And why have stood so long untenanted?
+Q According to the text, why does the narrator think that something is strange about the house?
++ It costs little to rent and had been empty for a long time.
+- It was offered to people who had not asked to rent it. || Không có chi tiết này.
+- It is much older than the other houses that she has rented. || Có "ancestral", "hereditary" nhưng không so với nhà nào khác.
+- It has a reputation among its neighbors for being haunted. || "Haunted house" là điều cô thích tưởng tượng, không phải lời hàng xóm.
+E Hai câu hỏi cuối là lý do của cô: "let so cheaply" và "stood so long untenanted".
+#CID M
+P Wandering albatrosses can cross an entire ocean without flapping their wings more than a few times an hour. Wind blows slowly just above the waves and much faster a few meters higher. An albatross climbs into the fast air, turns, and glides down again with the speed it has gained, repeating the movement thousands of times a day. The method has one weakness. On calm days, when there is no difference between the two layers, the birds can hardly fly at all, and they sit on the water and wait.
+Q Which choice best states the main idea of the text?
++ Albatrosses travel great distances with little effort by using differences in wind speed, on which they depend.
+- Albatrosses rest on the water on calm days so that they will have enough energy to cross an ocean. || Chúng nghỉ vì không bay được, không phải để dành sức; và đây chỉ là chi tiết.
+- Albatrosses fly faster than other seabirds because they climb to heights at which the wind is strongest. || Không so với loài chim khác.
+- Albatrosses have learned to glide close to the waves, where the wind is slow and flight takes less energy. || Chúng lấy tốc độ từ lớp gió nhanh phía trên; bay sát sóng chỉ là nửa vòng.
+E Ý chính gồm cách bay (khai thác chênh lệch gió) và điểm yếu (lệ thuộc vào nó).
+#COT H
+P Every autumn, thousands of dragonflies are seen flying south along the coast of North America. Ecologist Wen Castellanos claims that these insects do not merely drift with the wind but are truly migrating, that is, traveling in a direction of their own choosing.
+Q Which finding, if true, would most directly support Castellanos's claim?
++ On days when a light wind blew toward the north, dragonflies along the coast continued to fly south.
+- On days when a strong wind blew toward the south, more dragonflies were counted than on other days. || Hợp với cả giả thuyết trôi theo gió, nên không ủng hộ riêng Castellanos.
+- Dragonflies along the coast were seen to feed on smaller insects that were also flying south. || Nói về thức ăn, không cho biết chúng tự chọn hướng hay không.
+- Dragonflies caught in the south in autumn were larger than those caught in the north in spring. || Kích thước không cho biết vì sao chúng bay về nam.
+E Muốn tách "tự chọn hướng" khỏi "trôi theo gió", cần ngày gió thổi NGƯỢC mà chúng vẫn bay về nam.
+#COT M
+P "Invictus" is an 1888 poem by William Ernest Henley, who wrote it while he was recovering from a serious illness in a hospital. In the poem, the speaker claims that suffering has not broken his courage.
+Q Which quotation from "Invictus" most effectively illustrates the claim?
++ "Under the bludgeonings of chance / My head is bloody, but unbowed."
+- "Beyond this place of wrath and tears / Looms but the Horror of the shade" || Chỉ tả nỗi đau và bóng tối, chưa nói lòng can đảm.
+- "Out of the night that covers me, / Black as the pit from pole to pole" || Chỉ tả đêm tối.
+- "It matters not how strait the gate, / How charged with punishments the scroll" || Nói sự trừng phạt không quan trọng, chưa cho thấy đã chịu đau mà không gục.
+E "Bloody" (đã chịu đau) nhưng "unbowed" (không cúi đầu): đủ cả hai vế.
+#COQ M
+T Mean Number of Truffles Found per Hour in Three Forests
+R Forest|With pigs|With dogs|Truffles eaten by the animal (pigs)|Truffles eaten by the animal (dogs)
+R Alba|14|11|6|0
+R Norcia|12|10|5|1
+R Périgord|15|12|7|0
+P Truffles grow underground, and people who gather them have long relied on animals to smell them out. Pigs find truffles more quickly than dogs do, yet almost all gatherers now work with dogs. The figures from three forests suggest a reason. In Alba, for example, pigs found an average of 14 truffles an hour, but ______
+Q Which choice most effectively uses data from the table to complete the example?
++ they ate 6 of them, leaving 8, whereas dogs found 11 and ate none.
+- they found 15 truffles an hour in Périgord, where they ate 7 of them. || Số đúng nhưng của khu rừng khác và không so với chó.
+- dogs found an average of 11, which is 3 fewer than the pigs found. || Số đúng nhưng cho thấy lợn giỏi hơn, ngược với điều cần giải thích.
+- dogs ate 6 of the 11 truffles that they found, leaving only 5. || Đọc nhầm cột: 6 là số lợn ăn.
+E Cần lý do người ta chuộng chó: trừ phần bị ăn, lợn còn 14 − 6 = 8, chó còn 11.
+#INF M
+P A museum in Vienna owns a kimono that was labeled for a century as the clothing of a Japanese noblewoman. Textile curator Haruka Endo recently examined its seams. A kimono is normally sewn so that it can be taken apart, washed as flat pieces of cloth, and sewn together again. This one had been sewn with small, tight stitches that could not be undone without tearing the silk, and its sleeves were cut to a length that was fashionable in Paris around 1890. Endo concluded that the kimono had most likely been ______
+Q Which choice most logically completes the text?
++ made for sale to Europeans and not for a woman in Japan.
+- washed so often that its original stitches had to be replaced. || Đường may này không tháo ra được để giặt; tay áo kiểu Paris cũng không được giải thích.
+- worn by a noblewoman during a visit that she made to Vienna. || Giữ nguyên nhãn cũ, trong khi chứng cứ làm lung lay nhãn ấy.
+- copied in Japan from a much older kimono that had been lost. || Không có dấu vết nào của một bản cũ; kiểu tay áo là mốt năm 1890.
+E Hai chứng cứ: không may theo cách của người Nhật mặc kimono, và tay áo theo mốt Paris. Vậy áo làm cho người mua châu Âu.
+#INF H
+P Two neighboring towns get their water from the same lake, and the water is cleaned in the same way. In one town, people often complain that the water tastes of metal; in the other, almost no one does. Engineers tested water from the pipes in both towns and found no difference in the amount of metal it contained. They then discovered that the first town prints the results of its water tests, including the amount of iron, on every bill. The engineers therefore suspect that people in the first town ______
+Q Which choice most logically completes the text?
++ notice a taste to which their bills have drawn their attention.
+- drink water that contains more iron than their neighbors' does. || Kết quả đo cho thấy lượng kim loại như nhau.
+- have stopped drinking water from the lake because of its taste. || Đoạn chỉ nói họ phàn nàn.
+- read their bills more carefully than people in other towns do. || Không có gì để so sánh mức độ đọc kỹ; điều khác nhau là nội dung in trên hóa đơn.
+E Nước giống nhau, chỉ khác thông tin in trên hóa đơn: chính thông tin ấy khiến người ta để ý thấy vị sắt.
+#BOU M
+P The Giant's Causeway in Northern Ireland consists of about 40,000 columns of ______ most of them have six sides and fit together as neatly as the cells of a honeycomb. The columns formed about sixty million years ago, when a thick sheet of lava cooled slowly and cracked as it shrank.
++ basalt;
+- basalt, || Hai câu đủ nối bằng phẩy: comma splice.
+- basalt || Hai câu dính liền.
+- basalt; which || "Which most of them have" sai cấu trúc.
+E "The Giant's Causeway consists of..." và "most of them have six sides..." đều là câu đủ: chấm phẩy.
+#BOU M
+P In 1920, the Russian physicist Leon Theremin was working on a device to measure the density of gases when he noticed that it made a sound whose pitch changed as he moved his hand. He turned the device into an instrument, the ______ which is played without being touched.
++ theremin,
+- theremin || Mệnh đề "which is played..." chỉ bổ sung thông tin, cần phẩy phía trước.
+- theremin; || Sau chấm phẩy phải là câu đủ.
+- theremin. || "Which is played..." đứng riêng là câu cụt.
+E Tên nhạc cụ là phần chêm, sau đó là mệnh đề "which" không giới hạn: phẩy.
+#BOU H
+P Lobsters do not grow steadily, as people do. A lobster's shell cannot stretch, so the animal must crawl out of it from time to time and wait for a larger one to harden. During these weeks, the lobster is soft and nearly ______ hides among rocks and hardly eats.
++ helpless; it
+- helpless, it || Comma splice: hai mệnh đề độc lập nối chỉ bằng phẩy.
+- helpless it || Hai câu dính liền.
+- helpless; and || Sau "; and" thiếu chủ ngữ cho "hides", vế sau không thành câu đủ.
+E "The lobster is soft and nearly helpless" đủ câu; "it hides among rocks..." đủ câu: chấm phẩy.
+#BOU H
+P Soap makers in Aleppo, Syria, have used the same recipe for about a thousand years. Olive oil is boiled for three days with water and ashes, laurel oil is added at the ______ the green paste is poured onto the floor of the workshop, where it is cut into blocks by workers who pull a rake across it.
++ end, and
+- end, || Ba mệnh đề liệt kê cần "and" trước mệnh đề cuối; thiếu thì thành nối câu chỉ bằng phẩy.
+- end and || Các mệnh đề trước ngăn nhau bằng phẩy, mệnh đề độc lập cuối cũng cần phẩy trước "and".
+- end; and, || Phẩy sau "and" cắt liên từ khỏi mệnh đề của nó.
+E Chuỗi ba mệnh đề: "Olive oil is boiled..., laurel oil is added..., and the green paste is poured...".
+#FSS M
+P The ruins of Angkor, in Cambodia, have been studied for more than a century, but the forest hid most of the city until recently. In April of 2012, archaeologists flew over the region in a helicopter. A laser beneath it ______ the ground through gaps in the leaves, and streets and canals appeared on their screens within hours.
++ measured
+- measures || Bối cảnh tháng 4 năm 2012, các động từ khác ở quá khứ: "flew", "appeared".
+- will measure || Tương lai không hợp với việc đã xảy ra.
+- has measured || Hiện tại hoàn thành không đi với mốc "In April of 2012".
+E Động từ xung quanh là "flew" và "appeared": quá khứ, measured.
+#FSS M
+P Among the objects found in the ruins of a bakery in Pompeii ______ a round loaf of bread, blackened by the heat of the volcano but still marked with the lines along which it was to be divided. A stamp pressed into the crust names the owner of the oven.
++ was
+- were || Chủ ngữ là "a round loaf", đứng sau động từ; "objects" và "ruins" nằm trong cụm giới từ.
+- have been || Số nhiều.
+- being || Không phải động từ chính, câu bị cụt.
+E Câu đảo: "Among the objects... was a round loaf of bread". Chủ ngữ số ít: was.
+#FSS H
+P Alice Kober filled 180,000 small cards with notes on Linear B, a script that no one could read. Having no money for cards during the war, ______ She died in 1950, two years before the architect Michael Ventris, building on the patterns that she had found, showed that the language of the script was Greek.
++ she cut them from church programs and old greeting cards.
+- the cards were cut from church programs and old greeting cards. || "Having no money" gắn vào "the cards": thẻ giấy không thể thiếu tiền.
+- church programs and old greeting cards were what she cut them from. || Chủ ngữ là "church programs", không phải người thiếu tiền.
+- her cards were cut from church programs and old greeting cards. || Chủ ngữ là "her cards", vẫn không phải Kober.
+E "Having no money for cards" tả người: chủ ngữ ngay sau phẩy phải là "she".
+#TRA M
+P The pangolin is covered with hard, overlapping scales, and when it is attacked it rolls into a ball that even a lion cannot open. This defense has served it for millions of years. ______ it is useless against people, who can simply pick up the rolled animal and carry it away.
++ Unfortunately,
+- For this reason, || Vô dụng trước con người không phải hệ quả của việc phòng thủ tốt.
+- In other words, || Câu sau không diễn đạt lại câu trước mà nói điều ngược lại.
+- Similarly, || Hai câu đối lập, không giống nhau.
+E Câu trước khen, câu sau nêu điểm yếu đáng tiếc: Unfortunately.
+#TRA M
+P Ice in the soil of northern Siberia has kept the ground as hard as concrete for thousands of years, and whole towns have been built on it. As the ice melts, the ground sinks unevenly, and walls crack. ______ engineers in the city of Yakutsk now set new buildings on deep posts, with a space beneath the floor through which cold air can pass.
++ To avoid such damage,
+- Despite these efforts, || Trước đó chưa nói tới nỗ lực nào.
+- In the same way, || Việc xây trên cọc không giống việc tường nứt.
+- Until that time, || "Now" cho thấy đây là việc hiện nay, không phải trước một mốc nào.
+E Tường nứt là vấn đề; đặt nhà trên cọc là cách tránh: To avoid such damage.
+#TRA H
+P Geysers are rare because they need three things at once: water, great heat, and a narrow passage of hard rock that can hold pressure without breaking. Many places in the world have the first two, and there hot springs flow quietly to the surface. ______ the rarest requirement is the third, and when an earthquake widens a geyser's passage by even a few centimeters, the eruptions may stop for good.
++ Evidently,
+- By contrast, || Câu sau không đối lập, mà rút ra từ câu trước.
+- For instance, || Câu sau là kết luận chung, không phải ví dụ.
+- Meanwhile, || Không có hai việc xảy ra cùng lúc.
+E Nhiều nơi có hai điều kiện đầu mà vẫn không có mạch phun: rõ ràng điều kiện hiếm là thứ ba. Evidently mở đầu một kết luận suy ra.
+#SYN M
+N Tango began in the 1880s in Buenos Aires and Montevideo.
+N It grew out of African, European, and local dances.
+N Wealthy families in Buenos Aires at first considered it vulgar.
+N Around 1912, tango became fashionable in Paris.
+N Wealthy families in Buenos Aires then began to dance it.
+Q The student wants to explain what changed the attitude of wealthy families in Buenos Aires toward tango. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Wealthy families in Buenos Aires, who had considered tango vulgar, began to dance it after it became fashionable in Paris around 1912.
+- Tango, which grew out of African, European, and local dances, was at first considered vulgar by wealthy families in Buenos Aires. || Chỉ có thái độ ban đầu, chưa có sự thay đổi.
+- Around 1912, tango became fashionable in Paris, although it had begun in Buenos Aires and Montevideo in the 1880s. || Không nhắc tới các gia đình giàu có.
+- Tango began in the 1880s in Buenos Aires, where wealthy families came to dance it, and later became popular in Paris. || Đảo thứ tự: Paris trước, giới giàu có Buenos Aires sau.
+E Cần thái độ cũ, thái độ mới và nguyên nhân ở giữa: thành mốt ở Paris.
+#SYN H
+N In 1967, Jocelyn Bell Burnell was a graduate student at Cambridge.
+N She noticed a signal that repeated every 1.3 seconds in the records of a radio telescope.
+N Her supervisor, Antony Hewish, first thought that the signal was man-made.
+N She found similar signals in other parts of the sky.
+N The signals came from pulsars, a kind of star that had not been observed before.
+Q The student wants to emphasize how Bell Burnell's further work helped to rule out an early explanation. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Bell Burnell's supervisor thought at first that the signal was man-made, but she found similar signals in other parts of the sky, which pointed to a new kind of star.
+- In 1967, Bell Burnell, a graduate student at Cambridge, noticed a signal that repeated every 1.3 seconds in the records of a radio telescope. || Chỉ nêu phát hiện đầu tiên, không có lời giải thích bị loại bỏ.
+- The signal that Bell Burnell noticed in 1967 came from a pulsar, although her supervisor, Antony Hewish, first thought that it was man-made. || Có lời giải thích sai nhưng thiếu việc cô làm thêm để loại nó.
+- Bell Burnell found signals in several parts of the sky, and they came from pulsars, a kind of star that had not been observed before. || Có việc làm thêm nhưng không nhắc lời giải thích ban đầu.
+E Cần cả hai: lời giải thích ban đầu (do con người) và việc cô làm thêm (tìm thấy tín hiệu ở nơi khác) đã loại nó.

@@ -1,3 +1,4 @@
+import { dsatName } from "@/lib/class-course";
 import Link from "next/link";
 import ClassForm from "@/components/admin/ClassForm";
 import ConfirmButton from "@/components/ConfirmButton";
@@ -69,7 +70,7 @@ export default async function Classes() {
                   {c.profiles?.full_name ?? "—"} · {c.class_members?.[0]?.count ?? 0} students · join code <b className="font-mono text-ink">{c.join_code}</b>
                 </p>
                 <div className="mt-2 flex flex-wrap items-center gap-2 text-sm" data-class-course>
-                  <span className={courseOf.get(c.id) ? "badge bg-lime-100" : "badge bg-butter-100"}>{courseOf.get(c.id) ? courseOfLevel(courseOf.get(c.id)!)?.name ?? courseOf.get(c.id) : otherOf.has(c.id) ? "Other class (no course)" : "No course yet"}</span>
+                  <span className={courseOf.get(c.id) ? "badge bg-lime-100" : "badge bg-butter-100"}>{courseOf.get(c.id) ? courseOfLevel(courseOf.get(c.id)!)?.name ?? dsatName(courseOf.get(c.id)) ?? courseOf.get(c.id) : otherOf.has(c.id) ? "Other class (no course)" : "No course yet"}</span>
                   <ClassCoursePicker compact action={setClassCourse.bind(null, c.id)} course={courseOf.get(c.id) ?? null} />
                 </div>
                 {requestOf.has(c.id) && (
@@ -77,7 +78,7 @@ export default async function Classes() {
                     <input type="hidden" name="course" value={requestOf.get(c.id)} />
                     <span>
                       <b>{c.profiles?.full_name ?? "The teacher"}</b> chose{" "}
-                      <b>{courseOfLevel(requestOf.get(c.id)!)?.name ?? requestOf.get(c.id)}</b>. Confirm it so the students open the right course.
+                      <b>{courseOfLevel(requestOf.get(c.id)!)?.name ?? dsatName(requestOf.get(c.id)) ?? requestOf.get(c.id)}</b>. Confirm it so the students open the right course.
                     </span>
                     <button className="btn-soft min-h-9 py-1">Confirm</button>
                   </ActionForm>

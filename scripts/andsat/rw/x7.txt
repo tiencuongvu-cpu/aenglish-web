@@ -1,0 +1,108 @@
+#COT X
+P Economists observed that students who attend small colleges earn more, on average, than students with the same grades who attend large ones. Economist Gita Rao claims that small colleges themselves raise earnings and that the difference is not due to the kinds of students who choose them.
+Q Which finding, if true, would most strongly support Rao's claim?
++ Among students admitted to both kinds of college, those whose choice was decided by a scholarship lottery earned more if it sent them to small ones.
+- Among students admitted to both kinds of college, those who said that they strongly preferred small ones earned more than the others did. || Sở thích chính là "kiểu sinh viên": không loại được yếu tố tự chọn.
+- Among students who attended small colleges, those with the highest grades earned considerably more than those who had the lowest grades. || Chỉ so bên trong nhóm trường nhỏ.
+- Among graduates of both kinds of college, those who had attended small ones were more likely to say that their teachers had known them. || Có thể đúng nhưng không nói về thu nhập, không loại yếu tố tự chọn.
+K Đề đòi hai việc: ủng hộ "trường gây ra" VÀ loại "do kiểu người chọn". Cách duy nhất loại yếu tố người chọn là để họ KHÔNG tự chọn: bốc thăm, phân ngẫu nhiên. Quét đáp án tìm từ chỉ ngẫu nhiên.
+E Bốc thăm quyết định trường, nên hai nhóm giống nhau, chỉ khác trường.
+#COT X
+P Biologist Hugo Marsh found that songbirds in cities sing at a higher pitch than those in forests. He claims that individual birds adjust their pitch in response to traffic noise, not that high-pitched birds are simply more likely to survive in cities.
+Q Which finding, if true, would most strongly support Marsh's claim?
++ Marked birds sang at a lower pitch during weeks when a road was closed and at a higher one when it reopened.
+- Marked birds that sang at a high pitch raised more young beside a busy road than did birds that sang at a low one. || Ủng hộ giả thuyết sống sót chọn lọc.
+- Birds beside a road that had been open for fifty years sang at a higher pitch than birds beside a new road. || Có thể do chọn lọc nhiều đời: hợp với đối thủ.
+- Birds hatched in the city sang at a high pitch even after being raised in a quiet laboratory by other birds. || Cao bẩm sinh, không phải điều chỉnh: chống Marsh.
+K Cặp giả thuyết kinh điển: CÁ THỂ thay đổi hay QUẦN THỂ bị sàng lọc. Muốn chứng minh cá thể đổi thì phải theo CÙNG một con ở hai điều kiện. Tìm "marked birds" + trước/sau.
+E Cùng những con chim ấy, yên thì hót thấp, ồn thì hót cao.
+#COT X
+P The imagined novelist Vera Stahl wrote that "a good liar never invents what he can borrow." A critic argues that the narrator of Stahl's last novel follows this rule: his false account of the fire is assembled from true details that belong to other events.
+Q Which description of a passage in the novel, if accurate, would best support the critic's argument?
++ The narrator says that he smelled oranges on the night of the fire, a smell that an earlier chapter connects with a wedding he attended.
+- The narrator says that he was asleep on the night of the fire, although an earlier chapter shows that he seldom slept before dawn. || Cho thấy nói dối, nhưng không cho thấy MƯỢN chi tiết thật ở chỗ khác.
+- The narrator says that the fire began in the kitchen, and a later chapter reveals that it did in fact begin in the kitchen. || Chi tiết đúng về chính vụ cháy, không phải mượn.
+- The narrator says that he saw a stranger in the garden, a figure whom no other character in the novel remembers seeing. || Đây là bịa mới, trái với quy tắc.
+K Tách quy tắc thành danh sách: (1) chi tiết CÓ THẬT, (2) thuộc SỰ KIỆN KHÁC, (3) được đưa vào lời kể về vụ cháy. Chấm từng đáp án đủ ba ô chưa.
+E Mùi cam có thật, nhưng thuộc về đám cưới, bị ghép vào đêm cháy.
+#COT X
+P In the 1890s, few doctors tested a drug by comparing patients who took it with patients who did not. One drug of the time was praised because most of those who took it got well. A medical historian claims that it had no effect of its own and that patients improved merely because their illness usually passes within two weeks.
+Q Which finding, if true, would most seriously undermine the historian's claim?
++ Patients given the drug on the first day recovered in four days on average, while those given it on the eighth day recovered in twelve.
+- Patients given the drug on the first day recovered in fourteen days on average, and those given it on the eighth day did so as well. || Hồi phục sau 14 ngày bất kể thuốc: ủng hộ nhà sử học.
+- Patients who were given the drug reported that they felt better within a day of taking it, and most of them praised their doctors. || Cảm giác có thể do tâm lý, chưa cho thấy khỏi nhanh hơn.
+- Patients who were given the drug in the 1890s were on average younger than patients who suffered from the same illness in the 1880s. || Tuổi tác là chuyện khác.
+K Nếu thuốc vô dụng thì ngày khỏi không phụ thuộc ngày uống. Tính: uống ngày 1 khỏi ngày 4, uống ngày 8 khỏi ngày 12. Cả hai đều khỏi khoảng 4 ngày SAU KHI UỐNG, chứ không theo lịch tự khỏi.
+E Thời điểm khỏi chạy theo thời điểm uống thuốc: thuốc có tác dụng.
+#COT X
+P Philosopher Ilya Brandt holds that we blame people for outcomes and not only for intentions. In a survey, he described two drivers, equally careless, one of whom struck a pedestrian while the other, by luck, struck no one.
+Q Which pair of results, if true, would best support Brandt's view?
++ Respondents judged the two drivers equally careless but said that the first deserved a much heavier penalty.
+- Respondents judged the first driver much more careless and said that he deserved a much heavier penalty. || Họ phạt nặng vì cho là bất cẩn hơn, tức vẫn theo thái độ chứ không theo kết quả.
+- Respondents judged the two drivers equally careless and said that they deserved exactly the same penalty. || Kết quả không ảnh hưởng: bác Brandt.
+- Respondents judged neither driver careless but said that both of them ought to pay for the pedestrian's care. || Không tách được ý định và kết quả.
+K Để chứng minh kết quả TỰ NÓ ảnh hưởng, phải giữ mức bất cẩn bằng nhau trong mắt người trả lời. Đáp án B hấp dẫn vì phạt nặng hơn, nhưng lý do lại là bất cẩn hơn.
+E Bất cẩn như nhau mà phạt khác nhau: phần chênh là do kết quả.
+#COT X
+P At one site, forty kilometers from the present coast, a layer of pale sand lies between two layers of dark clay. Geologist Aiko Ferrand claims that the sand was carried there by a single great wave rather than built up slowly by wind.
+Q Which finding about the layer, if true, would most strongly support Ferrand's claim?
++ It contains shells from deep water, and its grains grow steadily finer from the bottom of the layer to the top.
+- It contains no shells of any kind, and its grains are all of nearly the same small size from bottom to top. || Hạt nhỏ đều, không vỏ sò: dấu hiệu của gió.
+- It contains shells from the beach, and it is divided by several thin bands of soil in which roots have grown. || Các lớp đất có rễ cho thấy bồi nhiều đợt, cách nhau lâu.
+- It contains grains of the same minerals as the beach, and it becomes thinner as one travels farther inland. || Gió hay sóng đều có thể cho kết quả này.
+K Mỗi giả thuyết để lại dấu gì? Sóng lớn: mang được vật nặng từ biển sâu, và nước lặng dần nên hạt to lắng trước, hạt mịn lắng sau, chỉ MỘT lần. Gió: hạt nhỏ đều, không vỏ sò nước sâu. Loại đáp án mà cả hai giả thuyết cùng giải thích được.
+E Vỏ sò nước sâu gió không mang nổi; hạt mịn dần cho thấy lắng một lần từ nước.
+#COT X
+P On puzzles in which a player must ignore misleading signals, bilingual children often do better than children who speak one language. The reason, one researcher claims, is that switching between languages trains the mind, and not that bilingual families differ from others in income or education.
+Q Which finding, if true, would most strongly support the researcher's explanation?
++ Among bilingual children from similar families, those who switched languages many times a day outperformed those who used each in a separate place.
+- Among children from families of similar income and education, bilingual children outperformed children who spoke a single language. || Loại được thu nhập nhưng chưa chỉ ra VIỆC CHUYỂN NGÔN NGỮ là nguyên nhân. Mạnh, nhưng chưa đủ.
+- Among bilingual children, those whose parents had more education outperformed those whose parents had less on nearly every puzzle. || Ủng hộ giả thuyết gia đình.
+- Among children who spoke a single language, those who began to study a second one soon scored higher on tests of vocabulary. || Đo từ vựng, không phải chú ý.
+K Có hai đáp án tốt, chọn cái TỐT NHẤT. Luận điểm gồm: (1) không do gia đình, (2) do việc CHUYỂN qua lại. B chỉ đạt (1). Đáp án đúng đạt cả hai: gia đình giống nhau và mức chuyển khác nhau.
+E Cùng song ngữ, cùng hoàn cảnh, chỉ khác tần suất chuyển: đúng cơ chế được nêu.
+#COT X
+P The imagined poet Owen Marrick is often described as a poet of nature. Critic Suda Phan argues that nature in Marrick's work is chiefly a means of avoiding a subject that the speaker cannot bring himself to name.
+Q Which quotation from Marrick's poetry most effectively illustrates Phan's argument?
++ "You asked about your brother. Look, the swifts / are back; they nest beneath the eaves; there's one."
+- "The swifts are back. I counted seventeen / above the barn before the light was gone." || Chỉ có thiên nhiên, không thấy đang né gì.
+- "Your brother loved the swifts. He knew their call / and stood out here each May until they came." || Nói thẳng về người anh, không né.
+- "I cannot speak of him. The words won't come, / and nothing in the garden helps me try." || Thú nhận không nói được, và thiên nhiên không được dùng để né.
+K Cần thấy HÀNH ĐỘNG né: có câu hỏi hoặc đề tài khó, rồi người nói quay sang thiên nhiên. Tìm chỗ rẽ đột ngột. "Look" là chỗ rẽ.
+E Bị hỏi về người anh, người nói lập tức chỉ chim én.
+#COT X
+P Sociologist Brigid Nolan found that towns with more bookstores have lower crime. She argues that the bookstores themselves do not reduce crime; rather, both reflect the presence of long-settled residents. In her view, a town that hopes to become safer would gain nothing by paying for a bookstore to open on its main street.
+Q Which finding, if true, would most strongly support Nolan's argument?
++ Among towns with equally long-settled residents, those with many bookstores had as much crime as those with few.
+- Among towns with many bookstores, those that had the longest-settled residents had less crime than the others did. || Cho thấy cư dân lâu năm có liên quan, nhưng chưa cho thấy hiệu sách không có tác dụng.
+- Among towns with few long-settled residents, those in which a bookstore opened soon had less crime than before. || Hiệu sách có tác dụng: bác Nolan.
+- Among all of the towns, those with many bookstores were also the most likely to have libraries and theaters. || Thêm yếu tố khác, không kiểm tra luận điểm.
+K Muốn chứng minh "X không gây ra Y, Z mới là gốc", hãy giữ Z cố định rồi xem X còn liên quan tới Y không. Nếu hết liên quan là đúng.
+E Khi mức định cư lâu năm bằng nhau, hiệu sách nhiều hay ít không đổi mức tội phạm.
+#COT X
+P Some materials behave like a block of wood wrapped in metal foil: they carry electric current on the outside but not within. Physicist Laure Adan claims that a certain crystal conducts electricity along its surface only and that its interior carries no current.
+Q Which experimental result, if true, would most directly support Adan's claim?
++ Samples of the same width and length carried the same current, whether they were thick or thin.
+- Samples that were thicker carried more current, in exact proportion to the difference in thickness. || Dòng tăng theo độ dày: bên trong có dẫn điện.
+- Samples whose surface had been polished were easier to connect to the instruments than rough ones. || Dễ nối dây không nói dòng chạy ở đâu.
+- Samples carried less current when they were warm than when they had been cooled to a low temperature. || Đúng với nhiều vật dẫn, không phân biệt bề mặt và bên trong.
+K Đổi giả thuyết thành dự đoán: nếu chỉ bề mặt dẫn thì thêm RUỘT có làm dòng tăng không? Không. Vậy tìm kết quả độ dày không ảnh hưởng.
+E Dày hay mỏng, dòng như nhau: phần ruột không góp gì.
+#COT X
+P A well-known painting shows a dining room in which a family sits at a table while a servant stands in the doorway behind them. An art historian claims that the figure of the servant was added after the rest of the painting had been finished, at the request of a buyer.
+Q Which finding, if true, would most directly support both parts of the historian's claim?
++ Paint of the servant's figure lies over varnish, and a buyer's letter asks that the room be made "less empty."
+- Paint of the servant's figure lies over varnish, and the figure closely resembles one in the painter's earlier work. || Đúng phần thêm sau, thiếu phần người mua yêu cầu.
+- A buyer's letter asks that the room be made "less empty," and the servant appears in the painter's first sketch. || Có yêu cầu, nhưng người hầu có từ phác thảo đầu: bác phần thêm sau.
+- A buyer's letter praises the servant's figure, and the painter was paid more for this work than for any other. || Khen không phải yêu cầu; không cho thấy thêm sau.
+K "Both parts": lập bảng hai cột, THÊM SAU và DO NGƯỜI MUA. Mỗi đáp án sai chỉ đạt một cột hoặc phá cột kia. Sơn nằm trên lớp véc-ni nghĩa là vẽ sau khi tranh đã hoàn thiện.
+E Sơn trên véc-ni (thêm sau khi xong) và thư đòi bớt trống (yêu cầu của người mua).
+#COT X
+P Ecologists disagree about why a frog species vanished from a chain of mountain lakes. One group blames a fungus that arrived with hikers; another blames trout that were released into the lakes for fishing. Both the fungus and the trout reached the region in the 1970s, and by 1990 the frogs were gone from all but a few of the lakes.
+Q Which finding, if true, would most strongly favor the fungus over the trout as the explanation?
++ The frogs vanished first from lakes beside popular trails, including several lakes that never held any trout.
+- The frogs vanished first from lakes beside popular trails, which were also the first lakes to be given trout. || Hai nguyên nhân cùng có mặt: không phân biệt được.
+- The frogs survived in several remote lakes that hikers seldom visit and that have never held any trout. || Không có cả hai yếu tố: vẫn không phân biệt được.
+- The frogs vanished from every lake that held trout, including several that lie far from any of the trails. || Có cá, không có người: ủng hộ cá hồi.
+K Kẻ bảng 2x2: người leo núi (có/không) và cá hồi (có/không). Chỉ những ô có MỘT yếu tố mới phân xử được. Ô "có người, không có cá" mà ếch chết thì nấm thắng.
+E Hồ có người đi, không có cá, ếch vẫn biến mất.

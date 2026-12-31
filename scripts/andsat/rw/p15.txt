@@ -1,0 +1,437 @@
+#SYN E
+N The axolotl is a salamander found in lakes near Mexico City.
+N It can regrow a lost leg in a few weeks.
+N It can also regrow parts of its heart and brain.
+N Scientists study it to learn how healing works.
+N It spends its whole life in water.
+Q The student wants to describe what makes the axolotl unusual. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The axolotl can regrow a lost leg and even parts of its heart and brain.
+- The axolotl is a salamander, and it is found in lakes near Mexico City. || Nơi sống không phải điều khác thường.
+- Scientists study the axolotl because they want to know how healing works. || Nói việc của nhà khoa học, không nêu khả năng lạ.
+- There are lakes near Mexico City in which salamanders have been found. || Không nói gì về điều đặc biệt.
+E Mục tiêu "unusual": khả năng mọc lại chân, tim, não.
+#SYN E
+N The Danyang–Kunshan Grand Bridge is in China.
+N It carries high-speed trains.
+N It is about 165 kilometers long.
+N It opened in 2011.
+N It is part of the railway between Beijing and Shanghai.
+N Much of it crosses rice fields, lakes, and canals.
+Q The student wants to emphasize the length of the bridge. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Stretching about 165 kilometers, China's Danyang–Kunshan Grand Bridge carries high-speed trains.
+- Opened in 2011, China's Danyang–Kunshan Grand Bridge was designed to carry high-speed trains. || Không có con số chiều dài.
+- The Danyang–Kunshan Grand Bridge, which opened in 2011, is one of the bridges found in China. || Không nhắc chiều dài.
+- High-speed trains have been able to cross the Danyang–Kunshan Grand Bridge since it opened in 2011. || Nhấn vào tàu và năm mở.
+E "Length" cần con số 165 km, đặt ngay đầu câu.
+#SYN E
+N Mary Anning was born in Lyme Regis, England, in 1799.
+N She collected fossils from the cliffs near her home.
+N In 1823 she found the first complete skeleton of a plesiosaur.
+N Her brother Joseph also collected fossils.
+N She sold many of the fossils to visitors and scientists.
+Q The student wants to introduce Mary Anning's 1823 discovery to someone who has never heard of her. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In 1823, English fossil collector Mary Anning found the first complete skeleton of a plesiosaur.
+- In 1823, Mary Anning made her discovery in the cliffs that were near her home in Lyme Regis. || Không nói phát hiện ra cái gì, cũng không giới thiệu bà là ai.
+- Mary Anning and her brother Joseph, who were both from Lyme Regis, collected fossils. || Không nhắc phát hiện năm 1823.
+- Mary Anning was born in 1799, twenty-four years before the discovery that she made in 1823. || Phép tính tuổi không giới thiệu được phát hiện.
+E Người đọc chưa biết bà: cần "English fossil collector" + phát hiện cụ thể.
+#SYN E
+N Green tea and black tea come from the same plant.
+N Leaves for green tea are heated soon after they are picked.
+N Leaves for black tea are left to react with the air for hours.
+N Both kinds of tea contain caffeine.
+N Both were first grown in Asia.
+Q The student wants to explain a difference between the two teas. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Leaves for green tea are heated soon after picking, but those for black tea are first left in the air for hours.
+- Leaves for both green tea and black tea come from the same plant, and both kinds of tea contain caffeine. || Đây là hai điểm giống.
+- Leaves for black tea are left for hours so that they can react with the air, and black tea contains caffeine. || Chỉ nói về trà đen.
+- Leaves that are used to make tea must be picked, and what happens to them afterward can take many hours. || Chung chung, không phân biệt hai loại.
+E "Difference": cách xử lý lá khác nhau, có từ but.
+#SYN E
+N Emperor penguins breed during the Antarctic winter.
+N The female lays one egg and returns to the sea to feed.
+N The male holds the egg on his feet for about two months.
+N He does not eat during this time.
+N Males stand close together to stay warm.
+Q The student wants to describe the role of the male in caring for the egg. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The male holds the egg on his feet for about two months, during which he does not eat.
+- The female lays a single egg and then goes back to the sea in order to find food. || Vai trò của con cái.
+- Emperor penguins lay their eggs in the winter, although Antarctica is very cold then. || Không nói về con đực.
+- The male does not eat for about two months, while the female returns to the sea to feed. || Có con đực nhưng bỏ mất việc giữ trứng.
+E Vai trò chăm trứng = giữ trứng trên chân hai tháng, nhịn ăn.
+#SYN E
+N Louis Braille was born in France in 1809.
+N He lost his sight in an accident at the age of three.
+N At fifteen he created a system of raised dots for reading.
+N Each letter is small enough to be felt with one fingertip.
+N Earlier books for the blind used large raised letters.
+Q The student wants to explain an advantage of Braille's system. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Each letter in Braille's system is small enough to be felt with one fingertip.
+- Louis Braille was only fifteen when he created a system of raised dots. || Tuổi của ông không phải ưu điểm của hệ thống.
+- Books for the blind existed before Louis Braille created his system. || Nói về sách trước đó, không nêu ưu điểm.
+- Louis Braille, who was born in 1809, lost his sight in an accident. || Tiểu sử, không nói về hệ thống.
+E Ưu điểm nằm trong chính hệ thống: chữ nhỏ, chạm một đầu ngón tay là đọc được.
+#SYN E
+N Basketball was invented by James Naismith in 1891.
+N He needed an indoor game for his students in winter.
+N The first baskets were used for carrying peaches.
+N Someone had to climb a ladder to get the ball out.
+N He taught at a school in Springfield, Massachusetts.
+Q The student wants to explain why basketball was invented. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ James Naismith invented basketball in 1891 because his students needed an indoor game for winter.
+- James Naismith invented basketball in 1891, and the first baskets were ones used to carry peaches. || Không có lý do.
+- In the first games of basketball, someone had to climb a ladder in order to get the ball out. || Chi tiết vui, không phải lý do ra đời.
+- In 1891, the baskets that were used for the new game had been made for carrying peaches. || Nói về rổ.
+E "Why": cần trò chơi trong nhà cho mùa đông.
+#SYN E
+N Ferns do not produce seeds or flowers.
+N They reproduce by means of tiny spores.
+N Spores are carried by the wind.
+N Ferns existed before the first flowering plants.
+N Many ferns grow in damp, shady places.
+N There are more than 10,000 species of ferns.
+Q The student wants to explain how ferns reproduce. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Ferns reproduce by means of tiny spores that are carried by the wind.
+- Ferns, which have no flowers, existed before the first flowering plants. || Nói về lịch sử.
+- Ferns differ from many other plants in that they have no flowers. || Nói điều không có, chưa nói sinh sản thế nào.
+- Ferns existed long ago, and they did not produce any seeds then. || Không giải thích cách sinh sản.
+E "How": bằng bào tử, nhờ gió mang đi.
+#SYN M
+N Maya Lin designed the Vietnam Veterans Memorial in Washington, D.C.
+N She won a national competition with 1,421 entries.
+N She was a twenty-one-year-old student at the time.
+N The memorial is a black granite wall bearing the names of the dead.
+N Entries were judged without the designers' names.
+Q The student wants to emphasize how surprising Lin's victory was. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Lin was only a twenty-one-year-old student when her design was chosen over 1,420 others.
+- Lin designed a black granite wall that bears the names of the dead, and it stands in Washington, D.C. || Tả công trình, không nói sự bất ngờ.
+- Lin entered a national competition in which the entries were judged without the designers' names. || Luật thi, chưa cho thấy bất ngờ.
+- Lin's design was one of 1,421 entries in a national competition to create a memorial for veterans. || Có số bài thi nhưng không nói cô còn là sinh viên và đã thắng.
+E Bất ngờ = tuổi trẻ, còn là sinh viên, thắng hơn một nghìn bài khác.
+#SYN M
+N Researchers wanted to know whether bumblebees can solve a problem by watching others.
+N They trained some bees to pull a string to reach a flower with sugar water.
+N Other bees watched the trained bees through a clear wall.
+N Of the bees that had watched, 60% pulled the string on their own.
+N Of the bees that had not watched, almost none did.
+Q The student wants to present the study's main finding. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Bumblebees can learn by watching: 60% of those that had observed trained bees pulled the string, while almost none of the others did.
+- Bumblebees were trained to pull a string so that they could reach a flower holding sugar water, while others watched them from behind a wall. || Đây là phương pháp.
+- Researchers wanted to know whether bumblebees are able to solve a problem by watching other bees solve it, so they designed a study. || Đây là câu hỏi nghiên cứu.
+- Researchers found that some bumblebees pulled a string to reach a flower and that others did not, even though sugar water was offered. || Bỏ mất yếu tố quyết định là có được xem hay không.
+E Finding = kết quả so sánh hai nhóm và ý nghĩa: ong học bằng cách quan sát.
+#SYN M
+N Beatrix Potter is famous for The Tale of Peter Rabbit (1902).
+N She was also a skilled observer of fungi.
+N She made more than 300 detailed paintings of them.
+N In 1897 a paper of hers was presented to the Linnean Society of London.
+N Women were not allowed to attend the society's meetings then.
+Q The student wants to introduce Potter's scientific work to readers who know her only as a children's author. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Best known for The Tale of Peter Rabbit, Beatrix Potter also studied fungi, painting them in detail and writing a paper on them.
+- Beatrix Potter was a skilled observer who made more than 300 paintings, and she published The Tale of Peter Rabbit in 1902. || Không nói vẽ nấm, nên người đọc tưởng tranh minh họa truyện.
+- In 1897, five years before The Tale of Peter Rabbit, women were not allowed to attend meetings of the Linnean Society of London. || Nói về hội, không nói công việc của bà.
+- The Tale of Peter Rabbit, published in 1902, is the most famous of the works for which Beatrix Potter is remembered by readers. || Chỉ nhắc điều người đọc đã biết.
+E Bắt đầu từ điều quen (Peter Rabbit), dẫn sang điều mới (nghiên cứu nấm).
+#SYN M
+N Saffron comes from the crocus flower.
+N Each flower has only three red threads.
+N The threads must be picked by hand.
+N About 150,000 flowers are needed for one kilogram of saffron.
+N Saffron has been used in cooking for thousands of years.
+Q The student wants to explain why saffron is expensive. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ One kilogram of saffron requires threads picked by hand from about 150,000 flowers.
+- Saffron, which comes from the crocus, has been used in cooking for thousands of years. || Lịch sử không giải thích giá.
+- The crocus flower has three red threads, and it is from these that saffron is made. || Chưa cho thấy tốn công và số lượng.
+- Saffron comes from a flower and must be picked before it can be used in cooking. || Quá chung, món nào cũng phải hái.
+E Đắt vì tốn công (hái tay) và cần rất nhiều hoa (150,000).
+#SYN M
+N Venus and Earth are nearly the same size.
+N Both are rocky planets.
+N Earth's average surface temperature is about 15°C.
+N Venus's average surface temperature is about 465°C.
+N Venus's atmosphere is mostly carbon dioxide, which traps heat.
+N Venus is the second planet from the Sun, and Earth is the third.
+Q The student wants to emphasize a similarity between the two planets. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Venus and Earth are both rocky planets, and they are nearly the same size.
+- Venus is far hotter than Earth because its atmosphere traps a great deal of heat. || Đây là khác biệt.
+- Venus and Earth both have average surface temperatures that scientists have measured. || Giống nhau vô nghĩa, không phải đặc điểm hành tinh.
+- Venus, a rocky planet, has an atmosphere that is made mostly of carbon dioxide. || Chỉ nói về sao Kim.
+E Similarity: cùng là hành tinh đá, cùng cỡ.
+#SYN M
+N Zora Neale Hurston was a novelist and an anthropologist.
+N She studied anthropology with Franz Boas at Barnard College.
+N In the 1930s she collected folktales in Florida, where she grew up.
+N She published many of them in Mules and Men (1935).
+N Her novel Their Eyes Were Watching God appeared in 1937.
+Q The student wants to describe how Hurston's training in anthropology shaped one of her books. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Trained as an anthropologist, Hurston gathered folktales in Florida and published them in Mules and Men.
+- Hurston, who grew up in Florida, published the novel Their Eyes Were Watching God in the year 1937. || Không liên hệ với nhân học.
+- Hurston studied anthropology with Franz Boas at Barnard College before the 1930s, when she was in Florida. || Có đào tạo nhưng không có cuốn sách nào.
+- Hurston published two books in the 1930s, Mules and Men and Their Eyes Were Watching God, two years apart. || Liệt kê sách, không nói ảnh hưởng.
+E Cần cả hai đầu: đào tạo nhân học, và cuốn sách sinh ra từ việc sưu tầm.
+#SYN M
+N The Great Green Wall is a project to restore land across Africa.
+N It began in 2007 with a plan to plant a line of trees 8,000 kilometers long.
+N Many of the first trees died because no one cared for them.
+N Later efforts have helped farmers protect trees that sprout naturally on their own land.
+N In Niger, this approach has brought back about 200 million trees.
+Q The student wants to describe a change in the project's approach. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ After many newly planted trees died, the project turned to helping farmers protect trees that sprout naturally.
+- The project began in 2007 with a plan to plant a line of trees that would be 8,000 kilometers long. || Chỉ có cách làm ban đầu.
+- About 200 million trees have come back in Niger, one of the countries that are taking part in the project. || Kết quả, không nói thay đổi gì.
+- Many of the trees that were planted across Africa in the first years of the project died because of poor care. || Chỉ có thất bại, chưa có cách mới.
+E Change = trước (trồng mới, chết nhiều) và sau (bảo vệ cây tự mọc).
+#SYN M
+N In a 2019 study, people sat in a park for 20 minutes three times a week.
+N Their levels of the stress hormone cortisol were measured.
+N Cortisol fell most quickly when visits lasted 20 to 30 minutes.
+N Longer visits continued to lower cortisol, but more slowly.
+N The people were not allowed to use their phones.
+Q The student wants to make a recommendation to busy people based on the study. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ To lower stress efficiently, try spending 20 to 30 minutes in a park without your phone.
+- To lower stress, spend as many hours as possible in a park, since longer visits have more effect. || Người bận không làm được, và hiệu quả chậm dần sau 30 phút.
+- In a 2019 study, people who sat in a park for 20 minutes had their levels of cortisol measured. || Tả nghiên cứu, không khuyên gì.
+- Researchers should measure cortisol in people who sit in parks for longer than 30 minutes at a time. || Khuyên nhà nghiên cứu, không phải người bận.
+E Đối tượng là người bận: khoảng thời gian hiệu quả nhất, 20–30 phút.
+#SYN M
+N Origami is the art of folding paper.
+N Physicist Robert Lang left his job to work on origami full-time.
+N He uses mathematics to design complex models.
+N He helped to design a telescope lens that folds to fit inside a rocket.
+N The lens opens to its full size in space.
+Q The student wants to provide an example of a practical use of origami. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Origami helped Robert Lang to design a telescope lens that folds up to fit inside a rocket.
+- Robert Lang, a physicist, gave up his job so that he could work on origami full-time. || Chuyện đời, không phải ứng dụng.
+- Origami, the art of folding paper, can involve mathematics when the models are complex. || Toán phục vụ origami, không phải ngược lại.
+- Robert Lang uses mathematics in order to design origami models that are quite complex. || Mẫu gấp không phải công dụng thực tế.
+E Practical use: thấu kính kính viễn vọng gấp gọn trong tên lửa.
+#SYN M
+N The baobab tree stores water in its thick trunk.
+N The saguaro cactus stores water in its stem.
+N Both plants live in places with long dry seasons.
+N The baobab drops its leaves in the dry season.
+N The saguaro has spines instead of leaves.
+Q The student wants to contrast how the two plants' leaves differ. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The baobab has leaves that it drops in the dry season, whereas the saguaro has spines instead.
+- The baobab stores water in its trunk, whereas the saguaro, a cactus, stores water in its stem. || So chỗ chứa nước, không so lá.
+- The baobab and the saguaro both live in places in which there are long seasons without rain. || Điểm giống nhau.
+- The baobab drops its leaves in the dry season, when it uses the water stored in its trunk. || Chỉ một cây.
+E Đọc đúng chữ "leaves": rụng lá so với gai thay lá.
+#SYN M
+N Jazz pianist Mary Lou Williams was born in 1910.
+N She wrote music for bandleaders such as Duke Ellington.
+N In the 1940s she gave advice to younger musicians at her apartment in Harlem.
+N Thelonious Monk and Dizzy Gillespie were among them.
+N She later taught at Duke University.
+Q The student wants to emphasize Williams's influence on other musicians. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Williams advised younger musicians, among them Thelonious Monk and Dizzy Gillespie, at her Harlem apartment.
+- Williams, a jazz pianist who was born in 1910, was living in an apartment in Harlem during the 1940s. || Tiểu sử, không có ảnh hưởng.
+- Williams was a jazz pianist, and she lived in Harlem before she became a teacher at Duke University. || Không nêu bà ảnh hưởng tới ai.
+- Williams was born in 1910, which makes her older than both Thelonious Monk and Dizzy Gillespie were. || Tuổi tác không phải ảnh hưởng.
+E Ảnh hưởng = khuyên dạy những tên tuổi lớn về sau.
+#SYN M
+N Hot-air balloons rise because hot air is less dense than cool air.
+N The first flight with people took place in Paris in 1783.
+N The balloon was made by the Montgolfier brothers.
+N They believed that smoke made it rise.
+N The flight lasted about 25 minutes.
+Q The student wants to point out a mistaken idea held by the balloon's makers. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The Montgolfier brothers thought that smoke lifted their balloon, but it was hot air that did so.
+- The Montgolfier brothers made the balloon that carried people over Paris for 25 minutes in 1783. || Không nêu sai lầm nào.
+- Hot-air balloons are able to rise because the air inside them is less dense than cool air is. || Chỉ có sự thật, thiếu quan niệm sai.
+- The Montgolfier brothers believed that smoke would rise, and their first flight took place in Paris. || Khói bay lên thì đúng; sai ở chỗ cho rằng khói NÂNG bóng.
+E Cần quan niệm sai (khói) và sự thật (không khí nóng nhẹ hơn).
+#SYN M
+N Kelp is a kind of large seaweed.
+N Kelp farms need no fresh water and no fertilizer.
+N Kelp absorbs carbon dioxide as it grows.
+N It can grow up to 60 centimeters in a day.
+N It is used in food, cosmetics, and animal feed.
+Q The student wants to argue that kelp farming is good for the environment. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Kelp farms absorb carbon dioxide and require neither fresh water nor fertilizer.
+- Kelp farms can supply food, cosmetics, and feed for a great many animals. || Lợi ích kinh tế, không phải môi trường.
+- Kelp, a kind of large seaweed, can grow up to 60 centimeters in one day. || Mọc nhanh chưa nói lợi cho môi trường.
+- Kelp farms produce a seaweed that has a surprising number of different uses. || Nói công dụng.
+E Hai lý do môi trường: hút CO₂, không tốn nước ngọt và phân bón.
+#SYN M
+N The Silk Road was a network of trade routes, not one road.
+N It linked China with the Mediterranean.
+N Merchants carried silk, spices, and glass.
+N Few merchants traveled the whole distance.
+N Goods passed from one trader to another along the way.
+Q The student wants to correct the idea that merchants usually carried silk all the way from China to the Mediterranean. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Few merchants made the whole journey; goods instead passed from one trader to another.
+- The Silk Road was in fact a network of routes, and not a single road as its name suggests. || Sửa một hiểu lầm khác.
+- The Silk Road linked China with the Mediterranean, and silk was traded along the routes. || Củng cố hiểu lầm.
+- Merchants on the Silk Road carried not only silk but also other goods, such as glass. || Sửa hiểu lầm về hàng hóa.
+E Hiểu lầm nằm ở "all the way": hàng được chuyền tay.
+#SYN M
+N Alma Thomas was an American painter.
+N She taught art in a Washington, D.C., school for 35 years.
+N She began to paint full-time after she retired, at age 68.
+N In 1972 the Whitney Museum gave her a solo exhibition.
+N She was the first African American woman to receive one there.
+Q The student wants to emphasize that Thomas's success came late in life. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Thomas, who began to paint full-time only at 68, went on to have a solo exhibition at the Whitney.
+- Thomas, an American painter, was also a teacher of art for 35 years at a school in Washington, D.C. || Không có thành công.
+- Thomas was the first African American woman to have a solo exhibition at the Whitney Museum. || Thành công lịch sử, nhưng không nói muộn.
+- Thomas had a solo exhibition in 1972, many years after she had first begun to teach art in a school. || Không cho biết tuổi hay việc bắt đầu muộn.
+E "Late in life": tuổi 68 + triển lãm riêng.
+#SYN M
+N Some hospitals now play recordings of birdsong in waiting rooms.
+N In one study, patients in rooms with birdsong rated their stress at 3.1 out of 10.
+N Patients in rooms with no sound rated theirs at 5.4.
+N Patients in rooms with traffic noise rated theirs at 6.8.
+N The study included 240 patients.
+Q The student wants to compare the effect of birdsong with that of silence. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Patients who heard birdsong rated their stress at 3.1, but those who heard no sound rated theirs at 5.4.
+- Patients who heard birdsong rated their stress at 3.1, but those who heard traffic rated theirs at 6.8. || So với tiếng xe, không phải im lặng.
+- Patients who heard no sound rated their stress at 5.4, but those who heard traffic rated theirs at 6.8. || Không có tiếng chim.
+- Patients rated their stress lower when they heard birdsong, which some hospitals now play for them. || Không nói lower so với gì.
+E Đúng hai nhóm được yêu cầu: tiếng chim (3.1) và im lặng (5.4).
+#SYN H
+N Physicist Donna Strickland shared the Nobel Prize in Physics in 2018.
+N Her prize-winning work, on powerful laser pulses, was part of her doctoral research.
+N She described it in a paper published in 1985.
+N The method is now used in laser eye surgery.
+N She was the third woman to win the physics prize; the first was Marie Curie, in 1903.
+Q The student wants to emphasize the length of time between Strickland's work and its recognition by the Nobel committee. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Strickland received the Nobel Prize in 2018 for work that she had described in a paper 33 years earlier.
+- Strickland, whose work was recognized in 2018, was only the third woman to win since Curie did in 1903. || Khoảng thời gian khác: giữa các nhà khoa học nữ.
+- Strickland carried out her prize-winning work on powerful laser pulses as part of her doctoral research. || Không có mốc nào.
+- Strickland's method, which she described in 1985, is now used by surgeons in operations on the eye. || Từ công trình tới ứng dụng, không tới giải thưởng.
+E 1985 tới 2018 là 33 năm. Bẫy B cũng có hai năm nhưng đo khoảng khác.
+#SYN H
+N Historians have long debated why the Maya left many of their cities in the ninth century.
+N Paleoclimatologist David Hodell studied mud from the bottom of a lake.
+N Layers of gypsum in the mud form when water evaporates in dry periods.
+N The thickest gypsum layers date to between 800 and 1000.
+N Some cities far from the lake were not abandoned in this period.
+Q The student wants to use Hodell's evidence to support a possible explanation for the departures while acknowledging a limitation. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Gypsum in lake mud suggests that drought drove people from Maya cities, though some distant cities were not abandoned.
+- Gypsum in lake mud shows that the driest period fell between 800 and 1000, when many Maya cities were abandoned. || Có giải thích, thiếu hạn chế.
+- Historians have debated why the Maya left their cities, and some cities far from the lake were not abandoned at all. || Có hạn chế, thiếu bằng chứng của Hodell.
+- Hodell studied mud from the bottom of a lake, although gypsum forms in mud only when the water evaporates. || "Although" ở đây không phải hạn chế thật.
+E Hai yêu cầu: giải thích có bằng chứng (thạch cao, hạn hán) + hạn chế (vài thành phố không bị bỏ).
+#SYN H
+N Novelist Italo Calvino published Invisible Cities in 1972.
+N In it, Marco Polo describes 55 cities to the emperor Kublai Khan.
+N The cities are grouped under 11 themes, such as memory and desire.
+N Near the end, Polo suggests that all of the cities are versions of Venice.
+N Architects often cite the book as an inspiration.
+Q The student wants to describe the book's structure to an audience unfamiliar with it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Italo Calvino's Invisible Cities consists of Marco Polo's descriptions of 55 cities, grouped under 11 themes.
+- Italo Calvino's Invisible Cities, which was published in 1972, is often cited by architects as an inspiration. || Nói ảnh hưởng, không nói cấu trúc.
+- Near the end of Invisible Cities, Polo suggests that the cities he has described are all versions of Venice. || Nội dung, lại lộ ý cuối.
+- The 11 themes, which include memory and desire, are used to group the 55 cities that Polo has described. || Đúng cấu trúc nhưng người chưa biết sách sẽ không hiểu đang nói về cuốn nào.
+E Structure (55 thành phố, 11 chủ đề) + người chưa biết (tên sách, tác giả).
+#SYN H
+N Two teams studied how sea stars respond to warmer water.
+N Team A kept sea stars in tanks for two weeks and found that they ate more mussels in warmer water.
+N Team B watched sea stars on a rocky shore for five years.
+N Team B found that they ate fewer mussels in warm years, because many had died.
+N Both teams studied the same species.
+Q The student wants to explain why the teams' results differed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Team A measured feeding over only two weeks, whereas Team B's five years included the deaths that warm water caused.
+- Team A found that sea stars ate more mussels in warmer water, whereas Team B found that they ate fewer in warm years. || Nêu khác biệt, không giải thích.
+- Team A and Team B both studied the same species of sea star, and both of them recorded how many mussels it ate. || Điểm giống, càng làm khác biệt khó hiểu.
+- Team A kept its sea stars in tanks, whereas Team B, whose study was longer, watched sea stars on a rocky shore. || Khác cách làm nhưng chưa nối tới vì sao kết quả khác.
+E "Why": thời gian ngắn chưa kịp thấy sao biển chết; năm năm thì thấy.
+#SYN H
+N The word "nice" comes from the Latin nescius, meaning "ignorant."
+N In the 1300s, it meant "foolish" in English.
+N By the 1500s, it could mean "precise" or "careful."
+N By the late 1700s, it commonly meant "pleasant."
+N Linguists call a shift toward a more positive meaning "amelioration."
+Q The student wants to use the word "nice" to illustrate the concept of amelioration. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In a case of amelioration, or a shift toward a more positive meaning, "nice" went from meaning "foolish" to meaning "pleasant."
+- Linguists, who study how the meanings of words change over the centuries, call a shift toward a more positive meaning "amelioration." || Có khái niệm, không có ví dụ nice.
+- The word "nice," which comes from a Latin word meaning "ignorant," has had several different meanings in English since the 1300s. || Không nhắc khái niệm, không rõ chiều tốt lên.
+- In the 1500s, the word "nice" could mean either "precise" or "careful," which shows that a word may have more than one meaning. || Minh họa đa nghĩa, không phải amelioration.
+E Phải có khái niệm + định nghĩa + chiều từ xấu (foolish) tới tốt (pleasant).
+#SYN H
+N Sociologist W. E. B. Du Bois prepared about 60 hand-drawn charts for the Paris Exposition of 1900.
+N The charts showed the progress of Black Americans since the end of slavery.
+N They used bold colors and unusual shapes, such as spirals.
+N Designers today note their resemblance to modern art of the 1920s.
+N The charts are kept in the Library of Congress.
+Q The student wants to emphasize that the charts' design was ahead of its time. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ With bold colors and spirals, the charts that Du Bois prepared in 1900 resemble modern art made two decades later.
+- With bold colors and spirals, the charts that Du Bois prepared for the Paris Exposition showed how Black Americans had progressed. || Có thiết kế và nội dung, thiếu so sánh thời gian.
+- The charts, which designers today still admire, were drawn by hand in 1900 and are now kept in the Library of Congress. || Không nói đi trước thời đại.
+- The charts showed the progress that Black Americans had made in the decades between the end of slavery and the year 1900. || Nói về nội dung.
+E "Ahead of its time": làm năm 1900 mà giống nghệ thuật thập niên 1920.
+#SYN H
+N Fog catchers are nets that collect drops of water from fog.
+N A net of 40 square meters in Chile collects about 200 liters on a foggy day.
+N The nets need no electricity.
+N They must be repaired often, since wind tears them.
+N In one Moroccan village, women once spent three hours a day fetching water.
+N Since nets were installed there, water has come by pipe.
+Q The student wants to argue that fog catchers can improve daily life. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In a Moroccan village where women once spent three hours a day fetching water, fog catchers now supply it by pipe.
+- In Chile, a fog catcher that covers 40 square meters can collect about 200 liters of water on a day when there is fog. || Số liệu kỹ thuật, chưa nói đời sống ai thay đổi.
+- Fog catchers, which are nets that collect drops of water from the fog, are able to work without any electricity. || Cách hoạt động.
+- Fog catchers must be repaired often because the wind tears them, but villages in several countries have installed them. || Nêu cả nhược điểm, không có lợi ích.
+E Trước: ba giờ mỗi ngày. Sau: nước theo ống. Thay đổi trong đời sống.
+#SYN H
+N Rosalind Franklin took an X-ray image of DNA, known as Photo 51, in 1952.
+N James Watson saw the image without her knowledge in 1953.
+N He and Francis Crick published their model of DNA that year.
+N Their paper mentions Franklin only briefly.
+N Franklin died in 1958; Watson, Crick, and Maurice Wilkins won the Nobel Prize in 1962.
+Q The student wants to suggest that Franklin did not receive full credit for her contribution. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Watson saw Franklin's image of DNA without her knowledge, yet the paper presenting his model barely mentions her.
+- Watson and Crick published their model of DNA in 1953, the year after Franklin had taken the image known as Photo 51. || Trình tự thời gian, chưa nói thiếu ghi nhận.
+- Franklin died in 1958, four years before Watson, Crick, and Wilkins were awarded the Nobel Prize for their work on DNA. || Gợi lý do không được giải, nhưng không nói đóng góp của bà bị lờ đi.
+- Franklin took the X-ray image of DNA that is known as Photo 51, which is among the most famous images in science. || Đề cao bà, không nói thiếu ghi nhận; ý "most famous" không có trong ghi chú.
+E Đóng góp (tấm ảnh) + không được ghi nhận xứng đáng (không biết, chỉ nhắc qua).
+#SYN H
+N Coral bleaching happens when heat causes corals to lose the algae that feed them.
+N In 2016, bleaching killed about 30% of the shallow corals on the Great Barrier Reef.
+N Some corals in the Red Sea survive temperatures that kill corals elsewhere.
+N Scientists think that their ancestors passed through very hot water at the sea's entrance.
+N Only corals able to stand the heat got through.
+Q The student wants to present a hypothesis about why Red Sea corals tolerate heat. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Red Sea corals may tolerate heat because only ancestors that could stand very hot water made it into the sea.
+- Red Sea corals survive temperatures that kill corals elsewhere, such as those on the Great Barrier Reef in 2016. || Nêu hiện tượng, không có giả thuyết.
+- Corals that lose the algae that feed them because of heat may die, as many did on the Great Barrier Reef in 2016. || Giải thích tẩy trắng, không phải Biển Đỏ.
+- Scientists think that some corals passed through very hot water at the entrance to the Red Sea a long time ago. || Có dữ kiện nhưng không nối tới khả năng chịu nóng.
+E Hypothesis = lời giải thích dè dặt (may) có cơ chế: chọn lọc ở cửa biển nóng.
+#SYN H
+N Typewriter keys were once thought to be arranged so as to slow typists down.
+N Researchers Koichi and Motoko Yasuoka examined early typewriters and patents.
+N They found that the arrangement changed several times in the 1870s.
+N Many changes followed suggestions from telegraph operators.
+N The operators needed to write down Morse code messages quickly.
+Q The student wants to present the Yasuokas' findings as a challenge to a common belief. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Far from being meant to slow typists, the arrangement of keys was shaped by telegraph operators' need for speed, the Yasuokas found.
+- Koichi and Motoko Yasuoka examined early typewriters and patents in order to learn how the arrangement of the keys had come about. || Nói cách làm, không có kết quả hay niềm tin bị bác.
+- The arrangement of typewriter keys, which many people have thought was meant to slow typists, changed several times during the 1870s. || Có niềm tin nhưng "changed several times" chưa bác nó.
+- Telegraph operators of the 1870s, who needed to write down messages in Morse code quickly, made suggestions about typewriter keys. || Có phát hiện, thiếu niềm tin bị bác.
+E Phải có cả niềm tin (để làm chậm) và phát hiện ngược lại (để nhanh).
+#SYN H
+N The Hōryū-ji pagoda in Japan was built about 1,300 years ago.
+N It has survived dozens of strong earthquakes.
+N Its five floors are not tightly fastened to one another.
+N During an earthquake, each floor can sway in a direction opposite to the one below it.
+N A central pillar limits how far the floors can move.
+N Engineers of modern towers have studied the design.
+Q The student wants to explain how the pagoda's design helps it to survive earthquakes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Its loosely joined floors sway in opposite directions during an earthquake, while a central pillar limits their movement.
+- Having survived dozens of strong earthquakes in about 1,300 years, its design has been studied by engineers of modern towers. || Nói thành tích và ảnh hưởng, không nói cơ chế (và cụm mở đầu bị treo).
+- Its five floors, which are about 1,300 years old, have been through dozens of earthquakes, some of which were quite strong. || Không giải thích cách hoạt động.
+- Its central pillar has been studied by the engineers of modern towers, who also want their buildings to survive earthquakes. || Nhắc trụ nhưng không nói trụ làm gì.
+E "How": tầng lỏng, lắc ngược nhau, trụ giữa giới hạn.
+#SYN H
+N Economist Muhammad Yunus founded Grameen Bank in Bangladesh in 1983.
+N The bank makes small loans to people too poor to borrow elsewhere.
+N Supporters say that the loans allow people to start businesses.
+N A review of six studies found that such loans raised average incomes only slightly.
+N The same review found that they gave borrowers more freedom in choosing how to earn and spend.
+Q The student wants to present a balanced view of small loans. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Small loans appear to raise incomes only slightly, but they do give borrowers more freedom in earning and spending.
+- Small loans, according to their supporters, allow people who are too poor to borrow elsewhere to start businesses. || Chỉ một phía.
+- Small loans raised average incomes only slightly, a review found, even though supporters had expected much more. || Chỉ mặt yếu; "expected much more" không có trong ghi chú.
+- Small loans have been made in Bangladesh since 1983 by a bank that was founded by the economist Muhammad Yunus. || Thông tin nền, không đánh giá.
+E Balanced = một hạn chế (thu nhập tăng ít) + một lợi ích (tự do hơn), từ cùng một nghiên cứu.

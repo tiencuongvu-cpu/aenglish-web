@@ -1,12 +1,19 @@
 import Link from "next/link";
 import Logo from "./Logo";
+import AdsatHeader from "@/components/andsat/AdsatHeader";
+import { isAdsat } from "@/lib/andsat/site";
 import { signOut } from "@/app/auth/actions";
 import type { Role } from "@/lib/auth";
 import { initials } from "@/lib/format";
 
 const ROLE_LABEL: Record<Role, string> = { admin: "Admin", teacher: "Teacher", student: "Student" };
 
-export default function AppHeader({ name, role }: { name: string; role: Role }) {
+/** A route that sets the site cookie and redirects, so it needs a normal page load. */
+const SWITCH = "/site/adsat";
+
+/** Header of the signed-in pages. While someone works in ADSAT, the shared pages show ADSAT's header instead. */
+export default async function AppHeader({ name, role }: { name: string; role: Role }) {
+  if (await isAdsat()) return <AdsatHeader name={name} role={role} />;
   const links: [string, string][] =
     role === "student"
       ? [["/student", "My dashboard"], ["/student/work", "My work"], ["/library?type=news", "News Lessons"], ["/ielts", "IELTS practice"], ["/books", "Books"], ["/level-test", "Level check"]]
@@ -25,6 +32,7 @@ export default function AppHeader({ name, role }: { name: string; role: Role }) 
           </nav>
         </div>
         <div className="flex items-center gap-3">
+          {role !== "student" && <a href={SWITCH} className="hidden text-sm font-bold whitespace-nowrap text-mute underline xl:inline" title="Digital SAT school">Go to ADSAT</a>}
           <Link href="/account" className="group flex items-center gap-3 rounded-full" title="My account: name and email for tasks" aria-label={`My account: ${name || "signed in"}`} data-account-link>
             <span className="hidden text-right sm:block">
               <span className="block text-sm leading-tight font-bold group-hover:underline">{name || "My account"}</span>

@@ -1,0 +1,108 @@
+#CID X
+P The following text is from a novel. Of my two aunts, Honora was the one who forgave. She forgave my uncle weekly. She had forgiven the vicar for a sermon in 1911, and she could tell you the text. Aunt Bess, who had never forgiven anyone, had forgotten what they had done.
+Q What does the text imply about the two aunts?
++ Bess's forgetting is more generous than Honora's forgiving.
+- Honora's forgiving is more sincere than Bess's forgetting. || Honora nhớ từng lỗi, kể được cả bài giảng năm 1911.
+- Bess and Honora have both been treated badly by the vicar. || Chỉ Honora để bụng chuyện vị mục sư.
+- Bess is too old to remember the events that upset Honora. || "Forgotten" ở đây là không để bụng, không nói vì tuổi già.
+K Giọng mỉa: người được khen là "the one who forgave" lại nhớ dai nhất. Hỏi: ai thật sự buông bỏ? Câu cuối đặt "never forgiven" cạnh "forgotten" để đảo giá trị.
+E Honora "tha thứ" mà nhớ mãi; Bess không cần tha thứ vì đã quên hẳn.
+#CID X
+P A measure, once it becomes a target, ceases to be a good measure. The rule is usually illustrated with officials who cheat. But no one need cheat. A hospital told to shorten its waiting lists may do so by treating the quick cases first. Its list is truly shorter; its sickest patients wait truly longer. Every figure in the annual report is correct.
+Q Which choice best states the main idea of the text?
++ A target can distort what an institution does even when its figures are honest.
+- A target is useful only when officials can be prevented from falsifying figures. || Bài nói không cần ai gian lận mà vẫn hỏng.
+- Hospitals that report correct figures tend to have shorter waiting lists than others. || Không so các bệnh viện.
+- Annual reports should record how sick patients are as well as how long they wait. || Nghe hợp lý, nhưng bài không đề nghị.
+K Chỗ quan trọng: "But no one need cheat." Tác giả phân biệt với cách minh họa thông thường. Đáp án đúng phải có cả hai: số liệu ĐÚNG và kết quả vẫn MÉO.
+E Danh sách ngắn thật, số liệu đúng thật, nhưng người bệnh nặng chờ lâu hơn.
+#CID X
+P The following text is from a memoir. My father never told us that we had been poor. He told us that we had been unlucky in our landlords, that the winters were colder then, and that shoes in those days were badly made. I was forty before I put these facts together, and by then he was past being thanked.
+Q What does the narrator finally understand?
++ That the father had explained away hardships in order to spare the children
+- That the father had been less honest than the landlords who treated him badly || Người kể muốn cảm ơn, không trách.
+- That the family's hardships had been caused by bad luck rather than by poverty || Đó là lời của người cha, người kể đã nhìn xuyên qua.
+- That the father had never realized how poor the family was at the time || Ông "never told us", tức là biết mà giấu.
+K "Put these facts together": ghép chủ nhà tệ, mùa đông lạnh, giày xấu lại thì ra điều gì? Nghèo. "Past being thanked": vì sao phải cảm ơn? Vì giấu là để che chở.
+E Mỗi lời giải thích của cha đều che một dấu hiệu nghèo.
+#CID X
+P It is no compliment to a theory that nothing could count against it. When a prediction of the astrologer's fails, he consults a further planet; when it succeeds, he does not. The astronomer who predicted the return of a comet named the month. She could have been embarrassed, and that is why, when it came, there was something to celebrate.
+Q Which choice best states the main idea of the text?
++ A theory's success is meaningful only if the theory ran a real risk of failing.
+- A theory's success is meaningful only if it is repeated by several astronomers. || Không nói về lặp lại.
+- Astronomers celebrate their predictions because the predictions seldom succeed. || Không bàn tỉ lệ đúng.
+- Astrologers would be more successful if they consulted a greater number of planets. || Hiểu sai giọng mỉa.
+K So hai người: nhà chiêm tinh thua thì viện thêm hành tinh (không bao giờ sai được), nhà thiên văn nêu đích danh tháng (có thể sai). Từ khóa "could have been embarrassed" = có rủi ro.
+E Có thể bị bẽ mặt nên khi đúng mới đáng mừng.
+#CID X
+P Visitors to the old observatory are shown the chair in which the astronomer sat for eleven thousand nights. They are not always shown the ledger beside it, in which his sister entered every reading, corrected his sums, and noted, on four occasions, that he had fallen asleep and that she had gone on without him. The chair has been restored twice. The ledger is available on request.
+Q What does the text most strongly suggest?
++ The observatory gives less prominence than it should to the sister's contribution.
+- The observatory has treated the ledger with more care than it has given the chair. || Ngược: ghế được phục chế hai lần, sổ phải xin mới xem.
+- The astronomer's sister discovered that most of his readings had been incorrect. || Cô sửa phép tính, không nói phần lớn sai.
+- The astronomer tried to prevent visitors from learning about his sister's work. || Lỗi ở cách trưng bày, không phải ở ông.
+K Hai câu cuối đứng cạnh nhau mà không bình luận. Hỏi vì sao tác giả xếp vậy: cái được trân trọng là CHỖ NGỒI, thứ bị để khuất là bằng chứng công việc của người em.
+E Ghế trưng ra và phục chế; quyển sổ "available on request".
+#CID X
+P We say that the sailors of the period believed the Earth to be flat, and that Columbus proved them wrong. Neither he nor they believed any such thing. The dispute was over size. His critics held that Asia lay too far to the west for any ship to reach before its water ran out, and they had the better of the argument. He was saved by a continent that neither party had mentioned.
+Q According to the text, what was true of Columbus's critics?
++ They were correct about the distance that separated Europe from Asia.
+- They were correct that a continent lay between Europe and Asia. || "Neither party had mentioned" lục địa đó.
+- They were mistaken about the size of Earth but right about its shape. || Họ đúng cả về kích thước.
+- They were mistaken because they had never sailed as far as he had. || Bài nói họ thắng về lý lẽ.
+K "Had the better of the argument" = lập luận đúng hơn. Lập luận của họ là gì? Châu Á quá xa. Columbus sống sót nhờ may mắn, không nhờ tính đúng.
+E Họ tính đúng khoảng cách; Columbus gặp châu Mỹ nên mới không chết khát.
+#CID X
+P The following text is from a novel. "I shall not say a word against her," Mrs. Pell began, and she settled herself more comfortably in her chair. It was past four before she had finished not saying it.
+Q What does the text most strongly suggest about Mrs. Pell?
++ She criticizes someone at length while claiming not to.
+- She is prevented from saying what she had hoped to say. || Bà nói rất thoải mái tới quá bốn giờ.
+- She regrets having once spoken against an old friend. || Không có hối tiếc.
+- She changes the subject in order to protect someone. || Bà nói đúng chuyện đó suốt.
+K "Finished not saying it" là câu đùa: bà tuyên bố không nói, rồi nói mấy tiếng liền. "Settled more comfortably" là dấu hiệu chuẩn bị nói lâu.
+E Hứa không nói xấu, rồi nói xấu cả buổi chiều.
+#CID X
+P Physicians have known since the 1980s that patients recover faster in wards that look out on trees. What the first study in fact compared was two sides of one corridor: windows on one side faced a grove, and windows on the other, a brick wall. It is a pretty result, and it is always reported as evidence of what trees can do. No one has ever cited it as evidence of what a wall can do.
+Q What point does the author make about the study?
++ Its result could be due to the harm of one view rather than the benefit of the other.
+- Its result has been cited so often that no one has tried to repeat the comparison. || Không nói về việc lặp lại.
+- Its result could be due to the corridor rather than to what was outside the windows. || Hai bên cùng một hành lang nên hành lang không giải thích được.
+- Its result has been misreported by physicians who did not know where it was done. || Vấn đề là cách hiểu, không phải địa điểm.
+K Khi so A với B mà A tốt hơn, có hai khả năng: A làm tốt lên, hoặc B làm xấu đi. Không có nhóm "không cây, không tường" thì không phân biệt được. Câu cuối chỉ thẳng vào khả năng thứ hai.
+E Có thể không phải cây chữa bệnh, mà bức tường làm người ta lâu khỏi.
+#CID X
+P Tact is sometimes confused with dishonesty, chiefly by the tactless. The tactful person does not say what is false. She considers which of the many true things that might be said is of any use to the person before her. Her blunt friend, who prides himself on his honesty, has generally told the truth that was nearest to hand.
+Q According to the text, how does the tactful person differ from the blunt friend?
++ She is selective about which truths to tell, while he is not.
+- She is less concerned with telling the truth than he is. || "Does not say what is false": cô vẫn nói thật.
+- She knows many true things that he has failed to notice. || Khác ở sự lựa chọn, không ở hiểu biết.
+- She tells the truth only when asked, while he offers it freely. || Không nói về việc được hỏi.
+K Cả hai đều nói thật. Vậy khác ở đâu? "Considers which..." đối với "nearest to hand" (vớ được cái gì nói cái đó).
+E Cô chọn sự thật có ích; anh ta nói sự thật đầu tiên vớ được.
+#CID X
+P Among the birds called honeyguides, the young hatch in the nests of other species with a hook at the tip of the beak, which they use at once and which then falls off. The hook has no other known purpose. The naturalist who first drew it, in 1880, called it "curious" and left a blank space in his caption, for the use, he wrote, "of some observer with a stronger stomach."
+Q What can most reasonably be concluded about the naturalist?
++ He suspected the hook's function but was reluctant to state it.
+- He doubted that the hook was present in more than a few birds. || Không có nghi ngờ này.
+- He was unable to form any idea of what the hook might be for. || "With a stronger stomach" cho thấy ông biết là chuyện ghê.
+- He believed that the hook was useful only to birds that were fully grown. || Móc rụng ngay khi còn non.
+K Vì sao cần "a stronger stomach"? Vì điều phải viết ra rất ghê (chim non dùng móc giết con của chim chủ). Người nói vậy là đã đoán ra, chỉ không muốn viết.
+E Ông để trống vì không nỡ viết, không phải vì không biết.
+#CID X
+P The following text is from an essay. A guest who praises everything is soon not listened to. My uncle, a carpenter, was asked for his opinion of a table at the house of a rich man. He ran his hand beneath it, where no one looks, and said, "Someone was in a hurry." The rich man repeats this to this day, about other people's tables.
+Q What does the text suggest about the rich man?
++ He values the uncle's judgment enough to borrow it, though he passes over its original target.
+- He was so offended by the uncle's judgment that he has replaced the table with another one. || Ông thích thú nhắc lại, không giận.
+- He does not understand the uncle's judgment and takes it to be praise for how it was made. || Ông dùng câu đó để chê bàn người khác nên hiểu rất rõ.
+- He values the uncle's judgment because the uncle was known to praise everything he saw. || Người chú không khen gì.
+K Tách câu cuối: "repeats this" (ông phục câu nói) + "about OTHER people's tables" (lờ đi rằng câu đó chê bàn của mình).
+E Mượn lời chê sắc sảo để chê người khác, không nhắc rằng nó nhắm vào bàn mình.
+#CID X
+P When two languages meet, we expect the weaker to borrow from the stronger, and in vocabulary it does. Grammar is less obedient. In the hills where Romanian, Bulgarian, and Albanian have been neighbors for a thousand years, none commanding the others, all three came to attach the word for "the" to the end of the noun. None can be shown to have had the habit first. It is as if the neighborhood itself had learned to speak.
+Q Which choice best states the main idea of the text?
++ Features of grammar can come to be shared by neighboring languages without a clear source.
+- Features of grammar are borrowed by a weaker language from a stronger one over many centuries. || "Grammar is less obedient", và không ngôn ngữ nào át ngôn ngữ nào.
+- Languages spoken in the hills change more slowly than languages spoken in crowded cities. || Không so đồi núi với thành phố.
+- Languages with many borrowed words tend to lose the features that once made them distinct. || Bài tách từ vựng khỏi ngữ pháp, không nói mất nét riêng.
+K Câu đầu nêu điều ta tưởng, câu hai lật lại ("less obedient"). Ví dụ cho hai ý: cùng chung một nét, và không biết ai bắt đầu. Đáp án phải có cả hai.
+E Ba thứ tiếng cùng có mạo từ đứng sau danh từ, "none can be shown to have had the habit first".

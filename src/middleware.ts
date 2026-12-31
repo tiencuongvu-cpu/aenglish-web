@@ -3,21 +3,28 @@ import { NextResponse, type NextRequest } from "next/server";
 import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
 import { missingLesson } from "@/lib/lesson-404";
 
-const PRIVATE = ["/teacher", "/student", "/admin"];
+const PRIVATE = ["/teacher", "/student", "/admin", "/andsat/teacher", "/andsat/student", "/andsat/admin"];
+
+/** Working in ADSAT's signed-in pages marks the browser, so shared pages show ADSAT's header and menu (src/lib/andsat/site.ts). */
+function markSite(path: string, res: NextResponse) {
+  if (/^\/andsat\/(teacher|student|admin)/.test(path)) res.cookies.set("site", "andsat", { path: "/", sameSite: "lax", httpOnly: true });
+  return res;
+}
 
 export async function middleware(request: NextRequest) {
   const path = request.nextUrl.pathname;
   // The book's print view only exists while scripts/build-ielts-book.mjs runs (BOOK_PRINT=1).
   if (path.startsWith("/book-print") && process.env.BOOK_PRINT !== "1") return new NextResponse("Not found", { status: 404 });
+  const login = path.startsWith("/andsat") ? "/andsat/login" : "/login";
   const isPrivate = PRIVATE.some((p) => path.startsWith(p));
   if (DEMO) {
-    if (isPrivate && !request.cookies.get(DEMO_COOKIE)) return NextResponse.redirect(new URL("/login", request.url));
-    return NextResponse.next();
+    if (isPrivate && !request.cookies.get(DEMO_COOKIE)) return NextResponse.redirect(new URL(login, request.url));
+    return markSite(path, NextResponse.next());
   }
   // Visitors who never signed in have no Supabase cookie: nothing to refresh, so don't call Supabase at all.
   const hasSession = request.cookies.getAll().some((c) => c.name.startsWith("sb-") && c.name.includes("auth-token"));
   if (!hasSession) {
-    if (isPrivate) return NextResponse.redirect(new URL("/login", request.url));
+    if (isPrivate) return NextResponse.redirect(new URL(login, request.url));
     // Signed-in authors and the admin may still open a draft or scheduled lesson (its preview).
     return (await missingLesson(request, path)) ?? NextResponse.next();
   }
@@ -49,10 +56,10 @@ export async function middleware(request: NextRequest) {
 
   if (!user && isPrivate) {
     const url = request.nextUrl.clone();
-    url.pathname = "/login";
+    url.pathname = login;
     return NextResponse.redirect(url);
   }
-  return response;
+  return markSite(path, response);
 }
 
 export const config = {

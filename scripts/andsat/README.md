@@ -1,11 +1,38 @@
-# AnDSAT: how the question bank is made
+# ADSAT: how the question bank is made
 
 Site: `public/andsat` (static). Open `/andsat`.
 
 - `rw/t<N>a|e|h.txt`: Reading and Writing of mock test N (module 1, easier module 2, harder module 2), 27 questions each in this order: WIC5 TSP2 CTC1 CID2 COT2 COQ1 INF2 BOU4 FSS3 TRA3 SYN2. A new complete set of three files becomes a new mock test by itself.
 - `rw/p*.txt` practice, `rw/x*.txt` extreme (1600 course). `rw/p3.txt` is generated from `c-*.txt` by `compact.js`: edit the `c-` files.
-- Block format: `#SKILL D` (D = E, M, H, X), `P` passage (`P1`/`P2` for two texts), `T` + `R a|b` table, `N` notes, `Q` question (only when not the standard one), `+` correct choice, `- wrong || why it is wrong`, `E` explanation, `K` how to think (extreme).
+- Block format: `#SKILL D` (D = E, M, H, X), `P` passage (`P1`/`P2` for two texts), `T` + `R a|b` table (add `G bar` or `G line` to draw it as a graph), `\n` inside `P` for a line of verse, `N` notes, `Q` question (only when not the standard one), `+` correct choice, `- wrong || why it is wrong`, `E` explanation, `K` how to think (extreme).
 - Build: `node scripts/andsat/compact.js && node scripts/andsat/build-rw.js`.
 - Checks: `lint.js`, `check-math.js`, `check-engine.js`; with the site running on port 3000, `check-pages.js` and `check-exam-flow.js` (need Playwright).
 - Saved progress uses question ids (`r.<file>.<n>`): add new questions at the end of a file or in a new file, never in the middle.
+- Passages are 25 to 150 words, like the real test (notes count for synthesis). Most conventions and transitions questions run 30 to 45, vocabulary and evidence 40 to 60, reading 60 to 90. The added sentences must not give the answer away or make a second choice right.
+- To edit a live question, change only its passage, notes, explanation or the wording of a wrong choice. Never change its skill, difficulty, correct answer or order of choices: the build shuffles by the text of the correct answer, and saved answers point to a position. `node scripts/andsat/check-stable.js` compares with main and fails if any of these moved.
+- `c-ctx.txt` holds the extra sentences for `p3` (question number | before | after).
 - All questions are original. No College Board questions, no leaked tests.
+
+## Bank releases (codes and tests keep their questions)
+
+- `bank.json` lists what each release holds. A `SET-` code draws only from the release it was made in (`-V2` at the end; none = release 1), and mock tests draw math from release 1.
+- After adding practice questions or templates: `node scripts/andsat/freeze.js && node scripts/andsat/build-rw.js`. The build fails until that is done, and fails if older questions were removed. After a merge conflict in `bank.json` or `const BANK` in `js/engine.js`, take main's version of both and run it again.
+- Never change the skill or difficulty of a question that is live: it moves the question in old codes.
+
+## Math
+
+- `public/andsat/js/mathgen.js`: 281 templates over the 19 math skills. A question is template id + seed (`m.<tpl>.<seed>`, `.s` = typed answer), and the answer is computed, never typed in.
+- New template: `t(id, skill, 'E|M|H|X', k => ({ q, fig, a, w: [[wrong, why], ...], s: [steps], tip, d: desmos, think, spr, ok }))`. Every wrong choice says why it is wrong; `ok` checks the answer a second way; `k.need(...)` retries with other numbers. `MORE` adds a quick method, Desmos method or way of thinking to older templates.
+- Never rename or reuse a template id: saved mistakes and set codes point to it. New templates go at the very end of the list.
+- `node scripts/andsat/check-math.js` makes 600 questions per template; `check-math.js 0/4` ... `3/4` run a quarter each, side by side.
+
+- Hard sets and worked solutions: `mq/h1.txt` … `h4.txt` hold 4 Hard and 4 Extreme hand-written questions for each skill (`G =expr` in a block draws a figure with `MathGen.figs`); `solved.txt` holds 2 long worked solutions for each skill. `build-mathpath.js` (after `build-rw.js`) checks them and writes `public/andsat/js/mathpath.js`: `MathPath.SK[skill] = { solved, sets }`. `mq/u1.txt` … `u3.txt` hold 4 questions a skill that are harder than the real test (third set, "Bộ vượt đề thật"); `MathPath.LONG` = two 30-question, 50-minute modules made from them. Never change the questions of a set that is live, and keep the order in the `h` files.
+
+## Books (`#sach`)
+
+- Text: `public/andsat/data/books/<book>/<NN-slug>.md`; shown by `js/books.js` + `css/books.css`; PDFs in `public/andsat/books`. Books: np grammar, tv vocabulary, rw, math, x (1600), bt workbook, gv teacher.
+- First lines: `# Title`, `% part: ...`, `% desc: ...`. Then `##`, `###`, `- `, `1. `, `| table |` (first row = header), `" English example`, `> vn|tip|warn|think|en text`, `@ex id` (worked example), `@qs Title: id id` (exercise, answers after the chapter in the PDF), `@drill Title` + `- prompt => answer || why`, `@words N`, `@recall N` (vocabulary unit N). Marks: `[S:subject] [V:verb] [X:removable] [C:signal]`.
+- Questions for the books: Reading and Writing in `rw/g*.txt`, `rw/v*.txt`, `rw/b*.txt`; hand-written math in `mq/*.txt` (every block needs a `V` test). Both go into `data/rw.json` and work in practice and the error notebook. Mock test questions may not be used in a book.
+- Teaching text is Vietnamese with the rule repeated in short English (`> en`).
+- The two workbooks (`bt` Reading & Writing, `bm` Math) and the teacher's book (`gv`) are generated: never edit their .md files. `build-workbook.js` writes `bt` and `bm` from the bank; `build-teacher-book.js` writes `gv` from `teacher-lessons.js` (weeks match the two courses in `js/content.js`) and gives the class questions that no other book uses. Run one `build-books-pdf.js` at a time (it takes several book ids).
+- Build, in this order: `build-rw.js`, `build-workbook.js`, `build-teacher-book.js`, `build-books.js` (index + checks), `build-books-pdf.js [book]`, `build-books.js` again.

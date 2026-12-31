@@ -1,0 +1,215 @@
+#WIC E
+P Woodpeckers drum on trees to send messages. A bird that wants to be heard far away will choose a hollow trunk or even a metal roof, because these make the ______ sound.
++ loudest
+- saddest || Buồn: không liên quan tới việc nghe được từ xa.
+- oldest || Âm thanh không có tuổi.
+- cheapest || Không nói về giá.
+E "Wants to be heard far away": cần âm thanh to nhất, loudest.
+#WIC E
+P My grandfather keeps everything. His garage is so ______ with old radios, fishing rods, and broken chairs that he has to park his car on the street.
++ filled
+- pleased || Garage không có cảm xúc.
+- painted || Không sơn bằng radio và ghế.
+- compared || Không hợp nghĩa.
+E Đầy đồ tới mức phải đỗ xe ngoài đường: filled with.
+#WIC E
+P The old map was no longer ______. Two of its roads had been washed away, and a village that it showed beside the lake had moved to the top of the hill.
++ accurate
+- colorful || Màu sắc không liên quan.
+- heavy || Trọng lượng không liên quan.
+- popular || Đoạn nói bản đồ sai, không nói ai thích.
+E Đường mất, làng dời: bản đồ không còn đúng, accurate.
+#WIC M
+P People often ______ alligators and crocodiles, but the two are easy to tell apart. An alligator's snout is broad and rounded, while a crocodile's is long and pointed.
++ confuse
+- avoid || Có thể đúng, nhưng "easy to tell apart" nói về phân biệt.
+- admire || Không khớp với vế sau.
+- protect || Không khớp với vế sau.
+E "But the two are easy to tell apart": người ta hay nhầm hai con, confuse.
+#WIC M
+P The invention was ______ in its simplicity. For two thousand years sailors had struggled to climb wet rigging in the dark; the inventor merely painted every tenth rope white.
++ brilliant
+- wasteful || Sơn dây là việc rẻ tiền.
+- typical || Hai nghìn năm chưa ai nghĩ ra thì không phải điển hình.
+- doubtful || Không có dấu hiệu nghi ngờ.
+E Giải pháp quá đơn giản cho vấn đề hai nghìn năm: thông minh xuất sắc, brilliant.
+#TSP E
+P Have you ever wondered why flamingos stand on one leg? Some people think that they do it to rest, and others think that they do it to stay warm. Both may be right. A flamingo's leg locks into place, so the bird uses almost no effort to stand. And because birds lose heat through their legs, tucking one into the feathers saves warmth.
+Q Which choice best states the main purpose of the text?
++ To offer two possible reasons for a bird's behavior
+- To show that a common idea about a bird is wrong || "Both may be right".
+- To describe where flamingos like to spend the day || Không nói về nơi ở.
+- To compare the legs of flamingos with those of other birds || Không so với chim khác.
+E Hỏi "vì sao", rồi giải thích hai lý do: nghỉ ngơi và giữ ấm.
+#TSP M
+P The following text is from Sarah Orne Jewett's 1896 book The Country of the Pointed Firs. The narrator is spending a summer in a fishing village. I often wondered a great deal about the inner life and thought of these self-contained old fishermen; their minds seemed to be fixed upon nature and the elements rather than upon any contrivances of man, like politics or theology. My friend, Captain Bowden, who was the nephew of the eldest of this group, regarded them with deference; but he did not belong to their secret companionship, though he was neither young nor talkative.
+Q Which choice best states the main purpose of the text?
++ To describe the closed and quiet world of a group of old fishermen
+- To explain how the narrator came to be friends with the fishermen || Người kể chỉ đứng ngoài thắc mắc.
+- To argue that fishermen ought to take more interest in politics || Không có ý khuyên họ.
+- To show that Captain Bowden is the leader of the old fishermen || Ông không thuộc nhóm: "did not belong to their secret companionship".
+E "Self-contained", "secret companionship": một nhóm khép kín, ít nói, nghĩ về thiên nhiên.
+#CTC E
+P1 Robots can now pick strawberries. They work all night, never get tired, and do not bruise the fruit. Farms that cannot find enough workers will soon depend on them.
+P2 A robot that picks strawberries costs as much as a house. A large farm may be able to buy ten of them. For a family with four acres, the machine is a dream, and it will remain one for many years.
+Q Based on the texts, what would the author of Text 2 most likely say about the prediction in Text 1?
++ It may come true for large farms but not for small ones any time soon.
+- It is wrong because robots pick strawberries more slowly than people do. || Text 2 không nói về tốc độ.
+- It has already come true on farms that are owned by families. || Ngược: gia đình không mua nổi.
+- It shows that large farms treat their workers badly. || Không bàn cách đối xử.
+E Trang trại lớn mua được mười con; gia đình bốn mẫu thì "a dream... for many years".
+#CID E
+P In 1912, a dealer named Wilfrid Voynich bought a strange old book. Its pages are covered with drawings of plants that no one can name and with writing that no one can read. Tests show that the pages were made in the early 1400s. Codebreakers from two world wars have studied the book, and so have powerful computers. None of them has been able to explain it.
+Q According to the text, what is known about the Voynich book?
++ When its pages were made
+- Who wrote it and why || Không ai biết.
+- Which plants it shows || "Plants that no one can name".
+- What language it uses || "Writing that no one can read".
+E "Tests show that the pages were made in the early 1400s": chỉ biết niên đại.
+#CID M
+P The following text is from Jack London's 1909 novel Martin Eden. Martin, a sailor, has just come back to his sister's house after visiting a wealthy family for the first time. He gazed across the monstrous sordidness of soul to a chromo on the wall. It surprised him. He had always liked it, but it seemed that now he was seeing it for the first time. It was cheap, that was what it was, like everything else in this house.
+Q Based on the text, how has Martin's opinion of the picture on the wall changed?
++ He used to like it, but now it looks cheap to him.
+- He used to ignore it, but now he finds it beautiful. || Ngược: trước thích, nay chê.
+- He used to think it valuable, but now he knows its price. || Không nói về giá trị tiền cụ thể.
+- He used to dislike it, but now it reminds him of home. || Ngược.
+E "He had always liked it, but... It was cheap": trước thích, nay thấy rẻ tiền.
+#COT E
+P After a test, some teachers mark every mistake and write in the right answer. A teacher believes that her students learn more from their mistakes when they correct the mistakes themselves.
+Q Which finding, if true, would most directly support the teacher's belief?
++ Students who corrected their own tests did better on the next test than students whose tests were corrected by the teacher.
+- Students who corrected their own tests said that the work was harder than having the teacher correct their tests for them. || Khó hơn chưa chắc học được nhiều hơn.
+- Students made fewer mistakes on tests that were given in the morning than on tests given at the end of the school day. || Nói về giờ thi.
+- Students whose tests were corrected by the teacher got their tests back sooner than the students in the other class did. || Nói về thời gian trả bài.
+E Cần so sánh KẾT QUẢ HỌC của hai cách sửa bài: tự sửa làm tốt hơn ở bài sau.
+#COT M
+P Some people say that plants near busy roads grow less because of the noise. Botanist Omar Aziz thinks that dust from the road, and not noise, is the cause.
+Q Which finding, if true, would most directly support Aziz's view?
++ Plants near a busy road grew normally when their leaves were washed every day, though the noise continued.
+- Plants near a busy road grew poorly in every season of the year, even when they were given plenty of water. || Không phân biệt được bụi hay tiếng ồn.
+- Plants near a quiet road grew better than plants near a busy road, where there was both noise and a lot of dust. || Cả hai yếu tố cùng có, không tách được.
+- Plants that were played loud music in a laboratory grew at the same rate at night as they did during the day. || So ngày với đêm, không so có và không có tiếng ồn.
+E Rửa bụi mà tiếng ồn vẫn còn, cây lớn bình thường: nguyên nhân là bụi.
+#COQ E
+G bar
+T Average Life Span of Four Animals (years)
+R Animal|In the wild|In zoos
+R Lion|13|18
+R Gray wolf|7|14
+R Elephant|56|42
+R Giraffe|22|26
+P It is often said that animals live longer in zoos, where they have food and doctors. For many animals this is true, but there are exceptions. For example, ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ elephants live for about 56 years in the wild but only about 42 years in zoos.
+- gray wolves live for about 7 years in the wild but about 14 years in zoos. || Đây là trường hợp đúng quy luật.
+- giraffes live for about 26 years in zoos, which is longer than lions live there. || So hai loài, không so hoang dã với sở thú.
+- elephants live for about 42 years in zoos, longer than any of the other animals. || Không cho thấy ngoại lệ.
+E Ngoại lệ = sống ở sở thú NGẮN hơn: chỉ có voi (56 và 42).
+#INF E
+P A pearl begins when a grain of sand or a tiny animal gets inside an oyster's shell. The oyster covers it with thin layers of a smooth material, one after another, for years. If a pearl is cut in half, its layers can be seen, like the rings of a tree. A large pearl, then, has usually ______
++ been inside the oyster for a long time.
+- been cut in half more than once. || Cắt đôi chỉ để nhìn các lớp.
+- come from a tree and not an oyster. || Cây chỉ là phép so sánh.
+- grown around several other pearls. || Không có thông tin.
+E Lớp chồng lớp qua nhiều năm: ngọc càng lớn, thời gian càng dài.
+#INF M
+P A store played French music on some days and German music on others. On the days with French music, most of the wine that was sold was French. On the days with German music, most of it was German. As customers left, they were asked why they had chosen their wine. Hardly anyone mentioned the music. The results suggest that the music ______
++ affected the customers without their being aware of it.
+- was so loud that the customers left the store quickly. || Không có thông tin về âm lượng.
+- had no effect on the kind of wine that customers chose. || Trái với số liệu bán hàng.
+- was chosen by the customers who bought the most wine. || Không ai chọn nhạc.
+E Nhạc đổi thì rượu bán ra đổi, mà khách không nhắc tới nhạc: ảnh hưởng ngầm.
+#BOU E
+P The Moon has no air and no ______ a footprint left there by an astronaut may last for millions of years. Nothing there can wash it away.
++ rain, so
+- rain so, || Dấu phẩy đặt sai chỗ, phải đứng trước so.
+- rain, || Comma splice.
+- rain || Hai câu dính liền.
+E Hai mệnh đề độc lập nối bằng so: phẩy đứng trước so.
+#BOU E
+P My uncle's favorite things are strong ______ long walks, and books about shipwrecks. He has read some of the books so often that their covers have come off.
++ coffee,
+- coffee; || Danh sách đơn giản dùng phẩy.
+- coffee: || Hai chấm cắt đôi danh sách.
+- coffee || Thiếu phẩy sau mục đầu.
+E Danh sách A, B, and C.
+#BOU M
+P If the bees leave the hive before the orchard ______ the farmer moves it closer to the wildflowers on the hill. He does this at night, when the bees are asleep.
++ blooms,
+- blooms || Mệnh đề If đứng đầu cần dấu phẩy.
+- blooms; || Mệnh đề phụ không đứng trước chấm phẩy.
+- blooms. || Tạo câu cụt.
+E Mệnh đề If đứng trước + phẩy + mệnh đề chính.
+#BOU M
+P Jazz musician Mary Lou ______ taught herself to play the piano by the age of four. She later wrote music for some of the most famous bands in the country.
++ Williams
+- Williams, || Dấu phẩy tách chủ ngữ khỏi động từ.
+- Williams; || Chấm phẩy tách chủ ngữ khỏi động từ.
+- Williams— || Một gạch ngang lẻ tách chủ ngữ khỏi động từ.
+E "Jazz musician" là danh hiệu đứng trước tên, không cần phẩy; chủ ngữ liền với động từ taught.
+#FSS E
+P The two dogs that live next door ______ at the mailman every single day, but they have never once barked at me. I think that they do not like his hat.
++ bark
+- barks || Chủ ngữ là dogs (số nhiều), không phải door.
+- barking || Không phải động từ chia.
+- has barked || Số ít.
+E The two dogs... bark.
+#FSS E
+P By the time the fire truck arrived, the neighbors ______ the fire out with buckets of water from the pond. No one was hurt, and only the kitchen was damaged.
++ had put
+- put || Sau by the time + quá khứ, việc xong trước dùng quá khứ hoàn thành.
+- will put || Tương lai: sai thời gian.
+- have put || Hiện tại hoàn thành không đi với mốc quá khứ.
+E Dập lửa xong TRƯỚC khi xe tới: had put.
+#FSS M
+P The boat had turned over, but the shore was not far away. It was the last night of the camping trip. Swimming across the cold lake at night, ______
++ the scouts could see the campfire on the far shore.
+- the campfire could be seen on the far shore. || Lửa trại không bơi.
+- there was a campfire on the far shore. || "There" không bơi.
+- it was easy to see the campfire on the far shore. || "It" không bơi.
+E Người bơi phải là chủ ngữ: the scouts.
+#TRA E
+P Tortoises move slowly, sleep a great deal, and eat very little. ______ they use up energy more slowly than almost any other animal their size. This may be one reason that some of them live for more than a hundred years.
++ As a result,
+- However, || Câu sau thuận theo câu trước.
+- Instead, || Không có sự thay thế.
+- For example, || Đây là hệ quả, không phải ví dụ.
+E Chậm, ngủ nhiều, ăn ít: KẾT QUẢ là tốn ít năng lượng.
+#TRA E
+P Some foods last for years if they are kept dry. Rice and dried beans, ______ can be stored for decades without spoiling. Scientists have cooked and eaten rice that was thirty years old.
++ for example,
+- however, || Câu sau minh họa, không đối lập.
+- instead, || Không thay thế.
+- finally, || Không phải mục cuối của danh sách.
+E Gạo và đậu khô là ví dụ của thức ăn để được lâu.
+#TRA M
+P The first time the play was performed, only eleven people came. The actors performed as if the theater were full. ______ one of the eleven was a newspaper critic, and by the end of the week there were no tickets left.
++ Luckily,
+- Similarly, || Không so sánh hai điều giống nhau.
+- Therefore, || Diễn hay không làm cho nhà phê bình có mặt.
+- Otherwise, || Nghĩa "nếu không thì": không khớp.
+E Ngẫu nhiên có nhà phê bình trong số ít khán giả: may mắn, Luckily.
+#SYN E
+N Coral reefs are home to about a quarter of all ocean species.
+N They cover less than one percent of the ocean floor.
+N The Great Barrier Reef is off the coast of Australia.
+N It is more than 2,300 kilometers long.
+N It can be seen from space.
+Q The student wants to emphasize the size of the Great Barrier Reef. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The Great Barrier Reef is more than 2,300 kilometers long and can be seen from space.
+- The Great Barrier Reef, which is off the coast of Australia, is a kind of coral reef. || Không nói kích thước.
+- Coral reefs cover less than one percent of the ocean floor, but many species live there. || Nói về rạn san hô nói chung.
+- Coral reefs such as the Great Barrier Reef are home to about a quarter of ocean species. || Nói về số loài.
+E Kích thước: dài 2.300 km và thấy được từ không gian.
+#SYN M
+N Kente is a cloth made in Ghana.
+N It is woven in narrow strips that are sewn together.
+N Each pattern has a name and a meaning.
+N Gold stands for wealth.
+N Green stands for growth.
+Q The student wants to give an example of how the colors of kente carry meaning. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In kente, a cloth made in Ghana, the color gold stands for wealth.
+- In kente, narrow strips of cloth are woven and then sewn together. || Nói về cách dệt.
+- Kente is a cloth from Ghana, and each of its patterns has a name. || Nói về hoa văn, không phải màu.
+- Kente, which is made in Ghana, may contain both gold and green. || Có màu nhưng không có ý nghĩa.
+E Ví dụ về màu + ý nghĩa: vàng là sự giàu có.

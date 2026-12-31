@@ -51,6 +51,8 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         <DemoBanner />
         {children}
         <AppShell />
+        {/* Installed app: opens PDFs and files with a Back button (iPhone shows them full screen with no way out). Shared with ADSAT. */}
+        <script src="/andsat/js/file-view.js?v=3" defer />
         {game.enabled && <PigLauncher showButton={game.launcher} />}
       </body>
     </html>

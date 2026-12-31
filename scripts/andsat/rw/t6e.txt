@@ -1,0 +1,215 @@
+#WIC E
+P Penguins look clumsy when they walk on ice, but in the water they are remarkably ______. They turn in an instant, dive hundreds of meters, and can outswim many of the seals that hunt them.
++ graceful
+- noisy || Tiếng ồn không liên quan tới cách di chuyển.
+- cautious || Thận trọng: câu sau nói về sự nhanh nhẹn.
+- helpless || Bất lực: ngược.
+E "But" đối lập với clumsy (vụng về): dưới nước chúng uyển chuyển, graceful.
+#WIC E
+P The librarian did not want to throw the damaged books away. With tape, glue, and a great deal of patience, she ______ more than sixty of them, and by June they were back on the shelves.
++ repaired
+- borrowed || Mượn: không cần keo và băng dính.
+- counted || Đếm không giúp sách trở lại kệ.
+- replaced || Thay sách mới thì không cần keo dán.
+E Băng dính, keo, kiên nhẫn: sửa sách, repaired.
+#WIC E
+P A good map must leave things out. If a map showed every tree, bench, and puddle, it would be too ______ to read, and travelers would never find the road they wanted.
++ crowded
+- simple || Ngược: vẽ hết mọi thứ thì không đơn giản.
+- expensive || Giá không phải lý do khó đọc.
+- small || Kích thước không được nhắc tới.
+E Vẽ hết cây, ghế, vũng nước: bản đồ rối và chật, crowded.
+#WIC M
+P The first reports of the discovery were ______ by scientists around the world. Several laboratories repeated the experiment at once, and when none of them could get the same result, the doubts grew stronger.
++ questioned
+- celebrated || Trái với "the doubts grew stronger".
+- ignored || Nhiều phòng thí nghiệm làm lại ngay thì không phải là phớt lờ.
+- copied || "Reports" bị nghi ngờ, không phải bị sao chép.
+E "The doubts grew stronger" nghĩa là ban đầu đã có nghi ngờ: questioned.
+#WIC M
+P Mr. Alvarez is known for being ______ with praise. In thirty years of teaching he has called only two essays "excellent," and the students who wrote them still have the pages framed on their walls.
++ sparing
+- generous || Ngược: ba mươi năm chỉ khen hai bài.
+- careless || Không có dấu hiệu khen bừa.
+- familiar || Không hợp nghĩa với "with praise".
+E Ba mươi năm chỉ hai lần khen xuất sắc: dè sẻn lời khen, sparing.
+#TSP E
+P Some of the best runners in the world come from the Rift Valley of Kenya. Scientists have offered several reasons. The land is high, so the air is thin and the body learns to use oxygen well. Many children run to school. And because so many champions come from the region, young runners there grow up believing that they can become champions too.
+Q Which choice best states the main purpose of the text?
++ To present possible explanations for the success of runners from one region
+- To describe how young people in one region prepare to become champion runners || Không mô tả việc tập luyện.
+- To argue that running to school is the best form of exercise for children || Đó chỉ là một lý do được nêu.
+- To compare the runners of one region with the runners of several others || Không có vùng khác để so.
+E "Scientists have offered several reasons" rồi liệt kê ba lý do.
+#TSP M
+P The following text is from Frances Hodgson Burnett's 1911 novel The Secret Garden. Mary, who has only just arrived in Yorkshire, is speaking with Martha, a maid. She was in such a rage and felt so helpless before the girl's simple stare, and somehow she suddenly felt so horribly lonely and far away from everything she understood and which understood her, that she threw herself face downward on the pillows and burst into passionate sobbing. She sobbed so unrestrainedly that good-natured Yorkshire Martha was a little frightened and quite sorry for her. She went to the bed and bent over her.
+Q Which choice best describes the main purpose of the text?
++ To show that a character's anger comes partly from loneliness
+- To explain why a character has been brought to live in Yorkshire || Không nói lý do cô tới đây.
+- To suggest that a character is only pretending to be unhappy || "Suddenly felt so horribly lonely": cảm xúc thật.
+- To describe a long friendship between two of the characters || Hai người vừa mới gặp.
+E Tức giận và bất lực, rồi "so horribly lonely and far away from everything she understood": sau cơn giận là nỗi cô đơn.
+#CTC E
+P1 Everyone should learn to cook. People who cook at home eat more vegetables and spend less money than people who eat at restaurants. Cooking is not hard: a person can learn five good meals in a month.
+P2 It is easy to say that everyone should cook. But many people work two jobs, and some live far from any store that sells fresh food. Before we tell people to cook, we should ask whether they have the time and the ingredients.
+Q The author of Text 2 would most likely say that the author of Text 1
++ does not consider the difficulties that some people face.
+- does not explain why vegetables are good for people. || Text 2 không nói về rau có tốt hay không.
+- gives too much attention to the cost of eating at home. || Text 2 không bàn chi phí ăn ở nhà.
+- is wrong to think that cooking at home saves money. || Text 2 không bác bỏ chuyện tiết kiệm.
+E Text 2 nêu thiếu thời gian và xa cửa hàng: khó khăn mà Text 1 không nghĩ tới.
+#CID E
+P Lake Hillier, on an island off the coast of Australia, is bright pink. The color comes from tiny living things that thrive in very salty water. Unlike some other pink lakes, whose color fades when the weather cools, Lake Hillier stays pink all year, and its water looks pink even when it is poured into a glass.
+Q According to the text, how is Lake Hillier different from some other pink lakes?
++ It keeps its color in every season.
+- It is much saltier than they are. || Bài nói hồ rất mặn nhưng không so độ mặn.
+- It is found on an island. || Có thật, nhưng không nêu như điểm khác với hồ hồng khác.
+- It contains no living things. || Ngược: màu đến từ sinh vật nhỏ.
+E "Unlike some other pink lakes, whose color fades... stays pink all year".
+#CID M
+P The following text is from L. M. Montgomery's 1908 novel Anne of Green Gables. Anne, who was adopted by Marilla and her brother Matthew, is about to leave home to study. Anne laid her fresh young cheek against Marilla's faded one, and reached out a hand to pat Matthew's shoulder. Marilla would have given much just then to have possessed Anne's power of putting her feelings into words; but nature and habit had willed it otherwise, and she could only put her arms close about her girl and hold her tenderly to her heart, wishing that she need never let her go.
+Q Based on the text, what is true about Marilla?
++ She feels more affection than she is able to say aloud.
+- She thinks that Anne talks too much about her feelings. || Bà ước có được khả năng ấy của Anne.
+- She is glad that Anne has finally decided to leave home. || Bà ước không bao giờ phải để Anne đi.
+- She worries that Anne loves Matthew more than she loves her. || Không có so sánh hay ghen tị.
+E "Nature and habit had willed it otherwise": bà không nói ra được, chỉ ôm chặt Anne.
+#COT E
+P Last year, a city painted bicycle lanes along twelve of its busiest streets. A city council member says that the new bicycle lanes have made riding in the city safer.
+Q Which finding, if true, would most directly support the council member's statement?
++ The number of injuries for every thousand bicycle trips has fallen by half since the lanes were added.
+- The number of shops that sell bicycles in the city has almost doubled since the new lanes were added. || Nhiều cửa hàng không có nghĩa là an toàn hơn.
+- The new lanes were less expensive to build than the city's engineers had said that they would be. || Chi phí không liên quan tới an toàn.
+- The new lanes are used more often by people who ride to work than by people who ride for pleasure. || Mục đích đi xe không cho biết độ an toàn.
+E An toàn hơn = ít bị thương hơn trên mỗi chuyến đi.
+#COT M
+P Ravens sometimes hide food and return for it later. Biologist Sara Lind thinks that ravens can guess what other ravens are able to see. A raven that is being watched may lose its food to a thief.
+Q Which finding, if true, would most directly support Lind's idea?
++ Ravens hid their food more carefully when a small window through which another raven could watch them was open than when it was closed.
+- Ravens hid more food in the fall, when there was plenty of it, than they did in the spring, when there was much less of it to be found. || Mùa vụ không liên quan tới việc bị nhìn.
+- Ravens that were raised together shared their food with one another more often than ravens that had been raised in separate cages did. || Nói về chia sẻ, không nói về nhìn thấy.
+- Ravens remembered the places where they had hidden their food for several weeks, even after snow had covered the ground there. || Nói về trí nhớ.
+E Giấu kỹ hơn khi cửa sổ MỞ: quạ hiểu rằng con khác có thể đang nhìn.
+#COQ E
+G line
+T Average Monthly High Temperature (°C)
+R Month|City A|City B
+R January|2|24
+R April|13|25
+R July|29|26
+R October|15|25
+P A student is choosing between two cities for a year of study. She dislikes large changes in the weather, so she prefers City B, where the average high temperature ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ stays between 24°C and 26°C in all four of the months shown.
+- is 26°C in July, which is lower than the high in City A that month. || Chỉ nói một tháng, không cho thấy sự ổn định.
+- is 24°C in January, when the high in City A is only 2°C. || So hai thành phố trong một tháng, không nói về thay đổi trong năm.
+- rises from 2°C in January to 29°C in July and then falls again. || Đây là City A.
+E Cô không thích thời tiết thay đổi nhiều: City B chỉ dao động từ 24 tới 26.
+#INF M
+P Cuckoos lay their eggs in the nests of other birds. In one valley, warblers often throw the strange eggs out. In a second valley, where no cuckoo has ever been seen, warblers of the same species sit on any egg that is placed in their nest, whatever its color. It appears that the warblers in the first valley ______
++ have learned or evolved to defend themselves against cuckoos.
+- are unable to see the difference between two colors of eggs. || Chính chúng nhận ra trứng lạ.
+- lay more eggs in a year than the warblers in the second do. || Không có số lượng trứng.
+- have begun to lay their own eggs in the nests of cuckoos. || Đảo ngược quan hệ.
+E Chỉ nơi có chim cu thì chim chích mới ném trứng lạ: đó là cách tự vệ có được vì chim cu.
+#INF M
+P A teacher gave the same list of twenty words to two classes. The first class studied the list for thirty minutes on Monday. The second class studied it for ten minutes on Monday, ten on Wednesday, and ten on Friday. The next week, the second class remembered many more of the words. Because both classes had studied for the same total time, the difference suggests that ______
++ spreading study over several days helps people remember.
+- thirty minutes is too long for anyone to study a list. || Cả hai lớp đều học tổng cộng 30 phút.
+- students learn new words more easily on Wednesdays. || Không có dữ liệu riêng cho thứ Tư.
+- the words given to the first class were more difficult. || Hai lớp học cùng một danh sách.
+E Tổng thời gian như nhau, chỉ khác cách chia: học rải ra nhớ tốt hơn.
+#BOU E
+P The village has only one ______ it sells bread, stamps, fishing line, and the best peach ice cream in the county. The owner knows every customer by name.
++ store. It
+- store, it || Comma splice.
+- store it || Hai câu dính liền.
+- store and, it || Dấu phẩy đặt sai chỗ, phải là ", and it".
+E Hai câu đầy đủ: tách bằng dấu chấm.
+#BOU E
+P Penicillin, one of the most important medicines in ______ was discovered when mold grew by accident in a laboratory dish. Before then, even a small cut could be deadly.
++ history,
+- history || Phần chú thích mở bằng phẩy sau Penicillin phải được đóng.
+- history; || Chấm phẩy cắt chủ ngữ khỏi động từ was.
+- history. || Tạo câu cụt.
+E "One of the most important medicines in history" là phần chèn, cần phẩy hai đầu.
+#BOU M
+P Before the actors go on stage each ______ they stand in a circle, hold hands, and count to ten together. They have done this since their very first show.
++ night,
+- night || Mệnh đề Before đứng đầu cần dấu phẩy.
+- night; || Mệnh đề phụ không đứng một mình trước chấm phẩy.
+- night and || And không nối mệnh đề phụ với mệnh đề chính.
+E Mệnh đề phụ "Before... night" + phẩy + mệnh đề chính.
+#BOU M
+P The gardener planted three kinds of trees along the ______ maples, for their color in the fall; oaks, for their shade; and cherries, for their flowers. In twenty years the road will be covered with leaves.
++ road:
+- road; || Trước danh sách dùng hai chấm, chấm phẩy đã dùng để ngăn các mục.
+- road, || Phẩy không đủ để mở danh sách sau một câu trọn nghĩa.
+- road || Thiếu dấu mở danh sách.
+E Câu trọn nghĩa, rồi hai chấm mở danh sách ba loại cây.
+#FSS E
+P The oldest of the three brothers ______ in the same small house where all of them were born. His brothers visit him there every Sunday. He has never wanted to live anywhere else.
++ lives
+- live || Chủ ngữ là the oldest (số ít).
+- living || Không phải động từ chia.
+- have lived || Số nhiều.
+E "The oldest (brother) lives": bỏ "of the three brothers".
+#FSS E
+P While she was cleaning the attic, my aunt discovered a box of letters that her grandfather ______ during the war, sixty years before. She read them aloud to the whole family that evening.
++ had written
+- writes || Hiện tại: sai thời gian.
+- will write || Tương lai: sai thời gian.
+- has written || Hiện tại hoàn thành không hợp với mốc quá khứ.
+E Việc viết thư xảy ra trước việc tìm thấy: quá khứ hoàn thành.
+#FSS M
+P Violins need bows, trumpets need mouthpieces, and drums need sticks. Almost every musician who plays in an orchestra has something to carry besides an instrument. Unlike the other instruments in the orchestra, ______
++ the harp is played without a bow, a mouthpiece, or a stick.
+- playing the harp requires no bow, mouthpiece, or stick. || So "instruments" với "playing": không cùng loại.
+- a harpist does not need a bow, a mouthpiece, or a stick. || So nhạc cụ với người chơi.
+- the harp's strings are played with no bow, mouthpiece, or stick. || So nhạc cụ với dây đàn, không phải với cây đàn.
+E "Unlike the other instruments" phải so với một nhạc cụ: the harp.
+#TRA E
+P Bats sleep hanging upside down. This position may look uncomfortable. ______ it lets them drop into the air and begin to fly at once. Their wings are not strong enough to lift them easily from the ground.
++ However,
+- For this reason, || Trông khó chịu không phải lý do để bay nhanh.
+- Similarly, || Không so sánh hai điều giống nhau.
+- For example, || Không phải ví dụ của sự khó chịu.
+E Trông khó chịu, nhưng có lợi: However.
+#TRA E
+P To make paper by hand, workers first soak bark until it is soft. ______ they beat it into a pulp, spread the pulp on a screen, and leave it to dry.
++ Then
+- Instead, || Không thay thế bước trước.
+- Still, || Không đối lập.
+- In short, || Không phải tóm tắt.
+E Trình tự: first... then.
+#TRA M
+P The city of Venice is built on millions of wooden posts driven into the mud. Wood usually rots when it stays wet. ______ rot needs air, and the posts, buried deep in mud, have almost none. Many are still sound after more than five hundred years.
++ But
+- So || Rot cần không khí không phải kết quả của câu trước.
+- Also || Câu này đổi hướng, không thêm cùng chiều.
+- Thus || Không phải kết luận.
+E Gỗ ướt thường mục, NHƯNG mục cần không khí: đối lập.
+#SYN E
+N The Sagrada Família is a church in Barcelona, Spain.
+N It was designed by Antoni Gaudí.
+N Construction began in 1882.
+N Gaudí died in 1926.
+N The church was still unfinished in 2020.
+Q The student wants to emphasize how long the construction of the church has taken. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Construction of the Sagrada Família began in 1882, and the church was still unfinished in 2020.
+- The Sagrada Família, a church in Barcelona, Spain, was designed by the architect Antoni Gaudí. || Không nói về thời gian xây.
+- Antoni Gaudí, who designed the Sagrada Família, died in 1926, before the church was finished. || Chỉ nói năm ông mất, chưa cho thấy khoảng thời gian dài.
+- In 1882, workers in Barcelona, Spain, began to build a church designed by Antoni Gaudí. || Chỉ có mốc bắt đầu.
+E Cần mốc đầu và tình trạng gần đây: 1882 và 2020.
+#SYN M
+N Honeybees make honey from nectar.
+N They store it to eat in winter.
+N Bumblebees make only small amounts of honey.
+N Most bumblebees die in the fall.
+N Only young bumblebee queens live through the winter, and they sleep in the ground.
+Q The student wants to explain why bumblebees make less honey than honeybees do. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Honeybees need stored honey to eat in winter, but most bumblebees die in the fall, and the queens sleep until spring.
+- Honeybees and bumblebees both make honey, but the amount that bumblebees make is much smaller than the honeybees' is. || Nêu sự khác nhau nhưng không giải thích.
+- Bumblebees make small amounts of honey, and in the winter their young queens can be found sleeping in the ground. || Không nói vì sao ong mật cần nhiều mật.
+- Honeybees make their honey from the nectar of flowers, and they store the honey so that they will have it in winter. || Chỉ nói ong mật.
+E Lý do: ong mật cần thức ăn mùa đông, ong nghệ thì hầu hết đã chết hoặc ngủ.

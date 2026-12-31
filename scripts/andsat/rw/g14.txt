@@ -1,0 +1,28 @@
+#FSS M
+P Built entirely without nails, ______
++ the temple has survived more than thirty major earthquakes.
+- more than thirty major earthquakes have been survived by the temple. || Trận động đất không được "xây không cần đinh".
+- its builders relied on interlocking beams that shift during earthquakes. || Người thợ không được "xây".
+- earthquakes have struck the temple more than thirty times. || Động đất không được "xây".
+E Cụm mở đầu "Built entirely without nails" bổ nghĩa cho danh từ ngay sau dấu phẩy. Cái gì được xây? The temple.
+#FSS M
+P Hoping to learn whether elephants recognize one another's voices, ______
++ researchers played recorded calls near a watering hole in Kenya.
+- recorded calls were played near a watering hole in Kenya. || Tiếng kêu ghi âm không "hy vọng" gì.
+- a watering hole in Kenya was chosen as the site for playing recorded calls. || Vũng nước không "hy vọng".
+- the researchers' recorded calls were played near a watering hole in Kenya. || Danh từ chính là "calls", không phải "researchers".
+E Ai hy vọng? Researchers. Chú ý bẫy sở hữu cách ở đáp án cuối: "the researchers' calls" vẫn là calls.
+#FSS H
+P Although written for a children's magazine, ______
++ the story was read closely by the country's leading philosophers.
+- the country's leading philosophers read the story closely. || Các triết gia không được "viết cho tạp chí".
+- readers of the story included the country's leading philosophers. || Người đọc không được "viết".
+- close readings of the story were made by the country's leading philosophers. || Các bài đọc kỹ không được viết cho tạp chí thiếu nhi.
+E "Although written..." là mệnh đề rút gọn, chủ ngữ ẩn phải là chủ ngữ câu chính: the story.
+#FSS H
+P The architect's sketches suggest a building far lighter than the one that stands today. ______ the final design added two floors and a stone facade.
++ To satisfy the bank that financed the project,
+- Satisfying the bank that it financed the project, || Đổi nghĩa: làm ngân hàng tin rằng "nó" cấp vốn cho dự án.
+- The bank that financed the project was satisfied, || Câu đủ nối bằng dấu phẩy với câu đủ: comma splice.
+- To satisfy the bank that financed the project; || Cụm mục đích không đứng trước dấu chấm phẩy.
+E Cụm chỉ mục đích + dấu phẩy + câu chính.

@@ -1,0 +1,84 @@
+#BOU H
+P When the volcano erupted in 1815, it threw so much ash into the atmosphere that crops failed on the other side of the ______ snow fell in New England in June.
++ world;
+- world, || Comma splice: "snow fell in New England in June" là câu đủ.
+- world || Run-on.
+- world, where || "Where snow fell in New England" gán sai nơi chốn và câu rối nghĩa.
+E Hai câu đủ, câu sau minh họa câu trước.
+#FSS H
+P The discovery of a second set of footprints, smaller than the first and spaced as though the walker had been carrying something heavy, ______ the investigators to reconsider how many people had crossed the lakebed that day.
++ led
+- leading || Mất động từ chính.
+- have led || Chủ ngữ là "The discovery", số ít.
+- which led || "The discovery" mất động từ chính.
+E Gạch phần chen "smaller than... heavy": The discovery ... led the investigators to reconsider.
+#BOU H
+P The orchard's owner—a former ship's engineer who claimed never to have eaten an ______ grafted more than two hundred varieties onto just nine trees.
++ apple—
+- apple, || Mở bằng gạch ngang phải đóng bằng gạch ngang.
+- apple || Phần chen chưa đóng.
+- apple; || Bên trái chưa phải câu đủ, chấm phẩy cũng không đóng phần chen.
+E Bỏ phần chen: The orchard's owner grafted more than two hundred varieties. Hai đầu cùng gạch ngang.
+#FSS M
+P The report on the condition of the region's lighthouses, most of which have stood empty since the 1980s, ______ that only four could be repaired at reasonable cost.
++ concludes
+- conclude || Chủ ngữ "The report" số ít.
+- concluding || Không phải động từ chia.
+- have concluded || Số nhiều.
+E The report ... concludes that.
+#BOU M
+P The survey asked residents which of the city's bridges they crossed most often and why they preferred ______
++ it.
+- it? || Câu hỏi gián tiếp trong câu kể: dấu chấm.
+- it, || Không kết thúc câu bằng dấu phẩy.
+- it; || Không có câu nào theo sau.
+E "The survey asked residents which... and why...": câu kể.
+#FSS H
+P Trained as a chemist but drawn to the theater, ______
++ Ofelia Brandt designed stage lights that changed color as the actors spoke.
+- stage lights that changed color as the actors spoke were designed by Ofelia Brandt. || Đèn sân khấu không được đào tạo làm nhà hóa học.
+- Ofelia Brandt's stage lights changed color as the actors spoke. || Danh từ chính là "lights".
+- the actors spoke while Ofelia Brandt's stage lights changed color. || Diễn viên không phải người được mô tả.
+E Ai được đào tạo làm nhà hóa học? Ofelia Brandt.
+#BOU H
+P Three objects were buried with the ______ a bronze mirror, its face still bright; a comb carved from whalebone; and a small clay owl.
++ woman:
+- woman; || Phần sau là danh sách, không phải câu đủ.
+- woman, || Dấu phẩy không đủ mạnh để dẫn vào danh sách ngăn bằng chấm phẩy, và người đọc sẽ hiểu lầm mirror là mục thứ hai.
+- woman || Thiếu dấu dẫn vào danh sách.
+E Câu đủ + hai chấm + danh sách. Các mục có dấu phẩy bên trong nên ngăn bằng chấm phẩy.
+#FSS H
+P The playwright insisted that no understudy ______ the role until she had watched the lead perform it at least ten times.
++ take
+- takes || Insist that (yêu cầu) + động từ nguyên thể.
+- took || Không thuật lại sự việc; đây là yêu cầu.
+- would have taken || Diễn tả giả định trái quá khứ, không hợp.
+E Insisted that + S + V nguyên thể.
+#BOU H
+P Many of the songs that the collector recorded in the mountain villages had been carried there by ______ few of the singers, she noted, had ever seen the ocean.
++ sailors; ironically,
+- sailors, ironically, || Comma splice.
+- sailors, ironically; || Gán "ironically" cho câu một, trong khi điều trớ trêu nằm ở câu hai.
+- sailors, ironically || Comma splice, thiếu cả dấu phẩy sau trạng từ.
+E Câu một: Many songs had been carried there by sailors. Câu hai: few of the singers had ever seen the ocean.
+#FSS M
+P Every one of the lantern's glass panels ______ painted by a different member of the guild.
++ was
+- were || Every one = số ít.
+- are || Số nhiều.
+- have been || Số nhiều.
+E Every one of the panels was painted.
+#FSS H
+P The coral's skeleton records changes in water temperature much as the rings of a tree ______ changes in rainfall.
++ do
+- does || Chủ ngữ là "the rings", số nhiều.
+- are || "Are changes in rainfall" sai nghĩa: vòng cây không phải là sự thay đổi.
+- is || Vừa sai số vừa sai nghĩa.
+E Do thay cho "record": the rings of a tree record changes in rainfall.
+#BOU H
+P The town's founder, Elias ______ his neighbors into draining the marsh by promising each of them a share of the reclaimed land.
++ Thorne, persuaded
+- Thorne persuaded || Phần chen "Elias Thorne" mở bằng dấu phẩy mà chưa đóng.
+- Thorne; persuaded || Bên phải không có chủ ngữ.
+- Thorne, persuaded, || Thừa dấu phẩy giữa động từ và tân ngữ.
+E "The town's founder" đã chỉ đúng một người nên tên là phần chen, phẩy hai đầu.

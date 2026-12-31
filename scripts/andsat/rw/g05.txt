@@ -1,0 +1,42 @@
+#BOU E
+P The recipe, preserved on a clay tablet, calls for just three ______ barley, water, and honey.
++ ingredients:
+- ingredients; || Bên phải chấm phẩy chỉ là danh sách, không phải câu.
+- ingredients || Thiếu dấu báo hiệu danh sách.
+- ingredients. || Tạo ra một "câu" chỉ gồm ba danh từ.
+E Trước dấu hai chấm là câu đủ, sau là danh sách làm rõ "three ingredients".
+#BOU M
+P Wind carries dust from the Sahara across the Atlantic each year, and with it something the soils of the Amazon badly ______ phosphorus.
++ need:
+- need; || Sau chấm phẩy phải là câu. "Phosphorus" chỉ là một từ.
+- need || Cần dấu tách từ được giải thích khỏi câu.
+- need, which, || "Which" mở mệnh đề phụ nhưng không có động từ theo sau.
+E "Something the soils badly need" tạo ra câu hỏi: đó là gì? Dấu hai chấm trả lời.
+#BOU M
+P The gallery owner had one rule for new ______ hang nothing that you would not want to look at for a year.
++ employees:
+- employees, || Comma splice: phần sau là câu mệnh lệnh đủ ý.
+- employees || Run-on.
+- employees that || "Rule for new employees that hang nothing" đổi hẳn nghĩa: nhân viên không treo gì.
+E Dấu hai chấm cũng dẫn vào một câu đủ, miễn câu đó giải thích phần trước. "One rule" → quy tắc là gì.
+#BOU H
+P Among the items that the shipwreck's cook had stored in the galley ______ a set of bone dice, two of which had been weighted.
++ were peppercorns, a copper ladle, and
+- were: peppercorns, a copper ladle, and || Trước dấu hai chấm phải là câu đủ. "Among the items ... were" chưa đủ.
+- were peppercorns, a copper ladle, and: || Không đặt dấu hai chấm sau liên từ, trước phần cuối của danh sách.
+- were peppercorns; a copper ladle, and || Danh sách đơn giản không trộn chấm phẩy với phẩy.
+E Động từ "were" cần ngay phần đứng sau nó. Không có dấu nào chen giữa động từ và danh sách làm chủ ngữ đảo.
+#BOU H
+P The surveyors expected the glacier to have thinned by a meter or two since their last ______ what they found was a drop of eleven.
++ visit;
+- visit: which || "Which what they found" sai cấu trúc.
+- visit, || Comma splice.
+- visit— which || Gạch ngang + which + what cũng không tạo thành mệnh đề đúng.
+E Hai câu đủ, quan hệ tương phản ngầm. Chấm phẩy đúng. Đề thi thật không bắt chọn giữa hai dấu cùng đúng; hãy tìm lỗi ở ba đáp án kia.
+#BOU M
+P Only one bird in the region builds a nest that ______ the village weaver, whose woven chambers hang from the tips of branches.
++ swings in the wind—
+- swings in the wind; || Bên phải chỉ là cụm danh từ + mệnh đề whose, không phải câu đủ.
+- swings in the wind || Thiếu dấu ngăn phần giải thích.
+- swings, in the wind || Dấu phẩy chen giữa động từ và trạng ngữ của nó, vẫn thiếu dấu trước "the village weaver".
+E Gạch ngang làm được việc của dấu hai chấm: báo hiệu lời giải thích cho "only one bird".

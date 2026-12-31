@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { DSAT_COURSES } from "@/lib/class-course";
 import { coursesIn } from "@/lib/course/catalogue";
 import { SERIES } from "@/lib/course/series";
 
@@ -23,6 +24,11 @@ export default function ClassCourseFields({ levels, idPrefix, teacherNote = fals
               ))}
             </optgroup>
           ))}
+          <optgroup label="ADSAT (Digital SAT)">
+            {Object.entries(DSAT_COURSES).map(([v, n]) => (
+          <option key={v} value={v}>{n}</option>
+        ))}
+          </optgroup>
           <option value="NONE">Other class (extra practice, no course)</option>
         </select>
         <p className="mt-1 text-xs text-mute">

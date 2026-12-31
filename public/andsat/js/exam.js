@@ -1,4 +1,4 @@
-/* AnDSAT question view and test room */
+/* ADSAT question view and test room */
 (function (root) {
 'use strict';
 const E = root.Eng, C = root.Content, L = 'ABCD';
@@ -9,10 +9,24 @@ const md = s => String(s).replace(/(\$[^$]+\$)([?.,;:!)%]+)/g, '\u0001$1$2\u0002
 const figHtml = f => !f ? '' : f.startsWith('<svg') ? f : f.replace(/\$([^$<]+)\$/g, (m, t) => tex(t));
 const DN = { E: 'Dễ', M: 'Vừa', H: 'Khó', X: 'Cực khó' };
 const tags = q => `<span class="tag ${q.d}">${DN[q.d]}</span> <span class="tag">${C.SKILLS[q.skill][2]}</span>`;
+/* bar or line graph drawn from q.rows: first row = names, first column = categories */
+function chart(q) {
+  const [hd, ...R] = q.rows, S = hd.slice(1), V = R.map(r => r.slice(1).map(x => +String(x).replace(/[^\d.-]/g, ''))), mx = Math.max(...V.flat()), n = R.length, k = S.length;
+  const st = (() => { const p = 10 ** Math.floor(Math.log10(mx / 4)); return [1, 2, 2.5, 5, 10].map(m => m * p).find(s => mx / s <= 5); })(), top = Math.ceil(mx * 1.04 / st) * st;
+  const W = 440, x0 = 44, x1 = 432, y0 = 14, y1 = 214, y = v => y1 - (y1 - y0) * v / top, bw = (x1 - x0) / n, F = ['var(--b9)', 'var(--y)', '#8ea0fb'], num = v => +v.toFixed(6) + '';
+  let g = ''; for (let v = 0; v <= top + st / 9; v += st) g += `<path d="M${x0} ${y(v)}H${x1}" class="g"/><text x="${x0 - 7}" y="${y(v) + 4}" text-anchor="end">${(+num(v)).toLocaleString('en-US')}</text>`;
+  R.forEach((r, i) => { const L = [''], cx = x0 + bw * (i + .5); r[0].split(' ').forEach(w => { const t = L[L.length - 1]; if (t && (t + ' ' + w).length * 6.6 > bw - 4) L.push(w); else L[L.length - 1] = (t + ' ' + w).trim(); }); g += L.map((t, j) => `<text x="${cx}" y="${y1 + 18 + j * 15}" text-anchor="middle">${esc(t)}</text>`).join(''); });
+  if (q.g === 'bar') { const w = Math.min(34, bw * .76 / k); V.forEach((r, i) => r.forEach((v, j) => { const x = x0 + bw * (i + .5) + (j - k / 2) * w; g += `<rect x="${x}" y="${y(v)}" width="${w - 2}" height="${y1 - y(v)}" fill="${F[j]}" stroke="var(--ink)"/><text x="${x + w / 2 - 1}" y="${y(v) - 4}" text-anchor="middle">${esc(R[i][j + 1])}</text>`; })); }
+  else S.forEach((_, j) => { const P = V.map((r, i) => [x0 + bw * (i + .5), y(r[j])]); g += `<polyline points="${P.map(p => p.join()).join(' ')}" class="ln" ${j ? 'stroke-dasharray="' + (j > 1 ? '2 4' : '8 5') + '"' : ''}/>` + P.map((p, i) => { const up = !V[i].some((v, z) => z !== j && (v > V[i][j] || v === V[i][j] && z < j)); return (j ? `<rect x="${p[0] - 4}" y="${p[1] - 4}" width="8" height="8" fill="${F[j]}" stroke="var(--ink)"/>` : `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" class="pt"/>`) + `<text x="${p[0]}" y="${p[1] + (up ? -9 : 19)}" text-anchor="middle">${esc(R[i][j + 1])}</text>`; }).join(''); });
+  const H = y1 + 26 + 15 * Math.max(...R.map(r => Math.ceil(r[0].length * 6.6 / bw)));
+  const key = k > 1 ? `<div class="lgd">${S.map((s, j) => `<span><svg width="30" height="14" aria-hidden="true">${q.g === 'bar' ? `<rect x="8" y="1" width="13" height="12" fill="${F[j]}" stroke="var(--ink)"/>` : `<path d="M0 7H30" stroke="var(--ink)" stroke-width="1.8" ${j ? 'stroke-dasharray="' + (j > 1 ? '2 4' : '8 5') + '"' : ''}/>${j ? `<rect x="11" y="3" width="8" height="8" fill="${F[j]}" stroke="var(--ink)"/>` : '<circle cx="15" cy="7" r="4.5"/>'}`}</svg>${esc(s)}</span>`).join('')}</div>` : `<p class="lgd">${esc(S[0])}</p>`;
+  const alt = `${q.tt}. ` + R.map(r => `${r[0]}: ` + S.map((s, j) => `${s} ${r[j + 1]}`).join(', ')).join('; ');
+  return `<p class="dcap">${esc(q.tt || '')}</p><svg viewBox="0 0 ${W} ${H}" class="fig wide" role="img" aria-label="${esc(alt)}">${g}</svg>${key}`;
+}
 function passage(q) {
   if (q.sec === 'M') return '';
   let h = ''; if (q.p1) h += `<p class="txl">Text 1</p><p>${md(q.p1)}</p><p class="txl">Text 2</p><p>${md(q.p2)}</p>`;
-  if (q.rows) h += `<p class="dcap">${esc(q.tt || '')}</p><div class="scroll"><table class="dt"><tr>${q.rows[0].map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr>${q.rows.slice(1).map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`;
+  if (q.rows && q.g) h += chart(q); else if (q.rows) h += `<p class="dcap">${esc(q.tt || '')}</p><div class="scroll"><table class="dt"><tr>${q.rows[0].map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr>${q.rows.slice(1).map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`;
   if (q.notes) h += `<p>While researching a topic, a student has taken the following notes:</p><ul>${q.notes.map(n => `<li>${md(n)}</li>`).join('')}</ul>`;
   if (q.p) h += `<p>${md(q.p)}</p>`; return h;
 }
@@ -34,7 +48,9 @@ function explain(q, a, o = {}) {
   if (q.tip) h += `<h4>Mẹo</h4><p>${md(q.tip)}</p>`; if (q.desmos) h += `<h4>Trên máy tính đồ thị</h4><p>${md(q.desmos)}</p>`;
   h += `<p class="row" style="margin-top:14px">${tags(q)} <a href="#bai-${q.skill.toLowerCase()}" data-leave>Xem lại bài học</a></p></div>`; return h;
 }
-const causeBox = id => { const e = E.D.err[id]; if (!e) return ''; return `<div class="card" style="margin-top:12px" data-cause="${id}"><b>Vì sao sai?</b> <span class="mu sm">Chọn một để sổ lỗi thống kê giúp bạn.</span><div class="caus">${C.CAUSES.map((c, i) => `<button type="button" class="chip" data-cz="${i}" aria-pressed="${e.cause === i}">${c}</button>`).join('')}</div></div>`; };
+const said = id => ((root.Sync && root.Sync.comments) || []).filter(c => c.qid === id).map(c => `<div class="note warn" style="margin-top:12px"><b>${esc(c.author_name)}</b><br><span style="white-space:pre-line">${esc(c.body)}</span></div>`).join('');
+/* the error-log entry of one question: why it went wrong, the student's own rule, and what the teacher wrote */
+const causeBox = id => { const e = E.D.err[id]; if (!e) return ''; return `<div class="card" style="margin-top:12px" data-cause="${id}"><b>Ghi vào sổ lỗi: vì sao sai?</b><div class="caus">${C.CAUSES.map((c, i) => `<button type="button" class="chip" data-cz="${i}" aria-pressed="${e.cause === i}">${c}</button>`).join('')}</div><label class="f" style="margin-top:14px">Quy tắc cho lần sau<textarea data-note="${id}" style="min-height:64px" placeholder="Khi thấy … thì …">${esc(e.note || '')}</textarea></label></div>${said(id)}`; };
 
 /* ---------- room ---------- */
 const X = document.getElementById('exam'); let S = null, tick = null, last = 0, hide = false, panel = null, cut = false, hl = false, hist = {};
@@ -58,9 +74,9 @@ function finish() {
   const r = E.next(S); if (r === 'end') return end(); S.mi++; S.qi = 0; S.phase = r === 'break' ? 'break' : 'intro'; if (r === 'break') S.brk = 600; keep(); draw();
 }
 function end() {
-  const R = E.result(S); if (S.code) R.code = S.code;
-  if (!S.practice) S.mods.forEach(m => m.qs.forEach(id => E.record(id, E.right(E.get(id), m.ans[id]), m.time[id])));
-  E.D.tests.push(R); if (E.D.tests.length > 60) E.D.tests.shift(); E.D.cur = null; E.save(); close('ket-qua-' + (E.D.tests.length - 1));
+  const R = E.result(S); if (S.code) R.code = S.code; if (S.task) R.task = S.task;
+  if (!S.practice) S.mods.forEach(m => m.qs.forEach(id => E.record(id, E.right(E.get(id), m.ans[id]), m.time[id], m.ans[id], S.name)));
+  if (root.Sync) root.Sync.result(R); E.D.tests.push(R); if (E.D.tests.length > 60) E.D.tests.shift(); E.D.cur = null; E.save(); close('ket-qua-' + (E.D.tests.length - 1));
 }
 function head(m) {
   const math = E.get(cur()).sec === 'M';
@@ -68,11 +84,11 @@ function head(m) {
 }
 const REF = `<div class="q" lang="en" style="font-size:16px">${[['Circle', 'A = \\pi r^2', 'C = 2\\pi r'], ['Rectangle', 'A = \\ell w'], ['Triangle', 'A = \\tfrac{1}{2}bh'], ['Right triangle', 'c^2 = a^2 + b^2'], ['30°-60°-90°', 'x,\\ x\\sqrt{3},\\ 2x'], ['45°-45°-90°', 's,\\ s,\\ s\\sqrt{2}'], ['Rectangular prism', 'V = \\ell w h'], ['Cylinder', 'V = \\pi r^2 h'], ['Sphere', 'V = \\tfrac{4}{3}\\pi r^3'], ['Cone', 'V = \\tfrac{1}{3}\\pi r^2 h'], ['Pyramid', 'V = \\tfrac{1}{3}\\ell w h']].map(r => `<p class="row sp" style="border-bottom:1px solid var(--line);padding:5px 4px;margin:0"><span>${r[0]}</span><span>${r.slice(1).map(tex).join(' &nbsp; ')}</span></p>`).join('')}<p class="sm" style="padding:8px 4px">The number of degrees of arc in a circle is 360. The number of radians of arc in a circle is 2π. The sum of the measures in degrees of the angles of a triangle is 180.</p></div>`;
 function draw() {
-  if (S.phase === 'intro') { const m = mod(); X.innerHTML = `<div></div><div class="eb"><div class="mid"><span class="tag">${esc(S.name)}</span><h2 style="margin:14px 0">${esc(m.title)}</h2><p class="lead">${m.qs.length} câu, ${m.limit / 60} phút. Hết giờ, module tự nộp. Đã sang module sau thì không quay lại được.</p><ul><li>${m.sec === 'R' ? 'Mỗi đoạn văn ngắn đi với một câu hỏi. Câu hỏi được xếp theo nhóm kỹ năng.' : 'Có máy tính đồ thị và bảng công thức. Câu xếp từ dễ tới khó, khoảng một phần tư là câu tự điền.'}</li><li>Bài lưu tự động trên máy này. Đóng trang rồi mở lại, bạn làm tiếp được, đồng hồ dừng trong lúc trang đóng.</li><li>Câu sai không bị trừ điểm. Đừng bỏ trống câu nào.</li></ul><p class="row"><button class="btn y" data-e="go">Bắt đầu ${esc(m.title.split(', ')[1] || '')}</button><button class="link" data-e="more">Thoát</button></p></div></div><div></div>`; focus1(); return; }
+  if (S.phase === 'intro') { const m = mod(); X.innerHTML = `<div></div><div class="eb"><div class="mid"><span class="tag">${esc(S.name)}</span><h2 style="margin:14px 0">${esc(m.title)}</h2><p class="lead">${m.qs.length} câu, ${m.limit / 60} phút. Hết giờ, module tự nộp. Đã sang module sau thì không quay lại được.</p><ul><li>${m.sec === 'R' ? 'Mỗi đoạn văn ngắn đi với một câu hỏi. Câu hỏi được xếp theo nhóm kỹ năng.' : 'Có máy tính đồ thị và bảng công thức. Câu xếp từ dễ tới khó, khoảng một phần tư là câu tự điền.'}</li><li>Bài được lưu tự động. Đóng trang rồi mở lại, bạn làm tiếp được, đồng hồ dừng trong lúc trang đóng.</li><li>Câu sai không bị trừ điểm. Đừng bỏ trống câu nào.</li></ul><p class="row"><button class="btn y" data-e="go">Bắt đầu ${esc(m.title.split(', ')[1] || '')}</button><button class="link" data-e="more">Thoát</button></p></div></div><div></div>`; focus1(); return; }
   if (S.phase === 'break') { X.innerHTML = `<div></div><div class="eb"><div class="mid"><h2>Nghỉ giữa giờ</h2><p class="tot" id="brk" style="font-size:76px;font-weight:800;letter-spacing:-.04em;line-height:1.2">${mmss(S.brk)}</p><p class="lead">Đứng dậy, uống nước, ăn nhẹ. Đừng nghĩ lại phần vừa làm.</p><button class="btn y" data-e="resume">Vào phần Math ngay</button></div></div><div></div>`; focus1(); return; }
   const m = mod(); if (S.phase === 'check') { X.innerHTML = head(m) + `<div class="eb"><div class="mid"><h2>Kiểm tra lại</h2><p class="lead">Đã trả lời ${m.qs.filter(i => has(m, i)).length} trên ${m.qs.length} câu. Bấm vào số câu để quay lại.</p>${grid(m)}<p class="row"><button class="btn y" data-e="submit">Nộp ${m.sec === 'P' ? 'bài' : 'module này'}</button></p></div></div><div class="ef"><span></span><span></span><button class="btn s" data-e="back">Quay lại</button></div>`; return; }
   const id = cur(), q = E.get(id), shown = S.practice && S.shown[id], p = passage(q), n = m.qs.length;
-  const right = `<div class="qh"><span class="qn">${S.qi + 1}</span>${S.practice ? `<span class="tag ${q.d}">${DN[q.d]}</span>` : `<button type="button" class="mk" data-e="mark" aria-pressed="${!!m.mark[id]}">${m.mark[id] ? 'Đã đánh dấu' : 'Đánh dấu xem lại'}</button>`}${q.type !== 'spr' && !shown ? `<button type="button" class="mk r" data-e="cut" aria-pressed="${cut}">Gạch đáp án</button>` : ''}</div>${stem(q)}${choices(q, { ans: m.ans[id], elim: m.elim[id], shown, cut })}${S.practice && !shown && q.think ? `<details class="think"><summary style="min-height:36px;cursor:pointer"><b>Gợi ý cách nghĩ</b></summary>${md(q.think)}</details>` : ''}${shown ? explain(q, m.ans[id]) + (E.right(q, m.ans[id]) ? '' : causeBox(id)) : ''}`;
+  const right = `<div class="qh"><span class="qn">${S.qi + 1}</span>${S.practice ? `<span class="tag ${q.d}">${DN[q.d]}</span>` : `<button type="button" class="mk" data-e="mark" aria-pressed="${!!m.mark[id]}">${m.mark[id] ? 'Đã đánh dấu' : 'Đánh dấu xem lại'}</button>`}${q.type !== 'spr' && !shown ? `<button type="button" class="mk r" data-e="cut" aria-pressed="${cut}">Gạch đáp án</button>` : ''}</div>${stem(q)}${choices(q, { ans: m.ans[id], elim: m.elim[id], shown, cut })}${S.practice && !shown && q.think ? `<details class="think"><summary style="min-height:36px;cursor:pointer"><b>Gợi ý cách nghĩ</b></summary>${md(q.think)}</details>` : ''}${shown ? explain(q, m.ans[id]) + (E.right(q, m.ans[id]) && !(S.gs && S.gs[id]) ? `<p style="margin-top:12px"><button type="button" class="btn s" data-e="guess">Đúng nhưng tôi đoán</button></p>` : causeBox(id)) : ''}`;
   X.innerHTML = head(m) + `<div class="eb">${p ? `<div class="ep"><div class="q" id="psg" lang="en">${hist[id] || p}</div><div>${right}</div></div>` : `<div class="ep one"><div>${right}</div></div>`}</div><div class="ef"><button class="btn s" data-e="prev" ${S.qi ? '' : 'disabled'}>Trước</button><button class="gb" data-e="nav">Câu ${S.qi + 1} / ${n}</button>${S.practice && !shown ? `<button class="btn y s" data-e="chk" ${has(m, id) ? '' : 'disabled'}>Kiểm tra</button>` : `<button class="btn ${S.practice ? 'y' : 'b'} s" data-e="next">${S.qi === n - 1 ? (S.practice ? 'Xem kết quả' : 'Xem lại') : 'Tiếp'}</button>`}</div><div id="pnl"></div>`;
   if (panel) showPanel(panel);
 }
@@ -82,7 +98,7 @@ const focus1 = () => { const b = X.querySelector('.btn'); if (b) b.focus({ preve
 function showPanel(k) { panel = k; const P = X.querySelector('#pnl'), names = { calc: 'Máy tính đồ thị', ref: 'Bảng công thức', nav: 'Các câu trong phần này' }; P.innerHTML = `<div class="panel" role="dialog" aria-label="${names[k]}" style="${innerWidth > 820 ? 'top:70px;max-height:calc(100% - 150px)' : ''}"><div class="ph"><span>${names[k]}</span><button type="button" data-e="xp">Đóng</button></div><div class="pb"></div></div>`; const b = P.querySelector('.pb'); if (k === 'calc') root.Calc.mount(b); else if (k === 'ref') b.innerHTML = REF; else b.innerHTML = grid(mod()) + (S.practice ? '' : '<button class="btn s" data-e="check">Tới trang kiểm tra</button>'); X.querySelectorAll('.et [data-e]').forEach(x => { if (['calc', 'ref'].includes(x.dataset.e)) x.setAttribute('aria-pressed', x.dataset.e === k); }); }
 function goQ(i) { S.qi = i; S.phase = 'run'; if (panel === 'nav') panel = null; const math = E.get(cur()).sec === 'M'; if (!math) panel = null; keep(); draw(); X.querySelector('.eb').scrollTop = 0; }
 function setAns(v) { const m = mod(), id = cur(); if (S.practice && S.shown[id]) return; m.ans[id] = v; keep(); }
-function check() { const id = cur(), m = mod(); if (!has(m, id) || S.shown[id]) return; if (E.get(id).type === 'spr' && E.sprErr(m.ans[id])) return root.App.toast(E.sprErr(m.ans[id])); S.shown[id] = 1; const ok = E.right(E.get(id), m.ans[id]); E.record(id, ok, m.time[id]); keep(); draw(); const x = X.querySelector('#ex'); if (x) x.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+function check() { const id = cur(), m = mod(); if (!has(m, id) || S.shown[id]) return; if (E.get(id).type === 'spr' && E.sprErr(m.ans[id])) return root.App.toast(E.sprErr(m.ans[id])); S.shown[id] = 1; const ok = E.right(E.get(id), m.ans[id]); E.record(id, ok, m.time[id], m.ans[id], S.name); keep(); draw(); const x = X.querySelector('#ex'); if (x) x.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
 X.addEventListener('click', e => {
   const b = e.target.closest('button,a'); if (!b || !S) return; const m = mod();
   if (b.dataset.leave !== undefined) { e.preventDefault(); keep(); const h = b.getAttribute('href').slice(1); close(h); return; }
@@ -91,6 +107,7 @@ X.addEventListener('click', e => {
   if (b.dataset.q !== undefined) return goQ(+b.dataset.q);
   if (b.dataset.cz !== undefined) { const id = b.closest('[data-cause]').dataset.cause; E.D.err[id].cause = +b.dataset.cz; E.save(); b.parentNode.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c === b)); return; }
   switch (b.dataset.e) {
+    case 'guess': (S.gs = S.gs || {})[cur()] = 1; E.guessed(cur(), S.name); draw(); root.App.toast('Đã thêm vào sổ lỗi'); break;
     case 'go': S.phase = 'run'; last = performance.now(); keep(); draw(); break;
     case 'resume': S.phase = 'intro'; keep(); draw(); break;
     case 'hide': hide = !hide; draw(); break;
@@ -112,5 +129,5 @@ X.addEventListener('input', e => { if (e.target.id !== 'spr') return; setAns(e.t
 X.addEventListener('pointerup', e => { if (!hl) return; const p = X.querySelector('#psg'); if (!p) return; setTimeout(() => { const s = getSelection(); if (e.target.tagName === 'MARK' && s.isCollapsed) { e.target.replaceWith(...e.target.childNodes); p.normalize(); hist[cur()] = p.innerHTML; return; } if (!s.rangeCount || s.isCollapsed) return; const r = s.getRangeAt(0); if (!p.contains(r.commonAncestorContainer)) return; try { const k = document.createElement('mark'); r.surroundContents(k); hist[cur()] = p.innerHTML; s.removeAllRanges(); } catch (x) { root.App.toast('Hãy tô trong cùng một đoạn'); } }, 10); });
 document.addEventListener('keydown', e => { if (!S || X.hidden || document.getElementById('dlg').open) return; if (e.target.matches('input,textarea') || e.ctrlKey || e.metaKey || e.altKey) { if (e.key === 'Enter' && e.target.id === 'spr' && S.practice) check(); return; } if (S.phase !== 'run') return; const k = e.key.toUpperCase(), i = 'ABCD'.indexOf(k); if (i >= 0) { const b = X.querySelector(`[data-a="${i}"]`); if (b && !b.disabled) b.click(); } else if (e.key === 'ArrowRight' || (e.key === 'Enter' && e.target === document.body)) { const b = X.querySelector('[data-e=next]') || X.querySelector('[data-e=chk]'); if (b && !b.disabled) b.click(); } else if (e.key === 'ArrowLeft') { const b = X.querySelector('[data-e=prev]'); if (b && !b.disabled) b.click(); } else if (e.key === 'Escape' && panel) X.querySelector('[data-e=xp]').click(); });
 addEventListener('pagehide', () => { if (S) keep(); });
-root.Exam = { open, md, esc, tex, passage, stem, choices, explain, causeBox, tags, DN, L, mmss, ansText };
+root.Exam = { open, md, esc, tex, passage, stem, choices, explain, causeBox, said, tags, DN, L, mmss, ansText };
 })(window);

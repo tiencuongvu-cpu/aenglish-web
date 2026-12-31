@@ -1,0 +1,215 @@
+#WIC E
+P The baby penguins stood close together in the wind. Every few minutes the ones on the outside moved to the middle, and the ones in the middle moved out, so that no one had to be ______ for long.
++ cold
+- alone || Chúng đứng sát nhau, không con nào một mình.
+- hungry || Đổi chỗ không giúp hết đói.
+- late || Không hợp nghĩa.
+E Đổi chỗ tránh gió: không con nào phải lạnh lâu, cold.
+#WIC E
+P The scientist kept careful ______ of everything she saw. Each evening she wrote down the weather, the time, and the number of birds on the pond, and she did this for thirty-two years.
++ records
+- secrets || Viết ghi chép không phải giữ bí mật.
+- promises || Không có lời hứa.
+- pets || Bà quan sát chim hoang.
+E Ghi lại mỗi tối suốt 32 năm: records = ghi chép.
+#WIC E
+P Unlike most cats, tigers ______ water. On hot days they lie in rivers for hours, and they have been seen swimming several kilometers at a time. Keepers in zoos often give them deep pools for this reason.
++ enjoy
+- fear || "Unlike most cats": khác với mèo sợ nước.
+- need || Loài mèo nào cũng cần nước, không tạo khác biệt.
+- spill || Không hợp nghĩa.
+E Nằm hàng giờ dưới sông: thích nước, enjoy.
+#WIC M
+P The lawyer's argument was so ______ that no one on the jury could follow it. It moved from the price of corn to a law passed in 1720 and then to something that his aunt had once said about bees.
++ disorganized
+- convincing || Không ai theo nổi thì khó thuyết phục.
+- brief || Đi qua nhiều chuyện thì không ngắn.
+- familiar || Không giải thích vì sao không theo được.
+E Nhảy từ chuyện này sang chuyện khác: lộn xộn, disorganized.
+#WIC M
+P The two companies had been rivals for so long that news of their agreement was met with ______. Several reporters called to ask whether it was a joke.
++ disbelief
+- boredom || Gọi hỏi có phải đùa không thì không phải chán.
+- approval || Không có dấu hiệu tán thành.
+- patience || Không hợp nghĩa.
+E Hỏi "có phải chuyện đùa": không tin nổi, disbelief.
+#TSP E
+P The world's largest flower smells like rotten meat. It is called Rafflesia, and it grows in the forests of Southeast Asia. A single flower can be a meter wide. The smell is not pleasant to people, but it is useful to the plant. Flies come to it, expecting to find something to eat. Instead they carry the flower's pollen away on their backs.
+Q Which choice best describes the overall structure of the text?
++ It states a strange fact about a flower and then explains what purpose it serves.
+- It describes a problem that a flower causes and then suggests a way to solve it. || Không có giải pháp.
+- It compares the largest flower in the world with several flowers that are smaller. || Không so sánh.
+- It tells how a flower was discovered and then describes the place where it grows. || Không kể việc phát hiện.
+E Mở: hoa mùi thịt thối. Sau: mùi để dụ ruồi mang phấn.
+#TSP M
+P The following text is from Charles Dickens's 1861 novel Great Expectations. Pip, the narrator, has secretly taken food from his sister's kitchen to give to an escaped prisoner. I fully expected to find a constable in the kitchen, waiting to take me up. But not only was there no constable there, but no discovery had yet been made of the robbery. Mrs. Joe was prodigiously busy in getting the house ready for the festivities of the day, and Joe had been put upon the kitchen doorstep to keep him out of the dustpan—an article into which his destiny always led him, sooner or later, when my sister was vigorously reaping the floors of her establishment.
+Q Which choice best states the main purpose of the text?
++ To contrast the narrator's fears with the ordinary bustle that he finds
+- To show that the narrator is proud of having stolen without being seen || Anh sợ bị bắt, không tự hào.
+- To explain why the narrator's sister had sent for a police constable || Không có cảnh sát nào cả.
+- To suggest that Joe has guessed what the narrator did in the kitchen || Joe chỉ bị đuổi ra bậc cửa cho khỏi vướng.
+E Chờ cảnh sát bắt, nhưng chỉ thấy chị gái đang quét dọn chuẩn bị lễ: nỗi sợ đối lập cảnh bình thường.
+#CTC M
+P1 Cities should close some of their streets to cars on Sundays. In Bogotá, Colombia, more than a million people come out each week to walk, skate, and ride bicycles on roads that belong to cars on other days.
+P2 I run a flower shop on Main Street. On the first Sunday that the street was closed to cars, I expected to sell nothing. Instead I sold twice as many flowers as usual. People who are walking stop to look; people who are driving do not.
+Q Which choice best describes the relationship between the texts?
++ Text 2 describes an experience that gives further support to the idea in Text 1.
+- Text 2 describes an experience that shows the idea in Text 1 to be a mistake. || Bán được gấp đôi là ủng hộ.
+- Text 2 explains the history of the event in Bogotá that Text 1 mentions. || Text 2 nói về tiệm hoa, không nói về Bogotá.
+- Text 2 asks whether the event described in Text 1 is good for people's health. || Không bàn sức khỏe.
+E Text 1 đề xuất đóng đường; Text 2 kể rằng đóng đường giúp cửa hàng bán chạy.
+#CID E
+P Sloths move so slowly that tiny green plants called algae grow in their fur. The algae make the sloth hard to see among the leaves, which helps to protect it from eagles. Scientists have also found that sloths eat the algae, which contain more fat than the leaves that make up most of their food.
+Q According to the text, how do algae help to protect sloths?
++ They make sloths difficult to notice.
+- They make sloths' fur taste bad to eagles. || Không nói về vị.
+- They help sloths move more quickly. || Sloth vẫn chậm.
+- They keep sloths warm at night. || Không được nhắc tới.
+E "The algae make the sloth hard to see among the leaves".
+#CID M
+P The following text is from Elizabeth Gaskell's 1853 novel Cranford. Miss Jessie's sister, Miss Brown, is seriously ill, and Miss Jessie has just lost her father. The narrator and two friends have been caring for Miss Brown. Yet she came back almost calm as if she had gained a new strength. She put off her mourning dress, and came in, looking pale and gentle, thanking us each with a soft long pressure of the hand. She could even smile—a faint, sweet, wintry smile—as if to reassure us of her power to endure; but her look made our eyes fill suddenly with tears, more than if she had cried outright.
+Q Based on the text, how does Miss Jessie's smile affect the narrator and her friends?
++ It makes them feel her sorrow more strongly.
+- It convinces them that she is no longer sad. || Họ rưng rưng, không tin cô hết buồn.
+- It makes them angry that she seems so calm. || Không có sự giận.
+- It reminds them of how she looked as a child. || Không được nhắc tới.
+E "Her look made our eyes fill suddenly with tears, more than if she had cried outright".
+#COT E
+P After an operation, patients were once told to rest in bed for a week or more. A doctor believes that patients recover faster after an operation if they begin to walk the next day.
+Q Which finding, if true, would most directly support the doctor's belief?
++ Patients who walked the day after an operation went home two days earlier than similar patients who stayed in bed.
+- Patients who walked the day after an operation asked for more to eat and drink than patients who stayed in bed did. || Ăn nhiều hơn chưa phải là hồi phục nhanh hơn.
+- Patients who had walked a great deal before the operation were less nervous about it than the other patients were. || Nói về trước ca mổ.
+- Patients who stayed in bed after an operation had more visitors than the patients who got up to walk about did. || Số khách thăm không liên quan.
+E So sánh hai nhóm giống nhau, theo thời gian hồi phục.
+#COT M
+P Some historians think that the people of an ancient city traded with a distant island. Archaeologist Pia Holm agrees. So far, however, no written record of such trade has been found.
+Q Which finding, if true, would most directly support Holm's view?
++ Cups found in the city are made of a clay that comes only from the island.
+- Cups found in the city are painted with pictures of ships and of the sea. || Vẽ thuyền không chứng minh buôn bán với đảo đó.
+- The city was built near a harbor that was deep enough for large ships. || Có cảng không có nghĩa là buôn với đảo ấy.
+- The people of the island and the people of the city both ate a lot of fish. || Điểm chung ngẫu nhiên.
+E Vật làm từ đất sét CHỈ có ở đảo: hàng hóa đã đi từ đảo tới thành phố.
+#COQ E
+G bar
+T Visitors to a Town Museum
+R Month|Adults|Children
+R June|400|150
+R July|420|480
+R August|450|500
+R September|390|140
+P In July and August, the museum let children in for free. The number of adults changed very little during those months. The number of children, however, rose sharply: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ 150 children visited in June, but 480 visited in July.
+- 400 adults visited in June, and 420 visited in July. || Đây là người lớn.
+- 500 children visited in August, but 140 visited in September. || Cho thấy giảm, không phải tăng.
+- 450 adults visited in August, when 500 children visited. || So người lớn với trẻ em, không cho thấy sự tăng.
+E "Rose sharply" ở trẻ em: 150 (tháng 6) lên 480 (tháng 7).
+#INF E
+P A stone tool was found in a layer of earth. Above that layer was a layer of ash from a volcano. Scientists know that the volcano erupted about 40,000 years ago. New layers form on top of older ones, and nothing had disturbed the ground. The tool must therefore be ______
++ more than 40,000 years old.
+- less than 40,000 years old. || Nằm DƯỚI lớp tro thì cũ hơn.
+- made from the volcano's ash. || Không có thông tin.
+- newer than the volcano's ash. || Lớp dưới cũ hơn lớp trên.
+E Lớp dưới cũ hơn lớp trên; tro 40.000 năm nằm trên công cụ.
+#INF M
+P Drivers on one road were speeding past a school. The town painted lines across the road that were spaced closer and closer together as the road came near the school. To a driver crossing the lines, it seemed that the car was going faster and faster, and most drivers slowed down. The lines worked because they ______
++ changed the way that drivers felt their own speed.
+- made the surface of the road too rough to drive on. || Vạch sơn, không làm đường gồ ghề.
+- told drivers how far they were from the nearest school. || Vạch không có chữ hay số.
+- covered up the signs that gave the road's speed limit. || Không nói tới biển báo.
+E Vạch dày dần tạo cảm giác xe đang tăng tốc, nên tài xế giảm ga.
+#BOU E
+P Very little light reaches the deep sea, where the squid lives. The giant squid has the largest eyes of any ______ each one is about the size of a dinner plate.
++ animal;
+- animal, || Comma splice.
+- animal || Hai câu dính liền.
+- animal, because, || Dấu phẩy sau because thừa.
+E Hai mệnh đề độc lập: chấm phẩy.
+#BOU E
+P Life on her small farm follows the same order every day. In the morning, my grandmother feeds the ______ waters the tomatoes, and reads the newspaper aloud to the cat.
++ chickens,
+- chickens || Danh sách ba hành động cần phẩy sau mục đầu.
+- chickens; || Danh sách đơn giản dùng phẩy.
+- chickens: || Hai chấm cắt danh sách.
+E Ba động từ song song: feeds..., waters..., and reads...
+#BOU M
+P The teacher asked the students why the Moon seems to change ______ On some nights it is a full circle, and on others it is only a thin curve.
++ shape.
+- shape? || Câu hỏi gián tiếp ("asked... why") kết thúc bằng dấu chấm.
+- shape, || Câu chưa có dấu kết thúc.
+- shape; || Chấm phẩy không kết thúc câu.
+E "Asked why..." là câu kể có câu hỏi gián tiếp: dấu chấm.
+#BOU M
+P The view from the top of the mountain is famous, but it is not easy to enjoy. Hikers who want to see the ______ must start climbing at three o'clock in the morning.
++ sunrise from the peak
+- sunrise, from the peak, || Hikers who... cần liền với động từ; cụm from the peak không phải phần chèn thêm.
+- sunrise from the peak, || Một dấu phẩy tách chủ ngữ khỏi động từ must.
+- sunrise from the peak; || Chấm phẩy tách chủ ngữ khỏi động từ.
+E Mệnh đề who hạn định và chủ ngữ dài: không có dấu phẩy trước động từ must.
+#FSS E
+P The keys to the old church ______ always kept in a blue jar behind the bakery's counter. Anyone in the village may borrow them. They only have to write their names in a small book.
++ are
+- is || Chủ ngữ là keys (số nhiều), không phải church.
+- was || Số ít.
+- being || Không phải động từ chia.
+E The keys... are kept.
+#FSS E
+P While the soup ______ yesterday, my brother set the table and lit the candles. It was the first dinner that we had cooked for our parents.
++ was cooking
+- is cooking || Hiện tại: sai với yesterday.
+- cooks || Hiện tại: sai.
+- will cook || Tương lai: sai.
+E Hành động đang diễn ra trong quá khứ: was cooking.
+#FSS M
+P The baby elephants in the park are fed by hand because ______ mothers were killed by hunters. Keepers give them milk every three hours, day and night.
++ their
+- there || There chỉ nơi chốn.
+- they're || They're = they are.
+- its || Số ít, trong khi elephants là số nhiều.
+E Mẹ CỦA CHÚNG, số nhiều: their.
+#TRA E
+P The path to the waterfall is the only way to see the falls from below, and it is steep and slippery. ______ visitors should wear strong shoes and carry a stick.
++ Therefore,
+- However, || Lời khuyên thuận theo câu trước.
+- Meanwhile, || Không phải cùng lúc.
+- Similarly, || Không so sánh.
+E Dốc và trơn, VÌ VẬY cần giày tốt.
+#TRA E
+P My two uncles are very different. One has lived in the same house for sixty years. The other, ______ has lived in eleven countries and cannot remember all of his addresses.
++ on the other hand,
+- for example, || Đang so hai người trái nhau.
+- as a result, || Không phải hệ quả.
+- in short, || Không phải tóm tắt.
+E Hai người đối lập: on the other hand.
+#TRA M
+P Scientists thought that the frog had died out in the 1980s. No one had seen or heard one for thirty years. ______ in 2019, a student recorded a strange call beside a stream, and it was the frog's.
++ Then,
+- Therefore, || Ba mươi năm không thấy không dẫn tới việc ghi âm được.
+- For instance, || Không phải ví dụ.
+- In other words, || Không diễn đạt lại.
+E Diễn biến tiếp theo của câu chuyện: Then.
+#SYN E
+N The Great Wall of China was not built all at once.
+N Different dynasties built different parts of it.
+N The earliest parts are more than 2,000 years old.
+N Most of the wall that visitors see today was built by the Ming dynasty.
+N The Ming dynasty ruled from 1368 to 1644.
+Q The student wants to tell visitors who built most of the wall that they will see. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Most of the Great Wall that visitors see today was built by the Ming dynasty.
+- The earliest parts of the Great Wall of China are more than 2,000 years old. || Nói phần cổ nhất.
+- The Great Wall of China was built at different times by different dynasties. || Quá chung.
+- The Ming dynasty ruled China for almost three hundred years, beginning in 1368. || Không nói tới bức tường.
+E Trả lời đúng "ai xây phần khách thấy": nhà Minh.
+#SYN M
+N Bristlecone pines grow high in the mountains of the western United States.
+N Some of them are more than 4,800 years old.
+N The soil there is poor, and the wind is strong.
+N The trees grow very slowly.
+N Slow growth makes their wood hard, and insects cannot easily damage it.
+Q The student wants to explain how poor conditions help bristlecone pines live for a long time. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because poor soil and strong wind make them grow slowly, bristlecone pines have hard wood that insects cannot easily damage.
+- Bristlecone pines, some of which are more than 4,800 years old, grow high in the mountains of the western United States. || Không giải thích.
+- Bristlecone pines grow in mountains where the soil is poor and the wind is strong, but some live for more than 4,800 years. || "But" coi điều kiện xấu là trở ngại, không giải thích nó giúp ra sao.
+- The wood of bristlecone pines is hard, and the trees grow in the mountains, where there are few other kinds of trees. || Không nối điều kiện với độ cứng; ý "few other kinds" không có trong ghi chú.
+E Chuỗi nguyên nhân: điều kiện xấu, lớn chậm, gỗ cứng, sâu không phá được.

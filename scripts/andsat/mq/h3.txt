@@ -1,0 +1,681 @@
+#RAT H
+Q A cyclist travels at a constant speed of 54 kilometers per hour. How many meters does the cyclist travel in 8 seconds? (1 kilometer = 1,000 meters)
+A 120
+- 432 || Lấy $54 \cdot 8$ mà chưa đổi đơn vị nào.
+- 7200 || Chia cho 60 một lần: 1 giờ có 3,600 giây, không phải 60.
+S Đổi tốc độ: $\frac{54 \cdot 1000}{3600} = 15$ mét mỗi giây.
+S Quãng đường: $15 \cdot 8 = 120$ mét.
+K Viết đơn vị cạnh mỗi con số và gạch các đơn vị triệt tiêu. Đơn vị còn lại phải là mét.
+I Nhớ mốc: km/giờ chia 3.6 ra m/giây.
+D Gõ 54*1000/3600*8.
+V 54*1000/3600*8===A
+#RAT H
+Q A mixture contains cement, sand, and gravel in the ratio $2 : 3 : 6$ by mass. A worker uses 84 kilograms of sand to make a batch of this mixture. How many more kilograms of gravel than cement are in the batch?
++ $112$
+- $168$ || Đây là khối lượng gravel, chưa trừ cement.
+- $56$ || Đây là khối lượng cement.
+- $308$ || Đây là khối lượng của cả mẻ (11 phần).
+S Sand là 3 phần: một phần nặng $84 \div 3 = 28$ kg.
+S Gravel hơn cement $6 - 2 = 4$ phần.
+S $4 \cdot 28 = 112$ kg.
+K Tìm khối lượng của **một phần** trước. Mọi câu hỏi sau đó chỉ là đếm số phần.
+I Trừ số phần trước rồi mới nhân: chỉ một phép nhân thay vì hai.
+D Gõ 84/3*(6-2).
+V 84/3*6-84/3*2===(112)
+#RAT H
+Q A farm has an area of 1.8 square kilometers. A crop requires 25 kilograms of seed per hectare. How many kilograms of seed are needed for the entire farm? (1 kilometer = 1,000 meters; 1 hectare = 10,000 square meters)
+A 4500
+- 4.5 || Đổi km² sang m² chỉ nhân 1,000 một lần; đơn vị diện tích phải nhân **hai lần**.
+- 180 || Đây là số hecta, chưa nhân với 25.
+S $1.8 \text{ km}^2 = 1.8 \cdot 1000^2 = 1{,}800{,}000 \text{ m}^2$.
+S Số hecta: $1{,}800{,}000 \div 10{,}000 = 180$.
+S Hạt giống: $180 \cdot 25 = 4{,}500$ kg.
+K Đơn vị diện tích: hệ số đổi độ dài phải **bình phương**.
+I Mốc nhanh: 1 km² = 100 hecta.
+D Gõ 1.8*1000^2/10000*25.
+V 1.8*1e6/1e4*25===A
+#RAT H
+Q Town A has an area of 40 square miles and a population density of 350 people per square mile. Town B has an area of 60 square miles and a population density of 500 people per square mile. What is the population density, in people per square mile, of the two towns combined?
+A 440
+- 425 || Trung bình cộng của 350 và 500: chỉ đúng khi hai diện tích bằng nhau.
+- 850 || Cộng hai mật độ; mật độ không cộng được.
+S Dân số: A có $40 \cdot 350 = 14{,}000$; B có $60 \cdot 500 = 30{,}000$.
+S Tổng dân số $44{,}000$, tổng diện tích $100$.
+S Mật độ chung: $44{,}000 \div 100 = 440$.
+K Muốn gộp hai tỉ số, quay về tổng của tử và tổng của mẫu.
+I Thị trấn B rộng hơn nên kết quả phải nghiêng về 500, tức là lớn hơn 425.
+D Gõ (40*350+60*500)/100.
+V (40*350+60*500)/100===A
+#RAT X
+Q Working together at their constant rates, machines A and B make 270 parts in 3 hours. Working alone, machine A makes 240 parts in 5 hours. How many hours does it take machine B, working alone, to make 336 parts?
+A 8
+- 7 || Đây là thời gian của máy A.
+- 3.73 || Đây là thời gian khi cả hai máy cùng làm.
+S Cả hai: $270 \div 3 = 90$ mỗi giờ. Máy A: $240 \div 5 = 48$ mỗi giờ.
+S Máy B: $90 - 48 = 42$ mỗi giờ.
+S $336 \div 42 = 8$ giờ.
+K Đổi tất cả về "mỗi giờ". Tốc độ thì cộng trừ được, thời gian thì không.
+I Kiểm tra: B chậm hơn A nên phải lâu hơn 7 giờ.
+D Gõ 336/(270/3 - 240/5).
+V 336/(270/3-240/5)===A
+#RAT X
+Q The ratio of $x$ to $y$ is 4 to 5, and the ratio of $y$ to $z$ is 2 to 3. If $z - x = 42$, what is the value of $y$?
++ $60$
+- $48$ || Đây là $x$.
+- $90$ || Đây là $z$.
+- $42$ || Đây là hiệu $z - x$ đề đã cho.
+S Đưa $y$ về cùng số phần: $x : y = 8 : 10$ và $y : z = 10 : 15$.
+S $z - x$ ứng với $15 - 8 = 7$ phần: một phần là $42 \div 7 = 6$.
+S $y = 10 \cdot 6 = 60$.
+K Hai tỉ lệ chỉ ghép được khi đại lượng chung có **cùng số phần**. Lấy bội chung của 5 và 2.
+I Thử lại: $48 : 60 = 4 : 5$ và $60 : 90 = 2 : 3$.
+D Gõ 1.5y - 0.8y = 42.
+V 48/(60)===4/5 && (60)/90===2/3 && 90-48===42
+#RAT X
+Q On a map, 1 inch represents 5 miles. A forest covers an area of 3.2 square inches on the map. One ranger is assigned for every 16 square miles of the actual forest. How many rangers are assigned to the forest?
+A 5
+- 1 || Nhân tỉ lệ 5 một lần: được 16 dặm vuông thay vì 80.
+- 80 || Đây là diện tích thật, chưa chia cho 16.
+S 1 inch vuông trên bản đồ ứng với $5^2 = 25$ dặm vuông.
+S Diện tích thật: $3.2 \cdot 25 = 80$ dặm vuông.
+S Số kiểm lâm: $80 \div 16 = 5$.
+K Tỉ lệ bản đồ là tỉ lệ **độ dài**. Diện tích phải nhân với bình phương của nó.
+I Con số 1 người cho cả khu rừng là đáp án bẫy: nó vừa khít một cách đáng ngờ.
+D Gõ 3.2*5^2/16.
+V 3.2*25/16===A
+#RAT X
+Q A runner ran the first 3 miles of a course at an average pace of 8 minutes per mile and the rest of the course at an average pace of 10 minutes per mile. The runner's average pace for the entire course was 9.25 minutes per mile. How many miles long was the entire course?
+A 8
+- 5 || Đây là độ dài phần sau, chưa cộng 3 dặm đầu.
+- 6 || Coi hai phần dài bằng nhau; khi đó trung bình sẽ là 9, không phải 9.25.
+S Gọi $x$ là số dặm phần sau: tổng thời gian $24 + 10x$.
+S $24 + 10x = 9.25(3 + x)$, tức là $24 + 10x = 27.75 + 9.25x$.
+S $0.75x = 3.75$, nên $x = 5$. Cả đường: $3 + 5 = 8$ dặm.
+K Trung bình = tổng phút chia tổng dặm. Viết hai tổng, đừng lấy trung bình của hai trung bình.
+I Khoảng cách tới 9.25: 1.25 và 0.75, nên số dặm tỉ lệ $0.75 : 1.25 = 3 : 5$.
+D Gõ 24 + 10x = 9.25(3 + x), nhớ cộng 3.
+V (24+10*(A-3))/A===9.25
+#PCT H
+Q If 35% of a number is 84, what is 60% of the number?
++ $144$
+- $240$ || Đây là chính số đó, chưa lấy 60%.
+- $50.4$ || Lấy 60% của 84.
+- $29.4$ || Đây là 35% của 84.
+S Số đó: $84 \div 0.35 = 240$.
+S $0.60 \cdot 240 = 144$.
+K Hai phần trăm của **cùng một số**: có thể đi qua số đó hoặc dùng tỉ lệ thẳng.
+I Tỉ lệ thẳng: $84 \cdot \frac{60}{35} = 84 \cdot \frac{12}{7} = 144$.
+D Gõ 84/.35*.6.
+V abs(84/.35*.6-(144))<1e-9
+#PCT H
+Q During a sale, the price of a jacket is reduced by 20%. A sales tax of 6% is then added to the sale price. If the total cost of the jacket is ¤63.60, what was the original price, in dollars, of the jacket?
+A 75
+- 60 || Đây là giá đã giảm, trước thuế.
+- 73.95 || Gộp thành giảm 14%: thuế tính trên giá đã giảm nên không trừ thẳng được.
+S Hệ số nhân: $0.80 \cdot 1.06 = 0.848$.
+S $0.848p = 63.60$.
+S $p = 75$.
+K Mỗi thay đổi phần trăm là một phép nhân. Đi ngược thì chia, theo thứ tự nào cũng được.
+I Kiểm tra: $75 \to 60 \to 63.60$.
+D Gõ .8*1.06x = 63.6.
+V abs(.8*1.06*A-63.6)<1e-9
+#PCT H
+Q The enrollment at a school increased from 640 students in 2019 to 800 students in 2020. From 2020 to 2021, the enrollment decreased by the same number of students. By what percent did the enrollment decrease from 2020 to 2021?
++ $20$
+- $25$ || Đây là phần trăm **tăng** từ 2019; gốc của lần giảm là 800, không phải 640.
+- $160$ || Đây là số học sinh, chưa đổi ra phần trăm.
+- $80$ || Đây là phần trăm **còn lại** so với năm 2020.
+S Số học sinh thay đổi: $800 - 640 = 160$.
+S Lần giảm bắt đầu từ 800: $\frac{160}{800} = 0.20 = 20\%$.
+K Phần trăm thay đổi luôn chia cho giá trị **lúc bắt đầu** của lần thay đổi đó.
+I Cùng một lượng mà gốc lớn hơn thì phần trăm nhỏ hơn: đáp số phải dưới 25.
+D Gõ 160/800*100.
+V (800-640)/800*100===(20)
+#PCT H
+Q The number $a$ is 140% of the number $b$, and $b$ is 25% of the number $c$. If $a$, $b$, and $c$ are positive, $a$ is what percent of $c$? (Disregard the percent sign when entering your answer.)
+A 35
+- 165 || Cộng hai phần trăm có gốc khác nhau.
+- 560 || Chia $1.4$ cho $0.25$ thay vì nhân.
+S $a = 1.4b$ và $b = 0.25c$.
+S $a = 1.4(0.25c) = 0.35c$.
+S Vậy $a$ là 35% của $c$.
+K "Is" là dấu bằng, "of" là dấu nhân. Dịch từng câu rồi thế vào.
+I Cho $c = 100$: $b = 25$, $a = 35$.
+D Gõ 1.4*.25*100.
+V abs(1.4*.25*100-A)<1e-9
+#PCT X
+Q The number $m$ is 20% less than the number $n$, where $m > 0$. The number $n$ is $p\%$ greater than $m$. What is the value of $p$?
++ $25$
+- $20$ || Đổi chiều so sánh mà giữ nguyên phần trăm; gốc so sánh đã đổi từ $n$ sang $m$.
+- $80$ || Đây là $m$ tính theo phần trăm của $n$.
+- $125$ || Đây là $n$ tính theo phần trăm của $m$; "greater than" thì phải trừ 100.
+S $m = 0.8n$, nên $n = \frac{m}{0.8} = 1.25m$.
+S $n$ lớn hơn $m$ là $25\%$, nên $p = 25$.
+K Chữ đứng sau "than" là gốc 100%. Đổi gốc thì phần trăm đổi theo.
+I Cho $n = 100$: $m = 80$, chênh lệch 20 so với 80 là một phần tư.
+D Gõ (1/.8-1)*100.
+V abs((1/.8-1)*100-(25))<1e-9
+#PCT X
+Q Of the members of a club, 60% were adults and the rest were children. After 30 more children joined the club and no other changes were made, 50% of the members were adults. How many members did the club have before the 30 children joined?
+A 150
+- 90 || Đây là số người lớn.
+- 180 || Đây là số thành viên **sau khi** 30 em gia nhập.
+S Số người lớn không đổi: $0.6N = 0.5(N + 30)$.
+S $0.1N = 15$.
+S $N = 150$.
+K Tìm đại lượng **không đổi** (ở đây là người lớn) và viết nó theo hai cách.
+I Kiểm tra: 90 người lớn, 60 trẻ em; thêm 30 trẻ em thì thành 90 và 90.
+D Gõ .6x = .5(x + 30).
+V abs(.6*A-.5*(A+30))<1e-9
+#PCT X
+Q A store bought 200 shirts for ¤12 each. It sold 70% of the shirts for ¤18 each and sold the remaining shirts for a lower price of $p$ dollars each. The total amount received from selling all the shirts was 25% greater than the total amount the store paid for them. What is the value of $p$?
+A 8
+- 15 || Đây là giá trung bình cần bán mỗi áo để lời 25%.
+- 9 || Đoán nửa giá của 18; hãy lập phương trình doanh thu.
+S Tiền mua: $200 \cdot 12 = 2{,}400$. Doanh thu cần có: $1.25 \cdot 2{,}400 = 3{,}000$.
+S 140 áo bán giá 18 được $2{,}520$. Còn thiếu $480$.
+S 60 áo còn lại: $p = 480 \div 60 = 8$.
+K Bài nhiều bước: ghi ba con số tiền vào, tiền ra, còn thiếu. Phần trăm chỉ xuất hiện một lần ở doanh thu.
+I Trung bình cần 15. 70% áo thừa 3 đô mỗi áo, 30% phải thiếu $\frac{0.7 \cdot 3}{0.3} = 7$: $15 - 7 = 8$.
+D Gõ 140*18 + 60x = 1.25*2400.
+V 140*18+60*A===1.25*2400
+#PCT X
+Q When the positive number $x$ is increased by 40%, the result is equal to the result when the number $y$ is decreased by 30%. The number $y$ is what percent of $x$? (Disregard the percent sign when entering your answer.)
+A 200
+- 170 || Cộng $100 + 40 + 30$; hai phần trăm có gốc khác nhau.
+- 50 || Đây là $x$ tính theo phần trăm của $y$.
+S $1.4x = 0.7y$.
+S $y = \frac{1.4}{0.7}x = 2x$.
+S $y$ là 200% của $x$.
+K Dịch mỗi vế thành một phép nhân rồi mới so sánh.
+I Cho $x = 100$: $140 = 0.7y$, nên $y = 200$.
+D Gõ 1.4/.7*100.
+V abs(1.4/.7*100-A)<1e-9
+#DAT1 H
+Q The box plots summarize the values in data set A and data set B. Which statement best compares the two data sets?
+G =boxes([['A',10,20,25,35,50],['B',5,22,30,34,60]],0,70,10,'Value')
++ A has the greater interquartile range, and B has the greater range.
+- A has the greater interquartile range, and A has the greater range. || Khoảng biến thiên: A là $50 - 10 = 40$, B là $60 - 5 = 55$.
+- B has the greater interquartile range, and B has the greater range. || Khoảng tứ phân vị: A là $35 - 20 = 15$, B là $34 - 22 = 12$.
+- B has the greater interquartile range, and A has the greater range. || Đảo cả hai so sánh: hộp cho khoảng tứ phân vị, râu cho khoảng biến thiên.
+S Khoảng tứ phân vị là chiều dài hộp: A $= 35 - 20 = 15$; B $= 34 - 22 = 12$.
+S Khoảng biến thiên là từ đầu râu này sang đầu râu kia: A $= 40$; B $= 55$.
+K Hai số đo độ trải: hộp cho IQR, râu cho range. Tính riêng từng cái.
+I So bằng mắt chiều dài hộp trước để loại hai đáp án.
+D Câu này đọc hình, không cần máy tính.
+V 35-20>34-22 && 50-10<60-5
+#DAT1 H
+Q The table shows the distribution of ratings given to a movie by a group of viewers. The mean of the ratings is 3.125. What is the value of $n$?
+G =table([['Rating','Number of viewers'],['1','2'],['2','4'],['3','$n$'],['4','5'],['5','3']])
+A 10
+- 24 || Đây là tổng số người xem.
+- 1 || Cho trung bình 3.2 thay vì 3.125 (làm tròn quá sớm).
+S Tổng điểm: $2 + 8 + 3n + 20 + 15 = 45 + 3n$. Số người: $14 + n$.
+S $45 + 3n = 3.125(14 + n) = 43.75 + 3.125n$.
+S $1.25 = 0.125n$, nên $n = 10$.
+K Mean từ bảng tần số: tổng của (giá trị × tần số) chia cho tổng tần số.
+I Cân bằng quanh 3: các mức khác 3 lệch tổng $-4 - 4 + 5 + 6 = 3$. Trung bình lệch $\frac{3}{N} = 0.125$, nên $N = 24$ và $n = 10$.
+D Gõ (45 + 3x)/(14 + x) = 3.125.
+V (45+3*A)/(14+A)===3.125
+#DAT1 H
+Q The list shows the 7 values in a data set.\n$12,\ 14,\ 15,\ 15,\ 17,\ 18,\ 49$\nIf the value 49 is removed from the data set, which of the following describes the effect on the mean and the median?
++ The mean decreases, and the median does not change.
+- The mean decreases, and the median decreases. || Trung vị của 6 số còn lại là trung bình của 15 và 15, vẫn bằng 15.
+- The mean does not change, and the median decreases. || Bỏ số lớn nhất thì tổng giảm mạnh, trung bình phải giảm.
+- The mean and the median do not change. || 49 lớn hơn hẳn trung bình 20, bỏ đi thì trung bình giảm.
+S Trước: tổng 140, trung bình $140 \div 7 = 20$; trung vị là số thứ tư, 15.
+S Sau: tổng 91, trung bình $91 \div 6 \approx 15.2$; trung vị là $\frac{15 + 15}{2} = 15$.
+K Giá trị ngoại lệ kéo trung bình đi xa, nhưng hầu như không động tới trung vị.
+I Hai số 15 đứng cạnh nhau ở giữa: trung vị chắc chắn không đổi.
+D Gõ median([12,14,15,15,17,18]) và mean([12,14,15,15,17,18]).
+V (12+14+15+15+17+18+49)/7===20 && 91/6<20
+#DAT1 H
+Q The mean score of 20 students on a test was 78. Four of the students retook the test, and each of their scores increased by 15 points. The scores of the other students did not change. What is the new mean score of the 20 students?
++ $81$
+- $93$ || Cộng 15 vào trung bình: chỉ đúng khi cả 20 em cùng tăng.
+- $78.75$ || Chỉ tính một em tăng điểm: $15 \div 20$.
+- $138$ || Cộng cả 60 điểm vào trung bình, quên chia cho 20.
+S Tổng điểm tăng: $4 \cdot 15 = 60$.
+S Trung bình tăng: $60 \div 20 = 3$.
+S $78 + 3 = 81$.
+K Trung bình thay đổi = tổng thay đổi chia cho **toàn bộ** số người.
+I Không cần tính tổng ban đầu 1,560.
+D Gõ 78 + 4*15/20.
+V (78*20+60)/20===(81)
+#DAT1 X
+Q A list contains 9 different integers. The median of the list is 40. What is the least possible value of the sum of the 5 greatest integers in the list?
+A 210
+- 200 || Cho cả 5 số bằng 40; đề nói các số **khác nhau**.
+- 170 || Chỉ cộng 4 số lớn hơn trung vị, quên chính số 40.
+S Trung vị của 9 số là số thứ năm: 40. Năm số lớn nhất gồm 40 và bốn số lớn hơn nó.
+S Muốn tổng nhỏ nhất: $40, 41, 42, 43, 44$.
+S Tổng: $210$.
+K Đánh số vị trí từ 1 đến 9 rồi đặt 40 vào ô thứ 5. Ô nào thuộc nhóm "5 greatest"?
+I Tổng 5 số liên tiếp bằng 5 lần số ở giữa: $5 \cdot 42 = 210$.
+D Gõ total([40...44]).
+V 40+41+42+43+44===A
+#DAT1 X
+Q The mean of a list of 10 numbers is $m$. When one of the numbers, 46, is replaced by 16, the mean of the new list is $0.9m$. What is the value of $m$?
++ $30$
+- $27$ || Đây là trung bình mới, $0.9m$.
+- $3$ || Đây là mức giảm của trung bình.
+- $31$ || Đây là trung bình cộng của 46 và 16.
+S Tổng cũ: $10m$. Tổng mới: $10m - 46 + 16 = 10m - 30$.
+S Trung bình mới: $\frac{10m - 30}{10} = 0.9m$, nên $10m - 30 = 9m$.
+S $m = 30$.
+K Mọi bài trung bình có thay đổi: quay về **tổng**.
+I Trung bình giảm $30 \div 10 = 3$, và mức giảm đó là $0.1m$.
+D Gõ (10x - 30)/10 = .9x.
+V abs((10*(30)-30)/10-.9*(30))<1e-9
+#DAT1 X
+Q The table shows the number of pets owned by each family in a survey, where $n$ is a constant. If the median number of pets is 1, what is the greatest possible value of $n$?
+G =table([['Number of pets','Number of families'],['0','7'],['1','9'],['2','$n$'],['3','4'],['4','2']])
+A 9
+- 10 || Với $n = 10$ có 32 gia đình: hai số ở giữa là 1 và 2, trung vị là 1.5.
+- 8 || Vẫn thỏa mãn nhưng chưa phải lớn nhất.
+S Tổng số gia đình: $22 + n$. Có $7 + 9 = 16$ gia đình có tối đa 1 con vật.
+S Trung vị là 1 khi (các) vị trí ở giữa không vượt quá 16.
+S $n = 9$: 31 gia đình, vị trí giữa là 16, đúng bằng 1. $n = 10$: 32 gia đình, vị trí 16 và 17 cho $\frac{1 + 2}{2} = 1.5$.
+S Vậy $n$ lớn nhất là 9.
+K Cộng dồn tần số để biết giá trị 1 kết thúc ở vị trí nào. Rồi đẩy vị trí giữa tới đúng chỗ đó.
+I Xét cả trường hợp số gia đình lẻ và chẵn: hai trường hợp có vị trí giữa khác nhau.
+D Thử n = 9 và n = 10 bằng cách đếm; nhẩm nhanh hơn gõ.
+V (()=>{const md=n=>{const a=[].concat(Array(7).fill(0),Array(9).fill(1),Array(n).fill(2),[3,3,3,3,4,4]),k=a.length;return k%2?a[(k-1)/2]:(a[k/2-1]+a[k/2])/2};return md(A)===1&&md(A+1)!==1&&md(40)!==1})()
+#DAT1 X
+Q The dot plots show data set A and data set B, each with 10 values. Data set C is created by adding 6 to each value in data set B. Which statement correctly compares data set A and data set C?
+G =dots(1,[1,2,4,2,1],'Data set A')+dots(1,[3,2,0,2,3],'Data set B')
++ C has the greater mean, and C has the greater standard deviation.
+- C has the greater mean, and the standard deviations are equal. || Cộng 6 không đổi độ lệch chuẩn của B, nhưng B vốn đã trải rộng hơn A.
+- The means are equal, and C has the greater standard deviation. || A và B cùng trung bình 3; sau khi cộng 6 thì C có trung bình 9.
+- C has the greater mean, and A has the greater standard deviation. || Các chấm của A tập trung quanh 3, nên độ lệch chuẩn của A nhỏ hơn.
+S A và B đều đối xứng quanh 3 nên cùng trung bình 3. C có trung bình $3 + 6 = 9$.
+S B có nhiều giá trị ở hai đầu, A tập trung ở giữa: độ lệch chuẩn của B lớn hơn.
+S Cộng hằng số không đổi độ lệch chuẩn, nên C cũng trải rộng hơn A.
+K Làm hai việc riêng: so A với B trước, rồi mới xét phép cộng làm thay đổi cái gì.
+I Độ lệch chuẩn hỏi "các chấm cách tâm bao xa". Không cần tính.
+D Gõ stdev([1,2,2,3,3,3,3,4,4,5]) và stdev([1,1,1,2,2,4,4,5,5,5]).
+V (()=>{const sd=a=>{const m=a.reduce((x,y)=>x+y)/a.length;return sqrt(a.reduce((x,y)=>x+(y-m)**2,0))};return sd([1,2,2,3,3,3,3,4,4,5])<sd([7,7,7,8,8,10,10,11,11,11])})()
+#DAT2 H
+Q The scatterplot shows 6 data points and a line of best fit. For the data point where the actual $y$-value exceeds the predicted $y$-value by the greatest amount, what is the $x$-value?
+G =graph({box:[0,8,0,14],sy:2,fn:[x=>1.5*x+2],pts:[[1,4],[2,4],[3,8],[4,7],[5,10.5],[6,10]],alt:'Scatterplot with a line of best fit'})
+A 3
+- 5 || Điểm này cao nhất, nhưng chỉ cao hơn đường 1 đơn vị.
+- 2 || Điểm này nằm **dưới** đường: thực tế nhỏ hơn dự đoán.
+S Thực tế lớn hơn dự đoán: chỉ xét các điểm **trên** đường, tại $x = 1$, $x = 3$ và $x = 5$.
+S Khoảng cách dọc tới đường: khoảng 0.5, 1.5 và 1.
+S Lớn nhất tại $x = 3$.
+K Đo theo chiều **dọc** từ đường tới điểm. Điểm cao nhất chưa chắc là điểm xa đường nhất.
+I Loại ngay ba điểm nằm dưới đường.
+D Đọc hình là đủ.
+V [[1,4],[3,8],[5,10.5]].every(([x,y])=>y-1.5*x-2<=8-1.5*A-2)
+#DAT2 H
+Q The table shows the number of members of an online group at the end of each of 4 years. Which statement best describes the relationship between year and number of members?
+G =table([['Year','Members'],['0','$400$'],['1','$440$'],['2','$484$'],['3','$532$']])
++ Exponential, with an increase of about 10% each year
+- Exponential, with an increase of about 40% each year || Mức tăng năm đầu là 40 **người**, tức 10% của 400.
+- Linear, with an increase of about 40 members each year || Mức tăng lần lượt là 40, 44, 48: không đều.
+- Linear, with an increase of about 10 members each year || Lẫn 10% với 10 người.
+S Hiệu liên tiếp: 40, 44, 48: tăng dần, không phải bậc nhất.
+S Tỉ số liên tiếp: $1.10$, $1.10$, $1.10$: hàm mũ, tăng 10% mỗi năm.
+K Kiểm tra hiệu trước: đều nhau là bậc nhất. Không đều thì kiểm tra tỉ số.
+I $440 = 400 \cdot 1.1$ và $484 = 440 \cdot 1.1$: hai phép là đủ.
+D Nhập bảng, gõ y1 ~ a*b^(x1), đọc b.
+V 440/400===484/440 && round(484*1.1)===532
+#DAT2 H
+Q The equation $y = 12.4 - 0.35x$ defines a line of best fit for a data set, where $x$ is the distance, in miles, from a city center and $y$ is the rent, in dollars per square foot. According to the line, how does the predicted rent change, in dollars per square foot, when the distance increases by 8 miles?
++ It decreases by 2.80.
+- It decreases by 0.35. || Đây là mức thay đổi cho **mỗi** dặm.
+- It decreases by 9.60. || Đây là giá dự đoán tại $x = 8$, không phải mức thay đổi.
+- It increases by 2.80. || Hệ số góc âm nên giá giảm.
+S Hệ số góc $-0.35$: mỗi dặm xa hơn, giá dự đoán giảm 0.35.
+S 8 dặm: $-0.35 \cdot 8 = -2.80$.
+K Hỏi **mức thay đổi** thì chỉ cần hệ số góc. Hằng số 12.4 không tham gia.
+I Loại đáp án "increases" ngay từ dấu của hệ số góc.
+D Gõ f(x) = 12.4 - .35x rồi f(8) - f(0).
+V abs(-.35*8+2.8)<1e-9
+#DAT2 H
+Q The scatterplot shows the relationship between two variables, $x$ and $y$. Which equation is the most appropriate model for the data shown?
+G =graph({box:[0,9,0,12],sy:2,fn:[],pts:[[1,4.4],[2,7.1],[3,8.4],[4,9.1],[5,8.6],[6,6.9],[7,4.6]],alt:'Scatterplot of seven points that rise and then fall'})
++ $y = -0.5x^2 + 4x + 1$
+- $y = 0.5x^2 - 4x + 17$ || Hệ số của $x^2$ dương: parabol mở lên, dữ liệu thì lên rồi xuống.
+- $y = -0.5x^2 - 4x + 1$ || Đỉnh ở $x = -4$; đỉnh của dữ liệu ở khoảng $x = 4$.
+- $y = 4x + 1$ || Đường thẳng không thể tăng rồi giảm.
+S Dữ liệu tăng rồi giảm: parabol mở **xuống**, hệ số của $x^2$ âm.
+S Đỉnh ở khoảng $x = 4$: $-\frac{b}{2a} = 4$, đúng với $a = -0.5$, $b = 4$.
+S Kiểm tra: tại $x = 4$ hàm bằng $-8 + 16 + 1 = 9$, khớp với hình.
+K Hai câu hỏi: mở lên hay xuống, và đỉnh ở đâu.
+I Khi $a$ âm mà đỉnh nằm bên phải trục $y$ thì $b$ phải dương.
+D Nhập các điểm rồi vẽ từng đáp án lên cùng hình.
+V abs(-.5*16+16+1-9.1)<.5 && abs(-.5+4+1-4.4)<.5
+#DAT2 X
+Q A line of best fit for a data set passes through the point $(0, 12)$ in the $xy$-plane. For the data point $(6, 21)$, the actual $y$-value is 3 less than the $y$-value predicted by the line. What is the slope of the line of best fit?
++ $2$
+- $1.5$ || Coi điểm $(6, 21)$ nằm trên đường.
+- $1$ || Sai chiều: lấy giá trị dự đoán là $21 - 3 = 18$.
+- $3$ || Đây là độ chênh giữa thực tế và dự đoán.
+S Thực tế nhỏ hơn dự đoán 3 đơn vị: dự đoán tại $x = 6$ là $21 + 3 = 24$.
+S Đường đi qua $(0, 12)$ và $(6, 24)$.
+S Hệ số góc: $\frac{24 - 12}{6} = 2$.
+K Viết "actual = predicted − 3" ra giấy rồi mới tính. Đây là câu tiếng Anh, không phải câu toán khó.
+I Điểm nằm dưới đường, nên đường phải dốc hơn đường nối hai điểm (1.5).
+D Nhập (0, 12), (6, 24), gõ y1 ~ mx1 + b.
+V 12+(2)*6-3===21
+#DAT2 X
+Q The function $P(t) = a(1.2)^t$, where $a$ is a constant, is used to model the number of users of an app $t$ months after it was released. The model predicts 720 users 2 months after the release. How many more users does the model predict 3 months after the release than 1 month after the release?
++ $264$
+- $144$ || Đây là mức tăng từ tháng 2 đến tháng 3.
+- $288$ || Coi mức tăng mỗi tháng đều là 144; hàm mũ tăng không đều.
+- $120$ || Đây là mức tăng từ tháng 1 đến tháng 2.
+S $P(3) = 720 \cdot 1.2 = 864$.
+S $P(1) = 720 \div 1.2 = 600$.
+S $864 - 600 = 264$.
+K Có giá trị ở tháng 2 thì tiến một bước (nhân 1.2) và lùi một bước (chia 1.2). Không cần tìm $a$.
+I $P(0) = 500$ là giá trị ban đầu; tính ra để kiểm tra: $500, 600, 720, 864$.
+D Gõ 720*1.2 - 720/1.2.
+V abs(720*1.2-720/1.2-(264))<1e-9
+#DAT2 X
+Q Two models are used to predict the value of an investment of ¤1,000. According to model A, the value increases by ¤80 each year. According to model B, the value increases by 8% each year. After 2 years, how much greater, in dollars, is the value predicted by model B than the value predicted by model A?
+A 6.4
+- 0 || Hai mô hình bằng nhau sau **1** năm; từ năm thứ hai mô hình B tính 8% trên 1,080.
+- 86.4 || Đây là mức tăng của mô hình B trong năm thứ hai.
+S Mô hình A: $1000 + 2(80) = 1160$.
+S Mô hình B: $1000(1.08)^2 = 1166.40$.
+S Chênh lệch: $6.40$.
+K Tuyến tính cộng cùng một số; mũ nhân cùng một số. Chênh lệch là phần "lãi của lãi".
+I Lãi của lãi: $8\%$ của 80 đô là 6.40.
+D Gõ 1000*1.08^2 - (1000 + 160).
+V abs(1000*1.08**2-1160-A)<1e-6
+#DAT2 X
+Q For a set of data, $x$ is time, in minutes, and $y$ is distance, in meters. The slope of the line of best fit for the data is 45. If the same data are graphed with time in hours and distance in kilometers, what is the slope of the new line of best fit? (1 kilometer = 1,000 meters)
+A 2.7
+- 2700 || Đổi phút sang giờ nhưng quên đổi mét sang kilômét.
+- 0.75 || Chia cho 60 thay vì nhân: một giờ đi được **nhiều** hơn một phút.
+S Hệ số góc 45 nghĩa là 45 mét mỗi phút.
+S Mỗi giờ: $45 \cdot 60 = 2{,}700$ mét.
+S Đổi ra kilômét: $2{,}700 \div 1{,}000 = 2.7$.
+K Hệ số góc có đơn vị: đơn vị của $y$ trên đơn vị của $x$. Đổi trục là đổi đơn vị của một tốc độ.
+I Ước lượng: 2.7 km mỗi giờ là tốc độ đi bộ chậm, hợp lý với 45 mét mỗi phút.
+D Gõ 45*60/1000.
+V 45*60/1000===A
+#PRB H
+Q The table summarizes the ages and membership status of 200 visitors to a museum. If a visitor who is not a member is selected at random, what is the probability that the visitor is 30 years old or older?
+G =table([['','Under 30','30 or older','Total'],['Member','48','72','120'],['Not a member','30','50','80'],['Total','78','122','200']])
++ $\frac{5}{8}$
+- $\frac{1}{4}$ || Chia cho cả 200 người; đề đã giới hạn trong nhóm không phải thành viên.
+- $\frac{25}{61}$ || Đảo điều kiện: chia cho số người từ 30 tuổi trở lên.
+- $\frac{3}{5}$ || Đọc nhầm hàng: đây là tỉ lệ trong nhóm thành viên.
+S Nhóm được chọn: "not a member", tổng 80. Đây là mẫu số.
+S Trong đó 30 tuổi trở lên: 50.
+S Xác suất: $\frac{50}{80} = \frac{5}{8}$.
+K Cụm sau "If a visitor who is…" cho mẫu số. Khoanh đúng một hàng trước khi nhìn sang chỗ khác.
+I Che các hàng còn lại bằng tay hoặc bằng công cụ gạch.
+D Gõ 50/80 rồi đổi sang phân số.
+V 50/80===(5/8)
+#PRB H
+Q A jar contains 40 marbles. The probability of selecting a blue marble at random from the jar is $\frac{3}{8}$. If 5 marbles that are not blue are removed from the jar, what is the probability of selecting a blue marble at random from the marbles that remain?
+A 3/7
+- 3/8 || Quên rằng tổng số bi đã giảm.
+- 2/7 || Bớt cả 5 bi khỏi số bi xanh; đề bỏ đi bi **không** xanh.
+S Số bi xanh: $\frac{3}{8} \cdot 40 = 15$, không đổi.
+S Số bi còn lại: $40 - 5 = 35$.
+S Xác suất mới: $\frac{15}{35} = \frac{3}{7}$.
+K Đổi xác suất ra số lượng, sửa số lượng, rồi mới tính lại xác suất.
+I Bớt bi không xanh thì xác suất xanh phải tăng: đáp số lớn hơn $\frac{3}{8}$.
+D Gõ 15/35.
+V 15/35===A
+#PRB H
+Q A factory has two production lines. Line A made 500 parts, 4% of which are defective. Line B made 300 parts, 6% of which are defective. If one of the defective parts is selected at random, what is the probability that it was made by line B?
++ $\frac{9}{19}$
+- $\frac{3}{50}$ || Đây là xác suất một sản phẩm của line B bị lỗi: điều kiện ngược.
+- $\frac{3}{8}$ || Đây là tỉ lệ sản phẩm của line B trong **tất cả** sản phẩm.
+- $\frac{10}{19}$ || Đây là xác suất sản phẩm lỗi đến từ line A.
+S Số lỗi: line A $0.04 \cdot 500 = 20$; line B $0.06 \cdot 300 = 18$.
+S Tổng số lỗi: 38.
+S Xác suất: $\frac{18}{38} = \frac{9}{19}$.
+K Đổi phần trăm ra số lượng thật, rồi câu xác suất thành một phép đếm.
+I Hai line có số lỗi gần bằng nhau nên đáp số phải gần $\frac{1}{2}$.
+D Gõ 18/38, đổi sang phân số.
+V abs(18/38-(9/19))<1e-12
+#PRB H
+Q Of 120 people surveyed, 70 drink coffee, 55 drink tea, and 25 drink both coffee and tea. If one of the 120 people is selected at random, what is the probability that the person drinks neither coffee nor tea?
+A 1/6
+- 5/24 || Đây là xác suất uống **cả hai**.
+- 5/6 || Đây là xác suất uống ít nhất một loại.
+S Uống ít nhất một loại: $70 + 55 - 25 = 100$.
+S Không uống loại nào: $120 - 100 = 20$.
+S Xác suất: $\frac{20}{120} = \frac{1}{6}$.
+K 25 người uống cả hai đã bị đếm hai lần, nên trừ đi một lần.
+I Vẽ hai vòng tròn giao nhau, điền số 25 vào phần chung trước.
+D Gõ (120-(70+55-25))/120.
+V abs(20/120-A)<1e-12
+#PRB X
+Q The table shows the numbers of small and large shirts of two colors in a store, where $x$ is a constant. The probability that a red shirt selected at random is small is equal to the probability that a blue shirt selected at random is small. What is the value of $x$?
+G =table([['','Small','Large'],['Red','18','27'],['Blue','$x$','45']])
+A 30
+- 18 || Cho hai **số lượng** bằng nhau; đề cho hai xác suất bằng nhau.
+- 36 || Cộng thêm 18 vì cột Large tăng 18; tỉ lệ thì phải nhân.
+S Red: $\frac{18}{18 + 27} = \frac{2}{5}$.
+S Blue: $\frac{x}{x + 45} = \frac{2}{5}$, nên $5x = 2x + 90$.
+S $x = 30$.
+K Hai xác suất có điều kiện bằng nhau thì tỉ số small : large của hai hàng cũng bằng nhau.
+I $18 : 27 = 2 : 3$, nên $x = \frac{2}{3} \cdot 45 = 30$.
+D Gõ x/(x + 45) = 18/45.
+V A/(A+45)===18/45
+#PRB X
+Q The ratio of red tiles to blue tiles in a box is 2 to 3. After 10 red tiles are added to the box, the probability of selecting a red tile at random from the box is $\frac{1}{2}$. If the box contains only red and blue tiles, how many tiles were in the box before the 10 red tiles were added?
++ $50$
+- $60$ || Đây là số viên **sau khi** thêm.
+- $20$ || Đây là số viên đỏ ban đầu.
+- $10$ || Đây là số viên của một phần, chưa nhân với 5.
+S Gọi số viên là $2k$ đỏ và $3k$ xanh.
+S Xác suất $\frac{1}{2}$ nghĩa là đỏ bằng xanh: $2k + 10 = 3k$, nên $k = 10$.
+S Ban đầu: $5k = 50$ viên.
+K Xác suất một nửa với hai màu nghĩa là hai màu bằng nhau. Dịch như vậy thì không cần phân số.
+I Kiểm tra: 20 đỏ, 30 xanh; thêm 10 đỏ thành 30 và 30.
+D Gõ (2x + 10)/(5x + 10) = 1/2, rồi nhân 5.
+V (2*(50)/5+10)/((50)+10)===1/2
+#PRB X
+Q Of the emails received by an office, 40% are advertisements. A filter flags 90% of the advertisements and 5% of the other emails. If a flagged email is selected at random, what is the probability that it is an advertisement?
+A 12/13
+- 9/10 || Đảo điều kiện: đây là xác suất một quảng cáo bị gắn cờ.
+- 9/25 || Đây là xác suất một email bất kỳ vừa là quảng cáo vừa bị gắn cờ.
+S Cho tổng là 1,000 email: 400 quảng cáo, 600 email khác.
+S Bị gắn cờ: $0.9 \cdot 400 = 360$ quảng cáo và $0.05 \cdot 600 = 30$ email khác.
+S Xác suất: $\frac{360}{390} = \frac{12}{13}$.
+K Chỉ có phần trăm thì tự chọn một tổng đẹp. 1,000 giúp mọi số đều nguyên.
+I Mẫu số là **mọi** email bị gắn cờ, gồm cả những email bị gắn nhầm.
+D Gõ .36/(.36 + .03).
+V abs(.4*.9/(.4*.9+.6*.05)-A)<1e-12
+#PRB X
+Q In a group of 60 students, $2x$ students are in the band, $x + 9$ students are in the choir, 6 students are in both, and 12 students are in neither. If one of the 60 students is selected at random, what is the probability that the student is in the band but not in the choir?
+A 2/5
+- 1/2 || Đây là xác suất ở trong band, còn gồm cả 6 em ở cả hai nhóm.
+- 3/10 || Đây là xác suất chỉ ở trong choir.
+S Ở ít nhất một nhóm: $60 - 12 = 48$.
+S $2x + (x + 9) - 6 = 48$, nên $3x = 45$ và $x = 15$.
+S Band có 30 em, trong đó 6 em ở cả hai: chỉ band là 24.
+S Xác suất: $\frac{24}{60} = \frac{2}{5}$.
+K Trừ phần chung một lần khi tính "ít nhất một". Trừ phần chung lần nữa khi tính "chỉ một".
+I Vẽ hai vòng tròn, điền 6 ở giữa và 12 ở ngoài trước.
+D Gõ 2x + x + 9 - 6 + 12 = 60.
+V 30+24-6+12===60 && 24/60===A
+#INFS H
+Q In a random sample of 400 of the 12,000 registered voters in a town, 55% support a proposal. The margin of error associated with this estimate is 3 percentage points. Based on the sample, what is the greatest plausible number of registered voters in the town who support the proposal?
++ $6{,}960$
+- $6{,}600$ || Dùng 55%: đây là ước lượng ở giữa, chưa phải giá trị lớn nhất hợp lý.
+- $232$ || Lấy 58% của **mẫu** 400 người thay vì cả thị trấn.
+- $6{,}240$ || Dùng 52%: đây là số **nhỏ nhất** hợp lý.
+S Khoảng hợp lý: $55\% \pm 3\%$, tức là từ 52% đến 58%.
+S Giá trị lớn nhất cho cả tổng thể: $0.58 \cdot 12{,}000 = 6{,}960$.
+K Phần trăm đến từ mẫu, nhưng nhân với **tổng thể**. Xác định hai con số người trước khi bấm máy.
+I "Greatest plausible": cộng biên sai số. "Least plausible": trừ.
+D Gõ .58*12000.
+V abs(.58*12000-(6960))<1e-6
+#INFS H
+Q A researcher used a random sample of 150 households in a city to estimate the mean monthly water use of all households in the city. Which change to the study would most likely result in a smaller margin of error?
++ Using a random sample of 600 households in the city
+- Using a random sample of 60 households in the city || Mẫu nhỏ hơn cho biên sai số lớn hơn.
+- Using the 600 households closest to the researcher's office || Mẫu lớn nhưng không ngẫu nhiên: kết quả dễ bị lệch, không dùng để ước lượng cho cả thành phố được.
+- Using a random sample of 150 households in a larger city || Cỡ mẫu không đổi, và tổng thể đã khác.
+S Biên sai số giảm khi **cỡ mẫu** tăng, với điều kiện mẫu vẫn ngẫu nhiên.
+S Mẫu 600 hộ chọn ngẫu nhiên từ đúng thành phố đó thỏa cả hai.
+K Kiểm tra hai điều kiện: vẫn "random" và vẫn đúng tổng thể. Rồi mới xem cỡ mẫu.
+I Mẫu lớn gấp 4 thì biên sai số còn khoảng một nửa.
+V 600>150
+#INFS H
+Q Based on a random sample of workers in a city, the mean commute time of all workers in the city is estimated to be 23.4 minutes, with an associated margin of error of 1.2 minutes. Which conclusion is best supported?
++ It is plausible that the mean commute time of all workers in the city is 24 minutes.
+- It is plausible that the mean commute time of all workers in the city is 26 minutes. || 26 nằm ngoài khoảng 22.2 đến 24.6.
+- Every worker in the city has a commute time between 22.2 and 24.6 minutes. || Biên sai số nói về **trung bình**, không nói về từng người.
+- The mean commute time of all workers in the city is exactly 23.4 minutes. || Mẫu chỉ cho ước lượng, không cho con số chính xác.
+S Khoảng hợp lý cho trung bình tổng thể: $23.4 \pm 1.2$, từ 22.2 đến 24.6.
+S 24 nằm trong khoảng này, nên là giá trị hợp lý.
+K Viết hai đầu mút ra trước. Đáp án có "every" hoặc "exactly" gần như luôn sai.
+I Loại hai đáp án sai về ý trước, rồi so số.
+V 24>22.2 && 24<24.6 && 26>24.6
+#INFS H
+Q A company selected 90 of its 1,500 employees at random and asked whether they use public transportation. Of those selected, 36 said yes. Based on this survey, what is the best estimate of the number of employees of the company who do NOT use public transportation?
++ $900$
+- $600$ || Đây là ước lượng số người **có** dùng.
+- $54$ || Đây là số người trả lời không trong mẫu, chưa suy ra cả công ty.
+- $36$ || Đây là số người **có** dùng trong mẫu.
+S Trong mẫu, số người không dùng: $90 - 36 = 54$, tỉ lệ $\frac{54}{90} = 0.6$.
+S Cả công ty: $0.6 \cdot 1{,}500 = 900$.
+K Chữ NOT viết hoa: gạch chân, rồi đổi sang phần còn lại ngay từ trong mẫu.
+I $1500 \div 90$ không đẹp, nên đi qua tỉ lệ 0.6 thay vì qua hệ số phóng to.
+D Gõ 54/90*1500.
+V 54/90*1500===(900)
+#INFS X
+Q Based on a random sample from each of two cities, it is estimated that 44% of the adults in city A and 49% of the adults in city B exercise daily. The margin of error for each estimate is 3 percentage points. Which conclusion is best supported?
++ It is plausible that the percentage is the same for the two cities.
+- The percentage for city B must be greater than the percentage for city A. || Hai khoảng 41% đến 47% và 46% đến 52% có phần chung, nên chưa khẳng định được.
+- The percentage for city B is exactly 5 percentage points greater than for city A. || 5 điểm là hiệu của hai **ước lượng**, không phải của hai tổng thể.
+- The two samples must have included the same number of adults. || Cùng biên sai số không buộc hai mẫu cùng cỡ.
+S City A: $44\% \pm 3\%$, từ 41% đến 47%. City B: $49\% \pm 3\%$, từ 46% đến 52%.
+S Hai khoảng có phần chung từ 46% đến 47%.
+S Vì vậy hai tỉ lệ thật có thể bằng nhau.
+K So hai ước lượng thì so hai **khoảng**, không so hai con số ở giữa.
+I Vẽ hai đoạn thẳng trên cùng một trục: chạm nhau là chưa kết luận được bên nào lớn hơn.
+V 44+3>49-3
+#INFS X
+Q In a random sample of 500 customers of a bank, some customers said they use the bank's mobile app. Based on the sample, it is plausible that between 31% and 39% of all customers of the bank use the app. If this interval was found by adding and subtracting the margin of error, how many customers in the sample said they use the app?
++ $175$
+- $155$ || Dùng đầu dưới 31%.
+- $195$ || Dùng đầu trên 39%.
+- $20$ || Đây là biên sai số 4% của 500 người.
+S Ước lượng từ mẫu nằm **chính giữa** khoảng: $\frac{31 + 39}{2} = 35\%$.
+S Số khách trong mẫu: $0.35 \cdot 500 = 175$.
+K Đi ngược: từ khoảng tìm lại ước lượng (tâm) và biên sai số (nửa độ rộng, ở đây là 4).
+I Tâm là trung bình cộng của hai đầu mút.
+D Gõ (.31 + .39)/2*500.
+V abs((.31+.39)/2*500-(175))<1e-9
+#INFS X
+Q A warehouse contains 2,000 crates. The mean weight of a random sample of 80 of the crates was 42.5 pounds, with an associated margin of error of 0.8 pound for the mean weight of all the crates. Based on this sample, what is the least plausible value for the total weight, in pounds, of all 2,000 crates?
+A 83400
+- 85000 || Dùng trung bình 42.5, chưa trừ biên sai số.
+- 3336 || Nhân với 80 thùng trong mẫu thay vì 2,000 thùng.
+S Trung bình nhỏ nhất hợp lý: $42.5 - 0.8 = 41.7$ pound.
+S Tổng khối lượng: $41.7 \cdot 2{,}000 = 83{,}400$ pound.
+K Biên sai số áp dụng cho **trung bình**. Trừ trước, nhân với tổng thể sau.
+I Biên sai số của tổng là $0.8 \cdot 2000 = 1600$, và $85000 - 1600 = 83400$.
+D Gõ (42.5 - .8)*2000.
+V abs((42.5-.8)*2000-A)<1e-6
+#INFS X
+Q A city wants to estimate the percentage of its adult residents who read news online. Study 1 surveyed 5,000 adult residents who clicked a link on a news website. Study 2 surveyed 500 adult residents selected at random from all adult residents of the city. Which study is likely to give the better estimate, and why?
++ Study 2, because its participants were selected at random from the population
+- Study 1, because it surveyed a greater number of adult residents || Mẫu lớn không sửa được mẫu lệch: người bấm vào trang tin vốn đã đọc tin trên mạng.
+- Study 1, because its participants already read news online and know it well || Đây chính là lý do Study 1 bị **lệch**: tỉ lệ sẽ cao hơn thực tế.
+- Study 2, because a smaller sample has a smaller margin of error || Đúng nghiên cứu, sai lý do: mẫu nhỏ hơn cho biên sai số lớn hơn.
+S Study 1: mẫu tự chọn, lại lấy từ một trang tin, nên người đọc tin trên mạng chiếm quá nhiều.
+S Study 2: mẫu ngẫu nhiên từ đúng tổng thể, nên đại diện cho cả thành phố.
+K Ngẫu nhiên quan trọng hơn cỡ mẫu. Kiểm tra cách chọn trước, số lượng sau.
+I Hai đáp án cùng chọn một nghiên cứu nhưng khác lý do: đọc phần sau chữ "because".
+V true
+#CLM H
+Q A biologist divided the 80 tomato plants in a greenhouse at random into two groups. For 10 weeks, one group received a new fertilizer and the other did not. All other conditions were the same. The plants that received the fertilizer grew significantly taller on average. Which conclusion is best supported?
++ The fertilizer caused greater growth in the tomato plants in the greenhouse.
+- The fertilizer causes greater growth in all types of plants. || Nghiên cứu chỉ có cây cà chua trong nhà kính này; không suy ra mọi loại cây.
+- The fertilizer is associated with greater growth, but no cause can be shown. || Các cây được chia nhóm **ngẫu nhiên**, nên kết luận nhân quả được.
+- Every plant that received the fertilizer was taller than every plant that did not. || Kết quả nói về **trung bình**, không nói về từng cây.
+S Chia nhóm ngẫu nhiên và giữ nguyên điều kiện khác: kết luận nhân quả được.
+S Các cây không được chọn ngẫu nhiên từ một tổng thể lớn hơn: chỉ kết luận cho những cây này.
+K Hai câu hỏi tách rời: chia nhóm ngẫu nhiên? (nhân quả) và chọn ngẫu nhiên? (suy rộng).
+I Loại trước đáp án có "all", "every".
+V true
+#CLM H
+Q In a survey of randomly selected adults, those who slept at least 8 hours per night reported less stress on average than those who slept less. A researcher wants to determine whether sleeping at least 8 hours per night causes less stress. Which change to the study would best allow the researcher to do so?
++ Assigning the participants at random to different amounts of sleep
+- Selecting a greater number of adults at random || Mẫu lớn hơn làm ước lượng chính xác hơn, nhưng vẫn chỉ cho thấy mối liên hệ.
+- Selecting only adults who report high levels of stress || Thu hẹp mẫu không tạo ra bằng chứng nhân quả.
+- Asking the participants the same questions a second time || Lặp lại khảo sát vẫn là khảo sát.
+S Muốn kết luận nhân quả thì phải là **thí nghiệm**: người nghiên cứu chia nhóm ngẫu nhiên.
+S Khi chia ngẫu nhiên, các yếu tố khác (công việc, sức khỏe) trải đều ra các nhóm.
+K Nghe chữ "causes" thì tìm chữ "assigning at random".
+I "Selecting at random" và "assigning at random" là hai việc khác nhau: chọn người, và chia nhóm.
+V true
+#CLM H
+Q To estimate the mean time that residents of a city spend traveling to work, a researcher surveyed 300 people as they waited for a train on a weekday morning. Which statement best explains why the estimate may be biased?
++ People who take the train may have different travel times from other residents.
+- The researcher surveyed only 300 people instead of all residents of the city. || Mẫu luôn nhỏ hơn tổng thể; đó không phải nguyên nhân gây lệch.
+- The people were not assigned at random to different ways of traveling. || Chia nhóm chỉ cần khi muốn kết luận nhân quả, không cần cho ước lượng trung bình.
+- The people surveyed on that weekday morning may have different travel times from each other. || Khác nhau giữa các cá nhân là bình thường trong mọi dữ liệu.
+S Mẫu chỉ gồm người đi tàu, bỏ sót người đi xe hơi, xe đạp, đi bộ.
+S Thời gian đi lại của nhóm này có thể khác hẳn cả thành phố.
+K Hỏi: "Ai **không thể** được chọn vào mẫu này?". Nếu nhóm đó khác biệt thì mẫu lệch.
+I Đáp án đúng phải nối được **cách chọn mẫu** với **thứ đang đo**.
+V true
+#CLM H
+Q A town mailed a survey about a new park to 1,000 residents selected at random. Of these residents, 130 returned the survey, and 80% of those who returned it supported the park. Which statement is the best reason to be cautious about using 80% as an estimate for all residents?
++ The residents who returned the survey may have stronger opinions than those who did not.
+- The 1,000 residents who received the survey were selected at random by the town. || Chọn ngẫu nhiên là điểm mạnh; vấn đề nằm ở số người **trả lời**.
+- The percentage of residents who supported the park was greater than 50%. || Tỉ lệ cao hay thấp không nói gì về chất lượng mẫu.
+- The residents were not assigned at random to support or oppose the park. || Khảo sát ý kiến thì không chia nhóm.
+S Chỉ 130 trong 1,000 người trả lời: người trả lời đã **tự chọn** mình.
+S Họ có thể quan tâm tới công viên hơn hẳn những người im lặng.
+K Mẫu được mời là ngẫu nhiên, nhưng mẫu nhận về thì không. Luôn nhìn vào nhóm thật sự có dữ liệu.
+I Tỉ lệ trả lời thấp (13%) là dấu hiệu cảnh báo.
+V 130/1000<.5
+#CLM X
+Q At a school, students could choose whether to attend after-school tutoring in math. At the end of the year, the students who attended tutoring had a lower mean math score than the students who did not. A parent claims that the tutoring lowered the students' scores. Which statement gives the best reason to doubt this claim?
++ Students who were already struggling in math may have been more likely to attend tutoring.
+- Some students who attended tutoring had higher scores than some who did not. || Vài trường hợp riêng không bác bỏ được một kết quả về trung bình.
+- The number of students who attended tutoring was not equal to the number who did not. || Hai nhóm không cần cùng cỡ mới so được trung bình.
+- The school should have measured the median score instead of the mean score. || Đổi sang trung vị không trả lời được câu hỏi về nguyên nhân.
+S Học sinh **tự chọn** đi học thêm, nên hai nhóm có thể khác nhau từ trước.
+S Em đang yếu dễ đăng ký hơn: điểm thấp có trước, học thêm có sau.
+K Khi kết quả nghe ngược đời, tìm nguyên nhân làm người ta **chọn** nhóm đó.
+I Đáp án đúng phải nêu một khác biệt giữa hai nhóm có **trước** nghiên cứu.
+V true
+#CLM X
+Q From all residents of Garfield County who are at least 65 years old, 400 were selected at random. Half of these participants were assigned at random to attend a weekly balance class for 6 months, and the other half did not attend. Participants who attended the class had significantly fewer falls on average. What is the largest group for which it is appropriate to conclude that attending the class reduces the average number of falls?
++ Residents of Garfield County who are at least 65 years old
+- All residents of Garfield County || Người dưới 65 tuổi không có cơ hội được chọn.
+- The 200 participants who attended the class || Quá hẹp: mẫu được chọn ngẫu nhiên nên suy rộng ra tổng thể được.
+- All people who are at least 65 years old || Mẫu chỉ lấy từ Garfield County.
+S Chọn mẫu ngẫu nhiên từ: cư dân Garfield County từ 65 tuổi trở lên. Đó là nhóm suy rộng được.
+S Chia nhóm ngẫu nhiên: kết luận nhân quả được.
+K "Largest group" luôn là tổng thể mà mẫu được **bốc ra** từ đó. Tìm cụm ngay sau "From all".
+I Tổng thể có hai điều kiện (nơi ở và tuổi). Đáp án thiếu một điều kiện là quá rộng.
+V true
+#CLM X
+Q A farmer used a new type of seed in a field that receives full sun and the usual type of seed in a field that is partly shaded. The new seed produced a greater mean yield. Which statement best describes what can be concluded?
++ It cannot be determined whether the seed or the sunlight caused the greater yield.
+- The new type of seed caused the greater yield, because it was compared with the usual type. || So sánh hai nhóm chưa đủ: hai thửa ruộng còn khác nhau về ánh sáng.
+- The sunlight caused the greater yield, because plants need sunlight to grow. || Có thể đúng, nhưng nghiên cứu này không tách được ảnh hưởng của giống và của nắng.
+- The seed and the sunlight have no effect on the yield, because only two fields were used. || Chưa kết luận được không có nghĩa là không có ảnh hưởng.
+S Hai thửa ruộng khác nhau ở **hai** điểm: giống và ánh sáng.
+S Không thể biết điểm nào tạo ra khác biệt về năng suất.
+K Liệt kê mọi điểm khác nhau giữa hai nhóm. Nhiều hơn một điểm thì không quy được nguyên nhân.
+I Cách sửa: trồng cả hai giống trên mỗi thửa, chia ô ngẫu nhiên.
+V true
+#CLM X
+Q A company recruited 200 volunteers who often have headaches. The volunteers were assigned at random to take either a new medication or a pill with no active ingredient. Over 3 months, those who took the medication had significantly fewer headaches on average. Which statement is NOT supported by the study?
++ The medication would reduce the number of headaches for all adults in the country.
+- The medication reduced the average number of headaches for the volunteers. || Được hỗ trợ: chia nhóm ngẫu nhiên cho phép kết luận nhân quả với nhóm này.
+- The two groups were likely similar before the study because of the random assignment. || Được hỗ trợ: đó chính là tác dụng của việc chia ngẫu nhiên.
+- Some volunteers who took the medication may still have had many headaches. || Được hỗ trợ: kết quả chỉ nói về trung bình.
+S Chia nhóm ngẫu nhiên: thuốc **gây ra** khác biệt ở nhóm tình nguyện này.
+S Người tham gia là tình nguyện viên hay đau đầu, không được chọn ngẫu nhiên từ mọi người lớn: không suy rộng ra cả nước được.
+K Câu có NOT: ba đáp án kia đều **đúng**. Đánh dấu Đ hoặc S cạnh từng đáp án.
+I Đáp án có "all adults in the country" là chỗ nhìn đầu tiên.
+V true

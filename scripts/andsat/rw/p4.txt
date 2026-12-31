@@ -151,7 +151,7 @@ Q Which finding, if true, would most directly support Lindgren's hypothesis?
 - Large fish waited for longer periods near cleaner fish that were brightly colored than near those that were not. || Nói về màu sắc.
 E Biến cần so sánh: có cá khác đứng chờ và không có. Kết quả: ít cắn gian hơn khi bị nhìn.
 #COT M
-P "Instructions for My Daughter" is a poem by an imagined writer. In the poem, the speaker suggests that caring for old things is a way of staying connected to the people who once used them.
+P "Instructions for My Daughter" is a poem by an imagined writer. In the poem, the speaker suggests that caring for old things is a way of staying connected to the people who once used them. It takes the form of advice about a house in which the family has lived for three generations.
 Q Which quotation from the poem most effectively illustrates the claim?
 + "Oil the hinge twice a year. My mother's hand / is in that door; each spring it opens still."
 - "Keep nothing you must dust. A house should hold / the things you use, and air, and little else." || Ngược: khuyên bỏ bớt.
@@ -159,7 +159,7 @@ Q Which quotation from the poem most effectively illustrates the claim?
 - "Learn which boards creak, and step across them late, / so that the baby sleeps and you can read." || Mẹo thực tế trong nhà.
 E Chăm đồ cũ (tra dầu bản lề) + gắn với người từng dùng (my mother's hand is in that door).
 #COT H
-P Historian Clara Nwosu argues that the spread of cheap window glass in one country, not a change in religious belief, led people to begin cleaning their houses more often: once rooms were bright, dirt could be seen.
+P In the early 1700s, people in one country began to wash their floors and walls more often than before. Historian Clara Nwosu argues that the spread of cheap window glass, not a change in religious belief, was the reason: once rooms were bright, dirt could be seen.
 Q Which finding, if true, would most strongly support Nwosu's argument?
 + In regions that shared the same religious practices, sales of brooms and soap rose first in towns where glass windows had become common.
 - Religious leaders throughout the country gave more sermons about cleanliness in the years after glass became cheap than in the years before. || Ủng hộ cách giải thích đối thủ.
@@ -167,7 +167,7 @@ Q Which finding, if true, would most strongly support Nwosu's argument?
 - People in regions without glass windows described their own houses as clean in letters written before and after glass became cheap. || Không cho thấy kính gây thay đổi.
 E Giữ tôn giáo như nhau, chỉ khác có kính hay không, và chổi, xà phòng bán chạy trước ở nơi có kính.
 #COT H
-P A researcher claims that the ancient settlement was abandoned gradually and by choice, rather than suddenly in response to a disaster.
+P On a hill above the river stand the remains of forty stone houses in which no one has lived for more than three thousand years. No written record explains why the people left. A researcher claims that the ancient settlement was abandoned gradually and by choice, rather than suddenly in response to a disaster.
 Q Which finding from the site, if true, would most directly support the researcher's claim?
 + Valuable tools are missing from nearly every house, and the dates of the last repairs differ from house to house by as much as forty years.
 - Valuable tools were left on the floors of many houses, along with meals that appear to have been prepared but never eaten by anyone. || Dấu hiệu bỏ chạy đột ngột.
@@ -175,7 +175,7 @@ Q Which finding from the site, if true, would most directly support the research
 - The houses were built from stone that had been carried from a quarry several kilometers away, at what must have been a great cost. || Nói lúc xây, không nói lúc rời đi.
 E Mang theo đồ quý (có chủ ý) + thời điểm rời khác nhau tới 40 năm (từ từ).
 #COT E
-P A student claims that plants grow toward light.
+P Plants cannot walk, but they are not completely still. Over hours or days, their stems and leaves may slowly change position. A student claims that plants grow toward light. To test this idea, the student grows several kinds of beans in different places.
 Q Which finding, if true, would most directly support the student's claim?
 + Bean plants in a box with one window all bent in the direction of the window.
 - Bean plants in a sunny garden needed more water than bean plants in the shade. || Nói về nước.
@@ -211,7 +211,7 @@ R Magazine|1990|2005|2020
 R Harvest|64|70|22
 R Orbit|40|58|51
 R Lantern|12|20|33
-P Many people assume that advertising in printed magazines has collapsed since 2005. A media researcher cautions that the pattern is not universal. For example, ______
+P Advertising once paid most of the cost of producing a magazine, and readers paid very little. Many people assume that advertising in printed magazines has collapsed since 2005. A media researcher cautions that the pattern is not universal. For example, ______
 Q Which choice most effectively uses data from the table to complete the example?
 + advertising in Lantern rose from 20 pages in 2005 to 33 pages in 2020, even as it fell sharply in Harvest.
 - advertising in Harvest fell from 70 pages in 2005 to 22 pages in 2020, a decline of more than half in fifteen years. || Ủng hộ giả định phổ biến.
@@ -239,7 +239,7 @@ R Shortest time|68|31|44
 R Safety|9|47|21
 R Pleasant surroundings|7|15|28
 R Other|16|7|7
-P City planners designing a network of routes want to know whether one principle can serve everyone. The survey suggests that it cannot: ______
+P Traffic apps usually offer every traveler the route that takes the least time. City planners designing a network of routes want to know whether one principle can serve everyone. The survey suggests that it cannot: ______
 Q Which choice most effectively uses data from the table to complete the statement?
 + most drivers (68%) choose a route for speed, whereas cyclists more often choose one for safety (47%) than for speed (31%).
 - drivers (68%) and walkers (44%) both name the shortest time more often than they name any other reason for choosing a route. || Cho thấy điểm chung.
@@ -252,7 +252,7 @@ R Day|Children's books|Adult books
 R Monday|45|80
 R Wednesday|60|75
 R Saturday|140|90
-P A librarian noticed that families visit the library mostly on weekends. The number of children's books borrowed supports this observation: ______
+P The library on Oak Street is open three days a week, and it lends books to people of all ages. A librarian noticed that families visit the library mostly on weekends. The number of children's books borrowed supports this observation: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + 140 were borrowed on Saturday, compared with 45 on Monday.
 - 90 adult books were borrowed on Saturday and 80 on Monday. || Sai loại sách.
@@ -347,6 +347,7 @@ N The baobab is a tree that grows in Africa.
 N Its trunk can store thousands of liters of water.
 N Its fruit is rich in vitamin C.
 N Some baobabs are more than 1,000 years old.
+N Its leaves fall during the dry season.
 Q The student wants to emphasize how long baobab trees can live. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Some baobab trees are more than 1,000 years old.
 - The trunk of a baobab can store thousands of liters of water. || Nói về nước.

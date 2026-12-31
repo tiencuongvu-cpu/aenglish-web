@@ -1,0 +1,42 @@
+#BOU E
+P The poet Wisława ______ who received the Nobel Prize in 1996, spent much of her working life on the staff of a literary magazine in Kraków.
++ Szymborska,
+- Szymborska || Phần chen kết thúc bằng dấu phẩy sau "1996" nên đầu kia cũng cần dấu phẩy.
+- Szymborska; || Chấm phẩy không mở phần chen.
+- Szymborska— || Gạch ngang ở đầu thì cuối cũng phải là gạch ngang, không phải phẩy.
+E Phần chen "who received... 1996" bỏ đi câu vẫn đủ. Hai đầu dùng cùng một loại dấu.
+#BOU M
+P The bridge's cables—each one spun from more than five thousand separate steel ______ replaced over the course of a single winter.
++ wires—were
+- wires, were || Mở bằng gạch ngang thì phải đóng bằng gạch ngang.
+- wires were || Phần chen chưa được đóng.
+- wires; were || Chấm phẩy không đóng phần chen, bên phải cũng không phải câu đủ.
+E Bỏ phần chen: "The bridge's cables were replaced...". Cặp gạch ngang phải đủ đôi.
+#BOU M
+P Chemist Alice ______ developed the first effective treatment for leprosy, an injectable form of chaulmoogra oil, when she was only twenty-three.
++ Ball
+- Ball, || Chỉ có một dấu phẩy, chen giữa chủ ngữ và động từ.
+- Ball: || Không đặt dấu hai chấm giữa chủ ngữ và động từ.
+- Ball— || Gạch ngang lẻ loi giữa chủ ngữ và động từ.
+E "Chemist Alice Ball" là một cụm chủ ngữ: chức danh không có "the" đứng trước tên thì không cần dấu phẩy.
+#BOU H
+P The novelist's most quoted ______ "We are all visitors in our own childhoods," does not in fact appear in any of her novels.
++ line,
+- line || Có dấu phẩy đóng sau trích dẫn mà không có dấu mở.
+- line: || Nếu dùng hai chấm, phần còn lại "does not in fact appear" mất chủ ngữ.
+- line; || Bên trái chưa phải câu đủ.
+E Trích dẫn ở đây là đồng vị ngữ của "most quoted line": bỏ đi câu vẫn đứng. Phẩy hai đầu.
+#BOU H
+P Birds that nest in ______ tend to lay rounder eggs than those that nest on open ground, where a round egg might roll away.
++ cavities
+- cavities, || "That nest in cavities" cho biết LOẠI chim nào. Mệnh đề cần thiết không ngăn bằng phẩy.
+- cavities— || Cũng tách chủ ngữ khỏi động từ.
+- cavities, they || Thêm chủ ngữ thừa: "Birds..., they tend".
+E Mệnh đề "that" là mệnh đề xác định: bỏ đi thì câu nói về mọi loài chim, sai nghĩa. Không dấu.
+#BOU H
+P The committee concluded that the painting, though skillfully done and certainly ______ not the work of the master himself but of an assistant whose name appears nowhere in the records.
++ old, was
+- old was || Phần chen mở bằng dấu phẩy sau "painting" mà chưa được đóng.
+- old; was || Chấm phẩy không đóng phần chen, và bên phải không có chủ ngữ.
+- old, it was || Đóng đúng nhưng thừa chủ ngữ: "the painting... it was".
+E Bỏ phần chen: "the painting was not the work of the master himself but of an assistant". Phần chen "though... old" cần đủ hai dấu phẩy.

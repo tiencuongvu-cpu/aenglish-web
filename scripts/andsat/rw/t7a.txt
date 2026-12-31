@@ -1,0 +1,216 @@
+#WIC E
+P Before photographs could be printed in color, some studios hired artists to paint over black-and-white prints by hand. The work was slow and ______: a single careless stroke could turn a sitter's cheek green and spoil the picture.
++ delicate
+- profitable || Dấu hai chấm giải thích bằng nguy cơ làm hỏng, không phải tiền lời.
+- repetitive || Lặp lại không khiến một nét vẽ ẩu làm hỏng tranh.
+- secret || Không có gì bí mật.
+E Chỉ một nét ẩu là hỏng: công việc đòi hỏi sự tinh tế, cẩn thận: delicate.
+#WIC M
+P The two sisters disagreed about almost everything, but on one point they were ______. The farm that their mother had built would not be sold, whatever price was offered.
++ united
+- mistaken || Đoạn không đánh giá họ đúng hay sai.
+- hesitant || "Whatever price was offered" cho thấy họ rất dứt khoát.
+- silent || Họ có ý kiến rõ ràng.
+E "Disagreed about almost everything, but": ở điểm này họ đồng lòng, united.
+#WIC M
+P The following text is adapted from a letter by an imagined nineteenth-century traveler. I had been warned that the innkeeper was a hard man, but he received me with a warmth that quite disarmed me, and I forgot the sharp words that I had been preparing since noon.
+Q As used in the text, what does the word "disarmed" most nearly mean?
++ Softened
+- Weakened || Người kể không mất sức, chỉ mất sự gay gắt.
+- Deceived || Không có dấu hiệu chủ quán lừa dối.
+- Injured || Nghĩa sai hoàn toàn với "warmth".
+E Sự ấm áp làm người kể quên lời gay gắt đã chuẩn bị: làm dịu đi, softened.
+#WIC H
+P Mathematician Srinivasa Ramanujan seldom explained how he had arrived at his formulas, and his notebooks give the results without the steps. Later mathematicians, obliged to supply the proofs themselves, have found his intuition astonishingly ______: of the thousands of results that he recorded, only a handful are wrong.
++ sound
+- obscure || Khó hiểu: dấu hai chấm giải thích bằng việc rất ít kết quả sai.
+- novel || Mới mẻ: có thể đúng, nhưng phần giải thích nói về độ đúng.
+- modest || Khiêm tốn: không liên quan.
+E "Only a handful are wrong": trực giác đáng tin, vững chắc: sound (tính từ).
+#WIC H
+P Restaurant critics have long assumed that diners prize variety. A recent study suggests that too long a menu may in fact ______ them. Offered eighty dishes, diners took twice as long to choose, and most of them finally ordered something that they had eaten there before.
++ overwhelm
+- entice || Quyến rũ: "in fact" cần ý trái với việc thích đa dạng.
+- distinguish || Phân biệt: vô nghĩa ở đây.
+- impoverish || Làm nghèo đi: đoạn không nói về tiền.
+E Mất gấp đôi thời gian rồi quay về món cũ: họ bị ngợp, overwhelm.
+#TSP M
+P The following text is from Henry David Thoreau's 1854 book Walden. Thoreau is living in a small house that he built near a pond. The wasps came by thousands to my lodge in October, as to winter quarters, and settled on my windows within and on the walls overhead, sometimes deterring visitors from entering. Each morning, when they were numbed with cold, I swept some of them out, but I did not trouble myself much to get rid of them; I even felt complimented by their regarding my house as a desirable shelter. They never molested me seriously, though they bedded with me; and they gradually disappeared, into what crevices I do not know, avoiding winter and unspeakable cold.
+Q Which choice best states the main purpose of the text?
++ To recount the narrator's calm acceptance of some uninvited guests
+- To explain where a certain kind of insect goes to pass the winter || "Into what crevices I do not know": ông không biết.
+- To complain that insects made the narrator's house hard to live in || Ông còn thấy vinh dự, không phàn nàn.
+- To describe the steps that the narrator took to protect his house || Ông chỉ quét vài con, "did not trouble myself much".
+E "I even felt complimented", "never molested me seriously": thái độ bình thản, có phần đùa vui, với bầy ong.
+#TSP M
+P When a volcano buried the Salvadoran village of Joya de Cerén around the year 600, its people escaped but left everything behind. Archaeologists have found their gardens, with the stalks of corn still standing in hollow molds of ash, and their beans still in the pots. Royal tombs tell us what the Maya elite wished to be remembered for. **Joya de Cerén tells us what a farming family had planned for dinner.**
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It stresses the kind of everyday knowledge that sets one site apart from others.
+- It suggests that the villagers had been warned that a volcano was about to erupt. || Không có thông tin về lời báo trước.
+- It implies that archaeologists have paid too little attention to the royal tombs. || Không chê việc nghiên cứu lăng mộ.
+- It introduces evidence that Maya farmers ate much better than is often believed. || Không so chất lượng bữa ăn.
+E Đối lập với "royal tombs": lăng mộ cho biết giới quý tộc muốn được nhớ thế nào, làng này cho biết đời thường.
+#CTC M
+P1 Reintroducing beavers is among the cheapest ways to restore a stream. Their dams slow the water, spread it across the valley, and create ponds where fish and frogs can live. No engineer could do as much for the price.
+P2 Beavers do not read property lines. In one county, dams built by reintroduced beavers flooded two roads and an orchard within a year. Where people live close to a stream, the animals must be watched, and pipes must often be put through their dams to keep the water low. None of this is free.
+Q Based on the texts, the author of Text 2 would most likely say that Text 1's claim about cost
++ leaves out expenses that arise where beavers live near people.
+- is based on a comparison with projects that are no longer used. || Text 2 không nói về dự án kỹ sư đã lỗi thời.
+- applies to roads and orchards but not to streams and valleys. || Đảo ngược ví dụ.
+- is correct only if the beavers build dams that have pipes in them. || Ống nước là chi phí THÊM, không phải điều làm rẻ đi.
+E "None of this is free": phải canh chừng, đặt ống, chịu ngập. Text 1 bỏ qua các chi phí này.
+#CID E
+P Suspension bridges made of woven grass once linked the roads of the Inca Empire. One of them, the Q'eswachaka bridge in Peru, still hangs over the Apurímac River. Every June, families from the villages on both banks gather, cut away the old bridge, and in a few days weave a new one from fresh grass. Each family brings its share of the rope. A modern bridge now stands nearby, but the weaving goes on.
+Q According to the text, what happens to the Q'eswachaka bridge each year?
++ It is replaced with a new bridge made of grass.
+- It is moved to a different place along the river. || Cầu vẫn ở chỗ cũ.
+- It is strengthened with parts of a modern bridge. || Cầu hiện đại chỉ ở gần đó.
+- It is closed so that families can cross the river. || Không nói đóng cầu.
+E "Cut away the old bridge, and in a few days weave a new one from fresh grass".
+#CID M
+P The following text is from Willa Cather's 1918 novel My Ántonia. Years earlier, the narrator's grandmother had thrown away a package given to her by the Shimerdas, a family that had recently come from Bohemia. I never forgot the strange taste; though it was many years before I knew that those little brown shavings, which the Shimerdas had brought so far and treasured so jealously, were dried mushrooms. They had been gathered, probably, in some deep Bohemian forest …
+Q Based on the text, what did the narrator learn long after he had tasted the food in the package?
++ That the gift had been precious to the family that gave it
+- That the Shimerdas had wished to find out whether he liked it || Không có ý thử khẩu vị.
+- That the food had been spoiled during its long journey || Nấm khô không hỏng; đoạn không nói vậy.
+- That his grandmother had known very well what it was || Bà ném đi vì không biết; đoạn không nói bà biết.
+E "Brought so far and treasured so jealously": gia đình kia rất quý món nấm khô, mà nhiều năm sau người kể mới biết.
+#COT M
+P Biologist Hana Sato proposes that a species of fish that lives in dark caves lost its eyes over time because eyes are costly: they use energy that the fish, which often go hungry, cannot spare.
+Q Which finding, if true, would most directly support Sato's proposal?
++ In a related species that still has eyes, the eyes and the parts of the brain that serve them use a large share of the body's energy.
+- In a related species that still has eyes, the fish live near the surface and find their food mostly by sight and seldom by touch. || Cho thấy mắt có ích ở nơi sáng, không nói về chi phí năng lượng.
+- The cave fish are able to find food in the dark by sensing the small movements that other animals make in the water. || Giải thích vì sao không cần mắt, không phải vì mắt tốn kém.
+- The young of the cave fish begin to grow eyes before they hatch, but the eyes stop growing after only a few days. || Cho thấy tổ tiên có mắt, không nói về năng lượng.
+E Lập luận dựa trên "eyes are costly": cần số liệu cho thấy mắt thực sự ngốn nhiều năng lượng.
+#COT M
+P In a review of a new play, a critic argues that the playwright uses humor to make the audience aware of how little the main character, Teodor, understands his own family.
+Q Which quotation from the play most effectively illustrates the critic's claim?
++ TEODOR: "My children tell me everything. Only last week I learned from the mailman that my son is married."
+- TEODOR: "I have four children and three chairs, and so every dinner in this house begins with a war." || Hài hước nhưng nói về thiếu ghế, không phải thiếu hiểu biết.
+- TEODOR: "My father never spoke to me until I was twenty, and then it was to ask me to close the door." || Nói về cha ông, không phải việc ông không hiểu con.
+- TEODOR: "I know what my wife will say before she says it, and I am always sorry that I was right." || Cho thấy ông hiểu vợ.
+E "Tell me everything" rồi biết con cưới vợ qua người đưa thư: vừa buồn cười, vừa cho thấy ông chẳng biết gì.
+#COQ M
+G line
+T Average Wait for a Bus (minutes)
+R Month|Route 5|Route 12
+R March|14|13
+R April|13|9
+R May|14|8
+R June|13|8
+P In April, a transit agency gave Route 12 its own traffic lane but made no change to Route 5, which runs through similar streets. The agency credits the lane with shortening waits and rejects the suggestion that buses across the city simply became faster that spring. Its evidence is that ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ from March to June, the average wait fell from 13 to 8 minutes on Route 12 but hardly changed on Route 5.
+- in March, before the lane was opened, the average wait was about the same on Route 12 as it was on Route 5. || Chỉ có mốc trước, chưa cho thấy tác dụng.
+- the average wait on Route 12 fell from 13 minutes in March to 9 in April and then to 8 minutes in May. || Thiếu so sánh với Route 5 nên chưa loại được khả năng cả thành phố nhanh hơn.
+- in June, the average wait on Route 5 was 13 minutes, one minute less than it had been there in March. || Chỉ nói Route 5.
+E Muốn bác "cả thành phố đều nhanh hơn" phải so với tuyến đối chứng: Route 5 gần như không đổi.
+#INF M
+P Rings of a certain blue glass have been found in graves across Scandinavia. The chemical makeup of the glass matches that of glass made in Egypt, more than three thousand kilometers away. No Egyptian writings mention Scandinavia, however, and no other Egyptian goods have been found in the graves. Amber from Scandinavia, on the other hand, has turned up in many places along the rivers between the two regions. The glass most likely reached Scandinavia ______
++ by passing through the hands of traders in the lands between.
+- aboard Egyptian ships that sailed directly to Scandinavia. || Không có ghi chép hay hàng Ai Cập khác.
+- after Scandinavian craftsmen had learned to make it. || Thành phần khớp với thủy tinh làm ở Ai Cập.
+- before any amber had been carried out of Scandinavia. || Không có căn cứ về thứ tự thời gian.
+E Hổ phách rải dọc các con sông giữa hai vùng: hàng hóa đi từng chặng qua người trung gian.
+#INF H
+P Chess players who study with computers now reach the highest rank at a younger age than players did in the past. Yet when masters were shown positions from real games for five seconds and asked to rebuild them from memory, today's young masters did no better than masters had done in the same test fifty years ago. When the pieces were placed at random, both groups did poorly, scarcely better than beginners. Whatever computers have changed, then, they do not seem to have ______
++ given players a different kind of memory from the one that masters have always relied on.
+- shortened the time that a talented player needs in order to reach the highest rank. || Trái câu đầu: có rút ngắn.
+- made it easier for beginners to remember positions in which the pieces are arranged at random. || Bài không thử người mới học bằng máy tính.
+- encouraged young players to study the games that masters played in the past. || Không có thông tin.
+E Kết quả trí nhớ giống hệt 50 năm trước (tốt với thế cờ thật, kém với thế ngẫu nhiên): kiểu trí nhớ không đổi.
+#BOU E
+P The museum owns more than nine thousand ______ only two hundred of them can be displayed at a time. The rest are kept in long gray drawers beneath the building.
++ masks;
+- masks, || Comma splice.
+- masks || Hai câu dính liền.
+- masks, of which || "Of which only two hundred of them" thừa "of them".
+E Hai mệnh đề độc lập không có liên từ: chấm phẩy.
+#BOU M
+P In the workshop where Stradivari built his ______ apprentices kept the fires low so that the varnish would dry slowly. Some makers believe that this patience is the secret of the instruments' sound.
++ violins,
+- violins || Cụm mở đầu dài kết thúc ở violins, cần dấu phẩy trước chủ ngữ apprentices.
+- violins; || Trước chấm phẩy chưa phải câu đầy đủ.
+- violins. || Tạo câu cụt.
+E Cụm giới từ mở đầu "In the workshop where..." + phẩy + mệnh đề chính.
+#BOU M
+P The astronomer Vera Rubin, whose measurements of spinning galaxies gave the first strong evidence of dark ______ once said that she became an astronomer because of a window beside her childhood bed.
++ matter,
+- matter || Mệnh đề whose mở bằng phẩy phải đóng bằng phẩy.
+- matter; || Chấm phẩy cắt chủ ngữ khỏi động từ said.
+- matter, she || Thừa chủ ngữ.
+E Mệnh đề "whose measurements... dark matter" cần phẩy hai đầu.
+#BOU H
+P Early viewers of the painting asked the same question that visitors ask ______ the woman at the window waiting for someone, or has someone just left? The painter, who was often asked, never answered.
++ today: is
+- today, is || Phẩy không đủ để mở một câu hỏi trọn vẹn sau mệnh đề độc lập.
+- today is || Hai câu dính liền.
+- today; and is || Thừa and: câu hỏi chính là "the same question", không phải ý thêm.
+E Mệnh đề độc lập + hai chấm + nội dung của câu hỏi.
+#FSS E
+P The number of wild tigers in Nepal, which fell sharply in the twentieth century, ______ nearly tripled since 2009. Conservationists credit the villagers who patrol the forests at night.
++ has
+- have || Chủ ngữ là the number (số ít).
+- are || Sai số và sai cấu trúc với tripled.
+- having || Câu thiếu động từ chính.
+E "The number of..." là số ít: has tripled.
+#FSS M
+P Pottery from the region is easy to recognize because ______ made from a red clay found nowhere else. Archaeologists have found pieces of it hundreds of kilometers away.
++ it is
+- they are || Pottery là danh từ không đếm được, số ít.
+- its || Tính từ sở hữu, câu thiếu chủ ngữ và động từ.
+- they're || Số nhiều.
+E Pottery (không đếm được): it is.
+#FSS H
+P The auditorium was full, and several people had brought cushions. A few had even packed sandwiches. Having been told that the lecture would last an hour, ______
++ the students were surprised when the speaker sat down after ten minutes.
+- the speaker surprised the students when she sat down after ten minutes. || Người được báo là sinh viên, không phải diễn giả.
+- it surprised the students when the speaker sat down after ten minutes. || "It" không phải người được báo.
+- the students' surprise was great when the speaker sat down after ten minutes. || "Surprise" không được báo gì cả.
+E Người "having been told" là the students.
+#TRA E
+P The Atacama Desert in Chile is one of the driest places on Earth; some of its weather stations have never recorded rain. ______ more than a million people live there, most of them on water piped down from the Andes.
++ Nevertheless,
+- Consequently, || Khô hạn không dẫn tới việc đông người.
+- In other words, || Không diễn đạt lại.
+- Similarly, || Không so sánh.
+E Khô như vậy mà vẫn hơn một triệu người sống: đối lập.
+#TRA M
+P A traditional Japanese carpenter joins two beams without nails, cutting each so that it locks into the other. The joint holds even as the wood swells and shrinks with the seasons. A nail, ______ stays the same size while the wood around it moves, and in time it works loose.
++ by contrast,
+- for example, || Đinh không phải ví dụ của mộng gỗ.
+- therefore, || Không phải kết quả.
+- moreover, || Không cùng chiều: đinh kém hơn.
+E Mộng gỗ co giãn theo, đinh thì không: tương phản.
+#TRA M
+P Most of the letters in the collection are undated, but clues within them often settle the matter. One mentions a comet; another complains of a tax that lasted only two years. ______ the archivist has been able to put nearly all of the letters in order.
++ By such means,
+- Even so, || Câu sau là kết quả của manh mối, không đối lập.
+- For instance, || Đây là kết quả tổng thể, ví dụ đã nêu rồi.
+- In the meantime, || Không có hai việc cùng lúc.
+E Nhờ những manh mối ấy mà xếp được thứ tự: By such means.
+#SYN M
+N Gaman is a Japanese word for enduring hardship with patience and dignity.
+N During World War II, more than 110,000 Japanese Americans were held in camps.
+N Many of them made art from scrap wood, shells, and stones.
+N In 2010, a museum in Washington, DC, displayed some of this art.
+N The exhibition was titled "The Art of Gaman."
+Q The student wants to explain the title of the exhibition to readers who do not speak Japanese. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The exhibition "The Art of Gaman" took its name from a Japanese word for enduring hardship with patience and dignity.
+- "The Art of Gaman," an exhibition that opened in 2010, was displayed by a museum in the city of Washington, DC. || Không giải thích từ gaman.
+- "The Art of Gaman" was an exhibition of objects that had been made from scrap wood, shells, and stones in the camps. || Nói về hiện vật, không giải nghĩa tên.
+- During World War II, many of the Japanese Americans who were held in camps made works of art from scrap materials. || Không nhắc tên triển lãm.
+E Độc giả không biết tiếng Nhật, nên phải giải nghĩa gaman.
+#SYN M
+N Emperor Kangxi ordered a complete map of China in the early 1700s.
+N Teams of Chinese and European surveyors took ten years to make it.
+N They measured distances along the ground and checked them against the stars.
+N The finished atlas was printed in 1718.
+N It remained the most accurate map of China for more than a century.
+Q The student wants to emphasize the lasting quality of the atlas. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Printed in 1718, Emperor Kangxi's atlas remained the most accurate map of China for more than a century.
+- Emperor Kangxi's atlas, printed in 1718, was the work of teams that included both Chinese and European surveyors. || Nói về người làm.
+- To make Emperor Kangxi's atlas, surveyors measured distances along the ground and checked them against the stars. || Nói về cách làm.
+- Emperor Kangxi ordered a complete map of China in the early 1700s, and surveyors took ten years to make the atlas. || Nói về thời gian làm.
+E "Lasting quality": giữ vị trí chính xác nhất hơn một thế kỷ.

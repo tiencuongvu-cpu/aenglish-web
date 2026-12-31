@@ -5,6 +5,7 @@ import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { homeFor, loginToEmail, type Profile } from "@/lib/auth";
 import { FX_PROFILES } from "@/lib/demo/fixtures";
+import { adsatHome, isAdsat, SITE_COOKIE } from "@/lib/andsat/site";
 import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
 import { notifyNewStudent, notifyNewTeacher } from "@/lib/mail";
 import { allow, allowForm, HOUR, MINUTE, visitorIp } from "@/lib/ops/rate-limit";
@@ -12,6 +13,17 @@ import { checkCv, hasCv, saveCv } from "@/lib/teacher-cv";
 
 export type AuthState = { error?: string; ok?: string } | undefined;
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
+
+/** The dashboard of the school the form belongs to: ADSAT's sign-in form sends site=andsat, Aenglish's sends nothing. */
+async function landing(formData: FormData, p: Pick<Profile, "role" | "status">) {
+  const jar = await cookies();
+  if (formData.get("site") !== "andsat") {
+    jar.delete(SITE_COOKIE);
+    return homeFor(p);
+  }
+  jar.set(SITE_COOKIE, "andsat", { path: "/", sameSite: "lax", httpOnly: true });
+  return adsatHome(p);
+}
 
 export async function signIn(_prev: AuthState, formData: FormData): Promise<AuthState> {
   const login = str(formData, "login");
@@ -25,7 +37,7 @@ export async function signIn(_prev: AuthState, formData: FormData): Promise<Auth
     (await cookies()).set(DEMO_COOKIE, p.id, { path: "/", httpOnly: true, sameSite: "lax" });
     // Lets static pages know (in the browser) that someone is signed in, like the real Supabase cookie does.
     (await cookies()).set("an_demo_hint", "1", { path: "/", sameSite: "lax" });
-    redirect(homeFor(p));
+    redirect(await landing(formData, p));
   }
 
   // Slow down password guessing: 10 tries a minute per visitor, 20 an hour per account.
@@ -43,7 +55,7 @@ export async function signIn(_prev: AuthState, formData: FormData): Promise<Auth
     .select("role, status")
     .eq("id", data.user.id)
     .single<Pick<Profile, "role" | "status">>();
-  redirect(profile ? homeFor(profile) : "/");
+  redirect(profile ? await landing(formData, profile) : "/");
 }
 
 async function signUp(formData: FormData, role: "student" | "teacher"): Promise<AuthState> {
@@ -99,7 +111,7 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
     await notifyNewTeacher({ id: data.user.id, full_name, email, cv: saved });
   }
   // Students go straight to the free part of their dashboard while they wait; teachers wait on /pending.
-  if (data.session) redirect(role === "student" ? "/student" : "/pending");
+  if (data.session) redirect(role === "student" ? await landing(formData, { role, status: "pending" }) : "/pending");
   return {
     ok:
       role === "student"
@@ -117,14 +129,16 @@ export async function signUpTeacher(_prev: AuthState, formData: FormData) {
 }
 
 export async function signOut() {
+  const out = (await isAdsat()) ? "/andsat" : "/";
+  (await cookies()).delete(SITE_COOKIE);
   if (DEMO) {
     (await cookies()).delete(DEMO_COOKIE);
     (await cookies()).delete("an_demo_hint");
-    redirect("/");
+    redirect(out);
   }
   const supabase = await createClient();
   await supabase.auth.signOut();
-  redirect("/");
+  redirect(out);
 }
 
 /** A teacher who already applied sends or replaces their CV from the waiting page. */

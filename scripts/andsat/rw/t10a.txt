@@ -1,0 +1,215 @@
+#WIC E
+P The lake is so clear that visitors often misjudge its depth. Stones that seem close enough to touch may lie twenty meters down, and swimmers who dive for them are ______ to find nothing but water under their hands.
++ surprised
+- relieved || Nhẹ nhõm: họ muốn chạm đá mà không được.
+- required || Bắt buộc: vô nghĩa.
+- invited || Được mời: vô nghĩa.
+E Tưởng gần mà hóa xa: ngạc nhiên, surprised.
+#WIC M
+P The director wanted the scene to feel ______, so she told the actors nothing about the thunder that would be played during the performance. Their startled glances at the ceiling were real.
++ spontaneous
+- rehearsed || Đã tập trước: ngược với việc giữ bí mật.
+- mournful || Buồn thảm: không liên quan.
+- instructive || Có tính dạy dỗ: không liên quan.
+E Diễn viên không biết trước để phản ứng thật: tự nhiên, bột phát, spontaneous.
+#WIC M
+P Scholars once believed that the island's giant statues had been dragged on wooden rollers. In 2012, a team showed that a statue could be made to "walk" upright by people pulling ropes from side to side, a method that ______ with local stories in which the statues walked by themselves.
++ accords
+- competes || Cạnh tranh: truyền thuyết và cách làm ủng hộ nhau.
+- interferes || Gây cản trở: không hợp.
+- dispenses || Dispense with = bỏ đi: ngược.
+E Truyền thuyết nói tượng "tự đi", thí nghiệm cho tượng "đi": khớp với nhau, accords with.
+#WIC H
+P Although the two rivers meet at the city of Manaus, they do not ______ at once. For six kilometers the dark water of the one runs beside the pale water of the other, separated by differences in temperature, speed, and sediment.
++ mingle
+- diverge || Tách ra: chúng đang gặp nhau.
+- subside || Rút xuống: không nói mực nước.
+- overflow || Tràn bờ: không liên quan.
+E Chảy song song sáu cây số không trộn: mingle = hòa lẫn.
+#WIC H
+P The comedian Buster Keaton performed his own falls, and he performed them without a smile. Audiences found the stillness of his face funnier than any grimace. It implied that the collapse of a house around him was a ______ event, to be endured like rain.
++ commonplace
+- momentous || Trọng đại: ngược với vẻ mặt tỉnh bơ.
+- deliberate || Cố ý: không khớp "endured like rain".
+- fortunate || May mắn: không liên quan.
+E "Endured like rain": chuyện thường ngày, commonplace.
+#TSP M
+P The following text is from Elizabeth Gaskell's 1853 novel Cranford. The narrator is describing Miss Matty, who hopes to earn a living by teaching. I doubted her power of getting through a genealogical chapter, with any number of coughs. Writing she did well and delicately—but spelling! She seemed to think that the more out-of-the-way this was, and the more trouble it cost her, the greater the compliment she paid to her correspondent; and words that she would spell quite correctly in her letters to me became perfect enigmas when she wrote to my father.
+Q Which choice best states the main purpose of the text?
++ To describe with gentle humor the limits of a character's learning
+- To complain that a character's letters are too difficult to answer || Giọng trêu nhẹ, không phàn nàn.
+- To show that a character has been careful to conceal her mistakes || Bà không giấu, chỉ ho khi gặp từ dài.
+- To suggest that a character is a better writer than the narrator is || Không so sánh hai người.
+E Ho trước từ khó, coi viết sai chính tả kiểu lạ là lời khen người nhận: hài hước và trìu mến.
+#TSP H
+P Most rivers cut their valleys downward and leave the hills where they were. The Tsangpo, in Tibet, seems to have done something stranger. It carries off so much rock from one stretch of its gorge that the crust beneath, relieved of the weight, has risen, and the peaks on either side have risen with it. **The mountain, in other words, may owe some of its height to the river that is wearing it away.** Geologists still debate how much of the uplift can be explained in this manner.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It draws out a surprising implication of the process that has just been described.
+- It offers a different explanation for the process that has just been described. || "In other words": diễn đạt hệ quả của chính quá trình đó.
+- It presents evidence that a geologist might use to question the process described. || Không phải bằng chứng phản bác.
+- It compares the process that has just been described with the way most rivers behave. || So sánh nằm ở đầu đoạn.
+E Sông bào mòn núi, nhưng chính việc đó làm núi cao lên: hệ quả nghịch lý được nói thẳng ra.
+#CTC M
+P1 The composer's opera failed in 1853 because the public was not ready for it. Its harmonies were new, its heroine was poor, and its audience was neither. Great works must often wait for their listeners.
+P2 On its first night, the opera's tenor was hoarse, and its dying heroine was sung by a woman so robust that the audience laughed when the doctor gave her a few hours to live. Fourteen months later, with a new cast and scarcely a changed note, it triumphed in the same city.
+Q Based on the texts, the author of Text 2 would most likely argue that Text 1
++ blames the audience for a failure that was due largely to the performance.
+- exaggerates how badly the opera was received when it was first performed. || Text 2 cũng nói khán giả cười nhạo.
+- overlooks the changes that the composer made to the opera after it failed. || "Scarcely a changed note": gần như không đổi.
+- mistakes the city in which the opera failed for the one where it succeeded. || "In the same city".
+E Mười bốn tháng sau, cùng thành phố, cùng bản nhạc, ca sĩ mới, thành công: lỗi ở dàn diễn, không ở khán giả.
+#CID E
+P Bessie Coleman wanted to be a pilot, but in 1919 no flying school in the United States would accept a Black woman. She learned French at night, saved her money, and sailed to France, where in 1921 she earned an international pilot's license. Back home, she drew large crowds with her loops and dives. She refused to perform at any show that would not let Black and white visitors enter by the same gate.
+Q According to the text, why did Coleman travel to France?
++ To learn to fly at a school that would admit her
+- To study the French language with other pilots || Bà học tiếng Pháp ở nhà trước khi đi.
+- To perform for crowds larger than those at home || Bà biểu diễn khi đã về nước.
+- To earn the money that she needed for a license || Bà để dành tiền trước khi đi.
+E Không trường Mỹ nào nhận, nên bà sang Pháp và lấy bằng ở đó.
+#CID M
+P The following text is from Jane Austen's 1814 novel Mansfield Park. Julia and Maria are sisters who have both been disappointed by the same man. That Julia escaped better than Maria was owing, in some measure, to a favourable difference of disposition and circumstance, but in a greater to her having been less the darling of that very aunt, less flattered and less spoilt. Her beauty and acquirements had held but a second place. She had been always used to think herself a little inferior to Maria. Her temper was naturally the easiest of the two; her feelings, though quick, were more controllable, and education had not given her so very hurtful a degree of self-consequence.
+Q According to the text, what helped Julia to recover more easily than Maria did?
++ She had been praised and indulged less than her sister had.
+- She had never cared about the man as much as her sister did. || Không so mức độ tình cảm với người đàn ông.
+- She had been comforted by an aunt who preferred her to Maria. || Ngược: người dì cưng Maria hơn.
+- She had known that she was more beautiful than her sister was. || "Her beauty... had held but a second place".
+E "In a greater to her having been less the darling of that very aunt, less flattered and less spoilt".
+#COT M
+P Entomologist Lila Moreau suspects that a species of ant in the Sahara measures the distance to its nest by, in effect, counting its steps. Other insects in the same desert are known to steer by the position of the Sun.
+Q Which finding, if true, would most directly support Moreau's hypothesis?
++ Ants whose legs were lengthened with tiny stilts after they had found food walked past the nest on their way back.
+- Ants that had walked farther to find food rested for longer than other ants did before they set out for the nest again. || Nghỉ lâu hơn không cho biết cách đo quãng đường.
+- Ants that were blown off course by the wind took much longer to find the nest than ants that had not been blown off course. || Khó khăn khi lệch hướng không chứng minh việc đếm bước.
+- Ants that returned to the nest with food followed a straighter path than the one by which they had left it to look for food. || Nói về hướng, không nói về khoảng cách.
+E Đếm bước: chân dài ra thì mỗi bước xa hơn, đủ số bước sẽ đi quá tổ. Kết quả đúng như dự đoán.
+#COT H
+P Anthropologist Rafael Ibarra contends that the inhabitants of an ancient coastal settlement stayed there all year. Others believe that they came only in the summer to fish.
+Q Which finding, if true, would most directly support Ibarra's position?
++ The settlement's trash heaps contain bones of birds that visit the coast only in winter as well as fish caught only in summer.
+- The settlement's houses were built on the same foundations several times over a period of at least three hundred years. || Quay lại nhiều năm vẫn có thể chỉ vào mùa hè.
+- The settlement's trash heaps contain the bones of more than twenty kinds of fish, some of which were caught far from shore. || Chỉ cho thấy họ đánh cá.
+- The settlement's inhabitants owned tools made of a stone that is found only in mountains several days' walk from the coast. || Nói về giao thương hay di chuyển, không nói mùa.
+E Ở cả năm thì phải có dấu vết của cả mùa đông (chim di cư mùa đông) và mùa hè (cá).
+#COQ M
+G line
+T Average Reaction Time (milliseconds)
+R Hours awake|After normal sleep the night before|After short sleep the night before
+R 2|250|275
+R 8|255|300
+R 14|265|360
+R 20|330|480
+P Researchers measured how quickly drivers responded to a light at several points in a day. Some had slept normally the night before; others had slept only four hours. Long hours awake slowed everyone, but drivers who had begun the day short of sleep were affected sooner: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ by 14 hours awake, their reaction time had risen from 275 to 360 milliseconds, while that of the others had risen only from 250 to 265.
+- after 20 hours awake, the reaction time of drivers who had slept normally was 330 milliseconds, compared with 250 after only 2 hours. || Chỉ nói nhóm ngủ đủ.
+- after 2 hours awake, their reaction time was already 275 milliseconds, somewhat slower than the 250 milliseconds of the other drivers. || Mốc đầu, chưa cho thấy ảnh hưởng của số giờ thức.
+- by 20 hours awake, both groups had reaction times that were longer than any that had been recorded earlier in the course of the day. || Nói cả hai đều chậm, không nói "sooner".
+E "Affected sooner": tại mốc 14 giờ, nhóm thiếu ngủ đã chậm hẳn (+85) còn nhóm kia hầu như chưa (+15).
+#INF M
+P The horns of a certain wild sheep have grown smaller over the past forty years. Food has been as plentiful as ever, and the sheep's bodies are as large as they were. Hunters in the region prize the rams with the largest horns and shoot them when they are still young. Rams with small horns are left alone and go on to have lambs of their own. The change in the horns is most likely ______
++ an unintended result of the choices that hunters make.
+- a sign that the sheep are not finding enough to eat. || Thức ăn vẫn dồi dào.
+- a consequence of rams growing old before they mate. || Cừu sừng to bị bắn khi còn trẻ.
+- an advantage that helps the rams find food in winter. || Không có thông tin.
+E Sừng to bị bắn trước khi sinh sản, sừng nhỏ để lại con: thợ săn vô tình chọn lọc sừng nhỏ.
+#INF H
+P In a series of trials, people were asked to estimate the number of beans in a jar. The average of a hundred separate guesses was usually closer to the truth than the guess of any expert. When the guessers were allowed to hear one another's numbers before writing down their own, however, their answers drew together, and the average grew less accurate, though each person now felt more certain. The accuracy of the average in the first case thus appears to have depended on ______
++ the independence of the guesses that went into it.
+- the confidence that the guessers had in their answers. || Tự tin hơn mà kém chính xác hơn.
+- the presence of an expert among the hundred guessers. || Trung bình còn hơn cả chuyên gia.
+- the guessers' willingness to agree on a single number. || Ngược: đồng thuận làm kém đi.
+E Nghe số của nhau thì sai lệch không còn triệt tiêu nhau: điều quan trọng là đoán độc lập.
+#BOU E
+P The cook writes no recipes down, and regular customers have learned not to ask for a favorite dish. The restaurant's menu changes every ______ depends entirely on what the owner's brother has caught that morning.
++ day; it
+- day, it || Comma splice.
+- day it || Hai câu dính liền.
+- day, and, it || Dấu phẩy sau and thừa.
+E Hai mệnh đề độc lập: chấm phẩy.
+#BOU M
+P The kakapo, a flightless parrot from New ______ can live for ninety years and has been known to climb trees in order to jump out of them.
++ Zealand,
+- Zealand || Cụm chú thích mở bằng phẩy phải đóng bằng phẩy.
+- Zealand; || Chấm phẩy cắt chủ ngữ khỏi động từ can.
+- Zealand— || Mở bằng phẩy thì đóng bằng phẩy.
+E "A flightless parrot from New Zealand" là phần chèn, cần cặp phẩy.
+#BOU M
+P The builders of the city used no mortar to hold its walls together. Some of the stones used to build Machu Picchu fit together so ______ a knife blade cannot be slipped between them.
++ closely that
+- closely, that || Cấu trúc so... that không có dấu phẩy.
+- closely: that || Hai chấm cắt đôi so... that.
+- closely; that || Chấm phẩy cắt đôi so... that.
+E So + trạng từ + that + mệnh đề: không có dấu câu ở giữa.
+#BOU H
+P The archaeologist's first question about the wreck was not where it had come from but why its cargo, several hundred jars of olive ______ been left untouched by looters.
++ oil, had
+- oil had || Cụm chú thích "several hundred jars..." mở bằng phẩy phải đóng bằng phẩy.
+- oil; had || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- oil had, || Dấu phẩy đặt sau had cắt cụm động từ.
+E "Its cargo, several hundred jars of olive oil, had been left": cặp phẩy bao phần chú thích.
+#FSS E
+P His neighbors like to joke about how much he worries over the house. Before he left for the airport yesterday, my father ______ the front door twice and then went back to check it a third time.
++ locked
+- locks || Yesterday cần quá khứ.
+- has locked || Hiện tại hoàn thành không đi với yesterday.
+- locking || Không phải động từ chia.
+E Quá khứ đơn song song với went: locked... and then went.
+#FSS M
+P Residents who work at night are seldom without a quiet place to read. The city's libraries are open longer than ______ of any other city in the state, and three of them never close.
++ those
+- that || Số ít; libraries là số nhiều.
+- they || Không thể có "of any other city" theo sau.
+- the ones that || Thừa that: "the ones that of any other city".
+E Thay cho "the libraries": those of any other city.
+#FSS H
+P Many grand buildings of the last century have found new uses. Many were built for wealthy travelers who no longer come. Praised in its day as the finest hotel in the mountains, ______
++ the Alpenrose now houses a school for ski instructors.
+- ski instructors now attend a school inside the Alpenrose. || Huấn luyện viên không phải khách sạn được khen.
+- the Alpenrose's rooms now belong to a school for ski instructors. || Chủ ngữ là rooms, không phải khách sạn.
+- a school for ski instructors now occupies the Alpenrose. || Trường học không phải khách sạn được khen.
+E Thứ được khen là "finest hotel" chính là the Alpenrose.
+#TRA E
+P At high altitudes, water boils at a lower temperature than it does at sea level. ______ beans take much longer to cook in the mountains, even in water that is boiling hard.
++ Consequently,
+- Nevertheless, || Nước sôi kém nóng thì đậu lâu chín là hợp lẽ.
+- In contrast, || Không đối lập.
+- For instance, || Có nghĩa nguyên nhân kết quả chứ không phải liệt kê ví dụ của "lower temperature".
+E Nước sôi ở nhiệt độ thấp hơn, NÊN đậu lâu chín hơn.
+#TRA M
+P The museum could have hidden the crack that runs through the bell. ______ it hung the bell at eye level, lit it from the side, and wrote a label about the winter in which the crack appeared.
++ Instead,
+- Therefore, || Có thể giấu không dẫn tới việc phô ra.
+- Likewise, || Hai hành động trái nhau.
+- That is, || Không diễn đạt lại.
+E Có thể giấu nhưng lại phô ra: Instead.
+#TRA M
+P Early airplanes had two or even three pairs of wings because no one knew how to make a single pair that was strong enough. By 1930, stronger metals had solved the problem. ______ biplanes went on being built for years, since they could turn more sharply than any other aircraft.
++ Even so,
+- As a result, || Kim loại tốt phải khiến máy bay hai tầng cánh biến mất, không phải còn lại.
+- In other words, || Không diễn đạt lại.
+- For example, || Không phải ví dụ của việc giải quyết xong.
+E Không còn cần nữa, dù vậy vẫn được sản xuất: Even so.
+#SYN M
+N Chinampas are garden plots built in shallow lakes.
+N The Aztecs built them around their capital, Tenochtitlan.
+N Mud from the lake bottom was piled between fences of woven reeds.
+N The mud was rich in nutrients and always damp.
+N Some plots produced as many as seven harvests in a year.
+Q The student wants to explain why chinampas were so productive. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because they were made of lake mud that was rich in nutrients and always damp, some chinampas produced as many as seven harvests in a year.
+- Chinampas, which the Aztecs built around their capital, Tenochtitlan, were garden plots, some of which produced seven harvests in a single year. || Nói năng suất nhưng không giải thích vì sao.
+- To build chinampas, the Aztecs took mud from the bottom of the lake and piled it between fences that had been woven out of the reeds that grew there. || Nói cách xây.
+- The Aztecs, whose capital was Tenochtitlan, built garden plots called chinampas in shallow lakes, where the ground was always damp. || Thiếu kết quả năng suất và chất dinh dưỡng.
+E "Why": bùn giàu dinh dưỡng và luôn ẩm; "productive": bảy vụ một năm.
+#SYN M
+N Ceramics made at Jingdezhen, China, were sold around the world.
+N In 1004, the emperor ordered that the town make porcelain for his court.
+N The town had two advantages.
+N The hills nearby contained a fine white clay called kaolin.
+N The river made it easy to ship fragile goods.
+Q The student wants to explain how Jingdezhen's location helped its porcelain industry. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Jingdezhen had a supply of fine white clay in the nearby hills and a river on which fragile goods could easily be shipped.
+- Jingdezhen, whose ceramics were sold around the world, was ordered by the emperor to make porcelain for his court in 1004. || Không nói về vị trí.
+- Kaolin, a fine white clay, was used to make the porcelain that the emperor's court ordered from Jingdezhen in the year 1004. || Không nói kaolin có ở gần.
+- Jingdezhen is a town in China that had two advantages over the other towns in which ceramics were made and sold at that time. || Nhắc "hai lợi thế" mà không nói là gì.
+E Vị trí: đồi có đất sét trắng, sông để chở hàng dễ vỡ.

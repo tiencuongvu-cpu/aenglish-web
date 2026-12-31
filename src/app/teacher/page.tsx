@@ -1,3 +1,4 @@
+import { dsatName } from "@/lib/class-course";
 import Link from "next/link";
 import AppHeader from "@/components/AppHeader";
 import EmailReminderCard from "@/components/EmailReminderCard";
@@ -180,7 +181,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
                       )}
                       {c.description && <p className="mt-1 line-clamp-2 text-sm text-mute">{c.description}</p>}
                       <p className="mt-2 text-sm">
-                        <span className="font-bold">Course:</span> {courseOf.get(c.id) ? courseOfLevel(courseOf.get(c.id)!)?.name ?? courseOf.get(c.id) : requestOf.get(c.id) === "NONE" ? <span className="text-mute">Other class (no course)</span> : requestOf.get(c.id) ? <span className="text-mute">{courseOfLevel(requestOf.get(c.id)!)?.name ?? requestOf.get(c.id)}, waiting for the school to confirm</span> : <span className="text-mute">not set yet</span>}
+                        <span className="font-bold">Course:</span> {courseOf.get(c.id) ? courseOfLevel(courseOf.get(c.id)!)?.name ?? dsatName(courseOf.get(c.id)) ?? courseOf.get(c.id) : requestOf.get(c.id) === "NONE" ? <span className="text-mute">Other class (no course)</span> : requestOf.get(c.id) ? <span className="text-mute">{courseOfLevel(requestOf.get(c.id)!)?.name ?? dsatName(requestOf.get(c.id)) ?? requestOf.get(c.id)}, waiting for the school to confirm</span> : <span className="text-mute">not set yet</span>}
                       </p>
                       <p className="mt-2 text-sm font-semibold">
                         {c.class_members?.[0]?.count ?? 0} students · {c.assignments?.[0]?.count ?? 0} tasks

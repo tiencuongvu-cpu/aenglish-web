@@ -1,3 +1,4 @@
+import { dsatName } from "@/lib/class-course";
 import { SERIES } from "@/lib/course/series";
 import { createClient } from "@/lib/supabase/server";
 import ClassCodeCard from "@/components/teacher/ClassCodeCard";
@@ -174,7 +175,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               {cls.description && <p className="mt-1 text-mute">{cls.description}</p>}
               <div className="mt-2 flex flex-wrap items-center gap-2 text-sm" data-class-course>
                 <span className="text-mute">Course:</span>
-                {cls.course ? <Link href={learnHref(courseOfLevel(cls.course) ?? COURSES[0])} className="badge bg-lime-100 hover:underline">{courseOfLevel(cls.course)?.name ?? cls.course}</Link> : (cls as { course_request?: string | null }).course_request === "NONE" ? <span className="badge bg-paper-2">Other class (no course)</span> : (cls as { course_request?: string | null }).course_request ? <span className="badge bg-butter-100">{courseOfLevel((cls as { course_request?: string | null }).course_request!)?.name ?? "Course"}: waiting for the school to confirm</span> : <span className="badge bg-butter-100">No course yet</span>}
+                {dsatName(cls.course) ? <a href={`/andsat/teacher/classes/${id}`} className="badge bg-butter-300 hover:underline">{dsatName(cls.course)}</a> : cls.course ? <Link href={learnHref(courseOfLevel(cls.course) ?? COURSES[0])} className="badge bg-lime-100 hover:underline">{courseOfLevel(cls.course)?.name ?? cls.course}</Link> : (cls as { course_request?: string | null }).course_request === "NONE" ? <span className="badge bg-paper-2">Other class (no course)</span> : (cls as { course_request?: string | null }).course_request ? <span className="badge bg-butter-100">{courseOfLevel((cls as { course_request?: string | null }).course_request!)?.name ?? dsatName((cls as { course_request?: string | null }).course_request) ?? "Course"}: waiting for the school to confirm</span> : <span className="badge bg-butter-100">No course yet</span>}
                 {profile.role === "admin" && <ClassCoursePicker compact action={setClassCourse.bind(null, id)} course={cls.course ?? null} />}
                 {profile.role !== "admin" && !cls.course && (cls as { course_request?: string | null }).course_request !== "NONE" && <span className="text-mute">The school confirms the course. Students then open exactly that course.</span>}
               </div>

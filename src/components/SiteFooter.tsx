@@ -3,7 +3,7 @@ import Logo from "./Logo";
 import { COURSES_TEXT, COURSES_TITLE } from "@/lib/course/series";
 
 const COLS: [string, [string, string][]][] = [
-  ["Learn", [["/library?type=news", "News Lessons"], ["/tips", "Study tips"], ["/courses", `Courses: ${COURSES_TITLE} (enrol)`], ["/course", "Learn online: every course unit"], ["/level-test", "Free level check"], ["/ielts", "Free IELTS practice: learn, practise, test"], ["/andsat", "AnDSAT: Digital SAT lessons and tests"], ["/writing", "IELTS Writing practice"], ["/speaking", "IELTS Speaking practice"], ["/tests", "IELTS Reading & Listening tests"], ["/books", "Books: IELTS series, Grammar and Vocabulary (free account)"], ["/points", "Aenglish points: study well, pay less"], ["/play", "Pig Talk speaking game"], ["/dictionary", "Dictionary: every word, UK and US"], ["/word-game", "Word of the Week game"]]],
+  ["Learn", [["/library?type=news", "News Lessons"], ["/tips", "Study tips"], ["/courses", `Courses: ${COURSES_TITLE} (enrol)`], ["/course", "Learn online: every course unit"], ["/level-test", "Free level check"], ["/ielts", "Free IELTS practice: learn, practise, test"], ["/andsat", "ADSAT: Digital SAT lessons and tests"], ["/writing", "IELTS Writing practice"], ["/speaking", "IELTS Speaking practice"], ["/tests", "IELTS Reading & Listening tests"], ["/books", "Books: IELTS series, Grammar and Vocabulary (free account)"], ["/points", "Aenglish points: study well, pay less"], ["/play", "Pig Talk speaking game"], ["/dictionary", "Dictionary: every word, UK and US"], ["/word-game", "Word of the Week game"]]],
   ["School", [["/get-app", "Download the app: phone, tablet, computer"], ["/about", "About us"], ["/hall-of-fame", "Hall of Fame"], ["/teach", "Teach with us"], ["/contact", "Contact"]]],
   ["Account", [["/login", "Sign in"], ["/join", "Create a student account"], ["/teach", "Apply as a teacher"]]],
 ];
@@ -24,7 +24,7 @@ export default function SiteFooter() {
             <p className="text-xs font-extrabold tracking-[0.14em] text-paper/50 uppercase">{title}</p>
             {links.map(([href, label]) => {
               const cls = "block text-paper/85 transition hover:text-tang-400";
-              // AnDSAT is a static site outside the app, so it needs a normal page load.
+              // ADSAT is a static site outside the app, so it needs a normal page load.
               return href === "/andsat" ? <a key={label} href={href} className={cls}>{label}</a> : <Link key={label} href={href} className={cls}>{label}</Link>;
             })}
           </div>

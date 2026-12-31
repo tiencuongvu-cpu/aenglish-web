@@ -1,5 +1,5 @@
 #CID X
-P The following text is from a novel. Of my two aunts, Honora was the one who forgave. She forgave my uncle weekly. She had forgiven the vicar for a sermon in 1911, and she could tell you the text. At Christmas she forgave us all, by name, before the pudding, in order of age. Aunt Bess, who had never forgiven anyone, had forgotten what they had done. When Honora reminded her, as Honora often did, she said that it must have been very vexing and asked who would like more tea.
+P The following text is from a novel. Of my two aunts, Honora was the one who forgave. She forgave my uncle weekly. She had forgiven the vicar for a sermon in 1911, and she could tell you the text. At Christmas she forgave us all, by name, before the pudding, in order of age. We were expected to look as if we had needed it. Aunt Bess, who had never forgiven anyone, had forgotten what they had done. When Honora reminded her, as Honora often did, she said that it must have been very vexing and asked who would like more tea.
 Q What does the text imply about the two aunts?
 + Bess's forgetting is more generous than Honora's forgiving.
 - Honora's forgiving is more sincere than Bess's forgetting. || Honora nhớ từng lỗi, kể được cả bài giảng năm 1911.
@@ -26,7 +26,7 @@ Q What does the narrator finally understand?
 K "Put these facts together": ghép chủ nhà tệ, mùa đông lạnh, giày xấu lại thì ra điều gì? Nghèo. "Past being thanked": vì sao phải cảm ơn? Vì giấu là để che chở.
 E Mỗi lời giải thích của cha đều che một dấu hiệu nghèo.
 #CID X
-P It is no compliment to a theory that nothing could count against it. When a prediction of the astrologer's fails, he consults a further planet; when it succeeds, he does not. His books are full of his successes, and he will show them to anyone who asks. The astronomer who predicted the return of a comet named the month. Had the sky been empty, every newspaper in the country would have said so. She could have been embarrassed, and that is why, when it came, there was something to celebrate.
+P It is no compliment to a theory that nothing could count against it. When a prediction of the astrologer's fails, he consults a further planet; when it succeeds, he does not. His books are full of his successes, and he will show them to anyone who asks. Of his failures there is no list, for in his own opinion there have been none. The astronomer who predicted the return of a comet named the month. Had the sky been empty, every newspaper in the country would have said so. She could have been embarrassed, and that is why, when it came, there was something to celebrate.
 Q Which choice best states the main idea of the text?
 + A theory's success is meaningful only if the theory ran a real risk of failing.
 - A theory's success is meaningful only if it is repeated by several astronomers. || Không nói về lặp lại.

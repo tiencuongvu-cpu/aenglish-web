@@ -309,7 +309,7 @@ R Asphalt|20|10
 R Concrete|42|30
 R Brick|75|50
 R Gravel|8|2
-P Gravel is the cheapest material to lay, and small towns often choose it for that reason. A council that is comparing bids sees little reason to look past the column of prices. An engineer advising one town argues that over time gravel is in fact among the most expensive choices. Using the table, she could note that per year of expected life, ______
+P Gravel is the cheapest material to lay, and small towns often choose it for that reason. A council that is comparing bids sees little reason to look past the column of prices. That column, after all, is the only one that has to be defended at the next election. An engineer advising one town argues that over time gravel is in fact among the most expensive choices. Using the table, she could note that per year of expected life, ______
 Q Which choice most effectively uses data from the table to complete the text?
 + gravel costs $4 per square meter, while concrete costs $1.40.
 - gravel costs $8 per square meter, while asphalt costs $20. || Đó là giá lát, chưa chia cho số năm.
@@ -323,7 +323,7 @@ R Group|Appointments missed without reminder (%)|With reminder (%)
 R Under 30|24|12
 R 30 to 60|14|9
 R Over 60|6|6
-P A clinic can afford to send reminder messages to only one age group. Its manager suggests the group over 60, reasoning that older patients have the greatest need of care. The messages cost the same whoever receives them. An analyst replies that messages sent to that group would prevent no missed appointments, while ______
+P Missed appointments cost a clinic dearly, since the doctor, the room, and the nurse must be paid for whether or not anyone arrives. A clinic can afford to send reminder messages to only one age group. Its manager suggests the group over 60, reasoning that older patients have the greatest need of care. The messages cost the same whoever receives them. An analyst replies that messages sent to that group would prevent no missed appointments, while ______
 Q Which choice most effectively uses data from the table to complete the analyst's reply?
 + messages sent to patients under 30 would cut the share of missed appointments from 24% to 12%.
 - messages sent to patients over 60 would leave the share of missed appointments at only 6%. || Lặp lại vế trước, không đề ra nhóm tốt hơn.
@@ -337,7 +337,7 @@ R Tutor|Songs heard|Songs copied (%)
 R Live adult|10|80
 R Recording|10|22
 R Recording, played when the bird pressed a key|10|61
-P Young sparrows learn songs far better from a live adult than from a recording. One explanation is that recordings leave out something in the sound itself. Microphones miss some of the highest notes, and loudspeakers blur what remains. Biologist Ines Kaur believes instead that what a recording lacks is a response to the young bird's own actions. Kaur's view is best supported by the fact that ______
+P Young sparrows learn songs far better from a live adult than from a recording. One explanation is that recordings leave out something in the sound itself. Microphones miss some of the highest notes, and loudspeakers blur what remains. If that were the whole of the matter, a better machine would solve the problem. Biologist Ines Kaur believes instead that what a recording lacks is a response to the young bird's own actions. Kaur's view is best supported by the fact that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + the share of songs copied rose from 22% to 61% when birds could make the same recording play.
 - the share of songs copied was 80% with a live adult but only 22% with an ordinary recording. || Đây là hiện tượng cần giải thích; hai cách giải thích đều hợp.
@@ -350,7 +350,7 @@ T Wages and Rents in Two Cities (Average per Month)
 R City|Wage 2010|Wage 2020|Rent 2010|Rent 2020
 R Ashford|$3,000|$3,600|$900|$1,080
 R Belmar|$3,000|$4,200|$900|$1,890
-P A raise in pay is of little use if the cost of living rises even faster. Between 2010 and 2020, average wages rose twice as much in Belmar as in Ashford. Officials in Belmar quote the comparison whenever they hope to attract new workers. A journalist nevertheless argues that workers in Belmar did not come out ahead, because ______
+P Cities that compete for workers like to advertise their wages, and a large figure makes a good poster. A raise in pay is of little use if the cost of living rises even faster. Between 2010 and 2020, average wages rose twice as much in Belmar as in Ashford. Officials in Belmar quote the comparison whenever they hope to attract new workers. A journalist nevertheless argues that workers in Belmar did not come out ahead, because ______
 Q Which choice most effectively uses data from the table to complete the text?
 + rent took 45% of the average wage there by 2020, compared with 30% in Ashford.
 - rent there was the same in 2010 as it was in Ashford, at $900 for each month. || Điểm xuất phát, chưa cho thấy ai thiệt.
@@ -363,7 +363,7 @@ T Average Number of Insect Species Found per Garden
 R Garden type|Small gardens|Large gardens
 R Mostly lawn|11|14
 R Mostly flowers|31|46
-P Private gardens cover a larger area in some cities than all of the public parks together. Conservationists used to say that only large gardens could be of real help to insects. The advice to owners of small plots was accordingly to plant whatever they pleased. Ecologist Tam Ngo's survey suggests that what is planted matters more than how much space there is: ______
+P Private gardens cover a larger area in some cities than all of the public parks together. Conservationists used to say that only large gardens could be of real help to insects. The advice to owners of small plots was accordingly to plant whatever they pleased. Many owners, relieved of responsibility, chose grass, which asks for little thought and looks tidy from the street. Ecologist Tam Ngo's survey suggests that what is planted matters more than how much space there is: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + small gardens of mostly flowers had 31 species, more than twice as many as large ones of mostly lawn.
 - large gardens of mostly flowers had 46 species, the highest average of the four kinds in the survey. || Cả hai yếu tố đều thuận lợi nên không cho biết yếu tố nào mạnh hơn.
@@ -378,7 +378,7 @@ R 1|96|96
 R 5|84|89
 R 10|55|68
 R 15|51|52
-P Predicting whether a day will be wetter or drier than usual becomes harder the further ahead one looks. (On this measure, guessing at random gives 50%.) A company advertises that its machine-learning model "outperforms traditional forecasting at every range," and prints the figures for ten days ahead in large type. A meteorologist objects that the claim is misleading, since ______
+P Predicting whether a day will be wetter or drier than usual becomes harder the further ahead one looks. (On this measure, guessing at random gives 50%.) A company advertises that its machine-learning model "outperforms traditional forecasting at every range," and prints the figures for ten days ahead in large type. The claim has been repeated by several newspapers, none of which printed the figures for any other range. A meteorologist objects that the claim is misleading, since ______
 Q Which choice most effectively uses data from the table to complete the text?
 + the two models are equally accurate one day ahead, and at fifteen days neither does much better than chance.
 - the traditional model is 84% accurate five days ahead, which is good enough for the needs of most people. || Không bác lời quảng cáo.
@@ -392,7 +392,7 @@ R Statement|Agree (%)|Disagree (%)|Not sure (%)
 R The town needs a new swimming pool|62|18|20
 R I would use a new pool at least monthly|21|64|15
 R I would pay a higher tax to build a pool|34|51|15
-P A council member cites the survey as proof that a pool should be built at once. Pools in two nearby towns, he adds, are crowded all through July. An opponent observes that the same survey gives reason for caution. The opponent could best make this point by noting that ______
+P A town with a little money to spend is seldom short of suggestions. This one asked its residents what they wanted, and its council then found that it could not agree about what they had said. A council member cites the survey as proof that a pool should be built at once. Pools in two nearby towns, he adds, are crowded all through July. An opponent observes that the same survey gives reason for caution. The opponent could best make this point by noting that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + although 62% say that the town needs a pool, only 34% would pay a higher tax for it.
 - although 62% say that the town needs a pool, 38% either disagree or are not sure of it. || Yếu: 62% vẫn là đa số rõ ràng.
@@ -406,7 +406,7 @@ R Hours awake|Simple tasks|Complex tasks
 R 8|2|5
 R 16|3|11
 R 24|4|29
-P Tired pilots often insist that they are still performing well. The belief is not mere vanity, for on most flights nothing goes wrong. Researcher Obi Nwankwo suggests an explanation: pilots judge themselves by routine tasks, on which fatigue shows least. Data from the table are consistent with this explanation, since between 8 and 24 hours awake ______
+P Tired pilots often insist that they are still performing well. The belief is not mere vanity, for on most flights nothing goes wrong. A flight may consist of hours of small, familiar adjustments, any one of which a rested passenger could be taught to make. Researcher Obi Nwankwo suggests an explanation: pilots judge themselves by routine tasks, on which fatigue shows least. Data from the table are consistent with this explanation, since between 8 and 24 hours awake ______
 Q Which choice most effectively uses data from the table to complete the text?
 + errors on simple tasks rose only from 2 to 4, while errors on complex tasks rose from 5 to 29.
 - errors on simple tasks doubled, which suggests that tired pilots are aware of their own mistakes. || "Doubled" đúng nhưng kết luận ngược với giải thích.
@@ -419,7 +419,7 @@ T Trees Planted and Trees Alive after Ten Years
 R Project|Planted|Alive after ten years
 R Government|500,000|100,000
 R Village groups|60,000|45,000
-P News reports praise the government's tree-planting project for its size and seldom mention the village groups, which began work in the same year and on similar land. Forester Dalia Reyes agrees that the government project produced more living trees overall, but she argues that the villages' approach deserves attention because ______
+P A tree that is planted makes a better photograph than a tree that is watered, and the day of planting is usually the last on which a reporter is present. News reports praise the government's tree-planting project for its size and seldom mention the village groups, which began work in the same year and on similar land. Forester Dalia Reyes agrees that the government project produced more living trees overall, but she argues that the villages' approach deserves attention because ______
 Q Which choice most effectively uses data from the table to complete the text?
 + 75% of the trees that the village groups planted survived, compared with 20% in the government project.
 - 45,000 of the trees that the village groups planted survived, compared with 100,000 in the government project. || Đây là điều cô đã công nhận ở vế trước.
@@ -433,7 +433,7 @@ R Age group|Screen time (hours)|Sleep (hours)
 R 10–12|3.1|9.2
 R 13–15|5.0|8.1
 R 16–18|6.2|7.0
-P Doctors recommend that teenagers sleep for at least eight hours a night, but many of them sleep less. A newspaper used these data to claim that screens are robbing teenagers of sleep. The argument has an obvious appeal, since the same hour cannot be spent twice. A pediatrician pointed out that the table cannot establish this, because ______
+P Doctors recommend that teenagers sleep for at least eight hours a night, but many of them sleep less. A newspaper used these data to claim that screens are robbing teenagers of sleep. The argument has an obvious appeal, since the same hour cannot be spent twice. It was widely shared, and several schools sent a copy of the article home to parents. A pediatrician pointed out that the table cannot establish this, because ______
 Q Which choice best completes the pediatrician's argument?
 + older groups might sleep less because of their age, whatever their screen time.
 - the group with the most screen time, aged 16–18, is also the one that sleeps least. || Đây là số liệu mà tờ báo dựa vào.
@@ -447,7 +447,7 @@ R Year|Bay with crabs|Bay without crabs
 R 1985|1.6|1.6
 R 2000|2.1|1.6
 R 2015|2.6|1.5
-P An invasive crab that crushes mussel shells reached one of two neighboring bays in 1986. Biologists hypothesize that the mussels there have changed in response to the crab rather than to changes in seawater, which affected both bays alike. A thick shell, they note, costs a mussel energy that it could otherwise spend on growing.
+P An invasive crab that crushes mussel shells reached one of two neighboring bays in 1986. Biologists hypothesize that the mussels there have changed in response to the crab rather than to changes in seawater, which affected both bays alike. A thick shell, they note, costs a mussel energy that it could otherwise spend on growing. When the last of the measurements in the table was made, the crab had still not reached the second bay, although the two bays are only a few kilometers apart and are fed by the same currents.
 Q Which choice best describes data from the table that support the hypothesis?
 + Shells grew thicker by 1.0 millimeter in the bay with crabs but did not grow thicker in the bay without them.
 - Shells were 1.6 millimeters thick in both of the bays in 1985, the year before the crab was first found there. || Chỉ là mốc ban đầu, cần thiết nhưng chưa đủ.

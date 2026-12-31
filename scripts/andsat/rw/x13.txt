@@ -5,6 +5,8 @@ N Rubin found that they move at about the same speed.
 N Many astronomers explain this by unseen "dark matter," whose gravity pulls on the stars.
 N A few propose instead that gravity itself works differently at large distances.
 N No one has yet detected dark matter directly.
+N Rubin worked with Kent Ford, who had built a sensitive new instrument.
+N Her measurements covered dozens of galaxies.
 Q The student wants to present Rubin's finding and make clear that its explanation is still debated. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Rubin found that outer stars move as fast as inner ones, which most astronomers attribute to dark matter but a few to gravity's behaving differently.
 - Rubin found that outer stars move as fast as inner ones, which proved to astronomers that galaxies contain large amounts of unseen dark matter. || "Proved" trái với "still debated"; ghi chú nói chưa ai phát hiện trực tiếp.
@@ -19,6 +21,8 @@ N The bird is often said to have been hunted to extinction for food.
 N Several sailors wrote that its meat was tough and unpleasant.
 N Rats and pigs brought by ships ate its eggs.
 N Few dodo bones have been found among the food remains at the Dutch settlement.
+N Monkeys, which also take eggs, were brought to the island as well.
+N The forests in which the birds lived were gradually cut down.
 Q The student wants to challenge the common account of the dodo's extinction and offer a more likely cause. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + With few dodo bones among the settlers' food remains, egg-eating rats and pigs are a likelier cause of the extinction than hunting is.
 - With few dodo bones among the settlers' food remains, it is unlikely that the birds were hunted to extinction in order to provide meat. || Bác thuyết cũ, thiếu nguyên nhân mới.
@@ -32,6 +36,8 @@ N Group 1 wrote letters by hand; Group 2 typed them; Group 3 traced them.
 N After four weeks, Group 1 recognized 87% of letters, Group 2 recognized 64%, and Group 3 recognized 66%.
 N The psychologists had predicted that writing and tracing would work equally well because both involve moving a pencil.
 N They now suggest that producing imperfect, varied letters is what helps.
+N The children were five years old and did not yet know how to read.
+N Each group practiced for the same amount of time.
 Q The student wants to explain how one result led the psychologists to revise their thinking. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Because tracing helped far less than writing did, they now credit the making of varied letters, not the movement of a pencil.
 - Because typing helped far less than writing did, they now credit the movement of a pencil, not the making of varied letters. || Đảo ngược kết luận mới; và gõ máy kém không bất ngờ với dự đoán của họ.
@@ -45,6 +51,8 @@ N It is about 70 meters long.
 N It is made of colored wool sewn onto linen.
 N In a true tapestry, the picture is woven into the cloth itself.
 N It was probably made in England, although it has been kept in France for centuries.
+N Its borders show animals, farming scenes, and figures from fables.
+N The names of some of the people shown are sewn above them in Latin.
 Q The student wants to explain why the name "Bayeux Tapestry" is not strictly accurate. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The Bayeux Tapestry is not a true tapestry, since its picture is sewn onto the cloth rather than woven into it.
 - The Bayeux Tapestry was probably not made in Bayeux, since it is believed to have been produced in England. || Hấp dẫn nhưng ghi chú không nói Bayeux ở đâu hay tên ngụ ý nơi làm ra; nó được giữ ở Pháp nên phần "Bayeux" vẫn có lý.

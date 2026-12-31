@@ -5,7 +5,7 @@ R No diploma|10.0|11.0
 R Diploma|6.0|6.6
 R Degree|3.0|3.3
 R All workers|6.5|5.4
-P In one country, the overall unemployment rate fell between 2000 and 2020, and officials credited their job programs. Newspapers printed the two figures side by side, and the minister of labor was invited to explain the success to other governments. An economist replies that a worker of any given level of education was in fact more likely to be unemployed in 2020. Both statements can be true, because ______
+P In one country, the overall unemployment rate fell between 2000 and 2020, and officials credited their job programs. Newspapers printed the two figures side by side, and the minister of labor was invited to explain the success to other governments. His explanation was modest in tone and took up most of an hour. An economist replies that a worker of any given level of education was in fact more likely to be unemployed in 2020. Both statements can be true, because ______
 Q Which choice best explains how the data in the table are possible?
 + a larger share of workers in 2020 belonged to the groups with lower rates.
 - a larger share of workers in 2020 belonged to the groups with higher rates. || Khi đó tỉ lệ chung sẽ tăng, không giảm.
@@ -18,7 +18,7 @@ T Results of a Screening Test for a Rare Condition (10,000 People)
 R Group|Test positive|Test negative
 R Have the condition|90|10
 R Do not have it|495|9,405
-P A rare disease can be treated if it is caught early, and a town has offered a free test for it to every resident, whether or not the person has any symptoms. The makers of the test state that it detects 90% of people with the condition and wrongly flags only 5% of people without it. A physician accepts these figures but warns patients not to panic at a positive result, since ______
+P A rare disease can be treated if it is caught early, and a town has offered a free test for it to every resident, whether or not the person has any symptoms. The clinic has printed a leaflet in which the word "reliable" appears six times. The makers of the test state that it detects 90% of people with the condition and wrongly flags only 5% of people without it. A physician accepts these figures but warns patients not to panic at a positive result, since ______
 Q Which choice most effectively uses data from the table to complete the text?
 + of the 585 people who tested positive, only 90 actually had the condition.
 - of the 100 people who had the condition, 10 received a negative result. || Nói về bỏ sót, không nói về kết quả dương tính.
@@ -46,7 +46,7 @@ R 1|20|400|400
 R 2|25|400|400
 R 3|30|400|400
 R 4|35|310|400
-P After four seasons, a theater's manager concluded that raising prices has no effect on demand until the price passes $30. He recommended that every ticket next season be sold for exactly that price. A trustee objected that the data from the first three seasons cannot show this. The trustee most likely reasoned that ______
+P Theaters are often run by people who would rather discuss anything than money, and this one's manager was proud of having studied the figures for himself. After four seasons, a theater's manager concluded that raising prices has no effect on demand until the price passes $30. He recommended that every ticket next season be sold for exactly that price. A trustee objected that the data from the first three seasons cannot show this. The trustee most likely reasoned that ______
 Q Which choice best uses the table to complete the trustee's reasoning?
 + since every seat was filled in those seasons, a fall in the number of people wanting tickets would not have appeared.
 - since attendance was the same in those seasons, the number of people wanting tickets must also have been the same. || Đây là lập luận của người quản lý, đúng chỗ mà người ủy viên phản bác.
@@ -60,7 +60,7 @@ R Group|First race (minutes)|Second race (minutes)
 R Slowest 20 runners in first race, given program|58|54
 R Slowest 20 runners in first race, not given program|58|54
 R Fastest 20 runners in first race, not given program|39|41
-P Anyone's time in a race depends partly on training and partly on luck: a cold, a bad night's sleep, a stone in the shoe. A coach gave a training program to twenty of the slowest runners in a race and was pleased when their average time improved by four minutes. A statistician was not persuaded that the program had worked, pointing out that ______
+P Anyone's time in a race depends partly on training and partly on luck: a cold, a bad night's sleep, a stone in the shoe. A coach gave a training program to twenty of the slowest runners in a race and was pleased when their average time improved by four minutes. Several of them wrote to thank him, and he began to plan a larger program for the following spring. A statistician was not persuaded that the program had worked, pointing out that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + equally slow runners who were not given the program also improved by four minutes.
 - the runners who were given the program were still slower than the fastest runners. || 54 so với 41: đúng nhưng không nói tác dụng chương trình.

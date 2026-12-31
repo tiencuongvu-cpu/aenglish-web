@@ -202,105 +202,105 @@ P Volcanic ash is a hazard to aircraft, but over centuries it can be a gift to f
 - resemble || Resemble = giống với. Không hợp với kết quả cây tốt.
 E Cây trồng tốt nhờ khoáng chất. Enrich = làm màu mỡ.
 #WIC H
-P Biographers have tended to treat the composer's years in the provinces as an unfortunate interruption. Yet the manuscripts from this period, crowded with folk melodies that would resurface in her greatest works, suggest that her exile from the capital was anything but ______.
+P Biographers have tended to treat the composer's years in the provinces as an unfortunate interruption. Yet the manuscripts from this period, crowded with folk melodies that would resurface in her greatest works, suggest that her exile from the capital was anything but ______. The last symphony opens with a tune that she had first written down, by her own account, in a village inn, on the back of a bill that she could not pay.
 + barren
 - voluntary || Voluntary = tự nguyện. Bản thảo cho thấy làm được nhiều, không cho biết bà có tự nguyện đi hay không.
 - formative || Formative = có vai trò hình thành. "Anything but formative" sẽ nói ngược bằng chứng.
 - brief || Brief = ngắn. Không có manh mối về độ dài.
 E "Anything but" = hoàn toàn không. Giai đoạn này cho nhiều chất liệu, tức không hề cằn cỗi: barren.
 #WIC H
-P The two theories are usually presented as rivals, but the physicist regarded the contest as ______. Each theory, she noted, made exactly the same predictions in every case that anyone had thought to test; to prefer one was to express a taste, not to report a discovery.
+P The two theories are usually presented as rivals, but the physicist regarded the contest as ______. Each theory, she noted, made exactly the same predictions in every case that anyone had thought to test; to prefer one was to express a taste, not to report a discovery. Her colleagues, who had chosen their sides years before and had built careers on the choice, did not thank her for the remark.
 + illusory
 - momentous || Momentous = trọng đại. Bà cho rằng chọn bên nào cũng chỉ là sở thích.
 - lopsided || Lopsided = chênh lệch hẳn về một bên. Hai lý thuyết dự đoán y như nhau, không bên nào trội hơn.
 - productive || Productive = hữu ích. Không có kết quả nào từ cuộc tranh luận.
 E Hai lý thuyết dự đoán y như nhau thì cuộc cạnh tranh chỉ là bề ngoài. Illusory = hão, không có thật.
 #WIC H
-P Critics of the dam predicted that the valley's fishing towns would collapse. In the event, the damage proved more ______: a few families moved away each year, a school closed, then a market, so that no single season ever seemed disastrous.
+P Critics of the dam predicted that the valley's fishing towns would collapse. In the event, the damage proved more ______: a few families moved away each year, a school closed, then a market, so that no single season ever seemed disastrous. An inspector sent to look for the disaster reported that he had not been able to find one. An old fisherman told him that he was looking for an event, and that what the town had suffered was a habit.
 + insidious
 - dramatic || Dramatic = kịch tính. "No single season seemed disastrous" nói ngược lại.
 - localized || Localized = chỉ ở một chỗ. Đoạn tả thiệt hại dần theo thời gian, không theo nơi.
 - avoidable || Avoidable = tránh được. Không có manh mối.
 E Hại từ từ, khó nhận ra. Insidious = âm thầm mà tai hại.
 #WIC H
-P The essayist claims to despise nostalgia, but her own pages are ______ with it. She cannot mention a telephone without recalling the weight of the old receiver, or a train without the smell of coal. The past, supposedly banished, comes in by every window.
+P The essayist claims to despise nostalgia, but her own pages are ______ with it. She cannot mention a telephone without recalling the weight of the old receiver, or a train without the smell of coal. The past, supposedly banished, comes in by every window. On the last page she declares that she has never looked back in her life, and one turns to the next essay, which is about her grandmother's kitchen.
 + suffused
 - incompatible || Incompatible with = không hợp với. Trái với hai ví dụ đầy hoài niệm.
 - impatient || Impatient with = mất kiên nhẫn với. Đó là điều bà nói, không phải điều bà làm.
 - unfamiliar || Unfamiliar with = không quen. Trái với ví dụ.
 E "Claims to despise, but": thật ra đầy hoài niệm. Suffused with = thấm đẫm.
 #WIC H
-P Because the chronicle was written by monks whose monastery owed its lands to the king, its praise of him must be read with caution. Its rare criticisms, by contrast, carry particular weight, since the authors had every ______ to leave them out.
+P Because the chronicle was written by monks whose monastery owed its lands to the king, its praise of him must be read with caution. Its rare criticisms, by contrast, carry particular weight, since the authors had every ______ to leave them out. When such a writer remarks that a certain winter campaign was "not well supplied with bread," a modern historian may safely conclude that the army starved.
 + incentive
 - opportunity || Opportunity = cơ hội. Có cơ hội bỏ ra chưa đủ làm lời chê đáng tin; phải có động cơ.
 - obligation || Obligation = nghĩa vụ. Không ai bắt họ bỏ ra, họ chỉ được lợi nếu bỏ.
 - failure || Failure = thất bại. "Every failure to" không có nghĩa ở đây.
 E Tu viện nhận đất của vua nên được lợi khi giấu lời chê; vẫn viết ra thì đáng tin. Incentive = động cơ.
 #WIC H
-P The senator's speech was praised for its balance, but the balance was largely ______. She devoted equal time to both sides of the question, yet described one in the words of its ablest defenders and the other in the words of its worst.
+P The senator's speech was praised for its balance, but the balance was largely ______. She devoted equal time to both sides of the question, yet described one in the words of its ablest defenders and the other in the words of its worst. Listeners who timed her found that neither side had been given a minute more than the other, and many went home persuaded that they had made up their own minds.
 + superficial
 - commendable || Commendable = đáng khen. Phần sau dấu chấm là lời chê.
 - unintentional || Unintentional = vô tình. Đoạn không cho biết bà có cố ý hay không.
 - excessive || Excessive = quá mức. Vấn đề là cân bằng giả, không phải quá nhiều.
 E Thời lượng bằng nhau nhưng nội dung thiên lệch. Superficial = chỉ ở bề mặt.
 #WIC H
-P Ecologists once pictured the forest as a system tending toward a fixed and final state. Long-term records have made that picture hard to defend. Fires, storms, and insects arrive too often for any arrangement of species to last, and what looks like permanence is merely a ______ between disturbances.
+P Ecologists once pictured the forest as a system tending toward a fixed and final state. Long-term records have made that picture hard to defend. Fires, storms, and insects arrive too often for any arrangement of species to last, and what looks like permanence is merely a ______ between disturbances. The oldest trees in a stand, when their rings are counted, often turn out to have sprouted within a few years of one another, in the open ground that some forgotten fire had left.
 + respite
 - distinction || Distinction = sự phân biệt. "Between" ở đây chỉ khoảng thời gian, không so sánh hai thứ.
 - collision || Collision = va chạm. Không phải thứ trông giống "permanence".
 - barrier || Barrier = rào cản. Sự ổn định tạm thời không ngăn được xáo động.
 E Trông như vĩnh viễn, thật ra chỉ là lúc nghỉ giữa các lần xáo động. Respite = khoảng tạm lắng.
 #WIC H
-P Archaeologists working at the site have learned to be ______ of tidy explanations. A wall that was first declared a fortress, then a temple, turned out to have been built to keep goats out of a garden. The current director allows no theory to be announced until two seasons of digging have failed to disprove it.
+P Archaeologists working at the site have learned to be ______ of tidy explanations. A wall that was first declared a fortress, then a temple, turned out to have been built to keep goats out of a garden. The current director allows no theory to be announced until two seasons of digging have failed to disprove it. Students who come to dig there for the first time are sometimes disappointed. They had hoped for a temple, and they are handed a brush and asked to describe the color of the soil.
 + wary
 - capable || Capable of = có khả năng. Ví dụ cho thấy cần dè chừng, không cho thấy năng lực.
 - supportive || Supportive of = ủng hộ. Trái với bài học từ hai lần đoán sai.
 - ignorant || Ignorant of = không biết. Họ biết rõ các lời giải thích đó.
 E Hai lần giải thích đẹp đẽ đều sai nên phải cảnh giác. Wary = thận trọng, dè chừng.
 #WIC H
-P To modern readers the poem's praise of the emperor seems extravagant, but such language was ______ at court. A poem that merely called the emperor wise would have been taken as an insult. The poet was not flattering his ruler so much as observing the rules of good manners.
+P To modern readers the poem's praise of the emperor seems extravagant, but such language was ______ at court. A poem that merely called the emperor wise would have been taken as an insult. The poet was not flattering his ruler so much as observing the rules of good manners. Readers of our own time, who end a letter to a stranger with "yours sincerely," ought not to find this hard to understand.
 + conventional
 - insincere || Insincere = không thành thật. Điểm so sánh là lạ với ngày nay hay thường với ngày xưa, không phải thật hay giả.
 - forbidden || Forbidden = bị cấm. Trái lại, thiếu lời ca tụng mới là có lỗi.
 - persuasive || Persuasive = có sức thuyết phục. Không có manh mối.
 E Nay thấy quá đà, xưa thì bắt buộc như lệ thường. Conventional = theo thông lệ.
 #WIC H
-P The laboratory's rule that every sample be labeled twice struck newcomers as ______. Then a freezer failed, frost erased the ink on one set of labels, and only the second set, scratched into the glass, allowed six years of work to be saved.
+P The laboratory's rule that every sample be labeled twice struck newcomers as ______. Then a freezer failed, frost erased the ink on one set of labels, and only the second set, scratched into the glass, allowed six years of work to be saved. The newcomers of that year are now the senior members of the staff, and it is they who explain the rule to each new arrival and who watch for the look that follows.
 + excessive
 - ingenious || Ingenious = tài tình. "Then" cho thấy lúc đầu người mới nghĩ ngược lại.
 - ambiguous || Ambiguous = mơ hồ. Quy tắc rất rõ.
 - lenient || Lenient = dễ dãi. Dán nhãn hai lần là khắt khe, không dễ dãi.
 E Lúc đầu cho là thừa, sau sự cố mới thấy cần. Excessive = quá mức cần thiết.
 #WIC H
-P Botanist Agnes Arber took nothing on trust. Where other writers on plant form were content to ______ the diagrams of their predecessors, she cut her own sections, drew her own figures, and often found the inherited pictures wrong. Some of her corrections are still printed in textbooks today.
+P Botanist Agnes Arber took nothing on trust. Where other writers on plant form were content to ______ the diagrams of their predecessors, she cut her own sections, drew her own figures, and often found the inherited pictures wrong. Some of her corrections are still printed in textbooks today. It was slow work, done for many years in a laboratory in her own house, but it meant that when she disagreed with an authority she could say exactly what he had failed to see.
 + reproduce
 - challenge || Challenge = thách thức, nghi ngờ. Đó là điều Arber làm, không phải người khác.
 - discard || Discard = vứt bỏ. "Content to" + đối lập với tự vẽ lại: họ dùng lại hình cũ.
 - commission || Commission = đặt làm. Không thể đặt làm hình của người đi trước đã có sẵn.
 E Bà tự cắt, tự vẽ; người khác chỉ chép lại. Reproduce = sao chép lại.
 #WIC H
-P The mayor's critics accused her of having no convictions, only calculations. Her defenders did not ______ the charge so much as reframe it: a leader who counted votes before she spoke, they said, was one who passed laws instead of merely proposing them.
+P The mayor's critics accused her of having no convictions, only calculations. Her defenders did not ______ the charge so much as reframe it: a leader who counted votes before she spoke, they said, was one who passed laws instead of merely proposing them. The critics replied that a compass which points wherever the crowd is walking is not a compass. Both remarks were widely quoted, and she was elected twice more.
 + dispute
 - repeat || Repeat = lặp lại. "Not repeat so much as reframe" không diễn tả thế phòng vệ.
 - comprehend || Comprehend = hiểu. Họ hiểu nên mới diễn đạt lại được.
 - originate || Originate = khởi xướng. Lời buộc tội là của phe chỉ trích.
 E Họ thừa nhận bà tính toán nhưng coi đó là điểm tốt: không bác, chỉ nhìn theo cách khác. Dispute = phản bác.
 #WIC H
-P Early accounts described the island's language as simple, chiefly because it had few words for abstract ideas. Later study of its verbs, which change form to show whether the speaker saw an event, heard of it, or inferred it, revealed how ______ that judgment had been.
+P Early accounts described the island's language as simple, chiefly because it had few words for abstract ideas. Later study of its verbs, which change form to show whether the speaker saw an event, heard of it, or inferred it, revealed how ______ that judgment had been. A speaker of the language cannot say that it rained in the night without also saying how she knows, a distinction that English leaves to the good manners of the individual.
 + hasty
 - influential || Influential = có ảnh hưởng. Động từ phức tạp cho thấy phán đoán sai, không cho thấy nó có ảnh hưởng.
 - charitable || Charitable = rộng lượng. Gọi là đơn giản không phải lời rộng lượng.
 - scholarly || Scholarly = uyên bác. Trái với ý phán đoán thiếu căn cứ.
 E Kết luận "đơn giản" vội vàng, chưa xem động từ. Hasty = hấp tấp.
 #WIC H
-P The following text is from a novel. My uncle's generosity was famous, and he took care that it should remain so. He never gave a coin without a witness. It was not, I came to feel, that he was unkind; but his kindness was always slightly ______, like a man singing with one eye on the audience.
+P The following text is from a novel. My uncle's generosity was famous, and he took care that it should remain so. He never gave a coin without a witness. It was not, I came to feel, that he was unkind; but his kindness was always slightly ______, like a man singing with one eye on the audience. When I was ill as a child, he sat beside my bed for an entire afternoon, and I remember that he had asked for the door to be left open.
 + theatrical
 - spontaneous || Spontaneous = tự phát. Ông luôn chọn lúc có người thấy.
 - grudging || Grudging = miễn cưỡng. Ông sẵn lòng cho, miễn là có người chứng kiến.
 - anonymous || Anonymous = ẩn danh. Ngược hẳn với "never without a witness".
 E So sánh với người hát mà liếc khán giả: làm cho người khác xem. Theatrical = như diễn kịch.
 #WIC H
-P Merchants of the eighteenth century judged a bookkeeper by his attention to small sums. "The clerk was **nice** in his accounts," wrote one merchant in 1760, "and would not let a missing farthing pass." A clerk whose sums were careless would not have kept his place for long.
+P Merchants of the eighteenth century judged a bookkeeper by his attention to small sums. "The clerk was **nice** in his accounts," wrote one merchant in 1760, "and would not let a missing farthing pass." A clerk whose sums were careless would not have kept his place for long. The same merchant kept a list of those whom he had dismissed, with the sum that each had lost him written beside the name. The smallest is a halfpenny, and it is underlined.
 Q As used in the quotation, what does the bolded word most nearly mean?
 + exact
 - pleasant || Nghĩa hiện đại quen thuộc nhất, chính là bẫy.

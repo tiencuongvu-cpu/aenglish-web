@@ -1,5 +1,5 @@
 #BOU X
-P The surgeon's hands, which had been insured, after a dinner at which someone had made a joke about it, for a sum that the newspapers liked to repeat and ______ were, she told every class that she taught, the least important part of her: a surgeon, she said, operates with her judgment.
+P The surgeon's hands, which had been insured, after a dinner at which someone had made a joke about it, for a sum that the newspapers liked to repeat and ______ were, she told every class that she taught, the least important part of her: a surgeon, she said, operates with her judgment. The insurers, who had paid for the publicity, were not amused, but her students wrote the sentence down, and several of them still repeat it to students of their own.
 + exaggerate,
 - exaggerate || Thiếu phẩy đóng mệnh đề which; chủ ngữ hands dính vào động từ sai chỗ.
 - exaggerate; || Chấm phẩy cắt chủ ngữ khỏi were.
@@ -7,7 +7,7 @@ P The surgeon's hands, which had been insured, after a dinner at which someone h
 E Khung câu: "The surgeon's hands were the least important part of her."
 K Có nhiều cặp chèn lồng nhau. Tìm động từ chính (were), rồi lùi lại: ngay trước nó, phần which... phải được đóng đúng bằng dấu đã mở nó.
 #BOU X
-P That the two languages are related, though they are now spoken on opposite sides of a continent by peoples who share little else, was suspected long before it was proved by ______ who first remarked on the likeness had noticed, among other things, that both used nearly the same words for "mother," "water," and "two."
+P That the two languages are related, though they are now spoken on opposite sides of a continent by peoples who share little else, was suspected long before it was proved by ______ who first remarked on the likeness had noticed, among other things, that both used nearly the same words for "mother," "water," and "two." Proof came only when scholars could show that the sounds of one language matched those of the other in a regular way, not in three words but in hundreds.
 + linguists; the travelers
 - linguists, the travelers || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
 - linguists the travelers || Run-on.
@@ -15,7 +15,7 @@ P That the two languages are related, though they are now spoken on opposite sid
 E "That the two languages are related was suspected..." là câu trọn vẹn với chủ ngữ là mệnh đề That.
 K Đừng để That đầu câu đánh lừa: nó mở một mệnh đề làm CHỦ NGỮ, động từ là was suspected. Bên phải có "the travelers had noticed": thêm một câu nữa.
 #BOU X
-P She was, her students agreed when they gathered to celebrate her ninetieth birthday, a difficult teacher to please and an impossible one to ______ years later, several of them, including one who had long since given up writing, could still recite, comma by comma, the corrections that she had written in their margins.
+P She was, her students agreed when they gathered to celebrate her ninetieth birthday, a difficult teacher to please and an impossible one to ______ years later, several of them, including one who had long since given up writing, could still recite, comma by comma, the corrections that she had written in their margins. She had never, they recalled, written the word "good." She had written "yes" four times in thirty-one years, and each of the four could say exactly where.
 + forget;
 - forget, || "years later, several of them could..." là mệnh đề độc lập: comma splice.
 - forget || Run-on.
@@ -23,7 +23,7 @@ P She was, her students agreed when they gathered to celebrate her ninetieth bir
 E Hai mệnh đề độc lập, mệnh đề sau mở bằng cụm thời gian "years later".
 K "Years later" có thể đọc dính vào phía trước ("forget years later"). Thử: phần sau có chủ ngữ + động từ riêng không? "several of them could recite": có. Vậy cần dấu mạnh.
 #BOU X
-P The expedition's cook, whose diary, kept in pencil on the backs of labels, is the only one to have ______ no heroes: the captain sulks, the navigator drinks, and the dog, he notes, is the sole member of the party to have gained weight.
+P The expedition's cook, whose diary, kept in pencil on the backs of labels, is the only one to have ______ no heroes: the captain sulks, the navigator drinks, and the dog, he notes, is the sole member of the party to have gained weight. Historians who had hoped for a nobler account of the crossing have tended to quote the labels themselves instead, which list a surprising quantity of tinned peaches.
 + survived, records
 - survived records || Thiếu phẩy đóng mệnh đề whose, lại dễ đọc thành "survived records".
 - survived; records || Chấm phẩy cắt chủ ngữ cook khỏi records.

@@ -181,7 +181,7 @@ P The researchers had expected the mice to avoid the bright side of the cage. __
 - In a similar fashion, || Không so sánh.
 E Kết quả trái mong đợi của nhà nghiên cứu.
 #TRA H
-P The mapmaker, who disliked boats, never visited the coast that he spent eleven years drawing; he worked entirely from the reports of fishermen, many of whom contradicted one another. ______ his map of it was so accurate that ships relied on it for a century, correcting it in only two places.
+P The mapmaker, who disliked boats, never visited the coast that he spent eleven years drawing; he worked entirely from the reports of fishermen, many of whom contradicted one another. ______ his map of it was so accurate that ships relied on it for a century, correcting it in only two places. When a surveyor at last explained the two errors to him, he is said to have asked which of the fishermen had been responsible.
 + All the same,
 - To that end, || Không có mục đích nào ở câu trước.
 - By extension, || Không suy rộng.
@@ -189,98 +189,98 @@ P The mapmaker, who disliked boats, never visited the coast that he spent eleven
 E Chưa từng tới mà vẫn chính xác: nhượng bộ. All the same = dù vậy.
 K Với cách làm như vậy, ta chờ một bản đồ sai. Kết quả ngược với điều ta chờ: nhượng bộ.
 #TRA H
-P To call the cave insect "blind" is not quite right. True, it cannot form images. ______ it can tell light from dark, and it uses that ability to avoid the mouth of the cave.
+P To call the cave insect "blind" is not quite right. True, it cannot form images. ______ it can tell light from dark, and it uses that ability to avoid the mouth of the cave. An insect that walks toward the light will soon find itself outside, where it has no color to hide it and nothing that it knows how to eat.
 + Nevertheless,
 - Consequently, || Không tạo được hình không dẫn tới phân biệt sáng tối.
 - That is, || Câu sau nêu khả năng nó CÓ, không diễn đạt lại điều nó thiếu.
 - In the same way, || Một điều không làm được, một điều làm được: không giống nhau.
 E "True, ..." thừa nhận một phần; sau đó lật lại bằng khả năng nó vẫn có: Nevertheless.
 #TRA H
-P The composer's critics complained that his symphonies were too long. His admirers answered that they were long in the way that rivers are. ______ no one, on either side, suggested that anything could be cut.
+P The composer's critics complained that his symphonies were too long. His admirers answered that they were long in the way that rivers are. ______ no one, on either side, suggested that anything could be cut. The question of length, it seems, had never really been about length. What the one side called waiting, the other called listening, and a shorter symphony would have settled nothing between them.
 + Tellingly,
 - Consequently, || Việc không ai đòi cắt không phải hệ quả của tranh cãi.
 - For instance, || Không phải ví dụ.
 - Alternatively, || Không đưa ra lựa chọn khác.
 E Chi tiết cuối nói lên nhiều điều: cả hai phe đều thấy không bỏ được đoạn nào. Tellingly = điều đáng nói là.
 #TRA H
-P A study of 90 villages found that those with wells suffered less disease. The wells may not deserve the credit. Villages that could afford to dig them could ______ afford better food and housing. To settle the matter, researchers would have to compare villages of equal wealth.
+P Good health has many causes, and those causes tend to be found together. A study of 90 villages found that those with wells suffered less disease. The wells may not deserve the credit. Villages that could afford to dig them could ______ afford better food and housing. To settle the matter, researchers would have to compare villages of equal wealth. Such villages would be hard to find, but a dozen of them would teach us more than the ninety have.
 + presumably also
 - nevertheless not || Khi đó làng có giếng lại nghèo hơn, trái lập luận.
 - for instance never || Trái với ý khá giả.
 - in turn only || Không có chuỗi nhân quả, và "only" sai nghĩa.
 E Lý do nghi ngờ: làng đủ tiền đào giếng thì có lẽ cũng đủ tiền ăn ở tốt. Presumably also = có lẽ cũng.
 #TRA H
-P The museum has been praised for lending its paintings to small towns. It should be. ______ the loans cost it almost nothing, since the towns pay for transport and insurance. A museum that also paid for the trucks would deserve warmer praise.
+P The museum has been praised for lending its paintings to small towns. It should be. ______ the loans cost it almost nothing, since the towns pay for transport and insurance. A museum that also paid for the trucks would deserve warmer praise. As things are, the museum is being thanked for a generosity that is chiefly the towns' own, and its director, to judge from her speeches, has not noticed the difference.
 + Still,
 - Hence, || Câu sau không phải hệ quả của lời khen.
 - Indeed, || Indeed sẽ củng cố lời khen, nhưng câu sau làm giảm nhẹ nó.
 - In other words, || Không nói lại.
 E Tác giả đồng ý với lời khen rồi hạ bớt: nhượng bộ. Still = tuy vậy.
 #TRA H
-P The two species of finch eat the same seeds, nest in the same trees, and look alike to most observers. ______ biologists long treated them as one. Only when their songs were recorded and compared, in the 1990s, did anyone suspect that there were two.
+P The two species of finch eat the same seeds, nest in the same trees, and look alike to most observers. ______ biologists long treated them as one. Only when their songs were recorded and compared, in the 1990s, did anyone suspect that there were two. The birds themselves had presumably never been in any doubt. A female of one kind will sit a few meters from a singing male of the other and give no sign that she has heard him.
 + Understandably,
 - Nevertheless, || Giống nhau thì gộp làm một là thuận, không ngược.
 - By comparison, || Không so sánh.
 - Subsequently, || Không có trình tự thời gian.
 E Giống nhau đủ thứ nên bị coi là một loài: dễ hiểu.
 #TRA H
-P A sonnet has fourteen lines and a fixed pattern of rhyme. Poets who accept these limits often say that they feel freer, not less free. ______ when every choice is open, no choice seems to matter.
+P A sonnet has fourteen lines and a fixed pattern of rhyme. Poets who accept these limits often say that they feel freer, not less free. ______ when every choice is open, no choice seems to matter. One poet compares the form to the walls of a court on which a ball game is played. Nobody supposes that the game would be improved by taking them down.
 + After all,
 - Despite this, || Câu sau ủng hộ câu trước, không đối lập.
 - As a result, || Câu sau là lý do, không phải kết quả.
 - Similarly, || Không so hai trường hợp giống nhau.
 E Câu sau nêu lý do vì sao giới hạn làm họ tự do hơn: After all = xét cho cùng, vì.
 #TRA H
-P The company did not say that its cereal prevented colds. It printed, beside a picture of a smiling child, the words "Helps support a healthy immune system." The effect on sales was ______ the same.
+P The company did not say that its cereal prevented colds. It printed, beside a picture of a smiling child, the words "Helps support a healthy immune system." The effect on sales was ______ the same. Shoppers who were later asked what the box had promised answered, in most cases, that it prevented colds. Many of them were certain that they had read the words.
 + nonetheless
 - consequently || Ngược chiều: không nói thẳng mà hiệu quả vẫn như nói.
 - additionally || Không thêm ý.
 - initially || Không có trình tự thời gian.
 E Không khẳng định, nhưng doanh số vẫn tăng y như đã khẳng định: nonetheless.
 #TRA H
-P Ants that find food lay a trail of scent for others to follow. The scent evaporates within minutes. This might appear to be a defect. ______ it ensures that the trail to an empty source soon disappears.
+P Ants that find food lay a trail of scent for others to follow. The scent evaporates within minutes. This might appear to be a defect. ______ it ensures that the trail to an empty source soon disappears. An ant that meets an old and a new trail at a fork has no need to remember which is which, for the stronger scent is nearly always the one that was left by ants returning with food.
 + Actually,
 - Likewise, || Không giống nhau.
 - Furthermore, || Không thêm một khuyết điểm nữa.
 - Eventually, || Không có trình tự thời gian.
 E "Might appear to be a defect", rồi cho thấy đó là ưu điểm: Actually.
 #TRA H
-P Historians have searched the queen's letters for any mention of the plot and have found none. This proves little. She knew that her letters were being read. ______ she had every reason to leave the matter out.
+P Historians have searched the queen's letters for any mention of the plot and have found none. This proves little. She knew that her letters were being read. ______ she had every reason to leave the matter out. A letter that said nothing about the plot is therefore just what we should expect from a woman who knew nothing of it, and just what we should expect from a woman who knew everything.
 + Accordingly,
 - Even so, || Biết bị đọc trộm thì tránh nhắc là thuận, không ngược.
 - In contrast, || Không đối lập.
 - For example, || Không phải ví dụ.
 E Biết thư bị đọc nên có lý do không viết: kết quả.
 #TRA H
-P Recordings made in the 1930s preserve the voices of singers born before 1850. ______ they let us hear, faintly, how music sounded before anyone could record it. A singer trained in 1870 did not forget her training when, at eighty, she stood before a microphone.
+P Recordings made in the 1930s preserve the voices of singers born before 1850. ______ they let us hear, faintly, how music sounded before anyone could record it. A singer trained in 1870 did not forget her training when, at eighty, she stood before a microphone. Her teachers' teachers were born in the previous century, and something of what they taught, a way of sliding into a note or of lingering before one, was still there to be caught.
 + In a sense, then,
 - Up to that point, || Không nói mốc thời gian.
 - On the contrary, || Không bác câu trước.
 - At the same time, || Không có hai mặt đối lập hay song song.
 E Rút ra ý nghĩa rộng hơn từ sự việc: "Vậy thì, theo một nghĩa nào đó".
 #TRA H
-P Early critics dismissed the film as a children's story. Later ones, noting its long silences and unhappy ending, called it a film that no child could follow. Both were watching the same ninety minutes. ______ what had changed was not the film but the idea of what a child can bear.
+P Early critics dismissed the film as a children's story. Later ones, noting its long silences and unhappy ending, called it a film that no child could follow. Both were watching the same ninety minutes. ______ what had changed was not the film but the idea of what a child can bear. Reviews are usually read for what they say about films. These two sets, laid side by side, say more about the people who went to see it, and about the sons and daughters whom they brought along or left at home.
 + Evidently,
 - Otherwise, || Không có giả định ngược.
 - In addition, || Đây là kết luận, không phải ý thêm.
 - For one thing, || Không mở đầu danh sách lý do.
 E Cùng một phim, hai đánh giá: suy ra cái thay đổi là quan niệm. Evidently = rõ ràng là.
 #TRA H
-P Granite looks permanent, but water, given time, can turn it to sand. Marble is weaker still. ______ the oldest carved inscriptions that we can read were cut in neither: they were pressed into clay.
+P Granite looks permanent, but water, given time, can turn it to sand. Marble is weaker still. ______ the oldest carved inscriptions that we can read were cut in neither: they were pressed into clay. Clay is soft, cheap, and easily broken, and no king would have chosen it for a monument. But it has one advantage over stone. When a city burns, its marble crumbles, and its clay is baked hard.
 + Curiously,
 - Therefore, || Đá yếu không dẫn tới kết luận đất sét bền.
 - In the same vein, || Không cùng mạch: đây là chuyện bất ngờ.
 - In brief, || Không tóm tắt.
 E Đá cứng còn mòn, mà thứ còn đọc được lại viết trên đất sét mềm: điều lạ.
 #TRA H
-P The novelist's first four books sold poorly. Her publisher, who believed in her, printed the fifth anyway. ______ the most widely read novel of the century very nearly did not appear.
+P Publishing is a business in which patience is seldom rewarded and almost never recorded. The novelist's first four books sold poorly. Her publisher, who believed in her, printed the fifth anyway. ______ the most widely read novel of the century very nearly did not appear. She kept the letter in which he told her of his decision. It contains no praise of the book. It says only that he had already paid for the paper.
 + Thus
 - Regardless, || Câu sau không gạt bỏ câu trước mà tóm ý từ nó.
 - Likewise, || Không so sánh.
 - Specifically, || Không phải chi tiết nhỏ hơn.
 E Bốn cuốn ế, cuốn năm in nhờ niềm tin của một người: như vậy cuốn sách suýt không ra đời.
 #TRA H
-P It is possible to train a dog to detect certain illnesses by smell, and trained dogs are often right. They are also expensive, easily bored, and unable to explain themselves. ______ most hospitals continue to rely on laboratory tests.
+P It is possible to train a dog to detect certain illnesses by smell, and trained dogs are often right. They are also expensive, easily bored, and unable to explain themselves. ______ most hospitals continue to rely on laboratory tests. A machine that is wrong one time in fifty can at least be opened, adjusted, and tested again. A dog that is wrong one time in fifty can only be given another biscuit.
 + For these reasons,
 - In spite of this, || Nhược điểm khiến bệnh viện không dùng chó: thuận chiều.
 - By chance, || Không phải tình cờ.

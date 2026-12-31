@@ -676,6 +676,8 @@ N Her father believed that geniuses are made, not born.
 N She became a grandmaster at fifteen, breaking Bobby Fischer's record.
 N Her sister Susan also became a grandmaster.
 N Her sister Sofia became an international master.
+N In 2005, she became the first woman to play in a tournament for the world championship.
+N Her father, László, wrote books about chess and education.
 Q The student wants to use Polgár's story to support her father's belief. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Raised on chess at home, Polgár and her sister Susan both became grandmasters, as if to prove that geniuses are made.
 - Polgár became a grandmaster at the age of fifteen, breaking a record that had been set by the great Bobby Fischer. || Có thể do bẩm sinh; thiếu việc dạy dỗ.

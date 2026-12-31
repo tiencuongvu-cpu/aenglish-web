@@ -223,7 +223,7 @@ Q Which choice best describes the function of the last sentence in the text as a
 - It explains why bicycles are designed with only one chain. || Không bàn thiết kế xe.
 E Ví dụ xe đạp dẫn tới kết luận chung: quen thuộc không phải là hiểu.
 #TSP H
-P To say that a language is "dying" is to borrow a figure from biology, and the figure misleads. It suggests age, weakness, a term of years run out, and no one to answer for it. An animal species does not choose to vanish. A language disappears because parents decide, one family at a time and often under pressure, to speak another to their children. **To describe this as a natural event is to excuse whoever applied the pressure.**
+P To say that a language is "dying" is to borrow a figure from biology, and the figure misleads. It suggests age, weakness, a term of years run out, and no one to answer for it. The obituaries that newspapers print when a last speaker is buried are written in just this tone, regretful and resigned. An animal species does not choose to vanish. A language disappears because parents decide, one family at a time and often under pressure, to speak another to their children. **To describe this as a natural event is to excuse whoever applied the pressure.**
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It identifies a harmful consequence of using a certain metaphor.
 - It concedes that the metaphor is accurate in some respects. || Không có nhượng bộ; câu này nâng mức phê phán.
@@ -232,7 +232,7 @@ Q Which choice best describes the function of the bolded sentence in the text as
 E Câu 1: phép ẩn dụ gây hiểu lầm. Câu in đậm: tác hại cụ thể là tha lỗi cho kẻ ép buộc.
 K "To describe this as X is to excuse Y": tác giả đang nói hậu quả của một cách gọi, không nói về sự việc.
 #TSP H
-P The following text is from a novel. My cousin Edith had resolved to be a painter, and she set about it with great thoroughness. She bought an easel, a smock, and a skylight. She had the skylight moved when it was found to face the wrong way, and she gave up sugar, which was said to spoil the eye for color. She read the lives of the masters, underlining their sufferings. By the end of the second year she could have lectured upon the northern light for an hour without notes, and nothing remained but to begin.
+P The following text is from a novel. My cousin Edith had resolved to be a painter, and she set about it with great thoroughness. She bought an easel, a smock, and a skylight. She had the skylight moved when it was found to face the wrong way, and she gave up sugar, which was said to spoil the eye for color. She was told that no one could work without a stove, and she chose one with care. She read the lives of the masters, underlining their sufferings. By the end of the second year she could have lectured upon the northern light for an hour without notes, and nothing remained but to begin.
 Q Which choice best states the main purpose of the text?
 + To poke gentle fun at a character who prepares endlessly but never starts
 - To praise a character for the patience with which she masters a craft || "Nothing remained but to begin" cho thấy cô chưa vẽ gì.
@@ -250,7 +250,7 @@ Q Which choice best describes the overall structure of the text?
 E Con tàu (trừu tượng), bảo tàng máy bay (thực tế), xử từng trường hợp mà ít khi ai cũng vừa lòng.
 K Chia đoạn ở chữ But: trước là câu đố, sau là đời thật. Rồi đọc câu cuối xem có lời giải không: "rarely to everyone's satisfaction" nghĩa là không.
 #TSP H
-P Accounts of the 1840s gold rush dwell on the miners. Historian Lea Whitcomb has turned instead to the laundry bills. Her sources are not diaries, which few of the washerwomen kept, but receipts, store ledgers, and the complaints of customers. In camps where a shirt cost more to wash than to buy, some women earned in a month what a miner earned in a year, and they earned it steadily. The miners' finds made headlines. The washtubs, Whitcomb suggests, made fortunes, or at any rate made the towns that were still standing when the gold was gone.
+P Accounts of the 1840s gold rush dwell on the miners. Historian Lea Whitcomb has turned instead to the laundry bills. Her sources are not diaries, which few of the washerwomen kept, but receipts, store ledgers, and the complaints of customers. (Shirts, it appears, were lost then as they are now.) In camps where a shirt cost more to wash than to buy, some women earned in a month what a miner earned in a year, and they earned it steadily. The miners' finds made headlines. The washtubs, Whitcomb suggests, made fortunes, or at any rate made the towns that were still standing when the gold was gone.
 Q Which choice best states the main purpose of the text?
 + To present a historian's case that an overlooked group had great economic importance
 - To present a historian's doubts about whether the miners' most famous finds were real || Bà không nghi các mỏ vàng, chỉ nói chúng được chú ý nhiều hơn.
@@ -268,7 +268,7 @@ Q Which choice best describes the function of the bolded sentence in the text as
 E Dự đoán là đi xuyên hết; vài hạt bật ngược lại; "from this handful" dẫn tới kết luận.
 K Tìm xem câu sau quay lại câu in đậm bằng chữ nào. "From this handful of particles he concluded": câu in đậm là nền của kết luận.
 #TSP H
-P Readers often complain that the ending of the novel is abrupt. The heroine boards a train, a door closes, and the page is blank. One reviewer supposed that the printer had lost a chapter; another, that the author had lost patience. I would only ask them to look again at the first chapter, in which a door closes, a train leaves, and a child on the platform is told that she will understand when she is older. The book does not break off. **It comes round.**
+P Readers often complain that the ending of the novel is abrupt. The heroine boards a train, a door closes, and the page is blank. One reviewer supposed that the printer had lost a chapter; another, that the author had lost patience. A third advised his readers to borrow the book and not to buy it. I would only ask them to look again at the first chapter, in which a door closes, a train leaves, and a child on the platform is told that she will understand when she is older. The book does not break off. **It comes round.**
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It sums up the author's reply to a common criticism of the novel.
 - It restates the complaint that readers have made about the novel. || Lời than là "abrupt"; câu này nói ngược lại.
@@ -277,7 +277,7 @@ Q Which choice best describes the function of the bolded sentence in the text as
 E Độc giả chê cụt; tác giả đáp: kết thúc lặp lại cảnh mở đầu, tức là khép vòng.
 K "It" ở đây là cuốn sách. "Come round" đối lại với "break off" ngay câu trước: đọc hai câu ngắn này như một cặp.
 #TSP H
-P A sentence in an old travel guide advises visitors to the island "not to be put off by the silence of the inhabitants." Later editions change "silence" to "reserve," and the most recent praises the islanders' "calm." Nothing else in the chapter has been altered, not even the sentence that gives the wrong hour for the ferry. One might conclude that the islanders had changed. It is likelier that the visitors had. The guide is a poor record of the place that it describes and an excellent one of the people who bought it.
+P A sentence in an old travel guide advises visitors to the island "not to be put off by the silence of the inhabitants." Later editions change "silence" to "reserve," and the most recent praises the islanders' "calm." Nothing else in the chapter has been altered, not even the sentence that gives the wrong hour for the ferry. The beaches are as long as they ever were, and the hotel is still described as new. One might conclude that the islanders had changed. It is likelier that the visitors had. The guide is a poor record of the place that it describes and an excellent one of the people who bought it.
 Q Which choice best states the main purpose of the text?
 + To argue that a guide's changing wording reveals more about its readers than its subject
 - To argue that a guide's descriptions became more accurate with each edition that appeared || Tác giả gọi nó là "a poor record of the place".
@@ -295,7 +295,7 @@ Q Which choice best describes the function of the bolded sentence in the text as
 E Hai nhóm xa nhau cùng đi tới khuỷu tay, chứng tỏ kiểu này hiệu quả.
 K Hai nhóm rất xa nhau mà cùng có một cấu trúc: tác giả muốn nói cấu trúc đó HỮU ÍCH, không phải nói họ có họ hàng.
 #TSP H
-P The following text is from a novel. Nothing was said at dinner about the letter. The weather was discussed, and the price of coal, and Uncle Henry, who had never been known to look at a flower, asked a great many questions about roses. Nothing was said about the letter with such care, and over so many courses, that by the time the fruit was brought in even the youngest child understood that something dreadful had come by the morning post.
+P The following text is from a novel. Nothing was said at dinner about the letter. The weather was discussed, and the price of coal, and Uncle Henry, who had never been known to look at a flower, asked a great many questions about roses. My aunt laughed twice, at nothing that anyone could afterward remember, and helped herself to salt. Nothing was said about the letter with such care, and over so many courses, that by the time the fruit was brought in even the youngest child understood that something dreadful had come by the morning post.
 Q Which choice best states the main purpose of the text?
 + To show how a family's effort to hide something makes it more obvious
 - To show how a child's curiosity leads a family to reveal a secret || Đứa trẻ không hỏi gì; người lớn tự làm lộ.
@@ -304,7 +304,7 @@ Q Which choice best states the main purpose of the text?
 E "Không nói gì một cách cẩn thận tới mức" ai cũng biết có chuyện: càng giấu càng lộ.
 K Cấu trúc "with such care... that": nguyên nhân là sự cẩn thận, kết quả là ai cũng biết. Mục đích đoạn nằm ở quan hệ đó.
 #TSP H
-P Supporters of standard time zones promised that they would end confusion, and for the railways they did. For farmers they ended nothing. Cows did not consult the clock, and the sun went on rising when it pleased. The milk, which had once left the farm when there was milk, now had to leave at six. What the zones chiefly did, in the countryside, was to create a new kind of person: one who was late.
+P Supporters of standard time zones promised that they would end confusion, and for the railways they did. For farmers they ended nothing. Cows did not consult the clock, and the sun went on rising when it pleased. The milk, which had once left the farm when there was milk, now had to leave at six. So did the letters, and so did anyone who wished to sell a pig in town. What the zones chiefly did, in the countryside, was to create a new kind of person: one who was late.
 Q Which choice best describes the overall structure of the text?
 + It acknowledges a reform's success in one setting, then describes its very different effect in another.
 - It acknowledges that a reform was unpopular at first, then lists the benefits that farmers eventually came to see in it. || Không có lợi ích nào cho nông dân.
@@ -313,7 +313,7 @@ Q Which choice best describes the overall structure of the text?
 E Đường sắt: hết lộn xộn. Nông thôn: chẳng ích gì, chỉ sinh ra khái niệm "trễ giờ".
 K Hai nơi, hai kết quả: đường sắt và nông thôn. Câu cuối đùa, nhưng vẫn là "tác động" của cải cách.
 #TSP H
-P In a famous experiment, viewers told to count the passes in a basketball video failed to notice a person in a gorilla suit walk through the scene. The result is usually offered as proof that we see less than we think, and the video is played to audiences who laugh at themselves with a certain unease. It might as easily be offered as proof of something more flattering. The viewers had been given a job, and they did it. **A mind that noticed every gorilla would never finish counting anything.**
+P In a famous experiment, viewers told to count the passes in a basketball video failed to notice a person in a gorilla suit walk through the scene. The result is usually offered as proof that we see less than we think, and the video is played to audiences who laugh at themselves with a certain unease. Some of them ask to see it again, and they are always a little annoyed to find that the animal is perfectly visible. It might as easily be offered as proof of something more flattering. The viewers had been given a job, and they did it. **A mind that noticed every gorilla would never finish counting anything.**
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It supports a favorable view of an ability that is often treated as a flaw.
 - It supports the usual view that people overestimate how much they can see. || Tác giả đưa ra cách đọc khác, "more flattering".
@@ -322,7 +322,7 @@ Q Which choice best describes the function of the bolded sentence in the text as
 E Bỏ sót con khỉ đột thường bị coi là khuyết điểm; tác giả coi đó là khả năng tập trung.
 K "Usually offered as... might as easily be offered as": tác giả giữ kết quả, đổi cách đọc. Câu in đậm phải ủng hộ cách đọc MỚI.
 #TSP H
-P Composer Ruth Crawford wrote her most daring music before she was thirty-five and then, for years, almost none. Scholars long blamed the demands of a growing family. That is part of the truth. But she spent those same years transcribing American folk songs, listening to a single recording dozens of times to catch a singer's slide between notes and arguing for a notation exact enough to show it. **She had not stopped listening for new sounds. She had found them somewhere else.**
+P Composer Ruth Crawford wrote her most daring music before she was thirty-five and then, for years, almost none. Scholars long blamed the demands of a growing family. That is part of the truth. Four children leave a person little time in which to be daring. But she spent those same years transcribing American folk songs, listening to a single recording dozens of times to catch a singer's slide between notes and arguing for a notation exact enough to show it. **She had not stopped listening for new sounds. She had found them somewhere else.**
 Q Which choice best describes the function of the bolded sentences in the text as a whole?
 + They reinterpret a period that has often been seen as an interruption.
 - They reject the claim that family life took up any of the composer's time. || Tác giả công nhận "That is part of the truth".
@@ -331,7 +331,7 @@ Q Which choice best describes the function of the bolded sentences in the text a
 E Tưởng là quãng ngừng sáng tác, thật ra bà vẫn đi tìm âm thanh mới, ở dân ca.
 K "That is part of the truth. But...": tác giả thêm vào, không phủ nhận. Hai câu cuối trả lời: thật ra những năm đó là gì?
 #TSP H
-P Before 1883, a traveler crossing the United States by train might reset her watch at dozens of stations, each keeping time by its own noon. When the railroads agreed on four zones, newspapers printed angry letters: one asked whether the sun would now need the companies' permission to rise; another, from a clergyman, declined to be told by a railroad when to pray. The letters are often quoted for their comedy. They might also be read as the last protests of people who had, until that day, owned their own noon.
+P Before 1883, a traveler crossing the United States by train might reset her watch at dozens of stations, each keeping time by its own noon. The system, if it was one, was confusing, and few people thought of it as a system at all. When the railroads agreed on four zones, newspapers printed angry letters: one asked whether the sun would now need the companies' permission to rise; another, from a clergyman, declined to be told by a railroad when to pray. The letters are often quoted for their comedy. They might also be read as the last protests of people who had, until that day, owned their own noon.
 Q Which choice best describes the function of the last sentence in the text as a whole?
 + It proposes taking seriously something that is usually treated as a joke.
 - It explains why the railroads decided to divide the country into zones. || Không nêu lý do của đường sắt.

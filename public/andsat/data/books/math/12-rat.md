@@ -76,5 +76,5 @@ density = mass ÷ volume. Muốn khối lượng thì nhân, muốn thể tích 
 %deep
 ## Vượt đề thật
 Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
-@qs Vượt đề thật: r.h3.5 r.h3.6 r.h3.7 r.h3.8
+@qs Vượt đề thật: r.u2.1 r.u2.2 r.u2.3 r.u2.4
 %end

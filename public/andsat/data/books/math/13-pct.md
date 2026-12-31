@@ -75,5 +75,5 @@ $\frac{\text{mới} - \text{cũ}}{\text{cũ}} \cdot 100$. Mẫu số luôn là s
 %deep
 ## Vượt đề thật
 Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
-@qs Vượt đề thật: r.h3.13 r.h3.14 r.h3.15 r.h3.16
+@qs Vượt đề thật: r.u2.5 r.u2.6 r.u2.7 r.u2.8
 %end

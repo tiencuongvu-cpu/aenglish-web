@@ -79,5 +79,5 @@ Thành $m + c = 26$ và $3m + 9c = 126$.
 %deep
 ## Vượt đề thật
 Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
-@qs Vượt đề thật: r.h1.29 r.h1.30 r.h1.31 r.h1.32
+@qs Vượt đề thật: r.u1.13 r.u1.14 r.u1.15 r.u1.16
 %end

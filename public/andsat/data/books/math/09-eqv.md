@@ -97,5 +97,5 @@ Chỉ được rút gọn **nhân tử**, không rút gọn số hạng. $\frac{
 %deep
 ## Vượt đề thật
 Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
-@qs Vượt đề thật: r.h2.5 r.h2.6 r.h2.7 r.h2.8
+@qs Vượt đề thật: r.u1.21 r.u1.22 r.u1.23 r.u1.24
 %end

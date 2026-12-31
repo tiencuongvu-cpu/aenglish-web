@@ -7,7 +7,7 @@ let n = 0; fs.readdirSync(D).filter(f => /\.txt$/.test(f)).sort().forEach(f => {
   const mark = x => `%deep\n${x.trim()}\n%end\n`, at = re => { const m = re.exec(t); return m ? m.index : -1; };
   let i = at(/^@(drill|ex|qs) /m); if (i < 0) i = t.length; t = t.slice(0, i) + mark(body) + t.slice(i);
   if (sum) { let j = at(/^@qs /m); if (j < 0) { t = t.replace(/\n*$/, '\n'); j = t.length; } t = t.slice(0, j) + mark(sum) + t.slice(j); }
-  fs.writeFileSync(p, t); n++; }); }); /* "Vượt đề thật": a closing set harder than the real test. Math uses the hand-written extreme set of the skill, reading and
+  fs.writeFileSync(p, t); n++; }); }); /* "Vượt đề thật": a closing set harder than the real test. Math uses the set of the skill in mq/u*.txt, reading and
    writing the first two questions of each skill in rw/y2.txt; the other two go into the long workbook modules. */
 const P = path.join(__dirname, '../../public/andsat'), bank = JSON.parse(fs.readFileSync(P + '/data/rw.json')), PATH = require(P + '/js/mathpath.js').SK, num = id => id.match(/\d+/g).map(Number);
 const tail = (k, n) => bank.filter(q => q.skill === k && /^r\.y2\./.test(q.id)).map(q => q.id).slice(0, n);
@@ -19,6 +19,6 @@ Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạn
 `;
 const add = (book, re, t, ids) => { const f = fs.readdirSync(path.join(B, book)).find(f => re.test(f)), p = path.join(B, book, f); let s = fs.readFileSync(p, 'utf8').replace(/^%deep\n## Vượt đề thật\n[\s\S]*?^%end\n/gm, ''); fs.writeFileSync(p, s.replace(/\n*$/, '\n') + box(t, ids)); };
 for (const k of 'WIC TSP CTC CID COT COQ INF TRA SYN'.split(' ')) add('rw', new RegExp(`^\\d+-${k.toLowerCase()}`), 'Không bấm giờ ở lần đầu: làm chậm, và nói được vì sao **từng** đáp án sai.', tail(k, 2));
-for (const k in PATH) add('math', new RegExp(`^\\d+-${k.toLowerCase()}\\.md`), 'Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.', PATH[k].sets.find(s => s.d === 'X').ids.filter(id => /^r\./.test(id)));
+for (const k in PATH) add('math', new RegExp(`^\\d+-${k.toLowerCase()}\\.md`), 'Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.', PATH[k].sets.find(s => /vượt/i.test(s.t)).ids);
 add('np', /^16-/, 'Bốn câu ngữ pháp khó nhất kho đề. Bóc lõi câu ra giấy trước khi chọn.', [...tail('BOU', 2), ...tail('FSS', 2)]);
 console.log(n, 'chapters deepened');

@@ -80,5 +80,5 @@ $\sin x^\circ = \cos(90 - x)^\circ$. Trong tam giác vuông tại $C$: $\sin A =
 %deep
 ## Vượt đề thật
 Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
-@qs Vượt đề thật: r.h4.21 r.h4.22 r.h4.23 r.h4.24
+@qs Vượt đề thật: r.u3.9 r.u3.10 r.u3.11 r.u3.12
 %end

@@ -72,5 +72,5 @@ Cách nhanh nhất cho câu "which point is a solution" là thay từng điểm.
 %deep
 ## Vượt đề thật
 Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
-@qs Vượt đề thật: r.h1.37 r.h1.38 r.h1.39 r.h1.40
+@qs Vượt đề thật: r.u1.17 r.u1.18 r.u1.19 r.u1.20
 %end

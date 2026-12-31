@@ -94,5 +94,5 @@ Cho hai vế $y$ bằng nhau, chuyển hết về một vế, được phương 
 %deep
 ## Vượt đề thật
 Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
-@qs Vượt đề thật: r.h2.13 r.h2.14 r.h2.15 r.h2.16
+@qs Vượt đề thật: r.u1.25 r.u1.26 r.u1.27 r.u1.28
 %end

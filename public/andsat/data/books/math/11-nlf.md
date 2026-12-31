@@ -91,5 +91,5 @@ $V(t) = 300(1{,}44)^{t}$ với $t$ là số lần 6 tháng. Muốn theo năm: m�
 %deep
 ## Vượt đề thật
 Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
-@qs Vượt đề thật: r.h2.21 r.h2.22 r.h2.23 r.h2.24
+@qs Vượt đề thật: r.u1.29 r.u1.30 r.u1.31 r.u1.32
 %end

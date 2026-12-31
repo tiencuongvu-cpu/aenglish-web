@@ -56,5 +56,5 @@ estimate ± margin of error. Ước lượng 21%, biên 5%: khoảng **plausible
 %deep
 ## Vượt đề thật
 Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
-@qs Vượt đề thật: r.h3.45 r.h3.46 r.h3.47 r.h3.48
+@qs Vượt đề thật: r.u2.21 r.u2.22 r.u2.23 r.u2.24
 %end

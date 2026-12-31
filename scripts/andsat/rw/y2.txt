@@ -351,10 +351,10 @@ K Không có quan hệ logic nào giữa hai câu, chỉ có sự **trớ trêu*
 P It would be easy to conclude from the diaries that the winter of 1709 was the coldest that the province had known. Every writer says so. But every writer had also said so in 1684, and most would say so again in 1740; the diarists, like the rest of us, compared the present cold with the memory of an earlier one, and memory is warm. ______ the depth of the frost can be judged better from the trunks of the province's oaks, which split in that winter and in no other.
 + Fortunately,
 - Likewise, || Thân cây không giống nhật ký: chúng đáng tin hơn.
-- Consequently, || Trí nhớ sai không làm cho thân cây trở thành bằng chứng tốt.
+- For example, || Thân cây không phải ví dụ về trí nhớ của người viết nhật ký.
 - That is, || Câu sau không diễn đạt lại; nó đưa nguồn khác.
 E Nguồn thứ nhất không đáng tin; may thay, còn có nguồn khác tốt hơn.
-K *Consequently* rất hấp dẫn: "vì vậy nên dùng cây". Nhưng câu nói độ lạnh **can be judged better**, một sự thật có sẵn, không phải hệ quả của trí nhớ.
+K *That is* rất hấp dẫn vì câu trước ngắn và bí ẩn (*memory is warm*). Nhưng câu sau không giải thích câu đó: nó báo tin mừng là còn một **nguồn khác** đáng tin hơn.
 #TRA X
 P A map of the world's languages, colored by country, gives an impression of order: one block for each tongue, with borders between. Linguists dislike such maps. A traveler who walks from village to village across the plains of the north will never reach a place where one language stops and another starts; each village understands the next, and only the two ends of the journey cannot understand each other. ______ the borders on the map mark something real, but it is the reach of schools and governments and not of speech.
 + To be sure,

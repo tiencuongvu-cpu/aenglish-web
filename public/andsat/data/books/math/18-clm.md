@@ -50,5 +50,5 @@ Hỏi người vừa ra khỏi phòng gym về thói quen tập thể dục củ
 %deep
 ## Vượt đề thật
 Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
-@qs Vượt đề thật: r.h3.53 r.h3.54 r.h3.55 r.h3.56
+@qs Vượt đề thật: r.u2.25 r.u2.26 r.u2.27 r.u2.28
 %end

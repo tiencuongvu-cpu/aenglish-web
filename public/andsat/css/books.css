@@ -52,3 +52,4 @@
 .bk code{font:600 .92em ui-monospace,Menlo,Consolas,monospace;background:rgba(17,17,26,.07);border-radius:5px;padding:1px 6px}.pch li>b{flex:0 0 1.5em}.bkpr .pch li>span{min-width:0}
 .bf{margin:14px auto;text-align:center}.bf .fig{max-width:440px;margin:0 auto}.bf figcaption{font-size:14px;color:var(--mute);margin-top:4px}.bkpr .bf{break-inside:avoid;margin:3mm auto}.bkpr .bf .fig{max-width:104mm}.bkpr .bf figcaption{font-size:8.5pt}
 .bkpr .wex>.row{break-after:avoid}.bkpr .wex>.q,.bkpr .wex>.q+*{break-after:avoid}.bkpr .wex>.pch{break-inside:avoid;break-before:avoid}
+.co.en p.mu{font-family:Jakarta,system-ui,sans-serif;font-size:.94em}

@@ -14,7 +14,7 @@ const open = (k, part, book) => { const s = C.SKILLS[k], l = C.LESSONS[k], r = R
 ${dash(l.what)}
 ${l.steps.map((x, i) => `${i + 1}. ${dash(x)}`).join('\n')}
 > warn ${l.traps.map(dash).join(' ')}
-> tip Học lại lý thuyết: chương ${r[0]} sách ${book}${k === 'BOU' || k === 'FSS' ? ' và sách Ngữ pháp cho DSAT' : ''}. Câu cực khó: chương ${r[1]} sách Intensive 1600. Thời gian gợi ý cho cả chương: ${Math.round(r[2] * (book === 'Math' ? 1.35 : 1) / 5) * 5} phút, chưa kể chữa bài.
+> tip Học lại lý thuyết: chương ${r[0]} sách ${book}${k === 'BOU' || k === 'FSS' ? ' và sách Ngữ pháp cho DSAT' : ''}. Câu cực khó: chương ${r[1]} sách Intensive 1600. Thời gian gợi ý cho cả chương: ${Math.round(r[2] * (book === 'Math' ? 1.6 : 1) / 5) * 5} phút, chưa kể chữa bài.
 `; };
 const how = (book, n) => `## Cách dùng
 1. Làm xong **một nhóm** (ví dụ Khởi động) rồi mới xem lời giải của nhóm đó.
@@ -77,8 +77,8 @@ w('bm', '01-cach-dung', `# Cách dùng tập bài tập này
 % part: Mở đầu
 % desc: 19 kỹ năng, bốn mức khó, bốn module trộn tính giờ, rồi hai module vượt sức dài và khó hơn đề thật
 Tập này đi kèm sách Math. Mỗi chương là một kỹ năng. Câu nào cũng có lời giải từng bước, lỗi dẫn tới từng đáp án sai, và cách làm trên máy tính đồ thị khi nó nhanh hơn.
-${how('Math', M.map((k, i) => `| ${i + 2}. ${C.SKILLS[k][2]} | __/3 | __/5 | __/8 | __/3 |`).join('\n'))}`);
-M.forEach((k, i) => w('bm', `${n2(i + 2)}-${k.toLowerCase()}`, open(k, `Phần ${mpart[C.SKILLS[k][1]]}: ${C.SKILLS[k][1]}`, 'Math') + Object.keys(mc).map(d => `@qs ${LV[d]}: ${[...Array.from({ length: mc[d] }, () => mk(k, d)), ...(d === 'H' ? hand(k, 'H') : [])].join(' ')}`).join('\n')));
+${how('Math', M.map((k, i) => `| ${i + 2}. ${C.SKILLS[k][2]} | __/3 | __/5 | __/8 | __/7 |`).join('\n'))}`);
+M.forEach((k, i) => w('bm', `${n2(i + 2)}-${k.toLowerCase()}`, open(k, `Phần ${mpart[C.SKILLS[k][1]]}: ${C.SKILLS[k][1]}`, 'Math') + Object.keys(mc).map(d => `@qs ${LV[d]}: ${[...Array.from({ length: mc[d] }, () => mk(k, d)), ...(d === 'H' || d === 'X' ? hand(k, d) : [])].join(' ')}`).join('\n')));
 const soft = ['LE1E LFE PCTE SYSE ARVE EQVE NLFE', 'LE2M INQM NLEM NLFM PCTM DAT1M CIRM TRIM', 'SYSH NLEH NLFH ANGH EQVH LFH PRBM'], hard = ['LE2M EQVM RATM DAT2M TRIM INQM NLEM', 'LE1H LFH EQVH NLFH PCTH ARVH CIRH INFSH', 'SYSX NLEX NLFX EQVX DAT1X CIRX TRIX'];
 [[soft, 'vừa sức'], [soft, 'vừa sức'], [hard, 'khó'], [hard, 'khó']].forEach(([m, name], i) => w('bm', `${21 + i}-module-${i + 1}`, `# Module trộn ${i + 1}: mức ${name}
 % part: Phần 5: Module trộn tính giờ

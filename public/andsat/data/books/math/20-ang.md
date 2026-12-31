@@ -75,5 +75,5 @@ Hai hình hay gặp:
 %deep
 ## Vượt đề thật
 Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
-@qs Vượt đề thật: r.h4.13 r.h4.14 r.h4.15 r.h4.16
+@qs Vượt đề thật: r.u3.5 r.u3.6 r.u3.7 r.u3.8
 %end

@@ -15,22 +15,22 @@ Tập này đi kèm sách Math. Mỗi chương là một kỹ năng. Câu nào c
 ## Bảng theo dõi
 Ghi số câu đúng vào ô, làm lại sau hai tuần và ghi cạnh số cũ.
 | Chương | Khởi động | Vừa sức | Khó | Cực khó |
-| 2. Linear equations in one variable | __/3 | __/5 | __/8 | __/3 |
-| 3. Linear equations in two variables | __/3 | __/5 | __/8 | __/3 |
-| 4. Linear functions | __/3 | __/5 | __/8 | __/3 |
-| 5. Systems of two linear equations | __/3 | __/5 | __/8 | __/3 |
-| 6. Linear inequalities | __/3 | __/5 | __/8 | __/3 |
-| 7. Equivalent expressions | __/3 | __/5 | __/8 | __/3 |
-| 8. Nonlinear equations and systems | __/3 | __/5 | __/8 | __/3 |
-| 9. Nonlinear functions | __/3 | __/5 | __/8 | __/3 |
-| 10. Ratios, rates, and units | __/3 | __/5 | __/8 | __/3 |
-| 11. Percentages | __/3 | __/5 | __/8 | __/3 |
-| 12. One-variable data | __/3 | __/5 | __/8 | __/3 |
-| 13. Two-variable data | __/3 | __/5 | __/8 | __/3 |
-| 14. Probability | __/3 | __/5 | __/8 | __/3 |
-| 15. Inference and margin of error | __/3 | __/5 | __/8 | __/3 |
-| 16. Evaluating statistical claims | __/3 | __/5 | __/8 | __/3 |
-| 17. Area and volume | __/3 | __/5 | __/8 | __/3 |
-| 18. Lines, angles, and triangles | __/3 | __/5 | __/8 | __/3 |
-| 19. Right triangles and trigonometry | __/3 | __/5 | __/8 | __/3 |
-| 20. Circles | __/3 | __/5 | __/8 | __/3 |
+| 2. Linear equations in one variable | __/3 | __/5 | __/8 | __/7 |
+| 3. Linear equations in two variables | __/3 | __/5 | __/8 | __/7 |
+| 4. Linear functions | __/3 | __/5 | __/8 | __/7 |
+| 5. Systems of two linear equations | __/3 | __/5 | __/8 | __/7 |
+| 6. Linear inequalities | __/3 | __/5 | __/8 | __/7 |
+| 7. Equivalent expressions | __/3 | __/5 | __/8 | __/7 |
+| 8. Nonlinear equations and systems | __/3 | __/5 | __/8 | __/7 |
+| 9. Nonlinear functions | __/3 | __/5 | __/8 | __/7 |
+| 10. Ratios, rates, and units | __/3 | __/5 | __/8 | __/7 |
+| 11. Percentages | __/3 | __/5 | __/8 | __/7 |
+| 12. One-variable data | __/3 | __/5 | __/8 | __/7 |
+| 13. Two-variable data | __/3 | __/5 | __/8 | __/7 |
+| 14. Probability | __/3 | __/5 | __/8 | __/7 |
+| 15. Inference and margin of error | __/3 | __/5 | __/8 | __/7 |
+| 16. Evaluating statistical claims | __/3 | __/5 | __/8 | __/7 |
+| 17. Area and volume | __/3 | __/5 | __/8 | __/7 |
+| 18. Lines, angles, and triangles | __/3 | __/5 | __/8 | __/7 |
+| 19. Right triangles and trigonometry | __/3 | __/5 | __/8 | __/7 |
+| 20. Circles | __/3 | __/5 | __/8 | __/7 |

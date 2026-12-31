@@ -70,5 +70,5 @@ P(không A) $= 1 -$ P(A). Có $\frac{7}{20}$ là green thì $\frac{13}{20}$ là 
 %deep
 ## Vượt đề thật
 Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạng câu của đề. Quen với mức này thì vào phòng thi bạn còn dư sức. Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.
-@qs Vượt đề thật: r.h3.37 r.h3.38 r.h3.39 r.h3.40
+@qs Vượt đề thật: r.u2.17 r.u2.18 r.u2.19 r.u2.20
 %end

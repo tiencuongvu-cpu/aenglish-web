@@ -1,0 +1,214 @@
+#WIC H
+P The red coats of British officers owed their color to an insect. Cochineal, which lives on cactus plants in Mexico, was dried and ground into a dye so valuable that Spain, which controlled the supply, forbade anyone to say what it was. European scholars debated whether it was a berry, a seed, or a worm. The Spanish did not trouble to correct them. So long as the matter remained ______, no rival could think of raising the insect elsewhere.
++ obscure
+- settled || Đã ngã ngũ: ngược lại, các học giả đang tranh cãi.
+- controversial || Gây tranh cãi: có tranh cãi, nhưng điều giữ được độc quyền là không ai BIẾT, chứ không phải người ta cãi nhau. Nếu ai đó đoán đúng giữa cuộc tranh cãi, đối thủ đã có thể thử.
+- trivial || Vặt vãnh: thuốc nhuộm rất quý.
+E Lý do đối thủ không nuôi được côn trùng ở nơi khác là không ai biết nó là gì: obscure.
+#WIC H
+P Beethoven was among the first composers to mark his scores with numbers from a metronome, and the numbers have been an embarrassment ever since. Several of them demand a speed that few orchestras can reach and fewer listeners enjoy. Conductors have supposed that his machine was broken, that he read it wrongly, or that he was too deaf to judge. What they have been slow to ______ is the possibility that he meant what he wrote.
++ entertain
+- refute || Bác bỏ: họ có vội bác nó đâu; vấn đề là họ chưa chịu xét tới nó.
+- exclude || Loại trừ: thực tế họ đã ngầm loại trừ ngay, nên "slow to exclude" sai ý.
+- prefer || Ưa hơn: "prefer the possibility" cần cái để so; đoạn nói về việc chịu nghĩ tới.
+E "slow to entertain the possibility": chậm chịu xem xét khả năng rằng ông muốn đúng như thế.
+#WIC H
+P The novelist was often asked why she never revised a book after it appeared, as so many of her contemporaries did. She answered that the person who had written it was no longer available. The reply was taken for a joke, but her letters show that she was quite ______. She regarded her earlier self as another author, with whom she might disagree but whom she had no right to correct.
++ serious
+- modest || Khiêm tốn: "no right to correct" là nguyên tắc; đối lập với "a joke" là nghiêm túc.
+- mistaken || Nhầm: thư từ giải thích quan điểm của bà, không cho thấy bà sai.
+- forgetful || Hay quên: bà nói về việc con người thay đổi, không phải quên.
+E "was taken for a joke, but...": điều trái với đùa là nói thật, serious.
+#WIC X
+P Physicians long recommended sea air for diseases of the lungs, and patients who went to the coast did often recover. They also, as a rule, stopped working in mills, slept ten hours a night, and ate fish. When a London hospital gave a group of patients the rest and the fish without the sea, they recovered just as often. The air, it seems, had been given credit for effects to which it was merely ______.
++ incidental
+- detrimental || Có hại: không ai nói không khí biển cản trở việc khỏi bệnh.
+- indispensable || Không thể thiếu: thí nghiệm cho thấy bỏ được.
+- conducive || Góp phần: nếu góp phần thì bệnh nhân không có biển đã khỏi ít hơn.
+E Bỏ biển đi kết quả vẫn vậy: không khí biển chỉ tình cờ đi kèm, incidental to the effects.
+#WIC X
+P The two critics are usually paired as enemies, and each did write unkindly of the other. Yet when one sets their judgments side by side, author by author, they differ about almost nothing but the reasons. What one praised as truthful the other praised as well made; what one condemned as false the other condemned as clumsy. Theirs was a quarrel over principles between two men whose tastes were, to an extraordinary degree, ______.
++ congruent
+- eclectic || Đa dạng: đoạn không nói mỗi người thích nhiều thứ khác nhau.
+- incompatible || Không hợp nhau: trái với "differ about almost nothing".
+- refined || Tinh tế: có thể đúng, nhưng câu cần nói về quan hệ giữa hai gu, đối lập với "quarrel".
+E Cùng khen, cùng chê các tác giả như nhau, chỉ khác lý do: gu trùng nhau, congruent.
+#TSP H
+P The following text is from Charles Dickens's 1843 novella A Christmas Carol. Marley was dead: to begin with. There is no doubt whatever about that. The register of his burial was signed by the clergyman, the clerk, the undertaker, and the chief mourner. Scrooge signed it: and Scrooge's name was good upon 'Change, for anything he chose to put his hand to. Old Marley was as dead as a door-nail.
+Q Which choice best states the main purpose of the text?
++ To establish beyond question that a certain character has died
+- To express the grief that Scrooge felt at the death of a friend || Scrooge ký sổ; đoạn không cho thấy ông đau buồn.
+- To suggest that the record of a man's burial may have been false || Ngược lại: có đủ người ký để không còn nghi ngờ.
+- To show that Scrooge could seldom be trusted in matters of business || "Scrooge's name was good": chữ ký của ông rất có giá trị.
+E "no doubt whatever", danh sách người ký, rồi nhắc lại "as dead as a door-nail": tất cả để khẳng định Marley đã chết.
+#TSP H
+P When the island of Krakatoa exploded in 1883, a policeman on Rodrigues, nearly five thousand kilometers away, wrote in his log that he heard the distant guns of a ship in trouble. The sound had taken four hours to reach him. **No one there could have known what it was, and in other ports boats were sent out to look for a ship in distress.** Barometers in fifty cities had meanwhile risen and fallen as the wave of air went by, and they did so again when it came round the other side of the world. The people who heard Krakatoa did not understand it; the instruments that recorded it were not consulted until weeks later.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It illustrates the lack of understanding to which the text returns in its final sentence.
+- It explains why the policeman's report was not believed when it first reached other places. || Đoạn không nói ai nghi ngờ báo cáo.
+- It introduces the evidence that later allowed scientists to follow the wave of air around the world. || Bằng chứng đó là khí áp kế, ở câu sau.
+- It contrasts the speed with which people acted with the speed at which the sound had traveled. || Không có so sánh về tốc độ hành động.
+E Người ta cho thuyền đi tìm tàu gặp nạn vì không biết đó là núi lửa; câu cuối nhắc lại: "The people who heard Krakatoa did not understand it".
+#CTC X
+P1 Museums should return objects to the places from which they were taken. An object, philosopher Adaeze Nwosu writes, has its meaning among the people who made it. In a glass case in a foreign city, a drum that once called a village together is only a shape.
+P2 Some of the drums in question were made for sale to foreigners, by carvers who gave them to no village and called no one together with them. Others were made by peoples whose descendants now live in several countries, and who disagree about where they should go. I do not doubt that an object may lose its meaning in a museum. But "the people who made it" is the name of a difficulty and not the name of an address.
+Q Based on the texts, the author of Text 2 would most likely say that Nwosu's argument
++ takes for granted that it is clear to whom an object ought to be returned.
+- exaggerates how much of an object's meaning is lost when it is put in a museum. || Text 2: "I do not doubt that an object may lose its meaning in a museum".
+- would apply only to objects that were made by carvers to be sold to foreigners. || Ngược lại, chính các vật này là trường hợp lập luận không áp dụng được.
+- fails to consider whether the makers' descendants would want the objects back. || Con cháu có muốn; họ bất đồng về nơi trả. Text 2 không nghi ngờ mong muốn ấy.
+E "the name of a difficulty and not the name of an address": vấn đề là trả cho ai, điều Nwosu coi như hiển nhiên.
+#CID X
+P The following text is from Henry James's 1898 novella The Turn of the Screw. The story had held us, round the fire, sufficiently breathless, but except the obvious remark that it was gruesome, as, on Christmas Eve in an old house, a strange tale should essentially be, I remember no comment uttered till somebody happened to say that it was the only case he had met in which such a visitation had fallen on a child.
+Q Based on the text, what is true of the comment about the child?
++ It was the first to be made that went beyond what everyone present would have thought obvious.
+- It was made by someone who believed that the story was unsuitable for a child to hear. || Lời bình nói chuyện ma xảy ra với một đứa trẻ, không phải trẻ con nghe chuyện.
+- It interrupted the story before the person who was telling it had reached the end. || "had held us" cho thấy chuyện đã kể xong.
+- It led the others to agree that the story was more gruesome than they had supposed. || Nhận xét "gruesome" có trước và được coi là hiển nhiên.
+E Trước đó chỉ có "the obvious remark"; "I remember no comment uttered till somebody..." nên đây là lời đầu tiên vượt quá điều hiển nhiên.
+#CID X
+P For two thousand years, those who sold cinnamon in the markets of the Mediterranean told the same story about it. Giant birds, they said, built their nests of cinnamon sticks on cliffs that no man could climb, and the sticks could be had only by tempting the birds to carry up pieces of meat so heavy that the nests fell. Greek writers repeated the tale, and Roman ones laughed at it. Pliny suspected that it had been made up to raise the price. He was no doubt right, but the tale did a second service that he failed to notice. A buyer who is laughing at a story about birds has not asked which port the ship came from.
+Q Which choice best states the main idea of the text?
++ The tale about the birds not only made cinnamon seem costly to obtain but also drew attention away from its true source.
+- The tale about the birds was believed by Greek writers but had lost its usefulness to merchants by the time Pliny wrote. || Tác giả nói câu chuyện vẫn có ích, kể cả khi người ta cười nó.
+- The merchants who told the tale about the birds did not themselves know from which port their cinnamon had come. || Họ giấu, không phải không biết.
+- The tale about the birds failed to raise the price of cinnamon because Roman buyers could see that it had been made up. || "He was no doubt right" nói về mục đích nâng giá; không nói mục đích ấy thất bại.
+E Hai công dụng: nâng giá (Pliny thấy) và làm người mua quên hỏi hàng đến từ đâu (Pliny bỏ sót).
+#COT X
+P Zoologist Fenna Dijkstra noticed that zebras are bitten by flies far less often than horses in the same field. She proposes that stripes confuse flies as they try to land. A colleague objects that zebras may simply have a smell that flies dislike.
+Q Which finding, if true, would best support Dijkstra's proposal while answering the objection?
++ Horses that wore striped coats were bitten far less often than horses that wore plain coats of the same cloth.
+- Zebras that had been washed with a soap that removes their smell were approached by as many flies as before. || Chỉ nói về số ruồi bay tới, không nói tới vết đốt hay vai trò của vằn; loại mùi mà chưa ủng hộ được vằn.
+- Zebras were bitten less often than horses in fields where there were few flies as well as in fields where there were many. || Cả hai giả thuyết đều dự đoán như vậy.
+- Horses that were kept in the same field as zebras were bitten less often than horses that were kept in a field by themselves. || Hợp với giả thuyết mùi hơn: mùi ngựa vằn bảo vệ cả ngựa đứng gần.
+E Ngựa không có mùi ngựa vằn; hai loại áo cùng chất vải, chỉ khác vằn. Ít bị đốt hơn thì chỉ có thể do vằn.
+#COT H
+P The Merchant of Venice is a comedy written by William Shakespeare in the late 1590s. A critic claims that Portia presents mercy as something that rewards the person who shows it.
+Q Which quotation from Portia's speech in the play most effectively illustrates the critic's claim?
++ "It is twice blest; / It blesseth him that gives and him that takes"
+- "The quality of mercy is not strain'd, / It droppeth as the gentle rain from heaven / Upon the place beneath" || Lòng khoan dung không ép buộc được; không nói người cho được gì.
+- "It is an attribute to God himself; / And earthly power doth then show likest God's / When mercy seasons justice" || Quyền lực giống quyền của Chúa hơn khi có khoan dung; nói về vẻ của quyền lực, không nói phần thưởng.
+- "That, in the course of justice, none of us / Should see salvation: we do pray for mercy" || Ai cũng cần được khoan dung; nói về người nhận.
+E "him that gives and him that takes": người cho cũng được ban phước.
+#COQ X
+T Patients Treated at Two Clinics
+R Clinic|Mild cases treated|Mild cases cured|Severe cases treated|Severe cases cured
+R Northgate|20|19|180|90
+R Southfield|180|153|20|6
+P Southfield cured 159 of its 200 patients, and Northgate only 109 of its 200. A newspaper therefore called Southfield the better clinic. A doctor at Northgate asked the newspaper to look at the figures again. The clinics did not receive the same kinds of patients, she pointed out, and a person who has the disease, whether mildly or severely, has reason to prefer Northgate, for ______
+Q Which choice most effectively uses data from the table to complete the doctor's argument?
++ it cured 19 of its 20 mild cases and half of its severe ones, whereas Southfield cured 153 of 180 and 6 of 20.
+- it cured 90 severe cases, whereas Southfield, which treated the same number of patients in all, cured only 6. || Số ca nặng hai nơi nhận khác hẳn nhau (180 và 20) nên so số tuyệt đối không công bằng; cũng bỏ qua ca nhẹ.
+- it treated 180 severe cases and only 20 mild ones, whereas Southfield treated 180 mild cases and only 20 severe ones. || Giải thích vì sao con số chung gây hiểu lầm, nhưng chưa cho thấy Northgate chữa tốt hơn.
+- it cured half of its severe cases, whereas Southfield, although it cured 153 of its mild cases, cured only 6 of its severe ones. || Chỉ chứng minh cho ca nặng; bác sĩ nói cả ca nhẹ lẫn ca nặng.
+E "whether mildly or severely" cần cả hai so sánh theo tỉ lệ: nhẹ 95% so với 85%; nặng 50% so với 30%.
+#INF X
+P Most of the aqueduct that supplied the Roman city runs underground, and its slope is so slight that the water falls only thirty centimeters in each kilometer. Near its middle, however, the channel suddenly rises by the height of a man's hand and then goes on as before. Engineers have called this a mistake. But two teams dug the channel, one from each end, and the rise is exactly where they met. Over a distance of fifty kilometers, with instruments of wood and string, ______
+Q Which choice most logically completes the text?
++ an error of a hand's height is less a failure than evidence of how well the teams had measured.
+- the teams could not have known that the water would have to flow from one end to the other. || Người đào kênh dẫn nước dĩ nhiên biết nước phải chảy.
+- a rise of a hand's height would have been noticed only by the team that was digging uphill. || Đoạn không có gì về việc ai nhận ra.
+- the teams must have dug the middle of the channel first and the two ends of it afterward. || Trái với "one from each end".
+E Hai đội xuất phát cách nhau năm mươi kilômét với dụng cụ thô sơ mà chỉ lệch một bàn tay: lệch rất ít, chứng tỏ đo giỏi.
+#INF X
+P When the census of 1801 asked the people of the valley what language they spoke, four in ten answered that they spoke the national one. By 1821 the number was seven in ten. The government congratulated its schoolmasters. In the valley itself, however, the schools were taught in the old language until 1830, and court records of the 1820s show that an interpreter was needed as often as ever. What had changed in the meantime was the law: from 1810, only those who spoke the national language could own a mill or keep an inn. The figures therefore show that ______
+Q Which choice most logically completes the text?
++ people had learned what answer it was wise to give, and not necessarily a new language.
+- people who owned mills and kept inns had moved to the valley from other parts of the country. || Đoạn không nhắc tới việc dân nơi khác chuyển đến.
+- schoolmasters had been more successful in teaching the national language than the government supposed. || Trường dạy bằng tiếng cũ tới 1830.
+- interpreters were needed in court because the judges did not speak the national language. || Cần phiên dịch vì người dân vẫn không nói được tiếng quốc gia.
+E Trường không dạy, tòa vẫn cần phiên dịch: tiếng nói chưa đổi. Luật 1810 cho người ta lý do để khai khác đi.
+#BOU H
+P Galileo could not see what Saturn's strange companions were. In 1610 he thought them moons; in 1612 they ______ and he asked in a letter whether the planet had swallowed its children; in 1616 they were back, and he drew them as a pair of handles. He never learned that they were a ring.
++ vanished,
+- vanished. || Đứng trước "and" viết thường thì không thể là dấu chấm.
+- vanished || Hai mệnh đề độc lập nối bằng "and" cần dấu phẩy.
+- vanished: || Hai chấm không đứng trước "and".
+E Các mục của chuỗi (1610; 1612; 1616) ngăn bằng chấm phẩy; bên trong một mục, hai mệnh đề nối bằng ", and".
+#BOU H
+P The puffin's beak is bright orange in summer and dull gray in winter. The change puzzled the first naturalists who kept the birds in captivity, for they found the floor of the cage littered every autumn with bits of what looked like painted ______ is in fact the outer layer of the beak, which the bird sheds when it no longer needs to impress a mate.
++ horn. This
+- horn, this || Lỗi comma splice.
+- horn this || Thiếu dấu giữa hai câu.
+- horn, which this || Thừa đại từ: "which" và "this" cùng làm chủ ngữ.
+E "for they found..." kết thúc ở "painted horn"; "This is in fact..." là câu mới.
+#BOU X
+P The museum owns three portraits of the merchant: one painted in Antwerp, when he was poor; one painted in Lisbon, when he was ______ one painted in prison, which is the only one in which he is smiling.
++ rich; and
+- rich, and || Các mục đã có phẩy bên trong ("in Antwerp, when he was poor") nên ngăn nhau bằng chấm phẩy.
+- rich: and || Hai chấm không ngăn các mục trong danh sách.
+- rich and || Thiếu dấu ngăn mục hai với mục ba.
+E Mục một kết thúc bằng chấm phẩy; mục hai cũng phải vậy, trước "and".
+#BOU X
+P The inspectors asked whether the machine had been tested, by whom, and with what ______ the foreman, who had been expecting the question for a week, answered that it had been tested by himself, that morning, with a hammer.
++ result;
+- result? || Đây là câu hỏi gián tiếp ("asked whether..."), không dùng dấu hỏi; chữ "the" viết thường cũng cho thấy câu chưa hết.
+- result, || Lỗi comma splice: hai mệnh đề độc lập.
+- result || Thiếu dấu giữa hai mệnh đề độc lập.
+E Hai mệnh đề độc lập ("The inspectors asked..." và "the foreman... answered...") nối bằng chấm phẩy.
+#FSS H
+P Neither the length of the voyage, which the shipping company had put at eleven days, nor the dangers that awaited passengers on landing, of which it had said nothing at all, ______ mentioned in the letters that the emigrants sent home. They wrote about the bread.
++ were
+- was || Với "neither... nor", động từ theo chủ ngữ gần nhất: "the dangers", số nhiều.
+- being || Không phải động từ chính.
+- has been || Số ít, không hợp với "the dangers".
+E Lược câu: "Neither the length... nor the dangers... were mentioned".
+#FSS X
+P The archivist recommends that every letter in the collection, including those that appear to be of no interest whatever, ______ before the building is sold. It was among the papers marked "of no interest," she reminds the trustees, that the only surviving plan of the old city was found.
++ be photographed
+- is photographed || Sau "recommends that" cần thể giả định: be + V3.
+- will be photographed || Tương lai nói việc chắc chắn xảy ra, không phải lời đề nghị.
+- being photographed || Không phải động từ chính của mệnh đề "that".
+E "recommends that every letter... be photographed": thể giả định, không chia theo chủ ngữ.
+#FSS H
+P Invented by a Swiss engineer who had spent an evening picking burrs from his dog's coat, ______ Dressmakers thought it ugly, and it was astronauts, who needed to keep pens and food packets from floating away, who made it familiar.
++ Velcro was at first a commercial failure.
+- few customers at first saw a use for Velcro. || "few customers" không được kỹ sư phát minh ra.
+- the commercial failure of Velcro was at first complete. || Sự thất bại không phải thứ được phát minh.
+- it was only later that Velcro became a commercial success. || "it" ở đây là chủ ngữ giả; cụm mở đầu phải tả danh từ đứng ngay sau.
+E Thứ "Invented by a Swiss engineer" là Velcro: nó phải là chủ ngữ.
+#TRA H
+P The lyrebird of Australia imitates the songs of twenty other birds so well that the birds themselves are deceived. It was long assumed that the male who knew the most songs won the most mates. Observers have found no such relation. ______ the female seems to attend to how accurately he sings the few songs that she knows best, and a male with a large and careless repertoire dances alone.
++ Rather,
+- Moreover, || Câu sau thay thế giả định cũ, không thêm vào nó.
+- Therefore, || Việc không thấy quan hệ không dẫn tới điều con mái chú ý; đó là phát hiện khác thay cho nó.
+- Granted, || Dùng khi nhượng bộ; câu sau không nhượng bộ điều gì.
+E "no such relation" bác giả định; câu sau nêu điều đúng thay vào: Rather.
+#TRA X
+P It is sometimes said that the old map is useless because its distances are wrong. A traveler who followed it would certainly have been late. But the map was made for pilgrims, and it marks every well, every inn, and every bridge at which a toll was charged, in the correct order. ______ it tells a walker everything that a walker needs to know except when he will arrive.
++ In its own terms, then,
+- For the same reason, however, || Không có lý do nào được lặp lại, và câu sau không trái với câu trước.
+- By modern standards, then, || Theo tiêu chuẩn hiện đại thì bản đồ sai; câu sau lại nói nó đầy đủ cho người đi bộ thời ấy.
+- On the other hand, moreover, || Câu sau kết luận từ câu trước, không chuyển sang mặt khác.
+E Bản đồ làm cho người hành hương, và cho họ đủ thứ họ cần: xét theo mục đích của chính nó, In its own terms.
+#TRA X
+P Hagfish have no jaws, no true eyes, and hardly any backbone, and they were long described as a relic of the first fishes, left behind while others improved. An embryo examined in 2007 showed the beginnings of a backbone that later disappears. ______ the hagfish is not an animal that never acquired what other fishes have but one that had it, or something like it, and gave it up.
++ If the embryo is any guide,
+- Before the embryo was examined, || Trước khi xem phôi người ta nghĩ ngược lại.
+- Unlike the embryo, || Câu sau rút ra kết luận từ phôi, không đối lập nó với con trưởng thành.
+- For all that the embryo shows, || Nghĩa là "bất chấp điều phôi cho thấy", trái với quan hệ kết luận.
+E Phôi có rồi mất xương sống; suy ra tổ tiên từng có. Kết luận dựa trên bằng chứng: If the embryo is any guide.
+#SYN X
+N Chronometers are clocks that keep time at sea, which allows sailors to find their longitude.
+N John Harrison, a carpenter, completed his fourth chronometer in 1759.
+N On a voyage to Jamaica in 1761-62, it lost about five seconds.
+N The officials who had offered a prize for solving the problem of longitude preferred a method that used the Moon.
+N They demanded more tests and paid Harrison the greater part of the money only in 1765 and 1773.
+Q The student wants to suggest that the officials' treatment of Harrison was not justified by the performance of his invention. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although Harrison's chronometer lost only about five seconds on a voyage to Jamaica in 1761-62, officials demanded more tests and did not finish paying him until 1773.
+- Harrison, a carpenter, completed his fourth chronometer in 1759, but the officials who had offered a prize preferred a method of finding longitude that used the Moon. || Nêu sở thích của quan chức nhưng không cho biết đồng hồ chạy tốt thế nào.
+- On a voyage to Jamaica in 1761-62, Harrison's fourth chronometer, which he had completed in 1759, lost about five seconds, which allowed sailors to find their longitude. || Chỉ có thành tích; không có cách đối xử của quan chức.
+- The officials demanded more tests of Harrison's chronometer, since the prize that they had offered was for a method that sailors could use to find their longitude at sea. || Biện hộ cho quan chức, ngược với mục tiêu.
+E Cần đặt thành tích (chỉ sai năm giây) cạnh cách đối xử (đòi thử thêm, trả tiền chậm tới 1773).
+#SYN X
+N Linguist Oluwaseun Bakare compared two groups of 80 students who were learning Portuguese.
+N One group studied lists of words and was tested on them every week.
+N The other group read stories that contained the same words and was not tested.
+N At the end of the course, the first group remembered 85 percent of the words and the second 60 percent.
+N A year later, the first group remembered 30 percent and the second 50 percent.
+Q The student wants to argue that a test given at the end of a course may be a poor guide to what students have learned for good. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ At the end of the course, students who had studied lists remembered more words than those who had read stories (85 percent to 60), but a year later they remembered fewer (30 percent to 50).
+- Students who read stories remembered 60 percent of the words at the end of the course and 50 percent a year later, so they had forgotten very few of the words that they had learned. || Chỉ một nhóm; không cho thấy bài kiểm tra cuối khóa đánh lừa.
+- Students who studied lists and were tested every week remembered 85 percent of the words at the end of the course, whereas those who read stories and were not tested remembered 60. || Chỉ có kết quả cuối khóa, đúng cái bị cho là không đáng tin.
+- A year after the course ended, students who had read stories remembered 50 percent of the words, whereas those who had studied lists of the same words remembered only 30 percent. || Chỉ có kết quả sau một năm; không thấy nó trái với kiểm tra cuối khóa.
+E Lập luận cần sự đảo ngược: ai đứng đầu cuối khóa lại đứng sau một năm sau.

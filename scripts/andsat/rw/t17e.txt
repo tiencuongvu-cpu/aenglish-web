@@ -1,0 +1,218 @@
+#WIC E
+P The old ferry was slow, and it often broke down. When the new one was launched, passengers expected a long wait while the crew learned to handle it. In fact, the crew learned quickly, and the new ferry crosses the bay in half the time. Only a few people still ______ the old one, mostly because of its wooden benches.
++ miss
+- repair || Sửa: chỉ vì băng ghế gỗ mà đi sửa phà cũ thì không hợp; đoạn nói về tình cảm của hành khách.
+- fear || Sợ: "because of its wooden benches" là lý do để nhớ, không phải để sợ.
+- board || Lên phà: phà cũ đã được thay.
+E Phà mới tốt hơn, chỉ ít người còn nhớ phà cũ: miss.
+#WIC E
+P Koalas eat almost nothing but the leaves of eucalyptus trees. The leaves are tough and contain little food, and it takes a koala several days to digest them. Because it gets so little energy from its meals, a koala must ______ what it has, and it sleeps for as much as twenty hours a day.
++ save
+- share || Chia sẻ: không có con vật nào khác trong đoạn.
+- waste || Phung phí: ngược lại với việc ngủ hai mươi giờ.
+- measure || Đo: con vật không đo năng lượng; nó dùng ít đi.
+E Ít năng lượng và ngủ nhiều: nó tiết kiệm năng lượng, save.
+#WIC E
+P Many people think that sugar makes children run about and shout. Researchers gave one group of children sweets with sugar and another group sweets without it, and told no one which was which. The two groups behaved in the same way. The belief is ______, but it is hard to give up, since children often eat sweets at parties, where they are excited already.
++ mistaken
+- recent || Mới có: đoạn không nói niềm tin này có từ bao giờ.
+- helpful || Có ích: thí nghiệm cho thấy nó sai, không cho thấy nó có ích.
+- unusual || Hiếm: trái với "Many people think".
+E Hai nhóm cư xử như nhau: đường không phải nguyên nhân, niềm tin sai, mistaken.
+#WIC M
+P The first bicycles with pedals had a huge front wheel and a tiny back one. The rider sat high above the road, and a small stone could throw him over the handlebars. In 1885, John Starley built a bicycle with two wheels of the same size and a chain. It was not as ______ as the old kind, which young men loved to be seen on, but anyone could ride it without fear.
++ impressive
+- safe || An toàn: xe mới an toàn hơn, trái với "not as".
+- modern || Hiện đại: xe mới ra đời sau.
+- comfortable || Thoải mái: "anyone could ride it without fear" không cho thấy xe mới kém thoải mái.
+E "which young men loved to be seen on": xe cũ oai hơn, impressive. Xe mới thua ở điểm ấy nhưng ai cũng đi được.
+#WIC M
+P Sculptor Tamsin Reed never throws away a broken piece. When a clay figure cracks in the oven, she sets it on a shelf and waits. Sometimes months pass before she sees what it might become. Several of her best-known works began as such ______, and she says that she would have thought of none of them if everything had gone well.
++ accidents
+- orders || Đơn đặt hàng: không có khách nào đặt.
+- copies || Bản sao: tượng nứt không phải bản sao của gì cả.
+- plans || Kế hoạch: trái với "if everything had gone well".
+E "broken piece", "cracks in the oven" là việc không định trước: accidents.
+#TSP E
+P The following text is from Anna Sewell's 1877 novel Black Beauty, which is told by a horse. The first place that I can well remember was a large pleasant meadow with a pond of clear water in it. Some shady trees leaned over it, and rushes and water-lilies grew at the deep end.
+Q Which choice best states the main purpose of the text?
++ To describe a place from the narrator's early life
+- To explain how the narrator learned to live outdoors || Không có chuyện học.
+- To compare the narrator's first home with a later one || Chỉ có một nơi được tả.
+- To show that the narrator does not remember the past clearly || Ngược lại: "I can well remember".
+E "The first place that I can well remember" rồi tả đồng cỏ và ao nước.
+#TSP M
+P Crows in a Japanese city like to eat walnuts, but the shells are too hard for their beaks. A biologist who watched them noticed that they carried the nuts to a busy street. They dropped the nuts in front of cars, whose wheels broke the shells. The traffic then made it dangerous to pick up the food. The crows solved this problem too. They used the crossing and waited until the light stopped the cars.
+Q Which choice best describes the overall structure of the text?
++ It presents two difficulties that some birds faced and shows how they overcame each one.
+- It describes a street that is dangerous to birds and then suggests how it could be made safer. || Không có đề nghị làm đường an toàn hơn.
+- It compares the ways in which two kinds of bird obtain the same food. || Chỉ có quạ.
+- It states what a biologist expected to see and then what he saw instead. || Đoạn không nói nhà sinh vật chờ đợi điều gì.
+E Khó khăn 1: vỏ cứng, dùng bánh xe. Khó khăn 2: xe cộ, chờ đèn.
+#CTC M
+P1 Schools should let students bring their dogs to class. Studies have shown that people who stroke a dog for ten minutes feel calmer, and calm students learn better.
+P2 A dog can calm a nervous student, but a classroom has thirty students in it. In one school that tried the idea, two students had to be moved because dogs made them ill, and four others were too frightened to listen. The school now keeps one gentle dog in a separate room, where students can visit it if they wish.
+Q Based on the texts, what would the author of Text 2 most likely say about the proposal in Text 1?
++ It overlooks the students for whom a dog in the classroom would be a problem.
+- It is based on studies that have since been shown to be wrong. || Text 2 đồng ý rằng chó làm người ta bình tĩnh.
+- It should allow each student to bring a dog for only ten minutes a day. || Mười phút là chi tiết của nghiên cứu ở Text 1.
+- It would work only in schools that have more than thirty students. || Ba mươi là số học sinh trong một lớp.
+E Text 2 công nhận lợi ích nhưng kể hai em bị ốm và bốn em sợ: Text 1 bỏ sót các em này.
+#CID E
+P The following text is from E. Nesbit's 1906 novel The Railway Children. They were not railway children to begin with. I don't suppose they had ever thought about railways except as a means of getting to Maskelyne and Cook's, the Pantomime, Zoological Gardens, and Madame Tussaud's. They were just ordinary suburban children, and they lived with their Father and Mother.
+Q According to the text, what did railways mean to the children at first?
++ A way to reach places that they enjoyed visiting
+- A subject that they liked to talk about with their father || Đoạn nói các em chưa từng nghĩ về đường sắt.
+- A danger that their parents had warned them about || Không có lời cảnh báo nào.
+- A sign that they would soon have to leave their home || Không có chuyện chuyển nhà trong đoạn.
+E "except as a means of getting to..." rạp xiếc, vườn thú, bảo tàng sáp: chỉ là phương tiện đi chơi.
+#CID M
+P In 1945, an engineer named Percy Spencer was standing near a machine that made waves for radar when he noticed that a chocolate bar in his pocket had melted. Others had felt the heat of such machines before, but he was the first to ask what it might be good for. He put corn near the machine, and it popped. He tried an egg, and it burst. The first oven that his company sold was as tall as a refrigerator, but smaller ones are now found in most kitchens.
+Q Which choice best states the main idea of the text?
++ A common kitchen machine began with an engineer who grew curious about something that others had ignored.
+- A machine that was built to cook food proved to be more useful for making radar. || Ngược lại: máy radar gợi ra lò nướng.
+- An engineer was hurt by a machine and then found a way to make machines of that kind safer. || Chỉ thanh sô-cô-la chảy; không ai bị thương.
+- An oven that was sold by an engineer's company failed because it was as tall as a refrigerator. || Đoạn không nói lò thất bại.
+E Người khác cũng thấy nóng nhưng bỏ qua; Spencer tò mò thử, và từ đó có lò vi sóng.
+#COT M
+P Nutritionist Paula Brandão claims that people eat less when their food is served on smaller plates, because a small plate looks full even when it holds little.
+Q Which finding, if true, would most directly support Brandão's claim?
++ Diners who were given small plates took less food and said that their plates were full.
+- Diners who were given small plates said that they preferred plates with a colored edge. || Màu viền không liên quan tới lượng ăn.
+- Diners who were given small plates went back to fill them twice as often as the others did. || Quay lại lấy thêm thì có thể ăn nhiều hơn, làm yếu lời khẳng định.
+- Diners who were given large plates finished their meals in the same time as the others did. || Thời gian ăn không phải lượng ăn.
+E Lời khẳng định có hai phần: ăn ít hơn, và vì đĩa trông đầy. Đáp án đúng có cả hai.
+#COT M
+P "Bed in Summer" is an 1885 poem by Robert Louis Stevenson. The speaker is a child who must go to bed early. A student claims that the speaker feels that this is unfair.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "And does it not seem hard to you, / When all the sky is clear and blue, / And I should like so much to play, / To have to go to bed by day?"
+- "In winter I get up at night / And dress by yellow candle-light." || Tả buổi sáng mùa đông, không có lời than.
+- "In summer, quite the other way, / I have to go to bed by day." || Chỉ nêu sự việc, chưa cho thấy em thấy bất công.
+- "I have to go to bed and see / The birds still hopping on the tree" || Tả cái em nhìn thấy, không nói thẳng rằng việc ấy khó chịu.
+E "does it not seem hard to you" là lời hỏi để người nghe đồng ý rằng việc này không công bằng.
+#COQ E
+T Visitors to a Town's Swimming Pool
+G line
+R Day|Visitors
+R Monday|140
+R Tuesday|150
+R Wednesday|310
+R Thursday|160
+R Friday|180
+P A town wanted more people to use its swimming pool. For one week, it made the pool free on one day and charged the usual price on the others. The manager thinks that the price keeps many people away. She points to the free day, when ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ the pool had 310 visitors, while no other day had more than 180.
+- the pool had 180 visitors, which was 20 more than on the day before. || Đó là thứ Sáu, không phải ngày đông khác thường.
+- the pool had 140 visitors, the smallest number of any day in the week. || Đó là thứ Hai, ngày ít khách nhất.
+- the pool had 310 visitors, while the day before it had 180. || Ngày trước thứ Tư là 150, không phải 180.
+E Ngày miễn phí là ngày số khách vọt lên: thứ Tư, 310, so với nhiều nhất 180 ở các ngày khác.
+#INF M
+P Some orchids look and smell like female wasps. A male wasp that is deceived lands on the flower and leaves with pollen on his back. He then lands on another orchid of the same kind and leaves the pollen there. The orchid makes no nectar, and the wasp gets no food from his visits. If male wasps learned to tell the flowers from real wasps, the orchids would probably ______
+Q Which choice most logically completes the text?
++ have difficulty in spreading their pollen.
+- begin to receive visits from more wasps. || Ong nhận ra hoa giả thì sẽ thôi tới.
+- need less pollen than they did before. || Không có lý do nào để nhu cầu phấn giảm.
+- give the wasps more food than they do now. || Hoa không có mật; đoạn không nói hoa sẽ đổi.
+E Phấn chỉ được chuyển khi ong bị lừa. Ong không bị lừa nữa thì phấn khó đi từ hoa này sang hoa khác.
+#INF M
+P A village shop sold two kinds of jam from the same factory. The jars held the same jam, but one kind had a plain label and the other had a label drawn by an artist, and it cost a little more. The jar with the drawing sold twice as well. When customers were asked why they had chosen it, most said that it tasted better. The customers, it seems, ______
+Q Which choice most logically completes the text?
++ let the label affect their opinion of the taste.
+- knew that the two jars held the same jam. || Nếu biết, họ đã không nói loại kia ngon hơn.
+- chose the jar that cost less. || Loại có tranh vẽ đắt hơn.
+- had never tasted jam from that factory before. || Đoạn không cho biết điều này.
+E Mứt giống hệt nhau mà họ thấy ngon hơn: nhãn đã ảnh hưởng tới cảm nhận.
+#BOU E
+P The first photograph of a snowflake was taken in 1885 by Wilson Bentley, a farmer in ______ took more than five thousand others before he died, and he never found two that were alike.
++ Vermont. He
+- Vermont, he || Lỗi comma splice: hai câu nối bằng phẩy.
+- Vermont he || Thiếu dấu giữa hai câu.
+- Vermont and, he || Dấu phẩy sau "and" sai chỗ.
+E "The first photograph... was taken..." và "He took..." là hai câu độc lập.
+#BOU E
+P Hummingbirds are the only birds that can fly ______ do so by turning their wings over at the end of each stroke, which happens as many as eighty times a second.
++ backward; they
+- backward, they || Lỗi comma splice.
+- backward they || Thiếu dấu giữa hai mệnh đề độc lập.
+- backward; and they, || Dấu phẩy sau "they" cắt chủ ngữ khỏi động từ "do".
+E Hai mệnh đề độc lập có ý gần nhau: chấm phẩy.
+#BOU M
+P The town of Whittier, which can be reached by land only through a long ______ home to about 270 people. Almost all of them live in the same building, which also contains a shop, a clinic, and the police station.
++ tunnel, is
+- tunnel is || Mệnh đề "which can be reached..." mở bằng phẩy thì phải đóng bằng phẩy.
+- tunnel; is || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- tunnel, it is || Thừa chủ ngữ: "The town of Whittier... it is".
+E Phần chèn "which can be reached by land only through a long tunnel" nằm giữa hai dấu phẩy.
+#BOU M
+P Every spring, the beekeeper opens her hives and looks for three ______ a healthy queen, enough honey, and space for the bees to grow in number. If one of them is missing, she knows what she has to do that week.
++ things:
+- things; || Sau chấm phẩy phải là mệnh đề độc lập; ở đây là danh sách.
+- things. || Danh sách đứng riêng thành câu cụt.
+- things || Cần dấu để giới thiệu danh sách.
+E Mệnh đề đầy đủ + danh sách giải thích "three things": hai chấm.
+#FSS E
+P The stones of the old wall were cut so exactly that no mortar was needed to hold them together. Even today, after five hundred years, the space between two of the stones ______ too narrow for the blade of a knife.
++ is
+- are || Chủ ngữ là "the space", số ít.
+- were || Số nhiều và quá khứ; câu nói về "today".
+- being || Không phải động từ chính.
+E Bỏ cụm "between two of the stones": "the space is too narrow".
+#FSS M
+P Writer Zitkala-Ša and composer William Hanson worked together on an opera, The Sun Dance, which was first performed in Utah in 1913. She wrote the words and played Sioux melodies on the violin, and Hanson then ______ them down for the singers and the orchestra.
++ wrote
+- writes || Hiện tại không khớp với "wrote" và "played".
+- has written || Hiện tại hoàn thành không khớp chuỗi việc trong quá khứ.
+- will write || Tương lai không khớp với năm 1913.
+E Chuỗi việc trong quá khứ: "She wrote... and played..., and Hanson then wrote".
+#FSS M
+P Worried that the last speakers of their language would soon be gone, ______ Each child was asked to visit a grandparent once a week and to bring back one new word. After three years, the class had collected enough words to fill a small dictionary.
++ the teachers of the village school made a plan.
+- a plan was made by the teachers of the village school. || Cụm "Worried that..." tả người; kế hoạch không biết lo.
+- the village school's teachers' plan was a simple one. || Chủ ngữ là "plan", không phải người lo lắng.
+- it was the teachers of the village school who made a plan. || "it" không phải người lo lắng; cụm mở đầu phải tả chủ ngữ đứng ngay sau.
+E Ai lo lắng? Các thầy cô: "the teachers" phải là chủ ngữ.
+#TRA E
+P The desert snail can live for years without eating. It closes its shell, sticks itself to a rock, and waits for rain. One snail was once glued to a card in a museum, where everyone believed that it was dead. ______ four years later, it was found to be alive.
++ Then,
+- For example, || Câu sau là việc xảy ra tiếp, không phải ví dụ cho câu ngay trước.
+- Otherwise, || Không có điều kiện nào.
+- In other words, || Câu sau không diễn đạt lại câu trước.
+E Kể theo thời gian: người ta tưởng nó chết, rồi bốn năm sau thấy nó sống.
+#TRA M
+P Most people breathe through one nostril more than the other, and they do not notice it. The nostril that does most of the work changes every few hours. ______ if you check now and again this evening, you may get two different answers.
++ So
+- But || Không có tương phản: câu sau là hệ quả.
+- Still, || Nghĩa là "tuy vậy", không hợp.
+- Besides, || Không phải thêm một lý do khác.
+E Bên mũi làm việc đổi vài giờ một lần, nên hai lần kiểm tra có thể khác nhau.
+#TRA M
+P A street musician may play for hours to people who hurry past without a glance. It is easy to feel sorry for him. A violinist who has played in the subway for ten years says that he would not trade places with anyone in a concert hall. He chooses his own hours and his own music. ______ children stop to dance, which they are never allowed to do at a concert.
++ Best of all,
+- By contrast, || Trẻ con dừng lại nhảy múa là thêm một điều hay, không trái với câu trước.
+- As a result, || Trẻ con nhảy không phải hệ quả của việc anh tự chọn giờ.
+- In other words, || Câu sau nêu điều mới, không nói lại câu trước.
+E Danh sách các điều anh thích: giờ giấc, bản nhạc, và điều hay nhất là bọn trẻ: Best of all.
+#SYN E
+N Seahorses and pipefish belong to the same family of fish.
+N In both, the male carries the eggs until they hatch.
+N Seahorses swim upright, and pipefish swim with their bodies level.
+N A seahorse holds on to plants with its tail.
+N Some pipefish live in rivers.
+Q The student wants to describe a similarity between seahorses and pipefish. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Among both seahorses and pipefish, the male carries the eggs until they hatch.
+- Seahorses swim upright, whereas pipefish swim with their bodies level. || Đây là điểm khác nhau.
+- A seahorse, which swims upright, uses its tail to hold on to plants. || Không nhắc tới pipefish.
+- Pipefish, some of which live in rivers, swim with their bodies level. || Không nhắc tới seahorses.
+E "similarity" cần "both" và một nét chung: con đực mang trứng.
+#SYN M
+N Bessie Coleman wanted to become a pilot in the years after the First World War.
+N No flying school in the United States would accept her because she was a Black woman.
+N She learned French and went to France.
+N She received her pilot's license there in 1921.
+N She later performed in air shows across the United States.
+Q The student wants to explain why Coleman learned to fly in France. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because no flying school in the United States would accept a Black woman, Bessie Coleman went to France to learn to fly.
+- Bessie Coleman learned French, went to France, and received her pilot's license there in 1921. || Kể việc nhưng không nêu lý do.
+- Bessie Coleman, who received her license in France, later performed in air shows across the United States. || Nói về việc sau đó.
+- After the First World War, Bessie Coleman wanted to become a pilot, and in 1921 she received her license. || Không nhắc lý do phải sang Pháp.
+E "why" cần nguyên nhân: các trường ở Mỹ không nhận.

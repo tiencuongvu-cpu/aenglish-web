@@ -6,7 +6,8 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Aenglish",
     short_name: "Aenglish",
     description: "Aenglish: English courses from A1 to C2, Academic IELTS and Grade 10 Entrance English, with free IELTS practice.",
-    start_url: "/",
+    id: "/", // keep: it is how phones recognise the installed app
+    start_url: "/start",
     display: "standalone",
     background_color: "#ffffff",
     theme_color: "#121117",

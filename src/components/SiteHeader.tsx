@@ -37,7 +37,7 @@ export default function SiteHeader() {
               </svg>
             </summary>
             <div className="card-pop absolute top-14 right-0 w-64 space-y-1 p-3">
-              {[...NAV, ["/teach", "Teach with us"] as const, ["/contact", "Contact"] as const].map(([href, label, tag]) => (
+              {[...NAV, ["/get-app", "Download the app"] as const, ["/teach", "Teach with us"] as const, ["/contact", "Contact"] as const].map(([href, label, tag]) => (
                 <Link key={href} href={href} className="block rounded-xl px-3 py-2.5 font-semibold hover:bg-paper-2">
                   {label}
                   {tag && <NavTag tag={tag} />}

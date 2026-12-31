@@ -43,3 +43,11 @@ next-env.d.ts
 
 # book build scratch (scripts/build-ielts-book.mjs)
 /.book-build/
+
+# Android app: build output and signing key (the key must never be committed)
+/mobile/android/.gradle/
+/mobile/android/build/
+/mobile/android/app/build/
+/mobile/android/local.properties
+*.jks
+*.keystore

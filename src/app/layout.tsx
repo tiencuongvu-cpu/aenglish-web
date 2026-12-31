@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Patrick_Hand, Plus_Jakarta_Sans } from "next/font/google";
+import AppShell from "@/components/app/AppShell";
 import DemoBanner from "@/components/DemoBanner";
 import PigLauncher from "@/components/pig/PigLauncher";
 import { getSettings } from "@/lib/content/settings";
@@ -27,6 +28,8 @@ export const viewport = { themeColor: "#ffffff" };
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://aenglish.online"),
+  // iPhone and iPad: open from the home screen as an app called Aenglish
+  appleWebApp: { capable: true, title: "Aenglish", statusBarStyle: "default" },
   openGraph: { siteName: "Aenglish", type: "website", locale: "en_GB" },
   twitter: { card: "summary_large_image" },
   title: { default: "Aenglish – English courses A1–C2, Academic IELTS and Grade 10 Entrance", template: "%s · Aenglish" },
@@ -41,6 +44,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
       <body className="min-h-screen">
         <DemoBanner />
         {children}
+        <AppShell />
         {game.enabled && <PigLauncher showButton={game.launcher} />}
       </body>
     </html>

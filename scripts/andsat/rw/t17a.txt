@@ -1,0 +1,215 @@
+#WIC E
+P A cuttlefish has only three kinds of color cell in its skin, yet it can imitate sand, gravel, or seaweed within a second. Beneath the color cells lies a layer of tiny plates that act as mirrors. They return whatever light falls on them, so that a cuttlefish resting in green water looks green. The mirrors thus allow the animal to ______ its surroundings without producing every color itself.
++ match
+- leave || Rời khỏi: đoạn nói con mực hòa màu với nơi nó nằm, không nói nó đi đâu.
+- darken || Làm tối: gương trả lại ánh sáng, không làm môi trường tối đi.
+- observe || Quan sát: đoạn nói về màu da, không nói về việc nhìn.
+E "can imitate sand, gravel" và "looks green" trong nước xanh: con vật hợp màu với xung quanh, match.
+#WIC M
+P When the town council proposed to replace the old fountain, it expected little discussion. Hardly anyone used the square. Instead, more than six hundred people came to the meeting, and many of them described the fountain in detail, though they admitted that they had not stopped to look at it for years. The proposal, one member remarked, had ______ an affection that no one had known was there.
++ revealed
+- replaced || Thay thế: thứ định thay là đài phun nước, không phải tình cảm.
+- exhausted || Làm cạn: sáu trăm người đến họp cho thấy tình cảm còn nhiều.
+- invented || Bịa ra: tình cảm đã có sẵn, chỉ là không ai biết.
+E "that no one had known was there": tình cảm có sẵn mà nay lộ ra, revealed.
+#WIC M
+P In the 1920s, the shopkeepers of a small mountain town began to paint pictures of their goods on the outside walls, since many of their customers could not read. Schools came, and everyone learned. The pictures no longer served any practical need. When a new mayor ordered them painted over, however, the townspeople refused, for by then the pictures had become ______ to the way they thought of the place.
++ essential
+- harmful || Gây hại: nếu có hại, họ đã không phản đối việc xóa.
+- unfamiliar || Xa lạ: tranh đã ở đó từ lâu.
+- equal || Bằng: "equal to the way they thought" không có nghĩa ở đây.
+E Tranh hết công dụng thực tế mà dân vẫn giữ: chúng đã thành một phần không thể thiếu, essential.
+#WIC M
+P The mathematician Sophie Germain could not attend the lectures of the famous school in Paris, which admitted only men. She obtained the notes of other students and sent in her own work under the name of a Monsieur LeBlanc. One professor was so impressed that he asked to meet the young man. When he learned the truth, his ______ did not lessen, and he became her teacher.
++ admiration
+- confusion || Bối rối: đoạn không nói ông bối rối; "so impressed" mới là trạng thái ban đầu.
+- resentment || Bực tức: người bực tức sẽ không nhận dạy bà.
+- secrecy || Sự giữ kín: người giấu tên là Germain, không phải giáo sư.
+E "so impressed" rồi "did not lessen, and he became her teacher": sự khâm phục, admiration.
+#WIC H
+P Reviewers have called the historian's new book cautious, and its conclusions are indeed surrounded by "perhaps" and "it may be." The word is misleading all the same. No one before her had dared to suggest that the famous treaty was signed a year later than its date, and she suggests it on the first page. Her manner is ______; her argument is anything but.
++ tentative
+- original || Mới mẻ: chính luận điểm mới là thứ mới mẻ, mà vế sau nói ngược với vế trước.
+- persuasive || Thuyết phục: "anything but" sẽ thành luận điểm không thuyết phục, trái với lời khen.
+- polemical || Gây chiến: cách viết đầy "perhaps" thì không gây chiến.
+E Dấu hiệu là "perhaps", "it may be": giọng dè dặt, tentative. Còn luận điểm thì táo bạo.
+#TSP M
+P The following text is from Helen Keller's 1903 autobiography The Story of My Life. The most important day I remember in all my life is the one on which my teacher, Anne Mansfield Sullivan, came to me. I am filled with wonder when I consider the immeasurable contrasts between the two lives which it connects.
+Q Which choice best states the main purpose of the text?
++ To stress how completely the arrival of one person changed the author's life
+- To describe the methods by which the author was taught by her first teacher || Không có phương pháp dạy nào được tả.
+- To compare the life of the author with the very different life of her teacher || "the two lives" là đời tác giả trước và sau ngày ấy, không phải đời hai người.
+- To explain why the author remembers so little of the years before she was taught || Không có chuyện quên.
+E "The most important day" và "immeasurable contrasts between the two lives which it connects": trước và sau ngày cô giáo tới.
+#TSP H
+P In the 1970s, the coral reefs near a small island in the Philippines were being emptied of fish. The islanders agreed to stop fishing in one quarter of their waters. **It was not obvious that they would gain by it, since they had given up a quarter of the sea on which they lived.** Within ten years, fish were so plentiful in the closed part that they spilled over into the rest, and boats that fished near its edge brought home more than they had before.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It presents a reason for doubting a plan that later proved to be successful.
+- It gives the reason for which the islanders decided to close part of their waters. || Lý do là cá đang cạn, nằm ở câu đầu.
+- It describes the first of several results that followed from closing part of the waters. || Đây là điều người ta có thể lo trước, chưa phải kết quả.
+- It explains why fish became more plentiful in some parts of the sea than in others. || Phần giải thích ấy ở câu sau.
+E Câu in đậm nêu chỗ đáng ngờ (mất một phần tư biển), câu sau cho thấy cuối cùng họ được nhiều hơn.
+#CTC M
+P1 A new library should be built in the center of the city. The center is where the most people pass each day, and a building that many people pass is a building that many people will enter.
+P2 In one northern city, the central library stands beside the main station, and eighty thousand people pass it every day. Fewer than one in two hundred goes in. The small library in the suburb of Easthill is passed by hardly anyone, but it has rooms where children can do their homework, and it is full every afternoon.
+Q Based on the texts, how would the author of Text 2 most likely respond to the reasoning in Text 1?
++ By arguing that what a library offers matters more than how many people pass it
+- By arguing that a library in the center would be too expensive for most cities to build || Text 2 không nói tới chi phí.
+- By agreeing that a library should stand near a station but not that it should be large || Thư viện cạnh ga chính là ví dụ xấu của Text 2.
+- By suggesting that the number of people who pass a central library has been exaggerated || Text 2 công nhận con số tám mươi nghìn.
+E Text 1 suy từ "nhiều người đi qua" ra "nhiều người vào". Text 2 đưa ví dụ ngược và chỉ ra lý do: chỗ làm bài tập.
+#CID M
+P The following text is from Arthur Conan Doyle's 1902 novel The Hound of the Baskervilles. Mr. Sherlock Holmes, who was usually very late in the mornings, save upon those not infrequent occasions when he was up all night, was seated at the breakfast table. I stood upon the hearth-rug and picked up the stick which our visitor had left behind him the night before.
+Q Based on the text, what is unusual about the morning that the narrator describes?
++ Holmes is at the breakfast table earlier than he generally is.
+- The narrator has risen later than Holmes, who is waiting for him. || Đoạn không so giờ dậy của hai người, và người thường dậy muộn là Holmes.
+- Holmes has not slept, because a visitor stayed for the whole night. || Khách đã đến và đi từ đêm trước; đoạn không nói Holmes thức vì khách.
+- A visitor has come back to look for a stick that he left behind. || Cây gậy bị bỏ quên, nhưng không có chi tiết nào nói khách quay lại.
+E Holmes "was usually very late in the mornings", vậy mà lúc này đang ngồi ở bàn ăn sáng.
+#CID M
+P The oldest known map of the stars that shows them with accuracy was made in China about 1,300 years ago and was found in a sealed cave at Dunhuang. It is drawn by hand on a roll of paper two meters long, and it shows more than 1,300 stars. Three colors of ink mark the work of three earlier astronomers, whose lists the maker had combined. Astronomers who have measured the positions of the brightest stars on it have found that most are wrong by only a few degrees.
+Q Which choice best states the main idea of the text?
++ An early Chinese map of the stars united the work of several astronomers with considerable accuracy.
+- An early Chinese map of the stars was sealed in a cave because three astronomers had disagreed about it. || Đoạn không nói vì sao hang bị bịt kín.
+- Three Chinese astronomers together drew a map of the stars and used a different color of ink for each star. || Ba màu ứng với ba danh sách có từ trước, không phải từng ngôi sao, và họ không cùng vẽ.
+- Modern astronomers have corrected the mistakes that they found in an early Chinese map of the stars. || Họ đo sai số, không sửa bản đồ.
+E Hai nét chính: gộp ba danh sách của ba nhà thiên văn và sai lệch chỉ vài độ.
+#COT M
+P Biologist Renata Kovar claims that honeyguide birds, which lead people to wild bees' nests and eat the wax that is left behind, respond to a particular call that honey hunters use and not simply to human noise.
+Q Which finding, if true, would most directly support Kovar's claim?
++ The birds led hunters to a nest three times as often when the hunters made the call as when they spoke in ordinary voices.
+- The birds led hunters to a nest more often in dry months, when there are fewer flowers, than in rainy months. || So theo mùa, không so tiếng gọi với tiếng ồn thường.
+- The birds ate more of the wax when the hunters left it on the ground than when they hung it from a branch. || Nói về việc ăn sáp, không nói về phản ứng với tiếng gọi.
+- The birds led children to a nest as often as they led adults, whether or not the children were quiet. || Nếu ồn hay yên đều như nhau thì tiếng gọi không có vai trò gì.
+E Cần so tiếng gọi riêng với tiếng người bình thường: tiếng gọi hiệu quả gấp ba.
+#COT H
+P "The New Colossus" is an 1883 sonnet by Emma Lazarus about the Statue of Liberty. A student claims that Lazarus presents the statue as different from an ancient monument that celebrated power over others.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Not like the brazen giant of Greek fame, / With conquering limbs astride from land to land"
+- "Give me your tired, your poor, / Your huddled masses yearning to breathe free" || Lời chào đón người nhập cư; không có sự so sánh với tượng cổ.
+- "A mighty woman with a torch, whose flame / Is the imprisoned lightning" || Tả sức mạnh của tượng, không nhắc tượng cổ.
+- "Send these, the homeless, tempest-tost to me, / I lift my lamp beside the golden door!" || Nói về lòng đón tiếp, không đối chiếu với tượng nào.
+E "Not like" là đối chiếu; "conquering limbs" là quyền lực đối với kẻ khác của tượng khổng lồ Hy Lạp.
+#COQ M
+T Seeds That Sprouted After Storage (percent)
+R Years in storage|Kept at 20°C|Kept at 5°C|Kept at −18°C
+R 1|88|94|95
+R 5|31|82|93
+R 10|4|60|92
+P A seed bank tested wheat seeds that it had kept at three temperatures. A visitor asked whether the expense of the freezers was justified, since after one year nearly as many seeds sprouted from the refrigerator as from the freezer. The director replied that the freezers were meant for longer periods, and that over such periods the difference was considerable: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ after ten years, 92% of the frozen seeds sprouted, compared with 60% of those kept at 5°C.
+- after ten years, 60% of the seeds kept at 5°C sprouted, compared with 4% of those kept at 20°C. || So tủ lạnh với nhiệt độ phòng, không nói tới tủ đông.
+- after five years, 93% of the frozen seeds sprouted, compared with 95% after one year. || Chỉ có tủ đông, không thấy chênh lệch với tủ lạnh.
+- after one year, 95% of the frozen seeds sprouted, compared with 94% of those kept at 5°C. || Đây là điều khách đã nói; giám đốc nói về thời gian dài.
+E Cần so tủ đông với tủ lạnh ở thời gian dài: 92 so với 60 sau mười năm.
+#INF M
+P On the wall of an Egyptian tomb, painters left a grid of thin red lines beneath the figures. Everywhere in the tomb, a standing man is eighteen squares high, whether he is painted the size of a hand or larger than life. In one corner the painting was never finished, and there the figures are only outlined over the grid. The grid was most likely used ______
+Q Which choice most logically completes the text?
++ to keep the proportions of the figures the same at any size.
+- to show visitors how many figures were painted in the tomb. || Ô kẻ nằm dưới hình, và số ô đo chiều cao từng hình.
+- to decorate the parts of the wall that had no figures on them. || Lưới nằm "beneath the figures".
+- to record how much of the painting had been finished each day. || Không có chi tiết nào về từng ngày làm việc.
+E Cỡ nào cũng đúng mười tám ô: lưới giữ tỉ lệ không đổi.
+#INF H
+P Ecologist Matilde Ferro wondered why the frogs of one valley call at a higher pitch than frogs of the same species elsewhere. The valley has a loud stream, and low sounds are easily lost in its noise. But a high pitch might also be due to the frogs' size, since small frogs have high voices. Ferro measured frogs from the valley and found them no smaller than the others. When a dam upstream later silenced the water for a season, the valley's frogs called at the usual pitch. The frogs' high calls are therefore best explained ______
+Q Which choice most logically completes the text?
++ as a way of being heard above the noise of the stream.
+- as a consequence of their being smaller than other frogs. || Ferro đo và thấy chúng không nhỏ hơn.
+- as a sign that they belong to a species of their own. || Đề bài nói cùng loài.
+- as a response to the building of the dam upstream. || Khi có đập, tiếng kêu lại trở về bình thường.
+E Loại được cỡ người; khi suối im thì giọng hạ xuống: nguyên nhân là tiếng suối.
+#BOU M
+P The Swiss village of Gruyères has given its name to a cheese that people have made there for nine hundred ______ wheels of it, each weighing about thirty-five kilograms, are turned and rubbed with salt water for months before they are sold.
++ years. The
+- years, the || Hai mệnh đề độc lập chỉ nối bằng phẩy: lỗi comma splice.
+- years the || Thiếu dấu giữa hai câu.
+- years and, the || Dấu phẩy sau "and" đặt sai chỗ.
+E "people have made there for nine hundred years" kết thúc một câu; "The wheels... are turned" là câu mới.
+#BOU M
+P Naturalist Jeanne Baret sailed around the world in the 1760s disguised as a ______ French navy did not allow women on its ships, and she was hired as the assistant of the expedition's botanist.
++ man: the
+- man, the || Lỗi comma splice.
+- man the || Thiếu dấu giữa hai mệnh đề.
+- man: because the || "because..." thành mệnh đề phụ, và "and she was hired" bị gắn vào lý do; dấu hai chấm không đứng trước "because" như vậy.
+E Vế sau giải thích vì sao bà phải cải trang: hai chấm nối hai mệnh đề độc lập.
+#BOU M
+P The bark of the cork oak can be stripped from the living tree without harming it. The tree must be at least twenty-five years old before it is first ______ then the bark is allowed to grow back for nine years before it is cut again.
++ stripped, and
+- stripped and || Hai mệnh đề độc lập nối bằng "and" cần dấu phẩy.
+- stripped, || Lỗi comma splice.
+- stripped and, || Dấu phẩy phải đứng trước "and".
+E Hai mệnh đề độc lập ("The tree must be..." và "the bark is allowed...") nối bằng phẩy + and.
+#BOU H
+P Of the seven people who reached the summit that day, only one, the Nepalese climber Pasang ______ had been there before. She knew where the snow was likely to give way, and the others followed exactly in her steps.
++ Dolma,
+- Dolma || Phần chèn "the Nepalese climber Pasang Dolma" đã mở bằng phẩy thì phải đóng bằng phẩy.
+- Dolma— || Mở bằng phẩy mà đóng bằng gạch ngang là sai cặp.
+- Dolma; || Chấm phẩy cắt chủ ngữ "only one" khỏi động từ "had been".
+E Phần chèn nằm giữa chủ ngữ "only one" và "had been": hai dấu phẩy.
+#FSS M
+P The honey in a jar is a record of the flowers that bees have visited. Each spoonful contains thousands of grains of pollen, and a specialist who examines them under a microscope ______ often able to name the valley from which the honey came.
++ is
+- are || Chủ ngữ là "a specialist", số ít; "them" và "grains" chỉ đứng gần.
+- being || Không phải động từ chính.
+- have been || Số nhiều, không hợp với "a specialist".
+E Bỏ mệnh đề "who examines them under a microscope": "a specialist is often able".
+#FSS M
+P In 1912, the geologist Alfred Wegener proposed that the continents had once been joined. Most of his colleagues laughed at him. By the time new maps of the ocean floor proved him right in the 1960s, Wegener ______ for more than thirty years.
++ had been dead
+- has been dead || Hiện tại hoàn thành không hợp với mốc quá khứ "By the time... proved".
+- is dead || Hiện tại không đi với "for more than thirty years".
+- would be dead || Giả định hoặc tương lai trong quá khứ; ở đây là việc đã xảy ra trước 1960s.
+E Việc xảy ra trước một mốc trong quá khứ và kéo dài tới mốc đó: quá khứ hoàn thành.
+#FSS H
+P Woven from the grass of the high Andes and renewed every June, ______ The people of four villages twist the grass into cords, the cords into ropes, and the ropes into cables as thick as a man's leg, and the old bridge is cut loose and left to the river.
++ the bridge of Q'eswachaka is the last of its kind.
+- the people of four villages rebuild the bridge of Q'eswachaka. || Cụm mở đầu tả cây cầu; dân làng không được dệt bằng cỏ.
+- June is the month in which the bridge of Q'eswachaka is rebuilt. || Tháng Sáu không được dệt bằng cỏ.
+- there is a bridge at Q'eswachaka that is the last of its kind. || "there" không phải thứ được dệt; cụm mở đầu phải đứng sát danh từ nó tả.
+E Vật "woven from the grass" là cây cầu, nên chủ ngữ phải là "the bridge".
+#TRA M
+P Vinegar and baking soda foam when they are mixed, and many people believe that the foam cleans better than either one alone. Chemists disagree. The two substances cancel each other, and what remains is little more than salty water. ______ a person who wants to clean a sink will do better to use one of them at a time.
++ Therefore,
+- Nevertheless, || Không có sự trái ngược: lời khuyên là hệ quả của điều vừa nói.
+- For example, || Câu sau là kết luận, không phải ví dụ.
+- Meanwhile, || Không có hai việc xảy ra cùng lúc.
+E Hai chất triệt tiêu nhau, nên dùng từng thứ: quan hệ hệ quả.
+#TRA M
+P At first glance, a coconut crab seems too heavy to climb. It can weigh four kilograms, and its legs may stretch a meter from tip to tip. ______ it goes up palm trees with ease, and it can open a coconut with its claws when it comes down.
++ Yet
+- Because || Biến câu thành mệnh đề phụ, không có mệnh đề chính.
+- Similarly, || Không có hai điều giống nhau.
+- Thus, || Leo dễ không phải hệ quả của việc nặng.
+E Vẻ ngoài quá nặng, nhưng leo dễ dàng: tương phản, Yet.
+#TRA H
+P A study of sleep asked volunteers to go to bed whenever they wished for three weeks in rooms without clocks or windows. Most of them went to bed a little later each night. It might be supposed that they were enjoying their freedom. ______ the volunteers did not know that their hours were changing, and many were astonished to learn at the end how many days had passed.
++ In fact,
+- For instance, || Câu sau không phải ví dụ cho việc hưởng tự do.
+- As a result, || Không biết giờ thay đổi không phải hậu quả của việc hưởng tự do.
+- Likewise, || Câu sau bác bỏ giả định, không giống nó.
+E "It might be supposed..." nêu một cách hiểu; câu sau đính chính: In fact.
+#SYN M
+N The secretary bird is a bird of prey that lives in the grasslands of Africa.
+N Most birds of prey catch their food from the air.
+N The secretary bird hunts on foot and may walk thirty kilometers a day.
+N It kills snakes by stamping on them with its long legs.
+N Its name may come from the feathers behind its head, which look like pens.
+Q The student wants to emphasize a difference between the secretary bird and most other birds of prey. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Whereas most birds of prey catch their food from the air, the secretary bird hunts on foot.
+- The secretary bird, a bird of prey, lives in the grasslands of Africa, where it kills snakes by stamping on them with its long legs. || Tả cách săn nhưng không nói các loài khác làm thế nào.
+- The feathers behind the head of the secretary bird look like pens, and its name may have come from them. || Nói về tên gọi.
+- Like most birds of prey, the secretary bird catches its food in the grasslands, where it may walk thirty kilometers a day. || "Like" nêu điểm giống, và ghi chú không nói các loài khác sống ở đồng cỏ.
+E "difference" cần cả hai phía: đa số săn từ trên không, loài này đi bộ.
+#SYN H
+N Architect Wang Shu designed the Ningbo History Museum, which opened in 2008.
+N About thirty villages had been demolished in the area to make room for new buildings.
+N The museum's walls contain more than a million bricks and tiles from the demolished villages.
+N Local builders laid the bricks by a traditional method called wapan.
+N Wang won the Pritzker Prize in 2012.
+Q The student wants to explain how the museum building itself preserves the history of its area. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The walls of the Ningbo History Museum are made in part of old bricks and tiles from villages demolished nearby, which local builders laid by a traditional method.
+- Wang Shu, who won the Pritzker Prize in 2012, designed the Ningbo History Museum, which opened in 2008 in an area where new buildings were being constructed. || Nêu lý lịch và năm mở cửa, không nói tòa nhà giữ gì của quá khứ.
+- About thirty villages were demolished to make room for new buildings in the area where the Ningbo History Museum, designed by Wang Shu, now stands. || Chỉ nói cái đã mất, không nói cái được giữ.
+- The Ningbo History Museum, which opened in 2008, allows visitors to learn about the villages that once stood in the area. || Ghi chú không nói về trưng bày; câu hỏi là về chính tòa nhà.
+E "building itself": vật liệu (gạch ngói cũ) và kỹ thuật (wapan) đều là quá khứ của vùng.

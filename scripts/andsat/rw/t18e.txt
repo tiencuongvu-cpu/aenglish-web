@@ -1,0 +1,217 @@
+#WIC M
+P A scarecrow works for a week or two. Then the birds learn that it never moves, and they begin to sit on its arms. Farmers in one valley have found a cheap answer: every few days, they carry their scarecrows to another field and change their coats. The birds never have time to grow ______ to them, and the seeds are left alone.
++ accustomed
+- opposed || Chống lại: chim không chống; chúng quen rồi thì hết sợ.
+- similar || Giống: chim không giống bù nhìn.
+- helpful || Có ích: chim ăn hạt, không giúp ai.
+E "learn that it never moves" rồi đậu lên tay nó: chim quen với bù nhìn. Đổi chỗ thì chưa kịp quen, accustomed.
+#WIC M
+P The accordion player had promised himself that he would stop at midnight. At two in the morning he was still playing, because the guests at the wedding would not hear of his leaving. They brought him soup, they brought him a better chair, and when he said that his fingers hurt, they sang without him until he had ______ enough to go on.
++ rested
+- learned || Học: anh đang biểu diễn, không có gì để học.
+- practiced || Tập: anh đang biểu diễn, không tập.
+- earned || Kiếm tiền: không có chi tiết nào về tiền.
+E Tay đau, khách hát thay một lúc: anh nghỉ đủ rồi chơi tiếp, rested.
+#WIC M
+P When the painter Henri Matisse became too ill to stand at an easel, his friends supposed that his career was over. He asked instead for scissors and sheets of colored paper. From his bed he cut out leaves, birds, and dancers, and assistants pinned them to the wall where he pointed. His illness did not end his work but ______ it, and many people now like the paper pictures best of all.
++ transformed
+- delayed || Làm chậm: ông không hoãn lại mà làm theo cách mới.
+- described || Miêu tả: bệnh không miêu tả tác phẩm.
+- weakened || Làm yếu: trái với việc nhiều người thích nhất các tranh giấy.
+E Từ vẽ chuyển sang cắt giấy: cách làm đổi hẳn, transformed.
+#WIC M
+P The engineer had warned for years that the bridge would not last. No one listened to him. When a crack appeared in the largest beam, the town closed the bridge within an hour, and people stopped him in the street to say that he had been right all along. He took no pleasure in being ______. He said only that he hoped they would listen to the next engineer sooner.
++ vindicated
+- ignored || Bị phớt lờ: đó là chuyện trước kia; lúc này mọi người công nhận ông đúng.
+- consulted || Được hỏi ý kiến: họ chỉ nói rằng ông đã đúng, không hỏi ý ông.
+- mistaken || Nhầm: trái với "he had been right all along".
+E Mọi người nói ông đã đúng từ đầu: được chứng minh là đúng, vindicated.
+#WIC H
+P The two sisters agreed that the house should be sold, and that was the last thing they agreed about. The older wanted to wait for a better price. The younger wanted to be done with it. Their lawyer, who had expected a short meeting, found himself listening to complaints that went back to their childhood. The house, he saw, was only the ______ of the quarrel; its cause was thirty years old.
++ occasion
+- solution || Lời giải: bán nhà không giải quyết được gì.
+- victim || Nạn nhân: câu đối lập với "cause", cần từ chỉ dịp làm nó nổ ra.
+- witness || Nhân chứng: không ai coi ngôi nhà là người chứng kiến ở đây.
+E Đối lập với "its cause": ngôi nhà chỉ là dịp để cãi nhau, không phải nguyên nhân thật: occasion.
+#TSP M
+P The following text is from Margery Williams's 1922 book The Velveteen Rabbit. There was once a velveteen rabbit, and in the beginning he was really splendid. He was fat and bunchy, as a rabbit should be; his coat was spotted brown and white, he had real thread whiskers, and his ears were lined with pink sateen.
+Q Which choice best states the main purpose of the text?
++ To describe how fine a toy looked when it was new
+- To explain how a toy was made and by whom || Không có người làm và cách làm.
+- To suggest that a toy was already old and worn || "in the beginning he was really splendid": lúc đầu nó đẹp.
+- To compare a toy with several others that a child owned || Chỉ có một con thỏ.
+E "in the beginning he was really splendid" rồi danh sách các chi tiết đẹp.
+#TSP M
+P A Japanese Noh actor may spend an hour choosing the mask that he will wear. The mask is carved from a single piece of wood, and its face does not move. **Yet audiences often say that they saw it smile and weep.** When the actor tips his head upward, light falls on the carved cheeks, and the mouth seems to turn up. When he looks down, shadows gather under the brow, and the same face grows sad.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It presents a surprising effect that the rest of the text explains.
+- It gives the reason for which an actor takes so long to choose a mask. || Đoạn không nêu lý do việc chọn mất một giờ.
+- It describes a mistake that actors make when they first wear a mask. || Không có lỗi nào của diễn viên.
+- It shows that some masks are carved so that parts of them can move. || "its face does not move".
+E Mặt gỗ không cử động mà khán giả thấy cười, khóc: lạ. Hai câu sau giải thích bằng ánh sáng và bóng.
+#CTC M
+P1 A town that wants quieter streets should lower the speed limit. The noise of a car comes mostly from its tires, and tires are quieter at low speeds.
+P2 When the town of Elmbridge lowered its speed limit from fifty kilometers an hour to thirty, the noise on its main street hardly changed. The cars were already moving slowly there because of the traffic. What people heard at their windows was not tires at all but trucks that stopped with their engines running to unload at the shops.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1?
++ By pointing out that some streets are noisy for reasons that a lower speed limit does not affect
+- By pointing out that most drivers in Elmbridge paid no attention to the new speed limit || Xe vốn đã chạy chậm vì đông.
+- By arguing that tires make as much noise at thirty kilometers an hour as they do at fifty || Text 2 không nói gì về tiếng lốp ở hai tốc độ.
+- By arguing that a speed limit of thirty kilometers an hour is still too high for a main street || Không có đề nghị hạ thêm.
+E Ở Elmbridge, tiếng ồn đến từ xe tải nổ máy khi dỡ hàng, không phải từ lốp xe chạy nhanh.
+#CID M
+P The following text is from Mark Twain's 1876 novel The Adventures of Tom Sawyer. Tom has been told to paint a fence on a Saturday. Tom appeared on the sidewalk with a bucket of whitewash and a long-handled brush. He surveyed the fence, and all gladness left him and a deep melancholy settled down upon his spirit. Thirty yards of board fence nine feet high.
+Q Based on the text, what makes Tom unhappy?
++ The size of the job that he has been given
+- The poor condition of the brush that he must use || Chổi chỉ được tả là cán dài.
+- The fact that no one has told him how to paint || Không có chi tiết này.
+- The thought that he has painted the wrong fence before || Không có chi tiết này.
+E Nhìn hàng rào xong mới buồn, và câu cuối cho biết nó dài ba mươi thước, cao chín bộ.
+#CID M
+P Some plants cannot grow until there has been a fire. The cones of certain pines are sealed with a hard resin, and the seeds inside may wait for decades. When a fire passes, the resin melts and the seeds fall. They land on ground that the flames have cleared, where there is plenty of light and no other trees to compete with. For many years, foresters put out every fire that they could. In some places they succeeded so well that the old pines had no young ones beneath them.
+Q Which choice best states the main idea of the text?
++ Some pines depend on fire to reproduce, so putting out every fire can prevent new ones from growing.
+- Some pines are protected from fire by a hard resin that keeps their trunks from burning. || Nhựa bịt quả thông, không bảo vệ thân cây.
+- Foresters have learned to set small fires in order to help the seeds of some pines to fall. || Đoạn nói họ dập lửa, không nói họ đốt.
+- The seeds of some pines are killed by fire unless they have waited in their cones for decades. || Hạt cần lửa để rơi ra.
+E Hai vế: lửa mở quả thông; dập hết lửa thì không có cây non.
+#COT M
+P Animal scientist Nuria Vidal claims that hens lay more eggs when they hear music because it covers sudden noises that would frighten them, and not because they enjoy it.
+Q Which finding, if true, would most directly support Vidal's claim?
++ Hens that heard the steady sound of a fan laid as many eggs as hens that heard music.
+- Hens that heard music laid eggs that were larger than those of hens that heard nothing. || Nói về cỡ trứng, không phân biệt hai lý do.
+- Hens that heard music in the morning laid as many eggs as hens that heard it at night. || Giờ nào cũng như nhau, không nói lý do.
+- Hens that heard slow music laid more eggs than hens that heard fast music at the same volume. || Nếu loại nhạc có vai trò thì có vẻ gà phản ứng với chính bản nhạc, làm yếu ý của cô.
+E Tiếng quạt không phải nhạc nhưng cũng che tiếng động; kết quả như nhau thì cái có ích là việc che tiếng ồn.
+#COT H
+P "A Psalm of Life" is an 1838 poem by Henry Wadsworth Longfellow. A student claims that the speaker finds encouragement in the example of remarkable people from the past.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Lives of great men all remind us / We can make our lives sublime"
+- "Tell me not, in mournful numbers, / Life is but an empty dream!" || Bác một ý bi quan; không nhắc tới người nào trong quá khứ.
+- "Art is long, and Time is fleeting, / And our hearts, though stout and brave" || Nói về thời gian ngắn ngủi.
+- "Let us, then, be up and doing, / With a heart for any fate" || Lời thúc giục, nhưng không lấy tấm gương của ai.
+E "Lives of great men" (tấm gương) và "remind us we can make our lives sublime" (sự khích lệ).
+#COQ M
+T Birds Counted on an Island
+G line
+R Year|Puffins|Gulls
+R 2000|900|300
+R 2005|600|500
+R 2010|350|700
+R 2015|800|200
+P Rangers on an island believed that gulls were driving the puffins away by eating their eggs. In 2011, they began to remove the gulls' nests each spring. They told a reporter that the results had been good: between 2010 and 2015, ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ the number of gulls fell from 700 to 200, and the number of puffins rose from 350 to 800.
+- the number of puffins fell from 900 to 350, and the number of gulls rose from 300 to 700. || Đó là từ 2000 tới 2010, trước khi dọn tổ.
+- the number of gulls fell from 800 to 350, and the number of puffins rose from 200 to 700. || Đọc lẫn hai đường.
+- the number of puffins rose from 350 to 800, although the number of gulls remained the same. || Mòng biển giảm từ 700 xuống 200.
+E Lời kiểm lâm cần cả hai: mòng biển giảm và puffin tăng, đúng khoảng 2010–2015.
+#INF M
+P In an old monastery, the third step of the staircase to the library is higher than the others by the width of two fingers. Visitors nearly always stumble on it. The monks, who walk on the stairs every day, never do. For a long time, historians took the high step for a builder's error. But the same high third step is found in several castles of the period, always on a staircase that leads to something valuable. The step may have been made ______
+Q Which choice most logically completes the text?
++ to reveal the presence of anyone who did not know the building.
+- to help older monks to climb the stairs to the library. || Bậc cao hơn làm khó, không giúp người già.
+- by builders who had never made a staircase before. || Có ở nhiều lâu đài, luôn cùng một chỗ: không phải lỗi.
+- because the monks had asked for a larger library. || Không liên quan.
+E Người lạ vấp, người nhà không; luôn dẫn tới thứ quý giá: bậc thang để phát hiện kẻ lạ.
+#INF H
+P A company noticed that workers whose desks were near a window took fewer days off for illness. It planned to move everyone closer to the light. Before it did so, someone asked how the desks had been given out. Desks near the windows, it turned out, were given as a reward to those who had worked there longest, and people who were often ill had usually left the company within a few years. The windows, then, may ______
+Q Which choice most logically completes the text?
++ have had nothing to do with the workers' good health.
+- have been the reason that some workers stayed for so long. || Người ta được ngồi cửa sổ VÌ đã ở lâu, không phải ngược lại.
+- have made some workers ill after they had sat near them for years. || Người ngồi gần cửa sổ nghỉ ốm ít hơn.
+- be more useful to new workers than to those with experience. || Đoạn không có dữ liệu nào về người mới ngồi gần cửa sổ.
+E Ai ngồi gần cửa sổ là người đã làm lâu, mà người hay ốm thì đã nghỉ việc từ trước: sức khỏe tốt có thể không do cửa sổ.
+#BOU M
+P Anteaters have no teeth. An anteater opens a nest with its claws, puts its long tongue inside, and eats for about a ______ it moves on before the ants can gather to sting it, and it leaves enough of them alive to rebuild the nest.
++ minute; then
+- minute, then || "then" không phải liên từ: hai mệnh đề độc lập nối bằng phẩy là comma splice.
+- minute then || Thiếu dấu giữa hai mệnh đề độc lập.
+- minute and then, || Hai mệnh đề độc lập nối bằng "and" cần phẩy trước "and", và phẩy sau "then" thì thừa.
+E Hai mệnh đề độc lập; "then" là trạng từ nên cần chấm phẩy phía trước.
+#BOU M
+P A gamelan is an orchestra of gongs, drums, and other instruments from Indonesia. Its instruments are made and tuned ______ a gong that is taken from one gamelan and played with another will usually sound wrong.
++ together, so
+- together so, || Dấu phẩy phải đứng trước "so".
+- together: so || Hai chấm không đứng trước "so" nối hai mệnh đề độc lập.
+- together. So, that || "So, that a gong..." sai cấu trúc.
+E Hai mệnh đề độc lập, quan hệ kết quả: phẩy + so.
+#BOU M
+P The first message sent by telephone in 1876 was not a grand one. Alexander Graham Bell, who was working in one room, spoke to his ______ was waiting in another: "Mr. Watson, come here. I want to see you."
++ assistant, who
+- assistant who, || Dấu phẩy phải đứng trước "who", không đứng sau.
+- assistant; who || Sau chấm phẩy phải là mệnh đề độc lập; "who was waiting..." không phải.
+- assistant. Who || Tách thành câu cụt hoặc câu hỏi.
+E Mệnh đề quan hệ không xác định "who was waiting in another" nối vào danh từ bằng dấu phẩy.
+#BOU H
+P Baker Yusra Haddad says that there is only one secret to good flat bread, and that anyone can learn ______ oven must be so hot that the bread is ready before you have finished counting to sixty.
++ it: the
+- it, the || Lỗi comma splice.
+- it the || Thiếu dấu giữa hai mệnh đề.
+- it and, the || Dấu phẩy phải đứng trước "and", không đứng sau.
+E Vế sau nói bí quyết là gì: hai chấm sau mệnh đề đầy đủ.
+#FSS M
+P The smell of old books, which many readers love, comes from the slow breakdown of the paper. Some of the substances that the paper gives off ______ of vanilla, and others smell of almonds or cut grass.
++ smell
+- smells || Chủ ngữ là "Some of the substances", số nhiều.
+- smelling || Không phải động từ chính.
+- has smelled || Số ít, không hợp.
+E "Some of the substances... smell of vanilla, and others smell of almonds": song song và số nhiều.
+#FSS M
+P In 1893, a woman named Josephine Cochrane showed a machine for washing dishes at a fair in Chicago. She had grown tired of finding chips in her best plates. Restaurants bought the machine at once, but few families did, since most homes at that time ______ too little hot water to run it.
++ had
+- have || Hiện tại không khớp với "at that time".
+- has || Vừa sai thì vừa sai số: "homes" là số nhiều.
+- having || Không phải động từ chính.
+E "at that time" và "bought", "did": quá khứ, had.
+#FSS H
+P Trained for months to find people buried under snow, ______ On its first day of real work, it dug for three minutes in a place where the machines had shown nothing and uncovered a glove, then an arm, and then a man who asked what time it was.
++ the dog had never been used in an actual rescue.
+- its owner had never used the dog in an actual rescue. || Người được "Trained... to find people" ở đây là con chó, không phải chủ.
+- an actual rescue was something the dog had never seen. || Cuộc cứu hộ không được huấn luyện.
+- there had never been an actual rescue for the dog. || "there" không phải con vật được huấn luyện.
+E Cụm mở đầu tả con chó; câu sau "it dug" cũng nhắc tới nó. Chủ ngữ phải là "the dog".
+#TRA M
+P Computers at a bank once refused to let customers use a word as a password unless it contained numbers and signs. People made passwords that were hard to remember, and wrote them on paper beside their screens. ______ the rule made the accounts less safe than they had been before.
++ In this way,
+- Until then, || Không nói về thời gian trước đó.
+- In contrast, || Câu sau là kết quả của việc viết ra giấy, không trái với nó.
+- For example, || Câu sau là kết quả chung, không phải ví dụ.
+E Quy định khiến người ta chép mật khẩu ra giấy; bằng cách đó, nó làm tài khoản kém an toàn hơn.
+#TRA M
+P An abacus is a frame with beads that slide on wires. It looks like a toy, and it was replaced in most offices by electronic machines. ______ children in several Asian countries still learn to use it, and the best of them can add long numbers faster than a person can type them.
++ Even so,
+- Therefore, || Việc bị thay thế không dẫn tới việc trẻ em vẫn học.
+- Similarly, || Không có hai điều giống nhau.
+- In short, || Câu sau không tóm tắt.
+E Đã bị thay thế, thế mà trẻ em vẫn học: tương phản nhượng bộ, Even so.
+#TRA H
+P The mantis shrimp strikes its prey so fast that the water around its claw boils for an instant. The blow can break the glass of an aquarium. One might expect that such a force would shatter the claw as well. ______ the claw is built in layers that turn slightly, one above another, so that a crack in one cannot run straight into the next.
++ It does not, because
+- It often does, and || Lớp xếp xoay để ngăn nứt cho thấy càng không vỡ.
+- As one might expect, || Câu sau giải thích vì sao điều người ta chờ đợi KHÔNG xảy ra.
+- In the same instant, || Câu sau tả cấu tạo, không phải việc xảy ra cùng lúc.
+E Người ta chờ càng vỡ; câu sau nêu cấu tạo ngăn vết nứt: nó không vỡ, vì...
+#SYN M
+N Pearl divers called ama have worked on the coasts of Japan for about two thousand years.
+N Most ama are women.
+N They dive without air tanks and hold their breath for as long as two minutes.
+N Many continue to dive after the age of seventy.
+N In 1956, there were about 17,000 ama, and today there are fewer than 2,000.
+Q The student wants to emphasize how much the number of ama has fallen. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ There were about 17,000 ama in 1956, but today there are fewer than 2,000.
+- Ama, most of whom are women, have worked on the coasts of Japan for about two thousand years. || Nói về lịch sử lâu dài, không về số lượng giảm.
+- Today there are fewer than 2,000 ama, many of whom continue to dive after the age of seventy. || Chỉ có con số hiện nay, không thấy giảm từ bao nhiêu.
+- Ama, who dive without air tanks, were able in 1956 to hold their breath for as long as two minutes. || Không về số lượng, và gán sai thời điểm.
+E "how much... has fallen" cần hai con số: 17.000 và dưới 2.000.
+#SYN H
+N Designer Ravi Menon tested two signs that asked hotel guests to use their towels more than once.
+N The first sign said that reusing towels would help the environment.
+N The second sign said that most guests in the hotel reused their towels.
+N Among guests who saw the first sign, 35 percent reused their towels.
+N Among guests who saw the second sign, 44 percent reused their towels.
+Q The student wants to recommend a sign to a hotel and to support the recommendation with evidence. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A hotel should tell guests that most other guests reuse their towels, since 44 percent of those who saw this message did so, compared with 35 percent of those who read about the environment.
+- A hotel should tell guests that reusing towels will help the environment, since 35 percent of the guests who saw a sign with this message used their towels more than once. || Khuyên tấm biển kém hiệu quả hơn.
+- Ravi Menon tested two signs in a hotel, one of which said that reusing towels would help the environment and the other that most guests reused their towels. || Chỉ tả thí nghiệm, không khuyên.
+- A hotel that wants its guests to reuse their towels should put up a sign, since both of the signs that Ravi Menon tested asked guests to use their towels more than once. || Không chọn tấm biển nào.
+E Cần lời khuyên cụ thể (tấm biển thứ hai) và số liệu so sánh (44 so với 35).

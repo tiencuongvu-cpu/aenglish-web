@@ -1,0 +1,214 @@
+#WIC H
+P The museum's catalog calls the small bronze horse "a copy after a lost original," and for a century visitors walked past it. Last year a conservator found the maker's thumbprint inside the wax core, pressed there before the metal was poured. Copies of the period were cast from molds and have no such marks. The word "copy," which had seemed merely ______, now appears to have been wrong, and the horse has been moved to a room of its own.
++ unflattering
+- inaccurate || Nếu vốn đã thấy là sai thì "now appears to have been wrong" không còn là phát hiện mới.
+- complimentary || Khen ngợi: "copy" khiến người ta đi ngang qua, không phải lời khen.
+- archaic || Cổ lỗ: đoạn không nói từ này lỗi thời.
+E "merely X, now... wrong": trước đây chữ ấy chỉ là không hay ho (khách bỏ qua), nay hóa ra sai hẳn.
+#WIC H
+P Admirers of the architect like to say that he ignored his clients. The letters show otherwise. He wrote to them weekly, asked how many guests they expected and where the children did their lessons, and changed his drawings accordingly. What he would not do was let them choose the color of a door. His indifference to their wishes, so often admired, was in truth highly ______, and it began only where taste did.
++ selective
+- instinctive || Bản năng: đoạn cho thấy ranh giới rõ ràng, không nói tính tự phát.
+- calculated || Tính toán: không có mục đích giấu kín nào; điều được nói là phạm vi.
+- justified || Chính đáng: đoạn không phán xét ông đúng hay sai.
+E Ông nghe họ về mọi chuyện, trừ thẩm mỹ: sự thờ ơ có chọn lọc, selective.
+#WIC X
+P In the debate over the dam, each side accused the other of ignoring the evidence. The accusation was unjust. Both had read the same reports, and neither disputed a single figure in them. What divided them was how much a drowned valley ought to weigh against a lighted city, and no further report could have settled that. The dispute was never, at bottom, ______ one, and it was the pretense that it was that made it so bitter.
++ an empirical
+- an ethical || Đạo đức: đó chính là bản chất của cuộc tranh cãi (cân thung lũng với thành phố).
+- a sincere || Chân thành: không ai bị cho là giả dối về lập trường.
+- a consequential || Quan trọng: một con đập và một thung lũng bị ngập thì có hệ quả lớn.
+E Số liệu không ai cãi; cái họ bất đồng là giá trị. Vậy đây không phải tranh cãi về bằng chứng: not an empirical one.
+#WIC H
+P Biologists once classed the hoatzin, a bird of the Amazon whose chicks have claws on their wings, with the cuckoos, then with the pigeons, and then with the cranes. Each proposal rested on some feature that the bird shares with the group in question, and each was undone by the features that it does not. Genetic studies have so far done little better. The bird has proved ______ to every scheme by which other birds are arranged.
++ recalcitrant
+- indispensable || Không thể thiếu: ngược lại, nó không vừa sơ đồ nào.
+- analogous || Tương tự: con chim không giống một sơ đồ phân loại.
+- indifferent || Thờ ơ: nói về thái độ; "proved ... to every scheme" cần nghĩa cưỡng lại, không chịu khuôn phép.
+E Mọi cách xếp loại đều thất bại: con chim "không chịu nghe lời", recalcitrant to every scheme.
+#WIC H
+P The minister's memoir is candid about small faults. He admits to vanity, to impatience, to a habit of forgetting names. On the affair that ended his career he writes a single paragraph, which observes that the documents are available to anyone who cares to look. It is a curious sort of candor. By confessing so freely to what no one had charged him with, he makes his ______ on the main point look almost like modesty.
++ reticence
+- insistence || Khăng khăng: ông chỉ viết một đoạn ngắn và né đi.
+- remorse || Hối hận: ông không tỏ ra hối hận về vụ việc.
+- eloquence || Hùng hồn: một đoạn văn chỉ người ta đi đọc hồ sơ thì không hùng hồn.
+E Một đoạn duy nhất, không kể gì: sự kín tiếng, reticence, được lòng thật thà vặt che cho.
+#TSP H
+P The following text is from Robert Louis Stevenson's 1883 novel Treasure Island. Squire Trelawney, Dr. Livesey, and the rest of these gentlemen having asked me to write down the whole particulars about Treasure Island, from the beginning to the end, keeping nothing back but the bearings of the island, and that only because there is still treasure not yet lifted, I take up my pen.
+Q Which choice best states the main purpose of the text?
++ To explain how the narrator came to write his account and what he will leave out of it
+- To suggest that the narrator does not trust the gentlemen who have asked him to write || Không có dấu hiệu nghi ngờ; ông làm theo lời họ.
+- To describe the place where the narrator and the gentlemen found part of a treasure || Vị trí hòn đảo chính là điều ông giữ kín.
+- To persuade the reader that the narrator's account of a treasure is not an invention || Không có lập luận nào để chứng minh chuyện có thật.
+E "having asked me to write down" (vì sao viết) và "keeping nothing back but the bearings" (điều bỏ lại).
+#TSP H
+P It is often said that the invention of the elevator made tall buildings possible. Historian Cosima Vogt has examined the plans of offices built in Chicago before 1900. In the earliest of them, the elevators stopped at the seventh floor, though the buildings had ten. **The upper floors were let at low rents to artists and to small firms that could afford nothing better.** Only when an owner carried the elevator to the top did the order of rents turn over, and the highest rooms become the dearest. The elevator, Vogt concludes, did not so much make buildings tall as make height desirable.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It describes a situation whose later reversal supports the conclusion that Vogt draws.
+- It presents evidence that contradicts the conclusion that Vogt draws from the plans. || Giá thuê thấp ở tầng cao trước khi có thang chính là bằng chứng cho kết luận.
+- It explains why the owners of early offices did not carry their elevators to the top. || Đoạn không nêu lý do; câu này nói ai thuê các tầng trên.
+- It gives an example of the kind of tenant for whom tall buildings were first designed. || Họ thuê vì rẻ, không phải tòa nhà xây cho họ.
+E Trước: tầng cao rẻ nhất. Sau khi thang lên tới nóc: tầng cao đắt nhất. Sự đảo ngược ấy là bằng chứng "make height desirable".
+#CTC H
+P1 Economist Rufus Hallam argues that a tax on sugary drinks improves public health. In the city of Marlow, he notes, sales of such drinks fell by 30 percent in the year after a tax was introduced, and he concludes that the people of Marlow consumed far less sugar as a result.
+P2 A tax changes what people buy, but it may also change where they buy it. After Marlow introduced its tax, sales of sugary drinks in the towns just beyond its border rose by nearly the same number of bottles as sales in Marlow had fallen. Some drinks were no doubt given up. But a figure that stops at the city limits cannot tell us how many.
+Q Based on the texts, how would the author of Text 2 most likely characterize Hallam's conclusion?
++ As drawn from sales in an area too small to show how much sugar the people of Marlow consumed
+- As correct about Marlow but not about the towns just beyond its border || Text 2 nghi chính con số về người Marlow, vì họ mua ở nơi khác.
+- As based on a figure for sales in Marlow that later proved to be too high || Text 2 không nói con số 30% sai, chỉ nói nó dừng ở ranh giới thành phố.
+- As mistaken in supposing that a tax can affect the choices that people make || Text 2 mở đầu bằng việc công nhận thuế thay đổi cái người ta mua.
+E "a figure that stops at the city limits cannot tell us": dữ liệu quá hẹp để kết luận về lượng đường tiêu thụ.
+#CID H
+P The following text is from W. E. B. Du Bois's 1903 book The Souls of Black Folk. Between me and the other world there is ever an unasked question: unasked by some through feelings of delicacy; by others through the difficulty of rightly framing it. All, nevertheless, flutter round it. They approach me in a half-hesitant sort of way, eye me curiously or compassionately.
+Q Based on the text, what do the people whom Du Bois describes have in common?
++ They have a question in mind that they do not put to him, though their behavior reveals it.
+- They do not realize that the question in their minds may be painful to him. || "through feelings of delicacy": một số người có nhận ra.
+- They ask him a question that he has answered many times and no longer wishes to discuss. || Câu hỏi không bao giờ được hỏi ra.
+- They avoid him because they cannot find the right words in which to speak to him. || Họ lại gần ông: "They approach me".
+E "unasked" với mọi người vì hai lý do khác nhau, nhưng "All, nevertheless, flutter round it": cử chỉ làm lộ câu hỏi.
+#CID H
+P Visitors to the workshops where violins are made are often told that the great instruments of the eighteenth century owe their sound to a secret varnish. Chemists who analyzed the varnish found oil, resin, and a little iron, all of which any cabinetmaker of the time would have had on his shelf. The makers themselves never claimed a secret. The claim appears first in the advertisements of nineteenth-century dealers, who had old violins to sell and new ones to compete with. If the instruments are superior, the reason must be sought elsewhere. What the varnish explains is the price.
+Q Which choice best states the main idea of the text?
++ The belief that a secret varnish made old violins superior was promoted by dealers and has no support in the varnish itself.
+- The makers of the great violins hid the fact that their varnish was made from materials that any cabinetmaker would have had. || Người làm đàn không hề nói có bí mật.
+- The great violins of the eighteenth century are no better than the violins made in the nineteenth century that competed with them. || Đoạn để ngỏ: "If the instruments are superior, the reason must be sought elsewhere".
+- Chemists have shown that the price of an old violin depends on the amount of oil, resin, and iron that its varnish contains. || "What the varnish explains is the price" là nói mỉa về chuyện quảng cáo.
+E Hai ý: phân tích hóa học thấy vật liệu thường; chuyện bí mật do người buôn đàn tạo ra.
+#COT X
+P Economists have found that employees who eat lunch with their colleagues earn more, ten years later, than those who eat alone. Sociologist Ilse Brandvold rejects the usual inference that shared lunches build useful friendships. In her view, the lunches do nothing at all: outgoing people both seek company at lunch and do well in their careers.
+Q Which finding, if true, would most seriously weaken Brandvold's view?
++ At a firm that assigned employees to lunch groups at random, those who were assigned to eat with others earned more ten years later than those who were not.
+- At a firm where most employees ate with colleagues, outgoing employees were promoted more often than quiet ones were. || Phù hợp với bà: người cởi mở thành công hơn.
+- At a firm that closed its lunchroom, outgoing employees found other ways to spend time with their colleagues. || Phù hợp với bà: họ tìm bạn vì tính cách.
+- At a firm where employees chose whether to eat with others, those who did so described themselves as more outgoing than those who did not. || Ủng hộ vế đầu của bà.
+E Bà nói tính cách là nguyên nhân chung. Chia nhóm ngẫu nhiên loại bỏ yếu tố tính cách; nếu bữa trưa chung vẫn đi với lương cao thì nó có tác dụng.
+#COT H
+P "Ulysses" is an 1842 poem by Alfred, Lord Tennyson, spoken by a hero in his old age. A student claims that the speaker admits what age has taken from him while insisting that something of value remains.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Tho' much is taken, much abides; and tho' / We are not now that strength which in old days / Moved earth and heaven, that which we are, we are"
+- "How dull it is to pause, to make an end, / To rust unburnish'd, not to shine in use!" || Nói về sự chán chường khi ngừng hoạt động, không nói cái gì còn lại.
+- "I am a part of all that I have met; / Yet all experience is an arch wherethro' / Gleams that untravell'd world" || Nói về trải nghiệm và khao khát đi tiếp, không nhắc sức lực đã mất.
+- "Death closes all: but something ere the end, / Some work of noble note, may yet be done" || Còn việc để làm, nhưng không có lời thừa nhận tuổi già đã lấy đi gì.
+E Cả hai vế nằm trong một câu: "much is taken" và "much abides".
+#COQ H
+T Results of a Reading Program in Two Districts
+R District|Students tested|Percent who passed before|Percent who passed after
+R Ashby|4,000|50|55
+R Colne|200|40|70
+P A foundation had money to expand a reading program in only one of two districts. A reporter urged it to choose Colne, where the share of students who passed had risen by 30 points. An adviser to the foundation did not dispute the figures. But the foundation wished to know in which district the program had helped the larger number of students, she said, and on that question ______
+Q Which choice most effectively uses data from the table to complete the text?
++ Ashby comes first, since a rise of 5 points among 4,000 students is 200 students, whereas a rise of 30 points among 200 students is 60.
+- Colne comes first, since the share of students who passed there rose from 40 percent to 70 percent, whereas in Ashby it rose only from 50 to 55. || Đây là lập luận của phóng viên, theo tỉ lệ chứ không theo số học sinh.
+- Ashby comes first, since 50 percent of its students had passed before the program began, whereas in Colne only 40 percent had done so. || Điểm trước chương trình không cho biết chương trình giúp được bao nhiêu em.
+- the districts cannot be compared, since 4,000 students were tested in Ashby and only 200 were tested in Colne. || Có thể đổi phần trăm ra số học sinh để so.
+E Đổi ra số em: 5% của 4.000 = 200; 30% của 200 = 60. Câu hỏi là số học sinh, không phải điểm phần trăm.
+#INF H
+P The oldest surviving copies of the play all lack its third scene, and editors have long assumed that the scene was added by a later hand. One objection has been overlooked. In the second scene, a servant is sent to fetch a lamp; in the fourth, the lamp is on the table, and a character complains of how long it took to come. In the copies without the third scene, the servant leaves and the lamp appears in the same moment. The complaint makes sense only if ______
+Q Which choice most logically completes the text?
++ something once stood between the two scenes, whether or not it was the scene that we now have.
+- the third scene that we now have was written by the author of the rest of the play. || Đi quá: chỉ chứng minh từng có một khoảng giữa, không chứng minh chính cảnh này là bản gốc.
+- the servant of the second scene is not the character who brings in the lamp. || Ai mang đèn không giải thích được việc phải chờ lâu.
+- the oldest copies were made by someone who had never seen the play performed. || Không có chi tiết nào về người chép.
+E Lời than "chờ lâu" cần có thời gian trôi giữa cảnh hai và cảnh bốn. Bằng chứng chỉ đủ để nói từng có một cảnh ở đó.
+#INF X
+P A survey found that people who own many books live longer than people who own few, and a newspaper urged its readers to buy more. A statistician compared pairs of people with the same income and the same years of schooling, one of whom owned many books and the other few. The difference in length of life shrank by nine-tenths. What little remained vanished when she compared only people who said that they read every day. The original finding, then, gives the newspaper's readers ______
+Q Which choice most logically completes the text?
++ no reason to think that buying books, in itself, would lengthen their lives.
+- good reason to read every day, whether or not they own many books. || Thống kê so những người đều đọc hằng ngày với nhau; không so người đọc với người không đọc.
+- no reason to think that people who own many books live longer than others do. || Con số ấy vẫn đúng; cái sai là suy ra nguyên nhân.
+- some reason to think that people with little schooling gain the most from owning books. || Không có so sánh nào giữa các mức học vấn.
+E Khi giữ nguyên thu nhập, học vấn và thói quen đọc, sách không còn tác dụng: mua sách tự nó không làm sống lâu hơn.
+#BOU H
+P The first dictionary of the language contains no entry for the word "silence." Its compiler, a priest who had lived in the islands for thirty years, explains the omission in his ______ islanders, he says, have eleven words for it, and he could not decide which of them to put first.
++ preface: the
+- preface, the || Lỗi comma splice.
+- preface the || Thiếu dấu giữa hai mệnh đề độc lập.
+- preface: that the || "that the islanders, he says, have" sai cấu trúc; sau hai chấm ở đây là lời giải thích thành câu đầy đủ.
+E Vế sau chính là lời giải thích ("explains the omission"): hai chấm + mệnh đề độc lập.
+#BOU H
+P Critics who call the painter's late work careless have not looked at the drawings, of which there are more than ______ of them devoted to the angle of a single wrist, and all of them made for a picture that he is supposed to have finished in an afternoon.
++ ninety, forty
+- ninety; forty || Sau chấm phẩy phải là mệnh đề độc lập; "forty of them devoted to..." không có động từ chính.
+- ninety. Forty || "Forty of them devoted to..." đứng riêng là câu cụt.
+- ninety forty || Thiếu dấu trước cụm bổ sung, và hai con số dính vào nhau.
+E "forty of them devoted to..., and all of them made for..." là cụm tuyệt đối (không có "were"), nối bằng dấu phẩy.
+#BOU X
+P What the engineers had not foreseen—and what, according to the report, no one could have been expected to ______ that the birds would prefer the warm glass of the new terminal to the cliffs on which they had nested for a thousand years.
++ foresee—was
+- foresee, was || Phần chèn mở bằng gạch ngang thì phải đóng bằng gạch ngang.
+- foresee was || Thiếu gạch ngang đóng phần chèn.
+- foresee—it was || Thừa chủ ngữ: "What the engineers had not foreseen... was".
+E Bỏ phần chèn: "What the engineers had not foreseen was that...". Hai gạch ngang đi thành cặp.
+#BOU H
+P The composer left instructions that the symphony was to be destroyed. His sister, to whom the instructions were ______ put the manuscript in a hatbox, wrote "destroyed" on the lid, and left it to her niece.
++ addressed,
+- addressed || Mệnh đề "to whom..." mở bằng phẩy thì phải đóng bằng phẩy.
+- addressed; || Chấm phẩy cắt chủ ngữ "His sister" khỏi động từ "put".
+- addressed, she || Thừa chủ ngữ.
+E "His sister, [to whom the instructions were addressed,] put..., wrote..., and left...".
+#FSS H
+P The discovery that several of the letters attributed to the queen were composed by a secretary, together with the news that two others are forgeries of the last century, ______ scholars to ask how much of what is known of her opinions is known at all.
++ has led
+- have led || Chủ ngữ là "The discovery", số ít; "together with..." không làm thành số nhiều.
+- leading || Không phải động từ chính.
+- are leading || Số nhiều, không hợp với "The discovery".
+E Lược câu: "The discovery that..., together with the news..., has led scholars to ask".
+#FSS X
+P Had the captain's warning reached the harbor an hour earlier, as it would have done if the telegraph office had not been closed for the festival, the fleet ______ in port, and the storm of 1881 would be remembered, if at all, for the loss of a few roofs.
++ would have remained
+- had remained || Mệnh đề chính của câu điều kiện loại 3 cần "would have"; "had remained" thuộc mệnh đề "if".
+- remained || Quá khứ đơn nói đoàn tàu thật sự ở lại, trái với giả định.
+- will have remained || Tương lai hoàn thành không hợp với việc năm 1881.
+E "Had the warning reached..." = "If the warning had reached...": điều kiện không có thật trong quá khứ, mệnh đề chính dùng would have + V3.
+#FSS H
+P Unable to read the script and unwilling to admit it, ______ They sent the tablet back with a letter praising its beauty and regretting that pressure of work prevented them from saying more. Forty years later, a student found that it was a receipt for onions.
++ the professors to whom the tablet had been sent took refuge in compliments.
+- the tablet drew nothing but compliments from the professors to whom it had been sent. || Tấm bảng không phải thứ "unable to read".
+- compliments were the refuge of the professors to whom the tablet had been sent. || Lời khen không phải người không đọc được chữ.
+- it was in compliments that the professors to whom the tablet had been sent took refuge. || "it" không phải người; cụm mở đầu phải tả chủ ngữ đứng ngay sau.
+E Người "unable to read" và "unwilling to admit" là các giáo sư.
+#TRA H
+P The town's guidebook warns visitors that the cathedral is unfinished, as though this were a defect. Work on it stopped in 1520, and one tower is still without a top. ______ the storks that have nested on the flat tower for four centuries, and for whose sake most visitors now come, would have found no room on a finished one.
++ Then again,
+- Accordingly, || Câu sau không phải hệ quả mà là một cách nhìn ngược lại.
+- Similarly, || Không có hai việc giống nhau.
+- To begin with, || Không mở đầu một danh sách nào.
+E Sau khi nêu "khuyết điểm", câu sau đưa ra lý do để nghĩ khác: Then again.
+#TRA H
+P Fossil hunters used to discard the small, shapeless stones that lay beside the bones of plant-eating dinosaurs. The stones were smooth, and no river had run nearby to smooth them. Some modern birds, which have no teeth, swallow stones to grind their food. ______ the discarded stones may have been the most informative part of the find: they suggest how the animal managed to eat plants that it could not chew.
++ Seen in this light,
+- Despite this habit, || Thói quen nuốt đá của chim ủng hộ ý sau, không trái với nó.
+- In the meantime, || Không có quan hệ thời gian.
+- By comparison, || Câu sau rút ra ý nghĩa, không so hai thứ.
+E Thói quen của chim cho một cách nhìn mới về các viên đá: Seen in this light.
+#TRA X
+P The treaty was signed by both kings, sealed by both chancellors, and celebrated in both capitals. Historians have accordingly treated it as the end of the war. The soldiers' letters tell of skirmishes that went on for another eleven years. It would be wrong to say that the treaty was ignored: its clauses on trade were kept to the letter. ______ what it ended was not the fighting but the willingness of either side to call the fighting a war.
++ More precisely,
+- Even so, || Câu sau không trái với câu trước mà làm rõ hiệp ước đã chấm dứt điều gì.
+- As a consequence, || Không phải kết quả của việc giữ điều khoản thương mại.
+- In the same way, || Không có hai điều giống nhau được đặt cạnh nhau.
+E Tác giả bác một cách nói sai ("ignored") rồi nói lại cho đúng hơn: More precisely.
+#SYN H
+N Epidemiologist Ruta Kalnina studied falls among 900 people over the age of 70.
+N One group did exercises for strength, and one did tai chi, a slow exercise that trains balance.
+N A third group did no exercise.
+N Falls were reduced by 10 percent in the strength group and by 45 percent in the tai chi group.
+N The people in the strength group became stronger than those in the tai chi group.
+Q The student wants to use the study to argue that weakness is not the main reason that older people fall. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although the strength group became stronger than the tai chi group, its falls were reduced by only 10 percent, compared with 45 percent among those who trained their balance.
+- Kalnina found that falls among people over the age of 70 were reduced by 10 percent in one group and by 45 percent in another, while a third group did no exercise. || Không cho biết nhóm nào khỏe hơn, nên không nói được gì về sự yếu sức.
+- Exercises for strength made people over the age of 70 stronger, and falls in the group that did them were reduced by 10 percent. || Riêng vế này lại gợi ý khỏe hơn thì ngã ít hơn.
+- Tai chi, a slow exercise that trains balance, reduced falls by 45 percent among the 900 people over the age of 70 whom Kalnina studied. || Sai: chỉ nhóm tập tai chi, không phải cả 900 người; cũng không so với sức mạnh.
+E Lập luận cần nghịch lý: nhóm khỏe hơn lại giảm ngã ít hơn, nên yếu sức không phải lý do chính.
+#SYN X
+N Between 1760 and 1800, many English writers praised the "wild" landscapes of the Lake District.
+N Historian Colm Dempsey studied farm records from the same district and period.
+N The records describe hillsides cleared of trees by centuries of grazing sheep.
+N Many of the stone walls that the writers admired had been built within the previous fifty years.
+N The writers seldom mentioned farmers or sheep.
+Q The student wants to suggest that the writers' accounts concealed how far people had shaped the landscape. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Writers who praised the Lake District as "wild" seldom mentioned the farmers or sheep, though sheep had cleared its hillsides of trees and many of its stone walls were less than fifty years old.
+- Between 1760 and 1800, many English writers praised the landscapes of the Lake District, and Colm Dempsey has studied farm records from the same district and period. || Chỉ đặt hai loại tài liệu cạnh nhau, không nói chúng mâu thuẫn ở đâu.
+- Farm records studied by Colm Dempsey describe hillsides that had been cleared of trees by centuries of grazing sheep and stone walls that had been built within fifty years. || Có bàn tay con người nhưng không có việc nhà văn che đi; tường đá cũng không được ghi là lấy từ sổ nông trại.
+- Many English writers who visited the Lake District between 1760 and 1800 admired its stone walls, which had been built by the farmers whom they praised in their accounts. || Trái với ghi chú: họ hiếm khi nhắc tới nông dân.
+E Cần hai vế: lời kể bỏ sót (hiếm khi nhắc nông dân, cừu; gọi là "wild") và thực tế do con người tạo ra.

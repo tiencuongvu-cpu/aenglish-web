@@ -1,0 +1,102 @@
+@id prb-2
+@sk PRB
+@sec M
+@lv 1600
+@t Cực khó: bảng thiếu số và xác suất ngược
+@d Chọn đúng mẫu số, dựng lại bảng từ một xác suất và tách một nhóm từ tổng.
+
+## The denominator is a sentence
+N One of the students **who does not take the bus** is selected.
+M $\dfrac{\text{cái đề hỏi}}{\text{ai được phép chọn}}$
+V Xác suất có điều kiện mà sai thì gần như luôn sai ở mẫu số.
+E Find the words that tell you who can be selected. || Tìm những chữ cho biết ai được phép chọn.
+?sat 1 H
+T How students travel to school
+R | Walk | Bus | Car | Total
+R Grade 10 | 30 | 45 | 25 | 100
+R Grade 11 | 24 | 30 | 26 | 80
+R Total | 54 | 75 | 51 | 180
+Q The table shows how 180 students travel to school. One of the students who does not take the bus is selected at random. What is the probability that the selected student is in Grade 11?
+- $\dfrac{5}{18}$ || $50/180$: bạn chia cho toàn bộ học sinh, nhưng người đi xe buýt không được chọn.
+- $\dfrac{2}{5}$ || $30/75$: đây là xác suất trong nhóm có đi xe buýt.
++ $\dfrac{10}{21}$
+- $\dfrac{5}{8}$ || $50/80$: bạn chia cho số học sinh lớp 11, tức là đảo ngược điều kiện.
+X Không đi xe buýt: $54 + 51 = 105$ học sinh.
+X Trong đó lớp 11: $24 + 26 = 50$. Xác suất: $\dfrac{50}{105} = \dfrac{10}{21}$.
+K Gạch bỏ cột Bus trước khi tính.
+
+V Who does not take the bus, tức là bỏ hẳn cột xe buýt đi.
+M $54 + 51 = 105$
+> ch A B x
+E Now count Grade 11 inside that group. || Giờ đếm lớp 11 trong nhóm đó.
+M $24 + 26 = 50$
+> ch D x
+M $\dfrac{50}{105} = \dfrac{10}{21}$
+> ch C g
+V Đáp án D cũng có tử là năm mươi, nhưng mẫu là lớp mười một. Nó trả lời một câu hỏi khác.
+
+## Rebuild the table
+T Tình nguyện viên
+ | Driver | Not driver
+Morning | 12 | 20
+Evening | ? | ?
+V Dạng hai cho bảng thiếu số, rồi đưa một xác suất để bạn tự điền.
+E The probability gives you one missing total. || Xác suất cho bạn một tổng còn thiếu.
+?sat 2 X
+T Volunteers
+R | Driver | Not a driver
+R Morning | 12 | 20
+R Evening | x | y
+Q The table shows the shifts and roles of 80 volunteers, where $x$ and $y$ are unknown numbers of volunteers. If one of the drivers is selected at random, the probability that the driver works in the morning is $\dfrac{2}{5}$. What is the value of $y$?
+- $18$ || Đây là $x$, số tài xế buổi tối.
++ $30$
+- $48$ || Đây là tổng số người buổi tối, $x + y$.
+- $50$ || Đây là tổng số người không phải tài xế, $20 + y$.
+X Xác suất tính trên các tài xế: $\dfrac{12}{12 + x} = \dfrac{2}{5}$, nên $12 + x = 30$ và $x = 18$.
+X Tổng 80 người: $y = 80 - 12 - 20 - 18 = 30$.
+K Mẫu số là tổng cột Driver.
+
+M $\dfrac{12}{12 + x} = \dfrac{2}{5}$
+V Mười hai là hai phần năm của số tài xế. Vậy có ba mươi tài xế.
+M $12 + x = 30 \;\Rightarrow\; x = 18$
+> ch A x
+E Then use the total of eighty. || Rồi dùng tổng là 80.
+M $y = 80 - 12 - 20 - 18 = 30$
+> ch C D x
+> ch B g
+V Cả bốn con số này đều có mặt trong bài, nên phải nhớ mình đang tìm ô nào.
+
+## Work backward from the whole
+N **36%** tất cả viên gạch là xanh
+V Dạng cuối chỉ cho percent. Mình lại dùng mẹo một trăm viên gạch.
+?sat 3 X
+Q In a box of tiles, 40% of the tiles are square, and 30% of the square tiles are blue. If a tile is selected at random from the box, the probability that it is blue is 0.36. If a tile that is not square is selected at random, what is the probability that it is blue?
+- $0.06$ || Bạn lấy $0.36 - 0.30$. Hai số này tính trên hai tổng khác nhau.
+- $0.24$ || Đây là tỉ lệ gạch xanh không vuông trên cả hộp, chưa chia cho nhóm không vuông.
++ $0.40$
+- $0.67$ || Bạn lấy $0.24 \div 0.36$, tức là hỏi: trong gạch xanh, bao nhiêu phần không vuông.
+X Cho 100 viên: 40 vuông, trong đó $0.30 \times 40 = 12$ xanh. Tổng xanh: 36.
+X Xanh không vuông: $36 - 12 = 24$. Số viên không vuông: 60. Xác suất: $\dfrac{24}{60} = 0.40$.
+K Cho 100 viên rồi kẻ bảng.
+
+T 100 viên gạch
+ | Blue | Not blue | Total
+Square | 12 | 28 | 40
+Not square | 24 | 36 | 60
+V Bốn mươi viên vuông, ba mươi percent là xanh, tức là mười hai viên.
+> ch A x
+E Thirty-six blue tiles minus twelve leaves twenty-four. || 36 viên xanh trừ 12 còn 24.
+V Hai mươi bốn viên này nằm trong nhóm không vuông, mà nhóm đó có sáu mươi viên.
+M $\dfrac{24}{60} = 0.40$
+> ch B D x
+> ch C g
+R Percents of different groups cannot be subtracted. || Phần trăm của hai nhóm khác nhau thì không trừ cho nhau được.
+
+## Recap in English
+N **1.** Who can be selected? That is the denominator.
+E One. Ask who can be selected. That is the denominator. || Hỏi ai được chọn. Đó là mẫu số.
+N **2.** A probability can fill a table.
+E Two. Use the probability to fill in the table. || Dùng xác suất để điền bảng.
+N **3.** Only percents? Use 100.
+E Three. With only percents, use one hundred. || Chỉ có phần trăm thì cho bằng 100.
+V Kẻ cái bảng nhỏ ra giấy, mười lăm giây thôi, mà chắc ăn hơn nhẩm nhiều.

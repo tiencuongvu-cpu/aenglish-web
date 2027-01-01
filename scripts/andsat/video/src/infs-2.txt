@@ -1,0 +1,98 @@
+@id infs-2
+@sk INFS
+@sec M
+@lv 1600
+@t Cực khó: đọc đúng margin of error
+@d Hai cuộc khảo sát chồng lên nhau, ước lượng hai tầng và câu nói về từng người.
+
+## Two surveys that overlap
+N Poll 1: **30%** ± 4%
+N Poll 2: **33%** ± 3%
+V Lần đầu ba mươi percent, lần sau ba mươi ba percent. Vậy là tăng, đúng không?
+E Look at the ranges, not only at the numbers in the middle. || Nhìn cả khoảng, đừng chỉ nhìn con số ở giữa.
+M $26 \text{ – } 34 \qquad 30 \text{ – } 36$
+V Hai khoảng này chồng lên nhau. Con số thật của hai lần có thể bằng nhau.
+?sat 1 H
+Q In May, a survey of randomly selected voters in a city estimated that 48% supported a plan, with a margin of error of 5 percentage points. In June, a second survey of randomly selected voters in the city estimated that 52% supported it, with a margin of error of 2 percentage points. Which conclusion is best supported by the surveys?
+- Support for the plan definitely increased from May to June. || Hai khoảng 43–53 và 50–54 chồng nhau, nên chưa chắc đã tăng.
+- Exactly 52% of all voters in the city supported the plan in June. || Khảo sát chỉ cho con số ước lượng, không cho con số chính xác.
+- The June survey had a smaller margin of error because support for the plan was greater. || Sai số nhỏ thường đến từ mẫu lớn hơn, không phải vì tỉ lệ ủng hộ cao hơn.
++ It is plausible that support for the plan was the same in May and June.
+X Tháng 5: từ 43% đến 53%. Tháng 6: từ 50% đến 54%. Cả hai khoảng đều chứa các giá trị từ 50% đến 53%.
+X Vậy tỉ lệ thật của hai tháng có thể bằng nhau.
+K Hai khoảng chồng nhau thì chưa kết luận được là có thay đổi.
+
+G x=40..60 y=0..5 plain h=220 alt=Hai_khoảng_tin_cậy_chồng_lên_nhau
+ln !x k | 41,1 59,1
+ln !a b bold | 43,3.6 53,3.6
+pt !am b | 48,3.6 | May: 48% ± 5% | -52,-14
+ln !b r bold | 50,2.2 54,2.2
+pt !bm r | 52,2.2 | June: 52% ± 2% | -52,26
+tx !l1 k mid | 43,1 | 43 | 0,18
+tx !l2 k mid | 50,1 | 50 | 0,18
+tx !l3 k mid | 54,1 | 54 | 0,18
+
+M $48 \pm 5:\; 43 \text{ – } 53$
+M $52 \pm 2:\; 50 \text{ – } 54$
+> ch A B x
+V Gặp chữ definitely hay exactly trong khảo sát là nghi ngờ liền.
+E A larger sample usually gives a smaller margin of error. || Mẫu lớn hơn thường cho sai số nhỏ hơn.
+> ch C x
+> ch D g
+V Đáp án D nói rất nhẹ: plausible, tức là có khả năng. Với statistics, nói nhẹ thường là nói đúng.
+
+## Two steps of estimation
+N sample: **150** → diseased: **24** → oak: **9**
+V Dạng hai cho một dãy số, mỗi số là một phần của số trước.
+E Ask what the question is counting. || Hỏi xem đề đang đếm cái gì.
+?sat 2 H
+Q A forest contains 6,000 trees. In a random sample of 150 of these trees, 24 were diseased. Of the diseased trees in the sample, 9 were oaks. Based on the sample, which is the best estimate of the number of diseased oaks in the forest?
++ $360$
+- $600$ || Đây là số cây bệnh không phải sồi: $\dfrac{15}{150} \times 6000$.
+- $960$ || Đây là tất cả cây bệnh, không riêng cây sồi.
+- $2{,}250$ || Bạn lấy $\dfrac{9}{24} \times 6000$, tức là coi mọi cây trong rừng đều bị bệnh.
+X Trong mẫu, tỉ lệ cây vừa bệnh vừa là sồi: $\dfrac{9}{150}$.
+X Cả rừng: $\dfrac{9}{150} \times 6000 = 360$.
+K Tổng của rừng đi với tổng của mẫu, không đi với nhóm con.
+
+V Cả rừng sáu nghìn cây thì phải đi với cả mẫu, tức là một trăm năm mươi.
+M $\dfrac{9}{150} \times 6000 = 360$
+> ch D x
+E Nine out of one hundred fifty, not nine out of twenty-four. || 9 trên 150, không phải 9 trên 24.
+> ch B C x
+> ch A g
+V Con số hai mươi bốn đứng đó chỉ để bạn lấy nhầm mẫu số thôi.
+R Match the whole sample with the whole population. || Ghép toàn bộ mẫu với toàn bộ tổng thể.
+
+## The mean is not a person
+M $42 \pm 3$
+L **mean** của tất cả nhân viên → đúng
+L từng nhân viên → sai
+V Dạng cuối chỉ toàn câu chữ. Vậy margin of error nói về ai?
+E It is about the mean of the whole group, not about each person. || Nó nói về trung bình của cả nhóm, không nói về từng người.
+?sat 3 X
+Q Based on a random sample of the employees at a large company, the mean commute time of all employees at the company is estimated to be 42 minutes, with a margin of error of 3 minutes. Which is the most appropriate conclusion?
+- Every employee at the company has a commute time between 39 and 45 minutes. || Khoảng 39–45 nói về trung bình, không nói về từng người.
+- Most employees in the sample have a commute time between 39 and 45 minutes. || Có thể có người đi 10 phút, có người đi 80 phút. Ta không biết các giá trị riêng.
++ It is plausible that the mean commute time of all employees at the company is between 39 and 45 minutes.
+- The mean commute time of the employees in the sample is between 39 and 45 minutes, but its exact value is unknown. || Trung bình của mẫu thì đã biết: 42 phút.
+X Sai số nói về trung bình của tổng thể: $42 \pm 3$, tức là từ 39 đến 45 phút.
+K Tìm hai chữ: mean và all.
+
+> ch A x
+V Từng người thì có người đi mười phút, có người đi cả tiếng. Mình đâu có biết.
+> ch B x
+E The mean of the sample is already known. It is forty-two. || Trung bình của mẫu đã biết rồi, là 42.
+> ch D x
+> ch C g
+V Cái chưa biết là mean của tất cả nhân viên. Đáp án C nói đúng chỗ đó.
+C Đáp án đúng thường có đủ ba chữ: **plausible**, **mean** và **all**.
+
+## Recap in English
+N **1.** Overlap: maybe no change.
+E One. If the ranges overlap, there may be no change. || Khoảng chồng nhau thì có thể không có thay đổi.
+N **2.** Whole sample, whole population.
+E Two. Match the whole sample with the whole population. || Ghép cả mẫu với cả tổng thể.
+N **3.** The mean, not each person.
+E Three. The range is for the mean, not for each person. || Khoảng đó dành cho trung bình, không cho từng người.
+V Với survey, đáp án khiêm tốn nhất thường là đáp án đúng nhé.

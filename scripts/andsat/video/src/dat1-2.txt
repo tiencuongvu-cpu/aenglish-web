@@ -1,0 +1,96 @@
+@id dat1-2
+@sk DAT1
+@sec M
+@lv 1600
+@t Cực khó: trung bình gộp và dữ liệu giấu số
+@d Gộp hai nhóm không đều, so độ phân tán và tìm số lớn nhất có thể.
+
+## Two groups, one mean
+V Gộp hai nhóm lại thì mean chung có nằm chính giữa không? Chỉ khi hai nhóm bằng nhau thôi.
+E The bigger group pulls the mean toward itself. || Nhóm đông hơn kéo trung bình về phía mình.
+M $\text{total} = \text{mean} \times \text{count}$
+V Bài nào về mean cũng vậy, đổi sang total trước đã.
+?sat 1 H
+Q The mean score of 50 students on a test was 77. The 20 students in Class A had a mean score of 74. What was the mean score of the other 30 students?
+- $75.5$ || Đây là trung bình của 74 và 77, không phải điểm của nhóm còn lại.
+- $78$ || Bạn cộng thêm chênh lệch một cách áng chừng. Thử lại: $20(74) + 30(78) = 3820$, không phải $3850$.
++ $79$
+- $80$ || Bạn cho rằng 77 nằm chính giữa, nhưng hai nhóm không đông bằng nhau.
+X Tổng điểm cả 50 bạn: $50 \times 77 = 3850$. Tổng của lớp A: $20 \times 74 = 1480$.
+X 30 bạn còn lại: $\dfrac{3850 - 1480}{30} = \dfrac{2370}{30} = 79$.
+K Đổi trung bình thành tổng, trừ đi, rồi chia lại.
+
+M $50 \times 77 = 3850$
+M $20 \times 74 = 1480$
+E Subtract the totals, never the means. || Trừ tổng, đừng bao giờ trừ trung bình.
+M $\dfrac{3850 - 1480}{30} = 79$
+> ch A B x
+> ch C g
+V Đáp án D lấy bảy mươi bảy làm điểm chính giữa. Nhưng nhóm kia đông hơn, nên nó chỉ cần cao hơn hai điểm.
+> ch D x
+
+## Same mean, different spread
+V Standard deviation trên SAT không bao giờ phải tính. Chỉ cần nhìn.
+E Standard deviation asks how far the values are from the mean. || Độ lệch chuẩn hỏi các giá trị nằm cách trung bình bao xa.
+L dồn vào giữa → **nhỏ**
+L dồn ra hai đầu → **lớn**
+?sat 2 H
+T Number of days at each rating
+R Rating | Hotel A | Hotel B
+R 1 | 5 | 1
+R 2 | 2 | 3
+R 3 | 1 | 7
+R 4 | 2 | 3
+R 5 | 5 | 1
+Q The table shows the daily ratings that two hotels received over 15 days. Which statement correctly compares the two data sets?
+- The means are equal, and the standard deviations are equal. || Cùng khoảng giá trị từ 1 đến 5 không có nghĩa là phân tán giống nhau.
++ The means are equal, and the standard deviation for Hotel A is greater than that for Hotel B.
+- The means are equal, and the standard deviation for Hotel A is less than that for Hotel B. || Ngược lại: Hotel A dồn ra hai đầu 1 và 5.
+- The mean for Hotel A is greater than that for Hotel B, and the standard deviations are equal. || Cả hai bảng đều đối xứng quanh 3, nên trung bình bằng nhau.
+X Cả hai cột đều đối xứng quanh 3, nên trung bình cùng bằng 3.
+X Hotel A có 10 trong 15 ngày ở mức 1 hoặc 5, xa trung bình. Hotel B dồn vào mức 3. Vậy độ lệch chuẩn của A lớn hơn.
+K Tìm tâm trước, rồi xem dữ liệu dồn vào giữa hay ra hai đầu.
+
+V Cột nào cũng đối xứng quanh số ba, nên mean đều bằng ba.
+> ch D x
+E Hotel A lives at the ends. Hotel B lives in the middle. || Khách sạn A dồn ở hai đầu. Khách sạn B dồn ở giữa.
+V Khách sạn A có mười ngày là một sao hoặc năm sao. Ngày nào cũng nằm rất xa mức trung bình.
+> ch A C x
+> ch B g
+R The range can be equal when the standard deviation is not. || Khoảng biến thiên có thể bằng nhau dù độ lệch chuẩn khác nhau.
+
+## The greatest possible value
+N □ □ □ **8** □ □ □
+V Dạng cuối: đề không cho số nào, chỉ cho mean và median, rồi hỏi số lớn nhất có thể.
+E To make one value huge, make the others as small as you can. || Muốn một số thật lớn, hãy ép các số khác thật nhỏ.
+?sat 3 X
+Q A data set consists of 7 positive integers. The mean of the data set is 10, and the median is 8. What is the greatest possible value of an integer in the data set?
+- $37$ || Bạn ép các số phải khác nhau. Đề không nói như vậy, nên các số được lặp lại.
++ $43$
+- $57$ || Bạn cho hai số đứng sau trung vị bằng 1. Chúng không thể nhỏ hơn 8.
+- $64$ || Bạn cho cả sáu số còn lại bằng 1, quên mất trung vị là 8.
+X Tổng: $7 \times 10 = 70$. Xếp theo thứ tự, số thứ tư là 8.
+X Ba số đầu nhỏ nhất là $1, 1, 1$. Hai số ngay sau trung vị nhỏ nhất là $8, 8$.
+X Số lớn nhất: $70 - (1 + 1 + 1 + 8 + 8 + 8) = 43$.
+K Vẽ bảy ô trống, điền trung vị trước.
+
+M $1,\; 1,\; 1,\; \mathbf{8},\; \_,\; \_,\; ?$
+V Vẽ bảy ô, số tám nằm ở ô thứ tư. Ba ô đầu cho bằng một hết.
+> ch D x
+V Hai ô ngay sau số tám thì nhỏ nhất là bao nhiêu? Là tám, không được nhỏ hơn.
+> ch C x
+M $1, 1, 1, 8, 8, 8, ?$
+M $70 - 27 = 43$
+> ch A x
+> ch B g
+V Tổng là bảy mươi, trừ hai mươi bảy còn bốn mươi ba.
+C Đề không nói **distinct**, tức là khác nhau, thì các số **được phép lặp lại**.
+
+## Recap in English
+N **1.** Work with totals.
+E One. Work with totals, not means. || Làm với tổng, đừng làm với trung bình.
+N **2.** Middle or ends?
+E Two. Ask whether the data sits in the middle or at the ends. || Hỏi dữ liệu dồn ở giữa hay ở hai đầu.
+N **3.** Draw the empty boxes.
+E Three. Draw the empty boxes and place the median first. || Vẽ ô trống và điền trung vị trước.
+V Ba câu này hầu như không phải tính gì nhiều, chỉ cần nghĩ đúng chiều.

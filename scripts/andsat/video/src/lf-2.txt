@@ -1,0 +1,102 @@
+@id lf-2
+@sk LF
+@sec M
+@lv 1600
+@t Cực khó: hàm số bậc nhất không cho công thức
+@d Đọc hệ số góc từ ký hiệu, từ bảng có chữ k và từ một bảng giá.
+
+## Read the slope from the notation
+V Linear function cực khó không đưa công thức. Nó đưa một câu ký hiệu, và slope nằm trong đó.
+M $f(x + 2) - f(x) = 10$
+E When x goes up by two, f goes up by ten. || Khi x tăng 2 thì f tăng 10.
+? Hệ số góc của $f$ là bao nhiêu?
+- $10$ || Đó là thay đổi sau 2 bước, chưa phải 1 bước.
++ $5$ || Đúng: tăng 10 trong 2 bước, mỗi bước tăng 5.
+- $2$ || Đó là thay đổi của $x$.
+
+?sat 1 X
+Q For the linear function $f$, $f(x + 3) - f(x) = -12$ for all values of $x$, and $f(5) = 2$. What is the value of $f(-1)$?
+- $-22$ || Bạn đi đúng 24 đơn vị nhưng sai chiều. Lùi $x$ về bên trái thì $f$ tăng.
+- $14$ || Bạn chỉ lùi 3 đơn vị. Từ 5 về $-1$ là 6 đơn vị.
++ $26$
+- $74$ || Bạn lấy $-12$ làm hệ số góc, quên chia cho 3.
+X Hệ số góc: $-12/3 = -4$.
+X Từ $x = 5$ về $x = -1$ là lùi 6: $f(-1) = 2 + 4(6) = 26$.
+K Đổi câu ký hiệu thành hệ số góc, rồi đi từng bước.
+
+E Here x goes up by three, and f goes down by twelve. || Ở đây x tăng 3, còn f giảm 12.
+M $m = \dfrac{-12}{3} = -4$
+> ch D x
+V Từ năm lùi về âm một là sáu bước.
+E Going left, the values go up. || Đi sang trái thì giá trị tăng lên.
+M $f(-1) = 2 + 6 \cdot 4 = 26$
+> ch A B x
+> ch C g
+V Hai cộng hai mươi bốn là hai mươi sáu. Slope âm thì đi lùi là đi lên, nhớ hình dung cái dốc.
+
+## A table with a letter
+T Một hàm bậc nhất
+x | f(x)
+−2 | 4k
+1 | 15
+5 | k − 3
+V Dạng hai: bảng có chữ k. Hàm vẫn là linear, nên slope ở đoạn nào cũng như nhau.
+E Same slope everywhere. That is your equation. || Hệ số góc ở đâu cũng bằng nhau. Đó chính là phương trình của bạn.
+?sat 2 X
+Q The table gives three values of $x$ and their corresponding values of $f(x)$, where $k$ is a constant and $f$ is a linear function. What is the y-coordinate of the y-intercept of the graph of $y = f(x)$ in the xy-plane?
+T Linear function f
+R x | f(x)
+R −2 | 4k
+R 1 | 15
+R 5 | k − 3
+- $6$ || Đây là $k$, chưa phải giao điểm với trục $y$.
+- $12$ || Bạn đi sai chiều. Từ $x = 1$ lùi về $x = 0$ thì $f$ tăng 3.
++ $18$
+- $24$ || Đây là $f(-2)$.
+X Hệ số góc bằng nhau: $\dfrac{15 - 4k}{3} = \dfrac{(k - 3) - 15}{4}$.
+X $60 - 16k = 3k - 54$, nên $19k = 114$ và $k = 6$.
+X Hệ số góc: $\dfrac{15 - 24}{3} = -3$. Vậy $f(0) = 15 + 3 = 18$.
+K Hai đoạn, một hệ số góc.
+
+M $\dfrac{15 - 4k}{3} = \dfrac{k - 18}{4}$
+V Đoạn đầu x đi ba bước, đoạn sau x đi bốn bước. Đừng chia nhầm.
+M $60 - 16k = 3k - 54$
+M $k = 6$
+> ch A x
+V Có k rồi, slope là mười lăm trừ hai mươi bốn, chia ba, bằng âm ba.
+M $m = \dfrac{15 - 24}{3} = -3$
+E Now step back from one to zero. || Giờ lùi từ 1 về 0.
+> ch B D x
+> ch C g
+V Lùi một bước thì tăng ba, nên y-intercept là mười tám.
+
+## The number that means nothing
+N $C(n) = 0.35n + 5$, với $n \ge 20$
+V Dạng cuối là đọc mô hình. Nhiều bạn thấy số năm là nói ngay: đó là phí ban đầu.
+E Check the domain first. This model starts at twenty. || Xem miền xác định trước. Mô hình này bắt đầu từ 20.
+?sat 3 X
+Q A shop charges one fixed price for the first 20 posters in an order and the same amount for each additional poster. For $n \ge 20$, the function $C(n) = 0.35n + 5$ gives the total charge, in dollars, for an order of $n$ posters. What is the fixed price, in dollars, for the first 20 posters?
+- $0.35$ || Đây là giá của mỗi tấm thêm.
+- $5$ || Đây là $C(0)$, nhưng công thức chỉ đúng khi $n \ge 20$.
+- $7$ || Đây là $0.35 \times 20$, quên cộng 5.
++ $12$
+X Giá cố định cho 20 tấm đầu chính là $C(20) = 0.35(20) + 5 = 12$.
+K Giá cho 20 tấm thì thay $n = 20$, không phải $n = 0$.
+
+V Order hai mươi tấm thì trả đúng cái giá cố định, chưa có tấm nào thêm.
+M $C(20) = 0.35(20) + 5$
+> ch C x
+M $C(20) = 7 + 5 = 12$
+> ch A B x
+> ch D g
+V Còn số năm thì sao? Nó ứng với n bằng không, mà chỗ đó công thức không dùng được.
+R The constant has a meaning only if zero is in the domain. || Hằng số chỉ có nghĩa khi số 0 nằm trong miền xác định.
+
+## Recap in English
+N **1.** Change in f, over change in x.
+E One. Divide the change in f by the change in x. || Lấy thay đổi của f chia thay đổi của x.
+N **2.** Same slope in every part of a table.
+E Two. Every part of the table has the same slope. || Đoạn nào trong bảng cũng cùng hệ số góc.
+N **3.** Check the domain before you interpret.
+E Three. Check the domain before you interpret a number. || Xem miền xác định trước khi giải nghĩa con số.
+V Ba câu này không câu nào cho sẵn công thức để bấm máy, nên phải hiểu slope thật sự nhé.

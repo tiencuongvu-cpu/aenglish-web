@@ -1,0 +1,129 @@
+@id tri-2
+@sk TRI
+@sec M
+@lv 1600
+@t Cực khó: lượng giác toàn chữ
+@d Tỉ số theo k, tam giác đều giấu góc 60 độ và góc lớn hơn một vòng.
+
+## No numbers at all
+G x=-1.5..10 y=-1.5..7.5 plain h=300 alt=Tam_giác_vuông_tại_C
+poly !t k bold | 0,0 8,0 8,6
+ln !q k | 7.4,0 7.4,0.6 8,0.6
+tx !A k | 0,0 | A | -18,6
+tx !C k | 8,0 | C | 8,10
+tx !B k | 8,6 | B | 8,0
+tx h b | 4,3 | 1 | -14,-8
+tx o r | 8,3 | k | 8,5
+tx a g mid | 4,0 | √(1 − k²) | 0,20
+
+V Câu trigonometry cực khó có khi không cho con số nào, chỉ cho sin A bằng k.
+E Draw the triangle. Make the hypotenuse one. || Vẽ tam giác, cho cạnh huyền bằng 1.
+> show h
+> show o
+V Hypotenuse bằng một thì cạnh đối góc A chính là k.
+> show a
+V Cạnh còn lại lấy Pythagorean theorem là ra.
+?sat 1 X
+Q In triangle $ABC$, angle $C$ is a right angle and $\sin A = k$. Which expression is equal to $\tan B$?
+- $k$ || Đây là $\sin A$, cũng là $\cos B$.
+- $\sqrt{1 - k^2}$ || Đây là $\cos A$, cũng là $\sin B$.
+- $\dfrac{k}{\sqrt{1 - k^2}}$ || Đây là $\tan A$. Đề hỏi $\tan B$.
++ $\dfrac{\sqrt{1 - k^2}}{k}$
+X Cho $AB = 1$: $BC = k$, $AC = \sqrt{1 - k^2}$.
+X $\tan B = \dfrac{\text{đối } B}{\text{kề } B} = \dfrac{AC}{BC} = \dfrac{\sqrt{1 - k^2}}{k}$.
+K Đứng ở góc B mà nhìn: cạnh đối bây giờ là AC.
+
+G x=-1.5..10 y=-1.5..7.5 plain h=300 alt=Tam_giác_vuông_tại_C
+poly !t k bold | 0,0 8,0 8,6
+ln !q k | 7.4,0 7.4,0.6 8,0.6
+tx !A k | 0,0 | A | -18,6
+tx !C k | 8,0 | C | 8,10
+tx !B k | 8,6 | B | 8,0
+tx !h b | 4,3 | 1 | -14,-8
+tx !o r | 8,3 | k | 8,5
+tx !a g mid | 4,0 | √(1 − k²) | 0,20
+
+E Now stand at angle B. The opposite side has changed. || Giờ đứng ở góc B. Cạnh đối đã đổi.
+V Cạnh đối của B là A C, cạnh kề là B C.
+M $\tan B = \dfrac{AC}{BC}$
+> ch A B C x
+> ch D g
+V Đáp án C mới là tan A. Ai vẽ hình mà quên đổi góc là dính.
+R Change the angle, and the opposite side changes too. || Đổi góc thì cạnh đối cũng đổi.
+
+## The hidden sixty degrees
+G x=-7..7 y=-1.5..10.5 plain h=300 alt=Tam_giác_đều_có_đường_cao
+poly !t k bold | -5.196,0 5.196,0 0,9
+ln !h r bold | 0,0 0,9
+tx !n r | 0,4 | 9 | 8,0
+tx x b | 0,0 | x | 34,18
+tx y g | 2.6,4.5 | 2x | 10,0
+
+V Tam giác đều cắt đôi ra là thành tam giác ba mươi, sáu mươi, chín mươi.
+> show x
+> show y
+E The short side is x. The height is x times the square root of three. || Cạnh ngắn là x, chiều cao là x√3.
+?sat 2 H
+Q The height of an equilateral triangle is 9 inches. What is the perimeter of the triangle, in inches?
+- $6\sqrt{3}$ || Đây là một cạnh, chưa nhân 3.
++ $18\sqrt{3}$
+- $27$ || Bạn lấy chiều cao làm cạnh.
+- $27\sqrt{3}$ || Bạn nhân 9 với $\sqrt{3}$ để ra cạnh, trong khi phải chia.
+X $x\sqrt{3} = 9$, nên $x = \dfrac{9}{\sqrt{3}} = 3\sqrt{3}$.
+X Cạnh: $2x = 6\sqrt{3}$. Chu vi: $18\sqrt{3}$.
+K Chiều cao là cạnh $x\sqrt{3}$, không phải cạnh huyền.
+
+G x=-7..7 y=-1.5..10.5 plain h=300 alt=Tam_giác_đều_có_đường_cao
+poly !t k bold | -5.196,0 5.196,0 0,9
+ln !h r bold | 0,0 0,9
+tx !n r | 0,4 | 9 | 8,0
+tx !x b | 0,0 | x | 34,18
+tx !y g | 2.6,4.5 | 2x | 10,0
+
+M $x\sqrt{3} = 9$
+V Muốn tìm x thì chia cho căn ba, đừng nhân.
+M $x = \dfrac{9}{\sqrt{3}} = 3\sqrt{3}$
+> ch D x
+M $2x = 6\sqrt{3}$
+> ch A C x
+V Một cạnh là sáu căn ba. Perimeter có ba cạnh, nên là mười tám căn ba.
+> ch B g
+
+## More than one full turn
+V Dạng cuối là một góc lớn hơn cả vòng tròn. Nhìn ghê vậy thôi, chứ dễ.
+E A full turn is two pi. Take it away. || Một vòng là 2π. Trừ nó đi.
+M $\dfrac{17\pi}{6} - \dfrac{12\pi}{6} = \dfrac{5\pi}{6}$
+?sat 3 X
+Q What is the value of $\cos\left(\dfrac{17\pi}{6}\right)$?
++ $-\dfrac{\sqrt{3}}{2}$
+- $-\dfrac{1}{2}$ || Bạn đổi chỗ sin và cos. $\dfrac{1}{2}$ là độ lớn của sin.
+- $\dfrac{1}{2}$ || Đây là $\sin\left(\dfrac{17\pi}{6}\right)$.
+- $\dfrac{\sqrt{3}}{2}$ || Đúng độ lớn nhưng sai dấu. Điểm nằm bên trái trục $y$.
+X $\dfrac{17\pi}{6} = 2\pi + \dfrac{5\pi}{6}$, nên cos bằng $\cos\dfrac{5\pi}{6}$.
+X Góc $\dfrac{5\pi}{6}$ cách trục $x$ âm một góc $\dfrac{\pi}{6}$, nên $\cos = -\dfrac{\sqrt{3}}{2}$.
+K Trừ vòng, tìm góc với trục $x$, rồi xét dấu.
+
+G x=-1.6..1.6 y=-1.3..1.3 alt=Đường_tròn_đơn_vị_và_góc_5π/6
+circ !c b | 0,0 1
+ln !r r bold | 0,0 -0.866,0.5
+pt !p r | -0.866,0.5 | 5π/6 | -40,-10
+ln v g dash | -0.866,0.5 -0.866,0
+
+V Năm pi trên sáu còn thiếu pi trên sáu nữa là nửa vòng. Vậy góc với trục x là ba mươi độ.
+> show v
+E Cosine is the x value. Here it is to the left, so it is negative. || Cos là giá trị x. Ở đây nó nằm bên trái nên âm.
+> ch C D x
+M $\cos 30^\circ = \dfrac{\sqrt{3}}{2}$
+> ch B x
+> ch A g
+V Cos ba mươi độ là căn ba trên hai, thêm dấu âm là xong.
+C Trừ vòng, tìm **góc với trục x**, rồi mới xét **dấu**.
+
+## Recap in English
+N **1.** No numbers? Make the hypotenuse 1.
+E One. With no numbers, make the hypotenuse one. || Không có số thì cho cạnh huyền bằng 1.
+N **2.** Cut the equilateral triangle in half.
+E Two. Cut the equilateral triangle in half. || Cắt đôi tam giác đều.
+N **3.** Take away full turns first.
+E Three. Take away the full turns first. || Trừ hết các vòng trước.
+V Lượng giác trên SAT chỉ có bấy nhiêu thôi, nên phần này ăn điểm được đó.

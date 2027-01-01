@@ -1,0 +1,89 @@
+@id tra-2
+@sk TRA
+@sec R
+@lv 1600
+@t Cực khó: câu sau mới là chìa khóa
+@d Ba chỗ mà đọc một câu trước chỗ trống là chưa đủ.
+
+## Look at the time
+V Transition cực khó hay giấu manh mối trong thì của động từ.
+N The team **found** it last spring. ______ people **had thought** …
+E Had means earlier. The sentence jumps back in time. || "Had" nghĩa là trước đó nữa. Câu văn nhảy lùi về quá khứ.
+?sat 1 X
+P For years, an observatory in Chile recorded a faint radio signal every fourteen hours. {a:In 2011, a team finally traced the signal to a pair of spinning stars.} ______ {b:most astronomers had blamed it on faulty equipment.}
+Q Which choice completes the text with the most logical transition?
+- Subsequently, || Nghĩa là "sau đó", nhưng had blamed cho biết chuyện này xảy ra trước 2011.
+- Consequently, || Tìm ra hai ngôi sao không phải là lý do để họ đổ lỗi cho máy móc.
+- Similarly, || Hai câu không nói hai điều giống nhau.
++ Previously,
+X "had blamed" là quá khứ hoàn thành, nên việc này xảy ra trước năm 2011. Cần từ chỉ thời gian đi lùi: Previously.
+K Khoanh động từ của câu sau trước khi nhìn đáp án.
+
+> hl a b
+> hl b y
+V Câu trước là năm hai nghìn không trăm mười một. Câu sau có had blamed, tức là trước đó nữa.
+E The time goes backward. So we need previously. || Thời gian đi lùi, nên cần "previously".
+> ch A x
+V Đáp án A là sau đó, ngược chiều hoàn toàn.
+> ch B C x
+> ch D g
+R The verb tells you the direction of time. || Động từ cho biết thời gian đi theo chiều nào.
+
+## Admit it, then come back
+N claim → ______ weak point → **Yet** claim again
+V Kiểu hai: tác giả nhận một điểm yếu, rồi ngay sau đó quay lại bảo vệ ý của mình.
+E If the sentence after the blank is followed by yet, it is probably an admission. || Nếu sau câu chứa chỗ trống là "yet", thì câu đó thường là lời thừa nhận.
+?sat 2 X
+P {a:The bridge at Corran is often called the best bargain in the history of the region.} ______ {b:it cost more than its designers had promised,} since workers struck hard rock on the eastern bank. {c:Yet even the final price was a third lower than that of any similar bridge nearby.}
+Q Which choice completes the text with the most logical transition?
++ Admittedly,
+- Therefore, || Là món hời không dẫn tới việc chi phí vượt dự tính.
+- In other words, || Câu sau không nhắc lại ý "món hời". Nó đi ngược lại.
+- For instance, || Chi phí vượt dự tính không phải ví dụ cho một món hời.
+X Câu 2 nêu một điểm trừ cho ý "món hời". Câu 3 mở bằng Yet để quay lại bảo vệ ý đó. Câu 2 là lời thừa nhận: Admittedly.
+K Đọc luôn câu đứng sau. Yet là nửa còn lại của admittedly.
+
+> hl a g
+V Câu đầu khen cây cầu là món hời.
+> hl b r
+V Câu hai lại nói nó tốn hơn dự tính. Đi ngược với lời khen rồi.
+> hl c g
+E Then yet brings back the praise. || Rồi "yet" đưa lời khen trở lại.
+V Khen, thừa nhận một điểm yếu, rồi lại khen. Chữ cần tìm là admittedly, nghĩa là phải thừa nhận rằng.
+> ch B C D x
+> ch A g
+
+## How close is the second idea?
+V Kiểu cuối: cả hai câu đều cùng chiều, nên bạn phải phân biệt cùng chiều kiểu gì.
+L thêm một ý **mới** → **moreover**
+L nói lại **cho rõ** → **in other words**
+L đưa **một trường hợp** → **for example**
+?sat 3 X
+P {a:Linguist Farah Idris found that speakers of Velani have no words for "left" and "right."} They describe everything by the points of the compass, even objects on a table. ______ {b:a speaker who turns around will say that the cup that was "south" of the plate is still south of it.}
+Q Which choice completes the text with the most logical transition?
+- Nevertheless, || Câu sau không trái ngược. Nó đúng như điều vừa nói.
+- Moreover, || Câu sau không thêm một phát hiện mới. Nó minh họa chính điều vừa nói.
++ For example,
+- Instead, || Không có điều gì bị thay thế.
+X Câu 2 nói người Velani luôn dùng hướng la bàn, kể cả với đồ vật trên bàn. Câu 3 đưa một trường hợp cụ thể: cái cốc và cái đĩa.
+K Từ chung (everything, objects) sang vật cụ thể (the cup, the plate) là dấu hiệu của ví dụ.
+
+> hl a b
+E First we have a general rule. They always use the compass. || Đầu tiên là một quy luật chung: họ luôn dùng hướng la bàn.
+> hl b y
+V Rồi tới một người cụ thể, một cái cốc và một cái đĩa.
+E From general to one case. That is an example. || Từ chung tới một trường hợp. Đó là ví dụ.
+> ch A D x
+V Moreover là thêm một ý mới. Ở đây không có ý mới nào cả.
+> ch B x
+> ch C g
+C **Chung** rồi tới **cụ thể**: for example. **Khó** rồi tới **dễ hiểu**: in other words.
+
+## Recap in English
+N **1.** Check the verb tense.
+E One. Check the time of the verb. || Xem thì của động từ.
+N **2.** Read one sentence further.
+E Two. Read one sentence further. || Đọc thêm một câu nữa.
+N **3.** General to specific: example.
+E Three. From general to specific means an example. || Từ chung tới cụ thể là ví dụ.
+V Cứ đọc hết đoạn rồi mới nhìn đáp án. Chậm hơn năm giây nhưng chắc hơn nhiều.

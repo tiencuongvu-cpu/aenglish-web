@@ -27,5 +27,5 @@ Vu's rules: natural speed, real Vietnamese, American English, abbreviations as a
 
 ## Build
 `node build.js --check` reads every script. `PY=… TTS=… ASR=… CACHE=… JOBS=3 THREADS=1 node build.js` records only what changed (about 100 minutes for 38 lessons, 3.5 GB of memory a job): Supertonic 3 (MIT code, voices from the sherpa-onnx `tts-models` release `sherpa-onnx-supertonic-3-tts-int8-2026-05-11`; recognisers `sherpa-onnx-zipformer-vi-int8-2025-04-20` and `sherpa-onnx-whisper-turbo` from `asr-models`). Lines printed at the end need a human ear. Raise `VER` to record everything again.
-With the site on a server that supports Range requests: `URL=http://localhost:3999/ node check-pages.js` (not while recording).
+With the site on a server that supports Range requests: `URL=http://localhost:3999/ node check-pages.js` (not while recording). It opens every board at three sizes and runs every event of every lesson live; `BOARDS=1` skips the last real play-through.
 All questions are original. No College Board questions, no leaked tests.

@@ -1,0 +1,71 @@
+@id tsp-2
+@sk TSP
+@sec R
+@lv 1600
+@t Cực khó: câu đó làm gì trong đoạn?
+@d Phân biệt câu bác bỏ với câu giải thích, và tìm mục đích của cả đoạn.
+
+## What it does, not what it says
+V Câu function cực khó có bốn đáp án, và cả bốn đều nhắc tới chuyện có thật trong đoạn.
+N **says**: rễ không sâu hơn
+N **does**: loại bỏ một cách giải thích
+E Do not ask what the sentence says. Ask what it does. || Đừng hỏi câu đó nói gì. Hãy hỏi nó làm gì.
+?sat 1 X
+P Ecologist Mara Lindqvist wanted to learn why one species of beach grass survives storms that flatten its neighbors. {a:Its roots, she notes, are neither deeper nor thicker than those of the other grasses.} {b:What differs is the stems,} which bend at a single weak joint and lie flat against the sand until the wind passes. A plant that refuses to bend is torn out of the ground; this one simply waits.
+Q Which choice best describes the function of the second sentence in the text as a whole?
+- It identifies the feature that allows the species to survive storms. || Đó là việc của câu thứ ba, nói về thân cây.
++ It rules out an explanation that might otherwise seem likely.
+- It presents a claim that Lindqvist later shows to be mistaken. || Không có chỗ nào cho thấy điều này sai. Rễ đúng là không khác.
+- It describes a way in which the species differs from its neighbors. || Ngược lại, câu này nói rễ giống nhau.
+X Câu 2 nói rễ không khác gì. Như vậy nó loại bỏ cách giải thích dễ nghĩ tới nhất, rễ khỏe hơn, để câu 3 đưa ra lý do thật là thân cây.
+K Đọc câu ngay sau. "What differs is" cho biết câu trước nói về thứ không khác.
+
+> hl a y
+V Câu này nói rễ của nó không sâu hơn, cũng không dày hơn. Kể ra để làm gì?
+> hl b g
+E Now read the next sentence. What differs is the stems. || Giờ đọc câu sau: thứ khác biệt là thân cây.
+V À, vậy câu vàng dọn đường. Ai cũng đoán là do rễ, nên tác giả loại rễ ra trước.
+> ch D x
+> ch A x
+V Đáp án A mô tả đúng câu thứ ba. Đúng nội dung mà sai câu.
+> ch C x
+> ch B g
+E Choice B says what the sentence does. || Đáp án B nói đúng việc mà câu đó làm.
+R The next sentence often tells you the job of this one. || Câu sau thường cho biết nhiệm vụ của câu này.
+
+## The purpose of the whole text
+L chi tiết đúng nhưng **quá hẹp** → loại
+L ý hay nhưng **text không nói** → loại
+V Câu main purpose thì ngược lại: đáp án phải ôm được cả đoạn, không thiếu, không thừa.
+E Find the turn. The purpose is usually right after it. || Tìm chỗ rẽ hướng. Mục đích thường nằm ngay sau đó.
+?sat 2 X
+P {a:Critics often describe the late quartets of Ines Calloway as sparse, as if the composer had simply run out of ideas.} {b:But} her notebooks from those years are crowded: for one slow movement of ninety bars, she drafted more than forty versions, and each is shorter than the last. {c:The silence in the finished work, then, was not where she began. It was what she was working toward.}
+Q Which choice best states the main purpose of the text?
++ To use evidence of Calloway's working process to challenge a common view of her late quartets
+- To describe the steps that Calloway followed in composing one slow movement || Quá hẹp. Chi tiết này chỉ là bằng chứng cho ý lớn hơn.
+- To argue that Calloway's late quartets are better than her earlier works || Đoạn văn không so sánh với tác phẩm trước.
+- To explain why critics changed their opinion of Calloway's late quartets || Không có chỗ nào nói giới phê bình đã đổi ý.
+X Mở đầu là quan điểm phổ biến (ít nốt vì cạn ý tưởng). "But" đưa ra sổ nháp làm bằng chứng. Kết luận: sự tĩnh lặng là chủ đích.
+K Quan điểm cũ, bằng chứng, kết luận mới. Đáp án phải có đủ.
+
+> hl a r
+> hl b y
+V Câu đầu là ý của critics: nhạc ít nốt vì bà cạn ý tưởng. Rồi chữ but bẻ lái.
+> hl c g
+E The silence was the goal, not a failure. || Sự tĩnh lặng là mục tiêu, không phải thất bại.
+> ch B x
+V Đáp án B là chi tiết có thật, hơn bốn mươi bản nháp, nhưng đó chỉ là evidence.
+E Choice D changes the story. The critics never change their minds. || Đáp án D đổi câu chuyện: giới phê bình không hề đổi ý.
+> ch C D x
+> ch A g
+V Đáp án A có đủ ba phần: quan điểm cũ, bằng chứng, và phản bác.
+C Đáp án chỉ nhắc **một chi tiết** thì quá hẹp, dù chi tiết đó **đúng**.
+
+## Recap in English
+N **1.** Ask what it does.
+E One. Ask what the sentence does. || Hỏi câu đó làm gì.
+N **2.** Read the next sentence.
+E Two. Read the next sentence. || Đọc câu kế tiếp.
+N **3.** True is not enough.
+E Three. A true detail can still be the wrong purpose. || Chi tiết đúng vẫn có thể là mục đích sai.
+V Trước khi nhìn đáp án, thử tự nói bằng tiếng Việt xem câu đó để làm gì nhé.

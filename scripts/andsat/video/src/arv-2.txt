@@ -1,0 +1,126 @@
+@id arv-2
+@sk ARV
+@sec M
+@lv 1600
+@t Cực khó: nước dâng, hình lồng nhau và cạnh giấu
+@d Ba bài diện tích, thể tích không thay số vào công thức được ngay.
+
+## One unknown for everything
+V Bài hình cực khó không cho đủ kích thước. Nó cho các kích thước liên hệ với nhau.
+E Give the shortest side a letter. Write the rest with it. || Đặt chữ cho cạnh ngắn nhất, viết các cạnh khác theo nó.
+G x=-1..8 y=-1..18 plain h=340 alt=Hình_hộp_đáy_vuông
+poly !f b | 0,0 4,0 4,12 0,12
+poly !t b | 0,12 2,14 6,14 4,12
+poly !s b | 4,0 6,2 6,14 4,12
+tx !w k mid | 2,0 | s | 0,18
+tx !d k | 5.2,0.8 | s | 6,10
+tx !h k | 6,8 | 3s | 8,0
+
+?sat 1 H
+Q A right rectangular prism has a square base. The height of the prism is 3 times the side length of the base, and the surface area of the prism is 350 square inches. What is the volume of the prism, in cubic inches?
+- $5$ || Đây là cạnh đáy.
+- $75$ || Đây là diện tích một mặt bên, $5 \times 15$.
+- $125$ || Đây là $s^3$. Bạn quên chiều cao gấp 3 lần cạnh đáy.
++ $375$
+X Diện tích toàn phần: $2s^2 + 4(s)(3s) = 14s^2 = 350$, nên $s = 5$.
+X Thể tích: $s^2 \cdot 3s = 3s^3 = 375$.
+K Hai mặt đáy, bốn mặt bên. Cộng đủ sáu mặt.
+
+G x=-1..8 y=-1..18 plain h=340 alt=Hình_hộp_đáy_vuông
+poly !f b | 0,0 4,0 4,12 0,12
+poly !t b | 0,12 2,14 6,14 4,12
+poly !s b | 4,0 6,2 6,14 4,12
+tx !w k mid | 2,0 | s | 0,18
+tx !d k | 5.2,0.8 | s | 6,10
+tx !h k | 6,8 | 3s | 8,0
+
+V Có hai mặt đáy và bốn mặt bên, mỗi mặt bên là s nhân ba s.
+M $2s^2 + 4(3s^2) = 14s^2 = 350$
+M $s^2 = 25,\quad s = 5$
+> ch A x
+M $V = s^2 \cdot 3s = 25 \cdot 15 = 375$
+> ch B C x
+> ch D g
+V Chiều cao là mười lăm, nên volume là ba trăm bảy mươi lăm.
+
+## The water goes up
+G x=-13..13 y=-2..16 plain alt=Quả_cầu_chìm_trong_bình_trụ
+ln !l k bold | -10,15 -10,0 10,0 10,15
+ln !w b dash | -10,13 10,13
+circ !c r bold | 0,6.2 6
+tx !r r mid | 0,6.2 | r = 6 | 0,4
+tx !t k mid | 0,0 | r = 10 | 0,18
+
+V Dạng hai: thả một quả cầu vào bình nước. Nước dâng lên bao nhiêu?
+E The water that rises has the same volume as the ball. || Phần nước dâng lên có thể tích bằng quả cầu.
+V Phần nước dâng là một cylinder mỏng, có đáy bằng đáy bình.
+?sat 2 X
+Q A cylindrical tank with a radius of 10 centimeters is partly filled with water. A solid metal ball with a radius of 6 centimeters is placed in the tank and is completely covered by the water. No water spills out. By how many centimeters does the water level rise?
+- $2.16$ || Bạn quên hệ số $\dfrac{4}{3}$ trong công thức thể tích hình cầu.
++ $2.88$
+- $6$ || Mực nước không dâng bằng bán kính quả cầu. Nước trải ra khắp đáy bình.
+- $11.52$ || Bạn lấy 10 làm đường kính bình, nên bán kính thành 5.
+X Thể tích quả cầu: $\dfrac{4}{3}\pi (6)^3 = 288\pi$.
+X Nước dâng thêm chiều cao $h$: $\pi (10)^2 h = 288\pi$, nên $h = 2.88$.
+K Nước dâng bằng thể tích vật chìm chia diện tích đáy bình.
+
+G x=-13..13 y=-2..16 plain alt=Quả_cầu_chìm_trong_bình_trụ
+ln !l k bold | -10,15 -10,0 10,0 10,15
+ln !w b dash | -10,13 10,13
+circ !c r bold | 0,6.2 6
+tx !r r mid | 0,6.2 | r = 6 | 0,4
+tx !t k mid | 0,0 | r = 10 | 0,18
+
+M $\dfrac{4}{3}\pi(6)^3 = 288\pi$
+V Quả cầu có volume là hai trăm tám mươi tám pi.
+> ch A x
+M $100\pi \cdot h = 288\pi$
+E Divide by the base area of the tank. || Chia cho diện tích đáy bình.
+> ch C D x
+M $h = 2.88$
+> ch B g
+V Chia cho một trăm pi, nước dâng hai phẩy tám tám xăng ti mét.
+R Volume in equals volume up. || Thể tích bỏ vào bằng thể tích dâng lên.
+
+## A square inside a circle
+G x=-8..8 y=-7..7 plain alt=Hình_vuông_nội_tiếp_đường_tròn
+circ !c b fill | 0,0 6
+poly !q2 y fill | 6,0 0,6 -6,0 0,-6
+ln d r bold | -6,0 6,0
+
+V Dạng cuối là hai hình lồng nhau. Hỏi: cái gì vừa thuộc hình này, vừa thuộc hình kia?
+> show d
+E The diagonal of the square is the diameter of the circle. || Đường chéo hình vuông chính là đường kính hình tròn.
+?sat 3 X
+Q A square is inscribed in a circle, so that each vertex of the square lies on the circle. The area of the square is 72 square units. What is the area, in square units, of the region that is inside the circle but outside the square?
+- $18\pi$ || Đây là diện tích hình tròn nằm trong hình vuông, không phải phần giữa hai hình.
++ $36\pi - 72$
+- $72\pi - 72$ || Bạn lấy cạnh hình vuông làm bán kính: $r^2 = 72$.
+- $144\pi - 72$ || Bạn lấy cả đường chéo 12 làm bán kính.
+X Cạnh hình vuông: $\sqrt{72}$. Đường chéo: $\sqrt{72 + 72} = 12$, nên $r = 6$.
+X Diện tích cần tìm: $36\pi - 72$.
+K Hai hình lồng nhau luôn có một đoạn dùng chung.
+
+G x=-8..8 y=-7..7 plain alt=Hình_vuông_nội_tiếp_đường_tròn
+circ !c b fill | 0,0 6
+poly !q2 y fill | 6,0 0,6 -6,0 0,-6
+ln !d r bold | -6,0 6,0
+
+M $d = \sqrt{72 + 72} = \sqrt{144} = 12$
+V Đường chéo là mười hai, tức là diameter. Radius chỉ là sáu.
+M $r = 6$
+> ch C D x
+M $36\pi - 72$
+> ch A x
+> ch B g
+V Lấy hình tròn trừ hình vuông, được ba mươi sáu pi trừ bảy mươi hai.
+R Find the length that both shapes share. || Tìm đoạn mà cả hai hình cùng có.
+
+## Recap in English
+N **1.** One letter for every side.
+E One. Use one letter for every side. || Dùng một chữ cho mọi cạnh.
+N **2.** Volume in, volume up.
+E Two. Volume in equals volume up. || Thể tích bỏ vào bằng thể tích dâng lên.
+N **3.** Find the shared length.
+E Three. Find the length that both shapes share. || Tìm đoạn hai hình dùng chung.
+V Formula thì đề cho sẵn hết rồi. Cái bạn phải tự tìm là mối liên hệ.

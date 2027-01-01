@@ -1,7 +1,8 @@
 /* After editing live questions: proves that only passages, notes and explanations changed, so codes, saved answers and the error log stay right.
    Run: node scripts/andsat/check-stable.js [git ref, default origin/main] */
 const { execFileSync } = require('child_process'), fs = require('fs'), path = require('path'), F = 'private/andsat/rw.json', root = path.join(__dirname, '../..');
-const old = JSON.parse(execFileSync('git', ['show', (process.argv[2] || 'origin/main') + ':' + F], { cwd: root, maxBuffer: 1 << 28, encoding: 'utf8' }).replace(/\u00a4/g, '$')), now = new Map(JSON.parse(fs.readFileSync(path.join(root, F), 'utf8').replace(/\u00a4/g, '$')).map(q => [q.id, q]));
+const ref = process.argv[2] || "origin/main", show = f => { try { return execFileSync("git", ["show", ref + ":" + f], { cwd: root, maxBuffer: 1 << 28, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }); } catch { return ""; } };
+const old = JSON.parse((show(F) || show("public/andsat/data/rw.json")).replace(/\u00a4/g, '$')), now = new Map(JSON.parse(fs.readFileSync(path.join(root, F), 'utf8').replace(/\u00a4/g, '$')).map(q => [q.id, q]));
 const bad = []; let text = 0, choices = 0;
 for (const q of old) {
   const n = now.get(q.id); if (!n) { bad.push(q.id + ' is gone'); continue; }

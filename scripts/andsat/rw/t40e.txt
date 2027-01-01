@@ -1,0 +1,217 @@
+#WIC M
+P Long after nearly everyone else had thrown theirs away, doctors went on carrying pagers, small gray boxes that could do nothing but beep and show a number. Young doctors laughed at them. Then a storm knocked out the telephone network, and the hospital's other devices went silent. The pagers, whose signal passes through thick walls and reaches even the basement, went on beeping. They had stayed in use not because anyone liked them but because they were ______.
++ dependable
+- fashionable || Ngược: ai cũng đã vứt đi, bác sĩ trẻ cười nhạo.
+- complicated || Ngược: chúng chỉ biết kêu và hiện một con số.
+- replaceable || Nếu dễ thay thì bệnh viện đã thay rồi.
+E Bão làm mọi thứ im bặt mà máy nhắn tin vẫn kêu: ĐÁNG TIN CẬY.
+#WIC M
+P Near the town of Carnac, in France, about three thousand tall stones stand in long rows. They were put up more than six thousand years ago by people who had no writing. One visitor will tell you that they are a calendar, another that they mark graves, and a third that they are an army that was turned to stone by a saint. Archaeologists, who have studied them for a century, are more modest. About the purpose of the rows, they say, there has been much ______ and very little knowledge.
++ guesswork
+- agreement || Mỗi người nói một kiểu, không đồng ý với nhau.
+- silence || Ngược: ai cũng có lời giải thích.
+- progress || "very little knowledge": gần như chưa tiến được.
+E "much ___ and very little knowledge": nhiều PHỎNG ĐOÁN, ít hiểu biết.
+#WIC H
+P The block of marble from which Michelangelo carved his David had a bad name. Another sculptor had begun work on it, cut it badly, and given up. It then lay in the cathedral's yard for more than twenty-five years, in sun and rain, and was known simply as "the Giant." Anyone who looked at it saw that it was too narrow and already damaged. Michelangelo, at twenty-six, looked at the same block and judged that it was still ______.
++ usable
+- unfinished || Điều này ai cũng thấy; không cho biết ông nhìn KHÁC người ta ở đâu.
+- valueless || Đó là ý của những người khác.
+- recognizable || Khối đá chưa có hình gì để nhận ra.
+E Ai cũng cho là hỏng, còn ông thấy vẫn DÙNG ĐƯỢC và tạc nên David.
+#WIC H
+P The benches in the new station are divided by iron arms into seats for one. An architect who admired them explained that the arms help old people to stand up. So they do. They also make it impossible for anybody to lie down. The old benches, which had no arms, were removed in the same month in which the city promised that nobody would be found sleeping in the station again. Whatever else the iron arms may be for, they ______ those who have nowhere to go.
++ deter
+- assist || Tay sắt giúp người già đứng dậy, không giúp người vô gia cư.
+- amuse || Không có gì vui trong chuyện này.
+- outnumber || Không so số lượng.
+E Không nằm được + lời hứa "nobody would be found sleeping": tay sắt để NGĂN người vô gia cư.
+#WIC H
+P In the winter of 1945 to 1946, Pablo Picasso made a series of eleven prints of a bull. The first is a solid animal with hair, muscles, and a heavy shadow. In the next few, he marks out the bones and the joints. Then he begins to take things away. The last print is a handful of lines that a child might have drawn, and yet nobody could mistake it for a horse. Everything has gone by then except what is ______.
++ essential
+- colorful || Tranh in bò không được tả là có màu.
+- imaginary || Con bò vẫn nhận ra được, không phải chuyện tưởng tượng.
+- expensive || Không liên quan tới giá.
+E Bỏ hết mà vẫn nhận ra con bò: chỉ còn lại điều CỐT YẾU.
+#TSP M
+P The following text is from Miguel de Cervantes's novel Don Quixote, first published in 1605 and translated by John Ormsby. You must know, then, that the above-named gentleman whenever he was at leisure (which was mostly all the year round) gave himself up to reading books of chivalry with such ardour and avidity that he almost entirely neglected the pursuit of his field-sports, and even the management of his property.
+Q Which choice best states the main purpose of the text?
++ To show how strongly the gentleman was attracted to a certain kind of book
+- To show how carefully the gentleman divided his time between reading and sports || Ngược: ông gần như bỏ bê thể thao.
+- To explain why the gentleman had begun to read a certain kind of book || Nói ông mê đến mức nào, không nói vì sao bắt đầu.
+- To explain how the gentleman had come to own so much property || Chỉ nói ông bỏ bê tài sản.
+E "with such ardour and avidity that he almost entirely neglected...": mê sách hiệp sĩ tới mức BỎ BÊ mọi thứ.
+#TSP H
+P Many American families tell the same story about an ancestor. He arrived at Ellis Island with a long foreign name, and a tired clerk who could not spell it wrote down a shorter one. **The clerks at Ellis Island, however, did not write down names at all.** They worked from lists that had been filled in by the shipping companies before the ships left Europe, and they only checked them. When names were changed, it was usually done later, by the families themselves, who wanted to find work or to fit in.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It gives a fact that casts doubt on a story that many families believe.
+- It gives a fact that explains why a story has been told by many families. || Sự thật này làm câu chuyện KHÔNG đúng, chứ không giải thích vì sao nó được kể.
+- It describes a mistake that was often made by the clerks at Ellis Island. || Nhân viên không mắc lỗi này: họ không hề viết tên.
+- It describes a rule that immigrants had to follow if they wanted to change their names. || Không có luật nào về đổi tên.
+E Chuyện kể: nhân viên viết sai tên. Câu in đậm: họ KHÔNG viết tên → câu chuyện đáng ngờ.
+#CTC H
+P1 Our employees have worked at home for a year, and the results are in. They send 40 percent more messages than they did in the office, and they answer them within minutes, even in the evening. People who work at home clearly get more done.
+P2 A message is not a thing that has been done. It is usually a question about a thing that has not been done yet. In the office, I settled such questions by turning my head. At home, I write, wait, write again, and lose the thread of whatever I had been doing.
+Q Based on the texts, how would the author of Text 2 most likely interpret the increase in messages described in Text 1?
++ As evidence that simple questions now take more effort to settle
+- As evidence that employees now finish their tasks more quickly || Đó là cách hiểu của Text 1.
+- As evidence that employees in the office had avoided one another || Ngược: ở văn phòng chỉ cần quay đầu là hỏi được.
+- As evidence that the number of messages had been counted wrongly || Text 2 không nghi ngờ con số mà nghi ngờ ý nghĩa của nó.
+E Ở văn phòng: quay đầu là xong. Ở nhà: viết, chờ, viết lại → nhiều tin nhắn vì hỏi han TỐN CÔNG hơn.
+#CID H
+P The following text is from Sara Teasdale's 1917 poem "Barter." Life has loveliness to sell, / All beautiful and splendid things, / Blue waves whitened on a cliff, / Soaring fire that sways and sings, / And children's faces looking up / Holding wonder like a cup.
+Q Which choice best states the main idea of the text?
++ Life offers many kinds of beauty to those who will take them.
+- Life offers beauty only to those who are still children. || Gương mặt trẻ em chỉ là MỘT trong các ví dụ.
+- The beauty of life is too costly for most people to enjoy. || "to sell" là hình ảnh; không nói là quá đắt.
+- The beauty of nature is greater than the beauty of people. || Sóng, lửa và gương mặt trẻ em được kể ngang nhau.
+E Sóng, lửa, gương mặt trẻ em: cuộc đời có NHIỀU VẺ ĐẸP để trao.
+#CID M
+P In the sport of curling, a player slides a heavy stone over the ice toward a target. Two teammates run ahead of it with brooms and rub the ice as hard as they can. Although it looks as if they were cleaning the path, the purpose of the rubbing is to warm the ice a little. The stone then slows down less quickly and turns less to the side, and it may travel several meters farther. Once the stone has been let go, nobody on the team is allowed to touch it.
+Q Based on the text, why do the players rub the ice?
++ To change how far the stone goes and how much it turns
+- To remove dirt that might stop the stone on its way || "it looks as if": chỉ TRÔNG như lau sạch.
+- To make the stone stop before it has passed the target || Ngược: chà băng làm đá đi xa hơn.
+- To show the player in which direction to slide the stone || Lúc ấy viên đá đã được thả rồi.
+E Chà → băng ấm lên → đá chậm lại ít hơn, lệch ít hơn: điều chỉnh ĐỘ XA và ĐỘ LỆCH.
+#COT H
+P The tail of a sea horse is not round, as most tails are, but square. Engineer Paolo Venturi claims that it is the square shape of the tail, and not the material of which it is made, that helps it to survive being crushed in the beak of a bird.
+Q Which finding, if true, would most directly support Venturi's claim?
++ When two plastic models of the tail were crushed, the square one sprang back into shape and the round one broke.
+- When two plastic models of the tail were crushed, the square one and the round one broke equally easily. || Cùng vật liệu, khác hình mà kết quả như nhau: bác giả thuyết.
+- When a sea horse's tail and a square plastic model of it were crushed, only the real tail sprang back into shape. || Cùng hình, khác vật liệu mà kết quả khác: vật liệu mới quan trọng.
+- When the tails of several sea horses were measured, the longest ones were found to be the most nearly square. || Nói về chiều dài, không về sức chịu ép.
+E Giữ nguyên VẬT LIỆU (nhựa), chỉ đổi HÌNH: hình vuông thắng → chính hình dạng quyết định.
+#COT M
+P "The Passionate Shepherd to His Love" is a 1599 poem by Christopher Marlowe. In the poem, a shepherd tries to persuade a woman to live with him. A student claims that the shepherd promises to make things for the woman out of what grows around him.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "And I will make thee beds of roses / And a thousand fragrant posies"
+- "Come live with me and be my love, / And we will all the pleasures prove" || Lời mời chung chung, không có món nào làm từ cây cỏ.
+- "And we will sit upon the rocks, / Seeing the shepherds feed their flocks" || Việc hai người sẽ cùng làm, không phải món quà.
+- "If these delights thy mind may move, / Then live with me, and be my love." || Lời kết, không nói món gì.
+E "I will make thee": hứa LÀM; "roses", "posies": từ hoa quanh anh ta.
+#COQ M
+G bar
+T Time That It Took for an Ice Cube to Melt (Minutes)
+R Wrapping|Minutes
+R None|35
+R Paper|60
+R Cotton|80
+R Wool|95
+P A science teacher gave her class four ice cubes of the same size. One was left uncovered, and the others were wrapped in paper, cotton, and wool. Since wool keeps people warm, most of the students expected the ice in the wool to melt first. In fact, it ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ lasted longest, melting after 95 minutes, while the uncovered ice melted after only 35.
+- melted first, after 35 minutes, while the uncovered ice lasted for 95. || Đảo ngược số liệu của hai viên đá.
+- lasted for 80 minutes, which was longer than the ice in the paper but not the ice in the cotton. || 80 phút là của cotton.
+- melted after 95 minutes, which was sooner than the ice that had been wrapped in cotton. || 95 lớn hơn 80: tan MUỘN hơn cotton.
+E Len 95 phút (lâu nhất), không bọc 35 phút (nhanh nhất): len giữ nhiệt bên ngoài không vào được.
+#INF M
+P A man who sold coffee offered two sizes. Most of his customers bought the small one. One day, he added a third size, so big that it needed two hands. Almost nobody bought it. Yet, from that day on, the size that had been his larger one sold better than any other, although neither the cup nor the price had changed. It had become attractive, apparently, simply because it was now ______
+Q Which choice most logically completes the text?
++ the one in the middle.
+- the cheapest of the three. || Cốc nhỏ mới rẻ nhất; giá không hề đổi.
+- the newest of the three. || Cốc mới là cốc khổng lồ.
+- the one with the most coffee. || Cốc khổng lồ mới nhiều cà phê nhất.
+E Cốc và giá không đổi, chỉ VỊ TRÍ đổi: từ cỡ lớn nhất thành cỡ giữa.
+#INF H
+P A piece of paper was found in the wall of an old house. It is a list: flour, candles, eggs, two pounds of nails. At the bottom is the date, June 4, 1776. A newspaper reported that the list was "a window on the Revolution." But one learns more about the writer than about the war. Her country was within a month of declaring its independence, and she had nails to buy. For most people, on most days, great events are ______
+Q Which choice most logically completes the text?
++ less pressing than ordinary needs.
+- described in letters and lists. || Ngược: tờ giấy này không hề nhắc tới sự kiện lớn.
+- easier to understand than daily life. || Đoạn không so việc nào dễ hiểu hơn.
+- impossible to hear about in time. || Không nói người viết chưa nghe tin.
+E Nước sắp tuyên bố độc lập mà bà vẫn phải mua đinh: việc THƯỜNG NGÀY cấp bách hơn.
+#BOU M
+P The fishermen of the island never learned to ______ they believed that it was useless, since a man who fell into water so cold would be dead within minutes.
++ swim;
+- swim, || Dấu phẩy không nối được hai câu độc lập.
+- swim || Hai câu dính liền.
+- swim and, || Dấu phẩy sau "and" cắt liên từ khỏi mệnh đề của nó.
+E Hai câu độc lập có quan hệ chặt: dùng dấu chấm phẩy.
+#BOU H
+P Toni Morrison was working as an editor and raising two sons when she wrote her first novel, The Bluest ______ rose at four in the morning, before the children were awake, in order to do it.
++ Eye. She
+- Eye, she || Dấu phẩy không nối được hai câu độc lập.
+- Eye she || Hai câu dính liền.
+- Eye, and, she || Dấu phẩy sau "and" cắt liên từ khỏi mệnh đề của nó.
+E "She rose at four..." là câu mới: dấu chấm.
+#BOU M
+P The mahogany table, which had been carried across the ocean in 1790 and had survived two ______ broken at last by a grandchild who was learning to dance.
++ fires, was
+- fires was || Mệnh đề "which had been..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
+- fires; was || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "was".
+- fires, and was || "and" làm câu mất động từ chính của "The mahogany table".
+E "The mahogany table, [which had...], was broken": đủ hai dấu phẩy.
+#BOU H
+P Lorraine Hansberry took the title of her play A Raisin in the Sun from a poem by Langston Hughes. The poem asks what happens to a dream that is put ______ then offers several answers, none of them comforting.
++ off and
+- off, and, || Dấu phẩy sau "and" cắt liên từ khỏi động từ "offers".
+- off; and || Sau dấu chấm phẩy phải là mệnh đề độc lập; "then offers" không có chủ ngữ.
+- off, it || Hai câu độc lập nối bằng dấu phẩy.
+E Một chủ ngữ "The poem", hai động từ "asks... and then offers": không cần dấu.
+#FSS M
+P The street is closed to cars after dark, and people come to walk. Every one of the lanterns that hang over the old street ______ by hand, and no two of them have quite the same shape.
++ was made
+- were made || Chủ ngữ là "Every one" (số ít), không phải "lanterns".
+- have been made || "have" không đi với "Every one".
+- being made || Không phải động từ chia thì; mệnh đề thiếu động từ chính.
+E "Every one of the lanterns" là số ít → "was made".
+#FSS H
+P In 1913, Rabindranath Tagore became the first writer from Asia to win the Nobel Prize in Literature, but at home he was loved above all for his music. He wrote more than two thousand songs, one of which ______ the national anthem of India and another that of Bangladesh.
++ is now
+- are now || "one of which" là số ít.
+- being now || Mệnh đề quan hệ cần động từ chia thì.
+- having been || Mệnh đề quan hệ cần động từ chia thì.
+E "one of which" + động từ số ít: "is now".
+#FSS M
+P The two bakers had been partners for years, but they could not agree on anything, and in the end each of them opened a shop of ______ own on the same street.
++ his
+- there || "there" chỉ nơi chốn, không phải sở hữu.
+- they're || "they're" = "they are".
+- its || "its" không dùng cho người.
+E "each of them" → sở hữu "his own"; ba từ kia sai loại từ.
+#TRA M
+P A castle on a hill is easy to defend, but it has one weakness, which is water. An army that could not break the walls had only to sit down and wait. ______ the builders of many castles began by digging a well, sometimes through a hundred meters of rock, before they laid a single stone of the walls.
++ For this reason,
+- All the same, || Việc đào giếng là hệ quả của điểm yếu, không trái với nó.
+- By comparison, || Không có phép so sánh nào.
+- In other words, || Câu sau nêu một hành động mới, không diễn đạt lại.
+E Điểm yếu là nước → VÌ THẾ đào giếng trước tiên.
+#TRA H
+P Critics complained that the new bridge was ugly, that it blocked the view, and that it had cost twice what was promised. All of this was true. ______ twenty thousand people a day now crossed the river in four minutes instead of forty, and none of them wrote to the newspapers.
++ It was also true that
+- It followed that || Việc đi nhanh hơn không suy ra từ các lời chê.
+- It was therefore denied that || Không ai phủ nhận điều này, và các lời chê không dẫn tới sự phủ nhận.
+- It was for this reason that || Cầu xấu và đắt không phải lý do người ta qua sông nhanh.
+E "All of this was true" → CŨNG ĐÚNG là hai mươi nghìn người được lợi: đặt hai sự thật cạnh nhau.
+#TRA M
+P Cranberries do not grow in water, whatever the photographs suggest. They grow on low vines in sandy soil. ______ farmers flood the fields when the fruit is ripe, because cranberries float and can then be gathered from the surface.
++ In the fall, however,
+- For the same reason, || Đất cát khô không phải lý do để làm ngập ruộng.
+- In the same way, || Mọc trên cạn và ngập nước là hai điều trái nhau.
+- To put it briefly, || Câu sau nêu một việc mới, không tóm tắt.
+E Cây mọc trên cạn, NHƯNG vào mùa thu ruộng được làm ngập để thu hoạch: vì thế mới có những tấm ảnh kia.
+#SYN M
+N Earle Dickson worked for a company that made cotton and tape for hospitals.
+N His wife, Josephine, often cut or burned her fingers in the kitchen.
+N The bandages of the time were large and hard to put on with one hand.
+N In 1920, he stuck small pieces of cotton to a strip of tape so that she could cut off a piece and use it herself.
+N His company began to sell the strips as Band-Aids.
+Q The student wants to explain what problem led Dickson to his invention. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Dickson's wife often hurt her fingers in the kitchen, and the bandages of the time were hard to put on with one hand.
+- Dickson worked for a company that made cotton and tape for hospitals and that later sold his invention as Band-Aids. || Nói về công ty, không nêu vấn đề nào.
+- In 1920, Dickson stuck small pieces of cotton to a strip of tape from which a piece could be cut off when it was needed. || Nói cách LÀM, không nói vấn đề dẫn tới nó.
+- Dickson's company, which had made large bandages for hospitals, began to sell small ones to people at home. || Nói việc bán hàng, không nói vì sao ông nghĩ ra.
+E "what problem": vợ hay bị đứt tay + băng cũ KHÓ tự quấn bằng một tay.
+#SYN H
+N Blueberries were gathered only in the wild until the early twentieth century.
+N Farmers believed that they could not be grown in fields.
+N Elizabeth White, whose family had a farm in New Jersey, paid people to bring her wild bushes with very large berries.
+N Frederick Coville, a botanist, had found that blueberries need acid soil.
+N Working together, they sold the first farmed blueberries in 1916.
+Q The student wants to emphasize that White and Coville each contributed something different to their success. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ White collected wild bushes with unusually large berries, and Coville knew what kind of soil blueberries need.
+- White and Coville, working together, sold the first blueberries that had been grown on a farm in 1916. || Chỉ nói thành công chung, không nói mỗi người góp gì.
+- White, whose family had a farm in New Jersey, paid people to bring her wild bushes with very large berries. || Chỉ nói về một người.
+- Although farmers believed that blueberries could not be grown in fields, White and Coville proved them wrong. || Nói hai người như một, không tách đóng góp.
+E Mỗi người một phần: White có GIỐNG cây tốt, Coville có hiểu biết về ĐẤT.

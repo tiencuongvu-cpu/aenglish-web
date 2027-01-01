@@ -1,0 +1,229 @@
+#WIC H
+P The minutes of the meeting record that "there was a full and frank exchange of views." Nobody reading this sentence has been lied to. Views were exchanged, and they were certainly frank. Yet those who were in the room remember that a chair was thrown, and anyone who has read many such documents will have guessed as much, since a meeting at which people merely disagreed is said to have been "productive." The secretary's sentence is not false. It is only ______.
++ discreet
+- mistaken || "Nobody... has been lied to": câu ấy không sai.
+- spiteful || Câu ấy che bớt chứ không làm xấu mặt ai.
+- original || Ngược: ai đọc nhiều biên bản đều quen kiểu câu này.
+E Không nói dối, chỉ không nhắc cái ghế bị ném: câu viết KÍN ĐÁO.
+#WIC X
+P Of Vaslav Nijinsky's dancing, no film has ever been found. What we have are photographs, for which he had to hold still, and the words of people who had been in the theater. He leapt, they wrote, and paused in the air before he came down. Every dancer since has been measured against those leaps and has been found wanting. It is no insult to Nijinsky to observe that, with each year that passes, his leaps grow a little higher, now that there is nobody left who could ______ them.
++ dispute
+- envy || Các vũ công đời sau vẫn có thể ghen tị; điều đó cũng không làm cú nhảy "cao" thêm.
+- applaud || Việc không ai vỗ tay không giải thích vì sao lời kể ngày càng phóng đại.
+- finance || Không liên quan tới tiền.
+E Không phim, không còn nhân chứng: không ai BÁC được nên huyền thoại cứ lớn dần.
+K "his leaps grow a little higher" là nói về LỜI KỂ. Hỏi: thiếu điều gì thì lời kể được tự do phóng đại?
+#WIC H
+P A hundred years ago, swollen necks were a common sight in the valleys of Switzerland, where the soil contains almost no iodine. Then iodine was added to table salt, and within a generation the swellings had gone. They went so completely that few people now living have seen one or could say why the salt is treated at all. Some shoppers have begun to choose salt without iodine, and doctors are starting to worry. The remedy has worked so well as to appear ______.
++ unnecessary
+- miraculous || Không ai thán phục nó; người ta đã quên vì sao có nó.
+- unavailable || Muối có i-ốt vẫn được bán; người mua chọn loại khác.
+- traditional || Lâu đời không giải thích việc người mua bỏ nó.
+E Bệnh biến mất tới mức không ai còn nhớ → thuốc trông như THỪA.
+#WIC X
+P "It reads as though it had been written in English" is the kindest thing that most reviewers can think of to say about a translated novel. Consider what is being praised. A pianist would not thank a critic for writing that one could hardly tell that anybody was playing. The translator has made ten thousand choices, and the reviewer's compliment is that none of them shows. It is an art in which the reward for success is to be ______.
++ overlooked
+- imitated || Không nói người khác bắt chước dịch giả.
+- misquoted || Không ai trích sai.
+- overworked || "ten thousand choices" là công sức bỏ ra, không phải phần thưởng.
+E Lời khen là không thấy dấu vết dịch giả: làm tốt thì BỊ BỎ QUA.
+K Phép so sánh với nghệ sĩ piano cho biết điều gì thiệt thòi: không ai nhận ra có người đang làm việc.
+#WIC H
+P Sometime in late antiquity, an irritated teacher of Latin drew up a list of more than two hundred words that people got wrong. Say "speculum," it instructs, not "speclum"; say "auris," not "oricla." His pupils seem to have paid no attention. It was the wrong forms, and not the right ones, that grew into the Italian and French words for "mirror" and "ear." A list that was made to stop a change in the language is now valued as the best ______ of it.
++ record
+- defense || Người thầy chống lại sự thay đổi, không bênh vực nó.
+- cause || Danh sách không gây ra thay đổi; học trò không để ý tới nó.
+- parody || Ông viết nghiêm túc, không nhại.
+E Liệt kê lỗi để ngăn, hóa ra thành BẢN GHI CHÉP tốt nhất về cách người ta thật sự nói.
+#TSP H
+P The following text is from William Shakespeare's Sonnet 65, published in 1609. Since brass, nor stone, nor earth, nor boundless sea, / But sad mortality o'er-sways their power, / How with this rage shall beauty hold a plea, / Whose action is no stronger than a flower?
+Q Which choice best states the main purpose of the text?
++ To ask how something delicate can last when even the strongest things cannot
+- To ask why people value delicate things more than they value strong ones || Không so sự quý trọng; câu hỏi là về việc TỒN TẠI.
+- To claim that beauty lasts longer than brass or stone because it is alive || Ngược: đồng, đá còn không bền thì cái đẹp "no stronger than a flower" sao bền được.
+- To claim that the earth and the sea are the only things that death cannot change || Đất và biển cũng bị "sad mortality" thắng.
+E Đồng, đá, đất, biển đều thua cái chết → cái đẹp mong manh như hoa làm sao CHỐNG nổi?
+#TSP X
+P In July 1885, a nine-year-old boy named Joseph Meister, who had been bitten by a mad dog, was brought to Louis Pasteur in Paris. Pasteur had a vaccine for rabies that he had tried only on animals. He hesitated and then had it given to the boy, who lived. The case made Pasteur a hero. **Strictly speaking, it proved very little.** Most people who are bitten by mad dogs never fall ill, and nobody could say which kind Joseph was. The proof came later, and less dramatically, from the records of thousands of patients.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It limits what can be concluded from an event, and the sentences after it give the reason and say what was needed.
+- It questions whether an event took place, and the sentences after it describe the evidence that was found later. || Không ai nghi ngờ việc cậu bé được tiêm và sống sót.
+- It argues that an event was unimportant, and the sentences after it explain why it has been remembered. || Nói "proved very little", không phải không quan trọng; ca bệnh làm ông thành anh hùng.
+- It criticizes a decision, and the sentences after it describe the harm that the decision did to others. || Không phê phán quyết định nào; không có tác hại.
+E Cậu bé sống, nhưng đa số người bị cắn vốn không phát bệnh: một ca CHƯA CHỨNG MINH được gì; cần hồ sơ hàng nghìn người.
+K "Strictly speaking" = xét chặt chẽ. Nó không phủ nhận sự việc mà thu hẹp kết luận.
+#CTC X
+P1 Every December, people spend billions on presents that the receivers would not have bought for themselves. Ask a man what he would have paid for the sweater that his aunt chose, and he will name about four fifths of what she spent. The rest is simply lost. An envelope of money would have done the same work at no waste.
+P2 My grandmother gave me a dictionary when I was eight. I could not have told you what I would have paid for it. Long afterward, I understood that she had thought that I would be a person who needed one. Had she handed me the money, I should have had the same number of coins and no idea that anybody had been thinking about me.
+Q Based on the texts, how would the author of Text 2 most likely respond to the reasoning in Text 1?
++ By suggesting that it leaves out something valuable that a present can tell the person who receives it
+- By suggesting that the receivers of presents usually misjudge how much the presents cost in a store || Text 2 không bàn việc đoán sai giá trong cửa hàng.
+- By suggesting that presents are wasted on children but may be worth their price to adults || Chính món quà tặng đứa trẻ tám tuổi lại có giá trị.
+- By suggesting that money is the better present when the giver does not know the receiver well || Text 2 nói tiền không truyền được điều gì; không đưa ra ngoại lệ này.
+E Cuốn từ điển nói cho đứa trẻ biết bà NGHĨ GÌ về nó; phép tính của Text 1 không tính tới điều đó.
+K Text 2 không cãi con số "four fifths". Nó chỉ ra một giá trị mà con số ấy không đo.
+#CID H
+P The following text is from Emily Dickinson's poem "I dwell in Possibility," written around 1862. The speaker is comparing poetry, which she calls "Possibility," with prose. I dwell in Possibility – / A fairer House than Prose – / More numerous of Windows – / Superior – for Doors –
+Q Based on the text, what advantage does the speaker find in poetry?
++ It is more open than prose is.
+- It is easier to enter than prose is, but less beautiful. || Ngược ở vế sau: "A fairer House".
+- It gives the speaker more protection than prose does. || Nhiều cửa sổ, cửa ra vào là thông thoáng, không phải che chắn.
+- It takes less time to make than prose does. || Không nói gì về thời gian viết.
+E Nhà có NHIỀU cửa sổ và cửa tốt hơn: thơ MỞ hơn, nhìn ra và đi lại được nhiều lối hơn.
+#CID X
+P In 2005, a date seed that had lain for about two thousand years in the ruins of a fortress by the Dead Sea was planted, and it grew. The tree proved to be male and could bear no fruit. More seeds were planted, a few of them grew into females, and in 2020 one of these gave dates. Newspapers wrote that we could now taste what the ancients had tasted. Not exactly. Farmers of that time, like those of today, did not grow their best trees from seed. They cut shoots from a tree that they liked, and every shoot became the same tree again. A seed has two parents, and, like a child, it repeats neither.
+Q According to the text, why might the dates of 2020 taste different from those that the ancients ate?
++ The tree that bore them was grown from a seed and so was not a copy of an ancient farmer's tree.
+- The seed from which the tree was grown had been damaged during two thousand years in the ruins. || Hạt vẫn mọc tốt; không nói hạt bị hư.
+- The ancient farmers grew their trees from seeds that had been chosen for the taste of their fruit. || Ngược: họ trồng bằng CHỒI, không bằng hạt.
+- The soil and the weather near the Dead Sea are no longer what they were two thousand years ago. || Có thể đúng ngoài đời nhưng đoạn không nhắc tới.
+E Chồi = bản sao của cây mẹ; hạt có hai cha mẹ và "repeats neither": cây mọc từ hạt KHÔNG PHẢI bản sao cây xưa.
+K "According to the text": chỉ nhận lý do có trong đoạn, dù lý do khác nghe rất hợp lý.
+#COT X
+P Recordings show that orchestras have played the same symphonies more and more slowly since about 1950. Many listeners blame a change in taste. Musicologist Ingrid Solheim claims that the cause is instead the size of the halls that were built after that date. In a very large hall, echoes blur fast passages, and conductors slow down to keep the music clear.
+Q Which finding, if true, would most directly support Solheim's claim?
++ Conductors who recorded the same symphony in both a small old hall and a large new one in the same year played it more slowly in the large one.
+- Conductors who recorded the same symphony in both 1950 and 1980, each time in the same small hall, played it more slowly in 1980. || Hội trường không đổi mà vẫn chậm đi: ủng hộ lý do THỊ HIẾU.
+- Conductors who recorded symphonies in large new halls said that listeners of the time preferred slow performances. || Cũng chỉ về thị hiếu, không phải kích thước hội trường.
+- Conductors who recorded symphonies after 1950 worked in large new halls more often than conductors before 1950 did. || Hai điều cùng xảy ra, nhưng chưa cho thấy hội trường GÂY RA sự chậm.
+E Cùng nhạc trưởng, cùng bản nhạc, cùng năm (thị hiếu như nhau), chỉ khác HỘI TRƯỜNG → chậm hơn ở hội trường lớn.
+K Muốn tách hai nguyên nhân thì giữ yên cái này, thay đổi cái kia. Đáp án 2 làm ngược lại.
+#COT X
+P "Song: To Celia" is a 1616 poem by Ben Jonson. In the poem, the speaker recalls that he once sent the lady a wreath of roses. A student claims that the speaker turns what appears to have been a rejection into a compliment to the lady.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "But thou thereon didst only breathe, / And sent'st it back to me; / Since when it grows, and smells, I swear, / Not of itself, but thee."
+- "I sent thee late a rosy wreath, / Not so much honouring thee / As giving it a hope, that there / It could not withered be." || Lúc gửi hoa đi, chưa có sự từ chối nào.
+- "Drink to me only with thine eyes, / And I will pledge with mine" || Lời tán tỉnh mở đầu, không nhắc tới hoa hay từ chối.
+- "The thirst that from the soul doth rise / Doth ask a drink divine" || Nói về nỗi khát của tâm hồn.
+E "sent'st it back to me" = bị TRẢ LẠI; "smells... Not of itself, but thee" = hoa nay thơm mùi nàng: LỜI KHEN.
+K Nhận định có hai phần (bị từ chối + khen). Gạch chân từng phần trong trích dẫn trước khi chọn.
+#COQ X
+T Percentage of Schoolchildren with Goiter in Two Towns
+R Town|1920|1935|1950
+R Arlen|38|4|3
+R Brack|40|5|21
+P Goiter, a swelling of the neck, appears where food contains too little iodine. In 1922, the towns of Arlen and Brack both began to sell salt to which iodine had been added. In 1936, the council of Brack decided that goiter had been conquered and that the treated salt was no longer worth its price. Arlen went on selling it. Physician Karin Dahlqvist argues that the council had mistaken a disease that was being held back for one that had been cured. The record bears her out: ______
+Q Which choice most effectively uses data from the table to support Dahlqvist's argument?
++ between 1935 and 1950, the percentage of schoolchildren with goiter rose from 5 to 21 in Brack, while in Arlen it stayed low.
+- between 1920 and 1935, the percentage of schoolchildren with goiter fell from 40 to 5 in Brack and from 38 to 4 in Arlen. || Đây chính là số liệu khiến hội đồng tưởng bệnh đã hết.
+- in 1950, the percentage of schoolchildren with goiter in Brack was still only about half of what it had been in 1920. || Số liệu đúng nhưng nghe như lời bênh vực hội đồng.
+- in each of the three years, the percentage of schoolchildren with goiter was higher in Brack than it was in Arlen. || Chênh một, hai điểm ở hai năm đầu không nói gì về việc ngừng bán muối.
+E Brack ngừng muối → 5 lên 21; Arlen giữ muối → 4 còn 3: bệnh chỉ bị GIỮ LẠI, chưa khỏi.
+K Chọn khoảng thời gian bao lấy sự kiện (1936), rồi so với thị trấn không thay đổi.
+#INF H
+P Restorers who cleaned the ceiling of a chapel in Umbria were accused of ruining it. The colors that emerged were as bright as a parrot's, and critics insisted that the dark layer that had been washed away was no dirt but shading, which the painter himself had added last of all. The restorers pointed to the plaster. It had begun to crack about fifty years after the painter's death, when an earthquake shook the building. The dark layer had not merely lain on both sides of the cracks. It had run down inside them. It must therefore have been ______
+Q Which choice most logically completes the text?
++ formed long after the painter had finished.
+- added by the painter on the last day of his work. || Khi ông còn sống chưa có vết nứt, nên lớp tối không thể chảy vào trong.
+- darker on the day of the earthquake than it is now. || Không có chi tiết nào về độ đậm nhạt theo thời gian.
+- used by the painter to hide cracks in the plaster. || Vết nứt xuất hiện năm mươi năm SAU khi ông mất.
+E Lớp tối nằm TRONG vết nứt → có sau vết nứt → có sau khi họa sĩ mất hàng chục năm.
+#INF X
+P Two bakers in one town each claim to have invented a certain cake. The first shows a recipe in his grandfather's handwriting that is dated 1902. The second shows a newspaper of 1911 in which a visitor praises the cake at her great-grandmother's shop. The town's historian has looked at both and smiles. An advertisement of 1898, she notes, offers the cake at a shop that belonged to neither family, and it calls the cake "the old favorite." Whoever invented it, the evidence that the bakers have brought forward settles nothing except ______
+Q Which choice most logically completes the text?
++ how early each of their families was making it.
+- which of their families was the first to make it. || Quảng cáo 1898 cho thấy đã có người khác làm trước cả hai.
+- that one of the two documents is a forgery. || Cả hai có thể thật; chúng không mâu thuẫn nhau.
+- that the cake was better in the past than it is now. || Không ai so sánh vị bánh xưa và nay.
+E Công thức 1902 và bài báo 1911 chỉ chứng minh nhà họ ĐÃ LÀM bánh từ lúc ấy, không chứng minh họ nghĩ ra nó.
+K "settles nothing except" = điều nhỏ nhất mà bằng chứng thật sự chứng minh. Đừng chọn điều người ta MUỐN nó chứng minh.
+#BOU H
+P Tin cans were being sold in England by about 1813. The can opener was not patented until the 1850s, and for the forty years in between, the instructions on the lid were ______ round the top near the outer edge with a chisel and hammer."
++ simple: "Cut
+- simple, "cut || Câu dẫn đã trọn ý ("were simple"): phải mở lời trích bằng dấu hai chấm.
+- simple "Cut || Thiếu dấu giữa câu dẫn trọn ý và lời trích.
+- simple; "Cut || Dấu chấm phẩy không dùng để giới thiệu lời trích.
+E "the instructions... were simple" là câu trọn ý, lời trích nêu nội dung → dấu hai chấm.
+#BOU X
+P What the explorers took for the mouth of a river that would lead them to the other side of the ______ a bay so wide that they sailed in it for eleven days before they met the far shore.
++ continent was
+- continent, was || Dấu phẩy cắt chủ ngữ (cả cụm "What... continent") khỏi động từ "was".
+- continent; was || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "was".
+- continent was, || Dấu phẩy cắt động từ "was" khỏi phần bổ nghĩa "a bay so wide...".
+E Chủ ngữ là cả mệnh đề danh từ "What the explorers took for... continent"; động từ "was" theo ngay sau, không dấu.
+K Chủ ngữ dài bao nhiêu cũng không được ngăn với động từ bằng một dấu phẩy lẻ.
+#BOU H
+P The architect drew the staircase first and the rest of the house afterward, because she believed that people remember how they entered a ______ and that they forget, within a day or two, almost everything else about it.
++ building
+- building, || "believed that... and that...": hai mệnh đề "that" song song, không tách bằng dấu phẩy.
+- building; || Sau dấu chấm phẩy phải là mệnh đề độc lập; "and that they forget" thì không.
+- building: || Dấu hai chấm cắt đôi hai tân ngữ song song của "believed".
+E "believed that people remember... and that they forget...": hai tân ngữ nối bằng "and", không dấu.
+#BOU X
+P The report that she published in 1871 is only nine pages long. The botanist, whose notebooks had been lost in a shipwreck, had nothing left but the plants ______ these, as it happened, were enough.
++ themselves;
+- themselves, || Dấu phẩy không nối được hai câu độc lập.
+- themselves || Hai câu dính liền.
+- themselves, and, || Dấu phẩy sau "and" cắt liên từ khỏi chủ ngữ "these".
+E Hai câu độc lập: "The botanist... had nothing left but the plants themselves" và "these... were enough" → dấu chấm phẩy.
+K "as it happened" đã có đủ hai dấu phẩy của nó; chỗ trống chỉ còn một việc là nối hai câu.
+#FSS H
+P Neither the letters that the poet wrote to her publisher nor the diary that she kept for sixty years ______ any mention of the long illness about which her friends wrote so often.
++ makes
+- make || Với "neither... nor", động từ theo chủ ngữ GẦN hơn: "the diary" (số ít).
+- have made || Số nhiều, sai với "the diary".
+- are making || Số nhiều, sai với "the diary".
+E "Neither A nor B": động từ hợp với B = "the diary" → "makes".
+#FSS X
+P Every tourist who walks along the cliff takes the same photograph. Long after it had stopped being useful, ______
++ the lighthouse was still painted every spring by the two old men who had once kept its lamp.
+- the two old men who had once kept its lamp still painted the lighthouse every spring. || "it" ở cụm đầu sẽ chỉ hai ông già: sai cả số lẫn nghĩa.
+- painting the lighthouse every spring was still a habit of the two old men who had once kept its lamp. || Chủ ngữ là việc sơn; việc sơn không phải thứ "had stopped being useful".
+- every spring, the two old men who had once kept its lamp still painted the lighthouse. || Đại từ "it" phải chờ tới cuối câu, và chủ ngữ là hai ông già.
+E "it had stopped being useful" phải chỉ vật là chủ ngữ ngay sau đó: "the lighthouse".
+K Mệnh đề đầu có "it": hỏi "it" là cái gì, rồi tìm đáp án đặt đúng vật đó làm chủ ngữ.
+#FSS H
+P Eleven designs for the new pump were entered in the contest. The committee praised the young engineer's design for its simplicity, its low cost, and ______
++ its ability to be repaired with ordinary tools.
+- that it could be repaired with ordinary tools. || Hai mục đầu là cụm danh từ "its...": mục thứ ba phải cùng dạng.
+- it could be repaired with ordinary tools. || Là một câu, không song song với "its simplicity, its low cost".
+- being able to be repaired with ordinary tools. || Dạng "-ing" phá vỡ chuỗi "its + danh từ".
+E Song song: "its simplicity, its low cost, and its ability...".
+#TRA H
+P Pressure cookers sold in the early 1940s were made in a hurry, and some of them exploded. The design was soon corrected. A modern pressure cooker has three separate devices to let out the steam, and accidents are extremely rare. ______ many cooks still keep their distance, and nearly all of them can tell you about an aunt whose soup ended up on the ceiling.
++ A bad reputation, however, outlives its causes:
+- A good design, in other words, wins people over: || Ngược: nhiều người vẫn sợ dù thiết kế đã tốt.
+- A long history, as a result, is no guarantee of quality: || Nồi ngày nay có chất lượng tốt; câu sau nói về nỗi sợ.
+- A family recipe, for instance, is hard to forget: || Người dì được nhắc vì vụ nổ, không phải vì công thức.
+E Nguyên nhân (nồi nổ) đã hết mà người ta VẪN sợ: tiếng xấu sống lâu hơn nguyên nhân.
+#TRA X
+P The philosopher is often quoted as saying that it is better to be unhappy and wise than to be happy and a fool. The sentence does occur in his book. He puts it into the mouth of a character whom the other speakers find ridiculous, and, two pages later, he takes it apart. ______ it is printed on mugs.
++ Under his name, nevertheless,
+- For this reason, naturally, || Việc ông bác câu ấy không phải lý do để in nó lên cốc.
+- At his request, accordingly, || Không có yêu cầu nào của ông.
+- In its place, moreover, || Chính câu ấy được in, không phải câu khác thay thế.
+E Ông không hề tán thành câu ấy, THẾ MÀ nó vẫn được in dưới TÊN ÔNG.
+K Hai phần của cụm đều phải hợp: "under his name" (gán sai cho ông) và "nevertheless" (trái ngược).
+#TRA H
+P Margarine was once yellowed with dye so that it would look like butter. Dairy farmers in the United States objected, and by 1900 many states had forbidden the sale of yellow margarine. The makers obeyed the law. ______ they sold it white, with a small packet of yellow dye in the same box, and left the mixing to the customer.
++ To the letter, that is:
+- To the contrary, rather: || Bán trắng kèm gói màu không trái với "obeyed the law"; họ vẫn theo đúng chữ của luật.
+- To begin with, then: || Không có bước thứ hai nào theo sau.
+- To their credit, at last: || Giọng câu mỉa mai: họ lách luật, không đáng khen.
+E Luật cấm bán margarine VÀNG; họ bán TRẮNG kèm gói màu: tuân luật đúng từng CHỮ mà lách tinh thần.
+#SYN X
+N Five ships of the fleet were lost in a storm in 1628.
+N Ship A was found in 1990 with bronze guns marked with a crown.
+N Ship B was found in 2004 with plates and coins but no guns.
+N Records say that only the flagship carried bronze guns.
+N Records say that the guns of the other four ships were made of iron.
+N Iron guns were often recovered by divers in the seventeenth century.
+Q The student wants to explain why Ship A is believed to have been the flagship. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Ship A carried bronze guns, and, according to the records, the flagship was the only ship of the fleet that did.
+- Ship A carried bronze guns that were marked with a crown, whereas Ship B was found with plates and coins but no guns. || Ship B không có súng chưa nói lên gì: súng sắt có thể đã bị vớt từ trước.
+- Ship A was found in 1990, fourteen years before Ship B, and its guns were marked with a crown. || Thứ tự tìm thấy không liên quan tới soái hạm.
+- Ship A was one of five ships that were lost in a storm in 1628, and the guns of four of them were made of iron. || Chưa nói súng của Ship A làm bằng gì, nên lập luận bị đứt.
+E Hai mảnh phải ghép: Ship A có súng ĐỒNG + CHỈ soái hạm có súng đồng.
+K Lập luận nhận dạng cần một đặc điểm và một câu "chỉ X mới có đặc điểm ấy".
+#SYN H
+N Kevlar is a fiber that is five times as strong as steel of the same weight.
+N Stephanie Kwolek, a chemist, discovered it in 1965.
+N She had mixed a liquid that was thin and cloudy, unlike the thick, clear liquids from which fibers were usually made.
+N The technician who ran the spinning machine refused at first to use it.
+N She persuaded him, and the fiber that came out did not break.
+Q The student wants to emphasize that Kwolek's discovery depended on her refusal to throw away something that looked wrong. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although her liquid was thin and cloudy, unlike those from which fibers were usually made, Kwolek insisted on having it spun, and the result was Kevlar.
+- In 1965, the chemist Stephanie Kwolek discovered Kevlar, a fiber that is five times as strong as steel of the same weight. || Chỉ nói phát hiện gì, không nói về sự kiên quyết của bà.
+- Fibers are usually made from thick, clear liquids, but Kevlar was made from a liquid that was thin and cloudy. || Có điều lạ, thiếu việc bà KHÔNG chịu bỏ nó đi.
+- The technician who ran the spinning machine refused at first to use the liquid from which Kevlar was later made. || Nói về sự từ chối của người thợ, không phải của Kwolek.
+E Cần đủ hai ý: chất lỏng TRÔNG SAI + bà NHẤT QUYẾT đem đi kéo sợi.

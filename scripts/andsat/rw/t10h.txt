@@ -121,7 +121,7 @@ E Đuôi dài có ích cho con mái chỉ vì nó TỐN KÉM nên báo đúng s�
 P Chemist Alice Ball was only twenty-three when she developed the first effective treatment for leprosy that could be injected. She died the next year, before she had published it, and the president of her college went on with the ______ her name appeared nowhere in his articles, and it was decades before the university acknowledged whose method it had been.
 + work;
 - work, || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
-- work || Hai câu dính liền.
+- work || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - work, however, || "However" không nối được hai mệnh đề độc lập bằng phẩy: vẫn là comma splice.
 E "The president... went on with the work" và "her name appeared nowhere in his articles" đều là câu đủ: chấm phẩy.
 #BOU H
@@ -135,7 +135,7 @@ E Xương câu: "the guild of the town's bakers devoted far more of its time". M
 P Of all the sentences that Justice Robert Jackson wrote in his years on the Supreme Court, the one that lawyers quote most often is a joke. It comes from an opinion of 1953 on the limits of the Court's own power, and it concerns the justices ______ "We are not final because we are infallible," he wrote, "but we are infallible only because we are final."
 + themselves.
 - themselves, || Phần trích là câu độc lập có "he wrote" riêng; phẩy tạo comma splice.
-- themselves || Hai câu dính liền.
+- themselves || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - themselves, that || "That" không dẫn được lời trích trực tiếp kèm "he wrote".
 E "It concerns the justices themselves" là câu đủ, và câu trích tự có chủ ngữ, động từ và "he wrote": tách bằng dấu chấm.
 #BOU X

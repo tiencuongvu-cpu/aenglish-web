@@ -23,6 +23,6 @@ E Cả mệnh đề "What historians ... appreciate" làm chủ ngữ và đư�
 P When ice sheets withdraw, they leave behind basins that fill with meltwater and remain cut off from other bodies of water for thousands of years. Such isolation can produce unusual animals. In the shallow lakes left behind by the retreating glacier ______ a species of shrimp found nowhere else on the continent. Biologists have counted it in only six of the lakes, all of them less than three meters deep.
 + lives
 - live || Câu đảo ngữ. Chủ ngữ là "a species" (số ít) đứng sau động từ, không phải "lakes".
-- living || Mất động từ chính.
+- living || Living thiếu is đứng trước nên không làm động từ chính, câu thành câu cụt.
 - have lived || Số nhiều, không khớp "a species".
 E Đảo lại cho xuôi: "A species of shrimp ... lives in the shallow lakes". Mở đầu bằng cụm giới từ là dấu hiệu chủ ngữ nằm phía sau.

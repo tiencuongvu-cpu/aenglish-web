@@ -27,7 +27,7 @@ Q The student wants to challenge the common account of the dodo's extinction and
 + With few dodo bones among the settlers' food remains, egg-eating rats and pigs are a likelier cause of the extinction than hunting is.
 - With few dodo bones among the settlers' food remains, it is unlikely that the birds were hunted to extinction in order to provide meat. || Bác thuyết cũ, thiếu nguyên nhân mới.
 - Rats and pigs that came on ships ate the eggs of the dodo, which disappeared from the island within 64 years of the first Dutch landing. || Có nguyên nhân, không cho biết đang bác điều gì.
-- Although several sailors wrote that its meat was tough and unpleasant, the dodo was hunted for food until the last of the birds had died. || Giữ nguyên thuyết cũ.
+- Although several sailors wrote that its meat was tough and unpleasant, the dodo was hunted for food until the last of the birds had died. || Vẫn giữ thuyết bị săn để ăn, trong khi mục tiêu là bác thuyết đó.
 K Hai việc: CHALLENGE (cần nhắc thuyết săn bắn + bằng chứng chống lại) và OFFER (cần nguyên nhân thay thế). Đáp án làm một nửa rất tốt vẫn là đáp án sai.
 E Ít xương trong rác thức ăn (chống thuyết săn) + chuột, lợn ăn trứng (nguyên nhân thay).
 #SYN X
@@ -126,7 +126,7 @@ Q The student wants to describe Simard's result without favoring either interpre
 - In Simard's study, fungi in the soil directed more carbon to fir seedlings that had been shaded than to unshaded ones. || "Fungi directed": đứng về phe nấm.
 - In Simard's study, scientists disagreed about whether trees help one another or are controlled by fungi in the soil. || Nói về tranh cãi, không tả kết quả; lại sai nơi xảy ra tranh cãi.
 K Tìm CHỦ NGỮ và ĐỘNG TỪ của từng đáp án: ai đang chủ động? Birches sending, fungi directed đều ngầm chọn phe. Chỉ "seedlings received" là trung lập.
-E Received không nói ai điều khiển.
+E Đáp án chỉ dùng received, tức là nêu kết quả đo được mà không nói cây tự giúp nhau hay nấm điều khiển. Các đáp án khác đều nghiêng về một phía hoặc không nêu kết quả.
 #SYN X
 N The city of Oslen tested free bus travel for one year.
 N The number of bus trips rose by 38%.

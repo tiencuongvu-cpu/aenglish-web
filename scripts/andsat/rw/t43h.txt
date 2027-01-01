@@ -132,7 +132,7 @@ P The lighthouse keeper was asked, when he retired, whether he had ever been ___
 + lonely;
 - lonely? || Câu hỏi gián tiếp ("was asked... whether...") không dùng dấu hỏi.
 - lonely, || Dấu phẩy không nối được hai câu độc lập.
-- lonely || Hai câu dính liền.
+- lonely || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Câu hỏi gián tiếp là câu kể; câu sau là mệnh đề độc lập thứ hai → dấu chấm phẩy.
 #BOU X
 P A dictionary is often imagined as a court in which words are tried. Its editors, who spend their days reading menus, court records, and the letters of strangers to find out how words are in fact ______ it as a kind of diary.

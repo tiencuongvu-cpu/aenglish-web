@@ -125,14 +125,14 @@ E Nước sắp tuyên bố độc lập mà bà vẫn phải mua đinh: việc 
 P The fishermen of the island never learned to ______ they believed that it was useless, since a man who fell into water so cold would be dead within minutes. Their sons are taught in a warm pool on the mainland. The old men watch them from the side with their coats on.
 + swim;
 - swim, || Dấu phẩy không nối được hai câu độc lập.
-- swim || Hai câu dính liền.
+- swim || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - swim and, || Dấu phẩy sau "and" cắt liên từ khỏi mệnh đề của nó.
 E Hai câu độc lập có quan hệ chặt: dùng dấu chấm phẩy.
 #BOU H
 P Toni Morrison was working as an editor and raising two sons when she wrote her first novel, The Bluest ______ rose at four in the morning, before the children were awake, in order to do it. Twenty-three years later she won the Nobel Prize.
 + Eye. She
 - Eye, she || Dấu phẩy không nối được hai câu độc lập.
-- Eye she || Hai câu dính liền.
+- Eye she || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - Eye, and, she || Dấu phẩy sau "and" cắt liên từ khỏi mệnh đề của nó.
 E "She rose at four..." là câu mới: dấu chấm.
 #BOU M

@@ -2,8 +2,8 @@
 P In late spring, beekeepers watch closely for signs of crowding. A strong colony may double in size within weeks, filling every cell with honey or young. When a honeybee colony outgrows ______ hive, about half of the workers leave with the old queen to look for a new site. The bees that stay behind raise a new queen of their own.
 + its
 - their || "A honeybee colony" là số ít.
-- it's || It's = it is.
-- they're || They're = they are.
+- it's || It's = it is: "outgrows it is hive" không có nghĩa.
+- they're || They're = they are, không phải từ chỉ sở hữu.
 E Colony (một đàn) → its, sở hữu, không có dấu phẩy trên.
 #FSS M
 P Marine biologists once thought that the deep sea was too dark for color to matter, but recent dives have shown that many species there are brilliantly red. ______ appear black at depth, where no red light reaches.
@@ -16,14 +16,14 @@ E Khi có nhiều danh từ số nhiều phía trước, đáp án gọi tên r�
 P A good translator must do more than replace words; ______ must decide which of a sentence's several meanings the author would least want to lose.
 + he or she
 - you || Đổi ngôi giữa chừng: câu trước nói về "a translator".
-- we || Đổi ngôi.
-- it || Translator là người.
+- we || We đổi ngôi giữa chừng, từ "a translator" sang "chúng ta".
+- it || It không dùng cho người, mà translator là người.
 E Đại từ phải cùng ngôi, cùng số với "a good translator".
 #FSS H
 P The two sisters founded the press in 1922, and it was Ada, not her sister, ______ set the type for the first forty books by hand.
 + who
 - whom || Whom làm tân ngữ. Ở đây từ cần điền là chủ ngữ của "set".
-- which || Which dùng cho vật.
+- which || Which dùng cho vật, còn Ada là người.
 - whose || Whose cần một danh từ theo ngay sau.
 E Thử thay: SHE set the type → who. Nếu thay bằng HER mới dùng whom.
 #FSS H

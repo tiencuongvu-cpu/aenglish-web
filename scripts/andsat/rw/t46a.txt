@@ -129,7 +129,7 @@ E Thuế chuyển sang tính theo HỘ → dân có lý do khai ít hộ; dân s
 P The archery teacher says little. Whether the arrow hits the target does not, she tells each new class on the first morning, concern ______ what concerns her is what the other arm was doing. By the end of the week, most of them have stopped looking at the far end of the field.
 + her;
 - her, || Dấu phẩy không nối được hai câu độc lập.
-- her || Hai câu dính liền.
+- her || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - her: and || Dấu hai chấm không đứng trước "and" nối hai câu như vậy.
 E Câu đầu: "Whether the arrow hits the target does not [...] concern her" là mệnh đề đủ; câu sau cũng vậy → dấu chấm phẩy.
 K Gạch phần chen "she tells each new class on the first morning": còn lại "Whether... does not concern her", một câu trọn vẹn.
@@ -137,7 +137,7 @@ K Gạch phần chen "she tells each new class on the first morning": còn lại
 P Ampersands are easy to overlook. The sign, which began as the Latin word "et" written in one stroke, was for a time recited by schoolchildren as the last letter of the ______ its English name is a worn-down form of what they said.
 + alphabet;
 - alphabet, || Dấu phẩy không nối được hai câu độc lập.
-- alphabet || Hai câu dính liền.
+- alphabet || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - alphabet, and, || Không có dấu phẩy sau "and".
 E Hai câu độc lập liên quan chặt → dấu chấm phẩy.
 #BOU H
@@ -145,13 +145,13 @@ P Edgar Degas painted dancers for thirty ______ was seldom at the performance it
 + years, but it
 - years but, it || Dấu phẩy phải đứng TRƯỚC "but".
 - years, it || Dấu phẩy một mình không nối được hai câu.
-- years it || Hai câu dính liền.
+- years it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Hai mệnh đề độc lập nối bằng dấu phẩy + "but"; "it was seldom... that" là câu chẻ.
 #BOU X
 P The dog walker has nine clients, and she speaks of them as if the dogs were the ones who paid. One is difficult about ______ will not be seen with a terrier; a third, who is very old, likes to be driven to the park and to look at it through the window.
 + rain; another
 - rain, another || Các mục của chuỗi đang ngăn bằng dấu chấm phẩy; dấu phẩy nối hai câu là sai.
-- rain another || Hai câu dính liền.
+- rain another || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - rain; another, || Dấu phẩy cắt chủ ngữ "another" khỏi động từ "will".
 E Chuỗi ba mệnh đề: "One is...; another will...; a third... likes...": dấu chấm phẩy, không dấu phẩy sau "another".
 K Nhìn chỗ nối thứ hai ("terrier; a third") để biết chuỗi dùng dấu gì, rồi dùng đúng dấu đó ở chỗ đầu.

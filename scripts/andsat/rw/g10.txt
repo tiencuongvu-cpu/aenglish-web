@@ -18,7 +18,7 @@ P For most of the twentieth century, a concrete dam blocked the lower river, and
 - returned || "Since + mốc" với việc kéo dài tới nay cần hiện tại hoàn thành.
 - return || Hiện tại đơn không đi với "since 2014".
 - had returned || Quá khứ hoàn thành cần một mốc quá khứ khác xảy ra sau đó.
-E Since 2014 → have returned.
+E "Since the dam was removed in 2014" nối một mốc quá khứ với hiện tại, nên dùng hiện tại hoàn thành: have returned.
 #FSS H
 P In the opening chapter of the novel, a young clerk finds a key in the pocket of a secondhand coat. By the end of the book, he ______ it in every door in the city, and the reader has begun to suspect that it opens none of them.
 + has tried

@@ -152,7 +152,7 @@ E "a bag..., none later than...; a cook's knife, still sharp; and a child's shoe
 P Whether the king ever read the letter that his brother had sent from prison is not ______ that he kept it, unopened or not, in the drawer beside his bed until he died is certain. His servants said that he sometimes took it out and held it to the lamp.
 + known;
 - known, || Dấu phẩy không nối được hai câu độc lập.
-- known || Hai câu dính liền.
+- known || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - known, and, || Dấu phẩy sau "and" cắt liên từ khỏi chủ ngữ "that he kept it...".
 E Hai câu độc lập: "Whether... is not known" và "that he kept it... is certain" (mệnh đề "that" làm chủ ngữ) → dấu chấm phẩy.
 K Tìm động từ chính của vế sau: "is certain". Nó cho biết cả cụm "that he kept it... died" là chủ ngữ.

@@ -132,7 +132,7 @@ E "The first photograph... was taken..." và "He took..." là hai câu độc l�
 #BOU E
 P Hummingbirds are the only birds that can fly ______ do so by turning their wings over at the end of each stroke, which happens as many as eighty times a second. This takes a great deal of energy, so a hummingbird may visit more than a thousand flowers in a single day.
 + backward; they
-- backward, they || Lỗi comma splice.
+- backward, they || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - backward they || Thiếu dấu giữa hai mệnh đề độc lập.
 - backward; and they, || Dấu phẩy sau "they" cắt chủ ngữ khỏi động từ "do".
 E Hai mệnh đề độc lập có ý gần nhau: chấm phẩy.

@@ -124,7 +124,7 @@ E Không phải vì phải ngồi lâu, mà vì họ quen nghĩ chân dung là p
 P The first traffic light in the world was put up in London in ______ it was lit by gas, and after a few weeks it blew up. The police officer who was working beside it was badly hurt. Nobody tried the idea again in the city for more than fifty years, and by then there was electricity.
 + 1868;
 - 1868, || Dấu phẩy không nối được hai câu độc lập.
-- 1868 || Hai câu dính liền.
+- 1868 || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - 1868 and, || Dấu phẩy sau "and" cắt liên từ khỏi mệnh đề của nó.
 E Hai câu độc lập: dấu chấm phẩy.
 #BOU M

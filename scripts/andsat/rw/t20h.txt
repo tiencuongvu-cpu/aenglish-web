@@ -123,14 +123,14 @@ E Loại trừ: không sắc hơn, không dùng khác, đá gần không cạn. 
 #BOU X
 P The astronomer had asked for one clear night, and she was given ______ by the time the clouds came in on the tenth, she had photographed the object so often that she could have drawn it from memory. The rest of the week was cloudy, and she did not mind at all.
 + nine;
-- nine, || Lỗi comma splice.
+- nine, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - nine || Thiếu dấu; người đọc sẽ hiểu nhầm "nine by the time".
 - nine, and, || Dấu phẩy sau "and" cắt sai khi không có phần chèn đóng lại.
 E Mệnh đề sau là "by the time..., she had photographed...": độc lập, nên cần chấm phẩy.
 #BOU X
 P Critics who call the novel plotless are not wrong, but they have mistaken a decision for a ______ nothing happens to the two sisters because, as the author tells us on the first page, everything already has. The reader is meant to watch two people live among the consequences.
 + defect:
-- defect, || Lỗi comma splice.
+- defect, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - defect || Thiếu dấu giữa hai mệnh đề độc lập.
 - defect that || "a defect that nothing happens" làm hỏng nghĩa và cấu trúc.
 E Phần sau giải thích vì sao sự thiếu cốt truyện là chủ ý: hai chấm.

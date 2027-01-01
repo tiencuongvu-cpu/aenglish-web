@@ -31,5 +31,5 @@ P Among the first to recognize the value of the weavers' account books was the h
 + who found
 - found || Hai động từ chia "was" và "found" không có từ nối.
 - finding || Song song hỏng: "finding ... and spent".
-- she found || Comma splice.
+- she found || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 E "and spent" đòi một động từ quá khứ song song phía trước, và cần từ nối vào câu chính: who found ... and spent.

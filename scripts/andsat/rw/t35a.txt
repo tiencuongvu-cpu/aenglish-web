@@ -145,7 +145,7 @@ E Câu sau giải thích lý do của câu trước: dấu hai chấm; "after re
 P The word "didgeridoo" does not come from any of the languages spoken by the people who ______ it seems to have been made up by English speakers in imitation of the sound. The people who play it have several names of their own for it, and these differ from one region to another.
 + invented the instrument;
 - invented the instrument, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- invented the instrument || Hai câu dính liền.
+- invented the instrument || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - invented, the instrument; || Dấu phẩy cắt động từ "invented" khỏi tân ngữ.
 E Hai câu độc lập gắn ý: dấu chấm phẩy; không có dấu giữa "invented" và "the instrument".
 #FSS E

@@ -14,7 +14,7 @@ Q Based on the texts, what would the author of Text 2 most likely suggest to tea
 + Encourage reading at home in place of some homework
 - Give homework only in the subjects that are hardest || Text 2 không phân biệt môn.
 - Ask parents to check homework every day after school || Không liên quan tới kết quả.
-- Give more tests so that homework will have an effect || Suy luận sai.
+- Give more tests so that homework will have an effect || Text 2 dùng điểm kiểm tra để đo tác dụng của bài tập, không đề nghị kiểm tra nhiều hơn.
 E Bài tập ít tác dụng, đọc vì thích thì có: nên khuyến khích đọc.
 #CTC M
 P1 The town should build a wall to protect the beach. Without one, winter storms will carry the sand away, and with it our summer visitors.
@@ -22,15 +22,15 @@ P2 Walls protect what stands behind them, not what lies in front. Waves strike a
 Q Based on the texts, the author of Text 2 would most likely say that the wall proposed in Text 1 would
 + hasten the loss that it is meant to prevent.
 - protect the beach but harm the buildings behind it. || Ngược: tường bảo vệ thứ ở phía sau.
-- cost more than the town earns from its visitors. || Không nói về tiền.
-- be useful only in the months when there are storms. || Không phân biệt mùa.
+- cost more than the town earns from its visitors. || Text 2 không nhắc tới tiền, chỉ nói bức tường ảnh hưởng tới cát thế nào.
+- be useful only in the months when there are storms. || Text 2 nói về thiệt hại kéo dài hai mươi năm, không phân biệt mùa có bão hay không.
 E Sóng dội vào tường cuốn cát ở chân tường: bãi biển càng hẹp lại.
 #CTC M
 P1 Bees are in danger, and city people can help. Put a hive on your roof, and you will be doing your part.
 P2 The honeybee is in no more danger than the chicken. It is a farm animal, and its numbers worldwide are rising. The wild bees that are truly disappearing must compete with it for flowers, and in a city the flowers are few.
 Q Based on the texts, the author of Text 2 would most likely warn readers of Text 1 that keeping hives on roofs could
 + harm the very insects that most need help.
-- lead to a shortage of honey in the countryside. || Không nhắc tới.
+- lead to a shortage of honey in the countryside. || Text 2 lo ong hoang bị giành hoa, không nhắc tới lượng mật ở nông thôn.
 - put people who live in the building in danger. || Không nói về bị đốt.
 - cause honeybees to leave farms and go to cities. || Không nói ong di chuyển.
 E Ong mật cạnh tranh hoa với ong hoang, loài mới thật sự nguy cấp.
@@ -57,7 +57,7 @@ P1 The diary is the most honest of literary forms. A letter flatters, and a memo
 P2 My grandmother's diary records forty years of dinners and not one quarrel, though I was present at several. The entry for the worst of them praises the soup. On the last page she wrote, "Whoever finds this will see that we were happy."
 Q Based on the texts, the diary described in Text 2 most directly challenges which assumption made in Text 1?
 + That a diarist writes without a reader in mind
-- That a diary should be considered a form of literature || Không bị đụng tới.
+- That a diary should be considered a form of literature || Cả hai đều coi nhật ký là chuyện đương nhiên; không bài nào tranh cãi nó có phải văn học hay không.
 - That a diarist records events soon after they happen || Bà ghi đúng ngày hôm đó (khen món súp); vấn đề là bà bỏ gì ra.
 - That a diary is usually kept for a great many years || Text 1 không nói về thời gian.
 E "Whoever finds this will see...": bà viết cho một người đọc, và chọn điều kể.
@@ -69,7 +69,7 @@ Q The author of Text 2 would most likely say that Farr's account
 + credits the law with an effect that has another likely cause.
 - exaggerates the number of tigers now living in the valley. || Text 2 không cãi số liệu.
 - fails to mention that the law was passed after the hunting had stopped. || Text 2 không nói săn bắn đã ngừng trước.
-- overlooks the danger that tigers pose to the villages that remain. || Không nhắc tới.
+- overlooks the danger that tigers pose to the villages that remain. || Text 2 không nhắc tới nguy hiểm của hổ đối với hai làng còn lại.
 E Làng bỏ hoang, nai về, hổ theo nai: nguyên nhân khác trùng thời điểm với luật.
 K Đánh dấu năm: 1997 đường mới, 1998 luật mới. Hai việc cùng lúc thì kết quả có thể do việc kia.
 #CTC H
@@ -78,7 +78,7 @@ P2 One who has forgotten a debt cannot cancel it. She has merely lost the ledger
 Q Based on the texts, the author of Text 2 would most likely say that forgetting an injury
 + makes it impossible to forgive that injury.
 - is the first step toward forgiving the injury. || Text 2 coi quên và tha loại trừ nhau.
-- is harder than forgiving it would have been. || Không so độ khó.
+- is harder than forgiving it would have been. || Text 2 không so việc nào khó hơn, mà nói quên rồi thì không còn gì để tha thứ.
 - is a more generous act than forgiving that injury. || Text 2: người quên chỉ "lost the ledger", chẳng có gì là rộng lượng.
 E Muốn xóa nợ phải biết món nợ: quên thì không tha được nữa.
 K Dịch hình ảnh ra ý thật: món nợ = lỗi lầm, sổ nợ = trí nhớ, xóa nợ = tha thứ. Mất sổ thì không xóa nợ được.
@@ -97,8 +97,8 @@ P Cheetahs are the fastest animals on land, but they cannot run for long. After 
 Q According to the text, why do cheetahs often lose their food?
 + They need to rest after a chase.
 - They run more slowly than lions do. || Chúng nhanh nhất trên cạn.
-- They catch animals that are too big. || Không được nhắc tới.
-- They hide their food and forget it. || Không được nhắc tới.
+- They catch animals that are too big. || Đoạn văn không nhắc tới cỡ con mồi, chỉ nói báo phải nghỉ sau khi chạy.
+- They hide their food and forget it. || Báo không giấu hay quên mồi; sư tử và linh cẩu cướp mất khi nó đang nghỉ.
 E Phải nghỉ tới nửa tiếng, lúc đó sư tử, linh cẩu cướp mồi.
 #CID E
 P The following text is from a story. Bao had saved for a year to buy the red bicycle. On the day he finally had enough, he passed the music shop on the corner and heard his sister inside, asking the owner how much longer he would keep the violin for her. Bao stood on the sidewalk for some time. The next morning, he walked to school as usual, and his sister practiced until dinner.
@@ -128,16 +128,16 @@ E Nói một phần sự thật, giấu việc tàu bị bỏ, và đãi món ng
 P Vanilla orchids bloom for a single day. In Mexico, where they come from, certain bees pollinate them. When the plants were taken to the island of Réunion, they flowered but bore no fruit, until in 1841 a twelve-year-old enslaved boy named Edmond Albius found that he could do the bees' work with a thin stick and his thumb. Nearly all of the world's vanilla is still pollinated by his method.
 Q According to the text, why did the orchids on Réunion bear no fruit before 1841?
 + The insects that pollinate them were not present there.
-- The climate of the island was too warm for them to flower. || Chúng có ra hoa.
-- The farmers of the island picked the flowers too early. || Không được nhắc tới.
-- The plants had been damaged on the journey from Mexico. || Không được nhắc tới.
+- The climate of the island was too warm for them to flower. || Trái với bài: cây trên đảo vẫn ra hoa, chỉ không kết quả.
+- The farmers of the island picked the flowers too early. || Đoạn văn không nói nông dân hái hoa; cây thiếu loài ong thụ phấn.
+- The plants had been damaged on the journey from Mexico. || Đoạn văn không nói cây bị hỏng trên đường đi; chúng vẫn ra hoa bình thường.
 E Ở Mexico có ong thụ phấn, sang đảo thì không; Albius làm thay ong.
 #CID H
 P The following text is from an essay. I have a neighbor who apologizes for his garden. "You should have seen it last week," he says, or "You must come back in June." I have now visited it in every month of the year, through the tulips, the roses, and the raking of the leaves, and I have never once arrived at the right time.
 Q What does the text imply about the neighbor?
 + He is never satisfied with how his garden looks at present.
 - He thinks that the author should visit the garden more often. || Lời mời quay lại là cách xin lỗi; tác giả đã tới đủ mười hai tháng.
-- He would rather that people did not visit his garden. || Ông mời quay lại.
+- He would rather that people did not visit his garden. || Trái với bài: ông còn mời "You must come back in June".
 - He forgets that the author has already seen his garden. || Không có dấu hiệu quên.
 E Tháng nào cũng "không đúng lúc": ông luôn thấy vườn chưa đủ đẹp.
 K "Never once arrived at the right time" không thể hiểu theo nghĩa đen khi đã tới đủ mười hai tháng. Vậy "right time" chỉ có trong đầu ông.
@@ -155,7 +155,7 @@ P The following text is from a novel. Of the new schoolmaster it was said that h
 Q What does the text most strongly suggest about the mothers?
 + They have started to miss something that they used to criticize.
 - They have started to doubt that the children are doing their sums. || Trẻ làm toán không cần nhắc.
-- They wish that the old schoolmaster had been as strict as the new one. || Ngược chiều cảm xúc.
+- They wish that the old schoolmaster had been as strict as the new one. || Ngược chiều cảm xúc: họ bắt đầu thấy tiếc không khí ồn ào thời thầy cũ.
 - They are pleased that the children have become quieter than before. || "Began to listen for a noise": họ nhớ tiếng ồn.
 E Trước than ồn, nay lắng nghe tiếng ồn đó: họ tiếc sự vui vẻ của trẻ.
 K Câu rất dài: tìm chủ ngữ và động từ cuối, "some of the mothers began to listen for a noise". Người ta chỉ lắng nghe thứ mình nhớ.
@@ -163,8 +163,8 @@ K Câu rất dài: tìm chủ ngữ và động từ cuối, "some of the mother
 P Dairy farmers have long looked for simple ways to raise the amount of milk that their herds produce. Some change the food, and others change the hours of milking. A farmer claims that playing music helps her cows to give more milk. She plays slow piano pieces in the barn.
 Q Which finding, if true, would most directly support the farmer's claim?
 + The cows gave 3% more milk in weeks with music than in weeks without it.
-- The cows gave the most milk in spring, when there was fresh grass to eat. || Do cỏ tươi.
-- The cows walked toward the barn whenever the farmer opened its doors wide. || Không nói về sữa.
+- The cows gave the most milk in spring, when there was fresh grass to eat. || Sữa tăng ở đây là nhờ cỏ tươi mùa xuân, không phải nhờ nhạc.
+- The cows walked toward the barn whenever the farmer opened its doors wide. || Nói bò đi về chuồng khi mở cửa, không đo lượng sữa và không có nhạc.
 - The cows on a nearby farm, where no music is played, are of another breed. || Khác giống nên không so được.
 E Cùng đàn bò, chỉ khác có nhạc hay không, và đo đúng lượng sữa.
 #COT E
@@ -179,8 +179,8 @@ E Con kiến bên chiếc giày khổng lồ: hình ảnh nhỏ bé.
 P On hot days, the body can take in heat from the sun faster than it can get rid of it. Doctors therefore advise people to rest in the shade. Scientists claim that wearing a hat in summer keeps a person's body cooler. The scientists plan to test this claim in a city park.
 Q Which finding, if true, would most directly support the claim?
 + Walkers who wore hats had lower temperatures after an hour in the sun.
-- Walkers who wore hats said that they had bought them for their color. || Lý do mua mũ.
-- Walkers who drank water had more energy at the end of the afternoon. || Nói về nước.
+- Walkers who wore hats said that they had bought them for their color. || Cho biết vì sao họ mua mũ, không cho biết cơ thể có mát hơn không.
+- Walkers who drank water had more energy at the end of the afternoon. || Nói về uống nước và sức lực, không so người đội mũ với người không đội mũ.
 - Walkers who wore hats walked in the park more often than others did. || Nói về số lần đi.
 E Đo nhiệt độ cơ thể sau khi ra nắng, có mũ và không mũ.
 #COT M
@@ -197,23 +197,23 @@ Q Which finding, if true, would most directly support Brandt's proposal?
 + Diners served the same soup rated it higher after a wait of fifteen minutes than after none.
 - Diners who waited fifteen minutes were served larger bowls of soup than those who had not waited. || Lượng súp khác nhau: biến gây nhiễu.
 - Diners who disliked waiting were more likely than others to choose a restaurant with fast service. || Nói về lựa chọn quán.
-- Diners rated the soup higher when it was made with fresh vegetables than when it was made with frozen. || Yếu tố nguyên liệu.
-E Cùng món súp, chỉ khác thời gian chờ.
+- Diners rated the soup higher when it was made with fresh vegetables than when it was made with frozen. || Yếu tố thay đổi là nguyên liệu, không phải thời gian chờ.
+E Hai nhóm ăn cùng món súp, chỉ khác thời gian chờ, và nhóm chờ 15 phút chấm điểm cao hơn. Đúng điều Brandt dự đoán.
 #COT M
 P In the imagined writer Marta Kell's novel "Low Tide," a critic claims, the sea is presented as something that takes without malice. The story is told by Ada Finn, whose family has fished from the same small harbor for four generations and has paid dearly for it.
 Q Which quotation from "Low Tide" most effectively illustrates the claim?
 + "The sea had her brother's boat, as it had had her father's. It meant nothing by it. It was only being the sea."
-- "The sea hated them. You could hear it at night, dragging its chains up the beach and calling each man by name." || Biển ác ý.
-- "The sea gave them everything they had, and on feast days they threw it flowers and called it their mother." || Biển cho, không lấy.
-- "The sea was flat that morning and as gray as a plate, and the boats sat on it like crumbs that no one had cleared." || Chỉ tả cảnh.
+- "The sea hated them. You could hear it at night, dragging its chains up the beach and calling each man by name." || Ở đây biển căm ghét con người, trái với "without malice".
+- "The sea gave them everything they had, and on feast days they threw it flowers and called it their mother." || Ở đây biển cho đi, trong khi luận điểm nói biển lấy đi.
+- "The sea was flat that morning and as gray as a plate, and the boats sat on it like crumbs that no one had cleared." || Chỉ tả mặt biển lặng; biển không lấy đi thứ gì.
 E "Had her brother's boat" (lấy đi) + "meant nothing by it" (không ác ý).
 #COT M
 P On a remote island, crows use hooked sticks to pull insects from holes in trees. No other birds in the region do this. Researchers claim that the crows learn to make tools by watching their parents rather than being born with the skill. Young crows stay near their parents for almost two years.
 Q Which finding, if true, would most directly support the claim?
 + Crows raised apart from adults poked at sticks but never shaped them into hooks.
 - Crows raised apart from adults made hooks as quickly as wild crows of the same age did. || Tự làm được thì là bẩm sinh: chống luận điểm.
-- Crows on the island make hooks from the stems of a plant that is found nowhere else. || Nói về vật liệu.
-- Crows on the island live longer than crows of the same species do on the mainland. || Nói về tuổi thọ.
+- Crows on the island make hooks from the stems of a plant that is found nowhere else. || Nói quạ dùng loại cây nào làm móc, không nói chúng học hay sinh ra đã biết.
+- Crows on the island live longer than crows of the same species do on the mainland. || Nói về tuổi thọ của quạ, không liên quan tới kỹ năng làm công cụ.
 E Không có chim lớn để xem thì không làm được móc: phải học.
 #COT H
 P On a single morning in 1789, crowds broke into bakeries across the city and carried off flour and loaves. Officials called it a sudden outburst of anger. Historian Amara Obi contends that these famous riots were not spontaneous but were organized in advance. The officials, he notes, had a reason to prefer their own account: a plan would have meant that someone in the city had known of it and failed to warn them.
@@ -236,7 +236,7 @@ P For a century, the meadow above the village of Aldmoor was famous for its orch
 Q Which finding, if true, would most strongly support the ecologist's argument?
 + In a nearby meadow with the same weather, where sheep still graze, the wildflowers have not declined.
 - In a nearby meadow with wetter weather, where sheep still graze, the wildflowers have not declined. || Khác cả hai yếu tố: không phân biệt được.
-- In the same meadow, the wildflowers declined most sharply during the two driest of the summers. || Ủng hộ khô hạn.
+- In the same meadow, the wildflowers declined most sharply during the two driest of the summers. || Kết quả này ủng hộ nguyên nhân khô hạn, đúng cách giải thích mà bà bác bỏ.
 - In the same meadow, the taller grasses have also grown more slowly since the dry summers began. || Làm yếu cơ chế cỏ cao lấn hoa.
 E Thời tiết giống nhau, chỉ khác có cừu: hoa vẫn còn, nên nguyên nhân là hết chăn thả.
 #COQ E
@@ -250,9 +250,9 @@ P Weather can ruin an evening of music under the open sky. A band is planning an
 Q Which choice most effectively uses data from the table to complete the text?
 + Corin, which has 9 rainy days in the autumn.
 - Aldo, which has 12 rainy days in the spring. || Sai mùa; mùa thu Aldo có 25.
-- Dell, which has 15 rainy days in the autumn. || Nhiều hơn Corin.
+- Dell, which has 15 rainy days in the autumn. || 15 ngày mưa vẫn nhiều hơn 9 ngày của Corin.
 - Brill, which has 17 rainy days in the autumn. || Nhiều hơn Corin và Dell.
-E Cột Autumn: 25, 17, 9, 15. Nhỏ nhất là 9.
+E Ban nhạc diễn vào mùa thu và muốn ít ngày mưa nhất, nên chỉ đọc cột Autumn: 25, 17, 9, 15. Nhỏ nhất là Corin với 9 ngày.
 #COQ E
 T Average Life Span of Three Animals (Years)
 R Animal|In the wild|In zoos
@@ -262,10 +262,10 @@ R Parrot|40|55
 P Animals in the wild must find food, escape from hunters, and survive disease without any help. Many animals live longer in zoos than in the wild. Rabbits, for example, live an average of ______
 Q Which choice most effectively uses data from the table to complete the text?
 + 8 years in zoos but only 2 in the wild.
-- 2 years in zoos but as many as 8 in the wild. || Đảo hai cột.
-- 18 years in zoos but only 12 in the wild. || Số của sư tử.
-- 55 years in zoos but only 40 in the wild. || Số của vẹt.
-E Hàng Rabbit: hoang dã 2, sở thú 8.
+- 2 years in zoos but as many as 8 in the wild. || Đảo hai cột: 2 năm là ngoài tự nhiên, 8 năm mới là trong sở thú.
+- 18 years in zoos but only 12 in the wild. || 12 và 18 là số liệu của sư tử (Lion), không phải của thỏ.
+- 55 years in zoos but only 40 in the wild. || 40 và 55 là số liệu của vẹt (Parrot), không phải của thỏ.
+E Đọc hàng Rabbit: ngoài tự nhiên 2 năm, trong sở thú 8 năm. Con số này cũng khớp ý "live longer in zoos".
 #COQ E
 T Money Raised by Three Classes ($)
 R Class|Bake sale|Car wash
@@ -275,7 +275,7 @@ R 7C|160|165
 P Three classes at Hill School are raising money for a trip to the science museum in the capital. The three classes raised money in two ways. Only one class raised more from its bake sale than from its car wash: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + 7B, which raised $230 from its bake sale and $90 from its car wash.
-- 7A, which raised $140 from its bake sale and $210 from its car wash. || Rửa xe nhiều hơn.
+- 7A, which raised $140 from its bake sale and $210 from its car wash. || 7A thu từ rửa xe (210) nhiều hơn từ bán bánh (140), tức là ngược điều kiện.
 - 7C, which raised $160 from its bake sale and $165 from its car wash. || Rửa xe nhiều hơn 5 đô.
 - 7B, which raised $90 from its bake sale and $230 from its car wash. || Đúng lớp nhưng đảo số.
 E Chỉ 7B có cột Bake sale lớn hơn Car wash. Kiểm tra cả thứ tự hai con số.
@@ -291,7 +291,7 @@ Q Which choice most effectively uses data from the table to complete the text?
 - produces 13 centimeters of growth in lettuce, which is only 1 centimeter less than the growth under red light. || Chỉ nói về rau diếp.
 - produces less growth in basil than blue light does and less growth in lettuce than red light does. || Nhược điểm, không phải lý do chọn.
 - produces 13 centimeters of growth in basil, a plant that grows by as much as 15 centimeters under blue light. || Chỉ nói về húng quế và nêu điểm kém.
-E Trồng cả hai cây: trắng 13/13; đỏ 14/9; xanh 10/15.
+E Chủ nhà kính trồng cả hai cây dưới một loại đèn. Đèn trắng cho 13 và 13, còn đỏ (14 và 9) và xanh (10 và 15) chỉ tốt cho một cây.
 #COQ M
 T Share of Residents Who Vote in Local Elections (%)
 R Age|Election held alone|Election held on a national election day
@@ -328,8 +328,8 @@ Q Which choice most effectively uses data from the table to complete the text?
 + those who rested improved by 34 seconds, while those who practiced improved by 26.
 - those who rested took 95 seconds at first, about the same as those who practiced. || Hai nhóm xuất phát ngang nhau, không bất ngờ.
 - those who practiced took 70 seconds the second time, improving on their first attempt. || Có tiến bộ, đúng như mong đợi.
-- those who practiced improved by 34 seconds, while those who rested improved by 26. || Đảo ngược hai nhóm.
-E Nghỉ: 95−61 = 34. Luyện: 96−70 = 26.
+- those who practiced improved by 34 seconds, while those who rested improved by 26. || Đảo hai nhóm: giảm 34 giây là nhóm nghỉ, giảm 26 giây là nhóm luyện.
+E Harel tưởng nhóm luyện sẽ tiến bộ hơn, nhưng nhóm nghỉ giảm 95 − 61 = 34 giây, còn nhóm luyện chỉ giảm 96 − 70 = 26 giây.
 #COQ M
 T Books in Which a Phrase Appears (per 10,000 Books Published)
 R Decade|"horseless carriage"|"automobile"
@@ -403,15 +403,15 @@ P Moths often fly in circles around a lamp. One explanation is that moths keep t
 + tilt toward the light and circle it.
 - fly straight up toward the dark sky. || Nguồn sáng nhất giờ là cái đèn.
 - stop flying until the sun has risen. || Không có trong lời giải thích.
-- look for a place with more moths. || Không liên quan.
+- look for a place with more moths. || Đoạn văn giải thích đường bay theo ánh sáng, không nói bướm đêm tìm nhau.
 E Lưng luôn quay về chỗ sáng nhất: đèn ở bên cạnh thì chúng nghiêng và bay vòng.
 #INF E
 P Emperor penguins huddle together to stay warm. The birds in the middle are the warmest, and those at the edge are the coldest. But scientists filming a huddle saw that the birds are always moving, a few steps at a time, so that no bird stays at the edge for long. In this way, the huddle ______
 + shares the cold among all of its members.
 - keeps only the strongest birds alive. || Ngược: ai cũng được đổi chỗ.
 - moves toward a warmer part of the coast. || Chỉ di chuyển trong nhóm.
-- allows each bird to stay in one place. || "Always moving".
-E Luân phiên ra rìa: ai cũng chịu lạnh một chút.
+- allows each bird to stay in one place. || Trái với bài: chim cánh cụt "are always moving".
+E Giữa ấm, rìa lạnh, và chim luôn di chuyển nên không con nào ở rìa lâu. Như vậy cả đàn chia nhau cái lạnh.
 #INF M
 P On Tuesday a bakery put a sign in its window: "Only three cakes left." By noon the cakes were gone. On Wednesday it baked the same number of cakes and put up no sign; half of them were still there at closing. On Thursday the sign returned, although forty cakes were waiting in the kitchen, and again the cakes in the window sold out. The sign's effect seems to depend on customers' ______
 + belief that the cakes are scarce.
@@ -422,7 +422,7 @@ E Có biển thì hết, không biển thì ế, kể cả khi biển không đ�
 #INF M
 P When archaeologists find a pile of oyster shells beside an ancient house, they can sometimes tell in which season the oysters were gathered, since the shells add a thin band of growth each year that is dark in winter and light in summer. At one site, the last band in nearly every shell is dark. The people who lived in the house, therefore, probably ______
 + ate oysters mostly in the winter.
-- moved to the coast in the summer. || Không có căn cứ.
+- moved to the coast in the summer. || Vỏ hàu chỉ cho biết mùa bắt hàu, không cho biết khi nào họ chuyển nhà tới đó.
 - raised oysters for several years. || Vòng năm là tuổi con hàu, không phải việc nuôi.
 - preferred oysters with dark shells. || Hiểu sai ý nghĩa của vòng tối.
 E Vòng ngoài cùng tối nghĩa là hàu bị bắt vào mùa đông.
@@ -430,8 +430,8 @@ E Vòng ngoài cùng tối nghĩa là hàu bị bắt vào mùa đông.
 P Reading aloud was once the normal way to read, even alone. Augustine, in the fourth century, was astonished to see Ambrose reading without moving his lips. Manuscripts of the time ran words together without spaces, and a reader had to sound out the line to find where one word ended. Spaces between words became common in Europe only several centuries later. The spread of silent reading may thus have been made possible by ______
 + a change in how texts were written.
 - the example that Ambrose had set. || Một người đọc thầm không giải thích thay đổi vài thế kỷ sau.
-- an increase in the number of books. || Không được nhắc tới.
-- the closing of schools that taught reading. || Không được nhắc tới.
+- an increase in the number of books. || Đoạn văn nói về khoảng cách giữa các từ, không nói số sách tăng.
+- the closing of schools that taught reading. || Đoạn văn không nhắc tới trường học nào bị đóng cửa.
 E Có khoảng cách giữa các từ thì khỏi phải đọc thành tiếng.
 #INF M
 P Tomatoes picked green and ripened in a warehouse look the same as those ripened on the vine, but most people find them less sweet. Sugar reaches a tomato from the leaves of its plant. Color, however, comes from a process inside the fruit, which can be started in a warehouse with a gas. A red tomato from a warehouse, then, has ______
@@ -452,9 +452,9 @@ K Tự tin chỉ có giá trị "immediately after an event". Vậy câu trả l
 P The oldest cave paintings in one region show horses with spots. For years these were taken as symbols, since the horses of the period were thought to have been brown or black. Some scholars connected the spots with trances, others with the night sky. Then geneticists tested bones of horses from the same period and found that some carried the gene for a spotted coat. The paintings, once cited as evidence of their makers' imagination, may instead be evidence of ______
 + how carefully they observed the animals around them.
 - how long they had been breeding horses with spots. || Không nói thuần hóa hay lai tạo.
-- how little they knew about horses from other regions. || Không được nhắc tới.
+- how little they knew about horses from other regions. || Đoạn văn không nói tới ngựa ở vùng khác, chỉ nói ngựa cùng thời.
 - how much their beliefs differed from those of later painters. || Cách hiểu tượng trưng đã bị lung lay.
-E Ngựa đốm có thật: họ vẽ đúng thứ họ thấy.
+E Gen cho thấy ngựa đốm từng có thật. Vậy người xưa không tưởng tượng ra chúng mà vẽ đúng con vật họ quan sát được.
 K "Once cited as evidence of imagination, may instead be evidence of": cần điều đối lại với tưởng tượng, là quan sát.
 #INF H
 P A company found that employees who used its gym took fewer sick days, and it planned to require everyone to exercise there. Before doing so, it ran a trial: half of the employees, chosen at random, were invited to use the gym, and half were not. After a year, those who accepted the invitation again took fewer sick days than everyone else. But the invited half as a whole took just as many as the half that was not invited. The gym, it appears, had mainly ______
@@ -468,16 +468,16 @@ K So hai phép đo: người tự tới phòng gym (tự chọn) và cả nửa 
 P Hummingbirds beat their wings about fifty times a second. To do so, they need a great deal of energy, and they must visit hundreds of flowers a day. At night, when they cannot feed, they save energy in an unusual way: their hearts slow, and their bodies become almost as cool as the air around them.
 Q Which choice best states the main purpose of the text?
 + To explain how hummingbirds get and save the energy they need
-- To compare hummingbirds with birds that fly only at night || Không có loài khác.
+- To compare hummingbirds with birds that fly only at night || Đoạn văn chỉ nói về chim ruồi, không so với loài chim ăn đêm nào.
 - To describe the flowers that hummingbirds most like to visit || Chỉ nhắc số lượng hoa.
-- To suggest that hummingbirds are in danger of disappearing || Không nói nguy cơ.
+- To suggest that hummingbirds are in danger of disappearing || Đoạn văn không nhắc tới nguy cơ tuyệt chủng của chim ruồi.
 E Cần nhiều năng lượng: ban ngày ăn liên tục, ban đêm hạ nhịp tim và thân nhiệt.
 #TSP M
 P The world's most common pencil is yellow, and the reason has nothing to do with writing. In the 1890s, the best graphite came from a region near the border of China. **To suggest the quality of their product, one company painted its pencils yellow, a color that buyers associated with Chinese royalty.** Rivals copied the color, though not always the graphite.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It explains how a familiar feature of pencils came about.
 - It shows that yellow pencils write better than others do. || "Nothing to do with writing".
-- It describes how graphite was carried to Europe from Asia. || Không nói vận chuyển.
+- It describes how graphite was carried to Europe from Asia. || Đoạn văn nói than chì đến từ đâu, không nói nó được chở đi thế nào.
 - It criticizes a company for misleading people who bought pencils. || Không có lời chê công ty này.
 E Câu 1 nêu điều lạ (màu vàng); câu in đậm cho lý do.
 #TSP H
@@ -510,9 +510,9 @@ K Che phần ngoặc kép và chữ however. Còn lại: "The catalog lists the 
 P My aunt has baked two kinds of cookies for the school fair. The cookies on the top plate ______ made without sugar. Those on the bottom plate contain nuts, so please ask before you give one to a child.
 + were
 - was || Số ít; chủ ngữ là cookies.
-- is || Số ít.
-- has been || Số ít.
-E Bỏ "on the top plate": The cookies were made.
+- is || Is đi với chủ ngữ số ít, mà chủ ngữ là cookies.
+- has been || Has been là số ít, hợp với plate chứ không hợp với cookies.
+E Bỏ cụm "on the top plate": The cookies ___ made without sugar. Chủ ngữ số nhiều nên dùng were.
 #FSS M
 P The flight had been dark and rough for nearly three hours. The pilot, like most of the passengers, ______ surprised when the clouds suddenly parted. Below lay the whole city, lit from one end to the other.
 + was
@@ -526,55 +526,55 @@ P For centuries, sailors navigated by the stars, but today most ships ______ on 
 - relied || Quá khứ, trái với today.
 - relies || Số ít; ships là số nhiều.
 - had relied || Quá khứ hoàn thành, trái với today.
-E Today + ships: hiện tại đơn, số nhiều.
+E "But today" chuyển từ quá khứ sang hiện tại, nên động từ ở hiện tại đơn. Chủ ngữ most ships là số nhiều: rely.
 #FSS H
 P Critics who saw the choreographer's work on the stage in 1960 praised its movements as new. Her notebooks, which were found in a trunk after her death, show that by 1950, when she was still teaching children in a church basement, she ______ most of them.
 + had already developed
 - has already developed || Hiện tại hoàn thành không đi với mốc by 1950.
 - already develops || Hiện tại đơn, sai thời gian.
-- will already have developed || Tương lai hoàn thành.
+- will already have developed || Tương lai hoàn thành không dùng cho mốc 1950, đã nằm trong quá khứ.
 E By + mốc quá khứ (by 1950): việc đã xong trước mốc đó, dùng quá khứ hoàn thành.
 K Show ở hiện tại chỉ là lời người viết. Mốc quyết định là "by 1950", được nhắc lại bằng "was still teaching".
 #TRA E
 P The hotel was in an old part of the city, where few of the streets had signs. Nam studied the map for an hour before the trip. ______ he was able to find the hotel without asking anyone.
 + Therefore,
-- However, || Hai câu thuận chiều.
+- However, || Tìm được khách sạn đúng là điều chờ đợi sau một giờ xem bản đồ, không có gì trái ngược.
 - For example, || Tìm được khách sạn là kết quả, không phải ví dụ.
 - Similarly, || Không so hai điều giống nhau.
-E Xem kỹ bản đồ nên tìm được đường.
+E Phố ít biển tên, nhưng Nam đã xem bản đồ cả tiếng, nên tìm được khách sạn mà không cần hỏi. Quan hệ kết quả: Therefore.
 #TRA E
 P Many people think that spiders are insects. ______ they belong to a different group, along with scorpions and ticks. An insect has six legs and a body in three parts, whereas a spider has eight legs and a body in two.
 + Actually,
 - As a result, || Không phải hệ quả của việc nghĩ sai.
-- Likewise, || Không giống nhau.
-- Next, || Không có trình tự.
-E Sửa một hiểu lầm: Actually = thật ra.
+- Likewise, || Câu sau bác câu trước, không nêu điểm giống với nó.
+- Next, || Hai câu không phải hai bước nối tiếp theo thời gian.
+E Câu đầu nêu điều nhiều người nghĩ (nhện là côn trùng), câu sau sửa lại: nhện thuộc nhóm khác. Actually = thật ra.
 #TRA M
 P A sundial tells the time only when the sun is shining. ______ it is useless at night and on cloudy days. People who depended on one often kept a water clock as well, which worked in any weather.
 + In other words,
 - Nevertheless, || Câu sau không trái câu trước.
-- By contrast, || Không so hai thứ.
+- By contrast, || Hai câu cùng nói về một chiếc đồng hồ mặt trời, không so nó với thứ khác.
 - For instance, || Câu sau nói lại toàn bộ ý, không nêu một trường hợp nhỏ.
 E "Only when the sun is shining" = vô dụng khi không có nắng: diễn đạt lại.
 #TRA M
 P The first edition of the dictionary took seventy years to complete. The second, ______ was finished in just five, thanks to computers. Editors no longer had to sort millions of paper slips by hand, as their predecessors had done.
 + by comparison,
 - as a result, || Bản hai nhanh nhờ máy tính, không phải do bản một chậm.
-- for example, || Không phải ví dụ.
+- for example, || Ấn bản thứ hai không phải ví dụ của ấn bản thứ nhất.
 - in addition, || Không phải thêm ý cùng chiều.
-E So bảy mươi năm với năm năm: by comparison.
+E Ấn bản đầu mất bảy mươi năm, ấn bản sau chỉ năm năm. Hai con số đặt cạnh nhau để so: by comparison.
 #TRA M
 P The Lotus House seats only thirty people and does not accept reservations. The restaurant was praised in three newspapers last spring. ______ it has been almost impossible to get a table. On Saturdays, the line outside begins to form at four o'clock.
 + Since then,
 - Even so, || Khen thì đông khách là thuận, không ngược.
-- In contrast, || Không đối lập.
-- For instance, || Không phải ví dụ.
+- In contrast, || Được báo khen rồi khó đặt bàn là hai việc thuận chiều, không đối lập.
+- For instance, || Việc khó có bàn là hệ quả về sau, không phải ví dụ của lời khen.
 E "Last spring" + "has been": từ đó tới nay. Since then vừa chỉ thời gian vừa khớp thì hiện tại hoàn thành.
 #TRA H
 P The painter destroyed most of her early canvases, and she advised her students to do the same. Whatever they had learned from a picture, she said, they would carry with them. ______ the picture itself had done its work.
 + Once that had happened,
 - Before that, || Bức tranh xong việc SAU khi bài học được giữ lại.
-- In spite of that, || Hai ý thuận nhau.
+- In spite of that, || Bức tranh xong nhiệm vụ vì bài học đã được giữ lại: hai ý thuận nhau.
 - For all that, || For all that = mặc dù vậy: báo nhượng bộ, không hợp.
 E Học xong rồi thì bức tranh hết nhiệm vụ: quan hệ thời gian và điều kiện.
 #TRA H
@@ -592,9 +592,9 @@ N About 6,000 years ago, it had lakes and grassland.
 N It stretches across the northern part of Africa.
 Q The student wants to describe how the Sahara has changed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The Sahara is a desert today, but it had lakes and grassland about 6,000 years ago.
-- The Sahara, which covers 9 million square kilometers, is the largest hot desert. || Không có thay đổi.
-- The Sahara is so large that it covers about 9 million square kilometers of land. || Nói diện tích.
-- The Sahara is one of the hot deserts in the world, and it has existed for years. || Chung chung.
+- The Sahara, which covers 9 million square kilometers, is the largest hot desert. || Chỉ tả Sahara hiện nay, không có hình ảnh của quá khứ để thấy thay đổi.
+- The Sahara is so large that it covers about 9 million square kilometers of land. || Chỉ nói diện tích, không nói Sahara đã khác trước ra sao.
+- The Sahara is one of the hot deserts in the world, and it has existed for years. || Câu quá chung chung, không nêu thay đổi nào.
 E Change: xưa có hồ và đồng cỏ, nay là sa mạc.
 #SYN E
 N Giraffes have very long necks.
@@ -604,8 +604,8 @@ N Each bone in a giraffe's neck can be 25 centimeters long.
 N Giraffes use their long necks to reach leaves high in trees.
 Q The student wants to point out a surprising similarity between giraffes and humans. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Despite its great length, a giraffe's neck has seven bones, just as a human's does.
-- A giraffe's neck is much longer than a human's because its bones are very long. || Điểm khác.
-- Each of the bones in a giraffe's neck can reach a length of 25 centimeters. || Chỉ nói hươu.
+- A giraffe's neck is much longer than a human's because its bones are very long. || Đây là điểm khác nhau, trong khi mục tiêu là điểm giống nhau.
+- Each of the bones in a giraffe's neck can reach a length of 25 centimeters. || Chỉ nói về hươu cao cổ, không nhắc tới con người.
 - Giraffes and humans both have necks, but a giraffe's neck is a good deal longer. || Giống nhau hiển nhiên, nhấn vào khác biệt.
 E Giống nhau bất ngờ: đều bảy đốt, dù dài ngắn khác hẳn.
 #SYN E
@@ -617,10 +617,10 @@ N Six missions landed people there between 1969 and 1972.
 N Rocks that they brought back are kept in Houston, Texas.
 Q The student wants to explain why the footprints have lasted. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The footprints have lasted because the Moon has no wind or rain to wear them away.
-- The footprints were left on the surface of the Moon by astronauts in the year 1969. || Không có lý do.
+- The footprints were left on the surface of the Moon by astronauts in the year 1969. || Nói dấu chân có từ khi nào, không nói vì sao chúng còn lại.
 - The footprints that astronauts left in 1969 can still be seen on the Moon today. || Nêu sự việc, không giải thích.
 - The footprints are on the Moon, which has almost no air for astronauts to breathe. || Không khí để thở không phải lý do.
-E "Why": không gió, không mưa.
+E Mục tiêu hỏi vì sao dấu chân còn tới nay. Đáp án đúng có chữ because và nguyên nhân: không có gió hay mưa xóa chúng đi.
 #SYN M
 N Wangari Maathai was a Kenyan biologist.
 N In 1977 she founded the Green Belt Movement.
@@ -630,9 +630,9 @@ N In 2004 she became the first African woman to win the Nobel Peace Prize.
 Q The student wants to emphasize the scale of what the Green Belt Movement has achieved. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The Green Belt Movement, founded in 1977, has planted more than 50 million trees.
 - The Green Belt Movement was founded by a biologist, and it paid women to plant trees. || Cách làm, không có quy mô.
-- The founder of the Green Belt Movement was the first African woman to win the Peace Prize. || Thành tựu cá nhân.
-- The Green Belt Movement was founded in Kenya in 1977, twenty-seven years before the prize. || Mốc thời gian.
-E Scale = con số lớn: hơn 50 triệu cây.
+- The founder of the Green Belt Movement was the first African woman to win the Peace Prize. || Đây là thành tựu cá nhân của người sáng lập, không phải quy mô của phong trào.
+- The Green Belt Movement was founded in Kenya in 1977, twenty-seven years before the prize. || Chỉ so các mốc năm, không cho thấy phong trào đã làm được bao nhiêu.
+E "Scale" là quy mô, nên cần một con số lớn về việc phong trào đã làm: hơn 50 triệu cây được trồng.
 #SYN M
 N Sound travels at about 340 meters per second in air.
 N It travels at about 1,500 meters per second in water.
@@ -666,7 +666,7 @@ N The method also uses less water.
 Q The student wants to persuade farmers who worry that drying their fields will reduce their harvest. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + In a trial, drying fields twice a season saved water and left the harvest nearly unchanged.
 - In a trial, drying fields twice a season cut methane, a gas that warms the climate, by 48%. || Lợi cho khí hậu nhưng không trả lời nỗi lo về thu hoạch.
-- Rice fields may be flooded all season long, or they may be allowed to dry from time to time. || Thông tin trung lập.
+- Rice fields may be flooded all season long, or they may be allowed to dry from time to time. || Chỉ tả hai cách tưới, không trấn an nông dân về sản lượng.
 - Flooded fields release methane, and so farmers should think about how they affect the climate. || Trách nông dân, không giải tỏa nỗi lo.
 E Người nghe lo thu hoạch: phải nói thẳng "harvest nearly unchanged".
 #SYN H
@@ -722,8 +722,8 @@ N These are lower in poorer countries.
 N Taxes on food also differ from one country to another.
 Q The student wants to identify a weakness of the hamburger method. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + A hamburger may be cheap because local wages and rents are low, not because the currency is undervalued.
-- A hamburger is nearly the same everywhere, so its price can be used to compare the currencies of two countries. || Đây là điểm mạnh.
-- A hamburger that costs $5 in one country may cost only $3 in another, where the currency may be undervalued. || Mô tả phương pháp.
+- A hamburger is nearly the same everywhere, so its price can be used to compare the currencies of two countries. || Đây là lý do phương pháp hữu ích, tức là điểm mạnh chứ không phải điểm yếu.
+- A hamburger that costs $5 in one country may cost only $3 in another, where the currency may be undervalued. || Chỉ mô tả phương pháp hoạt động thế nào, không chỉ ra chỗ sai của nó.
 - A hamburger's price depends partly on local wages and rents, which are lower in poorer countries than in richer ones. || Nêu dữ kiện nhưng chưa nói vì sao nó làm phương pháp sai.
 E Giá thấp còn có nguyên nhân khác (lương, tiền thuê), nên kết luận về tiền tệ có thể sai.
 K Điểm yếu = phương pháp kết luận sai khi nào? Cần nối: giá thấp do lương, KHÔNG phải do tiền tệ.

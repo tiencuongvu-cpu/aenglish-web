@@ -24,4 +24,6 @@ rd('c-wic.txt').forEach(([d,s,a,b,c,e,h])=>{const g=x=>x.split('=');add('WIC',d,
 const B=o.split(/^(?=#)/m);rd('c-ctx.txt').forEach(([n,b,a])=>{if(!B[n-1])throw 'c-ctx '+n;B[n-1]=B[n-1].replace(/^P (.*)$/m,(_,p)=>'P '+[b,p,a].filter(Boolean).join(' '))});
 /* c-hard.txt: whole blocks that replace a question of p3 (#number SKILL D ...), for questions rewritten to be harder. Same skill, level and correct answer. */
 fs.readFileSync(__dirname+'/c-hard.txt','utf8').split(/^(?=#)/m).filter(Boolean).forEach(b=>{const[,n,h]=b.match(/^#(\d+) (.*)/),t='#'+h+b.slice(b.indexOf('\n')),g=x=>x.split('\n').filter((l,i)=>!i||l[0]==='+').join();if(g(t)!==g(B[n-1]))throw 'c-hard '+n;B[n-1]=t});
+/* c-why.txt: fuller explanations for p3 (question number | E or the wrong choice | text). */
+fs.readFileSync(__dirname+'/c-why.txt','utf8').trim().split('\n').forEach(l=>{const[n,k,t]=l.split('|'),L=B[n-1].split('\n'),j=L.findIndex(x=>k==='E'?x.startsWith('E '):x.startsWith('- ')&&x.slice(2).split(' || ')[0]===k);if(j<0)throw 'c-why '+l;L[j]=k==='E'?'E '+t:`- ${k} || ${t}`;B[n-1]=L.join('\n')});
 fs.writeFileSync(__dirname+'/rw/p3.txt',B.join(''));

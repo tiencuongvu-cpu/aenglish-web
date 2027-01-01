@@ -130,7 +130,7 @@ E Mệnh đề sau là "built in 1896, it carried visitors...": độc lập, n�
 #BOU M
 P Fig trees need tiny wasps to carry their pollen, and the wasps need the figs as a place to lay their ______ can live without the other. This partnership is millions of years old, and there are hundreds of kinds of figs, most of them with a wasp of their own.
 + eggs. Neither
-- eggs, neither || Lỗi comma splice.
+- eggs, neither || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - eggs neither || Thiếu dấu giữa hai câu.
 - eggs, and, neither || Dấu phẩy sau "and" sai chỗ.
 E "Neither can live without the other" là một câu đầy đủ: cần dấu chấm.
@@ -144,7 +144,7 @@ E "The inventor of Velcro, ..., got the idea": cần hai dấu phẩy quanh ph�
 #BOU H
 P A stilt walker in the Landes region of France could cover a hundred kilometers in a day, or so travelers ______ shepherds there wore stilts because the ground was wet and because from that height they could see the whole flock.
 + claimed; the
-- claimed, the || Lỗi comma splice.
+- claimed, the || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - claimed the || Thiếu dấu; "claimed the shepherds" bị đọc nhầm thành tân ngữ.
 - claimed: and the || Hai chấm không đi với "and" để nối hai mệnh đề.
 E Hai mệnh đề độc lập: chấm phẩy.

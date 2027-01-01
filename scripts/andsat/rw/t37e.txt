@@ -1,0 +1,215 @@
+#WIC E
+P A kaleidoscope is a tube with mirrors inside it and a few bits of colored glass at one end. When the tube is turned, the glass falls into a new pattern, and the mirrors repeat it again and again. David Brewster, who invented the toy in 1816, worked out that a person could turn it for hundreds of years without seeing the same picture twice. The patterns, in other words, almost never ______.
++ repeat
+- move || Hình thay đổi mỗi lần xoay, tức là có chuyển động.
+- shine || Không nói gì về độ sáng.
+- break || Không nói tới việc vỡ.
+E "without seeing the same picture twice": hình gần như không bao giờ LẶP LẠI.
+#WIC E
+P Most plants make their own food from sunlight. The corpse lily does not. It has no leaves, no stem, and no roots of its own. It lives inside a vine and takes everything that it needs from that plant. For most of the year, nobody can see it. Then it opens a red flower as wide as a car tire. Without the vine, it could not ______.
++ survive
+- sleep || Cây không "ngủ"; điều cần nói là nó sống nhờ dây leo.
+- hide || Nó ẩn trong dây leo, nhưng câu cuối tổng kết việc lấy MỌI THỨ nó cần.
+- travel || Không nói tới di chuyển.
+E "takes everything that it needs from that plant": không có dây leo thì không SỐNG được.
+#WIC M
+P For hundreds of years, sailors in the Arctic told stories about waves as high as a church that rose out of a calm sea. Scientists did not believe them. Then, on the first day of 1995, an instrument on an oil platform near Norway measured a wave eighty-four feet high in water where the others were less than half as tall. After that, the sailors' stories no longer seemed so ______.
++ unlikely
+- recent || Chuyện đã kể hàng trăm năm.
+- useful || Không nói chuyện ấy có ích hay không.
+- similar || Không so các câu chuyện với nhau.
+E Đo được sóng thật → chuyện kể không còn KHÓ TIN nữa.
+#WIC M
+P When a baby elephant is born, its mother is not the only one who looks after it. Aunts, sisters, and cousins help it to stand, shade it from the sun, and pull it out of the mud. Young females that have no calves of their own are especially eager to help. In doing so, they gain ______ that will be valuable when they become mothers themselves.
++ experience
+- strength || Giúp con non không được nói là làm chúng khỏe hơn.
+- freedom || Ngược: chăm con non là thêm việc.
+- protection || Chúng bảo vệ con non, không phải được bảo vệ.
+E Chăm em trước khi làm mẹ: tích lũy KINH NGHIỆM.
+#WIC H
+P Cellist Pablo Casals was asked, when he was past ninety, why he still practiced for hours each day. He answered that he thought he was making progress. People usually repeat the story as a joke. Musicians do not. They know that a piece that one has played a thousand times can still hold a surprise, and that the day on which a player finds nothing to ______ is the day on which he ought to stop.
++ improve
+- remember || Vấn đề không phải trí nhớ.
+- perform || Lúc nào cũng có bài để diễn.
+- admire || Câu nói về việc tiến bộ khi luyện tập, không về sự ngưỡng mộ.
+E "making progress": luôn còn điều để CẢI THIỆN; hết thì nên nghỉ.
+#TSP M
+P The following text is from Robert Browning's 1845 poem "Home-Thoughts, from Abroad." The speaker, an Englishman, is living in another country. Oh, to be in England / Now that April's there, / And whoever wakes in England / Sees, some morning, unaware, / That the lowest boughs and the brushwood sheaf / Round the elm-tree bole are in tiny leaf, / While the chaffinch sings on the orchard bough / In England—now!
+Q Which choice best states the main purpose of the text?
++ To express the speaker's longing for his own country in spring
+- To describe the speaker's joy at having come home in spring || Ông đang ở nước ngoài: "Oh, to BE in England".
+- To compare spring in England with spring in the country where he lives || Không tả mùa xuân nơi ông đang ở.
+- To explain why the speaker decided to leave England in April || Không nói lý do ra đi.
+E "Oh, to be in England / Now that April's there": NỖI NHỚ quê khi xuân về.
+#TSP M
+P A bear that sleeps through the winter does not eat, drink, or move about for as long as six months. A person who lay in bed for so long would lose much of his strength and a good part of his bones. **The bear gets up in spring and walks away.** Scientists have found that the blood of a sleeping bear contains substances that protect its muscles, and they hope that these may one day help patients who cannot leave their beds.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It points out a difference between bears and people that scientists have tried to explain.
+- It points out a difference between bears and people that scientists have begun to doubt. || Nhà khoa học tìm ra lý do, không nghi ngờ khác biệt ấy.
+- It describes what happens to a bear when it has lost much of its strength. || Người mới mất sức; gấu thì không.
+- It describes what happens to patients who have been given a bear's blood. || Chưa ai được truyền; đây mới là hy vọng.
+E Người nằm sáu tháng thì yếu hẳn; gấu thì dậy và ĐI LUÔN: sự khác biệt mà câu sau giải thích.
+#CTC M
+P1 Painting on walls without permission is a crime. It costs cities millions of dollars a year to clean up, and it tells people that nobody is taking care of the street. Every wall that has been painted should be cleaned at once.
+P2 One city had cleaned the same long wall eleven times in a year, and each time it was covered again within a week. Then officials invited local artists to paint it. That was six years ago. The wall is now the most photographed place in the city, and nobody has painted over the artists' work.
+Q Based on the texts, how would the author of Text 2 most likely respond to the last sentence of Text 1?
++ By suggesting that inviting people to paint a wall can work better than cleaning it
+- By suggesting that a wall has to be cleaned more than once before people leave it alone || Lau mười một lần vẫn vô ích.
+- By agreeing that painted walls show that nobody is taking care of a street || Bức tường có tranh lại thành nơi được yêu thích.
+- By agreeing that cities ought to spend more money on cleaning their walls || Text 2 cho thấy tốn công lau mà không hiệu quả.
+E Lau 11 lần thất bại; MỜI nghệ sĩ vẽ thì sáu năm không ai phá.
+#CID M
+P The following text is from Edgar Allan Poe's 1849 poem "Eldorado." Eldorado is an imaginary land of gold. Gaily bedight, / A gallant knight, / In sunshine and in shadow, / Had journeyed long, / Singing a song, / In search of Eldorado. // But he grew old— / This knight so bold— / And o'er his heart a shadow / Fell as he found / No spot of ground / That looked like Eldorado.
+Q According to the text, what causes the knight's feelings to change?
++ He has spent many years looking for a place that he has not been able to find.
+- He has found the place that he was looking for and sees that it has no gold. || "found / No spot of ground / That looked like Eldorado": chưa hề tìm thấy.
+- He has lost his way and no longer knows how to return to his home. || Không nói tới lạc đường hay về nhà.
+- He has learned from other travelers that he is too old to continue. || Không có người đi đường nào trong đoạn.
+E "he grew old" + "found / No spot of ground / That looked like Eldorado": tìm cả đời mà KHÔNG THẤY.
+#CID E
+P Every June, the people of four villages in Peru build a bridge out of grass. The families bring ropes that they have twisted by hand from dry stalks. On the first day, men pull the thickest ropes across the river. On the third, two workers meet in the middle as they tie the sides together, and everyone walks across. The old bridge, which has grown weak in a year of sun and rain, is cut loose and falls into the water, where it soon rots. There is a steel bridge nearby. The villagers use it when they are driving, but they have no wish to give up the other.
+Q According to the text, why do the villagers build a new bridge every year?
++ The weather weakens the old one.
+- The river carries the old one away. || Dân làng tự CẮT cầu cũ cho rơi xuống sông.
+- The steel bridge is too far from the villages. || "There is a steel bridge nearby": ở gần.
+- The families want to sell the ropes that they make. || Không nói tới việc bán dây.
+E "has grown weak in a year of sun and rain": nắng mưa làm cầu cũ YẾU đi.
+#COT M
+P Most cars carry only one person to work. City planner Amara Diallo claims that more people would share a car if they could be sure of getting home when they had to leave work early.
+Q Which finding, if true, would most directly support Diallo's claim?
++ After a company promised a free taxi to any worker who shared a car and had to leave early, the number of workers who shared cars doubled.
+- After a company built a larger parking lot near its front door, the number of workers who shared cars fell by nearly half. || Nói chỗ đậu xe, không nói chuyện về sớm.
+- After gasoline became more expensive, the number of workers who shared cars rose in every part of the city. || Lý do là giá xăng, không phải sự an tâm khi về sớm.
+- After a company asked its workers why they did not share cars, most of them said that they liked to listen to music alone. || Đưa ra một lý do khác, làm yếu nhận định.
+E Bảo đảm taxi về sớm → số người đi chung tăng gấp đôi: đúng điều kiện bà nêu.
+#COT M
+P "Recuerdo" is a 1919 poem by Edna St. Vincent Millay in which the speaker remembers a night that she spent riding back and forth on a ferry with a friend. A student claims that the two friends were generous to a stranger.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "And she wept, 'God bless you!' for the apples and pears, / And we gave her all our money but our subway fares."
+- "We were very tired, we were very merry— / We had gone back and forth all night on the ferry." || Chỉ nói hai người mệt và vui.
+- "And you ate an apple, and I ate a pear, / From a dozen of each we had bought somewhere" || Hai người tự ăn, chưa cho ai.
+- "We hailed, 'Good morrow, mother!' to a shawl-covered head, / And bought a morning paper, which neither of us read" || Chào và mua báo, chưa phải là cho.
+E "we gave her all our money but our subway fares": cho người lạ gần hết tiền = HÀO PHÓNG.
+#COQ M
+T How Far Arrows from Three Bows Flew
+R Bow|Weight of bow|Average distance|Arrows that hit the target
+R Short wooden bow|1 pound|150 yards|22 of 50
+R Long wooden bow|2 pounds|240 yards|31 of 50
+R Horn bow|1 pound|260 yards|30 of 50
+P For centuries, riders on the plains of Asia used short bows made of wood, horn, and animal tissue glued together. Such a bow took a year to make, and a student wondered why anyone would take so much trouble. She tested three bows and concluded that a horn bow gave a rider, who had to carry as little as possible, the power of a much heavier weapon. In her test, the horn bow ______
+Q Which choice most effectively uses data from the table to support the student's conclusion?
++ weighed half as much as the long wooden bow but shot arrows slightly farther.
+- weighed the same as the short wooden bow and hit the target more often. || Nói độ CHÍNH XÁC, không nói sức mạnh so với cây cung nặng hơn.
+- hit the target 30 times out of 50, almost as often as the long wooden bow. || Cũng là độ chính xác; thiếu cân nặng và tầm bắn.
+- shot arrows 260 yards, the greatest average distance in the test. || Có sức mạnh nhưng thiếu việc nó NHẸ hơn.
+E "power of a much heavier weapon": nhẹ bằng nửa (1 so với 2 pound) mà bắn xa hơn (260 so với 240).
+#INF M
+P Doctors who test a new medicine give it to one group of patients and give sugar pills to another. Neither group is told which pills it has received. In one test of a medicine for headaches, four out of ten patients who took sugar pills said that their headaches had gone. Among those who took the medicine, the figure was also four out of ten. The doctors concluded that the medicine ______
+Q Which choice most logically completes the text?
++ had done no more good than the sugar pills.
+- had made the patients' headaches worse. || Bốn trên mười người hết đau, không phải nặng thêm.
+- should be given together with sugar pills. || Không có cơ sở.
+- worked only if patients knew what it was. || Không nhóm nào được cho biết.
+E Hai tỉ lệ bằng nhau → thuốc KHÔNG hơn viên đường.
+#INF M
+P Kelp is a kind of seaweed that can grow two feet in a single day. Most of it is eaten or rots near the shore. During storms, however, some kelp is torn loose, and scientists have found pieces of it three miles down on the floor of the ocean, far from any coast. Whatever sinks that deep stays there for hundreds of years, and so does the carbon that it contains. Kelp forests may therefore help to ______
+Q Which choice most logically completes the text?
++ keep some carbon out of the air for a long time.
+- protect ships from storms that are far from the coast. || Bão làm đứt tảo, không nói tảo che cho tàu.
+- feed animals that live close to the shore in winter. || Kết luận phải dựa vào phần tảo CHÌM XUỐNG sâu.
+- warm the water at the bottom of the ocean. || Không nói tới nhiệt độ.
+E Tảo chìm sâu mang theo carbon, nằm yên hàng trăm năm → carbon ấy không quay lại KHÔNG KHÍ.
+#BOU E
+P Pablita Velarde ground colored rocks into powder to make her own ______ paintings show the daily life of the village in New Mexico where she was born.
++ paint. Her
+- paint, her || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- paint her || Hai câu dính liền.
+- paint and, her || Dấu phẩy phải đứng trước "and".
+E Hai câu độc lập: tách bằng dấu chấm.
+#BOU M
+P The temple of Angkor Wat, which was built in the twelfth ______ on a bed of sand that stays firm only as long as it is wet.
++ century, rests
+- century rests || Mệnh đề "which was built..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
+- century; rests || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "rests".
+- century, and rests || "and" làm câu mất động từ chính.
+E "The temple..., [which was built in the twelfth century], rests...": đủ hai dấu phẩy.
+#BOU M
+P Goosebumps are of no use to human ______ cats and other animals with thick fur, however, the same reaction lifts the hair and keeps in more warm air.
++ beings; in
+- beings, in || Dấu phẩy không nối được hai câu độc lập.
+- beings in || Hai câu dính liền, và đọc thành "no use to human beings in cats".
+- beings; in, || Dấu phẩy sau "in" tách giới từ khỏi "cats".
+E Hai câu độc lập đối ý ("however"): dấu chấm phẩy.
+#BOU M
+P Although Romare Bearden had painted for many years before he tried ______ is for pictures made of cut paper and photographs that he is remembered today.
++ collage, it
+- collage it || Cần dấu phẩy sau mệnh đề "Although..." đứng đầu câu.
+- collage. It || "Although..." một mình không thành câu.
+- collage; it || Trước dấu chấm phẩy phải là câu độc lập.
+E Mệnh đề phụ "Although..." đứng đầu câu kết thúc bằng dấu phẩy.
+#FSS E
+P The library owns bookmarks of silk, leather, and ivory. Every one of the bookmarks in the collection ______ made by hand, and some of the oldest are decorated with real gold.
++ was
+- were || "Every one" là số ít; "bookmarks" nằm trong cụm "of".
+- have been || Số nhiều, sai với "Every one".
+- being || Không phải động từ chia thì.
+E Chủ ngữ "Every one" → số ít: "was".
+#FSS M
+P Since 2010, engineers in Peru ______ old stone canals that were built more than a thousand years ago, and villages below them now have water for several weeks longer in the dry season.
++ have been repairing
+- repair || "Since 2010" cần thì hoàn thành.
+- had repaired || Quá khứ hoàn thành không đi với "Since 2010" kéo tới "now".
+- will repair || Kết quả đã có "now", không thể ở tương lai.
+E "Since 2010" + "now": việc bắt đầu trong quá khứ và còn tiếp → hiện tại hoàn thành tiếp diễn.
+#FSS M
+P Winter temperatures in the far north can fall to fifty degrees below zero. Covered in thick white fur from its nose to the bottoms of its feet, ______
++ the arctic fox can sleep on snow without getting cold.
+- snow is no problem for the arctic fox when it sleeps. || "snow" không có lông.
+- sleeping on snow does not make the arctic fox cold. || "sleeping" không có lông.
+- there is no danger that the arctic fox will get cold on snow. || "there" trống nghĩa, không có lông.
+E "Covered in thick white fur..." bổ nghĩa cho "the arctic fox".
+#TRA E
+P The first books with parts that moved were not made for children. They were made for doctors, who could lift one piece of paper after another to see what lies under the skin. Printing and cutting such books took a great deal of work. ______ they were very expensive, and few people owned one.
++ As a result,
+- However, || Đắt không trái với việc tốn công.
+- For example, || Đắt là kết quả, không phải ví dụ.
+- Meanwhile, || Không phải hai việc xảy ra cùng lúc.
+E Tốn nhiều công → ĐẮT: kết quả.
+#TRA M
+P Architect Buckminster Fuller built round houses out of hundreds of small triangles. They were light and strong, and he believed that millions of families would soon live in them. They did not. The roofs leaked, and it was hard to put a bed or a bookcase against a curved wall. ______ the idea was not wasted, for the same kind of building has been used for theaters, greenhouses, and weather stations at the South Pole.
++ Still,
+- Therefore, || Việc ý tưởng có ích không phải kết quả của mái dột.
+- For instance, || Câu sau không phải ví dụ về nhược điểm.
+- In the same way, || Câu sau trái hướng, không tương tự.
+E Nhà ở thất bại, DÙ VẬY ý tưởng vẫn có ích: nhượng bộ.
+#TRA M
+P To make paper flowers that open in water, children in Japan fold small pieces of thin paper as tightly as they can. The folded paper looks like a tiny stick. ______ they drop it into a bowl, and the paper drinks the water, swells, and slowly spreads into the shape of a flower.
++ Then
+- Instead, || Không có việc gì bị thay thế.
+- In other words, || Câu sau là bước tiếp theo, không phải diễn đạt lại.
+- Nevertheless, || Không có sự trái ngược.
+E Gấp giấy → SAU ĐÓ thả vào nước: trình tự các bước.
+#SYN M
+N Gwendolyn Brooks was born in 1917 and grew up in Chicago.
+N Her first poem was published when she was thirteen.
+N By the time she was sixteen, she had published about seventy-five poems.
+N In 1950, she became the first Black writer to win a Pulitzer Prize.
+N She taught at several colleges.
+Q The student wants to emphasize how early Brooks began to succeed as a poet. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Brooks published her first poem when she was thirteen and had published about seventy-five by the age of sixteen.
+- Brooks, who was born in 1917, became the first Black writer to win a Pulitzer Prize in 1950. || Giải thưởng đến khi bà hơn ba mươi, không phải "sớm".
+- Brooks, who grew up in Chicago, was a poet who also taught at several colleges. || Không nói tới tuổi hay thành công sớm.
+- Brooks was a poet who won a Pulitzer Prize, and she published a large number of poems. || Không cho biết bà bắt đầu khi nào.
+E Mười ba tuổi có bài đầu, mười sáu tuổi có 75 bài: thành công rất SỚM.
+#SYN E
+N Dragon boat racing began in southern China.
+N The boats are long and narrow and carry about twenty people who paddle.
+N A drummer sits at the front of the boat.
+N The people in the boat cannot easily hear one another.
+N The beat of the drum tells them when to move their paddles.
+Q The student wants to explain why each boat carries a drummer. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The beat of the drum tells the people in the boat, who cannot easily hear one another, when to move their paddles.
+- The drummer sits at the front of the boat, which is long and narrow and carries about twenty people who paddle. || Nói chỗ ngồi, không nói lý do.
+- Dragon boat racing began in southern China, and each of the boats that take part in it carries a drummer. || Nói nguồn gốc, không giải thích.
+- About twenty people paddle each boat, and it is not easy for them to hear one another during a race. || Nêu vấn đề, nhưng không nói trống giải quyết thế nào.
+E Không nghe được nhau → TRỐNG báo nhịp chèo: đó là lý do.

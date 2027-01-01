@@ -1,0 +1,216 @@
+#WIC M
+P Baseball gloves were once thought shameful. When the first players wore them, in the 1870s, the gloves were thin and had no fingertips, and some players chose a color close to that of their own skin in the hope that nobody in the crowd would notice. Hands were broken every week, and a man was supposed to bear it. Within twenty years almost every player wore a thick glove. What had been a sign of weakness had become so ______ that a player without one would have been stared at.
++ ordinary
+- costly || Đắt: giá tiền không giải thích vì sao người không đeo bị nhìn.
+- shameful || Đáng xấu hổ: đó là thái độ LÚC ĐẦU.
+- fragile || Dễ vỡ: găng ngày càng dày.
+E Hầu như ai cũng đeo, người không đeo mới lạ: găng đã thành bình thường, ordinary.
+#WIC M
+P The aurora that people in Rome saw in September 1859 was red and lasted most of the night. On the same night, telegraph operators in several countries found that they could send messages with their batteries disconnected. Few people connected the two events. Astronomer Richard Carrington, who had seen a great flash on the Sun the day before, was careful to say only that one had come after the other. He would not ______ that the first had caused the second, though he plainly suspected it.
++ assert
+- deny || Phủ nhận: ông nghi có liên hệ thì không có gì phải nói về việc phủ nhận; "careful to say only" cho thấy ông không dám khẳng định.
+- forget || Quên: không phải chuyện trí nhớ.
+- regret || Hối tiếc: không có cảm xúc ấy.
+E Ông chỉ nói sự việc này đến sau sự việc kia, không khẳng định quan hệ nhân quả: assert.
+#WIC M
+P The village has two bakers, and visitors ask which is the better. Nobody who lives there will answer. One bakes for the morning, they say, and the other for the evening; one is quick, and the other talks. A person who praises either is quietly reminded of the merits of the other. The villagers are not being polite. They know that a village of this size can keep two bakers only as long as nobody is allowed to ______ one of them.
++ favor
+- question || Chất vấn: họ ngăn việc khen một bên, không ngăn việc hỏi.
+- imitate || Bắt chước: không ai muốn làm bánh giống họ.
+- pity || Thương hại: trái mạch, họ nhắc tới điểm tốt.
+E Ai khen một người liền được nhắc tới ưu điểm của người kia: không được thiên vị, favor.
+#WIC M
+P Sequoias are the largest trees on Earth, and their bark can be half a meter thick. It contains almost no resin, the sticky substance that makes other trees burn, and it holds a good deal of water. A fire that kills everything else on the slope may leave no more than a black mark on a sequoia. For a long time the trees were thought to be ______ to fire. In 2020 and 2021, however, thousands of large sequoias were killed by fires hotter than any that they had met before.
++ immune
+- drawn || Bị hút về: cây không di chuyển, và đoạn nói về việc chịu được lửa.
+- related || Liên quan: "thought to be related to fire" không trái với việc bị cháy chết.
+- opposed || Phản đối: cây không có ý kiến.
+E "however": trước đây tưởng lửa không làm gì được cây, rồi hàng nghìn cây chết. Vậy immune.
+#WIC H
+P Museum visitors like to be told that a statue is the oldest of its kind, and museums like to tell them. The label on a small bronze horse in the city museum used to say so. It was not false when it was written. Three older horses have since been dug up, and the label now says only that the horse is "very old." Attendance has not suffered. The curator has kept the first label in her desk, as a reminder that a superlative is always ______, however sure one is of it on the day.
++ provisional
+- deliberate || Cố ý: vấn đề không phải ý định của người viết.
+- insulting || Xúc phạm: không ai bị xúc phạm.
+- dishonest || Không trung thực: "It was not false when it was written".
+E Đúng vào lúc viết, sai khi có phát hiện mới: chỉ là tạm thời, provisional.
+#TSP M
+P The following text is from Theodore Dreiser's 1900 novel Sister Carrie. When Caroline Meeber boarded the afternoon train for Chicago, her total outfit consisted of a small trunk, a cheap imitation alligator-skin satchel, a small lunch in a paper box, and a yellow leather snap purse, containing her ticket, a scrap of paper with her sister's address in Van Buren Street, and four dollars in money.
+Q Which choice best states the main purpose of the text?
++ To suggest how little a character has with her as she sets out for a city
+- To show that a character has forgotten something that she needs for a journey || Không có thứ gì bị quên.
+- To explain why a character has decided to leave her home for a city || Không nêu lý do ra đi.
+- To describe the pleasure that a character takes in choosing what to carry || Không có cảm xúc nào của cô.
+E "her total outfit consisted of" rồi một danh sách ngắn, đồ rẻ và bốn đô la: cô có rất ít.
+#TSP M
+P Zeppelins, the giant airships of the early twentieth century, were kept in the air by hydrogen, a gas that is lighter than air and burns very easily. Smoking was, of course, a danger. **Yet the Hindenburg, which crossed the Atlantic in 1936, had a smoking room.** The air in the room was kept at a higher pressure than the air outside it, so that no gas could leak in. There was a double door, and a steward watched it. Passengers were not allowed to carry matches. A single electric lighter was fixed to the wall, and it was the only one on board.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It presents a surprising fact that the rest of the text goes on to explain.
+- It gives an example of the dangers that ended the use of airships. || Đoạn không nói vì sao khí cầu không còn được dùng.
+- It corrects a mistake that was made earlier in the text about hydrogen. || Hydro dễ cháy là đúng.
+- It shows that passengers were not told about the danger of fire. || Không có chi tiết này; họ còn bị cấm mang diêm.
+E "Yet" báo điều bất ngờ: khí dễ cháy mà có phòng hút thuốc. Các câu sau nói vì sao làm được (áp suất, hai lớp cửa, một chiếc bật lửa).
+#CTC M
+P1 Zoos should give their animals puzzles. An animal in the wild spends most of its day looking for food, and one that finds its meals in a bowl has nothing left to do. When food is hidden in a box that must be opened, bored animals grow active again.
+P2 Keepers at a zoo offered a group of bears the same fish in two ways: in a bowl, or inside a box that took some minutes to open. The bears could choose. Most of them went first to the box, although the bowl was nearer. After two weeks with the same box, however, they went first to the bowl.
+Q Based on the texts, what do the observations in Text 2 add to the recommendation in Text 1?
++ They suggest that puzzles may lose their appeal if they are never changed.
+- They suggest that puzzles make bears less active than bowls of food do. || Text 2 không đo mức hoạt động; ban đầu gấu còn thích hộp hơn.
+- They suggest that bears choose puzzles only when no easier food is offered. || Ban đầu bát ở gần hơn mà chúng vẫn chọn hộp.
+- They suggest that puzzles should be given to wild bears as well as to those in zoos. || Không có gấu hoang nào.
+E Lúc đầu gấu thích hộp (đúng ý Text 1), hai tuần sau với cùng cái hộp thì chán: cần thay đổi câu đố.
+#CID M
+P The following text is from Stephen Crane's 1897 short story "The Open Boat." Four men are at sea in a small boat after a shipwreck. None of them knew the color of the sky. Their eyes glanced level, and were fastened upon the waves that swept toward them. These waves were of the hue of slate, save for the tops, which were of foaming white, and all of the men knew the colors of the sea.
+Q Based on the text, why do the men not know the color of the sky?
++ They are giving all their attention to the waves.
+- They have been at sea since before the sun rose. || Đoạn không cho biết thời gian.
+- They cannot tell the color of the sky from that of the sea. || Họ biết rõ màu biển.
+- They are too tired to raise their heads and look up. || Không nói tới sự mệt mỏi; mắt họ "fastened upon the waves".
+E "Their eyes glanced level, and were fastened upon the waves": mắt không rời sóng nên không nhìn trời.
+#CID M
+P In the 1930s, a radio engineer named Karl Jansky was asked to find out what was making noise on telephone calls that crossed the Atlantic. He built a large antenna that turned on the wheels of an old car. Thunderstorms, he found, caused much of the noise, but not all of it. A faint hiss was left over, and it was strongest once a day. The time at which it was strongest came four minutes earlier each day, just as the stars rise four minutes earlier. The hiss, Jansky concluded, came from beyond the solar system. The company had what it wanted and gave him other work, and it was left to others to build the science that he had begun.
+Q Which choice best states the main idea of the text?
++ While he was looking for the cause of a practical problem, Jansky made a discovery that opened a new field of science.
+- Jansky found that the noise on telephone calls was caused by the stars and not, as had been thought, by thunderstorms. || Bão sét vẫn gây ra "much of the noise".
+- Jansky's company refused to let him look for the cause of the noise once he had built a large antenna. || Công ty chính là bên giao việc đó.
+- Jansky showed that the stars rise four minutes earlier each day, which had not been known before his work. || Ông dùng điều đã biết này để suy ra nguồn tiếng rít.
+E Được giao tìm nguồn nhiễu điện thoại, ông tìm ra sóng từ ngoài hệ Mặt Trời, mở đầu một ngành khoa học.
+#COT M
+P Ladybugs of some kinds spend the winter together in large groups on the same few rocks, year after year, although no ladybug lives long enough to go there twice. Biologist Matteo Ferrante claims that they find the rocks by a smell that earlier groups have left there.
+Q Which finding, if true, would most directly support Ferrante's claim?
++ After the rocks were washed with a liquid that removes smells, few ladybugs gathered on them that winter.
+- After the rocks were painted a lighter color, as many ladybugs gathered on them as in earlier winters. || Cho thấy màu không quan trọng, chưa cho thấy mùi quan trọng.
+- The rocks stay warmer in winter than most of the other rocks on the same hills. || Đưa ra một cách giải thích KHÁC: hơi ấm.
+- The ladybugs gather in larger groups in cold winters than they do in mild ones. || Nói về số lượng, không về cách tìm chỗ.
+E Xóa mùi đi mà chúng không tới nữa: chúng tìm đường bằng mùi.
+#COT H
+P Twelfth Night is a play by William Shakespeare, first performed in about 1602. A student claims that in one scene, Duke Orsino hopes to be cured of a feeling by having too much of what feeds it.
+Q Which quotation from the play most effectively illustrates the student's claim?
++ "If music be the food of love, play on; / Give me excess of it, that, surfeiting, / The appetite may sicken, and so die."
+- "Make me a willow cabin at your gate, / And call upon my soul within the house" || Viola nói về cách mình sẽ yêu, không phải muốn hết yêu.
+- "She sat like Patience on a monument, / Smiling at grief." || Tả một người chịu đựng nỗi buồn.
+- "O Time, thou must untangle this, not I; / It is too hard a knot for me t' untie." || Nói về một tình thế rối rắm, nhờ thời gian gỡ.
+E "Give me excess of it" (cho thật nhiều) để "The appetite may sicken, and so die" (cơn thèm chán rồi chết).
+#COQ M
+T Visitors to a City's Free Tennis Courts (average per hour)
+G bar
+R Court|Before lights|After lights
+R North|12|13
+R Harbor|9|21
+R Mill Lane|11|12
+P A city put lights on three of its tennis courts so that people could play after dark. It expected that all of them would be used much more. The lights were the same everywhere, but the results were not. The planner who studied them found that only the court beside a late bus stop had gained many players, and she advised the city to think about transport as well as light. The court beside the bus stop was Harbor, where ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ the average rose from 9 visitors an hour to 21, while the other two courts each gained only 1.
+- the average was 9 visitors an hour before the lights were put up, which was lower than at the other two courts. || Đúng nhưng chỉ nói trước khi có đèn.
+- the average after the lights were put up was 21 visitors an hour, and at North it was 13. || Hai con số đúng nhưng không cho biết mức tăng, nên chưa thấy sân nào "gained".
+- the average rose by 12 visitors an hour, and the averages at the other two courts fell. || Hai sân kia tăng 1, không giảm.
+E "only the court beside a late bus stop had gained many": cần mức tăng ở Harbor (9 lên 21) và mức gần như không đổi ở hai sân kia.
+#INF M
+P Crosswalks at busy corners often have a button that people on foot can press. In one large city, most of these buttons have not worked for thirty years, because computers now decide when the lights will change. The city leaves the buttons where they are, since taking them away would cost more than doing nothing. People go on pressing them. Many say that the light changes sooner when they do. Since the button is connected to nothing, these people are probably ______
+Q Which choice most logically completes the text?
++ noticing the times when the light happens to change soon after they press.
+- pressing the button more often than those who say that it does not work. || Số lần bấm không giải thích được niềm tin.
+- crossing at corners where the computers have been turned off for a time. || Đoạn không nhắc tới việc này.
+- making the computers change the lights sooner than they otherwise would. || Nút không nối vào đâu cả.
+E Nút không có tác dụng, nên cảm giác "đèn đổi nhanh hơn" chỉ do trùng hợp và người ta nhớ những lần trùng.
+#INF H
+P Two pianists learned the same piece. One practiced it for an hour a day for ten days, and the other for five hours on each of two days. When they played it on the eleventh day, a jury could not tell them apart. The teacher who had arranged the test did not conclude that the two ways of practicing were equal. She asked both pianists to play the piece again a month later, without having practiced it in between. The first still knew it, and the second had to stop three times. Tests that are given as soon as practice ends, she said, may ______
+Q Which choice most logically completes the text?
++ hide a difference that appears only with time.
+- show that a jury prefers one way of practicing. || Ban giám khảo không phân biệt được.
+- make a piece harder to remember than it would have been. || Bài kiểm tra không gây ra việc quên.
+- favor pianists who practice for many hours in a day. || Hai người ngang nhau ở lần đầu, không ai được lợi rõ.
+E Ngày 11: như nhau. Một tháng sau: khác hẳn. Kiểm tra ngay thì không thấy được khác biệt.
+#BOU M
+P Scientists used to ask people to rate a tickle on a scale from one to ten, but the numbers were of little ______ who are being tickled do not think carefully about numbers.
++ use. People
+- use, people || Lỗi comma splice.
+- use people || Thiếu dấu giữa hai câu.
+- use and, people || Dấu phẩy phải đứng trước "and".
+E Hai câu độc lập: "the numbers were of little use" và "People who are being tickled do not think...".
+#BOU M
+P Judo was created in 1882 by Jigoro Kano, a small ______ had been thrown to the floor so often at school that he decided to study how it was done.
++ man who
+- man, he || Lỗi comma splice.
+- man; who || Sau chấm phẩy phải là mệnh đề độc lập.
+- man. Who || Phần sau thành câu cụt.
+E "who had been thrown..." là mệnh đề quan hệ cần thiết, bổ nghĩa trực tiếp cho "a small man": không dấu.
+#BOU M
+P A ballet dancer's shoe is stiff at the toe, but there is no wood or metal in ______ layers of paper and cloth are glued together and left to dry, and a dancer may wear out a pair in one evening.
++ it: the
+- it, the || Lỗi comma splice.
+- it the || Thiếu dấu giữa hai mệnh đề độc lập.
+- it, which the || "which the layers" không thành mệnh đề đúng.
+E Phần sau giải thích vì sao đầu giày cứng mà không có gỗ hay kim loại: hai chấm.
+#BOU H
+P The saxophone, which was invented in the 1840s by a Belgian, Adolphe ______ made of brass but belongs to the same family as the clarinet, because its sound begins with a reed.
++ Sax, is
+- Sax is || Mệnh đề "which was invented..." mở bằng phẩy nên phải đóng bằng phẩy.
+- Sax; is || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- Sax, and is || "and" khiến câu chính mất động từ.
+E "The saxophone, which..., is made of brass": phần chèn cần hai dấu phẩy.
+#FSS M
+P The skateboard that the first riders in California used in the 1950s was only a plank to which the wheels of a roller skate ______ nailed, and it stopped dead whenever it met a small stone.
++ had been
+- has been || Chủ ngữ là "the wheels", số nhiều, và thì phải là quá khứ.
+- being || Không phải động từ chính.
+- are || Hiện tại không khớp với "used", "was".
+E Bánh xe được đóng vào trước khi người ta dùng ván: quá khứ hoàn thành, had been.
+#FSS M
+P Neither of the letters that the museum bought last spring ______ signed, but the handwriting in both is the same as that in a book of accounts that the poet kept when she was young.
++ is
+- are || Chủ ngữ là "Neither", số ít; "letters" nằm sau "of".
+- were || Số nhiều.
+- being || Không phải động từ chính.
+E "Neither of the letters... is signed": số ít.
+#FSS H
+P Wrapped in newspaper and forgotten at the back of a cupboard, ______ A conservator was able to date them to within a week, because the newspaper carried a report of a football match.
++ the photographs had hardly faded.
+- the family had hardly looked at the photographs. || Gia đình không bị gói trong giấy báo.
+- nobody had known that the photographs were there. || "nobody" không phải vật được gói.
+- the colors of the photographs had hardly faded. || Thứ được gói là các bức ảnh, không phải màu sắc.
+E Vật "Wrapped... and forgotten" là "the photographs": phải đứng ngay sau dấu phẩy; "date them" cũng chỉ các bức ảnh.
+#TRA M
+P Bamboo is a grass, but it can be as strong as wood, and some kinds grow almost a meter in a day. Builders in Asia have used it for centuries. ______ it has a weakness: insects like to eat it, and a bamboo post that has not been treated may last only a few years. Treating it with a cheap salt can keep it sound for thirty.
++ However,
+- For this reason, || Việc được dùng lâu đời không phải lý do nó có điểm yếu.
+- Similarly, || Câu sau nêu điểm yếu, khác với các ưu điểm trước.
+- As a result, || Côn trùng ăn tre không phải hệ quả của các ưu điểm.
+E Ưu điểm rồi tới "a weakness": tương phản.
+#TRA M
+P Before the zipper, a pair of boots might have twenty buttons, and a small hook was needed to close them. An American inventor showed a metal fastener for boots in 1893, but it kept coming open, and hardly anyone bought it. An engineer who worked for the same company spent years on the problem. ______ in 1913, he found a design that stayed shut, and it is nearly the same as the one that is used today.
++ At last,
+- Instead, || Không có sự thay thế nào.
+- For example, || Câu sau là kết quả của nhiều năm làm, không phải ví dụ.
+- Even so, || Không có ý nhượng bộ: nhiều năm nghiên cứu rồi thành công.
+E "spent years on the problem" rồi thành công: At last.
+#TRA H
+P Some people see colors when they hear music. Those who do are often surprised to learn that others do not, for they have never known anything else. No two of them see the same colors: a note that is dark green to one is orange to another. ______ each of them is remarkably constant. A person who is asked about a hundred notes, and is asked again a year later without warning, will give nearly the same hundred answers.
++ Taken alone, however,
+- For that reason, || Việc mỗi người một màu không làm cho họ nhất quán.
+- In the same way, || Câu trước nói về sự khác nhau, câu sau về sự không đổi.
+- To give one example, || Câu sau không minh họa việc người này khác người kia.
+E So giữa hai người thì khác nhau; xét riêng từng người thì không đổi: "Taken alone, however".
+#SYN M
+N Mary Cassatt was an American painter who lived in Paris.
+N She often painted mothers with their children.
+N In 1890, she saw an exhibition of Japanese prints in Paris.
+N In 1891, she showed ten color prints of her own.
+N Her prints used flat areas of color and strong outlines, as the Japanese prints did.
+Q The student wants to describe how Japanese prints influenced Cassatt's work. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ After she saw an exhibition of Japanese prints in 1890, Cassatt made color prints of her own with the same flat areas of color and strong outlines.
+- Mary Cassatt, an American painter who often painted mothers with their children, saw an exhibition of Japanese prints in Paris in 1890. || Có triển lãm nhưng không nói nó thay đổi tác phẩm của bà ra sao.
+- In 1891, a year after an exhibition of Japanese prints was held in Paris, Mary Cassatt showed ten color prints of her own there. || Chỉ có trình tự thời gian, thiếu nét ảnh hưởng.
+- Mary Cassatt's prints, which she showed in 1891, are known for their flat areas of color and strong outlines. || Có đặc điểm nhưng không nối với tranh Nhật.
+E "how... influenced": cần tranh Nhật bà đã xem VÀ đặc điểm giống trong tác phẩm của bà.
+#SYN H
+N Mangroves are trees that grow along warm coasts.
+N Their roots slow the waves and hold the mud in place.
+N A village in Indonesia built a sea wall, and the shore in front of it washed away in four years.
+N A second village put up low fences of brushwood, which trapped mud.
+N Mangroves took root in the mud, and the shore began to grow.
+Q The student wants to contrast the results of the two villages' efforts to protect their shores. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The shore in front of one village's sea wall washed away in four years, whereas brushwood fences at a second village trapped mud in which mangroves grew, and its shore began to grow.
+- One village in Indonesia built a sea wall to protect its shore, whereas a second village put up low fences of brushwood that trapped mud. || So sánh CÁCH LÀM, không so sánh kết quả.
+- Mangroves, whose roots slow the waves and hold the mud in place, took root behind the brushwood fences of a village in Indonesia. || Chỉ có một làng.
+- Two villages in Indonesia tried to protect their shores, and the results show that mangroves grow along warm coasts. || Không nêu kết quả của từng làng.
+E "contrast the results": bờ bị cuốn mất ở làng thứ nhất, bờ lớn thêm ở làng thứ hai.

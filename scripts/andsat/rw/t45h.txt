@@ -1,0 +1,226 @@
+#WIC H
+P The ghostwriter has written the lives of two singers, a general, and a man who sold mattresses. None of the books bears her name. People suppose that this must pain her. On the contrary, she says, it is the best part of the work. An author must go about defending what he has written, and he is asked at parties whether he really meant it. She can listen to a stranger run down one of her chapters and nod. Few writers have ever enjoyed such ______.
++ immunity
+- recognition || Ngược: sách không đề tên bà.
+- authority || Bà không có quyền gì hơn; bà chỉ không phải chịu trách nhiệm.
+- sympathy || Người lạ chê sách, không cảm thông với bà.
+E Không phải bảo vệ sách, nghe chê mà chỉ gật đầu: bà ĐƯỢC MIỄN mọi lời chỉ trích.
+#WIC H
+P Every stage once had its prompter, who sat hidden in a small box with the text of the play and whispered a line to any actor who had forgotten it. The actors swore that they never needed him. In one company, the prompter fell ill and nobody replaced him, and within a week three actors who had not missed a word in ten years had lost their way in the middle of a speech. What he had been supplying, it turned out, was not lines. It was ______.
++ confidence
+- criticism || Người nhắc tuồng không phê bình ai.
+- entertainment || Ông ngồi khuất, không diễn.
+- memory || Họ vốn nhớ lời suốt mười năm; cái mất đi là sự yên tâm.
+E Mười năm không cần nhắc, nhưng vắng ông thì quên: điều ông cho họ là sự TỰ TIN.
+#WIC X
+P The philosopher's new book has been described as difficult, and its admirers say so with pride. I have read it twice. The sentences are long, the terms are borrowed from three dead languages, and the footnotes have footnotes. But when one has finally got to the bottom of a page, what one finds there is usually something that one's grandmother used to say. It is not the thought that is deep. It is only the ______.
++ digging
+- wisdom || "wisdom" cũng là tư tưởng; câu cần thứ KHÁC với tư tưởng.
+- grandmother || Không hợp nghĩa; bà chỉ là ví dụ về điều ai cũng biết.
+- pride || Niềm tự hào thuộc về người hâm mộ, không phải thứ "sâu" trong sách.
+E Ý thì nông, chỉ có công ĐÀO (đọc) là sâu: hình ảnh "got to the bottom of a page".
+K "deep" đang được dùng hai nghĩa: sâu sắc và phải đào sâu. Tìm từ cùng hình ảnh với "got to the bottom".
+#WIC H
+P In the first years of sound film, critics praised actors who spoke slowly and clearly, as if to the last row of a theater. We can hardly bear to listen to them now. The actors who were scolded for mumbling seem to us to be simply talking. It would be a mistake to conclude that the critics had no ears. They were judging a new art by the standards of an old one, and every new art has to wait until its own standards have been ______.
++ established
+- forgotten || Ngược: chuẩn mực mới phải được HÌNH THÀNH.
+- lowered || Không bàn hạ thấp, mà là chuẩn khác.
+- imitated || Chuẩn chưa có thì chưa thể bắt chước.
+E Nghệ thuật mới bị đo bằng thước cũ cho tới khi thước riêng của nó được LẬP RA.
+#WIC X
+P The two biographers of the painter agree about nearly every date and about nothing else. To the first, he is a saint who was ruined by his friends. To the second, he is a scoundrel who was carried by them. Each has read the same four hundred letters. When I had finished the second book, I did not feel that I had to choose between them. I felt that I knew a good deal about two people, neither of whom was the ______.
++ painter
+- biographer || Hai người mà ta biết rõ chính là hai nhà viết tiểu sử.
+- saint || "saint" chỉ là cách một người mô tả ông.
+- reader || Người đọc là "tôi", không phải đối tượng câu nói tới.
+E Hai cuốn sách cho biết nhiều về hai NGƯỜI VIẾT, không về ông HỌA SĨ.
+K "two people": tìm xem đó là ai. Cùng tài liệu mà hai bức chân dung trái ngược → chúng phản ánh người vẽ ra chúng.
+#TSP H
+P The following text is from William Cullen Bryant's 1817 poem "Thanatopsis." To him who in the love of Nature holds / Communion with her visible forms, she speaks / A various language; for his gayer hours / She has a voice of gladness, and a smile / And eloquence of beauty, and she glides / Into his darker musings, with a mild / And healing sympathy, that steals away / Their sharpness, ere he is aware.
+Q Which choice best states the main purpose of the text?
++ To present nature as a companion that answers to the differing moods of those who love it
+- To present nature as a teacher that warns those who love it against their darker moods || Thiên nhiên xoa dịu, không răn dạy.
+- To present nature as indifferent to the moods of those who believe that they love it || Ngược: "healing sympathy".
+- To present nature as beautiful only to those who visit it in their happier hours || Có ích cả trong "darker musings".
+E "various language": lúc vui thì cười, lúc buồn thì an ủi: hợp với TỪNG TÂM TRẠNG.
+#TSP X
+P The player piano, which struck its own keys by reading holes in a roll of paper, was expected to destroy the teaching of music. Why should a child practice for years to do badly what a machine did well? For a time, sales of ordinary pianos rose along with sales of the new ones. **The explanation that was offered then was that people had been inspired.** Perhaps some had. But the account books of one large dealer show that two customers in three asked for a model that could be played in either way, and that the rolls they bought were chiefly of pieces for beginners. They seem to have wanted to be thought to be learning.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It reports an explanation that the text partly grants and then offers evidence for replacing.
+- It reports an explanation that the text first doubts and then shows to have been correct. || Cuối đoạn đưa lời giải thích khác, không xác nhận.
+- It states the fear that the text has described and then shows how dealers took advantage of it. || Nỗi sợ nằm ở câu đầu; đây là lời giải thích cho doanh số.
+- It states a conclusion that the text has drawn from the account books of a dealer. || Sổ sách được đưa ra SAU để bác ý này.
+E "Perhaps some had" (nhượng một phần) → "But the account books..." (bằng chứng cho lời giải thích khác).
+K Hai chữ "Perhaps" và "But" cho biết thái độ: công nhận một ít, rồi thay thế.
+#CTC H
+P1 The sea shanty was the sailors' music. Listen to the men who sing it now in pubs, in harmony, with a guitar, and you can hear how happy life on the old ships must have been.
+P2 A shanty was a tool. It was sung when forty men had to pull on one rope at the same instant, and it stopped when the pulling did. The verses were made up by one man, often to insult the captain in the only way for which he could not be punished. Nobody harmonized. A captain paid extra for a good shantyman, and he was not buying happiness.
+Q Based on the texts, how would the author of Text 2 most likely characterize the inference about life at sea in Text 1?
++ As mistaken, because it treats songs that served hard labor as if they had been sung for pleasure
+- As mistaken, because it treats songs that captains had forbidden as if they had been permitted || Thuyền trưởng còn trả thêm tiền cho người hát.
+- As reasonable, because singing in harmony shows that the sailors must have liked one another || "Nobody harmonized."
+- As reasonable, because captains would not have paid for songs that made the sailors unhappy || "he was not buying happiness".
+E Hò kéo dây là CÔNG CỤ lao động; không thể suy ra thủy thủ sống vui vẻ.
+#CID X
+P The following text is from Samuel Johnson's 1755 letter to Lord Chesterfield, a nobleman who had offered no help while Johnson was writing his dictionary and who praised it when it was nearly finished. The notice which you have been pleased to take of my labours, had it been early, had been kind; but it has been delayed till I am indifferent, and cannot enjoy it; till I am solitary, and cannot impart it; till I am known, and do not want it.
+Q According to the text, how does Johnson regard Lord Chesterfield's attention?
++ It would have been welcome earlier, but it has come when it can no longer do him any good.
+- It was kindly meant, but it has drawn attention to work that he would prefer to keep private. || Ông đã nổi tiếng; không hề muốn giấu.
+- It would be more welcome if it were accompanied by an offer of money to finish the work. || Không có lời đòi tiền nào.
+- It was late in coming, but it is all the more welcome because he is solitary and little known. || Ngược: "till I am known, and do not want it".
+E "had it been early, had been kind" = nếu sớm thì đã là tử tế; "but... delayed till..." = nay vô ích.
+K "had it been early, had been kind" là câu điều kiện đảo: If it had been early, it would have been kind.
+#CID H
+P Diorama builders at natural history museums have always worked with a secret. The painted mountains behind the stuffed antelope are curved, so that no corner gives them away, and the line at which real grass becomes painted grass is hidden by a stone or a bush. The best of them were not satisfied with a grassland. They went to one spot, on one day, and painted that. Scientists now visit some of the old cases with notebooks. They are not looking at the animals, of which there are plenty of better specimens. They are counting the plants on a hillside that was plowed in 1940.
+Q Based on the text, what makes some of the old dioramas valuable to scientists today?
++ They preserve an accurate record of particular places that have since changed.
+- They contain animals of a kind that can no longer be found anywhere else. || "plenty of better specimens".
+- They show how painters learned to hide the line between real grass and painted grass. || Đó là kỹ thuật, không phải lý do nhà khoa học đến.
+- They combine plants from many different grasslands in a single scene. || "one spot, on one day".
+E Vẽ đúng MỘT nơi, MỘT ngày + sườn đồi ấy đã bị cày năm 1940 → là bản ghi của nơi nay đã đổi.
+#COT X
+P A test in which people are asked questions while their pulse and breathing are recorded is widely believed to catch liars. Psychologist Dagny Aasen grants that guilty people often confess during such a test. She claims, however, that it is their belief in the machine, and not anything that the machine detects, that makes them do so.
+Q Which finding, if true, would most directly support Aasen's claim?
++ Guilty people confessed just as often when they were attached to a machine that, unknown to them, had been switched off.
+- Guilty people confessed more often when they were attached to a working machine than when they were only asked questions. || Cả máy lẫn niềm tin đều có mặt: không tách được.
+- Guilty people who had been told that the machine did not work confessed as often as those who had been told that it did. || Ngược: không tin vào máy mà vẫn thú nhận.
+- Innocent people were sometimes reported by the machine to be lying, although they believed that it worked. || Cho thấy máy sai, không nói vì sao người có tội thú nhận.
+E Máy TẮT (không phát hiện gì) mà họ vẫn tin → vẫn thú nhận: chính NIỀM TIN có tác dụng.
+K "belief, and not detection": cần tình huống còn niềm tin mà mất khả năng phát hiện.
+#COT H
+P "The Harlem Dancer" is a 1917 poem by Claude McKay about a woman who is performing before a crowd. A student claims that the speaker senses that the dancer's thoughts are far away from her performance.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "But looking at her falsely-smiling face, / I knew her self was not in that strange place."
+- "To me she seemed a proudly-swaying palm / Grown lovelier for passing through a storm." || Khen vẻ đẹp và sức chịu đựng, không nói tâm trí cô ở đâu.
+- "Her voice was like the sound of blended flutes / Blown by black players upon a picnic day." || Tả giọng hát.
+- "She sang and danced on gracefully and calm" || Tả cách cô biểu diễn.
+E "falsely-smiling face" + "her self was not in that strange place": con người thật của cô KHÔNG ở đó.
+#COQ X
+T Customers of an Umbrella Repair Shop
+R Year|New customers|Returning customers|Umbrellas repaired
+R 2018|300|200|600
+R 2020|310|140|520
+R 2022|330|90|460
+P The owner of a repair shop was proud that more new customers had come to him each year. His daughter, who kept the accounts, was uneasy. A shop that mends things well, she said, ought to see the same people again, since everyone who owns one umbrella sooner or later breaks another. She feared that customers were not satisfied, and she pointed out that the rise in new customers was hiding something: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ between 2018 and 2022, new customers rose by 30, but returning customers fell by 110, to fewer than half of what they had been.
+- between 2018 and 2022, new customers rose by 30, from 300 to 330, and there were more of them than of returning customers in every year. || Nửa đầu chính là điều ông chủ tự hào; không nêu khách cũ GIẢM.
+- between 2018 and 2022, the number of umbrellas that were repaired fell by 140, although there were more new customers in each of those years. || Số ô giảm, nhưng không chỉ ra khách không QUAY LẠI.
+- between 2018 and 2022, returning customers fell by 30, while new customers rose by 110, to more than twice what they had been. || Đảo hai con số.
+E Khách cũ 200 → 90 (giảm 110, chưa bằng một nửa): đúng nỗi lo "ought to see the same people again".
+K Lập luận nói về khách QUAY LẠI: loại đáp án đúng số nhưng không nhắc sự sụt giảm của nhóm đó.
+#INF X
+P Visitors to a famous temple were asked at the exit to describe its great gate. Those who had taken photographs of it described it less well than those who had only looked. This was widely reported as proof that cameras spoil the memory. But a second group of photographers, who had been told to take a picture of only one detail of the gate, such as the face of a stone lion, remembered the whole gate better than anybody. They, too, had held up a camera between themselves and the thing. What had weakened the memory of the first group, then, was probably not the camera but ______
+Q Which choice most logically completes the text?
++ the lack of attention with which they had used it.
+- the time that they had spent in looking at the gate through it. || Không có dữ liệu về thời gian; nhóm hai cũng nhìn qua máy.
+- the interest that they had taken in the details of the gate. || Ngược: chú ý chi tiết làm nhớ TỐT hơn.
+- the belief that photographs spoil the memory of a visit. || Không ai được hỏi về niềm tin này.
+E Nhóm hai cũng dùng máy ảnh nhưng phải CHÚ Ý chọn chi tiết → nhớ tốt nhất. Vậy lỗi ở việc chụp mà không chú ý.
+K Hai nhóm giống nhau ở máy ảnh, khác nhau ở điều gì? Chính điều khác ấy là nguyên nhân.
+#INF H
+P Smoke signals are usually pictured as a kind of writing in the air, in which each puff stood for a word. No tribe is known to have had such an alphabet. Nor would one have been of much use, since smoke can be seen by everybody for miles, friends and enemies alike. What was sent was generally a single sign whose meaning had been settled by the senders beforehand: if the hunters had found buffalo, they would light a fire on the hill. An enemy who saw the smoke therefore learned that something had been said, but he did not learn ______
+Q Which choice most logically completes the text?
++ what it meant.
+- where it came from. || Khói thấy được từ xa nên biết rõ nơi phát.
+- that a fire had been lit. || Thấy khói là biết có lửa.
+- how to write with smoke. || Không có chữ viết bằng khói.
+E Nghĩa đã hẹn TRƯỚC giữa người gửi và người nhận → kẻ địch thấy mà không hiểu.
+#BOU H
+P Everything in the fountain pen shop is arranged by the width of the line that it draws. The customer who asks for a blue one is ______ the owner does not believe that color is a reason to buy anything.
++ corrected;
+- corrected, || Dấu phẩy không nối được hai câu độc lập.
+- corrected || Hai câu dính liền.
+- corrected, because, || Không có dấu phẩy sau "because".
+E Hai câu độc lập: dấu chấm phẩy.
+#BOU X
+P The house had puzzled the village for a century. What the archaeologist had taken for a ______ out, when the sand was cleared, to be the space between two doorways that had been walled up.
++ doorway turned
+- doorway, turned || Dấu phẩy cắt chủ ngữ "What... doorway" khỏi động từ.
+- doorway; turned || Dấu chấm phẩy cũng cắt chủ ngữ khỏi động từ.
+- doorway, it turned || Thừa chủ ngữ "it": mệnh đề "What..." đã là chủ ngữ.
+E Cả mệnh đề "What the archaeologist had taken for a doorway" là CHỦ NGỮ; "turned out" là động từ chính, không dấu ở giữa.
+K Thay cả mệnh đề "What..." bằng "It": "It turned out to be..." → thấy ngay không cần dấu phẩy.
+#BOU H
+P Three things are forbidden in the reading room: ______ which can spoil a page in a second; food, which takes a little longer; and conversation, which has never hurt a book but which the librarian cannot bear.
++ ink,
+- ink; || Dấu chấm phẩy ngăn cách các mục; ở đây cần dấu phẩy trước mệnh đề "which" của mục đầu.
+- ink || Mệnh đề "which" bổ sung cần dấu phẩy phía trước.
+- ink: || Đã có một dấu hai chấm; "ink" không giới thiệu danh sách.
+E Mẫu lặp lại: "food, which...; and conversation, which...": mục đầu cũng "ink, which...;".
+#BOU H
+P Leonard Bernstein was asked to conduct the orchestra at a few hours' notice when the regular conductor fell ill. He had not ______ he had been at a party the night before; and the concert was to be broadcast to the whole country.
++ rehearsed;
+- rehearsed, || Dấu phẩy không nối được hai mệnh đề độc lập; chuỗi này đang dùng dấu chấm phẩy.
+- rehearsed || Hai mệnh đề dính liền.
+- rehearsed, and, || Dấu phẩy thừa sau "and", và phá chuỗi "...; ...; and...".
+E Chuỗi ba mệnh đề độc lập ngăn bằng dấu chấm phẩy: "had not rehearsed; he had been...; and the concert...".
+#FSS X
+P The queue outside the bakery was so well behaved that a sociologist came to study it. Not only ______ nobody push, but anyone who left to buy a newspaper found the same place waiting on return.
++ did
+- had || "had" cần phân từ hai ("pushed"), không đi với "push".
+- was || "was" không đi với động từ nguyên mẫu "push".
+- does || Các động từ khác ở quá khứ: "was", "came", "found".
+E "Not only" đứng đầu → đảo ngữ: trợ động từ "did" + chủ ngữ + "push".
+K Nhìn động từ sau chỗ trống: "push" nguyên mẫu → chỉ "do/does/did"; thì quá khứ → "did".
+#FSS H
+P The souvenirs on the top shelf have been there since the shop opened. The dust on the little bronze towers, like the prices that are written underneath them, ______ to another age.
++ belongs
+- belong || Chủ ngữ là "The dust", không phải "prices" hay "towers".
+- belonging || Không phải động từ chia thì.
+- have belonged || "have" đi với số nhiều.
+E Chủ ngữ "The dust" (số ít); "like the prices..." chỉ là cụm chen giữa.
+#FSS H
+P The writer Ralph Ellison lost part of his second novel in a fire in 1967. He went on working at it until he died in 1994, leaving behind more than two thousand pages. Asked year after year when the book would appear, ______
++ he would say that it was coming along.
+- his answer was that it was coming along. || "Asked" phải bổ nghĩa cho người được hỏi, không phải "his answer".
+- it was coming along, he would say. || "it" (cuốn sách) không phải người được hỏi.
+- there was only one answer, that it was coming along. || "there" không phải người được hỏi.
+E Ai được hỏi? "he": phải đứng ngay sau dấu phẩy.
+#TRA H
+P An index card holds very little, and the sociologist Niklas Luhmann owned some ninety thousand of them. He wrote one idea on each and noted on it the numbers of the others to which it was related. He claimed that he never forced himself to write. When he wanted a book, he took out a card and followed the numbers. ______ he published about seventy books.
++ By this method,
+- For lack of space, || Thẻ nhỏ không phải lý do ông ra nhiều sách.
+- In spite of this, || Phương pháp ấy GIÚP ông, không cản trở.
+- Before doing so, || Trật tự sai: sách ra nhờ các thẻ.
+E Các câu trước tả cách làm việc → BẰNG CÁCH ẤY ông ra khoảng 70 cuốn.
+#TRA X
+P A cartoonist who draws the president must exaggerate something, and it had better be something that is there. If the ears are large, he makes them enormous. If they are small, no one will laugh at enormous ears, for no one will know whose they are. ______ the lie depends at every point on the truth, and a cartoonist who stops looking at his subject soon has nothing left to distort.
++ To that extent,
+- On the contrary, || Câu sau rút ra từ ví dụ, không phản bác.
+- In the meantime, || Không có quan hệ thời gian.
+- To the same end, || Không nói tới mục đích thứ hai nào.
+E "Tai to mới vẽ to được": Ở MỨC ĐỘ ẤY, sự phóng đại dựa vào sự thật.
+K Câu sau là nhận định rút ra từ ví dụ: cần cụm nối nghĩa "xét theo điều vừa nói".
+#TRA H
+P Warhol painted thirty-two cans of soup, one for every flavor that the company sold, and hung them in a row like goods on a shelf. A dealer down the street put real cans in his window and offered them more cheaply. He meant it as a joke against the painter. ______ it was just the sort of thing that Warhol himself might have done, and today it is remembered only as part of the story of the paintings.
++ As it happened,
+- As a result, || Câu sau không phải kết quả của ý định chế giễu.
+- In that case, || Không có điều kiện nào được nêu.
+- For this purpose, || Trái với mục đích của người bán tranh.
+E Định chế giễu, nhưng HÓA RA lại đúng kiểu của Warhol: kết cục ngoài ý muốn.
+#SYN H
+N Machu Picchu was built for the Inca ruler Pachacuti around 1450.
+N It stands on a narrow ridge where heavy rain often causes landslides.
+N About 60 percent of the building work lies underground.
+N This hidden work consists mainly of drains and deep foundations.
+N Most of its walls still stand after more than five hundred years.
+Q The student wants to explain why Machu Picchu has lasted so long in a dangerous place. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although heavy rain often causes landslides on its ridge, Machu Picchu rests on hidden drains and deep foundations, and most of its walls still stand.
+- Although it was built around 1450 on a narrow ridge where heavy rain often causes landslides, Machu Picchu still has most of its walls. || Nêu điều đáng ngạc nhiên, chưa nêu LÝ DO.
+- Machu Picchu, which was built for the Inca ruler Pachacuti around 1450, has stood for more than five hundred years on a narrow ridge. || Không nêu nguy hiểm hay lý do.
+- About 60 percent of the building work at Machu Picchu, which was built for the ruler Pachacuti, lies where visitors cannot see it. || Có phần ngầm nhưng không nói nó giúp được gì.
+E Nguy hiểm (sạt lở) + lý do (cống ngầm, móng sâu) + kết quả (tường còn đứng).
+#SYN X
+N The photographer Henri Cartier-Bresson spoke of a "decisive moment" at which a picture should be taken.
+N Many readers took this to mean that he pressed the button only once.
+N His contact sheets show every picture on a roll of film in order.
+N They show that he often took many pictures of one scene.
+N He chose one of them afterward and seldom showed the others.
+Q The student wants to correct a misunderstanding of how Cartier-Bresson worked. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Cartier-Bresson did not wait to press the button only once: his contact sheets show that he often took many pictures of a scene and chose one afterward.
+- Cartier-Bresson spoke of a "decisive moment" at which a picture should be taken, and many readers took this to mean that he pressed the button only once. || Nêu hiểu lầm mà không SỬA nó.
+- Cartier-Bresson's contact sheets, which show every picture on a roll of film in order, include many that he seldom showed to others. || Không nói hiểu lầm là gì hay sai ở đâu.
+- Cartier-Bresson, who spoke of a "decisive moment," took his pictures on rolls of film and chose afterward which of them he would show. || Chưa nói ông chụp NHIỀU ảnh một cảnh nên chưa bác được hiểu lầm.
+E Hiểu lầm: chỉ bấm một lần. Sự thật: nhiều ảnh một cảnh, chọn sau. Đáp án phải nêu cả hai.
+K "correct a misunderstanding" = nêu điều sai + bằng chứng phản bác. Thiếu một trong hai là chưa đạt.

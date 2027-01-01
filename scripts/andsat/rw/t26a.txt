@@ -1,0 +1,242 @@
+#WIC H
+P Ventriloquists do not throw their voices. No one can. They speak without moving their lips, in a slightly different pitch, and turn their eyes to the puppet as if they were waiting for it to finish. The audience does the rest. We are so used to believing that a sound comes from the mouth we see moving that we put the voice where the mouth is. The trick, in short, is ______ by the people who have paid to be fooled by it.
++ completed
+- exposed || Khán giả không vạch trần; họ góp phần tạo ra ảo giác.
+- demanded || Khán giả trả tiền để xem, nhưng ý ở đây là não họ làm nốt phần còn lại.
+- imitated || Khán giả không bắt chước người diễn.
+E "The audience does the rest": người diễn làm một nửa, khán giả làm nốt: completed.
+K Tìm câu ngắn nói đúng vai trò của khán giả: "does the rest". Từ cần điền phải diễn lại câu ấy.
+#WIC H
+P Two clerks were asked to count the donkeys that crossed a mountain pass in a year. The first was told that the government wished to know whether the road was worth repairing, and he reported eleven thousand. The second, who had been sent to find out how much rain fell there, kept a note of the animals only because he was bored. He reported just over four thousand. Historians have come to rely on his figure, which is all the more ______ for having been collected by a man who had no use for it.
++ credible
+- surprising || Có thể gây bất ngờ, nhưng lý do nêu ra (không có lợi ích gì) làm nó đáng TIN hơn, không phải lạ hơn.
+- precise || "just over four thousand" không chính xác hơn; động cơ của người đếm cũng không làm số chính xác.
+- generous || Con số của ông nhỏ hơn, và đoạn không bàn về lòng rộng rãi.
+E Người thứ nhất biết con số sẽ được dùng vào việc gì nên có thể thổi phồng; người thứ hai không được lợi gì: đáng tin hơn, credible.
+K "all the more ___ for having been...": lý do nằm ngay sau chữ "for". Hỏi: không có lợi ích gì thì con số được thêm phẩm chất nào? Độ tin cậy.
+#WIC H
+P Defenders of the old exam say that it was hard, and they are right. Nobody passed it without knowing the dates of forty kings. But a gate can be narrow without being in the right place. The students who failed were not those who would have made poor doctors. They were, for the most part, those who had been unable to give up two years to the kings. The exam was ______, in other words, and that is a different thing from being good.
++ selective
+- unpopular || Đoạn không nói về việc kỳ thi có được ưa thích hay không.
+- impartial || Ngược lại: kỳ thi bất lợi cho người không có hai năm rảnh.
+- obsolete || Đoạn chê kỳ thi chọn SAI người, không chê nó lỗi thời.
+E "a gate can be narrow": kỳ thi loại nhiều người, tức có tính chọn lọc, nhưng chọn sai chỗ: selective.
+K "in other words" diễn lại hình ảnh cánh cổng HẸP. Phần "a different thing from being good" cho biết từ này nghe như lời khen.
+#WIC H
+P Some reviewers have found the novelist's new book too short. At ninety pages, they say, it gives us only the outline of a marriage. It would be fairer to say that it gives us the parts that people leave out. We learn nothing of how the two met or what they did for a living, and we learn exactly who gets up to close the window. The book is not a longer novel that has been cut. Its brevity is ______, and to wish for more of it is to wish for a different book.
++ essential
+- accidental || Trái với "to wish for more is to wish for a different book".
+- excessive || Đây là ý của người chê, đoạn đang phản bác họ.
+- deceptive || Đoạn không nói vẻ ngắn gọn đánh lừa ai.
+E Thêm vào thì thành cuốn sách khác: sự ngắn gọn là một phần bản chất của nó, essential.
+K Câu ngay sau chỗ trống là phép thử: nếu bỏ X đi thì vật không còn là nó nữa, X là "essential".
+#WIC X
+P The commission found no evidence that the mayor had asked for the contract to be given to her cousin. Her friends call this a finding of innocence, and her enemies call it a failure of nerve. It is neither. The commission reported that the letters for the month in question were missing, that nobody could say why, and that it was therefore unable to answer the question it had been asked. A judge who finds the drawer empty has not found that there was nothing in it. The report is not favorable, and it is not hostile. It is merely ______.
++ inconclusive
+- impartial || Hấp dẫn vì "not favorable... not hostile", nhưng đoạn nói về việc KHÔNG TRẢ LỜI ĐƯỢC, không về thái độ công bằng.
+- incoherent || Báo cáo nói rõ ràng ba điều, không lộn xộn.
+- premature || Không có chi tiết nào nói báo cáo được đưa ra quá sớm.
+E "unable to answer the question it had been asked": chưa đi tới kết luận, inconclusive.
+K Bẫy là impartial, vì hai câu cuối nói không khen không chê. Nhưng hình ảnh ngăn kéo trống nói về việc thiếu bằng chứng để kết luận.
+#TSP H
+P The following text is from Sherwood Anderson's 1919 book Winesburg, Ohio. The writer, an old man with a white mustache, had some difficulty in getting into bed. The windows of the house in which he lived were high and he wanted to look at the trees when he awoke in the morning. A carpenter came to fix the bed so that it would be on a level with the window. Quite a fuss was made about the matter. The carpenter, who had been a soldier in the Civil War, came into the writer's room and sat down to talk of building a platform for the purpose of raising the bed.
+Q Which choice best describes the overall structure of the text?
++ It mentions a difficulty and then goes back to tell how a man's wish led to the work that lay behind it.
+- It describes a man's wish and then explains why the wish could not be granted. || Đoạn không nói việc nâng giường thất bại.
+- It introduces two men and then contrasts what each of them remembers of a war. || Chỉ người thợ mộc từng đi lính, và chưa có ký ức nào được kể.
+- It presents a problem that a man has had and then lists several solutions that he has considered. || Chỉ có một cách: kê bệ nâng giường.
+E Câu 1: khó lên giường. Câu 2: ông muốn nhìn cây lúc thức dậy. Rồi mới kể chuyện thợ mộc tới nâng giường: quay lại nguyên nhân.
+K Chú ý trật tự thời gian: việc khó lên giường xảy ra SAU khi giường được nâng, nhưng lại được kể trước.
+#TSP H
+P Hornbills build one of the strangest nests in the world. The female climbs into a hole in a tree, and the opening is closed with mud until only a narrow slit is left, through which her mate passes her fruit for three or four months. Early travelers described this as a prison and pitied her. **The wall, however, is mostly built from the inside, by the female herself.** She can break it down with her beak whenever she likes, and when the young are large enough she does. What the travelers had taken for a prison is better described as a locked door, and she is the one with the key.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It presents a fact that calls an earlier interpretation of a behavior into question.
+- It presents a fact on which an earlier interpretation of a behavior was based. || Khách du lịch dựa vào vẻ ngoài bị nhốt; nếu biết điều này họ đã không nghĩ là nhà tù.
+- It explains how a behavior makes it possible for a bird to be fed by its mate. || Việc cho ăn qua khe đã được tả ở câu trước.
+- It describes a behavior that early travelers saw but chose not to mention. || Đoạn không nói họ thấy rồi giấu đi.
+E "described this as a prison" → "however... by the female herself": tự xây thì không phải bị nhốt.
+K Chữ "however" nằm GIỮA câu vẫn báo tương phản. Hỏi: câu này chống lại điều gì ở ngay trước nó?
+#CTC H
+P1 A museum that charges nothing at the door belongs to everybody. Where admission is free, visits rise at once, often by half. Any city that is serious about sharing its art should stop selling tickets to it.
+P2 When our museum dropped its charge, visits rose by almost half, and we celebrated. Then we asked people at the door how often they had come before. The new visits were mostly being made by our old visitors, who now dropped in for twenty minutes at lunch. That is a fine thing. It is not the thing that we had announced.
+Q Based on the texts, how would the author of Text 2 most likely respond to the reasoning in Text 1?
++ By cautioning that a rise in the number of visits does not show that a museum is reaching a wider public
+- By disputing that the number of visits rises when a museum stops charging for admission || Text 2 cũng thấy lượt thăm tăng gần một nửa.
+- By suggesting that free admission harms a museum because its visitors stay for a shorter time || "That is a fine thing": tác giả coi đó là chuyện tốt.
+- By arguing that a museum should share its art with new visitors before it tries to please its old ones || Tác giả không nêu thứ tự ưu tiên nào.
+E Text 1 suy từ "visits rise" ra "belongs to everybody". Text 2: lượt thăm tăng nhưng vẫn là khách cũ.
+K Phân biệt LƯỢT THĂM và NGƯỜI THĂM. Lập luận ở Text 1 nhảy từ cái này sang cái kia; Text 2 chỉ ra đúng bước nhảy ấy.
+#CID H
+P The following text is from John Keats's 1820 poem "To Autumn." The speaker is addressing autumn. Where are the songs of Spring? Ay, where are they? / Think not of them, thou hast thy music too,— / While barred clouds bloom the soft-dying day, / And touch the stubble-plains with rosy hue; / Then in a wailful choir the small gnats mourn / Among the river sallows
+Q Which choice best states the main idea of the text?
++ Autumn should not be measured against spring, because it has a beauty of its own.
+- Autumn is a season of mourning, in which even the insects long for the return of spring. || "Think not of them": đừng nhớ tiếc mùa xuân. Tiếng "mourn" chính là âm nhạc của mùa thu.
+- The songs of spring can still be heard in autumn by those who listen closely for them. || "Where are they?": bài hát mùa xuân đã qua; mùa thu có nhạc KHÁC.
+- The end of an autumn day is more beautiful to look at than it is to listen to. || Đoạn không so cái nhìn với cái nghe.
+E "Think not of them, thou hast thy music too": đừng nghĩ tới tiếng hát mùa xuân, mùa thu cũng có nhạc riêng.
+K "wailful" và "mourn" dễ kéo bạn tới đáp án buồn. Nhưng chúng nằm trong phần liệt kê "thy music", tức là bằng chứng cho vẻ đẹp.
+#CID H
+P When a forest is cut into pieces by roads, the pieces lose species, and the usual explanation is that each piece is too small. That is part of it. But a study of beetles in the Amazon found that forest pieces of the same size did not fare alike. Those that were surrounded by young trees, where a farm had been abandoned, kept most of their beetles. Those that were surrounded by pasture lost them, although nobody had touched a tree inside. A beetle that will not cross a hundred meters of open grass, it seems, lives on an island, and one whose neighbors are saplings does not.
+Q Which choice best states the main idea of the text?
++ What becomes of the species in a piece of forest depends on what lies around it and not only on its size.
+- A piece of forest will keep most of its species if nobody cuts down the trees that are inside it. || Mảnh giữa đồng cỏ vẫn mất bọ dù không ai chặt cây bên trong.
+- The size of a piece of forest has been found to make no difference to the number of species in it. || "That is part of it": kích thước vẫn có phần.
+- Beetles are better able than other animals to live in forests that have been cut into pieces by roads. || Đoạn không so bọ với loài khác.
+E Cùng kích thước mà số phận khác nhau, tùy xung quanh là cây non hay đồng cỏ.
+K "That is part of it. But..." báo trước cấu trúc: không bác bỏ, mà thêm yếu tố. Đáp án phải giữ "not only".
+#COT H
+P Babies who hear two languages at home often say their first words in each one a little later than babies who hear one. Linguist Teodora Vasik claims that this is not a delay in learning. Bilingual babies, she argues, are learning new words just as fast as other babies, but the words are divided between two languages.
+Q Which finding, if true, would most directly support Vasik's claim?
++ At eighteen months, bilingual babies knew fewer words in each language than other babies knew in their one language, but as many words when both languages were counted.
+- At eighteen months, bilingual babies knew fewer words in each of their languages than babies who heard only one language knew in theirs. || Chỉ cho thấy ít từ hơn ở MỖI tiếng; đó là điều cần giải thích, không phải bằng chứng.
+- By the age of five, bilingual children knew as many words in each of their languages as other children knew in their one language. || Cho thấy sau này bắt kịp, vẫn có thể là đã từng chậm lúc nhỏ.
+- At eighteen months, bilingual babies turned toward a voice as quickly as other babies did, whichever language it was speaking. || Đo phản ứng nghe, không đo tốc độ học từ.
+E "divided between two languages": cộng cả hai thứ tiếng thì phải BẰNG. Đó là con số tổng trong đáp án đúng.
+K Hãy tự nêu dự đoán trước khi đọc đáp án: nếu cô ấy đúng, tổng số từ bằng nhau. Bẫy "tuổi lên năm" nói về bắt kịp, không về tốc độ lúc nhỏ.
+#COT H
+P King Lear is a play by William Shakespeare from about 1606. Lear has divided his kingdom between two of his daughters and then been shut out by them in a storm. A student claims that suffering makes Lear aware of people whom he neglected when he was a king.
+Q Which quotation from the play, spoken by Lear, most effectively illustrates the student's claim?
++ "Poor naked wretches, whereso'er you are, / That bide the pelting of this pitiless storm... O, I have ta'en / Too little care of this!"
+- "Blow, winds, and crack your cheeks! rage! blow! / You cataracts and hurricanoes, spout / Till you have drench'd our steeples" || Nói với cơn bão, không nhắc người nghèo.
+- "I am a man / More sinn'd against than sinning." || Ông nghĩ tới nỗi oan của chính mình.
+- "How sharper than a serpent's tooth it is / To have a thankless child!" || Nói về đứa con vô ơn.
+E Có đủ hai vế: thấy người khốn khổ ngoài bão ("Poor naked wretches") và nhận mình đã bỏ mặc họ ("ta'en too little care").
+K Nhận định có hai phần: AWARE of people + NEGLECTED khi làm vua. Câu "More sinn'd against" cũng nói về khổ đau nhưng hướng vào bản thân.
+#COQ H
+T Average Rating of Three Hikes, on a Scale of 1 to 10
+R Hike|During the hike|At the end|One month later
+R Lake path|8.1|6.2|6.4
+R Forest loop|7.4|7.2|7.3
+R Steep ridge|4.9|9.3|9.0
+P Psychologists have suggested that when we look back on an experience, we do not add up all of its moments and divide by their number. The end counts for far more than the rest. A hiking club asked its members to rate three walks while they were on them, again as they reached the end, and once more a month later. The psychologists' suggestion would lead us to expect that the ratings given a month later would be close to those given at the end, however the hike had felt on the way, and ______
+Q Which choice most effectively uses data from the table to complete the text?
++ so they were: the steep ridge, which had been rated only 4.9 during the hike, was rated 9.3 at the end and 9.0 a month later.
+- so they were: the forest loop, which had been rated 7.4 during the hike, was rated 7.2 at the end and 7.3 a month later. || Ở đây ba số gần bằng nhau, nên không biết trí nhớ theo đoạn cuối hay theo cả chuyến.
+- so they were: a month later, the steep ridge was rated 9.0, higher than either the forest loop or the lake path. || So các tuyến với nhau, không so lúc cuối với một tháng sau.
+- so they were: the lake path, which had been rated 8.1 during the hike, was rated only 6.4 a month later. || Thiếu điểm lúc CUỐI (6.2), nên không cho thấy trí nhớ giống đoạn cuối.
+E Cần tuyến có điểm GIỮA chuyến khác hẳn điểm CUỐI, rồi cho thấy một tháng sau giống điểm cuối: 4.9 → 9.3 → 9.0.
+K Cả A và B đều đúng số liệu và đều "phù hợp". Bằng chứng mạnh là trường hợp mà giả thuyết khác (trí nhớ lấy trung bình) sẽ đoán SAI.
+#INF H
+P Sled dogs in a race can run for more than a hundred kilometers a day and do so again the next day. Scientists who study them expected to find what they find in human runners: that the muscles use up their store of sugar and need a long rest to fill it again. On the first day, that is what they found. By the third day, however, the store was no longer shrinking, although the dogs were running as fast and as far as before and were being given the same food. The scientists do not yet know how the change is made. But it is clear that after the first days of a race, the dogs must be ______
+Q Which choice most logically completes the text?
++ getting most of the energy that they run on from some other source.
+- running more slowly in order to save the sugar in their muscles. || "running as fast and as far as before".
+- eating more sugar than they were given at the start of the race. || "being given the same food".
+- resting for longer than human runners do between one day and the next. || Đoạn nói chúng chạy tiếp ngay hôm sau; không có số liệu về nghỉ lâu hơn.
+E Vẫn tốn chừng ấy sức mà kho đường không vơi: năng lượng phải tới từ nguồn khác.
+K Đoạn đã khóa từng lối thoát: tốc độ, quãng đường, thức ăn đều không đổi. Cái duy nhất còn có thể đổi là NGUỒN năng lượng.
+#INF X
+P A novelist's first draft of a famous opening sentence was found among her papers, crossed out, with the published version written above it in the same ink. Scholars said that they had caught her in the moment of discovery. But her letters show that she had been quoting the published version to friends for a year before the date on the draft. She also had a habit, late in life, of selling her manuscripts to collectors, who paid more for pages that had been corrected. None of this proves anything, one biographer writes with some care, but it does allow for the possibility that ______
+Q Which choice most logically completes the text?
++ the weaker sentence was written after the better one, and was written to be crossed out.
+- the famous sentence was suggested to the novelist by one of the friends to whom she wrote letters. || Bà TRÍCH câu ấy cho bạn, không phải bạn gợi ý cho bà.
+- the draft was made by a collector who had seen the published version of the sentence. || "among her papers" và "her manuscripts": bà là người viết và bán.
+- the novelist had forgotten that she had already found a better way to begin her book. || Không khớp với chi tiết về tiền trả cao hơn cho trang có sửa.
+E Bà đã có câu hay từ một năm trước; trang có chỗ sửa thì bán được giá hơn. Ghép lại: câu dở có thể được viết sau, cố ý để gạch đi.
+K Đáp án đúng phải dùng CẢ HAI manh mối: thời gian (thư) và động cơ (tiền). Đáp án về trí nhớ chỉ dùng manh mối thứ nhất.
+#BOU H
+P Of the forty-one signs in the linguist's new alphabet, none gave more ______ the one for a sound that English does not have and that visitors, however long they listened, could not hear.
++ trouble than
+- trouble, than || Không đặt dấu phẩy trước "than" khi nó mở vế so sánh cần thiết ("more ... than").
+- trouble: than || Dấu hai chấm cắt đôi cấu trúc "more trouble than".
+- trouble; than || Sau chấm phẩy phải là mệnh đề độc lập.
+E "none gave more trouble than the one...": cấu trúc so sánh liền mạch, không có dấu câu ở giữa.
+K Câu dài khiến ta muốn nghỉ hơi. Hãy hỏi ngữ pháp, đừng hỏi hơi thở: "more" đang chờ "than".
+#BOU H
+P The river does not reach the sea in most ______ is spent long before that, on cotton, on lettuce, and on the fountains of a hotel in the desert that calls itself an oasis.
++ years; its water
+- years, its water || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
+- years its water || Thiếu dấu câu giữa hai mệnh đề.
+- years, and, its water || Dấu phẩy sau "and" sai.
+E "its water is spent..." là mệnh đề độc lập giải thích vế trước: chấm phẩy.
+K Danh sách phía sau có nhiều dấu phẩy làm rối mắt. Chỉ cần tìm chủ ngữ và động từ ở hai bên chỗ trống.
+#BOU H
+P Only one of the bridge's four lamps, the one nearest the ______ lit when the police arrived, and it was by the light of that lamp that the driver was reading.
++ mill, was
+- mill was || Phần chèn "the one nearest the mill" mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
+- mill; was || Chấm phẩy không được tách chủ ngữ với động từ.
+- mill, it was || "it" thừa: câu đã có chủ ngữ "Only one of the bridge's four lamps".
+E Bỏ phần chèn: "Only one of the bridge's four lamps was lit when the police arrived".
+K Đáp án có "it" nghe xuôi tai vì ta đã quên chủ ngữ ở đầu câu. Luôn quay lại đọc từ đầu.
+#BOU X
+P The question before the court was a narrow ______ a promise that is made to a dying man, in front of no witnesses, about property that he does not own, is still a promise.
++ one: whether
+- one; whether || Sau chấm phẩy phải là mệnh đề độc lập; "whether..." là mệnh đề phụ.
+- one. Whether || "Whether a promise ... is still a promise" không thành câu.
+- one whether || Thiếu dấu để giới thiệu câu hỏi được nêu cụ thể.
+E Vế trước trọn vẹn ("The question ... was a narrow one"), phần sau nói rõ câu hỏi đó là gì: dấu hai chấm.
+K "whether" ở đây không phải chủ ngữ của câu mới. Đọc hết câu xem có động từ chính cho nó không: không có.
+#FSS H
+P The number of unpaid bills that the beekeeper had put away in the drawer, together with the letters and the visitors that they brought her, ______ her in the spring of that year less than the thought that nobody would look after the hives.
++ troubled
+- trouble || Chủ ngữ "The number" số ít, và cả câu kể chuyện quá khứ ("had put", "brought", "would look").
+- troubling || Không phải động từ chia thì, câu sẽ thiếu vị ngữ.
+- have troubled || Số nhiều; cụm "together with..." không làm chủ ngữ thành số nhiều.
+E Bỏ các phần phụ: "The number of unpaid bills ... troubled her ... less than the thought...".
+K Hai bẫy: "bills" đứng gần, và "together with the letters" trông như chủ ngữ kép. Cả hai không đổi số của "The number".
+#FSS H
+P Having been told for years that the attic was empty, ______ It was not the first time that a map had been found in that house.
++ the heirs were astonished to find a chest of maps behind the chimney.
+- a chest of maps behind the chimney astonished the heirs. || Thành ra cái rương "được nghe kể".
+- it was astonishing to find a chest of maps behind the chimney. || "it" không phải người được nghe kể.
+- the discovery of a chest of maps behind the chimney astonished the heirs. || Sự phát hiện không thể "được nghe kể".
+E Ai "had been told for years"? Những người thừa kế: chủ ngữ phải là "the heirs".
+K Hỏi "ai làm / ai chịu hành động ở cụm mở đầu?" rồi chọn đáp án có người đó đứng ĐẦU.
+#FSS X
+P The curator asked that the vase, which had been broken and mended twice before the museum was even built, not ______ again until someone could find out what the second mender had used for glue.
++ be moved
+- is moved || Sau "asked that" (yêu cầu) dùng động từ nguyên thể không chia.
+- was moved || Như trên; "not was moved" cũng sai trật tự.
+- being moved || Không phải động từ của mệnh đề "that".
+E "asked that the vase ... not be moved": thức giả định, động từ để nguyên thể, "not" đứng trước.
+K Nối lại hai đầu câu bị tách: "asked that the vase not ____". Chữ "not" đứng một mình trước chỗ trống là dấu hiệu của giả định.
+#TRA H
+P The sound of a big cat's roar carries for eight kilometers, and it is natural to suppose that the animal must have powerful lungs behind it. ______ what matters most is the shape of the folds in its throat, which are flat and square where ours are pointed, and which begin to shake at a very small push of air. A lion that wishes to be heard in the next valley hardly has to try.
++ In fact,
+- As expected, || Sự thật trái với điều người ta tưởng.
+- Therefore, || Hình dạng nếp gấp không phải hệ quả của lá phổi khỏe.
+- At the same time, || Câu sau không thêm một yếu tố song song mà sửa lại suy đoán.
+E "it is natural to suppose..." rồi điều thật sự quan trọng: In fact.
+K Các cụm "it is natural to suppose", "one might think" gần như luôn báo rằng câu sau sẽ sửa lại.
+#TRA H
+P The two brothers who ran the shop agreed on nothing. One wished to sell only what their father had sold, and the other wished to sell whatever people asked for. Neither ever persuaded the other. ______ the shop became known for its odd windows, in which a row of handmade brooms stood beside a machine that blew bubbles, and people crossed the city to look.
++ As a result,
+- In other words, || Câu sau nêu hệ quả, không nói lại chuyện bất đồng.
+- On the other hand, || Không phải mặt đối lập; cửa kính lạ là sản phẩm của sự bất đồng.
+- To this end, || Hai anh em không cố ý tạo cửa kính lạ; đó không phải mục đích.
+E Không ai chịu ai → bày cả chổi lẫn máy thổi bong bóng → cửa kính lạ: As a result.
+K Phân biệt "As a result" (kết quả, có thể ngoài ý muốn) với "To this end" (làm vì mục đích đó).
+#TRA X
+P A good index looks as if it had been made by a machine, and people are surprised to learn that anybody was paid for it. ______ a bad one is noticed at once. The reader who looks up "bread" and is sent to a page about money, or who looks up "war" and is given two hundred pages with nothing to tell them apart, knows that somebody has not done a job, and may realize for the first time that there was a job to do.
++ By contrast,
+- Consequently, || Mục lục dở bị để ý không phải là kết quả của việc mục lục tốt trông như máy làm.
+- Similarly, || Hai trường hợp ngược nhau: không ai để ý và bị để ý ngay.
+- Admittedly, || Câu sau không phải điều thừa nhận làm yếu câu trước, mà là vế đối.
+E Tốt thì không ai thấy có người làm, dở thì thấy ngay: hai vế đối nhau, By contrast.
+K So hai chủ ngữ "A good index" và "a bad one": cặp đối xứng tốt, dở là dấu hiệu của quan hệ tương phản.
+#SYN H
+N Wilma Rudolph was born in Tennessee in 1940, the twentieth of twenty-two children.
+N She had polio as a child and wore a brace on her left leg.
+N She stopped wearing the brace when she was about twelve.
+N In 1960, she won three gold medals in running at the Rome Olympics.
+N When she came home, she refused to attend a parade unless Black and white people could attend it together.
+Q The student wants to emphasize how quickly Rudolph went from being unable to walk without help to being a champion. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Rudolph, who wore a leg brace until she was about twelve, won three Olympic gold medals in running in 1960, when she was about twenty.
+- Rudolph, who had polio as a child and wore a brace on her left leg, won three gold medals in running at the Rome Olympics. || Có trước và sau, nhưng thiếu mốc tuổi nên không cho thấy NHANH thế nào.
+- Rudolph, who was born in 1940, won three gold medals in running in 1960, when she was only about twenty years old. || Có tuổi khi thắng, nhưng không nhắc chuyện nẹp chân.
+- Rudolph, who had worn a brace as a child, refused to attend a parade in 1960 unless Black and white people could attend it together. || Nói về lập trường của cô, không về việc trở thành nhà vô địch.
+E "how quickly": cần hai mốc thời gian, 12 tuổi còn nẹp và khoảng 20 tuổi có ba huy chương vàng. Tuổi 20 tính từ 1940 và 1960.
+K Mục tiêu nói về TỐC ĐỘ thì đáp án phải có hai mốc để tính khoảng cách. Đáp án đúng được phép suy ra tuổi từ ghi chú.
+#SYN X
+N Archaeologists found 214 clay lamps in one building of a ruined Roman town.
+N One archaeologist thinks that the building was a lamp shop.
+N Another thinks that it was a temple, where visitors left lamps as gifts.
+N Lamps from shops are usually unused, while lamps from temples have often been burned at least once.
+N Of the 214 lamps, 9 show marks of burning.
+Q The student wants to use evidence to support one archaeologist's view of the building. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The building was probably a shop, since only 9 of its 214 lamps had been burned, and lamps from temples often had been.
+- The building was probably a temple, since visitors to Roman temples often left clay lamps there as gifts. || Có quan điểm, nhưng bằng chứng về vết cháy lại chống lại nó, và câu này lờ đi.
+- Archaeologists disagree about the building, which one of them thinks was a shop and another thinks was a temple. || Nêu bất đồng, không ủng hộ bên nào.
+- Lamps from shops are usually unused, while lamps from temples have often been burned at least once. || Chỉ nêu quy tắc chung, chưa áp vào tòa nhà này.
+E Quy tắc (đèn đền thường đã cháy) + số liệu (chỉ 9/214 cháy) → là cửa hàng.
+K "use evidence to support one view" cần đủ ba thứ: quan điểm, số liệu, và quy tắc nối hai thứ đó.

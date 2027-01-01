@@ -1,0 +1,235 @@
+#WIC M
+P The windsock at the edge of the airfield is the oldest instrument there, and the only one that has never been repaired. It has no screen and needs no power. It tells a pilot where the wind is coming from, and, by how straight it hangs, roughly how strong it is. The newer instruments do the same thing far more exactly. But every pilot who lands there looks at the windsock too. An instrument that cannot break, they say, does not have to be ______ to be worth a look.
++ precise
+- visible || Muốn nhìn thì nó phải thấy được; câu này nói nó KHÔNG cần điều gì đó.
+- cheap || Đoạn không nhắc tới giá.
+- modern || Đúng là nó cũ, nhưng câu ngay trước so về độ CHÍNH XÁC ("far more exactly").
+E Máy mới "far more exactly"; ống gió chỉ cho biết "roughly": nó không cần CHÍNH XÁC, precise.
+#WIC H
+P Jugglers will tell you that a beginner looks at his hands. He wants to be sure of catching the ball, and so he watches the place where it will be caught, and by then it is too late to do anything about it. A teacher will spend the first week getting him to look up. The catch is decided at the top of the throw, where the ball seems to stop for a moment, and a juggler who has seen it there can close his eyes. What happens in the hands is only the ______ of what has already happened in the air.
++ consequence
+- opposite || Chuyện ở tay nối tiếp chuyện trên không, không trái ngược.
+- rehearsal || Tập dượt phải xảy ra TRƯỚC, còn việc bắt bóng xảy ra sau.
+- cause || Chuyện xảy ra sau không thể là nguyên nhân của chuyện "already happened".
+E "The catch is decided at the top of the throw": việc bắt chỉ là HỆ QUẢ, consequence.
+K Tìm quan hệ trước sau: quyết định ở trên cao, rồi mới tới tay. "already happened" loại "rehearsal".
+#WIC M
+P The town's only billboard had said the same thing for thirty years: EAT AT RUDY'S. Rudy had closed his restaurant in 1994. Nobody had taken the sign down, and people who gave directions to strangers still told them to turn left at Rudy's. When a company offered to buy the space, there was a meeting about it, and it was the longest that the town had ever held. The sign had stopped being an advertisement. It had become a ______.
++ landmark
+- nuisance || Dân thị trấn họp dài để GIỮ nó, không thấy nó phiền.
+- mystery || Ai cũng biết Rudy là ai.
+- bargain || Đoạn không nói giá của nó rẻ.
+E Người ta chỉ đường bằng nó: "turn left at Rudy's": một MỐC quen thuộc, landmark.
+#WIC H
+P The two sisters wrote to each other every week for fifty years, and the letters have now been published. A reader who hopes to learn what they thought of the war, or of their husbands, will be disappointed. They wrote about hens. But it would be wrong to call the letters empty. When the older sister's son was killed, the younger wrote four pages about a hen that had stopped laying and would not leave the yard. The older one wrote back that she was sorry for the hen, and that it was right not to hurry it. Nothing in their letters is more ______ than that exchange.
++ intimate
+- trivial || Tưởng chuyện gà vặt, nhưng nó nói về nỗi đau mất con.
+- practical || Không ai thật sự bàn cách nuôi gà ở đây.
+- mistaken || Hai chị em hiểu nhau rất rõ.
+E Nói chuyện con gà để nói về nỗi đau: chỗ THÂN MẬT, sâu kín nhất, intimate.
+K "it would be wrong to call the letters empty" mở ra ví dụ chứng minh điều ngược lại. "trivial" là bẫy cho người đọc theo nghĩa đen.
+#WIC H
+P A reviewer once complained that the novelist's minor characters were too interesting. He meant it as a joke, but there is something in it. The postman who appears on page nine has a glass eye, a sick dog, and a theory about the moon. We never see him again. By the end of the book there have been thirty such people, and the reader, who has been trying to keep them all in mind in case they should matter, is tired. The author's generosity toward her characters has made her ______ toward her readers.
++ inconsiderate
+- indulgent || Ngược lại: cô không nương tay với người đọc, bắt họ nhớ ba mươi người.
+- truthful || Đoạn không nói chuyện thật hay dối.
+- unfamiliar || Đoạn không nói cô quen hay lạ với người đọc.
+E Hào phóng với nhân vật nhưng làm người đọc mệt: thiếu quan tâm tới họ, inconsiderate.
+K Câu cuối là một phép đối: generosity toward A / ___ toward B. Cần từ mang nghĩa XẤU, đối với "generosity".
+#TSP H
+P The following text is from Virginia Woolf's 1925 novel Mrs Dalloway. Clarissa Dalloway is walking in London. She felt very young; at the same time unspeakably aged. She sliced like a knife through everything; at the same time was outside, looking on. She had a perpetual sense, as she watched the taxi cabs, of being out, out, far out to sea and alone; she always had the feeling that it was very, very dangerous to live even one day.
+Q Which choice best states the main purpose of the text?
++ To convey the contradictory feelings that a woman has in the midst of an ordinary scene
+- To explain why a woman has come to be afraid of walking alone in a city || Cảm giác nguy hiểm là về việc SỐNG, không phải về đi bộ một mình.
+- To contrast the way a woman feels now with the way that she felt when she was young || "at the same time": hai cảm giác cùng lúc, không phải xưa và nay.
+- To describe a voyage by sea that a woman remembers as she watches the traffic || "far out to sea" là hình ảnh cho sự cô đơn, không phải chuyến đi thật.
+E Trẻ mà già, cắt xuyên mọi thứ mà đứng ngoài: những cảm giác trái ngược giữa cảnh taxi bình thường.
+K Cụm "at the same time" xuất hiện hai lần. Đó là chìa khóa: cảm giác ĐỒNG THỜI, không phải thay đổi theo thời gian.
+#TSP H
+P The word "stapler" does not appear in the hospital's safety report, which is two hundred pages long. The report discusses the machines, the drugs, and the training of the staff. **On the last page, in a list of small expenses, there is an entry for forty pairs of rubber shoes.** A nurse explained it to me. The staplers kept falling from the counters, somebody had stepped on a loose staple, and it was cheaper to buy the shoes than to find out who should be asked about the counters. In that one line is most of what I learned about the hospital in a year.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It mentions a detail that turns out to say more about the hospital than the longer parts of the report do.
+- It mentions a detail that shows how carefully the hospital looks after the safety of its staff. || Người ta mua giày vì ngại tìm người chịu trách nhiệm về cái quầy.
+- It gives an example of the subjects that are discussed at length in the hospital's report. || Đây chỉ là một dòng ở trang cuối, không được bàn tới.
+- It states a problem that the hospital was not able to solve because of what it would cost. || Vấn đề là không biết hỏi ai, không phải thiếu tiền.
+E "In that one line is most of what I learned": một dòng nhỏ nói nhiều hơn hai trăm trang.
+K Câu cuối của đoạn nhìn lại câu in đậm ("that one line") và nói rõ giá trị của nó.
+#CTC H
+P1 A question mark tells the reader that the voice should rise. Writers who leave it out, as some poets now do, are taking away an instruction that the reader needs in order to hear the line.
+P2 Read aloud "Where are you going?" and then "Are you going?" In most kinds of English, the voice falls at the end of the first and rises at the end of the second. The mark is the same. Whatever it tells us, it is not what to do with our voices.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in the first sentence of Text 1?
++ By pointing out that not all questions that end with the mark are spoken with a rising voice
+- By pointing out that some questions are written by poets without any mark at the end || Đó là ý của Text 1, Text 2 không nhắc tới thơ.
+- By arguing that readers can hear a rising voice even when the mark has been left out || Text 2 không bàn chuyện bỏ dấu.
+- By arguing that the voice rises at the end of a question whose first word is one like "where" and not a verb || Ngược lại: ở câu đó giọng đi XUỐNG.
+E Cùng một dấu hỏi mà "Where...?" xuống giọng, "Are you...?" lên giọng: dấu hỏi không ra lệnh lên giọng.
+K Text 2 đưa một phản ví dụ. Xác định câu nào là phản ví dụ (câu xuống giọng) rồi tìm đáp án nói đúng câu đó.
+#CID H
+P The following text is from William Shakespeare's 1609 poem "Sonnet 29." The speaker has been describing his unhappiness with his own life. Yet in these thoughts myself almost despising, / Haply I think on thee, and then my state, / Like to the lark at break of day arising / From sullen earth, sings hymns at heaven's gate; / For thy sweet love remember'd such wealth brings / That then I scorn to change my state with kings.
+Q Based on the text, what happens when the speaker thinks of the person whom he addresses?
++ He becomes so happy that he would not trade places with a king.
+- He becomes ashamed that he has been thinking so much about himself. || "myself almost despising" là trạng thái TRƯỚC khi nghĩ tới người ấy.
+- He begins to hope that he will one day be as rich as a king. || "scorn to change my state with kings": ông không thèm đổi.
+- He remembers a morning on which the two of them heard a lark. || Chim chiền chiện là hình ảnh so sánh ("Like to the lark").
+E "such wealth brings / That then I scorn to change my state with kings": nhớ tới tình yêu ấy, ông thấy giàu hơn vua.
+K "scorn to change" = khinh việc đổi, tức là không muốn đổi. Dịch sai cụm này là chọn sai.
+#CID H
+P When a museum put a trampoline in its hall for a month, as part of an exhibition about gravity, it was the adults who wrote to complain that there was no time limit for them. The children had been given two minutes each. They jumped, got off, and went back to the end of the line without being told to. The adults, for whom nobody had thought that a rule would be needed, stayed on until someone asked them to stop, and then asked whether they had to. The guards, who had been warned to keep an eye on the children, said afterward that they had been given the right instructions about the wrong people.
+Q Which choice best states the main idea of the text?
++ The museum had expected children to be the difficult visitors, but it was the adults who needed to be managed.
+- The museum had made a rule for its younger visitors that was stricter than they were able to follow. || Trẻ em làm theo quy định rất tốt.
+- The museum's guards had not been told which of the visitors would be allowed to use the trampoline. || Họ được dặn, nhưng dặn nhầm đối tượng.
+- The museum's adult visitors believed that the children were being given too much time on the trampoline. || Người lớn đòi giới hạn thời gian cho CHÍNH người lớn.
+E "the right instructions about the wrong people": lo trẻ con, hóa ra người lớn mới khó.
+K Câu cuối là câu tóm tắt có duyên của cả đoạn. Diễn nó bằng lời thường là ra đáp án.
+#COT H
+P A bakery sells its bread at half price in the last hour of the day. The owner has begun to wonder whether the lower price brings in new customers or only teaches her old ones to wait. Her daughter, who keeps the accounts, claims that it mostly does the second.
+Q Which finding, if true, would most directly support the daughter's claim?
++ Most of the people who buy bread in the last hour used to buy it at full price earlier in the day.
+- Most of the people who buy bread in the last hour say that they would not have paid the full price. || Nếu vậy thì họ là khách MỚI, trái với lời cô con gái.
+- More bread is sold in the last hour of the day than in any of the hours before it. || Không cho biết người mua là khách cũ hay mới.
+- Bread that is sold in the last hour of the day is less fresh than bread that is sold in the morning. || Không liên quan tới chuyện ai mua.
+E "teaches her old ones to wait": phải là khách CŨ, trước mua đủ giá, nay chờ tới giờ giảm.
+K Hai khả năng: khách mới hay khách cũ. Dữ liệu cần cho biết người mua giờ cuối TRƯỚC ĐÂY làm gì.
+#COT H
+P Henry V is a play by William Shakespeare from about 1599. Before a battle, King Henry learns that his army is far smaller than that of the French. A student claims that Henry tries to present this weakness as an advantage.
+Q Which quotation from the play, spoken by Henry, most effectively illustrates the student's claim?
++ "The fewer men, the greater share of honor."
+- "I think the king is but a man, as I am." || Nói vua cũng là người thường, không nói về quân số.
+- "Once more unto the breach, dear friends, once more." || Lời thúc quân xông lên, không nhắc tới quân ít.
+- "Every subject's duty is the king's, but every subject's soul is his own." || Nói về trách nhiệm của vua và của lính.
+E Ít người thì mỗi người được chia nhiều vinh quang hơn: biến điểm yếu thành lợi thế.
+K Nhận định có hai nửa: yếu (ít quân) và lợi. Trích dẫn phải nhắc đủ "fewer" và "greater".
+#COQ H
+T Words Remembered, out of 40, by Study Method
+G bar
+R Study method|Next day|A month later
+R Read list four times|31|9
+R Wrote list four times|33|10
+R Made up a story|24|21
+P Students learned a list of forty words by one of three methods. A teacher who saw only the first test advised her class to copy lists out by hand. It is an understandable mistake. A method is usually judged by the first test that comes after it, since that is the one that is easiest to give. But students are not meant to forget their lessons on the following day, and by the measure that matters more, the teacher had recommended the wrong thing: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ a month later, students who had made up a story remembered 21 words, and those who had written the list only 10.
+- on the next day, students who had written the list remembered 33 words, and those who had made up a story only 24. || Đây chính là bài kiểm tra khiến cô giáo nhầm.
+- students who had written the list remembered 33 words on the next day but only 10 a month later. || Chỉ có một cách học; không cho thấy cách nào tốt hơn.
+- a month later, students who had written the list remembered 10 words, and those who had read it 9. || Đúng số nhưng so với cách cũng tệ, không cho thấy cô khuyên SAI.
+E "the measure that matters more" = một tháng sau; cần so cách chép tay (cô khuyên) với cách tốt hơn: 10 và 21.
+K Hai điều kiện: đúng thời điểm (a month later) và đủ hai cách, trong đó có cách cô giáo khuyên.
+#INF H
+P In the 1980s, a word game was sold in two versions. The boxes and the rules were the same, but in one version the dictionary that came with it was printed in larger type. Players complained about the smaller type, and the company stopped making it. Sales then fell. When the company wrote to people who had bought the game, it learned that arguments over whether a word was real had been, for many families, the best part of the evening. With the smaller type, nobody could settle them quickly. The company's mistake had been to suppose that ______
+Q Which choice most logically completes the text?
++ whatever players complain about must make the game less enjoyable.
+- players would rather argue with one another than look up a word. || Đó là điều công ty HỌC ĐƯỢC về sau, không phải điều họ tưởng.
+- a dictionary in larger type would cost more than one in smaller type. || Không có chi tiết nào về giá.
+- families would write to it only if they had something to praise. || Công ty viết cho họ, không phải ngược lại.
+E Người chơi than chữ nhỏ → công ty bỏ chữ nhỏ → vui mất: sai lầm là coi điều bị than phiền là điều làm trò chơi kém vui.
+K Hỏi "công ty đã TIN điều gì khi hành động?" chứ không phải "sự thật là gì?". Đáp án nêu sự thật là bẫy.
+#INF H
+P A kindergarten kept a popsicle stick for every child who had been there in thirty years, with the child's name and height on it. When the sticks were compared, the children of 2010 seemed to have been five centimeters taller than those of 1990. The doctor who was consulted was not surprised by the direction of the difference, since children in the region had been getting taller, but by its size. One centimeter was the most that she would have expected. She asked to see the wall on which the heights were marked. The floor in front of it had been covered with a very thick carpet in 1998. Most of the difference, she concluded, was probably due to the fact that ______
+Q Which choice most logically completes the text?
++ children after 1998 had been standing higher than before, against marks that had not been moved.
+- children after 1998 had been measured less carefully than those who came before them. || Đo ẩu thì sai lung tung, không làm mọi em cao thêm; manh mối là tấm thảm.
+- children in the region had begun to grow taller at about the time that the carpet was laid. || Trẻ cao lên thật chỉ giải thích được chừng một xen-ti-mét.
+- children before 1998 had been older when they were measured than those who came later. || Nếu vậy thì các em trước 1998 phải CAO hơn, trái với số liệu.
+E Vạch trên tường giữ nguyên, sàn cao thêm vì thảm dày: đầu chạm vạch cao hơn, nên số đo lớn hơn thật.
+K Chênh 5 cm mà cao thật chỉ chừng 1 cm: phần còn lại phải do cách đo. Rồi kiểm hướng: đứng cao hơn thì số đo lớn hơn, khớp với các em sau 1998.
+#BOU M
+P The rhinoceros has poor eyesight and a very good ______ if the wind is behind you, it will know that you are there long before you know about the rhinoceros.
++ nose;
+- nose, || Hai mệnh đề độc lập nối chỉ bằng phẩy: comma splice.
+- nose || Thiếu dấu câu giữa hai mệnh đề.
+- nose, which || "which" làm chủ ngữ bị lặp với "it will know".
+E Vế sau "if the wind is behind you, it will know..." có mệnh đề chính riêng: nối bằng chấm phẩy.
+#BOU H
+P Those who had seen the film before it was ______ that the ending had been different, and that the dog had lived.
++ cut remembered
+- cut, remembered || Không đặt dấu phẩy giữa chủ ngữ (cả cụm "Those who... cut") và động từ.
+- cut; remembered || Chấm phẩy tách chủ ngữ khỏi động từ.
+- cut. Remembered || Phần trước không thành câu vì chưa có động từ chính.
+E Chủ ngữ dài "Those who had seen the film before it was cut" đi liền với động từ "remembered", không có dấu.
+K Chủ ngữ dài làm ta muốn nghỉ hơi. Nghỉ hơi không phải lý do đặt dấu phẩy.
+#BOU H
+P The map was drawn by a man who had never left ______ had asked every sailor who came into the harbor the same nine questions for twenty years.
++ Lisbon but who
+- Lisbon, but, who || Dấu phẩy sau "but" sai.
+- Lisbon; but who || Chấm phẩy cần mệnh đề độc lập phía sau; "who had asked..." không phải.
+- Lisbon. But who || Biến phần sau thành câu hỏi hoặc mảnh câu.
+E Hai mệnh đề "who" song song cùng tả "a man": "who had never left Lisbon but who had asked...".
+K Tìm cặp song song: "who had never..." và "who had asked...". Nối bằng "but" là đủ.
+#BOU M
+P The holograms on banknotes were not put there to be ______ were put there so that a shopkeeper with no machine and no training could see in a second whether a note was real.
++ beautiful. They
+- beautiful, they || Hai câu độc lập nối bằng phẩy: comma splice.
+- beautiful they || Thiếu dấu câu giữa hai câu.
+- beautiful, and, they || Dấu phẩy sau "and" sai.
+E "They were put there so that..." là câu mới: dùng dấu chấm.
+#FSS M
+P Each of the forty-one lighthouses along that coast ______ its own pattern of flashes, so that a sailor who counts them can tell where he is.
++ has
+- have || Chủ ngữ là "Each", số ít.
+- having || Không phải động từ chia thì.
+- are having || Số nhiều và sai cách dùng.
+E "Each of the ... lighthouses" luôn là số ít: has.
+#FSS H
+P By the time the letter reached the island, the war that it announced ______ for three months.
++ had been over
+- has been over || Mốc "By the time... reached" ở quá khứ: cần quá khứ hoàn thành.
+- is over || Hiện tại, không khớp với "reached".
+- will have been over || Tương lai hoàn thành, không khớp với quá khứ.
+E Chiến tranh kết thúc TRƯỚC khi thư tới: had been over.
+K "By the time + quá khứ" gần như luôn đòi "had + V3" cho việc xảy ra trước.
+#FSS H
+P Known for his patience with young players, ______ a boy's mistake three times in a row and only then, very quietly, to say what it had been.
++ the coach liked to let the team see
+- the team was often shown by the coach || Thành ra "the team" nổi tiếng kiên nhẫn; và không nối được với "and only then ... to say".
+- it was the coach's habit to show the team || "it" không phải người kiên nhẫn.
+- the coach's habit was to show the team || "the coach's habit" không phải người kiên nhẫn.
+E Người "Known for his patience" là "the coach": chủ ngữ phải là ông, và "liked to let... and only then... to say" song song.
+K Kiểm hai thứ: chủ ngữ sau dấu phẩy có phải người kiên nhẫn không, và "to say" ở cuối song song với động từ nào.
+#TRA M
+P The pole vaulter's pole used to be made of wood, and later of bamboo, and it did little but hold him up. ______ the poles that are used today bend almost double and spring back, and throw him upward as they straighten. The records of the 1930s and those of our own time belong, one could say, to two different sports.
++ By contrast,
+- As a result, || Sào mới không phải kết quả của sào gỗ.
+- For example, || Sào hiện nay không phải ví dụ của sào cũ.
+- That is, || Câu sau không diễn lại câu trước.
+E Sào xưa chỉ đỡ; sào nay bật người lên: hai bên trái nhau, By contrast.
+#TRA H
+P Sudoku is often recommended to older people as exercise for the memory. The people who sell the puzzle books are glad to agree. ______ most of the studies that have been made have found that those who practice sudoku become better at sudoku. Whether they are any better at remembering where they have put their glasses is less certain.
++ As it happens,
+- For this reason, || Kết quả nghiên cứu không phải do người bán đồng ý.
+- Likewise, || Nghiên cứu không ủng hộ lời khuyên, nên không "cũng vậy".
+- Above all, || Câu sau không phải điểm quan trọng nhất của câu trước.
+E Lời quảng cáo hứa trí nhớ; các nghiên cứu THỰC RA chỉ thấy giỏi sudoku hơn: As it happens.
+K Giọng mỉa nhẹ: câu sau làm yếu câu trước mà không nói thẳng. Loại từ báo đồng ý hoặc nguyên nhân.
+#TRA M
+P A stingray does not hunt with its eyes. They are on the top of its body, and its mouth is underneath, so that it never sees what it is eating. ______ it feels the weak electricity that every living thing gives off, and follows it to a crab that is buried in the sand.
++ Instead,
+- For example, || Cảm nhận điện không phải ví dụ của việc nhìn.
+- Even so, || Nó dùng cách khác thay cho mắt, không phải "dù vậy".
+- In short, || Đây là thông tin mới, không phải tóm tắt.
+E Không săn bằng mắt mà bằng cảm nhận điện: thay cho, Instead.
+#SYN M
+N Maria Martinez was a potter from San Ildefonso Pueblo in New Mexico.
+N She lived from 1887 to 1980.
+N She and her husband, Julian, became known for black pots.
+N Parts of the surface of these pots are shiny, and other parts are dull.
+N The black color comes from smoke that is trapped around the pots as they are fired.
+Q The student wants to explain to readers who have never seen the pots how they get their color. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The pots made by Maria Martinez and her husband, Julian, are black because smoke is trapped around them as they are fired.
+- Maria Martinez, a potter from San Ildefonso Pueblo, became known with her husband, Julian, for pots that are black. || Nói màu gì, không nói màu ấy TỪ ĐÂU ra.
+- Parts of the surface of Maria Martinez's black pots are shiny, while other parts are dull. || Tả bề mặt, không giải thích màu.
+- Maria Martinez, who lived from 1887 to 1980, fired pots with her husband, Julian, in New Mexico. || Tiểu sử, không nói gì về màu đen.
+E "how they get their color": khói bị giữ quanh bình khi nung.
+#SYN H
+N Mario Molina was a chemist who was born in Mexico City in 1943.
+N In 1974, he and F. Sherwood Rowland published a paper about gases that were used in spray cans and refrigerators.
+N They warned that the gases would damage the ozone layer.
+N Some makers of the gases said that there was no proof.
+N In 1985, scientists reported a large loss of ozone over Antarctica.
+Q The student wants to emphasize that Molina and Rowland gave their warning before the damage had been observed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Molina and Rowland warned in 1974 that certain gases would damage the ozone layer, eleven years before scientists reported a large loss of ozone over Antarctica.
+- Molina and Rowland warned that gases that were used in spray cans would damage the ozone layer, although some makers of the gases said that there was no proof. || Có lời cảnh báo và người cãi, nhưng không nói thiệt hại được thấy KHI NÀO.
+- In 1985, scientists reported a large loss of ozone over Antarctica, which Molina and Rowland had studied. || Không nói lời cảnh báo có trước, và ghi chú không nói họ nghiên cứu ở Nam Cực.
+- Molina, who was born in Mexico City in 1943, published a paper in 1974 with Rowland about gases that were used in refrigerators. || Không nhắc tới cảnh báo hay thiệt hại.
+E "before": cần hai mốc 1974 (cảnh báo) và 1985 (quan sát được).
+K Mục đích có chữ "before" thì đáp án phải có HAI mốc thời gian hoặc nói rõ thứ tự.

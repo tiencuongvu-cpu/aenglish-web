@@ -1,0 +1,235 @@
+#WIC H
+P The hippocampus, a part of the brain that is needed for forming memories, is larger in London taxi drivers than in other people. It was natural to ask whether men with a large hippocampus are simply more likely to become taxi drivers. When trainees were examined before and after the three or four years that it takes to learn the city's streets, it was found that those who passed the final test had begun with brains no different from anybody else's. The study did not ______ the possibility that talent plays a part. It did show that practice does.
++ exclude
+- acknowledge || Câu sau ("It did show that practice does") cần vế trước là điều nghiên cứu CHƯA loại bỏ, không phải chưa thừa nhận.
+- create || Nghiên cứu không "tạo ra" khả năng nào.
+- exaggerate || Không ai nói khả năng ấy bị thổi phồng.
+E Nghiên cứu cho thấy luyện tập có tác dụng, nhưng không LOẠI TRỪ việc tài năng cũng góp phần.
+K Mẫu "did not ___ X. It did show Y": phạm vi kết luận. Nghiên cứu chứng minh Y mà không bác X.
+#WIC X
+P Of all the charges brought against the minister, the one that did him the most damage was the smallest. He had been accused of waste, of incompetence, and of favoring his friends, and he had answered each accusation at length. Then somebody noticed that he had billed the public for a birdhouse. He did not answer. There was, it seems, something about the birdhouse that made an answer impossible. A large fault can be debated. A small one is merely ______.
++ ridiculous
+- forgivable || Ngược: lỗi nhỏ này gây hại NHIỀU nhất.
+- imaginary || Ông thật sự đã tính tiền cái nhà chim.
+- profitable || Không nói ông được lợi lớn từ đó.
+E Lỗi lớn còn tranh luận được; cái nhà chim chỉ khiến người ta CƯỜI, không cãi vào đâu được.
+K "can be debated" >< "merely ___": từ cần điền chỉ thứ không thể tranh luận. Tiếng cười chấm dứt tranh luận.
+#WIC H
+P A phantom limb is an arm or a leg that has been lost but that its owner can still feel. It was long supposed that the sensation came from damaged nerves at the place where the limb had been cut off. Yet people who were born without an arm sometimes report one, with fingers that they can move at will. Where there has never been a limb, there can be no nerves that were damaged by its loss. The older explanation may hold for many patients, but as a general account it is plainly ______.
++ inadequate
+- redundant || "Thừa" nghĩa là đã có cách giải thích khác trùng; ở đây vấn đề là nó không đủ.
+- plausible || "but" và "plainly" đòi một lời chê.
+- recent || Nó là cách giải thích "older".
+E Có ca không giải thích được: dùng làm lời giải thích CHUNG thì KHÔNG ĐỦ.
+#WIC X
+P A palace taxidermist of the eighteenth century, who had been sent the skin of a lion but had never seen a lion, did what he could. The animal that he produced has human teeth and appears to be smiling. Visitors laugh at it, and the museum sells a great many postcards of it. But it would be wrong to put its strangeness down to want of skill. The stitching is superb. What the lion displays is the ______ of a craftsman who, when his knowledge gave out, did not stop work.
++ resourcefulness
+- carelessness || Đường khâu "superb", nên không hề cẩu thả.
+- cruelty || Không có gì độc ác; ông chỉ nhận được tấm da.
+- expertise || Ông thiếu đúng thứ này: "his knowledge gave out" về con sư tử.
+E Hết hiểu biết mà vẫn làm tiếp bằng cái mình có: sự XOAY XỞ, tháo vát.
+K "expertise" hấp dẫn vì đường khâu đẹp, nhưng mệnh đề "when his knowledge gave out" mới tả thứ con sư tử "displays".
+#WIC H
+P Musical chords that sound sweet to European ears are often said to sound sweet to everyone, for reasons that have to do with the physics of sound. Members of a farming people in the Bolivian Amazon, who had had little contact with Western music, were played two kinds of chords and asked which were more pleasant. They could tell the two kinds apart without difficulty. They simply liked both equally. The preference, it would seem, is not ______ but learned.
++ innate
+- shared || "not shared but learned" không đối xứng; nhiều người vẫn có thể cùng học một sở thích.
+- conscious || Đoạn không bàn người ta có ý thức về sở thích hay không.
+- lasting || Không nói sở thích kéo dài bao lâu.
+E "for reasons that have to do with physics" (ai cũng có sẵn) bị bác: sở thích không BẨM SINH mà do học.
+K "not A but learned": A phải là từ trái nghĩa trực tiếp của "learned".
+#TSP X
+P The following text is from William Shakespeare's play Hamlet, first performed around 1600. Polonius is giving advice to his son, who is about to leave for France. Neither a borrower nor a lender be; / For loan oft loses both itself and friend, / And borrowing dulls the edge of husbandry. / This above all: to thine own self be true, / And it must follow, as the night the day, / Thou canst not then be false to any man.
+Q Which choice best describes the overall structure of the text?
++ It offers a rule with the reasons for both of its parts and then a more important rule with its consequence.
+- It offers a rule with the reasons for both of its parts and then an exception to which the rule does not apply. || "This above all" mở một lời khuyên KHÁC, không phải ngoại lệ.
+- It describes two mistakes that the speaker has made and then the lesson that he has drawn from them. || Polonius khuyên con, không kể lỗi của mình.
+- It describes two kinds of false friend and then the kind of friend whom the speaker's son ought to seek. || Chỉ nói vay mượn làm mất bạn, không phân loại bạn bè.
+E Quy tắc 1: đừng vay, đừng cho vay, mỗi vế có một lý do. "This above all": quy tắc quan trọng hơn, kèm hệ quả ("it must follow").
+K Đếm: "Neither... nor" có hai vế, hai dòng sau "For... And..." ứng với từng vế. Rồi "above all" báo thứ bậc.
+#TSP H
+P Eyeglasses were invented in Italy near the end of the thirteenth century. We know the date within a few years, since a preacher remarked in 1306 that the art was not yet twenty years old and that he had spoken to the man who discovered it. **He did not trouble to give the man's name.** Several cities have since supplied one. Florence put up a monument to a certain Salvino degli Armati, who, as later scholars showed, had been invented as well.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It identifies a gap in the record that later led people to make a false claim.
+- It identifies a gap in the record that later scholars were able to fill. || Các học giả chứng minh cái tên được thêm là BỊA, không tìm ra tên thật.
+- It suggests that the preacher had not really spoken to the inventor of eyeglasses. || Tác giả dựa vào lời ông để định ngày, không nghi ngờ ông.
+- It suggests that eyeglasses were considered unimportant at the time of their invention. || Việc ông nhắc tới trong bài giảng cho thấy chúng đáng kể.
+E Không ghi tên → "Several cities have since supplied one" → Florence dựng tượng người không có thật.
+#CTC X
+P1 Students who hold what psychologist Carla Whitcombe calls a "growth mindset," the belief that ability can be developed, earn higher grades than students who think that ability is fixed. Schools, she argues, could raise grades at almost no cost by teaching students this belief.
+P2 A student whose grades have been rising has every reason to think that ability can be developed. One whose grades have stayed low in spite of his efforts has been given some reason to doubt it. Before we conclude that the belief produces the grades, we should like to know what becomes of students who are taught the belief by people who have not first looked at their grades.
+Q Based on the texts, the author of Text 2 would most likely say that Whitcombe's argument
++ may have reversed the relation between students' beliefs and their grades.
+- may have mistaken a belief that raises grades for one that lowers them. || Text 2 nói chiều nhân quả, không nói tác dụng xấu.
+- overlooks the cost of teaching a belief to students whose grades are low. || Không bàn chi phí.
+- overlooks students who earn high grades without believing that ability can be developed. || Text 2 không đưa ra nhóm này.
+E Text 2: điểm tăng làm người ta TIN, điểm thấp làm người ta NGHI. Tức là điểm → niềm tin, không phải niềm tin → điểm.
+K Mỗi khi thấy "người có A thì có B", thử đọc ngược: B sinh ra A được không? Text 2 làm đúng việc đó bằng hai ví dụ.
+#CID H
+P The following text is from William Shakespeare's Sonnet 30, published in 1609. When to the sessions of sweet silent thought / I summon up remembrance of things past, / I sigh the lack of many a thing I sought, / And with old woes new wail my dear time's waste. // ... / But if the while I think on thee, dear friend, / All losses are restored and sorrows end.
+Q According to the text, what happens when the speaker thinks of his friend?
++ He ceases to feel the griefs that his memories have brought back.
+- He remembers sorrows that he had succeeded in forgetting until then. || Việc nhớ lại xảy ra TRƯỚC khi nghĩ tới bạn.
+- He regrets that he has wasted the time that they might have spent together. || "my dear time's waste" là tiếc nuối chung, và bạn làm nỗi buồn chấm dứt.
+- He recovers some of the things that he had sought in the past and failed to find. || "restored" là cảm giác bù đắp, không phải lấy lại đồ vật thật.
+E "All losses are restored and sorrows end": nỗi buồn vừa gợi lại CHẤM DỨT.
+#CID X
+P In 1976, a bank in Bangladesh began to lend very small sums, without security, to people who were too poor to borrow elsewhere. Nearly all of the loans were repaid, and it was widely announced that a way had been found to end poverty. Later studies in which villages were chosen by lot to be offered such loans came to a more modest finding. On average, families in those villages were no richer after several years than families in the others. The studies were at once cited by people who had always thought the loans useless. But a family that can borrow in a bad month need not sell its cow, and the same studies found that families with access to loans went hungry less often and had more choice about the work that they did. Whether the loans had failed depends on what one had been told that they were for.
+Q Which choice best states the main idea of the text?
++ Small loans did not make poor families richer, as had been promised, but they brought benefits that critics of the loans have tended to ignore.
+- Small loans did not make poor families richer, as had been promised, because most of the families used the money to avoid selling their animals. || Đoạn không nói đó là lý do họ không giàu lên.
+- Small loans were found to be useless in studies that compared villages, but the studies had failed to ask whether families went hungry less often. || Ngược: "the SAME studies found that families... went hungry less often".
+- Small loans were repaid by nearly everyone who received them, which shows that they did more to end poverty than later studies have admitted. || Trả được nợ không chứng minh hết nghèo.
+E Hai phía đều nói quá: không xóa nghèo, nhưng cũng không vô ích. Câu cuối: tùy ta mong đợi gì.
+K "at once cited by people who had always thought..." + "But": tác giả sửa lưng cả phe chê. Đáp án phải có cả hai nửa.
+#COT X
+P Athletes perform better at home than away. It is usually said that the cheering of the crowd inspires them. Sports scientist Anneke Roos believes that the crowd acts chiefly on the referees, who, without knowing it, give the home team the benefit of the doubt.
+Q Which finding, if true, would most directly support Roos's explanation over the usual one?
++ In games played without spectators, home teams ran as far and shot as accurately as before, but they were no longer given fewer penalties than visitors.
+- In games played without spectators, home teams won less often than they had won when the same teams had met before large crowds. || Cả hai cách giải thích đều dự đoán điều này.
+- In games played before large crowds, home teams were given fewer penalties and also ran farther than they did when the crowds were small. || Vừa có trọng tài vừa có cầu thủ hăng hơn: không phân định được.
+- In games played before large crowds, referees said afterward that they had been aware of the noise and had tried not to be influenced by it. || Lời trọng tài tự kể không cho biết họ có thiên vị hay không.
+E Không khán giả: cầu thủ chơi NHƯ CŨ (loại lý do cổ vũ), chỉ ưu ái của trọng tài mất đi.
+K Cần một kết quả đổi (phạt) và một kết quả KHÔNG đổi (chạy, sút). Chính phần không đổi mới loại được đối thủ.
+#COT H
+P "God's Grandeur" is an 1877 poem by Gerard Manley Hopkins. A student claims that, in the poem, human activity is presented as having separated people from direct contact with the natural world.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "the soil / Is bare now, nor can foot feel, being shod."
+- "The world is charged with the grandeur of God. / It will flame out, like shining from shook foil" || Nói vinh quang của Chúa trong thế giới, không nói con người.
+- "And for all this, nature is never spent; / There lives the dearest freshness deep down things" || Nói thiên nhiên vẫn tươi mới, không bị cạn kiệt.
+- "Generations have trod, have trod, have trod; / And all is seared with trade" || Có hoạt động của con người, nhưng nói nó làm thế giới héo hon, chưa nói con người MẤT TIẾP XÚC.
+E "nor can foot feel, being shod": chân mang giày nên không còn CẢM được mặt đất.
+K Bẫy mạnh nhất có "human activity". Claim còn đòi "separated from direct CONTACT": tìm hình ảnh chạm và không chạm.
+#COQ X
+T Average Number of Words Recalled One Week Later (out of 40)
+R How students prepared|Recalled one week later|Students' own prediction
+R Read the list four times|14|25
+R Read the list once and tested themselves three times|24|17
+R Read the list once|9|12
+P Most students prepare for an examination by reading their notes again and again. Psychologist Idris Vaughn thinks that they do so because it feels as if it is working. Words that have been read several times come easily to mind, and this ease is mistaken for lasting knowledge, whereas a student who tests himself is made aware at every step of what he does not know. Vaughn's experiment supports the view that the method that gives the most confidence is not the one that deserves it: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ students who read the list four times expected to recall 25 words and recalled 14, while those who tested themselves expected 17 and recalled 24.
+- students who tested themselves recalled 24 words after a week, while those who read the list four times recalled only 14, and those who read it once recalled 9. || Chỉ cho thấy cách nào TỐT hơn, thiếu sự tự tin.
+- students who read the list four times expected to recall 25 words, while those who tested themselves expected 17, and those who read it once expected 12. || Chỉ có sự tự tin, thiếu kết quả thật.
+- students who read the list four times expected to recall 25 words and recalled 14, while those who read it only once expected 12 and recalled 9. || Thiếu nhóm TỰ KIỂM TRA, là cách "deserves" sự tự tin.
+E Cách tự tin nhất (25) cho kết quả kém hơn (14); cách ít tự tin hơn (17) lại nhớ nhiều nhất (24).
+K Câu cần minh họa có hai đại lượng (confidence, deserves) và hai cách học. Cần đủ BỐN con số: 2 × 2.
+#INF X
+P Copper and tin, from which bronze is made, are seldom found in the same place, and by 1300 BCE the kingdoms of the eastern Mediterranean depended on one another for both. A wrecked ship of the period was found to have been carrying metal from Cyprus, glass from Egypt, and amber from the Baltic. Within a century or so, nearly all of these kingdoms had fallen. Some historians blame invaders, some drought, some earthquakes, and each can show that his own cause was at work in one place or another. None can show that it was at work in all of them. But if the kingdoms were as closely bound together as the cargo suggests, it is not necessary that ______
+Q Which choice most logically completes the text?
++ the same disaster should have struck every kingdom that fell.
+- a kingdom that fell should have been struck by any disaster at all before its neighbors. || Vẫn phải có nơi nào đó gặp nạn đầu tiên; lập luận không phủ nhận điều đó.
+- the cargo of the ship should have come from kingdoms that were still standing. || Không liên quan tới nguyên nhân sụp đổ.
+- the kingdoms should have traded in metal in order to have traded in glass and amber. || Không bàn điều kiện của việc buôn bán.
+E Các nước phụ thuộc lẫn nhau: một nước đổ có thể kéo nước khác đổ theo, nên KHÔNG CẦN một tai họa chung cho tất cả.
+K "None can show that it was at work in ALL" là khó khăn; câu cuối gỡ khó khăn đó bằng sự ràng buộc. Đáp án phải nhắm vào chữ "all".
+#INF H
+P A single gene can make a fruit fly grow a leg where its antenna should be. When the gene was first identified, it was assumed to contain instructions for building a leg. The instructions for a leg, however, would have to be very long, and the gene is short. Moreover, nearly the same gene is found in mice, whose legs have bones and grow in quite another way. When the mouse's gene was put into a fly, the fly grew a leg on its head, and the leg was a fly's. The gene, it appears, does not say how a leg is to be built but only ______
+Q Which choice most logically completes the text?
++ where one is to be built.
+- how many bones it should have. || Gen chuột tạo ra chân RUỒI, không có xương.
+- which animal it belongs to. || Gen chuột hoạt động được trong ruồi, nên nó không quy định loài.
+- when it should stop growing. || Không có chi tiết nào về thời điểm ngừng lớn.
+E Gen chuột vẫn tạo chân ruồi, nhưng trên ĐẦU: gen chỉ báo VỊ TRÍ, còn cách xây do ruồi tự có.
+K Hỏi: qua các thí nghiệm, cái gì đổi khi gen đổi? Chỉ có vị trí của cái chân.
+#BOU H
+P Carillons, sets of bells that are played from a keyboard, were once found in nearly every large town in the Low ______ during the First World War alone, several dozen of them were melted down to make guns.
++ Countries;
+- Countries, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- Countries || Hai câu dính liền.
+- Countries, although, || Dấu phẩy sau "although" cắt liên từ khỏi mệnh đề của nó.
+E Hai câu độc lập gắn ý: dấu chấm phẩy; "during the First World War alone" mở câu sau.
+#BOU X
+P That the tundra, which to a traveler crossing it in winter seems to hold nothing but snow, supports in its brief summer more nesting birds than many a tropical ______ one of the facts that first drew the young ornithologist northward.
++ forest was
+- forest, was || Dấu phẩy cắt chủ ngữ (mệnh đề "That the tundra... forest") khỏi động từ "was".
+- forest; was || Dấu chấm phẩy cũng cắt chủ ngữ khỏi động từ.
+- forest: it was || "it" làm thừa chủ ngữ, và mệnh đề "That..." thành mảnh câu.
+E Cả mệnh đề "That the tundra [which...] supports... forest" là CHỦ NGỮ của "was": không dấu.
+K Câu mở bằng "That" + mệnh đề: đi tìm động từ chính thứ hai. Giữa chủ ngữ dài và động từ không đặt dấu phẩy lẻ.
+#BOU H
+P The herbarium owns a plant that Charles Darwin pressed in 1835, a label that he wrote for ______ and a letter in which he apologizes for having lost the other half.
++ it,
+- it || Danh sách ba mục cần dấu phẩy trước "and", thống nhất với dấu phẩy sau "1835".
+- it; || Không trộn dấu chấm phẩy với dấu phẩy trong cùng một danh sách.
+- it: || Dấu hai chấm không thể đứng trước "and".
+E Danh sách ba món: "a plant..., a label..., and a letter...": dấu phẩy.
+#BOU H
+P Insulin, which had been discovered only the year before, was given in 1922 to a fourteen-year-old boy named Leonard ______ had weighed sixty-five pounds when he was carried into the hospital and who lived for thirteen years more.
++ Thompson, who
+- Thompson. Who || "Who had weighed..." không phải câu hỏi cũng không phải câu đầy đủ.
+- Thompson; who || Sau dấu chấm phẩy phải là câu độc lập; "who..." là mệnh đề phụ.
+- Thompson he || Hai câu dính liền, và "and who" sau đó mất vế song song.
+E "who had weighed... and who lived..." là hai mệnh đề quan hệ song song bổ nghĩa cho Leonard Thompson: dấu phẩy + who.
+#FSS H
+P The number of people who can still speak the language, already small when the first recordings were made and smaller still by the time that anyone thought to transcribe them, ______ now believed to be fewer than ten.
++ is
+- are || "The number" là số ít, khác với "A number".
+- were || Số nhiều, và sai thì với "now".
+- being || Không phải động từ chia thì; câu thiếu động từ chính.
+E "THE number of people... is": chủ ngữ số ít. Phần "already small..." chỉ chen vào.
+#FSS X
+P Were the glacier to melt entirely, as some models predict that it will before the end of the century, the villages below it ______ first too much water and then, within a few years, almost none.
++ would have
+- will have || "Were... to melt" là giả định, mệnh đề chính cần "would".
+- had || Quá khứ đơn không hợp với giả định về tương lai.
+- would have had || "would have had" nói điều trái với quá khứ; ở đây nói về tương lai.
+E "Were the glacier to melt" = "If the glacier were to melt": mệnh đề chính "would have".
+K Hai "would" trông giống nhau: "would have" (có, trong tương lai giả định) khác "would have had" (đã có, trái quá khứ).
+#FSS H
+P Court painters of the seventeenth century were paid to please, and a true likeness could cost them their place. Unlike those of his rivals, who painted whatever their patrons asked for, ______
++ Vela's portraits seldom flatter the people who paid for them.
+- Vela seldom flattered the people who paid for his portraits. || "those of his rivals" = tranh của đối thủ; không so được với NGƯỜI (Vela).
+- the people who paid for Vela's portraits were seldom flattered by them. || So tranh với người mua: lệch.
+- there is seldom any flattery in the portraits that Vela painted. || "there" không thể so với "those of his rivals".
+E "those of his rivals" = the portraits of his rivals → phải so với "Vela's portraits".
+K Thay "those" bằng danh từ thật. Nếu chủ ngữ sau dấu phẩy không cùng loại thì loại.
+#TRA X
+P A bar code is a row of thin and thick lines that stand for a number. It contains no information about the price, and people who suppose that the price of an orange is hidden in its lines are mistaken. The number is sent to the store's computer, which looks it up. ______ a store can change ten thousand prices overnight without touching a single orange.
++ It is for this reason that
+- It is in spite of this that || Việc đổi giá dễ dàng là NHỜ mã không chứa giá, không phải bất chấp điều đó.
+- It does not follow, however, that || Câu sau đúng là điều suy ra được từ câu trước.
+- It is often forgotten, moreover, that || Câu sau không phải một ý thêm rời rạc mà là hệ quả trực tiếp.
+E Mã chỉ chứa số, giá nằm trong máy tính → đổi giá trong máy là xong: quan hệ LÝ DO.
+K "moreover" thêm ý ngang hàng; "for this reason" nêu hệ quả. Hỏi: nếu bỏ câu trước, câu sau còn lý do để đúng không?
+#TRA H
+P Sumo wrestlers are paid according to rank, and a wrestler who finishes a tournament with eight wins rises, while one who finishes with seven falls. An economist who looked at thousands of bouts found that men who needed one more win on the last day got it far more often than chance would allow. He did not accuse anybody. ______ he showed that the men who lost those bouts usually won the next time that the same two met.
++ All the same,
+- In other words, || Câu sau đưa thêm bằng chứng mới, không diễn đạt lại việc không buộc tội.
+- Consequently, || Việc đưa bằng chứng đáng ngờ không phải kết quả của việc không buộc tội.
+- Likewise, || Không buộc tội và đưa chi tiết đầy ngụ ý là hai việc trái hướng nhau.
+E Không buộc tội ai, NHƯNG VẪN đưa ra một chi tiết đầy ngụ ý: lần sau người thua lại thắng.
+#TRA H
+P The dictionary's editors used to decide which words deserved to be included. Their successors maintain that a dictionary has no business deciding anything and that it should record what people say. This sounds modest. ______ someone must still choose which people to listen to, and for the first forty years of the new policy, nearly all of the recorded examples came from newspapers in three cities.
++ In practice, though,
+- To put it simply, || Câu sau không diễn đạt lại "modest"; nó cho thấy chính sách không hề khiêm tốn như lời nói.
+- For the same reason, || Việc phải chọn nguồn không phát sinh từ vẻ khiêm tốn.
+- Before long, || Không phải trình tự thời gian; đây là đối lập giữa lời nói và thực tế.
+E Nghe thì khiêm tốn; THỰC TẾ thì vẫn có người chọn nghe ai.
+#SYN X
+N Gregor Mendel published his work on heredity in pea plants in 1866.
+N He counted thousands of plants and explained the numbers with mathematics.
+N Few botanists of the time used mathematics in their work.
+N His paper appeared in the journal of a small local society.
+N It was sent to libraries in many cities but was seldom mentioned.
+N In 1900, three scientists who had obtained similar results drew attention to it.
+Q The student wants to argue that Mendel's work was neglected because of its method rather than because it was hard to obtain. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although Mendel's paper was sent to libraries in many cities, it explained heredity with mathematics, which few botanists of the time used, and it was seldom mentioned.
+- Although Mendel counted thousands of pea plants, his paper appeared in the journal of a small local society, and it was seldom mentioned until 1900. || Gợi ý nguyên nhân là tạp chí nhỏ, tức là KHÓ TÌM: đúng điều học sinh muốn bác.
+- Mendel's work of 1866 was seldom mentioned until 1900, when three scientists who had obtained similar results drew attention to it. || Kể thời điểm được nhớ lại, không nêu lý do bị bỏ quên.
+- Mendel explained heredity with mathematics, and, in 1900, three scientists obtained results that were similar to those in his paper. || Có phương pháp nhưng không nói bị bỏ quên, cũng không bác lý do khó tìm.
+E Cần hai vế: dễ tìm (có ở thư viện nhiều thành phố) NHƯNG dùng toán, thứ ít nhà thực vật dùng.
+K "because of A rather than because of B": đáp án phải nêu A và cho thấy B không đúng.
+#SYN H
+N Bunraku is a form of Japanese theater that uses large puppets.
+N Each main puppet is moved by three people.
+N The three are in full view of the audience.
+N The chief puppeteer shows his face; the other two wear black hoods.
+N It is said to take ten years to learn to move the feet and ten more to learn to move the left arm.
+N Members of the audience often say that they stop seeing the puppeteers.
+Q The student wants to emphasize a surprising feature of the audience's experience of bunraku. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although three people stand in full view as they move each main puppet in bunraku, members of the audience often say that they stop seeing them.
+- Although only the chief puppeteer shows his face in bunraku, it is said to take the others twenty years to learn to move the feet and the left arm. || Bất ngờ về việc HỌC NGHỀ, không phải trải nghiệm khán giả.
+- In bunraku, a form of Japanese theater, each main puppet is so large that three people are needed to move it, two of whom wear black hoods. || Tả cách diễn, không có cảm nhận của khán giả.
+- Members of the audience at a bunraku performance can see the three people who move each main puppet, one of whom shows his face. || Nói khán giả THẤY được, thiếu điều bất ngờ là họ thôi thấy.
+E Bất ngờ = đứng ngay trước mắt MÀ khán giả lại không còn thấy.
+K "surprising" cần hai vế trái nhau (thường nối bằng "although") và cả hai đều về KHÁN GIẢ.

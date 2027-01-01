@@ -1,0 +1,216 @@
+#WIC H
+P In 1443, King Sejong of Korea gave his people an alphabet. Until then, those who wished to write had had to learn thousands of Chinese characters, which took years that a farmer did not have. The new letters, one scholar at the court admitted, could be learned by a clever man before the morning was over and by a stupid one in ten days. Other scholars sent the king a long protest. If anybody could learn to write, they warned, then anybody would. The king had only to change the title at the top, and their protest would have served him as ______.
++ an endorsement
+- an apology || Không ai xin lỗi ai; nhà vua coi điều họ sợ chính là mục đích.
+- a compromise || Không bên nào nhượng bộ.
+- a confession || Các học giả không thú nhận lỗi gì.
+E Điều họ chê ("anybody would" write) chính là điều vua muốn: lời phản đối đọc như một lời khen ngợi, ủng hộ.
+#WIC H
+P Ibn Battuta left Morocco in 1325 and spent most of the next thirty years on the road. When he came home, he dictated his travels to a young scholar, without notes, for robbers had taken those. The book is a treasure. It is also the work of a man remembering in his fifties what he had eaten in his twenties, and of a helper who, when the traveler's memory failed, now and then borrowed a page from somebody else's book. None of this makes the work a fraud. It does mean that when it describes a city in unusual detail, it should be read ______.
++ warily
+- literally || Trái hẳn: chi tiết quá rõ có thể là đoạn đi mượn.
+- hastily || Đoạn khuyên thận trọng, không khuyên đọc nhanh.
+- reverently || "The book is a treasure", nhưng câu cuối nói về mặt đáng ngờ.
+E Trí nhớ sau 30 năm và những trang mượn: chỗ nào quá chi tiết thì phải đọc dè chừng, warily.
+#WIC H
+P For a time, the officers of one great navy were no longer taught to find their way by the stars. Satellites could tell them where they were to within a few meters, and hours that had been spent with a sextant could be given to something else. The skill had not been found to be unreliable. It had simply become, or so it seemed, ______. A few years ago, the lessons were quietly brought back. A satellite can be jammed, as one instructor explained, and nobody has yet worked out how to jam a star.
++ superfluous
+- hazardous || Không ai nói nhìn sao là nguy hiểm.
+- inaccurate || "The skill had not been found to be unreliable".
+- prestigious || Nếu danh giá thì đã không bị bỏ khỏi chương trình.
+E Có vệ tinh rồi thì kỹ năng này có vẻ thừa: superfluous, "or so it seemed".
+#WIC X
+P At the dinner for the retiring editor, a colleague of thirty years rose to speak. He said that in all that time she had never let a careless sentence leave her desk, that she had taught two generations of reporters what a deadline was, and that nobody who had worked for her would ever forget it. The guests from outside the newspaper applauded warmly. The two generations of reporters looked at one another and applauded a moment later. It was, they agreed on the way home, the most ______ tribute that they had ever heard, and not one word of it had been unkind.
++ double-edged
+- perfunctory || Bài nói được chuẩn bị khéo, không phải nói cho có.
+- fulsome || Nếu chỉ là khen quá lời thì các phóng viên đã không nhìn nhau.
+- inaccurate || Họ hiểu ra vì từng lời đều đúng, theo cả nghĩa thứ hai.
+E Người ngoài nghe là khen, người trong cuộc nghe ra nghĩa khác ("would ever forget it"): lời khen hai lưỡi.
+#WIC X
+P The curator of the exhibition on the sugar trade has said in several interviews that it takes no position. Its labels, she points out, give nothing but dates, places, and materials. That is so. But she had nine thousand objects from which to choose, and she chose forty. She hung a whip beside a silver sugar bowl, at the same height and in the same light, and she put nothing else on the wall. An arrangement may argue as clearly as a paragraph does, and nobody knows it better than a curator. To call this one neutral because no sentence in it takes a side is ______.
++ disingenuous
+- superfluous || Lời tuyên bố không phải là thừa mà là không thành thật.
+- magnanimous || Không có gì rộng lượng ở đây.
+- incoherent || Lập luận của bà có lý trên bề mặt ("That is so"); vấn đề là bà biết rõ điều ngược lại.
+E Bà BIẾT cách sắp đặt cũng là lập luận ("nobody knows it better") mà vẫn nói trung lập: không thành thật.
+#TSP H
+P The following text is from Charles Dickens's 1854 novel Hard Times. A man is speaking to a teacher in a schoolroom. "Now, what I want is, Facts. Teach these boys and girls nothing but Facts. Facts alone are wanted in life. Plant nothing else, and root out everything else. You can only form the minds of reasoning animals upon Facts: nothing else will ever be of any service to them."
+Q Which choice best states the main purpose of the text?
++ To convey a character's narrow and unbending view of what education should be
+- To convey a character's regret that children are not taught the facts that they will need || Ông ta ra lệnh chứ không tiếc nuối.
+- To show that a character has come to doubt whether facts alone are enough in life || "Facts alone are wanted in life": không một chút nghi ngờ.
+- To show that a character respects the children as beings who are able to reason || "reasoning animals" không phải lời tôn trọng; ông chỉ nói cách nhồi sự kiện.
+E Lặp "Facts", "nothing but", "nothing else", "alone": quan điểm hẹp hòi, cứng nhắc về giáo dục.
+#TSP X
+P The meter was to be taken from the earth itself: one ten-millionth of the distance from the North Pole to the equator. Two French astronomers were sent out in 1792 to measure a part of that line, a task that took them nearly seven years. One of them found that his own figures did not agree, told nobody, and was tormented by the secret until he died. **The platinum bar that was made from their results was too short by about a fifth of a millimeter.** When this became known, no one proposed to replace the bar. A meter was declared to be the length of the bar. A unit has to be the same for everybody; it does not have to be the same as anything else.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It reports a flaw whose treatment leads to a point about what a unit of measurement needs to be.
+- It reports a flaw that shows why an astronomer had been right to be tormented by his secret. || Đoạn không quy sai số cho ông, và kết luận là sai số ấy không quan trọng.
+- It reports the evidence that persuaded scientists to give up the unit that had been taken from the earth. || Họ giữ nguyên thanh platin và đơn vị; chỉ đổi định nghĩa.
+- It reports the result of a task that was successful in spite of the difficulties that have been described. || "too short": kết quả không đúng với mục tiêu ban đầu.
+E Thanh bị ngắn → không ai thay → đổi định nghĩa → bài học: đơn vị cần giống nhau với mọi người, không cần khớp với trái đất.
+#CTC H
+P1 A person who is color-blind lacks something that other people have. Where they see a red berry among green leaves, he sees leaves. It is a loss, if a small one, and we should not pretend that it is anything else.
+P2 We hid shapes in a pattern by changing the size of some of its pieces, and then we painted all the pieces in random reds and greens. Most of the people whom we tested were distracted by the colors and missed the shapes. The people who could not tell red from green found them easily. There is always something that we do not see. What it costs us depends on what we have been asked to look for.
+Q Based on the texts, how would the author of Text 2 most likely respond to Text 1?
++ By arguing that in some tasks a person may see more because of being color-blind
+- By arguing that color-blind people can learn to tell red from green by looking at sizes and shapes || Họ không phân biệt được màu; họ thấy hình vì không bị màu làm rối.
+- By agreeing that color blindness is a loss but denying that it is only a small one || Text 2 nói nó có khi là lợi thế, không nói nó nặng hơn.
+- By agreeing that people who are not color-blind see everything that color-blind people do || Trong thí nghiệm, họ bỏ sót hình mà người mù màu thấy.
+E Màu gây rối cho người thường, còn người mù màu "found them easily": cái thiếu có lúc thành cái lợi.
+#CID X
+P The following text is from Oliver Wendell Holmes's 1858 poem "The Chambered Nautilus," which describes a sea creature that builds a larger room in its shell each year. "Build thee more stately mansions, O my soul, / As the swift seasons roll! / Leave thy low-vaulted past! / Let each new temple, nobler than the last, / Shut thee from heaven with a dome more vast, / Till thou at length art free, / Leaving thine outgrown shell by life's unresting sea!"
+Q Based on the text, what does the speaker urge his soul to do?
++ To keep outgrowing what it has been, as the creature does
+- To build one great dwelling in which it can remain, as the creature does || "each new temple": hết cái này tới cái khác, rồi bỏ lại cả vỏ.
+- To shut itself away from the world so that it will be safe from the sea || "Shut thee from heaven with a dome more vast": mái vòm mỗi lần một rộng, không phải trốn.
+- To look back with satisfaction on the rooms in which it has lived || "Leave thy low-vaulted past!".
+E "more stately", "nobler than the last", "outgrown shell": lớn lên mãi và bỏ lại cái cũ, như con ốc.
+#CID H
+P Marco Polo reported that the sands of the desert were haunted and that travelers heard drums there. He had not imagined the drums. Some thirty deserts in the world have dunes that boom, with a note as deep as a tuba's, when the sand slides down their steepest side. For a long time the sound was thought to come from the dune as a whole, as if it were a bell. Researchers then took some of the sand to a laboratory and set it sliding on a tilted board, and there, with no dune at all, it sang. What it requires is grains that are dry, clean, and of nearly the same size, which slide over one another in step. Let a little dust in, and the drums stop.
+Q Which choice best states the main idea of the text?
++ The booming of some dunes comes from the way in which similar grains of sand move together and not from the dune itself.
+- The booming of some dunes is deeper than the sound that the same sand makes when it slides on a board in a laboratory. || Đoạn không so độ trầm ở hai nơi.
+- The booming of some dunes was imagined by early travelers and was heard for the first time in a laboratory. || "He had not imagined the drums".
+- The booming of some dunes shows that the sand in most deserts is dry, clean, and of nearly the same size. || Chỉ khoảng ba mươi sa mạc có cồn cát như vậy.
+E Mang cát về phòng thí nghiệm, không có cồn mà vẫn "sang": âm thanh do các hạt đều nhau trượt cùng nhịp.
+#COT H
+P Beach grass is planted on dunes to keep the sand from blowing away. Ecologist Nadia Brandsma claims that the grass does this work only with help: a fungus that lives on its roots sends out threads that bind the grains together.
+Q Which finding, if true, would most directly support Brandsma's claim?
++ Grass that was grown in sand in which the fungus had been killed held much less sand than grass with roots of the same size in untreated sand.
+- Grass that was grown in sand in which there was much fungus had larger roots than grass that was grown in sand in which there was little. || Rễ to hơn cũng giữ cát tốt hơn, nên chưa tách được công của sợi nấm.
+- Dunes on which there was much grass lost less sand in storms than dunes on which there was little. || Ủng hộ việc cỏ giữ cát, không nói tới nấm.
+- Dunes from which the grass had been removed were found to contain the threads of the fungus a year later. || Nấm còn đó, nhưng nó có giữ cát hay không thì chưa biết.
+E Giữ rễ bằng nhau, chỉ bỏ nấm: cát giữ được ít hẳn. Vậy chính nấm làm việc giữ cát.
+#COT H
+P As You Like It is a play by William Shakespeare from about 1599. Several of its characters have been driven from the court and are living in a forest. A student claims that one character argues that hardship can bring hidden benefits.
+Q Which quotation from the play most effectively illustrates the student's claim?
++ "Sweet are the uses of adversity, / Which, like the toad, ugly and venomous, / Wears yet a precious jewel in his head"
+- "Blow, blow, thou winter wind, / Thou art not so unkind / As man's ingratitude" || So gió đông với sự vô ơn; không nói gian khổ có lợi.
+- "All the world's a stage, / And all the men and women merely players: / They have their exits and their entrances" || Ví đời với sân khấu.
+- "The fool doth think he is wise, but the wise man knows himself to be a fool." || Nói về khôn và dại.
+E "adversity" = nghịch cảnh; con cóc xấu xí nhưng mang viên ngọc trong đầu = cái lợi ẩn bên trong.
+#COQ H
+T Seeds That Came Up, by Depth of Planting (Percent)
+G line
+R Depth|Moist soil|Dry soil
+R 2 centimeters|88|21
+R 5 centimeters|74|63
+R 8 centimeters|41|57
+P "Plant them shallow" is the first thing that anyone is told about beans, and the back of the packet says so too. A school garden in a dry valley tested the advice and found that it was good advice for somewhere else. In moist soil, the students reported, it could not be improved upon. In soil like their own, however, following the packet would cost a gardener most of the seeds: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ only 21 percent of those that were planted 2 centimeters deep came up, although 63 percent did so at 5 centimeters.
+- only 41 percent of those that were planted 8 centimeters deep came up, although 88 percent did so at 2 centimeters. || Đây là số của đất ẨM.
+- 57 percent of those that were planted 8 centimeters deep came up, which was fewer than the 63 percent that did so at 5 centimeters. || So hai độ sâu, không nói lời khuyên "gieo nông" gây hại gì.
+- 74 percent of those that were planted 5 centimeters deep came up in moist soil, but only 63 percent did so in dry soil. || So hai loại đất ở 5 cm, bao bì thì khuyên gieo nông.
+E "soil like their own" = đất khô; "following the packet" = 2 cm: chỉ 21% mọc, trong khi 5 cm được 63%.
+#INF H
+P Thousands of Roman silver coins have been dug up in southern India, where pepper was sold to Roman ships. In the year 64, the emperor Nero began to mix cheaper metal into the coins, and from then on each contained less silver than those that had been struck before. Roman writers tell us that the pepper trade went on growing long after that date. Yet nearly all of the silver coins that have been found in the buried hoards of India were struck before it. The most natural explanation is that Indian merchants ______
+Q Which choice most logically completes the text?
++ valued the coins for the silver in them and not for the emperor's word.
+- sold less pepper to Roman ships after the year 64 than they had before. || "the pepper trade went on growing long after that date".
+- did not know that the coins had been changed until long after Nero's death. || Nếu không biết thì họ đã nhận cả tiền mới.
+- had stopped burying their coins by the time that the new ones reached India. || Giả thuyết này không giải thích gì về việc lượng bạc giảm.
+E Buôn bán vẫn tăng mà tiền pha kim loại rẻ thì vắng mặt: người ta chỉ giữ đồng nhiều bạc.
+#INF X
+P A company noticed something odd about its engineers. Those who had left school with poor marks were, on average, better at their work than those who had left with good ones. A director proposed that the company should from now on prefer applicants with poor marks. The woman who had done the hiring for twenty years asked him to think about how such people came to be there. An applicant with good marks, she said, was usually given a place without much discussion. An applicant with poor marks was given one only if there was something remarkable about her. The company's own engineers could not show what poor marks meant in general, because those among them who had poor marks ______
+Q Which choice most logically completes the text?
++ had been chosen for some other strength that most such applicants lack.
+- had worked harder than the others after they were given a place. || Có thể đúng, nhưng lập luận của bà nằm ở cách TUYỂN, không ở việc sau đó.
+- were too few to be compared with those who had good marks. || Bà không nói gì về số lượng.
+- had been given lower marks at school than they had really deserved. || Không có dữ kiện về việc chấm sai.
+E Người điểm kém chỉ được nhận khi "something remarkable": nhóm này đã được lọc, không đại diện cho mọi người điểm kém.
+#BOU H
+P The old baker had only one rule for a good pretzel, and it was so ______ apprentices waited politely for the rest of it: the dough must not be hurried.
++ simple that his
+- simple, that his || Cấu trúc "so... that" không tách bằng dấu phẩy.
+- simple. That his || "That his apprentices waited" không phải câu trọn.
+- simple; that his || Phần sau chấm phẩy không phải mệnh đề độc lập.
+E "so simple that...": hai phần của một cấu trúc, không có dấu câu ở giữa.
+#BOU H
+P The moss in the garden of one old temple in Kyoto—more than a hundred kinds of it, according to the ______ planted by nobody: it came by itself, after a flood, when the monks had no money for a gardener.
++ monks—was
+- monks, was || Phần chèn mở bằng gạch ngang thì phải đóng bằng gạch ngang.
+- monks was || Thiếu dấu đóng phần chèn.
+- monks; was || Chấm phẩy tách chủ ngữ "The moss" khỏi động từ "was".
+E "The moss...—...—was planted by nobody".
+#BOU H
+P The reason that the flag with the green star was never again raised over the harbor after the ______ that nobody could remember which way up it went.
++ war was
+- war, was || Dấu phẩy tách chủ ngữ "The reason" khỏi động từ "was".
+- war: was || Dấu hai chấm cũng cắt chủ ngữ khỏi động từ.
+- war; was || Hai bên chấm phẩy không phải hai mệnh đề độc lập.
+E Chủ ngữ rất dài: "The reason that the flag... after the war", động từ "was". Dài tới đâu cũng không có dấu phẩy.
+#BOU X
+P The prize was divided among a baker, who had built the oven; a nurse, who had tested it on her brothers; and a boy of eleven, who had only ______ the judges agreed that his had been the hardest part, since nobody else in the village had dared to do it.
++ asked why; and
+- asked why, and || Danh sách dùng chấm phẩy để tách mục; nối cả một mệnh đề mới chỉ bằng phẩy thì dễ hiểu nhầm là thêm vào mục cuối.
+- asked why and || Thiếu dấu trước mệnh đề độc lập mới.
+- asked why; and, || Dấu phẩy sau "and" sai.
+E Câu đã đầy dấu phẩy và chấm phẩy: mệnh đề độc lập mới nối bằng "; and".
+#FSS H
+P Each of the sauces that the two famous chefs have accused each other of stealing ______ in a cookbook that was printed before either of them was born.
++ appears
+- appear || Chủ ngữ là "Each", số ít, không phải "sauces".
+- have appeared || "have" số nhiều, sai với "Each".
+- appearing || Không phải động từ chia thì.
+E Bỏ phần giữa: "Each of the sauces ... appears in a cookbook".
+#FSS H
+P When the archivist opened the tin box in 2004, she found that the letters, which the family ______ for eighty years to have been burned, were lying in it in the order in which they had been written.
++ had believed
+- believes || Việc tin xảy ra trước năm 2004 và đã chấm dứt.
+- will have believed || Tương lai hoàn thành trái với cả mạch quá khứ.
+- have been believing || Hiện tại hoàn thành không hợp với mốc quá khứ "opened", "found".
+E Suốt 80 năm TRƯỚC lúc mở hộp (quá khứ): quá khứ hoàn thành, had believed.
+#FSS X
+P Having worked on the dictionary for forty years and reached the letter T, ______ He was eighty-one. He thanked the committee, went back to his desk, and finished "tab" before lunch.
++ the editor was told that there was no more money.
+- the money ran out, and the editor was told so. || Thành ra tiền đã làm từ điển 40 năm.
+- there was no more money for the editor. || "there" không phải người đã làm việc 40 năm.
+- the editor's work was stopped for lack of money. || Chủ ngữ là "work", không phải người biên tập.
+E "Having worked..." phải đi với người đã làm: the editor.
+#TRA H
+P Esperanto was invented in 1887 by an eye doctor who hoped that people from every country would learn it as a second language. It has sixteen rules and no exceptions, and it belongs to no nation. Nobody was meant to speak it in the cradle. ______ there are now perhaps a thousand people who did. Their parents had met at Esperanto congresses, had no other language in common, and went on using it over the baby's head.
++ And yet
+- That is, || Câu sau trái ngược với "Nobody was meant to", không giải thích lại nó.
+- For this reason, || Việc không ai định thế không phải lý do dẫn tới một nghìn người ấy.
+- To begin with, || Không mở đầu danh sách nào.
+E Không ai định cho nó thành tiếng mẹ đẻ, thế mà có người nói từ trong nôi: And yet.
+#TRA H
+P In a colony of ants, there is always work to be done, and yet at any moment as many as a third of the ants are doing nothing whatever. When researchers marked them with paint, they found that it was largely the same ants that stood about day after day. ______ after the researchers had taken away the busiest ants in a colony, a good number of the idle ones were hard at work within a week.
++ They may be better thought of as a reserve:
+- They appear to be of no use to the colony: || Một tuần sau chúng làm việc chăm chỉ: rất có ích.
+- They are idle because they are too old to work: || Chúng làm việc được khi cần.
+- They had been wrongly counted, it turned out: || Việc đếm không sai; chúng thật sự đứng yên cho tới khi thiếu người.
+E Mất nhóm chăm nhất thì nhóm "rảnh" vào thay: lực lượng dự bị, a reserve.
+#TRA X
+P No wild plant looks like maize. For many years, botanists who searched the hills of Mexico for its ancestor found nothing that had an ear, or a cob, or soft yellow grain, and most of them concluded that the ancestor must have died out. ______ it was growing at the edges of the very fields that they had walked through, a tall grass called teosinte, with a dozen seeds as hard as stones. It was so unlike its descendant that it had been put in another genus.
++ It had not:
+- It had, in fact: || Nó vẫn mọc bên bờ ruộng, nên không hề tuyệt chủng.
+- Until then, || Không có mốc thời gian nào kết thúc; cây vẫn mọc đó từ trước tới nay.
+- By the same reasoning, || Câu sau bác bỏ kết luận, không suy ra từ nó.
+E "must have died out" → thật ra vẫn mọc ngay bờ ruộng: It had not (died out).
+#SYN H
+N Norbert Rillieux was born in New Orleans in 1806 and studied engineering in Paris.
+N Sugar was then made by boiling cane juice in one open kettle after another, each over its own fire.
+N In the 1840s, Rillieux patented a system of closed pans.
+N The steam that rose from the juice in one pan was used to heat the juice in the next.
+N The system was later used to make soap, glue, and condensed milk.
+Q The student wants to explain why Rillieux's system needed less fuel than the older method. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Whereas each open kettle had needed a fire of its own, the steam from one of Rillieux's closed pans heated the juice in the next.
+- Whereas sugar had been made in open kettles, Rillieux's closed pans were later used to make soap, glue, and condensed milk as well. || Nói về công dụng, không giải thích vì sao đỡ tốn nhiên liệu.
+- Rillieux, who had studied engineering in Paris, patented a system of closed pans that needed less fuel than open kettles did. || Chỉ KHẲNG ĐỊNH tốn ít hơn, không nói vì sao.
+- Before Rillieux patented his system, cane juice was boiled in one open kettle after another, each of them over its own fire. || Chỉ có cách cũ, thiếu cách mới.
+E "why... less fuel": cũ mỗi nồi một bếp lửa, mới thì hơi của chảo này đun chảo kia.
+#SYN X
+N In a survey of twelve schools, students who ate breakfast had higher marks than students who did not.
+N The students who ate breakfast also slept about an hour longer each night.
+N In a later experiment, half of the students in a school were chosen at random and given breakfast for a term.
+N At the end of the term, their marks were the same as those of the other half.
+N Both halves had slept for about the same time.
+Q The student wants to argue that the survey should not be taken to show that breakfast improves marks. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The students in the survey who ate breakfast also slept longer, and when breakfast was given at random to students who slept equally long, it made no difference to their marks.
+- The students in the survey who ate breakfast had higher marks than those who did not, but the survey covered only twelve schools, and the results might be different in others. || Số trường ít không phải điểm yếu mà ghi chú chỉ ra; thiếu cả giấc ngủ lẫn thí nghiệm.
+- The students in the experiment who were given breakfast had the same marks as the others at the end of the term, although both halves had slept for about the same time. || "although" sai quan hệ, và không nối gì với cuộc khảo sát.
+- The students in the survey who ate breakfast slept about an hour longer each night, which shows that eating breakfast helps students to sleep and so improves their marks. || Lập luận NGƯỢC: vẫn bảo bữa sáng giúp điểm cao.
+E Khảo sát: ăn sáng đi kèm ngủ nhiều. Thí nghiệm: cho giấc ngủ bằng nhau thì bữa sáng không tạo khác biệt.

@@ -1,0 +1,215 @@
+#WIC E
+P In early spring, when the nights are still cold and the days are mild, sap begins to rise in maple trees. Farmers collect it in buckets and boil it for hours. Most of the sap is water, and nearly all of that water turns to steam. It takes about forty gallons of sap to make a single gallon of syrup. A tree that fills a whole bucket in a day has given the farmer, in the end, only a ______ amount of syrup.
++ tiny
+- daily || "in a day" nói về nhựa cây trong xô; "only" cần một từ chỉ sự ít ỏi.
+- equal || Bốn mươi thùng nhựa mới được một thùng siro: không hề bằng nhau.
+- safe || Không nói gì về an toàn.
+E Bốn mươi thùng nhựa cây chỉ còn MỘT thùng siro: một xô nhựa cho rất ÍT siro ("only a tiny amount").
+#WIC M
+P Actors in ancient Rome had to learn very long parts, and public speakers were expected to talk for hours without notes. Some of them used a trick. They pictured a house that they knew well and placed one idea in each room: a ship by the door, a sword on the table. When the time came to speak, they walked through the house in their minds and ______ each idea in order.
++ retrieved
+- invented || Ý tưởng đã được đặt sẵn từ trước, không phải nghĩ ra lúc nói.
+- concealed || Họ cần nói ra, không phải giấu đi.
+- measured || Không đo đếm gì cả.
+E Đặt ý vào từng phòng rồi đi lại để LẤY RA từng ý theo thứ tự.
+#WIC M
+P Until the eighteenth century, most houses in Europe had no numbers. A letter might be addressed to "the blue door across from the church." Rulers then began to paint numbers on every building, chiefly in order to find the people who owed taxes or could be made into soldiers. The people understood this perfectly well. In many towns, they scraped the numbers off at night or covered them with mud. What is now a convenience was met at first with ______.
++ hostility
+- gratitude || Ngược: họ cạo số đi, trát bùn lên.
+- patience || Cạo số ban đêm không phải là nhẫn nại.
+- confusion || "understood this perfectly well": họ hiểu rõ, không bối rối.
+E Cạo số, trát bùn: thái độ CHỐNG ĐỐI.
+#WIC M
+P A man who read his horoscope every morning told a friend that it was nearly always right. The friend, a psychologist, gave him a page that described his character, and he found it astonishingly exact. She then showed him that she had given the very same page to thirty other people, all of whom had said the same thing. The sentences on it were so ______ that they would have suited almost anybody.
++ general
+- detailed || Ngược: càng chi tiết thì càng ít người hợp.
+- unkind || Ai cũng thấy đúng, không liên quan tới sự tử tế.
+- original || Không nói câu văn mới lạ.
+E "would have suited almost anybody": câu văn CHUNG CHUNG nên ai cũng thấy đúng.
+#WIC H
+P When Thomas A. Dorsey began to write religious songs in Chicago in the 1920s, he had already made a name as a blues pianist, and he brought the rhythms of the blues with him. Many churches would not allow his music to be sung. They said that it belonged in a nightclub. Dorsey mailed his songs to hundreds of churches and trained singers to perform them. Within twenty years, gospel music of the kind that he had written was so ______ in those churches that younger members supposed it had always been there.
++ customary
+- unwelcome || Đúng với lúc đầu, không đúng "within twenty years".
+- profitable || Không nói tới tiền.
+- experimental || Người trẻ tưởng nó có từ xưa, tức là nó đã quen thuộc.
+E Người trẻ tưởng nó "had always been there": nó đã thành QUEN THUỘC, thông lệ.
+#TSP M
+P The following text is from Henry Wadsworth Longfellow's 1842 poem "The Rainy Day." Be still, sad heart! and cease repining; / Behind the clouds is the sun still shining; / Thy fate is the common fate of all, / Into each life some rain must fall, / Some days must be dark and dreary.
+Q Which choice best states the main purpose of the text?
++ To offer comfort to someone who is unhappy by saying that sadness is a part of every life
+- To warn someone who is happy that days of sadness will probably follow before very long || Người nghe đang BUỒN ("sad heart"), không phải đang vui.
+- To describe the changes that take place in the sky when a day of heavy rain is over || Mưa và mây ở đây là hình ảnh của nỗi buồn.
+- To complain that some people have to suffer a great deal more than others do || Ngược: "the common fate of all".
+E "Be still, sad heart!" là lời AN ỦI: mặt trời vẫn sau mây, ai cũng có ngày mưa.
+#TSP M
+P The walls of Pompeii, a Roman town that was buried by a volcano, are covered with words that people scratched into them. One man complains about the price of wine. Another says hello to a friend. **None of this was meant to last.** Yet it is from these scratches, and not from the speeches of famous men, that historians have learned how ordinary Romans spelled, joked, and quarreled.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It makes a point about the writings that contrasts with the value that they have gained.
+- It makes a point about the writings that explains why so few of them have been found. || Tường "are covered with words": còn rất nhiều.
+- It gives an example of the kind of complaint that was often written on the walls. || Ví dụ lời than nằm ở câu về giá rượu.
+- It gives a reason that historians prefer the speeches of famous men as evidence. || Ngược: họ học được từ các nét khắc, không phải diễn văn.
+E Không định để lại lâu dài, "Yet" lại là nguồn quý cho sử gia: câu in đậm làm vế TƯƠNG PHẢN.
+#CTC M
+P1 Schools whose students wear uniforms have fewer fights and better attendance than schools whose students do not. When everyone is dressed alike, students stop judging one another by their clothes, and they come to school ready to work.
+P2 Most of the schools that adopt uniforms adopt something else in the same year. They hire a new principal, lock the gates at nine o'clock, and telephone the parents of every student who is missing. If attendance then improves, the shirts get the credit.
+Q Based on the texts, how would the author of Text 2 most likely explain the better attendance described in Text 1?
++ As a result of other changes that were made at about the same time as the uniforms were introduced
+- As a result of the respect that students begin to feel for one another when they are dressed alike || Đó là cách giải thích của Text 1.
+- As a mistake that schools made when they counted the students who were missing || Text 2 không nghi ngờ con số.
+- As a result of the cost of the uniforms, which makes parents take school more seriously || Không đoạn nào nói tới chi phí.
+E Hiệu trưởng mới, khóa cổng, gọi phụ huynh: những thay đổi KHÁC cùng lúc; "the shirts get the credit" là mỉa.
+#CID E
+P The following text is Robert Frost's 1914 poem "The Pasture." I'm going out to clean the pasture spring; / I'll only stop to rake the leaves away / (And wait to watch the water clear, I may): / I sha'n't be gone long.—You come too. // I'm going out to fetch the little calf / That's standing by the mother. It's so young, / It totters when she licks it with her tongue. / I sha'n't be gone long.—You come too.
+Q According to the text, what does the speaker want the listener to do?
++ Go along with him while he does some work
+- Look after the farm until he comes back || "You come too": mời đi CÙNG, không phải ở lại.
+- Help him to decide which task to do first || Người nói đã biết mình sẽ làm gì.
+- Tell him when the water in the spring is clear || Chính người nói có thể đứng chờ nước trong.
+E "You come too" lặp lại cuối mỗi khổ: lời RỦ đi cùng.
+#CID M
+P A jellyfish that lives in warm seas has found a way to avoid old age. When it is hurt or starving, it sinks to the bottom, pulls in its arms, and turns into a small lump. Within a few days, the lump grows into a polyp, the form that the animal had when it was very young, and new jellyfish then bud from the polyp. In a laboratory, the whole cycle has been repeated ten times in two years. In the sea, of course, most of these jellyfish are eaten long before they have a chance to begin again.
+Q Based on the text, which statement about the jellyfish is most strongly supported?
++ Although it can return to an early stage of its life, it usually dies in other ways.
+- Although it can return to an early stage of its life, it does so only in laboratories. || Phòng thí nghiệm chỉ là nơi đếm được số lần.
+- It returns to an early stage of its life whenever it is about to be eaten by another animal. || Nó làm thế khi bị thương hay đói, không phải khi bị rượt.
+- It returns to an early stage of its life in order to find a warmer part of the sea. || Không có chi tiết này.
+E Có thể "trẻ lại", nhưng "most of these jellyfish are eaten" trước đó.
+#COT M
+P Scientists noticed that people put off unpleasant tasks even when they know that the delay will cost them something. Psychologist Renske Bakker claims that people put off a task mainly because of the feelings that it gives them, and not because they are bad at planning their time.
+Q Which finding, if true, would most directly support Bakker's claim?
++ Students who were helped to feel calm about an essay started it earlier, while students who were taught to plan their time started it no earlier than before.
+- Students who were taught to plan their time started an essay earlier, while students who were helped to feel calm about it started it no earlier than before. || Ngược: kết quả này ủng hộ lý do LẬP KẾ HOẠCH kém.
+- Students who started an essay early received higher grades than students who started it on the night before it had to be handed in. || Nói hậu quả của trì hoãn, không nói nguyên nhân.
+- Students who started an essay late said that they had known for weeks on which day it would have to be handed in. || Cho biết họ không quên, chưa cho biết lý do là cảm xúc.
+E Sửa cảm xúc thì bắt đầu sớm hơn; dạy lập kế hoạch thì không: đúng cả hai vế.
+#COT M
+P "To the Virgins, to Make Much of Time" is a 1648 poem by Robert Herrick. In the poem, the speaker urges young people to enjoy their youth because it will soon be over.
+Q Which quotation from the poem most effectively illustrates the claim?
++ "Gather ye rose-buds while ye may, / Old Time is still a-flying"
+- "The glorious lamp of heaven, the sun, / The higher he's a-getting" || Chỉ tả mặt trời lên, chưa có lời thúc giục.
+- "That age is best which is the first, / When youth and blood are warmer" || Nói tuổi trẻ là đẹp nhất, không nói nó sắp qua hay phải tận hưởng.
+- "For having lost but once your prime, / You may for ever tarry." || Cảnh báo về sau khi đã mất, không có lời thúc giục tận hưởng.
+E "Gather... while ye may" = hãy tận hưởng khi còn có thể; "Old Time is still a-flying" = thời gian trôi nhanh.
+#COQ E
+T Average Number of Cars Crossing the Bay Bridge between 7 and 9 a.m.
+R Year|All cars|Cars with one person|Cars with three or more people
+R 2019|24,000|19,200|1,400
+R 2020|21,500|14,800|4,300
+P To reduce traffic, a city opened a special lane in 2020 for cars that carry at least three people. Officials hoped that neighbors who worked near one another would begin to drive together. They were pleased to report that, between 2019 and 2020, the number of cars with three or more people that crossed the bridge in the morning ______
+Q Which choice most effectively uses data from the table to complete the text?
++ rose from 1,400 to 4,300.
+- fell from 24,000 to 21,500. || Đó là TỔNG số xe.
+- fell from 19,200 to 14,800. || Đó là xe chỉ có một người.
+- rose from 14,800 to 19,200. || Đảo ngược số liệu của xe một người.
+E Cột "three or more people": 1,400 → 4,300.
+#INF M
+P Stores send coupons by mail in the hope of winning new customers. A supermarket kept a record of who used its coupons for coffee. Nearly nine out of ten had already been buying the same coffee, at the full price, every week. The coupons had been meant to make people try something new. Instead, for the most part, they ______
+Q Which choice most logically completes the text?
++ gave a discount to people who did not need one.
+- persuaded people to buy a different kind of coffee. || Ngược: chín trên mười người vốn đã mua loại đó.
+- were thrown away by people who already drank coffee. || Chính những người này đã DÙNG phiếu.
+- led people to buy their coffee at a different store. || Không nói tới cửa hàng khác.
+E Người dùng phiếu vốn đã mua giá đủ hằng tuần → siêu thị giảm giá cho người KHÔNG CẦN giảm.
+#INF H
+P Cicadas of one American kind live underground for seventeen years and then come out of the soil all at once, as many as a million to an acre. They are slow and easy to catch. Birds, squirrels, and dogs eat them until they can eat no more. Yet, when the feast is over, most of the cicadas are still there, singing and laying eggs. Had they come out a few at a time, every one of them might have been eaten. What protects them, in short, is not any skill in escaping but ______
+Q Which choice most logically completes the text?
++ their sheer number.
+- their unpleasant taste. || Chim chóc ăn tới no nê, tức là không dở.
+- their life underground. || Đoạn nói về lúc chúng đã LÊN mặt đất.
+- their powerful wings. || "slow and easy to catch".
+E Kẻ ăn thịt no rồi mà ve vẫn còn đầy: an toàn nhờ SỐ LƯỢNG.
+#BOU E
+P The terracotta army was buried near the tomb of China's first emperor more than two thousand years ______ was found by accident in 1974, when farmers were digging a well.
++ ago. It
+- ago, it || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- ago it || Hai câu dính liền.
+- ago and, it || Dấu phẩy đứng sai chỗ.
+E Hai câu độc lập: tách bằng dấu chấm.
+#BOU M
+P The oldest surviving copy of Beowulf, a poem about a hero who fights three ______ damaged by fire in 1731, and some of its letters have been crumbling away ever since.
++ monsters, was
+- monsters was || Phần giải thích "a poem about..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
+- monsters; was || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "was".
+- monsters, it was || "it" thành chủ ngữ thừa.
+E "The oldest surviving copy of Beowulf, [a poem about...], was damaged": đủ hai dấu phẩy.
+#BOU M
+P Cormorants are so good at catching fish that people in Japan have trained them to do an unusual ______ a cord around each bird's neck, loose enough for it to breathe, a fisherman lets it dive and then takes the larger fish from its beak.
++ job: with
+- job, with || Dấu phẩy không nối được hai câu độc lập.
+- job with || Hai câu dính liền.
+- job: with, || Dấu phẩy ngay sau "with" cắt giới từ khỏi "a cord".
+E Vế sau nói rõ "an unusual job" là việc gì: dấu hai chấm.
+#BOU E
+P Did the writer Lewis Carroll also invent a machine that helped people to take notes in the ______ did, in 1891, because he hated to get out of a warm bed whenever he had an idea.
++ dark? He
+- dark. He || Câu đầu là câu hỏi trực tiếp ("Did the writer... invent"): cần dấu hỏi.
+- dark, he || Câu hỏi phải kết thúc bằng dấu hỏi, và hai câu không nối bằng dấu phẩy.
+- dark he || Thiếu dấu kết thúc câu hỏi.
+E "Did the writer... invent...?" là câu hỏi; câu sau là câu trả lời.
+#FSS E
+P Rhinos have poor eyesight, but the small birds that ride on their backs ______ them of danger by giving a loud cry. In Swahili, one of these birds is known as the rhino's guard.
++ warn
+- warns || Chủ ngữ là "birds" (số nhiều).
+- has warned || Số ít, sai với "birds".
+- warning || Không phải động từ chia thì; mệnh đề thiếu động từ chính.
+E Chủ ngữ "the small birds" là số nhiều → "warn".
+#FSS M
+P The museum has decided to lend its oldest clock to a school in the village where ______ made, so that children there can hear it strike for the first time in two centuries.
++ it was
+- they were || "its oldest clock" là số ít.
+- it were || "were" không đi với "it" khi nói về sự thật trong quá khứ.
+- they was || Sai cả đại từ lẫn sự hòa hợp.
+E Đại từ thay cho "its oldest clock" (số ít) → "it was".
+#FSS M
+P Every family of orcas has calls of its own. Hoping to learn whether orcas in different oceans speak in the same way, ______ and compared them, call by call, on a computer.
++ biologists recorded the sounds of several families
+- the sounds of several families were recorded by biologists || "the sounds" không phải kẻ "hoping".
+- several families of orcas had their sounds recorded || Đàn cá voi không "hy vọng tìm hiểu" điều đó.
+- there were recordings made of several families || Chủ ngữ giả "there" không thể "hoping".
+E "Hoping to learn..." bổ nghĩa cho chủ ngữ liền sau: "biologists".
+#TRA M
+P In the 1930s, many American cities changed their streets from places where anyone could walk into places for cars. People who crossed in the middle of a block had done nothing unusual until then. ______ they were laughed at as "jaywalkers," and within a few years they could be fined.
++ Now
+- For instance, || Câu sau không phải ví dụ mà là sự thay đổi.
+- Likewise, || Trước thì bình thường, sau thì bị cười: trái nhau, không giống nhau.
+- In other words, || Câu sau không diễn đạt lại câu trước.
+E "until then" (trước kia) → "Now" (từ lúc ấy): mốc thời gian đổi.
+#TRA E
+P Stingrays usually lie still on the sandy bottom, where they are very hard to see. They do not attack people, but they will use the sharp spine on their tail if someone steps on them. ______ swimmers are told to slide their feet along the sand, which gives the animals time to swim away.
++ For this reason,
+- On the other hand, || Lời khuyên là kết quả của mối nguy, không đối lập với nó.
+- In the same way, || Không có phép so sánh.
+- At first, || Không có trình tự thời gian.
+E Giẫm phải thì bị chích → VÌ THẾ nên kéo lê chân.
+#TRA H
+P Before printed books were common, readers marked their place with whatever was at hand, and librarians have found straws, leaves, and even a slice of bacon between old pages. Most of these objects are simply thrown away. ______ one library in Oregon keeps every item that it finds and has put the strangest of them on display.
++ However,
+- Therefore, || Việc giữ lại không phải kết quả của việc người khác vứt đi.
+- Similarly, || Giữ lại và vứt đi là trái nhau.
+- For example, || Thư viện này là NGOẠI LỆ, không phải ví dụ.
+E Phần lớn bị vứt >< một thư viện giữ hết: tương phản.
+#SYN E
+N Walter Hunt was an American inventor.
+N In 1849, he owed a friend fifteen dollars.
+N He twisted a piece of wire for a few hours and made the first modern safety pin.
+N He sold the rights to it for four hundred dollars.
+N Other people later made a great deal of money from safety pins.
+Q The student wants to explain why Hunt invented the safety pin. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Hunt made the first modern safety pin in order to earn money, since he owed a friend fifteen dollars.
+- Hunt, an American inventor, made the first modern safety pin by twisting a piece of wire for a few hours. || Nói ông làm THẾ NÀO, không nói vì sao.
+- Hunt sold the rights to the safety pin for four hundred dollars, and other people later made much more money from it. || Nói chuyện xảy ra SAU đó.
+- Hunt, who was an inventor, made the first modern safety pin in the United States in 1849. || Nêu thời gian và nơi chốn, không có lý do.
+E Lý do: đang NỢ tiền bạn nên cần kiếm tiền.
+#SYN M
+N Parkour is a way of moving quickly through a city by running, jumping, and climbing.
+N It was developed in France in the 1980s.
+N It grew out of a method of training for soldiers.
+N Rock climbing became a sport in Europe in the nineteenth century.
+N It grew out of the training of people who climbed high mountains.
+N Both are now practiced by millions of people.
+Q The student wants to emphasize a similarity in the origins of parkour and rock climbing. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Both parkour and rock climbing grew out of training for something else, the one for soldiers and the other for climbers of high mountains.
+- Both parkour and rock climbing, which were developed in different centuries, are now practiced by millions of people. || Điểm giống này là về HIỆN NAY, không phải nguồn gốc.
+- Parkour was developed in France in the 1980s, whereas rock climbing became a sport in Europe in the nineteenth century. || Nêu điểm KHÁC.
+- Parkour is a way of moving through a city, and it grew out of a method of training that was used by soldiers. || Chỉ nói về một môn.
+E "similarity in the origins": cả hai đều BẮT NGUỒN từ việc tập luyện cho một việc khác.

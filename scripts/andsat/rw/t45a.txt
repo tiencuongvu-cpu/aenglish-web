@@ -1,0 +1,217 @@
+#WIC E
+P In the 1930s, women on horseback carried library books into the mountains of eastern Kentucky, where there were few roads and fewer schools. They rode in rain and snow, up creek beds and along cliffs, twice a month on the same path. Some families were shy of strangers at first. To win them over, a rider would sit down by the fire and read aloud. After a few visits, the children ran out to meet the horse. The riders had earned the families' ______.
++ trust
+- money || Sách cho mượn; không nói về tiền.
+- horses || Người đi ngựa là các cô thủ thư, không phải gia đình.
+- silence || Ngược: bọn trẻ chạy ra đón.
+E Lúc đầu "shy of strangers", sau trẻ con chạy ra đón: họ đã giành được LÒNG TIN.
+#WIC E
+P The ballpoint pen is a simple thing: a tiny metal ball turns in a socket and rolls ink onto the paper. The idea was patented in 1888, but for fifty years nobody could make it work well. Thin ink leaked out on warm days, and thick ink would not come out on cold ones. What the pen needed was not a better ball. It needed ink that would ______ the same in any weather.
++ flow
+- smell || Mùi mực không liên quan.
+- cost || Không bàn giá tiền.
+- look || Lỗi là mực rỉ hoặc không ra, không phải màu sắc.
+E Mực loãng thì rỉ, mực đặc thì không ra: cần mực CHẢY đều trong mọi thời tiết.
+#WIC M
+P When Alexandre Gustave Eiffel was asked to defend his tower against the charge that it was useless, he did not speak of its beauty. He spoke of the weather. Wind could be measured at the top, he said, and signals could be sent from there. He was wise to do so. The tower was to be taken down after twenty years, and it was its value to the army as a radio station that ______ it.
++ saved
+- designed || Người thiết kế là kỹ sư, không phải "giá trị".
+- delayed || Không có gì bị làm chậm.
+- replaced || Tháp vẫn còn, không bị thay.
+E Đáng lẽ bị dỡ sau 20 năm, nhưng nhờ làm trạm phát sóng nên được GIỮ LẠI.
+#WIC M
+P My grandfather sold shoes for forty years, and he had one rule. He never told a customer that a shoe looked good. If it did, he said, the customer could see it in the mirror. If it did not, the customer would find out at home and remember who had said so. People thought him a little cold. But they sent him their children, and then their children's children. He had discovered that in the long run it pays to be ______.
++ honest
+- cold || "People thought him a little cold" là nhận xét phụ; điều giữ khách là không nói sai.
+- charming || Ngược: ông không khen ai.
+- quick || Không bàn nhanh chậm.
+E Không khen suông để khách khỏi thất vọng: về lâu dài, THÀNH THẬT có lợi.
+#WIC H
+P A leap second is added to the world's clocks now and then because the earth does not turn quite evenly. Astronomers like it, since it keeps noon where noon ought to be. Engineers do not. In 2012, one extra second was enough to stop the computers of an airline and several large websites. The programs had been written by people who took it for granted that a minute has sixty seconds. It was a reasonable ______, and it was wrong.
++ assumption
+- invention || Một phút 60 giây không phải điều các lập trình viên phát minh.
+- complaint || Họ không phàn nàn; họ mặc nhiên cho là thế.
+- calculation || "took it for granted" nghĩa là không tính, chỉ mặc định.
+E "took it for granted": mặc nhiên cho là đúng = một GIẢ ĐỊNH.
+#TSP M
+P The following text is from Percy Bysshe Shelley's 1819 poem "Love's Philosophy." The fountains mingle with the river / And the rivers with the ocean, / The winds of heaven mix for ever / With a sweet emotion; / Nothing in the world is single; / All things by a law divine / In one spirit meet and mingle. / Why not I with thine?
+Q Which choice best states the main purpose of the text?
++ To use examples from nature to persuade another person to be joined with the speaker
+- To use examples from nature to show that the speaker prefers to live alone || Ngược: "Why not I with thine?"
+- To explain to another person how rivers and oceans were first formed || Sông, biển chỉ là ví dụ, không phải đề tài.
+- To describe a journey that the speaker made along a river to the ocean || Không có chuyến đi nào.
+E Sông, biển, gió đều hòa vào nhau → "Why not I with thine?": lời THUYẾT PHỤC người mình yêu.
+#TSP M
+P Halley's Comet is named after a man who never saw it come back. Edmond Halley noticed that comets had been recorded in 1531, 1607, and 1682, and that they had all taken much the same path across the sky. **He suspected that they were not three comets but one.** If he was right, it would return at the end of 1758. He was about fifty when he made the prediction, and he died in 1742. On Christmas night of 1758, a German farmer with a telescope found it.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It presents an idea on which a prediction described later in the text was based.
+- It presents an idea that the rest of the text goes on to prove wrong. || Ngược: sao chổi quay lại đúng như ông đoán.
+- It gives the reason why three comets were recorded by different people. || Câu nói ba lần ghi là MỘT sao chổi, không giải thích ai ghi.
+- It describes what a German farmer saw when he looked through a telescope. || Người nông dân xuất hiện ở câu cuối.
+E Ý "chỉ là một sao chổi" → dự đoán năm 1758 → được xác nhận.
+#CTC M
+P1 Nobody needs a phone book any longer. Every spring, a heavy one is left on my doorstep, and every spring I carry it straight to the recycling bin. The company should stop printing them.
+P2 When a storm cut off the electricity in our valley for six days, the library was open, but its computers were dark. The librarian had kept one phone book. By evening, forty people had used it to find a doctor, a plumber, or a cousin. I would not want one on every doorstep. I would want one in every library.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim that nobody needs a phone book?
++ By pointing out that a printed book can still be useful when computers do not work
+- By pointing out that a phone book should be left on every doorstep in spring || "I would not want one on every doorstep."
+- By agreeing that libraries have no use for a book of phone numbers || Ngược: muốn mỗi thư viện có một cuốn.
+- By agreeing that computers give the same numbers as a book, even in a storm || Máy tính thư viện đã tắt khi mất điện.
+E Mất điện sáu ngày, bốn mươi người dùng cuốn danh bạ: sách giấy vẫn có ích khi máy KHÔNG chạy.
+#CID M
+P The following text is from Charles Dickens's 1857 novel "Little Dorrit." These are its opening lines. Thirty years ago, Marseilles lay burning in the sun, one day. A blazing sun upon a fierce August day was no greater rarity in southern France then, than at any other time, before or since. Everything in Marseilles, and about Marseilles, had stared at the fervid sky, and been stared at in return, until a staring habit had become universal there.
+Q According to the text, what is true of the heat in Marseilles on that day?
++ It was not unusual for the place and the time of year.
+- It was greater than it had been on any day before. || "no greater rarity... than at any other time".
+- It had caused several buildings in the city to catch fire. || "burning in the sun" là cách nói ví von.
+- It had kept the people of the city from looking at the sky. || Ngược: mọi thứ đều "stared at the fervid sky".
+E "no greater rarity... then, than at any other time": nắng gắt tháng Tám ở đó là chuyện THƯỜNG.
+#CID M
+P Before films had sound of their own, a theater might hire a man to stand behind the screen and make it. He had a box of gravel for footsteps and two halves of a coconut for horses. When recorded sound arrived, one would have expected such men to vanish. But the microphones of the time caught voices well and everything else badly. A door that closed on the set sounded like nothing at all. So the men were moved into studios, where they still walk on gravel today, watching a screen in order to put each step in its place.
+Q Based on the text, why were these workers still needed after films had recorded sound?
++ Microphones did not record everyday noises well enough.
+- Microphones did not record the voices of the actors clearly. || "caught voices well".
+- Theaters wished to keep men who had worked there for years. || Không nói vậy; họ được chuyển sang studio vì cần việc.
+- Audiences preferred to see the men who made the sounds. || Họ đứng SAU màn, rồi trong studio.
+E "caught voices well and everything else badly": tiếng động thường ngày thu KÉM nên vẫn phải làm bằng tay.
+#COT M
+P Children who are told a story with pictures sometimes remember less of it than children who are only told it. Psychologist Renata Moreau claims that this happens because children who see pictures look at details that have nothing to do with the story.
+Q Which finding, if true, would most directly support Moreau's claim?
++ Children who were shown pictures with no unnecessary details remembered more of the story than children who were shown crowded pictures.
+- Children who were shown crowded pictures remembered more of the story than children who were shown pictures with no unnecessary details. || Ngược với nhận định của Moreau.
+- Children who were shown pictures said that they liked the story more than children who were only told it. || Nói về sở thích, không nói về trí nhớ.
+- Children who were told the story twice remembered more of it than children who were told it only once. || Nói về số lần nghe, không nói về chi tiết trong tranh.
+E Bỏ chi tiết thừa thì nhớ tốt hơn: đúng là CHI TIẾT THỪA gây mất tập trung.
+#COT M
+P "Crossing Brooklyn Ferry" is an 1856 poem by Walt Whitman. A student claims that the speaker feels close to people who will be born long after his own time.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "I am with you, you men and women of a generation, or ever so many generations hence"
+- "Flood-tide below me! I see you face to face!" || Nói với dòng nước, không phải người đời sau.
+- "Clouds of the west—sun there half an hour high—I see you also face to face." || Nói với mây và mặt trời.
+- "Crowds of men and women attired in the usual costumes, how curious you are to me!" || Nói về đám đông trước mắt, cùng thời.
+E "I am with you... ever so many generations hence": ở bên những người của nhiều THẾ HỆ SAU.
+#COQ M
+T Visitors to a Town Library in One Week
+G bar
+R Day|Before the change|After the change
+R Monday|120|115
+R Wednesday|130|210
+R Friday|140|135
+R Saturday|300|290
+P A town library used to close at five every day. Last year, it began to stay open until nine on Wednesdays, although some members of the town council doubted that anyone would come. The librarian counted the visitors before and after the change. She told the council that the longer hours had brought in people who had not come before and had not merely moved them from one day to another: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ on Wednesdays, the number of visitors rose by 80, while on each of the other days it fell by no more than 10.
+- on Saturdays, there were more visitors than on any other day, both before the change and after it. || Đúng nhưng không nói gì về tác dụng của việc mở muộn.
+- on Wednesdays, the number of visitors rose by 80, and on each of the other days it rose by the same number. || Sai: các ngày khác giảm nhẹ.
+- on Fridays, the number of visitors fell from 140 to 135, while on Mondays it fell from 120 to 115. || Chỉ nói các ngày giảm, không nói thứ Tư tăng.
+E Thứ Tư +80; các ngày khác chỉ giảm 5, 5 và 10 (cộng lại 20): phần lớn là người MỚI.
+#INF M
+P Caravaggio left no drawings. This troubled scholars, since other painters of his day drew everything before they touched the canvas. Some supposed that the drawings had been lost. Then his pictures were examined closely under a light from the side. Here and there, in the wet ground beneath the paint, someone had scratched short lines with the end of a brush: the edge of a shoulder, the place of an ear. They agree with the figures painted over them. It seems that Caravaggio had not lost his drawings. He had ______
+Q Which choice most logically completes the text?
++ planned his pictures directly on the canvas.
+- given his drawings to other painters. || Đoạn bác ý "từng có bản vẽ".
+- painted over the pictures of other artists. || Nét rạch khớp với chính các nhân vật của ông.
+- worked without any plan at all. || Có nét rạch đánh dấu vai, tai: tức là có dự tính.
+E Nét rạch trên nền ướt khớp hình vẽ: ông phác THẲNG lên vải, nên không có bản vẽ giấy.
+#INF H
+P A town put up a foghorn in 1890 and took it down in 1960, when ships began to find their way by radar. Forty years later, a historian asked the oldest people in the town what they remembered of it. Nearly all of them said that it had kept them awake. She then looked in the town's records for complaints. There were none before 1960. But in the winter after the horn was silenced, eleven people wrote to the council to say that they could not sleep. It appears that what the old people remembered as a nuisance had in its own time been ______
+Q Which choice most logically completes the text?
++ a sound that helped them to sleep.
+- a sound that only sailors could hear. || Người trong thị trấn nhớ rất rõ tiếng còi.
+- the cause of many complaints. || "There were none before 1960."
+- replaced because it was too loud. || Bị bỏ vì tàu đã có radar.
+E Khi còi còn: không ai kêu. Khi còi TẮT: mười một người mất ngủ → tiếng còi từng giúp họ ngủ.
+#BOU E
+P A good waffle needs two things that the cookbook seldom ______ an iron that is hotter than you think wise, and the patience not to open it.
++ mentions:
+- mentions || Thiếu dấu để giới thiệu danh sách hai thứ.
+- mentions; || Sau dấu chấm phẩy phải là mệnh đề độc lập; ở đây chỉ là hai cụm danh từ.
+- mentions. || Phần sau không có động từ chính nên không thể đứng thành câu.
+E Mệnh đề đủ + liệt kê "two things" → dấu hai chấm.
+#BOU M
+P Tycho Brahe, who lost part of his nose in a duel and wore a metal one for the rest of his ______ the positions of the stars more exactly than anyone had before the telescope.
++ life, measured
+- life measured || Thiếu dấu phẩy đóng mệnh đề quan hệ mở bằng "Brahe, who".
+- life; measured || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
+- life, he measured || Thừa chủ ngữ "he".
+E "who lost... life" nằm giữa hai dấu phẩy; "Tycho Brahe... measured".
+#BOU M
+P Hovercraft once carried passengers across the English Channel in thirty-five minutes. They were fast, and children loved ______ they were also loud, and in rough weather they shook everyone's teeth.
++ them, but
+- them but, || Dấu phẩy đặt sai: phải đứng TRƯỚC "but".
+- them, || Dấu phẩy một mình không nối được hai câu.
+- them || Hai câu dính liền.
+E Hai mệnh đề độc lập nối bằng dấu phẩy + "but".
+#BOU H
+P Throat singers in Tuva can produce two notes at once, a low hum and a whistle that floats above it. Visitors ask how this is ______ the singers, who learned it as children by copying the sound of wind and water, often find the question hard to answer.
++ done;
+- done, || Dấu phẩy không nối được hai câu độc lập.
+- done? || Câu hỏi gián tiếp không dùng dấu hỏi.
+- done || Hai câu dính liền.
+E "Visitors ask how this is done" là câu kể đủ ý; sau đó là câu độc lập mới → dấu chấm phẩy.
+#FSS M
+P Dorothea hires out three tricycles and a single tandem from a shed near the beach. The tandem, which is older than any of the tricycles, ______ more than all of them together.
++ earns
+- earn || Chủ ngữ "The tandem" số ít.
+- earning || Không phải động từ chia thì: câu thiếu vị ngữ.
+- have earned || "have" đi với số nhiều; "The tandem" là số ít.
+E Chủ ngữ "The tandem" (số ít) → "earns"; "tricycles" nằm trong mệnh đề chen giữa.
+#FSS M
+P Martha Graham went on dancing until she was seventy-five. By the time she gave her last performance, she ______ more than a hundred dances, and she would go on to make dozens more for others.
++ had created
+- creates || Cần mốc trước một thời điểm trong quá khứ.
+- has created || "By the time she gave" là quá khứ, không dùng hiện tại hoàn thành.
+- will create || Chuyện đã xảy ra trước buổi diễn cuối.
+E "By the time she gave" + việc đã xong trước đó → quá khứ hoàn thành.
+#FSS H
+P The town's last carrier pigeons were sold in 1951 to a farmer who lived on the far side of the hills. Released from their new owner's loft forty miles away, ______
++ the birds were back in the town before he was.
+- he found that the birds were back in the town before him. || Người được "released" thành "he".
+- their return to the town took less time than his. || "their return" không được thả ra.
+- it took the birds less time than him to get back to the town. || "it" không phải kẻ được thả.
+E Ai được thả? "the birds": phải đứng ngay sau dấu phẩy.
+#TRA E
+P Most people who pick up a jar of mayonnaise suppose that it must be kept cold because of the eggs. The eggs are the least of it. The vinegar in the jar is strong enough to kill most germs. ______ it is the chicken or the potato that is mixed with the mayonnaise, and not the mayonnaise itself, that usually spoils a picnic.
++ In fact,
+- Similarly, || Câu sau không nêu một trường hợp tương tự.
+- Even so, || Câu sau không nhượng bộ; nó khẳng định tiếp ý trước.
+- Until then, || Không có mốc thời gian.
+E Người ta tưởng do trứng; THỰC RA thứ gây hỏng là gà, khoai: câu sau củng cố sự thật trái với tưởng tượng.
+#TRA M
+P Thomas Telford was asked to build a canal across a valley in Wales. The usual way would have been to take boats down one side and up the other through a long stair of locks, each of which would have cost water and time. ______ he carried the canal straight across, 126 feet above the river, in an iron trough no wider than a cart road.
++ Instead,
+- For example, || Máng sắt không phải ví dụ của cách làm quen thuộc.
+- As usual, || Ngược: ông không làm theo cách quen.
+- In addition, || Ông không làm cả hai cách.
+E "The usual way would have been..." → THAY VÀO ĐÓ ông làm khác.
+#TRA H
+P Jukebox makers of the 1950s learned to count which records were played. The figures told the owner of a bar what to order next, and so a song that had been played often was sure to be there the following month. A song that nobody had tried was taken away. ______ the machine did not only report what people liked. It had a hand in deciding it.
++ In this way,
+- By contrast, || Câu sau là hệ quả của cách làm trên, không đối lập.
+- For all that, || Không có ý "bất chấp".
+- At first, || Không có giai đoạn nào về sau khác đi.
+E Bài được nghe thì giữ, bài chưa ai thử thì bỏ → BẰNG CÁCH ĐÓ máy góp phần tạo ra sở thích.
+#SYN M
+N A stereoscope shows each eye a slightly different picture.
+N The brain joins the two pictures into one that seems to have depth.
+N Charles Wheatstone described the first stereoscope in 1838.
+N At an exhibition in London in 1851, Queen Victoria admired a stereoscope.
+N After that, hundreds of thousands of stereoscopes were sold.
+Q The student wants to explain how a stereoscope makes a flat picture seem to have depth. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A stereoscope shows each eye a slightly different picture, and the brain joins the two into one that seems to have depth.
+- Charles Wheatstone described the first stereoscope in 1838, and hundreds of thousands were later sold. || Lịch sử, không phải cách hoạt động.
+- Queen Victoria admired a stereoscope, which makes flat pictures seem to have depth, at an exhibition in 1851. || Nhắc tác dụng nhưng không nói BẰNG CÁCH NÀO.
+- Hundreds of thousands of stereoscopes were sold after an exhibition that was held in London in 1851. || Số bán ra.
+E "how": hai hình hơi khác nhau + não ghép lại.
+#SYN H
+N César Chávez was a leader of farmworkers in California.
+N In 1965, grape pickers there stopped work in order to ask for better pay.
+N The growers brought in other workers to pick the grapes.
+N In 1968, Chávez asked people all over the country not to buy California grapes.
+N In 1970, most of the growers signed agreements that raised the pickers' pay.
+Q The student wants to explain why Chávez turned to shoppers for help. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Since growers could bring in other workers when the grape pickers stopped work, Chávez asked people all over the country not to buy the grapes.
+- In 1970, two years after Chávez asked people not to buy California grapes, most of the growers signed agreements that raised the pickers' pay. || Nêu KẾT QUẢ, không nêu lý do.
+- Chávez, a leader of farmworkers in California, asked people all over the country in 1968 not to buy the grapes that were grown there. || Nói ông làm gì, chưa nói vì sao.
+- In 1965, grape pickers in California, where Chávez was a leader of farmworkers, stopped work in order to ask for better pay. || Lý do đình công, không phải lý do nhờ người mua.
+E "why": đình công chưa đủ vì chủ vườn THUÊ người khác → phải nhờ người mua ngừng mua.

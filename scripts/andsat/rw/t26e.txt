@@ -1,0 +1,228 @@
+#WIC M
+P One hot Sunday, a town put a new traffic counter on its bridge to find out how many cars crossed it in a day. When the numbers were read, they made no sense. More than three thousand cars had gone into the town by the bridge, and only nine hundred had come out. There was another road out, but it was much longer. The mayor drove along it to see for herself. It ran past the sea, and nearly every car was ______ at the side of the road, with its doors open and nobody in it.
++ parked
+- repaired || Không có chi tiết nào về xe hỏng; cửa mở và người đi hết ra biển.
+- hidden || Xe nằm ngay bên đường, cửa mở.
+- racing || "nobody in it": xe không có người thì không chạy.
+E Xe ở bên đường, cửa mở, không có ai, bên cạnh là biển: xe ĐỖ lại, parked.
+#WIC H
+P My aunt, who has taught swimming for forty years, says that the children who worry her are not the ones who scream. A child who screams is at least breathing, and knows where the edge is. She watches for the one who has gone quiet. "Fear that makes a noise," she says, "is already on its way out." What sounds like a warning is, to her, almost ______.
++ reassuring
+- deafening || Đoạn nói về ý nghĩa của tiếng hét, không về độ to.
+- dishonest || Bà không nghi trẻ giả vờ.
+- unbearable || Ngược lại, tiếng hét không làm bà lo.
+E Trẻ hét thì còn thở, nỗi sợ "on its way out": với bà, tiếng hét gần như làm yên lòng, reassuring.
+K "What sounds like a warning is, to her, almost ____": cần từ TRÁI với "a warning".
+#WIC M
+P Tarantulas have a worse name than they deserve. They are large and covered with hair, and in films they come out of shoes. But their bite is no worse for a person than the sting of a bee, and a tarantula that is disturbed would much sooner run than bite. People who keep them say that the greatest danger in having one is to the spider. If it is ______ from the height of a table, it can die.
++ dropped
+- watched || Bị nhìn từ chiều cao cái bàn thì không chết.
+- fed || Cho ăn không gây hại.
+- chased || "from the height of a table" nói về độ cao rơi xuống.
+E "from the height of a table" + "it can die": bị làm RƠI, dropped.
+#WIC H
+P The town's oldest rule about its lake says that nobody may own a boat there with a motor. For ninety years the rule was not needed, since nobody could afford one, and for the last ten it has been argued over every summer. Those who would like to end it call it out of date. But a rule that has at last begun to do some work is hardly ______.
++ obsolete
+- strict || Có làm việc hay không không liên quan tới nghiêm khắc.
+- popular || Đoạn không bàn được ưa thích hay không; "But" đáp lại lời chê "out of date".
+- clear || Không ai nói luật khó hiểu.
+E "call it out of date. But... hardly ____": tác giả bác đúng lời chê ấy: hardly obsolete = đâu phải lỗi thời.
+K "hardly" là phủ định. Từ cần điền là điều người chê nói, để tác giả phủ nhận nó.
+#WIC M
+P It takes about three thousand silkworm cocoons to make one silk robe. Each cocoon is a single thread, up to a kilometer long and far thinner than a hair. A thread so fine would break in the loom, and so several of them are ______ before any weaving is done, until they make a yarn that is strong enough to work with.
++ joined
+- cut || Cắt ra thì sợi càng yếu.
+- hidden || Không liên quan tới độ bền.
+- measured || Đo không làm sợi bền hơn.
+E Một sợi thì đứt, nhiều sợi GỘP lại thành sợi chắc: joined.
+#TSP M
+P The following text is from Ralph Waldo Emerson's 1837 poem "Concord Hymn," which was written for the completion of a monument to a battle of the American Revolution. By the rude bridge that arched the flood, / Their flag to April's breeze unfurled, / Here once the embattled farmers stood, / And fired the shot heard round the world.
+Q Which choice best states the main purpose of the text?
++ To honor an event by recalling what took place at a certain spot
+- To describe how a spot has changed since an event took place there || Khổ thơ chỉ nói chuyện ngày xưa, chưa so với nay.
+- To explain what caused a group of farmers to take part in a battle || Không nói nguyên nhân.
+- To give directions to a bridge at which a monument has been built || Cây cầu là nơi xảy ra sự kiện, không phải lời chỉ đường.
+E "Here once the embattled farmers stood": tại chỗ này, ngày xưa...; "heard round the world" cho thấy sự tôn vinh.
+#TSP H
+P Travelers to Venice complain that everything there is for sale. They are right, and they are late. In the fifteenth century, pilgrims on their way to Jerusalem stopped in the city to wait for a ship. **Guides met them in the square, spoke to them in their own languages, and led them to the shops of friends.** One pilgrim wrote home that he had bought a glass cup he did not need, and that he had been charged to look at a bone. The Venice that visitors hope to find under all the selling has always been the one that was selling.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It gives evidence that a practice that annoys modern visitors is an old one.
+- It gives evidence that visitors in the past were treated more kindly than those of today. || Hướng dẫn viên dẫn khách tới tiệm bạn mình: bán hàng, không phải tử tế.
+- It describes a practice that has disappeared from a city since the fifteenth century. || Ý của đoạn là chuyện ấy VẪN còn.
+- It explains why pilgrims chose to stop in one city and not in another. || Họ dừng để chờ tàu, câu trước đã nói.
+E "They are right, and they are late": chuyện mua bán có từ lâu; câu in đậm là ví dụ thế kỷ 15.
+K "late" nghĩa là than phiền muộn mất năm thế kỷ. Câu cuối khẳng định lại: Venice xưa nay vẫn bán.
+#CTC H
+P1 A student who writes "in my opinion" has wasted three words. Whose opinion would it be? Strike the phrase out wherever it appears, and the sentence will stand up straighter.
+P2 I used to strike out "in my opinion" too. Then I noticed where my students put it. They never wrote it beside a fact. They wrote it at the point where the facts had run out and they had decided to go on. A reader is entitled to know where that point is.
+Q Based on the texts, how would the author of Text 2 most likely respond to the advice in Text 1?
++ By arguing that the phrase can tell a reader something useful about a claim
+- By agreeing that the phrase is wasted but claiming that it does little harm || Tác giả 2 thấy cụm từ CÓ ÍCH, không chỉ vô hại.
+- By suggesting that students should use the phrase beside facts as well as opinions || Điều có ích chính là nó KHÔNG đứng cạnh sự thật.
+- By arguing that students should not go on writing when they have run out of facts || Ông không trách học sinh viết tiếp.
+E Cụm ấy đánh dấu chỗ hết dữ kiện, bắt đầu ý riêng: "A reader is entitled to know where that point is".
+K "I used to ... too. Then I noticed": tác giả đã đổi ý. Đáp án phải ủng hộ việc GIỮ cụm từ và nêu lý do của ông.
+#CID M
+P The following text is from Edwin Arlington Robinson's 1910 poem "Miniver Cheevy." Miniver Cheevy, child of scorn, / Grew lean while he assailed the seasons; / He wept that he was ever born, / And he had reasons. / Miniver loved the days of old / When swords were bright and steeds were prancing; / The vision of a warrior bold / Would set him dancing.
+Q According to the text, what makes Miniver happy?
++ Imagining the warriors of the past
+- Watching a horse prance in the sun || Ngựa và gươm chỉ có trong thời xưa mà ông tưởng tượng.
+- Remembering the day when he was born || Ông khóc vì mình đã sinh ra: "wept that he was ever born".
+- Dancing with others at the change of the seasons || Ông "assailed the seasons", than trách thời tiết, tháng ngày.
+E "The vision of a warrior bold / Would set him dancing": hình ảnh chiến binh làm ông vui.
+#CID H
+P Bedbugs were nearly gone from American cities by 1950, and people who grew up after that thought of them as something in a rhyme. When they came back around the year 2000, the newspapers blamed travelers. Travelers had certainly carried them. But travelers had been crossing the ocean all along. What had changed was that a poison that used to kill bedbugs no longer did so. The few that had survived it had left descendants that could walk across a treated mattress and be none the worse.
+Q Which choice best states the main idea of the text?
++ The return of bedbugs is explained better by their resistance to a poison than by travel alone.
+- The return of bedbugs was caused by a sudden rise in the number of people who crossed the ocean. || "travelers had been crossing the ocean all along".
+- Bedbugs had never really been gone from American cities, although people believed that they had. || "nearly gone" đúng là vậy; đoạn không bác điều đó.
+- Bedbugs came back because people had stopped using the poison that used to kill them. || Thuốc vẫn dùng ("a treated mattress") nhưng không còn tác dụng.
+E "But travelers had been crossing the ocean all along. What had changed was...": cái mới là rệp kháng thuốc.
+K Lập luận: một nguyên nhân có từ lâu không giải thích được một thay đổi mới. Tìm cái THAY ĐỔI.
+#COT M
+P Some shops play slow music. Business professor Dalia Renn claims that when the music is slow, customers walk more slowly and, because they spend more time in the shop, buy more.
+Q Which finding, if true, would most directly support Renn's claim?
++ On days with slow music, customers in one shop stayed eight minutes longer and spent more than on days with fast music.
+- On days with slow music, customers in one shop said that the music was more pleasant than on days with fast music. || Nói về cảm nhận, không nói thời gian ở lại hay tiền mua.
+- Customers who stayed in one shop for a long time spent more than customers who stayed for a short time. || Không nhắc tới nhạc.
+- On days with slow music, one shop had more customers than it had on days with fast music. || Đông khách hơn, không phải mỗi khách ở lâu hơn và mua nhiều hơn.
+E Nhận định là một chuỗi: nhạc chậm → ở lâu hơn → mua nhiều hơn. Đáp án đúng có đủ ba mắt xích.
+#COT H
+P Much Ado About Nothing is a play by William Shakespeare from the late 1590s. Beatrice and Benedick spend much of the play insulting each other. A student claims that when Beatrice learns of Benedick's love for her, she resolves to change her behavior toward him.
+Q Which quotation from the play, spoken by Beatrice, most effectively illustrates the student's claim?
++ "And, Benedick, love on; I will requite thee, / Taming my wild heart to thy loving hand"
+- "I had rather hear my dog bark at a crow than a man swear he loves me." || Nói lúc đầu, khi cô còn chê tình yêu.
+- "I wonder that you will still be talking, Signior Benedick: nobody marks you." || Một lời xúc phạm, đúng là cách cư xử CŨ.
+- "He that hath a beard is more than a youth, and he that hath no beard is less than a man" || Nói về đàn ông nói chung.
+E "I will requite thee" = tôi sẽ đáp lại; "Taming my wild heart" = tự kiềm tính: quyết tâm thay đổi.
+K "resolves to change" cần thì tương lai và ý sửa mình. Hai câu mỉa mai minh họa cho Beatrice TRƯỚC khi đổi.
+#COQ H
+T Hours of Sleep and Naps of Three Animals in One Day
+G bar
+R Animal|Total hours of sleep|Number of naps
+R Horse|3|9
+R Sloth|10|4
+R Bat|19|1
+P It is easy to think that an animal that is asleep whenever we look at it must sleep a great deal. A visitor to a stable may see the same horse dozing in the morning, at noon, and again at four. But how often an animal goes to sleep tells us little about how long it sleeps. In a study of three animals, for example, ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ the horse took 9 naps but slept for only 3 hours in all, while the bat took 1 and slept for 19.
+- the horse slept for only 3 hours, while the sloth slept for 10 and the bat slept for 19. || Chỉ có tổng số giờ, không có số lần ngủ.
+- the horse took 9 naps, while the sloth took 4 and the bat took only 1. || Chỉ có số lần, không có tổng số giờ.
+- the sloth took 4 naps and slept for 10 hours, which was more than the horse did. || "more" chỉ đúng với số giờ; và cặp này không rõ bằng cặp ngựa, dơi vì không nêu số lần của ngựa.
+E Cần cả HAI số đo ngược chiều: ngựa nhiều lần nhất mà ít giờ nhất, dơi ít lần nhất mà nhiều giờ nhất.
+K Nhận định nói về quan hệ giữa "how often" và "how long". Đáp án thiếu một trong hai cột thì loại ngay.
+#INF M
+P Two paths lead from the parking lot to the beach. One is paved and passes a row of shops. The other is a little shorter and goes over the dunes, and grass once grew on both sides of it. Last year the town closed the dune path with a rope so that the grass could grow back. This year the grass is as thin as ever, and there are fresh footprints on the far side of the rope. The town has decided to move the rope to the parking lot, where people choose their path. The council seems to believe that ______
+Q Which choice most logically completes the text?
++ people are still walking over the dunes in spite of the rope.
+- the grass would grow back faster if it were given more water. || Không ai nhắc tới nước; dấu chân mới là manh mối.
+- people would use the paved path if there were more shops on it. || Đoạn không nối số cửa hàng với lựa chọn.
+- the rope has been damaging the grass on both sides of the path. || Dấu chân cho thấy người làm hại cỏ, không phải dây.
+E Dấu chân mới bên kia dây: người ta vẫn đi qua. Chuyển dây ra chỗ chọn đường để chặn sớm hơn.
+#INF H
+P Birds that live beside airports begin to sing earlier in the morning than others of their kind. The simplest explanation is that the noise wakes them. But at one airport, where the first flights leave at six, the birds begin at about half past four, when the runways are silent. At another, where flights leave at all hours of the night, the birds sing no earlier than they do in the country. It would seem that the birds sing early not because the airplanes have disturbed them but in order to ______
+Q Which choice most logically completes the text?
++ be heard before the noise begins.
+- warn other birds that airplanes are near. || Lúc chim hót chưa có máy bay nào.
+- finish before the sun has come up. || Mặt trời không liên quan; điều khác biệt là giờ bay.
+- keep the airplanes away from their nests. || Không có bằng chứng tiếng hót ảnh hưởng tới máy bay.
+E Sân bay có giờ yên tĩnh thì chim hót đúng lúc đó; sân bay ồn suốt đêm thì hót sớm vô ích, nên chúng không hót sớm. Vậy chúng chọn giờ yên để được nghe thấy.
+K Dùng cả hai sân bay. Sân bay thứ hai là phép thử: không có giờ yên tĩnh thì không hót sớm.
+#BOU M
+P The oldest roller coasters were hills of ice that were built in Russia in the seventeenth ______ sat on blocks of ice with a little straw on top and slid down a slope as high as a six-story house.
++ century. Riders
+- century, riders || Hai câu độc lập nối bằng dấu phẩy: comma splice.
+- century riders || Thiếu dấu câu giữa hai câu.
+- century, and, riders || Dấu phẩy sau "and" sai.
+E "Riders sat ... and slid..." là một câu mới có đủ chủ ngữ, động từ: dùng dấu chấm.
+#BOU M
+P Although the violin had been in the river for two ______ who found it was able to play a tune on it that same evening.
++ days, the woman
+- days. The woman || "Although..." đứng riêng thì không thành câu.
+- days; the woman || Chấm phẩy cần mệnh đề độc lập ở cả hai bên.
+- days the woman || Mệnh đề "Although..." đứng đầu phải có dấu phẩy sau nó.
+E Mệnh đề phụ "Although..." đứng trước mệnh đề chính: ngăn bằng dấu phẩy.
+#BOU H
+P The photographer Gordon Parks bought his first camera in a pawnshop in 1937, taught himself to use it, and ______ the first Black staff photographer at Life magazine.
++ became, eleven years later,
+- became, eleven years later || Phần chèn mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
+- became eleven years later, || Đóng mà không mở.
+- became; eleven years later, || Chấm phẩy tách động từ khỏi phần bổ nghĩa cho nó.
+E "eleven years later" chen giữa "became" và "the first Black staff photographer": cần đủ hai dấu phẩy.
+K Phần chèn giống một đôi ngoặc: có mở phải có đóng. Bỏ nó đi, câu vẫn trọn: "became the first...".
+#BOU M
+P There are three things that a kite needs in order to fly: a ______ something to pull against it; and a tail, which keeps it from spinning.
++ wind;
+- wind, || Danh sách này ngăn bằng chấm phẩy ("it; and a tail"), vì mục cuối có dấu phẩy bên trong.
+- wind: || Đã có dấu hai chấm mở danh sách; các mục không ngăn bằng hai chấm.
+- wind || Thiếu dấu ngăn giữa hai mục.
+E Các mục phải ngăn cùng một kiểu dấu: "a wind; something...; and a tail, which...".
+#FSS M
+P The list of names that was carved on the back of the two old doors ______ longer than anybody had expected.
++ was
+- were || Chủ ngữ là "The list", số ít; "names" và "doors" nằm trong phần phụ.
+- have been || Số nhiều.
+- being || Không phải động từ chia thì.
+E Bỏ phần giữa: "The list ... was longer than anybody had expected".
+#FSS H
+P If the bakers had known how many people were waiting outside in the rain, they ______ the doors an hour earlier.
++ would have opened
+- will open || Câu điều kiện về quá khứ không đi với "will".
+- had opened || Đây là dạng của mệnh đề "if", không phải của mệnh đề chính.
+- open || Hiện tại, không khớp với "had known".
+E If + had known → would have + quá khứ phân từ: việc không xảy ra trong quá khứ.
+K "had known" cho biết họ đã KHÔNG biết. Mệnh đề chính phải nói điều không xảy ra: would have opened.
+#FSS M
+P A kangaroo that is moving slowly uses its tail as a fifth leg, ______ against the ground to push the body forward.
++ pressing it
+- presses it || Thêm động từ chia thì mà không có từ nối thì câu sai.
+- it presses || Tạo mệnh đề độc lập sau dấu phẩy: comma splice.
+- and pressing it || "and" nối "uses" với "pressing" không song song.
+E Cụm phân từ "pressing it against the ground" mô tả cách nó dùng đuôi.
+#TRA M
+P For most of history, nobody knew how fast light travels, or whether it takes any time at all. Galileo tried to find out with two men, two lanterns, and two hills, and found only that light was too fast for him. ______ in 1676, a Danish astronomer noticed that one of Jupiter's moons seemed to run late when Jupiter was far away. The moon was on time. It was the light that had farther to come.
++ Then,
+- For example, || Việc năm 1676 không minh họa cho thất bại của Galileo.
+- Likewise, || Galileo không tìm ra, người này thì tìm ra.
+- Until then, || Cụm "in 1676" là lúc sự việc xảy ra, không phải khoảng thời gian trước đó.
+E Chuỗi sự kiện: chưa ai biết, Galileo thử không được, RỒI năm 1676 có người nhận ra: Then.
+#TRA H
+P A certain town in the far north of Norway has no trees, no cats, and about four months without sun. It is not easy to persuade a doctor or a teacher to move there. ______ those who come tend to stay longer than they had planned, and the usual reason that they give is the company. Where there is nowhere else to go in the evening, people go to see one another.
++ Yet
+- Hence, || Ở lại lâu không phải hệ quả của việc khó thuyết phục người tới.
+- Namely, || Câu sau không kể rõ câu trước.
+- Meanwhile, || Không phải hai việc song song ở hai nơi.
+E Khó mời người tới, NHƯNG tới rồi thì ở lâu: Yet.
+K So hai chiều: "not easy to persuade... to move" với "tend to stay longer". Ngược hướng nên cần từ tương phản.
+#TRA M
+P Ostriches do not bury their heads in the sand. An ostrich that did so could not breathe. ______ it lays its eggs in a shallow hole in the ground and puts its head down several times a day to turn them. From far away, a bird that is bending over its nest seems to have no head at all.
++ What it does do is this:
+- For the same reason, || Lật trứng không phải vì không thở được.
+- In spite of this, || Không có gì trái ngược; đây là lời giải thích điều thật sự xảy ra.
+- As a result of this, || Đẻ trứng trong hố không phải kết quả của việc không thở được.
+E Không vùi đầu trong cát; điều nó THẬT SỰ làm là cúi xuống lật trứng: What it does do is this.
+#SYN M
+N The marathon is named for a town in Greece.
+N According to legend, a messenger ran from Marathon to Athens in 490 BCE to announce a victory.
+N The distance between them is about 40 kilometers.
+N The marathon at the London Olympics of 1908 was 42.195 kilometers long so that it could begin at Windsor Castle.
+N That distance became the official one in 1921.
+Q The student wants to explain why a marathon is 42.195 kilometers long. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The official distance was first run at the London Olympics of 1908, where the race was made 42.195 kilometers long so that it could begin at Windsor Castle.
+- According to legend, a messenger ran from Marathon to Athens, a distance of about 40 kilometers, to announce a victory in 490 BCE. || Giải thích cái TÊN, và cho con số 40, không phải 42,195.
+- The marathon, which is named for a town in Greece, has had an official distance of 42.195 kilometers since 1921. || Cho biết từ khi nào, không cho biết vì sao.
+- The marathon at the London Olympics of 1908 was more than 2 kilometers longer than the distance between Marathon and Athens. || So hai quãng đường, không nêu lý do.
+E "why ... 42.195": để cuộc đua năm 1908 bắt đầu từ lâu đài Windsor.
+#SYN H
+N Batik and tie-dye are two ways of making patterns on cloth.
+N In batik, melted wax is drawn onto the cloth before the cloth is dyed.
+N In tie-dye, the cloth is folded and tied with string before it is dyed.
+N In both, the covered or tied parts keep their original color.
+N Fine batik can take several months to make.
+Q The student wants to explain a principle that the two techniques share. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Both batik and tie-dye make patterns by keeping the dye away from certain parts of the cloth, whether with wax or with string.
+- Both batik and tie-dye are ways of making patterns on cloth, although fine batik can take several months to make. || Nói chung cả hai tạo hoa văn, không nêu NGUYÊN LÝ.
+- In batik, melted wax is drawn onto the cloth, whereas in tie-dye, the cloth is folded and tied with string. || Nêu điểm KHÁC.
+- In tie-dye, the parts of the cloth that have been tied with string keep their original color when the cloth is dyed. || Chỉ nói một kỹ thuật.
+E Nguyên lý chung: chặn thuốc nhuộm ở vài chỗ để chỗ đó giữ màu gốc.
+K "a principle that ... share": phải có cả hai kỹ thuật VÀ cách chúng hoạt động.

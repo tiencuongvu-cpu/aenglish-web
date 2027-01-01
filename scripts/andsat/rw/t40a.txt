@@ -1,0 +1,227 @@
+#WIC H
+P When William Herschel announced in 1781 that he had found a new planet, other astronomers went back to their old charts and made an embarrassing discovery. The planet was there. At least seventeen times in the previous ninety years, someone had noted a faint point of light in the right place, given it a number, and listed it among the stars. Uranus, it turned out, had been seen again and again without once being ______.
++ recognized
+- recorded || Ngược: nó đã được ghi lại ít nhất mười bảy lần.
+- forgotten || Không ai biết nó là hành tinh thì không thể nói là quên.
+- visible || Nó đã được nhìn thấy nhiều lần, tức là thấy được.
+E "listed it among the stars": đã thấy, đã ghi, nhưng không NHẬN RA nó là hành tinh.
+#WIC X
+P Young novelists dreaded her reviews, and they misread them. Of a dull book by a beginner, she would say that it was pleasant and had some nice descriptions of rain. It was for the books that she thought nearly great that she kept her knives. She would spend three columns on the weakness of a single chapter. Those who knew her understood that the knives were a form of ______, and that nobody had cause to fear for his career until she began to be kind.
++ respect
+- revenge || Bà dành dao cho sách gần như vĩ đại, không phải để trả thù.
+- caution || Ba cột báo chê một chương không phải là thận trọng.
+- mischief || Không có dấu hiệu bà đùa nghịch.
+E Sách dở thì khen nhẹ, sách gần vĩ đại thì mổ xẻ: sự khắt khe là dấu hiệu TÔN TRỌNG.
+K Câu cuối đảo ngược: đáng sợ là khi bà "kind". Vậy khắt khe phải mang nghĩa tốt.
+#WIC X
+P Some harmless butterflies wear the colors of poisonous ones, and birds that have once been sickened by the poisonous kind leave both alone. The protection depends on the birds' experience. If the harmless butterflies prosper and come to outnumber the others, a young bird is likely to meet several that taste perfectly good before it meets one that does not, and it learns the wrong lesson. The disguise is thus a ______ success: the better it works, the less it will go on working.
++ self-limiting
+- hard-won || Không nói tới công sức bỏ ra.
+- well-deserved || Không bàn bướm có xứng đáng hay không.
+- short-sighted || Bướm không tính toán; câu sau dấu hai chấm nói về cơ chế tự kìm lại.
+E "the better it works, the less it will go on working": thành công TỰ GIỚI HẠN chính nó.
+K Dấu hai chấm cho sẵn định nghĩa của từ cần điền. Dịch phần sau thành một từ.
+#WIC H
+P Rembrandt painted, drew, or etched his own face about eighty times, and it has been usual to speak of his vanity, or else of his lifelong search for himself. There may be something in the second idea. But in the early pictures he grins, scowls, and opens his mouth in terror, as an actor might, and a painter who wants to practice terror needs a face that will hold still for hours and ask for no wages. The first self-portraits, at least, may owe less to self-regard than to ______.
++ convenience
+- ambition || Đoạn nói về người mẫu không tốn tiền, không nói về tham vọng.
+- sincerity || Ngược: ông làm mặt như diễn viên.
+- old age || Đây là các bức tranh THỜI ĐẦU.
+E Cần một khuôn mặt ngồi yên hàng giờ mà không đòi tiền: mặt mình là TIỆN nhất.
+#WIC H
+P A city law of 1871 forbade anybody to sing in the street without a permit. For a century, nobody was charged under it, and guidebooks quoted it for a laugh. No council troubled to remove it, since it did no harm. Then, one summer, a crowd gathered outside city hall to protest and began to sing, and the police remembered the law of 1871. It had been, as the protesters now discovered, not dead but ______.
++ dormant
+- unjust || Có thể đúng, nhưng không đối lập với "dead".
+- amusing || Sách hướng dẫn trích nó cho vui, nhưng đó không phải điều người biểu tình vừa phát hiện.
+- obsolete || Gần nghĩa với "dead", trong khi câu cần từ trái nghĩa.
+E Cả trăm năm không dùng rồi bỗng được dùng lại: luật không chết mà chỉ NGỦ YÊN.
+#TSP H
+P The following text is from William Shakespeare's Sonnet 60, published in 1609. Like as the waves make towards the pebbled shore, / So do our minutes hasten to their end; / Each changing place with that which goes before, / In sequent toil all forwards do contend.
+Q Which choice best states the main purpose of the text?
++ To present the passing of time as a steady forward movement by comparing it to something in nature
+- To present the passing of time as a cycle in which what has been lost is always brought back || Các phút chạy tới "their end"; không có gì quay lại.
+- To contrast the calm that is found by the sea with the haste that is found in daily life || Sóng và phút GIỐNG nhau ("Like as... So do"), không tương phản.
+- To contrast the strength of the waves with the weakness of those who watch them || Không có ai đứng xem sóng trong đoạn.
+E "Like as the waves... So do our minutes": thời gian TRÔI TỚI như sóng nối nhau vào bờ.
+#TSP H
+P Thomas Newcomen's steam engine, built in 1712 to pump water out of a coal mine, turned about one part in a hundred of its fuel into useful work. The rest went up the chimney or warmed the English air. **It was, by any modern measure, a dreadful machine.** But it stood on top of a coal mine. It burned the dust and broken lumps that nobody would buy, and it let miners dig where no horse-driven pump could have kept them dry. Within twenty years, there were more than a hundred of them.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It states a judgment that the sentences after it show to be of little importance in the setting where the machine was used.
+- It states a judgment that the sentences after it support by describing the harm that the machine did to miners. || Ngược: máy giúp thợ mỏ làm việc ở chỗ khô.
+- It explains why the machine was soon replaced by others that could be used outside coal mines. || Không nói tới việc bị thay thế; hơn một trăm chiếc được lắp.
+- It explains how the machine could be improved so that it would waste less of its fuel. || Không có cách cải tiến nào.
+E Tệ về hiệu suất, "But it stood on top of a coal mine": than vụn không mất tiền nên sự lãng phí KHÔNG QUAN TRỌNG.
+#CTC X
+P1 Bach wrote his keyboard music for the harpsichord, an instrument that plucks its strings and cannot play one note louder than the next. A pianist who swells and fades in a Bach fugue is adding something that he never imagined. Those who respect his intentions should put the piano away.
+P2 Bach wrote for what stood in the room. He took a concerto of his own for violin and turned it into one for harpsichord, and he rearranged other men's concertos for the organ. Shown a new instrument, he asked what it could do. To treat the harpsichord as his intention, rather than as his circumstance, is to respect him for a strictness that he never practiced.
+Q Based on the texts, how would the author of Text 2 most likely respond to the conclusion of Text 1?
++ By arguing that a composer so ready to move music between instruments would hardly have objected to the piano
+- By arguing that Bach's intentions are impossible to know and should not be considered by performers || Text 2 vẫn nói về con người Bach và dựa vào cách ông LÀM.
+- By agreeing that the piano adds something to Bach's music but denying that the harpsichord was available to him || Text 2 nói harpsichord chính là thứ "stood in the room".
+- By agreeing that the harpsichord should be preferred but only for the music that Bach first wrote for it || Text 2 bác việc coi harpsichord là ý định của ông.
+E Bach đổi nhạc cụ liên tục: harpsichord là HOÀN CẢNH, không phải Ý ĐỊNH → đánh bằng piano không phụ lòng ông.
+K "intention" ↔ "circumstance" là trục của Text 2. Đáp án phải dựa vào thói quen chuyển soạn của Bach.
+#CID X
+P The following text is from Henry Wadsworth Longfellow's poem "The Cross of Snow," written in 1879, eighteen years after the death of his wife. There is a mountain in the distant West / That, sun-defying, in its deep ravines / Displays a cross of snow upon its side. / Such is the cross I wear upon my breast / These eighteen years, through all the changing scenes / And seasons, changeless since the day she died.
+Q Based on the text, what does the speaker suggest by comparing himself to the mountain?
++ His grief has lasted in spite of everything that might have been expected to lessen it.
+- His grief has been hidden so deeply that other people have failed to notice it. || Thập tự tuyết được phô ra ("Displays"); không nói người khác không thấy.
+- His grief returns in certain seasons of the year and then grows weaker again. || Ngược: "changeless" qua mọi mùa.
+- His grief has made him feel as distant from his friends as the mountain is from the city. || "distant West" chỉ là nơi có ngọn núi.
+E "sun-defying": tuyết không tan dù có nắng; "changeless" suốt mười tám năm: nỗi đau KHÔNG PHAI.
+K Ghép từng phần của phép so sánh: nắng = thời gian, tuyết = nỗi đau. Tuyết không tan nghĩa là gì?
+#CID H
+P The high heel began as a piece of riding equipment. Horsemen in Persia wore it because it held the foot in the stirrup when they stood up to shoot their arrows. Around 1600, the fashion reached Europe, where gentlemen took to it at once, including many who did not ride. At court, a heel that was hard to walk in showed that one had no need to walk. Women adopted it next, and men gave it up in the following century. By then, nobody who laughed at the discomfort of the thing remembered that it had once been practical.
+Q Which choice best states the main idea of the text?
++ The high heel was first worn for its usefulness and was later kept for what it showed about its wearer.
+- The high heel was first worn by women and was later taken up by men who wished to seem important. || Ngược: kỵ binh và quý ông mang trước, phụ nữ sau.
+- The high heel was uncomfortable from the beginning and was worn only because it was in fashion. || Ban đầu nó có ích: giữ chân trong bàn đạp.
+- The high heel was useful to horsemen in Europe until they learned to shoot without standing up. || Người bắn cung là kỵ binh Ba Tư; không nói chuyện học bắn kiểu khác.
+E Từ dụng cụ cưỡi ngựa (CÓ ÍCH) → "showed that one had no need to walk" (ĐỊA VỊ).
+#COT X
+P The English village of Hexley was full of people in 1340, and by 1500 nothing was left of it but a church. Its end is usually blamed on the plague that reached England in 1348. Historian Rosalind Achterberg claims that the plague did not empty Hexley and that its people were driven out a century later, when the landowner turned their fields into pasture for sheep.
+Q Which finding, if true, would most directly support Achterberg's claim?
++ Nearly as many households paid taxes in Hexley in 1445 as in 1340, but almost none did in 1460, a few years after the landowner had bought two thousand sheep.
+- Far fewer households paid taxes in Hexley in 1355 than in 1340, and the number went on falling slowly until the landowner bought two thousand sheep in 1455. || Số hộ tụt ngay sau 1348: ủng hộ giả thuyết dịch bệnh.
+- The landowner bought two thousand sheep in 1455 and sold their wool to merchants who carried it from Hexley to cities in Italy and Flanders. || Xác nhận có cừu, chưa nói dân còn hay đã đi trước đó.
+- Many villages near Hexley lost more than half of their people to the plague, and several of them were never lived in again. || Nói về làng khác, và nghiêng về phía dịch bệnh.
+E Hai vế: dịch bệnh KHÔNG làm làng trống (1445 vẫn gần đủ hộ) và làng trống SAU khi có cừu (1460).
+K Giả thuyết "không phải A mà là B" cần bằng chứng cho cả hai nửa: sau A chưa đổi, sau B mới đổi.
+#COT H
+P "An Essay on Man" is a 1733–34 poem by Alexander Pope. A student claims that Pope describes human beings as placed uncomfortably between greatness and weakness.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Plac'd on this isthmus of a middle state, / A being darkly wise, and rudely great"
+- "Know then thyself, presume not God to scan; / The proper study of mankind is man." || Khuyên con người nghiên cứu chính mình, chưa nói vị trí ở giữa.
+- "Hope springs eternal in the human breast: / Man never is, but always to be blest" || Nói về hy vọng, không về vĩ đại và yếu kém.
+- "All nature is but art, unknown to thee; / All chance, direction, which thou canst not see" || Nói về trật tự ẩn của tự nhiên.
+E "middle state" = ở GIỮA; "darkly wise, and rudely great" = vừa khôn vừa tối, vừa vĩ đại vừa thô.
+#COQ X
+T Water Used in Two Cities during the Summer (Millions of Liters)
+R City|First summer|Second summer
+R Arden (campaign in second summer)|9,000|7,200
+R Brill (no campaign)|6,000|4,800
+P Before the second of two summers, the city of Arden spent a large sum on a campaign that urged its people to use less water. The use of water fell, and the campaign was declared a success. Hydrologist Mbali Khoza is not persuaded. That summer was unusually wet everywhere, she observes, and people who have been rained on do not water their gardens. She points to the neighboring city of Brill, ______
+Q Which choice most effectively uses data from the table to support Khoza's view?
++ where the use of water fell by 20 percent, just as it did in Arden, although there was no campaign.
+- where the use of water fell by only 1,200 million liters, compared with 1,800 million in Arden, because there was no campaign. || Số liệu đúng nhưng Brill nhỏ hơn: tính theo phần trăm thì bằng nhau. Câu này lại ủng hộ chiến dịch.
+- where the use of water was already lower than it was in Arden in the first of the two summers. || Brill dùng ít hơn từ đầu; không cho biết vì sao Arden giảm.
+- where the use of water fell to 4,800 million liters in the second summer, far below the 7,200 million used in Arden. || So hai tổng số, không so mức GIẢM.
+E 9.000 → 7.200 và 6.000 → 4.800: cả hai đều giảm 20%. Không có chiến dịch mà vẫn giảm bằng → mưa là lý do.
+K Hai thành phố lớn nhỏ khác nhau: phải so bằng PHẦN TRĂM, không bằng số lít.
+#INF H
+P A cook who opens a recipe book of the fourteenth century soon runs into trouble. Take a good piece of meat, it says, and the usual spices, and cook it in the ordinary way until it is enough. No amounts are given, and no times. Yet the same book may spend half a page on how to gild a peacock for a royal feast. It would be a mistake to conclude that its author cared more for peacocks than for dinner. He explained the peacock because few of his readers had ever gilded one, and he was silent about dinner because ______
+Q Which choice most logically completes the text?
++ his readers already knew how to cook it.
+- he himself had seldom been asked to cook it. || Tác giả viết "the usual", "the ordinary way": ông biết rõ.
+- it was eaten by people who could not read. || Không nói ai ăn bữa tối; sách viết cho người nấu.
+- the amounts were kept secret by other cooks. || Không có dấu hiệu giấu nghề nào.
+E Giải thích điều ÍT người biết; im lặng trước điều ai cũng BIẾT RỒI.
+#INF X
+P Doctors were puzzled by a survey of people on a beach holiday. Those who used a strong sunscreen were burned no less often than those who used a weak one. In the laboratory, the strong cream blocks far more light, and nobody disputes the measurements. A second survey asked the same people how long they had stayed in the sun. Those with the weak cream had gone in after two hours, on average, and those with the strong cream after nearly five. The strong cream had done just what it promised, and the protection that it gave had been ______
+Q Which choice most logically completes the text?
++ spent on a longer stay in the sun.
+- weaker than laboratory tests had shown. || "nobody disputes the measurements": kem có tác dụng đúng như hứa.
+- wasted on people who seldom burn. || Họ bị cháy nắng không kém người khác.
+- greater than most of its users believed. || Ngược: họ tin nó tới mức ở lại gần năm tiếng.
+E Kem mạnh chặn nhiều nắng hơn, nhưng người dùng ở ngoài gần năm tiếng thay vì hai: phần được bảo vệ đã bị "TIÊU" vào việc ở lâu hơn.
+K Khi công cụ tốt mà kết quả không tốt hơn, hãy tìm xem HÀNH VI người dùng đã đổi thế nào.
+#BOU H
+P The Tale of Genji, a novel of more than a thousand pages that was written by a lady at the Japanese court about a thousand years ______ been called the first novel in the world.
++ ago, has often
+- ago has often || Phần chen "a novel of more than..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
+- ago; has often || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "has".
+- ago, it has often || "it" thành chủ ngữ thừa.
+E "The Tale of Genji, [a novel of...], has often been called": đủ hai dấu phẩy.
+#BOU X
+P The first night of Igor Stravinsky's ballet The Rite of Spring, in Paris in 1913, has become a ______ the audience laughed, then shouted, then fought, and the dancers could no longer hear the orchestra.
++ legend: according to most accounts,
+- legend, according to most accounts, || Chỉ có dấu phẩy giữa hai câu độc lập.
+- legend, according to most accounts || Hai câu độc lập cần dấu mạnh hơn dấu phẩy.
+- legend according to most accounts, || Không có dấu nào đủ mạnh để tách hai câu độc lập.
+E Câu đầu trọn ý; phần sau giải thích "legend" → dấu hai chấm, rồi cụm mở đầu + dấu phẩy.
+K Hỏi "according to most accounts" thuộc về vế nào: nó nói về việc khán giả đánh nhau, tức là vế sau.
+#BOU H
+P Before she began to sing in nightclubs, Nina Simone had hoped to become a concert ______ that she had begun to prepare for as a small child in North Carolina.
++ pianist, a career
+- pianist. A career || Phần sau là mảnh câu, không có động từ chính.
+- pianist; a career || Sau dấu chấm phẩy phải là một mệnh đề độc lập.
+- pianist a career || Cụm giải thích phải tách bằng dấu phẩy.
+E "a career that she had begun to prepare for" là cụm danh từ giải thích thêm: nối bằng dấu phẩy.
+#BOU X
+P George Balanchine was once asked what one of his ballets was about. "It is about twenty-eight minutes long," ______ which was both a joke and, to those who knew him, a fairly complete statement of his views.
++ he replied,
+- he replied; || Sau dấu chấm phẩy phải là mệnh đề độc lập, nhưng "which was..." là mệnh đề phụ.
+- he replied. || "which was both a joke..." đứng một mình thành mảnh câu.
+- he replied || Mệnh đề "which" không hạn định phải có dấu phẩy phía trước.
+E Mệnh đề quan hệ "which was..." bổ sung ý cho câu trả lời → dấu phẩy.
+K "which" ở đầu phần sau: không thể đứng thành câu riêng, nên loại dấu chấm và chấm phẩy.
+#FSS H
+P The number of people who can still weave this cloth in the traditional way, with threads that are dyed before they reach the loom, ______ to fewer than a dozen since the last workshop closed.
++ has fallen
+- have fallen || Chủ ngữ là "The number" (số ít), không phải "people" hay "threads".
+- are falling || "are" không đi với "The number".
+- were falling || "were" không đi với "The number", và "since" cần thì hoàn thành.
+E "The number of..." là số ít; "since the last workshop closed" → hiện tại hoàn thành: "has fallen".
+#FSS X
+P The book had been brought from Tibet by an uncle who traded in tea. Unable to read the language but fascinated by the shapes of its letters, ______
++ the young designer copied whole pages of the book by hand, as if they had been drawings.
+- whole pages of the book were copied by hand by the young designer, as if they had been drawings. || Trang sách không thể "unable to read".
+- the young designer's notebooks were filled with whole pages that had been copied from the book by hand. || Chủ ngữ là "notebooks", không phải nhà thiết kế.
+- it was by hand that the young designer copied whole pages of the book, as if they had been drawings. || "it" không phải người không đọc được ngôn ngữ.
+E Người "unable to read... but fascinated" phải là chủ ngữ ngay sau dấu phẩy: "the young designer".
+K Coi chừng sở hữu cách: "the designer's notebooks" là những cuốn sổ, không phải nhà thiết kế.
+#FSS H
+P The bell tower had been leaning for years, and nobody had worried about it. Had the engineers measured it even a month earlier, the square below ______ in time, and the morning market would have been held somewhere else.
++ would have been closed
+- will be closed || Điều kiện trái với quá khứ, không phải dự đoán tương lai.
+- had been closed || Thiếu "would" trong mệnh đề chính của câu điều kiện.
+- was closed || Thì quá khứ đơn không diễn đạt giả thiết trái sự thật.
+E "Had the engineers measured..." = "If the engineers had measured...": mệnh đề chính dùng "would have been" + quá khứ phân từ.
+#TRA H
+P It is often said that Alessandro Volta built the first battery in 1800 in order to produce electricity. He had a quarrel to settle. Luigi Galvani had made a dead frog's leg twitch and believed that the electricity came from the animal. Volta thought that it came from the two metals that had touched the leg. ______ he stacked disks of zinc and silver with wet cardboard between them and left out the frog. The current flowed all the same.
++ To prove his point,
+- To be sure, || "To be sure" mở một sự nhượng bộ; đây là hành động để thắng cuộc tranh luận.
+- To his surprise, || Ông cố ý xếp đĩa kim loại; không có gì bất ngờ.
+- To take one example, || Đây là chính thí nghiệm quyết định, không phải một ví dụ.
+E Cãi nhau về nguồn điện → ông bỏ con ếch ra ĐỂ CHỨNG MINH điện đến từ kim loại.
+#TRA X
+P A theater that fills every seat each night is usually envied. The manager of one such theater saw the matter otherwise. If nobody was ever turned away for want of a good seat, she reasoned, she could not know how many would have come; and if everybody who came was happy to pay, she could not know how much more they would have paid. ______ she raised the price of the best seats until a few of them stood empty.
++ Regarding a full house as a warning,
+- Discouraged by the empty seats, || Lúc ấy chưa có ghế trống; ghế trống là KẾT QUẢ của việc tăng giá.
+- Hoping to fill the remaining seats, || Mọi ghế đều đã đầy.
+- Content with what she had achieved, || Ngược: bà thấy rạp đầy là có vấn đề.
+E "saw the matter otherwise": người khác thèm muốn rạp đầy, bà coi đó là DẤU HIỆU giá còn quá thấp.
+K Cụm chuyển tiếp phải giải thích hành động ngay sau nó: vì sao lại tăng giá cho tới khi có ghế trống?
+#TRA H
+P Alexander von Humboldt climbed the volcano Chimborazo in 1802 and noted which plants grew at each height. Near the foot he found palms, higher up oaks, and near the snow only mosses and lichens. He had seen the same order before. ______ a traveler who walked from the tropics to the Arctic would pass through the same belts of plants, one after another. To climb a mountain, Humboldt saw, was in this respect to travel north.
++ On a far larger scale,
+- For this reason, || Người đi lên Bắc Cực không phải hậu quả của việc leo núi.
+- On the contrary, || Hai hành trình GIỐNG nhau, không trái nhau.
+- Until that time, || Các vành đai cây không phải chỉ có trước năm 1802.
+E Cùng một trật tự cây, nhưng ở QUY MÔ lớn hơn nhiều: từ nhiệt đới tới Bắc Cực.
+#SYN X
+N Dorothy Hodgkin used X-rays to find the shapes of large molecules.
+N She began to study insulin in 1934.
+N The methods of the time were too weak for a molecule of that size.
+N She and others spent decades improving the methods, and computers became available.
+N She announced the shape of insulin in 1969.
+N She had won the Nobel Prize in 1964 for her work on other molecules.
+Q The student wants to explain why Hodgkin's work on insulin took so long. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Hodgkin could not find the shape of insulin until methods that were too weak for so large a molecule had been improved over several decades.
+- Hodgkin, who began to study insulin in 1934, did not announce its shape until 1969, five years after she had won the Nobel Prize. || Cho biết mất BAO LÂU, không cho biết vì sao.
+- Hodgkin spent decades on insulin, but she won the Nobel Prize in 1964 for work that she had done on other molecules. || Gợi ý bà bận việc khác, nhưng ghi chú nói lý do là phương pháp.
+- Hodgkin used X-rays and, in later years, computers to find the shapes of large molecules, one of which was insulin. || Kể công cụ, không giải thích sự chậm trễ.
+E "why... so long": phương pháp quá YẾU cho phân tử lớn, phải mất hàng chục năm cải tiến.
+K Phân biệt "how long" với "why so long". Đáp án có nhiều mốc năm thường chỉ trả lời câu đầu.
+#SYN H
+N Cuttlefish and octopuses can both change color within a second.
+N Their skin contains tiny sacs of color that muscles pull open.
+N Chameleons change color by moving tiny crystals in their skin farther apart or closer together.
+N A chameleon's change may take several minutes.
+N Scientists who study all three animals have found that they use color partly to signal to one another.
+Q The student wants to emphasize a similarity between chameleons and octopuses. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Chameleons and octopuses, though they change color in different ways, both use color partly to signal to others of their kind.
+- Octopuses change color within a second, whereas a chameleon's change may take several minutes. || Nêu điểm KHÁC.
+- Octopuses open tiny sacs of color in their skin, and chameleons move tiny crystals in theirs. || Nêu hai cơ chế khác nhau, không nhấn điểm giống.
+- Cuttlefish and octopuses can both change color within a second, thanks to sacs that muscles pull open. || Giống nhau nhưng sai cặp: cuttlefish, không phải chameleons.
+E Điểm giống giữa ĐÚNG hai con: cùng dùng màu để báo hiệu cho nhau.

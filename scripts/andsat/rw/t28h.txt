@@ -1,0 +1,243 @@
+#WIC X
+P When the archive of the old newspaper was put online, it was predicted that historians would at last be able to read the whole of it. What happened was more curious. They searched it. A scholar who would once have turned the pages for 1891 in order to find one article, and who would have met on the way a flood, a scandal, and the price of eggs, could now go straight to what she was looking for. Footnotes to the newspaper have tripled. But they point, year after year, to fewer and fewer pages. It would be unfair to say that the archive has made scholars lazy. It has made them ______, and a person who finds only what she has looked for may be the last to hear that she was looking for the wrong thing.
++ efficient
+- indifferent || Họ vẫn tìm và trích dẫn nhiều gấp ba.
+- inquisitive || Tò mò thì phải xem cả những thứ không định tìm; ở đây ngược lại.
+- dishonest || Đoạn không trách ai gian dối.
+E "go straight to what she was looking for": nhanh gọn, HIỆU QUẢ; và cái giá của hiệu quả là không gặp điều bất ngờ.
+K Chỗ trống là một từ KHEN dùng để nói một điều đáng lo. "unfair to say lazy" báo rằng từ cần tìm không phải lời chê.
+#WIC H
+P When a country changes its spelling, the arguments are always the same. The reformers show that children would learn to read a year sooner. Their opponents seldom dispute the figure. They say that the old spellings are beautiful, or that they carry the history of the language, and reformers, who have been to a great many meetings, reply wearily that nobody has ever been able to read the history of a word from its spelling without having studied it first. Both sides are missing something. People who have spent years learning a difficult thing are being told that they need not have, and it is not surprising that they should be ______ to hear it.
++ reluctant
+- relieved || Nghe rằng công sức mình bỏ ra là thừa thì khó mà nhẹ nhõm; và họ đang PHẢN ĐỐI cải cách.
+- unable || Họ nghe được và hiểu; vấn đề là không muốn.
+- impatient || "impatient to hear it" nghĩa là nóng lòng muốn nghe, trái ý.
+E Bị bảo rằng bao năm học là không cần thiết thì không ai MUỐN nghe: reluctant.
+K "it is not surprising that" mở ra phản ứng tự nhiên với tin buồn. Coi chừng "impatient to" = nóng lòng muốn, không phải bực mình.
+#WIC X
+P Economists who study gifts have pointed out that they are wasteful. An aunt spends forty dollars on a sweater for which her nephew would have paid ten, and thirty dollars, they say, have vanished. The arithmetic is sound. But it assumes that the forty dollars were spent on a sweater. If what the aunt was buying was an afternoon of thinking about her nephew, and if what he received was the knowledge that she had spent one, then the sweater is only a kind of receipt, and to complain that it is worth less than was paid is to mistake the ______ for the purchase.
++ token
+- price || Các nhà kinh tế không lẫn giá với món hàng; họ lẫn cái áo với thứ được mua.
+- motive || Cái áo không phải động cơ; động cơ là nghĩ tới người cháu.
+- debt || Không ai nợ ai trong ví dụ này.
+E Cái áo như tờ biên lai, là VẬT TƯỢNG TRƯNG cho buổi chiều nghĩ về cháu: token, không phải thứ thật sự được mua.
+K Hình ảnh "receipt" định nghĩa sẵn từ cần tìm: vật nhỏ đại diện cho thứ lớn hơn. Lắp lại: "mistake the (sweater) for the purchase".
+#WIC H
+P Surveys of what people do with their time have a familiar weakness, which is that people do not know. Asked how long they worked last week, they give a number; asked to keep a diary, they turn out to have worked five or six hours less. It would be tempting to call the first number a boast. But the error is about the same for those who like their jobs and those who hate them, and it is larger for people whose hours change from week to week. It looks, in short, less like vanity than like ______: they are not claiming to have worked those hours but working out how many they must have.
++ estimation
+- modesty || Khiêm tốn thì con số phải thấp đi, ở đây nó cao hơn.
+- resentment || Người thích việc và người ghét việc sai như nhau.
+- deception || "It would be tempting to call the first number a boast. But...": tác giả bác ý họ cố tình nói quá.
+E Phần sau dấu hai chấm: "working out how many they must have": họ đang ƯỚC LƯỢNG, estimation.
+K Dấu hai chấm sau chỗ trống gần như luôn là định nghĩa. Che đáp án, đọc vế sau, tự đặt từ của mình trước.
+#WIC X
+P A country that builds a wall against the sea has made a promise to people who are not yet born. The wall will need repair in forty years, and again in eighty, and it will be repaired by those who had no say in whether it should exist. They cannot even decline, for by then there will be a city behind it. Politicians like to describe such walls as gifts to the future. The word is not altogether wrong, but it hides the terms. A gift that must be paid for by the one who receives it, that cannot be returned, and that grows more costly the longer it is kept, is not easily ______ from a debt.
++ distinguished
+- inherited || "inherited from a debt" không có nghĩa.
+- protected || Bức tường che thành phố; câu này so món quà với món nợ.
+- subtracted || Không có phép tính nào ở đây.
+E Món quà có đủ đặc điểm của món nợ thì khó PHÂN BIỆT với nợ: distinguished.
+K Liệt kê ba đặc điểm: phải trả tiền, không trả lại được, càng lâu càng tốn. Đó là định nghĩa của nợ.
+#TSP H
+P The following text is Robert Frost's 1923 poem "Nothing Gold Can Stay." Nature's first green is gold, / Her hardest hue to hold. / Her early leaf's a flower; / But only so an hour. / Then leaf subsides to leaf. / So Eden sank to grief, / So dawn goes down to day. / Nothing gold can stay.
+Q Which choice best describes the overall structure of the text?
++ It observes a brief change in a plant and then finds the same pattern in other things.
+- It observes a brief change in a plant and then explains what causes it. || Không câu nào giải thích nguyên nhân.
+- It describes a series of losses and then suggests how each of them could be avoided. || "Nothing gold can stay": không thứ nào tránh được.
+- It describes a place that has been lost and then compares it with the season of spring. || Bài mở đầu bằng cây lá; vườn Eden tới sau.
+E Lá non → rồi "So Eden...", "So dawn...": cùng một quy luật ở những thứ khác, tới kết luận chung.
+K Hai chữ "So" (= cũng như thế) là bản lề của bài. Trước "So" là một ví dụ nhỏ, sau "So" là mở rộng.
+#TSP X
+P Before the elevator, the best rooms in a hotel were on the second floor, and the poorest guests were sent up to the seventh. The elevator turned the building upside down. Within thirty years, the top floor had the thickest carpets and the highest prices, and it had acquired a view. **The view, of course, had been there all along.** Servants had looked at it every evening for a century. But a thing that is seen only by people who are tired, and who are not asked about it, does not appear in the advertisements.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It corrects an impression that the previous sentence playfully gives, in order to raise the matter of whose experience is noticed.
+- It corrects a mistake in the previous sentence, in order to show that the elevator had less effect on hotels than is supposed. || Thang máy vẫn "turned the building upside down"; tác giả không giảm nhẹ điều đó.
+- It explains why the guests who could pay the most began to ask for rooms on the highest floors of hotels. || Họ lên cao được nhờ thang máy; câu này nói cảnh đẹp ĐÃ CÓ từ trước.
+- It adds a detail about the hotels of the past, in order to suggest that their servants were treated better than guests. || Người hầu mệt và không ai hỏi ý; họ không được ưu ái.
+E "it had acquired a view" nói đùa như thể cảnh mới có; câu in đậm chỉnh lại, rồi dẫn tới chuyện người hầu nhìn thấy mà không ai kể.
+K Câu trước nói quá một cách cố ý. Hỏi: câu in đậm chuẩn bị cho ý nào ở SAU? Hai câu cuối nói về ai được để ý, ai không.
+#CTC X
+P1 In 1960, the biologist Ansel Roe trained crows to choose the larger of two groups of dots. They still chose correctly when the dots were changed to squares, or were spread farther apart. A crow, he concluded, has the idea of number.
+P2 Nobody doubts that Roe's crows did what he says they did. But consider that when one group has more dots, it usually has more black ink as well. A bird that knew nothing of number, and simply preferred the darker card, would have passed nearly all of his tests. In the few trials in which the smaller group had been printed in larger dots, the crows did no better than chance. Roe reports this himself, and calls it puzzling.
+Q Based on the texts, what would the author of Text 2 most likely say about the trials that Roe called "puzzling"?
++ They are to be expected if the crows had been comparing the amount of ink on the cards.
+- They show that the crows had grown tired of choosing between two groups of dots. || Text 2 không nhắc tới sự mệt mỏi.
+- They show that Roe did not report the results of his experiment with complete honesty. || "Roe reports this himself" và "Nobody doubts...": Text 2 công nhận ông trung thực.
+- They are too few in number to tell us anything about how the crows had been choosing. || Text 2 dùng chính các lượt này làm bằng chứng mạnh nhất.
+E Ít chấm nhưng chấm to thì lượng mực gần bằng hoặc đảo ngược: con chim chọn theo mực sẽ lúng túng, đúng như kết quả.
+K Áp giả thuyết của Text 2 (chọn thẻ sẫm hơn) vào đúng các lượt ấy và tự dự đoán kết quả. Khớp nghĩa là hết "puzzling".
+#CID X
+P The following text is from Charlotte Brontë's 1853 novel Villette. The narrator, Lucy Snowe, is describing a child who is staying in the same house. I, Lucy Snowe, plead guiltless of that curse, an overheated and discursive imagination; but whenever, opening a room-door, I found her seated in a corner alone, … that room seemed to me not inhabited, but haunted.
+Q Based on the text, what is true of the narrator?
++ She considers it significant that the child makes a strange impression even on someone as sensible as herself.
+- She considers that the child has an imagination that is too active for someone of her age. || "imagination" là nói về CHÍNH người kể (và cô phủ nhận mình có).
+- She fears that other people in the house will accuse her of having frightened the child. || "plead guiltless" là cách nói đùa: không mắc tật tưởng tượng, không phải bị buộc tội.
+- She has come to believe that the house was haunted before the child arrived to stay in it. || Căn phòng "seemed" có ma vì đứa trẻ ngồi đó, không phải từ trước.
+E Cô nói trước rằng mình không hay tưởng tượng, "but" vẫn thấy căn phòng như có ma: ấn tượng ấy càng đáng kể.
+K Cấu trúc "I am not the kind of person who..., but...": câu rào trước làm tăng sức nặng cho điều nói sau.
+#CID X
+P A chess program was once asked to explain its moves. The programmers had taught it to give reasons in ordinary sentences, and the reasons were excellent. It moved a knight, it said, in order to control the center. Strong players who read these explanations agreed with nearly all of them. Then one of the programmers made the program choose its moves at random and left the part that gave the reasons as it was. The moves were now terrible. The reasons were as good as ever. "I moved the king," it said, "to bring it closer to the action." The programmer has shown these pages to many audiences, and she says that there is always a silence at the same point, when people have stopped laughing at the machine and have begun to think of their own explanations.
+Q Which choice best states the main idea of the text?
++ A convincing reason for an action is not proof that the action was taken for that reason.
+- A machine that can choose good moves in a game will usually be able to explain them well. || Khi nước đi TỆ, lời giải thích vẫn hay: hai việc không gắn với nhau.
+- People are less able than machines are to give good reasons for the things that they do. || Sự im lặng là vì họ thấy mình GIỐNG cái máy, không phải kém hơn.
+- Strong players of a game are easily misled by explanations that have been written by a machine. || Lúc đầu họ đồng ý vì nước đi và lý do đều ổn; đoạn không chê họ.
+E Đi ngẫu nhiên mà vẫn có lý do hay: lý do được nghĩ ra SAU, không phải nguyên nhân. Và người nghe chợt nghĩ tới chính mình.
+K Câu cuối nối cái máy với con người. Ý chính phải đủ rộng để đúng với cả hai, nên không nhắc riêng máy hay cờ.
+#COT X
+P People who sleep with a clock beside the bed report worse insomnia than those who do not. Sleep researcher Paola Greco does not think that this is because poor sleepers buy more clocks. She claims that seeing the time in the night makes people work out how little sleep they have left, and that it is this calculation that keeps them awake.
+Q Which finding, if true, would most directly support Greco's claim about the calculation?
++ Poor sleepers who were given clocks that showed the wrong time, and who knew that it was wrong, fell asleep again sooner than those who were given correct clocks.
+- Poor sleepers whose clocks were taken away for a month reported that they slept better than they had with a clock beside the bed. || Cho thấy đồng hồ có hại, nhưng có thể do ánh sáng hay tiếng tích tắc, không riêng vì PHÉP TÍNH.
+- Poor sleepers said that they looked at the clock more often during the night than people who slept well did. || Có thể vì họ thức nhiều hơn; không cho biết cái gì làm họ thức.
+- Poor sleepers were no more likely than other people were to have bought the clock that stood beside the bed. || Chỉ loại bỏ lời giải thích kia, không ủng hộ riêng phép tính.
+E Đồng hồ vẫn ở đó, vẫn sáng, vẫn được nhìn; chỉ khác là không TÍNH được gì từ nó. Ngủ lại nhanh hơn thì phép tính là thủ phạm.
+K Câu hỏi nhắm riêng vào "the calculation". Tìm thí nghiệm giữ nguyên mọi thứ về đồng hồ, chỉ lấy đi khả năng tính.
+#COT X
+P "If We Must Die" is a 1919 poem by Claude McKay, addressed to people who are facing a much stronger enemy. A student claims that the speaker believes that the way in which they die may change how the enemy regards them.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "then even the monsters we defy / Shall be constrained to honor us though dead!"
+- "If we must die—let it not be like hogs / Hunted and penned in an inglorious spot" || Nói về CÁCH chết, không nói kẻ thù sẽ nhìn họ ra sao.
+- "Like men we'll face the murderous, cowardly pack, / Pressed to the wall, dying, but fighting back!" || Tả họ chống trả; kẻ thù bị gọi là hèn, chưa đổi cách nhìn.
+- "Though far outnumbered, let us show us brave, / And for their thousand blows deal one deathblow!" || Kêu gọi can đảm, không nói về phản ứng của kẻ thù.
+E "even the monsters... Shall be constrained to honor us": kẻ thù buộc phải kính trọng họ.
+K Cả bốn câu đều nói chết cho đáng. Chỉ một câu có KẺ THÙ làm chủ ngữ của sự thay đổi.
+#COQ X
+T Average Price of a Used Car (in Dollars) and Days Until Sold, by What the Advertisement Said
+R Advertisement|Price asked|Price paid|Days until sold
+R No fault mentioned|6,000|5,100|31
+R One small fault mentioned|6,000|5,600|19
+R One serious fault mentioned|6,000|4,300|44
+P Sellers of used cars are often advised to say nothing about a car's faults until they are asked. Researchers placed advertisements for similar cars at the same price. Some mentioned no fault, some a small one, such as a scratch on the door, and some a serious one. An economist who reviewed the study argued that a buyer who is told nothing does not suppose that there is nothing to tell. He supposes the worst that he thinks likely, and bargains accordingly, though he does not suppose the worst that is possible. The figures are consistent with both parts of this view: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ buyers who had been told of no fault paid less, at $5,100, than those who had been told of a small one, at $5,600, but more than those who had been told of a serious one, at $4,300.
+- cars for which a small fault was mentioned were sold after 19 days, sooner than cars for which no fault was mentioned, at 31 days, or a serious one, at 44. || Có đủ ba nhóm nhưng nói về số NGÀY; lập luận nói về việc mặc cả giá.
+- buyers who had been told of a small fault paid $5,600, only $400 less than was asked, while those who had been told of a serious one paid $4,300, or $1,700 less. || Thiếu nhóm quan trọng nhất: người không được cho biết gì.
+- buyers who had been told of no fault paid $5,100, or $900 less than was asked, which suggests that they supposed that something was wrong with the car. || Chỉ có một nhóm: chưa cho thấy họ nghĩ tới mức nào, tệ hơn lỗi nhỏ nhưng nhẹ hơn lỗi nặng.
+E Phần 1: im lặng bị nghi tệ hơn lỗi nhỏ (5.100 < 5.600). Phần 2: nhưng chưa tới mức tệ nhất (5.100 > 4.300).
+K "both parts" = đặt nhóm "không nói gì" vào GIỮA hai nhóm kia. Cần đủ ba con số cột Price paid.
+#INF X
+P The people of a certain valley have long told a story about a giant who threw stones into the lake. Geologists visiting the valley paid no attention to it until one of them noticed that the story names the places where the stones fell, and that at each of them there is a line of boulders under the water. The boulders came down in a landslide. By dating the wood that was buried under them, she found that the landslide took place about four thousand years ago. It has been suggested that the story was simply made up, much later, by people who had seen the boulders and wondered about them. But the level of the lake has been rising since the landslide, and the boulders have been too deep to be seen for at least three thousand years. It seems probable, then, that ______
+Q Which choice most logically completes the text?
++ the story was first told by people who had seen either the landslide itself or the boulders while they could still be seen.
+- the story was first told by people who had learned from geologists that there were boulders at the bottom of the lake. || Các nhà địa chất tới SAU, và câu chuyện đã có từ lâu.
+- the landslide took place much later than the wood that was found under the boulders would lead one to believe. || Không có gì khiến ta nghi kết quả xác định niên đại.
+- the people of the valley moved away when the lake began to rise and came back when it had stopped. || Hồ vẫn đang dâng, và không có chi tiết nào về việc dời đi.
+E Ba nghìn năm nay không ai thấy được đá, mà câu chuyện biết đúng chỗ: nó phải có từ trước đó, do người từng thấy.
+K Đừng kết luận quá: không bắt buộc người kể đã thấy chính trận lở, có thể chỉ thấy đá khi nước còn cạn. Đáp án đúng giữ cả hai khả năng.
+#INF X
+P A teacher gives the same test at the beginning and at the end of a course. The students who did worst on the first test nearly always improve the most, and those who did best improve the least, or even fall back a little. For years, he took this to mean that his course was good for weak students and wasted on strong ones. Then, one autumn, he was ill, and the course was never taught. He gave both tests anyway. The weakest improved a good deal, and the strongest fell back a little. A colleague explained that anybody's score is made up partly of what he knows and partly of luck, and that those at the very bottom of a list have, as a rule, had more than their share of bad luck, which is not likely to be repeated. The teacher ought to conclude that the pattern that he had noticed for years ______
+Q Which choice most logically completes the text?
++ would have appeared whether or not his course had any effect on his students.
+- shows that his course had no effect on either his weak students or his strong ones. || Quá mạnh: hoa văn ấy không CHỨNG MINH gì về khóa học, kể cả việc nó vô ích.
+- appeared because his weak students had worked harder than his strong ones between the tests. || Lời giải thích của đồng nghiệp là may rủi, không phải chăm chỉ.
+- would not have appeared if he had given two different tests and not the same one twice. || May rủi có mặt trong mọi bài kiểm tra, dù đề khác nhau.
+E Năm không dạy vẫn có đúng hoa văn ấy: nó đến từ may rủi, nên không cho biết gì về khóa học, tốt hay xấu.
+K Phân biệt "bằng chứng này không nói lên điều gì" với "khóa học vô ích". Đề SAT rất hay gài câu trả lời đi quá một bước.
+#BOU X
+P The gardener's rule, which she had learned from her mother and which her mother, so far as anybody ______ made up, was never to plant anything on a day when you were in a hurry.
++ knew, had
+- knew had || Phần chèn "so far as anybody knew" mở bằng phẩy sau "mother" thì phải đóng bằng phẩy.
+- knew; had || Chấm phẩy tách chủ ngữ "her mother" khỏi động từ "had made up".
+- knew, she had || Thêm chủ ngữ "she" khi "her mother" đã là chủ ngữ của "had made up".
+E "so far as anybody knew" chen giữa hai dấu phẩy: "which her mother, ..., had made up".
+K Có ba tầng: câu chính (The rule was...), hai mệnh đề "which", và phần chèn nhỏ. Bóc từ trong ra ngoài.
+#BOU X
+P What the two reports disagree about is not whether the bridge was safe, which nobody now believes, or who had ______ who had known, and for how long, that it was not.
++ designed it, but
+- designed it; but || Phần sau "but" không phải mệnh đề độc lập mà là vế thứ hai của "not... but...".
+- designed it. But || Cắt đôi cặp "not... but...", phần sau thành mảnh câu.
+- designed it but, || Dấu phẩy phải đứng trước "but", không phải sau nó.
+E Cặp "not (whether...) or (who...), but (who had known...)": một câu, phẩy trước "but".
+K "is not A or B, but C". Tìm chữ "not" trước để biết "but" đang nối một cặp, không phải mở câu mới.
+#BOU H
+P The violinist had one rule for her students, and it was not about the ______ never practice a mistake, she told them, for it will be the only thing that you remember.
++ violin:
+- violin, || Nối hai câu độc lập chỉ bằng phẩy: comma splice.
+- violin || Thiếu dấu câu giữa hai phần.
+- violin, to || "to never practice a mistake, she told them, for it will..." không nối được thành câu.
+E Vế trước báo có một quy tắc; vế sau nêu quy tắc ấy: dấu hai chấm.
+K Lời dặn bắt đầu bằng "never practice" là câu mệnh lệnh, tức là mệnh đề độc lập dù không thấy chủ ngữ.
+#BOU H
+P The harbor has silted up, the railroad has gone, and the factory that once employed half the town is a museum of itself; the people, ______ have stayed, and there are more of them every year.
++ however,
+- however || Phần chèn mở bằng phẩy trước "however" thì phải đóng bằng phẩy sau nó.
+- however; || Chấm phẩy tách chủ ngữ "the people" khỏi "have stayed".
+- however, they || Thêm chủ ngữ "they" khi đã có "the people".
+E "the people, however, have stayed": "however" chen giữa chủ ngữ và động từ, hai bên đều có phẩy.
+K Nhìn dấu phẩy có sẵn trước chỗ trống: nó cần một dấu phẩy thứ hai làm cặp.
+#FSS X
+P It was the kind of town in which a stranger's name, his business, and the time of the train that he hoped to catch ______ to everybody before he had finished his breakfast.
++ were known
+- was known || Chủ ngữ ghép ba phần (name, business, and time): số nhiều.
+- knowing || Không phải động từ chia thì.
+- being known || Không phải động từ chia thì.
+E "a stranger's name, his business, and the time ... were known": ba thứ nối bằng "and".
+K Danh từ sát chỗ trống là "train", và "that he hoped to catch" xen giữa. Tìm lại đủ ba mục của danh sách.
+#FSS X
+P Far from settling the question of who had painted the ceiling, ______ to a second painter, and then to a third, and by the end of the year there were scholars who doubted that it was a ceiling.
++ the discovery of the signature pointed
+- there was a signature, which pointed || Sau dấu phẩy là "there was", không có danh từ nào cho cụm mở đầu bổ nghĩa.
+- the discovery of the signature, which pointed || Mệnh đề "which" nuốt mất động từ: "the discovery" không còn động từ chính.
+- it was the signature that pointed || "it" giả, cụm mở đầu không có danh từ để bổ nghĩa.
+E Thứ "far from settling the question" là "the discovery": nó phải là chủ ngữ ngay sau dấu phẩy.
+K Thử hỏi: cái gì đã được mong là sẽ giải quyết câu hỏi? Việc phát hiện ra chữ ký.
+#FSS H
+P The committee recommended that every ship on the route ______ two radios, one of which should never be turned off.
++ carry
+- carries || Sau "recommended that" dùng động từ nguyên mẫu (subjunctive), không chia.
+- carried || Không dùng quá khứ sau "recommended that".
+- is carrying || Không dùng hiện tại tiếp diễn sau "recommended that".
+E "recommend/demand/insist that + chủ ngữ + động từ nguyên mẫu": every ship carry.
+K Gặp recommend, suggest, demand, require + that: nghĩ ngay tới nguyên mẫu, dù chủ ngữ số ít.
+#TRA X
+P Ida B. Wells is remembered as a journalist who was willing to say what others would not. The courage was real, but it is not what made her reports hard to answer. She collected cases, with dates and names, and she took many of them from newspapers whose sympathies were on the other side. ______ those who wished to call her a liar had first to call themselves one.
++ Thus
+- Still, || Câu cuối là hệ quả của cách làm việc của bà, không trái với nó.
+- Meanwhile, || Không có hai việc song song về thời gian.
+- Similarly, || Không so sánh hai trường hợp giống nhau.
+E Bà lấy số liệu từ chính báo của phe kia → muốn chê bà nói dối thì phải nhận báo mình nói dối: Thus.
+K Dịch câu cuối cho thật rõ rồi hỏi "vì sao vậy?". Câu trả lời nằm ngay câu trước, nên đây là quan hệ kết quả.
+#TRA X
+P The philosopher maintained that we never step into the same river twice, because the water is always new. One might reply that the river was never the water. It is the bed, the banks, the name, and the habit of going down to it on Sundays, and all of these were there last week. ______ the bed shifts, and names are forgotten, and people move away. The philosopher was right, perhaps, but he was in too much of a hurry.
++ Of course,
+- Therefore, || Việc lòng sông đổi không suy ra từ câu trước; nó nhượng bộ cho triết gia.
+- In other words, || Câu này trái với câu trước chứ không diễn lại nó.
+- For example, || Câu này không minh họa rằng chúng "were there last week".
+E Tác giả phản bác, rồi THỪA NHẬN rằng ngay cả lòng sông và cái tên cũng đổi: Of course.
+K Câu cuối: "right, perhaps, but in too much of a hurry": mọi thứ có đổi, chỉ là chậm. Vậy câu có chỗ trống là một sự nhượng bộ.
+#TRA H
+P Most visitors to the cave believe that the paintings are of the animals that its people hunted. The bones on the floor tell another story. They are nearly all reindeer, and there is one reindeer on the walls. There are, ______ more than a hundred horses, an animal whose bones have not been found there at all.
++ on the other hand,
+- as a result, || Ngựa nhiều không phải do tuần lộc ít.
+- for that reason, || Không nêu nguyên nhân nào.
+- in short, || Đây là chi tiết mới, không phải tóm tắt.
+E Tuần lộc: nhiều xương, một hình vẽ. Ngựa: không xương, hơn trăm hình: đặt cạnh nhau để đối lập, on the other hand.
+K Lập bảng hai hàng (reindeer/horse), hai cột (bones/walls). Hai hàng ngược nhau hoàn toàn.
+#SYN X
+N Icicles that form outdoors usually have ripples about one centimeter apart.
+N Some physicists explained the ripples by the way in which thin sheets of water flow.
+N In a laboratory, icicles that were made from distilled water, which is pure, were smooth.
+N Icicles that were made from tap water had ripples.
+N When a very small amount of salt was added to distilled water, the icicles had ripples.
+Q The student wants to argue that the flow of water alone does not account for the ripples. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Water flowed down all of the icicles in the laboratory, but those made from distilled water had ripples only when a little salt had been added.
+- Icicles that form outdoors usually have ripples about one centimeter apart, which some physicists explained by the way in which thin sheets of water flow. || Nêu chính lời giải thích mà học sinh muốn bác.
+- In a laboratory, icicles that were made from tap water had ripples, as icicles that form outdoors usually do. || Chỉ cho thấy phòng thí nghiệm giống ngoài trời, không tách được nguyên nhân.
+- Physicists have made icicles from distilled water, from tap water, and from distilled water to which a very small amount of salt had been added. || Kể các loại đã làm, không nêu kết quả.
+E Nước nào cũng chảy; chỉ khi có tạp chất mới có gợn: dòng chảy một mình không đủ.
+K Muốn nói "X alone does not account for Y", cần một trường hợp CÓ X mà KHÔNG có Y: nước cất chảy mà băng vẫn nhẵn.
+#SYN X
+N A historian compared two lists of the people who lived on one street in 1851.
+N The first list was made by the government for the census.
+N The second was made by a priest who visited every house.
+N The census lists 212 people, and the priest lists 260.
+N Most of the 48 people who are missing from the census were lodgers who rented a bed by the week.
+N The census asked the owner of each house who lived there.
+Q The student wants to suggest a reason why some people were left out of the census. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The census relied on the owners of the houses to say who lived there, and most of those whom it left out were lodgers who rented a bed by the week.
+- The census lists 212 people on the street, while a priest who visited every house in the same year lists 260, a difference of 48 people. || Nêu có người bị sót, không nêu LÝ DO.
+- Most of the 48 people who appear on the priest's list but not in the census were lodgers who rented a bed by the week. || Nói AI bị sót, chưa nói vì sao họ bị sót.
+- The priest, who visited every house on the street, made a longer list than the government, which made its list for the census. || So hai danh sách, không cho biết cách điều tra dân số hỏi thông tin.
+E Lý do: chỉ hỏi chủ nhà, mà chủ nhà dễ bỏ qua người thuê giường theo tuần. Cần nối CÁCH HỎI với AI BỊ SÓT.
+K "suggest a reason" cần cơ chế, không chỉ sự kiện. Ghép ghi chú cuối với ghi chú về lodgers.

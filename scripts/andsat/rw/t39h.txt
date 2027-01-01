@@ -1,0 +1,228 @@
+#WIC H
+P James Hutton's Theory of the Earth, published in the eighteenth century, argued that the planet was immensely old and that rain, rivers, and heat had shaped it slowly. It is among the most important books in the history of geology, and almost nobody has finished it. The sentences wind on for half a page, and many of the quotations are in French. His friend John Playfair then wrote a short, clear account of the same ideas, and it is from Playfair that most readers learned them. The theory triumphed, one might say, ______ the book.
++ in spite of
+- on behalf of || Lý thuyết không "thay mặt" cho cuốn sách.
+- by means of || Ngược: độc giả hiểu lý thuyết nhờ Playfair, không nhờ sách của Hutton.
+- in search of || Không có nghĩa trong ngữ cảnh.
+E Sách gần như không ai đọc nổi, mà lý thuyết vẫn thắng: BẤT CHẤP cuốn sách.
+#WIC X
+P "We are sorry that some passengers felt inconvenienced," the airline wrote, after one of its planes had stood on the runway for nine hours with the doors shut. The sentence is worth a moment's study. Somebody is sorry, and somebody was inconvenienced, but the inconvenience is a thing that was felt rather than a thing that was done, and it was felt only by some. By the end, nothing has been admitted. The sentence has the form of an apology and the ______ of a denial.
++ substance
+- courtesy || Sự lịch sự thuộc về vẻ ngoài xin lỗi, không phải phần phủ nhận.
+- length || Độ dài không liên quan.
+- timing || Không bàn lúc nào câu ấy được viết.
+E "form" ↔ "substance": vẻ ngoài là xin lỗi, NỘI DUNG THẬT là chối.
+K Cặp đối "the form of A and the ___ of B": cần từ trái với "hình thức", tức là thực chất.
+#WIC H
+P A peat bog keeps what falls into it, and for this it is treasured by archaeologists. Bodies two thousand years old have been lifted out with their hair, their skin, and even the stubble on their chins. But the acid that turns skin to leather eats bone away, and some of these bodies have no skeleton at all. A cemetery in dry, chalky ground offers the reverse, perfect bones and nothing else. Each kind of ground, in short, preserves the past, and each is highly ______.
++ selective
+- fertile || Không nói đất nào trồng trọt tốt.
+- reliable || Cả hai loại đất đều làm mất một phần, nên không thể nói là đáng tin.
+- accessible || Không bàn việc tới nơi dễ hay khó.
+E Chỗ giữ da mà mất xương, chỗ giữ xương mà mất da: mỗi loại đất GIỮ CÓ CHỌN LỌC.
+#WIC X
+P People who are asked whether they gave money to charity last year say yes far more often than the charities' own records can account for. It is usual to throw such surveys away. That seems a waste. Nobody claims falsely to have done something that is thought shameful, or even something that is thought dull. As a measure of giving, the survey is useless. As a measure of how widely giving is ______, it could hardly be better.
++ admired
+- practiced || Chính là điều khảo sát KHÔNG đo được: "useless as a measure of giving".
+- misunderstood || Người ta hiểu rõ nên mới nhận vơ; không có dấu hiệu hiểu lầm.
+- advertised || Không nói tới quảng cáo.
+E Người ta chỉ nhận vơ điều được coi là ĐẸP: nói dối cho biết việc cho tiền được NGƯỠNG MỘ.
+K Hỏi: lời nói dối tiết lộ điều gì? "Nobody claims falsely to have done something... shameful": nó tiết lộ giá trị mà mọi người coi trọng.
+#WIC H
+P In a famous painting long thought to be by Pieter Bruegel, a farmer plows his field, a shepherd looks at the sky, and a ship sets out with the wind behind it. Only after some time does one notice, near the bottom corner, two small legs vanishing into the sea. They belong to Icarus, who flew too close to the sun. His fall is the event named in the title, and everything in the picture conspires to make it appear ______.
++ incidental
+- inevitable || Không có gì cho thấy cú ngã là điều tất yếu.
+- heroic || Ngược: hai cái chân nhỏ ở góc tranh không có gì anh hùng.
+- recent || Không bàn sự việc xảy ra khi nào.
+E Tên tranh nói về cú ngã, mà trong tranh nó nhỏ xíu, không ai để ý: như chuyện PHỤ, tình cờ.
+#TSP X
+P The following text is from Ralph Waldo Emerson's 1841 poem "The Snow-Storm." Announced by all the trumpets of the sky, / Arrives the snow, and, driving o'er the fields, / Seems nowhere to alight: the whited air / Hides hills and woods, the river, and the heaven, / And veils the farm-house at the garden's end. / The sled and traveller stopped, the courier's feet / Delayed, all friends shut out, the housemates sit / Around the radiant fireplace, enclosed / In a tumultuous privacy of storm.
+Q Which choice best describes the overall structure of the text?
++ It follows the storm from the wide landscape that it covers to the small group of people whom it shuts in.
+- It follows the storm from its noisy beginning to the silence that the people notice when it has ended. || Bão chưa hết: "tumultuous", và họ vẫn đang bị nhốt trong nhà.
+- It contrasts the beauty of the storm with the harm that it does to the people who live on the farm. || Không có thiệt hại; người trong nhà ngồi quanh lò sưởi sáng rực.
+- It contrasts a traveler who enjoys the storm with a family that would prefer to be outdoors. || Người đi đường phải dừng lại; không nói ai thích hay muốn gì.
+E Bầu trời, cánh đồng, đồi, rừng → nhà → những người quanh lò sưởi, "enclosed": từ RỘNG tới HẸP.
+K Ghi lại từng danh từ chỉ nơi chốn theo thứ tự: sky, fields, hills, farm-house, fireplace. Cấu trúc hiện ra ngay.
+#TSP H
+P The story goes that clocks are moved forward in spring to please farmers, who wanted more daylight for their work. **In the United States, farmers fought the change harder than anybody.** Cows do not read clocks, and neither does the dew, which must dry before hay can be cut. With the clocks moved, the hired men went home at the same hour by the clock, and an hour of useful work went with them. It was the owners of shops and sports grounds who profited from the long evenings.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It contradicts a popular explanation, and the sentences after it show why that explanation is unlikely.
+- It supports a popular explanation by describing how strongly one group felt about the change. || Nông dân phản đối, tức là trái với lời giải thích quen thuộc.
+- It introduces a new explanation that the sentences after it reject in favor of the popular one. || Các câu sau ủng hộ câu in đậm, không bác nó.
+- It admits that a popular explanation is true in one country, although it is false in others. || Ngay ở Mỹ lời giải thích ấy đã sai; không so các nước.
+E "The story goes..." → câu in đậm bác lại → bò, sương, người làm thuê: LÝ DO nông dân chống.
+#CTC X
+P1 Two years ago, Saint Brigid's Hospital asked its nurses to report every mistake that they saw, however small. In the year that followed, the number of reported mistakes tripled. The managers speak of progress. Patients may be forgiven for drawing another conclusion, which is that the hospital is three times as dangerous as it was.
+P2 Inspectors recently spent a month in two kinds of hospitals, those that report many mistakes and those that report few. They watched, and they counted for themselves. The two kinds made mistakes equally often. What differed was whether a nurse who had seen one felt free to say so. I would think twice before choosing a hospital that had nothing to report.
+Q Based on the texts, how would the author of Text 2 most likely characterize the conclusion that Text 1 attributes to patients?
++ As mistaken, because a rise in reports may show only that more of the mistakes are being mentioned
+- As mistaken, because a hospital that asks for reports soon makes fewer mistakes than others do || Thanh tra thấy hai loại mắc lỗi NGANG nhau, không ít hơn.
+- As reasonable, because hospitals that report many mistakes were found to make more of them || Ngược: "equally often".
+- As reasonable, because nurses who are busy writing reports have less time to care for patients || Không đoạn nào nói tới điều này.
+E Lỗi thật như nhau, chỉ khác việc có dám NÓI ra: báo cáo tăng gấp ba không có nghĩa là lỗi tăng gấp ba.
+K Tách hai đại lượng: số lỗi XẢY RA và số lỗi ĐƯỢC BÁO. Text 1 đánh đồng chúng, Text 2 tách ra.
+#CID X
+P The following text is Emily Dickinson's poem "Much Madness is divinest Sense," written around 1862. Much Madness is divinest Sense – / To a discerning Eye – / Much Sense – the starkest Madness – / 'Tis the Majority / In this, as all, prevail – / Assent – and you are sane – / Demur – you're straightway dangerous – / And handled with a Chain –
+Q Based on the text, what does the speaker suggest about the people who are called mad?
++ They are judged by whether they agree with others rather than by whether they are right.
+- They are judged fairly by most people but harshly by those who have a discerning eye. || Ngược: chính con mắt tinh tường mới thấy cái "điên" là khôn.
+- They become dangerous to others because nobody will listen to the sense in what they say. || "you're straightway dangerous" là cách số đông GỌI họ, không phải sự thật.
+- They would be thought sane by the majority if they explained their opinions more patiently. || Chỉ cần "Assent" (đồng ý) là được coi là tỉnh; không nói tới giải thích.
+E "Assent – and you are sane / Demur – you're... dangerous": tỉnh hay điên do SỐ ĐÔNG định, theo việc đồng ý hay không.
+K Từ khó: assent = đồng ý, demur = phản đối. Hai dòng song song ấy là chìa khóa của cả bài.
+#CID H
+P As the sea rises, a salt marsh can save itself by creeping uphill. The grass at its lower edge drowns, new grass takes root at its upper edge, and the marsh as a whole moves inland. Along many coasts, however, a wall now stands at the upper edge. It was built to keep the sea out of fields and houses, and it does. The lower edge goes on drowning. Seen from the air, the marsh in front of such a wall becomes a narrower ribbon every year, though the wall has never touched a blade of it.
+Q Based on the text, how does a wall harm the marsh in front of it?
++ By taking away the land into which the marsh would otherwise move
+- By holding back the seawater on which the marsh depends || Tường chặn nước vào ruộng và nhà, không chặn nước tới đầm lầy.
+- By causing the sea in front of the marsh to rise more quickly || Nước biển dâng là chuyện riêng, không do tường.
+- By covering the grass that grows at the marsh's lower edge || "has never touched a blade of it".
+E Mép dưới chết dần, mép trên đụng tường: đầm lầy HẾT CHỖ để lùi vào đất liền.
+#COT X
+P People who can type quickly are often unable to say where a given letter is on the keyboard. Psychologist Tove Lindahl claims that a skill, once it has been thoroughly learned, runs best without attention, and that attention helps only those who are still learning it.
+Q Which finding, if true, would most directly support Lindahl's claim?
++ When they were told to watch their own fingers, expert typists made more mistakes than usual and beginners made fewer.
+- When they were told to watch their own fingers, expert typists and beginners both made more mistakes than usual. || Vế hai của giả thuyết sai: chú ý phải GIÚP người mới.
+- When they were told to watch their own fingers, expert typists still made far fewer mistakes than beginners did. || Người giỏi vốn ít lỗi; không cho biết sự chú ý làm họ tệ đi hay tốt lên.
+- When they were asked to draw a keyboard from memory, expert typists made as many mistakes as beginners did. || Nói về trí nhớ bàn phím, không về tác dụng của sự chú ý khi gõ.
+E Giả thuyết có HAI vế: chú ý làm hại người giỏi VÀ giúp người mới. Chỉ một đáp án có đủ cả hai.
+K So từng nhóm với chính nó ("than usual"), không so người giỏi với người mới.
+#COT H
+P "A Valediction: Forbidding Mourning" is a seventeenth-century poem by John Donne in which a man who is about to go on a journey speaks to the woman whom he loves. A student claims that the speaker describes their separation as something that will enlarge their union without dividing it.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Our two souls therefore, which are one, / Though I must go, endure not yet / A breach, but an expansion, / Like gold to airy thinness beat."
+- "So let us melt, and make no noise, / No tear-floods, nor sigh-tempests move" || Lời khuyên chia tay lặng lẽ, chưa nói tình yêu rộng ra.
+- "Dull sublunary lovers' love / (Whose soul is sense) cannot admit / Absence, because it doth remove / Those things which elemented it." || Nói về những cặp đôi KHÁC, những người không chịu nổi xa cách.
+- "As virtuous men pass mildly away, / And whisper to their souls to go" || Hình ảnh cái chết êm ả, không nói về sự hợp nhất.
+E "not yet a breach, but an expansion": không phải ĐỨT mà là RỘNG RA, như vàng dát mỏng.
+#COQ X
+T Trips per Week in the City of Halden before and after Buses Became Free
+R Kind of trip|Before|After
+R By bus|200,000|300,000
+R By car|400,000|395,000
+R On foot or by bicycle|250,000|160,000
+P When Halden stopped charging for its buses, the number of bus trips rose by half, and the mayor declared that the streets would soon be free of cars. Planner Abena Osei was less certain. The free buses, she argued, had drawn most of their new passengers from among people who had not been driving in the first place. The figures bear her out: ______
+Q Which choice most effectively uses data from the table to support Osei's argument?
++ trips on foot or by bicycle fell by 90,000 a week, whereas trips by car fell by only 5,000.
+- trips by bus rose by 100,000 a week, whereas trips by car fell from 400,000 to 395,000. || Cho thấy xe hơi giảm ít, nhưng chưa nói khách mới của xe buýt từ ĐÂU tới.
+- there were still more trips by car than by bus each week, even after the buses had become free. || So hai tổng số, không cho biết ai đã chuyển sang xe buýt.
+- trips by car fell by 90,000 a week, whereas trips on foot or by bicycle fell by only 5,000. || Đảo ngược số liệu.
+E Khách mới vốn không lái xe: đi bộ, xe đạp mất 250.000 − 160.000 = 90.000, xe hơi chỉ mất 5.000.
+K Lập luận về NGUỒN của phần tăng → tìm hàng nào giảm nhiều nhất, và so với hàng "by car".
+#INF H
+P Around the year 1000, Norse sailors from Greenland built a few houses on the northern tip of Newfoundland, in Canada. Archaeologists who dug there in the 1960s and 1970s found, among the wood chips and iron nails, three butternuts. The butternut tree does not grow on the island and never has. Its northern limit lies hundreds of miles to the south. Nuts of that size are not carried over the open sea by birds. The find suggests, therefore, that the houses ______
+Q Which choice most logically completes the text?
++ were used by people who had traveled farther south.
+- were built at a time when the island was much warmer. || "does not grow on the island and never has".
+- were built later than archaeologists had once supposed. || Hạt không cho biết gì về niên đại.
+- were used by people who lived mainly on nuts and fruit. || Ba hạt không đủ để nói về bữa ăn chính.
+E Cây chỉ mọc xa về phía nam, chim không mang được → NGƯỜI đã đi xuống phía nam rồi mang về.
+#INF X
+P For a century, volunteers have put numbered rings on the legs of wild birds. Anyone who finds a dead bird with a ring is asked to mail in the number and the place. A map of the places makes one species look like a lover of towns and beaches. Few of its rings have come back from the mountains, and almost none from the open moor. Yet observers who walk the moor in summer see the bird there constantly. Before the map is used to show where the species lives, it ought to be remembered that the map also shows ______
+Q Which choice most logically completes the text?
++ where there are people to come across a ring.
+- where there are volunteers to put on the rings. || Bản đồ ghi nơi TÌM THẤY chim chết, không ghi nơi đeo vòng.
+- where the species is most likely to be killed. || Số vòng gửi về ít ở núi vì ít người nhặt; không suy ra nơi chim dễ chết.
+- where the species was more common a century ago. || Không có dữ liệu về thay đổi theo thời gian.
+E Thị trấn, bãi biển = nơi đông NGƯỜI; đồng hoang chim nhiều mà không ai nhặt được vòng. Bản đồ chim cũng là bản đồ người.
+K Dữ liệu đi qua bước nào trước khi tới tay ta? Ở đây phải có người nhặt và gửi: đó là chỗ lệch.
+#BOU H
+P Alvin Ailey's best-known work, Revelations—a dance that grew out of his memories of the churches of his childhood in ______ been performed in more than seventy countries since 1960.
++ Texas—has
+- Texas, has || Phần chen mở bằng dấu gạch ngang phải đóng bằng dấu gạch ngang.
+- Texas has || Thiếu dấu đóng phần chen.
+- Texas; has || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "has".
+E Mở "—" thì đóng "—": "Revelations—[a dance that...]—has been performed".
+#BOU X
+P While he was filming Rashomon in a forest, the director Akira Kurosawa met with a ______ when it was seen against a pale sky, simply disappeared, and he had to have black ink mixed into the water.
++ difficulty: the rain,
+- difficulty: the rain || Mệnh đề chen "when it was seen..." kết thúc bằng dấu phẩy, nên phải có dấu phẩy mở.
+- difficulty, the rain, || Dấu phẩy không nối được hai câu độc lập.
+- difficulty the rain, || Hai câu dính liền.
+E Dấu hai chấm mở lời giải thích "difficulty"; "when it was seen against a pale sky" nằm giữa hai dấu phẩy.
+K Hai việc trong một chỗ trống: nối hai câu (:) và mở phần chen (,). Kiểm tra từng việc một.
+#BOU H
+P A composer may change his style and keep his gifts. Critics who had found the early music of Aaron Copland ______ were astonished in 1944 by the plain, open melodies of Appalachian Spring.
++ harsh and difficult
+- harsh, and difficult || Hai tính từ nối bằng "and" không cần dấu phẩy.
+- harsh and difficult, || Dấu phẩy cắt chủ ngữ "Critics who..." khỏi động từ "were".
+- harsh and difficult; || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
+E Chủ ngữ dài "Critics who had found the early music... harsh and difficult" đi thẳng tới "were": không dấu.
+#BOU H
+P The museum's director asked the guards who had last seen the small bronze horse, whether the window had been open, and why nobody had thought to ring the ______ them, it turned out, had been waiting for another to do it.
++ alarm. Each of
+- alarm? Each of || Câu kể thuật lại câu hỏi ("asked... who, whether, why"): dùng dấu chấm.
+- alarm, each of || Dấu phẩy không nối được hai câu độc lập.
+- alarm each of || Hai câu dính liền.
+E "asked the guards who..., whether..., and why..." là câu hỏi GIÁN TIẾP → dấu chấm, rồi sang câu mới.
+#FSS H
+P The castle has been empty for three hundred years, and most of its treasures were sold long ago. Beneath the floor of its chapel, however, ______ a bishop, two knights, and, if the guidebook can be trusted, a horse.
++ lie
+- lies || Chủ ngữ đứng SAU động từ và là một danh sách: số nhiều.
+- is lying || "is" không đi với chủ ngữ số nhiều.
+- has lain || "has" không đi với chủ ngữ số nhiều.
+E Đảo ngữ: chủ ngữ là "a bishop, two knights, and... a horse" (số nhiều) → "lie".
+#FSS X
+P Nobody at the printer's shop expected very much of it. Written in haste and published without the author's name, ______
++ the pamphlet sold a hundred thousand copies in three months, and half of the city claimed to know who had written it.
+- a hundred thousand copies of the pamphlet were sold in three months, and half of the city claimed to know who had written it. || Chủ ngữ là "copies": từng bản in không "được viết vội".
+- the pamphlet's success was immediate, with a hundred thousand copies sold in three months. || Chủ ngữ là "success", không phải cuốn sách mỏng.
+- readers bought a hundred thousand copies in three months, and half of the city claimed to know who had written it. || Chủ ngữ là "readers": người đọc không được "viết vội".
+E "Written in haste and published..." phải tả chủ ngữ ngay sau: "the pamphlet".
+K Lấy chủ ngữ của từng đáp án ghép vào "___ was written in haste": chỉ "the pamphlet" nghe đúng.
+#FSS H
+P She is one of the few pianists of her generation who ______ willing to play the same piece twice in one evening, once as the composer first wrote it and once as he later changed it.
++ are
+- is || "who" thay cho "pianists" (số nhiều), không phải cho "one".
+- has been || Số ít, sai với "pianists".
+- was || Số ít, sai với "pianists".
+E "one of the few pianists... who ARE willing": mệnh đề "who" tả cả nhóm "pianists".
+#TRA H
+P On their first visit to a flower, honeybees often fail to find the nectar. They land on the wrong petal, turn in circles, and fly off with nothing. By the tenth visit, they go straight to it. ______ a bee that has learned one kind of flower will often pass over others that are just as rich. Learning to use a new one would cost it time.
++ Having paid for this knowledge,
+- Unaware of this knowledge, || Ngược: con ong đã HỌC được và dùng nó.
+- To gain this knowledge, || Bỏ qua hoa khác không phải cách để học được loài hoa cũ.
+- In place of this knowledge, || Kiến thức không bị thay thế.
+E Mười lần vất vả mới thạo một loài hoa → ĐÃ tốn công học nên không muốn học lại loài khác.
+#TRA X
+P In the eighteenth century, sugar was the most valuable thing that Europe bought from overseas. Economists of the time explained its price by the cost of ships, of soil, and of the mills that crushed the cane. They mentioned, usually in a footnote, that the workers were enslaved. ______ a reader can go through a hundred pages on the sugar trade without learning that it was built on the forced labor of human beings.
++ So well is this fact hidden that
+- So widely is this fact known that || Một trăm trang không nói tới thì không thể là điều được nói rõ trong sách.
+- So often is this fact repeated that || Ngược: chỉ có ở chú thích cuối trang.
+- So recently was this fact discovered that || Các nhà kinh tế thời đó đã biết; không phải phát hiện mới.
+E "usually in a footnote" + "without learning that": sự thật bị GIẤU KỸ tới mức người đọc không hay.
+K Đọc cả vế sau "that": kết quả là người đọc KHÔNG biết. Nguyên nhân phải là bị che khuất.
+#TRA H
+P Planters in Brazil once cleared thousands of acres of forest and set out Brazil nut trees in neat rows. The trees grew tall, and every year they were covered with flowers. ______ they produced almost no nuts. The large bees that carry pollen from one tree to another live in the forest, and there was no longer any forest for miles around.
++ Year after year, however,
+- In much the same way, || Ra hoa nhiều mà không có hạt là TRÁI với chờ đợi, không giống nhau.
+- For that very reason, || Nhiều hoa không phải lý do của việc không có hạt; lý do nằm ở câu sau.
+- To put it another way, || Câu sau thêm một sự thật mới, không diễn đạt lại.
+E Cây tốt, hoa đầy, NHƯNG năm nào cũng không có hạt: thiếu ong rừng.
+#SYN X
+N Coins are minted with a date, but they may stay in use for many years.
+N A ship that sank near Sicily carried 312 coins.
+N The oldest coin on the ship was minted in 210 BCE.
+N The newest was minted in 146 BCE.
+N Most of the coins were minted between 180 and 160 BCE.
+N The wood of the ship came from trees that were cut down around 190 BCE.
+Q The student wants to state the earliest date at which the ship could have sunk and to explain how it is known. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The ship cannot have sunk before 146 BCE, since it was carrying a coin that was minted in that year.
+- The ship cannot have sunk before 210 BCE, since that was when the oldest of its coins was minted. || Đồng xu CŨ nhất không đặt được mốc chặt: trên tàu có đồng xu muộn hơn nhiều.
+- The ship cannot have sunk before 190 BCE, since its wood came from trees that were cut down around then. || Gỗ cho mốc đóng tàu; đồng xu 146 cho mốc muộn hơn.
+- The ship probably sank between 180 and 160 BCE, since most of its coins were minted in those years. || Tàu chở đồng xu đúc năm 146 thì không thể chìm trước 146.
+E Tàu không thể chở đồng xu CHƯA được đúc: đồng MỚI nhất (146) cho mốc sớm nhất có thể.
+K Năm trước Công nguyên chạy ngược: 146 BCE muộn hơn 160 BCE. Mốc sớm nhất = vật muộn nhất trên tàu.
+#SYN H
+N A lichen is a partnership between a fungus and an alga.
+N The alga makes food from sunlight.
+N The fungus shelters the alga and holds water.
+N In a laboratory, the alga can usually live without the fungus.
+N The fungus usually grows very poorly without the alga.
+Q The student wants to suggest that the partnership may not be equally necessary to both partners. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In a laboratory, the alga in a lichen can usually live by itself, whereas the fungus grows very poorly without its partner.
+- In a lichen, the alga makes food from sunlight, while the fungus shelters the alga and holds water. || Nói mỗi bên góp gì, chưa nói bên nào CẦN bên kia hơn.
+- A lichen is a partnership in which a fungus and an alga each provide something that the other lacks. || Gợi ý hai bên cần nhau NGANG nhau.
+- In a laboratory, the fungus in a lichen grows very poorly when the alga that makes its food is taken away. || Chỉ nói một bên; thiếu vế so sánh.
+E "not equally necessary": phải cho thấy alga sống được MỘT MÌNH còn fungus thì không.

@@ -1,0 +1,243 @@
+#WIC X
+P The more we learn about the friendship between the two composers, the less of it there seems to be. They met four times. They wrote to each other, it is true, for thirty years, and the letters are warm; but letters between famous men were passed from hand to hand, and both of them knew it. Each praised the other's new works in terms that he had already used for somebody else's. I do not say that there was no affection. I say only that, if there was, it is the one thing that the letters were not written to ______, and that we shall not find it by reading them more closely.
++ record
+- conceal || Nếu không viết để GIẤU tình cảm thì đọc kỹ phải thấy được; câu cuối nói ngược lại.
+- mock || Thư "warm"; không ai bảo chúng có ý chế nhạo.
+- repay || Không có ý trả ơn ở đây.
+E Thư viết cho thiên hạ xem, không phải để GHI LẠI tình cảm thật: record. Vì thế đọc kỹ cũng không tìm ra.
+K "the one thing that the letters were not written to ___, and that we shall not find it by reading them": hai vế phải cùng chiều. Thử từng từ vào cả câu.
+#WIC H
+P A philosopher of the last century remarked that a person who says "I may be wrong" before every opinion has found a way of never being told so. The phrase sounds like modesty. It was no doubt modesty once, when somebody thought of it for the first time. Used daily, it does the work of a fence. One can hardly go to the trouble of correcting a man who has already admitted that he needs it, and who then goes on, year after year, without having altered a single one of his views. Humility of this kind is not the opposite of stubbornness but one of its more ______ forms.
++ refined
+- painful || Không ai đau đớn vì nó; nó rất tiện cho người dùng.
+- honest || Câu nói ấy che sự bướng bỉnh, không thật thà.
+- unusual || "Used daily": nó rất thường gặp.
+E Khiêm tốn kiểu ấy là một dạng TINH VI của bướng bỉnh: refined.
+K "not the opposite of stubbornness but one of its forms": nó LÀ bướng bỉnh, chỉ khéo hơn. Hình ảnh "a fence" cho biết nó là công cụ phòng thủ.
+#WIC X
+P When the two kingdoms signed the treaty, each of them published it, and it was three years before anyone compared the two versions. They differed in eleven places. In the northern text, the river "belonged" to the north; in the southern, it "was entrusted" to it. Historians used to put this down to the poor Latin of the clerks. But the clerks' Latin is excellent everywhere else, and the ambassadors, who had argued for a month about the order in which they should enter the room, can hardly have failed to notice. It is now thought that the differences were the treaty, or the best part of it: peace had been possible only on terms that were ______.
++ irreconcilable
+- generous || Hai bên đều muốn con sông; không ai rộng rãi.
+- unwritten || Cả hai bản đều được viết ra và công bố.
+- temporary || Không có chi tiết nào về thời hạn.
+E Hai bản nói hai điều KHÔNG THỂ DUNG HÒA, và chính nhờ vậy mỗi bên đều tin mình thắng: irreconcilable.
+K Nghịch lý: hòa bình nhờ bất đồng. "the differences were the treaty" nghĩa là sự khác nhau là có chủ ý, không phải lỗi chép.
+#WIC H
+P There is a kind of scholar who cannot pass a comma without giving its history, and reviewers of her new edition have accused Dr. Halloran of being one. Her notes are longer than the poems. Yet I know of no edition that is so easy to read. The notes are at the back, and nothing on the page tells you that they are there. She has printed the poems as they might have been printed for a friend, and has left the scholarship where a person who wanted it would think of looking. What the reviewers have taken for display is in truth a rare example of ______.
++ tact
+- neglect || Ghi chú dài hơn cả thơ: bà làm rất kỹ.
+- vanity || "display" (khoe khoang) chính là điều tác giả bác bỏ.
+- haste || Không có chi tiết nào về vội vàng.
+E Bà để ghi chú ở cuối, không làm phiền người đọc: sự TẾ NHỊ, tact.
+K "What X have taken for display is in truth ___": từ cần tìm trái với khoe khoang. Bằng chứng: "nothing on the page tells you that they are there".
+#WIC X
+P Of all the arguments for keeping the old law, the one most often heard was that nobody was ever punished under it. The police ignored it; the courts had forgotten it; to repeal it would be to take up the time of the assembly for nothing. Its opponents found this hard to answer, until a clerk in the land office pointed out that the law had been mentioned in two hundred and six letters in the past year alone. Landlords quoted it to tenants. Nobody was prosecuted, because nobody waited to be. A law may be a dead letter in the courts and be perfectly ______ at the kitchen table.
++ alive
+- absurd || Người thuê nhà coi nó nghiêm túc, họ sợ mà làm theo.
+- unknown || Chủ nhà trích nó cho người thuê: ai cũng biết.
+- just || Đoạn không nói luật công bằng.
+E "dead letter in the courts" đối với bàn bếp, nơi nó vẫn SỐNG, vẫn dọa được người: alive.
+K Ẩn dụ "dead" đã cho sẵn từ trái nghĩa. Kiểm lại: 206 lá thư chứng minh nó đang có tác dụng.
+#TSP X
+P The following text is from William Wordsworth's 1798 poem "Lines Composed a Few Miles above Tintern Abbey." For I have learned / To look on nature, not as in the hour / Of thoughtless youth; but hearing oftentimes / The still sad music of humanity, / Nor harsh nor grating, though of ample power / To chasten and subdue.
+Q Which choice best states the main purpose of the text?
++ To describe how the speaker's way of responding to nature has been deepened by an awareness of human life
+- To describe how the speaker has lost the pleasure that he used to take in nature when he was young || Ông không nói mất niềm vui; "I have learned" là một sự ĐƯỢC thêm.
+- To describe how the speaker came to prefer music of a sad kind to the harsh sounds of the natural world || "music of humanity" là hình ảnh, không phải nhạc thật; và "nor harsh" tả chính âm thanh ấy.
+- To describe how the speaker learned as a youth to hear in nature the sorrows of other people || Khi trẻ ông "thoughtless"; điều này ông học được VỀ SAU.
+E Trước: "thoughtless youth". Nay: nhìn thiên nhiên mà nghe "The still sad music of humanity": sâu hơn.
+K Cấu trúc "not as in... but...": xưa và nay. Đáp án phải đúng cả thứ tự thời gian lẫn nội dung của "but".
+#TSP X
+P It is often asked why the builders of the great stone circle went to so much trouble. They dragged eighty stones over hills for two hundred kilometers when there was good stone within an afternoon's walk. Engineers have shown that it could be done with sledges and ropes; they have even done it, with one stone, on a fine weekend. **But to show how a thing could be done is to answer a question that the builders themselves would have found uninteresting.** They knew how. What we should like to overhear is the conversation in which somebody said that the near stone would not do.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It sets aside one line of inquiry in order to direct attention to another that the author considers more revealing.
+- It sets aside one line of inquiry because the engineers who pursued it had reached a conclusion that was mistaken. || Các kỹ sư đúng: làm được thật. Chỉ là câu hỏi ấy không thú vị.
+- It explains why the builders chose to bring stones from far away when there was good stone close by. || Đó là điều tác giả vẫn MUỐN BIẾT, chưa được giải thích.
+- It suggests that the builders knew less about moving stones than the engineers who have repeated their work. || "They knew how."
+E Câu hỏi "how" được gác lại; câu hỏi thật là VÌ SAO "the near stone would not do".
+K Phân biệt HOW và WHY trong đoạn. Câu in đậm là bản lề chuyển từ cái này sang cái kia.
+#CTC X
+P1 Languages simplify. Latin had six cases, and the languages that came from it have almost none. English has lost its genders and most of its endings. Left to themselves, speakers wear a language smooth, as feet wear a step.
+P2 Linguist Ama Serwaa compared languages by the number of people who speak them. Those with the fewest endings, she found, tend to be those with the most speakers, and especially those that have been learned by many adults as a second language. The languages of small valleys, which hardly anyone learns who was not born there, have kept their endings, and some of them have added more.
+Q Based on the texts, how would Serwaa most likely respond to the explanation offered in the last sentence of Text 1?
++ She would say that what wears a language smooth is not use alone but use by people who came to it as adults.
+- She would say that what wears a language smooth is the small number of people who are left to speak it. || Ngược lại: ngôn ngữ ÍT người nói giữ nguyên đuôi từ.
+- She would say that languages such as English and Latin had fewer endings to begin with than is supposed. || Bà không bàn về điểm xuất phát.
+- She would say that languages do not lose their endings but exchange them for others that are easier to learn. || Bà công nhận có ngôn ngữ ít đuôi từ đi.
+E Ngôn ngữ thung lũng cũng được dùng hằng ngày mà không mòn: dùng thôi chưa đủ; phải có nhiều NGƯỜI LỚN học làm ngôn ngữ thứ hai.
+K Phản ví dụ của Text 2: "Left to themselves" (thung lũng) thì lại THÊM đuôi từ. Nó đánh đúng vào câu cuối Text 1.
+#CID X
+P The following text is from T. S. Eliot's 1915 poem "The Love Song of J. Alfred Prufrock." For I have known them all already, known them all: / Have known the evenings, mornings, afternoons, / I have measured out my life with coffee spoons; / I know the voices dying with a dying fall / Beneath the music from a farther room. / So how should I presume?
+Q Based on the text, what does the speaker suggest about himself?
++ His long acquaintance with small social occasions has left him without the confidence to do something bolder.
+- His long acquaintance with small social occasions has made him eager to be invited to grander ones. || "how should I presume?": ông không dám, không háo hức.
+- He has been careful to keep count of the days that he has left to live. || "measured out my life with coffee spoons" là hình ảnh cho cuộc đời vụn vặt, không phải đếm ngày.
+- He has been kept from knowing other people by the noise of the music in the next room. || Ông "known them all"; âm nhạc chỉ là khung cảnh.
+E Đời đo bằng thìa cà phê: toàn chuyện nhỏ; "So how should I presume?": nên làm sao tôi dám.
+K Chữ "So" nối hai nửa: vì đã quen hết những chuyện ấy, NÊN không dám. Đáp án phải giữ quan hệ này.
+#CID X
+P A forester was asked to find out why the young oaks in an old wood were dying. There were plenty of acorns, and they came up, and by their third year nearly all of the seedlings were gone. She suspected the deer. She put a fence round half the wood, and for three years the deer could not get in, and the seedlings inside the fence died just as quickly as those outside. She took it down. It was only when a great storm brought down six of the oldest trees that she had her answer. In the gaps that they left, where the sun reached the ground, the seedlings stood as thick as grass, deer or no deer. She has been asked to write a report on what can be done to save the old wood. She has been putting it off. The owners love the big trees.
+Q Which choice best states the main idea of the text?
++ The young oaks were dying for lack of the light that the old trees kept from them, a finding that its discoverer is reluctant to report.
+- The young oaks were dying for lack of the light that the old trees kept from them, and the forester has advised the owners to cut some down. || Bà CHƯA báo cáo: "She has been putting it off".
+- The young oaks were being eaten by deer, and a fence that was meant to protect them was taken down before it could do any good. || Ba năm có rào mà cây vẫn chết: hươu không phải nguyên nhân.
+- The young oaks were dying because storms had brought down the older trees that used to shelter them from the sun. || Ngược lại: chỗ cây già đổ là chỗ cây con sống tốt.
+E Rào hươu: vô ích. Cây già đổ, có nắng: cây con mọc dày. Kết luận: cây già che nắng; và chủ rừng yêu cây già nên bà ngại nói.
+K Hai câu ngắn cuối cùng có vẻ lạc đề. Ghép "putting it off" với "love the big trees" là hiểu điều bà không nói ra.
+#COT X
+P When a hospital began to publish the results of each of its surgeons, the average number of deaths fell by a fifth. The hospital's director praised the surgeons, who, he said, had been moved to take more care. Health economist Noor Haddad suggests a less comfortable explanation. She claims that the surgeons have begun to turn away the patients who are most likely to die.
+Q Which finding, if true, would most directly support Haddad's claim?
++ After the results were published, the number of very ill patients who were operated on fell by half, while among patients who were equally ill the death rate did not change.
+- After the results were published, surgeons spent more time on each operation than they had before, and fewer patients had to be operated on again. || Ủng hộ lời ông giám đốc: cẩn thận hơn.
+- After the results were published, the number of patients who came to the hospital rose, and many of them had read about the surgeons. || Nhiều bệnh nhân hơn không cho biết ai bị từ chối.
+- After the results were published, the surgeons who had had the worst results in the first year had better results in the second. || Khớp với cả hai lời giải thích: có thể do cẩn thận, có thể do chọn bệnh nhân.
+E Người bệnh rất nặng ít được mổ hơn, còn cùng mức bệnh thì tỉ lệ tử vong y như cũ: số đẹp lên là do CHỌN bệnh nhân.
+K Hai vế đều cần: vế một cho thấy có từ chối, vế hai loại khả năng "take more care" (nếu cẩn thận hơn thì cùng mức bệnh phải ít chết hơn).
+#COT X
+P The Winter's Tale is a play by William Shakespeare from about 1611. In the play, Queen Hermione is put on trial by her husband, the king, for a crime that she has not committed. A student claims that Hermione understands that her own word will do little to help her.
+Q Which quotation from the play, spoken by Hermione, most effectively illustrates the student's claim?
++ "Since what I am to say must be but that / Which contradicts my accusation, and / The testimony on my part no other / But what comes from myself, it shall scarce boot me / To say 'Not guilty.'"
+- "Sir, spare your threats. / The bug which you would fright me with I seek." || Bà không sợ chết; không nói về lời khai của mình.
+- "The Emperor of Russia was my father. / O, that he were alive and here beholding / His daughter's trial!" || Bà nhớ cha, mong có người thương.
+- "You gods, look down, / And from your sacred vials pour your graces / Upon my daughter's head!" || Lời cầu chúc cho con gái.
+E "it shall scarce boot me to say 'Not guilty'": nói "vô tội" cũng chẳng ích gì, vì nhân chứng duy nhất là chính bà.
+K "boot" nghĩa cổ là "giúp ích". Đoán được từ văn cảnh: chứng cứ "no other but what comes from myself".
+#COQ X
+T Books Borrowed per Child over the Summer, by What the Library Offered
+R Offer|Reading for pleasure at the start|Books borrowed in summer|Books borrowed in the fall
+R Nothing|Seldom|2|3
+R A prize for every five books|Seldom|9|4
+R Nothing|Often|11|12
+R A prize for every five books|Often|13|6
+P A library wanted children to read more. It offered half of the children in a town a prize for every five books that they borrowed over the summer, and it was pleased with the summer's figures. A psychologist who had been invited to look at the results asked to see those for the fall, when there were no more prizes. She concluded that the prizes had done no lasting harm to children who seldom read, and perhaps a little good, but that the library ought to be careful about offering them to the others. Children who already enjoy a thing, she said, may come to feel that they were doing it for the prize: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ among children who often read for pleasure, those who had been offered a prize borrowed 6 books in the fall, and those who had been offered nothing borrowed 12.
+- among children who often read for pleasure, those who had been offered a prize borrowed 13 books in the summer, and those who had been offered nothing borrowed 11. || Số mùa HÈ, lúc còn phần thưởng: cho thấy giải thưởng có lợi.
+- among children who seldom read for pleasure, those who had been offered a prize borrowed 9 books in the summer but only 4 in the fall. || Nhóm ít đọc; lời cảnh báo nói về nhóm kia.
+- among children who had been offered a prize, those who often read for pleasure borrowed 6 books in the fall, and those who seldom did borrowed 4. || So hai nhóm đều có thưởng, không cho thấy giải thưởng gây hại.
+E Cần: nhóm ham đọc, mùa THU (hết thưởng), so có thưởng (6) với không thưởng (12).
+K Lọc theo ba điều kiện: often / fall / prize so với nothing. Mỗi đáp án sai trượt đúng một điều kiện.
+#INF X
+P A shopkeeper in a seaside town kept a jar of sweets on the counter and let customers guess how many were in it. Over one summer, eight hundred people guessed. Hardly any of them came within a hundred of the true number, which was 1,116. Some were wrong by a thousand. Yet when she added up all the guesses and divided, the result was 1,121. She repeated the game the next summer, with one change: each person could now see what the last ten had written. The guesses were much closer to one another than they had been. Their average was 1,390. The crowd of the first summer, it appears, had been wise only because ______
+Q Which choice most logically completes the text?
++ its members had been wrong in different directions, independently of one another.
+- its members had taken more care over their guesses than people did in the second summer. || Không có chi tiết nào về sự cẩn thận; mùa đầu nhiều người sai tới cả nghìn.
+- it had contained a few people who were able to guess the true number almost exactly. || "Hardly any of them came within a hundred": không nhờ vài người giỏi.
+- it had been larger than the crowd that took part in the game in the second summer. || Không có số người của mùa sau.
+E Mỗi người sai một kiểu thì cái sai bù trừ nhau. Thấy số của người khác thì cùng sai VỀ MỘT PHÍA, không bù trừ được nữa.
+K "with one change": thay đổi duy nhất là nhìn thấy số của nhau. Thứ bị mất đi là sự độc lập, nên đó là điều đã làm đám đông mùa đầu đúng.
+#INF X
+P In 1967, a student named Jocelyn Bell noticed a small mark on the long paper chart of a radio telescope. Something in the sky was sending out a pulse every one and a third seconds, as regularly as a clock. Nothing in nature was known to do that, and for some weeks the astronomers could not rule out the thought that somebody was there. They gave the signal a name, half as a joke: LGM, for "little green men." Just before Christmas, Bell found a second one. It came from quite another part of the sky, and it pulsed at a rate of its own. She has said that this was a relief. One set of little green men, calling to us from one star, was hard to believe in but hard to dismiss. With two, it was far more likely that ______
+Q Which choice most logically completes the text?
++ the pulses came from some kind of natural object that nobody had yet described.
+- the pulses came from a fault in the telescope that had been there from the beginning. || Hai tín hiệu ở hai nơi khác nhau trên trời, nhịp khác nhau: không giống một lỗi của máy.
+- the senders of the first signal had been answered by others who had received it. || Đi ngược hướng: tín hiệu thứ hai làm ý "có người" KHÓ tin hơn, nên Bell mới nhẹ nhõm.
+- the first signal had been nearer to us than the astronomers had at first supposed. || Không có gì nói về khoảng cách.
+E Khó có chuyện hai nhóm người ở hai nơi xa nhau cùng gọi ta một kiểu; dễ tin hơn là có một LOẠI vật thể tự nhiên chưa ai biết (sau này gọi là pulsar).
+K "this was a relief" cho biết hướng đi: bớt tin vào "little green men". Thứ gì có nhiều bản ở khắp nơi thì thường là của tự nhiên.
+#BOU X
+P The will, which had been written on the back of a menu and witnessed by two ______ when it was found forty years later behind the piano, to be perfectly legal.
++ waiters, proved,
+- waiters, proved || Phần chèn "when it was found..." đóng bằng phẩy sau "piano" thì phải mở bằng phẩy sau "proved".
+- waiters proved, || Mệnh đề "which..." phải được đóng bằng phẩy sau "waiters".
+- waiters; proved, || Chấm phẩy tách chủ ngữ khỏi động từ.
+E Hai phần chèn: "which ... two waiters" và "when it was found ... piano". Mỗi phần cần đủ một cặp phẩy: "The will, ..., proved, ..., to be perfectly legal".
+K Bỏ cả hai phần chèn: "The will proved to be perfectly legal". Đếm phẩy: phải có bốn.
+#BOU X
+P There is a silence that means agreement and a silence that means the ______ a good chairman can tell them apart, and a better one, when it suits him, cannot.
++ opposite;
+- opposite, || Hai mệnh đề độc lập nối chỉ bằng phẩy: comma splice.
+- opposite || Thiếu dấu câu giữa hai mệnh đề.
+- opposite, which || "which" làm "a good chairman can tell them apart" thừa tân ngữ "them".
+E "a good chairman can tell them apart" là mệnh đề độc lập: chấm phẩy.
+K Phía sau đã có "and" nối hai chủ tịch với nhau; chữ "and" ấy không nối được với vế đầu.
+#BOU H
+P Of the letters that were supposed to have been lost when the ship went down, three were later found in the mail of another ______ had not, it turned out, been on the ship at all.
++ ship; the rest
+- ship, the rest || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
+- ship the rest || Thiếu dấu câu giữa hai mệnh đề.
+- ship; the rest, || Dấu phẩy tách chủ ngữ "the rest" khỏi động từ "had not".
+E "the rest had not ... been on the ship at all" là mệnh đề độc lập: chấm phẩy, không có phẩy sau "the rest".
+K "it turned out" đã có cặp phẩy riêng. Đừng thêm phẩy thứ ba giữa chủ ngữ và động từ.
+#BOU X
+P She had gone to the island to study a bird that was thought to be ______ she had found instead, and what made her name, was a beetle that lived in its empty nests.
++ extinct; what
+- extinct, what || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
+- extinct what || Thiếu dấu câu giữa hai mệnh đề.
+- extinct; what, || Dấu phẩy sau "what" cắt đôi mệnh đề "what she had found".
+E "what she had found instead, and what made her name, was a beetle" là mệnh đề độc lập có chủ ngữ là mệnh đề "what": chấm phẩy.
+K Động từ chính của vế sau là "was". Nhận ra "what she had found instead" là chủ ngữ thì thấy ngay hai mệnh đề độc lập.
+#FSS X
+P Not one of the forty experts to whom the painting was shown, and who between them had written some two hundred books about the painter, ______ willing to say in writing what each had told his neighbor.
++ was
+- were || "Not one" là số ít.
+- have been || Số nhiều.
+- being || Không phải động từ chia thì.
+E "Not one of the forty experts ... was willing": chủ ngữ là "one".
+K Giữa chủ ngữ và động từ có "experts", "them", "books". Không cái nào là chủ ngữ. Quay về hai chữ đầu câu.
+#FSS X
+P Written in a code that he had invented at the age of eleven and never afterward explained, ______ until a niece remembered that he had once given her, for her birthday, a list of the animals in the zoo with a number beside each.
++ his diaries could not be read
+- nobody could read his diaries || "nobody" không được "Written in a code".
+- he left diaries that could not be read || "he" không được viết bằng mật mã.
+- the secret of his diaries was safe || "the secret" không phải thứ được viết ra.
+E Thứ "Written in a code" là "his diaries": phải là chủ ngữ ngay sau dấu phẩy.
+K Trong cụm mở đầu có "he had invented", dễ tưởng chủ ngữ là "he". Hỏi lại: cái gì được VIẾT?
+#FSS H
+P By the time the last of the lamps ______ replaced, the first of them will have begun to fail.
++ has been
+- will be || Sau "By the time" chỉ tương lai không dùng "will".
+- had been || Quá khứ hoàn thành, không khớp với "will have begun".
+- would be || Không khớp với "will have begun".
+E "By the time + hiện tại hoàn thành, ... will have + V3": việc ở tương lai.
+K Nhìn vế sau: "will have begun" là tương lai hoàn thành. Mệnh đề thời gian đi kèm phải ở hiện tại (hoàn thành).
+#TRA X
+P A reader who opens the two biographies side by side will find that they agree about nearly everything: the unhappy school, the early fame, the long quarrel with the brother. They were written sixty years apart, and it is natural to take the second as confirming the first. ______ the second biographer had read the first, as his notes make clear, and for the school and the quarrel he had no other source. What we have is not two witnesses but one, and an echo.
++ The difficulty is that
+- The result is that || Việc ông đã đọc cuốn trước không phải KẾT QUẢ của sự giống nhau.
+- It is equally natural that || Câu sau phá vỡ cách hiểu "natural", không tiếp nối nó.
+- A further proof is that || Ngược lại: nó làm mất giá trị bằng chứng.
+E Tưởng là xác nhận lẫn nhau, KHÓ Ở CHỖ cuốn sau chép theo cuốn trước: The difficulty is that.
+K Câu cuối ("not two witnesses but one, and an echo") cho biết chỗ trống phải mở ra lời bác bỏ.
+#TRA X
+P It was the habit of the old school of critics to ask of every poem what its author had meant by it. The habit went out of fashion, for good reasons: authors forget, and they lie, and they are often the last to know. Critics were told to look at the words and at nothing else. ______ the words of a poem are in a language, and were chosen by someone who supposed that they would be taken in one way and not in another. The author had been shown out at the front door and was found sitting in the kitchen.
++ But
+- Thus || Câu sau không phải hệ quả của lời dặn "nothing else"; nó chỉ ra chỗ hỏng.
+- Specifically, || Không chi tiết hóa lời dặn.
+- Similarly, || Câu sau trái chiều với việc bỏ tác giả đi.
+E Chỉ nhìn vào chữ, NHƯNG chữ lại do một người chọn: tác giả quay lại: But.
+K Hình ảnh cuối: đuổi ra cửa trước, thấy ngồi trong bếp. Tức là việc bỏ tác giả không thành, nên cần từ tương phản.
+#TRA H
+P The sunspot records are longer than those of almost any other thing in nature. Astronomers have counted the spots on most clear days since 1610, and for the early years we know not only the number but the weather, the name of the observer, and, now and then, what he had for lunch. There is a gap from 1645 to 1715, in which hardly any spots were seen. For a long time it was supposed that the observers had been lazy. ______ they had looked as often as anyone before or since, and had written down, day after day, that there was nothing there.
++ On the contrary,
+- As a result, || Việc họ quan sát đều đặn không phải kết quả của lời chê lười.
+- In addition, || Câu sau bác bỏ câu trước, không thêm vào.
+- By the same token, || Hai ý trái nhau.
+E Bị cho là lười, TRÁI LẠI họ quan sát rất đều: On the contrary.
+K "it was supposed that" (người ta từng tưởng) + sự thật ngược lại = tương phản trực tiếp.
+#SYN X
+N The psychologist Elizabeth Loftus showed people a film of a car accident.
+N She asked some of them how fast the cars were going when they "hit" each other.
+N She asked others how fast the cars were going when they "smashed into" each other.
+N The second group gave higher speeds.
+N A week later, more people in the second group said that they had seen broken glass, and there was none in the film.
+Q The student wants to argue that the wording of a question can change what people remember, and not only how they answer it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A week after they had been asked about cars that "smashed into" each other, people were more likely than others were to say that they had seen broken glass, which was not in the film.
+- People who had been asked about cars that "smashed into" each other gave higher speeds than people who had been asked about cars that "hit" each other. || Cho thấy câu TRẢ LỜI đổi ngay lúc đó, chưa phải trí nhớ.
+- Elizabeth Loftus showed people a film of a car accident and asked them, in two different ways, how fast the cars had been going. || Chỉ tả cách làm, không có kết quả.
+- There was no broken glass in the film of a car accident that Elizabeth Loftus showed, although some people said a week later that they had seen it. || Có ký ức sai nhưng không nối với CÁCH HỎI.
+E "what people remember": một tuần sau nhớ ra kính vỡ không có thật, nhiều hơn ở nhóm nghe "smashed into".
+K "not only how they answer it" loại thẳng kết quả về tốc độ. Cần đủ: cách hỏi + một tuần sau + ký ức sai.
+#SYN X
+N In the 1930s, a cereal company gave its workers a six-hour day instead of an eight-hour one.
+N The workers were paid somewhat more for each hour.
+N The company hired more people.
+N A survey found that most of the workers liked the shorter day.
+N After the war, the company's new managers returned the workers to eight hours.
+Q The student wants to argue that the shorter day did not end because workers had been unhappy with it from the start. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Most of the workers whose day was cut to six hours in the 1930s said that they liked it, and it was the company's new managers who returned them to eight hours after the war.
+- In the 1930s, the company gave its workers a six-hour day, paid them somewhat more for each hour, and hired more people. || Tả chính sách, không nói công nhân nghĩ gì hay vì sao nó chấm dứt.
+- After the war, the company's new managers returned the workers, who had been paid somewhat more for each hour, to an eight-hour day. || Có việc chấm dứt, thiếu ý kiến của công nhân.
+- A survey found that most of the workers liked the shorter day, for which they were paid somewhat more for each hour than they had been before. || Có ý kiến công nhân, thiếu việc AI chấm dứt nó.
+E Cần hai mảnh: công nhân thích (khảo sát), và công ty là bên đổi lại.
+K Muốn bác "vì công nhân không thích", phải đưa bằng chứng họ THÍCH và chỉ ra bên khác quyết định.

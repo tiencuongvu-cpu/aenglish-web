@@ -1,0 +1,216 @@
+#WIC E
+P Lacrosse was invented by Native Americans long before Europeans came to North America. In some places, hundreds of men played at once, on a field more than a mile long. The game was not only for pleasure. When two villages had a quarrel, they sometimes agreed to play each other, and both sides promised to accept the result. Once the game was over, there was no longer any need to ______.
++ fight
+- play || Trận đấu vừa được dùng để phân xử; điều tránh được là đánh nhau.
+- travel || Đoạn không nói về đi lại.
+- practice || Không nhắc tới tập luyện.
+E Hai làng có "quarrel" và chịu kết quả trận đấu: khỏi phải ĐÁNH NHAU.
+#WIC E
+P Mercury is the planet closest to the sun, and its surface is hot enough in the daytime to melt lead. People are often surprised to learn that there is ice on it. The ice lies at the bottom of deep holes near the planet's poles, where sunlight never reaches. In those dark places, the ground stays cold enough to ______ ice for millions of years.
++ preserve
+- melt || Nếu làm tan thì đã không còn băng.
+- color || Đoạn không nói gì về màu của băng.
+- measure || Mặt đất không đo được băng.
+E Chỗ tối và lạnh nên băng còn lại hàng triệu năm: GIỮ được băng.
+#WIC M
+P Names of colors are easy to read aloud, and the colors of ink are easy to say. Trouble begins when the two disagree. If the word "red" is printed in green ink and people are asked to name the color of the ink, they slow down and make mistakes. Reading is so practiced a skill that it happens whether they want it to or not, and it ______ the answer that they are trying to give.
++ interferes with
+- agrees with || Trục trặc xảy ra đúng khi chữ và màu mực KHÔNG khớp.
+- depends on || Việc đọc tự xảy ra, không chờ câu trả lời.
+- results from || Đọc xảy ra trước, không phải do câu trả lời sinh ra.
+E "slow down and make mistakes": việc đọc tự động CẢN TRỞ câu trả lời.
+#WIC E
+P Loess is a soft yellow soil made of dust that the wind has carried and dropped. In northern China, it lies more than three hundred feet deep in places. It is so easy to cut that for thousands of years farmers have dug homes into the sides of its hills. The homes are cool in summer and warm in winter, and making one ______ little more than a shovel and patience.
++ requires
+- produces || Việc đào nhà cần xẻng chứ không tạo ra xẻng.
+- wastes || Đoạn khen cách làm đơn giản, không nói lãng phí.
+- teaches || "teaches a shovel" không có nghĩa.
+E "so easy to cut": chỉ CẦN xẻng và kiên nhẫn.
+#WIC M
+P For a long time, readers of the old chronicle thought that its author had seen the battle himself. He names the officers and tells us what the weather was like. Then a scholar noticed that whole sentences in the account also appear in a letter that was written by somebody else, a week after the battle. It now seems that the author had ______ his description from another person's words.
++ borrowed
+- protected || Không có gì cho thấy ông bảo vệ lời tả của mình.
+- removed || Câu của người khác có MẶT trong sách ông, không bị bỏ đi.
+- hidden || Ông đưa lời tả vào sách cho mọi người đọc.
+E Cả câu trùng với lá thư của người khác: ông đã MƯỢN lời tả.
+#TSP M
+P The following text is Walt Whitman's 1865 poem "When I Heard the Learn'd Astronomer." When I heard the learn'd astronomer, / When the proofs, the figures, were ranged in columns before me, / When I was shown the charts and diagrams, to add, divide, and measure them, / When I sitting heard the astronomer where he lectured with much applause in the lecture-room, / How soon unaccountable I became tired and sick, / Till rising and gliding out I wander'd off by myself, / In the mystical moist night-air, and from time to time, / Look'd up in perfect silence at the stars.
+Q Which choice best describes the overall structure of the text?
++ It describes a lecture about the stars and then contrasts it with looking at them directly.
+- It describes a lecture about the stars and then explains why the audience applauded it. || Có tiếng vỗ tay, nhưng bài không giải thích vì sao.
+- It describes the stars as they appear at night and then lists the tools for measuring them. || Thứ tự ngược: số liệu trước, bầu trời sau.
+- It describes how the speaker learned to add and measure and then how he taught others. || Người nói chỉ ngồi nghe, không dạy ai.
+E Nửa đầu: con số, biểu đồ trong giảng đường. Nửa sau: bỏ ra ngoài, lặng nhìn sao trời.
+#TSP E
+P Jellyfish blooms can cause trouble in unexpected places. In 2013, a power station in Sweden had to be shut down for several days. The station took in seawater to cool its machines, and a huge group of jellyfish had been drawn into the pipes along with it. Workers had to clear the pipes by hand before the station could be started again. Similar events have been reported in Japan, Scotland, and Israel.
+Q Which choice best states the main purpose of the text?
++ To show how jellyfish can interrupt the work of power stations
+- To explain why jellyfish are found only in warm water || Đoạn nhắc Thụy Điển, Scotland và không bàn nước ấm hay lạnh.
+- To describe how workers at power stations are trained || Chỉ nói công nhân dọn ống, không nói đào tạo.
+- To argue that power stations should not use seawater || Đoạn kể sự việc, không đưa ra đề nghị.
+E Câu đầu nêu ý chính; ví dụ Thụy Điển cho thấy sứa làm NGỪNG nhà máy điện.
+#CTC M
+P1 Left-handed people are more common among champions in tennis and boxing than in the population as a whole. Left-handed children must therefore be born with quicker reactions than right-handed ones.
+P2 In tests of reaction time, left-handed and right-handed people do equally well. What differs is their opponents' experience. Most players have spent years facing right-handers and are not used to a ball, or a fist, that comes from the other side. In sports in which players do not face an opponent, such as gymnastics, left-handers win no more often than anyone else.
+Q Based on the texts, what would the author of Text 2 most likely say about the last sentence of Text 1?
++ It is mistaken, because left-handers owe their success to being unfamiliar to opponents.
+- It is mistaken, because left-handers are not more common among champions in tennis. || Text 2 không bác số liệu; nó giải thích lý do khác.
+- It is correct, because left-handers do better than others on tests of reaction time. || "do equally well".
+- It is correct, because left-handers win more often than others in gymnastics. || "win no more often than anyone else".
+E Text 1: phản xạ nhanh hơn. Text 2: phản xạ như nhau; lợi thế là đối thủ KHÔNG QUEN.
+#CID E
+P The following text is William Wordsworth's 1807 poem "My Heart Leaps Up." My heart leaps up when I behold / A rainbow in the sky: / So was it when my life began; / So is it now I am a man; / So be it when I shall grow old, / Or let me die! / The Child is father of the Man; / And I could wish my days to be / Bound each to each by natural piety.
+Q According to the text, what does the speaker hope will happen when he is old?
++ A rainbow will give him the same joy that it gives him now.
+- He will have children who love nature as much as he does. || "The Child" là chính ông hồi nhỏ, không phải con ông.
+- He will understand what causes a rainbow to appear. || Ông nói về niềm vui, không nói về nguyên nhân.
+- A rainbow will remind him of a friend from his childhood. || Không nhắc tới người bạn nào.
+E "So was it... So is it now... So be it when I shall grow old": mong niềm vui ấy KHÔNG ĐỔI.
+#CID M
+P People who study a map of the Atlantic notice sooner or later that the coasts of Africa and South America look as if they would fit together. The idea that the two had once been joined was laughed at for years, because nobody could say how a continent might move. Then, in the 1950s and 1960s, scientists mapped the ocean floor. They found a long line of undersea mountains halfway between the two coasts, and they found that the rock grew steadily older the farther it lay from that line on either side. New floor was being made in the middle and pushed outward.
+Q According to the text, what did scientists learn about the rock of the Atlantic floor?
++ The rock nearest to the undersea mountains was the youngest.
+- The rock nearest to Africa was younger than the rest. || Gần châu Phi là xa dãy núi nhất, tức là GIÀ nhất.
+- All of the rock had been formed at about the same time. || "grew steadily older": tuổi khác nhau.
+- Most of the rock had come from the coast of South America. || Đá mới sinh ra ở GIỮA đại dương, không từ bờ.
+E "older the farther it lay from that line": càng gần dãy núi càng TRẺ.
+#COT E
+P In many cities, people who ride the same bus every morning never speak to one another. Psychologist Amara Lindqvist claims that riders would like to talk but stay silent because each of them believes that the others do not want to.
+Q Which finding, if true, would most directly support Lindqvist's claim?
++ On a survey, most riders said that they would enjoy a conversation but that the other riders would not.
+- On a survey, most riders said that they preferred reading to any kind of conversation. || Trái với ý "would like to talk".
+- On a survey, most riders said that they had taken the same bus for more than a year. || Chỉ cho biết họ đi lâu, không nói họ nghĩ gì.
+- On a survey, most riders said that the bus was too noisy for a conversation. || Đưa ra lý do KHÁC (ồn) cho sự im lặng.
+E Claim có hai vế: mình MUỐN nói chuyện, nhưng nghĩ người khác KHÔNG muốn. Đáp án có cả hai.
+#COT M
+P "There is no Frigate like a Book" is a poem by Emily Dickinson that was written around 1873. In the poem, Dickinson claims that even people without money can travel by reading.
+Q Which quotation from the poem most effectively illustrates the claim?
++ "This Traverse may the poorest take / Without oppress of Toll –"
+- "There is no Frigate like a Book / To take us Lands away" || Nói sách đưa ta đi xa, chưa nói tới người NGHÈO.
+- "Nor any Coursers like a Page / Of prancing Poetry –" || So trang thơ với ngựa chạy; không nhắc tiền bạc.
+- "How frugal is the Chariot / That bears the Human Soul –" || Khen cỗ xe giản dị, không nói AI đi được bằng nó.
+E "the poorest" = người không có tiền; "Without oppress of Toll" = không phải trả phí đường.
+#COQ M
+G bar
+T Average Number of Seeds Found in Traps Under Three Kinds of Trees (June)
+R Kind of tree|Seeds per trap
+R Trees visited by birds and bats|46
+R Trees visited by birds only|31
+R Trees visited by bats only|12
+P Students in Costa Rica set traps on the ground to catch the seeds that animals drop. They wanted to know how much birds and bats each contribute to the spread of seeds. Under some trees, they used nets to keep out bats; under others, they kept out birds; and some trees were left open to both. The students concluded that in June birds spread more seeds than bats do, noting that ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ traps under trees visited only by birds held 31 seeds on average, while those under trees visited only by bats held 12.
+- traps under trees visited by both birds and bats held 46 seeds on average, more than those under any other trees. || Cây có cả hai loài thì không tách được phần của chim và của dơi.
+- traps under trees visited only by bats held 12 seeds on average, while those under trees open to both held 46. || So dơi với cả hai loài, không so CHIM với DƠI.
+- traps under trees visited only by birds held 46 seeds on average, while those under trees visited only by bats held 31. || Đọc sai số: 46 là cây mở cho cả hai, 31 là chỉ chim.
+E Muốn so chim với dơi phải đặt hai cột "only" cạnh nhau: 31 và 12.
+#INF E
+P The first people to draw maps of the coast of Antarctica worked from ships. They drew what they could see, which was the edge of the ice. In many places, however, the ice reaches far out over the sea, and the land lies miles behind it. Only when radar could look through the ice were scientists able to draw the edge of the land itself. They found that the earlier maps had, in many places, made the land look ______
+Q Which choice most logically completes the text?
++ larger than it is.
+- colder than it is. || Bản đồ bờ biển không thể hiện nhiệt độ.
+- smaller than it is. || Mép băng nằm NGOÀI mép đất, nên vẽ theo băng thì đất to ra, không nhỏ đi.
+- higher than it is. || Đoạn nói về đường bờ, không nói về độ cao.
+E Băng vươn xa ra biển, đất nằm sau đó nhiều dặm: lấy mép băng làm bờ thì đất trông LỚN hơn thật.
+#INF M
+P Hundreds of cowrie shells have been found in ancient graves in central China, which is more than five hundred miles from the sea. Cowries do not live in rivers or lakes. They come from warm, shallow parts of the ocean, and the nearest such waters lie far to the south. The people who were buried with the shells had almost certainly never seen the places where they were gathered. The shells must therefore have been ______
+Q Which choice most logically completes the text?
++ carried a long way, perhaps passing through many hands.
+- made by local artists who had heard descriptions of them. || Đó là vỏ thật của loài sống ở biển, không phải đồ làm ra.
+- left behind by a sea that once covered central China. || Đoạn nói về nơi cowrie SỐNG, xa về phía nam, và vỏ nằm trong MỘ do người đặt vào.
+- thought to be of little value by those who buried them. || Đặt vào mộ và lấy từ rất xa cho thấy ngược lại.
+E Vỏ từ biển phương nam, người chết chưa từng tới đó: vỏ đã được CHUYỂN đi rất xa.
+#BOU E
+P Mozart wrote his first symphony when he was eight years ______ family was living in London at the time.
++ old. His
+- old his || Hai câu đầy đủ dính liền.
+- old, his || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- old and his, || Dấu phẩy sau "his" cắt từ sở hữu khỏi "family".
+E Hai câu đầy đủ: "Mozart wrote..." và "His family was living...": ngăn bằng dấu chấm.
+#BOU E
+P The Nile floods used to cover the fields of Egypt with rich mud every ______ since a great dam was finished in 1970, farmers there have had to buy fertilizer instead.
++ summer, but
+- summer but, || Dấu phẩy phải đứng TRƯỚC "but", không phải sau.
+- summer, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- summer || Hai câu dính liền, không có dấu hay từ nối.
+E Hai câu đầy đủ, ý trái nhau: dấu phẩy + but.
+#BOU M
+P In the 1920s, a young paleontologist in Frankfurt named Tilly ______ began to study how the brains of animals have changed by examining the insides of fossil skulls.
++ Edinger
+- Edinger, || Dấu phẩy cắt chủ ngữ khỏi động từ "began".
+- Edinger; || Dấu chấm phẩy không thể đứng giữa chủ ngữ và động từ.
+- Edinger: || Dấu hai chấm không thể đứng giữa chủ ngữ và động từ.
+E "a young paleontologist in Frankfurt named Tilly Edinger" là chủ ngữ; động từ "began" theo ngay sau, không dấu.
+#BOU M
+P A solar sail has no engine and carries no ______ is pushed through space by nothing more than sunlight pressing on a very thin sheet.
++ fuel; it
+- fuel, it || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- fuel it || Hai câu dính liền.
+- fuel; it, || Dấu phẩy sau "it" cắt chủ ngữ khỏi động từ "is pushed".
+E Hai câu đầy đủ, ý gắn chặt: nối bằng dấu chấm phẩy.
+#FSS E
+P The bark of some willow trees ______ a substance that people chewed to ease pain long before there was aspirin.
++ contains
+- contain || Chủ ngữ là "The bark" (số ít), không phải "trees".
+- have contained || Số nhiều, sai với "The bark".
+- containing || Không phải động từ chia thì; câu thiếu động từ chính.
+E Chủ ngữ "The bark" số ít; "of some willow trees" chỉ bổ nghĩa.
+#FSS M
+P When the two halves of the tunnel met under the mountain in 1870, the engineers found that ______ were less than three feet apart.
++ they
+- it || "the two halves" là số nhiều.
+- one || "one" không đi với "were".
+- this || "this" số ít, không đi với "were" và không rõ chỉ gì.
+E Thứ cách nhau chưa tới ba feet là "the two halves": số nhiều nên dùng "they".
+#FSS E
+P To find out how deep the lake is, ______
++ the students lowered a weighted rope from a boat.
+- a weighted rope was lowered from a boat by the students. || Sợi dây không phải kẻ muốn tìm hiểu độ sâu.
+- the lake had a weighted rope lowered into it. || Cái hồ không tự tìm độ sâu của mình.
+- there was a weighted rope that the students lowered. || "there" không phải người thực hiện mục đích.
+E "To find out..." cần chủ ngữ là NGƯỜI muốn tìm ra: "the students".
+#TRA E
+P Graphene is a sheet of carbon only one atom thick. It sounds like something that could be made only in an expensive laboratory. ______ the scientists who first separated it did so with ordinary sticky tape, which they used to peel thin layers from a piece of graphite.
++ In fact,
+- Therefore, || Việc dùng băng dính không phải kết quả của cảm giác "đắt tiền".
+- Meanwhile, || Không có hai việc xảy ra cùng lúc.
+- Similarly, || Câu sau TRÁI với điều người ta tưởng, không giống.
+E Tưởng phải có phòng thí nghiệm đắt tiền; THỰC RA chỉ dùng băng dính.
+#TRA M
+P Shop owners have learned that the first price a customer sees changes how later prices feel. A coat for three hundred dollars seems cheap after one that costs nine hundred. ______ many shops place their most expensive item near the door, even if they hardly ever sell one.
++ For this reason,
+- Nevertheless, || Đặt món đắt gần cửa là HỆ QUẢ của điều vừa nói, không trái với nó.
+- In contrast, || Hai câu không đối lập nhau.
+- At last, || Không có quá trình chờ đợi nào kết thúc.
+E Vì giá đầu tiên ảnh hưởng tới cảm nhận nên các tiệm đặt món đắt ở gần cửa: kết quả.
+#TRA M
+P The gas inside the sun is pulled inward by gravity. If nothing pushed back, the sun would collapse in less than an hour. ______ the heat made at its center pushes outward with exactly the same strength, so the sun keeps its size.
++ Instead,
+- For example, || Sức đẩy ra không phải ví dụ của việc sụp lại.
+- As a result, || Sức đẩy không phải kết quả của việc sụp (việc ấy không xảy ra).
+- Likewise, || Kéo vào và đẩy ra là hai lực NGƯỢC nhau.
+E Điều giả định (sụp lại) không xảy ra; THAY VÀO ĐÓ, nhiệt đẩy ra cân bằng với trọng lực.
+#SYN M
+N Dyslexia is a condition that makes reading difficult.
+N It has nothing to do with a person's intelligence.
+N Teachers once believed that children with dyslexia were lazy.
+N Children with dyslexia often have trouble connecting letters with sounds.
+N Lessons that practice letters and sounds together help many of them.
+Q The student wants to explain why a certain kind of lesson helps children with dyslexia. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Since children with dyslexia often have trouble connecting letters with sounds, lessons that practice the two together help many of them.
+- Dyslexia, a condition that makes reading difficult, has nothing to do with a person's intelligence. || Định nghĩa và điều chỉnh hiểu lầm; không nhắc bài học.
+- Teachers once believed that children with dyslexia were lazy, but lessons can help many of these children. || Không nói bài học LOẠI nào và vì sao có ích.
+- Children with dyslexia often have trouble connecting letters with sounds, which makes reading difficult for them. || Nêu khó khăn, thiếu bài học.
+E "why a certain kind of lesson helps": khó khăn (nối chữ với âm) + bài học luyện đúng chỗ đó.
+#SYN M
+N Raku is a kind of Japanese pottery that was first made in the sixteenth century.
+N Raku bowls were shaped by hand, not on a wheel.
+N They were taken from the oven while they were still glowing hot.
+N Celadon is a kind of pottery with a smooth green surface.
+N Celadon bowls were usually shaped on a wheel.
+Q The student wants to emphasize a difference in how raku and celadon bowls were shaped. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Raku bowls were shaped by hand, while celadon bowls were usually shaped on a wheel.
+- Raku bowls were taken from the oven while they were hot, while celadon bowls had a smooth green surface. || Nói về nung và màu, không nói về cách NẶN.
+- Raku, which was first made in the sixteenth century, and celadon are both kinds of pottery. || Nêu điểm GIỐNG, không nêu khác biệt.
+- Raku bowls were not shaped on a wheel, and they were still glowing when they were taken from the oven. || Không nhắc celadon nên không có so sánh.
+E "difference in how... shaped": bằng tay / trên bàn xoay, có đủ hai loại.

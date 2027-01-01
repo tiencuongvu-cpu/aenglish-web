@@ -1,0 +1,216 @@
+#WIC E
+P Ernest Shackleton's ship was caught in the ice near Antarctica in 1915 and slowly crushed. His men lived on the floating ice for months, far from any land. Shackleton gave each of them something to do every day. They cooked, mended clothes, and played football on the snow. He knew that idle men would begin to think about their danger. The work was useful, but his real aim was to keep their spirits ______.
++ high
+- quiet || Mục đích là giữ tinh thần, không phải giữ im lặng.
+- secret || Không có gì phải giấu.
+- equal || Không bàn sự ngang bằng giữa họ.
+E Bận rộn để khỏi nghĩ tới nguy hiểm: giữ tinh thần LẠC QUAN ("keep spirits high").
+#WIC E
+P The bagel shop on the corner opens at five in the morning, and by six there is a line down the street. The owner has been offered a larger shop many times. He always says no. He can make eight hundred good bagels a night, he says, and he could make two thousand bad ones. He would rather sell fewer and keep the ______ of every customer who walks in.
++ trust
+- money || Bán ít hơn thì không phải để giữ tiền của khách.
+- name || Không nói ông ghi tên khách.
+- place || Không nói giữ chỗ cho khách.
+E Thà bán ít mà ngon: giữ LÒNG TIN của khách.
+#WIC M
+P Harriet Tubman escaped from slavery in 1849 and then did what few who had escaped would do. She went back. She made about thirteen trips and led some seventy people north by night. She liked to begin on a Saturday, because newspapers did not print notices about runaways on Sundays. That gave her party a whole day before anyone began to look for it. The choice of the day was no accident. It was part of a careful ______.
++ plan
+- joke || Việc này hết sức nghiêm túc.
+- habit || "no accident", "careful": có tính toán, không phải thói quen.
+- rule || Không có ai đặt ra luật; đây là tính toán của riêng bà.
+E Chọn thứ Bảy để có thêm một ngày: một KẾ HOẠCH cẩn thận.
+#WIC M
+P The film director Yasujiro Ozu put his camera very low, about as high as the eyes of a person who is sitting on the floor. In the Japanese homes that he filmed, this is how a guest would see the room. Other directors moved their cameras about in order to excite the audience. His hardly ever moved. He seemed to ask the audience not to chase the story but to sit down and ______ it.
++ watch
+- change || Khán giả không thay đổi câu chuyện.
+- fear || Không có gì đáng sợ trong các cảnh tĩnh lặng ấy.
+- tell || Khán giả không phải người kể.
+E Máy quay đứng yên như một vị khách ngồi: mời người xem ngồi xuống và NGẮM.
+#WIC H
+P Every guidebook to the town mentions its famous cake, which is said to be made from a secret recipe four hundred years old. A curious baker once compared the cake with the recipe in the town's oldest cookbook. The two had hardly anything in common. Sugar had been added when it became cheap, and chocolate when it became popular. The name had never changed, and so nobody had noticed that the cake ______.
++ had
+- was || "the cake was" không đối lại với "the name had never changed".
+- would || Không hợp: thay đổi đã xảy ra trong quá khứ.
+- should || Không bàn việc bánh nên hay không nên thay đổi.
+E "The name had never changed... the cake HAD (changed)": tên vẫn vậy mà bánh đã khác.
+#TSP M
+P The following text is from John Greenleaf Whittier's 1866 poem "Snow-Bound." The sun that brief December day / Rose cheerless over hills of gray, / And, darkly circled, gave at noon / A sadder light than waning moon.
+Q Which choice best states the main purpose of the text?
++ To present a winter day as gloomy and short of light
+- To present a winter day as a welcome time of rest || "cheerless", "sadder": không hề dễ chịu.
+- To compare the beauty of the sun with that of the moon || Không khen vẻ đẹp; mặt trời còn buồn hơn trăng khuyết.
+- To explain why the sun rises later in December || Không giải thích thiên văn.
+E "brief", "cheerless", "gray", "sadder light": ngày đông ẢM ĐẠM, thiếu sáng.
+#TSP M
+P A cat that falls from the seventh floor is often less badly hurt than one that falls from the second. **The reason lies in the time that the fall takes.** A cat turns itself in the air until its feet point down, and then, if it has time, it spreads its legs like a flying squirrel. The air slows it, and its body relaxes before it lands. A cat that falls from a low window hits the ground before it is ready.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It introduces an explanation of a surprising fact.
+- It introduces a second fact that disagrees with the first. || Câu này nêu LÝ DO, không phải sự kiện trái ngược.
+- It gives an example of a cat that was badly hurt by a fall. || Không có con mèo cụ thể nào.
+- It describes an experiment in which cats were studied. || Không nhắc thí nghiệm nào.
+E Câu 1: sự thật lạ; câu in đậm: "The reason lies in..." mở ra lời GIẢI THÍCH.
+#CTC M
+P1 Children today cannot read a paper map. They follow a voice from a telephone and have no idea where they are. Schools should teach map reading again, as they did when I was young.
+P2 A telephone tells you to turn left, but it never tells you what you have passed. When people in one study walked through a strange city with a paper map, they could draw the streets afterward. Those who had followed a telephone could not. They had arrived, but they had not learned the way.
+Q Based on the texts, what would the authors of both texts most likely agree about?
++ People who follow directions from a telephone learn little about where they are.
+- People who follow directions from a telephone often fail to arrive. || Text 2: "They had arrived".
+- Schools have always taught children to read a paper map well. || Text 1 nói trường học đã THÔI dạy.
+- Children are better than adults at drawing the streets of a strange city. || Không đoạn nào so sánh trẻ em với người lớn.
+E Text 1: "have no idea where they are"; Text 2: "they had not learned the way" → cùng ý.
+#CID M
+P The following text is from Nathaniel Hawthorne's 1851 novel "The House of the Seven Gables." These are its opening lines. Half-way down a by-street of one of our New England towns stands a rusty wooden house, with seven acutely peaked gables, facing towards various points of the compass, and a huge, clustered chimney in the midst.
+Q According to the text, what is true of the house?
++ It is built of wood and has a large chimney at its center.
+- It is built of stone and stands by itself outside a town. || "wooden", và nằm trên một con phố nhỏ trong thị trấn.
+- It is a new house that has been painted the color of rust. || "rusty" ở đây tả vẻ cũ kỹ; không nói nhà mới hay được sơn.
+- It has seven chimneys that point in different directions. || Bảy cái là "gables" (đầu hồi); ống khói chỉ có một.
+E "wooden house", "a huge, clustered chimney in the midst" (ở giữa).
+#CID M
+P The Inca ruled a long, mountainous country without horses and without writing. Messages were carried by runners called chasquis, who waited in small huts along the road. A runner who was coming near a hut blew on a shell. The next man came out, ran beside him for a short way, and learned the message by heart. Then he ran on alone. In this way, news could travel about two hundred kilometers in a day, and no one had to run for more than a few of them.
+Q According to the text, why did the next runner run beside the one who had arrived?
++ He needed to hear the message and remember it.
+- He needed to show the other man the way to the hut. || Người kia vừa chạy tới chòi, không cần chỉ đường.
+- He needed to bring the other man something to eat. || Không nói tới thức ăn.
+- He needed to check that the message had been written down. || "without writing": không có chữ viết.
+E "ran beside him for a short way, and learned the message by heart": để NGHE và THUỘC lời nhắn.
+#COT M
+P At many schools, children throw away most of the vegetables that they are given at lunch. Teacher and researcher Anneke Dahl claims that children are more willing to eat vegetables if they have helped to grow them.
+Q Which finding, if true, would most directly support Dahl's claim?
++ Children who had worked in a school garden ate more of the carrots at lunch than children who had not.
+- Children who had worked in a school garden ate fewer of the carrots at lunch than children who had not. || Ngược với giả thuyết.
+- Children who had worked in a school garden could name more kinds of vegetables than children who had not. || Biết tên không có nghĩa là chịu ăn.
+- Children who had worked in a school garden said that they liked working outdoors more than in a classroom. || Nói về chỗ học, không nói về việc ăn rau.
+E "grow them" → làm vườn; "more willing to eat" → ăn NHIỀU cà rốt hơn.
+#COT M
+P "Sonnet 27" is a 1609 poem by William Shakespeare. A student claims that the speaker's mind stays busy at night even when his body is at rest.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "But then begins a journey in my head / To work my mind, when body's work's expired"
+- "Weary with toil, I haste me to my bed, / The dear repose for limbs with travel tired" || Chỉ nói thân thể mệt và đi nằm.
+- "Looking on darkness which the blind do see" || Tả bóng tối, chưa nói tâm trí làm việc khi thân nghỉ.
+- "Makes black night beauteous, and her old face new" || Nói đêm đẹp lên.
+E "a journey in my head / To work my mind, when body's work's expired": thân NGHỈ, trí LÀM VIỆC.
+#COQ M
+T Umbrellas Sold at a Station Shop in One Week
+R Day|Weather|Price|Umbrellas sold
+R Monday|Rain|$12|40
+R Tuesday|Sun|$12|3
+R Wednesday|Rain|$18|38
+R Thursday|Sun|$6|4
+P The manager of a station shop believed that she sold more umbrellas when she made them cheaper. She changed the price several times in one week and wrote down what happened. At the end of the week, she changed her mind. It was the weather and not the price that mattered, she decided, because on the two rainy days she had sold ______
+Q Which choice most effectively uses data from the table to complete the text?
++ 40 umbrellas at $12 and 38 at $18, although the price had gone up by half.
+- 3 umbrellas at $12 and 4 at $6, although the price had been cut in half. || Đó là hai ngày NẮNG.
+- 40 umbrellas at $12 and 3 at $12, although the price had stayed the same. || Một ngày mưa, một ngày nắng; câu đang nói "two rainy days".
+- 38 umbrellas at $6 and 4 at $18, although the price had been higher on a dry day. || Sai số liệu: đảo giá của thứ Tư và thứ Năm.
+E Hai ngày mưa: thứ Hai 40 cái ($12), thứ Tư 38 cái ($18): giá tăng mà vẫn bán gần bằng.
+#INF M
+P Ferdinand Magellan set out in 1519 to sail around the world, and he was killed in the Philippines before he could finish. His ship went home without him. But there was a man on board called Enrique, whom Magellan had bought years earlier in Southeast Asia and had taken to Europe by sailing west around Africa. When the ship reached the Philippines from the other side, Enrique found that the people on shore could understand him. He had, it seems, ______
+Q Which choice most logically completes the text?
++ nearly closed the circle of the world already.
+- learned the language of the islands on the ship. || Người trên đảo hiểu tiếng mẹ đẻ của ông: ông đã về gần quê, không phải học trên tàu.
+- been in the Philippines on an earlier voyage with Magellan. || Không có thông tin nào như vậy.
+- taught the sailors to speak with people on shore. || Không nói ông dạy ai.
+E Đi về phía tây tới châu Âu, rồi lại đi về phía tây mà gặp người hiểu tiếng mình: gần như đã ĐI TRỌN một vòng trái đất.
+#INF M
+P Two shops on the same street sold the same lamp. In the first, it stood beside a lamp that cost twice as much. In the second, it stood alone. The price was the same in both shops. At the end of a month, the first shop had sold none of the expensive lamps, but it had sold three times as many of the others as the second shop had. The owner was not sorry that she had bought the expensive lamps. They had made the other lamp look ______
+Q Which choice most logically completes the text?
++ cheap.
+- old. || Không nói tuổi của đèn.
+- bright. || Không nói độ sáng.
+- expensive. || Ngược: đứng cạnh cái đắt gấp đôi thì nó trông rẻ.
+E Cùng giá mà đứng cạnh cái đắt gấp đôi → trông RẺ → bán gấp ba.
+#BOU E
+P The poet Basho walked more than a thousand miles through the north of Japan, and he carried very little with ______ paper, ink, a raincoat, and the gifts that his friends would not let him refuse.
++ him:
+- him; || Phần sau là danh sách danh từ, không phải câu độc lập.
+- him || Thiếu dấu giữa câu trọn vẹn và danh sách.
+- him. || Danh sách đứng một mình là mảnh câu.
+E "he carried very little with him" trọn vẹn → dấu hai chấm → liệt kê.
+#BOU M
+P Ashoka, an emperor who ruled most of India more than two thousand years ______ had his laws cut into tall stone pillars so that travelers could read them by the road.
++ ago,
+- ago || Phần giải thích "an emperor who..." phải đóng bằng dấu phẩy.
+- ago; || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "had".
+- ago, he || "he" là chủ ngữ thừa.
+E "Ashoka, [an emperor who... ago], had his laws cut...": đủ hai dấu phẩy.
+#BOU E
+P Mail still reaches the cabin at the top of the pass, but nobody drives it there. In summer, it goes up by ______ in winter, a neighbor takes it on skis.
++ mule;
+- mule, || Dấu phẩy không nối được hai câu độc lập.
+- mule || Hai câu dính liền.
+- mule, and, || Dấu phẩy sau "and" cắt liên từ khỏi cụm "in winter" một cách không cần thiết; cấu trúc ", and," sai ở đây.
+E Hai câu độc lập cân nhau ("In summer...; in winter..."): dấu chấm phẩy.
+#BOU M
+P Although the painter J. M. W. Turner left hundreds of pictures to the ______ asked that they be hung together in one building, nearly two hundred years passed before most of them were.
++ nation and
+- nation, and, || Hai dấu phẩy quanh "and" cắt cụm động từ "left... and asked".
+- nation; and || Trong mệnh đề "Although", "left" và "asked" chung chủ ngữ: không dùng dấu chấm phẩy.
+- nation. And || Cắt ngang mệnh đề phụ, để lại mảnh câu "Although...".
+E "Turner left... and asked...": một chủ ngữ, hai động từ, không cần dấu.
+#FSS E
+P Dreams seldom last beyond breakfast. My aunt keeps a notebook beside her bed. Whenever she wakes from a dream, she writes it down before she ______ it.
++ forgets
+- forgot || "keeps", "wakes", "writes": thói quen ở hiện tại.
+- will forget || Sau "before" chỉ thời gian không dùng "will".
+- forgetting || Không phải động từ chia thì.
+E Thói quen hiện tại, ngôi thứ ba số ít: "forgets".
+#FSS M
+P The two museums agreed to share the painting, and each year it travels by truck from one to the other. Both of ______ say that the other one hangs it too close to the window.
++ them
+- they || Sau giới từ "of" dùng dạng tân ngữ.
+- their || "their" cần danh từ theo sau.
+- it || Phải chỉ hai bảo tàng (số nhiều).
+E "Both of" + đại từ tân ngữ số nhiều → "them".
+#FSS M
+P Some works of art are never finished. The sculptor Auguste Rodin worked on one pair of doors for thirty-seven years and never delivered ______
++ them.
+- it. || "doors" là số nhiều.
+- those ones. || Không có nhóm cửa nào khác để phân biệt.
+- its. || "its" là tính từ sở hữu, cần danh từ theo sau.
+E "one pair of doors": vật được giao là "doors" → "them".
+#TRA E
+P The old theater has no heating, and the seats are made of wood. In January, you can see the breath of the actors. ______ every ticket for the winter plays is sold by October. People bring blankets.
++ Nevertheless,
+- Therefore, || Lạnh và ghế cứng không phải lý do để bán hết vé.
+- For example, || Việc hết vé không phải ví dụ về cái lạnh.
+- Similarly, || Hai câu trái nhau.
+E Lạnh và ghế gỗ THẾ MÀ vé hết từ tháng Mười: nhượng bộ.
+#TRA M
+P In the 1880s, George Westinghouse wanted to send electricity over long distances, and the kind of current that Thomas Edison sold would not do. It lost its strength within a mile or two. ______ Westinghouse bought the rights to Nikola Tesla's motor, which ran on a different kind of current, and built his system around it.
++ So
+- Otherwise, || Không có nghĩa "nếu không thì".
+- Likewise, || Không so sánh hai việc giống nhau.
+- Still, || Việc mua bản quyền là kết quả, không phải nhượng bộ.
+E Dòng điện của Edison không đi xa được → NÊN Westinghouse mua phát minh của Tesla.
+#TRA M
+P Piet Mondrian is known for paintings that are made of nothing but straight black lines and blocks of red, yellow, and blue. He did not begin that way. ______ he painted windmills, rivers, and trees, and he was good at them.
++ As a young man,
+- As a result, || Vẽ cối xay gió không phải kết quả của việc ông không bắt đầu như vậy.
+- After all this, || Việc vẽ phong cảnh xảy ra TRƯỚC.
+- In the same style, || Phong cảnh khác hẳn các ô màu.
+E "He did not begin that way" → thời TRẺ ông vẽ cối xay, sông, cây.
+#SYN M
+N Cleopatra VII was the last queen of ancient Egypt.
+N Her family had come from Macedonia, in northern Greece.
+N The family ruled Egypt for almost three hundred years.
+N According to an ancient writer, she was the first of them to learn the Egyptian language.
+N She is said to have spoken nine languages.
+Q The student wants to point out something that made Cleopatra different from the other rulers in her family. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Cleopatra was the first ruler in her family to learn Egyptian, although the family had ruled Egypt for almost three hundred years.
+- Cleopatra's family, which came from Macedonia, in northern Greece, ruled Egypt for almost three hundred years. || Nói về cả gia đình, không nói điểm KHÁC của bà.
+- Cleopatra, who is said to have spoken nine languages, was the last queen of ancient Egypt. || Không so bà với các vua khác trong gia đình.
+- Cleopatra belonged to a family that had come to Egypt from Macedonia almost three hundred years earlier. || Điểm chung của cả họ.
+E "different from the other rulers in her family": bà là người ĐẦU TIÊN học tiếng Ai Cập.
+#SYN M
+N Jane Addams opened Hull House in Chicago in 1889.
+N It was a large house in a poor part of the city where many immigrants lived.
+N It offered classes, a kitchen, and a place for the children of working mothers.
+N About two thousand people came every week.
+N Addams received the Nobel Peace Prize in 1931.
+Q The student wants to describe what Hull House did for the people who lived near it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Hull House gave its immigrant neighbors classes, a kitchen, and a place for the children of working mothers.
+- Hull House, which Jane Addams opened in 1889, was a large house in a poor part of Chicago. || Nói ở đâu, khi nào; không nói nó LÀM gì cho dân.
+- Jane Addams, who opened Hull House in Chicago, received the Nobel Peace Prize in 1931. || Nói về giải thưởng.
+- About two thousand people came every week to Hull House, which was opened in 1889. || Nói số người, không nói họ được giúp gì.
+E "what it did": lớp học, bếp ăn, chỗ GIỮ TRẺ.

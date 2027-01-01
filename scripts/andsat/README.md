@@ -17,13 +17,14 @@ Site: `public/andsat` (static). Open `/andsat`.
 
 ## Bank releases (codes and tests keep their questions)
 
-- `bank.json` lists what each release holds. A `SET-` code draws only from the release it was made in (`-V2` at the end; none = release 1), and mock tests draw math from release 1.
+- `bank.json` lists what each release holds. A `SET-` code draws only from the release it was made in (`-V2` at the end; none = release 1), mock tests 1 to 24 and math tests draw math from release 1.
+- Math of mock tests from 25 on is a fixed list in `MOCKM` (`js/engine.js`). After adding a new test's three files and running `build-rw.js`, run `node scripts/andsat/mock-math.js`: it picks from the newest release the templates that lower-numbered tests used least, never touches a test that is already listed, and adds fingerprints to `mock-hash.json`. `check-engine.js` fails if a live mock test, math test 1-20 or sample code changes. Never edit or delete a line of `MOCKM` or `mock-hash.json` for a test that is live. The easier Module 2 counts half, since each student sees only one of the two.
 - After adding practice questions or templates: `node scripts/andsat/freeze.js && node scripts/andsat/build-rw.js`. The build fails until that is done, and fails if older questions were removed. After a merge conflict in `bank.json` or `const BANK` in `js/engine.js`, take main's version of both and run it again.
 - Never change the skill or difficulty of a question that is live: it moves the question in old codes.
 
 ## Math
 
-- `public/andsat/js/mathgen.js`: 281 templates over the 19 math skills. A question is template id + seed (`m.<tpl>.<seed>`, `.s` = typed answer), and the answer is computed, never typed in.
+- `public/andsat/js/mathgen.js`: 378 templates over the 19 math skills. A question is template id + seed (`m.<tpl>.<seed>`, `.s` = typed answer), and the answer is computed, never typed in.
 - New template: `t(id, skill, 'E|M|H|X', k => ({ q, fig, a, w: [[wrong, why], ...], s: [steps], tip, d: desmos, think, spr, ok }))`. Every wrong choice says why it is wrong; `ok` checks the answer a second way; `k.need(...)` retries with other numbers. `MORE` adds a quick method, Desmos method or way of thinking to older templates.
 - Never rename or reuse a template id: saved mistakes and set codes point to it. New templates go at the very end of the list.
 - `node scripts/andsat/check-math.js` makes 600 questions per template; `check-math.js 0/4` ... `3/4` run a quarter each, side by side.

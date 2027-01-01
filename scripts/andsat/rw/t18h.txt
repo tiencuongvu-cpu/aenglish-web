@@ -1,0 +1,214 @@
+#WIC X
+P The council's defenders point out that it consulted the public before it closed the library. So it did. It invited letters, received nine hundred, and thanked each of the writers by name. But the contract for clearing the shelves, as we now know, had been signed eleven days before the first invitation went out. A consultation held under such conditions is not dishonest, exactly; every letter may well have been read. It is merely ______.
++ futile
+- mendacious || Dối trá: câu nói rõ "not dishonest, exactly".
+- perfunctory || Qua loa: mỗi thư đều có thể đã được đọc, mỗi người được cảm ơn bằng tên; làm kỹ nhưng vô ích.
+- premature || Quá sớm: ngược lại, hỏi ý kiến khi đã quyết là quá muộn.
+E Việc đã quyết trước mười một ngày, nên hỏi ý kiến dù cẩn thận cũng không còn tác dụng gì: futile.
+#WIC X
+P Translators of the poem have always apologized for its last line, which reads, in the original, like a remark made by someone putting on a coat. Most have quietly improved it. The latest translator does not. She renders it as flatly as she found it, and readers who know the older versions have complained of a loss of grandeur. What they have lost, she replies, was never the poet's; the grandeur was ______, and a translator's first duty is to give back what does not belong to her.
++ interpolated
+- understated || Nói giảm: câu gốc mới là câu bình thản; sự hùng tráng thì ngược lại.
+- inimitable || Không bắt chước được: nó do chính các dịch giả thêm vào.
+- warranted || Chính đáng: trái với lời cô nói rằng nó không thuộc về nhà thơ.
+E "was never the poet's", "Most have quietly improved it": sự hùng tráng do người dịch chèn vào, interpolated.
+#WIC H
+P Historians have made much of the fact that the general slept soundly on the night before the battle. Some call it courage and some call it vanity. His doctor's diary, published last year, records that he had been given a sleeping draft at nine o'clock, against his wishes. The famous calm need not, of course, have been altogether false. But as evidence of his character it has been ______, and biographers will have to look for the man elsewhere.
++ compromised
+- corroborated || Được chứng thực: cuốn nhật ký làm yếu bằng chứng, không làm mạnh.
+- exaggerated || Bị phóng đại: ông đúng là ngủ ngon; vấn đề là giấc ngủ ấy không còn chứng minh được gì.
+- fabricated || Bị bịa: "need not... have been altogether false".
+E Ông ngủ vì thuốc, nên giấc ngủ không còn là bằng chứng đáng tin: compromised.
+#WIC X
+P It is a curious property of the philosopher's style that it can be summarized only at the cost of making it look foolish. Each sentence corrects the one before; the qualifications are not ornaments hung upon the argument but the argument itself. A student who reports that he "believes in progress" has said nothing false. She has simply removed everything that made the belief worth ______, as one might describe a bridge by mentioning the two banks.
++ holding
+- abandoning || Từ bỏ: điều bị lược đi là cái làm niềm tin có giá trị, không phải cái làm nó đáng bỏ.
+- simplifying || Đơn giản hóa: chính việc đơn giản hóa đã làm hỏng nó.
+- disputing || Tranh cãi: hình ảnh cây cầu cho thấy phần bị mất là phần nâng đỡ, tức cái làm niềm tin đứng vững, không phải cái để người ta cãi.
+E Bỏ các điều kiện đi như tả cây cầu chỉ bằng hai bờ: mất phần cốt yếu làm niềm tin đáng có, worth holding.
+#WIC H
+P Submarine crews of the last century were chosen for their courage, and many of them proved unbearable to live with. The navies learned, at some cost, to ask for something else. A man who is brave once a year may tap his foot every day. The candidates now preferred are those whom their friends describe as easygoing, or even dull. In a steel tube three hundred feet down, it turns out, the ______ virtues are the ones that keep the peace.
++ unassuming
+- martial || Thuộc về chiến trận: đó là tiêu chuẩn cũ (lòng dũng cảm) đã gây rắc rối.
+- solitary || Ưa một mình: thủy thủ phải sống chung; "easygoing" là dễ chung đụng.
+- conspicuous || Nổi bật: ngược với "easygoing, or even dull".
+E "easygoing, or even dull": đức tính lặng lẽ, không phô trương, unassuming.
+#TSP X
+P The following text is from Herman Melville's 1853 short story "Bartleby, the Scrivener." I have known very many of them, professionally and privately, and if I pleased, could relate divers histories, at which good-natured gentlemen might smile, and sentimental souls might weep. But I waive the biographies of all other scriveners for a few passages in the life of Bartleby, who was a scrivener of the strangest I ever saw or heard of.
+Q Which choice best states the main purpose of the text?
++ To stress how unusual one man was by passing over many others whose stories would have been worth telling
+- To persuade the reader that scriveners as a group have led more interesting lives than is generally supposed || Các chuyện ấy chỉ được nhắc để gạt sang một bên.
+- To explain that the narrator knew Bartleby better than he knew the other scriveners who had worked for him || Không so mức độ quen biết; chỉ nói Bartleby lạ nhất.
+- To warn the reader that a story about Bartleby will be less amusing and less moving than stories about others || Người kể không nói chuyện Bartleby kém hay hơn.
+E Các chuyện khác khiến người ta cười và khóc được, thế mà ông bỏ hết ("I waive") vì Bartleby: cách nói ấy cho thấy Bartleby lạ đến đâu.
+#TSP X
+P Psychologists have shown that people asked to judge a stranger's honesty do scarcely better than chance. They have also shown that people are confident of these judgments, and that the confident do no better than the rest. It would be natural to conclude that the faculty is worthless. **But the experiments, as Hedda Lindqvist points out, forbid the one thing that people outside laboratories always do, which is to ask someone else.** Her own volunteers, allowed to talk for five minutes with others who had watched the same stranger, were right three times in four. What had been measured before was not how well people judge but how well they judge alone.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It identifies a feature of earlier studies that limits what can properly be concluded from them.
+- It concedes that people outside laboratories judge honesty no better than people inside them do. || Ngược lại: ngoài phòng thí nghiệm người ta hỏi nhau, và nhờ vậy đoán tốt hơn.
+- It presents a finding of Lindqvist's that contradicts the results that earlier studies had obtained. || Cô không bác kết quả cũ (câu cuối công nhận chúng đo việc đoán một mình); phát hiện của cô nằm ở câu sau.
+- It explains why the volunteers in earlier studies were so confident of the judgments they had made. || Đoạn không giải thích sự tự tin.
+E Câu in đậm chỉ ra điều kiện của thí nghiệm cũ (cấm hỏi người khác), nên kết luận "vô dụng" đi quá xa.
+#CTC X
+P1 Literary critic Anselm Oduya holds that a novel should be read without regard to its author's life. The work, once finished, says what it says. To look for the author behind it, he argues, is to stop reading and begin to gossip.
+P2 I agree that a reader who knows nothing of an author's life may understand a novel perfectly well. I agree, too, that much of what passes for biography is gossip. But consider the novel published in 1951 under the name of a retired colonel, whose tender account of the war was much admired. When it emerged that the author had never been a soldier, not a word of the book had altered, and yet no one could read it as before. If the work says only what it says, this ought not to have happened.
+Q Based on the texts, how does the author of Text 2 respond to Oduya's position?
++ By accepting some of what might be said in its favor while presenting a case that its central claim cannot explain
+- By rejecting it on the grounds that a novel cannot be understood by readers who know nothing about its author || Text 2 nói người đọc ấy vẫn hiểu rất tốt.
+- By arguing that it is correct about novels in general but not about novels that are based on their authors' lives || Viên đại tá không hề là lính: cuốn sách không dựa trên đời tác giả, và Text 2 dùng nó để thử toàn bộ quan điểm.
+- By showing that Oduya himself has been unable to read certain novels without regard to their authors' lives || Text 2 nói "no one could read it as before", không nói riêng Oduya.
+E Hai lần "I agree", rồi "But consider": một trường hợp mà nguyên tắc "The work says what it says" không giải thích nổi.
+#CID X
+P The following text is from F. Scott Fitzgerald's 1925 novel The Great Gatsby. In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind ever since. "Whenever you feel like criticizing anyone," he told me, "just remember that all the people in this world haven't had the advantages that you've had." . . . In consequence, I'm inclined to reserve all judgements, a habit that has opened up many curious natures to me and also made me the victim of not a few veteran bores.
+Q Based on the text, how does the narrator regard his habit of reserving judgment?
++ As something that has brought him both rewarding and tiresome acquaintances
+- As something that he has often tried to give up since his father's death || Đoạn không nói cha đã mất hay anh muốn bỏ thói quen.
+- As something that has protected him from the criticism of other people || Lời khuyên là về việc anh chê người khác.
+- As something that others have advised him to practice with greater care || Không có lời khuyên nào khác ngoài lời người cha.
+E "opened up many curious natures to me" là được; "the victim of not a few veteran bores" là mất. Hai mặt của cùng một thói quen.
+#CID X
+P The tattooed man whose body was found in the ice of the Alps in 1991 had sixty-one marks on his skin, nearly all of them short parallel lines. They are not placed where anyone would have seen them. They lie along the lower back, behind the knee, and beside the ankle, and X-rays show that the joints beneath these places were worn. It has been proposed that the marks are the traces of a treatment for pain. The proposal is attractive, and it may well be true. But a man of forty-five who had walked the mountains all his life would have had few joints that were not worn, and a line drawn almost anywhere on him might have been called a cure.
+Q Which choice best states the main idea of the text?
++ The marks may have been a treatment for pain, but their position over worn joints is weaker evidence for this than it first appears to be.
+- The marks cannot have been a treatment for pain, since the joints of a man who walked in the mountains would have been worn in any case. || Quá mạnh: "it may well be true".
+- The marks were probably a treatment for pain, since they were made in places where decoration would not have been seen by others. || Đoạn dành phần kết để làm yếu lập luận này.
+- The marks were made in many parts of the body because nearly all of the joints of the man on whom they were found had become worn. || Suy diễn: tác giả nói khớp mòn ở khắp nơi để chỉ ra rằng vị trí không chứng minh được gì.
+E Tác giả để ngỏ giả thuyết nhưng chỉ ra: khớp nào cũng mòn thì vạch ở đâu cũng "trúng" khớp mòn.
+#COT X
+P Linguists have observed that languages spoken by many people tend to have simpler word endings than languages spoken by few. Historian Marek Zielonka argues that size as such has no effect. What simplifies a language, he maintains, is the number of adults who learn it as a second language, since adults have trouble with endings that children master easily; large languages are simple only because they have usually had many such learners.
+Q Which finding, if true, would most strongly support Zielonka's argument?
++ A language that spread to millions of speakers only through the growth of its own population has kept endings as complex as those of its smallest neighbors.
+- A language spoken by a few hundred people has endings more complex than those of any of the large languages that are spoken in the surrounding region. || Hợp với cả quan sát ban đầu (nhỏ thì phức tạp), không phân biệt được hai cách giải thích.
+- A language that has been learned by many adults has more words of foreign origin than languages that have been learned mainly by children. || Nói về từ vựng, không phải đuôi từ.
+- A language that lost its endings over several centuries gained speakers during the same period, both by conquest and by the growth of its population. || Quy mô và người học trưởng thành cùng tăng, nên không tách được hai nguyên nhân.
+E Cần tách hai yếu tố: ngôn ngữ lớn mà KHÔNG có người lớn học thêm. Nó vẫn phức tạp thì quy mô không phải nguyên nhân.
+#COT X
+P "Sonnet 116" is a poem by William Shakespeare that was published in 1609. A student claims that the speaker acknowledges that time destroys physical beauty but denies that it has power over love.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Love's not Time's fool, though rosy lips and cheeks / Within his bending sickle's compass come"
+- "Love alters not with his brief hours and weeks, / But bears it out even to the edge of doom" || Có vế phủ nhận quyền của thời gian đối với tình yêu, nhưng không nhắc tới sắc đẹp bị tàn phá.
+- "O no! it is an ever-fixed mark / That looks on tempests and is never shaken" || Tình yêu vững trước giông bão; không nói tới thời gian hay sắc đẹp.
+- "love is not love / Which alters when it alteration finds, / Or bends with the remover to remove" || Tình yêu không đổi khi gặp thay đổi; không nói rõ sắc đẹp tàn phai vì thời gian.
+E "rosy lips and cheeks" nằm trong tầm lưỡi hái của Thời gian (sắc đẹp mất), nhưng "Love's not Time's fool".
+#COQ X
+T Average Household Income and Household Size
+R Region|Average income, 1990|Average income, 2020|People per household, 1990|People per household, 2020
+R Lowmoor|40,000|42,000|4.0|2.8
+R Highfell|40,000|48,000|2.5|3.0
+P A report concluded that families in Highfell had prospered between 1990 and 2020 while those in Lowmoor had stood nearly still, since average household income rose by 8,000 in the one and by only 2,000 in the other. Economist Imani Sefu warned that a household is not a person. An income that is shared among fewer people goes further, she observed, and once this is taken into account, the report's conclusion is reversed: ______
+Q Which choice most effectively uses data from the table to complete Sefu's argument?
++ income per person rose from 10,000 to 15,000 in Lowmoor, whereas in Highfell it remained at 16,000.
+- households in Lowmoor shrank from 4.0 people to 2.8, whereas those in Highfell grew from 2.5 people to 3.0. || Đúng dữ liệu, nhưng mới là nguyên liệu; chưa cho thấy thu nhập mỗi người đảo ngược kết luận.
+- income per person in 2020 was 16,000 in Highfell, whereas in Lowmoor it was only 15,000. || Cho thấy Highfell vẫn cao hơn, không cho thấy bên nào đã tiến lên.
+- average household income in 2020 was 48,000 in Highfell and 42,000 in Lowmoor, although it had been the same in both in 1990. || Nhắc lại lập luận của bản báo cáo.
+E Chia cho số người: Lowmoor 40.000/4 = 10.000 rồi 42.000/2,8 = 15.000; Highfell 40.000/2,5 = 16.000 rồi 48.000/3 = 16.000.
+#INF X
+P Of the clay soldiers buried near the tomb of China's first emperor, no two have the same face, and it has often been said that each must be the portrait of a real man. A team that measured the ears of eighty of the figures found that no two of these were alike either. Ears differ from person to person, so the finding was at first thought to settle the question. But the workshops are known to have made the heads from a small number of molds, adding clay by hand to finish the features, and any two ears that are finished by hand will differ. The measurements thus ______
+Q Which choice most logically completes the text?
++ are what one would expect to find whether the figures were portraits or not.
+- prove that the workshops did not make the heads from molds as had been supposed. || Việc dùng khuôn "are known"; tai khác nhau do hoàn thiện bằng tay.
+- show that the figures were finished by a larger number of workers than had been thought. || Không có dữ liệu nào về số thợ.
+- suggest that the faces were portraits even though the ears were invented by the workers. || Lập luận không ủng hộ việc gương mặt là chân dung.
+E Tai khác nhau xảy ra trong cả hai trường hợp (chân dung, hoặc nặn tay từ khuôn), nên số đo không phân biệt được.
+#INF X
+P Postal codes were introduced to help machines sort letters. Within thirty years, insurers were using them to set prices, on the reasonable ground that thefts were more common in some codes than in others. Shops then closed in the codes where insurance was dear, and with fewer people in the streets after dark, thefts there became more common still. The insurers pointed to the figures as proof that their prices had been right from the start. What the figures could not show, since no one had thought to ask, was how far ______
+Q Which choice most logically completes the text?
++ the prices had brought about the difference that they were supposed to reflect.
+- the machines had made mistakes in sorting letters that were sent to certain codes. || Việc phân thư chỉ là gốc gác của mã.
+- the thefts had been more common in some codes than in others before the prices were set. || Đoạn nói rõ điều này đã được biết từ đầu: "on the reasonable ground that thefts were more common in some codes".
+- the shops that closed had been paying more for insurance than those that remained open. || Đoạn nói cửa hàng đóng ở nơi bảo hiểm đắt; đây không phải câu hỏi bị bỏ sót về số vụ trộm.
+E Giá cao làm cửa hàng đóng, đường vắng, trộm tăng: giá góp phần tạo ra chênh lệch mà nó tưởng chỉ phản ánh.
+#BOU X
+P The explorer's last three letters contradict one another. In the first he says that the river runs north; in the second, that it runs ______ the third, which was written with a burned stick on the back of a map, that there is no river.
++ east; in
+- east, in || Các mục ngăn bằng chấm phẩy (mục một kết thúc bằng "north;"), nên mục hai cũng phải vậy.
+- east: in || Hai chấm không ngăn các mục trong danh sách.
+- east. In || "In the third,... that there is no river" đứng riêng thiếu chủ ngữ và động từ (dựa vào "he says" bị lược), nên là câu cụt.
+E Chuỗi ba mục có phẩy bên trong và lược động từ: ngăn đều bằng chấm phẩy.
+#BOU X
+P To the question of why he had painted the same hill eighty ______ when he answered it at all, gave a different answer to each person who asked, and it was only after his death that his answers were found, numbered, in a notebook.
++ times, the artist,
+- times the artist, || Cụm mở đầu dài cần dấu phẩy trước chủ ngữ, và phần chèn "when he answered it at all" cần đủ hai dấu phẩy.
+- times, the artist || Phần chèn "when he answered it at all," đóng bằng phẩy nên cũng phải mở bằng phẩy.
+- times? The artist, || Câu hỏi gián tiếp ("the question of why he had painted") không dùng dấu hỏi; tách ra thì phần đầu là câu cụt.
+E "To the question..., the artist, when he answered it at all, gave a different answer": một dấu phẩy sau cụm mở đầu, hai dấu phẩy quanh phần chèn.
+#BOU H
+P The building had been designed to last forever, which is to say that no one had given any thought to how it might be taken ______ when the time came, the engineers found the original drawings in the cornerstone, together with a coin and a note wishing them luck.
++ down;
+- down, || Lỗi comma splice: "the engineers found..." là mệnh đề độc lập mới.
+- down || Thiếu dấu giữa hai mệnh đề độc lập.
+- down, that || "that" không có gì để nối vào.
+E "The building had been designed..." và "when the time came, the engineers found..." là hai mệnh đề độc lập: chấm phẩy.
+#BOU X
+P The perfume is said to have contained eighty ingredients. The recipe, which the family kept in a bank, lists ______ the eightieth, according to the granddaughter who finally sold the business, was the story that there were eighty.
++ seventy-nine;
+- seventy-nine, || Lỗi comma splice: hai mệnh đề độc lập.
+- seventy-nine || Thiếu dấu giữa hai mệnh đề độc lập.
+- seventy-nine: and || Hai chấm không đứng trước "and" ở đây.
+E "The recipe... lists seventy-nine" là mệnh đề đủ; "the eightieth... was the story" là mệnh đề đủ thứ hai: chấm phẩy.
+#FSS X
+P Among the papers that the poet's executor, acting on what he took to be her wishes, had burned in the garden behind the house in the week after her death ______ the only complete draft of the work on which her reputation now depends, a work that has had to be pieced together from the backs of shopping lists.
++ was
+- were || Chủ ngữ đảo ra sau là "the only complete draft", số ít; "papers" nằm trong cụm giới từ.
+- have been || Số nhiều và sai thì.
+- being || Không phải động từ chính.
+E Đảo ngữ: "Among the papers... was the only complete draft".
+#FSS X
+P The two rivers that meet below the town are so unlike in color, the one being brown with silt and the other nearly black, that for several miles they flow side by side in a single bed without mixing. From the bridge, a visitor can follow ______ with the eye until the first rapids, where the line between them breaks up at last.
++ the rivers' separate courses
+- the river's separate courses || Có hai con sông: sở hữu số nhiều là "rivers'".
+- the rivers separate courses || Thiếu dấu sở hữu: "courses" là của hai con sông.
+- the rivers' separate course's || "courses" chỉ là danh từ số nhiều, không sở hữu gì.
+E Hai con sông (số nhiều) sở hữu "courses" (số nhiều thường): rivers' separate courses.
+#FSS X
+P Celebrated in her lifetime as a singer and remembered, if at all, for the scandal of her third marriage, ______ The method she devised for writing down birdsong, which she never published, is accurate enough that a computer has recently used her notebooks to identify four species no longer found in the county.
++ Honora Vane has yet to receive her due as a scientist.
+- science has yet to give Honora Vane her due. || "science" không phải người được tôn vinh là ca sĩ.
+- Honora Vane's work as a scientist has yet to receive its due. || Chủ ngữ là "work", không phải Honora Vane; "her" không đủ để cụm mở đầu bám vào.
+- it is as a scientist that Honora Vane has yet to receive her due. || "it" là chủ ngữ giả; cụm mở đầu cần chủ ngữ là người.
+E Người "Celebrated... as a singer and remembered..." là Honora Vane: tên bà phải đứng ngay sau dấu phẩy.
+#TRA X
+P The slide rule, on which three generations of engineers did their sums, gave an answer to only three figures and left the user to decide where the decimal point should go. Beginners made absurd mistakes with it. ______ an engineer who had to know beforehand roughly what the answer would be could not be deceived by the answer when it came, and it is by no means clear that his successors, whose machines give ten figures and ask nothing, are in the same position.
++ The defect had its uses:
+- The defect was soon corrected: || Câu sau nói về ích lợi của khuyết điểm, không nói về việc sửa.
+- The same was true of experts: || Câu sau nói người có kinh nghiệm KHÔNG bị đánh lừa.
+- The mistakes were seldom noticed: || Câu sau nói về việc người ta phát hiện được đáp án sai.
+E Thiếu dấu thập phân buộc kỹ sư phải ước lượng trước, nhờ đó không bị kết quả đánh lừa: khuyết điểm có mặt lợi.
+#TRA H
+P The poem has been called sentimental by readers who quote its first stanza and have, one suspects, read no further. In the second stanza the beloved cottage is sold; in the third it is pulled down; in the fourth the speaker admits that the roof had always leaked. ______ the sentiment of the opening is there to be dismantled, and to miss this is to mistake the target of the poem for its creed.
++ In other words,
+- In the meantime, || Không có quan hệ thời gian.
+- By contrast, || Câu sau rút ra ý chung từ các khổ thơ, không trái với chúng.
+- To take one example, || Câu sau khái quát, không nêu ví dụ.
+E Ba khổ sau lần lượt phá bỏ hình ảnh đẹp; câu cuối nói gọn lại điều đó: In other words.
+#TRA X
+P No one has ever seen a black hole swallow a star from close by, and there are writers who conclude that talk of such events is speculation. The word would be fair if astronomers had nothing to go on but theory. They have a good deal more: flares of just the brightness that was predicted, fading at just the rate. ______ no one has ever seen the inside of the Sun, and few would call it speculation to say that it is hot.
++ For that matter,
+- Until recently, || Câu sau vẫn đúng ở hiện tại, không nói về trước kia.
+- In spite of this, || Câu sau thêm một lý lẽ cùng chiều, không trái với bằng chứng vừa nêu.
+- As a consequence, || Việc chưa ai thấy bên trong Mặt Trời không phải hậu quả của các chớp sáng.
+E Thêm một lý lẽ cùng chiều bằng một trường hợp tương tự: đã nói thế thì..., For that matter.
+#SYN X
+N Economist Tobias Renner studied a city that paid residents for each rat's tail that they brought in.
+N In the first year, the city paid for 40,000 tails, and complaints about rats fell.
+N In the third year, it paid for 150,000 tails, and complaints were higher than before the program.
+N Inspectors found that some residents were breeding rats.
+N When the payments ended, the breeders released their animals.
+Q The student wants to use the case to argue that a program may seem to be succeeding at the very time that it is making a problem worse. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ By the third year, the city was paying for nearly four times as many tails as in the first, yet complaints about rats had risen above their earlier level, for some residents were breeding the animals.
+- In the first year, the city paid residents for 40,000 tails, and complaints about rats fell, but some of the residents who had brought in tails were later found to be breeding the animals. || Năm đầu chương trình có vẻ thành công thật; không cho thấy vấn đề nặng thêm đúng lúc số đuôi tăng.
+- When the city stopped paying residents for the tails of rats, those who had been breeding the animals released them, so that the end of the program made the problem worse than the program itself had. || Nói về lúc chương trình kết thúc, và so sánh "worse than" không có trong ghi chú.
+- Tobias Renner studied a city that paid residents for each rat's tail that they brought in, a program that was ended after inspectors found that some of the residents were breeding rats. || Tả vụ việc, không có dấu hiệu thành công bề ngoài lẫn việc chuột nhiều lên.
+E Cần cùng một thời điểm: số đuôi tăng gần bốn lần (có vẻ thành công) mà than phiền về chuột còn cao hơn trước (vấn đề nặng thêm).
+#SYN X
+N Before 1700, many European maps showed California as an island.
+N Missionary Eusebio Kino walked from what is now Arizona to the Colorado River between 1698 and 1702 and showed that no sea lay between.
+N Kino had himself been taught that California was part of the mainland, and had later been persuaded that it was an island.
+N Some mapmakers continued to draw the island for decades after Kino's map was published in 1705.
+N In 1747, the king of Spain declared that California was not an island.
+Q The student wants to present the island as an error that evidence alone was slow to remove. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Though Eusebio Kino had shown by 1702 that no sea separated California from the mainland, some mapmakers went on drawing it as an island for decades after his map appeared in 1705.
+- Eusebio Kino, who had been taught that California was part of the mainland, was later persuaded that it was an island, but his walks between 1698 and 1702 showed him that this was wrong. || Với Kino thì bằng chứng có tác dụng ngay; không cho thấy lỗi dai dẳng.
+- Before 1700, many European maps showed California as an island, but in 1747 the king of Spain declared that it was not one, and the error was thus removed. || Bỏ mất bằng chứng của Kino, nên không cho thấy bằng chứng chậm có tác dụng; "was thus removed" không có trong ghi chú.
+- Many European maps showed California as an island before 1700, because no one had yet walked from what is now Arizona to the Colorado River to find out whether a sea lay between. || Giải thích vì sao có lỗi, và "no one had yet walked" không có trong ghi chú.
+E Cần hai vế: bằng chứng đã có (1702, bản đồ 1705) và lỗi vẫn kéo dài hàng chục năm.

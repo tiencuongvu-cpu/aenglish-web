@@ -1,0 +1,215 @@
+#WIC M
+P Radium was discovered in 1898, and for thirty years it was put into almost everything. It was sold in face cream, in bottled water, and in the paint that made the hands of watches shine in the dark. Doctors who warned that it was dangerous were told that a thing so full of energy must be good for people. The sellers did not lose their ______ when workers in the watch factories began to fall ill. They lost it, some years later, in court.
++ confidence
+- customers || Khách hàng: "They lost it" cần danh từ số ít.
+- curiosity || Sự tò mò: họ chưa từng tỏ ra muốn tìm hiểu.
+- patience || Kiên nhẫn: đoạn nói về niềm tin rằng radium tốt, không về sự chờ đợi.
+E Họ bỏ qua cảnh báo, vẫn tin chắc; chỉ mất niềm tin khi ra tòa: confidence.
+#WIC H
+P The two historians agree about nearly everything that happened at the harbor in 1773, and they have quarreled for a decade. The question is whether the men who threw the tea overboard had planned the evening or had been carried away by it. Neither can prove the case, since the men swore to say nothing and kept their word. What looks to outsiders like a quarrel over evidence is really one over temperament: each has chosen the crowd that he finds more ______.
++ congenial
+- numerous || Đông: không ai bàn về số người.
+- culpable || Có tội: chọn theo tính khí mình, không theo mức tội.
+- anonymous || Vô danh: cả hai đều nói về cùng những người giấu tên.
+E "temperament": mỗi người chọn phiên bản đám đông hợp với tính mình: congenial.
+#WIC H
+P Recipes from the fourteenth century rarely give amounts. "Take almonds enough," they say, or "boil it till it be done." Modern cooks find this maddening, and some have called the old writers careless. But the recipes were not written for beginners. They were notes from one professional to another, and a cook who had to be told how many almonds were enough would not have been in the kitchen. The missing numbers are not a sign of negligence. They are a ______ to the reader.
++ compliment
+- challenge || Thách thức: tác giả không đố người đọc; họ cho rằng người đọc đã biết.
+- disservice || Gây hại: đoạn đang bênh vực các tác giả.
+- warning || Cảnh báo: không có nguy hiểm nào.
+E Không cần ghi số vì tin người đọc là đầu bếp lành nghề: một lời khen ngầm, compliment.
+#WIC H
+P Fjords look like rivers that have grown too wide, and they are deepest where a river would be shallow. The sea has nothing to do with this. A glacier dug each of them, and a glacier digs hardest inland, where the ice is thick; near the coast it thins, begins to float, and drops the stones that it has carried. When the ice melted, the sea came in over the ridge of stones. To call a fjord an arm of the sea is therefore correct but ______: the sea occupies a room that something else built.
++ misleading
+- redundant || Thừa: cách gọi không lặp lại điều gì.
+- poetic || Thơ mộng: vế sau giải thích một chỗ dễ hiểu sai, không khen vẻ đẹp.
+- outdated || Lỗi thời: đúng ở hiện tại ("correct").
+E "correct but": đúng nhưng khiến người ta tưởng biển tạo ra vịnh, misleading.
+#WIC X
+P Admirers of the judge praise her for never having let her private opinions affect a ruling, and they offer as proof the many cases in which she ruled against the side that she was known to favor. The proof is weaker than it looks. A judge who feared the charge of partiality might lean the other way, and a scale that always tips against its owner is no more honest than one that tips toward him. To show that she was ______, one would need to find that she had ruled for her friends exactly as often as they deserved.
++ impartial
+- lenient || Khoan dung: vấn đề không phải nhẹ hay nặng tay.
+- unpopular || Không được ưa: không liên quan tới bằng chứng.
+- principled || Có nguyên tắc: gần đúng nhưng quá rộng; điều kiện "exactly as often as they deserved" đo sự KHÔNG THIÊN VỊ, và người nghiêng ngược chiều vẫn có thể có nguyên tắc.
+E Cân nghiêng phía nào cũng là lệch; chỉ cân đúng mới là vô tư: impartial.
+#TSP H
+P The following text is from the preface to Harriet Jacobs's 1861 autobiography, Incidents in the Life of a Slave Girl. Reader, be assured this narrative is no fiction. I am aware that some of my adventures may seem incredible; but they are, nevertheless, strictly true. I have not exaggerated the wrongs inflicted by Slavery; on the contrary, my descriptions fall far short of the facts.
+Q Which choice best states the main purpose of the text?
++ To anticipate readers' disbelief and insist that the account understates rather than overstates what happened
+- To apologize to readers for having left out events that they would have found hard to believe || Bà không xin lỗi, và không nói mình bỏ sự việc vì khó tin.
+- To persuade readers that the most incredible events in the account were not harmful || Bà nói về "the wrongs inflicted by Slavery".
+- To explain to readers why the author has chosen to present true events in the form of fiction || "this narrative is no fiction".
+E "may seem incredible; but... strictly true" (đón trước nghi ngờ) và "fall far short of the facts" (còn nhẹ hơn sự thật).
+#TSP H
+P The paper clip is often held up as a perfect design. It has three bends and no moving parts, and it has hardly changed since the 1890s. **Yet the patent offices of the world contain hundreds of improved versions.** Some hold more pages; some do not scratch; some cannot come loose. Each of them is better than the ordinary clip in one respect, and each costs a little more to make or takes a little longer to put on. The ordinary clip has beaten them all without being the best at anything. Perhaps that is what a perfect design is.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It introduces a fact that seems to weaken a claim but is then used to refine it.
+- It offers evidence that a claim about the clip was made by people who had not studied its history. || Không nói ai đã đưa ra nhận định hay trình độ của họ.
+- It explains why the clip has hardly changed since the 1890s. || Lời giải thích nằm ở phần sau.
+- It shows that the clip was the work of many inventors rather than of one. || Các bằng sáng chế là về những bản cải tiến, không phải chiếc kẹp thường.
+E "Yet... hundreds of improved versions" tưởng như bác "perfect", nhưng kết luận lại định nghĩa "perfect" theo nghĩa khác.
+#CTC H
+P1 Whether an animal is conscious cannot be settled by watching what it does. A thermostat responds to heat and feels nothing. However cleverly an octopus opens a jar, we see only the opening of the jar.
+P2 The skeptic says that behavior proves nothing about consciousness, and the skeptic is right. But I have never seen the consciousness of my neighbor either. I judge that she is in pain because she winces, limps, and avoids the step on which she fell. If that is good enough for her, I should like to know why it is not good enough for the octopus that nurses a wounded arm.
+Q Based on the texts, how does the author of Text 2 respond to the reasoning in Text 1?
++ By granting its premise and arguing that, applied consistently, it would cast doubt on something that nobody doubts
+- By rejecting its premise and arguing that an animal's behavior is sufficient to prove that the animal is conscious || Tác giả 2 nói "the skeptic is right": hành vi không CHỨNG MINH được.
+- By granting its premise and arguing that octopuses behave more like thermostats than like human beings || Ngược: ông so bạch tuộc với người hàng xóm.
+- By rejecting its premise and arguing that people are able to observe the consciousness of others directly || "I have never seen the consciousness of my neighbor either".
+E Đồng ý "behavior proves nothing", rồi chỉ ra: áp cho người hàng xóm thì cũng phải nghi ngờ cô ấy, điều không ai làm.
+#CID H
+P The following text is from Saki's 1914 short story "The Open Window." "My aunt will be down presently, Mr. Nuttel," said a very self-possessed young lady of fifteen; "in the meantime you must try and put up with me." Framton Nuttel endeavoured to say the correct something which should duly flatter the niece of the moment without unduly discounting the aunt that was to come.
+Q Based on the text, what is Mr. Nuttel's difficulty?
++ He wants to be polite to the niece without seeming to slight her aunt.
+- He wants to leave before the aunt comes but does not wish to offend the niece. || Không có ý muốn bỏ về.
+- He wants to know when the aunt will come but is afraid to ask the niece. || Cô cháu đã nói "presently".
+- He wants to flatter the niece but suspects that she is laughing at him. || Đoạn không cho thấy ông nghi ngờ gì.
+E "duly flatter the niece... without unduly discounting the aunt": khen cháu mà không làm giảm giá trị của người cô.
+#CID H
+P Tapa, the bark cloth of the Pacific, is beaten rather than woven, and the sound of the beaters used to carry across the water from one village to the next. Outsiders wrote about the finished cloth and seldom about the noise. In Tonga, however, women who work together at one long log keep a common rhythm, and older women can tell from it who is tired and who is new. When cotton arrived and tapa was needed less for clothing, the cloth did not disappear. It went on being made for weddings and funerals, in lengths that no one could wear, by groups that could have bought cotton in an hour.
+Q Which choice best states the main idea of the text?
++ The making of tapa has outlasted its everyday use because it matters as something that women do together as well as for the cloth that it produces.
+- The making of tapa declined after cotton arrived, since groups of women could buy in an hour what had once taken them weeks to beat. || Đoạn nói nó "did not disappear"; việc mua được cotton càng cho thấy họ làm vì lý do khác.
+- The noise of the beaters was so important to villages in the Pacific that outsiders were wrong to admire the finished cloth. || Đoạn nói người ngoài ít nhắc tới tiếng gõ, không nói khen vải là sai.
+- The rhythm of the beaters allows older women in Tonga to teach those who are new how to make cloth for weddings and funerals. || Nhịp gõ cho biết ai mệt, ai mới; không nói là cách dạy, và chỉ là một chi tiết.
+E Nhịp chung, làm theo nhóm, vẫn làm dù mua cotton rất dễ: giá trị nằm ở cả việc cùng làm.
+#COT H
+P Pumice is a volcanic stone so full of holes that it floats. Geologist Hana Morioka claims that rafts of floating pumice have carried corals across parts of the Pacific that young corals could not have crossed by swimming.
+Q Which finding, if true, would most directly support Morioka's claim?
++ Pieces of pumice that were collected in the open ocean, months after an eruption, carried living corals from reefs near the volcano.
+- Pieces of pumice that were collected on a beach near the volcano had holes in which young corals would have been able to settle. || Cho thấy có thể bám, chưa cho thấy đã được chở đi xa.
+- Young corals are able to swim for a longer time in warm water than they are in cold water. || Nói về việc bơi, không về đá bọt.
+- The corals on two distant reefs in the Pacific belong to the same species and live at the same depth. || Cùng loài nhưng không cho biết chúng tới bằng cách nào.
+E Cần đá bọt ngoài khơi, sau thời gian dài, mang san hô SỐNG từ nơi núi lửa: đúng là đã được chở.
+#COT H
+P "Kubla Khan" is a poem by Samuel Taylor Coleridge that was published in 1816. A student claims that the speaker believes that recovering a lost inspiration would give him the power to create.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Could I revive within me / Her symphony and song, / To such a deep delight 'twould win me, / That with music loud and long, / I would build that dome in air"
+- "In Xanadu did Kubla Khan / A stately pleasure-dome decree: / Where Alph, the sacred river, ran / Through caverns measureless to man" || Việc xây của Kubla Khan, không phải của người nói.
+- "The shadow of the dome of pleasure / Floated midway on the waves; / Where was heard the mingled measure / From the fountain and the caves." || Tả cảnh.
+- "It was an Abyssinian maid, / And on her dulcimer she played, / Singing of Mount Abora." || Nói về nguồn cảm hứng nhưng chưa nói mất và tìm lại, cũng chưa nói sức sáng tạo.
+E "Could I revive" (tìm lại thứ đã mất) và "I would build that dome in air" (sức sáng tạo).
+#COQ H
+T Share of Visitors Who Read a Label, by Length and Position (percent)
+R Length of label|At eye level|Below eye level
+R 25 words|71|52
+R 75 words|44|23
+R 150 words|19|8
+P A museum found that few of its visitors read the labels beside its paintings. A member of its board proposed that all the labels should be moved up to eye level, and that nothing else need be done. The curator who had run the trial agreed that the move would help. She denied, however, that position was the chief thing. A label that was too long, she said, would be passed over wherever it was put, while a short one would be read by many people even in a poor place: ______
+Q Which choice most effectively uses data from the table to complete the curator's argument?
++ 52 percent of visitors read a 25-word label below eye level, but only 19 percent read a 150-word label at eye level.
+- 71 percent of visitors read a 25-word label at eye level, but only 52 percent read one of the same length below eye level. || Cho thấy vị trí quan trọng: ủng hộ thành viên hội đồng.
+- 71 percent of visitors read a 25-word label at eye level, but only 8 percent read a 150-word label below eye level. || Đổi cả hai yếu tố cùng lúc, không cho biết yếu tố nào mạnh hơn.
+- 23 percent of visitors read a 75-word label below eye level, and 19 percent read a 150-word label at eye level. || Đúng nhưng chênh lệch nhỏ và không dùng nhãn NGẮN.
+E Nhãn ngắn ở chỗ xấu (52) vẫn hơn hẳn nhãn dài ở chỗ tốt (19): độ dài quan trọng hơn.
+#INF H
+P Researchers who study cooperation among chimpanzees gave pairs of them a tray that could be drawn in only if both pulled at once. Some pairs did well and others failed. It was tempting to say that the pairs that failed had not understood the task. The researchers then changed the partners. Animals that had failed together now succeeded with others at the first attempt, and when the first pairs were tried again, they failed as before. The trouble with those pairs, it appears, was not that the animals ______
+Q Which choice most logically completes the text?
++ did not know what to do but that they would not do it with each other.
+- would not work with each other but that they did not know what to do. || Đảo ngược: chúng thành công ngay với bạn khác, tức là đã hiểu.
+- did not know what to do but that the tray was too heavy for them. || Với bạn khác chúng kéo được ngay.
+- had been given too little time but that they had been given too few partners. || Không có dữ kiện về thời gian.
+E Đổi bạn là làm được ngay, ghép lại thì hỏng như cũ: hiểu việc nhưng không hợp tác với nhau.
+#INF X
+P A survey found that people who own more than two hundred books live, on average, two years longer than people who own fewer than twenty. A bookseller put the figure in his window. A statistician who passed it every day at last went in. Books, she said, cost money and take up room, and those who own many of them tend to be better paid and to live in larger houses. She had looked at the survey again and had compared only people of the same income. The difference had shrunk to four weeks. She did not say that reading was useless. She said that the figure in the window ______
+Q Which choice most logically completes the text?
++ told passers-by more about money than about books.
+- would have been larger if the survey had included more people. || Cỡ mẫu không phải vấn đề bà nêu.
+- had been worked out from a survey that had never taken place. || Bà đã xem lại chính cuộc khảo sát ấy.
+- proved that people with larger incomes seldom read the books that they own. || Bà không nói gì về việc họ có đọc hay không.
+E So cùng thu nhập thì chênh lệch gần như biến mất: hai năm ấy phần lớn là do tiền.
+#BOU H
+P The gondolas of Venice have been painted black since 1562, when the city, tired of seeing its nobles compete in gold and ______ forbade any other color.
++ silk,
+- silk || Phần chèn "tired of seeing..." mở bằng phẩy sau "the city" nên phải đóng bằng phẩy.
+- silk; || Chấm phẩy cắt chủ ngữ "the city" khỏi "forbade".
+- silk— || Mở bằng phẩy mà đóng bằng gạch ngang là sai cặp.
+E "when the city, tired of..., forbade any other color": hai dấu phẩy quanh phần chèn.
+#BOU H
+P Nobody at the observatory could explain the signal, which came every evening at the same ______ was an apprentice who noticed that it stopped on the nights when the kitchen was closed.
++ hour. It
+- hour, it || Lỗi comma splice.
+- hour it || Thiếu dấu giữa hai câu.
+- hour, and, it || Dấu phẩy sau "and" sai chỗ.
+E "It was an apprentice who noticed..." là câu độc lập: dấu chấm.
+#BOU H
+P The museum returned the mask to the village in March; the drum, which was cracked, in ______ the letters, which nobody had known were there until the drum was opened, in June.
++ April; and
+- April, and || Các mục trước ngăn bằng chấm phẩy vì bên trong có dấu phẩy.
+- April: and || Hai chấm không ngăn mục trong danh sách.
+- April and || Thiếu dấu ngăn mục.
+E Ba mục có phẩy bên trong: "...in March; the drum, ..., in April; and the letters, ..., in June".
+#BOU X
+P The conductor's advice to young singers was to eat early, to sleep late, and to remember that the people in the last ______ had paid for their seats too.
++ row
+- row, || Chủ ngữ "the people in the last row" không được cách động từ "had paid" bằng phẩy.
+- row: || Hai chấm cắt chủ ngữ khỏi động từ.
+- row, who || Thêm "who" thì mệnh đề "that" mất động từ chính.
+E "the people in the last row had paid": không dấu giữa chủ ngữ và động từ.
+#FSS H
+P The architect, together with the two engineers who had checked her figures, ______ surprised to learn that the bridge had been photographed more often than the cathedral behind it.
++ was
+- were || "together with..." không làm chủ ngữ thành số nhiều; chủ ngữ là "The architect".
+- have been || Số nhiều.
+- being || Không phải động từ chính.
+E Bỏ phần chèn: "The architect... was surprised".
+#FSS H
+P The committee recommended that the oldest of the three schools be kept open, that a bus be provided for children on the far side of the river, and that no teacher ______ until the figures had been checked again.
++ be dismissed
+- was dismissed || Sau "recommended that" dùng nguyên thể: be dismissed.
+- is dismissed || Phá song hành với "be kept", "be provided".
+- will be dismissed || "recommended that" không đi với "will".
+E Song hành: "that... be kept..., that... be provided..., and that no teacher be dismissed".
+#FSS X
+P Unlike the earlier maps of the coast, which had been drawn from the decks of ships, ______ Two of its bays had never been marked before, and one well-known island turned out not to exist.
++ Ilse Brandt's chart was based on measurements taken ashore.
+- Ilse Brandt took her measurements ashore. || So "maps" với một người.
+- measurements taken ashore were the basis of Ilse Brandt's chart. || So "maps" với "measurements"; "its" cũng không có từ để chỉ.
+- the measurements for Ilse Brandt's chart were taken ashore. || So "maps" với "measurements".
+E "Unlike the earlier maps" phải so với một bản đồ khác: "Ilse Brandt's chart".
+#TRA H
+P Visitors who see an adobe house for the first time often suppose that mud must be a poor man's substitute for brick. In a dry country, it is the other way about. Mud walls half a meter thick take all day to warm and all night to cool, so that the rooms are cool at noon and warm at midnight. ______ a brick house in the same village may be too hot to sleep in until morning.
++ Meanwhile,
+- For the same reason, || Lý do của nhà đất (tường dày, chậm nóng) không làm nhà gạch nóng.
+- In short, || Câu sau không tóm tắt mà nêu trường hợp đối chiếu.
+- Consequently, || Nhà gạch nóng không phải hệ quả của việc nhà đất mát.
+E Đặt hai ngôi nhà cùng lúc cạnh nhau để đối chiếu: Meanwhile.
+#TRA H
+P Neon is a gas that hardly reacts with anything, and for years after its discovery in 1898 nobody could find a use for it. ______ this very laziness made it valuable. A gas that reacts with nothing can be sealed into a glass tube and made to glow for decades, and by 1930 shops all over Paris were writing their names in it.
++ As it happened, though,
+- In other words, || Câu sau nêu điều ngược lại (có giá trị), không diễn đạt lại việc vô dụng.
+- To take one example, || Câu sau đảo ngược câu trước, không minh họa nó.
+- In much the same way, || Không có điều tương tự nào được nhắc trước đó.
+E Từ vô dụng thành quý giá nhờ chính tính "lười": As it happened, though.
+#TRA X
+P The rule that a sentence should not end with a preposition was made by admirers of Latin, a language in which it cannot be done. English had been doing it for a thousand years. Good writers have never obeyed the rule, and most guides to style have now dropped it. ______ a person who is applying for a job may be wise to observe it. A rule that has no basis in the language may still have one in the mind of the reader.
++ All the same,
+- Hence, || Lời khuyên giữ luật không phải hệ quả của việc luật bị bỏ.
+- Similarly, || Câu sau đi ngược chiều.
+- More precisely, || Câu sau không nói lại chính xác hơn.
+E Luật vô căn cứ, nhưng người xin việc vẫn nên theo: nhượng bộ, All the same.
+#SYN H
+N Frederick McKinley Jones was born in Ohio in 1893.
+N In 1940, he received a patent for a cooling machine that could be fixed to a truck.
+N Earlier machines had broken down because of the shaking of the road.
+N Jones's machine was built to withstand shaking.
+N Trucks could then carry fresh food over long distances.
+Q The student wants to explain what made Jones's machine succeed where others had failed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Unlike earlier cooling machines, which had broken down because of the shaking of the road, the one that Jones designed for trucks was built to withstand it.
+- Frederick McKinley Jones, who was born in Ohio in 1893, received a patent in 1940 for a cooling machine that could be fixed to a truck. || Không nói vì sao máy thành công.
+- Because of the cooling machine that Jones designed, trucks could carry fresh food over long distances, which earlier trucks had failed to do. || Nêu kết quả, không nêu điều làm máy khác các máy trước.
+- Earlier cooling machines had broken down because of the shaking of the road, and Jones received a patent for a new one in 1940. || Nêu lý do máy cũ hỏng nhưng không nói máy của Jones khác thế nào.
+E Cần đối chiếu: máy cũ hỏng vì rung, máy của Jones chịu được rung.
+#SYN X
+N Two teams tested whether a short nap improves memory.
+N The first team tested people at noon, let half of them nap, and tested all of them again at two o'clock.
+N The people who had napped did better on the second test.
+N The second team did the same, but the people who did not nap rested quietly in the dark.
+N In the second team's test, the two groups did equally well.
+Q The student wants to suggest how the second team's result changes the interpretation of the first team's. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The first team's result may have been due to rest rather than sleep, since people who simply rested in the second team's test did as well as those who napped.
+- The first team found that people who had napped did better on a second test, but the second team found that the two groups did equally well. || Nêu hai kết quả, không nói cách hiểu thay đổi ra sao.
+- The second team's result shows that the first team must have made a mistake, since a nap does not help people to do better on a test. || Quá mức: không nói đội một sai; người ngủ vẫn có thể được lợi như người nghỉ.
+- Both teams tested people at noon and again at two o'clock, so the difference between their results cannot be explained by the time of day. || Loại trừ một yếu tố nhưng không cho cách hiểu mới.
+E Khác biệt duy nhất: nhóm không ngủ được nghỉ yên. Nghỉ cũng tốt bằng ngủ, nên lợi ích có thể đến từ sự nghỉ ngơi.

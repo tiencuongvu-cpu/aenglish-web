@@ -1,0 +1,218 @@
+#WIC E
+P Every July, Norway spruces in the far north stop growing for several weeks even though the days are long and warm. Biologists think that the trees are preparing for cold weather. Their needles take in extra sugar, which keeps water from freezing inside them. By the time the first snow falls, the needles are ready. The trees seem to ______ winter long before it arrives.
++ expect
+- enjoy || Cây chuẩn bị chống rét, không có gì cho thấy chúng "thích" mùa đông.
+- forget || Ngược: chúng chuẩn bị từ sớm.
+- cause || Cây không gây ra mùa đông.
+E "preparing for cold weather" từ tháng Bảy: như thể cây ĐOÁN TRƯỚC mùa đông.
+#WIC E
+P A cochlear implant is a small device that lets some deaf people hear. It does not make sounds louder, as a hearing aid does. It turns them into electrical signals and sends these straight to the nerve of the ear. At first, people who receive one often say that voices sound like robots. After a few months of practice, the same voices begin to sound ______.
++ natural
+- distant || Không nói giọng nghe xa dần.
+- louder || Thiết bị "does not make sounds louder".
+- angry || Không có chi tiết nào về sự tức giận.
+E Lúc đầu "like robots", sau khi luyện thì ngược lại: TỰ NHIÊN như giọng người.
+#WIC M
+P Samuel Morse wanted his code to be quick to send. He therefore gave the shortest signals to the letters that English uses most: a single dot stands for E, and a single dash for T. To find out which letters were most common, it is said, he did not count the words in a book. He counted the pieces of metal type in a printer's shop, where there were many more E's than Q's. A printer, after all, had every reason to keep a good ______ of the letters that he needed often.
++ supply
+- memory || Người thợ in cần có sẵn nhiều CHỮ CHÌ, không cần nhớ.
+- copy || Ông cần nhiều con chữ E, không cần một bản sao.
+- spelling || Con chữ không có "chính tả".
+E "there were many more E's than Q's": thợ in giữ sẵn nhiều chữ hay dùng, tức là một LƯỢNG DỰ TRỮ (supply) lớn.
+#WIC M
+P People used to believe that handwriting revealed character, and some companies would not hire a person until an expert had studied his letters. When the experts were at last tested, they were given letters by strangers and asked to describe the writers. Their descriptions were no more accurate than those of people who had never studied handwriting at all. The companies had been paying for ______.
++ guesswork
+- honesty || Chuyên gia có thể thành thật tin mình đúng; điều bị lộ là lời họ chỉ như đoán mò.
+- experience || Thí nghiệm cho thấy "kinh nghiệm" ấy không có giá trị gì.
+- silence || Họ có đưa ra lời mô tả.
+E Không chính xác hơn người chưa học gì: tức là chỉ ĐOÁN MÒ.
+#WIC H
+P Early readers of Phillis Wheatley, who was enslaved in Boston when her poems were published in 1773, tended to praise her for gratitude and meekness. Recent scholars have looked again. They point out that a poem addressed to an English lord explains her love of freedom by recalling that she was stolen from her parents as a child, and that it asks how anyone could do such a thing. The politeness of the lines is real. So is the ______ beneath it.
++ rebuke
+- humility || "meekness" là cách đọc cũ; các học giả mới tìm thấy điều khác bên dưới.
+- confusion || Lập luận của bài thơ rất rõ ràng.
+- flattery || Lời lịch sự ở bề mặt; bên dưới là điều trái lại.
+E Hỏi sao người ta có thể cướp một đứa trẻ khỏi cha mẹ: đó là lời TRÁCH, ẩn dưới sự lễ phép.
+K "So is the ___ beneath it": cần thứ tương phản với "politeness" nhưng cùng tồn tại với nó.
+#TSP M
+P The following text is from Henry Wadsworth Longfellow's 1845 poem "The Arrow and the Song." I shot an arrow into the air, / It fell to earth, I knew not where; / For, so swiftly it flew, the sight / Could not follow it in its flight. // I breathed a song into the air, / It fell to earth, I knew not where; / For who has sight so keen and strong, / That it can follow the flight of song?
+Q Which choice best describes the overall structure of the text?
++ It describes the loss of an object and then, in similar words, the loss of a song.
+- It describes the loss of an object and then explains how the object was found again. || Trong đoạn này chưa có gì được tìm thấy.
+- It describes a song that the speaker heard and then a place that it made him remember. || Ông là người HÁT, và không biết bài hát rơi ở đâu.
+- It describes a question that the speaker asked and then the answer that he was given. || Câu hỏi nằm ở cuối và không có ai trả lời.
+E Hai khổ song song: "I shot an arrow... I knew not where" / "I breathed a song... I knew not where".
+#TSP M
+P Some plants have found a way to travel without moving. Burdock seeds are covered with tiny hooks that catch in the fur of animals. Coconuts float from one island to another. **The sandbox tree relies on neither animals nor water.** When its fruit is ripe and dry, it bursts with a loud crack and throws its seeds as far as a hundred feet, at more than a hundred miles an hour. People who live near the tree have learned not to stand under it in the dry season.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It introduces a plant whose method differs from those described before it.
+- It gives a reason that the seeds of some plants travel farther than others. || Câu chỉ nói cây này không nhờ động vật hay nước, chưa nói vì sao hạt đi xa.
+- It corrects a mistaken belief about how coconuts travel between islands. || Không có niềm tin sai nào về dừa.
+- It explains why people avoid the tree when its fruit is ripe and dry. || Lý do tránh cây là quả nổ, nằm ở các câu SAU.
+E Ngưu bàng nhờ thú, dừa nhờ nước; cây này "neither": mở ra một CÁCH KHÁC.
+#CTC M
+P1 In basketball, a player who has made several shots in a row is said to have a "hot hand." His teammates pass him the ball because they believe that he is more likely to score again. They are right to do so. Anyone who watches a game can see that successful shots come in groups.
+P2 Groups of this kind appear whenever chance is at work. If you toss a coin a hundred times, you will almost surely get five heads in a row at some point, and nobody will say that the coin is hot. To show that a player has a hot hand, one would have to find longer groups than chance alone would give him.
+Q Based on the texts, how would the author of Text 2 most likely respond to the evidence given in Text 1?
++ By saying that it does not show that anything other than chance is at work
+- By saying that it was collected from games in which few shots were made || Text 2 không bàn số cú ném.
+- By saying that it shows that teammates should not pass the ball so often || Text 2 không khuyên cầu thủ làm gì.
+- By saying that it proves that making a shot is as easy as tossing a coin || Đồng xu chỉ minh họa cho chuỗi NGẪU NHIÊN, không so độ khó.
+E Text 1: thấy các cú trúng đi thành nhóm. Text 2: may rủi cũng sinh ra nhóm như vậy, nên chưa chứng minh được gì.
+#CID E
+P The following text is Robert Frost's 1923 poem "Dust of Snow." The way a crow / Shook down on me / The dust of snow / From a hemlock tree // Has given my heart / A change of mood / And saved some part / Of a day I had rued.
+Q According to the text, what effect does the falling snow have on the speaker?
++ It makes a day that had been going badly seem better.
+- It makes him wish that he had stayed out of the woods. || Ngược: nó "saved some part" của ngày.
+- It reminds him of a mistake that he made in the past. || "a day I had rued" là ngày hôm nay, không phải một lỗi xưa.
+- It makes him angry at the crow that is in the tree. || Tâm trạng đổi theo hướng TỐT lên.
+E "a change of mood / And saved some part / Of a day I had rued": ngày đang tệ được cứu vãn phần nào.
+#CID M
+P Hospitals give patients blood every day, but for a long time doing so was as likely to kill as to cure. Doctors did not know why. In 1900, Karl Landsteiner mixed drops of blood that he had taken from himself and from five colleagues. Some of the mixtures stayed smooth. In others, the blood formed clumps. He noticed that a person's blood never clumped when it was mixed with more of the same person's blood, and he sorted the six people into groups according to which mixtures did. Once doctors began to match the groups, blood could be given safely.
+Q Based on the text, what did Landsteiner's experiment suggest about the earlier deaths?
++ Patients had probably been given blood that did not go with their own.
+- Patients had probably been given too little blood to save their lives. || Không bàn tới lượng máu.
+- Patients had probably been given blood that had been kept for too long. || Không nói về máu để lâu.
+- Patients had probably been given their own blood by mistake. || Máu của chính mình thì KHÔNG vón cục, tức là an toàn.
+E Máu khác nhóm trộn vào thì vón; ghép đúng nhóm thì an toàn: trước kia chết vì máu KHÔNG HỢP.
+#COT M
+P Many teachers advise students to study in one quiet place. Psychologist Mirela Fontaine claims that students remember a list of words better if they study it in two different rooms, because each room gives them a separate set of reminders.
+Q Which finding, if true, would most directly support Fontaine's claim?
++ Students who studied a list once in each of two rooms recalled more words than those who studied it twice in the same room.
+- Students who studied a list in a quiet room recalled more words than those who studied it in a noisy room. || So yên tĩnh với ồn ào, không so một phòng với hai phòng.
+- Students who studied a list twice recalled more words than those who studied it only once. || So số LẦN học, không so số phòng.
+- Students who studied in two rooms said that they had found the work more interesting than usual. || Nói về sự thích thú, không nói về trí nhớ.
+E Cùng học hai lần; chỉ khác là một hay hai phòng; nhóm hai phòng nhớ nhiều hơn.
+#COT M
+P "A Poison Tree" is a 1794 poem by William Blake in which the speaker describes his anger at two people. In the poem, the speaker suggests that anger goes away when it is spoken aloud.
+Q Which quotation from the poem most effectively illustrates the claim?
++ "I was angry with my friend: / I told my wrath, my wrath did end."
+- "I was angry with my foe: / I told it not, my wrath did grow." || Trường hợp NGƯỢC lại: giữ kín thì cơn giận lớn lên.
+- "And I watered it in fears, / Night and morning with my tears" || Tả việc nuôi cơn giận, không phải nói ra cho hết.
+- "And it grew both day and night, / Till it bore an apple bright" || Cơn giận lớn lên thành quả, không biến mất.
+E "I told my wrath, my wrath did end": NÓI RA thì HẾT.
+#COQ M
+T Workers Who Saved Money Through Their Company's Plan
+R How workers joined the plan|Workers in the plan after 3 months|Workers in the plan after 3 years
+R They had to fill in a form to join|20%|65%
+R They had joined already unless they filled in a form to leave|90%|98%
+P A company offered its workers a plan for saving money. At first, workers who wanted to take part had to fill in a form. Later, every new worker was put into the plan at once, and those who did not want it had to fill in a form to leave. Economists who compared the two methods concluded that the first had delayed many people who did in fact want to save, since, under that method, the share of workers in the plan ______
+Q Which choice most effectively uses data from the table to support the economists' conclusion?
++ was only 20% after three months but had risen to 65% after three years.
+- was 20% after three months, while it was 90% under the second method. || Cho thấy hai cách khác nhau, chưa cho thấy người ta muốn tham gia mà bị CHẬM lại.
+- was 65% after three years, which means that 35% of workers were still not in it. || Nói người không tham gia, không nói người tham gia muộn.
+- was lower than 98% after three years, when nearly all workers had joined under the second method. || So với cách kia, không cho thấy sự chậm trễ.
+E "delayed" = cuối cùng vẫn tham gia, nhưng muộn: 20% lúc đầu → 65% sau ba năm, cùng MỘT cách đăng ký.
+#INF M
+P Manganese nodules are dark lumps of metal, about the size of a potato, that lie on the floor of the deep ocean. They form as metal in the water settles on some small, hard object, such as a tooth. In many nodules, the object at the center turns out to be the tooth of a kind of shark that died out millions of years ago. A nodule that has such a tooth at its center is seldom more than a few inches across. This suggests that the nodules ______
+Q Which choice most logically completes the text?
++ grow extremely slowly.
+- are made by living sharks. || Răng chỉ là hạt nhân; cá mập không tạo ra khối kim loại.
+- are older than the teeth inside them. || Răng phải có TRƯỚC thì kim loại mới bám vào.
+- were once much larger than they are now. || Không có gì cho thấy chúng nhỏ đi.
+E Hàng triệu năm mà chỉ dày vài inch: lớn lên CỰC CHẬM.
+#INF H
+P When an area of forest is cut down, botanists hurry to list the species that remain in the patches left standing. The lists are often encouraging: nearly every kind of tree that grew in the whole forest can still be found. A tree, however, may live for three hundred years. In some patches, the bees that carried pollen for a certain tree have gone, and no seedling of that tree has been seen for decades. The old trees flower each spring as they always have. To list such a tree among the survivors may therefore be ______
+Q Which choice most logically completes the text?
++ to overlook that it has no future there.
+- to overlook that it no longer flowers. || "flower each spring as they always have".
+- to suggest that it can live without sunlight. || Không bàn tới ánh sáng.
+- to suggest that it grew outside the forest. || Không liên quan tới nguồn gốc của cây.
+E Cây già còn sống nhưng không có ong, không có cây con: còn đó mà KHÔNG CÓ TƯƠNG LAI.
+K "may therefore be" + lời phê bình: danh sách đếm đúng cái đang có nhưng bỏ sót điều sắp xảy ra.
+#BOU E
+P Asbestos does not burn, and for that reason it was once put into everything from theater curtains to ______ years passed before the public learned that breathing its dust could be deadly.
++ toasters. Many
+- toasters many || Hai câu đầy đủ dính liền.
+- toasters, many || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- toasters and, many || Dấu phẩy không đứng sau "and" khi nối hai câu.
+E "Asbestos does not burn..." và "Many years passed..." là hai câu đầy đủ: ngăn bằng dấu chấm.
+#BOU M
+P The Mariana Trench, the deepest part of the ______ so far below the surface that Mount Everest could be dropped into it and still be covered by more than a mile of water.
++ ocean, lies
+- ocean lies || Cụm đồng vị mở bằng dấu phẩy phải đóng bằng dấu phẩy.
+- ocean; lies || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "lies".
+- ocean, it lies || "it" thành chủ ngữ thứ hai cho "lies".
+E "The Mariana Trench, [the deepest part of the ocean], lies...": cụm chen có đủ hai dấu phẩy.
+#BOU M
+P Long before anyone understood the chemistry of soil, farmers in the Middle Ages left one field in three empty every ______ resting, they had noticed, the soil gave better crops.
++ year: after
+- year, after || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- year after || "every year after resting" làm hai câu dính liền.
+- year: after, || Dấu phẩy cắt giới từ "after" khỏi "resting".
+E Câu sau giải thích lý do của câu trước: dấu hai chấm; "after resting" là một cụm liền.
+#BOU H
+P The word "didgeridoo" does not come from any of the languages spoken by the people who ______ it seems to have been made up by English speakers in imitation of the sound.
++ invented the instrument;
+- invented the instrument, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- invented the instrument || Hai câu dính liền.
+- invented, the instrument; || Dấu phẩy cắt động từ "invented" khỏi tân ngữ.
+E Hai câu độc lập gắn ý: dấu chấm phẩy; không có dấu giữa "invented" và "the instrument".
+#FSS E
+P The detective had expected to find the marks of a single thief. Instead, each of the fingerprints that the police found on the two windows ______ to a different person.
++ belongs
+- belong || Chủ ngữ là "Each" (số ít), không phải "fingerprints" hay "windows".
+- have belonged || Số nhiều, sai với "Each".
+- belonging || Không phải động từ chia thì; câu thiếu động từ chính.
+E "Each of..." luôn là số ít: "belongs".
+#FSS M
+P The oldest long poem in the world was forgotten for ages. By the time the epic of Gilgamesh was read again in the nineteenth century, no one ______ its language for almost two thousand years.
++ had spoken
+- has spoken || "has spoken" nối tới hiện tại, không hợp mốc "By the time... was read".
+- speaks || Hiện tại đơn không hợp với quãng thời gian đã qua.
+- will have spoken || Tương lai hoàn thành trái với mốc quá khứ.
+E "By the time" + quá khứ đơn → việc kéo dài tới trước mốc đó dùng "had spoken".
+#FSS H
+P Engineers have long envied spiders, whose thread bends and stretches where steel would snap. Like the spider silk that it imitates, ______
++ the new fiber can stretch to three times its length without breaking.
+- scientists have made a new fiber that can stretch to three times its length. || Nhà khoa học không "giống tơ nhện".
+- the length of the new fiber can be stretched three times without breaking. || "the length" không phải thứ bắt chước tơ nhện.
+- there is a new fiber that can stretch to three times its length. || "there" không thể được so với tơ nhện.
+E "Like the spider silk that it imitates" phải bổ nghĩa cho thứ bắt chước tơ nhện: "the new fiber".
+#TRA M
+P For centuries, sailors crossing from Europe to America went south first, which made the trip hundreds of miles longer. They were not lost. In the south, the trade winds blow steadily toward the west, and a ship could reach America without once having to wait for a breeze. ______ the longer way was usually the faster one.
++ Thus,
+- However, || Câu sau là kết luận rút ra từ gió mậu dịch, không trái với nó.
+- For example, || Không phải ví dụ mà là kết luận.
+- Meanwhile, || Không có hai việc xảy ra song song.
+E Có gió đều nên tới nhanh: KẾT LUẬN đường dài hơn mà nhanh hơn.
+#TRA M
+P Contact lenses are usually thought of as a modern invention. Most of the ones worn today are made of soft plastic that was developed in the 1950s. ______ a German doctor was fitting patients with lenses of blown glass as early as 1888, although few people could bear to wear them for more than two hours.
++ Yet
+- Therefore, || Việc có kính năm 1888 không phải kết quả của nhựa thập niên 1950.
+- Similarly, || Câu sau trái với ý "modern invention".
+- Afterward, || 1888 xảy ra TRƯỚC thập niên 1950.
+E Tưởng là phát minh hiện đại, NHƯNG đã có từ 1888.
+#TRA H
+P Visitors to the zoo sometimes complain that the sloths and the bats are asleep. The keepers have tried to explain that animals have hours of their own, and that a zoo cannot keep a night animal awake for the convenience of people who come in the day. ______ one keeper had an idea. She turned on bright lights in the bat house at night and dim blue ones in the daytime, and the bats, taking day for night, began to fly when the visitors were there.
++ Eventually,
+- In other words, || Câu sau không diễn đạt lại lời giải thích mà kể một việc mới.
+- As a result, || Ý tưởng không phải kết quả tất yếu của việc "không thể"; nó là lối thoát tìm ra sau.
+- For instance, || Ý tưởng của bà không phải ví dụ cho lời giải thích "không thể".
+E Giải thích mãi, rồi CUỐI CÙNG có người nghĩ ra cách.
+#SYN M
+N A flying buttress is a stone arch that holds up a wall from the outside.
+N Before they were used, the walls of tall churches had to be very thick.
+N Thick walls could have only small windows.
+N With buttresses to carry the weight, walls could be thin.
+N The cathedral at Chartres has more than 170 stained-glass windows.
+Q The student wants to explain how flying buttresses made large windows possible. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because flying buttresses carried the weight from outside, walls no longer had to be thick, and thin walls could have large windows.
+- The cathedral at Chartres, a tall church that has flying buttresses, has more than 170 stained-glass windows. || Nêu số cửa sổ, không giải thích CÁCH trụ làm được điều đó.
+- A flying buttress is a stone arch that holds up a wall from the outside, and a stained-glass window is often found in a church. || Hai định nghĩa rời nhau, không có quan hệ.
+- Before flying buttresses were used, the walls of tall churches had to be very thick and could have only small windows. || Chỉ nói tình trạng TRƯỚC, chưa nói trụ thay đổi điều gì.
+E Chuỗi: trụ gánh trọng lượng → tường mỏng được → cửa sổ lớn được.
+#SYN H
+N Troubadours were poets and musicians in southern France in the twelfth century.
+N Many of them wrote about a love that could never be fulfilled.
+N Griots are poets and musicians in West Africa.
+N Griots keep the history of families and kings in songs that they learn by heart.
+N Both troubadours and griots often performed at the courts of rulers.
+N The profession of griot still exists today.
+Q The student wants to contrast the subjects of troubadours' songs with those of griots' songs. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ While many troubadours sang of a love that could never be fulfilled, griots sing the history of families and kings.
+- While troubadours lived in France in the twelfth century, griots are found in West Africa and still perform today. || Đối lập nơi chốn và thời gian, không phải ĐỀ TÀI bài hát.
+- Troubadours and griots, who were both poets and musicians, often performed their songs at the courts of rulers. || Nêu điểm GIỐNG.
+- Griots, unlike troubadours, learn by heart the songs in which they keep the history of families and kings. || Nói cách học thuộc; ghi chú không cho biết troubadour có học thuộc hay không.
+E "subjects" = đề tài: tình yêu không thành / lịch sử các gia đình và vua chúa.
+K Chữ "unlike" ở đáp án bẫy tạo cảm giác tương phản, nhưng tương phản về điều khác và không có căn cứ.

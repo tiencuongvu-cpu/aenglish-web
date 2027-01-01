@@ -1,0 +1,235 @@
+#WIC H
+P In the 1940s, Barbara McClintock noticed that the colors of corn kernels changed in ways that could be explained only if certain genes moved from one place to another. Other biologists, who thought of genes as beads fixed on a string, listened politely and did nothing. She stopped publishing on the subject. When moving genes were found in bacteria some twenty years later, and then in nearly everything else, her papers were read again. The evidence had been in them all along. It had been not lacking but ______.
++ disregarded
+- disproved || Không ai chứng minh bà sai; bằng chứng vẫn đúng.
+- fabricated || Gene di chuyển là có thật, được tìm thấy lại sau này.
+- withheld || Bà đã công bố; bằng chứng "had been in them all along".
+E "listened politely and did nothing": bằng chứng có sẵn mà bị LÀM NGƠ.
+#WIC X
+P The explorer's letters to his sponsors are all energy and hope. The letters that he wrote to his sister on the same days complain of fever, of quarrels among his men, and of a growing suspicion that the river he had been sent to find did not exist. Biographers have tended to print the first and to mention the second in a footnote, as though the public man were the real one. Anyone who reads the two side by side will conclude that his cheerfulness was not so much a habit as a ______.
++ performance
+- memory || Ông viết về hiện tại, không hồi tưởng.
+- weakness || Thư cho thấy ông cố tỏ ra vui, không phải yếu đuối vì vui.
+- discovery || Không phải điều ông tìm ra.
+E Cùng ngày mà hai giọng khác hẳn: vui vẻ với nhà tài trợ là DIỄN.
+K "not so much A as B": B phải đối lập với "habit" (tính tự nhiên). Trái với tự nhiên là đóng kịch.
+#WIC H
+P That a stem cell can become a cell of any kind, whether bone, blood, or skin, is what makes it promising as a treatment. It is also what makes it alarming. A cell that has not yet settled on being anything may settle on being something that nobody wants, and some of the first patients to be given such cells developed tumors. Researchers therefore spend much of their time on the dull work of ______ the very freedom for which the cells are prized.
++ restricting
+- celebrating || "dull work" và khối u cho thấy họ phải kiềm lại.
+- imitating || Không ai bắt chước sự tự do của tế bào.
+- explaining || Giải thích không ngăn được khối u; "therefore" đòi một biện pháp.
+E Tự do quá thì thành khối u → phải HẠN CHẾ chính sự tự do làm nên giá trị của chúng.
+#WIC X
+P The judge was celebrated for his jokes. Lawyers repeated them at dinner, and a collection was printed after his death. Read in order, they have a curious feature. He never made one at the expense of a witness, a prisoner, or a clerk. Every joke is aimed at somebody who was in a position to answer back, and several are aimed at himself. What looks at first like mere high spirits turns out, on inspection, to have been a rather strict ______.
++ principle
+- sentence || "sentence" gợi bản án của thẩm phán, nhưng đoạn nói về luật lệ ông tự đặt cho câu đùa.
+- audience || Không nói về người nghe khắt khe.
+- imitation || Ông không bắt chước ai.
+E Không bao giờ đùa người yếu thế: đó là NGUYÊN TẮC ông giữ rất chặt.
+K Tìm quy luật trong các ví dụ ("never... Every... several") rồi gọi tên quy luật: principle.
+#WIC H
+P Early maps of the African coast put the names of harbors at right angles to the shore, so that they crowd the edge of the land and leave the interior blank. Later readers took the blankness for ignorance, or worse, for a claim that nobody lived there. The mapmakers meant neither. They drew for sailors, who had no more use for the names of inland towns than a train passenger has for the names of fish. An empty space on a map may show only what its users did not ______.
++ need
+- believe || Không nói người dùng nghi ngờ thông tin nào.
+- own || Không bàn quyền sở hữu đất.
+- fear || Không có chi tiết nào về nỗi sợ.
+E Thủy thủ "had no more use for the names of inland towns": chỗ trống cho biết họ KHÔNG CẦN gì.
+#TSP X
+P The following text is from William Shakespeare's play Macbeth, first performed around 1606. Macbeth, a king whose enemies are approaching, has just been told that his wife is dead. MACBETH: Out, out, brief candle! / Life's but a walking shadow, a poor player / That struts and frets his hour upon the stage / And then is heard no more. It is a tale / Told by an idiot, full of sound and fury, / Signifying nothing.
+Q Which choice best describes the overall structure of the text?
++ It offers a series of comparisons that lead from the shortness of life to its lack of meaning.
+- It offers a series of comparisons that lead from the noise of life to the peace that follows it. || "heard no more" là hết, không phải bình yên; kết thúc ở "Signifying nothing".
+- It tells the story of an actor in order to explain why a person's life may seem long. || "poor player" chỉ là hình ảnh, và đời được nói là NGẮN.
+- It states a belief about life and then considers several objections that might be made to it. || Không có lời phản bác nào.
+E Nến ngắn, bóng, diễn viên một giờ (NGẮN) → chuyện của kẻ ngốc, "Signifying nothing" (VÔ NGHĨA).
+K Đánh dấu từng hình ảnh và hỏi nó nói gì: candle, shadow, player = ngắn ngủi; tale = vô nghĩa.
+#TSP H
+P Barbed wire was invented to keep cattle out of cornfields. It cost little, a man could put up a mile of it in a day, and within twenty years it had closed off the open plains of the American West. **It did one thing more that nobody had planned.** Ranchers who were too far apart for the telephone company to trouble with them found that a fence will carry a voice. They hooked their telephones to the top wire, and by 1900 whole counties were gossiping over their fences in the most literal sense.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It marks a turn from the intended effects of an invention to an unexpected use of it.
+- It marks a turn from the advantages of an invention to the harm that was done by it. || Việc gọi điện qua hàng rào là có ích, không phải tác hại.
+- It gives a reason that an invention spread more quickly than its maker had expected. || Lý do lan nhanh (rẻ, dễ làm) đã nêu TRƯỚC câu này.
+- It gives an example of a problem that an invention had been designed to solve. || "nobody had planned": không phải mục đích ban đầu.
+E Trước: công dụng chủ định (ngăn bò). "one thing more that nobody had planned" → sau: làm dây ĐIỆN THOẠI.
+#CTC X
+P1 The memory of a smell is said to be stronger than other memories. A whiff of floor polish, and we are back in a school that we had not thought of for thirty years. Psychologist Edda Wallin found that people describe memories called up by smells as more vivid and more moving than memories called up by words.
+P2 Wallin's subjects were asked how they felt about their memories. When others asked how much could be recalled, and compared the answers with diaries that had been kept at the time, the smells had no advantage whatever. They brought back no more facts than words had, and no fewer mistakes. What we have here is perhaps a finding about feeling that has been taken for one about remembering.
+Q Based on the texts, how would the author of Text 2 most likely characterize Wallin's finding?
++ As sound, but as evidence of something other than the strength of memories
+- As sound, and as evidence that smells bring back more facts than words do || Text 2 nói thẳng: "no more facts".
+- As doubtful, because people cannot be trusted to say how their memories make them feel || Text 2 không nghi ngờ lời kể về CẢM XÚC.
+- As doubtful, because the people whom she studied had not kept diaries at the time || Nhật ký thuộc nghiên cứu khác, không phải lý do bác bà.
+E "a finding about feeling that has been taken for one about remembering": kết quả ĐÚNG, nhưng nói về cảm xúc chứ không về trí nhớ.
+K Text 2 không bác dữ liệu mà bác cách ĐẶT TÊN cho dữ liệu. Đáp án phải có hai phần: chấp nhận + hiểu lại.
+#CID H
+P The following text is from Emily Dickinson's poem "There's a certain Slant of light," written around 1861. There's a certain Slant of light, / Winter Afternoons – / That oppresses, like the Heft / Of Cathedral Tunes – // Heavenly Hurt, it gives us – / We can find no scar, / But internal difference – / Where the Meanings, are –
+Q Based on the text, what does the speaker suggest about the effect of the light?
++ It causes a change within people that leaves no visible mark.
+- It causes an injury that people come to forget when winter is over. || Không nói tới việc quên hay hết mùa đông.
+- It makes people feel the same comfort that they feel in a cathedral. || "oppresses": nặng nề, không phải an ủi.
+- It makes people see meanings that others have hidden from them. || "Meanings" nằm ở bên trong, không do ai giấu.
+E "We can find no scar, / But internal difference": không có SẸO, chỉ có thay đổi bên TRONG.
+#CID X
+P The committee that gave the prize had nine members, and the historian who has read their letters finds that not one of them thought the winning book the best. Four preferred a novel that the other five detested. Three preferred a book of poems that the remaining six had not finished. The winner had been everybody's second choice, or in two cases the third. The historian is not scornful. A prize, she says, must be given by people who will have to sit in the same room again next year, and a book that nobody minds has a great advantage over a book that somebody loves. She adds that the novel is still in print.
+Q Based on the text, what does the historian's last remark most strongly suggest?
++ That the method by which the prize was given may have passed over a book of lasting worth
+- That the method by which the prize was given has been changed since the letters were written || Không có thông tin về thay đổi cách chọn.
+- That the members who detested the novel later came to regret what they had written about it || Không nói gì về sự hối hận.
+- That the winning book is now read by more people than the novel that four members preferred || Ngược: bà cố ý nói cuốn TIỂU THUYẾT còn được in.
+E "the novel is still in print": cuốn bị năm người ghét vẫn sống → cách chọn dung hòa có thể BỎ QUA cuốn có giá trị lâu dài.
+K Câu thêm vào cuối, không bình luận, thường mang ý mỉa. Hỏi: vì sao bà nhắc cuốn này mà không nhắc cuốn thắng giải?
+#COT X
+P Streets that are lined with trees have less crime, on average, than streets that are not. Sociologist Ilse Brandvold concludes that trees draw people outdoors and that the presence of neighbors discourages thieves. A city official objects that trees have usually been planted in districts where people are well off and that such districts had less crime to begin with.
+Q Which finding, if true, would most directly answer the official's objection?
++ In a city that chose by lot which of its streets would be planted with trees, crime fell on those streets and not on the others.
+- In a city that chose by lot which of its streets would be planted with trees, people on those streets said that they liked the trees very much. || Nói sự yêu thích, không nói về TỘI PHẠM.
+- In a city that planted trees mainly in districts where people were well off, people on those streets spent more time outdoors than before. || Hợp với cơ chế bà nêu, nhưng vẫn là khu khá giả: chưa trả lời phản bác.
+- In a city that planted trees mainly in districts where people were well off, there was less crime on those streets than in the rest of the city. || Đây đúng là tình huống mà viên chức nghi ngờ.
+E Bốc thăm → phố có cây không còn là phố khá giả; tội phạm VẪN giảm ở đó → cây có tác dụng.
+K Lời phản bác nói "hai nhóm vốn khác nhau". Cách trả lời mạnh nhất: chia nhóm ngẫu nhiên, rồi vẫn thấy khác biệt ở đúng thứ cần đo.
+#COT X
+P "To His Coy Mistress" is a seventeenth-century poem by Andrew Marvell. In the poem, the speaker first imagines how slowly he would love the lady if the two of them had endless time and then urges her to act at once, since they do not. A student claims that the speaker proposes to use the little time that there is so fully that time itself will seem to be at a disadvantage.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Thus, though we cannot make our sun / Stand still, yet we will make him run."
+- "But at my back I always hear / Time's wingèd chariot hurrying near" || Thời gian đang đuổi NGƯỜI, chưa phải người lấn lướt thời gian.
+- "An hundred years should go to praise / Thine eyes, and on thy forehead gaze" || Thuộc phần tưởng tượng có thời gian vô tận.
+- "Had we but world enough and time, / This coyness, lady, were no crime." || Giả định ngược: nếu có đủ thời gian.
+E "we will make him run": không bắt mặt trời đứng lại được thì bắt nó phải CHẠY theo ta; thời gian thành kẻ đuổi theo.
+K "time at a disadvantage": tìm câu mà mặt trời/thời gian là kẻ bị làm gì đó. Ở câu "chariot", thời gian là kẻ đuổi.
+#COQ X
+T Average Life of Light Bulbs Made by Four Companies, in Hours
+R Company|1923|1926|1930
+R A|1,750|1,420|1,030
+R B|1,600|1,300|1,010
+R C|2,100|1,500|1,020
+R D (not a member of the group)|1,500|1,650|1,900
+P In 1924, several makers of light bulbs formed a group and agreed to share customers. A historian suspects that they also agreed to make their bulbs wear out sooner so that people would have to buy more of them. The makers said at the time that shorter lives were the unavoidable result of making bulbs brighter, which every company was then doing. The historian thinks that this explanation will not do, since ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the bulbs of Company D, which was not in the group, lasted longer in 1930 than in 1923, while the lives of the other companies' bulbs all fell to about 1,000 hours.
+- the bulbs of Company C, which had lasted longer than any others in 1923, lasted less than half as long in 1930, when they were outlived by those of Company A. || Cho thấy giảm mạnh, nhưng nhà sản xuất có thể đáp "vì sáng hơn"; cần công ty NGOÀI nhóm để so.
+- the bulbs of Companies A, B, and C lasted between 1,600 and 2,100 hours in 1923 but only between 1,010 and 1,030 hours in 1930, six years after the group was formed. || Trùng hợp đáng ngờ nhưng thiếu D, nên chưa bác được chữ "unavoidable".
+- the bulbs of Company D, which was not in the group, had shorter lives in 1923 than those of any of the companies that formed the group in the following year. || Nói tình hình TRƯỚC khi có nhóm, không bác lời giải thích.
+E Họ nói "không tránh được, công ty nào cũng thế". D cũng làm bóng sáng hơn mà tuổi thọ TĂNG → tránh được.
+K Muốn bác "unavoidable", tìm một trường hợp đã tránh được. Một dòng khác thường trong bảng thường là chìa khóa.
+#INF X
+P Two kinds of songbird live in the same wood. In one, the males sing long, varied songs; in the other, they repeat a single phrase. It had been supposed that the first kind was simply the cleverer. Then it was noticed that the males of the second kind answer one another, each repeating the phrase that his neighbor has just sung, and that a male who answers with the wrong phrase is attacked. A bird that used a phrase of its own would be taken for a stranger. In such a society, a large supply of songs would be not a sign of intelligence but ______
+Q Which choice most logically completes the text?
++ a cause of trouble with one's neighbors.
+- a means of driving strangers from the wood. || Con hát lạ bị coi là kẻ lạ, tức là nó BỊ đuổi.
+- a proof that the bird had learned from its neighbors. || Học theo hàng xóm thì chỉ có một câu chung.
+- a result of living alone for most of the year. || Không có chi tiết này.
+E Hát sai câu thì bị tấn công → nhiều bài hát chỉ thêm RẮC RỐI với hàng xóm.
+K "not a sign of A but B": B phải nói việc có nhiều bài gây ra gì trong xã hội ấy, không phải nói về trí khôn.
+#INF X
+P Visitors to the ruined city are told that it was abandoned when its river moved away. The river did move. Cores taken from the old bed show that it had begun to shift by the year 900 and had gone by 950. But the last great hall in the city bears the date 1010, and its builders brought their stone from a hundred miles off. People do not carry stone a hundred miles to a place that they are about to leave. If the river's departure drove them out, it took ______
+Q Which choice most logically completes the text?
++ considerably longer to do so than visitors are led to suppose.
+- with it the stone from which the last great hall was to be built. || Đá được chở tới từ xa, không phải do sông mang đi.
+- place only after the builders of the last great hall had left the city. || Sông đã đi hẳn năm 950, sáu mươi năm TRƯỚC khi xây.
+- little time to do so, since the river had gone completely by 950. || Ngược: sáu mươi năm sau họ vẫn xây công trình lớn.
+E Sông đi năm 950, sảnh xây năm 1010: nếu sông là nguyên nhân thì nó tác động rất CHẬM.
+K Lập luận không bác hẳn nguyên nhân ("If... drove them out"), chỉ sửa tốc độ. Đáp án phải giữ chữ "If".
+#BOU X
+P Among the papers that the poet left at her death were a shopping list, on the back of which she had written the first line of her most famous ______ a letter, never sent, to a man whose name has been cut out; and a railway ticket to a town where, as far as anyone knows, she had no friends.
++ poem;
+- poem, || Mục thứ hai và thứ ba ngăn nhau bằng chấm phẩy ("cut out;"), mục đầu cũng phải vậy.
+- poem: || Mục thứ hai không giải thích cho mục thứ nhất.
+- poem || Hai mục của danh sách dính liền.
+E Danh sách ba mục có dấu phẩy bên trong: ngăn bằng dấu chấm phẩy.
+K Tìm dấu có sẵn trước "and a railway ticket": dấu chấm phẩy.
+#BOU H
+P Songlines are paths across Australia that are recorded in ______ person who knows the words in their proper order can find the way from one water hole to the next across hundreds of miles of desert.
++ songs; a
+- songs, a || Dấu phẩy không nối được hai câu độc lập.
+- songs a || Hai câu dính liền.
+- songs; and, a || Dấu phẩy sau "and" là sai.
+E Hai câu độc lập, câu sau nói rõ câu trước: dấu chấm phẩy.
+#BOU X
+P Whether the two comets that appeared in the winter of 1680 were in fact ______ one of the questions on which Isaac Newton at first disagreed with the royal astronomer, who was right.
++ one was
+- one, was || Dấu phẩy cắt mệnh đề chủ ngữ "Whether..." khỏi động từ "was".
+- one; was || Dấu chấm phẩy cũng cắt chủ ngữ khỏi động từ.
+- one: it was || "Whether..." chỉ là mệnh đề phụ, không đứng một mình trước dấu hai chấm.
+E Cả mệnh đề "Whether the two comets... were in fact one" là chủ ngữ của "was": không có dấu.
+K Chủ ngữ là một mệnh đề dài thì vẫn không được đặt dấu phẩy trước động từ chính.
+#BOU H
+P The tidal bore, a wave that travels up certain rivers against the ______ can be heard half an hour before it arrives, and farmers on the banks move their animals when they hear it.
++ current,
+- current || Phần giải thích "a wave that..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
+- current; || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "can be heard".
+- current, it || "it" thành chủ ngữ thừa.
+E "The tidal bore, [a wave that...], can be heard": đủ hai dấu phẩy.
+#FSS X
+P So rarely ______ its mouth in the presence of people that for years the zoo's visitors believed the old crocodile to be made of plaster.
++ did it open
+- it opened || "So rarely" đứng đầu câu đòi đảo ngữ.
+- it did open || Chưa đảo trợ động từ lên trước chủ ngữ.
+- opened it || Động từ thường không đảo; phải dùng "did".
+E "So rarely" + trợ động từ + chủ ngữ + động từ: "did it open... that".
+K Trạng từ phủ định hoặc gần phủ định (rarely, seldom, never) đứng đầu câu → đảo ngữ.
+#FSS H
+P Neither the letters that the general wrote during the siege nor the diary that his secretary kept throughout it ______ any reference to the shortage of food.
++ contains
+- contain || Với "neither... nor", động từ hòa hợp với chủ ngữ GẦN nó: "the diary" (số ít).
+- containing || Không phải động từ chia thì.
+- have contained || Số nhiều, sai với "the diary".
+E "Neither the letters... nor the diary... contains": theo chủ ngữ gần nhất.
+#FSS X
+P Rocks in a California desert leave long tracks behind them in the mud. Long dismissed as a hoax because nobody could say how stones weighing hundreds of pounds might cross a dry lake by themselves, ______
++ the tracks were explained in 2014, when a camera caught thin sheets of ice pushing the stones along.
+- a camera explained the tracks in 2014, when it caught thin sheets of ice pushing the stones along. || "a camera" không bị coi là trò lừa.
+- researchers explained the tracks in 2014, when a camera caught thin sheets of ice pushing the stones. || "researchers" không phải thứ bị coi là trò lừa.
+- it was explained in 2014, when a camera caught thin sheets of ice, that they had pushed the stones along. || "it" trống nghĩa.
+E "Long dismissed as a hoax" bổ nghĩa cho "the tracks".
+K Cụm phân từ dài: rút gọn còn "Long dismissed as a hoax, ___". Hỏi cái gì bị coi là trò lừa?
+#TRA X
+P A rule of the old sailing navy forbade officers to whistle on deck, on the ground that it would bring bad weather. Modern writers have been amused. Orders aboard ship, however, were given by whistle, and a man who whistled an idle tune might find that somebody had let go of a rope. ______ the superstition was doing the work of a safety rule, and doing it better, since sailors who would have argued with a rule did not care to argue with the wind.
++ In effect,
+- By contrast, || Câu sau rút ra ý nghĩa của điều vừa nói, không đối lập.
+- For all that, || Không nhượng bộ: câu sau thuận theo câu trước.
+- In the meantime, || Không có quãng thời gian nào.
+E Huýt sáo có hại thật → mê tín trên THỰC TẾ làm việc của quy định an toàn.
+K "In effect" = xét về tác dụng thực sự. Dùng khi tên gọi là một đằng (mê tín) mà chức năng là một nẻo (an toàn).
+#TRA H
+P The botanist claimed that the tree was four thousand years old. Her critics pointed out that she had counted the rings of only one branch and had multiplied. She admitted it. ______ she reminded them that the trunk was hollow, as the trunks of very old trees usually are, and asked where else they would have had her count.
++ At the same time,
+- As a consequence, || Lời nhắc ấy không phải kết quả của việc thừa nhận.
+- To put it another way, || Câu sau thêm một ý mới, không diễn đạt lại.
+- By the same token, || Câu sau biện hộ, không đi cùng chiều với lời thừa nhận.
+E Thừa nhận, nhưng ĐỒNG THỜI biện hộ: thân cây rỗng nên không đếm chỗ khác được.
+#TRA X
+P Economists who gave a small income to everyone in a village, whether or not they worked, expected to be told that people had stopped working. A few young mothers and a few students had. Most people worked as much as before. ______ a number of them worked more, since a man who knows that his family will eat this month can afford to spend the money from last month on a sewing machine.
++ Indeed,
+- Even so, || Câu sau không nhượng bộ mà đẩy mạnh thêm ý trước.
+- Otherwise, || Không có điều kiện "nếu không".
+- In short, || Câu sau thêm thông tin mới mạnh hơn, không tóm tắt.
+E "as much as before" → "worked more": đẩy ý trước lên một nấc: QUẢ THẬT.
+K Nhìn bậc thang: ít hơn (dự đoán) → bằng (đa số) → NHIỀU hơn (một số). Từ nối leo thang cùng hướng là "Indeed".
+#SYN X
+N The Shakers were a religious community in the United States.
+N They had few possessions and believed that useful things should be made well.
+N They disapproved of decoration.
+N Their chairs are plain and light, with no carving.
+N Visitors in the nineteenth century called the chairs ugly.
+N Shaker chairs are now shown in art museums and sell for thousands of dollars.
+Q The student wants to point out an irony in the later history of Shaker furniture. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Chairs made by the Shakers, who had few possessions and disapproved of decoration, are now displayed in art museums and sold for thousands of dollars.
+- Chairs made by the Shakers, who believed that useful things should be made well, are plain and light, with no carving of any kind. || Ghế hợp với niềm tin của họ: không có gì trớ trêu.
+- Shaker chairs, which visitors in the nineteenth century called ugly, were made by a religious community that disapproved of decoration. || Người chê ghế không trang trí: dễ hiểu, và chưa nói chuyện VỀ SAU.
+- Shaker chairs, which are plain and light and have no carving, were called ugly in the nineteenth century but are now shown in art museums. || Nói thị hiếu thay đổi, không nói sự trớ trêu đối với chính NGƯỜI SHAKER.
+E Trớ trêu: người sống giản dị, không ưa trang trí → đồ của họ thành vật TRƯNG BÀY đắt tiền.
+K "irony": kết quả trái với điều người trong cuộc tin. Hai đáp án có "art museums"; chỉ một đáp án nhắc niềm tin của người Shaker.
+#SYN H
+N In 1847, John Curtis wrote that a new insect had been seen on English potatoes.
+N He advised farmers to pay children to collect it.
+N In 1874, the Colorado potato beetle reached the Atlantic coast of the United States.
+N Birds and toads rarely eat it, because it tastes bad.
+N It has become resistant to more than fifty chemicals.
+N Farmers who change the field in which they grow potatoes each year have fewer beetles.
+Q The student wants to suggest to farmers a way of controlling the Colorado potato beetle that does not depend on chemicals. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because the Colorado potato beetle has become resistant to many chemicals, farmers may do better to grow their potatoes in a different field each year.
+- Because the Colorado potato beetle has become resistant to more than fifty chemicals, farmers cannot rely on any of them for long. || Nêu vấn đề, không đề xuất cách làm nào.
+- Because birds and toads rarely eat the Colorado potato beetle, farmers may do better to bring more of them to their potato fields. || Trái logic: chim và cóc hiếm khi ăn nó.
+- Because children once collected a new insect on English potatoes, farmers may do better to pay them to collect the Colorado potato beetle. || Lời khuyên năm 1847 là về một côn trùng KHÁC ở Anh.
+E Đổi ruộng hằng năm → ít bọ hơn: cách làm có trong ghi chú và không dùng hóa chất.

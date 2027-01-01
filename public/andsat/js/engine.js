@@ -15,7 +15,7 @@ function get(id) {
 const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } h ^= h >>> 15; h = Math.imul(h, 2246822507); h ^= h >>> 13; return h >>> 0; };
 /* The bank grows, but a code or a test must keep its questions. BANK[v] = how many math templates release v has;
    a Reading & Writing question added after release 1 carries its release in `v`. Written by scripts/andsat/freeze.js. */
-const BANK = [0, 281, 281, 281], NOW = BANK.length - 1; const TIX = {}; MG.templates.forEach((t, i) => { TIX[t.id] = i; });
+const BANK = [0, 281, 281, 281, 378], NOW = BANK.length - 1; const TIX = {}; MG.templates.forEach((t, i) => { TIX[t.id] = i; });
 const TB = {}; MG.templates.forEach(t => { (TB[t.skill] = TB[t.skill] || []).push(t); });
 const ORDER = 'EMHX';
 /* one math question id for a skill; tries to give a student-produced response when asked */
@@ -28,7 +28,39 @@ const PLAN = {
 /* harder than the real test, same skills and places: mock tests 9 to 12, then every even one from 14; the others stay at real-test level. app.js writes the label from hardMock */
 const hardMock = k => (k >= 9 && k <= 12) || (k > 12 && k < 100 && k % 2 === 0);
 const HARDER = { 1: 'EEEEMMMMMMMMHHHHHHHHXX', E: 'EEEEEEMMMMMMMMMMHHHHHH', H: 'MMHHHHHHHHHHXXXXXXXXXX' }, harder = seed => seed > 100 && seed < 200 && hardMock(seed - 100);
+/* Math of mock tests from MOCK1 on: fixed lists of templates (two characters each: place in the template list, base 36), in the order Module 1, easier and harder Module 2.
+   Written by scripts/andsat/mock-math.js, which only adds tests; a test that is in the list never changes. Older mock tests and the math tests draw from bank release 1. */
+const MOCK1 = 25;
+const MOCKM = {
+  25: '5f693r716m060m0g82959r94018r9o9e291k8i8l9uaf 0b1y0q623y7j4v0a043h8q727b8p965na79p9s8s8y7x 9g839pa78p9q725p8g8w7y9x878vaeab8c8k6z2f4e67',
+  26: '1i1p5f6s4c929q8o8s819f9g5pad9w9j8b9ya88j9786 4v1y7m0m1m061v299s848q3i9e743b8p917va5909k8n 84858d8e8h8n6w8x8z9v8m9z6l9t2k2n7r6pac687846',
+  27: '064v0g7j26645e0k835n8r859o1l8o938q9x9n9va024 6g041y4s7m1x69713r0a3j29828s9f9r9p8p59968ua1 6d1v8s9694256i80898g8u889la9a1989iag3g2p6y8t',
+  28: '0g626m5m8o488r9s2e9q8q018a8w6w997t1k8y7w7i3e 69066s710a0m298p848s953b2c81925h9m8va69d9k8k 5h8p7ua49m9z9da68v8c9k7z8f5d7g2s5c3g2fah4z70',
+  29: '0q3r7j1x6g1y5f0g939p8s017d9g8q949r9u878h7y5y 060m4v0a1m711e3y6r7m832982969o9s8p3b8o92a38m 9665746b6t9o959a7x8m9l5pae8l8zaa8e8i8f4g3d3w',
+  30: '5m3747647b9e72929q1l8r958n5i9i8d9w7v9c8j866z 066g6s7a7m1p0n9f3k859p938p1v388o769j9080918g 6u93809j919y88908g89aba12w776k9h2p352z6q8t2u',
+  31: '040a690m710k1t6r598q3b8494639f9s81a98x5j8k9n 7j373r3h1y0q0g5v4h1e96938s1v29929r83258r8m8b 5w966t839r9o828b9b1g8c8i8ua08z9x8l6o787r2m5d',
+  32: '1i5e6s4s8p9p9q858249a7749v989a9y1w8v8h8a345c 1e1p0647627m258102276u3i959o949g8g8j8w7u9m8n 9g818n8e8waa8g9zag8y7za22j2s4o8f2w3136509t6y',
+  33: '7a1m3y045v6m5m0q3j92738o8s9e846t8r7t909l9u9k 5f6g691y0r3h0m2a37229f8385937d96593k958q8m9i 93961q5g6u6i9s9b8i9w897wa87xa1af8m912n8t773o',
+  34: '1x6r0g7j1l01820o819r941h8z99889x9m8l758k5l5d 6g267m621p3r4c958p9o938o9p726u38878u8j7u8d9d 656iad8ha47z8u9j8x878d9d2w78ac3g2r3w338t4e2o',
+  35: '6m041i5f0b1t0a2a9g92840n8s96259s9f9n05ab8i8n 690k3r6s0x7a7m641e7159839548940t9q393i8q8g8c 1f65296t830t6d8g8c8e7y8m8l9y9c9la0ae2k97792f',
+  36: '6g7j5e069e6u3b4c8r5w851v8yaa918j9b9v809i4r2l 7m4h471m1e1p747b93818p959f8o3k3i8x9w7v4k8h6w 6b5n8x8h897v4k9k8vag8b9z2i702q30672p2s3e7h4z',
+  37: '620m3h691y5m4v3y0282598q839g8p9r276o9jaf9u8w 0a135f2a226s1t5v0q0r8o849o9e3j558596387d8k90 6t381j5ha7847o8k8a88a9a1908m7w988z24355c9t50',
+  38: '645v0g1e9p8s408185942172a59xa88i9ya08u8e4o2w 6r4s5e1x477184299s6a8r8o197l3k019m8x898v9a7x 7l5ga38l9a7x9z8x7z8y8n893d6y332n3n4p6p8t7i77',
+  39: '1x221i7m371p0k0m92959q1z9o826i15397u8g8d8j9c 143y530x3q7j1y1m3r5f743b930t7b9r595o4996878c 831n2e5h6t0t5oab878c9d917t9w768h8k8z5d4q2f4g',
+  40: '6s2a0b71385g0o6n1q3i1l55909l8w998m9b7y3c2i2o 266g4v06136r1h939s8p639p9f2c0n737w8l058b7z8i 1ha7ad8b9n8l6v759k05aa7w30688f86974e5c462k4z',
+  41: '3r5e140q5v007a628q9q1s4y7o9o949e258a808n989v 4s1y5m0x0g6m7m69470a7d0284748r9r858o9p95888k 6u6d9r7d1v9g1f888v8k9i7v9wae7x248ua18t32502l',
+  42: '1t3q1m4h9f5n5h8s297296487u9a8y8e9m9u9xag2w5d 3h7j6s53131p1v734c928183199s015w89919ca94k8h 5w81916w4kad899c9ja28z9z6q7g33313w3o5c308t78',
+  43: '4v1i646r1x5f3y04820t59279p2e3j8p0h4b9y8x7t8g 1y47530x2a1e06376g0b0i3k7b938o4u6b748r9s7z9n 1f936i3k4u6b2ca06va8767z878v7w8j8i9w5b9h9t35',
+  44: '69260m0r163940157la7845g8u9l7y5p8c9d058l2f79 6m620a5v3h6s49852583953b559g7d2c9k8z9i8m8w8h 7d5u8m7x9k8h8z1oae8d8b9b974f2s3g2i2p2k6z6p2n',
+  45: '5e6g0q1y4s061p7m02818q5o199e733z0118907v9j9m 3r1m6m477j006r227a3q8r92439o075x108o9r4y888n 7k9o659q6n6t0n918y803cab8n1k7u888a752q2g2l5c',
+  46: '5m140k6s1j946i381v3i9s7499afa19v8k7t9n7z518t 0b71136r2a646a969f0o4m8s085h3b29898v8j8i7w9i 1n7oa46w7w24aa5i8e8i9z8v3x30464r4z505d4p3n3f'
+};
+const MIX2 = { 1: 0, E: 1, H: 2 };
+/* template list -> question ids; at most 6 of them with a typed answer */
+const seal = (tpls, seed, which, r) => { const ids = tpls.map((t, i) => mathId(t, seed * 100 + i + (which === 1 ? 0 : 40), true)); const s = ids.map((id, i) => id.endsWith('.s') ? i : -1).filter(i => i >= 0); const keep = new Set(r.sh(s).slice(0, 6)); return ids.map((id, i) => id.endsWith('.s') && !keep.has(i) ? id.slice(0, -2) : id); };
 function buildMath(seed, which, used = new Set()) {
+  const fix = seed >= 100 + MOCK1 && seed < 200 && MOCKM[seed - 100];
+  if (fix) return seal(fix.split(' ')[MIX2[which]].match(/../g).map(c => MG.templates[parseInt(c, 36)].id), seed, which, MG.kit(MG.rng(seed * 31 + MIX2[which])));
   const r = MG.kit(MG.rng(seed * 31 + ORDER.length + (which === 1 ? 1 : which === 'E' ? 2 : 3))), P = PLAN[which];
   const ps = MG.kit(MG.rng(seed * 77 + 5)).sh(['RAT', 'PCT', 'DAT1', 'DAT2', 'PRB', 'INFS', 'CLM']), gs = r.sh(['ARV', 'ANG', 'TRI', 'CIR']);
   const slots = r.sh(P.sk.map(s => s[0] === 'P' && s.length === 2 ? ps[+s[1] - 1] : s[0] === 'G' && s.length === 2 ? gs[+s[1] - 1] : s)), ds = (harder(seed) ? HARDER[which] : P.d).split('');
@@ -39,8 +71,7 @@ function buildMath(seed, which, used = new Set()) {
     const best = Math.min(...pool.map(t => Math.abs(ORDER.indexOf(t.d) - w) + (easyX && t.d === 'X' ? 3 : 0))); const t = r.p(pool.filter(t => Math.abs(ORDER.indexOf(t.d) - w) + (easyX && t.d === 'X' ? 3 : 0) === best)); used.add(t.id); out.push(t);
   });
   out.sort((a, b) => ORDER.indexOf(a.d) - ORDER.indexOf(b.d));
-  const ids = out.map((t, i) => mathId(t.id, seed * 100 + i + (which === 1 ? 0 : 40), true)); const s = ids.map((id, i) => id.endsWith('.s') ? i : -1).filter(i => i >= 0); const keep = new Set(r.sh(s).slice(0, 6));
-  return ids.map((id, i) => id.endsWith('.s') && !keep.has(i) ? id.slice(0, -2) : id);
+  return seal(out.map(t => t.id), seed, which, r);
 }
 const LIM = { R: 32 * 60, M: 35 * 60 };
 const mod = (sec, title, qs, limit) => ({ sec, title, qs, limit, ans: {}, mark: {}, elim: {}, time: {}, left: limit });
@@ -178,6 +209,13 @@ function summary(data) {
   } finally { D = keep; }
 }
 const useKey = k => { KEY = k; return load(); }, drop = k => { try { root.localStorage.removeItem(k); } catch (e) { /* storage blocked */ } };
-const api = { hardMock, trial, merge, insight, guessed, weeks, summary, useKey, drop, put, onsave: null, isDirty: false, setRW, get, buildMath, start, next, route, score, result, right, parseSpr, sprErr, pick, practice, codeOf, readCode, mocks, count, load, save, record, mastery, LV, due, streak, weakest, day, plus, blank, hash, TB, get D() { return D; }, set D(x) { D = { ...blank(), ...x }; save(); }, set raw(x) { D = { ...blank(), ...x }; put(); }, get ok() { return okStore; }, get RW() { return RW; }, isMock, setOf };
+/* one number for each thing that must never change once it is live: every math module of each mock test, math tests 1 to 20, and sample practice codes of each bank release */
+function fingerprints() {
+  const o = {}, f = (k, a) => { o[k] = hash(a.join()); }, both = (k, s) => { const m = buildMath(s, 1), u = new Set(m.map(i => i.split('.')[1])); f(k + '-1', m); f(k + '-E', buildMath(s, 'E', u)); f(k + '-H', buildMath(s, 'H', u)); };
+  mocks().forEach(t => both('full' + t.slice(1), 100 + +t.slice(1))); for (let k = 1; k <= 20; k++) both('math' + k, 200 + k);
+  for (let v = 1; v <= NOW; v++) for (const c of ['LE1-LE2-LF-SYS-INQ-MIX-30-7', 'EQV-NLE-NLF-HX-30-8', 'ARV-ANG-TRI-CIR-PRB-ALL-30-9', 'WIC-CID-INF-BOU-TRA-SYN-ALL-30-10']) f('code-' + c + '-V' + v, pick(readCode(c + (v > 1 ? '-V' + v : ''))));
+  return o;
+}
+const api = { mockMath: { FIRST: MOCK1, PLAN, HARDER, table: MOCKM }, fingerprints, hardMock, trial, merge, insight, guessed, weeks, summary, useKey, drop, put, onsave: null, isDirty: false, setRW, get, buildMath, start, next, route, score, result, right, parseSpr, sprErr, pick, practice, codeOf, readCode, mocks, count, load, save, record, mastery, LV, due, streak, weakest, day, plus, blank, hash, TB, get D() { return D; }, set D(x) { D = { ...blank(), ...x }; save(); }, set raw(x) { D = { ...blank(), ...x }; put(); }, get ok() { return okStore; }, get RW() { return RW; }, isMock, setOf };
 if (typeof module !== 'undefined') module.exports = api; else root.Eng = api;
 })(typeof window !== 'undefined' ? window : globalThis);

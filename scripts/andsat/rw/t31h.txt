@@ -1,0 +1,230 @@
+#WIC H
+P For half a century, textbooks described the collapse of the cod fishery as a failure of knowledge: nobody, it was said, had realized how few fish were left. The minutes of the fishery board, opened to historians in 2009, make this account hard to sustain. Year after year, the board's own scientists reported that the stock was shrinking, and year after year, the members thanked them, recorded the figures, and set a quota higher than the one that had been advised. What the board lacked was not information. It had been given the facts so often that it had grown ______ to them.
++ indifferent
+- hostile || Họ cảm ơn và ghi số liệu vào biên bản, không hề phản bác.
+- essential || Câu nói về thái độ của hội đồng với sự thật, không phải ai cần ai.
+- devoted || Trung thành với số liệu thì họ đã làm theo lời khuyên.
+E Nghe mãi, cảm ơn, ghi lại rồi vẫn làm ngược: họ đã DỬNG DƯNG với sự thật.
+K "had been given the facts so often that...": nghe quá nhiều dẫn tới điều gì? Lời cảm ơn lịch sự loại bỏ "hostile".
+#WIC X
+P Reviewers have long admired the modesty of Vermeulen's prefaces, in which she calls her histories "notes" and "sketches" and begs the reader to correct her. It is worth setting these prefaces beside her footnotes. There, in smaller type, she disposes of four rival scholars before the end of the first chapter, one of them in Latin. Nobody who had read both could suppose that she doubted her own judgment. But she had noticed that readers will forgive an author for being right so long as she does not seem to expect it. The modesty of the prefaces is not false, exactly. It is ______, as the padding on a door is.
++ functional
+- insincere || "is not false, exactly": tác giả vừa gạt ý này đi.
+- excessive || Cái đệm cửa không phải thứ thừa; nó có việc để làm.
+- accidental || Bà "had noticed" điều độc giả muốn: có tính toán, không tình cờ.
+E Sự khiêm tốn có nhiệm vụ: làm êm tiếng cửa đóng, tức là CÓ CÔNG DỤNG.
+K Giải nghĩa phép so sánh: đệm cửa để làm gì? Để không ai nghe tiếng đập. Khiêm tốn ở đây cũng là thứ có việc phải làm.
+#WIC H
+P The first sketches for the bridge show a graceful arch, and the engineer's defenders have always blamed the town council for the heavy structure that was built instead. The council's letters suggest another story. It had approved the arch. It was the engineer himself who, after a bridge of a similar design had fallen in a neighboring valley, doubled the thickness of every part. He told no one that his faith in the design had been shaken. When visitors regretted the lost arch, he would shake his head and speak of committees. His admirers, in repeating this, have ______ a rumor that he started.
++ perpetuated
+- refuted || Họ nhắc lại lời đồn, không bác bỏ nó.
+- misunderstood || Họ hiểu đúng điều ông muốn họ tin; vấn đề là nó sai.
+- originated || "a rumor that he started": người khởi đầu là ông, không phải họ.
+E Ông tung tin, họ lặp lại hết đời này qua đời khác: DUY TRÌ lời đồn.
+#WIC X
+P It is customary to contrast the two explorers: Haugen, who planned everything, and Lind, who trusted to luck. Haugen himself encouraged the contrast. Yet when the two sets of supply lists are compared, it is Lind's that include a second compass, a second stove, and food for forty days more than he expected to need. Haugen had calculated what the journey required, and he took precisely that. He had no margin, because in his view a man who carries a margin has admitted that his plan may be wrong. We have been calling the wrong man ______.
++ reckless
+- ignorant || Cả hai đều tính toán có căn cứ; điểm khác nhau là có chừa dự phòng hay không.
+- lucky || Cả hai chuyến đi không được kể là may hay rủi.
+- famous || Sự nổi tiếng không phải điều bị gán nhầm.
+E Lind bị gọi là liều nhưng mang đồ dự phòng; Haugen "planned everything" lại không chừa đường lui: người LIỀU thật là Haugen.
+K Hỏi: câu cuối sửa cái nhãn nào? Chi tiết mới (không có dự phòng) biến người "cẩn thận" thành người liều.
+#WIC H
+P Early maps of the coast show an island that does not exist, and it has been said that the mapmakers were lying to please their patrons. The charge is unfair. Each of them took the island from an earlier map, as it was his duty to do, and the earliest took it from a sailor's report that he had no means of testing. To leave it out would have meant claiming to know that the sailor was wrong. By the standards of the profession, it was the man who finally removed the island, on no evidence but his own impatience, who had behaved ______. He also happened to be right.
++ irresponsibly
+- courageously || "on no evidence but his own impatience" và "By the standards of the profession": đây là lời chê, không phải khen.
+- predictably || Ông là người đầu tiên làm khác mọi người: không đoán trước được.
+- dishonestly || Ông không nói dối ai; ông chỉ hành động khi chưa có bằng chứng.
+E Theo chuẩn nghề, chưa có bằng chứng mà xóa là VÔ TRÁCH NHIỆM, dù hóa ra đúng.
+K Câu cuối ("He also happened to be right") chỉ có vị mỉa nếu câu trước là một lời chê.
+#TSP X
+P The following text is from John Keats's 1819 poem "Ode to a Nightingale." The speaker is addressing the bird. My heart aches, and a drowsy numbness pains / My sense, as though of hemlock I had drunk, / Or emptied some dull opiate to the drains / One minute past, and Lethe-wards had sunk: / 'Tis not through envy of thy happy lot, / But being too happy in thine happiness
+Q Which choice best describes the overall structure of the text?
++ The speaker describes a troubled state and then accounts for it in a way that the reader might not expect.
+- The speaker describes a troubled state and then recalls the events that have led up to it. || Không có sự kiện nào được kể; "as though" chỉ là so sánh.
+- The speaker describes the happiness of the bird and then contrasts it with his own envy. || Ông nói rõ "not through envy".
+- The speaker describes the effects of a drug and then explains why he has decided to take it. || "as though": ông không uống gì cả.
+E Bốn dòng đầu: đau, tê dại. Hai dòng sau: nguyên nhân không phải ghen tị mà là QUÁ VUI với niềm vui của con chim, điều khá bất ngờ.
+K Chia đoạn ở dấu hai chấm sau "sunk", rồi gọi tên từng nửa: triệu chứng / nguyên nhân lạ.
+#TSP H
+P Physicians in the seventeenth century kept careful notes of the weather, because they believed that it governed disease. Modern historians of medicine usually pass over these pages with a smile. **Historians of climate have gone through them line by line.** From the physicians' daily entries on frost, wind, and the flowering of trees, they have been able to reconstruct the winters of several decades for which no other continuous record exists. The notes did not explain a single illness. They turned out, all the same, to be among the most useful things that their authors wrote.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It introduces a group of readers for whom a neglected record has a value that its authors did not foresee.
+- It introduces a group of readers who agree with the physicians about the influence of weather on disease. || Họ dùng số liệu thời tiết, không tin thuyết về bệnh.
+- It criticizes a group of readers for spending too much time on notes that did not explain any illness. || Câu cuối khen: "among the most useful things".
+- It explains why historians of medicine have paid so little attention to the physicians' notes on the weather. || Câu in đậm đối lập với họ, không giải thích họ.
+E Người này cười bỏ qua, người kia đọc từng dòng: cùng trang giấy, giá trị khác.
+#CTC X
+P1 Economist Petra Lang finds that towns which built sports stadiums with public money had higher average incomes ten years later than they had had before. She concludes that a stadium is a sound investment for a town of moderate size.
+P2 Incomes rose in most towns over the same ten years, whether or not they had built anything. The proper question is not whether a town with a stadium is richer than it was but whether it is richer than it would have been. When towns with stadiums are matched with towns that had planned one and then abandoned the plan, the difference disappears, and the second group still has the money.
+Q Based on the texts, how would the author of Text 2 most likely characterize Lang's conclusion?
++ As resting on a comparison that cannot show what the stadiums themselves contributed
+- As resting on figures that exaggerate how much incomes rose in the towns with stadiums || Text 2 chấp nhận số liệu tăng; chỉ nói nơi nào cũng tăng.
+- As correct about towns of moderate size but not about towns that are larger || Text 2 không phân biệt cỡ thị trấn.
+- As correct about incomes but mistaken about how long stadiums take to pay for themselves || Không bàn thời gian hoàn vốn.
+E Lang so TRƯỚC với SAU; Text 2 nói phải so với tình huống không xây. So sánh kiểu Lang không tách được công của sân vận động.
+K "richer than it was" / "richer than it would have been": nắm được hai cụm này là nắm được lời phê bình.
+#CID H
+P The following text is from Bernard Shaw's 1913 play Pygmalion. Eliza, a former flower seller who has been taught to speak like a duchess, is talking to Colonel Pickering. You see, really and truly, apart from the things anyone can pick up (the dressing and the proper way of speaking, and so on), the difference between a lady and a flower girl is not how she behaves, but how she's treated.
+Q Based on the text, what does Eliza believe?
++ Being a lady depends on how other people act toward a woman more than on what she does.
+- Being a lady depends on speaking and dressing in a way that few people are able to learn. || Những thứ đó "anyone can pick up".
+- People treat a flower girl badly because she has not been taught the proper way to behave. || Cô nói khác biệt KHÔNG nằm ở cách cư xử.
+- People who have been taught to speak like ladies are seldom treated as if they were ladies. || Cô không nói điều này xảy ra thường hay hiếm.
+E "not how she behaves, but how she's treated": nằm ở cách người khác đối xử.
+#CID X
+P In the 1950s, the ecologist Joseph Connell studied two kinds of barnacle on a Scottish shore. One lived high on the rocks, where it was often dry, and the other lived lower down. It was natural to assume that each kind was living where it did best. Connell scraped the lower kind off some of the rocks. The upper kind soon spread down into the empty space, and it grew better there than it ever had above. When he cleared the upper rocks, however, the lower kind did not move up; it died of drying out. The high rocks, then, were not what the upper barnacle preferred. They were simply the one place where it could live and its rival could not.
+Q Which choice best states the main idea of the text?
++ Where a species is found may show not where it does best but where it is free from a stronger competitor.
+- Two species that compete for the same space will usually divide it so that each lives where it does best. || Đây là giả định "natural to assume" mà thí nghiệm bác bỏ.
+- A species that can live in dry places will in time drive out one that needs to be wet. || Ngược lại: loài chịu khô bị đẩy lên cao.
+- Two species that live on the same shore are less affected by each other than by how dry the rocks are. || Loài trên bị ảnh hưởng chủ yếu bởi ĐỐI THỦ.
+E Dọn loài dưới đi, loài trên tràn xuống và lớn tốt hơn: nó ở trên cao vì bị cạnh tranh, không vì thích.
+K Đoạn đi từ giả định, qua hai phép thử, tới "then, were not what... preferred". Ý chính luôn là câu sửa giả định.
+#COT X
+P Sociologist Imre Halasz has found that people who own a dog know more of their neighbors by name than people who do not. Critics reply that sociable people may simply be more likely to get a dog. Halasz maintains that the dog itself makes the difference, because it forces its owner to be outdoors at the same hours as others every day.
+Q Which finding, if true, would most effectively support Halasz's position against that of his critics?
++ People who were given a dog by a relative who had died, and had not wanted one, knew more of their neighbors a year later than they had before.
+- People who owned a dog described themselves as more sociable than people who did not own one, and their friends agreed with them. || Ủng hộ phe PHÊ BÌNH: người quảng giao mới nuôi chó.
+- People who owned a dog knew more of their neighbors than people who owned a cat, whether they lived in a city or in a village. || Người quảng giao có thể chọn chó thay vì mèo; chưa loại được lời phê bình.
+- People who had owned a dog for ten years knew more of their neighbors than people who had owned one for a single year. || Sống lâu một chỗ cũng quen nhiều người hơn; không tách được nguyên nhân.
+E Người bị "giao" cho con chó thì không phải vì quảng giao mà chọn nuôi. Họ vẫn quen thêm hàng xóm: chính con CHÓ tạo khác biệt.
+K Lời phê bình là "người quảng giao tự chọn chó". Tìm tình huống mà người ta KHÔNG tự chọn.
+#COT H
+P Cymbeline is a play by William Shakespeare from about 1610. In the play, two young men sing over the body of someone whom they believe to be dead. A student claims that the song presents death as a rest that has been earned by labor.
+Q Which quotation from the song most effectively illustrates the student's claim?
++ "Thou thy worldly task hast done, / Home art gone, and ta'en thy wages"
+- "Golden lads and girls all must, / As chimney-sweepers, come to dust." || Nói ai cũng phải chết, giàu hay nghèo; không nói phần thưởng cho lao động.
+- "Fear no more the frown o' the great; / Thou art past the tyrant's stroke" || Chết là thoát khỏi kẻ mạnh, không phải được trả công.
+- "No exorciser harm thee! / Nor no witchcraft charm thee!" || Lời chúc linh hồn không bị quấy rầy.
+E "task hast done" (xong việc), "ta'en thy wages" (đã nhận tiền công), "Home art gone" (về nhà nghỉ).
+#COQ X
+T Average Weight of Seedlings after Ten Weeks (grams)
+R Soil|Without the fungus|With the fungus
+R Poor in phosphorus|4|9
+R Rich in phosphorus|14|12
+P A fungus that lives on the roots of many plants passes phosphorus to them and takes sugar in return. It is usually described as the plant's partner. Ecologist Rosalind Achebe prefers to speak of a tenant, who is welcome or not according to what he brings. The sugar, she points out, has to be paid in any case, whereas phosphorus is worth paying for only where it is scarce. The same fungus, on the same kind of plant, can therefore be a gain in one place and a cost in another. Her experiment bears this out: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ in poor soil, seedlings with the fungus weighed 9 grams and those without it 4, but in rich soil, those with the fungus weighed 12 grams and those without it 14.
+- seedlings with the fungus weighed more than twice as much as those without it in soil that was poor in phosphorus, 9 grams as against 4. || Chỉ cho thấy "a gain"; thiếu nơi nấm thành gánh nặng.
+- seedlings without the fungus weighed 4 grams in soil that was poor in phosphorus and 14 grams in soil that was rich in it. || Cho thấy phốt pho quan trọng, không nói gì về nấm.
+- seedlings with the fungus weighed 12 grams in soil that was rich in phosphorus and only 9 grams in soil that was poor in it. || Đều CÓ nấm: không so được lợi hay hại của nấm.
+E Đất nghèo: 9 > 4 (lợi). Đất giàu: 12 < 14 (hại). Cần cả hai phép so sánh có nấm / không nấm.
+K "a gain in one place and a cost in another" = hai phép so, mỗi phép trong CÙNG một loại đất.
+#INF X
+P Trilobites lived in the sea for more than two hundred and fifty million years, and few fossils are easier to find. In one quarry, collectors have taken more than ten thousand from a single layer of stone. It is tempting to picture a sea floor that was crowded with the animals. But a trilobite, like a crab, had a hard outer covering that could not grow. It had to be shed and replaced again and again in the course of the animal's life, perhaps twenty times or more, and a covering that has been left behind turns into a fossil as readily as one with an animal in it. To judge from the quarry how many trilobites there were, one would first have to know ______
+Q Which choice most logically completes the text?
++ how many of the fossils had come from the same animals.
+- how many trilobites had been eaten by other animals in the sea. || Đoạn không bàn về kẻ săn mồi.
+- how long it had taken for the layer of stone to become hard. || Thời gian đá cứng lại không đổi số con vật so với số hóa thạch.
+- how many of the fossils had been damaged by the collectors. || Hỏng hay không không liên quan tới vấn đề lột xác.
+E Mỗi con lột vỏ hơn hai mươi lần, vỏ nào cũng hóa thạch được: một con có thể để lại nhiều hóa thạch.
+K "It is tempting... But": chỗ cám dỗ là coi mỗi hóa thạch bằng một con. Đáp án phải phá đúng phép tính đó.
+#INF H
+P Domino players have a saying that the first tile decides the game. To test it, a mathematician had a computer play a million games between equal players who chose their moves at random. The player who began won 50.1 percent of them. She then had it play a million games between equal players who chose their moves well. This time, the player who began won 57 percent. An early advantage, she concluded, is worth something only to ______
+Q Which choice most logically completes the text?
++ players who have the skill to make use of it.
+- players who are stronger than their opponents. || Hai người chơi trong cả hai lần đều NGANG nhau.
+- players who choose their moves at random. || Với người đi ngẫu nhiên, lợi thế gần như bằng không (50,1%).
+- players who have played a great many games. || Máy chơi nhiều ván để lấy số liệu, không phải người chơi có kinh nghiệm.
+E Đi ngẫu nhiên: 50,1% (không lợi). Đi giỏi: 57% (có lợi). Lợi thế đi trước chỉ có ích với người BIẾT DÙNG.
+#BOU H
+P The committee's report runs to nine hundred pages, and it contains, as its critics were quick to point ______ recommendation that had not been made, in nearly the same words, by a committee that sat in 1962.
++ out, not a single
+- out not a single || Cụm chen "as its critics were quick to point out" mở bằng dấu phẩy, phải đóng bằng dấu phẩy.
+- out; not a single || Dấu chấm phẩy cắt động từ "contains" khỏi tân ngữ.
+- out: not a single || Dấu hai chấm cũng cắt "contains" khỏi tân ngữ, và cụm chen chưa được đóng.
+E Bỏ cụm chen: "it contains not a single recommendation". Cụm chen cần cặp dấu phẩy.
+#BOU X
+P Of the two theories about how the walrus uses its tusks, the older holds that they are for digging up shellfish; the ______ that males fight with them and that both sexes use them to haul themselves onto the ice, is the one that fits the marks that are found on them.
++ newer,
+- newer || Cụm "that males fight... onto the ice" chen giữa chủ ngữ và "is", đã đóng bằng dấu phẩy nên phải mở bằng dấu phẩy.
+- newer: || Dấu hai chấm không đóng cặp được với dấu phẩy sau "ice".
+- newer holds || Thêm "holds" thì "is" phía sau mất chủ ngữ.
+E "the newer, [that...], is the one that fits": cặp dấu phẩy bao phần chen nói nội dung của thuyết mới.
+K Tìm động từ chính của vế sau: "is". Mọi thứ giữa "newer" và "is" là phần chen, hai đầu phải có dấu giống nhau.
+#BOU H
+P Ginger, which is neither a root nor a seed but an underground ______ the cook who cuts it a smell that is in fact its defense against being eaten.
++ stem, offers
+- stem offers || Mệnh đề "which is neither..." phải được đóng bằng dấu phẩy.
+- stem; offers || Dấu chấm phẩy cắt chủ ngữ "Ginger" khỏi "offers".
+- stem, and offers || "and" làm câu chính không còn động từ nối với "Ginger" đúng cách.
+E "Ginger, which is..., offers the cook who cuts it a smell...": mệnh đề phụ đóng trước động từ chính.
+#BOU H
+P What the auditors wanted to know was not who had signed the ______ why nobody had read it.
++ contract but
+- contract, but, || Dấu phẩy sau "but" cắt nó khỏi mệnh đề mà nó mở.
+- contract; but || Sau dấu chấm phẩy phải là câu đầy đủ; "why nobody had read it" không phải.
+- contract. But || Phần sau không đứng được thành câu riêng.
+E "not X but Y" là một cặp; không có dấu ngắt mạnh ở giữa.
+#FSS H
+P The discovery that several of the letters in the collection had been written by the same person using different names, and with different inks, ______ the editors to begin again.
++ has forced
+- have forced || Chủ ngữ là "The discovery" (số ít).
+- forcing || Không phải động từ chính; câu sẽ thiếu vị ngữ.
+- were forcing || Số nhiều, không hợp "The discovery".
+E Chủ ngữ cách xa động từ: "The discovery [that...] has forced".
+#FSS X
+P Trained as a chemist and employed as a clerk, ______ that made his name, a dictionary of the slang of thieves, was begun as a way of passing the time on trains.
++ he wrote in the evenings, and the book
+- the book || Quyển sách không "trained as a chemist".
+- his evenings were given to writing, and the book || "his evenings" không được đào tạo làm nhà hóa học.
+- it was in the evenings that he wrote the book || Chủ ngữ "it" không hợp, và "was begun" phía sau mất chủ ngữ.
+E Người được "Trained... employed..." phải là chủ ngữ ngay sau dấu phẩy: "he"; và vế sau cần "the book that made his name... was begun".
+K Hai điều kiện cùng lúc: (1) sau dấu phẩy là NGƯỜI; (2) phần cuối câu "that made his name... was begun" cần một chủ ngữ là quyển sách.
+#FSS H
+P If the surveyors had carried their line another two hundred meters to the east, they ______ the lake that now bears the name of the man who found it nine years later.
++ would have discovered
+- would discover || Giả định trái với quá khứ cần "would have + phân từ".
+- had discovered || Mệnh đề chính của câu điều kiện loại ba không dùng "had".
+- will have discovered || Tương lai hoàn thành không hợp với "If... had carried".
+E If + had carried, ... would have discovered.
+#TRA X
+P The philosopher's letters to his brother are full of complaints about money, and biographers have drawn a picture of a man who was nearly starving. His account books survive too. They show that he was never poor; in most years he saved a third of what he earned. ______ his brother was a rich man who was known to ask his relatives for loans. The letters may tell us very little about the philosopher's finances and a good deal about his foresight.
++ It should be added that
+- It is hardly surprising, therefore, that || Anh giàu không phải kết quả của việc ông tiết kiệm.
+- This is not to deny that || Không ai định phủ nhận điều này; đây là chi tiết mới.
+- Even if this were so, || "this" là sự thật đã được sổ sách chứng minh, không phải giả thiết.
+E Chi tiết thêm vào (anh hay vay tiền họ hàng) cho người đọc hiểu vì sao ông than nghèo: phòng trước.
+K Câu cuối nói "foresight": muốn hiểu chữ ấy phải ghép hai mẩu tin. Mẩu thứ hai được THÊM vào để ghép.
+#TRA H
+P The Ellen Carr papers were given to the library in forty boxes, and for years scholars have used the first twelve, which hold her correspondence. The other twenty-eight were listed in the catalog as "household." ______ nobody asked to see them. When a student finally did, she found, between the laundry lists, the drafts of two novels.
++ Understandably,
+- By coincidence, || Không ai hỏi vì nhãn "household", không phải trùng hợp.
+- Nonetheless, || Nhãn nhàm chán dẫn tới không ai xem: cùng chiều, không trái.
+- To be specific, || Câu sau không làm rõ chi tiết cho chữ "household".
+E Nhãn "household" nghe chẳng có gì hay, nên DỄ HIỂU là không ai hỏi.
+#TRA H
+P Translators are sometimes advised to choose whichever word the author would have used if he had been writing in English. The advice sounds sensible, and it has produced some very readable books. ______ it asks us to imagine an author who grew up with another language, in another country, among other books, and who nevertheless had the same thing to say. There is no reason to suppose that there was ever any such person.
++ On reflection, though,
+- In the same way, || Câu sau phê phán lời khuyên, không tiếp tục khen.
+- As a consequence, || Điều khó tưởng tượng không phải hệ quả của những cuốn sách dễ đọc.
+- To put it more simply, || Câu sau không diễn lại; nó chỉ ra chỗ vô lý.
+E "sounds sensible" rồi chỉ ra chỗ không ổn: nghĩ kỹ thì, TUY NHIÊN.
+#SYN X
+N Some plants fold their leaves when they are touched.
+N Biologist Monica Gagliano dropped potted mimosa plants a short distance onto a soft surface.
+N At first, the plants folded their leaves each time.
+N After repeated drops, they stopped folding them.
+N When they were shaken instead, they folded their leaves again.
+N Some biologists object to the use of the word "learning" for plants.
+Q The student wants to answer the objection that the plants stopped folding their leaves only because they were exhausted. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Mimosa plants that had stopped folding their leaves when they were dropped folded them again when they were shaken, so they had still been able to do it.
+- Mimosa plants that were dropped onto a soft surface folded their leaves each time at first, but after repeated drops they stopped folding them. || Chỉ nêu hiện tượng; kiệt sức cũng giải thích được.
+- Monica Gagliano dropped mimosa plants only a short distance and onto a soft surface, so that the plants would not be damaged by the repeated drops. || Không bị hư vẫn có thể mệt; và ghi chú không nêu mục đích này.
+- Some biologists object to the word "learning," but mimosa plants that had been dropped repeatedly did stop folding their leaves. || Trả lời một phản đối KHÁC (về từ ngữ).
+E Nếu kiệt sức thì cây không khép lá được nữa. Lắc thì nó khép ngay: vẫn còn sức.
+K Hỏi: nếu lời phản đối đúng thì điều gì KHÔNG thể xảy ra? Tìm ghi chú cho thấy đúng điều đó đã xảy ra.
+#SYN H
+N Checkers is a game for two players.
+N In 1994, a computer program called Chinook became the world champion.
+N In 2007, its makers showed that checkers always ends in a draw if neither player makes a mistake.
+N They did this by working out the result of every position that mattered.
+N The game of chess has far more possible positions than checkers.
+N Nobody knows the result of a perfect game of chess.
+Q The student wants to contrast what is known about perfect play in the two games. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A game of checkers ends in a draw if neither player makes a mistake, but nobody knows how a perfect game of chess would end.
+- Chess has far more possible positions than checkers, a game in which a computer program became the world champion in 1994. || So số thế cờ, không so điều biết được về ván HOÀN HẢO.
+- The makers of Chinook worked out the result of every position that mattered in checkers, which took them until 2007. || Chỉ nói về cờ đam.
+- Checkers and chess are both games for two players, but only one of them has far more possible positions than the other. || Không nói kết quả khi chơi hoàn hảo.
+E "perfect play" ở hai trò: cờ đam đã biết (hòa), cờ vua chưa ai biết.

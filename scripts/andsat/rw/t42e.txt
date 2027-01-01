@@ -1,0 +1,215 @@
+#WIC M
+P The town clock had been wrong for so long that people had learned to live with it. Everybody knew that it was eleven minutes fast, and everybody subtracted. When a clockmaker came at last and put it right, half the town missed the morning bus. The new time was correct, and it was a great ______ to them all. For weeks they went on taking away eleven minutes from a clock that no longer needed it.
++ inconvenience
+- relief || Họ lỡ xe buýt, không hề nhẹ nhõm.
+- mystery || Ai cũng biết vì sao giờ thay đổi.
+- expense || Không nói họ tốn tiền.
+E Đồng hồ đúng lại làm nửa thị trấn lỡ xe: một sự PHIỀN TOÁI.
+#WIC M
+P When Alfred Hitchcock made "Psycho" in 1960, he asked that nobody be let into the theater after the film had begun. Theater owners were afraid of losing money. In those days, people walked in whenever they liked, watched the end of a film, and then stayed for the beginning. But long lines formed outside, and the lines made other people curious. The rule that was expected to drive customers away turned out to ______ them.
++ attract
+- annoy || Trái với ý "turned out": hàng dài làm người khác tò mò và muốn vào.
+- divide || Không nói khách chia thành hai phe.
+- replace || Quy định không thay thế khách.
+E "expected to drive away" ↔ "turned out to": hàng người xếp dài lại THU HÚT thêm khách.
+#WIC H
+P A hot spring in the hills was said to cure every sort of pain. A doctor who did not believe it spent a summer there, keeping careful notes. Most of the visitors did feel better. They also slept nine hours a night, ate simple food, walked up a hill twice a day, and received no letters. He did not write that the water was useless. He wrote that it had received all the ______ for a cure in which it had played, at most, a small part.
++ credit
+- blame || Nước được khen vì chữa khỏi, không bị đổ lỗi.
+- money || Không nói tới tiền.
+- time || Cụm "all the time for a cure" không hợp ý: vấn đề là ai được coi là có công.
+E Khỏe lên nhờ ngủ, ăn, đi bộ; nhưng nước suối được hưởng hết CÔNG.
+#WIC M
+P Charlie Chaplin did not like sound in films. When nearly every other studio had given up silent pictures, he went on making them, and the public went on buying tickets. He had a good reason. His little tramp, with his small hat and his enormous shoes, was loved in Tokyo as much as in Paris. As soon as the tramp opened his mouth, he would have to speak some particular language. Silence made him a citizen of ______.
++ everywhere
+- England || Đoạn nói về nhân vật, được yêu ở mọi nơi; im lặng khiến ông KHÔNG thuộc riêng nước nào.
+- nowhere || Nhân vật được yêu ở khắp nơi, không phải không nơi nào nhận.
+- Hollywood || Không phải điều sự im lặng mang lại.
+E Tokyo cũng yêu như Paris vì nhân vật không nói tiếng nước nào: công dân của MỌI NƠI.
+#WIC H
+P A bottle thrown into the sea with a letter inside is a very poor way of reaching a friend. It may take thirty years to arrive, and the chances are that it will never arrive at all. For anyone who wishes to study how the ocean moves, however, it is a very good one. More than a hundred years ago, scientists were dropping bottles by the hundred, each with a card that asked the finder to write down the place and send it back. What made the bottle useless to a friend, namely that it went wherever the water took it, was exactly what made it ______ to them.
++ valuable
+- invisible || Người ta nhặt được và gửi thẻ về: nó không vô hình.
+- dangerous || Không nói tới nguy hiểm.
+- familiar || Không bàn việc chai lạ hay quen; cần từ ngược với "useless".
+E "useless to a friend" ↔ với nhà khoa học thì CÓ GIÁ TRỊ, vì chai trôi theo nước nên cho biết dòng chảy.
+#TSP M
+P The following text is H.D.'s 1914 poem "Oread." In Greek myth, an oread is a spirit of the mountains. Whirl up, sea— / Whirl your pointed pines, / Splash your great pines / On our rocks, / Hurl your green over us, / Cover us with your pools of fir.
+Q Which choice best describes the overall structure of the text?
++ The speaker calls on the sea in a series of commands that describe it as if it were a forest.
+- The speaker calls on a forest in a series of commands that warn it about the sea. || Người nói gọi BIỂN ("sea"), không gọi rừng.
+- The speaker describes a storm at sea and then explains how it destroyed a forest. || Không có lời kể hay giải thích nào; toàn câu mệnh lệnh.
+- The speaker asks the sea a series of questions and then answers them one by one. || Không có câu hỏi nào.
+E "Whirl", "Splash", "Hurl", "Cover": chuỗi MỆNH LỆNH; sóng được gọi là "pines", "pools of fir".
+#TSP H
+P A man who cannot smell may not know it for years. Nobody tests children for it, as they test them for eyes and ears. He supposes that other people are being polite when they praise a rose. **Then, one evening, he burns the soup while standing beside it.** His wife comes running from the garden. It is usually by some such accident that he learns that the whole world has been talking, all his life, about something real.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It presents a typical event through which a person discovers that a sense is missing.
+- It presents a typical event through which a person loses a sense that had been normal. || Ông vốn KHÔNG ngửi được từ trước; không phải mất đi tối hôm ấy.
+- It gives a reason for testing the eyes and ears of children when they are still young. || Câu trước chỉ nói khứu giác không được kiểm tra.
+- It gives an example of the politeness with which people praise things that they dislike. || Chuyện lịch sự là điều ông TƯỞNG về người khác.
+E "It is usually by some such accident that he learns...": câu in đậm là một tai nạn ĐIỂN HÌNH làm lộ ra.
+#CTC H
+P1 A zoo that keeps its tigers behind glass teaches children to love tigers. Nobody will pay to save an animal that they have never seen. Every zoo is, in this way, a friend of the forest.
+P2 We asked nine hundred families, as they left a zoo, how much they would give to protect wild tigers. We asked the same question of nine hundred families who were waiting to go in. The two groups gave nearly the same answer. People who go to zoos already care about animals. It is not clear that the visit adds very much.
+Q Based on the texts, what would the authors of Text 2 most likely say about the claim that a zoo "teaches children to love tigers"?
++ That zoos may mostly receive visitors who cared about animals before they came
+- That zoos may mostly receive visitors who care very little about wild animals || "People who go to zoos already care about animals."
+- That children learn to love tigers only if they can see them without glass || Text 2 không bàn về tấm kính.
+- That families who visit zoos give less money to protect tigers than they promise || Khảo sát chỉ hỏi họ sẽ cho bao nhiêu, không đo số tiền thật.
+E Trước và sau khi thăm trả lời GẦN NHƯ NHAU: tình yêu có sẵn, không do sở thú dạy.
+#CID M
+P The following text is from Anne Brontë's 1847 novel "Agnes Grey." These are its opening lines. All true histories contain instruction; though, in some, the treasure may be hard to find, and when found, so trivial in quantity, that the dry, shrivelled kernel scarcely compensates for the trouble of cracking the nut.
+Q According to the text, what does the narrator say about some true histories?
++ What they teach may be hardly worth the effort that it takes to find it.
+- What they teach may be false, although it is presented as a treasure. || "true histories contain instruction"; vấn đề là ít, không phải sai.
+- They teach more than other histories because they are harder to read. || Khó tìm mà lại ÍT, không phải nhiều hơn.
+- They teach nothing at all, although their titles promise a great deal. || "All true histories contain instruction"; không nhắc tới nhan đề.
+E "scarcely compensates for the trouble of cracking the nut": nhân quả khô quắt HẦU NHƯ KHÔNG bõ công đập vỏ.
+#CID H
+P For a hundred years, people who kept goldfish in small bowls comforted themselves with a saying: the fish has a memory of three seconds, so every trip around the bowl is a new adventure. Nobody knows who first said it. It is not true. Goldfish have been taught to push a lever for food at a certain hour of the day, and to come to a sound that they had last heard months before. The saying has lasted, perhaps, because of what it does for the owner of the bowl.
+Q Based on the text, what does the saying do for the owner of the bowl?
++ It allows the owner to believe that a fish in a small bowl is not bored.
+- It allows the owner to teach a fish to come for food at a certain hour. || Đó là thí nghiệm cho thấy câu nói ấy SAI.
+- It makes the owner buy a larger bowl so that the fish can have adventures. || Ngược: nó làm người ta yên tâm với cái bát nhỏ.
+- It makes the owner feel sorry for a fish that can remember nothing. || "comforted themselves": được an ủi, không thấy thương.
+E "comforted themselves... every trip is a new adventure": câu nói giúp chủ YÊN TÂM rằng cá không chán.
+#COT M
+P A plant called the corpse flower blooms only once in several years, and when it does, it smells like rotting meat. It also becomes warm. Botanist Felix Amundsen claims that the warmth serves to carry the smell farther, so that it reaches flies that are a long way off.
+Q Which finding, if true, would most directly support Amundsen's claim?
++ A model flower that gave off the smell drew flies from a greater distance when it was heated than when it was cool.
+- A model flower that gave off the smell drew flies from a greater distance when it was cool than when it was heated. || Ngược với giả thuyết.
+- A model flower that was heated but that gave off no smell drew nearly as many flies as a real corpse flower did. || Khi ấy hơi ấm tự nó hút ruồi, không phải nhờ đưa mùi đi xa.
+- A real corpse flower was warmest in the evening, several hours after the first flies had landed on it. || Ruồi đến trước lúc ấm nhất: không ủng hộ.
+E Cùng một mùi, khi được LÀM ẤM thì ruồi ở xa hơn cũng tìm tới.
+#COT M
+P "Jabberwocky" is an 1871 poem by Lewis Carroll in which a young man goes out to fight a monster. A student claims that the poem shows the father's joy at his son's victory.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "And hast thou slain the Jabberwock? / Come to my arms, my beamish boy!"
+- "Beware the Jabberwock, my son! / The jaws that bite, the claws that catch!" || Lời CẢNH BÁO trước trận đánh.
+- "He took his vorpal sword in hand; / Long time the manxome foe he sought" || Kể việc người con đi tìm quái vật.
+- "He left it dead, and with its head / He went galumphing back" || Kể việc người con thắng và trở về, chưa có người cha.
+E "Come to my arms, my beamish boy!": lời người cha ôm mừng con SAU chiến thắng.
+#COQ M
+T Average Speed of Cars on One Road (kilometers per hour)
+R Place|Before the camera|After the camera
+R 1 kilometer before the camera|82|81
+R At the camera|80|58
+R 1 kilometer after the camera|82|86
+P A town put up a speed camera on a straight road where the limit was 60 kilometers per hour. The mayor was proud of the result. An engineer measured the speed of the cars in three places and was less pleased. Drivers slowed down for the camera, she said, but they then seemed to make up for the time that they had lost: one kilometer after the camera, the average speed ______
+Q Which choice most effectively uses data from the table to complete the text?
++ had risen from 82 to 86 kilometers per hour.
+- had fallen from 80 to 58 kilometers per hour. || Đó là số đo ngay tại chỗ đặt máy.
+- had fallen from 82 to 81 kilometers per hour. || Đó là chỗ trước máy 1 km.
+- was still 82 kilometers per hour. || 82 là tốc độ trước khi có máy; sau đó là 86.
+E "make up for the time that they had lost": sau máy 1 km, tốc độ TĂNG 82 → 86.
+#INF H
+P In one study, people who were asked to sort a box of screws for no money worked longer than people who were paid a few coins for it. Those who were paid a good wage worked longest of all. The researchers explained the result in this way. Without money, the task was a favor, and a favor is done properly. With good money, it was a job. But a few coins turned the favor into a job and then made it clear that ______
+Q Which choice most logically completes the text?
++ the job was a badly paid one.
+- the favor was a large one. || Có tiền thì không còn là việc giúp nữa.
+- the job would soon be finished. || Không nói gì về việc sắp xong.
+- the screws were of no value. || Không bàn giá trị của ốc vít; điều được so là tiền công.
+E Vài đồng xu: không còn là giúp đỡ, mà là công việc TRẢ RẺ → người ta làm ít nhất.
+#INF M
+P A wine shop held a test for its best customers. They were given two glasses and were told that one wine had cost ten dollars and the other ninety. Nearly all of them preferred the second. They called it deep and rich, and some of them asked to buy a bottle. Then the owner showed them that both glasses had been filled from the same bottle. What his customers had been tasting, it seems, was ______
+Q Which choice most logically completes the text?
++ partly the price.
+- mostly the glass. || Không nói hai ly khác nhau.
+- two different wines. || Cả hai ly rót từ MỘT chai.
+- a wine that had gone bad. || Họ khen rượu đậm và ngon.
+E Cùng một rượu, khác nhau chỉ ở GIÁ được nói ra → giá đã làm đổi vị cảm nhận.
+#BOU M
+P Yuri Gagarin, the first person to travel into space, came down by parachute in a field where a farmer and her granddaughter were planting ______ took him for an enemy pilot, and he had to call out that he was a friend.
++ potatoes. They
+- potatoes, they || Dấu phẩy không nối được hai câu độc lập.
+- potatoes they || Hai câu dính liền.
+- potatoes and, they || Dấu phẩy đặt sai: phải đứng trước "and".
+E Câu thứ nhất kết thúc ở "potatoes"; "They took him..." là câu mới.
+#BOU H
+P Visitors to the cave are asked to leave three things at the ______ shoes, which carry in seeds; lamps, which make algae grow on the walls; and food of any kind.
++ entrance:
+- entrance; || Phần sau là danh sách danh từ, không phải mệnh đề độc lập.
+- entrance, || Dấu phẩy không đủ để mở danh sách có dấu chấm phẩy bên trong, sau một câu trọn vẹn.
+- entrance || Thiếu dấu giữa câu trọn vẹn và danh sách.
+E "three things" → dấu hai chấm → liệt kê: shoes...; lamps...; and food.
+#BOU M
+P Plywood is made of thin sheets of wood that are glued together so that the lines in each sheet run across those in the ______ which is why it bends less easily than a plain board does.
++ next,
+- next; || "which is why..." là mệnh đề phụ, không đứng sau dấu chấm phẩy.
+- next. || "which is why..." đứng một mình là mảnh câu.
+- next: || Dấu hai chấm không mở mệnh đề "which" bổ sung cho cả câu.
+E Mệnh đề "which is why..." bổ nghĩa cho cả ý trước: ngăn bằng dấu phẩy.
+#BOU H
+P Most of the instruments in the museum are silent from one year to the next. The oldest xylophones in the museum's collection, which were carved from a single ______ played only once a year, by a musician who wears gloves.
++ tree, are
+- tree are || Phần chen "which were carved..." phải đóng bằng dấu phẩy.
+- tree; are || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "are".
+- tree, they are || "they" là chủ ngữ thừa.
+E "The oldest xylophones..., [which were carved from a single tree], are played...": đóng phần chen.
+#FSS H
+P By the time the doctor had climbed to the village, the fever that had frightened everyone so badly the night before ______, and the patient was sitting up and asking for soup.
++ had passed
+- passes || Cả câu ở quá khứ.
+- has passed || Hiện tại hoàn thành không đi với "By the time... had climbed" và "was sitting".
+- will have passed || Tương lai không hợp với câu chuyện quá khứ.
+E Sốt đã hết TRƯỚC khi bác sĩ tới nơi → "had passed".
+#FSS M
+P Everybody in the town has tried to copy the cake, and nobody has managed it. The baker keeps in a locked drawer two notebooks that belonged to ______ grandmother, who never wrote down a recipe without leaving out one ingredient.
++ her
+- hers || "hers" đứng một mình, không đi trước danh từ.
+- she || "she" là chủ ngữ, không chỉ sở hữu.
+- herself || "herself" không chỉ sở hữu.
+E Trước danh từ "grandmother" cần tính từ sở hữu "her".
+#FSS H
+P The inquiry lasted for three days and learned almost nothing. Neither the captain nor the sailors who had been on deck that night ______ able to say when the small boat had been cut loose.
++ were
+- was || "neither... nor": động từ theo danh từ gần nhất, "the sailors" (số nhiều).
+- has been || Số ít, và sai thì so với "had been cut loose".
+- is || Số ít và ở hiện tại.
+E "Neither A nor B": động từ hòa hợp với B = "the sailors" → "were".
+#TRA H
+P The pigments in old Japanese prints fade in the light, and some of the blues and pinks fade sooner than the rest. Collectors used to judge a print by the softness of its colors. ______ some of them had been praising, for a whole lifetime, the damage done by a sunny wall.
++ Without knowing it,
+- To prevent this, || Họ không hề ngăn việc phai màu.
+- Before long, || Câu sau không kể chuyện xảy ra sau đó.
+- For the same reason, || Câu sau không nêu một việc thứ hai cùng lý do.
+E Màu dịu là do PHAI; người sưu tầm khen nó mà KHÔNG BIẾT mình đang khen vết hư hại.
+#TRA M
+P A tunnel under the river would take nine years to build and would cost more than the city earns in two. ______ a ferry could begin next month. It would be slower than a tunnel, but it would be there.
++ Meanwhile,
+- As a result, || Phà không phải hậu quả của đường hầm.
+- For example, || Phà không phải ví dụ về đường hầm.
+- In other words, || Câu sau nêu một cách khác, không nói lại ý cũ.
+E Đường hầm mất chín năm; TRONG LÚC ĐÓ có thể cho phà chạy ngay tháng sau.
+#TRA H
+P The manatee is a large, slow animal that eats plants in warm, shallow water. It has no natural enemies worth mentioning. ______ it has never needed to be quick, and it does not get out of the way of a motorboat.
++ For that reason,
+- In spite of this, || Không có kẻ thù là NGUYÊN NHÂN của sự chậm chạp, không phải điều trái lại.
+- At the same time, || Câu sau là hệ quả, không phải một việc song song.
+- To give an example, || Không phải ví dụ về kẻ thù.
+E Không có kẻ thù → VÌ THẾ không cần nhanh → không tránh kịp thuyền máy.
+#SYN M
+N Edward Jenner was an English country doctor.
+N He had heard that milkmaids who caught cowpox, a mild disease, did not catch smallpox, a deadly one.
+N In 1796, he gave cowpox to a boy on purpose.
+N He later exposed the boy to smallpox, and the boy did not become ill.
+N Smallpox was declared to have been wiped out in 1980.
+Q The student wants to explain where Jenner got the idea for his experiment. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Jenner had heard that milkmaids who caught cowpox, a mild disease, did not catch smallpox.
+- Jenner gave cowpox to a boy in 1796 and later exposed him to smallpox, but the boy did not become ill. || Kể thí nghiệm, không nói Ý TƯỞNG từ đâu ra.
+- Jenner, an English country doctor, lived long before smallpox was declared to have been wiped out. || Không nói về ý tưởng.
+- Smallpox, a deadly disease that Jenner studied, was declared to have been wiped out in 1980. || Nói về kết cục của bệnh.
+E "where he got the idea": từ câu chuyện về những cô VẮT SỮA.
+#SYN H
+N In the winter of 1902, Mary Anderson rode a streetcar through a snowstorm in New York.
+N The driver had to open the front window in order to see, and the snow blew in on the passengers.
+N Anderson designed a rubber blade that the driver could move across the glass from inside.
+N She received a patent for it in 1903.
+N A Canadian company told her that the invention had no commercial value.
+Q The student wants to explain what Anderson had seen that made her invention seem necessary. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In a snowstorm, Anderson saw a streetcar driver open the front window in order to see, which let the snow blow in on the passengers.
+- In 1903, Anderson received a patent for a rubber blade that a driver could move across the front window from inside. || Tả phát minh, không nói điều bà đã THẤY.
+- Anderson was riding a streetcar in New York in the winter of 1902 when she had the idea for a blade that cleans a window. || Nói lúc nảy ý, không nói VẤN ĐỀ khiến cần đến nó.
+- Anderson's rubber blade was patented in 1903, although a Canadian company said that the invention had no commercial value. || Nói người khác đánh giá phát minh ra sao.
+E "what she had seen... necessary": tài xế phải MỞ cửa kính mới thấy đường, tuyết tạt vào khách.

@@ -1,0 +1,237 @@
+#WIC H
+P An English law of 1696 taxed houses according to the number of their windows. It was thought to be fair, since rich people had large houses, and convenient, since an official could count windows from the street. What its authors had not foreseen was that windows could be bricked up. Within a few years, thousands had been, and doctors were soon complaining that the poor lived in the dark. A tax on windows had become, in effect, a ______ on light.
++ penalty
+- discovery || Không ai phát hiện ra điều gì về ánh sáng.
+- bargain || Ngược: ánh sáng trở nên đắt hơn, không phải món hời.
+- reward || Ngược: có ánh sáng thì phải trả thêm.
+E Có cửa sổ thì bị đánh thuế: luật hóa ra PHẠT việc có ánh sáng.
+#WIC X
+P It is the custom of biographers to trace the novelist's gloom to the death of her brother, which took place when she was nineteen. The diary that she kept from the age of twelve has now been published, and it will give them some trouble. It is a very funny diary, but the jokes are all about funerals, and the child who made them expected nothing good of anybody. Her brother's death may have deepened her gloom. It cannot be said to have ______ it.
++ occasioned
+- survived || "Cái chết... sống lâu hơn nỗi u ám" không phải ý đoạn.
+- concealed || Không nói cái chết che giấu điều gì.
+- outweighed || Đoạn không so sánh nặng nhẹ giữa hai thứ.
+E Nhật ký từ năm mười hai tuổi đã u ám → cái chết năm mười chín tuổi không thể là thứ GÂY RA nó.
+K "may have deepened... cannot be said to have ___": tăng thêm thì được, tạo ra thì không. Lập luận dựa trên thứ tự thời gian.
+#WIC X
+P A brown paint that was popular with European artists for three hundred years was made, as its name frankly stated, of ground-up mummies. Few painters seem to have taken the name ______. In 1881, one of them was told over lunch that it meant exactly what it said. He left the table, came back with his only tube of the color, and buried it in the garden with some ceremony.
++ literally
+- lightly || "take lightly" (coi nhẹ) không giải thích vì sao ông sửng sốt khi biết tên ấy có nghĩa đúng như vậy.
+- personally || Cái tên không xúc phạm ai.
+- correctly || "take a name correctly" không phải cách nói tiếng Anh; cụm đúng cho việc hiểu theo mặt chữ là "take literally".
+E "it meant exactly what it said": trước đó họ không hiểu cái tên theo NGHĨA ĐEN.
+K Từ khóa nằm ở câu sau: "exactly what it said" = literal. Đừng chọn từ chỉ "nghe hợp" với "taken".
+#WIC H
+P Papers submitted to scientific journals are read by other scientists before they are printed, and the practice is often described as a guarantee that what is printed is true. Editors know better. A reader who has given up a Sunday to somebody else's article can tell whether its argument holds together. He cannot repeat the experiment. To ask him to certify the result is to ask for something that it is not in his power to ______.
++ grant
+- request || Người đọc là người được yêu cầu, không phải người đi xin.
+- forget || Không liên quan tới trí nhớ.
+- misuse || Câu nói về điều ông không có khả năng LÀM, không về lạm dụng.
+E Ông không lặp lại được thí nghiệm nên không thể CẤP lời bảo đảm ("certify", "guarantee").
+#WIC X
+P The anthropologist's first book on the island was a great success, and she came to dislike it. It was accurate; that was the trouble. Every sentence reported something that she had seen, and a reader who had gone through the whole of it would have been able to describe a wedding, a harvest, and a quarrel over a pig without having any idea why anybody had bothered with them. The facts were all present. They had simply not been made ______.
++ intelligible
+- available || "The facts were all present": dữ kiện đã có đủ.
+- accurate || "It was accurate": đã chính xác rồi.
+- entertaining || Sách rất thành công; điều thiếu là hiểu được VÌ SAO.
+E Biết hết mà không hiểu vì sao người ta làm vậy: sự kiện chưa được làm cho CÓ THỂ HIỂU.
+K Loại lần lượt những gì đoạn nói là ĐÃ CÓ: đầy đủ, chính xác, thành công. Cái còn thiếu nằm ở "without having any idea why".
+#TSP X
+P The following text is from William Shakespeare's play As You Like It, written around 1599. Duke Senior, who has lost his lands and lives in a forest, is speaking to his companions. DUKE SENIOR: Sweet are the uses of adversity, / Which, like the toad, ugly and venomous, / Wears yet a precious jewel in his head; / And this our life exempt from public haunt / Finds tongues in trees, books in the running brooks, / Sermons in stones and good in every thing.
+Q Which choice best describes the overall structure of the text?
++ It makes a general claim, supports it with a comparison, and then applies it to the life that the speaker leads.
+- It makes a general claim, supports it with a comparison, and then admits that the speaker's life does not bear it out. || Đời trong rừng CHỨNG MINH cho nhận định: "good in every thing".
+- It describes the hardships of the speaker's life and then compares them with the pleasures of the life he has lost. || Ông không nhắc tới thú vui ở triều đình.
+- It describes an animal that the speaker has seen in the forest and then explains what he has learned from watching it. || Con cóc chỉ là hình ảnh so sánh.
+E Nhận định: "Sweet are the uses of adversity" → so sánh: con cóc xấu xí mang ngọc → áp dụng: "this our life".
+K Ba mốc: câu có tính chung (uses of adversity), chữ "like", chữ "this our life". Hai đáp án đầu chỉ khác ở đoạn cuối.
+#TSP X
+P The oldest tools are made of flint, and it is natural to picture the people who made them as living in a world of stone. Wood, skin, and rope rot; stone does not. At a few sites where wet peat has kept the air out, archaeologists have found twenty wooden objects for every one of flint. **We call it the Stone Age, one of them has remarked, for the same reason that a man looks for his keys under the lamp.** It might as well have been the age of string.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It uses a comparison to suggest that a name reflects what can be found and not what was there.
+- It uses a comparison to suggest that archaeologists have been looking in the wrong kind of place. || Điểm chính là CÁI TÊN và bằng chứng còn lại, không phải chê nơi khai quật.
+- It offers evidence that people of the period worked with wood more often than with stone. || Bằng chứng nằm ở câu trước (hai mươi chọi một).
+- It offers an explanation of the fact that objects made of wood have been preserved at a few sites. || Giải thích ấy là than bùn ướt, đã nêu trước đó.
+E Tìm chìa khóa dưới đèn vì ở đó SÁNG, không phải vì rơi ở đó: gọi là thời Đồ Đá vì đá CÒN LẠI, không phải vì đá là chính.
+K Dịch phép so sánh: đèn = thứ còn giữ được; chìa khóa = đời sống thật. Đáp án phải nói được cả hai vế.
+#CTC X
+P1 The cathedral's west front was painted, as chemists have shown, in red, blue, and gold. Conservator Matteo Ricciardi has proposed that the colors be put back. We do not, he says, admire a symphony played with half of its notes missing, and it is no compliment to the builders to prefer their ruin to their work.
+P2 Ricciardi's chemists can tell him that a certain robe was blue. They cannot tell him whether the blue was laid on flat or shaded, or how many coats there were, or what the painter did at the edges. To repaint the robe would be not to restore the missing notes but to compose new ones and sign them with the old master's name.
+Q Based on the texts, on which point would Ricciardi and the author of Text 2 most likely agree?
++ The original work should not be misrepresented, though they differ about what would do so.
+- The original work should be restored, though they differ about which colors ought to be used. || Text 2 phản đối việc tô lại.
+- The chemists' findings are unreliable, though they differ about the reason for the mistakes. || Cả hai đều chấp nhận rằng áo choàng màu xanh.
+- The front of the cathedral is more beautiful without its colors than it was when it was new. || Ricciardi nghĩ ngược lại, và Text 2 không bàn đẹp hay xấu.
+E Ricciardi: để trơ là phụ người xây. Text 2: tô lại là mạo danh họa sĩ. Cả hai đều coi trọng sự TRUNG THỰC với tác phẩm gốc.
+K Câu hỏi "agree" ở cặp bài đối lập: tìm giá trị chung nằm dưới chỗ bất đồng. Chú ý Text 2 dùng lại chính hình ảnh "notes" của Text 1.
+#CID H
+P The following text is from Emily Dickinson's poem "A narrow Fellow in the Grass," published in 1866. The speaker is describing snakes. Several of Nature's People / I know, and they know me – / I feel for them a transport / Of cordiality – // But never met this Fellow / Attended, or alone / Without a tighter breathing / And Zero at the Bone –
+Q Based on the text, how do the speaker's feelings about the snake compare with the speaker's feelings about other animals?
++ The speaker is fond of a number of other animals but is always frightened by the snake.
+- The speaker is fond of a number of other animals but feels nothing in particular about the snake. || "tighter breathing", "Zero at the Bone": sợ lạnh người, không phải dửng dưng.
+- The speaker is frightened by the snake when alone but not when someone else is there. || "Attended, or alone": lúc nào cũng sợ.
+- The speaker is less frightened by the snake than by animals that are not familiar. || Không có phép so này trong bài.
+E "transport / Of cordiality" với các loài khác >< "never met this Fellow... Without a tighter breathing": LUÔN sợ rắn.
+#CID X
+P The valley's two irrigation systems were laid out in the same decade by the same engineers. The first was given to the farmers to run, and for thirty years they have quarreled about it. They quarrel over whose turn it is to have water, who should clean which ditch, and what ought to be done to a man who opens a gate at night. The second is run by a government office, and there are no quarrels. A visitor who judged by the noise would prefer the second. One who judged by the corn would not. The engineers' report calls the quarrels a weakness of the first system. It does not seem to have occurred to its authors that people do not quarrel for thirty years over something that does not belong to them.
+Q Which choice best states the main idea of the text?
++ The farmers' quarrels, which were regarded as a fault, are signs of an involvement that makes the first system the more successful.
+- The farmers' quarrels, which were regarded as a fault, have at last been settled, so that the first system is now the more successful. || "for thirty years they have quarreled": vẫn còn cãi.
+- The second system is free of quarrels because the government office has treated the farmers more fairly than they treat one another. || Không nói tới công bằng; không cãi vì không phải của mình.
+- The second system produces less corn than the first because its ditches were not as well laid out by the engineers. || "by the same engineers", cùng thập niên: thiết kế như nhau.
+E "judged by the corn" → hệ thống một tốt hơn; cãi nhau vì coi đó là CỦA MÌNH.
+K Tác giả nói bóng: "One who judged by the corn would not" = ngô ở hệ thống một tốt hơn. Câu cuối cho lý do.
+#COT X
+P Cuckoo bees do not collect food. They lay their eggs in the nests of other bees, whose stores their young then eat. Biologist Tomasz Wierzba has found that where cuckoo bees are common, the other bees are common too, and he argues that an abundance of cuckoo bees should be taken as a sign that the bees on which they live are doing well.
+Q Which finding, if true, would most seriously weaken Wierzba's argument?
++ In fields where the other bees had begun to die out, cuckoo bees remained as numerous as before for several years.
+- In fields where the other bees had begun to die out, cuckoo bees soon became scarce as well. || Ủng hộ: cuckoo bee đi cùng sức khỏe của ong chủ.
+- In fields where cuckoo bees were common, they ate a large part of the food that the other bees had stored. || Chúng ăn nhiều nhưng ong chủ vẫn đông: chưa trái với việc dùng chúng làm dấu hiệu.
+- In fields where cuckoo bees were rare, the other bees were sometimes found to be common. || Chỉ cho thấy ÍT cuckoo bee không có nghĩa là xấu; lập luận chỉ nói khi chúng NHIỀU.
+E Ong chủ đang chết dần mà cuckoo bee vẫn đông → "đông" KHÔNG còn là dấu hiệu tốt.
+K Claim: cuckoo bee nhiều → ong chủ khỏe. Muốn làm yếu "A → B" phải tìm A mà không B. Đáp án "ít mà ong chủ vẫn đông" là không A mà B: vô hại.
+#COT X
+P "An Essay on Criticism" is a 1711 poem by Alexander Pope. A student claims that Pope presents a small amount of knowledge as more harmful than a large amount, because it makes people overestimate what they know.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "There shallow draughts intoxicate the brain, / And drinking largely sobers us again."
+- "A little learning is a dangerous thing; / Drink deep, or taste not the Pierian spring" || Có ý "ít là nguy hiểm" nhưng chưa nói VÌ SAO (làm người ta say, tưởng mình giỏi).
+- "True ease in writing comes from art, not chance, / As those move easiest who have learn'd to dance." || Nói về luyện tập và sự tự nhiên khi viết.
+- "To err is human, to forgive, divine." || Nói về tha thứ lỗi lầm.
+E "shallow draughts INTOXICATE the brain": biết ít thì say, mất tỉnh táo về mình; "drinking largely sobers": biết nhiều thì tỉnh.
+K Claim có chữ "because". Câu nổi tiếng nhất chỉ chứng minh nửa đầu; phải chọn câu có cả cơ chế.
+#COQ X
+T Students in Two Schools Who Were Offered a Course in Coding
+R School and group|Offered|Took the course|Average score, all who were offered|Average score, those who took it
+R East, offered|200|80|61|74
+R East, not offered|200|0|60|—
+R West, offered|200|190|68|69
+R West, not offered|200|0|60|—
+P Two schools chose by lot which students would be offered an extra course, and at the end of the year, all students took the same test in mathematics. The principal of the East school pointed out that students who had taken the course had an average of 74 and called it a triumph. A statistician was not impressed. Students who accept such an offer, she said, are likely to have been good at mathematics already. The fair comparison is between everyone who was offered the course and everyone who was not, and by that measure, ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the offer made a difference of 8 points at the West school (68 to 60) but of only 1 point at the East school (61 to 60).
+- students at the East school who took the course did better (74) than students at the West school who took it (69). || Vẫn so những người ĐÃ HỌC: đúng cách so mà bà bác bỏ.
+- students at the East school who took the course scored 14 points more (74 to 60) than students there who were not offered it. || Lấy nhóm tự chọn đi so với nhóm không được mời: không công bằng.
+- the offer was accepted by far more students at the West school (190 of 200) than at the East school (80 of 200). || Đúng số nhưng không phải phép so ĐIỂM mà bà nêu.
+E "everyone who was offered" so với "everyone who was not": East 61 và 60; West 68 và 60.
+K Gạch chân phép so được chỉ định rồi tìm đúng cột: cột "all who were offered", không phải cột "those who took it".
+#INF X
+P Ancient writers report that the silver mine was worked by thirty thousand slaves, and modern historians have generally cut the figure to a tenth, on the principle that ancient writers exaggerate. An engineer has now measured the heaps of waste outside the tunnels. Knowing how much rock a man with an iron pick can break in a day, and for how many years the mine was open, she finds that three thousand men could not have produced a quarter of what is there. She does not say that the ancient figure is right. She says that the principle by which it was reduced ______
+Q Which choice most logically completes the text?
++ cannot be relied on in place of evidence.
+- was applied by the ancient writers themselves. || Nguyên tắc ấy là của sử gia hiện đại.
+- shows that the heaps of waste are of a later date. || Không có bằng chứng về niên đại khác.
+- should have led historians to reduce it further. || Ngược: ba nghìn đã quá THẤP.
+E Đo thực tế cho thấy con số đã cắt là quá nhỏ → nguyên tắc "cổ nhân hay phóng đại" không THAY được bằng chứng.
+K "She does not say that the ancient figure is right": đáp án chỉ được bác NGUYÊN TẮC, không được khẳng định con số ba vạn.
+#INF X
+P When two languages meet, it is usually the words that are borrowed and the grammar that is left alone. One language of the northern coast is a puzzle, for its grammar resembles that of its neighbors to the south, while its basic words resemble nothing that is spoken within a thousand miles. Linguists who believed in borrowing looked in vain for a people from whom the words might have come. It has lately been suggested that they had the matter upside down. Children who learn a new language from parents who speak it badly will often get its words right and keep the old sentence patterns. If that is what happened here, then the element that was carried over from an earlier language is ______
+Q Which choice most logically completes the text?
++ not the vocabulary but the grammar.
+- not the grammar but the vocabulary. || Đây là hướng cũ mà đoạn nói là "upside down".
+- neither the vocabulary nor the grammar. || "keep the old sentence patterns": có thứ được giữ lại.
+- a vocabulary that the neighbors had forgotten. || Không nói hàng xóm quên từ.
+E Học tiếng mới: từ thì học đúng, KIỂU CÂU cũ thì giữ → thứ mang theo từ tiếng cũ là NGỮ PHÁP.
+K Lập bảng hai cột: từ vựng / ngữ pháp; cũ / mới. Câu "Children... get its words right and keep the old sentence patterns" cho biết ô nào là "cũ".
+#BOU H
+P Synesthesia, a condition in which one sense calls up ______ been found to run in families: the novelist Vladimir Nabokov, his mother, and his son all saw letters in color, though never in the same colors.
++ another, has
+- another has || Phần giải thích "a condition in which..." phải đóng bằng dấu phẩy.
+- another; has || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "has been found".
+- another, it has || "it" thành chủ ngữ thừa.
+E "Synesthesia, [a condition in which one sense calls up another], has been found": đủ hai dấu phẩy.
+#BOU X
+P What the two rulers wanted from the treaty could hardly have been more ______ one hoped that it would end the war; the other, that it would give him time to win it.
++ different:
+- different, || Dấu phẩy không nối được hai câu độc lập.
+- different: and || "and" ngay sau dấu hai chấm làm hỏng quan hệ giải thích.
+- different || Hai câu dính liền.
+E "could hardly have been more different" → nói rõ khác thế nào: dấu hai chấm; hai vế bên trong ngăn bằng chấm phẩy.
+K Câu có ba phần: nhận định / vế một; vế hai. Dấu hai chấm mở phần giải thích, chấm phẩy chia phần giải thích.
+#BOU X
+P The house in which the composer was born, and to which, after thirty years of concerts in every capital of Europe, he returned in the hope of finding it exactly as he had left ______ been turned into a shop that sold umbrellas.
++ it, had
+- it had || Phần chen "and to which... he returned..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
+- it; had || Dấu chấm phẩy cắt chủ ngữ "The house" khỏi động từ "had been turned".
+- it, it had || "it" thứ hai thành chủ ngữ thừa bên cạnh "The house".
+E "The house in which..., [and to which... he returned...], had been turned into a shop".
+K Chủ ngữ "The house" cách động từ hơn hai mươi chữ. Nhấc phần chen ra rồi nối hai đầu.
+#BOU H
+P Paper was unknown in Rome, and papyrus was expensive. The wax tablet was the notebook of the ancient ______ could be scratched with a point, smoothed with the blunt end, and used again.
++ world: it
+- world, it || Dấu phẩy không nối được hai câu độc lập.
+- world it || Hai câu dính liền.
+- world: and it || "and" làm hỏng quan hệ giải thích sau dấu hai chấm.
+E Vế sau giải thích vì sao gọi là "sổ tay": dấu hai chấm.
+#FSS X
+P The number of house sparrows in the city has fallen by half since 1990, and there ______ almost as many explanations for the decline as there are scientists who study it.
++ are
+- is || Chủ ngữ thật là "almost as many explanations" (số nhiều).
+- has been || Số ít, sai với "explanations".
+- being || Không phải động từ chia thì.
+E "there are... as many explanations": động từ hòa hợp với danh từ đứng SAU nó.
+K Với "there is/are", chủ ngữ nằm phía sau. Đừng để "The number... has" ở vế đầu kéo sang số ít.
+#FSS H
+P The site had been surveyed twice, and the builders expected no surprises. Hardly ______ down the last of the old theater's walls when a well that nobody had known about was found beneath the stage.
++ had the workers pulled
+- the workers had pulled || "Hardly" đứng đầu câu đòi đảo ngữ.
+- did the workers pulled || "did" phải đi với động từ nguyên mẫu.
+- the workers pulled || Không đảo và sai thì.
+E "Hardly had + chủ ngữ + phân từ... when...": đảo ngữ với quá khứ hoàn thành.
+#FSS X
+P Hidden for eighty years behind a false wall, and known only from a description in a letter that few historians had thought worth believing, ______
++ the painting was found by a plumber who was looking for a leak.
+- a plumber found the painting when he was looking for a leak. || "a plumber" không bị giấu sau tường tám mươi năm.
+- the discovery of the painting was made by a plumber looking for a leak. || "the discovery" không phải thứ bị giấu.
+- it was by a plumber looking for a leak that the painting was found. || "it" trống nghĩa.
+E Thứ bị giấu và chỉ được biết qua lá thư là "the painting".
+K Hai cụm phân từ ("Hidden...", "known...") cùng bổ nghĩa cho chủ ngữ. Chủ ngữ phải hợp với cả hai.
+#TRA X
+P The museum's label says that the iron sword is three thousand years old and that it was made by a master. The second statement is a guess. Nothing is known about the maker except what the sword tells us, and it tells us that he folded the metal eleven times where four would have done. ______ we may say that he was patient, or proud, or paid by the day.
++ From this,
+- Despite this, || Kết luận được rút ra TỪ chi tiết ấy, không trái với nó.
+- Before this, || Không có trình tự thời gian.
+- Instead of this, || Câu sau dựa vào chi tiết ấy, không thay thế nó.
+E Từ việc gấp mười một lần, ta SUY RA vài khả năng.
+K "Nothing is known... except": bằng chứng chỉ có một. Câu sau là suy luận từ bằng chứng đó, nên cần cụm chỉ NGUỒN suy luận.
+#TRA X
+P A child who is told that a whale is not a fish has learned something true. She has also been told, whether or not anybody meant it, that her eyes were mistaken. They were not. A whale does look like a fish, and for the same reason that a fish does: both must push their way through water. ______ what she has learned is not that looks deceive but that there is more than one reason for a likeness.
++ Properly understood, then,
+- On the other hand, then, || Câu sau không đối lập mà chốt lại ý nghĩa đúng của bài học.
+- For example, then, || Câu sau là kết luận, không phải ví dụ.
+- In spite of this, then, || Câu sau thuận theo lập luận về hình dạng.
+E Câu cuối rút ra cách HIỂU ĐÚNG bài học: "Properly understood, then".
+K Câu có dạng "not that A but that B": tác giả sửa cách hiểu. Từ nối phải nói "hiểu cho đúng".
+#TRA H
+P Scientists who wished to learn how long the birds could fly without rest attached tiny recorders to thirteen of them. They had expected a few days, or perhaps a week. The recorders, when they were recovered, showed that some of the birds had not landed for ten months. ______ three of the thirteen appear never to have landed at all between one nesting season and the next.
++ In fact,
+- In contrast, || Câu sau đẩy tiếp cùng hướng, không đối lập.
+- As a result, || Ba con không đáp không phải kết quả của việc con khác bay mười tháng.
+- Even so, || Không có sự nhượng bộ.
+E Mười tháng đã lạ; ba con còn hơn thế: đẩy mạnh ý trước.
+#SYN X
+N In the 1950s, a farm in Siberia began to breed foxes.
+N In each generation, only the tamest tenth of the foxes were allowed to have young.
+N No other quality was considered.
+N After ten generations, some foxes had floppy ears.
+N Some had curly tails or white patches.
+N These features are also common in dogs.
+N Wild foxes do not have them.
+Q The student wants to suggest that some of the features of dogs may not have been chosen by people on purpose. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Foxes that were bred only for tameness came to have floppy ears, curly tails, and white patches, features that are also common in dogs.
+- Foxes on a farm in Siberia were bred for ten generations, and only the tamest tenth of them were allowed to have young in each. || Chỉ tả phương pháp, không có các đặc điểm hay loài chó.
+- Floppy ears, curly tails, and white patches are common in dogs, whereas wild foxes do not have any of these features. || Thiếu việc các nét ấy TỰ xuất hiện khi chỉ chọn tính hiền.
+- After ten generations, foxes on a farm in Siberia had become so tame that some of them resembled dogs more than wild foxes. || Không nói rằng các nét ấy không hề được chọn.
+E Chỉ chọn TÍNH HIỀN mà tai cụp, đuôi cong vẫn xuất hiện → ở chó cũng có thể không ai cố ý chọn.
+K Chữ "not... on purpose" buộc đáp án phải có "only for tameness" (không ai chọn tai hay đuôi) và phải nối sang chó.
+#SYN H
+N Cuneiform is a kind of writing that was pressed into wet clay with a cut reed.
+N Most surviving cuneiform tablets are lists, receipts, and letters.
+N Clay tablets that had been sent as letters were often thrown away or reused.
+N When a city was burned, the tablets in it were baked hard.
+N Baked tablets can last for thousands of years.
+Q The student wants to make the surprising point that the destruction of cities helped to preserve their records. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ When a city was burned, the clay tablets in it were baked hard, and in that state they can last for thousands of years.
+- Because clay tablets were often thrown away or reused, most of the letters that were written in cuneiform have been lost. || Nói về sự MẤT MÁT, không phải được giữ lại.
+- Although most surviving cuneiform tablets are only lists, receipts, and letters, some of them are thousands of years old. || Không nói tới việc thành phố bị phá.
+- Cuneiform was pressed into wet clay with a cut reed, and the clay could be baked when a record was important. || Việc nung có chủ ý không có trong ghi chú.
+E Thành phố cháy → đất sét được nung cứng → còn tới ngày nay: tàn phá lại GIỮ GÌN.

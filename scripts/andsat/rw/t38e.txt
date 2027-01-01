@@ -1,0 +1,218 @@
+#WIC M
+P A blind man named Daniel Kish rides a bicycle through the streets of Los Angeles. As he goes, he clicks his tongue and listens to the sound that comes back. A parked car returns one kind of echo, a bush another. Bats have done the same thing for fifty million years. When scientists looked at the brains of people who have this skill, they found that the echoes were being handled by the part that other people use for sight. It is not quite a figure of speech, then, to say that Kish ______ with his ears.
++ sees
+- speaks || Ông tặc lưỡi để tạo âm, nhưng đoạn nói về vùng não dùng cho THỊ GIÁC.
+- sleeps || Không liên quan.
+- writes || Không liên quan.
+E Tiếng vang được xử lý ở vùng não của thị giác: ông NHÌN bằng tai.
+#WIC H
+P The editor was known for cutting. Young writers who sent her three hundred pages got back two hundred, and some of them cried. Years later, nearly all of them said that she had been right. What they remembered was not the cuts but the notes in the margin that explained them. She never wrote that a sentence was bad. She wrote that it was good and that the book could do ______ it.
++ without
+- with || "could do with it" nghĩa là CẦN nó: ngược ý, vì bà đang cắt.
+- before || "do before it" không có nghĩa phù hợp.
+- against || "do against it" không đúng thành ngữ.
+E Bà cắt câu hay vì cuốn sách KHÔNG CẦN nó: "do without" = không có cũng được.
+#WIC H
+P During the First World War, some ships were painted with wild black and white stripes. The purpose was not to hide them, for a ship at sea cannot be hidden. An enemy who meant to sink one had to judge its speed and direction through a small glass, in a few seconds, and the stripes made it hard to tell the front of the ship from the back. The paint did not make the ships any harder to see. It made them harder to ______.
++ read
+- reach || Sơn không làm tàu ở xa hơn.
+- steer || Người lái tàu không bị ảnh hưởng.
+- notice || "did not make the ships any harder to see": vẫn dễ thấy.
+E Khó đoán hướng và tốc độ: khó ĐỌC, khó hiểu, chứ không khó thấy.
+#WIC M
+P Three hundred million years ago, nearly all the land on earth was joined in one mass. It was so wide that rain clouds from the sea lost their water long before they reached the middle. We know this from the rocks. Those that were formed near the old coasts contain the remains of forests and swamps. Those from the center contain salt, red dust, and the marks of wind on sand. The heart of the great continent, it seems, was ______.
++ parched
+- crowded || Giữa lục địa chỉ có muối, bụi, cát.
+- flooded || Ngược: mây mất hết nước trước khi tới.
+- frozen || Không có chi tiết nào về băng giá.
+E Mây hết nước trước khi tới, chỉ còn muối, bụi, cát: KHÔ CẰN.
+#WIC H
+P My grandfather distrusted any tool that could do two jobs. A hammer with a screwdriver in its handle was, he said, a poor hammer and a worse screwdriver. He made one exception. The kitchen table was where we ate, where he repaired clocks, where my mother cut out dresses, and where the doctor once took out my brother's appendix. He never explained why the table was ______ from his rule, and nobody asked him.
++ exempt
+- different || "different from his rule" không có nghĩa: cái bàn khác một quy tắc?
+- absent || Cái bàn luôn có mặt.
+- made || Không nói nó được làm ra từ quy tắc.
+E "He made one exception": cái bàn được MIỄN khỏi quy tắc.
+#TSP H
+P The following text is from Charles Dickens's 1859 novel A Tale of Two Cities. It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair.
+Q Which choice best describes the main purpose of the text?
++ To present a period of history as full of contradictions
+- To show that one period of history was happier than another || Chỉ nói về MỘT thời, với hai mặt.
+- To describe how the seasons affected people in the past || "spring" và "winter" là hình ảnh, không phải thời tiết.
+- To argue that people in the past were wiser than we are || "age of wisdom" đi liền "age of foolishness"; không so với hiện nay.
+E Mỗi cặp là hai điều trái ngược về cùng một thời: đầy MÂU THUẪN.
+#TSP M
+P For many years, doctors told patients with a bad back to lie in bed for two weeks. It seemed only sensible. A back that hurts when it is moved ought to be kept still. **In the 1980s, somebody at last compared patients who had been sent to bed for a week with patients who had been sent home after two days.** Those in the second group were back at work sooner, and they were in no more pain. Today, people with the same trouble are told to get up and walk.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It describes a test that led doctors to give up a treatment that had seemed reasonable.
+- It describes a test that led doctors to recommend more rest than they had before. || Ngược: nay bệnh nhân được bảo đứng dậy đi lại.
+- It gives an example of the kind of patient whom rest in bed was most likely to help. || Nằm lâu không giúp ai khỏi nhanh hơn.
+- It explains why a back that hurts when it is moved should be kept completely still. || Đó là lý lẽ cũ, và phép thử cho thấy nó sai.
+E Lời khuyên cũ "seemed only sensible" → SO SÁNH thật → bỏ lời khuyên cũ.
+#CTC H
+P1 People who play a certain video game, in which falling blocks must be fitted together, report that they see the blocks when they close their eyes. Psychologist Anders Holt suggests that the game could be used to help people who cannot rid themselves of a bad memory. While they are seeing blocks, he argues, they cannot be seeing anything else.
+P2 The idea is promising, but everything depends on the hour. In one study, people who played soon after an accident had fewer bad memories of it during the following week. People who played a month later had as many as those who did not play at all. A memory that is still being made can be disturbed. One that is finished cannot, or not by falling blocks.
+Q Based on the texts, how would the author of Text 2 most likely respond to Holt's suggestion?
++ By agreeing that the game can help but adding that it must be played before the memory has become fixed
+- By agreeing that the game can help but adding that it must be played every day for at least a month || Một tháng sau mới chơi thì vô ích; không nói tới chơi hằng ngày.
+- By disagreeing, because people who play the game soon see the blocks whenever they close their eyes || Đây là điều Holt dựa vào, và Text 2 không lấy làm lý do phản đối.
+- By disagreeing, because people who have had an accident are not able to give their attention to a game || Họ đã chơi, và có tác dụng.
+E "promising, but everything depends on the hour": đồng ý CÓ ĐIỀU KIỆN: chơi sớm, khi ký ức còn đang hình thành.
+#CID M
+P The following text is Henry Wadsworth Longfellow's poem "The Tide Rises, the Tide Falls," published in 1880. The tide rises, the tide falls, / The twilight darkens, the curlew calls; / Along the sea-sands damp and brown / The traveller hastens toward the town, / And the tide rises, the tide falls. // Darkness settles on roofs and walls, / But the sea, the sea in the darkness calls; / The little waves, with their soft, white hands, / Efface the footprints in the sands, / And the tide rises, the tide falls.
+Q According to the text, what happens after the traveler has passed?
++ The sea wipes away the signs that he was there.
+- The sea rises higher than it has risen before. || Thủy triều lên xuống như mọi khi.
+- The people of the town go out to look for him. || Không có người nào đi tìm.
+- The darkness makes it hard for him to go on. || Ông đã đi vội về phía thị trấn; không nói ông gặp khó.
+E "The little waves... Efface the footprints in the sands": sóng XÓA dấu chân.
+#CID H
+P The boundary between the two farms had been a stream, and when the stream moved in the flood of 1911, each farmer claimed that the law was on his side. They went to court for nine years. The land in question was a strip of gravel on which nothing would grow. Their grandchildren, who tell the story together, disagree about only one thing. One family says that the case ended when the judge died. The other says that it ended on the evening when one of the old men, who had run out of money for lawyers, walked across the gravel to borrow some from the other, and got it.
+Q Based on the text, which statement about the two families is most strongly supported?
++ They are now on friendly terms, although they do not agree about how the quarrel ended.
+- They are now on friendly terms, because the judge divided the strip of land fairly. || Không có phán quyết nào; tòa kết thúc thế nào còn chưa thống nhất.
+- They still disagree about which of them owns the strip of land that was left by the stream. || "disagree about only one thing": chỉ về kết thúc câu chuyện.
+- They still disagree about whether the land was worth the money that was spent on it. || Không phải điều họ bất đồng.
+E "who tell the story together" = nay thân thiện; "disagree about only one thing" = KẾT THÚC thế nào.
+#COT H
+P Some flowers close at night. Botanist Lidia Kowalczyk proposes that they do so to keep their pollen dry, since pollen that is wet with dew sticks together and is not easily carried off by bees.
+Q Which finding, if true, would most directly support Kowalczyk's proposal?
++ Flowers that were held open at night lost fewer grains of pollen to bees the next morning than flowers that had closed, except on nights without dew.
+- Flowers that were held open at night were visited by as many bees the next morning as flowers that had closed, even on nights without dew. || Số ong đến như nhau, không cho biết phấn có bị ướt hay không.
+- Flowers that were held open at night were eaten by insects more often than flowers that had closed, except on nights when it was very cold. || Gợi một lý do KHÁC: tránh côn trùng ăn.
+- Flowers that close at night were found to have more pollen than flowers that stay open, even in places where there is never any dew. || Nơi không có sương mà hoa vẫn khép: làm yếu đề xuất.
+E Mở cả đêm thì phấn dính, ong mang đi ít; đêm KHÔNG sương thì không khác: đúng cơ chế bà nêu.
+K Chữ "except on nights without dew" là phần đắt nhất: bỏ sương đi thì hiệu ứng mất.
+#COT M
+P "A Dream Within a Dream" is an 1849 poem by Edgar Allan Poe. A student claims that, in the poem, the speaker is in despair because he cannot hold on to what is passing away.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "O God! Can I not grasp / Them with a tighter clasp? / O God! can I not save / One from the pitiless wave?"
+- "Take this kiss upon the brow! / And, in parting from you now, / Thus much let me avow" || Lời chia tay, chưa có tuyệt vọng vì không giữ được.
+- "You are not wrong, who deem / That my days have been a dream" || Nói đời như giấc mơ, giọng bình thản.
+- "I stand amid the roar / Of a surf-tormented shore" || Chỉ cho biết ông đang đứng ở đâu.
+E "can I not save / One from the pitiless wave?": kêu lên TUYỆT VỌNG vì cát cứ trôi khỏi tay.
+#COQ H
+T Number of Birds of Three Kinds Counted on an Island
+R Kind of bird|Before rats were removed|2 years after|10 years after
+R Gull|4,000|4,100|4,300
+R Petrel (nests in the ground)|90|400|6,500
+R Hawk|12|3|10
+P Rats reached a small island on a ship two centuries ago. In 2008, they were all removed with poison. Some people objected that the poison would kill birds as well, and they were right: hawks ate the dying rats. Biologist Keahi Mahoe grants that the cost was real but maintains that it was temporary and was outweighed by the benefit to birds whose eggs the rats had been able to reach. The counts bear her out. ______
+Q Which choice most effectively uses data from the table to complete the text?
++ The number of hawks fell from 12 to 3 but was back to 10 after ten years, by which time the number of petrels had risen from 90 to 6,500.
+- The number of hawks fell from 12 to 3 within two years, while the number of petrels rose from 90 to 400 and that of gulls from 4,000 to 4,100. || Thiếu số liệu sau mười năm, nên chưa cho thấy thiệt hại là TẠM THỜI.
+- The number of petrels, which nest in the ground, rose from 90 to 6,500 in ten years, and there were more gulls than there had been before. || Chỉ có phần lợi, thiếu phần thiệt hại tạm thời.
+- The number of hawks was 10 after ten years, compared with 12 before, and the number of gulls had risen only from 4,000 to 4,300. || Thiếu cú giảm xuống 3 và thiếu loài được lợi nhiều nhất.
+E Hai ý: thiệt hại tạm thời (12 → 3 → 10) và lợi ích lớn cho loài làm tổ dưới đất (90 → 6,500).
+K Claim có hai vế nối bằng "and". Gạch từng vế rồi tìm đáp án có số cho CẢ HAI.
+#INF H
+P On an island where snakes had been brought by accident, nearly all the songbirds disappeared. Some years later, scientists noticed that the forest was full of spiders' webs. In the wet season, when spiders are most easily seen, there were forty times as many as on islands nearby. The climate of the islands is the same, and no new kind of spider had arrived. Songbirds, however, eat spiders, and they compete with them for insects. It is probable, therefore, that the snakes, which do not eat spiders at all, had ______
+Q Which choice most logically completes the text?
++ made the island safer for spiders by eating the birds.
+- made the island safer for spiders by eating the insects. || Nhện cần côn trùng để ăn; đoạn không nói rắn ăn côn trùng.
+- been brought to the island by the birds that ate spiders. || Rắn được đưa tới do tai nạn, trước khi chim biến mất.
+- changed the weather of the island in the wet season. || "The climate of the islands is the same."
+E Rắn ăn chim → hết chim → nhện không bị ăn, không bị tranh mồi → nhện tăng: tác động GIÁN TIẾP.
+#INF M
+P Before there were refrigerators, a family that bought a fish had to eat it the same day. A family that owns one can keep the fish until Thursday. It can also forget it until Sunday. Studies of household waste have found that families throw away more food today than their grandparents did, although they have far better means of keeping it. It appears that the ability to keep food has ______
+Q Which choice most logically completes the text?
++ made people less careful about using it.
+- made people buy less of it than they used to. || Không có thông tin mua ít đi; họ VỨT nhiều hơn.
+- caused food to spoil sooner than it once did. || Tủ lạnh giữ đồ được lâu hơn.
+- allowed families to spend less time eating together. || Không nói tới bữa ăn chung.
+E Giữ được thì cũng quên được → vứt nhiều hơn: người ta bớt CẨN THẬN.
+#BOU M
+P Neurologist Oliver Sacks described patients whose cases were so strange that some readers took them for ______ music teacher, for example, could sing beautifully but tried to pick up his wife's head, believing that it was his hat.
++ fiction. One
+- fiction, one || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- fiction one || Hai câu dính liền.
+- fiction and, one || Dấu phẩy đứng sai chỗ.
+E Hai câu độc lập: tách bằng dấu chấm.
+#BOU H
+P The tower that stands in the middle of the lake, and that appears on every postcard of the ______ built to stand in water: in 1950, the valley was flooded, and only the top of the church was left above the surface.
++ region, was not
+- region was not || Phần chen ", and that appears on..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
+- region; was not || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
+- region, it was not || "it" thành chủ ngữ thừa bên cạnh "The tower".
+E "The tower that stands..., [and that appears on every postcard of the region], was not built...": đủ hai dấu phẩy.
+#BOU M
+P Ancient Egyptian workers cut each obelisk from a single piece of stone. The largest one ever attempted still lies in the ground near ______ cracked before the workers could free it.
++ Aswan, for it
+- Aswan, it || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- Aswan it || Hai câu dính liền.
+- Aswan for, it || Dấu phẩy phải đứng trước liên từ "for".
+E "for" (= vì) nối hai câu độc lập: dấu phẩy đứng trước nó.
+#BOU H
+P Anyone who has watched a pot of soup cool has seen the ______ on the surface are made by hot liquid rising in the middle and cool liquid sinking at the edges, and the same thing happens, on a far larger scale, on the face of the sun.
++ process: the patterns
+- process, the patterns || Dấu phẩy không nối được hai câu độc lập.
+- process the patterns || Hai câu dính liền.
+- process: the patterns, || Dấu phẩy sau "patterns" cắt chủ ngữ khỏi cụm bổ nghĩa và động từ.
+E Vế sau nói rõ "the process" là gì: dấu hai chấm.
+#FSS M
+P What surprised the engineers most about the ancient bridges ______ not their size but the fact that no mortar had been used to hold the stones together.
++ was
+- were || Chủ ngữ là mệnh đề "What surprised the engineers..." (số ít); "bridges" nằm trong cụm "about".
+- have been || Số nhiều, sai với chủ ngữ.
+- being || Không phải động từ chia thì.
+E Mệnh đề "What..." làm chủ ngữ → số ít: "was".
+#FSS H
+P The orchestra would have played outdoors that evening if the wind ______ strong enough to blow the music off the stands, as it had done the year before.
++ had not been
+- would not have been || Mệnh đề "if" không dùng "would".
+- is not || "would have played" (trái thực tế trong quá khứ) đòi quá khứ hoàn thành ở vế "if".
+- has not been || Hiện tại hoàn thành không dùng ở điều kiện trái với quá khứ.
+E Điều kiện loại ba: "would have played... if the wind had not been".
+#FSS H
+P Both of the letters were signed with the name of the king, and for centuries nobody doubted that they were his. By comparing the handwriting in the two letters, ______
++ scholars determined that the king had not written either of them himself.
+- it was determined by scholars that the king had written neither of them himself. || "it" không phải người so sánh.
+- the king was found by scholars to have written neither of them himself. || Nhà vua không so nét chữ.
+- neither of them was found to have been written by the king himself. || Lá thư không tự so nét chữ.
+E "By comparing..." cần chủ ngữ là NGƯỜI so sánh: "scholars".
+#TRA H
+P The first translators of the epic into English left out whole chapters that they thought improper, and they said so in their prefaces. Later translators kept the same chapters out and said nothing. ______ readers of the later versions were the worse served, since they did not know that there was anything to miss.
++ In this respect,
+- For the time being, || Không nói về tình trạng tạm thời.
+- Even so, || Không có sự nhượng bộ.
+- For instance, || Câu sau không phải ví dụ.
+E "said so" >< "said nothing": XÉT VỀ ĐIỂM NÀY, người đọc bản sau thiệt hơn.
+#TRA H
+P A plant that lives in partnership with a fungus gives up as much as a fifth of its sugar. The fungus, in return, brings it water and minerals from soil that the roots cannot reach. In rich, wet ground, a plant could do as well alone. ______ gardeners who water and feed their plants every day often find that the fungus has disappeared: the plants have stopped paying for a service that they no longer need.
++ Accordingly,
+- Nevertheless, || Nấm biến mất thuận theo câu trước, không trái.
+- Similarly, || Câu sau là hệ quả ở vườn, không phải một trường hợp giống.
+- Previously, || Không phải trình tự thời gian.
+E Đất tốt thì cây không cần nấm → tưới bón mỗi ngày thì nấm mất: HỆ QUẢ.
+#TRA M
+P Many people believe that the inventor of the telephone was the first to send a voice along a wire. Several others are said to have done it before him, and one of them reached the patent office only a few hours too late. ______ what the famous inventor had was not a new idea but a lawyer who got up early.
++ In a sense,
+- On the contrary, || Câu sau thuận theo câu trước, không phủ nhận nó.
+- After that, || Không kể bước tiếp theo.
+- Otherwise, || Không có điều kiện nào.
+E Câu sau diễn giải vui, đúng ở MỘT NGHĨA nào đó: "In a sense".
+#SYN H
+N Junko Tabei was a Japanese mountain climber.
+N In 1969, she founded a climbing club for women.
+N Its motto was "Let's go on an overseas expedition by ourselves."
+N Companies that she asked for money told her that women should be at home raising children.
+N In 1975, she became the first woman to reach the top of Mount Everest.
+N Twelve days before, an avalanche had buried her tent, and she had been unconscious for several minutes.
+Q The student wants to emphasize an obstacle that Tabei faced because of other people's attitudes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ When Tabei looked for money for an expedition, companies told her that women should be at home raising children.
+- Only twelve days before Tabei reached the top of Mount Everest, an avalanche buried her tent and left her unconscious. || Trở ngại do THIÊN NHIÊN, không phải do thái độ người khác.
+- Tabei, who founded a climbing club for women in 1969, became the first woman to reach the top of Mount Everest. || Kể thành tựu, không có trở ngại.
+- Tabei's climbing club for women had the motto "Let's go on an overseas expedition by ourselves." || Cho thấy tinh thần của hội, không phải thái độ cản trở.
+E Trở ngại từ THÁI ĐỘ: các công ty cho rằng phụ nữ nên ở nhà.
+#SYN M
+N A lake in Venezuela has storms on about 150 nights a year.
+N Warm, wet air rises from the lake in the evening.
+N Cold air flows down at night from the mountains that surround the lake on three sides.
+N The cold air pushes the warm air upward, and storm clouds form.
+N Sailors once used the lightning to find their way.
+Q The student wants to explain why storms form over the lake so often. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ At night, cold air from the mountains around the lake pushes the warm, wet air above it upward, and storm clouds form.
+- The lake, which is surrounded by mountains on three sides, has storms on about 150 nights a year. || Nêu tần suất và vị trí, không giải thích cơ chế.
+- Sailors once found their way by the lightning that is seen over the lake on many nights of the year. || Nói công dụng của tia chớp.
+- Warm, wet air rises from the lake in the evening, and sailors could then see lightning over the water. || Bỏ mất không khí LẠNH từ núi, phần quyết định tạo mây.
+E Cơ chế: khí ấm ẩm + khí lạnh từ núi đẩy lên → mây dông.

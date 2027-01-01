@@ -6,6 +6,8 @@ import { cache } from "react";
 import { getSettingRows } from "@/lib/content/cache";
 import type { DsatCourse } from "@/lib/class-course";
 
+/** One line of the honour roll; shown to everyone, so only with the family's yes. */
+export type Star = { id: string; name: string; what: string; note: string; on: string };
 export type AdsatSettings = {
   /** The bar above every page of the public site; until = last day shown, empty = no end. */
   news: { text: string; link: string; until: string };
@@ -15,6 +17,7 @@ export type AdsatSettings = {
   pay: { how: string };
   /** Price of each course (0 = not set yet), and one offer for both. */
   price: Record<DsatCourse, number> & { pct: number; offer: string; until: string };
+  stars: { list: Star[] };
 };
 export const ADSAT_DEFAULTS: AdsatSettings = {
   news: { text: "", link: "", until: "" },
@@ -22,6 +25,7 @@ export const ADSAT_DEFAULTS: AdsatSettings = {
   contact: { hours: "", reply: "ADSAT gọi lại trong một ngày làm việc để xếp lớp và báo học phí." },
   pay: { how: "Đóng trực tiếp cho thầy cô, hoặc hỏi thầy cô số tài khoản để chuyển khoản. Nhớ ghi họ tên học sinh và tên lớp." },
   price: { S15: 0, S16: 0, pct: 0, offer: "", until: "" },
+  stars: { list: [] },
 };
 const vnToday = () => new Date(Date.now() + 7 * 3600_000).toISOString().slice(0, 10);
 export const stillOn = (until: string) => !until || vnToday() <= until;

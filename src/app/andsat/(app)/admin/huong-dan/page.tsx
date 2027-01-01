@@ -12,7 +12,7 @@ const STEPS: [string, [string, string?, string?][]][] = [
   ["Mở lớp đầu tiên", [["Đặt học phí của hai khóa.", "uu-dai", "Học phí và ưu đãi"], ["Mở lớp, chọn khóa và giáo viên.", "classes", "Lớp ADSAT"], ["Thêm học sinh: xếp từ đơn đăng ký, hoặc tạo tài khoản trong lớp.", "dang-ky-hoc", "Đăng ký học"], ["Trong lớp, mở Lịch để xếp buổi học, rồi Giao bài tuần 1."]]],
   ["Việc mỗi ngày", [["Xem mục Cần xử lý ở trang Tổng quan, làm từ trên xuống.", "", "Tổng quan"], ["Gọi lại người mới đăng ký trong một ngày.", "dang-ky-hoc", "Đăng ký học"], ["Duyệt tài khoản mới: xếp vào lớp, hoặc cho tự học.", "people", "Chờ duyệt"], ["Điểm danh sau mỗi buổi dạy.", "calendar", "Lịch dạy"]]],
   ["Việc mỗi tuần", [["Xem lớp nào nộp bài ít, em nào nghỉ học lâu.", "bao-cao", "Báo cáo lớp"], ["Mở sổ lỗi của từng em, viết một câu nhận xét.", "students", "Tiến độ học sinh"], ["Giao bài tuần mới trong từng lớp.", "classes", "Lớp ADSAT"]]],
-  ["Việc mỗi tháng", [["Tạo khoản học phí, ghi các khoản đã nhận, trả giáo viên.", "fees", "Thu, chi"], ["Gửi báo cáo cho phụ huynh bằng link riêng trong trang của từng em.", "danh-sach", "Danh sách"], ["Xem kỹ năng cả trường đang sai nhiều để chọn bài ôn.", "thong-ke", "Thống kê học liệu"], ["Kiểm tra bản sao lưu.", "sao-luu", "Sao lưu"]]],
+  ["Việc mỗi tháng", [["Tạo khoản học phí, ghi các khoản đã nhận, trả giáo viên.", "fees", "Thu, chi"], ["Trong trang của từng em, soạn thư tháng cho phụ huynh, sửa lại rồi gửi.", "danh-sach", "Danh sách"], ["Em nào tiến bộ thì tặng điểm thưởng, hoặc hỏi gia đình rồi đưa lên bảng vàng.", "bang-vang", "Bảng vàng"], ["Xem kỹ năng cả trường đang sai nhiều để chọn bài ôn.", "thong-ke", "Thống kê học liệu"], ["Kiểm tra bản sao lưu.", "sao-luu", "Sao lưu"]]],
 ];
 
 export default async function Guide() {

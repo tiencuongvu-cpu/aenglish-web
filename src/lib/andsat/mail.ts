@@ -30,7 +30,7 @@ const studentFoot = (): Foot => {
   const link = `${SITE}/andsat/tai-khoan#email-nhac`;
   return { text: `\n\nKhông muốn nhận email nhắc nữa? Tắt ở đây: ${link}`, html: `<p ${small}>Không muốn nhận email nhắc nữa? <a href="${link}">Tắt ở đây</a>.</p>` };
 };
-const parentFoot = (token: string): Foot => {
+export const parentFoot = (token: string): Foot => {
   const link = `${SITE}/andsat/phu-huynh/${token}#email-nhac`;
   return {
     text: `\n\nPhụ huynh nhận email này vì ADSAT đã lưu địa chỉ của phụ huynh trong tài khoản của con. Muốn dừng, mở ${link}\nYou get this email because ADSAT saved your address in this student's account. To stop, open the same link.`,

@@ -100,7 +100,7 @@ const page = a => {
 };
 document.addEventListener('click', e => {
   const a = e.target.closest('.bq [data-a]'), b = e.target.closest('[data-bk]');
-  const mark = (box, ans) => { const id = box.dataset.bq, q = E.get(id); if (box.dataset.done) return; box.dataset.done = 1; E.record(id, E.right(q, ans), 0); E.save(); box.querySelector('.ba').innerHTML = noId(Q.choices(q, { ans, shown: 1 }) + Q.explain(q, ans)); };
+  const mark = (box, ans) => { const id = box.dataset.bq, q = E.get(id); if (box.dataset.done) return; box.dataset.done = 1; E.record(id, E.right(q, ans), 0, ans, (document.title.split(' · ')[0] || 'Sách')); E.save(); box.querySelector('.ba').innerHTML = noId(Q.choices(q, { ans, shown: 1 }) + Q.explain(q, ans)); };
   if (a) return mark(a.closest('.bq'), a.dataset.a);
   if (!b) return; const k = b.dataset.bk;
   if (k === 'spr') { const x = b.closest('.bq'), v = x.querySelector('input').value; if (!v.trim() || E.sprErr(v)) return root.App.toast(E.sprErr(v) || 'Hãy nhập đáp án'); mark(x, v); }

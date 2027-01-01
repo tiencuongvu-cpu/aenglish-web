@@ -16,7 +16,7 @@ export default async function AdsatLoginPage() {
       <AdsatLogin />
       <p className="mt-4 text-sm"><Link href="/andsat/quen-mat-khau" className="font-bold text-brand-700 underline">Quên mật khẩu</Link></p>
       {DEMO && <p className="mt-6 rounded-2xl bg-butter-100 p-4 text-sm">Tài khoản mẫu, mật khẩu bất kỳ: <code>nam.adsat</code>, <code>lan@demo.adsat</code>, <code>an@demo.aenglish.online</code></p>}
-      <p className="mt-8 border-t border-line pt-6 text-sm">Chưa có tài khoản? <Link href="/andsat/join" className="font-bold text-brand-700 underline">Tạo tài khoản học sinh</Link></p>
+      <p className="mt-8 border-t border-line pt-6 text-sm">Chưa có tài khoản? <Link href="/andsat/join" className="font-bold text-brand-700 underline">Tạo tài khoản học sinh</Link><span className="mt-2 block">Muốn dạy ở ADSAT? <Link href="/andsat/dang-ky-giao-vien" className="font-bold text-brand-700 underline">Gửi hồ sơ giáo viên</Link></span></p>
     </AuthShell>
   );
 }

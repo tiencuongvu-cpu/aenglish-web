@@ -1,4 +1,6 @@
 import Link from "next/link";
+import Docs, { AddDocs } from "@/components/andsat/Docs";
+import { classDocs } from "@/lib/andsat/hand-in";
 import { addDsatStudent, addOldStudents, assignDsat, deleteDsatTask, remindDsat } from "@/app/andsat/actions";
 import AssignForm from "@/components/andsat/AssignForm";
 import ClassFrame, { loadClass } from "@/components/andsat/ClassFrame";
@@ -15,7 +17,7 @@ import { DSAT_COURSES } from "@/lib/class-course";
 
 export const metadata = { title: "Lớp" };
 type Task = { id: string; title: string; ielts_item: string; max_score: number; due_at: string | null };
-type Sub = { assignment_id: string; student_id: string; score: number | null; attempt_path: string | null };
+type Sub = { assignment_id: string; student_id: string; score: number | null; attempt_path: string | null; graded_at: string | null };
 
 export default async function ClassPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -31,7 +33,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const [{ ready, map }, results, { data: subRows }, { data: books }] = await Promise.all([
     progressOf(supabase, ids),
     resultsOf(supabase, ids, 400),
-    tasks.length ? supabase.from("submissions").select("assignment_id, student_id, score, attempt_path").in("assignment_id", tasks.map((t) => t.id)) : Promise.resolve({ data: [] }),
+    tasks.length ? supabase.from("submissions").select("assignment_id, student_id, score, attempt_path, graded_at").in("assignment_id", tasks.map((t) => t.id)) : Promise.resolve({ data: [] }),
     ids.length ? supabase.from("andsat_progress").select("user_id, err:data->err").in("user_id", ids) : Promise.resolve({ data: [] }),
   ]);
   const subs = new Map(((subRows ?? []) as Sub[]).map((s) => [`${s.assignment_id} ${s.student_id}`, s]));
@@ -63,7 +65,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   for (const [s, v] of Object.entries(SKILLS)) domains.set(v[1], [...(domains.get(v[1]) ?? []), { id: s, name: v[2], vi: v[3] }]);
   const mocks = Eng.mocks().map((t) => t.slice(1));
   const tests = [...mocks.map((n) => `full:${n}`), ...mocks.map((n) => `rw:${n}`), ...Array.from({ length: 20 }, (_, i) => `math:${i + 1}`), ...LONG.map((x) => `long:${x.k}`)].flatMap((v) => { const x = readItem(v); return x ? [{ value: v, label: x.text }] : []; });
-  const cell = (t: Task, s: Sub | undefined) => (!s ? null : t.max_score === 10 ? `${s.score ?? 0}/10` : `${s.score ?? 0}`);
+  const cell = (t: Task, s: Sub | undefined) => (!s ? null : t.ielts_item === "own" && s.score === null ? (s.graded_at ? "Đã xem" : "Chờ chấm") : t.max_score === 10 ? `${s.score ?? 0}/10` : `${s.score ?? 0}`);
 
   return (
     <>
@@ -111,6 +113,14 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               </VForm>
             </details>
           )}
+          {manage && (
+            <details className="card mt-4">
+              <summary className="cursor-pointer font-bold">Thêm cả danh sách một lần</summary>
+              <VForm action={importDsat.bind(null, id)} label="Thêm cả danh sách" busyLabel="Đang thêm…" className="mt-4 space-y-4">
+                <div><label className="label" htmlFor="st-list">Mỗi em một dòng: họ tên, tên đăng nhập, mật khẩu, email (nếu có)</label><textarea id="st-list" name="csv" className="input min-h-40 font-mono text-sm" required maxLength={12000} placeholder={"Nguyễn An, an.nguyen, matkhau1, an@email.com\nTrần Bình, binh.tran, matkhau2"} /></div>
+              </VForm>
+            </details>
+          )}
           {manage && pool && pool.list.length > 0 && (
             <details className="card mt-4">
               <summary className="cursor-pointer font-bold">Thêm em đã có tài khoản</summary>
@@ -151,8 +161,8 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                       <td className="py-2.5 pr-4"><b>{t.title}</b><span className="mt-0.5 block text-mute">{t.due_at ? `Hạn ${timeVi(t.due_at)}` : "Không có hạn"}</span>{manage && students.some((s) => !subs.has(`${t.id} ${s.id}`)) && <span className="mr-3"><Act action={remindDsat.bind(null, id, t.id)} label="Nhắc em chưa nộp" tell className="text-xs font-semibold text-mute underline" /></span>}{manage && <DeleteTask action={deleteDsatTask.bind(null, id, t.id)} />}</td>
                       {students.map((s) => {
                         const x = subs.get(`${t.id} ${s.id}`), v = cell(t, x), late = !x && t.due_at && Date.parse(t.due_at) < Date.now();
-                        const share = x ? (x.score ?? 0) / t.max_score : 0;
-                        return <td key={s.id} className="px-2 py-2.5 text-center">{v ? <a href={x?.attempt_path ?? "#"} className={`inline-block rounded-full px-2.5 py-1 font-bold underline ${share >= 0.85 ? "bg-lime-100" : share >= 0.65 ? "bg-sky-100" : "bg-rose-100"}`}>{v}</a> : <span className={late ? "font-bold text-rose-500" : "text-mute"}>{late ? "Trễ" : "Chưa làm"}</span>}</td>;
+                        const share = v === "Chờ chấm" || v === "Đã xem" ? 0.7 : x ? (x.score ?? 0) / t.max_score : 0;
+                        return <td key={s.id} className="px-2 py-2.5 text-center">{v ? <a href={t.ielts_item === "own" ? `/andsat/teacher/cham-bai/${t.id}` : (x?.attempt_path ?? "#")} className={`inline-block rounded-full px-2.5 py-1 font-bold underline ${share >= 0.85 ? "bg-lime-100" : share >= 0.65 ? "bg-sky-100" : "bg-rose-100"}`}>{v}</a> : <span className={late ? "font-bold text-rose-500" : "text-mute"}>{late ? "Trễ" : "Chưa làm"}</span>}</td>;
                       })}
                     </tr>
                   ))}
@@ -182,6 +192,10 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             </ul>
           </section>
         )}
+        <section id="tai-lieu" className="scroll-mt-24">
+          <h2 className="h2 text-2xl">Tài liệu của lớp</h2>
+          <div className="card mt-4 space-y-5">{docs.length ? <Docs list={docs} classId={manage ? id : undefined} /> : <p>Chưa có tài liệu. Tệp và đường dẫn thêm ở đây thì cả lớp mở được.</p>}{manage && <AddDocs classId={id} />}</div>
+        </section>
       </ClassFrame>
     </>
   );

@@ -8,7 +8,7 @@ import { FX_ADSAT, FX_PROFILES } from "@/lib/demo/fixtures";
 import { adsatHome, isAdsat } from "@/lib/andsat/site";
 import { belongs, type School } from "@/lib/school";
 import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
-import { adsatNewStudent } from "@/lib/andsat/mail";
+import { adsatNewStudent, adsatNewTeacher } from "@/lib/andsat/mail";
 import { notifyNewStudent, notifyNewTeacher } from "@/lib/mail";
 import { allow, allowForm, HOUR, MINUTE, visitorIp } from "@/lib/ops/rate-limit";
 import { checkCv, hasCv, saveCv } from "@/lib/teacher-cv";
@@ -113,10 +113,10 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
   // New teachers: save the CV (private, admin only) and tell the admin.
   if (role === "teacher" && data.user) {
     const saved = cv ? await saveCv(data.user.id, cv) : false;
-    await notifyNewTeacher({ id: data.user.id, full_name, email, cv: saved });
+    await (school === "adsat" ? adsatNewTeacher({ full_name, email, bio }) : notifyNewTeacher({ id: data.user.id, full_name, email, cv: saved }));
   }
   // Students go straight to the free part of their dashboard while they wait; teachers wait on /pending.
-  if (data.session) redirect(role === "student" ? landing(school, { role, status: "pending" }) : "/pending");
+  if (data.session) redirect(role === "student" || school === "adsat" ? landing(school, { role, status: "pending" }) : "/pending");
   return {
     ok:
       role === "student"

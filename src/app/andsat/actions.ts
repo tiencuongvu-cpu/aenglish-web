@@ -4,7 +4,7 @@ import { revalidatePath } from "next/cache";
 import { addExistingStudents, addStudent } from "@/app/teacher/actions";
 import { addStudentNote } from "@/app/teacher/ielts-actions";
 import { joinClass } from "@/app/student/actions";
-import { emailWork } from "@/lib/andsat/send-work";
+import { emailGraded, emailWork } from "@/lib/andsat/send-work";
 import { classDsat } from "@/lib/andsat/site";
 import { BOOKS, Content, Eng, readItem, SKILLS, skillName } from "@/lib/andsat/engine";
 import { SITE } from "@/lib/mail";
@@ -60,6 +60,50 @@ export async function addDsatStudent(classId: string, _prev: VState, f: FormData
   const r = await addStudent(classId, undefined, f);
   refresh();
   return { ok: r.ok ? vi(r.ok, "Đã thêm học sinh.") : undefined, error: vi(r.error, "Chưa thêm được học sinh. Hãy kiểm tra lại thông tin.") };
+}
+
+/** A whole list at once, one student per line. Each line gets its own answer, so a wrong line never stops the others. */
+export async function importDsat(classId: string, _prev: VState, f: FormData): Promise<VState> {
+  const lines = str(f, "csv").split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+  if (!lines.length) return { error: "Hãy dán danh sách." };
+  if (lines.length > 60) return { error: "Mỗi lần tối đa 60 em." };
+  let n = 0;
+  const bad: string[] = [];
+  for (const line of lines) {
+    const [full_name = "", username = "", password = "", email = ""] = line.split(/[,;\t]/).map((x) => x.trim());
+    const g = new FormData();
+    for (const [k, v] of Object.entries({ full_name, username, password, contact_email: email })) g.set(k, v);
+    const r = full_name && username && password.length >= 6 ? await addStudent(classId, undefined, g) : { error: "thiếu" };
+    if (r.ok) n++;
+    else bad.push(full_name || line.slice(0, 40));
+  }
+  refresh();
+  return { ok: n ? `Đã thêm ${n} em.` : undefined, error: bad.length ? `Chưa thêm được: ${bad.join(", ")}. Xem lại tên đăng nhập (có thể đã có người dùng) và mật khẩu từ 6 ký tự.` : undefined };
+}
+
+/** Class materials: links here; files go from the browser to storage first, then are recorded here. */
+export async function addDoc(classId: string, title: string, o: { url?: string; path?: string }): Promise<VState> {
+  const ctx = await teacherCtx();
+  const name = title.trim().slice(0, 200), url = (o.url ?? "").trim();
+  if (!canManage(await classRole(ctx.supabase, classId))) return { error: "Bạn không thêm tài liệu cho lớp này được." };
+  if (!name) return { error: "Hãy đặt tên tài liệu." };
+  if (url && !/^https:\/\/[^\s]+$/.test(url)) return { error: "Đường dẫn phải bắt đầu bằng https://" };
+  if (!url && !o.path?.startsWith(`${classId}/`)) return { error: "Hãy chọn tệp hoặc dán đường dẫn." };
+  const row = url ? { kind: /youtube\.com|youtu\.be/.test(url) ? "video" : "link", url } : { kind: "file", storage_path: o.path };
+  const { error } = await ctx.supabase.from("materials").insert({ class_id: classId, title: name, ...row });
+  refresh();
+  return error ? { error: "Chưa lưu được tài liệu. Hãy thử lại." } : { ok: "Đã thêm. Học sinh thấy ở trang lớp." };
+}
+export async function removeDoc(classId: string, id: string): Promise<VState> {
+  const ctx = await teacherCtx();
+  if (!canManage(await classRole(ctx.supabase, classId))) return { error: "Bạn không xóa được tài liệu này." };
+  const { data } = await ctx.supabase.from("materials").select("storage_path").eq("id", id).eq("class_id", classId).maybeSingle();
+  if (!data) return { error: "Không tìm thấy tài liệu." };
+  const { error } = await ctx.supabase.from("materials").delete().eq("id", id).eq("class_id", classId);
+  if (error) return { error: "Chưa xóa được. Hãy thử lại." };
+  if (data.storage_path) await ctx.supabase.storage.from("materials").remove([data.storage_path as string]);
+  refresh();
+  return { ok: "Đã xóa." };
 }
 
 /** Students who already have an account (from the search list on the class page). */
@@ -127,6 +171,10 @@ export async function assignDsat(classId: string, _prev: VState, f: FormData): P
     const code = Eng.readCode(item.slice(4)); // the code can end in a bank version, so never cut it by hand
     const names = skills.length > 3 ? `${skills.length} kỹ năng` : skills.map(skillName).join(", ");
     tasks.push({ title: str(f, "title") || `${names} · ${code?.n ?? n} câu · ${d ? d.split("-").reverse().slice(0, 2).join("/") : `bộ ${code?.seed ?? 1}`}`, item, note });
+  } else if (mode === "own") {
+    const title = str(f, "own_title").slice(0, 200), body = str(f, "own_body").slice(0, 3000);
+    if (!title || !body) return { error: "Hãy đặt tên bài và ghi yêu cầu." };
+    tasks.push({ title, item: "own", note: [body, note].filter(Boolean).join("\n\n") });
   } else {
     const item = str(f, "test"), x = readItem(item);
     if (!x) return { error: "Hãy chọn đề." };
@@ -152,6 +200,22 @@ export async function deleteDsatTask(classId: string, id: string) {
   const { error } = await ctx.supabase.from("assignments").delete().eq("id", id).eq("class_id", classId).eq("ielts_kind", "dsat");
   refresh();
   return error ? { error: "Chưa xóa được bài." } : undefined;
+}
+
+/** Mark one hand-in of a teacher's own task: the mark, the corrections, and an email to the student when there is one. */
+export async function gradeDsat(id: string, _prev: VState, f: FormData): Promise<VState> {
+  const ctx = await teacherCtx();
+  const { data: s } = await ctx.supabase.from("submissions").select("id, student_id, graded_at, assignment_id, assignments(title, max_score, class_id, ielts_kind, ielts_item)").eq("id", id).maybeSingle();
+  const t = s?.assignments as unknown as { title: string; max_score: number; class_id: string; ielts_kind: string; ielts_item: string } | null;
+  if (!s || !t || t.ielts_kind !== "dsat" || t.ielts_item !== "own" || !(await classRole(ctx.supabase, t.class_id))) return { error: "Bạn không chấm được bài này." };
+  const raw = str(f, "score").replace(",", "."), score = raw ? Number(raw) : null, feedback = str(f, "feedback").slice(0, 5000);
+  if (score !== null && !(score >= 0 && score <= t.max_score)) return { error: `Điểm từ 0 tới ${t.max_score}.` };
+  if (score === null && !feedback) return { error: "Hãy cho điểm hoặc viết nhận xét." };
+  const { data, error } = await ctx.supabase.from("submissions").update({ score, feedback, graded_at: new Date().toISOString() }).eq("id", id).select("id");
+  if (error || !data?.length) return { error: "Chưa lưu được. Hãy thử lại." };
+  refresh();
+  if (!s.graded_at) await emailGraded(ctx, { studentId: s.student_id as string, taskId: s.assignment_id as string, title: t.title, score: score === null ? null : `${score}/${t.max_score}`, feedback });
+  return { ok: "Đã lưu. Học sinh thấy điểm và nhận xét ngay." };
 }
 
 /** A teacher's comment on one mistake; the student sees it in the error log, on that question. */

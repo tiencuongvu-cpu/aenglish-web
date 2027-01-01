@@ -1,0 +1,243 @@
+#WIC H
+P The stenographer had sat in the corner of the courtroom for thirty-one years, and she was the only person there who was never allowed to speak. Judges came and went. At her retirement dinner, one of them remarked that he had always found her expression reassuring: whatever he said, she seemed to agree. She thanked him. She told me later that she had seldom heard what anyone said, since to do the work well one must attend to the sounds and let the sense go by. What the judge had taken for agreement was ______.
++ concentration
+- politeness || Bà không tỏ ra lịch sự với ông; bà đang nghe âm thanh để ghi.
+- disapproval || Không có dấu hiệu nào bà phản đối; bà không nghe nghĩa.
+- exhaustion || Đoạn nói về cách làm việc tốt, không về mệt mỏi.
+E Bà phải chú ý vào âm, bỏ qua nghĩa: vẻ mặt ấy là sự TẬP TRUNG, concentration.
+K "What X had taken for A was B": B phải giải thích được cả vẻ mặt lẫn việc bà không hề nghe nghĩa.
+#WIC H
+P It used to be said of the two rival newspapers that one of them told people what had happened and the other told them what to think about it. Readers of the first were proud of this. But a careful study of both, made after they had closed, found very few false statements in the second paper, and a great many omissions in the first. Nothing that it printed was slanted. It had simply not thought it worth mentioning, over forty years, that the factory owned the newspaper. Its readers had mistaken ______ for fairness.
++ silence
+- opinion || Tờ thứ nhất nổi tiếng là KHÔNG nêu ý kiến; tờ thứ hai mới nêu.
+- rivalry || Hai tờ có cạnh tranh, nhưng độc giả không khen "công bằng" vì điều đó.
+- error || Nghiên cứu không tìm ra chỗ sai của tờ thứ nhất, chỉ tìm ra chỗ bỏ qua.
+E Tờ báo không viết sai, nhưng suốt bốn mươi năm KHÔNG NÓI rằng nhà máy là chủ của nó. Độc giả tưởng sự im lặng ấy là công bằng.
+K "a great many omissions": lỗi nằm ở điều không được viết ra, nên từ cần tìm phải chỉ sự không nói.
+
+#WIC X
+P A mirage is often spoken of as a mistake, as if the traveler who sees water on the road ahead had imagined it. He has not. Light from the sky has been bent by the hot air above the road, and it reaches his eye from the direction of the ground. A camera in the same place will record the same thing. What is mistaken is only the word "water," which the traveler adds, and adds so quickly that he believes he has seen it too. The mirage itself is perfectly ______. It is the sky, in the wrong place.
++ genuine
+- convincing || Đoạn nhấn rằng nó CÓ THẬT (máy ảnh cũng ghi được), chứ không phải nó lừa giỏi.
+- invisible || Nhìn thấy được, cả máy ảnh cũng thấy.
+- harmless || Đoạn không bàn có hại hay không.
+E Máy ảnh ghi lại đúng thứ ấy: ánh sáng có THẬT, genuine; chỉ chữ "nước" là sai.
+K "convincing" gài rất khéo vì ảo ảnh đúng là dễ tin. Nhưng cả đoạn cãi lại chữ "mistake", nên từ cần tìm phải nói nó không sai.
+#WIC H
+P The island's constitution may be changed only by a vote of every adult who lives there, and no change has ever been proposed. Visiting lawyers admire this as a sign of contentment. The islanders, when they are asked, tend to look puzzled. Nobody is against changing it, they say, but one would have to get everyone into the hall, and the hall seats ninety. There are two hundred and six of them now. It would be more accurate to say that the constitution has survived through ______ than through affection.
++ inconvenience
+- secrecy || Không có gì bị giấu; ai cũng biết luật này.
+- violence || Không có chi tiết nào về bạo lực.
+- wisdom || Không ai nói hiến pháp khôn ngoan; chỉ là không đủ chỗ để họp.
+E Muốn sửa phải tụ họp 206 người trong phòng 90 chỗ: nó còn nguyên vì BẤT TIỆN, inconvenience, không phải vì yêu quý.
+K Hai con số 90 và 206 là toàn bộ lý do. Từ cần tìm đối lập với cách hiểu đẹp đẽ của các luật sư.
+#WIC X
+P Anyone who has read a great many obituaries will have noticed that the dead were never late, never sulked, and loved nothing so much as their families. We smile at this, but it does no harm, since everybody knows the convention and allows for it. The trouble begins a century later. A historian who wishes to know what the people of a town were like finds the obituaries and little else, and the allowance that every reader once made has not been preserved along with them. What was never meant to deceive has become deceptive, not because the words have changed but because the ______ has been lost.
++ understanding
+- evidence || Cáo phó chính là bằng chứng, và chúng vẫn CÒN.
+- affection || Tình cảm của gia đình không phải thứ giúp người đọc hiểu đúng.
+- language || "not because the words have changed": ngôn ngữ không mất.
+E Ai cũng ngầm HIỂU là cáo phó nói quá; trăm năm sau sự hiểu ngầm ấy mất đi: understanding.
+K Tìm từ thay cho "the convention", "the allowance that every reader once made". Cái mất không nằm trên giấy.
+#TSP H
+P The following text is from The Federalist, No. 51, an essay published in 1788 to support the new Constitution of the United States. If men were angels, no government would be necessary. If angels were to govern men, neither external nor internal controls on government would be necessary. In framing a government which is to be administered by men over men, the great difficulty lies in this: you must first enable the government to control the governed; and in the next place oblige it to control itself.
+Q Which choice best describes the overall structure of the text?
++ It considers two imaginary cases and then states the problem that arises because neither of them is real.
+- It considers two imaginary cases and then explains which of them would make the better government. || Không so trường hợp nào hơn; cả hai đều không có thật.
+- It states a difficulty and then proposes two imaginary cases in which it has been overcome. || Ngược thứ tự: hai giả định trước, khó khăn sau.
+- It states a general rule about government and then gives two examples of governments that broke it. || "If men were angels" là giả định, không phải ví dụ có thật.
+E "If men were angels...", "If angels were to govern men...": hai giả định; rồi "men over men... the great difficulty lies in this".
+K Để ý "were... would": câu điều kiện không có thật. Câu cuối quay về thực tế "by men over men".
+#TSP X
+P The manhole covers of the old quarter are decorated with a pattern of leaves, and the guidebook calls them charming. They were made by the city's own foundry in 1889. The engineer's letters show that he had wanted plain iron, which was cheaper. But horses slipped on plain iron in the rain, and he was told to roughen it, and since it had to be roughened he asked his daughter to draw him something. **The leaves point in every direction, so that a hoof will catch on them whichever way it slides.** People have taken rubbings of these covers, and framed them. I have never met anyone who had noticed how carefully they refuse to line up.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It shows how a feature that is admired as ornament also answers the practical need from which it arose.
+- It shows that the engineer's daughter had not understood the practical need that her drawing was meant to answer. || Hình lá đáp ứng ĐÚNG nhu cầu: vó ngựa trượt hướng nào cũng mắc lại.
+- It explains why the city chose a pattern of leaves in place of the plain iron that the engineer had preferred. || Lý do bỏ sắt trơn nằm ở câu trước (ngựa trượt).
+- It suggests that the covers would have been more charming if the leaves had been arranged in a regular way. || Câu cuối khen sự "không thẳng hàng" là cố ý và cẩn thận.
+E Người ta khen đẹp; câu in đậm cho thấy lá chỉ đủ mọi hướng là để chống trượt: đẹp và có ích cùng lúc.
+K Câu cuối ("how carefully they refuse to line up") cho biết tác giả quý điều gì. Đáp án phải có cả hai mặt: ornament và practical need.
+#CTC H
+P1 Historian Anselm Brook argues that the town's lullabies preserve its past. One of them speaks of "the long red winter," and Brook connects this with the winter of 1709, when the town was burned. Mothers, he writes, remembered what the chronicles were afraid to record.
+P2 Folklorist Ulla Strand has collected the same lullaby in eleven towns, in three countries. In one it is a red winter, in another a dead winter, and in a third a bread winter, which makes no sense at all. Words that rhyme wander into one another's places. A singer whose child is nearly asleep, she observes, does not stop to ask whether what she has just sung is true.
+Q Based on the texts, how would Strand most likely respond to Brook's interpretation of "the long red winter"?
++ She would suggest that the word "red" may have entered the song by accident of sound and not in memory of an event.
+- She would suggest that the word "red" refers to an event that took place in another of the eleven towns. || Bà cho rằng từ ấy không chỉ sự kiện NÀO cả.
+- She would argue that the lullaby was composed long after the winter of 1709 by someone who had read the chronicles. || Bà không nói gì về thời điểm sáng tác hay sử biên niên.
+- She would argue that mothers changed the words on purpose, so that their children would not be frightened by them. || "does not stop to ask": đổi lời vô tình, không cố ý.
+E red, dead, bread: từ cùng vần thay chỗ nhau. Vậy "red" có thể chỉ do vần điệu, không phải ký ức về vụ cháy.
+K Ba từ được nêu ra để bạn nhìn thấy VẦN. Đó là toàn bộ lập luận của Strand.
+#CID X
+P The following text is from Thomas Hardy's 1886 novel The Mayor of Casterbridge. The passage describes a woman whose youth was hard and whose later life is calm. And in being forced to class herself among the fortunate she did not cease to wonder at the persistence of the unforeseen, when the one to whom such unbroken tranquility had been accorded in the adult stage was she whose youth had seemed to teach that happiness was but the occasional episode in a general drama of pain.
+Q Based on the text, what does the woman find surprising?
++ Her later life has turned out to be much happier than her early experience had led her to expect.
+- Her later life has turned out to be less happy than that of other people who are considered fortunate. || Bà tự xếp mình vào nhóm may mắn, không thấy kém ai.
+- She has learned that the pain of her youth was caused by events that could have been foreseen. || "the persistence of the unforeseen": điều KHÔNG thể đoán trước.
+- She has learned that people who are fortunate in youth are often unfortunate when they are older. || Chuyện của bà ngược lại, và bà chỉ nghĩ về mình.
+E Tuổi trẻ dạy rằng hạnh phúc chỉ là "occasional episode" trong vở kịch đau khổ; vậy mà về sau bà được bình yên "unbroken".
+K Câu rất dài: tìm "the one to whom (tranquility)... was she whose youth...". Hai nửa nói về CÙNG một người, trước và sau.
+#CID X
+P An engineer who inspects dams told me that she is never worried by a crack. Every dam has cracks. They are measured, and painted with a number, and measured again, and as long as the figures stay the same, nobody gives them a thought. What worries her is a crack that has closed. Concrete does not heal. If a gap that was three millimeters wide in the spring is one millimeter wide in the fall, then something has moved, and it has moved in a place where nobody was measuring. The owners are always delighted by the news. She has learned to let them finish before she explains.
+Q Which choice best states the main idea of the text?
++ A change that looks like an improvement may be a sign of a problem that has not yet been found.
+- A dam that has cracks in it is usually safer than a dam in which no crack has been found. || Đập nào cũng có vết nứt; đoạn không so hai loại.
+- An engineer should tell the owners of a dam about a crack as soon as she has measured it. || Đoạn không bàn lúc nào phải báo.
+- A crack that grows wider is less dangerous than one whose width has stayed the same. || Vết nứt giữ nguyên thì không đáng lo; đoạn không nói vết rộng ra ít nguy hiểm.
+E Vết nứt khép lại trông như tin tốt (chủ đập mừng), nhưng bê tông không tự lành: có chỗ khác đã xê dịch.
+K Hai phản ứng trái ngược: chủ đập "delighted", kỹ sư "worried". Ý chính phải giải thích vì sao cùng một tin mà hai người hiểu khác nhau.
+#COT X
+P People who work in an office with plants report fewer headaches than people who work in one without. Plant scientist Ines Varga does not believe that the plants clean the air, as is often said, because a few plants can change the air of a room very little. She claims that what helps is having something to look at that is far from the screen and that changes from week to week.
+Q Which finding, if true, would most directly support Varga's claim?
++ Workers who could see a street from their desks had as few headaches as workers with plants, and plants that stood behind the workers made no difference.
+- Workers had fewer headaches in offices with twenty plants than they did in offices with only two or three of them. || Nhiều cây hơn cũng khớp với thuyết lọc không khí.
+- Workers who had been told that plants clean the air reported fewer headaches than workers who had not been told. || Gợi ý tác dụng của niềm tin, một lời giải thích khác.
+- The air in offices with plants was found to be no cleaner than the air in offices that had no plants in them. || Chỉ bác thuyết không khí, chưa ủng hộ riêng thuyết về thứ để NHÌN.
+E Nhìn ra phố (không có cây) cũng đỡ đau đầu; cây đặt sau lưng (không nhìn thấy) thì vô ích: cái giúp là có thứ để nhìn.
+K Bằng chứng mạnh nhất tách hai yếu tố: NHÌN mà không có cây, và CÂY mà không nhìn.
+#COT H
+P Coriolanus is a play by William Shakespeare from about 1608. In the play, the citizens of Rome banish Coriolanus, a soldier who despises them. A student claims that Coriolanus speaks as though it were he who was rejecting Rome.
+Q Which quotation from the play, spoken by Coriolanus, most effectively illustrates the student's claim?
++ "You common cry of curs! whose breath I hate / As reek o' the rotten fens … I banish you"
+- "Like a dull actor now, / I have forgot my part, and I am out, / Even to a full disgrace." || Ông nhận mình lúng túng, không nói về việc từ bỏ Rome.
+- "I had rather have one scratch my head i' the sun / When the alarum were struck than idly sit / To hear my nothings monster'd." || Ông không thích nghe người ta khen mình.
+- "O mother, mother! / What have you done?" || Nói với mẹ, không nói về việc bị đuổi.
+E Dân đuổi ông, ông đáp "I banish you": như thể chính ông đuổi họ.
+K Nhận định nói về sự ĐẢO NGƯỢC ai đuổi ai. Tìm câu có "I" làm chủ ngữ của hành động đuổi.
+#COQ X
+T Patients Who Came to Their Appointments, by Kind of Reminder
+R Reminder|Came|Called to cancel|Neither came nor called
+R None|71%|6%|23%
+R "Please remember"|78%|7%|15%
+R "Call us if you cannot come"|77%|16%|7%
+P A clinic tried two kinds of reminder. Its director noticed that they brought in almost the same share of patients, and she proposed to go on using the first, which was shorter. The nurse who kept the appointment book disagreed. An empty hour, he pointed out, is not lost if one knows about it the day before, because there is always somebody who is waiting for one. What costs the clinic money is not the patient who does not come. It is the patient who does not say so. By that measure, he argued, the two reminders were not the same at all: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ with the first, 15% of patients neither came nor called, and with the second, only 7%.
+- with the first, 78% of patients came to their appointments, and with the second, 77%. || Đây là con số của bà giám đốc, cho thấy hai cách GIỐNG nhau.
+- with no reminder at all, 23% of patients neither came nor called, and with the second, only 7%. || Đúng cột nhưng không so hai lời nhắc với NHAU.
+- with the second, 77% of patients came to their appointments, and another 16% called to cancel. || Chỉ có một lời nhắc, không so sánh.
+E Thước đo của y tá: không đến MÀ không báo. So hai lời nhắc ở cột cuối: 15% và 7%.
+K "By that measure": tìm định nghĩa thước đo ở hai câu ngay trước ("the patient who does not say so"), rồi chọn đúng cột.
+#INF X
+P For two hundred years, visitors to a certain church have been shown a bench on which a famous composer is said to have sat every Sunday. The wood is deeply worn at one end, and guides point this out. A carpenter who was repairing the floor remarked that the bench was made of oak, and that no one man, sitting on it once a week, could have worn it down by so much in the six years that the composer spent in the town. He did not doubt that someone had sat there. Since 1820, he said, about forty people a day had been shown the place, and most of them, he supposed, had wanted to try it. The worn wood, in other words, ______
+Q Which choice most logically completes the text?
++ may be the result of the story that it is supposed to prove.
+- proves that the composer never sat on the bench at any time. || Quá mạnh: bác thợ mộc "did not doubt that someone had sat there", chỗ mòn không chứng minh gì về nhà soạn nhạc.
+- must have been softer than oak when the composer sat on it. || Không có căn cứ; gỗ là gỗ sồi.
+- shows that more people came to the church in those days than do now. || Không so số người xưa và nay.
+E Người ta tin câu chuyện → bốn mươi người mỗi ngày ngồi thử → gỗ mòn → gỗ mòn được dùng làm bằng chứng cho câu chuyện.
+K Vẽ vòng tròn nhân quả. "Bằng chứng" sinh ra từ chính niềm tin; điều ấy không có nghĩa là niềm tin sai.
+#INF H
+P Travelers who cross the salt flat have reported for years that the stones there move. Each of them lies at the end of a long track, as if it had been dragged, and there are no footprints beside the tracks. Some of the stones weigh as much as a person. In 2013, researchers who had fixed instruments to several of them learned how it is done. After a cold night, a thin sheet of ice sometimes forms on the shallow water around the stones, and when the sun breaks it up, a light wind pushes the sheets against them. The stones move for a few minutes, slowly, perhaps once in several years. No traveler had ever reported seeing this, and it is easy to understand why: ______
+Q Which choice most logically completes the text?
++ the conditions are rare, and the ice that would have explained them is gone by the time anyone comes.
+- the stones are so heavy that few travelers had believed that they could be moved by anything. || Khách đã báo là đá di chuyển; họ thấy vết.
+- the tracks that the stones leave behind them disappear within a few minutes of being made. || Các vệt dài vẫn còn đó cho khách thấy.
+- the wind that pushes the ice is so strong that nobody would wish to be there while it blows. || "a light wind": gió nhẹ.
+E Chỉ xảy ra vài phút, vài năm một lần, và băng tan hết: khách chỉ thấy vệt mà không thấy nguyên nhân.
+K Mỗi đáp án sai cãi lại một chi tiết trong đoạn (tracks còn đó, light wind). Dò từng chữ.
+#BOU H
+P Anyone who believes that a contract is a formality should be made to read the one that the brothers signed in 1911, which ran to four ______ on the day that they stopped speaking, was found to contain a clause about the dog.
++ pages and which,
+- pages, and which || Phần chèn "on the day that they stopped speaking" đóng bằng phẩy phía sau thì phải mở bằng phẩy sau "which".
+- pages; and which || Chấm phẩy không đứng giữa hai mệnh đề "which" song song.
+- pages and, which || Dấu phẩy phải ở sau "which", nơi phần chèn bắt đầu.
+E "which ran to four pages and which, on the day that they stopped speaking, was found...": phần chèn nằm giữa hai dấu phẩy.
+K Nhìn dấu phẩy có sẵn sau "speaking": nó cần một dấu phẩy mở cặp, ngay trước "on the day".
+#BOU H
+P The nightjar lays its eggs on bare ground and trusts to its feathers, which are the color of dead ______ it does not move until a foot is almost on top of it, more nightjars have been stepped on than seen.
++ leaves; because
+- leaves, because || Dấu phẩy làm "because..." dính vào câu trước, rồi "more nightjars..." thành comma splice.
+- leaves because || Thiếu dấu ngăn hai câu.
+- leaves; because, || Không đặt dấu phẩy ngay sau "because".
+E Mệnh đề mới bắt đầu bằng "because it does not move..., more nightjars have been...": ngăn bằng chấm phẩy.
+K "because" có thể nối về trước hoặc mở câu sau. Ở đây sau mệnh đề "because" còn một mệnh đề chính, nên nó thuộc về câu SAU.
+#BOU X
+P The question that the committee was asked to settle, and on which it spent the better part of two ______ whether the statue should face the sea, as the sculptor had intended, or the people who had paid for it.
++ years, was
+- years was || Phần chèn "and on which..." mở bằng phẩy phải đóng bằng phẩy.
+- years: was || Dấu hai chấm tách chủ ngữ khỏi động từ.
+- years, was, || Không đặt dấu phẩy giữa "was" và "whether".
+E "and on which it spent ... two years" chen giữa hai dấu phẩy; câu chính: "The question ... was whether the statue should face the sea".
+K Bỏ phần chèn, đọc liền "The question that the committee was asked to settle was whether...". Không có dấu nào quanh "was" ngoài dấu đóng phần chèn.
+#BOU H
+P It is not the height of the wave that sinks a ship, the old captain used to ______ is the distance between that wave and the next.
++ say; it
+- say, it || Hai mệnh đề độc lập nối bằng phẩy: comma splice. Phần "the old captain used to say" chỉ chen vào câu đầu.
+- say it || Thiếu dấu câu giữa hai mệnh đề.
+- say; and it, || Dấu phẩy sau "it" tách chủ ngữ khỏi động từ.
+E "It is not the height..." và "it is the distance..." là hai mệnh đề độc lập: chấm phẩy.
+K "the old captain used to say" là lời dẫn xen vào. Bỏ nó đi sẽ thấy hai câu đứng cạnh nhau.
+#FSS H
+P The number of people who can still repair a clock of this kind, like the number of clocks that are left to be repaired, ______ every year.
++ falls
+- fall || Chủ ngữ là "The number", số ít.
+- falling || Không phải động từ chia thì.
+- have fallen || Số nhiều.
+E "The number of people ... falls": "the number of" là số ít.
+K "the number of" + số nhiều vẫn đi với động từ số ít; "a number of" mới là số nhiều. Phần "like the number..." không thuộc chủ ngữ.
+#FSS X
+P Having been told all her life that she could not sing, ______ when a stranger on the train asked her for the name of the song and whether she would mind beginning again.
++ Ruth did not know what to answer
+- it came as a surprise to Ruth || "it" không phải người được bảo là không biết hát.
+- the question surprised Ruth || "the question" không phải người ấy.
+- Ruth's first thought was to apologize || "Ruth's first thought" là ý nghĩ, không phải Ruth.
+E Người "Having been told all her life..." là Ruth: "Ruth" phải là chủ ngữ ngay sau dấu phẩy.
+K "Ruth's first thought" là bẫy sở hữu cách: chủ ngữ ngữ pháp là "thought".
+#FSS H
+P If the message ______ a day earlier, the ship would have turned back, and there would be no town where the town is now.
++ had arrived
+- would have arrived || Không dùng "would have" trong mệnh đề "if".
+- has arrived || Không khớp với "would have turned back".
+- arrives || Hiện tại, chỉ dùng cho điều có thể xảy ra.
+E Điều kiện không có thật trong quá khứ: If + had arrived, ... would have turned back.
+K Mệnh đề chính có "would have + V3" thì mệnh đề "if" dùng "had + V3".
+#TRA H
+P The town council of 1902 voted against electric lighting for the harbor by nine votes to two. The speeches have survived, and they are about beauty: the moon on the water, the softness of gas. They are good speeches. The minutes also record, without comment, that seven of the nine owned shares in the gas company. ______ the two who voted in favor had not a word to say about the moon.
++ For what it is worth,
+- As a consequence, || Hai người kia không nhắc tới mặt trăng không phải vì bảy người kia có cổ phần.
+- To be more precise, || Câu sau không nói lại câu trước cho chính xác hơn; nó thêm chi tiết về người khác.
+- Until that time, || Không có mốc thời gian nào được nói tới.
+E Tác giả thêm một chi tiết nhỏ để người đọc tự đánh giá: For what it is worth.
+K Giọng mỉa kín: "without comment". Câu cuối cũng chỉ nêu ra rồi để đó, nên cần cụm mở một chi tiết phụ.
+#TRA X
+P We like to think that a good map would be one that left nothing out. There is an old story about a country whose mapmakers made one on the scale of a mile to the mile. It was perfectly accurate, and it covered the fields, and the farmers objected. The story is a joke. ______ it makes a serious point, which is that a map is useful because of what somebody has decided that we can do without.
++ All the same,
+- Accordingly, || Có ý nghiêm túc không phải HỆ QUẢ của việc nó là chuyện đùa.
+- In particular, || Câu sau không nêu chi tiết riêng của chuyện đùa.
+- Otherwise, || Không có điều kiện nào.
+E Là chuyện đùa, TUY VẬY có ý nghiêm túc: All the same.
+K "a joke" đối với "a serious point": tìm cặp từ trái nghĩa hai bên chỗ trống.
+#TRA H
+P A tuba is not loud because of its size. A small horn can be a good deal louder, as anyone who has sat in front of one knows. The eighteen feet of pipe are there to make the note low, since the longer the column of air, the more slowly it shakes. ______ a tuba that had been straightened out would sound very much as it does now, and nobody would be able to get it through a door.
++ For that matter,
+- Instead, || Ống thẳng không thay thế cho ý nào ở trước.
+- Even so, || Không có gì tương phản: độ dài quyết định, nên thẳng hay cong như nhau.
+- Until then, || Không có mốc thời gian.
+E Chỉ độ DÀI quyết định; nhân tiện nói thêm, duỗi thẳng ra thì tiếng vẫn vậy: For that matter.
+K Câu cuối là hệ quả phụ, thêm cho vui, cùng chiều với ý trước. "Even so" đòi tương phản nên loại.
+#SYN H
+N In the 1970s, Gladys West worked at a naval base in Virginia.
+N She was a mathematician.
+N The earth is not perfectly round, and gravity is not the same everywhere on its surface.
+N West used measurements from satellites to make a very exact model of the earth's shape.
+N The Global Positioning System depends on such a model.
+Q The student wants to explain why West's model was needed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because the earth is not perfectly round, a system such as GPS depends on a very exact model of its shape, like the one that Gladys West made.
+- Gladys West, a mathematician who worked at a naval base in Virginia, used measurements from satellites to make a model of the earth's shape. || Nói bà LÀM gì, không nói vì sao cần.
+- The earth is not perfectly round, and gravity is not the same everywhere on its surface, as measurements from satellites can show. || Không nhắc tới mô hình hay ai cần nó.
+- In the 1970s, Gladys West made a model of the earth's shape that was more exact than the earth itself, which is not perfectly round. || Vô lý và không có trong ghi chú.
+E "why ... needed": trái đất không tròn đều + GPS phải dựa vào mô hình chính xác.
+K Mục đích "why needed" cần cả VẤN ĐỀ (không tròn đều) lẫn NGƯỜI DÙNG (GPS). Tên bà chỉ là phần phụ.
+#SYN X
+N A town replaced its stop signs with a traffic circle in 2015.
+N In the three years before, there were 31 accidents at the crossing, and 4 people were badly hurt.
+N In the three years after, there were 34 accidents, and nobody was badly hurt.
+N Cars enter the circle at about 25 kilometers an hour.
+N Cars had often crossed at 60 or more.
+Q The student wants to argue that the circle made the crossing safer although accidents did not become less common. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ There were 34 accidents in the three years after the circle was built and 31 in the three years before, but the later ones, which took place at lower speeds, left nobody badly hurt.
+- There were 31 accidents in the three years before the circle was built, and 4 people were badly hurt, since cars had often crossed at 60 kilometers an hour or more. || Chỉ nói giai đoạn TRƯỚC.
+- Cars enter the circle at about 25 kilometers an hour, while they had often crossed at 60 or more before the stop signs were replaced in 2015. || Nói tốc độ, không nói tai nạn hay người bị thương.
+- After the circle was built, nobody was badly hurt at the crossing in three years, although 4 people had been badly hurt there in the three years before. || Có phần an toàn hơn nhưng bỏ mất việc số tai nạn KHÔNG giảm.
+E Cần cả hai vế: tai nạn không ít đi (34 so với 31) và không ai bị thương nặng (so với trước), nhờ chạy chậm.
+K Chữ "although" trong mục đích báo rằng đáp án phải THỪA NHẬN mặt bất lợi, không chỉ khoe mặt tốt.

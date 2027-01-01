@@ -13,7 +13,7 @@
 .fv *{box-sizing:border-box}.fv header{display:flex;align-items:center;gap:8px;background:#fff;border-bottom:2px solid #121117;padding:calc(env(safe-area-inset-top) + 8px) max(12px,env(safe-area-inset-right)) 8px max(12px,env(safe-area-inset-left))}
 .fv button{font:inherit;font-weight:700;min-height:44px;padding:0 14px;border:2px solid #121117;border-radius:12px;background:#fff;color:#121117;cursor:pointer;white-space:nowrap}.fv button:disabled{opacity:.45}.fv button:focus-visible{outline:3px solid #3b5bff;outline-offset:2px}
 .fv .fv-save{background:#ffc83d}.fv-t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:center}
-.fv-b{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:10px 0 90px}.fv-p{position:relative;margin:0 auto 10px;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.25)}.fv-p canvas{display:block;width:100%;height:100%}.fv-p a{position:absolute}
+.fv-b{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:10px 0 90px}.fv-p{position:relative;margin:0 auto 10px;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.25)}.fv-p canvas{display:block;width:100%;height:100%;border:0;border-radius:0;touch-action:auto!important}.fv-p a{position:absolute}
 .fv-m{max-width:26rem;margin:18vh auto 0;padding:0 20px;text-align:center;font-weight:500}.fv-m b{display:block;font-size:20px;margin-bottom:8px}.fv-m progress{width:100%;margin-top:14px}
 .fv-f{position:absolute;white-space:nowrap;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 12px);display:flex;gap:6px;align-items:center;background:#fff;border:2px solid #121117;border-radius:16px;padding:5px}.fv-f input{width:4.2em;min-height:44px;font:inherit;text-align:center;border:2px solid #c9c9d2;border-radius:10px}.fv-f[hidden]{display:none}.fv-f button{padding:0;width:44px}`;
 
@@ -89,7 +89,7 @@
     inp.onfocus = () => inp.select(); inp.onchange = () => { const k = parseInt(inp.value, 10); if (k) go(k - 1); inp.blur(); };
     body.addEventListener('scroll', () => { if (document.activeElement !== inp) inp.value = at() + 1; }, { passive: true });
     const resize = z => { const i = at(); zoom = z; P.forEach(p => size(p.d, width(), p.r)); go(i); P.forEach((p, k) => p.near && draw(k)); less.disabled = zoom <= 1; more.disabled = zoom >= 3; };
-    less.disabled = true; less.onclick = () => resize(Math.max(1, zoom - .5)); more.onclick = () => resize(Math.min(3, zoom + .5)); addEventListener('resize', () => resize(zoom), { signal });
+    less.disabled = true; less.onclick = () => resize(Math.max(1, zoom - .5)); more.onclick = () => resize(Math.min(3, zoom + .5)); let last = body.clientWidth; addEventListener('resize', () => { if (body.clientWidth !== last) { last = body.clientWidth; resize(zoom); } }, { signal });
   }
 
   /* Capture phase: runs before the page's own link handling. */

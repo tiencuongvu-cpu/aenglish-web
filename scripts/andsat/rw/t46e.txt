@@ -1,0 +1,217 @@
+#WIC M
+P The wind chime outside the nursing home was hung there by a former sailor who could no longer see. Visitors thought it pretty. To him, it was an instrument. From the way it sounded, he could tell which side the wind was on and whether rain would follow, and he told the gardeners when to cover the tomatoes. In two summers, he was wrong only once. What the visitors enjoyed, he ______.
++ read
+- played || Gió làm chuông kêu, không phải ông chơi.
+- ignored || Ngược: ông nghe rất kỹ.
+- sold || Không có chuyện mua bán.
+E Ông "ĐỌC" tiếng chuông như một công cụ báo gió, báo mưa.
+#WIC M
+P Before it is sold, a pencil drawing by Paul Klee may be examined by three experts. They look first at the line, and then at the paper. But the one whom the dealers trust most turns the picture over. She wants to see the back: the old labels, the stamps of galleries, a number in blue chalk. A forger may copy the front in an afternoon, she says. He hardly ever troubles to ______ the past.
++ invent
+- forget || Kẻ làm giả không có quá khứ nào để quên.
+- sell || Điều hắn bỏ qua là việc làm giả mặt sau.
+- remember || Không phải quá khứ của hắn; đó là lịch sử của bức tranh mà hắn phải bịa ra.
+E Mặt sau ghi lại lịch sử bức tranh; kẻ giả mạo ít khi chịu BỊA ra lịch sử ấy.
+#WIC M
+P Our office was given a password rule that nobody could quarrel with. A password had to have twelve signs, among them a number, a capital letter, and a star, and it had to be changed every month. By the second month, nearly every screen had a yellow note stuck to it, with the password written out neatly. The rule had been made to keep strangers out. Its only effect was to save them the trouble of ______.
++ guessing
+- writing || Nhân viên là người viết, không phải kẻ lạ.
+- working || Quá chung; điều kẻ lạ khỏi phải làm là đoán mật khẩu.
+- knocking || Không bàn việc gõ cửa.
+E Mật khẩu dán ngay trên màn hình: kẻ lạ khỏi phải ĐOÁN.
+#WIC H
+P Paul Robeson could have been remembered for any one of the things that he did. He was a football star, he had a law degree, he sang in more than twenty languages, and he played Othello on Broadway longer than anyone had played it there before. In the 1950s, because of his political opinions, the government took away his passport, and concert halls closed their doors to him. He sang to an audience in London through a telephone. The officials had been able to stop the man from traveling. They had not been able to stop the ______.
++ voice
+- law || Không hợp: chính quyền dùng luật để cản ông.
+- play || Đoạn kể ông hát qua điện thoại, không phải diễn kịch.
+- passport || Chính quyền đã lấy hộ chiếu của ông.
+E Người không đi được nhưng GIỌNG HÁT vẫn tới London qua điện thoại.
+#WIC H
+P A spoiler is supposed to ruin a story. Yet in one experiment, people who had been told how a mystery ended enjoyed it slightly more than people who had not. The researchers were surprised, but perhaps they need not have been. Nobody refuses to hear a favorite joke twice, and children ask for the same book every night. Once we have stopped asking what will happen, we are free to notice how it is done. The ending, it may be, was never the prize. It was a ______.
++ distraction
+- reward || "never the prize": câu cần điều ngược lại.
+- mystery || Kết thúc đã biết rồi; điểm chính là nó làm ta bớt chú ý cách kể.
+- joke || Chuyện cười chỉ là ví dụ.
+E Biết trước kết thúc thì mới để ý cách kể: việc chờ kết thúc chỉ làm ta PHÂN TÂM.
+#TSP M
+P The following text is from William Blake's 1789 poem "Holy Thursday." 'Twas on a Holy Thursday, their innocent faces clean, / The children walking two and two, in red and blue and green, / Grey-headed beadles walk'd before, with wands as white as snow, / Till into the high dome of Paul's they like Thames' waters flow.
+Q Which choice best states the main purpose of the text?
++ To picture a great number of children on their way into a church
+- To picture a few children who are playing beside a river || Sông Thames chỉ là so sánh.
+- To complain that the children have been made to walk too far || Không có lời than phiền.
+- To explain why the children are dressed in different colors || Không giải thích; chỉ tả.
+E "walking two and two... into the high dome of Paul's they like Thames' waters flow": dòng trẻ em đi vào NHÀ THỜ.
+#TSP H
+P A weather forecast that says "thirty percent chance of rain" is understood in many ways. Some people think that it will rain for a third of the day, and others that it will rain on a third of the town. **The forecasters are partly to blame.** For years, they gave the number without saying what it was a part of. What they mean is that, of every ten days like this one, about three turn out to be wet. Once this has been explained, people not only understand the number. They also complain less when they have carried an umbrella for nothing.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It names a source of the confusion just described, which the text then shows how to clear up.
+- It names a source of the confusion just described, which the text then says cannot be removed. || Giải thích xong thì người ta hiểu.
+- It criticizes forecasters for being wrong about the number of days on which it will rain. || Lỗi là không GIẢI THÍCH con số, không phải đoán sai.
+- It criticizes people who complain when they have carried an umbrella for nothing. || Chủ ngữ là người dự báo.
+E Hiểu lầm → lỗi một phần do người dự báo (không nói rõ) → cách giải thích cho đúng.
+#CTC H
+P1 The sombrero is a charming hat and a foolish one. A brim as wide as that catches every wind and knocks against every door. It can only have been meant for show.
+P2 In the dry hills where the sombrero was first worn, there are few trees and fewer doors. A rider who set out at six would not see shade until evening. The brim kept the sun from his neck and shoulders, and a cord under the chin kept the wind from doing what one might expect. The silver thread came later, when the hat had moved to town.
+Q Based on the texts, how would the author of Text 2 most likely respond to the conclusion drawn in Text 1?
++ By arguing that the shape of the hat was well suited to the conditions in which it was first used
+- By arguing that the hat was made for show at first and was only later worn by men at work || Ngược trình tự: trang trí đến SAU.
+- By agreeing that the hat was foolish, since a cord was needed to keep it from being blown away || Dây chỉ cho thấy họ đã giải quyết vấn đề gió.
+- By agreeing that the hat was charming, since silver thread had been used on it from the beginning || "The silver thread came later."
+E Nơi ít cây, ít cửa, nắng cả ngày: vành rộng HỢP với hoàn cảnh.
+#CID M
+P The following text is from Anthony Trollope's 1857 novel "Barchester Towers." These are its opening lines. In the latter days of July in the year 185–, a most important question was for ten days hourly asked in the cathedral city of Barchester, and answered every hour in various ways—Who was to be the new Bishop?
+Q According to the text, what was happening in Barchester during those ten days?
++ People kept discussing who would be given an important position.
+- People kept asking the new bishop when he would arrive in the city. || Chưa biết ai là giám mục mới.
+- People had agreed on the man whom they wanted to be the new bishop. || "answered every hour in various ways".
+- People were waiting for the bells of the cathedral to ring every hour. || "hourly" nói về câu hỏi, không phải chuông.
+E "a most important question was... hourly asked... Who was to be the new Bishop?": ai cũng BÀN xem ai sẽ nhận chức.
+#CID H
+P The flip book is the simplest of moving pictures. Drawings that differ slightly from one another are bound at one edge, and the thumb lets them fall. Film students are often asked to make one before they are allowed near a camera. They expect it to be easy. What they find is that a ball that moves the same distance on every page does not look like a ball at all. It looks like a picture of a ball being pushed along a wire. To make it seem to bounce, they must crowd the drawings together where it slows and spread them out where it falls. By the time the book is finished, they have learned most of what there is to know about timing.
+Q Based on the text, what mistake do students make when they begin their flip books?
++ They draw an object that is moving as though its speed were always the same.
+- They draw an object that is moving so quickly that the eye cannot follow it. || Không nói mắt không theo kịp.
+- They bind the pages together in such a way that the thumb cannot let them fall. || Không có lỗi đóng sách.
+- They spread the drawings out where the object slows and crowd them together where it falls. || Lỗi của họ là khoảng cách ĐỀU, không phải đảo ngược.
+E "moves the same distance on every page": khoảng cách bằng nhau = tốc độ KHÔNG đổi → trông giả.
+#COT H
+P On long drives, some people chew gum, believing that it keeps them alert. Psychologist Henrike Vogel claims that it does so for only a short time, and that the effect comes from the movement of the jaw and not from the taste or the sugar.
+Q Which finding, if true, would most directly support Vogel's claim?
++ Drivers who chewed a piece of soft plastic with no taste were more alert for the first quarter of an hour, but not afterward, than drivers who chewed nothing.
+- Drivers who chewed sweet gum were more alert for the first quarter of an hour, but not afterward, than drivers who chewed nothing. || Có cả vị, đường lẫn cử động hàm: không tách được.
+- Drivers who held a piece of sweet gum in their mouths without chewing it were more alert for the first quarter of an hour than drivers who chewed nothing. || Không nhai mà vẫn tỉnh: ngược với nhận định.
+- Drivers who chewed a piece of soft plastic with no taste were more alert for the whole of a long drive than drivers who chewed nothing. || Tác dụng kéo dài: trái với "only a short time".
+E Nhựa không vị (chỉ còn cử động hàm) + chỉ 15 phút đầu: đủ CẢ HAI ý của nhận định.
+#COT M
+P "The Lotos-Eaters" is an 1832 poem by Alfred, Lord Tennyson about sailors who reach a strange and peaceful land. A student claims that the sailors would rather rest on the shore than go on with their hard life at sea.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Surely, surely, slumber is more sweet than toil, the shore / Than labour in the deep mid-ocean, wind and wave and oar"
+- "'Courage!' he said, and pointed toward the land" || Lời động viên khi còn trên biển.
+- "In the afternoon they came unto a land / In which it seemed always afternoon." || Tả vùng đất.
+- "The charmed sunset linger'd low adown / In the red West" || Tả hoàng hôn.
+E "slumber is more sweet than toil, the shore / Than labour": ngủ và bờ biển HƠN lao động ngoài khơi.
+#COQ H
+T Autographs Signed by One Player After Games
+G line
+R Month|Children|Adults
+R April|40|10
+R May|42|30
+R June|39|65
+R July|20|98
+P A baseball player who loved to sign autographs for children noticed that fewer of them were getting one. He had not changed his habits. He stayed for half an hour after each game and signed for whoever stood in front. A friend suspected that adults who meant to sell the autographs had begun to push the children aside. The figures agree with this: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ as the number of adults who got autographs rose from 10 in April to 98 in July, the number of children fell from 40 to 20.
+- as the number of adults who got autographs rose from 10 in April to 30 in May, the number of children rose from 40 to 42. || Trong hai tháng này trẻ em chưa bị lấn.
+- more children than adults got autographs in April and May, when 82 children and 40 adults did. || Không cho thấy trẻ em BỊ GIẢM.
+- as the number of children who got autographs rose from 20 in April to 40 in July, the number of adults fell from 98 to 10. || Đảo ngược chiều thay đổi.
+E Người lớn 10 → 98, trẻ em 40 → 20: người lớn TĂNG thì trẻ em GIẢM.
+#INF H
+P Two villages shared a well, and each of them accused the other of taking too much water. A lock was put on it, with two keys. The quarrel grew worse. Then a traveling teacher proposed something else. Every household was to write the number of buckets that it drew on a board beside the well, where everyone could see it. There was no limit and no punishment. Within a month, both villages were drawing a third less, and when the board was blown down in a storm, they put it up again themselves. The villagers, it seems, had not been greedy so much as ______
+Q Which choice most logically completes the text?
++ afraid that the others were being greedy.
+- unable to draw as much water as they needed. || Họ giảm được một phần ba mà không thiếu.
+- unwilling to obey any rule but that of the lock. || Ổ khóa làm cãi nhau thêm; họ tự nguyện giữ cái bảng.
+- careful to hide what they drew from their own children. || Không có chi tiết này.
+E Khi thấy số của nhau thì lấy ít đi: trước đó họ lấy nhiều vì NGHI người kia tham.
+#INF H
+P Many people talk in their sleep, and their families often listen for secrets. Researchers recorded several hundred sleepers for a night or more and wrote down whatever could be understood. About half of what was said was only a mumble. Of the words that were clear, the most common by far was "no." There were questions, and there were pauses after them, just as long as a polite speaker leaves for an answer. Even the grammar was good. The sleepers revealed very little about their lives. But they showed that, when the rest of the mind has gone off duty, a person still knows ______
+Q Which choice most logically completes the text?
++ how a conversation is carried on.
+- what secrets ought to be kept. || Họ không tiết lộ gì, nhưng bằng chứng nêu ra là câu hỏi, khoảng dừng, ngữ pháp.
+- who is listening in the same room. || Không có bằng chứng họ biết có người nghe.
+- when it is time to wake up. || Không liên quan.
+E Câu hỏi + khoảng ngừng chờ trả lời + ngữ pháp đúng = vẫn biết cách TRÒ CHUYỆN.
+#BOU M
+P Lollipops are sold at the bank, and nobody can say why. They stand in a glass jar beside the pens. The manager, who has worked there since she was ______ that they were already in the jar on her first day.
++ nineteen, says
+- nineteen says || Thiếu dấu phẩy đóng mệnh đề "who has worked...".
+- nineteen; says || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
+- nineteen, she says || Thừa chủ ngữ "she".
+E "who has worked there since she was nineteen" nằm giữa hai dấu phẩy; "The manager... says".
+#BOU M
+P The artist who paints hands with henna before a wedding works without a pencil and without a plan. She asks the bride one ______ what did your grandmother's hands look like?
++ question:
+- question || Cần dấu giới thiệu câu hỏi phía sau.
+- question; || Dấu chấm phẩy không dùng để giới thiệu điều vừa báo trước.
+- question, and || "and" biến câu hỏi thành một mệnh đề khác, mất ý giới thiệu.
+E "one question" được nêu ra ngay sau → dấu hai chấm.
+#BOU H
+P George Gershwin wrote most of "Rhapsody in Blue" in a few weeks. He had forgotten that he had promised it until his brother read in a newspaper that the piece was nearly ______ the newspaper, he used to say, was better informed than he was.
++ finished;
+- finished, || Dấu phẩy không nối được hai câu độc lập.
+- finished || Hai câu dính liền.
+- finished, while, || Dấu phẩy thừa sau "while".
+E Hai câu độc lập; câu sau là lời bình → dấu chấm phẩy.
+#BOU H
+P A blimp has no skeleton. It keeps its shape as a balloon does, by the pressure of the gas ______ for this reason it can be folded up and stored in a truck when the season is over.
++ inside it, and
+- inside it and, || Dấu phẩy phải đứng TRƯỚC "and".
+- inside it, || Dấu phẩy một mình không nối được hai câu.
+- inside it || Hai câu dính liền.
+E Hai mệnh đề độc lập nối bằng dấu phẩy + "and".
+#FSS M
+P Fred Astaire practiced a dance until he no longer had to think about it. Each of his partners, whether she had danced for years or had just begun, ______ expected to do the same.
++ was
+- were || Chủ ngữ "Each" số ít.
+- being || Không phải động từ chia thì.
+- are || Chủ ngữ số ít; và đoạn ở quá khứ.
+E Chủ ngữ "Each of his partners" → số ít, quá khứ: "was expected".
+#FSS H
+P The first top hats were made of beaver fur, and for a hundred years the animal paid for the fashion. By the time silk took the place of fur in the 1840s, beavers ______ from much of Europe.
++ had vanished
+- have vanished || Mốc "By the time silk took" ở quá khứ: không dùng hiện tại hoàn thành.
+- vanish || Cần việc xảy ra trước một mốc quá khứ.
+- will have vanished || Mốc ở quá khứ, không phải tương lai.
+E "By the time silk took..." → việc xong trước đó: quá khứ hoàn thành.
+#FSS H
+P The engraver who carves tombstones has only one rule, which is that she never works from the telephone. Names, she says, must be written down by the family, read back to them, and ______ once more on the stone in chalk before she picks up the chisel.
++ checked
+- checking || Phá thế song song với "written down... read back".
+- they are checked || Mệnh đề không song song với các phân từ.
+- to check || Nguyên mẫu không song song.
+E Chuỗi sau "must be": "written down..., read back..., and checked".
+#TRA M
+P Apostrophes are disappearing from the street signs of some towns, where the officials say that the computers of ambulance drivers are confused by them. Teachers have protested, and in one town somebody goes out at night and paints them back in. ______ the officials clean them off again in the morning. Nobody has yet been caught.
++ Each time,
+- In conclusion, || Câu sau không kết luận.
+- For example, || Việc lau đi không phải ví dụ của việc vẽ lại.
+- By contrast, || Cần ý lặp lại: cứ vẽ là lau; "contrast" so hai sự vật khác nhau, không kể chuỗi việc.
+E Đêm vẽ, sáng lau: MỖI LẦN như vậy.
+#TRA H
+P Wole Soyinka spent almost two years in prison, most of the time alone, and he was given neither paper nor books. He made ink out of coffee, and he wrote on cigarette packages and between the lines of the few pages that were smuggled in to him. ______ when he came out, he had the better part of a book.
++ Thus,
+- However, || Câu sau là kết quả của việc viết lén, không trái lại.
+- Similarly, || Không có việc thứ hai tương tự.
+- Otherwise, || Không có nghĩa "nếu không".
+E Viết từng mẩu trong tù → NHỜ VẬY khi ra tù đã có gần trọn cuốn sách.
+#TRA M
+P The book was published with a blurb on its cover that called it "the funniest novel of the year." It is an account of a shipwreck in which everybody drowns. The author telephoned the publisher in despair. ______ the line had been written for another book, and the two covers had been switched at the printer's.
++ It turned out that
+- It was intended that || Việc tráo bìa là nhầm lẫn, không phải cố ý.
+- It was doubtful that || Chuyện được xác nhận, không đáng ngờ.
+- It followed that || Việc tráo bìa là nguyên nhân, không phải hệ quả của cuộc gọi.
+E Gọi hỏi rồi mới vỡ lẽ: HÓA RA hai bìa bị tráo.
+#SYN M
+N James Baldwin was born in New York in 1924.
+N In 1948, he moved to Paris with forty dollars.
+N He said that he had left in order to escape racism and to be able to write.
+N He finished his first novel, "Go Tell It on the Mountain," in a village in Switzerland.
+N The novel is set in New York.
+Q The student wants to emphasize that Baldwin wrote about a place from far away. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Baldwin finished "Go Tell It on the Mountain," which is set in New York, in a village in Switzerland.
+- Baldwin, who was born in New York in 1924, moved to Paris in 1948 with only forty dollars. || Không nhắc ông VIẾT về đâu.
+- Baldwin said that he had left New York in order to escape racism and to be able to write. || Lý do ra đi.
+- Baldwin finished his first novel, "Go Tell It on the Mountain," after he had moved to Europe in 1948. || Không nói truyện đặt ở New York.
+E Truyện đặt ở NEW YORK nhưng viết xong ở THỤY SĨ: viết từ xa.
+#SYN H
+N Johannes Gutenberg printed his Bible in Germany around 1455.
+N Before that, a scribe might need more than a year to copy one Bible by hand.
+N Gutenberg's workshop made about 180 copies in about three years.
+N He left spaces in which large colored letters could be painted by hand.
+N Each buyer paid an artist to fill in these letters.
+Q The student wants to make the point that Gutenberg's Bible was not entirely the product of a machine. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Gutenberg's Bible was printed, but the large colored letters had to be painted by hand in spaces that had been left for them.
+- Gutenberg's workshop printed about 180 copies of the Bible in about three years, although a scribe might need more than a year for one. || Nêu sức mạnh của máy in.
+- Before Gutenberg printed his Bible around 1455, a scribe might need more than a year to copy one Bible by hand. || Nói về thời TRƯỚC Gutenberg.
+- Gutenberg's Bible, which was printed in Germany around 1455, was sold to buyers who wished to own a copy. || Không nhắc phần làm bằng tay.
+E "not entirely... machine": in bằng máy NHƯNG chữ màu vẽ TAY.

@@ -1,0 +1,229 @@
+#WIC X
+P The piano tuner has worked in the same concert hall for thirty years, and in that time he has received one letter of complaint and none of praise. He keeps the complaint in a frame. Audiences do not go home saying that the piano was in tune, any more than they go home saying that the roof stayed up. He does not resent this. In his profession, he says, one aspires to be taken for ______.
++ granted
+- good || "taken for good" nghĩa là bị lấy đi hẳn; không hợp.
+- an artist || Ông không đòi được công nhận; ý ngược lại.
+- a fool || Không có ý coi thường nào.
+E "taken for granted": được coi là ĐƯƠNG NHIÊN. Đàn đúng giọng như mái nhà không sập: không ai nhắc tới.
+K Thành ngữ thường mang nghĩa xấu, ở đây lại là điều ông mong muốn: đó là chỗ dí dỏm.
+#WIC H
+P Flea market dealers have a name for the customer who picks up a lamp, turns it over, and says loudly that it is ugly. They call him a buyer. Someone who did not want the lamp would put it down and walk on. To stand there finding fault with it is a sort of confession, and the dealer, who has heard it a thousand times, names a slightly higher price. The insult has told him just how much the lamp is ______.
++ wanted
+- damaged || Lời chê không cho biết hỏng hóc, mà cho biết khách thích.
+- used || Lời chê không cho biết đèn được dùng nhiều hay ít.
+- hated || Người ghét sẽ bỏ đi.
+E Chê to tiếng = đang MUỐN mua; người bán nghe là biết.
+#WIC X
+P Of the two speeches that were given at the opening of the bridge, the engineer's was the shorter. He said that it would carry sixty tons. The minister spoke for forty minutes of hope, of friendship, and of hands that reach across a river. I do not say that he was insincere. But a bridge which carries fifty-nine tons will fall down under sixty, and everyone will know whose speech was wrong. Nobody will ever be able to say as much of the minister's. He had promised nothing that could be ______.
++ broken
+- believed || Người nghe có thể tin; vấn đề là không kiểm tra được lời ấy có sai không.
+- forgotten || Không bàn chuyện nhớ hay quên.
+- built || Ông nói về cây cầu đã xây rồi.
+E Lời hứa mơ hồ thì không thể "GÃY": "broken" vừa nói lời hứa, vừa gợi cây cầu.
+K So hai bài: một bài có thể sai, một bài không bao giờ sai được. Từ cần tìm là điều lời hứa của bộ trưởng KHÔNG thể bị.
+#WIC H
+P The mime had been performing in the square for a year before anyone discovered that he could not speak the language. He had arrived from the other side of the world with a hat and a pot of white paint. Shopkeepers nodded to him, children followed him about, and a policeman confided in him every evening for a month. Since a mime is not supposed to answer, no one had thought to ask why he never did. What would have been a handicap in any other trade was in his a ______.
++ qualification
+- conversation || Anh không trò chuyện với ai.
+- disappointment || Ngược: mọi người quý anh.
+- crime || Không có gì sai trái.
+E Nghề kịch câm đòi hỏi im lặng: điều bất lợi ở nghề khác lại là PHẨM CHẤT CẦN CÓ ở nghề này.
+#WIC X
+P It has been said against the umpire that he is never in doubt. He watches a ball that is in the air for less than half a second, and before it has come to rest his arm is up. Films of the games show that he is mistaken about one time in twelve, and when he is shown them he agrees at once. Then why, he was asked, does he not hesitate? He replied that he had been engaged to end arguments and not to begin them. What the players need from him is a decision, and his certainty, which they take for a claim to be right, is only a part of the ______.
++ service
+- mistake || Sự dứt khoát không phải lỗi; đó là điều cầu thủ cần.
+- argument || Ông được thuê để CHẤM DỨT tranh cãi.
+- game film || Phim chỉ cho thấy ông sai bao nhiêu lần.
+E "What the players need from him is a decision": vẻ chắc chắn là một phần của DỊCH VỤ ông cung cấp.
+K "which they take for a claim to be right, is only...": họ hiểu sai; vẻ chắc chắn không phải tự nhận mình đúng mà là một phần công việc.
+#TSP H
+P The following text is from Walt Whitman's 1865 poem "When Lilacs Last in the Dooryard Bloom'd." When lilacs last in the dooryard bloom'd, / And the great star early droop'd in the western sky in the night, / I mourn'd, and yet shall mourn with ever-returning spring. // Ever-returning spring, trinity sure to me you bring, / Lilac blooming perennial and drooping star in the west, / And thought of him I love.
+Q Which choice best states the main purpose of the text?
++ To show that the return of spring will always renew the speaker's grief for someone
+- To show that the return of spring has at last put an end to the speaker's grief for someone || "yet shall mourn with ever-returning spring".
+- To show that the speaker remembers someone only when the spring is over || Nhớ KHI xuân về.
+- To show that the speaker finds spring less lovely than it was in the past || Không so sánh vẻ đẹp các mùa xuân.
+E "ever-returning spring... you bring... thought of him I love": xuân nào về cũng GỢI LẠI nỗi thương tiếc.
+#TSP X
+P Every human eye has a place at the back, where the nerve leaves it, that cannot see at all. The gap is not small. At arm's length, it is large enough to swallow an orange. It was found only in the 1660s, by Edme Mariotte, a French priest who was fond of optics and who afterward amused the court by making people's heads disappear. **Nobody had ever complained of it.** This is stranger than the gap itself. A person who has a hole in the field of vision ought to see a hole, and what each of us sees is wallpaper, sky, or whatever else happens to lie around the edges. The brain, it seems, would rather guess than confess.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It notes a fact that turns attention from the existence of the gap to the question of why people are unaware of it.
+- It notes a fact that turns attention from the existence of the gap to the question of whether all people have it. || "Every human eye": không nghi ngờ ai cũng có.
+- It gives a reason for doubting that the gap is as large as has just been stated. || Kích thước không bị nghi ngờ.
+- It gives a reason for the pleasure that the court took in Mariotte's demonstrations. || Triều đình chỉ là chi tiết bên lề.
+E "This is stranger than the gap itself": đoạn chuyển từ điểm mù sang chuyện vì sao KHÔNG AI NHẬN RA.
+K Câu ngay sau câu in đậm thường cho biết vai trò của nó: "This is stranger..." = "việc không ai phàn nàn" mới là điều cần giải thích.
+#CTC X
+P1 In tests of memory, people who are hypnotized recall far more details of a film that they have seen than people who are not. The police should make use of hypnosis whenever a witness has forgotten something.
+P2 Under hypnosis, a witness does say more. Some of it is true. When every statement is checked against the film, however, the number of errors turns out to have risen faster than the number of correct details, and the witness is as sure of the one as of the other. What has been loosened is not the memory but the tongue.
+Q Based on the texts, how would the author of Text 2 most likely respond to the recommendation in Text 1?
++ By objecting that hypnosis makes witnesses readier to speak without making what they say more reliable
+- By objecting that hypnosis makes witnesses less ready to speak and less certain of what they say || Ngược: họ nói nhiều hơn và chắc chắn như nhau.
+- By accepting that hypnosis helps witnesses but insisting that what they say be compared with a film || Trong vụ án thật không có phim để đối chiếu; và tác giả không tán thành.
+- By accepting that hypnosis helps witnesses but insisting that it be used only for those who have forgotten something || Đó gần như là đề xuất của Text 1.
+E "What has been loosened is not the memory but the tongue": nói NHIỀU hơn, không ĐÚNG hơn.
+K Text 1 đếm số chi tiết; Text 2 đếm cả số LỖI. Cùng một kết quả, nhìn thêm một cột số.
+#CID X
+P The following text is from John Milton's 1644 work "Areopagitica," in which Milton argues against a law that allowed books to be forbidden before they were printed. As good almost kill a man as kill a good book: who kills a man kills a reasonable creature, God's image; but he who destroys a good book, kills reason itself.
+Q According to the text, why may the destruction of a good book be considered a graver act than the killing of a man?
++ It is an attack not on a single being that has reason but on reason as such.
+- It is an attack not on a single reader but on the man who wrote the book. || Không nhắc tới tác giả cuốn sách.
+- It deprives God of an image that was made with more care than a man is. || "God's image" là nói về con người, không phải sách.
+- It is committed more often, since books are easier to destroy than men are. || Không nói về mức độ thường xuyên.
+E "a reasonable creature" (MỘT sinh vật có lý trí) ↔ "reason itself" (chính LÝ TRÍ).
+K "reasonable" ở thế kỷ 17 nghĩa là "có lý trí". Hai vế ngăn bằng "but": so "creature" với "itself".
+#CID H
+P The busker who plays the saw outside the bank was asked to take part in a study. For a week, he put nothing in his hat before he began. For another week, he put in a few coins, and for a third, a few bills. He earned least with the empty hat, as he had told the researchers that he would. He earned most with the coins. This puzzled them. He did not find it puzzling. With an empty hat, he explained, one looks like a man whom nobody likes. With bills in it, one looks like a man who has already been looked after.
+Q According to the busker, why did people give less when there were bills in his hat than when there were coins?
++ They supposed that he had less need of their help.
+- They supposed that nobody had enjoyed his playing. || Đó là lý do của chiếc mũ RỖNG.
+- They supposed that he had put the bills there himself. || Ông không nói vậy.
+- They supposed that a few coins would be an insult to him. || Nghe hợp lý nhưng không phải lời giải thích của ông.
+E "a man who has already been looked after": đã có người lo rồi → không CẦN thêm.
+#COT X
+P A person who watches a rubber hand being stroked with a brush, while his own hand, out of sight, is stroked in the same way, soon feels that the rubber hand is his. Many researchers hold that this happens because the rubber hand looks like a real one. Neurologist Joana Vilela claims that what produces the feeling is that the two strokes are seen and felt at the same moment.
+Q Which finding, if true, would most directly support Vilela's claim over the other view?
++ The feeling arose when a bare tabletop was stroked at the same moment as the hidden hand, but not when a rubber hand was stroked a second before or after it.
+- The feeling arose when a rubber hand was stroked at the same moment as the hidden hand, but not when a bare tabletop was stroked at the same moment. || Cùng lúc mà mặt bàn không được: ủng hộ HÌNH DÁNG bàn tay.
+- The feeling arose when a rubber hand was stroked at the same moment as the hidden hand, and grew stronger the more the rubber hand looked like a real one. || Ủng hộ quan điểm về hình dáng.
+- The feeling arose when a rubber hand was stroked a second after the hidden hand, but not when a bare tabletop was stroked at the same moment. || Ngược hẳn: không cần cùng lúc, cần hình dáng.
+E Mặt bàn (không giống tay) + CÙNG LÚC → có; tay cao su (giống tay) + LỆCH giờ → không. Đúng nguyên nhân Vilela nêu.
+K Lập bảng 2 yếu tố: giống tay hay không, cùng lúc hay không. Kết quả phải đi theo cột "cùng lúc".
+#COT H
+P "Sonnet 12" is a 1609 poem by William Shakespeare. A student claims that signs of the passing of time lead the speaker to worry about what will become of another person's loveliness.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Then of thy beauty do I question make, / That thou among the wastes of time must go"
+- "When I do count the clock that tells the time, / And see the brave day sunk in hideous night" || Chỉ có dấu hiệu thời gian, chưa nói tới người kia.
+- "When lofty trees I see barren of leaves" || Một dấu hiệu thời gian khác.
+- "And nothing 'gainst Time's scythe can make defence / Save breed, to brave him when he takes thee hence." || Nêu cách chống lại thời gian, không nói nỗi lo về vẻ đẹp.
+E "of thy beauty do I question make": băn khoăn về VẺ ĐẸP của người kia trước thời gian.
+#COQ X
+T Ice Cream Trucks in One City
+R Zone|Trucks with music|Trucks without music|Sales per truck with music|Sales per truck without music
+R Near parks|40|10|$300|$290
+R Near offices|10|40|$105|$100
+P A company that sells music boxes for ice cream trucks tells customers that trucks with music earn $261 a day on average and trucks without it only $138. Truck owner Lidia Ferrante is not impressed. The trucks that play music, she has noticed, are mostly the ones that stand near parks, where anyone can sell ice cream. She believes that the music itself adds almost nothing, and the data in the table support her: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ near parks, trucks with music earned only $10 more than those without it, and near offices, only $5 more.
+- near parks, 40 trucks played music and 10 did not, while near offices, 10 trucks played music and 40 did not. || Nêu nơi đỗ xe, nhưng chưa cho thấy âm nhạc thêm được BAO NHIÊU.
+- trucks with music earned $300 near parks but only $105 near offices, so that they earned far more in one place than in the other. || So hai nơi, không so có nhạc với không nhạc.
+- trucks with music earned more than those without it in both zones, whether they stood near parks or near offices. || Đúng, nhưng nghe như ủng hộ công ty; không nói mức hơn rất nhỏ.
+E Cùng chỗ đỗ: hơn 10 đô và 5 đô: gần như KHÔNG đáng kể. Chênh lệch lớn là do nơi đỗ xe.
+K Giữ nơi đỗ cố định rồi mới so có nhạc và không nhạc. 261 và 138 là trung bình gộp, trộn cả hai yếu tố.
+#INF X
+P Tradition has it that the town's topiary, a row of yew trees cut in the shapes of chess pieces, was planted in 1690 for a duke who loved the game. A botanist has now counted the rings of a fallen bishop and found that it was indeed three hundred and thirty years old. The guides are delighted. But a drawing of the garden made in 1750 shows the yews as plain cones, and the earliest picture in which they can be recognized as chess pieces dates from 1860. The rings tell us when a tree began to grow. They do not tell us ______
+Q Which choice most logically completes the text?
++ when it was given the shape that made it famous.
+- whether it was planted in the duke's garden. || Bằng chứng nghi ngờ là về HÌNH DÁNG, không phải nơi trồng.
+- how many trees there were in the row at first. || Không bàn số lượng.
+- why the duke was so fond of the game. || Chuyện công tước mê cờ không được các bức vẽ kiểm tra.
+E Tuổi cây đúng, nhưng năm 1750 cây còn là hình nón → hình quân cờ có SAU, tuổi cây không cho biết.
+K Chia truyền thuyết thành hai phần: cây trồng năm 1690 (đúng) và hình quân cờ năm 1690 (bị bác).
+#INF H
+P A village on the coast holds a contest every August for the best sandcastle. For years, the entries grew taller, since the judges, as everyone could see, gave the prize to the tallest. Then the village announced that height would no longer be counted. The judges would look only at detail. The next summer, the castles were knee-high and covered with tiny windows, and a visitor remarked that the children of the village had plainly lost their love of towers. Anyone who had read the rules would have drawn a different conclusion, namely that the castles had always shown less about what children love than about ______
+Q Which choice most logically completes the text?
++ what judges reward.
+- how sand behaves. || Cát không thay đổi giữa hai mùa hè.
+- what visitors expect. || Khách chỉ nhận xét, không ảnh hưởng.
+- how children learn. || Quá chung; bằng chứng là luật chấm thay đổi.
+E Luật đổi → lâu đài đổi theo: chúng phản ánh điều BAN GIÁM KHẢO thưởng, không phải sở thích.
+#BOU X
+P The poet Pablo Neruda kept in his house on the coast of Chile a great many things that he had no use ______ ships in bottles, a wooden horse, and the carved women from the fronts of old ships, one of whom was said to weep in winter.
++ for:
+- for; || Sau dấu chấm phẩy phải là mệnh đề độc lập; ở đây chỉ có danh từ.
+- for || Cần dấu để giới thiệu danh sách.
+- for. || Phần sau không có động từ chính: mảnh câu.
+E Mệnh đề đầu đã trọn vẹn ("things that he had no use for"); danh sách theo sau → dấu hai chấm.
+K Câu kết thúc bằng giới từ "for" vẫn là câu đủ: "things that he had no use for".
+#BOU H
+P Gabriela Mistral was a village schoolteacher before she was a famous ______ she was in fact the first Latin American writer to win the Nobel Prize, she went on signing letters to children as "your teacher."
++ poet. Although
+- poet, although || Nối thành một câu thì "Although" mất mệnh đề chính đúng: hai câu dính bằng dấu phẩy.
+- poet although || Không có dấu: hai câu dính liền.
+- poet; although, || Không có dấu phẩy sau "although".
+E "Although she was in fact..., she went on signing...": mệnh đề phụ thuộc về câu SAU nên phải chấm câu trước nó.
+#BOU X
+P The sign over the door of the repair shop reads "We fix everything but broken hearts," and a smaller one underneath, added after a long discussion with a ______ "Ask about hearts."
++ customer, reads
+- customer reads || Thiếu dấu phẩy đóng cụm "added after...".
+- customer; reads || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
+- customer, it reads || Thừa chủ ngữ "it".
+E "added after a long discussion with a customer" chen giữa hai dấu phẩy; chủ ngữ "a smaller one underneath", động từ "reads".
+K Tìm dấu phẩy mở (sau "underneath") → phải có dấu phẩy đóng trước động từ.
+#BOU H
+P The snowman that the children built in December had outlived two hats and a scarf. When only its feet were ______ held a small funeral, at which the dog, who had eaten the nose, was not welcome.
++ left, they
+- left; they || Mệnh đề "When..." phụ thuộc không đứng trước dấu chấm phẩy.
+- left. They || "When only its feet were left" một mình là mảnh câu.
+- left they, || Dấu phẩy đặt sai: phải đứng sau mệnh đề mở đầu.
+E Mệnh đề phụ mở đầu "When..." + dấu phẩy + mệnh đề chính.
+#FSS X
+P The committee recommended that the garage sale, which had grown so large that it blocked two streets, ______ to the football field, and that no one be allowed to sell another person's bicycle.
++ be moved
+- is moved || Sau "recommended that" dùng thể giả định, như "be allowed" ở vế sau.
+- was moved || Không dùng quá khứ; cần song song với "be allowed".
+- moving || Không phải động từ của mệnh đề "that".
+E "recommended that + S + động từ nguyên mẫu": "be moved", song song với "be allowed".
+K Vế sau "that no one BE allowed" là manh mối cho dạng động từ ở vế đầu.
+#FSS H
+P N. Scott Momaday grew up on the stories of the Kiowa people, which his father told him. It was not until he was a grown man ______ that they could be lost if no one wrote them down.
++ that he understood
+- he understood || Cấu trúc "It was not until... that..." cần "that".
+- when did he understand || Không dùng đảo ngữ kiểu câu hỏi ở đây.
+- and understood || "and" không hoàn thành cấu trúc "It was not until... that...".
+E Câu chẻ: "It was not until [thời điểm] THAT [chủ ngữ + động từ]".
+#FSS H
+P The poems of Rumi were composed in Persian, but he lived among people who spoke several languages. Reading the poems aloud in the original, ______
++ one hears how closely their rhythm follows that of a turning dance.
+- their rhythm is heard to follow closely that of a turning dance. || "their rhythm" không đọc thơ.
+- it is clear how closely their rhythm follows that of a turning dance. || "it" giả không phải người đọc.
+- the closeness of their rhythm to that of a turning dance is heard. || "the closeness" không đọc thơ.
+E Ai đọc? "one": phải đứng ngay sau dấu phẩy.
+#TRA X
+P Gossip columnists of the 1930s were feared by film stars, and it is generally supposed that they lived by finding things out. Their files tell another story. The greater part of what they printed had been sent to them by the studios, and the greater part of what they found out was never printed at all. A telephone call was made, and a favor was promised. ______ the column was a place where secrets were not so much revealed as stored.
++ Seen from the inside,
+- Against all evidence, || Câu sau DỰA trên bằng chứng từ hồ sơ.
+- From that day on, || Không có ngày nào được nêu.
+- To the readers' delight, || Người đọc không biết điều này.
+E "Their files tell another story": nhìn TỪ BÊN TRONG (hồ sơ) thì mục báo là nơi cất giữ bí mật.
+K Đoạn đối chiếu hai góc nhìn: "it is generally supposed" (bên ngoài) và "Their files" (bên trong).
+#TRA H
+P An expedition that sets out for the top of a mountain carries a turnaround time, which is the hour at which everyone must start down, whether or not the top has been reached. It is fixed in the tent, the night before, by people who are warm and have eaten. ______ nobody has to make the decision on the slope, where the top looks near and the mind is short of air.
++ That way,
+- Even then, || Câu sau không nói tình huống xấu nhất nào.
+- By comparison, || Không so sánh hai thứ.
+- In other respects, || Không chuyển sang phương diện khác.
+E Định giờ từ trước → NHỜ VẬY khỏi phải quyết định khi đầu óc thiếu khí.
+#TRA X
+P Bubble wrap was meant to go on walls. In 1957, two inventors in New Jersey sealed two shower curtains together with air between them and offered the result as a modern wallpaper. Nobody bought it. They offered it as a cover for greenhouses, and nobody bought that either. Then a maker of computers needed something in which to ship them. The stuff itself had not been altered in the least. ______ no one, the inventors included, had noticed until then what it was good for.
++ It was simply that
+- It was for this reason that || Không có lý do nào vừa nêu dẫn tới việc không ai nhận ra.
+- It was in the hope that || Không ai mong người ta không nhận ra công dụng.
+- It was no longer true that || Nghĩa ngược: câu nói trước đó QUẢ THẬT chưa ai nhận ra.
+E Sản phẩm vẫn vậy; CHỈ LÀ trước đó chưa ai thấy nó dùng để làm gì.
+K Câu trước phủ định một cách giải thích (sản phẩm đã được cải tiến) → câu sau nêu cách giải thích đúng, đơn giản hơn.
+#SYN X
+N Airlines have noticed that passengers often order tomato juice.
+N Many of these passengers say that they never drink it on the ground.
+N The cabin of an airplane is about as loud as a busy street.
+N In one study, people who heard loud noise found sweet drinks less sweet.
+N In the same study, loud noise made the savory taste found in tomatoes seem stronger.
+Q The student wants to offer a possible explanation for the popularity of tomato juice on airplanes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Loud noise, such as that in an airplane cabin, can make the savory taste found in tomatoes seem stronger, while it makes sweet drinks seem less sweet.
+- Airlines have noticed that passengers often order tomato juice, even though many of them say that they never drink it when they are on the ground. || Nêu hiện tượng, không GIẢI THÍCH.
+- The cabin of an airplane is about as loud as a busy street, and passengers on airplanes often order tomato juice. || Hai sự việc đặt cạnh nhau, không nói tiếng ồn ảnh hưởng vị thế nào.
+- In one study, people who heard loud noise found sweet drinks less sweet, although many of them said that they never drank tomato juice. || Ghép sai: người nói câu đó là hành khách, không phải người trong nghiên cứu.
+E Tiếng ồn trong khoang → vị đậm đà của cà chua MẠNH hơn, vị ngọt yếu đi → nước cà chua ngon hơn.
+K "possible explanation" cần một cơ chế: điều kiện trên máy bay → thay đổi vị → lựa chọn.
+#SYN H
+N A crown of thorns is a starfish that eats coral.
+N Large numbers of them have destroyed parts of the Great Barrier Reef.
+N The giant triton is a sea snail that hunts the crown of thorns.
+N Collectors once took thousands of giant tritons from the reef for their shells.
+N Crowns of thorns move away when they smell a giant triton in the water.
+Q The student wants to suggest how shell collecting may have harmed coral. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ By taking thousands of giant tritons, collectors removed an animal that hunts the crown of thorns, a starfish that eats coral.
+- Large numbers of crowns of thorns, which move away when they smell a giant triton, have destroyed parts of the Great Barrier Reef. || Không nhắc người thu nhặt vỏ ốc.
+- Collectors once took thousands of giant tritons, a kind of sea snail, from the Great Barrier Reef for the sake of their shells. || Chưa nối với san hô bị hại.
+- The crown of thorns, a starfish that eats coral, is hunted by the giant triton, a sea snail that lives on the reef. || Nêu chuỗi thức ăn, không nhắc việc thu nhặt vỏ.
+E Chuỗi: nhặt ốc → mất kẻ săn sao biển → sao biển nhiều → san hô bị ăn.

@@ -1,0 +1,217 @@
+#WIC M
+P A doughnut weighs very little for its size, and the hole in the middle is the reason that it can be fried at all. Without the hole, the outside would burn before the heat had reached the center, and the baker would be left with a ball of raw dough in a hard brown shell. Customers sometimes joke that they are paying for nothing. In truth, the part that is missing is the part that makes the rest ______.
++ edible
+- cheaper || Cái lỗ giúp bánh chín đều, không phải làm bánh rẻ hơn.
+- heavier || "weighs very little for its size".
+- sweeter || Không nói về vị ngọt.
+E Không có lỗ thì giữa bánh sống: cái lỗ làm cho phần còn lại ĂN ĐƯỢC.
+#WIC M
+P In 1845, the town clerk kept the only clock that anyone trusted, and it was said that he walked to the station every noon to set it by the clock on the wall there. The stationmaster, as it happened, set his own clock each morning by the clerk's. The two men discovered this over dinner after eleven years. Each had believed that the other was getting the time from somewhere else. Between them, they had simply been passing the same mistake ______.
++ back and forth
+- here and there || Sai lầm không đi lung tung; nó chỉ qua lại giữa hai người.
+- up and down || Không hợp nghĩa.
+- now and then || Việc này xảy ra MỖI ngày.
+E Người này chỉnh theo người kia, người kia chỉnh theo người này: cái sai đi QUA LẠI giữa hai người.
+#WIC H
+P The explorer Fridtjof Nansen did something that his friends called madness. He built a ship with a round bottom, sailed it into the Arctic ice, and let it be frozen in. Ice had crushed every other ship that it had caught. But when the ice squeezed Nansen's, the ship rose, as a wet seed jumps from between two fingers. He had not made it strong enough to resist the pressure. He had given it a shape that turned the pressure to its own ______.
++ advantage
+- destruction || Con tàu không hỏng; nó trồi lên an toàn.
+- direction || "Turned the pressure to its own direction" sai nghĩa: sức ép vẫn từ hai bên.
+- builder || Sức ép không quay về phía người đóng tàu.
+E Sức ép đẩy tàu nổi lên: biến bất lợi thành LỢI THẾ ("turn... to its advantage").
+#WIC M
+P Visitors who ask for directions in this city are often sent the wrong way, and always with a smile. It took me a year to see what was going on. Here, a person who says "I don't know" to a stranger is thought to be unkind. A person who does not know will therefore point somewhere, and will do it warmly. The people are not trying to mislead anybody. They have only decided that it is worse to be rude than to be ______.
++ wrong
+- lost || Người bị lạc là khách, không phải người chỉ đường.
+- kind || Ngược: họ muốn tỏ ra tử tế.
+- late || Không nói về thời gian.
+E Thà chỉ SAI còn hơn nói "không biết" và bị coi là bất lịch sự.
+#WIC H
+P For most of history, a mirror was a costly thing, and few people knew their own faces well. A farmer might have seen himself in a pond or in the back of a spoon. He had been told that he looked like his uncle. When cheap mirrors came to the villages, some of the old were said to be startled to learn how they had aged. The young took the matter more calmly. Having grown up with their own reflections, they had been able to watch the change from day to day, which is to say that they had never ______ it.
++ noticed
+- caused || Không ai gây ra việc già đi.
+- feared || Không nói về nỗi sợ; lý do là thay đổi quá chậm.
+- finished || Không hợp nghĩa.
+E Nhìn mỗi ngày thì sự thay đổi quá chậm nên KHÔNG NHẬN RA.
+#TSP M
+P The following text is from Langston Hughes's 1924 poem "Dream Variations." To fling my arms wide / In some place of the sun, / To whirl and to dance / Till the white day is done. / Then rest at cool evening / Beneath a tall tree / While night comes on gently, / Dark like me— / That is my dream!
+Q Which choice best states the main purpose of the text?
++ To express a longing for a life of free movement and peaceful rest
+- To describe a day that the speaker spent dancing with his friends || "That is my dream!": điều ước, không phải việc đã xảy ra; không có bạn bè.
+- To express a fear of the darkness that comes at the end of the day || Đêm đến "gently", "Dark like me": gần gũi, không đáng sợ.
+- To describe a place that the speaker has decided never to leave || "some place of the sun": một nơi trong mơ.
+E Dang tay, xoay, múa (TỰ DO) → nghỉ dưới cây (YÊN BÌNH) → "That is my dream!".
+#TSP H
+P A birdcage that was made in Paris in the 1700s has three floors, twelve windows, and a front door with a tiny brass bell. It took a cabinetmaker most of a year. **The canary for which it was made would have been just as well served by a box.** But canaries did not buy cages. They were bought by people who wished their guests to see them, and who could not, perhaps, afford a house with twelve windows of their own.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It makes a point that leads to the question of whom the cage was really meant to please.
+- It makes a point that leads to the conclusion that the cage was harmful to the canary. || "just as well served": không nói lồng có hại.
+- It gives a reason for believing that the cabinetmaker had worked too slowly on the cage. || Không chê thợ làm chậm.
+- It gives a reason for believing that the cage was never used to keep a bird. || "The canary for which it was made": có chim.
+E Chim chẳng cần lồng đẹp → vậy đẹp cho AI? → "people who wished their guests to see them".
+#CTC H
+P1 Handwriting should no longer be taught. Nobody has sent me a handwritten letter in ten years. The hours that children spend on the shape of a "g" could be given to typing, which they will use every day of their lives.
+P2 Young children who had not yet learned to read were taught some letters. Half of them copied the letters by hand, and half found them on a keyboard. A week later, those who had written the letters recognized more of them. It seems that the hand was teaching the eye.
+Q Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?
++ By suggesting that handwriting may be useful to children for a reason other than writing letters to people
+- By suggesting that handwriting may be useful to children because they will need it every day of their lives || Text 2 không nói tới việc dùng chữ viết tay khi lớn.
+- By agreeing that young children learn to recognize letters more easily when they use a keyboard || Ngược: viết tay nhận ra nhiều chữ hơn.
+- By agreeing that the hours spent on the shape of a letter would be better given to reading || Text 2 cho thấy các giờ ấy GIÚP việc đọc.
+E Text 1 chỉ nghĩ tới việc gửi thư; Text 2: viết tay giúp NHẬN MẶT CHỮ.
+#CID M
+P The following text is from Thomas Hardy's 1895 novel "Jude the Obscure." These are its opening lines. The schoolmaster was leaving the village, and everybody seemed sorry. The miller at Cresscombe lent him the small white tilted cart and horse to carry his goods to the city of his destination, about twenty miles off, such a vehicle proving of quite sufficient size for the departing teacher's effects.
+Q Based on the text, what is true of the schoolmaster?
++ He owns few enough things to fit into a small cart.
+- He is leaving because people in the village dislike him. || "everybody seemed sorry".
+- He has bought a horse and cart in order to travel to the city. || Ông thợ xay cho MƯỢN.
+- He is moving to another village that is close to Cresscombe. || Đi tới "the city", cách hai mươi dặm.
+E Chiếc xe nhỏ "of quite sufficient size for the departing teacher's effects": đồ đạc ÍT.
+#CID H
+P Until about 1800, a person who wished to buy jam, buttons, or cloth asked for it, and a shopkeeper fetched it from behind the counter. Prices were not shown. What one paid depended on how one was dressed and how well one argued. Then a few large shops in Paris put the goods out on tables with a ticket on each of them. People could touch things, compare them, and go away without having bought anything or spoken to anyone. The shops had given up the chance to overcharge the rich. They had gained the company of everybody who had been afraid to ask.
+Q Based on the text, why did showing prices bring new customers into the shops?
++ It allowed people to look at things without the discomfort of having to ask about them.
+- It allowed people to argue with the shopkeeper about the price of each thing that they liked. || Mặc cả là cách CŨ; giá niêm yết chấm dứt việc đó.
+- It showed people that the shops had decided to sell everything for less than it was worth. || Chỉ nói thôi tính giá cao với người giàu, không bán lỗ.
+- It showed people that the shops were meant for those who were rich and well dressed. || Ngược: mở cửa cho mọi người.
+E "everybody who had been afraid to ask": được xem mà KHÔNG PHẢI HỎI.
+#COT M
+P Some plants close their flowers at night. Botanist Yusuf Demir claims that crocuses do this in order to keep their pollen dry, since dew falls heavily in the fields where they grow.
+Q Which finding, if true, would most directly support Demir's claim?
++ Crocuses that were kept under a roof, where no dew fell, stopped closing their flowers at night, while those outside went on.
+- Crocuses that were kept under a roof, where no dew fell, went on closing their flowers at night, just like those outside. || Không có sương mà vẫn khép: lý do không phải là sương.
+- Crocuses that were held open at night had pollen that was as dry in the morning as the pollen of those that had closed. || Khép hay không cũng khô như nhau: bác giả thuyết.
+- Crocuses that grew in fields with heavy dew were the same color as those that grew in fields with little. || Nói về màu hoa.
+E Bỏ sương đi thì hoa THÔI khép → việc khép là để tránh sương.
+#COT M
+P "Prospice" is an 1864 poem by Robert Browning in which the speaker thinks about his own death. A student claims that the speaker wants to meet death boldly, as a fighter meets an enemy.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "I was ever a fighter, so—one fight more, / The best and the last!"
+- "Fear death?—to feel the fog in my throat, / The mist in my face" || Tả cảm giác khi cái chết đến gần, chưa nói ý muốn chiến đấu.
+- "When the snows begin, and the blasts denote / I am nearing the place" || Tả cảnh vật báo hiệu, không nói thái độ.
+- "O thou soul of my soul! I shall clasp thee again" || Nói về việc gặp lại người yêu.
+E "ever a fighter... one fight more": ra trận lần cuối, DŨNG CẢM.
+#COQ M
+T Two Kinds of Bread Sold by a Bakery
+G line
+R Month|Baguettes|Rye bread
+R January|500|100
+R February|480|140
+R March|470|190
+R April|460|260
+P A bakery in a small town had sold almost nothing but baguettes for thirty years. In January, it began to bake rye bread as well. The owner was afraid that the new bread would only take customers away from the old one. After four months, she was no longer worried. Customers who bought rye bread were mostly buying it in addition, for between January and April ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ sales of rye bread rose by 160, while sales of baguettes fell by only 40.
+- sales of rye bread rose by 40, while sales of baguettes fell by 160. || Đảo hai số.
+- sales of baguettes were higher than sales of rye bread in every month. || Đúng, nhưng không trả lời việc bánh mới có LẤY khách của bánh cũ không.
+- sales of rye bread rose to 260, which was more than sales of baguettes in the same month. || Sai: tháng Tư baguette là 460.
+E Bánh đen +160 (100 → 260), baguette −40 (500 → 460): phần lớn là mua THÊM.
+#INF H
+P A forger of old maps was caught in an unusual way. His paper was old, for he cut it from the blank pages of old books. His ink was made from a recipe of the time. He copied the coastline of a real map of 1590 with great care, and that was his mistake. The real map had been printed from a metal plate with a small crack in it, and the crack had left a thin line across the sea near Portugal. The line was on his map too. Since he had offered the map for sale as the work of a sailor who had drawn the coast from his own ship, the line showed that it was in fact ______
+Q Which choice most logically completes the text?
++ a copy of the printed map.
+- older than the printed map. || Vết nứt của bản in có trên bản của hắn: bản của hắn phải đến SAU.
+- drawn on a ship in bad weather. || Vạch ấy do vết nứt của bản kim loại, không do sóng gió.
+- printed from a plate of its own. || Nếu in từ bản khác thì không có đúng vết nứt ấy.
+E Vết nứt chỉ có ở bản kim loại của bản đồ in; nó xuất hiện trên bản "vẽ tay" → bản ấy CHÉP từ bản in.
+#INF M
+P In one city, the last bus of the night was always crowded, and people complained. The company added a second bus, which left ten minutes later. It was nearly empty, while the first was as crowded as ever. The company asked the passengers why they did not wait for the second. Almost all of them gave the same answer. They had known that it was coming, but one could never be quite sure, and nobody wished to be left at the stop if it did not. What the passengers wanted, in short, was not ______
+Q Which choice most logically completes the text?
++ a seat so much as a guarantee of getting home.
+- a guarantee of getting home so much as a seat. || Ngược: họ chịu chật để CHẮC về được nhà.
+- a cheap ticket so much as a fast bus. || Không nói về giá vé hay tốc độ.
+- a later bus so much as an earlier one. || Họ không đòi chuyến sớm hơn; họ sợ chuyến sau không tới.
+E Chịu đứng chật còn hơn bị bỏ lại: điều họ cần là sự CHẮC CHẮN.
+#BOU M
+P The funny thing about the town's two hot dog stands is that they belong to the same ______ the brothers who run them, however, have not spoken to each other since 1998.
++ family;
+- family, || Dấu phẩy không nối được hai câu độc lập; "however" ở giữa câu sau không phải liên từ.
+- family || Hai câu dính liền.
+- family, and, || Dấu phẩy sau "and" cắt liên từ khỏi chủ ngữ "the brothers".
+E Hai câu độc lập → dấu chấm phẩy. "however" chen giữa câu thứ hai.
+#BOU H
+P At the hearing, three people said that they had seen the light: a baker, who was on his way to ______ a nurse, who was on her way home; and a boy, who should have been in bed.
++ work;
+- work, || Các mục đã có dấu phẩy bên trong nên phải ngăn bằng dấu chấm phẩy như mục sau.
+- work || Thiếu dấu ngăn giữa hai mục.
+- work: || Dấu hai chấm đã mở danh sách; không ngăn các mục.
+E "a baker, who...; a nurse, who...; and a boy, who...": dấu chấm phẩy thống nhất.
+#BOU M
+P Before matches were common, a household that had let its fire go ______ send a child to a neighbor's house with a pan to borrow some hot coals.
++ out would
+- out, would || Dấu phẩy cắt chủ ngữ "a household that had let its fire go out" khỏi động từ.
+- out; would || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
+- out, it would || "it" là chủ ngữ thừa.
+E "a household that had let its fire go out" là chủ ngữ liền mạch → không dấu nào trước "would send".
+#BOU H
+P The licorice that is sold in Finland is so salty that visitors often spit it ______ children there, who are given it from the age of two, cannot imagine why.
++ out;
+- out, || Dấu phẩy không nối được hai câu độc lập.
+- out || Hai câu dính liền.
+- out, while, || Dấu phẩy sau "while" cắt liên từ khỏi chủ ngữ "children".
+E Hai câu độc lập: "visitors often spit it out"; "children there... cannot imagine why".
+#FSS M
+P The ceremony is older than anyone can remember. Each year, the villagers elect a new mayor, and each year the old one hands over a key that no longer ______ any door in the town.
++ opens
+- open || Chủ ngữ của mệnh đề là "that" = "a key" (số ít).
+- have opened || Số nhiều, sai với "a key".
+- opening || Không phải động từ chia thì.
+E "a key that no longer opens": số ít, hiện tại.
+#FSS H
+P The island's only doctor is ninety-one and has tried to retire four times. If a younger doctor were willing to live there, he says, he ______ tomorrow and spend the rest of his life fishing.
++ would stop
+- will stop || Điều kiện không có thật ("If... were") đi với "would".
+- stops || Hiện tại đơn không hợp với "were".
+- stopped || Mệnh đề chính của câu điều kiện cần "would".
+E "If... were willing" (giả định) → "would stop (and spend)".
+#FSS M
+P Nobody in our family plays any instrument. My sister and ______ inherited the piano from an aunt who had never learned to play it but who had dusted it every day.
++ I
+- me || Đại từ làm chủ ngữ của "inherited": dùng "I".
+- myself || "myself" không làm chủ ngữ khi chưa có "I".
+- mine || "mine" là đại từ sở hữu.
+E Bỏ "My sister and" ra: "I inherited the piano".
+#TRA H
+P The first vinyl records that could play for more than twenty minutes on a side were sold in 1948. Until then, a symphony had filled five or six heavy discs, and listeners had had to jump up every four minutes. ______ the popular song had been cut to fit one side of a disc, and it has hardly grown since.
++ For the same reason,
+- On the other hand, || Câu sau nêu một hệ quả khác của cùng giới hạn bốn phút, không trái lại.
+- From then on, || Bài hát đã bị cắt ngắn từ TRƯỚC năm 1948 ("had been cut").
+- In spite of this, || Giới hạn bốn phút là nguyên nhân của bài hát ngắn.
+E Đĩa chỉ chứa bốn phút → giao hưởng phải chia nhiều đĩa; CŨNG VÌ THẾ bài hát ngắn.
+#TRA M
+P The curator had hoped to open the new planetarium in the spring. The dome was ready in February, and the seats arrived in March. ______ the projector was still on a ship somewhere in the Pacific, and no one could say when it would come.
++ Unfortunately,
+- Consequently, || Máy chiếu chậm không phải kết quả của việc mái vòm xong.
+- Similarly, || Máy chiếu chưa tới, khác với mái vòm và ghế.
+- For instance, || Không phải ví dụ về thứ đã sẵn sàng.
+E Mọi thứ khác đã xong, TIẾC LÀ máy chiếu chưa tới.
+#TRA H
+P Jigsaw puzzles were first made in the 1760s by a London mapmaker, who glued a map to a board and cut it along the borders of the countries. Children were supposed to learn where each country was. The puzzles sold well, and soon there were pictures of kings and animals as well. ______ nobody remembered that there had ever been a lesson in them.
++ In time,
+- In advance, || Việc quên xảy ra SAU.
+- In return, || Không có sự trao đổi nào.
+- In particular, || Câu sau không phải một chi tiết cụ thể của câu trước.
+E Từ bản đồ dạy học thành tranh giải trí, DẦN DẦN người ta quên mục đích ban đầu.
+#SYN M
+N Robert Louis Stevenson was a Scottish writer who suffered from weak lungs.
+N In 1888, he sailed with his family to the South Pacific in search of a better climate.
+N He settled in Samoa in 1890 and built a large house.
+N The people of Samoa called him Tusitala, which means "teller of tales."
+N He died there in 1894.
+Q The student wants to explain why Stevenson left for the South Pacific. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Stevenson, who suffered from weak lungs, sailed to the South Pacific in search of a better climate.
+- Stevenson sailed to the South Pacific with his family in 1888 and built a large house in Samoa. || Nói đi đâu, khi nào; không nói VÌ SAO.
+- Stevenson was known in Samoa as Tusitala, a name that means "teller of tales." || Nói về biệt danh.
+- Stevenson settled in Samoa in 1890 and died there four years later, in 1894. || Nói mốc thời gian.
+E Lý do: PHỔI YẾU, cần khí hậu tốt hơn.
+#SYN H
+N A zoetrope is a drum with narrow slits in its side and a strip of drawings inside it.
+N When the drum is spun, a person who looks through the slits sees the drawings move.
+N Only a few people can look into a zoetrope at one time.
+N A film projector throws moving pictures onto a screen.
+N Hundreds of people can watch a film at the same time.
+Q The student wants to emphasize an advantage that film projectors have over zoetropes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Hundreds of people can watch a projected film at the same time, but only a few can look into a zoetrope.
+- A zoetrope and a film projector both make it possible for a person to see pictures that seem to move. || Điểm GIỐNG, không phải ưu điểm.
+- A film projector throws moving pictures onto a screen, while a zoetrope has a strip of drawings inside it. || Nêu khác biệt về cấu tạo, chưa nói lợi gì.
+- When the drum of a zoetrope is spun, a person who looks through its narrow slits sees the drawings move. || Chỉ tả zoetrope.
+E "advantage": nhiều NGƯỜI xem cùng lúc.

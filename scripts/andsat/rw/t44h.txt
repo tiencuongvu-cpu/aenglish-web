@@ -1,0 +1,231 @@
+#WIC X
+P The memoirist assures us on the first page that her memory is poor. It is the cleverest thing in the book. Whenever a former friend has objected to some detail, she has been able to reply that she claimed no better, and whenever a detail has turned out to be exact, it has been admired as a wonder. What looks like a confession of weakness is in fact a form of ______.
++ insurance
+- punishment || Lời thú nhận không làm hại bà; nó có lợi cho bà.
+- apology || "the cleverest thing in the book": đó là nước đi khôn ngoan, không phải xin lỗi thật lòng.
+- forgetfulness || Đây là điểm yếu bà thú nhận, không phải tác dụng của lời thú nhận.
+E Sai thì đã báo trước, đúng thì được khen: lời thú nhận BẢO VỆ bà trong mọi trường hợp, như một món bảo hiểm.
+K "looks like X... in fact Y": gom hai tình huống (sai, đúng) lại và hỏi lời thú nhận ấy làm được gì cho bà.
+#WIC H
+P The engineers who designed the city's elevated railway were asked to make it beautiful, and they declined. It was to be strong and cheap. They used the fewest pieces of iron that would carry a train, and they put each of them where the weight was. A century later, painters set up their easels beneath it. None of them can find a beam that could be taken away. What the engineers had regarded as mere ______ has come to be seen as grace.
++ economy
+- decoration || Ngược: họ từ chối trang trí.
+- strength || "fewest pieces", "could be taken away": điều được khen là không có gì thừa, không phải độ khỏe.
+- haste || Không nói làm vội.
+E Ít sắt nhất, không thanh nào thừa: sự TIẾT KIỆM nay được coi là vẻ thanh thoát.
+#WIC X
+P Critics of the festival complain that it has been ruined by the people who come to see it. There is something in this. The dancers now perform at four, when the buses arrive, and not at dusk. But the elders, who are not sentimental, point out that the festival had been held for the benefit of a landlord before the buses, and for that of a monastery before the landlord. It has never lacked someone to please. What the critics lament as the loss of its independence is only a change of ______.
++ patron
+- season || Chỉ đổi giờ, không đổi mùa.
+- purpose || Mục đích vẫn vậy: làm vừa lòng ai đó. Cái đổi là NGƯỜI được làm vừa lòng.
+- dancers || Không nói người múa thay đổi.
+E Tu viện → địa chủ → xe buýt du khách: luôn có người để chiều lòng; chỉ đổi NGƯỜI BẢO TRỢ.
+K "It has never lacked someone to please": cái thay đổi là "someone". "purpose" là bẫy gần đúng.
+#WIC H
+P A candle factory kept working through the years in which electric light came to every street in the city. Its rivals had fought the new lamps with lower prices, and had failed. The owner of this one had noticed that rich customers, who were the first to have electricity, had not stopped buying candles. They had begun to put them on the dinner table. He raised his prices. A thing that nobody needs any longer, he had understood, may still be wanted, and for that the buyer does not ______.
++ bargain
+- wait || Không bàn chuyện chờ đợi.
+- hunger || Không hợp nghĩa.
+- apologize || Không ai phải xin lỗi vì mua nến.
+E Nến không còn cần mà được THÍCH: người mua không mặc cả, nên ông tăng giá.
+#WIC X
+P In her lectures, the astronomer never said that a theory was true. She said that it had not yet been embarrassed. Students found the habit charming, and some of the newspapers found it weak. But it was the most exact thing that she could have said. A theory is exposed to the facts as a guest is exposed to an awkward dinner, and it can be caught out on any evening. That it has behaved well so far is a real distinction. It is not a ______.
++ guarantee
+- disgrace || Câu trước nói đó là điều đáng khen; "not a disgrace" thì hiển nhiên và không khớp ý.
+- coincidence || Đoạn không bàn lý thuyết đúng do may mắn hay không.
+- failure || Hiển nhiên không phải thất bại; câu cần giới hạn của lời khen.
+E "so far": từ trước tới giờ chưa sai, nhưng không BẢO ĐẢM mai sau không sai.
+K "a real distinction. It is not a ___": công nhận giá trị rồi nêu giới hạn. Tìm từ khớp với "not yet" và "so far".
+#TSP H
+P The following text is from Alfred, Lord Tennyson's 1847 poem "The Princess." Tears, idle tears, I know not what they mean, / Tears from the depth of some divine despair / Rise in the heart, and gather to the eyes, / In looking on the happy Autumn-fields, / And thinking of the days that are no more.
+Q Which choice best states the main purpose of the text?
++ To describe a sorrow that the speaker cannot fully explain and that a pleasant scene awakens
+- To describe a sorrow that the speaker cannot fully explain and that a pleasant scene soon cures || Cảnh đẹp GỢI nước mắt, không xóa đi.
+- To explain why the speaker no longer feels any sorrow when looking back on the past || Nước mắt đang dâng lên.
+- To explain why the speaker finds the fields of autumn less pleasant than those of spring || "the happy Autumn-fields"; không so với mùa xuân.
+E "I know not what they mean" (không giải thích được) + "In looking on the happy Autumn-fields" (cảnh vui gợi lên).
+#TSP X
+P Dr. Alma Reyes has read four hundred accounts of shipwreck, and she no longer trusts the ones that are well written. The survivor of a real disaster, she finds, is vague about the wave and exact about a button. He cannot say how long he was in the water. He can say what the man beside him was wearing. **A novelist would have arranged these things the other way around.** Dr. Reyes has used the observation to question two famous narratives, both of which have magnificent waves, and she has been asked, reasonably enough, whether survivors may not read novels.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It draws a contrast on which a method for judging narratives depends, and the text then hints at a weakness in that method.
+- It draws a contrast on which a method for judging narratives depends, and the text then shows that the method has never failed. || Câu cuối nêu một lời chất vấn, không khẳng định phương pháp hoàn hảo.
+- It makes a complaint about novelists, and the text then explains why survivors have learned to avoid their mistakes. || Không chê tiểu thuyết gia; và câu cuối gợi ý người sống sót có thể bắt chước họ.
+- It makes a complaint about novelists, and the text then defends two famous narratives against the same complaint. || Hai bản kể bị NGHI NGỜ, không được bênh.
+E Tương phản người sống sót ↔ tiểu thuyết gia → dùng để nghi hai bản kể → "whether survivors may not read novels": chỗ YẾU.
+K Câu cuối nói nhẹ nhưng quan trọng: nếu người sống sót cũng đọc tiểu thuyết, họ có thể kể theo kiểu tiểu thuyết.
+#CTC X
+P1 The bones of Neanderthals are full of breaks, chiefly of the head and arms. Men who ride wild horses in rodeos show much the same pattern of injuries. Neanderthals, it seems clear, lived by attacking large animals from close by, with spears that they did not throw.
+P2 When the count was made again, with the same care, for early modern humans, who did throw their spears, the breaks proved to be just as many, and in just the same places. A skull is easily found and easily recognized, and a break in it is hard to miss. We may have learned less about the way in which Neanderthals hunted than about the kind of damage that survives to be counted.
+Q Based on the texts, how would the author of Text 2 most likely evaluate the inference in Text 1?
++ As resting on a pattern that is not peculiar to Neanderthals and that may reflect how bones are preserved and studied
+- As resting on a pattern that is peculiar to Neanderthals but that may have been caused by something other than hunting || Mẫu ấy KHÔNG riêng của người Neanderthal.
+- As correct about Neanderthals but mistaken in supposing that men who ride in rodeos have similar injuries || Text 2 không bàn về rodeo.
+- As correct about Neanderthals and also true of early modern humans, who must have hunted in the same manner || Người hiện đại cổ "did throw their spears": săn cách khác mà thương tích giống.
+E Nhóm phóng lao cũng gãy y hệt → mẫu thương tích KHÔNG cho biết cách săn; có thể do loại xương dễ còn và dễ thấy.
+K Lập luận của Text 2 có hai bước: (1) nhóm so sánh có cùng mẫu; (2) một nguồn khác của mẫu ấy. Đáp án phải có cả hai.
+#CID X
+P The following text is from John Donne's 1624 work "Devotions upon Emergent Occasions." The speaker, who is ill, has heard a church bell announcing that someone has died. No man is an island, entire of itself; every man is a piece of the continent, a part of the main. . . . Any man's death diminishes me, because I am involved in mankind, and therefore never send to know for whom the bell tolls; it tolls for thee.
+Q According to the text, why is there no need to ask for whom the bell is ringing?
++ Every death is a loss to all people, since each of them is part of a whole.
+- Every death is soon known to all people, since news of it travels quickly. || Không nói về việc tin lan nhanh.
+- The bell rings only for those who have lived apart from other people. || "No man is an island": không ai sống tách rời.
+- The speaker already knows the name of the person who has died. || Không biết tên; điều đó không quan trọng.
+E "Any man's death diminishes me, because I am involved in mankind": ai chết thì cũng là mất mát của MỌI NGƯỜI.
+K "because" và "therefore" nối lý do với kết luận. Tìm đáp án diễn lại vế sau "because".
+#CID H
+P In many places until the 1950s, it was the custom to send children who were to have an operation into the hospital alone. Parents could visit for an hour on Sunday. Nurses defended the rule with an observation that was perfectly accurate: the children were calm all week, and they screamed when their parents came. It was James Robertson, a social worker with a small camera, who suggested another way of reading this. His film of a two-year-old girl showed what the calm looked like from close by. She seldom cried. Day by day she grew quieter, and when her mother came at last, she turned her face away.
+Q Based on the text, what did Robertson's film suggest about the nurses' observation?
++ The quiet that the nurses took for contentment was in fact a sign of distress.
+- The quiet that the nurses described had been made up to defend the rule. || "an observation that was perfectly accurate".
+- The screaming on Sundays showed that children were afraid of their parents. || Ngược với ý phim: các em khổ vì thiếu cha mẹ.
+- The screaming on Sundays was caused by the presence of a camera. || Không có chi tiết nào như vậy.
+E "Day by day she grew quieter... she turned her face away": im lặng vì ĐAU KHỔ, không phải vì yên lòng.
+#COT X
+P Words that are used often tend to be short. It has long been held that speakers wear them down, as feet wear down a step, in order to save effort. Linguist Jonas Petrauskas claims that what shortens a word is not how often it is used but how easily it can be guessed from the words before it.
+Q Which finding, if true, would most directly support Petrauskas's claim over the older view?
++ Of two groups of words that were used equally often, the group that was easier to guess from the words before it consisted of shorter words.
+- Of two groups of words that were equally easy to guess from the words before them, the group that was used more often consisted of shorter words. || Độ dễ đoán như nhau mà tần suất vẫn tạo khác biệt: ủng hộ quan điểm cũ.
+- Of two groups of words that were used equally often, the group that was harder to guess from the words before it consisted of shorter words. || Ngược với nhận định của Petrauskas.
+- Words that were used often were shorter, and were also easier to guess from the words before them, than words that were seldom used. || Hai yếu tố đi cùng nhau nên không tách được.
+E Giữ TẦN SUẤT bằng nhau, chỉ khác độ dễ đoán: từ dễ đoán ngắn hơn → đúng nguyên nhân ông nêu.
+K "not A but B": giữ A cố định, thay đổi B. Đáp án 2 làm ngược; đáp án 4 để cả hai cùng đổi.
+#COT H
+P "Paradise Lost" is a 1667 poem by John Milton. In its first book, Satan speaks after he has been thrown out of Heaven. A student claims that Satan insists that his happiness or misery depends on his own thoughts and not on where he is.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "The mind is its own place, and in itself / Can make a Heav'n of Hell, a Hell of Heav'n."
+- "Better to reign in Hell, than serve in Heav'n." || Nói về quyền lực: thà cai trị còn hơn phục vụ.
+- "Farewell happy Fields / Where Joy for ever dwells" || Gắn niềm vui với một NƠI: trái với nhận định.
+- "What though the field be lost? / All is not lost" || Nói về ý chí chiến đấu sau khi thua trận.
+E "The mind is its own place... Can make a Heav'n of Hell": TÂM TRÍ quyết định, không phải nơi chốn.
+#COQ X
+T Wait for a Table and Spending at One Restaurant
+R Length of wait|Parties that sat down|Parties that left|Average spent per party
+R Under 10 minutes|200|0|$60
+R 10 to 30 minutes|150|50|$66
+R Over 30 minutes|60|140|$90
+P The manager of a restaurant noticed that parties that had waited longest spent the most, and he concluded that waiting made people hungry. He thought of slowing down the service on purpose. His accountant advised him not to. Waiting, she said, may simply drive away those who would not have spent much in any case, and it costs the restaurant far more than it brings in. The data in the table support her advice: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ 140 of the 200 parties that faced the longest wait left, and those that stayed spent $5,400 in all, compared with the $12,000 spent by the 200 that hardly waited.
+- parties that waited over 30 minutes spent an average of $90, compared with the $60 spent by parties that waited under 10 minutes, or half as much again. || Đó là con số khiến ÔNG QUẢN LÝ muốn bắt khách chờ.
+- 200 parties sat down after waiting under 10 minutes, and none of them left, whereas 150 sat down after waiting 10 to 30 minutes, and 50 of them left. || Sai cách đọc: 50 nhóm bỏ đi không nằm trong 150 nhóm đã ngồi; và chưa nói tới tiền.
+- the 60 parties that sat down after the longest wait spent $90 each, so that they brought in more than any other group of parties that came to the restaurant. || 60 × 90 = 5.400, ít nhất chứ không phải nhiều nhất.
+E 60 × $90 = $5.400; 200 × $60 = $12.000; và 140/200 nhóm bỏ về: chờ lâu thì LỖ.
+K Trung bình của người ở lại không phải tổng thu. Nhân số nhóm với mức chi trung bình.
+#INF H
+P The oldest map in the archive shows an island that no one has been able to find. Later maps repeated it for two centuries, moving it a little each time. It was finally removed in 1873, and scholars have since called it an invention. But the man who first drew it marked the depth of the water around it at eleven points, and ships that have recently measured the bottom there have found a bank of sand, just below the surface, whose slopes agree with ten of his numbers. Sandbanks in those waters grow and shrink. The mapmaker, it seems, may have been guilty of nothing worse than ______
+Q Which choice most logically completes the text?
++ recording an island that later disappeared.
+- repeating an island that others had invented. || Ông là người ĐẦU TIÊN vẽ nó.
+- measuring the depth of the water carelessly. || Mười trong mười một con số đều khớp.
+- moving an island that he had found on older maps. || Các bản đồ SAU mới dời nó.
+E Độ sâu khớp + bãi cát lên xuống theo thời gian → đảo từng CÓ THẬT rồi chìm.
+#INF X
+P In one experiment, people were shown a short film and were asked afterward whether they had noticed the music. Those who had been moved to tears nearly all said that they had not. Those who had been bored could often hum it. A composer who was told of the result was delighted. She had been saying for years that her work was least remembered where it was best done, and directors had taken this for an excuse. She was careful, however, not to claim too much. That good film music goes unnoticed, she said, does not mean that music which goes unnoticed ______
+Q Which choice most logically completes the text?
++ is good.
+- is absent. || Nhạc không được để ý vẫn có mặt; câu cần đảo chiều "good → unnoticed".
+- moves people to tears. || Gần đúng, nhưng tiền đề nói về "good film music", nên vế đảo phải là "good".
+- can be hummed. || Nhạc hát theo được là nhạc ĐƯỢC để ý.
+E "Good → unnoticed" không có nghĩa "unnoticed → good": bà tránh lỗi ĐẢO mệnh đề.
+K "That A is B does not mean that B is ___": điền lại đúng A. A ở đây là "good", không phải "moving".
+#BOU X
+P The inventor of the birdcage elevator was less proud of his machine than of its bell. Anyone, he used to say, could lift a person six floors; to make that person believe, while hanging in an open cage above the street, that nothing at all was ______ an art.
++ happening was
+- happening, was || Dấu phẩy cắt chủ ngữ "to make that person believe..." khỏi động từ "was".
+- happening; was || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
+- happening. Was || Cắt câu làm đôi, để lại hai mảnh câu.
+E Chủ ngữ: "to make that person believe [, while..., ] that nothing at all was happening"; động từ chính "was".
+K Có hai chữ "was": cái đầu thuộc mệnh đề "that nothing at all was happening", cái sau là động từ chính. Giữa chúng không có dấu.
+#BOU H
+P Two kinds of visitor come to the battlefield. The first wants to know where the general ______ the second, who has usually lost somebody in another war, wants to know where the others did.
++ stood;
+- stood? || Câu hỏi gián tiếp không dùng dấu hỏi.
+- stood, || Dấu phẩy không nối được hai câu độc lập.
+- stood || Hai câu dính liền.
+E "wants to know where the general stood" là câu kể; sau đó là câu độc lập thứ hai → dấu chấm phẩy.
+#BOU X
+P Of the two hundred letters that the sisters exchanged during the years when one of them was governing a province and the other was supposed to be ______ one mentions politics, and that one only to say that the roof leaks.
++ dead, only
+- dead only || Cụm mở đầu dài "Of the two hundred letters that..." cần dấu phẩy trước mệnh đề chính.
+- dead; only || Trước dấu chấm phẩy phải là mệnh đề độc lập; "Of the two hundred letters..." không phải.
+- dead. Only || "Of the two hundred letters that..." đứng một mình là mảnh câu.
+E Cụm giới từ mở đầu (có mệnh đề quan hệ rất dài) + dấu phẩy + "only one mentions politics".
+K Tìm động từ chính: "mentions". Mọi thứ trước "only one" chỉ là phần mở đầu.
+#BOU H
+P The rules of the silent retreat were printed on a single card, and the last of them gave the most ______ guests were not to write notes to one another about how quiet it was.
++ trouble:
+- trouble, || Dấu phẩy không nối được hai câu độc lập.
+- trouble || Hai câu dính liền.
+- trouble, which || "which guests were not to write..." không thành mệnh đề đúng.
+E Câu sau nói rõ quy định ấy là gì: dấu hai chấm.
+#FSS X
+P Among the objects that were recovered from the emperor's tomb ______ and a set of bamboo strips on which a cook had written what was to be served.
++ were a jar of dried beans, still sealed,
+- a jar of dried beans, still sealed, || Thiếu động từ chính: câu không có vị ngữ.
+- there being a jar of dried beans, still sealed, || "being" không phải động từ chia thì.
+- which were a jar of dried beans, still sealed, || "which" biến phần còn lại thành mệnh đề phụ: câu thiếu vế chính.
+E Đảo ngữ: "Among the objects... were a jar... and a set...": sau cụm nơi chốn là động từ rồi chủ ngữ.
+K Cụm "Among..." đứng đầu không phải chủ ngữ. Tìm xem đáp án nào đem lại một động từ chia thì.
+#FSS H
+P The fox that the children had been feeding all winter, together with four cubs that nobody had known about, ______ out from under the porch on the first warm morning of the year.
++ came
+- coming || Không phải động từ chia thì: câu thiếu vị ngữ.
+- have come || Chủ ngữ "The fox" số ít; và mốc thời gian quá khứ cần quá khứ đơn.
+- to come || Nguyên mẫu không làm vị ngữ chính.
+E Chủ ngữ "The fox" + mốc quá khứ "on the first warm morning" → "came".
+#FSS X
+P The letter of thanks that the two explorers sent to the king was written by the younger, who had a better hand. In it, the older of the two asks to be forgiven for ______ no gold.
++ their having found
+- they having found || Sau giới từ "for", chủ ngữ của danh động từ ở dạng sở hữu: "their".
+- them to have found || Cấu trúc "for them to have found" không đi với "forgiven for".
+- that they found || Giới từ "for" không đi với mệnh đề "that".
+E "forgiven for + danh động từ": "their having found no gold" (việc họ đã không tìm thấy vàng).
+K Sau giới từ cần một danh từ hoặc danh động từ. Loại mệnh đề "that" và động từ nguyên mẫu trước.
+#TRA X
+P The economist began by assuming that people always know what they want. He was not so foolish as to believe it. ______ he was in the position of a man who draws a map on flat paper, knowing very well that the earth is round, because he means to walk only as far as the next village.
++ In making the assumption,
+- In giving up the assumption, || Ông BẮT ĐẦU bằng giả định ấy, không từ bỏ.
+- In support of the assumption, || Câu sau không đưa bằng chứng; nó giải thích thái độ khi dùng giả định.
+- Before the assumption, || Không có ý về thời gian trước đó.
+E So sánh với người vẽ bản đồ phẳng: biết không đúng hẳn nhưng vẫn DÙNG vì đủ tốt.
+K Phép ví: "draws a map on flat paper" = đặt giả định. Cụm chuyển tiếp phải chỉ đúng hành động đó.
+#TRA H
+P Nobody at the radio station had planned to broadcast the silence. A technician had simply forgotten to change the record. ______ eleven listeners telephoned to ask for the name of the composer, and one of them wished to know whether the piece came in a longer version.
++ All the same,
+- To that end, || Không ai có mục đích phát sự im lặng.
+- In other words, || Câu sau kể phản ứng của người nghe, không diễn đạt lại.
+- For example, || Cuộc gọi không phải ví dụ của việc quên đổi đĩa.
+E Chỉ là sơ suất, VẬY MÀ người nghe lại tưởng là tác phẩm: nhượng bộ.
+#TRA X
+P A species of cricket on one Hawaiian island has fallen silent. Its song attracted mates, but it also attracted a fly whose young eat crickets alive, and, within twenty generations, nearly every male had been born with wings that cannot sing. They still rub them together at dusk. ______ evolution has taken away the sound, but it has not yet troubled to inform the musician.
++ So far, that is,
+- Long ago, in fact, || "within twenty generations" và "not yet": chuyện mới xảy ra.
+- By contrast, then, || Câu sau diễn giải cùng hiện tượng, không đối lập.
+- On this island alone, || Câu sau nói về mức độ của sự thay đổi cho tới nay, không về phạm vi địa lý; "not yet" cần mốc thời gian.
+E "has not yet troubled": TÍNH ĐẾN NAY mới mất tiếng, chưa mất động tác.
+K Chữ "yet" ở cuối câu là manh mối: cần cụm nói "cho tới lúc này".
+#SYN X
+N The Osage orange is a North American tree whose fruit is about as large as a softball.
+N A tree gains when animals swallow its fruit and carry the seeds to new places.
+N No wild animal that now lives where the tree grows is known to swallow the fruit whole.
+N Most of the fruit rots under the tree on which it grew.
+N Huge animals such as mastodons lived in the same places until about 11,000 years ago.
+Q The student wants to suggest why the Osage orange has fruit that seems too large to be of use to it today. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although no wild animal there is now known to swallow it whole, the fruit of the Osage orange may once have been carried off by huge animals such as mastodons.
+- Most of the fruit of the Osage orange, which is about as large as a softball, rots under the tree on which it grew and is not carried to new places. || Nêu điều khó hiểu, chưa đưa LỜI GIẢI THÍCH.
+- Huge animals such as mastodons lived until about 11,000 years ago in the North American places where the Osage orange, a tree with large fruit, grows now. || Nhắc voi răng mấu nhưng không nối với việc ăn quả và mang hạt đi.
+- A tree gains when animals swallow its fruit, but no wild animal that now lives where the Osage orange grows is known to swallow the fruit of that tree whole. || Nói vì sao quả vô ích NGÀY NAY, chưa nói vì sao nó lớn.
+E Nay không con nào nuốt nổi; XƯA có thú khổng lồ có thể nuốt và mang hạt đi → quả lớn là dấu vết của thời ấy.
+K "too large to be of use TODAY": cần cả hiện tại (vô ích) và quá khứ (từng có ích). Đáp án chỉ nêu một phía là bẫy.
+#SYN H
+N A glassblower named Dale Chihuly lost the sight of his left eye in 1976.
+N He could no longer judge distance well enough to shape hot glass safely.
+N He began to direct a team of glassblowers.
+N He showed the team what he wanted by means of large, quick drawings.
+N Working as a team made it possible to produce much larger pieces.
+Q The student wants to present an unexpected benefit of Chihuly's injury. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ After he lost the sight of one eye, Chihuly began to direct a team, which made it possible to produce much larger pieces.
+- After he lost the sight of one eye, Chihuly could no longer judge distance well enough to shape hot glass safely. || Nêu cái HẠI, không phải cái lợi.
+- Chihuly, who lost the sight of his left eye in 1976, showed his team what he wanted by means of large, quick drawings. || Cách làm việc, chưa nêu lợi ích.
+- Chihuly is a glassblower who directs a team, since large pieces of glass are difficult for one person to shape. || Không nối với chấn thương.
+E Chấn thương → phải làm việc theo nhóm → làm được tác phẩm LỚN hơn.

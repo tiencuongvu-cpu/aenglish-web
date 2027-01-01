@@ -1,0 +1,229 @@
+#WIC H
+P The town's weathervane, a copper rooster, had rusted in place during a storm in 1931, and since then it had pointed steadily to the east. Nobody in the town was misled. Farmers who wished to know the wind wet a finger. What the rooster offered to those who looked up at it each morning was not information. It was the comfort of seeing, in a world where so much had moved, one thing that had been wrong for ninety years and had never once ______.
++ wavered
+- rusted || Nó ĐÃ gỉ từ 1931.
+- mattered || Nó vẫn đem lại sự an ủi, tức là có ý nghĩa.
+- succeeded || Câu nói về sự đứng yên, không về thành công.
+E "pointed steadily", "in a world where so much had moved": con gà KHÔNG HỀ LAY CHUYỂN.
+#WIC X
+P A wedding speech is a dangerous form. The speaker is expected to be funny about the bridegroom, and everyone present knows something that would be funnier. I have heard a man begin a story, catch the eye of the bride's mother, and end it in another country with a different cast. Nobody was deceived, and everybody was grateful. The success of such a speech is to be measured less by what it says than by the skill with which the audience is made aware of its ______.
++ omissions
+- jokes || Cái hay được đo "less by what it says": không phải ở những điều nói ra.
+- length || Không nói bài dài hay ngắn.
+- sincerity || Người nói đổi truyện giữa chừng: không phải sự chân thành được khoe ra.
+E "less by what it says": cái hay nằm ở điều KHÔNG nói, mà ai cũng hiểu.
+K "less by what it says than by... ___": từ cần điền phải đối lập với "what it says".
+#WIC H
+P San Francisco's cable cars were nearly scrapped in 1947. The mayor had figures to show that buses were cheaper, and nobody disputed them. A citizens' committee led by Friedel Klussmann replied with a different sort of arithmetic. It counted the visitors who came to the city to ride up a hill, and what they spent when they got down. The voters kept the cars. The mayor had been quite right about the cost, and he had been beaten because he had taken it for the whole of the ______.
++ account
+- blame || Không ai bị đổ lỗi.
+- hill || Ngọn đồi chỉ là nơi xe chạy; đoạn nói về phép tính lợi và hại.
+- delay || Không nói về sự chậm trễ.
+E "figures", "arithmetic", "counted": chi phí chỉ là một phần của BẢN TÍNH; ông quên phần thu.
+#WIC X
+P Every profession has words that its members use when outsiders are present. A chef says that a dish is "interesting." An architect calls a rival's tower "ambitious." No one who hears them could report that anything unkind had been said, and no one in the trade fails to hear it. The convention is often called hypocrisy. But a hypocrite wishes to be believed, whereas the chef would be horrified to learn that his colleagues had taken him ______.
++ literally
+- lightly || Vế trước nói người đạo đức giả muốn được TIN; "whereas" cần điều ngược lại: đầu bếp không muốn lời mình được tin đúng mặt chữ.
+- personally || "Take personally" là tự ái; đồng nghiệp không phải người làm món ấy.
+- silently || Không bàn chuyện im lặng.
+E "interesting" là lời chê ngầm: ông hoảng nếu đồng nghiệp hiểu theo NGHĨA ĐEN.
+K "a hypocrite wishes to be believed, whereas the chef...": chef KHÔNG muốn được tin theo mặt chữ.
+#WIC H
+P A glider has no engine, and a pilot who wishes to stay up must find air that is rising. She looks for a plowed field, which warms sooner than the woods around it, or for a hawk that is turning without beating its wings. She cannot see what she is looking for. Everything that she knows about the air she has ______ from the behavior of something else.
++ inferred
+- borrowed || "Borrow knowledge from behavior" không đúng cách nói; đây là suy luận từ dấu hiệu.
+- hidden || Cô không giấu điều gì.
+- expected || "Expected from the behavior" không khớp với "Everything that she knows".
+E Không thấy không khí, chỉ thấy cánh đồng và chim ưng → SUY RA từ dấu hiệu.
+#TSP H
+P The following text is from Samuel Taylor Coleridge's 1798 poem "Frost at Midnight." The Frost performs its secret ministry, / Unhelped by any wind. The owlet's cry / Came loud—and hark, again! loud as before. / The inmates of my cottage, all at rest, / Have left me to that solitude, which suits / Abstruser musings.
+Q Which choice best states the main purpose of the text?
++ To present a still night as a setting in which the speaker's thoughts can go deep
+- To present a still night as a source of fear that keeps the speaker from sleeping || Không có nỗi sợ; sự cô tịch "suits" việc suy ngẫm.
+- To complain that the noises of the night have disturbed the speaker's thoughts || Chỉ có tiếng cú, và người nói không than phiền.
+- To complain that the people of the cottage have gone away and left the speaker || "all at rest": họ đang NGỦ, không bỏ đi.
+E "solitude, which suits / Abstruser musings": đêm vắng HỢP với những suy nghĩ sâu xa.
+#TSP X
+P Instructions for folding a paper crane fill two pages of the manual, and they are perfectly clear. I have watched clever people follow them to the letter and produce something that resembled a sock. Then my grandmother would sit down next to them, say nothing, and fold one slowly. **They would have it in a minute.** I used to think that this showed how badly the manual was written. I now think that it showed what a manual is for. It reminds the hand of what the hand has already learned, and it can no more teach it from nothing than a map can teach a man to walk.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It completes an observation that the writer goes on to interpret in two different ways.
+- It completes an observation that the writer goes on to describe as a misunderstanding. || Sự việc không phải hiểu lầm; chỉ CÁCH GIẢI THÍCH đầu tiên bị bỏ.
+- It offers a judgment of the manual that the writer goes on to defend against objections. || Câu in đậm kể việc, không phán xét sách.
+- It offers a judgment of the writer's grandmother that the rest of the text makes less certain. || Không đánh giá bà.
+E Quan sát: xem bà gấp thì làm được ngay. Sau đó: "I used to think..." và "I now think...": HAI cách hiểu.
+K Hai câu sau câu in đậm mở bằng "I used to think" / "I now think": đó là "two different ways".
+#CTC X
+P1 In towns where a large bookstore has closed, people read less than they do elsewhere. When a bookstore goes, in other words, a habit goes with it. Towns that care about reading should pay to keep their bookstores open.
+P2 I kept a bookstore for thirty years, and I closed it because I had begun to recognize every customer. There had once been hundreds whom I did not know by name. They had not stopped reading because I locked the door. I locked the door because they had stopped, or had gone to live in places with more work.
+Q Based on the texts, how would the author of Text 2 most likely respond to the reasoning in Text 1?
++ By suggesting that the closing of a bookstore may be a result of a decline in reading and not its cause
+- By suggesting that the closing of a bookstore may cause people to leave a town and look for work elsewhere || Người ta đi vì việc làm, trước khi tiệm đóng.
+- By agreeing that a bookstore keeps alive a habit of reading that would otherwise soon be lost || "They had not stopped reading because I locked the door."
+- By agreeing that towns should pay bookstores whose owners no longer recognize their customers || Ông nhận ra TỪNG khách vì còn quá ít; không bàn chuyện trợ cấp.
+E "I locked the door because they had stopped": chiều nhân quả NGƯỢC với Text 1.
+K Text 1: A (tiệm đóng) → B (ít đọc). Text 2 nói hai câu đối xứng để đảo thành B → A.
+#CID X
+P The following text is from Charles Dickens's 1848 novel "Dombey and Son." These are its opening lines. Dombey sat in the corner of the darkened room in the great arm-chair by the bedside, and Son lay tucked up warm in a little basket bedstead, carefully disposed on a low settee immediately in front of the fire and close to it, as if his constitution were analogous to that of a muffin, and it was essential to toast him brown while he was very new.
+Q Based on the text, what is the point of the narrator's reference to a muffin?
++ To make fun of how close to the fire the newborn child has been placed
+- To show that the newborn child is being cared for by a skillful cook || Không có đầu bếp nào; đây là phép ví hài hước.
+- To suggest that the newborn child is too weak to live without warmth || "constitution... analogous to that of a muffin" là nói đùa, không phải chẩn đoán.
+- To explain why the father has chosen to sit in a corner of the room || Chỗ ngồi của cha không liên quan tới bánh nướng.
+E Đặt sát lò sưởi "as if... essential to toast him brown": tác giả ĐÙA về việc đặt em bé quá gần lửa.
+K Giọng văn: "toast him brown while he was very new" là tả bánh. Câu hỏi về "the point of" → tìm cái mà phép ví làm nổi bật: "immediately in front of the fire and close to it".
+#CID H
+P The croissant is not French by birth. Its ancestor, the kipferl, was eaten in Vienna for centuries, and it was made of a plain dough, something like that of a roll. An Austrian named August Zang opened a bakery in Paris around 1838 and sold it there. Parisian bakers copied the shape. They did not copy the dough. By the early 1900s, they were making their crescents from thin layers of dough and butter, folded again and again, and it was this that the world came to know. Vienna supplied the idea of a bread in the form of a moon. It can claim very little of what happens when one bites into it.
+Q Which choice best states the main idea of the text?
++ The croissant took its shape from an Austrian bread, but the layers for which it is known were developed in France.
+- The croissant took its layers of dough and butter from an Austrian bread, but its shape was developed in France. || Đảo ngược: hình dáng từ Vienna, bột lớp từ Pháp.
+- The croissant was invented by an Austrian baker in Paris, who kept the recipe for its dough a secret from his rivals. || Không có chuyện giữ bí mật; thợ Paris "did not copy the dough".
+- The croissant became known to the world because bakers in Vienna and Paris competed to improve its dough. || Không nói hai thành phố tranh đua.
+E "copied the shape... did not copy the dough": HÌNH từ Áo, LỚP BỘT từ Pháp.
+#COT X
+P Drivers who go through the same tunnel every day report that it seems shorter on the way home than on the way out. Many suppose that the way home seems shorter because it is familiar. Psychologist Ines Carvalho claims that familiarity has nothing to do with it: on the way out, people guess too low how long the trip will take, so that it disappoints them, and on the way back they guess higher.
+Q Which finding, if true, would most directly support Carvalho's claim over the usual explanation?
++ Travelers who returned by a road that they had never seen also felt that the way back was shorter, unless they had been told beforehand how long the way out would take.
+- Travelers who returned by the road on which they had come felt that the way back was shorter, but those who returned by a road that they had never seen did not. || Đường lạ thì hết cảm giác ngắn hơn: ủng hộ "quen thuộc".
+- Travelers who had gone over the same road many times felt that the way out and the way back were equally long. || Không nói về việc đoán trước thời gian, và không tách rõ hai cách giải thích.
+- Travelers who were told beforehand how long the way out would take arrived no sooner than those who had been told nothing. || Nói thời gian thật, không nói cảm giác.
+E Đường về LẠ mà vẫn thấy ngắn (không phải do quen), và cảm giác mất khi được BÁO TRƯỚC thời gian (do đoán sai).
+K Đáp án tốt làm hai việc: loại bỏ lý do cũ (đường lạ) và cho thấy lý do mới (dự đoán) có tác dụng.
+#COT H
+P "Yet Do I Marvel" is a 1925 poem by Countee Cullen in which the speaker considers things in the world that are hard to understand. A student claims that, of all these, the speaker finds his own calling the most puzzling.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Yet do I marvel at this curious thing: / To make a poet black, and bid him sing!"
+- "I doubt not God is good, well-meaning, kind" || Nói lòng tin vào Chúa, không nói điều khó hiểu.
+- "The little buried mole continues blind" || Một trong những điều khó hiểu khác, không phải nghề của chính ông.
+- "Inscrutable His ways are, and immune / To catechism by a mind too strewn / With petty cares" || Nói chung về ý Chúa khó hiểu, chưa nói về người nói.
+E "Yet do I marvel at THIS curious thing": làm một nhà thơ da đen: thiên chức của chính ông là điều lạ nhất.
+#COQ X
+T Results of a Reading Program in Two Groups of Schools
+R Group|Average score before|Average score after|Students tested before|Students tested after
+R Schools in the program|61|68|1,000|800
+R Other schools|60|64|1,000|990
+P A reading program was praised because average scores in the schools that used it rose by 7 points, compared with 4 points in other schools. Education researcher Milan Kovac is not convinced. He suspects that, in the schools that used the program, some of the weakest readers were simply not tested the second time. The data in the table give some reason for his suspicion: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the number of students tested fell by 200 in the schools that used the program but by only 10 in the others.
+- the average score in the schools that used the program rose from 61 to 68, while in the others it rose from 60 to 64. || Đó là con số được khen, không phải lý do để ngờ.
+- the same number of students, 1,000, were tested in each of the two groups of schools before the program began. || Lúc đầu như nhau; điều đáng ngờ là lúc SAU.
+- the average score before the program was nearly the same in the two groups of schools, at 61 and 60. || Điều này làm phép so sánh đáng tin hơn, không đáng ngờ hơn.
+E Nghi: học sinh yếu KHÔNG được kiểm tra lần hai. Dấu hiệu: số người thi giảm 200 so với 10.
+K Đọc đúng nội dung mối nghi ("not tested the second time") rồi tìm cột "Students tested".
+#INF X
+P A museum asked visitors to guess what each of its paintings had cost. Guesses were wild, except for one small landscape, whose price most people got nearly right. The staff were pleased until somebody looked behind the painting. Years earlier, a dealer had written the price on the wall in pencil, and the frame did not quite cover it. Nobody admitted to having seen it. Nor, perhaps, was anybody lying. Most of those who were questioned said that the number had "just come to them," and this may have been an accurate description of an experience whose cause ______
+Q Which choice most logically completes the text?
++ they had failed to recognize.
+- they had agreed to conceal. || "Nor, perhaps, was anybody lying."
+- the staff had invented. || Nhân viên không bịa; con số có thật trên tường.
+- the painting had destroyed. || Bức tranh không hủy gì cả; khung chỉ che không hết.
+E Họ thấy con số mà không biết mình đã thấy: không nói dối, chỉ KHÔNG NHẬN RA nguyên nhân.
+K "an accurate description of an experience": họ tả đúng cảm giác. Cái họ không biết là "cause".
+#INF H
+P The rocking chair, which people now think of as the seat of the old, was for a long time recommended by doctors to the young and sick. A president of the United States was told to use one for his back. Hospitals bought them by the dozen. Then it was noticed that nobody had ever compared patients who rocked with patients who sat. When somebody did, the two groups recovered at the same rate, but those who had rocked asked for less medicine for their pain. The chair had evidently done nothing for the injury. It had done something, however, for ______
+Q Which choice most logically completes the text?
++ the way in which the injury was felt.
+- the speed with which the injury healed. || "recovered at the same rate".
+- the doctors who had recommended it. || Lợi ích đo được là ở bệnh nhân: ít thuốc giảm đau hơn.
+- the patients who had sat still. || Lợi ích thuộc về nhóm ĐU ĐƯA.
+E Lành nhanh như nhau nhưng xin ít thuốc giảm đau hơn → ghế đổi CẢM GIÁC đau, không đổi vết thương.
+#BOU H
+P The recipe for marzipan could hardly be shorter. It calls for ground almonds, sugar, and a little rose ______ which earlier cooks used more freely than anybody would dare to now.
++ water,
+- water; || "which earlier cooks used..." là mệnh đề phụ, không đứng sau dấu chấm phẩy.
+- water. || "which earlier cooks used..." đứng một mình là mảnh câu.
+- water: || Dấu hai chấm không mở mệnh đề "which" bổ nghĩa cho danh từ liền trước.
+E Mệnh đề "which..." bổ sung cho "rose water": ngăn bằng dấu phẩy.
+#BOU X
+P What the two witnesses agreed about was very little. That the man had been tall, that he had worn a gray coat, and that he had been whistling were the only points on which neither of them could be ______ what he had been whistling, they nearly came to blows.
++ shaken; about
+- shaken, about || Dấu phẩy không nối được hai câu độc lập.
+- shaken about || Hai câu dính liền, và "shaken about" bị đọc thành một cụm khác nghĩa.
+- shaken: about, || Dấu phẩy sau "about" cắt giới từ khỏi tân ngữ của nó.
+E Câu 1 kết ở "could be shaken"; câu 2: "about what he had been whistling, they nearly came to blows".
+K Chủ ngữ câu 1 là ba mệnh đề "That...". Động từ chính là "were". Câu 2 có chủ ngữ "they".
+#BOU H
+P Stagecoach passengers in the American West were given printed advice by the company: do not jump from the coach if the horses run ______ do not point out where robberies have taken place, and do not imagine that you are going on a picnic.
++ away,
+- away; || Các mục của danh sách này không có dấu phẩy bên trong và mục sau đã ngăn bằng dấu phẩy: phải thống nhất.
+- away || Thiếu dấu ngăn giữa hai mục.
+- away: || Dấu hai chấm đã dùng để mở danh sách; không ngăn các mục.
+E Danh sách ba mục: "do not jump..., do not point out..., and do not imagine...".
+#BOU X
+P My neighbor owns a clock that strikes thirteen. It was made that way for a factory whose ______ claimed that they had not heard it strike one, and it has never been corrected.
++ workers, returning late from lunch,
+- workers returning late from lunch, || Chỉ có dấu phẩy đóng mà không có dấu phẩy mở: cắt chủ ngữ khỏi động từ.
+- workers, returning late from lunch || Có dấu mở mà không có dấu đóng trước "claimed".
+- workers; returning late from lunch, || Dấu chấm phẩy cắt chủ ngữ "workers" khỏi động từ "claimed".
+E Phần chen "returning late from lunch" cần ĐỦ hai dấu phẩy.
+K Bỏ phần chen ra: "a factory whose workers claimed that..." vẫn trọn vẹn.
+#FSS X
+P Few of the passengers knew that the captain was blind in one eye. It was not the fog, he told the inquiry, nor the instruments, but his own two officers, neither of whom had thought to mention the rocks, ______ to blame.
++ who were
+- who was || "who" chỉ "his own two officers" (số nhiều).
+- which were || Với người dùng "who", không dùng "which".
+- whom were || "whom" là tân ngữ; ở đây cần chủ ngữ của "were".
+E Câu chẻ: "It was not X, nor Y, but his own two officers... who were to blame".
+K Gạch phần chen "neither of whom...". "who" nối với "officers": số nhiều và làm chủ ngữ.
+#FSS H
+P The choir has sung in the same cold church every winter since 1880. By the time the new heating is switched on next December, its members ______ in their overcoats for almost a century and a half.
++ will have been singing
+- have been singing || Mốc "By the time... next December" ở tương lai: cần tương lai hoàn thành.
+- had been singing || Quá khứ hoàn thành không hợp với mốc tương lai.
+- are singing || Hiện tại tiếp diễn không đi với "for almost a century and a half" tính đến một mốc tương lai.
+E "By the time + hiện tại (nghĩa tương lai)", "for..." → "will have been singing".
+#FSS X
+P The gold cup that the divers brought up had lain on the seabed for four hundred years without changing color. Cleaned of its thin coat of sand, ______
++ it looked as though it had been dropped the day before.
+- the divers thought that it might have been dropped the day before. || "Cleaned of sand" là cái cốc, không phải thợ lặn.
+- there was nothing to show that it had not been dropped the day before. || "there" không thể là vật được lau sạch.
+- its color was that of a cup that had been dropped the day before. || "its color" không phải vật được lau cát.
+E Vật "cleaned" = cái cốc = "it" làm chủ ngữ.
+K "its color" chứa chữ "its" nhưng chủ ngữ lại là "color": bẫy quen thuộc của dạng này.
+#TRA X
+P A perfumer's work is to make one smell out of eighty. An amateur, given the same bottles, will mix together everything that is pleasant, and the result smells of nothing in particular. The professional adds a trace of something foul. ______ it is the foulness, too faint to be noticed, that lets one notice all the rest.
++ Oddly enough,
+- For all that, || Câu sau GIẢI THÍCH vì sao cho thêm mùi khó chịu, không nhượng bộ.
+- To the amateur, || Đây là hiểu biết của người trong nghề, không phải của tay mơ.
+- Once again, || Không có việc nào lặp lại.
+E Mùi hôi mà lại làm nổi các mùi khác: điều LẠ LÙNG nhưng đúng.
+K "too faint to be noticed, that lets one notice": một nghịch lý. Cụm chuyển tiếp báo trước điều bất ngờ.
+#TRA H
+P The funicular that climbs the hill has two cars, joined by a single cable that runs over a wheel at the top. As one comes down, its weight pulls the other up. The motor has little to do except to overcome the friction. ______ it uses less power in a day than the bus that climbs the same hill uses in an hour.
++ Accordingly,
+- Nevertheless, || Tốn ít điện là KẾT QUẢ của cách thiết kế, không phải điều trái lại.
+- Alternatively, || Không nêu một lựa chọn khác.
+- Meanwhile, || Không phải việc xảy ra song song.
+E Hai xe cân nhau → động cơ làm ít → VÌ THẾ tốn ít điện.
+#TRA X
+P We like to say that a great novel could not have been otherwise. The manuscripts say something else. The heroine was at first a hero, the last chapter stood for two years in the middle, and the line that everybody quotes was added in pencil by a friend. ______ the sense that nothing could be changed is not what the writer began with. It is the thing that took her longest to make.
++ To judge from them,
+- To agree with them, || Bản thảo không có ý kiến để "đồng ý"; câu này rút ra kết luận từ bằng chứng.
+- In spite of them, || Kết luận dựa VÀO bản thảo, không bất chấp chúng.
+- Long before them, || Không có quan hệ thời gian.
+E "them" = các bản thảo. Câu cuối là kết luận RÚT RA TỪ bản thảo.
+K Xác định "them" chỉ gì, rồi hỏi: câu sau dựa vào hay chống lại nó?
+#SYN X
+N Pony Express riders carried mail between Missouri and California in 1860 and 1861.
+N A letter took about ten days to cross 1,900 miles.
+N At first, it cost five dollars to send a letter of half an ounce, which was several days' pay for a worker.
+N The service closed in October 1861, two days after a telegraph line across the country was finished.
+N Its owners lost about 200,000 dollars.
+Q The student wants to challenge the popular idea that the Pony Express was an important service for ordinary people. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ To send a single light letter by the Pony Express at first cost five dollars, which was several days' pay for a worker.
+- The Pony Express, which carried letters 1,900 miles in about ten days, closed in October 1861 after losing about 200,000 dollars. || Nói thất bại kinh doanh, không nói người THƯỜNG có dùng được không.
+- The Pony Express lasted only from 1860 to 1861, when a telegraph line across the country was finished. || Cho thấy nó ngắn ngủi, chưa bác ý "cho người bình thường".
+- The riders of the Pony Express were able to carry a letter from Missouri to California in only about ten days. || Làm dịch vụ nghe ấn tượng hơn.
+E "ordinary people": giá năm đô la = mấy ngày lương → người thường KHÔNG kham nổi.
+K Tách nhận định bị bác: "important" và "for ordinary people". Chi tiết nào đánh đúng chữ "ordinary"?
+#SYN H
+N The Sargasso Sea lies in the Atlantic Ocean and has no coasts.
+N It is bounded by four ocean currents.
+N Floating seaweed called sargassum gives the sea its name.
+N European and American eels travel thousands of kilometers to lay their eggs there.
+N No one has ever seen eels laying eggs in the Sargasso Sea.
+Q The student wants to explain what makes the Sargasso Sea different from other seas. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Unlike other seas, which have coasts, the Sargasso Sea is bounded only by ocean currents.
+- The Sargasso Sea, which lies in the Atlantic Ocean, takes its name from a floating seaweed called sargassum. || Nói nguồn gốc tên, không nêu điểm khác với biển khác.
+- European and American eels travel thousands of kilometers to lay their eggs in the Sargasso Sea. || Nói về lươn; không so với các biển khác.
+- No one has ever seen eels laying eggs in the Sargasso Sea, although they travel there from Europe and America. || Vẫn nói về lươn.
+E Khác mọi biển: KHÔNG CÓ BỜ, chỉ có dòng hải lưu bao quanh.

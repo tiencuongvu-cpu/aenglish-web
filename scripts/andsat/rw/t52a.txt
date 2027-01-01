@@ -1,0 +1,239 @@
+#WIC H
+P A visitor to Scotland who gives a family name in a wool shop will be shown that family's tartan, and will often be told that it was worn in battle six hundred years ago. It was not. Patterned cloth is old in the Highlands, but until about 1800 people seem to have worn whatever colors the local weaver liked and could dye. The custom of one pattern to each clan was largely the work of cloth merchants and romantic writers in the following century. The tartans are handsome, and by now they are genuinely loved. Only their great age is ______.
++ spurious
+- remarkable || Nếu tuổi đời "đáng kinh ngạc" thì là có thật; đoạn văn nói "It was not".
+- irrelevant || Đoạn không nói tuổi không quan trọng mà nói nó KHÔNG THẬT.
+- uncertain || Tác giả nói rõ: tục này có từ thế kỷ 19, không phải chưa chắc.
+E "It was not", tục này do thương nhân thế kỷ sau tạo ra → tuổi sáu trăm năm là GIẢ (spurious).
+#WIC H
+P Sugar planters in Hawaii brought in the mongoose in 1883 to rid their fields of rats. The mongoose is a quick and greedy hunter, and on paper the plan was excellent. But rats are active mostly at night, and mongooses hunt by day. The two animals shared the cane fields for years and seldom met. The mongooses turned instead to the eggs of birds that nest on the ground, several of which are now rare. What the planters had failed to look into was not the animal's appetite but its ______.
++ schedule
+- courage || Không có chi tiết nào nói cầy nhát gan.
+- speed || "a quick and greedy hunter": tốc độ không phải vấn đề.
+- diet || Gần nghĩa với "appetite" đã bị loại trong câu; vấn đề là giờ giấc.
+E Chuột hoạt động đêm, cầy săn ban ngày → điều không tìm hiểu là GIỜ GIẤC (schedule).
+#WIC X
+P Film lovers who despise dubbing have a strong case. An actor's voice is half of the performance, and no stranger speaking in a studio can give it back. Subtitles leave the voice alone. What these viewers rarely mention is that a person who is reading the bottom of the screen is not looking at the rest of it, and that a good third of what was said has been cut to make the lines fit. Each method takes something away. The preference for subtitles is perfectly reasonable, but it is a choice between losses, and its defenders would do well to be less ______.
++ sanctimonious
+- apologetic || Họ đang tự tin quá, không phải xin lỗi quá.
+- ambivalent || "despise": họ rất dứt khoát, không lưỡng lự.
+- imaginative || Không có gì liên quan đến trí tưởng tượng.
+E Họ "despise" lồng tiếng mà lờ đi cái mất của phụ đề → nên bớt tỏ ra mình CAO HƠN (sanctimonious).
+K "would do well to be less ___": chỗ trống là một tật mà họ ĐANG có. Tật gì? Coi thường bên kia trong khi lựa chọn của mình cũng có mất mát. Loại từ trái với thái độ "despise".
+#WIC X
+P At Knossos, on the island of Crete, the archaeologist Arthur Evans did not only dig up a palace; he rebuilt parts of it. Where wooden columns had rotted away, he put up new ones of concrete and painted them red. Where a few flakes of a wall painting were left, his artists supplied the remainder. Visitors who stand in front of the results are moved by them, and they should be told that much of what moves them is about a hundred years old. Evans was learned, and his guesses were seldom foolish. But he set them in concrete, and concrete does not look ______.
++ tentative
+- expensive || Chi phí không phải điều đang bàn.
+- ancient || Vấn đề ngược lại: khách tưởng nó cổ xưa; và ý "guesses" cần từ nói về sự CHẮC CHẮN.
+- permanent || Ngược: bê tông trông rất vĩnh viễn.
+E Ông chỉ ĐOÁN, nhưng đúc thành bê tông thì trông như điều chắc chắn → bê tông không có vẻ "tạm đoán" (tentative).
+K "But he set THEM in concrete": "them" = guesses. Chỗ trống phải là tính chất mà một phỏng đoán nên lộ ra, nhưng bê tông lại che mất. Đừng bị "a hundred years old" kéo về "ancient".
+#WIC X
+P Most memories arrive with something attached: a place, a year, a voice. Déjà vu arrives with nothing. A person walks into a strange kitchen and is suddenly certain of having stood in it before, and no amount of searching turns up the occasion. One theory holds that the brain keeps two separate records, one of what happened and one of whether a thing is familiar, and that the second sometimes speaks when the first is silent. On this view the feeling is not a faded memory at all. It is a sense of recognition that is entirely ______.
++ unwarranted
+- involuntary || Mọi cảm giác quen đều tự đến; không phải điều thuyết này nói.
+- incomplete || "not a faded memory at all": không phải ký ức thiếu sót mà là không có ký ức nào.
+- universal || Không nói ai cũng gặp.
+E Cảm giác quen lên tiếng khi không hề có ký ức nào phía sau → KHÔNG CÓ CƠ SỞ (unwarranted).
+K Câu trước chỗ trống loại một cách hiểu: "not a faded memory at all". Vì thế "incomplete" (ký ức phai, thiếu) bị loại ngay. Còn lại: nhận ra mà không có gì để nhận ra.
+#TSP H
+P The following text is from William Wordsworth's poem "Nutting," published in 1800. The speaker, as a boy, has found a clump of hazel trees that nobody has touched. / Then up I rose, / And dragged to earth both branch and bough, with crash / And merciless ravage: and the shady nook / Of hazels, and the green and mossy bower, / Deformed and sullied, patiently gave up / Their quiet being:
+Q Which choice best describes the main purpose of the text?
++ To present the boy's act as violence against something that could not resist
+- To celebrate the strength and energy that the boy discovers in himself outdoors || "merciless ravage", "Deformed and sullied" là lời lên án, không phải ca ngợi sức lực.
+- To describe the care with which the boy gathers nuts from trees that are hard to reach || Cậu bẻ gãy cành với "crash", không hề cẩn thận.
+- To suggest that the trees will soon grow back in spite of what the boy has done to them || Không có ý cây mọc lại.
+E "merciless ravage" ↔ "patiently gave up / Their quiet being": cái hung bạo đối với thứ HIỀN LÀNH, không chống cự.
+#TSP X
+P For decades hardly any professional hockey player wore a helmet, and it was usually said that such men were simply reckless. Yet when players were asked, some of them gave a different account. One told a magazine that it was foolish not to wear a helmet and that he did not wear one because the other men did not. **What kept the players bareheaded was not what they thought of helmets but what they thought of one another.** A player who put one on alone would lose a little of his view of the ice, and he might be taken for a coward. If everyone had to put one on, no one would lose anything. In 1979 the league began to require them.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It sets aside a common explanation of a behavior in favor of another, which the text goes on to spell out.
+- It sums up a common explanation of a behavior, which the text goes on to support with a player's own words. || Lời giải thích phổ biến là "liều lĩnh"; câu in đậm BÁC nó, và lời cầu thủ đứng trước chứ không sau.
+- It criticizes the players for a behavior that the text goes on to show was both foolish and dangerous. || Tác giả giải thích, không trách.
+- It describes a disagreement among the players that the text goes on to say was settled by the league. || Không có tranh cãi giữa các cầu thủ.
+E "not what they thought of helmets but what they thought of one another": bỏ cách giải thích cũ, đưa cách mới; câu sau nói rõ: đội một mình thì thiệt, cùng đội thì không ai thiệt.
+K Cấu trúc "not A but B" trong câu in đậm = gạt A, đặt B. Kiểm tra A có ở phía trước không (có: "simply reckless") và B có được triển khai phía sau không (có).
+#CTC X
+P1 In 1845 Sir John Franklin sailed into the Arctic with 129 men, and none came back. In the 1980s the bodies of three of them, preserved in the ice, were found to contain a great deal of lead. The expedition had carried thousands of cans of food that were sealed with it. Lead dulls the mind. Here, surely, is why well-equipped officers made one bad decision after another.
+P2 It was the lead in the bones that made the headlines. Less was said of a later comparison. Sailors of the same navy who were buried in the Caribbean, and who never saw a can from Franklin's stores, had lead in their bones too, and Franklin's men did not on the whole have strikingly more of it. Everyone in that age drank from lead pipes and ate from dishes that contained it.
+Q Based on the texts, how would the author of Text 2 most likely characterize the reasoning in Text 1?
++ It treats as peculiar to Franklin's men a condition that they shared with many others who met no such end.
+- It overstates the amount of lead that was found in the bodies of Franklin's men when they were examined. || Text 2 không nghi ngờ con số; nói người khác cũng nhiều như vậy.
+- It fails to consider that the lead in the bodies might have entered them after the men had died in the ice. || Không được nhắc đến.
+- It assumes that the officers made bad decisions although no record of their decisions has survived. || Text 2 không bàn về các quyết định.
+E Thủy thủ khác, không đi cùng, cũng nhiều chì như thế mà không gặp kết cục ấy → chì không phải điều RIÊNG của đoàn Franklin.
+K Muốn A giải thích B thì A phải khác thường ở nơi có B. Text 2 đưa nhóm so sánh: có A mà không có B. Tìm đáp án nói đúng ý "có chung với người khác".
+#CID H
+P The following text is from Olaudah Equiano's 1789 autobiography. As a boy, Equiano was enslaved and was taken to sea by an English officer. Dick was another boy on the ship. I had often seen my master and Dick employed in reading; and I had a great curiosity to talk to the books, as I thought they did; and so to learn how all things had a beginning: for that purpose I have often taken up a book, and have talked to it, and then put my ears to it, when alone, in hopes it would answer me; and I have been very much concerned when I found it remained silent.
+Q Based on the text, what did the young Equiano believe about his master and Dick?
++ They were holding a conversation with the books that they read.
+- They were hiding from him the things that they learned from books. || Cậu lo vì sách im lặng, không nghi ai giấu mình.
+- They did not understand the books as well as they pretended to. || Cậu tưởng sách đang trả lời họ.
+- They read aloud to each other because they were lonely at sea. || Không nói họ cô đơn; "when alone" là nói về cậu.
+E "to talk to the books, as I thought THEY did" → cậu tin hai người kia đang nói chuyện với sách.
+#CID X
+P Teotihuacan, in the highlands of Mexico, was one of the largest cities in the world around the year 400, and we do not know what its people called it or who ruled them. That is unusual. The Maya cities to the south are full of kings in stone, with their names and the dates of their victories. At Teotihuacan there are murals of priests and gods and jaguars, and the faces of the human figures are so much alike that they might be one person. Nearly everyone in the city, meanwhile, lived in solid apartment buildings with plaster floors. Some archaeologists think that power there was shared among several people. Others think that there was a king, and that he preferred not to be seen.
+Q According to the text, what do the two groups of archaeologists disagree about?
++ Whether the lack of portraits of rulers at Teotihuacan means that the city had no single ruler
+- Whether the people of Teotihuacan were ruled for a time by kings from the Maya cities to the south || Maya chỉ được nhắc để so sánh.
+- Whether the human figures in the murals of Teotihuacan were meant to show one person or many || "might be one person" chỉ nói mặt giống nhau; không phải điều hai nhóm tranh cãi.
+- Whether the apartment buildings of Teotihuacan were built for ordinary people or for the city's priests || "Nearly everyone in the city": không tranh cãi.
+E Cùng một dữ kiện (không có hình vua): nhóm 1 → quyền lực chia sẻ; nhóm 2 → có vua nhưng giấu mặt.
+K Khi hai nhóm cùng nhìn một bằng chứng, điều họ bất đồng là Ý NGHĨA của bằng chứng ấy. Viết: "không có chân dung vua → không có vua?" Nhóm 1 nói có, nhóm 2 nói không.
+#COT X
+P Katydids sing by rubbing their wings together, and in some rain forests they sing very little: a few short chirps in an entire night. One explanation is that bats, which find katydids by listening for them, make longer songs too dangerous. Ecologist Ines Roca doubts this. She argues that singing is hard work and that katydids in forests with little to eat simply cannot afford much of it.
+Q Which finding, if true, would most directly support Roca's argument over the other explanation?
++ Katydids that were fed extra food in a large cage sang for much longer each night, even though bats could be heard flying around the cage.
+- Katydids in forests with many bats sang for less time each night than katydids of the same kind did on an island that had no bats. || Ủng hộ giả thuyết về dơi.
+- Katydids that sang for longer each night lost more weight by the morning than katydids that sang for a shorter time did. || Cho thấy hát tốn sức, nhưng cả hai bên đều có thể chấp nhận; không loại được lý do dơi.
+- Katydids stopped singing at once when a recording of a bat was played near them and did not begin again for several minutes. || Ủng hộ giả thuyết về dơi.
+E Cho ăn thêm → hát nhiều hơn DÙ dơi vẫn ở đó → thức ăn quyết định, không phải dơi.
+K "support A over B": tìm tình huống thay đổi điều A nói (thức ăn) mà GIỮ NGUYÊN điều B nói (dơi). Đáp án thứ ba chỉ chứng minh tiền đề của Roca, chưa phân thắng bại.
+#COT H
+P "The Village" is a 1783 poem by George Crabbe about the lives of poor farm workers. Poets of the time often described village life as peaceful and happy. According to one critic, Crabbe presents himself as a more honest observer of country life than the poets who came before him.
+Q Which quotation from "The Village" most effectively illustrates the critic's claim?
++ "I paint the Cot, / As Truth will paint it, and as Bards will not:"
+- "Lo! where the heath, with withering brake grown o'er, / Lends the light turf that warms the neighbouring poor;" || Tả cảnh nghèo, không nhắc đến nhà thơ khác.
+- "Rank weeds, that every art and care defy, / Reign o'er the land, and rob the blighted rye:" || Tả cỏ dại, không so với ai.
+- "There poppies nodding, mock the hope of toil; / There the blue bugloss paints the sterile soil;" || Cũng chỉ tả đất cằn; "paints" ở đây là hoa tô màu cho đất.
+E "As Truth will paint it, and as Bards will NOT": tôi vẽ đúng sự thật, các thi sĩ khác thì không.
+#COQ X
+P A company asked whether its employees would sign up to donate their organs after death. In some offices, new workers had to check a box to join the program; in others, they were in the program unless they checked a box to leave it. Membership was far higher in the second kind of office, and the company announced that its workers were generous. A sociologist who studied the figures was more careful. Each worker was also asked, a month later, whether he or she was a member. She concluded that high membership in the second kind of office was largely a matter of not noticing, because ______
+T Workers Asked About the Donor Program (out of 100 in each kind of office)
+R Kind of office | Members | Members who knew that they were members | Nonmembers who knew that they were not
+R Check a box to join | 31 | 30 | 52
+R Check a box to leave | 84 | 35 | 14
+Q Which choice most effectively uses data from the table to complete the text?
++ 84 workers in offices of the second kind were members but only 35 of them knew it, which is close to the 30 who knew that they were members in offices of the first kind.
+- 84 workers in offices of the second kind were members, compared with only 31 in offices of the first kind, although the two kinds of office had the same number of workers. || Chỉ nêu lại con số công ty dùng để khen nhân viên hào phóng.
+- 14 of the nonmembers in offices of the second kind knew that they were not members, which is far fewer than the 52 nonmembers who knew this in offices of the first kind. || Nói về người KHÔNG tham gia; không giải thích vì sao số thành viên cao.
+- 30 of the 31 members in offices of the first kind knew that they were members, which shows that workers who checked a box seldom forgot that they had done so. || Chỉ nói về loại văn phòng thứ nhất.
+E 84 thành viên nhưng chỉ 35 người BIẾT; số người biết ở hai loại gần bằng nhau (35 và 30) → phần tăng thêm là người không để ý.
+K Kết luận gồm "high membership in the second kind" + "not noticing". Đáp án phải có cột "Members" VÀ cột "knew" của đúng hàng hai.
+#INF H
+P A lake sturgeon may live for more than a hundred years, and a female does not lay eggs until she is about twenty-five. In the 1870s, fishermen on the Great Lakes began to catch sturgeon in enormous numbers. For more than a decade the catch stayed high, and officials took this as a sign that the lakes could supply as many as anyone wanted. Then it collapsed. The fish that had been filling the nets for all those years had hatched long before the fishing began. What the officials had taken for a healthy supply of young fish was ______
+Q Which choice most logically completes the text?
++ a stock of old fish that was being used up and not replaced.
+- a group of young fish that had swum in from other lakes. || "had hatched long before the fishing began": không phải cá non, không nói từ hồ khác.
+- a catch that the fishermen had reported as larger than it was. || Số cá bắt được là thật ("filling the nets").
+- a kind of fish that laid its eggs at an earlier age than sturgeon. || Đoạn chỉ nói về cá tầm.
+E Cá trong lưới đều nở từ TRƯỚC khi bắt đầu đánh bắt; cá cái 25 tuổi mới đẻ → đang tiêu dần vốn cũ, chưa có lứa thay.
+#INF X
+P When a letter could not be delivered by airplane, film could do the job. During the Second World War, American soldiers wrote to their families on special forms, which were photographed, flown home as tiny negatives, and printed again. Historians who studied the finished letters noticed that they were shorter and more cheerful than letters from earlier wars, and some concluded that the new soldiers were more private about their fears. But a form had room for only about a hundred words, and the soldiers knew that a clerk would photograph each one and a censor would read it. Ordinary letters from the same war, sent by ship, were long and often frightened. The historians had, it appears, ______
+Q Which choice most logically completes the text?
++ mistaken the limits of a medium for the character of the people who used it.
+- relied on letters that the soldiers' families had shortened before they saved them. || Thư ngắn vì mẫu giấy, không phải gia đình cắt.
+- overlooked the fact that soldiers in earlier wars had also been censored. || Không có dữ kiện về kiểm duyệt trong các cuộc chiến trước.
+- assumed that the cheerful letters and the frightened ones came from the same soldiers. || Họ không hề biết hoặc không so với thư gửi tàu.
+E Cùng những người lính ấy, viết thư thường thì dài và sợ hãi → ngắn, vui là do TỜ MẪU, không phải do tính cách.
+K Mẫu suy luận "biến số thứ ba": họ quy khác biệt cho NGƯỜI, đoạn văn cho thấy nguyên nhân là PHƯƠNG TIỆN (hết chỗ, có người đọc). Đáp án phải nêu cả hai: cái nhầm và cái đúng.
+#BOU H
+P Sofonisba Anguissola was about twenty when she drew a laughing girl and sent the drawing to Michelangelo. He replied that a crying child would have been harder to ______ she sent him a picture of her little brother being bitten by a crayfish.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ draw; in answer,
+- draw, in answer, || Hai câu đủ chỉ nối bằng phẩy → comma splice.
+- draw in answer; || "in answer" bị gắn vào câu trước: "khó vẽ để trả lời" vô nghĩa.
+- draw in answer, || Vừa sai nghĩa vừa là comma splice.
+E "He replied that…" ; "she sent him…" là hai câu đủ → chấm phẩy, rồi "in answer," mở đầu câu sau.
+#BOU H
+P Millipedes do not have a thousand legs, and for a long time no one had found one that came close. Then, in 2020, in a hole that miners had drilled sixty meters into the ground in Western ______ a biologist pulled up a pale thread of an animal with 1,306.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ Australia,
+- Australia; || Phần trước chỉ là cụm mở đầu, không phải câu đủ.
+- Australia || Cụm mở đầu dài cần phẩy trước chủ ngữ "a biologist".
+- Australia: || Hai chấm cần câu đủ đứng trước.
+E "Then, in 2020, in a hole… in Western Australia," là cụm mở đầu; chủ ngữ chính là "a biologist".
+#BOU X
+P The sculptor Louise Nevelson collected what other people left on the sidewalk—chair legs, banisters, the lids of ______ and painted all of it black, so that no one looking at her great walls of boxes would see furniture before seeing shadow.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ crates—
+- crates, || Mở bằng gạch dài thì phải đóng bằng gạch dài.
+- crates; || Chấm phẩy không đóng được cụm chen và cắt rời "and painted".
+- crates || Thiếu dấu đóng cụm chen.
+E Cụm chen mở bằng "—" sau "sidewalk" → đóng bằng "—" trước "and painted".
+K Che phần giữa hai gạch: "collected what other people left on the sidewalk and painted all of it black". Câu chạy trơn → đúng là cụm chen, và hai đầu phải cùng một loại dấu. Các dấu phẩy bên trong danh sách là mồi nhử.
+#BOU X
+P Lord Kelvin calculated in the 1860s that the Earth was no more than a few hundred million years old. His arithmetic was sound. What he could not have known was that the planet makes heat of its ______ from radioactive elements that no one would discover until the end of the century.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ own
+- own; || Sau chấm phẩy phải là câu đủ; "from radioactive elements…" chỉ là cụm giới từ.
+- own. || Phần sau thành câu cụt.
+- own: || Hai chấm tách động từ "makes heat" khỏi cụm chỉ nguồn nhiệt; không phải danh sách hay lời giải thích trọn vẹn.
+E "makes heat of its own from radioactive elements" là một mạch liền → không dấu.
+K Ba đáp án sai đều cắt trước "from". Hỏi: "from…" có gắn trực tiếp với động từ không? "makes heat FROM elements" – có. Vậy không được cắt.
+#FSS H
+P Among the objects that came out of an old cistern beneath the farmhouse, which the new owners had expected to find empty, ______ a child's shoe, two glass bottles, and a stone lion no larger than a cat. Nobody could say who had put them there.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ were
+- was || Chủ ngữ đứng SAU: "a shoe, two bottles, and a lion" → số nhiều.
+- being || Câu thiếu động từ chính.
+- had || "had a child's shoe" biến cụm "Among…" thành chủ ngữ, sai.
+E Câu đảo ngữ: "Among the objects… were [shoe, bottles, lion]" → số nhiều.
+#FSS X
+P Unlike most plants of its size, ______ The leaves are covered with sticky hairs that bend slowly over an insect, and the soft parts of the animal are dissolved and absorbed over several days. The plant can therefore live in wet, poor ground where little else will grow.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ the sundew takes much of its nitrogen from the bodies of insects.
+- much of the sundew's nitrogen comes from the bodies of insects. || So "nitrogen" với "plants": sai đối tượng.
+- the bodies of insects supply the sundew with much of its nitrogen. || So "bodies" với "plants".
+- there is much nitrogen that the sundew takes from the bodies of insects. || "there" không phải thứ được so với "plants".
+E "Unlike most plants" → ngay sau dấu phẩy phải là một CÂY: the sundew.
+K Với "Unlike X,", hỏi: cái gì KHÁC X? Phải cùng loại với X. Ba đáp án sai đều nói đúng sự thật nhưng đặt sai danh từ vào vị trí chủ ngữ.
+#FSS H
+P The radio drama was supposed to have died in the 1950s, when families moved their chairs to face the television. It had not died so much as gone quiet. Now that millions of people wear headphones on the way to work, writers ______ for the ear again, and some of them have never seen a script from the earlier age.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ are writing
+- wrote || "Now that… wear" → hiện tại.
+- had written || Quá khứ hoàn thành không hợp với "Now".
+- would write || Không có điều kiện hay quá khứ.
+E "Now that millions of people wear…" → việc đang diễn ra: are writing.
+#TRA H
+P The quince is a hard, yellow fruit that smells wonderful and cannot be eaten raw. Cooked slowly with sugar, it turns pink and soft, and in the 1700s there was a quince tree behind almost every farmhouse in New England. A cook could set a jelly with quince and with very little else. In the 1890s, powdered gelatin began to be sold cheaply in packets. ______ the trees behind the farmhouses were cut down, and today few Americans have tasted the fruit.
+Q Which choice completes the text with the most logical transition?
++ One by one,
+- By comparison, || Không so sánh hai thứ.
+- Even then, || Nghĩa "ngay cả lúc ấy" gợi điều bất ngờ; cây bị chặt là hệ quả dễ hiểu.
+- In the first place, || Không mở đầu danh sách lý do.
+E Gelatin rẻ → cây không còn cần → dần dần TỪNG CÂY bị chặt: "One by one" nối hợp nghĩa với "the trees".
+#TRA X
+P Gannets dive into the sea from thirty meters up and strike the water at nearly a hundred kilometers an hour. A person who did the same thing badly would break several bones. It is natural to suppose that the birds must be built of something stronger than we are. Their bones, when they are tested, turn out to be quite ordinary. ______ the shape of the head and neck, and the instant at which the wings are folded, spread the blow so evenly that no one part of the bird has to bear much of it.
+Q Which choice completes the text with the most logical transition?
++ Rather,
+- Moreover, || Câu sau không thêm vào ý "xương bình thường" mà thay thế lời giải thích sai.
+- Consequently, || Hình dạng đầu cổ không phải hệ quả của xương bình thường.
+- Granted, || Câu sau không phải sự nhượng bộ; nó là lời giải đúng.
+E Không phải vật liệu cứng hơn; ĐÚNG RA là hình dáng và thời điểm → bác lời giải cũ, đưa lời giải thay thế.
+K Mẫu ba bước: phỏng đoán (xương cứng) → bác (xương thường) → lời giải thật. Từ nối ở bước ba phải là "thay vào đó / đúng hơn là".
+#TRA H
+P Henry Bessemer announced in 1856 that he could turn iron into steel in half an hour by blowing air through it. Ironmasters paid large sums for the right to copy him, and the steel they made cracked like pottery. Bessemer had happened to use iron that contained almost no phosphorus, and theirs was full of it. He did not learn this for many months. ______ he was called a fraud in the newspapers, and he bought back the rights that he had sold.
+Q Which choice completes the text with the most logical transition?
++ In the meantime,
+- As a rule, || Không nói điều thường lệ.
+- For that matter, || Dùng để thêm ý ngang hàng; ở đây là quan hệ thời gian.
+- On the other hand, || Không có ý trái ngược với câu trước.
+E "He did not learn this for many months" → TRONG LÚC ĐÓ ông bị gọi là kẻ lừa đảo.
+#SYN H
+N In 1676 Ole Rømer used the moons of Jupiter to show that light takes time to travel.
+N In 1849 Hippolyte Fizeau measured the speed of light on the ground for the first time.
+N He sent a beam between the teeth of a spinning wheel to a mirror more than eight kilometers away.
+N At the right speed, the returning beam was blocked by the next tooth.
+N His result was about 5 percent higher than the value accepted today.
+Q The student wants to emphasize how Fizeau's method differed from Rømer's. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Whereas Rømer had relied on the moons of Jupiter, Fizeau studied light without looking at the sky, by sending a beam through a spinning wheel to a distant mirror.
+- Fizeau sent a beam of light between the teeth of a spinning wheel, and at the right speed the next tooth blocked the beam as it returned from the mirror. || Chỉ tả cách của Fizeau, không đối chiếu với Rømer.
+- Rømer showed in 1676 that light takes time to travel, and in 1849 Fizeau obtained a value that was about 5 percent higher than the one accepted today. || Nêu kết quả, không nêu khác biệt về PHƯƠNG PHÁP.
+- Although Rømer worked in 1676 and Fizeau worked in 1849, both of them found ways to show that light does not travel in an instant. || Nêu năm khác nhau và điểm giống.
+E "method differed": Rømer = nhìn mặt trăng của sao Mộc; Fizeau = bánh xe quay và gương trên mặt đất.
+#SYN X
+N Ravi Varma (1848–1906) was an Indian painter who worked in oils, in a European style.
+N He painted gods and heroes from Indian epics as if they were living people.
+N His original paintings hung mainly in the palaces of princes.
+N In 1894 he set up a press that printed cheap color copies of his pictures.
+N The prints were sold to families of every class, and many hung them in their homes to pray to.
+N Later critics complained that his style was borrowed from Europe.
+Q The student wants to answer the critics by arguing that Varma's art became a part of Indian life. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Critics have complained that Varma's style was borrowed from Europe, but families of every class in India hung cheap prints of his gods at home and prayed to them.
+- Critics have complained that Varma's style was borrowed from Europe, but his subjects were the gods and heroes of Indian epics, painted as if they were living people. || Đáp lại bằng ĐỀ TÀI Ấn Độ, chưa cho thấy tranh đi vào ĐỜI SỐNG.
+- Varma's paintings hung mainly in the palaces of princes until 1894, when he set up a press that printed color copies of his pictures at a low price. || Không nhắc lời phê bình, cũng chưa nói người dân dùng tranh thế nào.
+- Varma worked in oils, in a style that critics have called European, and his paintings of gods and heroes were admired by the princes who hung them in their palaces. || Chỉ nói giới quý tộc; lại như đồng ý với nhà phê bình.
+E Hai việc: nhắc lời chê (kiểu châu Âu) + bằng chứng tranh thành một phần đời sống (mọi tầng lớp treo ở nhà, cầu nguyện).
+K Đáp án thứ hai là bẫy mạnh nhất: cũng bắt đầu bằng lời chê, cũng có chữ "Indian". Nhưng mục tiêu là "part of Indian LIFE" → cần người dân LÀM gì với tranh, không phải tranh vẽ gì.

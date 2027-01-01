@@ -1,0 +1,227 @@
+#WIC E
+P A water strider is an insect that lives on top of ponds and slow streams. It does not swim, and it does not float like a boat with part of its body below the surface. It stands. Its long legs are covered with thousands of tiny hairs that hold air, and the air keeps the legs from getting wet. The insect can run across a whole pond, and when it reaches the other side its feet are still ______.
++ dry
+- heavy || Không nói gì về chân nặng lên.
+- missing || Chân vẫn còn nguyên; con vật đang chạy bằng chân.
+- hungry || Bàn chân không thể "đói".
+E Lớp lông giữ không khí "keeps the legs from getting wet" → qua hết ao mà chân vẫn KHÔ.
+#WIC E
+P In a hurdle race, runners jump over ten small gates on their way around the track. The gates are not fixed to the ground. Each one has a heavy foot on only one side, so that it tips over easily when a runner kicks it. Knocking one down costs a little time, but it is not against the rules, and the runner may go on. The gates are made this way so that a runner who hits one will not be badly ______.
++ hurt
+- paid || Không nói về tiền.
+- dressed || Không liên quan đến quần áo.
+- timed || Việc rào đổ không ảnh hưởng đến cách bấm giờ.
+E Rào đổ dễ khi bị chạm → người chạy va vào không bị ĐAU nặng.
+#WIC M
+P A sheet of carbon paper was thin, dark, and dirty to touch. A typist put it between two clean pages, and whatever was typed on the first page appeared on the second as well. For most of the twentieth century, this was how an office kept a record of the letters it sent out. Few young workers today have ever seen a sheet of it. Yet they use its name many times a day: the letters "cc" at the top of an email ______ "carbon copy."
++ stand for
+- argue against || Hai chữ cái không phản đối điều gì.
+- give up || "Từ bỏ" không hợp nghĩa.
+- depend on || Chữ viết tắt không "phụ thuộc" vào cụm từ; nó thay cho cụm từ.
+E "cc" là viết tắt của "carbon copy" → stand for = viết tắt cho, thay cho.
+#WIC M
+P In the early 1800s, one captain's "fresh breeze" was another captain's "gale," and a ship's log was hard to compare with any other. Francis Beaufort, an officer in the British navy, wanted something less ______. He made a list of numbers from zero to twelve and tied each one to what a sailor could plainly see, such as how many sails a large ship could safely carry. Two men on two different ships could now look at the same wind and write down the same number.
++ subjective
+- technical || Thang của ông còn có vẻ "kỹ thuật" hơn cách nói cũ.
+- expensive || Không nói về tiền.
+- familiar || Cách nói cũ quen thuộc, nhưng vấn đề là mỗi người hiểu một kiểu, không phải vì nó quen.
+E Vấn đề: mỗi thuyền trưởng gọi gió theo cảm nhận riêng (subjective). Thang số gắn với điều AI CŨNG nhìn thấy.
+#WIC H
+P Most of the footsteps, slamming doors, and breaking bones in a film are added later by people called Foley artists, and the real thing is seldom what they use. Snow under a boot is a bag of cornstarch squeezed by hand. A breaking bone is a stick of celery. When artists have put in a recording of real footsteps in real snow, they say, audiences have found it thin and ______. A lifetime of movies has taught us what snow ought to sound like, and snow does not.
++ unconvincing
+- deafening || "thin" (mỏng, nhẹ) trái với "chói tai".
+- unrehearsed || Khán giả nghe âm thanh, không đánh giá việc tập trước.
+- melancholy || Không nói gì đến nỗi buồn.
+E Phim đã dạy ta tiếng tuyết "phải" thế nào, mà tuyết thật lại không như vậy → âm thật nghe KHÔNG THẬT (unconvincing).
+#TSP M
+P The following text is from Willa Cather's 1918 novel "My Ántonia." The narrator has just come to live in Nebraska. As I looked about me I felt that the grass was the country, as the water is the sea. The red of the grass made all the great prairie the colour of wine-stains, or of certain seaweeds when they are first washed up. And there was so much motion in it; the whole country seemed, somehow, to be running.
+Q Which choice best states the main purpose of the text?
++ To show how the narrator experiences a landscape by comparing it to the sea
+- To explain why the narrator would prefer to live somewhere near the sea || Biển chỉ là hình ảnh so sánh, không phải nơi người kể muốn sống.
+- To describe how the grass of the prairie changes its color as the year passes || Chỉ tả màu đỏ lúc ấy, không theo mùa.
+- To suggest that the narrator is frightened by the size of the open country || Giọng ngỡ ngàng, không có dấu hiệu sợ hãi.
+E "as the water is the sea", "seaweeds", "motion" → tả thảo nguyên qua hình ảnh BIỂN.
+#TSP M
+P For almost two thousand years, a river was the strongest worker that most towns had. A waterwheel took the push of the moving water and passed it along to a heavy stone, and the stone turned wheat into flour. **The wheel did not care what it turned.** In time people used the same power to saw logs, to hammer iron, and to beat rags into paper. A town with a good stream could have five or six trades working beside it, all of them driven by the same water.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It presents an idea that the examples in the next sentence support.
+- It points out a weakness that made waterwheels difficult to use. || "did not care" ở đây là ưu điểm: quay gì cũng được.
+- It corrects a mistaken belief about how waterwheels ground wheat into flour. || Không có niềm tin sai nào được nêu.
+- It introduces a reason that towns stopped depending on their rivers. || Các ví dụ sau cho thấy thị trấn càng dùng sức nước nhiều hơn.
+E Câu in đậm: bánh xe quay được BẤT CỨ thứ gì. Câu sau cho ví dụ: cưa gỗ, rèn sắt, làm giấy.
+#CTC M
+P1 The guide dog is the best help a blind person can have. A cane finds a step only when it touches it, but a dog sees the step, the bicycle, and the low branch, and walks around all three. Owners say they move faster with a dog than they ever did with a cane, and that strangers stop to talk to them more often.
+P2 People who train with a guide dog are often surprised by how much the dog leaves to them. The dog does not know the way to the bank. Its owner must know it and must give each command in turn. A dog must also be fed, walked, and brushed on days when its owner is tired or ill. For some people it is exactly right, and for others a cane is.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in the first sentence of Text 1?
++ By saying that whether a dog is the best help depends on the person who would be using it
+- By saying that a dog is less able than a cane to find steps and low branches || Text 2 không so khả năng phát hiện vật cản.
+- By saying that guide dogs should be trained to learn the way to places such as banks || Text 2 chỉ nói chủ phải biết đường, không đòi dạy chó việc đó.
+- By saying that most owners become unhappy with their dogs after a short time || Text 2 nói "surprised", không nói phần lớn không hài lòng.
+E Câu cuối Text 2: với người này chó là đúng, với người khác gậy mới đúng → TÙY NGƯỜI.
+#CID E
+P The following text is from Elizabeth Gaskell's novel "Wives and Daughters," first published in the 1860s. In that room there was a bed, and in that bed there lay a little girl; wide awake and longing to get up, but not daring to do so for fear of the unseen power in the next room—a certain Betty, whose slumbers must not be disturbed until six o'clock struck, when she wakened of herself "as sure as clockwork," and left the household very little peace afterwards.
+Q According to the text, why does the little girl stay in bed?
++ She is afraid of waking someone in the next room.
+- She is too tired to get up so early in the morning. || "wide awake": em tỉnh hẳn rồi.
+- She is waiting for a clock to wake the rest of the house. || Betty tự thức lúc sáu giờ; em ở yên vì sợ Betty.
+- She is hiding because she has done something wrong. || Không nói em làm gì sai.
+E "not daring to do so for fear of… Betty, whose slumbers must not be disturbed" → sợ đánh thức Betty.
+#CID M
+P In some ant colonies of the dry American Southwest, a few of the workers never leave the nest. They hang from the ceiling of a room deep underground, and the other workers feed them nectar until their bodies swell to the size of a grape. They are the colony's food store. When the rains fail and there are no flowers, a hungry ant goes to one of these swollen sisters and strokes her with its antennae, and she gives up a drop. Scientists call them honeypot ants, and one may hang in the same spot for months.
+Q Which choice best states the main idea of the text?
++ Some ants serve their colony by storing food in their own bodies for times when it is scarce.
+- Some ants grow very large because they eat food that the rest of the colony needs. || Chúng được các kiến khác cho ăn để dự trữ, không giành phần.
+- Ants that live in dry places can go without food for longer than other ants can. || Không so sánh như vậy; kiến đói vẫn phải xin ăn.
+- Ants in the American Southwest dig deep nests in order to stay out of the heat. || Không nói lý do đào tổ sâu.
+E Cả đoạn: vài kiến thợ làm "kho thức ăn" sống, nhả ra khi hạn hán.
+#COT M
+P A jumping spider hunts without a web. It sees its prey, creeps close, and leaps. Its two large front eyes see sharply, but only a narrow part of the world at a time. Its six smaller eyes see almost all the way around, though less clearly. Biologist Lena Ortiz claims that the smaller eyes tell the spider where to point the larger ones.
+Q Which finding, if true, would most directly support Ortiz's claim?
++ When the smaller eyes were covered with paint, spiders did not turn toward insects that moved beside them, but they still leaped at insects in front.
+- When the larger eyes were covered with paint, spiders often leaped at small stones and leaves as well as at insects. || Nói mắt LỚN dùng để nhận ra con mồi, không nói mắt nhỏ chỉ hướng.
+- Spiders with larger bodies could leap farther and could catch larger insects than spiders with small bodies could. || Không liên quan đến mắt.
+- Spiders turned toward insects that moved more quickly than they turned toward insects that stayed still. || Không cho biết mắt nào làm việc đó.
+E Muốn chứng minh mắt nhỏ báo hướng: che mắt NHỎ thì nhện không quay về phía con mồi nữa, trong khi mắt lớn vẫn làm việc bình thường.
+#COT M
+P "The Solitude of Alexander Selkirk" is a 1782 poem by William Cowper. The speaker is a man who has been left by himself on an island. In the poem, Cowper shows that being alone has made even ordinary things feel strange to the speaker: ______
+Q Which quotation from the poem most effectively illustrates the claim?
++ "Never hear the sweet music of speech; / I start at the sound of my own."
+- "I am monarch of all I survey, / My right there is none to dispute;" || Nói ông làm chủ cả đảo, không phải điều bình thường trở nên lạ.
+- "I am lord of the fowl and the brute." || Cũng là ý "làm chủ" muông thú.
+- "Better dwell in the midst of alarms, / Than reign in this horrible place." || Nói ông ghét nơi này, không nêu điều quen thuộc nào thành lạ.
+E Giọng nói của chính mình là điều bình thường nhất, vậy mà ông GIẬT MÌNH (start) khi nghe thấy.
+#COQ M
+P A river is fresh and the sea is salty, and in an estuary the two meet. Salt water is heavier than fresh water, so it does not simply mix in. A student measured the salt in an estuary at two depths at four places along its length. She concluded that at every place the water near the bottom was saltier than the water at the surface, but that the difference was greatest in the middle of the estuary, where ______
+T Salt in the Water of an Estuary (grams per kilogram)
+R Distance from the sea | At the surface | Near the bottom
+R 1 km | 29 | 33
+R 6 km | 12 | 27
+R 11 km | 5 | 18
+R 16 km | 1 | 2
+Q Which choice most effectively uses data from the table to complete the statement?
++ the water 6 km from the sea had 12 grams of salt at the surface and 27 near the bottom.
+- the water 1 km from the sea had 29 grams of salt at the surface and 33 near the bottom. || Chênh chỉ 4, và là nơi sát biển chứ không ở giữa.
+- the water near the bottom had 33 grams of salt at 1 km from the sea and 2 grams at 16 km. || So hai NƠI ở đáy, không so đáy với mặt.
+- the water 11 km from the sea had 5 grams of salt at the surface and 27 near the bottom. || Đọc sai bảng: ở 11 km, đáy là 18; 27 là của 6 km.
+E Chênh lệch: 4, 15, 13, 1. Lớn nhất là 15 ở 6 km (12 và 27).
+#INF M
+P A camera on a country road showed that drivers slowed down for a sign with a picture of a deer on it, but only for the first few weeks after the sign was put up. After that they passed it at their usual speed. On a second road, the same sign was covered for most of the year and was uncovered only in the two months when deer cross most often. There, drivers slowed down every year when the sign appeared. These results suggest that a warning sign may work best when ______
+Q Which choice most logically completes the text?
++ drivers do not see it all the time.
+- it is placed on roads that few drivers use. || Không có dữ kiện về đường đông hay vắng.
+- its picture is changed to a different animal. || Hai đường dùng cùng một biển.
+- drivers are told when it will be uncovered. || Không nói ai báo trước cho tài xế.
+E Biển luôn ở đó → tài xế quen rồi lờ đi. Biển chỉ hiện đúng mùa → năm nào cũng giảm tốc. → Hiệu quả khi KHÔNG thấy thường xuyên.
+#INF H
+P In a wood of quaking aspens, what look like hundreds of separate trees may be a single plant. New trunks rise from one wide root system, and every trunk carries the same genes. In autumn a hillside of aspens often shows this. One patch of trees turns gold all at once, while the patch beside it, in the same soil and the same weather, stays green for another week. Aspen trees with the same genes tend to change color at the same time. A hiker who sees two such patches side by side can therefore reasonably guess that ______
+Q Which choice most logically completes the text?
++ the patches grow from two different root systems.
+- the gold patch has received less water than the green one. || Đề nói cùng đất, cùng thời tiết.
+- the trees in the green patch are younger than the others. || Không nói tuổi cây ảnh hưởng đến màu.
+- all of the trees on the hillside share the same genes. || Nếu cùng gen thì phải đổi màu cùng lúc.
+E Cùng gen → đổi màu cùng lúc. Hai mảng đổi màu KHÁC lúc dù cùng điều kiện → khác gen → hai bộ rễ khác nhau.
+#BOU M
+P The great temple of Borobudur, on the island of Java, was built more than a thousand years ago from about two million blocks of gray stone. Visitors climb from one level to the next along walls covered with carved ______ the scenes, if they were set end to end, would stretch for several kilometers.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ scenes;
+- scenes, || Dấu phẩy một mình không nối được hai câu đủ (comma splice).
+- scenes || Hai câu dính nhau không có dấu (run-on).
+- scenes, which || "which the scenes… would stretch" sai cấu trúc.
+E "Visitors climb…" và "the scenes… would stretch" đều là câu đủ → cần dấu chấm phẩy.
+#BOU M
+P Judith Leyster was one of the few women of the seventeenth century to be admitted to the painters' guild in the Dutch city of Haarlem. For some two hundred years after her death, several of her lively ______ were believed to be the work of Frans Hals. In 1893 an expert found her signature hidden beneath his.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ paintings
+- paintings, || Không đặt phẩy giữa chủ ngữ và động từ.
+- paintings: || Dấu hai chấm phải đứng sau một câu đủ.
+- paintings— || Một gạch dài lẻ tách chủ ngữ khỏi động từ.
+E Chủ ngữ "several of her lively paintings" + động từ "were believed" → không dấu ở giữa.
+#BOU M
+P Every evening in summer, a single brown bat may eat hundreds of insects. A biologist who wanted to know which ones it was eating had no need to follow it through the ______ she collected its droppings from the floor of a barn and looked at the bits of wing and leg under a microscope.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ dark. Instead,
+- dark, instead || Dấu phẩy không nối được hai câu đủ.
+- dark instead, || Không có dấu kết thúc câu thứ nhất.
+- dark instead || Hai câu dính nhau, không có dấu.
+E "A biologist… had no need to follow it" là câu đủ; "she collected…" là câu mới → chấm, rồi "Instead,".
+#BOU H
+P Julia Morgan, the first woman licensed as an architect in California, designed more than seven hundred buildings. Her best-known client was the publisher William Randolph Hearst, for whom she worked on a single hilltop house for nearly thirty ______ her office was also busy, in those same years, with churches, schools, and small family homes.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ years, but
+- years but, || Phẩy phải đứng TRƯỚC "but" khi nối hai câu, không đứng sau.
+- years, || Chỉ có phẩy giữa hai câu đủ → comma splice.
+- years; but, || Không có lý do gì đặt phẩy ngay sau "but" ở đây.
+E Hai câu đủ ý tương phản → phẩy + but.
+#FSS E
+P The cassowary is a tall bird that lives in the rain forests of Australia and New Guinea. It cannot fly. On each foot it has three toes, and the inner toe ______ a claw as long as a kitchen knife. The bird uses the claw to defend itself, though it would much rather run away.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ carries
+- carry || Chủ ngữ "the inner toe" số ít → carries.
+- have carried || "have" đi với số nhiều.
+- are carrying || "are" đi với số nhiều.
+E Chủ ngữ là "the inner toe" (số ít), không phải "three toes".
+#FSS M
+P Frozen for months under the snow, ______ It thaws in spring, and within a few hours its heart begins to beat again. Scientists have found that a kind of sugar in its blood protects the cells from damage. It sings, mates, and lays its eggs while there is still ice at the edges of the ponds.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ the wood frog of North America seems to be dead.
+- it is hard to believe that the wood frog of North America is alive. || Cụm "Frozen…" sẽ bổ nghĩa cho "it" vô nghĩa, không phải con ếch.
+- scientists once thought that the wood frog of North America was dead. || Thành ra các nhà khoa học bị đóng băng.
+- the heart of the wood frog of North America does not beat. || Thành ra chỉ trái tim bị đóng băng dưới tuyết; và "It" ở câu sau ("its heart") sẽ trỏ sai.
+E "Frozen for months under the snow" phải bổ nghĩa cho con ếch → con ếch đứng ngay sau dấu phẩy.
+#FSS M
+P In 1851 the French physicist Léon Foucault hung a heavy iron ball from the dome of a great building in Paris and set it swinging. As the hours went by, the line of its swing seemed to turn slowly around the floor. The ball was not turning at all. What the visitors ______ that day was the turning of the Earth beneath it.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ saw
+- see || "that day" (1851) → quá khứ.
+- have seen || Hiện tại hoàn thành không đi với mốc quá khứ xác định "that day".
+- will see || Tương lai không hợp với năm 1851.
+E "that day" + "was" → quá khứ đơn: saw.
+#TRA E
+P The peel of a pomegranate is thick and bitter, and nobody eats it. The seeds inside are another matter. Each one is wrapped in a small bag of sweet red juice, and a single fruit may hold several hundred of them. Getting them out can take some time. ______ many cooks think the work is worth it.
+Q Which choice completes the text with the most logical transition?
++ Still,
+- For example, || Câu sau không phải ví dụ.
+- As a result, || Mất công không phải NGUYÊN NHÂN khiến người ta thấy đáng.
+- In the same way, || Không so sánh hai điều giống nhau.
+E Tốn thời gian ↔ vẫn đáng công → tương phản: Still.
+#TRA M
+P Snow sometimes falls on the top of a mountain in Kenya that stands almost on the equator. The sun there is as strong as anywhere on Earth. But air grows colder as it rises, by about six degrees Celsius for every kilometer. ______ a place five kilometers high can be freezing while the plain below it is hot.
+Q Which choice completes the text with the most logical transition?
++ For this reason,
+- On the other hand, || Câu sau là hệ quả, không phải ý trái ngược.
+- In addition, || Không phải thêm một ý mới; nó rút ra từ câu trước.
+- Meanwhile, || Không nói hai việc diễn ra song song.
+E Càng cao càng lạnh 6 độ mỗi km → VÌ THẾ cao 5 km thì đóng băng.
+#TRA M
+P Most people who buy a hockey stick today choose one made of carbon fiber, which is light and bends like a spring. A few older players still use wood. They know that it is heavier and that it will break sooner. ______ they say, a wooden stick lets them feel the puck, and that matters more to them than speed.
+Q Which choice completes the text with the most logical transition?
++ Even so,
+- Therefore, || Nặng và dễ gãy không phải lý do để thích gậy gỗ.
+- Similarly, || Không so sánh điểm giống.
+- For instance, || Không phải ví dụ cho "nặng, mau gãy".
+E Biết nhược điểm của gỗ ↔ vẫn thích vì cảm giác bóng → Even so.
+#SYN M
+N Hiroshige was a Japanese artist who lived from 1797 to 1858.
+N His best-known prints show the road between the cities of Edo and Kyoto.
+N Many of his prints show people walking in rain or snow.
+N Hiroshige often drew rain as thin, straight, dark lines.
+N Vincent van Gogh painted his own copy of one of Hiroshige's rain prints in 1887.
+Q The student wants to describe how Hiroshige drew rain. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In Hiroshige's prints, rain often appears as thin, straight, dark lines.
+- Many of Hiroshige's prints show people who are walking in the rain or in the snow. || Nói vẽ CẢNH gì, không nói vẽ mưa BẰNG CÁCH nào.
+- Vincent van Gogh liked one of Hiroshige's rain prints enough to paint a copy of it in 1887. || Nói về Van Gogh.
+- Hiroshige, who lived from 1797 to 1858, is best known for prints of the road from Edo to Kyoto. || Không nhắc đến mưa.
+E Mục tiêu: CÁCH vẽ mưa → "thin, straight, dark lines".
+#SYN M
+N A silo is a tall building in which farmers store feed for their animals.
+N In a silo, chopped corn is packed tightly so that little air is left.
+N Without air, the corn becomes sour and does not rot.
+N Cows can eat this sour corn all winter.
+N Hay is grass that has been dried in the sun.
+N Hay does not rot because it holds very little water.
+Q The student wants to contrast the ways in which hay and the corn in a silo are kept from rotting. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Hay keeps because it holds very little water, whereas the corn in a silo keeps because it is packed with very little air.
+- Hay is grass that has been dried in the sun, and cows can also eat the sour corn that farmers store in a silo all winter. || Không đối chiếu vì sao mỗi thứ không thối.
+- Farmers pack chopped corn tightly into a tall silo, where it becomes sour but does not rot, so cows can eat it all winter. || Chỉ nói về ngô.
+- Neither hay nor the chopped corn that farmers store in a silo will rot, so both can be used to feed animals in the winter. || Nêu điểm GIỐNG, không phải khác.
+E Cần KHÁC nhau về cách giữ: cỏ khô = ít nước; ngô trong silo = ít không khí.

@@ -89,6 +89,8 @@ export const adsatDecision = (s: { full_name: string; email: string }, role: "st
 };
 export const adsatNewStudent = (s: { full_name: string; email: string }) =>
   sendAdsat(approvalEmail(), adsatMail({ subject: `Học sinh mới chờ duyệt: ${s.full_name}`, title: "Có học sinh mới chờ duyệt", lead: [`${s.full_name} (${s.email}) vừa đăng ký ADSAT. Em luyện bài được ngay, nhưng cần duyệt để vào lớp.`], button: ["Mở danh sách chờ duyệt", `${SITE}/andsat/admin/people`] }));
+export const adsatNewTeacher = (t: { full_name: string; email: string; bio: string }) =>
+  sendAdsat(approvalEmail(), adsatMail({ subject: `Giáo viên mới chờ duyệt: ${t.full_name}`, title: "Có giáo viên mới chờ duyệt", lead: [`${t.full_name} (${t.email}) muốn dạy ở ADSAT.`, ...t.bio.split(/\n+/).filter(Boolean)], button: ["Mở danh sách chờ duyệt", `${SITE}/andsat/admin/people`] }), t.email);
 export const adsatInvite = (t: { full_name: string; email: string; link: string }) =>
   sendAdsat(t.email, adsatMail({ subject: "Tài khoản giáo viên ADSAT của thầy cô", title: "Tài khoản giáo viên đã sẵn sàng", lead: [`Chào ${given(t.full_name)}, ADSAT đã tạo tài khoản giáo viên cho thầy cô (${t.email}). Bấm nút trong vòng một giờ để đặt mật khẩu.`, `Nếu nút đã hết hạn, mở ${SITE}/andsat/quen-mat-khau và nhập email này để nhận link mới.`], button: ["Đặt mật khẩu", `${t.link}&site=andsat`] }));
 export const adsatReset = (name: string, username: string | null, url: string) =>

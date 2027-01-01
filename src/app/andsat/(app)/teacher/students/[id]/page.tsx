@@ -120,7 +120,7 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
           {!all && list.length > shown.length && <Link href="?loi=tat-ca" className="btn-soft mt-4 inline-block">Xem cả {list.length} câu</Link>}
         </section>
 
-        {results.length > 0 && <section><h2 className="h2 text-2xl">Các bài đã làm</h2><div className="card mt-4"><ResultTable list={results} /></div></section>}
+        {results.length > 0 && <section><h2 className="h2 text-2xl">Các bài đã làm</h2><div className="card mt-4"><ResultTable list={results.slice(0, 15)} /></div><p className="mt-3"><Link href={`/andsat/teacher/students/${id}/bai-lam`} className="font-bold text-brand-700 underline">Xem mọi bài đã làm</Link></p></section>}
         <section><h2 className="h2 text-2xl">30 kỹ năng</h2><div className="card mt-4"><SkillMap sk={st.sk} /></div></section>
       </main>
     </>

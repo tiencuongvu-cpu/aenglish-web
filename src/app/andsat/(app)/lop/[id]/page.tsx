@@ -1,4 +1,6 @@
 import Link from "next/link";
+import Docs from "@/components/andsat/Docs";
+import { classDocs } from "@/lib/andsat/hand-in";
 import { notFound, redirect } from "next/navigation";
 import AdsatHeader from "@/components/andsat/AdsatHeader";
 import { ATT_VI, timeVi } from "@/lib/andsat/data";
@@ -16,15 +18,16 @@ export default async function MyClass({ params }: { params: Promise<{ id: string
   const course = cls ? classDsat(cls) : null;
   if (!cls || !course) notFound();
   const [{ data: tasks }, { data: sessions }, { data: notes }, { data: files }] = await Promise.all([
-    supabase.from("assignments").select("id, title, max_score, due_at").eq("class_id", id).eq("ielts_kind", "dsat").order("created_at", { ascending: false }),
+    supabase.from("assignments").select("id, title, max_score, due_at, ielts_item").eq("class_id", id).eq("ielts_kind", "dsat").order("created_at", { ascending: false }),
     supabase.from("class_sessions").select("id, starts_at, minutes, topic").eq("class_id", id).order("starts_at", { ascending: false }).limit(200),
     supabase.from("lesson_notes").select("session_id, author_id, shared").eq("class_id", id),
     supabase.from("session_files").select("session_id").eq("class_id", id),
   ]);
   const [{ data: subs }, { data: att }] = await Promise.all([
-    supabase.from("submissions").select("assignment_id, score, attempt_path").eq("student_id", user.id),
+    supabase.from("submissions").select("assignment_id, score, attempt_path, graded_at").eq("student_id", user.id),
     supabase.from("attendance").select("session_id, status").eq("student_id", user.id),
   ]);
+  const docs = await classDocs(supabase, id);
   const done = new Map((subs ?? []).map((s) => [s.assignment_id as string, s])), came = new Map((att ?? []).map((a) => [a.session_id as string, a.status as string]));
   return (
     <>
@@ -40,8 +43,9 @@ export default async function MyClass({ params }: { params: Promise<{ id: string
         </section>
         <section>
           <h2 className="h2 text-2xl">Bài thầy cô giao</h2>
-          {(tasks ?? []).length ? <ul className="card mt-4 divide-y divide-line">{(tasks ?? []).map((t) => { const d = done.get(t.id); return <li key={t.id} className="flex flex-wrap items-center justify-between gap-3 py-3"><div><b>{t.title}</b><p className="text-sm text-mute">{t.due_at ? `Hạn ${timeVi(t.due_at)}` : "Không có hạn"}</p></div>{d ? <a href={(d.attempt_path as string | null) ?? A(`giao-${t.id}`)} className="btn-soft">{t.max_score === 10 ? `${d.score ?? 0}/10` : `${d.score ?? 0} điểm`}, xem chữa bài</a> : <a href={A(`giao-${t.id}`)} className="btn">Làm bài</a>}</li>; })}</ul> : <p className="mt-3">Chưa có bài nào.</p>}
+          {(tasks ?? []).length ? <ul className="card mt-4 divide-y divide-line">{(tasks ?? []).map((t) => { const d = done.get(t.id); return <li key={t.id} className="flex flex-wrap items-center justify-between gap-3 py-3"><div><b>{t.title}</b><p className="text-sm text-mute">{t.due_at ? `Hạn ${timeVi(t.due_at)}` : "Không có hạn"}</p></div>{t.ielts_item === "own" ? <Link href={`/andsat/bai-nop/${t.id}`} className={d ? "btn-soft" : "btn"}>{!d ? "Làm bài" : !d.graded_at ? "Đã nộp, chờ chấm" : d.score === null ? "Xem nhận xét" : `${d.score}/${t.max_score}, xem nhận xét`}</Link> : d ? <a href={(d.attempt_path as string | null) ?? A(`giao-${t.id}`)} className="btn-soft">{t.max_score === 10 ? `${d.score ?? 0}/10` : `${d.score ?? 0} điểm`}, xem chữa bài</a> : <a href={A(`giao-${t.id}`)} className="btn">Làm bài</a>}</li>; })}</ul> : <p className="mt-3">Chưa có bài nào.</p>}
         </section>
+        {docs.length > 0 && <section><h2 className="h2 text-2xl">Tài liệu của lớp</h2><div className="card mt-4"><Docs list={docs} /></div></section>}
       </main>
     </>
   );

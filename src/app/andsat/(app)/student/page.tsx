@@ -10,6 +10,7 @@ import { dayVi, dsatClasses, latestScore, resultsOf, timeVi, today, week } from 
 import { Content, Eng, type Progress, type Stats } from "@/lib/andsat/engine";
 import { A, requireAdsat } from "@/lib/andsat/site";
 import { DSAT_COURSES } from "@/lib/class-course";
+import { getAdsat } from "@/lib/andsat/settings";
 import { dmy, owed, vndVi } from "@/lib/fees";
 import { loadFees } from "@/lib/fees-data";
 
@@ -18,7 +19,7 @@ const NOTE: Record<string, string> = { praise: "Lời khen", advice: "Lời khuy
 
 export default async function StudentHome() {
   const { supabase, user, profile } = await requireAdsat("student");
-  const [classes, { data: prog, error }, results, { data: com }, { data: notes }, { data: marks }, feeData, parent] = await Promise.all([
+  const [classes, { data: prog, error }, results, { data: com }, { data: notes }, { data: marks }, feeData, parent, words] = await Promise.all([
     dsatClasses(supabase),
     supabase.from("andsat_progress").select("data, stats").eq("user_id", user.id).maybeSingle(),
     resultsOf(supabase, [user.id], 40),
@@ -27,15 +28,16 @@ export default async function StudentHome() {
     supabase.from("attendance").select("status, session_id").eq("student_id", user.id),
     loadFees(supabase, { studentId: user.id }),
     loadParentState(supabase, user.id),
+    getAdsat(),
   ]);
   const cids = classes.map((c) => c.id);
   const none = Promise.resolve({ data: [] as never[] });
   const [{ data: tasks }, { data: subs }, { data: sessions }] = await Promise.all([
-    cids.length ? supabase.from("assignments").select("id, title, instructions, due_at, class_id").in("class_id", cids).eq("ielts_kind", "dsat").order("due_at", { ascending: true, nullsFirst: false }) : none,
+    cids.length ? supabase.from("assignments").select("id, title, instructions, due_at, class_id, ielts_item").in("class_id", cids).eq("ielts_kind", "dsat").order("due_at", { ascending: true, nullsFirst: false }) : none,
     supabase.from("submissions").select("assignment_id").eq("student_id", user.id),
     cids.length ? supabase.from("class_sessions").select("id, class_id, starts_at, minutes, topic").in("class_id", cids).order("starts_at", { ascending: false }).limit(200) : none,
   ]);
-  type T = { id: string; title: string; instructions: string | null; due_at: string | null; class_id: string };
+  type T = { id: string; title: string; instructions: string | null; due_at: string | null; class_id: string; ielts_item: string };
   type Se = { id: string; class_id: string; starts_at: string; minutes: number; topic: string | null };
   const done = new Set((subs ?? []).map((x) => x.assignment_id as string));
   const todo = ((tasks ?? []) as T[]).filter((t) => !done.has(t.id));
@@ -81,10 +83,10 @@ export default async function StudentHome() {
           <ol className="mt-3 divide-y divide-line">
             {todo.slice(0, 6).map((t) => {
               const late = t.due_at && Date.parse(t.due_at) < Date.now();
-              return <li key={t.id} className="flex flex-wrap items-center justify-between gap-3 py-3"><div><b>{t.title}</b><p className={`text-sm ${late ? "font-bold text-rose-500" : "text-mute"}`}>{t.due_at ? `${late ? "Đã quá hạn" : "Hạn"} ${timeVi(t.due_at)}` : "Không có hạn"}</p>{t.instructions && <p className="mt-1 max-w-2xl text-sm whitespace-pre-line">{t.instructions}</p>}</div><a href={A(`giao-${t.id}`)} className="btn btn-accent">Làm bài</a></li>;
+              return <li key={t.id} className="flex flex-wrap items-center justify-between gap-3 py-3"><div><b>{t.title}</b><p className={`text-sm ${late ? "font-bold text-rose-500" : "text-mute"}`}>{t.due_at ? `${late ? "Đã quá hạn" : "Hạn"} ${timeVi(t.due_at)}` : "Không có hạn"}</p>{t.instructions && <p className="mt-1 max-w-2xl text-sm whitespace-pre-line">{t.instructions}</p>}</div><a href={t.ielts_item === "own" ? `/andsat/bai-nop/${t.id}` : A(`giao-${t.id}`)} className="btn btn-accent">Làm bài</a></li>;
             })}
             {due > 0 && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><div><b>Làm lại {due} câu trong sổ lỗi</b><p className="text-sm text-mute">Đúng ba lần cách ngày thì câu đó mới tính là đã sửa xong.</p></div><a href={A("so-loi")} className="btn">Mở sổ lỗi</a></li>}
-            {!todo.length && !due && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><p>{results.length ? "Hết bài giao và sổ lỗi hôm nay đã xong. Học tiếp theo giáo trình." : "Làm bài kiểm tra đầu vào để biết nên học kỹ năng nào trước."}</p><a href={A(results.length ? (course === "S16" ? "khoa-1600" : "khoa-1400") : "dau-vao")} className="btn">{results.length ? "Mở giáo trình" : "Kiểm tra đầu vào"}</a></li>}
+            {!todo.length && !due && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><p>{results.length ? "Hết bài giao và sổ lỗi hôm nay đã xong. Học tiếp theo giáo trình." : "Làm bài chẩn đoán để biết nên học kỹ năng nào trước."}</p><a href={A(results.length ? (course === "S16" ? "khoa-1600" : "khoa-1400") : "chan-doan")} className="btn">{results.length ? "Mở giáo trình" : "Làm bài chẩn đoán"}</a></li>}
           </ol>
         </section>
 
@@ -109,6 +111,7 @@ export default async function StudentHome() {
               {next && <p className="rounded-xl bg-lilac-100 px-3 py-2 text-sm"><b>Buổi học tới:</b> {timeVi(next.starts_at)}, {next.minutes} phút{next.topic ? `. ${next.topic}` : ""}. <Link href={`/andsat/buoi-hoc/${next.id}`} className="font-bold underline">Vào trang buổi học</Link></p>}
               {att.length > 0 && <p className="text-sm">Đã đi học {came}/{att.length} buổi.</p>}
               {bills.map((b) => <p key={b.id} className="rounded-xl bg-tang-100 px-3 py-2 text-sm"><b>Học phí {b.period}:</b> còn {vndVi(owed(b, feeData.payments))}{b.due_date ? `, hạn ${dmy(b.due_date)}` : ""}</p>)}
+              {bills.length > 0 && <p className="text-sm leading-6 whitespace-pre-line text-mute">{words.pay.how}</p>}
               <VForm action={joinDsat} label="Vào lớp" busyLabel="Đang vào…" className="flex flex-wrap items-end gap-3"><div className="min-w-40 flex-1"><label className="label" htmlFor="jc">{classes.length ? "Mã của lớp khác" : "Nhập mã lớp thầy cô đưa"}</label><input id="jc" name="code" className="input font-mono uppercase tracking-widest" maxLength={6} minLength={6} required autoCapitalize="characters" autoComplete="off" /></div></VForm>
             </div>
           </div>
@@ -119,7 +122,7 @@ export default async function StudentHome() {
           <ol className="card mt-4 grid gap-x-10 md:grid-cols-2">{plan.map((x) => <li key={x.t} className="border-b border-line py-2.5 text-sm"><b>{x.t}</b><span className="block text-mute">{x.goal}</span></li>)}</ol>
           <a href={A(course === "S16" ? "khoa-1600" : "khoa-1400")} className="btn mt-4">Mở giáo trình</a>
         </section>
-        {results.length > 0 && <section><h2 className="h2 text-2xl">Các bài đã làm</h2><div className="card mt-4"><ResultTable list={results.slice(0, 15)} /></div></section>}
+        {results.length > 0 && <section><h2 className="h2 text-2xl">Các bài đã làm</h2><div className="card mt-4"><ResultTable list={results.slice(0, 15)} /></div><p className="mt-3"><Link href="/andsat/bai-da-lam" className="font-bold text-brand-700 underline">Xem mọi bài đã làm</Link></p></section>}
         <section><h2 className="h2 text-2xl">30 kỹ năng của tôi</h2><div className="card mt-4"><SkillMap sk={st.sk} /></div></section>
       </main>
     </>

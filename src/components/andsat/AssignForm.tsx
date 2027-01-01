@@ -14,7 +14,7 @@ type Props = {
   weak: string[];
   books: { id: string; name: string; chapters: { value: string; name: string }[] }[];
 };
-const MODES = [["week", "Theo tuần của khóa"], ["skills", "Theo kỹ năng"], ["test", "Đề thi và module dài"]] as const;
+const MODES = [["week", "Theo tuần của khóa"], ["skills", "Theo kỹ năng"], ["test", "Đề thi và module dài"], ["own", "Bài tự ra"]] as const;
 
 /** Set ADSAT work for a class: a week of its course, a set on chosen skills, or a test. */
 export default function AssignForm({ action, courseName, weeks, nextWeek, skills, tests, weak, books }: Props) {
@@ -63,6 +63,13 @@ export default function AssignForm({ action, courseName, weeks, nextWeek, skills
       )}
       {mode === "test" && (
         <div><label className="label" htmlFor="as-test">Đề</label><select id="as-test" name="test" className="input">{tests.map((t) => <option key={t.value} value={t.value}>{t.label}</option>)}</select></div>
+      )}
+      {mode === "own" && (
+        <div className="space-y-4">
+          <p className="text-sm">Học sinh gõ bài hoặc chụp ảnh bài trên giấy để nộp. Thầy cô chấm ở mục Bài chờ chấm.</p>
+          <div><label className="label" htmlFor="as-own">Tên bài</label><input id="as-own" name="own_title" className="input" required maxLength={200} placeholder="Ví dụ: Trình bày lời giải 5 bài hệ phương trình" /></div>
+          <div><label className="label" htmlFor="as-body">Đề bài, yêu cầu</label><textarea id="as-body" name="own_body" className="input min-h-32" required maxLength={3000} /></div>
+        </div>
       )}
       <div className="grid gap-4 sm:grid-cols-2">
         <div><label className="label" htmlFor="as-date">Hạn nộp</label><input id="as-date" name="due_date" type="date" className="input" /></div>

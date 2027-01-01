@@ -1,10 +1,10 @@
 /** Emails to an ADSAT class about its work. Call only after checking that the teacher manages the class. Server only. */
-import { adsatTask, sendAdsat } from "@/lib/andsat/mail";
+import { adsatMail, adsatTask, sendAdsat } from "@/lib/andsat/mail";
 import { timeVi } from "@/lib/andsat/data";
 import { emailDailyLimit } from "@/lib/class-work";
 import { contactEmailFor, loadContactEmails } from "@/lib/contact-email";
 import { DEMO } from "@/lib/demo/mode";
-import { mailReady } from "@/lib/mail";
+import { mailReady, SITE } from "@/lib/mail";
 import { createAdminClient } from "@/lib/supabase/server";
 import type { TeacherCtx } from "@/lib/teacher-ctx";
 
@@ -41,4 +41,16 @@ export async function emailWork(ctx: TeacherCtx, classId: string, ids: string[],
   }
   if (log.length) await db.from("class_emails").insert(log);
   return log.length ? { ok: `Đã gửi email cho ${log.length} em.${tail}` } : { error: "Máy chủ email chưa gửi được. Hãy thử lại sau." };
+}
+
+/** Tells a student that a teacher marked their work. Silent when there is no address; the page shows it anyway. */
+export async function emailGraded(ctx: TeacherCtx, o: { studentId: string; taskId: string; title: string; score: string | null; feedback: string }) {
+  if (DEMO || !mailReady()) return;
+  const [to, { data: p }] = await Promise.all([contactEmailFor(o.studentId), ctx.supabase.from("profiles").select("full_name").eq("id", o.studentId).maybeSingle()]);
+  if (!to) return;
+  const db = createAdminClient();
+  const { count } = await db.from("class_emails").select("id", { count: "exact", head: true }).eq("sender_id", ctx.userId).gte("created_at", new Date(Date.now() - 86_400_000).toISOString());
+  if ((count ?? 0) >= emailDailyLimit()) return;
+  const m = adsatMail({ subject: `Đã chấm: ${o.title}`, title: "Thầy cô đã chấm bài của em", lead: [`Chào ${String(p?.full_name ?? "em").split(" ").at(-1)}, bài "${o.title}" đã được chấm${o.score ? `: ${o.score}` : ""}.`, ...o.feedback.split(/\n+/).filter(Boolean)], button: ["Xem bài", `${SITE}/andsat/bai-nop/${o.taskId}`] });
+  if ((await sendAdsat(to, m, (await contactEmailFor(ctx.userId)) ?? undefined)).sent) await db.from("class_emails").insert({ sender_id: ctx.userId, student_id: o.studentId, assignment_id: o.taskId, kind: "feedback", subject: m.subject.slice(0, 300) });
 }

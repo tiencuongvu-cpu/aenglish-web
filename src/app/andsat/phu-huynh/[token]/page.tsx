@@ -7,6 +7,7 @@ import { money, parentFacts, type Lang } from "@/lib/andsat/parent";
 import { VN } from "@/lib/andsat/data";
 import { enPeriod, looksVietnamese, viPeriod } from "@/lib/bilingual";
 import { DSAT_COURSES } from "@/lib/class-course";
+import { getAdsat } from "@/lib/andsat/settings";
 import { dmy } from "@/lib/fees";
 import { createAdminClient, type createClient } from "@/lib/supabase/server";
 import { translateMany } from "@/lib/translate";
@@ -30,9 +31,11 @@ export default async function ParentPage({ params, searchParams }: { params: Pro
   if (!s || s.role !== "student") notFound();
   const { data: pref, error: noPref } = await db.from("email_prefs").select("parent_notices").eq("student_id", link.student_id).maybeSingle();
   const f = await parentFacts(db, link.student_id as string);
+  const pay = (await getAdsat()).pay.how;
   // Teachers write in one language; the other one is translated, and says so.
   const wrong = (x: string) => looksVietnamese(x) !== (lang === "vi");
-  const tr = await translateMany([...f.notes.map((n) => n.body), ...(lang === "en" ? f.says : [])].filter(wrong)).catch(() => new Map<string, string>());
+  const tr = await translateMany([...f.notes.map((n) => n.body), ...(lang === "en" ? [...f.says, pay] : [])].filter(wrong)).catch(() => new Map<string, string>());
+  const how = (wrong(pay) && tr.get(pay.trim())) || pay;
   const when = (iso: string) => new Intl.DateTimeFormat(lang === "vi" ? "vi-VN" : "en-GB", { timeZone: VN, weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }).format(new Date(iso));
   const day = (iso: string) => new Intl.DateTimeFormat(lang === "vi" ? "vi-VN" : "en-GB", { timeZone: VN, day: "numeric", month: "numeric" }).format(new Date(iso));
   const tests = f.results.filter((r) => r.total).slice(0, 8).reverse();
@@ -58,7 +61,7 @@ export default async function ParentPage({ params, searchParams }: { params: Pro
         )}
         {f.tasks.late.length > 0 && <section><h2 className="h2 text-2xl">{t.late}</h2><ul className="card mt-4 divide-y divide-line">{f.tasks.late.slice(0, 8).map((x) => <li key={x.id} className="py-2.5"><b>{x.title}</b> <span className="text-mute">{t.due} {day(x.due_at!)}</span></li>)}</ul></section>}
         {tests.length > 0 && <section><h2 className="h2 text-2xl">{t.scores}</h2><ol className="card mt-4 space-y-2">{tests.map((r) => <li key={r.id} className="grid grid-cols-[52px_1fr_48px] items-center gap-3 text-sm"><span className="text-mute">{day(r.created_at)}</span><span className="h-3 rounded-full bg-paper-2"><span className="block h-full rounded-full bg-brand-500" style={{ width: `${((r.total! - 400) / 1200) * 100}%` }} /></span><b>{r.total}</b></li>)}</ol><p className="mt-3 text-sm text-mute">{t.est}</p></section>}
-        {f.fees.any && <section><h2 className="h2 text-2xl">{t.fees}</h2>{f.fees.list.length ? <ul className="card mt-4 divide-y divide-line">{f.fees.list.map((b) => <li key={b.id} className="flex flex-wrap justify-between gap-3 py-2.5"><span>{lang === "vi" ? viPeriod(b.period) : enPeriod(b.period)}{b.due ? `, ${t.due} ${dmy(b.due)}` : ""}{b.late ? <b className="text-rose-500"> ({t.over})</b> : null}</span><b>{money(b.owed, lang)}</b></li>)}</ul> : <p className="mt-3">{t.paid}</p>}</section>}
+        {f.fees.any && <section><h2 className="h2 text-2xl">{t.fees}</h2>{f.fees.list.length ? <ul className="card mt-4 divide-y divide-line">{f.fees.list.map((b) => <li key={b.id} className="flex flex-wrap justify-between gap-3 py-2.5"><span>{lang === "vi" ? viPeriod(b.period) : enPeriod(b.period)}{b.due ? `, ${t.due} ${dmy(b.due)}` : ""}{b.late ? <b className="text-rose-500"> ({t.over})</b> : null}</span><b>{money(b.owed, lang)}</b></li>)}</ul> : <p className="mt-3">{t.paid}</p>}{f.fees.list.length > 0 && <p className="mt-3 leading-7 whitespace-pre-line">{how}</p>}</section>}
         <section><h2 className="h2 text-2xl">{t.help}</h2><ul className="mt-3 list-disc space-y-2 pl-5 leading-7">{t.helps.map((x) => <li key={x}>{x}</li>)}</ul></section>
         {!noPref && <section id="email-nhac"><h2 className="h2 text-2xl">{t.mail}</h2><p className="mt-2 mb-3">{t.mailx}</p><Switch initial={pref?.parent_notices !== false} action={switchParentNotices.bind(null, token)} words={t.sw} /></section>}
       </main>

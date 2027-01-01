@@ -1,0 +1,217 @@
+#WIC E
+P Before most people could read, news was spread by the town crier. He walked through the streets with a bell, stopped at every corner, and called out the price of bread, the names of lost children, and the orders of the king. It was not always a pleasant job. Crowds sometimes threw mud at a crier who had brought news of a new tax. In many towns, it was therefore a crime to hurt him. The law had to ______ the man who read it out.
++ protect
+- replace || Không ai muốn thay người rao.
+- teach || Ông đã biết đọc.
+- silence || Ngược: luật giúp ông làm việc.
+E Dân ném bùn nên luật cấm làm hại người rao: luật phải BẢO VỆ ông.
+#WIC E
+P Joseph Priestley lived next to a brewery in the English city of Leeds. He noticed that a heavy gas lay over the vats of beer, and he hung a bowl of water in it to see what would happen. The water took up some of the gas. When he drank it, it prickled pleasantly on his tongue. He had no plan to sell the drink, and others grew rich from it. But every glass of soda water is a ______ of his bowl.
++ descendant
+- rival || Nước có ga không cạnh tranh với cái bát của ông; nó bắt nguồn từ đó.
+- portion || Không phải một phần lấy ra từ chính cái bát ấy.
+- picture || Không phải hình ảnh của cái bát.
+E Nước có ga ngày nay BẮT NGUỒN từ thí nghiệm của ông: "hậu duệ" của cái bát.
+#WIC M
+P The beluga, a small white whale of the Arctic, was called the canary of the sea by sailors, who could hear its whistles through the wooden sides of a ship. One beluga in an aquarium went further. Divers working in its pool heard what they took for two people talking in the distance. One of them came up because he thought that someone had told him to get out. The whale had learned to ______ the sound of human speech.
++ imitate
+- avoid || Ngược: nó tạo ra âm thanh giống tiếng người.
+- understand || Không có gì cho thấy nó hiểu lời nói; thợ lặn chỉ nghe GIỐNG tiếng người.
+- interrupt || Không nói nó cắt lời ai.
+E Thợ lặn tưởng có người nói: cá voi BẮT CHƯỚC được âm thanh tiếng người.
+#WIC M
+P Around 1900, a dancer on a serious stage was expected to wear a tight costume and stiff satin shoes and to make difficult steps look easy. Isadora Duncan came out barefoot in a loose dress. She ran, skipped, and stood still. Some of the audience left, and others came back every night. She said that she had learned to dance by watching waves and trees. To her, the steps of the ballet were not too hard. They were simply not ______.
++ natural
+- famous || Ba lê lúc ấy rất nổi tiếng.
+- beautiful || Bà không nói ba lê xấu; điều bà học là từ sóng và cây.
+- old || Không bàn ba lê cũ hay mới.
+E Bà học múa từ sóng và cây, đi chân trần, mặc váy rộng: với bà, bước ba lê KHÔNG TỰ NHIÊN.
+#WIC M
+P Shrimplike animals called krill are no longer than a little finger, and a blue whale may eat several tons of them in a day. When whales were hunted nearly to extinction, one might have expected the krill to multiply. They grew scarcer instead. Whales, it turns out, feed deep and leave their waste near the surface, and the iron in it feeds the tiny plants that krill live on. The hunters had removed an enemy of the krill that was also its ______.
++ benefactor
+- victim || Cá voi ăn krill, không phải nạn nhân của krill.
+- imitator || Không có sự bắt chước nào.
+- opponent || Trùng nghĩa với "enemy"; câu cần vai trò trái ngược: "also".
+E Cá voi vừa ăn krill vừa BÓN nguồn thức ăn cho krill: kẻ thù kiêm ÂN NHÂN.
+#TSP M
+P The following text is Alfred, Lord Tennyson's 1869 poem "Flower in the Crannied Wall." Flower in the crannied wall, / I pluck you out of the crannies, / I hold you here, root and all, in my hand, / Little flower—but if I could understand / What you are, root and all, and all in all, / I should know what God and man is.
+Q Which choice best states the main purpose of the text?
++ To suggest that the smallest living thing holds a mystery as great as any other
+- To regret that the speaker has destroyed a flower by pulling it out of a wall || Người nói không tỏ ý hối tiếc.
+- To explain how a flower is able to grow in a wall that has very little soil || Không có lời giải thích khoa học nào.
+- To claim that the speaker has at last understood what God and man are || "if I could understand": giả định, ông CHƯA hiểu.
+E Hiểu được bông hoa nhỏ thì hiểu được cả Chúa và con người: điều bé nhất chứa BÍ ẨN lớn nhất.
+#TSP M
+P In 1324, Mansa Musa, the ruler of Mali, crossed the desert on his way to Mecca with thousands of followers and camels loaded with gold. **He stopped in Cairo, and he was generous.** He gave gold to officials, to the poor, and to the shopkeepers who overcharged him. So much of it passed into the city that gold lost part of its value there. An Arab writer who visited twelve years later reported that the price had still not recovered.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It introduces the behavior whose unexpected effect the rest of the text describes.
+- It explains why Mansa Musa had decided to make a long journey across the desert. || Ông đi Mecca; không phải đi để ban phát.
+- It corrects a false report that an Arab writer had made about Mansa Musa's visit. || Nhà văn Ả Rập được dẫn làm chứng, không bị sửa sai.
+- It contrasts the wealth of Cairo with the wealth of Mansa Musa's own country. || Không so sánh hai nơi.
+E "he was generous" → cho vàng quá nhiều → vàng MẤT GIÁ: hành vi dẫn tới hệ quả bất ngờ.
+#CTC M
+P1 A ship called the Mary Rose sank in 1545 and was raised in 1982. Nobody who sees her dark timbers under the lights can forget them. Every old wreck should be lifted from the sea and shown to the public.
+P2 A wooden wreck that lies buried in cold mud may last for a thousand years. Once it is raised, it begins to crack and rot, and it must be sprayed, dried, and watched for decades, at a cost that few museums can bear. For most wrecks, the best museum is the mud.
+Q Based on the texts, how would the author of Text 2 most likely respond to the proposal in Text 1?
++ By arguing that raising a wreck exposes it to harm from which the seabed protects it
+- By arguing that visitors soon forget the wrecks that they have seen in museums || Text 2 không nói về trí nhớ của khách.
+- By agreeing that wrecks should be raised before the mud causes them to rot || Ngược: bùn GIỮ gỗ; đưa lên mới mục.
+- By agreeing that museums can care for old wood more cheaply than the sea can || Ngược: chi phí quá lớn cho bảo tàng.
+E "the best museum is the mud": nằm dưới bùn thì bền, vớt lên thì nứt và mục.
+#CID M
+P The following text is from George Eliot's 1859 novel "Adam Bede." These are its opening lines. With a single drop of ink for a mirror, the Egyptian sorcerer undertakes to reveal to any chance comer far-reaching visions of the past. This is what I undertake to do for you, reader.
+Q According to the text, what does the narrator promise to do?
++ To show the reader a picture of an earlier time
+- To teach the reader how a sorcerer uses a mirror || Thầy pháp chỉ là hình ảnh so sánh.
+- To tell the reader a story that is set in Egypt || "the Egyptian sorcerer" là so sánh, không phải bối cảnh truyện.
+- To reveal to the reader what will happen in the future || "visions of the PAST".
+E "visions of the past. This is what I undertake to do for you": cho người đọc thấy QUÁ KHỨ.
+#CID H
+P In the 1400s, the Chinese admiral Zheng He led fleets of more than two hundred ships as far as the coast of Africa. They were not voyages of discovery, for the routes were already well known to merchants. Nor did they conquer much. The great ships carried silk and porcelain to foreign rulers, and they brought back envoys, spices, and once a giraffe, which the court admired as a lucky beast. They cost a fortune. When a new emperor asked what the country had gained from them that a merchant could not have brought for less, the voyages were stopped.
+Q Based on the text, why were the voyages brought to an end?
++ What they brought back did not seem worth what was spent on them.
+- The routes along which they sailed had become too dangerous. || Không nói tới nguy hiểm.
+- Merchants had complained that the fleets were taking their trade. || Nhà buôn chỉ được nhắc để so sánh chi phí.
+- They had failed to find the lands that they had been sent to discover. || "They were not voyages of discovery."
+E "They cost a fortune... that a merchant could not have brought for less": lợi KHÔNG BÕ chi phí.
+#COT M
+P In some cities, sparrows and finches weave the ends of used cigarettes into their nests. Biologist Tobias Lindgren claims that the birds do this because the tobacco that is left in them drives away the tiny insects that feed on young birds.
+Q Which finding, if true, would most directly support Lindgren's claim?
++ Nests with many cigarette ends held fewer insects than nests with few cigarette ends did.
+- Nests with many cigarette ends held more insects than nests with few cigarette ends did. || Ngược với giả thuyết.
+- Nests with many cigarette ends were found closer to busy streets than other nests were. || Chỉ cho biết chim nhặt được đầu thuốc ở đâu.
+- Nests with many cigarette ends held as many eggs as nests with few cigarette ends did. || Nói về số trứng, không nói tới côn trùng.
+E Nếu thuốc lá ĐUỔI côn trùng thì tổ có nhiều đầu thuốc phải có ÍT côn trùng hơn.
+#COT M
+P "To Helen" is a poem by Edgar Allan Poe that was first published in 1831 and was later revised. A student claims that the speaker feels as if Helen's beauty had carried him back to the ancient world, where he belongs.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Thy Naiad airs have brought me home / To the glory that was Greece, / And the grandeur that was Rome."
+- "On desperate seas long wont to roam, / Thy hyacinth hair, thy classic face" || Chưa nói tới việc được đưa về đâu.
+- "Lo! in yon brilliant window-niche / How statue-like I see thee stand" || Tả Helen đứng như tượng.
+- "The agate lamp within thy hand!" || Chỉ là một chi tiết trên tay nàng.
+E "brought me HOME to the glory that was Greece... Rome": được đưa về thế giới cổ đại như về nhà.
+#COQ M
+T How Visitors Reached a National Park
+G bar
+R Way of travel|2010|2020
+R Car|78|61
+R Bus|9|24
+R Bicycle|5|8
+R Foot|8|7
+P A national park wanted fewer cars on its narrow roads. In 2012, it began to run free buses from the nearest towns. The director compared the percentages of visitors who came by each way of travel before and after the change. She concluded that the buses had taken the place of many cars, since ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ the share of visitors who came by bus rose from 9 to 24 percent while the share who came by car fell from 78 to 61.
+- the share of visitors who came by car was larger than the share who came by bus, both in 2010 and in 2020. || Đúng, nhưng không cho thấy xe buýt THAY xe hơi.
+- the share of visitors who came by bicycle rose from 5 to 8 percent while the share who came on foot fell from 8 to 7. || Không nói tới xe buýt.
+- the share of visitors who came by bus fell from 24 to 9 percent while the share who came by car rose from 61 to 78. || Đảo ngược hai năm.
+E Cần cả hai chiều: xe buýt TĂNG 9 → 24, xe hơi GIẢM 78 → 61.
+#INF M
+P In old portraits of farm animals, the cows and pigs are enormous. Their bodies are as big as barns, and their heads and legs are tiny. Art historians once put this down to the clumsiness of country painters. But the same painters drew trees, gates, and people quite correctly. Letters show that the pictures were paid for by breeders, who sent them to customers far away to advertise their animals. The strange shapes of the animals therefore show not that the painters could not draw but that ______
+Q Which choice most logically completes the text?
++ they drew what their customers wished to sell.
+- they had never seen a cow or a pig from close by. || Họa sĩ nông thôn vẽ mọi thứ khác đều đúng; không có bằng chứng này.
+- animals were much larger then than they are now. || Đầu và chân tí hon cho thấy tranh phóng đại.
+- customers far away preferred pictures of trees. || Không nói khách thích tranh cây.
+E Người nuôi trả tiền để QUẢNG CÁO con vật to: họa sĩ vẽ theo ý người đặt.
+#INF H
+P The poems of Sappho, who lived on the island of Lesbos 2,600 years ago, filled nine books in the library of Alexandria. One whole poem and some torn pieces are left. It is often said that monks burned the rest. There is no good evidence for this. What is certain is that she wrote in the Greek of her own island, which later schoolboys found strange, and that a book was copied in those days only if somebody asked for a copy. Papyrus seldom lasts more than a few centuries. To destroy most of Sappho, then, no fire was needed. It was enough that ______
+Q Which choice most logically completes the text?
++ people gradually stopped copying her poems.
+- monks were ordered to keep her poems hidden. || Không có bằng chứng; đoạn đang bác chuyện các thầy tu.
+- the schoolboys of her own time admired other poets. || "later schoolboys": người đời SAU, và vấn đề là bản sao.
+- her poems were written on papyrus and not on stone. || Sách nào cũng viết trên giấy cói; cái quyết định là có được CHÉP LẠI không.
+E Giấy cói mau hỏng + chỉ chép khi có người cần + tiếng đảo khó đọc → không ai chép nữa thì MẤT.
+#BOU E
+P On this coast, nobody fishes for anchovies during the day. Anchovies are caught at night with bright ______ the small fish swim toward the light, and a net is drawn around them.
++ lamps:
+- lamps, || Dấu phẩy không nối được hai câu độc lập.
+- lamps || Hai câu dính liền.
+- lamps and, || Dấu phẩy sau "and" cắt liên từ khỏi chủ ngữ "the small fish".
+E Câu sau giải thích cách làm ở câu trước: dấu hai chấm.
+#BOU M
+P Georgia O'Keeffe, who painted flowers so large that they filled the whole ______ said that she wanted busy people to take the time to see them.
++ canvas,
+- canvas || Phần chen "who painted..." phải đóng bằng dấu phẩy.
+- canvas; || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "said".
+- canvas, she || "she" là chủ ngữ thừa.
+E "Georgia O'Keeffe, [who painted...], said...": đủ hai dấu phẩy.
+#BOU M
+P Few people were surprised when the old ferry was sold for scrap. It had crossed the lake every day for sixty years, and its engine was older than its ______ still, a crowd came down to the water to watch it leave.
++ captain;
+- captain, || Hai câu độc lập, "still" không phải liên từ nối.
+- captain || Hai câu dính liền.
+- captain still || Hai câu dính liền, và "still" bị gắn nhầm vào câu trước.
+E "still" là trạng từ nối: trước nó cần dấu chấm phẩy hoặc dấu chấm.
+#BOU M
+P The bridge was designed by a woman who had never been allowed to study ______ she had learned the subject by reading her brother's books at night.
++ engineering;
+- engineering, || Dấu phẩy không nối được hai câu độc lập.
+- engineering || Hai câu dính liền.
+- engineering, however || Dấu phẩy trước "however" không nối được hai câu, và thiếu dấu sau "however".
+E Hai câu độc lập liền ý: dấu chấm phẩy.
+#FSS E
+P The island has only one road. Each of the villages along it ______ a small harbor, a church, and a shop that sells everything from nails to ice cream.
++ has
+- have || Chủ ngữ là "Each" (số ít).
+- are having || Số nhiều, và "have" chỉ sở hữu không dùng tiếp diễn.
+- having || Không phải động từ chia thì.
+E "Each of the villages" → số ít → "has".
+#FSS M
+P John Coltrane practiced so many hours a day that he sometimes fell asleep with the saxophone in his hands. When he was not allowed to make noise in a hotel, he went on moving his fingers over the keys ______ a sound.
++ without making
+- without he made || Sau "without" là danh động từ, không phải mệnh đề.
+- without to make || Sau "without" không dùng "to".
+- without made || "made" không đứng sau giới từ "without".
+E "without" là giới từ → danh động từ "making".
+#FSS H
+P By the ninth day of the storm, the explorers were down to their last box of biscuits. Exhausted and nearly blind from the glare of the snow, ______
++ they did not see the hut until they had almost walked into it.
+- the hut was not seen until they had almost walked into it. || "Exhausted and nearly blind" không thể tả "the hut".
+- it was not until they had almost walked into the hut that they saw it. || "it" không phải người kiệt sức.
+- their almost walking into the hut was what made them see it. || "their almost walking" không phải người.
+E Người "exhausted and nearly blind" phải là chủ ngữ: "they".
+#TRA E
+P Antoine Lavoisier burned sulfur in a closed jar and weighed everything before and after. The sulfur had become heavier. ______ the air in the jar had become lighter by the same amount. Something had passed from the air into the sulfur.
++ At the same time,
+- For example, || Không khí nhẹ đi không phải ví dụ của lưu huỳnh nặng thêm.
+- In other words, || Hai câu nêu hai sự việc khác nhau, không nói lại một ý.
+- Even so, || Không có sự nhượng bộ: hai phép đo khớp nhau.
+E Hai thay đổi xảy ra CÙNG LÚC và bằng nhau.
+#TRA M
+P Visitors often ask why the signs in the botanical garden are written in Latin. The gardeners are not trying to seem clever. One plant may have a dozen names in a dozen villages, and one name may belong to three different plants. ______ every plant has just one Latin name, which is the same in Brazil as in Japan.
++ By contrast,
+- As a result, || Việc có nhiều tên địa phương không gây ra một tên Latin duy nhất.
+- For instance, || Tên Latin không phải ví dụ về sự lộn xộn.
+- In addition, || Ý sau trái với ý trước, không bổ sung cùng chiều.
+E Tên địa phương lộn xộn ↔ tên Latin chỉ có MỘT: tương phản.
+#TRA H
+P Alfred Russel Wallace lost nearly everything he had collected in four years in South America when his ship burned at sea. He spent ten days in an open boat. On reaching England, he promised himself that he would never sail again. ______ within two years he was on his way to the islands of Southeast Asia, where he would stay for eight.
++ The promise did not last:
+- The promise was easily kept: || Ngược: hai năm sau ông lại ra khơi.
+- He had good reason to keep it: || Câu sau kể ông đi tiếp, không phải lý do để giữ lời.
+- He had made it once before: || Câu sau không kể một lời hứa trước đó.
+E Hứa không đi biển nữa → hai năm sau đã lên đường: lời hứa KHÔNG GIỮ ĐƯỢC.
+#SYN M
+N Louis Daguerre was a French painter and showman.
+N In 1839, he showed the public a way of fixing a picture on a silver plate.
+N Each picture took several minutes to make.
+N Each picture was unique and could not be copied.
+N William Henry Fox Talbot's method, shown in the same year, used paper and allowed many copies.
+Q The student wants to describe a disadvantage of Daguerre's pictures compared with Talbot's. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Each of Daguerre's pictures was unique, whereas Talbot's method allowed many copies to be made.
+- Daguerre, a painter and showman, showed the public his way of fixing a picture on a silver plate in 1839. || Giới thiệu, không nêu nhược điểm.
+- Daguerre's pictures were made on silver plates, and Talbot's pictures were made on paper. || Nêu chất liệu, chưa nói cái nào thiệt hơn.
+- Daguerre and Talbot both showed the public a way of making pictures in the same year, 1839. || Điểm giống.
+E Nhược điểm so với Talbot: KHÔNG SAO CHÉP được.
+#SYN H
+N In 1926, a bronze sculpture by Constantin Brancusi, "Bird in Space," was sent to New York.
+N Works of art could enter the United States without a tax.
+N Customs officers saw no feathers, wings, or beak, and they taxed the sculpture as a piece of metalware.
+N Brancusi went to court.
+N In 1928, the judge ruled that the sculpture was a work of art although it did not look like a bird.
+Q The student wants to explain why customs officers refused to treat the sculpture as art. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because "Bird in Space" had no feathers, wings, or beak, customs officers taxed it as a piece of metalware.
+- Because works of art could enter the United States without a tax, Brancusi sent "Bird in Space" to New York in 1926. || Nói về luật thuế và việc gửi tượng, không nêu lý do hải quan từ chối.
+- A judge ruled in 1928 that "Bird in Space" was a work of art although it did not look like a bird. || Ý kiến của thẩm phán, không phải của hải quan.
+- Brancusi went to court after customs officers taxed "Bird in Space," a bronze sculpture that he had sent to New York. || Kể sự việc, không nói VÌ SAO họ đánh thuế.
+E Lý do của hải quan: không thấy lông, cánh, mỏ → coi là đồ kim loại.

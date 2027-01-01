@@ -1,33 +1,33 @@
 #WIC H
-P The philosopher's late essays are often called contradictory, but this charge mistakes development for ______: she openly revised positions she had come to doubt.
+P The philosopher's late essays are often called contradictory, but this charge mistakes development for ______: she openly revised positions she had come to doubt. Each change is announced in the text itself, usually with the reason for it, and no essay returns to a view that an earlier one had given up.
 + inconsistency
 - originality || Lời chê là "mâu thuẫn"; nhầm sự phát triển với tính độc đáo thì không phải lời chê.
 - certainty || Trái mạch: người ta chê bà mâu thuẫn, không phải chắc chắn.
 - influence || Không liên quan tới contradictory.
 E "This charge" nhắc lại "contradictory", nên từ cần điền gần nghĩa với mâu thuẫn: inconsistency.
 #WIC H
-P Because the fossil record from this period is so ______, paleontologists have had to infer the animal's entire body plan from two vertebrae and a fragment of jaw.
+P Because the fossil record from this period is so ______, paleontologists have had to infer the animal's entire body plan from two vertebrae and a fragment of jaw. Their drawings of the living creature have accordingly changed a good deal over the years, and few of them would be surprised if a single new bone changed them again.
 + meager
 - pristine || Còn nguyên vẹn thì không phải suy đoán từ vài mảnh.
 - contentious || Có thể gây tranh cãi, nhưng lý do được nêu là quá ít hóa thạch.
 - voluminous || Trái nghĩa: rất nhiều.
 E Chỉ có hai đốt sống và một mảnh hàm: meager = ít ỏi.
 #WIC H
-P The governor's reforms were less a break with the past than a ______ of it: nearly every measure she announced had been proposed, in some form, by her predecessors.
+P The governor's reforms were less a break with the past than a ______ of it: nearly every measure she announced had been proposed, in some form, by her predecessors. What she added was the votes to pass them. Ideas that had been gathering dust in drawers for twenty years became law in a single spring.
 + culmination
 - repudiation || Repudiation = bác bỏ, chính là "break", không thể đối lập với nó.
 - misreading || Không có dấu hiệu hiểu sai quá khứ.
 - concealment || Không có dấu hiệu che giấu.
 E "Less a break than a ___": từ cần điền đối lập với đoạn tuyệt. Mọi biện pháp đều có gốc từ người đi trước nên đây là đỉnh điểm của quá trình cũ.
 #WIC H
-P Though the two dialects are mutually intelligible, it would be ______ to conclude that speakers regard them as one language; in surveys, most describe the other variety as foreign.
+P Though the two dialects are mutually intelligible, it would be ______ to conclude that speakers regard them as one language; in surveys, most describe the other variety as foreign. A traveler who knows one can follow a conversation in the other without much trouble, but that is a fact about the two dialects, not about how the people who use them see themselves.
 + mistaken
 - prudent || Khôn ngoan: ngược với bằng chứng khảo sát.
 - customary || Bài không nói đó là thói quen.
 - redundant || Thừa: không hợp logic phản bác.
 E Khảo sát cho thấy điều ngược lại với kết luận, nên kết luận đó là sai.
 #WIC M
-P The enzyme does not itself break down the plastic. It ______ the process, weakening the bonds between molecules so that sunlight and water can finish the job.
+P The enzyme does not itself break down the plastic. It ______ the process, weakening the bonds between molecules so that sunlight and water can finish the job. Left in the dark, a bottle treated with the enzyme keeps its shape for years. Left outdoors, it falls apart in a matter of months.
 + facilitates
 - imitates || Không bắt chước quá trình.
 - halts || Trái nghĩa: chấm dứt.
@@ -59,7 +59,7 @@ Q Based on the texts, how would the researchers in Text 2 most likely view the c
 - As incomplete, because the original study did not record the children's test scores || Text 1 nói rõ có điểm thi về sau.
 E Text 2: khi tính tới thu nhập gia đình, mối liên hệ phần lớn biến mất. Vậy chờ đợi là dấu hiệu của hoàn cảnh hơn là nguyên nhân thành công.
 #CID H
-P Economist Ngozi Adeyemi observed that when a city began charging a small fee for plastic bags, use fell sharply, though the fee was too small to affect most shoppers' budgets. She proposed that the fee worked mainly as an interruption: at the moment of being asked "Do you want a bag?", shoppers who had always taken one without thinking had to make a decision.
+P Economist Ngozi Adeyemi observed that when a city began charging a small fee for plastic bags, use fell sharply, though the fee was too small to affect most shoppers' budgets. She proposed that the fee worked mainly as an interruption: at the moment of being asked "Do you want a bag?", shoppers who had always taken one without thinking had to make a decision. Those who really needed a bag still paid for one without complaint. Many of the others, she noticed, looked at the two things in their hands, laughed, and said that they could manage.
 Q According to the text, Adeyemi believes that the fee reduced bag use primarily because it
 + turned an automatic behavior into a conscious choice.
 - made bags too expensive for most shoppers. || Bài nói phí quá nhỏ để ảnh hưởng ngân sách.
@@ -67,7 +67,7 @@ Q According to the text, Adeyemi believes that the fee reduced bag use primarily
 - encouraged stores to stop offering bags. || Cửa hàng vẫn hỏi khách có lấy túi không.
 E "Interruption", "without thinking", "had to make a decision": thói quen tự động thành lựa chọn có ý thức.
 #CID H
-P It is tempting to say that the camera freed painting from the duty of recording appearances, as though painters had been waiting for permission. The timeline is less tidy. Painters were loosening their brushwork decades before photographs became common, and many of the most exacting realists bought cameras as soon as they could and worked from the prints.
+P It is tempting to say that the camera freed painting from the duty of recording appearances, as though painters had been waiting for permission. The timeline is less tidy. Painters were loosening their brushwork decades before photographs became common, and many of the most exacting realists bought cameras as soon as they could and worked from the prints. Nor did everyone who gave up copying what the eye sees do so for the same reason, or at the same time, or with any thought of the camera at all.
 Q Which choice best states the main idea of the text?
 + The claim that photography released painters from realism oversimplifies how the two arts were related.
 - Photography had no effect of any kind on painting. || Quá tuyệt đối: bài nói họa sĩ hiện thực đã dùng ảnh.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Loose brushwork became common only after photographs did. || Trái với "decades before".
 E "It is tempting to say... The timeline is less tidy": tác giả phản bác một câu chuyện quá gọn, bằng hai chi tiết trái chiều.
 #COT H
-P Linguist Paulo Reis argues that whistled languages, used by herders in several mountain regions, arose because whistles carry farther than speech across deep valleys, not because whistling is easier to learn.
+P A whistled message can be understood several kilometers away by someone who knows the language. Shepherds use such messages to warn one another of storms or to ask for help. Linguist Paulo Reis argues that whistled languages, used by herders in several mountain regions, arose because whistles carry farther than speech across deep valleys, not because whistling is easier to learn.
 Q Which finding, if true, would most directly support Reis's argument?
 + Whistled languages are found mainly in areas of steep terrain, and herders on nearby plains who speak the same languages do not whistle them.
 - Children in mountain regions learn to whistle at about the same age as they learn to read. || Nói về độ tuổi học, không nói về địa hình.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Reis's argument?
 - Whistled languages contain fewer distinct sounds than spoken languages do. || Ít âm hơn có thể gợi ý dễ học hơn, nghiêng về giả thuyết đối lập.
 E Lập luận gắn với ĐỊA HÌNH. So sánh cùng ngôn ngữ nhưng khác địa hình, chỉ vùng dốc mới huýt sáo, là bằng chứng trực tiếp nhất.
 #COT H
-P Researchers led by Ilse Brandt found that ants of one species drop tiny stones into the nests of a rival species. Brandt's team hypothesized that the behavior reduces competition by delaying the rivals' search for food each morning.
+P Researchers led by Ilse Brandt found that ants of one species drop tiny stones into the nests of a rival species. Brandt's team hypothesized that the behavior reduces competition by delaying the rivals' search for food each morning. The stones are far too light to hurt anyone, but the workers of the rival nest have to carry each one out.
 Q Which finding, if true, would most directly weaken the hypothesis?
 + Rival colonies whose nests received stones began searching for food just as early as colonies whose nests received none.
 - The stones that the ants drop are smaller than those they use in their own nests. || Kích thước đá không chạm tới việc trì hoãn.
@@ -97,7 +97,7 @@ R Alder|1|4
 R Birch|2|9
 R Cedar|4|10
 R Dogwood|6|11
-P An education researcher concluded that adding tutoring hours produces smaller and smaller benefits. The data from the four schools support this conclusion: ______
+P Tutoring is expensive, and schools would like to know how much of it is enough. Four schools offered their students different numbers of hours per week and then measured how much the students' scores had risen. An education researcher concluded that adding tutoring hours produces smaller and smaller benefits. The data from the four schools support this conclusion: ______
 Q Which choice most effectively uses data from the table to complete the example?
 + going from one hour to two was associated with a 5-point difference in average gain, whereas going from two hours to six was associated with a difference of only 2 points.
 - Dogwood, with six hours of tutoring per week, had the greatest average gain, at 11 points. || Số liệu đúng, nhưng chỉ cho thấy nhiều giờ thì điểm cao nhất, không cho thấy lợi ích giảm dần.
@@ -112,63 +112,63 @@ P Certain orchids produce no nectar, yet bees visit them because the flowers res
 - increases once bees have learned to recognize it. || Khi nhận ra, ong tránh đi.
 E Lan nhiều → ong học nhanh → tránh → ít thụ phấn. Vậy lan càng nhiều, cơ hội của mỗi cây càng giảm.
 #INF H
-P Tree rings show that a severe drought struck the region around 1150, and many scholars link the drought to the abandonment of the region's large towns. But radiocarbon dates from hearths in the towns indicate that most households had already left by 1120. If both sets of dates are accurate, then ______
+P In about 1100, several thousand people lived in the stone towns along the river. By 1200, only birds did. What happened in between has been argued over for a century. Tree rings show that a severe drought struck the region around 1150, and many scholars link the drought to the abandonment of the region's large towns. But radiocarbon dates from hearths in the towns indicate that most households had already left by 1120. If both sets of dates are accurate, then ______
 + the drought cannot have been what first caused most households to leave.
 - the tree rings must have been damaged before they were studied by researchers. || Trái với giả định cả hai đều chính xác.
 - the region's towns were larger than scholars have believed. || Không có thông tin quy mô.
 - the households that left by 1120 probably returned around 1150. || Vô căn cứ; hạn hán không kéo người về.
 E Nguyên nhân phải đến trước kết quả. Người đi năm 1120, hạn hán năm 1150, nên hạn hán không thể là nguyên nhân đầu tiên.
 #BOU H
-P The orchestra's tour included stops in Hanoi, ______ and Busan, South Korea.
+P In the spring of last year, the orchestra played abroad for the first time since it was founded. Each concert ended with a folk song from the host country. The orchestra's tour included stops in Hanoi, ______ and Busan, South Korea.
 + Vietnam; Osaka, Japan;
 - Vietnam, Osaka, Japan, || Toàn dấu phẩy khiến không phân biệt được thành phố với quốc gia.
 - Vietnam; Osaka, Japan, || Không nhất quán: các mục phải ngăn bằng cùng một loại dấu.
 - Vietnam, Osaka; Japan; || Tách sai cặp Osaka, Japan.
 E Khi từng mục trong danh sách đã có dấu phẩy bên trong, dùng chấm phẩy để ngăn các mục, kể cả trước "and".
 #BOU H
-P What distinguishes the potter's work from that of her contemporaries ______ the deliberate flaw she pressed into the base of each bowl.
+P At first glance, the bowls made in the village that year are hard to tell apart. They have the same shape and the same gray glaze. What distinguishes the potter's work from that of her contemporaries ______ the deliberate flaw she pressed into the base of each bowl.
 + is
 - , is || Không đặt dấu phẩy giữa chủ ngữ và động từ.
 - is: || Không đặt dấu hai chấm giữa động từ và bổ ngữ.
 - is, || Không ngăn động từ với bổ ngữ.
 E Cả cụm "What distinguishes... contemporaries" là chủ ngữ. Giữa chủ ngữ, động từ và bổ ngữ không có dấu câu.
 #BOU H
-P The theory was elegant, widely taught, and almost certainly ______ by the time its author died, three separate experiments had contradicted it.
+P For thirty years, students learned that the continents had once been joined by bridges of land that later sank into the sea. The theory was elegant, widely taught, and almost certainly ______ by the time its author died, three separate experiments had contradicted it.
 + wrong;
 - wrong, || Comma splice giữa hai mệnh đề độc lập.
 - wrong || Run-on.
 - wrong, and, || Dấu phẩy thừa sau and.
 E Trước: "The theory was... wrong" (độc lập). Sau: "by the time..., three separate experiments had contradicted it" (độc lập). Nối bằng chấm phẩy.
 #BOU H
-P Physicist Chien-Shiung ______ experiment on cobalt-60 overturned a principle that most of her colleagues had assumed was beyond question.
+P In the 1950s, physicists took it for granted that nature does not distinguish between left and right. Physicist Chien-Shiung ______ experiment on cobalt-60 overturned a principle that most of her colleagues had assumed was beyond question.
 + Wu's 1956
 - Wu's, 1956 || Phẩy cắt sở hữu cách khỏi danh từ.
 - Wu's 1956, || Phẩy cắt tính từ khỏi danh từ experiment.
 - Wu, 1956 || Mất sở hữu cách.
 E "Wu's 1956 experiment": sở hữu cách + tính từ + danh từ, không có dấu phẩy.
 #FSS H
-P Among the items recovered from the wreck ______ a bronze mirror and two sealed jars of olive oil.
+P The merchant ship went down in calm weather, and its cargo lay untouched on the seabed for some two thousand years. Divers reached it last summer. Among the items recovered from the wreck ______ a bronze mirror and two sealed jars of olive oil.
 + were
 - was || Chủ ngữ đứng sau và là hai món, số nhiều.
 - is || Sai số và sai thì.
 - has been || Sai số.
 E Câu đảo ngữ: chủ ngữ thật là "a bronze mirror and two sealed jars", số nhiều. Đảo lại để kiểm tra: "A mirror and two jars were among the items."
 #FSS H
-P The curator explained that the painting, along with several sketches that were found behind its frame, ______ to be displayed for the first time next spring.
+P The portrait was sent to the laboratory to be cleaned, and no one expected to find anything new. Then a technician loosened the wooden frame. The curator explained that the painting, along with several sketches that were found behind its frame, ______ to be displayed for the first time next spring.
 + is
 - are || Hòa hợp nhầm với sketches.
 - were || "Along with" không làm chủ ngữ thành số nhiều.
 - have || Sai số.
 E "Along with..." nằm giữa hai dấu phẩy và không cộng vào chủ ngữ. Chủ ngữ: the painting, số ít.
 #FSS H
-P By the time the last glacier in the valley melts, scientists ______ its movements for more than a century.
+P In the 1920s, a small team set up a hut beside the ice and began to take measurements every summer. Their grandchildren's generation is still doing so. By the time the last glacier in the valley melts, scientists ______ its movements for more than a century.
 + will have recorded
 - recorded || Quá khứ đơn không khớp với mốc tương lai.
 - have recorded || Hiện tại hoàn thành không tính tới mốc tương lai.
 - are recording || Hiện tại tiếp diễn không đi với "for more than a century" tính tới tương lai.
 E "By the time + hiện tại" chỉ mốc tương lai; hành động kéo dài tới mốc đó dùng tương lai hoàn thành.
 #TRA H
-P The committee found no evidence that the vaccine trial had been mismanaged. ______ it recommended that an outside group oversee future trials, reasoning that public confidence mattered as much as sound procedure.
+P The committee found no evidence that the vaccine trial had been mismanaged. ______ it recommended that an outside group oversee future trials, reasoning that public confidence mattered as much as sound procedure. Members of the public who had read about the trial in the newspapers, it noted, could not be expected to have read four hundred pages of records.
 + Even so,
 - Accordingly, || Không tìm thấy sai phạm thì đáng ra không cần giám sát; đây không phải hệ quả thẳng.
 - Specifically, || Câu sau không làm rõ chi tiết câu trước.
@@ -182,7 +182,7 @@ P Early telescopes blurred the edges of bright objects because glass bends each 
 - In other words, || Câu sau là hành động mới, không diễn đạt lại kết luận.
 E Bỏ thấu kính, dùng gương thay vào đó: Instead.
 #TRA H
-P Readers sometimes assume that the novel's short chapters were an artistic choice. ______ the book first appeared in a weekly newspaper, which allowed the author only two columns per issue.
+P Some of the chapters are barely a page long, and they often break off in the middle of a conversation. Readers sometimes assume that the novel's short chapters were an artistic choice. ______ the book first appeared in a weekly newspaper, which allowed the author only two columns per issue.
 + In reality,
 - As a result, || Việc đăng báo không phải hệ quả của điều người đọc tưởng.
 - Similarly, || Không so sánh hai điều giống nhau.

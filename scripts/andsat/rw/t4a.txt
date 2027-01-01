@@ -1,19 +1,19 @@
 #WIC E
-P Because the two species of butterfly look almost identical, even experts sometimes ______ one for the other unless they can examine the insects up close.
+P Because the two species of butterfly look almost identical, even experts sometimes ______ one for the other unless they can examine the insects up close. Collectors often turn the insect over and count the pale spots on the underside of the wing: one species has five of them, and the other has six.
 + mistake
 - exchange || Trao đổi: chuyên gia không đổi bướm cho nhau.
 - prefer || Thích con này hơn con kia không liên quan tới vẻ giống nhau.
 - release || Thả ra: không hợp với "one for the other".
 E Trông gần như y hệt nên dễ nhầm: mistake one for the other.
 #WIC M
-P The orchestra's budget was cut by half, but its director refused to let the concerts seem ______. She borrowed costumes, recruited student singers, and filled the hall with flowers from her own garden.
+P The orchestra's budget was cut by half, but its director refused to let the concerts seem ______. She borrowed costumes, recruited student singers, and filled the hall with flowers from her own garden. People who came every year told her afterward that they had thought the orchestra must have found a rich new friend.
 + meager
 - lengthy || Độ dài không liên quan tới ngân sách và trang trí.
 - festive || Bà MUỐN buổi diễn trông vui tươi, không phải từ chối điều đó.
 - familiar || Quen thuộc: không bị ảnh hưởng bởi việc mượn trang phục.
 E Bà làm cho buổi diễn đầy đặn hơn, tức là không để nó nghèo nàn: meager.
 #WIC M
-P The following text is adapted from a travel journal. The road was rough and the driver silent, but the country through which we passed was arresting, and I could not keep my eyes on my book.
+P The following text is adapted from a travel journal. The road was rough and the driver silent, but the country through which we passed was arresting, and I could not keep my eyes on my book. Cliffs rose straight from the sea on one side, red as brick in the evening sun, and on the other a single white tree stood in a field of black stone.
 Q As used in the text, what does the word "arresting" most nearly mean?
 + Striking
 - Detaining || Nghĩa đen (bắt giữ), không hợp với cảnh vật.
@@ -21,21 +21,21 @@ Q As used in the text, what does the word "arresting" most nearly mean?
 - Unmoving || Nghĩa "dừng lại" của arrest, không giải thích vì sao không đọc sách được.
 E "Could not keep my eyes on my book": cảnh vật thu hút ánh nhìn: striking.
 #WIC H
-P The company's apology was carefully worded so as not to ______ responsibility. It expressed sorrow for "what customers experienced" without ever saying who had caused it.
+P The company's apology was carefully worded so as not to ______ responsibility. It expressed sorrow for "what customers experienced" without ever saying who had caused it. Lawyers, it was later learned, had gone through the text four times and had removed the word "our" from it.
 + concede
 - evade || Lời xin lỗi CÓ né tránh; "so as not to evade" thì ngược.
 - distribute || Không nói về chia trách nhiệm.
 - exaggerate || Không có dấu hiệu nói quá.
 E Không nói ai gây ra, tức là tránh THỪA NHẬN trách nhiệm: not to concede.
 #WIC H
-P Botanists had assumed that the valley's wildflowers were ______, found there and nowhere else on Earth. The discovery of the same species on a mountain two hundred kilometers away has forced them to revise that view.
+P Botanists had assumed that the valley's wildflowers were ______, found there and nowhere else on Earth. The discovery of the same species on a mountain two hundred kilometers away has forced them to revise that view. Seeds may have been carried from one place to the other by birds, or the plants may once have covered all the land that lies between.
 + endemic
 - invasive || Xâm lấn: từ nơi khác tới, trái với định nghĩa sau dấu phẩy.
 - ornamental || Trồng làm cảnh: không khớp định nghĩa.
 - ephemeral || Chóng tàn: không liên quan tới nơi phân bố.
 E Phần sau dấu phẩy là định nghĩa: chỉ có ở một nơi = đặc hữu (endemic).
 #TSP M
-P In the 1850s, most physicians believed that cholera spread through bad air. **John Snow, a London doctor, suspected water instead.** He marked each death from an outbreak on a map and saw that the deaths clustered around a single public pump. After officials removed the pump's handle, attention turned to the possibility that Snow had been right.
+P In the 1850s, most physicians believed that cholera spread through bad air. **John Snow, a London doctor, suspected water instead.** He marked each death from an outbreak on a map and saw that the deaths clustered around a single public pump. After officials removed the pump's handle, attention turned to the possibility that Snow had been right. Some of the cases at first seemed not to fit. One woman who died had lived far from the pump; her family later explained that she had liked the taste of its water and had it brought to her.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It introduces an alternative explanation that is supported by details that follow.
 - It summarizes evidence that led most physicians to change their minds about air. || Câu này là phỏng đoán, chưa phải bằng chứng.
@@ -60,7 +60,7 @@ Q Based on the texts, how would the author of Text 2 most likely respond to Lind
 - By agreeing that pools raise home prices but denying that residents make use of the pools || Text 2 không thừa nhận quan hệ nhân quả đó.
 E Biến ẩn: thị trấn đang phát triển thì vừa xây hồ bơi, vừa có giá nhà tăng. Đây là lỗi nhầm tương quan với nhân quả.
 #CID E
-P Cartographer Harry Beck's 1931 map of the London Underground ignored distance. Stations that were kilometers apart and stations that were a short walk apart were drawn the same space from each other, along lines that ran only straight or at an angle. Officials feared that the design was too strange, but passengers took to it at once: underground, they cared about connections, not kilometers.
+P Cartographer Harry Beck's 1931 map of the London Underground ignored distance. Stations that were kilometers apart and stations that were a short walk apart were drawn the same space from each other, along lines that ran only straight or at an angle. Officials feared that the design was too strange, but passengers took to it at once: underground, they cared about connections, not kilometers. Officials in many other cities have since drawn their own lines in the same way, and travelers who get off one stop too late in a strange town still sometimes discover how little the picture says about the streets above.
 Q According to the text, why did passengers like Beck's map?
 + It showed clearly the information that mattered to them.
 - It gave the exact distances between the stations. || Bản đồ bỏ qua khoảng cách.
@@ -68,7 +68,7 @@ Q According to the text, why did passengers like Beck's map?
 - It looked much like the maps that they had used before. || "Too strange" cho thấy nó khác lạ.
 E "They cared about connections, not kilometers": bản đồ cho đúng điều họ cần.
 #CID H
-P The following text is adapted from an essay. We say that we "spend" time, as though it were money, but the comparison flatters us. The person who saves money has it later. The person who saves an hour by hurrying through lunch does not find that hour waiting in the evening; she finds the evening, which was coming anyway.
+P The following text is adapted from an essay. We say that we "spend" time, as though it were money, but the comparison flatters us. The person who saves money has it later. The person who saves an hour by hurrying through lunch does not find that hour waiting in the evening; she finds the evening, which was coming anyway. Nor can she lend an hour to a friend who has run short, or find an old one in the pocket of a winter coat.
 Q Which choice best states the main idea of the text?
 + The usual comparison of time to money is misleading because time cannot be stored for later.
 - People who hurry through meals have less time in the evening than people who eat slowly do. || Hiểu sai ví dụ thành số liệu.
@@ -76,7 +76,7 @@ Q Which choice best states the main idea of the text?
 - People should plan their hours as carefully as they plan the way that they spend money. || Lời khuyên này dựa trên chính phép so sánh bị bác bỏ.
 E "The comparison flatters us": tiền để dành được, giờ thì không.
 #COT M
-P Sociologist Owen Mbeki claims that people are more likely to return a lost wallet when it contains more money, because keeping a larger sum would make them feel more like thieves.
+P It might be expected that the more money there is in a lost wallet, the more tempting it will be to keep it. Sociologist Owen Mbeki claims that people are more likely to return a lost wallet when it contains more money, because keeping a larger sum would make them feel more like thieves.
 Q Which finding, if true, would most directly support both parts of Mbeki's claim?
 + Wallets with more cash were returned more often, and people who found them more often said that keeping the money would feel like stealing.
 - Wallets with more cash were returned more often, and people who found them more often said that they hoped to be given a reward by the owner. || Đúng hành vi nhưng sai lý do.
@@ -84,7 +84,7 @@ Q Which finding, if true, would most directly support both parts of Mbeki's clai
 - Wallets with keys in them were returned more often than wallets without keys, whatever the amount of cash that they contained. || Nói về chìa khóa, không nói về tiền hay cảm giác.
 E Hai vế: (1) nhiều tiền thì trả nhiều hơn, (2) vì thấy như ăn cắp. Phải đủ cả hai.
 #COT H
-P "The Winter Market" is a short story by an imagined writer. A student argues that the story presents the narrator's generosity as a way of avoiding an uncomfortable feeling.
+P "The Winter Market" is a short story by an imagined writer. A student argues that the story presents the narrator's generosity as a way of avoiding an uncomfortable feeling. In the story, the narrator meets a poor woman who sells candles in the snow on the last evening before a holiday.
 Q Which quotation from "The Winter Market" most effectively illustrates the student's claim?
 + "I bought all of her candles, though I had no use for them, so that I would not have to see her standing there when I walked home."
 - "I bought two of her candles, one for my mother and one for the window, and she wrapped them in newspaper as if they were made of glass." || Mua vì có ích, không né cảm giác nào.
@@ -97,7 +97,7 @@ R Age group|Before|After|Six months later
 R 20–39|7,100|9,000|7,300
 R 40–59|6,200|8,100|7,600
 R 60 and over|4,300|5,900|5,700
-P A health department ran a four-week walking program for adults. In every age group, average daily steps rose during the program, but the groups differed in how well they kept their gains. Six months later, ______
+P It is easy to take more exercise while a program lasts and somebody is counting. The harder question is what people do after it ends. A health department ran a four-week walking program for adults. In every age group, average daily steps rose during the program, but the groups differed in how well they kept their gains. Six months later, ______
 Q Which choice most effectively uses data from the table to complete the text?
 + adults 60 and over had kept most of their increase, at 5,700 steps, while adults 20–39 had fallen back to 7,300, close to where they began.
 - adults 20–39 were still taking 7,300 steps a day, more than the 5,700 steps a day taken by adults in the group aged 60 and over. || So số bước tuyệt đối, không nói giữ được mức tăng hay không.
@@ -105,7 +105,7 @@ Q Which choice most effectively uses data from the table to complete the text?
 - all three groups were taking fewer steps each day than they had taken before the program began, as the department had feared. || Sai: cả ba nhóm vẫn cao hơn ban đầu.
 E Từ khóa "how well they kept their gains": 60+ tăng 1.600, còn giữ 1.400; 20–39 tăng 1.900, chỉ còn giữ 200.
 #INF M
-P Sharks have skeletons made of cartilage, which decays much more quickly than bone does. Their teeth, on the other hand, are hard and are replaced thousands of times during a shark's life. It is not surprising, therefore, that ______
+P A skeleton can be preserved in rock only if it lasts long enough to be buried and slowly replaced by minerals. Sharks have skeletons made of cartilage, which decays much more quickly than bone does. Their teeth, on the other hand, are hard and are replaced thousands of times during a shark's life. It is not surprising, therefore, that ______
 + most of what is known about ancient sharks comes from their teeth.
 - ancient sharks had fewer teeth than sharks that are living today. || Không có dữ liệu so sánh số răng.
 - sharks with bony skeletons lived longer than other sharks did. || Mọi cá mập đều có xương sụn theo đoạn văn.
@@ -119,21 +119,21 @@ P Letters from the 1700s show that residents of one coastal town complained cons
 - visitors from inland had persuaded the town to move the market farther away. || Không có bằng chứng, và khách vẫn nhắc tới mùi.
 E Mùi còn nguyên (khách vẫn chê), chợ lớn hơn, chỉ người dân ngừng than: họ đã quen mùi.
 #BOU E
-P The pianist practices the hardest passages ______ then she plays the whole piece slowly from beginning to end.
+P She begins work every morning at seven, before the neighbors leave for their offices, and does not stop until lunch. The pianist practices the hardest passages ______ then she plays the whole piece slowly from beginning to end.
 + first;
 - first, || Hai mệnh đề độc lập; "then" không phải liên từ kết hợp nên phẩy là comma splice.
 - first || Hai câu dính liền.
 - first, and, || Thừa dấu phẩy sau "and".
 E "Then" là trạng từ, không nối được hai câu bằng phẩy. Dùng chấm phẩy.
 #BOU M
-P Zoologist Dian ______ research on mountain gorillas changed how the public saw the animals.
+P Before the 1960s, most people knew gorillas only from films in which they roared and carried off explorers. Zoologist Dian ______ research on mountain gorillas changed how the public saw the animals.
 + Fossey's
 - Fosseys' || Sở hữu số nhiều, nhưng đây là một người.
 - Fosseys || Số nhiều, không có sở hữu.
 - Fossey, || Dấu phẩy tách chủ ngữ và làm mất quan hệ sở hữu với research.
 E Research CỦA Fossey: sở hữu số ít.
 #BOU M
-P Few travelers visit the island in winter, when storms close the ______ those who do have its beaches to themselves.
+P The ferry runs four times a day in July, and every hotel room is taken by the end of spring. Few travelers visit the island in winter, when storms close the ______ those who do have its beaches to themselves.
 + harbor, but
 - harbor but || Hai mệnh đề độc lập dài nối bằng but cần dấu phẩy, và mệnh đề "when..." cũng cần phẩy đóng.
 - harbor, || Thiếu liên từ: comma splice.
@@ -147,28 +147,28 @@ P According to the curator, the vase was broken in transit, repaired with ordina
 - glue: || Hai chấm cắt đôi danh sách.
 E Ba mục song song: broken..., repaired..., and ... identified. Phần "when..." chỉ là chèn.
 #FSS E
-P Last year, the volunteers ______ more than four hundred trees along the river, and most of the trees have survived.
+P After the flood two years ago, the riverbank was nothing but mud and stones. The town had no money to repair it. Last year, the volunteers ______ more than four hundred trees along the river, and most of the trees have survived.
 + planted
 - plant || Mốc "last year" cần quá khứ.
 - will plant || Tương lai trái với last year.
 - have been planting || Không đi với mốc quá khứ đã kết thúc.
 E "Last year" đòi quá khứ đơn.
 #FSS M
-P The orchids that grow on the island's northern cliffs differ from ______ in the southern valleys: their petals are smaller and nearly white.
+P Although the island is only twelve kilometers long, its two ends have very different weather. The north is windy, and the south is warm and damp. The orchids that grow on the island's northern cliffs differ from ______ in the southern valleys: their petals are smaller and nearly white.
 + those
 - that || Thay cho orchids (số nhiều) nên phải là those.
 - them || Them không nhận cụm bổ nghĩa "in the southern valleys".
 - it || Số ít, không thay được cho orchids.
 E So sánh hoa lan với hoa lan: those = the orchids.
 #FSS H
-P The committee's recommendations, the most controversial of which ______ closing two of the city's five libraries, will be debated in March.
+P For six months, a group of nine citizens studied how the city spends its money on books, buildings, and staff. The committee's recommendations, the most controversial of which ______ closing two of the city's five libraries, will be debated in March.
 + is
 - are || Chủ ngữ là "the most controversial" (một đề xuất), không phải recommendations.
 - being || Không phải động từ chia, mệnh đề "of which" thiếu vị ngữ.
 - have been || Số nhiều, sai như "are".
 E "The most controversial of which" = đề xuất gây tranh cãi nhất, chỉ một: is.
 #TRA E
-P Many people think that bulls become angry when they see the color red. ______ bulls cannot see red well; it is the movement of the cape that draws their attention.
+P Many people think that bulls become angry when they see the color red. ______ bulls cannot see red well; it is the movement of the cape that draws their attention. In experiments, bulls have run just as readily at a blue cape or a white one, provided that someone was waving it.
 + In reality,
 - As a result, || Không phải hệ quả của niềm tin.
 - Likewise, || Không cùng ý: câu sau bác bỏ câu trước.
@@ -182,7 +182,7 @@ P Engineers tested the bridge's cables by loading trucks with sand and parking t
 - In the same way, || Không so sánh.
 E Kết thúc chuỗi hành động kiểm tra.
 #TRA H
-P The poet's letters describe her childhood home as a mansion. Property records describe a house of four rooms. ______ the letters are not lies, exactly: to a child of five, any house with a staircase may be a mansion.
+P The poet's letters describe her childhood home as a mansion. Property records describe a house of four rooms. ______ the letters are not lies, exactly: to a child of five, any house with a staircase may be a mansion. The records tell us how large the house was. The letters tell us how large it seemed, and for readers of the poems, that may be the more useful fact.
 + Even so,
 - Therefore, || Hồ sơ mâu thuẫn không dẫn tới kết luận "không phải nói dối".
 - In particular, || Không phải chi tiết hóa.

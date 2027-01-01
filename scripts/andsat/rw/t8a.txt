@@ -1,33 +1,33 @@
 #WIC E
-P The fennec fox lives in the Sahara, where the sand can burn an animal's paws. Thick fur on the soles of its feet ______ the fox from the heat, so that it can hunt even on summer afternoons.
+P The fennec fox lives in the Sahara, where the sand can burn an animal's paws. Thick fur on the soles of its feet ______ the fox from the heat, so that it can hunt even on summer afternoons. It also helps the animal to walk without sinking, as snowshoes help a person to cross deep snow.
 + protects
 - distracts || Làm xao lãng: không hợp với lông dày ở bàn chân.
 - borrows || Mượn: vô nghĩa.
 - separates || Tách khỏi: không diễn tả đúng tác dụng che chở.
 E Lông dày ở lòng bàn chân giúp khỏi bỏng: bảo vệ, protects.
 #WIC M
-P When the first subway opened in Boston in 1897, newspapers predicted that passengers would find it gloomy and unhealthful. These fears soon ______. Within a few months more than a hundred thousand people were riding it each day.
+P When the first subway opened in Boston in 1897, newspapers predicted that passengers would find it gloomy and unhealthful. These fears soon ______. Within a few months more than a hundred thousand people were riding it each day. The cars were lit, the trip was short, and on a wet day there was hardly a drier place downtown.
 + faded
 - spread || Lan rộng: trái với số người đi tăng.
 - returned || Quay lại: chưa từng hết trước đó.
 - matured || Trưởng thành: không dùng cho nỗi sợ theo nghĩa này.
 E Hơn trăm nghìn người đi mỗi ngày: nỗi sợ tan dần, faded.
 #WIC M
-P The translator's footnotes are never dull. Where another scholar would give a date, she gives a story, and readers who skip the notes in order to follow the plot often find that they have missed the ______ part of the book.
+P The translator's footnotes are never dull. Where another scholar would give a date, she gives a story, and readers who skip the notes in order to follow the plot often find that they have missed the ______ part of the book. One of them, on the word "supper," tells of a cook, two dukes, and a stolen goose, and runs to three pages.
 + liveliest
 - briefest || Ngắn nhất: đoạn nói ghi chú thú vị, không nói độ dài.
 - strictest || Nghiêm ngặt nhất: không hợp.
 - earliest || Sớm nhất: không liên quan.
 E "Never dull", kể chuyện: phần sống động nhất, liveliest.
 #WIC H
-P The mayor described the new tax as temporary, but few residents believed her. The last "temporary" tax, introduced to repair a single bridge, had ______ for thirty-one years after the bridge was finished.
+P The mayor described the new tax as temporary, but few residents believed her. The last "temporary" tax, introduced to repair a single bridge, had ______ for thirty-one years after the bridge was finished. Shopkeepers had gone on collecting it long after anyone could say which bridge it had been for.
 + persisted
 - wavered || Dao động: cần từ chỉ kéo dài.
 - receded || Rút lui, giảm đi: ngược.
 - elapsed || Trôi qua: dùng cho thời gian, không dùng cho thuế.
 E Còn kéo dài 31 năm: persisted.
 #WIC H
-P Early sound engineers regarded echo as a defect to be removed. By the 1950s, musicians had come to ______ it: they sang in stairwells, tiled bathrooms, and empty water tanks in search of exactly the effect that engineers had labored to suppress.
+P Early sound engineers regarded echo as a defect to be removed. By the 1950s, musicians had come to ______ it: they sang in stairwells, tiled bathrooms, and empty water tanks in search of exactly the effect that engineers had labored to suppress. One singer is said to have recorded her most famous song at the bottom of an empty grain tower, at two in the morning.
 + prize
 - simulate || Mô phỏng: họ tìm nơi có tiếng vang thật, không làm giả.
 - overlook || Bỏ qua: ngược.
@@ -75,7 +75,7 @@ Q Based on the text, how does Mrs. Fitz-Adam respond to being ignored by Mrs. Ja
 - She pretends that she has not noticed Mrs. Jamieson come in. || Chính bà Jamieson giả vờ không thấy.
 E Đứng dậy, cúi chào rất thấp, "still Mrs. Fitz-Adam persevered": tiếp tục chào hỏi lễ phép thấy rõ.
 #COT M
-P Historian Diego Salas argues that a sixteenth-century map of a South American coast was drawn from the reports of sailors and not, as its maker claimed, from his own voyage there.
+P The map was printed in Seville in 1561, and it made the man who signed it famous. He told his readers that he had seen every bay with his own eyes. Historian Diego Salas argues that a sixteenth-century map of a South American coast was drawn from the reports of sailors and not, as its maker claimed, from his own voyage there.
 Q Which finding, if true, would most directly support Salas's argument?
 + The map shows harbors that could be seen from the sea in detail but leaves out towns that any visitor who had landed would have passed.
 - The map contains several errors that also appear in maps of the same coast that were drawn by other people more than fifty years later. || Bản đồ sau chép lại lỗi, không cho biết nguồn của bản này.
@@ -126,14 +126,14 @@ P Horseshoe crabs have changed very little in four hundred million ______ their 
 - years, while, || Dấu phẩy thừa sau while.
 E Hai mệnh đề độc lập, "by contrast" không phải liên từ: chấm phẩy.
 #BOU M
-P Chef Leah Chase, who fed civil rights leaders in the upstairs room of her New Orleans ______ believed that people could settle almost any argument over a bowl of gumbo.
+P Chef Leah Chase, who fed civil rights leaders in the upstairs room of her New Orleans ______ believed that people could settle almost any argument over a bowl of gumbo. She knew what each of her guests liked, and she would not let a famous man put hot sauce in her soup before he had tasted it.
 + restaurant,
 - restaurant || Mệnh đề who mở bằng phẩy phải đóng bằng phẩy.
 - restaurant; || Chấm phẩy cắt chủ ngữ khỏi động từ believed.
 - restaurant and || And không nối được phần chèn với động từ chính.
 E "Who fed... restaurant" là phần chèn, cần phẩy hai đầu.
 #BOU M
-P To keep the beams of the old temple from rotting, the monks coat them each spring with persimmon ______ is said to have been used there since the temple was founded.
+P To keep the beams of the old temple from rotting, the monks coat them each spring with persimmon ______ is said to have been used there since the temple was founded. The smell of it stays in the air for weeks, and the older monks say that they cannot imagine April without it.
 + juice, which
 - juice, it || Comma splice: "it is said" là mệnh đề độc lập.
 - juice which, || Dấu phẩy đặt sai chỗ.
@@ -147,7 +147,7 @@ P The judges could not agree on which of the two essays was ______ so they did s
 - better: || Hai chấm trước liên từ so là sai.
 E Hai mệnh đề độc lập + so: dấu phẩy trước so.
 #FSS E
-P Last winter a family of foxes ______ a den beneath the stage of the outdoor theater, and the actors have been careful to speak softly ever since.
+P Last winter a family of foxes ______ a den beneath the stage of the outdoor theater, and the actors have been careful to speak softly ever since. On quiet evenings, people in the front row have seen a small face looking out at them from under the stairs.
 + dug
 - digs || Last winter cần quá khứ.
 - has dug || Hiện tại hoàn thành không đi với last winter.
@@ -161,28 +161,28 @@ P The paintings in the cave are older than ______ in any other cave in the regio
 - it || Số ít.
 E Thay cho "the paintings" (số nhiều) và có cụm bổ nghĩa theo sau: those.
 #FSS H
-P Her instructions to the builder filled a single page. The architect wanted a house that would be cool in summer, warm in winter, and ______ at any time of year.
+P Her instructions to the builder filled a single page. The architect wanted a house that would be cool in summer, warm in winter, and ______ at any time of year. She added that she did not care what it looked like from the road, since she would be inside it.
 + inexpensive to maintain
 - it would be inexpensive to maintain || Chen cả một mệnh đề vào danh sách tính từ.
 - to maintain it inexpensively || Động từ nguyên mẫu, không song song với cool, warm.
 - maintaining it inexpensively || V-ing, không song song.
 E Danh sách tính từ song song: cool, warm, and inexpensive.
 #TRA E
-P Mushrooms are often sold beside vegetables, and cooks treat them as one. ______ they are not plants at all. They belong to the fungi, a group more closely related to animals.
+P Mushrooms are often sold beside vegetables, and cooks treat them as one. ______ they are not plants at all. They belong to the fungi, a group more closely related to animals. Like animals, and unlike vegetables, they cannot make their own food from sunlight, and they breathe in oxygen as we do.
 + In reality,
 - As a result, || Cách bán hàng không quyết định bản chất.
 - Similarly, || Câu sau bác bỏ.
 - For instance, || Không phải ví dụ.
 E Vẻ ngoài và sự thật: In reality.
 #TRA M
-P Potters in the village fire their bowls in open pits, where the temperature is impossible to control exactly. Some bowls crack, and others come out streaked with black. ______ no two bowls are alike, which is just what collectors like about them.
+P Potters in the village fire their bowls in open pits, where the temperature is impossible to control exactly. Some bowls crack, and others come out streaked with black. ______ no two bowls are alike, which is just what collectors like about them. A buyer from the city once asked for two hundred that matched. The potters thought that this was very funny.
 + Inevitably,
 - Nonetheless, || Lửa không kiểm soát được thì bát khác nhau là tất nhiên, không phải bất chấp.
 - In comparison, || Không so sánh với thứ gì khác.
 - Previously, || Không nói về thời gian trước đó.
 E Lửa không đều thì tất yếu bát nào cũng khác: Inevitably.
 #TRA M
-P Studies of twins have been used to argue that musical talent is inherited. Twins, though, usually share a home, a piano, and a teacher. ______ the studies may tell us as much about upbringing as about genes.
+P Studies of twins have been used to argue that musical talent is inherited. Twins, though, usually share a home, a piano, and a teacher. ______ the studies may tell us as much about upbringing as about genes. The twins who would settle the matter, separated at birth and raised in very different homes, are extremely hard to find.
 + Thus
 - Besides || Câu sau là kết luận, không phải ý thêm.
 - Instead || Không thay thế điều gì.

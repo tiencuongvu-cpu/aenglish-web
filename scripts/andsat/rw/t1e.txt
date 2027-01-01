@@ -1,40 +1,40 @@
 #WIC E
-P After weeks without rain, the river had become so ______ that children could walk across it without getting their knees wet.
+P After weeks without rain, the river had become so ______ that children could walk across it without getting their knees wet. Boats lay on their sides in the mud, and stones that no one had seen for thirty years stood out above the surface in the middle of the stream.
 + shallow
 - polluted || Ô nhiễm không giải thích được vì sao đi bộ qua được.
 - rapid || Nước chảy xiết thì khó đi qua hơn.
 - wide || Rộng không khiến đầu gối khô.
 E Không mưa và nước chưa tới đầu gối: nông, shallow.
 #WIC E
-P The two witnesses gave ______ accounts of the accident: one said the light was red, and the other insisted that it was green.
+P The two witnesses gave ______ accounts of the accident: one said the light was red, and the other insisted that it was green. The officer wrote down both statements, thanked the two drivers, and went to look for a camera on the corner that could settle the matter.
 + conflicting
 - detailed || Không có dấu hiệu nói về mức chi tiết.
 - identical || Trái nghĩa với tình huống.
 - humorous || Không liên quan.
 E Dấu hai chấm giải thích: một người nói đỏ, một người nói xanh, tức là mâu thuẫn.
 #WIC E
-P Volunteers ______ the old theater over two years, repairing its seats, repainting its walls, and rebuilding its stage.
+P Volunteers ______ the old theater over two years, repairing its seats, repainting its walls, and rebuilding its stage. On opening night, people who had been there as children said that it looked just as they remembered it.
 + restored
 - abandoned || Trái nghĩa với việc sửa chữa.
 - imitated || Không có vật được bắt chước.
 - photographed || Các hành động liệt kê không phải chụp ảnh.
 E Repairing, repainting, rebuilding đều là phục hồi: restored.
 #WIC M
-P The scientist's explanation was unusually ______; even readers with no background in chemistry could follow each step.
+P The scientist's explanation was unusually ______; even readers with no background in chemistry could follow each step. She used no formulas, compared the molecules to dancers changing partners, and explained each new term the first time that it appeared.
 + accessible
 - controversial || Không có tranh cãi nào được nhắc tới.
 - lengthy || Độ dài không giải thích vì sao ai cũng hiểu.
 - technical || Trái với việc người không chuyên vẫn theo được.
 E Accessible = dễ tiếp cận, dễ hiểu, khớp với phần giải thích sau dấu chấm phẩy.
 #WIC M
-P Rather than ______ the villagers' account of the flood, the geologist tested it, drilling into the riverbank until she found the layer of sand they had described.
+P Rather than ______ the villagers' account of the flood, the geologist tested it, drilling into the riverbank until she found the layer of sand they had described. The layer was exactly as deep as they had said that it would be, and its age matched the year of their story.
 + dismissing
 - confirming || Cô ấy thật sự đã xác nhận nó, nên "rather than confirming" sai logic.
 - repeating || Kiểm tra không đối lập với lặp lại.
 - recording || Không đối lập rõ với việc kiểm tra.
 E "Rather than X, she tested it": X phải trái với việc xem xét nghiêm túc, tức là gạt bỏ.
 #TSP E
-P Most people think of rust as damage. On one kind of steel, however, rust forms a thin, tight layer that keeps water and air away from the metal beneath. Bridges made of this steel are left unpainted on purpose, and their orange surface protects them for decades.
+P Most people think of rust as damage. On one kind of steel, however, rust forms a thin, tight layer that keeps water and air away from the metal beneath. Bridges made of this steel are left unpainted on purpose, and their orange surface protects them for decades. The steel was first made for railroad cars that carried coal. Sculptors now like it as well, because its color grows deeper every year and nobody has to climb up and paint it again.
 Q Which choice best states the main purpose of the text?
 + To explain how rust can be useful in one situation
 - To argue that all bridges should be painted more often || Trái với bài: loại cầu này cố ý không sơn.
@@ -42,7 +42,7 @@ Q Which choice best states the main purpose of the text?
 - To compare the cost of two building materials || Không nhắc tới chi phí.
 E Câu 1 nêu suy nghĩ thường gặp, "however" lật lại: ở một loại thép, gỉ lại bảo vệ kim loại.
 #TSP M
-P The following text is from a story set in a small fishing town. Hoa counted the boats as they came in. Eleven. She counted again, slowly, touching a finger to the rail for each one. The other women had begun to laugh and call out to their husbands. Hoa looked past the last sail to the line where the water met the sky.
+P The following text is from a story set in a small fishing town. Hoa counted the boats as they came in. Eleven. She counted again, slowly, touching a finger to the rail for each one. The other women had begun to laugh and call out to their husbands. Hoa looked past the last sail to the line where the water met the sky. Somebody offered her a cup of tea, and she took it and held it without drinking until it was cold.
 Q Which choice best describes the main purpose of the text?
 + To suggest that Hoa is anxiously waiting for a boat that has not returned
 - To show that Hoa dislikes the other women in the town || Bài không nói tình cảm của Hoa với họ.
@@ -50,7 +50,7 @@ Q Which choice best describes the main purpose of the text?
 - To describe the beauty of the sea at sunset || Không có cảnh hoàng hôn hay lời khen cảnh đẹp.
 E Đếm lại lần hai, mọi người vui còn Hoa nhìn ra chân trời: chi tiết ngầm cho biết còn thiếu một chiếc thuyền.
 #CTC M
-P1 Learning to write by hand is worth the time it takes. Forming letters slowly gives young children practice in recognizing them, and that practice makes learning to read easier.
+P1 Learning to write by hand is worth the time it takes. Forming letters slowly gives young children practice in recognizing them, and that practice makes learning to read easier. A child who has written the letter b fifty times is less likely to mistake it for a d.
 P2 Schools have limited hours. Since almost all adult writing is done on keyboards, time spent on handwriting would be better used teaching children to type quickly and accurately.
 Q Which choice best describes a difference between the authors of the two texts?
 + The author of Text 1 sees handwriting as supporting another skill, while the author of Text 2 focuses on how adults write.
@@ -59,7 +59,7 @@ Q Which choice best describes a difference between the authors of the two texts?
 - The author of Text 1 writes about adults, while the author of Text 2 writes about scientists. || Cả hai đều nói về trẻ em ở trường.
 E Text 1: viết tay giúp học đọc. Text 2: người lớn dùng bàn phím nên nên dạy đánh máy. Khác nhau ở lý do dùng để đánh giá.
 #CID E
-P Snow leopards are so hard to observe in the wild that many researchers study them without ever seeing one. Instead, they examine photographs taken by motion-activated cameras, collect fur left on rocks, and measure tracks in the snow.
+P Snow leopards are so hard to observe in the wild that many researchers study them without ever seeing one. Instead, they examine photographs taken by motion-activated cameras, collect fur left on rocks, and measure tracks in the snow. Each cat's coat has its own pattern of spots, so a single clear picture of its side can be compared with others. After ten years of work in the mountains, one researcher had filled eleven notebooks and had yet to see a living cat.
 Q What does the text indicate about many researchers who study snow leopards?
 + They rely on indirect evidence of the animals.
 - They have stopped using cameras to look for the animals. || Trái với bài: họ dùng máy ảnh tự động.
@@ -67,7 +67,7 @@ Q What does the text indicate about many researchers who study snow leopards?
 - They disagree about the animals' size. || Không có thông tin này.
 E Ảnh, lông, dấu chân đều là bằng chứng gián tiếp; họ nghiên cứu "without ever seeing one".
 #CID E
-P Before refrigerators were common, families in many countries stored food in clay pots placed one inside another, with wet sand between them. As the water evaporated, it carried heat away, and the inner pot stayed cool. The method needs no electricity, and some farmers still use it today.
+P Before refrigerators were common, families in many countries stored food in clay pots placed one inside another, with wet sand between them. As the water evaporated, it carried heat away, and the inner pot stayed cool. The method needs no electricity, and some farmers still use it today. Peppers that would go soft in two days in the open air can be kept in such a pot for two weeks or more, as long as somebody remembers to pour a little water on the sand in the morning.
 Q Which choice best states the main idea of the text?
 + A simple method that uses evaporation can keep food cool without electricity.
 - Clay pots are more expensive than refrigerators but last much longer in hot climates. || Không nói về giá.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Wet sand is dangerous to store near food. || Bài không nói vậy.
 E Bài mô tả một phương pháp (chum lồng nhau, cát ướt), nguyên lý (bay hơi) và lợi ích (không cần điện).
 #COT E
-P A student hypothesizes that basil plants grow taller when they are exposed to music. She plans to test this idea with twenty identical seedlings.
+P Gardeners have long told one another that plants like to be talked to or sung to, but few have ever checked whether it makes any difference. A student hypothesizes that basil plants grow taller when they are exposed to music. She plans to test this idea with twenty identical seedlings.
 Q Which result, if true, would most directly support the student's hypothesis?
 + Seedlings exposed to music grew taller, on average, than seedlings kept in the same conditions without music.
 - Seedlings exposed to music and given extra fertilizer grew taller than those given neither music nor extra fertilizer. || Phân bón là yếu tố gây nhiễu, không biết do nhạc hay do phân.
@@ -83,7 +83,7 @@ Q Which result, if true, would most directly support the student's hypothesis?
 - Seedlings kept without music produced darker leaves. || Màu lá không phải chiều cao.
 E Muốn quy cho âm nhạc thì hai nhóm phải giống nhau mọi điều kiện, chỉ khác ở nhạc, và nhóm có nhạc cao hơn.
 #COT M
-P Some researchers claim that people remember handwritten notes better than typed ones because writing by hand is slower, which forces note takers to put ideas into their own words.
+P Some researchers claim that people remember handwritten notes better than typed ones because writing by hand is slower, which forces note takers to put ideas into their own words. Typists, by contrast, can often keep up with a speaker, and so they tend to record every word without thinking about it.
 Q Which finding, if true, would most directly weaken the researchers' explanation?
 + People who copied sentences by hand word for word remembered them as well as people who rephrased the ideas by hand.
 - People who typed notes wrote more words per minute than people who wrote by hand and finished their notes several minutes sooner. || Phù hợp với giải thích, không làm yếu.
@@ -97,7 +97,7 @@ R Fiction|84|61
 R Science|32|47
 R History|25|28
 R Biography|12|19
-P A librarian compared the books borrowed by students in two grades. She noticed that for most types of books, grade 10 students borrowed more than grade 9 students did. The one exception was ______
+P Do students read more as they grow older, and do they go on reading the same kinds of books? A librarian compared the books borrowed by students in two grades. She noticed that for most types of books, grade 10 students borrowed more than grade 9 students did. The one exception was ______
 Q Which choice most effectively uses data from the table to complete the statement?
 + fiction, with 84 books borrowed in grade 9 and 61 in grade 10.
 - science, with 32 books borrowed in grade 9 and 47 in grade 10. || Lớp 10 mượn nhiều hơn, không phải ngoại lệ.
@@ -105,84 +105,84 @@ Q Which choice most effectively uses data from the table to complete the stateme
 - history, with 28 books borrowed in grade 9 and 25 in grade 10. || Đảo số liệu của hai lớp.
 E Tìm dòng duy nhất mà lớp 9 lớn hơn lớp 10: Fiction 84 so với 61.
 #INF E
-P A museum lets visitors enter for free on the first Sunday of each month. On those days, the museum's café sells about three times as much food as it does on other Sundays. This pattern suggests that ______
+P Museums often wonder whether the price of a ticket keeps people away. Some of them have tried giving the ticket away on certain days, to see what happens. A museum lets visitors enter for free on the first Sunday of each month. On those days, the museum's café sells about three times as much food as it does on other Sundays. This pattern suggests that ______
 + more people visit the museum on days when entry is free.
 - the café lowers its prices on the first Sunday of each month. || Không có thông tin giá của quán.
 - the museum loses money every Sunday. || Vượt quá thông tin đã cho.
 - visitors prefer the café to the museum's exhibits. || Không so sánh sở thích.
 E Miễn phí vé đi cùng với lượng bán gấp ba; cách giải thích đơn giản nhất là có đông khách hơn.
 #INF M
-P Clay tablets from an ancient city record thousands of sales of wool but only a handful of sales of fish. Yet excavations of the city's houses have uncovered large quantities of fish bones in nearly every kitchen. One possible explanation is that ______
+P The people of the city wrote down almost everything that was bought or sold in its markets, and the lists have survived because clay does not burn or rot. Clay tablets from an ancient city record thousands of sales of wool but only a handful of sales of fish. Yet excavations of the city's houses have uncovered large quantities of fish bones in nearly every kitchen. One possible explanation is that ______
 + residents often obtained fish in ways that were not written down.
 - residents rarely ate fish. || Trái với xương cá có trong gần như mọi bếp.
 - wool was more valuable than any other product that the residents traded. || Không giải thích được mâu thuẫn về cá.
 - the tablets were written in another city. || Bài nói các bảng đất sét thuộc thành phố này.
 E Mâu thuẫn: ghi chép ít cá, nhưng ăn nhiều cá. Cách hòa giải: cá đến theo con đường không được ghi lại.
 #BOU E
-P The oldest tree in the park is a giant ______ was planted more than two hundred years ago.
+P Visitors to the city's largest park often stop to have their picture taken beside one particular trunk. Eight children holding hands can barely reach around it. The oldest tree in the park is a giant ______ was planted more than two hundred years ago.
 + oak. It
 - oak it || Hai câu độc lập dính liền (run-on).
 - oak, it || Comma splice.
 - oak and, it || Đặt sai dấu phẩy sau and.
 E Hai mệnh đề độc lập: tách bằng dấu chấm.
 #BOU E
-P To make the soup, you will need ______ and a large pot.
+P Ginger soup is a favorite in our house on cold evenings, because it is quick to make and everything goes into the same pot. Nothing has to be fried first. To make the soup, you will need ______ and a large pot.
 + onions, carrots, ginger,
 - onions carrots, ginger || Thiếu dấu phẩy giữa onions và carrots.
 - onions, carrots ginger, || Thiếu dấu phẩy giữa carrots và ginger.
 - onions; carrots, ginger || Trộn chấm phẩy với phẩy trong danh sách đơn giản.
 E Danh sách từ ba mục trở lên: phẩy sau mỗi mục, kể cả trước "and".
 #BOU M
-P When the ferry reached the ______ passengers hurried to the front of the deck to see the lighthouse.
+P The crossing took almost three hours, and a thick fog hid everything for most of the way. Then, all at once, the sky cleared. When the ferry reached the ______ passengers hurried to the front of the deck to see the lighthouse.
 + island,
 - island || Mệnh đề phụ đứng đầu câu cần dấu phẩy trước mệnh đề chính.
 - island; || Trước chấm phẩy phải là mệnh đề độc lập; "When..." là mệnh đề phụ.
 - island. || Biến mệnh đề phụ thành câu cụt.
 E Mệnh đề phụ (When...) đứng trước, ngăn với mệnh đề chính bằng dấu phẩy.
 #BOU M
-P The engineer asked whether the dam could hold back another meter of ______
+P It had rained for nine days, and the lake behind the dam was higher than anyone could remember. The mayor called a meeting that evening. The engineer asked whether the dam could hold back another meter of ______
 + water.
 - water? || Đây là câu hỏi gián tiếp, kết thúc bằng dấu chấm.
 - water, || Câu không thể kết thúc bằng dấu phẩy.
 - water; || Không có mệnh đề nào theo sau.
 E "Asked whether" mở đầu câu hỏi gián tiếp: cả câu là câu trần thuật.
 #FSS E
-P Every student in the two chemistry classes ______ required to wear safety glasses.
+P A new rule came into force at the school in September, after a small accident in the laboratory. It is printed in red beside the door. Every student in the two chemistry classes ______ required to wear safety glasses.
 + is
 - are || Hòa hợp nhầm với classes.
 - were || Every student là số ít.
 - have been || Số nhiều.
 E "Every student" luôn là số ít.
 #FSS E
-P The company replaced its old delivery trucks because ______ used too much fuel.
+P The company delivers bread to more than two hundred shops every morning, and its drivers are on the road before dawn. Last year, it studied its costs. The company replaced its old delivery trucks because ______ used too much fuel.
 + they
 - it || Trucks là số nhiều.
 - one || Không thay cho trucks được.
 - he || Không chỉ người.
 E Đại từ thay cho "old delivery trucks" (số nhiều): they.
 #FSS M
-P The two ______ calls are so similar that even experienced birdwatchers confuse them.
+P Two small brown birds live in the same woods and look almost alike. Listening to them is not much help. The two ______ calls are so similar that even experienced birdwatchers confuse them.
 + species'
 - specie's || Species có dạng số ít và số nhiều giống nhau; "specie" là từ khác.
 - species || Thiếu dấu sở hữu.
 - species's' || Dạng không tồn tại.
 E "Tiếng kêu của hai loài": danh từ số nhiều tận cùng bằng s, thêm dấu phẩy trên sau s.
 #TRA E
-P Mina wanted to join the orchestra, but she had never learned to read music. ______ she signed up for a beginner's class at the community center.
+P Mina wanted to join the orchestra, but she had never learned to read music. ______ she signed up for a beginner's class at the community center. Six months later, she was playing the cello in the back row, a little behind the others and very happy.
 + So
 - However, || Ghi danh lớp học là hệ quả, không phải tương phản.
 - For example, || Không phải ví dụ.
 - Similarly, || Không có sự so sánh.
 E Muốn tham gia nhưng chưa biết đọc nhạc, VẬY NÊN đi học.
 #TRA E
-P To press flowers, first place them between two sheets of paper. ______ set a heavy book on top and leave it there for about two weeks.
+P To press flowers, first place them between two sheets of paper. ______ set a heavy book on top and leave it there for about two weeks. When you take the book away, the petals will be as thin as paper, and most of their color will still be there.
 + Next,
 - Instead, || Không thay thế bước đầu mà tiếp nối.
 - In contrast, || Không có tương phản.
 - In fact, || Không nhấn mạnh hay đính chính điều gì.
 E Hướng dẫn theo thứ tự: first... next.
 #TRA M
-P Many shoppers assume that frozen vegetables are less nutritious than fresh ones. ______ vegetables that are frozen soon after harvest can keep more of certain vitamins than fresh vegetables that spend days on a shelf.
+P Shops usually put fresh vegetables near the entrance, where they look bright and healthy, and keep the frozen ones in a corner at the back. Many shoppers assume that frozen vegetables are less nutritious than fresh ones. ______ vegetables that are frozen soon after harvest can keep more of certain vitamins than fresh vegetables that spend days on a shelf.
 + In fact,
 - Therefore, || Câu sau không phải hệ quả của niềm tin.
 - Meanwhile, || Không nói về hai việc xảy ra cùng lúc.

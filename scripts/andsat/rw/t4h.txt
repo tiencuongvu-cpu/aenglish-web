@@ -1,33 +1,33 @@
 #WIC M
-P The surgeon's memoir is refreshingly ______. Where others in her position have written of their triumphs, she devotes entire chapters to operations that went wrong and to what she should have noticed sooner.
+P The surgeon's memoir is refreshingly ______. Where others in her position have written of their triumphs, she devotes entire chapters to operations that went wrong and to what she should have noticed sooner. Of a prize that she was given, she says only that the dinner was cold. Of a patient whom she lost in her second year, she gives the name, the date, and the hour.
 + candid
 - triumphant || Bà làm ngược với những người viết về chiến thắng.
 - technical || Đoạn văn nói về sự thật thà, không phải chuyên môn.
 - detached || Tách biệt cảm xúc: bà tự trách mình, không thờ ơ.
 E Viết cả chương về sai lầm của mình: thẳng thắn (candid).
 #WIC H
-P Early reports that the vaccine was ineffective proved ______: they were based on samples that had been stored at the wrong temperature.
+P Early reports that the vaccine was ineffective proved ______: they were based on samples that had been stored at the wrong temperature. When the trial was repeated with fresh samples, the vaccine protected nine people out of ten. The corrected article was read by far fewer people than the first had been.
 + unfounded
 - unprecedented || Chưa từng có: không giải thích được bởi mẫu hỏng.
 - persuasive || Có thể từng thuyết phục, nhưng dấu hai chấm giải thích vì sao SAI.
 - redundant || Thừa: không hợp.
 E Mẫu bảo quản sai thì kết luận không có cơ sở: unfounded.
 #WIC H
-P It would be ______ to say that the treaty ended the conflict. Fighting did stop for a decade, but the terms of the peace all but guaranteed that it would begin again.
+P It would be ______ to say that the treaty ended the conflict. Fighting did stop for a decade, but the terms of the peace all but guaranteed that it would begin again. The losing side was forbidden to rebuild its bridges, its children were taught that the peace was a theft, and both armies went on buying guns.
 + charitable
 - pessimistic || Nói hòa ước kết thúc xung đột là lạc quan, không phải bi quan.
 - unsurprising || Không ăn khớp với phần phản bác phía sau.
 - redundant || Không nói về sự lặp lại.
 E Nói nó "chấm dứt" xung đột là đánh giá rộng rãi quá mức, vì nó gieo mầm chiến tranh mới: charitable = nói cho có phần dễ dãi.
 #WIC H
-P Because the fresco was painted in a chapel that few outsiders ever entered, scholars long ______ its influence, treating it as an isolated curiosity. Recently discovered sketches show that artists from three countries had studied it closely.
+P Because the fresco was painted in a chapel that few outsiders ever entered, scholars long ______ its influence, treating it as an isolated curiosity. Recently discovered sketches show that artists from three countries had studied it closely. One of the sketches is dated only four years after the painting was finished, and a figure from it turns up, hardly altered, on the wall of a palace five hundred kilometers away.
 + discounted
 - documented || Nếu đã ghi nhận ảnh hưởng thì không coi là "isolated curiosity".
 - envied || Không ai ghen tị với ảnh hưởng của bức bích họa.
 - overstated || Ngược: họ coi nhẹ chứ không phóng đại.
 E Coi là vật lạ đơn độc = xem nhẹ ảnh hưởng của nó: discounted.
 #WIC H
-P The senator's change of position was not the sudden conversion that newspapers described. Her speeches from the previous three years, read in order, show a doubt that began as a qualification, grew into a reservation, and only at the end became ______.
+P The senator's change of position was not the sudden conversion that newspapers described. Her speeches from the previous three years, read in order, show a doubt that began as a qualification, grew into a reservation, and only at the end became ______. By the day of the vote, she was the only member of her party to speak against the bill, and nobody who had been listening should have been surprised.
 + dissent
 - indifference || Chuỗi tăng dần của sự phản đối không dẫn tới thờ ơ.
 - certitude || Chắc chắn: không nói chắc về điều gì, và phá vỡ thang doubt.
@@ -59,7 +59,7 @@ Q Based on the texts, the author of Text 2 would most likely characterize the ev
 - irrelevant, because rewilding is intended to produce food and not to increase numbers of birds. || Rewilding không nhằm sản xuất lương thực.
 E "A count of birds on the rewilded land will not show this": số đếm đúng, nhưng không thấy thiệt hại ở nơi khác.
 #CID H
-P The following text is adapted from an essay on collecting. The collector says that he wants the set complete, and he believes it. But watch him on the day that the last stamp arrives. He places it, closes the album, and by evening has discovered that he has always been interested in coins.
+P The following text is adapted from an essay on collecting. The collector says that he wants the set complete, and he believes it. But watch him on the day that the last stamp arrives. He places it, closes the album, and by evening has discovered that he has always been interested in coins. The album goes on a high shelf. He will show it to guests, if they ask, with the politeness that one keeps for a former neighbor.
 Q Based on the text, what does the author suggest about collectors?
 + They are mistaken about which part of collecting they value.
 - They lose interest in objects that turn out to be easy to find. || Không nói về độ khó.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most strongly support the linguists' proposal ov
 - Several ancestral languages that lacked the sounds are known to have been spoken in humid regions before they spread to dry ones. || Ủng hộ Tanaka: tổ tiên đã thiếu âm từ trước.
 E Cần bằng chứng mà "tình cờ lịch sử" không giải thích được: nhiều họ KHÔNG liên quan, cùng mất âm SAU khi chuyển tới vùng khô, còn nhánh ở lại thì giữ.
 #COT H
-P Historian Paul Ferreira argues that the guild's famous rule against working by candlelight was intended to protect the quality of its goods, not, as is usually said, to protect workers from long hours.
+P In many medieval towns, a craftsman who was found at his bench after sunset could be made to pay a fine or even lose the right to sell his work. Historian Paul Ferreira argues that the guild's famous rule against working by candlelight was intended to protect the quality of its goods, not, as is usually said, to protect workers from long hours.
 Q Which finding, if true, would most directly support Ferreira's argument?
 + The rule applied to the cutting and joining of cloth but allowed workers to sweep, pack, and carry goods by candlelight until any hour.
 - The rule was adopted in the same year that workers in the guild complained to the city about the length of the working day. || Ủng hộ cách hiểu cũ.
@@ -96,7 +96,7 @@ R Site|Planted alone|Planted under shrubs
 R Lower slope (mild)|64|41
 R Middle slope|48|50
 R Upper slope (harsh)|15|46
-P An ecologist hypothesizes that neighboring plants compete with one another where conditions are mild but protect one another where conditions are harsh. The data from three sites on a mountain are consistent with this hypothesis: ______
+P Plants that grow close together have to share light, water, and food. But a plant can also shelter its neighbor from wind and frost. An ecologist hypothesizes that neighboring plants compete with one another where conditions are mild but protect one another where conditions are harsh. The data from three sites on a mountain are consistent with this hypothesis: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + growing under shrubs lowered survival from 64% to 41% on the lower slope but raised it from 15% to 46% on the upper slope.
 - seedlings planted alone survived at a rate of 64% on the lower slope but at a rate of only 15% on the harsher upper slope. || Chỉ cho thấy điều kiện khắc nghiệt, không cho thấy vai trò của bụi cây.
@@ -118,56 +118,56 @@ P A bird called the honeyguide leads people to wild beehives; the people take th
 - a habit that disappears once honeyguides find other sources of wax. || Không nói tới nguồn sáp khác.
 E Chim non làm được dù không gặp bố mẹ: bẩm sinh. Nơi người ta không lấy mật nữa thì thôi dẫn: yếu đi khi không được thưởng.
 #BOU H
-P The archive holds the letters of three generations of the ______ who built ships, traded in salt, and, in one memorable case, tried to raise ostriches.
+P Anyone who wants to know how the coast has changed since 1800 should begin in two rooms above the town library. The archive holds the letters of three generations of the ______ who built ships, traded in salt, and, in one memorable case, tried to raise ostriches.
 + family: people
 - family; people || Sau chấm phẩy phải là mệnh đề độc lập; "people who built..." chỉ là cụm danh từ.
 - family. People || Tạo câu cụt "People who built...".
 - family people || Hai danh từ đứng cạnh nhau không dấu câu.
 E Sau mệnh đề độc lập, một cụm danh từ giải thích "family" có thể đứng sau hai chấm.
 #BOU M
-P Although the comet will not return for four thousand ______ astronomers have already calculated the week in which it will next be visible.
+P People who missed the comet last month, because of the clouds, will not have a second chance. Its path takes it far beyond the last of the planets. Although the comet will not return for four thousand ______ astronomers have already calculated the week in which it will next be visible.
 + years,
 - years; || Mệnh đề "Although..." không độc lập.
 - years. || Tạo câu cụt.
 - years || Thiếu phẩy sau mệnh đề phụ đứng đầu.
 E Mệnh đề Although đứng đầu, ngăn bằng dấu phẩy.
 #BOU H
-P The question that the committee must now ______ whether the bridge can be repaired while traffic continues to cross it.
+P The old bridge carries thirty thousand cars a day, and engineers have found cracks in two of its supports. Closing it would cut the city in half. The question that the committee must now ______ whether the bridge can be repaired while traffic continues to cross it.
 + answer is
 - answer, is || Dấu phẩy cắt chủ ngữ dài khỏi động từ.
 - answer is: || Hai chấm cắt động từ is khỏi bổ ngữ.
 - answer; is || Chấm phẩy cắt câu.
 E Chủ ngữ là "The question that the committee must now answer", động từ là is. Không dấu câu ở giữa dù chủ ngữ dài.
 #BOU H
-P Critics called the building a ______ its architect, delighted, had the word carved above the door.
+P The new museum has no windows on the street, no columns, and no grand staircase. Its walls are of plain gray metal. Critics called the building a ______ its architect, delighted, had the word carved above the door.
 + warehouse;
 - warehouse, || Hai mệnh đề độc lập nối bằng phẩy.
 - warehouse || Hai câu dính liền.
 - warehouse, and, || Thừa dấu phẩy sau and.
 E "Critics called..." và "its architect ... had the word carved" đều độc lập: chấm phẩy.
 #FSS H
-P Not only the conductor but also the musicians ______ surprised when the audience began to sing along.
+P The last concert of the season was given outdoors, and the program ended with a song that everyone in the city has known since childhood. Not only the conductor but also the musicians ______ surprised when the audience began to sing along.
 + were
 - was || "Not only A but also B": động từ theo B (musicians), số nhiều.
 - is || Sai số và sai thì (began).
 - being || Không phải động từ chia.
 E Quy tắc gần nhất: chủ ngữ gần động từ là "the musicians".
 #FSS H
-P Had the expedition left a week earlier, it ______ the storm that trapped it for most of February.
+P The party set out from the coast on the third of February with twelve sleds and food for ninety days. Within a week, it could not move. Had the expedition left a week earlier, it ______ the storm that trapped it for most of February.
 + would have avoided
 - will have avoided || Tương lai hoàn thành không đi với điều kiện trái quá khứ.
 - avoided || Vế chính của điều kiện loại 3 cần would have.
 - had avoided || Had + V3 thuộc vế if, không thuộc vế chính.
 E "Had the expedition left" = "If it had left": điều kiện loại 3, vế chính dùng would have + V3.
 #FSS H
-P Trained as an engineer but drawn to the stage, ______
+P The theater company was known in the 1970s for plays in which whole rooms turned, rose, or folded themselves away without a sound. Trained as an engineer but drawn to the stage, ______
 + Lena Osei designed sets that moved as quietly as the actors did.
 - the sets that Lena Osei designed moved as quietly as the actors did. || Bộ cảnh không được đào tạo làm kỹ sư.
 - Lena Osei's sets moved as quietly as the actors did. || Chủ ngữ là sets, không phải Lena Osei; bẫy sở hữu cách.
 - it was Lena Osei who designed sets that moved as quietly as the actors did. || Chủ ngữ là it.
 E Cụm phân từ mở đầu phải bổ nghĩa cho người: Lena Osei. Cẩn thận với "Lena Osei's sets".
 #TRA H
-P Restorers can now remove old varnish with lasers instead of solvents. The method is precise and leaves no chemical behind. ______ it reveals mistakes made by earlier restorers, which some museums would rather have left hidden.
+P Restorers can now remove old varnish with lasers instead of solvents. The method is precise and leaves no chemical behind. ______ it reveals mistakes made by earlier restorers, which some museums would rather have left hidden. A lump of plaster where a hand should be, or a face that someone in 1890 thought too sad, comes back into view along with the original colors.
 + At times, though,
 - For this reason, || Sự chính xác không phải mục đích dẫn tới việc lộ lỗi; hơn nữa đây là mặt trái, không phải lợi ích tiếp theo.
 - In other words, || Không phải diễn đạt lại câu trước.

@@ -1,33 +1,33 @@
 #WIC E
-P Penguins look clumsy when they walk on ice, but in the water they are remarkably ______. They turn in an instant, dive hundreds of meters, and can outswim many of the seals that hunt them.
+P Penguins look clumsy when they walk on ice, but in the water they are remarkably ______. They turn in an instant, dive hundreds of meters, and can outswim many of the seals that hunt them. Their wings are of no use in the air, but under the surface they work like the fins of a fish.
 + graceful
 - noisy || Tiếng ồn không liên quan tới cách di chuyển.
 - cautious || Thận trọng: câu sau nói về sự nhanh nhẹn.
 - helpless || Bất lực: ngược.
 E "But" đối lập với clumsy (vụng về): dưới nước chúng uyển chuyển, graceful.
 #WIC E
-P The librarian did not want to throw the damaged books away. With tape, glue, and a great deal of patience, she ______ more than sixty of them, and by June they were back on the shelves.
+P The librarian did not want to throw the damaged books away. With tape, glue, and a great deal of patience, she ______ more than sixty of them, and by June they were back on the shelves. The children who had torn some of them came in to see how it was done, and two of them stayed to help.
 + repaired
 - borrowed || Mượn: không cần keo và băng dính.
 - counted || Đếm không giúp sách trở lại kệ.
 - replaced || Thay sách mới thì không cần keo dán.
 E Băng dính, keo, kiên nhẫn: sửa sách, repaired.
 #WIC E
-P A good map must leave things out. If a map showed every tree, bench, and puddle, it would be too ______ to read, and travelers would never find the road they wanted.
+P A good map must leave things out. If a map showed every tree, bench, and puddle, it would be too ______ to read, and travelers would never find the road they wanted. The people who make maps have to choose, and a map for drivers will leave out what a map for walkers must show.
 + crowded
 - simple || Ngược: vẽ hết mọi thứ thì không đơn giản.
 - expensive || Giá không phải lý do khó đọc.
 - small || Kích thước không được nhắc tới.
 E Vẽ hết cây, ghế, vũng nước: bản đồ rối và chật, crowded.
 #WIC M
-P The first reports of the discovery were ______ by scientists around the world. Several laboratories repeated the experiment at once, and when none of them could get the same result, the doubts grew stronger.
+P The first reports of the discovery were ______ by scientists around the world. Several laboratories repeated the experiment at once, and when none of them could get the same result, the doubts grew stronger. Six months later, the authors wrote a short letter in which they admitted that one of their instruments had been broken.
 + questioned
 - celebrated || Trái với "the doubts grew stronger".
 - ignored || Nhiều phòng thí nghiệm làm lại ngay thì không phải là phớt lờ.
 - copied || "Reports" bị nghi ngờ, không phải bị sao chép.
 E "The doubts grew stronger" nghĩa là ban đầu đã có nghi ngờ: questioned.
 #WIC M
-P Mr. Alvarez is known for being ______ with praise. In thirty years of teaching he has called only two essays "excellent," and the students who wrote them still have the pages framed on their walls.
+P Mr. Alvarez is known for being ______ with praise. In thirty years of teaching he has called only two essays "excellent," and the students who wrote them still have the pages framed on their walls. He writes long, helpful notes on all the others, but he never says that a page is good when it is only better.
 + sparing
 - generous || Ngược: ba mươi năm chỉ khen hai bài.
 - careless || Không có dấu hiệu khen bừa.
@@ -75,7 +75,7 @@ Q Based on the text, what is true about Marilla?
 - She worries that Anne loves Matthew more than she loves her. || Không có so sánh hay ghen tị.
 E "Nature and habit had willed it otherwise": bà không nói ra được, chỉ ôm chặt Anne.
 #COT E
-P Last year, a city painted bicycle lanes along twelve of its busiest streets. A city council member says that the new bicycle lanes have made riding in the city safer.
+P Before then, riders had to share the road with buses and trucks, and many people left their bicycles at home. Last year, a city painted bicycle lanes along twelve of its busiest streets. A city council member says that the new bicycle lanes have made riding in the city safer.
 Q Which finding, if true, would most directly support the council member's statement?
 + The number of injuries for every thousand bicycle trips has fallen by half since the lanes were added.
 - The number of shops that sell bicycles in the city has almost doubled since the new lanes were added. || Nhiều cửa hàng không có nghĩa là an toàn hơn.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the council member's state
 - The new lanes are used more often by people who ride to work than by people who ride for pleasure. || Mục đích đi xe không cho biết độ an toàn.
 E An toàn hơn = ít bị thương hơn trên mỗi chuyến đi.
 #COT M
-P Ravens sometimes hide food and return for it later. Biologist Sara Lind thinks that ravens can guess what other ravens are able to see. A raven that is being watched may lose its food to a thief.
+P Ravens sometimes hide food and return for it later. Biologist Sara Lind thinks that ravens can guess what other ravens are able to see. A raven that is being watched may lose its food to a thief. Lind wanted to know whether a raven also takes care when it cannot see another bird but might be seen by one.
 Q Which finding, if true, would most directly support Lind's idea?
 + Ravens hid their food more carefully when a small window through which another raven could watch them was open than when it was closed.
 - Ravens hid more food in the fall, when there was plenty of it, than they did in the spring, when there was much less of it to be found. || Mùa vụ không liên quan tới việc bị nhìn.
@@ -98,7 +98,7 @@ R January|2|24
 R April|13|25
 R July|29|26
 R October|15|25
-P A student is choosing between two cities for a year of study. She dislikes large changes in the weather, so she prefers City B, where the average high temperature ______
+P She has lived all her life in a place where a coat and an umbrella are seldom needed. A student is choosing between two cities for a year of study. She dislikes large changes in the weather, so she prefers City B, where the average high temperature ______
 Q Which choice most effectively uses data from the graph to complete the text?
 + stays between 24°C and 26°C in all four of the months shown.
 - is 26°C in July, which is lower than the high in City A that month. || Chỉ nói một tháng, không cho thấy sự ổn định.
@@ -120,21 +120,21 @@ P A teacher gave the same list of twenty words to two classes. The first class s
 - the words given to the first class were more difficult. || Hai lớp học cùng một danh sách.
 E Tổng thời gian như nhau, chỉ khác cách chia: học rải ra nhớ tốt hơn.
 #BOU E
-P The village has only one ______ it sells bread, stamps, fishing line, and the best peach ice cream in the county. The owner knows every customer by name.
+P The village has only one ______ it sells bread, stamps, fishing line, and the best peach ice cream in the county. The owner knows every customer by name. If you ask for something that she does not have, she will find out who does and send a boy to fetch it.
 + store. It
 - store, it || Comma splice.
 - store it || Hai câu dính liền.
 - store and, it || Dấu phẩy đặt sai chỗ, phải là ", and it".
 E Hai câu đầy đủ: tách bằng dấu chấm.
 #BOU E
-P Penicillin, one of the most important medicines in ______ was discovered when mold grew by accident in a laboratory dish. Before then, even a small cut could be deadly.
+P Penicillin, one of the most important medicines in ______ was discovered when mold grew by accident in a laboratory dish. Before then, even a small cut could be deadly. The scientist who found it, Alexander Fleming, had just come back from a holiday and was about to throw the dish away.
 + history,
 - history || Phần chú thích mở bằng phẩy sau Penicillin phải được đóng.
 - history; || Chấm phẩy cắt chủ ngữ khỏi động từ was.
 - history. || Tạo câu cụt.
 E "One of the most important medicines in history" là phần chèn, cần phẩy hai đầu.
 #BOU M
-P Before the actors go on stage each ______ they stand in a circle, hold hands, and count to ten together. They have done this since their very first show.
+P Before the actors go on stage each ______ they stand in a circle, hold hands, and count to ten together. They have done this since their very first show. Once, on the night of a big storm, they had to do it in the dark, and nobody got past seven.
 + night,
 - night || Mệnh đề Before đứng đầu cần dấu phẩy.
 - night; || Mệnh đề phụ không đứng một mình trước chấm phẩy.
@@ -148,14 +148,14 @@ P The gardener planted three kinds of trees along the ______ maples, for their c
 - road || Thiếu dấu mở danh sách.
 E Câu trọn nghĩa, rồi hai chấm mở danh sách ba loại cây.
 #FSS E
-P The oldest of the three brothers ______ in the same small house where all of them were born. His brothers visit him there every Sunday. He has never wanted to live anywhere else.
+P The oldest of the three brothers ______ in the same small house where all of them were born. His brothers visit him there every Sunday. He has never wanted to live anywhere else. The roof leaks in two places, and he knows exactly where to put the buckets.
 + lives
 - live || Chủ ngữ là the oldest (số ít).
 - living || Không phải động từ chia.
 - have lived || Số nhiều.
 E "The oldest (brother) lives": bỏ "of the three brothers".
 #FSS E
-P While she was cleaning the attic, my aunt discovered a box of letters that her grandfather ______ during the war, sixty years before. She read them aloud to the whole family that evening.
+P While she was cleaning the attic, my aunt discovered a box of letters that her grandfather ______ during the war, sixty years before. She read them aloud to the whole family that evening. Some of them were very funny, and one was written entirely in verse.
 + had written
 - writes || Hiện tại: sai thời gian.
 - will write || Tương lai: sai thời gian.
@@ -169,14 +169,14 @@ P Violins need bows, trumpets need mouthpieces, and drums need sticks. Almost ev
 - the harp's strings are played with no bow, mouthpiece, or stick. || So nhạc cụ với dây đàn, không phải với cây đàn.
 E "Unlike the other instruments" phải so với một nhạc cụ: the harp.
 #TRA E
-P Bats sleep hanging upside down. This position may look uncomfortable. ______ it lets them drop into the air and begin to fly at once. Their wings are not strong enough to lift them easily from the ground.
+P Bats sleep hanging upside down. This position may look uncomfortable. ______ it lets them drop into the air and begin to fly at once. Their wings are not strong enough to lift them easily from the ground. A bat that falls to the floor of a cave often has to climb up the wall before it can take off.
 + However,
 - For this reason, || Trông khó chịu không phải lý do để bay nhanh.
 - Similarly, || Không so sánh hai điều giống nhau.
 - For example, || Không phải ví dụ của sự khó chịu.
 E Trông khó chịu, nhưng có lợi: However.
 #TRA E
-P To make paper by hand, workers first soak bark until it is soft. ______ they beat it into a pulp, spread the pulp on a screen, and leave it to dry.
+P To make paper by hand, workers first soak bark until it is soft. ______ they beat it into a pulp, spread the pulp on a screen, and leave it to dry. Each sheet comes out a little different, and a careful buyer can sometimes tell whose hands made it.
 + Then
 - Instead, || Không thay thế bước trước.
 - Still, || Không đối lập.

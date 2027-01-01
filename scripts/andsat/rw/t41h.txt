@@ -1,0 +1,227 @@
+#WIC H
+P For thirty years, the two neighbors had quarreled over a strip of ground between their houses. Each had paid lawyers more than the land could ever be worth. When one of them died, the other attended the funeral, and friends supposed that he would be relieved. He seemed instead to have lost his bearings. He let the disputed strip grow wild, and he stopped reading the law reports. Hatred, it appeared, had been giving his days a ______ that nothing now replaced.
++ structure
+- gentleness || Ngược: những ngày ấy đầy kiện tụng và thù ghét.
+- secrecy || Ai cũng biết cuộc tranh chấp.
+- cheapness || Ông trả luật sư rất nhiều tiền.
+E Hết kẻ thù thì ông mất phương hướng, bỏ cả thói quen: sự thù ghét từng cho ngày tháng của ông một KHUÔN KHỔ.
+#WIC X
+P "Everybody knows" is a phrase to be watched. Nobody writes that everybody knows that water is wet. The words are brought out when the thing that follows is in doubt, and when the writer would rather not be asked how he came by it. A reader who meets them is being told two things at once: that there is no need to supply evidence, and that it would be rather stupid to inquire. The phrase, in short, does the work of an argument by making argument seem ______.
++ superfluous
+- persuasive || Cụm từ ấy làm người ta thôi đòi lý lẽ, không làm lý lẽ thêm thuyết phục.
+- inventive || Không bàn lý lẽ có sáng tạo hay không.
+- plentiful || Ngược: chẳng có lý lẽ nào được đưa ra.
+E "no need to supply evidence... stupid to inquire": lý lẽ bị làm cho trông như THỪA.
+K "does the work of an argument by making argument seem ___": tìm từ tóm được "there is no need".
+#WIC H
+P Ravens in one experiment were shown how to open a box with a tool and were then offered a choice. They could take a small treat now, or they could take the tool, which was useless until the box came back fifteen minutes later. Most of them took the tool. It may be rash to say that a raven imagines the future as we do. It would be at least as rash, after this, to go on describing the bird's life as a series of ______ wants.
++ immediate
+- expensive || Không bàn chuyện đắt rẻ.
+- imaginary || Đoạn không nói quạ muốn điều không có thật.
+- unselfish || Không nói quạ có ích kỷ hay không.
+E Chúng bỏ miếng ăn TRƯỚC MẮT để lấy dụng cụ dùng sau: không thể nói chúng chỉ có những ham muốn TỨC THỜI.
+#WIC X
+P The novel was rejected by eleven publishers. This is now told on the back of every copy, and the eleven have become figures of fun. Yet three of their letters have survived, and they are not foolish. One calls the first hundred pages superb and the last hundred a collapse. Another offers to read the book again if the ending is changed. The author raged, and then, over two years, she wrote a new ending, which is the one that we admire. The rejections, far from being a mere obstacle to the book, were in some degree its ______.
++ making
+- reward || Thư từ chối không phải phần thưởng.
+- equal || Không so sánh giá trị của thư với sách.
+- disguise || Thư không che giấu cuốn sách.
+E Nhờ góp ý trong thư từ chối mà bà viết lại cái kết được khen: chúng góp phần LÀM NÊN cuốn sách.
+K "far from being a mere obstacle": cần nghĩa ngược với "vật cản". "To be the making of something" = làm cho nó thành công.
+#WIC H
+P Early radio announcers spoke to the nation as they would have spoken to a large hall, loudly and with long pauses. It took some years before anybody understood the situation. There was no hall. There was a woman ironing, a man shaving, two old people by a fire. Those who first lowered their voices and talked as one talks across a table were thought by their employers to lack dignity. They had grasped that a medium that reached millions was, for each of those who listened, ______.
++ intimate
+- impersonal || Ngược: họ nói như trò chuyện qua bàn.
+- unreliable || Không bàn đài có đáng tin hay không.
+- expensive || Không nói tới giá.
+E Nghe đài là một người ở nhà mình: dù phát cho hàng triệu, với từng người nó GẦN GŨI, riêng tư.
+#TSP H
+P The following text is from John Keats's 1816 poem "On First Looking into Chapman's Homer." The speaker has just read a translation of an ancient Greek poet. Then felt I like some watcher of the skies / When a new planet swims into his ken; / Or like stout Cortez when with eagle eyes / He star'd at the Pacific—and all his men / Look'd at each other with a wild surmise— / Silent, upon a peak in Darien.
+Q Which choice best states the main purpose of the text?
++ To convey the speaker's sense of wonder by comparing his reading to moments of discovery
+- To convey the speaker's disappointment by comparing his reading to journeys that led to nothing || Cả hai hình ảnh đều là tìm THẤY: hành tinh mới, đại dương.
+- To praise the courage of explorers and astronomers by comparing them to the heroes of a poem || Chiều so sánh ngược: người ĐỌC được so với nhà thám hiểm.
+- To explain that the speaker learned about planets and oceans from the book that he had read || Hành tinh và Thái Bình Dương là hình ảnh so sánh, không phải nội dung sách.
+E "Then felt I like...": người thấy hành tinh mới, người thấy đại dương: cảm giác KINH NGẠC của khám phá.
+#TSP X
+P It has been calculated that a person who owns a car spends, on average, four hours a day either driving it or earning the money that it costs. In return, he covers about ten thousand kilometers a year. Divide the distance by the hours, and the car turns out to move at about seven kilometers an hour. **This is the speed of a brisk walk.** The sum is unfair, of course. Nobody walks with a piano, or to the hospital at midnight. But a sum may be unfair and still be worth doing once.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It sharpens the surprising result of a calculation whose limits the text then admits.
+- It corrects an error in a calculation that the text has presented as if it were reliable. || Câu in đậm không sửa phép tính; nó diễn đạt kết quả cho dễ hình dung.
+- It offers evidence that walking is a better way to travel than driving is in most situations. || Các câu sau thừa nhận có lúc không thể đi bộ.
+- It introduces an objection to a calculation that the rest of the text goes on to answer. || Lời phản bác đến SAU ("The sum is unfair, of course").
+E 7 km/h → "a brisk walk": làm kết quả gây SỐC hơn; rồi "The sum is unfair, of course" thừa nhận giới hạn.
+K Kiểm tra từng phần của đáp án theo trình tự: kết quả bất ngờ (trước và trong câu), giới hạn được thừa nhận (sau câu).
+#CTC X
+P1 The sleeper in the laboratory is wakened at the moment when his eyes begin to move, and he is asked what he was dreaming. Reports gathered in this way are far duller than those that people tell at breakfast: a shop, a staircase, a lost key. Breakfast dreams, I conclude, are largely invented.
+P2 Of the six or seven dreams that we have in a night, most are never thought of again. Those that reach the breakfast table have been through a contest. We forget the shop and the staircase, and we remember the one in which our teeth were made of glass. No invention is needed. It is enough that the strange survives and the dull does not.
+Q Based on the texts, how would the author of Text 2 most likely regard the conclusion in Text 1?
++ As unnecessary, because forgetting alone could account for the difference between the two sets of reports
+- As correct, because people who tell their dreams at breakfast wish to be thought interesting || Text 2 nói thẳng "No invention is needed".
+- As unproven, because people who are wakened in a laboratory seldom remember what they were dreaming || Người được đánh thức kể được ngay; không ai nói họ quên.
+- As surprising, because people have only six or seven dreams in the course of a night || Con số chỉ cho biết có nhiều giấc mơ để quên.
+E Mơ chán bị quên, mơ lạ được nhớ: chỉ cần sự QUÊN chọn lọc là đủ giải thích, không cần bịa.
+K Cùng một dữ kiện, hai cách giải thích: bịa (Text 1) và lọc (Text 2). Đáp án phải nêu đúng cơ chế "lọc".
+#CID X
+P The following text is from Emily Dickinson's poem "After great pain, a formal feeling comes," written around 1862. After great pain, a formal feeling comes – / The Nerves sit ceremonious, like Tombs – / The stiff Heart questions 'was it He, that bore,' / And 'Yesterday, or Centuries before'?
+Q Based on the text, what does the speaker suggest about people who have suffered greatly?
++ They become numb and lose their sense of time.
+- They become gentle and forgive those who hurt them. || "formal", "stiff": cứng đờ, không phải dịu dàng.
+- They recover slowly as they remember better days. || Không có ký ức đẹp nào; tim còn không rõ chuyện xảy ra khi nào.
+- They take comfort in ceremonies for the dead. || "ceremonious, like Tombs" là hình ảnh của sự tê cứng, không phải tang lễ thật.
+E "formal", "stiff", "like Tombs" = TÊ CỨNG; "Yesterday, or Centuries before?" = mất cảm giác về THỜI GIAN.
+K Mỗi dòng cho một triệu chứng. Đáp án phải gom được cả dòng 1–2 và dòng 4.
+#CID H
+P Archaeologists used to picture the moving of the great stone statues of Easter Island as an act of madness. The islanders, it was said, had cut down their last trees to make rollers, and so had ruined themselves for the sake of their idols. Then a team took a copy of a statue, tied ropes to its head, and had three groups of people pull in turn. The statue rocked from side to side and walked forward down the road. Eighteen people moved it, and not one tree was needed. The island did lose its forest. But the statues may have been accused of the crime only because nobody had tried the experiment.
+Q Which choice best states the main idea of the text?
++ A demonstration that the statues could be moved without wood weakens the claim that they were the cause of the loss of the forest.
+- A demonstration that the statues could be moved without wood proves that the island never had a forest. || "The island did lose its forest."
+- The islanders moved their statues with ropes because they had already cut down all of their trees. || Không nói họ dùng dây vì hết cây; đoạn bác mối liên hệ ấy.
+- The islanders ruined themselves by using too many people to move statues that had little value. || Chỉ cần mười tám người.
+E Thí nghiệm "walked forward... not one tree was needed" → lời buộc tội các bức tượng làm mất rừng YẾU đi.
+#COT X
+P Towns that have more storks have more babies. Nobody believes that the birds bring the children, and statistician Oriol Casals claims that the explanation is simply size: a large town has more roofs, on which storks build their nests, and it also has more families.
+Q Which finding, if true, would most directly support Casals's claim?
++ Among towns with about the same number of inhabitants, those with many storks had no more babies than those with few.
+- Among towns with about the same number of inhabitants, those with many storks had more babies than those with few. || Cỡ thị trấn đã bằng nhau mà chênh lệch vẫn còn: cỡ KHÔNG phải lời giải thích.
+- Among towns with about the same number of storks, those with many inhabitants had more babies than those with few. || Ai cũng biết đông dân thì nhiều trẻ; chưa cho thấy mối liên hệ với cò do cỡ thị trấn mà ra.
+- Among towns with many roofs, those with tall buildings had fewer storks than those with low ones. || Nói cò thích loại nhà nào, không nói tới trẻ em.
+E Nếu cỡ thị trấn giải thích tất cả, thì khi giữ cỡ BẰNG NHAU, mối liên hệ cò – trẻ em phải BIẾN MẤT.
+K Muốn thử một "yếu tố thứ ba": giữ nó cố định rồi xem mối liên hệ ban đầu còn hay mất.
+#COT H
+P "Mutability" is an 1816 poem by Percy Bysshe Shelley. A student claims that the speaker arrives at a paradox: the one thing that can be counted on to last is change itself.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Man's yesterday may ne'er be like his morrow; / Nought may endure but Mutability."
+- "We are as clouds that veil the midnight moon; / How restlessly they speed, and gleam, and quiver" || Nói con người thay đổi như mây, chưa nói điều gì BỀN.
+- "We rest.—A dream has power to poison sleep; / We rise.—One wandering thought pollutes the day" || Nói niềm vui dễ bị phá, không có nghịch lý.
+- "We feel, conceive or reason, laugh or weep; / Embrace fond woe, or cast our cares away" || Liệt kê các trạng thái, không nói cái gì còn lại.
+E "Nought may endure but Mutability": không gì BỀN ngoài SỰ THAY ĐỔI, đúng nghịch lý trong nhận định.
+#COQ X
+T Average Number of Words Remembered, Out of 30
+R Place of study|Tested in the same room|Tested in a different room
+R One room, two sessions|15.9|11.2
+R Two rooms, one session in each|24.4|23.8
+P Students are often told to choose one quiet place and always to study there. Psychologist Amara Nwosu asked students to learn a list of words in two sessions, held either in one room or in two different rooms, and then tested them either in a room that they had used or in a new one. She concludes that studying in more than one place frees a memory from the place where it was formed. Her data support this conclusion: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ moving to a new room for the test cost students who had studied in one room 4.7 words, but it cost those who had studied in two rooms only 0.6.
+- students who were tested in the same room in which they had studied remembered more words than students who were tested in a different one. || Đúng với cả hai hàng, nhưng đó là bằng chứng trí nhớ GẮN với nơi học.
+- students who had studied in two rooms and were tested in a room that they had used remembered 24.4 of the 30 words, more than any other group. || Chỉ một con số; không cho thấy việc đổi phòng ảnh hưởng ra sao.
+- moving to a new room for the test cost students who had studied in two rooms 4.7 words, but it cost those who had studied in one room only 0.6. || Đảo hai nhóm.
+E 15,9 − 11,2 = 4,7 (một phòng); 24,4 − 23,8 = 0,6 (hai phòng): học ở hai nơi thì đổi phòng hầu như KHÔNG ảnh hưởng.
+K "frees a memory from the place" = đổi nơi mà không mất. Vậy phải so HIỆU của hai cột ở từng hàng.
+#INF H
+P Most of the medieval wooden statues that stand in our museums are bare wood, brown and smooth, and visitors admire the honesty of the material. Under a microscope, however, flecks of blue, red, and gold can be found in the folds of nearly every robe. Account books show what happened. In the nineteenth century, dealers discovered that collectors would pay double for plain wood, and they boiled the statues in lye. What visitors now admire as the taste of the Middle Ages is in fact ______
+Q Which choice most logically completes the text?
++ the taste of the century that stripped them.
+- the work of artists who could not afford paint. || Tượng vốn CÓ sơn xanh, đỏ, vàng.
+- the result of several hundred years of wear. || Sổ sách cho thấy chúng bị nấu cho bong sơn, không phải tự mòn.
+- the honesty of the carvers who made them. || Người tạc đã cho sơn tượng; gỗ trần không phải ý họ.
+E Người trung cổ sơn màu; nhà buôn thế kỷ XIX tẩy đi vì khách THỜI ẤY thích gỗ trần.
+#INF X
+P A town put up signs on a dangerous road: "84 people were hurt here last year." Drivers slowed down, and in the following year only 51 were hurt. The signs were declared a triumph, and other towns ordered them. A skeptical engineer then asked how the road had been chosen. It had been chosen, of course, because it had just had its worst year in memory. In a usual year, about 50 people were hurt there. The drop from 84 to 51, she pointed out, was just what one would have expected if ______
+Q Which choice most logically completes the text?
++ nothing had been done at all.
+- the signs had been put up a year earlier. || Không có dữ liệu nào về việc đặt biển sớm hơn.
+- drivers had paid no attention to other roads. || Không liên quan tới con số của con đường này.
+- the number on the signs had been lower. || Không bàn việc con số trên biển ảnh hưởng ra sao.
+E Năm thường vốn khoảng 50: sau một năm tệ bất thường, con số tự về mức cũ dù KHÔNG LÀM GÌ.
+K Khi người ta chọn đối tượng đúng lúc nó ở mức cực đoan, lần đo sau thường gần trung bình hơn, có can thiệp hay không.
+#BOU H
+P The composer left no instructions about how fast the piece should be ______ the only clue, a word scratched out so heavily that the pen tore the paper, suggests that she changed her mind.
++ played, and
+- played and || Hai mệnh đề độc lập nối bằng "and" cần dấu phẩy phía trước.
+- played, || Dấu phẩy một mình không nối được hai câu độc lập.
+- played and, || Dấu phẩy phải đứng trước "and", không phải sau.
+E "The composer left no instructions..." + "the only clue... suggests...": hai câu độc lập → ", and".
+#BOU X
+P The old philosopher had read everything, and he could recite whole pages from memory. The thing that struck every visitor to the philosopher's ______ that there was not a single book in it.
++ house was
+- house, was || Dấu phẩy cắt chủ ngữ "The thing that struck every visitor..." khỏi động từ "was".
+- house was, || Dấu phẩy cắt động từ khỏi mệnh đề "that there was not...".
+- house was: || Dấu hai chấm không đứng giữa "was" và phần bổ nghĩa của nó.
+E Chủ ngữ dài + "was" + mệnh đề "that...": một câu liền, không dấu nào.
+K Mệnh đề "that struck every visitor" xác định "the thing", không phải phần chen: không có dấu phẩy.
+#BOU H
+P Three things were found in the sunken boat, and together they told its story: a bag of Roman coins, none later than the year 68; a cook's knife, still ______ a child's shoe.
++ sharp; and
+- sharp, and || Các mục đã có dấu phẩy bên trong và đã ngăn nhau bằng dấu chấm phẩy.
+- sharp and || Thiếu dấu ngăn giữa hai mục.
+- sharp: and || Dấu hai chấm không ngăn các mục của danh sách.
+E "a bag..., none later than...; a cook's knife, still sharp; and a child's shoe": giữ dấu chấm phẩy.
+#BOU X
+P Whether the king ever read the letter that his brother had sent from prison is not ______ that he kept it, unopened or not, in the drawer beside his bed until he died is certain.
++ known;
+- known, || Dấu phẩy không nối được hai câu độc lập.
+- known || Hai câu dính liền.
+- known, and, || Dấu phẩy sau "and" cắt liên từ khỏi chủ ngữ "that he kept it...".
+E Hai câu độc lập: "Whether... is not known" và "that he kept it... is certain" (mệnh đề "that" làm chủ ngữ) → dấu chấm phẩy.
+K Tìm động từ chính của vế sau: "is certain". Nó cho biết cả cụm "that he kept it... died" là chủ ngữ.
+#FSS H
+P What the two reports have in common, apart from the many spelling mistakes that both of them contain, ______ a complete silence about the money.
++ is
+- are || Chủ ngữ là cả mệnh đề "What the two reports have in common" (số ít).
+- have been || Số nhiều, sai với mệnh đề "What...".
+- were || Số nhiều, sai với mệnh đề "What...".
+E Mệnh đề "What..." làm chủ ngữ, bổ ngữ là "a complete silence" → động từ số ít "is".
+#FSS X
+P Every family in the town had a story about the house on the hill, and every story ended with a scream. Having been told all her life that the house was haunted, ______
++ the girl was almost sorry to find, on the night when she finally slept there, that nothing happened.
+- nothing that happened on the night when she finally slept there came as a surprise to the girl. || "nothing" không phải người "been told all her life".
+- the night when the girl finally slept there was almost a disappointment, since nothing happened. || "the night" không phải người được kể.
+- it was almost a disappointment to the girl, on the night when she finally slept there, that nothing happened. || "it" không phải người được kể.
+E Người "told all her life" phải là chủ ngữ ngay sau dấu phẩy: "the girl".
+K Mọi đáp án đều nhắc tới cô bé; chỉ một đáp án đặt cô bé ở vị trí CHỦ NGỮ.
+#FSS H
+P The expedition carried enough food for forty days, which was more than anybody thought would be needed, but by the time the ice released the ship, the men ______ on seal meat for over a year.
++ had been living
+- have been living || Mốc "by the time the ice released" ở quá khứ: cần quá khứ hoàn thành.
+- are living || Hiện tại không hợp với chuyện đã qua.
+- will have been living || Tương lai hoàn thành không hợp với "released".
+E "by the time" + quá khứ đơn, "for over a year" → quá khứ hoàn thành tiếp diễn: "had been living".
+#TRA H
+P Visitors to the glass factory are always taken first to the furnace, where the heat is fierce and the workers swing burning balls of glass over their heads. It makes a fine show. ______ the real skill is exercised in a cold, silent room at the back, where a woman with a small wheel cuts lines that are finer than a hair. Nobody is taken there.
++ By all accounts, though,
+- For this reason, then, || Lò nung ngoạn mục không phải lý do để tay nghề nằm ở phòng sau.
+- In the same way, also, || Hai nơi trái nhau: ồn nóng và lạnh lặng.
+- As a result, perhaps, || Không có quan hệ nhân quả.
+E Lò nung là màn trình diễn, NHƯNG tay nghề thật ở phòng sau: "though" báo đối lập.
+#TRA X
+P Every few years, somebody proposes to simplify English spelling. The proposals are sensible. Children would learn to read sooner, and foreigners would stop weeping over "though," "through," and "tough." They founder on a single fact. The people with the power to change the system are precisely those who have already mastered it, at some cost, in childhood. ______ they are being asked to throw away a skill in order to spare others the trouble of acquiring it.
++ From their point of view,
+- From that time on, || Không có mốc thời gian nào.
+- In the children's interest, || Lý lẽ vì trẻ em là của người ĐỀ XUẤT; câu này nói cảm giác của người đã thạo.
+- To their great advantage, || Ngược: họ thấy mình mất công đã học.
+E "The people with the power..." đã khổ công học → ĐỨNG TỪ PHÍA HỌ, cải cách là vứt bỏ kỹ năng của mình.
+K Câu cuối đổi góc nhìn. Hỏi: ai là "they"? Cụm chuyển tiếp phải đặt người đọc vào vị trí của "they".
+#TRA H
+P In 1911, thieves in the town of Ellery stole a painting, and the newspapers printed its picture on their front pages for a month. Until then, few people outside the town had heard of it. ______ crowds lined up to see the empty space on the wall, and, when the painting was found, it had become the most famous in the country.
++ During its absence,
+- Before its theft, || Trước khi mất, ít người biết tới nó.
+- Despite its fame, || Lúc ấy nó CHƯA nổi tiếng; danh tiếng đến sau.
+- Because of its beauty, || Đám đông đến xem khoảng tường TRỐNG, không phải vẻ đẹp của tranh.
+E "the empty space on the wall": người ta tới xem TRONG LÚC bức tranh vắng mặt.
+#SYN X
+N A town's old bridge was closed in 1990 after engineers found cracks in it.
+N Repairing it would have cost 2 million dollars.
+N The town built a new bridge beside it for 9 million dollars.
+N In 2015, a study found that the cracks had been present since 1930 and had not grown.
+N The old bridge is now open to people on foot.
+Q The student wants to suggest that the decision to close the old bridge to cars may have been based on a misunderstanding. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The old bridge was closed because of its cracks, but a later study found that they had been there since 1930 and had not grown.
+- The old bridge could have been repaired for 2 million dollars, but the town spent 9 million on a new one beside it. || Cho thấy tốn kém, không cho thấy HIỂU LẦM về vết nứt.
+- The old bridge was closed in 1990 after engineers found cracks in it, and it is now open only to people on foot. || Kể lại sự việc, không gợi ý quyết định sai.
+- The old bridge had cracks as early as 1930, sixty years before engineers found them and the town closed it. || Nghe như kỹ sư phát hiện quá trễ; thiếu chi tiết quyết định: vết nứt KHÔNG lan.
+E Hiểu lầm = tưởng vết nứt nguy hiểm. Bằng chứng: có từ 1930 VÀ không lớn thêm.
+K Đáp án 4 dùng cùng con số 1930 nhưng kéo ý sang hướng khác. Chi tiết "had not grown" mới làm nên lập luận.
+#SYN H
+N A labyrinth, in one modern use of the word, has a single path that leads to the center.
+N A maze has many paths, and some of them lead nowhere.
+N A labyrinth is set in the floor of Chartres Cathedral, in France.
+N The maze at Hampton Court, in England, was planted in the 1690s.
+N People walk labyrinths in order to grow calm, and they enter mazes for the pleasure of being lost.
+Q The student wants to contrast labyrinths and mazes in terms of their design. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A labyrinth has a single path that leads to the center, whereas a maze has many paths, some of which lead nowhere.
+- People walk labyrinths in order to grow calm, whereas they enter mazes for the pleasure of being lost. || Tương phản về MỤC ĐÍCH của người đi, không về thiết kế.
+- There is a labyrinth in the floor of Chartres Cathedral, whereas the maze at Hampton Court was planted outdoors in the 1690s. || Nói về hai ví dụ, ở đâu và khi nào.
+- A labyrinth has a design that leads everyone who walks it to the center along a single path. || Đúng tiêu chí nhưng chỉ nói về một bên.
+E "in terms of their design": một đường ↔ nhiều đường, có đường cụt.

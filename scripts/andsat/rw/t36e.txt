@@ -1,0 +1,217 @@
+#WIC M
+P The neurons of a squid include one so thick that it can be seen without a microscope. In the 1930s, this made the squid precious to scientists, who wanted to put a wire inside a nerve cell and could not do it with the thin ones of a mouse or a person. Most of what we know about how nerves carry signals was learned from this one animal. Its value lay in nothing more mysterious than the ______ of a single cell.
++ size
+- age || Không nhắc tuổi của tế bào.
+- color || Không nói gì về màu sắc.
+- speed || Điều giúp nhà khoa học luồn dây vào là độ DÀY, không phải tốc độ.
+E "so thick that it can be seen without a microscope": quý ở KÍCH THƯỚC.
+#WIC H
+P Visitors admire the gardens at the palace for their bushes, which have been cut into the shapes of bears, peacocks, and chess pieces. The head gardener is polite about this. In private, she says that anyone with scissors and twenty years can make a bear. What she is proud of is a corner that nobody photographs, where forty kinds of moss grow on a wet wall without having been planted. Her part, she says, was to notice them and to ______ from cleaning the wall.
++ refrain
+- benefit || "benefit from cleaning" trái ý: nếu lau tường thì rêu mất.
+- recover || "recover from cleaning" không hợp: bà không lau.
+- return || Không có chuyện đi rồi trở lại.
+E Rêu còn vì bà KHÔNG lau tường: "refrain from" = kiềm lại, không làm.
+#WIC M
+P Banks once had to send a clerk to look at a customer's signature before a large check could be paid. Once card readers were connected to the telephone, a shop could find out in a few seconds whether a customer had the money. The change did not make people any more honest. It simply made it harder for a dishonest person to go ______.
++ undetected
+- unpaid || Người gian là người không trả; vấn đề là họ có bị phát hiện hay không.
+- shopping || Họ vẫn đi mua sắm được.
+- bankrupt || Không nói tới phá sản.
+E Kiểm tra trong vài giây → kẻ gian khó mà KHÔNG BỊ PHÁT HIỆN.
+#WIC H
+P The town council has put up a statue of its founder, a man about whom almost nothing is known except that he once sued his neighbor over a pig. The sculptor was told to make him look wise. She has given him a high forehead, a book, and a distant gaze. She has also placed, half hidden by the folds of his coat, a very small pig. The council has not yet noticed it, and the sculptor, when she is asked about her work, is careful to be ______.
++ vague
+- absent || Bà có mặt và được hỏi.
+- boastful || Khoe ra thì lộ con heo.
+- generous || Không liên quan tới sự rộng rãi.
+E Bà không muốn hội đồng phát hiện trò đùa nên trả lời MƠ HỒ.
+#WIC H
+P It is sometimes said that the first railways ran on time because their managers were strict. The truth is duller. Until the 1840s, every town set its clocks by its own noon, and a train that left one town on time might reach the next, by the clock there, before it had started. No amount of strictness could have helped. What the railways needed was not better discipline but ______ hours, and they got them only by persuading whole countries to agree on the time.
++ uniform
+- shorter || Độ dài của giờ không đổi.
+- convenient || Vấn đề là giờ mỗi nơi một khác, không phải bất tiện cho khách.
+- flexible || Ngược: giờ đang quá khác nhau giữa các thị trấn.
+E Mỗi thị trấn một giờ riêng → cần giờ THỐNG NHẤT ("whole countries to agree on the time").
+#TSP H
+P The following text is from William Wordsworth's 1798 poem "The Tables Turned." Books! 'tis a dull and endless strife: / Come, hear the woodland linnet, / How sweet his music! on my life, / There's more of wisdom in it. // And hark! how blithe the throstle sings! / He, too, is no mean preacher: / Come forth into the light of things, / Let Nature be your teacher.
+Q Which choice best states the main purpose of the text?
++ To urge a reader to learn from the natural world instead of from books
+- To urge a reader to study books about birds before going into the woods || Bài bảo BỎ sách mà ra ngoài, không phải đọc sách về chim.
+- To compare the songs of two birds in order to decide which is sweeter || Hai con chim cùng minh họa một ý, không bị đem ra thi.
+- To complain that preachers no longer speak about the beauty of nature || "no mean preacher" là khen con chim giảng hay.
+E "Books! 'tis a dull and endless strife" / "Let Nature be your teacher": bỏ sách, học từ THIÊN NHIÊN.
+#TSP M
+P People value things that they have made themselves. In one experiment, students folded paper birds and were then asked how much they would pay to keep them. They offered almost as much as they thought an expert's birds were worth. **Other students, who had not folded anything, said that they would pay almost nothing for the same birds.** The makers were not proud because their work was good. They thought that it was good because it was theirs.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It provides a comparison that shows that the makers' opinion of their birds did not depend on quality.
+- It provides a comparison that shows that the birds made by the students were as good as an expert's. || Người ngoài thấy chim gần như vô giá trị: chúng KHÔNG đẹp như của chuyên gia.
+- It suggests that the makers of the birds had been asked the wrong question by the researchers. || Không có lời phê bình câu hỏi.
+- It suggests that the students who had not folded anything would have liked to learn how. || Không nói tới mong muốn này.
+E Cùng những con chim ấy, người ngoài trả gần như không đồng nào → giá trị nằm ở việc TỰ LÀM, không ở chất lượng.
+#CTC H
+P1 Students in small classes learn more than students in large ones. In one experiment, children were assigned by lot to classes of fifteen or of twenty-two, and those in the small classes did better for years afterward. Every school should therefore reduce the size of its classes.
+P2 When one large state decided to cut the size of all its classes at once, it needed thousands of new teachers by September. It hired whoever could be found. Many had no training, and the schools in the poorest districts, from which experienced teachers left for the new jobs elsewhere, got most of them. Scores hardly changed.
+Q Based on the texts, how would the author of Text 2 most likely respond to the last sentence of Text 1?
++ By warning that the benefit may be lost if good teachers cannot be found for the additional classes
+- By warning that the experiment was unfair because the children were assigned to classes by lot || Bốc thăm là cách công bằng, và Text 2 không phê bình thí nghiệm.
+- By arguing that children in classes of fifteen do not learn more than children in classes of twenty-two || Text 2 không bác kết quả thí nghiệm; nó nói về lúc áp dụng đại trà.
+- By arguing that experienced teachers prefer large classes in poor districts to small classes elsewhere || Ngược: họ RỜI quận nghèo để nhận việc mới nơi khác.
+E Lớp nhỏ tốt, nhưng mở hàng loạt lớp cần hàng nghìn giáo viên; thiếu người giỏi thì mất lợi ích.
+K "Đúng trong thí nghiệm" khác "đúng khi làm khắp nơi". Text 2 tấn công chữ "Every school", không tấn công thí nghiệm.
+#CID M
+P The following text is Lord Byron's poem "So We'll Go No More a Roving," written in 1817. So, we'll go no more a roving / So late into the night, / Though the heart be still as loving, / And the moon be still as bright. // For the sword outwears its sheath, / And the soul wears out the breast, / And the heart must pause to breathe, / And love itself have rest. // Though the night was made for loving, / And the day returns too soon, / Yet we'll go no more a roving / By the light of the moon.
+Q According to the text, why will the speaker stop going out late at night?
++ He needs to rest, although his feelings have not changed.
+- He no longer feels love as strongly as he once did. || Ngược: "the heart be still as loving".
+- He has found that the nights are not as bright as before. || Ngược: "the moon be still as bright".
+- He would rather spend the day with the person he loves. || "the day returns too soon": ông không mong ngày tới.
+E "the heart must pause to breathe, / And love itself have rest": cần NGHỈ, dù lòng vẫn yêu như cũ.
+#CID H
+P The Sahara was not always a desert. Rock paintings there show cattle, swimmers, and hippopotamuses, and the beds of vanished lakes can be seen from the air. Eight thousand years ago, a slight difference in the tilt of the earth brought summer rains far to the north. As the tilt changed, the rains slowly went back. The drying of the land, however, was not slow everywhere. Plants hold water and return it to the air, where it falls again as rain. In some places, once there were too few plants to do this, grassland turned to sand within a few generations.
+Q According to the text, why did some parts of the Sahara dry out quickly?
++ The loss of plants further reduced the rain on which the remaining plants depended.
+- The tilt of the earth changed more suddenly over those parts than over others. || Độ nghiêng là của cả Trái Đất, thay đổi từ từ.
+- The people who lived there used the water of the lakes for their cattle. || Có nhắc gia súc nhưng không nói người làm cạn hồ.
+- The summer rains moved farther to the north than they had been before. || Mưa lùi về phía NAM trở lại.
+E Ít cây → ít hơi nước trả lại không khí → ít mưa → càng ít cây: vòng xoáy làm khô nhanh.
+#COT H
+P Visitors to a website are more likely to buy a product if the page shows a clock counting down to the end of a sale. Marketing researcher Oskar Lindgren claims that the clock does not make people want the product more. It only keeps them from leaving to compare prices elsewhere.
+Q Which finding, if true, would most directly support Lindgren's claim?
++ When the page itself listed the prices charged by other stores, the clock no longer had any effect on how many people bought the product.
+- When the clock showed that an hour was left, people bought the product more often than they did when it showed that a day was left. || Đồng hồ gấp thì mua nhiều: cả hai cách giải thích đều hợp.
+- When people who had seen the clock were asked about the product, they described it as more attractive than people who had not seen it did. || Trái với claim: đồng hồ làm họ THÍCH sản phẩm hơn.
+- When the sale was over and the clock was gone, the number of people who visited the page fell to what it had been before. || Nói lượt xem, không nói vì sao người ta mua.
+E Nếu đồng hồ chỉ ngăn đi so giá, thì khi giá nơi khác đã có SẴN trên trang, nó hết tác dụng.
+#COT M
+P "When I Was One-and-Twenty" is an 1896 poem by A. E. Housman. In the poem, a young man ignores advice about love and later admits that the advice was right.
+Q Which quotation from the poem most effectively shows the young man admitting that the advice was right?
++ "And I am two-and-twenty, / And oh, 'tis true, 'tis true."
+- "But I was one-and-twenty, / No use to talk to me." || Đây là lúc anh còn BỎ NGOÀI TAI.
+- "Give crowns and pounds and guineas / But not your heart away" || Đây là chính lời khuyên, do người khác nói.
+- "I heard a wise man say" || Chỉ cho biết anh nghe lời khuyên từ ai.
+E "'tis true, 'tis true": một năm sau anh THỪA NHẬN là đúng.
+#COQ H
+T Time Spent Waiting at the Airport and Complaints
+R Year|Walk from gate to bags|Wait for bags|Complaints per 1,000 passengers
+R 2015|1 minute|7 minutes|31
+R 2016|1 minute|5 minutes|29
+R 2017|6 minutes|2 minutes|8
+P An airport received many complaints about how long passengers had to wait for their bags. It hired more workers, and in 2016 the bags arrived sooner, but the complaints hardly changed. The following year, it tried something else. It moved the arrival gates to the far end of the building. The manager explained that what annoys people is not the time that passes before they have their bags but the time that they spend standing still. Her explanation is supported by a comparison of 2015 with 2017: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ although it took passengers 8 minutes in both years to reach and collect their bags, complaints fell from 31 to 8 when most of that time was spent walking.
+- although passengers waited 2 minutes less for their bags in 2016 than they had in 2015, complaints fell only from 31 to 29 per 1,000 passengers. || So 2015 với 2016, không phải cặp năm được hỏi.
+- the wait for bags fell from 7 minutes to 2 minutes, and complaints fell from 31 to 8 per 1,000 passengers, the lowest of the three years. || Bỏ qua việc TỔNG thời gian không đổi, nên người đọc tưởng là nhờ nhanh hơn.
+- the walk from the gate to the bags took 6 minutes instead of 1, and passengers still had to wait another 2 minutes before they had their bags. || Không có số lời than phiền.
+E 2015: 1 + 7 = 8 phút; 2017: 6 + 2 = 8 phút. Tổng như nhau mà than phiền giảm mạnh: khó chịu là vì ĐỨNG CHỜ, không vì thời gian.
+K "not the time that passes... but the time standing still": phải cho thấy tổng thời gian KHÔNG đổi. Tự cộng hai cột.
+#INF H
+P In the eighteenth century, a ship's surgeon recorded that sailors with scurvy wept at the smell of flowers from the shore and dreamed every night of fruit. The disease is now known to be caused by a lack of vitamin C, which the body also uses to make the substances that carry signals in the brain. Officers of the time thought that the weeping showed weakness of character and that idle, melancholy men were the first to fall ill. They had observed correctly that low spirits and scurvy went together. What they had taken for a cause of the disease, however, was more probably ______
+Q Which choice most logically completes the text?
++ one of its effects.
+- a cure for it. || Không có chi tiết nào cho thấy nỗi buồn chữa bệnh.
+- a different disease. || Nỗi buồn và bệnh cùng bắt nguồn từ thiếu vitamin C.
+- an invention of the surgeon's. || "They had observed correctly": hiện tượng có thật.
+E Thiếu vitamin C làm rối loạn tín hiệu não → buồn bã là HẬU QUẢ của bệnh, không phải nguyên nhân.
+#INF H
+P Anyone who has watched people wait at a red light knows that when one person crosses, others follow. In a study carried out in a large city, a man crossed against the light on some days in a suit and on other days in old, torn clothes. On the days when he wore the suit, more than three times as many people followed him. The street was the same, and so was the traffic. Since the suit could not have made the crossing any safer, those who followed him seem to have been responding to ______
+Q Which choice most logically completes the text?
++ his apparent status.
+- his greater speed. || Chỉ quần áo thay đổi, không nói ông đi nhanh hơn.
+- a gap in the traffic. || "so was the traffic": xe cộ như nhau.
+- a change in the light. || Ông luôn sang đường khi đèn đỏ.
+E Chỉ bộ vest thay đổi; nó gợi ĐỊA VỊ, nên người ta đi theo.
+#BOU M
+P The library of Alexandria is supposed to have been destroyed in a single ______ it is more likely to have faded away over several centuries as kings lost interest in paying for it.
++ fire, but
+- fire but, || Dấu phẩy phải đứng TRƯỚC "but", không phải sau.
+- fire, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- fire || Hai câu dính liền.
+E Hai câu độc lập, ý trái nhau: dấu phẩy + but.
+#BOU H
+P Ragtime, which was written down and sold as sheet ______ to be played exactly as it was printed; jazz, which grew out of it, left much of the music to the player.
++ music, was meant
+- music was meant || Mệnh đề "which was written down..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
+- music; was meant || Dấu chấm phẩy cắt "Ragtime" khỏi động từ "was meant".
+- music, it was meant || "it" thành chủ ngữ thừa bên cạnh "Ragtime".
+E "Ragtime, [which was written down and sold as sheet music], was meant...": đủ hai dấu phẩy.
+#BOU M
+P Visitors who try to draw it from memory nearly always fail. Saint Basil's Cathedral in Moscow has nine ______ no two of them have the same pattern or colors.
++ domes, and
+- domes, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- domes and, || Dấu phẩy phải đứng trước "and".
+- domes || Hai câu dính liền.
+E Hai câu độc lập nối bằng "and": dấu phẩy + and.
+#BOU M
+P Before maps of the wind were drawn, pilots who flew east across the Pacific in the 1940s were sometimes surprised to arrive hours ______ had been carried along by the jet stream, a narrow river of very fast air.
++ early. They
+- early, they || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- early they || Hai câu dính liền.
+- early and, they || Dấu phẩy phải đứng trước "and".
+E Hai câu độc lập: "...arrive hours early" và "They had been carried along...": tách bằng dấu chấm.
+#FSS M
+P Food had to be brought to the island by boat all summer. Neither of the two bridges that the storm had damaged ______ open to trucks by the end of the year.
++ was
+- were || "Neither" (không cái nào) làm chủ ngữ là số ít.
+- have been || Số nhiều, sai với "Neither".
+- being || Không phải động từ chia thì; câu thiếu động từ chính.
+E Chủ ngữ là "Neither": số ít → "was".
+#FSS H
+P The museum bought the letters in 1931 and the diary two years later, but it has never explained why ______ were kept in separate buildings.
++ they
+- it || "were" cần chủ ngữ số nhiều, và thứ được cất là thư và nhật ký.
+- which || "why which were kept" không đúng ngữ pháp.
+- them || "them" là tân ngữ, không làm chủ ngữ được.
+E "the letters" và "the diary" = số nhiều, làm chủ ngữ của "were": "they".
+#FSS H
+P For many years, the oldest known cave art was thought to be in Europe. Painted on the wall of a cave in Indonesia more than forty-five thousand years ago, ______
++ the picture of a pig is among the oldest known images of an animal.
+- archaeologists have dated the picture of a pig, one of the oldest known images. || Nhà khảo cổ không được "vẽ lên tường hang".
+- the age of the picture makes it one of the oldest known images of an animal. || "the age" không phải thứ được vẽ.
+- it was discovered that the picture of a pig is among the oldest known images. || "it" trống nghĩa, không được vẽ.
+E "Painted on the wall..." phải bổ nghĩa cho BỨC TRANH: "the picture of a pig".
+#TRA M
+P A tree that grows in the open has branches almost down to the ground. In a thick forest, the lower branches of the same kind of tree receive hardly any light. They cost the tree more food than they can make, and it lets them die. ______ the trunks of forest trees are tall and bare, which is why builders have always preferred them.
++ Consequently,
+- In contrast, || Câu sau không đối lập với câu ngay trước mà là kết quả của nó.
+- For example, || Thân cây trơn không phải ví dụ của việc cành chết mà là kết quả.
+- Nevertheless, || Cành dưới chết thì thân trơn: điều chờ đợi được.
+E Cành thấp chết → thân cao và trơn: kết quả.
+#TRA H
+P Europe's old hunger for spices has often been explained by saying that they were needed to hide the taste of bad meat. The explanation has been repeated in countless books. It does not stand up. Anyone who could afford pepper could afford fresh meat, which cost a great deal less. ______ cooks of the time were advised to add spices at the very end and to dishes that were perfectly fresh.
++ Moreover,
+- Otherwise, || Không có điều kiện "nếu không thì".
+- As a result, || Lời khuyên nấu ăn không phải kết quả của việc thịt rẻ hơn tiêu.
+- In contrast, || Hai câu cùng BÁC một lời giải thích, không đối nhau.
+E Lý do bác thứ nhất (giá), rồi lý do thứ hai (sách dạy nấu): THÊM VÀO ĐÓ.
+#TRA H
+P The first postage stamps had no holes between them, and clerks cut them apart with scissors. An Irishman named Henry Archer invented a machine to punch the holes, and it took him six years to persuade the government to buy it. People who use stamps today rarely give the holes a thought. ______ they notice them only when they are missing.
++ Indeed,
+- Nonetheless, || Câu sau KHẲNG ĐỊNH thêm câu trước, không trái với nó.
+- Instead, || Không có gì bị thay thế.
+- Before that, || Không phải trình tự thời gian.
+E "rarely give the holes a thought" → nói mạnh hơn: chỉ để ý khi thiếu: "Indeed" = quả thật.
+#SYN H
+N Sandra Day O'Connor graduated near the top of her class at Stanford Law School in 1952.
+N More than forty law firms refused to interview her because she was a woman.
+N One offered her work as a secretary.
+N She agreed to work for a county attorney in California without pay.
+N In 1981, she became the first woman on the United States Supreme Court.
+Q The student wants to emphasize the contrast between O'Connor's qualifications and the way in which law firms treated her. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ O'Connor graduated near the top of her class at Stanford Law School, yet more than forty law firms refused to interview her.
+- O'Connor, who once agreed to work for a county attorney without pay, became the first woman on the Supreme Court in 1981. || Đối lập khởi đầu với THÀNH CÔNG sau này, không phải năng lực với cách đối xử.
+- More than forty law firms refused to interview O'Connor because she was a woman, and one offered her work as a secretary. || Chỉ có cách đối xử, thiếu năng lực của bà.
+- O'Connor graduated from Stanford Law School in 1952 and was working for a county attorney in California soon afterward. || Không có sự đối lập nào.
+E Hai vế: năng lực (gần đầu lớp ở Stanford) / cách đối xử (hơn bốn mươi hãng từ chối phỏng vấn).
+#SYN M
+N A taiga is a cold forest of spruce, pine, and other trees with needles.
+N Needles lose less water than broad leaves do.
+N In winter, the water in the ground is frozen, and trees cannot take it in.
+N The branches of these trees slope downward, so that snow slides off them.
+N The taiga stretches across Canada, Scandinavia, and Russia.
+Q The student wants to explain how having needles helps trees survive the winter in the taiga. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because trees cannot take in water while the ground is frozen, it helps them to have needles, which lose less water than broad leaves do.
+- The branches of trees in the taiga slope downward, so that the snow that falls on them in winter slides off. || Nói về CÀNH, không nói về lá kim.
+- The taiga, a cold forest that stretches across Canada, Scandinavia, and Russia, is made up of trees with needles. || Nêu vị trí và loại cây, không giải thích.
+- In winter, the ground in the taiga is frozen, and trees with needles, such as spruce and pine, grow there. || Hai sự việc đứng cạnh nhau; thiếu việc lá kim mất ít nước.
+E Đất đóng băng → không hút được nước → lá kim giữ nước tốt hơn nên sống được.

@@ -1,0 +1,220 @@
+#WIC M
+P Plankton are living things, most of them tiny, that drift in the sea because they cannot swim against a current. The word covers a great variety of creatures. Some are plants, some are animals, and a few will grow up to be crabs or fish and leave the group altogether. What they have in common is not what they are but how they move. "Plankton," in short, is a name for a way of life and not for a ______.
++ family
+- habit || "a way of life" chính là thói quen; chỗ trống phải là điều NGƯỢC với nó.
+- place || Đoạn đối lập "what they are" với "how they move", không nói về nơi chốn.
+- danger || Không nhắc mối nguy nào.
+E "not what they are but how they move": tên gọi theo cách sống, không theo HỌ HÀNG, loài.
+#WIC H
+P Early filmmakers set the camera where a spectator would sit and let the actors walk in and out. Then some of them began to cut from one picture to another, from a face, say, to a bowl of soup, and made a discovery. Audiences who saw the bowl said that the actor looked hungry. Audiences who saw the same face beside a coffin said that he looked sad. The actor's expression had not changed. The feeling had been ______ by the viewers, who believed that they were merely seeing it.
++ supplied
+- concealed || Khán giả không giấu cảm xúc; họ đọc nó vào khuôn mặt.
+- rejected || Họ tin vào cảm xúc ấy chứ không gạt bỏ.
+- forgotten || Không có việc nhớ hay quên.
+E Mặt diễn viên không đổi, cảm xúc do người xem THÊM VÀO mà tưởng là nhìn thấy.
+#WIC M
+P The whale that dies at sea sinks, and for the animals of the deep floor, where food is scarce, its arrival is a great event. Sharks and crabs take the flesh in a year or two. Worms settle on the bones and live on the fat inside them. When the worms are done, bacteria and the clams that depend on them may ______ the same skeleton for another fifty years.
++ occupy
+- abandon || Chúng sống Ở đó năm mươi năm, không bỏ đi.
+- outweigh || Không có so sánh trọng lượng.
+- resemble || Vi khuẩn và trai không giống bộ xương.
+E Cá mập, rồi giun, rồi vi khuẩn và trai lần lượt SỐNG trên bộ xương ấy.
+#WIC H
+P At first sight, the two Benin plaques tell the same story: a king stands in the middle, with a servant on either side. But the metalworker of the second has made the servants almost as tall as the king and has turned their heads toward each other, so that they seem to be exchanging a remark behind his back. Nothing in the official art of the court would prepare one for this. If it is a joke, it is a ______ one, and it was cast in metal by a man whose king could have had him killed.
++ daring
+- familiar || "Nothing in the official art... would prepare one for this": không hề quen thuộc.
+- harmless || Ông vua có thể giết ông: không vô hại chút nào.
+- borrowed || Không nói ý đùa lấy từ nơi khác.
+E Đùa vua trong khi vua có thể giết mình: TÁO BẠO.
+#WIC H
+P The price of bread in the old city was fixed by law, and bakers who charged more were fined. Bakers are practical people. When flour became expensive, they did not raise the price of a loaf, nor did they bake at a loss. The loaf grew smaller. Officials answered by fixing its weight as well, whereupon it was noticed that the bread had begun to contain a good deal of water. Each new rule was obeyed, and each was ______.
++ circumvented
+- repealed || Không có luật nào bị bãi bỏ; luật cứ thêm vào.
+- welcomed || Thợ bánh tìm cách lách, không hoan nghênh.
+- misunderstood || Họ hiểu luật rất rõ nên mới lách được.
+E Giữ đúng chữ của luật (giá, cân nặng) mà vẫn tránh được mục đích: luật bị LÁCH.
+K "obeyed, and each was ___" nghe như mâu thuẫn: cần từ chỉ việc tuân chữ mà né ý.
+#TSP H
+P The following text is from William Wordsworth's sonnet "Composed upon Westminster Bridge, September 3, 1802." Earth has not anything to show more fair: / Dull would he be of soul who could pass by / A sight so touching in its majesty: / This City now doth, like a garment, wear / The beauty of the morning; silent, bare, / Ships, towers, domes, theatres, and temples lie / Open unto the fields, and to the sky; / All bright and glittering in the smokeless air.
+Q Which choice best states the main purpose of the text?
++ To express wonder at the appearance of the city in the early morning
+- To regret that the city has spread over what used to be fields || Thành phố "open unto the fields": ngợi khen, không tiếc nuối.
+- To compare the city unfavorably with the countryside around it || Ngược: "Earth has not anything to show more fair".
+- To criticize people who pass through the city without noticing its poverty || Người đi qua mà không rung động là "dull", vì bỏ lỡ vẻ ĐẸP, không phải cảnh nghèo.
+E "not anything to show more fair", "touching in its majesty": KINH NGẠC trước vẻ đẹp buổi sáng.
+#TSP M
+P A starling in a flock of thousands does not watch the whole flock. Studies of film taken above Rome show that each bird keeps track of about seven neighbors and adjusts its flight to theirs. **That is enough.** When a falcon dives at one edge, the turn that begins there runs from neighbor to neighbor and reaches the far side in less than a second, and the whole flock seems to bend like a single sheet.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It stresses that a simple behavior is sufficient to produce the effect that is described next.
+- It suggests that starlings are unable to keep track of more than seven birds. || "enough" nghĩa là ĐỦ dùng, không nói về giới hạn khả năng.
+- It indicates that the studies made above Rome do not need to be repeated. || "That" chỉ việc theo dõi bảy con, không chỉ các nghiên cứu.
+- It marks a change from the behavior of starlings to the behavior of falcons. || Chim ưng chỉ là cái cớ để thấy cả đàn rẽ.
+E Chỉ theo bảy con bên cạnh mà ĐỦ để cả đàn lượn như một tấm vải.
+#CTC H
+P1 The long winters and failed harvests of the seventeenth century, in the middle of what is called the Little Ice Age, brought war to much of Europe. When people are hungry, they fight. The dates of the coldest years and of the worst fighting match closely.
+P2 The winters were as cold in the Netherlands as in Germany, and the seventeenth century was the richest in Dutch history. Dutch merchants bought grain in Poland when it was cheap and sold it where the harvest had failed. Cold can ruin a harvest. Whether a ruined harvest ruins a country depends on what its people have arranged to do about it.
+Q Based on the texts, how would the author of Text 2 most likely respond to the explanation in Text 1?
++ By saying that it overlooks differences in how well countries were prepared for a bad harvest
+- By saying that it overlooks evidence that harvests were not in fact damaged by cold winters || "Cold can ruin a harvest": Text 2 công nhận điều này.
+- By saying that it mistakes the richest country in Europe for one that suffered from hunger || Text 1 không hề nhắc Hà Lan.
+- By saying that it exaggerates how cold the winters of the seventeenth century were in Germany || Text 2 nói mùa đông ở hai nước lạnh NHƯ NHAU.
+E Cùng lạnh mà Hà Lan giàu, Đức chiến tranh: khác nhau ở cách người ta đã SẮP XẾP để đối phó.
+K Text 2 đưa một phản ví dụ rồi rút ra biến số bị bỏ sót. Tìm biến số ấy trong câu cuối.
+#CID M
+P The following text is from William Butler Yeats's 1893 poem "When You Are Old." When you are old and grey and full of sleep, / And nodding by the fire, take down this book, / And slowly read, and dream of the soft look / Your eyes had once, and of their shadows deep; // How many loved your moments of glad grace, / And loved your beauty with love false or true, / But one man loved the pilgrim soul in you, / And loved the sorrows of your changing face.
+Q According to the text, how did the "one man" differ from the others?
++ He loved something in the person addressed that would not fade with age.
+- He loved the person addressed before she had become known for her beauty. || Không có so sánh ai yêu trước, ai yêu sau.
+- He was the only one who told the person addressed that he loved her. || Không nói ai tỏ tình hay không.
+- He loved the person addressed only when she was young and happy. || Ngược: ông yêu cả "the sorrows of your changing face".
+E Người khác yêu "beauty", "glad grace"; ông yêu "the pilgrim soul" và cả nét mặt đang đổi thay: thứ KHÔNG phai theo tuổi.
+#CID H
+P A city that wanted quicker emergency service placed its ambulances where calls had been most frequent the year before. The average time that a patient waited fell from nine minutes to seven. Most officials were content with that. One of them, however, asked to see the longest times as well as the average. In the crowded center, patients who had waited six minutes now waited three. On the northern edge, where there were few calls, patients who had waited fifteen minutes now waited twenty-two. Since there were so few of them, they had hardly any effect on the average, and nobody had heard from them.
+Q Based on the text, what did the official learn by looking at the longest times?
++ That the improvement in the average concealed a worse service for some patients
+- That the average had been worked out wrongly because some calls had been left out || Trung bình tính đúng; các cuộc gọi ở rìa chỉ quá ít để làm nó đổi.
+- That patients in the center had been waiting longer than those on the northern edge || Trung tâm 6 rồi 3 phút; rìa bắc 15 rồi 22 phút.
+- That calls from the northern edge had become less frequent since the ambulances were moved || Chỉ nói ở đó có ít cuộc gọi, không nói giảm đi.
+E Trung bình 9→7 trông tốt, nhưng rìa bắc 15→22: có người bị phục vụ TỆ HƠN mà con số trung bình che mất.
+#COT H
+P Some lizards on the islands of the Caribbean have larger toe pads than their relatives on the mainland. Biologist Renata Falk thinks that hurricanes are responsible: lizards whose large pads let them hold on to branches survive the wind, and others are blown away.
+Q Which finding, if true, would most directly support Falk's explanation?
++ The average toe pad of the lizards on one island was larger in a survey made just after a hurricane than in one made just before it.
+- The average toe pad of the lizards on one island was larger among those that lived on trees than among those that lived on rocks. || So nơi sống, không liên quan tới bão.
+- The lizards on one island were found in smaller numbers after a hurricane than before it, whatever the size of their toe pads. || "whatever the size": đệm chân không giúp sống sót, trái với giả thuyết.
+- The lizards on one island were found to use their toe pads to climb toward insects that lived high in the trees. || Đưa ra công dụng KHÁC của đệm chân (săn mồi).
+E Trước và sau bão: con đệm nhỏ bị cuốn đi nên trung bình đệm chân của số còn lại LỚN hơn.
+#COT M
+P "A Bird Came Down the Walk" is a poem by Emily Dickinson that was written around 1862. In the poem, the speaker watches a bird that does not know at first that it is being watched. A student claims that the bird appears to be anxious about possible danger.
+Q Which quotation from the poem most effectively illustrates the claim?
++ "He glanced with rapid eyes / That hurried all abroad – / They looked like frightened Beads, I thought –"
+- "He bit an Angle Worm in halves / And ate the fellow, raw" || Chim đang ăn, không tỏ ra lo sợ.
+- "And then he drank a Dew / From a convenient Grass –" || Chim thong thả uống sương.
+- "And he unrolled his feathers / And rowed him softer home –" || Cảnh bay nhẹ nhàng về tổ, không lo lắng.
+E "rapid eyes / That hurried all abroad", "frightened": mắt đảo khắp nơi vì SỢ.
+#COQ H
+G line
+T Beavers and Water in One Valley
+R Year|Number of beaver dams|Days per year that the stream was dry
+R 2005|0|61
+R 2009|9|38
+R 2013|21|12
+R 2017|8|40
+P In 2006, a few beavers were released in a dry valley in the American West, where the stream used to disappear for weeks every summer. By 2013, the stream hardly ever went dry. A local official credited the beavers, whose dams hold back water in the spring and let it out slowly. A rancher credited several years of unusually good rain. After 2013, a disease killed many of the beavers, and their dams fell apart, while the rain continued to be good. What happened next favors the official's explanation: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ when the number of dams fell from 21 to 8, the number of dry days rose from 12 to 40.
+- when the number of dams rose from 0 to 21, the number of dry days fell from 61 to 12. || Giai đoạn này mưa cũng nhiều, nên lời của chủ trại vẫn đứng được.
+- in 2017, there were still 8 dams in the valley, and the stream was dry for 40 days. || Chỉ một thời điểm, không thấy sự THAY ĐỔI.
+- in 2017, the stream was dry for 40 days, fewer than the 61 days for which it was dry in 2005. || So với 2005 thì vẫn có thể nhờ mưa tốt; không tách được hai lời giải thích.
+E Mưa vẫn tốt mà đập mất thì suối lại cạn: nguyên nhân là ĐẬP hải ly, không phải mưa.
+K "What happened next" = sau 2013. Chỉ giai đoạn ấy có mưa giữ nguyên còn số đập thay đổi.
+#INF H
+P Shells of a certain kind of plankton coil to the left in cold water and to the right in warm water. When the creatures die, their shells sink and are covered by later ones, so that a long tube of mud taken from the seafloor holds them in the order in which they fell. In one such tube from the North Atlantic, shells that coil to the left lie both near the top and at a depth of several meters, and between them is a thick layer in which nearly all of the shells coil to the right. The sea at that place, it appears, was once ______
+Q Which choice most logically completes the text?
++ cold, then warm for a long period, and then cold again.
+- warm, then cold for a long period, and then warm again. || Đảo: xoắn TRÁI (lạnh) nằm ở trên và dưới, xoắn phải (ấm) ở giữa.
+- cold for a long period and then warm up to the present time. || Gần mặt (gần đây) lại là xoắn trái, tức là lạnh.
+- cold near the surface but warm several meters below it. || Nhầm độ sâu trong BÙN với độ sâu của nước biển.
+E Dưới sâu (xưa nhất): trái = lạnh; giữa: phải = ấm, lớp dày = lâu; gần mặt: trái = lạnh.
+#INF H
+P For a century, visitors to the cathedral have been told that its old windows are thicker at the bottom because glass is a liquid that flows, very slowly, downward. A chemist has calculated that at ordinary temperatures it would take far longer than the age of the universe for the difference to become visible. In the workshops of the Middle Ages, moreover, glass was spun into a wide disk before it was cut, and a piece cut from a disk is never of the same thickness throughout. If the chemist is right, the workmen who put up the windows must usually have ______
+Q Which choice most logically completes the text?
++ set each piece with its thicker edge at the bottom.
+- cut each piece from the part of the disk that was the thinnest. || Nếu vậy thì không giải thích được vì sao đáy dày hơn.
+- known that the glass would flow downward in the course of time. || Trái với phép tính: kính KHÔNG chảy.
+- made each window out of pieces of exactly the same thickness. || "never of the same thickness throughout"; và cửa sổ thật sự dày ở đáy.
+E Kính không chảy, mảnh kính vốn dày mỏng không đều, mà cạnh dày lại ở dưới: thợ đã LẮP như thế.
+#BOU M
+P Richard Wagner asked for a tuba that did not yet ______ the instrument that was built for him, which looks more like a French horn than a tuba, is known today as the Wagner tuba.
++ exist, and
+- exist and, || Dấu phẩy phải đứng trước "and", không phải sau.
+- exist, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- exist || Hai câu dính liền, không có dấu hay từ nối.
+E "Wagner asked..." và "the instrument... is known..." là hai câu độc lập: dấu phẩy + and.
+#BOU H
+P Because it is made of two metals that expand by different amounts when they are ______ strip in an old thermostat bends as the room grows warmer and, at a certain point, touches a wire that turns off the heat.
++ heated, the
+- heated. The || Trước dấu chấm chỉ là mệnh đề "Because...", chưa thành câu.
+- heated; the || Dấu chấm phẩy cần câu độc lập ở phía trước.
+- heated the || Thiếu dấu phẩy sau mệnh đề phụ mở đầu; "heated the strip" gây hiểu lầm.
+E Mệnh đề "Because..." mở đầu câu, kết ở "heated": dấu phẩy rồi tới mệnh đề chính.
+#BOU M
+P Wagashi, the small sweets that are served with tea in Japan, are made to suggest the ______ a pink one shaped like a cherry blossom belongs to spring, and a red one shaped like a maple leaf belongs to autumn.
++ season:
+- season, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- season || Hai câu dính liền.
+- season, such as || "such as" không đi trước một mệnh đề đầy đủ.
+E Câu đầu đầy đủ; câu sau nêu ví dụ cụ thể cho "suggest the season": dấu hai chấm.
+#BOU M
+P Samuel Pepys wrote his famous diary in ______ system of quick signs that few of his friends could read, and he wrote the most private parts of it in a mixture of Spanish, French, and Latin as well.
++ shorthand, a
+- shorthand. A || Phần sau sẽ thành câu mà không có động từ chính trước ", and he wrote".
+- shorthand; a || Dấu chấm phẩy cần câu đầy đủ ở phía sau, không phải cụm "a system of...".
+- shorthand a || Thiếu dấu phẩy trước cụm đồng vị.
+E "a system of quick signs that few of his friends could read" là đồng vị giải thích "shorthand": có dấu phẩy ở cả hai đầu.
+#FSS M
+P The collection of old harpsichords, several of which had been damaged by damp, ______ moved to a drier building in 1998.
++ was
+- were || Chủ ngữ là "The collection" (số ít), không phải "harpsichords".
+- have been || Số nhiều, và sai thì với mốc "in 1998".
+- being || Không phải động từ chia thì; câu thiếu động từ chính.
+E Bỏ phần chen: "The collection... was moved".
+#FSS H
+P Although a flatworm that is cut in two will grow into two complete worms, each of ______ can later be cut in two again, there is a limit to how small a piece can be and still recover.
++ which
+- them || "each of them can..." là câu độc lập, chỉ ngăn bằng dấu phẩy thì sai.
+- whom || "whom" dùng cho người, không dùng cho giun.
+- it || "it" số ít, không chỉ được hai con giun, và cũng tạo câu độc lập.
+E Cụm chen phải là mệnh đề quan hệ: "two complete worms, each of WHICH can...".
+#FSS H
+P After examining the brushstrokes under a microscope, ______
++ the restorer decided that two painters had worked on the portrait.
+- the portrait was found by the restorer to be the work of two painters. || Bức chân dung không soi kính hiển vi.
+- it was decided by the restorer that two painters had worked on the portrait. || "it" không phải người soi.
+- two painters were found by the restorer to have worked on the portrait. || Hai họa sĩ không phải người soi kính.
+E "After examining..." bổ nghĩa cho người soi: "the restorer" đứng ngay sau dấu phẩy.
+#TRA M
+P For years, the gardener at the old hotel hung up signs asking guests not to feed the geese. The signs grew larger every spring and were printed in more and more languages. Last year, he took them all down and planted tall grass along the edge of the pond, where geese, which like to see what is coming, no longer care to walk. ______ he had decided that it was easier to persuade the birds than the guests.
++ Evidently,
+- Otherwise, || Không có điều kiện "nếu không thì".
+- By contrast, || Câu sau giải thích hành động vừa kể, không đối lập với nó.
+- Beforehand, || Cần từ báo một suy luận từ hành động, không phải trình tự thời gian.
+E Gỡ biển, trồng cỏ cao: nhìn việc ông làm thì RÕ RÀNG ông thấy bảo chim dễ hơn bảo khách.
+#TRA H
+P The first safety matches could be lit only on the side of their own box. This was the whole point of them, since the older kind would catch fire in a pocket or under a shoe. Customers, however, complained that a match was no use without its box. ______ the new matches cost more than the old ones. For years, most people went on buying the kind that burned down houses.
++ What was worse,
+- As a consequence, || Giá cao không phải hệ quả của việc khách than phiền.
+- To be sure, || Cụm này báo nhượng bộ; ở đây là thêm một nhược điểm nữa.
+- In return, || Không có sự đổi chác nào: giá cao là thêm một điều khách không thích.
+E Hai nhược điểm trong mắt khách: phải có hộp, và TỆ HƠN là đắt hơn → họ không mua.
+#TRA H
+P A metal that "remembers" its shape can be bent when it is cool and will straighten itself when it is warmed. Dentists use wires of it to move teeth. The wire is bent to fit the crooked teeth, the mouth warms it, and for months it pulls gently toward its first form. An ordinary steel wire pulls hard on the first day and weakens as the teeth begin to move. ______ it has to be tightened at every visit.
++ As a result,
+- Still, || Phải siết lại là KẾT QUẢ của việc dây yếu dần, không trái với nó.
+- Likewise, || Không có điều tương tự nào vừa được nêu cho dây thép.
+- Instead, || Không có hành động nào bị thay thế.
+E Dây thép yếu dần nên phải siết lại mỗi lần khám: kết quả, "As a result" = vì thế.
+#SYN H
+N The Ottoman architect Mimar Sinan designed more than three hundred buildings.
+N He was nearly fifty when he became chief architect in 1539.
+N He had worked as a military engineer, building bridges and ships.
+N He called the Şehzade Mosque the work of his apprenticeship.
+N He called the Selimiye Mosque, finished when he was over eighty, the work of his mastery.
+Q The student wants to emphasize that Sinan believed that he had continued to improve late in life. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Sinan called the Selimiye Mosque, which was finished when he was over eighty, the work of his mastery and an earlier mosque the work of his apprenticeship.
+- Sinan, who was nearly fifty when he became chief architect, designed more than three hundred buildings, the last of them when he was over eighty. || Nói ông làm NHIỀU và lâu, không nói ông thấy mình tiến bộ.
+- Before he became chief architect in 1539, Sinan had worked as a military engineer, which gave him experience in building bridges and ships. || Nói về giai đoạn đầu, và "gave him experience" là suy thêm.
+- Sinan called the Şehzade Mosque the work of his apprenticeship, although he was nearly fifty when he became chief architect. || Chỉ có mốc "học việc", thiếu mốc "bậc thầy" nên không thấy tiến bộ.
+E "believed that he had continued to improve": phải có hai mốc do CHÍNH ông gọi tên: học việc → bậc thầy, kèm tuổi ngoài tám mươi.
+#SYN M
+N Roundabouts are intersections where cars drive around a circle instead of stopping at a light.
+N Carmel, Indiana, has more than 140 of them.
+N Cars enter a roundabout slowly and travel in the same direction.
+N At an intersection with lights, cars can meet head-on or at a right angle at high speed.
+N Roundabouts do not need electricity.
+Q The student wants to explain why accidents at roundabouts tend to be less serious than those at intersections with lights. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Cars in a roundabout move slowly and in the same direction, while cars at an intersection with lights can meet head-on or at a right angle at high speed.
+- Roundabouts, of which Carmel, Indiana, has more than 140, are intersections where cars drive around a circle and do not have to stop at a light. || Định nghĩa và số lượng, không giải thích mức độ tai nạn.
+- Roundabouts do not need electricity, while intersections with lights do, so that a storm can make the second kind dangerous. || Nói về điện; phần "storm" không có trong ghi chú.
+- Cars at an intersection with lights must sometimes stop, while cars in a roundabout can keep driving around the circle. || So việc dừng xe, không giải thích vì sao tai nạn NHẸ hơn.
+E Nhẹ hơn vì: chậm + cùng chiều, trái với nhanh + đối đầu hoặc vuông góc.

@@ -1,0 +1,238 @@
+#WIC X
+P The streets of Mohenjo-Daro, a city of the third millennium BCE, are straight, its bricks are all of one size, and its drains would have been the envy of London in 1850. It has no palace, no royal tomb, and no statue that is certainly of a king. Archaeologists of an earlier generation, to whom so much order was unthinkable without somebody to give the orders, wrote of "priest-kings" all the same. The term has gone on being used, in textbooks and on labels in museums, long after the last argument for it was given up, and its ______ has done the city a disservice.
++ tenacity
+- precision || Cụm từ ấy không hề chính xác; điều được tả là nó cứ được dùng mãi.
+- novelty || Từ của "an earlier generation", không mới.
+- severity || Không có gì khắc nghiệt trong cụm từ ấy.
+E "has gone on being used... long after the last argument for it was given up": sự DAI DẲNG, bám lấy không chịu mất.
+K Danh từ sau "its" phải tóm tắt câu ngay trước: cụm từ làm gì? Cứ sống tiếp.
+#WIC X
+P Of the novel's forty-one letters, thirty-eight are written by the heroine, and from these a reader forms the impression of a generous woman surrounded by fools. The remaining three are from her sister. They are short and concern practical matters: a debt, a broken promise, the whereabouts of a horse. They accuse nobody. Yet no one who has read them can go back to the heroine's account of the same events without hearing, under every kindness that she reports of herself, a slight ______. The sister never says that the heroine is lying. She merely mentions the horse.
++ discord
+- remorse || Nữ chính không hề tỏ ra hối hận; người đọc mới là người nghe ra điều không khớp.
+- hesitation || Lời kể của bà không ngập ngừng; nó chỉ không khớp với ba lá thư kia.
+- applause || Không hợp: người đọc bắt đầu nghi ngờ bà.
+E Hai lời kể không khớp nhau, như một nốt LẠC ĐIỆU nghe được bên dưới.
+K Chữ "hearing" báo một hình ảnh âm thanh. Hỏi: điều gì vang lên khi hai lời kể không khớp?
+#WIC X
+P For most of the nineteenth century, an American publisher could print any book that had appeared abroad without paying its author a penny, and English novels were reprinted by the hundred. English authors complained of theft. American authors, who might have been expected to take the other side, complained still more bitterly. Since a novel by Dickens cost an American publisher nothing, he had little reason to pay for one by an American. The absence of copyright, which looked like a gift to the nation's readers, was for its writers a kind of ______.
++ blockade
+- charity || Với nhà văn Mỹ thì đó là tai họa, không phải lòng tốt.
+- apprenticeship || Họ không được học nghề; họ bị chặn đường.
+- plagiarism || "Theft" là lời than của nhà văn ANH; nhà văn Mỹ bị mất chỗ đứng chứ không bị chép.
+E Sách Anh miễn phí nên không ai chịu trả tiền cho sách Mỹ: nhà văn Mỹ bị CHẶN đường ra thị trường.
+K "looked like a gift... was for its writers a kind of ___": tìm cái đối lập với "gift" VÀ đúng với cách họ bị hại.
+#WIC H
+P A star that has a planet wobbles a little as the planet goes around it, and the first planets beyond our solar system were found by looking for the wobble. Nearly all of them turned out to be enormous and very close to their stars, and for a few years it was thought that our own system, with its small inner planets, must be a rarity. The inference was ______. A heavy planet close to its star makes it wobble more than any other kind, and the instruments of the time could detect no other kind.
++ unwarranted
+- unoriginal || Không ai bàn suy luận ấy mới hay cũ.
+- unintended || Người ta cố ý rút ra kết luận ấy.
+- unpublished || Không có thông tin; "it was thought" cho thấy nó phổ biến.
+E Máy chỉ thấy được loại hành tinh nặng và gần: từ mẫu lệch mà suy ra thì KHÔNG CÓ CĂN CỨ.
+#WIC X
+P The ghazal is a poem of couplets, each of which is complete in itself. A couplet about wine may be followed by one about death and that by one about a neighbor's garden. Western readers, trained to ask how a poem gets from its first line to its last, have often found the form ______, as though the poet had dropped his papers and picked them up in any order. Listeners in Lahore or Delhi, who wait for the repeated word at the end of each couplet and call it out with the singer, do not ask the question.
++ incoherent
+- repetitious || Thứ họ chê là các câu không nối với nhau, không phải lặp lại; "dropped his papers" chỉ sự rời rạc.
+- sentimental || Không nhắc tới sự ủy mị.
+- unfinished || Mỗi câu đôi "complete in itself"; và hình ảnh giấy rơi chỉ thứ tự lộn xộn, không chỉ sự dở dang.
+E "as though the poet had dropped his papers and picked them up in any order": RỜI RẠC, không mạch lạc.
+#TSP X
+P The following text is from Robert Frost's 1915 poem "Birches." The speaker has been remembering how he used to climb birch trees and swing down from them as a boy. I'd like to get away from earth awhile / And then come back to it and begin over. / May no fate willfully misunderstand me / And half grant what I wish and snatch me away / Not to return. Earth's the right place for love: / I don't know where it's likely to go better.
+Q Which choice best describes the function of the third, fourth, and fifth lines ("May no fate... to return") in the text as a whole?
++ They guard against a mistaken reading of the wish that the speaker has expressed.
+- They guard against a mistaken reading of the memory that the speaker has described. || "what I wish": bị hiểu lầm là điều ƯỚC, không phải ký ức.
+- They withdraw the wish that the speaker has expressed after considering what it might cost. || Ông không rút lại; ông nói rõ là muốn đi RỒI VỀ.
+- They reveal that the wish that the speaker has expressed was granted once before. || "half grant" là điều ông SỢ xảy ra, không phải chuyện đã xảy ra.
+E Ông ước rời trái đất "awhile" rồi trở về; lo số phận hiểu lầm và chỉ cho nửa đầu (đi mà không về) nên rào trước.
+K "willfully misunderstand me / And HALF grant what I wish": điều ước có hai nửa. Nửa nào bị bỏ thì thành tai họa?
+#TSP X
+P The manuscripts of Timbuktu have been called a lost library. They were not lost. For four centuries, families of the city kept them in chests, lent them to scholars whom they trusted, and, when armies came, buried them in the sand. They kept them, too, from visitors who asked to see them, and told them that nothing remained. **The visitors wrote down what they were told.** When at last the chests were opened to outsiders, newspapers announced a discovery, and the families, who had for some time been aware of the contents of their own houses, were congratulated.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It indicates how a falsehood that served the families' purposes came to be accepted as a fact elsewhere.
+- It indicates how the contents of the manuscripts first came to be known to scholars in other countries. || Khách được bảo là KHÔNG CÒN GÌ, nên không biết nội dung.
+- It indicates that the visitors suspected that the families were hiding something from them. || "wrote down what they were told": họ tin và chép lại.
+- It indicates that the visitors kept a more careful record of the manuscripts than the families did. || Khách chưa từng thấy bản thảo nào.
+E Gia đình nói "nothing remained" để bảo vệ sách; khách chép lại, và thế giới tin là thư viện đã "lost".
+K Câu ngắn, trung tính, nhưng nối hai đầu: lời nói dối (trước) và chữ "lost", "discovery" (đầu và cuối đoạn).
+#CTC X
+P1 When Londoners died of cholera in 1854, the physician John Snow marked each death on a map and saw that they lay thickly around a pump in Broad Street. He had the handle of the pump removed, and the epidemic ended. It is the founding story of epidemiology: a map, an inference, and a cure.
+P2 By the day on which the handle was taken off, deaths had been falling for a week, since most of those who could leave had left. Snow says so himself. He did not draw his famous map until the epidemic was over, and the evidence on which he laid most weight was of another kind altogether: deaths among people who lived far from the pump but had sent for its water because they liked the taste. None of this makes him less of a pioneer. It makes him a better one than the story does.
+Q Based on the texts, the author of Text 2 would most likely agree with which statement about the account in Text 1?
++ It honors Snow for the wrong things and so fails to do justice to his reasoning.
+- It honors Snow for discoveries that had in fact been made by people who lived near the pump. || Không ai khác được coi là người khám phá.
+- It repeats claims that Snow himself made but that later historians have shown to be false. || Ngược: chính Snow nói số người chết ĐÃ giảm ("Snow says so himself").
+- It is right about the importance of the map but wrong about the reason that the epidemic ended. || Text 2 cũng hạ vai trò của tấm bản đồ: vẽ sau khi dịch đã hết.
+E Bản đồ và tay bơm không phải chỗ hay; cái hay là ca tử vong Ở XA mà vẫn uống nước giếng ấy. Câu chuyện khen sai chỗ nên làm ông kém giỏi hơn thật.
+K Câu cuối "It makes him a better one than the story does": tác giả 2 khen Snow HƠN tác giả 1, chỉ khác lý do khen.
+#CID X
+P The following text is from Christina Rossetti's 1862 poem "Remember." Yet if you should forget me for a while / And afterwards remember, do not grieve: / For if the darkness and corruption leave / A vestige of the thoughts that once I had, / Better by far you should forget and smile / Than that you should remember and be sad.
+Q Based on the text, the speaker would prefer that the person addressed
++ be happy without thinking of her rather than think of her with sorrow.
+- think of her with sorrow rather than be happy without thinking of her. || Đảo ngược đúng hai vế của "Better by far... Than...".
+- forget her at once rather than remember her for a while and then forget. || Bà nói về việc quên MỘT LÚC rồi nhớ lại, và bảo đừng buồn vì thế.
+- grieve for her openly rather than hide any sadness that remembering may bring. || "do not grieve"; không nói về che giấu.
+E "Better by far you should forget and smile / Than that you should remember and be sad".
+K Khung "Better... than...": gạch hai vế, rồi so từng vế với đáp án. Bẫy số một chỉ đổi chỗ chúng.
+#CID X
+P The state lottery was sold to voters as a way of paying for schools, and every dollar of profit that it has made has gone to them, as the law requires. An accountant who examined thirty years of budgets does not dispute this. She observes only that money has no memory. In each year in which the lottery gave the schools a large sum, the legislature, seeing that they were provided for, gave them less than it had been used to giving, and spent the difference on roads. The schools are about as well off as they would have been without the lottery. The roads are excellent.
+Q Based on the text, the accountant would most likely say that the lottery's contribution to the schools
++ was made as the law required but had the effect of paying for something else.
+- was made as the law required but was spent by the schools on things other than teaching. || Tiền bị bù trừ ở phía NGHỊ VIỆN, không phải do trường tiêu sai.
+- was smaller than the law required, since part of the profit was spent on roads. || "every dollar of profit... has gone to them... does not dispute this".
+- was larger than voters had been led to expect, although it did little to improve the schools. || Không có so sánh với kỳ vọng về số tiền.
+E Tiền xổ số vào trường đủ, nhưng nghị viện rút bớt phần của mình đem làm đường: trên thực tế xổ số trả tiền cho ĐƯỜNG.
+K "money has no memory": không truy theo tờ tiền, mà hỏi khoản nào TĂNG so với khi không có xổ số.
+#COT X
+P Salmon that hatch in a river spend years in the ocean and then return to the same river, even to the same stream. Biologists agree that a young salmon learns the smell of its stream before it leaves. Ecologist Tarek Haddad contends that smell guides the fish only when it is near home and that, in the open ocean, it finds its way by sensing the earth's magnetic field.
+Q Which finding, if true, would most directly support Haddad's contention about the open ocean?
++ Over several decades, as the magnetic field near the coast slowly shifted, the place at which salmon from one river first approached the coast shifted with it.
+- Salmon whose sense of smell had been blocked swam past the mouth of their own river and entered other rivers about as often as their own. || Ủng hộ vai trò của MÙI khi gần nhà, phần mọi người đã đồng ý.
+- Young salmon that were moved to another stream before they left for the ocean returned as adults to the stream to which they had been moved. || Cũng nói về việc ghi nhớ mùi dòng suối.
+- Tiny crystals of a magnetic mineral were found in the heads of salmon and in those of fish that never leave the lakes in which they hatch. || Loài không đi xa cũng có, nên tinh thể không chứng tỏ cá hồi DÙNG nó để tìm đường.
+E Từ trường dịch thì điểm cá tới bờ cũng dịch theo: cá dùng TỪ TRƯỜNG ở ngoài khơi.
+K "có bộ phận" khác với "dùng bộ phận". Bằng chứng mạnh là: đổi tín hiệu thì hành vi đổi theo.
+#COT X
+P "London, 1802" is a sonnet by William Wordsworth in which the speaker addresses the poet John Milton, who had died more than a century before. A student claims that, for the speaker, Milton's greatness lay partly in his willingness to take on humble tasks in spite of his gifts.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "So didst thou travel on life's common way, / In cheerful godliness; and yet thy heart / The lowliest duties on herself did lay."
+- "Milton! thou shouldst be living at this hour: / England hath need of thee: she is a fen / Of stagnant waters" || Nói nước Anh CẦN Milton, không nói ông khiêm nhường.
+- "Thy soul was like a Star, and dwelt apart: / Thou hadst a voice whose sound was like the sea" || Khen tài năng và sự cao vời; không có việc nhỏ nhặt nào, lại còn "apart".
+- "We are selfish men; / Oh! raise us up, return to us again; / And give us manners, virtue, freedom, power." || Nói về khuyết điểm của người đương thời.
+E "life's common way" và "The lowliest duties on herself did lay": nhận lấy việc THẤP nhất.
+K Claim có "partly": bài thơ còn khen điều khác (bẫy "like a Star"). Chọn phần nói về việc khiêm nhường, không phải phần khen hay nhất.
+#COQ X
+T Students Asked Whether They Would Keep a Mug or Sell It
+R Group|Average price named for the mug|Share who could describe the mug a week later
+R Given the mug an hour earlier and asked for a selling price|$7.10|62%
+R Not given a mug and asked what they would pay for one|$2.90|60%
+R Not given a mug and asked to choose between the mug and a sum of money|$3.10|61%
+P People ask more for a thing that they own than they would pay to get it. Some psychologists have said that this is because owners have looked at the thing more closely and noticed what is good about it. Others have said that buyers name low prices merely because nobody likes to part with money. A researcher gave mugs to some students and not to others. Both explanations, she concluded, are wrong, and what counts is simply the pain of giving up what is one's own. She reasoned that owners had not examined the mug any more closely than the rest and that people who did not own a mug valued it at about the same amount even when they were not asked to part with any money: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the three groups were about equally able to describe the mug, and those who chose between it and money valued it at $3.10, close to the $2.90 offered by buyers.
+- the owners asked an average of $7.10 for the mug, while buyers offered $2.90 and those who chose between it and money valued it at $3.10. || Nêu hiện tượng và một vế, nhưng thiếu bằng chứng về việc NHÌN KỸ hơn.
+- the three groups were about equally able to describe the mug, although the owners asked $7.10 for it and buyers offered only $2.90. || Bác được cách giải thích thứ nhất, chưa bác được cách thứ hai (không thích chi tiền).
+- 62% of the owners could describe the mug a week later, compared with 60% of the buyers, and the owners asked more than twice as much for it. || Cũng chỉ bác cách giải thích thứ nhất; thiếu nhóm CHỌN.
+E Vế 1: khả năng tả cốc ngang nhau (62, 60, 61). Vế 2: nhóm chọn không phải chi tiền mà vẫn định giá 3,10 ≈ 2,90.
+K Câu dẫn nêu hai lý lẽ nối bằng "and". Gạch hai lý lẽ, mỗi lý lẽ ứng với một cột hay một cặp số.
+#INF X
+P The kings of Angkor built reservoirs so large that they can be seen from space, and for a long time historians connected the fall of the city with their decay: the canals filled with mud, the rice failed, and the people left. Mud taken from the moat around the center of the city tells a different tale. Year after year, it holds the pollen of weeds that grow where nobody is clearing the ground, and the weeds begin to spread more than a century before the canals were abandoned. Broken canals cannot drive people out before they break. It is more likely that the canals ______
+Q Which choice most logically completes the text?
++ decayed because too few people were left to look after them.
+- decayed because weeds had begun to grow in the mud that filled them. || Cỏ dại là dấu hiệu đất không ai dọn, không phải nguyên nhân làm hỏng kênh.
+- were abandoned because the rice no longer depended on them. || Không có bằng chứng nào về việc lúa không cần kênh.
+- had been repaired for a century before the people began to leave. || Trái bằng chứng: người ra đi TRƯỚC khi kênh bị bỏ.
+E Người vắng trước (cỏ dại lan), kênh hỏng sau hơn một thế kỷ: đảo chiều nhân quả, vắng người → không ai bảo trì → kênh hỏng.
+K Khi thứ tự thời gian bác "A gây ra B", hãy thử "B gây ra A".
+#INF X
+P A portrait painter of the fifteenth century worked in tempera, colors mixed with egg, which dry in a minute or two and cannot be blended on the panel. Oil dries in days. It has been said that oil allowed painters to be realistic for the first time. The word "allowed" deserves a second look. Oil had been known for three hundred years, and painters had used it on shields and doors. It was only when merchants began to order portraits of themselves, and to want them to look like the merchants, that anyone thought of using it on a face. The new realism, in that case, was less the gift of a new material than ______
+Q Which choice most logically completes the text?
++ the reason that an old material was put to a new use.
+- the result of a discovery that merchants had made by chance. || Thương nhân đặt tranh, không khám phá ra vật liệu nào.
+- the reason that painters gave up using oil on shields and doors. || Không nói họ thôi dùng dầu trên khiên và cửa.
+- the result of mixing oil with the egg that had been used before. || Không hề nhắc tới việc trộn hai thứ.
+E Dầu đã có ba trăm năm; nhu cầu chân dung GIỐNG THẬT xuất hiện rồi người ta mới đem dầu vẽ mặt: chủ nghĩa hiện thực là nguyên nhân, không phải kết quả.
+K "less the gift of X than ___": đảo chiều. X sinh ra hiện thực → hiện thực khiến người ta dùng X.
+#BOU X
+P The tower's designer, who had never built anything taller than a barn and who said so to everyone who ______ that the secret lay in letting some of the rods be pulled while others were pushed, so that no two of the pushed ones ever touched.
++ asked, explained
+- asked explained, || Dấu phẩy đặt sai chỗ: phải đóng mệnh đề chen sau "asked"; và "explained that" không được tách.
+- asked; explained || Dấu chấm phẩy cắt chủ ngữ "The tower's designer" khỏi động từ "explained".
+- asked explained || Mệnh đề chen "who..., and who..." mở bằng dấu phẩy nên phải đóng bằng dấu phẩy.
+E "The tower's designer, [who had never... and who said so to everyone who asked], explained that...".
+K Ba chữ "who" lồng nhau. Tìm động từ của "designer": "explained". Dấu phẩy đóng phần chen nằm ngay trước nó.
+#BOU X
+P Anyone who has watched a salamander grow back a leg will find it hard to believe that the animal is doing nothing ______ that it is only repeating, in the right place and at the right time, what it did once before, in the egg.
++ unusual,
+- unusual; || Phần sau "that it is only repeating..." là mệnh đề phụ, không thể đứng sau dấu chấm phẩy.
+- unusual. In fact, || Câu sau sẽ thành "In fact, that it is only repeating...", không có động từ chính.
+- unusual: it is, || Câu sau thành "it is, that it is only repeating", sai cấu trúc.
+E "hard to believe that [the animal is doing nothing unusual], that [it is only repeating...]": hai mệnh đề "that" song song, nêu lại nhau, ngăn bằng dấu phẩy.
+K "that" thứ hai lặp lại "that" thứ nhất, cùng phụ thuộc vào "believe". Chưa hết phần phụ thuộc thì chưa được dùng dấu chấm hay chấm phẩy.
+#BOU H
+P Varves are layers of mud, one pale and one dark for each year, that settle on the floors of certain lakes. By counting ______ were able to say in which year the ice had left the valley, and they were later found to have been wrong by less than one percent.
++ them, geologists
+- them geologists || Thiếu dấu phẩy sau cụm mở đầu "By counting them".
+- them; geologists || Trước dấu chấm phẩy chỉ là cụm mở đầu, không phải câu.
+- them. Geologists || "By counting them." không thành câu.
+E Cụm mở đầu "By counting them" + dấu phẩy + mệnh đề chính.
+#BOU H
+P Whether the comet that appeared in 1066 frightened the English as much as the Bayeux Tapestry ______ know: the tapestry was made for the people who had defeated them.
++ suggests is more than we can
+- suggests, is more than we can || Dấu phẩy cắt chủ ngữ (cả mệnh đề "Whether...") khỏi động từ "is".
+- suggests; is more than we can || Dấu chấm phẩy cũng cắt chủ ngữ khỏi động từ.
+- suggests. Is more than we can || Câu đầu chỉ còn "Whether...", không thành câu.
+E Cả mệnh đề "Whether the comet... suggests" là CHỦ NGỮ của "is": không có dấu nào chen giữa.
+#FSS X
+P So unlike one another are the four versions of the song that were printed in the composer's lifetime, and so little did he care which of them was sung, ______ the editors of the new edition have printed them all side by side.
++ that
+- and || Cấu trúc "So... " ở đầu câu cần "that" chỉ kết quả, không dùng "and".
+- because || "because" nêu nguyên nhân, trong khi vế sau là KẾT QUẢ.
+- therefore || "therefore" không nối được hai mệnh đề và không đi với "So...".
+E "So unlike... and so little..., THAT the editors have printed them all": so... that.
+K Câu đảo ngữ mở bằng "So" + tính từ. Thấy "So" là đi tìm "that", dù nó cách xa hai dòng.
+#FSS X
+P Had the surveyors, whose instruments were the best that money could buy, taken the trouble to ask a single shepherd, they ______ that the lake on their map is there only in spring.
++ would have learned
+- will have learned || "Had... taken" là giả định trái với quá khứ, cần "would have".
+- had learned || Mệnh đề chính của câu điều kiện loại 3 cần "would have".
+- learned || Quá khứ đơn biến điều không xảy ra thành sự thật.
+E "Had the surveyors taken..." = "If the surveyors had taken...": mệnh đề chính dùng "would have learned".
+K Đảo ngữ "Had + chủ ngữ" là câu điều kiện giấu chữ "if".
+#FSS H
+P What struck the reviewers of the first radio plays, accustomed as they were to judging an actor by his face and his hands, ______ how much could be told by a closing door.
++ was
+- were || Chủ ngữ là mệnh đề "What struck the reviewers" (số ít), không phải "reviewers", "hands" hay "plays".
+- being || Không phải động từ chia thì; câu thiếu động từ chính.
+- have been || Số nhiều, sai với chủ ngữ là một mệnh đề số ít.
+E "What struck the reviewers... WAS how much could be told...".
+#TRA X
+P An insurance company that covers a bicycle against theft will find, in time, that its customers have become a little careless about locking up. This is no proof that they are dishonest. They are only doing, without quite noticing it, what anyone does for whom a loss has become cheaper. ______ a company that asks the owner to bear the first hundred dollars of any loss is not accusing him of anything. It is giving him back a reason to remember the lock.
++ By the same reasoning,
+- All the same, || Câu sau không trái với câu trước; nó áp dụng cùng một lẽ.
+- In the meantime, || Không có hai việc diễn ra song song.
+- More often, || Không có so sánh về mức thường xuyên.
+E Cùng một lẽ (bất cẩn vì mất mát rẻ đi, không phải vì gian): bắt chịu 100 đô cũng không phải là buộc tội.
+K Tìm phần song song: "no proof that they are dishonest" // "not accusing him of anything".
+#TRA X
+P The typeface was designed for a newspaper that wanted to fit more words on a page. Its letters are narrow, and the small ones are unusually tall, so that they can be read even when they are printed badly on cheap paper. None of these virtues is of any use on a wedding invitation or a shampoo bottle. ______ the typeface is now found on both, and on nearly everything else, for no better reason than that it came with the computer.
++ Be that as it may,
+- For that reason, || Việc dùng nó cho mọi thứ KHÔNG do các ưu điểm vô dụng ấy.
+- To put it another way, || Câu sau nêu một sự việc mới, không diễn đạt lại.
+- As one might expect, || Ưu điểm không hợp mà vẫn được dùng thì không phải điều người ta chờ đợi.
+E Không hợp với thiệp cưới hay chai dầu gội, DÙ VẬY vẫn có mặt ở đó: nhượng bộ.
+K Câu cuối cho lý do thật ("it came with the computer"), nên lý do nêu trước không phải nguyên nhân: loại "For that reason".
+#TRA H
+P Silkworms were carried out of China, according to a Byzantine historian, by two monks who had hidden the eggs in their walking sticks. The story may be true. ______ it is the kind of story that a government would want told, since it makes the emperor who sent the monks look clever and says nothing of the merchants who had been buying silk from Persia for centuries at a ruinous price.
++ It is also true that
+- It follows that || Việc câu chuyện hợp ý triều đình không SUY RA từ việc nó có thể thật.
+- This is to say that || Câu sau không diễn đạt lại câu trước.
+- It was once thought that || Tác giả đang tự nhận xét, không nhắc quan niệm cũ.
+E "The story may be true" + một nhận xét khác cũng ĐÚNG, làm ta dè dặt hơn: "It is also true that".
+#SYN X
+N Lemurs on Madagascar descend from animals that arrived from Africa about fifty million years ago.
+N Madagascar had by then been an island for a very long time.
+N Some scientists think that the animals crossed the sea on floating trees.
+N Today, ocean currents between Africa and Madagascar flow away from the island.
+N A computer model of ancient currents shows that, fifty million years ago, they flowed toward it.
+N The crossing would have taken about a month.
+Q The student wants to present an objection to the floating-tree explanation and then show how it has been answered. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Currents between Africa and Madagascar flow away from the island today, but a computer model shows that they flowed toward it when the ancestors of lemurs arrived.
+- Madagascar had long been an island when the ancestors of lemurs arrived, so some scientists think that they crossed the sea on floating trees. || Nêu vấn đề rồi nêu chính giả thuyết, không phải phản bác rồi trả lời.
+- Although the crossing would have taken about a month, some scientists think that the ancestors of lemurs came to Madagascar from Africa on floating trees. || Có chút khó khăn (một tháng) nhưng không có lời ĐÁP nào.
+- A computer model of ancient currents shows that, about fifty million years ago, floating trees could have been carried from Africa toward Madagascar. || Chỉ có lời đáp, không nêu phản bác.
+E Phản bác: dòng chảy nay đi RA XA đảo. Trả lời: mô hình cho thấy xưa kia dòng chảy đi VỀ đảo.
+K Đề đòi hai bước theo thứ tự: objection → answered. Đánh số (1), (2) lên từng đáp án.
+#SYN X
+N Zora Neale Hurston published Their Eyes Were Watching God in 1937.
+N The novelist Richard Wright wrote that it had no theme and no message.
+N Hurston wrote the speech of its characters as she had heard people speak in Florida.
+N The book was out of print for most of the thirty years before 1978.
+N Alice Walker wrote an essay about Hurston in 1975.
+N The book is now read in schools throughout the United States.
+Q The student wants to contrast the novel's early reception with its present standing without giving a reason for the change. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Hurston's novel, which Richard Wright once described as having no theme and no message, is now read in schools throughout the United States.
+- Hurston's novel was dismissed by Richard Wright, but after Alice Walker wrote an essay about its author in 1975, it came to be read in schools. || Gợi ý NGUYÊN NHÂN (bài viết của Walker), điều đề bảo đừng làm.
+- Because Hurston wrote the speech of her characters as she had heard it in Florida, her novel was praised by some readers and dismissed by others. || Đưa lý do, và "praised by some" không có trong ghi chú.
+- Hurston's novel, which was published in 1937, was out of print for most of the thirty years before 1978, the period in which Alice Walker wrote about her. || Không nói vị trí HIỆN NAY.
+E Lúc đầu: Wright chê; bây giờ: dạy khắp nước Mỹ. Không có chữ nào chỉ nguyên nhân.
+K Chữ "without" trong đề là bộ lọc: đáp án đủ xưa và nay mà có "after... wrote" hay "because" đều bị loại.

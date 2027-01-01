@@ -1,0 +1,238 @@
+#WIC H
+P Solar cells made from crystals called perovskites can be printed like a newspaper, at low heat and for little money, and in the laboratory they turn sunlight into electricity almost as well as cells of silicon, which must be baked at more than a thousand degrees. Visitors to the laboratory ask why they are not on every roof. The engineers point to the sealed glass box in which the cells are kept. A silicon cell will work for thirty years in rain and frost. What stands between the new cells and the market is neither their price nor their power but their ______.
++ fragility
+- novelty || Mới không phải trở ngại được nêu; hộp kính kín chỉ ra chúng dễ hỏng.
+- expense || "neither their price": chi phí thấp.
+- size || Không nói kích cỡ là vấn đề.
+E Phải giữ trong hộp kính kín, trong khi silicon chịu mưa và sương giá ba mươi năm: chúng DỄ HỎNG.
+K Hai chi tiết cạnh nhau (hộp kín / ba mươi năm ngoài mưa) tạo thành đối lập; từ cần điền gọi tên đối lập ấy.
+#WIC X
+P It would be a mistake to suppose that the marginalia in the old law book, the small notes that six generations of lawyers left at the edges of its pages, were meant as contributions to legal thought. Most of them record who owed money to whom, what the weather was, and, in one case, a low opinion of a judge's singing. Historians nevertheless prize the book for these notes and not for its text, which survives in two hundred copies. What its owners set down idly has turned out to be anything but ______.
++ negligible
+- candid || Các ghi chú rất thẳng thắn; "anything but candid" thành ra trái với đoạn.
+- legible || Không nói chữ khó đọc; vả lại sử gia đọc được.
+- numerous || Sáu thế hệ luật sư cùng ghi thì ghi chú rất NHIỀU; "anything but numerous" trái với đoạn.
+E Viết bâng quơ mà được sử gia quý hơn cả phần chính: hoàn toàn KHÔNG phải thứ vặt vãnh, không đáng kể.
+K "anything but X" = không hề X. Thử thay bằng "not at all X" rồi đọc lại cả câu.
+#WIC X
+P The committee's report on the collapse of the bridge runs to nine hundred pages and names no one. It regrets that certain warnings were not acted upon. It observes that responsibilities had not been clearly assigned. A reader who perseveres will find, on page 714, that the warnings had been sent to the chairman of the committee. Whether the length of the report was intended to inform the public or to ______ it is a question that the report itself does not raise.
++ exhaust
+- alarm || Báo cáo không gây hoảng; nó làm người đọc nản trước khi tới trang 714.
+- entertain || Không có gì giải trí trong lời lẽ hành chính.
+- represent || Không nói ủy ban đại diện cho công chúng.
+E Chi tiết buộc tội nằm ở trang 714, chỉ ai "perseveres" mới thấy: độ dài có thể để làm người ta MỆT mà bỏ cuộc.
+K Từ khóa là "the LENGTH of the report" và "perseveres". Độ dài làm gì được người đọc?
+#WIC X
+P Translators of the poem have long been divided over a word in its last line that can mean either "promise" or "threat." Most choose one and mention the other in a note. The newest translator has written "I give you my word," which an English reader may take in whichever way he is inclined to. Some reviewers call this an evasion. It is better described as a refusal to ______ something that the poet had been at pains to leave open.
++ foreclose
+- obscure || Ngược: thứ "left open" không bị che; dịch giả giữ cho nó mở.
+- commend || Không ai khen ngợi hay giới thiệu điều gì.
+- perpetuate || Dịch giả chính là người TIẾP TỤC giữ sự mơ hồ, nên "refusal to perpetuate" là ngược.
+E Nhà thơ để ngỏ; dịch giả từ chối KHÉP LẠI (foreclose) khả năng ấy.
+K "a refusal to ___ something... left OPEN": chỗ trống phải nghĩa là "đóng lại".
+#WIC H
+P Simultaneous interpreters, who must speak in one language while listening to another, are often asked how they manage to remember so much. They reply that the difficulty lies elsewhere. A German speaker may keep back the verb until the end of a long sentence, and an interpreter who waits for it will have nothing to say for ten seconds and too much to say after that. So she guesses. An experienced interpreter will often have spoken the verb before the speaker does. Her work depends less on memory than on ______.
++ anticipation
+- translation || Dịch là cả công việc; chỗ trống cần kỹ năng cụ thể được tả: đoán trước.
+- repetition || Bà không lặp lại; bà nói TRƯỚC người diễn thuyết.
+- politeness || Không có chi tiết nào về phép lịch sự.
+E "So she guesses... spoken the verb before the speaker does": ĐOÁN TRƯỚC.
+K Cấu trúc "less on A than on B": B là điều cả đoạn vừa minh họa.
+#TSP X
+P The following text is from Christina Rossetti's 1862 poem "Up-Hill." Does the road wind up-hill all the way? / Yes, to the very end. / Will the day's journey take the whole long day? / From morn to night, my friend. // But is there for the night a resting-place? / A roof for when the slow dark hours begin. / May not the darkness hide it from my face? / You cannot miss that inn.
+Q Which choice best describes the overall structure of the text?
++ It presents an exchange in which the answers first confirm how hard the journey will be and then offer assurance about its end.
+- It presents an exchange in which the answers first offer assurance about the journey and then confirm how hard its end will be. || Đảo thứ tự: khó nhọc ở khổ một, trấn an ở khổ hai.
+- It presents an exchange in which the questions grow more doubtful as the answers become more difficult to understand. || Câu trả lời lúc nào cũng rõ ràng, dứt khoát.
+- It presents an exchange in which the speaker who gives the answers gradually admits to having never made the journey. || Không có lời thú nhận nào; người đáp rất chắc chắn.
+E Khổ một: dốc suốt đường, đi cả ngày (khó). Khổ hai: có chỗ nghỉ, "You cannot miss that inn" (yên tâm).
+K Chữ "But" mở khổ hai là bản lề. Gọi tên nội dung mỗi bên bản lề rồi mới đọc đáp án.
+#TSP X
+P When a town widens a crowded road, traffic usually moves faster for a year or two. Then it slows to what it was. Engineers call this induced demand: the better road draws people who used to travel at other hours, by other routes, or not at all. **It would be wrong to say, as some opponents of road building do, that the money has therefore been wasted.** More people are now going where they want to go. But if what the town promised was a shorter trip, it has delivered something else, and it should perhaps have asked whether that was what the town wanted to buy.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It rejects an inference that might be drawn from the preceding sentences before the author qualifies the defense that follows.
+- It rejects an inference that might be drawn from the preceding sentences before the author gives an unqualified defense of road building. || Sau đó có "But if...": tác giả vẫn phê phán lời hứa sai.
+- It introduces an inference that the author draws from the preceding sentences and supports with the observation that follows. || Tác giả nói suy luận ấy là SAI ("It would be wrong to say").
+- It introduces an objection to the idea of induced demand, which the author goes on to show does not describe what happens. || Tác giả chấp nhận hiện tượng induced demand.
+E Câu in đậm bác suy luận "tốn tiền vô ích"; tiếp theo là lời bênh ("More people are now going...") rồi lại thu hẹp ("But if what the town promised...").
+K Theo dõi ba bước: bác bỏ, bênh vực, hạn chế. Đáp án đúng phải chứa cả bước thứ ba.
+#CTC X
+P1 In the years just after smallpox vaccination was introduced, deaths from other childhood diseases also fell. Historian of medicine Beatrix Olanrewaju argues that vaccination did more than protect children from smallpox: it strengthened their resistance to infection in general.
+P2 Parents who took a child to be vaccinated in 1805 were, by that very act, unlike their neighbors. They were more likely to live near a doctor, to trust one, and to be able to lose a day's wages. Their children would have died less often of most things had vaccination never been invented. In the one district where the vaccine was given to every child by order, whoever his parents were, deaths from smallpox fell and deaths from other causes did not.
+Q Based on the texts, how would the author of Text 2 most likely explain the decline in deaths from other diseases that is mentioned in Text 1?
++ It reflects differences between the families that chose vaccination and those that did not, and not an effect of the vaccine.
+- It reflects an effect of the vaccine that was felt only by children whose parents had chosen vaccination freely. || Tác giả không cho rằng vắc-xin có tác dụng khác nhau theo ý muốn cha mẹ; ông phủ nhận tác dụng ấy.
+- It reflects an improvement in medical care that reached every district at about the time that the vaccine was introduced. || Ở quận tiêm bắt buộc, tử vong vì nguyên nhân khác KHÔNG giảm, nên không có cải thiện chung.
+- It reflects mistakes in the records, since deaths from smallpox were often put down to other causes. || Text 2 không nghi ngờ sổ sách.
+E Người chọn tiêm vốn đã khá giả, gần bác sĩ. Nơi tiêm cho MỌI trẻ thì bệnh khác không giảm: khác biệt nằm ở GIA ĐÌNH, không ở vắc-xin.
+K Quận "by order, whoever his parents were" đóng vai trò thí nghiệm: bỏ sự lựa chọn thì hiệu ứng biến mất.
+#CID H
+P The following text is from William Shakespeare's late sixteenth-century play Henry IV, Part 1. Falstaff is about to take part in a battle. FALSTAFF: Can honour set to a leg? no: or an arm? no: or take away the grief of a wound? no. Honour hath no skill in surgery, then? no. What is honour? a word. What is in that word honour? what is that honour? air. A trim reckoning! Who hath it? he that died o' Wednesday. Doth he feel it? no.
+Q Based on the text, what is Falstaff's view of honor?
++ It is of no practical use either to the wounded or to the dead.
+- It is of no practical use unless it is won by a soldier who survives. || Ông không đưa ra ngoại lệ nào cho người sống sót.
+- It is denied to most of the soldiers who have done the most to earn it. || Ông không than phiền về bất công; người chết "hath it" mà không cảm thấy.
+- It is a comfort to the wounded, though it cannot cure them. || "take away the grief of a wound? no": không đỡ được đau.
+E Không nối được chân tay, không bớt đau (người bị thương); người chết thì "Doth he feel it? no".
+#CID X
+P For most of the nineteenth century, an anesthetic was regarded by many surgeons with an unease that is now hard to understand. It was not chiefly that the drugs were dangerous, although they were. A surgeon's reputation had rested on speed: the best of them could take off a leg in under three minutes, and students came with watches. Once the patient slept, there was no reason to hurry, and good reason not to. Qualities that had counted for little, such as patience and neatness, began to count for a great deal, and men who had been famous were found to be merely quick. Few of them said that this was their objection. They spoke of the value of pain.
+Q Based on the text, what does the author suggest about the surgeons who spoke of the value of pain?
++ They gave a reason for their opposition that concealed a concern about their own standing.
+- They gave a reason for their opposition that was accepted by students who admired their speed. || Không nói học trò tin lý lẽ ấy.
+- They opposed anesthetics because the drugs were more dangerous than patients had been told. || "not chiefly that the drugs were dangerous".
+- They opposed anesthetics because they had seen that patience and neatness had little value in surgery. || Ngược: các phẩm chất này nay lại được coi trọng, và đó là mối lo của họ.
+E "Few of them said that this was their objection. They spoke of the value of pain": lý do nói ra khác lý do thật, là danh tiếng dựa vào tốc độ.
+K Hai câu cuối tách điều họ NGHĨ khỏi điều họ NÓI. Tìm đáp án có cả hai.
+#COT X
+P A wandering albatross may spend five years at sea before it first returns to land. Ecologist Solveig Amundsen has shown that young birds reared on an island overrun by mice, which bite them in the nest, are less likely than others to come back. She maintains that the injured birds survive in the usual numbers and that their experience leads them to settle elsewhere. A colleague maintains that they simply die at sea.
+Q Which finding, if true, would most directly support Amundsen's position over her colleague's?
++ Birds that had been bitten as chicks were found nesting on distant islands about as often as unbitten birds were found nesting on the island of their birth.
+- Birds that had been bitten as chicks were lighter when they left the nest than birds of the same age that had not been bitten. || Nhẹ cân hơn lại nghiêng về phía đồng nghiệp (dễ chết).
+- After the mice had been removed from the island, a larger proportion of the young birds that were reared there came back to it. || Cả hai giả thuyết đều dự đoán điều này: không bị cắn thì không chết VÀ cũng không bỏ đi.
+- Some birds that had not been bitten as chicks were found nesting on islands other than the one on which they had been reared. || Nói về chim KHÔNG bị cắn, không cho biết số phận chim bị cắn.
+E Chim bị cắn vẫn sống, chỉ làm tổ ở đảo khác, với tỉ lệ ngang chim bình thường quay về: không phải chết.
+K Hỏi từng đáp án: đồng nghiệp có giải thích được không? Đáp án về "bỏ chuột đi" cả hai đều giải thích được nên vô dụng.
+#COT X
+P "The Wild Swans at Coole" is a 1917 poem by William Butler Yeats in which the speaker, now older, watches the swans on a lake that he first visited nineteen years before. A student claims that the speaker sees the swans as having been spared the effects of time.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Unwearied still, lover by lover, / They paddle in the cold / Companionable streams or climb the air; / Their hearts have not grown old"
+- "All's changed since I, hearing at twilight, / The first time on this shore, / The bell-beat of their wings above my head, / Trod with a lighter tread." || Nói thời gian đã đổi thay NGƯỜI NÓI, không nói về thiên nga.
+- "But now they drift on the still water / Mysterious, beautiful" || Tả thiên nga đẹp, không nhắc gì tới thời gian.
+- "The trees are in their autumn beauty, / The woodland paths are dry, / Under the October twilight the water / Mirrors a still sky" || Tả cảnh mùa thu, không có thiên nga.
+E "Unwearied STILL" và "Their hearts have NOT GROWN OLD": thời gian không chạm tới chúng.
+K Claim nói về THIÊN NGA và THỜI GIAN. Bẫy mạnh nhất có thời gian nhưng chủ thể là "I".
+#COQ X
+T Average Scores of Students on Two Tests of the Same Difficulty
+R Group|Number of students|First test|Second test
+R Lowest scorers on the first test, tutored|40|41|55
+R Lowest scorers on the first test, not tutored|40|42|53
+R Highest scorers on the first test, not tutored|40|91|84
+P A school gave extra lessons to forty of its weakest students and was delighted when their average rose by 14 points. A mathematics teacher asked for two more groups to be examined before the lessons were bought for everyone. A student whose score on one test is unusually low, she explained, has probably been unlucky as well as weak, and his next score is likely to be nearer to the middle; the same holds, in the other direction, for a student whose score is unusually high. Much of the rise, she suspected, had nothing to do with the lessons. The results bore her out: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the weakest students who were not tutored rose by 11 points, and the strongest students fell by 7.
+- the weakest students who were tutored rose by 14 points, and the strongest students fell by 7. || Mức tăng của nhóm CÓ kèm là điều đang bị nghi ngờ, không phải bằng chứng cho bà.
+- the weakest students who were tutored scored 55 on the second test, and those who were not tutored scored 53. || Hai điểm cuối gần nhau nhưng không cho thấy MỨC TĂNG và thiếu chiều ngược lại ở nhóm giỏi.
+- the weakest students still scored about 30 points below the strongest on the second test, whether or not they had been tutored. || Khoảng cách yếu - giỏi không phải điều bà bàn tới.
+E Không kèm mà vẫn tăng 11 (42→53); nhóm giỏi không làm gì mà giảm 7 (91→84): điểm tự trôi về giữa, cả hai chiều.
+K Lời giải thích của bà có hai chiều ("the same holds, in the other direction"). Cần hai nhóm KHÔNG được kèm, mỗi nhóm một chiều.
+#INF X
+P Among the Dead Sea Scrolls are pieces of a list, scratched on copper, of sixty-four places in which enormous amounts of gold and silver are said to be hidden. None of it has been found. Some scholars conclude that the list is a work of imagination. Others reply that stories are seldom written in the style of a receipt, with no hero and no adventure, and that copper was costly and very hard to write on. A third possibility is less often mentioned. Nobody makes a list of hiding places for a treasure that he expects to go and fetch the following week. The absence of the treasure is a difficulty for those who think the list genuine only if they also assume that ______
+Q Which choice most logically completes the text?
++ no one who could read it ever came back to use it.
+- no one but its author believed that the treasure existed. || Nếu chỉ tác giả tin thì danh sách nghiêng về tưởng tượng, không phải điều người tin nó là thật phải giả định.
+- no one would have gone to the expense of writing a story on copper. || Đây là lý lẽ của phe "thật", không phải giả định biến việc thiếu kho báu thành khó khăn.
+- no one has searched for the treasure in the right places since the list was found. || Nếu chưa ai tìm đúng chỗ thì thiếu kho báu KHÔNG còn là khó khăn; câu cần điều ngược lại.
+E Nếu đã có người quay lại lấy rồi thì kho báu vắng mặt là chuyện thường. Nó chỉ thành "khó khăn" khi giả định CHƯA ai quay lại lấy.
+K Cấu trúc "X is a difficulty ONLY IF they assume Y": Y là giả định mà nếu bỏ đi thì X hết khó hiểu. Thử phủ định từng đáp án.
+#INF X
+P Speakers of a creole, a language that grew up among people who had no other in common, are sometimes told that their grammar is a simplified form of the grammar of the colonizers. Linguists have shown that it is not simpler. In one creole, a speaker must choose among four forms of a verb where a speaker of French has two. But the habit of comparison dies hard, and even this defense of the creole accepts the terms of the attack. It supposes that a language with fewer verb forms would have been the poorer for it. Mandarin has none at all. What the defenders ought to have asked is not how many forms the creole has but ______
+Q Which choice most logically completes the text?
++ why the number of forms should be thought to measure the worth of a language.
+- why speakers of French were not aware of how many forms the creole has. || Vẫn nằm trong khuôn khổ đếm số dạng.
+- whether the creole had more forms at the time when it first grew up. || Vẫn là đếm, chỉ đổi thời điểm.
+- whether Mandarin might have lost its forms in the same way that the creole did. || Tiếng creole không mất dạng nào; và câu hỏi này không phá khuôn khổ so sánh.
+E "accepts the terms of the attack": lỗi là chấp nhận ĐẾM DẠNG làm thước đo. Phải hỏi vì sao thước đo ấy có giá trị.
+K Mẫu "not A but B" khi A là câu hỏi sai: B phải chất vấn GIẢ ĐỊNH của A, không được là một phiên bản khác của A.
+#BOU H
+P Saunas in Finland used to be places where one did a good deal more than sweat. Meat was smoked in them, clothes were washed in them, and, since the smoke made them the cleanest rooms on the farm, children were born in ______ even now, a guest who has been invited into the sauna is expected to behave as he would in church.
++ them;
+- them, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- them || Hai câu dính liền.
+- them, for, || Dấu phẩy sau "for" cắt liên từ khỏi mệnh đề của nó.
+E Hai câu độc lập trọn vẹn: nối bằng dấu chấm phẩy. Các dấu phẩy trước đó chỉ tách ba vế của danh sách.
+#BOU X
+P Of the four scientists whose names are on the paper, one had built the instrument, one had made the measurements, and one had found the error that nearly sank the whole ______ the fourth, as far as anyone could remember, had been on vacation.
++ project;
+- project, || Nối thêm một mệnh đề độc lập mới bằng dấu phẩy là sai; danh sách đã khép bằng "and one...".
+- project: || Câu sau không giải thích hay nêu chi tiết của câu trước mà thêm một vế đối lập.
+- project || Hai câu dính liền.
+E Danh sách ba người đã khép lại với "and one"; "the fourth... had been on vacation" là câu độc lập mới: dấu chấm phẩy.
+K Chữ "and" trước mục cuối cho biết danh sách đã kết thúc. Mọi thứ sau đó là câu mới.
+#BOU X
+P The question of who should be allowed to see the letters, which the poet had asked her sister to burn and which her sister, after some years of ______ sold, was settled by a court that seems not to have read them.
++ hesitation,
+- hesitation || Cụm chen "after some years of hesitation" mở bằng dấu phẩy nên phải đóng bằng dấu phẩy.
+- hesitation; || Dấu chấm phẩy cắt "her sister" khỏi động từ "sold".
+- hesitation: || Dấu hai chấm không thể chen giữa chủ ngữ "her sister" và động từ "sold".
+E "which her sister, [after some years of hesitation], sold": cụm chen cần đủ hai dấu phẩy.
+K Gỡ từng lớp: câu chính "The question... was settled by a court"; lớp một "which... burn and which her sister sold"; lớp hai là cụm thời gian.
+#BOU H
+P Three things are needed if a stone arch is to stand without ______ stones cut to fit closely, sides heavy enough not to be pushed apart, and a last stone, the keystone, to hold all the others in their places.
++ mortar:
+- mortar, || Danh sách giải thích "Three things" cần dấu hai chấm.
+- mortar; || Sau dấu chấm phẩy phải là câu đầy đủ; ở đây là danh sách.
+- mortar. These are, || Dấu phẩy sau "These are" cắt động từ khỏi danh sách.
+E Câu đầu trọn vẹn và hứa "Three things"; dấu hai chấm mở danh sách.
+#FSS H
+P Neither the barometer that the captain consulted each morning nor the old sailors whose knees, they said, had never been wrong ______ any warning of the wind that struck on the ninth.
++ were able to give
+- was able to give || Với "neither... nor", động từ theo chủ ngữ gần hơn: "the old sailors" (số nhiều).
+- has been able to give || Số ít và sai thì.
+- being able to give || Không phải động từ chia thì; câu thiếu động từ chính.
+E "Neither A nor B": động từ hợp với B = "the old sailors", số nhiều: "were".
+#FSS X
+P Written in haste, printed with forty errors, and withdrawn by its author within a month, ______ for reasons that she never ceased to resent.
++ the pamphlet became the best known of Adeline Marsh's works
+- Adeline Marsh became best known for the pamphlet || Người không được "written" hay "printed with forty errors".
+- the fame of the pamphlet exceeded that of Adeline Marsh's other works || "the fame" không phải thứ được viết và in.
+- it was for the pamphlet that Adeline Marsh became best known || "it" trong cấu trúc nhấn mạnh không chỉ cuốn sách nhỏ.
+E Ba phân từ "Written... printed... withdrawn" phải bổ nghĩa cho cuốn sách nhỏ: "the pamphlet" đứng ngay sau dấu phẩy.
+K Đáp án "the fame of the pamphlet" là bẫy: đúng đề tài nhưng danh từ chính là "fame".
+#FSS H
+P The bees that were moved to the northern field produced less honey than ______ in the southern field, although both groups had been given the same number of hives.
++ those that had been left
+- that which had been left || "that" số ít; "bees" là số nhiều.
+- the southern field had been left || So sánh lệch: ong với cánh đồng, và câu thành vô nghĩa.
+- it had been left || "it" không có từ nào để thay thế và phá so sánh.
+E So ong với ong: "The bees that were moved... than THOSE that had been left...".
+#TRA H
+P El Niño, a warming of the eastern Pacific, returns every few years, and when it does, the fishing off Peru is ruined. Fishermen there knew the pattern centuries before scientists did. They did not know that in the same months the rains fail in Indonesia and come too heavily in Kenya. ______ nobody knew it until the 1920s, when Gilbert Walker, going through weather records from every corner of the British Empire, noticed that distant places rose and fell together like the two ends of a seesaw.
++ For that matter,
+- For this reason, || Việc ngư dân không biết không phải nguyên nhân khiến không ai biết.
+- On the contrary, || Câu sau không phủ nhận câu trước; nó MỞ RỘNG: không riêng ngư dân.
+- Until then, || Lặp và mâu thuẫn với "until the 1920s" ngay sau.
+E Ngư dân không biết; mà nói cho đúng thì CHẲNG AI biết: "For that matter" mở rộng nhận xét vừa nêu.
+#TRA X
+P Hanging from its two ends, a chain takes the curve in which every link is pulled and none is pushed. Robert Hooke saw in the 1670s that if the curve were turned upside down and made of stone, every stone would be pushed and none would be pulled, which is exactly what stone can bear. The architect Antoni Gaudí designed a church with the help of this idea. He did not calculate its arches. ______ he hung strings and small bags of sand from a ceiling, looked at the result in a mirror, and built what he saw.
++ Instead,
+- Nevertheless, || Treo dây không xảy ra MẶC DÙ ông không tính; nó thay thế cho việc tính.
+- Otherwise, || Không có điều kiện "nếu không thì" ở đây.
+- Afterward, || Không phải bước tiếp theo sau một việc đã làm; ông KHÔNG tính toán.
+E "He did not calculate" rồi nêu cách ông làm thay: THAY VÀO ĐÓ.
+K Câu phủ định ("did not") + hành động khác cho cùng mục đích = "Instead".
+#TRA X
+P The city has been praised for planting ten thousand trees in a single spring. The praise is deserved, as far as it goes. A tree that has just been planted needs water twice a week for two summers, and the city has set aside money for planting and none for watering. ______ if the past is a guide, a third of the trees will be dead before the mayor who planted them is up for reelection, and there will be room to plant ten thousand more.
++ Accordingly,
+- Even so, || Cây chết là HỆ QUẢ của việc không có tiền tưới, không phải điều xảy ra bất chấp nó.
+- In the same spirit, || Việc cây chết không cùng "tinh thần" với hành động nào.
+- At the same time, || Hai việc không song song; việc sau là kết quả của việc trước.
+E Không có tiền tưới → cây sẽ chết: quan hệ nguyên nhân, kết quả.
+K Giọng mỉa mai dễ làm ta tìm từ tương phản. Bỏ giọng đi, chỉ hỏi câu sau SUY RA từ câu trước hay TRÁI với nó.
+#SYN X
+N A palimpsest is a page from which the first writing was scraped off so that it could be used again.
+N In the thirteenth century, a monk erased a copy of works by Archimedes and wrote prayers over it.
+N Parchment was expensive, and the monk probably did not know what he was erasing.
+N One of the erased works, The Method, survives in no other copy in Greek.
+N Since the prayer book was valued by the Church, it was kept safe for centuries.
+N Scientists later used special light to read the erased words.
+Q The student wants to make the point that the act that damaged a text also helped it to survive. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The monk who erased The Method wrote prayers over it, and because the prayer book was valued by the Church, the only Greek copy of the work was kept safe for centuries.
+- The monk who erased The Method probably did not know what he was erasing, but scientists have since used special light to read the words that he removed. || Nói hư hại được KHẮC PHỤC nhờ khoa học, không nói chính việc xóa giúp nó sống sót.
+- The Method, a work by Archimedes that survives in no other copy in Greek, was erased in the thirteenth century by a monk who needed parchment, which was expensive. || Chỉ có phần gây hại và lý do.
+- A palimpsest such as the one that contains The Method is a page that was used again after the first writing on it had been scraped off, since parchment was expensive. || Chỉ là định nghĩa kèm lý do.
+E Việc gây hại (xóa, viết kinh đè lên) = chính lý do được giữ gìn (sách kinh được Giáo hội quý).
+K Cần MỘT hành động có hai hậu quả trái nhau. Bẫy "special light" kể một hành động KHÁC cứu văn bản.
+#SYN X
+N The philosopher Mary Midgley published her first book when she was fifty-nine.
+N She said that she was glad to have waited, because she had not known what she thought before then.
+N She went on to publish more than fifteen books.
+N Her last book appeared in 2018, the year in which she died at ninety-nine.
+N Reviewers often praised the clearness of her style.
+N She had raised three sons before she returned to teaching.
+Q The student wants to challenge the assumption that Midgley's late start was a misfortune, using her own view of it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Midgley, who was fifty-nine when her first book was published, said that she was glad to have waited, since she had not known before then what she thought.
+- Although Midgley was fifty-nine when her first book was published, she went on to publish more than fifteen, the last of them in the year in which she died. || Bác định kiến bằng THÀNH TÍCH, không bằng lời của bà.
+- Midgley raised three sons before she returned to teaching, which explains why she was fifty-nine when her first book was published. || Giải thích sự muộn, không nói nó hay hay dở; quan hệ "explains" cũng không có trong ghi chú.
+- Reviewers often praised the clearness of Midgley's style, which shows that she had been right to wait until she was fifty-nine to publish a book. || Dùng ý của nhà phê bình và tự rút ra kết luận, không phải quan điểm của bà.
+E "using her own view of it": phải có lời bà ("glad to have waited") kèm lý do.
+K Có ba đáp án bênh vực việc bắt đầu muộn; chỉ một dùng đúng NGUỒN mà đề đòi.

@@ -1,0 +1,218 @@
+#WIC E
+P Every morning the baker puts one loaf in a paper bag and leaves it on the back step. He has never said who it is for. By the time he opens the shop, the bag is always ______, and folded neatly under a stone. The girl who works for him has offered to hide behind the wall and find out who comes. He told her that she would do nothing of the kind.
++ empty
+- heavy || Nếu còn nặng thì bánh chưa được lấy.
+- expensive || Giá tiền của túi giấy không liên quan.
+- wet || Không có chi tiết nào về nước hay mưa.
+E Túi được gấp gọn dưới hòn đá, và có người đến lấy bánh → túi RỖNG.
+#WIC E
+P A manta ray can be as wide as a small airplane, but divers who swim near one have little to fear. It has no sting in its tail, and it feeds on animals so small that they can hardly be seen. Mantas even seem to enjoy the bubbles that divers make, and sometimes they turn in slow circles above them. In spite of its size, the manta is quite ______.
++ harmless
+- invisible || Con vật rộng như máy bay nhỏ thì không vô hình.
+- tiny || Ngược với "as wide as a small airplane".
+- angry || Chúng lượn quanh bong bóng, không có vẻ giận dữ.
+E Không có ngòi, ăn sinh vật li ti, thợ lặn không phải sợ → VÔ HẠI.
+#WIC E
+P Learning to ride a bicycle takes some people a day and others a month, but hardly anyone ever has to learn it twice. A woman of seventy who has not touched a bicycle since she was a girl can get on, shake a little, and ride away. She may not be able to explain how she does it. Her body simply ______.
++ remembers
+- complains || Bà đi được, không nói cơ thể đau.
+- refuses || Ngược: cơ thể làm được ngay.
+- grows || Không nói về lớn lên.
+E Không ai phải học hai lần; 70 tuổi vẫn đi được → cơ thể NHỚ.
+#WIC M
+P For many years the farmers of the valley sold their milk to a single company, which paid them whatever it liked. Then eleven of them built a small cheese factory together. The company's buyer laughed at it. Within three years, nearly half of the farmers had joined, and the company had raised its price twice. Having somewhere else to go made the farmers far more ______ than they had been.
++ powerful
+- isolated || Họ tập hợp lại, không bị cô lập.
+- generous || Không nói họ cho ai thứ gì.
+- forgetful || Không liên quan.
+E Có chỗ bán khác → công ty phải tăng giá hai lần → nông dân có SỨC MẠNH hơn.
+#WIC M
+P My father plays backgammon in the park with a man whose name he does not know. They have met at the same stone table every Saturday for nine years. They greet each other, they play until five, and the one who has lost puts the pieces away. They have never asked each other a question. My mother thinks that this is sad. My father says that it is the most ______ friendship he has: nobody has ever had to apologize.
++ peaceful
+- recent || Đã chín năm.
+- talkative || Hai người không hỏi nhau câu nào.
+- profitable || Không có chi tiết về tiền.
+E "nobody has ever had to apologize" → tình bạn YÊN BÌNH nhất.
+#TSP E
+P Why do we see faces in things that have none? A car seems to smile, and the front of a house seems surprised. Scientists think that our brains are built to find faces quickly. A baby who notices a face can get help, and an adult who notices one in the bushes may avoid an enemy. Seeing a face that is not there costs us nothing. Missing one that is there could cost a great deal.
+Q Which choice best states the main purpose of the text?
++ To explain a common experience
+- To give advice to new parents || Em bé chỉ là một ví dụ.
+- To describe an unusual house || Ngôi nhà chỉ là một ví dụ.
+- To correct a mistake about cars || Không ai hiểu sai về ô tô.
+E Mở bằng câu hỏi "Why do we see faces…?" rồi trả lời → GIẢI THÍCH một trải nghiệm quen thuộc.
+#TSP M
+P For two hundred years, people who studied earthquakes in Japan wrote down the date of every strong one. **They also wrote down what the catfish had been doing.** According to an old belief, a giant catfish lived under the islands and shook them when it moved, and so the small ones in the rivers were watched carefully. Nobody today expects a fish to give a warning. But the dates that were written beside the notes about the fish are still used by scientists.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It introduces a practice that the text then explains by describing a belief.
+- It presents a discovery that modern scientists have been able to confirm. || "Nobody today expects a fish to give a warning".
+- It gives a reason that the dates of the earthquakes are no longer trusted. || Ngày tháng vẫn được dùng.
+- It describes a method that the text recommends to people who live near rivers. || Không có lời khuyên nào.
+E Câu in đậm nêu việc lạ (ghi cả chuyện cá trê); câu sau giải thích bằng niềm tin cũ.
+#CTC M
+P1 A school that gives its students an hour of homework every night is doing them a favor. Skills fade unless they are practiced, and there is never enough time in class for everyone to practice as much as they should. At home, a student can work slowly and think.
+P2 Two teachers in the same school gave the same lessons. One gave homework every night, and the other gave none but spent the first ten minutes of each class on practice. At the end of the year, the two classes did equally well on the test.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim about practice in Text 1?
++ By saying that the practice that students need may not have to take place at home
+- By saying that students who practice a skill often forget it as quickly as others do || Text 2 cho thấy luyện trên lớp có tác dụng, không nói luyện là vô ích.
+- By saying that teachers who give homework do not explain their lessons as clearly || "gave the same lessons".
+- By saying that an hour of homework every night is not long enough to make a difference || Text 2 không nói nên tăng bài về nhà.
+E Lớp luyện 10 phút TRÊN LỚP học tốt ngang lớp có bài về nhà → luyện tập không nhất thiết phải ở nhà.
+#CID E
+P The following text is from William Wordsworth's 1807 poem "Resolution and Independence." The speaker is walking on the moors after a stormy night. / All things that love the sun are out of doors; / The sky rejoices in the morning's birth; / The grass is bright with rain-drops;—on the moors / The hare is running races in her mirth
+Q Based on the text, what is the morning like?
++ It is sunny, and the animals seem happy.
+- It is still raining, and the sky is dark. || Chỉ còn giọt mưa trên cỏ; "love the sun", trời "rejoices".
+- It is so hot that the hare stays in the shade. || Thỏ đang chạy đua.
+- It is quiet, because nothing has come outside. || "All things… are out of doors".
+E "love the sun", "rejoices", thỏ chạy "in her mirth" (vui) → nắng và muôn loài vui.
+#CID M
+P A waiter in a busy café can carry six orders in his head without a mistake. Ask him about one of them five minutes after the bill has been paid, and he may not be able to tell you whether it was fish or soup. Psychologist Bluma Zeigarnik, who studied this in the 1920s, found that people remember tasks that have been interrupted better than those that they have completed. An open task seems to keep asking for our attention.
+Q Which choice best states the main idea of the text?
++ A task tends to stay in the mind until it is done.
+- Waiters have better memories than most other people do. || Người phục vụ chỉ là ví dụ; trả tiền xong thì quên.
+- People who are often interrupted finish fewer tasks. || Nói về nhớ, không nói số việc hoàn thành.
+- It is easier to remember what was eaten than who ate it. || Không có so sánh này.
+E Chưa xong → nhớ; xong → quên. Ý chính: việc ở lại trong đầu CHO TỚI KHI xong.
+#COT E
+P Lemon trees have sharp thorns when they are young, and many of them lose their thorns as they grow tall. Gardener Inés Molina thinks that the thorns protect young trees from animals that would eat the leaves. A tall tree does not need them, she says, because its leaves are too high for a goat to reach.
+Q Which finding, if true, would most directly support Molina's idea?
++ Goats ate far more leaves from young trees whose thorns had been cut off than from young trees with thorns.
+- Goats ate more leaves from lemon trees than from orange trees that were growing in the same field. || So hai loại cây, không so có gai và không gai.
+- Young trees with many thorns gave more lemons when they were older than young trees with few thorns did. || Nói về số quả.
+- Young trees grew thorns more quickly in warm weather than they did when the weather was cool. || Nói về thời tiết.
+E Gai BẢO VỆ lá: bỏ gai thì dê ăn nhiều hơn hẳn.
+#COT M
+P "The Highwayman" is a 1906 poem by Alfred Noyes. A student claims that Noyes uses comparisons to make the night itself seem wild and ghostly.
+Q Which quotation from "The Highwayman" most effectively illustrates the student's claim?
++ "The moon was a ghostly galleon tossed upon cloudy seas."
+- "He'd a French cocked-hat on his forehead, a bunch of lace at his chin" || Tả quần áo của nhân vật, không tả đêm.
+- "And the highwayman came riding— / Riding—riding— / The highwayman came riding, up to the old inn-door." || Kể việc, không có phép so sánh.
+- "He whistled a tune to the window, and who should be waiting there / But the landlord's black-eyed daughter" || Kể cuộc gặp, không tả đêm.
+E So sánh: mặt trăng = con tàu ma bị sóng mây xô đẩy → đêm vừa dữ dội vừa ma quái.
+#COQ E
+T Books Borrowed from the Town Library in One Week
+G bar
+R Day|Books
+R Monday|45
+R Tuesday|50
+R Wednesday|48
+R Thursday|110
+R Friday|52
+P The town library is open on weekdays, and it has enough money for one evening a week. For a month it tried staying open until nine on a different day each week. Then it chose one day and kept to it. A visitor who looks at the number of books borrowed in the week shown can guess which day the library chose, because ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ people borrowed 110 books on Thursday and no more than 52 on any other day.
+- people borrowed 52 books on Friday, which was the last day of the week shown. || Thứ Sáu không khác các ngày thường.
+- people borrowed fewer books on Monday than they did on Tuesday or Wednesday. || Đúng nhưng không chỉ ra ngày mở buổi tối.
+- people borrowed about the same number of books on each of the five days. || Sai: thứ Năm gấp đôi.
+E Ngày mở đến 9 giờ tối sẽ có nhiều sách mượn hơn hẳn: thứ Năm 110 so với tối đa 52.
+#INF E
+P Voles are small animals, like mice, that live in fields. Owls hunt them. In some years there are ten times as many voles in the valley as in others, and nobody is sure why. In a year with many voles, an owl may raise six or seven chicks. In a year with few of them, it may raise only one, or none at all. This suggests that the number of chicks that an owl raises depends on ______
+Q Which choice most logically completes the text?
++ how much food it can find.
+- how old the two parents are. || Không có dữ kiện về tuổi.
+- how many other owls live nearby. || Không nói về cú khác.
+- how warm the winter has been. || Không nói về thời tiết.
+E Nhiều chuột đồng (thức ăn) → nhiều cú con; ít → ít hoặc không có.
+#INF M
+P The letters on a keyboard are not in the order of the alphabet, and people have designed other arrangements that are said to be faster. In one test, typists who had used the usual keyboard for years were given a new one. After a month of daily practice, they were a little faster than they had been on the old one. Then the typists in a second group were given the same amount of extra practice on the old keyboard. They, too, became a little faster, and by just as much. The improvement in the first group was therefore probably caused by ______
+Q Which choice most logically completes the text?
++ the additional practice and not by the new keyboard.
+- the new keyboard and not by the additional practice. || Nhóm dùng bàn phím cũ cũng nhanh lên y như vậy.
+- the years that they had spent typing before the test. || Những năm đó có trước, không giải thích phần tăng thêm.
+- a mistake in the way that their speed was measured. || Không có dấu hiệu đo sai.
+E Hai nhóm tăng như nhau; điểm chung là LUYỆN THÊM, không phải bàn phím.
+#BOU E
+P Sandpaper is not made of ______ grains stuck to the paper are usually bits of a much harder material, such as the one used in grinding wheels. Long ago, people rubbed wood smooth with dried sharkskin.
++ sand. The
+- sand, the || Nối hai câu bằng dấu phẩy.
+- sand the || Thiếu dấu câu.
+- sand and, the || Dấu phẩy đặt sai sau "and".
+E Hai câu độc lập → dấu chấm.
+#BOU E
+P For the picnic, my cousins brought cold noodles, a kite with a broken ______ and a dog that did not belong to any of them.
++ tail,
+- tail; || Danh sách dùng dấu phẩy thì phải dùng đều.
+- tail: || Hai chấm không đứng giữa danh sách.
+- tail. || Cắt câu thành mảnh.
+E Danh sách ba thứ: noodles, a kite…, and a dog.
+#BOU M
+P Tasmania, a large island south of the Australian ______ is home to an animal that screams, smells terrible, and can bite through bone.
++ mainland,
+- mainland || Thiếu dấu phẩy đóng phần chú thích.
+- mainland; || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- mainland, it || Thừa chủ ngữ "it".
+E Phần chú thích "a large island south of…" nằm giữa hai dấu phẩy.
+#BOU M
+P Nobody in the village knew how to read music, so when the old organ player ______ had to learn his songs by listening to the one recording that he had left.
++ died, they
+- died they || Thiếu dấu phẩy sau mệnh đề "when…".
+- died; they || Chấm phẩy không đứng sau mệnh đề phụ.
+- died. They || Để lại mảnh câu "so when the old organ player died."
+E "when the old organ player died" là mệnh đề phụ đứng trước → dấu phẩy, rồi mệnh đề chính "they had to learn".
+#FSS E
+P Every year, the men who paint the great red bridge ______ at one end, and by the time they reach the other, it is almost time to begin again. The paint keeps the salt air from eating the steel.
++ start
+- starts || Chủ ngữ "the men" số nhiều.
+- starting || Không phải động từ chính.
+- has started || Số ít.
+E Chủ ngữ: the men (who paint…) → START.
+#FSS M
+P Last night, while the rest of the family ______ dinner, my little brother quietly fed his carrots to the cat, who did not want them either.
++ was eating
+- is eating || Hiện tại, trong khi "last night… fed".
+- will be eating || Tương lai.
+- has been eating || Không đi với mốc "last night".
+E Việc đang diễn ra trong quá khứ khi việc khác xảy ra → WAS EATING.
+#FSS M
+P A museum guide should speak clearly, but ______ should also know when to stop talking and let people look. The best ones say very little in front of the best pictures.
++ he or she
+- they're || = they are, sai ngữ pháp.
+- one of them || Không rõ "them" là ai.
+- it || "A museum guide" là người.
+E "A museum guide" số ít, chỉ người → he or she.
+#TRA E
+P Most plants in the garden bloom every year. ______ the century plant waits for twenty years or more, sends up a single stem as tall as a house, flowers once, and dies. Neighbors often come to take a picture of it.
++ In contrast,
+- For example, || Cây này không phải ví dụ của cây nở hoa hằng năm.
+- Therefore, || Không phải kết quả.
+- In the same way, || Hai kiểu nở hoa khác hẳn nhau.
+E Cây khác: nở hằng năm. Cây này: nở một lần rồi chết → đối lập.
+#TRA M
+P The harbor at the end of the lake freezes in December. ______ the fishermen pull their boats onto the shore, turn them over, and do not touch them again until April. In the meantime, they cut holes in the ice and fish through those.
++ For this reason,
+- However, || Kéo thuyền lên là hợp lý vì nước đóng băng, không trái ngược.
+- For instance, || Không phải ví dụ.
+- Likewise, || Không giống nhau mà là nguyên nhân – kết quả.
+E Cảng đóng băng → VÌ THẾ họ kéo thuyền lên bờ.
+#TRA M
+P To make corduroy, a machine weaves extra threads into the cloth in long loops. Blades then cut the loops open. ______ the cloth is brushed, so that the cut ends stand up in soft, straight lines. It is those lines that whistle when a person in corduroy trousers walks down a quiet hall.
++ Finally,
+- Instead, || Chải là bước tiếp theo, không thay cho bước trước.
+- Even so, || Không có ý trái ngược.
+- For example, || Không phải ví dụ.
+E Ba bước: dệt → cắt → CUỐI CÙNG chải.
+#SYN E
+N Hokkaido is the northernmost of the main islands of Japan.
+N Red-crowned cranes live there all year.
+N By the 1920s, hunting had left only about twenty of them on the island.
+N In the winter of 1952, farmers began to feed the cranes corn.
+N Today there are more than a thousand.
+Q The student wants to show how much the number of cranes on the island has grown. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ There were only about twenty red-crowned cranes on Hokkaido by the 1920s, but today there are more than a thousand.
+- Red-crowned cranes live all year on Hokkaido, which is the northernmost of the main islands of Japan. || Không có con số.
+- In the winter of 1952, farmers on Hokkaido began to feed corn to the red-crowned cranes that live there. || Nói việc cho ăn, không nói số lượng tăng bao nhiêu.
+- Today there are more than a thousand red-crowned cranes on Hokkaido, where farmers feed them in winter. || Chỉ có số hiện nay, thiếu số lúc trước nên không thấy tăng bao nhiêu.
+E Muốn cho thấy TĂNG BAO NHIÊU phải có cả hai mốc: khoảng 20 → hơn 1.000.
+#SYN M
+N A banjo is a string instrument whose body is covered with a stretched skin, like a drum.
+N Enslaved Africans in the Caribbean and North America made the first banjos in the 1600s.
+N They were modeled on instruments from West Africa.
+N Many people today think of the banjo as the instrument of white country musicians.
+N Musician Rhiannon Giddens plays and teaches the older Black music for the banjo.
+Q The student wants to correct a common misunderstanding about the origin of the banjo. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although many people think of the banjo as the instrument of white country musicians, enslaved Africans made the first ones, modeling them on West African instruments.
+- The banjo, whose body is covered with a stretched skin like that of a drum, is played today by many country musicians and by Rhiannon Giddens. || Không nói nguồn gốc.
+- Rhiannon Giddens plays and teaches the older Black music for the banjo, an instrument that many people think of as belonging to country musicians. || Có quan niệm phổ biến nhưng chưa nói ai làm ra đàn.
+- The first banjos were made in the Caribbean and North America in the 1600s, and their bodies were covered with a stretched skin. || Không nêu điều người ta hiểu sai.
+E Sửa hiểu lầm = nêu điều người ta TƯỞNG + sự thật về NGUỒN GỐC.

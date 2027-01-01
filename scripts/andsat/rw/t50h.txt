@@ -1,0 +1,228 @@
+#WIC H
+P Fernand Braudel wrote his history of the Mediterranean from memory, in a prison camp, in school notebooks that he mailed to a friend. Six hundred pages went by before a king died. He began with the mountains, and passed from there to the winds, the price of wheat, and the number of days that a letter needed to cross the sea. Battles and treaties came last. They were, he said, the foam that the tides of history carry on their strong backs. Reviewers who were used to foam complained that nothing happened in the book. He might have answered that they had mistaken the ______ for the sea.
++ surface
+- shore || Hình ảnh là bọt nước và biển, không phải bờ.
+- storm || Chiến trận là "foam", không phải cơn bão; lời đáp phải theo đúng hình ảnh bọt trên mặt nước.
+- voyage || Không nằm trong hình ảnh bọt – thủy triều.
+E Sự kiện = bọt trên MẶT nước; lịch sử thật = biển sâu bên dưới. Nhà phê bình nhầm bề mặt với biển.
+#WIC H
+P When the surgeon's memoir appeared, other doctors were struck by how much room she had given to her failures. There were eleven of them, each with a chapter, and each was told without excuse. Her successes, which ran to thousands, were dismissed in a sentence: the patients had been strong. Some readers took this for false modesty. But those who had worked beside her said that the book was merely accurate about where she had learned her trade. To her, a success was pleasant and ______, for it had nothing to say about what she should do differently next time.
++ uninstructive
+- undeserved || Bà nói bệnh nhân khỏe, nhưng vế sau "nothing to say about what she should do differently" hỏi về bài học, không về công trạng.
+- unrepeatable || Hàng nghìn ca thành công thì rõ ràng là lặp lại được.
+- unrecorded || Có ghi, dù chỉ một câu; và vế sau không nói về ghi chép.
+E "it had nothing to say about what she should do differently" → thành công KHÔNG DẠY được gì.
+#WIC H
+P The river in the old treaty was a border because it did not move. Two kingdoms had quarreled for a century about fields and forests, and a line of water seemed beyond dispute. In the flood of 1787 the river left its bed and made itself a new one four miles to the east. Eleven villages went to sleep in one country and woke up in the other. The lawyers of both sides opened the treaty and found the word "river" in it and nothing else. What had recommended the river to the men who wrote the treaty was a ______ that it had never promised them.
++ constancy
+- neutrality || Con sông không thiên vị ai, nhưng cái họ trông cậy là nó không di chuyển.
+- utility || Không nói về ích lợi của sông.
+- clarity || Hấp dẫn vì "beyond dispute", nhưng thứ con sông "phản bội" là sự đứng yên; sau lụt vẫn thấy sông rất rõ.
+E "a border because it did not move" → họ chọn vì sự BẤT BIẾN, thứ con sông không hề hứa.
+#WIC X
+P Louis Agassiz used to give a new student a fish in a pan and tell him to look at it. He came back after some hours, asked what the student had seen, and said that it was not enough. This went on for days. Students who had hoped to hear about the plan of nature from the most famous naturalist in America found themselves counting scales. One of them wrote later that it was the best lesson he had ever had. Agassiz himself went on looking for a plan, found one, and held to it against Darwin and against a great many fish. The method, it appears, could be ______ by everyone except its inventor.
++ heeded
+- forgotten || Ngược: người khác theo phương pháp, chính ông thì không.
+- questioned || Không ai chất vấn phương pháp; học trò còn khen.
+- taught || Chính ông LÀ người dạy nó, nên "except its inventor" sẽ sai.
+E Phương pháp "cứ nhìn con cá" dạy người khác nghe theo sự vật; riêng ông bám vào "kế hoạch" bất chấp cá → ai cũng LÀM THEO được trừ ông.
+K Thử từng từ với "except its inventor": điều gì mọi người làm mà Agassiz KHÔNG làm? Ông dạy rất giỏi nên loại "taught". Ông "held to it against… a great many fish" nghĩa là không nghe theo điều nhìn thấy.
+#WIC X
+P Sayings are handed down because they are useful, and it is not always noticed that they come in pairs. Look before you leap; he who hesitates is lost. Many hands make light work; too many cooks spoil the broth. A person who has made up his mind can always find one to agree with him, and another person, who has done the opposite, will find one just as old. This is no reason to despise them. They were never meant to tell us what to do. They are what we say when we have done it, and their wisdom is of the kind that is always ______.
++ retrospective
+- contradictory || Từng cặp thì mâu thuẫn, nhưng câu cuối nói về THỜI ĐIỂM: "what we say when we have done it".
+- practical || "They were never meant to tell us what to do".
+- anonymous || Không nói về tác giả của tục ngữ.
+E "They are what we say when we have done it" → khôn ngoan SAU KHI việc đã xong: retrospective.
+K Bẫy là "contradictory" vì nửa đầu đoạn toàn cặp trái nhau. Nhưng chỗ trống nằm trong câu cuối, nối bằng "and" với "what we say when we have done it". Từ cần điền phải diễn đạt lại đúng vế ấy.
+#TSP X
+P The following text is from John Keats's 1820 poem "Hyperion." Saturn, once the ruler of the gods, has been overthrown. / Deep in the shady sadness of a vale / Far sunken from the healthy breath of morn, / Far from the fiery noon, and eve's one star, / Sat gray-hair'd Saturn, quiet as a stone, / Still as the silence round about his lair; / Forest on forest hung about his head / Like cloud on cloud.
+Q Which choice best describes the main purpose of the text?
++ To make the setting express the isolation and motionless grief of the figure at its center
+- To contrast the peacefulness of the forest with the violent feelings of the figure who sits in it || Saturn "quiet as a stone"; cảnh và người giống nhau, không tương phản.
+- To trace the passage of a day, from morning to evening, as it is seen by a solitary figure || Sáng, trưa, sao hôm được nhắc để nói nơi này XA chúng.
+- To suggest that the figure has gone to a secluded place in order to plan his return to power || Không có dấu hiệu mưu tính nào.
+E "shady sadness of a vale": nỗi buồn gán cho thung lũng; im như đá, rừng đè như mây → cảnh vật NÓI THAY tâm trạng.
+K Hỏi quan hệ giữa cảnh và người: giống hay trái? "Still as the silence round about his lair" so chính ông với sự im lặng quanh ông → giống. Loại đáp án tương phản. "morn… noon… eve" đi với "far from", không phải trình tự thời gian.
+#TSP H
+P The economist's argument runs as follows. People who buy lottery tickets lose, on average, half of what they spend. They would do better to put the money in a bank. They must therefore be either ignorant of the odds or unable to reason. I once put this to my neighbor, who buys a ticket every Friday. **He asked me what I had paid for my seat at the theater last week, and how much of it I had got back.** He knows what the odds are, as it turns out, rather better than I do. From Friday to Sunday he owns a house by the sea. On Monday he goes to work.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It challenges an assumption about what the buyers of lottery tickets are paying for.
+- It shows that the neighbor has misunderstood the argument that the narrator put to him. || Ông hiểu rất rõ; câu hỏi lại là một phản đòn.
+- It concedes that money spent on lottery tickets might be used in a more sensible way. || Ông không nhượng bộ.
+- It offers an example of a person who is unable to reason about the value of money. || Ngược: ông biết xác suất rõ hơn người kể.
+E Vé hát cũng "mất tiền" mà không ai coi là lỗ: người ta mua TRẢI NGHIỆM. Câu hỏi đánh vào giả định rằng vé số là khoản đầu tư.
+#CTC X
+P1 A language with no written form dies when its last speaker does. Linguists who hurry to record such languages are therefore saving them. A dictionary, a grammar, and a hundred hours of tape are not a village full of talkers, but everything that the language was is there, and anyone who wishes to may one day learn it again.
+P2 The old woman whom I recorded had a word for the silence that falls when a person who is not liked comes in. I wrote it down with its meaning. The next day she used it of a dog. I asked her whether the meaning was wider than I had thought. No, she said, she had been joking. There was nobody left who would have laughed, and so she had tried it on me. I have the word, and I have the tape.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim that "everything that the language was is there"?
++ By suggesting that some of what a language was lies in a shared life among its speakers that recordings do not preserve
+- By suggesting that recordings would hold everything if linguists asked their speakers more careful questions || Tác giả đã hỏi cẩn thận; cái thiếu là người để cùng cười.
+- By suggesting that speakers who are recorded often mislead linguists about what the words of the language mean || Bà cụ đùa và giải thích ngay, không đánh lừa.
+- By suggesting that a word whose meaning is not fixed cannot be entered correctly in a dictionary || Nghĩa của từ không thay đổi ("No, she said"); chuyện là câu đùa.
+E "There was nobody left who would have laughed" + "I have the word, and I have the tape" (giọng mỉa) → có đủ băng mà THIẾU cộng đồng hiểu câu đùa.
+K Text 2 không phát biểu luận điểm; nó kể chuyện và dừng ở một câu khô khan. Hỏi: người kể có gì và thiếu gì? Có từ, có băng; thiếu người cùng cười. Đó là câu trả lời cho "everything… is there".
+#CID H
+P The following text is from Alexis de Tocqueville's "Democracy in America," published in 1840 and translated by Henry Reeve. In America I saw the freest and most enlightened men, placed in the happiest circumstances which the world affords: it seemed to me as if a cloud habitually hung upon their brow, and I thought them serious and almost sad even in their pleasures.
+Q Which choice best describes what Tocqueville finds noteworthy about the Americans he observed?
++ Their good fortune does not seem to have made them cheerful.
+- Their freedom has been won at the cost of their prosperity. || Họ vừa tự do vừa ở "the happiest circumstances".
+- They hide their happiness from visitors out of politeness. || Không có chi tiết giấu giếm hay lịch sự.
+- They take less interest in pleasure than other nations do. || Họ vẫn có "pleasures"; điều lạ là buồn ngay cả lúc ấy; không so với nước khác.
+E Hoàn cảnh sung sướng nhất ↔ "a cloud… upon their brow", "almost sad even in their pleasures" → may mắn mà KHÔNG VUI.
+#CID X
+P It is often said that the jury is a poor instrument for finding the truth, since twelve people taken from the street know nothing about poisons or banks. The objection would be a good one if finding the truth were all that a trial is for. Experts might do that better, and a machine, one day, better still. But somebody is going to be sent to prison, and the rest of us are going to let it happen. A verdict that is handed down by people who know more than we do asks for our trust. A verdict that is brought in by twelve people like ourselves has already had our share in it. We cannot say afterward that it was done by others.
+Q Which choice best states the main idea of the text?
++ The value of a jury lies less in the accuracy of its judgments than in making the community responsible for them.
+- A jury is more likely to reach a true verdict than experts are because its members resemble the person on trial. || Tác giả nhường rằng chuyên gia có thể tìm sự thật giỏi hơn; "like ourselves" là giống CHÚNG TA, không phải bị cáo.
+- The public trusts the verdict of a jury more than that of an expert because juries make fewer serious mistakes. || Không nói bồi thẩm đoàn ít sai hơn.
+- Juries should be replaced by experts or machines as soon as these can be shown to find the truth more reliably. || Ngược lập trường tác giả.
+E "if finding the truth were all that a trial is for" → còn mục đích khác: cộng đồng cùng CHỊU TRÁCH NHIỆM ("We cannot say afterward that it was done by others").
+K Tác giả nhận lời phê bình rồi đổi câu hỏi: không phải "ai tìm sự thật giỏi hơn" mà "ai phải chịu trách nhiệm". Đáp án nào còn tranh cãi chuyện chính xác là còn ở câu hỏi cũ.
+#COT X
+P The stone heads of Easter Island, or moai, stand with their backs to the sea. Most explanations look to religion. Anthropologist Teresa Vaka suspects that their builders had a practical reason for choosing one place and not another. Fresh water is scarce on the island; in a few spots it seeps out of the rock along the shore, and a stone platform, she argues, marked such a spot and the family that controlled it. Critics reply that the platforms are on the shore because the shore is flat and easy to build on.
+Q Which finding, if true, would most directly support Vaka's explanation over that of her critics?
++ Along stretches of shore that are equally flat, platforms are common where fresh water seeps out and nearly absent where it does not.
+- Nearly all of the platforms on the island stand within a short walk of a place on the shore where fresh water can be found. || Nếu nước rỉ ở nhiều chỗ bằng phẳng thì giải thích "phẳng" vẫn đứng vững; chưa tách hai yếu tố.
+- Platforms at which there are many heads are found on flatter stretches of shore than platforms at which there is only one. || Ủng hộ phe phê bình.
+- Families on the island are known to have quarreled about the right to use the places on the shore where fresh water was found. || Cho thấy nước quan trọng nhưng không nối với nơi đặt bệ đá.
+E Giữ yếu tố của phe kia (độ phẳng) BẰNG NHAU, chỉ khác nước → bệ đá đi theo nước.
+K Khi có hai giải thích cạnh tranh, tìm đáp án KIỂM SOÁT yếu tố của đối thủ. "equally flat" là dấu hiệu. Đáp án B nghe rất mạnh nhưng hợp với cả hai bên.
+#COT H
+P "The Windhover" is a poem that Gerard Manley Hopkins wrote in 1877. In it the speaker watches a falcon riding the wind. A scholar argues that the poem is about the watcher as much as the bird: the sight rouses something in him that he had kept out of view.
+Q Which quotation from "The Windhover" most effectively illustrates the scholar's claim?
++ "My heart in hiding / Stirred for a bird,—the achieve of; the mastery of the thing!"
+- "then off, off forth on swing, / As a skate's heel sweeps smooth on a bow-bend" || Chỉ tả đường bay của chim.
+- "I caught this morning morning's minion, kingdom of daylight's dauphin, dapple-dawn-drawn Falcon" || Có "I" nhưng chỉ nói nhìn thấy chim, không nói điều gì trỗi dậy.
+- "the hurl and gliding / Rebuffed the big wind" || Chỉ tả sức mạnh của chim.
+E "kept out of view" = "in hiding"; "rouses" = "Stirred" → My heart in hiding / Stirred for a bird.
+#COQ X
+T Fever Patients Treated at Two Hospitals
+R Hospital|Patients who arrived walking: treated / recovered|Patients who were carried in: treated / recovered|All patients: treated / recovered
+R North|80 / 76|320 / 208|400 / 284
+R South|300 / 276|100 / 55|400 / 331
+P A newspaper reported that a person with the fever had a better chance at South Hospital, where 331 of 400 patients had recovered, than at North, where only 284 of 400 had. A doctor asked her class to look again. North Hospital stands beside the railway station, she reminded them, and the sickest people are brought there because they can go no farther. A hospital should be compared with another on patients of the same kind. When that is done, the newspaper's conclusion is reversed: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ North had the higher rate of recovery both among patients who arrived walking (95 percent to 92) and among those who were carried in (65 percent to 55).
+- North treated 320 patients who had to be carried in, more than three times as many as South did, and 208 of these patients recovered. || Cho thấy Bắc nhận ca nặng nhưng không so TỈ LỆ trên cùng loại bệnh nhân.
+- at both of the hospitals, patients who arrived walking were far more likely to recover than patients who had to be carried in were. || Đúng ở cả hai nơi, không so hai bệnh viện với nhau.
+- South had more patients who recovered after arriving on foot (276 to 76), but North had more who recovered after being carried in (208 to 55). || So SỐ NGƯỜI chứ không so tỉ lệ; và không đảo được kết luận ở cả hai nhóm.
+E 76/80 = 95% > 276/300 = 92%; 208/320 = 65% > 55/100 = 55%. Bắc hơn ở CẢ HAI nhóm dù tổng lại thấp hơn.
+K Đây là nghịch lý Simpson: tổng bị kéo lệch vì Bắc nhận nhiều ca nặng. Đề yêu cầu "patients of the same kind" nên phải tính tỉ lệ trong từng cột, không dùng cột tổng, không dùng số đếm.
+#INF H
+P For some years, one town paid its teachers a bonus when their pupils' scores rose. Scores rose. The council was delighted and asked a researcher to find out how the best teachers had done it, so that the others might copy them. She reported that the teachers who won the bonus one year were no more likely than any others to win it the next. A teacher whose class had done unusually badly in the spring was likely to see it do better, and one whose class had done unusually well was likely to see it do worse, whatever either of them did in between. She advised the council not to copy the winners, because in most cases their bonus had been a reward for ______
+Q Which choice most logically completes the text?
++ having had a poor result the year before.
+- having taught the same pupils for several years. || Không có dữ kiện nào về việc dạy nhiều năm.
+- having worked harder than they had the year before. || "whatever either of them did in between".
+- having pupils who were more able than those in other classes. || Nếu vậy thì họ phải thắng lại năm sau.
+E Thưởng khi điểm TĂNG; lớp vừa kém bất thường thì năm sau dễ tăng → thưởng thực ra là thưởng cho năm trước KÉM.
+#INF X
+P A kindly judge wished to know whether the letters that prisoners receive from home help them to keep out of trouble after they are released. She had the records of six hundred people. Of those who had been sent letters every month, one in four was arrested again within three years; of those who had been sent none, two in five were. She was about to order that volunteers should write to every prisoner who got no letters. A clerk with a pencil asked her for one more column: whether the person had a home to go back to. Among those who had one, letters or no letters, one in five was arrested again. Among those who had none, it was one in two. The judge saw that the letters had probably been a ______
+Q Which choice most logically completes the text?
++ sign that somebody was waiting, and not the cause of the good result.
+- help only to those prisoners who had a home to go back to. || Trong nhóm CÓ nhà, có thư hay không đều một phần năm → thư không giúp cả họ.
+- comfort to the prisoners, though they came too seldom to matter. || Thư hằng tháng; không có chi tiết về việc quá thưa.
+- reason that so many of the prisoners' families had kept a home for them. || Đảo nhân quả; không có căn cứ.
+E Khi tách theo "có nhà để về", thư KHÔNG còn tạo khác biệt → thư chỉ là DẤU HIỆU có người chờ.
+K So trong từng nhóm: có nhà 1/5 dù có thư hay không; không nhà 1/2 dù có thư hay không. Biến thứ ba giải thích hết. Đáp án "help only to those with a home" bị chính con số "letters or no letters, one in five" loại.
+#BOU H
+P The two boys who had sworn never to speak to each other again were found the next ______ whispering, in the tree from which each had promised to push the other.
++ morning,
+- morning; || Phần sau không phải câu độc lập.
+- morning— || Gạch ngang mở mà không có gạch đóng; "whispering," lại dùng phẩy.
+- morning: || "whispering" không phải phần giải thích cho một câu trọn ý theo cách dùng này, và dấu phẩy sau nó thành lẻ.
+E "were found the next morning, whispering, in the tree…": "whispering" là phần chen, hai dấu phẩy đi thành CẶP.
+#BOU X
+P That a comet had been seen in the year of the king's death was remembered; that one had been seen in eleven other years of his reign, in none of which anybody of importance ______ not.
++ died, was
+- died was || Thiếu dấu phẩy đóng mệnh đề chen "in none of which… died".
+- died; was || Chấm phẩy cắt chủ ngữ khỏi động từ.
+- died, it was || Thừa chủ ngữ "it": "that one had been seen…" đã là chủ ngữ.
+E Chủ ngữ: "that one had been seen in eleven other years…"; chen: ", in none of which anybody of importance died,"; động từ: was not (remembered).
+K Hai vế song song qua dấu chấm phẩy: "That A… was remembered; that B… was not." Nhìn ra khung này thì chỗ trống chỉ còn là đóng phần chen bằng dấu phẩy rồi tới "was".
+#BOU H
+P Nobody had told the new gardener which of the plants were ______ so he watered all of them, and in June the director was presented with forty pots of thriving weeds.
++ weeds,
+- weeds || Hai mệnh đề độc lập nối bằng "so" cần dấu phẩy.
+- weeds; || Sau chấm phẩy, "so" ở đây là liên từ nối hai mệnh đề, chỉ cần dấu phẩy.
+- weeds: || "so he watered" là kết quả, không phải phần giải thích sau hai chấm.
+E Mệnh đề 1 + , so + mệnh đề 2.
+#BOU X
+P What puzzled the early explorers of the Chaco Canyon roads was that they ran perfectly straight, over cliffs as well as across ______ the people who built them had neither carts nor horses to put on them.
++ plains, and that
+- plains; that || Chấm phẩy cắt mệnh đề "that" thứ hai khỏi "was".
+- plains, that || Hai mệnh đề "that" song song cần "and".
+- plains and || Thiếu "that" nên "the people… had" bị hiểu là một phần của "ran… across plains and the people"; đọc sai cấu trúc.
+E "What puzzled… was THAT they ran straight…, AND THAT the people… had neither…": hai mệnh đề "that" song song.
+K Tìm "was that…" rồi hỏi: điều thứ hai làm họ ngạc nhiên là gì? Nó phải mở bằng cùng một từ "that". "and" cho biết danh sách hai điều đã đủ.
+#FSS H
+P Not one of the forty letters that the explorer wrote to his sponsors from the foot of the mountain, all of them asking for more rope, ______ the fact that he had sold the first shipment.
++ mentions
+- mention || Chủ ngữ là "Not one" (số ít).
+- mentioning || Không phải động từ chia.
+- have mentioned || Số nhiều.
+E Chủ ngữ: Not ONE of the forty letters … → MENTIONS.
+#FSS X
+P The old clockmaker used to insist that a clock ______ cleaned every seven years whether it seemed to need it or not, and that anybody who waited for it to stop should buy a hammer.
++ be
+- is || Sau "insist that" mang nghĩa YÊU CẦU phải dùng nguyên mẫu.
+- was || Như trên: đây là yêu cầu, không phải kể sự việc.
+- will be || "insist that… will be" là đoán trước, không hợp với "should buy" song song.
+E "insist that + chủ ngữ + động từ nguyên mẫu" khi là yêu cầu: that a clock BE cleaned.
+K "insist" có hai nghĩa. Nghĩa khẳng định sự thật thì chia bình thường ("insists that he is innocent"). Nghĩa đòi hỏi thì dùng nguyên mẫu. "whether it seemed to need it or not" và "should" cho biết đây là đòi hỏi.
+#FSS H
+P Having been told all his life that his grandfather was a hero of the war, ______ to find the old man's name in a list of cooks.
++ the historian was amused
+- it amused the historian || "it" không phải người được kể.
+- the historian's amusement was great || "amusement" không phải người được kể.
+- the discovery amused the historian || "the discovery" không được ai kể cho nghe suốt đời.
+E Người "having been told all his life" là THE HISTORIAN → phải đứng ngay sau dấu phẩy.
+#TRA X
+P A philosopher of the last century remarked that whatever the eye sees could be otherwise, and that whatever we can describe could be otherwise. His students wrote this down. One of them asked whether the remark itself could be otherwise. There was a long pause. If it could, he was told at last, then there might be something that could not be otherwise, and the remark would be false. If it could not, then here was something that could not be otherwise. ______ the student had better go home, for they had got to the edge of what could be said.
++ Either way,
+- On the whole, || Không tổng kết ý chung mà gộp hai trường hợp.
+- Even so, || Không có ý nhượng bộ.
+- For this purpose, || Không nêu mục đích.
+E Hai trường hợp "If it could… If it could not…" đều bế tắc → ĐẰNG NÀO THÌ.
+K Cặp "If it could / If it could not" bao hết mọi khả năng. Câu sau nêu hệ quả chung cho cả hai nhánh, nên từ nối phải nhắc tới hai nhánh.
+#TRA H
+P The decipherer of a lost script is usually pictured as a genius alone with a stone. The wooden tablets of Easter Island have had their share of such people. More than a dozen of them have announced, in the last hundred years, that they have read the signs, and no two of them have read the same thing. What has moved the subject forward has been duller: a list of the signs, an agreement about which of them are the same, a count of how often each stands beside another. ______ it is the clerks, and not the geniuses, whose work the next genius will have to start from.
++ In this sense,
+- By contrast, || Câu sau rút ra từ câu trước, không trái với nó.
+- In the same vein, || Không thêm một ví dụ tương tự mà rút kết luận.
+- Until then, || Không có mốc thời gian nào để "until then" chỉ tới.
+E Tiến bộ nhờ liệt kê và đếm → THEO NGHĨA ĐÓ, người ghi chép mới là nền cho thiên tài sau.
+#TRA X
+P A law was passed to protect a rare woodpecker: wherever one was found nesting, the trees could not be cut. Foresters had been leaving their pines to stand for eighty years. The woodpecker nests only in old pines. Within a few years, many owners in the area were cutting their trees at forty. None of them had anything against the bird. ______ they had been told, in effect, that an old tree might cost them the forest, and they had drawn the natural conclusion.
++ They had simply done the arithmetic:
+- They had misunderstood the law: || Họ hiểu rất đúng; "drawn the natural conclusion".
+- They had, in fact, obeyed it too strictly: || Họ tránh luật bằng cách chặt sớm, không phải tuân quá mức.
+- They had grown tired of waiting: || Lý do là sợ mất rừng, không phải sốt ruột.
+E Không ghét chim; chỉ TÍNH lợi hại: để cây già → chim tới → không được chặt → mất rừng.
+K Câu nối ở đây là cả một mệnh đề. Nó phải khớp hai phía: phía trước "không ác ý", phía sau "drawn the natural conclusion". Chỉ "done the arithmetic" nói một sự suy tính lạnh lùng, đúng đắn.
+#SYN X
+N In 1872 the city of Boston lost 776 buildings in a fire.
+N The fire horses of the city had been sick with influenza for weeks, and men had to pull the engines.
+N A commission found that the engines had reached the fire only a few minutes later than usual.
+N It found that the water pipes in the district were too old and too narrow for the engines.
+N The fire chief had asked for new pipes several times before the fire.
+Q The student wants to dispute the popular belief that the sickness of the horses was the main reason that the fire did so much damage. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Though men had to pull Boston's engines in place of the sick horses, they arrived only a few minutes late; what they lacked was water, since the district's pipes were too old and too narrow.
+- Boston's fire horses had been sick with influenza for weeks, so that men had to pull the engines to the fire, and 776 buildings were lost in the city before the fire was put out. || Lại ủng hộ niềm tin phổ biến.
+- The fire chief of Boston had asked for new pipes several times before the fire of 1872, which shows that he did not expect the horses of the city to be sick when the fire broke out. || Suy luận không có trong ghi chú và không bác được niềm tin kia.
+- A commission that studied the fire of 1872, in which Boston lost 776 buildings, looked both at the horses, which had been sick, and at the water pipes, which were old. || Nêu hai yếu tố mà không nói cái nào là chính.
+E Bác "do ngựa ốm": đến chỉ muộn VÀI PHÚT + nêu nguyên nhân thật: ống nước cũ, hẹp.
+K Bác một nguyên nhân cần hai bước: cho thấy nó ảnh hưởng ít, rồi đưa nguyên nhân mạnh hơn. Đáp án D có đủ chi tiết nhưng trung lập, không "dispute" gì.
+#SYN H
+N The weight of the American penny is 2.5 grams, and it is made of zinc covered with copper.
+N In 2024 it cost the government about 3.7 cents to make one.
+N Most pennies are used once, as change, and then put in a jar or lost.
+N Canada stopped making its one-cent coin in 2012.
+N Shops in Canada round a cash bill to the nearest five cents.
+Q The student wants to answer the worry that shops could not manage without a one-cent coin. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Canada has not made a one-cent coin since 2012, and its shops simply round a cash bill to the nearest five cents.
+- In 2024 it cost the American government about 3.7 cents to make a penny, a coin that weighs 2.5 grams and is made mostly of zinc. || Lý do nên bỏ đồng xu, không trả lời nỗi lo của cửa hàng.
+- Most pennies are used only once, when a shop gives them as change, and after that they are put in a jar or lost. || Nói số phận đồng xu, không nói cửa hàng xoay xở thế nào khi không có nó.
+- Although the penny costs more to make than it is worth, shops in the United States still give pennies as change. || Cho thấy cửa hàng vẫn dùng, không trả lời nỗi lo.
+E Nỗi lo: cửa hàng xoay xở SAO? → ví dụ Canada: làm tròn tới 5 xu.

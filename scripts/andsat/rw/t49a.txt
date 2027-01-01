@@ -1,0 +1,215 @@
+#WIC E
+P A tugboat is a small boat with a very large engine. It has to be, because its work is to move things that are many times its own size. When a ship as long as three football fields comes into a harbor, it cannot turn sharply or stop quickly by itself. Two or three tugboats push it gently from the sides until it is safely in place. Without their ______, the ship might run into the dock.
++ help
+- cargo || Tàu kéo không chở hàng cho tàu lớn.
+- color || Màu sơn không liên quan đến việc cập bến.
+- noise || Tiếng ồn không giữ tàu lớn khỏi đâm.
+E Tàu kéo đẩy tàu lớn vào chỗ; không có SỰ GIÚP ĐỠ ấy tàu lớn có thể đâm vào cầu cảng.
+#WIC E
+P Duckweed is one of the smallest flowering plants in the world, and one of the fastest. A single plant, no bigger than a grain of rice, can become two plants in a couple of days, and the two can then become four. In warm weather, a pond that had only a few green dots on Monday may be covered from one side to the other by the end of the month. Farmers who want to keep the water clear have to act ______.
++ quickly
+- secretly || Không có gì cần giấu.
+- politely || Lịch sự không liên quan đến cây.
+- rarely || Ngược: cây lan nhanh thì phải làm ngay, không phải hiếm khi làm.
+E Bèo nhân đôi sau vài ngày → muốn nước trong thì phải làm NHANH.
+#WIC M
+P The kings on playing cards look so much alike that most players never notice the one who is different. The king of hearts holds a sword that seems to go into his own head, and he has no mustache. Neither detail was planned. For centuries the cards were printed from wooden blocks, and each new block was cut from an old card. The head of an ax slipped off the edge, and a lip lost its hair. Small errors were ______ along with everything else.
++ copied
+- punished || Không ai phạt; lỗi được giữ lại.
+- predicted || "Neither detail was planned": không ai tính trước.
+- corrected || Nếu được sửa thì lá bài nay đã không còn lỗi.
+E Khuôn mới khắc theo lá bài cũ → lỗi nhỏ cũng bị CHÉP LẠI cùng mọi thứ khác.
+#WIC M
+P When Robert Schumann died in 1856, his widow, Clara, had seven living children and very little money. Friends offered to give a concert for her benefit. She thanked them and refused. She was one of the best-known pianists in Europe, and she preferred to give her own concerts. For more than thirty years she traveled from city to city by train and by coach, and she kept the household going with what she earned. What people offered out of pity she would not ______.
++ accept
+- repay || Chưa nhận thì không có gì để trả lại.
+- imagine || Bà hiểu rõ lời đề nghị, chỉ là không nhận.
+- recommend || Không nói về việc giới thiệu cho ai.
+E "She thanked them and refused" → không chịu NHẬN thứ người ta cho vì thương hại.
+#WIC H
+P Every spring, in countries that change their clocks, somebody writes to a newspaper to complain that the extra hour of sun will fade the curtains or confuse the cows. These letters are usually printed for fun. The cows, however, deserve to be taken seriously. A cow that is used to being milked at five does not know that five has moved. Farmers were among the first and loudest opponents of the clock change, and the belief that it was made for their benefit is therefore rather ______.
++ ironic
+- prudent || "Thận trọng" không tả một niềm tin trái với sự thật.
+- outdated || Đoạn không nói niềm tin này từng đúng rồi lỗi thời; nó ngược với sự thật ngay từ đầu.
+- flattering || Không có ý khen ai.
+E Nông dân phản đối mạnh nhất, vậy mà người ta tin đổi giờ là VÌ nông dân → thật trớ trêu (ironic).
+#TSP M
+P The following text is from Alfred Tennyson's 1830 poem "The Kraken." The Kraken is an enormous sea monster of Norse legend. / Below the thunders of the upper deep, / Far, far beneath in the abysmal sea, / His ancient, dreamless, uninvaded sleep / The Kraken sleepeth: faintest sunlights flee / About his shadowy sides; above him swell / Huge sponges of millennial growth and height
+Q Which choice best states the main purpose of the text?
++ To convey how remote and undisturbed the creature is in its resting place
+- To warn sailors about the danger that the creature presents to passing ships || Không có tàu hay thủy thủ nào trong đoạn.
+- To describe the noise and violence with which the creature wakes from its sleep || Con vật đang ngủ, không thức dậy; "thunders" ở phía trên cao.
+- To contrast the great age of the creature with the youth of the sponges around it || Bọt biển cũng "millennial growth" (nghìn năm), không trẻ.
+E "Far, far beneath", "uninvaded sleep", ánh sáng cũng chỉ lờ mờ → nơi nằm XA XÔI, không ai quấy rầy.
+#TSP M
+P An icebreaker does not cut through ice as a knife cuts through bread. Its front is rounded and slopes backward under the water. **The engines drive the ship forward until its front end rides up on top of the ice.** Then the great weight of the ship does the work, and the ice gives way beneath it. In very thick ice the captain may have to back up and do this again and again, moving ahead by only a ship's length each time.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It describes a step in a process that the following sentence completes.
+- It gives an example of a mistake that new captains often make in the ice. || Lên trên băng là cách làm đúng, không phải lỗi.
+- It offers a reason that some ships are unable to travel through thick ice. || Nói tàu phá băng làm được, không nói tàu khác không làm được.
+- It repeats in different words the comparison with a knife in the first sentence. || Câu đầu nói tàu KHÔNG cắt như dao; câu in đậm nói cách thật.
+E Bước 1 (in đậm): mũi tàu trườn lên băng. Câu sau: sức nặng làm băng vỡ → hoàn tất quá trình.
+#CTC M
+P1 The shipping container is a plain steel box, and it changed the world. Before it, a ship was loaded by hand, sack by sack and barrel by barrel, and it might spend a week in port. After the 1950s, a crane could lift the same goods aboard in hours. Moving things became cheap, and ordinary people could buy shoes, toys, and fruit from anywhere.
+P2 In the old days, thousands of men went down to the docks each morning to load the ships, and the streets behind the docks were full of cafés, rooming houses, and shops that lived on their wages. Within twenty years of the first containers, a crew of a few dozen could do it all. The ports moved to empty land where there was space for the boxes, and the old streets went quiet.
+Q Which choice best describes a difference in how the two texts present the shipping container?
++ Text 1 emphasizes what it did for people who buy goods, while Text 2 emphasizes what it did to communities that depended on loading them.
+- Text 1 explains how the container was invented, while Text 2 explains why some countries were slow to use it. || Không đoạn nào nói về việc phát minh hay nước nào dùng chậm.
+- Text 1 argues that containers made ships faster at sea, while Text 2 argues that they made ships more dangerous to load. || Text 1 nói tàu bốc hàng nhanh ở cảng, không nói chạy nhanh; Text 2 không nói nguy hiểm.
+- Text 1 claims that containers reduced the cost of moving goods, while Text 2 claims that the cost of moving goods rose. || Text 2 không nói chi phí tăng.
+E Text 1: người MUA hàng được lợi. Text 2: khu phố sống nhờ nghề BỐC hàng bị vắng đi.
+#CID E
+P The following text is from Charles Dickens's 1839 novel "Nicholas Nickleby." Mr. Squeers is the master of a school. Mr. Squeers's appearance was not prepossessing. He had but one eye, and the popular prejudice runs in favour of two. The eye he had was unquestionably useful, but decidedly not ornamental: being of a greenish grey, and in shape resembling the fan-light of a street door.
+Q What does the text indicate about Mr. Squeers's eye?
++ He can see with it, but it is not pleasant to look at.
+- It is the one feature of his face that people admire. || "decidedly not ornamental": không đẹp.
+- It has become weak because he lost the other one. || "unquestionably useful": vẫn nhìn tốt.
+- It is often mistaken for an eye made out of glass. || "fan-light" chỉ nói về hình dáng, không ai nhầm là mắt thủy tinh.
+E "useful" (dùng được) nhưng "not ornamental" (không đẹp) → nhìn được mà không dễ coi.
+#CID M
+P A person who falls down in an empty street may be luckier than one who falls down in a crowd. Psychologists have found that the more people see an accident, the less likely any one of them may be to help. It is not that crowds are cruel. Each person looks at the others, sees that nobody is moving, and supposes either that nothing is wrong or that someone else has already called for help. First-aid teachers therefore give their students a simple rule. Do not shout "Somebody help!" Point to one person and say, "You, in the red coat, call an ambulance."
+Q Based on the text, why would pointing to one person be more effective than shouting to everyone?
++ It makes it harder for that person to assume that someone else will act.
+- It shows the rest of the crowd that there is no longer any need to help. || Đoạn không nói mục đích là để người khác đi.
+- It allows the helper to choose the person who knows the most about first aid. || Người mặc áo đỏ được chỉ không phải vì biết sơ cứu.
+- It lets the person who has fallen know that the people nearby are not cruel. || Không liên quan đến suy nghĩ của người bị ngã.
+E Đám đông không giúp vì ai cũng nghĩ NGƯỜI KHÁC đã lo. Chỉ đích danh một người → người ấy không nghĩ thế được nữa.
+#COT M
+P Weaver ants live in the trees of warm countries, in nests that they make by pulling living leaves together. They attack almost any insect that comes near. Farmers in southern China have tied bamboo strips between their orange trees for centuries so that the ants can walk from one to the next. Agricultural scientist Mei Tan claims that a farmer with enough weaver ants can protect an orchard from insects as well as a farmer who uses chemical sprays.
+Q Which finding, if true, would most directly support Tan's claim?
++ Trees with weaver ants and sprayed trees in the same region lost about the same share of their fruit to insects.
+- Trees with weaver ants were visited by more birds and butterflies than sprayed trees in the same region were. || Chim bướm không cho biết trái cây có bị sâu hại không.
+- Weaver ants moved into new trees more quickly when the trees were joined by strips of bamboo than when they were not. || Nói về cách kiến đi lại, không so với thuốc.
+- Farmers who used chemical sprays spent more money on each tree than farmers who kept weaver ants did. || Nói về chi phí, không nói hiệu quả bảo vệ.
+E Claim: kiến bảo vệ TỐT BẰNG thuốc. Cần so tỉ lệ trái bị hại: hai bên gần bằng nhau.
+#COT M
+P "The Inchcape Rock" is an 1802 poem by Robert Southey. An abbot has fixed a bell to a dangerous rock so that sailors will hear it in a storm. A pirate, Sir Ralph the Rover, cuts the bell loose out of spite. A student claims that the poem later makes Sir Ralph suffer from the lack of the very thing that he destroyed.
+Q Which quotation from "The Inchcape Rock" most effectively illustrates the student's claim?
++ "'Now where we are I cannot tell, / But I wish I could hear the Inchcape Bell.'"
+- "Down sunk the bell with a gurgling sound, / The bubbles rose and burst around" || Cảnh chuông bị chìm, chưa phải lúc Ralph chịu hậu quả.
+- "On a buoy in the storm it floated and swung, / And over the waves its warning rung." || Tả chuông lúc còn đó.
+- "He felt the cheering power of spring, / It made him whistle, it made him sing" || Ralph đang vui, chưa chịu khổ.
+E "the very thing that he destroyed" = cái chuông. Lúc lạc trong biển, hắn ước được NGHE CHUÔNG.
+#COQ M
+T Minutes from Hill Road to the Train Station by Bus
+R Time of day|Old route|New route
+R 8 a.m.|34|21
+R Noon|18|19
+R 5 p.m.|38|23
+P When the city gave buses their own lane on Hill Road, a shop owner complained that the lane had taken away his customers' parking and had not made the buses any faster. He had timed them himself, he said. It turned out that he rode the bus only once a day, to go home for lunch at noon. A rider who takes it to work in the morning and back in the evening would give a very different report, because ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the new route saves 13 minutes at 8 a.m. and 15 minutes at 5 p.m.
+- the new route takes 1 minute longer at noon than the old route did. || Đúng số nhưng là giờ của chủ tiệm, không phải của người đi làm.
+- the old route took longer at 5 p.m. than it did at 8 a.m. or at noon. || Chỉ nói tuyến cũ, không so với tuyến mới.
+- the new route takes 21 minutes at 8 a.m. and only 19 minutes at noon. || Chỉ nói tuyến mới, không cho thấy nhanh hơn trước.
+E Người đi làm đi lúc 8 giờ và 17 giờ: 34 → 21 (bớt 13) và 38 → 23 (bớt 15).
+#INF M
+P Two groups of students were given the same list of forty foreign words and the same two hours in which to learn them. One group studied for two hours on a single evening. The other studied for half an hour on each of four evenings. On the day after they finished, both groups remembered about the same number of words. A month later, the first group could remember nine of them, and the second could remember twenty-two. A student who wants to do well on a final exam that is still several months away should therefore ______
+Q Which choice most logically completes the text?
++ divide the hours of study among many different days.
+- save all of the hours of study for the evening before. || Đề nói học để NHỚ LÂU cho kỳ thi còn xa và chia nhỏ giúp nhớ lâu; dồn một tối là cách của nhóm nhớ kém sau một tháng.
+- spend more hours on the easy words than on the hard ones. || Không có dữ kiện về từ dễ, từ khó.
+- study together with other students and not alone. || Không nhóm nào được so về học chung hay học riêng.
+E Cùng 2 giờ, chia 4 buổi → sau một tháng nhớ 22 so với 9. Thi còn xa → nên CHIA giờ học ra nhiều ngày.
+#INF H
+P Museums that own old violins lend them to good players, and they have a practical reason. Many curators believe that a violin left in a glass case for years sounds dull when it is taken out, and that playing it for a few weeks brings its voice back. A group of researchers decided to test this. Players who did not know which violin was which tried two that had been made alike, one played every day for three years and the other kept in a case. They could find no difference between them. If the curators have nevertheless heard a dull violin grow brighter over some weeks, it is possible that what changed in those weeks was ______
+Q Which choice most logically completes the text?
++ the player, who had been learning how to handle an unfamiliar instrument.
+- the violin, whose wood had been loosened by the movement of the strings. || Trái với thí nghiệm: không thấy khác nhau giữa đàn chơi và đàn cất.
+- the glass case, which had not been made with the needs of a violin in mind. || Đàn đã ra khỏi hộp trong mấy tuần đó.
+- the museum, which had begun to lend its violins to better players than before. || Một người chơi trong vài tuần; không nói đổi người.
+E Thí nghiệm: việc chơi KHÔNG làm đàn khác đi. Nếu tiếng vẫn hay lên thì thứ thay đổi phải là NGƯỜI CHƠI đã quen đàn.
+#BOU E
+P Nudibranchs are small, soft sea animals with bright colors that warn fish not to eat them. Some kinds eat stinging animals such as ______ then keep the stings and use them for their own defense. A fish that bites one soon lets go.
++ jellyfish and
+- jellyfish, they || Hai mệnh đề nối chỉ bằng dấu phẩy.
+- jellyfish. And || Mảnh câu "And then keep the stings" thiếu chủ ngữ.
+- jellyfish; and || Chấm phẩy không đứng giữa hai động từ chung chủ ngữ.
+E Chủ ngữ "Some kinds" có hai động từ: eat … and then keep. Không cần dấu câu.
+#BOU M
+P The seaside town of Whitby sells thousands of ammonites to visitors each ______ fossils, which look like coiled snakes turned to stone, were once explained by a story about a saint who had driven all the snakes over a cliff.
++ year. The
+- year, the || Nối hai câu chỉ bằng dấu phẩy.
+- year the || Thiếu dấu câu giữa hai câu.
+- year, and, the || Dấu phẩy thừa sau "and".
+E Hai câu độc lập: "The seaside town… sells…" và "The fossils… were once explained…" → dấu chấm.
+#BOU M
+P Mary Somerville, whose books explained the newest astronomy and physics to general ______ taught herself algebra as a girl by reading at night, until her parents took away her candles.
++ readers,
+- readers || Thiếu dấu phẩy đóng mệnh đề "whose…".
+- readers; || Chấm phẩy cắt chủ ngữ khỏi động từ "taught".
+- readers— || Mở bằng phẩy thì phải đóng bằng phẩy.
+E "whose books… readers" là phần chen giữa hai dấu phẩy: Mary Somerville, …, taught herself.
+#BOU H
+P The cellist had only one condition before she would agree to play in the prison ______ the men should be allowed to sit wherever they liked and not in rows.
++ yard:
+- yard, || Dấu phẩy nối hai câu độc lập.
+- yard; that || "; that" không mở được một câu độc lập.
+- yard. That, || "That, the men…" sai cấu trúc.
+E Phần trước đủ câu và báo trước "one condition"; dấu hai chấm mở ra nội dung điều kiện.
+#FSS E
+P The smell of onions frying in the kitchens along the harbor ______ hungry sailors from their ships long before the cooks have put up their signs or opened their doors. By noon there is not a free chair in the whole street.
++ brings
+- bring || Chủ ngữ là "The smell" (số ít), không phải "onions" hay "kitchens".
+- are bringing || Số nhiều.
+- have brought || Số nhiều.
+E Bỏ các cụm chen: The smell … BRINGS.
+#FSS M
+P By the time the photographer reached the top of the hill with her heavy camera, the fog that had covered the valley all morning ______ and there was nothing left to see but an ordinary field with some cows in it.
++ had lifted,
+- lifts, || Thì hiện tại không hợp với câu chuyện quá khứ.
+- has lifted, || Hiện tại hoàn thành không đi với "By the time … reached".
+- will lift, || Tương lai sai mốc thời gian.
+E "By the time … reached" (quá khứ) → việc xong trước đó: HAD LIFTED.
+#FSS H
+P Painted quickly, in a single afternoon, and never signed, ______ for sixty years before anyone thought to ask who the artist was.
++ the portrait hung in the hallway of a school
+- the hallway of a school was where the portrait hung || Người ta không "vẽ" cái hành lang.
+- a school kept the portrait in its hallway || Cái được vẽ không phải ngôi trường.
+- there was a portrait in the hallway of a school || "there" không thể là thứ được vẽ.
+E "Painted quickly… never signed" phải bổ nghĩa cho danh từ đứng ngay sau: THE PORTRAIT.
+#TRA E
+P Lemmings are small, round animals that live in the far north. Many people believe that they jump off cliffs together in order to die. ______ they do nothing of the kind. In some years there are so many of them that they set off in crowds to look for food, and a few fall or drown along the way.
++ In fact,
+- For example, || Câu sau không phải ví dụ của niềm tin.
+- As a result, || Không phải kết quả.
+- Similarly, || Hai ý trái nhau, không giống nhau.
+E Niềm tin sai → sự thật: In fact.
+#TRA M
+P The shop sells furniture in flat boxes, and customers put the pieces together at home. One might expect them to like a shelf less if it cost them an evening of hard work. ______ people who have built a shelf themselves tend to say that it is worth more than exactly the same shelf built by somebody else. We seem to fall a little in love with what we have made.
++ Instead,
+- Therefore, || Câu sau không suy ra từ điều người ta tưởng; nó ngược lại.
+- Likewise, || Không giống điều người ta tưởng.
+- In other words, || Không diễn đạt lại ý trước.
+E Tưởng rằng thích ÍT hơn; thực ra lại quý HƠN → Instead.
+#TRA H
+P Bones from the village's rubbish heaps show that its people ate a great deal of fish in the century before the great storm and almost none in the century after it. It would be easy to conclude that the storm destroyed their boats. The boats, however, appear in paintings of the harbor from both centuries. ______ the villagers kept on fishing. What changed, the historian suggests, is that they had found a market in the city, and they could no longer afford to eat what they caught.
++ Presumably, then,
+- On the other hand, || Câu sau không đối lập mà suy ra từ việc thuyền vẫn còn.
+- For instance, || Không phải ví dụ.
+- Until that time, || Đoạn nói thuyền có ở CẢ hai thế kỷ, không phải chỉ đến lúc đó.
+E Thuyền vẫn có sau bão → có lẽ vì thế họ VẪN đánh cá: Presumably, then.
+#SYN M
+N Spencer Silver, a chemist, made an unusual glue in 1968.
+N The glue forms tiny balls, and only a small part of each ball touches the paper.
+N A note with this glue on it can be pulled off without tearing the page beneath.
+N It can also be stuck down again several times.
+N Silver's colleague Art Fry used the glue to keep bookmarks from falling out of his songbook.
+Q The student wants to explain why a note made with Silver's glue can be pulled off a page without damage. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Silver's glue forms tiny balls, and because only a small part of each one touches the paper, a note can be pulled off without tearing it.
+- A note made with the unusual glue that Spencer Silver made in 1968 can be pulled off a page without tearing it and then stuck down again. || Nêu hiện tượng, không giải thích vì sao.
+- Art Fry, a colleague of Spencer Silver, used the glue on bookmarks so that they would not fall out of his songbook. || Nói về cách dùng.
+- Spencer Silver was a chemist who made an unusual glue in 1968, and it can be used several times. || Không nói vì sao giấy không rách.
+E "why": keo thành những viên tròn nhỏ, chỉ một phần nhỏ CHẠM giấy → dính nhẹ.
+#SYN H
+N The sculptor Louise Bourgeois made a spider of bronze and steel in 1999 that is more than nine meters tall.
+N Visitors can walk between its legs.
+N Many people find spiders frightening.
+N The sculpture is called "Maman," the French word for "Mommy."
+N Bourgeois's mother repaired tapestries, and Bourgeois said that, like a spider, she was a weaver, patient and clever.
+Q The student wants to explain why the title of the sculpture might surprise a visitor but made sense to the artist. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ "Mommy" seems a strange name for a huge spider, which many people would find frightening, but Bourgeois saw in spiders the patience and cleverness of her own mother, a weaver.
+- Louise Bourgeois called her spider "Maman," the French word for "Mommy," and visitors who find spiders frightening are able to walk between its legs. || Có cái lạ của tên nhưng không nói vì sao hợp lý với nghệ sĩ.
+- Bourgeois's mother, who repaired tapestries, was a weaver, and the sculptor said that she was patient and clever, as a spider is. || Chỉ có phần của nghệ sĩ; không nói vì sao khách ngạc nhiên.
+- "Maman," a spider of bronze and steel that Bourgeois made in 1999, is more than nine meters tall, so that even visitors who are not afraid of spiders may be surprised. || Ngạc nhiên vì kích thước, không phải vì cái tên.
+E Cần HAI vế: tên "Mẹ" cho con nhện đáng sợ (lạ) + mẹ bà là thợ dệt kiên nhẫn như nhện (hợp lý).

@@ -1,3 +1,8 @@
+import { givePoints } from "@/app/andsat/life-ops";
+import LetterForm from "@/components/andsat/LetterForm";
+import { draftLetter, letterMonths, monthOf } from "@/lib/andsat/letter";
+import { splitBi } from "@/lib/bilingual";
+import { loadPoints } from "@/lib/points-data";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { commentMistake, deleteMistakeComment, noteDsat } from "@/app/andsat/actions";
@@ -44,7 +49,15 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
   const shown = all ? list.slice(0, 200) : open.slice(0, 12);
   const mine = classes.filter((c) => (mem ?? []).some((m) => m.class_id === c.id));
   const lead = profile.role === "admin" || (await Promise.all((mem ?? []).map((m) => classRole(supabase, m.class_id as string)))).some(canManage);
-  const [facts, { data: pl }] = await Promise.all([parentFacts(supabase, id), supabase.from("parent_links").select("token").eq("student_id", id).maybeSingle()]);
+  const periods = letterMonths();
+  const [facts, { data: pl }, points, { data: reps }, ...months] = await Promise.all([
+    parentFacts(supabase, id),
+    supabase.from("parent_links").select("token").eq("student_id", id).maybeSingle(),
+    loadPoints(supabase, id),
+    supabase.from("parent_reports").select("period, body, sent_at").eq("student_id", id).in("period", periods),
+    ...periods.map((p) => monthOf(supabase, id, p)),
+  ]);
+  const letters = periods.map((p, i) => { const r = (reps ?? []).find((x) => x.period === p); return { period: p, label: `Tháng ${Number(p.slice(5))}/${p.slice(0, 4)}`, saved: r ? splitBi(r.body as string) : null, draft: draftLetter(s.full_name, p, months[i]), sent: r?.sent_at ? dayVi(r.sent_at as string) : null }; });
   const link = pl?.token ? `${SITE}/andsat/phu-huynh/${pl.token}` : null, message = parentMessage(s.full_name, facts, link);
   return (
     <>
@@ -71,6 +84,29 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
             </div>
           </section>
         </div>
+
+        {facts.classes.length > 0 && (
+          <section>
+            <h2 className="h2 text-2xl">Điểm thưởng, hồ sơ, chứng nhận</h2>
+            <div className="card mt-4 grid gap-8 lg:grid-cols-2">
+              <div>
+                <h3 className="font-bold">Tặng điểm</h3>
+                <p className="mt-1 text-sm">{points ? `Em đang có ${points.balance} điểm. ` : ""}100 điểm giảm 1% học phí.</p>
+                <VForm action={givePoints.bind(null, id)} label="Tặng" className="mt-3 grid gap-3 sm:grid-cols-[110px_1fr]"><label><span className="label">Số điểm</span><input name="points" type="number" min={1} max={100} defaultValue={20} className="input" required /></label><label><span className="label">Lý do</span><input name="reason" className="input" maxLength={200} required placeholder="Ví dụ: Sửa hết sổ lỗi tuần này" /></label></VForm>
+              </div>
+              <div>
+                <h3 className="font-bold">In cho gia đình</h3>
+                <p className="mt-3 flex flex-wrap gap-2"><Link href={`/andsat/ho-so?em=${id}`} className="btn-soft">Hồ sơ học tập</Link>{facts.classes.map((c) => <Link key={c.id} href={`/andsat/chung-nhan/${c.id}?em=${id}`} className="btn-soft">Chứng nhận lớp {c.name}</Link>)}</p>
+              </div>
+            </div>
+          </section>
+        )}
+
+        <section>
+          <h2 className="h2 text-2xl">Thư tháng cho phụ huynh</h2>
+          <p className="mt-1">Soạn từ số liệu của tháng, sửa lại theo ý bạn, rồi lưu hoặc gửi. Phụ huynh nhận cả tiếng Việt và tiếng Anh.</p>
+          <LetterForm studentId={id} months={letters} email={s.parent_email ?? null} />
+        </section>
 
         <section>
           <h2 className="h2 text-2xl">Phụ huynh</h2>

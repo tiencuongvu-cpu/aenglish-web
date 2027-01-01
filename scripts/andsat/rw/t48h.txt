@@ -1,0 +1,230 @@
+#WIC H
+P Plutarch warns his readers that he is writing lives, not histories. A great battle with ten thousand dead, he says, may tell us less about a man than a joke that he made at supper. He therefore leaves out treaties and puts in table talk. Historians have been complaining about this ever since. They go to him for what he never promised to give, and then they call it an ______ that he has not given it.
++ oversight
+- achievement || Họ phàn nàn, không khen.
+- accident || Ông cố ý và đã báo trước; họ trách là thiếu sót chứ không coi là tình cờ.
+- invention || Họ không trách ông bịa, mà trách ông bỏ sót.
+E Ông bỏ có chủ ý; các sử gia lại gọi đó là SỰ THIẾU SÓT.
+#WIC X
+P An epitaph on an old stone in the churchyard says that the man beneath it "never owed a penny." His great-grandson, who keeps the village shop, showed me the account book for 1871. The man had owed for flour, candles, and a pair of boots, and had paid for them in October, when the harvest was in, as everybody did. Nobody had thought of that as owing. The words on the stone are not a lie. They are merely in a language whose ______ we have lost.
++ conventions
+- speakers || Người viết muốn nói cách hiểu từ, không phải người nói.
+- letters || Chữ trên bia vẫn đọc được.
+- debts || "debts" của một ngôn ngữ là vô nghĩa ở đây.
+E Thời ấy "owe" không tính việc trả sau mùa gặt: ta mất đi QUY ƯỚC ngầm của cách nói.
+K "Nobody had thought of that as owing": chữ giống, cách hiểu chung khác. Cái bị mất là quy ước, không phải chữ viết.
+#WIC H
+P In the nineteenth century, a mill owner who wanted his clocks to be believed had a difficulty. The workers, who were not allowed to bring watches, suspected that the hands were moved forward in the morning and back in the evening, and in some mills they were. An honest owner could say that his own clock was right. But so, of course, would a dishonest one. His word was ______ for the very reason that it was exactly what a cheat would have given.
++ worthless
+- binding || Ngược: lời ông không có sức nặng.
+- truthful || Lời ông đúng thật, nhưng "for the very reason that..." giải thích vì sao không ai tin.
+- unexpected || Ngược: ai cũng đoán ông sẽ nói vậy.
+E Kẻ gian cũng nói y như thế → lời nói không chứng minh được gì: VÔ GIÁ TRỊ.
+#WIC X
+P Mountain guides were asked to rate the danger of a slope under fresh snow. Those who had crossed that slope before rated it safer than those who had not. This might seem to be knowledge. But a slope gives no lesson to the person who crosses it unharmed; it does not say how near it came to breaking loose. The guides had gone over it nine times and had been told nothing nine times. They had taken this silence for ______.
++ assurance
+- ignorance || Họ không nghĩ mình thiếu hiểu biết; họ tưởng là an toàn.
+- warning || Ngược: nếu coi là cảnh báo thì họ đã thấy nguy hiểm.
+- modesty || Sườn núi không "khiêm tốn".
+E Không có chuyện gì xảy ra ≠ an toàn, nhưng họ hiểu sự im lặng là lời BẢO ĐẢM.
+K Họ "rated it safer": vậy im lặng được hiểu là tin tốt. "ignorance" là nhận xét của tác giả, không phải điều họ tưởng.
+#WIC X
+P Gibbon is often quoted as having blamed Christianity for the fall of Rome. He did list it among the causes. But he also remarked that the decline of so great an empire was natural, and that instead of asking why it was destroyed, we should rather be surprised that it had lasted so long. Those who quote him want a culprit. Gibbon, on this page at least, seems to think that the case does not ______ one.
++ require
+- conceal || Ông không nói vụ này giấu thủ phạm.
+- excuse || Không nói về tha thứ.
+- punish || Một vụ án không "trừng phạt" ở đây; ý là không cần thủ phạm.
+E Sụp đổ là tự nhiên → không CẦN tìm thủ phạm.
+K Ẩn dụ tòa án: "culprit", "case". Nếu sự sụp đổ là bình thường, vụ án không cần thủ phạm.
+#TSP X
+P The following text is from Percy Bysshe Shelley's 1821 poem "Adonais," written on the death of John Keats. Peace, peace! he is not dead, he doth not sleep— / He hath awaken'd from the dream of life— / 'Tis we, who lost in stormy visions, keep / With phantoms an unprofitable strife
+Q Which choice best states the main purpose of the text?
++ To turn the usual view of death around, so that it is the living who are seen as lost in sleep
+- To turn the usual view of death around, so that the dead are seen as enjoying a peaceful sleep || "he doth not sleep": phủ nhận cả giấc ngủ.
+- To console the living with the thought that they will soon be as famous as the dead man was || Không nhắc tới danh tiếng.
+- To complain that the living have been too busy with their quarrels to mourn for the dead man || "strife" là với "phantoms" trong mơ, không phải cãi nhau thật.
+E Người chết đã TỈNH khỏi giấc mơ cuộc đời; chính người SỐNG đang mơ.
+K Ba lớp: không chết, cũng không ngủ, mà đã thức dậy. Đáp án nói "peaceful sleep" chỉ đi được nửa đường.
+#TSP H
+P It is a long-standing puzzle that leaves turn red in autumn. Yellow is easily explained: it was there all summer, hidden by the green. But the red is made new, in the last weeks, by a tree that is about to throw the leaf away. **No sensible householder paints a room the day before the house is pulled down.** One suggestion is that the red protects the leaf from strong light while the tree takes back what it can of the leaf's nitrogen. If so, the paint is not for show. It is a dust sheet, put up while the furniture is being carried out.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It uses a comparison to sharpen a puzzle that the rest of the text then offers a way to solve.
+- It uses a comparison to sum up a solution that the rest of the text then shows to be mistaken. || Lời giải đến SAU câu này và không bị bác.
+- It gives an example of a mistake that trees make when they are about to lose their leaves. || Cuối đoạn cho thấy không phải sai lầm.
+- It gives a reason why the yellow color of leaves is easier to explain than the red one is. || Lý do màu vàng đã nêu ở trước (có sẵn).
+E Ví như sơn nhà sắp phá: làm rõ sự VÔ LÝ; sau đó đưa ra lời giải (che nắng lúc thu hồi nitơ).
+#CTC X
+P1 Many of the sayings that we repeat under the names of great men were never said by them. Voltaire did not write, "I disapprove of what you say, but I will defend to the death your right to say it." A biographer wrote it in 1906. Such errors should be corrected wherever they are found.
+P2 The biographer who wrote the sentence about defending to the death was trying to put an attitude of Voltaire's into a few words, and she put it very well. He had indeed defended a man whose book he thought worthless. By all means let us give her the credit. But whoever then concludes that the sentence tells us nothing about Voltaire has corrected one error and made another.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that such errors should be corrected?
++ By agreeing that the words belong to someone else while insisting that the view they express was really Voltaire's
+- By agreeing that the words belong to someone else while insisting that Voltaire would have disapproved of them || Ngược: chúng diễn tả đúng thái độ của ông.
+- By denying that the words belong to someone else, since Voltaire had defended a man whose book was worthless || Tác giả 2 công nhận câu là của người viết tiểu sử.
+- By denying that the words should be corrected, since readers care more about what was said than about who said it || "By all means let us give her the credit": đồng ý sửa.
+E LỜI của bà, THÁI ĐỘ của ông: sửa tên tác giả nhưng đừng kết luận câu ấy không nói gì về Voltaire.
+K Tách hai câu hỏi: ai viết câu này? (bà) và câu này có đúng về Voltaire không? (có). Đáp án phải trả lời đúng cả hai.
+#CID H
+P The following text is from Samuel Johnson's 1759 book "The History of Rasselas." These are its opening lines. Ye who listen with credulity to the whispers of fancy, and pursue with eagerness the phantoms of hope; who expect that age will perform the promises of youth, and that the deficiencies of the present day will be supplied by the morrow, attend to the history of Rasselas, Prince of Abissinia.
+Q What does the text most strongly suggest about the story that is to follow?
++ It will give readers a reason to doubt that time will bring them what they now lack.
+- It will give readers a reason to hope that the future will make up for the present. || Ngược: hy vọng bị gọi là "phantoms".
+- It will teach readers to listen more eagerly to what their fancy tells them. || "with credulity" là lời chê.
+- It will show readers that princes are seldom disappointed by what they hope for. || Không nói hoàng tử được toại nguyện.
+E "credulity", "phantoms of hope": người đọc đang cả tin rằng NGÀY MAI sẽ bù cho hôm nay; câu chuyện là lời cảnh tỉnh.
+#CID X
+P Two villages on the same lake had the right to fish in it, and both agreed that there were too few fish left. The first made a rule: no one was to take more than ten a day. A guard was hired, and the men soon learned at what hour he had his supper. The second village made no limit. It ruled that every boat must land its fish at the same dock, at the same time, in front of everybody. Nothing was forbidden, and nobody was punished. After six years, the guard in the first village had been given an assistant. In the second, the children had begun to complain of having fish too often.
+Q Which choice best states the main idea of the text?
++ Having to be seen by their neighbors did more to keep the men from taking too many fish than a rule enforced by a guard had done.
+- Having to be seen by their neighbors led the men to compete with one another, so that they took more fish than a rule would have allowed. || "fish too often" vì hồ hồi phục, không phải vì đánh quá mức mà cạn.
+- A rule that limits what each man may take will work well provided that enough guards are hired to make certain that it is obeyed. || Thêm phụ tá là dấu hiệu quy định THẤT BẠI.
+- Villages that share a lake should agree on a single rule, since fish that are protected by one village will be taken by the other. || Đoạn không nói làng này lấy mất cá của làng kia.
+E Có lính gác mà vẫn lách; chỉ cần mọi người NHÌN THẤY thì cá hồi phục.
+K Câu cuối là manh mối ẩn: trẻ con chán cá = nhiều cá. Câu về phụ tá = quy định không tự chạy được. Đọc hai chi tiết cuối như hai kết quả.
+#COT X
+P Spectators at a long race cheer most loudly near the finish. Economist Tomas Varga argues that cheering helps runners in only one way. It does not give them strength that they did not have, he claims; it leads them to spend sooner what they would have spent later. If he is right, a crowd in the middle of a race should change how a runner's time is divided without improving it.
+Q Which finding, if true, would most directly support Varga's argument?
++ Runners who were cheered at the halfway point ran the next kilometer faster than other runners did, ran the last one more slowly, and finished in about the same total time.
+- Runners who were cheered at the halfway point ran the next kilometer faster than other runners did, ran the last one at the same speed, and finished in less total time. || Tổng thời gian tốt hơn: có thêm sức, trái với ông.
+- Runners who were cheered at the halfway point ran every kilometer at the same speed as other runners did and finished in about the same total time. || Không đổi cách chia sức: cổ vũ không có tác dụng gì.
+- Runners who were cheered near the finish ran the last kilometer faster than other runners did, although they said that they had not noticed the crowd. || Không nói về giữa chặng, không cho biết sức lấy từ đâu.
+E Dự đoán: NHANH hơn ngay sau khi được cổ vũ, CHẬM lại sau đó, tổng KHÔNG đổi.
+K Câu cuối của đoạn cho hai điều kiện: "change how time is divided" và "without improving it". Mỗi đáp án sai thiếu một điều kiện.
+#COT H
+P "I heard a Fly buzz – when I died" is a poem by Emily Dickinson, written around 1862, in which the speaker recalls her own death. A student argues that those who have gathered around the speaker are waiting for a grand arrival.
+Q Which quotation from the poem most effectively illustrates the student's argument?
++ "And Breaths were gathering firm / For that last Onset – when the King / Be witnessed – in the Room –"
+- "I willed my Keepsakes – Signed away / What portion of me be / Assignable" || Nói người sắp mất chia đồ đạc.
+- "With Blue – uncertain – stumbling Buzz – / Between the light – and me –" || Nói con ruồi: thứ thật sự đến, chẳng hoành tráng.
+- "The Stillness in the Room / Was like the Stillness in the Air – / Between the Heaves of Storm –" || Nói sự im lặng, chưa nói chờ ai.
+E "when the King / Be witnessed – in the Room": họ nín thở chờ NHÀ VUA hiện ra.
+#COQ X
+T Visitors Who Took a Free Map at Two Parks
+R Group|North Park: took map|South Park: took map
+R Families|60 of 80|15 of 20
+R People alone|4 of 20|16 of 80
+P The director of two parks saw that 64 of 100 visitors had taken a free map at North Park and only 31 of 100 at South Park. He supposed that the guard at South Park was not offering the maps as he should, and he sent for him. The guard asked to see the figures divided into families and people who came alone. He then pointed out that the two parks differed not in how the maps were offered but in who came, since ______
+Q Which choice most effectively uses data from the table to complete the guard's argument?
++ 75 percent of families and 20 percent of people alone took a map at each of the two parks, but four-fifths of South Park's visitors came alone.
+- 75 percent of families took a map at North Park, whereas only 20 percent of the people who came to South Park alone took one. || So hai nhóm khác nhau ở hai công viên, không chứng minh hai nơi như nhau.
+- more than four times as many people who came alone took a map at South Park as did so at North Park. || Đúng (16 so với 4), nhưng chỉ vì họ đông hơn; không nói tỉ lệ bằng nhau.
+- at both parks, families were more likely to take a map than people who came alone, and North Park had more visitors of both kinds. || Sai: South Park có nhiều khách đi một mình hơn (80 so với 20).
+E 60/80 = 15/20 = 75%; 4/20 = 16/80 = 20%: tỉ lệ NHƯ NHAU; chỉ khác thành phần khách.
+K Lập luận có hai vế: "not in how" (tỉ lệ trong từng nhóm bằng nhau) + "but in who came" (thành phần khác). Chỉ một đáp án có đủ hai vế.
+#INF X
+P A man who sells umbrellas in the street charges five dollars when the sky is clear and ten when it rains. Passersby call him a thief. His sister sells umbrellas too, at a fixed seven dollars, and everyone thinks well of her. On wet days, hers are gone within twenty minutes, mostly to people who buy three or four. An hour later, a woman with a child in her arms can still get an umbrella from the brother. She will not thank him, and his price is the reason that she has to pay so much. What neither she nor his other critics will notice is that his price is also the reason that ______
+Q Which choice most logically completes the text?
++ there is one left for her to buy.
+- his sister can afford to charge less. || Không có mối liên hệ này.
+- it has begun to rain so heavily. || Giá không làm mưa.
+- most people buy three or four of his. || Ngược: giá cao khiến người ta không mua tích trữ.
+E Giá cố định → bị mua sạch trong 20 phút; giá cao khi mưa → không ai gom → vẫn CÒN cho người đến sau.
+K "his price is the reason that she has to pay so much... also the reason that...": mặt lợi của cùng một nguyên nhân. So với cửa hàng người chị để thấy.
+#INF H
+P For many years, it was believed that one could tell from a child's drawing of a person how intelligent the child was. Children who gave their figures fingers, ears, and buttons were thought to be cleverer than those who did not. Then pictures by three hundred sets of twins were compared with the twins' test results ten years later. A link was found, but it was a weak one. Many children who drew a head with two sticks for legs did splendidly. Parents who have been saving such drawings should go on doing so, for the best of reasons, but not as ______
+Q Which choice most logically completes the text?
++ a forecast of how their children will do at school.
+- a reminder of what their children once were like. || Đó chính là lý do tốt để giữ.
+- a sign that their children had enjoyed drawing. || Không bàn chuyện thích vẽ.
+- a gift that their children will some day be glad of. || Không bị đoạn văn bác.
+E Mối liên hệ YẾU với kết quả mười năm sau → đừng coi tranh là lời DỰ BÁO.
+#BOU H
+P Of Leibniz it was said that he knew everything except how to ______ when he died, in 1716, he left some two hundred thousand sheets of paper, and almost no finished books.
++ stop;
+- stop, || Dấu phẩy không nối được hai câu độc lập.
+- stop || Hai câu dính liền.
+- stop, for, || Dấu phẩy sau "for" sai chỗ.
+E Hai câu độc lập → dấu chấm phẩy.
+#BOU X
+P The sentence with which an old Roman writer ends his account of a general's life (that what was loved in him will last) was copied onto a tomb in ______ who did not know where it came from, and so for two centuries it was praised as the work of a country priest.
++ Kent by someone
+- Kent, by someone, || Dấu phẩy sau "someone" tách danh từ khỏi mệnh đề "who" xác định.
+- Kent; by someone || Sau dấu chấm phẩy không phải câu độc lập.
+- Kent by someone, || Mệnh đề "who did not know" xác định "someone" nên không có dấu phẩy.
+E "someone who did not know...": mệnh đề xác định → không dấu phẩy; "by someone" gắn liền với "was copied".
+K Hỏi: bỏ "who did not know where it came from" thì "someone" còn đủ nghĩa không? Không → mệnh đề xác định, không dấu phẩy.
+#BOU H
+P The painter was told by her doctors to rest, and she rented a house with a ______ when her friends came to see her there, they found that she had painted every flower in it.
++ garden, but
+- garden, || Dấu phẩy một mình không nối được hai câu độc lập.
+- garden but || Thiếu dấu phẩy trước "but" nối hai câu độc lập.
+- garden but, || Dấu phẩy phải đứng trước "but".
+E Hai câu độc lập + "but" → dấu phẩy trước "but".
+#BOU X
+P The town's decision to stop ringing the church bell at night had one unexpected ______ people who had slept through it for forty years, now that there was nothing to sleep through, began to wake at two in the morning.
++ effect:
+- effect, || Hai câu độc lập nối bằng dấu phẩy.
+- effect || Hai câu dính liền.
+- effect; that || "that people... began to wake" là mệnh đề phụ, không đứng sau dấu chấm phẩy được.
+E Câu sau nói rõ "one unexpected effect" là gì, và là câu độc lập → dấu hai chấm.
+K Tìm động từ chính của câu sau: "people... began to wake". Là câu đủ, giải thích cho "effect" → dấu hai chấm.
+#FSS X
+P The old theater by the harbor is one of those buildings that ______ better known since they burned down than they ever were while people were buying tickets at the door.
++ have become
+- has become || "that" thay cho "those buildings", số nhiều.
+- becoming || Không phải động từ chia thì.
+- is becoming || Số ít và không hợp "since they burned down".
+E "one of those buildings that...": "that" = "buildings" (số nhiều) → "have become"; "they" xác nhận số nhiều.
+K Bẫy "one of": chủ ngữ của mệnh đề "that" là "those buildings", không phải "one". Chữ "they" ngay sau là manh mối.
+#FSS H
+P Hobbes, who was born in the year of the Spanish Armada, used to say that his mother had given birth to twins, himself and fear, and that the second ______ him ever since.
++ had not left
+- does not leave || "ever since" không đi với hiện tại đơn.
+- will not have left || Tương lai hoàn thành không hợp "ever since" trong lời kể quá khứ.
+- not leaving || Không phải động từ chia thì.
+E "used to say... that... ever since": tường thuật ở quá khứ → "had not left".
+#FSS H
+P Sent to the wrong address in 1944 and found behind a radiator sixty years later, ______
++ the letter was read aloud at a wedding of the writer's grandchildren.
+- the writer's grandchildren had the letter read aloud at a wedding. || "grandchildren" không bị gửi nhầm địa chỉ.
+- a wedding of the writer's grandchildren was where the letter was read aloud. || "a wedding" không bị gửi nhầm.
+- someone read the letter aloud at a wedding of the writer's grandchildren. || "someone" không bị tìm thấy sau lò sưởi.
+E Cái gì "Sent... and found"? "the letter" → đứng ngay sau dấu phẩy.
+#TRA X
+P A sommelier whom I know never tells guests that a wine is good. She tells them that the man who made it is stubborn, or that it was a wet year and the birds took half the grapes. She has been accused of avoiding the question. She says that guests who are told that a wine is good drink it in order to agree or disagree with her. Guests who are told about the birds simply drink it. ______ she has answered the question by making them able to answer it themselves.
++ On her account, then,
+- By the same token, || Câu cuối là kết luận từ lời giải thích của cô, không phải điểm tương tự thứ hai.
+- All the same, || Không có nhượng bộ trái chiều.
+- To begin with, || Đây là câu kết, không phải mở đầu.
+E Câu cuối rút ra từ lời giải thích của cô: theo LỜI CÔ thì cô đã trả lời.
+K Bị tố là "avoiding the question" → cô giải thích → kết luận "she has answered". Cần cụm vừa chỉ nguồn (cô) vừa chỉ kết luận (then).
+#TRA H
+P Alberti advised painters to begin with the bones, add the muscles, and only then put on the clothes, even if nothing but the clothes would be seen. Many painters have thought this a waste of time. ______ looked at closely, painted robes that were made without regard to what was under them hang like washing on a line.
++ Yet
+- Hence, || Câu sau không phải hệ quả mà phản bác ý "waste of time".
+- Likewise, || Câu sau ngược chiều với ý của các họa sĩ ấy.
+- In sum, || Không tóm tắt.
+E Nhiều họa sĩ cho là phí công, NHƯNG áo vẽ bừa trông như đồ phơi dây.
+#TRA X
+P A careful reader of the ship's log will find no mention of the storm in which two sailors were lost. This was not concealment. The captain reported the deaths in a letter to the owners on the same day. The log was for the insurers, and the insurers paid for cargo. ______ the silence tells us nothing about what the captain felt and a good deal about whom he was writing for.
++ Read in this light,
+- Read on its own, || Ngược: phải đọc cùng bức thư và mục đích của nhật ký mới hiểu.
+- Despite all this, || Câu cuối thuận theo, không trái với lời giải thích.
+- At that moment, || Không chỉ thời điểm.
+E Biết nhật ký dành cho hãng bảo hiểm → đọc theo CÁCH NHÌN ĐÓ thì sự im lặng mới có nghĩa.
+K "Read on its own" là bẫy: nếu đọc riêng, người ta sẽ tưởng thuyền trưởng giấu giếm hay vô cảm.
+#SYN X
+N Stephen Hawking lost the use of his voice after an operation in 1985.
+N From then on he spoke through a computer, with a voice made by a machine.
+N The voice had an American accent, and Hawking was English.
+N Engineers later offered him clearer and more natural voices.
+N He refused them, saying that he had come to think of the voice as his own.
+Q The student wants to emphasize what is surprising about Hawking's refusal and give his reason for it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although the machine's voice had an American accent and he was offered clearer and more natural ones, Hawking, who was English, refused them because he had come to think of the voice as his own.
+- Although the engineers offered him clearer and more natural voices, Hawking, who had lost the use of his own after an operation in 1985, went on speaking through the same computer as before. || Có điều bất ngờ nhưng không có lý do.
+- Hawking, who had come to think of the machine's voice as his own, had been speaking through a computer ever since he lost the use of his voice after an operation in 1985. || Không nhắc tới việc từ chối.
+- Hawking, who was English, spoke through a computer that had an American accent, since the use of his own voice had been lost after an operation in 1985. || Giọng lạ nhưng không có việc từ chối hay lý do.
+E Bất ngờ (giọng Mỹ, có giọng tốt hơn mà vẫn từ chối) + LÝ DO (coi là giọng của mình).
+K Hai yêu cầu: "what is surprising about the refusal" và "his reason". Tìm câu có cả "refused" và "because".
+#SYN X
+N In the early 1800s, every English workshop cut the threads of its screws in its own way.
+N A nut from one maker seldom fitted a bolt from another.
+N In 1841, Joseph Whitworth proposed one pattern of thread for all.
+N By the 1850s, many workshops were using Whitworth's pattern.
+N In 1855, the navy needed ninety gunboat engines at once; many workshops each made some of the parts, and the engines were ready in ninety days.
+Q The student wants to argue that agreeing on a pattern made it possible for workshops to do together what none could have done alone. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Once many workshops had adopted the one pattern of thread that Whitworth proposed, parts made in different places fitted one another, and ninety engines that the navy needed at once were finished in ninety days.
+- Before Whitworth proposed one pattern of thread for all in 1841, every English workshop had cut the threads of its screws in its own way, so that a nut from one maker seldom fitted a bolt from another. || Chỉ nêu vấn đề trước khi thống nhất.
+- In 1855, when the navy needed ninety gunboat engines at once, many workshops each made some of the parts, and all ninety of the engines were ready within ninety days. || Có thành quả nhưng không nhắc tới việc THỐNG NHẤT mẫu ren.
+- Whitworth proposed one pattern of thread for all in 1841, and by the 1850s, when the navy was in need of gunboat engines, many English workshops were using his pattern. || Hai việc đứng cạnh nhau, không nói cùng nhau làm được gì.
+E Cần mối nối: CÙNG mẫu ren → bộ phận từ nhiều xưởng LẮP VỪA → xong 90 máy trong 90 ngày.
+K Lập luận = nguyên nhân + cơ chế + kết quả. Đáp án hai có kết quả mà thiếu nguyên nhân; đáp án ba thì ngược lại.

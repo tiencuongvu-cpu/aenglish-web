@@ -1,0 +1,226 @@
+#WIC H
+P Galen's books on the body were so complete that for thirteen centuries doctors had little reason to open a body themselves. When a professor did hold a dissection, he sat in a high chair and read aloud from Galen while a barber did the cutting. If what the barber held up did not agree with the book, the professor did not stop reading. It was supposed that this particular body was ______.
++ faulty
+- typical || Nếu điển hình thì sách mới sai; người ta không nghĩ vậy.
+- ancient || Xác không phải từ thời xưa.
+- hidden || Người thợ giơ lên cho mọi người thấy.
+E Sách không thể sai → hễ khác sách thì lỗi tại CÁI XÁC này.
+#WIC H
+P The architect Louis Kahn liked to tell his students to ask a brick what it wanted to be. They laughed, and he let them laugh. What he meant was quite practical. Brick is strong when it is pressed and weak when it is stretched. It will carry a great weight in an arch, and it will crack if it is laid across an opening like a board. A designer who has understood this does not give orders to a material. He ______ it.
++ consults
+- corrects || "does not give orders": không sửa nó.
+- imitates || Không bắt chước viên gạch.
+- replaces || Kahn không bỏ gạch.
+E "ask a brick what it wanted": không ra lệnh mà HỎI Ý vật liệu.
+#WIC H
+P Obituaries are kind. In them, a man who never let anyone finish a sentence becomes "a lively talker," and one who quarreled with every neighbor "knew his own mind." It would be a mistake to call this lying, for the people who knew him will read the words and smile. They know the code. It is only the stranger, a hundred years later, looking through old newspapers, who is likely to be ______ by it.
++ deceived
+- offended || Người lạ không có gì để phật lòng.
+- remembered || Người lạ là người đọc, không phải người được nhớ.
+- amused || Người quen mỉm cười vì hiểu; người lạ thì không biết mật mã.
+E Người quen biết "mật mã"; người lạ không biết → tưởng thật, bị ĐÁNH LỪA.
+#WIC X
+P The physicist Georg Ohm published his law in 1827. It was short, and it was correct, and it can now be taught to a child in an afternoon. The leading men of science in Berlin received it badly. They did not say that his measurements were wrong. They said that nature was not to be understood by means of measurements at all. Ohm gave up his post. One may answer an objection to one's results with better results. There is no such answer to people who ______ the very notion of looking.
++ reject
+- misunderstand || Họ không hiểu nhầm; họ bác bỏ hẳn cách làm ấy.
+- abandon || Muốn từ bỏ thì trước đó phải theo; họ chưa từng theo.
+- test || Ngược: họ không chịu kiểm tra.
+E "nature was not to be understood by means of measurements at all" = BÁC BỎ chính việc đo đạc.
+K Hỏi: họ có từng chấp nhận việc đo không? Không → loại "abandon". Họ có hiểu Ohm làm gì không? Có → loại "misunderstand".
+#WIC X
+P A teacher had read that students are upset by red ink, and she began to mark their essays in green. For a term it worked. They opened their papers without fear and read what she had written. By the spring, she noticed that they had begun to turn pale at the sight of green. She had taken the alarm to be something in the color, when it had only been a ______ of the news that the color had always brought.
++ consequence
+- cause || Đảo chiều: tin xấu gây ra nỗi sợ, không phải nỗi sợ gây ra tin.
+- cure || Nỗi sợ không chữa được tin xấu.
+- concealment || Nỗi sợ không che giấu tin nào.
+E Đổi màu mà sợ vẫn quay lại → nỗi sợ là HỆ QUẢ của tin xấu đi kèm, không nằm trong màu mực.
+K Lập sơ đồ: tin xấu → sợ màu. "the alarm was a ___ of the news": sợ là KẾT QUẢ của tin. Đừng đảo thành "cause".
+#TSP H
+P The following text is from Alfred Tennyson's poem "In Memoriam A. H. H.," published in 1850. Oh yet we trust that somehow good / Will be the final goal of ill, / To pangs of nature, sins of will, / Defects of doubt, and taints of blood; ... // So runs my dream: but what am I? / An infant crying in the night: / An infant crying for the light: / And with no language but a cry.
+Q Which choice best describes the overall structure of the text?
++ The speaker states a hope and then confesses how little able he is to support it.
+- The speaker states a hope and then gives the reasons that have led him to it. || Không có lý do nào; ông chỉ thú nhận mình như đứa trẻ khóc.
+- The speaker describes a dream and then explains that it frightened him as a child. || "infant" là hình ảnh so sánh, không phải kỷ niệm.
+- The speaker lists the evils of the world and then blames human beings for them. || Các điều xấu nằm trong niềm hy vọng, không có lời buộc tội.
+E "we trust that somehow good..." rồi "but what am I? An infant crying": hy vọng → thú nhận mình BẤT LỰC.
+#TSP H
+P James Eads had never built a bridge when he was chosen to build one across the Mississippi at St. Louis. What he had done, as a young man, was walk on the bottom of the river inside an iron bell, looking for the cargo of sunken boats. **He knew, as none of the famous engineers did, that the sand down there was not at rest.** In a flood, he had felt it moving under his feet like snow in a storm. The engineers advised him to set his towers on the sand. He went on digging until he reached rock. The bridge has stood since 1874.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It identifies what Eads had learned from his earlier work that led him to ignore the advice of more experienced engineers.
+- It identifies what Eads had failed to learn from his earlier work that the more experienced engineers had to point out. || Ngược: ông biết, họ không biết.
+- It gives the reason why Eads was chosen over more famous engineers to build a bridge across the river. || Không nói vì sao ông được chọn.
+- It presents a belief held by Eads that was shown to be mistaken once the digging had begun. || Cầu đứng vững từ 1874: ông đúng.
+E Đi dưới đáy sông → biết cát DI CHUYỂN → không nghe lời khuyên đặt trụ trên cát.
+#CTC H
+P1 Birds that John James Audubon painted in the 1830s look more alive than any painted before. Earlier artists copied stuffed birds on wooden stands. Audubon's birds fight, feed, and turn their heads. His pictures show what can be achieved by someone who goes into the forest and looks.
+P2 Audubon did go into the forest. He also took a gun. He shot the birds while they were fresh in color, pushed wires through their bodies, and fixed them to a board in whatever position he had seen them take. Without the looking, he would not have known how to bend the wires. But what he painted had been dead for an hour.
+Q Based on the texts, how would the author of Text 2 most likely regard the explanation given in Text 1?
++ As true but incomplete, because it does not mention that the birds were posed after death
+- As false, because Audubon arranged the birds in positions that he had never seen || Ngược: ở tư thế ông đã thấy.
+- As false, because Audubon copied stuffed birds in the same way as earlier artists || Ông không chép chim nhồi; ông dùng chim mới chết, uốn dây theo điều đã quan sát.
+- As true of some pictures, because Audubon stopped painting from dead birds later on || Không có chi tiết này.
+E "Without the looking, he would not have known...": quan sát là ĐÚNG, nhưng THIẾU: chim đã chết và được uốn dây.
+#CID H
+P The following text is from Leo Tolstoy's 1877 novel "Anna Karenina," translated by Constance Garnett. Stepan's wife has just confronted him with a letter that proves his guilt. There happened to him at that instant what does happen to people when they are unexpectedly caught in something very disgraceful. He did not succeed in adapting his face to the position in which he was placed towards his wife by the discovery of his fault. Instead of being hurt, denying, defending himself, begging forgiveness, instead of remaining indifferent even—anything would have been better than what he did do—his face utterly involuntarily . . . assumed its habitual, good-humored, and therefore idiotic smile.
+Q Based on the text, what makes Stepan's smile so unfortunate?
++ It is his ordinary expression, and it appeared at a moment that called for almost any other.
+- It is an expression that he had prepared, and it did not deceive his wife as he had hoped. || "utterly involuntarily": không hề chuẩn bị.
+- It showed his wife that he was indifferent to her, which was what she had long suspected. || Thờ ơ còn đỡ hơn nụ cười; không nói vợ nghi từ lâu.
+- It showed his wife that he was guilty, which she could not have proved without it. || Lá thư đã chứng minh rồi.
+E "habitual" + "anything would have been better": nụ cười THƯỜNG NGÀY, sai lúc hoàn toàn.
+#CID X
+P At a conference of people who did not know each other, half were given name tags with their names, and half were given tags with their names and the last thing that they had cooked. The organizers counted conversations. People with cooking tags had no more of them than the others. But their conversations lasted, on average, three times as long. When asked afterward what they had talked about, hardly any mentioned food. One pair had got from soup to a grandmother, from the grandmother to a war, and from the war to a job that one of them now has.
+Q Which choice best states the main idea of the text?
++ A small piece of information did not make strangers talk to one another more often, but it gave them a way into longer talks that soon left it behind.
+- A small piece of information made strangers talk to one another more often, although what they said was seldom about anything but food. || Hai vế đều sai: không nhiều hơn, và hầu như không ai nhắc đồ ăn.
+- Strangers who talk to one another about cooking are more likely to help each other than strangers who talk about war or work. || Một cặp có việc làm chỉ là ví dụ, không có so sánh.
+- Strangers will talk for longer if they are asked beforehand to speak about their families instead of about their work. || Không ai được yêu cầu nói về gia đình.
+E Số cuộc nói chuyện KHÔNG tăng; độ dài tăng GẤP BA; nội dung rời xa món ăn.
+K Ba dữ kiện, ba điều kiện: số lượng không đổi, lâu hơn, rời khỏi đề tài ban đầu. Chỉ một đáp án đúng cả ba.
+#COT X
+P People who draw small, aimless pictures while they listen often remember more of what was said than people who sit still. It might be that moving the hand strengthens memory itself. Psychologist Helena Duarte argues that it does not. Doodling helps, she claims, only because it keeps a bored listener from drifting into daydreams, which would take up far more attention than the doodles do.
+Q Which finding, if true, would most directly support Duarte's claim?
++ Listeners who doodled remembered more of a dull recording than those who sat still, but no more of a recording that both groups had found absorbing.
+- Listeners who doodled remembered more of a dull recording than those who sat still, and more of a recording that both groups had found absorbing. || Nếu giúp cả khi không chán thì hợp với giả thuyết tay làm mạnh trí nhớ.
+- Listeners who doodled remembered no more of a dull recording than those who sat still, but said that the time had passed more quickly for them. || Trái với việc vẽ giúp người đang chán.
+- Listeners who doodled during a dull recording made smaller and simpler pictures than those who doodled during one that they had found absorbing. || Nói về kích cỡ hình, không nói về trí nhớ.
+E Nếu chỉ nhờ chống mơ màng thì có ích khi CHÁN và vô ích khi đã cuốn hút.
+K Hai giả thuyết cho hai dự đoán khác nhau ở bài nghe HAY: "trí nhớ mạnh hơn" → vẫn giúp; "chống mơ màng" → hết giúp. Chọn kết quả tách được hai bên.
+#COT H
+P "On the Beach at Night" is an 1871 poem by Walt Whitman in which a father comforts a child who weeps because clouds are covering the stars. A student argues that the father does more than promise that the stars will come back: he hints that they too will end, and that something else will not.
+Q Which quotation from the poem most effectively illustrates the student's argument?
++ "Something there is more immortal even than the stars, / (Many the burials, many the days and nights, passing away,)"
+- "The ravening clouds shall not long be victorious, / They shall not long possess the sky, they devour the stars only in apparition" || Chỉ hứa sao sẽ trở lại.
+- "Jupiter shall emerge, be patient, watch again another night, the Pleiades shall emerge" || Cũng chỉ là lời hứa sao sẽ hiện.
+- "From the beach the child holding the hand of her father, / Those burial-clouds that lower victorious soon to devour all, / Watching, silently weeps." || Tả em bé khóc, không phải lời cha.
+E "more immortal even than the stars": có thứ bền hơn CẢ các vì sao, tức sao cũng không vĩnh cửu.
+#COQ H
+T Hotel Guests Who Used Their Towels More Than Once
+R Card in the bathroom|Number of rooms|Percentage who reused towels
+R "Help save the environment."|420|35
+R "Most guests in this hotel reuse their towels."|418|44
+R "Most guests who stayed in this room reused their towels."|415|49
+P A hotel tried three cards in its bathrooms, to see which would persuade the most guests to use their towels again. The manager had supposed that guests care about the planet, or else about what people in general do. A researcher who studied the figures thought that something narrower was at work. Guests, she argued, are influenced most by people whose situation is closest to their own, since ______
+Q Which choice most effectively uses data from the table to complete the argument?
++ 49 percent reused their towels when told about guests in the same room, compared with 44 percent when told about guests in the hotel as a whole.
+- 44 percent reused their towels when told about guests in the hotel as a whole, compared with 35 percent when asked to help save the environment. || Chỉ cho thấy người khác có ảnh hưởng, chưa cho thấy "gần hơn" thì mạnh hơn.
+- 49 percent reused their towels when told about guests in the same room, although this card was placed in fewer rooms than either of the others. || Số phòng không phải bằng chứng cho lập luận.
+- 35 percent reused their towels when asked to help save the environment, which was the lowest percentage produced by any of the three cards. || Không so các mức gần, xa.
+E "closest to their own": phải so CÙNG PHÒNG (49) với CẢ KHÁCH SẠN (44).
+#INF X
+P After my grandmother died, we found a tin box of recipe cards in her kitchen. There was one for a wedding cake, one for a goose, and one for a pudding that none of us had ever eaten. A cousin who writes about the history of food was delighted, and began to describe what the family had lived on. My mother looked through the box and laughed. Bread, bean soup, and potato dumplings had been on the table nearly every day of her childhood, and there was no card for any of them. The cousin had taken the box for a record of what my grandmother cooked. It was a record of what she ______
+Q Which choice most logically completes the text?
++ could not be expected to know by heart.
+- had been proudest of having cooked. || Không có chi tiết nào về niềm tự hào.
+- had wanted her children to learn. || Không nói bà định dạy ai; món ăn hằng ngày lại không có thẻ.
+- had learned to cook from her neighbors. || Không nhắc tới hàng xóm.
+E Món nấu mỗi ngày thì KHÔNG có thẻ, món hiếm thì có → thẻ dành cho thứ bà KHÔNG THUỘC.
+K Hỏi: điều gì phân biệt món có thẻ với món không có thẻ? Chỉ có độ thường xuyên. Thường nấu → thuộc → khỏi ghi. "Tự hào" nghe hợp nhưng không có chứng cứ.
+#INF H
+P When Diego Rivera painted a wall in Rockefeller Center in 1933, he put a portrait of Lenin in the middle of it. The Rockefellers asked him to change the face to that of some unknown man. He refused, and offered to add Abraham Lincoln on the other side. They paid him in full, sent him away, and had the wall broken up. Rivera painted the picture again in Mexico City, larger, with Lenin still in it, and with one addition: a Rockefeller, holding a drink, in a crowd of people who do not look well. Those who had destroyed the wall to keep one man out of the picture had succeeded mainly in ______
+Q Which choice most logically completes the text?
++ getting one of themselves into it.
+- getting Lincoln left out of it. || Lincoln chỉ là đề nghị, không phải trọng tâm câu đùa.
+- keeping Rivera from being paid. || Họ trả đủ tiền.
+- making the picture smaller. || Bản mới lớn hơn.
+E Muốn loại Lenin thì Lenin vẫn còn; lại thêm một ROCKEFELLER vào tranh.
+#BOU H
+P William Harvey counted what no one had thought of ______ the amount of blood that the heart pushes out in half an hour, which turned out to be more than the whole body contains.
++ counting:
+- counting; || Sau dấu chấm phẩy phải là câu độc lập; ở đây chỉ là cụm danh từ.
+- counting || Cụm "the amount" dính vào "counting", mất ranh giới.
+- counting. || "the amount of blood..." là mảnh câu.
+E Mệnh đề đủ + cụm danh từ nói rõ "what" → dấu hai chấm.
+#BOU H
+P Of the two men who are said to have invented television, one, Philo Farnsworth, was a farm boy who had drawn his plan for a teacher at ______ other, Vladimir Zworykin, had a great company behind him.
++ fourteen; the
+- fourteen, the || Dấu phẩy không nối được hai câu độc lập.
+- fourteen the || Hai câu dính liền.
+- fourteen: and the || Không dùng dấu hai chấm trước "and".
+E Hai câu độc lập, đối chiếu "one... the other" → dấu chấm phẩy.
+#BOU X
+P Alberto Giacometti's figures, which grew thinner each time he went back to ______ that he was sometimes left, at the end of the night, with nothing but a heap of plaster on the floor, now stand in museums all over the world.
++ them, so much so
+- them so much, so || Cắt sai cụm "so much so that".
+- them; so much so || Dấu chấm phẩy cắt ngang mệnh đề "which".
+- them, so much, so || Dấu phẩy thừa tách "so much" khỏi "so that".
+E Cụm "so much so that..." bổ sung cho "grew thinner", mở bằng dấu phẩy và được đóng bằng dấu phẩy sau "floor".
+K Bỏ phần giữa hai dấu phẩy: "Giacometti's figures... now stand in museums". Mọi thứ từ "which" tới "floor" là một khối chen giữa, nên không được có dấu chấm phẩy trong đó.
+#BOU X
+P Avicenna's book of medicine was so long that few students owned all of ______ they did own, in many cases, was a poem that he had written to help them remember it.
++ it. What
+- it, what || Hai câu độc lập nối bằng dấu phẩy.
+- it what || Hai câu dính liền.
+- it; that what || "that what" sai cấu trúc.
+E "What they did own... was a poem" là câu hoàn chỉnh có chủ ngữ là mệnh đề "What..." → dấu chấm.
+K Chủ ngữ của câu sau là cả cụm "What they did own"; động từ là "was". Đã là câu độc lập thì cần dấu chấm.
+#FSS H
+P The collection of stones, shells, and letters that the two sisters had begun as children and added to for sixty years ______ last spring to the museum of the town in which they were born.
++ was given
+- were given || Chủ ngữ "The collection" số ít.
+- giving || Không phải động từ chia thì.
+- having been given || Không phải động từ chia thì.
+E Chủ ngữ "The collection", cách động từ rất xa → "was given".
+#FSS X
+P Edward Hopper hardly ever explained his paintings. Asked about a picture of an empty room full of sunlight, ______ and that he was after himself.
++ he said only that it was not a picture of emptiness
+- it was not, he said only, a picture of emptiness || "it" (bức tranh) không phải người được hỏi.
+- his only answer was that it was not a picture of emptiness || "his answer" không được hỏi.
+- there was only the answer that it was not a picture of emptiness || "there" không phải người được hỏi.
+E "Asked about..." → người được hỏi là "he"; "that... and that..." song song.
+K Hai bước: (1) ai được hỏi? Hopper → "he". (2) "and that" cần một "that" song song phía trước: "said only that... and that...".
+#FSS H
+P If the sailors ______ that the island had no fresh water, they would have filled their barrels before they left the river.
++ had known
+- knew || "would have filled" cần quá khứ hoàn thành.
+- would have known || Không dùng "would have" trong mệnh đề "if".
+- have known || Hiện tại hoàn thành không hợp câu điều kiện loại 3.
+E "would have filled" → mệnh đề if: "had known".
+#TRA H
+P Andreas Vesalius corrected more than two hundred of Galen's errors about the human body, and his enemies accused him of insulting a great man. He answered that he was following Galen's example, for Galen had told his own readers to trust their eyes. To repeat the words of such a master without looking was, he argued, to disobey him. ______ it was Vesalius who was Galen's faithful pupil, and his enemies who were not.
++ On this view,
+- On the contrary, || Câu sau không ngược lại, mà rút ra từ lập luận.
+- All the same, || Không có nhượng bộ.
+- For example, || Đây là kết luận, không phải ví dụ.
+E Câu cuối là điều suy ra từ lập luận của Vesalius: THEO CÁCH NHÌN NÀY.
+#TRA X
+P Enrico Fermi liked to ask his students how many piano tuners there were in Chicago. None of them knew, and he did not expect them to. He wanted them to begin from what they could guess: the number of people, of families, of families with pianos. Each guess would be wrong, and he told them so. ______ the answer that they worked out from them in the end was often surprisingly near the truth, since a guess that is too high partly cancels one that is too low.
++ Still,
+- Therefore, || "Mỗi phỏng đoán đều sai" không dẫn tới kết quả gần đúng; quan hệ đổi chiều.
+- That is, || Câu sau không nói lại "đều sai" mà đi ngược hướng.
+- Otherwise, || Không có điều kiện nào.
+E Mọi phỏng đoán đều sai, NHƯNG sai số bù nhau.
+K Xem câu sau dẫn tới đâu: "near the truth", trái hướng với "Each guess would be wrong" → từ nối tương phản.
+#TRA H
+P The corset is usually remembered as an instrument of torture, and some of the doctors who wrote against it described injuries that they had seen. Yet most of the corsets that survive in museums have waists no smaller than those of many women today. The tiny ones were kept because they were unusual. ______ we have been judging what everyone wore by what hardly anyone did.
++ In effect,
+- Even so, || Câu sau không trái với câu trước mà nói rõ hệ quả của nó.
+- Meanwhile, || Không phải hai việc cùng lúc.
+- By contrast, || Không đối chiếu hai vật.
+E Cái còn lại là cái KHÁC THƯỜNG → THỰC CHẤT ta đánh giá cái chung bằng cái hiếm.
+#SYN X
+N When we listen to a speaker, we also watch the speaker's lips.
+N In a 1976 study, Harry McGurk and John MacDonald joined the sound "ba" to a film of lips saying "ga."
+N Most adults who watched the film heard "da."
+N When they shut their eyes, they heard "ba."
+N Knowing about the effect does not make it go away.
+Q The student wants to present evidence that the change in what people heard was caused by what they saw. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Most adults heard "da" when the sound "ba" was joined to a film of lips saying "ga," but they heard "ba" as soon as they shut their eyes.
+- Most adults heard "da" when the sound "ba" was joined to a film of lips saying "ga," and knowing about the effect did not make it go away. || Nói hiệu ứng bền, không chứng minh do MẮT.
+- When we listen to a speaker, we also watch the speaker's lips, as Harry McGurk and John MacDonald showed in a study in 1976. || Không có bằng chứng về nguyên nhân.
+- In a 1976 study, Harry McGurk and John MacDonald joined the sound "ba" to a film of lips that were saying a different sound, "ga." || Chỉ mô tả cách làm, không có kết quả.
+E Muốn chứng minh do nhìn: cùng âm thanh, MỞ mắt nghe "da", NHẮM mắt nghe "ba".
+K Bằng chứng nhân quả = bỏ nguyên nhân đi thì kết quả mất. Tìm đáp án có cả hai điều kiện: có nhìn và không nhìn.
+#SYN X
+N Frederick Law Olmsted and Calvert Vaux designed Central Park in New York in 1858.
+N Visitors often suppose that the park is a piece of land that was left as it was.
+N Its lakes were dug, and its streams can be turned off with a tap.
+N Workers moved millions of cartloads of earth and rock.
+N Olmsted wanted city people to feel that they were in the country.
+Q The student wants to correct a common belief about Central Park and explain why it would have pleased Olmsted. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although visitors often suppose that Central Park was simply left as it was, its very lakes were dug; the mistake would have pleased Olmsted, who wanted city people to feel that they were in the country.
+- Although visitors often suppose that Central Park was simply left as it was, its lakes were dug, its streams can be turned off with a tap, and millions of cartloads of earth and rock were moved by workers. || Chỉ sửa niềm tin sai; không nói vì sao Olmsted vui.
+- Olmsted, who designed Central Park with Calvert Vaux in 1858, would have been pleased by it, since he wanted city people to feel that they were in the country. || Không nêu và sửa niềm tin sai.
+- Visitors often suppose that Central Park is a piece of land that was left as it was, which is how Olmsted, who wanted city people to feel that they were in the country, had planned it. || Xác nhận niềm tin sai thay vì sửa.
+E Hai việc: SỬA (hồ là đào) và vì sao Olmsted VUI (ông muốn người ta thấy như ở quê).
+K Đếm yêu cầu: "correct" và "explain why it would have pleased". Đáp án phải làm đủ cả hai.

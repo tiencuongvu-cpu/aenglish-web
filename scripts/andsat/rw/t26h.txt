@@ -166,7 +166,7 @@ P The three houses that the storm left standing, all of them built by the same c
 E Khung câu: "The three houses that the storm left standing, [...], had been the cheapest on the street".
 K Mệnh đề "that the storm left standing" không có phẩy vì cần thiết; chỉ phần "all of them..." là phần chèn.
 #FSS X
-P What the inspectors objected to, once they had read the four reports that the owners had sent them, ______ not the cracks in the dam but the word "minor," which appeared beside every one of them.
+P What the inspectors objected to, once they had read the four reports that the owners had sent them, ______ not the cracks in the dam but the word "minor," which appeared beside every one of them. The owners had chosen it, they explained, so as not to alarm anyone.
 + was
 - were || Chủ ngữ là cả mệnh đề "What the inspectors objected to", tính là số ít; "cracks" đứng sau động từ.
 - being || Không phải động từ chia thì.
@@ -174,7 +174,7 @@ P What the inspectors objected to, once they had read the four reports that the 
 E "What the inspectors objected to ... was not the cracks ... but the word": mệnh đề "What..." làm chủ ngữ số ít.
 K Có hai bẫy số nhiều: "reports" đứng trước và "cracks" đứng sau. Động từ theo CHỦ NGỮ, không theo danh từ gần.
 #FSS H
-P Trained as a dentist and famous as a gambler, ______ His patients said that his hands had never shaken in either line of work.
+P Trained as a dentist and famous as a gambler, ______ His patients said that his hands had never shaken in either line of work. He never mixed the two up, though a few people claimed to have been offered a choice. He died owing money to nobody.
 + the old man kept a drill and a deck of cards in the same drawer.
 - the same drawer held the old man's drill and his deck of cards. || Thành ra ngăn kéo học nghề nha sĩ.
 - a drill and a deck of cards were kept in the old man's drawer. || Mũi khoan và bộ bài không phải người "trained as a dentist".

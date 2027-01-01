@@ -128,14 +128,14 @@ Q Which choice most logically completes the text?
 E Thị trấn, bãi biển = nơi đông NGƯỜI; đồng hoang chim nhiều mà không ai nhặt được vòng. Bản đồ chim cũng là bản đồ người.
 K Dữ liệu đi qua bước nào trước khi tới tay ta? Ở đây phải có người nhặt và gửi: đó là chỗ lệch.
 #BOU H
-P Alvin Ailey's best-known work, Revelations—a dance that grew out of his memories of the churches of his childhood in ______ been performed in more than seventy countries since 1960.
+P Alvin Ailey's best-known work, Revelations—a dance that grew out of his memories of the churches of his childhood in ______ been performed in more than seventy countries since 1960. Audiences in some of them had never heard the songs before, and they rose from their seats all the same.
 + Texas—has
 - Texas, has || Phần chen mở bằng dấu gạch ngang phải đóng bằng dấu gạch ngang.
 - Texas has || Thiếu dấu đóng phần chen.
 - Texas; has || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "has".
 E Mở "—" thì đóng "—": "Revelations—[a dance that...]—has been performed".
 #BOU X
-P While he was filming Rashomon in a forest, the director Akira Kurosawa met with a ______ when it was seen against a pale sky, simply disappeared, and he had to have black ink mixed into the water.
+P While he was filming Rashomon in a forest, the director Akira Kurosawa met with a ______ when it was seen against a pale sky, simply disappeared, and he had to have black ink mixed into the water. The storm in the finished film looks entirely real.
 + difficulty: the rain,
 - difficulty: the rain || Mệnh đề chen "when it was seen..." kết thúc bằng dấu phẩy, nên phải có dấu phẩy mở.
 - difficulty, the rain, || Dấu phẩy không nối được hai câu độc lập.
@@ -143,7 +143,7 @@ P While he was filming Rashomon in a forest, the director Akira Kurosawa met wit
 E Dấu hai chấm mở lời giải thích "difficulty"; "when it was seen against a pale sky" nằm giữa hai dấu phẩy.
 K Hai việc trong một chỗ trống: nối hai câu (:) và mở phần chen (,). Kiểm tra từng việc một.
 #BOU H
-P A composer may change his style and keep his gifts. Critics who had found the early music of Aaron Copland ______ were astonished in 1944 by the plain, open melodies of Appalachian Spring.
+P A composer may change his style and keep his gifts. Critics who had found the early music of Aaron Copland ______ were astonished in 1944 by the plain, open melodies of Appalachian Spring. He had wanted, he explained, to say what he had to say in the simplest way.
 + harsh and difficult
 - harsh, and difficult || Hai tính từ nối bằng "and" không cần dấu phẩy.
 - harsh and difficult, || Dấu phẩy cắt chủ ngữ "Critics who..." khỏi động từ "were".
@@ -157,14 +157,14 @@ P The museum's director asked the guards who had last seen the small bronze hors
 - alarm each of || Hai câu dính liền.
 E "asked the guards who..., whether..., and why..." là câu hỏi GIÁN TIẾP → dấu chấm, rồi sang câu mới.
 #FSS H
-P The castle has been empty for three hundred years, and most of its treasures were sold long ago. Beneath the floor of its chapel, however, ______ a bishop, two knights, and, if the guidebook can be trusted, a horse.
+P The castle has been empty for three hundred years, and most of its treasures were sold long ago. Beneath the floor of its chapel, however, ______ a bishop, two knights, and, if the guidebook can be trusted, a horse. The horse, at least, has been confirmed.
 + lie
 - lies || Chủ ngữ đứng SAU động từ và là một danh sách: số nhiều.
 - is lying || "is" không đi với chủ ngữ số nhiều.
 - has lain || "has" không đi với chủ ngữ số nhiều.
 E Đảo ngữ: chủ ngữ là "a bishop, two knights, and... a horse" (số nhiều) → "lie".
 #FSS X
-P Nobody at the printer's shop expected very much of it. Written in haste and published without the author's name, ______
+P Nobody at the printer's shop expected very much of it. Written in haste and published without the author's name, ______ The author, who was poor and proud, was among the few who did not. She wrote nothing else, and her landlord discovered the truth from a laundry list after her death.
 + the pamphlet sold a hundred thousand copies in three months, and half of the city claimed to know who had written it.
 - a hundred thousand copies of the pamphlet were sold in three months, and half of the city claimed to know who had written it. || Chủ ngữ là "copies": từng bản in không "được viết vội".
 - the pamphlet's success was immediate, with a hundred thousand copies sold in three months. || Chủ ngữ là "success", không phải cuốn sách mỏng.
@@ -172,7 +172,7 @@ P Nobody at the printer's shop expected very much of it. Written in haste and pu
 E "Written in haste and published..." phải tả chủ ngữ ngay sau: "the pamphlet".
 K Lấy chủ ngữ của từng đáp án ghép vào "___ was written in haste": chỉ "the pamphlet" nghe đúng.
 #FSS H
-P She is one of the few pianists of her generation who ______ willing to play the same piece twice in one evening, once as the composer first wrote it and once as he later changed it.
+P She is one of the few pianists of her generation who ______ willing to play the same piece twice in one evening, once as the composer first wrote it and once as he later changed it. The audience is asked not to say which is better.
 + are
 - is || "who" thay cho "pianists" (số nhiều), không phải cho "one".
 - has been || Số ít, sai với "pianists".

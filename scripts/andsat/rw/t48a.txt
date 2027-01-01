@@ -128,7 +128,7 @@ Q Which choice most logically completes the text?
 - a lemon, whose smell was stronger than that of the wine. || Không có quả chanh nào.
 E Chỉ MÀU thay đổi → mắt thấy "đỏ" trước nên mũi tìm mùi của rượu đỏ.
 #BOU H
-P Blaise Pascal apologized to a friend for the length of a ______ he had not had the time, he said, to make it shorter.
+P Blaise Pascal apologized to a friend for the length of a ______ he had not had the time, he said, to make it shorter. Writers have been repeating the joke ever since, and several of them have been given credit for it. It is funny because it is true. Anyone can go on; it takes work to stop.
 + letter:
 - letter, || Dấu phẩy không nối được hai câu độc lập.
 - letter || Hai câu dính liền.
@@ -143,28 +143,28 @@ P The factories that Richard Arkwright built beside the rivers of Derbyshire ran
 E Cụm "seeing... sheep" chen giữa, mở bằng dấu phẩy sau "above" nên phải đóng bằng dấu phẩy.
 K Bỏ phần chen: "travelers on the road above... wrote in their letters that...". Không có "and", chỉ cần dấu phẩy đóng.
 #BOU H
-P Hieronymus Bosch painted a fish with legs, a bird that swallows people, and a man whose body is an ______ he meant by them, nobody has been able to say.
+P Hieronymus Bosch painted a fish with legs, a bird that swallows people, and a man whose body is an ______ he meant by them, nobody has been able to say. Each century has explained him in its own way and found itself in the corner of the picture.
 + eggshell. What
 - eggshell, what || Hai câu độc lập nối bằng dấu phẩy.
 - eggshell what || Hai câu dính liền.
 - eggshell, and, what || Dấu phẩy sau "and" sai chỗ.
 E "What he meant by them, nobody has been able to say" là câu độc lập (tân ngữ đảo lên đầu) → dấu chấm.
 #BOU H
-P Ludwig Mies van der Rohe is remembered for three words. Those words, "Less is ______ not his own, and he never said that they were.
+P Ludwig Mies van der Rohe is remembered for three words. Those words, "Less is ______ not his own, and he never said that they were. He had heard them as a young man from the architect for whom he worked. They fitted his glass towers so well that nobody afterward wanted to hear about it.
 + more," were
 - more" were || Thiếu dấu phẩy đóng phần bổ sung.
 - more"; were || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
 - more," they were || Thừa chủ ngữ "they".
 E "Less is more" bổ sung cho "Those words", mở bằng dấu phẩy nên phải ĐÓNG bằng dấu phẩy trước "were".
 #FSS H
-P Painting the same mountain more than sixty times, ______
+P Painting the same mountain more than sixty times, ______ It stood near his house in the south of France, and he walked out to it with his paints in every season. In some of the pictures it is blue and solid; in others it is hardly there.
 + Paul Cézanne was never satisfied that he had seen it.
 - the mountain never satisfied Paul Cézanne that he had seen it. || "the mountain" không vẽ.
 - Paul Cézanne's eye was never satisfied that it had seen it. || "eye" không phải người vẽ.
 - there was never a time when Paul Cézanne was satisfied that he had seen it. || "there" không phải người vẽ.
 E Ai vẽ hơn sáu mươi lần? Paul Cézanne → phải đứng ngay sau dấu phẩy.
 #FSS X
-P What the two explorers brought back from the island, apart from a box of dried plants and some drawings that no one has been able to identify, ______ mostly stories.
+P What the two explorers brought back from the island, apart from a box of dried plants and some drawings that no one has been able to identify, ______ mostly stories. They told them to anyone who would buy them dinner. No two versions agreed about the size of the birds.
 + was
 - were being || Không có ý đang diễn ra; chủ ngữ là cả mệnh đề "What...".
 - being || Không phải động từ chia thì.
@@ -172,7 +172,7 @@ P What the two explorers brought back from the island, apart from a box of dried
 E Chủ ngữ là cả mệnh đề "What the two explorers brought back" → số ít "was".
 K Bỏ phần chen "apart from...". Mệnh đề danh từ làm chủ ngữ → động từ số ít, không theo "drawings" hay "explorers".
 #FSS H
-P The museum asked that the lamp, which had been hanging in the same hall since 1790, ______ until the cause of the smoke was known.
+P The museum asked that the lamp, which had been hanging in the same hall since 1790, ______ until the cause of the smoke was known. The crew that was sent to look found a nest behind the chain. The birds were given until the end of the summer.
 + not be lit
 - is not lit || Sau "asked that" cần dạng giả định "not be".
 - was not lit || Sau "asked that" cần dạng giả định, không chia quá khứ.

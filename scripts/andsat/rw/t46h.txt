@@ -90,7 +90,7 @@ Q Which finding, if true, would most directly support Vilela's claim over the ot
 E Mặt bàn (không giống tay) + CÙNG LÚC → có; tay cao su (giống tay) + LỆCH giờ → không. Đúng nguyên nhân Vilela nêu.
 K Lập bảng 2 yếu tố: giống tay hay không, cùng lúc hay không. Kết quả phải đi theo cột "cùng lúc".
 #COT H
-P "Sonnet 12" is a 1609 poem by William Shakespeare. A student claims that signs of the passing of time lead the speaker to worry about what will become of another person's loveliness.
+P "Sonnet 12" is a 1609 poem by William Shakespeare. A student claims that signs of the passing of time lead the speaker to worry about what will become of another person's loveliness. He thinks of a clock, a fading flower, and trees that have lost the leaves under which cattle used to rest.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Then of thy beauty do I question make, / That thou among the wastes of time must go"
 - "When I do count the clock that tells the time, / And see the brave day sunk in hideous night" || Chỉ có dấu hiệu thời gian, chưa nói tới người kia.
@@ -136,14 +136,14 @@ P The poet Pablo Neruda kept in his house on the coast of Chile a great many thi
 E Mệnh đề đầu đã trọn vẹn ("things that he had no use for"); danh sách theo sau → dấu hai chấm.
 K Câu kết thúc bằng giới từ "for" vẫn là câu đủ: "things that he had no use for".
 #BOU H
-P Gabriela Mistral was a village schoolteacher before she was a famous ______ she was in fact the first Latin American writer to win the Nobel Prize, she went on signing letters to children as "your teacher."
+P Gabriela Mistral was a village schoolteacher before she was a famous ______ she was in fact the first Latin American writer to win the Nobel Prize, she went on signing letters to children as "your teacher." Some of those children kept the letters all their lives.
 + poet. Although
 - poet, although || Nối thành một câu thì "Although" mất mệnh đề chính đúng: hai câu dính bằng dấu phẩy.
 - poet although || Không có dấu: hai câu dính liền.
 - poet; although, || Không có dấu phẩy sau "although".
 E "Although she was in fact..., she went on signing...": mệnh đề phụ thuộc về câu SAU nên phải chấm câu trước nó.
 #BOU X
-P The sign over the door of the repair shop reads "We fix everything but broken hearts," and a smaller one underneath, added after a long discussion with a ______ "Ask about hearts."
+P The sign over the door of the repair shop reads "We fix everything but broken hearts," and a smaller one underneath, added after a long discussion with a ______ "Ask about hearts." Nobody has seen the customer since, but the smaller sign is repainted every year.
 + customer, reads
 - customer reads || Thiếu dấu phẩy đóng cụm "added after...".
 - customer; reads || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
@@ -151,14 +151,14 @@ P The sign over the door of the repair shop reads "We fix everything but broken 
 E "added after a long discussion with a customer" chen giữa hai dấu phẩy; chủ ngữ "a smaller one underneath", động từ "reads".
 K Tìm dấu phẩy mở (sau "underneath") → phải có dấu phẩy đóng trước động từ.
 #BOU H
-P The snowman that the children built in December had outlived two hats and a scarf. When only its feet were ______ held a small funeral, at which the dog, who had eaten the nose, was not welcome.
+P The snowman that the children built in December had outlived two hats and a scarf. When only its feet were ______ held a small funeral, at which the dog, who had eaten the nose, was not welcome. It sat behind the gate and looked sorry.
 + left, they
 - left; they || Mệnh đề "When..." phụ thuộc không đứng trước dấu chấm phẩy.
 - left. They || "When only its feet were left" một mình là mảnh câu.
 - left they, || Dấu phẩy đặt sai: phải đứng sau mệnh đề mở đầu.
 E Mệnh đề phụ mở đầu "When..." + dấu phẩy + mệnh đề chính.
 #FSS X
-P The committee recommended that the garage sale, which had grown so large that it blocked two streets, ______ to the football field, and that no one be allowed to sell another person's bicycle.
+P The committee recommended that the garage sale, which had grown so large that it blocked two streets, ______ to the football field, and that no one be allowed to sell another person's bicycle. The last point was added at the request of a man who had recognized his own.
 + be moved
 - is moved || Sau "recommended that" dùng thể giả định, như "be allowed" ở vế sau.
 - was moved || Không dùng quá khứ; cần song song với "be allowed".
@@ -166,14 +166,14 @@ P The committee recommended that the garage sale, which had grown so large that 
 E "recommended that + S + động từ nguyên mẫu": "be moved", song song với "be allowed".
 K Vế sau "that no one BE allowed" là manh mối cho dạng động từ ở vế đầu.
 #FSS H
-P N. Scott Momaday grew up on the stories of the Kiowa people, which his father told him. It was not until he was a grown man ______ that they could be lost if no one wrote them down.
+P N. Scott Momaday grew up on the stories of the Kiowa people, which his father told him. It was not until he was a grown man ______ that they could be lost if no one wrote them down. He wrote them down, along with the memories of his grandmother, in a book that is now read in many schools.
 + that he understood
 - he understood || Cấu trúc "It was not until... that..." cần "that".
 - when did he understand || Không dùng đảo ngữ kiểu câu hỏi ở đây.
 - and understood || "and" không hoàn thành cấu trúc "It was not until... that...".
 E Câu chẻ: "It was not until [thời điểm] THAT [chủ ngữ + động từ]".
 #FSS H
-P The poems of Rumi were composed in Persian, but he lived among people who spoke several languages. Reading the poems aloud in the original, ______
+P The poems of Rumi were composed in Persian, but he lived among people who spoke several languages. Reading the poems aloud in the original, ______ Even a listener who does not understand a single word of them may soon begin to sway from side to side.
 + one hears how closely their rhythm follows that of a turning dance.
 - their rhythm is heard to follow closely that of a turning dance. || "their rhythm" không đọc thơ.
 - it is clear how closely their rhythm follows that of a turning dance. || "it" giả không phải người đọc.

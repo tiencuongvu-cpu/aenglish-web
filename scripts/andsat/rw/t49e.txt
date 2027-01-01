@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Molina's idea?
 - Young trees grew thorns more quickly in warm weather than they did when the weather was cool. || Nói về thời tiết.
 E Gai BẢO VỆ lá: bỏ gai thì dê ăn nhiều hơn hẳn.
 #COT M
-P "The Highwayman" is a 1906 poem by Alfred Noyes. A student claims that Noyes uses comparisons to make the night itself seem wild and ghostly.
+P "The Highwayman" is a 1906 poem by Alfred Noyes. A student claims that Noyes uses comparisons to make the night itself seem wild and ghostly. The poem tells of a robber on horseback who rides to an old inn to see the woman he loves. The wind is blowing hard.
 Q Which quotation from "The Highwayman" most effectively illustrates the student's claim?
 + "The moon was a ghostly galleon tossed upon cloudy seas."
 - "He'd a French cocked-hat on his forehead, a bunch of lace at his chin" || Tả quần áo của nhân vật, không tả đêm.
@@ -123,49 +123,49 @@ Q Which choice most logically completes the text?
 - a mistake in the way that their speed was measured. || Không có dấu hiệu đo sai.
 E Hai nhóm tăng như nhau; điểm chung là LUYỆN THÊM, không phải bàn phím.
 #BOU E
-P Sandpaper is not made of ______ grains stuck to the paper are usually bits of a much harder material, such as the one used in grinding wheels. Long ago, people rubbed wood smooth with dried sharkskin.
+P Sandpaper is not made of ______ grains stuck to the paper are usually bits of a much harder material, such as the one used in grinding wheels. Long ago, people rubbed wood smooth with dried sharkskin. It worked well, but it smelled.
 + sand. The
 - sand, the || Nối hai câu bằng dấu phẩy.
 - sand the || Thiếu dấu câu.
 - sand and, the || Dấu phẩy đặt sai sau "and".
 E Hai câu độc lập → dấu chấm.
 #BOU E
-P For the picnic, my cousins brought cold noodles, a kite with a broken ______ and a dog that did not belong to any of them.
+P For the picnic, my cousins brought cold noodles, a kite with a broken ______ and a dog that did not belong to any of them. We ate the food with our fingers because nobody had packed forks. The dog ate the rest. When we went home, it followed a different family.
 + tail,
 - tail; || Danh sách dùng dấu phẩy thì phải dùng đều.
 - tail: || Hai chấm không đứng giữa danh sách.
 - tail. || Cắt câu thành mảnh.
 E Danh sách ba thứ: noodles, a kite…, and a dog.
 #BOU M
-P Tasmania, a large island south of the Australian ______ is home to an animal that screams, smells terrible, and can bite through bone.
+P Tasmania, a large island south of the Australian ______ is home to an animal that screams, smells terrible, and can bite through bone. It is about the size of a small dog, and it comes out at night to look for food. Its jaws are so strong that farmers find nothing left in the morning.
 + mainland,
 - mainland || Thiếu dấu phẩy đóng phần chú thích.
 - mainland; || Chấm phẩy cắt chủ ngữ khỏi động từ.
 - mainland, it || Thừa chủ ngữ "it".
 E Phần chú thích "a large island south of…" nằm giữa hai dấu phẩy.
 #BOU M
-P Nobody in the village knew how to read music, so when the old organ player ______ had to learn his songs by listening to the one recording that he had left.
+P Nobody in the village knew how to read music, so when the old organ player ______ had to learn his songs by listening to the one recording that he had left. It took them most of the winter. The best of them was a girl of eleven, who plays there now.
 + died, they
 - died they || Thiếu dấu phẩy sau mệnh đề "when…".
 - died; they || Chấm phẩy không đứng sau mệnh đề phụ.
 - died. They || Để lại mảnh câu "so when the old organ player died."
 E "when the old organ player died" là mệnh đề phụ đứng trước → dấu phẩy, rồi mệnh đề chính "they had to learn".
 #FSS E
-P Every year, the men who paint the great red bridge ______ at one end, and by the time they reach the other, it is almost time to begin again. The paint keeps the salt air from eating the steel.
+P Every year, the men who paint the great red bridge ______ at one end, and by the time they reach the other, it is almost time to begin again. The paint keeps the salt air from eating the steel. Most of them say that they no longer notice the view.
 + start
 - starts || Chủ ngữ "the men" số nhiều.
 - starting || Không phải động từ chính.
 - has started || Số ít.
 E Chủ ngữ: the men (who paint…) → START.
 #FSS M
-P Last night, while the rest of the family ______ dinner, my little brother quietly fed his carrots to the cat, who did not want them either.
+P Last night, while the rest of the family ______ dinner, my little brother quietly fed his carrots to the cat, who did not want them either. She sat under the table and looked at him with great patience. In the morning our mother found four of them in her shoe.
 + was eating
 - is eating || Hiện tại, trong khi "last night… fed".
 - will be eating || Tương lai.
 - has been eating || Không đi với mốc "last night".
 E Việc đang diễn ra trong quá khứ khi việc khác xảy ra → WAS EATING.
 #FSS M
-P A museum guide should speak clearly, but ______ should also know when to stop talking and let people look. The best ones say very little in front of the best pictures.
+P A museum guide should speak clearly, but ______ should also know when to stop talking and let people look. The best ones say very little in front of the best pictures. Visitors remember what they saw for themselves much longer than anything that they were told.
 + he or she
 - they're || = they are, sai ngữ pháp.
 - one of them || Không rõ "them" là ai.

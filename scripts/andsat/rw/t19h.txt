@@ -136,35 +136,35 @@ P The archive holds three kinds of map: those made for sailors, which show the d
 - water those || Thiếu dấu ngăn giữa hai mục.
 E Danh sách có dấu phẩy bên trong từng mục: ngăn các mục bằng chấm phẩy.
 #BOU H
-P The surgeon whose portrait hangs in the hall sat for it eleven times and disliked ______ the hands, he said, were right, and nobody but his patients had ever looked at anything else.
+P The surgeon whose portrait hangs in the hall sat for it eleven times and disliked ______ the hands, he said, were right, and nobody but his patients had ever looked at anything else. The painter, a woman with little patience, replied that she had thought so too, and that she would gladly have left out the rest.
 + all of it but one part:
 - all of it, but one part || Thiếu dấu câu mạnh trước một mệnh đề độc lập mới.
 - all of it but one part, || Lỗi comma splice.
 - all of it; but one part || Tách "but one part" (nghĩa là "trừ một phần") khỏi cụm của nó và để hai mệnh đề dính nhau.
 E "all of it but one part" = tất cả trừ một phần; dấu hai chấm mở ra phần ấy là gì: đôi tay.
 #BOU X
-P What the engineers could not ______ was why the bridge, which had stood through forty winters, should have begun to hum on a mild evening in May.
+P What the engineers could not ______ was why the bridge, which had stood through forty winters, should have begun to hum on a mild evening in May. Nothing had been added to it, and nothing had been taken away. A retired painter finally told them that a handrail had been changed that spring.
 + explain
 - explain, || "What the engineers could not explain" là chủ ngữ của "was"; không đặt phẩy giữa chủ ngữ và động từ.
 - explain: || Hai chấm cắt chủ ngữ khỏi động từ.
 - explain— || Gạch ngang đơn cũng cắt chủ ngữ khỏi động từ.
 E Cả mệnh đề "What the engineers could not explain" làm chủ ngữ: không có dấu nào trước "was".
 #FSS H
-P The committee found that neither the maps drawn by the first expedition nor the journal kept by its leader ______ any mention of the river, although both had been cited for a century as proof that it was there.
+P The committee found that neither the maps drawn by the first expedition nor the journal kept by its leader ______ any mention of the river, although both had been cited for a century as proof that it was there. Later expeditions crossed the valley twice and found it dry.
 + makes
 - make || Với "neither... nor", động từ theo danh từ gần hơn: "the journal", số ít.
 - have made || Số nhiều.
 - making || Không phải động từ chính của mệnh đề "that".
 E "neither the maps... nor the journal": động từ hợp với "journal", số ít: makes.
 #FSS H
-P By the time the first photograph of the comet reached the newspapers, amateur observers in four countries ______ its path for two weeks, and one of them, a postman, had worked out when it would return.
+P By the time the first photograph of the comet reached the newspapers, amateur observers in four countries ______ its path for two weeks, and one of them, a postman, had worked out when it would return. He had done the work at night, in pencil, on the backs of old envelopes.
 + had been tracking
 - have been tracking || Hiện tại hoàn thành không hợp với "By the time... reached".
 - are tracking || Hiện tại không hợp với mốc quá khứ.
 - will have tracked || Tương lai hoàn thành không hợp với "reached".
 E Việc kéo dài hai tuần trước một mốc quá khứ, song song với "had worked out": had been tracking.
 #FSS X
-P Long dismissed as the work of an amateur, ______ The pigments, a chemist has shown, were mixed by a method known only to the painter's teacher and three of his pupils.
+P Long dismissed as the work of an amateur, ______ The pigments, a chemist has shown, were mixed by a method known only to the painter's teacher and three of his pupils. The museum has moved it from a corridor to the main room, where it has a wall to itself.
 + the small landscape in the hall is now thought to be an early work by a master.
 - a master is now thought to have painted the small landscape in the hall. || Thứ bị coi nhẹ là bức tranh, không phải bậc thầy.
 - experts now think that the small landscape in the hall is an early work by a master. || "experts" không phải thứ bị coi là tranh của người nghiệp dư.

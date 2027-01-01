@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - A touch that people make themselves can never cause them to laugh. || Khi chổi chạy chậm, họ vẫn tự làm mà vẫn cười.
 E Đoán trước được thì không nhột; chậm 1/5 giây, não bị bất ngờ, thì nhột.
 #COT M
-P Potatoes that are stored for a long time begin to sprout, and sprouted potatoes cannot be sold. Farmer Ignacio Prell claims that keeping apples in the same room makes potatoes sprout later.
+P Potatoes that are stored for a long time begin to sprout, and sprouted potatoes cannot be sold. Farmer Ignacio Prell claims that keeping apples in the same room makes potatoes sprout later. He began to do it by accident, when he ran out of space.
 Q Which finding, if true, would most directly support Prell's claim?
 + Potatoes that were stored with apples sprouted two weeks later than potatoes from the same field that were stored in a room without them.
 - Potatoes that were stored in a dark room sprouted two weeks later than potatoes that were stored in the light. || So ánh sáng, không có táo.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Prell's claim?
 - Potatoes that were stored with apples were sold for a higher price than those that were stored with onions. || Nói giá bán và hành, không nói lúc nảy mầm.
 E Cần: cùng loại khoai, khác nhau chỉ ở CÓ hay KHÔNG CÓ táo, và đo lúc nảy mầm.
 #COT M
-P "The World Is Too Much with Us" is an 1807 poem by William Wordsworth. A student claims that the speaker thinks that people's interest in money has done them harm.
+P "The World Is Too Much with Us" is an 1807 poem by William Wordsworth. A student claims that the speaker thinks that people's interest in money has done them harm. The speaker says that he would rather be a pagan who sees old gods in the sea than go on living as his neighbors do.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Getting and spending, we lay waste our powers"
 - "This Sea that bares her bosom to the moon" || Chỉ tả biển.
@@ -121,49 +121,49 @@ Q Which choice most logically completes the text?
 - showing her which of the students had failed to return a laptop. || Danh sách cho thấy ai NGỪNG mượn, không cho biết ai làm mất.
 E Hết mất máy, nhưng vì người cần máy nhất không mượn nữa: cách giải quyết ấy làm hại đúng người cần giúp.
 #BOU E
-P The tallest building in the town is the old grain ______ can be seen from nine villages, and people use it to find their way home.
+P The tallest building in the town is the old grain ______ can be seen from nine villages, and people use it to find their way home. It has held no grain for thirty years, but nobody wants to see it taken down.
 + tower. It
 - tower, it || Hai câu độc lập nối bằng dấu phẩy: comma splice.
 - tower it || Thiếu dấu câu giữa hai câu.
 - tower. It, || Không đặt dấu phẩy giữa chủ ngữ và động từ.
 E "It can be seen from nine villages" là câu mới: dùng dấu chấm.
 #BOU M
-P The potato chip, a snack that is often said to have been invented by an angry ______ in a cookbook that was printed when that cook was a child.
+P The potato chip, a snack that is often said to have been invented by an angry ______ in a cookbook that was printed when that cook was a child. He may have made it popular, and he certainly enjoyed telling the story to his customers.
 + cook, appears
 - cook appears || Phần chèn mở bằng dấu phẩy sau "chip" phải đóng bằng dấu phẩy.
 - cook; appears || Chấm phẩy không được tách chủ ngữ với động từ.
 - cook, and appears || "and" làm "The potato chip" mất động từ chính.
 E "a snack that ... cook" là phần giải thích chen giữa hai dấu phẩy; câu chính: "The potato chip appears in a cookbook".
 #BOU M
-P Every member of the rescue team carries the same three ______ rope, a whistle, and a bar of chocolate that nobody is allowed to eat until the search is over.
+P Every member of the rescue team carries the same three ______ rope, a whistle, and a bar of chocolate that nobody is allowed to eat until the search is over. Once it has been found again, the person who was lost gets the first piece.
 + things: a
 - things; a || Sau chấm phẩy phải là mệnh đề độc lập; đây chỉ là danh sách.
 - things a || Thiếu dấu để mở danh sách.
 - things, and a || "and" biến danh sách thành các thứ NGOÀI "three things".
 E Mệnh đề trước đã trọn, sau là danh sách "three things": dấu hai chấm.
 #BOU H
-P A toucan's beak looks heavy enough to pull the bird over on its ______ is made of something like foam, however, and weighs less than a set of car keys.
+P A toucan's beak looks heavy enough to pull the bird over on its ______ is made of something like foam, however, and weighs less than a set of car keys. The bird uses it to reach fruit at the ends of thin branches.
 + face; it
 - face, it || Hai mệnh đề độc lập nối bằng phẩy: comma splice. Chữ "however" ở giữa không thay cho dấu câu.
 - face it || Thiếu dấu câu giữa hai mệnh đề.
 - face, but, it || Dấu phẩy sau "but" sai, và "but" thừa vì đã có "however".
 E "it is made of..." là mệnh đề độc lập; "however" nằm giữa hai dấu phẩy: nối hai vế bằng chấm phẩy.
 #FSS E
-P The box of letters that the two brothers found under the stairs ______ to the woman who had lived in the house before them.
+P The box of letters that the two brothers found under the stairs ______ to the woman who had lived in the house before them. They had her new address from the post office, and they carried it to her on a Sunday. She asked them in, made tea, and read one aloud.
 + belongs
 - belong || Chủ ngữ là "The box", số ít; "letters" chỉ nằm trong cụm giới từ.
 - belonging || Không phải động từ chia thì.
 - have belonged || Chủ ngữ số ít không đi với "have".
 E Bỏ phần giữa: "The box ... belongs to the woman".
 #FSS M
-P Mudskippers, which are fish that spend most of their time out of the water, ______ air in their cheeks the way that a diver carries it in a tank.
+P Mudskippers, which are fish that spend most of their time out of the water, ______ air in their cheeks the way that a diver carries it in a tank. They walk over the mud on their front fins, and they have to keep their skin wet in order to breathe.
 + carry
 - carrying || Không phải động từ chia thì, câu thiếu động từ chính.
 - to carry || Nguyên mẫu không làm vị ngữ được.
 - having carried || Phân từ, không làm động từ chính.
 E "Mudskippers, which..., ____ air": cần động từ chính chia thì, carry.
 #FSS H
-P Too heavy to lift and too old to repair, ______ In the end the workers built the new kitchen around it.
+P Too heavy to lift and too old to repair, ______ In the end the workers built the new kitchen around it. It is warm there in winter, and the cook has put a chair next to it. Visitors always think that it was planned.
 + the iron stove stayed where it was.
 - nobody could move the iron stove. || Thành ra "nobody" nặng và cũ.
 - it was decided to leave the iron stove. || "it" ở đây không chỉ cái bếp.

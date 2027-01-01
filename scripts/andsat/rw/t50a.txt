@@ -132,7 +132,7 @@ P Béla Bartók walked from village to village with a recording machine strapped
 - them; that which, || Dấu phẩy sau "which" cắt mệnh đề.
 E Câu 2 đủ: "What he had collected…, … he spent the rest of his life putting in order" (tân ngữ đảo lên đầu) → dấu chấm.
 #BOU X
-P The villagers' word for the wind that comes down off the glacier in ______ that they use for a guest who stays too long.
+P The villagers' word for the wind that comes down off the glacier in ______ that they use for a guest who stays too long. Neither is thought to be rude. Both are given soup, and both are talked about for weeks once they have gone.
 + August is the same one
 - August, is the same one || Không đặt dấu phẩy giữa chủ ngữ và động từ.
 - August is the same one, || Dấu phẩy cắt "one" khỏi mệnh đề "that they use" vốn bắt buộc.
@@ -140,7 +140,7 @@ P The villagers' word for the wind that comes down off the glacier in ______ tha
 E Chủ ngữ dài "The villagers' word for the wind that…in August" + is + the same one that they use → không có dấu nào.
 K Câu dài không có nghĩa là cần dấu. Tìm khung: "The word … is the same one that…". Không có phần nào bỏ được, nên không có dấu phẩy nào được đứng lẻ.
 #BOU H
-P The moraine, a ridge of stones and clay that the glacier pushed up in front of ______ shows how far the ice had come before it began to draw back.
+P The moraine, a ridge of stones and clay that the glacier pushed up in front of ______ shows how far the ice had come before it began to draw back. Behind it there is now a lake, and the village that used to be told about the ice takes its water from there.
 + it like a broom,
 - it, like a broom || Mở phẩy trước "like" nhưng thiếu dấu phẩy đóng cả phần chú thích.
 - it like a broom || Thiếu dấu phẩy đóng phần chú thích sau "moraine".
@@ -161,7 +161,7 @@ P The muskrat's habit of building its house out of the very plants that it eats,
 - are a delight to || Số nhiều.
 E Chủ ngữ: The muskrat's habit … → DELIGHTS.
 #FSS X
-P ______ for its lack of stairs, which he said he had left out in order to keep his visitors humble, the house that the old judge designed can be entered only by a ladder.
+P ______ for its lack of stairs, which he said he had left out in order to keep his visitors humble, the house that the old judge designed can be entered only by a ladder. It was sold last year to a family with a very old dog.
 + Known in three counties
 - Knowing in three counties || "Knowing" nghĩa là ngôi nhà biết điều gì.
 - It is known in three counties || Tạo hai câu độc lập nối bằng dấu phẩy.
@@ -169,7 +169,7 @@ P ______ for its lack of stairs, which he said he had left out in order to keep 
 E Cụm phân từ bị động bổ nghĩa cho "the house": KNOWN … for its lack of stairs, …, the house….
 K Có hai bẫy: ngữ pháp (câu độc lập + dấu phẩy) và nghĩa (although). Đọc bỏ phần "which…humble" rồi ghép: "Known for its lack of stairs, the house can be entered only by a ladder."
 #FSS H
-P The engineers who were called in after the collapse found that the bolts had been tightened in the wrong order and that the inspector, to whom this ______ a week before, had written it down and gone on leave.
+P The engineers who were called in after the collapse found that the bolts had been tightened in the wrong order and that the inspector, to whom this ______ a week before, had written it down and gone on leave. He has since been promoted.
 + had been reported
 - was reported || Việc báo xảy ra TRƯỚC khi kỹ sư tới và trước "had written".
 - has been reported || Hiện tại hoàn thành không hợp mốc quá khứ.

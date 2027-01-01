@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Redwoods need fire because it kills the insects that eat their seeds. || Đoạn không nhắc tới côn trùng.
 E Cây già có vỏ dày nên không sao, còn lửa dọn đất trống cho hạt nảy mầm.
 #COT M
-P Many teachers ask students to put away their phones during a lesson. Psychologist Hanna Lindqvist claims that a phone makes it harder to pay attention even when nobody is using it, simply because it can be seen.
+P Many teachers ask students to put away their phones during a lesson. Psychologist Hanna Lindqvist claims that a phone makes it harder to pay attention even when nobody is using it, simply because it can be seen. Some schools have begun to collect them at the door.
 Q Which finding, if true, would most directly support Lindqvist's claim?
 + Students did worse on an attention test when a switched-off phone lay on the desk than when it lay in a bag.
 - Students who sent messages during an attention test did worse than students who did not. || Ở đây điện thoại ĐANG được dùng.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Lindqvist's claim?
 - Students did as well on an attention test when a phone lay on the desk as when a book did. || Nếu vậy điện thoại không gây hại gì thêm.
 E Cần ba điều: không ai dùng (tắt máy), khác nhau ở chỗ NHÌN THẤY hay không, và đo sự chú ý.
 #COT M
-P "Stopping by Woods on a Snowy Evening" is a 1923 poem by Robert Frost. A student claims that the speaker is drawn to the woods but feels that he has duties elsewhere.
+P "Stopping by Woods on a Snowy Evening" is a 1923 poem by Robert Frost. A student claims that the speaker is drawn to the woods but feels that he has duties elsewhere. It is the darkest evening of the year, and he has stopped his horse to watch the snow fall.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "The woods are lovely, dark and deep, / But I have promises to keep"
 - "Whose woods these are I think I know. / His house is in the village though" || Chỉ nói về người chủ khu rừng.
@@ -121,49 +121,49 @@ Q Which choice most logically completes the text?
 - was changed by the villagers because they disliked what it meant. || Dân làng không hề biết nghĩa cũ cho tới khi học giả nói.
 E Sông ồn, nên "the quiet one" không khớp; sông nông đúng chỗ hai làng, nên "ford" khớp. Nghĩa cũ tả con sông đúng hơn.
 #BOU E
-P The oldest known pair of ice skates was made from the leg bones of a ______ skaters stood on the flat bones and pushed themselves along with a stick.
+P The oldest known pair of ice skates was made from the leg bones of a ______ skaters stood on the flat bones and pushed themselves along with a stick. They kept both feet on the ice the whole time. Metal blades, which let a skater push off with each foot, came many centuries later.
 + horse. The
 - horse, the || Hai câu độc lập chỉ nối bằng dấu phẩy: comma splice.
 - horse the || Thiếu dấu câu giữa hai câu.
 - horse, and, the || Dấu phẩy sau "and" sai.
 E "The skaters stood..." là câu mới có đủ chủ ngữ và động từ: dùng dấu chấm.
 #BOU M
-P Jacob Lawrence, who painted the story of the Great Migration in sixty small ______ all of them at the same time so that the colors would match.
+P Jacob Lawrence, who painted the story of the Great Migration in sixty small ______ all of them at the same time so that the colors would match. He would put one color on every picture, and then he would begin again with the next. He was only twenty-three when he finished.
 + panels, worked on
 - panels worked on || Mệnh đề "who..." mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
 - panels; worked on || Chấm phẩy không được tách chủ ngữ với động từ.
 - panels, and worked on || "and" làm "Jacob Lawrence" mất động từ chính.
 E Phần chèn "who painted ... panels" nằm giữa hai dấu phẩy; động từ chính của câu là "worked".
 #BOU M
-P The recipe for a good night's sleep has not changed in a hundred ______ room, a quiet street, and nothing to worry about in the morning.
+P The recipe for a good night's sleep has not changed in a hundred ______ room, a quiet street, and nothing to worry about in the morning. Doctors would now add that lamps and telephones ought to be left in another room. My grandfather, who never owned either, slept until he was ninety-six.
 + years: a dark
 - years; a dark || Sau chấm phẩy phải là mệnh đề độc lập; đây chỉ là danh sách.
 - years a dark || Thiếu dấu để mở danh sách.
 - years, and a dark || "and" nối danh sách với "years" thì câu vô nghĩa.
 E Mệnh đề trước đã trọn; phần sau kể ra "recipe" gồm những gì: dấu hai chấm.
 #BOU H
-P Silkworms are fed only on the leaves of the mulberry ______ the moths that they become are never fed at all, since a silk moth has no working mouth and lives for only a few days.
+P Silkworms are fed only on the leaves of the mulberry ______ the moths that they become are never fed at all, since a silk moth has no working mouth and lives for only a few days. Each one lays several hundred eggs before it dies.
 + tree;
 - tree, || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
 - tree || Thiếu dấu câu giữa hai mệnh đề độc lập.
 - tree, while, || Dấu phẩy sau "while" sai.
 E Hai vế đều đủ chủ ngữ, động từ ("Silkworms are fed", "the moths ... are never fed"): nối bằng chấm phẩy.
 #FSS E
-P The smell of the pancakes that the twins were making in the kitchen ______ their father before the alarm clock did.
+P The smell of the pancakes that the twins were making in the kitchen ______ their father before the alarm clock did. Their mother had told them to let him sleep. She came down a few minutes later and found all three of them eating with their fingers from one plate.
 + woke
 - wake || Chủ ngữ "The smell" số ít, và "did" cho biết là quá khứ.
 - waking || Không phải động từ chia thì, câu thiếu vị ngữ.
 - have woken || Chủ ngữ số ít không đi với "have".
 E Bỏ phần giữa: "The smell ... woke their father before the alarm clock did".
 #FSS M
-P Grasshoppers, which have their ears on the sides of the belly and not on the head, ______ one another across a field by the rhythm of their songs.
+P Grasshoppers, which have their ears on the sides of the belly and not on the head, ______ one another across a field by the rhythm of their songs. Each kind has a song of its own, and a female will usually pay no attention to the song of any other kind.
 + recognize
 - recognizing || Không phải động từ chia thì, câu thiếu động từ chính.
 - to recognize || Nguyên mẫu không làm vị ngữ được.
 - having recognized || Phân từ, không làm động từ chính.
 E "Grasshoppers, which..., ____ one another": cần động từ chính chia thì, recognize.
 #FSS H
-P Painted on the inside of a drawer where nobody was meant to look, ______ The buyer thought about it for a week, and then she had the drawer hung on the wall.
+P Painted on the inside of a drawer where nobody was meant to look, ______ The buyer thought about it for a week, and then she had the drawer hung on the wall. Nobody has been able to tell her who the painter was.
 + the portrait was finer than anything else in the shop.
 - the buyer found a portrait finer than anything else in the shop. || Thành ra người mua được vẽ trong ngăn kéo.
 - there was a portrait finer than anything else in the shop. || "there" không thể là thứ được vẽ.

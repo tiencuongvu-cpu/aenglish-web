@@ -1,33 +1,33 @@
 #WIC E
-P Elephants seem to ______ old friends. When two that had once lived together met again after twenty years, they rushed toward each other, trumpeting, and touched trunks.
+P Elephants seem to ______ old friends. When two that had once lived together met again after twenty years, they rushed toward each other, trumpeting, and touched trunks. Their keepers, who had been worried that the two might fight, stood and watched in surprise. The animals stayed side by side for the rest of the day.
 + remember
 - avoid || Chúng chạy tới nhau, không tránh.
 - teach || Không có việc dạy.
 - fear || Ngược với cảnh vui mừng.
 E Hai mươi năm sau gặp lại vẫn mừng rỡ: chúng nhớ bạn cũ, remember.
 #WIC E
-P The soil in the valley is so ______ that farmers there can grow three crops in a single year without adding anything to it. Families there have farmed the same fields for hundreds of years.
+P The soil in the valley is so ______ that farmers there can grow three crops in a single year without adding anything to it. Families there have farmed the same fields for hundreds of years. They keep it healthy by changing what they plant in each field every season.
 + rich
 - deep || Độ sâu không giải thích ba vụ một năm mà không cần bón.
 - cold || Đất lạnh thì khó trồng.
 - dry || Đất khô thì khó trồng.
 E Ba vụ một năm mà không bón phân: đất màu mỡ, rich.
 #WIC E
-P Because the two towns shared one doctor, she had to ______ her time carefully: Mondays and Tuesdays in the first, Thursdays and Fridays in the second, and Wednesdays on the road between them.
+P Because the two towns shared one doctor, she had to ______ her time carefully: Mondays and Tuesdays in the first, Thursdays and Fridays in the second, and Wednesdays on the road between them. She drove an old green car, and children along the road learned to wave when they saw it coming.
 + divide
 - waste || "Carefully" trái với lãng phí.
 - forget || Không hợp nghĩa.
 - hide || Không hợp nghĩa.
 E Lịch chia theo ngày cho hai nơi: divide.
 #WIC M
-P The painter's neighbors thought her ______ because she never spoke at town meetings. In fact she was only shy, and those who visited her studio found her warm and full of jokes.
+P The painter's neighbors thought her ______ because she never spoke at town meetings. In fact she was only shy, and those who visited her studio found her warm and full of jokes. By the time she died, half the town had come to tea there, and she had painted many of their faces.
 + unfriendly
 - talkative || Ngược với việc không bao giờ nói.
 - famous || Không giải thích việc im lặng.
 - generous || Không đối lập với warm.
 E "In fact... warm": hàng xóm tưởng bà lạnh lùng, unfriendly.
 #WIC M
-P At first the new medicine seemed to work for everyone. As more people took it, however, doctors began to notice ______. A few patients did not improve at all, and one grew worse.
+P At first the new medicine seemed to work for everyone. As more people took it, however, doctors began to notice ______. A few patients did not improve at all, and one grew worse. The doctors stopped giving it until they could learn why, and they asked the company for more tests.
 + exceptions
 - improvements || "However" và ví dụ cho thấy điều xấu.
 - directions || Chỉ dẫn: không hợp.
@@ -75,7 +75,7 @@ Q Based on the text, what effect does Colin have on the people who listen to him
 - They wonder whether he is really ten years old. || Tuổi chỉ để cho thấy cậu còn nhỏ.
 E "It seemed as if you believed him almost in spite of yourself".
 #COT E
-P Hens often stop laying in the winter, when the days are short. A farmer thinks that the hens on her farm lay more eggs when they have more hours of light.
+P Hens often stop laying in the winter, when the days are short. Farmers have tried many ways to change this, from warmer houses to richer food. A farmer thinks that the hens on her farm lay more eggs when they have more hours of light.
 Q Which finding, if true, would most directly support the farmer's idea?
 + Hens in a barn with lamps that stayed on in the evening laid more eggs than hens in a barn without them.
 - Hens in a barn with lamps that stayed on in the evening ate their food more slowly than the other hens did. || Nói về tốc độ ăn.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the farmer's idea?
 - Hens that lived near the road laid eggs that were the same size as those of the hens that lived near the pond. || Nói về vị trí và kích thước trứng.
 E So sánh nhiều ánh sáng và ít ánh sáng, theo số trứng.
 #COT M
-P In Charlotte Brontë's 1847 novel Jane Eyre, the narrator describes two sisters, Diana and Mary. A student claims that the narrator is drawn to Diana partly because she enjoys following a strong person.
+P In Charlotte Brontë's 1847 novel Jane Eyre, the narrator describes two sisters, Diana and Mary. A student claims that the narrator is drawn to Diana partly because she enjoys following a strong person. The sisters take the narrator into their home when she is poor and has nowhere else to go.
 Q Which quotation from Jane Eyre most effectively illustrates the student's claim?
 + "It was my nature to feel pleasure in yielding to an authority supported like hers"
 - "Diana had a voice toned, to my ear, like the cooing of a dove" || Tả giọng nói, không nói về việc thích nghe theo.
@@ -120,70 +120,70 @@ P Workers building a road in Mexico found the bones of dozens of mammoths in a g
 - were probably made by the workers building the road. || Xương đã nằm trong hố từ trước.
 E Loại voi ma mút, loại lũ; vách thẳng, nơi voi hay tới: bẫy do người đào.
 #BOU E
-P Most spiders have eight ______ but some kinds that live in dark caves have none at all. These spiders find their way by touch. They can also feel small movements in the air.
+P Most spiders have eight ______ but some kinds that live in dark caves have none at all. These spiders find their way by touch. They can also feel small movements in the air. Some of them can tell the size of an insect before they have even touched it.
 + eyes,
 - eyes || Hai mệnh đề độc lập nối bằng but cần dấu phẩy.
 - eyes: || Hai chấm không đứng trước but ở đây.
 - eyes. || Dấu chấm rồi chữ but viết thường: sai.
 E Hai mệnh đề độc lập + but: phẩy trước but.
 #BOU E
-P The Eiffel Tower was supposed to stand for only twenty ______ was saved because it turned out to be useful as a radio antenna. Today it is one of the most visited monuments in the world.
+P The Eiffel Tower was supposed to stand for only twenty ______ was saved because it turned out to be useful as a radio antenna. Today it is one of the most visited monuments in the world. Millions of people climb it every year, and it is painted by hand about every seven years.
 + years. It
 - years, it || Comma splice.
 - years it || Hai câu dính liền.
 - years. Because it || Tạo mệnh đề phụ, hỏng cấu trúc "it was saved because".
 E Hai câu độc lập: dấu chấm.
 #BOU M
-P Although the island is only four kilometers ______ it is home to eleven kinds of birds that are found nowhere else. Scientists visit it every spring to count them.
+P Although the island is only four kilometers ______ it is home to eleven kinds of birds that are found nowhere else. Scientists visit it every spring to count them. They must bring their own food and water with them, because nobody lives there and there is no shop.
 + long,
 - long || Mệnh đề Although đứng đầu cần dấu phẩy.
 - long; || Mệnh đề phụ không đứng một mình.
 - long, but || Although và but không dùng cùng nhau.
 E Although + mệnh đề phụ + phẩy + mệnh đề chính.
 #BOU M
-P Mr. ______ garden, which wins a prize every year, is watered entirely with rain that he collects in old bathtubs. He gives most of the flowers away.
+P Mr. ______ garden, which wins a prize every year, is watered entirely with rain that he collects in old bathtubs. He gives most of the flowers away. On Saturday mornings he puts them in buckets beside the gate, and anyone who passes may take a bunch home.
 + Ortiz's
 - Ortizes || Số nhiều, không sở hữu.
 - Ortizes' || Sở hữu số nhiều, nhưng chỉ có một ông Ortiz.
 - Ortiz || Thiếu sở hữu trước garden.
 E Khu vườn CỦA ông Ortiz: Ortiz's.
 #FSS E
-P The man who repairs the clocks in all of the city's towers ______ afraid of heights. He never looks down, he says, and he always sings while he works.
+P The man who repairs the clocks in all of the city's towers ______ afraid of heights. He never looks down, he says, and he always sings while he works. His daughter, who is not afraid of anything, has begun to learn the work from him, and she hopes to take over when he stops.
 + is
 - are || Chủ ngữ là the man, không phải towers hay clocks.
 - were || Số nhiều.
 - be || Không phải động từ chia.
 E Bỏ mệnh đề who: The man is afraid.
 #FSS E
-P If you leave the milk outside tonight, it ______ by morning, because the temperature is going to drop well below zero. A frozen bottle can crack, so bring it in before you go to bed.
+P If you leave the milk outside tonight, it ______ by morning, because the temperature is going to drop well below zero. A frozen bottle can crack, so bring it in before you go to bed. You can put it on the step again tomorrow, when the day gets warmer.
 + will freeze
 - froze || Quá khứ: sai với tonight.
 - has frozen || Hiện tại hoàn thành không hợp với tương lai.
 - would have frozen || Trái quá khứ: không hợp với "if you leave".
 E Điều kiện loại 1: if + hiện tại, will + động từ.
 #FSS M
-P My sister speaks three languages, plays two instruments, and ______ her own clothes. She says that she would like to learn to fly next. I can hardly keep up with her.
+P My sister speaks three languages, plays two instruments, and ______ her own clothes. She says that she would like to learn to fly next. I can hardly keep up with her. Last week she told me that she had already found a teacher and was going to begin in the spring.
 + makes
 - making || Phá song song với speaks, plays.
 - she makes || Thêm chủ ngữ làm hỏng danh sách động từ.
 - to make || Phá song song.
 E Song song: speaks, plays, and makes.
 #TRA E
-P The recipe calls for two hours in the oven. ______ if you are in a hurry, you can cut the potatoes into small pieces and bake them for forty minutes.
+P The recipe calls for two hours in the oven. ______ if you are in a hurry, you can cut the potatoes into small pieces and bake them for forty minutes. They will not be as soft, but they will still taste very good with salt and a little butter.
 + However,
 - For this reason, || Hai tiếng không phải lý do để nướng 40 phút.
 - In the same way, || Hai cách khác nhau.
 - For example, || Không phải ví dụ.
 E Bình thường hai tiếng, NHƯNG nếu vội có cách khác.
 #TRA E
-P Volcanoes can destroy whole towns. They can also create new land. ______ the island of Surtsey, near Iceland, rose out of the sea during an eruption in 1963.
+P Volcanoes can destroy whole towns. They can also create new land. ______ the island of Surtsey, near Iceland, rose out of the sea during an eruption in 1963. At first it was only bare black rock. Seeds soon came on the wind and on the feet of birds, and now many plants grow there.
 + For instance,
 - In contrast, || Surtsey minh họa cho câu trước.
 - Therefore, || Không phải kết luận.
 - Even so, || Không phải nhượng bộ.
 E Surtsey là ví dụ của đất mới do núi lửa tạo ra.
 #TRA M
-P No one in the family would say who had broken the window. My brother looked at the ceiling. My cousin looked at her shoes. The dog, ______ looked straight at my father and wagged its tail.
+P No one in the family would say who had broken the window. My brother looked at the ceiling. My cousin looked at her shoes. The dog, ______ looked straight at my father and wagged its tail. In the end, my father laughed and sent everyone out to buy new glass.
 + meanwhile,
 - therefore, || Việc chó nhìn không phải kết quả.
 - for example, || Con chó hành động khác, không phải ví dụ của né tránh.
@@ -195,6 +195,8 @@ N It is more than 9,000 kilometers long.
 N It runs from Moscow to Vladivostok.
 N The trip takes about seven days.
 N The railway was completed in 1916.
+N Travelers can sleep and eat on the train.
+N It passes Lake Baikal on the way.
 Q The student wants to tell readers how long a trip on the railway takes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + A trip on the Trans-Siberian Railway from Moscow to Vladivostok takes about seven days.
 - The Trans-Siberian Railway, which was completed in 1916, runs from Moscow to Vladivostok. || Không có thời gian đi.

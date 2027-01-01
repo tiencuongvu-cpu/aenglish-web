@@ -89,7 +89,7 @@ Q Which finding, if true, would most directly support Casals's claim?
 E Nếu cỡ thị trấn giải thích tất cả, thì khi giữ cỡ BẰNG NHAU, mối liên hệ cò – trẻ em phải BIẾN MẤT.
 K Muốn thử một "yếu tố thứ ba": giữ nó cố định rồi xem mối liên hệ ban đầu còn hay mất.
 #COT H
-P "Mutability" is an 1816 poem by Percy Bysshe Shelley. A student claims that the speaker arrives at a paradox: the one thing that can be counted on to last is change itself.
+P "Mutability" is an 1816 poem by Percy Bysshe Shelley. A student claims that the speaker arrives at a paradox: the one thing that can be counted on to last is change itself. He compares human beings to clouds that cross the moon and to harps that sound different in every wind.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Man's yesterday may ne'er be like his morrow; / Nought may endure but Mutability."
 - "We are as clouds that veil the midnight moon; / How restlessly they speed, and gleam, and quiver" || Nói con người thay đổi như mây, chưa nói điều gì BỀN.
@@ -127,14 +127,14 @@ Q Which choice most logically completes the text?
 E Năm thường vốn khoảng 50: sau một năm tệ bất thường, con số tự về mức cũ dù KHÔNG LÀM GÌ.
 K Khi người ta chọn đối tượng đúng lúc nó ở mức cực đoan, lần đo sau thường gần trung bình hơn, có can thiệp hay không.
 #BOU H
-P The composer left no instructions about how fast the piece should be ______ the only clue, a word scratched out so heavily that the pen tore the paper, suggests that she changed her mind.
+P The composer left no instructions about how fast the piece should be ______ the only clue, a word scratched out so heavily that the pen tore the paper, suggests that she changed her mind. Every pianist who has recorded it has therefore had to make it up for her.
 + played, and
 - played and || Hai mệnh đề độc lập nối bằng "and" cần dấu phẩy phía trước.
 - played, || Dấu phẩy một mình không nối được hai câu độc lập.
 - played and, || Dấu phẩy phải đứng trước "and", không phải sau.
 E "The composer left no instructions..." + "the only clue... suggests...": hai câu độc lập → ", and".
 #BOU X
-P The old philosopher had read everything, and he could recite whole pages from memory. The thing that struck every visitor to the philosopher's ______ that there was not a single book in it.
+P The old philosopher had read everything, and he could recite whole pages from memory. The thing that struck every visitor to the philosopher's ______ that there was not a single book in it. He had given them all away, he said, as soon as he was sure of them.
 + house was
 - house, was || Dấu phẩy cắt chủ ngữ "The thing that struck every visitor..." khỏi động từ "was".
 - house was, || Dấu phẩy cắt động từ khỏi mệnh đề "that there was not...".
@@ -142,14 +142,14 @@ P The old philosopher had read everything, and he could recite whole pages from 
 E Chủ ngữ dài + "was" + mệnh đề "that...": một câu liền, không dấu nào.
 K Mệnh đề "that struck every visitor" xác định "the thing", không phải phần chen: không có dấu phẩy.
 #BOU H
-P Three things were found in the sunken boat, and together they told its story: a bag of Roman coins, none later than the year 68; a cook's knife, still ______ a child's shoe.
+P Three things were found in the sunken boat, and together they told its story: a bag of Roman coins, none later than the year 68; a cook's knife, still ______ a child's shoe. The boat had gone down in a river, within sight of both banks.
 + sharp; and
 - sharp, and || Các mục đã có dấu phẩy bên trong và đã ngăn nhau bằng dấu chấm phẩy.
 - sharp and || Thiếu dấu ngăn giữa hai mục.
 - sharp: and || Dấu hai chấm không ngăn các mục của danh sách.
 E "a bag..., none later than...; a cook's knife, still sharp; and a child's shoe": giữ dấu chấm phẩy.
 #BOU X
-P Whether the king ever read the letter that his brother had sent from prison is not ______ that he kept it, unopened or not, in the drawer beside his bed until he died is certain.
+P Whether the king ever read the letter that his brother had sent from prison is not ______ that he kept it, unopened or not, in the drawer beside his bed until he died is certain. His servants said that he sometimes took it out and held it to the lamp.
 + known;
 - known, || Dấu phẩy không nối được hai câu độc lập.
 - known || Hai câu dính liền.
@@ -157,14 +157,14 @@ P Whether the king ever read the letter that his brother had sent from prison is
 E Hai câu độc lập: "Whether... is not known" và "that he kept it... is certain" (mệnh đề "that" làm chủ ngữ) → dấu chấm phẩy.
 K Tìm động từ chính của vế sau: "is certain". Nó cho biết cả cụm "that he kept it... died" là chủ ngữ.
 #FSS H
-P What the two reports have in common, apart from the many spelling mistakes that both of them contain, ______ a complete silence about the money.
+P What the two reports have in common, apart from the many spelling mistakes that both of them contain, ______ a complete silence about the money. Each describes at length how the bank was entered, how many people were in it, and what the weather was like. A reader could finish both without learning that anything had been taken.
 + is
 - are || Chủ ngữ là cả mệnh đề "What the two reports have in common" (số ít).
 - have been || Số nhiều, sai với mệnh đề "What...".
 - were || Số nhiều, sai với mệnh đề "What...".
 E Mệnh đề "What..." làm chủ ngữ, bổ ngữ là "a complete silence" → động từ số ít "is".
 #FSS X
-P Every family in the town had a story about the house on the hill, and every story ended with a scream. Having been told all her life that the house was haunted, ______
+P Every family in the town had a story about the house on the hill, and every story ended with a scream. Having been told all her life that the house was haunted, ______ She has bought it since, and she sometimes knocks on the walls herself.
 + the girl was almost sorry to find, on the night when she finally slept there, that nothing happened.
 - nothing that happened on the night when she finally slept there came as a surprise to the girl. || "nothing" không phải người "been told all her life".
 - the night when the girl finally slept there was almost a disappointment, since nothing happened. || "the night" không phải người được kể.
@@ -172,7 +172,7 @@ P Every family in the town had a story about the house on the hill, and every st
 E Người "told all her life" phải là chủ ngữ ngay sau dấu phẩy: "the girl".
 K Mọi đáp án đều nhắc tới cô bé; chỉ một đáp án đặt cô bé ở vị trí CHỦ NGỮ.
 #FSS H
-P The expedition carried enough food for forty days, which was more than anybody thought would be needed, but by the time the ice released the ship, the men ______ on seal meat for over a year.
+P The expedition carried enough food for forty days, which was more than anybody thought would be needed, but by the time the ice released the ship, the men ______ on seal meat for over a year. Nobody in the party ever ate it again.
 + had been living
 - have been living || Mốc "by the time the ice released" ở quá khứ: cần quá khứ hoàn thành.
 - are living || Hiện tại không hợp với chuyện đã qua.

@@ -143,7 +143,7 @@ P The historian's claim that the treaty was never signed, which rests on a singl
 E "The historian's claim [that...], [which rests on..., and a damaged one at that], has been repeated".
 K Tìm động từ của "claim". Cụm "at that" (= thêm nữa là) kết thúc phần chen; đừng đọc "that has" thành một cụm.
 #BOU X
-P There were, the curator explained, two ways of hanging the ______ of which would please the lender: by date, which would put his grandfather beside the fire extinguisher, or by size, which would put him behind the door.
+P There were, the curator explained, two ways of hanging the ______ of which would please the lender: by date, which would put his grandfather beside the fire extinguisher, or by size, which would put him behind the door. The lender has since asked to have them back.
 + pictures, neither
 - pictures; neither || "neither of which..." không phải câu đầy đủ, không đứng sau dấu chấm phẩy.
 - pictures. Neither || "Neither of which would please the lender" là mệnh đề quan hệ, không tự thành câu.
@@ -151,21 +151,21 @@ P There were, the curator explained, two ways of hanging the ______ of which wou
 E "two ways..., neither of which would please": mệnh đề quan hệ nối bằng dấu phẩy. ("neither of them" thì mới cần dấu chấm phẩy.)
 K Nhìn chữ sau chỗ trống: "of which" (phụ thuộc) khác "of them" (độc lập). Một chữ quyết định dấu câu.
 #BOU H
-P Asked whether the experiment had failed, the director replied that it had ______ that it had taught them precisely which of their assumptions had been wrong, and that this was more than could be said for most successes.
+P Asked whether the experiment had failed, the director replied that it had ______ that it had taught them precisely which of their assumptions had been wrong, and that this was more than could be said for most successes. The newspaper printed only the first word of his answer.
 + not; that
 - not that || Hai mệnh đề "that" song song dính nhau, dễ đọc nhầm thành "not that...".
 - not. That || Câu sau sẽ mất động từ chính: "That it had taught them..., and that this was..." không thành câu.
 - not; that, || Dấu phẩy sau "that" cắt nó khỏi mệnh đề mà nó mở ("it had taught them").
 E "replied that it had not; that it had taught them...; and that this was more...": các mệnh đề "that" song song, ngăn bằng dấu chấm phẩy cho rõ.
 #BOU H
-P The magpie that appears in the corner of the altarpiece, and which guidebooks describe as a symbol of ______ painted, as we now know from the account books, because the patron's daughter had one.
+P The magpie that appears in the corner of the altarpiece, and which guidebooks describe as a symbol of ______ painted, as we now know from the account books, because the patron's daughter had one. The bird was called Pica, and it cost more to feed than the cook did.
 + death, was
 - death was || Phần chen "and which guidebooks describe..." mở bằng dấu phẩy, phải đóng bằng dấu phẩy.
 - death; was || Dấu chấm phẩy cắt "The magpie" khỏi "was painted".
 - death, it was || "it" làm câu có hai chủ ngữ.
 E "The magpie that..., [and which... death], was painted": đóng phần chen rồi mới tới động từ.
 #FSS X
-P Not until the last of the scaffolding had been taken down, and the crowd had begun to clap, ______ that the statue was facing the wrong way.
+P Not until the last of the scaffolding had been taken down, and the crowd had begun to clap, ______ that the statue was facing the wrong way. The sculptor was sent for. He walked around it twice and said that it was the crowd that was standing in the wrong place.
 + did anyone notice
 - anyone noticed || Mở đầu bằng "Not until" thì mệnh đề chính phải đảo ngữ.
 - anyone did notice || Chưa đảo trợ động từ lên trước chủ ngữ.
@@ -173,7 +173,7 @@ P Not until the last of the scaffolding had been taken down, and the crowd had b
 E Not until + mệnh đề, + did + chủ ngữ + động từ.
 K Hai bước: (1) "Not until" đứng đầu thì đảo ngữ; (2) việc xảy ra sau thì dùng quá khứ đơn.
 #FSS X
-P A dictionary that admits every new word and one that admits none ______ the same mistake about what a dictionary is for.
+P A dictionary that admits every new word and one that admits none ______ the same mistake about what a dictionary is for. The first treats it as a mirror and the second as a fence. A good one is more like a map, which leaves out most of what is there so that a person can find something.
 + are making
 - is making || Chủ ngữ là hai quyển: "A dictionary... and one...": số nhiều.
 - has been making || Số ít.
@@ -181,7 +181,7 @@ P A dictionary that admits every new word and one that admits none ______ the sa
 E "A dictionary that... and one that...": hai chủ ngữ nối bằng "and", động từ số nhiều.
 K Đừng để "none" ngay trước chỗ trống đánh lừa. Gạch hai mệnh đề "that", còn lại: "A dictionary and one ___".
 #FSS H
-P Praised by everyone who had not had to live in it, ______ until the architect's own mother spent a winter there.
+P Praised by everyone who had not had to live in it, ______ until the architect's own mother spent a winter there. Her letters to him have been published. They describe the sunrise, which was splendid, and the temperature of the bath, which was not.
 + the glass house was considered a masterpiece
 - critics considered the glass house a masterpiece || Người được "Praised" không phải nhà phê bình.
 - nobody doubted that the glass house was a masterpiece || "nobody" không được khen bởi "everyone who had not had to live in it".

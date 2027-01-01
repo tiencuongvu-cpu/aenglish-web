@@ -83,7 +83,7 @@ Q Which finding, if true, would most strongly support Wolny's explanation over t
 - In the town that Wolny studied, people who worked nearby complained about the fee more often than people who came to shop did. || Cho thấy ai bị ảnh hưởng, chưa cho biết vì sao doanh số tăng.
 E Tách hai yếu tố: PHÍ và LUÂN CHUYỂN chỗ đậu. Miễn phí nhưng giới hạn một giờ thì có luân chuyển mà không có phí; doanh số vẫn tăng thì Wolny đúng.
 #COT H
-P Hamlet is a tragedy written by William Shakespeare around 1600. A critic argues that Hamlet blames his failure to act on a habit of excessive reflection, which he believes robs a decision of its force.
+P Hamlet is a tragedy written by William Shakespeare around 1600. A critic argues that Hamlet blames his failure to act on a habit of excessive reflection, which he believes robs a decision of its force. Early in the play, the ghost of Hamlet's father has asked him to take revenge, and he has still not done so.
 Q Which quotation from Hamlet most effectively illustrates the critic's argument?
 + "And thus the native hue of resolution / Is sicklied o'er with the pale cast of thought, / And enterprises of great pith and moment / With this regard their currents turn awry / And lose the name of action."
 - "What a piece of work is a man! how noble in reason! how infinite in faculty! in form and moving how express and admirable! in action how like an angel! in apprehension how like a god!" || Ca ngợi lý trí và hành động của con người, không nói suy nghĩ cản hành động.

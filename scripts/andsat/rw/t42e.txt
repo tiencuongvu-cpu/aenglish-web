@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Amundsen's claim?
 - A real corpse flower was warmest in the evening, several hours after the first flies had landed on it. || Ruồi đến trước lúc ấm nhất: không ủng hộ.
 E Cùng một mùi, khi được LÀM ẤM thì ruồi ở xa hơn cũng tìm tới.
 #COT M
-P "Jabberwocky" is an 1871 poem by Lewis Carroll in which a young man goes out to fight a monster. A student claims that the poem shows the father's joy at his son's victory.
+P "Jabberwocky" is an 1871 poem by Lewis Carroll in which a young man goes out to fight a monster. A student claims that the poem shows the father's joy at his son's victory. The poem is full of words that Carroll made up, but the story is easy to follow.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "And hast thou slain the Jabberwock? / Come to my arms, my beamish boy!"
 - "Beware the Jabberwock, my son! / The jaws that bite, the claws that catch!" || Lời CẢNH BÁO trước trận đánh.
@@ -127,14 +127,14 @@ P Yuri Gagarin, the first person to travel into space, came down by parachute in
 - potatoes and, they || Dấu phẩy đặt sai: phải đứng trước "and".
 E Câu thứ nhất kết thúc ở "potatoes"; "They took him..." là câu mới.
 #BOU H
-P Visitors to the cave are asked to leave three things at the ______ shoes, which carry in seeds; lamps, which make algae grow on the walls; and food of any kind.
+P Visitors to the cave are asked to leave three things at the ______ shoes, which carry in seeds; lamps, which make algae grow on the walls; and food of any kind. The paintings inside are older than any city, and they have begun to fade.
 + entrance:
 - entrance; || Phần sau là danh sách danh từ, không phải mệnh đề độc lập.
 - entrance, || Dấu phẩy không đủ để mở danh sách có dấu chấm phẩy bên trong, sau một câu trọn vẹn.
 - entrance || Thiếu dấu giữa câu trọn vẹn và danh sách.
 E "three things" → dấu hai chấm → liệt kê: shoes...; lamps...; and food.
 #BOU M
-P Plywood is made of thin sheets of wood that are glued together so that the lines in each sheet run across those in the ______ which is why it bends less easily than a plain board does.
+P Plywood is made of thin sheets of wood that are glued together so that the lines in each sheet run across those in the ______ which is why it bends less easily than a plain board does. Builders use it for floors, for boats, and for the seats of chairs.
 + next,
 - next; || "which is why..." là mệnh đề phụ, không đứng sau dấu chấm phẩy.
 - next. || "which is why..." đứng một mình là mảnh câu.
@@ -148,7 +148,7 @@ P Most of the instruments in the museum are silent from one year to the next. Th
 - tree, they are || "they" là chủ ngữ thừa.
 E "The oldest xylophones..., [which were carved from a single tree], are played...": đóng phần chen.
 #FSS H
-P By the time the doctor had climbed to the village, the fever that had frightened everyone so badly the night before ______, and the patient was sitting up and asking for soup.
+P By the time the doctor had climbed to the village, the fever that had frightened everyone so badly the night before ______, and the patient was sitting up and asking for soup. He stayed for a bowl himself and started down again before it was dark.
 + had passed
 - passes || Cả câu ở quá khứ.
 - has passed || Hiện tại hoàn thành không đi với "By the time... had climbed" và "was sitting".
@@ -162,7 +162,7 @@ P Everybody in the town has tried to copy the cake, and nobody has managed it. T
 - herself || "herself" không chỉ sở hữu.
 E Trước danh từ "grandmother" cần tính từ sở hữu "her".
 #FSS H
-P The inquiry lasted for three days and learned almost nothing. Neither the captain nor the sailors who had been on deck that night ______ able to say when the small boat had been cut loose.
+P The inquiry lasted for three days and learned almost nothing. Neither the captain nor the sailors who had been on deck that night ______ able to say when the small boat had been cut loose. A dog had been heard barking, and that was all. The boat was never found.
 + were
 - was || "neither... nor": động từ theo danh từ gần nhất, "the sailors" (số nhiều).
 - has been || Số ít, và sai thì so với "had been cut loose".

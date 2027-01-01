@@ -141,7 +141,7 @@ P Before the actors go on stage each ______ they stand in a circle, hold hands, 
 - night and || And không nối mệnh đề phụ với mệnh đề chính.
 E Mệnh đề phụ "Before... night" + phẩy + mệnh đề chính.
 #BOU M
-P The gardener planted three kinds of trees along the ______ maples, for their color in the fall; oaks, for their shade; and cherries, for their flowers. In twenty years the road will be covered with leaves.
+P The gardener planted three kinds of trees along the ______ maples, for their color in the fall; oaks, for their shade; and cherries, for their flowers. In twenty years the road will be covered with leaves. For now the trees are no taller than the children who pass them on the way to school.
 + road:
 - road; || Trước danh sách dùng hai chấm, chấm phẩy đã dùng để ngăn các mục.
 - road, || Phẩy không đủ để mở danh sách sau một câu trọn nghĩa.
@@ -162,7 +162,7 @@ P While she was cleaning the attic, my aunt discovered a box of letters that her
 - has written || Hiện tại hoàn thành không hợp với mốc quá khứ.
 E Việc viết thư xảy ra trước việc tìm thấy: quá khứ hoàn thành.
 #FSS M
-P Violins need bows, trumpets need mouthpieces, and drums need sticks. Almost every musician who plays in an orchestra has something to carry besides an instrument. Unlike the other instruments in the orchestra, ______
+P Violins need bows, trumpets need mouthpieces, and drums need sticks. Almost every musician who plays in an orchestra has something to carry besides an instrument. Unlike the other instruments in the orchestra, ______ The player needs only ten fingers, strong arms, and a great deal of patience, for the instrument has to be tuned before every concert.
 + the harp is played without a bow, a mouthpiece, or a stick.
 - playing the harp requires no bow, mouthpiece, or stick. || So "instruments" với "playing": không cùng loại.
 - a harpist does not need a bow, a mouthpiece, or a stick. || So nhạc cụ với người chơi.
@@ -195,6 +195,8 @@ N It was designed by Antoni Gaudí.
 N Construction began in 1882.
 N Gaudí died in 1926.
 N The church was still unfinished in 2020.
+N Millions of people visit it every year.
+N The money that they pay for tickets is used for the building work.
 Q The student wants to emphasize how long the construction of the church has taken. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Construction of the Sagrada Família began in 1882, and the church was still unfinished in 2020.
 - The Sagrada Família, a church in Barcelona, Spain, was designed by the architect Antoni Gaudí. || Không nói về thời gian xây.
@@ -207,6 +209,7 @@ N They store it to eat in winter.
 N Bumblebees make only small amounts of honey.
 N Most bumblebees die in the fall.
 N Only young bumblebee queens live through the winter, and they sleep in the ground.
+N Both kinds of bee carry pollen from flower to flower.
 Q The student wants to explain why bumblebees make less honey than honeybees do. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Honeybees need stored honey to eat in winter, but most bumblebees die in the fall, and the queens sleep until spring.
 - Honeybees and bumblebees both make honey, but the amount that bumblebees make is much smaller than the honeybees' is. || Nêu sự khác nhau nhưng không giải thích.

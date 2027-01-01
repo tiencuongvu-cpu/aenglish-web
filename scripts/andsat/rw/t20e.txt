@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Ferrante's claim?
 - The ladybugs gather in larger groups in cold winters than they do in mild ones. || Nói về số lượng, không về cách tìm chỗ.
 E Xóa mùi đi mà chúng không tới nữa: chúng tìm đường bằng mùi.
 #COT H
-P Twelfth Night is a play by William Shakespeare, first performed in about 1602. A student claims that in one scene, Duke Orsino hopes to be cured of a feeling by having too much of what feeds it.
+P Twelfth Night is a play by William Shakespeare, first performed in about 1602. A student claims that in one scene, Duke Orsino hopes to be cured of a feeling by having too much of what feeds it. The duke believes that he is in love with a rich lady, who wants nothing to do with him, and he is listening to sad music.
 Q Which quotation from the play most effectively illustrates the student's claim?
 + "If music be the food of love, play on; / Give me excess of it, that, surfeiting, / The appetite may sicken, and so die."
 - "Make me a willow cabin at your gate, / And call upon my soul within the house" || Viola nói về cách mình sẽ yêu, không phải muốn hết yêu.
@@ -121,14 +121,14 @@ Q Which choice most logically completes the text?
 - favor pianists who practice for many hours in a day. || Hai người ngang nhau ở lần đầu, không ai được lợi rõ.
 E Ngày 11: như nhau. Một tháng sau: khác hẳn. Kiểm tra ngay thì không thấy được khác biệt.
 #BOU M
-P Scientists used to ask people to rate a tickle on a scale from one to ten, but the numbers were of little ______ who are being tickled do not think carefully about numbers.
+P Scientists used to ask people to rate a tickle on a scale from one to ten, but the numbers were of little ______ who are being tickled do not think carefully about numbers. Now the scientists film their faces instead, and they count how many times each person laughs and how long it lasts.
 + use. People
 - use, people || Lỗi comma splice.
 - use people || Thiếu dấu giữa hai câu.
 - use and, people || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: "the numbers were of little use" và "People who are being tickled do not think...".
 #BOU M
-P Judo was created in 1882 by Jigoro Kano, a small ______ had been thrown to the floor so often at school that he decided to study how it was done.
+P Judo was created in 1882 by Jigoro Kano, a small ______ had been thrown to the floor so often at school that he decided to study how it was done. He found that a small person could throw a large one by using the large one's own weight. Millions of people now practice the sport.
 + man who
 - man, he || Lỗi comma splice.
 - man; who || Sau chấm phẩy phải là mệnh đề độc lập.
@@ -142,28 +142,28 @@ P A ballet dancer's shoe is stiff at the toe, but there is no wood or metal in _
 - it, which the || "which the layers" không thành mệnh đề đúng.
 E Phần sau giải thích vì sao đầu giày cứng mà không có gỗ hay kim loại: hai chấm.
 #BOU H
-P The saxophone, which was invented in the 1840s by a Belgian, Adolphe ______ made of brass but belongs to the same family as the clarinet, because its sound begins with a reed.
+P The saxophone, which was invented in the 1840s by a Belgian, Adolphe ______ made of brass but belongs to the same family as the clarinet, because its sound begins with a reed. For many years it was played mostly in army bands, and jazz musicians made it famous later.
 + Sax, is
 - Sax is || Mệnh đề "which was invented..." mở bằng phẩy nên phải đóng bằng phẩy.
 - Sax; is || Chấm phẩy cắt chủ ngữ khỏi động từ.
 - Sax, and is || "and" khiến câu chính mất động từ.
 E "The saxophone, which..., is made of brass": phần chèn cần hai dấu phẩy.
 #FSS M
-P The skateboard that the first riders in California used in the 1950s was only a plank to which the wheels of a roller skate ______ nailed, and it stopped dead whenever it met a small stone.
+P The skateboard that the first riders in California used in the 1950s was only a plank to which the wheels of a roller skate ______ nailed, and it stopped dead whenever it met a small stone. Riders had to jump off quickly and hope to land on their feet.
 + had been
 - has been || Chủ ngữ là "the wheels", số nhiều, và thì phải là quá khứ.
 - being || Không phải động từ chính.
 - are || Hiện tại không khớp với "used", "was".
 E Bánh xe được đóng vào trước khi người ta dùng ván: quá khứ hoàn thành, had been.
 #FSS M
-P Neither of the letters that the museum bought last spring ______ signed, but the handwriting in both is the same as that in a book of accounts that the poet kept when she was young.
+P Neither of the letters that the museum bought last spring ______ signed, but the handwriting in both is the same as that in a book of accounts that the poet kept when she was young. Scholars will go on comparing the two with other papers from the same house.
 + is
 - are || Chủ ngữ là "Neither", số ít; "letters" nằm sau "of".
 - were || Số nhiều.
 - being || Không phải động từ chính.
 E "Neither of the letters... is signed": số ít.
 #FSS H
-P Wrapped in newspaper and forgotten at the back of a cupboard, ______ A conservator was able to date them to within a week, because the newspaper carried a report of a football match.
+P Wrapped in newspaper and forgotten at the back of a cupboard, ______ A conservator was able to date them to within a week, because the newspaper carried a report of a football match. The family has given them to the city, and they will be shown next spring beside the newspaper itself.
 + the photographs had hardly faded.
 - the family had hardly looked at the photographs. || Gia đình không bị gói trong giấy báo.
 - nobody had known that the photographs were there. || "nobody" không phải vật được gói.

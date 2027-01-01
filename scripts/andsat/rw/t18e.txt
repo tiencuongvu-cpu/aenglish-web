@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - The seeds of some pines are killed by fire unless they have waited in their cones for decades. || Hạt cần lửa để rơi ra.
 E Hai vế: lửa mở quả thông; dập hết lửa thì không có cây non.
 #COT M
-P Animal scientist Nuria Vidal claims that hens lay more eggs when they hear music because it covers sudden noises that would frighten them, and not because they enjoy it.
+P Farmers in several countries play the radio in their hen houses all day long, and they give different reasons for it. Animal scientist Nuria Vidal claims that hens lay more eggs when they hear music because it covers sudden noises that would frighten them, and not because they enjoy it.
 Q Which finding, if true, would most directly support Vidal's claim?
 + Hens that heard the steady sound of a fan laid as many eggs as hens that heard music.
 - Hens that heard music laid eggs that were larger than those of hens that heard nothing. || Nói về cỡ trứng, không phân biệt hai lý do.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Vidal's claim?
 - Hens that heard slow music laid more eggs than hens that heard fast music at the same volume. || Nếu loại nhạc có vai trò thì có vẻ gà phản ứng với chính bản nhạc, làm yếu ý của cô.
 E Tiếng quạt không phải nhạc nhưng cũng che tiếng động; kết quả như nhau thì cái có ích là việc che tiếng ồn.
 #COT H
-P "A Psalm of Life" is an 1838 poem by Henry Wadsworth Longfellow. A student claims that the speaker finds encouragement in the example of remarkable people from the past.
+P "A Psalm of Life" is an 1838 poem by Henry Wadsworth Longfellow. A student claims that the speaker finds encouragement in the example of remarkable people from the past. The speaker is a young man who refuses to believe that life is sad and without a purpose, and he tells his listener to be active.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Lives of great men all remind us / We can make our lives sublime"
 - "Tell me not, in mournful numbers, / Life is but an empty dream!" || Bác một ý bi quan; không nhắc tới người nào trong quá khứ.
@@ -129,28 +129,28 @@ P Anteaters have no teeth. An anteater opens a nest with its claws, puts its lon
 - minute and then, || Hai mệnh đề độc lập nối bằng "and" cần phẩy trước "and", và phẩy sau "then" thì thừa.
 E Hai mệnh đề độc lập; "then" là trạng từ nên cần chấm phẩy phía trước.
 #BOU M
-P A gamelan is an orchestra of gongs, drums, and other instruments from Indonesia. Its instruments are made and tuned ______ a gong that is taken from one gamelan and played with another will usually sound wrong.
+P A gamelan is an orchestra of gongs, drums, and other instruments from Indonesia. Its instruments are made and tuned ______ a gong that is taken from one gamelan and played with another will usually sound wrong. The musicians do not own the instruments, which usually belong to a village or a temple.
 + together, so
 - together so, || Dấu phẩy phải đứng trước "so".
 - together: so || Hai chấm không đứng trước "so" nối hai mệnh đề độc lập.
 - together. So, that || "So, that a gong..." sai cấu trúc.
 E Hai mệnh đề độc lập, quan hệ kết quả: phẩy + so.
 #BOU M
-P The first message sent by telephone in 1876 was not a grand one. Alexander Graham Bell, who was working in one room, spoke to his ______ was waiting in another: "Mr. Watson, come here. I want to see you."
+P The first message sent by telephone in 1876 was not a grand one. Alexander Graham Bell, who was working in one room, spoke to his ______ was waiting in another: "Mr. Watson, come here. I want to see you." The assistant came running and said that he had heard every word.
 + assistant, who
 - assistant who, || Dấu phẩy phải đứng trước "who", không đứng sau.
 - assistant; who || Sau chấm phẩy phải là mệnh đề độc lập; "who was waiting..." không phải.
 - assistant. Who || Tách thành câu cụt hoặc câu hỏi.
 E Mệnh đề quan hệ không xác định "who was waiting in another" nối vào danh từ bằng dấu phẩy.
 #BOU H
-P Baker Yusra Haddad says that there is only one secret to good flat bread, and that anyone can learn ______ oven must be so hot that the bread is ready before you have finished counting to sixty.
+P Baker Yusra Haddad says that there is only one secret to good flat bread, and that anyone can learn ______ oven must be so hot that the bread is ready before you have finished counting to sixty. In her own bakery, she says, the oven has not been cold for twenty years.
 + it: the
 - it, the || Lỗi comma splice.
 - it the || Thiếu dấu giữa hai mệnh đề.
 - it and, the || Dấu phẩy phải đứng trước "and", không đứng sau.
 E Vế sau nói bí quyết là gì: hai chấm sau mệnh đề đầy đủ.
 #FSS M
-P The smell of old books, which many readers love, comes from the slow breakdown of the paper. Some of the substances that the paper gives off ______ of vanilla, and others smell of almonds or cut grass.
+P The smell of old books, which many readers love, comes from the slow breakdown of the paper. Some of the substances that the paper gives off ______ of vanilla, and others smell of almonds or cut grass. A trained person can use the smell to tell how old a book is.
 + smell
 - smells || Chủ ngữ là "Some of the substances", số nhiều.
 - smelling || Không phải động từ chính.

@@ -134,14 +134,14 @@ P The seaside town of Whitby sells thousands of ammonites to visitors each _____
 - year, and, the || Dấu phẩy thừa sau "and".
 E Hai câu độc lập: "The seaside town… sells…" và "The fossils… were once explained…" → dấu chấm.
 #BOU M
-P Mary Somerville, whose books explained the newest astronomy and physics to general ______ taught herself algebra as a girl by reading at night, until her parents took away her candles.
+P Mary Somerville, whose books explained the newest astronomy and physics to general ______ taught herself algebra as a girl by reading at night, until her parents took away her candles. She went on by the light of memory, working through the problems in her head.
 + readers,
 - readers || Thiếu dấu phẩy đóng mệnh đề "whose…".
 - readers; || Chấm phẩy cắt chủ ngữ khỏi động từ "taught".
 - readers— || Mở bằng phẩy thì phải đóng bằng phẩy.
 E "whose books… readers" là phần chen giữa hai dấu phẩy: Mary Somerville, …, taught herself.
 #BOU H
-P The cellist had only one condition before she would agree to play in the prison ______ the men should be allowed to sit wherever they liked and not in rows.
+P The cellist had only one condition before she would agree to play in the prison ______ the men should be allowed to sit wherever they liked and not in rows. The governor thought about it overnight. In the morning he had the benches taken out.
 + yard:
 - yard, || Dấu phẩy nối hai câu độc lập.
 - yard; that || "; that" không mở được một câu độc lập.
@@ -162,7 +162,7 @@ P By the time the photographer reached the top of the hill with her heavy camera
 - will lift, || Tương lai sai mốc thời gian.
 E "By the time … reached" (quá khứ) → việc xong trước đó: HAD LIFTED.
 #FSS H
-P Painted quickly, in a single afternoon, and never signed, ______ for sixty years before anyone thought to ask who the artist was.
+P Painted quickly, in a single afternoon, and never signed, ______ for sixty years before anyone thought to ask who the artist was. It turned out to be the work of the cook. She had wanted to see whether it was difficult, and she had decided that it was not.
 + the portrait hung in the hallway of a school
 - the hallway of a school was where the portrait hung || Người ta không "vẽ" cái hành lang.
 - a school kept the portrait in its hallway || Cái được vẽ không phải ngôi trường.

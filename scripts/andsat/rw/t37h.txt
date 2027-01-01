@@ -139,14 +139,14 @@ P Among the papers that the poet left at her death were a shopping list, on the 
 E Danh sách ba mục có dấu phẩy bên trong: ngăn bằng dấu chấm phẩy.
 K Tìm dấu có sẵn trước "and a railway ticket": dấu chấm phẩy.
 #BOU H
-P Songlines are paths across Australia that are recorded in ______ person who knows the words in their proper order can find the way from one water hole to the next across hundreds of miles of desert.
+P Songlines are paths across Australia that are recorded in ______ person who knows the words in their proper order can find the way from one water hole to the next across hundreds of miles of desert. To forget a verse is to lose the road.
 + songs; a
 - songs, a || Dấu phẩy không nối được hai câu độc lập.
 - songs a || Hai câu dính liền.
 - songs; and, a || Dấu phẩy sau "and" là sai.
 E Hai câu độc lập, câu sau nói rõ câu trước: dấu chấm phẩy.
 #BOU X
-P Whether the two comets that appeared in the winter of 1680 were in fact ______ one of the questions on which Isaac Newton at first disagreed with the royal astronomer, who was right.
+P Whether the two comets that appeared in the winter of 1680 were in fact ______ one of the questions on which Isaac Newton at first disagreed with the royal astronomer, who was right. Newton came around in the end, and he used the case in his great book on gravity.
 + one was
 - one, was || Dấu phẩy cắt mệnh đề chủ ngữ "Whether..." khỏi động từ "was".
 - one; was || Dấu chấm phẩy cũng cắt chủ ngữ khỏi động từ.
@@ -154,14 +154,14 @@ P Whether the two comets that appeared in the winter of 1680 were in fact ______
 E Cả mệnh đề "Whether the two comets... were in fact one" là chủ ngữ của "was": không có dấu.
 K Chủ ngữ là một mệnh đề dài thì vẫn không được đặt dấu phẩy trước động từ chính.
 #BOU H
-P The tidal bore, a wave that travels up certain rivers against the ______ can be heard half an hour before it arrives, and farmers on the banks move their animals when they hear it.
+P The tidal bore, a wave that travels up certain rivers against the ______ can be heard half an hour before it arrives, and farmers on the banks move their animals when they hear it. Surfers, who have learned to listen as well, run the other way.
 + current,
 - current || Phần giải thích "a wave that..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
 - current; || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "can be heard".
 - current, it || "it" thành chủ ngữ thừa.
 E "The tidal bore, [a wave that...], can be heard": đủ hai dấu phẩy.
 #FSS X
-P So rarely ______ its mouth in the presence of people that for years the zoo's visitors believed the old crocodile to be made of plaster.
+P So rarely ______ its mouth in the presence of people that for years the zoo's visitors believed the old crocodile to be made of plaster. A keeper who had looked after it for eleven years said that it yawned only at night. He had seen it twice, and he was not often believed.
 + did it open
 - it opened || "So rarely" đứng đầu câu đòi đảo ngữ.
 - it did open || Chưa đảo trợ động từ lên trước chủ ngữ.
@@ -169,14 +169,14 @@ P So rarely ______ its mouth in the presence of people that for years the zoo's 
 E "So rarely" + trợ động từ + chủ ngữ + động từ: "did it open... that".
 K Trạng từ phủ định hoặc gần phủ định (rarely, seldom, never) đứng đầu câu → đảo ngữ.
 #FSS H
-P Neither the letters that the general wrote during the siege nor the diary that his secretary kept throughout it ______ any reference to the shortage of food.
+P Neither the letters that the general wrote during the siege nor the diary that his secretary kept throughout it ______ any reference to the shortage of food. Both men seem to have thought that the subject was too dangerous to be put on paper. The cook's account book, which nobody had hidden, mentions little else after the third week.
 + contains
 - contain || Với "neither... nor", động từ hòa hợp với chủ ngữ GẦN nó: "the diary" (số ít).
 - containing || Không phải động từ chia thì.
 - have contained || Số nhiều, sai với "the diary".
 E "Neither the letters... nor the diary... contains": theo chủ ngữ gần nhất.
 #FSS X
-P Rocks in a California desert leave long tracks behind them in the mud. Long dismissed as a hoax because nobody could say how stones weighing hundreds of pounds might cross a dry lake by themselves, ______
+P Rocks in a California desert leave long tracks behind them in the mud. Long dismissed as a hoax because nobody could say how stones weighing hundreds of pounds might cross a dry lake by themselves, ______ The ice is no thicker than a window.
 + the tracks were explained in 2014, when a camera caught thin sheets of ice pushing the stones along.
 - a camera explained the tracks in 2014, when it caught thin sheets of ice pushing the stones along. || "a camera" không bị coi là trò lừa.
 - researchers explained the tracks in 2014, when a camera caught thin sheets of ice pushing the stones. || "researchers" không phải thứ bị coi là trò lừa.

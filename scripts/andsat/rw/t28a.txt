@@ -143,7 +143,7 @@ P The stick insect is so nearly a twig that birds pass over it, that other insec
 E Ba mệnh đề "that" song song: that birds..., that other insects..., and that a gardener...: phẩy trước "and that".
 K "so nearly a twig THAT..., THAT..., and THAT...". Nhận ra danh sách ba mục rồi giữ cùng một kiểu dấu với mục trước.
 #BOU H
-P What the owner of the theater had never told anyone, not even the actors who had worked for him for ______ that the famous painted ceiling was a photograph.
+P What the owner of the theater had never told anyone, not even the actors who had worked for him for ______ that the famous painted ceiling was a photograph. He confessed it on the night when the roof began to leak and the sky came down in a single sheet.
 + years, was
 - years was || Phần chèn "not even..." mở bằng phẩy phải đóng bằng phẩy.
 - years; was || Chấm phẩy tách chủ ngữ với động từ.
@@ -151,7 +151,7 @@ P What the owner of the theater had never told anyone, not even the actors who h
 E "not even the actors ... years" chen giữa hai dấu phẩy; câu chính: "What the owner had never told anyone was that...".
 K Chủ ngữ là cả mệnh đề "What the owner ... had never told anyone". Bỏ phần chèn đi để thấy động từ "was".
 #BOU X
-P The engineers had expected the sound of the bridge to come from its ______ the wind, however, was passing over the open ends of the hollow railings, and the whole bridge was being played like a flute.
+P The engineers had expected the sound of the bridge to come from its ______ the wind, however, was passing over the open ends of the hollow railings, and the whole bridge was being played like a flute. A few rubber plugs put an end to the music.
 + cables;
 - cables, || Hai mệnh đề độc lập; "however" ở giữa vế sau không nối được chúng, nên phẩy thành comma splice.
 - cables || Thiếu dấu câu giữa hai mệnh đề.
@@ -159,7 +159,7 @@ P The engineers had expected the sound of the bridge to come from its ______ the
 E "the wind, however, was passing..." là mệnh đề độc lập: chấm phẩy trước nó.
 K "however" kẹp giữa hai dấu phẩy là phần chèn, không phải từ nối. Bỏ nó đi: "...its cables ____ the wind was passing...".
 #BOU H
-P Three things are needed to grow a stalactite: a roof of limestone, water that has a little acid in ______ in most caves, a century for every centimeter or so.
+P Three things are needed to grow a stalactite: a roof of limestone, water that has a little acid in ______ in most caves, a century for every centimeter or so. Visitors who break off a piece to take home are breaking something older than their country.
 + it, and time:
 - it, and time; || Sau chấm phẩy phải là mệnh đề độc lập; "a century for every centimeter" chỉ là cụm danh từ.
 - it and, time, || Dấu phẩy sau "and" sai, và thiếu dấu ngăn mục hai với mục ba.
@@ -167,7 +167,7 @@ P Three things are needed to grow a stalactite: a roof of limestone, water that 
 E Mục cuối "and time", rồi dấu hai chấm để nói rõ bao nhiêu thời gian.
 K Hai việc: ngăn mục hai với "and time" bằng phẩy như mục trước; rồi mở phần giải thích cho "time". Chấm phẩy không mở được một cụm danh từ.
 #FSS H
-P Neither the photographs in the museum's files nor the one letter in which the sculptor mentions the statue ______ what had become of its left hand.
+P Neither the photographs in the museum's files nor the one letter in which the sculptor mentions the statue ______ what had become of its left hand. The guides have stopped pretending to know. They ask visitors for their own ideas, and they write the best ones in a book.
 + explains
 - explain || "Neither A nor B": động từ theo phần gần nhất, "the one letter", số ít.
 - explaining || Không phải động từ chia thì.
@@ -175,7 +175,7 @@ P Neither the photographs in the museum's files nor the one letter in which the 
 E "nor the one letter ... explains": hợp với "letter", số ít.
 K Bỏ mệnh đề "in which the sculptor mentions the statue". Danh từ gần động từ nhất về NGỮ PHÁP là "letter".
 #FSS X
-P Convinced that nobody would believe him without proof, ______ but by the time the film had been developed, the lake had frozen, and there was nothing to compare it with.
+P Convinced that nobody would believe him without proof, ______ but by the time the film had been developed, the lake had frozen, and there was nothing to compare it with. He shows all of them to guests, who are polite, and he has stopped asking what they think.
 + the fisherman took forty photographs of the creature,
 - forty photographs of the creature were taken by the fisherman, || Những bức ảnh không thể "convinced".
 - the fisherman's forty photographs showed the creature clearly, || Chủ ngữ là "photographs", không phải người câu cá.
@@ -183,7 +183,7 @@ P Convinced that nobody would believe him without proof, ______ but by the time 
 E Người bị thuyết phục là "the fisherman": phải đứng ngay sau dấu phẩy làm chủ ngữ.
 K Cẩn thận với "the fisherman's forty photographs": sở hữu cách làm chủ ngữ thành những bức ảnh.
 #FSS H
-P The surgeon, along with two nurses and a student who had come only to watch, ______ in the elevator when the lights went out, and the operation was performed three hours late.
+P The surgeon, along with two nurses and a student who had come only to watch, ______ in the elevator when the lights went out, and the operation was performed three hours late. The patient slept through all of it and complained later about the food.
 + was
 - were || "along with..." không làm chủ ngữ thành số nhiều; chủ ngữ là "The surgeon".
 - being || Không phải động từ chia thì.

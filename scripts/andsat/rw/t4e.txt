@@ -1,5 +1,5 @@
 #WIC E
-P The bakery's bread is so ______ that a line forms outside the door an hour before it opens. On Saturdays, people bring folding chairs and cups of coffee with them, and the last loaf is usually gone by ten.
+P The bakery's bread is so ______ that a line forms outside the door an hour before it opens. On Saturdays, people bring folding chairs and cups of coffee with them, and the last loaf is usually gone by ten. The baker has been asked to open a second shop, but she always says no.
 + popular
 - expensive || Đắt không giải thích vì sao có hàng người chờ.
 - fragile || Dễ vỡ không liên quan.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the researcher's claim?
 - Volunteers' stress levels were higher on weekdays than on weekends, whether or not they had heard any birds. || Không cho thấy tác dụng của tiếng chim.
 E Có đo căng thẳng, có so sánh với im lặng.
 #COT E
-P A student is writing about a poem set in a large city between midnight and dawn. Most of the people in it are at work. In the poem, the speaker describes the city as a place that never rests.
+P Poets have often written about cities at night, and some of them find the streets empty and sad. A student is writing about a poem set in a large city between midnight and dawn. Most of the people in it are at work. In the poem, the speaker describes the city as a place that never rests.
 Q Which quotation from the poem most effectively illustrates the claim?
 + "At three the trams still sing, at four the bakers wake; / the windows pass their light from hand to hand."
 - "I came here with a suitcase and a name; / the river took no notice of us both." || Nói về người mới đến.
@@ -126,14 +126,14 @@ P Most foods go bad within a few days or weeks, because tiny living things begin
 - container because, || Dấu phẩy sau because là sai.
 E Hai mệnh đề độc lập, câu sau minh chứng cho câu trước: hai chấm nối được.
 #BOU E
-P The museum of computers is full of surprises. Some of the machines in it are as large as a bus, and others would fit in a shoe. Did you know that the first computer mouse was made of ______
+P The museum of computers is full of surprises. Some of the machines in it are as large as a bus, and others would fit in a shoe. Did you know that the first computer mouse was made of ______ Its inventor wanted something that would fit in the hand and that was easy to shape.
 + wood?
 - wood. || Đây là câu hỏi trực tiếp.
 - wood! || Không phải câu cảm thán.
 - wood, || Câu không thể kết thúc bằng phẩy.
 E Câu bắt đầu bằng "Did you know": câu hỏi trực tiếp, dấu hỏi.
 #BOU M
-P Readers who loved her first two books had almost given up hope of a third. It came out at last in October. The author's newest ______ The Salt Road, took her nine years to write.
+P Readers who loved her first two books had almost given up hope of a third. It came out at last in October. The author's newest ______ The Salt Road, took her nine years to write. It tells the story of two sisters who walk across a desert to find their father.
 + novel,
 - novel || Tên sách có dấu phẩy đóng phía sau nên phải có dấu phẩy mở.
 - novel: || Hai chấm cần mệnh đề độc lập phía trước.
@@ -147,7 +147,7 @@ P In many dry countries, people walk for hours to find something to burn under t
 - smoke || Hai câu dính liền.
 E Hai mệnh đề độc lập + quan hệ kết quả: ", so".
 #FSS E
-P It was the first windy afternoon of spring, and no one wanted to stay indoors. The whole street came out to watch. Yesterday the children ______ a kite that they had made from old newspapers.
+P It was the first windy afternoon of spring, and no one wanted to stay indoors. The whole street came out to watch. Yesterday the children ______ a kite that they had made from old newspapers. It rose higher than the church tower, and then the string broke and it sailed away over the river.
 + flew
 - fly || Yesterday cần quá khứ.
 - flown || Quá khứ phân từ cần trợ động từ.
@@ -168,7 +168,7 @@ P The bright blue cloth sold in the village market is still made by hand, as it 
 - to strain || Nguyên mẫu có to không song song.
 E Ba động từ song song: crush, soak, strain.
 #TRA E
-P The theater has only sixty seats. ______ tickets for its plays are often hard to get. People who know this buy them in spring for the following winter, or wait at the door in case somebody does not come.
+P The theater has only sixty seats. ______ tickets for its plays are often hard to get. People who know this buy them in spring for the following winter, or wait at the door in case somebody does not come. The owners have been asked to move to a larger building, but they like being able to see every face.
 + As a result,
 - In contrast, || Không đối lập.
 - For example, || Không phải ví dụ.
@@ -193,6 +193,7 @@ N Lake Baikal is in Siberia.
 N It is the deepest lake in the world.
 N It holds about one-fifth of the world's fresh surface water that is not frozen.
 N The Baikal seal lives there.
+N In winter its surface freezes, and people drive cars across the ice.
 Q The student wants to emphasize how much water Lake Baikal holds. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Lake Baikal holds about one-fifth of the world's unfrozen fresh surface water.
 - Lake Baikal, which is located in Siberia, is home to an animal called the Baikal seal. || Nói về hải cẩu.
@@ -205,6 +206,7 @@ N Hokusai's print The Great Wave was made around 1831.
 N An artist drew the design.
 N A carver cut the design into blocks of wood.
 N A printer pressed paper onto the inked blocks.
+N The print shows a tall wave above three small boats.
 Q The student wants to show that making a woodblock print required several people. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + To make a woodblock print, an artist drew the design, a carver cut it into wood, and a printer pressed the paper.
 - Hokusai, an artist who made ukiyo-e prints, is known for The Great Wave, a woodblock print made around 1831. || Chỉ một người.

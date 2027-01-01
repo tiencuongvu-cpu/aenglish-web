@@ -164,14 +164,14 @@ P Three things are needed if a stone arch is to stand without ______ stones cut 
 - mortar. These are, || Dấu phẩy sau "These are" cắt động từ khỏi danh sách.
 E Câu đầu trọn vẹn và hứa "Three things"; dấu hai chấm mở danh sách.
 #FSS H
-P Neither the barometer that the captain consulted each morning nor the old sailors whose knees, they said, had never been wrong ______ any warning of the wind that struck on the ninth.
+P Neither the barometer that the captain consulted each morning nor the old sailors whose knees, they said, had never been wrong ______ any warning of the wind that struck on the ninth. The captain threw the first overboard, and he was polite to the others.
 + were able to give
 - was able to give || Với "neither... nor", động từ theo chủ ngữ gần hơn: "the old sailors" (số nhiều).
 - has been able to give || Số ít và sai thì.
 - being able to give || Không phải động từ chia thì; câu thiếu động từ chính.
 E "Neither A nor B": động từ hợp với B = "the old sailors", số nhiều: "were".
 #FSS X
-P Written in haste, printed with forty errors, and withdrawn by its author within a month, ______ for reasons that she never ceased to resent.
+P Written in haste, printed with forty errors, and withdrawn by its author within a month, ______ for reasons that she never ceased to resent. She had meant it as a joke among friends. For the rest of her life strangers quoted it to her at dinner.
 + the pamphlet became the best known of Adeline Marsh's works
 - Adeline Marsh became best known for the pamphlet || Người không được "written" hay "printed with forty errors".
 - the fame of the pamphlet exceeded that of Adeline Marsh's other works || "the fame" không phải thứ được viết và in.
@@ -179,7 +179,7 @@ P Written in haste, printed with forty errors, and withdrawn by its author withi
 E Ba phân từ "Written... printed... withdrawn" phải bổ nghĩa cho cuốn sách nhỏ: "the pamphlet" đứng ngay sau dấu phẩy.
 K Đáp án "the fame of the pamphlet" là bẫy: đúng đề tài nhưng danh từ chính là "fame".
 #FSS H
-P The bees that were moved to the northern field produced less honey than ______ in the southern field, although both groups had been given the same number of hives.
+P The bees that were moved to the northern field produced less honey than ______ in the southern field, although both groups had been given the same number of hives. The northern field, it was found, had been sprayed twice in May.
 + those that had been left
 - that which had been left || "that" số ít; "bees" là số nhiều.
 - the southern field had been left || So sánh lệch: ong với cánh đồng, và câu thành vô nghĩa.

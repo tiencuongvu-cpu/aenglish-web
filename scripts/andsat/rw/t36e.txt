@@ -84,7 +84,7 @@ Q Which finding, if true, would most directly support Lindgren's claim?
 - When the sale was over and the clock was gone, the number of people who visited the page fell to what it had been before. || Nói lượt xem, không nói vì sao người ta mua.
 E Nếu đồng hồ chỉ ngăn đi so giá, thì khi giá nơi khác đã có SẴN trên trang, nó hết tác dụng.
 #COT M
-P "When I Was One-and-Twenty" is an 1896 poem by A. E. Housman. In the poem, a young man ignores advice about love and later admits that the advice was right.
+P "When I Was One-and-Twenty" is an 1896 poem by A. E. Housman. In the poem, a young man ignores advice about love and later admits that the advice was right. The poem has two parts, and only a year passes between the first and the second.
 Q Which quotation from the poem most effectively shows the young man admitting that the advice was right?
 + "And I am two-and-twenty, / And oh, 'tis true, 'tis true."
 - "But I was one-and-twenty, / No use to talk to me." || Đây là lúc anh còn BỎ NGOÀI TAI.
@@ -122,49 +122,49 @@ Q Which choice most logically completes the text?
 - a change in the light. || Ông luôn sang đường khi đèn đỏ.
 E Chỉ bộ vest thay đổi; nó gợi ĐỊA VỊ, nên người ta đi theo.
 #BOU M
-P The library of Alexandria is supposed to have been destroyed in a single ______ it is more likely to have faded away over several centuries as kings lost interest in paying for it.
+P The library of Alexandria is supposed to have been destroyed in a single ______ it is more likely to have faded away over several centuries as kings lost interest in paying for it. Ships once had to hand over their books so that copies could be made.
 + fire, but
 - fire but, || Dấu phẩy phải đứng TRƯỚC "but", không phải sau.
 - fire, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - fire || Hai câu dính liền.
 E Hai câu độc lập, ý trái nhau: dấu phẩy + but.
 #BOU H
-P Ragtime, which was written down and sold as sheet ______ to be played exactly as it was printed; jazz, which grew out of it, left much of the music to the player.
+P Ragtime, which was written down and sold as sheet ______ to be played exactly as it was printed; jazz, which grew out of it, left much of the music to the player. A few of its composers complained when pianists added notes or played too fast.
 + music, was meant
 - music was meant || Mệnh đề "which was written down..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
 - music; was meant || Dấu chấm phẩy cắt "Ragtime" khỏi động từ "was meant".
 - music, it was meant || "it" thành chủ ngữ thừa bên cạnh "Ragtime".
 E "Ragtime, [which was written down and sold as sheet music], was meant...": đủ hai dấu phẩy.
 #BOU M
-P Visitors who try to draw it from memory nearly always fail. Saint Basil's Cathedral in Moscow has nine ______ no two of them have the same pattern or colors.
+P Visitors who try to draw it from memory nearly always fail. Saint Basil's Cathedral in Moscow has nine ______ no two of them have the same pattern or colors. Its bright paint was added long after the building was finished, and it has been renewed many times.
 + domes, and
 - domes, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - domes and, || Dấu phẩy phải đứng trước "and".
 - domes || Hai câu dính liền.
 E Hai câu độc lập nối bằng "and": dấu phẩy + and.
 #BOU M
-P Before maps of the wind were drawn, pilots who flew east across the Pacific in the 1940s were sometimes surprised to arrive hours ______ had been carried along by the jet stream, a narrow river of very fast air.
+P Before maps of the wind were drawn, pilots who flew east across the Pacific in the 1940s were sometimes surprised to arrive hours ______ had been carried along by the jet stream, a narrow river of very fast air. Airlines now plan their flights to make use of it.
 + early. They
 - early, they || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - early they || Hai câu dính liền.
 - early and, they || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: "...arrive hours early" và "They had been carried along...": tách bằng dấu chấm.
 #FSS M
-P Food had to be brought to the island by boat all summer. Neither of the two bridges that the storm had damaged ______ open to trucks by the end of the year.
+P Food had to be brought to the island by boat all summer. Neither of the two bridges that the storm had damaged ______ open to trucks by the end of the year. The third, which was much older, had not been touched by the water at all. People said that it had been built by someone who knew the river.
 + was
 - were || "Neither" (không cái nào) làm chủ ngữ là số ít.
 - have been || Số nhiều, sai với "Neither".
 - being || Không phải động từ chia thì; câu thiếu động từ chính.
 E Chủ ngữ là "Neither": số ít → "was".
 #FSS H
-P The museum bought the letters in 1931 and the diary two years later, but it has never explained why ______ were kept in separate buildings.
+P The museum bought the letters in 1931 and the diary two years later, but it has never explained why ______ were kept in separate buildings. A scholar who wants to compare the two has to take a bus across the city. Last year one of them counted eleven trips and wrote an article about the bus.
 + they
 - it || "were" cần chủ ngữ số nhiều, và thứ được cất là thư và nhật ký.
 - which || "why which were kept" không đúng ngữ pháp.
 - them || "them" là tân ngữ, không làm chủ ngữ được.
 E "the letters" và "the diary" = số nhiều, làm chủ ngữ của "were": "they".
 #FSS H
-P For many years, the oldest known cave art was thought to be in Europe. Painted on the wall of a cave in Indonesia more than forty-five thousand years ago, ______
+P For many years, the oldest known cave art was thought to be in Europe. Painted on the wall of a cave in Indonesia more than forty-five thousand years ago, ______ Beside it are the shapes of human hands, made by people who blew paint around their fingers.
 + the picture of a pig is among the oldest known images of an animal.
 - archaeologists have dated the picture of a pig, one of the oldest known images. || Nhà khảo cổ không được "vẽ lên tường hang".
 - the age of the picture makes it one of the oldest known images of an animal. || "the age" không phải thứ được vẽ.

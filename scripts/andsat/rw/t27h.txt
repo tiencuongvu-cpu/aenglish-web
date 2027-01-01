@@ -142,7 +142,7 @@ P The violin maker Antonia Reyes, who has repaired instruments for forty years, 
 E Vế trước trọn vẹn; vế sau giải thích vì sao phải kiên nhẫn: dấu hai chấm.
 K Tìm động từ chính của vế sau: "a crack ... can be mended". Có đủ chủ ngữ, động từ thì không thể nối chỉ bằng dấu phẩy.
 #BOU H
-P The lynx, whose feet are so broad that it can walk on snow without ______ on a hare that has grown feet of the same kind, and for the same reason.
+P The lynx, whose feet are so broad that it can walk on snow without ______ on a hare that has grown feet of the same kind, and for the same reason. When the hares become few, the cats soon do too.
 + sinking, lives
 - sinking lives || Mệnh đề "whose..." mở bằng phẩy thì phải đóng bằng phẩy.
 - sinking; lives || Chấm phẩy tách chủ ngữ khỏi động từ.
@@ -158,7 +158,7 @@ P Of the four men who claimed to have reached the summit first, one had a photog
 E Ba mục song song: "one had...; one had...; and two had...". Mục có phẩy bên trong thì ngăn nhau bằng chấm phẩy.
 K Nhìn dấu câu trước "and two": nó cho biết kiểu ngăn của cả danh sách. Đừng chọn dấu chỉ dựa vào chỗ trống.
 #BOU H
-P Nobody at the hearing disputed that the dam had been ______ whether it had been inspected by anyone who knew what a dam was supposed to look like.
+P Nobody at the hearing disputed that the dam had been ______ whether it had been inspected by anyone who knew what a dam was supposed to look like. The two men who had signed the form turned out to be a dentist and his brother. They had been told that it was a formality.
 + inspected; what they disputed was
 - inspected, what they disputed was || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
 - inspected what they disputed was || Thiếu dấu câu giữa hai mệnh đề.
@@ -166,7 +166,7 @@ P Nobody at the hearing disputed that the dam had been ______ whether it had bee
 E "what they disputed was whether..." là mệnh đề độc lập với chủ ngữ là cả cụm "what they disputed": chấm phẩy, không có phẩy trước "was".
 K Có hai chỗ phải kiểm tra: dấu trước "what" và dấu trước "was". Đáp án phải đúng cả hai.
 #FSS H
-P The smell of smoke from the fires, which had been burning in the hills since August and had closed two of the three roads, ______ into every room, every coat, and every loaf of bread.
+P The smell of smoke from the fires, which had been burning in the hills since August and had closed two of the three roads, ______ into every room, every coat, and every loaf of bread. People had stopped noticing it, and strangers wondered why everyone coughed.
 + had found its way
 - finding its way || Không phải động từ chia thì, câu thiếu động từ chính.
 - have found their way || Chủ ngữ là "The smell", số ít.
@@ -174,7 +174,7 @@ P The smell of smoke from the fires, which had been burning in the hills since A
 E Khung câu: "The smell of smoke ... had found its way into every room".
 K "had been burning", "had closed" thuộc mệnh đề "which...". Bỏ mệnh đề ấy đi mới thấy chủ ngữ chưa có động từ.
 #FSS H
-P Not only the houses along the river but also the mill that had been built to serve them ______ sold to a company that nobody in the valley had heard of.
+P Not only the houses along the river but also the mill that had been built to serve them ______ sold to a company that nobody in the valley had heard of. The price was so high that nobody asked what it wanted them for.
 + was
 - were || "Not only A but also B": động từ theo chủ ngữ gần nhất, "the mill", số ít.
 - have been || Số nhiều.
@@ -182,7 +182,7 @@ P Not only the houses along the river but also the mill that had been built to s
 E Với "not only... but also...", động từ hợp với phần đứng gần: "the mill ... was sold".
 K Bỏ mệnh đề "that had been built to serve them": "them" không phải chủ ngữ. Còn lại "the mill ____ sold".
 #FSS X
-P Having refused for years to let anyone see the unfinished portrait, ______ "It was finished all along," she said. "You were not."
+P Having refused for years to let anyone see the unfinished portrait, ______ "It was finished all along," she said. "You were not." He looked at it for a long time, and then he asked her whether he might sit down for a moment.
 + the painter finally showed it to the man whom it was meant to resemble.
 - the unfinished portrait was finally shown to the man whom it was meant to resemble. || Bức chân dung không thể "refused".
 - the man whom the portrait was meant to resemble was finally shown it by the painter. || Thành ra người mẫu từ chối cho người khác xem.

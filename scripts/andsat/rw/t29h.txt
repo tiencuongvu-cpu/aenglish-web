@@ -160,7 +160,7 @@ P The question that the committee was asked to settle, and on which it spent the
 E "and on which it spent ... two years" chen giữa hai dấu phẩy; câu chính: "The question ... was whether the statue should face the sea".
 K Bỏ phần chèn, đọc liền "The question that the committee was asked to settle was whether...". Không có dấu nào quanh "was" ngoài dấu đóng phần chèn.
 #BOU H
-P It is not the height of the wave that sinks a ship, the old captain used to ______ is the distance between that wave and the next.
+P It is not the height of the wave that sinks a ship, the old captain used to ______ is the distance between that wave and the next. Long, slow ones had lifted his ship as gently as a hand. It was the short, steep ones that he watched for.
 + say; it
 - say, it || Hai mệnh đề độc lập nối bằng phẩy: comma splice. Phần "the old captain used to say" chỉ chen vào câu đầu.
 - say it || Thiếu dấu câu giữa hai mệnh đề.
@@ -168,7 +168,7 @@ P It is not the height of the wave that sinks a ship, the old captain used to __
 E "It is not the height..." và "it is the distance..." là hai mệnh đề độc lập: chấm phẩy.
 K "the old captain used to say" là lời dẫn xen vào. Bỏ nó đi sẽ thấy hai câu đứng cạnh nhau.
 #FSS H
-P The number of people who can still repair a clock of this kind, like the number of clocks that are left to be repaired, ______ every year.
+P The number of people who can still repair a clock of this kind, like the number of clocks that are left to be repaired, ______ every year. Those who can are seldom asked to teach. Customers would rather buy something new, and the old ones stop, one by one, at different hours.
 + falls
 - fall || Chủ ngữ là "The number", số ít.
 - falling || Không phải động từ chia thì.
@@ -176,7 +176,7 @@ P The number of people who can still repair a clock of this kind, like the numbe
 E "The number of people ... falls": "the number of" là số ít.
 K "the number of" + số nhiều vẫn đi với động từ số ít; "a number of" mới là số nhiều. Phần "like the number..." không thuộc chủ ngữ.
 #FSS X
-P Having been told all her life that she could not sing, ______ when a stranger on the train asked her for the name of the song and whether she would mind beginning again.
+P Having been told all her life that she could not sing, ______ when a stranger on the train asked her for the name of the song and whether she would mind beginning again. They were the only two people in the carriage. She sang it again, very quietly.
 + Ruth did not know what to answer
 - it came as a surprise to Ruth || "it" không phải người được bảo là không biết hát.
 - the question surprised Ruth || "the question" không phải người ấy.
@@ -184,7 +184,7 @@ P Having been told all her life that she could not sing, ______ when a stranger 
 E Người "Having been told all her life..." là Ruth: "Ruth" phải là chủ ngữ ngay sau dấu phẩy.
 K "Ruth's first thought" là bẫy sở hữu cách: chủ ngữ ngữ pháp là "thought".
 #FSS H
-P If the message ______ a day earlier, the ship would have turned back, and there would be no town where the town is now.
+P If the message ______ a day earlier, the ship would have turned back, and there would be no town where the town is now. The captain learned of it on the beach, from a man who had rowed out to ask what he was doing there.
 + had arrived
 - would have arrived || Không dùng "would have" trong mệnh đề "if".
 - has arrived || Không khớp với "would have turned back".

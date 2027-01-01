@@ -83,7 +83,7 @@ Q Which finding, if true, would most seriously weaken Brandvold's view?
 - At a firm where employees chose whether to eat with others, those who did so described themselves as more outgoing than those who did not. || Ủng hộ vế đầu của bà.
 E Bà nói tính cách là nguyên nhân chung. Chia nhóm ngẫu nhiên loại bỏ yếu tố tính cách; nếu bữa trưa chung vẫn đi với lương cao thì nó có tác dụng.
 #COT H
-P "Ulysses" is an 1842 poem by Alfred, Lord Tennyson, spoken by a hero in his old age. A student claims that the speaker admits what age has taken from him while insisting that something of value remains.
+P "Ulysses" is an 1842 poem by Alfred, Lord Tennyson, spoken by a hero in his old age. A student claims that the speaker admits what age has taken from him while insisting that something of value remains. After his long voyage home, he has grown tired of ruling a quiet island, and he speaks to the sailors who once traveled with him.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Tho' much is taken, much abides; and tho' / We are not now that strength which in old days / Moved earth and heaven, that which we are, we are"
 - "How dull it is to pause, to make an end, / To rust unburnish'd, not to shine in use!" || Nói về sự chán chường khi ngừng hoạt động, không nói cái gì còn lại.
@@ -140,7 +140,7 @@ P What the engineers had not foreseen—and what, according to the report, no on
 - foresee—it was || Thừa chủ ngữ: "What the engineers had not foreseen... was".
 E Bỏ phần chèn: "What the engineers had not foreseen was that...". Hai gạch ngang đi thành cặp.
 #BOU H
-P The composer left instructions that the symphony was to be destroyed. His sister, to whom the instructions were ______ put the manuscript in a hatbox, wrote "destroyed" on the lid, and left it to her niece.
+P The composer left instructions that the symphony was to be destroyed. His sister, to whom the instructions were ______ put the manuscript in a hatbox, wrote "destroyed" on the lid, and left it to her niece. It was first played forty years later, to great applause.
 + addressed,
 - addressed || Mệnh đề "to whom..." mở bằng phẩy thì phải đóng bằng phẩy.
 - addressed; || Chấm phẩy cắt chủ ngữ "His sister" khỏi động từ "put".

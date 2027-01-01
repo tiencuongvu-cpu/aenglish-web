@@ -121,49 +121,49 @@ Q Which choice most logically completes the text?
 - afraid of the light that the cameras made. || Không nhắc tới ánh sáng máy ảnh.
 E Ảnh toàn từ 1 tới 4 giờ sáng: nó đi lúc thợ săn NGỦ.
 #BOU M
-P Jean-Michel Basquiat began by painting on the walls of ______ the time he was twenty-two, his pictures were being shown beside Andy Warhol's.
+P Jean-Michel Basquiat began by painting on the walls of ______ the time he was twenty-two, his pictures were being shown beside Andy Warhol's. He filled them with words, crowns, and faces that look like masks. He worked fast, often with the television on, and he made hundreds of pictures in a few years.
 + New York. By
 - New York, by || Hai câu độc lập nối bằng dấu phẩy.
 - New York by || Hai câu dính liền.
 - New York and, by || Dấu phẩy sau "and" cắt sai, trước "and" lại thiếu dấu phẩy.
 E Câu mới bắt đầu từ "By the time" → dấu chấm.
 #BOU M
-P Peter Paul Rubens, who spoke six ______ sent by kings to make peace as often as he was sent for to paint them.
+P Peter Paul Rubens, who spoke six ______ sent by kings to make peace as often as he was sent for to paint them. While he was painting a king, he could talk with him quietly for hours, and nobody else in the room knew what was being said. Two kings made him a knight.
 + languages, was
 - languages was || Thiếu dấu phẩy đóng mệnh đề "who spoke...".
 - languages; was || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
 - languages, he was || Thừa chủ ngữ "he".
 E Mệnh đề "who spoke six languages" nằm giữa hai dấu phẩy.
 #BOU H
-P Three people have signed the wall behind the clock in the tower: the man who built it in ______ his grandson, who repaired it in 1931; and a boy who got in through a window last summer.
+P Three people have signed the wall behind the clock in the tower: the man who built it in ______ his grandson, who repaired it in 1931; and a boy who got in through a window last summer. The boy, whose letters are the largest, was made to clean the glass.
 + 1874;
 - 1874, || Các mục có dấu phẩy bên trong nên phải ngăn bằng dấu chấm phẩy, như sau "1931".
 - 1874: || Câu đã có dấu hai chấm mở danh sách.
 - 1874 || Thiếu dấu ngăn giữa hai mục.
 E Danh sách có dấu phẩy bên trong → ngăn bằng dấu chấm phẩy.
 #BOU H
-P Henry Moore collected small bones, stones, and shells, and when he was asked where the ideas for his huge bronze figures came ______ would sometimes point to them.
+P Henry Moore collected small bones, stones, and shells, and when he was asked where the ideas for his huge bronze figures came ______ would sometimes point to them. He kept them on a table in a small workroom and turned them over in his hand when he was thinking.
 + from, he
 - from he || Thiếu dấu phẩy sau mệnh đề "when" đứng đầu.
 - from. He || "when he was asked..." thành mảnh câu.
 - from; he || Dấu chấm phẩy cắt mệnh đề phụ khỏi mệnh đề chính.
 E Mệnh đề "when..." đứng trước mệnh đề chính → dấu phẩy.
 #FSS M
-P Every one of the letters that the soldiers wrote home that winter ______ been kept in the same wooden box.
+P Every one of the letters that the soldiers wrote home that winter ______ been kept in the same wooden box. A farmer found it behind a wall when he was mending his barn. He gave it to the village, and the children there read one of them aloud every November.
 + has
 - have || Chủ ngữ "Every one" số ít.
 - are || Sai cấu trúc với "been kept" và sai số.
 - having || Không phải động từ chia thì.
 E Chủ ngữ "Every one" số ít → "has been kept".
 #FSS M
-P By the time the firefighters found the key to the gate, the boys ______ over the wall and put out the fire themselves.
+P By the time the firefighters found the key to the gate, the boys ______ over the wall and put out the fire themselves. They were black with smoke and very pleased with themselves. Their mothers were not. The fire chief thanked them and then gave them a long talk about ladders.
 + had climbed
 - climb || Hiện tại, trái với "found".
 - will climb || Tương lai, trái với "found".
 - are climbing || Hiện tại tiếp diễn, trái với "found".
 E Xảy ra TRƯỚC một mốc quá khứ ("By the time... found") → quá khứ hoàn thành.
 #FSS H
-P Carved from a single block of ice and lit from behind, ______
+P Carved from a single block of ice and lit from behind, ______ By the time the soup was served, it had lost its beak. The guests were too polite to say anything. In the end a small girl asked whether it was a duck, and everyone laughed.
 + the swan had begun to drip before the guests sat down.
 - the guests sat down after the swan had begun to drip. || "the guests" không được tạc từ băng.
 - we saw the swan begin to drip before the guests sat down. || "we" không được tạc từ băng.

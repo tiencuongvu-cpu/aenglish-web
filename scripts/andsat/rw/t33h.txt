@@ -166,7 +166,7 @@ P The height of the waves that struck the island in the three storms of that win
 - marking || Không phải động từ chia thì.
 E Bỏ hết phần chen: "The height... is marked on a wall".
 #FSS X
-P It was not until the letters were read in the order in which they had been written, rather than the order in which they had been found, ______ that the quarrel had been invented.
+P It was not until the letters were read in the order in which they had been written, rather than the order in which they had been found, ______ that the quarrel had been invented. The two sisters had wanted to see how long it would take a biographer to believe in it.
 + that anyone suspected
 - did anyone suspect || Đảo ngữ dùng khi câu bắt đầu bằng "Not until"; ở đây đã có "It was not until... that".
 - anyone suspected || Thiếu "that" để khép cấu trúc "It was not until... that...".
@@ -174,7 +174,7 @@ P It was not until the letters were read in the order in which they had been wri
 E Khung nhấn mạnh: "It was not until X THAT anyone suspected...". Phần "rather than..." chỉ chen vào X.
 K So hai khung: "Not until X DID anyone suspect" và "It was not until X THAT anyone suspected". Nhìn hai chữ đầu câu để chọn.
 #FSS H
-P The museum has lent its three most valuable clocks to other institutions only twice, and on neither occasion ______ in working order.
+P The museum has lent its three most valuable clocks to other institutions only twice, and on neither occasion ______ in working order. The last borrower sent one of them home in a hatbox with a note of apology. Requests are now answered with a photograph and a kind letter.
 + were all of them returned
 - all of them were returned || Sau cụm phủ định "on neither occasion" phải đảo ngữ.
 - all of them returned || Thiếu đảo ngữ sau "on neither occasion".

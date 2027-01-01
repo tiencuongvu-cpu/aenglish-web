@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - A rainbow looks nearer to one person than it does to another. || Đoạn nói hai người thấy hai cầu vồng khác nhau, không nói gần xa.
 E Bước một bước là cầu vồng khác; mỗi người thấy một cái riêng: tùy chỗ đứng của người nhìn.
 #COT M
-P A school wants its students to drink more water. The school nurse claims that students will drink more if the water is colder.
+P Many children come home from school thirsty, and some of them have headaches because of it. Doctors say that they should drink several times a day. A school wants its students to drink more water. The school nurse claims that students will drink more if the water is colder.
 Q Which finding, if true, would most directly support the nurse's claim?
 + Students drank more from a fountain in the week when its water was cooled than in the week before.
 - Students drank more from the fountain near the gym than from the one near the library. || Khác chỗ đặt, không biết có khác nhiệt độ hay không.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the nurse's claim?
 - Students drank more water in June than in January from the same fountain. || Khác mùa, không phải khác nhiệt độ của nước.
 E Cùng một vòi, chỉ đổi nhiệt độ nước, và lượng uống tăng lên: đúng điều y tá nói.
 #COT M
-P "Crossing the Bar" is an 1889 poem by Alfred, Lord Tennyson, in which the speaker imagines his death as a journey out to sea. A student claims that the speaker does not want others to grieve for him.
+P "Crossing the Bar" is an 1889 poem by Alfred, Lord Tennyson, in which the speaker imagines his death as a journey out to sea. A student claims that the speaker does not want others to grieve for him. Tennyson wrote it near the end of his life, while he was crossing a narrow stretch of water by boat.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "And may there be no sadness of farewell, / When I embark"
 - "Sunset and evening star, / And one clear call for me!" || Tả lúc lên đường, chưa nói tới người ở lại.
@@ -120,49 +120,49 @@ Q Which choice most logically completes the text?
 - show other walruses how old they are. || Không có thông tin nào về giao tiếp hay tuổi.
 E Đáy biển tối + ria phân biệt được hình rất nhỏ: dùng ria để dò tìm thức ăn không nhìn thấy.
 #BOU E
-P The marionette in the window has no strings anymore, but the old puppet maker will not sell ______ says that it is resting.
+P The marionette in the window has no strings anymore, but the old puppet maker will not sell ______ says that it is resting. Children who pass the shop on their way to school wave to it, and some of them are sure that it once waved back.
 + it. He
 - it, he || Hai câu độc lập nối bằng dấu phẩy: comma splice.
 - it he || Thiếu dấu câu giữa hai câu.
 - it. He, || Không đặt dấu phẩy giữa chủ ngữ và động từ.
 E "He says that it is resting" là một câu mới: dùng dấu chấm.
 #BOU E
-P When the snow had ______ children found the sled that they had lost in December.
+P When the snow had ______ children found the sled that they had lost in December. It was under the apple tree, a little rusty but not broken. They carried it into the barn, washed it, and hung it on the wall. Now they have to wait for next winter.
 + melted, the
 - melted. The || "When the snow had melted" chưa thành câu, không đứng riêng được.
 - melted; the || Chấm phẩy cần mệnh đề độc lập ở cả hai bên.
 - melted the || Mệnh đề "When..." đứng đầu câu phải có dấu phẩy sau nó.
 E Mệnh đề phụ "When..." đứng trước mệnh đề chính: ngăn bằng dấu phẩy.
 #BOU M
-P Reindeer, the only deer in which the females also grow ______ their antlers at different times: the males in early winter and the females in spring.
+P Reindeer, the only deer in which the females also grow ______ their antlers at different times: the males in early winter and the females in spring. People who live in the far north collect the ones that have fallen and carve tools from them.
 + antlers, lose
 - antlers lose || Phần chèn mở bằng dấu phẩy sau "Reindeer" phải đóng bằng dấu phẩy.
 - antlers. Lose || "Lose..." đứng riêng thành câu mệnh lệnh, và phần trước không có động từ chính.
 - antlers; lose || Chấm phẩy không được tách chủ ngữ với động từ.
 E "the only deer ... antlers" là phần chèn giữa hai dấu phẩy; câu chính: "Reindeer lose their antlers".
 #BOU M
-P The swimmer had crossed the lake a dozen times before, but never in the ______ she had not told anyone that she was going.
+P The swimmer had crossed the lake a dozen times before, but never in the ______ she had not told anyone that she was going. Halfway across she turned onto her back and looked at the stars. Later she said that it had been the best swim of her life.
 + dark, and
 - dark and || Trước "and" nối hai mệnh đề độc lập cần dấu phẩy.
 - dark, || Chỉ có dấu phẩy: comma splice.
 - dark and, || Dấu phẩy phải đứng trước "and", không phải sau.
 E "she had not told anyone..." là mệnh đề độc lập mới: dấu phẩy + and.
 #FSS E
-P The keys to the old greenhouse ______ hanging on a nail behind the door.
+P The keys to the old greenhouse ______ hanging on a nail behind the door. Please put them back when you have finished, and do not forget to close the windows. The cat likes to sleep in there, and it is not easy to get her out.
 + are
 - is || Chủ ngữ là "The keys", số nhiều; "greenhouse" chỉ nằm trong cụm giới từ.
 - was || Vẫn là số ít.
 - being || Không phải động từ chia thì.
 E "The keys ... are hanging". Đừng để danh từ đứng gần nhất đánh lừa.
 #FSS M
-P By the time the firefighters reached the barn, the farmer and her sons ______ all the horses out.
+P By the time the firefighters reached the barn, the farmer and her sons ______ all the horses out. The animals stood together in the wet field and watched the smoke. No one was hurt, and the neighbors came the next week to help build a new roof.
 + had led
 - lead || Hiện tại, không khớp với "reached".
 - will lead || Tương lai, không khớp với "reached".
 - are leading || Hiện tại, không khớp với "reached".
 E Việc dắt ngựa xong TRƯỚC khi lính cứu hỏa tới: quá khứ hoàn thành, had led.
 #FSS E
-P The two skunks that live under our porch are polite neighbors, and nobody has yet given them a reason to raise ______ tails.
+P The two skunks that live under our porch are polite neighbors, and nobody has yet given them a reason to raise ______ tails. They come out after dark, eat whatever has fallen from the apple tree, and go home before the sun rises.
 + their
 - its || Chủ ngữ "the two skunks" số nhiều.
 - it's || Viết tắt của "it is", không phải sở hữu.

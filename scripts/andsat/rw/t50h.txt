@@ -127,14 +127,14 @@ Q Which choice most logically completes the text?
 E Khi tách theo "có nhà để về", thư KHÔNG còn tạo khác biệt → thư chỉ là DẤU HIỆU có người chờ.
 K So trong từng nhóm: có nhà 1/5 dù có thư hay không; không nhà 1/2 dù có thư hay không. Biến thứ ba giải thích hết. Đáp án "help only to those with a home" bị chính con số "letters or no letters, one in five" loại.
 #BOU H
-P The two boys who had sworn never to speak to each other again were found the next ______ whispering, in the tree from which each had promised to push the other.
+P The two boys who had sworn never to speak to each other again were found the next ______ whispering, in the tree from which each had promised to push the other. Neither of them had pushed, and neither would say what they had been talking about.
 + morning,
 - morning; || Phần sau không phải câu độc lập.
 - morning— || Gạch ngang mở mà không có gạch đóng; "whispering," lại dùng phẩy.
 - morning: || "whispering" không phải phần giải thích cho một câu trọn ý theo cách dùng này, và dấu phẩy sau nó thành lẻ.
 E "were found the next morning, whispering, in the tree…": "whispering" là phần chen, hai dấu phẩy đi thành CẶP.
 #BOU X
-P That a comet had been seen in the year of the king's death was remembered; that one had been seen in eleven other years of his reign, in none of which anybody of importance ______ not.
+P That a comet had been seen in the year of the king's death was remembered; that one had been seen in eleven other years of his reign, in none of which anybody of importance ______ not. A people that looks for signs will keep the ones that fit.
 + died, was
 - died was || Thiếu dấu phẩy đóng mệnh đề chen "in none of which… died".
 - died; was || Chấm phẩy cắt chủ ngữ khỏi động từ.
@@ -142,14 +142,14 @@ P That a comet had been seen in the year of the king's death was remembered; tha
 E Chủ ngữ: "that one had been seen in eleven other years…"; chen: ", in none of which anybody of importance died,"; động từ: was not (remembered).
 K Hai vế song song qua dấu chấm phẩy: "That A… was remembered; that B… was not." Nhìn ra khung này thì chỗ trống chỉ còn là đóng phần chen bằng dấu phẩy rồi tới "was".
 #BOU H
-P Nobody had told the new gardener which of the plants were ______ so he watered all of them, and in June the director was presented with forty pots of thriving weeds.
+P Nobody had told the new gardener which of the plants were ______ so he watered all of them, and in June the director was presented with forty pots of thriving weeds. She put them along the front steps, and visitors have asked for the names.
 + weeds,
 - weeds || Hai mệnh đề độc lập nối bằng "so" cần dấu phẩy.
 - weeds; || Sau chấm phẩy, "so" ở đây là liên từ nối hai mệnh đề, chỉ cần dấu phẩy.
 - weeds: || "so he watered" là kết quả, không phải phần giải thích sau hai chấm.
 E Mệnh đề 1 + , so + mệnh đề 2.
 #BOU X
-P What puzzled the early explorers of the Chaco Canyon roads was that they ran perfectly straight, over cliffs as well as across ______ the people who built them had neither carts nor horses to put on them.
+P What puzzled the early explorers of the Chaco Canyon roads was that they ran perfectly straight, over cliffs as well as across ______ the people who built them had neither carts nor horses to put on them. Some now think that they were made to be seen and not to be used.
 + plains, and that
 - plains; that || Chấm phẩy cắt mệnh đề "that" thứ hai khỏi "was".
 - plains, that || Hai mệnh đề "that" song song cần "and".
@@ -157,14 +157,14 @@ P What puzzled the early explorers of the Chaco Canyon roads was that they ran p
 E "What puzzled… was THAT they ran straight…, AND THAT the people… had neither…": hai mệnh đề "that" song song.
 K Tìm "was that…" rồi hỏi: điều thứ hai làm họ ngạc nhiên là gì? Nó phải mở bằng cùng một từ "that". "and" cho biết danh sách hai điều đã đủ.
 #FSS H
-P Not one of the forty letters that the explorer wrote to his sponsors from the foot of the mountain, all of them asking for more rope, ______ the fact that he had sold the first shipment.
+P Not one of the forty letters that the explorer wrote to his sponsors from the foot of the mountain, all of them asking for more rope, ______ the fact that he had sold the first shipment. The sponsors learned of it from the man who had bought it.
 + mentions
 - mention || Chủ ngữ là "Not one" (số ít).
 - mentioning || Không phải động từ chia.
 - have mentioned || Số nhiều.
 E Chủ ngữ: Not ONE of the forty letters … → MENTIONS.
 #FSS X
-P The old clockmaker used to insist that a clock ______ cleaned every seven years whether it seemed to need it or not, and that anybody who waited for it to stop should buy a hammer.
+P The old clockmaker used to insist that a clock ______ cleaned every seven years whether it seemed to need it or not, and that anybody who waited for it to stop should buy a hammer. He sold very good hammers, and nobody is known to have needed one.
 + be
 - is || Sau "insist that" mang nghĩa YÊU CẦU phải dùng nguyên mẫu.
 - was || Như trên: đây là yêu cầu, không phải kể sự việc.
@@ -172,7 +172,7 @@ P The old clockmaker used to insist that a clock ______ cleaned every seven year
 E "insist that + chủ ngữ + động từ nguyên mẫu" khi là yêu cầu: that a clock BE cleaned.
 K "insist" có hai nghĩa. Nghĩa khẳng định sự thật thì chia bình thường ("insists that he is innocent"). Nghĩa đòi hỏi thì dùng nguyên mẫu. "whether it seemed to need it or not" và "should" cho biết đây là đòi hỏi.
 #FSS H
-P Having been told all his life that his grandfather was a hero of the war, ______ to find the old man's name in a list of cooks.
+P Having been told all his life that his grandfather was a hero of the war, ______ to find the old man's name in a list of cooks. He told the story against himself for years. The cook, it turned out, had once kept a whole regiment alive for a week on turnips, and he had never thought it worth mentioning.
 + the historian was amused
 - it amused the historian || "it" không phải người được kể.
 - the historian's amusement was great || "amusement" không phải người được kể.

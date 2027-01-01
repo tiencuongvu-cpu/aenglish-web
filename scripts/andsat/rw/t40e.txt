@@ -122,35 +122,35 @@ Q Which choice most logically completes the text?
 - impossible to hear about in time. || Không nói người viết chưa nghe tin.
 E Nước sắp tuyên bố độc lập mà bà vẫn phải mua đinh: việc THƯỜNG NGÀY cấp bách hơn.
 #BOU M
-P The fishermen of the island never learned to ______ they believed that it was useless, since a man who fell into water so cold would be dead within minutes.
+P The fishermen of the island never learned to ______ they believed that it was useless, since a man who fell into water so cold would be dead within minutes. Their sons are taught in a warm pool on the mainland. The old men watch them from the side with their coats on.
 + swim;
 - swim, || Dấu phẩy không nối được hai câu độc lập.
 - swim || Hai câu dính liền.
 - swim and, || Dấu phẩy sau "and" cắt liên từ khỏi mệnh đề của nó.
 E Hai câu độc lập có quan hệ chặt: dùng dấu chấm phẩy.
 #BOU H
-P Toni Morrison was working as an editor and raising two sons when she wrote her first novel, The Bluest ______ rose at four in the morning, before the children were awake, in order to do it.
+P Toni Morrison was working as an editor and raising two sons when she wrote her first novel, The Bluest ______ rose at four in the morning, before the children were awake, in order to do it. Twenty-three years later she won the Nobel Prize.
 + Eye. She
 - Eye, she || Dấu phẩy không nối được hai câu độc lập.
 - Eye she || Hai câu dính liền.
 - Eye, and, she || Dấu phẩy sau "and" cắt liên từ khỏi mệnh đề của nó.
 E "She rose at four..." là câu mới: dấu chấm.
 #BOU M
-P The mahogany table, which had been carried across the ocean in 1790 and had survived two ______ broken at last by a grandchild who was learning to dance.
+P The mahogany table, which had been carried across the ocean in 1790 and had survived two ______ broken at last by a grandchild who was learning to dance. Nobody was angry with her. Her father made two small tables out of the pieces, and she still keeps her books on one of them.
 + fires, was
 - fires was || Mệnh đề "which had been..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
 - fires; was || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "was".
 - fires, and was || "and" làm câu mất động từ chính của "The mahogany table".
 E "The mahogany table, [which had...], was broken": đủ hai dấu phẩy.
 #BOU H
-P Lorraine Hansberry took the title of her play A Raisin in the Sun from a poem by Langston Hughes. The poem asks what happens to a dream that is put ______ then offers several answers, none of them comforting.
+P Lorraine Hansberry took the title of her play A Raisin in the Sun from a poem by Langston Hughes. The poem asks what happens to a dream that is put ______ then offers several answers, none of them comforting. The play is about a family that wants a house.
 + off and
 - off, and, || Dấu phẩy sau "and" cắt liên từ khỏi động từ "offers".
 - off; and || Sau dấu chấm phẩy phải là mệnh đề độc lập; "then offers" không có chủ ngữ.
 - off, it || Hai câu độc lập nối bằng dấu phẩy.
 E Một chủ ngữ "The poem", hai động từ "asks... and then offers": không cần dấu.
 #FSS M
-P The street is closed to cars after dark, and people come to walk. Every one of the lanterns that hang over the old street ______ by hand, and no two of them have quite the same shape.
+P The street is closed to cars after dark, and people come to walk. Every one of the lanterns that hang over the old street ______ by hand, and no two of them have quite the same shape. On windy evenings they swing together and throw patterns on the walls.
 + was made
 - were made || Chủ ngữ là "Every one" (số ít), không phải "lanterns".
 - have been made || "have" không đi với "Every one".
@@ -164,7 +164,7 @@ P In 1913, Rabindranath Tagore became the first writer from Asia to win the Nobe
 - having been || Mệnh đề quan hệ cần động từ chia thì.
 E "one of which" + động từ số ít: "is now".
 #FSS M
-P The two bakers had been partners for years, but they could not agree on anything, and in the end each of them opened a shop of ______ own on the same street.
+P The two bakers had been partners for years, but they could not agree on anything, and in the end each of them opened a shop of ______ own on the same street. Their customers had to choose, and most of them bought bread from one and cakes from the other.
 + his
 - there || "there" chỉ nơi chốn, không phải sở hữu.
 - they're || "they're" = "they are".
@@ -185,7 +185,7 @@ P Critics complained that the new bridge was ugly, that it blocked the view, and
 - It was for this reason that || Cầu xấu và đắt không phải lý do người ta qua sông nhanh.
 E "All of this was true" → CŨNG ĐÚNG là hai mươi nghìn người được lợi: đặt hai sự thật cạnh nhau.
 #TRA M
-P Cranberries do not grow in water, whatever the photographs suggest. They grow on low vines in sandy soil. ______ farmers flood the fields when the fruit is ripe, because cranberries float and can then be gathered from the surface.
+P Cranberries do not grow in water, whatever the photographs suggest. They grow on low vines in sandy soil. ______ farmers flood the fields when the fruit is ripe, because cranberries float and can then be gathered from the surface. Seen from above, the fields look like red lakes.
 + In the fall, however,
 - For the same reason, || Đất cát khô không phải lý do để làm ngập ruộng.
 - In the same way, || Mọc trên cạn và ngập nước là hai điều trái nhau.

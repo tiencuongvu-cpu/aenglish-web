@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Aaltonen's claim?
 - Elephants ate from acacia trees more often in the dry season than in the months when rain had fallen. || Nói về mùa, không liên quan tới kiến.
 E Bỏ kiến đi → voi ăn NHIỀU hơn: kiến chính là thứ giữ voi lại.
 #COT M
-P "To an Athlete Dying Young" is an 1896 poem by A. E. Housman. A student claims that the speaker sees an advantage in the athlete's early death, since the athlete will never outlive his own fame.
+P "To an Athlete Dying Young" is an 1896 poem by A. E. Housman. A student claims that the speaker sees an advantage in the athlete's early death, since the athlete will never outlive his own fame. He was a runner, and the young men of his town once carried him home through the streets on their shoulders after he had won a race.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Now you will not swell the rout / Of lads that wore their honours out, / Runners whom renown outran / And the name died before the man."
 - "The time you won your town the race / We chaired you through the market-place" || Nhớ lại ngày chiến thắng, chưa nói về cái chết.
@@ -123,56 +123,56 @@ Q Which choice most logically completes the text?
 - chosen a pretty flower. || Hoa vẫn đẹp như xưa.
 E Giá trị cũ nằm ở chỗ phải leo vách đá NGUY HIỂM; nay mua chậu hoa rẻ hơn cái bánh mì.
 #BOU E
-P The ruby in the front of the British crown is not a ruby at ______ is a large red stone of another kind, called a spinel, and nobody noticed the difference for several centuries.
+P The ruby in the front of the British crown is not a ruby at ______ is a large red stone of another kind, called a spinel, and nobody noticed the difference for several centuries. Both stones are often found in the same rocks.
 + all. It
 - all, it || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - all it || Hai câu dính liền.
 - all, and, it || Dấu phẩy sau "and" đứng sai chỗ.
 E Hai câu độc lập: tách bằng dấu chấm.
 #BOU M
-P Rattlesnakes, which shake their tails to warn large animals away, have become quieter in some parts of the American ______ the noisy ones, it is thought, were the ones that people found and killed.
+P Rattlesnakes, which shake their tails to warn large animals away, have become quieter in some parts of the American ______ the noisy ones, it is thought, were the ones that people found and killed. A hiker should therefore not trust the silence.
 + West;
 - West, || Dấu phẩy không nối được hai câu độc lập.
 - West || Hai câu dính liền.
 - West, for, || Dấu phẩy sau "for" cắt liên từ khỏi mệnh đề của nó.
 E Hai câu độc lập có quan hệ giải thích: dùng dấu chấm phẩy.
 #BOU M
-P Leo Fender, whose electric guitars have been played by some of the most famous musicians in the ______ never learned to play the guitar himself.
+P Leo Fender, whose electric guitars have been played by some of the most famous musicians in the ______ never learned to play the guitar himself. He repaired radios before he began to build instruments, and he asked the players who came to his shop what they needed. Then he went back to his bench and changed the design.
 + world,
 - world || Mệnh đề "whose electric guitars..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
 - world; || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "learned".
 - world, he || "he" thành chủ ngữ thừa.
 E "Leo Fender, [whose electric guitars...], never learned...": đủ hai dấu phẩy.
 #BOU E
-P The restaurant has one table and no menu. The cook buys only three things at the market, and she buys them every morning before the sun is ______ bread, and lemons.
+P The restaurant has one table and no menu. The cook buys only three things at the market, and she buys them every morning before the sun is ______ bread, and lemons. People write their names in a book a year before they come, and nobody has ever sent back a plate.
 + up: fish,
 - up, fish, || Dấu phẩy khiến "fish" lẫn vào câu trước; cần dấu báo hiệu danh sách.
 - up fish, || Thiếu dấu trước danh sách.
 - up; fish, || Sau dấu chấm phẩy phải là mệnh đề độc lập, không phải danh sách.
 E Câu trước trọn ý và nhắc "three things" → dấu hai chấm mở danh sách.
 #FSS E
-P The colors of a butterfly's wing come from thousands of tiny scales. The scales on the wing of this blue butterfly ______ no blue at all; they only bend the light so that it looks blue.
+P The colors of a butterfly's wing come from thousands of tiny scales. The scales on the wing of this blue butterfly ______ no blue at all; they only bend the light so that it looks blue. Wet the wing, and it turns brown until it has dried again.
 + contain
 - contains || Chủ ngữ là "The scales" (số nhiều), không phải "wing" hay "butterfly".
 - containing || Không phải động từ chia thì; mệnh đề thiếu động từ chính.
 - has contained || "has" không đi với "The scales".
 E Chủ ngữ "The scales" số nhiều → "contain".
 #FSS M
-P Before there were films, families paid to see pictures that a magic lantern threw on a wall. The showman stood behind the lantern and moved the glass slides by hand, while his wife ______ the story aloud.
+P Before there were films, families paid to see pictures that a magic lantern threw on a wall. The showman stood behind the lantern and moved the glass slides by hand, while his wife ______ the story aloud. Children who could not pay listened at the door.
 + told
 - tells || Cả đoạn kể chuyện quá khứ: "paid", "stood", "moved".
 - will tell || Tương lai không hợp với chuyện quá khứ.
 - has told || Hiện tại hoàn thành không hợp với chuỗi việc trong quá khứ.
 E Cùng thì với "stood" và "moved" → "told".
 #FSS M
-P Tourists had begun to ask whether the mountain was really there. For two weeks, the heavy clouds had hidden it from the village. Looking out of the window one morning, ______
+P Tourists had begun to ask whether the mountain was really there. For two weeks, the heavy clouds had hidden it from the village. Looking out of the window one morning, ______ The top was white with new snow, and the whole street came out to point at it.
 + the girl saw that the clouds had gone.
 - the clouds had gone, as the girl saw. || Mây không "looking out of the window".
 - it was clear to the girl that the clouds had gone. || "it" không phải người nhìn ra cửa sổ.
 - the girl's first sight was that the clouds had gone. || Chủ ngữ là "first sight", không phải cô bé.
 E Người "Looking out of the window" phải là chủ ngữ ngay sau: "the girl".
 #TRA E
-P Bats find insects in the dark by making sounds and listening for the echo. Some moths can hear these sounds. ______ as soon as a bat comes near, they fold their wings and drop to the ground.
+P Bats find insects in the dark by making sounds and listening for the echo. Some moths can hear these sounds. ______ as soon as a bat comes near, they fold their wings and drop to the ground. A few others make clicks of their own, which seem to confuse the bat.
 + Consequently,
 - By contrast, || Câu sau là hệ quả, không phải điều trái ngược.
 - For instance, || "as soon as..." là kết quả của việc nghe được, không phải một ví dụ trong nhiều ví dụ.

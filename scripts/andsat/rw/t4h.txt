@@ -139,7 +139,7 @@ P The old bridge carries thirty thousand cars a day, and engineers have found cr
 - answer; is || Chấm phẩy cắt câu.
 E Chủ ngữ là "The question that the committee must now answer", động từ là is. Không dấu câu ở giữa dù chủ ngữ dài.
 #BOU H
-P The new museum has no windows on the street, no columns, and no grand staircase. Its walls are of plain gray metal. Critics called the building a ______ its architect, delighted, had the word carved above the door.
+P The new museum has no windows on the street, no columns, and no grand staircase. Its walls are of plain gray metal. Critics called the building a ______ its architect, delighted, had the word carved above the door. It has since become the best-known building in the city.
 + warehouse;
 - warehouse, || Hai mệnh đề độc lập nối bằng phẩy.
 - warehouse || Hai câu dính liền.
@@ -160,7 +160,7 @@ P The party set out from the coast on the third of February with twelve sleds an
 - had avoided || Had + V3 thuộc vế if, không thuộc vế chính.
 E "Had the expedition left" = "If it had left": điều kiện loại 3, vế chính dùng would have + V3.
 #FSS H
-P The theater company was known in the 1970s for plays in which whole rooms turned, rose, or folded themselves away without a sound. Trained as an engineer but drawn to the stage, ______
+P The theater company was known in the 1970s for plays in which whole rooms turned, rose, or folded themselves away without a sound. Trained as an engineer but drawn to the stage, ______ Critics often wrote more about her stages than about the plays, and that embarrassed her.
 + Lena Osei designed sets that moved as quietly as the actors did.
 - the sets that Lena Osei designed moved as quietly as the actors did. || Bộ cảnh không được đào tạo làm kỹ sư.
 - Lena Osei's sets moved as quietly as the actors did. || Chủ ngữ là sets, không phải Lena Osei; bẫy sở hữu cách.

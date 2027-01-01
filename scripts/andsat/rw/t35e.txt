@@ -75,7 +75,7 @@ Q According to the text, why do scholars believe that people brought cats to Cyp
 - Cats had already been kept for thousands of years in other countries. || Đoạn nói đây là lúc người ta mới BẮT ĐẦU nuôi mèo.
 E "not native to Cyprus" + "will not swim sixty miles" → phải có người chở tới.
 #COT E
-P A company lets its workers choose whether to hold meetings sitting or standing. Manager Luis Ferreira claims that meetings at which people stand are shorter but that no less is decided at them.
+P Meetings take up a great deal of time in most offices. A company lets its workers choose whether to hold meetings sitting or standing. Manager Luis Ferreira claims that meetings at which people stand are shorter but that no less is decided at them.
 Q Which finding, if true, would most directly support Ferreira's claim?
 + Standing meetings took a third less time, and groups made as many decisions in them as in sitting ones.
 - Standing meetings took a third less time, and groups made fewer decisions in them than in sitting ones. || Ngắn hơn nhưng quyết định được ÍT hơn: trái vế hai.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Ferreira's claim?
 - Standing meetings were held more often in summer, when many of the workers were on vacation. || Không nói gì về độ dài hay số quyết định.
 E Claim có hai vế: NGẮN hơn và quyết định KHÔNG ÍT hơn.
 #COT M
-P "A Red, Red Rose" is a 1794 poem by Robert Burns. In the poem, the speaker claims that his love will last for an extremely long time.
+P "A Red, Red Rose" is a 1794 poem by Robert Burns. In the poem, the speaker claims that his love will last for an extremely long time. The speaker is about to leave for a while, and he promises to come back however far he has to travel. The poem is often sung.
 Q Which quotation from the poem most effectively illustrates the claim?
 + "And I will love thee still, my dear, / Till a' the seas gang dry."
 - "O my Luve is like a red, red rose / That's newly sprung in June" || So người yêu với hoa mới nở: nói về vẻ đẹp, không nói về thời gian dài.
@@ -120,49 +120,49 @@ Q Which choice most logically completes the text?
 - choose the books that the child will read. || Không bàn tới việc ai chọn sách.
 E Trẻ vốn đã thích mà được thưởng thì sau đó làm ÍT hơn: nên cân nhắc trước khi thưởng.
 #BOU E
-P Pacemakers are small machines that keep a person's heart beating ______ first ones were so large that patients had to push them around on a cart.
+P Pacemakers are small machines that keep a person's heart beating ______ first ones were so large that patients had to push them around on a cart. Modern ones are about the size of a large coin and can be placed under the skin. Their batteries last for several years.
 + steadily. The
 - steadily the || Hai câu đầy đủ dính liền.
 - steadily, the || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - steadily and the, || Dấu phẩy sau "the" cắt mạo từ khỏi danh từ.
 E "Pacemakers are..." và "The first ones were..." là hai câu đầy đủ: dấu chấm.
 #BOU E
-P Ireland lies as far north as parts of icy Canada. The Gulf Stream, however, carries warm water across the ______ parts of Ireland are mild enough for palm trees to grow.
+P Ireland lies as far north as parts of icy Canada. The Gulf Stream, however, carries warm water across the ______ parts of Ireland are mild enough for palm trees to grow. Visitors who have looked only at a map often bring the wrong clothes.
 + Atlantic, and
 - Atlantic and, || Dấu phẩy phải đứng TRƯỚC "and", không phải sau.
 - Atlantic, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - Atlantic || Hai câu dính liền, không có dấu hay từ nối.
 E Hai câu đầy đủ nối bằng "and": dấu phẩy + and.
 #BOU M
-P Llamas can do a job that few people would expect of ______ protect sheep from coyotes by running at them and making a loud cry.
+P Llamas can do a job that few people would expect of ______ protect sheep from coyotes by running at them and making a loud cry. One of them, living with a few hundred sheep, can take the place of several dogs. It eats the same grass as the flock does, and it needs no training.
 + them: they
 - them they || Hai câu dính liền.
 - them, they || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - them: they, || Dấu phẩy cắt chủ ngữ "they" khỏi động từ "protect".
 E Câu đầu báo trước "a job"; câu sau nói đó là việc gì: dấu hai chấm.
 #BOU M
-P Botanist Agnes Chase was about seventy when she traveled to Venezuela to help plan a collection of ______ dried plants that she had gathered over the years now fill many cabinets in Washington.
+P Botanist Agnes Chase was about seventy when she traveled to Venezuela to help plan a collection of ______ dried plants that she had gathered over the years now fill many cabinets in Washington. Students still open them today to learn how to tell one kind of plant from another that looks almost the same.
 + grasses. The
 - grasses the || Hai câu dính liền.
 - grasses, the || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - grasses, and, the || Dấu phẩy sau "and" thừa, cắt liên từ khỏi câu sau.
 E "Botanist Agnes Chase was..." và "The dried plants... now fill..." là hai câu đầy đủ.
 #FSS E
-P If you grind most colored things to dust, the color stays. The colors of a dragonfly's wings ______ not from paint or dye but from the way the surface bends the light.
+P If you grind most colored things to dust, the color stays. The colors of a dragonfly's wings ______ not from paint or dye but from the way the surface bends the light. This is why an insect that has been in a museum for a century can still shine.
 + come
 - comes || Chủ ngữ là "The colors" (số nhiều), không phải "dragonfly" hay "wings".
 - has come || Số ít, sai với "The colors".
 - coming || Không phải động từ chia thì; câu thiếu động từ chính.
 E "The colors... come": số nhiều.
 #FSS M
-P None of the famous firms that entered the contest won it. The committee gave the two young architects a small prize and asked ______ to draw plans for a new bus station.
+P None of the famous firms that entered the contest won it. The committee gave the two young architects a small prize and asked ______ to draw plans for a new bus station. They had been planning to move to another city. They stayed, and the station is now on a stamp.
 + them
 - they || Sau động từ "asked" cần đại từ tân ngữ, không dùng "they".
 - it || "it" số ít, không chỉ được hai kiến trúc sư.
 - their || "their" là sở hữu, cần một danh từ theo sau.
 E Tân ngữ của "asked", chỉ "the two young architects": "them".
 #FSS E
-P The path to the top of the mountain was steeper than the map had suggested, and the day was hot. Tired after the long climb, ______
+P The path to the top of the mountain was steeper than the map had suggested, and the day was hot. Tired after the long climb, ______ One of them put her feet into the water and refused to go on. The others ate their lunch and watched a cloud cover the place that they had been trying to reach.
 + the hikers rested beside a stream.
 - a stream was a good place for the hikers to rest. || Dòng suối không mệt.
 - there was a stream where the hikers rested. || "there" không phải người mệt.

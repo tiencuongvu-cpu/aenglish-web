@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - A machine for making paper from wood was built by a scientist but was forgotten for more than a century. || Ông chỉ gợi ý, "never tried it himself".
 E Hai vế: ông nghĩ ra nhờ quan sát ong; hơn một thế kỷ sau người ta mới làm.
 #COT E
-P Some birds hide seeds in autumn and dig them up in winter. Biologist Anton Weiss claims that one such bird, the nutcracker, finds its seeds by remembering where they are and not by smelling them.
+P Winter in the high mountains is long, and there is little to eat. Some birds hide seeds in autumn and dig them up in winter. Biologist Anton Weiss claims that one such bird, the nutcracker, finds its seeds by remembering where they are and not by smelling them.
 Q Which finding, if true, would most directly support Weiss's claim?
 + Nutcrackers dug at the right places even when researchers had secretly removed the seeds.
 - Nutcrackers hid more seeds in years when the trees produced a large number of cones. || Nói về số lượng, không về cách tìm lại.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Weiss's claim?
 - Nutcrackers searched for seeds more often in the morning than they did in the afternoon. || Thời điểm không cho biết cách tìm.
 E Hạt đã bị lấy đi thì không còn mùi. Chim vẫn đào đúng chỗ: chúng nhớ.
 #COT M
-P "I Wandered Lonely as a Cloud" is an 1807 poem by William Wordsworth. A student claims that the memory of the daffodils continues to give the speaker pleasure long after he has seen them.
+P "I Wandered Lonely as a Cloud" is an 1807 poem by William Wordsworth. A student claims that the memory of the daffodils continues to give the speaker pleasure long after he has seen them. At the start of the poem, he is walking alone beside a lake when he comes upon thousands of them.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "They flash upon that inward eye / Which is the bliss of solitude"
 - "Ten thousand saw I at a glance, / Tossing their heads in sprightly dance" || Tả lúc đang nhìn thấy hoa.
@@ -122,14 +122,14 @@ Q Which choice most logically completes the text?
 - by the friendly way in which the owner greeted passersby. || Không nhắc tới việc chào khách.
 E Che mắt mà vẫn bán được: không phải nhờ nhìn thấy. Thứ còn lọt ra là không khí, tức mùi bánh.
 #BOU E
-P Europa, a moon of Jupiter, is covered with ice that is many kilometers ______ the ice there may be an ocean that holds more water than all the oceans of Earth.
+P Europa, a moon of Jupiter, is covered with ice that is many kilometers ______ the ice there may be an ocean that holds more water than all the oceans of Earth. Scientists have sent a spacecraft to look at this moon more closely, because liquid water is one of the things that life needs.
 + thick. Beneath
 - thick, beneath || Hai câu đủ nối bằng phẩy: comma splice.
 - thick beneath || Hai câu dính liền.
 - thick and, beneath || Phẩy sau "and" đặt sai chỗ và thiếu phẩy trước "and".
 E "Europa... is covered with ice" và "there may be an ocean" là hai câu đủ: chấm rồi viết hoa.
 #BOU E
-P The first chewing gum sold in the United States was made from the sap of spruce trees. Later makers used chicle, a natural gum from ______ today most chewing gum is made from materials produced in factories.
+P The first chewing gum sold in the United States was made from the sap of spruce trees. Later makers used chicle, a natural gum from ______ today most chewing gum is made from materials produced in factories. The flavor is added at the end, and it is usually gone long before the gum is.
 + Mexico;
 - Mexico, || Comma splice.
 - Mexico || Hai câu dính liền.
@@ -150,7 +150,7 @@ P Visitors to the aquarium often ask the keepers how an eel can live in both fre
 - sea the || Hai câu dính liền.
 E Câu hỏi gián tiếp kết thúc bằng dấu chấm, sau đó là câu mới "The answer... is still not fully understood".
 #FSS E
-P Each of the eleven lighthouses along this part of the coast ______ painted with a different pattern of stripes, so that sailors who saw one in daylight would know exactly where they were.
+P Each of the eleven lighthouses along this part of the coast ______ painted with a different pattern of stripes, so that sailors who saw one in daylight would know exactly where they were. At night, each tower also flashed its light in a different pattern of its own.
 + was
 - were || Bị "lighthouses" đánh lừa; chủ ngữ là "Each".
 - have been || Số nhiều.
@@ -178,7 +178,7 @@ P Ostriches cannot fly, and they do not hide their heads in the sand, as many pe
 - In short, || Câu sau thêm ý mới, không tóm tắt.
 E Câu sau thêm một cách tự vệ nữa cho trường hợp không chạy được: And.
 #TRA E
-P The first typewriters were slow, and their keys often stuck together. Inventors kept improving them for years. ______ by 1890, a trained typist could write more than twice as fast as a person with a pen.
+P The first typewriters were slow, and their keys often stuck together. Inventors kept improving them for years. ______ by 1890, a trained typist could write more than twice as fast as a person with a pen. Offices soon hired typists by the thousand, and many of them were women.
 + Eventually,
 - Instead, || Không có sự thay thế nào.
 - In contrast, || Kết quả nối tiếp việc cải tiến, không đối lập.

@@ -84,7 +84,7 @@ Q Which finding, if true, would most directly support Brandt's claim?
 - Plants that grew in the shade had wetter rims than plants of the same age that grew in the sun. || Chỉ nói về độ ẩm, không nói số kiến bị bắt.
 E Nếu lúc khô là có ích thì cây lúc nào cũng ướt phải bắt được ÍT kiến hơn: đúng điều tìm thấy.
 #COT M
-P Elizabeth Barrett Browning's 1850 poem known as "How do I love thee?" is addressed to the man whom the speaker loves. A student claims that the speaker hopes that her love will not end with her life.
+P Elizabeth Barrett Browning's 1850 poem known as "How do I love thee?" is addressed to the man whom the speaker loves. A student claims that the speaker hopes that her love will not end with her life. The speaker lists, one after another, the many ways in which she loves him.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "and, if God choose, / I shall but love thee better after death."
 - "How do I love thee? Let me count the ways." || Chỉ mở đầu việc liệt kê các cách yêu.
@@ -123,42 +123,42 @@ Q Which choice most logically completes the text?
 E Cá trong vũng cạn bị hại; cá ở hồ hạ lưu được nuôi nhờ diatom. Tốt hay xấu tùy cá Ở ĐÂU.
 K Khi đoạn đưa hai kết quả trái nhau, tìm điểm khác nhau giữa hai trường hợp: nơi chốn (vũng trên sông / hồ hạ lưu).
 #BOU E
-P The thimble is one of the oldest tools that are still in ______ made of bronze have been found in cities that were buried two thousand years ago.
+P The thimble is one of the oldest tools that are still in ______ made of bronze have been found in cities that were buried two thousand years ago. Sailors pushed needles through thick sails with them, and children were once given silver ones as presents.
 + use. Thimbles
 - use thimbles || Hai câu đầy đủ dính liền, thiếu dấu.
 - use, thimbles || Chỉ có dấu phẩy giữa hai câu độc lập (comma splice).
 - use and thimbles || Nối hai câu độc lập bằng "and" phải có dấu phẩy trước nó.
 E Mỗi bên là một câu đầy đủ, nên tách bằng dấu chấm.
 #BOU M
-P The photographer Ansel Adams, who had trained as a concert ______ used to say that a negative was like a musical score and a print like a performance of it.
+P The photographer Ansel Adams, who had trained as a concert ______ used to say that a negative was like a musical score and a print like a performance of it. He could spend a whole day in the dark making one picture, and no two of them were ever exactly the same.
 + pianist,
 - pianist || Mệnh đề "who had trained..." mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
 - pianist; || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "used to say".
 - pianist, and || "and" làm câu chính mất chủ ngữ rõ ràng và không đóng mệnh đề phụ.
 E Cặp dấu phẩy bao mệnh đề phụ: "Ansel Adams, who..., used to say".
 #BOU M
-P A banana plant looks like a tree, but it has no ______ is a tightly rolled bundle of leaves, which dies after it has borne fruit once.
+P A banana plant looks like a tree, but it has no ______ is a tightly rolled bundle of leaves, which dies after it has borne fruit once. A new one then grows up beside it from the same root, and a good farmer never has to plant it again.
 + wood: what seems to be its trunk
 - wood what seems to be its trunk || Thiếu dấu giữa hai câu đầy đủ.
 - wood, what seems to be its trunk || Dấu phẩy không đủ để nối hai câu độc lập.
 - wood: what seems to be its trunk, || Dấu phẩy thừa cắt chủ ngữ "what seems to be its trunk" khỏi "is".
 E Vế sau giải thích vế trước, nên dùng dấu hai chấm; chủ ngữ của vế sau đi liền với "is".
 #BOU H
-P The researchers had expected the younger children to guess at ______ the older ones to reason; what they found was that both did both, and that the older ones were simply better at hiding it.
+P The researchers had expected the younger children to guess at ______ the older ones to reason; what they found was that both did both, and that the older ones were simply better at hiding it. The youngest boy in the study asked whether he could have his guesses back.
 + random and
 - random, and || "expected A to guess and B to reason" là một cặp song song; không tách bằng dấu phẩy.
 - random; and || Sau dấu chấm phẩy phải là câu đầy đủ; "the older ones to reason" không phải.
 - random: and || Dấu hai chấm cắt đôi cặp song song sau "expected".
 E "expected the younger children to guess... and the older ones to reason": hai vế song song cùng thuộc "expected", nối bằng "and" trần.
 #FSS E
-P The box of old photographs that my aunt kept under her bed ______ now in the town museum.
+P The box of old photographs that my aunt kept under her bed ______ now in the town museum. She never told us who the people in them were. A visitor recognized her own mother in one last week, and now we have a name to write under it at last.
 + is
 - are || Chủ ngữ là "The box" (số ít), không phải "photographs".
 - were || Cũng là số nhiều, không hợp với "The box".
 - being || "being" không làm động từ chính được.
 E Bỏ cụm "of old photographs" và mệnh đề "that... bed": "The box is".
 #FSS M
-P Invented in Scotland in the nineteenth century, ______ at first thought to be a toy for adults rather than a means of transport.
+P Invented in Scotland in the nineteenth century, ______ at first thought to be a toy for adults rather than a means of transport. It was heavy and hard to stop, and children ran behind it in the street and shouted advice to the rider.
 + the early bicycle was
 - people || "people" không được phát minh; cụm mở đầu bổ nghĩa sai chủ ngữ.
 - it was the early bicycle that people || Chủ ngữ "it" trống nghĩa, không phải vật được phát minh.

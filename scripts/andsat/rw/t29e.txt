@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Snowflakes that form in very cold air are smaller than those that form in warm air. || Đoạn không so kích thước.
 E Góc nhô ra gặp nhiều hơi nước → mọc nhanh hơn → càng nhô ra: thành cánh dài.
 #COT M
-P A swimming teacher thinks that children learn to float sooner if they are first taught to blow bubbles under the water. Another teacher says that the bubbles are fun but make no difference.
+P A swimming teacher thinks that children learn to float sooner if they are first taught to blow bubbles under the water. Another teacher says that the bubbles are fun but make no difference. They teach two classes of the same age in the same pool.
 Q Which finding, if true, would most directly support the first teacher?
 + Children who had been taught to blow bubbles floated after four lessons, and other children of the same age after seven.
 - Children who had been taught to blow bubbles said that they enjoyed their lessons more than other children did. || Ủng hộ ý "fun", không nói gì về việc nổi sớm hơn.
@@ -121,49 +121,49 @@ Q Which choice most logically completes the text?
 - the price that they had been asked to pay. || Giá không được nhắc tới.
 E Khác biệt duy nhất: 30 hay 6 lựa chọn. Nhiều lựa chọn thì cứ nghĩ tới những màu mình đã không chọn.
 #BOU E
-P The hermit crab does not grow a shell of its ______ looks for one that another animal has left, and when it grows too big for it, it looks for another.
+P The hermit crab does not grow a shell of its ______ looks for one that another animal has left, and when it grows too big for it, it looks for another. On some beaches there are not enough empty ones, and a crab may move into a bottle cap instead.
 + own. It
 - own, it || Hai câu độc lập nối bằng dấu phẩy: comma splice.
 - own it || Thiếu dấu câu giữa hai câu.
 - own. It, || Không đặt dấu phẩy giữa chủ ngữ và động từ.
 E "It looks for one..." là câu mới: dùng dấu chấm.
 #BOU E
-P Although the fortune cookie is served in Chinese ______ is hardly known in China.
+P Although the fortune cookie is served in Chinese ______ is hardly known in China. It may have come from Japan by way of California, where bakers were selling it more than a hundred years ago. The message inside is now usually printed by a machine.
 + restaurants, it
 - restaurants it || Mệnh đề phụ "Although..." đứng đầu phải có dấu phẩy sau nó.
 - restaurants. It || "Although..." đứng riêng thì không thành câu.
 - restaurants; it || Chấm phẩy cần mệnh đề độc lập ở cả hai bên.
 E Mệnh đề phụ "Although..." đứng trước mệnh đề chính: ngăn bằng dấu phẩy.
 #BOU M
-P Gingerbread, which used to be sold at ______ shaped like the king's visitors, so that people could eat an ambassador.
+P Gingerbread, which used to be sold at ______ shaped like the king's visitors, so that people could eat an ambassador. Bakers covered the best ones with gold paint. A queen of England is said to have served them at her table, and everyone wanted to see whose head would be eaten first.
 + fairs, was often
 - fairs was often || Mệnh đề "which..." phải được đóng bằng dấu phẩy.
 - fairs; was often || Chấm phẩy không được tách chủ ngữ với động từ.
 - fairs, and was often || "and" làm "Gingerbread" mất động từ chính.
 E "which used to be sold at fairs" chen giữa hai dấu phẩy; câu chính: "Gingerbread was often shaped like...".
 #BOU M
-P The weather vane on the church is shaped like a fish, because the town was built by people who ______ the one on the school is shaped like a pencil.
+P The weather vane on the church is shaped like a fish, because the town was built by people who ______ the one on the school is shaped like a pencil. The children chose it. On windy days you can see both of them from the bridge.
 + fished, and
 - fished and || Trước "and" nối hai mệnh đề độc lập cần dấu phẩy để câu rõ nghĩa: ở đây "fished and the one" đọc thành đánh cá và bắt cái kia.
 - fished, || Chỉ có dấu phẩy giữa hai mệnh đề độc lập: comma splice.
 - fished and, || Dấu phẩy phải đứng trước "and".
 E "the one on the school is shaped like a pencil" là mệnh đề độc lập mới: dấu phẩy + and.
 #FSS E
-P One of the buttons on my grandmother's coats ______ made from a coin.
+P One of the buttons on my grandmother's coats ______ made from a coin. She found it on a beach when she was young and never learned which country it was from. Now my sister wears it on a string, and people ask her about it all the time.
 + was
 - were || Chủ ngữ là "One", số ít.
 - have been || Số nhiều.
 - being || Không phải động từ chia thì.
 E "One of the buttons ... was": chủ ngữ là "One".
 #FSS M
-P By the time the musicians found their seats, the audience ______ the best part of an hour.
+P By the time the musicians found their seats, the audience ______ the best part of an hour. The snow had stopped every train in the city. Nobody had gone home. When the violins began at last, people clapped as if the concert were already over.
 + had been waiting for
 - has been waiting for || "By the time... found" ở quá khứ: cần quá khứ hoàn thành.
 - is waiting for || Hiện tại, không khớp với "found".
 - will have waited for || Tương lai, không khớp.
 E Việc chờ bắt đầu TRƯỚC khi nhạc công tìm được chỗ: had been waiting.
 #FSS E
-P The students who painted the wall signed ______ names at the bottom in letters so small that nobody has found them all.
+P The students who painted the wall signed ______ names at the bottom in letters so small that nobody has found them all. A cleaner has counted nineteen so far. There were twenty-four children in the class, and they will not tell her where to look.
 + their
 - there || Chỉ nơi chốn, không phải sở hữu.
 - they're || Viết tắt của "they are".

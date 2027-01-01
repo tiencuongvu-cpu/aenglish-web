@@ -121,42 +121,42 @@ Q Which choice most logically completes the text?
 - about the same things as the questions that were asked under the rule. || Dưới quy định thì họ hỏi cho có.
 E Bắt hỏi mà không tốt hơn: câu hỏi chỉ là dấu hiệu của người ham học, không tự tạo ra thành công.
 #BOU M
-P The great stone city of Göbekli Tepe, in Turkey, is about eleven thousand years ______ is older than writing, older than the wheel, and older, perhaps, than farming.
+P The great stone city of Göbekli Tepe, in Turkey, is about eleven thousand years ______ is older than writing, older than the wheel, and older, perhaps, than farming. People carved foxes, snakes, and birds into its tall pillars. Only a small part of it has been dug up so far.
 + old. It
 - old, it || Lỗi comma splice.
 - old it || Thiếu dấu giữa hai câu.
 - old and, it || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: dấu chấm.
 #BOU M
-P Calligraphers in China use four things, which are known as the treasures of the ______ the brush, the ink, the paper, and the stone on which the ink is ground.
+P Calligraphers in China use four things, which are known as the treasures of the ______ the brush, the ink, the paper, and the stone on which the ink is ground. A person who wants to learn must first spend weeks on a single stroke, and good teachers are not in a hurry.
 + study:
 - study; || Sau chấm phẩy phải là mệnh đề độc lập, không phải danh sách.
 - study || Thiếu dấu giới thiệu danh sách.
 - study, and || "and" nối danh sách vào như một thứ nữa, sai nghĩa.
 E Mệnh đề đầy đủ rồi tới danh sách: hai chấm.
 #BOU H
-P The horseshoe crab, which is not a ______ blood that is blue and that thickens at the least trace of bacteria, and hospitals have used it for decades to test whether medicines are clean.
+P The horseshoe crab, which is not a ______ blood that is blue and that thickens at the least trace of bacteria, and hospitals have used it for decades to test whether medicines are clean. The animals are returned to the sea after some of it has been taken.
 + crab, has
 - crab has || Mệnh đề "which is not a crab" mở bằng phẩy thì phải đóng bằng phẩy.
 - crab; has || Chấm phẩy cắt chủ ngữ khỏi động từ.
 - crab, and has || "and" khiến câu chính mất động từ đầu tiên của nó.
 E "The horseshoe crab, which is not a crab, has blood...".
 #BOU H
-P The first typewriters wrote only in capital ______ the writer's page was hidden inside the machine, so that a mistake was not discovered until four lines later.
+P The first typewriters wrote only in capital ______ the writer's page was hidden inside the machine, so that a mistake was not discovered until four lines later. Later machines let the writer see each word as it appeared, and that change did more than any other to make them popular in offices.
 + letters, and
 - letters, || Lỗi comma splice.
 - letters and, || Dấu phẩy phải đứng trước "and".
 - letters; and, || Dấu phẩy sau "and" sai chỗ.
 E Hai mệnh đề độc lập: phẩy + and.
 #FSS M
-P The taste of the sauces that my aunts used to make every August, when the whole yard was full of tomatoes, ______ harder to describe than the arguments that went with them.
+P The taste of the sauces that my aunts used to make every August, when the whole yard was full of tomatoes, ______ harder to describe than the arguments that went with them. We still make them, in a smaller kitchen, and we still do not agree about the salt.
 + is
 - are || Chủ ngữ là "The taste", số ít; "sauces", "aunts", "tomatoes" đều không phải chủ ngữ.
 - were || Số nhiều.
 - being || Không phải động từ chính.
 E "The taste... is harder to describe".
 #FSS H
-P By the time the rescue boat reached the island, the four sailors ______ on birds' eggs and rainwater for nineteen days, and one of them had begun to teach the others Portuguese.
+P By the time the rescue boat reached the island, the four sailors ______ on birds' eggs and rainwater for nineteen days, and one of them had begun to teach the others Portuguese. They had kept count of the days by cutting lines into an oar, which now hangs in a museum.
 + had been living
 - have been living || "By the time... reached" là mốc quá khứ, cần quá khứ hoàn thành.
 - are living || Hiện tại không hợp.

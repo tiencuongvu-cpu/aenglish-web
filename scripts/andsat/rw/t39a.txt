@@ -76,7 +76,7 @@ Q Based on the text, which statement about the cries of prairie dogs is most str
 - They help prairie dogs to recognize the members of their own group. || Không có chi tiết này.
 E Người nghe thấy "all sound alike", nhưng máy tính tìm ra tiếng kêu khác nhau cho từng kẻ thù, cả màu áo.
 #COT M
-P Newborn babies cry in different ways. Linguist Hanne Overgaard claims that babies begin to learn the melody of their parents' language before they are born, when they can hear voices from inside the womb.
+P Even the sound of a baby's cry may have something to tell us. Newborn babies cry in different ways. Linguist Hanne Overgaard claims that babies begin to learn the melody of their parents' language before they are born, when they can hear voices from inside the womb.
 Q Which finding, if true, would most directly support Overgaard's claim?
 + In their first days of life, babies of French-speaking parents cry with a rising melody like that of French, and babies of German-speaking parents cry with a falling one like that of German.
 - In their first days of life, babies of French-speaking parents and babies of German-speaking parents cry with the same melody, and differences appear after a year. || Ngược: như vậy trẻ học SAU khi sinh.
@@ -122,56 +122,56 @@ Q Which choice most logically completes the text?
 - it is thinner than the others. || Ngược: dây mảnh cho nốt cao.
 E Quấn đồng làm dây NẶNG hơn, nhờ thế dây ngắn vẫn cho nốt trầm.
 #BOU E
-P Chopin left Poland at the age of twenty and never went ______ carried with him, according to a well-known story, a silver cup filled with Polish soil.
+P Chopin left Poland at the age of twenty and never went ______ carried with him, according to a well-known story, a silver cup filled with Polish soil. He lived in Paris for the rest of his life, and he wrote dances that recalled the music of the villages he had known.
 + back. He
 - back, he || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - back he || Hai câu dính liền.
 - back, and, he || Dấu phẩy sau "and" đứng sai chỗ.
 E Hai câu độc lập: tách bằng dấu chấm.
 #BOU M
-P The astronomer's brother liked to describe the long nights that the two of them had spent, as children, on the roof of the family's ______ she looked through the telescope, he wrote down the time on a slate.
+P The astronomer's brother liked to describe the long nights that the two of them had spent, as children, on the roof of the family's ______ she looked through the telescope, he wrote down the time on a slate. Those pages are now in a museum.
 + house: while
 - house, while || Dấu phẩy không nối được hai câu độc lập.
 - house while || Hai câu dính liền, và "while" bị gắn nhầm vào câu trước.
 - house: while, || Dấu phẩy không được cắt "while" khỏi mệnh đề của nó.
 E Vế sau tả rõ những đêm ấy diễn ra thế nào: dấu hai chấm mở lời giải thích.
 #BOU M
-P The sedan chair, a small covered seat that two strong men carried on a pair of ______ was for many years the quickest way to cross a crowded city without getting one's shoes dirty.
+P The sedan chair, a small covered seat that two strong men carried on a pair of ______ was for many years the quickest way to cross a crowded city without getting one's shoes dirty. Walkers were expected to step aside when they heard it coming.
 + poles,
 - poles || Phần giải thích "a small covered seat that..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
 - poles; || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "was".
 - poles, it || "it" thành chủ ngữ thừa.
 E "The sedan chair, [a small covered seat that...], was...": đủ hai dấu phẩy.
 #BOU E
-P Visitors to the workshop may watch the glassblowers, ask them ______ buy the finished bowls at a small counter near the door, where each one is wrapped in newspaper.
+P Visitors to the workshop may watch the glassblowers, ask them ______ buy the finished bowls at a small counter near the door, where each one is wrapped in newspaper. The fires are never allowed to go out. On winter afternoons, people come in just to get warm, and no one minds.
 + questions, and
 - questions and, || Dấu phẩy phải đứng TRƯỚC "and" trong một danh sách.
 - questions; and || Các mục ngắn, không có dấu phẩy bên trong: dùng dấu phẩy.
 - questions. And || Dấu chấm cắt danh sách ba động từ làm đôi.
 E Ba việc: watch, ask, and buy → dấu phẩy trước "and".
 #FSS E
-P Hermit crabs do not grow shells of their own. Each of the crabs on this beach ______ in a shell that once belonged to a snail, and it must look for a bigger one whenever it grows.
+P Hermit crabs do not grow shells of their own. Each of the crabs on this beach ______ in a shell that once belonged to a snail, and it must look for a bigger one whenever it grows. Several crabs may line up by size and change homes one after another.
 + lives
 - live || Chủ ngữ là "Each" (số ít), không phải "crabs".
 - are living || "are" không đi với "Each".
 - have lived || "have" không đi với "Each".
 E Chủ ngữ "Each of the crabs" là số ít → "lives".
 #FSS M
-P The bridge was closed for most of last year. By the time it opened again in November, many of the shops on the far side of the river ______ business, and the street was silent.
+P The bridge was closed for most of last year. By the time it opened again in November, many of the shops on the far side of the river ______ business, and the street was silent. One bakery had moved across the water and did very well.
 + had gone out of
 - have gone out of || Việc xảy ra trước một mốc quá khứ: cần quá khứ hoàn thành.
 - will go out of || "opened" đã là quá khứ.
 - go out of || Thì hiện tại không hợp với "By the time it opened".
 E "By the time it opened" (quá khứ) → việc đã xong trước đó: "had gone out of".
 #FSS M
-P A tail that has been bitten off is not a disaster for every animal. Having lost its tail to a hungry bird, ______
+P A tail that has been bitten off is not a disaster for every animal. Having lost its tail to a hungry bird, ______ The new one is usually shorter and of a plainer color. Until it has grown, the animal runs less quickly and hides more often.
 + the lizard will grow a new one within a few months.
 - a new one will be grown by the lizard within a few months. || "a new one" không phải con vật bị mất đuôi.
 - the lizard's body will grow a new one within a few months. || Thứ bị mất đuôi là con thằn lằn, không phải "body" mất "its tail".
 - within a few months, a new one will be grown. || Câu thiếu hẳn con vật bị mất đuôi.
 E Cụm "Having lost its tail" phải bổ nghĩa cho chủ ngữ ngay sau: "the lizard".
 #TRA E
-P Sea horses are poor swimmers, and a strong wave can carry them far from home. ______ they spend most of their time holding on to a blade of sea grass with their tails.
+P Sea horses are poor swimmers, and a strong wave can carry them far from home. ______ they spend most of their time holding on to a blade of sea grass with their tails. Some of them hold on to each other instead.
 + For this reason,
 - In contrast, || Câu sau là hệ quả, không trái ngược.
 - For example, || Câu sau không phải ví dụ về việc bơi kém.

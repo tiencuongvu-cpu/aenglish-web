@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Arrieta's argument?
 - The village was surrounded by a wall that had been repaired several times in the years before it was abandoned. || Hợp với nỗi lo bị tấn công.
 E Lập luận có hai phần: lũ (bùn sông trên sàn) và kịp mang đồ quý đi (chỉ còn đá xay nặng). Chỉ một đáp án có cả hai.
 #COT M
-P "Sympathy" is an 1899 poem by Paul Laurence Dunbar. In the poem, the speaker explains that a caged bird's song is not an expression of happiness but an appeal for freedom.
+P "Sympathy" is an 1899 poem by Paul Laurence Dunbar. In the poem, the speaker explains that a caged bird's song is not an expression of happiness but an appeal for freedom. The speaker watches the bird in its cage, and says that he understands how it feels when spring comes.
 Q Which quotation from "Sympathy" most effectively illustrates the claim?
 + "It is not a carol of joy or glee, / But a prayer that he sends from his heart's deep core, / But a plea, that upward to Heaven he flings"
 - "I know what the caged bird feels, alas! / When the sun is bright on the upland slopes" || Nói người kể hiểu nỗi lòng con chim, chưa nói tới tiếng hót.

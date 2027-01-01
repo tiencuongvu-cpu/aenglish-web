@@ -93,7 +93,7 @@ Q Which finding, if true, would most effectively support Obi's claim over that o
 E Giữ nguyên tiếng ồn, chỉ thêm chỗ nói riêng, mà hồi phục nhanh bằng phòng riêng: việc KỂ BỆNH là nguyên nhân.
 K Hai nguyên nhân luôn đi cùng nhau trong phòng riêng. Cần tình huống TÁCH chúng: có cái này, không có cái kia.
 #COT X
-P "Renascence" is a 1912 poem by Edna St. Vincent Millay. A student claims that the speaker comes to believe that the size of the world depends on the person who perceives it.
+P "Renascence" is a 1912 poem by Edna St. Vincent Millay. A student claims that the speaker comes to believe that the size of the world depends on the person who perceives it. The speaker lies on a hill and looks at three mountains and a wood, and for a time she feels that the sky is pressing down on her.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "The world stands out on either side / No wider than the heart is wide; / Above the world is stretched the sky,— / No higher than the soul is high."
 - "All I could see from where I stood / Was three long mountains and a wood" || Tầm nhìn bị giới hạn bởi CHỖ ĐỨNG, không phải bởi tâm hồn người nhìn.
@@ -141,7 +141,7 @@ P The tornado that struck the town in 1953 crossed the river twice, which was th
 - piano; that was, || Dấu chấm phẩy tách mệnh đề quan hệ khỏi "piano"; câu đổi cấu trúc và lủng củng.
 E "that was, according to..., the only instrument": cụm chen nằm giữa cặp dấu phẩy.
 #BOU X
-P Historians who have studied the guild's accounts agree that it was rich; that it was feared, at least by its own ______ that it did nothing, in the last forty years of its existence, except elect a treasurer.
+P Historians who have studied the guild's accounts agree that it was rich; that it was feared, at least by its own ______ that it did nothing, in the last forty years of its existence, except elect a treasurer. He was paid in candles.
 + apprentices; and
 - apprentices, and || Các mục trong danh sách được ngăn bằng dấu chấm phẩy; dấu phẩy ở đây làm lệch bậc.
 - apprentices and, || Dấu phẩy sau "and" tách nó khỏi "that it did nothing".
@@ -149,7 +149,7 @@ P Historians who have studied the guild's accounts agree that it was rich; that 
 E Ba mục "that it was rich; that it was feared...; and that it did nothing": mục thứ hai có dấu phẩy bên trong nên danh sách dùng dấu chấm phẩy.
 K Nhìn dấu đã có sẵn sau "rich": dấu chấm phẩy. Các mục ngang hàng phải dùng cùng một dấu.
 #BOU X
-P Whoever wrote the anonymous ______ a good deal about the inside of a submarine and nothing whatever about the sea.
+P Whoever wrote the anonymous ______ a good deal about the inside of a submarine and nothing whatever about the sea. Sailors who read it laughed in the wrong places. The publisher received a polite letter from a retired engineer, and no one has asked him about it since.
 + novel knew
 - novel, knew || "Whoever wrote the anonymous novel" là CHỦ NGỮ; không đặt dấu phẩy giữa chủ ngữ và "knew".
 - novel; knew || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
@@ -164,14 +164,14 @@ P Shoelaces come undone in two stages, as a group of engineers showed with a slo
 - knot, || Chỉ dấu phẩy giữa hai mệnh đề độc lập.
 E Sau dấu hai chấm là hai câu đầy đủ: "the pounding... loosens the knot, and the swinging ends... do the rest".
 #FSS H
-P Neither the height of the falls nor the two small islands that divide the water at the top ______ shown on the map that the expedition had been given.
+P Neither the height of the falls nor the two small islands that divide the water at the top ______ shown on the map that the expedition had been given. The boats had gone past the first island before anyone heard the noise. They were pulled out with ropes.
 + were
 - was || Với "neither A nor B", động từ hợp với phần gần nhất: "the two small islands" (số nhiều).
 - is || Số ít, lại lệch thì.
 - being || Không làm động từ chính.
 E "nor the two small islands... were shown": theo chủ ngữ gần, số nhiều.
 #FSS X
-P Having outlived two husbands, a fire, and the newspaper that had twice announced her death, ______ when the mayor arrived with a cake for her hundredth birthday.
+P Having outlived two husbands, a fire, and the newspaper that had twice announced her death, ______ when the mayor arrived with a cake for her hundredth birthday. She asked him to put it on the table and to come back in ten years.
 + Mrs. Lindqvist was not easily impressed
 - it was hard to impress Mrs. Lindqvist || Chủ ngữ "it" không phải người đã sống lâu hơn hai đời chồng.
 - Mrs. Lindqvist's reaction was a mild one || "reaction" không sống lâu hơn ai cả; chủ ngữ phải là bà.
@@ -179,7 +179,7 @@ P Having outlived two husbands, a fire, and the newspaper that had twice announc
 E Người "Having outlived..." phải là chủ ngữ ngay sau dấu phẩy: "Mrs. Lindqvist".
 K Cẩn thận với sở hữu cách: "Mrs. Lindqvist's reaction" nghe như nói về bà nhưng chủ ngữ là "reaction".
 #FSS H
-P The board recommended that the older of the two tunnels, which had been leaking since the winter before, ______ until the cause could be found.
+P The board recommended that the older of the two tunnels, which had been leaking since the winter before, ______ until the cause could be found. Drivers were sent over the hill instead. Many of them found that they liked the view, and they did not go back.
 + be closed
 - is closed || Sau "recommended that" dùng dạng nguyên mẫu, không chia.
 - was closed || Thành lời kể sự việc đã xảy ra, không phải lời đề nghị.

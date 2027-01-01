@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Earthworms come to the surface after rain because water has filled the holes that they dug. || Đoạn không giải thích điều này.
 E "do not look important... But they are always at work" rồi các ích lợi cho đất.
 #COT M
-P Psychologist Ines Falk claims that people who walk through a doorway are more likely to forget what they were about to do, and that the walking itself is not the cause.
+P Almost everyone has walked into a room and then stood there wondering why. Psychologist Ines Falk claims that people who walk through a doorway are more likely to forget what they were about to do, and that the walking itself is not the cause.
 Q Which finding, if true, would most directly support Falk's claim?
 + People who walked ten meters through a doorway forgot more than people who walked ten meters across one room.
 - People who walked through a doorway forgot less when they had written down what they were about to do. || Ghi ra giấy giúp nhớ, không nói gì về vai trò của cửa.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Falk's claim?
 - People who walked twenty meters forgot more than people who walked ten meters through the same doorway. || Cho thấy đi xa hơn thì quên nhiều hơn, trái với vế hai của cô.
 E Cùng mười mét, chỉ khác có cửa hay không: quên nhiều hơn là do cửa, không do việc đi.
 #COT M
-P "The Owl and the Pussy-cat" is an 1871 poem by Edward Lear. A student claims that the poem shows the two animals celebrating together happily.
+P "The Owl and the Pussy-cat" is an 1871 poem by Edward Lear. A student claims that the poem shows the two animals celebrating together happily. The two of them have sailed away for a year and a day in a small green boat, and on an island they have been married.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "And hand in hand, on the edge of the sand, / They danced by the light of the moon"
 - "They sailed away, for a year and a day, / To the land where the Bong-Tree grows" || Đang đi biển, chưa phải ăn mừng.
@@ -96,7 +96,7 @@ R Kind of book|Printed|Audio
 R Stories|140|60
 R Science|45|15
 R History|20|35
-P A school librarian expected pupils to choose printed books more often than audiobooks, whatever the subject was. For two of the three kinds of book, she was right. History was the exception: ______
+P Many schools now lend recorded books as well as printed ones. A school librarian expected pupils to choose printed books more often than audiobooks, whatever the subject was. For two of the three kinds of book, she was right. History was the exception: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + pupils borrowed 35 audiobooks but only 20 printed books.
 - pupils borrowed 45 printed books but only 15 audiobooks. || Đó là sách khoa học.
@@ -120,35 +120,35 @@ Q Which choice most logically completes the text?
 - in the same year as the first. || Đồng hồ có từ 1874, tranh đầu là 1861.
 E Tranh có đồng hồ lắp năm 1874 thì phải vẽ từ 1874 trở đi, tức sau 1861.
 #BOU E
-P Starfish do not have ______ push seawater through hundreds of tiny tubes in their arms, and the water does the work that blood does in other animals.
+P Starfish do not have ______ push seawater through hundreds of tiny tubes in their arms, and the water does the work that blood does in other animals. The same tubes end in tiny feet, and the animal uses them to walk slowly along the bottom of the sea.
 + blood. They
 - blood, they || Lỗi comma splice.
 - blood they || Thiếu dấu giữa hai câu.
 - blood and, they || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: "Starfish do not have blood" và "They push seawater".
 #BOU E
-P The ukulele came from a small guitar that sailors from Portugal brought to Hawaii in ______ people there liked the way the players' fingers jumped on the strings, and the name is often said to mean "jumping flea."
+P The ukulele came from a small guitar that sailors from Portugal brought to Hawaii in ______ people there liked the way the players' fingers jumped on the strings, and the name is often said to mean "jumping flea." The king himself learned to play it, and soon it was heard all over the islands.
 + 1879; the
 - 1879, the || Lỗi comma splice.
 - 1879 the || Thiếu dấu giữa hai mệnh đề độc lập.
 - 1879; and, the || Dấu phẩy sau "and" sai chỗ.
 E Hai mệnh đề độc lập: chấm phẩy.
 #BOU M
-P The artist Isamu Noguchi designed gardens, stage sets, and playgrounds, but he is known to most people for a ______ of paper and bamboo that costs little and folds flat.
+P The artist Isamu Noguchi designed gardens, stage sets, and playgrounds, but he is known to most people for a ______ of paper and bamboo that costs little and folds flat. He called these lamps by a Japanese word that means "light," and he went on designing new ones for more than thirty years.
 + lamp
 - lamp, || "of paper and bamboo" là phần cần thiết tả chiếc đèn, không ngăn bằng phẩy.
 - lamp: || Hai chấm phải theo sau mệnh đề đầy đủ và giới thiệu cái gì; ở đây chỉ là cụm "of...".
 - lamp; || Sau chấm phẩy phải là mệnh đề độc lập.
 E "a lamp of paper and bamboo that costs little" là một cụm danh từ liền mạch: không dấu.
 #BOU M
-P If you hold a shell to your ear, you seem to hear the ______ what you really hear is the noise of the room, which the shell makes louder.
+P If you hold a shell to your ear, you seem to hear the ______ what you really hear is the noise of the room, which the shell makes louder. The sound changes when you walk outside or move the shell a little away from your ear, and a cup will make it too.
 + sea, but
 - sea but || Hai mệnh đề độc lập nối bằng "but" cần dấu phẩy.
 - sea, || Lỗi comma splice.
 - sea but, || Dấu phẩy phải đứng trước "but".
 E "you seem to hear the sea" và "what you really hear is...": phẩy + but.
 #FSS E
-P The keys of the old piano, which has stood in the hall of the school since 1911, ______ yellow now, but the sound is still good, and someone plays it almost every day.
+P The keys of the old piano, which has stood in the hall of the school since 1911, ______ yellow now, but the sound is still good, and someone plays it almost every day. The students who play it say that they would not exchange it for a new one.
 + are
 - is || Chủ ngữ là "The keys", số nhiều; "piano" chỉ đứng gần.
 - was || Số ít và quá khứ.
@@ -162,7 +162,7 @@ P Every night for a month, the astronomer pointed her telescope at the same part
 - to go || Phá song hành.
 E Ba động từ song song: "pointed..., wrote..., and went".
 #FSS M
-P Carved from a single tree by the grandfather of its present owner, ______ Tourists sometimes ask whether they may buy it. The owner always laughs and offers to take them fishing in it instead.
+P Carved from a single tree by the grandfather of its present owner, ______ Tourists sometimes ask whether they may buy it. The owner always laughs and offers to take them fishing in it instead. On a quiet morning you may see them both far out on the lake.
 + the canoe is still used every day.
 - the present owner still uses the canoe every day. || Người chủ không được đẽo từ thân cây.
 - its present owner's family still uses the canoe. || Gia đình không được đẽo từ thân cây.

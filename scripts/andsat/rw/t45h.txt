@@ -88,7 +88,7 @@ Q Which finding, if true, would most directly support Aasen's claim?
 E Máy TẮT (không phát hiện gì) mà họ vẫn tin → vẫn thú nhận: chính NIỀM TIN có tác dụng.
 K "belief, and not detection": cần tình huống còn niềm tin mà mất khả năng phát hiện.
 #COT H
-P "The Harlem Dancer" is a 1917 poem by Claude McKay about a woman who is performing before a crowd. A student claims that the speaker senses that the dancer's thoughts are far away from her performance.
+P "The Harlem Dancer" is a 1917 poem by Claude McKay about a woman who is performing before a crowd. A student claims that the speaker senses that the dancer's thoughts are far away from her performance. The dancer is young and graceful, and the people who are watching her laugh, clap, and throw coins.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "But looking at her falsely-smiling face, / I knew her self was not in that strange place."
 - "To me she seemed a proudly-swaying palm / Grown lovelier for passing through a storm." || Khen vẻ đẹp và sức chịu đựng, không nói tâm trí cô ở đâu.
@@ -134,7 +134,7 @@ P Everything in the fountain pen shop is arranged by the width of the line that 
 - corrected, because, || Không có dấu phẩy sau "because".
 E Hai câu độc lập: dấu chấm phẩy.
 #BOU X
-P The house had puzzled the village for a century. What the archaeologist had taken for a ______ out, when the sand was cleared, to be the space between two doorways that had been walled up.
+P The house had puzzled the village for a century. What the archaeologist had taken for a ______ out, when the sand was cleared, to be the space between two doorways that had been walled up. The family had simply had one room too many to heat.
 + doorway turned
 - doorway, turned || Dấu phẩy cắt chủ ngữ "What... doorway" khỏi động từ.
 - doorway; turned || Dấu chấm phẩy cũng cắt chủ ngữ khỏi động từ.
@@ -142,7 +142,7 @@ P The house had puzzled the village for a century. What the archaeologist had ta
 E Cả mệnh đề "What the archaeologist had taken for a doorway" là CHỦ NGỮ; "turned out" là động từ chính, không dấu ở giữa.
 K Thay cả mệnh đề "What..." bằng "It": "It turned out to be..." → thấy ngay không cần dấu phẩy.
 #BOU H
-P Three things are forbidden in the reading room: ______ which can spoil a page in a second; food, which takes a little longer; and conversation, which has never hurt a book but which the librarian cannot bear.
+P Three things are forbidden in the reading room: ______ which can spoil a page in a second; food, which takes a little longer; and conversation, which has never hurt a book but which the librarian cannot bear. It is said that she once sent out a professor for sighing.
 + ink,
 - ink; || Dấu chấm phẩy ngăn cách các mục; ở đây cần dấu phẩy trước mệnh đề "which" của mục đầu.
 - ink || Mệnh đề "which" bổ sung cần dấu phẩy phía trước.
@@ -156,7 +156,7 @@ P Leonard Bernstein was asked to conduct the orchestra at a few hours' notice wh
 - rehearsed, and, || Dấu phẩy thừa sau "and", và phá chuỗi "...; ...; and...".
 E Chuỗi ba mệnh đề độc lập ngăn bằng dấu chấm phẩy: "had not rehearsed; he had been...; and the concert...".
 #FSS X
-P The queue outside the bakery was so well behaved that a sociologist came to study it. Not only ______ nobody push, but anyone who left to buy a newspaper found the same place waiting on return.
+P The queue outside the bakery was so well behaved that a sociologist came to study it. Not only ______ nobody push, but anyone who left to buy a newspaper found the same place waiting on return. He published nothing about it, but he bought bread there until he retired.
 + did
 - had || "had" cần phân từ hai ("pushed"), không đi với "push".
 - was || "was" không đi với động từ nguyên mẫu "push".
@@ -164,7 +164,7 @@ P The queue outside the bakery was so well behaved that a sociologist came to st
 E "Not only" đứng đầu → đảo ngữ: trợ động từ "did" + chủ ngữ + "push".
 K Nhìn động từ sau chỗ trống: "push" nguyên mẫu → chỉ "do/does/did"; thì quá khứ → "did".
 #FSS H
-P The souvenirs on the top shelf have been there since the shop opened. The dust on the little bronze towers, like the prices that are written underneath them, ______ to another age.
+P The souvenirs on the top shelf have been there since the shop opened. The dust on the little bronze towers, like the prices that are written underneath them, ______ to another age. The owner dusts the postcards and leaves the rest alone.
 + belongs
 - belong || Chủ ngữ là "The dust", không phải "prices" hay "towers".
 - belonging || Không phải động từ chia thì.

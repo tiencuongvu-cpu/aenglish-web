@@ -13,14 +13,14 @@ P The two witnesses gave ______ accounts of the accident: one said the light was
 - humorous || Không liên quan.
 E Dấu hai chấm giải thích: một người nói đỏ, một người nói xanh, tức là mâu thuẫn.
 #WIC E
-P Volunteers ______ the old theater over two years, repairing its seats, repainting its walls, and rebuilding its stage. On opening night, people who had been there as children said that it looked just as they remembered it.
+P Volunteers ______ the old theater over two years, repairing its seats, repainting its walls, and rebuilding its stage. On opening night, people who had been there as children said that it looked just as they remembered it. A few of them even found the seats where their parents used to sit.
 + restored
 - abandoned || Trái nghĩa với việc sửa chữa.
 - imitated || Không có vật được bắt chước.
 - photographed || Các hành động liệt kê không phải chụp ảnh.
 E Repairing, repainting, rebuilding đều là phục hồi: restored.
 #WIC M
-P The scientist's explanation was unusually ______; even readers with no background in chemistry could follow each step. She used no formulas, compared the molecules to dancers changing partners, and explained each new term the first time that it appeared.
+P The scientist's explanation was unusually ______; even readers with no background in chemistry could follow each step. She used no formulas, compared the molecules to dancers changing partners, and explained each new term the first time that it appeared. Several teachers asked whether they could use it in their classes.
 + accessible
 - controversial || Không có tranh cãi nào được nhắc tới.
 - lengthy || Độ dài không giải thích vì sao ai cũng hiểu.
@@ -140,14 +140,14 @@ P The crossing took almost three hours, and a thick fog hid everything for most 
 - island. || Biến mệnh đề phụ thành câu cụt.
 E Mệnh đề phụ (When...) đứng trước, ngăn với mệnh đề chính bằng dấu phẩy.
 #BOU M
-P It had rained for nine days, and the lake behind the dam was higher than anyone could remember. The mayor called a meeting that evening. The engineer asked whether the dam could hold back another meter of ______
+P It had rained for nine days, and the lake behind the dam was higher than anyone could remember. The mayor called a meeting that evening. The engineer asked whether the dam could hold back another meter of ______ The engineer did not answer at once. She looked at her notes, and then she looked out at the rain.
 + water.
 - water? || Đây là câu hỏi gián tiếp, kết thúc bằng dấu chấm.
 - water, || Câu không thể kết thúc bằng dấu phẩy.
 - water; || Không có mệnh đề nào theo sau.
 E "Asked whether" mở đầu câu hỏi gián tiếp: cả câu là câu trần thuật.
 #FSS E
-P A new rule came into force at the school in September, after a small accident in the laboratory. It is printed in red beside the door. Every student in the two chemistry classes ______ required to wear safety glasses.
+P A new rule came into force at the school in September, after a small accident in the laboratory. It is printed in red beside the door. Every student in the two chemistry classes ______ required to wear safety glasses. Visitors have to wear them too, and a box of clean pairs is kept on a shelf inside.
 + is
 - are || Hòa hợp nhầm với classes.
 - were || Every student là số ít.
@@ -161,7 +161,7 @@ P The company delivers bread to more than two hundred shops every morning, and i
 - he || Không chỉ người.
 E Đại từ thay cho "old delivery trucks" (số nhiều): they.
 #FSS M
-P Two small brown birds live in the same woods and look almost alike. Listening to them is not much help. The two ______ calls are so similar that even experienced birdwatchers confuse them.
+P Two small brown birds live in the same woods and look almost alike. Listening to them is not much help. The two ______ calls are so similar that even experienced birdwatchers confuse them. Most of them wait until the bird turns around, because one of the two has a small white spot on its back.
 + species'
 - specie's || Species có dạng số ít và số nhiều giống nhau; "specie" là từ khác.
 - species || Thiếu dấu sở hữu.
@@ -193,6 +193,8 @@ N The Great Barrier Reef is located off the coast of Australia.
 N It is made up of nearly 3,000 individual reefs.
 N It stretches for more than 2,000 kilometers.
 N Warm water can cause corals to turn white, or bleach.
+N More than a thousand kinds of fish live among the corals.
+N Visitors often see it from boats with glass floors.
 Q The student wants to emphasize the size of the Great Barrier Reef. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The Great Barrier Reef, made up of nearly 3,000 individual reefs, stretches for more than 2,000 kilometers.
 - The Great Barrier Reef is located off the coast of Australia, where warm water can cause its corals to turn white. || Nêu vị trí, không nêu kích thước.

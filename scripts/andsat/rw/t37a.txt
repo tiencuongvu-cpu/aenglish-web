@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Bakker's claim?
 - Students who started an essay late said that they had known for weeks on which day it would have to be handed in. || Cho biết họ không quên, chưa cho biết lý do là cảm xúc.
 E Sửa cảm xúc thì bắt đầu sớm hơn; dạy lập kế hoạch thì không: đúng cả hai vế.
 #COT M
-P "To the Virgins, to Make Much of Time" is a 1648 poem by Robert Herrick. In the poem, the speaker urges young people to enjoy their youth because it will soon be over.
+P "To the Virgins, to Make Much of Time" is a 1648 poem by Robert Herrick. In the poem, the speaker urges young people to enjoy their youth because it will soon be over. The title is the longest part that many readers remember, and the first line, which tells them to gather roses, is the most famous.
 Q Which quotation from the poem most effectively illustrates the claim?
 + "Gather ye rose-buds while ye may, / Old Time is still a-flying"
 - "The glorious lamp of heaven, the sun, / The higher he's a-getting" || Chỉ tả mặt trời lên, chưa có lời thúc giục.
@@ -119,14 +119,14 @@ Q Which choice most logically completes the text?
 - their powerful wings. || "slow and easy to catch".
 E Kẻ ăn thịt no rồi mà ve vẫn còn đầy: an toàn nhờ SỐ LƯỢNG.
 #BOU E
-P The terracotta army was buried near the tomb of China's first emperor more than two thousand years ______ was found by accident in 1974, when farmers were digging a well.
+P The terracotta army was buried near the tomb of China's first emperor more than two thousand years ______ was found by accident in 1974, when farmers were digging a well. Each of the thousands of soldiers has a face of its own. They were once painted in bright colors that faded soon after they were dug up.
 + ago. It
 - ago, it || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - ago it || Hai câu dính liền.
 - ago and, it || Dấu phẩy đứng sai chỗ.
 E Hai câu độc lập: tách bằng dấu chấm.
 #BOU M
-P The oldest surviving copy of Beowulf, a poem about a hero who fights three ______ damaged by fire in 1731, and some of its letters have been crumbling away ever since.
+P The oldest surviving copy of Beowulf, a poem about a hero who fights three ______ damaged by fire in 1731, and some of its letters have been crumbling away ever since. Scholars who want to read the lost ones turn to two copies that were made by hand in the 1780s.
 + monsters, was
 - monsters was || Phần giải thích "a poem about..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
 - monsters; was || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "was".
@@ -140,28 +140,28 @@ P Cormorants are so good at catching fish that people in Japan have trained them
 - job: with, || Dấu phẩy ngay sau "with" cắt giới từ khỏi "a cord".
 E Vế sau nói rõ "an unusual job" là việc gì: dấu hai chấm.
 #BOU E
-P Did the writer Lewis Carroll also invent a machine that helped people to take notes in the ______ did, in 1891, because he hated to get out of a warm bed whenever he had an idea.
+P Did the writer Lewis Carroll also invent a machine that helped people to take notes in the ______ did, in 1891, because he hated to get out of a warm bed whenever he had an idea. It was a card with square holes in it that guided a pencil.
 + dark? He
 - dark. He || Câu đầu là câu hỏi trực tiếp ("Did the writer... invent"): cần dấu hỏi.
 - dark, he || Câu hỏi phải kết thúc bằng dấu hỏi, và hai câu không nối bằng dấu phẩy.
 - dark he || Thiếu dấu kết thúc câu hỏi.
 E "Did the writer... invent...?" là câu hỏi; câu sau là câu trả lời.
 #FSS E
-P Rhinos have poor eyesight, but the small birds that ride on their backs ______ them of danger by giving a loud cry. In Swahili, one of these birds is known as the rhino's guard.
+P Rhinos have poor eyesight, but the small birds that ride on their backs ______ them of danger by giving a loud cry. In Swahili, one of these birds is known as the rhino's guard. The birds also eat the insects that they find on the animal's skin.
 + warn
 - warns || Chủ ngữ là "birds" (số nhiều).
 - has warned || Số ít, sai với "birds".
 - warning || Không phải động từ chia thì; mệnh đề thiếu động từ chính.
 E Chủ ngữ "the small birds" là số nhiều → "warn".
 #FSS M
-P The museum has decided to lend its oldest clock to a school in the village where ______ made, so that children there can hear it strike for the first time in two centuries.
+P The museum has decided to lend its oldest clock to a school in the village where ______ made, so that children there can hear it strike for the first time in two centuries. The children have been promised that they may wind it themselves.
 + it was
 - they were || "its oldest clock" là số ít.
 - it were || "were" không đi với "it" khi nói về sự thật trong quá khứ.
 - they was || Sai cả đại từ lẫn sự hòa hợp.
 E Đại từ thay cho "its oldest clock" (số ít) → "it was".
 #FSS M
-P Every family of orcas has calls of its own. Hoping to learn whether orcas in different oceans speak in the same way, ______ and compared them, call by call, on a computer.
+P Every family of orcas has calls of its own. Hoping to learn whether orcas in different oceans speak in the same way, ______ and compared them, call by call, on a computer. No two lists were the same, though a few calls were close.
 + biologists recorded the sounds of several families
 - the sounds of several families were recorded by biologists || "the sounds" không phải kẻ "hoping".
 - several families of orcas had their sounds recorded || Đàn cá voi không "hy vọng tìm hiểu" điều đó.

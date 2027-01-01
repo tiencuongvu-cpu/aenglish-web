@@ -141,28 +141,28 @@ P Architect Francis ______ who grew up in Burkina Faso, designed his first schoo
 - Kéré: || Hai chấm không dùng để mở mệnh đề quan hệ chèn giữa câu.
 E Thông tin thêm chèn giữa câu cần hai dấu phẩy: một sau Kéré, một sau Faso.
 #BOU H
-P The lake's water level fell so low in 2022 that a village flooded decades earlier came back into ______ its streets, though coated in mud, could still be followed on foot.
+P The lake's water level fell so low in 2022 that a village flooded decades earlier came back into ______ its streets, though coated in mud, could still be followed on foot. Former residents came back with their grandchildren and showed them where the school and the bakery had once been.
 + view;
 - view, || Nối hai mệnh đề độc lập chỉ bằng phẩy: lỗi comma splice.
 - view || Hai câu dính liền: run-on.
 - view, though || Tạo hai chữ "though" và làm phần sau thiếu mệnh đề chính.
 E Hai vế đều là mệnh đề độc lập ("a level fell...", "its streets could be followed") nên cần chấm phẩy. Cụm "though coated in mud" chỉ là chèn.
 #FSS E
-P The museum owns violins, drums, and flutes from more than sixty countries, and until recently nobody had a complete list of them. Each of the instruments in the museum's collection ______ been photographed and described by a volunteer.
+P The museum owns violins, drums, and flutes from more than sixty countries, and until recently nobody had a complete list of them. Each of the instruments in the museum's collection ______ been photographed and described by a volunteer. The work took nine years, and the whole list can now be searched on the museum's website.
 + has
 - have || Chủ ngữ là Each (số ít), không phải instruments.
 - are || Sai số và sai dạng: "are been" không tồn tại.
 - having || Không phải động từ chia, câu thiếu vị ngữ.
 E Gạch bỏ "of the instruments in the museum's collection": Each ... has been.
 #FSS M
-P In 1928, the ornithologist noted that the island's parrots nested only in old trees. Later that year, she ______ a second visit and found nests in fence posts as well.
+P In 1928, the ornithologist noted that the island's parrots nested only in old trees. Later that year, she ______ a second visit and found nests in fence posts as well. She corrected her first report at once, and she asked other visitors to the island to write to her if they saw a nest in any other place.
 + made
 - makes || Chuỗi sự kiện năm 1928 dùng quá khứ, không đổi sang hiện tại.
 - has made || Hiện tại hoàn thành không đi với mốc "later that year" trong quá khứ.
 - will make || Tương lai trái với mốc 1928.
 E Các động từ xung quanh: noted, nested, found. Giữ quá khứ đơn: made.
 #FSS H
-P In the 1950s, one woman spent eleven years taking pictures of the same few streets near the harbor. Working mostly at night, when the streets were quiet enough for her long exposures, ______
+P In the 1950s, one woman spent eleven years taking pictures of the same few streets near the harbor. Working mostly at night, when the streets were quiet enough for her long exposures, ______ The pictures were kept in a shoebox until her death, and they now hang in the city museum.
 + the photographer recorded a city that few of its residents had ever seen.
 - a city that few of its residents had ever seen was recorded by the photographer. || Thành phố không "working at night".
 - the photographs showed a city that few of its residents had ever seen. || Bức ảnh không làm việc ban đêm.

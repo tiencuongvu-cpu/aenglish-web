@@ -88,7 +88,7 @@ Q Which finding, if true, would most directly support Nassar's claim?
 - Children whose parents talked with them a great deal had usually begun to speak at an earlier age. || Không có sách; và là tuổi biết nói, không phải từ mới nhờ đọc.
 E Ít chữ hơn (một quyển) mà có TRÒ CHUYỆN thì học nhiều hơn ba quyển đọc một mạch.
 #COT M
-P "Recessional" is an 1897 poem by Rudyard Kipling that was written for a celebration of the British Empire. A student claims that the poem warns that the power of the empire will pass away.
+P "Recessional" is an 1897 poem by Rudyard Kipling that was written for a celebration of the British Empire. A student claims that the poem warns that the power of the empire will pass away. Crowds had filled the streets of London that summer to see ships, soldiers, and princes from every part of it.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Far-called, our navies melt away; / On dune and headland sinks the fire: / Lo, all our pomp of yesterday / Is one with Nineveh and Tyre!"
 - "God of our fathers, known of old, / Lord of our far-flung battle-line" || Lời gọi Chúa và nhắc đạo quân trải rộng: nói về sức mạnh, không nói nó mất đi.
@@ -128,7 +128,7 @@ Q Which choice most logically completes the text?
 - how much they earned in the course of a month. || "largely the same people": thu nhập như nhau, đây là ý bị bác bỏ.
 E Ở ga chỉ có một quán; ngoài phố có năm quán khác: khác nhau ở chỗ DỄ ĐI NƠI KHÁC hay không.
 #BOU M
-P The bagpipe is usually thought of as a Scottish ______ it was played in the Middle East and across most of Europe long before it is known to have reached Scotland.
+P The bagpipe is usually thought of as a Scottish ______ it was played in the Middle East and across most of Europe long before it is known to have reached Scotland. Each region had its own kind, and some of them were played by shepherds to pass the time.
 + instrument, but
 - instrument, || Hai câu độc lập chỉ có dấu phẩy.
 - instrument but, || Dấu phẩy đặt sai chỗ: phải đứng trước "but".
@@ -142,35 +142,35 @@ P The sitar has as many as thirteen strings that the player hardly ever ______ v
 - touches; and they, || Dấu phẩy sau "they" cắt chủ ngữ khỏi "vibrate".
 E "strings that the player hardly ever touches" hết một câu; "they vibrate by themselves" là câu mới: dấu chấm phẩy.
 #BOU M
-P Nobody at the auction knew who the small woman in the third row ______ had bought the whole collection by noon, and when she gave her name to the clerk, he asked her to spell it.
+P Nobody at the auction knew who the small woman in the third row ______ had bought the whole collection by noon, and when she gave her name to the clerk, he asked her to spell it. It was the name of the street in which they were standing.
 + was. She
 - was, she || Hai câu độc lập chỉ có dấu phẩy.
 - was she || Hai câu dính liền, và dễ đọc nhầm thành câu hỏi.
 - was? She || "Nobody... knew who the woman was" là câu kể, không phải câu hỏi.
 E Câu đầu là câu trần thuật có câu hỏi gián tiếp bên trong: kết thúc bằng dấu chấm.
 #BOU M
-P Ogham, the earliest writing that is known in Ireland, was cut along the edges of standing ______ most of the inscriptions are names, and most of them are read from the bottom up.
+P Ogham, the earliest writing that is known in Ireland, was cut along the edges of standing ______ most of the inscriptions are names, and most of them are read from the bottom up. Each letter is made of one to five short lines, so a cutter needed only a knife or a chisel.
 + stones;
 - stones, || Chỉ dấu phẩy giữa hai câu độc lập.
 - stones || Hai câu dính liền.
 - stones, which || "which most of the inscriptions are names" sai cấu trúc.
 E Hai câu độc lập liên quan nhau, không có từ nối: dấu chấm phẩy.
 #FSS M
-P The smell of the chestnuts that the old man sells outside the two theaters ______ people into buying them before they have had time to look at the price.
+P The smell of the chestnuts that the old man sells outside the two theaters ______ people into buying them before they have had time to look at the price. He has stood in the same place every winter since he was a boy, and he knows most of them by name.
 + tempts
 - tempt || Chủ ngữ là "The smell" (số ít), không phải "chestnuts" hay "theaters".
 - have tempted || Số nhiều, không hợp "The smell".
 - tempting || Không phải động từ chính.
 E Bỏ "of the chestnuts that... theaters": "The smell tempts people".
 #FSS H
-P Built to last for five years and still in use after sixty, ______ has been painted so many times that its doors no longer close.
+P Built to last for five years and still in use after sixty, ______ has been painted so many times that its doors no longer close. Three generations have now learned to read in it. Whenever somebody says that it ought to be replaced, the whole town comes to the meeting.
 + the temporary school
 - students at the temporary school say that it || Học sinh không được "built to last".
 - the town's affection for the temporary school || "affection" không được xây.
 - there is a temporary school that || "there" không phải vật được xây.
 E Vật "Built to last for five years" phải đứng ngay sau dấu phẩy: "the temporary school".
 #FSS H
-P By 1900, the town ______ three new bridges, and it was preparing to build a fourth when somebody asked where the road on the other side was supposed to go.
+P By 1900, the town ______ three new bridges, and it was preparing to build a fourth when somebody asked where the road on the other side was supposed to go. It led, as it turned out, to a field of cabbages. The fourth one was never begun.
 + had built
 - has built || Mốc "By 1900" ở quá khứ, không dùng hiện tại hoàn thành.
 - builds || Hiện tại đơn lệch thì.

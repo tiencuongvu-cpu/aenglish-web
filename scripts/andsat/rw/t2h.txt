@@ -153,7 +153,7 @@ P The film was praised at two festivals for its strange, dreamlike ending, in wh
 - has been || Sai số.
 E Neither A nor B: hòa hợp với B. B là "the actors", số nhiều.
 #FSS H
-P Over the years, the newspaper's pictures had been piled in boxes, and many of them had begun to stick together in the damp. The archivist recommended that each photograph ______ in a separate sleeve before the collection was moved.
+P Over the years, the newspaper's pictures had been piled in boxes, and many of them had begun to stick together in the damp. The archivist recommended that each photograph ______ in a separate sleeve before the collection was moved. The work took three people most of a year, and nothing was lost.
 + be stored
 - is stored || Sau recommend that dùng động từ nguyên thể (subjunctive).
 - was stored || Quá khứ đơn sai cấu trúc.

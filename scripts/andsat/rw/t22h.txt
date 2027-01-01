@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Bankole's claim?
 - When people took the test twice, the skilled had higher scores than the unskilled on both occasions, and the pattern of judgments was the same each time. || Mẫu hình lặp lại nhưng không tách may rủi khỏi năng lực.
 E Dùng bài thi thứ hai để so thì vận rủi của bài thứ nhất không còn: nếu mẫu hình gần như biến mất thì nó do may rủi.
 #COT X
-P "She Walks in Beauty" is an 1814 poem by Lord Byron. A student claims that the speaker locates the woman's beauty in a joining of opposites.
+P "She Walks in Beauty" is an 1814 poem by Lord Byron. A student claims that the speaker locates the woman's beauty in a joining of opposites. Byron is said to have written it after he met a cousin by marriage who was wearing a black dress covered with bright ornaments.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "And all that's best of dark and bright / Meet in her aspect and her eyes"
 - "She walks in beauty, like the night / Of cloudless climes and starry skies" || So nàng với đêm; chưa nói hai thứ đối nghịch gặp nhau.
@@ -121,49 +121,49 @@ Q Which choice most logically completes the text?
 - known that the ship had been built to carry fewer people than it did. || Đoạn không nói tàu chở quá số người.
 E Thêm xuồng lên boong trên làm tàu vốn hay nghiêng càng nặng phía trên và lật: biện pháp cứu nạn lại gây nạn.
 #BOU X
-P The harbormaster, asked whether the old crane could lift the ______ replied that it could, that it had, and that he would not be standing under it when it did so again.
+P The harbormaster, asked whether the old crane could lift the ______ replied that it could, that it had, and that he would not be standing under it when it did so again. The bell was lifted that afternoon while he watched from the far end of the dock with his hat in his hand.
 + bell,
 - bell || Phần chèn "asked whether..." mở bằng phẩy thì phải đóng bằng phẩy.
 - bell? || Đây là câu hỏi gián tiếp nằm giữa câu: không dùng dấu hỏi.
 - bell; || Chấm phẩy cắt chủ ngữ khỏi "replied".
 E "The harbormaster, asked whether..., replied": cặp dấu phẩy, câu hỏi gián tiếp không có dấu hỏi.
 #BOU X
-P It was not the cost of the tunnel that troubled the council, nor even the ______ was the discovery that no one could say, after forty years of planning, where the tunnel was meant to go.
+P It was not the cost of the tunnel that troubled the council, nor even the ______ was the discovery that no one could say, after forty years of planning, where the tunnel was meant to go. The members voted to put the question off until spring.
 + delay; it
 - delay, it || Lỗi comma splice.
 - delay it || Thiếu dấu giữa hai mệnh đề độc lập.
 - delay, which || "which was the discovery" bổ nghĩa cho "delay" và làm sai nghĩa: sự chậm trễ không phải là phát hiện ấy.
 E "It was not A..., nor even B; it was C": hai mệnh đề độc lập.
 #BOU X
-P Whether the letter was written by the general, by his secretary, who could copy his hand, or by his ______ is a question that the ink cannot answer.
+P Whether the letter was written by the general, by his secretary, who could copy his hand, or by his ______ is a question that the ink cannot answer. Handwriting experts have given three different answers, and each of them has been quite sure. The general's family prefers not to be asked.
 + wife, who had taught him to write,
 - wife, who had taught him to write || Mệnh đề "who had taught him to write" phải đóng bằng phẩy trước động từ "is".
 - wife who had taught him to write, || Mở mệnh đề thêm thông tin mà thiếu dấu phẩy sau "wife"; dấu phẩy cuối thành ra cắt chủ ngữ khỏi "is".
 - wife; who had taught him to write; || Chấm phẩy không dùng để bao mệnh đề quan hệ.
 E Chủ ngữ là cả mệnh đề "Whether..."; phần thêm về người vợ cần hai dấu phẩy.
 #BOU X
-P The second edition corrects the errors of the ______ adds, in a spirit of generosity, several of its own.
+P The second edition corrects the errors of the ______ adds, in a spirit of generosity, several of its own. The author thanks the readers who wrote to him about the former, and he invites them, with what seems to be real curiosity, to go looking for the latter.
 + first and
 - first, and || Hai động từ "corrects" và "adds" cùng một chủ ngữ: không đặt phẩy trước "and".
 - first; and || Sau chấm phẩy phải là mệnh đề độc lập; "adds..." thiếu chủ ngữ.
 - first and, || Dấu phẩy sau "and" cắt "and" khỏi động từ mà nó nối.
 E "The second edition corrects... and adds...": một chủ ngữ, hai động từ, không dấu.
 #FSS X
-P Not one of the instruments that were sent to the two poles that winter, nor any of those that were kept at home for comparison, ______ found to agree with the others by the end of the year.
+P Not one of the instruments that were sent to the two poles that winter, nor any of those that were kept at home for comparison, ______ found to agree with the others by the end of the year. The makers blamed the cold, and the scientists blamed the makers.
 + was
 - were || Chủ ngữ là "Not one", số ít; phần "nor any of those..." nằm giữa hai dấu phẩy.
 - have been || Số nhiều.
 - being || Không phải động từ chính.
 E "Not one of the instruments... was found to agree".
 #FSS X
-P Only when the last of the witnesses had left the room ______ that the clock on the wall, by which all of them had fixed the hour of the crime, had stopped the week before.
+P Only when the last of the witnesses had left the room ______ that the clock on the wall, by which all of them had fixed the hour of the crime, had stopped the week before. He sent for them all again, and he asked each one a different question.
 + did the judge notice
 - the judge noticed || "Only when..." đứng đầu câu thì mệnh đề chính phải đảo ngữ.
 - the judge did notice || Có trợ động từ nhưng chưa đảo lên trước chủ ngữ.
 - noticed the judge || Động từ thường không đảo trực tiếp; cần "did... notice".
 E "Only when + mệnh đề" đứng đầu: trợ động từ + chủ ngữ + động từ: did the judge notice.
 #FSS X
-P Admired in its own day for its realism and in ours for its strangeness, ______ Neither set of admirers is likely to be wrong. The painter's neighbors knew what a peasant's kitchen looked like, and we no longer do.
+P Admired in its own day for its realism and in ours for its strangeness, ______ Neither set of admirers is likely to be wrong. The painter's neighbors knew what a peasant's kitchen looked like, and we no longer do. Each group has loved what the other could not see.
 + the canvas has never lacked admirers.
 - critics have never stopped praising the canvas. || Thứ được khen là bức tranh, không phải nhà phê bình.
 - the painter's canvas's admirers have never been few. || Chủ ngữ là "admirers", không phải bức tranh.

@@ -140,7 +140,7 @@ P For thirty years, students learned that the continents had once been joined by
 - wrong, and, || Dấu phẩy thừa sau and.
 E Trước: "The theory was... wrong" (độc lập). Sau: "by the time..., three separate experiments had contradicted it" (độc lập). Nối bằng chấm phẩy.
 #BOU H
-P In the 1950s, physicists took it for granted that nature does not distinguish between left and right. Physicist Chien-Shiung ______ experiment on cobalt-60 overturned a principle that most of her colleagues had assumed was beyond question.
+P In the 1950s, physicists took it for granted that nature does not distinguish between left and right. Physicist Chien-Shiung ______ experiment on cobalt-60 overturned a principle that most of her colleagues had assumed was beyond question. Two of those colleagues received the Nobel Prize in the following year for the idea that she had tested, and she did not.
 + Wu's 1956
 - Wu's, 1956 || Phẩy cắt sở hữu cách khỏi danh từ.
 - Wu's 1956, || Phẩy cắt tính từ khỏi danh từ experiment.

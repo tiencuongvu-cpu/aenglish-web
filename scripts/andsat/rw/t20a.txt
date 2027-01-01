@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Quiroz's claim?
 - In forests where black vultures were kept away, turkey vultures found as many carcasses as they did in similar forests where black vultures were present. || Cho thấy kền kền gà tây không cần kền kền đen, chứ không phải chiều ngược lại.
 E Bỏ kền kền gà tây đi mà kền kền đen không còn tìm được xác: chúng dựa vào loài kia.
 #COT H
-P "Richard Cory" is an 1897 poem by Edwin Arlington Robinson about a wealthy man and the townspeople who watch him. A student claims that the poem shows the townspeople's admiration for Cory making them discontented with their own lives.
+P "Richard Cory" is an 1897 poem by Edwin Arlington Robinson about a wealthy man and the townspeople who watch him. A student claims that the poem shows the townspeople's admiration for Cory making them discontented with their own lives. The speaker of the poem is one of the townspeople, and he says "we" and never "I."
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "In fine, we thought that he was everything / To make us wish that we were in his place."
 - "Whenever Richard Cory went down town, / We people on the pavement looked at him" || Họ nhìn ông, nhưng chưa thấy bất mãn với đời mình.
@@ -142,14 +142,14 @@ P The blue of denim comes from indigo, a dye that does not soak into cotton but 
 - it; that is why, || Dấu phẩy sau "why" cắt đôi mệnh đề "why jeans grow pale".
 E "that is why jeans grow pale..." là mệnh đề độc lập: chấm phẩy, không có phẩy sau "why".
 #BOU X
-P Whoever wrote in the margins of the old cookbook that the soup was "fit for enemies" and the cake "a triumph, if ______ to have cooked every dish in it at least twice.
+P Whoever wrote in the margins of the old cookbook that the soup was "fit for enemies" and the cake "a triumph, if ______ to have cooked every dish in it at least twice. The family has never agreed about whose handwriting it is, though everyone has a suspect.
 + hidden" seems
 - hidden," seems || Mệnh đề "Whoever wrote..." là chủ ngữ của "seems"; không đặt phẩy trước động từ.
 - hidden"; seems || Chấm phẩy cắt chủ ngữ khỏi động từ.
 - hidden"—seems || Gạch ngang đơn cắt chủ ngữ khỏi động từ.
 E Chủ ngữ là cả mệnh đề dài "Whoever wrote... 'a triumph, if hidden'", động từ là "seems": không có dấu nào ở giữa.
 #FSS H
-P The number of people who can still read the shorthand in which the diaries were written, never large even among the clerks who were trained in it, ______ to fewer than a dozen, all of them over eighty.
+P The number of people who can still read the shorthand in which the diaries were written, never large even among the clerks who were trained in it, ______ to fewer than a dozen, all of them over eighty. A university has begun to record what they know while there is still time.
 + has fallen
 - have fallen || Chủ ngữ là "The number", số ít; "people" và "diaries" nằm trong phần bổ nghĩa.
 - are falling || Số nhiều.

@@ -83,7 +83,7 @@ Q Which finding, if true, would most strongly support Zielonka's argument?
 - A language that lost its endings over several centuries gained speakers during the same period, both by conquest and by the growth of its population. || Quy mô và người học trưởng thành cùng tăng, nên không tách được hai nguyên nhân.
 E Cần tách hai yếu tố: ngôn ngữ lớn mà KHÔNG có người lớn học thêm. Nó vẫn phức tạp thì quy mô không phải nguyên nhân.
 #COT X
-P "Sonnet 116" is a poem by William Shakespeare that was published in 1609. A student claims that the speaker acknowledges that time destroys physical beauty but denies that it has power over love.
+P "Sonnet 116" is a poem by William Shakespeare that was published in 1609. A student claims that the speaker acknowledges that time destroys physical beauty but denies that it has power over love. The poem describes what true love is by saying what it is not, and it compares love to a star that guides ships.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Love's not Time's fool, though rosy lips and cheeks / Within his bending sickle's compass come"
 - "Love alters not with his brief hours and weeks, / But bears it out even to the edge of doom" || Có vế phủ nhận quyền của thời gian đối với tình yêu, nhưng không nhắc tới sắc đẹp bị tàn phá.
@@ -140,7 +140,7 @@ P The building had been designed to last forever, which is to say that no one ha
 - down, that || "that" không có gì để nối vào.
 E "The building had been designed..." và "when the time came, the engineers found..." là hai mệnh đề độc lập: chấm phẩy.
 #BOU X
-P The perfume is said to have contained eighty ingredients. The recipe, which the family kept in a bank, lists ______ the eightieth, according to the granddaughter who finally sold the business, was the story that there were eighty.
+P The perfume is said to have contained eighty ingredients. The recipe, which the family kept in a bank, lists ______ the eightieth, according to the granddaughter who finally sold the business, was the story that there were eighty. She is said to have asked a higher price for that one.
 + seventy-nine;
 - seventy-nine, || Lỗi comma splice: hai mệnh đề độc lập.
 - seventy-nine || Thiếu dấu giữa hai mệnh đề độc lập.

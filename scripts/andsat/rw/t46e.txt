@@ -129,7 +129,7 @@ P Lollipops are sold at the bank, and nobody can say why. They stand in a glass 
 - nineteen, she says || Thừa chủ ngữ "she".
 E "who has worked there since she was nineteen" nằm giữa hai dấu phẩy; "The manager... says".
 #BOU M
-P The artist who paints hands with henna before a wedding works without a pencil and without a plan. She asks the bride one ______ what did your grandmother's hands look like?
+P The artist who paints hands with henna before a wedding works without a pencil and without a plan. She asks the bride one ______ what did your grandmother's hands look like? The answer is usually a story, and she works while she listens to it.
 + question:
 - question || Cần dấu giới thiệu câu hỏi phía sau.
 - question; || Dấu chấm phẩy không dùng để giới thiệu điều vừa báo trước.
@@ -143,21 +143,21 @@ P George Gershwin wrote most of "Rhapsody in Blue" in a few weeks. He had forgot
 - finished, while, || Dấu phẩy thừa sau "while".
 E Hai câu độc lập; câu sau là lời bình → dấu chấm phẩy.
 #BOU H
-P A blimp has no skeleton. It keeps its shape as a balloon does, by the pressure of the gas ______ for this reason it can be folded up and stored in a truck when the season is over.
+P A blimp has no skeleton. It keeps its shape as a balloon does, by the pressure of the gas ______ for this reason it can be folded up and stored in a truck when the season is over. A few companies still fly them above sports games.
 + inside it, and
 - inside it and, || Dấu phẩy phải đứng TRƯỚC "and".
 - inside it, || Dấu phẩy một mình không nối được hai câu.
 - inside it || Hai câu dính liền.
 E Hai mệnh đề độc lập nối bằng dấu phẩy + "and".
 #FSS M
-P Fred Astaire practiced a dance until he no longer had to think about it. Each of his partners, whether she had danced for years or had just begun, ______ expected to do the same.
+P Fred Astaire practiced a dance until he no longer had to think about it. Each of his partners, whether she had danced for years or had just begun, ______ expected to do the same. One of them said that she had danced until her shoes were full of blood.
 + was
 - were || Chủ ngữ "Each" số ít.
 - being || Không phải động từ chia thì.
 - are || Chủ ngữ số ít; và đoạn ở quá khứ.
 E Chủ ngữ "Each of his partners" → số ít, quá khứ: "was expected".
 #FSS H
-P The first top hats were made of beaver fur, and for a hundred years the animal paid for the fashion. By the time silk took the place of fur in the 1840s, beavers ______ from much of Europe.
+P The first top hats were made of beaver fur, and for a hundred years the animal paid for the fashion. By the time silk took the place of fur in the 1840s, beavers ______ from much of Europe. They have since been brought back to many rivers.
 + had vanished
 - have vanished || Mốc "By the time silk took" ở quá khứ: không dùng hiện tại hoàn thành.
 - vanish || Cần việc xảy ra trước một mốc quá khứ.

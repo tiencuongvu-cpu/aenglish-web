@@ -120,7 +120,7 @@ P Critics have noted that the composer's published scores contain almost no inst
 - he changed his mind about the proper tempo each time he conducted a work. || Trái với "exactly how each piece should go".
 E Người trong dàn nhạc đã biết tempo nên không cần ghi. Vậy thiếu ghi chú chỉ cho thấy ông viết cho người đã biết, không phải thả tự do.
 #BOU M
-P The physicist's notebooks reveal a pattern: she would state a problem in one line, leave the rest of the page ______ and return to it, sometimes years later, in a different color of ink.
+P The physicist's notebooks reveal a pattern: she would state a problem in one line, leave the rest of the page ______ and return to it, sometimes years later, in a different color of ink. Some of the blank spaces were never filled, and historians have since tried to guess what she had hoped to write in them.
 + blank,
 - blank; || Danh sách ba động từ đơn giản dùng phẩy.
 - blank: || Hai chấm cắt đôi danh sách hành động.

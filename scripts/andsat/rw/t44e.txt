@@ -75,7 +75,7 @@ Q Based on the text, why did showing prices bring new customers into the shops?
 - It showed people that the shops were meant for those who were rich and well dressed. || Ngược: mở cửa cho mọi người.
 E "everybody who had been afraid to ask": được xem mà KHÔNG PHẢI HỎI.
 #COT M
-P Some plants close their flowers at night. Botanist Yusuf Demir claims that crocuses do this in order to keep their pollen dry, since dew falls heavily in the fields where they grow.
+P A wet flower is seldom visited by bees. Some plants close their flowers at night. Botanist Yusuf Demir claims that crocuses do this in order to keep their pollen dry, since dew falls heavily in the fields where they grow.
 Q Which finding, if true, would most directly support Demir's claim?
 + Crocuses that were kept under a roof, where no dew fell, stopped closing their flowers at night, while those outside went on.
 - Crocuses that were kept under a roof, where no dew fell, went on closing their flowers at night, just like those outside. || Không có sương mà vẫn khép: lý do không phải là sương.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Demir's claim?
 - Crocuses that grew in fields with heavy dew were the same color as those that grew in fields with little. || Nói về màu hoa.
 E Bỏ sương đi thì hoa THÔI khép → việc khép là để tránh sương.
 #COT M
-P "Prospice" is an 1864 poem by Robert Browning in which the speaker thinks about his own death. A student claims that the speaker wants to meet death boldly, as a fighter meets an enemy.
+P "Prospice" is an 1864 poem by Robert Browning in which the speaker thinks about his own death. A student claims that the speaker wants to meet death boldly, as a fighter meets an enemy. Browning wrote the poem soon after he had lost his wife, Elizabeth, and its title means "look forward."
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "I was ever a fighter, so—one fight more, / The best and the last!"
 - "Fear death?—to feel the fog in my throat, / The mist in my face" || Tả cảm giác khi cái chết đến gần, chưa nói ý muốn chiến đấu.
@@ -122,49 +122,49 @@ Q Which choice most logically completes the text?
 - a later bus so much as an earlier one. || Họ không đòi chuyến sớm hơn; họ sợ chuyến sau không tới.
 E Chịu đứng chật còn hơn bị bỏ lại: điều họ cần là sự CHẮC CHẮN.
 #BOU M
-P The funny thing about the town's two hot dog stands is that they belong to the same ______ the brothers who run them, however, have not spoken to each other since 1998.
+P The funny thing about the town's two hot dog stands is that they belong to the same ______ the brothers who run them, however, have not spoken to each other since 1998. Their mother eats at one on Mondays and at the other on Tuesdays, and she says that both are too salty.
 + family;
 - family, || Dấu phẩy không nối được hai câu độc lập; "however" ở giữa câu sau không phải liên từ.
 - family || Hai câu dính liền.
 - family, and, || Dấu phẩy sau "and" cắt liên từ khỏi chủ ngữ "the brothers".
 E Hai câu độc lập → dấu chấm phẩy. "however" chen giữa câu thứ hai.
 #BOU H
-P At the hearing, three people said that they had seen the light: a baker, who was on his way to ______ a nurse, who was on her way home; and a boy, who should have been in bed.
+P At the hearing, three people said that they had seen the light: a baker, who was on his way to ______ a nurse, who was on her way home; and a boy, who should have been in bed. Only the last of them had thought to write down the time.
 + work;
 - work, || Các mục đã có dấu phẩy bên trong nên phải ngăn bằng dấu chấm phẩy như mục sau.
 - work || Thiếu dấu ngăn giữa hai mục.
 - work: || Dấu hai chấm đã mở danh sách; không ngăn các mục.
 E "a baker, who...; a nurse, who...; and a boy, who...": dấu chấm phẩy thống nhất.
 #BOU M
-P Before matches were common, a household that had let its fire go ______ send a child to a neighbor's house with a pan to borrow some hot coals.
+P Before matches were common, a household that had let its fire go ______ send a child to a neighbor's house with a pan to borrow some hot coals. Winter mornings were the hardest. In some villages one fire was kept burning all year so that nobody would be left in the cold.
 + out would
 - out, would || Dấu phẩy cắt chủ ngữ "a household that had let its fire go out" khỏi động từ.
 - out; would || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
 - out, it would || "it" là chủ ngữ thừa.
 E "a household that had let its fire go out" là chủ ngữ liền mạch → không dấu nào trước "would send".
 #BOU H
-P The licorice that is sold in Finland is so salty that visitors often spit it ______ children there, who are given it from the age of two, cannot imagine why.
+P The licorice that is sold in Finland is so salty that visitors often spit it ______ children there, who are given it from the age of two, cannot imagine why. Their grandparents carry it in their pockets. Shops even sell ice cream with the same taste, and it is as black as a shoe.
 + out;
 - out, || Dấu phẩy không nối được hai câu độc lập.
 - out || Hai câu dính liền.
 - out, while, || Dấu phẩy sau "while" cắt liên từ khỏi chủ ngữ "children".
 E Hai câu độc lập: "visitors often spit it out"; "children there... cannot imagine why".
 #FSS M
-P The ceremony is older than anyone can remember. Each year, the villagers elect a new mayor, and each year the old one hands over a key that no longer ______ any door in the town.
+P The ceremony is older than anyone can remember. Each year, the villagers elect a new mayor, and each year the old one hands over a key that no longer ______ any door in the town. It is made of iron and is as long as an arm.
 + opens
 - open || Chủ ngữ của mệnh đề là "that" = "a key" (số ít).
 - have opened || Số nhiều, sai với "a key".
 - opening || Không phải động từ chia thì.
 E "a key that no longer opens": số ít, hiện tại.
 #FSS H
-P The island's only doctor is ninety-one and has tried to retire four times. If a younger doctor were willing to live there, he says, he ______ tomorrow and spend the rest of his life fishing.
+P The island's only doctor is ninety-one and has tried to retire four times. If a younger doctor were willing to live there, he says, he ______ tomorrow and spend the rest of his life fishing. His patients bake him a cake each time he says so.
 + would stop
 - will stop || Điều kiện không có thật ("If... were") đi với "would".
 - stops || Hiện tại đơn không hợp với "were".
 - stopped || Mệnh đề chính của câu điều kiện cần "would".
 E "If... were willing" (giả định) → "would stop (and spend)".
 #FSS M
-P Nobody in our family plays any instrument. My sister and ______ inherited the piano from an aunt who had never learned to play it but who had dusted it every day.
+P Nobody in our family plays any instrument. My sister and ______ inherited the piano from an aunt who had never learned to play it but who had dusted it every day. We have promised each other that one of us will learn. So far we have only argued about which one it should be.
 + I
 - me || Đại từ làm chủ ngữ của "inherited": dùng "I".
 - myself || "myself" không làm chủ ngữ khi chưa có "I".

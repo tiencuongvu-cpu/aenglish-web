@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Lund's claim?
 - Ants attacked members of other nests more often in summer, when food was scarce, than they did in spring. || Cho biết khi nào chúng đánh nhau, không cho biết chúng nhận ra nhau bằng gì.
 E Đổi MÙI của một con cùng tổ thì cả tổ coi nó là kẻ lạ: chúng nhận nhau bằng mùi.
 #COT M
-P "The Road Not Taken" is a 1915 poem by Robert Frost. A student claims that the speaker regrets being unable to try both of the paths before him.
+P "The Road Not Taken" is a 1915 poem by Robert Frost. A student claims that the speaker regrets being unable to try both of the paths before him. The poem is spoken by a traveler who is walking in a wood in autumn and who comes to a place where the road divides.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "And sorry I could not travel both / And be one traveler"
 - "And both that morning equally lay / In leaves no step had trodden black" || Tả hai con đường giống nhau.
@@ -127,28 +127,28 @@ P Tea bags were invented by accident. In about 1908, a New York merchant sent sa
 - bags: and || Không đặt hai chấm trước "and".
 E "A merchant sent samples..." và "some customers dropped them..." đều là câu đủ: chấm phẩy.
 #BOU E
-P The violin maker Antonio Stradivari made more than a thousand instruments during his long ______ about six hundred of his violins, violas, and cellos survive, and many of them are still played in concerts.
+P The violin maker Antonio Stradivari made more than a thousand instruments during his long ______ about six hundred of his violins, violas, and cellos survive, and many of them are still played in concerts. A few of them have been sold for more than ten million dollars.
 + career. Today,
 - career, today, || Comma splice: hai câu đủ nối bằng phẩy.
 - career today || Hai câu dính liền.
 - career, today || Vẫn là hai câu đủ nối chỉ bằng phẩy.
 E Hai câu đủ, thời gian khác nhau (lúc sống, ngày nay): tách bằng dấu chấm.
 #BOU M
-P A good compost heap needs three ______ dead leaves, which supply carbon; kitchen scraps, which supply nitrogen; and air, which keeps the heap from smelling. Gardeners turn the heap every few weeks to let the air in.
+P A good compost heap needs three ______ dead leaves, which supply carbon; kitchen scraps, which supply nitrogen; and air, which keeps the heap from smelling. Gardeners turn the heap every few weeks to let the air in. After several months the heap has turned into dark, soft soil that smells of the forest.
 + things:
 - things, || Danh sách sau câu đủ cần hai chấm.
 - things; || Chấm phẩy đang ngăn các mục, không dùng để dẫn vào danh sách.
 - things || Thiếu dấu trước danh sách.
 E Câu đủ + hai chấm + danh sách; các mục có phẩy bên trong nên ngăn nhau bằng chấm phẩy.
 #BOU M
-P Puppeteer Nguyen Thi Hoa performs in a pool of water that comes up to her waist. The hardest part of her ______ is not moving the puppets, which float, but hiding the long poles on which they are carried.
+P Puppeteer Nguyen Thi Hoa performs in a pool of water that comes up to her waist. The hardest part of her ______ is not moving the puppets, which float, but hiding the long poles on which they are carried. She has been doing this since she was a girl of fourteen.
 + work, she says,
 - work, she says || Phần chêm "she says" cần phẩy cả hai bên.
 - work she says, || Thiếu phẩy phía trước phần chêm.
 - work; she says, || Chấm phẩy cắt chủ ngữ "The hardest part of her work" khỏi "is".
 E Bỏ phần chêm: "The hardest part of her work is not moving the puppets". "She says" kẹp giữa hai dấu phẩy.
 #FSS E
-P The box of letters that the sisters found in the attic ______ now kept in the town library, where anyone may read them. Most were written by a sailor to his parents between 1911 and 1914.
+P The box of letters that the sisters found in the attic ______ now kept in the town library, where anyone may read them. Most were written by a sailor to his parents between 1911 and 1914. He never learned that his mother had kept every one.
 + is
 - are || Bị "letters" và "sisters" đánh lừa; chủ ngữ là "The box".
 - were || Số nhiều, và "now" cần hiện tại.
@@ -176,14 +176,14 @@ P Octopuses have three hearts. Two of them pump blood through the gills, and the
 - Nevertheless, || Mệt nhanh là hệ quả, không phải điều trái ngược.
 E Tim ngừng khi bơi nên mau mệt: As a result.
 #TRA E
-P Many people assume that the Great Wall of China is a single wall. ______ it is a collection of walls that were built by different rulers over many centuries, and some sections run side by side.
+P Many people assume that the Great Wall of China is a single wall. ______ it is a collection of walls that were built by different rulers over many centuries, and some sections run side by side. A few of them are made only of packed earth.
 + In fact,
 - Therefore, || Câu sau sửa lại câu trước, không suy ra từ nó.
 - Likewise, || Không giống nhau.
 - Afterward, || Không có thứ tự thời gian.
 E "Many people assume..." rồi nêu sự thật: In fact.
 #TRA M
-P Bread made with sourdough keeps longer than bread made with ordinary yeast. The bacteria in the dough produce acids that slow the growth of mold. ______ the acids give the bread the sharp taste for which it is known.
+P Bread made with sourdough keeps longer than bread made with ordinary yeast. The bacteria in the dough produce acids that slow the growth of mold. ______ the acids give the bread the sharp taste for which it is known. Bakers who like a mild taste use less of it.
 + In addition,
 - Instead, || Không thay thế; axit có cả hai tác dụng.
 - However, || Hai tác dụng không trái nhau.

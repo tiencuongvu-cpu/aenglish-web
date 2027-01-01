@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Lindqvist's claim?
 - Oxpeckers were seen on the backs of rhinoceroses more often than on the backs of elephants. || Chỉ nói chim hay đậu ở đâu.
 E Chim báo động thì tê giác phải nhận ra người SỚM HƠN (từ xa hơn) khi có chim.
 #COT M
-P "Cargoes" is a 1903 poem by John Masefield that describes three ships from different times. A student claims that the poem presents the most recent of the ships as much less splendid than the others.
+P "Cargoes" is a 1903 poem by John Masefield that describes three ships from different times. A student claims that the poem presents the most recent of the ships as much less splendid than the others. Each of the three parts tells where a ship comes from and what it is carrying.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Dirty British coaster with a salt-caked smoke stack, / Butting through the Channel in the mad March days"
 - "Quinquireme of Nineveh from distant Ophir, / Rowing home to haven in sunny Palestine" || Con tàu cổ xưa, được tả đẹp đẽ.
@@ -121,49 +121,49 @@ Q Which choice most logically completes the text?
 - age. || Không nói về tuổi người được chụp.
 E Không phải vì phải ngồi lâu, mà vì họ quen nghĩ chân dung là phải nghiêm trang: THÓI QUEN xã hội.
 #BOU E
-P The first traffic light in the world was put up in London in ______ it was lit by gas, and after a few weeks it blew up.
+P The first traffic light in the world was put up in London in ______ it was lit by gas, and after a few weeks it blew up. The police officer who was working beside it was badly hurt. Nobody tried the idea again in the city for more than fifty years, and by then there was electricity.
 + 1868;
 - 1868, || Dấu phẩy không nối được hai câu độc lập.
 - 1868 || Hai câu dính liền.
 - 1868 and, || Dấu phẩy sau "and" cắt liên từ khỏi mệnh đề của nó.
 E Hai câu độc lập: dấu chấm phẩy.
 #BOU M
-P The conch, a large sea snail whose shell can be blown like a ______ has been used to call people together on islands all over the world.
+P The conch, a large sea snail whose shell can be blown like a ______ has been used to call people together on islands all over the world. Each one gives its own note, and a good player can change it by putting a hand inside the opening. On a calm day the sound travels for miles.
 + trumpet,
 - trumpet || Phần giải thích "a large sea snail whose..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
 - trumpet; || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "has".
 - trumpet, it || "it" thành chủ ngữ thừa.
 E "The conch, [a large sea snail...], has been used": đủ hai dấu phẩy.
 #BOU E
-P My grandfather always asked the same three questions when I came home from school: What have you learned, whom have you helped, and what have you ______ never asked about my grades.
+P My grandfather always asked the same three questions when I came home from school: What have you learned, whom have you helped, and what have you ______ never asked about my grades. Now I ask my own children the same things.
 + eaten? He
 - eaten, he || Câu hỏi và câu kể không thể nối bằng dấu phẩy.
 - eaten he || Thiếu dấu kết thúc câu thứ nhất.
 - eaten? he || Câu mới phải viết hoa.
 E Ba câu hỏi trực tiếp ("What have you learned...") kết thúc bằng dấu hỏi; "He" mở câu mới.
 #BOU M
-P Few plants have been as useful to sailors. Because hemp grows quickly and makes strong ______ was once used for the sails and ropes of almost every ship in Europe.
+P Few plants have been as useful to sailors. Because hemp grows quickly and makes strong ______ was once used for the sails and ropes of almost every ship in Europe. People also made paper and cloth from it. Farmers in some places were even ordered by law to plant a little of it every year.
 + thread, it
 - thread it || Mệnh đề phụ đứng đầu câu phải có dấu phẩy sau nó.
 - thread. It || "Because hemp grows... thread" đứng một mình là mảnh câu.
 - thread; it || Trước dấu chấm phẩy phải là mệnh đề độc lập, không phải mệnh đề "Because".
 E Mệnh đề "Because..." + dấu phẩy + mệnh đề chính "it was once used".
 #FSS E
-P Every spring, the children of the village ______ a straw man, carry it to the river, and throw it in to say goodbye to the winter.
+P Every spring, the children of the village ______ a straw man, carry it to the river, and throw it in to say goodbye to the winter. The youngest child is allowed to give it a name. Then everyone runs home without looking back, because that is supposed to bring good luck for the whole year.
 + build
 - builds || Chủ ngữ là "the children" (số nhiều).
 - building || Không phải động từ chia thì.
 - built || "carry" và "throw" ở hiện tại; "Every spring" là thói quen.
 E Chuỗi động từ hiện tại song song: "build, carry, and throw".
 #FSS M
-P The museum has two very old wooden xylophones. One comes from Guinea, and the other comes from Mozambique, and each of them has lost some of ______ bars over the years, so neither can be played today.
+P The museum has two very old wooden xylophones. One comes from Guinea, and the other comes from Mozambique, and each of them has lost some of ______ bars over the years, so neither can be played today. Visitors can press a button and hear how they once sounded.
 + its
 - their || "each of them" là số ít.
 - it's || "it's" = "it is".
 - there || "there" chỉ nơi chốn.
 E "each" số ít + sở hữu → "its bars".
 #FSS M
-P It was late in the afternoon, and everyone was tired. The jury had already left the room when the lawyer ______ that one of the letters was missing from the pile on the table.
+P It was late in the afternoon, and everyone was tired. The jury had already left the room when the lawyer ______ that one of the letters was missing from the pile on the table. She ran after the clerk, and the door was opened again.
 + noticed
 - notices || Chuyện kể ở quá khứ ("had already left").
 - will notice || Tương lai không hợp với "had left".

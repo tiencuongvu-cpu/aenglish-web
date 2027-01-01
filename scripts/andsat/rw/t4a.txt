@@ -119,14 +119,14 @@ P Letters from the 1700s show that residents of one coastal town complained cons
 - visitors from inland had persuaded the town to move the market farther away. || Không có bằng chứng, và khách vẫn nhắc tới mùi.
 E Mùi còn nguyên (khách vẫn chê), chợ lớn hơn, chỉ người dân ngừng than: họ đã quen mùi.
 #BOU E
-P She begins work every morning at seven, before the neighbors leave for their offices, and does not stop until lunch. The pianist practices the hardest passages ______ then she plays the whole piece slowly from beginning to end.
+P She begins work every morning at seven, before the neighbors leave for their offices, and does not stop until lunch. The pianist practices the hardest passages ______ then she plays the whole piece slowly from beginning to end. After lunch she answers letters and teaches, and she never plays in the evening.
 + first;
 - first, || Hai mệnh đề độc lập; "then" không phải liên từ kết hợp nên phẩy là comma splice.
 - first || Hai câu dính liền.
 - first, and, || Thừa dấu phẩy sau "and".
 E "Then" là trạng từ, không nối được hai câu bằng phẩy. Dùng chấm phẩy.
 #BOU M
-P Before the 1960s, most people knew gorillas only from films in which they roared and carried off explorers. Zoologist Dian ______ research on mountain gorillas changed how the public saw the animals.
+P Before the 1960s, most people knew gorillas only from films in which they roared and carried off explorers. Zoologist Dian ______ research on mountain gorillas changed how the public saw the animals. She lived among them for years in the mountains of Rwanda, and she found that they were gentle animals that stayed close to their families.
 + Fossey's
 - Fosseys' || Sở hữu số nhiều, nhưng đây là một người.
 - Fosseys || Số nhiều, không có sở hữu.
@@ -140,7 +140,7 @@ P The ferry runs four times a day in July, and every hotel room is taken by the 
 - harbor || Hai câu dính liền.
 E Mệnh đề chèn "when storms close the harbor" cần phẩy đóng, và hai mệnh đề độc lập nối bằng ", but".
 #BOU H
-P According to the curator, the vase was broken in transit, repaired with ordinary ______ and only later, when an expert noticed the uneven glaze, identified as the work of a master.
+P According to the curator, the vase was broken in transit, repaired with ordinary ______ and only later, when an expert noticed the uneven glaze, identified as the work of a master. The repair has been left as it was, because it is now a part of the object's history.
 + glue,
 - glue; || Danh sách động từ đơn: broken, repaired, and identified.
 - glue || Trước đó đã có phẩy sau "transit", danh sách ba mục cần phẩy trước "and".

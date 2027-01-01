@@ -121,7 +121,7 @@ Q Which choice most logically completes the text?
 - had been given lower marks at school than they had really deserved. || Không có dữ kiện về việc chấm sai.
 E Người điểm kém chỉ được nhận khi "something remarkable": nhóm này đã được lọc, không đại diện cho mọi người điểm kém.
 #BOU H
-P The old baker had only one rule for a good pretzel, and it was so ______ apprentices waited politely for the rest of it: the dough must not be hurried.
+P The old baker had only one rule for a good pretzel, and it was so ______ apprentices waited politely for the rest of it: the dough must not be hurried. Some of them wrote it down. Most of them understood it only years later, when they had shops of their own.
 + simple that his
 - simple, that his || Cấu trúc "so... that" không tách bằng dấu phẩy.
 - simple. That his || "That his apprentices waited" không phải câu trọn.
@@ -135,7 +135,7 @@ P The moss in the garden of one old temple in Kyoto—more than a hundred kinds 
 - monks; was || Chấm phẩy tách chủ ngữ "The moss" khỏi động từ "was".
 E "The moss...—...—was planted by nobody".
 #BOU H
-P The reason that the flag with the green star was never again raised over the harbor after the ______ that nobody could remember which way up it went.
+P The reason that the flag with the green star was never again raised over the harbor after the ______ that nobody could remember which way up it went. The only person who had known for certain was the tailor who had sewn it, and he had moved to another country.
 + war was
 - war, was || Dấu phẩy tách chủ ngữ "The reason" khỏi động từ "was".
 - war: was || Dấu hai chấm cũng cắt chủ ngữ khỏi động từ.
@@ -149,21 +149,21 @@ P The prize was divided among a baker, who had built the oven; a nurse, who had 
 - asked why; and, || Dấu phẩy sau "and" sai.
 E Câu đã đầy dấu phẩy và chấm phẩy: mệnh đề độc lập mới nối bằng "; and".
 #FSS H
-P Each of the sauces that the two famous chefs have accused each other of stealing ______ in a cookbook that was printed before either of them was born.
+P Each of the sauces that the two famous chefs have accused each other of stealing ______ in a cookbook that was printed before either of them was born. The author of the book, a schoolteacher, says in it that she had learned most of them from her aunt.
 + appears
 - appear || Chủ ngữ là "Each", số ít, không phải "sauces".
 - have appeared || "have" số nhiều, sai với "Each".
 - appearing || Không phải động từ chia thì.
 E Bỏ phần giữa: "Each of the sauces ... appears in a cookbook".
 #FSS H
-P When the archivist opened the tin box in 2004, she found that the letters, which the family ______ for eighty years to have been burned, were lying in it in the order in which they had been written.
+P When the archivist opened the tin box in 2004, she found that the letters, which the family ______ for eighty years to have been burned, were lying in it in the order in which they had been written. Not one of them had been opened.
 + had believed
 - believes || Việc tin xảy ra trước năm 2004 và đã chấm dứt.
 - will have believed || Tương lai hoàn thành trái với cả mạch quá khứ.
 - have been believing || Hiện tại hoàn thành không hợp với mốc quá khứ "opened", "found".
 E Suốt 80 năm TRƯỚC lúc mở hộp (quá khứ): quá khứ hoàn thành, had believed.
 #FSS X
-P Having worked on the dictionary for forty years and reached the letter T, ______ He was eighty-one. He thanked the committee, went back to his desk, and finished "tab" before lunch.
+P Having worked on the dictionary for forty years and reached the letter T, ______ He was eighty-one. He thanked the committee, went back to his desk, and finished "tab" before lunch. The next editor began at the following word and retired in the middle of "under."
 + the editor was told that there was no more money.
 - the money ran out, and the editor was told so. || Thành ra tiền đã làm từ điển 40 năm.
 - there was no more money for the editor. || "there" không phải người đã làm việc 40 năm.

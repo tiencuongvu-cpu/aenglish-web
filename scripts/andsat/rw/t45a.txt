@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Moreau's claim?
 - Children who were told the story twice remembered more of it than children who were told it only once. || Nói về số lần nghe, không nói về chi tiết trong tranh.
 E Bỏ chi tiết thừa thì nhớ tốt hơn: đúng là CHI TIẾT THỪA gây mất tập trung.
 #COT M
-P "Crossing Brooklyn Ferry" is an 1856 poem by Walt Whitman. A student claims that the speaker feels close to people who will be born long after his own time.
+P "Crossing Brooklyn Ferry" is an 1856 poem by Walt Whitman. A student claims that the speaker feels close to people who will be born long after his own time. He is standing at the rail of a boat in New York, looking at the water, the gulls, and the other passengers on their way home.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "I am with you, you men and women of a generation, or ever so many generations hence"
 - "Flood-tide below me! I see you face to face!" || Nói với dòng nước, không phải người đời sau.
@@ -122,21 +122,21 @@ Q Which choice most logically completes the text?
 - replaced because it was too loud. || Bị bỏ vì tàu đã có radar.
 E Khi còi còn: không ai kêu. Khi còi TẮT: mười một người mất ngủ → tiếng còi từng giúp họ ngủ.
 #BOU E
-P A good waffle needs two things that the cookbook seldom ______ an iron that is hotter than you think wise, and the patience not to open it.
+P A good waffle needs two things that the cookbook seldom ______ an iron that is hotter than you think wise, and the patience not to open it. Most cooks fail at the second. They lift the lid to look, the steam gets out, and what might have been crisp comes away in pieces.
 + mentions:
 - mentions || Thiếu dấu để giới thiệu danh sách hai thứ.
 - mentions; || Sau dấu chấm phẩy phải là mệnh đề độc lập; ở đây chỉ là hai cụm danh từ.
 - mentions. || Phần sau không có động từ chính nên không thể đứng thành câu.
 E Mệnh đề đủ + liệt kê "two things" → dấu hai chấm.
 #BOU M
-P Tycho Brahe, who lost part of his nose in a duel and wore a metal one for the rest of his ______ the positions of the stars more exactly than anyone had before the telescope.
+P Tycho Brahe, who lost part of his nose in a duel and wore a metal one for the rest of his ______ the positions of the stars more exactly than anyone had before the telescope. The tables of numbers that he left behind allowed Kepler to work out how the planets move.
 + life, measured
 - life measured || Thiếu dấu phẩy đóng mệnh đề quan hệ mở bằng "Brahe, who".
 - life; measured || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
 - life, he measured || Thừa chủ ngữ "he".
 E "who lost... life" nằm giữa hai dấu phẩy; "Tycho Brahe... measured".
 #BOU M
-P Hovercraft once carried passengers across the English Channel in thirty-five minutes. They were fast, and children loved ______ they were also loud, and in rough weather they shook everyone's teeth.
+P Hovercraft once carried passengers across the English Channel in thirty-five minutes. They were fast, and children loved ______ they were also loud, and in rough weather they shook everyone's teeth. The last of them stopped in 2000, and one is kept in a museum.
 + them, but
 - them but, || Dấu phẩy đặt sai: phải đứng TRƯỚC "but".
 - them, || Dấu phẩy một mình không nối được hai câu.
@@ -150,21 +150,21 @@ P Throat singers in Tuva can produce two notes at once, a low hum and a whistle 
 - done || Hai câu dính liền.
 E "Visitors ask how this is done" là câu kể đủ ý; sau đó là câu độc lập mới → dấu chấm phẩy.
 #FSS M
-P Dorothea hires out three tricycles and a single tandem from a shed near the beach. The tandem, which is older than any of the tricycles, ______ more than all of them together.
+P Dorothea hires out three tricycles and a single tandem from a shed near the beach. The tandem, which is older than any of the tricycles, ______ more than all of them together. Couples ask for it by name, and some of them come back to her every summer.
 + earns
 - earn || Chủ ngữ "The tandem" số ít.
 - earning || Không phải động từ chia thì: câu thiếu vị ngữ.
 - have earned || "have" đi với số nhiều; "The tandem" là số ít.
 E Chủ ngữ "The tandem" (số ít) → "earns"; "tricycles" nằm trong mệnh đề chen giữa.
 #FSS M
-P Martha Graham went on dancing until she was seventy-five. By the time she gave her last performance, she ______ more than a hundred dances, and she would go on to make dozens more for others.
+P Martha Graham went on dancing until she was seventy-five. By the time she gave her last performance, she ______ more than a hundred dances, and she would go on to make dozens more for others. Dancers all over the world still learn her way of moving.
 + had created
 - creates || Cần mốc trước một thời điểm trong quá khứ.
 - has created || "By the time she gave" là quá khứ, không dùng hiện tại hoàn thành.
 - will create || Chuyện đã xảy ra trước buổi diễn cuối.
 E "By the time she gave" + việc đã xong trước đó → quá khứ hoàn thành.
 #FSS H
-P The town's last carrier pigeons were sold in 1951 to a farmer who lived on the far side of the hills. Released from their new owner's loft forty miles away, ______
+P The town's last carrier pigeons were sold in 1951 to a farmer who lived on the far side of the hills. Released from their new owner's loft forty miles away, ______ He drove back to complain and was offered them again at half the price.
 + the birds were back in the town before he was.
 - he found that the birds were back in the town before him. || Người được "released" thành "he".
 - their return to the town took less time than his. || "their return" không được thả ra.

@@ -90,7 +90,7 @@ Q Which finding, if true, would most directly support Brekke's claim over the ot
 E Nhắc lại lời về THỜI TIẾT chẳng bảo đảm gì về món ăn, mà tiền boa vẫn tăng → chính sự bắt chước có tác dụng.
 K "over the other explanation": cần tình huống có bắt chước nhưng KHÔNG có sự trấn an về món ăn.
 #COT H
-P "Brahma" is an 1857 poem by Ralph Waldo Emerson whose speaker is a divine being. A student claims that the speaker presents itself as both the one who questions and the thing that is questioned.
+P "Brahma" is an 1857 poem by Ralph Waldo Emerson whose speaker is a divine being. A student claims that the speaker presents itself as both the one who questions and the thing that is questioned. Emerson had been reading sacred books from India, and he borrowed the speaker's voice from them. Many of his first readers were puzzled, and some of them were amused.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "I am the doubter and the doubt, / And I the hymn the Brahmin sings."
 - "Far or forgot to me is near; / Shadow and sunlight are the same" || Hợp nhất các điều trái ngược, nhưng không có người hỏi và điều bị hỏi.
@@ -143,7 +143,7 @@ P Travelers are sometimes confused when they hear the people of the valley speak
 - other: || Dấu hai chấm không đứng giữa "the other" và phần bổ nghĩa của nó.
 E "one of them given by... and the other by...": cấu trúc song song, chữ "given" được hiểu ngầm, không cần dấu.
 #BOU X
-P A good historian is not afraid to quarrel with a stone. "The Great Fire did not begin in the bakery, whatever the monument ______ writes the historian in her first chapter, and she spends the next nine proving it.
+P A good historian is not afraid to quarrel with a stone. "The Great Fire did not begin in the bakery, whatever the monument ______ writes the historian in her first chapter, and she spends the next nine proving it. The monument has not been changed.
 + says,"
 - says" || Lời trích đứng trước "writes the historian" phải được ngăn bằng dấu phẩy trong ngoặc kép.
 - says." || Dấu chấm kết thúc câu, để lại mảnh "writes the historian...".
@@ -173,7 +173,7 @@ P The temple stands on a cliff above the sea, and people have been writing about
 - mentioning || Không phải động từ chia thì: câu thiếu vị ngữ.
 E Bỏ "of the many travelers who have described the temple": "Only one... mentions".
 #FSS X
-P Most of the singer's work was the product of months of doubt. Though written in a single night and never revised, ______
+P Most of the singer's work was the product of months of doubt. Though written in a single night and never revised, ______ When people asked him for the secret, he said that he had been tired and had wanted to go to bed. He tried the same method many times afterward, and it never worked again.
 + the song contains not one word that the singer later wished to change.
 - the singer never wished to change a word of the song. || Người hát không "written in a single night".
 - not one word of the song was ever a cause of regret to the singer. || "not one word" không phải vật được viết trong một đêm và chưa từng sửa.

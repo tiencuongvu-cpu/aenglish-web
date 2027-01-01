@@ -119,7 +119,7 @@ P A town put up new streetlights on half of its streets. In the following year, 
 - the town should have put its new lights on the other streets. || Không có cơ sở để nói nên lắp chỗ khác.
 E Đường không có đèn mới cũng giảm gần bằng; điểm chung của mọi đường là giới hạn tốc độ.
 #BOU E
-P The museum's oldest clock was built in 1386 and has no ______ it tells the time by striking a bell once every hour. Visitors often stand beside it with their phones in hand, waiting for the sound.
+P The museum's oldest clock was built in 1386 and has no ______ it tells the time by striking a bell once every hour. Visitors often stand beside it with their phones in hand, waiting for the sound. It has only one hand-wound machine behind it, and that is opened once a year for cleaning.
 + face;
 - face, || Hai mệnh đề độc lập nối bằng phẩy là comma splice.
 - face || Hai câu dính liền.
@@ -140,7 +140,7 @@ P The blue whale, which can grow to be thirty meters ______ feeds almost entirel
 - long. || Tạo hai câu cụt.
 E "Which can grow... long" là phần chèn, cần phẩy hai đầu. Câu chính: The blue whale feeds...
 #BOU M
-P Because the soil on the island is too salty for most ______ farmers there grow a kind of rice that can live in seawater. Scientists are now testing the same rice in other countries.
+P Because the soil on the island is too salty for most ______ farmers there grow a kind of rice that can live in seawater. Scientists are now testing the same rice in other countries. If it grows well in other kinds of soil, it could help farmers in many places near the coast.
 + crops,
 - crops || Mệnh đề Because đứng đầu cần dấu phẩy phía sau.
 - crops; || Mệnh đề phụ không đứng một mình trước chấm phẩy.
@@ -194,6 +194,8 @@ N Ants have narrow waists.
 N Termites have thick, straight waists.
 N Ants have bent antennae.
 N Termites have straight antennae.
+N Some kinds of termites eat wood and can damage houses.
+N Both insects are found in warm countries all over the world.
 Q The student wants to explain how to tell an ant from a termite. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + An ant has a narrow waist and bent antennae, while a termite has a thick waist and straight antennae.
 - Ants, which have narrow waists and bent antennae, live in colonies that contain large numbers of ants. || Không có thông tin về mối để phân biệt.

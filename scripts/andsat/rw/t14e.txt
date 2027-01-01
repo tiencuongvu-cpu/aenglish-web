@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Lamps that are left on at night have caused the number of fireflies in Tennessee to decline. || Đèn chỉ dùng trong thí nghiệm; không nói số lượng giảm.
 E "The darkness is what matters": tắt cùng lúc mới có khoảng tối để con cái đáp lại.
 #COT M
-P Psychologist Bram de Wit argues that background music makes shoppers walk more slowly through a store and that, because they walk more slowly, they buy more.
+P Shops choose their music with care. Some play loud, fast songs, and others play something slow and quiet. Psychologist Bram de Wit argues that background music makes shoppers walk more slowly through a store and that, because they walk more slowly, they buy more.
 Q Which finding, if true, would most directly support de Wit's argument?
 + On days when slow music was played, shoppers took longer to walk through the store and bought more items than on days without music.
 - On days when slow music was played, shoppers said that the store was more pleasant, but they spent the same amount of time there. || Thời gian không đổi: thiếu mắt xích "đi chậm hơn".
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support de Wit's argument?
 - On days when no music was played, shoppers were more likely to talk with the people who worked in the store. || Không nói tốc độ hay lượng mua.
 E Lập luận có hai mắt xích: nhạc khiến đi chậm, và mua nhiều hơn. Đáp án có cả hai.
 #COT M
-P "Ozymandias" is an 1818 poem by Percy Bysshe Shelley. In the poem, a ruined statue in a desert suggests that the power of even the greatest rulers does not last.
+P "Ozymandias" is an 1818 poem by Percy Bysshe Shelley. In the poem, a ruined statue in a desert suggests that the power of even the greatest rulers does not last. The speaker has not seen the statue himself; he has heard about it from a traveler who came back from a far country.
 Q Which quotation from "Ozymandias" most effectively illustrates the claim?
 + "Round the decay / Of that colossal Wreck, boundless and bare / The lone and level sands stretch far away."
 - "I met a traveller from an antique land, / Who said—'Two vast and trunkless legs of stone / Stand in the desert.'" || Mở chuyện, tả tượng; chưa nói quyền lực tan biến.
@@ -98,7 +98,7 @@ R 1|5|5|5
 R 2|11|13|12
 R 3|18|24|15
 R 4|24|34|17
-P Students grew bean plants with different amounts of fertilizer. They had expected that plants given the large dose would grow the most. In fact, too much fertilizer appears to slow growth after the first weeks. By week 4, ______
+P Fertilizer is food for plants, and many gardeners believe that more of it is always better. Students grew bean plants with different amounts of fertilizer. They had expected that plants given the large dose would grow the most. In fact, too much fertilizer appears to slow growth after the first weeks. By week 4, ______
 Q Which choice most effectively uses data from the graph to complete the text?
 + plants given the large dose averaged 17 centimeters, less than plants given none, which averaged 24.
 - plants given the small dose averaged 34 centimeters, a gain of 10 centimeters over the week before. || Nói liều nhỏ, không cho thấy liều lớn có hại.
@@ -157,7 +157,7 @@ P The collection of clocks that the brothers left to the museum ______ so large 
 - were || Số nhiều, và "can be shown" cho thấy đang nói hiện tại.
 E Chủ ngữ "The collection (of clocks...)" số ít; "a tenth of IT" xác nhận: is.
 #FSS M
-P Painted around 1665 and forgotten for nearly two centuries, ______ It was sold in 1881 for little more than two guilders, and it is now one of the most famous paintings in the world.
+P Painted around 1665 and forgotten for nearly two centuries, ______ It was sold in 1881 for little more than two guilders, and it is now one of the most famous paintings in the world. Nobody knows who the girl was, or even whether she was a real person.
 + Girl with a Pearl Earring was once almost worthless.
 - a buyer once paid almost nothing for Girl with a Pearl Earring. || "A buyer" không được vẽ năm 1665.
 - the price of Girl with a Pearl Earring was once almost nothing. || "The price" không được vẽ.

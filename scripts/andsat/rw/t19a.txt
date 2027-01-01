@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Birds help banyans to spread from one city to another by dropping their seeds in the branches of trees. || Chỉ là bước đầu của quá trình.
 E Rễ thành thân, thân thêm cành, cành thêm rễ: một cây lan rộng, mất thân đầu vẫn sống.
 #COT M
-P Archaeologist Dilek Aras claims that the clay whistles found in the ruins of a mountain village were used by shepherds to signal to one another and were not toys.
+P In the mountains, a voice does not carry well from one valley to the next, and families there have long kept sheep and goats. Archaeologist Dilek Aras claims that the clay whistles found in the ruins of a mountain village were used by shepherds to signal to one another and were not toys.
 Q Which finding, if true, would most directly support Aras's claim?
 + Most of the whistles were found on the slopes where sheep were grazed, and their sound can be heard two kilometers away.
 - Most of the whistles were made of the same clay as the cooking pots that were used in the village. || Chất liệu không nói lên công dụng.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Aras's claim?
 - Some of the whistles were found in houses beside small clay carts and figures of horses. || Nằm cùng xe nhỏ và ngựa đất: ủng hộ giả thuyết đồ chơi.
 E Nơi tìm thấy (bãi chăn cừu) và âm thanh vang xa đều hợp với việc báo hiệu cho nhau.
 #COT H
-P "The Raven" is an 1845 poem by Edgar Allan Poe. A student claims that when the speaker first hears a noise at night, he tries to calm himself by thinking of an ordinary cause for it.
+P "The Raven" is an 1845 poem by Edgar Allan Poe. A student claims that when the speaker first hears a noise at night, he tries to calm himself by thinking of an ordinary cause for it. He is alone in his room, tired, and trying to forget his sorrow by reading.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "''Tis some visitor,' I muttered, 'tapping at my chamber door— / Only this and nothing more.'"
 - "Ah, distinctly I remember it was in the bleak December; / And each separate dying ember wrought its ghost upon the floor." || Tả khung cảnh, không giải thích tiếng động.
@@ -121,28 +121,28 @@ Q Which choice most logically completes the text?
 - the marks of good pupils had fallen when they were moved to the back. || Họ vẫn được điểm cao "wherever they were sitting".
 E Chỗ ngồi đổi mà điểm không đổi theo: học sinh giỏi chọn ngồi trước, chứ hàng đầu không làm ai giỏi lên.
 #BOU M
-P Leonhard Euler lost the sight of both his eyes, but he went on producing mathematics at a remarkable ______ dictated his papers to his sons and assistants, and he did long calculations in his head.
+P Leonhard Euler lost the sight of both his eyes, but he went on producing mathematics at a remarkable ______ dictated his papers to his sons and assistants, and he did long calculations in his head. By some counts he wrote almost half of all his works after he had become blind.
 + rate. He
 - rate, he || Lỗi comma splice.
 - rate he || Thiếu dấu giữa hai câu.
 - rate and, he || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: "he went on producing..." và "He dictated his papers".
 #BOU M
-P Yurts, the round tents of Central Asia, can be taken down in an hour and carried on two or three ______ frames are made of light wooden bars that fold together, and their walls are made of felt.
+P Yurts, the round tents of Central Asia, can be taken down in an hour and carried on two or three ______ frames are made of light wooden bars that fold together, and their walls are made of felt. A family that moves with its animals can have a warm house standing again by evening.
 + camels; their
 - camels, their || Lỗi comma splice.
 - camels their || Thiếu dấu giữa hai mệnh đề độc lập.
 - camels; and, their || Dấu phẩy sau "and" cắt sai chỗ.
 E Hai mệnh đề độc lập có ý liên quan: chấm phẩy.
 #BOU M
-P In her cookbook, which first appeared in 1896 and is still in print, Fannie Farmer gives the advice for which she is best ______ measure everything, and measure it level.
+P In her cookbook, which first appeared in 1896 and is still in print, Fannie Farmer gives the advice for which she is best ______ measure everything, and measure it level. Before her time, a recipe might call for butter "the size of an egg," and every cook's egg was different.
 + remembered:
 - remembered; || Phần sau là lời khuyên được giới thiệu, không phải một ý ngang hàng; hai chấm mới giới thiệu được nội dung.
 - remembered || Cần dấu để giới thiệu lời khuyên.
 - remembered, and || "and" biến lời khuyên thành một hành động nối thêm, sai cấu trúc.
 E "gives the advice..." rồi nội dung lời khuyên: hai chấm.
 #BOU H
-P The capybara, the largest rodent in the ______ shares its riverbanks with monkeys, birds, and even small crocodiles, which seem to find it as restful to sit beside as visitors to zoos do.
+P The capybara, the largest rodent in the ______ shares its riverbanks with monkeys, birds, and even small crocodiles, which seem to find it as restful to sit beside as visitors to zoos do. It is a strong swimmer, and it can stay under the water for as long as five minutes.
 + world,
 - world || Phần chèn "the largest rodent in the world" mở bằng phẩy thì phải đóng bằng phẩy.
 - world— || Mở bằng phẩy mà đóng bằng gạch ngang là sai cặp.

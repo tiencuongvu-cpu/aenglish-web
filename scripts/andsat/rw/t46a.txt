@@ -88,7 +88,7 @@ Q Which finding, if true, would most directly support Strand's claim over the ow
 E NHIỀU món hơn mà điểm lại THẤP hơn vì kết dở: phần kết quyết định, không phải lượng thức ăn.
 K Tìm tình huống hai thuyết đoán ngược nhau: thêm món (thuyết cũ: tăng) nhưng kết dở (Strand: giảm).
 #COT H
-P "Euclid Alone Has Looked on Beauty Bare" is a 1923 poem by Edna St. Vincent Millay. A student claims that the speaker considers even a slight and distant acquaintance with true beauty to be a blessing.
+P "Euclid Alone Has Looked on Beauty Bare" is a 1923 poem by Edna St. Vincent Millay. A student claims that the speaker considers even a slight and distant acquaintance with true beauty to be a blessing. The title refers to the ancient Greek mathematician who wrote the most famous book about geometry.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Fortunate they / Who, though once only and then but far away, / Have heard her massive sandal set on stone."
 - "Let all who prate of Beauty hold their peace" || Bảo người nói suông về cái đẹp im lặng.
@@ -126,7 +126,7 @@ Q Which choice most logically completes the text?
 - the tax that each household was asked to pay. || Không có chi tiết thuế giảm.
 E Thuế chuyển sang tính theo HỘ → dân có lý do khai ít hộ; dân số thật không giảm (nhà thờ mở rộng).
 #BOU X
-P The archery teacher says little. Whether the arrow hits the target does not, she tells each new class on the first morning, concern ______ what concerns her is what the other arm was doing.
+P The archery teacher says little. Whether the arrow hits the target does not, she tells each new class on the first morning, concern ______ what concerns her is what the other arm was doing. By the end of the week, most of them have stopped looking at the far end of the field.
 + her;
 - her, || Dấu phẩy không nối được hai câu độc lập.
 - her || Hai câu dính liền.
@@ -141,7 +141,7 @@ P Ampersands are easy to overlook. The sign, which began as the Latin word "et" 
 - alphabet, and, || Không có dấu phẩy sau "and".
 E Hai câu độc lập liên quan chặt → dấu chấm phẩy.
 #BOU H
-P Edgar Degas painted dancers for thirty ______ was seldom at the performance itself that he found them: he preferred the rehearsal, where they yawned, scratched their backs, and looked at the clock.
+P Edgar Degas painted dancers for thirty ______ was seldom at the performance itself that he found them: he preferred the rehearsal, where they yawned, scratched their backs, and looked at the clock. Few of them look as if they know that he is there.
 + years, but it
 - years but, it || Dấu phẩy phải đứng TRƯỚC "but".
 - years, it || Dấu phẩy một mình không nối được hai câu.
@@ -156,7 +156,7 @@ P The dog walker has nine clients, and she speaks of them as if the dogs were th
 E Chuỗi ba mệnh đề: "One is...; another will...; a third... likes...": dấu chấm phẩy, không dấu phẩy sau "another".
 K Nhìn chỗ nối thứ hai ("terrier; a third") để biết chuỗi dùng dấu gì, rồi dùng đúng dấu đó ở chỗ đầu.
 #FSS X
-P Nobody had expected the cathedral's bells, which had been silent since a crack was found in the largest of them, ______ on the night that the war ended.
+P Nobody had expected the cathedral's bells, which had been silent since a crack was found in the largest of them, ______ on the night that the war ended. The men who rang them had not been asked. They had climbed the tower in the dark and found one another already there.
 + to ring
 - rang || "expected the bells..." cần động từ nguyên mẫu có "to", không phải động từ chia thì.
 - would ring || "expected" đã có tân ngữ "the bells"; cấu trúc là "expect something to do".
@@ -171,7 +171,7 @@ P The riddles in the old manuscript have no answers written beside them, and sch
 - have suggested || "have" đi với số nhiều.
 E Chủ ngữ là mệnh đề "That..." → động từ số ít "suggests".
 #FSS H
-P Neither of the men who claim to have invented cotton candy was a cook. Made from nothing but sugar and a good deal of air, ______
+P Neither of the men who claim to have invented cotton candy was a cook. Made from nothing but sugar and a good deal of air, ______ He sold it at a fair in 1904, in small wooden boxes, and he is not known to have said anything about teeth.
 + it was first sold by a dentist.
 - a dentist was the first to sell it. || Cụm "Made from..." không bổ nghĩa cho nha sĩ.
 - the first person to sell it was a dentist. || "the first person" không làm từ đường và không khí.

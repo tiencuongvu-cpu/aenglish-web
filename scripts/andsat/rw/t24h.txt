@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the reason that these ling
 - Several tone languages that are spoken in moist parts of the world have fewer tones today than they had a thousand years ago. || Mất thanh ngay ở vùng ẩm thì không ủng hộ lý do khô.
 E "the reason that these linguists give" = không khí khô làm khó giữ đúng nốt: cần thí nghiệm khô so với ẩm đo độ lệch nốt.
 #COT X
-P "Ode to the West Wind" is an 1820 poem by Percy Bysshe Shelley. A student claims that the speaker hopes that his writing, though it may seem spent, can still stir other people.
+P "Ode to the West Wind" is an 1820 poem by Percy Bysshe Shelley. A student claims that the speaker hopes that his writing, though it may seem spent, can still stir other people. He calls on the wind, which drives dead leaves before it, to carry his words in the same way.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Scatter, as from an unextinguish'd hearth / Ashes and sparks, my words among mankind!"
 - "O wild West Wind, thou breath of Autumn's being, / Thou, from whose unseen presence the leaves dead / Are driven, like ghosts from an enchanter fleeing" || Tả gió cuốn lá chết, không nói tới lời thơ.
@@ -120,49 +120,49 @@ Q Which choice most logically completes the text?
 - would have lived even longer with a birth certificate. || Hiểu ngược: giấy tờ làm số NGƯỜI ĐƯỢC GHI NHẬN giảm.
 E Có giấy khai sinh thì số cụ "trên 110 tuổi" giảm hai phần ba: nhiều cụ thật ra không già đến thế.
 #BOU H
-P Everything that the expedition would need—rope, lamps, a cook, and at least one person who could read the ______ to be on the dock by dawn, and at dawn there was nothing on the dock but the cook.
+P Everything that the expedition would need—rope, lamps, a cook, and at least one person who could read the ______ to be on the dock by dawn, and at dawn there was nothing on the dock but the cook. He had brought two lamps of his own and a chicken.
 + map—had
 - map, had || Phần chèn mở bằng gạch ngang thì phải đóng bằng gạch ngang.
 - map had || Thiếu dấu đóng danh sách chèn.
 - map; had || Chấm phẩy tách chủ ngữ "Everything" khỏi động từ "had".
 E "Everything that the expedition would need—...—had to be on the dock".
 #BOU X
-P What he could not explain, and what nobody who has read the letter has been able to explain ______ why a man with no children should have signed it "your loving father."
+P What he could not explain, and what nobody who has read the letter has been able to explain ______ why a man with no children should have signed it "your loving father." The letter was found folded inside the back cover of a railway timetable, and it gives neither a date nor an address.
 + since, is
 - since is || Phần chèn mở bằng phẩy sau "explain" nên phải có phẩy đóng.
 - since; is || Chấm phẩy tách chủ ngữ khỏi động từ.
 - since, it is || Chủ ngữ "What he could not explain" bị lặp lại bằng "it".
 E "What he could not explain, and what nobody... since, is why...": hai dấu phẩy ôm phần chèn.
 #BOU X
-P There were three things, the old captain used ______ a ship could not do without: a good cook, a dry deck, and a reason to come home.
+P There were three things, the old captain used ______ a ship could not do without: a good cook, a dry deck, and a reason to come home. He had sailed without one or another of them at various times. Of the three, he would add, the last was the one most often forgotten.
 + to say, that
 - to say that || Phần chèn mở bằng phẩy sau "things" nên phải có phẩy đóng sau "say".
 - to say: that || Dấu hai chấm cắt "things" khỏi mệnh đề "that a ship could not do without".
 - to say; that || Phần sau chấm phẩy không phải mệnh đề độc lập.
 E Bỏ phần chèn: "There were three things that a ship could not do without". Phần chèn "the old captain used to say" cần hai dấu phẩy.
 #BOU X
-P The violin that the collector had bought for the price of a house was never played ______ above the kitchen stove, where one winter did to it what two centuries had not.
+P The violin that the collector had bought for the price of a house was never played ______ above the kitchen stove, where one winter did to it what two centuries had not. The expert who was asked to repair it looked inside and closed the case again.
 + again but hung
 - again; but hung || Sau chấm phẩy phải là mệnh đề độc lập, "but hung..." thì không có chủ ngữ.
 - again but, hung || Không đặt dấu phẩy sau "but".
 - again. But hung || "But hung above the kitchen stove..." là mảnh câu, thiếu chủ ngữ.
 E Một chủ ngữ "The violin", hai động từ "was never played... but hung": nối trực tiếp.
 #FSS H
-P Inside the old piano, wrapped in a page of a newspaper that no longer exists, ______ a recipe for plum cake and two tickets to a concert that had been canceled on the night when the war began.
+P Inside the old piano, wrapped in a page of a newspaper that no longer exists, ______ a recipe for plum cake and two tickets to a concert that had been canceled on the night when the war began. Nobody in the family had ever been able to cook.
 + were
 - was || Chủ ngữ đứng sau là "a recipe... AND two tickets", số nhiều.
 - being || Không phải động từ chia thì.
 - has been || Số ít, sai với chủ ngữ ghép.
 E Câu đảo: "a recipe for plum cake and two tickets ... were inside the old piano".
 #FSS X
-P Had the captain ______ the second message before he turned north, the two ships would have met by noon, and the one that was sinking would have been found.
+P Had the captain ______ the second message before he turned north, the two ships would have met by noon, and the one that was sinking would have been found. He read it at breakfast on the following day, when there was nothing left to find but a few boards and an empty boat.
 + received
 - receive || "Had" + quá khứ phân từ, không dùng nguyên mẫu.
 - been receiving || Hành động nhận tin là một lần, không kéo dài.
 - to receive || "Had the captain to receive" không phải câu điều kiện.
 E Đảo ngữ của "If the captain had received..., the ships would have met".
 #FSS X
-P Like those of many composers who wrote for the stage, ______ The few that mention music at all were written to a copyist who had lost the second act.
+P Like those of many composers who wrote for the stage, ______ The few that mention music at all were written to a copyist who had lost the second act. Scholars who open them hoping to learn about his art have usually closed them by the second page.
 + Ferrand's letters are mostly about money.
 - Ferrand wrote letters that are mostly about money. || "those" (= letters) lại bị so với một con người.
 - the subject of Ferrand's letters is mostly money. || "those" bị so với "the subject".

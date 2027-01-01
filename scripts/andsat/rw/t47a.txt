@@ -121,21 +121,21 @@ Q Which choice most logically completes the text?
 - what has been sold for years. || Không bàn chuyện lâu năm.
 E Biển thì nghi ngờ được; miếng bánh vừa NẾM thì không.
 #BOU E
-P Peanut butter was not always cheap. In the early 1900s, it was served in the tearooms of New ______ ladies ate it on thin toast with watercress.
+P Peanut butter was not always cheap. In the early 1900s, it was served in the tearooms of New ______ ladies ate it on thin toast with watercress. Then farmers in the South began to grow many more peanuts, new machines did the grinding, and a food for the rich became a food for schoolchildren.
 + York, where
 - York where || Cần dấu phẩy trước mệnh đề bổ sung cho tên riêng.
 - York; where || Mệnh đề "where" không đứng sau dấu chấm phẩy.
 - York. Where || "Where ladies ate it..." đứng một mình là mảnh câu.
 E Tên riêng "New York" + mệnh đề "where" bổ sung → dấu phẩy.
 #BOU M
-P Joseph-Marie Jacquard built a loom that read its patterns from cards with holes in ______ a century and a half later, the first large computers were fed in the same way.
+P Joseph-Marie Jacquard built a loom that read its patterns from cards with holes in ______ a century and a half later, the first large computers were fed in the same way. The weavers of his own day were afraid that it would take away their work.
 + them;
 - them, || Dấu phẩy không nối được hai câu độc lập.
 - them || Hai câu dính liền.
 - them, and, || Không có dấu phẩy sau "and".
 E Hai câu độc lập → dấu chấm phẩy.
 #BOU M
-P John Muir, who could climb a tall tree in a storm just to feel it ______ that he had never understood why people were afraid of the wind.
+P John Muir, who could climb a tall tree in a storm just to feel it ______ that he had never understood why people were afraid of the wind. He held on near the top for hours and listened to the sound that each kind of tree made.
 + sway, wrote
 - sway wrote || Thiếu dấu phẩy đóng mệnh đề "who could climb...".
 - sway; wrote || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
@@ -149,21 +149,21 @@ P The rules of hide-and-seek are the same everywhere, but the number to which th
 - not, since, || "since" mở mệnh đề phụ, phá ý; dấu phẩy sau "since" cũng sai.
 E "but the number... is not [the same]" là mệnh đề đủ; câu sau nêu ví dụ → dấu hai chấm.
 #FSS M
-P My cousin keeps three hives on the roof of her building. The honey from all of them together ______ into six small jars, and she gives every one of them away.
+P My cousin keeps three hives on the roof of her building. The honey from all of them together ______ into six small jars, and she gives every one of them away. Her neighbors, who were afraid of the bees at first, now ask about them.
 + goes
 - go || Chủ ngữ "The honey" số ít.
 - going || Không phải động từ chia thì.
 - have gone || "have" đi với số nhiều.
 E Chủ ngữ "The honey" (không đếm được) → "goes"; "them" chỉ là cụm chen giữa.
 #FSS M
-P Ping-pong balls used to be white. Ever since televised games became popular, orange ones ______ as well, because they are easier to see against a pale shirt.
+P Ping-pong balls used to be white. Ever since televised games became popular, orange ones ______ as well, because they are easier to see against a pale shirt. Players had few complaints. A small white ball in front of a white shirt is hard to follow, and nobody wants to be hit on the nose.
 + have been used
 - were being used || "Ever since..." + tới nay cần hiện tại hoàn thành.
 - are being used || "Ever since" không đi với hiện tại tiếp diễn ở đây.
 - had been used || Không có mốc quá khứ nào sau đó.
 E "Ever since televised games became popular" → hiện tại hoàn thành: "have been used".
 #FSS H
-P Francisco Goya became deaf when he was forty-six. Shut off from the talk of the court where he had once been so popular, ______
+P Francisco Goya became deaf when he was forty-six. Shut off from the talk of the court where he had once been so popular, ______ He went on painting the rich for money. The other pictures, which were full of witches, wars, and giants, he kept in his own house.
 + he began to make pictures that no one had ordered.
 - his pictures were no longer made to order. || "his pictures" không bị điếc hay cách biệt.
 - pictures that no one had ordered began to be made by him. || "pictures" không bị cách biệt.

@@ -118,7 +118,7 @@ P A trading site can tell us what people owned more easily than it can tell us w
 - suggests that the chemical analysis was unreliable. || Không có lý do nghi ngờ phân tích.
 E Hạt có thể đổi tay qua nhiều cộng đồng trung gian. Vì vậy không chứng minh được một người đi trọn quãng đường.
 #BOU E
-P You do not have to go to a special shop to make these biscuits, and you will not need a machine. The recipe calls for three ingredients that are easy to ______ flour, butter, and sugar.
+P You do not have to go to a special shop to make these biscuits, and you will not need a machine. The recipe calls for three ingredients that are easy to ______ flour, butter, and sugar. Mix them with your hands, press the dough flat, and bake it until the edges begin to turn brown.
 + find:
 - find; || Sau chấm phẩy phải là mệnh đề độc lập.
 - find || Thiếu dấu giới thiệu danh sách.
@@ -160,7 +160,7 @@ P Builders of ships and bridges are always looking for metals that will last in 
 - it is more resistant || Lặp chủ ngữ, phá cấu trúc song song sau and.
 E "Is lighter... and more resistant": hai tính từ so sánh song song.
 #FSS H
-P More than fifty thousand kinds of spiders are known, and a great many of them wait for insects to fly into a web. Unlike most spiders, ______
+P More than fifty thousand kinds of spiders are known, and a great many of them wait for insects to fly into a web. Unlike most spiders, ______ The drop carries a scent that attracts male moths, and a moth that comes too close is caught and pulled in.
 + the bolas spider catches prey by swinging a sticky drop at the end of a thread.
 - the bolas spider's method of catching prey is to swing a sticky drop at the end of a thread. || So sánh nhện với "phương pháp".
 - a sticky drop at the end of a thread is what the bolas spider uses to catch prey. || So sánh nhện với "giọt keo".
@@ -192,6 +192,7 @@ N Kintsugi is a Japanese method of repairing broken pottery.
 N Cracks are filled with lacquer mixed with powdered gold.
 N The repaired cracks remain clearly visible.
 N Staple repair is an older method in which metal staples hold broken pieces together.
+N Both methods allow a broken bowl or cup to be used again.
 Q The student wants to describe what is distinctive about the appearance of pottery repaired with kintsugi. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Pottery repaired with kintsugi displays its cracks openly, in lines of lacquer mixed with powdered gold.
 - Kintsugi is a Japanese method of repairing pottery that has been broken, and staple repair is another method. || Không tả vẻ ngoài.

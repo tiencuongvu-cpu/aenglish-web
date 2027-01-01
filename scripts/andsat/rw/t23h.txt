@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Keita's claim?
 - Among people who had left a line, those with many people behind them were more likely to join it again on another day. || Nói về hôm khác, và chỉ xét người đã bỏ đi.
 E Phải giữ nguyên thời gian còn phải chờ, chỉ thay số người ĐỨNG SAU, rồi xem ai bỏ hàng.
 #COT H
-P "Mending Wall" is a 1914 poem by Robert Frost in which the speaker and his neighbor repair the wall between their farms. A student claims that the neighbor holds to an inherited belief without questioning it.
+P "Mending Wall" is a 1914 poem by Robert Frost in which the speaker and his neighbor repair the wall between their farms. A student claims that the neighbor holds to an inherited belief without questioning it. The two men meet every spring and walk along it, one on each side.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "He will not go behind his father's saying, / And he likes having thought of it so well / He says again, 'Good fences make good neighbors.'"
 - "Before I built a wall I'd ask to know / What I was walling in or walling out, / And to whom I was like to give offense." || Đây là NGƯỜI NÓI đang chất vấn, không phải ông hàng xóm.
@@ -121,49 +121,49 @@ Q Which choice most logically completes the text?
 - must be lowered until it is a little less than the oil is worth. || Họ đã bớt "a little" rồi mà vẫn lỗ.
 E Trung bình đúng, nhưng người thắng là người trả CAO nhất, tức người ước lượng lố nhiều nhất.
 #BOU H
-P The tuning fork—invented in 1711 by John Shore, who played the trumpet for the king and the ______ a note so pure that it can be used to test a doctor's hearing or a pianist's patience.
+P The tuning fork—invented in 1711 by John Shore, who played the trumpet for the king and the ______ a note so pure that it can be used to test a doctor's hearing or a pianist's patience. It was made for musicians and is now found in every hospital.
 + lute for himself—gives
 - lute for himself, gives || Phần chèn mở bằng gạch ngang thì phải đóng bằng gạch ngang.
 - lute for himself gives || Thiếu dấu đóng phần chèn.
 - lute for himself; gives || Chấm phẩy tách chủ ngữ "The tuning fork" khỏi động từ "gives".
 E Cặp gạch ngang: "The tuning fork—...—gives a note so pure".
 #BOU H
-P The treaty ended the war in December, as every textbook ______ the textbooks leave out is that the two armies went on fighting for six more weeks because nobody had told them.
+P The treaty ended the war in December, as every textbook ______ the textbooks leave out is that the two armies went on fighting for six more weeks because nobody had told them. Men were killed in January over a line that had already been drawn in ink in another country.
 + says. What
 - says, what || "What the textbooks leave out is that..." là một câu trọn: comma splice.
 - says what || Thiếu dấu; người đọc hiểu nhầm "says what".
 - says; and what || Đã có chấm phẩy thì "and" thừa và làm gãy nhịp hai câu độc lập.
 E "What the textbooks leave out" là chủ ngữ của câu thứ hai, động từ là "is".
 #BOU H
-P Neither the mayor nor the engineer who had sworn to the newspapers that the new bridge would ______ willing to be the first to walk across it.
+P Neither the mayor nor the engineer who had sworn to the newspapers that the new bridge would ______ willing to be the first to walk across it. A crowd stood waiting on both banks. In the end it was a goat that went over first, and nobody has ever said who untied it.
 + hold was
 - hold, was || Không tách chủ ngữ với động từ bằng một dấu phẩy.
 - hold; was || Phần sau chấm phẩy không phải mệnh đề độc lập.
 - hold: was || Dấu hai chấm cũng cắt chủ ngữ khỏi động từ.
 E Mệnh đề "who had sworn... hold" là thiết yếu, không có phẩy mở nên không có phẩy đóng.
 #BOU X
-P The inspector, who had expected to be offered money, was offered a chair ______ it was the first time in eleven years, he wrote in his report, that anyone in the building had noticed that he limped.
+P The inspector, who had expected to be offered money, was offered a chair ______ it was the first time in eleven years, he wrote in his report, that anyone in the building had noticed that he limped. He did not say in it whether the building had passed.
 + instead;
 - instead, || "it was the first time..." là mệnh đề độc lập: comma splice.
 - instead || Thiếu dấu câu giữa hai mệnh đề độc lập.
 - instead, and, || Dấu phẩy sau "and" sai.
 E Hai mệnh đề độc lập: "The inspector... was offered a chair instead" và "it was the first time...".
 #FSS H
-P Beneath the wooden floor of the old theater, among the pipes and the forgotten umbrellas, ______ a row of clay jars that was put there four hundred years ago to improve the sound of the actors' voices.
+P Beneath the wooden floor of the old theater, among the pipes and the forgotten umbrellas, ______ a row of clay jars that was put there four hundred years ago to improve the sound of the actors' voices. Nobody knew of them until the floor was taken up last year.
 + lies
 - lie || Chủ ngữ là "a row", số ít, đứng SAU động từ.
 - have lain || Số nhiều, sai với "a row".
 - lying || Không phải động từ chia thì.
 E Câu đảo: "a row of clay jars ... lies beneath the floor"; "was put" cũng cho thấy số ít.
 #FSS H
-P With one engine silent and the light going, the pilot had only two choices, to land in a field that she could not see or ______ for a lake that she could.
+P With one engine silent and the light going, the pilot had only two choices, to land in a field that she could not see or ______ for a lake that she could. She had about a minute in which to decide. She chose the water, and she was pulled out of it by two men who had been fishing.
 + to make
 - making || Phải song song với "to land".
 - made || Không song song, và biến thành hành động đã xảy ra.
 - she would make || Mệnh đề không song song với nguyên mẫu "to land".
 E Hai lựa chọn song song: "to land... or to make for...".
 #FSS X
-P Long dismissed by experts as a copy, ______ The cleaner's own signature, which is on the back, was discovered a year later and has caused more argument than the painter's.
+P Long dismissed by experts as a copy, ______ The cleaner's own signature, which is on the back, was discovered a year later and has caused more argument than the painter's. Neither of the two is clearly written, and only one of them was ever paid for.
 + the portrait proved to be signed when it was cleaned in 1998.
 - a signature was found on the portrait when it was cleaned in 1998. || Thứ bị coi là bản sao là bức tranh, không phải chữ ký.
 - the cleaning of the portrait in 1998 revealed a signature. || Việc lau chùi không phải bản sao.

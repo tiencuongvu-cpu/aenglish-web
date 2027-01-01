@@ -75,7 +75,7 @@ Q Based on the text, which statement about the two families is most strongly sup
 - They still disagree about whether the land was worth the money that was spent on it. || Không phải điều họ bất đồng.
 E "who tell the story together" = nay thân thiện; "disagree about only one thing" = KẾT THÚC thế nào.
 #COT H
-P Some flowers close at night. Botanist Lidia Kowalczyk proposes that they do so to keep their pollen dry, since pollen that is wet with dew sticks together and is not easily carried off by bees.
+P Some flowers close at night. They open again in the morning, when insects begin to fly. Botanist Lidia Kowalczyk proposes that they do so to keep their pollen dry, since pollen that is wet with dew sticks together and is not easily carried off by bees.
 Q Which finding, if true, would most directly support Kowalczyk's proposal?
 + Flowers that were held open at night lost fewer grains of pollen to bees the next morning than flowers that had closed, except on nights without dew.
 - Flowers that were held open at night were visited by as many bees the next morning as flowers that had closed, even on nights without dew. || Số ong đến như nhau, không cho biết phấn có bị ướt hay không.
@@ -84,7 +84,7 @@ Q Which finding, if true, would most directly support Kowalczyk's proposal?
 E Mở cả đêm thì phấn dính, ong mang đi ít; đêm KHÔNG sương thì không khác: đúng cơ chế bà nêu.
 K Chữ "except on nights without dew" là phần đắt nhất: bỏ sương đi thì hiệu ứng mất.
 #COT M
-P "A Dream Within a Dream" is an 1849 poem by Edgar Allan Poe. A student claims that, in the poem, the speaker is in despair because he cannot hold on to what is passing away.
+P "A Dream Within a Dream" is an 1849 poem by Edgar Allan Poe. A student claims that, in the poem, the speaker is in despair because he cannot hold on to what is passing away. He is standing on a beach beside rough water, with grains of sand in his hand.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "O God! Can I not grasp / Them with a tighter clasp? / O God! can I not save / One from the pitiless wave?"
 - "Take this kiss upon the brow! / And, in parting from you now, / Thus much let me avow" || Lời chia tay, chưa có tuyệt vọng vì không giữ được.
@@ -122,7 +122,7 @@ Q Which choice most logically completes the text?
 - allowed families to spend less time eating together. || Không nói tới bữa ăn chung.
 E Giữ được thì cũng quên được → vứt nhiều hơn: người ta bớt CẨN THẬN.
 #BOU M
-P Neurologist Oliver Sacks described patients whose cases were so strange that some readers took them for ______ music teacher, for example, could sing beautifully but tried to pick up his wife's head, believing that it was his hat.
+P Neurologist Oliver Sacks described patients whose cases were so strange that some readers took them for ______ music teacher, for example, could sing beautifully but tried to pick up his wife's head, believing that it was his hat. Sacks wrote about them with great kindness.
 + fiction. One
 - fiction, one || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - fiction one || Hai câu dính liền.
@@ -136,7 +136,7 @@ P The tower that stands in the middle of the lake, and that appears on every pos
 - region, it was not || "it" thành chủ ngữ thừa bên cạnh "The tower".
 E "The tower that stands..., [and that appears on every postcard of the region], was not built...": đủ hai dấu phẩy.
 #BOU M
-P Ancient Egyptian workers cut each obelisk from a single piece of stone. The largest one ever attempted still lies in the ground near ______ cracked before the workers could free it.
+P Ancient Egyptian workers cut each obelisk from a single piece of stone. The largest one ever attempted still lies in the ground near ______ cracked before the workers could free it. Visitors can still see the marks of the tools that were used on it.
 + Aswan, for it
 - Aswan, it || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - Aswan it || Hai câu dính liền.
@@ -150,21 +150,21 @@ P Anyone who has watched a pot of soup cool has seen the ______ on the surface a
 - process: the patterns, || Dấu phẩy sau "patterns" cắt chủ ngữ khỏi cụm bổ nghĩa và động từ.
 E Vế sau nói rõ "the process" là gì: dấu hai chấm.
 #FSS M
-P What surprised the engineers most about the ancient bridges ______ not their size but the fact that no mortar had been used to hold the stones together.
+P What surprised the engineers most about the ancient bridges ______ not their size but the fact that no mortar had been used to hold the stones together. Each block had been cut so exactly that its own weight held it in place. A knife could not be pushed between them. The engineers went home with many new drawings.
 + was
 - were || Chủ ngữ là mệnh đề "What surprised the engineers..." (số ít); "bridges" nằm trong cụm "about".
 - have been || Số nhiều, sai với chủ ngữ.
 - being || Không phải động từ chia thì.
 E Mệnh đề "What..." làm chủ ngữ → số ít: "was".
 #FSS H
-P The orchestra would have played outdoors that evening if the wind ______ strong enough to blow the music off the stands, as it had done the year before.
+P The orchestra would have played outdoors that evening if the wind ______ strong enough to blow the music off the stands, as it had done the year before. Instead they moved into a school hall, where half of the audience had to stand. Nobody left, and the windows were opened so that people in the street could listen too.
 + had not been
 - would not have been || Mệnh đề "if" không dùng "would".
 - is not || "would have played" (trái thực tế trong quá khứ) đòi quá khứ hoàn thành ở vế "if".
 - has not been || Hiện tại hoàn thành không dùng ở điều kiện trái với quá khứ.
 E Điều kiện loại ba: "would have played... if the wind had not been".
 #FSS H
-P Both of the letters were signed with the name of the king, and for centuries nobody doubted that they were his. By comparing the handwriting in the two letters, ______
+P Both of the letters were signed with the name of the king, and for centuries nobody doubted that they were his. By comparing the handwriting in the two letters, ______ The real author seems to have been a clerk who wanted a better house.
 + scholars determined that the king had not written either of them himself.
 - it was determined by scholars that the king had written neither of them himself. || "it" không phải người so sánh.
 - the king was found by scholars to have written neither of them himself. || Nhà vua không so nét chữ.

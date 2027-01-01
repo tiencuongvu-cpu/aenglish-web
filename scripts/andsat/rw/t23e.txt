@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - The words "once in a blue moon" were first used after a volcano threw dust into the air. || Đoạn không nói câu ấy ra đời từ núi lửa.
 E Hai nửa nối bằng "But": "blue moon" theo tên gọi thì không xanh, còn bụi núi lửa từng làm trăng xanh thật.
 #COT E
-P Coconut trees grow on beaches all over the Pacific, even on small islands that are far from any other land. Biologist Mele Taufa claims that some of these trees grew from coconuts that had floated there across the sea.
+P A coconut is light, and its shell keeps out water. Coconut trees grow on beaches all over the Pacific, even on small islands that are far from any other land. Biologist Mele Taufa claims that some of these trees grew from coconuts that had floated there across the sea.
 Q Which finding, if true, would most directly support Taufa's claim?
 + Coconuts that had been in seawater for a hundred days grew into trees when they were planted.
 - Coconuts that were kept in a dry room for a hundred days were too hard to open by hand. || Phòng khô không giống mặt biển.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Taufa's claim?
 - Coconut trees grew better on a beach than they did on a high mountain. || Nói nơi mọc tốt, không nói chuyện trôi biển.
 E Muốn tin dừa trôi biển rồi mọc thì cần biết: ngâm nước biển lâu mà vẫn mọc được.
 #COT M
-P "The Tyger" is a 1794 poem by William Blake. A student claims that the speaker wonders whether the maker of the fierce tiger also made gentle animals.
+P "The Tyger" is a 1794 poem by William Blake. A student claims that the speaker wonders whether the maker of the fierce tiger also made gentle animals. The speaker never answers the question. The poem was printed in a book that also holds a much softer poem about a lamb.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Did he smile his work to see? / Did he who made the Lamb make thee?"
 - "Tyger Tyger, burning bright, / In the forests of the night" || Chỉ tả con hổ.
@@ -120,49 +120,49 @@ Q Which choice most logically completes the text?
 - it had left out people who came to the park at eleven. || Đúng giờ ấy thì ông đếm đủ.
 E Cả lớp ra công viên, "but never at eleven": lúc đếm thì trẻ em đang ở trường.
 #BOU E
-P Table tennis began in England as a game for rainy ______ hit a ball made of cork across the dinner table, with a row of books for a net.
+P Table tennis began in England as a game for rainy ______ hit a ball made of cork across the dinner table, with a row of books for a net. The plastic ball came later, and so did the net, the rubber on the bats, and the long rallies of today.
 + evenings. Players
 - evenings, players || Hai câu độc lập nối bằng phẩy: comma splice.
 - evenings players || Thiếu dấu câu.
 - evenings, and, players || Dấu phẩy sau "and" sai.
 E "Players hit a ball..." là câu mới: dấu chấm và viết hoa.
 #BOU E
-P An avocado tree can live for hundreds of ______ it may not give any fruit for the first ten.
+P An avocado tree can live for hundreds of ______ it may not give any fruit for the first ten. Gardeners who are in a hurry buy a young tree onto which a branch from an older one has been joined. That one may bear fruit in three.
 + years, but
 - years but, || Dấu phẩy phải đứng TRƯỚC "but".
 - years, || Hai mệnh đề độc lập chỉ nối bằng phẩy: comma splice.
 - years || Thiếu cả dấu lẫn từ nối.
 E Hai mệnh đề độc lập nối bằng ", but".
 #BOU M
-P The American inventor ______ built her first dishwasher because she was tired of finding broken plates, sold many of the machines to hotels.
+P The American inventor ______ built her first dishwasher because she was tired of finding broken plates, sold many of the machines to hotels. She once said that if nobody else was going to invent a machine to wash the dishes, she would do it herself.
 + Josephine Cochrane, who
 - Josephine Cochrane who || Mở phần chèn phải có phẩy, vì phía sau có dấu phẩy đóng ("plates,").
 - Josephine Cochrane; who || Chấm phẩy không đứng trước mệnh đề quan hệ.
 - Josephine Cochrane. Who || Cắt câu thành hai mảnh không trọn.
 E Phần "who built... plates" được đóng bằng dấu phẩy sau "plates", nên cũng phải mở bằng dấu phẩy.
 #BOU M
-P When a geode is broken ______ looked like a plain round stone turns out to be full of purple crystals.
+P When a geode is broken ______ looked like a plain round stone turns out to be full of purple crystals. They grew there very slowly, as water carrying tiny amounts of minerals passed through the hollow space inside. This may have taken millions of years.
 + open, what
 - open; what || Trước chấm phẩy phải là mệnh đề độc lập, "When..." thì không.
 - open. What || "When a geode is broken open." chỉ là mảnh câu.
 - open what || Thiếu phẩy sau mệnh đề phụ đứng đầu câu.
 E Mệnh đề phụ "When..." đứng đầu, sau nó là dấu phẩy.
 #FSS E
-P The two old dogs that live at the fire station near our school ______ every time the bell rings.
+P The two old dogs that live at the fire station near our school ______ every time the bell rings. We can hear them from our classroom, and our teacher has learned to stop talking until they have finished. Nobody minds the rest, and some of us wave at the trucks.
 + howl
 - howls || Chủ ngữ "dogs" số nhiều, không phải "station" hay "school".
 - howling || Không phải động từ chia thì.
 - has howled || "has" dùng cho số ít.
 E Bỏ phần giữa: "The two old dogs ... howl".
 #FSS E
-P A seahorse is a poor swimmer. It curls its tail around a piece of sea grass so that the water cannot carry ______ away.
+P A seahorse is a poor swimmer. It curls its tail around a piece of sea grass so that the water cannot carry ______ away. It eats by sucking tiny animals into its long mouth, and it can do this without moving from its place.
 + it
 - them || "A seahorse" là số ít.
 - one || Cần đại từ chỉ đúng con cá ngựa ấy.
 - those || Số nhiều, sai với "A seahorse".
 E Đại từ thay cho "A seahorse" (its tail): it.
 #FSS M
-P Tired and hungry after nine hours on the mountain, ______ Their guide covered them with blankets and ate the soup himself.
+P Tired and hungry after nine hours on the mountain, ______ Their guide covered them with blankets and ate the soup himself. He said later that it was the quietest dinner he had ever had. In the morning they could not remember how they had come down.
 + the climbers fell asleep at the table.
 - the soup was not touched by the climbers. || Thành ra món súp mệt và đói.
 - there was nobody who wanted the soup. || "there" không thể mệt và đói.

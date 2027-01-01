@@ -135,7 +135,7 @@ Q Which choice most logically completes the text?
 E Mùa hè điệu nhảy sai cũng không sao (hoa khắp nơi); đầu xuân thì thiệt hại lớn: điệu nhảy chỉ cần khi thức ăn KHÓ tìm.
 K So hai mùa: cùng một can thiệp, kết quả khác nhau. Điều khác giữa hai mùa (hoa nhiều/ít) chính là lời giải thích.
 #BOU H
-P Neither of the two explanations that are usually given for the leaning of the chimney, that the ground is soft and that the builder was ______ the fact that it leans uphill.
+P Neither of the two explanations that are usually given for the leaning of the chimney, that the ground is soft and that the builder was ______ the fact that it leans uphill. The mason who was asked to settle the matter suggested that it had simply grown tired of the view.
 + drunk, accounts for
 - drunk accounts for || Phần chèn "that the ground is soft and that..." mở bằng phẩy phải đóng bằng phẩy.
 - drunk; accounts for || Chấm phẩy tách chủ ngữ "Neither" khỏi động từ.
@@ -151,7 +151,7 @@ P The wolverine is not large, and there is nothing in its appearance to explain 
 E "which is ten times as heavy and has found the dead elk first" chen giữa hai dấu phẩy: "a bear, ..., should look at it".
 K Mệnh đề "which" có hai động từ (is, has found) nên dài. Nó chỉ kết thúc ở "first", ngay trước "should look".
 #BOU H
-P A palindrome reads the same in both ______ that has never helped anyone to understand one, but that has kept a certain kind of person happy on long journeys.
+P A palindrome reads the same in both ______ that has never helped anyone to understand one, but that has kept a certain kind of person happy on long journeys. The longest ones make very little sense, and nobody who loves them has ever minded.
 + directions, a property
 - directions. A property || Phần sau không có động từ chính: mảnh câu.
 - directions; a property || Chấm phẩy cần mệnh đề độc lập phía sau; "a property that..." chỉ là cụm danh từ.
@@ -159,7 +159,7 @@ P A palindrome reads the same in both ______ that has never helped anyone to und
 E "a property that has never..." là cụm danh từ giải thích cho cả mệnh đề trước: nối bằng dấu phẩy.
 K Kiểm phần sau có động từ chính không: "has helped", "has kept" đều nằm trong mệnh đề "that". Vậy chưa phải câu.
 #BOU X
-P In his will, the old man left his boat to his son; his tools, which were worth more than the ______ and to the neighbor who had not spoken to him since 1988, a letter.
+P In his will, the old man left his boat to his son; his tools, which were worth more than the ______ and to the neighbor who had not spoken to him since 1988, a letter. The neighbor has never told anyone what it said.
 + boat, to his daughter;
 - boat, to his daughter, || Các mục trong danh sách ngăn bằng chấm phẩy ("his son; his tools"), nên trước "and" cũng phải là chấm phẩy.
 - boat to his daughter; || Mệnh đề "which were worth more than the boat" phải đóng bằng phẩy.
@@ -167,7 +167,7 @@ P In his will, the old man left his boat to his son; his tools, which were worth
 E Ba mục: "his boat to his son; his tools, which..., to his daughter; and to the neighbor..., a letter".
 K Hai việc: đóng mệnh đề "which" bằng phẩy, rồi ngăn mục hai với mục ba bằng chấm phẩy theo kiểu đã dùng ở mục một.
 #FSS X
-P That the two scientists had been working on the same problem for nine years, in the same building, and on floors that were joined by a single flight of stairs, ______ known to neither of them.
+P That the two scientists had been working on the same problem for nine years, in the same building, and on floors that were joined by a single flight of stairs, ______ known to neither of them. They met at a prize ceremony in another country, where each had come to hear the other.
 + was
 - were || Chủ ngữ là cả mệnh đề "That the two scientists had been working...", tính là số ít.
 - being || Không phải động từ chia thì.
@@ -175,7 +175,7 @@ P That the two scientists had been working on the same problem for nine years, i
 E Mệnh đề "That ..." làm chủ ngữ thì động từ ở số ít: "That ... was known to neither of them".
 K Không danh từ nào gần đó (scientists, floors, stairs) là chủ ngữ. Thay cả mệnh đề bằng "This": "This was known to neither".
 #FSS H
-P Famous in her own time for a novel that nobody now reads, ______ for a letter of complaint to the railway company, which is printed in every anthology of comic prose.
+P Famous in her own time for a novel that nobody now reads, ______ for a letter of complaint to the railway company, which is printed in every anthology of comic prose. The company framed the original, and it has never answered it.
 + she is remembered today
 - posterity remembers her || "posterity" không phải người nổi tiếng vì tiểu thuyết.
 - her reputation rests today || "her reputation" không phải người "Famous in her own time".
@@ -183,7 +183,7 @@ P Famous in her own time for a novel that nobody now reads, ______ for a letter 
 E "Famous in her own time" tả người phụ nữ ấy: "she" phải là chủ ngữ ngay sau dấu phẩy.
 K "her reputation" rất giống đúng về ý. Nhưng người nổi tiếng là "she", không phải "danh tiếng của bà".
 #FSS H
-P The clause in the lease to which the tenants' lawyer drew the attention of the court, and which had been copied from one lease to the next since 1870, ______ the landlord to supply hay.
+P The clause in the lease to which the tenants' lawyer drew the attention of the court, and which had been copied from one lease to the next since 1870, ______ the landlord to supply hay. He has not kept an animal of any kind, and neither have they.
 + requires
 - require || Chủ ngữ là "The clause", số ít.
 - requiring || Không phải động từ chia thì.

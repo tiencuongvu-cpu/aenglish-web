@@ -126,7 +126,7 @@ P It was the last day of a long walk over the mountains, and nobody had spoken f
 - dark, and, || Dấu phẩy thừa sau "and".
 E Hai câu đầy đủ, không có liên từ: chấm phẩy.
 #BOU E
-P If you are staying near the harbor, ask for the square with the stone lion. Everyone in town does the week's shopping there. The market sells fresh ______ bread, and flowers every morning except Monday.
+P If you are staying near the harbor, ask for the square with the stone lion. Everyone in town does the week's shopping there. The market sells fresh ______ bread, and flowers every morning except Monday. Most of the people who sell there have known one another since they were children, and they close at noon.
 + fish,
 - fish || Danh sách ba món cần phẩy sau món đầu.
 - fish; || Danh sách đơn giản dùng phẩy, không dùng chấm phẩy.
@@ -140,35 +140,35 @@ P Hollywood is not the only place where hundreds of films are made every year, a
 - city, it || Thừa chủ ngữ: Lagos ... it is.
 E "Nigeria's largest city" là phần chú thích cho Lagos, cần phẩy hai đầu.
 #BOU M
-P The storm reached the coast a little after midnight. In the small hospital on the hill, two operations were still going on. When the power went ______ the nurses switched on the lamps that they kept for storms.
+P The storm reached the coast a little after midnight. In the small hospital on the hill, two operations were still going on. When the power went ______ the nurses switched on the lamps that they kept for storms. Nobody in either room stopped working for more than a few seconds.
 + out,
 - out || Mệnh đề phụ đứng trước cần dấu phẩy.
 - out; || Mệnh đề "When..." không độc lập.
 - out. || Tạo câu cụt bắt đầu bằng When.
 E Mệnh đề When đứng đầu câu, ngăn bằng dấu phẩy.
 #FSS E
-P My aunt has never owned an alarm clock. An old apple tree stands just outside her bedroom window. The bird in the top branches ______ every morning at five o'clock.
+P My aunt has never owned an alarm clock. An old apple tree stands just outside her bedroom window. The bird in the top branches ______ every morning at five o'clock. She says that she has not been late for work in eleven years, and that she always leaves a few apples on the tree to thank it.
 + sings
 - sing || Chủ ngữ là bird, số ít; "branches" chỉ gây nhiễu.
 - singing || Không phải động từ chia.
 - have sung || Sai số: bird has sung.
 E Bỏ "in the top branches": The bird sings.
 #FSS M
-P We had planned the journey for months. The bags were by the door, the taxi was on its way, and then everything went wrong. Neither of my sisters could find ______ passport on the morning of the trip.
+P We had planned the journey for months. The bags were by the door, the taxi was on its way, and then everything went wrong. Neither of my sisters could find ______ passport on the morning of the trip. We found both of them an hour later in the pocket of a coat.
 + her
 - their || Trong đề SAT, "Neither" là số ít nên đại từ số ít.
 - they're || They're = they are.
 - hers || Hers đứng một mình, không đi trước danh từ.
 E Chủ ngữ là Neither (số ít, nữ), cần tính từ sở hữu số ít: her.
 #FSS M
-P A small museum beside the river shows how people lived here two hundred years ago, when everyone worked in the mills. The museum's guides know a great deal about ______ history, and several were born there.
+P A small museum beside the river shows how people lived here two hundred years ago, when everyone worked in the mills. The museum's guides know a great deal about ______ history, and several were born there. On Sundays one of them starts the old machines, which are very loud.
 + the town's
 - the towns || Danh từ số nhiều không có sở hữu.
 - the towns' || Số nhiều sở hữu, nhưng "there" chỉ một thị trấn.
 - the town || Thiếu dấu sở hữu trước history.
 E Một thị trấn + sở hữu: town's.
 #TRA E
-P Bamboo grows remarkably fast. ______ some kinds can grow almost a meter in a single day. People who live near a grove sometimes say that they can hear it growing on a warm night after rain.
+P Bamboo grows remarkably fast. ______ some kinds can grow almost a meter in a single day. People who live near a grove sometimes say that they can hear it growing on a warm night after rain. Its fast growth makes it a useful material for builders and for people who make paper.
 + In fact,
 - However, || Câu sau củng cố câu trước, không đối lập.
 - Instead, || Không có sự thay thế.
@@ -194,6 +194,8 @@ N Players use their feet, knees, chests, and heads.
 N They hit a ball over a net.
 N The ball was traditionally woven from rattan.
 N Volleyball players use their hands.
+N Both sports are played in many countries today.
+N A sepak takraw team usually has three players on the court.
 Q The student wants to emphasize a difference between sepak takraw and volleyball. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Volleyball players use their hands, but sepak takraw players use their feet, knees, chests, and heads.
 - Sepak takraw is a sport played in Southeast Asia with a ball that was traditionally woven from rattan. || Không nhắc volleyball.

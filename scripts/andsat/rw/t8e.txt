@@ -162,7 +162,7 @@ P By the time the fire truck arrived, the neighbors ______ the fire out with buc
 - have put || Hiện tại hoàn thành không đi với mốc quá khứ.
 E Dập lửa xong TRƯỚC khi xe tới: had put.
 #FSS M
-P The boat had turned over, but the shore was not far away. It was the last night of the camping trip. Swimming across the cold lake at night, ______
+P The boat had turned over, but the shore was not far away. It was the last night of the camping trip. Swimming across the cold lake at night, ______ Their leader swam behind them and counted heads the whole way. An hour later they were all sitting around it in blankets, laughing and drinking hot soup.
 + the scouts could see the campfire on the far shore.
 - the campfire could be seen on the far shore. || Lửa trại không bơi.
 - there was a campfire on the far shore. || "There" không bơi.
@@ -207,6 +207,8 @@ N It is woven in narrow strips that are sewn together.
 N Each pattern has a name and a meaning.
 N Gold stands for wealth.
 N Green stands for growth.
+N People wear kente at weddings and other celebrations.
+N Weavers often learn the work from their fathers.
 Q The student wants to give an example of how the colors of kente carry meaning. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + In kente, a cloth made in Ghana, the color gold stands for wealth.
 - In kente, narrow strips of cloth are woven and then sewn together. || Nói về cách dệt.

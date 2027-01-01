@@ -127,7 +127,7 @@ Q Which choice most logically completes the text?
 - it is able to drive the black snail away from them. || Ngược: ốc đen đuổi ốc xám.
 E Chỗ ướt tốt hơn cho ốc xám, nhưng bị ốc đen chiếm: nó ở chỗ khô vì đó là nơi KHÔNG CÓ đối thủ.
 #BOU X
-P Maps have sometimes grown more accurate by losing things. What the explorers took for a range of mountains, and drew with great care on a map that misled other sailors for a ______ a bank of cloud.
+P Maps have sometimes grown more accurate by losing things. What the explorers took for a range of mountains, and drew with great care on a map that misled other sailors for a ______ a bank of cloud. The mountains stayed in the atlas for eighty more years.
 + century, was
 - century was || Phần chen "and drew... for a century" mở bằng dấu phẩy phải đóng bằng dấu phẩy.
 - century; was || Dấu chấm phẩy cắt chủ ngữ khỏi "was".
@@ -150,14 +150,14 @@ P Not all of the advice that our great-grandmothers followed has been confirmed 
 E Câu trước đã trọn vẹn ("gives three rules"), sau đó là danh sách ba quy tắc → dấu hai chấm.
 K Thử xem phần sau có đứng một mình được không. Không → loại dấu chấm và chấm phẩy.
 #BOU H
-P Glass does not rust, rot, or burn at any ordinary temperature, and a bottle that is thrown into the sea today will still be there in a thousand ______ as a polished green pebble, perhaps, but there.
+P Glass does not rust, rot, or burn at any ordinary temperature, and a bottle that is thrown into the sea today will still be there in a thousand ______ as a polished green pebble, perhaps, but there. Archaeologists are grateful for this, and everyone else should perhaps be careful.
 + years,
 - years; || Phần sau ("as a polished green pebble...") không phải mệnh đề độc lập.
 - years. || "as a polished green pebble, perhaps, but there" đứng một mình là mảnh câu.
 - years || Cần dấu phẩy để tách phần bổ sung, và để "a thousand years as a pebble" không bị đọc liền.
 E Phần bổ sung không có động từ chính, gắn vào cuối câu bằng dấu phẩy.
 #FSS X
-P The river had been in the building for two days and nights. Not until the last of the floodwater had drained from the cellars ______ how much of the library had been saved by the two night porters.
+P The river had been in the building for two days and nights. Not until the last of the floodwater had drained from the cellars ______ how much of the library had been saved by the two night porters. They had carried the oldest books up by candlelight, two at a time.
 + did anyone realize
 - anyone realized || "Not until..." đứng đầu câu: phải đảo trợ động từ lên trước chủ ngữ.
 - that anyone realized || "that" biến vế chính thành mệnh đề phụ: câu thiếu động từ chính.
@@ -172,7 +172,7 @@ P An expert who had come to look at the roof happened to glance at the walls. Th
 - being discovered || Không phải động từ chia thì: câu thiếu vị ngữ.
 E Bỏ phần chen: "The value... was discovered only after the school had sold them."
 #FSS X
-P Reporters were always hoping for a speech about courage or the future of aviation. Amelia Earhart, when asked why she wished to fly across the Atlantic alone, ______
+P Reporters were always hoping for a speech about courage or the future of aviation. Amelia Earhart, when asked why she wished to fly across the Atlantic alone, ______ In May 1932 she did it, in a small red plane, and she landed in a field in Northern Ireland after about fifteen hours.
 + said only that she wanted to.
 - her answer was only that she wanted to. || "Amelia Earhart" bị bỏ lơ, không có động từ.
 - and she said only that she wanted to. || "and she" làm "Amelia Earhart" mất động từ.

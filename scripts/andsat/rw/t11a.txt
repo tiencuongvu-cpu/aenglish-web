@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Whitlock's conclusion over
 - When the basement of the second building was repainted and better lit, its residents used the bins slightly more often than they had before. || Đổi độ tiện nghi, không đổi việc người khác có nhìn thấy hay không.
 E Giữ nguyên NGƯỜI, đổi CHỖ thùng: nếu hành vi đổi theo thì nguyên nhân là chỗ dễ bị nhìn thấy, không phải loại người ở đó.
 #COT M
-P Emma is an 1815 novel by Jane Austen. A student claims that Austen presents Emma Woodhouse as a person whose fortunate circumstances have given her too high an opinion of herself.
+P Emma is an 1815 novel by Jane Austen. A student claims that Austen presents Emma Woodhouse as a person whose fortunate circumstances have given her too high an opinion of herself. Emma is young and lives with her father in a large house in an English village, where almost everyone admires her.
 Q Which quotation from Emma most effectively illustrates the student's claim?
 + "The real evils, indeed, of Emma's situation were the power of having rather too much her own way, and a disposition to think a little too well of herself"
 - "She was the youngest of the two daughters of a most affectionate, indulgent father" || Nêu hoàn cảnh, chưa nói cô tự đánh giá cao mình.

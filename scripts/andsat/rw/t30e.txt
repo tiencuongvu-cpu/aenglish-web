@@ -92,7 +92,7 @@ Q Which finding, if true, would most directly support the director's claim?
 E Lời bà có hai nửa: nhìn LÂU hơn, và THẤY ít hơn ngoài những gì giọng nói chỉ. Chỉ một kết quả có đủ hai.
 K Chia nhận định làm ba mảnh: longer / see less / only where the voice tells them. Dò từng mảnh.
 #COT H
-P Richard III is a play by William Shakespeare from about 1593. In the play, Richard murders his way to the throne of England. A student claims that Richard presents his own wickedness as something that he has chosen.
+P Richard III is a play by William Shakespeare from about 1593. In the play, Richard murders his way to the throne of England. A student claims that Richard presents his own wickedness as something that he has chosen. He was born with a twisted back, and he tells the audience that he was not made for love.
 Q Which quotation from the play, spoken by Richard, most effectively illustrates the student's claim?
 + "And therefore, since I cannot prove a lover / To entertain these fair well-spoken days, / I am determined to prove a villain"
 - "Now is the winter of our discontent / Made glorious summer by this son of York" || Nói về chiến thắng của nhà York.
@@ -134,7 +134,7 @@ Q Which choice most logically completes the text?
 E Hàng dài → tự cắt tóc → quen → không quay lại dù hết hàng: họ nhận ra không cần thợ nào cả.
 K Câu cuối tóm lại câu trước: "they could do without a barber". Diễn nó thành mốc thời gian sau "until".
 #BOU M
-P The accordion is heavy, loud, and hard to ______ sailors took it all over the world, because it was the only instrument that could be a whole band.
+P The accordion is heavy, loud, and hard to ______ sailors took it all over the world, because it was the only instrument that could be a whole band. Many of them played it badly, but at the end of a long day nobody on board seemed to mind.
 + tune. Still,
 - tune, still, || Hai câu độc lập nối bằng dấu phẩy: comma splice.
 - tune still, || Thiếu dấu câu giữa hai câu.
@@ -149,7 +149,7 @@ P A book on stuttering that the speech teacher had been told would help her stud
 E Câu đầu kết thúc ở "a person who stuttered"; "She bought..." là câu mới: dùng dấu chấm.
 K Câu đầu dài với bốn mệnh đề phụ, nhưng vẫn là một câu trọn: "A book ... turned out to have been written by someone...".
 #BOU H
-P What the audience at the theater took for a clever trick of the ______ in fact a real fire, and it was put out by the second violin.
+P What the audience at the theater took for a clever trick of the ______ in fact a real fire, and it was put out by the second violin. People clapped for a full minute. The actors, who were quite wet, bowed and went on from the next line.
 + lighting was
 - lighting, was || Không đặt dấu phẩy giữa chủ ngữ (cả mệnh đề "What ... lighting") và động từ.
 - lighting; was || Chấm phẩy tách chủ ngữ khỏi động từ.
@@ -157,14 +157,14 @@ P What the audience at the theater took for a clever trick of the ______ in fact
 E Chủ ngữ là cả mệnh đề "What the audience ... took for a clever trick of the lighting", đi liền với "was".
 K Chủ ngữ dài không cần dấu phẩy để nghỉ. Thử thay cả mệnh đề bằng "It": "It was in fact a real fire".
 #BOU M
-P The jeweler kept three things in the safe: his grandmother's ring, a letter that he had never ______ sandwich, which nobody has been able to explain.
+P The jeweler kept three things in the safe: his grandmother's ring, a letter that he had never ______ sandwich, which nobody has been able to explain. He shows it to new assistants on their first day. Some think that it is a test, and one of them offered to throw it away.
 + opened, and a
 - opened; and a || Danh sách đang ngăn bằng dấu phẩy, không phải chấm phẩy.
 - opened and, a || Dấu phẩy phải đứng trước "and".
 - opened. And a || Tách ra thì "And a sandwich" là mảnh câu.
 E Ba mục: "his grandmother's ring, a letter ..., and a sandwich": dấu phẩy trước "and a".
 #FSS H
-P The sound that the whales make, which sailors once believed to be the voices of the drowned, ______ for hundreds of kilometers under the water.
+P The sound that the whales make, which sailors once believed to be the voices of the drowned, ______ for hundreds of kilometers under the water. Each group of whales has its own songs, and they slowly change from one year to the next.
 + travels
 - travel || Chủ ngữ là "The sound", số ít.
 - traveling || Không phải động từ chia thì.
@@ -172,7 +172,7 @@ P The sound that the whales make, which sailors once believed to be the voices o
 E "The sound ... travels": đừng để "whales" hay "voices" đánh lừa.
 K Giữa chủ ngữ và động từ có hai danh từ số nhiều (whales, voices). Bỏ mệnh đề "that" và "which" đi.
 #FSS H
-P Before she would sell anyone a parrot, the owner of the shop insisted that he ______ an hour alone with it.
+P Before she would sell anyone a parrot, the owner of the shop insisted that he ______ an hour alone with it. Most of them talked to it. A few whistled. She listened from behind the door, and she once sent a rich man home with nothing but a bag of seeds.
 + spend
 - spends || Sau "insisted that" mang nghĩa yêu cầu: động từ nguyên mẫu, không thêm -s.
 - spent || "insisted that he spent" nghĩa là khẳng định việc ĐÃ xảy ra, trái với "Before she would sell".
@@ -180,7 +180,7 @@ P Before she would sell anyone a parrot, the owner of the shop insisted that he 
 E "insist that + chủ ngữ + nguyên mẫu" khi là yêu cầu: insisted that he spend.
 K "insist" có hai nghĩa: yêu cầu (nguyên mẫu) và khẳng định (chia thì). "Before she would sell" cho biết đây là yêu cầu.
 #FSS M
-P Each of the twins was given ______ own key to the house, and each of them gave it to the other to look after.
+P Each of the twins was given ______ own key to the house, and each of them gave it to the other to look after. Their father keeps a third one under a stone in the garden, and he has needed it only twice.
 + her
 - herself || Đại từ phản thân, không đứng trước "own key".
 - hers || "hers" đứng một mình, không đứng trước "own key".

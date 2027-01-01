@@ -1,0 +1,103 @@
+@id tra-1
+@sk TRA
+@sec R
+@lv 1600
+@t Transitions: gọi tên quan hệ trước khi nhìn từ
+@d Phân biệt các cặp dễ lẫn: in fact, instead, still, by contrast, to that end.
+
+## Che đáp án lại
+P {a:Bamboo grows quickly.} ______ {b:some species add nearly a meter in a single day.}
+V Câu Transitions chỉ hỏi đúng một điều: câu sau có relationship gì với câu trước.
+E Name the relationship before you look at the words. || Gọi tên quan hệ trước khi nhìn đáp án.
+> hl a b
+> hl b y
+? Câu sau có quan hệ gì với câu trước?
+- Kết quả || Mọc một mét mỗi ngày không phải là kết quả của việc mọc nhanh.
+- Bổ sung một ý mới || Không có ý mới, chỉ cụ thể hơn.
++ Cụ thể hóa || Đúng: từ "nhanh" thành "gần một mét mỗi ngày".
+
+V Vậy mình cần for example, specifically hoặc in fact. Còn nếu dịch từng từ sang tiếng Việt rồi đọc cho xuôi, thì từ nào nghe cũng được hết.
+R If you cannot name the relationship, you are guessing. || Không gọi được tên quan hệ tức là đang đoán.
+
+## Six families
+T
+Family | Words
+Ngược chiều | however, still, nevertheless
+Thay thế | instead, rather
+Kết quả | therefore, thus, as a result
+Cụ thể | for example, specifically
+Bổ sung | moreover, in addition
+Mục đích | to that end
+V Có sáu family từ nối. Học theo family nhé, đừng học từng từ rời.
+E If two choices belong to the same family, both are usually wrong. || Hai đáp án cùng một họ thì thường cả hai đều sai.
+V Vì nếu therefore đúng thì thus cũng đúng, mà đề chỉ có một đáp án thôi.
+V Giờ tới mấy cặp mà học sinh giỏi vẫn lẫn.
+
+## Instead or however?
+P {a:The council did not repair the old theater.} ______ {b:it built a new one across the street.}
+V However chỉ cần hai ý contrast với nhau. Còn instead thì đòi nhiều hơn thế.
+E Instead means one thing did not happen, and another took its place. || Instead: việc này không xảy ra, việc khác thế chỗ.
+> hl a r
+> hl b g
+V Người ta không sửa nhà hát cũ, mà xây một cái mới. Câu trước phủ định, câu sau thế chỗ. Vậy mình dùng chữ instead.
+C Câu trước có **not** và câu sau **thế chỗ** cho nó, thì chọn **instead** hoặc **rather**.
+?sat 1 H
+P {a:Many visitors assume that the garden's designer planned every detail in advance.} {b:Her notebooks contain no such plan.} ______ {c:they show page after page of changes made as the plants grew.}
+Q Which choice completes the text with the most logical transition?
++ Instead,
+- Nevertheless, || Hai câu cuối không trái ngược nhau. Cả hai đều chống lại giả định của khách.
+- For example, || Trang giấy đầy thay đổi không phải là ví dụ của việc không có kế hoạch, mà là thứ có thay cho kế hoạch.
+- Consequently, || Các thay đổi không phải là kết quả của việc sổ tay thiếu bản kế hoạch.
+X Sổ tay không có bản kế hoạch; thay vào đó là những trang sửa đổi liên tục. Có phủ định và có thứ thế chỗ: Instead.
+K Chỉ xét hai câu ngay hai bên chỗ trống. Câu một chỉ là bối cảnh.
+
+V Cẩn thận nhé. Text có ba câu, nhưng transition chỉ nối hai câu đứng ngay hai bên nó.
+> hl b r
+E No such plan. || Không có bản kế hoạch nào.
+> hl c g
+E Page after page of changes. || Hết trang này tới trang khác là các thay đổi.
+> ch B x
+V Nhiều bạn chọn nevertheless, vì nhớ tới câu một, chỗ mấy visitor nghĩ sai. Nhưng câu hai đã phản bác xong rồi.
+> ch C D x
+> ch A g
+V Không phải cái này, mà là cái kia. Đó là instead.
+R A transition joins only the two sentences that touch it. || Từ nối chỉ nối hai câu nằm sát nó.
+
+## In fact, still, by contrast
+N[m] **In fact**: nói mạnh hơn, hoặc đính chính
+E In fact makes the last point stronger. It does not mean actually, by the way. || In fact đẩy ý vừa nói mạnh lên. Đừng dịch là "thực ra thì".
+N[n] **Still**: ngược với điều ta chờ đợi
+E Still means the opposite of what you would expect. || Still: ngược với điều ta chờ đợi.
+N[o] **By contrast**: so hai đối tượng khác nhau
+E By contrast compares two different things. || By contrast: đặt hai đối tượng khác nhau cạnh nhau.
+V Still nói về một subject, làm ngược với điều mình expect. By contrast thì cần hai subject.
+?sat 2 X
+P {a:Compared with other novels of its day, Amara Diallo's first book sold poorly, and few newspapers reviewed it.} ______ {b:it reached a small circle of young writers, several of whom later named it as the work that taught them how to begin.}
+Q Which choice completes the text with the most logical transition?
+- By contrast, || Cần hai đối tượng khác nhau, nhưng ở đây cả hai câu đều nói về cùng một cuốn sách.
+- Accordingly, || Bán chậm không dẫn tới việc sách có ảnh hưởng.
+- In other words, || Câu sau không diễn đạt lại câu trước.
++ Even so,
+X Sách bán chậm, ít được chú ý, vậy mà vẫn để lại ảnh hưởng. Đây là điều trái với mong đợi về cùng một đối tượng: Even so.
+K Có Compared with trong câu một, nhưng so sánh đó đã xong. Xét quan hệ giữa hai câu.
+
+> hl a r
+E It sold poorly. We expect it to disappear. || Sách bán chậm. Ta chờ đợi nó bị lãng quên.
+> hl b g
+E But it shaped young writers. || Nhưng nó lại ảnh hưởng tới các nhà văn trẻ.
+V Ngược với expectation, mà vẫn là cùng một cuốn sách.
+> ch A x
+V By contrast bị loại, vì cả hai câu nói về cùng một đối tượng. Cụm compared with ở đầu bài chỉ là mồi nhử thôi.
+> ch B C x
+> ch D g
+V Even so cùng family với still và nevertheless: dù vậy, vẫn.
+R One subject, surprising result: still, even so. Two subjects: by contrast. || Một đối tượng, kết quả bất ngờ: still, even so. Hai đối tượng: by contrast.
+
+## Recap in English
+N **1.** Cover the choices.
+E One. Cover the choices. || Che đáp án.
+N **2.** Read only the two sentences that touch the blank.
+E Two. Read only the two sentences that touch the blank. || Chỉ xét hai câu sát chỗ trống.
+N **3.** Name the family, then pick the word.
+E Three. Name the family, then pick the word. || Gọi tên họ, rồi mới chọn từ.
+V Làm đúng ba bước này, câu Transitions chỉ mất tầm ba mươi giây.

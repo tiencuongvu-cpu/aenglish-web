@@ -1,33 +1,33 @@
 #WIC M
-P The chemist's notebooks are nearly illegible, and for decades historians assumed that they held nothing of interest. A patient graduate student has now shown otherwise. Among the blots are careful accounts of experiments that ______ by twenty years the ones for which another scientist became famous.
+P The chemist's notebooks are nearly illegible, and for decades historians assumed that they held nothing of interest. A patient graduate student has now shown otherwise. Among the blots are careful accounts of experiments that ______ by twenty years the ones for which another scientist became famous. She found them only because she had learned to read the handwriting of his sister, who corrected his spelling, and whose notes are perfectly clear.
 + anticipated
 - repeated || Lặp lại: thí nghiệm của ông có TRƯỚC, không lặp.
 - discredited || Làm mất uy tín: không có thông tin.
 - prolonged || Kéo dài: không hợp nghĩa.
 E "By twenty years": đi trước 20 năm: anticipated = làm trước.
 #WIC H
-P Economists once described the village's system of shared pastures as a tragedy in waiting, certain that each herder would graze too many animals. In fact the system has proved ______: it has outlasted three governments, two famines, and a good many economists.
+P Economists once described the village's system of shared pastures as a tragedy in waiting, certain that each herder would graze too many animals. In fact the system has proved ______: it has outlasted three governments, two famines, and a good many economists. Each spring, the families count one another's animals in public and argue for a day, and nobody has yet had to call a judge.
 + resilient
 - lucrative || Sinh lời: đoạn nói về sự bền bỉ, không phải tiền.
 - contentious || Gây tranh cãi: phần giải thích nói nó tồn tại lâu.
 - improvised || Tùy hứng: không giải thích sự trường tồn.
 E "Outlasted": trụ được qua mọi biến cố: resilient.
 #WIC H
-P The two editions of the poem differ in only one word, yet that word is hardly ______. Where the first has the exile "longing" for home, the second has him "remembering" it, and the whole poem turns from a plea into a farewell.
+P The two editions of the poem differ in only one word, yet that word is hardly ______. Where the first has the exile "longing" for home, the second has him "remembering" it, and the whole poem turns from a plea into a farewell. Scholars who print the second version and explain the first in a footnote may think that they have hidden nothing.
 + incidental
 - pivotal || Then chốt: "hardly pivotal" thì ngược với phần giải thích.
 - legible || Dễ đọc: không liên quan.
 - ambiguous || Mơ hồ: đoạn không nói từ này rõ hay mơ hồ.
 E Một từ đổi cả bài thơ, nên nó "hardly incidental" = không hề phụ, không hề vặt.
 #WIC H
-P Lawyers for the company did not deny that the river had been polluted. They sought instead to ______ the claim, conceding the existence of the chemicals while arguing that three other factories might have released them.
+P Lawyers for the company did not deny that the river had been polluted. They sought instead to ______ the claim, conceding the existence of the chemicals while arguing that three other factories might have released them. It was a clever line, for the other three factories had closed, and there was nobody left to answer for them.
 + deflect
 - substantiate || Chứng minh thêm: trái với mục đích của luật sư.
 - broadcast || Loan truyền: ngược lợi ích của họ.
 - appease || Xoa dịu: dùng cho người, không dùng cho lời cáo buộc.
 E Thừa nhận có chất độc nhưng đẩy trách nhiệm sang chỗ khác: deflect.
 #WIC X
-P Admirers of the general's memoirs praise their candor, but it is candor of a ______ kind. He confesses freely to vanity, bad temper, and a weakness for cards, and he says nothing whatever of the village that his troops burned.
+P Admirers of the general's memoirs praise their candor, but it is candor of a ______ kind. He confesses freely to vanity, bad temper, and a weakness for cards, and he says nothing whatever of the village that his troops burned. A reader who has forgiven him so much by the third chapter may not notice, in the ninth, that there is a gap of eleven days.
 + calculated
 - reflexive || Theo phản xạ: ngược với việc chọn điều gì để thú nhận.
 - contagious || Dễ lây: vô nghĩa ở đây.
@@ -75,7 +75,7 @@ Q According to the text, what did Midgley mean to suggest by her comparison?
 - Philosophy would be more widely admired if its practitioners worked on practical questions. || "No one calls a plumber to admire the pipes" không phải lời khuyên này.
 E Hệ thống ngầm không ai để ý cho tới khi rò rỉ: khái niệm quen dùng bị trục trặc thì cần triết học.
 #COT H
-P An ancient inscription, cut into a stone found near the ruins of a temple, has never been fully translated. Linguist Ivo Marek argues that it records a poem and not, as has been thought, a list of offerings to a temple.
+P An ancient inscription, cut into a stone found near the ruins of a temple, has never been fully translated. Linguist Ivo Marek argues that it records a poem and not, as has been thought, a list of offerings to a temple. He admits that he cannot say what more than half of the words mean.
 Q Which finding, if true, would most directly support Marek's argument?
 + The text falls into lines of equal length whose final sounds alternate in a pattern, a feature absent from the temple lists that survive.
 - The text contains the names of several foods and animals that are also mentioned in poems that were written in the same language. || Danh sách lễ vật cũng có tên thức ăn và con vật.
@@ -134,7 +134,7 @@ P According to the ship's log, the captain ordered the anchor raised at ______ p
 - dawn the || Hai câu dính liền.
 E Mệnh đề phụ while nối vào mệnh đề chính bằng dấu phẩy.
 #BOU H
-P Among the questions that the committee did not address ______ who had authorized the payment, when it was made, and why no record of it could be found.
+P Among the questions that the committee did not address ______ who had authorized the payment, when it was made, and why no record of it could be found. A reporter who asked about them at the door was told that they would be taken up at the next meeting, for which no date had been set.
 + were
 - were: || Hai chấm cắt động từ be khỏi chủ ngữ đứng sau.
 - were, || Dấu phẩy cắt động từ khỏi chủ ngữ.
@@ -148,14 +148,14 @@ P Young writers often asked her where to begin, and she never needed time to thi
 - same. That || "Same. That 'Write the scene...'" tạo câu cụt.
 E Câu trọn nghĩa + hai chấm + lời trích là nội dung của "advice".
 #FSS H
-P The discovery that some frogs survive being frozen, along with several experiments that explain how they do so, ______ led surgeons to wonder whether human organs might be stored in the same way.
+P The discovery that some frogs survive being frozen, along with several experiments that explain how they do so, ______ led surgeons to wonder whether human organs might be stored in the same way. The frogs' blood fills with sugar, which protects their cells while the water around them turns to ice.
 + has
 - have || Chủ ngữ là the discovery (số ít); "along with..." không làm thành số nhiều.
 - are || Số nhiều và sai cấu trúc với led.
 - having || Không phải động từ chia.
 E "The discovery... has led": cụm along with nằm giữa hai dấu phẩy không tính vào chủ ngữ.
 #FSS H
-P Neither of the witnesses was willing to say that it was the defendant ______ she had seen leaving the building. One had seen only a coat; the other had seen only a shadow.
+P Neither of the witnesses was willing to say that it was the defendant ______ she had seen leaving the building. One had seen only a coat; the other had seen only a shadow. The jury asked to hear both of them again, and then asked to be shown the street at night.
 + whom
 - who || Cần tân ngữ của had seen: she had seen HIM.
 - whose || Sở hữu, không có danh từ theo sau.
@@ -169,7 +169,7 @@ P If the glacier ______ at its present rate, geologists estimate, the lake below
 - had continued to melt || Trái quá khứ, không hợp với "will double".
 E Vế chính "will double": điều kiện loại 1, mệnh đề if dùng hiện tại đơn.
 #TRA H
-P Nineteenth-century reformers built the prison with a single window in each cell, placed too high to see through. Silence and a view of the sky, they believed, would turn prisoners toward reflection. ______ many went mad.
+P Until then, prisoners had been kept together in large, noisy rooms, and the young were said to learn their trade there from the old. Nineteenth-century reformers built the prison with a single window in each cell, placed too high to see through. Silence and a view of the sky, they believed, would turn prisoners toward reflection. ______ many went mad.
 + Instead,
 - Accordingly, || Đây không phải kết quả mà họ mong đợi theo lẽ tự nhiên của kế hoạch.
 - Moreover, || Không thêm ý cùng chiều.
@@ -183,7 +183,7 @@ P The word "nice" once meant "foolish," and "silly" once meant "blessed." Teache
 - For example, || Không phải ví dụ.
 E Không phải lý do để bỏ; cùng lắm chỉ là lý do để nhẹ nhàng: At most.
 #TRA H
-P Bacteria that eat plastic have been found in several landfills, and headlines have announced the end of pollution. The bacteria do digest plastic. ______ a colony that covers a dinner plate needs six weeks to finish a scrap the size of a stamp.
+P Bacteria that eat plastic have been found in several landfills, and headlines have announced the end of pollution. The bacteria do digest plastic. ______ a colony that covers a dinner plate needs six weeks to finish a scrap the size of a stamp. Engineers hope to speed the process up, but for the present a landfill makes more in a morning than they could eat in a century.
 + Then again,
 - Hence, || Ăn được nhựa không dẫn tới ăn chậm.
 - Likewise, || Hai câu trái chiều.

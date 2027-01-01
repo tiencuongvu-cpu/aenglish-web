@@ -1,0 +1,100 @@
+@id wic-1
+@sk WIC
+@sec R
+@lv 1600
+@t Words in Context: đoán từ trước, xem đáp án sau
+@d Tìm manh mối, cân độ mạnh của từ và nhận ra nghĩa thứ hai.
+
+## Đừng nhìn đáp án vội
+P The early reviews were {a:far from hostile}; in fact, most critics were quite ______ about the film.
+V Nhìn qua thì dạng này giống như đang kiểm tra vocabulary. Nhưng thật ra nó kiểm tra logic nhiều hơn.
+E Cover the choices, and predict your own word first. || Che đáp án, tự đoán từ của mình trước.
+> hl a y
+V Far from hostile nghĩa là không hề hostile chút nào. Rồi tới in fact, tức là nhấn mạnh thêm đúng cái ý đó.
+? Từ bạn tự đoán nên mang nghĩa nào?
+- Lạnh nhạt || Lạnh nhạt vẫn nghiêng về phía chê, chưa khớp với "không hề thù địch, thậm chí".
++ Khen ngợi || Đúng chiều: không thù địch, thậm chí còn khen.
+- Do dự || Không có dấu hiệu nào về sự lưỡng lự.
+
+V Chỉ cần đoán được từ này mang nghĩa positive, bạn đã loại được hai, ba đáp án rồi.
+R The clue is always in the text, never in your feeling. || Manh mối luôn nằm trong đoạn văn, không nằm trong cảm giác.
+
+## Two kinds of clues
+H Same direction: cùng chiều
+L **:** **;** because, for, in fact, that is
+H Opposite direction: ngược chiều
+L but, although, rather than, far from, instead of
+V Có hai loại clue. Loại một là same direction: colon, semicolon, because, in fact. Ý sau lặp lại hoặc explain ý trước.
+V Loại hai là opposite direction: but, although, rather than, far from. Ý sau lật ngược ý trước.
+E Find the signal word, then decide: same direction or opposite direction? || Tìm từ tín hiệu, rồi quyết định: cùng chiều hay ngược chiều?
+V Câu hard sẽ đặt hai cái signal ngược chiều sát nhau. Thử một câu nhé.
+?sat 1 H
+P Last spring a state committee published its review of the water agency. The committee's report is {a:hardly the sweeping condemnation} that newspapers {b:claimed} it to be. {c:Its criticisms are few, and nearly every one is followed by an acknowledgment of what the agency did well.} The tone, on the whole, is ______
+- scathing. || Scathing là chê gay gắt, chính là điều mà báo chí nói sai.
+- indifferent. || Báo cáo có khen có chê, tức là có quan tâm, không hề thờ ơ.
++ measured.
+- celebratory. || Vẫn còn lời phê bình, dù ít, nên không thể là ăn mừng.
+X Báo cáo không phải lời lên án toàn diện; phê bình ít và luôn kèm lời ghi nhận. Giọng điệu đó là measured: chừng mực, cân nhắc.
+K hardly lật ngược sweeping condemnation. Rồi câu sau cho biết cụ thể: có chê, có khen.
+
+> hl a y
+V Hardly nghĩa là gần như không. Vậy cái report này không phải là lời chê gay gắt.
+> ch A x
+> hl c g
+E Few criticisms, and each one comes with praise. || Ít lời chê, và lời chê nào cũng đi kèm lời khen.
+V Vừa có criticism vừa có praise, thì không phải indifferent, mà cũng không phải celebratory.
+> ch B D x
+> ch C g
+V Measured ở đây không phải là đo đạc nha. Second meaning của nó là chừng mực, có cân nhắc.
+C Gặp từ quen mà nghĩa quen không khớp, thì **nghĩ tới second meaning** liền.
+
+## The second meaning
+V Người ra đề rất khoái second meaning, vì học sinh mình hay học một từ một nghĩa.
+T
+Word | You know | SAT uses
+qualified | đủ trình độ | dè dặt, có điều kiện
+arrest | bắt giữ | chặn lại
+novel | tiểu thuyết | mới lạ
+want | muốn | sự thiếu thốn
+V Qualified support là ủng hộ nhưng có điều kiện. Còn arrest the decline là chặn đà đi xuống.
+E A novel solution is a new one. For want of rain means because there was no rain. || Novel là mới lạ. For want of là vì thiếu.
+R Learn the second meaning inside a sentence. || Học nghĩa thứ hai trong một câu, đừng học rời.
+
+## Strength matters
+N Cùng chiều, khác độ mạnh:
+L question → doubt → **reject**
+L admire → praise → **worship**
+V Bước cuối là cân cái strength. Hai đáp án có thể cùng direction, nhưng một cái mạnh quá mức.
+?sat 2 X
+P Because the only surviving copies of the poem were made two centuries after it was composed, {a:and because the copyists are known to have altered other works}, scholars treat the wording of the text as {b:______: they cite it, but seldom without a warning.}
+- fraudulent || Quá mạnh. Fraudulent là giả mạo, nhưng các học giả vẫn trích dẫn nó.
+- definitive || Ngược chiều. Nếu coi là bản chuẩn thì đâu cần cảnh báo.
+- obscure || Obscure là khó hiểu hoặc ít người biết. Đoạn văn nói về độ tin cậy, không nói về độ khó.
++ provisional
+X Học giả vẫn dùng văn bản nhưng luôn kèm cảnh báo, nên họ coi câu chữ là tạm chấp nhận: provisional.
+K Phần sau dấu hai chấm có hai nửa: vẫn trích dẫn, nhưng kèm cảnh báo. Từ đúng phải chứa cả hai.
+
+> hl b y
+V Cái colon này explain cho chỗ trống. Phần sau nó có hai nửa.
+E They cite it. So they do not reject it. || Họ vẫn trích dẫn, tức là không bác bỏ.
+> ch A x
+V Fraudulent là giả mạo. Đâu ai đi cite đồ giả, nên từ này quá mạnh.
+E But seldom without a warning. So they do not fully trust it. || Nhưng luôn kèm cảnh báo, tức là chưa tin hẳn.
+> ch B x
+V Definitive là bản chuẩn cuối cùng, loại. Obscure là khó hiểu, off topic luôn.
+> ch C x
+> ch D g
+V Provisional là tạm chấp nhận, sau này còn có thể change. Nó ôm đủ cả hai nửa.
+R Match the strength, not just the direction. || Khớp độ mạnh, không chỉ khớp chiều nghĩa.
+
+## Recap in English
+V Bốn bước, tầm bốn mươi giây.
+N **1.** Cover the choices.
+E One. Cover the choices. || Che đáp án.
+N **2.** Find the signal word.
+E Two. Find the signal word. || Tìm từ tín hiệu.
+N **3.** Predict a simple word.
+E Three. Predict a simple word. || Tự đoán một từ đơn giản.
+N **4.** Match direction and strength.
+E Four. Match the direction and the strength. || Khớp chiều nghĩa và độ mạnh.
+V Từ khó chưa chắc là từ đúng. Logic mới quyết định.

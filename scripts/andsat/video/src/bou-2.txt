@@ -1,0 +1,88 @@
+@id bou-2
+@sk BOU
+@sec R
+@lv 1600
+@t Cực khó: khi không được đặt dấu câu
+@d Chủ ngữ dài, danh sách có dấu phẩy bên trong và dấu gạch ngang chờ được đóng.
+
+## The long subject
+V Boundaries cực khó hay gài một chỗ lạ: đáp án đúng là không có punctuation nào hết.
+E Never put a comma between a subject and its verb. || Không đặt dấu phẩy giữa chủ ngữ và động từ.
+N **What surprised them** | was | the noise.
+V Subject dài tới đâu cũng vậy. Bạn thấy hụt hơi không có nghĩa là cần dấu phẩy.
+?sat 1 X
+P Inspectors had expected the old bridge to fail in the hurricane. {a:What most surprised the engineers who examined it after the} ______ {b:that its oldest cables had held.}
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
+- storm, was || Dấu phẩy chen giữa chủ ngữ dài và động từ was.
+- storm; was || Dấu chấm phẩy cần một câu đầy đủ ở mỗi bên. Vế trước chỉ là chủ ngữ.
++ storm was
+- storm was: || Trước dấu hai chấm phải là câu đầy đủ. "What ... was" chưa đủ nghĩa.
+X Cả cụm "What most surprised the engineers who examined it after the storm" là chủ ngữ của was. Giữa chủ ngữ và động từ không có dấu câu.
+K Thay cả cụm dài bằng "It": It was that its oldest cables had held. Không ai viết "It, was".
+
+> hl a y
+V Cả đoạn vàng này là một subject thôi, dù nó dài mười một từ.
+E Replace it with one short word. It was. || Thay nó bằng một từ ngắn: It was.
+V Bạn có viết it, phẩy, was không? Không ai viết vậy cả.
+> ch A B x
+E A colon needs a complete sentence before it. || Trước dấu hai chấm phải là một câu đầy đủ.
+> ch D x
+> ch C g
+V Loại luôn dấu hai chấm. Còn lại đáp án C, không có dấu gì hết.
+R If you can replace it with "it," do not cut it. || Thay được bằng "it" thì đừng cắt nó ra.
+
+## A list with commas inside
+N Lisbon, Portugal | Goa, India | Macau, China
+V Kiểu hai: danh sách mà mỗi item đã có sẵn dấu phẩy bên trong.
+E When the items have commas, separate the items with semicolons. || Khi từng mục đã có dấu phẩy, ngăn các mục bằng dấu chấm phẩy.
+?sat 2 H
+P The exhibition traces a single trade route through the maps that its captains carried. {a:It brings together charts drawn in Lisbon, Portugal;} {b:Goa,} ______ {c:and Macau, China.}
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
+- India, || Dấu phẩy làm lẫn ranh giới giữa các mục. Mục trước đã được ngăn bằng dấu chấm phẩy.
+- India || Thiếu dấu ngăn giữa hai mục của danh sách.
+- India: || Dấu hai chấm không dùng để ngăn các mục trong danh sách.
++ India;
+X Sau "Portugal" đã dùng dấu chấm phẩy, nên giữa mọi mục đều phải dùng dấu chấm phẩy.
+K Nhìn dấu ngăn đầu tiên, rồi lặp lại đúng dấu đó.
+
+> hl a y
+V Sau Portugal người ta dùng dấu gì? Dấu chấm phẩy. Vậy là luật chơi đã định rồi.
+E Copy the first separator. || Chép lại đúng dấu ngăn đầu tiên.
+> ch A B C x
+> ch D g
+V Sau India cũng phải là dấu chấm phẩy, dù ngay sau đó có chữ and.
+C List có comma bên trong thì **mọi chỗ ngăn** đều là **semicolon**, kể cả trước **and**.
+
+## The dash that is waiting
+V Kiểu ba: dash mở ra, rồi câu đi tiếp, và bạn quên mất phải đóng nó.
+N main clause — interruption — main clause
+E One dash in the middle of a sentence is a promise. Look for its partner. || Một dấu gạch ngang giữa câu là một lời hứa. Hãy tìm dấu đi cùng nó.
+?sat 3 X
+P Few plants are as tough as the roof moss of the northern islands. {a:It can survive years without water}{b:—}{c:its cells simply shut} ______ {d:but it dies within weeks when it is buried under soil.}
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
+- down, || Mở bằng dấu gạch ngang thì phải đóng bằng dấu gạch ngang, không phải dấu phẩy.
++ down—
+- down; || Dấu chấm phẩy không đóng được phần chen, và không đi trước but ở đây.
+- down || Không có dấu đóng, phần chen dính vào câu chính.
+X "its cells simply shut down" là phần chen vào giữa. Bỏ nó đi: "It can survive years without water but it dies within weeks ..." vẫn là câu chính.
+K Bỏ thử phần chen. Phần còn lại nối liền được thì cần đủ cặp dấu.
+
+> hl b r
+V Thấy cái dash này chưa? Nó mở ra một phần chen vào.
+> hl c b
+E Take the interruption out, and read what is left. || Bỏ phần chen ra, đọc phần còn lại.
+> hl a d g
+V Moss sống được nhiều năm không có nước, but nó chết khi bị chôn. Câu chính liền mạch.
+> ch A C D x
+> ch B g
+V Vậy phần chen phải đóng lại bằng đúng cái dash đã mở nó.
+R Close with the same mark that opened. || Mở bằng dấu nào thì đóng bằng dấu đó.
+
+## Recap in English
+N **1.** Long subject? Replace it with **it**.
+E One. Replace a long subject with it. || Thay chủ ngữ dài bằng it.
+N **2.** Commas inside? Semicolons between.
+E Two. Commas inside, semicolons between. || Có phẩy bên trong thì chấm phẩy ở giữa.
+N **3.** One dash? Find its partner.
+E Three. Every dash needs its partner. || Mỗi dấu gạch ngang giữa câu cần một dấu đi cùng.
+V Đáp án không có dấu câu trông hơi trống trải, nhưng đừng sợ chọn nó nhé.

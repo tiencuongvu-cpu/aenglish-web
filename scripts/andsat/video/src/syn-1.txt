@@ -1,0 +1,100 @@
+@id syn-1
+@sk SYN
+@sec R
+@lv 1600
+@t Rhetorical Synthesis: đọc mục tiêu, bỏ qua ghi chú
+@d Câu ăn điểm nhanh nhất phần Reading and Writing, nếu bạn đọc đúng thứ tự.
+
+## Đọc ngược
+V Dạng này cho năm, sáu dòng notes, rồi hỏi câu nào đạt được cái goal của student.
+E Do not start with the notes. Start with the goal. || Đừng bắt đầu từ ghi chú. Hãy bắt đầu từ mục tiêu.
+N The student wants to **emphasize a difference** between the two **methods**.
+V Goal nằm trong question, ngay sau cụm wants to. Khoanh từng condition lại.
+L difference → phải có điểm khác nhau
+L between the two methods → phải nhắc cả hai
+V Ở đây có hai conditions: có điểm khác nhau, và nhắc tới cả hai method.
+? Câu nào đạt mục tiêu này?
+- Method A was developed in 1950 and is still used today. || Chỉ nhắc một phương pháp.
+- Both methods were developed by chemists. || Nhắc cả hai, nhưng là điểm giống nhau.
++ Method A needs heat, whereas Method B works at room temperature. || Đúng: cả hai phương pháp và một điểm khác.
+
+R All four answers are usually true. Only one meets the goal. || Cả bốn đáp án thường đều đúng thông tin. Chỉ một đáp án đạt mục tiêu.
+
+## Goal words
+T
+Goal | You need
+similarity | cả hai + điểm chung
+contrast, difference | cả hai + điểm khác
+introduce | là ai, là gì
+unfamiliar audience | phải giải thích
+familiar audience | không giải thích lại
+generalization | nói chung, không đi vào một ví dụ
+V Đây là bảng mấy cái goal words hay gặp nhất.
+E An audience unfamiliar with the topic needs a short explanation. || Người đọc chưa biết đề tài thì cần một lời giới thiệu ngắn.
+E An audience already familiar with it does not. || Người đọc đã biết rồi thì không.
+V Chữ generalization, tức là nhận định chung, ít bạn để ý lắm. Đáp án nào đưa một example cụ thể là sai.
+?sat 1 H
+N The kora is a stringed instrument from West Africa.
+N It has 21 strings and a body made from a gourd.
+N Sona Jobarteh is a kora player from The Gambia and the United Kingdom.
+N The kora was traditionally played by men in certain families.
+N Jobarteh was the first woman from one of those families to become a professional kora player.
+Q The student wants to introduce Jobarteh to an audience unfamiliar with the kora. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+- Jobarteh was the first woman from one of the traditional kora families to become a professional player. || Có Jobarteh, nhưng không giải thích kora là gì cho người chưa biết.
+- The kora, a West African instrument with 21 strings, has a body made from a gourd. || Giải thích kora nhưng không giới thiệu Jobarteh.
++ Sona Jobarteh is a professional player of the kora, a West African instrument with 21 strings.
+- Traditionally, the kora was played by men in certain families, but that has begun to change. || Không nhắc tới Jobarteh, cũng không giải thích kora.
+X Hai điều kiện: giới thiệu Jobarteh, và giải thích kora cho người chưa biết. Chỉ C có đủ.
+K Hai điều kiện: tên Jobarteh và lời giải thích kora. Quét đáp án, thiếu một là loại.
+
+E Two conditions. Introduce Jobarteh, and explain the kora. || Hai điều kiện: giới thiệu Jobarteh, và giải thích kora.
+> ch B D x
+V B và D không hề có tên Jobarteh. Loại ngay, khỏi đọc notes.
+> ch A x
+V A hay lắm, có cả chi tiết the first woman. Nhưng audience chưa biết kora là gì, mà A lại không explain.
+> ch C g
+E C does both jobs. || C làm được cả hai việc.
+C Đáp án **hay nhất, nhiều thông tin nhất** thường là trap. Chỉ hỏi một câu: **đủ condition chưa?**
+
+## The hidden condition
+L **and** → hai việc
+L **both** → đủ cả hai đối tượng
+L **unfamiliar** → phải giải thích
+V Câu hard sẽ giấu một condition trong một chữ rất nhỏ.
+?sat 2 X
+N Glass frogs live in the rainforests of Central and South America.
+N While they sleep, their bodies become up to three times more transparent.
+N In 2022, researchers used imaging to find out how this happens.
+N Sleeping glass frogs store about 89 percent of their red blood cells in the liver.
+N In most animals, packing red blood cells together causes dangerous clots.
+N The frogs show no sign of clotting.
+Q The student wants to explain how a process works and to emphasize why it is surprising. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+- In 2022, researchers used imaging to find out how glass frogs become up to three times more transparent as they sleep. || Nói có nghiên cứu, nhưng chưa giải thích cơ chế và chưa nói điều gì đáng ngạc nhiên.
++ Sleeping glass frogs turn transparent by packing most of their red blood cells into the liver, yet they avoid the clots that this would cause in most animals.
+- Glass frogs become more transparent during sleep by storing about 89 percent of their red blood cells in the liver. || Có cơ chế nhưng thiếu phần đáng ngạc nhiên. Đây là đáp án á quân.
+- Although packed red blood cells cause clots in most animals, glass frogs of Central and South America show no sign of clotting. || Có phần ngạc nhiên nhưng không cho biết quá trình trong suốt diễn ra thế nào.
+X Mục tiêu có hai việc: how it works (dồn hồng cầu vào gan để trong suốt) và why it is surprising (loài khác sẽ bị đông máu). Chỉ B có cả hai.
+K Mục tiêu có chữ and: hai việc. Đáp án có số 89 percent rất hấp dẫn nhưng thiếu một việc.
+
+E The goal has the word and. So there are two jobs. || Mục tiêu có chữ and, tức là có hai việc.
+N[m] **How** it works
+N[n] **Why** it is surprising
+V Việc một: process này diễn ra thế nào. Việc hai: vì sao nó surprising.
+> ch A x
+V A chỉ nói là có người nghiên cứu thôi.
+> ch C x
+V C có process, có cả con số tám mươi chín phần trăm, nhưng chẳng có gì surprising.
+> ch D x
+V D có phần surprising, nhưng quên mất chuyện transparent.
+> ch B g
+V B làm được cả hai việc. Chữ yet chính là chỗ nhấn vào sự surprising đó.
+R Numbers do not make an answer better. Meeting the goal does. || Con số không làm đáp án tốt hơn. Đạt mục tiêu mới quan trọng.
+
+## Recap in English
+N **1.** Read the goal. Circle every condition.
+E One. Read the goal, and circle every condition. || Đọc mục tiêu, khoanh từng điều kiện.
+N **2.** Skip the notes. Test the choices.
+E Two. Skip the notes, and test the choices. || Bỏ qua ghi chú, thử thẳng đáp án.
+N **3.** One missing condition, one dead answer.
+E Three. One missing condition, one dead answer. || Thiếu một điều kiện là loại.
+V Target của bạn là ba mươi lăm giây mỗi câu. Dư bao nhiêu thời gian thì để dành cho câu Inferences.

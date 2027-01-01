@@ -1,0 +1,96 @@
+@id cot-1
+@sk COT
+@sec R
+@lv 1600
+@t Command of Evidence: chạm đúng mắt xích
+@d Bằng chứng mạnh nhất là gì, làm yếu giả thuyết thế nào, và cách chọn câu trích.
+
+## Bằng chứng cho cái gì?
+P {a:Researchers hypothesize that} {b:background music} {c:makes shoppers} {d:walk more slowly}, {e:because they match their steps to the beat.}
+V Đề đưa một hypothesis, rồi hỏi finding nào support nó mạnh nhất. Trước hết, tách cái hypothesis ra đã.
+> hl b y
+> hl d g
+> hl e b
+M $X \to Y \text{ because } Z$
+E X is the music. Y is the slow walking. Z is the reason: they match the beat. || X là nhạc, Y là đi chậm, Z là lý do: bước theo nhịp.
+V Bằng chứng tốt phải chạm vào mũi tên từ X sang Y. Nếu hypothesis có thêm Z, nó nên chạm luôn cả Z.
+? Phát hiện nào ủng hộ mạnh nhất giả thuyết này?
+- Người mua sắm nói rằng họ thích có nhạc || Thích nhạc không liên quan tới tốc độ đi.
++ Nhạc nhịp nhanh làm khách đi nhanh hơn, nhạc nhịp chậm làm khách đi chậm hơn || Đúng: đổi nhịp thì bước chân đổi theo, chạm vào đúng lý do Z.
+- Khách đi chậm thường mua nhiều hàng hơn || Đây là hậu quả của việc đi chậm, không nói gì về nhạc.
+
+R Good evidence changes one thing and watches the result. || Bằng chứng tốt chỉ thay đổi một thứ rồi xem kết quả.
+
+## Predict before you read
+N If X → Y is true, we should see ...
+L đổi X thì Y đổi theo
+V Trước khi đọc đáp án, tự hỏi: nếu hypothesis đúng thì mình sẽ thấy gì?
+L giữ nguyên X thì Y đứng yên
+E If the claim is true, what would we expect to see? || Nếu giả thuyết đúng, ta sẽ thấy gì?
+?sat 1 H
+P Some desert ants find their way home after long, winding searches for food. {a:Biologist Lena Moritz hypothesizes that the ants measure distance by counting their own steps} {b:rather than by judging how much energy they have used.}
+Q Which finding, if true, would most directly support Moritz's hypothesis?
+- Ants that carry heavy food items walk home more slowly than ants that carry nothing. || Tốc độ không cho biết ant đo khoảng cách bằng cách nào.
+- Ants whose nests are moved while they are away search for some time near the nest's old location. || Cho thấy ant nhớ vị trí tổ, nhưng không phân biệt đếm bước với đo năng lượng.
++ Ants whose legs are lengthened with tiny stilts before the trip home walk past the nest, while ants made to carry extra weight stop at the right distance.
+- Ants that have found food return by a more direct path than the one they took going out. || Nói về hướng đi, không nói về cách đo khoảng cách.
+X Đếm bước: chân dài hơn thì cùng số bước sẽ đi quá tổ. Đo năng lượng: mang nặng tốn sức hơn thì phải dừng sớm. Phát hiện C ủng hộ cách thứ nhất và loại cách thứ hai.
+K Giả thuyết có chữ rather than: bằng chứng tốt nhất phải ủng hộ vế này và loại vế kia.
+
+> hl a g
+> hl b r
+V Giả thuyết này có hai vế: đếm bước chân, chứ không phải đo năng lượng. Bạn để ý kỹ cụm rather than nhé.
+E If ants count steps, longer legs will take them too far. || Nếu ant đếm bước, chân dài hơn sẽ đưa chúng đi quá xa.
+V Còn nếu ant đo energy, thì con nào mang nặng sẽ mệt sớm và dừng sớm.
+> ch C g
+V Đáp án C cho thấy cả hai: chân dài thì đi quá tổ, còn mang nặng vẫn dừng đúng chỗ. Nó ủng hộ vế một, và loại luôn vế hai.
+> ch A B D x
+V Ba đáp án kia đều nói đúng về loài ant này, nhưng không cái nào phân biệt được steps với energy.
+C Hypothesis có **rather than**, thì best evidence phải **loại được vế bị bác**.
+
+## How to weaken a claim
+N X, but **no Y**
+V Khi đề đổi thành weaken, thì tìm trường hợp có X mà không có Y, hoặc có Y mà chẳng cần X.
+N Y, but **no X**
+E To weaken a claim, show the cause without the effect. || Muốn làm yếu giả thuyết, hãy đưa ra trường hợp có nguyên nhân mà không có kết quả.
+?sat 2 X
+P Before 1600, few families in the city of Marlow could afford to own more than a single book. {a:In the 1600s, the price of books there fell by half.} {b:A historian argues that the fall was caused by the opening of a paper mill just outside the city, which gave printers a cheaper supply of paper.}
+Q Which finding, if true, would most seriously weaken the historian's argument?
+- Printers in Marlow bought most of their paper from the new mill. || Điều này còn ủng hộ giả thuyết.
++ Book prices fell just as sharply in distant cities whose printers continued to use expensive imported paper.
+- Some readers in Marlow borrowed books rather than buying them. || Không cho biết vì sao giá giảm.
+- The mill also sold paper to merchants who used it for wrapping goods. || Nhà máy bán thêm cho người khác vẫn có thể cấp giấy rẻ cho thợ in.
+X Nếu những thành phố không có giấy rẻ cũng giảm giá như vậy, thì giấy rẻ không cần thiết để giá giảm. Có lẽ một nguyên nhân chung khác đang tác động.
+K Tìm nơi có Y mà không có X.
+
+V X là cheap paper nhờ mấy cái mill mới. Y là giá sách giảm một nửa.
+E Same price drop, but no cheap paper. || Giá cũng giảm như vậy, mà không hề có giấy rẻ.
+> ch B g
+V Nếu ở nơi khác giá cũng giảm mà không cần cheap paper, thì cheap paper khó mà là cause được.
+> ch A x
+V Đáp án A lừa mấy bạn đọc vội. Nó đúng topic, nhưng lại support cái argument.
+> ch C D x
+R Read the verb twice: support or weaken? || Đọc động từ hai lần: ủng hộ hay làm yếu?
+
+## Choosing a quotation
+V Dạng thứ ba là chọn quotation để illustrate một claim. Bí quyết là đếm số idea.
+P A student claims that in the story the narrator {a:admires} her grandmother {b:but also fears} her.
+> hl a g
+> hl b r
+E Two ideas in the claim, so we need two ideas in the quotation. || Nhận định có hai ý, nên câu trích phải có đủ hai ý.
+N[m] "I wanted to have her hands one day, so sure and so quick."
+> hl m x
+V Câu này chỉ có admiration, còn thiếu fear.
+N[n] "I wanted to have her hands one day, and I hid mine whenever she turned to look."
+> hl n g
+V Câu này có đủ cả hai: muốn được như bà, và giấu tay đi khi bà nhìn.
+R Count the ideas in the claim. The quotation needs them all. || Đếm số ý trong nhận định. Câu trích phải có đủ.
+
+## Recap in English
+N **1.** Write the claim as X leads to Y.
+E One. Write the claim as X leads to Y. || Viết giả thuyết thành X dẫn tới Y.
+N **2.** Predict what you would see.
+E Two. Predict what you would see if it were true. || Đoán xem sẽ thấy gì nếu nó đúng.
+N **3.** Choose the finding that touches the link.
+E Three. Choose the finding that touches the link. || Chọn phát hiện chạm đúng mắt xích.
+V Đáp án nghe hợp lý ngoài đời thì chưa đủ. Nó phải làm cái claim mạnh lên hoặc yếu đi.

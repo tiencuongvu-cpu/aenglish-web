@@ -1,0 +1,96 @@
+@id dat1-1
+@sk DAT1
+@sec M
+@lv 1400
+@t One-variable data: tổng, trung vị và độ trải
+@d Đổi trung bình thành tổng, và đoán độ lệch chuẩn bằng mắt.
+
+## Mean means total
+M $\text{mean} = \dfrac{\text{total}}{n}$
+V Thấy chữ mean, tức là trung bình, đổi ngay thành total.
+E Turn every mean into a total. || Đổi mọi trung bình thành tổng.
+M[a] $\text{total} = \text{mean} \times n$
+> hl a y
+V Vì total thì cộng trừ được, còn mean thì không.
+? Lớp A có 10 bạn, trung bình 80. Lớp B có 30 bạn, trung bình 90. Trung bình chung là bao nhiêu?
+- $85$ || Bạn lấy trung bình của hai trung bình, nhưng lớp B đông hơn.
++ $87.5$ || Đúng: $(800 + 2700) \div 40 = 87.5$.
+- $90$ || Lớp A kéo trung bình xuống dưới 90.
+
+V Tám trăm cộng hai nghìn bảy trăm, chia bốn mươi. Lớp đông hơn thì kéo mạnh hơn.
+?sat 1 H
+Q The mean of 9 numbers is 14. When one of the numbers is removed, the mean of the remaining 8 numbers is 12.5. What number was removed?
+- $1.5$ || Đây là hiệu của hai trung bình.
+- $12$ || Bạn nhân hiệu 1.5 với 8.
+- $13.5$ || Bạn nhân hiệu 1.5 với 9.
++ $26$
+X Tổng ban đầu: $9 \times 14 = 126$.
+X Tổng còn lại: $8 \times 12.5 = 100$.
+X Số bị bỏ: $126 - 100 = 26$.
+K Trung bình giảm sau khi bỏ, nên số bị bỏ phải lớn hơn 14. Chỉ có một đáp án lớn hơn 14.
+
+M $9 \times 14 = 126$
+M $8 \times 12.5 = 100$
+E The difference of the totals is the missing number. || Hiệu của hai tổng chính là số bị bỏ.
+M $126 - 100 = 26$
+> ch A B C x
+> ch D g
+V Có cách còn nhanh hơn nữa. Bỏ một số đi mà mean giảm, thì số đó phải lớn hơn mean cũ.
+E Only one choice is greater than fourteen. || Chỉ một đáp án lớn hơn 14.
+
+## Median and outliers
+G x=0..10 y=0..5 plain k=39 alt=Biểu_đồ_chấm_với_một_giá_trị_ngoại_lai
+ln !x k | 0,0.4 10,0.4
+pt !a b | 1,0.8
+pt !b b | 2,0.8
+pt !c b | 2,1.4
+pt !d b | 3,0.8
+pt !e b | 3,1.4
+pt !f b | 3,2
+pt !g b | 4,0.8
+pt !h b | 4,1.4
+pt !i b | 5,0.8
+pt o r | 9.5,0.8 | outlier | -40,-12
+ln m g | 3,0.4 3,3.2
+tx n g mid | 3,3.4 | median | 0,-2
+
+V Median là trung vị, tức là số đứng giữa sau khi đã sắp xếp.
+> show m n
+E The median is the middle value. || Trung vị là giá trị đứng giữa.
+> show o
+V Giờ thêm một giá trị ở rất xa, gọi là outlier. Median gần như đứng yên.
+E The mean runs toward the outlier. The median barely moves. || Trung bình chạy về phía giá trị ngoại lai, còn trung vị gần như không đổi.
+R Outliers pull the mean, not the median. || Giá trị ngoại lai kéo trung bình, không kéo trung vị.
+V Còn standard deviation thì đo spread, tức là độ trải ra. Bạn không bao giờ phải ngồi tính nó.
+E Standard deviation asks: how far from the mean are the points? || Độ lệch chuẩn hỏi: các điểm cách trung bình bao xa?
+?sat 2 X
+Q Data set $X$ consists of 21 different integers. Data set $Y$ is created by increasing the greatest integer in data set $X$ by 40 and leaving the other 20 integers unchanged. Which statement correctly compares the two data sets?
+- The mean, the median, and the standard deviation are all greater for data set $Y$. || Trung vị là số thứ 11 khi sắp xếp, nó không đổi.
++ The mean and the standard deviation are greater for data set $Y$, and the medians are equal.
+- The mean is greater for data set $Y$, and the medians and the standard deviations are equal. || Số lớn nhất bị đẩy xa hơn nên độ trải rộng ra.
+- The means are equal, and the standard deviation is greater for data set $Y$. || Tổng tăng 40 nên trung bình phải tăng.
+X Tổng tăng 40, nên trung bình tăng.
+X Trung vị là số thứ 11. Số lớn nhất là số thứ 21, đổi nó không ảnh hưởng tới số thứ 11.
+X Số xa nhất lại càng xa hơn, nên độ lệch chuẩn tăng.
+K Hỏi từng đại lượng một: tổng có đổi không, số ở giữa có đổi không, độ trải có rộng ra không?
+
+E Ask about each measure, one at a time. || Hỏi từng đại lượng một.
+N **Mean**: total goes up by 40 → up
+V Total tăng bốn mươi, vậy mean tăng.
+> ch D x
+N **Median**: the 11th number → same
+V Median là số thứ mười một. Mình chỉ đổi số thứ hai mươi mốt, nên median đứng yên.
+> ch A x
+N **Standard deviation**: wider → up
+V Điểm xa nhất lại xa thêm, dữ liệu trải rộng ra. Vì vậy standard deviation cũng tăng.
+> ch C x
+> ch B g
+C Câu compare statistics: **xét từng measure một**, mỗi lần loại được một, hai đáp án.
+
+## Recap in English
+N **1.** Mean? Think total.
+E One. When you see a mean, think of the total. || Thấy trung bình thì nghĩ tới tổng.
+N **2.** Outliers move the mean, not the median.
+E Two. Outliers move the mean, not the median. || Ngoại lai kéo trung bình, không kéo trung vị.
+N **3.** Standard deviation is spread.
+E Three. Standard deviation is spread. Just look. || Độ lệch chuẩn là độ trải, chỉ cần nhìn.

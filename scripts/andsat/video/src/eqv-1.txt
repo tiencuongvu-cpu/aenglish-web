@@ -1,0 +1,89 @@
+@id eqv-1
+@sk EQV
+@sec M
+@lv 1400
+@t Equivalent expressions: so hệ số và thay số
+@d Lũy thừa phân số, đa thức có tham số, và cách kiểm tra trong 15 giây.
+
+## Two safe tools
+V Hai expression equivalent nghĩa là tụi nó bằng nhau với mọi giá trị của x.
+E Equal for every x. That gives us two safe tools. || Bằng nhau với mọi x. Điều đó cho ta hai công cụ chắc chắn.
+L[a] **Plug in a number**: thay một số vào
+L[b] **Match coefficients**: so hệ số
+> hl a y
+V Tool một: thay một số vào đề và vào từng đáp án. Kết quả phải giống nhau.
+> hl b g
+V Tool hai: so coefficient của từng bậc.
+? Để kiểm tra bằng cách thay số, nên chọn $x$ bằng bao nhiêu?
+- $0$ hoặc $1$ || Hai số này làm nhiều đáp án sai cũng trùng nhau, vì $1$ mũ mấy cũng là $1$.
++ $2$ hoặc $3$ || Đúng: số nhỏ, dễ tính, ít bị trùng ngẫu nhiên.
+- $17$ || Đúng về lý thuyết nhưng tính rất lâu.
+
+R Never test with zero or one. || Đừng thử bằng số 0 hoặc số 1.
+
+## Fractional exponents
+M $\sqrt[n]{x^m} = x^{m/n}$
+V Căn bậc n của x mũ m bằng x mũ m phần n.
+E Power over root. || Số mũ ở trên, bậc của căn ở dưới.
+L Nhân cùng cơ số: **cộng** số mũ
+L Chia cùng cơ số: **trừ** số mũ
+L Lũy thừa của lũy thừa: **nhân** số mũ
+V Nhân thì cộng exponent, chia thì trừ exponent, còn power của power thì nhân.
+?sat 1 H
+Q Which expression is equivalent to $\dfrac{\sqrt[3]{x^5}}{\sqrt{x}}$, where $x > 0$?
+- $x^{\frac{13}{6}}$ || Bạn cộng số mũ. Đây là phép chia nên phải trừ.
+- $x^{\frac{10}{3}}$ || Bạn chia hai số mũ cho nhau.
++ $x^{\frac{7}{6}}$
+- $x^{\frac{1}{10}}$ || Bạn viết $\sqrt[3]{x^5}$ thành $x^{3/5}$: lộn ngược số mũ và bậc của căn.
+X $\sqrt[3]{x^5} = x^{5/3}$ và $\sqrt{x} = x^{1/2}$.
+X $\dfrac{5}{3} - \dfrac{1}{2} = \dfrac{10}{6} - \dfrac{3}{6} = \dfrac{7}{6}$.
+K Đổi hết căn thành số mũ trước rồi mới tính.
+D Vẽ đề và từng đáp án: đáp án đúng có đồ thị trùng khít.
+
+M $\dfrac{x^{5/3}}{x^{1/2}}$
+E Five over three, and one over two. || Năm phần ba, và một phần hai.
+> ch D x
+V Ai viết ngược thành ba phần năm sẽ ra đáp án D.
+M $\dfrac{5}{3} - \dfrac{1}{2} = \dfrac{7}{6}$
+> ch A B x
+> ch C g
+V Chia thì trừ exponent: mười phần sáu trừ ba phần sáu, còn bảy phần sáu.
+
+## Matching coefficients
+M $(x + a)(x + b) = x^2 + (a + b)x + ab$
+L số hạng tự do: chỉ từ $a \cdot b$
+V Câu cực khó cho một equation có chữ, rồi hỏi một chữ. Đừng expand hết ra, chỉ nhân cái mình cần thôi.
+L hệ số của $x$: từ $a$ và $b$
+E You do not need every term. You need the right term. || Không cần mọi số hạng, chỉ cần đúng số hạng.
+?sat 2 X
+Q The equation $(2x + p)(x^2 + qx + 5) = 2x^3 + 11x^2 + 22x + 15$ is true for all $x$, where $p$ and $q$ are constants. What is the value of $q$?
++ $4$
+- $3$ || Đây là $p$.
+- $\dfrac{11}{2}$ || Bạn cho $2q = 11$, quên rằng $p \cdot x^2$ cũng góp vào hệ số của $x^2$.
+- $7$ || Đây là $p + q$.
+X Hằng số: $5p = 15$, nên $p = 3$.
+X Hệ số của $x^2$: $2q + p = 11$, nên $2q = 8$ và $q = 4$.
+X Kiểm tra hệ số của $x$: $10 + pq = 10 + 12 = 22$. Đúng.
+K Bắt đầu từ hằng số, vì nó chỉ có một chữ.
+
+E Start with the constant term. It has only one unknown. || Bắt đầu từ hằng số, vì nó chỉ có một ẩn.
+M $5p = 15 \Rightarrow p = 3$
+V Rồi tới coefficient của x bình phương. Có hai nguồn tạo ra nó: hai x nhân q x, và p nhân x bình phương.
+M $2q + p = 11$
+> ch C x
+V Quên nguồn thứ hai là ra mười một phần hai.
+M $2q = 8 \Rightarrow q = 4$
+> ch B D x
+> ch A g
+M $5 \cdot 2 + pq = 10 + 12 = 22$
+E Check with the x-term. Ten plus twelve is twenty-two. || Kiểm tra bằng hệ số của x: 10 + 12 = 22.
+C Equation **true for all x** thì **so coefficient**, bắt đầu từ chỗ ít chữ nhất.
+
+## Recap in English
+N **1.** Turn roots into exponents.
+E One. Turn roots into exponents. || Đổi căn thành số mũ.
+N **2.** Match coefficients, constant first.
+E Two. Match coefficients, starting with the constant. || So hệ số, bắt đầu từ hằng số.
+N **3.** Test with 2 or 3, never 0 or 1.
+E Three. Test with two or three, never zero or one. || Thử bằng 2 hoặc 3, đừng thử 0 hoặc 1.
+V Đây là phần mạnh của học sinh Việt mình. Lỗi còn lại chỉ là sai dấu, mà thay số vào là bắt được nó.

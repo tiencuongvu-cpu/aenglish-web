@@ -6,21 +6,21 @@ P Although the novelist Octavia E. Butler is now celebrated as a central figure 
 - critical || Mang tính phê bình hoặc then chốt: không khớp ý "chưa được công nhận".
 E "Did not come quickly" và phải làm việc tạm: lúc đầu hầu như không ai chú ý. Scant = ít ỏi.
 #WIC M
-P When the harbor froze in the winter of 1709, merchants who depended on shipping were ruined, but the town's ice cutters prospered. The same cold that ______ one trade gave another the best season it had ever known.
+P When the harbor froze in the winter of 1709, merchants who depended on shipping were ruined, but the town's ice cutters prospered. The same cold that ______ one trade gave another the best season it had ever known. A single frozen month paid for two new icehouses, and the men who sawed the blocks earned more than the captains.
 + crippled
 - imitated || Bắt chước: cái lạnh không bắt chước nghề nào.
 - predicted || Dự báo: không hợp với "were ruined".
 - sheltered || Che chở: ngược nghĩa.
 E "Merchants... were ruined" tương ứng với vế "one trade": bị làm cho tê liệt, crippled.
 #WIC M
-P Unlike the paintings of her contemporaries, which announce their subjects at once, Agnes Martin's pale grids ask for patience. Visitors who glance and move on see almost nothing; only after several minutes do faint bands of color begin to ______.
+P Unlike the paintings of her contemporaries, which announce their subjects at once, Agnes Martin's pale grids ask for patience. Visitors who glance and move on see almost nothing; only after several minutes do faint bands of color begin to ______. Nothing on the canvas has moved. It is the eye that has slowed down enough to see what was there from the start.
 + emerge
 - collide || Va vào nhau: các dải màu không va chạm.
 - vanish || Biến mất: ngược, vì lúc đầu "see almost nothing".
 - multiply || Nhân lên: đoạn nói về việc nhìn thấy được, không phải số lượng.
 E Từ "almost nothing" tới nhìn thấy dải màu: chúng dần hiện ra, emerge.
 #WIC H
-P The report's authors were careful not to ______ the results of a single season. The new wheat had yielded well, they wrote, but rainfall that year had been unusually generous, and no farmer should replant an entire field on the strength of one good harvest.
+P The report's authors were careful not to ______ the results of a single season. The new wheat had yielded well, they wrote, but rainfall that year had been unusually generous, and no farmer should replant an entire field on the strength of one good harvest. They asked for three more years of trials, in wet fields and in dry ones, before anyone drew a conclusion.
 + overstate
 - duplicate || Lặp lại: họ không nói tới việc làm lại thí nghiệm.
 - conceal || Che giấu: họ công bố kết quả tốt, chỉ dặn đừng tin quá.
@@ -119,21 +119,21 @@ P Economists studying a chain of coffee shops noticed that customers who paid wi
 - the belief that a longer card is worth more than a short one. || Không có dữ liệu về giá trị thẻ.
 E Cùng cần 10 lần mua, khác biệt duy nhất là hai dấu có sẵn, tức là cảm giác đã bắt đầu.
 #BOU E
-P Mount Erebus, in Antarctica, is the southernmost active volcano on ______ crater holds a lake of molten rock that has been bubbling for at least fifty years.
+P Mount Erebus, in Antarctica, is the southernmost active volcano on ______ crater holds a lake of molten rock that has been bubbling for at least fifty years. Scientists who work there in summer climb to the rim in heavy coats and look down into the heat.
 + Earth. Its
 - Earth, its || Hai mệnh đề độc lập nối bằng dấu phẩy: comma splice.
 - Earth its || Hai câu dính liền.
 - Earth, and, its || Thừa dấu phẩy sau and.
 E Hai câu đầy đủ ("Mount Erebus... is", "Its crater holds"), tách bằng dấu chấm.
 #BOU M
-P The quipu, a set of knotted cords used by the Inca to keep ______ could record numbers in the hundreds of thousands without a single written symbol.
+P The quipu, a set of knotted cords used by the Inca to keep ______ could record numbers in the hundreds of thousands without a single written symbol. A trained reader could tell from the position of each knot how many llamas, sacks, or soldiers a village had.
 + accounts,
 - accounts || Cụm chú thích mở bằng phẩy sau quipu phải được đóng bằng phẩy.
 - accounts; || Chấm phẩy cắt chủ ngữ khỏi động từ could record.
 - accounts: || Hai chấm cắt chủ ngữ khỏi động từ.
 E "A set of knotted cords... accounts" là phần chèn giải thích quipu, cần phẩy hai đầu.
 #BOU M
-P Seismologist Inge Lehmann noticed that certain earthquake waves appeared where none should have ______ in 1936 she proposed that Earth's liquid core must contain a solid center.
+P Until the 1930s, most scientists believed that the middle of the planet was entirely liquid, like the yolk of an egg. Seismologist Inge Lehmann noticed that certain earthquake waves appeared where none should have ______ in 1936 she proposed that Earth's liquid core must contain a solid center.
 + been;
 - been, || Comma splice: hai câu đầy đủ.
 - been || Hai câu dính liền.
@@ -147,7 +147,7 @@ P The translator faced a choice familiar to anyone who has carried a poem from o
 - another || Thiếu dấu ngăn, câu dính liền.
 E Mệnh đề độc lập xong ("faced a choice..."), hai chấm mở ra chính lựa chọn đó.
 #FSS E
-P Every autumn, the leaves of the ginkgo trees that line the avenue ______ bright yellow within the space of a few days, and visitors come from across the city to photograph them.
+P Every autumn, the leaves of the ginkgo trees that line the avenue ______ bright yellow within the space of a few days, and visitors come from across the city to photograph them. By the end of the month the ground beneath them is as bright as the branches were.
 + turn
 - turns || Chủ ngữ là leaves (số nhiều), không phải avenue.
 - turning || Không phải động từ chia, câu thiếu động từ chính.
@@ -168,7 +168,7 @@ P Listeners in the courts of the old kingdom did not always arrive on time. Some
 - there are repeated scenes in the epic, which allow latecomers to follow the story. || "There" không phải vật được thiết kế; cụm mở đầu treo lơ lửng.
 E Thứ được thiết kế để đọc to là the epic, nên nó phải đứng ngay sau dấu phẩy.
 #TRA E
-P Sea otters lack the thick layer of fat that keeps whales and seals warm in cold water. ______ they rely on their fur, the densest of any mammal, which traps a layer of air against the skin.
+P Sea otters lack the thick layer of fat that keeps whales and seals warm in cold water. ______ they rely on their fur, the densest of any mammal, which traps a layer of air against the skin. An otter spends several hours a day cleaning it, since a dirty coat lets the cold water through.
 + Instead,
 - Likewise, || Rái cá KHÁC cá voi, không giống.
 - For example, || Dựa vào lông không phải ví dụ của việc thiếu mỡ.

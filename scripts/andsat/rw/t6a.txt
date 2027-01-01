@@ -1,33 +1,33 @@
 #WIC E
-P Coral reefs look like solid rock, and for centuries sailors took them to be nothing more. In fact a reef is ______: its surface is covered with thousands of small animals that feed at night and slowly build the stone beneath them.
+P Coral reefs look like solid rock, and for centuries sailors took them to be nothing more. In fact a reef is ______: its surface is covered with thousands of small animals that feed at night and slowly build the stone beneath them. A diver who puts a lamp near it after sunset can see thousands of tiny arms reaching out for food.
 + alive
 - ancient || Có thể đúng, nhưng dấu hai chấm giải thích rằng rạn có động vật sống.
 - fragile || Đoạn không nói rạn dễ vỡ.
 - hollow || Không nói bên trong rỗng.
 E Dấu hai chấm giải thích: bề mặt phủ đầy động vật nhỏ, nên rạn san hô là vật sống, alive.
 #WIC M
-P The orchestra's new conductor does not raise his voice in rehearsal. When the violins rush, he simply lowers his hands and waits. Players say that this silence is more ______ than any scolding, and that no one rushes twice.
+P The orchestra's new conductor does not raise his voice in rehearsal. When the violins rush, he simply lowers his hands and waits. Players say that this silence is more ______ than any scolding, and that no one rushes twice. One cellist compares it to being looked at by a parent who is not angry, only sorry.
 + effective
 - tedious || Buồn tẻ: "no one rushes twice" cho thấy nó có tác dụng.
 - ambiguous || Mơ hồ: người chơi hiểu ngay.
 - customary || Quen thuộc: không phải lý do khiến họ không mắc lại.
 E "No one rushes twice": sự im lặng có hiệu quả, effective.
 #WIC M
-P In her essays on food, M. F. K. Fisher rarely ______ a dish to its ingredients. A bowl of soup is, for her, also the kitchen in which it was eaten, the weather outside, and the quarrel that it ended.
+P In her essays on food, M. F. K. Fisher rarely ______ a dish to its ingredients. A bowl of soup is, for her, also the kitchen in which it was eaten, the weather outside, and the quarrel that it ended. A reader who tried to cook from these pages would learn a good deal about marriage and very little about salt.
 + reduces
 - compares || So sánh món ăn với nguyên liệu thì không hợp với câu sau.
 - restores || Khôi phục: vô nghĩa ở đây.
 - attributes || Quy cho: "attribute a dish to its ingredients" không khớp ý mở rộng phía sau.
 E Bà thấy trong món ăn nhiều thứ hơn nguyên liệu, tức là không thu hẹp nó: reduce... to.
 #WIC H
-P Astronomers had expected the moon of Jupiter called Io to be cold and scarred with ancient craters, as Earth's moon is. The photographs sent back in 1979 ______ that expectation at once: they showed a volcano throwing dust three hundred kilometers into space.
+P Astronomers had expected the moon of Jupiter called Io to be cold and scarred with ancient craters, as Earth's moon is. The photographs sent back in 1979 ______ that expectation at once: they showed a volcano throwing dust three hundred kilometers into space. Within a few months, eight more had been found, and the moon that was supposed to be dead turned out to be the most active body in the solar system.
 + upended
 - refined || Tinh chỉnh: đây là đảo ngược hoàn toàn, không phải chỉnh nhẹ.
 - anticipated || Đoán trước: ngược.
 - warranted || Chứng minh là đúng: ngược.
 E Chờ một thế giới lạnh, thấy núi lửa đang phun: kỳ vọng bị lật đổ, upended.
 #WIC H
-P The poet's early admirers prized her obscurity and were dismayed when, late in life, she began to write about bread, buses, and rain. Yet the late poems are not simple. Their difficulty is only better ______, waiting beneath sentences that a child could read.
+P The poet's early admirers prized her obscurity and were dismayed when, late in life, she began to write about bread, buses, and rain. Yet the late poems are not simple. Their difficulty is only better ______, waiting beneath sentences that a child could read. A reader who hurries through the poem about the bus will have understood every word and missed the funeral to which the passengers are going.
 + concealed
 - defended || Bảo vệ: không hợp với "waiting beneath".
 - understood || Được hiểu: trái ý, vì người mến mộ không nhận ra.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Tardigrades are killed by temperatures that most other small animals are able to withstand. || Không so với loài khác.
 E "But they do so only in a special state": bền bỉ có điều kiện; khi hoạt động thì mong manh.
 #COT M
-P Anthropologist Kwame Boateng claims that the drivers of a certain city's minibuses paint slogans on their vehicles chiefly to attract regular customers and not, as visitors tend to assume, to express personal beliefs.
+P The slogans, which range from jokes to prayers, are painted in letters so large that they can be read from the other end of the street. Anthropologist Kwame Boateng claims that the drivers of a certain city's minibuses paint slogans on their vehicles chiefly to attract regular customers and not, as visitors tend to assume, to express personal beliefs.
 Q Which finding, if true, would most directly support Boateng's claim?
 + Drivers who move to a new route often repaint their slogans to match the tastes of the riders there.
 - Drivers who paint their own slogans spend more time on them than drivers who hire a sign painter do. || Thời gian vẽ không cho biết mục đích.
@@ -126,7 +126,7 @@ P Most desert plants store water in their stems or ______ the baobab stores it i
 - leaves || Hai câu dính liền.
 E Hai mệnh đề độc lập nối bằng liên từ but: ", but".
 #BOU M
-P Tu ______ a Chinese chemist who searched ancient medical texts for a treatment for malaria, received a Nobel Prize in 2015. Her team had tested hundreds of plants before finding one that worked.
+P Tu ______ a Chinese chemist who searched ancient medical texts for a treatment for malaria, received a Nobel Prize in 2015. Her team had tested hundreds of plants before finding one that worked. The plant, a common kind of wormwood, had been recommended for fevers in a book written about sixteen hundred years earlier.
 + Youyou,
 - Youyou || Cụm chú thích cần phẩy mở để đi với phẩy đóng sau malaria.
 - Youyou; || Chấm phẩy cắt chủ ngữ khỏi động từ received.
@@ -140,14 +140,14 @@ P The word "robot" comes from a 1920 play by Karel ______ it is based on a Czech
 - Čapek, which || "Which it is based" sai cấu trúc.
 E Hai mệnh đề độc lập không có liên từ: chấm phẩy.
 #BOU H
-P The town of Longyearbyen, where the sun does not rise between late October and the middle of ______ celebrates its return with a festival that lasts a week.
+P The town of Longyearbyen, where the sun does not rise between late October and the middle of ______ celebrates its return with a festival that lasts a week. Children gather on the steps of an old hospital and call out until the first light touches the top one.
 + February,
 - February || Mệnh đề "where..." mở bằng phẩy, phải đóng bằng phẩy.
 - February; || Chấm phẩy cắt chủ ngữ khỏi động từ celebrates.
 - February, it || Thừa chủ ngữ: The town... it celebrates.
 E Mệnh đề chèn "where the sun... February" cần phẩy hai đầu; động từ của the town là celebrates.
 #FSS E
-P Archaeologists working at the site last summer ______ a set of bone needles so fine that they could still be used to sew silk. The needles are at least twenty thousand years old.
+P Archaeologists working at the site last summer ______ a set of bone needles so fine that they could still be used to sew silk. The needles are at least twenty thousand years old. Each has a hole that was made by turning a sharp stone point, and some were broken and carefully sharpened again.
 + found
 - find || Last summer cần quá khứ.
 - have found || Hiện tại hoàn thành không đi với last summer.
@@ -161,7 +161,7 @@ P The theater company, which performs in parks, train stations, and once even a 
 - have invited || Số nhiều, không hợp với company.
 E Bỏ mệnh đề which: "The theater company invites".
 #FSS H
-P The biographer devotes three chapters to the years that the composer spent teaching in village schools, ______ that they shaped his music more deeply than his studies in Vienna did.
+P The biographer devotes three chapters to the years that the composer spent teaching in village schools, ______ that they shaped his music more deeply than his studies in Vienna did. Folk songs that his pupils sang on the walk home, she shows, turn up thirty years later in his best-known symphony.
 + arguing
 - she argues || Tạo comma splice: hai mệnh đề độc lập nối bằng phẩy.
 - argues || Động từ chia thứ hai không có liên từ nối với devotes.
@@ -175,7 +175,7 @@ P The seeds of the coconut palm are among the largest in the world. They are als
 - Nevertheless, || Không trái với câu trước.
 E Hạt trôi nổi được hàng tháng, NÊN dừa mọc ở nhiều bãi biển xa.
 #TRA M
-P Visitors often assume that the cathedral's stained glass has darkened with age. ______ most of the windows are lighter than they once were, for the grime of six centuries was cleaned away in the 1990s.
+P Visitors often assume that the cathedral's stained glass has darkened with age. ______ most of the windows are lighter than they once were, for the grime of six centuries was cleaned away in the 1990s. People who remember it from their childhood sometimes complain that it has lost its mystery, and refuse to believe that it now looks as its makers meant it to.
 + On the contrary,
 - Accordingly, || Câu sau bác bỏ, không phải kết quả.
 - In addition, || Không thêm ý cùng chiều.

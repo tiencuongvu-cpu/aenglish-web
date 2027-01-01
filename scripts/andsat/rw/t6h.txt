@@ -1,33 +1,33 @@
 #WIC M
-P The senator's memoir is oddly ______ about the one event for which readers will have bought it. The scandal of 1987, which ended her career in a week, receives a single sentence, and that sentence concerns the weather.
+P The senator's memoir is oddly ______ about the one event for which readers will have bought it. The scandal of 1987, which ended her career in a week, receives a single sentence, and that sentence concerns the weather. Her editor is said to have asked for more, and to have been told that it had been a very wet week.
 + reticent
 - candid || Thẳng thắn: ngược.
 - inaccurate || Không nói bà viết sai, chỉ nói bà viết quá ít.
 - nostalgic || Hoài niệm: không liên quan.
 E Cả vụ bê bối chỉ một câu, lại nói về thời tiết: kín tiếng, reticent.
 #WIC H
-P Early accounts of the comet's impact on the dinosaurs treated the matter as settled. More recent work has ______ the picture without overturning it: the impact was decisive, but it fell on ecosystems already strained by a million years of volcanic eruptions.
+P Early accounts of the comet's impact on the dinosaurs treated the matter as settled. More recent work has ______ the picture without overturning it: the impact was decisive, but it fell on ecosystems already strained by a million years of volcanic eruptions. A healthy forest may recover from a blow that a weakened one does not survive, and by then there was little on Earth that could be called healthy.
 + complicated
 - vindicated || Chứng minh là đúng hoàn toàn: không giải thích phần "but" phía sau.
 - obscured || Làm mờ đi: nghiên cứu mới làm rõ thêm, không che khuất.
 - superseded || Thay thế: trái với "without overturning it".
 E Không lật đổ, nhưng thêm yếu tố núi lửa: làm bức tranh phức tạp hơn, complicated.
 #WIC H
-P In the archives of the trading company, the clerk's name appears on thousands of pages and his opinions on none. Only in the margins of one ledger, where he drew the captains with the heads of birds, does his ______ show through.
+P In the archives of the trading company, the clerk's name appears on thousands of pages and his opinions on none. Only in the margins of one ledger, where he drew the captains with the heads of birds, does his ______ show through. His employers evidently never turned to that page, or he would hardly have been kept on, as he was, for another twenty-six years.
 + irreverence
 - diligence || Chăm chỉ: hàng nghìn trang đã cho thấy điều này, không phải ở lề sổ.
 - resentment || Oán giận: vẽ đầu chim là đùa cợt, chưa đủ bằng chứng cho sự oán hận.
 - erudition || Uyên bác: không liên quan tới bức vẽ.
 E Vẽ các thuyền trưởng đầu chim: giễu cợt, thiếu kính nể, irreverence.
 #WIC H
-P The museum's decision to display the forged painting beside the original was not, as some donors feared, an ______ of forgery. The label beneath it explains, inch by inch, how the deception was carried out and how it was found.
+P The museum's decision to display the forged painting beside the original was not, as some donors feared, an ______ of forgery. The label beneath it explains, inch by inch, how the deception was carried out and how it was found. Visitors who have read it tend to go back and forth between the two frames, and most leave with less respect for the forger than they came in with.
 + endorsement
 - admission || Thừa nhận: bảo tàng có thừa nhận đó là tranh giả, nên không phải điều các nhà tài trợ sợ.
 - indictment || Lên án: "was not an indictment" không khớp với nỗi lo của nhà tài trợ.
 - investigation || Điều tra: nhà tài trợ không sợ điều này.
 E Nhà tài trợ sợ bảo tàng cổ xúy tranh giả; bảng chú thích cho thấy không phải vậy: endorsement.
 #WIC X
-P Philosophers sometimes speak as if doubt were a kind of ______, a withholding of the self from every claim. But the doubter whom Montaigne admired was busier than any believer, forever testing, visiting, asking, and changing his seat in order to see the room from another side.
+P Philosophers sometimes speak as if doubt were a kind of ______, a withholding of the self from every claim. But the doubter whom Montaigne admired was busier than any believer, forever testing, visiting, asking, and changing his seat in order to see the room from another side. Such a person does not leave the table when an argument begins, but pulls up another chair.
 + abstention
 - conviction || Niềm tin chắc: trái với "withholding".
 - affliction || Nỗi khổ: không khớp với phần giải thích sau dấu phẩy.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - The regent honeyeater can be saved only if young males are taught to sing by recordings of the songs of older males. || Đoạn không nêu giải pháp.
 E Vòng luẩn quẩn: ít chim, mất bài hót, chim mái không đáp, lại ít hơn: "the second hastens the first".
 #COT H
-P Historian Marta Kowalczyk contends that the sudden popularity of coffeehouses in one eighteenth-century city owed little to coffee itself. What drew customers, she argues, was access to newspapers, which few households could afford.
+P Within ten years, more than sixty such places had opened in a town of forty thousand people, and observers put this down to a new taste for a bitter drink. Historian Marta Kowalczyk contends that the sudden popularity of coffeehouses in one eighteenth-century city owed little to coffee itself. What drew customers, she argues, was access to newspapers, which few households could afford.
 Q Which finding, if true, would most directly support Kowalczyk's argument?
 + Coffeehouses that let their newspaper subscriptions lapse lost most of their trade, while those that began serving cheaper drinks but kept their papers did not.
 - The number of coffeehouses in the city rose at about the same rate as the number of newspapers printed there did between 1720 and 1750. || Tương quan; hai thứ có thể cùng tăng vì lý do khác.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Kowalczyk's argument?
 - Coffee cost more in the city than in neighboring ones, where coffeehouses were fewer and drew most of their customers from merchants. || Không nói tới báo.
 E Bỏ báo thì mất khách; đổi đồ uống nhưng giữ báo thì không mất: báo mới là thứ giữ chân khách.
 #COT H
-P Botanist Kenji Arai hypothesizes that the sticky hairs on the stems of a desert plant benefit it by trapping sand, which makes its leaves unpleasant for caterpillars to eat. Skeptics suggest that the hairs simply reduce the loss of water.
+P Botanist Kenji Arai hypothesizes that the sticky hairs on the stems of a desert plant benefit it by trapping sand, which makes its leaves unpleasant for caterpillars to eat. Skeptics suggest that the hairs simply reduce the loss of water. Both sides agree that caterpillars seldom touch the plant, although it grows where there is little else to eat.
 Q Which finding, if true, would most strongly support Arai's hypothesis?
 + Plants from which the sand was gently brushed suffered more caterpillar damage than plants left coated, though both had their hairs intact.
 - Plants whose hairs had been shaved off lost more water and suffered more caterpillar damage than plants whose hairs had been left alone. || Cạo lông thay đổi cả hai yếu tố, nên không tách được vai trò của cát.
@@ -132,21 +132,21 @@ P Of the languages once spoken along the river, only two ______ and Awa, whose l
 - survive Teno || Thiếu dấu ngăn; "survive Teno" bị hiểu là sống lâu hơn Teno.
 E "Only two survive" là câu trọn nghĩa; hai chấm nêu tên hai ngôn ngữ.
 #BOU H
-P The engineers who inspected the dam after the flood found that the ______ not the concrete, had failed. Their report surprised the builders, who had tested the gates only a year earlier.
+P The engineers who inspected the dam after the flood found that the ______ not the concrete, had failed. Their report surprised the builders, who had tested the gates only a year earlier. The inspectors found the metal bent outward like the lid of a can, while the wall on either side had not moved by the width of a finger.
 + steel gates,
 - steel gates || Cụm chèn "not the concrete" cần phẩy mở để đi với phẩy đóng.
 - steel, gates || Phẩy chen giữa tính từ và danh từ.
 - steel gates; || Chấm phẩy cắt chủ ngữ khỏi động từ had failed.
 E "Not the concrete" là phần chèn tương phản, nằm giữa hai dấu phẩy.
 #BOU H
-P The poem was published anonymously in 1820. Its author—so the publisher later ______ had begged him to burn it. The only copy that survives is scorched along one edge.
+P The poem was published anonymously in 1820. Its author—so the publisher later ______ had begged him to burn it. The only copy that survives is scorched along one edge. He kept the poet's letter as well, and the two were sold together at auction in 1911.
 + claimed—
 - claimed, || Phần chèn mở bằng gạch ngang phải đóng bằng gạch ngang.
 - claimed; || Chấm phẩy cắt chủ ngữ khỏi động từ had begged.
 - claimed || Thiếu dấu đóng phần chèn.
 E Dấu gạch ngang phải đi thành cặp: "Its author—so the publisher later claimed—had begged".
 #FSS H
-P The curator's notes make clear that neither the date on the frame nor the signatures on the back of the canvas ______ added by the painter herself.
+P The portrait was bought in 1932 from a dealer who swore that every mark on it was genuine. The curator's notes make clear that neither the date on the frame nor the signatures on the back of the canvas ______ added by the painter herself.
 + were
 - was || Với neither... nor, động từ theo chủ ngữ gần nhất: signatures (số nhiều).
 - has been || Số ít.
@@ -167,7 +167,7 @@ P The researchers found that the crows not only recognized the masks of people w
 - but they also teaching || Sai cấu trúc động từ.
 E Not only + recognized, but also + taught: cùng dạng quá khứ.
 #TRA H
-P The philosopher held that a promise binds only the person who makes it. Her critics replied that nations are bound by treaties signed centuries ago by people long dead. She did not dispute the fact. ______ she denied that a treaty is a promise.
+P The philosopher held that a promise binds only the person who makes it. Her critics replied that nations are bound by treaties signed centuries ago by people long dead. She did not dispute the fact. ______ she denied that a treaty is a promise. It was, she argued, a law that each generation chooses again by continuing to obey it, and a generation might choose otherwise.
 + Rather,
 - Therefore, || Việc không tranh cãi sự kiện không dẫn tới việc phủ nhận này.
 - Similarly, || Hai câu là "không làm A" và "làm B", không phải so sánh giống nhau.

@@ -6,21 +6,21 @@ P Critics who call the architect's hospital "cold" have probably not been patien
 - evasion || Lảng tránh: trái với sự chu đáo được tả.
 E Cần từ trái với "indifference" (thờ ơ): cửa sổ thấp cho người nằm giường là sự quan tâm chu đáo, solicitude.
 #WIC H
-P Ecologists once treated the island's lichens as mere scenery, a gray crust on which more interesting organisms walked. Measurements of nitrogen have made that view ______: without the lichens, almost nothing else on the island could grow.
+P Ecologists once treated the island's lichens as mere scenery, a gray crust on which more interesting organisms walked. Measurements of nitrogen have made that view ______: without the lichens, almost nothing else on the island could grow. Strip a rock of its gray crust, and within a few years the mosses go, then the beetles that live in the mosses, and then the birds that eat the beetles.
 + untenable
 - ubiquitous || Có ở khắp nơi: số liệu làm quan điểm cũ sụp đổ, không làm nó phổ biến.
 - inevitable || Không tránh khỏi: ngược nghĩa.
 - incomprehensible || Khó hiểu: quan điểm cũ sai chứ không khó hiểu.
 E Dấu hai chấm giải thích: thiếu địa y thì không gì mọc được, nên quan điểm "chỉ là phông nền" không thể đứng vững: untenable.
 #WIC H
-P The novelist claimed that she never revised, and her publishers were happy to repeat the story. Her notebooks ______ it. A single paragraph of her best-known novel exists there in eleven versions, no two of which begin with the same word.
+P The novelist claimed that she never revised, and her publishers were happy to repeat the story. Her notebooks ______ it. A single paragraph of her best-known novel exists there in eleven versions, no two of which begin with the same word. In the margin beside the ninth of them, she has written the word "almost," and beside the tenth, "worse."
 + belie
 - embellish || Tô vẽ thêm: sổ tay lật tẩy câu chuyện, không thêm thắt.
 - predate || Có trước: đúng về thời gian nhưng không phải ý mà câu sau giải thích.
 - echo || Nhắc lại: ngược.
 E Mười một bản nháp của một đoạn chứng tỏ bà có sửa: belie = cho thấy là sai.
 #WIC H
-P The governor's supporters praised his decision as bold, but it was in truth ______. Every neighboring state had already adopted the same policy, his own advisers had urged it for years, and the legislature had made plain that it would act if he did not.
+P The governor's supporters praised his decision as bold, but it was in truth ______. Every neighboring state had already adopted the same policy, his own advisers had urged it for years, and the legislature had made plain that it would act if he did not. On the day when he signed the law, a newspaper in the next state congratulated him on having caught up with everyone else.
 + belated
 - audacious || Táo bạo: đồng nghĩa với bold, trái với "but in truth".
 - ill-advised || Dại dột: cố vấn của ông đã khuyên làm.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Researchers disagree about whether the lullabies of distant cultures are as similar as they seem to be. || Tranh luận là VÌ SAO giống, không phải có giống hay không.
 E Kết luận của đoạn ở câu cuối: mỗi nơi tự tìm ra điều trẻ chịu nghe, nên giống nhau mà không cần chung gốc.
 #COT H
-P Archaeologist Iman Farouk argues that the stone circles on a certain plain were built as pens for livestock and not, as is often supposed, as places of ceremony.
+P There are forty-one of the circles, and the largest could hold a small village. No roof ever covered any of them. Archaeologist Iman Farouk argues that the stone circles on a certain plain were built as pens for livestock and not, as is often supposed, as places of ceremony.
 Q Which finding, if true, would most directly support Farouk's argument?
 + Soil inside the circles contains far more of the phosphorus left by animal dung than soil just outside them does.
 - The circles stand within a day's walk of a river at which herders are known to have watered their animals. || Gần sông chỉ cho thấy có người chăn nuôi trong vùng, không nói vòng đá để làm gì.
@@ -98,7 +98,7 @@ R 1950|80|8
 R 1955|82|46
 R 1960|83|84
 R 1965|87|92
-P It is often assumed that television replaced radio in the home. A historian of technology objects that households added the new device without giving up the old one. The figures for one country bear her out: ______
+P A new machine, we tend to think, pushes an old one out of the house. It is often assumed that television replaced radio in the home. A historian of technology objects that households added the new device without giving up the old one. The figures for one country bear her out: ______
 Q Which choice most effectively uses data from the graph to complete the text?
 + between 1950 and 1965, as television ownership rose from 8% to 92%, radio ownership rose as well, from 80% to 87%.
 - by 1960 the percentage of households that owned a television, 84%, had passed the percentage that owned a radio, 83%. || Đúng số, nhưng dễ hiểu thành TV thay radio.
@@ -120,7 +120,7 @@ P In a certain valley, terraces built five centuries ago still hold soil on the 
 - was of more concern to the geologists than to the farmers who lived in the valley. || Không so sánh sự quan tâm.
 E Điểm phân biệt: có hàng xóm còn dọn rãnh thoát nước chung hay không.
 #BOU M
-P Physicist Lise Meitner explained in 1939 how a uranium nucleus could split in ______ her longtime collaborator, Otto Hahn, alone received the Nobel Prize for the discovery.
+P Physicist Lise Meitner explained in 1939 how a uranium nucleus could split in ______ her longtime collaborator, Otto Hahn, alone received the Nobel Prize for the discovery. Meitner had been forced to leave Germany the year before, and the two had gone on working together by letter.
 + two, but
 - two but || Hai mệnh đề độc lập nối bằng but cần dấu phẩy.
 - two, || Comma splice: thiếu liên từ.
@@ -148,21 +148,21 @@ P Whether the tunnel can be finished before the winter rains ______ on how quick
 - arrive; depends || Chấm phẩy cắt chủ ngữ khỏi động từ.
 E Cả mệnh đề "Whether... arrive" là chủ ngữ; động từ depends theo ngay, không dấu câu.
 #FSS H
-P Among the objects displayed in the final room of the exhibition ______ a pair of spectacles, its frame mended with wire, that the poet wore until her death.
+P Among the objects displayed in the final room of the exhibition ______ a pair of spectacles, its frame mended with wire, that the poet wore until her death. Visitors tend to pass quickly by the medals and manuscripts and to stand for a long time in front of it.
 + is
 - are || Chủ ngữ là "a pair" (số ít) đứng sau động từ, không phải objects hay spectacles.
 - were || Số nhiều, không hợp với a pair.
 - have been || Số nhiều.
 E Câu đảo: "a pair of spectacles is among the objects". A pair là số ít; its cũng cho biết số ít.
 #FSS H
-P The committee recommended that the bridge ______ to traffic until engineers could determine why two of its cables had stretched. The city refused, and for eleven days buses went on crossing it.
+P The committee recommended that the bridge ______ to traffic until engineers could determine why two of its cables had stretched. The city refused, and for eleven days buses went on crossing it. Passengers on the upper deck reported that they could hear the metal singing in the wind.
 + be closed
 - is closed || Sau recommended that cần động từ nguyên mẫu (giả định thức).
 - was closed || Kể một sự việc đã xảy ra, không phải lời đề nghị.
 - will be closed || Không dùng tương lai sau recommended that.
 E Recommend that + chủ ngữ + động từ nguyên mẫu: be closed.
 #FSS H
-P The sculptor's late works, carved when arthritis had made it nearly impossible for her to hold a chisel, ______ a looseness that younger artists have tried in vain to imitate.
+P The sculptor's late works, carved when arthritis had made it nearly impossible for her to hold a chisel, ______ a looseness that younger artists have tried in vain to imitate. One of them has admitted to tying a weight to his wrist for a whole summer in order to learn her secret.
 + possess
 - possesses || Chủ ngữ là works (số nhiều).
 - possessing || Câu thiếu động từ chính.

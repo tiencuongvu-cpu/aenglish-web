@@ -1,12 +1,12 @@
 #WIC E
-P Before photographs could be printed in color, some studios hired artists to paint over black-and-white prints by hand. The work was slow and ______: a single careless stroke could turn a sitter's cheek green and spoil the picture.
+P Before photographs could be printed in color, some studios hired artists to paint over black-and-white prints by hand. The work was slow and ______: a single careless stroke could turn a sitter's cheek green and spoil the picture. Customers paid twice the usual price for the result, and some complained afterward that their own eyes were not that blue.
 + delicate
 - profitable || Dấu hai chấm giải thích bằng nguy cơ làm hỏng, không phải tiền lời.
 - repetitive || Lặp lại không khiến một nét vẽ ẩu làm hỏng tranh.
 - secret || Không có gì bí mật.
 E Chỉ một nét ẩu là hỏng: công việc đòi hỏi sự tinh tế, cẩn thận: delicate.
 #WIC M
-P The two sisters disagreed about almost everything, but on one point they were ______. The farm that their mother had built would not be sold, whatever price was offered.
+P The two sisters disagreed about almost everything, but on one point they were ______. The farm that their mother had built would not be sold, whatever price was offered. When the third buyer of the year came up the path, they met him at the gate together and did not let him finish his first sentence.
 + united
 - mistaken || Đoạn không đánh giá họ đúng hay sai.
 - hesitant || "Whatever price was offered" cho thấy họ rất dứt khoát.
@@ -28,7 +28,7 @@ P Mathematician Srinivasa Ramanujan seldom explained how he had arrived at his f
 - modest || Khiêm tốn: không liên quan.
 E "Only a handful are wrong": trực giác đáng tin, vững chắc: sound (tính từ).
 #WIC H
-P Restaurant critics have long assumed that diners prize variety. A recent study suggests that too long a menu may in fact ______ them. Offered eighty dishes, diners took twice as long to choose, and most of them finally ordered something that they had eaten there before.
+P Restaurant critics have long assumed that diners prize variety. A recent study suggests that too long a menu may in fact ______ them. Offered eighty dishes, diners took twice as long to choose, and most of them finally ordered something that they had eaten there before. A rival across the street, with a card of nine, served its last customers an hour earlier and was fuller the following week.
 + overwhelm
 - entice || Quyến rũ: "in fact" cần ý trái với việc thích đa dạng.
 - distinguish || Phân biệt: vô nghĩa ở đây.
@@ -76,7 +76,7 @@ Q Based on the text, what did the narrator learn long after he had tasted the fo
 - That his grandmother had known very well what it was || Bà ném đi vì không biết; đoạn không nói bà biết.
 E "Brought so far and treasured so jealously": gia đình kia rất quý món nấm khô, mà nhiều năm sau người kể mới biết.
 #COT M
-P Biologist Hana Sato proposes that a species of fish that lives in dark caves lost its eyes over time because eyes are costly: they use energy that the fish, which often go hungry, cannot spare.
+P In pools deep underground, where no light has ever reached, food arrives only when a flood washes it in. Biologist Hana Sato proposes that a species of fish that lives in dark caves lost its eyes over time because eyes are costly: they use energy that the fish, which often go hungry, cannot spare.
 Q Which finding, if true, would most directly support Sato's proposal?
 + In a related species that still has eyes, the eyes and the parts of the brain that serve them use a large share of the body's energy.
 - In a related species that still has eyes, the fish live near the surface and find their food mostly by sight and seldom by touch. || Cho thấy mắt có ích ở nơi sáng, không nói về chi phí năng lượng.
@@ -84,7 +84,7 @@ Q Which finding, if true, would most directly support Sato's proposal?
 - The young of the cave fish begin to grow eyes before they hatch, but the eyes stop growing after only a few days. || Cho thấy tổ tiên có mắt, không nói về năng lượng.
 E Lập luận dựa trên "eyes are costly": cần số liệu cho thấy mắt thực sự ngốn nhiều năng lượng.
 #COT M
-P In a review of a new play, a critic argues that the playwright uses humor to make the audience aware of how little the main character, Teodor, understands his own family.
+P A joke can tell the audience something that the person who makes it does not know. In a review of a new play, a critic argues that the playwright uses humor to make the audience aware of how little the main character, Teodor, understands his own family.
 Q Which quotation from the play most effectively illustrates the critic's claim?
 + TEODOR: "My children tell me everything. Only last week I learned from the mailman that my son is married."
 - TEODOR: "I have four children and three chairs, and so every dinner in this house begins with a war." || Hài hước nhưng nói về thiếu ghế, không phải thiếu hiểu biết.
@@ -121,21 +121,21 @@ P Chess players who study with computers now reach the highest rank at a younger
 - encouraged young players to study the games that masters played in the past. || Không có thông tin.
 E Kết quả trí nhớ giống hệt 50 năm trước (tốt với thế cờ thật, kém với thế ngẫu nhiên): kiểu trí nhớ không đổi.
 #BOU E
-P The museum owns more than nine thousand ______ only two hundred of them can be displayed at a time. The rest are kept in long gray drawers beneath the building.
+P The museum owns more than nine thousand ______ only two hundred of them can be displayed at a time. The rest are kept in long gray drawers beneath the building. A few that are too fragile to be moved can be seen only in photographs.
 + masks;
 - masks, || Comma splice.
 - masks || Hai câu dính liền.
 - masks, of which || "Of which only two hundred of them" thừa "of them".
 E Hai mệnh đề độc lập không có liên từ: chấm phẩy.
 #BOU M
-P In the workshop where Stradivari built his ______ apprentices kept the fires low so that the varnish would dry slowly. Some makers believe that this patience is the secret of the instruments' sound.
+P In the workshop where Stradivari built his ______ apprentices kept the fires low so that the varnish would dry slowly. Some makers believe that this patience is the secret of the instruments' sound. Others have pointed to the wood, the glue, or the weather, and modern scientists have not settled the question.
 + violins,
 - violins || Cụm mở đầu dài kết thúc ở violins, cần dấu phẩy trước chủ ngữ apprentices.
 - violins; || Trước chấm phẩy chưa phải câu đầy đủ.
 - violins. || Tạo câu cụt.
 E Cụm giới từ mở đầu "In the workshop where..." + phẩy + mệnh đề chính.
 #BOU M
-P The astronomer Vera Rubin, whose measurements of spinning galaxies gave the first strong evidence of dark ______ once said that she became an astronomer because of a window beside her childhood bed.
+P The astronomer Vera Rubin, whose measurements of spinning galaxies gave the first strong evidence of dark ______ once said that she became an astronomer because of a window beside her childhood bed. She used to lie awake and watch the stars move across it when she should have been asleep.
 + matter,
 - matter || Mệnh đề whose mở bằng phẩy phải đóng bằng phẩy.
 - matter; || Chấm phẩy cắt chủ ngữ khỏi động từ said.
@@ -149,14 +149,14 @@ P Early viewers of the painting asked the same question that visitors ask ______
 - today; and is || Thừa and: câu hỏi chính là "the same question", không phải ý thêm.
 E Mệnh đề độc lập + hai chấm + nội dung của câu hỏi.
 #FSS E
-P The number of wild tigers in Nepal, which fell sharply in the twentieth century, ______ nearly tripled since 2009. Conservationists credit the villagers who patrol the forests at night.
+P The number of wild tigers in Nepal, which fell sharply in the twentieth century, ______ nearly tripled since 2009. Conservationists credit the villagers who patrol the forests at night. Farmers whose animals are killed by a tiger are now paid for them, which has made the patrols a good deal more popular.
 + has
 - have || Chủ ngữ là the number (số ít).
 - are || Sai số và sai cấu trúc với tripled.
 - having || Câu thiếu động từ chính.
 E "The number of..." là số ít: has tripled.
 #FSS M
-P Pottery from the region is easy to recognize because ______ made from a red clay found nowhere else. Archaeologists have found pieces of it hundreds of kilometers away.
+P Pottery from the region is easy to recognize because ______ made from a red clay found nowhere else. Archaeologists have found pieces of it hundreds of kilometers away. Because the clay is rich in iron, a broken edge shines slightly when it is held up to the light.
 + it is
 - they are || Pottery là danh từ không đếm được, số ít.
 - its || Tính từ sở hữu, câu thiếu chủ ngữ và động từ.
@@ -170,7 +170,7 @@ P The auditorium was full, and several people had brought cushions. A few had ev
 - the students' surprise was great when the speaker sat down after ten minutes. || "Surprise" không được báo gì cả.
 E Người "having been told" là the students.
 #TRA E
-P The Atacama Desert in Chile is one of the driest places on Earth; some of its weather stations have never recorded rain. ______ more than a million people live there, most of them on water piped down from the Andes.
+P The Atacama Desert in Chile is one of the driest places on Earth; some of its weather stations have never recorded rain. ______ more than a million people live there, most of them on water piped down from the Andes. Some villages also hang fine nets on the hillsides, which catch the morning fog and turn it into water for gardens.
 + Nevertheless,
 - Consequently, || Khô hạn không dẫn tới việc đông người.
 - In other words, || Không diễn đạt lại.

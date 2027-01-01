@@ -6,14 +6,14 @@ P The island has only one river, and until a survey in 1951 the ______ source wa
 - rivers's || Cách viết này không tồn tại.
 E Một con sông, sở hữu: river's.
 #FSS M
-P The two ______ findings, published a week apart, contradicted each other on nearly every point.
+P Two university laboratories, one in Oslo and the other in Seoul, set out separately to measure how quickly the same alloy corrodes in seawater. The two ______ findings, published a week apart, contradicted each other on nearly every point. It later emerged that they had used water of very different temperatures.
 + laboratories'
 - laboratory's || "Two" đòi số nhiều.
 - laboratories || Thiếu sở hữu cách trước "findings".
 - laboratorys' || Số nhiều của laboratory là laboratories.
 E Hai phòng thí nghiệm, sở hữu: laboratories'.
 #FSS M
-P The ______ show scenes from daily life: a woman mending a net, two boys arguing over a kite, a dog asleep in a doorway.
+P The small chapel stands at the end of a farm road, and nothing about its plain exterior prepares visitors for what an unknown painter left inside it around 1480. The ______ show scenes from daily life: a woman mending a net, two boys arguing over a kite, a dog asleep in a doorway. Saints and angels, which one would expect to find there, appear only on the ceiling.
 + chapel's walls
 - chapels walls || Thiếu sở hữu cách.
 - chapel's wall's || "Walls" chỉ là số nhiều, không sở hữu gì. Động từ "show" theo ngay sau.
@@ -27,7 +27,7 @@ P Fire ants survive floods by linking their legs to form living rafts. When ____
 - its || Số ít, không thay được cho "fire ants".
 E Fire ants → their nests.
 #FSS H
-P The archive's newest collection consists of several ______ diaries, all written in the 1890s by schoolteachers on the northern plains.
+P Historians of education have long relied on official reports, which record attendance and budgets but seldom say what a day in a classroom was like. The archive's newest collection consists of several ______ diaries, all written in the 1890s by schoolteachers on the northern plains. The writers describe stoves that would not light, pupils who rode ten miles to school, and the loneliness of winter.
 + women's
 - womens' || Women đã là số nhiều; thêm 's, không thêm s'.
 - woman's || "Several ... all written by schoolteachers" cho thấy nhiều người.

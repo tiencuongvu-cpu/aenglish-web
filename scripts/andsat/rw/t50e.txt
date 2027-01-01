@@ -1,0 +1,215 @@
+#WIC M
+P The first billiard balls were made of ivory, and a single elephant gave only enough for a handful of them. In the 1860s a company in New York, worried about its supply, offered ten thousand dollars to anyone who could find a substitute. John Wesley Hyatt, a young printer, mixed cotton that had been treated with acid with a little camphor, and got a hard, shining material. It was not very good for billiard balls. It was excellent for combs, collars, and film. He had answered a question that the company had not ______.
++ asked
+- understood || Công ty hiểu rõ mình cần gì; vấn đề là họ không hỏi về lược hay phim.
+- repeated || Không nói hỏi lại hay không.
+- avoided || Không ai né câu hỏi.
+E Công ty hỏi về bóng bi-a; ông lại tìm ra vật liệu cho lược, cổ áo, phim → trả lời câu hỏi KHÔNG AI ĐẶT RA.
+#WIC M
+P For most of his life, a man in our town took a photograph of the same corner at eight o'clock every morning. When he was asked what he was photographing, he said, "Nothing. That is the point." There are more than four thousand of the pictures. In any one of them you see a wet street, or a dog, or a woman with a bag. But turn the pages quickly, and children grow up, shops change hands, and a tree goes from a stick to a roof. What no single picture shows is perfectly ______ in all of them together.
++ visible
+- ordinary || Từng bức mới là bình thường; điều cả tập cho thấy là sự thay đổi.
+- accidental || Không nói về sự tình cờ.
+- motionless || Ngược: lật nhanh thì thấy mọi thứ chuyển động.
+E "What no single picture shows" ↔ xem cả tập thì THẤY RÕ.
+#WIC M
+P The taco is older than the truck that sells it, older than the hard shell, and a good deal older than the chain restaurants that carried the shell around the world. Miners in Mexico seem to have given it its name: a taco was a small piece of paper wrapped around gunpowder and pushed into a hole in the rock. The lunch that they carried underground had the same shape. Anyone who complains that a taco with fish or with noodles in it is not a real one should keep in mind how ______ the word was from the start.
++ flexible
+- sacred || Từ này vốn chỉ gói thuốc nổ; không có gì thiêng liêng.
+- precise || Ngược: từ này chuyển từ thuốc nổ sang bữa trưa.
+- unpopular || Không nói về việc được ưa chuộng hay không.
+E Từ "taco" từng chuyển từ gói thuốc súng sang món ăn → ngay từ đầu đã LINH HOẠT.
+#WIC H
+P When breakdancing was added to the Olympic Games, some of its oldest dancers were uneasy. They had learned to dance at parties in the Bronx, in a circle of people who shouted, laughed, and stepped in when they thought that they could do better. Nobody had kept the score. They did not object to being judged, they said, for the circle had always judged them, and harshly. What they feared was that a dance that had lived on surprise would learn to please a panel, and that the young would practice what was rewarded until it became ______.
++ predictable
+- competitive || Nó vốn đã luôn có tranh tài trong vòng tròn.
+- difficult || Họ không sợ khó, mà sợ mất bất ngờ.
+- controversial || Không nói về tranh cãi sau này.
+E Điệu nhảy sống nhờ SỰ BẤT NGỜ; điều đáng sợ là nó thành DỄ ĐOÁN.
+#WIC H
+P Pythagoras left no writing. Everything that we are told about him was written down by people who lived long after his death, and the later the writer, the more he seems to know. Those who came a hundred years after him mention a teacher with strict rules about beans. Those who came eight hundred years after him know what he said to an eagle and which of his thighs was made of gold. Historians have learned to be wary of a life that becomes more ______ as it goes farther from its source.
++ detailed
+- doubtful || Nếu càng xa càng đáng ngờ thì hiển nhiên phải dè chừng; đoạn tả việc kể càng RÕ.
+- uneventful || Ngược: càng về sau càng nhiều chuyện lạ.
+- admirable || Chuyện đậu và đùi vàng không nói ông đáng khâm phục hơn.
+E "the later the writer, the more he seems to know" → càng xa nguồn càng CHI TIẾT, đó là điều đáng ngờ.
+#TSP M
+P The following text is from Charles Dickens's 1837 novel "The Pickwick Papers." That punctual servant of all work, the sun, had just risen, and begun to strike a light on the morning of the thirteenth of May, one thousand eight hundred and twenty-seven, when Mr. Samuel Pickwick burst like another sun from his slumbers, threw open his chamber window, and looked out upon the world beneath. Goswell Street was at his feet, Goswell Street was on his right hand—as far as the eye could reach, Goswell Street extended on his left; and the opposite side of Goswell Street was over the way.
+Q Which choice best describes the main purpose of the text?
++ To introduce a character in a grand style that is comically out of proportion to what he sees
+- To suggest that a character has woken up in a place that he does not immediately recognize || Ông mở cửa sổ đầy tự tin, không bối rối.
+- To show that a character is disappointed by the narrowness of the street on which he lives || Không có dấu hiệu thất vọng.
+- To describe the beauty of a city street in the light of an early morning in the spring || Con phố không được tả đẹp; chỉ lặp tên bốn lần.
+E Giọng hùng tráng ("another sun", "the world beneath") nhưng thứ nhìn thấy chỉ là… phố Goswell bốn lần → hài vì QUÁ KHỔ.
+#TSP M
+P Jumping rope looks like one skill, and children who cannot do it are often told to jump higher. A teacher of physical education filmed thirty beginners and watched them slowly. **Almost all of them were jumping high enough.** What went wrong was that they jumped when they saw the rope, and by then it was too late. She took the rope away and had them jump to a drum. When the rope was given back, most of them could do it within a week.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It reports an observation that rules out the usual explanation of a difficulty.
+- It gives the reason that most of the beginners were able to succeed in a week. || Họ thành công nhờ tập theo nhịp trống.
+- It supports the advice that is usually given to children who cannot jump rope. || Ngược: lời khuyên "nhảy cao hơn" là thừa.
+- It describes the method that the teacher used in order to study the beginners. || Phương pháp (quay phim) ở câu trước.
+E Lời khuyên thường gặp: nhảy cao hơn. In đậm: họ ĐÃ nhảy đủ cao → lý do quen thuộc bị loại.
+#CTC H
+P1 The Iliad says that the Greeks burned Troy after a war of ten years. In the 1870s Heinrich Schliemann dug where the poem said that the city had been, and he found a city, and it had been burned. It is hard to ask more of a poem than that.
+P2 There are nine cities on the hill, one on top of another, and several of them burned. The one that Schliemann took for Homer's was a thousand years too old. A later one is of about the right age, and it, too, was destroyed by fire. So were most of the large towns of that part of the world within the same fifty years. The fire was real. Whose fire it was, the ashes do not say.
+Q Based on the texts, how would the author of Text 2 most likely characterize the reasoning in Text 1?
++ It treats evidence that a city burned as if it were evidence that the Greeks burned it.
+- It relies on a poem even though digging has shown that no city ever stood on the hill. || Có tới chín thành phố trên đồi.
+- It fails to mention that the city that Schliemann found had never been damaged by fire. || Thành ấy có cháy; vấn đề là quá cổ.
+- It supposes that fires were more common in the ancient world than they really were. || Text 2 lại nói cháy rất phổ biến thời ấy.
+E Text 2: "The fire was real. Whose fire it was, the ashes do not say" → cháy là thật nhưng không chứng minh AI đốt.
+#CID M
+P The following text is from Sir Walter Scott's 1808 poem "Lochinvar." / O young Lochinvar is come out of the west, / Through all the wide Border his steed was the best; / And save his good broadsword he weapons had none, / He rode all unarm'd, and he rode all alone. / So faithful in love, and so dauntless in war, / There never was knight like the young Lochinvar.
+Q What does the text indicate about Lochinvar's journey?
++ He makes it without companions and carries only a sword.
+- He makes it on a horse that is slower than those of other riders. || "his steed was the best".
+- He makes it because he has been ordered to fight in a war. || "dauntless in war" là phẩm chất, không phải lý do đi.
+- He makes it without any weapon that he could use to defend himself. || "save his good broadsword": trừ thanh gươm ra.
+E "save" = trừ ra. Không có vũ khí nào TRỪ thanh gươm; "all alone" = một mình.
+#CID H
+P For a long time, beginners on the violin were taught to play only in tune, and those who could not were sent away. A teacher in Kyoto took the opposite road. Her youngest pupils first spend a month learning to hear. She plays two notes, and they say whether the second is higher, lower, or the same. They laugh a good deal, because she sometimes sings instead and does it badly on purpose. When at last they are given a violin, they still play out of tune, like everybody else. But they make a face when they do it, she says, and a child who makes a face can teach herself.
+Q Which choice best states the main idea of the text?
++ A teacher trains children to notice mistakes in pitch before they play so that they can later correct themselves.
+- A teacher has found that children who learn to listen first will play in tune as soon as they are given a violin. || "they still play out of tune, like everybody else".
+- A teacher believes that children learn more from a person who makes mistakes than from a person who does not. || Bà hát sai để vui và để luyện nghe, không phải ý chính.
+- A teacher has shown that playing in tune is less important for young children than enjoying their lessons. || Mục tiêu vẫn là chơi đúng cao độ.
+E "a child who makes a face can teach herself": nghe ra lỗi TRƯỚC → tự sửa về sau.
+#COT M
+P Muskrats live in ponds and marshes and come up to breathe through holes in the ice. In the winter, biologist Per Sundin noticed, they leave little heaps of frozen plants over some of the holes. He thinks that the heaps work as lids, which keep the water in the hole from freezing. Another possibility is that the animals simply drop their food there.
+Q Which finding, if true, would most directly support Sundin's idea?
++ When the heaps were taken away, those holes froze within a night, while holes that kept their heaps stayed open.
+- When the heaps were taken away, the muskrats swam to another part of the pond in order to look for something to eat. || Hợp với giả thuyết "thức ăn", không nói về đóng băng.
+- The heaps were made of the same plants that muskrats in the pond were seen eating at other times of the year. || Nghiêng về giả thuyết đồ ăn rơi.
+- The heaps were larger in ponds where many muskrats lived than in ponds where there were only a few of them. || Không cho biết đống cây có tác dụng gì.
+E "lids… keep the water from freezing": bỏ nắp → đóng băng; còn nắp → vẫn mở.
+#COT H
+P "Delight in Disorder" is a 1648 poem by Robert Herrick about the way in which a woman is dressed. A student claims that the speaker not only forgives small signs of carelessness but finds them more attractive than perfection.
+Q Which quotation from "Delight in Disorder" most effectively illustrates the student's claim?
++ "A careless shoe-string, in whose tie / I see a wild civility: / Do more bewitch me, than when art / Is too precise in every part."
+- "A lawn about the shoulders thrown / Into a fine distraction" || Tả khăn lệch nhưng không so với sự hoàn hảo.
+- "An erring lace, which here and there / Enthrals the crimson stomacher" || Chỉ tả dải ren lệch.
+- "A cuff neglectful, and thereby / Ribands to flow confusedly" || Chỉ tả cổ tay áo xộc xệch.
+E Cần SO SÁNH HƠN với sự hoàn hảo: "Do more bewitch me, than when art / Is too precise".
+#COQ M
+T Time Needed to Name 50 Ink Colors (seconds)
+R Group|Colored squares|Words that match the ink|Words that do not match the ink
+R Adults|32|30|54
+R Children who can read|50|48|88
+R Children who cannot read yet|61|62|61
+P If the word "blue" is printed in red ink, most people are slow to say "red." They read the word before they can stop themselves. Psychologist John Ridley Stroop described this in 1935. A teacher pointed out that if reading is really the cause, then the trouble should be absent in people who cannot read. She tested three groups, and the results agreed with her: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ words that did not match the ink slowed children who could read from 50 seconds to 88 but made no difference to children who could not read yet.
+- children who could not read yet needed 61 seconds to name the colors of the squares, which was longer than either of the other two groups needed. || Nói về ô màu, không nói về từ không khớp.
+- adults named the colors more quickly than children did in all three of the tests, even when the words did not match the ink. || So người lớn và trẻ em, không so biết đọc và chưa biết đọc.
+- words that matched the ink made adults a little faster, and words that did not match it made them slower by more than twenty seconds. || Chỉ nói người lớn; thiếu nhóm chưa biết đọc.
+E Kiểm ý "chưa biết đọc thì không bị rối": biết đọc 50 → 88; chưa biết đọc 61 → 61.
+#INF M
+P A city put up cameras at twenty street corners where there had been many accidents and announced that drivers who went too fast would be fined. In the first year, accidents at those corners fell by half. The mayor was pleased until a clerk spread out a map of the whole city. The total number of accidents had hardly changed. On the quiet streets that run beside the twenty corners, where there had seldom been an accident before, there were now a good many. It seems that what most of the fast drivers had learned from the cameras was ______
+Q Which choice most logically completes the text?
++ to take a different street.
+- to drive more slowly everywhere. || Nếu vậy thì tổng số tai nạn phải giảm.
+- to leave their cars at home. || Tai nạn chỉ chuyển chỗ, không mất đi.
+- to pay their fines on time. || Không có dữ kiện về việc nộp phạt.
+E Góc có camera giảm, đường song song tăng, tổng không đổi → họ ĐỔI ĐƯỜNG.
+#INF H
+P In the 1840s and 1850s, hundreds of thousands of people crossed the plains on the Oregon Trail, and many of them kept diaries. Readers of these diaries have formed the idea that the travelers lived in fear of attack. The word "Indians" appears on page after page. A historian who counted what was actually said found that in most of those places the writers were buying fish from Native people, trading shirts for horses, or paying to be taken across a river. What killed the travelers, and killed them in great numbers, was disease, and they recorded that as well, in very few words. If readers have come away with the wrong idea, it is probably because they have noticed how often a word appears and not ______
+Q Which choice most logically completes the text?
++ what the writers were saying when they used it.
+- how often other words appear in the same diaries. || Nhà sử học không sửa bằng cách đếm từ khác mà bằng cách xem câu nói GÌ.
+- which of the writers had used it more than others. || Không so sánh các tác giả.
+- whether the writers had spelled it in the same way. || Không liên quan.
+E Từ xuất hiện nhiều, nhưng NỘI DUNG là mua cá, đổi áo lấy ngựa → người đọc đếm từ mà không xem người viết đang nói gì.
+#BOU M
+P The Olmec people of ancient Mexico carved heads as tall as a man and as heavy as a ______ then dragged them through swamps to the places where they wanted them to stand.
++ truck and
+- truck, they || Hai mệnh đề nối chỉ bằng dấu phẩy.
+- truck; and || Chấm phẩy không đứng giữa hai động từ chung chủ ngữ.
+- truck. And || Mảnh câu: "And then dragged them…" không có chủ ngữ.
+E Một chủ ngữ, hai động từ: carved … and then dragged.
+#BOU M
+P Ramen came to Japan from ______ it changed in every town that it reached, so that today a traveler can tell where she is by what is floating in the bowl.
++ China, but
+- China but, || Dấu phẩy phải đứng TRƯỚC "but".
+- China, || Hai câu độc lập nối chỉ bằng dấu phẩy.
+- China || Thiếu dấu câu và từ nối.
+E Hai câu độc lập + "but" → dấu phẩy trước "but".
+#BOU H
+P Two kinds of people carry a kazoo in their ______ who play it, and those who have taken it away from a child.
++ pocket: those
+- pocket, those || Dấu phẩy không báo được phần liệt kê; câu thành lẫn lộn.
+- pocket; those || Phần sau không phải câu độc lập nên không dùng chấm phẩy.
+- pocket. Those || "Those who play it, and those who…" là mảnh câu.
+E Trước chỗ trống đủ câu và hứa "two kinds" → dấu hai chấm + danh sách.
+#BOU H
+P In the small theater above the fish ______ the actors have learned to wait, in the middle of a line if they have to, for the noon whistle to finish.
++ market,
+- market; || Trước chấm phẩy không phải câu độc lập.
+- market— which || "which the actors have learned" làm câu mất mệnh đề chính.
+- market, where || "where…" biến phần còn lại thành mệnh đề phụ, không còn câu chính.
+E "In the small theater above the fish market" là cụm trạng ngữ mở đầu → dấu phẩy, rồi mệnh đề chính.
+#FSS M
+P The collection of fidget toys on the therapist's desk, most of them gifts from children who no longer need them, ______ every September, when a new group of children comes in and fills its pockets.
++ shrinks
+- shrink || Chủ ngữ "The collection" số ít.
+- are shrinking || Số nhiều.
+- have shrunk || Số nhiều.
+E Chủ ngữ: The collection … → SHRINKS ("toys", "gifts" chỉ là phần chen).
+#FSS M
+P By the time the rescue team reaches the hut tomorrow morning, the two climbers ______ there for nine days with nothing to eat but a bag of raisins and a jar of mustard.
++ will have been
+- have been || "tomorrow morning" là mốc tương lai.
+- were || Quá khứ đơn sai mốc.
+- had been || Quá khứ hoàn thành sai mốc.
+E "By the time… reaches… tomorrow" + "for nine days" → tương lai hoàn thành: WILL HAVE BEEN.
+#FSS H
+P Too heavy to be carried down the stairs and too wide to go through the window, ______
++ the piano was left to the people who bought the house.
+- the family left the piano to the people who bought the house. || Gia đình không "quá nặng để khiêng xuống".
+- the people who bought the house were given the piano. || Người mua nhà không phải vật quá nặng, quá rộng.
+- there was a piano that was left to the people who bought the house. || "there" không thể được bổ nghĩa.
+E Vật "too heavy… too wide" là THE PIANO → đứng ngay sau dấu phẩy.
+#TRA M
+P A paper cut is a very small wound, and it ought not to hurt as much as it does. Our fingertips, however, have more nerves for feeling pain than almost any other part of the body. ______ the edge of a sheet of paper, seen under a microscope, is not smooth but toothed like a saw. It tears the skin and does not slice it.
++ Moreover,
+- Nevertheless, || Câu sau thêm lý do thứ hai, không trái ngược.
+- For example, || Không phải ví dụ về dây thần kinh.
+- Therefore, || Mép giấy lởm chởm không phải hậu quả của dây thần kinh.
+E Lý do 1: nhiều dây thần kinh. Lý do 2: mép giấy như răng cưa → thêm ý: MOREOVER.
+#TRA M
+P At first the town council refused to let anyone paint the long gray wall beside the railway. A group of students asked for one meter of it. They painted a door, slightly open, with a light behind it, and people got off the train a stop early in order to look. ______ the council wrote to the students to ask whether they would consider painting the rest.
++ Before long,
+- In other words, || Không diễn đạt lại ý trước.
+- On the contrary, || Không bác câu ngay trước.
+- For instance, || Không phải ví dụ.
+E Lúc đầu từ chối → bức cửa được yêu thích → CHẲNG BAO LÂU hội đồng đổi ý: trình tự thời gian.
+#TRA H
+P The snooze button on most alarm clocks gives the sleeper nine more minutes. Doctors used to warn against it, on the grounds that sleep that is broken into small pieces does no good. Recently, researchers let one group of people press the button for half an hour and woke another group at once. The first group had lost about six minutes of sleep. ______ they did slightly better on tests of arithmetic and memory when they got up, perhaps because they had been brought out of deep sleep by degrees.
++ Nevertheless,
+- As a result, || Mất ngủ không phải là nguyên nhân làm bài tốt hơn.
+- For example, || Không phải ví dụ cho việc mất ngủ.
+- That is, || Không giải thích lại câu trước.
+E Ngủ ÍT hơn ↔ làm bài TỐT hơn → trái với mong đợi: NEVERTHELESS.
+#SYN M
+N Lapita pottery was made by people who settled the islands of the western Pacific about three thousand years ago.
+N It is decorated with patterns of tiny dots, some of which form faces.
+N The dots were pressed into the wet clay with a toothed tool.
+N Pottery with the same patterns has been found on islands thousands of kilometers apart.
+N On later islands, farther east, people stopped making pottery at all.
+Q The student wants to present evidence that people on distant islands were connected with one another. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Pottery decorated with the same patterns of tiny dots has been found on Pacific islands that are thousands of kilometers apart.
+- The makers of Lapita pottery used a toothed tool to press tiny dots into wet clay, and some of these dots form the shape of a face. || Chỉ nói cách làm.
+- People who settled the islands of the western Pacific about three thousand years ago made pottery that is decorated with tiny dots. || Không nói tới các đảo xa nhau có cùng hoa văn.
+- On islands that lay farther to the east, and that were settled later, people stopped making the pottery that is known as Lapita. || Cho thấy sự khác biệt, không phải liên hệ.
+E Bằng chứng nối các đảo XA nhau = cùng hoa văn ở nơi cách nhau hàng nghìn km.
+#SYN H
+N The Basque word for a house is "etxe," and a family's surname was often the name of its house.
+N A person who moved into a house might take its name.
+N Some modern surnames mean "new house," "house on the hill," or "house by the oaks."
+N In most of Europe, a surname was passed down from a father.
+N Historians use the names of houses to trace who lived where.
+Q The student wants to contrast the source of surnames among the Basques with their source in most of Europe. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In most of Europe a surname was passed down from a father, but among the Basques it often came from the house in which a family lived.
+- Historians can trace who lived where among the Basques, since a person who moved into a house might take the name of the house. || Chỉ nói người Basque; không có phía châu Âu.
+- Some Basque surnames mean "new house" or "house on the hill," while others that are found today mean "house by the oaks." || So các họ Basque với nhau.
+- Surnames in most of Europe were passed down from a father, and historians have used the names of houses to trace families. || Có châu Âu nhưng không nêu nguồn họ của người Basque.
+E Đối chiếu NGUỒN họ: châu Âu – từ cha; Basque – từ ngôi nhà.

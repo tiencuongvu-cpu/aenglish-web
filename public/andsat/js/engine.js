@@ -55,7 +55,9 @@ const MOCKM = {
   45: '5e6g0q1y4s061p7m02818q5o199e733z0118907v9j9m 3r1m6m477j006r227a3q8r92439o075x108o9r4y888n 7k9o659q6n6t0n918y803cab8n1k7u888a752q2g2l5c',
   46: '5m140k6s1j946i381v3i9s7499afa19v8k7t9n7z518t 0b71136r2a646a969f0o4m8s085h3b29898v8j8i7w9i 1n7oa46w7w24aa5i8e8i9z8v3x30464r4z505d4p3n3f',
   47: '0x1i7j470g1e62538p214j93857b6d398398878g0v9w 4i4h5f1y7m1t0a4v3r1x9523594802553k0i92278h7x 231s2e5h594855a98d8x7x7y9u8w8b8h9c8u4o4q2r6q',
-  48: '1m3y0m2a8r3j1z1h0s6na74t7v80a88z8m9a4k9x2w3e 4s373h695v3q1c2c4u9p728o4c826u298a8l8j919k9b 1l6u768l8a8cada31d8yab9b865b4g339t3w2i2k3d35'
+  48: '1m3y0m2a8r3j1z1h0s6na74t7v80a88z8m9a4k9x2w3e 4s373h695v3q1c2c4u9p728o4c826u298a8l8j919k9b 1l6u768l8a8cada31d8yab9b865b4g339t3w2i2k3d35',
+  49: '1p0b5m140q64225v7l15166t0t01074y9g9y9d7u4w9l 065f6g136s0k710r3r6m107d19848q3i8s9q49963cag 6h495g7d841v7k8n99903c9i889m8v7t187570978f5c',
+  50: '5e3q531t9r1q0n813b0h40256v9j898i8xaa051w2f2l 266r3r624v1e959o430o739s925w088oae9v7w8k8e8j 5n5w8k8e8j1o4a989n9ka97w2g31ah2p4z776y30503p'
 };
 const MIX2 = { 1: 0, E: 1, H: 2 };
 /* template list -> question ids; at most 6 of them with a typed answer */
@@ -80,7 +82,8 @@ const mod = (sec, title, qs, limit) => ({ sec, title, qs, limit, ans: {}, mark: 
 /* College Board's order: the two Standard English Conventions skills are mixed, easiest first; every other skill keeps its own group. */
 const isSEC = q => CT.SKILLS[q.skill][1] === 'Standard English Conventions';
 const rwSet = s => { const L = RW.filter(q => setOf(q) === s), c = L.filter(isSEC).sort((a, b) => ORDER.indexOf(a.d) - ORDER.indexOf(b.d)); return L.map(q => (isSEC(q) ? c.shift() : q).id); };
-const mocks = () => { const n = [...new Set(RW.filter(isMock).map(q => setOf(q).match(/^t\d+/)[0]))]; return n.filter(s => ['a', 'e', 'h'].every(x => RW.some(q => setOf(q) === s + x))).sort((a, b) => a.slice(1) - b.slice(1)); };
+let mockFor = null, mockList = [];
+const mocks = () => { if (mockFor === RW) return mockList.slice(); const n = [...new Set(RW.filter(isMock).map(q => setOf(q).match(/^t\d+/)[0]))]; const sets = new Set(RW.map(setOf)); mockFor = RW; mockList = n.filter(s => ['a', 'e', 'h'].every(x => sets.has(s + x))).sort((a, b) => a.slice(1) - b.slice(1)); return mockList.slice(); };
 function start(kind, key) {
   const base = { kind, key, id: kind + '-' + key + '-' + Date.now().toString(36), began: Date.now(), mi: 0, qi: 0, practice: false, phase: 'intro' };
   if (kind === 'full') return { ...base, name: `Mock test ${key}`, mods: [mod('R', 'Reading and Writing, Module 1', rwSet('t' + key + 'a'), LIM.R)] };

@@ -5,6 +5,7 @@ import NewClassForm from "@/components/andsat/NewClassForm";
 import { ResultTable } from "@/components/andsat/bits";
 import TodayLessons from "@/components/andsat/TodayLessons";
 import { myClasses, lastVi, latestScore, membersOf, progressOf, resultsOf, week, daysAgo, dayStart, lessonsOf, plusDays, today, untaken } from "@/lib/andsat/data";
+import { toGrade } from "@/lib/andsat/hand-in";
 import { requireAdsat } from "@/lib/andsat/site";
 import { DSAT_COURSES } from "@/lib/class-course";
 
@@ -16,6 +17,7 @@ export default async function TeacherHome() {
   const members = await membersOf(supabase, list.map((c) => c.id));
   const ids = [...new Set(members.map((m) => m.id))];
   const [{ map }, results, lessons, toMark] = await Promise.all([progressOf(supabase, ids), resultsOf(supabase, ids, 200), lessonsOf(supabase, list.map((c) => c.id), dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, list.map((c) => c.id))]);
+  const grade = (await toGrade(supabase, list.map((c) => c.id))).reduce((a, x) => a + x.n, 0);
   const cname = new Map(list.map((c) => [c.id, c.name]));
   const names = new Map(members.map((m) => [m.id, m.full_name]));
   const quiet = [...names].filter(([id]) => (week(map.get(id)?.stats).last ?? "") < daysAgo(3)).slice(0, 8);
@@ -31,6 +33,7 @@ export default async function TeacherHome() {
           </div>
           <div className="flex gap-2"><Link href="/andsat/teacher/calendar" className="btn-soft">Lịch dạy cả tuần</Link><a href="#mo-lop" className="btn">Mở lớp mới</a></div>
         </div>
+        {grade > 0 && <p className="card-pop flex flex-wrap items-center justify-between gap-3"><b>{grade} bài tự luận đang chờ chấm</b><Link href="/andsat/teacher/cham-bai" className="btn">Chấm bài</Link></p>}
         {(lessons.length > 0 || toMark.length > 0) && <TodayLessons lessons={lessons} toMark={toMark} names={cname} />}
         {list.length > 0 && (
           <div className="grid gap-4 md:grid-cols-2">

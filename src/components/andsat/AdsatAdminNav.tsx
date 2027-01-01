@@ -4,18 +4,19 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 
-type Item = [href: string, label: string, badge?: "waiting" | "messages"];
+type Badge = "waiting" | "messages" | "regs";
+type Item = [href: string, label: string, badge?: Badge];
 const GROUPS: [string, Item[]][] = [
-  ["Hôm nay", [["/andsat/admin", "Tổng quan"], ["/andsat/admin/calendar", "Lịch dạy"], ["/andsat/admin/messages", "Đăng ký, tin nhắn", "messages"]]],
-  ["Con người", [["/andsat/admin/people", "Học sinh, giáo viên", "waiting"], ["/andsat/admin/students", "Tiến độ học sinh"]]],
-  ["Lớp và học phí", [["/andsat/admin/classes", "Lớp ADSAT"], ["/andsat/admin/fees", "Học phí, doanh thu"]]],
-  ["Học liệu", [["/andsat/admin/bank", "Ngân hàng câu hỏi"], ["/andsat/index.html#khoa-hoc", "Hai khóa học"], ["/andsat/index.html#giao-vien", "Ra đề và in phiếu"], ["/andsat/index.html#de-chinh-thuc", "Đề chính thức"]]],
-  ["Hệ thống", [["/andsat/admin/email", "Email tự động"], ["/andsat/admin/sao-luu", "Sao lưu"]]],
+  ["Hôm nay", [["/andsat/admin", "Tổng quan"], ["/andsat/admin/calendar", "Lịch dạy"], ["/andsat/admin/dang-ky-hoc", "Đăng ký học", "regs"], ["/andsat/admin/messages", "Tin nhắn", "messages"]]],
+  ["Con người", [["/andsat/admin/people", "Chờ duyệt", "waiting"], ["/andsat/admin/danh-sach", "Danh sách"], ["/andsat/admin/giao-vien", "Giáo viên"], ["/andsat/admin/students", "Tiến độ học sinh"]]],
+  ["Lớp và học phí", [["/andsat/admin/classes", "Lớp ADSAT"], ["/andsat/admin/bao-cao", "Báo cáo lớp"], ["/andsat/admin/fees", "Thu, chi"], ["/andsat/admin/uu-dai", "Học phí và ưu đãi"]]],
+  ["Học liệu", [["/andsat/admin/bank", "Ngân hàng câu hỏi"], ["/andsat/admin/thong-ke", "Thống kê học liệu"], ["/andsat/index.html#giao-vien", "Ra đề và in phiếu"], ["/andsat/index.html#sach", "Tủ sách"], ["/andsat/index.html#khoa-hoc", "Hai khóa học"], ["/andsat/index.html#de-chinh-thuc", "Đề chính thức"]]],
+  ["Trang web", [["/andsat/admin/noi-dung", "Chữ trên trang"], ["/andsat/admin/email", "Email tự động"]]],
+  ["Hệ thống", [["/andsat/admin/sao-luu", "Sao lưu"], ["/andsat/admin/don-dep", "Dọn dẹp"], ["/andsat/admin/huong-dan", "Hướng dẫn"]]],
 ];
 
-export default function AdsatAdminNav({ waiting, messages }: { waiting: number; messages: number }) {
+export default function AdsatAdminNav({ n }: { n: Record<Badge, number> }) {
   const path = usePathname();
-  const n = { waiting, messages };
   const row = useRef<HTMLUListElement>(null);
   // On a phone the menu is one long row: bring the current page into view.
   useEffect(() => {

@@ -1,0 +1,225 @@
+#WIC H
+P Fritz Haber found a way to make ammonia out of air, and about half of the people now alive eat food that was grown with it. He also directed the first large attack with poison gas in the First World War and defended it to the end of his life. Biographers have tried to weigh one thing against the other and come out with a sum. It cannot be done. The two halves of such a life are not ______; neither can be expressed in the units of the other.
++ commensurable
+- contemporaneous || Hai việc đúng là gần nhau về thời gian; đoạn không bàn điểm này.
+- irreconcilable || Ngược: phủ định từ này thành ra "hòa hợp được".
+- consequential || Cả hai đều có hệ quả rất lớn.
+E "neither can be expressed in the units of the other" = không đo bằng cùng thước → không COMMENSURABLE.
+#WIC H
+P When a locksmith showed a London crowd in 1851 that the best lock in England could be picked, he was scolded in the newspapers for giving lessons to thieves. He answered that the thieves did not need them. They had known about the weakness for years. It was the people who bought the locks who had not. To keep quiet about a fault, he argued, does not make anyone safer; it only ______ the honest.
++ disadvantages
+- emboldens || Người lương thiện không biết gì thì không "bạo dạn" lên; ý là họ chịu thiệt.
+- implicates || Không nói người lương thiện bị kéo vào tội.
+- outnumbers || "Giấu lỗi" không thể đông hơn ai.
+E Kẻ trộm biết, người mua khóa không biết → im lặng chỉ làm người lương thiện CHỊU THIỆT.
+#WIC H
+P In 1912 Victor Hess took three electroscopes up in a balloon to find out where a certain faint radiation was coming from. Everyone supposed that it came out of the ground. It should therefore have grown weaker as he rose. For the first kilometer it did, a little. By five kilometers it was stronger than it had been in the field that he had left. He made one of his flights during an eclipse, and the radiation did not fall. That ______ the sun, and left him with the rest of the sky.
++ eliminated
+- illuminated || Chơi chữ với mặt trời, không hợp logic.
+- implicated || Ngược: bức xạ không giảm khi mặt trời bị che → mặt trời không phải nguồn.
+- obscured || Nhật thực che mặt trời, nhưng chủ ngữ "That" là việc bức xạ không giảm.
+E Mặt trời bị che mà bức xạ không giảm → LOẠI mặt trời khỏi danh sách nguồn.
+#WIC X
+P "In the long run we are all dead," wrote John Maynard Keynes in 1923, and the remark has been quoted ever since as the motto of a man who would spend today and let his grandchildren pay. Put back where it came from, it is a complaint about economists. They set themselves too easy a task, he says there, if in a storm they can only tell us that when the storm is long past the sea will be flat again. He was asking his colleagues to be of some use before the ship went down. It is hard to think of a sentence less suited to be an excuse for ______.
++ profligacy
+- pessimism || Người ta trích câu này để chê ông tiêu hoang, không phải bi quan; "spend today and let his grandchildren pay".
+- austerity || Ngược: câu bị hiểu thành cổ vũ chi tiêu.
+- candor || Không ai vin câu này để bào chữa cho sự thẳng thắn.
+E Người ta dùng câu ấy làm khẩu hiệu "tiêu hôm nay, con cháu trả" = sự HOANG PHÍ (profligacy).
+K Có hai nghĩa trong đoạn: nghĩa bị gán (tiêu hoang) và nghĩa thật (chê sự vô ích của nhà kinh tế). "an excuse for" hỏi về nghĩa BỊ GÁN: "spend today and let his grandchildren pay". "austerity" là từ trái nghĩa, dễ chọn nhầm khi đọc vội.
+#WIC X
+P Visitors to the archive are surprised to learn that it throws things away. Of every hundred boxes that are offered to it, ninety-four are refused or destroyed. The archivist does not apologize. A library that kept every paper in the country would be as large as the country, she says, and no easier to find one's way around in. What she gives to scholars is not the past but a path through it, and she makes the path with the same tool that a gardener uses. Her ______, in short, is a service.
++ ruthlessness
+- hospitality || Từ chối 94% thì không phải hiếu khách.
+- impartiality || Không có chi tiết nào về công bằng hay thiên vị.
+- nostalgia || Bà vứt bỏ giấy tờ cũ, không hoài niệm.
+E Vứt 94 trên 100 hộp, không xin lỗi, dùng "dụng cụ của người làm vườn" (kéo cắt) → sự THẲNG TAY ấy lại là giúp ích.
+K Câu cuối "in short" tóm lại cả đoạn: thứ nghe như tật xấu hóa ra là "service". Vậy chỗ trống là từ mang nghĩa xấu và chỉ việc vứt bỏ. Loại ngay các từ vốn đã tốt như "hospitality", "impartiality".
+#TSP H
+P The following text is from Edgar Lee Masters's 1915 poem "Lucinda Matlock." The speaker, who has died, has just said that she lived to be ninety-six and lost eight of her twelve children. / What is this I hear of sorrow and weariness, / Anger, discontent and drooping hopes? / Degenerate sons and daughters, / Life is too strong for you— / It takes life to love Life.
+Q Which choice best describes the main purpose of the text?
++ To have the speaker reproach younger people for lacking the vigor with which she met her own life
+- To have the speaker console younger people for sorrows that are greater than those that she knew || Bà trách ("Degenerate"), không an ủi.
+- To have the speaker admit that she is weary and angry after such a long and difficult life || Sự mệt mỏi và giận dữ là của người khác mà bà NGHE nói.
+- To have the speaker warn younger people that they will not live to be as old as she did || Không bàn chuyện sống bao lâu.
+E "What is this I hear of sorrow…?" + "Degenerate sons and daughters, Life is too strong for you" → TRÁCH lớp trẻ thiếu sức sống.
+#TSP X
+P In the fields of northern Germany there are blocks of granite as large as houses, although the nearest granite in the ground is in Sweden. People used to say that giants had thrown them. In the 1830s, geologists had a better idea: the stones had been frozen into icebergs and dropped there when the sea covered the land. **It was a good explanation, and nearly everything that it was based on was true.** Icebergs do carry stones, and do drop them. But there were scratches in the rock beneath, all running the same way, and an iceberg does not scratch what it floats over. What had brought the stones had rested its whole weight on the ground.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It grants the merits of a hypothesis that the text then shows to be inconsistent with a further observation.
+- It contrasts the truth of a hypothesis with the foolishness of an older belief that the text goes on to ridicule. || Chuyện người khổng lồ chỉ nhắc qua ở trước; phần sau không chế nhạo gì.
+- It sums up the evidence that led geologists to give up one hypothesis in favor of the one about icebergs. || Nó không tóm tắt bằng chứng, và giả thuyết tảng băng trôi chính là cái bị bỏ.
+- It suggests that the text will defend a hypothesis that geologists were wrong to have rejected. || Đoạn sau bác giả thuyết ấy, không bênh.
+E In đậm: khen giả thuyết băng trôi. Sau "But": vết xước trên đá không khớp → giả thuyết đổ.
+K Chức năng của câu = quan hệ với cái đi SAU. Thấy "good… nearly everything… true" mà vài câu sau có "But" thì đây là bước nhượng bộ trước khi bác. Chữ "nearly" là dấu hiệu sớm nhất.
+#CTC H
+P1 Charles Lyell taught geologists to explain the past by the causes that they could see at work in the present. Rivers cut valleys a grain at a time; the land rises by a hand's breadth in a century. Given enough time, nothing more is needed. To call on sudden disasters is to give up explaining.
+P2 In the 1920s J Harlen Bretz studied a region of dry canyons in Washington State and announced that it had been cut by one enormous flood in a matter of days. He was treated for forty years as a man who had forgotten his Lyell. But he had walked the ground, and he had asked what running water does to rock when there is enough of it. Ripples in a stream are as long as a finger. He had found ripples as tall as a house.
+Q Based on the texts, how would the author of Text 2 most likely respond to the last sentence of Text 1?
++ By arguing that a sudden disaster can itself be explained by causes that are seen at work in the present
+- By arguing that a method based on present causes should be given up when it does not fit what is found || Text 2 cho thấy Bretz VẪN dùng nguyên nhân hiện tại (gợn nước), chỉ ở quy mô lớn.
+- By agreeing that disasters explain nothing but noting that the region in Washington is an exception || Text 2 cho rằng trận lụt giải thích được, không coi là "không giải thích gì".
+- By agreeing that Bretz's critics were right to insist on slow causes until he had better evidence || Text 2 đứng về phía Bretz: ông đã đi thực địa và có gợn đá cao bằng ngôi nhà.
+E Gợn nước trong suối (hiện tại) ↔ gợn cao bằng nhà (quá khứ): cùng MỘT nguyên nhân, khác quy mô. Thảm họa không phải là bỏ giải thích.
+#CID H
+P The following text is from James Joyce's 1914 short story "A Painful Case." Mr. Duffy lives alone. He lived at a little distance from his body, regarding his own acts with doubtful side-glances. He had an odd autobiographical habit which led him to compose in his mind from time to time a short sentence about himself containing a subject in the third person and a predicate in the past tense.
+Q Based on the text, what does Mr. Duffy's habit most strongly suggest about him?
++ He relates to himself as though he were somebody else whose life is being observed.
+- He hopes that the story of his life will one day be read by a large number of people. || Câu chỉ soạn "in his mind"; không có ý định cho ai đọc.
+- He regrets many of the things that he did in the past and wishes to put them right. || "past tense" là thì ngữ pháp, không phải tiếc quá khứ.
+- He is so absorbed in his own feelings that he pays no attention to what he is doing. || Ngược: ông luôn liếc nhìn việc mình làm.
+E "at a little distance from his body" + viết về mình ở NGÔI THỨ BA → coi mình như một người khác.
+#CID X
+P Everyone knows the question that Sojourner Truth asked a meeting of women in Ohio in 1851: "Ain't I a woman?" It comes from an account of her speech that was published twelve years later by the woman who had chaired the meeting. That account gives Truth the accent of a slave from the South. Truth grew up in New York State, and her first language was Dutch. A newspaper that printed the speech within a month of the meeting has no accent in it, and no such question. It does have her saying that she has as much muscle as any man and can do as much work, and asking what more anyone could want. The stronger speech may be the one that nobody quotes.
+Q Which choice best states the main idea of the text?
++ The best-known version of Truth's speech is a doubtful record of it, and an earlier and less familiar one may do her more justice.
+- Truth's speech was ignored in 1851 and became well known only after an account of it appeared twelve years later. || Đoạn nói một tờ báo đã in ngay trong tháng đó; không nói bài nói bị bỏ qua.
+- The woman who chaired the meeting changed Truth's words in order to make her seem less intelligent than she was. || Đoạn không nêu động cơ của người chủ trì.
+- No one can now say whether Truth spoke at the meeting, since the two surviving accounts contradict each other. || Việc bà có nói không hề bị nghi ngờ; chỉ lời lẽ khác nhau.
+E Hai phần: bản nổi tiếng ĐÁNG NGỜ (12 năm sau, sai giọng) + bản sớm hơn, ít ai trích, có khi MẠNH hơn.
+K Ý chính phải ôm cả câu cuối ("The stronger speech may be the one that nobody quotes"). Đáp án gán ĐỘNG CƠ cho người chủ trì là bẫy: đoạn chỉ nêu sai lệch, không nói vì sao.
+#COT H
+P Ancient Egyptians buried millions of ibises as offerings to the god Thoth. Some archaeologists suppose that the birds were raised on great farms beside the temples. Zoologist Karim Nasser maintains that most of them were wild birds, caught in the marshes along the Nile and kept for only a short time before they were killed.
+Q Which finding, if true, would most strongly support Nasser's position?
++ The DNA of ibises buried together at one temple is as varied as the DNA of ibises gathered today from wild flocks across Africa.
+- The bones of many buried ibises show signs of injuries that had healed some weeks before the birds were killed. || Chim hoang hay chim nuôi đều có thể bị thương rồi lành.
+- Writings from one temple record the name of a priest whose work it was to give the ibises bread and clover. || Cho ăn hợp cả với trang trại nuôi, nghiêng về phe kia.
+- The number of ibises that were buried at the temples rose in years in which the Nile flooded more land than usual. || Lụt nhiều có thể giúp cả chim hoang lẫn trại nuôi; không phân biệt rõ.
+E Chim nuôi trong trại nhiều đời sẽ có DNA GIỐNG nhau; đa dạng như chim hoang → bắt từ tự nhiên.
+#COT H
+P "Dulce et Decorum Est" is a poem written by Wilfred Owen in 1917 while he was a soldier in the First World War. A critic contends that Owen attacks the image of the splendid young warrior by describing soldiers as if they were old and broken.
+Q Which quotation from "Dulce et Decorum Est" most effectively illustrates the critic's claim?
++ "Bent double, like old beggars under sacks, / Knock-kneed, coughing like hags, we cursed through sludge"
+- "Gas! GAS! Quick, boys!—An ecstasy of fumbling / Fitting the clumsy helmets just in time" || Cảnh hoảng loạn; binh lính còn gọi là "boys", không già yếu.
+- "Dim through the misty panes and thick green light, / As under a green sea, I saw him drowning." || Tả một người chết trong khí độc, không tả tuổi già.
+- "Till on the haunting flares we turned our backs, / And towards our distant rest began to trudge." || Mệt mỏi nhưng không có hình ảnh già nua.
+E "old beggars", "hags" (mụ già), lưng gập → trẻ mà tả như GIÀ và tàn tạ.
+#COQ H
+T Arctic Terns and Two Other Seabirds: Distance Flown in a Year
+R Bird|Body weight (grams)|Distance (kilometers)|Days spent over open sea
+R Arctic tern|110|71,000|273
+R Sooty shearwater|790|64,000|198
+R Wandering albatross|8,500|120,000|331
+P It is natural to suppose that the farther a bird flies in a year, the larger it must be. The albatross seems to prove it. A biologist warns her students against the conclusion, however. Long journeys, she says, can be made by a bird that weighs less than a cup of water, and among the three birds in the table there is a pair that shows that the heavier of two birds need not be the one that flies farther: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the tern weighs about one-seventh as much as the shearwater and flies 7,000 kilometers farther.
+- the albatross weighs more than ten times as much as the shearwater and flies almost twice as far. || Ví dụ này lại ủng hộ "nặng hơn bay xa hơn".
+- the tern, at 110 grams, flies 71,000 kilometers, while the albatross, at 8,500 grams, flies 120,000. || Cặp này cũng theo chiều nặng hơn → xa hơn.
+- the tern spends 273 days over open sea, 75 more than the shearwater, although both of them fly more than 60,000 kilometers. || Nói số ngày, không nói cân nặng so với quãng đường.
+E Cần cặp mà con NẶNG hơn lại bay NGẮN hơn: hải âu xám 790 g bay 64.000 km; nhạn 110 g bay 71.000 km (110/790 ≈ 1/7).
+#INF H
+P Economists have noticed that people who are given a mug will usually ask more for it, if they are invited to sell it, than other people are willing to pay. It is as if owning a thing for ten minutes had raised its value. One group of researchers tried the experiment with people who buy and sell sports cards every week. These traders asked no more for a mug than they would have paid. New traders who were followed for a year behaved at first like everybody else, and by the end of it like the experienced ones. The findings imply that the extra value that we give to our own things is ______
+Q Which choice most logically completes the text?
++ a tendency that practice in trading can wear away.
+- an error that only people who collect things make. || Ngược: người chơi thẻ lâu năm lại KHÔNG mắc.
+- a habit that grows stronger the longer a thing is owned. || Không đo thời gian sở hữu.
+- a sign that most people do not know what a mug costs. || Không có dữ kiện về hiểu biết giá cả.
+E Người mới: giống mọi người; sau một năm buôn bán: hết. Vậy KINH NGHIỆM MUA BÁN làm mất dần khuynh hướng này.
+#INF X
+P Two witnesses to a robbery were questioned an hour after it happened, and again after a year. The first told the same story both times, almost word for word. The second changed four details and added one. A lawyer told the jury that the first witness was plainly the more reliable. A psychologist who was asked for her opinion did not agree. Each time that we remember an event, she said, we rebuild it, and the result is seldom quite the same. What can be repeated without a change after a year is not usually a memory of the event. She thought it likely that what the first witness had been remembering was ______
+Q Which choice most logically completes the text?
++ the story itself, which had been told more than once in the meantime.
+- the robbery, which had frightened the first witness more than the second. || Trái lời bà: nhớ sự kiện thì sẽ thay đổi; giống từng chữ nghĩa là KHÔNG nhớ sự kiện.
+- another robbery, which the first witness had mixed up with this one. || Không có dấu hiệu lẫn với vụ khác; hai lời kể giống hệt nhau từ giờ đầu.
+- the second witness's account, which the two of them had talked over. || Nếu vậy thì lời kể đã phải giống người thứ hai.
+E Giống từng chữ sau một năm → không dựng lại từ sự kiện mà thuộc LỜI KỂ.
+K Xích lập luận: nhớ SỰ KIỆN → mỗi lần kể khác đi. Không khác đi → không phải nhớ sự kiện → nhớ cái gì cố định được từng chữ? Một câu chuyện đã kể đi kể lại.
+#BOU H
+P A drumlin is a smooth hill shaped like half an egg, with its steeper end toward the place that the ice came ______ a traveler who is lost in country of this kind, and who knows that the ice came from the north, needs no compass.
++ from;
+- from, || Hai mệnh đề độc lập nối chỉ bằng dấu phẩy.
+- from || Thiếu dấu câu giữa hai câu.
+- from, so that || "so that a traveler… needs" đổi thành mục đích của ngọn đồi, sai nghĩa và sai cấu trúc.
+E Hai câu độc lập liên quan chặt → dấu chấm phẩy.
+#BOU H
+P Jose Clemente Orozco, who had lost his left hand as a young ______ covered more than a thousand square meters of wall with paint, much of it while standing on a narrow board under a ceiling.
++ man,
+- man, and || "and covered" biến câu thành thiếu động từ chính cho chủ ngữ.
+- man— || Mở bằng phẩy, đóng bằng gạch ngang: không khớp.
+- man || Thiếu dấu phẩy đóng mệnh đề "who…".
+E "who had lost… man" là phần chen: mở phẩy, đóng phẩy; động từ chính: covered.
+#BOU X
+P What the first map of the sea floor of the Atlantic ______ was not a smooth plain, as had been taught, but a chain of mountains with a valley running down the middle of it.
++ revealed
+- revealed, || Không đặt dấu phẩy giữa chủ ngữ và động từ.
+- revealed: || Hai chấm cắt chủ ngữ khỏi "was".
+- revealed— || Gạch ngang lẻ cắt chủ ngữ khỏi "was".
+E Cả cụm "What the first map… revealed" là CHỦ NGỮ của "was" → không có dấu câu.
+K Gặp câu bắt đầu bằng "What…", tìm động từ chính trước: "was". Mọi thứ đứng trước nó là chủ ngữ, nên giữa hai phần không được có một dấu lẻ nào.
+#BOU X
+P The committee wrote to three ______ the widow of the composer, who had his letters; the pianist for whom he had written the sonata; and the publisher, who had printed it with a page missing.
++ people:
+- people; || Danh sách đã dùng chấm phẩy giữa các mục; mở danh sách phải dùng hai chấm.
+- people, || Dấu phẩy không báo được danh sách có chấm phẩy, và làm lẫn các mục.
+- people || Thiếu dấu mở danh sách.
+E Trước chỗ trống đủ câu; sau đó là danh sách ba người → dấu hai chấm.
+K Trong các mục đã có dấu phẩy nên chúng được ngăn bằng chấm phẩy. Nếu mở cũng bằng chấm phẩy thì "three people" trông như mục thứ nhất.
+#FSS H
+P The number of visitors who are allowed to enter the painted cave in a single week, which was once counted in the thousands, ______ now limited to five, chosen by lot from among those who are waiting at the door on Friday morning.
++ is
+- are || Chủ ngữ là "The number" (số ít).
+- being || Không phải động từ chia.
+- have been || Số nhiều.
+E Bỏ phần chen: The number of visitors … IS now limited.
+#FSS X
+P Had the clerk who copied the will noticed that a line was missing, the house by the river ______ to the younger daughter, as her father intended, and the lawsuit that ate up the value of it would never have begun.
++ would have gone
+- will have gone || Không dùng "will" trong câu điều kiện trái quá khứ.
+- had gone || Mệnh đề chính cần "would have".
+- went || Quá khứ đơn là sự thật, trái với giả định.
+E "Had the clerk… noticed" = If the clerk had noticed → mệnh đề chính: WOULD HAVE GONE.
+K Đảo ngữ "Had + chủ ngữ + p.p." là điều kiện loại 3. Kiểm lại với vế song song ở cuối: "would never have begun".
+#FSS H
+P Neither praised in her lifetime nor entirely forgotten after it, ______ in the letters of other writers, who mention her as one mentions a good road that few people take.
++ the poet survived
+- the poet's reputation survived || "praised in her lifetime" phải nói về người, không phải "reputation".
+- the letters preserved the poet || Người ta không nói "letters" được khen khi còn sống.
+- there are traces of the poet || "there" không được bổ nghĩa.
+E Phần mở đầu tả NGƯỜI (her lifetime) → chủ ngữ ngay sau phải là the poet.
+#TRA H
+P Engineers once tested paint for ships by leaving painted boards in the sea for a year. It was slow, and they looked for a quicker way. They built a tank in which salt spray, heat, and strong light did a year's damage in a week. The tank was a great success, and ranked two hundred paints from best to worst. ______ when the same paints were put on ships, the order was almost reversed. What ruins paint at sea, it turned out, is mainly barnacles, and nobody had put any in the tank.
++ Unfortunately,
+- Accordingly, || Kết quả trên tàu TRÁI với kết quả trong bể, không thuận theo.
+- To that end, || Không nêu mục đích.
+- By the same token, || Hai kết quả ngược nhau, không tương tự.
+E Bể thử "great success" nhưng thực tế đảo ngược → KHÔNG MAY LÀ.
+#TRA X
+P The museum's first director bought a snow shovel in a hardware store in 1915, or so the story goes, hung it from the ceiling, and called it sculpture. The shovel was lost. The one that hangs there now was bought in 1964, and the card beside it says so. Visitors complain that it is only a copy. ______ the first was only a shovel. If it became a work of art because somebody chose it, the second was chosen with a good deal more care.
++ But then,
+- As a result, || Câu sau không phải hậu quả của lời phàn nàn.
+- In particular, || Không nêu chi tiết cụ thể hơn của lời phàn nàn.
+- In the meantime, || Không nói về khoảng thời gian song song.
+E Khách chê "only a copy" → tác giả bẻ lại: NHƯNG XÉT CHO CÙNG cái đầu cũng "only a shovel".
+K Hai câu có cùng khuôn "only a…": dấu hiệu của lời đáp trả. "But then" mang nghĩa "nhưng nghĩ lại thì", dùng để làm yếu lời phàn nàn vừa nêu.
+#TRA H
+P Cocoa beans taste of almost nothing when they are taken from the fruit. They are left in a heap under banana leaves for about six days, and in that time they grow hot and begin to smell of vinegar. Makers of cheap chocolate have tried to do without this step, since a heap of beans on the ground earns nothing. Roasting, they reasoned, would supply the flavor. ______ roasting can only bring out what the six days have put there, and a bean that has missed them comes out of the oven tasting of hot wood.
++ In fact,
+- Hence, || Câu sau bác lý lẽ của họ, không phải kết luận từ đó.
+- Likewise, || Không có điều tương tự.
+- For example, || Không phải ví dụ cho lý lẽ của họ.
+E Họ tưởng rang sẽ tạo hương; THỰC RA (in fact) rang chỉ làm bật thứ sáu ngày ủ đã tạo ra.
+#SYN X
+N Daylight saving time was first adopted by a whole country in 1916, when Germany wanted to save coal.
+N In 2006, the state of Indiana began to use it everywhere for the first time.
+N Economists compared electricity bills before and after the change.
+N Less electricity was used for lighting.
+N More was used for air conditioning in the evening, and total use rose by about 1 percent.
+Q The student wants to use the Indiana study to question the original purpose of daylight saving time. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Germany adopted daylight saving time in 1916 to save coal, but when Indiana extended it in 2006, its use of electricity went up by about 1 percent.
+- In Indiana, which extended daylight saving time to the whole state in 2006, less electricity was used for lighting, just as Germany had hoped in 1916. || Chọn đúng phần ủng hộ mục đích cũ, bỏ phần tổng tăng.
+- After Indiana extended daylight saving time in 2006, economists compared electricity bills and found that air conditioners were used more in the evening. || Không nhắc mục đích ban đầu nên chưa chất vấn được nó.
+- Daylight saving time was adopted in 1916 by Germany, which wanted to save coal, and in 2006 by all of Indiana, where economists studied electricity bills. || Nhắc nghiên cứu nhưng không nêu kết quả.
+E Chất vấn MỤC ĐÍCH (tiết kiệm nhiên liệu) → cần cả mục đích năm 1916 và kết quả NGƯỢC lại: tổng điện tăng 1%.
+K Đề có hai việc: nêu "original purpose" và dùng kết quả để nghi ngờ nó. Gạch từng đáp án: thiếu mục đích, thiếu kết quả, hoặc chỉ nêu nửa kết quả thuận lợi.
+#SYN H
+N In 1879 the chemist Constantin Fahlberg went home to dinner without washing his hands.
+N His bread tasted strangely sweet, and so did his napkin and his cup.
+N He had been working all day with substances made from coal tar.
+N He went back to the laboratory and tasted everything on his table until he found the source.
+N The substance was later sold under the name saccharin.
+Q The student wants to show that Fahlberg reasoned from what he noticed to where he should look. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ When his bread, his napkin, and his cup all tasted sweet at dinner, Fahlberg, who had not washed his hands, went back to the laboratory and tasted what was on his table.
+- Fahlberg, a chemist who worked with substances made from coal tar, discovered in 1879 a sweet substance that was later sold under the name saccharin. || Nêu kết quả, không nêu suy luận.
+- Saccharin was discovered because Fahlberg went home to dinner without washing his hands, after he had been working all day with coal tar. || Nói về sự tình cờ, không cho thấy ông suy ra phải tìm ở đâu.
+- After tasting everything on his table in the laboratory, Fahlberg found the source of the sweetness, a substance that was later named saccharin. || Có nơi tìm nhưng thiếu điều ông nhận thấy trước đó.
+E Cần đủ hai vế: điều NHẬN THẤY (bánh, khăn, cốc đều ngọt, tay chưa rửa) → nơi cần TÌM (bàn thí nghiệm).

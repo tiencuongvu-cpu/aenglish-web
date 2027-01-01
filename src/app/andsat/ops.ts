@@ -9,7 +9,7 @@ import { backupNow, testRestore } from "@/app/admin/backup-actions";
 import { noticeAction, saveNotices } from "@/app/admin/notice-actions";
 import { setParentNotices } from "@/app/parent/notice-actions";
 import { setNotices } from "@/app/student/email-actions";
-import { sendAdsat } from "@/lib/andsat/mail";
+import { adsatMail, sendAdsat } from "@/lib/andsat/mail";
 import { sampleAdsatNotices } from "@/lib/notices";
 import { saveMyEmail } from "@/app/account/actions";
 import { approveStudent, rejectStudent, setMessageHandled, setTeacherStatus } from "@/app/admin/actions";
@@ -249,10 +249,22 @@ export async function registerDsat(_p: VState, f: FormData): Promise<VState> {
   const { error } = await createAdminClient().from("messages").insert({ name, email, topic: "course", body, phone, details: { kind: "adsat-registration", course, learner: learner || null, registeredAt: new Date().toISOString() } });
   if (error) return { error: "Chưa gửi được đăng ký. Hãy thử lại." };
   if (mailReady() && approvalEmail()) {
-    const url = `${SITE}/andsat/admin/messages`;
+    const url = `${SITE}/andsat/admin/dang-ky-hoc`;
     await sendMail(approvalEmail(), `ADSAT: ${learner || name} đăng ký ${DSAT_COURSES[course]}`, `${body}\n${phone}\n${email}\n\n${url}`, layout("Đăng ký khóa ADSAT", `<p style="white-space:pre-wrap">${esc(body)}</p><p>${esc(phone)}, ${esc(email)}</p>`, ["Mở trong ADSAT", url]), email);
   }
   return { ok: `Cảm ơn ${name.split(" ").pop()}! ADSAT sẽ liên hệ qua số ${phone} trong một ngày làm việc.` };
+}
+export async function contactDsat(_p: VState, f: FormData): Promise<VState> {
+  const thanks = { ok: "Cảm ơn bạn! ADSAT đã nhận được tin và sẽ trả lời qua email." };
+  if (str(f, "website")) return thanks;
+  const name = str(f, "name").slice(0, 120), email = str(f, "email").slice(0, 200), text = str(f, "body").slice(0, 3000), raw = str(f, "phone"), phone = raw ? normalizePhone(raw) : null;
+  if (!name || !text || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return { error: "Hãy điền họ tên, email đúng và nội dung." };
+  if (raw && !phone) return { error: "Số di động chưa đúng, ví dụ 0912 345 678." };
+  if (!(await allowForm("adsat-contact", 5, HOUR))) return { error: "Bạn vừa gửi nhiều tin. Hãy thử lại sau một giờ." };
+  const { error } = await createAdminClient().from("messages").insert({ name, email, topic: "general", body: `[ADSAT] ${text}`, phone });
+  if (error) return { error: "Chưa gửi được tin. Hãy thử lại." };
+  if (mailReady() && approvalEmail()) await sendAdsat(approvalEmail(), adsatMail({ subject: `ADSAT: tin nhắn từ ${name}`, title: `Tin nhắn từ ${name}`, lead: [`${email}${phone ? `, ${phone}` : ""}`, ...text.split(/\n+/).filter(Boolean)], button: ["Mở trong ADSAT", `${SITE}/andsat/admin/messages`] }), email);
+  return thanks;
 }
 
 // ---------------------------------------------------------------- emails and backups

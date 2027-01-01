@@ -13,7 +13,7 @@ P The biographer's account of the quarrel is vivid but ______: she names no sour
 - empirical || Empirical = dựa trên quan sát, đúng thứ đang thiếu.
 E Sau dấu hai chấm là lý do: không nguồn, không nhân chứng. Đáng ngờ.
 #WIC M
-P Because no written plan of the garden survives, historians can only ______ its layout from the positions of the oldest trees.
+P The palace garden was destroyed in a fire in 1702, and the gardener who had designed it died the same year. Visitors' letters praise its beauty but say almost nothing about its paths or beds. Because no written plan of the garden survives, historians can only ______ its layout from the positions of the oldest trees. Any reconstruction must therefore remain partly a guess.
 + infer
 - ascertain || Ascertain = xác định chắc chắn, mâu thuẫn với "can only".
 - dictate || Người viết sử không ra lệnh cho khu vườn.
@@ -48,7 +48,7 @@ P The new parking rules proved so ______ that the town council had to hold four 
 - lenient || Nhẹ tay; không giải thích được sự ồn ào.
 E Bốn cuộc họp ngày càng ồn: gây tranh cãi.
 #WIC H
-P Even the architect's ______ grudgingly admitted that the station worked: the crowds they had predicted would clog its narrow stairs never materialized.
+P When the plans for the new railway station were published, several rival architects wrote to the newspapers to denounce them as a costly mistake. Even the architect's ______ grudgingly admitted that the station worked: the crowds they had predicted would clog its narrow stairs never materialized. A year after the opening, one of them was seen showing the building to his students.
 + detractors
 - proponents || Người ủng hộ thì không "grudgingly admitted".
 - patrons || Người bảo trợ không đi với dự đoán xấu.
@@ -69,7 +69,7 @@ P Critics worried that subtitles would keep viewers from learning to listen. If 
 - presupposed || Giả định trước, không phải tác động.
 E "The opposite occurred": thay vì cản trở, phụ đề nâng cao khả năng nghe.
 #WIC M
-P A windbreak does not stop the wind, but it can ______ its force enough to keep topsoil from blowing away.
+P Farmers on the plains often plant rows of trees along the edges of their fields. The purpose of these windbreaks is sometimes misunderstood. A windbreak does not stop the wind, but it can ______ its force enough to keep topsoil from blowing away. Fields sheltered in this way have been found to lose far less soil in a dry spring than open ones nearby do.
 + diminish
 - preclude || Preclude = ngăn hẳn, trái với "does not stop the wind".
 - replenish || Bổ sung cho đầy, ngược chiều.
@@ -83,7 +83,7 @@ P The governor's plan was not so much defeated as ______: each committee removed
 - promulgated || Ban bố, sai chiều.
 E "Not so much A as B": B nhẹ hơn A. Mỗi lần cắt một điều: bị làm yếu dần.
 #WIC M
-P Coastal dunes are anything but ______. A single winter of storms can move one of them the length of a football field.
+P Because dunes look like hills, builders have sometimes treated them as if they were equally reliable and have put up houses at their feet. Coastal dunes are anything but ______. A single winter of storms can move one of them the length of a football field. Some of those houses now lie buried to the roof.
 + static
 - volatile || "Anything but volatile" sẽ có nghĩa là rất ổn định, ngược với câu sau.
 - scenic || Không liên quan tới di chuyển.
@@ -111,7 +111,7 @@ P Schoolbooks have ______ the notion that medieval sailors feared falling off th
 - scrutinized || Nếu xem xét kỹ thì đã không lặp lại.
 E Lặp đi lặp lại một câu chuyện sai: làm nó sống mãi.
 #WIC M
-P The two dialects sound so different that visitors assume they are unrelated, yet their grammars ______ in nearly every detail.
+P Linguists who study the mountain region warn against judging how closely two forms of speech are related by ear alone. The two dialects sound so different that visitors assume they are unrelated, yet their grammars ______ in nearly every detail. Both, for example, place the verb last, mark possession with the same ending, and form questions in the same unusual way.
 + correspond
 - diverge || Khác nhau: cùng chiều với vế đầu, trong khi "yet" cần ngược chiều.
 - fluctuate || Dao động, không nói về giống hay khác.
@@ -139,7 +139,7 @@ P Nothing in the contract mentions the arrangement, and neither partner ever spo
 - provisional || Tạm thời, trái với 30 năm.
 E Không viết, không nói, mà ai cũng giữ: ngầm hiểu.
 #WIC M
-P Her reports were famously ______. One, on a flood that had closed three factories, read in full: "Wet. Reopening Tuesday."
+P Most of the company's regional managers filled pages with charts and explanations, hoping to impress the head office. Ines Calloway did not. Her reports were famously ______. One, on a flood that had closed three factories, read in full: "Wet. Reopening Tuesday." Her superiors, who had dozens of reports to read each week, were said to be grateful.
 + terse
 - verbose || Dài dòng, ngược chiều.
 - evasive || Né tránh: báo cáo vẫn trả lời đúng điều cần.
@@ -160,7 +160,7 @@ P Asked whether he preferred the city or the farm, the old man seemed genuinely 
 - resentful || Oán giận, ngược với praising.
 E Khen cả hai cùng lúc: nửa nọ nửa kia, không phải không quan tâm.
 #WIC H
-P The inspector's visit was ______: he glanced at the boilers from the doorway, signed the form, and was gone before the kettle had boiled.
+P After the explosion, the factory's owners pointed out that the boilers had been officially approved only a month before. Workers who had been present told investigators what that approval had involved. The inspector's visit was ______: he glanced at the boilers from the doorway, signed the form, and was gone before the kettle had boiled. He had not opened a single valve.
 + perfunctory
 - meticulous || Tỉ mỉ, ngược chiều.
 - unannounced || Có thể đúng ngoài đời nhưng chi tiết sau dấu hai chấm không nói tới.
@@ -181,7 +181,7 @@ P What gives the final scene its power is restraint. The mother folds a small co
 - ambiguous || Không có gợi ý rằng cảnh khó hiểu.
 E Cảm xúc sâu được nén lại: xúc động, chua xót.
 #WIC M
-P Never one to waste a scrap, the ______ cook turned yesterday's rice into today's dumplings and saved the water from both.
+P During the long winter at the research station, when no supply ship could get through the ice, the mood of the crew depended heavily on the kitchen. Never one to waste a scrap, the ______ cook turned yesterday's rice into today's dumplings and saved the water from both. By the time the ship arrived in spring, the station still had a month of food in store.
 + frugal
 - lavish || Hoang phí, ngược chiều.
 - gullible || Cả tin, không liên quan.
@@ -202,14 +202,14 @@ P The decline of the fishery cannot be ______ to a single cause; warmer water, n
 - allocated || Phân bổ nguồn lực, không dùng cho nguyên nhân.
 E Attribute A to B: quy A cho nguyên nhân B.
 #WIC H
-P Whether the orchard survives is ______ on the rain: if none falls before May, no amount of care will save the younger trees.
+P The newly planted orchard has already survived a late frost and an outbreak of beetles, and its owners have done everything that growers can do. Whether the orchard survives is ______ on the rain: if none falls before May, no amount of care will save the younger trees. The older trees, whose roots reach deeper water, are in less danger.
 + contingent
 - bent || Bent on = quyết tâm; sự sống còn không quyết tâm.
 - founded || Founded on = dựa trên nền tảng, không phải phụ thuộc điều kiện.
 - intent || Intent on = chăm chú, dùng cho người.
 E Mệnh đề if ngay sau giải thích: phụ thuộc vào mưa.
 #WIC M
-P Three laboratories tried to ______ the experiment, following the published steps exactly. None obtained the original result.
+P The claim that a common dye could double the life of a battery caused great excitement when it was published, but other researchers wanted to see the effect for themselves. Three laboratories tried to ______ the experiment, following the published steps exactly. None obtained the original result. The original authors have since reported that one of their instruments had been faulty.
 + replicate
 - calibrate || Hiệu chỉnh dụng cụ, không phải thí nghiệm.
 - refute || Họ làm lại đúng từng bước, chưa có ý định bác bỏ.
@@ -223,7 +223,7 @@ P At first the astronomers took the reading for a flaw in the instrument. When a
 - remedy || Cách khắc phục, sai nghĩa.
 E Thứ trông như lỗi, rồi hóa ra là điều bất thường thật.
 #WIC M
-P Seeds buried in the lake bed can remain ______ for hundreds of years, sprouting only when the water recedes and light reaches them.
+P When a shallow lake dries up, its floor may turn green within days, even though no plants have grown there in living memory. The explanation lies in the mud. Seeds buried in the lake bed can remain ______ for hundreds of years, sprouting only when the water recedes and light reaches them. Botanists have grown healthy plants from seeds more than three centuries old.
 + dormant
 - extinct || Tuyệt chủng thì không nảy mầm lại được.
 - invasive || Xâm lấn, không hợp với việc nằm yên.
@@ -237,14 +237,14 @@ P The relationship between the bird and the buffalo was once thought to be _____
 - seasonal || Theo mùa, không được hỗ trợ.
 E Phần "with..." định nghĩa từ cần điền: hai bên cùng có lợi.
 #WIC E
-P Little rain falls on the plateau, and the soil is thin. Yet farmers have coaxed barley from this ______ land for a thousand years.
+P Travelers who cross the high plateau often wonder how anyone manages to live there, since nothing but thornbush seems to grow beside the road. Little rain falls on the plateau, and the soil is thin. Yet farmers have coaxed barley from this ______ land for a thousand years. They do so by planting in hollows, where the night dew collects.
 + arid
 - verdant || Xanh tươi, ngược chiều.
 - fertile || Màu mỡ, ngược với "soil is thin".
 - remote || Xa xôi: không phải điều được mô tả ở câu một.
 E Ít mưa: khô cằn.
 #WIC H
-P The smell of the tannery did not stay by the river; it ______ the whole quarter, settling into curtains, bread, and hair.
+P Leather was made with lime, smoke, and animal waste, and towns usually required the workshops to stand at a distance from houses. In this town the rule made little difference. The smell of the tannery did not stay by the river; it ______ the whole quarter, settling into curtains, bread, and hair. Residents claimed that they noticed it only when they returned from a journey.
 + permeated
 - eroded || Xói mòn, dùng cho đất đá hay lòng tin.
 - irrigated || Tưới tiêu.
@@ -258,14 +258,14 @@ P No one alive could read the script until 1952, when an amateur ______ it by no
 - embellished || Thêm thắt.
 E Từ không đọc được tới đọc được: giải mã.
 #WIC H
-P The film gives its Roman senators wristwatches, an ______ so obvious that viewers assumed, correctly, that the director was joking.
+P Most historical dramas employ experts to make sure that no costume or tool belongs to the wrong century. This comedy, set in the first century BCE, goes out of its way to ignore them. The film gives its Roman senators wristwatches, an ______ so obvious that viewers assumed, correctly, that the director was joking. In a later scene, one of the senators complains that he is late for his train.
 + anachronism
 - allegory || Truyện ngụ ý, không phải một chi tiết sai thời.
 - artifact || Hiện vật thật của thời xưa, trái nghĩa.
 - inscription || Chữ khắc.
 E Đồng hồ đeo tay ở La Mã: lệch thời đại.
 #WIC M
-P The guild had little power to ______ its own rules. Members who broke them were scolded at the yearly dinner and otherwise left alone.
+P On paper, the weavers' guild controlled everything from the width of a cloth to the hours at which a loom could be worked. Its records suggest a different reality. The guild had little power to ______ its own rules. Members who broke them were scolded at the yearly dinner and otherwise left alone. By 1750, hardly anyone in the trade bothered to read the rules at all.
 + enforce
 - amend || Sửa đổi: câu sau nói về việc xử phạt, không phải sửa luật.
 - ratify || Phê chuẩn, không liên quan tới người vi phạm.

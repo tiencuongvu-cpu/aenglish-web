@@ -45,8 +45,9 @@ export const skillName = (s: string) => SKILLS[s]?.[2] ?? s;
 export const LEVEL_VI = ["Chưa đủ dữ liệu", "Yếu", "Đang lên", "Khá", "Vững"];
 export const DIFF_VI: Record<string, string> = { E: "Dễ", M: "Vừa", H: "Khó", X: "Cực khó", MIX: "Trộn", HX: "Khó và cực khó", ALL: "Mọi mức" };
 
-/** What a class task stores in assignments.ielts_item: "set:<code>", "full:3", "rw:3", "math:5" or "long:R1". */
-export function readItem(item: string): { kind: "code" | "full" | "rw" | "math"; key: string; text: string; max: number } | null {
+/** What a class task stores in assignments.ielts_item: "set:<code>", "full:3", "rw:3", "math:5", "long:R1", or "own" (the teacher's own task, handed in as text or files and marked by a teacher). */
+export function readItem(item: string): { kind: "code" | "full" | "rw" | "math" | "own"; key: string; text: string; max: number } | null {
+  if (item === "own") return { kind: "own", key: "", text: "Bài tự luận, thầy cô chấm", max: 10 };
   const i = item.indexOf(":");
   const [k, v] = [item.slice(0, i), item.slice(i + 1)];
   if (k === "set") {

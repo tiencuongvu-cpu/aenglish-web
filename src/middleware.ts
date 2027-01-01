@@ -4,7 +4,7 @@ import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
 import { missingLesson } from "@/lib/lesson-404";
 import { SCHOOL_HEADER, schoolOfPath } from "@/lib/school-path";
 
-const PRIVATE = ["/teacher", "/student", "/admin", "/andsat/teacher", "/andsat/student", "/andsat/admin", "/andsat/buoi-hoc", "/andsat/lop", "/andsat/tai-khoan"];
+const PRIVATE = ["/teacher", "/student", "/admin", "/andsat/teacher", "/andsat/student", "/andsat/admin", "/andsat/buoi-hoc", "/andsat/lop", "/andsat/bai-nop", "/andsat/bai-da-lam", "/andsat/tai-khoan"];
 
 export async function middleware(request: NextRequest) {
   const path = request.nextUrl.pathname;

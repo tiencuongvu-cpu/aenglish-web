@@ -6,7 +6,7 @@ P Sea otters eat sea urchins, which graze on the roots of ______ where otters ha
 - kelp, which || Thêm which thì phần sau "which where otters..." không thành mệnh đề đúng.
 E Trước: Sea otters eat... kelp (câu đủ). Sau: where otters have disappeared, whole forests have been reduced (câu đủ). Câu + câu: chấm phẩy.
 #BOU M
-P The first settlers of the island brought dogs, chickens, and a starchy root called ______ pigs did not arrive until several centuries later.
+P Archaeologists can often date the arrival of a plant or an animal from the remains found in ancient cooking pits, and the pits on one remote Pacific island tell a clear story. The first settlers of the island brought dogs, chickens, and a starchy root called ______ pigs did not arrive until several centuries later. Bones of the latter appear only in the uppermost layers of the pits.
 + taro, but
 - taro, || Comma splice: phần sau "pigs did not arrive" là câu đủ.
 - taro but, || Dấu phẩy phải đứng TRƯỚC liên từ, không đứng sau.
@@ -34,9 +34,9 @@ P Whether the statue was moved to protect it from floods or simply to make room 
 - being unclear, || Cũng thiếu động từ chia cho mệnh đề "Whether...".
 E "Whether A or B is unclear" mới là câu đủ. Câu + câu: chấm phẩy. Câu này kiểm tra hai việc cùng lúc: động từ và ranh giới.
 #BOU M
-P Fireflies in a single tree may begin the evening flashing at ______ within an hour, however, thousands of them are blinking in unison.
+P Certain species of firefly are famous for flashing together, yet the display is not directed by any leader. It builds gradually as each insect adjusts its timing to that of its neighbors. Fireflies in a single tree may begin the evening flashing at ______ within an hour, however, thousands of them are blinking in unison. The same principle helps engineers coordinate networks of simple sensors.
 + random;
-- random, || Comma splice. "However" nằm giữa câu hai, không nối được hai câu.
+- random, || Comma splice. "However" nằm giữa mệnh đề sau, không nối được hai mệnh đề.
 - random || Run-on.
 - random, so || So + however mâu thuẫn, và quan hệ ở đây là tương phản.
 E Câu hai: "within an hour, however, thousands ... are blinking" là câu đủ. Từ "however" chen giữa không thay đổi điều đó.

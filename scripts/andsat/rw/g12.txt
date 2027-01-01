@@ -1,5 +1,5 @@
 #FSS E
-P When a honeybee colony outgrows ______ hive, about half of the workers leave with the old queen to look for a new site.
+P In late spring, beekeepers watch closely for signs of crowding. A strong colony may double in size within weeks, filling every cell with honey or young. When a honeybee colony outgrows ______ hive, about half of the workers leave with the old queen to look for a new site. The bees that stay behind raise a new queen of their own.
 + its
 - their || "A honeybee colony" là số ít.
 - it's || It's = it is.
@@ -27,7 +27,7 @@ P The two sisters founded the press in 1922, and it was Ada, not her sister, ___
 - whose || Whose cần một danh từ theo ngay sau.
 E Thử thay: SHE set the type → who. Nếu thay bằng HER mới dùng whom.
 #FSS H
-P Unlike the paintings of her contemporaries, ______ depict mostly battles and coronations, Moreau's canvases show laundresses, bakers, and sleeping dogs.
+P The painter Claire Moreau never lacked invitations to record the victories of the court, and she declined nearly all of them. Her attention was fixed on the streets around her studio. Unlike the paintings of her contemporaries, ______ depict mostly battles and coronations, Moreau's canvases show laundresses, bakers, and sleeping dogs. Critics of the day found such subjects trivial; they are the reason she is remembered now.
 + which
 - they || Tạo thành câu chen vào giữa câu: sai ranh giới.
 - those || Cũng tạo một câu mới chen vào giữa.

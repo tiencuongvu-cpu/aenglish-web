@@ -1,0 +1,217 @@
+#WIC E
+P Dung beetles have a great deal of work to do and very little time to do it in. When a beetle has made its ball, it must roll it away before another beetle comes to steal it. It walks backward, with its head down and its back legs on the ball, and it goes in a perfectly straight line. A beetle that wandered in circles would come back to the crowd that it was trying to ______.
++ escape
+- join || Nó lăn bóng đi để TRÁNH những con khác tới cướp.
+- feed || Không có chi tiết nào nói nó nuôi những con khác.
+- count || Đếm không liên quan tới việc đi thẳng thật nhanh.
+E "before another beetle comes to steal it": nó phải tránh xa đám đông, escape.
+#WIC E
+P For years, nobody in the village locked a door. Then a stranger was seen walking about at night, and by the end of the week the shop had sold every lock that it had. The stranger turned out to be a doctor who could not sleep. People laughed about it, and he became a good friend to many of them. But they went on locking their doors. A fear can be ______ long after the reason for it has gone.
++ kept
+- bought || Người ta mua ổ khóa, không mua nỗi sợ.
+- explained || Nỗi sợ ban đầu đã được giải thích xong; điều đáng nói là nó vẫn CÒN.
+- forgotten || Ngược lại: họ vẫn khóa cửa, tức là chưa quên.
+E "they went on locking their doors": nỗi sợ vẫn được GIỮ dù lý do đã hết: kept.
+#WIC M
+P The bowl on the counter of the hotel is full of pencils, and a card beside it says "Please take one." Hardly anyone does. Last spring, the manager took the card away. The pencils began to disappear at the rate of about thirty a week. He put the card back, and the bowl stayed full. It appears that his guests are happy to take a thing as long as nobody has ______ it to them.
++ offered
+- sold || Không ai bán bút chì; tấm thẻ nói lấy miễn phí.
+- described || Tấm thẻ không tả cây bút.
+- returned || Khách không cho mượn bút nên không có chuyện trả lại.
+E Có thẻ MỜI lấy thì không ai lấy; bỏ thẻ đi thì lấy hết: miễn là không được mời, offered.
+#WIC M
+P My grandfather repaired watches, and he had a rule that he never broke. When a customer brought him a watch, he would not say what was wrong with it until he had opened it. Other repairmen gave their opinion at the counter, and customers liked them for it. He thought that they were guessing. "I am not being modest," he used to say. "I am being ______. I have not looked yet."
++ honest
+- friendly || Khách thích những người thợ kia hơn; ông không tìm cách làm vừa lòng.
+- quick || Ông làm chậm hơn vì phải mở ra xem.
+- generous || Không có chuyện cho hay bớt tiền.
+E Chưa mở ra xem thì chưa biết, và ông nói thật như vậy: honest. "Other repairmen... guessing" là vế đối lập.
+#WIC H
+P The poet left instructions that her letters should be burned, and her sister burned most of them. She kept eleven. Scholars have been grateful to the sister and angry with her, sometimes on the same page. But it may be a mistake to see in the eleven letters a weakening of her purpose. They are all about money, and they show that the poet had paid every one of her debts. The sister was not disobeying. She was ______ the poet against something that people had been saying in the town.
++ defending
+- warning || Nhà thơ đã mất; không thể cảnh báo bà.
+- testing || Không có chi tiết nào về thử thách.
+- turning || Ngược lại: người chị đứng về phía em mình.
+E Giữ lại đúng những lá thư chứng minh bà đã trả hết nợ, chống lại lời đồn trong thị trấn: bênh vực, defending.
+#TSP M
+P The following text is from Thomas Hardy's 1891 novel Tess of the d'Urbervilles. The village of Marlott lay amid the north-eastern undulations of the beautiful Vale of Blakemore, or Blackmoor, aforesaid, an engirdled and secluded region, for the most part untrodden as yet by tourist or landscape-painter, though within a four hours' journey from London.
+Q Which choice best states the main purpose of the text?
++ To describe a place that is little visited although it is not far from a great city
+- To explain why travelers from a great city prefer one valley to another || Khách du lịch hầu như chưa tới: "untrodden".
+- To compare the life of a village with the life of a great city || London chỉ được nhắc để đo khoảng cách.
+- To suggest that a place has been spoiled by the painters who have visited it || Họa sĩ cũng hầu như chưa đặt chân tới.
+E "secluded", "untrodden as yet by tourist" + "though within a four hours' journey from London": gần mà vẫn vắng.
+#TSP M
+P Every year on the last day of school, the children of one village throw their teacher into the lake. **It began in 1961, when a teacher named Olsen fell in by accident and came up laughing.** Since then there have been nine teachers, and all of them have known when they took the job what would happen in June. One of them could not swim. She was thrown in where the water came up to her knees, and she said afterward that it was the kindest thing that anyone had ever done to her.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It explains how an unusual custom started.
+- It shows that an unusual custom is dangerous. || Ông Olsen "came up laughing", và người không biết bơi được thả chỗ nông.
+- It gives a reason for which an unusual custom should end. || Đoạn kể với giọng trìu mến, không ai muốn bỏ.
+- It describes how an unusual custom has changed over the years. || Câu này chỉ nói lúc BẮT ĐẦU.
+E "It began in 1961...": nguồn gốc của phong tục.
+#CTC M
+P1 Give every child in the school the same lunch. Nobody should have to be the one with the strange-smelling box, and nobody should go without. A shared meal teaches children that they belong to one another.
+P2 At our school, everyone gets the same lunch, and I have nothing against it. But the day that I remember best is the day in March when the kitchen was closed. The children brought food from home. By the end of the hour, nobody was eating what he had brought, and everybody was asking for a recipe.
+Q Based on the texts, how would the author of Text 2 most likely respond to Text 1?
++ By suggesting that children can also be brought together by the different foods that they bring
+- By arguing that a school should not give its children lunch at all || "I have nothing against it".
+- By claiming that children do not like the food that is brought from other homes || Ngược lại: ai cũng ăn đồ của người khác.
+- By agreeing that children with strange-smelling boxes are often left out || Trong câu chuyện, món lạ lại được hỏi công thức.
+E Hôm mang đồ nhà, bọn trẻ đổi món cho nhau: khác nhau cũng gắn kết được, không cần cùng một bữa.
+#CID E
+P The following text is from Wilkie Collins's 1860 novel The Woman in White. The narrator explains why he is telling his story in a book. But the Law is still, in certain inevitable cases, the pre-engaged servant of the long purse; and the story is left to be told, for the first time, in this place.
+Q According to the text, why is the story being told in a book?
++ The law sometimes serves only people who have money.
+- The law does not allow the story to be told anywhere else. || Không có lệnh cấm nào.
+- The story has been told many times in other places. || "for the first time".
+- The story is about a servant who worked for a lawyer. || "servant" ở đây là hình ảnh: luật pháp phục vụ túi tiền.
+E "the pre-engaged servant of the long purse": luật pháp phục vụ người nhiều tiền, nên câu chuyện phải kể ở đây.
+#CID M
+P You cannot tickle yourself. Many people have tried, some of them in laboratories. The hand that does the tickling belongs to you, and your brain, which sent it there, knows just when and where it will arrive, and pays no attention. Researchers once built a machine that let people move a soft brush over their own palms by means of a handle. When the brush followed the handle at once, it did not tickle. When it was made to follow a fifth of a second late, people began to laugh. They were still doing it to themselves, but now the brain had been taken by surprise.
+Q Which choice best states the main idea of the text?
++ A touch tickles only when the brain has not been able to predict it exactly.
+- A touch tickles more when it is made by a machine than when it is made by a hand. || Cũng cái máy ấy, khi chạy đúng lúc thì KHÔNG nhột.
+- A touch that comes late is felt less strongly than one that comes at once. || Ngược lại: chậm một chút thì mới nhột.
+- A touch that people make themselves can never cause them to laugh. || Khi chổi chạy chậm, họ vẫn tự làm mà vẫn cười.
+E Đoán trước được thì không nhột; chậm 1/5 giây, não bị bất ngờ, thì nhột.
+#COT M
+P Potatoes that are stored for a long time begin to sprout, and sprouted potatoes cannot be sold. Farmer Ignacio Prell claims that keeping apples in the same room makes potatoes sprout later.
+Q Which finding, if true, would most directly support Prell's claim?
++ Potatoes that were stored with apples sprouted two weeks later than potatoes from the same field that were stored in a room without them.
+- Potatoes that were stored in a dark room sprouted two weeks later than potatoes that were stored in the light. || So ánh sáng, không có táo.
+- Apples that were stored with potatoes stayed fresh for as long as apples that were stored without them. || Đo táo, không đo khoai.
+- Potatoes that were stored with apples were sold for a higher price than those that were stored with onions. || Nói giá bán và hành, không nói lúc nảy mầm.
+E Cần: cùng loại khoai, khác nhau chỉ ở CÓ hay KHÔNG CÓ táo, và đo lúc nảy mầm.
+#COT M
+P "The World Is Too Much with Us" is an 1807 poem by William Wordsworth. A student claims that the speaker thinks that people's interest in money has done them harm.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Getting and spending, we lay waste our powers"
+- "This Sea that bares her bosom to the moon" || Chỉ tả biển.
+- "The winds that will be howling at all hours, / And are up-gathered now like sleeping flowers" || Chỉ tả gió.
+- "Or hear old Triton blow his wreathèd horn" || Nói điều ông ước được nghe.
+E "Getting and spending" = kiếm và tiêu tiền; "lay waste our powers" = làm hao phí sức mình.
+#COQ M
+T Seeds That Sprouted, out of 100, by Age of Seeds
+G line
+R Age in years|Onion|Tomato
+R 1|82|94
+R 3|31|90
+R 5|4|83
+P A gardener found a box of seeds in her shed. The packets had been bought five years earlier. She did not want to throw good seeds away, and she did not want to waste a summer waiting for bad ones to come up. After looking at the records of a seed bank, which had planted 100 seeds of each kind and age, she threw out the onion seeds and planted the tomatoes, since ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ of 100 seeds that were five years old, 83 tomato seeds had sprouted but only 4 onion seeds.
+- of 100 seeds that were one year old, 94 tomato seeds had sprouted and 82 onion seeds. || Hạt của bà đã năm năm tuổi, không phải một năm.
+- the number of onion seeds that sprouted had fallen from 82 at one year to 31 at three years. || Chỉ có hành, và dừng ở ba năm.
+- tomato seeds sprouted almost as well after three years, 90 of 100, as they had after one. || Sai tuổi hạt, và không cho biết gì về hành.
+E Hạt "five years earlier" → đọc mốc 5 năm, cả hai loại: cà chua 83, hành 4.
+#INF M
+P Reindeer have eyes that change color. In summer they are gold, and in winter, when the sun does not rise for weeks, they turn a deep blue. Scientists found that the blue eyes let in far more light than the gold ones do, but that the picture they make is less sharp. For an animal that must watch for wolves in the dark, this seems to be a good exchange. It is more useful in winter for a reindeer to ______
+Q Which choice most logically completes the text?
++ see that something is moving than to see exactly what it looks like.
+- see the color of a wolf than to hear the sound of its feet. || Đoạn không so nhìn với nghe.
+- have eyes that no wolf can see than to have eyes that are sharp. || Đoạn không nói mắt xanh khó bị thấy.
+- sleep through the dark months than to look for food in them. || Không nhắc tới ngủ đông.
+E Mắt xanh: nhiều sáng hơn nhưng kém nét. Đổi độ nét lấy khả năng thấy trong tối: biết CÓ gì đó là đủ.
+#INF H
+P The library of a small college lends out laptops as well as books. Last year, eleven of the laptops were never returned. The librarian was told to ask students for a deposit of fifty dollars. She did so, and the losses stopped. But the number of laptops that were borrowed fell by half as well, and when she looked at the names, she saw that those who had stopped borrowing were mostly the students who had borrowed most often, and who had always brought the laptops back. The deposit, she wrote in her report, had solved the problem by ______
+Q Which choice most logically completes the text?
++ keeping laptops from many of the students for whom they had been bought.
+- making students more careful with the laptops than they had been before. || Sinh viên cẩn thận từ trước cũng ngừng mượn.
+- letting the library buy new laptops to replace the eleven that were lost. || Không có chi tiết nào về tiền cọc dùng để mua máy.
+- showing her which of the students had failed to return a laptop. || Danh sách cho thấy ai NGỪNG mượn, không cho biết ai làm mất.
+E Hết mất máy, nhưng vì người cần máy nhất không mượn nữa: cách giải quyết ấy làm hại đúng người cần giúp.
+#BOU E
+P The tallest building in the town is the old grain ______ can be seen from nine villages, and people use it to find their way home.
++ tower. It
+- tower, it || Hai câu độc lập nối bằng dấu phẩy: comma splice.
+- tower it || Thiếu dấu câu giữa hai câu.
+- tower. It, || Không đặt dấu phẩy giữa chủ ngữ và động từ.
+E "It can be seen from nine villages" là câu mới: dùng dấu chấm.
+#BOU M
+P The potato chip, a snack that is often said to have been invented by an angry ______ in a cookbook that was printed when that cook was a child.
++ cook, appears
+- cook appears || Phần chèn mở bằng dấu phẩy sau "chip" phải đóng bằng dấu phẩy.
+- cook; appears || Chấm phẩy không được tách chủ ngữ với động từ.
+- cook, and appears || "and" làm "The potato chip" mất động từ chính.
+E "a snack that ... cook" là phần giải thích chen giữa hai dấu phẩy; câu chính: "The potato chip appears in a cookbook".
+#BOU M
+P Every member of the rescue team carries the same three ______ rope, a whistle, and a bar of chocolate that nobody is allowed to eat until the search is over.
++ things: a
+- things; a || Sau chấm phẩy phải là mệnh đề độc lập; đây chỉ là danh sách.
+- things a || Thiếu dấu để mở danh sách.
+- things, and a || "and" biến danh sách thành các thứ NGOÀI "three things".
+E Mệnh đề trước đã trọn, sau là danh sách "three things": dấu hai chấm.
+#BOU H
+P A toucan's beak looks heavy enough to pull the bird over on its ______ is made of something like foam, however, and weighs less than a set of car keys.
++ face; it
+- face, it || Hai mệnh đề độc lập nối bằng phẩy: comma splice. Chữ "however" ở giữa không thay cho dấu câu.
+- face it || Thiếu dấu câu giữa hai mệnh đề.
+- face, but, it || Dấu phẩy sau "but" sai, và "but" thừa vì đã có "however".
+E "it is made of..." là mệnh đề độc lập; "however" nằm giữa hai dấu phẩy: nối hai vế bằng chấm phẩy.
+#FSS E
+P The box of letters that the two brothers found under the stairs ______ to the woman who had lived in the house before them.
++ belongs
+- belong || Chủ ngữ là "The box", số ít; "letters" chỉ nằm trong cụm giới từ.
+- belonging || Không phải động từ chia thì.
+- have belonged || Chủ ngữ số ít không đi với "have".
+E Bỏ phần giữa: "The box ... belongs to the woman".
+#FSS M
+P Mudskippers, which are fish that spend most of their time out of the water, ______ air in their cheeks the way that a diver carries it in a tank.
++ carry
+- carrying || Không phải động từ chia thì, câu thiếu động từ chính.
+- to carry || Nguyên mẫu không làm vị ngữ được.
+- having carried || Phân từ, không làm động từ chính.
+E "Mudskippers, which..., ____ air": cần động từ chính chia thì, carry.
+#FSS H
+P Too heavy to lift and too old to repair, ______ In the end the workers built the new kitchen around it.
++ the iron stove stayed where it was.
+- nobody could move the iron stove. || Thành ra "nobody" nặng và cũ.
+- it was decided to leave the iron stove. || "it" ở đây không chỉ cái bếp.
+- the weight of the iron stove kept it where it was. || Thứ "too old to repair" là cái bếp, không phải trọng lượng.
+E Cụm mở đầu mô tả cái bếp, nên chủ ngữ ngay sau dấu phẩy phải là "the iron stove".
+#TRA M
+P Hiccups have been treated with sugar, with cold water, with sudden shouts, and with standing on one's head. Every family has a cure that has never been known to fail. ______ most hiccups stop by themselves within a few minutes, and whatever was being done at that moment gets the credit.
++ In reality,
+- Therefore, || Việc tự hết không phải kết quả của các cách chữa.
+- For example, || Câu sau không phải ví dụ mà bác bỏ câu trước.
+- Next, || Không có trình tự các bước.
+E "a cure that has never been known to fail" rồi "stop by themselves": sự thật trái với niềm tin, In reality.
+#TRA M
+P In 1938, two brothers in Oklahoma invented a brush that could turn around a corner. Nobody would buy it. ______ they gave it away. A shop that took ten of their brushes was allowed to keep one more for nothing, and the man behind the counter, who had now tried it himself, began to tell his customers about it.
++ So
+- Still, || Cho không là cách xử lý việc không ai mua, không trái với nó.
+- Likewise, || Hai câu không nêu hai điều giống nhau.
+- In short, || Câu sau không tóm tắt câu trước.
+E Không ai mua → họ đem cho: quan hệ nguyên nhân, kết quả, So.
+#TRA H
+P The shadow puppets of Java are painted in bright colors and gold on both sides, although the audience sees only their shadows. Visitors sometimes ask why anyone would take so much trouble. ______ not everyone does see only the shadows. By custom, part of the audience has often sat behind the screen, on the same side as the puppets and the man who moves them.
++ For one thing,
+- As a result, || Câu sau nêu một LÝ DO, không phải hệ quả của câu hỏi.
+- In the same way, || Không có hai điều tương tự được so sánh.
+- Until then, || Không có mốc thời gian nào.
+E Khách hỏi vì sao phải tô màu; câu sau đưa ra một lý do để trả lời: For one thing.
+K Câu trước chứa một câu HỎI. Câu sau là câu trả lời, nên cần từ mở đầu một lý do.
+#SYN M
+N Raccoons live in forests and in cities.
+N Their front paws have five long toes and are very sensitive.
+N They often feel food under water before they eat it.
+N Water makes the skin of their paws softer.
+N Softer skin sends more information to the brain.
+Q The student wants to explain why raccoons put food in water. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Water softens the skin of a raccoon's paws, which helps the animal learn more about its food by touch.
+- Raccoons, which live in forests and in cities, often feel food under water before they eat it. || Nói chúng LÀM vậy, không nói VÌ SAO.
+- The front paws of a raccoon, which are very sensitive, have five long toes. || Chỉ tả bàn chân.
+- Raccoons use the five long toes of their front paws to put their food in water. || Nói dùng gì, không nói lý do.
+E "why": nước làm mềm da → da mềm gửi nhiều thông tin hơn → biết rõ thức ăn hơn.
+#SYN H
+N The violin and the erhu are both played with a bow.
+N The violin has four strings, and the erhu has two.
+N The violin player holds the bow above the strings.
+N The hair of the erhu's bow passes between the two strings and cannot be taken away from them.
+N The erhu has been played in China for about a thousand years.
+Q The student wants to emphasize a difference in the way the bows of the two instruments are used. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A violin's bow is held above the strings, while the hair of an erhu's bow always stays between them.
+- The violin and the erhu are both played with a bow, but the violin has four strings and the erhu has only two. || Khác nhau về số dây, không về cách dùng cây vĩ.
+- The erhu, which has been played in China for about a thousand years, is played with a bow, as the violin is. || Nêu điểm giống.
+- The hair of the erhu's bow passes between the two strings of the instrument and cannot be taken away from them. || Chỉ nói một nhạc cụ.
+E "difference in the way the bows ... are used": phải nêu cách dùng vĩ của CẢ HAI.

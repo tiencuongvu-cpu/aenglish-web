@@ -1,0 +1,242 @@
+#WIC H
+P The first editors of the thesaurus did not intend it for people who wanted a longer word. They imagined a writer who had an idea, who could feel the shape of the word that would express it, and who could not find that word. For such a person the book was to be a kind of map. It has been used ever since by students who have a perfectly good word and would like to seem to have a better one. The book cannot be blamed for this. A map is not at fault if the person holding it was already where he needed to be, and has used it only to ______.
++ wander
+- arrive || Anh ta đã ở đúng nơi rồi, không cần tới nữa.
+- persuade || Bản đồ trong hình ảnh này dùng để đi, không để thuyết phục ai.
+- memorize || Không có chi tiết nào về học thuộc.
+E "already where he needed to be" = đã có từ đúng; mở sách ra chỉ để đi lạc xa khỏi đó: wander.
+K Hình ảnh bản đồ phải khớp với chuyện dùng từ: người có từ tốt rồi mà vẫn tìm thì đang RỜI chỗ đúng. Dịch hình ảnh trước, rồi mới nhìn đáp án.
+#WIC H
+P Sand dunes move. A dune forty meters high may cross a road in a single season, and the road will come out on the other side a year or two later, scarcely damaged. Engineers in the desert have planted grass on dunes, sprayed them with oil, and built fences along their backs. All of these work for a while. But one engineer, who had spent her career on such projects, came to regard them as expensive ways of ______ what was going to happen in any case, and she recommended that the city move the road.
++ postponing
+- predicting || Hàng rào và cỏ không dùng để đoán trước cồn cát đi đâu.
+- causing || Cồn cát vốn đã di chuyển; các biện pháp làm nó chậm lại.
+- concealing || Không có gì bị giấu đi.
+E "All of these work for a while" + "going to happen in any case": chỉ làm chậm lại điều chắc chắn xảy ra, postponing.
+K Hai manh mối kẹp hai đầu: có tác dụng MỘT THỜI GIAN, và cuối cùng VẪN xảy ra. Chỉ "hoãn lại" thỏa cả hai.
+#WIC X
+P Reviewers of the biography have complained that it is unfair to its subject, and they have a page of examples. It may be worth noticing what kind of examples they are. Nowhere do they catch the author in a false statement, or find that he has left out something that would tell in the senator's favor; indeed, he reports the senator's kindnesses at greater length than anybody has before. What offends them is the evenness of the voice, which describes a bribe and a birthday party in the same tone. The unfairness of which they complain is, on inspection, a refusal to be ______.
++ indignant
+- candid || Tác giả kể cả hối lộ lẫn việc tốt, tức là rất thẳng thắn.
+- thorough || Ông kể kỹ hơn bất kỳ ai trước đó.
+- impartial || Giọng đều đều chính là sự vô tư; ông không từ chối nó.
+E Kể chuyện hối lộ bằng giọng như kể tiệc sinh nhật: ông không chịu tỏ ra PHẪN NỘ, indignant.
+K "a refusal to be ____" phải là điều tác giả KHÔNG làm. Ông thẳng thắn, kỹ, công bằng; thứ duy nhất thiếu là cảm xúc trước cái xấu.
+#WIC H
+P Electric eels were once thought to use their shocks in only one way, to stun a fish that was already within reach. Then a biologist noticed that a hunting eel often gives off two quick pulses while there is nothing in sight. The pulses make the muscles of any fish nearby twitch, and the twitch disturbs the water, and the eel, which feels the disturbance, strikes. The fish has not been stunned. It has been made to ______ itself, and until that moment the eel did not know that it was there.
++ betray
+- defend || Cái giật không giúp con cá chống lại lươn.
+- exhaust || Chỉ hai xung ngắn, con cá không kiệt sức.
+- imitate || Con cá không bắt chước ai.
+E Cái giật làm nước động và cho lươn biết cá ở đâu: con cá tự LÀM LỘ mình, betray.
+K "betray itself" không phải phản bội mà là để lộ. Chỗ chứng minh nằm SAU chỗ trống: "until that moment the eel did not know that it was there".
+#WIC X
+P It has been said that the two mathematicians discovered the theorem independently, and the dates of their papers bear this out. But independence is a matter of more than dates. Both had studied under the same teacher, who liked to say at the end of a lecture which question he would work on next if he were young. Both had been in the room. Neither copied from the other, and neither concealed anything. To call the discoveries independent is therefore correct, and yet the word ______ a good deal, for it invites us to wonder at a coincidence where there was none.
++ obscures
+- concedes || Từ "independent" không thừa nhận gì; nó che mất người thầy chung.
+- establishes || Từ này không chứng minh thêm được gì; nó làm ta hiểu lầm là có sự trùng hợp.
+- clarifies || Ngược lại: nó khiến người ta hiểu lầm là trùng hợp.
+E Từ "independent" đúng, nhưng CHE MẤT việc cả hai cùng nghe một câu gợi ý: obscures.
+K "correct, and yet": đúng mà vẫn gây hại. Loại mọi từ nói rằng "independent" là sai.
+#TSP H
+P The following text is from E. M. Forster's 1910 novel Howards End. It will be generally admitted that Beethoven's Fifth Symphony is the most sublime noise that has ever penetrated into the ear of man. All sorts and conditions are satisfied by it. Whether you are like Mrs. Munt, and tap surreptitiously when the tunes come—of course, not so as to disturb the others—or like Helen, who can see heroes and shipwrecks in the music's flood; or like Margaret, who can only see the music; … or like Fräulein Mosebach's young man, who can remember nothing but Fräulein Mosebach: in any case, the passion of your life becomes more vivid.
+Q Which choice best describes the overall structure of the text?
++ It makes a broad claim about a piece of music and then supports it by describing the varied ways in which particular people listen.
+- It makes a broad claim about a piece of music and then questions it by describing people who are not paying attention. || Cả người chỉ nghĩ tới người yêu cũng được tính: "in any case, the passion of your life becomes more vivid".
+- It describes the varied ways in which people listen to a piece of music and then explains which of them is the best. || Không xếp hạng ai nghe đúng hơn.
+- It describes one listener's experience of a piece of music and then shows how it differed from that of the composer. || Có nhiều người nghe, và không nói về trải nghiệm của Beethoven.
+E "All sorts and conditions are satisfied by it" là nhận định; Mrs. Munt, Helen, Margaret và chàng trai kia là các ví dụ cho "all sorts".
+K Người nghe nào cũng khác nhau và có người buồn cười, dễ tưởng tác giả chê. Câu chốt "in any case" gom tất cả về phía nhận định ban đầu.
+#TSP X
+P For a century, the standard account of the great fire held that it had begun in a bakery and been spread by the wind. The account is not wrong. The bakery and the wind are both in the records. **But the records also contain eleven petitions, sent to the council over the previous twenty years, asking it to do something about the width of the streets.** A historian who begins with the bakery will write about bad luck. A historian who begins with the petitions will describe the same night, with the same baker and the same wind, and will write about something else.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It introduces evidence that does not contradict the standard account but would change what the account is about.
+- It introduces evidence that shows the standard account to be mistaken about where the fire began and how it spread. || "The account is not wrong"; tiệm bánh và gió vẫn đúng.
+- It explains why the people who wrote the standard account decided to leave some of the records out of it. || Đoạn không nói vì sao các lá đơn bị bỏ qua.
+- It offers an example of the kind of bad luck that the standard account holds responsible for the fire. || Các lá đơn cho thấy điều NGƯỢC với vận rủi: đã được báo trước.
+E Cùng một đêm, cùng sự kiện, nhưng thêm các lá đơn thì câu chuyện từ "bad luck" thành chuyện khác: sự thờ ơ của hội đồng.
+K Đọc hai câu cuối: hai sử gia kể "the same night". Vậy bằng chứng mới không sửa sự kiện mà đổi Ý NGHĨA.
+#CTC H
+P1 A forest that is left alone after a storm looks like a disaster. Trunks lie across one another, and the bark is full of beetles. The kindest thing is to clear it. The timber can still be sold, new trees can be planted in rows, and in thirty years there will be a forest again.
+P2 The ecologist Maren Tveit compared parts of a forest that had been cleared after a storm with parts that had been left. Ten years on, the cleared parts had more trees. The parts that had been left had fewer, but of nine kinds instead of one, and four times as many birds. Which of them has "recovered," she writes, depends on what one thinks was lost.
+Q Based on the texts, how would Tveit most likely characterize the reasoning presented in Text 1?
++ It takes for granted that a forest is restored when its trees have been replaced.
+- It fails to consider that trees planted in rows are slower to grow than others are. || Phần được dọn có NHIỀU cây hơn sau mười năm.
+- It overlooks the fact that timber from fallen trees can seldom be sold. || Text 2 không nói gì về việc bán gỗ.
+- It is mistaken in supposing that the cleared land will have trees again. || Tveit xác nhận phần được dọn có nhiều cây hơn.
+E Text 1 coi "a forest again" = có cây trở lại. Tveit hỏi thứ gì đã mất: chỉ là cây, hay cả các loài cây và chim?
+K Tveit không cãi số liệu của Text 1 mà cãi ĐỊNH NGHĨA của "recovered". Tìm đáp án nói về điều được mặc nhiên cho là đúng.
+#CID H
+P The following text is from Charles Dickens's 1838 novel Oliver Twist. Everybody knows the story of another experimental philosopher who had a great theory about a horse being able to live without eating, and who demonstrated it so well, that he had got his own horse down to a straw a day, and would unquestionably have rendered him a very spirited and rampacious animal on nothing at all, if he had not died, four-and-twenty hours before he was to have had his first comfortable bait of air.
+Q Based on the text, what happened to the philosopher's horse?
++ It died just before it was to be given nothing to eat at all.
+- It became lively once it had grown used to eating a single straw a day. || "would have rendered him a very spirited... animal": giả định, chưa từng xảy ra.
+- It learned to live on almost nothing, but only for twenty-four hours. || 24 giờ là khoảng thời gian TRƯỚC ngày đầu tiên nhịn hẳn.
+- It outlived the philosopher, who died before he could finish his work. || "he" ở đây là con ngựa: chính nó được chờ cho ăn "bait of air".
+E "bait of air" = bữa ăn bằng không khí, tức là không có gì; con ngựa chết trước đó một ngày.
+K Dickens mỉa: giọng khen, nội dung là con ngựa bị bỏ đói tới chết. Dịch từng cụm rồi mới tin: "would have... if he had not died".
+#CID X
+P When the first crayons for children were sold, their makers advertised the number of colors in the box, and they have gone on raising it ever since, from eight to more than a hundred. An art teacher once gave half of her class the box of eight and half the box of a hundred and twenty. She was not surprised that the second group took longer to begin. What did surprise her was the finished pictures. Those who had eight colors had laid one on top of another until they had grays, browns, and a green that was in nobody's box. Those who had a hundred and twenty had used nine or ten, each exactly as it came. They had looked for the color that they wanted, and, having found something near it, they had stopped.
+Q Which choice best states the main idea of the text?
++ Having many colors to choose from may lead children to accept what is there, while having few may lead them to make what is not.
+- Children who are given many colors to choose from take longer to begin a picture than children who are given only a few. || Đúng nhưng cô giáo KHÔNG ngạc nhiên; đây là chi tiết phụ.
+- Makers of crayons have increased the number of colors in a box because children have asked for more of them. || Đoạn không nói trẻ em đòi thêm màu.
+- Children who mix their own colors produce better pictures than children who use colors exactly as they come. || Đoạn không nói tranh nào ĐẸP hơn, chỉ nói cách dùng màu.
+E Ít màu → tự pha ra màu không có trong hộp. Nhiều màu → tìm màu gần giống rồi dừng.
+K "What did surprise her" báo ý chính ở phía sau. Coi chừng đáp án thêm chữ "better": đoạn không hề chấm điểm.
+#COT X
+P When clocks are moved forward one hour in spring, the number of traffic accidents rises for several days. Most researchers have blamed lost sleep. Transport analyst Rui Fontana proposes another cause. On the Monday after the change, people who drive to work at seven are driving in the dark again, as they were a month before. Fontana claims that it is this darkness, and not tiredness, that is mainly to blame.
+Q Which finding, if true, would most directly support Fontana's claim?
++ After the change, accidents rose between six and eight in the morning but not at other times of the day, even among drivers who said that they had slept badly.
+- After the change, drivers who said that they had slept badly had more accidents than drivers who said that they had slept well. || Ủng hộ lời giải thích bằng giấc ngủ, trái với Fontana.
+- In autumn, when clocks are moved back an hour, the number of accidents in the evening rises for several days. || Có liên quan tới bóng tối, nhưng là mùa khác và không loại được nguyên nhân mệt mỏi vào mùa xuân.
+- After the change, the number of accidents rose by about as much in cities as it did on roads in the countryside. || Không phân biệt bóng tối với mệt mỏi.
+E Mệt thì tai nạn phải tăng cả ngày; nếu chỉ tăng vào giờ trời tối, kể cả ở người thiếu ngủ, thì bóng tối là thủ phạm.
+K Hai giả thuyết dự đoán khác nhau ở chỗ nào? Mệt: cả ngày. Tối: chỉ sáng sớm. Tìm dữ liệu chia theo GIỜ.
+#COT H
+P "Ode on a Grecian Urn" is an 1820 poem by John Keats in which the speaker looks at the figures painted on an ancient vase. A student claims that the speaker values what is imagined above what is actually experienced.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Heard melodies are sweet, but those unheard / Are sweeter; therefore, ye soft pipes, play on"
+- "What men or gods are these? What maidens loth? / What mad pursuit? What struggle to escape?" || Chỉ hỏi các hình vẽ là ai.
+- "When old age shall this generation waste, / Thou shalt remain" || Nói chiếc bình sống lâu hơn con người.
+- "Who are these coming to the sacrifice? / To what green altar, O mysterious priest, / Lead'st thou that heifer lowing at the skies" || Hỏi về một cảnh khác trên bình, không so sánh gì.
+E "Heard melodies are sweet, but those unheard are sweeter": nhạc tưởng tượng ngọt hơn nhạc nghe được.
+K Nhận định có chữ "above", nên trích dẫn phải có SO SÁNH HƠN giữa cái thật và cái tưởng tượng.
+#COQ X
+T Customers Entering a Shop per Hour, Before and After Its Door Was Changed
+R Weather|Swinging door|Revolving door
+R Mild|64|60
+R Cold|41|59
+R Hot|44|58
+P A shop on a windy corner replaced its swinging door with a revolving one, which keeps the air of the street from blowing in. The owner had been warned that people dislike revolving doors, and that some would walk past. When she counted her customers over the next year, she concluded that the warning had been right but that it had not mattered. In mild weather, she reasoned, the door had nothing to offer but the trouble of pushing it. At other times, however, a shop that was comfortable inside was worth the trouble. Her figures bear out both parts of this reasoning: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ in mild weather the number of customers per hour fell from 64 to 60, but in cold weather it rose from 41 to 59, and in hot weather from 44 to 58.
+- with the revolving door, the number of customers per hour was almost the same in mild, cold, and hot weather, at 60, 59, and 58. || Chỉ có cột cửa xoay; không cho thấy cửa mới làm giảm hay tăng khách.
+- in cold weather the number of customers per hour rose from 41 to 59, and in hot weather it rose from 44 to 58, a gain of 18 and of 14. || Thiếu phần đầu: lời cảnh báo ĐÚNG khi thời tiết dễ chịu.
+- with the swinging door, there were 64 customers per hour in mild weather, but only 41 in cold weather and 44 in hot. || Chỉ có cửa cũ, không so trước với sau.
+E "both parts": (1) trời dễ chịu, khách giảm 64 → 60; (2) trời lạnh, nóng, khách tăng.
+K Đếm số phần lập luận cần chứng minh: hai. Đáp án có số liệu đúng nhưng chỉ chứng minh một phần thì loại.
+#INF X
+P Two villages on the same river have both been flooded eleven times since 1900. In the first, houses are still built along the bank. In the second, nobody has built there for eighty years. It is natural to suppose that the second village has suffered more, and a visitor who asks will be told terrible stories. But the records of damage are nearly the same. The difference is that in the first village the floods have come one at a time, twenty or thirty years apart, with a new generation of builders between each and the next. In the second village, nine of the eleven came within the space of fifteen years. This suggests that whether a village learns to avoid danger ______
+Q Which choice most logically completes the text?
++ may depend less on how much harm it has suffered than on how closely the occasions have followed one another.
+- may depend less on how often it has been harmed than on how much was destroyed on each of the occasions. || "the records of damage are nearly the same": mức hại không phải khác biệt.
+- may depend on whether those who remember the danger are willing to tell others about it. || Người dân làng hai có kể, nhưng đoạn giải thích bằng KHOẢNG CÁCH giữa các trận.
+- may depend on how long people have been living in the place where the danger occurs. || Không có thông tin làng nào lâu đời hơn.
+E Số trận bằng nhau, thiệt hại gần bằng nhau; khác ở chỗ dồn dập hay cách xa: cách xa thì thế hệ mới chưa từng thấy.
+K Lập bảng: số trận (bằng), thiệt hại (bằng), khoảng cách (KHÁC). Kết luận phải dùng đúng biến số duy nhất khác nhau.
+#INF H
+P Tumbleweeds are thought of as the very picture of the American West, and films set there in 1850 are full of them. The plant is in fact from Russia. Its seeds are believed to have come to South Dakota in the 1870s in sacks of flax seed, brought by farmers who did not know that they were there. The plant spreads by breaking off at the root when it is dry and rolling before the wind, dropping its seeds as it goes, and it crossed the plains in about twenty years. A viewer who knows this may smile at the films. But those who made them were not careless. They had grown up with tumbleweeds, and so had their parents, and it is hard to think of asking ______
+Q Which choice most logically completes the text?
++ when something arrived that has always seemed to be there.
+- how a plant that has no roots can go on dropping its seeds. || Câu chuyện là về chuyện nó có mặt từ KHI NÀO, không phải cách phát tán.
+- whether farmers of the time knew what was in their sacks. || Các nhà làm phim còn không biết là có chuyện bao hạt.
+- why a film should be true to the place in which it is set. || Đoạn nói họ KHÔNG cẩu thả; họ không coi nhẹ sự thật.
+E Phim đặt năm 1850, cây tới thập niên 1870. Họ và cha mẹ họ lớn lên đã thấy nó, nên không nghĩ tới việc hỏi nó đến từ bao giờ.
+K "They had grown up with..., and so had their parents, and it is hard to think of asking": câu hỏi bị bỏ quên phải là về nguồn gốc, thời điểm.
+#BOU H
+P The stick insect is so nearly a twig that birds pass over it, that other insects have been seen to lay their eggs on ______ a gardener who was cutting a hedge once cut one in half and did not notice until the twig began to walk.
++ it, and that
+- it, and, that || Không đặt dấu phẩy giữa "and" và "that".
+- it; and that || Trong danh sách này các mục ngăn bằng dấu phẩy, không phải chấm phẩy.
+- it and, that || Dấu phẩy đứng sai chỗ, phải trước "and".
+E Ba mệnh đề "that" song song: that birds..., that other insects..., and that a gardener...: phẩy trước "and that".
+K "so nearly a twig THAT..., THAT..., and THAT...". Nhận ra danh sách ba mục rồi giữ cùng một kiểu dấu với mục trước.
+#BOU H
+P What the owner of the theater had never told anyone, not even the actors who had worked for him for ______ that the famous painted ceiling was a photograph.
++ years, was
+- years was || Phần chèn "not even..." mở bằng phẩy phải đóng bằng phẩy.
+- years; was || Chấm phẩy tách chủ ngữ với động từ.
+- years, and it was || Thêm chủ ngữ mới "it", bỏ "What the owner... had never told" không có động từ.
+E "not even the actors ... years" chen giữa hai dấu phẩy; câu chính: "What the owner had never told anyone was that...".
+K Chủ ngữ là cả mệnh đề "What the owner ... had never told anyone". Bỏ phần chèn đi để thấy động từ "was".
+#BOU X
+P The engineers had expected the sound of the bridge to come from its ______ the wind, however, was passing over the open ends of the hollow railings, and the whole bridge was being played like a flute.
++ cables;
+- cables, || Hai mệnh đề độc lập; "however" ở giữa vế sau không nối được chúng, nên phẩy thành comma splice.
+- cables || Thiếu dấu câu giữa hai mệnh đề.
+- cables, and that || "and that" cần một mệnh đề "that" phía trước để song song; ở đây không có.
+E "the wind, however, was passing..." là mệnh đề độc lập: chấm phẩy trước nó.
+K "however" kẹp giữa hai dấu phẩy là phần chèn, không phải từ nối. Bỏ nó đi: "...its cables ____ the wind was passing...".
+#BOU H
+P Three things are needed to grow a stalactite: a roof of limestone, water that has a little acid in ______ in most caves, a century for every centimeter or so.
++ it, and time:
+- it, and time; || Sau chấm phẩy phải là mệnh đề độc lập; "a century for every centimeter" chỉ là cụm danh từ.
+- it and, time, || Dấu phẩy sau "and" sai, và thiếu dấu ngăn mục hai với mục ba.
+- it; and time || Danh sách đang ngăn bằng phẩy, và thiếu dấu trước phần giải thích.
+E Mục cuối "and time", rồi dấu hai chấm để nói rõ bao nhiêu thời gian.
+K Hai việc: ngăn mục hai với "and time" bằng phẩy như mục trước; rồi mở phần giải thích cho "time". Chấm phẩy không mở được một cụm danh từ.
+#FSS H
+P Neither the photographs in the museum's files nor the one letter in which the sculptor mentions the statue ______ what had become of its left hand.
++ explains
+- explain || "Neither A nor B": động từ theo phần gần nhất, "the one letter", số ít.
+- explaining || Không phải động từ chia thì.
+- have explained || Số nhiều.
+E "nor the one letter ... explains": hợp với "letter", số ít.
+K Bỏ mệnh đề "in which the sculptor mentions the statue". Danh từ gần động từ nhất về NGỮ PHÁP là "letter".
+#FSS X
+P Convinced that nobody would believe him without proof, ______ but by the time the film had been developed, the lake had frozen, and there was nothing to compare it with.
++ the fisherman took forty photographs of the creature,
+- forty photographs of the creature were taken by the fisherman, || Những bức ảnh không thể "convinced".
+- the fisherman's forty photographs showed the creature clearly, || Chủ ngữ là "photographs", không phải người câu cá.
+- the creature was photographed forty times by the fisherman, || Thành ra con vật là kẻ tin rằng không ai tin mình.
+E Người bị thuyết phục là "the fisherman": phải đứng ngay sau dấu phẩy làm chủ ngữ.
+K Cẩn thận với "the fisherman's forty photographs": sở hữu cách làm chủ ngữ thành những bức ảnh.
+#FSS H
+P The surgeon, along with two nurses and a student who had come only to watch, ______ in the elevator when the lights went out, and the operation was performed three hours late.
++ was
+- were || "along with..." không làm chủ ngữ thành số nhiều; chủ ngữ là "The surgeon".
+- being || Không phải động từ chia thì.
+- have been || Số nhiều, và sai thì.
+E Bỏ phần "along with ... watch": "The surgeon was in the elevator when the lights went out".
+K "along with", "as well as", "together with" không phải "and". Chủ ngữ vẫn chỉ là một người.
+#TRA H
+P Magazines in the 1950s promised that the microwave oven would do away with the stove. It would roast a chicken in minutes, they said, and housewives were invited to classes where chickens were roasted. Seventy years later, almost every kitchen has a microwave, and almost every kitchen has a stove. The newer machine turned out to be very good at warming what the older one had cooked. ______ it did not replace the stove but gave it more to do.
++ In effect,
+- By contrast, || Câu cuối tổng kết câu trước, không đối lập.
+- For instance, || Câu cuối không phải ví dụ mà là kết luận chung.
+- Even so, || Không trái với ý hâm lại đồ đã nấu.
+E Máy mới hâm lại món bếp cũ nấu → NÓI CHO ĐÚNG là nó làm bếp thêm việc: In effect.
+K Câu cuối diễn giải ý nghĩa thật của câu ngay trước. Không có thông tin mới, không có tương phản.
+#TRA X
+P Collectors will pay more for a stamp with a misprint than for the same stamp without one, and it is easy to find this absurd. The perfect stamp is what the printer meant to make, and the other is waste that ought to have been caught. ______ the price has never been a prize for good printing. Of the perfect stamp there are forty million, and of the other there are nine, and the collector is paying for the thirty-nine million, nine hundred and ninety-nine thousand, nine hundred and ninety-one people who cannot have what he has.
++ But then,
+- To that end, || Không có mục đích nào được nêu ở câu trước.
+- For instance, || Câu sau không minh họa cho việc con tem lỗi là đồ bỏ.
+- As a result, || Câu sau không suy ra từ câu trước; nó cãi lại sự "absurd".
+E "easy to find this absurd" → nhưng giá chưa bao giờ là phần thưởng cho việc in đẹp: phản biện, But then.
+K Tác giả dựng một phản ứng dễ hiểu rồi gỡ nó. Chỗ gỡ cần từ tương phản, dù trông nhẹ như "But then".
+#TRA H
+P The first doorbells were an insult. A visitor of any standing expected to be seen coming up the path, and a house in which he had to announce himself was plainly short of servants. The makers of the bells knew this, and their advertisements spoke of convenience and never of cost. ______ the great houses were putting in bells of their own, since the servants who might have watched the path were by then working in factories. The insult had become a fitting, like a window.
++ Within a generation,
+- In other words, || Việc nhà giàu cũng lắp chuông là chuyện mới, không diễn lại câu quảng cáo.
+- By comparison, || Không so sánh hai bên cùng lúc; đây là thay đổi theo thời gian.
+- For that purpose, || Các nhà lớn lắp chuông vì thiếu người, không vì mục đích của người bán.
+E "The first doorbells", "by then", "had become": dòng thời gian, từ bị coi là xúc phạm tới bình thường: Within a generation.
+K Tìm mốc thời gian ẩn: "by then" trong cùng câu đòi một khoảng thời gian đã trôi qua.
+#SYN H
+N Poison ivy produces an oil called urushiol.
+N The oil causes a rash in about 85 percent of people.
+N A person who touches the plant for the first time often has no rash.
+N The body learns to recognize the oil and reacts to it at the next contact.
+N Deer and goats eat the plant without harm.
+Q The student wants to warn hikers against concluding, from having touched poison ivy once without harm, that they are safe from it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A first contact with poison ivy often causes no rash, but the body may have learned to recognize its oil and may react the next time.
+- About 85 percent of people get a rash from urushiol, an oil that is produced by poison ivy, so hikers should take care not to touch it. || Lời khuyên chung; không nói tới lần chạm đầu vô hại.
+- Some people never get a rash from the oil that poison ivy produces, and deer and goats can even eat the plant without harm. || Làm người ta yên tâm hơn, trái mục đích.
+- Poison ivy produces an oil called urushiol, which the body learns to recognize, and which causes a rash in most people. || Có ý "learns to recognize" nhưng không nói lần đầu có thể KHÔNG phát ban.
+E Phải bác đúng suy luận "một lần không sao = an toàn": lần đầu thường không sao, lần SAU mới phản ứng.
+K Xác định sai lầm cần cảnh báo trước, rồi tìm đáp án nhắc cả lần đầu lẫn lần sau.
+#SYN X
+N In the early 1900s, a dentist tested the drinking water of a town where many people had brown stains on their teeth.
+N He could not find anything unusual in the water.
+N People with stained teeth had fewer cavities than people in other towns.
+N In 1931, a chemist tested the same water with a more sensitive method and found a high level of fluoride.
+N Fluoride in small amounts was later shown to prevent cavities.
+Q The student wants to emphasize that the dentist's test failed because of its limits and not because he was looking in the wrong place. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The dentist found nothing unusual in the town's water in the early 1900s, but a more sensitive test of the same water in 1931 revealed a high level of fluoride.
+- The dentist found nothing unusual in the town's water in the early 1900s, although the people who drank it had stained teeth and fewer cavities than people elsewhere. || Cho thấy nước đáng nghi, nhưng không cho thấy PHÉP THỬ kém nhạy.
+- In 1931, a chemist found a high level of fluoride, which in small amounts was later shown to prevent cavities, in the water of a town where many people had stained teeth. || Không nhắc tới nha sĩ hay phép thử của ông.
+- A dentist in the early 1900s and a chemist in 1931 both tested the drinking water of a town where many people had brown stains on their teeth. || Không nói kết quả khác nhau hay vì sao.
+E "same water" = tìm đúng chỗ; "more sensitive" = phép thử cũ có giới hạn.
+K Mục đích có hai nửa: đúng CHỖ và phép thử YẾU. Tìm hai cụm "same water" và "more sensitive" trong một đáp án.

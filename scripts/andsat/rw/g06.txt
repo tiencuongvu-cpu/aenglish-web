@@ -6,28 +6,28 @@ P The poet Wisława ______ who received the Nobel Prize in 1996, spent much of h
 - Szymborska— || Gạch ngang ở đầu thì cuối cũng phải là gạch ngang, không phải phẩy.
 E Phần chen "who received... 1996" bỏ đi câu vẫn đủ. Hai đầu dùng cùng một loại dấu.
 #BOU M
-P The bridge's cables—each one spun from more than five thousand separate steel ______ replaced over the course of a single winter.
+P Engineers inspecting the harbor bridge expected to find rust on its deck. What alarmed them instead was the condition of the parts that held the deck up. The bridge's cables—each one spun from more than five thousand separate steel ______ replaced over the course of a single winter. Traffic continued to cross the whole time, one lane in each direction.
 + wires—were
 - wires, were || Mở bằng gạch ngang thì phải đóng bằng gạch ngang.
 - wires were || Phần chen chưa được đóng.
 - wires; were || Chấm phẩy không đóng phần chen, bên phải cũng không phải câu đủ.
 E Bỏ phần chen: "The bridge's cables were replaced...". Cặp gạch ngang phải đủ đôi.
 #BOU M
-P Chemist Alice ______ developed the first effective treatment for leprosy, an injectable form of chaulmoogra oil, when she was only twenty-three.
+P For centuries, doctors had known that chaulmoogra oil could ease the symptoms of leprosy, but the thick oil was difficult for patients to absorb. Chemist Alice ______ developed the first effective treatment for leprosy, an injectable form of chaulmoogra oil, when she was only twenty-three. Her method remained in use until the 1940s, when more effective drugs became available.
 + Ball
 - Ball, || Chỉ có một dấu phẩy, chen giữa chủ ngữ và động từ.
 - Ball: || Không đặt dấu hai chấm giữa chủ ngữ và động từ.
 - Ball— || Gạch ngang lẻ loi giữa chủ ngữ và động từ.
 E "Chemist Alice Ball" là một cụm chủ ngữ: chức danh không có "the" đứng trước tên thì không cần dấu phẩy.
 #BOU H
-P The novelist's most quoted ______ "We are all visitors in our own childhoods," does not in fact appear in any of her novels.
+P Quotations travel more easily than books do, and along the way they tend to lose their sources. Readers of one twentieth-century novelist recently discovered how far a sentence can wander. The novelist's most quoted ______ "We are all visitors in our own childhoods," does not in fact appear in any of her novels. Scholars eventually traced it to a greeting card printed eleven years after her death.
 + line,
 - line || Có dấu phẩy đóng sau trích dẫn mà không có dấu mở.
 - line: || Nếu dùng hai chấm, phần còn lại "does not in fact appear" mất chủ ngữ.
 - line; || Bên trái chưa phải câu đủ.
 E Trích dẫn ở đây là đồng vị ngữ của "most quoted line": bỏ đi câu vẫn đứng. Phẩy hai đầu.
 #BOU H
-P Birds that nest in ______ tend to lay rounder eggs than those that nest on open ground, where a round egg might roll away.
+P Why eggs come in so many shapes has puzzled biologists for generations. One proposal links the shape of an egg to the place where it is laid. Birds that nest in ______ tend to lay rounder eggs than those that nest on open ground, where a round egg might roll away. Later studies have suggested that the demands of flight may matter as well.
 + cavities
 - cavities, || "That nest in cavities" cho biết LOẠI chim nào. Mệnh đề cần thiết không ngăn bằng phẩy.
 - cavities— || Cũng tách chủ ngữ khỏi động từ.

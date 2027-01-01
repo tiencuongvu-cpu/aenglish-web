@@ -1,12 +1,12 @@
 #WIC M
-P Mining the asteroid is technically possible, but at a cost of billions for a few grams of metal, no one considers it economically ______.
+P Newspapers have described a nearby asteroid as a treasure chest, since it is thought to contain platinum and other rare metals. Engineers who have studied the proposal are less excited. Mining the asteroid is technically possible, but at a cost of billions for a few grams of metal, no one considers it economically ______. They add that the same money would open several mines on Earth.
 + feasible
 - finite || Hữu hạn, sai nghĩa.
 - stringent || Nghiêm ngặt, dùng cho quy định.
 - redundant || Thừa, không khớp với tương phản possible, but.
 E "Possible, but" + giá quá đắt: không khả thi về kinh tế.
 #WIC H
-P The short growing season is ______ by the length of the northern summer day, during which cabbages may receive nineteen hours of sun.
+P Visitors to farms in Alaska are often astonished by cabbages that weigh as much as a child. Frost-free weeks there are few, and one might expect vegetables to be small. The short growing season is ______ by the length of the northern summer day, during which cabbages may receive nineteen hours of sun. With so much light, the plants grow almost without pause.
 + compensated for
 - attributed to || Mùa ngắn không phải do ngày dài gây ra.
 - aggravated by || Làm tệ hơn, ngược chiều; và thừa "by".
@@ -27,7 +27,7 @@ P Dante's choice to write his great poem in the ______ rather than in Latin mean
 - allegorical || Tính từ, không phải tên một thứ tiếng.
 E Đối lập với Latin, ai cũng hiểu: tiếng nói thường ngày.
 #WIC M
-P The set designer's work is anything but ______: velvet, gilt, and forty chandeliers compete for the audience's attention.
+P The play takes place in a poor fisherman's hut, and the script calls for a table, two chairs, and a window. Audiences at the new production see something rather different. The set designer's work is anything but ______: velvet, gilt, and forty chandeliers compete for the audience's attention. One reviewer complained that the actors were hard to find among the furniture.
 + restrained
 - ornate || "Anything but ornate" thành giản dị, ngược với 40 đèn chùm.
 - innovative || Không có thông tin mới hay cũ.
@@ -69,7 +69,7 @@ P The storm was not ______, as early reports claimed. Church records describe fl
 - widespread || Phạm vi rộng không bị hồ sơ cũ phủ nhận.
 E Đã từng có hai trận tương tự: không phải "chưa từng có".
 #WIC M
-P The final chapter could be cut without loss. It restates the argument of the first, adding nothing but footnotes, and is therefore largely ______.
+P The book makes a persuasive case that small ports, not great capitals, shaped the early spice trade, and its middle chapters are full of fresh evidence. It should have ended there. The final chapter could be cut without loss. It restates the argument of the first, adding nothing but footnotes, and is therefore largely ______. A firmer editor would have removed it.
 + redundant
 - pivotal || Then chốt, ngược chiều.
 - coherent || Mạch lạc: có thể đúng nhưng không giải thích vì sao cắt được.
@@ -83,7 +83,7 @@ P Although the author treats the river trade as ______ to her story, mentioning 
 - detrimental || Có hại, không được nói tới.
 E "Mentioning it only in passing": coi là chuyện bên lề.
 #WIC M
-P The dictionary's first edition was hardly ______. It omitted every word its editor considered vulgar, along with most of the vocabulary of farming.
+P Dictionaries are often imagined as neutral records of everything that speakers of a language say. The history of one famous example shows how far from the truth this can be. The dictionary's first edition was hardly ______. It omitted every word its editor considered vulgar, along with most of the vocabulary of farming. Later editors added more than thirty thousand entries to fill the gaps.
 + comprehensive
 - concise || Bỏ bớt từ thì có thể ngắn gọn; "hardly concise" ngược lý.
 - objectionable || "Hardly objectionable" không ăn khớp với phần thiếu sót.
@@ -97,7 +97,7 @@ P There is no ______ of theories about why the city was abandoned; what is missi
 - consensus || Consensus of theories không dùng; và vế sau nói về bằng chứng.
 E "No dearth of" = không thiếu. Giả thuyết thì thừa, bằng chứng thì thiếu.
 #WIC M
-P The two inventions were nearly ______: the patent applications, filed on different continents, are dated only four days apart.
+P Historians once argued over which of two engineers had copied the other's design for a sewing machine. The documents, when they were finally compared, suggested that neither had. The two inventions were nearly ______: the patent applications, filed on different continents, are dated only four days apart. At a time when mail crossed the ocean in two weeks, no news could have passed between them.
 + simultaneous
 - identical || Ngày nộp gần nhau không nói gì về việc giống nhau.
 - obsolete || Lỗi thời, không hợp.
@@ -111,7 +111,7 @@ P In 1895 the motion picture was still a ______ art. It had no stars, no theater
 - moribund || Sắp chết, ngược với đang bắt đầu.
 E Chưa có gì định hình: mới hình thành.
 #WIC M
-P After forty letters and no reply, even his sister called the campaign ______ and advised him to spend his stamps on something else.
+P For three years the retired teacher wrote to the railway company, asking it to restore the evening train to his village. After forty letters and no reply, even his sister called the campaign ______ and advised him to spend his stamps on something else. He wrote a forty-first letter anyway, and it too went unanswered; the line was closed for good the next spring.
 + futile
 - hazardous || Nguy hiểm: viết thư không nguy hiểm.
 - lucrative || Sinh lời, ngược chiều.
@@ -125,7 +125,7 @@ P The regulations were not unfair, merely ______. A baker who wished to sell cak
 - ineffectual || Không hiệu quả: không được nói tới.
 E Chín mẫu đơn, ba bản, chỉ mở thứ Năm: phiền hà, nặng nhọc.
 #WIC M
-P The knife was designed for grafting trees, but sailors, cooks, and even dentists adopted it. Few tools have been so ______.
+P Toolmakers usually design a blade with one trade in mind, and it is seldom of much use to anyone else. The short curved knife made in the valley was an exception. The knife was designed for grafting trees, but sailors, cooks, and even dentists adopted it. Few tools have been so ______. Collectors have since recorded more than thirty different uses for it.
 + versatile
 - fragile || Mong manh, không hợp với nhiều người dùng.
 - specialized || Chuyên biệt, ngược chiều.
@@ -167,7 +167,7 @@ P Later excavations did not simply add to the old account of the town's founding
 - anticipated || Đoán trước, sai thứ tự thời gian.
 E "Not simply add to; they..." cần từ mạnh hơn và ngược hướng: phá sập.
 #WIC M
-P Before the auction, two experts were asked to ______ the violin. Their estimates of its worth differed by a factor of ten.
+P The instrument had been found in an attic, wrapped in a tablecloth, and no one in the family knew whether it was a masterpiece or a cheap copy. Before the auction, two experts were asked to ______ the violin. Their estimates of its worth differed by a factor of ten. The auction house, unsure which figure to trust, printed neither in its catalog.
 + appraise
 - purchase || Người mua thì không chỉ đưa ra ước tính.
 - embellish || Trang trí thêm.
@@ -181,7 +181,7 @@ P The village's experience ______ a pattern seen across the region: when the sch
 - obscures || Che khuất, ngược chiều.
 E Làng là một ví dụ điển hình cho mô hình chung.
 #WIC M
-P The movement began as scattered groups with different demands. Over the winter they ______ into a single party with a single list.
+P Dockworkers wanted shorter hours, students wanted lower fees, and farmers wanted better roads. In the autumn of that year, they held separate meetings and seldom spoke to one another. The movement began as scattered groups with different demands. Over the winter they ______ into a single party with a single list. The government, which had ignored each group, could not ignore them all together.
 + coalesced
 - dispersed || Phân tán, ngược chiều.
 - detached || Tách ra, ngược chiều.
@@ -195,7 +195,7 @@ P Respect between the two rivals was ______: each kept the other's portrait in h
 - superficial || Hời hợt, trái với hành động cụ thể.
 E "Each... each": qua lại hai chiều.
 #WIC M
-P The first maps of the cave were ______, little more than pencil lines and guesses, but they kept later explorers from getting lost.
+P The cave system beneath the plateau is now known to extend for more than ninety kilometers, and its passages have been surveyed with lasers. The earliest explorers had only candles and notebooks. The first maps of the cave were ______, little more than pencil lines and guesses, but they kept later explorers from getting lost. Modern surveyors still use some of the names written on them.
 + rudimentary
 - intricate || Phức tạp, tinh xảo: ngược chiều.
 - misleading || Nếu gây nhầm thì không giúp khỏi lạc.
@@ -209,7 +209,7 @@ P The essayist resists ______ answers. Asked whether progress has made people ha
 - candid || Thẳng thắn, không đối lập với việc phân tích kỹ.
 E Bà từ chối câu trả lời dễ dãi và đào sâu câu hỏi.
 #WIC M
-P The new reservoir ______ some four hundred families, most of whom were moved to a town forty miles downstream.
+P Reservoirs bring clear benefits, including steady water for farms and protection from floods, but those benefits are not shared equally by everyone in a valley. The new reservoir ______ some four hundred families, most of whom were moved to a town forty miles downstream. Former neighbors, scattered among new streets, still meet each year on the shore above their old village.
 + displaced
 - enclosed || Bao quanh.
 - infiltrated || Thâm nhập.
@@ -223,14 +223,14 @@ P Year by year the forest ______ on the abandoned fields, first with thistles, t
 - reflected || Suy ngẫm hoặc phản chiếu, không hợp.
 E Lấn dần từng bước: encroach on.
 #WIC H
-P A cold spring can ______ the growth of the mosquito population, though it seldom prevents an outbreak altogether.
+P Health officials in the river delta watch the weather closely from March onward, since the insects that spread the disease breed fastest in warm, still water. A cold spring can ______ the growth of the mosquito population, though it seldom prevents an outbreak altogether. For that reason, the officials distribute nets every year, whatever the temperature.
 + check
 - foster || Nuôi dưỡng, ngược chiều.
 - monitor || Theo dõi: mùa xuân không theo dõi.
 - register || Ghi nhận, không hợp.
 E Nghĩa thứ hai của check: kìm hãm. "Though it seldom prevents altogether" cho biết là hạn chế một phần.
 #WIC H
-P Asked about a merger, the director said she would not even ______ the idea, and changed the subject to the weather.
+P For months, rumors had spread that the small publishing house would join a larger competitor, and reporters at the annual dinner were eager for a comment. Asked about a merger, the director said she would not even ______ the idea, and changed the subject to the weather. Employees who had feared for their jobs were visibly relieved.
 + entertain
 - amuse || Làm vui: bẫy nghĩa quen của entertain.
 - publicize || Công bố: "not even" cần mức thấp nhất là cân nhắc.
@@ -244,7 +244,7 @@ P Reviewers gave the opera ______ praise: the singing was superb, they agreed, s
 - unanimous || "They agreed" gợi nhất trí, nhưng phần sau dấu hai chấm nói lời khen có điều kiện.
 E "So long as one did not mind...": khen có điều kiện.
 #WIC H
-P The committee's statement did not ______ the central complaint. It thanked residents for their interest, praised the staff, and announced a new logo.
+P Residents of the apartment block had written to say that the elevator had been out of order for five months. Two weeks later, a reply was pinned up in the lobby. The committee's statement did not ______ the central complaint. It thanked residents for their interest, praised the staff, and announced a new logo. The elevator was mentioned nowhere.
 + address
 - deliver || Bẫy nghĩa quen của address (đọc diễn văn, gửi).
 - inflame || Làm gay gắt thêm, không được nói tới.

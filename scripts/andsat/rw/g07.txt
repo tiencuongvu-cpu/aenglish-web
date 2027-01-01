@@ -1,5 +1,5 @@
 #BOU E
-P The narrow streets that wind through the oldest quarter of the ______ designed to confuse invaders, according to local legend.
+P Guidebooks warn visitors that a map is of little use in the old town, where lanes double back on themselves and end without warning at blank walls. The narrow streets that wind through the oldest quarter of the ______ designed to confuse invaders, according to local legend. Historians are less sure, noting that the lanes simply follow the paths of vanished streams.
 + city were
 - city, were || Dấu phẩy chen giữa chủ ngữ (streets...) và động từ (were).
 - city; were || Chấm phẩy cắt câu làm đôi mà bên phải không có chủ ngữ.
@@ -20,14 +20,14 @@ P Visitors to the archive may consult the diaries of a lighthouse keeper from __
 - Galway || Thiếu dấu ngăn mục.
 E Danh sách đã dùng chấm phẩy ở chỗ khác thì phải dùng chấm phẩy ở mọi chỗ ngăn.
 #BOU H
-P The three sites chosen for the experiment were Lima, Peru; ______ and Nairobi, Kenya.
+P To learn whether the new water filter would work at different altitudes and temperatures, the engineers decided against testing it only in their own laboratory and looked for cities that differed in both respects. The three sites chosen for the experiment were Lima, Peru; ______ and Nairobi, Kenya. Volunteers in each city used the filter daily for six months.
 + Quito, Ecuador;
 - Quito; Ecuador, || Đảo vai trò hai dấu: phẩy nối thành phố với nước, chấm phẩy ngăn các mục.
 - Quito, Ecuador, || Mục trước dùng chấm phẩy, mục này lại dùng phẩy.
 - Quito, Ecuador: || Hai chấm không ngăn các mục.
 E Trong mỗi mục đã có dấu phẩy, nên giữa các mục dùng chấm phẩy.
 #BOU H
-P Critics have long wondered why a painter so celebrated for ______ his final decade working almost entirely in gray.
+P The exhibition gathers more than a hundred canvases, and its early rooms blaze with orange, violet, and green. The last room is another matter. Critics have long wondered why a painter so celebrated for ______ his final decade working almost entirely in gray. Letters found recently suggest a practical reason: his eyesight was failing, and he no longer trusted himself to judge a hue.
 + color spent
 - color, spent || "A painter so celebrated for color" là chủ ngữ của "spent", không ngăn.
 - color; spent || Bên phải không có chủ ngữ, nên không phải câu đủ.

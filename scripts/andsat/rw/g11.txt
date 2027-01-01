@@ -6,7 +6,7 @@ P Working from a single jawbone and a handful of teeth, the paleontologist _____
 - having estimated || Phân từ không làm động từ chính.
 E "Working from..." là cụm phân từ mở đầu, không phải động từ chính. Câu cần: the paleontologist estimated.
 #FSS M
-P The desert tortoise survives long droughts by storing water in its bladder, ______ as much as forty percent of its body weight in fluid.
+P Rain may not fall for a year or more in the desert where the tortoise lives, and the plants it eats hold little moisture in the hottest months. The desert tortoise survives long droughts by storing water in its bladder, ______ as much as forty percent of its body weight in fluid. Hikers are told never to pick one up, because a frightened tortoise may empty its bladder and lose the entire supply.
 + carrying
 - carries || Comma splice kiểu ẩn: "survives..., carries..." là hai động từ chia không có liên từ.
 - it carries || Thêm chủ ngữ thì thành hai câu nối bằng dấu phẩy.
@@ -20,7 +20,7 @@ P The treaty, drafted in haste by diplomats who had not slept in two days and si
 - which contained || Đẩy phần còn lại vào mệnh đề phụ, "The treaty" mất động từ.
 E Lõi câu: The treaty contained a phrase. Bẫy: drafted, signed trông như động từ quá khứ.
 #FSS M
-P To ______ how sound travels through ice, the researchers lowered microphones into holes drilled at ten-meter intervals across the frozen lake.
+P Ice is not silent. It cracks, hums, and carries vibrations over long distances, which is why seals beneath it may hear a footstep far away. To ______ how sound travels through ice, the researchers lowered microphones into holes drilled at ten-meter intervals across the frozen lake. A single hammer blow on the surface was then recorded at each depth and distance.
 + determine
 - determining || Sau "To" chỉ mục đích là động từ nguyên thể.
 - determined || Không dùng quá khứ sau "to" chỉ mục đích.

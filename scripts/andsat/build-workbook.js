@@ -1,5 +1,7 @@
 /* Writes the two workbooks from the question bank: data/books/bt (Reading & Writing) and data/books/bm (Math).
    Chapter openings come from LESSONS in js/content.js; questions are picked in a fixed order, so running it again gives the same books. */
+/* Book chapters are live and class tasks use them (js/long.js), so their math stays on bank release 3. */
+const BOOK = new Set(require('./bank.json')[2].math);
 const fs = require('fs'), path = require('path'), P = path.join(__dirname, '../../public/andsat');
 const C = require(P + '/js/content.js'), G = require(P + '/js/mathgen.js'), bank = JSON.parse(fs.readFileSync(P + '/data/rw.json'));
 const D = P + '/data/books', w = (b, n, s) => { fs.mkdirSync(`${D}/${b}`, { recursive: true }); fs.writeFileSync(`${D}/${b}/${n}.md`, s.trim() + '\n'); }, n2 = n => String(n).padStart(2, '0');
@@ -70,7 +72,7 @@ ${body}
 3. Hai tuần sau làm lại đúng module này, đặt mục tiêu hơn 5 câu.`;
 [1, 2].forEach(i => w('bt', `${16 + i}-vuot-suc-${i}`, overload(i, 33, 40, '27 câu, 32 phút', G4.map(([dom]) => `@qs ${dom}: ${R.filter(k => C.SKILLS[k][1] === dom).flatMap(k => [...take(k, 'H', { CTC: 1, CID: 1, COT: 1, INF: 1, BOU: 4, FSS: 3, TRA: 3 }[k] ?? 2), ...take(k, 'Y', 1)]).join(' ')}`).join('\n'))));
 // ---------- Math
-const T = {}; for (const k of M) { T[k] = { E: [], M: [], H: [], X: [] }; G.templates.filter(t => t.skill === k).forEach(t => T[k][t.d].push(t.id)); }
+const T = {}; for (const k of M) { T[k] = { E: [], M: [], H: [], X: [] }; G.templates.filter(t => BOOK.has(t.id) && t.skill === k).forEach(t => T[k][t.d].push(t.id)); }
 const use = {}, mk = (k, d) => { const L = T[k][d], c = use[k + d] = (use[k + d] || 0) + 1, id = L[(c - 1) % L.length], base = 200 + c * 7; for (let s = base; ; s++) { const spr = c % 3 === 0; const q = G.make(id, s, spr ? 1 : 0); const got = `m.${id}.${s}${spr && q.type === 'spr' ? '.s' : ''}`; const key = q.q + q.fig; if (!mk.seen.has(key)) { mk.seen.add(key); return got; } } }; mk.seen = new Set();
 const PATH = require(P + '/js/mathpath.js').SK, hand = (k, d) => PATH[k].sets.find(s => s.d === d).ids.filter(id => /^r\./.test(id)), mc = { E: 3, M: 5, H: 4, X: 3 }, mpart = { Algebra: 1, 'Advanced Math': 2, 'Problem-Solving and Data Analysis': 3, 'Geometry and Trigonometry': 4 };
 w('bm', '01-cach-dung', `# Cách dùng tập bài tập này

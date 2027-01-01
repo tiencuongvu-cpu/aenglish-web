@@ -1,0 +1,215 @@
+#WIC E
+P A moose is a very large animal with very long legs, and grass is close to the ground. In order to eat it, a moose has to get down on its knees. Most of the time it does not bother. It eats the leaves of trees and the plants that grow in lakes, which are easier for it to ______.
++ reach
+- grow || Nai không trồng cây.
+- hide || Nó ăn lá, không giấu.
+- lift || Vấn đề là cúi xuống thấp, không phải nâng nặng.
+E Cỏ thấp quá phải quỳ; lá cây thì vừa tầm: dễ VỚI TỚI hơn, reach.
+#WIC E
+P When the bakery burned down, the baker's customers did not wait to be asked. One brought flour. One had an oven in his garage. By Sunday there was bread again, and it was sold from a table in the street. The baker said that he had lost a shop and ______ a hundred partners.
++ gained
+- paid || Không ai được trả tiền; họ tự tới giúp.
+- fought || Họ giúp ông, không chống lại ông.
+- forgotten || Ngược lại, ông biết ơn họ.
+E Mất một tiệm nhưng ĐƯỢC một trăm người cùng làm: lost ... gained.
+#WIC E
+P Bison look slow. They stand in the snow for hours without moving, and visitors to the park get out of their cars to take pictures. The rangers wish that they would not. A bison can run three times as fast as a person can, and it gives no ______ before it starts. One moment it is a statue, and the next it is beside you.
++ warning
+- food || Không liên quan tới việc bất ngờ chạy.
+- help || Không ai chờ nó giúp.
+- reason || Bò không giải thích; ý ở đây là không báo trước.
+E "One moment it is a statue, and the next...": nó lao tới không BÁO TRƯỚC, warning.
+#WIC M
+P My aunt keeps a drawer full of coat hangers. She has not bought one in her life. They come home with the cleaning, one to a shirt, and she cannot throw away anything that still works. When a neighbor's car was locked with the keys inside, it was my aunt who arrived with a hanger, and the same was true when the school needed forty mobiles for a play. She has stopped being laughed at. What looks like clutter, she says, is only help that has not been ______ yet.
++ needed
+- cleaned || Móc áo theo đồ giặt về, nhưng câu này nói về lúc có ích.
+- broken || Bà giữ những thứ còn dùng được, không chờ nó hỏng.
+- hidden || Ai cũng biết cái ngăn kéo ấy.
+E Móc áo nằm đó cho tới khi có người CẦN tới (mở khóa xe, làm đồ diễn): needed.
+#WIC M
+P The new teacher spoke so softly that the class had to stop talking in order to hear her. The other teachers told her that she would never manage thirty children with a voice like that. By the second week, hers was the quietest room in the school. What they had taken for a ______ was the way she did it.
++ weakness
+- secret || Ai cũng nghe thấy giọng cô nhỏ; không có gì bí mật.
+- joke || Các thầy cô nói nghiêm túc.
+- lesson || Họ nghĩ giọng nhỏ là điểm yếu, không nghĩ là bài học.
+E Họ tưởng giọng nhỏ là ĐIỂM YẾU, hóa ra đó chính là cách cô giữ lớp yên: weakness.
+#TSP E
+P The following text is from Mark Twain's 1884 novel Adventures of Huckleberry Finn. Huck, a boy, is beginning his story. You don't know about me without you have read a book by the name of The Adventures of Tom Sawyer; but that ain't no matter. That book was made by Mr. Mark Twain, and he told the truth, mainly. There was things which he stretched, but mainly he told the truth.
+Q Which choice best states the main purpose of the text?
++ To introduce the narrator by way of an earlier book in which he appears
+- To explain why the narrator has decided to write a book of his own || Đoạn không nêu lý do cậu kể chuyện.
+- To persuade readers that they should not believe what Mark Twain has written || "he told the truth, mainly": chủ yếu là nói thật.
+- To tell readers that they must know an earlier book to understand this one || "that ain't no matter": chưa đọc cũng không sao.
+E Huck tự giới thiệu: bạn biết tôi qua cuốn Tom Sawyer, và cuốn ấy phần lớn là thật.
+#TSP M
+P Nobody in our family can throw away a jar. There are forty of them in the cupboard above the stove. **My mother keeps buttons in them, and rice, and nails, and once, for a week, a frog.** When I moved to my own apartment, I promised myself that I would live without jars. Last night I finished the jam, washed the glass, held it up to the light, and put it on a shelf.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It gives examples of how a family uses something that it keeps.
+- It explains why the narrator moved to another apartment. || Không có chuyện lọ làm người kể dọn đi.
+- It shows that the narrator's mother does not know what to keep. || Đoạn kể vui, không chê mẹ.
+- It describes a promise that the narrator was not able to keep. || Lời hứa nằm ở câu sau.
+E Danh sách cúc áo, gạo, đinh, con ếch: ví dụ về cách dùng lọ.
+#CTC M
+P1 Do not wake a person who is walking in his sleep. The shock could be bad for his heart. Leave him alone, and he will find his own way back to bed.
+P2 There is no danger in waking a sleepwalker. He will be confused, and he may be cross. The danger is in leaving him alone, since he can fall down the stairs or go out into the road. The best thing is to take his arm and lead him back to bed.
+Q Based on the texts, on which point would the authors most likely disagree?
++ Whether a person who is walking in his sleep can safely be left alone
+- Whether a person who is walking in his sleep ought to go back to bed || Cả hai đều muốn anh ta về giường.
+- Whether some people get out of bed and walk while they are asleep || Cả hai coi đó là chuyện có thật.
+- Whether a person who has been woken suddenly may be confused || Chỉ Text 2 nói tới; Text 1 không phủ nhận.
+E Text 1: "Leave him alone". Text 2: "The danger is in leaving him alone".
+#CID E
+P The following text is Robert Frost's 1920 poem "Fire and Ice." Some say the world will end in fire, / Some say in ice. / From what I've tasted of desire / I hold with those who favor fire. / But if it had to perish twice, / I think I know enough of hate / To say that for destruction ice / Is also great / And would suffice.
+Q According to the text, what does the speaker think about ice?
++ It would be strong enough to destroy the world.
+- It is a better thing than fire in every way. || Người nói chọn lửa trước: "I hold with those who favor fire".
+- It reminds him of what he has desired. || Khao khát đi với LỬA; băng đi với hận thù.
+- It has already destroyed the world once. || "if it had to perish twice": giả định, chưa xảy ra.
+E "for destruction ice / Is also great / And would suffice": băng cũng đủ sức hủy diệt.
+#CID M
+P Toast almost always falls with the butter on the floor. People take this as a sign that the world is against them. It has more to do with tables. A slice that slides off the edge begins to turn, and it does not turn very fast. From the height of an ordinary table, there is time for half a turn before it lands, and half a turn puts the butter underneath. If we ate at tables that were three meters high, the toast would have time to go all the way around, and we would think better of the world.
+Q Which choice best states the main idea of the text?
++ The side on which toast lands depends on the height from which it falls.
+- Toast that has butter on it falls faster than toast that has none. || Đoạn không so tốc độ có bơ với không bơ.
+- People would be happier if they ate their toast at higher tables. || Câu cuối là nói đùa, không phải ý chính.
+- Toast falls with the butter down because butter is heavier than bread. || Lý do là số vòng xoay, không phải trọng lượng của bơ.
+E Bàn thường: đủ nửa vòng, bơ xuống dưới. Bàn cao ba mét: đủ một vòng. Vậy do chiều cao.
+#COT M
+P A town would like more people to use its new bus. The mayor claims that people will ride it more often if they can see, on a sign at the stop, how many minutes they have to wait.
+Q Which finding, if true, would most directly support the mayor's claim?
++ At stops where such signs were put up, the number of riders rose, while at the other stops it stayed the same.
+- At stops with a roof, there were more riders on rainy days than there were at stops without one. || Nói về mái che, không về bảng giờ.
+- Most riders said that they did not mind waiting for a bus if they had something to read. || Nói về sách báo, không về bảng báo phút chờ.
+- The bus came on time more often in the second month than it had in the first. || Nói về giờ xe tới, không về số khách.
+E So trạm CÓ bảng với trạm KHÔNG có bảng, và đo số khách: đúng điều thị trưởng nói.
+#COT M
+P "Break, Break, Break" is an 1842 poem by Alfred Tennyson in which the speaker watches the sea. A student claims that the speaker longs for a person who is no longer with him.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "But O for the touch of a vanish'd hand, / And the sound of a voice that is still!"
+- "Break, break, break, / On thy cold gray stones, O Sea!" || Chỉ gọi biển và tả sóng vỗ.
+- "O, well for the fisherman's boy, / That he shouts with his sister at play!" || Nói về niềm vui của người khác.
+- "And the stately ships go on / To their haven under the hill" || Chỉ tả những con tàu.
+E "O for the touch of a vanish'd hand": ước được chạm bàn tay đã mất, nghe giọng nói đã im.
+#COQ M
+T Bicycles Found by the Police, by Whether They Had Been Marked
+R Year|Marked bicycles returned|Unmarked bicycles returned
+R 2021|64%|9%
+R 2022|71%|8%
+R 2023|78%|11%
+P The police in one city will mark a bicycle with its owner's name for nothing. They say that it is worth the ten minutes it takes. When a stolen bicycle is found, it cannot be given back unless somebody can say whose it is, and most owners do not know the number on the frame. The records of the police show how much a mark can matter: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ in 2023, 78% of the marked bicycles that were found were returned, but only 11% of the unmarked ones.
+- in 2023, 78% of the marked bicycles that were found were returned, up from 64% in 2021. || So các năm với nhau, không so CÓ dấu với KHÔNG dấu.
+- in 2022, only 8% of the unmarked bicycles that were found were returned, fewer than in 2021. || Chỉ có xe không dấu.
+- in 2021, 64% of the marked bicycles that were found were returned, and 71% in 2022. || Chỉ có xe có dấu.
+E "how much a mark can matter": so xe có dấu và không dấu trong CÙNG một năm.
+#INF E
+P Hana's cat sleeps on the kitchen chair every afternoon from two until four. The chair is hard, and there is a soft bed for the cat in the next room, where it never goes. On cloudy days, the cat does not sleep on the chair either. In winter, when the sun is lower, it sleeps on the floor beside the chair instead. The cat seems to choose its place because of ______
+Q Which choice most logically completes the text?
++ the sunlight that falls on it.
+- the softness of what is there. || Ghế cứng, và nó không ngủ trên giường mềm.
+- the food that is in the kitchen. || Trời nhiều mây thì nó không nằm ghế, dù bếp vẫn có đồ ăn.
+- the people who sit nearby. || Đoạn không nhắc tới ai ngồi gần.
+E Trời mây thì bỏ đi, mùa đông nắng chếch thì dời chỗ: nó đi theo nắng.
+#INF M
+P The vampire bat drinks blood, and it must find some every two nights or it will die. A bat that has had a bad night goes home hungry. There, another bat will often give it some of its own meal. Scientists who watched the same group for years noticed that not every hungry bat was fed. Those that had shared with others in the past were given blood quickly. Those that had always kept their meal to themselves were often left to wait. It seems that a vampire bat ______
+Q Which choice most logically completes the text?
++ remembers which of the others have been generous.
+- shares its meal only with its own young. || Đoạn nói về những con đã từng chia, không nói con non.
+- finds blood more easily when it is hungry. || Không có thông tin về việc tìm máu dễ hơn.
+- will give blood to any bat that asks for it. || "not every hungry bat was fed".
+E Con từng chia sẻ thì được cho nhanh, con ích kỷ phải chờ: chúng nhớ ai tốt với mình.
+#BOU E
+P The ferry had already left when the family got to the ______ children cheered, because now they could spend another night on the island.
++ dock. The
+- dock, the || Hai câu độc lập nối bằng dấu phẩy: comma splice.
+- dock the || Thiếu dấu câu giữa hai câu.
+- dock, and, the || Dấu phẩy sau "and" sai.
+E "The children cheered..." là câu mới: dùng dấu chấm.
+#BOU E
+P If you listen at the shell of an egg on the day before it ______ can sometimes hear the chick inside.
++ hatches, you
+- hatches. You || "If you listen..." đứng riêng thì không thành câu.
+- hatches; you || Chấm phẩy cần mệnh đề độc lập ở cả hai bên.
+- hatches you || Mệnh đề "If..." đứng đầu câu phải có dấu phẩy sau nó.
+E Mệnh đề phụ "If..." đứng trước mệnh đề chính: ngăn bằng dấu phẩy.
+#BOU M
+P The smallest mammal in the world, a bat that lives in caves in ______ less than a coin and could sleep on the end of your thumb.
++ Thailand, weighs
+- Thailand weighs || Phần chèn mở bằng dấu phẩy sau "world" phải đóng bằng dấu phẩy.
+- Thailand; weighs || Chấm phẩy không được tách chủ ngữ với động từ.
+- Thailand. Weighs || Tách ra thì phần trước không có động từ chính.
+E "a bat that lives in caves in Thailand" chen giữa hai dấu phẩy; câu chính: "The smallest mammal ... weighs".
+#BOU M
+P The sandpiper runs down the beach after each wave and runs back up before the next ______ it has never been seen to get its knees wet.
++ one, and
+- one || Thiếu dấu câu và từ nối giữa hai mệnh đề độc lập.
+- one, || Chỉ có dấu phẩy: comma splice.
+- one and, || Dấu phẩy phải đứng trước "and".
+E "it has never been seen..." là mệnh đề độc lập mới: dấu phẩy + and.
+#FSS E
+P The stones at the bottom of the well ______ covered with coins that people have thrown in for luck.
++ are
+- is || Chủ ngữ là "The stones", số nhiều; "well" chỉ nằm trong cụm giới từ.
+- was || Vẫn là số ít.
+- being || Không phải động từ chia thì.
+E "The stones ... are covered". Đừng để "well" đứng gần đánh lừa.
+#FSS M
+P When the lights came back on, the magician had disappeared, and his rabbit ______ quietly on the piano.
++ was sitting
+- is sitting || Hiện tại, không khớp với "came" và "had disappeared".
+- will sit || Tương lai, không khớp với chuyện đã xảy ra.
+- sits || Hiện tại, không khớp.
+E Câu kể chuyện quá khứ: lúc đèn sáng, con thỏ ĐANG ngồi, was sitting.
+#FSS E
+P The cowbird lays its eggs in the nests of other birds and never sees ______ own young again.
++ its
+- their || "The cowbird" số ít.
+- it's || Viết tắt của "it is", không phải sở hữu.
+- there || Chỉ nơi chốn, không phải sở hữu.
+E Con của "The cowbird" (số ít): its.
+#TRA M
+P Some words are older than the things that they name. ______ people were "dialing" one another long before there were telephones with buttons, and they go on doing so now that there is nothing left to turn. The hand has forgotten the dial, but the mouth has not.
++ For instance,
+- However, || Câu sau minh họa cho câu trước, không trái với nó.
+- Afterward, || Đây là ví dụ, không phải bước kế tiếp trong câu chuyện.
+- For this reason, || Câu trước không phải nguyên nhân của việc nói "dialing".
+E Câu đầu nêu nhận xét chung, câu sau đưa một từ cụ thể: For instance.
+#TRA E
+P To grow an avocado tree, wash the seed and set it over a glass of water with its wide end down. Wait until a root and a stem have come out, which may take six weeks. ______ plant it in a pot of earth and put it in the sun.
++ Then
+- Instead, || Trồng vào chậu không thay cho các bước trước.
+- Similarly, || Đây là bước kế tiếp, không phải điều tương tự.
+- Nevertheless, || Không có gì trái ngược.
+E Các bước theo thứ tự: rửa, chờ mọc rễ, RỒI trồng: Then.
+#TRA M
+P The town could not afford a new bridge, and the old one was too weak for trucks. ______ the trucks had to go around by the coast road, which added an hour to every trip. The price of bread went up by a few cents, and only the baker could have told you why.
++ As a result,
+- In contrast, || Đi vòng là hậu quả, không phải điều trái ngược.
+- For example, || Câu sau không minh họa mà nêu hậu quả.
+- Even so, || Có nghĩa "dù vậy", nhưng xe tải đi vòng là ĐÚNG vì cầu yếu.
+E Cầu quá yếu → xe tải phải đi vòng: quan hệ kết quả, As a result.
+#SYN M
+N Hailstones form inside thunderclouds.
+N Strong winds inside the cloud carry frozen drops upward again and again.
+N Each time a drop goes up, more ice freezes onto it.
+N When a hailstone is cut in half, rings of ice can be seen.
+N A hailstone falls when it becomes too heavy for the wind to hold.
+Q The student wants to explain how a hailstone grows. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Strong winds in a thundercloud carry a frozen drop upward again and again, and each time more ice freezes onto it.
+- A hailstone, which forms inside a thundercloud, falls when it becomes too heavy for the wind to hold. || Nói vì sao nó RƠI, không nói vì sao nó lớn.
+- When a hailstone that has fallen from a thundercloud is cut in half, rings of ice can be seen inside it. || Nói bên trong trông thế nào.
+- Hailstones form inside thunderclouds, where there are strong winds and frozen drops. || Nói nơi hình thành, không nói cách lớn lên.
+E "how ... grows": được gió đưa lên nhiều lần, mỗi lần thêm một lớp băng.
+#SYN M
+N Hopscotch and marbles are both games that children have played for hundreds of years.
+N Hopscotch is played on squares that are drawn on the ground.
+N A player in hopscotch throws a stone and then hops.
+N Marbles is played with small balls, usually made of glass.
+N A player in marbles tries to hit another player's ball.
+Q The student wants to emphasize something that the two games have in common. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Children have played both hopscotch and marbles for hundreds of years.
+- Hopscotch is played on squares, while marbles is played with small balls. || Nêu điểm KHÁC.
+- A player in hopscotch throws a stone and then hops from square to square. || Chỉ nói một trò.
+- Marbles, in which players try to hit one another's balls, usually uses balls of glass. || Chỉ nói một trò.
+E "in common": điều đúng với CẢ HAI trò, là trẻ em chơi từ hàng trăm năm.

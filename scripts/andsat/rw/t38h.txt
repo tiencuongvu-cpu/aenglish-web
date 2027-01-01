@@ -1,0 +1,239 @@
+#WIC X
+P Every witness agreed that the clerk had been honest. He had been honest, they said, when it would have been easy not to be, and he had been honest about small sums as well as large. Counsel for the other side did not dispute a word of it. He asked only whether any of them had ever known the clerk to report the dishonesty of anyone else. There was a pause. It had not struck them until then that a virtue so complete could be so ______.
++ solitary
+- costly || Không nói ông phải trả giá gì.
+- deliberate || Việc trung thực có chủ ý hay không không phải điều lộ ra.
+- doubtful || "did not dispute a word of it": tính trung thực của ông không bị nghi ngờ.
+E Ông trung thực cho riêng mình, không bao giờ nói ra sự gian dối của người khác: đức tính ấy ĐƠN ĐỘC.
+K Tách hai việc: bản thân trung thực (đã chứng minh) và có tác động tới người khác không (không). Từ cần điền tả vế thứ hai.
+#WIC H
+P The first motion pictures had no cuts. A camera was set down in front of a street or a stage and allowed to run. When directors began to jump from one place to another, theater owners were afraid that audiences would be lost. They were not. A viewer who sees a man look up, and then sees a clock, understands that the man is looking at the clock, although nobody has ever taught him to. The grammar of film had to be invented, but it did not, apparently, have to be ______.
++ learned
+- written || "grammar" là hình ảnh; đoạn nói về khán giả hiểu mà không cần dạy.
+- obeyed || Không bàn việc tuân theo.
+- simplified || Không nói nó phức tạp hay cần làm cho đơn giản.
+E "nobody has ever taught him to": khán giả hiểu ngay, không phải HỌC.
+#WIC X
+P For a century, it was a commonplace of history books that the plague had killed a third of Europe. The figure came from a chronicler who had taken it from the Book of Revelation, in which a third of everything is destroyed. He was not counting; he was quoting. Scholars who have since gone through the tax rolls, parish by parish, put the loss at something nearer a half. The old figure was wrong, then, but it is not the error that is instructive. It is that so many careful people should have repeated a ______ in the belief that it was a fact.
++ quotation
+- calculation || "He was not counting": đó chính là điều nó KHÔNG phải.
+- secret || Con số có trong mọi sách sử.
+- prediction || Ông nói về dịch đã xảy ra, không tiên đoán.
+E "He was not counting; he was quoting": họ nhắc lại một câu TRÍCH DẪN mà tưởng là dữ kiện.
+K Đoạn đã cho sẵn cặp đối lập counting / quoting. Chỗ trống ghép với "fact", tức là chọn vế "quoting".
+#WIC H
+P The two scholars had disagreed in print for thirty years, and their students expected the memorial essay that the survivor wrote for the other to be either insincere or unkind. It was neither. He set out his old opponent's theory more clearly than she had ever done herself, gave the best arguments for it, and then explained in a paragraph why he still thought it mistaken. Nobody who read the essay doubted that it was a ______.
++ tribute
+- surrender || "he still thought it mistaken": ông không chịu thua.
+- correction || Một đoạn có nói cái sai, nhưng cả bài là sự trân trọng.
+- formality || Ngược: bài viết chân thành và công phu.
+E Trình bày lý thuyết của bà rõ hơn chính bà: đó là sự TÔN VINH, dù vẫn bất đồng.
+#WIC X
+P It is a mistake to suppose that the cave fish, whose ancestors had eyes, lost them through disuse, as an unused garden path is lost. Eyes are expensive. Even in the dark, the tissue at the back of an eye burns oxygen at a rate that no other part of a small fish approaches, and food in a cave is scarce. A fish that was born with poorer eyes had more energy for everything else, and it left more young. The eyes were lost, it appears, not through neglect but through ______.
++ thrift
+- injury || Mắt không bị hư do tổn thương.
+- fear || Không có chi tiết nào về nỗi sợ.
+- curiosity || Không liên quan.
+E "Eyes are expensive": bỏ mắt để TIẾT KIỆM năng lượng, không phải do bỏ quên.
+K "not through A but through B" + ẩn dụ tiền bạc ("expensive", "scarce"): B phải thuộc cùng ẩn dụ.
+#TSP X
+P The following text is from Oliver Goldsmith's 1770 poem "The Deserted Village." The speaker is describing a schoolmaster and the villagers who listened to him argue. In arguing too, the parson own'd his skill, / For even though vanquish'd, he could argue still; / While words of learned length and thund'ring sound / Amazed the gazing rustics ranged around; / And still they gazed, and still the wonder grew, / That one small head could carry all he knew.
+Q Which choice best describes the main purpose of the text?
++ To portray with gentle humor a man whose reputation for learning rests partly on the impression that he makes
+- To portray with bitterness a man who uses his learning to take advantage of people who have none || Giọng hóm hỉnh, trìu mến; không có chuyện lợi dụng.
+- To praise without reservation a man whose arguments persuade even people who know more than he does || "even though vanquish'd, he could argue still": ông THUA mà vẫn cãi.
+- To express regret that the learning of a village schoolmaster was not respected by his neighbors || Ngược: họ há hốc kinh ngạc.
+E "vanquish'd... argue still", "words of learned length and thund'ring sound", "one small head": đùa nhẹ về ẤN TƯỢNG ông tạo ra.
+K Tìm các chi tiết "khen mà không hẳn là khen": thua vẫn cãi, chữ dài kêu như sấm. Giọng là hài hước, không cay độc.
+#TSP X
+P A physicist who was asked by a reporter to explain his discovery in a sentence said that if he could do that, it would not have been worth a prize. The remark has been printed on coffee cups. Less well known is what he did next. He invited the reporter to his office, drew on the blackboard for two hours, and at the end asked her to explain the discovery to him. **She did it in four sentences, and he wrote them down.** His later lectures begin with them.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It presents an outcome that qualifies the impression left by the physicist's famous remark.
+- It presents an outcome that proves the physicist's famous remark to have been correct. || Ông nói không thể tóm trong một câu; bốn câu thì gần như bác lại tinh thần câu nói ấy.
+- It explains why the physicist's famous remark came to be printed on coffee cups. || Việc in lên cốc đã nói trước và không liên quan.
+- It suggests that the reporter had understood the discovery before she came to his office. || Cô hiểu sau hai giờ ông giảng.
+E Câu nói nghe kiêu ngạo; nhưng ông kiên nhẫn giảng, rồi GHI LẠI lời phóng viên: ấn tượng ban đầu được chỉnh lại.
+K "Less well known is what he did next" báo trước: phần sau sẽ sửa hình ảnh mà câu nổi tiếng để lại.
+#CTC X
+P1 In societies in which children are taught to read at four, they read better at seven than children elsewhere who begin at six. Education writer Benedikt Lorenz draws the obvious conclusion. Two years of school are being wasted.
+P2 By eleven, the difference has gone, and it does not return. Nobody should find this odd. A child who begins to walk at ten months is ahead of her cousin for a season; no one supposes that she will be a better walker at thirty. What the early readers' countries have bought with those two years is a good result on a test that is given at seven.
+Q Based on the texts, the author of Text 2 would most likely say that Lorenz's conclusion
++ depends on the age at which the children happened to be compared.
+- depends on a test that was easier for children who had begun to read at six. || Không nói đề dễ hay khó với nhóm nào.
+- would be justified if the children who began to read early had also learned to walk early. || Chuyện tập đi chỉ là phép so sánh.
+- would be justified if the children who began to read late had caught up by the age of eleven. || Họ ĐÃ bắt kịp, và đó là lý do bác Lorenz.
+E Đo lúc bảy tuổi thì hơn, đo lúc mười một thì bằng: kết luận tùy vào LÚC ĐO.
+K "a good result on a test that is given at seven": tác giả nhấn vào mốc đo. Hai đáp án "would be justified if" cần kiểm tra chiều của điều kiện.
+#CID X
+P The following text is from William Cullen Bryant's 1818 poem "To a Waterfowl." The speaker has watched a bird fly alone across the evening sky until it disappeared. Thou'rt gone, the abyss of heaven / Hath swallowed up thy form; yet, on my heart / Deeply hath sunk the lesson thou hast given, / And shall not soon depart. // He, who, from zone to zone, / Guides through the boundless sky thy certain flight, / In the long way that I must tread alone, / Will lead my steps aright.
+Q Based on the text, what has the speaker learned from the bird?
++ That he can trust that he too will be guided through his life
+- That he must learn to find his own way through life without a guide || "He... Will lead my steps aright": có người DẪN.
+- That he will forget his loneliness when the bird returns to him || Chim đã đi; không nói nó quay lại.
+- That he ought to admire the bird for needing nobody to show it the way || Ngược: "He... Guides... thy certain flight".
+E Đấng dẫn đường cho chim "Will lead my steps aright": người nói cũng sẽ được DẪN ĐƯỜNG.
+K Cấu trúc câu dài: "He, who... guides... thy flight, ... will lead my steps". Nối chủ ngữ "He" với động từ "will lead".
+#CID X
+P A linguist who spent ten years among the herders learned that they have no word for "left" or "right." They say instead that a cup is to the north of a plate, or that there is an ant on a person's southeast leg. Visitors take this for a hardship. But a speaker of such a language must know at every moment, indoors or out, in fog or at midnight, which way north lies, and the herders do know it. When they were led blindfolded through a strange building and asked to point, they pointed without hesitation. The linguist confesses that, after ten years, she was able to do it too, and that, within a month of coming home, she no longer was.
+Q Based on the text, what does the linguist's own experience most strongly suggest about the herders' sense of direction?
++ That it is kept up by the constant demands of their language
+- That it is inherited by the herders from parents who also possessed it || Bà không phải con cháu họ mà vẫn có được.
+- That it can be gained only by people who begin to speak the language as children || Bà học khi đã là người lớn.
+- That it is less reliable in fog or at midnight than the herders believe || Họ chỉ đúng cả khi bị bịt mắt.
+E Ở đó thì có, về nhà (hết dùng thứ tiếng ấy) thì MẤT trong một tháng → khả năng được duy trì nhờ ngôn ngữ đòi hỏi liên tục.
+K Kinh nghiệm của bà có hai nửa: có được (loại bẩm sinh, loại "phải học từ bé") và mất đi (cần dùng liên tục). Đáp án phải giải thích cả hai.
+#COT X
+P On several islands, lizards of the same species have shorter legs where the bushes are thin than where there are thick trees. Ecologist Noor Haddad maintains that short-legged lizards were favored where the bushes are thin, because they keep their footing on narrow twigs. A colleague suggests instead that a lizard's legs simply grow longer or shorter according to the branches on which it climbs when it is young.
+Q Which finding, if true, would most directly support Haddad's explanation over her colleague's?
++ Young lizards from islands with thin bushes grew short legs even when they were raised on thick branches.
+- Young lizards from islands with thick trees grew shorter legs when they were raised on narrow twigs. || Chân đổi theo cành lúc nhỏ: ủng hộ ĐỒNG NGHIỆP.
+- Adult lizards with short legs moved more steadily on narrow twigs than adult lizards with long legs did. || Đúng với Haddad, nhưng đồng nghiệp cũng chấp nhận được; không phân định.
+- Adult lizards with long legs were seldom found on islands on which the bushes were thin. || Chỉ nhắc lại hiện tượng cả hai cùng giải thích.
+E Nuôi trên cành to mà chân vẫn NGẮN → do di truyền (chọn lọc), không do cành lúc nhỏ.
+K "over her colleague's": cần tình huống hai thuyết dự đoán khác nhau. Đổi cành: đồng nghiệp nói chân đổi; Haddad nói không.
+#COT X
+P "The Flea" is a poem by John Donne that was published in 1633. In the poem, a man uses a flea that has bitten both him and the woman whom he loves as an argument that she should yield to him. A student claims that the man turns even the woman's killing of the flea, which ought to defeat his argument, to his own advantage.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "'Tis true; then learn how false, fears be: / Just so much honor, when thou yield'st to me, / Will waste, as this flea's death took life from thee."
+- "Mark but this flea, and mark in this, / How little that which thou deniest me is" || Mở đầu lập luận, con bọ chét còn SỐNG.
+- "Oh stay, three lives in one flea spare, / Where we almost, yea more than married are." || Ông xin cô ĐỪNG giết, tức là trước khi nó chết.
+- "Cruel and sudden, hast thou since / Purpled thy nail, in blood of innocence?" || Trách cô vừa giết nó, chưa biến thành lý lẽ có lợi.
+E Cô giết bọ chét mà không hại gì → ông thừa nhận ("'Tis true") rồi dùng luôn: nhận lời ông cũng mất ít như thế.
+K Sắp các câu theo cốt truyện: trước khi chết / vừa chết / dùng cái chết làm lý lẽ. Claim đòi bước thứ ba.
+#COQ X
+T Reviews of 400 Books by One Newspaper
+R Author and reviewer|Books|Favorable reviews|Average length of review, in words
+R Author a friend of the reviewer|40|34|910
+R Author not a friend, reviewer a novelist|180|99|620
+R Author not a friend, reviewer a critic|180|81|840
+P A newspaper was accused of letting its reviewers praise their friends. Its editor replied that friends were assigned to one another's books only when the books were unusually good, so that favorable reviews were to be expected. A reader proposed a way to test this. The same 40 books had also been reviewed by four other newspapers, whose reviewers did not know the authors, and if the editor was right, these reviewers ought to have liked the books too. They had praised 19 of the 40. The reader concluded that the editor's explanation failed, for ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the newspaper's own reviewers had praised 34 of the 40, while strangers had praised fewer than half, about the rate at which the newspaper praised books by authors who were not friends.
+- the newspaper's own reviewers had praised 34 of the 40, in reviews that were longer, at 910 words, than those that were given to books by authors who were not friends. || Độ dài bài không cho biết sách có hay thật không.
+- the newspaper's own reviewers had praised 99 of the 180 books that were reviewed by novelists but only 81 of the 180 that were reviewed by critics. || So nhà văn với nhà phê bình: chuyện khác.
+- the newspaper's own reviewers had praised 34 of the 40, a much higher rate than the one at which they praised the 360 books by authors who were not friends. || Đây chính là lời buộc tội ban đầu, mà biên tập viên ĐÃ giải thích; chưa dùng phép thử của độc giả.
+E Người lạ khen 19/40 (chưa tới một nửa), gần với tỉ lệ thường 180/360 = 50% → sách ấy KHÔNG hay hơn bình thường; 34/40 là do quen biết.
+K Biên tập viên đã có câu trả lời cho "34 so với mức chung". Bằng chứng mới là 19/40; đáp án phải đặt nó cạnh 34/40.
+#INF X
+P Songbirds in cities sing at a higher pitch than songbirds of the same kind in the woods. Traffic makes a low rumble, and it was supposed that the city birds had raised their songs in order to be heard above it. During one spring, when the streets were empty, a biologist went out to record the birds again. They were singing lower, as she had expected. They were also singing more softly. A bird cannot sing loudly and low at once without great effort, and in the noisy years it had had to be loud. It may be, then, that the high pitch was not chosen for its own sake but was ______
+Q Which choice most logically completes the text?
++ a by-product of having to sing loudly.
+- a means of saving the effort of singing at all. || Chim vẫn hát, và hát to.
+- an imitation of sounds made by the traffic. || Xe cộ tạo âm TRẦM, trái với tiếng chim cao.
+- a habit that the birds had brought from the woods. || Chim trong rừng hát trầm hơn.
+E Phải hát to; to thì khó trầm → giọng cao là HỆ QUẢ KÈM THEO của việc hát to.
+K "not chosen for its own sake but ___": cần một thứ kéo theo. Câu "cannot sing loudly and low at once" là cơ chế.
+#INF X
+P Copies of the same medieval poem were made by people who copied copies, and each of them added mistakes of his own to those that he found. If two manuscripts share a mistake that no one would be likely to make twice, they must go back to a common source. The three surviving copies of one poem are in different dialects, and each has mistakes that the others lack. At line 212, however, all three read "king" where the rhyme requires "queen." No copyist who saw "queen" would have written "king" by accident, let alone three of them. It follows that none of the three copyists ______
+Q Which choice most logically completes the text?
++ was working, even at second hand, from a copy in which the line was still correct.
+- was working from a copy in the same dialect as the one that he himself spoke. || Phương ngữ khác nhau không phải cơ sở của suy luận này.
+- had noticed that the poem had been written in lines that rhyme. || Không thể biết họ có để ý vần hay không.
+- had made any mistakes except for the one that is found at line 212. || "each has mistakes that the others lack".
+E Cả ba cùng một lỗi khó trùng → cùng bắt nguồn từ một bản đã SAI ở dòng ấy; không ai lấy từ bản còn đúng.
+K Áp dụng đúng quy tắc đã nêu: lỗi chung hiếm → nguồn chung. Nguồn chung ấy đã có lỗi rồi.
+#BOU X
+P There are, the old teacher used to say, only two mistakes that a beginner can ______ playing too fast and stopping; she had made both, she added, and had been forgiven for neither.
++ make:
+- make, || Danh sách hai lỗi cần được giới thiệu bằng dấu hai chấm sau câu đầy đủ.
+- make; || Sau dấu chấm phẩy phải là câu độc lập; "playing too fast and stopping" chỉ là cụm danh từ.
+- make || Thiếu dấu trước phần liệt kê làm "make playing" dính nhau.
+E "There are... only two mistakes that a beginner can make" là câu đủ → dấu hai chấm → hai lỗi.
+K Nhìn sau chỗ trống tới dấu chấm phẩy: cụm danh từ, không có động từ chia. Loại ngay chấm phẩy.
+#BOU X
+P The ship's carpenter, whose diary is the only record of the mutiny by a man who took no part in ______ that the captain had been warned three times and that the third warning, which the carpenter himself delivered, was answered with a joke.
++ it, notes
+- it notes || Mệnh đề "whose diary is..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
+- it, he notes || "he" thành chủ ngữ thừa bên cạnh "The ship's carpenter".
+- it; notes || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
+E "The ship's carpenter, [whose diary is...], notes that...": đóng phần chen bằng dấu phẩy.
+K Hỏi: ai "notes"? "The ship's carpenter". Mọi thứ ở giữa là phần chen.
+#BOU H
+P Tardigrades, animals smaller than a grain of sand, have been frozen, boiled, and sent into space without a ______ of these trials, though, prepares them for being stepped on by a snail.
++ suit; none
+- suit, none || Dấu phẩy không nối được hai câu độc lập.
+- suit none || Hai câu dính liền.
+- suit; none, || Dấu phẩy sau "none" cắt nó khỏi cụm "of these trials".
+E Hai câu độc lập đối ý ("though"): dấu chấm phẩy.
+#BOU X
+P The critic who wrote that the play would be forgotten in a week, and the producer who, believing her, closed it after four ______ lived long enough to see it performed in thirty languages.
++ nights, both
+- nights both || Phần chen ", and the producer who... closed it after four nights" mở bằng dấu phẩy phải đóng lại trước "both lived".
+- nights; both || Dấu chấm phẩy cắt chủ ngữ ghép khỏi động từ "lived".
+- nights, they both || "they" thành chủ ngữ thừa.
+E "The critic who..., and the producer who..., both lived": dấu phẩy đóng cụm thứ hai.
+K Chủ ngữ là hai người, mỗi người kéo theo một mệnh đề dài. Động từ chung là "both lived".
+#FSS X
+P Few of the letters, none of which ______ been opened in a hundred years, turned out to contain anything more remarkable than complaints about the weather.
++ had
+- have || Câu chính ở quá khứ ("turned out"): việc chưa mở xảy ra trước đó, cần "had".
+- having || Không phải động từ chia thì.
+- were || "were been" không tồn tại.
+E Chưa ai mở cho tới lúc ấy, TRƯỚC khi "turned out" → quá khứ hoàn thành "had been opened".
+K Hai mốc quá khứ: mở ra (turned out) và một trăm năm trước đó. Mốc sớm hơn dùng "had".
+#FSS X
+P The astronomer insisted that her assistant's name ______ first on the paper, since it was he who had noticed the faint line on the photograph.
++ be printed
+- was printed || Sau "insisted that" (đòi hỏi) dùng động từ nguyên mẫu: "be printed".
+- is printed || Thì hiện tại đơn không diễn tả yêu cầu.
+- would be printed || "insist that" mang nghĩa yêu cầu không đi với "would".
+E "insisted that + chủ ngữ + động từ nguyên mẫu": thể giả định.
+K "insist" có hai nghĩa. Khẳng định một sự thật: chia thì bình thường. Đòi hỏi việc phải làm: động từ nguyên mẫu. Ở đây bà ĐÒI.
+#FSS H
+P Trained to find truffles and later lent to a museum, where she discovered beetles in a wooden statue that three experts had declared to be sound, ______
++ the dog has been given a badge and a key to the front door.
+- a badge and a key to the front door have been given to the dog. || Huy hiệu và chìa khóa không được huấn luyện.
+- the museum has given the dog a badge and a key to its front door. || Bảo tàng không được "trained" hay "lent".
+- there is a dog that has been given a badge and a key to the door. || "there" trống nghĩa.
+E "Trained... and later lent..." bổ nghĩa cho "the dog".
+#TRA X
+P The map shows a road where there has never been one. The publisher, when it was asked about this, explained without embarrassment that the road had been put there on purpose. Anyone who copied the map would copy the road, and the publisher would know. The plan worked too well. Within a few years, a man who had seen the name of the road on the map had opened a shop there and called it by that name. ______ a falsehood that had been invented to prove that a map was copied ended by making the map correct.
++ Thus
+- Nevertheless, || Câu sau tổng kết diễn biến vừa kể, không trái với nó.
+- Likewise, || Không có trường hợp thứ hai để so.
+- Until then, || Không có mốc thời gian mà câu sau diễn ra trước.
+E Câu cuối tổng kết: có cửa hàng thật mang tên ấy, VẬY LÀ cái sai hóa thành đúng.
+K Khi câu cuối nêu nghịch lý được tạo bởi cả câu chuyện, từ nối là từ kết luận, dù nội dung nghe "ngược đời".
+#TRA X
+P A vaccine against a mild disease is hard to sell, and a vaccine that has done its work is harder. Parents who have seen a ward full of children with polio do not need to be persuaded. Their grandchildren, who have never seen one, ask whether the injection is really necessary. ______ it is the success of a vaccine, and not its failure, that puts it most in danger.
++ Paradoxically, then,
+- Conversely, then, || Câu sau không đảo lại câu trước mà rút ra kết luận từ nó.
+- Alternatively, then, || Không có lựa chọn thứ hai.
+- Initially, then, || Không kể giai đoạn đầu.
+E Thành công làm bệnh biến mất → người ta thấy không cần tiêm → vắc-xin gặp nguy: một NGHỊCH LÝ rút ra từ ví dụ.
+K "success... and not its failure... in danger": bản thân kết luận ngược với trực giác. Từ nối vừa báo nghịch lý vừa báo kết luận ("then").
+#TRA H
+P The committee asked the engineer whether the dam was safe. He said that no dam was safe. They asked whether it was as safe as other dams. He said that it was safer than most. ______ the minutes of the meeting record only his first answer, and it was this that the newspapers printed.
++ Regrettably,
+- Consequently, || Biên bản ghi thiếu không phải kết quả của câu trả lời thứ hai.
+- Specifically, || Câu sau không nêu chi tiết cụ thể hơn của câu trước.
+- Similarly, || Không có phép so sánh.
+E Câu trả lời đầy đủ thì an tâm, biên bản chỉ ghi nửa đầu: ĐÁNG TIẾC.
+#SYN X
+N In 1815, a volcano called Tambora erupted in Indonesia.
+N Its dust dimmed the sun, and the summer of 1816 was cold in Europe and North America.
+N Crops failed, and horses became too expensive to feed.
+N In 1817, Karl Drais of Germany showed a machine with two wheels that a rider pushed along with his feet.
+N Some historians believe that he was looking for a substitute for the horse.
+N Drais himself never wrote that the shortage of horses had given him the idea.
+Q The student wants to present the link between the volcano and Drais's machine as possible but not proven. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Tambora's eruption led to a shortage of horses, for which some historians believe Drais's machine was a substitute, though Drais himself never said so.
+- Tambora's eruption led to a shortage of horses, and as a result, Karl Drais of Germany invented a machine with two wheels in 1817. || Khẳng định chắc chắn mối liên hệ.
+- Some historians believe that Drais was looking for a substitute for the horse, which had become too expensive for many people to feed. || Không nhắc NÚI LỬA.
+- Although Tambora erupted in 1815, it was not until 1817 that Karl Drais showed a machine with two wheels that a rider pushed with his feet. || Chỉ đặt hai mốc thời gian cạnh nhau, không nói mối liên hệ.
+E Cần ba phần: núi lửa → thiếu ngựa; "some historians believe"; Drais KHÔNG nói vậy.
+K "possible but not proven": một cụm cho khả năng (some historians believe) + một cụm cho sự thiếu chứng cứ (never said so).
+#SYN X
+N A palindrome is a word or sentence that reads the same backward and forward.
+N The Sator Square is an arrangement of five Latin words of five letters each.
+N It reads the same from left to right, right to left, top to bottom, and bottom to top.
+N It was found scratched on a wall at Pompeii, which was buried in the year 79.
+N Scholars once thought that it was a secret Christian sign invented in the third century.
+N Scholars do not agree about what one of its words, "arepo," means.
+Q The student wants to show how a discovery ruled out an earlier idea about the Sator Square. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The Sator Square cannot have been invented in the third century, as scholars once thought, since it was found on a wall at Pompeii, which was buried in the year 79.
+- The Sator Square, which was found scratched on a wall at Pompeii, was once thought by scholars to be a secret sign used by Christians. || Có phát hiện và ý cũ nhưng không nói cái này LOẠI TRỪ cái kia.
+- The Sator Square reads the same in four directions, but scholars do not agree about what one of its five Latin words means. || Nói điều còn chưa biết.
+- The Sator Square is more complicated than a palindrome, which reads the same only backward and forward, and was known in the year 79. || Không nhắc ý kiến cũ bị bác.
+E Pompeii bị chôn năm 79 → hình ấy phải có TRƯỚC thế kỷ ba: ý cũ bị loại.
+K "ruled out": cần mâu thuẫn thời gian được nói ra: third century >< year 79.

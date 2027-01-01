@@ -1,0 +1,70 @@
+@id syn-2
+@sk SYN
+@sec R
+@lv 1600
+@t Cực khó: mục tiêu có hai điều kiện
+@d Vừa giống vừa khác, và một nhận định chung không được sa vào ví dụ.
+
+## Count the conditions
+V Câu synthesis cực khó gài ở chỗ: ba đáp án làm đúng một nửa nhiệm vụ.
+N emphasize a **similarity** + acknowledge a **difference**
+E Count the jobs in the goal. Here there are two. || Đếm số việc trong mục tiêu. Ở đây có hai việc.
+?sat 1 X
+N The Arden Footbridge opened in 1902 and is 40 meters long.
+N The Tolland Footbridge opened in 1911 and is 65 meters long.
+N Both bridges were designed by engineer Clara Whitmore.
+N The Arden Footbridge is made of steel.
+N The Tolland Footbridge is made of wood.
+Q The student wants to emphasize a similarity between the two bridges while acknowledging a difference between them. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+- The Arden Footbridge opened in 1902 and is 40 meters long, whereas the Tolland Footbridge opened in 1911 and is 65 meters long. || Chỉ có điểm khác, không có điểm giống.
+- Engineer Clara Whitmore designed both the Arden Footbridge and the Tolland Footbridge. || Chỉ có điểm giống, không có điểm khác.
+- The Tolland Footbridge, which was designed by Clara Whitmore and opened in 1911, is made of wood. || Chỉ nói về một cây cầu.
++ Though one is made of steel and the other of wood, the Arden and Tolland footbridges were both designed by engineer Clara Whitmore.
+X Cần đủ hai việc: điểm giống (cùng do Clara Whitmore thiết kế) được nhấn mạnh, và điểm khác (thép, gỗ) được nhắc tới.
+K Gạch hai ô giống và khác ra nháp, rồi tích cho từng đáp án.
+
+V Kẻ hai ô: giống, và khác. Rồi chấm từng đáp án.
+E Choice A has only differences. Choice B has only a similarity. || Đáp án A chỉ có điểm khác. Đáp án B chỉ có điểm giống.
+> ch A B x
+V Đáp án C chỉ kể một cây cầu, thì lấy gì mà so.
+> ch C x
+> ch D g
+E Choice D puts the similarity in the main clause. That is emphasis. || Đáp án D đặt điểm giống ở mệnh đề chính. Đó là nhấn mạnh.
+V Còn difference thì nằm trong vế though, chỉ nhắc qua thôi. Đúng y như goal yêu cầu.
+R The main clause is where the emphasis goes. || Mệnh đề chính là chỗ được nhấn mạnh.
+
+## A generalization is not a list
+N **generalization** = một câu đúng cho tất cả
+V Kiểu hai: đề muốn một generalization, tức là nhận định chung rút ra từ nhiều nghiên cứu.
+E It must cover every study, and say what they show. || Nó phải bao được mọi nghiên cứu, và nói được chúng cho thấy điều gì.
+?sat 2 X
+N In a 2016 study, bumblebees learned to pull a string to reach food by watching other bees do it.
+N In a 2017 study, bumblebees learned to move a ball to a target after watching another bee do it.
+N In a 2024 study, bumblebees learned to open a two-step puzzle box from trained bees.
+N Each task was one that bees do not perform in nature.
+Q The student wants to make a generalization about what the studies show. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+- In a 2024 study, bumblebees learned to open a two-step puzzle box from bees that had been trained to open it. || Chỉ là một nghiên cứu, không phải nhận định chung.
++ Several studies suggest that bumblebees can learn unfamiliar tasks from other bees.
+- Researchers studied bumblebees in 2016, 2017, and 2024, using a string, a ball, and a puzzle box. || Kể đủ ba nghiên cứu nhưng không nói chúng cho thấy điều gì. Đây là đáp án dễ nhầm nhất.
+- Bumblebees that watched another bee learned to move a ball to a target, a task that bees do not perform in nature. || Vẫn chỉ là một nghiên cứu, dù có thêm chi tiết chung.
+X Nhận định chung phải đúng cho cả ba nghiên cứu và nói được kết quả: ong nghệ học được việc lạ từ những con ong khác.
+K Đáp án có tên một năm hoặc một đồ vật cụ thể thì thường không phải nhận định chung.
+
+> ch A D x
+V Đáp án A và D mỗi cái chỉ kể một nghiên cứu. Loại.
+V Đáp án C mới hiểm. Nó kể đủ cả ba, nhìn rất là chung.
+E But it is only a list. It never says what the studies show. || Nhưng nó chỉ là danh sách. Nó không nói các nghiên cứu cho thấy điều gì.
+> ch C x
+> ch B g
+E Choice B covers all three, and it states the result. || Đáp án B bao cả ba, và nêu được kết quả.
+V Chữ several studies suggest là giọng rất quen của một generalization.
+C **Danh sách** không phải **nhận định**. Nhận định phải nói ra **kết quả chung**.
+
+## Recap in English
+N **1.** Count the jobs in the goal.
+E One. Count the jobs in the goal. || Đếm số việc trong mục tiêu.
+N **2.** Emphasis lives in the main clause.
+E Two. Emphasis lives in the main clause. || Phần nhấn mạnh nằm ở mệnh đề chính.
+N **3.** A list is not a generalization.
+E Three. A list is not a generalization. || Danh sách không phải nhận định chung.
+V Làm đúng cách thì câu này chưa tới bốn mươi giây, để dành thời gian cho câu khó hơn.

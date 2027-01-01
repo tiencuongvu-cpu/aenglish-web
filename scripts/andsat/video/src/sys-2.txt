@@ -1,0 +1,97 @@
+@id sys-2
+@sk SYS
+@sec M
+@lv 1600
+@t Cực khó: hệ phương trình có chữ cái
+@d Chữ a đứng hai chỗ, hằng số k ở vế phải và bài toán tốc độ.
+
+## One letter in two places
+V System cực khó đặt cùng một chữ a ở cả hai equation. Giải kiểu bình thường là rối ngay.
+L cùng hệ số góc, khác giao điểm → **vô nghiệm**
+L trùng nhau hoàn toàn → **vô số nghiệm**
+E Parallel lines never meet. The same line meets itself everywhere. || Hai đường song song không bao giờ gặp nhau. Hai đường trùng nhau thì gặp ở mọi điểm.
+?sat 1 X
+Q In the system of equations below, $a$ is a constant. For what value of $a$ does the system have no solution?
+N $ax + 4y = 20$
+N $9x + ay = 30$
++ $-6$
+- $0$ || Với $a = 0$: $y = 5$ và $x = \dfrac{10}{3}$. Hệ có đúng một nghiệm.
+- $6$ || Với $a = 6$, hai phương trình là cùng một đường thẳng, nên có vô số nghiệm.
+- $36$ || Đây là $a^2$, chưa lấy căn.
+X Hai đường song song hoặc trùng khi $\dfrac{a}{9} = \dfrac{4}{a}$, nên $a^2 = 36$ và $a = \pm 6$.
+X $a = 6$: tỉ số $\dfrac{6}{9} = \dfrac{4}{6} = \dfrac{20}{30}$, hai đường trùng nhau, vô số nghiệm.
+X $a = -6$: $\dfrac{-6}{9} = \dfrac{4}{-6}$ nhưng khác $\dfrac{20}{30}$, nên vô nghiệm.
+K Tìm được hai giá trị thì thử từng cái với vế phải.
+
+M $\dfrac{a}{9} = \dfrac{4}{a} \;\Rightarrow\; a^2 = 36$
+> ch B D x
+V Có hai ứng viên: sáu và âm sáu. Đừng bấm số sáu vội.
+E Test each one against the right side. || Thử từng giá trị với vế phải.
+M $a = 6:\; \dfrac{6}{9} = \dfrac{4}{6} = \dfrac{20}{30}$
+V Với sáu thì mọi tỉ số đều bằng hai phần ba. Hai đường trùng nhau, vô số nghiệm.
+> ch C x
+M $a = -6:\; -\dfrac{2}{3} \ne \dfrac{20}{30}$
+> ch A g
+V Còn âm sáu thì hai đường song song mà không trùng. Đó là no solution.
+R Always test the right side before you say no solution. || Luôn thử vế phải trước khi nói vô nghiệm.
+
+## The k does not matter
+N $2x + 5y = 9k$ và $3x - y = 5k$
+V Dạng hai: vế phải có k, và đề hỏi tỉ số của x với y.
+E Solve as usual. Keep k as if it were a number. || Giải như bình thường, coi k như một con số.
+?sat 2 X
+Q In the system of equations below, $k$ is a nonzero constant. If $(x, y)$ is the solution to the system, what is the value of $\dfrac{x}{y}$?
+N $2x + 5y = 9k$
+N $3x - y = 5k$
+- $\dfrac{1}{2}$ || Đây là $\dfrac{y}{x}$, bạn lật ngược tỉ số.
+- $\dfrac{9}{5}$ || Bạn chia hai vế phải cho nhau. Tỉ số đó không phải $\dfrac{x}{y}$.
++ $2$
+- $3$ || Bạn chỉ nhìn hệ số 3 của $x$ ở phương trình hai.
+X Nhân phương trình hai với 5: $15x - 5y = 25k$. Cộng vào: $17x = 34k$, $x = 2k$.
+X $y = 3(2k) - 5k = k$. Vậy $\dfrac{x}{y} = \dfrac{2k}{k} = 2$.
+K Hỏi tỉ số thì $k$ sẽ tự triệt tiêu.
+D Cho $k = 1$ rồi vẽ hai đường. Chúng cắt nhau tại $(2, 1)$.
+
+M $15x - 5y = 25k$
+V Nhân phương trình dưới với năm, rồi cộng hai phương trình lại để mất y.
+M $17x = 34k \;\Rightarrow\; x = 2k$
+M $y = 3(2k) - 5k = k$
+E Two k over k is just two. || 2k chia k chỉ còn 2.
+> ch A B D x
+> ch C g
+C Mẹo nhanh: cho **k bằng một** rồi vẽ trên Desmos, đọc giao điểm là xong.
+
+## Hours are not kilometers
+M $\text{distance} = \text{speed} \times \text{time}$
+N **km** = (km/h) × **h**
+V Dạng cuối là word problem. Bẫy nằm ở chỗ bạn giải ra giờ, còn đề hỏi kilomet.
+?sat 3 H
+Q On a 90-kilometer ride, a cyclist traveled at a constant speed of 24 kilometers per hour on flat roads and at a constant speed of 15 kilometers per hour on hills. The ride took 4.5 hours in total. How many kilometers of the ride were on flat roads?
+- $2$ || Đây là số giờ đi đường đồi.
+- $2.5$ || Đây là số giờ đi đường bằng, không phải số kilomet.
+- $30$ || Đây là số kilomet đường đồi.
++ $60$
+X Gọi $f$, $h$ là số giờ: $f + h = 4.5$ và $24f + 15h = 90$.
+X $24f + 15(4.5 - f) = 90$, nên $9f = 22.5$ và $f = 2.5$ giờ.
+X Quãng đường bằng: $24 \times 2.5 = 60$ km.
+K Ghi đơn vị cạnh mỗi chữ cái ngay từ đầu.
+
+N $f$ = giờ đường bằng, $h$ = giờ đường đồi
+M $f + h = 4.5$
+M $24f + 15h = 90$
+V Thế h vào, mình được chín f bằng hai mươi hai phẩy năm. Vậy f bằng hai phẩy năm.
+> ch A B x
+E That is hours. The question asks for kilometers. || Đó là giờ. Đề hỏi kilomet.
+M $24 \times 2.5 = 60$
+> ch C x
+> ch D g
+V Nhân với tốc độ, đường bằng dài sáu mươi kilomet.
+
+## Recap in English
+N **1.** Test the right side.
+E One. Test the right side before you choose. || Thử vế phải trước khi chọn.
+N **2.** Treat k as a number.
+E Two. Treat k as a number. || Coi k như một con số.
+N **3.** Write the units next to the letters.
+E Three. Write the units next to your letters. || Ghi đơn vị cạnh mỗi chữ cái.
+V Gặp chữ a đứng hai chỗ, bạn nhớ luôn có hai ứng viên cần thử nha.

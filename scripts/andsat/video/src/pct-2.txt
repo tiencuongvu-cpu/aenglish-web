@@ -1,0 +1,95 @@
+@id pct-2
+@sk PCT
+@sec M
+@lv 1600
+@t Cực khó: phần trăm của cái gì?
+@d Ba câu mà mỗi con số phần trăm tính trên một tổng khác nhau.
+
+## Percent greater than
+V Percent cực khó chỉ xoay quanh một câu hỏi: phần trăm của cái gì?
+M $150\%$ **of** $y = 1.5y$
+M $150\%$ **greater than** $y = 2.5y$
+E Of means multiply. Greater than means add to the whole first. || "Of" là nhân. "Greater than" là cộng thêm vào cả phần gốc.
+?sat 1 X
+Q The positive number $x$ is 150% greater than the number $y$, and $y$ is 40% less than the number $z$. The number $x$ is what percent of $z$?
+- $60\%$ || Bạn lấy $1.5 \times 0.4$: sai cả hai hệ số.
+- $90\%$ || Bạn hiểu "150% greater than" là $1.5y$.
+- $100\%$ || Bạn lấy 40% của $z$ thay vì $z$ giảm 40%.
++ $150\%$
+X $x = y + 1.5y = 2.5y$ và $y = z - 0.4z = 0.6z$.
+X $x = 2.5 \times 0.6z = 1.5z$, tức là 150% của $z$.
+K Viết từng câu thành một phép nhân rồi mới ghép.
+
+M $x = 2.5y$
+V Lớn hơn một trăm năm mươi percent, nghĩa là gốc một phần cộng thêm một phẩy năm phần nữa.
+> ch A B x
+M $y = 0.6z$
+V Nhỏ hơn bốn mươi percent thì còn lại sáu mươi.
+> ch C x
+M $x = 2.5 \times 0.6z = 1.5z$
+> ch D g
+V Vậy x bằng một trăm năm mươi percent của z.
+
+## Up and down by the same percent
+M $100 \xrightarrow{+10\%} 110 \xrightarrow{-10\%} 99$
+V Dạng hai: giá tăng rồi giảm đúng bằng ngần ấy percent. Có quay về giá cũ không?
+E No. The second percent is taken from a bigger number. || Không. Phần trăm thứ hai tính trên một số lớn hơn.
+?sat 2 X
+Q The price of a bicycle was increased by $p\%$ and then the new price was decreased by $p\%$. The final price was 4% less than the original price. What is the value of $p$?
+- $2$ || Bạn chia đôi 4%. Hai lần thay đổi không cộng trừ như vậy.
+- $4$ || Với $p = 4$, giá cuối chỉ giảm $0.16\%$.
++ $20$
+- $40$ || Với $p = 40$, giá cuối là $1.4 \times 0.6 = 0.84$, tức là giảm 16%.
+X Đặt $r = \dfrac{p}{100}$: $(1 + r)(1 - r) = 1 - r^2 = 0.96$.
+X $r^2 = 0.04$, $r = 0.2$, nên $p = 20$.
+K Cho giá gốc là 100 rồi thử đáp án cũng ra ngay.
+
+M $(1 + r)(1 - r) = 0.96$
+V Nhìn quen không? Đây là difference of squares.
+M $1 - r^2 = 0.96$
+M $r^2 = 0.04 \;\Rightarrow\; r = 0.2$
+> ch A B D x
+> ch C g
+V Vậy p bằng hai mươi. Thử lại cho chắc: một trăm lên một trăm hai mươi, giảm hai mươi percent còn chín mươi sáu.
+R Up and down by the same percent never brings you back. || Tăng rồi giảm cùng một phần trăm thì không bao giờ về chỗ cũ.
+
+## The whole has changed
+T Cho công ty có 100 người
+ | Remote | Not remote
+Sales: 60 | ? | ?
+Others: 40 | ? | ?
+V Dạng cuối cho toàn percent, không có con số thật nào.
+E Pretend there are one hundred people. || Cứ cho là có 100 người.
+?sat 3 X
+Q At a company, 60% of the employees work in sales. Of the employees in sales, 40% work remotely. Of the employees who are not in sales, 20% work remotely. What percent of the employees who work remotely are in sales?
+- $24\%$ || Đây là phần trăm trên toàn công ty, không phải trên nhóm làm từ xa.
+- $32\%$ || Đây là phần trăm nhân viên làm từ xa trên toàn công ty.
+- $40\%$ || Đây là phần trăm làm từ xa trong nhóm sales. Đề hỏi chiều ngược lại.
++ $75\%$
+X Cho 100 người: 60 sales, 40 không sales. Làm từ xa: $24 + 8 = 32$ người.
+X Trong 32 người đó có 24 người sales: $\dfrac{24}{32} = 75\%$.
+K Mẫu số nằm sau chữ "of": of the employees who work remotely.
+
+V Sales có sáu mươi người, bốn mươi percent của họ là hai mươi bốn. Nhóm còn lại có tám người.
+T Cho công ty có 100 người
+ | Remote | Not remote
+Sales: 60 | 24 | 36
+Others: 40 | 8 | 32
+M $24 + 8 = 32$
+> ch B x
+E The question says, of the employees who work remotely. That is the new whole. || Đề nói "trong số nhân viên làm từ xa". Đó là tổng mới.
+M $\dfrac{24}{32} = 75\%$
+> ch A x
+> ch C x
+> ch D g
+V Hai mươi bốn trên ba mươi hai là bảy mươi lăm percent. Mẫu không phải một trăm nữa đâu.
+C Cụm đứng sau chữ **of** chính là **mẫu số**.
+
+## Recap in English
+N **1.** Greater than: add the whole.
+E One. For greater than, add the original. || "Greater than" thì cộng cả phần gốc.
+N **2.** Each percent has its own whole.
+E Two. Each percent has its own whole. || Mỗi phần trăm có một tổng riêng.
+N **3.** No numbers? Use 100.
+E Three. When there are no numbers, use one hundred. || Không có con số nào thì cho bằng 100.
+V Trước mỗi con số percent, tự hỏi: percent của cái gì?

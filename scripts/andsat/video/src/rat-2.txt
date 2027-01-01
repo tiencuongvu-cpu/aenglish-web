@@ -1,0 +1,90 @@
+@id rat-2
+@sk RAT
+@sec M
+@lv 1600
+@t Cực khó: đơn vị khối, máy móc và tỉ lệ thay đổi
+@d Ba bài tỉ lệ mà nhân chéo một lần là sai.
+
+## Cubic units
+V Bài ratio cực khó gài ở đơn vị. Đổi mét sang xăng ti mét thì ai cũng biết, nhưng mét khối thì sao?
+M $1 \text{ m} = 100 \text{ cm}$
+E Cubic units convert three times. || Đơn vị khối phải đổi ba lần.
+M $1 \text{ m}^3 = 100^3 \text{ cm}^3 = 1{,}000{,}000 \text{ cm}^3$
+?sat 1 X
+Q A certain wood has a density of 0.6 gram per cubic centimeter. What is the mass, in kilograms, of a solid cube of this wood with an edge length of 0.5 meter? (1 kilogram = 1,000 grams)
+- $0.075$ || Bạn lấy $0.5^3 \times 0.6$ mà không đổi đơn vị nào.
+- $0.75$ || Bạn đổi mét khối bằng $100^2$ thay vì $100^3$.
++ $75$
+- $75{,}000$ || Đây là số gam, chưa đổi ra kilôgam.
+X Cạnh $0.5$ m $= 50$ cm. Thể tích: $50^3 = 125{,}000$ cm³.
+X Khối lượng: $125{,}000 \times 0.6 = 75{,}000$ gam $= 75$ kg.
+K Đổi cạnh trước khi lập phương thì không bao giờ sai.
+
+V Cách an toàn nhất là đổi cạnh trước, rồi mới lập phương.
+M $0.5 \text{ m} = 50 \text{ cm}$
+M $50^3 = 125{,}000 \text{ cm}^3$
+> ch A B x
+M $125{,}000 \times 0.6 = 75{,}000 \text{ g}$
+E That is grams. We need kilograms. || Đó là gam. Ta cần kilôgam.
+> ch D x
+> ch C g
+V Chia một nghìn nữa là bảy mươi lăm kilogram.
+R Convert the length first, then cube it. || Đổi độ dài trước, rồi mới lập phương.
+
+## Two things change at once
+N **8** machines → **240** parts → **5** hours
+N **?** machines → **540** parts → **6** hours
+V Dạng hai có tới ba đại lượng. Nhân chéo hai cái là quên mất cái thứ ba.
+E Find what one machine does in one hour. || Tìm xem một máy làm được bao nhiêu trong một giờ.
+?sat 2 H
+Q Working at the same constant rate, 8 identical machines produce 240 parts in 5 hours. How many of these machines are needed to produce 540 parts in 6 hours?
+- $6$ || Đây là số sản phẩm một máy làm trong một giờ.
++ $15$
+- $18$ || Bạn chỉ so 540 với 240, quên rằng thời gian đổi từ 5 lên 6 giờ.
+- $90$ || Đây là số sản phẩm cần làm mỗi giờ, chưa phải số máy.
+X Một máy một giờ: $\dfrac{240}{8 \cdot 5} = 6$ sản phẩm.
+X Trong 6 giờ, một máy làm $36$. Cần $540 \div 36 = 15$ máy.
+K Đưa hết về một máy, một giờ.
+
+M $\dfrac{240}{8 \times 5} = 6$
+V Mỗi máy làm sáu cái một giờ. Sáu giờ thì được ba mươi sáu cái.
+> ch A x
+M $540 \div 36 = 15$
+V Lấy năm trăm bốn mươi chia ba mươi sáu là mười lăm máy.
+> ch D x
+> ch C x
+> ch B g
+E Choice C forgets that the time changed too. || Đáp án C quên rằng thời gian cũng đổi.
+
+## When the ratio changes
+N red : blue = 3 : 5 → thêm 12 lít red → 4 : 5
+V Dạng cuối: một tỉ lệ ban đầu, thêm vào một ít, ra tỉ lệ mới.
+E Write the real amounts as three k and five k. || Viết lượng thật là 3k và 5k.
+?sat 3 X
+Q In a paint mixture, the ratio of liters of red paint to liters of blue paint is 3 to 5. After 12 liters of red paint are added to the mixture, the ratio of red paint to blue paint is 4 to 5. How many liters of paint were in the original mixture?
+- $36$ || Đây chỉ là lượng sơn đỏ ban đầu.
+- $60$ || Đây chỉ là lượng sơn xanh.
++ $96$
+- $108$ || Đây là tổng sau khi đã thêm 12 lít.
+X Gọi lượng đỏ là $3k$, xanh là $5k$: $\dfrac{3k + 12}{5k} = \dfrac{4}{5}$.
+X $15k + 60 = 20k$, nên $k = 12$. Tổng ban đầu: $8k = 96$.
+K Sơn xanh không đổi, nên 1 phần đỏ tăng thêm chính là 12 lít.
+
+M $\dfrac{3k + 12}{5k} = \dfrac{4}{5}$
+V Nhưng có cách nhanh hơn nhiều. Sơn xanh không đổi, vẫn là năm phần.
+E Red went from three parts to four parts. So one part is twelve liters. || Sơn đỏ tăng từ 3 phần lên 4 phần. Vậy một phần là 12 lít.
+M $k = 12$
+V Ban đầu có ba cộng năm là tám phần. Tám lần mười hai là chín mươi sáu.
+> ch A B x
+> ch D x
+> ch C g
+C Đọc chữ **original** thật kỹ. Tổng lúc sau là [[**108**|một trăm linh tám]], và nó cũng có trong đáp án.
+
+## Recap in English
+N **1.** Convert before you cube.
+E One. Convert before you cube. || Đổi đơn vị trước khi lập phương.
+N **2.** One machine, one hour.
+E Two. Go back to one machine and one hour. || Đưa về một máy, một giờ.
+N **3.** Real amounts are 3k and 5k.
+E Three. Write the real amounts with k. || Viết lượng thật bằng k.
+V Mỗi khi muốn nhân chéo, dừng một giây và đếm xem có mấy đại lượng đang thay đổi nhé.

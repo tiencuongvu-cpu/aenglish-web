@@ -1,0 +1,74 @@
+@id ctc-2
+@sk CTC
+@sec R
+@lv 1600
+@t Cực khó: hai tác giả đồng ý ở đâu?
+@d Phản bác nguyên nhân mà không phủ nhận sự kiện, và điểm chung rất nhỏ giữa hai bài.
+
+## Same facts, different reasons
+V Câu cross-text cực khó ít khi cãi nhau về facts. Hai bên thường cãi nhau về lý do.
+E Write one line for each text before you read the question. || Viết một dòng cho mỗi bài trước khi đọc câu hỏi.
+N **Text 1**: what + why
+N **Text 2**: same what, new why?
+?sat 1 X
+P1 In the 1380s, raids became common in the countryside around the town of Ostrand. {a:By 1395 the town was surrounded by a stone wall.} Historian Edith Pell concludes that {b:the wall was built to keep raiders out.}
+P2 Archaeologist Rui Sato has studied what remains of the Ostrand wall. {c:It had no towers and no walkway for guards, and its gates were unusually wide.} Beside each gate stood a small office where merchants paid a fee to enter. {d:The wall, Sato suggests, did little to stop an attack, but it left no free way into the market.}
+Q Based on the texts, how would Sato (Text 2) most likely respond to Pell's conclusion (Text 1)?
+- By questioning whether raids really took place near Ostrand in the 1380s || Sato không hề bàn tới chuyện có hay không có các cuộc cướp phá.
+- By agreeing that the wall was mainly a defense but adding that it was poorly built || Sato không coi phòng thủ là mục đích chính. Đây là đáp án dễ nhầm nhất.
+- By pointing out that the wall was finished too late to stop the raids || Text 2 không nói gì về thời điểm hoàn thành.
++ By arguing that the design of the wall is better explained by a different purpose
+X Pell: tường xây để chống cướp. Sato: tường không có tháp, cổng lại rộng, cạnh cổng có chỗ thu phí, nên hợp với việc thu tiền thương nhân hơn.
+K Cùng một bức tường, hai lý do.
+
+> hl a b
+> hl b y
+E Pell says the wall was for defense. || Pell nói bức tường để phòng thủ.
+> hl c r
+V Nhà khảo cổ Sato nhìn vào thiết kế: không tháp, không lối đi cho lính, cổng thì rộng. Phòng thủ kiểu gì vậy?
+> hl d g
+E Sato says it was for collecting money. || Sato nói nó dùng để thu tiền.
+> ch A C x
+V Chuyện cướp phá, chuyện xây lúc nào, bài hai không nhắc tới. Loại A và C.
+> ch B x
+V Đáp án B đồng ý rằng tường là để phòng thủ. Nhưng tác giả bài hai có đồng ý đâu.
+> ch D g
+R An author can accept the facts and reject the reason. || Tác giả có thể chấp nhận sự kiện mà bác bỏ lý do.
+
+## The small agreement
+L ý của **một** tác giả → loại
+L ý **mạnh** hơn cả hai bài → loại
+L ý **nhỏ** mà cả hai đều cần → chọn
+V Dạng hai: hai tác giả đang tranh luận, mà đề lại hỏi họ đồng ý điều gì.
+E Look for the smallest claim that both texts need. || Tìm ý nhỏ nhất mà cả hai bài đều cần tới.
+?sat 2 X
+P1 {a:Street trees cool city blocks mainly by casting shade.} City planners who want cooler summers should therefore choose the species with the widest crowns, since these cover the most pavement.
+P2 {b:No one doubts that shade lowers the temperature of a street.} {c:But a wide crown needs a great deal of water.} In dry cities the soil cannot supply it, and thirsty trees drop their leaves in the hottest weeks, just when shade is needed most.
+Q Based on the texts, with which statement would the authors of both texts most likely agree?
+- In dry cities, planners should avoid planting trees along streets. || Text 2 chỉ cảnh báo về cây tán rộng, không nói đừng trồng cây.
+- Trees with the widest crowns are the best choice for any city. || Chỉ Text 1 nghĩ vậy. Text 2 phản đối trường hợp thành phố khô.
++ The shade that trees provide can make city streets cooler.
+- Trees cool a city more by releasing water than by casting shade. || Không bài nào so sánh như vậy. Text 1 còn nói bóng râm là chính.
+X Text 1: cây làm mát chủ yếu nhờ bóng râm. Text 2: "No one doubts that shade lowers the temperature". Cả hai đồng ý bóng râm làm mát đường phố.
+K Trong Text 2, tìm câu nhượng bộ trước chữ "But".
+
+> hl a g
+V Bài một nói rõ: cây làm mát nhờ bóng râm.
+> hl b g
+E Text two agrees before the word but. || Text 2 đồng ý ngay trước chữ "but".
+> hl c r
+V Sau chữ but mới là chỗ hai bên tách nhau: tán rộng thì tốn nước.
+> ch A B D x
+V Đáp án B chỉ là ý của một bên. Đáp án A thì đẩy bài hai đi quá xa.
+> ch C g
+E Choice C is modest, and both authors need it. || Đáp án C rất khiêm tốn, và cả hai tác giả đều cần nó.
+C Câu hỏi về sự đồng ý: đọc phần **trước chữ but**, rồi chọn đáp án **nhẹ nhất**.
+
+## Recap in English
+N **1.** Same fact, different reason.
+E One. The authors may share the facts and not the reasons. || Hai tác giả có thể chung sự kiện mà khác lý do.
+N **2.** Half agreement is a trap.
+E Two. Watch out for an answer that agrees too much. || Coi chừng đáp án đồng ý quá mức.
+N **3.** Agreement is usually small.
+E Three. The shared idea is usually small. || Ý chung thường rất nhỏ.
+V Mỗi bài một dòng ghi chú thôi, đừng đọc đi đọc lại cả hai bài nha.

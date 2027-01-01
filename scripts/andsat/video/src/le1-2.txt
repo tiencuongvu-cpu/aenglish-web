@@ -1,0 +1,95 @@
+@id le1-2
+@sk LE1
+@sec M
+@lv 1600
+@t Cực khó: phương trình không hỏi x
+@d Hai hằng số, biểu thức lặp lại và câu hỏi về số nghiệm.
+
+## Match both sides
+V Câu linear equation cực khó ít khi hỏi x bằng bao nhiêu. Nó hỏi constant, hoặc hỏi số nghiệm.
+L hệ số $x$ khác nhau → **một nghiệm**
+L hệ số giống, số khác → **vô nghiệm**
+L giống hết → **vô số nghiệm**
+E Infinitely many solutions means the two sides are identical. || Vô số nghiệm nghĩa là hai vế giống hệt nhau.
+?sat 1 X
+Q In the equation $a(3x + 4) - 6 = 15x + b$, $a$ and $b$ are constants. If the equation has infinitely many solutions, what is the value of $a + b$?
+- $3$ || Bạn chỉ nhân $a$ với $3x$, quên nhân với 4, nên ra $b = 4 - 6 = -2$.
+- $14$ || Đây mới là $b$. Đề hỏi $a + b$.
++ $19$
+- $25$ || Bạn bỏ quên số $-6$, nên lấy $b = 4a = 20$.
+X Khai triển vế trái: $3ax + 4a - 6$.
+X Hệ số của $x$: $3a = 15$, nên $a = 5$. Số hạng tự do: $4a - 6 = 14 = b$.
+X $a + b = 5 + 14 = 19$.
+K Hai vế phải giống hệt nhau: so hệ số của $x$, rồi so phần số.
+
+V Mở ngoặc trước, nhớ nhân a với cả hai số hạng.
+M $3ax + 4a - 6 = 15x + b$
+E First match the x terms. || Trước hết so phần có x.
+M $3a = 15 \;\Rightarrow\; a = 5$
+> ch A x
+V Giờ tới phần số. Bốn lần năm là hai mươi, trừ sáu còn mười bốn.
+M $b = 4(5) - 6 = 14$
+> ch D x
+V Mười bốn có sẵn trong đáp án, nhưng đó mới chỉ là b thôi.
+> ch B x
+> ch C g
+V Đề hỏi a cộng b, nên kết quả là mười chín.
+
+## Treat the group as one thing
+N $\dfrac{5(2x - 3)}{4} - \dfrac{2x - 3}{6}$
+V Khi một cụm xuất hiện hai lần, đừng mở ngoặc. Coi cả cụm là một biến mới.
+E Give the repeated group a name. Call it u. || Đặt tên cho cụm lặp lại, gọi nó là u.
+?sat 2 X
+Q If $\dfrac{5(2x - 3)}{4} - \dfrac{2x - 3}{6} = 13$, what is the value of $6x - 9$?
+- $7.5$ || Đây là giá trị của $x$.
+- $12$ || Đây là giá trị của $2x - 3$. Còn phải nhân 3.
++ $36$
+- $45$ || Đây là $6x$, chưa trừ 9.
+X Đặt $u = 2x - 3$: $\dfrac{15u}{12} - \dfrac{2u}{12} = \dfrac{13u}{12} = 13$, nên $u = 12$.
+X $6x - 9 = 3(2x - 3) = 3u = 36$.
+K Nhìn cái đề hỏi trước: $6x - 9$ chính là 3 lần $2x - 3$.
+
+M $u = 2x - 3$
+M $\dfrac{15u}{12} - \dfrac{2u}{12} = 13$
+V Quy đồng mẫu là mười hai, mình được mười ba u chia mười hai bằng mười ba. Vậy u bằng mười hai.
+> ch B x
+E The question asks for three times u. || Đề hỏi 3 lần u.
+M $6x - 9 = 3(2x - 3) = 3u$
+> ch A D x
+> ch C g
+V Nhân ba lên là ba mươi sáu. Mình không cần biết x bằng bao nhiêu luôn.
+R Look at what the question asks before you solve. || Nhìn xem đề hỏi gì trước khi giải.
+
+## How many solutions?
+N $6x + \dots = 6x + \dots$
+L phần còn lại **đúng** → vô số nghiệm
+L phần còn lại **sai** → vô nghiệm
+V Dạng cuối không có số nào để tính. Nó chỉ hỏi có bao nhiêu nghiệm.
+?sat 3 X
+Q In the equation $6x + 5a = 3(2x + a) + 14$, $a$ is a constant and $a > 7$. How many solutions does the equation have?
++ Zero
+- Exactly one || Phải có hệ số $x$ khác nhau ở hai vế. Ở đây cả hai đều là 6.
+- Exactly two || Phương trình bậc nhất không bao giờ có đúng hai nghiệm.
+- Infinitely many || Chỉ đúng khi $a = 7$, mà đề cho $a > 7$.
+X Vế phải là $6x + 3a + 14$. Trừ $6x$ ở hai vế: $5a = 3a + 14$, tức là $a = 7$.
+X Đề cho $a > 7$, nên đẳng thức này luôn sai. Phương trình vô nghiệm.
+K Khi $x$ biến mất, xét câu còn lại đúng hay sai.
+
+M $6x + 5a = 6x + 3a + 14$
+V Hai bên đều có sáu x, nên x biến mất.
+M $5a = 3a + 14 \;\Rightarrow\; a = 7$
+> ch B C x
+E The two sides are equal only when a is seven. || Hai vế chỉ bằng nhau khi a bằng 7.
+V Nhưng đề nói a lớn hơn bảy. Vậy hai bên không bao giờ bằng nhau.
+> ch D x
+> ch A g
+R When x disappears, check whether the rest is true. || Khi x biến mất, xem phần còn lại đúng hay sai.
+
+## Recap in English
+N **1.** Identical sides: infinitely many.
+E One. Identical sides mean infinitely many solutions. || Hai vế giống hệt thì vô số nghiệm.
+N **2.** Name the repeated group.
+E Two. Give the repeated group a name. || Đặt tên cho cụm lặp lại.
+N **3.** Answer what is asked.
+E Three. Answer the question that is asked. || Trả lời đúng cái đề hỏi.
+V Trước khi bấm đáp án, nhìn lại đề đúng một lần nữa nhé.

@@ -125,14 +125,14 @@ Q Which choice most logically completes the text?
 - making the picture smaller. || Bản mới lớn hơn.
 E Muốn loại Lenin thì Lenin vẫn còn; lại thêm một ROCKEFELLER vào tranh.
 #BOU H
-P William Harvey counted what no one had thought of ______ the amount of blood that the heart pushes out in half an hour, which turned out to be more than the whole body contains.
+P William Harvey counted what no one had thought of ______ the amount of blood that the heart pushes out in half an hour, which turned out to be more than the whole body contains. It had therefore to be the same blood, going around again.
 + counting:
 - counting; || Sau dấu chấm phẩy phải là câu độc lập; ở đây chỉ là cụm danh từ.
 - counting || Cụm "the amount" dính vào "counting", mất ranh giới.
 - counting. || "the amount of blood..." là mảnh câu.
 E Mệnh đề đủ + cụm danh từ nói rõ "what" → dấu hai chấm.
 #BOU H
-P Of the two men who are said to have invented television, one, Philo Farnsworth, was a farm boy who had drawn his plan for a teacher at ______ other, Vladimir Zworykin, had a great company behind him.
+P Of the two men who are said to have invented television, one, Philo Farnsworth, was a farm boy who had drawn his plan for a teacher at ______ other, Vladimir Zworykin, had a great company behind him. They met only once, and they were polite.
 + fourteen; the
 - fourteen, the || Dấu phẩy không nối được hai câu độc lập.
 - fourteen the || Hai câu dính liền.
@@ -147,7 +147,7 @@ P Alberto Giacometti's figures, which grew thinner each time he went back to ___
 E Cụm "so much so that..." bổ sung cho "grew thinner", mở bằng dấu phẩy và được đóng bằng dấu phẩy sau "floor".
 K Bỏ phần giữa hai dấu phẩy: "Giacometti's figures... now stand in museums". Mọi thứ từ "which" tới "floor" là một khối chen giữa, nên không được có dấu chấm phẩy trong đó.
 #BOU X
-P Avicenna's book of medicine was so long that few students owned all of ______ they did own, in many cases, was a poem that he had written to help them remember it.
+P Avicenna's book of medicine was so long that few students owned all of ______ they did own, in many cases, was a poem that he had written to help them remember it. It ran to more than a thousand lines, and doctors recited it for centuries.
 + it. What
 - it, what || Hai câu độc lập nối bằng dấu phẩy.
 - it what || Hai câu dính liền.
@@ -155,14 +155,14 @@ P Avicenna's book of medicine was so long that few students owned all of ______ 
 E "What they did own... was a poem" là câu hoàn chỉnh có chủ ngữ là mệnh đề "What..." → dấu chấm.
 K Chủ ngữ của câu sau là cả cụm "What they did own"; động từ là "was". Đã là câu độc lập thì cần dấu chấm.
 #FSS H
-P The collection of stones, shells, and letters that the two sisters had begun as children and added to for sixty years ______ last spring to the museum of the town in which they were born.
+P The collection of stones, shells, and letters that the two sisters had begun as children and added to for sixty years ______ last spring to the museum of the town in which they were born. Visitors may pick up the stones but not the letters.
 + was given
 - were given || Chủ ngữ "The collection" số ít.
 - giving || Không phải động từ chia thì.
 - having been given || Không phải động từ chia thì.
 E Chủ ngữ "The collection", cách động từ rất xa → "was given".
 #FSS X
-P Edward Hopper hardly ever explained his paintings. Asked about a picture of an empty room full of sunlight, ______ and that he was after himself.
+P Edward Hopper hardly ever explained his paintings. Asked about a picture of an empty room full of sunlight, ______ and that he was after himself. The answer has been repeated in books about him ever since, and the books have grown longer trying to say what it meant.
 + he said only that it was not a picture of emptiness
 - it was not, he said only, a picture of emptiness || "it" (bức tranh) không phải người được hỏi.
 - his only answer was that it was not a picture of emptiness || "his answer" không được hỏi.
@@ -170,7 +170,7 @@ P Edward Hopper hardly ever explained his paintings. Asked about a picture of an
 E "Asked about..." → người được hỏi là "he"; "that... and that..." song song.
 K Hai bước: (1) ai được hỏi? Hopper → "he". (2) "and that" cần một "that" song song phía trước: "said only that... and that...".
 #FSS H
-P If the sailors ______ that the island had no fresh water, they would have filled their barrels before they left the river.
+P If the sailors ______ that the island had no fresh water, they would have filled their barrels before they left the river. As it was, they spent the first week collecting dew from leaves with a spoon. The captain wrote that it tasted of pepper and that nobody had complained.
 + had known
 - knew || "would have filled" cần quá khứ hoàn thành.
 - would have known || Không dùng "would have" trong mệnh đề "if".

@@ -75,7 +75,7 @@ Q According to the text, why do the villagers build a new bridge every year?
 - The families want to sell the ropes that they make. || Không nói tới việc bán dây.
 E "has grown weak in a year of sun and rain": nắng mưa làm cầu cũ YẾU đi.
 #COT M
-P Most cars carry only one person to work. City planner Amara Diallo claims that more people would share a car if they could be sure of getting home when they had to leave work early.
+P Roads are crowded every morning. Most cars carry only one person to work. City planner Amara Diallo claims that more people would share a car if they could be sure of getting home when they had to leave work early.
 Q Which finding, if true, would most directly support Diallo's claim?
 + After a company promised a free taxi to any worker who shared a car and had to leave early, the number of workers who shared cars doubled.
 - After a company built a larger parking lot near its front door, the number of workers who shared cars fell by nearly half. || Nói chỗ đậu xe, không nói chuyện về sớm.
@@ -120,49 +120,49 @@ Q Which choice most logically completes the text?
 - warm the water at the bottom of the ocean. || Không nói tới nhiệt độ.
 E Tảo chìm sâu mang theo carbon, nằm yên hàng trăm năm → carbon ấy không quay lại KHÔNG KHÍ.
 #BOU E
-P Pablita Velarde ground colored rocks into powder to make her own ______ paintings show the daily life of the village in New Mexico where she was born.
+P Pablita Velarde ground colored rocks into powder to make her own ______ paintings show the daily life of the village in New Mexico where she was born. She learned to do this from older artists, and she could spend weeks looking for a single shade of red. She painted the animals, the dances, and the women baking bread.
 + paint. Her
 - paint, her || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - paint her || Hai câu dính liền.
 - paint and, her || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: tách bằng dấu chấm.
 #BOU M
-P The temple of Angkor Wat, which was built in the twelfth ______ on a bed of sand that stays firm only as long as it is wet.
+P The temple of Angkor Wat, which was built in the twelfth ______ on a bed of sand that stays firm only as long as it is wet. The wide ditch of water around it therefore does more than make it beautiful. If the ground dried out, the heavy stones would begin to lean.
 + century, rests
 - century rests || Mệnh đề "which was built..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
 - century; rests || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "rests".
 - century, and rests || "and" làm câu mất động từ chính.
 E "The temple..., [which was built in the twelfth century], rests...": đủ hai dấu phẩy.
 #BOU M
-P Goosebumps are of no use to human ______ cats and other animals with thick fur, however, the same reaction lifts the hair and keeps in more warm air.
+P Goosebumps are of no use to human ______ cats and other animals with thick fur, however, the same reaction lifts the hair and keeps in more warm air. It also makes an angry cat look larger than it is, which may save it from a fight.
 + beings; in
 - beings, in || Dấu phẩy không nối được hai câu độc lập.
 - beings in || Hai câu dính liền, và đọc thành "no use to human beings in cats".
 - beings; in, || Dấu phẩy sau "in" tách giới từ khỏi "cats".
 E Hai câu độc lập đối ý ("however"): dấu chấm phẩy.
 #BOU M
-P Although Romare Bearden had painted for many years before he tried ______ is for pictures made of cut paper and photographs that he is remembered today.
+P Although Romare Bearden had painted for many years before he tried ______ is for pictures made of cut paper and photographs that he is remembered today. He cut faces and hands from magazines and put them together with colored paper to show life in Harlem. Musicians have said that his pictures look like jazz.
 + collage, it
 - collage it || Cần dấu phẩy sau mệnh đề "Although..." đứng đầu câu.
 - collage. It || "Although..." một mình không thành câu.
 - collage; it || Trước dấu chấm phẩy phải là câu độc lập.
 E Mệnh đề phụ "Although..." đứng đầu câu kết thúc bằng dấu phẩy.
 #FSS E
-P The library owns bookmarks of silk, leather, and ivory. Every one of the bookmarks in the collection ______ made by hand, and some of the oldest are decorated with real gold.
+P The library owns bookmarks of silk, leather, and ivory. Every one of the bookmarks in the collection ______ made by hand, and some of the oldest are decorated with real gold. Readers often forgot them in the books that they returned, and the librarians kept them all.
 + was
 - were || "Every one" là số ít; "bookmarks" nằm trong cụm "of".
 - have been || Số nhiều, sai với "Every one".
 - being || Không phải động từ chia thì.
 E Chủ ngữ "Every one" → số ít: "was".
 #FSS M
-P Since 2010, engineers in Peru ______ old stone canals that were built more than a thousand years ago, and villages below them now have water for several weeks longer in the dry season.
+P Since 2010, engineers in Peru ______ old stone canals that were built more than a thousand years ago, and villages below them now have water for several weeks longer in the dry season. The water soaks into the hillside and comes out slowly lower down.
 + have been repairing
 - repair || "Since 2010" cần thì hoàn thành.
 - had repaired || Quá khứ hoàn thành không đi với "Since 2010" kéo tới "now".
 - will repair || Kết quả đã có "now", không thể ở tương lai.
 E "Since 2010" + "now": việc bắt đầu trong quá khứ và còn tiếp → hiện tại hoàn thành tiếp diễn.
 #FSS M
-P Winter temperatures in the far north can fall to fifty degrees below zero. Covered in thick white fur from its nose to the bottoms of its feet, ______
+P Winter temperatures in the far north can fall to fifty degrees below zero. Covered in thick white fur from its nose to the bottoms of its feet, ______ In summer that coat falls out, and a thin brown one takes its place. The animal is then hard to see among the rocks.
 + the arctic fox can sleep on snow without getting cold.
 - snow is no problem for the arctic fox when it sleeps. || "snow" không có lông.
 - sleeping on snow does not make the arctic fox cold. || "sleeping" không có lông.

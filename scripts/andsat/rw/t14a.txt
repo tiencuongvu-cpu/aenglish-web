@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Aksoy's argument over the 
 - Children who were promised a reward for drawing but did not receive it later refused to take part in other activities with the researchers. || Nói về việc bị thất hứa, không tách phần thưởng khỏi thỏa thuận.
 E Tách hai yếu tố: CÓ phần thưởng nhưng KHÔNG có thỏa thuận trước. Nếu hứng thú không giảm thì thủ phạm là sự thỏa thuận, đúng ý Aksoy.
 #COT H
-P "Self-Reliance" is an 1841 essay by Ralph Waldo Emerson. A student claims that Emerson regards the willingness to contradict one's own earlier opinions as a mark of strength and not of weakness.
+P "Self-Reliance" is an 1841 essay by Ralph Waldo Emerson. A student claims that Emerson regards the willingness to contradict one's own earlier opinions as a mark of strength and not of weakness. Emerson wrote it for readers who, he felt, were too ready to care about what other people thought of them.
 Q Which quotation from "Self-Reliance" most effectively illustrates the student's claim?
 + "A foolish consistency is the hobgoblin of little minds, adored by little statesmen and philosophers and divines. With consistency a great soul has simply nothing to do."
 - "Whoso would be a man, must be a nonconformist. He who would gather immortal palms must not be hindered by the name of goodness, but must explore if it be goodness." || Nói về việc không theo NGƯỜI KHÁC, không phải tự mâu thuẫn với mình.

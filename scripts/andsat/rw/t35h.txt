@@ -91,7 +91,7 @@ Q Which finding, if true, would most directly support Roos's explanation over th
 E Không khán giả: cầu thủ chơi NHƯ CŨ (loại lý do cổ vũ), chỉ ưu ái của trọng tài mất đi.
 K Cần một kết quả đổi (phạt) và một kết quả KHÔNG đổi (chạy, sút). Chính phần không đổi mới loại được đối thủ.
 #COT H
-P "God's Grandeur" is an 1877 poem by Gerard Manley Hopkins. A student claims that, in the poem, human activity is presented as having separated people from direct contact with the natural world.
+P "God's Grandeur" is an 1877 poem by Gerard Manley Hopkins. A student claims that, in the poem, human activity is presented as having separated people from direct contact with the natural world. Hopkins wrote it at a time when factories and railways were spreading across Britain.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "the soil / Is bare now, nor can foot feel, being shod."
 - "The world is charged with the grandeur of God. / It will flame out, like shining from shook foil" || Nói vinh quang của Chúa trong thế giới, không nói con người.
@@ -132,7 +132,7 @@ Q Which choice most logically completes the text?
 E Gen chuột vẫn tạo chân ruồi, nhưng trên ĐẦU: gen chỉ báo VỊ TRÍ, còn cách xây do ruồi tự có.
 K Hỏi: qua các thí nghiệm, cái gì đổi khi gen đổi? Chỉ có vị trí của cái chân.
 #BOU H
-P Carillons, sets of bells that are played from a keyboard, were once found in nearly every large town in the Low ______ during the First World War alone, several dozen of them were melted down to make guns.
+P Carillons, sets of bells that are played from a keyboard, were once found in nearly every large town in the Low ______ during the First World War alone, several dozen of them were melted down to make guns. Some towns later bought new ones with money that their citizens had collected.
 + Countries;
 - Countries, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - Countries || Hai câu dính liền.
@@ -147,28 +147,28 @@ P That the tundra, which to a traveler crossing it in winter seems to hold nothi
 E Cả mệnh đề "That the tundra [which...] supports... forest" là CHỦ NGỮ của "was": không dấu.
 K Câu mở bằng "That" + mệnh đề: đi tìm động từ chính thứ hai. Giữa chủ ngữ dài và động từ không đặt dấu phẩy lẻ.
 #BOU H
-P The herbarium owns a plant that Charles Darwin pressed in 1835, a label that he wrote for ______ and a letter in which he apologizes for having lost the other half.
+P The herbarium owns a plant that Charles Darwin pressed in 1835, a label that he wrote for ______ and a letter in which he apologizes for having lost the other half. Visitors are seldom interested in the plant, and they nearly always smile at the letter.
 + it,
 - it || Danh sách ba mục cần dấu phẩy trước "and", thống nhất với dấu phẩy sau "1835".
 - it; || Không trộn dấu chấm phẩy với dấu phẩy trong cùng một danh sách.
 - it: || Dấu hai chấm không thể đứng trước "and".
 E Danh sách ba món: "a plant..., a label..., and a letter...": dấu phẩy.
 #BOU H
-P Insulin, which had been discovered only the year before, was given in 1922 to a fourteen-year-old boy named Leonard ______ had weighed sixty-five pounds when he was carried into the hospital and who lived for thirteen years more.
+P Insulin, which had been discovered only the year before, was given in 1922 to a fourteen-year-old boy named Leonard ______ had weighed sixty-five pounds when he was carried into the hospital and who lived for thirteen years more. Until then, doctors had been able to do little for such children.
 + Thompson, who
 - Thompson. Who || "Who had weighed..." không phải câu hỏi cũng không phải câu đầy đủ.
 - Thompson; who || Sau dấu chấm phẩy phải là câu độc lập; "who..." là mệnh đề phụ.
 - Thompson he || Hai câu dính liền, và "and who" sau đó mất vế song song.
 E "who had weighed... and who lived..." là hai mệnh đề quan hệ song song bổ nghĩa cho Leonard Thompson: dấu phẩy + who.
 #FSS H
-P The number of people who can still speak the language, already small when the first recordings were made and smaller still by the time that anyone thought to transcribe them, ______ now believed to be fewer than ten.
+P The number of people who can still speak the language, already small when the first recordings were made and smaller still by the time that anyone thought to transcribe them, ______ now believed to be fewer than ten. One of them has begun to teach it to her neighbor's children.
 + is
 - are || "The number" là số ít, khác với "A number".
 - were || Số nhiều, và sai thì với "now".
 - being || Không phải động từ chia thì; câu thiếu động từ chính.
 E "THE number of people... is": chủ ngữ số ít. Phần "already small..." chỉ chen vào.
 #FSS X
-P Were the glacier to melt entirely, as some models predict that it will before the end of the century, the villages below it ______ first too much water and then, within a few years, almost none.
+P Were the glacier to melt entirely, as some models predict that it will before the end of the century, the villages below it ______ first too much water and then, within a few years, almost none. Farmers there have been told to build ponds.
 + would have
 - will have || "Were... to melt" là giả định, mệnh đề chính cần "would".
 - had || Quá khứ đơn không hợp với giả định về tương lai.
@@ -176,7 +176,7 @@ P Were the glacier to melt entirely, as some models predict that it will before 
 E "Were the glacier to melt" = "If the glacier were to melt": mệnh đề chính "would have".
 K Hai "would" trông giống nhau: "would have" (có, trong tương lai giả định) khác "would have had" (đã có, trái quá khứ).
 #FSS H
-P Court painters of the seventeenth century were paid to please, and a true likeness could cost them their place. Unlike those of his rivals, who painted whatever their patrons asked for, ______
+P Court painters of the seventeenth century were paid to please, and a true likeness could cost them their place. Unlike those of his rivals, who painted whatever their patrons asked for, ______ He lost his post twice, and both times he was asked to come back.
 + Vela's portraits seldom flatter the people who paid for them.
 - Vela seldom flattered the people who paid for his portraits. || "those of his rivals" = tranh của đối thủ; không so được với NGƯỜI (Vela).
 - the people who paid for Vela's portraits were seldom flattered by them. || So tranh với người mua: lệch.

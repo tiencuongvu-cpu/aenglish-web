@@ -128,7 +128,7 @@ Q Which choice most logically completes the text?
 - a gift that their children will some day be glad of. || Không bị đoạn văn bác.
 E Mối liên hệ YẾU với kết quả mười năm sau → đừng coi tranh là lời DỰ BÁO.
 #BOU H
-P Of Leibniz it was said that he knew everything except how to ______ when he died, in 1716, he left some two hundred thousand sheets of paper, and almost no finished books.
+P Of Leibniz it was said that he knew everything except how to ______ when he died, in 1716, he left some two hundred thousand sheets of paper, and almost no finished books. Scholars have been putting them in order for more than a century and have not yet reached the end.
 + stop;
 - stop, || Dấu phẩy không nối được hai câu độc lập.
 - stop || Hai câu dính liền.
@@ -143,7 +143,7 @@ P The sentence with which an old Roman writer ends his account of a general's li
 E "someone who did not know...": mệnh đề xác định → không dấu phẩy; "by someone" gắn liền với "was copied".
 K Hỏi: bỏ "who did not know where it came from" thì "someone" còn đủ nghĩa không? Không → mệnh đề xác định, không dấu phẩy.
 #BOU H
-P The painter was told by her doctors to rest, and she rented a house with a ______ when her friends came to see her there, they found that she had painted every flower in it.
+P The painter was told by her doctors to rest, and she rented a house with a ______ when her friends came to see her there, they found that she had painted every flower in it. The doctors were invited to the exhibition.
 + garden, but
 - garden, || Dấu phẩy một mình không nối được hai câu độc lập.
 - garden but || Thiếu dấu phẩy trước "but" nối hai câu độc lập.
@@ -158,7 +158,7 @@ P The town's decision to stop ringing the church bell at night had one unexpecte
 E Câu sau nói rõ "one unexpected effect" là gì, và là câu độc lập → dấu hai chấm.
 K Tìm động từ chính của câu sau: "people... began to wake". Là câu đủ, giải thích cho "effect" → dấu hai chấm.
 #FSS X
-P The old theater by the harbor is one of those buildings that ______ better known since they burned down than they ever were while people were buying tickets at the door.
+P The old theater by the harbor is one of those buildings that ______ better known since they burned down than they ever were while people were buying tickets at the door. Everyone in the town now remembers a wonderful evening there. If they had all been telling the truth, it would never have had to close.
 + have become
 - has become || "that" thay cho "those buildings", số nhiều.
 - becoming || Không phải động từ chia thì.
@@ -166,14 +166,14 @@ P The old theater by the harbor is one of those buildings that ______ better kno
 E "one of those buildings that...": "that" = "buildings" (số nhiều) → "have become"; "they" xác nhận số nhiều.
 K Bẫy "one of": chủ ngữ của mệnh đề "that" là "those buildings", không phải "one". Chữ "they" ngay sau là manh mối.
 #FSS H
-P Hobbes, who was born in the year of the Spanish Armada, used to say that his mother had given birth to twins, himself and fear, and that the second ______ him ever since.
+P Hobbes, who was born in the year of the Spanish Armada, used to say that his mother had given birth to twins, himself and fear, and that the second ______ him ever since. It did not keep him from living to the age of ninety-one.
 + had not left
 - does not leave || "ever since" không đi với hiện tại đơn.
 - will not have left || Tương lai hoàn thành không hợp "ever since" trong lời kể quá khứ.
 - not leaving || Không phải động từ chia thì.
 E "used to say... that... ever since": tường thuật ở quá khứ → "had not left".
 #FSS H
-P Sent to the wrong address in 1944 and found behind a radiator sixty years later, ______
+P Sent to the wrong address in 1944 and found behind a radiator sixty years later, ______ It was a proposal of marriage. She had accepted him without it, two years after it was sent, and had always teased him for never having asked her properly in writing.
 + the letter was read aloud at a wedding of the writer's grandchildren.
 - the writer's grandchildren had the letter read aloud at a wedding. || "grandchildren" không bị gửi nhầm địa chỉ.
 - a wedding of the writer's grandchildren was where the letter was read aloud. || "a wedding" không bị gửi nhầm.

@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Sundin's idea?
 - The heaps were larger in ponds where many muskrats lived than in ponds where there were only a few of them. || Không cho biết đống cây có tác dụng gì.
 E "lids… keep the water from freezing": bỏ nắp → đóng băng; còn nắp → vẫn mở.
 #COT H
-P "Delight in Disorder" is a 1648 poem by Robert Herrick about the way in which a woman is dressed. A student claims that the speaker not only forgives small signs of carelessness but finds them more attractive than perfection.
+P "Delight in Disorder" is a 1648 poem by Robert Herrick about the way in which a woman is dressed. A student claims that the speaker not only forgives small signs of carelessness but finds them more attractive than perfection. Her ribbons, her sleeves, and even her shoelaces are not quite in their places.
 Q Which quotation from "Delight in Disorder" most effectively illustrates the student's claim?
 + "A careless shoe-string, in whose tie / I see a wild civility: / Do more bewitch me, than when art / Is too precise in every part."
 - "A lawn about the shoulders thrown / Into a fine distraction" || Tả khăn lệch nhưng không so với sự hoàn hảo.
@@ -120,49 +120,49 @@ Q Which choice most logically completes the text?
 - whether the writers had spelled it in the same way. || Không liên quan.
 E Từ xuất hiện nhiều, nhưng NỘI DUNG là mua cá, đổi áo lấy ngựa → người đọc đếm từ mà không xem người viết đang nói gì.
 #BOU M
-P The Olmec people of ancient Mexico carved heads as tall as a man and as heavy as a ______ then dragged them through swamps to the places where they wanted them to stand.
+P The Olmec people of ancient Mexico carved heads as tall as a man and as heavy as a ______ then dragged them through swamps to the places where they wanted them to stand. Nobody is sure whom the faces were meant to show, though many scholars think that they were rulers.
 + truck and
 - truck, they || Hai mệnh đề nối chỉ bằng dấu phẩy.
 - truck; and || Chấm phẩy không đứng giữa hai động từ chung chủ ngữ.
 - truck. And || Mảnh câu: "And then dragged them…" không có chủ ngữ.
 E Một chủ ngữ, hai động từ: carved … and then dragged.
 #BOU M
-P Ramen came to Japan from ______ it changed in every town that it reached, so that today a traveler can tell where she is by what is floating in the bowl.
+P Ramen came to Japan from ______ it changed in every town that it reached, so that today a traveler can tell where she is by what is floating in the bowl. A cook in the cold north may add butter and corn, and one in the south may use pork bones.
 + China, but
 - China but, || Dấu phẩy phải đứng TRƯỚC "but".
 - China, || Hai câu độc lập nối chỉ bằng dấu phẩy.
 - China || Thiếu dấu câu và từ nối.
 E Hai câu độc lập + "but" → dấu phẩy trước "but".
 #BOU H
-P Two kinds of people carry a kazoo in their ______ who play it, and those who have taken it away from a child.
+P Two kinds of people carry a kazoo in their ______ who play it, and those who have taken it away from a child. Anyone can learn to play one in a minute, since the player only has to hum. That is exactly the trouble. Aunts give them as presents and then go home.
 + pocket: those
 - pocket, those || Dấu phẩy không báo được phần liệt kê; câu thành lẫn lộn.
 - pocket; those || Phần sau không phải câu độc lập nên không dùng chấm phẩy.
 - pocket. Those || "Those who play it, and those who…" là mảnh câu.
 E Trước chỗ trống đủ câu và hứa "two kinds" → dấu hai chấm + danh sách.
 #BOU H
-P In the small theater above the fish ______ the actors have learned to wait, in the middle of a line if they have to, for the noon whistle to finish.
+P In the small theater above the fish ______ the actors have learned to wait, in the middle of a line if they have to, for the noon whistle to finish. Regular visitors know when it is coming, and they enjoy the silence. New ones think that somebody has forgotten a line.
 + market,
 - market; || Trước chấm phẩy không phải câu độc lập.
 - market— which || "which the actors have learned" làm câu mất mệnh đề chính.
 - market, where || "where…" biến phần còn lại thành mệnh đề phụ, không còn câu chính.
 E "In the small theater above the fish market" là cụm trạng ngữ mở đầu → dấu phẩy, rồi mệnh đề chính.
 #FSS M
-P The collection of fidget toys on the therapist's desk, most of them gifts from children who no longer need them, ______ every September, when a new group of children comes in and fills its pockets.
+P The collection of fidget toys on the therapist's desk, most of them gifts from children who no longer need them, ______ every September, when a new group of children comes in and fills its pockets. She has never asked for any of them back.
 + shrinks
 - shrink || Chủ ngữ "The collection" số ít.
 - are shrinking || Số nhiều.
 - have shrunk || Số nhiều.
 E Chủ ngữ: The collection … → SHRINKS ("toys", "gifts" chỉ là phần chen).
 #FSS M
-P By the time the rescue team reaches the hut tomorrow morning, the two climbers ______ there for nine days with nothing to eat but a bag of raisins and a jar of mustard.
+P By the time the rescue team reaches the hut tomorrow morning, the two climbers ______ there for nine days with nothing to eat but a bag of raisins and a jar of mustard. They had planned to stay for two. They are well, they say, and they would like some bread.
 + will have been
 - have been || "tomorrow morning" là mốc tương lai.
 - were || Quá khứ đơn sai mốc.
 - had been || Quá khứ hoàn thành sai mốc.
 E "By the time… reaches… tomorrow" + "for nine days" → tương lai hoàn thành: WILL HAVE BEEN.
 #FSS H
-P Too heavy to be carried down the stairs and too wide to go through the window, ______
+P Too heavy to be carried down the stairs and too wide to go through the window, ______ They did not play either, but they had three small children. Within a week every key had a colored sticker on it, and within a year the youngest could play a song with both hands.
 + the piano was left to the people who bought the house.
 - the family left the piano to the people who bought the house. || Gia đình không "quá nặng để khiêng xuống".
 - the people who bought the house were given the piano. || Người mua nhà không phải vật quá nặng, quá rộng.

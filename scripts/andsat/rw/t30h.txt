@@ -136,7 +136,7 @@ Q Which choice most logically completes the text?
 E Khó có chuyện hai nhóm người ở hai nơi xa nhau cùng gọi ta một kiểu; dễ tin hơn là có một LOẠI vật thể tự nhiên chưa ai biết (sau này gọi là pulsar).
 K "this was a relief" cho biết hướng đi: bớt tin vào "little green men". Thứ gì có nhiều bản ở khắp nơi thì thường là của tự nhiên.
 #BOU X
-P The will, which had been written on the back of a menu and witnessed by two ______ when it was found forty years later behind the piano, to be perfectly legal.
+P The will, which had been written on the back of a menu and witnessed by two ______ when it was found forty years later behind the piano, to be perfectly legal. The restaurant was mentioned in it and received a small sum.
 + waiters, proved,
 - waiters, proved || Phần chèn "when it was found..." đóng bằng phẩy sau "piano" thì phải mở bằng phẩy sau "proved".
 - waiters proved, || Mệnh đề "which..." phải được đóng bằng phẩy sau "waiters".
@@ -144,7 +144,7 @@ P The will, which had been written on the back of a menu and witnessed by two __
 E Hai phần chèn: "which ... two waiters" và "when it was found ... piano". Mỗi phần cần đủ một cặp phẩy: "The will, ..., proved, ..., to be perfectly legal".
 K Bỏ cả hai phần chèn: "The will proved to be perfectly legal". Đếm phẩy: phải có bốn.
 #BOU X
-P There is a silence that means agreement and a silence that means the ______ a good chairman can tell them apart, and a better one, when it suits him, cannot.
+P There is a silence that means agreement and a silence that means the ______ a good chairman can tell them apart, and a better one, when it suits him, cannot. The present one has been in his chair for thirty years and is thought to be a little deaf.
 + opposite;
 - opposite, || Hai mệnh đề độc lập nối chỉ bằng phẩy: comma splice.
 - opposite || Thiếu dấu câu giữa hai mệnh đề.
@@ -152,7 +152,7 @@ P There is a silence that means agreement and a silence that means the ______ a 
 E "a good chairman can tell them apart" là mệnh đề độc lập: chấm phẩy.
 K Phía sau đã có "and" nối hai chủ tịch với nhau; chữ "and" ấy không nối được với vế đầu.
 #BOU H
-P Of the letters that were supposed to have been lost when the ship went down, three were later found in the mail of another ______ had not, it turned out, been on the ship at all.
+P Of the letters that were supposed to have been lost when the ship went down, three were later found in the mail of another ______ had not, it turned out, been on the ship at all. They were in a drawer in the office, still waiting for stamps.
 + ship; the rest
 - ship, the rest || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
 - ship the rest || Thiếu dấu câu giữa hai mệnh đề.
@@ -160,7 +160,7 @@ P Of the letters that were supposed to have been lost when the ship went down, t
 E "the rest had not ... been on the ship at all" là mệnh đề độc lập: chấm phẩy, không có phẩy sau "the rest".
 K "it turned out" đã có cặp phẩy riêng. Đừng thêm phẩy thứ ba giữa chủ ngữ và động từ.
 #BOU X
-P She had gone to the island to study a bird that was thought to be ______ she had found instead, and what made her name, was a beetle that lived in its empty nests.
+P She had gone to the island to study a bird that was thought to be ______ she had found instead, and what made her name, was a beetle that lived in its empty nests. The bird itself turned up six years later in a garden.
 + extinct; what
 - extinct, what || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
 - extinct what || Thiếu dấu câu giữa hai mệnh đề.
@@ -168,7 +168,7 @@ P She had gone to the island to study a bird that was thought to be ______ she h
 E "what she had found instead, and what made her name, was a beetle" là mệnh đề độc lập có chủ ngữ là mệnh đề "what": chấm phẩy.
 K Động từ chính của vế sau là "was". Nhận ra "what she had found instead" là chủ ngữ thì thấy ngay hai mệnh đề độc lập.
 #FSS X
-P Not one of the forty experts to whom the painting was shown, and who between them had written some two hundred books about the painter, ______ willing to say in writing what each had told his neighbor.
+P Not one of the forty experts to whom the painting was shown, and who between them had written some two hundred books about the painter, ______ willing to say in writing what each had told his neighbor. Two of them had told their neighbors that it was a fake.
 + was
 - were || "Not one" là số ít.
 - have been || Số nhiều.
@@ -184,7 +184,7 @@ P Written in a code that he had invented at the age of eleven and never afterwar
 E Thứ "Written in a code" là "his diaries": phải là chủ ngữ ngay sau dấu phẩy.
 K Trong cụm mở đầu có "he had invented", dễ tưởng chủ ngữ là "he". Hỏi lại: cái gì được VIẾT?
 #FSS H
-P By the time the last of the lamps ______ replaced, the first of them will have begun to fail.
+P By the time the last of the lamps ______ replaced, the first of them will have begun to fail. The two men who do the work have been at it for eleven years, and they have asked the town to stop calling it a repair. It is, they say, a way of life.
 + has been
 - will be || Sau "By the time" chỉ tương lai không dùng "will".
 - had been || Quá khứ hoàn thành, không khớp với "will have begun".

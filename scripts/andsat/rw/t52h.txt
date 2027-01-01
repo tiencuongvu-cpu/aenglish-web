@@ -1,0 +1,241 @@
+#WIC H
+P The saints in El Greco's paintings are as tall and thin as candles, and about a century ago a doctor suggested that the painter had a fault in his eyes that stretched whatever he looked at. The suggestion is still repeated. It does not survive a moment's thought. If El Greco had seen a tall thin world, he would have seen his own canvas stretched in the same way, and to match a model he would have painted a figure of ordinary shape. The theory is clever, medical, and quite ______.
++ untenable
+- unoriginal || Không nói lý thuyết sao chép từ ai.
+- unpopular || "The suggestion is still repeated": vẫn còn được nhắc.
+- unintended || Bác sĩ cố ý đưa ra giả thuyết.
+E "does not survive a moment's thought" → không thể ĐỨNG VỮNG (untenable).
+#WIC H
+P In 1887 Albert Michelson and Edward Morley tried to measure how the Earth's motion changed the speed of light. They floated their instrument on a pool of mercury to keep it from shaking, and they took readings at every angle and at different times of day. They found no change worth the name. Michelson thought of the work as a failure. It is now among the most admired experiments in physics, for within twenty years it helped to make room for a new idea of space and time. Seldom has nothing been so ______.
++ consequential
+- predictable || Kết quả làm chính Michelson thất vọng, không ai đoán trước.
+- exhausting || Đoạn nói về ảnh hưởng, không về mệt nhọc.
+- mysterious || Ý chính là tác động: "helped to make room for a new idea".
+E Không tìm thấy gì, vậy mà mở đường cho ý tưởng mới về không gian, thời gian → "nothing" ấy có HỆ QUẢ LỚN.
+#WIC X
+P When John Singer Sargent showed his portrait of Madame Gautreau in Paris in 1884, visitors jeered at it, and her mother begged him to take it down. One strap of the black gown had slipped from her shoulder. Sargent repainted the strap and moved to London. He hung the picture in his own studio, where for thirty years his sitters walked past it. When he sold it at last to a museum, he remarked that it was perhaps the best thing he had done. This does not sound like a man who had been ______.
++ chastened
+- provoked || Bị chọc giận cũng có thể dẫn tới hành động như vậy; câu cần thứ mà cách cư xử của ông BÁC BỎ.
+- misrepresented || Ông không than bị hiểu sai.
+- forgiven || Không nói ai tha thứ; và treo tranh không cho biết điều này.
+E Treo ba mươi năm trong xưởng, gọi là tác phẩm hay nhất → không hề bị dập tắt, không HỐI LỖI (chastened).
+K "does not sound like a man who had been ___": phủ định! Chỗ trống là điều NGƯỢC với sự tự tin. Sửa dây áo và rời Paris khiến ta tưởng ông đã chịu thua; phần sau nói không phải.
+#WIC X
+P A friend who hears that one earthquake measured 6 and another 7 will suppose that the second was slightly worse. On the scale that Charles Richter devised in 1935, each whole number stands for shaking ten times as great as the one before, and for roughly thirty times as much energy. Richter used such a scale because the real figures ran from the trivial to the enormous and would not fit on a page. He succeeded. The numbers are now so small and so well behaved that they have become, for most of the people who read them in a newspaper, rather too ______.
++ reassuring
+- precise || Vấn đề không phải con số quá chính xác.
+- technical || "so small and so well behaved": trông đơn giản, không khó hiểu.
+- alarming || Ngược: 7 chỉ nghe hơi tệ hơn 6.
+E 6 và 7 nghe gần như nhau, mà năng lượng gấp 30 → con số làm người đọc YÊN TÂM quá mức.
+K Hỏi: con số gây HẠI gì cho người đọc báo? Nó khiến trận 7 độ nghe chỉ "slightly worse". "rather too" + từ vốn tích cực (reassuring) tạo ra lời chê.
+#WIC X
+P Generations of textbooks have introduced Jean-Baptiste Lamarck in a single picture: a giraffe stretches its neck to reach a leaf, and its calves are born with longer necks. Lamarck gave the giraffe a few lines. He gave hundreds of pages to the classification of animals without backbones, a phrase that he put into use, and he argued in public that species change, half a century before it was safe to do so. He was wrong about how they change, as was nearly everyone. The giraffe is not a lie about him. It is a ______.
++ caricature
+- compliment || Bức tranh làm ông trông ngớ ngẩn, không phải lời khen.
+- correction || Nó không sửa gì.
+- forgery || Gần với "a lie", đã bị loại: Lamarck có viết về hươu cao cổ thật.
+E Chi tiết có thật nhưng phóng to lên che mất cả sự nghiệp → BIẾM HỌA (caricature).
+K "is not a lie… It is a ___": loại ngay từ đồng nghĩa với lừa dối (forgery). Cần từ chỉ điều CÓ THẬT bị phóng đại. Bằng chứng: "a few lines" so với "hundreds of pages".
+#TSP X
+P The following text is the end of Wallace Stevens's 1921 poem "The Snow Man." The poem has said that one must have "a mind of winter" to look at a frozen landscape and not to think of any misery. / Which is the sound of the land / Full of the same wind / That is blowing in the same bare place // For the listener, who listens in the snow, / And, nothing himself, beholds / Nothing that is not there and the nothing that is.
+Q Which choice best describes the main purpose of the text?
++ To describe a way of perceiving in which the observer adds nothing of his own to what is before him
+- To describe the sadness of a listener who finds that the winter landscape has nothing to offer him || Cả bài nói về việc KHÔNG nghĩ đến nỗi khổ.
+- To suggest that the landscape exists only in the imagination of the person who is listening to it || Ngược: người nghe thấy "Nothing that is not there", tức không tưởng tượng thêm.
+- To contrast the emptiness of the land in winter with the richness of the listener's inner life || Người nghe cũng "nothing himself", không giàu nội tâm.
+E "Nothing that is not there" = không thêm gì của mình vào; "nothing himself" = người nhìn gạt bỏ bản thân.
+K Dịch từng chữ: "beholds nothing that is not there" = chỉ thấy cái CÓ ở đó. Hai từ "nothing" mang hai nghĩa: một là không thêm gì, một là cái trống không có thật của cảnh. Đáp án buồn bã là cái bẫy vì chữ "nothing" nghe buồn.
+#TSP X
+P In the 1720s the astronomer James Bradley noticed that a certain star moved in a small circle every year. He hoped that he was seeing the effect of the Earth's changing position, which would have told him how far away the star was. But the star was always displaced in the wrong direction for that. **A person who walks through rain that is falling straight down must tilt an umbrella forward.** The faster one walks, the more one tilts it. Starlight, Bradley realized, rains on a moving Earth, and a telescope has to be tilted to catch it. He had set out to measure the distance to a star and had found the first direct evidence that the Earth moves.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It offers a familiar experience by which the text then makes Bradley's explanation of a puzzling observation understandable.
+- It offers a familiar experience that the text then shows to be different from what Bradley had observed through his telescope. || Hai việc GIỐNG nhau: ánh sao "rains on a moving Earth".
+- It describes the event that first led Bradley to suspect that he would be able to measure the distance to a star. || Không nói Bradley đi mưa; và hi vọng đo khoảng cách có từ trước.
+- It describes one of the difficulties that Bradley faced when he tried to observe the same star throughout the year. || Mưa là phép so sánh, không phải thời tiết cản trở.
+E Câu in đậm là PHÉP SO SÁNH; hai câu sau nối mưa với ánh sao, ô với kính thiên văn.
+K Câu in đậm đột ngột đổi chủ đề sang mưa: dấu hiệu của phép loại suy. Kiểm tra câu nối lại: "Starlight… rains on a moving Earth". So sánh để làm RÕ hay để chỉ ra KHÁC? Ở đây là làm rõ.
+#CTC X
+P1 Left to itself, the river wandered over the valley in great loops and flooded the farms along it every few years. In the 1930s engineers cut through the loops and gave it a straight channel with stone sides. Water that used to linger for a week is now gone in a day. The farms have been dry ever since, and it would be hard to find a farmer there who wants the old river back.
+P2 A loop in a river is a kind of brake. Take out the loops and the same water runs downhill over a shorter distance, and so it runs faster. It digs into its own bed. It also arrives all at once at whatever lies at the end of the channel. Towns downstream of a straightened river often ask for walls, and then for higher walls, and they do not always know whom they ought to thank.
+Q Based on the texts, how would the author of Text 2 most likely regard the evidence that Text 1 offers of the project's success?
++ As accurate but incomplete, because it comes only from a place that gains from the change and not from places that may bear its cost
+- As unreliable, because farmers who no longer remember the floods cannot say whether the old river was better for their land || Text 2 không nghi ngờ lời nông dân.
+- As accurate but irrelevant, because a river that digs into its own bed will in time flood the farms that lie along its channel || Text 2 nói thị trấn HẠ LƯU chịu lụt, không nói nông trại dọc kênh.
+- As surprising, because a channel that lets water run faster would be expected to leave the farms beside it wetter than before || Nước chảy nhanh hơn thì nông trại khô hơn; Text 2 không thấy lạ.
+E Text 1 chỉ hỏi nông dân TRONG thung lũng. Text 2: nước đổ dồn xuống thị trấn hạ lưu → chi phí nằm ở nơi khác.
+K Text 2 không phủ nhận một chữ nào của Text 1. Khi hai đoạn không mâu thuẫn mà vẫn bất đồng, hãy tìm phần Text 1 KHÔNG nhìn tới (ở đây: hạ lưu). "whom they ought to thank" là giọng mỉa.
+#CID H
+P The following text is from James Joyce's 1916 novel "A Portrait of the Artist as a Young Man." Stephen is a young boy at a boarding school. He turned to the flyleaf of the geography and read what he had written there: himself, his name and where he was. Stephen Dedalus, Class of Elements, Clongowes Wood College, Sallins, County Kildare, Ireland, Europe, The World, The Universe.
+Q What does the text most strongly suggest about Stephen?
++ He is trying to understand his own place within an order that grows larger and larger.
+- He is planning to visit places that are farther and farther away from his school. || Danh sách nói nơi cậu ĐANG ở, không phải nơi muốn đến.
+- He is worried that his geography book will be lost and will not be returned. || Viết tới "The Universe" thì không phải để trả sách.
+- He is confused about whether his school is in Ireland or in another country. || Thứ tự của cậu hoàn toàn đúng.
+E Từ "himself, his name" mở dần ra lớp, trường, làng, nước, thế giới, VŨ TRỤ → tìm chỗ của mình trong cái lớn dần.
+#CID X
+P James Joule claimed in the 1840s that when a falling weight stirs a tank of water, the water grows warmer, and always by the same amount for the same fall. His listeners were polite and unmoved. The warming that he reported was often a fraction of a single degree, and few people in England owned a thermometer that could show it. Joule did. He came from a family of brewers, and a brewer who misjudges the heat of his tanks by a little loses the whole batch. The first men to take him seriously, it has been said, were those who had used instruments as good as his own.
+Q Based on the text, why did Joule's claim at first persuade few people?
++ The effect was too small for most of them to have been able to observe anything like it.
+- They thought that a brewer could not know enough about science to make such a claim. || Nghề bia giải thích vì sao ông ĐO GIỎI; không nói người nghe khinh ông.
+- The amount by which the water grew warmer was not the same each time that he tried. || "always by the same amount for the same fall".
+- He had not explained to them how he had been able to measure such a small change. || Không nói ông giấu cách đo; người ta thiếu dụng cụ để tin.
+E "a fraction of a single degree, and few people… owned a thermometer that could show it" → hiệu ứng quá NHỎ so với dụng cụ của họ.
+K Đáp án bẫy lấy chi tiết thật (brewers) gán cho vai trò sai. Với mỗi chi tiết hãy hỏi: nó giải thích điều gì? Nghề bia → vì sao Joule có nhiệt kế tốt, không phải vì sao người ta nghi ngờ.
+#COT X
+P At the 2004 Olympics, wrestlers and boxers were given red or blue uniforms at random, and the ones in red won somewhat more often. Some writers concluded that wearing red makes an athlete bolder. Psychologist Karin Vogel contends that the color works on the referees and not on the athletes.
+Q Which finding, if true, would most directly support Vogel's contention?
++ Referees who were shown a recorded match gave more points to the wrestler in red, and when the colors in the recording were exchanged by computer, they gave more points to the other wrestler.
+- Referees who were shown a recorded match in black and white gave about the same number of points to each wrestler as the referees at the match itself had given. || Nếu vậy thì màu KHÔNG ảnh hưởng trọng tài.
+- Wrestlers who were given red uniforms said before the match that they expected to win more often than wrestlers who were given blue uniforms did. || Ủng hộ giả thuyết vận động viên táo bạo hơn.
+- Wrestlers in red won more often than wrestlers in blue did in close matches, but not in matches in which one wrestler was much stronger than the other. || Cả hai giả thuyết đều đoán được điều này.
+E Cùng một trận đã QUAY SẴN (vận động viên không đổi), chỉ đổi màu → điểm đổi theo màu → ảnh hưởng nằm ở trọng tài.
+K Muốn tách A (vận động viên) khỏi B (trọng tài), hãy giữ A cố định. Băng ghi hình làm đúng điều đó. Đáp án thứ tư nghe hợp lý nhưng hợp với cả hai bên nên không phân biệt được.
+#COT H
+P "The Scholar-Gipsy" is an 1853 poem by Matthew Arnold about a student who is said to have left Oxford long ago to live with a band of wanderers. In the poem, Arnold warns the student to stay away from the people of Arnold's own time, whom he regards as worn out by having too many purposes at once: ______
+Q Which quotation from "The Scholar-Gipsy" most effectively illustrates the claim?
++ "With its sick hurry, its divided aims, / Its heads o'ertax'd, its palsied hearts, was rife— / Fly hence, our contact fear!"
+- "Thou waitest for the spark from heaven! and we, / Light half-believers of our casual creeds," || Nói về thiếu đức tin, không nói về quá nhiều mục đích.
+- "Go, for they call you, shepherd, from the hill; / Go, shepherd, and untie the wattled cotes!" || Lời gọi người chăn cừu ở đầu bài.
+- "And near me on the grass lies Glanvil's book— / Come, let me read the oft-read tale again!" || Nói về cuốn sách kể chuyện.
+E "divided aims" = quá nhiều mục đích; "sick hurry", "heads o'ertax'd" = kiệt sức; "Fly hence" (hãy chạy khỏi đây) = lời cảnh báo tránh xa → đúng cả nhận định.
+#COQ X
+P An engineer designed an artificial hand that could hold an object in any of eighteen ways, and she was puzzled when people who had received it went back to older hands. She asked twenty people to use each of three hands for a month. She decided that the next hand she designed would offer fewer grips and not more, because ______
+T Artificial Hands After One Month of Use
+R Model | Grips available | Average grips used each day | Average hours worn each day | Average seconds to change grip
+R A | 2 | 2 | 9.5 | 0.4
+R B | 6 | 4 | 9.1 | 0.9
+R C | 18 | 4 | 4.2 | 3.1
+Q Which choice most effectively uses data from the table to complete the text?
++ people used no more grips each day with Model C than with Model B, and they took longer to change grips and wore the hand for fewer than half as many hours.
+- people wore Model A for an average of 9.5 hours each day, which was longer than they wore Model B or Model C, and it took them only 0.4 second to change grips. || Khen mẫu A, nhưng A chỉ có 2 kiểu cầm được dùng; không cho thấy kiểu THÊM của C là vô ích.
+- people used an average of 4 grips each day with both Model B and Model C, which is twice as many as they used each day with Model A. || Nghe như nhiều kiểu cầm thì có lợi; không nêu cái giá phải trả.
+- people took 3.1 seconds to change grips with Model C, although it offered eighteen grips and they wore it for an average of 4.2 hours each day. || Không so với mẫu nào nên không biết 3,1 hay 4,2 là tốt hay xấu.
+E Thêm 12 kiểu cầm mà số kiểu DÙNG vẫn là 4 → không lợi; lại chậm hơn (3,1 so với 0,9) và ít đeo hơn (4,2 < nửa của 9,1) → có hại.
+K Quyết định "ít hơn, không nhiều hơn" cần hai chân: kiểu thêm KHÔNG đem lại gì + kiểu thêm CÓ giá phải trả. So B với C vì chúng khác nhau chủ yếu ở số kiểu. Kiểm: nửa của 9,1 là 4,55 > 4,2.
+#INF H
+P The tallest stone ever raised by the people of Axum, in Ethiopia, was thirty-three meters high and weighed more than five hundred tons. It lies in five pieces on the ground. Like the others near it, it was carved all the way around to look like a tower of many floors, with false doors and windows. The others stand on deep foundations. The base of this one went no more than a few meters into the earth, and its broken top lies across the roof of a tomb that it crushed when it fell. No repairs were ever made to the tomb, though those beside it were used for many years. Archaeologists therefore think it likely that the great stone ______
+Q Which choice most logically completes the text?
++ fell while it was being raised or soon afterward.
+- had been carved by a different people from the others. || "Like the others near it": cùng kiểu chạm.
+- stood for centuries before an earthquake threw it down. || Chân quá nông, và ngôi mộ không được sửa dù mộ bên cạnh còn dùng nhiều năm.
+- was pulled down by builders who wanted to use the tomb. || Nó đè nát ngôi mộ; không ai dùng mộ ấy nữa.
+E Chân nông → khó đứng lâu; mộ bị đè không hề được sửa trong khi các mộ cạnh còn dùng → đổ SỚM, khi dựng hoặc ngay sau đó.
+#INF X
+P It is said that women buy more lipstick when times are hard, because it is a cheap treat when larger ones are out of reach. The idea became popular in 2001, when the economy shrank and one company's lipstick sales rose by a tenth. An economist who looked at sales over seventy years found that they had risen in some hard years and fallen in others, and that the largest increases of all had come in good years, usually when new colors were introduced. The year 2001 had new colors too. She did not accuse anyone of inventing the figures. The trouble, she said, was that people had looked for an explanation of 2001 before asking ______
+Q Which choice most logically completes the text?
++ whether lipstick sales usually behaved in that way when the economy shrank.
+- whether the company had reported its lipstick sales correctly in that year. || "She did not accuse anyone of inventing the figures."
+- whether women bought other cheap treats as well as lipstick in that year. || Không phải điều bà tìm ra khi xem bảy mươi năm số liệu.
+- whether the economy had in fact shrunk as much as people thought in that year. || Không ai nghi ngờ việc kinh tế đi xuống.
+E Bà xem 70 năm: năm khó khăn lúc tăng, lúc giảm → không có quy luật. Người ta giải thích MỘT năm trước khi hỏi đó có phải quy luật không.
+K "before asking ___" = câu hỏi mà chính nhà kinh tế đã trả lời bằng số liệu bảy mươi năm. Hỏi ngược: bà đã kiểm tra điều gì? Năm khó khăn thì son có luôn tăng không.
+#BOU H
+P George Mallory was last seen on June 8, 1924, a few hundred meters below the top of Mount Everest and still climbing. His body was found in ______ the camera that he is thought to have been carrying, which might show whether he had reached the summit, was not with him.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ 1999;
+- 1999, || Hai câu đủ chỉ nối bằng phẩy → comma splice.
+- 1999 || Hai câu dính nhau, không có dấu.
+- 1999, that || "that" không nối được câu này; cấu trúc hỏng.
+E "His body was found in 1999" và "the camera… was not with him" là hai câu đủ → chấm phẩy.
+#BOU X
+P The painter Rufino Tamayo, who as a boy had sold fruit in the markets of Mexico City, filled his pictures with ______ not because he was hungry, he liked to say, but because nothing else he knew was that red.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ watermelons,
+- watermelons; || Sau chấm phẩy phải là câu đủ; "not because…" không phải.
+- watermelons. || Phần sau thành câu cụt.
+- watermelons, they were || "they were not because" vô nghĩa, và là comma splice.
+E "not because… but because…" là phần bổ nghĩa, không phải câu đủ → chỉ cần dấu phẩy.
+K Đừng để độ dài đánh lừa: phần sau rất dài, có cả "he was hungry", "he liked to say", nhưng mọi chủ ngữ đều nằm trong mệnh đề phụ "because". Không có mệnh đề chính → không được dùng chấm phẩy hay chấm.
+#BOU H
+P Dancing masters in London and Paris, who in the 1840s were suddenly asked by everyone for lessons in the ______ had in many cases never seen it danced, and they made up what they did not know. Few of their pupils ever discovered this.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ polka,
+- polka || Mệnh đề "who…" mở bằng phẩy thì phải đóng bằng phẩy.
+- polka; || Chấm phẩy cắt chủ ngữ khỏi động từ "had".
+- polka, they || Chủ ngữ bị lặp: "Dancing masters…, they had".
+E "Dancing masters…, who… polka, had… never seen": mệnh đề chen giữa cần đủ HAI dấu phẩy.
+#BOU X
+P A velvet worm hunts at night by shooting two jets of glue from the sides of its head. The jets swing back and forth as they fly and fall across the victim like a net, but the animal does not aim ______ the waving is caused by the soft nozzles, which whip about by themselves as the liquid rushes out.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ them:
+- them, || Hai câu đủ chỉ nối bằng phẩy → comma splice.
+- them, and, || Không có lý do đặt phẩy sau "and".
+- them; because || Sau chấm phẩy phải là câu đủ; "because the waving is…" là mệnh đề phụ.
+E Câu đủ + câu đủ giải thích (không phải con vật điều khiển; do vòi mềm) → dấu hai chấm.
+K Câu này có bốn động từ nên dễ rối. Tách: vế trước kết ở "does not aim them" (đủ), vế sau bắt đầu ở "the waving is caused" (đủ) và trả lời "vì sao". Giải thích → hai chấm.
+#FSS H
+P Millet, together with several other small grains that were once eaten all over dry Asia and Africa, ______ to be thought of as food for the poor, and as families grew richer they gave it up for rice and wheat.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ has come
+- have come || "together with…" không làm chủ ngữ thành số nhiều; chủ ngữ là "Millet".
+- are coming || Cũng là số nhiều.
+- coming || Câu thiếu động từ chính.
+E Chủ ngữ "Millet" (số ít); "together with several other small grains…" chỉ là cụm chen → has come. Đại từ "it" phía sau cũng báo số ít.
+#FSS X
+P Having neither true roots nor any tubes to carry water from one part to another, ______ It drinks through its whole surface, and it can do this only where the ground is hardly ever dry. Most liverworts are therefore found beside streams and on shaded banks.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ a liverwort cannot grow tall.
+- a liverwort's height is limited. || Cụm "Having…" sẽ bổ nghĩa cho "height", không phải cây.
+- it is impossible for a liverwort to grow tall. || "it" là chủ ngữ giả, không "có rễ" được.
+- there is a limit to how tall a liverwort can grow. || "there" không thể là thứ không có rễ.
+E Cái gì không có rễ, không có ống dẫn? Chính CÂY rêu tản → "a liverwort" đứng ngay sau phẩy.
+K Cẩn thận với sở hữu cách: "a liverwort's height" có chữ liverwort nhưng chủ ngữ là "height". Câu sau "It drinks" cũng cần một danh từ số ít là cây để trỏ về.
+#FSS H
+P Albert Bierstadt's paintings of the Rocky Mountains were so large and so bright that visitors paid to see them one at a time, in a dark room, as they ______ a play. By 1890 the fashion had passed, and a committee of his fellow artists refused to send one of his pictures to a fair in Paris.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ would have paid to see
+- will have paid to see || Tương lai hoàn thành không hợp bối cảnh quá khứ.
+- have paid to see || Hiện tại hoàn thành không hợp với chuỗi quá khứ "were… paid".
+- would have been paid to see || Bị động: khách ĐƯỢC TRẢ tiền để xem, sai nghĩa.
+E So sánh với một tình huống tưởng tượng ở quá khứ: "trả tiền như họ sẽ trả để xem một vở kịch" → would have paid.
+#TRA H
+P The first corkscrews were probably made by gunsmiths. Soldiers of the 1600s carried a twist of sharp wire on the end of a rod, with which they pulled out a bullet that had stuck in the barrel of a gun. A cork in the neck of a bottle presents almost exactly the same problem. ______ when wine began to be sold in bottles that were tightly corked, no one needed to invent a tool for opening them.
+Q Which choice completes the text with the most logical transition?
++ Thus,
+- Otherwise, || Nghĩa "nếu không thì" làm ngược lý luận.
+- Nevertheless, || Câu sau là hệ quả, không phải nhượng bộ.
+- Conversely, || Không có hai vế đảo ngược nhau.
+E Dụng cụ đã có sẵn, vấn đề y hệt → DO ĐÓ không cần phát minh: Thus.
+#TRA X
+P The flower of the giant water lily opens white at dusk, warm and smelling of pineapple, and beetles crowd into it. Before morning it closes on them. They are not harmed, and they spend the next day eating in the dark, while the flower turns from white to pink, loses its smell, and covers them with pollen. At dusk it opens again. ______ the beetles, which a day earlier could not be kept out, have no reason to stay, and they fly off to another flower that is white.
+Q Which choice completes the text with the most logical transition?
++ Now
+- Still, || "Still" báo điều trái với mong đợi; bọ bay đi là hợp lẽ vì hoa đã hết mùi.
+- In short, || Câu sau kể bước tiếp theo, không tóm tắt.
+- Instead, || Không có phương án nào bị thay thế ở câu trước.
+E "a day earlier could not be kept out" ↔ BÂY GIỜ không còn lý do ở lại: từ nối thời gian đối chiếu hai buổi tối.
+K Các dấu mốc thời gian "at dusk", "Before morning", "the next day", "a day earlier" cho biết đoạn đi theo trình tự. Từ nối đúng phải làm tiếp việc đánh mốc ấy, không phải nối luận điểm.
+#TRA H
+P Ibn Sina finished his "Canon of Medicine" in Persia around 1025. It arranged all that was known about illness and treatment in five books, with such good order that a doctor could find what he wanted in a moment. It was translated into Latin in the next century. Doctors in Europe who disagreed with much of what it said went on using it until the 1600s. ______ it was not because the book was always right that it lasted so long, but because it was so easy to use.
+Q Which choice completes the text with the most logical transition?
++ Evidently,
+- Regardless, || Câu sau là kết luận rút ra từ câu trước, không gạt bỏ nó.
+- Meanwhile, || Không nói việc xảy ra song song.
+- Additionally, || Không phải thêm một dữ kiện; đó là suy luận.
+E Người không đồng ý vẫn dùng → RÕ RÀNG sách sống lâu không phải vì luôn đúng: câu sau là điều suy ra.
+#SYN H
+N Ibn al-Haytham, who is also called Alhazen, wrote his "Book of Optics" in Cairo in the early 1000s.
+N Many Greek writers had believed that the eye sends out rays that touch the things it sees.
+N Alhazen pointed out that looking at the sun hurts the eye.
+N He argued that light travels from objects into the eye.
+N He tested how light behaves by letting it pass through a small hole into a dark room.
+Q The student wants to present Alhazen's argument along with an observation that supports it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Alhazen argued that light travels from objects into the eye, pointing out that looking at the sun hurts.
+- Many Greek writers had believed that the eye sends out rays, but Alhazen argued that light travels from objects into the eye. || Có lập luận nhưng thiếu quan sát ủng hộ.
+- Alhazen, who wrote his "Book of Optics" in Cairo, pointed out that looking at the sun hurts the eye and tested how light behaves in a dark room. || Có quan sát nhưng không nêu lập luận nào.
+- In his "Book of Optics," Alhazen described the belief of many Greek writers that the eye sends out rays that touch the things it sees. || Nêu quan điểm của người khác.
+E Hai phần: lập luận (ánh sáng từ vật VÀO mắt) + quan sát (nhìn mặt trời thì đau mắt).
+#SYN X
+N On a hyperbolic plane, a kind of curved surface, lines that start out side by side spread farther and farther apart.
+N For many years, mathematicians had only fragile paper models of it.
+N In 1997 Daina Taimina, a mathematician, crocheted a model out of yarn.
+N She added extra stitches to each row at a steady rate.
+N A crocheted model can be folded, stretched, and handled by students.
+N Sea slugs and some kinds of lettuce have ruffled edges with the same kind of shape.
+Q The student wants to explain to an audience of mathematics teachers the advantage of Taimina's models over earlier ones. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Earlier models of a hyperbolic plane were made of paper and were fragile, but Taimina's, which are crocheted out of yarn, can be folded, stretched, and handled by students.
+- In 1997 Taimina, a mathematician, crocheted a model of a hyperbolic plane out of yarn by adding extra stitches to each row at a steady rate. || Nói CÁCH LÀM, không nêu lợi thế.
+- A hyperbolic plane, on which lines that start out side by side spread farther and farther apart, has the same kind of shape as the ruffled edge of a sea slug or a lettuce leaf. || Giải thích hình dạng, không nhắc mô hình.
+- Until Taimina crocheted a model out of yarn in 1997, mathematicians who wanted a model of a hyperbolic plane had for many years only had models made of paper. || Nêu cái mới nhưng không nói paper kém ở đâu, yarn hơn ở đâu.
+E "advantage… over earlier ones" = so sánh: giấy MỎNG MANH ↔ len gấp, kéo, cầm được; và hợp với GIÁO VIÊN vì học sinh cầm được.
+K Gạch ba yêu cầu: người nghe (giáo viên), lợi thế, so với mô hình cũ. Đáp án thứ tư có "cũ – mới" nhưng không có chữ nào cho biết tốt hơn. Nêu khác biệt chưa phải nêu lợi thế.

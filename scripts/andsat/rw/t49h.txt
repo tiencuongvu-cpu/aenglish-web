@@ -132,14 +132,14 @@ P A drumlin is a smooth hill shaped like half an egg, with its steeper end towar
 - from, so that || "so that a traveler… needs" đổi thành mục đích của ngọn đồi, sai nghĩa và sai cấu trúc.
 E Hai câu độc lập liên quan chặt → dấu chấm phẩy.
 #BOU H
-P Jose Clemente Orozco, who had lost his left hand as a young ______ covered more than a thousand square meters of wall with paint, much of it while standing on a narrow board under a ceiling.
+P Jose Clemente Orozco, who had lost his left hand as a young ______ covered more than a thousand square meters of wall with paint, much of it while standing on a narrow board under a ceiling. Visitors to Guadalajara still lie down on benches to look up at it.
 + man,
 - man, and || "and covered" biến câu thành thiếu động từ chính cho chủ ngữ.
 - man— || Mở bằng phẩy, đóng bằng gạch ngang: không khớp.
 - man || Thiếu dấu phẩy đóng mệnh đề "who…".
 E "who had lost… man" là phần chen: mở phẩy, đóng phẩy; động từ chính: covered.
 #BOU X
-P What the first map of the sea floor of the Atlantic ______ was not a smooth plain, as had been taught, but a chain of mountains with a valley running down the middle of it.
+P What the first map of the sea floor of the Atlantic ______ was not a smooth plain, as had been taught, but a chain of mountains with a valley running down the middle of it. Few believed it until a second map, of another ocean, showed the same thing.
 + revealed
 - revealed, || Không đặt dấu phẩy giữa chủ ngữ và động từ.
 - revealed: || Hai chấm cắt chủ ngữ khỏi "was".
@@ -147,7 +147,7 @@ P What the first map of the sea floor of the Atlantic ______ was not a smooth pl
 E Cả cụm "What the first map… revealed" là CHỦ NGỮ của "was" → không có dấu câu.
 K Gặp câu bắt đầu bằng "What…", tìm động từ chính trước: "was". Mọi thứ đứng trước nó là chủ ngữ, nên giữa hai phần không được có một dấu lẻ nào.
 #BOU X
-P The committee wrote to three ______ the widow of the composer, who had his letters; the pianist for whom he had written the sonata; and the publisher, who had printed it with a page missing.
+P The committee wrote to three ______ the widow of the composer, who had his letters; the pianist for whom he had written the sonata; and the publisher, who had printed it with a page missing. No two of them could bear to be in the same room.
 + people:
 - people; || Danh sách đã dùng chấm phẩy giữa các mục; mở danh sách phải dùng hai chấm.
 - people, || Dấu phẩy không báo được danh sách có chấm phẩy, và làm lẫn các mục.
@@ -170,7 +170,7 @@ P Had the clerk who copied the will noticed that a line was missing, the house b
 E "Had the clerk… noticed" = If the clerk had noticed → mệnh đề chính: WOULD HAVE GONE.
 K Đảo ngữ "Had + chủ ngữ + p.p." là điều kiện loại 3. Kiểm lại với vế song song ở cuối: "would never have begun".
 #FSS H
-P Neither praised in her lifetime nor entirely forgotten after it, ______ in the letters of other writers, who mention her as one mentions a good road that few people take.
+P Neither praised in her lifetime nor entirely forgotten after it, ______ in the letters of other writers, who mention her as one mentions a good road that few people take. A small press has now printed her work again, and the first review asked why nobody had told us.
 + the poet survived
 - the poet's reputation survived || "praised in her lifetime" phải nói về người, không phải "reputation".
 - the letters preserved the poet || Người ta không nói "letters" được khen khi còn sống.

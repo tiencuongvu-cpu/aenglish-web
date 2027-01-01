@@ -137,7 +137,7 @@ P The inventor of the birdcage elevator was less proud of his machine than of it
 E Chủ ngữ: "to make that person believe [, while..., ] that nothing at all was happening"; động từ chính "was".
 K Có hai chữ "was": cái đầu thuộc mệnh đề "that nothing at all was happening", cái sau là động từ chính. Giữa chúng không có dấu.
 #BOU H
-P Two kinds of visitor come to the battlefield. The first wants to know where the general ______ the second, who has usually lost somebody in another war, wants to know where the others did.
+P Two kinds of visitor come to the battlefield. The first wants to know where the general ______ the second, who has usually lost somebody in another war, wants to know where the others did. The guide answers the second one first.
 + stood;
 - stood? || Câu hỏi gián tiếp không dùng dấu hỏi.
 - stood, || Dấu phẩy không nối được hai câu độc lập.
@@ -152,14 +152,14 @@ P Of the two hundred letters that the sisters exchanged during the years when on
 E Cụm giới từ mở đầu (có mệnh đề quan hệ rất dài) + dấu phẩy + "only one mentions politics".
 K Tìm động từ chính: "mentions". Mọi thứ trước "only one" chỉ là phần mở đầu.
 #BOU H
-P The rules of the silent retreat were printed on a single card, and the last of them gave the most ______ guests were not to write notes to one another about how quiet it was.
+P The rules of the silent retreat were printed on a single card, and the last of them gave the most ______ guests were not to write notes to one another about how quiet it was. A box of them is kept in the office, and the monks read it aloud at their summer dinner.
 + trouble:
 - trouble, || Dấu phẩy không nối được hai câu độc lập.
 - trouble || Hai câu dính liền.
 - trouble, which || "which guests were not to write..." không thành mệnh đề đúng.
 E Câu sau nói rõ quy định ấy là gì: dấu hai chấm.
 #FSS X
-P Among the objects that were recovered from the emperor's tomb ______ and a set of bamboo strips on which a cook had written what was to be served.
+P Among the objects that were recovered from the emperor's tomb ______ and a set of bamboo strips on which a cook had written what was to be served. The guests at the meal had been given their places, and the emperor had been given the largest spoon. It is the only recipe of the period that has come down to us.
 + were a jar of dried beans, still sealed,
 - a jar of dried beans, still sealed, || Thiếu động từ chính: câu không có vị ngữ.
 - there being a jar of dried beans, still sealed, || "being" không phải động từ chia thì.
@@ -167,14 +167,14 @@ P Among the objects that were recovered from the emperor's tomb ______ and a set
 E Đảo ngữ: "Among the objects... were a jar... and a set...": sau cụm nơi chốn là động từ rồi chủ ngữ.
 K Cụm "Among..." đứng đầu không phải chủ ngữ. Tìm xem đáp án nào đem lại một động từ chia thì.
 #FSS H
-P The fox that the children had been feeding all winter, together with four cubs that nobody had known about, ______ out from under the porch on the first warm morning of the year.
+P The fox that the children had been feeding all winter, together with four cubs that nobody had known about, ______ out from under the porch on the first warm morning of the year. She looked at each of them in turn, and then she led her family across the garden.
 + came
 - coming || Không phải động từ chia thì: câu thiếu vị ngữ.
 - have come || Chủ ngữ "The fox" số ít; và mốc thời gian quá khứ cần quá khứ đơn.
 - to come || Nguyên mẫu không làm vị ngữ chính.
 E Chủ ngữ "The fox" + mốc quá khứ "on the first warm morning" → "came".
 #FSS X
-P The letter of thanks that the two explorers sent to the king was written by the younger, who had a better hand. In it, the older of the two asks to be forgiven for ______ no gold.
+P The letter of thanks that the two explorers sent to the king was written by the younger, who had a better hand. In it, the older of the two asks to be forgiven for ______ no gold. The king is said to have read it twice, and he never sent an answer.
 + their having found
 - they having found || Sau giới từ "for", chủ ngữ của danh động từ ở dạng sở hữu: "their".
 - them to have found || Cấu trúc "for them to have found" không đi với "forgiven for".

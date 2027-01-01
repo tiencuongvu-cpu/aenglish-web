@@ -121,49 +121,49 @@ Q Which choice most logically completes the text?
 - the sight of laughing people. || Ông vẫn vẽ họ.
 E "he had enough money and more than enough fame": không phải vì TIỀN hay DANH.
 #BOU E
-P Cheddar cheese takes its name from a village in the west of ______ used to be left in the cool caves there until it was ready to eat.
+P Cheddar cheese takes its name from a village in the west of ______ used to be left in the cool caves there until it was ready to eat. The caves stay cool and damp all year, so the cheese dries slowly. Today cheese of this kind is made in factories all over the world.
 + England. It
 - England, it || Dấu phẩy không nối được hai câu độc lập.
 - England it || Hai câu dính liền.
 - England and, it || Dấu phẩy sau "and" sai.
 E Hai câu độc lập → dấu chấm.
 #BOU E
-P In a square dance, four couples stand in a ______ a caller tells them what to do next.
+P In a square dance, four couples stand in a ______ a caller tells them what to do next. The dancers listen to the words and the music at the same time. Nobody has to remember the whole dance, and beginners are welcome. If one couple turns the wrong way, everyone laughs and starts again.
 + square, and
 - square, || Dấu phẩy không nối được hai câu độc lập.
 - square and, || Dấu phẩy phải đứng trước "and".
 - square || Hai câu dính liền.
 E Hai câu độc lập + "and" → dấu phẩy trước "and".
 #BOU M
-P The javelin that athletes throw today was changed in ______ throws had become so long that they were landing near the people watching.
+P The javelin that athletes throw today was changed in ______ throws had become so long that they were landing near the people watching. The new one has its weight closer to the front, so it comes down sooner and its point sticks in the ground. Athletes needed time to get used to it.
 + 1986 because
 - 1986. Because || "Because..." đứng một mình là mảnh câu.
 - 1986; because || Dấu chấm phẩy cần hai câu độc lập.
 - 1986: because || Dấu hai chấm không đứng trước "because" mở mệnh đề phụ.
 E Mệnh đề "because" đứng sau → không cần dấu câu.
 #BOU M
-P The painter James Whistler called his famous picture of his mother "Arrangement in Grey and Black No. 1," ______ hardly anyone uses today.
+P The painter James Whistler called his famous picture of his mother "Arrangement in Grey and Black No. 1," ______ hardly anyone uses today. He wanted people to look at the shapes and colors in it and not to wonder about her. They have wondered about her ever since.
 + a title that
 - it is a title that || Tạo hai câu độc lập nối bằng dấu phẩy.
 - a title, that || Không dùng dấu phẩy trước "that".
 - this title || Tạo hai câu độc lập nối bằng dấu phẩy.
 E Cụm danh từ "a title that..." bổ sung cho tên tranh.
 #FSS E
-P The man who taught my brothers to swim ______ in a small house beside the river, and his dog still barks at every boat.
+P The man who taught my brothers to swim ______ in a small house beside the river, and his dog still barks at every boat. He is past eighty now. Every summer a few of the people whom he taught row over to see him with their own children.
 + lives
 - live || Chủ ngữ "The man" số ít.
 - are living || "are" đi với số nhiều.
 - living || Không phải động từ chia thì.
 E Chủ ngữ "The man" số ít → "lives"; "my brothers" chỉ nằm trong mệnh đề "who".
 #FSS E
-P Yesterday, the ticket machine at the station was out of order. A woman in a red hat ______ everyone in the line to get on the train and pay at the other end.
+P Yesterday, the ticket machine at the station was out of order. A woman in a red hat ______ everyone in the line to get on the train and pay at the other end. At the next station they all did as she had said, and only one of them forgot.
 + told
 - tells || "Yesterday" cần quá khứ.
 - will tell || Tương lai, trái với "Yesterday".
 - has told || Hiện tại hoàn thành không đi với "Yesterday".
 E "Yesterday", "was" → quá khứ đơn "told".
 #FSS M
-P My neighbors bought an old upright piano at a sale. They keep it in the garage, and on Sundays their daughter opens the big door and plays ______ for anyone who happens to be passing.
+P My neighbors bought an old upright piano at a sale. They keep it in the garage, and on Sundays their daughter opens the big door and plays ______ for anyone who happens to be passing. Last week a bus driver stopped his bus to listen.
 + it
 - them || "an old upright piano" số ít.
 - one || "one" là một cây đàn bất kỳ, không phải cây đã nói.
@@ -177,7 +177,7 @@ P A giant tortoise can live for more than a hundred years. It walks slowly, eats
 - in other words, || Không phải nói lại.
 E Rùa chậm, sống lâu ↔ chuột chù vội, chết sớm: TRÁI NGƯỢC.
 #TRA E
-P To make sauerkraut, first cut a cabbage into very thin pieces. Rub salt into it until it is wet. ______ press it down in a jar, cover it, and leave it alone for a month.
+P To make sauerkraut, first cut a cabbage into very thin pieces. Rub salt into it until it is wet. ______ press it down in a jar, cover it, and leave it alone for a month. You will have something sour, crisp, and very good.
 + Then
 - However, || Không có gì trái ngược.
 - Instead, || Không thay thế bước trước.
@@ -195,6 +195,8 @@ N Nelson Mandela was born in South Africa in 1918.
 N He spent twenty-seven years in prison.
 N He was freed in 1990.
 N He became president of South Africa in 1994.
+N For much of that time he was held on Robben Island.
+N He shared the Nobel Peace Prize in 1993.
 Q The student wants to tell how long Mandela was in prison. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Nelson Mandela spent twenty-seven years in prison before he was freed in 1990.
 - Nelson Mandela, who was freed from prison in 1990, was born in South Africa. || Không nói bao lâu.

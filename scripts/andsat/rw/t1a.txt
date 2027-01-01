@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Feld's hypothesis?
 - Many bird species in cities have larger populations than they did fifty years ago. || Không liên quan tới cao độ tiếng hát.
 E Giả thuyết: cao độ tăng VÌ tiếng xe. Bằng chứng mạnh nhất giữ nguyên yếu tố thành phố, chỉ thay đổi mức tiếng xe, và cho thấy cao độ thay đổi theo.
 #COT M
-P "The Orchard Wall" is a 1911 poem by an imagined writer, E. M. Harrow. In the poem, the speaker presents the wall as something that brings two neighbors together rather than keeping them apart: ______
+P Stone walls divide many old farms, and every spring some of the stones have to be put back. "The Orchard Wall" is a 1911 poem by an imagined writer, E. M. Harrow. In the poem, the speaker presents the wall as something that brings two neighbors together rather than keeping them apart: ______
 Q Which quotation from "The Orchard Wall" most effectively illustrates the claim?
 + "Each spring we meet along its length to mend / what frost has moved, and part as friend from friend."
 - "The stones are gray, and older than the farm; / the moss upon them keeps the mortar warm." || Chỉ tả bức tường, không có hai người hàng xóm.
@@ -126,7 +126,7 @@ P The mountains in this region are so steep that plants in one valley may differ
 - valleys. And || Tách thành câu mới nhưng câu sau thiếu chủ ngữ.
 E Hai động từ collected và stored dùng chung một chủ ngữ. Nối hai vị ngữ bằng "and" thì không cần dấu câu.
 #BOU M
-P Divers often call reefs the rain forests of the sea, and the comparison is a fair one. Coral reefs cover less than one percent of the ocean ______ they support roughly a quarter of all known marine species.
+P Divers often call reefs the rain forests of the sea, and the comparison is a fair one. Coral reefs cover less than one percent of the ocean ______ they support roughly a quarter of all known marine species. Fish hide among the branches, and smaller animals live in every crack.
 + floor, yet
 - floor yet, || Dấu phẩy phải đứng TRƯỚC liên từ yet.
 - floor, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy (comma splice).
@@ -147,14 +147,14 @@ P Most visitors give little thought to the color of their clothes, but a color c
 - dye. || Phần sau trở thành câu cụt, không có động từ chính.
 E Trước chỗ trống là câu hoàn chỉnh; phần sau nêu đích danh loại thuốc nhuộm. Dấu hai chấm dùng để giới thiệu điều vừa hứa hẹn.
 #FSS E
-P For years, anyone who wanted to see the oldest plans of the harbor had to make an appointment and wear gloves. The collection of maps in the basement archives ______ been scanned and is now available online.
+P For years, anyone who wanted to see the oldest plans of the harbor had to make an appointment and wear gloves. The collection of maps in the basement archives ______ been scanned and is now available online. Visitors can enlarge any sheet on a screen and read the smallest notes along its edges.
 + has
 - have || Hòa hợp nhầm với maps hoặc archives.
 - are || Sai cả số lẫn cấu trúc với been.
 - were || Số nhiều, và không đi với been.
 E Chủ ngữ là "The collection" (số ít); "of maps in the basement archives" chỉ là phần bổ nghĩa.
 #FSS M
-P Every autumn, millions of butterflies leave Canada for the mountains of Mexico. A group of universities has begun a project that will follow them along the way. Having studied the migration of monarch butterflies for two decades, ______
+P Every autumn, millions of butterflies leave Canada for the mountains of Mexico. A group of universities has begun a project that will follow them along the way. Having studied the migration of monarch butterflies for two decades, ______ She already knew most of the places where the butterflies stop to rest.
 + biologist Lena Ortiz was well prepared to lead the new tracking project.
 - the new tracking project was led by biologist Lena Ortiz. || Dự án không thể "nghiên cứu suốt hai thập kỷ".
 - the leadership of the new tracking project went to biologist Lena Ortiz. || Vai trò lãnh đạo không phải là người nghiên cứu.
@@ -204,6 +204,7 @@ N Mangroves are trees that grow along tropical coasts.
 N Their dense roots slow waves and trap sediment.
 N Seagrass meadows grow underwater in shallow coastal areas.
 N Seagrass leaves slow currents, and seagrass roots hold sediment in place.
+N Many young fish shelter among the roots of mangroves.
 Q The student wants to emphasize a similarity between mangroves and seagrass meadows. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Both mangroves and seagrass meadows slow moving water and help keep coastal sediment in place.
 - Mangroves are trees, whereas seagrass meadows grow underwater in the shallow parts of many coastal areas. || Đây là điểm KHÁC nhau.

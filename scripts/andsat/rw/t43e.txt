@@ -75,7 +75,7 @@ Q According to the text, why did the next runner run beside the one who had arri
 - He needed to check that the message had been written down. || "without writing": không có chữ viết.
 E "ran beside him for a short way, and learned the message by heart": để NGHE và THUỘC lời nhắn.
 #COT M
-P At many schools, children throw away most of the vegetables that they are given at lunch. Teacher and researcher Anneke Dahl claims that children are more willing to eat vegetables if they have helped to grow them.
+P At many schools, children throw away most of the vegetables that they are given at lunch. Some of these meals are paid for by the city. Teacher and researcher Anneke Dahl claims that children are more willing to eat vegetables if they have helped to grow them.
 Q Which finding, if true, would most directly support Dahl's claim?
 + Children who had worked in a school garden ate more of the carrots at lunch than children who had not.
 - Children who had worked in a school garden ate fewer of the carrots at lunch than children who had not. || Ngược với giả thuyết.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Dahl's claim?
 - Children who had worked in a school garden said that they liked working outdoors more than in a classroom. || Nói về chỗ học, không nói về việc ăn rau.
 E "grow them" → làm vườn; "more willing to eat" → ăn NHIỀU cà rốt hơn.
 #COT M
-P "Sonnet 27" is a 1609 poem by William Shakespeare. A student claims that the speaker's mind stays busy at night even when his body is at rest.
+P "Sonnet 27" is a 1609 poem by William Shakespeare. A student claims that the speaker's mind stays busy at night even when his body is at rest. He has gone to bed tired after a long journey, and he is far away from the person to whom he is writing.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "But then begins a journey in my head / To work my mind, when body's work's expired"
 - "Weary with toil, I haste me to my bed, / The dear repose for limbs with travel tired" || Chỉ nói thân thể mệt và đi nằm.
@@ -121,56 +121,56 @@ Q Which choice most logically completes the text?
 - expensive. || Ngược: đứng cạnh cái đắt gấp đôi thì nó trông rẻ.
 E Cùng giá mà đứng cạnh cái đắt gấp đôi → trông RẺ → bán gấp ba.
 #BOU E
-P The poet Basho walked more than a thousand miles through the north of Japan, and he carried very little with ______ paper, ink, a raincoat, and the gifts that his friends would not let him refuse.
+P The poet Basho walked more than a thousand miles through the north of Japan, and he carried very little with ______ paper, ink, a raincoat, and the gifts that his friends would not let him refuse. He slept in barns and under trees, and he wrote as he went.
 + him:
 - him; || Phần sau là danh sách danh từ, không phải câu độc lập.
 - him || Thiếu dấu giữa câu trọn vẹn và danh sách.
 - him. || Danh sách đứng một mình là mảnh câu.
 E "he carried very little with him" trọn vẹn → dấu hai chấm → liệt kê.
 #BOU M
-P Ashoka, an emperor who ruled most of India more than two thousand years ______ had his laws cut into tall stone pillars so that travelers could read them by the road.
+P Ashoka, an emperor who ruled most of India more than two thousand years ______ had his laws cut into tall stone pillars so that travelers could read them by the road. They asked people to be kind to one another and to animals. Some of the pillars are still standing.
 + ago,
 - ago || Phần giải thích "an emperor who..." phải đóng bằng dấu phẩy.
 - ago; || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "had".
 - ago, he || "he" là chủ ngữ thừa.
 E "Ashoka, [an emperor who... ago], had his laws cut...": đủ hai dấu phẩy.
 #BOU E
-P Mail still reaches the cabin at the top of the pass, but nobody drives it there. In summer, it goes up by ______ in winter, a neighbor takes it on skis.
+P Mail still reaches the cabin at the top of the pass, but nobody drives it there. In summer, it goes up by ______ in winter, a neighbor takes it on skis. It takes most of a day either way, and a letter is always answered with a cup of soup.
 + mule;
 - mule, || Dấu phẩy không nối được hai câu độc lập.
 - mule || Hai câu dính liền.
 - mule, and, || Dấu phẩy sau "and" cắt liên từ khỏi cụm "in winter" một cách không cần thiết; cấu trúc ", and," sai ở đây.
 E Hai câu độc lập cân nhau ("In summer...; in winter..."): dấu chấm phẩy.
 #BOU M
-P Although the painter J. M. W. Turner left hundreds of pictures to the ______ asked that they be hung together in one building, nearly two hundred years passed before most of them were.
+P Although the painter J. M. W. Turner left hundreds of pictures to the ______ asked that they be hung together in one building, nearly two hundred years passed before most of them were. A few of them are still kept in other places.
 + nation and
 - nation, and, || Hai dấu phẩy quanh "and" cắt cụm động từ "left... and asked".
 - nation; and || Trong mệnh đề "Although", "left" và "asked" chung chủ ngữ: không dùng dấu chấm phẩy.
 - nation. And || Cắt ngang mệnh đề phụ, để lại mảnh câu "Although...".
 E "Turner left... and asked...": một chủ ngữ, hai động từ, không cần dấu.
 #FSS E
-P Dreams seldom last beyond breakfast. My aunt keeps a notebook beside her bed. Whenever she wakes from a dream, she writes it down before she ______ it.
+P Dreams seldom last beyond breakfast. My aunt keeps a notebook beside her bed. Whenever she wakes from a dream, she writes it down before she ______ it. Most of them make no sense in the morning, she says. She reads them to us on Sundays, and we try to guess what they mean.
 + forgets
 - forgot || "keeps", "wakes", "writes": thói quen ở hiện tại.
 - will forget || Sau "before" chỉ thời gian không dùng "will".
 - forgetting || Không phải động từ chia thì.
 E Thói quen hiện tại, ngôi thứ ba số ít: "forgets".
 #FSS M
-P The two museums agreed to share the painting, and each year it travels by truck from one to the other. Both of ______ say that the other one hangs it too close to the window.
+P The two museums agreed to share the painting, and each year it travels by truck from one to the other. Both of ______ say that the other one hangs it too close to the window. The driver, who has seen it more often than anyone, has never been asked.
 + them
 - they || Sau giới từ "of" dùng dạng tân ngữ.
 - their || "their" cần danh từ theo sau.
 - it || Phải chỉ hai bảo tàng (số nhiều).
 E "Both of" + đại từ tân ngữ số nhiều → "them".
 #FSS M
-P Some works of art are never finished. The sculptor Auguste Rodin worked on one pair of doors for thirty-seven years and never delivered ______
+P Some works of art are never finished. The sculptor Auguste Rodin worked on one pair of doors for thirty-seven years and never delivered ______ He kept adding small figures and taking others away. One of those figures became a famous statue, The Thinker. The doors were cast in metal only after he had died.
 + them.
 - it. || "doors" là số nhiều.
 - those ones. || Không có nhóm cửa nào khác để phân biệt.
 - its. || "its" là tính từ sở hữu, cần danh từ theo sau.
 E "one pair of doors": vật được giao là "doors" → "them".
 #TRA E
-P The old theater has no heating, and the seats are made of wood. In January, you can see the breath of the actors. ______ every ticket for the winter plays is sold by October. People bring blankets.
+P The old theater has no heating, and the seats are made of wood. In January, you can see the breath of the actors. ______ every ticket for the winter plays is sold by October. People bring blankets. The actors say that they can hear them laughing under the wool.
 + Nevertheless,
 - Therefore, || Lạnh và ghế cứng không phải lý do để bán hết vé.
 - For example, || Việc hết vé không phải ví dụ về cái lạnh.

@@ -118,14 +118,14 @@ P Doctors in one hospital were reminded to wash their hands by signs of two kind
 - believed that patients should wash their hands more often than doctors do. || Không nói bệnh nhân rửa tay.
 E Biển "bảo vệ bạn" vô tác dụng, biển "bảo vệ bệnh nhân" có tác dụng: họ quan tâm tới bệnh nhân hơn.
 #BOU E
-P The train was three hours ______ nobody on the platform complained, because the station's cat had climbed into the stationmaster's hat and fallen asleep. Someone took a photograph, and it was in the newspaper the next day.
+P The train was three hours ______ nobody on the platform complained, because the station's cat had climbed into the stationmaster's hat and fallen asleep. Someone took a photograph, and it was in the newspaper the next day. The cat still sleeps in the station, and travelers bring it fish.
 + late, but
 - late but || Hai mệnh đề độc lập nối bằng but cần dấu phẩy.
 - late, || Comma splice.
 - late || Hai câu dính liền.
 E Hai mệnh đề độc lập + but: có dấu phẩy trước but.
 #BOU E
-P Chocolate is made from the seeds of the cacao ______ which grows only in warm, wet places near the equator. Each tree produces enough seeds in a year for only a few dozen bars.
+P Chocolate is made from the seeds of the cacao ______ which grows only in warm, wet places near the equator. Each tree produces enough seeds in a year for only a few dozen bars. The seeds are bitter when they are picked, and they have to be dried and roasted before they taste like chocolate.
 + tree,
 - tree; || Mệnh đề which không đứng sau chấm phẩy.
 - tree. || Tạo câu cụt "Which grows only...".
@@ -193,6 +193,8 @@ N It carries more water than any other river.
 N It is about 6,400 kilometers long.
 N The Nile is a river in Africa.
 N The Nile is about 6,650 kilometers long.
+N Many kinds of fish live in both rivers.
+N People have traveled on both of them for thousands of years.
 Q The student wants to compare the lengths of the two rivers. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + At about 6,650 kilometers, the Nile is somewhat longer than the Amazon, which is about 6,400 kilometers long.
 - The Amazon, a river that is about 6,400 kilometers long, carries more water than any other river in the world does. || Thiếu độ dài sông Nile.

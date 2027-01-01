@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Heikkinen's claim?
 - The birds flew in a V more often in autumn than they did in spring. || Mùa không liên quan.
 E Tim đập nhanh hơn là dấu hiệu phải gắng sức hơn: vị trí đầu là khó nhất.
 #COT M
-P A Midsummer Night's Dream is a play by William Shakespeare from the 1590s. A student claims that one character finds the behavior of human beings foolish.
+P A Midsummer Night's Dream is a play by William Shakespeare from the 1590s. A student claims that one character finds the behavior of human beings foolish. The character, a mischievous spirit named Puck, has been watching several young people who are lost in a wood and who keep falling in love with the wrong person.
 Q Which quotation from the play most effectively illustrates the student's claim?
 + "Shall we their fond pageant see? / Lord, what fools these mortals be!"
 - "The course of true love never did run smooth" || Nói tình yêu gặp trắc trở, không chê ai ngốc.
@@ -120,49 +120,49 @@ Q Which choice most logically completes the text?
 - it stays open later than the other shop does. || Không có thông tin về giờ mở cửa.
 E Kệ gần trống khiến khách nghĩ bánh được ưa chuộng.
 #BOU E
-P The banana that most people eat today is not the one that their grandparents ______ older kind, which was sweeter, was nearly wiped out by a disease in the 1950s.
+P The banana that most people eat today is not the one that their grandparents ______ older kind, which was sweeter, was nearly wiped out by a disease in the 1950s. Today nearly all of the bananas in shops are of a single kind, and scientists worry that it too could be lost to a disease.
 + ate. An
 - ate, an || Lỗi comma splice.
 - ate an || Thiếu dấu giữa hai câu; "ate an older kind" bị đọc nhầm.
 - ate and, an || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: dấu chấm.
 #BOU E
-P A tornado can lift a truck, but it may leave a cup on a table a few meters ______ scientists still find it hard to say exactly why.
+P A tornado can lift a truck, but it may leave a cup on a table a few meters ______ scientists still find it hard to say exactly why. They have begun to drive toward storms with cameras and radar in order to see what happens close to the ground.
 + away, and
 - away, || Lỗi comma splice.
 - away and, || Dấu phẩy phải đứng trước "and".
 - away; and, || Dấu phẩy sau "and" sai chỗ.
 E Hai mệnh đề độc lập nối bằng phẩy + and.
 #BOU M
-P Teflon was found by accident. In 1938, a chemist opened a bottle of gas and nothing came out, although the bottle was still ______ cut it in half and found a white powder on which nothing would stick.
+P Teflon was found by accident. In 1938, a chemist opened a bottle of gas and nothing came out, although the bottle was still ______ cut it in half and found a white powder on which nothing would stick. It was soon used to cover pots and pans.
 + heavy. He
 - heavy, he || Lỗi comma splice.
 - heavy he || Thiếu dấu giữa hai câu.
 - heavy and, he || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: dấu chấm rồi "He cut it in half...".
 #BOU M
-P Hail begins as a drop of water that is carried up by the wind into the coldest part of a ______ falls, is carried up again, and grows a new layer of ice each time.
+P Hail begins as a drop of water that is carried up by the wind into the coldest part of a ______ falls, is carried up again, and grows a new layer of ice each time. When the ball is too heavy for the wind to hold, it drops to the ground.
 + cloud. It
 - cloud, it || Lỗi comma splice.
 - cloud it || Thiếu dấu giữa hai câu.
 - cloud; and, it || Dấu phẩy sau "and" sai chỗ.
 E Hai câu độc lập: "Hail begins..." và "It falls, is carried up again, and grows...".
 #FSS E
-P The smell of the oranges that my grandmother kept in a bowl by the window ______ still in the curtains, although nobody has lived in the house since last spring.
+P The smell of the oranges that my grandmother kept in a bowl by the window ______ still in the curtains, although nobody has lived in the house since last spring. My cousins want to sell the place, but none of them has been able to throw the bowl away.
 + is
 - are || Chủ ngữ là "The smell", số ít; "oranges" chỉ đứng gần.
 - were || Số nhiều và quá khứ.
 - being || Không phải động từ chính.
 E "The smell... is still in the curtains".
 #FSS M
-P If the two hikers had not stopped to look at a pair of eagles, they ______ on the bridge when the flood came down the valley and carried it away.
+P If the two hikers had not stopped to look at a pair of eagles, they ______ on the bridge when the flood came down the valley and carried it away. They still keep a picture of the two birds on the wall at home and raise a glass to them every year.
 + would have been
 - will be || "had not stopped" là điều kiện không có thật trong quá khứ.
 - had been || Đây là vế kết quả, cần "would have".
 - are || Hiện tại không hợp.
 E "If... had not stopped..., they would have been": điều kiện loại 3.
 #FSS M
-P Covered in dust and missing two of its keys, ______ The boy who found it in the attic had never had a lesson. He sat down on a box and played until it was dark.
+P Covered in dust and missing two of its keys, ______ The boy who found it in the attic had never had a lesson. He sat down on a box and played until it was dark. His mother came up to see who was there.
 + the old accordion still made a sound.
 - the boy's sister still thought that the old accordion was beautiful. || Người chị không phủ bụi và mất phím.
 - nobody had played the old accordion for years. || "nobody" không phải vật phủ bụi.

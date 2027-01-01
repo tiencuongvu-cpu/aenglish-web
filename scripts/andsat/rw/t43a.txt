@@ -122,14 +122,14 @@ Q Which choice most logically completes the text?
 - her poems were written on papyrus and not on stone. || Sách nào cũng viết trên giấy cói; cái quyết định là có được CHÉP LẠI không.
 E Giấy cói mau hỏng + chỉ chép khi có người cần + tiếng đảo khó đọc → không ai chép nữa thì MẤT.
 #BOU E
-P On this coast, nobody fishes for anchovies during the day. Anchovies are caught at night with bright ______ the small fish swim toward the light, and a net is drawn around them.
+P On this coast, nobody fishes for anchovies during the day. Anchovies are caught at night with bright ______ the small fish swim toward the light, and a net is drawn around them. Some of the crew sleep through the day and eat their breakfast at sunset.
 + lamps:
 - lamps, || Dấu phẩy không nối được hai câu độc lập.
 - lamps || Hai câu dính liền.
 - lamps and, || Dấu phẩy sau "and" cắt liên từ khỏi chủ ngữ "the small fish".
 E Câu sau giải thích cách làm ở câu trước: dấu hai chấm.
 #BOU M
-P Georgia O'Keeffe, who painted flowers so large that they filled the whole ______ said that she wanted busy people to take the time to see them.
+P Georgia O'Keeffe, who painted flowers so large that they filled the whole ______ said that she wanted busy people to take the time to see them. Visitors to the gallery did stop, and some of them stood there for a long time. She later moved to the desert and began to paint bones.
 + canvas,
 - canvas || Phần chen "who painted..." phải đóng bằng dấu phẩy.
 - canvas; || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "said".
@@ -143,14 +143,14 @@ P Few people were surprised when the old ferry was sold for scrap. It had crosse
 - captain still || Hai câu dính liền, và "still" bị gắn nhầm vào câu trước.
 E "still" là trạng từ nối: trước nó cần dấu chấm phẩy hoặc dấu chấm.
 #BOU M
-P The bridge was designed by a woman who had never been allowed to study ______ she had learned the subject by reading her brother's books at night.
+P The bridge was designed by a woman who had never been allowed to study ______ she had learned the subject by reading her brother's books at night. Her name was left off the plans at first, and the workers painted it on the underside, where it can be read from a boat.
 + engineering;
 - engineering, || Dấu phẩy không nối được hai câu độc lập.
 - engineering || Hai câu dính liền.
 - engineering, however || Dấu phẩy trước "however" không nối được hai câu, và thiếu dấu sau "however".
 E Hai câu độc lập liền ý: dấu chấm phẩy.
 #FSS E
-P The island has only one road. Each of the villages along it ______ a small harbor, a church, and a shop that sells everything from nails to ice cream.
+P The island has only one road. Each of the villages along it ______ a small harbor, a church, and a shop that sells everything from nails to ice cream. The bus stops in all of them, and the driver carries letters, medicine, and sometimes a chicken.
 + has
 - have || Chủ ngữ là "Each" (số ít).
 - are having || Số nhiều, và "have" chỉ sở hữu không dùng tiếp diễn.
@@ -164,7 +164,7 @@ P John Coltrane practiced so many hours a day that he sometimes fell asleep with
 - without made || "made" không đứng sau giới từ "without".
 E "without" là giới từ → danh động từ "making".
 #FSS H
-P By the ninth day of the storm, the explorers were down to their last box of biscuits. Exhausted and nearly blind from the glare of the snow, ______
+P By the ninth day of the storm, the explorers were down to their last box of biscuits. Exhausted and nearly blind from the glare of the snow, ______ It held a stove, some dry wood, and a tin of tea that another party had left behind.
 + they did not see the hut until they had almost walked into it.
 - the hut was not seen until they had almost walked into it. || "Exhausted and nearly blind" không thể tả "the hut".
 - it was not until they had almost walked into the hut that they saw it. || "it" không phải người kiệt sức.

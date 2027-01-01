@@ -127,7 +127,7 @@ Q Which choice most logically completes the text?
 - the patients who had sat still. || Lợi ích thuộc về nhóm ĐU ĐƯA.
 E Lành nhanh như nhau nhưng xin ít thuốc giảm đau hơn → ghế đổi CẢM GIÁC đau, không đổi vết thương.
 #BOU H
-P The recipe for marzipan could hardly be shorter. It calls for ground almonds, sugar, and a little rose ______ which earlier cooks used more freely than anybody would dare to now.
+P The recipe for marzipan could hardly be shorter. It calls for ground almonds, sugar, and a little rose ______ which earlier cooks used more freely than anybody would dare to now. It is pressed into the shape of fruit, painted, and given as a present.
 + water,
 - water; || "which earlier cooks used..." là mệnh đề phụ, không đứng sau dấu chấm phẩy.
 - water. || "which earlier cooks used..." đứng một mình là mảnh câu.
@@ -149,7 +149,7 @@ P Stagecoach passengers in the American West were given printed advice by the co
 - away: || Dấu hai chấm đã dùng để mở danh sách; không ngăn các mục.
 E Danh sách ba mục: "do not jump..., do not point out..., and do not imagine...".
 #BOU X
-P My neighbor owns a clock that strikes thirteen. It was made that way for a factory whose ______ claimed that they had not heard it strike one, and it has never been corrected.
+P My neighbor owns a clock that strikes thirteen. It was made that way for a factory whose ______ claimed that they had not heard it strike one, and it has never been corrected. Nobody on the street is ever late, and nobody can say exactly why.
 + workers, returning late from lunch,
 - workers returning late from lunch, || Chỉ có dấu phẩy đóng mà không có dấu phẩy mở: cắt chủ ngữ khỏi động từ.
 - workers, returning late from lunch || Có dấu mở mà không có dấu đóng trước "claimed".
@@ -165,14 +165,14 @@ P Few of the passengers knew that the captain was blind in one eye. It was not t
 E Câu chẻ: "It was not X, nor Y, but his own two officers... who were to blame".
 K Gạch phần chen "neither of whom...". "who" nối với "officers": số nhiều và làm chủ ngữ.
 #FSS H
-P The choir has sung in the same cold church every winter since 1880. By the time the new heating is switched on next December, its members ______ in their overcoats for almost a century and a half.
+P The choir has sung in the same cold church every winter since 1880. By the time the new heating is switched on next December, its members ______ in their overcoats for almost a century and a half. They have voted to keep the coats on for the first concert.
 + will have been singing
 - have been singing || Mốc "By the time... next December" ở tương lai: cần tương lai hoàn thành.
 - had been singing || Quá khứ hoàn thành không hợp với mốc tương lai.
 - are singing || Hiện tại tiếp diễn không đi với "for almost a century and a half" tính đến một mốc tương lai.
 E "By the time + hiện tại (nghĩa tương lai)", "for..." → "will have been singing".
 #FSS X
-P The gold cup that the divers brought up had lain on the seabed for four hundred years without changing color. Cleaned of its thin coat of sand, ______
+P The gold cup that the divers brought up had lain on the seabed for four hundred years without changing color. Cleaned of its thin coat of sand, ______ The one person on board who was not pleased was the cook, who had hoped for something that would hold more soup.
 + it looked as though it had been dropped the day before.
 - the divers thought that it might have been dropped the day before. || "Cleaned of sand" là cái cốc, không phải thợ lặn.
 - there was nothing to show that it had not been dropped the day before. || "there" không thể là vật được lau sạch.

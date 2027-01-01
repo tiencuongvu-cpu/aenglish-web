@@ -1,33 +1,33 @@
 #WIC E
-P Kangaroos cannot walk backward easily. Their long tails and large feet, which are perfect for jumping forward, get in the way. A kangaroo that wants to go back usually has to ______ around first.
+P Kangaroos cannot walk backward easily. Their long tails and large feet, which are perfect for jumping forward, get in the way. A kangaroo that wants to go back usually has to ______ around first. In the water, however, the same tail is useful, and kangaroos are good swimmers.
 + turn
 - sleep || Không giúp đi lùi.
 - look || Nhìn quanh không làm nó đi về phía sau được.
 - eat || Không liên quan.
 E Không đi lùi được thì phải quay người: turn around.
 #WIC E
-P The two brothers looked so ______ that their own teacher tied a red string to the older one's desk so that she could tell them apart. By the end of the week, however, they had begun to trade seats.
+P The two brothers looked so ______ that their own teacher tied a red string to the older one's desk so that she could tell them apart. By the end of the week, however, they had begun to trade seats. The teacher did not find out until their mother came to visit the school.
 + alike
 - tired || Mệt không khiến cô giáo nhầm.
 - different || Khác nhau thì không cần dây đỏ.
 - worried || Lo lắng không khiến nhầm người.
 E Phải buộc dây đỏ để phân biệt: giống hệt nhau, alike.
 #WIC E
-P Nobody had used the well for years, and its water was no longer ______. The villagers cleaned it, tested it, and at last hung a cup beside it once more.
+P Nobody had used the well for years, and its water was no longer ______. The villagers cleaned it, tested it, and at last hung a cup beside it once more. On the first evening, the oldest woman in the village drank from it while the others watched and cheered.
 + safe
 - deep || Lau và thử nước không làm giếng sâu hơn.
 - wet || Nước thì luôn ướt.
 - cheap || Không nói về giá.
 E Làm sạch, thử nước rồi mới treo cốc: trước đó nước không an toàn, safe.
 #WIC M
-P A desert plant must ______ every drop of water that it finds. Some have wide, shallow roots that drink the rain before it sinks away, and others store it for months in thick stems.
+P A desert plant must ______ every drop of water that it finds. Some have wide, shallow roots that drink the rain before it sinks away, and others store it for months in thick stems. A few lose their leaves in the dry months so that less water can escape into the air.
 + exploit
 - resist || Chống lại nước thì cây chết.
 - pollute || Làm bẩn: vô nghĩa.
 - predict || Dự đoán: không hợp với việc hút và trữ.
 E Hút nhanh, trữ lâu: tận dụng từng giọt: exploit.
 #WIC M
-P The documentary about garbage collectors could have been dull or sad. Its director made it ______ by letting the workers tell their own jokes, sing their own songs, and argue about the best soup in the city.
+P The documentary about garbage collectors could have been dull or sad. Its director made it ______ by letting the workers tell their own jokes, sing their own songs, and argue about the best soup in the city. It was shown in ordinary cinemas, and many people saw it twice.
 + entertaining
 - accurate || Trái với dull, sad phải là vui, hấp dẫn.
 - gloomy || Đồng nghĩa với sad.
@@ -75,7 +75,7 @@ Q Based on the text, how does Carol feel about her trip?
 - It was longer than she had wanted it to be. || Không được nhắc tới.
 E "She had never been away. California? Had she seen it?"
 #COT E
-P Hospitals have tried many ways to make patients more comfortable, from softer beds to brighter rooms. A nurse believes that music helps patients feel less pain.
+P Hospitals have tried many ways to make patients more comfortable, from softer beds to brighter rooms. Some of these changes are expensive, and nobody is certain that they work. Others cost almost nothing and can be tried in any room. A nurse believes that music helps patients feel less pain.
 Q Which finding, if true, would most directly support the nurse's belief?
 + Patients who listened to music asked for less pain medicine than similar patients who did not.
 - Patients who listened to music chose songs that they had known when they were very young. || Nói về lựa chọn bài hát.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the nurse's belief?
 - Patients who shared a room liked different kinds of music and often argued about it. || Không nói về đau.
 E Xin ít thuốc giảm đau hơn: ít đau hơn.
 #COT M
-P Some people say that the villagers of long ago painted animals in the cave because they hunted them. Archaeologist Nia Brooks disagrees. She thinks that the villagers painted the animals that they feared.
+P Deep inside a cave in the north, the walls are covered with paintings of animals, some of them larger than a door. Some people say that the villagers of long ago painted animals in the cave because they hunted them. Archaeologist Nia Brooks disagrees. She thinks that the villagers painted the animals that they feared.
 Q Which finding, if true, would most directly support Brooks's view?
 + Most of the paintings show lions and bears, but the bones found near the village are almost all from deer and rabbits.
 - Most of the paintings show deer and rabbits, and the bones found near the village are almost all from those animals. || Ủng hộ giả thuyết săn bắn.
@@ -96,7 +96,7 @@ R Kind of bulb|Price|Hours it lasts
 R Incandescent|$1|1,000
 R Halogen|$3|2,000
 R LED|$5|25,000
-P A shopper complained that LED bulbs cost too much. The clerk replied that a cheap bulb is not always the best bargain. An LED bulb costs five times as much as an incandescent one, she said, but ______
+P Shops sell several kinds of light bulb that look almost the same on the shelf. A shopper complained that LED bulbs cost too much. The clerk replied that a cheap bulb is not always the best bargain. An LED bulb costs five times as much as an incandescent one, she said, but ______
 Q Which choice most effectively uses data from the table to complete the clerk's point?
 + it lasts for 25,000 hours, while the incandescent bulb lasts for only 1,000.
 - a halogen bulb costs $3, which is less than an LED bulb costs in most stores. || Không ủng hộ LED.
@@ -118,70 +118,70 @@ P For many years, a farmer rang a bell before she fed her fish. In time, the fis
 - were hungrier in the new pond than in the old one. || Không có thông tin.
 E Nghe chuông là tới, kể cả ở ao mới không thức ăn: chúng gắn tiếng chuông với việc được ăn.
 #BOU E
-P The world's smallest country is Vatican ______ has fewer than a thousand citizens and is smaller than many golf courses. People can walk across it in less than half an hour.
+P The world's smallest country is Vatican ______ has fewer than a thousand citizens and is smaller than many golf courses. People can walk across it in less than half an hour. It has its own post office, its own newspaper, and a small army of guards in striped uniforms.
 + City. It
 - City, it || Comma splice.
 - City it || Hai câu dính liền.
 - City, and, it || Dấu phẩy sau and thừa.
 E Hai câu đầy đủ: dấu chấm.
 #BOU E
-P To build the model bridge, the class used only string, ______ and three hundred wooden sticks. It was strong enough to hold a small child. Their teacher hung a photograph of it in the hall.
+P To build the model bridge, the class used only string, ______ and three hundred wooden sticks. It was strong enough to hold a small child. Their teacher hung a photograph of it in the hall. Every new class tries to build one that will hold more.
 + glue,
 - glue || Danh sách ba mục cần phẩy trước and để rõ các mục.
 - glue; || Danh sách đơn giản dùng phẩy.
 - glue: || Hai chấm cắt đôi danh sách.
 E String, glue, and three hundred wooden sticks.
 #BOU M
-P The storm that hit the coast on ______ knocked down so many trees that the main road was closed for nine days. Neighbors shared food and candles until the trucks could get through.
+P The storm that hit the coast on ______ knocked down so many trees that the main road was closed for nine days. Neighbors shared food and candles until the trucks could get through. The oldest tree in the park had stood for two hundred years, and its wood was later made into benches.
 + Sunday
 - Sunday, || Phẩy tách chủ ngữ khỏi động từ knocked.
 - Sunday; || Chấm phẩy tách chủ ngữ khỏi động từ.
 - Sunday, it || Thừa chủ ngữ.
 E Mệnh đề that hạn định, không có phẩy; chủ ngữ the storm + knocked.
 #BOU M
-P The sea was rough that morning, and the trip took two hours. Although she had never been on a boat ______ Lin was the only person on the ferry who did not get sick.
+P The sea was rough that morning, and the trip took two hours. Although she had never been on a boat ______ Lin was the only person on the ferry who did not get sick. She stood at the front with her face in the wind and asked when they could go again.
 + before,
 - before || Mệnh đề Although đứng đầu cần dấu phẩy.
 - before; || Mệnh đề phụ không đứng độc lập.
 - before. || Tạo câu cụt.
 E Mệnh đề Although + phẩy + mệnh đề chính.
 #FSS E
-P The children in the front row ______ laughing so hard that the clown forgot what he was going to do next. Their parents, sitting behind them, were laughing too.
+P The children in the front row ______ laughing so hard that the clown forgot what he was going to do next. Their parents, sitting behind them, were laughing too. He sat down on the edge of the stage, took off his red nose, and waited for them to stop.
 + were
 - was || Chủ ngữ là children (số nhiều).
 - is || Số ít và sai thì.
 - being || Không phải động từ chia.
 E The children... were laughing.
 #FSS E
-P Tomorrow morning, the astronauts ______ their suits one last time before they step outside the station. A single small hole could put their lives in danger. The work outside will take about six hours.
+P Tomorrow morning, the astronauts ______ their suits one last time before they step outside the station. A single small hole could put their lives in danger. The work outside will take about six hours. They have practiced it many times in a deep pool on Earth.
 + will check
 - checked || Quá khứ: sai với tomorrow.
 - have checked || Hiện tại hoàn thành: sai với tomorrow.
 - had checked || Quá khứ hoàn thành: sai.
 E Tomorrow: tương lai, will check.
 #FSS M
-P High in the mountains there is a village that has no road. Its people store food and firewood in the autumn. Covered in snow from November to May, ______
+P High in the mountains there is a village that has no road. Its people store food and firewood in the autumn. Covered in snow from November to May, ______ In good weather the trip takes two hours. In a storm nobody tries it, and the families wait for the sky to clear.
 + the village can be reached only by sled.
 - people can reach the village only by sled. || Người không bị tuyết phủ suốt sáu tháng.
 - a sled is the only way to reach the village. || Xe trượt không phải thứ bị tuyết phủ.
 - reaching the village is possible only by sled. || "Reaching" không bị tuyết phủ.
 E Nơi bị phủ tuyết là the village.
 #TRA E
-P Rosa had practiced her speech for weeks and knew every word of it. ______ when she stood up in front of the class, she could not remember how it began.
+P Rosa had practiced her speech for weeks and knew every word of it. ______ when she stood up in front of the class, she could not remember how it began. She looked down at her shoes, took a slow breath, and began with the second sentence instead. Nobody noticed.
 + Nevertheless,
 - Therefore, || Tập nhiều không dẫn tới quên.
 - Similarly, || Không so sánh.
 - For example, || Không phải ví dụ.
 E Thuộc lòng, vậy mà quên: đối lập.
 #TRA E
-P Trees help to keep cities quiet. Their leaves soften the sound of traffic, and their branches break up the wind. ______ they give shade in the summer, when streets can become dangerously hot.
+P Trees help to keep cities quiet. Their leaves soften the sound of traffic, and their branches break up the wind. ______ they give shade in the summer, when streets can become dangerously hot. A street with tall trees can be several degrees cooler than one without them.
 + In addition,
 - As a result, || Bóng mát không phải kết quả của việc giảm tiếng ồn.
 - In contrast, || Cùng là lợi ích.
 - In other words, || Lợi ích khác, không phải diễn đạt lại.
 E Thêm một lợi ích nữa: In addition.
 #TRA M
-P Some animals sleep for most of the winter. Bears, ______ may not eat or drink for as long as seven months. During this time they live on the fat that they stored in the fall.
+P Some animals sleep for most of the winter. Bears, ______ may not eat or drink for as long as seven months. During this time they live on the fat that they stored in the fall. When they come out in spring, they are thin and very hungry.
 + for example,
 - however, || Gấu là ví dụ, không phải ngoại lệ.
 - therefore, || Không phải kết luận.

@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - The rhythm of the beaters allows older women in Tonga to teach those who are new how to make cloth for weddings and funerals. || Nhịp gõ cho biết ai mệt, ai mới; không nói là cách dạy, và chỉ là một chi tiết.
 E Nhịp chung, làm theo nhóm, vẫn làm dù mua cotton rất dễ: giá trị nằm ở cả việc cùng làm.
 #COT H
-P Pumice is a volcanic stone so full of holes that it floats. Geologist Hana Morioka claims that rafts of floating pumice have carried corals across parts of the Pacific that young corals could not have crossed by swimming.
+P Pumice is a volcanic stone so full of holes that it floats. Geologist Hana Morioka claims that rafts of floating pumice have carried corals across parts of the Pacific that young corals could not have crossed by swimming. After one large eruption in the sea, a raft of it drifted for months.
 Q Which finding, if true, would most directly support Morioka's claim?
 + Pieces of pumice that were collected in the open ocean, months after an eruption, carried living corals from reefs near the volcano.
 - Pieces of pumice that were collected on a beach near the volcano had holes in which young corals would have been able to settle. || Cho thấy có thể bám, chưa cho thấy đã được chở đi xa.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Morioka's claim?
 - The corals on two distant reefs in the Pacific belong to the same species and live at the same depth. || Cùng loài nhưng không cho biết chúng tới bằng cách nào.
 E Cần đá bọt ngoài khơi, sau thời gian dài, mang san hô SỐNG từ nơi núi lửa: đúng là đã được chở.
 #COT H
-P "Kubla Khan" is a poem by Samuel Taylor Coleridge that was published in 1816. A student claims that the speaker believes that recovering a lost inspiration would give him the power to create.
+P "Kubla Khan" is a poem by Samuel Taylor Coleridge that was published in 1816. A student claims that the speaker believes that recovering a lost inspiration would give him the power to create. The poem describes a ruler's palace beside a river and a woman whom the speaker once saw in a dream, singing and playing an instrument.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Could I revive within me / Her symphony and song, / To such a deep delight 'twould win me, / That with music loud and long, / I would build that dome in air"
 - "In Xanadu did Kubla Khan / A stately pleasure-dome decree: / Where Alph, the sacred river, ran / Through caverns measureless to man" || Việc xây của Kubla Khan, không phải của người nói.
@@ -120,49 +120,49 @@ Q Which choice most logically completes the text?
 - proved that people with larger incomes seldom read the books that they own. || Bà không nói gì về việc họ có đọc hay không.
 E So cùng thu nhập thì chênh lệch gần như biến mất: hai năm ấy phần lớn là do tiền.
 #BOU H
-P The gondolas of Venice have been painted black since 1562, when the city, tired of seeing its nobles compete in gold and ______ forbade any other color.
+P The gondolas of Venice have been painted black since 1562, when the city, tired of seeing its nobles compete in gold and ______ forbade any other color. A few families had gone so far as to cover the seats with cloth from the East. The fine for disobeying was heavy, and the color has never changed.
 + silk,
 - silk || Phần chèn "tired of seeing..." mở bằng phẩy sau "the city" nên phải đóng bằng phẩy.
 - silk; || Chấm phẩy cắt chủ ngữ "the city" khỏi "forbade".
 - silk— || Mở bằng phẩy mà đóng bằng gạch ngang là sai cặp.
 E "when the city, tired of..., forbade any other color": hai dấu phẩy quanh phần chèn.
 #BOU H
-P Nobody at the observatory could explain the signal, which came every evening at the same ______ was an apprentice who noticed that it stopped on the nights when the kitchen was closed.
+P Nobody at the observatory could explain the signal, which came every evening at the same ______ was an apprentice who noticed that it stopped on the nights when the kitchen was closed. He was told to go and look at the oven, which had been repaired with a part from an old radio.
 + hour. It
 - hour, it || Lỗi comma splice.
 - hour it || Thiếu dấu giữa hai câu.
 - hour, and, it || Dấu phẩy sau "and" sai chỗ.
 E "It was an apprentice who noticed..." là câu độc lập: dấu chấm.
 #BOU H
-P The museum returned the mask to the village in March; the drum, which was cracked, in ______ the letters, which nobody had known were there until the drum was opened, in June.
+P The museum returned the mask to the village in March; the drum, which was cracked, in ______ the letters, which nobody had known were there until the drum was opened, in June. A small room has been built to hold all of them, and schoolchildren are allowed to sit beside the drum.
 + April; and
 - April, and || Các mục trước ngăn bằng chấm phẩy vì bên trong có dấu phẩy.
 - April: and || Hai chấm không ngăn mục trong danh sách.
 - April and || Thiếu dấu ngăn mục.
 E Ba mục có phẩy bên trong: "...in March; the drum, ..., in April; and the letters, ..., in June".
 #BOU X
-P The conductor's advice to young singers was to eat early, to sleep late, and to remember that the people in the last ______ had paid for their seats too.
+P The conductor's advice to young singers was to eat early, to sleep late, and to remember that the people in the last ______ had paid for their seats too. She herself had once sung badly in Milan after a large dinner, and she never forgave either the cook or herself.
 + row
 - row, || Chủ ngữ "the people in the last row" không được cách động từ "had paid" bằng phẩy.
 - row: || Hai chấm cắt chủ ngữ khỏi động từ.
 - row, who || Thêm "who" thì mệnh đề "that" mất động từ chính.
 E "the people in the last row had paid": không dấu giữa chủ ngữ và động từ.
 #FSS H
-P The architect, together with the two engineers who had checked her figures, ______ surprised to learn that the bridge had been photographed more often than the cathedral behind it.
+P The architect, together with the two engineers who had checked her figures, ______ surprised to learn that the bridge had been photographed more often than the cathedral behind it. She had thought of it as a way to get trains across a river. Tourists, it appeared, had thought of it as something to stand beneath at sunset.
 + was
 - were || "together with..." không làm chủ ngữ thành số nhiều; chủ ngữ là "The architect".
 - have been || Số nhiều.
 - being || Không phải động từ chính.
 E Bỏ phần chèn: "The architect... was surprised".
 #FSS H
-P The committee recommended that the oldest of the three schools be kept open, that a bus be provided for children on the far side of the river, and that no teacher ______ until the figures had been checked again.
+P The committee recommended that the oldest of the three schools be kept open, that a bus be provided for children on the far side of the river, and that no teacher ______ until the figures had been checked again. The mayor thanked its members and promised to read it.
 + be dismissed
 - was dismissed || Sau "recommended that" dùng nguyên thể: be dismissed.
 - is dismissed || Phá song hành với "be kept", "be provided".
 - will be dismissed || "recommended that" không đi với "will".
 E Song hành: "that... be kept..., that... be provided..., and that no teacher be dismissed".
 #FSS X
-P Unlike the earlier maps of the coast, which had been drawn from the decks of ships, ______ Two of its bays had never been marked before, and one well-known island turned out not to exist.
+P Unlike the earlier maps of the coast, which had been drawn from the decks of ships, ______ Two of its bays had never been marked before, and one well-known island turned out not to exist. Sailors trusted it for the next ninety years.
 + Ilse Brandt's chart was based on measurements taken ashore.
 - Ilse Brandt took her measurements ashore. || So "maps" với một người.
 - measurements taken ashore were the basis of Ilse Brandt's chart. || So "maps" với "measurements"; "its" cũng không có từ để chỉ.

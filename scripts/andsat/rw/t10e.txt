@@ -1,19 +1,19 @@
 #WIC E
-P The baby penguins stood close together in the wind. Every few minutes the ones on the outside moved to the middle, and the ones in the middle moved out, so that no one had to be ______ for long.
+P The baby penguins stood close together in the wind. Every few minutes the ones on the outside moved to the middle, and the ones in the middle moved out, so that no one had to be ______ for long. They kept this up all night, until the wind dropped and the sun rose.
 + cold
 - alone || Chúng đứng sát nhau, không con nào một mình.
 - hungry || Đổi chỗ không giúp hết đói.
 - late || Không hợp nghĩa.
 E Đổi chỗ tránh gió: không con nào phải lạnh lâu, cold.
 #WIC E
-P The scientist kept careful ______ of everything she saw. Each evening she wrote down the weather, the time, and the number of birds on the pond, and she did this for thirty-two years.
+P The scientist kept careful ______ of everything she saw. Each evening she wrote down the weather, the time, and the number of birds on the pond, and she did this for thirty-two years. Her notebooks now fill a whole shelf, and younger scientists still use them.
 + records
 - secrets || Viết ghi chép không phải giữ bí mật.
 - promises || Không có lời hứa.
 - pets || Bà quan sát chim hoang.
 E Ghi lại mỗi tối suốt 32 năm: records = ghi chép.
 #WIC E
-P Unlike most cats, tigers ______ water. On hot days they lie in rivers for hours, and they have been seen swimming several kilometers at a time. Keepers in zoos often give them deep pools for this reason.
+P Unlike most cats, tigers ______ water. On hot days they lie in rivers for hours, and they have been seen swimming several kilometers at a time. Keepers in zoos often give them deep pools for this reason. Most house cats, by contrast, will run from a wet floor.
 + enjoy
 - fear || "Unlike most cats": khác với mèo sợ nước.
 - need || Loài mèo nào cũng cần nước, không tạo khác biệt.
@@ -27,7 +27,7 @@ P The lawyer's argument was so ______ that no one on the jury could follow it. I
 - familiar || Không giải thích vì sao không theo được.
 E Nhảy từ chuyện này sang chuyện khác: lộn xộn, disorganized.
 #WIC M
-P The two companies had been rivals for so long that news of their agreement was met with ______. Several reporters called to ask whether it was a joke.
+P The two companies had been rivals for so long that news of their agreement was met with ______. Several reporters called to ask whether it was a joke. It was not. The papers were signed on the following Monday, and the two presidents shook hands in front of a great many cameras.
 + disbelief
 - boredom || Gọi hỏi có phải đùa không thì không phải chán.
 - approval || Không có dấu hiệu tán thành.
@@ -75,7 +75,7 @@ Q Based on the text, how does Miss Jessie's smile affect the narrator and her fr
 - It reminds them of how she looked as a child. || Không được nhắc tới.
 E "Her look made our eyes fill suddenly with tears, more than if she had cried outright".
 #COT E
-P After an operation, patients were once told to rest in bed for a week or more. A doctor believes that patients recover faster after an operation if they begin to walk the next day.
+P Doctors have changed their minds about rest many times in the last century. After an operation, patients were once told to rest in bed for a week or more. A doctor believes that patients recover faster after an operation if they begin to walk the next day.
 Q Which finding, if true, would most directly support the doctor's belief?
 + Patients who walked the day after an operation went home two days earlier than similar patients who stayed in bed.
 - Patients who walked the day after an operation asked for more to eat and drink than patients who stayed in bed did. || Ăn nhiều hơn chưa phải là hồi phục nhanh hơn.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the doctor's belief?
 - Patients who stayed in bed after an operation had more visitors than the patients who got up to walk about did. || Số khách thăm không liên quan.
 E So sánh hai nhóm giống nhau, theo thời gian hồi phục.
 #COT M
-P Some historians think that the people of an ancient city traded with a distant island. Archaeologist Pia Holm agrees. So far, however, no written record of such trade has been found.
+P Some historians think that the people of an ancient city traded with a distant island. The city stood beside the sea, and its people were known as skilled sailors and potters. Archaeologist Pia Holm agrees. So far, however, no written record of such trade has been found.
 Q Which finding, if true, would most directly support Holm's view?
 + Cups found in the city are made of a clay that comes only from the island.
 - Cups found in the city are painted with pictures of ships and of the sea. || Vẽ thuyền không chứng minh buôn bán với đảo đó.
@@ -98,7 +98,7 @@ R June|400|150
 R July|420|480
 R August|450|500
 R September|390|140
-P In July and August, the museum let children in for free. The number of adults changed very little during those months. The number of children, however, rose sharply: ______
+P A natural history museum wanted more families to visit in the summer, when its halls were usually quiet. In July and August, the museum let children in for free. The number of adults changed very little during those months. The number of children, however, rose sharply: ______
 Q Which choice most effectively uses data from the graph to complete the text?
 + 150 children visited in June, but 480 visited in July.
 - 400 adults visited in June, and 420 visited in July. || Đây là người lớn.
@@ -120,70 +120,70 @@ P Drivers on one road were speeding past a school. The town painted lines across
 - covered up the signs that gave the road's speed limit. || Không nói tới biển báo.
 E Vạch dày dần tạo cảm giác xe đang tăng tốc, nên tài xế giảm ga.
 #BOU E
-P Very little light reaches the deep sea, where the squid lives. The giant squid has the largest eyes of any ______ each one is about the size of a dinner plate.
+P Very little light reaches the deep sea, where the squid lives. The giant squid has the largest eyes of any ______ each one is about the size of a dinner plate. With eyes like these, it may be able to see the faint glow of a large whale that is swimming toward it.
 + animal;
 - animal, || Comma splice.
 - animal || Hai câu dính liền.
 - animal, because, || Dấu phẩy sau because thừa.
 E Hai mệnh đề độc lập: chấm phẩy.
 #BOU E
-P Life on her small farm follows the same order every day. In the morning, my grandmother feeds the ______ waters the tomatoes, and reads the newspaper aloud to the cat.
+P Life on her small farm follows the same order every day. In the morning, my grandmother feeds the ______ waters the tomatoes, and reads the newspaper aloud to the cat. The cat, which is fifteen years old, usually falls asleep before she has finished the first page, but she reads on to the end.
 + chickens,
 - chickens || Danh sách ba hành động cần phẩy sau mục đầu.
 - chickens; || Danh sách đơn giản dùng phẩy.
 - chickens: || Hai chấm cắt danh sách.
 E Ba động từ song song: feeds..., waters..., and reads...
 #BOU M
-P The teacher asked the students why the Moon seems to change ______ On some nights it is a full circle, and on others it is only a thin curve.
+P The teacher asked the students why the Moon seems to change ______ On some nights it is a full circle, and on others it is only a thin curve. One girl said that the Earth's shadow must cover it. The teacher took out a lamp and a ball and showed them that the answer was different.
 + shape.
 - shape? || Câu hỏi gián tiếp ("asked... why") kết thúc bằng dấu chấm.
 - shape, || Câu chưa có dấu kết thúc.
 - shape; || Chấm phẩy không kết thúc câu.
 E "Asked why..." là câu kể có câu hỏi gián tiếp: dấu chấm.
 #BOU M
-P The view from the top of the mountain is famous, but it is not easy to enjoy. Hikers who want to see the ______ must start climbing at three o'clock in the morning.
+P The view from the top of the mountain is famous, but it is not easy to enjoy. Hikers who want to see the ______ must start climbing at three o'clock in the morning. Most of them bring a lamp, warm clothes, and something hot to drink, for the wind is very cold.
 + sunrise from the peak
 - sunrise, from the peak, || Hikers who... cần liền với động từ; cụm from the peak không phải phần chèn thêm.
 - sunrise from the peak, || Một dấu phẩy tách chủ ngữ khỏi động từ must.
 - sunrise from the peak; || Chấm phẩy tách chủ ngữ khỏi động từ.
 E Mệnh đề who hạn định và chủ ngữ dài: không có dấu phẩy trước động từ must.
 #FSS E
-P The keys to the old church ______ always kept in a blue jar behind the bakery's counter. Anyone in the village may borrow them. They only have to write their names in a small book.
+P The keys to the old church ______ always kept in a blue jar behind the bakery's counter. Anyone in the village may borrow them. They only have to write their names in a small book. Nobody has ever failed to bring them back before dark.
 + are
 - is || Chủ ngữ là keys (số nhiều), không phải church.
 - was || Số ít.
 - being || Không phải động từ chia.
 E The keys... are kept.
 #FSS E
-P While the soup ______ yesterday, my brother set the table and lit the candles. It was the first dinner that we had cooked for our parents.
+P While the soup ______ yesterday, my brother set the table and lit the candles. It was the first dinner that we had cooked for our parents. When they came home from work, they stood in the doorway for a moment and could not say a word.
 + was cooking
 - is cooking || Hiện tại: sai với yesterday.
 - cooks || Hiện tại: sai.
 - will cook || Tương lai: sai.
 E Hành động đang diễn ra trong quá khứ: was cooking.
 #FSS M
-P The baby elephants in the park are fed by hand because ______ mothers were killed by hunters. Keepers give them milk every three hours, day and night.
+P The baby elephants in the park are fed by hand because ______ mothers were killed by hunters. Keepers give them milk every three hours, day and night. When the animals are about three years old, they begin to spend their days with a wild group, and most of them soon stay with it.
 + their
 - there || There chỉ nơi chốn.
 - they're || They're = they are.
 - its || Số ít, trong khi elephants là số nhiều.
 E Mẹ CỦA CHÚNG, số nhiều: their.
 #TRA E
-P The path to the waterfall is the only way to see the falls from below, and it is steep and slippery. ______ visitors should wear strong shoes and carry a stick.
+P The path to the waterfall is the only way to see the falls from below, and it is steep and slippery. ______ visitors should wear strong shoes and carry a stick. Guides at the top will lend a stick to anyone who has not brought one.
 + Therefore,
 - However, || Lời khuyên thuận theo câu trước.
 - Meanwhile, || Không phải cùng lúc.
 - Similarly, || Không so sánh.
 E Dốc và trơn, VÌ VẬY cần giày tốt.
 #TRA E
-P My two uncles are very different. One has lived in the same house for sixty years. The other, ______ has lived in eleven countries and cannot remember all of his addresses.
+P My two uncles are very different. One has lived in the same house for sixty years. The other, ______ has lived in eleven countries and cannot remember all of his addresses. When they meet, each of them spends the whole evening telling the other that he has made a mistake.
 + on the other hand,
 - for example, || Đang so hai người trái nhau.
 - as a result, || Không phải hệ quả.
 - in short, || Không phải tóm tắt.
 E Hai người đối lập: on the other hand.
 #TRA M
-P Scientists thought that the frog had died out in the 1980s. No one had seen or heard one for thirty years. ______ in 2019, a student recorded a strange call beside a stream, and it was the frog's.
+P Scientists thought that the frog had died out in the 1980s. No one had seen or heard one for thirty years. ______ in 2019, a student recorded a strange call beside a stream, and it was the frog's. Scientists came the next week and found eleven of them.
 + Then,
 - Therefore, || Ba mươi năm không thấy không dẫn tới việc ghi âm được.
 - For instance, || Không phải ví dụ.

@@ -6,28 +6,28 @@ P When the storm knocked out the lights, no one in the house could find a candle
 - tired || Không dùng cho ý tưởng.
 E Cách làm đơn giản mà hiệu quả: thông minh, clever.
 #WIC E
-P Owls cannot move their eyes. To look to the side, an owl must ______ its whole head, and it can do so until it is facing almost backward.
+P Owls cannot move their eyes. To look to the side, an owl must ______ its whole head, and it can do so until it is facing almost backward. This helps it to find a mouse without moving its body, so that the mouse does not notice that it is being watched.
 + turn
 - hide || Giấu đầu thì không nhìn được.
 - feed || Không hợp nghĩa.
 - cool || Không hợp nghĩa.
 E "Facing almost backward": xoay đầu, turn.
 #WIC E
-P The rules of the game are simple, but winning is not. Most beginners can learn to play in ten minutes; it takes many years to become ______.
+P The rules of the game are simple, but winning is not. Most beginners can learn to play in ten minutes; it takes many years to become ______. The best players in the world still study old games every day, and they say that they learn something new from each one.
 + skilled
 - interested || Không cần nhiều năm mới thấy thích.
 - younger || Vô nghĩa.
 - honest || Không liên quan.
 E Học luật thì nhanh, chơi giỏi thì lâu: skilled.
 #WIC M
-P The town's old theater was supposed to be torn down in May. The plan was ______ when a construction worker, looking behind a wall, discovered a painting that had been hidden there for ninety years.
+P The town's old theater was supposed to be torn down in May. The plan was ______ when a construction worker, looking behind a wall, discovered a painting that had been hidden there for ninety years. The building is now a museum, and the worker was invited to cut the ribbon on the first day.
 + halted
 - completed || Phát hiện tranh thì không phá tiếp.
 - praised || Phát hiện tranh không khiến kế hoạch phá được khen.
 - announced || Kế hoạch đã có từ trước.
 E Tìm thấy tranh quý: kế hoạch phá dừng lại, halted.
 #WIC M
-P Young salmon leave the river where they were born and spend years in the ocean. When it is time to lay eggs, they return to the ______ river, sometimes swimming a thousand kilometers to reach it.
+P Young salmon leave the river where they were born and spend years in the ocean. When it is time to lay eggs, they return to the ______ river, sometimes swimming a thousand kilometers to reach it. Scientists believe that they find it again partly by its smell.
 + same
 - nearest || Bơi cả nghìn cây số thì không phải sông gần nhất.
 - empty || Không có thông tin.
@@ -75,7 +75,7 @@ Q Based on the text, why does the narrator try to appear strong?
 - He knows that no one in the town will believe he is innocent. || Ông nghĩ dễ chứng minh vô tội.
 E "That no physical debility might be construed into apprehension or conscious guilt": sợ người ta hiểu sự yếu ớt là có tội.
 #COT E
-P Basketball players must often decide in less than a second whether to pass or to shoot. A coach claims that her players make better decisions when they have slept at least eight hours.
+P Young athletes often stay up late to study after a long practice. Basketball players must often decide in less than a second whether to pass or to shoot. A coach claims that her players make better decisions when they have slept at least eight hours.
 Q Which finding, if true, would most directly support the coach's claim?
 + Players who had slept eight hours or more passed to an open teammate more often than players who had slept less.
 - Players who had slept eight hours or more arrived at practice later than the players who had slept less did. || Đến muộn không phải ra quyết định tốt.
@@ -98,7 +98,7 @@ R 0|100|100
 R 4|80|70
 R 8|60|38
 R 12|42|5
-P A magazine tested two phones by playing the same video on both until twelve hours had passed. It recommended Phone X to people who are away from home all day, because after twelve hours ______
+P Batteries in new phones last longer than they used to, but not all of them last equally long. A magazine tested two phones by playing the same video on both until twelve hours had passed. It recommended Phone X to people who are away from home all day, because after twelve hours ______
 Q Which choice most effectively uses data from the graph to complete the text?
 + Phone X still had 42% of its battery left, while Phone Y had only 5%.
 - Phone X had used more of its battery than it had used after eight hours. || Không so với Phone Y.
@@ -120,70 +120,70 @@ P In one study, some people were asked to write down three good things that had 
 - being asked how happy they were at the end of the month. || Cả hai nhóm đều được hỏi.
 E Cả hai cùng viết; chỉ khác nội dung: để ý điều tốt.
 #BOU E
-P My cousin bakes the same cake for every birthday in the family. The recipe is two hundred years ______ but it has only three steps, and even a beginner can follow it.
+P My cousin bakes the same cake for every birthday in the family. The recipe is two hundred years ______ but it has only three steps, and even a beginner can follow it. My aunt once tried to improve it by adding nuts, and nobody has let her forget it.
 + old,
 - old || Hai mệnh đề độc lập nối bằng but cần dấu phẩy.
 - old; || Chấm phẩy không cần khi đã có but trong câu đơn giản này; quy ước là phẩy trước but.
 - old: || Hai chấm không đứng trước but.
 E Mệnh đề độc lập + , but + mệnh đề độc lập.
 #BOU E
-P Lake Baikal, the deepest lake in the ______ holds about a fifth of all the fresh water on Earth's surface. It is home to a seal that lives nowhere else.
+P Lake Baikal, the deepest lake in the ______ holds about a fifth of all the fresh water on Earth's surface. It is home to a seal that lives nowhere else. The water is so clear that a person in a boat can sometimes see a stone forty meters below.
 + world,
 - world || Cụm chú thích mở bằng phẩy phải đóng.
 - world; || Chấm phẩy cắt chủ ngữ khỏi động từ holds.
 - world. || Tạo câu cụt.
 E "The deepest lake in the world" nằm giữa hai dấu phẩy.
 #BOU M
-P The actor forgot his line and stood in silence for nearly a ______ the audience, thinking that the silence was part of the play, began to clap.
+P The actor forgot his line and stood in silence for nearly a ______ the audience, thinking that the silence was part of the play, began to clap. He remembered the words at last, but he waited until the clapping had stopped before he said them.
 + minute;
 - minute, || Comma splice.
 - minute || Hai câu dính liền.
 - minute, so, || Dấu phẩy sau so thừa.
 E Hai mệnh đề độc lập, không liên từ: chấm phẩy.
 #BOU M
-P A new vase is still weak when it leaves the oven. After the glass has cooled for two ______ the glassblower taps it gently to be sure that there are no cracks.
+P A new vase is still weak when it leaves the oven. After the glass has cooled for two ______ the glassblower taps it gently to be sure that there are no cracks. If it rings like a bell, it is ready to be washed, packed in straw, and sent to the shop.
 + days,
 - days || Mệnh đề After đứng đầu cần dấu phẩy.
 - days; || Mệnh đề phụ không đứng độc lập.
 - days, then || Mệnh đề After rồi "then the glassblower" thừa: đã có After.
 E Mệnh đề phụ thời gian + phẩy + mệnh đề chính.
 #FSS E
-P A basket of apples from the trees behind the school ______ waiting on the teacher's desk every Monday morning. No one has ever seen who leaves it there.
+P A basket of apples from the trees behind the school ______ waiting on the teacher's desk every Monday morning. No one has ever seen who leaves it there. The teacher always eats one, and she gives the others to students who have come to school without breakfast.
 + is
 - are || Chủ ngữ là a basket (số ít).
 - were || Số nhiều.
 - being || Không phải động từ chia.
 E A basket (of apples) is.
 #FSS E
-P For the past six years, the same two swans ______ to our pond in March and stayed until the first snow. My father keeps a notebook with the dates of their visits.
+P For the past six years, the same two swans ______ to our pond in March and stayed until the first snow. My father keeps a notebook with the dates of their visits. This year they brought three young ones with them, and the whole street came out to look.
 + have come
 - come || "For the past six years" + "stayed" cần hiện tại hoàn thành.
 - will come || Tương lai: sai.
 - are coming || Hiện tại tiếp diễn không hợp.
 E Kéo dài từ quá khứ tới nay: have come and (have) stayed.
 #FSS M
-P A ranger stopped the group at the bottom of the trail. The hikers were told that ______ should carry extra water, because the next spring was dry.
+P A ranger stopped the group at the bottom of the trail. The hikers were told that ______ should carry extra water, because the next spring was dry. A few of them went back to the car to fetch some. The others filled their bottles at a tap beside the gate.
 + they
 - them || Tân ngữ, không làm chủ ngữ được.
 - their || Tính từ sở hữu.
 - themselves || Đại từ phản thân không làm chủ ngữ.
 E Cần chủ ngữ của should carry: they.
 #TRA E
-P Potatoes grow under the ground. ______ they are not roots. A potato is the swollen part of an underground stem, and its "eyes" are buds. New plants can grow from them.
+P Potatoes grow under the ground. ______ they are not roots. A potato is the swollen part of an underground stem, and its "eyes" are buds. New plants can grow from them. This is why a potato that is left too long in a dark cupboard begins to sprout.
 + Even so,
 - As a result, || Ở dưới đất không dẫn tới "không phải rễ".
 - For example, || Không phải ví dụ.
 - Likewise, || Không so sánh.
 E Mọc dưới đất nhưng không phải rễ: Even so.
 #TRA E
-P The library's new reading program was a success. ______ in its first month, children borrowed three times as many books as they had the month before. The staff had to order more shelves.
+P The library's new reading program was a success. ______ in its first month, children borrowed three times as many books as they had the month before. The staff had to order more shelves. Parents asked whether the program could go on through the summer as well.
 + In fact,
 - Otherwise, || Nghĩa "nếu không thì": sai.
 - Instead, || Không thay thế.
 - However, || Câu sau chứng minh, không đối lập.
 E Dữ kiện củng cố lời khẳng định: In fact.
 #TRA M
-P Glaciers look as if they never move. ______ surveyors who place markers on the ice find them, a year later, many meters down the valley. The ice carries the markers along as it flows.
+P Glaciers look as if they never move. ______ surveyors who place markers on the ice find them, a year later, many meters down the valley. The ice carries the markers along as it flows. In this way scientists can measure how fast the ice is moving.
 + Yet
 - So || Trông đứng yên không dẫn tới việc mốc dời đi.
 - Also || Câu sau trái với câu trước.

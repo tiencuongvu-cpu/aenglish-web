@@ -135,7 +135,7 @@ Q Which choice most logically completes the text?
 E Bà đã có câu hay từ một năm trước; trang có chỗ sửa thì bán được giá hơn. Ghép lại: câu dở có thể được viết sau, cố ý để gạch đi.
 K Đáp án đúng phải dùng CẢ HAI manh mối: thời gian (thư) và động cơ (tiền). Đáp án về trí nhớ chỉ dùng manh mối thứ nhất.
 #BOU H
-P Of the forty-one signs in the linguist's new alphabet, none gave more ______ the one for a sound that English does not have and that visitors, however long they listened, could not hear.
+P Of the forty-one signs in the linguist's new alphabet, none gave more ______ the one for a sound that English does not have and that visitors, however long they listened, could not hear. She has recorded it forty times, and she plays it to them slowly.
 + trouble than
 - trouble, than || Không đặt dấu phẩy trước "than" khi nó mở vế so sánh cần thiết ("more ... than").
 - trouble: than || Dấu hai chấm cắt đôi cấu trúc "more trouble than".
@@ -143,7 +143,7 @@ P Of the forty-one signs in the linguist's new alphabet, none gave more ______ t
 E "none gave more trouble than the one...": cấu trúc so sánh liền mạch, không có dấu câu ở giữa.
 K Câu dài khiến ta muốn nghỉ hơi. Hãy hỏi ngữ pháp, đừng hỏi hơi thở: "more" đang chờ "than".
 #BOU H
-P The river does not reach the sea in most ______ is spent long before that, on cotton, on lettuce, and on the fountains of a hotel in the desert that calls itself an oasis.
+P The river does not reach the sea in most ______ is spent long before that, on cotton, on lettuce, and on the fountains of a hotel in the desert that calls itself an oasis. Old people there remember boats, and their grandchildren think that they are joking.
 + years; its water
 - years, its water || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
 - years its water || Thiếu dấu câu giữa hai mệnh đề.
@@ -151,7 +151,7 @@ P The river does not reach the sea in most ______ is spent long before that, on 
 E "its water is spent..." là mệnh đề độc lập giải thích vế trước: chấm phẩy.
 K Danh sách phía sau có nhiều dấu phẩy làm rối mắt. Chỉ cần tìm chủ ngữ và động từ ở hai bên chỗ trống.
 #BOU H
-P Only one of the bridge's four lamps, the one nearest the ______ lit when the police arrived, and it was by the light of that lamp that the driver was reading.
+P Only one of the bridge's four lamps, the one nearest the ______ lit when the police arrived, and it was by the light of that lamp that the driver was reading. He had finished two chapters, he told them, and was sorry that they had come so soon.
 + mill, was
 - mill was || Phần chèn "the one nearest the mill" mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
 - mill; was || Chấm phẩy không được tách chủ ngữ với động từ.
@@ -159,7 +159,7 @@ P Only one of the bridge's four lamps, the one nearest the ______ lit when the p
 E Bỏ phần chèn: "Only one of the bridge's four lamps was lit when the police arrived".
 K Đáp án có "it" nghe xuôi tai vì ta đã quên chủ ngữ ở đầu câu. Luôn quay lại đọc từ đầu.
 #BOU X
-P The question before the court was a narrow ______ a promise that is made to a dying man, in front of no witnesses, about property that he does not own, is still a promise.
+P The question before the court was a narrow ______ a promise that is made to a dying man, in front of no witnesses, about property that he does not own, is still a promise. The judge took nine weeks to answer it.
 + one: whether
 - one; whether || Sau chấm phẩy phải là mệnh đề độc lập; "whether..." là mệnh đề phụ.
 - one. Whether || "Whether a promise ... is still a promise" không thành câu.
@@ -175,7 +175,7 @@ P The number of unpaid bills that the beekeeper had put away in the drawer, toge
 E Bỏ các phần phụ: "The number of unpaid bills ... troubled her ... less than the thought...".
 K Hai bẫy: "bills" đứng gần, và "together with the letters" trông như chủ ngữ kép. Cả hai không đổi số của "The number".
 #FSS H
-P Having been told for years that the attic was empty, ______ It was not the first time that a map had been found in that house.
+P Having been told for years that the attic was empty, ______ It was not the first time that a map had been found in that house. It showed the same house, drawn with one more room than it has. They are still measuring the walls.
 + the heirs were astonished to find a chest of maps behind the chimney.
 - a chest of maps behind the chimney astonished the heirs. || Thành ra cái rương "được nghe kể".
 - it was astonishing to find a chest of maps behind the chimney. || "it" không phải người được nghe kể.
@@ -183,7 +183,7 @@ P Having been told for years that the attic was empty, ______ It was not the fir
 E Ai "had been told for years"? Những người thừa kế: chủ ngữ phải là "the heirs".
 K Hỏi "ai làm / ai chịu hành động ở cụm mở đầu?" rồi chọn đáp án có người đó đứng ĐẦU.
 #FSS X
-P The curator asked that the vase, which had been broken and mended twice before the museum was even built, not ______ again until someone could find out what the second mender had used for glue.
+P The curator asked that the vase, which had been broken and mended twice before the museum was even built, not ______ again until someone could find out what the second mender had used for glue. That person, whoever it was, had done the better work of the two.
 + be moved
 - is moved || Sau "asked that" (yêu cầu) dùng động từ nguyên thể không chia.
 - was moved || Như trên; "not was moved" cũng sai trật tự.

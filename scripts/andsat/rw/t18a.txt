@@ -83,7 +83,7 @@ Q Which finding, if true, would best support Dijkstra's proposal while answering
 - Horses that were kept in the same field as zebras were bitten less often than horses that were kept in a field by themselves. || Hợp với giả thuyết mùi hơn: mùi ngựa vằn bảo vệ cả ngựa đứng gần.
 E Ngựa không có mùi ngựa vằn; hai loại áo cùng chất vải, chỉ khác vằn. Ít bị đốt hơn thì chỉ có thể do vằn.
 #COT H
-P The Merchant of Venice is a comedy written by William Shakespeare in the late 1590s. A critic claims that Portia presents mercy as something that rewards the person who shows it.
+P The Merchant of Venice is a comedy written by William Shakespeare in the late 1590s. A critic claims that Portia presents mercy as something that rewards the person who shows it. At this point in the play, she is dressed as a lawyer and is asking an angry man not to insist on his revenge.
 Q Which quotation from Portia's speech in the play most effectively illustrates the critic's claim?
 + "It is twice blest; / It blesseth him that gives and him that takes"
 - "The quality of mercy is not strain'd, / It droppeth as the gentle rain from heaven / Upon the place beneath" || Lòng khoan dung không ép buộc được; không nói người cho được gì.
@@ -133,14 +133,14 @@ P The puffin's beak is bright orange in summer and dull gray in winter. The chan
 - horn, which this || Thừa đại từ: "which" và "this" cùng làm chủ ngữ.
 E "for they found..." kết thúc ở "painted horn"; "This is in fact..." là câu mới.
 #BOU X
-P The museum owns three portraits of the merchant: one painted in Antwerp, when he was poor; one painted in Lisbon, when he was ______ one painted in prison, which is the only one in which he is smiling.
+P The museum owns three portraits of the merchant: one painted in Antwerp, when he was poor; one painted in Lisbon, when he was ______ one painted in prison, which is the only one in which he is smiling. His descendants have offered to buy the last one several times.
 + rich; and
 - rich, and || Các mục đã có phẩy bên trong ("in Antwerp, when he was poor") nên ngăn nhau bằng chấm phẩy.
 - rich: and || Hai chấm không ngăn các mục trong danh sách.
 - rich and || Thiếu dấu ngăn mục hai với mục ba.
 E Mục một kết thúc bằng chấm phẩy; mục hai cũng phải vậy, trước "and".
 #BOU X
-P The inspectors asked whether the machine had been tested, by whom, and with what ______ the foreman, who had been expecting the question for a week, answered that it had been tested by himself, that morning, with a hammer.
+P The inspectors asked whether the machine had been tested, by whom, and with what ______ the foreman, who had been expecting the question for a week, answered that it had been tested by himself, that morning, with a hammer. The machine was not used that week.
 + result;
 - result? || Đây là câu hỏi gián tiếp ("asked whether..."), không dùng dấu hỏi; chữ "the" viết thường cũng cho thấy câu chưa hết.
 - result, || Lỗi comma splice: hai mệnh đề độc lập.

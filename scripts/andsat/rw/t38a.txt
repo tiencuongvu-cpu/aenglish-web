@@ -91,7 +91,7 @@ Q Which finding, if true, would most seriously weaken Wierzba's argument?
 E Ong chủ đang chết dần mà cuckoo bee vẫn đông → "đông" KHÔNG còn là dấu hiệu tốt.
 K Claim: cuckoo bee nhiều → ong chủ khỏe. Muốn làm yếu "A → B" phải tìm A mà không B. Đáp án "ít mà ong chủ vẫn đông" là không A mà B: vô hại.
 #COT X
-P "An Essay on Criticism" is a 1711 poem by Alexander Pope. A student claims that Pope presents a small amount of knowledge as more harmful than a large amount, because it makes people overestimate what they know.
+P "An Essay on Criticism" is a 1711 poem by Alexander Pope. A student claims that Pope presents a small amount of knowledge as more harmful than a large amount, because it makes people overestimate what they know. He wrote the whole poem in rhyming pairs of lines, and he was only in his early twenties.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "There shallow draughts intoxicate the brain, / And drinking largely sobers us again."
 - "A little learning is a dangerous thing; / Drink deep, or taste not the Pierian spring" || Có ý "ít là nguy hiểm" nhưng chưa nói VÌ SAO (làm người ta say, tưởng mình giỏi).
@@ -133,14 +133,14 @@ Q Which choice most logically completes the text?
 E Học tiếng mới: từ thì học đúng, KIỂU CÂU cũ thì giữ → thứ mang theo từ tiếng cũ là NGỮ PHÁP.
 K Lập bảng hai cột: từ vựng / ngữ pháp; cũ / mới. Câu "Children... get its words right and keep the old sentence patterns" cho biết ô nào là "cũ".
 #BOU H
-P Synesthesia, a condition in which one sense calls up ______ been found to run in families: the novelist Vladimir Nabokov, his mother, and his son all saw letters in color, though never in the same colors.
+P Synesthesia, a condition in which one sense calls up ______ been found to run in families: the novelist Vladimir Nabokov, his mother, and his son all saw letters in color, though never in the same colors. They are said to have argued about it at breakfast.
 + another, has
 - another has || Phần giải thích "a condition in which..." phải đóng bằng dấu phẩy.
 - another; has || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "has been found".
 - another, it has || "it" thành chủ ngữ thừa.
 E "Synesthesia, [a condition in which one sense calls up another], has been found": đủ hai dấu phẩy.
 #BOU X
-P What the two rulers wanted from the treaty could hardly have been more ______ one hoped that it would end the war; the other, that it would give him time to win it.
+P What the two rulers wanted from the treaty could hardly have been more ______ one hoped that it would end the war; the other, that it would give him time to win it. Each of them found out within the year that the other had been lying too.
 + different:
 - different, || Dấu phẩy không nối được hai câu độc lập.
 - different: and || "and" ngay sau dấu hai chấm làm hỏng quan hệ giải thích.
@@ -156,14 +156,14 @@ P The house in which the composer was born, and to which, after thirty years of 
 E "The house in which..., [and to which... he returned...], had been turned into a shop".
 K Chủ ngữ "The house" cách động từ hơn hai mươi chữ. Nhấc phần chen ra rồi nối hai đầu.
 #BOU H
-P Paper was unknown in Rome, and papyrus was expensive. The wax tablet was the notebook of the ancient ______ could be scratched with a point, smoothed with the blunt end, and used again.
+P Paper was unknown in Rome, and papyrus was expensive. The wax tablet was the notebook of the ancient ______ could be scratched with a point, smoothed with the blunt end, and used again. A letter could be written on one, sent, and answered on the same surface.
 + world: it
 - world, it || Dấu phẩy không nối được hai câu độc lập.
 - world it || Hai câu dính liền.
 - world: and it || "and" làm hỏng quan hệ giải thích sau dấu hai chấm.
 E Vế sau giải thích vì sao gọi là "sổ tay": dấu hai chấm.
 #FSS X
-P The number of house sparrows in the city has fallen by half since 1990, and there ______ almost as many explanations for the decline as there are scientists who study it.
+P The number of house sparrows in the city has fallen by half since 1990, and there ______ almost as many explanations for the decline as there are scientists who study it. Some blame cats, some blame tidy roofs, and one blames the other scientists for frightening them.
 + are
 - is || Chủ ngữ thật là "almost as many explanations" (số nhiều).
 - has been || Số ít, sai với "explanations".
@@ -171,14 +171,14 @@ P The number of house sparrows in the city has fallen by half since 1990, and th
 E "there are... as many explanations": động từ hòa hợp với danh từ đứng SAU nó.
 K Với "there is/are", chủ ngữ nằm phía sau. Đừng để "The number... has" ở vế đầu kéo sang số ít.
 #FSS H
-P The site had been surveyed twice, and the builders expected no surprises. Hardly ______ down the last of the old theater's walls when a well that nobody had known about was found beneath the stage.
+P The site had been surveyed twice, and the builders expected no surprises. Hardly ______ down the last of the old theater's walls when a well that nobody had known about was found beneath the stage. Work stopped for a year, and the well is now the most visited part of the building.
 + had the workers pulled
 - the workers had pulled || "Hardly" đứng đầu câu đòi đảo ngữ.
 - did the workers pulled || "did" phải đi với động từ nguyên mẫu.
 - the workers pulled || Không đảo và sai thì.
 E "Hardly had + chủ ngữ + phân từ... when...": đảo ngữ với quá khứ hoàn thành.
 #FSS X
-P Hidden for eighty years behind a false wall, and known only from a description in a letter that few historians had thought worth believing, ______
+P Hidden for eighty years behind a false wall, and known only from a description in a letter that few historians had thought worth believing, ______ He asked only to be paid for the pipe. The museum has since hung it in the room with the false wall.
 + the painting was found by a plumber who was looking for a leak.
 - a plumber found the painting when he was looking for a leak. || "a plumber" không bị giấu sau tường tám mươi năm.
 - the discovery of the painting was made by a plumber looking for a leak. || "the discovery" không phải thứ bị giấu.

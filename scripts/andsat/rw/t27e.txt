@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Toast falls with the butter down because butter is heavier than bread. || Lý do là số vòng xoay, không phải trọng lượng của bơ.
 E Bàn thường: đủ nửa vòng, bơ xuống dưới. Bàn cao ba mét: đủ một vòng. Vậy do chiều cao.
 #COT M
-P A town would like more people to use its new bus. The mayor claims that people will ride it more often if they can see, on a sign at the stop, how many minutes they have to wait.
+P A town would like more people to use its new bus. The mayor claims that people will ride it more often if they can see, on a sign at the stop, how many minutes they have to wait. She has asked for two of the signs so that she can try the idea.
 Q Which finding, if true, would most directly support the mayor's claim?
 + At stops where such signs were put up, the number of riders rose, while at the other stops it stayed the same.
 - At stops with a roof, there were more riders on rainy days than there were at stops without one. || Nói về mái che, không về bảng giờ.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the mayor's claim?
 - The bus came on time more often in the second month than it had in the first. || Nói về giờ xe tới, không về số khách.
 E So trạm CÓ bảng với trạm KHÔNG có bảng, và đo số khách: đúng điều thị trưởng nói.
 #COT M
-P "Break, Break, Break" is an 1842 poem by Alfred Tennyson in which the speaker watches the sea. A student claims that the speaker longs for a person who is no longer with him.
+P "Break, Break, Break" is an 1842 poem by Alfred Tennyson in which the speaker watches the sea. A student claims that the speaker longs for a person who is no longer with him. Tennyson wrote it after the death of a close friend from his university, Arthur Hallam.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "But O for the touch of a vanish'd hand, / And the sound of a voice that is still!"
 - "Break, break, break, / On thy cold gray stones, O Sea!" || Chỉ gọi biển và tả sóng vỗ.
@@ -120,49 +120,49 @@ Q Which choice most logically completes the text?
 - will give blood to any bat that asks for it. || "not every hungry bat was fed".
 E Con từng chia sẻ thì được cho nhanh, con ích kỷ phải chờ: chúng nhớ ai tốt với mình.
 #BOU E
-P The ferry had already left when the family got to the ______ children cheered, because now they could spend another night on the island.
+P The ferry had already left when the family got to the ______ children cheered, because now they could spend another night on the island. Their parents sat down on a bag and laughed. They found a room above a bakery and woke up to the smell of bread.
 + dock. The
 - dock, the || Hai câu độc lập nối bằng dấu phẩy: comma splice.
 - dock the || Thiếu dấu câu giữa hai câu.
 - dock, and, the || Dấu phẩy sau "and" sai.
 E "The children cheered..." là câu mới: dùng dấu chấm.
 #BOU E
-P If you listen at the shell of an egg on the day before it ______ can sometimes hear the chick inside.
+P If you listen at the shell of an egg on the day before it ______ can sometimes hear the chick inside. It is breathing air for the first time, and it has begun to call to its mother. She often answers it with soft sounds of her own.
 + hatches, you
 - hatches. You || "If you listen..." đứng riêng thì không thành câu.
 - hatches; you || Chấm phẩy cần mệnh đề độc lập ở cả hai bên.
 - hatches you || Mệnh đề "If..." đứng đầu câu phải có dấu phẩy sau nó.
 E Mệnh đề phụ "If..." đứng trước mệnh đề chính: ngăn bằng dấu phẩy.
 #BOU M
-P The smallest mammal in the world, a bat that lives in caves in ______ less than a coin and could sleep on the end of your thumb.
+P The smallest mammal in the world, a bat that lives in caves in ______ less than a coin and could sleep on the end of your thumb. It was not known to science until the 1970s. It comes out for only a short time each evening to catch insects.
 + Thailand, weighs
 - Thailand weighs || Phần chèn mở bằng dấu phẩy sau "world" phải đóng bằng dấu phẩy.
 - Thailand; weighs || Chấm phẩy không được tách chủ ngữ với động từ.
 - Thailand. Weighs || Tách ra thì phần trước không có động từ chính.
 E "a bat that lives in caves in Thailand" chen giữa hai dấu phẩy; câu chính: "The smallest mammal ... weighs".
 #BOU M
-P The sandpiper runs down the beach after each wave and runs back up before the next ______ it has never been seen to get its knees wet.
+P The sandpiper runs down the beach after each wave and runs back up before the next ______ it has never been seen to get its knees wet. It is looking for tiny animals that the water has left in the wet sand, and it has only a few seconds to find them.
 + one, and
 - one || Thiếu dấu câu và từ nối giữa hai mệnh đề độc lập.
 - one, || Chỉ có dấu phẩy: comma splice.
 - one and, || Dấu phẩy phải đứng trước "and".
 E "it has never been seen..." là mệnh đề độc lập mới: dấu phẩy + and.
 #FSS E
-P The stones at the bottom of the well ______ covered with coins that people have thrown in for luck.
+P The stones at the bottom of the well ______ covered with coins that people have thrown in for luck. Once a year the children of the village climb down on a rope and bring them all up in a bucket. The money pays for new books at the school.
 + are
 - is || Chủ ngữ là "The stones", số nhiều; "well" chỉ nằm trong cụm giới từ.
 - was || Vẫn là số ít.
 - being || Không phải động từ chia thì.
 E "The stones ... are covered". Đừng để "well" đứng gần đánh lừa.
 #FSS M
-P When the lights came back on, the magician had disappeared, and his rabbit ______ quietly on the piano.
+P When the lights came back on, the magician had disappeared, and his rabbit ______ quietly on the piano. Everybody looked under the seats and behind the curtain. He was found at last in the back row, where he was eating an apple and clapping with everyone else.
 + was sitting
 - is sitting || Hiện tại, không khớp với "came" và "had disappeared".
 - will sit || Tương lai, không khớp với chuyện đã xảy ra.
 - sits || Hiện tại, không khớp.
 E Câu kể chuyện quá khứ: lúc đèn sáng, con thỏ ĐANG ngồi, was sitting.
 #FSS E
-P The cowbird lays its eggs in the nests of other birds and never sees ______ own young again.
+P The cowbird lays its eggs in the nests of other birds and never sees ______ own young again. The other birds feed the young cowbird as if it were theirs, even when it has grown much larger than they are. Some of them do notice and throw the egg out.
 + its
 - their || "The cowbird" số ít.
 - it's || Viết tắt của "it is", không phải sở hữu.

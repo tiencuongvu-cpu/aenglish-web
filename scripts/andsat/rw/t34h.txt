@@ -156,7 +156,7 @@ P Varves are layers of mud, one pale and one dark for each year, that settle on 
 - them. Geologists || "By counting them." không thành câu.
 E Cụm mở đầu "By counting them" + dấu phẩy + mệnh đề chính.
 #BOU H
-P Whether the comet that appeared in 1066 frightened the English as much as the Bayeux Tapestry ______ know: the tapestry was made for the people who had defeated them.
+P Whether the comet that appeared in 1066 frightened the English as much as the Bayeux Tapestry ______ know: the tapestry was made for the people who had defeated them. People who have lost a battle seldom pay for the embroidery.
 + suggests is more than we can
 - suggests, is more than we can || Dấu phẩy cắt chủ ngữ (cả mệnh đề "Whether...") khỏi động từ "is".
 - suggests; is more than we can || Dấu chấm phẩy cũng cắt chủ ngữ khỏi động từ.
@@ -171,7 +171,7 @@ P So unlike one another are the four versions of the song that were printed in t
 E "So unlike... and so little..., THAT the editors have printed them all": so... that.
 K Câu đảo ngữ mở bằng "So" + tính từ. Thấy "So" là đi tìm "that", dù nó cách xa hai dòng.
 #FSS X
-P Had the surveyors, whose instruments were the best that money could buy, taken the trouble to ask a single shepherd, they ______ that the lake on their map is there only in spring.
+P Had the surveyors, whose instruments were the best that money could buy, taken the trouble to ask a single shepherd, they ______ that the lake on their map is there only in spring. Three later expeditions carried boats to it in August.
 + would have learned
 - will have learned || "Had... taken" là giả định trái với quá khứ, cần "would have".
 - had learned || Mệnh đề chính của câu điều kiện loại 3 cần "would have".
@@ -179,7 +179,7 @@ P Had the surveyors, whose instruments were the best that money could buy, taken
 E "Had the surveyors taken..." = "If the surveyors had taken...": mệnh đề chính dùng "would have learned".
 K Đảo ngữ "Had + chủ ngữ" là câu điều kiện giấu chữ "if".
 #FSS H
-P What struck the reviewers of the first radio plays, accustomed as they were to judging an actor by his face and his hands, ______ how much could be told by a closing door.
+P What struck the reviewers of the first radio plays, accustomed as they were to judging an actor by his face and his hands, ______ how much could be told by a closing door. One actress complained that she had been praised for her shoes.
 + was
 - were || Chủ ngữ là mệnh đề "What struck the reviewers" (số ít), không phải "reviewers", "hands" hay "plays".
 - being || Không phải động từ chia thì; câu thiếu động từ chính.

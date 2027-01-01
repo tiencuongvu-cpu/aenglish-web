@@ -84,7 +84,7 @@ Q Which finding, if true, would most directly support Fontaine's claim?
 - Students who studied in two rooms said that they had found the work more interesting than usual. || Nói về sự thích thú, không nói về trí nhớ.
 E Cùng học hai lần; chỉ khác là một hay hai phòng; nhóm hai phòng nhớ nhiều hơn.
 #COT M
-P "A Poison Tree" is a 1794 poem by William Blake in which the speaker describes his anger at two people. In the poem, the speaker suggests that anger goes away when it is spoken aloud.
+P "A Poison Tree" is a 1794 poem by William Blake in which the speaker describes his anger at two people. In the poem, the speaker suggests that anger goes away when it is spoken aloud. It was printed in a book that Blake illustrated himself.
 Q Which quotation from the poem most effectively illustrates the claim?
 + "I was angry with my friend: / I told my wrath, my wrath did end."
 - "I was angry with my foe: / I told it not, my wrath did grow." || Trường hợp NGƯỢC lại: giữ kín thì cơn giận lớn lên.
@@ -121,49 +121,49 @@ Q Which choice most logically completes the text?
 E Cây già còn sống nhưng không có ong, không có cây con: còn đó mà KHÔNG CÓ TƯƠNG LAI.
 K "may therefore be" + lời phê bình: danh sách đếm đúng cái đang có nhưng bỏ sót điều sắp xảy ra.
 #BOU E
-P Asbestos does not burn, and for that reason it was once put into everything from theater curtains to ______ years passed before the public learned that breathing its dust could be deadly.
+P Asbestos does not burn, and for that reason it was once put into everything from theater curtains to ______ years passed before the public learned that breathing its dust could be deadly. It has now been removed from many schools, at great cost.
 + toasters. Many
 - toasters many || Hai câu đầy đủ dính liền.
 - toasters, many || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - toasters and, many || Dấu phẩy không đứng sau "and" khi nối hai câu.
 E "Asbestos does not burn..." và "Many years passed..." là hai câu đầy đủ: ngăn bằng dấu chấm.
 #BOU M
-P The Mariana Trench, the deepest part of the ______ so far below the surface that Mount Everest could be dropped into it and still be covered by more than a mile of water.
+P The Mariana Trench, the deepest part of the ______ so far below the surface that Mount Everest could be dropped into it and still be covered by more than a mile of water. The water there is close to freezing, and yet small animals live on the bottom.
 + ocean, lies
 - ocean lies || Cụm đồng vị mở bằng dấu phẩy phải đóng bằng dấu phẩy.
 - ocean; lies || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "lies".
 - ocean, it lies || "it" thành chủ ngữ thứ hai cho "lies".
 E "The Mariana Trench, [the deepest part of the ocean], lies...": cụm chen có đủ hai dấu phẩy.
 #BOU M
-P Long before anyone understood the chemistry of soil, farmers in the Middle Ages left one field in three empty every ______ resting, they had noticed, the soil gave better crops.
+P Long before anyone understood the chemistry of soil, farmers in the Middle Ages left one field in three empty every ______ resting, they had noticed, the soil gave better crops. Animals were sometimes allowed to eat the weeds that grew on it, and what they left behind helped as well.
 + year: after
 - year, after || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - year after || "every year after resting" làm hai câu dính liền.
 - year: after, || Dấu phẩy cắt giới từ "after" khỏi "resting".
 E Câu sau giải thích lý do của câu trước: dấu hai chấm; "after resting" là một cụm liền.
 #BOU H
-P The word "didgeridoo" does not come from any of the languages spoken by the people who ______ it seems to have been made up by English speakers in imitation of the sound.
+P The word "didgeridoo" does not come from any of the languages spoken by the people who ______ it seems to have been made up by English speakers in imitation of the sound. The people who play it have several names of their own for it, and these differ from one region to another.
 + invented the instrument;
 - invented the instrument, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - invented the instrument || Hai câu dính liền.
 - invented, the instrument; || Dấu phẩy cắt động từ "invented" khỏi tân ngữ.
 E Hai câu độc lập gắn ý: dấu chấm phẩy; không có dấu giữa "invented" và "the instrument".
 #FSS E
-P The detective had expected to find the marks of a single thief. Instead, each of the fingerprints that the police found on the two windows ______ to a different person.
+P The detective had expected to find the marks of a single thief. Instead, each of the fingerprints that the police found on the two windows ______ to a different person. The thieves, it seemed, had come as a party. One of them had even stopped to close the curtains.
 + belongs
 - belong || Chủ ngữ là "Each" (số ít), không phải "fingerprints" hay "windows".
 - have belonged || Số nhiều, sai với "Each".
 - belonging || Không phải động từ chia thì; câu thiếu động từ chính.
 E "Each of..." luôn là số ít: "belongs".
 #FSS M
-P The oldest long poem in the world was forgotten for ages. By the time the epic of Gilgamesh was read again in the nineteenth century, no one ______ its language for almost two thousand years.
+P The oldest long poem in the world was forgotten for ages. By the time the epic of Gilgamesh was read again in the nineteenth century, no one ______ its language for almost two thousand years. The clay tablets on which it was written had been broken into thousands of pieces.
 + had spoken
 - has spoken || "has spoken" nối tới hiện tại, không hợp mốc "By the time... was read".
 - speaks || Hiện tại đơn không hợp với quãng thời gian đã qua.
 - will have spoken || Tương lai hoàn thành trái với mốc quá khứ.
 E "By the time" + quá khứ đơn → việc kéo dài tới trước mốc đó dùng "had spoken".
 #FSS H
-P Engineers have long envied spiders, whose thread bends and stretches where steel would snap. Like the spider silk that it imitates, ______
+P Engineers have long envied spiders, whose thread bends and stretches where steel would snap. Like the spider silk that it imitates, ______ Its makers hope to use it for ropes, for parachutes, and for the threads with which doctors close a wound.
 + the new fiber can stretch to three times its length without breaking.
 - scientists have made a new fiber that can stretch to three times its length. || Nhà khoa học không "giống tơ nhện".
 - the length of the new fiber can be stretched three times without breaking. || "the length" không phải thứ bắt chước tơ nhện.

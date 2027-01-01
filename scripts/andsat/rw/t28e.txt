@@ -134,14 +134,14 @@ Q Which choice most logically completes the text?
 E Vạch trên tường giữ nguyên, sàn cao thêm vì thảm dày: đầu chạm vạch cao hơn, nên số đo lớn hơn thật.
 K Chênh 5 cm mà cao thật chỉ chừng 1 cm: phần còn lại phải do cách đo. Rồi kiểm hướng: đứng cao hơn thì số đo lớn hơn, khớp với các em sau 1998.
 #BOU M
-P The rhinoceros has poor eyesight and a very good ______ if the wind is behind you, it will know that you are there long before you know about the rhinoceros.
+P The rhinoceros has poor eyesight and a very good ______ if the wind is behind you, it will know that you are there long before you know about the rhinoceros. Guides therefore throw a little dust into the air before they decide which way to walk.
 + nose;
 - nose, || Hai mệnh đề độc lập nối chỉ bằng phẩy: comma splice.
 - nose || Thiếu dấu câu giữa hai mệnh đề.
 - nose, which || "which" làm chủ ngữ bị lặp với "it will know".
 E Vế sau "if the wind is behind you, it will know..." có mệnh đề chính riêng: nối bằng chấm phẩy.
 #BOU H
-P Those who had seen the film before it was ______ that the ending had been different, and that the dog had lived.
+P Those who had seen the film before it was ______ that the ending had been different, and that the dog had lived. The director had wanted to keep the sad one, but the owners of the cinema said that people would go home angry. Nobody has found the missing pages of the film.
 + cut remembered
 - cut, remembered || Không đặt dấu phẩy giữa chủ ngữ (cả cụm "Those who... cut") và động từ.
 - cut; remembered || Chấm phẩy tách chủ ngữ khỏi động từ.
@@ -149,7 +149,7 @@ P Those who had seen the film before it was ______ that the ending had been diff
 E Chủ ngữ dài "Those who had seen the film before it was cut" đi liền với động từ "remembered", không có dấu.
 K Chủ ngữ dài làm ta muốn nghỉ hơi. Nghỉ hơi không phải lý do đặt dấu phẩy.
 #BOU H
-P The map was drawn by a man who had never left ______ had asked every sailor who came into the harbor the same nine questions for twenty years.
+P The map was drawn by a man who had never left ______ had asked every sailor who came into the harbor the same nine questions for twenty years. It is not perfect, and one of the islands on it does not exist. Even so, captains used it for a century.
 + Lisbon but who
 - Lisbon, but, who || Dấu phẩy sau "but" sai.
 - Lisbon; but who || Chấm phẩy cần mệnh đề độc lập phía sau; "who had asked..." không phải.
@@ -157,21 +157,21 @@ P The map was drawn by a man who had never left ______ had asked every sailor wh
 E Hai mệnh đề "who" song song cùng tả "a man": "who had never left Lisbon but who had asked...".
 K Tìm cặp song song: "who had never..." và "who had asked...". Nối bằng "but" là đủ.
 #BOU M
-P The holograms on banknotes were not put there to be ______ were put there so that a shopkeeper with no machine and no training could see in a second whether a note was real.
+P The holograms on banknotes were not put there to be ______ were put there so that a shopkeeper with no machine and no training could see in a second whether a note was real. Copying one well is so difficult that few people try.
 + beautiful. They
 - beautiful, they || Hai câu độc lập nối bằng phẩy: comma splice.
 - beautiful they || Thiếu dấu câu giữa hai câu.
 - beautiful, and, they || Dấu phẩy sau "and" sai.
 E "They were put there so that..." là câu mới: dùng dấu chấm.
 #FSS M
-P Each of the forty-one lighthouses along that coast ______ its own pattern of flashes, so that a sailor who counts them can tell where he is.
+P Each of the forty-one lighthouses along that coast ______ its own pattern of flashes, so that a sailor who counts them can tell where he is. The keepers learned them by heart as children. Today a computer turns the lamps on and off, but nobody has changed the pattern.
 + has
 - have || Chủ ngữ là "Each", số ít.
 - having || Không phải động từ chia thì.
 - are having || Số nhiều và sai cách dùng.
 E "Each of the ... lighthouses" luôn là số ít: has.
 #FSS H
-P By the time the letter reached the island, the war that it announced ______ for three months.
+P By the time the letter reached the island, the war that it announced ______ for three months. The soldiers there had gone on watching the sea every night. They read it twice, put down their guns, and asked when the next ship would be coming to take them home.
 + had been over
 - has been over || Mốc "By the time... reached" ở quá khứ: cần quá khứ hoàn thành.
 - is over || Hiện tại, không khớp với "reached".
@@ -179,7 +179,7 @@ P By the time the letter reached the island, the war that it announced ______ fo
 E Chiến tranh kết thúc TRƯỚC khi thư tới: had been over.
 K "By the time + quá khứ" gần như luôn đòi "had + V3" cho việc xảy ra trước.
 #FSS H
-P Known for his patience with young players, ______ a boy's mistake three times in a row and only then, very quietly, to say what it had been.
+P Known for his patience with young players, ______ a boy's mistake three times in a row and only then, very quietly, to say what it had been. Most of them had already seen it for themselves by then, and they remembered it longer.
 + the coach liked to let the team see
 - the team was often shown by the coach || Thành ra "the team" nổi tiếng kiên nhẫn; và không nối được với "and only then ... to say".
 - it was the coach's habit to show the team || "it" không phải người kiên nhẫn.

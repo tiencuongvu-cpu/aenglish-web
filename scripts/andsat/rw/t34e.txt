@@ -125,7 +125,7 @@ Q Which choice most logically completes the text?
 - made each window out of pieces of exactly the same thickness. || "never of the same thickness throughout"; và cửa sổ thật sự dày ở đáy.
 E Kính không chảy, mảnh kính vốn dày mỏng không đều, mà cạnh dày lại ở dưới: thợ đã LẮP như thế.
 #BOU M
-P Richard Wagner asked for a tuba that did not yet ______ the instrument that was built for him, which looks more like a French horn than a tuba, is known today as the Wagner tuba.
+P Richard Wagner asked for a tuba that did not yet ______ the instrument that was built for him, which looks more like a French horn than a tuba, is known today as the Wagner tuba. It gives a dark, warm sound that fits between the horns and the trombones.
 + exist, and
 - exist and, || Dấu phẩy phải đứng trước "and", không phải sau.
 - exist, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
@@ -146,28 +146,28 @@ P Wagashi, the small sweets that are served with tea in Japan, are made to sugge
 - season, such as || "such as" không đi trước một mệnh đề đầy đủ.
 E Câu đầu đầy đủ; câu sau nêu ví dụ cụ thể cho "suggest the season": dấu hai chấm.
 #BOU M
-P Samuel Pepys wrote his famous diary in ______ system of quick signs that few of his friends could read, and he wrote the most private parts of it in a mixture of Spanish, French, and Latin as well.
+P Samuel Pepys wrote his famous diary in ______ system of quick signs that few of his friends could read, and he wrote the most private parts of it in a mixture of Spanish, French, and Latin as well. He was never found out while he lived.
 + shorthand, a
 - shorthand. A || Phần sau sẽ thành câu mà không có động từ chính trước ", and he wrote".
 - shorthand; a || Dấu chấm phẩy cần câu đầy đủ ở phía sau, không phải cụm "a system of...".
 - shorthand a || Thiếu dấu phẩy trước cụm đồng vị.
 E "a system of quick signs that few of his friends could read" là đồng vị giải thích "shorthand": có dấu phẩy ở cả hai đầu.
 #FSS M
-P The collection of old harpsichords, several of which had been damaged by damp, ______ moved to a drier building in 1998.
+P The collection of old harpsichords, several of which had been damaged by damp, ______ moved to a drier building in 1998. Visitors can now hear them as well as look at them. On the first Sunday of every month, a musician plays one piece on each, and people are asked not to clap too loudly.
 + was
 - were || Chủ ngữ là "The collection" (số ít), không phải "harpsichords".
 - have been || Số nhiều, và sai thì với mốc "in 1998".
 - being || Không phải động từ chia thì; câu thiếu động từ chính.
 E Bỏ phần chen: "The collection... was moved".
 #FSS H
-P Although a flatworm that is cut in two will grow into two complete worms, each of ______ can later be cut in two again, there is a limit to how small a piece can be and still recover.
+P Although a flatworm that is cut in two will grow into two complete worms, each of ______ can later be cut in two again, there is a limit to how small a piece can be and still recover. Scientists would like to know where that limit lies.
 + which
 - them || "each of them can..." là câu độc lập, chỉ ngăn bằng dấu phẩy thì sai.
 - whom || "whom" dùng cho người, không dùng cho giun.
 - it || "it" số ít, không chỉ được hai con giun, và cũng tạo câu độc lập.
 E Cụm chen phải là mệnh đề quan hệ: "two complete worms, each of WHICH can...".
 #FSS H
-P After examining the brushstrokes under a microscope, ______
+P After examining the brushstrokes under a microscope, ______ One of them pressed hard and worked quickly. The other, who did the face and the hands, used a brush with only a few hairs. The museum has changed the label, and both names are now on it.
 + the restorer decided that two painters had worked on the portrait.
 - the portrait was found by the restorer to be the work of two painters. || Bức chân dung không soi kính hiển vi.
 - it was decided by the restorer that two painters had worked on the portrait. || "it" không phải người soi.

@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Modern astronomers have corrected the mistakes that they found in an early Chinese map of the stars. || Họ đo sai số, không sửa bản đồ.
 E Hai nét chính: gộp ba danh sách của ba nhà thiên văn và sai lệch chỉ vài độ.
 #COT M
-P Biologist Renata Kovar claims that honeyguide birds, which lead people to wild bees' nests and eat the wax that is left behind, respond to a particular call that honey hunters use and not simply to human noise.
+P Biologist Renata Kovar claims that honeyguide birds, which lead people to wild bees' nests and eat the wax that is left behind, respond to a particular call that honey hunters use and not simply to human noise. The birds are wild, and no one trains them.
 Q Which finding, if true, would most directly support Kovar's claim?
 + The birds led hunters to a nest three times as often when the hunters made the call as when they spoke in ordinary voices.
 - The birds led hunters to a nest more often in dry months, when there are fewer flowers, than in rainy months. || So theo mùa, không so tiếng gọi với tiếng ồn thường.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Kovar's claim?
 - The birds led children to a nest as often as they led adults, whether or not the children were quiet. || Nếu ồn hay yên đều như nhau thì tiếng gọi không có vai trò gì.
 E Cần so tiếng gọi riêng với tiếng người bình thường: tiếng gọi hiệu quả gấp ba.
 #COT H
-P "The New Colossus" is an 1883 sonnet by Emma Lazarus about the Statue of Liberty. A student claims that Lazarus presents the statue as different from an ancient monument that celebrated power over others.
+P "The New Colossus" is an 1883 sonnet by Emma Lazarus about the Statue of Liberty. A student claims that Lazarus presents the statue as different from an ancient monument that celebrated power over others. The sonnet was written to raise money for the base on which the statue now stands in New York Harbor.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Not like the brazen giant of Greek fame, / With conquering limbs astride from land to land"
 - "Give me your tired, your poor, / Your huddled masses yearning to breathe free" || Lời chào đón người nhập cư; không có sự so sánh với tượng cổ.
@@ -127,7 +127,7 @@ P The Swiss village of Gruyères has given its name to a cheese that people have
 - years and, the || Dấu phẩy sau "and" đặt sai chỗ.
 E "people have made there for nine hundred years" kết thúc một câu; "The wheels... are turned" là câu mới.
 #BOU M
-P Naturalist Jeanne Baret sailed around the world in the 1760s disguised as a ______ French navy did not allow women on its ships, and she was hired as the assistant of the expedition's botanist.
+P Naturalist Jeanne Baret sailed around the world in the 1760s disguised as a ______ French navy did not allow women on its ships, and she was hired as the assistant of the expedition's botanist. On an island in the Pacific, people are said to have seen at once that she was a woman.
 + man: the
 - man, the || Lỗi comma splice.
 - man the || Thiếu dấu giữa hai mệnh đề.
@@ -141,7 +141,7 @@ P The bark of the cork oak can be stripped from the living tree without harming 
 - stripped and, || Dấu phẩy phải đứng trước "and".
 E Hai mệnh đề độc lập ("The tree must be..." và "the bark is allowed...") nối bằng phẩy + and.
 #BOU H
-P Of the seven people who reached the summit that day, only one, the Nepalese climber Pasang ______ had been there before. She knew where the snow was likely to give way, and the others followed exactly in her steps.
+P Of the seven people who reached the summit that day, only one, the Nepalese climber Pasang ______ had been there before. She knew where the snow was likely to give way, and the others followed exactly in her steps. They were back in the camp before dark, and not one of them was hurt.
 + Dolma,
 - Dolma || Phần chèn "the Nepalese climber Pasang Dolma" đã mở bằng phẩy thì phải đóng bằng phẩy.
 - Dolma— || Mở bằng phẩy mà đóng bằng gạch ngang là sai cặp.

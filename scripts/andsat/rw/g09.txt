@@ -1,19 +1,19 @@
 #FSS E
-P The number of languages spoken in the city's public schools ______ grown from forty to more than one hundred since the 1980s.
+P Teachers in the port city have had to become resourceful. A single classroom may include children who speak Tagalog, Somali, and Portuguese at home. The number of languages spoken in the city's public schools ______ grown from forty to more than one hundred since the 1980s. The district now trains older students to work as interpreters at meetings with parents.
 + has
 - have || "The number of" luôn số ít, dù danh từ theo sau là số nhiều.
 - are || Sai số, và "are grown" sai nghĩa.
 - having || Không phải động từ chia.
 E The NUMBER has grown. So sánh: A number of languages HAVE disappeared.
 #FSS M
-P Neither the original manuscript nor the two copies made by the author's sister ______ the final chapter that readers know today.
+P The publication history of the novel is a puzzle. It first appeared in a magazine, and the handwritten versions that survive were all completed before that date. Neither the original manuscript nor the two copies made by the author's sister ______ the final chapter that readers know today. Most scholars therefore believe that the author added it while correcting the magazine's proofs.
 + contain
 - contains || Neither... nor: động từ theo chủ ngữ gần hơn, là "the two copies".
 - containing || Câu mất động từ chính.
 - has contained || Số ít, không khớp "copies".
 E Với either... or và neither... nor, động từ theo phần đứng gần nó: copies contain.
 #FSS M
-P Each of the instruments that the ensemble uses on tour ______ rebuilt from parts of older ones.
+P The ensemble performs music from the seventeenth century, but flutes and viols of that age are too fragile to survive months of trains and hotel rooms. Each of the instruments that the ensemble uses on tour ______ rebuilt from parts of older ones. The musicians say that audiences cannot hear the difference, though they themselves can.
 + has been
 - have been || Chủ ngữ là "Each", không phải "instruments".
 - are || Số nhiều.

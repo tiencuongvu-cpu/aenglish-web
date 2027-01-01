@@ -34,7 +34,7 @@ P Engineers expected the new pump to fail within a year. Instead it has proved r
 - adjustable || Không có thông tin về điều chỉnh.
 E Sau dấu hai chấm là bằng chứng: 11 năm, không thay gì. Vậy là **bền**.
 #WIC M
-P The judge asked the witness to ______ her answer, since "a while" might have meant ten minutes or two hours.
+P In a trial that turned on timing, one answer threatened to confuse the jury. The witness had said only that the delivery van stood outside the shop for "a while." The judge asked the witness to ______ her answer, since "a while" might have meant ten minutes or two hours.
 + clarify
 - defend || Quan tòa không phản đối câu trả lời, chỉ thấy nó chưa rõ.
 - repeat || Lặp lại "a while" thì vẫn không rõ.

@@ -1,5 +1,5 @@
 #FSS E
-P Because the ink on the scroll had faded almost completely, the conservators ______ it under infrared light, which made the characters visible again.
+P Among the documents recovered from the collapsed library was a letter that no one had been able to read for more than a century. Because the ink on the scroll had faded almost completely, the conservators ______ it under infrared light, which made the characters visible again. The letter turned out to be a complaint about the price of lamp oil.
 + photographed
 - photographing || Mệnh đề chính cần động từ chia. "Photographing" biến cả câu thành mảnh câu.
 - having photographed || Dạng phân từ, không làm động từ chính.
@@ -13,7 +13,7 @@ P Although the violin maker left no written account of his ______ the tool marks
 - methods, and || Đã có "Although" thì không thêm "and" hay "but" nữa.
 E Mệnh đề phụ thuộc đứng đầu + dấu phẩy + câu chính.
 #BOU M
-P The museum's newest gallery is devoted to objects that ordinary people ______ no curator a century ago would have thought them worth keeping.
+P Museums once collected mainly what the powerful had owned: crowns, portraits, ceremonial swords. That habit has begun to change. The museum's newest gallery is devoted to objects that ordinary people ______ no curator a century ago would have thought them worth keeping. Visitors now file past chipped mugs, bus tickets, and a drawer of worn-out keys.
 + discarded because
 - discarded. Because || Sau dấu chấm chỉ còn mệnh đề "Because..." đứng lẻ, là mảnh câu.
 - discarded; because || Bên phải dấu chấm phẩy phải là câu hoàn chỉnh; "because..." thì không.

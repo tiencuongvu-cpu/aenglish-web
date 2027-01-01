@@ -6,14 +6,14 @@ P In 1938, a museum curator in South Africa noticed an unusual blue fish in a tr
 - have believed || Hiện tại hoàn thành nối tới bây giờ, nhưng niềm tin đã chấm dứt năm 1938.
 E Việc xảy ra trước một mốc trong quá khứ (noticed, 1938): quá khứ hoàn thành.
 #FSS M
-P Every autumn, monarch butterflies leave the northern United States and southern Canada and ______ thousands of kilometers to a few forests in central Mexico.
+P Few insects travel as far as the monarch, and no single butterfly completes the whole yearly circuit. The journey south, however, is made by one generation. Every autumn, monarch butterflies leave the northern United States and southern Canada and ______ thousands of kilometers to a few forests in central Mexico. There they cluster on fir trees in such numbers that branches bend under their weight.
 + fly
 - flew || "Every autumn" và "leave" cho biết thói quen: hiện tại đơn.
 - had flown || Không có mốc quá khứ nào.
 - flying || Leave ... and ______: hai động từ song song, phải cùng dạng.
 E Leave and fly: song song và cùng thì hiện tại đơn.
 #FSS M
-P Since the dam was removed in 2014, salmon ______ to stretches of the river that they had not reached in a century.
+P For most of the twentieth century, a concrete dam blocked the lower river, and fish returning from the sea could go no farther than its base. Since the dam was removed in 2014, salmon ______ to stretches of the river that they had not reached in a century. Biologists tracking the fish by radio tag expect the numbers to keep rising.
 + have returned
 - returned || "Since + mốc" với việc kéo dài tới nay cần hiện tại hoàn thành.
 - return || Hiện tại đơn không đi với "since 2014".
@@ -27,7 +27,7 @@ P In the opening chapter of the novel, a young clerk finds a key in the pocket o
 - would try || Mang nghĩa giả định hoặc thói quen quá khứ.
 E Mạch kể ở hiện tại (finds, has begun). Việc đã hoàn tất trước "the end of the book" là hiện tại hoàn thành: has tried.
 #FSS H
-P The engineers calculated that if the tower ______ even two degrees farther, its center of gravity would lie outside its base.
+P The bell tower had been tilting slowly for two centuries, and visitors had come to regard its slant as charming. A survey carried out after the earthquake was less cheerful. The engineers calculated that if the tower ______ even two degrees farther, its center of gravity would lie outside its base. Work to stabilize the foundation began the following week.
 + leaned
 - will lean || Điều kiện không có thật: mệnh đề if không dùng will.
 - leans || Đi với will trong câu điều kiện loại một, còn ở đây là would.

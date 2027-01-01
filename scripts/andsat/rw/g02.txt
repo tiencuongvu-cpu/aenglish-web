@@ -1,5 +1,5 @@
 #FSS E
-P The oldest of the bells hanging in the cathedral's three towers ______ cast in 1411, long before the towers themselves were finished.
+P The cathedral at the center of the old port is known less for its windows than for its sound, which carries far out to sea. The oldest of the bells hanging in the cathedral's three towers ______ cast in 1411, long before the towers themselves were finished. Until then, it rang from a wooden frame in the churchyard.
 + was
 - were || Chủ ngữ là "The oldest" (chiếc cổ nhất, số ít), không phải "bells" hay "towers".
 - are || Vừa sai số (số nhiều), vừa sai thì: mốc 1411 đòi quá khứ.
@@ -20,7 +20,7 @@ P What historians of the canal have only recently begun to appreciate ______ the
 - having been || Vẫn không phải động từ chia.
 E Cả mệnh đề "What historians ... appreciate" làm chủ ngữ và được tính là số ít: What they have begun to appreciate is the number...
 #FSS M
-P In the shallow lakes left behind by the retreating glacier ______ a species of shrimp found nowhere else on the continent.
+P When ice sheets withdraw, they leave behind basins that fill with meltwater and remain cut off from other bodies of water for thousands of years. Such isolation can produce unusual animals. In the shallow lakes left behind by the retreating glacier ______ a species of shrimp found nowhere else on the continent. Biologists have counted it in only six of the lakes, all of them less than three meters deep.
 + lives
 - live || Câu đảo ngữ. Chủ ngữ là "a species" (số ít) đứng sau động từ, không phải "lakes".
 - living || Mất động từ chính.

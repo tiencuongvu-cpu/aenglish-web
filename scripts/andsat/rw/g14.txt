@@ -1,19 +1,19 @@
 #FSS M
-P Built entirely without nails, ______
+P The wooden temple on the hillside has puzzled engineers, for the modern buildings around it have been repaired or replaced again and again. Its posts and beams are not fixed rigidly but fitted together so that they can shift slightly. Built entirely without nails, ______
 + the temple has survived more than thirty major earthquakes.
 - more than thirty major earthquakes have been survived by the temple. || Trận động đất không được "xây không cần đinh".
 - its builders relied on interlocking beams that shift during earthquakes. || Người thợ không được "xây".
 - earthquakes have struck the temple more than thirty times. || Động đất không được "xây".
 E Cụm mở đầu "Built entirely without nails" bổ nghĩa cho danh từ ngay sau dấu phẩy. Cái gì được xây? The temple.
 #FSS M
-P Hoping to learn whether elephants recognize one another's voices, ______
+P Elephants live in groups whose members often wander out of sight of one another, and they keep in touch through low rumbling calls. Whether a listener can tell who is calling was long uncertain. Hoping to learn whether elephants recognize one another's voices, ______
 + researchers played recorded calls near a watering hole in Kenya.
 - recorded calls were played near a watering hole in Kenya. || Tiếng kêu ghi âm không "hy vọng" gì.
 - a watering hole in Kenya was chosen as the site for playing recorded calls. || Vũng nước không "hy vọng".
 - the researchers' recorded calls were played near a watering hole in Kenya. || Danh từ chính là "calls", không phải "researchers".
 E Ai hy vọng? Researchers. Chú ý bẫy sở hữu cách ở đáp án cuối: "the researchers' calls" vẫn là calls.
 #FSS H
-P Although written for a children's magazine, ______
+P The story is only nine pages long and concerns a fox who refuses to believe in the moon. It first appeared in 1921 between a crossword puzzle and an advertisement for pencils. Although written for a children's magazine, ______
 + the story was read closely by the country's leading philosophers.
 - the country's leading philosophers read the story closely. || Các triết gia không được "viết cho tạp chí".
 - readers of the story included the country's leading philosophers. || Người đọc không được "viết".

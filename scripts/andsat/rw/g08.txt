@@ -13,11 +13,11 @@ P Most visitors assume that the garden's stone lanterns are ancient. The largest
 - them however, || Cũng thiếu một đầu.
 E Câu hai chỉ là MỘT câu: "The largest of them was carved in 1974". However chen vào giữa nên có phẩy hai bên.
 #BOU H
-P The orchestra had rehearsed the symphony for only two ______ the critics who attended the premiere praised its precision.
+P The symphony is notorious among musicians for its sudden changes of tempo, and most ensembles set aside several weeks to prepare it. A flood at the concert hall had made that impossible. The orchestra had rehearsed the symphony for only two ______ the critics who attended the premiere praised its precision. One of them called the final movement flawless.
 + days; nevertheless,
 - days, nevertheless, || Nevertheless là trạng từ, không nối hai câu bằng dấu phẩy được.
 - days nevertheless, || Run-on.
-- days, nevertheless; || Gán nevertheless cho câu một. "Tuy vậy" phải nói về lời khen ở câu hai.
+- days, nevertheless; || Gán nevertheless cho mệnh đề trước. "Tuy vậy" phải nói về lời khen ở mệnh đề sau.
 E Câu + ; + trạng từ nối + , + câu.
 #BOU H
 P The committee found no evidence that the seeds had been stolen. They had been lent, ______ to a second laboratory, which had failed to record their arrival.
@@ -27,14 +27,14 @@ P The committee found no evidence that the seeds had been stolen. They had been 
 - rather. To || Tạo ra mảnh câu "To a second laboratory, which...".
 E Rather chen giữa động từ và phần sau nó: phẩy hai đầu.
 #BOU M
-P After three seasons of digging, the archaeologists still could not say why the well had been filled with broken ______
+P The well at the edge of the settlement was dry, carefully built, and apparently never used for water. At the bottom, the team found thousands of fragments of bowls and jars, none of which matched the style made in the village itself. After three seasons of digging, the archaeologists still could not say why the well had been filled with broken ______
 + pottery.
 - pottery? || Câu hỏi nằm bên trong câu kể ("could not say why..."), nên kết thúc bằng dấu chấm.
 - pottery, || Câu không thể kết thúc bằng dấu phẩy.
 - pottery: || Không có gì theo sau.
 E Câu hỏi gián tiếp: trật tự chủ ngữ + động từ (the well had been filled), kết thúc bằng dấu chấm.
 #BOU M
-P When the botanist showed her sketch to the villagers, she wanted to know not whether they had seen the plant but what ______
+P The plant had been described only once, in a traveler's journal from 1838, and the botanist suspected that it still grew in the valley under a local name that no scientific work had recorded. When the botanist showed her sketch to the villagers, she wanted to know not whether they had seen the plant but what ______
 + they called it.
 - did they call it? || Câu hỏi gián tiếp không đảo ngữ và không có dấu hỏi.
 - they called it? || Trật tự đúng nhưng cả câu là câu kể, không dùng dấu hỏi.

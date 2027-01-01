@@ -1,4 +1,4 @@
-const E=require('../../public/andsat/js/engine.js'),C=require('../../public/andsat/js/content.js');E.setRW(JSON.parse(require('fs').readFileSync(__dirname+'/../../public/andsat/data/rw.json')));
+const E=require('../../public/andsat/js/engine.js'),C=require('../../public/andsat/js/content.js');E.setRW(JSON.parse(require('fs').readFileSync(__dirname+'/../../private/andsat/rw.json')));
 let bad=0;const a=(c,m)=>{if(!c){bad++;console.log('FAIL',m)}};
 const sim=(kind,key,p)=>{const S=E.start(kind,key);for(;;){const m=S.mods[S.mi];m.qs.forEach((id,i)=>{const q=E.get(id);a(q,'missing '+id);const P=typeof p==='function'?p(q):p;const ok=((E.hash(id+P)%1000)/1000)<P;m.ans[id]=q.type==='spr'?(ok?String(q.ans):'-99'):(ok?q.ans:(q.ans+1)%4)});if(E.next(S)==='end')break;S.mi++}return E.result(S)};
 for(const k of E.mocks().map(s=>s.slice(1))){console.log('mock',k,[0,.2,.35,.5,.6,.7,.8,.9,.96,1].map(p=>{const r=sim('full',k,p);return p+':'+r.rw+'+'+r.math+'('+r.rR+r.rM+')'}).join(' '));}

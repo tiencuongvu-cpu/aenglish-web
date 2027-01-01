@@ -1,7 +1,7 @@
-/* vocab-deep/d*.txt (word|family|synonyms|antonyms|collocations|second example|note) -> public/andsat/data/books/words.json.
+/* vocab-deep/d*.txt (word|family|synonyms|antonyms|collocations|second example|note) -> private/andsat/books/words.json.
    American IPA is made from the CMU Pronouncing Dictionary once and kept in vocab-deep/ipa.json:
    CMU=/path/to/node_modules/cmu-pronouncing-dictionary node build-words.js */
-const fs = require('fs'), path = require('path'), D = path.join(__dirname, 'vocab-deep'), OUT = path.join(__dirname, '../../public/andsat/data/books/words.json');
+const fs = require('fs'), path = require('path'), D = path.join(__dirname, 'vocab-deep'), OUT = path.join(__dirname, '../../private/andsat/books/words.json');
 const { VOCAB } = require('../../public/andsat/js/content.js'), IF = path.join(D, 'ipa.json');
 let ipa = fs.existsSync(IF) ? JSON.parse(fs.readFileSync(IF)) : {};
 const V = { AA: 'ɑː', AE: 'æ', AH: 'ʌ', AO: 'ɔː', AW: 'aʊ', AY: 'aɪ', EH: 'e', ER: 'ɜːr', EY: 'eɪ', IH: 'ɪ', IY: 'iː', OW: 'oʊ', OY: 'ɔɪ', UH: 'ʊ', UW: 'uː' };

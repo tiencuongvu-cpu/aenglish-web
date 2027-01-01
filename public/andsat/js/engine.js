@@ -3,7 +3,7 @@
 'use strict';
 const MG = root.MathGen || require('./mathgen.js'), CT = root.Content || require('./content.js');
 let RW = [], RI = {}; const cache = new Map();
-const setRW = a => { RW = a; RI = Object.fromEntries(a.map(q => [q.id, q])); };
+const setRW = a => { RW = a; RI = Object.fromEntries(a.filter(q => !q.lock).map(q => [q.id, q])); };
 const setOf = q => q.id.split('.')[1];
 const isMock = q => /^t\d/.test(setOf(q));
 function get(id) {
@@ -131,7 +131,7 @@ function result(S) {
   if (['full', 'rw'].includes(S.kind)) R.rw = score(r, S.rR === 'H'); if (['full', 'math'].includes(S.kind)) R.math = score(m, S.rM === 'H'); if (R.rw && R.math) R.total = R.rw + R.math; return R;
 }
 /* practice sets */
-const poolRW = (sk, D, v) => RW.filter(q => !isMock(q) && (q.v || 1) <= v && sk.includes(q.skill) && D.includes(q.d));
+const poolRW = (sk, D, v) => RW.filter(q => !q.lock && !isMock(q) && (q.v || 1) <= v && sk.includes(q.skill) && D.includes(q.d));
 function pick(o) { /* {skills, diff:'MIX'|'E'..|'X'|'HX', n, seed, v, avoid:Set} : stable for one seed and bank release v */
   const v = o.v || NOW, TV = s => TB[s].filter(t => TIX[t.id] < BANK[v]);
   const D = o.diff === 'MIX' ? 'EMH' : o.diff === 'ALL' ? 'EMHX' : o.diff; const sk = o.skills, out = [], used = new Set(); const rs = sk.filter(s => CT.SKILLS[s][0] === 'R'), ms = sk.filter(s => CT.SKILLS[s][0] === 'M');

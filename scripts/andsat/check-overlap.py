@@ -2,7 +2,7 @@
 Run after build-rw.js: python3 scripts/andsat/check-overlap.py t13a t13e t13h
 Prints the closest older question for each; read any pair above about 0.3 and change the topic if both ask the same thing."""
 import json, re, math, sys, collections, os
-D = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../public/andsat/data/rw.json')))
+D = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../private/andsat/rw.json')))
 text = lambda q: ' '.join([q.get('p1') or '', q.get('p2') or '', q.get('p') or ''] + (q.get('notes') or []))
 S = {q['id']: set(re.findall(r'[a-z]{4,}', text(q).lower())) for q in D}
 df = collections.Counter(w for s in S.values() for w in s)

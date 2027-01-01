@@ -2,7 +2,7 @@
    solved.txt block: "@question id = correct answer", R how to read it, W name of a method, s its steps, X a typical wrong attempt, T what to remember.
    A set never changes once live: add a new set after the others instead. Run after build-rw.js. */
 const fs = require('fs'), path = require('path'), at = p => path.join(__dirname, p);
-const MG = require('../../public/andsat/js/mathgen.js'), CT = require('../../public/andsat/js/content.js'), RW = JSON.parse(fs.readFileSync(at('../../public/andsat/data/rw.json')));
+const MG = require('../../public/andsat/js/mathgen.js'), CT = require('../../public/andsat/js/content.js'), RW = JSON.parse(fs.readFileSync(at('../../private/andsat/rw.json')));
 const RI = Object.fromEntries(RW.map(q => [q.id, q])), err = [], get = id => { if (id[0] === 'r') return RI[id]; const [, t, s, spr] = id.split('.'); return MG.make(t, +s, !!spr); };
 const SK = {}; Object.keys(CT.SKILLS).filter(s => CT.SKILLS[s][0] === 'M').forEach(s => { SK[s] = { solved: [], sets: [] }; });
 const used = new Set();

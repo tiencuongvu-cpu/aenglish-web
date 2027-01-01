@@ -3,8 +3,8 @@
 /* Book chapters are live and class tasks use them (js/long.js), so their math stays on bank release 3. */
 const BOOK = new Set(require('./bank.json')[2].math);
 const fs = require('fs'), path = require('path'), P = path.join(__dirname, '../../public/andsat');
-const C = require(P + '/js/content.js'), G = require(P + '/js/mathgen.js'), bank = JSON.parse(fs.readFileSync(P + '/data/rw.json'));
-const D = P + '/data/books', w = (b, n, s) => { fs.mkdirSync(`${D}/${b}`, { recursive: true }); fs.writeFileSync(`${D}/${b}/${n}.md`, s.trim() + '\n'); }, n2 = n => String(n).padStart(2, '0');
+const C = require(P + '/js/content.js'), G = require(P + '/js/mathgen.js'), bank = JSON.parse(fs.readFileSync(P + '/../../private/andsat/rw.json'));
+const D = P + '/../../private/andsat/books', w = (b, n, s) => { fs.mkdirSync(`${D}/${b}`, { recursive: true }); fs.writeFileSync(`${D}/${b}/${n}.md`, s.trim() + '\n'); }, n2 = n => String(n).padStart(2, '0');
 const LV = { E: 'Khởi động', M: 'Vừa sức', H: 'Khó', X: 'Cực khó' };
 const dash = s => s.replace(/\n/g, ' ');
 /* where each skill is taught: [book chapter in rw or math, chapter in Intensive 1600, minutes for the chapter] */

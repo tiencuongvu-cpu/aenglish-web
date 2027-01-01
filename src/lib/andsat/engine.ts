@@ -5,8 +5,8 @@
 import * as engineFile from "../../../public/andsat/js/engine.js";
 import * as contentFile from "../../../public/andsat/js/content.js";
 import longFile from "../../../public/andsat/js/long.js";
-import BOOK_LIST from "../../../public/andsat/data/books/index.json";
-import RW from "../../../public/andsat/data/rw.json";
+import BOOK_LIST from "../../../private/andsat/books/index.json";
+import RW from "../../../private/andsat/rw.json";
 
 export type Q = { id: string; sec: "R" | "M"; skill: string; d: "E" | "M" | "H" | "X"; type: string; ans: number; p?: string; q?: string; choices: { t: string; w?: string }[] };
 export type Mod = { sec: string; title: string; qs: string[]; ans: Record<string, number | string>; time: Record<string, number> };

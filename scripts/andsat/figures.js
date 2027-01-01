@@ -1,6 +1,6 @@
 /* Draws the figures of the Math and Intensive books and puts each one after the line of the chapter that it belongs to.
    Safe to rerun: figures from an earlier run are taken out first. Run after deepen.js. */
-const fs = require('fs'), path = require('path'), B = path.join(__dirname, '../../public/andsat/data/books');
+const fs = require('fs'), path = require('path'), B = path.join(__dirname, '../../private/andsat/books');
 const r1 = v => Math.round(v * 10) / 10;
 const svg = (w, h, alt, s) => `<svg viewBox="0 0 ${w} ${h}" class="fig" role="img" aria-label="${alt}">${s}</svg>`;
 const tx = (x, y, t, a = 'middle', c = '', st = '') => `<text x="${r1(x)}" y="${r1(y)}" text-anchor="${a}"${c ? ` class="${c}"` : ''}${st ? ` style="${st}"` : ''}>${t}</text>`;

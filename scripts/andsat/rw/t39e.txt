@@ -1,0 +1,217 @@
+#WIC E
+P In 1955, the American scientist Jonas Salk announced that he had made a vaccine against polio, a disease that parents everywhere feared. A reporter asked him who owned the right to sell it. "The people, I would say," he answered. "Could you patent the sun?" The vaccine could have made him very rich. Instead, he had ______ any profit from it.
++ refused
+- requested || Ngược: "Instead" trái với "made him very rich".
+- predicted || Đoán trước lợi nhuận không trái với việc làm giàu.
+- protected || Ông không có lợi nhuận nào để giữ.
+E "The people" là chủ của vắc-xin; "Instead": ông TỪ CHỐI kiếm lời.
+#WIC E
+P Some of the stones at Stonehenge weigh as much as an elephant, and for a long time people supposed that all of them had been cut from hills close by. Scientists then compared the smaller stones with rocks from every part of Britain. They matched a hillside in Wales, about 150 miles away. Somehow, without wheels or roads, the builders had brought them from that ______ place.
++ distant
+- secret || Không nói nơi ấy bị giấu kín.
+- crowded || Không nói gì về người ở đó.
+- nearby || Ngược: cách 150 dặm.
+E "about 150 miles away": nơi XA XÔI.
+#WIC M
+P A salt marsh is a flat, wet field of grass at the edge of the sea. It looks like land that nobody has any use for, and many marshes have been filled in for houses and roads. When a storm strikes, however, the grass slows the waves, and a town behind a wide marsh suffers far less damage than a town without one. A marsh, in other words, ______ the people who live near it.
++ shields
+- isolates || Không nói đầm lầy cắt dân khỏi nơi khác.
+- supports || Nghĩa "nuôi sống, chống đỡ"; đoạn nói về việc chắn sóng trong bão.
+- attracts || Không nói người ta bị thu hút tới đó.
+E Cỏ làm sóng chậm lại, thị trấn ít hư hại: đầm lầy CHE CHẮN cho dân.
+#WIC M
+P The French filmmaker Georges Méliès liked to tell how he had learned his trade. His camera jammed while he was filming a street in Paris. By the time he had fixed it, the traffic had moved on. When he watched the film, a bus suddenly turned into a carriage. Méliès saw at once what could be done with such a trick, and he used it in hundreds of films. His career, if the story is true, owed a great deal to ______.
++ an accident
+- a teacher || Không có người thầy nào trong câu chuyện.
+- a promise || Không ai hứa gì.
+- a rivalry || Không có đối thủ nào.
+E Máy quay bị kẹt rồi vô tình tạo ra trò biến hình: một SỰ TÌNH CỜ.
+#WIC M
+P Visitors to Bath, a city in England, often ask why one of its old roads makes a wide curve around nothing. There is no hill there and no building. An old map gives the answer. Two hundred years ago, there was a pond at that spot. The pond was drained and filled, but by then the road was lined with houses. The reason for the curve has gone, and the curve has ______.
++ remained
+- improved || Không nói khúc cong tốt lên.
+- vanished || Ngược: khách ngày nay vẫn thấy nó.
+- widened || Không nói nó rộng thêm.
+E Lý do đã mất mà khúc cong VẪN CÒN: hai vế đối nhau.
+#TSP M
+P The following text is from John McCrae's 1915 poem "In Flanders Fields." The speakers are soldiers who have died in a war. In Flanders fields the poppies blow / Between the crosses, row on row, / That mark our place; and in the sky / The larks, still bravely singing, fly / Scarce heard amid the guns below.
+Q Which choice best states the main purpose of the text?
++ To describe a place where signs of nature can still be found in the middle of a war
+- To describe a place where a war was fought so long ago that it has been forgotten || "the guns below": súng vẫn đang nổ.
+- To explain why soldiers planted flowers in a field before a battle || Hoa anh túc tự mọc; không ai trồng.
+- To explain why birds no longer visit a field where a battle took place || Ngược: chim sơn ca vẫn bay và hót.
+E Hoa nở giữa hàng thập tự, chim hót giữa tiếng súng: THIÊN NHIÊN vẫn có mặt giữa CHIẾN TRANH.
+#TSP M
+P Everyone knows that a boomerang, when it is thrown, flies in a circle and comes back. **Most of them were never meant to.** The boomerangs that Aboriginal Australians used for hunting were long and heavy, and they flew straight, like a club. The light ones that return were used chiefly in games and to frighten birds into nets.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It corrects a common belief that is stated in the sentence before it.
+- It gives an example of the belief that is stated in the sentence before it. || Câu in đậm nói NGƯỢC với niềm tin, không phải ví dụ.
+- It explains how a boomerang can be made to fly in a circle. || Không giải thích cách bay.
+- It describes a game in which boomerangs were often used. || Trò chơi chỉ được nhắc ở câu cuối.
+E "Everyone knows... comes back" → "Most of them were never meant to": ĐÍNH CHÍNH điều ai cũng tin.
+#CTC M
+P1 A library must charge a fine for books that are returned late. Without one, readers would keep the books for months, and the people who were waiting for them would wait in vain.
+P2 When our library stopped charging fines, we were told that the shelves would soon be empty. Instead, hundreds of books that had been missing for years were brought back within a month. The people who had them had been staying away because they were afraid of what they owed.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 about what would happen without fines?
++ By saying that ending fines can cause more books to be returned
+- By saying that ending fines makes no difference to how many books are returned || Có khác: hàng trăm cuốn được trả lại.
+- By agreeing that readers who pay no fines keep their books for months || Ngược với điều Text 2 đã thấy.
+- By suggesting that fines should be higher for books that have been missing for years || Text 2 bỏ tiền phạt chứ không tăng.
+E Bỏ tiền phạt → sách mất nhiều năm được đem trả: NHIỀU sách về hơn, trái với dự đoán ở Text 1.
+#CID M
+P The following text is from Herman Melville's 1851 novel Moby-Dick. The narrator is introducing himself. Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation.
+Q According to the text, why did the narrator decide to go to sea?
++ He was poor, and life on land had begun to bore him.
+- He was ill, and a doctor had sent him away from land. || "regulating the circulation" là cách nói đùa về việc giải khuây, không có bác sĩ nào.
+- He was poor, and he hoped to grow rich by sailing. || Chỉ nói trong túi không có tiền, không nói ông mong làm giàu.
+- He was lonely, and he wanted to meet people on a ship. || Không nói tới sự cô đơn hay việc gặp người.
+E "little or no money in my purse" (nghèo) + "nothing particular to interest me on shore" (chán đất liền).
+#CID E
+P Few people are glad to find nettles in a garden. The plant is covered with tiny hairs that break off in the skin and burn. Yet the burn disappears when the leaves are boiled, and nettle soup has been eaten in Europe for centuries. The stems can be made into a strong cloth. Some butterflies lay their eggs on nettles and nowhere else, so gardeners who like butterflies leave a few of the plants in a corner.
+Q Which choice best states the main idea of the text?
++ Nettles are unpleasant to touch, but they are useful in several ways.
+- Nettles are unpleasant to touch, but the burn that they cause soon disappears. || Vết rát mất đi khi LUỘC lá, và đây chỉ là một chi tiết.
+- Nettles should be planted in every garden because butterflies need them. || Chỉ người thích bướm mới để lại vài cây; đó cũng chỉ là chi tiết.
+- Nettles were once eaten in Europe, but people now use them mainly for cloth. || Đoạn không nói công dụng nào đã thay công dụng nào.
+E Gây rát, NHƯNG nấu súp được, dệt vải được, nuôi bướm: có nhiều ích lợi.
+#COT M
+P Hotels save water and soap when guests use the same towel for more than one day. Many hotels therefore put a card in the bathroom that asks guests to help protect the environment. Psychologist Ines Kolar claims that guests are influenced less by such reasons than by what they believe other guests are doing.
+Q Which finding, if true, would most directly support Kolar's claim?
++ Guests who read "Most guests in this hotel use their towels again" used theirs again more often than guests who read "Use your towel again and protect the environment."
+- Guests who read "Use your towel again and protect the environment" used theirs again more often than guests who read no card at all. || Chỉ cho thấy tấm thẻ về môi trường CÓ tác dụng; chưa so với ảnh hưởng của khách khác.
+- Guests who said that they cared about the environment used their towels again more often than guests who said that they did not. || Ủng hộ lý do môi trường, không phải ảnh hưởng của người khác.
+- Guests who stayed for a week used their towels again more often than guests who stayed for only two nights. || Nói về thời gian ở, không liên quan.
+E Cần so sánh trực tiếp hai lý do: "khách khác cũng làm" THẮNG "bảo vệ môi trường".
+#COT M
+P "Casabianca" is an 1826 poem by Felicia Hemans. It tells the story of a boy on a ship that is burning during a battle. A student claims that the boy stays on the ship because he wants to obey his father.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "The flames rolled on—he would not go / Without his Father's word"
+- "The boy stood on the burning deck / Whence all but he had fled" || Cho biết cậu ở lại, chưa cho biết VÌ SAO.
+- "Yet beautiful and bright he stood, / As born to rule the storm" || Tả dáng vẻ của cậu bé.
+- "There came a burst of thunder sound— / The boy—oh! where was he?" || Nói về vụ nổ cuối cùng.
+E "he would not go without his Father's word": không có lệnh CHA thì không đi.
+#COQ M
+G line
+T Depth of Snow on Carrow Pass at the End of Each Month
+R Month|Depth (centimeters)
+R January|80
+R February|95
+R March|60
+R April|10
+P The road over Carrow Pass is closed every winter. Workers may open it again only when the snow is less than 50 centimeters deep. They measure the snow on the last day of each month. This year, the first day on which they were able to open the road was the last day of ______
+Q Which choice most effectively uses data from the graph to complete the statement?
++ April, when the snow was 10 centimeters deep.
+- March, when the snow was 60 centimeters deep. || 60 vẫn lớn hơn 50: chưa được mở.
+- February, when the snow was 95 centimeters deep. || Đây là lúc tuyết DÀY nhất.
+- January, when the snow was 80 centimeters deep. || 80 lớn hơn 50: chưa được mở.
+E Tìm tháng đầu tiên có tuyết dưới 50 cm: chỉ tháng Tư (10 cm).
+#INF M
+P Before the Erie Canal was finished in 1825, moving a ton of flour from Buffalo to New York City cost about a hundred dollars, more than the flour itself was worth. Farmers in the west sold their grain to their neighbors or fed it to pigs. After the canal opened, the price of moving a ton fell to about ten dollars. Within a few years, boats loaded with grain from the west filled the canal. For the farmers, it had finally become ______
+Q Which choice most logically completes the text?
++ worthwhile to sell their grain in a distant city.
+- cheaper to feed their grain to pigs at home. || Đó là việc họ làm TRƯỚC khi có kênh.
+- necessary to buy flour from New York City. || Hàng đi từ miền tây RA New York, không phải ngược lại.
+- possible to grow grain on land in the west. || Họ đã trồng ngũ cốc từ trước.
+E Cước từ 100 xuống 10 đô: bán ngũ cốc ở thành phố xa giờ mới CÓ LỜI.
+#INF M
+P Birds were eating the cherries in an orchard, so its owner put nets over half of the trees. The nets worked, and the birds stayed away. In June, however, caterpillars stripped the leaves from the trees under the nets, while the trees without nets were hardly touched. At harvest time, both halves of the orchard gave the same weight of fruit. The birds, it seems, had been paying for the cherries that they took by ______
+Q Which choice most logically completes the text?
++ eating the caterpillars.
+- spreading the seeds. || Không nói gì về hạt giống.
+- choosing the ripest fruit. || Ăn quả chín không giúp gì cho cây.
+- avoiding the nets. || Tránh lưới không bù được số quả đã ăn.
+E Có lưới, không chim → sâu đầy cây; không lưới → ít sâu: chim đã "trả công" bằng việc ĂN SÂU.
+#BOU E
+P The Suez Canal was opened with a great celebration in ______ the first time, ships could sail from Europe to India without going all the way around Africa.
++ 1869. For
+- 1869, for || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- 1869 for || Hai câu dính liền.
+- 1869 for, || Hai câu dính liền, và dấu phẩy cắt "for" khỏi "the first time".
+E Hai câu độc lập: tách bằng dấu chấm.
+#BOU M
+P Bashō, a poet who walked hundreds of miles through the north of ______ about the frogs, the rain, and the old temples that he met on the way.
++ Japan, wrote
+- Japan wrote || Phần giải thích "a poet who..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
+- Japan; wrote || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "wrote".
+- Japan, and wrote || "and" làm câu mất động từ chính.
+E "Bashō, [a poet who...], wrote...": đủ hai dấu phẩy.
+#BOU M
+P The tickets for the spring concerts go on sale on Monday. The orchestra will play in three cities this spring: Lyon, France; Turin, ______ Basel, Switzerland.
++ Italy; and
+- Italy, and || Các mục đã có dấu phẩy bên trong thì ngăn nhau bằng dấu chấm phẩy.
+- Italy and || Thiếu dấu ngăn giữa hai mục.
+- Italy: and || Dấu hai chấm không dùng để ngăn các mục.
+E "Lyon, France; Turin, Italy; and Basel, Switzerland": giữ dấu chấm phẩy cho đều.
+#BOU M
+P Anyone who visits the town in January should take a thick sweater. The old theater has no ______ the actors keep their coats on until the very moment that they step onto the stage.
++ heating, so
+- heating so, || Dấu phẩy phải đứng trước "so".
+- heating, therefore || "therefore" không phải liên từ: hai câu nối bằng dấu phẩy là sai.
+- heating therefore || Hai câu dính liền.
+E Hai câu độc lập nối bằng dấu phẩy + "so".
+#FSS E
+P Opals get their colors from tiny balls of silica that lie in rows inside the stone. When light enters an opal, the balls ______ it into red, green, and blue, just as raindrops do in a rainbow.
++ split
+- splits || Chủ ngữ là "the balls" (số nhiều).
+- splitting || Không phải động từ chia thì; mệnh đề thiếu động từ chính.
+- has split || "has" không đi với "the balls".
+E Chủ ngữ số nhiều "the balls", thì hiện tại → "split".
+#FSS M
+P The library keeps a box of letters that were written by children during the war. In one of the ______ a girl asks her father to bring back a parrot.
++ letters,
+- letter's, || Không có gì thuộc về lá thư; cần danh từ số nhiều.
+- letters', || Dấu sở hữu nhưng không có vật được sở hữu.
+- letter, || "one of the" phải đi với danh từ số nhiều.
+E "one of the" + danh từ số nhiều, không sở hữu: "letters".
+#FSS M
+P Although the two men had never met, each of them built a machine for sewing in the 1840s and believed that ______ had been the first to think of it.
++ he
+- himself || Đại từ phản thân không làm chủ ngữ của "had been".
+- him || "him" là tân ngữ, không làm chủ ngữ của "had been".
+- whom || "whom" không làm chủ ngữ được.
+E Từng người ("each") tin rằng chính MÌNH là người đầu tiên → đại từ chủ ngữ số ít "he".
+#TRA E
+P A cashew is not really a nut. It is a seed that hangs from the bottom of a fruit, and its shell contains an oil that burns the skin. ______ cashews are never sold in their shells, as peanuts and walnuts are.
++ For this reason,
+- Likewise, || Câu sau không nêu điều tương tự.
+- On the contrary, || Câu sau không phủ nhận câu trước.
+- For instance, || Câu sau là hệ quả, không phải ví dụ.
+E Vỏ có dầu gây bỏng → VÌ VẬY không bán cả vỏ.
+#TRA M
+P In 1845, a potato disease reached Ireland, where millions of people ate almost nothing else. ______ grain and cattle were still being shipped out of Irish ports to be sold in England. People starved within sight of the boats.
++ At the same time,
+- As a result, || Tàu chở hàng đi không phải hậu quả của bệnh khoai tây.
+- In other words, || Câu sau thêm một sự việc khác, không diễn đạt lại.
+- For example, || Xuất khẩu lúa không phải ví dụ về bệnh khoai tây.
+E Hai việc xảy ra SONG SONG: dân đói mà lương thực vẫn được chở đi.
+#TRA M
+P The elevator in our building was slow, and the tenants complained about it every week. The owner put a large mirror next to it on every floor. The elevator is exactly as slow as it was before. ______ nobody complains any longer.
++ Nevertheless,
+- Therefore, || Thang vẫn chậm không thể là lý do khiến người ta hết than.
+- Similarly, || Không có hai điều giống nhau.
+- In addition, || Câu sau trái với điều chờ đợi, không phải bổ sung.
+E Thang vẫn chậm như cũ, THẾ MÀ không ai than nữa: nhượng bộ.
+#SYN E
+N Benjamin Banneker was a free Black man who lived in Maryland in the eighteenth century.
+N As a young man, he built a wooden clock that kept time for decades.
+N He taught himself astronomy from borrowed books.
+N In 1791, he helped to survey the land for the city of Washington, D.C.
+N From 1792, he published a yearly almanac that gave the times of sunrise and sunset.
+Q The student wants to describe how Banneker learned astronomy. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Banneker taught himself astronomy by reading books that he had borrowed.
+- Banneker published an almanac that gave the times of sunrise and sunset. || Việc ông làm SAU khi đã biết thiên văn.
+- Banneker, who lived in Maryland, built a wooden clock that kept time for decades. || Nói về đồng hồ, không nói về thiên văn.
+- Banneker helped to survey the land for Washington, D.C., in 1791. || Nói về việc đo đất.
+E "how ... learned": tự học từ sách mượn.
+#SYN M
+N Li Bai and Du Fu were poets of the Tang dynasty in China.
+N They met in 744 and became friends.
+N Li Bai often wrote about wine, the moon, and wandering in the mountains.
+N Du Fu often wrote about war, hunger, and the troubles of ordinary people.
+N Both are considered to be among the greatest of Chinese poets.
+Q The student wants to contrast the subjects of the two men's poems. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Li Bai often wrote about wine and the moon, whereas Du Fu wrote about war and the troubles of ordinary people.
+- Li Bai and Du Fu, who met in 744, are both considered to be among the greatest of Chinese poets. || Nêu điểm giống nhau.
+- Li Bai, a poet of the Tang dynasty, often wrote about wine, the moon, and wandering in the mountains. || Chỉ nói về một người.
+- Although Li Bai and Du Fu wrote different kinds of poems, they met in 744 and became friends. || Nói là khác nhưng không cho biết khác về ĐỀ TÀI gì.
+E Tương phản ĐỀ TÀI: rượu, trăng ↔ chiến tranh, nỗi khổ của dân thường.

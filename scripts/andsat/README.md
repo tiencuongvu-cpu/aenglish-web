@@ -33,9 +33,9 @@ Site: `public/andsat` (static). Open `/andsat`.
 
 ## Books (`#sach`)
 
-- Text: `public/andsat/data/books/<book>/<NN-slug>.md`; shown by `js/books.js` + `css/books.css`; PDFs in `public/andsat/books`. Books: np grammar, tv vocabulary, rw, math, x (1600), bt workbook, gv teacher.
+- Text: `private/andsat/books/<book>/<NN-slug>.md`; shown by `js/books.js` + `css/books.css`; PDFs in `private/andsat/pdf`. Books: np grammar, tv vocabulary, rw, math, x (1600), bt workbook, gv teacher.
 - First lines: `# Title`, `% part: ...`, `% desc: ...`. Then `##`, `###`, `- `, `1. `, `| table |` (first row = header), `" English example`, `> vn|tip|warn|think|en text`, `@ex id` (worked example), `@qs Title: id id` (exercise, answers after the chapter in the PDF), `@drill Title` + `- prompt => answer || why`, `@words N`, `@recall N` (vocabulary unit N). Marks: `[S:subject] [V:verb] [X:removable] [C:signal]`.
-- Questions for the books: Reading and Writing in `rw/g*.txt`, `rw/v*.txt`, `rw/b*.txt`; hand-written math in `mq/*.txt` (every block needs a `V` test). Both go into `data/rw.json` and work in practice and the error notebook. Mock test questions may not be used in a book.
+- Questions for the books: Reading and Writing in `rw/g*.txt`, `rw/v*.txt`, `rw/b*.txt`; hand-written math in `mq/*.txt` (every block needs a `V` test). Both go into `private/andsat/rw.json` and work in practice and the error notebook. Mock test questions may not be used in a book.
 - Teaching text is Vietnamese with the rule repeated in short English (`> en`).
 - The two workbooks (`bt` Reading & Writing, `bm` Math) and the teacher's book (`gv`) are generated: never edit their .md files. `build-workbook.js` writes `bt` and `bm` from the bank; `build-teacher-book.js` writes `gv` from `teacher-lessons.js` (weeks match the two courses in `js/content.js`) and gives the class questions that no other book uses. Run one `build-books-pdf.js` at a time (it takes several book ids).
 - Build everything with one command: `scripts/andsat/build-all-books.sh` (add `pdf` for the PDFs too, about 4 minutes). Its steps: `build-rw.js`, `build-words.js` (word cards from `vocab-deep/d*.txt`), `build-vocab-book.js`, `deepen.js`, `build-workbook.js`, `build-teacher-book.js`, `en-lines.js`, `figures.js`, `build-books.js` (index + checks).

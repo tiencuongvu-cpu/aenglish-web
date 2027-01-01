@@ -1,4 +1,4 @@
-const a=JSON.parse(require('fs').readFileSync(__dirname+'/../../public/andsat/data/rw.json')).filter(q=>q.sec==='R');const out=[];
+const a=JSON.parse(require('fs').readFileSync(__dirname+'/../../private/andsat/rw.json')).filter(q=>q.sec==='R');const out=[];
 for(const q of a){const t=[q.p,q.p1,q.p2,q.q].join(' ');
  if(/bolded/.test(q.q)&&!/\*\*/.test(q.p))out.push(q.id+' no bold');if(/\*\*/.test(t)&&!/bolded/.test(q.q))out.push(q.id+' bold unused');
  if(/ (a|an) ______/.test(t)){const an=/ an ______/.test(t);for(const c of q.choices)if(/^[aeiou]/i.test(c.t)!==an&&!/^(uni|eu|hour|hon)/i.test(c.t))out.push(q.id+' article '+(an?'an ':'a ')+c.t)}

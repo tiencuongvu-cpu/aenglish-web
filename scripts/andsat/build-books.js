@@ -1,6 +1,6 @@
 /* data/books/<book>/<NN-slug>.md -> data/books/index.json. First lines of a chapter: "# Title", "% part: Name", "% desc: one line". Also checks every question id and directive. */
-const fs = require('fs'), path = require('path'); const P = path.join(__dirname, '../../public/andsat'), D = path.join(P, 'data/books');
-const E = require(P + '/js/engine.js'), C = require(P + '/js/content.js'), katex = require(P + '/vendor/katex.min.js'); E.setRW(JSON.parse(fs.readFileSync(P + '/data/rw.json')));
+const fs = require('fs'), path = require('path'); const P = path.join(__dirname, '../../public/andsat'), D = path.join(P, '../../private/andsat/books');
+const E = require(P + '/js/engine.js'), C = require(P + '/js/content.js'), katex = require(P + '/vendor/katex.min.js'); E.setRW(JSON.parse(fs.readFileSync(P + '/../../private/andsat/rw.json')));
 const META = [
   { id: 'np', t: 'Ngữ pháp cho DSAT', s: 'Từ câu đơn tới câu khó nhất của đề', g: ';', who: 'Cho cả hai khóa, đọc trước tiên.', d: 'Mọi quy tắc mà Digital SAT kiểm tra, và chỉ những quy tắc đó, giảng từ gốc cho người nói tiếng Việt.' },
   { id: 'tv', t: 'Từ vựng 1.000 từ', s: 'Học theo họ từ, đồng nghĩa, trái nghĩa', g: 'Aa', who: 'Cho cả hai khóa, mỗi ngày một bài.', d: 'Một nghìn từ học thuật chia 40 bài theo chủ đề. Mỗi từ có phiên âm, họ từ, đồng nghĩa, trái nghĩa, collocation và hai câu ví dụ. Có 40 gốc từ và các nhóm từ dễ nhầm.' },
@@ -19,6 +19,6 @@ const out = META.filter(m => fs.existsSync(path.join(D, m.id)) && fs.readdirSync
       if (/^\|/.test(l) && !/\|\s*$/.test(l)) err.push(w + ' table row'); if ((l.match(/\$/g) || []).length % 2) err.push(w + ' odd $'); for (const x of l.matchAll(/\$([^$]+)\$/g)) try { katex.renderToString(x[1], { throwOnError: true, strict: false }); } catch (e) { err.push(w + ' katex ' + x[1]); }
       if ((l.match(/\*\*/g) || []).length % 2) err.push(w + ' odd **'); });
     return { n: f.slice(0, 2), f, t: L[0].slice(2), p: g('part'), d: g('desc') }; });
-  const pdf = `adsat-${m.id}.pdf`, has = fs.existsSync(path.join(P, 'books', pdf)); return { ...m, q: ids.size, pdf: has ? pdf : '', mb: has ? Math.max(.1, Math.round(fs.statSync(path.join(P, 'books', pdf)).size / 1e5) / 10) : 0, ch };
+  const pdf = `adsat-${m.id}.pdf`, has = fs.existsSync(path.join(P, '../../private/andsat/pdf', pdf)); return { ...m, q: ids.size, pdf: has ? pdf : '', mb: has ? Math.max(.1, Math.round(fs.statSync(path.join(P, '../../private/andsat/pdf', pdf)).size / 1e5) / 10) : 0, ch };
 });
 fs.writeFileSync(D + '/index.json', JSON.stringify(out, null, 1)); console.log(out.map(b => `${b.id}: ${b.ch.length} chapters, ${b.q} questions, pdf ${b.mb} MB`).join('\n')); console.log('words', W); if (err.length) { console.log(err); process.exitCode = 1; }

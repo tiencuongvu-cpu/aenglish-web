@@ -63,7 +63,7 @@ export default async function StudentHome() {
           <p className="mt-2">{sc ? <>Điểm gần nhất <b>{sc.total}</b>{st.plan?.goal ? `, mục tiêu ${st.plan.goal}` : ""}. </> : ""}Hôm nay đã làm {doneToday} câu, 7 ngày qua {w.n} câu.</p>
         </div>
         {error && <NeedsUpdate />}
-        {profile.status === "pending" && <p className="rounded-2xl bg-butter-100 p-4">Tài khoản đang chờ duyệt. Bạn học và luyện được ngay; lớp mở khi thầy cô duyệt.</p>}
+        {profile.status === "pending" && <p className="rounded-2xl bg-butter-100 p-4">Tài khoản đang chờ duyệt. Trong lúc chờ, bạn học 30 bài học, xem video và làm bài chẩn đoán. Luyện tập, thi thử và sách mở ngay khi được duyệt.</p>}
 
         {next && lessonState(next) === "open" && <section className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border-2 border-ink bg-lime-100 p-5"><p><b className="block text-lg">Lớp đang mở</b>{next.topic || timeVi(next.starts_at)}</p><Link href={`/andsat/buoi-hoc/${next.id}`} className="btn btn-accent btn-lg">Vào buổi học</Link></section>}
         {parent.state.required && (

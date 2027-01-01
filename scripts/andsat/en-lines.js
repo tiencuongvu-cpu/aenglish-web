@@ -1,5 +1,5 @@
 /* Puts the Vietnamese meaning after every "> en" line of the student books ("> en English || nghĩa"). Texts: en-lines.txt. Safe to rerun. */
-const fs = require('fs'), path = require('path'), B = path.join(__dirname, '../../public/andsat/data/books');
+const fs = require('fs'), path = require('path'), B = path.join(__dirname, '../../private/andsat/books');
 const M = fs.readFileSync(path.join(__dirname, 'en-lines.txt'), 'utf8').trim().split('\n').map(l => l.split('|')); let n = 0; const miss = [], used = new Set();
 for (const b of fs.readdirSync(B)) if (b !== 'gv' && !b.includes('.')) for (const f of fs.readdirSync(path.join(B, b))) { const p = path.join(B, b, f), s = fs.readFileSync(p, 'utf8'), t = s.replace(/^> en (.*?)( \|\| .*)?$/gm, (m, e) => { const h = M.find(x => e.startsWith(x[0])); if (!h) { miss.push(`${b}/${f}: ${e}`); return m; } used.add(h[0]); n++; return `> en ${e} || ${h[1]}`; }); if (t !== s) fs.writeFileSync(p, t); }
 console.log(n, 'English lines with a meaning'); M.filter(x => !used.has(x[0])).forEach(x => console.log('unused', x[0])); if (miss.length) { console.error('no meaning for:\n' + miss.join('\n')); process.exitCode = 1; }

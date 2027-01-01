@@ -1,0 +1,242 @@
+#WIC H
+P The first credit cards were sent out through the mail to people who had not asked for them. In the fall of 1958, sixty thousand arrived in one California city on the same day. The bank had thought carefully about it. Shops would not accept a card that nobody carried, and nobody would carry a card that shops did not accept, and there was no way of beginning with one and waiting for the other. So the bank chose to have both at once, and to lose a great deal of money. What looks to us like recklessness was the only answer that anyone had found to a ______ problem.
++ circular
+- trivial || Ngân hàng chịu mất rất nhiều tiền: vấn đề không nhỏ.
+- private || Vấn đề liên quan tới cả cửa hàng và khách.
+- seasonal || Mùa thu chỉ là thời điểm gửi thẻ.
+E Cửa hàng chờ khách, khách chờ cửa hàng: cái này cần cái kia trước, một vòng LUẨN QUẨN, circular.
+K Vẽ hai mũi tên: cửa hàng cần khách có thẻ, khách cần cửa hàng nhận thẻ. Hình vẽ ra chính là từ cần tìm.
+#WIC H
+P Among the papers of the dead general there was a list of his mistakes, in his own hand, numbered from one to nineteen. His admirers published it as proof of his modesty. It is a curious document for that purpose. Each entry names the error and then, at somewhat greater length, the officer whose advice had led to it. By the time one has reached number nineteen, one has met nearly the whole of his staff. A confession in which the sinner appears so seldom is perhaps better described as an ______.
++ accusation
+- apology || Ông không xin lỗi; ông kể tên người khác có lỗi.
+- autobiography || Người ít xuất hiện nhất chính là ông.
+- inventory || Đúng là danh sách, nhưng câu cuối nói điều gì làm nó KHÔNG phải lời thú tội: nó đổ lỗi.
+E Mỗi lỗi đều kèm tên người khác đã khuyên sai: danh sách ấy là lời BUỘC TỘI, accusation.
+K "A confession in which the sinner appears so seldom": lời thú tội mà kẻ có tội vắng mặt. Hỏi: vậy ai có mặt? Các sĩ quan, với tư cách người có lỗi.
+#WIC X
+P It was once the custom for a ship's captain to read out the rules on the first day of a voyage, and among them, on ships of a certain line, was one forbidding anyone to paint the cabin doors. New sailors laughed. The old ones did not. They had sailed with Captain Voss, who in the third month of a calm had painted his door green, and then blue, and then green. Nothing else had happened. He gave his orders as usual, and he brought the ship home. The rule does not say why it is there, and the owners, when asked, will tell you only that it is a good rule. Few sentences so short have been so ______.
++ eloquent
+- cruel || Luật cấm sơn cửa không làm hại ai.
+- confusing || Lính mới buồn cười vì không hiểu, nhưng các thủy thủ già hiểu rất rõ.
+- popular || Không ai nói người ta thích luật này.
+E Một câu cấm sơn cửa nói lên cả nỗi khủng hoảng của một người giữa biển lặng: ít chữ mà NÓI ĐƯỢC NHIỀU, eloquent.
+K "so short... so ___": từ cần tìm phải tương phản với ngắn. "confusing" đúng với lính mới, nhưng tác giả đứng về phía người đã hiểu.
+#WIC X
+P Every few years, someone proposes that the two halves of the divided village be made one again, and every few years the proposal is warmly received and comes to nothing. Outsiders speak of old hatreds. There are none that I could find. The two halves have intermarried for a century; they share a doctor, a football team, and a great many jokes. But each has its own council, and a council has a clerk, and a hall, and a day on which its chairman wears a chain. What keeps the village apart is not that its halves dislike each other but that the division has become ______.
++ comfortable
+- violent || Họ cưới nhau, chung đội bóng; không có bạo lực.
+- imaginary || Hai hội đồng, hai hội trường là có thật.
+- unpopular || Nếu không ai ưa sự chia cắt thì đề nghị gộp đã thành.
+E Mỗi bên có thư ký, hội trường, dây chuyền chủ tịch: sự chia cắt đã thành DỄ CHỊU, comfortable, nên không ai thật sự muốn bỏ.
+K Danh sách clerk, hall, chain là manh mối: những thứ người ta không muốn mất. "not that... but that..." đòi một lý do khác hẳn với sự ghét nhau.
+#WIC H
+P It is sometimes regretted that the great auctioneer never wrote down the secrets of his trade. He was asked to often enough. He would answer that there was only one, and that it was no use to anybody who did not already know it: when two people want a thing, look at the one who has stopped. Those who repeat this remark generally take it as a piece of wit, a way of sending the questioner off with nothing. But his old assistants, who had stood beside him for years with the ledger, insist that it was perfectly ______, and that they have seen him wait a full minute, gazing kindly at a man with his hands in his pockets.
++ literal
+- cruel || Ông nhìn "kindly"; các phụ tá không nói về độc ác.
+- useless || Chính các phụ tá cho thấy lời ấy CÓ dùng được.
+- original || Họ không nói ông là người nghĩ ra đầu tiên.
+E Người ta tưởng là câu đùa; phụ tá nói ông làm đúng y như lời: NGHĨA ĐEN, literal.
+K "insist that it was ___, and that they have seen him...": bằng chứng đi sau là ông thật sự nhìn người đã thôi trả giá.
+#TSP H
+P The following text is from Wilkie Collins's 1868 novel The Moonstone. The narrator is an old servant. I have tried that book for years—generally in combination with a pipe of tobacco—and I have found it my friend in need in all the necessities of this mortal life. When my spirits are bad—ROBINSON CRUSOE. When I want advice—ROBINSON CRUSOE. In past times when my wife plagued me; in present times when I have had a drop too much—ROBINSON CRUSOE.
+Q Which choice best describes the overall structure of the text?
++ The narrator makes a claim about the value of a book and then lists occasions on which he has turned to it.
+- The narrator makes a claim about the value of a book and then describes the events that are told in it. || Không có chi tiết nào về cốt truyện Robinson Crusoe.
+- The narrator lists the troubles of his life and then explains how a book was the cause of them. || Cuốn sách là thứ giúp ông, không gây ra rắc rối.
+- The narrator lists several books that he has read and then explains why he prefers one of them. || Chỉ có một cuốn, được nhắc đi nhắc lại.
+E Nhận định: "my friend in need"; rồi kể các dịp: buồn, cần lời khuyên, vợ cằn nhằn, quá chén.
+K Cái tên sách lặp lại ba lần không phải ba cuốn. Tìm xem câu đầu làm gì, ba câu sau làm gì.
+#TSP X
+P In the winter of 1783, a storm took the roof off the observatory, and for three weeks the astronomer could do nothing but put his papers in order. He had been measuring the same forty stars every clear night for eleven years. **He had never before had occasion to lay the first year's figures beside the last.** When he did, he saw that one of the stars had moved. We are fond of saying that discovery favors the prepared mind, and this is true. But it may be worth adding that his mind had been prepared for a good seven years, and that what it had wanted was bad weather.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It shows that what the astronomer had lacked was not knowledge but an interruption of his routine.
+- It shows that the astronomer had been too careless to compare the figures that he was collecting. || Đoạn không chê ông cẩu thả; ông bận đo mỗi đêm trời quang.
+- It explains why the astronomer's measurements of the stars were less exact in the first year than in the last. || Không nói số liệu năm đầu kém chính xác.
+- It supports the idea that discoveries are made by chance and owe nothing to long preparation. || "this is true": tác giả vẫn công nhận sự chuẩn bị.
+E Ông có đủ số liệu từ lâu, chỉ chưa có DỊP đặt chúng cạnh nhau; cơn bão tạo ra dịp ấy ("what it had wanted was bad weather").
+K Đọc câu cuối rồi quay lại: "prepared for a good seven years" = có đủ kiến thức; "wanted" nghĩa cổ là "thiếu".
+#CTC X
+P1 Economist Joel Marrin studied two hundred restaurants that had taken the prices off their menus. Diners spent eleven percent more. Marrin concludes that the sight of a price reminds people of what they are giving up, and that without it they order what they want.
+P2 A diner who finds no prices on a menu learns something at once: that this is a place where one does not ask. Some will leave. Some, seeing the sign in the window, will never have come in. Those who stay are the people to whom it matters least. Before we say what the missing prices did to the diners, we had better be sure that they are the same diners.
+Q Based on the texts, which choice best describes how the author of Text 2 would most likely view Marrin's conclusion?
++ It may mistake a change in who was eating at the restaurants for a change in how people behave.
+- It is probably right about diners who have little money but wrong about diners who have a great deal. || Text 2 không chia đúng sai theo nhóm; nó nghi cả phép so sánh.
+- It fails to consider that restaurants without prices may have served better food than they had before. || Text 2 không nhắc tới chất lượng món ăn.
+- It depends on figures that are likely to be false, since diners seldom remember what they have spent. || Con số 11% không bị nghi ngờ.
+E Người ngại tiền bỏ đi, người không ngại ở lại: chi nhiều hơn có thể vì KHÁCH đã khác, không phải vì hành vi đổi.
+K Câu cuối của Text 2: "be sure that they are the same diners". Lỗi chọn mẫu: so hai nhóm người khác nhau mà tưởng là một.
+#CID H
+P The following text is from Emily Dickinson's poem "Because I could not stop for Death," published in 1890. Because I could not stop for Death – / He kindly stopped for me – / The Carriage held but just Ourselves – / And Immortality. / We slowly drove – He knew no haste / And I had put away / My labor and my leisure too, / For His Civility –
+Q Based on the text, how does the speaker describe Death?
++ As a courteous companion for whom she has given up everything that occupied her
+- As a stranger who frightened her by coming before she had finished her work || "kindly", "Civility": ông tử tế, không đáng sợ.
+- As a hurried driver who would not let her stop to take anything with her || "He knew no haste": ông không hề vội.
+- As an old friend who had often promised to take her for a drive || Không có lời hứa hay tình bạn cũ nào được nhắc.
+E "kindly stopped", "His Civility" = lịch sự; "I had put away / My labor and my leisure too" = bỏ cả việc lẫn thú vui.
+K Gom hết từ tả Death: kindly, no haste, Civility. Cả ba cùng một giọng, trái với điều người ta chờ đợi.
+#CID X
+P When the city put up a wall of glass beside the highway, to keep the noise from the houses, birds began to fly into it. The engineers stuck the black shapes of hawks on the glass, one to each panel. Birds are afraid of hawks. They went on dying at the same rate, and were found, mostly, just beside the shapes. A biologist explained that a hawk that never moves is not a hawk to a bird. It is a dark object, and the bird steers round it, into the clear glass a hand's breadth away. She had the panels covered with thin vertical lines, which look like nothing in particular. A bird will not try to pass between two things that are closer together than its wings. The deaths stopped almost entirely. The hawks had been designed by someone who was thinking about birds, she said, and the lines by someone who was thinking like one.
+Q Which choice best states the main idea of the text?
++ A solution based on how birds judge the space in front of them worked where one based on what they fear had failed.
+- A solution based on what birds fear worked only as long as the birds did not become used to seeing it. || Hình chim ưng không hiệu quả ngay từ ĐẦU ("at the same rate").
+- Birds are less afraid of hawks than engineers believe, and more afraid of thin vertical lines. || Chim không SỢ các đường kẻ; chúng tránh vì khe quá hẹp.
+- Walls of glass should not be built beside highways, since there is no certain way of keeping birds from them. || Các đường kẻ gần như chấm dứt việc chim chết.
+E Hình chim ưng (dựa vào nỗi sợ) thất bại; đường kẻ (dựa vào cách chim ước lượng khe hở) thành công.
+K Câu cuối: "thinking about birds" / "thinking like one". Ý chính phải nêu đủ hai giải pháp và vì sao một cái hơn.
+#COT X
+P In towns where a bookshop closes, people read less in the following years. Sociologist Hanne Lund has been told that this proves nothing, because bookshops close in towns where people have already stopped reading. Lund answers that the closing itself does harm. She claims that a good many readers buy books only because they happen to pass a window full of them.
+Q Which finding, if true, would most directly support Lund's claim against the objection?
++ When a bookshop closed because its building had been damaged by a flood, people in that town read less in the years after, though they had been reading as much as ever.
+- In towns where a bookshop closed, the number of books that were borrowed from the library had been falling for several years before. || Ủng hộ lời phản bác: người ta đã thôi đọc từ trước.
+- In towns with more than one bookshop, people read more than people do in towns of the same size with only one. || Có thể vì dân ham đọc nên mới có nhiều tiệm sách.
+- When a bookshop closed, most of the people who had bought books there said that they were sorry to see it go. || Tiếc nuối không cho biết họ có đọc ít đi hay không, và vì sao.
+E Lũ làm tiệm đóng cửa, không phải vì ế: dân vẫn đọc nhiều TRƯỚC đó mà sau đó đọc ít đi, nên việc đóng cửa là nguyên nhân.
+K Lời phản bác là nhân quả ngược. Muốn bác nó, tìm trường hợp tiệm đóng cửa vì lý do KHÔNG liên quan tới việc đọc.
+#COT H
+P Measure for Measure is a play by William Shakespeare from about 1604. In the play, Isabella pleads with a judge who has sentenced her brother to death. A student claims that Isabella distinguishes between having great power and making full use of it.
+Q Which quotation from the play, spoken by Isabella, most effectively illustrates the student's claim?
++ "O, it is excellent / To have a giant's strength, but it is tyrannous / To use it like a giant."
+- "Why, all the souls that were were forfeit once, / And He that might the vantage best have took / Found out the remedy." || Nói về lòng thương của Chúa, không tách CÓ sức mạnh với DÙNG nó.
+- "I have a brother is condemned to die. / I do beseech you, let it be his fault / And not my brother." || Xin trừng phạt cái lỗi thay vì người em.
+- "To-morrow? O, that's sudden! Spare him, spare him. / He's not prepared for death." || Chỉ van xin hoãn lại.
+E "excellent to have... but tyrannous to use it like a giant": có sức khổng lồ thì tốt, dùng hết mức thì là bạo chúa.
+K Nhận định đặt hai việc cạnh nhau: having / making full use. Câu trích phải có đúng cặp "have" / "use".
+#COQ X
+T Average Score on a Test of Facts (out of 50), by How Students Studied
+R Group|Score that they predicted|Score on the test
+R Read the chapter once|28|21
+R Read the chapter three times|39|24
+R Read it once and were questioned on it|25|33
+P Three groups of students studied the same chapter and then, before they were tested, predicted their scores. A psychologist who reviewed the results said that they pointed to two separate troubles. The first is that reading a chapter again and again does less good than is supposed. The second, which she thought more serious, is that the students had no means of finding this out, since the method that helped them least made them surest of themselves. As evidence of the second trouble, she pointed out that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ students who had read the chapter three times predicted 39 and scored 24, while those who had been questioned on it predicted only 25 and scored 33.
+- students who had read the chapter three times scored only 24, or 3 points more than students who had read it a single time. || Đây là bằng chứng cho rắc rối THỨ NHẤT.
+- students who had been questioned on the chapter scored 33, while those who had read it three times scored only 24. || Chỉ có điểm thật, không có dự đoán nên không cho thấy họ tự tin sai.
+- students who had read the chapter once predicted 28 and scored 21, so that they too had expected to do better than they did. || Nhóm này không phải nhóm tự tin nhất, và không có gì để so.
+E Rắc rối thứ hai: cách kém hiệu quả làm người ta TỰ TIN nhất. Cần cả cột dự đoán lẫn cột điểm thật của hai nhóm trái ngược.
+K Đánh dấu "the second trouble" và định nghĩa nó: "helped them least / made them surest". Mỗi vế là một cột.
+#INF X
+P A company that makes smoke alarms tested them on sleeping children. The alarm in general use gives a loud, high sound. Three children in four slept through it. The company then recorded each child's mother speaking in her ordinary voice, and played that instead, no louder than before. Nearly all of them woke. It was reported in the newspapers that nothing can reach a child like a mother's voice. But the company had also played each child a recording of a stranger, and nearly all of them had woken then too. And when the recording of the mother was raised by a machine until it was as high as the old alarm, most of the children slept. The newspapers, it seems, had been right about the recording but wrong about ______
+Q Which choice most logically completes the text?
++ what it was in the recording that had woken the children.
+- how many of the children had been woken by the recording. || Con số "nearly all" là đúng, không bị nghi ngờ.
+- whether a recording of a voice could wake a sleeping child. || Họ đúng ở điểm này: bản ghi âm có đánh thức được.
+- how loud the recording had to be in order to be heard. || "no louder than before": âm lượng không phải điều báo nói sai.
+E Người lạ nói giọng thường: dậy. Mẹ nói mà giọng bị nâng cao: ngủ. Vậy cái đánh thức là ĐỘ CAO của tiếng, không phải chuyện đó là mẹ.
+K Lập bảng hai biến: ai nói (mẹ/lạ) và độ cao (thường/cao). Chỉ khi độ cao đổi thì kết quả mới đổi.
+#INF X
+P It is a rule among bees that a worker who finds good flowers will dance when she comes home, and that the dance tells the others where to go. Yet when biologists counted, they found that most of the bees who watch a dance do not follow it. They fly off to some place where they have found food before. This has been called a failure of communication. In one experiment, the biologists turned the hive so that the dances pointed the wrong way. In summer, when flowers were everywhere, the hive gathered just as much food as ever. In early spring, when there were few flowers and those were far apart, it gathered far less. One might conclude that the bees who ignore a dance are not failing to understand it but ______
+Q Which choice most logically completes the text?
++ have less need of it when food is easy to find without it.
+- have learned that the dances of other bees are often mistaken. || Các nhà sinh học mới làm sai lệch điệu nhảy; bình thường nó đúng.
+- are too few in number to make any difference to the hive. || "most of the bees" không theo điệu nhảy: họ là số đông.
+- are waiting for a better dance before they leave the hive. || Chúng bay ngay tới chỗ quen, không chờ.
+E Mùa hè điệu nhảy sai cũng không sao (hoa khắp nơi); đầu xuân thì thiệt hại lớn: điệu nhảy chỉ cần khi thức ăn KHÓ tìm.
+K So hai mùa: cùng một can thiệp, kết quả khác nhau. Điều khác giữa hai mùa (hoa nhiều/ít) chính là lời giải thích.
+#BOU H
+P Neither of the two explanations that are usually given for the leaning of the chimney, that the ground is soft and that the builder was ______ the fact that it leans uphill.
++ drunk, accounts for
+- drunk accounts for || Phần chèn "that the ground is soft and that..." mở bằng phẩy phải đóng bằng phẩy.
+- drunk; accounts for || Chấm phẩy tách chủ ngữ "Neither" khỏi động từ.
+- drunk, and accounts for || "and" làm "Neither of the two explanations" mất động từ chính.
+E Hai lời giải thích được chen giữa hai dấu phẩy; câu chính: "Neither ... accounts for the fact that it leans uphill".
+K Câu có ba chữ "that" nối tiếp. Khoanh phần liệt kê hai lời giải thích rồi bỏ đi.
+#BOU X
+P The wolverine is not large, and there is nothing in its appearance to explain why a bear, which is ten times as heavy and has found the dead elk ______ should look at it for a moment and then walk away.
++ first,
+- first || Mệnh đề "which..." mở bằng phẩy sau "bear" phải đóng bằng phẩy.
+- first; || Chấm phẩy tách chủ ngữ "a bear" khỏi động từ "should look".
+- first, it || Thêm chủ ngữ "it" khi đã có "a bear".
+E "which is ten times as heavy and has found the dead elk first" chen giữa hai dấu phẩy: "a bear, ..., should look at it".
+K Mệnh đề "which" có hai động từ (is, has found) nên dài. Nó chỉ kết thúc ở "first", ngay trước "should look".
+#BOU H
+P A palindrome reads the same in both ______ that has never helped anyone to understand one, but that has kept a certain kind of person happy on long journeys.
++ directions, a property
+- directions. A property || Phần sau không có động từ chính: mảnh câu.
+- directions; a property || Chấm phẩy cần mệnh đề độc lập phía sau; "a property that..." chỉ là cụm danh từ.
+- directions a property || Thiếu dấu ngăn phần bổ nghĩa với mệnh đề chính.
+E "a property that has never..." là cụm danh từ giải thích cho cả mệnh đề trước: nối bằng dấu phẩy.
+K Kiểm phần sau có động từ chính không: "has helped", "has kept" đều nằm trong mệnh đề "that". Vậy chưa phải câu.
+#BOU X
+P In his will, the old man left his boat to his son; his tools, which were worth more than the ______ and to the neighbor who had not spoken to him since 1988, a letter.
++ boat, to his daughter;
+- boat, to his daughter, || Các mục trong danh sách ngăn bằng chấm phẩy ("his son; his tools"), nên trước "and" cũng phải là chấm phẩy.
+- boat to his daughter; || Mệnh đề "which were worth more than the boat" phải đóng bằng phẩy.
+- boat; to his daughter; || Chấm phẩy tách "his tools" khỏi "to his daughter".
+E Ba mục: "his boat to his son; his tools, which..., to his daughter; and to the neighbor..., a letter".
+K Hai việc: đóng mệnh đề "which" bằng phẩy, rồi ngăn mục hai với mục ba bằng chấm phẩy theo kiểu đã dùng ở mục một.
+#FSS X
+P That the two scientists had been working on the same problem for nine years, in the same building, and on floors that were joined by a single flight of stairs, ______ known to neither of them.
++ was
+- were || Chủ ngữ là cả mệnh đề "That the two scientists had been working...", tính là số ít.
+- being || Không phải động từ chia thì.
+- have been || Số nhiều.
+E Mệnh đề "That ..." làm chủ ngữ thì động từ ở số ít: "That ... was known to neither of them".
+K Không danh từ nào gần đó (scientists, floors, stairs) là chủ ngữ. Thay cả mệnh đề bằng "This": "This was known to neither".
+#FSS H
+P Famous in her own time for a novel that nobody now reads, ______ for a letter of complaint to the railway company, which is printed in every anthology of comic prose.
++ she is remembered today
+- posterity remembers her || "posterity" không phải người nổi tiếng vì tiểu thuyết.
+- her reputation rests today || "her reputation" không phải người "Famous in her own time".
+- it is today that she is remembered || "it" giả; cụm mở đầu không có danh từ để bổ nghĩa.
+E "Famous in her own time" tả người phụ nữ ấy: "she" phải là chủ ngữ ngay sau dấu phẩy.
+K "her reputation" rất giống đúng về ý. Nhưng người nổi tiếng là "she", không phải "danh tiếng của bà".
+#FSS H
+P The clause in the lease to which the tenants' lawyer drew the attention of the court, and which had been copied from one lease to the next since 1870, ______ the landlord to supply hay.
++ requires
+- require || Chủ ngữ là "The clause", số ít.
+- requiring || Không phải động từ chia thì.
+- which requires || Tạo thêm mệnh đề phụ, "The clause" vẫn không có động từ chính.
+E "The clause in the lease ... requires the landlord to supply hay".
+K Hai mệnh đề "which" đều tả "The clause". Gạch cả hai rồi tìm động từ cho chủ ngữ.
+#TRA X
+P The great dictionary took forty-four years to finish, and its editors had promised it in ten. Their letters are full of apologies. Publishers, who had been paying for it all this while, were not comforted to learn that the volume for the letter A would have to be done again. ______ nobody who uses the dictionary today has ever wished that it had been finished on time. We have forgotten that there was a time.
++ Looking back,
+- As a consequence, || Việc ngày nay không ai phàn nàn không phải hệ quả của nỗi khổ của nhà xuất bản.
+- For instance, || Câu sau không minh họa cho các lá thư xin lỗi.
+- In the same spirit, || Nhà xuất bản khó chịu, người dùng ngày nay thì không: khác tinh thần.
+E Chuyển từ thời ấy sang cái nhìn của NGÀY NAY: Looking back.
+K Dấu hiệu là thì: quá khứ ("were not comforted") → hiện tại ("uses ... today"). Cần cụm đổi điểm nhìn thời gian.
+#TRA X
+P Every trade has its superstitions, and sailors are supposed to have more of them than most. They will not whistle on deck, and they will not leave port on a Friday. It is usual to put this down to ignorance. ______ the trades that are richest in such beliefs, fishing, mining, and the stage, are those in which a man may do everything right and still be ruined before morning. Where skill is enough, as it is with carpenters, there is not much that one must not whistle.
++ It is worth noticing, though, that
+- It follows, then, that || Điều này CÃI lại chuyện "ignorance", không suy ra từ nó.
+- It is for this reason that || Các nghề ấy không nhiều mê tín vì người ta cho là do dốt.
+- It is equally usual to say that || Đây là nhận xét của chính tác giả, không phải điều người ta hay nói.
+E Cách giải thích quen (dốt nát) → tác giả đưa quan sát khác (nghề nhiều rủi ro): It is worth noticing, though, that.
+K "It is usual to put this down to..." thường báo trước một lời phản bác. Tìm cụm có "though".
+#TRA H
+P A cockatoo in Sydney learned to open the lids of garbage cans, and within two years the birds of forty-four suburbs were doing it. Householders put bricks on the lids. The birds pushed the bricks off. Householders tied the lids down, and some of the birds have begun to work at the knots. ______ the residents compare notes across their fences, and a method that works in one street is in use in the next by the weekend. It is no longer easy to say which of the two species is being taught by the other.
++ Meanwhile,
+- As a result, || Dân trao đổi với nhau không phải hệ quả của việc chim gỡ nút; hai bên cùng học song song.
+- In contrast, || Dân làm GIỐNG chim (học lẫn nhau), không trái.
+- In short, || Đây là thông tin mới về phía con người.
+E Chim học nhau, TRONG KHI ĐÓ người cũng học nhau: hai quá trình song song, Meanwhile.
+K Câu cuối đặt "two species" ngang nhau: đoạn đang kể hai phía cùng lúc.
+#SYN X
+N In 1928, Frederick Griffith studied two kinds of bacteria in mice.
+N The smooth kind killed the mice, and the rough kind did not.
+N Smooth bacteria that had been killed by heat did not harm the mice.
+N Mice that were given dead smooth bacteria together with living rough bacteria died.
+N Living smooth bacteria were found in the blood of these mice.
+Q The student wants to present the evidence that something had passed from the dead bacteria to the living ones. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Mice that were given dead smooth bacteria together with living rough ones died, and living smooth bacteria, which they had not been given, were found in their blood.
+- The smooth kind of bacteria killed the mice, but when smooth bacteria had been killed by heat, they did the mice no harm. || Chỉ cho thấy vi khuẩn chết thì vô hại, chưa có gì "truyền sang".
+- Frederick Griffith studied two kinds of bacteria in mice in 1928 and found that the smooth kind killed them and that the rough kind did not. || Chỉ nêu hai loại khác nhau.
+- Mice that were given dead smooth bacteria were not harmed, and neither were mice that were given living bacteria of the rough kind. || Hai trường hợp riêng rẽ đều vô hại; thiếu kết quả khi TRỘN chung.
+E Cho vào: loại nhẵn đã chết + loại nhám còn sống. Tìm thấy: loại nhẵn CÒN SỐNG. Loại nhám đã nhận được gì đó và biến thành nhẵn.
+K So thứ CHO VÀO với thứ TÌM THẤY. Chỗ chênh lệch (nhẵn mà sống) chính là bằng chứng.
+#SYN X
+N A barn owl has one ear that is higher on its head than the other.
+N A sound from above is louder in one ear, and a sound from below is louder in the other.
+N A sound from the left reaches the left ear sooner than it reaches the right.
+N In experiments, barn owls caught mice in complete darkness.
+N Owls whose lower ear had been blocked struck too low.
+Q The student wants to show that the owls use the difference in loudness to judge how high a sound is. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A sound from above is louder in one of a barn owl's ears and a sound from below in the other, and owls whose lower ear had been blocked misjudged the height of their prey.
+- A sound from the left reaches a barn owl's left ear sooner than it reaches the right, and barn owls can catch mice in complete darkness. || Nói về trái/phải và THỜI GIAN, không phải độ cao và độ to.
+- A barn owl has one ear that is higher on its head than the other, so that a sound from above is louder in one ear than it is in the other. || Có sự khác biệt về độ to nhưng chưa có bằng chứng chúng DÙNG nó.
+- In experiments in complete darkness, barn owls caught mice, but owls whose lower ear had been blocked struck too low. || Có thí nghiệm nhưng không nhắc tới độ to, nên người đọc không biết vì sao.
+E "show that the owls use": cần cơ chế (độ to khác nhau theo cao thấp) VÀ bằng chứng (bịt tai thì đánh sai độ cao).
+K Hai đáp án sai gần nhất mỗi đáp án có một nửa: cơ chế không bằng chứng, hoặc bằng chứng không cơ chế.

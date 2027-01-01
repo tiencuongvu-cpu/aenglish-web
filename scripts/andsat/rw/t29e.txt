@@ -1,0 +1,216 @@
+#WIC E
+P Piranhas have a bad name, and most of it comes from films. In the river they live on insects, seeds, and the fins of other fish. They swim in large groups, but not in order to hunt. They do so because there are birds and crocodiles that would like to eat them, and a fish in the middle of a group is hard to catch. The truth is that piranhas are ______.
++ afraid
+- angry || Chúng đi đàn để tránh bị ăn thịt, không phải vì giận.
+- lazy || Không có chi tiết nào về lười.
+- famous || Nổi tiếng xấu là chuyện trong phim; câu cuối nói lý do chúng đi theo đàn.
+E Đi theo đàn vì có chim và cá sấu muốn ăn chúng: chúng SỢ, afraid.
+#WIC E
+P The mailbox at the end of our road was hit by a car, and for a month we had to go to the post office for our letters. My parents complained about it at first. Then they began to come home later and later, with news of people whom we had not seen in years. When the new mailbox was put up, my mother looked at it for a while. "How ______," she said, and she did not sound happy.
++ convenient
+- expensive || Không ai nói tới giá tiền.
+- ugly || Bà buồn vì mất dịp gặp bạn bè, không phải vì thùng thư xấu.
+- late || "How late" không khớp với việc nhìn thùng thư mới.
+E Thùng thư mới TIỆN, nhưng bà buồn vì hết cớ ra bưu điện gặp mọi người: convenient.
+#WIC E
+P The lifeguard at the lake has been there for twenty summers, and she has never had to save anybody. People ask her whether it is a boring job. She tells them what she did that morning. She asked a boy to walk and not run. She moved a boat. She talked to a man who was about to swim out too far. "That was three," she says. Nobody was in danger, because she had ______ it.
++ prevented
+- described || Bà hành động (nhắc, dời thuyền), không chỉ tả lại.
+- enjoyed || Không ai thích nguy hiểm.
+- noticed || Chỉ nhận thấy thì chưa đủ để không ai gặp nguy.
+E Nhắc trẻ đừng chạy, dời thuyền, khuyên người bơi: bà NGĂN nguy hiểm trước khi xảy ra: prevented.
+#WIC M
+P A lullaby does not need to make sense. In many of the oldest ones, the baby is told that the branch will break, or that a wolf is at the door. Nobody has ever been able to say why such things should be sung to children at bedtime. But the children do not know the words, and the tune is slow and always the same. The words, it has been suggested, are for the person who is ______ them, and who has also had a long day.
++ singing
+- forgetting || Người hát thuộc lời, không quên.
+- writing || Bài hát đã có từ rất lâu, không ai đang viết.
+- translating || Không có chuyện dịch thuật.
+E Trẻ không hiểu lời; lời là để cho NGƯỜI HÁT, người cũng mệt sau một ngày dài: singing.
+#WIC M
+P A locksmith told me that the best lock he ever saw was on a garden shed. It had cost more than everything inside. The door, on the other hand, was so old that he could have put his foot through it. He has seen a great many like it since. People buy a lock as if it were the lock that a thief had to get through. A house, he says, is as strong as its ______ part, and it is never the one that the owner is proud of.
++ weakest
+- newest || Ổ khóa mới và tốt, mà vẫn không giữ được nhà.
+- largest || Kích thước không phải vấn đề.
+- hidden || Cánh cửa mục ai cũng thấy.
+E Khóa tốt mà cửa mục thì trộm đạp cửa: sức mạnh bằng chỗ YẾU NHẤT, weakest.
+#TSP E
+P The following text is Emily Dickinson's poem "Success is counted sweetest," written about 1859. Success is counted sweetest / By those who ne'er succeed. / To comprehend a nectar / Requires sorest need.
+Q Which choice best states the main purpose of the text?
++ To suggest that people value a thing most when they do not have it
+- To suggest that people who work hard will succeed in the end || Bài nói về người KHÔNG BAO GIỜ thành công.
+- To suggest that people who succeed are never satisfied || Bài không tả người thành công.
+- To suggest that people should not think about success at all || Không có lời khuyên nào.
+E "counted sweetest by those who ne'er succeed", "Requires sorest need": phải thiếu mới thấy quý.
+#TSP M
+P My uncle sold houses for a living, and he was good at it because he told people what was wrong with them. He would stand in the kitchen and point at the ceiling. "That comes through when it rains," he would say. **He had lost a few sales in this way, and he could remember each of them.** But the buyers who stayed believed him when he said that the roof was sound, and when they moved again, ten or fifteen years later, they asked for him by name.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It admits a disadvantage of a habit that the text presents as wise.
+- It explains how a man learned to sell houses to people who did not trust him. || Người mua tin ông vì ông nói thật.
+- It shows that a man regretted having told his customers the truth. || Nhớ từng vụ không có nghĩa là hối hận; câu sau khen cách làm ấy.
+- It gives an example of something that was wrong with a house. || Ví dụ về nhà dột nằm ở câu trước.
+E Nói thật thì mất vài khách (điểm hại), "But" được tin lâu dài (điểm lợi lớn hơn).
+#CTC M
+P1 Learn to type without looking at the keys. It takes about a month, and it is a dull month, but you will save an hour a day for the rest of your life.
+P2 I learned to type without looking when I was forty, and I am certainly faster. I had expected to have more time. What I have is more letters. People who know that I answer quickly write to me more often, and they write again when I do not.
+Q Based on the texts, what would the author of Text 2 most likely say about the advice in Text 1?
++ It is right about the speed but wrong about the time that will be saved.
+- It is right about the time that will be saved but wrong about the month. || Text 2 không có thêm thời gian, và không nói gì về một tháng.
+- It is useful only to people who are older than forty. || Bốn mươi là tuổi của tác giả, không phải điều kiện.
+- It is useless because few people are able to type without looking. || Tác giả đã học được và gõ nhanh hơn.
+E "I am certainly faster" nhưng "What I have is more letters": nhanh hơn mà không rảnh hơn.
+#CID E
+P The following text is from Robert Louis Stevenson's 1886 novel Kidnapped. I will begin the story of my adventures with a certain morning early in the month of June, the year of grace 1751, when I took the key for the last time out of the door of my father's house.
+Q Based on the text, what did the narrator do on the morning that he describes?
++ He left his father's house and did not expect to live there again.
+- He returned to his father's house after many adventures. || Chuyến phiêu lưu BẮT ĐẦU từ buổi sáng ấy.
+- He lost the key to his father's house. || "took the key... out of the door": rút chìa, không phải đánh mất.
+- He told his father that he would be leaving home. || Không có cuộc nói chuyện nào.
+E "for the last time": lần cuối khóa cửa nhà cha, rồi lên đường.
+#CID M
+P It is not true that every snowflake has six points. Some are needles, and some are plain little plates. But it is true of the ones that we draw. Those form in air that is damp and very cold, and they grow fastest at the corners, which reach farther out than the sides and so meet more water. The more a corner grows, the farther out it reaches. A snowflake with long arms is one in which a small advantage was given, at the beginning, to the parts that were already ahead.
+Q Which choice best states the main idea of the text?
++ The long arms of some snowflakes form because corners that stick out grow faster than the sides do.
+- All snowflakes begin with six points, but some of them lose their points as they fall. || "It is not true that every snowflake has six points", và không nói chúng rụng.
+- The snowflakes that people draw are not like any that are found in nature. || "it is true of the ones that we draw": loại ấy có thật.
+- Snowflakes that form in very cold air are smaller than those that form in warm air. || Đoạn không so kích thước.
+E Góc nhô ra gặp nhiều hơi nước → mọc nhanh hơn → càng nhô ra: thành cánh dài.
+#COT M
+P A swimming teacher thinks that children learn to float sooner if they are first taught to blow bubbles under the water. Another teacher says that the bubbles are fun but make no difference.
+Q Which finding, if true, would most directly support the first teacher?
++ Children who had been taught to blow bubbles floated after four lessons, and other children of the same age after seven.
+- Children who had been taught to blow bubbles said that they enjoyed their lessons more than other children did. || Ủng hộ ý "fun", không nói gì về việc nổi sớm hơn.
+- Children who learned to float after four lessons were able to swim by the end of the summer. || Không nhắc tới việc thổi bong bóng.
+- Children who were older learned to blow bubbles more quickly than children who were younger. || Nói về tuổi và bong bóng, không về nổi.
+E So nhóm có học thổi bong bóng với nhóm không học, đo số buổi tới khi nổi được: 4 và 7.
+#COT M
+P "The Charge of the Light Brigade" is an 1854 poem by Alfred Tennyson about soldiers who are ordered to attack an enemy that is far stronger than they are. A student claims that the soldiers obey without questioning the order.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Theirs not to make reply, / Theirs not to reason why, / Theirs but to do and die."
+- "Cannon to right of them, / Cannon to left of them, / Cannon in front of them / Volley'd and thunder'd" || Tả đại bác quanh họ.
+- "Flash'd all their sabres bare, / Flash'd as they turn'd in air" || Tả gươm.
+- "When can their glory fade? / O the wild charge they made!" || Ca ngợi họ về sau, không nói về vâng lệnh.
+E "not to make reply... not to reason why": không hỏi, không cãi, chỉ làm theo.
+#COQ M
+T Time Needed to Learn to Ride a Bicycle
+G bar
+R Age of child|Hours with training wheels|Hours on a balance bike
+R 4 years|19|11
+R 5 years|14|8
+R 6 years|9|7
+P A balance bike has no pedals. A child pushes it along with his feet and learns to steer before he learns to pedal. A shop that sells both kinds of bicycle tells parents that a balance bike saves time, and that it saves the most for the youngest children. The figures from one bicycle school support this advice: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ on a balance bike, children of four needed 11 hours instead of 19, children of five 8 instead of 14, and children of six 7 instead of 9.
+- on a balance bike, children of four needed 11 hours, while children of five needed 8 hours and children of six needed only 7. || Chỉ có một loại xe, không cho thấy tiết kiệm bao nhiêu.
+- with training wheels, children of four needed 19 hours, and children of six needed only 9. || Chỉ có xe bánh phụ.
+- children of six needed 9 hours with training wheels and 7 on a balance bike, a difference of 2 hours. || Chỉ một tuổi, không cho thấy trẻ nhỏ nhất lợi NHIỀU NHẤT.
+E Tính chênh lệch từng tuổi: 19−11 = 8, 14−8 = 6, 9−7 = 2: càng nhỏ càng tiết kiệm nhiều.
+#INF E
+P The ants in Mr. Oduya's kitchen walk along the wall in a line, and not one of them seems to be able to see where it is going. If he puts his finger across the line and then takes it away, they stop at the place where it was and walk about in circles. If he wipes the whole wall with soap, they do not come back that day. The ants must be following ______
+Q Which choice most logically completes the text?
++ a smell that the first of them have left on the wall.
+- the light that comes from the kitchen window. || Lau tường bằng xà phòng không làm mất ánh sáng.
+- the sound of the ants that are walking in front. || Xà phòng không xóa được âm thanh.
+- a crack that runs along the middle of the wall. || Ngón tay không làm mất vết nứt.
+E Ngón tay hay xà phòng xóa được thứ chúng đi theo: đó phải là mùi để lại trên tường.
+#INF M
+P A store that sells paint found that customers who were shown thirty shades of white took a long time to choose, and that one in three of them came back to change the paint. Customers who were shown six shades chose quickly, and hardly any of them came back. The owner had thought that people who chose quickly would be the ones to make mistakes. Instead, it seems that the customers who came back were unhappy not because of the paint that they had taken home but because of ______
+Q Which choice most logically completes the text?
++ the many others that they might have taken.
+- the time that it took to paint the walls. || Không có chi tiết nào về việc sơn.
+- the owner who had sold it to them. || Ông chủ bán cho cả hai nhóm.
+- the price that they had been asked to pay. || Giá không được nhắc tới.
+E Khác biệt duy nhất: 30 hay 6 lựa chọn. Nhiều lựa chọn thì cứ nghĩ tới những màu mình đã không chọn.
+#BOU E
+P The hermit crab does not grow a shell of its ______ looks for one that another animal has left, and when it grows too big for it, it looks for another.
++ own. It
+- own, it || Hai câu độc lập nối bằng dấu phẩy: comma splice.
+- own it || Thiếu dấu câu giữa hai câu.
+- own. It, || Không đặt dấu phẩy giữa chủ ngữ và động từ.
+E "It looks for one..." là câu mới: dùng dấu chấm.
+#BOU E
+P Although the fortune cookie is served in Chinese ______ is hardly known in China.
++ restaurants, it
+- restaurants it || Mệnh đề phụ "Although..." đứng đầu phải có dấu phẩy sau nó.
+- restaurants. It || "Although..." đứng riêng thì không thành câu.
+- restaurants; it || Chấm phẩy cần mệnh đề độc lập ở cả hai bên.
+E Mệnh đề phụ "Although..." đứng trước mệnh đề chính: ngăn bằng dấu phẩy.
+#BOU M
+P Gingerbread, which used to be sold at ______ shaped like the king's visitors, so that people could eat an ambassador.
++ fairs, was often
+- fairs was often || Mệnh đề "which..." phải được đóng bằng dấu phẩy.
+- fairs; was often || Chấm phẩy không được tách chủ ngữ với động từ.
+- fairs, and was often || "and" làm "Gingerbread" mất động từ chính.
+E "which used to be sold at fairs" chen giữa hai dấu phẩy; câu chính: "Gingerbread was often shaped like...".
+#BOU M
+P The weather vane on the church is shaped like a fish, because the town was built by people who ______ the one on the school is shaped like a pencil.
++ fished, and
+- fished and || Trước "and" nối hai mệnh đề độc lập cần dấu phẩy để câu rõ nghĩa: ở đây "fished and the one" đọc thành đánh cá và bắt cái kia.
+- fished, || Chỉ có dấu phẩy giữa hai mệnh đề độc lập: comma splice.
+- fished and, || Dấu phẩy phải đứng trước "and".
+E "the one on the school is shaped like a pencil" là mệnh đề độc lập mới: dấu phẩy + and.
+#FSS E
+P One of the buttons on my grandmother's coats ______ made from a coin.
++ was
+- were || Chủ ngữ là "One", số ít.
+- have been || Số nhiều.
+- being || Không phải động từ chia thì.
+E "One of the buttons ... was": chủ ngữ là "One".
+#FSS M
+P By the time the musicians found their seats, the audience ______ the best part of an hour.
++ had been waiting for
+- has been waiting for || "By the time... found" ở quá khứ: cần quá khứ hoàn thành.
+- is waiting for || Hiện tại, không khớp với "found".
+- will have waited for || Tương lai, không khớp.
+E Việc chờ bắt đầu TRƯỚC khi nhạc công tìm được chỗ: had been waiting.
+#FSS E
+P The students who painted the wall signed ______ names at the bottom in letters so small that nobody has found them all.
++ their
+- there || Chỉ nơi chốn, không phải sở hữu.
+- they're || Viết tắt của "they are".
+- its || Chủ ngữ "The students" số nhiều.
+E Tên của "The students": their.
+#TRA M
+P A whirlpool in the sea is hardly ever as dangerous as it is in stories. Most are weak enough for a fishing boat to cross. ______ there is one off the coast of Norway that can be heard from several kilometers away, and sailors there still look at the clock before they go out.
++ However,
+- Therefore, || Xoáy nước mạnh không phải hệ quả của việc đa số yếu.
+- That is, || Câu sau không diễn lại câu trước.
+- Similarly, || Câu sau nêu ngoại lệ, không phải điều giống.
+E Đa số yếu, NHƯNG có một xoáy rất mạnh: However.
+#TRA E
+P To teach a parrot a word, say it clearly when you come into the room and again when you leave. Do not say anything else. ______ after a few weeks, the bird will say it back to you, usually when you are on the telephone.
++ Finally,
+- Instead, || Chim nói lại không thay cho việc dạy.
+- For example, || Đây là kết quả cuối, không phải ví dụ.
+- In contrast, || Không có gì trái ngược.
+E Các bước dạy, rồi kết quả sau cùng "after a few weeks": Finally.
+#TRA M
+P The old stone bridge has been closed to cars since spring. Repairs were supposed to take six weeks. ______ workers had hardly begun when they found that somebody had been living under it for two thousand years, and had left his dishes there.
++ As it turned out,
+- For that reason, || Việc phát hiện không phải do hạn sáu tuần.
+- In the same way, || Không có so sánh giống nhau.
+- To begin with, || Không có danh sách lý do nào được mở ra.
+E Dự kiến sáu tuần, THỰC TẾ lại khác: As it turned out.
+#SYN M
+N Jim Thorpe was an athlete from the Sac and Fox Nation.
+N He won two gold medals at the Olympic Games in 1912.
+N The medals were taken from him in 1913 because he had once been paid to play baseball.
+N Copies of the medals were given to his family in 1983.
+N Thorpe had died in 1953.
+Q The student wants to emphasize that Thorpe did not live to see his medals returned. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Copies of Jim Thorpe's Olympic medals were given to his family in 1983, thirty years after his death.
+- Jim Thorpe won two gold medals at the Olympic Games in 1912, but they were taken from him the next year. || Nói việc bị tước, không nói việc trả lại sau khi ông mất.
+- Jim Thorpe, an athlete from the Sac and Fox Nation, lost his medals because he had once been paid to play baseball. || Nói lý do bị tước.
+- Jim Thorpe, who died in 1953, won two gold medals at the Olympic Games more than forty years earlier. || Không nhắc tới việc trả lại huy chương.
+E Cần hai mốc: trả năm 1983, mất năm 1953: trả lại ba mươi năm sau khi ông mất.
+#SYN M
+N Haiku and limericks are both short poems.
+N A haiku comes from Japan and is usually about nature.
+N A haiku in English does not usually rhyme.
+N A limerick has five lines and is usually funny.
+N The first, second, and fifth lines of a limerick rhyme.
+Q The student wants to emphasize a difference in the sound of the two kinds of poem. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Three of the five lines of a limerick rhyme, while a haiku in English does not usually rhyme at all.
+- A haiku is usually about nature, while a limerick is usually funny. || Khác về NỘI DUNG, không phải âm thanh.
+- Haiku and limericks are both short poems, and a limerick has five lines. || Nêu điểm giống và độ dài.
+- The first, second, and fifth lines of a limerick rhyme, and the poem is usually funny. || Chỉ nói một loại thơ.
+E "sound": vần. Limerick có vần, haiku tiếng Anh thường không.

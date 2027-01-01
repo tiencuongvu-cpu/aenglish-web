@@ -6,7 +6,7 @@
 @d Phản bác nguyên nhân mà không phủ nhận sự kiện, và điểm chung rất nhỏ giữa hai bài.
 
 ## Same facts, different reasons
-V Câu cross-text cực khó ít khi cãi nhau về facts. Hai bên thường cãi nhau về lý do.
+V Ở mức cực khó, hai tác giả ít khi cãi nhau về sự kiện. Họ thường cãi nhau về lý do.
 E Write one line for each text before you read the question. || Viết một dòng cho mỗi bài trước khi đọc câu hỏi.
 N **Text 1**: what + why
 N **Text 2**: same what, new why?
@@ -29,7 +29,7 @@ V Nhà khảo cổ Sato nhìn vào thiết kế: không tháp, không lối đi 
 > hl d g
 E Sato says it was for collecting money. || Sato nói nó dùng để thu tiền.
 > ch A C x
-V Chuyện cướp phá, chuyện xây lúc nào, bài hai không nhắc tới. Loại A và C.
+V Bài hai không bàn chuyện có cướp hay không, cũng không nói tường xây xong lúc nào. Vậy loại đáp án A và đáp án C.
 > ch B x
 V Đáp án B đồng ý rằng tường là để phòng thủ. Nhưng tác giả bài hai có đồng ý đâu.
 > ch D g

@@ -17,7 +17,7 @@ pt !f k | 6,12
 pt !g k | 7,11
 ln r1 r bold | 4,6 4,8
 
-V Đây là scatterplot với line of best fit. Mỗi chấm là actual, còn đường xanh là predicted.
+V Trên hình có một đường xanh, gọi là line of best fit. Mỗi chấm là giá trị thật, còn đường xanh là giá trị dự đoán.
 E Pick one dot, and go straight up or down to the line. || Chọn một chấm, rồi đi thẳng lên hoặc xuống tới đường.
 > show r1
 V Chấm này nằm dưới đường. Vậy đường này đoán cao hơn thực tế.
@@ -103,7 +103,7 @@ K Hệ số nhân trước, rồi mới đổi sang phần trăm tăng.
 
 M $r \cdot r = 4 \;\Rightarrow\; r = 2$
 > ch A C x
-V Vậy ba giờ thì gấp đôi. Giờ coi chừng chữ increase.
+V Vậy ba giờ thì gấp đôi. Nhưng đề hỏi tăng bao nhiêu phần trăm, nên phải cẩn thận.
 E Doubling means an increase of one hundred percent. || Gấp đôi nghĩa là tăng 100%.
 > ch D x
 > ch B g

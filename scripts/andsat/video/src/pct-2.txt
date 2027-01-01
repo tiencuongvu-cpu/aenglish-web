@@ -45,7 +45,7 @@ X $r^2 = 0.04$, $r = 0.2$, nên $p = 20$.
 K Cho giá gốc là 100 rồi thử đáp án cũng ra ngay.
 
 M $(1 + r)(1 - r) = 0.96$
-V Nhìn quen không? Đây là difference of squares.
+V Bạn thấy biểu thức này quen không? Đây chính là difference of squares.
 M $1 - r^2 = 0.96$
 M $r^2 = 0.04 \;\Rightarrow\; r = 0.2$
 > ch A B D x

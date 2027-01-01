@@ -20,7 +20,7 @@ X Chủ ngữ là "two wells and a narrow brick drain" (số nhiều), nên đ�
 K Câu mở đầu bằng beneath, among, behind: chủ ngữ nằm sau động từ.
 
 > hl a r
-V Phần đỏ mở đầu bằng beneath. Đó chỉ là nơi chốn, không phải subject.
+V Phần màu đỏ, beneath the stone floor, chỉ nói về nơi chốn. Đó không phải là subject.
 > hl b g
 E The real subject is two wells and a drain. || Chủ ngữ thật là hai cái giếng và một đường cống.
 V Đảo lại nghe thử: hai cái giếng và một đường cống thì nằm dưới sàn. Số nhiều.

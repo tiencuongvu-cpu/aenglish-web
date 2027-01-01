@@ -68,7 +68,7 @@ R Match the whole sample with the whole population. || Ghép toàn bộ mẫu v�
 M $42 \pm 3$
 L **mean** của tất cả nhân viên → đúng
 L từng nhân viên → sai
-V Dạng cuối là câu chữ. Margin of error của mean nói về ai?
+V Dạng cuối chỉ toàn câu chữ. Vậy margin of error nói về ai?
 E It is about the mean of the whole group, not about each person. || Nó nói về trung bình của cả nhóm, không nói về từng người.
 ?sat 3 X
 Q Based on a random sample of the employees at a large company, the mean commute time of all employees at the company is estimated to be 42 minutes, with a margin of error of 3 minutes. Which is the most appropriate conclusion?

@@ -23,14 +23,14 @@ Q The student wants to emphasize a similarity between the two bridges while ackn
 X Cần đủ hai việc: điểm giống (cùng do Clara Whitmore thiết kế) được nhấn mạnh, và điểm khác (thép, gỗ) được nhắc tới.
 K Gạch hai ô giống và khác ra nháp, rồi tích cho từng đáp án.
 
-V Kẻ hai ô: giống, và khác. Rồi chấm từng đáp án.
+V Kẻ hai ô ra nháp, một ô giống nhau, một ô khác nhau. Rồi chấm từng đáp án.
 E Choice A has only differences. Choice B has only a similarity. || Đáp án A chỉ có điểm khác. Đáp án B chỉ có điểm giống.
 > ch A B x
 V Đáp án C chỉ kể một cây cầu, thì lấy gì mà so.
 > ch C x
 > ch D g
 E Choice D puts the similarity in the main clause. That is emphasis. || Đáp án D đặt điểm giống ở mệnh đề chính. Đó là nhấn mạnh.
-V Còn difference thì nằm trong vế though, chỉ nhắc qua thôi. Đúng y như goal yêu cầu.
+V Còn điểm khác nhau thì nằm ở mệnh đề phụ, chỉ nhắc qua thôi. Đúng như mục tiêu yêu cầu.
 R The main clause is where the emphasis goes. || Mệnh đề chính là chỗ được nhấn mạnh.
 
 ## A generalization is not a list

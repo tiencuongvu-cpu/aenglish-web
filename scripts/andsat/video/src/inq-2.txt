@@ -40,7 +40,7 @@ R For a greatest or least value, check the corner. || Tìm giá trị lớn nh�
 ## The hidden flip
 N $ax + 8 < 2$ → nghiệm là $x > 3$
 V Nhìn kỹ nhé: đề cho dấu nhỏ hơn, mà nghiệm lại là lớn hơn.
-E The sign flipped. So we divided by a negative number. || Dấu đã lật. Vậy ta đã chia cho một số âm.
+E The sign flipped, so we divided by a negative number. || Dấu đã lật. Vậy ta đã chia cho một số âm.
 ?sat 2 X
 Q In the inequality $ax + 8 < 2$, $a$ is a constant. The solution to the inequality is $x > 3$. What is the value of $a$?
 - $-\dfrac{10}{3}$ || Bạn cộng 8 với 2 thay vì trừ.
@@ -65,7 +65,7 @@ N I: $x > 0$, $y > 0$
 N II: $x < 0$, $y > 0$
 N III: $x < 0$, $y < 0$
 N IV: $x > 0$, $y < 0$
-V Dạng cuối hỏi miền nghiệm nằm ở quadrant nào. Cứ vẽ phác ra là thấy.
+V Dạng cuối hỏi miền nghiệm nằm ở góc phần tư nào. Cứ vẽ phác ra là thấy.
 E You only need the signs of x and y. || Bạn chỉ cần biết dấu của x và y.
 ?sat 3 X
 Q The solutions to the system of inequalities below are graphed in the xy-plane. Which quadrants contain solutions to the system?

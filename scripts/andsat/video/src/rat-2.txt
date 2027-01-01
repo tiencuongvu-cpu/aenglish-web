@@ -6,7 +6,7 @@
 @d Ba bài tỉ lệ mà nhân chéo một lần là sai.
 
 ## Cubic units
-V Bài ratio cực khó gài ở đơn vị. Đổi mét sang xăng ti mét thì ai cũng biết, nhưng mét khối thì sao?
+V Ở mức cực khó, bài tỉ lệ gài bạn ở đơn vị. Đổi mét sang xăng ti mét thì ai cũng biết, nhưng mét khối thì sao?
 M $1 \text{ m} = 100 \text{ cm}$
 E Cubic units convert three times. || Đơn vị khối phải đổi ba lần.
 M $1 \text{ m}^3 = 100^3 \text{ cm}^3 = 1{,}000{,}000 \text{ cm}^3$

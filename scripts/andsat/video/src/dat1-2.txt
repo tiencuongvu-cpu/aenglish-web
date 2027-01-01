@@ -54,7 +54,7 @@ K Tìm tâm trước, rồi xem dữ liệu dồn vào giữa hay ra hai đầu.
 V Cột nào cũng đối xứng quanh số ba, nên mean đều bằng ba.
 > ch D x
 E Hotel A lives at the ends. Hotel B lives in the middle. || Khách sạn A dồn ở hai đầu. Khách sạn B dồn ở giữa.
-V Khách sạn A có mười ngày là một sao hoặc năm sao. Toàn là xa mean.
+V Khách sạn A có mười ngày là một sao hoặc năm sao. Ngày nào cũng nằm rất xa mức trung bình.
 > ch A C x
 > ch B g
 R The range can be equal when the standard deviation is not. || Khoảng biến thiên có thể bằng nhau dù độ lệch chuẩn khác nhau.

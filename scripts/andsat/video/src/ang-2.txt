@@ -16,7 +16,7 @@ tx !D k | 12.5,0 | D | 6,5
 tx !a b mid | 4,4.77 | 4x | 0,34
 tx !x r | 8,0 | 6x + 10 | 10,-12
 
-V Triangle này là isosceles, và đề cho góc nằm bên ngoài.
+V Tam giác này cân tại A, và đề lại cho góc nằm bên ngoài.
 E The outside angle equals the two far inside angles together. || Góc ngoài bằng tổng hai góc trong không kề với nó.
 M $\angle ACD = \angle A + \angle B$
 ?sat 1 X
@@ -94,7 +94,7 @@ M $AB = 10$
 E A B is ten. The question asks for D B. || AB bằng 10. Đề hỏi DB.
 > ch C x
 > ch A g
-V Mười trừ sáu còn bốn.
+V Lấy mười trừ sáu, đoạn cần tìm dài bốn đơn vị.
 R Areas grow by the square of the side ratio. || Diện tích tăng theo bình phương tỉ số cạnh.
 
 ## The butterfly

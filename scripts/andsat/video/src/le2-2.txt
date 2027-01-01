@@ -57,7 +57,7 @@ V Thay điểm bốn, ba vào, b bằng mười lăm.
 M $b = 15$
 > ch C x
 > ch D g
-V Đáp án C là năm, đó là x-intercept. Đề hỏi y-intercept cơ mà.
+V Đáp án C bằng năm, nhưng đó là chỗ cắt trục hoành. Đề lại hỏi chỗ cắt trục tung.
 R Two related intercepts give you the slope for free. || Hai giao điểm liên hệ nhau cho bạn ngay hệ số góc.
 
 ## Whole numbers only

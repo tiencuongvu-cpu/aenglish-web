@@ -32,7 +32,7 @@ V Với sáu thì mọi tỉ số đều bằng hai phần ba. Hai đường tr�
 > ch C x
 M $a = -6:\; -\dfrac{2}{3} \ne \dfrac{20}{30}$
 > ch A g
-V Còn âm sáu thì hai đường song song mà không trùng. Đó là no solution.
+V Còn âm sáu thì hai đường song song mà không trùng nhau, nên hệ này no solution.
 R Always test the right side before you say no solution. || Luôn thử vế phải trước khi nói vô nghiệm.
 
 ## The k does not matter
@@ -64,7 +64,7 @@ C Mẹo nhanh: cho **k bằng một** rồi vẽ trên Desmos, đọc giao đi�
 ## Hours are not kilometers
 M $\text{distance} = \text{speed} \times \text{time}$
 N **km** = (km/h) × **h**
-V Dạng cuối là word problem. Bẫy nằm ở chỗ bạn giải ra giờ, còn đề hỏi kilomet.
+V Dạng cuối là một bài toán có lời văn. Bẫy nằm ở chỗ bạn giải ra giờ, còn đề hỏi kilomet.
 ?sat 3 H
 Q On a 90-kilometer ride, a cyclist traveled at a constant speed of 24 kilometers per hour on flat roads and at a constant speed of 15 kilometers per hour on hills. The ride took 4.5 hours in total. How many kilometers of the ride were on flat roads?
 - $2$ || Đây là số giờ đi đường đồi.

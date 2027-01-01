@@ -1,3 +1,4 @@
+import ClassBoard from "@/components/andsat/ClassBoard";
 import Link from "next/link";
 import Docs, { AddDocs } from "@/components/andsat/Docs";
 import { classDocs } from "@/lib/andsat/hand-in";
@@ -82,7 +83,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
         <section>
           <h2 className="h2 text-2xl">Học sinh</h2>
           {students.length ? (
-            <div className="card mt-4 overflow-x-auto">
+            <div className="card mt-4 relative overflow-x-auto">
               <table className="w-full text-left text-sm">
                 <thead><tr className="text-mute"><th className="py-2 pr-4 font-semibold">Tên</th><th className="py-2 pr-4 font-semibold">Điểm gần nhất</th><th className="py-2 pr-4 font-semibold">7 ngày qua</th><th className="py-2 pr-4 font-semibold">Sổ lỗi</th><th className="py-2 pr-4 font-semibold">Bài lớp</th><th className="py-2 font-semibold">Học lần cuối</th></tr></thead>
                 <tbody className="divide-y divide-line">
@@ -134,7 +135,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
           <section>
             <h2 className="h2 text-2xl">Học đều mỗi ngày</h2>
             <p className="mt-2">Số câu mỗi em làm trong 14 ngày qua. Ô trống là ngày không học.</p>
-            <div className="card mt-4 overflow-x-auto">
+            <div className="card mt-4 relative overflow-x-auto">
               <table className="w-full text-sm">
                 <thead><tr className="text-mute"><th className="py-2 pr-4 text-left font-semibold">Tên</th>{days.map((d) => <th key={d} className="px-0.5 py-2 text-center font-semibold">{Number(d.slice(8))}/{Number(d.slice(5, 7))}</th>)}<th className="py-2 pl-3 text-right font-semibold">Số ngày</th></tr></thead>
                 <tbody>{students.map((s) => { const D = map.get(s.id)?.stats.days ?? {}; return <tr key={s.id}><td className="py-1 pr-4 font-bold whitespace-nowrap">{s.full_name}</td>{days.map((d) => <td key={d} className="p-0.5"><span className={`flex h-9 min-w-9 items-center justify-center rounded-lg ${!D[d] ? "bg-paper-2" : D[d] >= 30 ? "bg-lime-300 font-bold" : D[d] >= 10 ? "bg-lime-100 font-bold" : "bg-butter-100"}`}>{D[d] || <span className="sr-only">Không học</span>}</span></td>)}<td className="pl-3 text-right font-bold">{days.filter((d) => D[d]).length}/14</td></tr>; })}</tbody>
@@ -153,7 +154,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
         <section>
           <h2 className="h2 text-2xl">Bài đã giao</h2>
           {tasks.length ? (
-            <div className="card mt-4 overflow-x-auto">
+            <div className="card mt-4 relative overflow-x-auto">
               <table className="w-full text-left text-sm">
                 <thead><tr className="text-mute"><th className="min-w-56 py-2 pr-4 font-semibold">Bài</th>{students.map((s) => <th key={s.id} className="px-2 py-2 text-center font-semibold whitespace-nowrap">{s.full_name.split(" ").slice(-2).join(" ")}</th>)}</tr></thead>
                 <tbody className="divide-y divide-line">
@@ -193,6 +194,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             </ul>
           </section>
         )}
+        <ClassBoard classId={id} />
         <section id="tai-lieu" className="scroll-mt-24">
           <h2 className="h2 text-2xl">Tài liệu của lớp</h2>
           <div className="card mt-4 space-y-5">{docs.length ? <Docs list={docs} classId={manage ? id : undefined} /> : <p>Chưa có tài liệu. Tệp và đường dẫn thêm ở đây thì cả lớp mở được.</p>}{manage && <AddDocs classId={id} />}</div>

@@ -80,7 +80,8 @@ const mod = (sec, title, qs, limit) => ({ sec, title, qs, limit, ans: {}, mark: 
 /* College Board's order: the two Standard English Conventions skills are mixed, easiest first; every other skill keeps its own group. */
 const isSEC = q => CT.SKILLS[q.skill][1] === 'Standard English Conventions';
 const rwSet = s => { const L = RW.filter(q => setOf(q) === s), c = L.filter(isSEC).sort((a, b) => ORDER.indexOf(a.d) - ORDER.indexOf(b.d)); return L.map(q => (isSEC(q) ? c.shift() : q).id); };
-const mocks = () => { const n = [...new Set(RW.filter(isMock).map(q => setOf(q).match(/^t\d+/)[0]))]; return n.filter(s => ['a', 'e', 'h'].every(x => RW.some(q => setOf(q) === s + x))).sort((a, b) => a.slice(1) - b.slice(1)); };
+let mockFor = null, mockList = [];
+const mocks = () => { if (mockFor === RW) return mockList.slice(); const n = [...new Set(RW.filter(isMock).map(q => setOf(q).match(/^t\d+/)[0]))]; const sets = new Set(RW.map(setOf)); mockFor = RW; mockList = n.filter(s => ['a', 'e', 'h'].every(x => sets.has(s + x))).sort((a, b) => a.slice(1) - b.slice(1)); return mockList.slice(); };
 function start(kind, key) {
   const base = { kind, key, id: kind + '-' + key + '-' + Date.now().toString(36), began: Date.now(), mi: 0, qi: 0, practice: false, phase: 'intro' };
   if (kind === 'full') return { ...base, name: `Mock test ${key}`, mods: [mod('R', 'Reading and Writing, Module 1', rwSet('t' + key + 'a'), LIM.R)] };

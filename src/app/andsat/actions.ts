@@ -8,6 +8,7 @@ import { emailGraded, emailWork } from "@/lib/andsat/send-work";
 import { classDsat } from "@/lib/andsat/site";
 import { BOOKS, Content, Eng, readItem, SKILLS, skillName } from "@/lib/andsat/engine";
 import { SITE } from "@/lib/mail";
+import { requireAdsat } from "@/lib/andsat/site";
 import { canManage, classRole } from "@/lib/class-access";
 import { isDsat } from "@/lib/class-course";
 import { fromVn } from "@/lib/schedule";
@@ -200,6 +201,24 @@ export async function deleteDsatTask(classId: string, id: string) {
   const { error } = await ctx.supabase.from("assignments").delete().eq("id", id).eq("class_id", classId).eq("ielts_kind", "dsat");
   refresh();
   return error ? { error: "Chưa xóa được bài." } : undefined;
+}
+
+/** The student's answer to a teacher's own task. Files are already in the student's own folder; can be sent again until it is marked. */
+export async function handInOwn(taskId: string, text: string, paths: string[]): Promise<VState> {
+  const { supabase, user } = await requireAdsat("student");
+  const [{ data: t }, { data: old }] = await Promise.all([
+    supabase.from("assignments").select("id, class_id, ielts_kind, ielts_item").eq("id", taskId).maybeSingle(),
+    supabase.from("submissions").select("id, file_path, graded_at").eq("assignment_id", taskId).eq("student_id", user.id).maybeSingle(),
+  ]);
+  if (!t || t.ielts_kind !== "dsat" || t.ielts_item !== "own") return { error: "Không tìm thấy bài này." };
+  if (old?.graded_at) return { error: "Bài này đã được chấm, không nộp lại được." };
+  const files = paths.filter((p) => p.startsWith(`${user.id}/${taskId}/`)).slice(0, 6);
+  const answer = text.trim().slice(0, 20000);
+  if (!answer && !files.length && !old?.file_path) return { error: "Hãy viết bài làm hoặc chọn ảnh." };
+  const row = { text_answer: answer || null, submitted_at: new Date().toISOString(), ...(files.length ? { file_path: files.join("\n") } : {}) };
+  const { error } = old ? await supabase.from("submissions").update(row).eq("id", old.id) : await supabase.from("submissions").insert({ assignment_id: taskId, student_id: user.id, ...row });
+  refresh();
+  return error ? { error: "Chưa nộp được. Hãy bấm nộp lại." } : { ok: "Đã nộp. Thầy cô chấm xong, điểm và nhận xét hiện ở trang này." };
 }
 
 /** Mark one hand-in of a teacher's own task: the mark, the corrections, and an email to the student when there is one. */

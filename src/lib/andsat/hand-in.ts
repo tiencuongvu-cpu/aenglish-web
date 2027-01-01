@@ -9,7 +9,7 @@ export type FileLink = { name: string; url: string; image: boolean };
 export async function fileLinks(supabase: Supa, paths: string[]): Promise<Map<string, FileLink>> {
   if (!paths.length) return new Map();
   const { data } = await supabase.storage.from("submissions").createSignedUrls(paths, 3600);
-  return new Map((data ?? []).flatMap((x, i) => (x.signedUrl ? [[paths[i], { name: paths[i].split("/").at(-1)!.replace(/^\d+-\d+-/, ""), url: x.signedUrl, image: /\.(jpe?g|png|webp|gif|heic)$/i.test(paths[i]) }] as const] : [])));
+  return new Map((data ?? []).flatMap((x, i) => (x.signedUrl ? [[paths[i], { name: paths[i].split("/").at(-1)!.replace(/^\d+-\d+-/, ""), url: x.signedUrl, image: /\.(jpe?g|png|webp|gif)$/i.test(paths[i]) }] as const] : [])));
 }
 export type Waiting = { id: string; title: string; class_id: string; n: number };
 /** The own tasks of these classes that have work waiting for a mark. */

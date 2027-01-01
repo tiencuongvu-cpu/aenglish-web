@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Docs, { AddDocs } from "@/components/andsat/Docs";
 import { classDocs } from "@/lib/andsat/hand-in";
-import { addDsatStudent, addOldStudents, assignDsat, deleteDsatTask, remindDsat } from "@/app/andsat/actions";
+import { addDsatStudent, addOldStudents, assignDsat, deleteDsatTask, importDsat, remindDsat } from "@/app/andsat/actions";
 import AssignForm from "@/components/andsat/AssignForm";
 import ClassFrame, { loadClass } from "@/components/andsat/ClassFrame";
 import Act from "@/components/andsat/Act";
@@ -65,6 +65,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   for (const [s, v] of Object.entries(SKILLS)) domains.set(v[1], [...(domains.get(v[1]) ?? []), { id: s, name: v[2], vi: v[3] }]);
   const mocks = Eng.mocks().map((t) => t.slice(1));
   const tests = [...mocks.map((n) => `full:${n}`), ...mocks.map((n) => `rw:${n}`), ...Array.from({ length: 20 }, (_, i) => `math:${i + 1}`), ...LONG.map((x) => `long:${x.k}`)].flatMap((v) => { const x = readItem(v); return x ? [{ value: v, label: x.text }] : []; });
+  const docs = await classDocs(supabase, id);
   const cell = (t: Task, s: Sub | undefined) => (!s ? null : t.ielts_item === "own" && s.score === null ? (s.graded_at ? "Đã xem" : "Chờ chấm") : t.max_score === 10 ? `${s.score ?? 0}/10` : `${s.score ?? 0}`);
 
   return (

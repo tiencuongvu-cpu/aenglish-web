@@ -57,7 +57,7 @@ export default async function AdminHome() {
   ] as [number, string, string, string][]).filter(([n]) => n > 0);
   const tiles: [string, string | number, string][] = [
     ["Học sinh", allS, "danh-sach"], ["Trong lớp, học tuần này", `${active}/${inClass.length}`, "students"],
-    ["Câu làm tuần này", weekN.toLocaleString("vi-VN"), "thong-ke"], ["Nộp bài đúng yêu cầu", due ? `${Math.round((done / due) * 100)}%` : "Chưa có hạn", "bao-cao"],
+    ["Câu làm tuần này", weekN.toLocaleString("vi-VN"), "thong-ke"], ["Bài giao đã nộp", due ? `${Math.round((done / due) * 100)}%` : "Chưa có hạn", "bao-cao"],
     ["Giáo viên", (teachers ?? []).length, "giao-vien"], ["Lớp", classes.length, "classes"],
     ["Thu tháng này", vndVi(receivedInMonth(fee.bills, fee.payments, today().slice(0, 7))), "fees"], ["Còn phải thu", vndVi(money.owed), "fees"],
   ];

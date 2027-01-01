@@ -2,8 +2,8 @@
    Weeks follow the two courses of the site; the lesson texts are in teacher-lessons.js; class questions are ones that no other book uses. */
 /* Book chapters are live and class tasks use them (js/long.js), so their math stays on bank release 3. */
 const BOOK = new Set(require('./bank.json')[2].math);
-const fs = require('fs'), path = require('path'), P = path.join(__dirname, '../../public/andsat'), D = P + '/data/books';
-const C = require(P + '/js/content.js'), G = require(P + '/js/mathgen.js'), bank = JSON.parse(fs.readFileSync(P + '/data/rw.json')), L = require('./teacher-lessons.js');
+const fs = require('fs'), path = require('path'), P = path.join(__dirname, '../../public/andsat'), D = P + '/../../private/andsat/books';
+const C = require(P + '/js/content.js'), G = require(P + '/js/mathgen.js'), bank = JSON.parse(fs.readFileSync(P + '/../../private/andsat/rw.json')), L = require('./teacher-lessons.js');
 const used = new Set(); for (const b of fs.readdirSync(D)) if (b !== 'gv' && !b.endsWith('.json')) for (const f of fs.readdirSync(`${D}/${b}`)) for (const m of fs.readFileSync(`${D}/${b}/${f}`, 'utf8').matchAll(/\b[rm]\.[\w.]+/g)) used.add(m[0]);
 const num = id => id.match(/\d+/g).map(Number), R = Object.keys(C.SKILLS).filter(k => C.SKILLS[k][0] === 'R'), M = Object.keys(C.SKILLS).filter(k => C.SKILLS[k][0] === 'M'), n2 = n => String(n).padStart(2, '0');
 const old = id => /^r\.(p[1-4]|v\d|b\d|x[12])\./.test(id);

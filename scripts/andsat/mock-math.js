@@ -4,7 +4,7 @@
    Run after adding a new test's three files and running build-rw.js:  node scripts/andsat/mock-math.js
    It also adds the new test's fingerprint to mock-hash.json, which check-engine.js compares. */
 const fs = require('fs'), path = require('path'), at = p => path.join(__dirname, '../../public/andsat', p), FILE = at('js/engine.js');
-const E = require(FILE), MG = require(at('js/mathgen.js')); E.setRW(JSON.parse(fs.readFileSync(at('data/rw.json'))));
+const E = require(FILE), MG = require(at('js/mathgen.js')); E.setRW(JSON.parse(fs.readFileSync(at('../../private/andsat/rw.json'))));
 const { FIRST, PLAN, HARDER, table } = E.mockMath, ORDER = 'EMHX', T = MG.templates, IX = Object.fromEntries(T.map((t, i) => [t.id, i]));
 const by = {}; T.forEach(t => { ((by[t.skill] = by[t.skill] || {})[t.d] = by[t.skill][t.d] || []).push(t); });
 const tpl = id => id.split('.')[1], uses = {}, last = {};
@@ -38,7 +38,7 @@ for (const n of tests) {
 }
 const all = { ...table, ...add };
 fs.writeFileSync(FILE, fs.readFileSync(FILE, 'utf8').replace(/const MOCKM = \{[^}]*\};/, `const MOCKM = {${Object.keys(all).map(k => `\n  ${k}: '${all[k]}'`).join(',')}\n};`));
-delete require.cache[require.resolve(FILE)]; const N = require(FILE); N.setRW(JSON.parse(fs.readFileSync(at('data/rw.json'))));
+delete require.cache[require.resolve(FILE)]; const N = require(FILE); N.setRW(JSON.parse(fs.readFileSync(at('../../private/andsat/rw.json'))));
 const H = path.join(__dirname, 'mock-hash.json'), hash = fs.existsSync(H) ? JSON.parse(fs.readFileSync(H)) : {}; let fresh = 0;
 for (const [k, v] of Object.entries(N.fingerprints())) if (!(k in hash)) { hash[k] = v; fresh++; }
 fs.writeFileSync(H, JSON.stringify(hash, null, 1) + '\n'); console.log('tests added:', Object.keys(add).join(' ') || 'none', '| fingerprints added:', fresh);

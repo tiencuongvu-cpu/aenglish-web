@@ -48,5 +48,10 @@ Sync.init = async () => {
 function hook() { if (ready) return; ready = true; E.onsave = () => later(10000); document.addEventListener('visibilitychange', () => { if (document.hidden && timer) push(); }); addEventListener('online', () => later(500)); }
 /* one marked result, for the student, their teacher or the admin */
 Sync.get = async id => { const r = await call('/result?id=' + encodeURIComponent(id)); if (!r.ok) throw new Error(r.status); return r.json(); };
+/* The question bank, books and PDFs: the server sends each account only what it may open (src/lib/andsat/access.ts). */
+root.AdsatFile = p => '/api/andsat/file?p=' + p;
+/* level: free (visitor), waiting (not approved yet), member, staff; no answer from our server = open, as on a plain static host */
+const A = root.Access = { level: 'staff', courses: ['S15', 'S16'], member: () => A.level === 'member' || A.level === 'staff', staff: () => A.level === 'staff', course: c => A.courses.includes(c),
+  read: r => { const l = r.headers.get('X-Adsat'); if (!l) return; A.level = l; A.courses = (r.headers.get('X-Adsat-Courses') || '').split(',').filter(Boolean); if (!A.member() && root.caches) caches.keys().then(k => k.forEach(n => n.startsWith('adsat-') && caches.open(n).then(c => c.keys().then(q => q.forEach(x => /file\?p=books\/(?!index)/.test(x.url) && c.delete(x)))))).catch(() => {}); } };
 root.Sync = Sync;
 })(window);

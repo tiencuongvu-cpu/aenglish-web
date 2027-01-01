@@ -2,8 +2,8 @@
    assign form and the server. The questions come from the books' "vượt sức" chapters (@qs lines) and from mathpath.js.
    A module never changes once live (class tasks store its key): to add one, put it at the end of LIST and run this file. */
 const fs = require('fs'), path = require('path'), at = p => path.join(__dirname, '../../public/andsat', p);
-const MP = require(at('js/mathpath.js')), E = require(at('js/engine.js')); E.setRW(JSON.parse(fs.readFileSync(at('data/rw.json'))));
-const book = f => [...fs.readFileSync(at('data/books/' + f + '.md'), 'utf8').matchAll(/^@qs [^:]*: (.*)$/gm)].flatMap(m => m[1].trim().split(/\s+/));
+const MP = require(at('js/mathpath.js')), E = require(at('js/engine.js')); E.setRW(JSON.parse(fs.readFileSync(at('../../private/andsat/rw.json'))));
+const book = f => [...fs.readFileSync(at('../../private/andsat/books/' + f + '.md'), 'utf8').matchAll(/^@qs [^:]*: (.*)$/gm)].flatMap(m => m[1].trim().split(/\s+/));
 const LIST = [
   { k: 'R1', sec: 'R', t: 'Reading and Writing dài 1', min: 40, ids: book('bt/17-vuot-suc-1') },
   { k: 'R2', sec: 'R', t: 'Reading and Writing dài 2', min: 40, ids: book('bt/18-vuot-suc-2') },

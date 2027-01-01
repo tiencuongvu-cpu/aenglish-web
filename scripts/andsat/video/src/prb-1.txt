@@ -1,0 +1,94 @@
+@id prb-1
+@sk PRB
+@sec M
+@lv 1400
+@t Probability: tìm mẫu số trước
+@d Xác suất có điều kiện trong bảng hai chiều và bài toán không có bảng.
+
+## The denominator decides
+T Students by grade and by how they travel
+ | Bus | Walk | Total
+Grade 11 | {a:48} | 32 | {b:80}
+Grade 12 | {c:36} | 84 | {d:120}
+Total | {e:84} | 116 | {f:200}
+V Câu probability gần như chỉ test một việc: bạn chia cho số nào.
+E First ask: who are we choosing from? || Trước hết hỏi: ta đang chọn từ nhóm nào?
+N **All students** → 200
+> hl f y
+V Chọn từ all students thì denominator là hai trăm.
+> hl f off
+N Students **who take the bus** → 84
+> hl e y
+V Chọn từ mấy bạn đi bus thì denominator chỉ còn tám mươi tư.
+R The group you choose from is the denominator. || Nhóm được chọn chính là mẫu số.
+? "Of the students in grade 12, what fraction walk?" Mẫu số là bao nhiêu?
+- $200$ || Đề đã giới hạn trong khối 12.
+- $116$ || Đây là số bạn đi bộ của cả hai khối.
++ $120$ || Đúng: of the students in grade 12.
+
+> hl e off
+> hl d g
+E The words after of tell you the group. || Những từ sau chữ of cho biết nhóm.
+L **of the** … , **given that** …
+L if a student **who** … is selected
+V Ba dấu hiệu của denominator: of the, given that, và mệnh đề who.
+?sat 1 H
+T Students by grade and by how they travel
+R  | Bus | Walk | Total
+R Grade 11 | 48 | 32 | 80
+R Grade 12 | 36 | 84 | 120
+R Total | 84 | 116 | 200
+Q If a student who takes the bus is selected at random, what is the probability that the student is in grade 12?
+- $\dfrac{3}{10}$ || Bạn chia cho 120, tức là chọn từ khối 12.
+- $\dfrac{9}{50}$ || Bạn chia cho 200, tức là chọn từ tất cả học sinh.
+- $\dfrac{21}{50}$ || Đây là xác suất một học sinh bất kỳ đi xe buýt.
++ $\dfrac{3}{7}$
+X Nhóm được chọn: học sinh đi xe buýt, có $84$ bạn.
+X Trong nhóm đó, khối 12 có $36$ bạn: $\dfrac{36}{84} = \dfrac{3}{7}$.
+K who takes the bus là nhóm được chọn, tức là mẫu số.
+
+E A student who takes the bus. So we choose from eighty-four. || Bạn đi xe buýt, vậy mẫu là 84.
+V Trong tám mươi tư bạn đó, có ba mươi sáu bạn grade mười hai.
+M $\dfrac{36}{84} = \dfrac{3}{7}$
+> ch A x
+V Đáp án A đảo ngược condition: chọn từ grade mười hai rồi mới hỏi đi bus.
+> ch B C x
+> ch D g
+E Bus, then grade twelve, is not the same as grade twelve, then bus. || Đảo điều kiện là đổi mẫu số.
+
+## No table? Make one
+L Bước 1: chia 100 người thành các nhóm
+L Bước 2: tính số người ở từng ô
+V Câu cực khó chỉ cho percent, không cho table. Vậy mình tự lập table với một trăm người.
+L Bước 3: tìm nhóm được chọn
+E Imagine one hundred people. || Hãy tưởng tượng có 100 người.
+?sat 2 X
+Q In a cycling club, 70% of the members are adults and the rest are teenagers. Of the adults, 20% own a racing bike, and of the teenagers, 40% own a racing bike. If a member who owns a racing bike is selected at random, what is the probability that the member is an adult?
++ $\dfrac{7}{13}$
+- $\dfrac{1}{5}$ || Đây là xác suất người lớn có xe đua: điều kiện bị đảo ngược.
+- $\dfrac{7}{50}$ || Bạn chia cho tất cả thành viên thay vì chỉ những người có xe đua.
+- $\dfrac{7}{10}$ || Đây là tỉ lệ người lớn trong câu lạc bộ.
+X Lấy 100 người: 70 người lớn, 30 thiếu niên.
+X Có xe đua: người lớn $0.2 \times 70 = 14$, thiếu niên $0.4 \times 30 = 12$.
+X Xác suất: $\dfrac{14}{14 + 12} = \dfrac{14}{26} = \dfrac{7}{13}$.
+K Mẫu số là những người có xe đua, gồm cả hai nhóm.
+
+M $70 \text{ adults},\quad 30 \text{ teenagers}$
+M $0.2 \times 70 = 14$
+V Hai mươi phần trăm của bảy mươi là mười bốn adults có racing bike.
+M $0.4 \times 30 = 12$
+V Bốn mươi phần trăm của ba mươi là mười hai teenagers có racing bike.
+E Twenty-six people own a racing bike. That is our denominator. || Có 26 người có xe đua, đó là mẫu số.
+M $\dfrac{14}{26} = \dfrac{7}{13}$
+> ch B C D x
+> ch A g
+V Mười bốn trên hai mươi sáu, simplify còn bảy phần mười ba. Khỏi cần formula nào hết.
+C Đề chỉ cho percent thì **giả sử có [[100|một trăm]] người** (hoặc [[1000|một nghìn]]) rồi đếm.
+
+## Recap in English
+N **1.** Who are we choosing from?
+E One. Who are we choosing from? || Ta chọn từ nhóm nào?
+N **2.** That group is the denominator.
+E Two. That group is the denominator. || Nhóm đó là mẫu số.
+N **3.** Only percents? Imagine 100 people.
+E Three. Only percents? Imagine one hundred people. || Chỉ có phần trăm thì tưởng tượng 100 người.

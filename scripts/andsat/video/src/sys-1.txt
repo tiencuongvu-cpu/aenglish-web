@@ -1,0 +1,95 @@
+@id sys-1
+@sk SYS
+@sec M
+@lv 1400
+@t Systems: cộng thẳng, so tỉ lệ, rồi mới giải
+@d Ba cách nhanh cho hệ hai phương trình và bài toán pha trộn.
+
+## Look before you solve
+Q If $5x + 3y = 17$ and $3x + 5y = 23$, what is the value of $x + y$?
+V Phản xạ của mình là giải ra x, rồi giải ra y. Khoan đã. Đề hỏi x cộng y mà.
+E Look at what they ask, then look for a shortcut. || Nhìn xem đề hỏi gì, rồi tìm đường tắt.
+? Bước nhanh nhất là gì?
+- Nhân chéo để khử $x$ || Làm được, nhưng tốn khoảng một phút.
++ Cộng hai phương trình || Đúng: $8x + 8y = 40$.
+- Trừ hai phương trình || Được $2x - 2y = -6$, tức là $x - y$, không phải $x + y$.
+
+M $8x + 8y = 40$
+V Cộng thẳng hai equation lại, coefficient đều thành tám.
+M[a] $x + y = 5$
+> hl a y
+V Xong rồi, chỉ mất năm giây.
+R Add or subtract the equations before you solve them. || Thử cộng hoặc trừ hai phương trình trước khi giải.
+
+## Counting solutions
+G x=-4..6 y=-4..4 alt=Hai_đường_thẳng_song_song
+fn !a b | 1.333*x-2.333
+fn b r | 1.333*x-0.5
+
+V Mỗi phương trình là một đường thẳng. Số nghiệm chính là số điểm mà hai đường cắt nhau.
+> show b
+E Parallel lines never meet. So the system has no solution. || Hai đường song song không gặp nhau, nên hệ vô nghiệm.
+M $\dfrac{a_1}{a_2} = \dfrac{b_1}{b_2} \ne \dfrac{c_1}{c_2}$
+V Parallel nghĩa là ratio của x và của y bằng nhau, nhưng khác ratio của constant.
+V Nếu cả ba ratio bằng nhau thì hai line trùng nhau, và system có infinitely many solutions.
+R Same slope, different line: no solution. Same line: infinitely many. || Cùng độ dốc, khác đường: vô nghiệm. Cùng một đường: vô số nghiệm.
+?sat 1 H
+Q $kx - 6y = 10$ \n $4x - 3y = 7$ \n In the given system of equations, $k$ is a constant. If the system has no solution, what is the value of $k$?
+- $2$ || Đây là tỉ lệ, chưa nhân với 4.
+- $-8$ || Sai dấu: $-6$ chia cho $-3$ là $+2$.
+- $4$ || Cùng hệ số của $x$ nhưng hệ số của $y$ khác nhau, nên hai đường vẫn cắt nhau.
++ $8$
+X Tỉ lệ hệ số của $y$: $\dfrac{-6}{-3} = 2$.
+X Hệ số của $x$ cũng phải theo tỉ lệ đó: $\dfrac{k}{4} = 2$, nên $k = 8$.
+X Hằng số: $\dfrac{10}{7} \ne 2$. Hai đường song song và khác nhau.
+K Tìm tỉ lệ ở cặp đã biết cả hai số trước, tức là cặp của $y$.
+
+E Start with the pair where you know both numbers. || Bắt đầu từ cặp đã biết cả hai số.
+M $\dfrac{-6}{-3} = 2$
+V Coefficient của y: âm sáu chia âm ba bằng hai.
+M $\dfrac{k}{4} = 2 \Rightarrow k = 8$
+> ch A B C x
+> ch D g
+V Coefficient của x cũng phải gấp đôi, nên k bằng tám.
+M $\dfrac{10}{7} \ne 2$
+V Constant thì không theo ratio đó, nên hai line không trùng nhau. Đúng là no solution.
+
+## Mixtures
+V Word problem cực khó thường là dạng mixture. Bí quyết là lập hai equation khác loại.
+N One equation for the **amount**
+N One equation for the **thing inside**
+E One equation counts the liquid. The other counts the acid inside it. || Một phương trình đếm chất lỏng, một phương trình đếm axit bên trong.
+?sat 2 X
+Q A chemist mixes a 20% acid solution with a 50% acid solution to make 50 milliliters of a 32% acid solution. How many more milliliters of the 20% solution than of the 50% solution does the chemist use?
++ $10$
+- $20$ || Đây là lượng dung dịch 50%.
+- $30$ || Đây là lượng dung dịch 20%.
+- $50$ || Đây là tổng lượng dung dịch.
+X Gọi $x$ là lượng 20%, $y$ là lượng 50%: $x + y = 50$ và $0.2x + 0.5y = 0.32(50) = 16$.
+X Thay $x = 50 - y$: $10 + 0.3y = 16$, nên $y = 20$ và $x = 30$.
+X Đề hỏi hiệu: $30 - 20 = 10$.
+K Đọc kỹ cụm "how many more": đề hỏi hiệu, không hỏi từng lượng.
+D Vẽ $x + y = 50$ và $0.2x + 0.5y = 16$, bấm giao điểm.
+
+M $x + y = 50$
+V Equation một đếm liquid.
+M $0.2x + 0.5y = 16$
+V Phương trình thứ hai đếm lượng axit. Ba mươi hai phần trăm của năm mươi là mười sáu.
+M $0.2(50 - y) + 0.5y = 16$
+M $y = 20,\quad x = 30$
+> ch B C y
+V Hai mươi và ba mươi đều nằm sẵn trong đáp án, chờ bạn dừng lại đó.
+E How many more? That is a difference. || Hỏi nhiều hơn bao nhiêu, tức là hỏi hiệu.
+> ch B C D x
+> ch A g
+V Ba mươi trừ hai mươi bằng mười.
+C Word problem: **đặt ẩn, lập hai equation, rồi đọc lại câu hỏi cuối**.
+
+## Recap in English
+N **1.** Try adding the equations first.
+E One. Try adding the equations first. || Thử cộng hai phương trình trước.
+N **2.** No solution: same ratio, different constant.
+E Two. No solution? Same ratio, different constant. || Vô nghiệm: cùng tỉ lệ, khác hằng số.
+N **3.** Mixtures: count the liquid, then the acid.
+E Three. For mixtures, count the liquid, then count the acid. || Pha trộn: đếm chất lỏng, rồi đếm axit.
+V Có số cụ thể thì cứ bỏ vào Desmos, tầm mười lăm giây.

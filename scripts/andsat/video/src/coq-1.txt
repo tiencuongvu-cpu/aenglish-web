@@ -1,0 +1,102 @@
+@id coq-1
+@sk COQ
+@sec R
+@lv 1600
+@t Quantitative Evidence: đọc luận điểm trước, bảng sau
+@d Ba đáp án có số liệu đúng mà vẫn sai. Đây là cách chọn cái còn lại.
+
+## Số đúng vẫn có thể sai
+T Share of trips made by bicycle (%)
+City | {a:2010} | {b:2020}
+{c:Arden} | 12 | {d:15}
+{e:Bexley} | 4 | {f:11}
+{g:Corwin} | 9 | 9
+V Đây là dạng có table hoặc graph. Phần lớn đáp án đều đọc đúng số trong table hết.
+E Accurate is not the same as relevant. || Đọc đúng số chưa chắc đã liên quan.
+N Claim: bicycle use **grew fastest** in Bexley.
+V Giả sử claim là: số xe đạp tăng nhanh nhất ở Bexley.
+? Số liệu nào chứng minh được luận điểm này?
+- Năm 2020, Arden có tỉ lệ cao nhất, 15% || Đúng số, nhưng nói về mức cao nhất, không nói về mức tăng.
+- Bexley tăng từ 4% lên 11% || Mới có một nửa: muốn nói nhanh nhất thì phải so với thành phố khác.
++ Bexley tăng 7 điểm phần trăm, còn Arden chỉ tăng 3 || Đúng: có mức tăng và có so sánh.
+
+> hl e f y
+V Fastest là so sánh nhất, nên phải có cái để compare.
+R A claim with a comparison needs data with a comparison. || Luận điểm có so sánh thì số liệu cũng phải có so sánh.
+
+## Read the claim first
+V Thứ tự đọc là chìa khóa. Đừng vội nhìn vào bảng số liệu.
+L **1.** Đọc luận điểm, gạch từ then chốt
+L **2.** Đoán cần hàng nào, cột nào
+L **3.** Loại đáp án sai số
+L **4.** Chọn đáp án trả lời đúng luận điểm
+E Claim first. Table second. || Luận điểm trước, bảng sau.
+V Table chỉ là cái kho thôi. Claim mới cho biết mình cần lấy món gì trong kho.
+?sat 1 H
+P To learn whether shade affects how coffee plants grow, a team raised plants under different amounts of shade. {a:The team concluded that some shade helps the plants, but that too much shade is worse than none,} as shown by the fact that ______
+T Average height after one year
+R Shade | Height (cm)
+R 0% | 48
+R 25% | 61
+R 50% | 57
+R 75% | 40
+Q Which choice most effectively uses data from the table to complete the statement?
+- plants grown under 25% shade were the tallest, with an average height of 61 cm. || Đúng số nhưng chỉ chứng minh nửa đầu: một ít bóng râm thì tốt.
+- average height fell from 61 cm under 25% shade to 57 cm under 50% shade. || Đúng số, nhưng 57 vẫn cao hơn 48, nên chưa cho thấy tệ hơn không có bóng.
+- plants under 75% shade averaged 40 cm, the lowest height of any group. || Đúng số nhưng chỉ có nửa sau, thiếu bằng chứng rằng một ít bóng râm có ích.
++ plants averaged 61 cm under 25% shade and 40 cm under 75% shade, compared with 48 cm under no shade.
+X Luận điểm có hai nửa: một ít bóng râm tốt hơn (61 > 48) và quá nhiều thì tệ hơn không có (40 < 48). Chỉ D có đủ cả hai và có mốc so sánh 0%.
+K Than none nghĩa là mốc so sánh phải là 0% shade.
+
+> hl a y
+V Claim có hai nửa. Một ít shade thì tốt. Quá nhiều shade thì còn tệ hơn là không có.
+E Worse than none. So we must compare with zero percent. || Tệ hơn không có, vậy phải so với mức 0%.
+V Mình cần ba con số: mức không phần trăm, một mức vừa phải, và mức nhiều nhất.
+> ch A x
+V A chỉ có nửa đầu.
+> ch C x
+V C chỉ có nửa sau.
+> ch B x
+V B thì compare hai mức shade với nhau, mà quên mất cái baseline là không có shade.
+> ch D g
+E D has both halves and the baseline. || D có đủ hai nửa và mốc so sánh.
+C Claim có chữ **but** hoặc **and**, thì **đếm số nửa**, rồi đòi data cho từng nửa.
+
+## The exception question
+N pattern: A tăng thì B tăng
+N exception: A tăng mà **B không tăng**
+V Câu cực khó thường dựng lên một pattern, rồi hỏi về exception.
+?sat 2 X
+P Researchers measured four lakes to find out whether clearer water supports larger fish populations. {a:In most of the lakes studied, water clarity and fish numbers rose together between 2005 and 2015.} {b:One lake, however, suggests that clear water alone does not guarantee more fish:} ______
+T Changes from 2005 to 2015
+R Lake | Clarity | Fish numbers
+R Orrin | +40% | +22%
+R Pell | +35% | −18%
+R Quade | −10% | −15%
+R Rusk | +12% | +9%
+Q Which choice most effectively uses data from the table to complete the example?
+- in Quade, clarity fell by 10% and fish numbers fell by 15%. || Hai thứ cùng giảm, tức là vẫn theo quy luật đi cùng nhau.
++ in Pell, clarity rose by 35%, yet fish numbers fell by 18%.
+- in Orrin, clarity rose by 40%, the largest increase of any lake. || Orrin theo đúng quy luật, cá cũng tăng.
+- in Rusk, clarity rose by only 12%, and fish numbers rose by only 9%. || Vẫn cùng tăng, chỉ là tăng ít.
+X Cần một hồ nước trong hơn nhưng cá không tăng. Chỉ Pell có clarity +35% mà cá −18%.
+K Dịch luận điểm thành dấu: clarity dương, fish âm.
+
+E Clear water, but not more fish. || Nước trong hơn, nhưng cá không nhiều hơn.
+V Dịch cái claim thành dấu cộng và dấu trừ. Mình cần clarity là cộng, còn fish là trừ.
+> ch C D x
+V Orrin và Rusk: cả hai cùng là cộng. Đúng pattern.
+> ch A x
+V Quade: cả hai cùng là trừ. Runner-up đây, vì nhìn nó khác mấy cái lake kia. Nhưng clarity giảm, fish cũng giảm, thì vẫn là đi cùng nhau.
+> ch B g
+V Chỉ có Pell là một cộng một trừ.
+R Turn the claim into signs, then scan the table. || Dịch luận điểm thành dấu cộng trừ, rồi mới quét bảng.
+
+## Recap in English
+N **1.** Read the claim before the table.
+E One. Read the claim before the table. || Đọc luận điểm trước bảng.
+N **2.** Count the parts of the claim.
+E Two. Count the parts of the claim. || Đếm số phần của luận điểm.
+N **3.** Ask: compared with what?
+E Three. Ask, compared with what? || Hỏi: so với cái gì?
+V Số đúng thì chưa đủ. Số phải trả lời đúng cái claim.

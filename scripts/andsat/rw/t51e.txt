@@ -1,0 +1,228 @@
+#WIC E
+P For years, scientists who wanted to follow an elephant seal had to wait on the beach for it to come back. At sea the animal was simply gone. Now a small instrument can be glued to the fur on its head. Each time the seal comes up for air, the instrument sends its position to a satellite. When the seal sheds its old fur a few months later, the instrument falls off, and the animal is not ______ in any way.
++ harmed
+- noticed || Các nhà khoa học theo dõi nó suốt, nên không phải "không được để ý".
+- trained || Huấn luyện không liên quan đến việc máy rơi ra.
+- covered || Không nói che phủ con vật.
+E Máy dán vào lông, lông rụng thì máy rơi → con vật không bị HẠI gì.
+#WIC E
+P Turmeric is a root, and it looks something like ginger until it is cut. The inside is a deep orange. Dried and ground, it gives curry its color, and it has also been used for centuries to dye cloth yellow. The dye is cheap and easy to make. It has one problem, which is that sunlight destroys it. A yellow shirt left on a clothesline all summer will slowly ______.
++ fade
+- shrink || Vải co lại không phải do nắng phá màu.
+- burn || Nắng phá MÀU, không làm áo cháy.
+- spread || Áo không lan rộng ra.
+E "sunlight destroys" màu nhuộm → áo PHAI màu.
+#WIC M
+P The eggs of a glass frog hang in a clump under a leaf, above a stream. They are soft and full of water, and a snake or a wasp would be glad to find them. But the tadpoles inside are not helpless. Usually they hatch after about two weeks. If a snake begins to bite the clump, they feel the leaf shake, and they ______ out at once, several days early, and drop into the stream below.
++ burst
+- look || Nòng nọc thoát ra, không phải nhìn ra.
+- miss || "miss out" là bỏ lỡ, trái với việc thoát được.
+- sort || "sort out" là sắp xếp.
+E Thấy rung → thoát ra NGAY, sớm mấy ngày, rơi xuống suối: burst out.
+#WIC M
+P Travelers who cross many time zones in a day often sleep badly for a week. The body keeps its own clock, and that clock is set mostly by light. It can be moved, but only by an hour or so each day. Some travelers therefore begin to ______ before they leave home. In the last few days they go to bed a little later each night, or a little earlier, so that on the day they land most of the change has already been made.
++ adjust
+- celebrate || Không nói về ăn mừng.
+- pack || Chuẩn bị ở đây là đổi giờ ngủ, không phải xếp đồ.
+- hesitate || Họ làm sớm, không chần chừ.
+E Mỗi đêm ngủ muộn hơn hoặc sớm hơn một chút → đang ĐIỀU CHỈNH dần đồng hồ cơ thể.
+#WIC M
+P The word "podcast" was first printed in 2004, in a newspaper article by Ben Hammersley. He was writing about people who recorded their own talk shows at home and put them on the internet, and he needed a name for what they were doing. He suggested three, and "podcasting" was one of them. He did not ______ much from it. Within two years it was in the dictionary.
++ expect
+- borrow || Ông ĐẶT ra từ, câu này nói về điều ông nghĩ sẽ xảy ra.
+- suffer || Không có gì tiêu cực.
+- protect || Không nói bảo vệ từ này; "protect much from it" cũng sai nghĩa.
+E Ý đối lập: ông không MONG gì nhiều, thế mà hai năm sau từ ấy đã vào từ điển.
+#TSP M
+P The following text is from John Clare's poem "I Am," first published in 1848. Clare wrote it while he was living in an asylum. / I am—yet what I am none cares or knows; / My friends forsake me like a memory lost: / I am the self-consumer of my woes— / They rise and vanish in oblivious host,
+Q Which choice best states the main purpose of the text?
++ To express the speaker's feeling that he has been forgotten by other people
+- To explain how the speaker lost his memory of the friends whom he once knew || Chính bạn bè quên ông "like a memory lost", không phải ông mất trí nhớ.
+- To ask the speaker's friends to forgive him for the troubles he has caused || Không có lời xin lỗi nào.
+- To celebrate the speaker's freedom from the cares that trouble other people || Ông đầy nỗi buồn ("woes"), không hề tự do khỏi lo âu.
+E "none cares or knows", "My friends forsake me" → cảm giác bị LÃNG QUÊN.
+#TSP M
+P Most people who use a ladder know that it should lean. Few know by how much. **If its feet are too close to the wall, it may tip backward; if they are too far out, it may slide.** Safety teachers give a rule that needs no measuring tape. Stand with your toes against the feet of the ladder and hold your arms straight out in front of you. If the palms of your hands just reach the ladder, the angle is right.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It explains why the rule that is given later in the text is useful.
+- It gives a reason that safety teachers do not want people to use ladders. || Họ dạy cách dùng đúng, không cấm dùng.
+- It describes two ways of testing whether a ladder is strong enough. || Nói hai nguy hiểm, không phải hai cách thử độ chắc.
+- It shows that the rule given later in the text does not always work. || Không nói quy tắc có lúc sai.
+E Câu in đậm: góc sai kiểu nào cũng nguy hiểm → vì thế cần một quy tắc để chỉnh đúng góc.
+#CTC M
+P1 Ten men who were given a ball of string and told to lay out a perfect circle could do it in an afternoon. One man holds the string at the center, and the others walk around him. We should not be surprised that farmers built great stone rings five thousand years ago. They needed no help from a lost race of geniuses. They needed string.
+P2 At Newgrange, in Ireland, a stone passage runs deep into a hill of earth. For a few days around the shortest day of the year, the rising sun shines through a small opening above the door and lights the chamber at the far end. Its builders had no writing. They must have watched the sky for years, and they must have told their children what they had seen.
+Q Based on the texts, both authors would most likely agree with which statement?
++ People who lived thousands of years ago were able to plan and carry out careful building projects.
+- People who lived thousands of years ago built with stone because they had no other materials. || Không đoạn nào nói vì sao chọn đá.
+- The circles and tombs of ancient farmers were mainly used to keep track of the seasons. || Text 1 không nói vòng đá dùng để làm gì.
+- Modern builders could not repeat what ancient farmers did without using modern tools. || Text 1 nói mười người với cuộn dây làm được trong một buổi chiều.
+E Text 1: nông dân tự làm được, chỉ cần dây. Text 2: quan sát trời nhiều năm rồi xây đúng hướng → cả hai: người xưa CÓ KHẢ NĂNG làm việc chính xác.
+#CID M
+P The following text is from Charles W. Chesnutt's story "The Goophered Grapevine," published in 1887. Some years ago my wife was in poor health, and our family doctor, in whose skill and honesty I had implicit confidence, advised a change of climate. I shared, from an unprofessional stand-point, his opinion that the raw winds, the chill rains, and the violent changes of temperature that characterized the winters in the region of the Great Lakes tended to aggravate my wife's difficulty.
+Q According to the text, why did the narrator think that his wife should live somewhere else?
++ He believed that the winter weather where they lived was making her illness worse.
+- He believed that the doctors near the Great Lakes were not able to treat her illness. || Ông tin bác sĩ tuyệt đối ("implicit confidence").
+- He believed that she would be happier in a place where she had more friends. || Không nói về bạn bè.
+- He believed that her illness could be passed to the other people in the family. || Không nói bệnh lây.
+E "tended to aggravate my wife's difficulty" = thời tiết mùa đông làm bệnh NẶNG THÊM.
+#CID M
+P Magicians have a name for the moment when the audience looks the wrong way. They call it misdirection, and beginners think it means doing something loud with one hand while the other hand does the trick. Good magicians say that this is nearly useless. People who see a hand waving become suspicious. What works better is a question. Asked "What was your card?", a person looks up at the magician's face and thinks, and for a second or two sees nothing else at all.
+Q Based on the text, why do good magicians prefer to ask a question?
++ It holds people's attention without making them suspect that they are being tricked.
+- It allows the magician to find out which card a person has chosen from the deck. || Câu hỏi để đánh lạc hướng, không phải để biết lá bài.
+- It gives the audience more time to look closely at both of the magician's hands. || Ngược: lúc ấy họ không nhìn tay.
+- It is easier for beginners to learn than waving one hand in a loud way is. || Không so độ dễ học.
+E Vẫy tay → nghi ngờ. Câu hỏi → người ta ngước nhìn mặt và nghĩ, không thấy gì khác, cũng không nghi.
+#COT M
+P Students who must remember a long list sometimes use a memory palace. They imagine a house that they know well, and they put one item from the list in each room. To remember the list, they walk through the house in their minds. Psychologist Hanna Weiss claims that the method works because the house is familiar, and not simply because the students are picturing things.
+Q Which finding, if true, would most directly support Weiss's claim?
++ Students who placed the items in their own homes remembered more than students who placed them in a house they had just been shown in a photograph.
+- Students who placed the items in their own homes remembered more than students who read the list aloud several times. || Không tách được "quen thuộc" khỏi "hình dung".
+- Students who had used a memory palace before remembered more than students who were using one for the first time. || Nói về kinh nghiệm dùng cách này, không về ngôi nhà.
+- Students remembered funny pictures better than they remembered pictures that were not funny. || Nói về loại hình ảnh.
+E Hai nhóm đều HÌNH DUNG, chỉ khác nhà quen và nhà lạ. Nhà quen nhớ hơn → chính sự quen thuộc có tác dụng.
+#COT M
+P "Inversnaid" is a poem that Gerard Manley Hopkins wrote in 1881 about a mountain stream in Scotland. The stream is small, brown, and loud, and it runs down to a lake. A student claims that Hopkins ends the poem by asking people to leave such places as they are: ______
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Let them be left, / O let them be left, wildness and wet; / Long live the weeds and the wilderness yet."
+- "This darksome burn, horseback brown, / His rollrock highroad roaring down," || Chỉ tả con suối nâu chảy ầm ầm.
+- "A windpuff-bonnet of fáwn-fróth / Turns and twindles over the broth" || Tả bọt nước xoay trên mặt suối.
+- "Degged with dew, dappled with dew / Are the groins of the braes that the brook treads through," || Tả sườn đồi ướt sương.
+E "Let them be left" = hãy để yên chúng → lời kêu gọi giữ nguyên nơi hoang dã.
+#COQ M
+P Chefs disagree about how long a cut eggplant should be salted before it is fried. Salt draws out water, and a drier slice is thought to take up less oil. A cooking teacher salted slices for different lengths of time, fried them, and weighed the oil that each one had taken up. She told her class that salting does help but that there is little reason to wait for more than half an hour, because ______
+T Oil Taken Up by a Slice of Eggplant
+R Minutes salted | Oil (grams)
+R 0 | 20
+R 15 | 15
+R 30 | 11
+R 60 | 10
+Q Which choice most effectively uses data from the table to complete the statement?
++ slices took up 20 grams with no salting and 11 after 30 minutes, but 10 after 60.
+- slices that were salted for 15 minutes took up 15 grams of oil, 5 fewer than unsalted slices did. || Chỉ cho thấy muối có ích, không cho thấy chờ quá 30 phút là thừa.
+- slices that were salted for 60 minutes took up only half as much oil as unsalted slices did. || Nghe như nên chờ 60 phút, không ủng hộ "chỉ cần nửa giờ".
+- slices took up 11 grams of oil after 30 minutes, which was 4 fewer than after 15 minutes. || Không có số liệu sau 30 phút để biết chờ thêm có đáng không.
+E Hai ý: muối CÓ ích (20 → 11) và sau 30 phút gần như không thêm gì (11 → 10).
+#INF M
+P A town wanted to know whether painting a narrow bicycle lane on a busy street would make cyclists safer. In the year after the lane was painted, the number of accidents that involved bicycles went up from ten to fourteen. Some people asked for the lane to be removed. But the town had also counted the cyclists. Before the lane was painted, about two hundred rode down the street each day, and afterward about six hundred did. The figures suggest that for any one cyclist, the street had ______
+Q Which choice most logically completes the text?
++ become less dangerous than it was before.
+- become more dangerous than it was before. || Số vụ tăng 1,4 lần nhưng số người đi tăng 3 lần.
+- stayed about as dangerous as it was before. || 10/200 so với 14/600: khác hẳn.
+- become too crowded to ride a bicycle on. || Người đi tăng gấp ba, không có dấu hiệu quá đông không đi được.
+E Trước: 10 vụ cho 200 người; sau: 14 vụ cho 600 người → rủi ro cho MỖI người giảm hơn một nửa.
+#INF M
+P Microscopic animals called copepods spend the day in deep, dark water and swim up to the surface at night to feed. For an animal the size of a grain of rice, the trip is a long one, and the food is at the surface all day as well. Fish that eat copepods hunt by sight. In mountain lakes that have no fish, researchers have found that many copepods stay near the surface both day and night. It seems likely, then, that copepods in other waters go down during the day in order to ______
+Q Which choice most logically completes the text?
++ avoid being seen and eaten.
+- look for food that is not at the surface. || "the food is at the surface all day as well".
+- rest in water that is warmer. || Không nói nước sâu ấm hơn.
+- keep away from other copepods. || Không nói chúng tránh nhau.
+E Nơi không có cá → không xuống sâu. Cá săn bằng MẮT → ban ngày xuống chỗ tối để khỏi bị thấy.
+#BOU E
+P Teff is one of the smallest grains in the world. It would take about one hundred and fifty of its seeds to weigh as much as a single grain of ______ In Ethiopia, where it has been grown for thousands of years, its flour is used to make a soft, flat bread called injera.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ wheat.
+- wheat, || Dấu phẩy không nối được hai câu đủ.
+- wheat || Thiếu dấu kết thúc câu.
+- wheat and || Thiếu phẩy, và "and In" viết hoa giữa câu là sai.
+E Câu đầu trọn ý; "In Ethiopia…" viết hoa bắt đầu câu mới → dấu chấm.
+#BOU M
+P A unicycle cannot be ridden in the way that a bicycle can. A bicycle will roll along for some distance by itself, but a unicycle has nothing to keep it from falling forward or ______ the rider must keep the wheel under the body at every moment.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ backward, so
+- backward so, || Phẩy phải đứng trước "so", không đứng sau.
+- backward, || Chỉ có phẩy giữa hai câu đủ → comma splice.
+- backward; so that || Sau dấu chấm phẩy phải là câu đủ; "so that…" là mệnh đề phụ.
+E Hai câu đủ, nguyên nhân – kết quả → phẩy + so.
+#BOU M
+P Very little of a sugar beet is thrown away. After a factory has washed the roots, cut them into strips, and taken out the sugar, it still has two other products to ______ the wet pulp, which farmers buy to feed their cattle, and a dark syrup, which bakers' yeast can be grown on.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ sell:
+- sell; || Sau chấm phẩy phải là câu đủ; đây là danh sách.
+- sell || Thiếu dấu giới thiệu danh sách.
+- sell. || Phần sau không phải câu đủ.
+E Câu đủ + danh sách giải thích "two other products" → dấu hai chấm.
+#BOU M
+P Lake Agassiz, which covered much of central Canada at the end of the last ice ______ was larger than all of today's Great Lakes put together. The flat farmland around Winnipeg was once its bed. Farmers there still plow up sand and shells that were left on its shores.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ age,
+- age || Mệnh đề "which…" mở bằng phẩy thì phải đóng bằng phẩy.
+- age— || Mở bằng phẩy không đóng bằng gạch dài.
+- age; || Chấm phẩy không đóng được mệnh đề chen giữa.
+E ", which covered… age," chen giữa chủ ngữ và "was" → cần phẩy thứ hai.
+#FSS E
+P Date palms are either male or female, and only the female trees bear fruit. In nature the wind carries pollen from one to the other. Farmers in Egypt and Iraq did not trust the wind. For thousands of years they have climbed the trees themselves and ______ the female flowers with a branch cut from a male tree.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ dusted
+- dusting || Cần cùng dạng với "climbed" sau "have".
+- dust || "have dust" sai; cần phân từ quá khứ.
+- to dust || Không song song với "climbed".
+E "they have climbed… and dusted…": hai phân từ quá khứ song song.
+#FSS M
+P Inside the cheek of a hamster is a pocket of loose skin. A hamster that finds more seeds than it can eat will push them into ______ pockets until its head is nearly as wide as its shoulders, and then it will run home and empty them out.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ its
+- it's || = "it is".
+- their || "A hamster" số ít.
+- there || "there" chỉ nơi chốn.
+E Chủ ngữ "A hamster… it… its head" → its (sở hữu, số ít).
+#FSS M
+P The ceiling of the building, which the architect Lina Bo Bardi raised on four red columns in the middle of São Paulo, ______ high above an open square. Bo Bardi wanted the space beneath it to belong to the city. On weekends it fills with musicians, skaters, and people who have come to sell old books.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ hangs
+- hang || Chủ ngữ là "The ceiling" (số ít), không phải "columns".
+- hanging || Câu sẽ thiếu động từ chính.
+- to hang || Câu sẽ thiếu động từ chính.
+E Bỏ mệnh đề chen giữa: "The ceiling of the building… hangs high above an open square."
+#TRA M
+P Sorghum is a tall grain that came from Africa, and it needs much less water than corn does. In a dry month its leaves roll up and it stops growing. ______ when the rain returns, it unrolls them and goes on as if nothing had happened.
+Q Which choice completes the text with the most logical transition?
++ Then,
+- For example, || Câu sau không phải ví dụ mà là bước tiếp theo.
+- In other words, || Không nhắc lại ý trước.
+- Likewise, || Không so sánh điểm giống.
+E Trình tự: khô → cuộn lá, ngừng lớn; SAU ĐÓ mưa về → mở lá, lớn tiếp.
+#TRA M
+P The Pullman company built railroad cars in which passengers could sleep, and its porters made the beds, shined the shoes, and carried the bags. Their pay was low and their hours were long. ______ in 1925 a group of porters asked A. Philip Randolph to help them form a union. Twelve years later the company signed an agreement with it.
+Q Which choice completes the text with the most logical transition?
++ Therefore,
+- Nevertheless, || Lập công đoàn là hệ quả của lương thấp, không phải điều trái ngược.
+- For instance, || Không phải ví dụ cho lương thấp.
+- By contrast, || Không có sự đối lập.
+E Lương thấp, giờ dài → VÌ VẬY họ muốn lập công đoàn.
+#TRA M
+P Some weeds grow best on ground that has just been disturbed. A farmer who pulls a plow across a field may be giving them exactly what they want. A few farmers have stopped plowing altogether. They cut a narrow line in the earth, drop in the seeds, and leave the rest of the soil alone. ______ they leave last year's stalks lying on the field, where they shade the ground and keep new weeds from coming up.
+Q Which choice completes the text with the most logical transition?
++ They do not stop there, however:
+- As a result of the plowing, || Những nông dân này KHÔNG cày.
+- To put it another way, || Câu sau là việc mới, không phải nói lại ý cũ.
+- Before they stopped plowing, || Để thân cây lại là cách làm hiện nay, không phải trước kia.
+E Câu sau thêm một việc nữa họ làm → "họ chưa dừng ở đó".
+#SYN M
+N Thomas Moran was an American painter.
+N In 1871 he went to Yellowstone with a team of government scientists.
+N He painted the hot springs and the canyon there.
+N Most members of Congress had never seen Yellowstone.
+N Moran's pictures were shown to members of Congress.
+N In 1872 Congress made Yellowstone the first national park.
+Q The student wants to explain how Moran's pictures may have helped Yellowstone become a national park. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Moran's pictures showed Yellowstone to members of Congress, most of whom had never seen it, and in 1872 they made it a national park.
+- Moran, an American painter, went to Yellowstone with a team of government scientists in 1871 and painted its hot springs and canyon. || Không nói tranh giúp gì cho việc lập công viên.
+- Yellowstone, which has hot springs and a canyon, became the first national park in 1872, one year after Moran went there. || Chỉ nêu mốc thời gian, không nêu vai trò của tranh.
+- A team of government scientists went to Yellowstone in 1871, and the next year Congress made it the first national park. || Không nhắc đến tranh.
+E "how… helped": nghị sĩ chưa từng đến → tranh cho họ THẤY → họ lập công viên.
+#SYN M
+N Agave is a plant that grows in Mexico.
+N It may live for more than ten years before it flowers.
+N It flowers only once and then dies.
+N Its flower stalk can be taller than a house.
+N Bats visit the flowers at night to drink nectar.
+N Bats carry pollen from one agave to another.
+Q The student wants to emphasize how rarely an agave flowers. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ An agave may live for more than ten years before it flowers, and it does so only once.
+- An agave, a plant that grows in Mexico, can send up a flower stalk that is taller than a house. || Nói về chiều cao.
+- When an agave flowers, bats visit it at night to drink its nectar and carry its pollen to other agaves. || Nói về dơi.
+- An agave dies after it has flowered, but bats have carried its pollen to another agave by then. || Nói về cái chết và thụ phấn, không nhấn mạnh độ HIẾM.
+E "how rarely": hơn mười năm mới ra hoa, và chỉ MỘT lần.

@@ -1,0 +1,240 @@
+#WIC X
+P Of the philosopher's many disciples, it was Arendsen who was most often accused of betraying him. She published lectures that he had asked her to burn. She printed the objections of his opponents beside his own replies and did not always give him the last word. The faithful, who had meanwhile built a library, a journal, and an annual dinner, would not have her name spoken. Yet he had taught, if he had taught anything, that a doctrine which cannot bear to be contradicted is already dead, and that a pupil's first duty is to the question and not to the teacher. When one considers what has become of his thought in the hands of those who loved it, Arendsen's conduct begins to look like the only real ______.
++ fidelity
+- treason || Đây là lời buộc tội của "the faithful"; đoạn đi tới kết luận ngược lại.
+- originality || Bà làm đúng điều thầy DẠY, không phải điều mới lạ.
+- generosity || Không có ai được ban ơn; vấn đề là ai thật sự theo lời thầy.
+E Thầy dạy phải để học thuyết bị phản bác; chỉ bà làm đúng như vậy: bà mới là người TRUNG THÀNH thật.
+K "begins to look like the only real ___": một nhãn bị lật ngược. Nhãn ban đầu là "betraying", vậy từ cần tìm là mặt trái của nó.
+#WIC X
+P The commission found that no single decision had caused the accident. Each of the eleven people who had handled the valve had departed from the written procedure by a little, and each had been able to show that the departure was safe, given that everyone else was following the procedure. This was true of every one of them. The manual had been drawn up with a wide margin, so that one mistake could be absorbed, or two; and it was the margin, known to all and mentioned by nobody, that each of the eleven had quietly spent as if it belonged to him. What had made the system safe was the very thing that had made its failure ______.
++ possible
+- visible || Không ai thấy trước; khoảng dự phòng "mentioned by nobody".
+- unlikely || Nó đã xảy ra; và câu cuối nói về một nghịch lý, không lặp lại sự an toàn.
+- deliberate || Không ai cố ý gây tai nạn.
+E Khoảng dự phòng giữ hệ thống an toàn, nhưng ai cũng dựa vào nó để làm ẩu một chút, và thế là tai nạn CÓ THỂ xảy ra.
+K "the very thing that had made X... made its failure ___": một vật, hai tác dụng trái nhau. Lần theo "margin" từ đầu tới cuối.
+#WIC X
+P It has become usual to praise the young poet for having broken with tradition, and she has been too polite to object. But the forms that she is said to have invented can be found, line for line, in a collection of harvest songs that was printed in 1804 and that nobody but specialists has opened since. She grew up with a grandmother who sang them. To readers who know only the poetry of the last two centuries, her work naturally looks like a departure. To those who know what came before it, she seems less like someone who has left the house than like someone who has found, behind a cupboard, the door to its oldest room. Her supposed novelty is a measure of how much we have ______.
++ forgotten
+- invented || Người được cho là sáng tạo là cô, và chính điều đó là nhầm.
+- preserved || Nếu giữ được thì độc giả đã nhận ra các khúc hát cũ.
+- misquoted || Không ai trích sai; người ta không biết tới nguồn.
+E Cô trông mới mẻ chỉ vì người đọc không còn nhớ các bài hát cũ: thước đo của sự QUÊN.
+K "supposed novelty is a measure of ___": cái mới là giả, vậy nó đo điều gì ở NGƯỜI ĐỌC?
+#WIC H
+P Early accounts of the experiment give the impression that the chemist arrived at her result by a flash of insight, and she did nothing to correct them. The laboratory notebooks are less dramatic. They record four hundred and twelve attempts, each of which differs from the one before it in a single respect: a little more heat, a little less acid. On page 380, where the accounts place the flash, there is a note that the supply of ether has run low. I do not think that this diminishes her. Anyone may have an idea. What the notebooks reveal is a kind of imagination that we are slow to recognize, because it so closely resembles ______.
++ patience
+- luck || 412 lần thử, mỗi lần đổi đúng một điều: ngược với may rủi.
+- genius || "flash of insight" là điều các bài viết cũ gán cho bà; sổ cho thấy khác.
+- disorder || Các bước của bà rất có trật tự.
+E Óc tưởng tượng của bà hiện ra dưới dạng hàng trăm lần thử từng chút: trông giống KIÊN NHẪN.
+K "slow to recognize, because it so closely resembles ___": cần một đức tính bình thường, không hào nhoáng, khớp với 412 lần thử.
+#WIC X
+P A parliament that wished to honor its founders ordered that their words be carved over the door of the chamber, and a committee of scholars was asked to supply the text. It reported after two years. The founders had been eloquent on a number of subjects, but on the one that the parliament had in mind, the unity of the nation, they had said chiefly that they did not expect it to last. The committee recommended a line about liberty. It was short, it was genuine, and the sentence from which it had been taken went on, after the comma, to make an exception for nearly everybody then living. Visitors find it stirring. It is, as the chairman once remarked, a triumph of ______.
++ punctuation
+- sincerity || Câu được cắt để giấu phần sau: không thật lòng.
+- democracy || Phần sau dấu phẩy loại gần hết mọi người: ngược với dân chủ.
+- memory || Phần đáng nhớ nhất đã bị bỏ đi.
+E Câu nghe hay chỉ vì được cắt ĐÚNG CHỖ DẤU PHẨY: chiến thắng của dấu câu, một lời mỉa.
+K Chi tiết quyết định là "after the comma". Khi người nói mỉa mai, đáp án thường là từ bất ngờ nhưng khớp với một chi tiết cụ thể.
+#TSP X
+P The following text is from Herman Melville's 1846 book Typee. Six months at sea! Yes, reader, as I live, six months out of sight of land; cruising after the sperm-whale beneath the scorching sun of the Line, and tossed on the billows of the wide-rolling Pacific—the sky above, the sea around, and nothing else! Weeks and weeks ago our fresh provisions were all exhausted. There is not a sweet potato left; not a single yam.
+Q Which choice best describes the function of the last two sentences in the text as a whole?
++ They bring the hardship that has been described in sweeping terms down to particular and homely details.
+- They correct the impression that the hardship that has been described lasted for as long as six months. || Không sửa gì; thức ăn cạn từ nhiều tuần trước càng khớp với sáu tháng.
+- They explain why the ship has been unable to return to land in the course of the voyage. || Hết khoai không phải lý do không vào bờ.
+- They contrast the hardship of life at sea with the comforts of the sea's wide and open spaces. || "nothing else!" là lời than, không phải tiện nghi.
+E Từ trời, biển, Thái Bình Dương mênh mông xuống tới củ khoai lang, củ khoai mỡ: cái khổ trở nên CỤ THỂ, đời thường.
+K So kích thước hình ảnh của hai nửa: đại dương / một củ khoai. Đó là bước chuyển mà đáp án phải gọi tên.
+#TSP X
+P Everyone agrees that the old lighthouse keepers were lonely. The novels say so, and the songs. I have read the logbooks of fourteen of them, and I have been struck by how rarely the word occurs, and by how often there is mention of visitors: the supply boat, the inspector, a party of ladies who were sick on the stairs. **It may be objected that men do not write such things in a book that their employer will read.** So I turned to their letters. There they complain at length, of the damp, of the pay, and, more bitterly than of anything else, of the other keeper.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It acknowledges a limit of the evidence just presented, which leads the author to consult another source.
+- It acknowledges a limit of the evidence just presented, which leads the author to accept the common view. || Thư cho thấy họ than phiền về người gác KIA, không phải nỗi cô đơn.
+- It presents the view of the novels and songs, which the author has set out to defend. || Tác giả nghi ngờ quan điểm đó, và câu này không nói về tiểu thuyết.
+- It presents a reason for believing that the keepers' letters are less reliable than their logbooks. || Ngược: sổ bị chủ đọc nên kém tin cậy hơn thư.
+E Tự nêu lời phản bác (sổ bị chủ đọc), rồi "So I turned to their letters": đi tìm nguồn khác.
+K Chữ "So" ngay sau câu in đậm cho biết nó DẪN TỚI điều gì.
+#CTC X
+P1 In many countries, people who are asked to register as organ donors must tick a box, and few do. Where everyone is a donor unless he ticks a box to refuse, hardly anyone refuses. Behavioral economist Sunniva Dahl concludes that most people are willing to be donors and are kept from it only by the small effort that is required.
+P2 A person who has not ticked a box has not told us that he is willing. He has not told us anything. Where consent is presumed, doctors, who are aware of this, still ask the family, and families who have never heard the subject mentioned at home refuse in large numbers. The countries in which the most organs are actually given are those that trained hospital staff to have that conversation, whatever was printed on the form.
+Q Based on the texts, how would the author of Text 2 most likely respond to Dahl's conclusion?
++ By arguing that what people leave unmarked on a form is poor evidence of what they want
+- By arguing that people who refuse to be donors should have to make a greater effort to say so || Tác giả không muốn làm khó ai hơn.
+- By arguing that most people are unwilling to be donors, whatever their families may say || Tác giả nói im lặng KHÔNG cho biết gì, kể cả sự không sẵn lòng.
+- By arguing that the small effort of ticking a box has no influence on how many people tick it || Tác giả không phủ nhận tác động lên việc tick; chỉ phủ nhận ý nghĩa của nó.
+E Dahl suy từ "không tick từ chối" ra "sẵn lòng". Text 2: "He has not told us anything".
+K Bẫy là đáp án cực đoan "most people are unwilling": bác một suy luận không có nghĩa là khẳng định điều ngược lại.
+#CID X
+P The following text is from Henrik Ibsen's 1879 play A Doll's House, in an English translation. Nora has told her husband that she is leaving him, and he has answered that before all else she is a wife and a mother. NORA: I don't believe that any longer. I believe that before all else I am a reasonable human being, just as you are—or, at all events, that I must try and become one. I know quite well, Torvald, that most people would think you right, and that views of that kind are to be found in books; but I can no longer content myself with what most people say, or with what is found in books. I must think over things for myself and get to understand them.
+Q Based on the text, how does Nora regard the opinion that her husband has expressed?
++ As one that is widely held but that she can no longer accept on the authority of others
+- As one that she has never believed, although she has been told that it can be found in books || "I don't believe that any longer": trước đây cô từng tin.
+- As one that most people would reject if they took the trouble to think about it for themselves || Cô không nói người khác nên nghĩ gì.
+- As one that she will be ready to accept again when she has read more books about the subject || Cô không còn bằng lòng với "what is found in books".
+E "most people would think you right... in books" (phổ biến) nhưng "I can no longer content myself with what most people say" (không nhận theo lời người khác nữa).
+K Cụm "any longer" loại một đáp án; cụm "most people would think you right" loại một đáp án khác. Đọc từng chữ nhỏ.
+#CID X
+P It is now widely believed that the trees of a forest feed one another through threads of fungus that join their roots, that mothers favor their own seedlings, and that a tree under attack will warn its neighbors. The threads exist; anyone with a trowel can find them. Carbon that has been marked in one tree does turn up in the next. When three specialists, all of whom had helped to make the idea popular, went back through the field studies, they found that in very few had the other ways by which carbon can travel, through the soil itself, for instance, been ruled out, and that the studies that cast doubt on the idea were hardly ever cited by those that supported it. They did not conclude that the forest is silent. They concluded that we had begun to report its conversation before we had learned whether it was speaking.
+Q Which choice best states the main idea of the text?
++ A popular account of how trees cooperate has gone further than the evidence for it allows, as some of its own early supporters have found.
+- A popular account of how trees cooperate has been shown to be false by specialists who were opposed to it from the beginning. || Họ từng ủng hộ ý này, và họ KHÔNG kết luận nó sai.
+- Trees that are joined by threads of fungus share carbon less often than was once believed, because most of it travels through the soil. || Đường qua đất chỉ là khả năng chưa bị LOẠI TRỪ, không phải kết luận.
+- Trees that are joined by threads of fungus can be studied only in the field, where it is difficult to mark the carbon that they contain. || Không nói chỉ nghiên cứu được ngoài rừng hay khó đánh dấu.
+E Sợi nấm có thật, nhưng "cây nói chuyện" thì chưa đủ bằng chứng; chính những người từng cổ vũ đã nhận ra điều đó.
+K Giữ đúng mức độ: "did not conclude that the forest is silent". Đáp án nói "false" là quá tay; đáp án đúng nói "further than the evidence allows".
+#COT X
+P Employees who work from home one day a week are promoted less often than those who never do. Management researcher Ottoline Reyes has been told that the explanation is simple: less ambitious people ask to stay home. She claims instead that managers, without intending it, give the best assignments to whomever they happen to see.
+Q Which finding, if true, would most directly support Reyes's claim against the explanation that she was given?
++ In a company that chose by lot who would work from home, those who were chosen received fewer important assignments, except from managers who assigned work from a written list.
+- In a company where anyone could ask to work from home, those who asked said that they cared less about promotion than about the time that they saved. || Ủng hộ lời giải thích "ít tham vọng".
+- In a company where everyone worked from home one day a week, promotions were as frequent as they had been when nobody did. || Ai cũng vắng như nhau nên không so được người bị thấy với người không bị thấy.
+- In a company that chose by lot who would work from home, those who were chosen finished their assignments sooner than those who were not. || Bốc thăm là tốt, nhưng kết quả đo là TỐC ĐỘ làm, không phải ai được giao việc hay.
+E Bốc thăm loại bỏ chuyện tham vọng; sếp giao theo danh sách thì không thiên vị: đúng là do ai lọt vào MẮT sếp.
+K Hai lớp: "by lot" diệt giải thích đối thủ; "except... written list" chỉ ra đúng cơ chế. Đáp án bẫy có lớp một mà thiếu lớp hai.
+#COT X
+P "Goblin Market" is an 1862 poem by Christina Rossetti about two sisters who hear goblins selling fruit. A student claims that one of the sisters distrusts the fruit because she does not know what has gone into the making of it.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "We must not look at goblin men, / We must not buy their fruits: / Who knows upon what soil they fed / Their hungry thirsty roots?"
+- "Their offers should not charm us, / Their evil gifts would harm us." || Có ngờ vực, nhưng lý do là quà "evil", không nói nguồn gốc của quả.
+- "How fair the vine must grow / Whose grapes are so luscious; / How warm the wind must blow / Through those fruit bushes." || Có nghĩ tới nơi quả mọc, nhưng với lòng THÈM MUỐN, không ngờ vực.
+- "Good folk, I have no coin; / To take were to purloin" || Từ chối vì không có tiền, không phải vì nghi quả.
+E "Who knows upon what soil they fed / Their... roots?": không biết cây được nuôi bằng đất gì nên không dám mua.
+K Claim có hai phần: NGỜ VỰC + vì KHÔNG BIẾT nguồn. Hai câu bẫy mỗi câu chỉ có một phần.
+#COQ X
+T Share of Drivers Who Stopped for a Person Waiting to Cross
+R Crossing|Before the sign|First month|After one year
+R Sign that flashes all the time|41%|63%|44%
+R Sign that flashes when a button is pressed|40%|71%|69%
+R No new sign|42%|41%|43%
+P A city tested two kinds of warning sign at crossings and left a third group of crossings as they were. After a month, an official announced that both signs worked and that, since they worked about equally well, the city would buy the one that flashed all the time, which was cheaper. An engineer asked the city to wait. People stop seeing what is always there, she said, and a sign that flashes when nobody is crossing teaches drivers that it means nothing. She predicted that the effect of the cheaper sign would not last, and that the effect of the other would. A year later, she was shown to have been right on both counts: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ at crossings where the sign flashed all the time, the share had fallen from 63% to 44%, and where it flashed at the press of a button, it was still 69%.
+- at crossings where the sign flashed at the press of a button, 69% of drivers stopped, compared with 43% at crossings that had been given no new sign. || Chỉ chứng minh một vế (loại nút bấm còn tác dụng).
+- at crossings where the sign flashed all the time, the share had risen from 41% to 63% in the first month but had then fallen to 44%. || Chỉ chứng minh vế kia (loại rẻ hết tác dụng).
+- in the first month, 63% of drivers had stopped where the sign flashed all the time and 71% where it flashed at the press of a button. || Số liệu tháng đầu: là căn cứ của viên chức, không phải của bà.
+E "right on both counts": loại rẻ tụt (63→44), loại nút bấm giữ được (71→69).
+K Đếm số vế trong lời tiên đoán (hai) rồi loại mọi đáp án chỉ có một vế, dù số liệu đúng.
+#INF X
+P The oldest writing that we can read comes from Mesopotamia, and it is a disappointment to romantics. It consists, for the most part, of receipts: so many sheep, so many jars of oil. From this it is often inferred that writing was invented by accountants and that poets only borrowed it. The tablets are made of clay, which was cheap, and which lasts almost forever, particularly if the building around it burns down. There are hints that other materials were in use not very much later, wood and wax among them, and of what was written on those, nothing at all is left. A receipt needs to be kept. It may be that clay was simply what one chose for receipts. In that case, what the tablets tell us is not what the first writers wrote but ______
+Q Which choice most logically completes the text?
++ which part of what they wrote was put on a material that has survived.
+- how many of the sheep and the jars of oil that they counted had been lost in a fire. || Lửa giúp đất sét bền hơn; không ai đếm đồ bị mất.
+- why they considered accounts to be a more valuable use of writing than poetry. || Đoạn nghi ngờ chính suy luận rằng họ chỉ viết sổ sách.
+- when they gave up clay for materials that were easier to carry, such as wood and wax. || Không có gì nói họ bỏ đất sét; vật liệu được dùng song song.
+E Gỗ và sáp mất hết, chỉ đất sét còn: ta chỉ thấy PHẦN được viết trên thứ bền.
+K Lỗi chọn mẫu: thứ còn lại không đại diện cho tất cả. Hỏi "cái gì đã lọc những thứ tới tay ta?": chất liệu.
+#INF X
+P A linguist who wished to learn how people really speak faced a difficulty that she could not see a way around. If she hid her recorder, she was behaving badly. If she showed it, people began to speak like the radio. She tried waiting until they had grown used to it, and they did relax, but she had no means of knowing how much. Then she noticed that whenever somebody told her about a time when he had believed that he was going to die, his speech altered from one sentence to the next, and the old village vowels came back. After that, she put the question to everyone. The recorder was still on the table, and they could all see it. What had changed was that, for as long as the story lasted, they ______
+Q Which choice most logically completes the text?
++ were no longer paying attention to how they sounded.
+- were no longer telling her about things that had happened to them. || Họ đang kể đúng chuyện đã xảy ra với mình.
+- believed that she had stopped recording what they said. || Máy ghi vẫn trên bàn, ai cũng thấy.
+- wished to show her that they remembered the old village vowels. || Nếu cố ý thì lại là nói "diễn", trái với điều bà tìm.
+E Kể chuyện suýt chết, họ cuốn vào câu chuyện và QUÊN canh giọng nói của mình.
+K Loại mọi nguyên nhân mà đoạn nói là không đổi (máy ghi, việc nhìn thấy nó). Cái còn lại là sự chú ý.
+#BOU X
+P The historian's claim that the treaty was never signed, which rests on a single letter, and a damaged one at ______ been repeated so often that the burden of proof now seems to lie with those who have seen the signature.
++ that, has
+- that has || Mệnh đề "which rests on..., and a damaged one at that" phải được đóng bằng dấu phẩy.
+- that; has || Dấu chấm phẩy cắt chủ ngữ "claim" khỏi "has been repeated".
+- that, it has || "it" thành chủ ngữ thứ hai cho "has been repeated".
+E "The historian's claim [that...], [which rests on..., and a damaged one at that], has been repeated".
+K Tìm động từ của "claim". Cụm "at that" (= thêm nữa là) kết thúc phần chen; đừng đọc "that has" thành một cụm.
+#BOU X
+P There were, the curator explained, two ways of hanging the ______ of which would please the lender: by date, which would put his grandfather beside the fire extinguisher, or by size, which would put him behind the door.
++ pictures, neither
+- pictures; neither || "neither of which..." không phải câu đầy đủ, không đứng sau dấu chấm phẩy.
+- pictures. Neither || "Neither of which would please the lender" là mệnh đề quan hệ, không tự thành câu.
+- pictures neither || Mệnh đề không hạn định cần dấu phẩy trước nó.
+E "two ways..., neither of which would please": mệnh đề quan hệ nối bằng dấu phẩy. ("neither of them" thì mới cần dấu chấm phẩy.)
+K Nhìn chữ sau chỗ trống: "of which" (phụ thuộc) khác "of them" (độc lập). Một chữ quyết định dấu câu.
+#BOU H
+P Asked whether the experiment had failed, the director replied that it had ______ that it had taught them precisely which of their assumptions had been wrong, and that this was more than could be said for most successes.
++ not; that
+- not that || Hai mệnh đề "that" song song dính nhau, dễ đọc nhầm thành "not that...".
+- not. That || Câu sau sẽ mất động từ chính: "That it had taught them..., and that this was..." không thành câu.
+- not; that, || Dấu phẩy sau "that" cắt nó khỏi mệnh đề mà nó mở ("it had taught them").
+E "replied that it had not; that it had taught them...; and that this was more...": các mệnh đề "that" song song, ngăn bằng dấu chấm phẩy cho rõ.
+#BOU H
+P The magpie that appears in the corner of the altarpiece, and which guidebooks describe as a symbol of ______ painted, as we now know from the account books, because the patron's daughter had one.
++ death, was
+- death was || Phần chen "and which guidebooks describe..." mở bằng dấu phẩy, phải đóng bằng dấu phẩy.
+- death; was || Dấu chấm phẩy cắt "The magpie" khỏi "was painted".
+- death, it was || "it" làm câu có hai chủ ngữ.
+E "The magpie that..., [and which... death], was painted": đóng phần chen rồi mới tới động từ.
+#FSS X
+P Not until the last of the scaffolding had been taken down, and the crowd had begun to clap, ______ that the statue was facing the wrong way.
++ did anyone notice
+- anyone noticed || Mở đầu bằng "Not until" thì mệnh đề chính phải đảo ngữ.
+- anyone did notice || Chưa đảo trợ động từ lên trước chủ ngữ.
+- had anyone noticed || Việc nhận ra xảy ra SAU khi giàn giáo hạ xuống, không dùng "had".
+E Not until + mệnh đề, + did + chủ ngữ + động từ.
+K Hai bước: (1) "Not until" đứng đầu thì đảo ngữ; (2) việc xảy ra sau thì dùng quá khứ đơn.
+#FSS X
+P A dictionary that admits every new word and one that admits none ______ the same mistake about what a dictionary is for.
++ are making
+- is making || Chủ ngữ là hai quyển: "A dictionary... and one...": số nhiều.
+- has been making || Số ít.
+- makes || Số ít; "none" đứng ngay trước nhưng không phải chủ ngữ.
+E "A dictionary that... and one that...": hai chủ ngữ nối bằng "and", động từ số nhiều.
+K Đừng để "none" ngay trước chỗ trống đánh lừa. Gạch hai mệnh đề "that", còn lại: "A dictionary and one ___".
+#FSS H
+P Praised by everyone who had not had to live in it, ______ until the architect's own mother spent a winter there.
++ the glass house was considered a masterpiece
+- critics considered the glass house a masterpiece || Người được "Praised" không phải nhà phê bình.
+- nobody doubted that the glass house was a masterpiece || "nobody" không được khen bởi "everyone who had not had to live in it".
+- it was agreed that the glass house was a masterpiece || Chủ ngữ "it" trống nghĩa, không phải vật được khen.
+E Thứ được khen và có thể sống ở trong là "the glass house": phải đứng ngay sau dấu phẩy.
+#TRA X
+P In the eighteenth century, travelers through the Alps used to pull down the blinds of their carriages so as not to see the mountains, which were thought to be ugly, and, by some, to be the rubbish left over from the Creation. A hundred years later, their grandchildren were paying to be carried up them. Nothing had happened to the mountains. ______ a good deal had happened to the travelers: there were poems by then, and railways, and a town to be tired of.
++ What is more to the point,
+- For this very reason, || Việc núi không đổi không phải lý do khiến con người đổi.
+- To put it another way, || Câu sau không diễn lại "Nothing had happened to the mountains"; nó nói về người khác.
+- In the same fashion, || Hai vế trái nhau: núi không đổi, người thì đổi.
+E Điều ĐÁNG NÓI hơn không phải ngọn núi mà là sự thay đổi trong con người.
+K "Nothing had happened to X. ___ a good deal had happened to Y": bỏ qua X, chỉ vào Y. Cụm nối phải hướng sự chú ý sang chỗ quan trọng hơn.
+#TRA X
+P Sneezing is supposed to clear the nose, and no doubt it does. But a man whose nose has been numbed and who feels no tickle will sneeze all the same if he looks at the sun, and so will his children, about half of them. The habit runs in families and appears to do them neither good nor harm. We are too ready to ask of everything in the body what it is for. ______ the better question is simply what it is next to. The nerve of the eye and the nerve of the nose lie side by side.
++ Now and then,
+- Similarly, || Câu này đưa ra một câu hỏi KHÁC để thay, không phải điều tương tự.
+- By definition, || Không có định nghĩa nào ở đây.
+- Up to that point, || Không có mốc thời gian.
+E "too ready to ask of everything": đôi khi câu hỏi đó không đúng chỗ. ĐÔI KHI câu hỏi hay hơn là "nó nằm cạnh cái gì".
+K Tác giả không bỏ hẳn câu hỏi "để làm gì" (câu đầu: "no doubt it does"), chỉ giới hạn nó. Cụm nối phải giữ mức độ vừa phải ấy.
+#TRA H
+P The critic complained that there was not one memorable line in the whole of the new translation. She had meant it as a reproach. ______ the translator had it printed on the cover. He had spent nine years, he said, in taking the memorable lines out, since there are none in the original, where nobody ever says anything that could be embroidered on a cushion.
++ To her surprise,
+- Consequently, she thought, || Bà không suy ra được việc này từ lời chê của mình.
+- In a similar spirit, || Bà chê, ông thì coi là lời khen: tinh thần trái nhau.
+- By way of apology, || Ông không xin lỗi; ông tự hào.
+E Lời chê lại được in lên bìa như lời khen: trái với điều bà định, khiến bà NGẠC NHIÊN.
+#SYN X
+N In 1856, Eunice Foote filled glass cylinders with different gases and placed them in the sun.
+N The cylinder that held carbon dioxide became the hottest.
+N It also took the longest to cool.
+N Foote wrote that an atmosphere of that gas would give the earth a high temperature.
+N In 1859, John Tyndall began to measure how gases absorb heat.
+N Tyndall's experiments were more exact, and for a long time he alone was given credit.
+Q The student wants to emphasize that Foote saw what her results might mean for the planet as a whole. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Having found that a cylinder of carbon dioxide grew hotter in the sun than cylinders of other gases, Foote wrote that an atmosphere of that gas would give the earth a high temperature.
+- Three years before John Tyndall began to measure how gases absorb heat, Foote had placed cylinders of different gases in the sun and compared their temperatures. || Nhấn mạnh bà đi TRƯỚC, không nói tới Trái Đất.
+- Foote's cylinder of carbon dioxide became hotter in the sun than cylinders that held other gases, and when it was taken away, it took the longest to cool. || Chỉ nêu kết quả trong ống.
+- Although Tyndall's experiments were more exact, it was Foote who first showed that the sun heats carbon dioxide, a gas that is found in the atmosphere of the earth. || Có chữ "earth" nhưng không nói bà nghĩ tới hậu quả cho cả hành tinh.
+E "what her results might mean for the planet": từ ống kính tới khí quyển Trái Đất, chính bà đã viết ra.
+K Chữ "earth" xuất hiện ở hai đáp án. Chọn câu mà FOOTE là người rút ra kết luận về Trái Đất.
+#SYN X
+N In 1905, Nettie Stevens studied the cells of mealworms.
+N The cells of females had twenty large chromosomes.
+N The cells of males had nineteen large chromosomes and one small one.
+N Half of the sperm cells had the small chromosome, and half did not.
+N All of the egg cells were alike.
+N Many scientists of the time believed that food or temperature decided whether an animal would be male or female.
+Q The student wants to explain why Stevens could conclude that it is the sperm cell that decides whether a mealworm is male or female. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Stevens found that the egg cells of mealworms were all alike, while half of the sperm cells had the small chromosome that is found in the cells of males and half did not.
+- Stevens found that the cells of female mealworms had twenty large chromosomes, while the cells of males had nineteen large chromosomes and one small one. || Cho thấy đực cái khác nhau, chưa cho biết khác biệt đến từ TRỨNG hay TINH TRÙNG.
+- Stevens studied mealworms in 1905, when many scientists believed that food or temperature decided whether an animal would be male or female. || Chỉ là bối cảnh.
+- Stevens found that half of the sperm cells of mealworms had a small chromosome and half did not, although many scientists believed that food or temperature was what mattered. || Thiếu điểm trứng đều giống nhau và việc nhiễm sắc thể nhỏ là của con đực.
+E Trứng giống hệt nhau thì không thể tạo khác biệt; tinh trùng có hai loại, một loại mang nhiễm sắc thể nhỏ của con đực.
+K Lập luận loại trừ: muốn nói "chính A quyết định" phải chỉ ra B không thay đổi (trứng) và A có hai loại (tinh trùng).

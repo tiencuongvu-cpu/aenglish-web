@@ -1,0 +1,221 @@
+#WIC E
+P A Roman mosaic is a picture made of small colored stones. Visitors who stand close to one often see nothing but squares, and some of them walk away disappointed. Guides advise them to go to the other side of the room and turn around. From there, the eye no longer notices the separate stones, and a face, or a fish, or a boat comes into view. A mosaic, in other words, is best seen from ______.
++ a distance
+- a window || Đoạn nói về việc đứng xa, không nhắc cửa sổ.
+- above || Người hướng dẫn bảo sang bên kia phòng, không phải nhìn từ trên xuống.
+- memory || Khách đang nhìn trực tiếp, không nhớ lại.
+E Gần thì chỉ thấy ô vuông; "the other side of the room" mới thấy hình: nhìn TỪ XA.
+#WIC E
+P In 1816, the French doctor René Laennec needed to listen to a patient's heart. At that time, a doctor did this by putting his ear against the patient's chest. Laennec rolled some sheets of paper into a tube instead, put one end on her chest and the other to his ear, and heard the heart more clearly than he ever had before. He later made his tubes of wood and called them stethoscopes. What had begun as a way of keeping his distance turned out to ______ his hearing.
++ improve
+- damage || Ông nghe RÕ hơn, không bị hại tai.
+- test || Ông nghe tim người bệnh, không kiểm tra tai mình.
+- replace || Ông vẫn dùng tai để nghe, qua cái ống.
+E "heard the heart more clearly than he ever had before": nghe TỐT HƠN.
+#WIC M
+P Most of the avalanches that bury skiers are not accidents that happen to them from above. A study of accident reports found that in about nine cases out of ten, the slab of snow was set moving by the skier who was caught in it or by someone in the same group. The finding is hard to hear, but it has a hopeful side. If the danger fell from the sky without warning, nobody could do much about it. Since skiers usually ______ it themselves, they can learn not to.
++ trigger
+- survive || Nghiên cứu nói về ai GÂY RA lở tuyết, không nói về ai sống sót.
+- predict || Nếu đoán được thì họ đã không bị chôn.
+- exaggerate || Không ai phóng đại mối nguy trong đoạn này.
+E "set moving by the skier": chính người trượt làm tuyết chuyển động, tức là tự GÂY RA (trigger) nó.
+#WIC M
+P A submarine's periscope lets the people on board see what is on the surface while the ship itself stays hidden. In the First World War, however, crews found that it had to be used with care. When a submarine was moving, the top of the periscope cut through the water and left a long white line of foam behind it. Lookouts on other ships learned to search for that line. The instrument that was meant to keep the submarine safe could easily ______ it.
++ betray
+- sink || Vệt bọt làm lộ vị trí; kính tiềm vọng không tự làm tàu chìm.
+- delay || Không có chi tiết nào về việc tàu đi chậm lại.
+- resemble || Vệt bọt không giống chiếc tàu.
+E Vệt bọt trắng cho tàu địch biết tàu ngầm ở đâu: LÀM LỘ nó.
+#WIC H
+P Critics have often called the painter's late landscapes calm. It is an understandable word for pictures in which there are no people, no storms, and hardly any color. But look at the edges. Every one of these pictures is cut off where something is about to happen: a path turns behind a wall, a gate stands half open, the shadow of someone who is not in the picture lies across the grass. They are quiet, certainly, in the way that a room is quiet when two people have just stopped talking. To call them calm is to overlook how ______ they are.
++ tense
+- empty || Tranh đúng là trống, và các nhà phê bình đã thấy điều đó; cái bị bỏ sót là thứ khác.
+- cheerful || Bóng người, cổng hé mở, hai người vừa ngừng nói: không có gì vui tươi.
+- careless || Các mép tranh được cắt rất có chủ ý.
+E Cổng hé, bóng người lạ, căn phòng vừa im tiếng cãi: tranh yên lặng nhưng CĂNG THẲNG, trái với "calm".
+K "To call them calm is to overlook how ___": từ cần tìm phải trái với calm và được các chi tiết ở mép tranh chứng minh.
+#TSP M
+P The following text is from Edgar Allan Poe's 1849 poem "Annabel Lee." It was many and many a year ago, / In a kingdom by the sea, / That a maiden there lived whom you may know / By the name of Annabel Lee; / And this maiden she lived with no other thought / Than to love and be loved by me.
+Q Which choice best states the main purpose of the text?
++ To introduce a young woman and the love that she and the speaker shared
+- To describe a kingdom by the sea as it looked to the speaker many years ago || Vương quốc chỉ là bối cảnh một dòng; không có chi tiết tả cảnh.
+- To explain why the speaker left the place where he had once been in love || Không nhắc tới việc rời đi.
+- To ask the reader to help the speaker find a young woman whom he once knew || "whom you may know" chỉ là cách mời gọi người nghe, không phải nhờ tìm người.
+E Sáu dòng mở đầu cho biết cô là ai và điều duy nhất trong tâm trí cô: "to love and be loved by me".
+#TSP M
+P There are almost no rivers on the surface of the northern Yucatán, in Mexico, although a good deal of rain falls there. **The ground is limestone, which is full of holes, and the water goes straight down through it.** Below, it collects in caves and flows slowly toward the sea. Here and there, the roof of a cave has fallen in and left a deep round pool, called a cenote, that is open to the sky. The ancient Maya built their cities near these pools, which gave them water all year.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It explains the surprising fact that is stated in the sentence before it.
+- It gives an example of a place where there are more rivers than might be expected. || Nơi này hầu như KHÔNG có sông.
+- It explains why the ancient Maya chose to leave their cities. || Người Maya xây thành gần hồ; không nói họ bỏ đi.
+- It describes how the roofs of caves come to fall in. || Việc trần hang sập được nhắc ở câu sau, không phải ở đây.
+E Mưa nhiều mà không có sông: lạ. Câu in đậm giải thích: đá vôi đầy lỗ, nước chảy thẳng xuống dưới.
+#CTC M
+P1 Psychologist Hana Whitlock reports that people who do a jigsaw puzzle for half an hour feel calmer afterward. She believes that puzzles should be recommended to anyone who has a stressful job, since they cost little and can be done anywhere.
+P2 In a study by Owen Tarrant, office workers were asked to spend half an hour on a puzzle after work. Those who already enjoyed puzzles felt calmer. Those who did not enjoy them felt slightly worse than before, and several said that it was like having another task to finish.
+Q Based on the texts, how would Tarrant most likely respond to Whitlock's recommendation?
++ He would say that it suits only some of the people to whom she would give it.
+- He would say that puzzles should be longer if they are to have any effect. || Tarrant không thử thời gian khác.
+- He would say that puzzles calm people only if they are done at work. || Người tham gia làm SAU giờ làm; không có so sánh địa điểm.
+- He would say that nobody feels calmer after doing a puzzle. || Người vốn thích xếp hình thì có dịu lại.
+E Whitlock khuyên "anyone"; Tarrant thấy chỉ người vốn thích mới lợi, người không thích còn tệ hơn.
+#CID E
+P The following text is Edna St. Vincent Millay's 1920 poem "First Fig." My candle burns at both ends; / It will not last the night; / But ah, my foes, and oh, my friends— / It gives a lovely light!
+Q Based on the text, what does the speaker say about her candle?
++ It will burn out soon, but it is beautiful while it burns.
+- It has been put out by someone who is not her friend. || Nến vẫn đang cháy; "foes" chỉ là người được gọi tới nghe.
+- It will last longer because it burns at both ends. || Ngược lại: "It will not last the night".
+- It gives too little light for her friends to see by. || "It gives a lovely light!"
+E "will not last the night" (sắp hết) NHƯNG "a lovely light" (đẹp).
+#CID M
+P When a starfish loses an arm, it can usually grow another. In most species, the lost arm simply dies. But in a few, the arm lives on by itself. Biologists who have watched this happen describe an odd creature called a comet: one large arm, which is the old one, with four tiny new arms at the end of it. The large arm contains parts of all the organs that the animal needs, and so it can feed the small ones while they grow. In these species, an attack that was meant to kill one starfish may end by producing two.
+Q Which choice best states the main idea of the text?
++ In some species of starfish, an arm that is broken off can become a whole new animal.
+- In every species of starfish, an arm that is broken off dies soon afterward. || Đúng với đa số, nhưng "in a few, the arm lives on".
+- A starfish that has lost an arm is usually attacked again before it can grow another. || Không có chi tiết nào về bị tấn công lần nữa.
+- A starfish that grows from a single arm is weaker than one that has never been broken. || Đoạn không so sánh sức khỏe.
+E Ý chính là phần sau "But": ở một số loài, cánh tay rời sống tiếp và mọc đủ thân mới, thành hai con.
+#COT M
+P Pitcher plants catch insects in leaves that are shaped like cups. The rim of each cup is smooth and becomes very slippery when it is wet. Botanist Ilse Brandt noticed that on dry afternoons, ants walk around the rim in safety. She claims that these safe visits help the plant, because an ant that finds sweet liquid on the rim goes home and brings back many others, which arrive when the rim is wet again.
+Q Which finding, if true, would most directly support Brandt's claim?
++ Plants whose rims were kept wet all day caught fewer ants altogether than plants whose rims were dry for part of the day.
+- Plants whose rims were kept wet all day caught single ants at every hour, in the morning and in the afternoon. || Không so sánh với cây có lúc khô, nên không biết việc khô có lợi hay không.
+- Plants whose rims were dry for part of the day were visited by ants and also by beetles and flies. || Loài nào tới thăm không cho biết cây bắt được bao nhiêu.
+- Plants that grew in the shade had wetter rims than plants of the same age that grew in the sun. || Chỉ nói về độ ẩm, không nói số kiến bị bắt.
+E Nếu lúc khô là có ích thì cây lúc nào cũng ướt phải bắt được ÍT kiến hơn: đúng điều tìm thấy.
+#COT M
+P Elizabeth Barrett Browning's 1850 poem known as "How do I love thee?" is addressed to the man whom the speaker loves. A student claims that the speaker hopes that her love will not end with her life.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "and, if God choose, / I shall but love thee better after death."
+- "How do I love thee? Let me count the ways." || Chỉ mở đầu việc liệt kê các cách yêu.
+- "I love thee freely, as men strive for right. / I love thee purely, as they turn from praise." || Nói yêu một cách tự do, trong sáng; không nói về cái chết.
+- "I love thee to the level of every day's / Most quiet need, by sun and candle-light." || Nói về tình yêu trong đời sống hằng ngày.
+E "love thee better after death": tình yêu còn mạnh hơn sau khi chết.
+#COQ M
+T Share of Visitors Who Stopped to Read a Museum Label
+G bar
+R Length of label|Adults alone|Adults with children
+R 25 words|68%|61%
+R 75 words|52%|30%
+R 150 words|33%|8%
+P A science museum was rewriting its labels. One curator argued that the longest labels should stay, since a third of the adults who came alone did read them. A colleague answered that most of the museum's visitors come with children, and that for these visitors even a label of moderate length is a great deal to ask. She pointed out that ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ among adults with children, the share who stopped fell from 61% at 25 words to 30% at 75 words.
+- among adults who came alone, the share who stopped fell from 68% at 25 words to 52% at 75 words. || Sai nhóm: cô nói về người đi cùng trẻ em.
+- among adults with children, only 8% stopped to read a label of 150 words. || Đúng nhóm, nhưng đây là nhãn DÀI NHẤT; cô nói về nhãn "of moderate length" (75 chữ).
+- labels of 150 words were read by 33% of adults who came alone and by 8% of adults with children. || Nhãn dài nhất, không phải nhãn vừa.
+E Nhóm: đi cùng trẻ. Độ dài vừa: 75 chữ. So với 25 chữ, tỉ lệ giảm một nửa.
+#INF M
+P The yurt, the round felt tent of the Central Asian grasslands, has kept its shape for more than two thousand years. It has no corners for the wind to push against. Its wooden frame folds up, and a family can take the whole thing down in an hour or two and load it onto a pair of camels. In the twentieth century, when many herding families were moved into towns, they were given square houses of brick. Some of these families put up a yurt in the yard and went on sleeping in it. Since they no longer had to move with their animals, the convenience of a folding house can hardly have been ______
+Q Which choice most logically completes the text?
++ their only reason for preferring it.
+- of any use to families who still kept camels. || Gia đình còn đi theo đàn thì rất cần nhà gấp được; câu đang nói về người ĐÃ định cư.
+- known to the people who built the brick houses. || Đoạn không bàn người xây nhà gạch biết gì.
+- greater than that of a house with square corners. || Nhà lều gấp được rõ ràng tiện mang đi hơn nhà gạch.
+E Họ không còn phải di chuyển mà vẫn thích ngủ trong lều, vậy sự tiện mang đi không thể là lý do DUY NHẤT.
+#INF H
+P Hippos spend the day in the water and come out at night to graze. A single animal eats about forty kilograms of grass and then returns to the river, where it digests its meal and leaves most of what remains. Ecologists used to regard this simply as pollution, because in the dry season, when the water hardly moves, fish die in pools where there are many hippos. Recent studies of one African river found that the dung of its hippos also carries a large share of the silicon that tiny water plants called diatoms need, and that these plants are in turn the first link in the food chain of a great lake downstream. Whether the hippos are good or bad for the fish therefore depends on ______
+Q Which choice most logically completes the text?
++ which fish one has in mind, and in what part of the river system they live.
+- how much grass each of the hippos is able to eat in a single night. || Lượng cỏ mỗi con ăn là con số cố định trong đoạn, không phải chỗ tạo ra khác biệt.
+- whether the hippos return to the water before or after they have digested their meal. || Đoạn nói rõ chúng tiêu hóa dưới sông; không phải điều còn tùy.
+- whether diatoms are able to grow without the silicon that they get from the hippos. || Đoạn nói diatom CẦN silicon; và điều này không giải thích cá chết trong vũng.
+E Cá trong vũng cạn bị hại; cá ở hồ hạ lưu được nuôi nhờ diatom. Tốt hay xấu tùy cá Ở ĐÂU.
+K Khi đoạn đưa hai kết quả trái nhau, tìm điểm khác nhau giữa hai trường hợp: nơi chốn (vũng trên sông / hồ hạ lưu).
+#BOU E
+P The thimble is one of the oldest tools that are still in ______ made of bronze have been found in cities that were buried two thousand years ago.
++ use. Thimbles
+- use thimbles || Hai câu đầy đủ dính liền, thiếu dấu.
+- use, thimbles || Chỉ có dấu phẩy giữa hai câu độc lập (comma splice).
+- use and thimbles || Nối hai câu độc lập bằng "and" phải có dấu phẩy trước nó.
+E Mỗi bên là một câu đầy đủ, nên tách bằng dấu chấm.
+#BOU M
+P The photographer Ansel Adams, who had trained as a concert ______ used to say that a negative was like a musical score and a print like a performance of it.
++ pianist,
+- pianist || Mệnh đề "who had trained..." mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
+- pianist; || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "used to say".
+- pianist, and || "and" làm câu chính mất chủ ngữ rõ ràng và không đóng mệnh đề phụ.
+E Cặp dấu phẩy bao mệnh đề phụ: "Ansel Adams, who..., used to say".
+#BOU M
+P A banana plant looks like a tree, but it has no ______ is a tightly rolled bundle of leaves, which dies after it has borne fruit once.
++ wood: what seems to be its trunk
+- wood what seems to be its trunk || Thiếu dấu giữa hai câu đầy đủ.
+- wood, what seems to be its trunk || Dấu phẩy không đủ để nối hai câu độc lập.
+- wood: what seems to be its trunk, || Dấu phẩy thừa cắt chủ ngữ "what seems to be its trunk" khỏi "is".
+E Vế sau giải thích vế trước, nên dùng dấu hai chấm; chủ ngữ của vế sau đi liền với "is".
+#BOU H
+P The researchers had expected the younger children to guess at ______ the older ones to reason; what they found was that both did both, and that the older ones were simply better at hiding it.
++ random and
+- random, and || "expected A to guess and B to reason" là một cặp song song; không tách bằng dấu phẩy.
+- random; and || Sau dấu chấm phẩy phải là câu đầy đủ; "the older ones to reason" không phải.
+- random: and || Dấu hai chấm cắt đôi cặp song song sau "expected".
+E "expected the younger children to guess... and the older ones to reason": hai vế song song cùng thuộc "expected", nối bằng "and" trần.
+#FSS E
+P The box of old photographs that my aunt kept under her bed ______ now in the town museum.
++ is
+- are || Chủ ngữ là "The box" (số ít), không phải "photographs".
+- were || Cũng là số nhiều, không hợp với "The box".
+- being || "being" không làm động từ chính được.
+E Bỏ cụm "of old photographs" và mệnh đề "that... bed": "The box is".
+#FSS M
+P Invented in Scotland in the nineteenth century, ______ at first thought to be a toy for adults rather than a means of transport.
++ the early bicycle was
+- people || "people" không được phát minh; cụm mở đầu bổ nghĩa sai chủ ngữ.
+- it was the early bicycle that people || Chủ ngữ "it" trống nghĩa, không phải vật được phát minh.
+- adults riding the early bicycle were || Người lớn không được phát minh.
+E Thứ "Invented in Scotland" phải đứng ngay sau dấu phẩy: "the early bicycle".
+#FSS H
+P By the time the last of the whaling ships came home, in the spring of 1849, most of their crews ______ of the gold in California, and within a week the harbor was full of ships with nobody to sail them.
++ had heard
+- have heard || "came", "was" ở quá khứ; không dùng hiện tại hoàn thành.
+- will have heard || Tương lai hoàn thành không hợp với năm 1849.
+- hear || Hiện tại đơn lệch thì với cả câu.
+E "By the time... came": việc nghe tin xong TRƯỚC một mốc quá khứ, dùng quá khứ hoàn thành.
+#TRA M
+P Many people believe that the igloo was the usual home of all the Inuit. In fact, in most places it was a shelter for hunters on a journey, built in an hour and left the next day. Families lived for most of the year in tents of skin or in houses of earth and stone. ______ in parts of the central Arctic, where the sea ice was the best place to hunt seals, whole families did spend the winter in large snow houses.
++ There were exceptions, however:
+- This is why || Việc cả nhà ở nhà tuyết không phải hệ quả của câu trước.
+- In other words, || Câu sau nêu điều TRÁI với câu trước, không diễn lại nó.
+- To take a typical case, || Đây là trường hợp đặc biệt, không điển hình.
+E Câu trước nêu lệ thường; câu sau ("did spend") nêu ngoại lệ.
+#TRA M
+P Sneakers wear out in the middle long before they wear out at the edges, and most people throw them away when the sole becomes thin. The cloth, the laces, and the rubber edges are usually as good as new. ______ one small company now sells a shoe whose sole can be unscrewed and replaced.
++ With this in mind,
+- Despite this, || Giày thay đế là cách giải quyết chính điều vừa nói, không phải trái với nó.
+- Similarly, || Câu sau không nêu điều tương tự.
+- Before long, || Không có mốc thời gian nào để "chẳng bao lâu sau".
+E Chỉ đế mòn, phần khác còn tốt; công ty dựa vào nhận xét đó mà làm đế thay được.
+#TRA H
+P Yodeling carries from one mountain to another because of the way in which it breaks. The singer leaps back and forth between the low voice of the chest and the high voice of the head, and the sudden change is easier to pick out against the wind than any steady note would be. Herders in the Alps may have called their cows in this way for centuries. ______ similar calls are found among forest peoples of Central Africa, who live a long way from any mountain. What the two places have in common is that the person whom one wishes to reach is out of sight.
++ Yet mountains are not essential:
+- Mountains, in other words, are essential: || Ví dụ sau đó là người sống trong rừng, xa núi.
+- It is for this reason that || Người Trung Phi không hát như vậy VÌ người chăn bò ở dãy Alps.
+- Much later, || Đoạn không nói tiếng gọi ở châu Phi xuất hiện muộn hơn.
+E Ví dụ về người sống trong rừng cho thấy không cần có núi; câu cuối chốt điểm chung là không nhìn thấy nhau.
+K Đọc tới câu cuối rồi mới chọn: "What the two places have in common" cho biết hai nơi KHÁC nhau ở chỗ có núi hay không.
+#SYN M
+N Sally Ride was a physicist.
+N She became the first American woman to travel in space in 1983.
+N Valentina Tereshkova, of the Soviet Union, was the first woman to travel in space.
+N Tereshkova's flight took place in 1963.
+N Tereshkova flew alone.
+Q The student wants to correct the mistaken belief that Ride was the first woman in space. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Sally Ride was the first American woman to travel in space, but Valentina Tereshkova, of the Soviet Union, had done so twenty years earlier.
+- Sally Ride, a physicist, became the first American woman to travel in space in 1983. || Không nhắc ai bay trước, nên hiểu lầm vẫn còn.
+- Valentina Tereshkova flew alone when she traveled in space in 1963. || Không nhắc tới Ride, cũng không nói Tereshkova là người đầu tiên.
+- Both Sally Ride and Valentina Tereshkova traveled in space, one of them for the United States and the other for the Soviet Union. || Không cho biết ai bay trước.
+E Sửa hiểu lầm cần nói rõ Ride là người MỸ đầu tiên và ai đã bay TRƯỚC (1963 so với 1983).
+#SYN H
+N Coral reefs often surround a lagoon, an area of calm, shallow water.
+N Charles Darwin studied ring-shaped reefs, called atolls, in the 1830s.
+N He proposed that an atoll begins as a reef around the shore of a volcanic island.
+N The island slowly sinks, while the coral goes on growing upward.
+N In 1952, scientists drilled through an atoll in the Pacific Ocean.
+N Under more than 1,200 meters of coral, they reached volcanic rock.
+Q The student wants to present the evidence that supported Darwin's proposal. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Darwin proposed that an atoll begins around a volcanic island that slowly sinks, and in 1952, drilling through an atoll reached volcanic rock under more than 1,200 meters of coral.
+- Darwin, who studied atolls in the 1830s, proposed that the coral of an atoll goes on growing upward while the island that it surrounds slowly sinks. || Chỉ có giả thuyết, chưa có bằng chứng.
+- In 1952, more than a hundred years after Darwin had studied atolls, scientists drilled through more than 1,200 meters of coral in the Pacific Ocean. || Thiếu kết quả quan trọng nhất: gặp đá NÚI LỬA.
+- An atoll is a ring-shaped reef that surrounds a lagoon, and under the coral of one atoll in the Pacific Ocean there is volcanic rock. || Có đá núi lửa nhưng không nói nó ủng hộ giả thuyết nào.
+E Cần cả hai: Darwin nói có đảo núi lửa bên dưới, và mũi khoan tìm thấy đúng đá núi lửa dưới lớp san hô dày.
+K "evidence that supported X" = X là gì + điều tìm thấy khớp với X.

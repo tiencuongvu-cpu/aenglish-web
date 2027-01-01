@@ -1,0 +1,238 @@
+#WIC H
+P For two centuries, visitors to the island reported that its people spoke bad French. Schoolmasters corrected them, and the people themselves apologized for it. When a linguist finally wrote down how they spoke, she found that a verb could be given one of four small words before it, according to whether the action was finished, continuing, habitual, or only imagined, and that nobody over the age of five ever used the wrong one. French makes no such distinction so neatly. The islanders, in short, had not been breaking the rules of one language. They had been ______ those of another.
++ observing
+- inventing || Trẻ lên năm đã dùng đúng: luật có sẵn và được tuân theo, không phải đang bịa ra.
+- criticizing || Họ xin lỗi về tiếng mình nói, không phê bình luật.
+- forgetting || "nobody... ever used the wrong one": họ nhớ luật rất chắc.
+E Họ không phá luật tiếng Pháp mà đang TUÂN THEO luật của một ngôn ngữ khác.
+K "had not been breaking the rules... They had been ___ those": từ trái nghĩa với breaking (rules). "observe a rule" = tuân theo, nghĩa ít gặp của observe.
+#WIC X
+P Admirers of the long-serving senator like to recall that he never broke a promise. The record bears them out. It also shows how seldom he made one. Asked for his support, he would express his interest; asked for his vote, he would say how much he looked forward to the debate. Petitioners left his office in excellent spirits and were some way down the street before they noticed that they had been told nothing. His colleagues, who were forever being reminded of pledges that they had been foolish enough to give, regarded him with something like awe. A spotless record may be the reward of fidelity. In the senator's case, it was the reward of ______.
++ evasion
+- honesty || Ông không nói dối, nhưng cũng không nói gì; đoạn mỉa cách ông lảng tránh.
+- popularity || Người xin gặp vui vẻ ra về, nhưng đó không phải lý do ông không thất hứa.
+- loyalty || Gần nghĩa với "fidelity", thứ mà câu cuối đem ra để đối lập.
+E Không thất hứa vì không bao giờ hứa: nhờ LẢNG TRÁNH, không phải nhờ giữ lời.
+K "may be the reward of fidelity. In the senator's case, it was ___": hai câu đối nhau, nên loại mọi từ gần với fidelity.
+#WIC X
+P Of the three witnesses, the shopkeeper was the most precise. He gave the time as eleven minutes past four, the color of the coat as bottle green, and the man's height as five feet ten. The other two said that it had been in the afternoon, and that there had been a man. The jury was visibly impressed by the shopkeeper, and the judge thought it right to address the point directly. It was her experience, she told them, that memory does not supply minutes unless someone has been looking at a clock. The other witnesses had remembered little, and had said so. She did not suggest that the shopkeeper was lying. She asked only that the jury not mistake the ______ of his evidence for its reliability.
++ exactness
+- honesty || Bà nói rõ bà không bảo ông nói dối; sự thật thà không phải thứ dễ nhầm với độ tin cậy ở đây.
+- vagueness || Mơ hồ là lời khai của hai người kia.
+- absence || Lời khai của ông có rất nhiều chi tiết.
+E Ông nói chi li từng phút; bà nhắc bồi thẩm đoàn đừng nhầm CHÍNH XÁC TỪNG LI với đáng tin.
+K "mistake A for B": A là thứ ông thật sự có (chi li), B là thứ người nghe tưởng (đáng tin).
+#WIC X
+P Much has been written about the silence of the archives on the subject of the strike of 1921. Three historians have inferred from it that the strike was a small affair, hardly noticed in its own day. But the archives are those of the company. Its clerks filed everything: the price of string, a complaint about a cat. For the eleven weeks of the strike, the daily reports are missing, and the page numbers do not skip. Someone had gone to the trouble of renumbering them. An institution that records the cat and has nothing to say about four thousand men at its gates has told us, if we care to listen, how large the matter was. Its silence is ______.
++ eloquent
+- accidental || Có người đã đánh số lại trang: cố ý, không tình cờ.
+- respectful || Giấu chuyện đi không phải vì tôn trọng người đình công.
+- understandable || Tác giả không biện hộ cho công ty; ông nói sự im lặng cho ta BIẾT điều gì.
+E Im lặng mà "has told us... how large the matter was": sự im lặng NÓI LÊN nhiều điều.
+K Chú ý cặp ngược đời "silence / has told us". Chỉ "eloquent" giữ được nghịch lý ấy.
+#WIC H
+P The botanist's field notebooks were meant for nobody but herself, and editors who have prepared them for publication complain of the labor. She used eleven abbreviations for "leaf." She changed her system of numbering twice and mentioned neither change. Yet when other specialists have followed her notes into the mountains, they have found every plant within a few steps of the place that she gave for it, sixty years afterward. It would be wrong, then, to call the notebooks careless. They are merely ______, as a path is that only one person has ever needed to find.
++ private
+- accurate || Đúng là chính xác, nhưng "merely" và phép so sánh con đường một người dùng nói về việc không dành cho ai khác.
+- incomplete || Người khác vẫn tìm ra từng cây: không thiếu gì.
+- old-fashioned || Tuổi của sổ không phải nguyên nhân khó đọc.
+E Chỉ viết cho chính mình: RIÊNG TƯ, như con đường chỉ một người cần tìm ra.
+K "merely ___, as a path is that only one person has ever needed to find": phép so sánh định nghĩa luôn từ cần điền.
+#TSP X
+P The following text is from Gerard Manley Hopkins's poem "Pied Beauty," written in 1877. "Pied" and "dappled" mean marked with patches of different colors. Glory be to God for dappled things – / For skies of couple-colour as a brinded cow; / For rose-moles all in stipple upon trout that swim; / Fresh-firecoal chestnut-falls; finches' wings
+Q Which choice best describes the overall structure of the text?
++ It gives thanks for a quality and then lists unlike things that have it in common.
+- It gives thanks for a quality and then explains how that quality came into being. || Không giải thích nguồn gốc; chỉ liệt kê.
+- It lists several unlike things and then chooses the one that the speaker finds most beautiful. || Không có vật nào được chọn hơn.
+- It lists several unlike things and then considers what has caused the differences between them. || Bài thơ quan tâm điểm CHUNG (đốm màu), không phải nguyên nhân khác nhau.
+E Dòng đầu tạ ơn vì "dappled things"; các dòng sau liệt kê trời, cá, hạt dẻ, cánh chim: rất khác nhau mà đều loang màu.
+K Câu đầu nêu chung, ba lần "For..." nêu riêng: khuôn "chung rồi danh sách".
+#TSP X
+P It is a commonplace that the printing press spread knowledge. For its first hundred years, it also spread a good deal else. Printers needed books that would sell, and what sold were calendars that told the reader when to have his hair cut, prophecies, and a manual for the detection of witches that went through more than a dozen editions. **The astronomer Copernicus, whose great work appeared in 1543, did not sell out his first printing.** None of this shows that the press did harm on balance. But those who expect of each new medium that it will first carry what is most worth carrying have not looked closely at the oldest example that they are fond of citing.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It provides a contrast that strengthens the text's point about what the early press was most successful in spreading.
+- It provides an exception that weakens the text's point about what the early press was most successful in spreading. || Copernicus bán ế nên khớp với luận điểm, không phải ngoại lệ.
+- It provides evidence that learned readers of the time were unable to obtain books that had been printed. || Sách còn thừa: ai muốn mua cũng có.
+- It provides a reason for which printers of the time preferred to publish calendars and prophecies. || Câu đưa một ví dụ trái ngược, không nêu lý do của thợ in.
+E Sách bói, sách săn phù thủy in cả chục lần; kiệt tác khoa học thì bán không hết: đối lập làm rõ ý.
+K Hỏi câu in đậm đứng CÙNG phe hay NGƯỢC phe với câu trước. Nội dung trái nhau, nhưng cùng chứng minh một ý.
+#CTC X
+P1 Linguist Dorrit Kaye argues that the disappearance of a language is above all a loss of knowledge. The speakers of one Amazonian language distinguish forty kinds of a plant for which botanists had one name. When the last speaker dies, she writes, forty facts go with him.
+P2 Anthropologist Ruy Castanho has worked with communities that changed their language within two generations. The names of the plants, he reports, were carried over into the new language, by people who still needed them, and were lost only in those families that had moved to the town. He has known grandchildren who spoke the old language well, having learned it in a classroom, and who could not have told one plant from another.
+Q Based on the texts, how would Castanho most likely respond to Kaye's argument?
++ He would say that such knowledge depends less on the survival of a language than on a way of life in which the knowledge is used.
+- He would say that such knowledge can be saved if the grandchildren of the last speakers are taught the old language in a classroom. || Chính các cháu học trong lớp lại KHÔNG phân biệt được cây.
+- He would say that the number of plants that speakers of a language can distinguish has usually been exaggerated by linguists. || Ông không nghi ngờ con số bốn mươi.
+- He would say that such knowledge is lost when a community changes its language but may be recovered by botanists. || Ông nói tên cây được mang SANG ngôn ngữ mới, không mất.
+E Đổi ngôn ngữ mà còn cần cây thì còn biết; giữ ngôn ngữ mà không dùng cây thì mất: quyết định là LỐI SỐNG.
+K Castanho đưa hai trường hợp: (mất tiếng, còn kiến thức) và (còn tiếng, mất kiến thức). Cặp này tách rời hai thứ mà Kaye gộp làm một.
+#CID H
+P The following text is from Alfred Tennyson's 1860 poem "Tithonus." The speaker is a man to whom the gods have granted eternal life but not eternal youth. The woods decay, the woods decay and fall, / The vapours weep their burthen to the ground, / Man comes and tills the field and lies beneath, / And after many a summer dies the swan. / Me only cruel immortality / Consumes
+Q Based on the text, how does the speaker see himself in comparison with other living things?
++ As shut out from the death that comes to all of them in its time
+- As more fortunate than they are because he has been spared their decay || "cruel immortality / Consumes": ông coi bất tử là độc ác.
+- As responsible for the decay that he sees in the natural world around him || Cây, người, thiên nga tàn theo lẽ tự nhiên.
+- As likely to die, like the swan, after he has lived through many summers || "Me only": riêng ông thì không được chết.
+E Rừng, người, thiên nga đều chết; "Me only" bị sự bất tử gặm mòn: ông bị loại khỏi cái chết mà muôn loài đều có.
+#CID X
+P When a strong earthquake shakes one side of the earth, there is a zone on the other side where its waves ought not to arrive, because the liquid core bends them away. In 1929, instruments in that zone recorded some faint ones. They had been recorded before. Those who noticed them had put them down to scattering, or to the instruments. Inge Lehmann, who kept the records of the Danish stations and knew exactly how far each of her instruments could be trusted, was not satisfied with this. She asked what the earth would have to be like if the faint waves were real, and she found that a small solid core, inside the liquid one, would send waves to precisely those places. Her paper of 1936 had the shortest of titles: it was called "P'."
+Q Which choice best states the main idea of the text?
++ By taking seriously some signals that others had explained away, Lehmann was led to a new picture of the center of the earth.
+- By improving the instruments that others had used, Lehmann was able to record signals that had never been recorded before. || "They had been recorded before": tín hiệu đã có người ghi.
+- By showing that some faint signals had been caused by scattering, Lehmann confirmed that the core of the earth is liquid. || Bà KHÔNG chấp nhận lời giải thích do tán xạ.
+- By recording a strong earthquake on both sides of the earth, Lehmann discovered a zone that waves are unable to reach. || Vùng đó đã được biết từ trước; điều bà tìm ra là lõi rắn bên trong.
+E Người khác đổ cho máy móc; bà tin tín hiệu là thật, và suy ra lõi trong rắn.
+K Câu lật: "was not satisfied with this". Đáp án phải có cả thái độ (tin tín hiệu) lẫn kết quả (lõi trong).
+#COT X
+P Patients who are given a private room recover faster from surgery than patients who share one. Hospital planners have proposed that quiet is the cause. Nurse and researcher Adaeze Obi suspects that something else is at work. In a private room, she observes, nurses are freer to talk with a patient, and a patient is freer to admit that he is in pain. She claims that it is the better reporting of symptoms, and not the quiet, that speeds recovery.
+Q Which finding, if true, would most effectively support Obi's claim over that of the planners?
++ Patients in shared rooms who were taken each day to a private office to speak with a nurse recovered as fast as patients in private rooms, although their own rooms were no quieter than before.
+- Patients in private rooms on a noisy street recovered more slowly than patients in private rooms that faced a garden, although both groups spoke with nurses equally often. || Ủng hộ phe YÊN TĨNH.
+- Patients in private rooms reported more pain than patients in shared rooms, although the operations that the two groups had undergone were equally serious. || Cho thấy họ kể nhiều hơn, chưa nối với việc hồi phục NHANH hơn.
+- Patients in shared rooms who wore earplugs at night slept better than other patients, although they did not speak with nurses any more often. || Nói về giấc ngủ, không có tốc độ hồi phục.
+E Giữ nguyên tiếng ồn, chỉ thêm chỗ nói riêng, mà hồi phục nhanh bằng phòng riêng: việc KỂ BỆNH là nguyên nhân.
+K Hai nguyên nhân luôn đi cùng nhau trong phòng riêng. Cần tình huống TÁCH chúng: có cái này, không có cái kia.
+#COT X
+P "Renascence" is a 1912 poem by Edna St. Vincent Millay. A student claims that the speaker comes to believe that the size of the world depends on the person who perceives it.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "The world stands out on either side / No wider than the heart is wide; / Above the world is stretched the sky,— / No higher than the soul is high."
+- "All I could see from where I stood / Was three long mountains and a wood" || Tầm nhìn bị giới hạn bởi CHỖ ĐỨNG, không phải bởi tâm hồn người nhìn.
+- "Over these things I could not see; / These were the things that bounded me" || Núi rừng vây lấy người nói; thế giới ở đây là bức tường bên ngoài.
+- "But, sure, the sky is big, I said; / Miles and miles above my head" || Ngược lại: trời to sẵn, không phụ thuộc người nhìn.
+E Thế giới rộng bằng trái tim, trời cao bằng tâm hồn: kích thước tùy vào NGƯỜI cảm nhận.
+K Ba câu kia cũng nói về rộng, cao, xa. Hỏi: điều gì QUYẾT ĐỊNH kích thước ấy? Chỉ câu đúng trả lời "heart" và "soul".
+#COQ X
+T Nestlings That Survived, by Number of Eggs Laid
+R Nest|Chicks hatched|Chicks that left the nest|Chicks alive a year later
+R 5 eggs|4.8|4.5|1.6
+R 7 eggs|6.7|5.9|2.1
+R 9 eggs|8.5|7.0|1.4
+P Biologists who studied a small woodland bird wondered why most pairs lay seven eggs when many are able to lay nine. An assistant proposed that nine were simply too many to feed, and that the chicks starved in the nest. The senior biologist agreed that food was the key but thought that the assistant had put the losses in the wrong place. Larger families, she noted, did send more young birds out into the wood. But each of these had been given less to eat, and had left the nest underweight, and it was the winter that presented the bill. Her view is supported by the fact that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ nests of nine eggs sent out 7.0 chicks, compared with 5.9 from nests of seven, but only 1.4 of them were alive a year later, compared with 2.1.
+- nests of nine eggs hatched 8.5 chicks, of which only 7.0 left the nest, while nests of five eggs hatched 4.8, of which 4.5 left the nest. || Mất trong tổ: đây là ý của người PHỤ TÁ.
+- nests of seven eggs had 2.1 chicks alive a year later, which was more than nests of five eggs had and more than nests of nine eggs had. || Cho biết bảy là tốt nhất, nhưng không cho biết chim chết Ở ĐÂU.
+- nests of nine eggs sent out 7.0 chicks, which was more than the 5.9 that were sent out by nests of seven eggs or the 4.5 that were sent out by nests of five. || Chỉ nửa đầu lập luận; thiếu cái giá của mùa đông.
+E Bà nói hai điều: tổ đông gửi ra NHIỀU chim hơn (7,0 > 5,9), nhưng sau mùa đông còn ÍT hơn (1,4 < 2,1).
+K Gạch chân hai vế của bà: "did send more... out" và "the winter presented the bill". Đáp án phải có cả hai cột tương ứng.
+#INF X
+P Conductors of orchestras live a long time. One often quoted study found that the average age at death of famous conductors was seventy-three, at a period when the average for men of their country was under sixty-nine, and it was suggested that waving one's arms about to music must be good for the heart. Perhaps it is. But nobody is a famous conductor at twenty, and very few are at thirty-five. A man who died in a war, or of a childhood illness, is counted in the average for the country, and he cannot possibly be counted in the other. What the study shows, then, may be only that ______
+Q Which choice most logically completes the text?
++ those who die young do not have time to become famous conductors.
+- those who are likely to live a long time are more interested in music than others are. || Không có chi tiết nào nối sức khỏe với sở thích âm nhạc.
+- those who conduct orchestras are less likely than others to be sent to a war. || Ví dụ chiến tranh chỉ để nói người chết trẻ bị tính vào nhóm nào.
+- those who wave their arms about to music have stronger hearts than those who do not. || Đây là lời giải thích mà tác giả nghi ngờ.
+E Muốn vào danh sách nhạc trưởng nổi tiếng phải sống tới tuổi trung niên đã; so họ với cả nước (gồm trẻ chết sớm) là không công bằng.
+K Hỏi: ai được PHÉP có mặt trong từng con số trung bình? Nhóm một đã lọc hết người chết trẻ.
+#INF X
+P A banana sold in a supermarket is almost always a Cavendish, and every Cavendish is a cutting of a cutting of the same plant. It has no seeds. Farmers value this sameness, since fruit that ripens on the same day can be picked, shipped, and sold on a timetable. Until the 1950s, the banana in the shops was a different one, the Gros Michel, which travelled even better and was said to taste better too. A fungus in the soil destroyed it on one plantation after another. The Cavendish was chosen in its place because that fungus could not harm it. A new strain of the fungus now can, and it has reached the Americas. Plant scientists are looking for a resistant variety to take over. To some observers, this seems to be a way of ______
+Q Which choice most logically completes the text?
++ repairing the last disaster while preparing the conditions for the next.
+- returning to a banana that was lost in the 1950s through a lack of care. || Họ tìm giống MỚI kháng bệnh, không quay lại Gros Michel.
+- protecting the fungus from the consequences of its own success. || Ngược hướng; người ta chống nấm.
+- persuading farmers that fruit need not ripen on the same day. || Không ai bàn bỏ tính đồng đều; đó chính là điều vẫn giữ.
+E Thay một giống độc canh bằng một giống độc canh khác: chữa xong lần này thì lại để sẵn cửa cho lần sau.
+K Đoạn đã kể vòng lặp một lần: giống đồng nhất → nấm → thay giống đồng nhất khác → nấm mới. Câu cuối chỉ cần kéo dài vòng lặp.
+#BOU H
+P The tornado that struck the town in 1953 crossed the river twice, which was thought to be impossible, and lifted a grand ______ according to the three people who saw it, the only instrument in the school that had ever been in tune.
++ piano that was,
+- piano, that was || Thiếu dấu phẩy mở cho cụm chen "according to... saw it"; dấu phẩy trước "that" cũng sai.
+- piano that was || Cụm chen kết thúc bằng dấu phẩy sau "it" nên phải được mở bằng dấu phẩy.
+- piano; that was, || Dấu chấm phẩy tách mệnh đề quan hệ khỏi "piano"; câu đổi cấu trúc và lủng củng.
+E "that was, according to..., the only instrument": cụm chen nằm giữa cặp dấu phẩy.
+#BOU X
+P Historians who have studied the guild's accounts agree that it was rich; that it was feared, at least by its own ______ that it did nothing, in the last forty years of its existence, except elect a treasurer.
++ apprentices; and
+- apprentices, and || Các mục trong danh sách được ngăn bằng dấu chấm phẩy; dấu phẩy ở đây làm lệch bậc.
+- apprentices and, || Dấu phẩy sau "and" tách nó khỏi "that it did nothing".
+- apprentices: and || Dấu hai chấm không dùng để ngăn các mục của một danh sách.
+E Ba mục "that it was rich; that it was feared...; and that it did nothing": mục thứ hai có dấu phẩy bên trong nên danh sách dùng dấu chấm phẩy.
+K Nhìn dấu đã có sẵn sau "rich": dấu chấm phẩy. Các mục ngang hàng phải dùng cùng một dấu.
+#BOU X
+P Whoever wrote the anonymous ______ a good deal about the inside of a submarine and nothing whatever about the sea.
++ novel knew
+- novel, knew || "Whoever wrote the anonymous novel" là CHỦ NGỮ; không đặt dấu phẩy giữa chủ ngữ và "knew".
+- novel; knew || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
+- novel, he knew || Thêm "he" thì câu có hai chủ ngữ cho "knew".
+E Cả mệnh đề "Whoever wrote the anonymous novel" làm chủ ngữ của "knew": không dấu.
+K Đổi mệnh đề thành một từ: "She knew a good deal". Không ai viết "She, knew".
+#BOU H
+P Shoelaces come undone in two stages, as a group of engineers showed with a slow-motion camera: the pounding of the foot loosens the ______ the swinging ends, which pull on it like a pair of small whips, do the rest in a few strides.
++ knot, and
+- knot and, || Dấu phẩy phải đứng trước "and", không phải sau.
+- knot || Hai mệnh đề độc lập dính liền, không dấu, không từ nối.
+- knot, || Chỉ dấu phẩy giữa hai mệnh đề độc lập.
+E Sau dấu hai chấm là hai câu đầy đủ: "the pounding... loosens the knot, and the swinging ends... do the rest".
+#FSS H
+P Neither the height of the falls nor the two small islands that divide the water at the top ______ shown on the map that the expedition had been given.
++ were
+- was || Với "neither A nor B", động từ hợp với phần gần nhất: "the two small islands" (số nhiều).
+- is || Số ít, lại lệch thì.
+- being || Không làm động từ chính.
+E "nor the two small islands... were shown": theo chủ ngữ gần, số nhiều.
+#FSS X
+P Having outlived two husbands, a fire, and the newspaper that had twice announced her death, ______ when the mayor arrived with a cake for her hundredth birthday.
++ Mrs. Lindqvist was not easily impressed
+- it was hard to impress Mrs. Lindqvist || Chủ ngữ "it" không phải người đã sống lâu hơn hai đời chồng.
+- Mrs. Lindqvist's reaction was a mild one || "reaction" không sống lâu hơn ai cả; chủ ngữ phải là bà.
+- the mayor found that Mrs. Lindqvist was not easily impressed || Khiến ông thị trưởng thành người đã qua hai đời chồng.
+E Người "Having outlived..." phải là chủ ngữ ngay sau dấu phẩy: "Mrs. Lindqvist".
+K Cẩn thận với sở hữu cách: "Mrs. Lindqvist's reaction" nghe như nói về bà nhưng chủ ngữ là "reaction".
+#FSS H
+P The board recommended that the older of the two tunnels, which had been leaking since the winter before, ______ until the cause could be found.
++ be closed
+- is closed || Sau "recommended that" dùng dạng nguyên mẫu, không chia.
+- was closed || Thành lời kể sự việc đã xảy ra, không phải lời đề nghị.
+- would be closed || "recommended that... would" sai cấu trúc.
+E recommend that + chủ ngữ + động từ nguyên mẫu: "be closed".
+#TRA H
+P Hinges found in Roman houses are made in the same few sizes from Scotland to Syria. Archaeologists once took this as proof that they had all come from a single great workshop. Chemical tests have shown that the iron is local nearly everywhere. ______ what traveled across the empire was not the hinge but the idea of what size a hinge ought to be.
++ It would appear that
+- In the meantime, || Không có hai việc diễn ra song song.
+- In much the same way, || Không có hai việc giống nhau.
+- It was once believed that || Niềm tin cũ là "một xưởng lớn", đã nêu ở câu hai; đây là kết luận mới.
+E Sắt là của từng nơi mà cỡ giống nhau: suy ra thứ lan đi là Ý TƯỞNG về kích cỡ. Câu kết luận cần cụm suy luận.
+#TRA X
+P The first reviews of the opera were savage, and its composer is often pictured as a genius whom his own time could not understand. The box office tells another tale. The opera ran for forty-one performances that spring, and seats for the last of them were sold at twice the printed price. ______ the composer himself believed the reviews. He died within the year, and his last letters speak of nothing but failure.
++ The pity of it is that
+- The proof of it is that || Việc ông tin lời chê không chứng minh vở diễn đắt khách.
+- It follows that || Vé bán đắt không dẫn tới việc ông tin mình thất bại.
+- Much later, || Ông tin lời chê ngay lúc đó ("within the year"), không phải rất lâu sau.
+E Khán giả thích mà ông không biết, chết trong niềm tin mình thất bại: đó là điều ĐÁNG TIẾC.
+K Câu sau trái với dữ kiện vừa nêu, và có giọng buồn. Cụm nối phải mang cả hai.
+#TRA X
+P A rule of the old railway required that a man with a red flag walk ahead of every train that passed through a town. It is quoted nowadays to amuse us, as a specimen of official timidity. We know how fast the trains went, however, and how many people lived beside the line, and we know that in the eleven years before the rule was made, forty-one of them were killed. In the eleven years after it, there were two. ______ we can afford to smile at the man with the flag because of what he did.
++ If anything,
+- Otherwise, || Nếu không có anh ta thì ta KHÔNG cười được: ngược với câu sau.
+- For example, || Không phải ví dụ; là kết luận có phần ngược đời.
+- At first, || Không có trình tự thời gian.
+E Không những không đáng cười, mà ĐÚNG HƠN là ta cười được vì anh ta đã làm tốt: If anything đưa ra cách nói ngược lại và mạnh hơn.
+K "If anything" = "nếu có gì thì là điều ngược lại". Đoạn đi từ "quoted to amuse us" tới lật lại chính tiếng cười đó.
+#SYN X
+N Katharine Payne studied the sounds that elephants make.
+N In 1984, she felt a throbbing in the air near the elephants at a zoo in Oregon.
+N She could not hear any sound when she felt it.
+N She and her colleagues recorded the air near the elephants and played the tape at high speed.
+N Played fast, the tape let them hear calls that had been too low for human ears.
+N Low sounds travel farther than high ones.
+Q The student wants to explain how Payne's impression was shown to be correct. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Payne had felt a throbbing that she could not hear near the elephants at a zoo, and when a recording made there was played at high speed, calls too low for human ears could be heard.
+- Payne, who studied the sounds that elephants make, felt a throbbing in the air near the elephants at a zoo in Oregon in 1984, although she could not hear any sound. || Chỉ có cảm giác ban đầu, chưa có bước chứng minh.
+- Elephants make calls that are too low for human ears, and because low sounds travel farther than high ones, such calls can be heard by elephants that are a long way off. || Suy ra công dụng của tiếng kêu, không nói Payne được xác nhận thế nào.
+- Payne and her colleagues recorded the air near the elephants at a zoo and then played the tape at high speed, a method that they had not used before. || Có phương pháp, thiếu kết quả; "had not used before" không có trong ghi chú.
+E Cần: điều bà cảm thấy + cách kiểm tra + điều nghe được.
+K "was shown to be correct" = linh cảm → phép thử → kết quả khớp. Thiếu một khâu là sai.
+#SYN X
+N The pitcher plant Nepenthes lowii grows on mountains in Borneo, where the soil has little nitrogen.
+N Most pitcher plants get nitrogen from the insects that they catch.
+N The adult pitchers of Nepenthes lowii catch very few insects.
+N Tree shrews lick a sweet liquid from the lids of the pitchers.
+N While they feed, their droppings fall into the pitchers.
+N The plant gets more than half of the nitrogen in its leaves from the droppings.
+Q The student wants to explain how the plant benefits from an animal that it does not catch. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Tree shrews that come to lick the lids of Nepenthes lowii leave droppings in its pitchers, and the plant gets more than half of the nitrogen in its leaves from them.
+- Nepenthes lowii, whose adult pitchers catch very few insects, offers a sweet liquid on the lids of its pitchers, and tree shrews come to lick it. || Con chuột chù được lợi; chưa nói CÂY được gì.
+- Nepenthes lowii grows where the soil has little nitrogen, and most pitcher plants in such places get nitrogen from the insects that they catch. || Nói về côn trùng BỊ bắt và về các loài khác.
+- Nepenthes lowii gets more than half of the nitrogen in its leaves from a source other than insects, of which its adult pitchers catch very few. || Không nhắc con vật nào: "a source other than insects" còn bỏ ngỏ.
+E Con vật (chuột chù cây) + cách cho (phân rơi vào ấm) + lợi ích (hơn nửa lượng nitơ).
+K "how the plant benefits from an animal": đủ ba mảnh là con gì, làm gì, cây được gì.

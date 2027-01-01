@@ -1,0 +1,225 @@
+#WIC M
+P The novelist's publisher kept a file of letters from readers who had found mistakes in her historical romances: a potato in the wrong century, a train that could not have run on a Sunday. She answered each of them by hand, thanked the writer, and promised that the next edition would be corrected. No edition ever was. Asked about this by her nephew, she said that she had no objection to the truth, but that the reader who finds a potato has had a pleasure that she would not dream of taking from the next one. The mistakes, in short, had become ______.
++ deliberate
+- embarrassing || Bà không hề xấu hổ; bà thấy chúng mang lại niềm vui.
+- unnoticed || Độc giả viết thư vì đã nhận ra chúng.
+- dangerous || Không có hại gì được nhắc tới.
+E Biết sai mà cố ý để nguyên cho người sau tìm: thành lỗi CỐ TÌNH.
+#WIC H
+P Garlic has a reputation as a cure for nearly everything, and laboratories have confirmed that one of its compounds kills bacteria in a dish. The compound does not exist in the whole clove. It forms when the clove is crushed, breaks down within hours, and is destroyed almost at once by cooking and by the acid of the stomach. The laboratory result is therefore perfectly sound, and the cook who relies on it is mistaken. Between the dish and the patient lies a series of changes that the reputation of garlic has managed to ______.
++ overlook
+- cause || Các biến đổi là do nghiền, nấu, axit dạ dày, không do danh tiếng của tỏi.
+- explain || Danh tiếng "chữa bách bệnh" không giải thích gì về các biến đổi ấy.
+- reverse || Danh tiếng không làm hợp chất bị phá hủy rồi trở lại như cũ.
+E Người ta tin tỏi chữa bệnh vì BỎ QUA việc hợp chất bị phá hủy trước khi tới cơ thể.
+K "perfectly sound... the cook is mistaken": chỗ nhầm nằm ở khoảng giữa đĩa thí nghiệm và người bệnh, khoảng mà không ai để ý.
+#WIC M
+P In the first years of the telephone, the companies that sold it were troubled by the use to which it was being put. They had advertised it for business: a merchant could send an order, and a doctor could be called in the night. Their own operators reported that most calls were between women who had nothing in particular to say to each other. Circulars were sent out asking customers to keep the line free for serious matters. It took the companies nearly thirty years to understand that what they had been trying to ______ was their product.
++ discourage
+- advertise || Họ quảng cáo việc kinh doanh; cái họ tìm cách dẹp là chuyện trò.
+- invent || Điện thoại đã có rồi.
+- imitate || Không có gì được bắt chước.
+E Họ gửi thư xin khách đừng tán gẫu: NGĂN CẢN đúng thứ mà khách muốn mua.
+#WIC H
+P Two portraits of the same duke hang side by side in the gallery, painted in the same month by different hands. In one, he is every inch a soldier. In the other, he looks like a man who has been told to stand like a soldier and is wondering how much longer it will take. Visitors usually admire the first and smile at the second, and the duke, we are told, felt as they do: he paid for both and hung one of them in a corridor. But his wife kept a copy of the second by her bed. She, at any rate, had no doubt which was the better ______.
++ likeness
+- bargain || Ông trả tiền cho cả hai; giá không phải điều vợ ông quan tâm.
+- uniform || Hai bức đều vẽ cùng tư thế người lính; vấn đề là con người bên trong.
+- disguise || Bức mà bà giữ cho thấy con người thật, ngược với cải trang.
+E Người vợ hiểu ông nhất giữ bức thứ hai: bức ấy GIỐNG ông hơn.
+K Ai là người đánh giá? Người vợ. Điều gì người vợ biết rõ hơn khách xem tranh? Ông thật sự là người thế nào.
+#WIC H
+P Anyone who looks up the recipe for the town's famous gingerbread will find eleven versions, each of them vouched for by a family that has baked it since the seventeenth century. They cannot all be the original. A food historian has shown, by an unkind examination of the spelling, that none of them was written down before 1890. The families are not disturbed. Their grandmothers, they say, never claimed to have the recipe in writing. What had been handed down was the quarrel about whose was the right one, and that, as the court records show, is thoroughly ______.
++ authentic
+- recent || Hồ sơ tòa cho thấy cuộc cãi nhau có từ lâu.
+- settled || Mười một bản, mỗi nhà một ý: chưa ai chịu ai.
+- trivial || Chuyện nhỏ thật, nhưng hồ sơ tòa án được dẫn ra để chứng minh nó CÓ THẬT.
+E Công thức thì không cổ, nhưng cuộc cãi nhau thì có hồ sơ tòa chứng thực: nó mới là thứ CHÍNH GỐC.
+K Cả đoạn hỏi cái gì là "original". Câu cuối trả lời: không phải công thức, mà là cuộc tranh cãi.
+#TSP H
+P The following text is from Oliver Wendell Holmes's 1830 poem "Old Ironsides." The poem was written when the navy planned to break up a famous old warship. Oh, better that her shattered hulk / Should sink beneath the wave; / Her thunders shook the mighty deep, / And there should be her grave; / Nail to the mast her holy flag, / Set every threadbare sail, / And give her to the god of storms, / The lightning and the gale!
+Q Which choice best states the main purpose of the text?
++ To argue that the ship deserves an end that is worthy of her past
+- To argue that the ship is still strong enough to go through a storm || "shattered hulk", "threadbare sail": tàu đã rách nát; bài thơ muốn nó CHÌM trong bão.
+- To describe a storm in which the ship was nearly lost || "Should sink", "Set", "give": là lời thúc giục, không kể chuyện đã qua.
+- To complain that the navy has failed to repair the ship's sails || Buồm rách chỉ là một chi tiết; không có lời đòi sửa.
+E "better that... Should sink... there should be her grave": thà chìm giữa biển, nơi nó từng lừng lẫy, còn hơn bị tháo dỡ.
+#TSP M
+P In the 1850s, a young English painter sat down outside Jerusalem to paint what he saw. He stayed four months, and he counted the olive trees. Critics at home complained that there was no shade in the picture, and no air, and nowhere for the eye to rest. **He replied that there had been none for him, either.** He believed that a painter who improves on a place has painted some other place. His picture is now consulted by botanists, who have been able to identify most of the plants in it.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It presents the painter's defense of a feature of his work that others considered a fault.
+- It presents the painter's regret that conditions had kept him from finishing his work. || Ông không tiếc; ông bảo vệ sự trung thực.
+- It presents a fault that botanists would later find in the painter's work. || Các nhà thực vật dùng tranh vì nó chính xác.
+- It presents the reason for which the painter had decided to travel to Jerusalem. || Lý do đi không được nhắc.
+E Người ta chê không có bóng râm; ông đáp "chỗ đó vốn không có": điều họ cho là lỗi chính là sự trung thực.
+#CTC H
+P1 Some scholars hold that early people began to farm because farming gave them more to eat than hunting and gathering did. Once the advantage had been noticed, they argue, no group that understood it would have gone back.
+P2 The bones of the first farmers are shorter than those of the hunters who came before them, and their teeth are worse. Archaeologist Lena Ostrow suggests that farming fed more people on the same land but fed each of them less well. As a village grew, she writes, there were soon too many mouths for the old way of life, and the door that had led into farming could not be opened from the inside.
+Q Based on the texts, on which point would Ostrow and the scholars in Text 1 most likely agree?
++ Groups that had taken up farming did not return to hunting and gathering.
+- Groups that had taken up farming ate better than groups that lived by hunting and gathering. || Ostrow nói ngược lại: xương ngắn hơn, răng xấu hơn.
+- Groups took up farming because they had noticed the advantage that it would give them. || Chỉ các học giả ở Text 1 nói vậy.
+- Groups took up farming only after there were too many people to be fed in any other way. || Ostrow nói quá đông là KẾT QUẢ khi làng lớn lên, và Text 1 không nhắc tới.
+E Text 1: "no group... would have gone back". Text 2: cửa "could not be opened from the inside". Khác lý do, cùng kết quả: không quay lại.
+K Câu hỏi "agree" cần điểm chung, không phải lập trường riêng. Dịch hình ảnh cánh cửa ra nghĩa thường trước khi chọn.
+#CID M
+P The following text is from John Keats's 1819 poem "La Belle Dame sans Merci." O what can ail thee, knight-at-arms, / Alone and palely loitering? / The sedge has wither'd from the lake, / And no birds sing.
+Q Based on the text, what does the speaker find strange about the knight?
++ That he looks unwell and lingers by himself in a place that has nothing to keep him there
+- That he has come to hunt at a time of year when all of the birds have left the lake || Không có gì nói hiệp sĩ đi săn.
+- That he has lost his way while he was riding alone beside a lake || "loitering": thơ thẩn, không phải lạc đường.
+- That he is singing in a place where not even the birds have anything to sing about || Hiệp sĩ không hát; chỉ nói chim không hót.
+E "palely" (xanh xao), "Alone... loitering" (một mình vẩn vơ), cảnh hồ tàn úa không tiếng chim: có gì mà ở lại đó?
+#CID H
+P The pages of a medieval book were made of the skin of calves or sheep, and a large Bible might require two hundred animals. It was not unusual for a monastery to scrape the ink from an old book and write a new one in its place. Scholars once spoke of this as vandalism. The scraped books that have been recovered with the help of special light include works of mathematics and philosophy that are found nowhere else. It has lately been pointed out, however, that the books that nobody scraped are mostly gone, having been lost, burned, or cut up to line shoes. Those that were scraped went on being used, and were looked after, for the sake of what had been written on top.
+Q Which choice best states the main idea of the text?
++ A practice that seemed to destroy old writings turned out to be a reason for which some of them survived.
+- A practice that seemed to destroy old writings was less common in monasteries than scholars once supposed. || "It was not unusual": khá phổ biến.
+- A practice that made it possible to produce more books was abandoned because it was thought to be vandalism. || Các học giả ĐỜI SAU gọi vậy; không ai bỏ việc vì thế.
+- A practice that was meant to save animals resulted in the loss of works of mathematics and philosophy. || Các tác phẩm ấy được TÌM LẠI nhờ trang cạo; và lý do là tiết kiệm da, không phải cứu thú.
+E Sách bị cạo vẫn được giữ gìn vì chữ mới bên trên; sách không cạo thì mất: cạo đi lại hóa ra CỨU được.
+K "however" đánh dấu chỗ lật: trước nó là "vandalism", sau nó là "looked after".
+#COT H
+P Children who are read to every evening know more words when they start school. Psychologist Farid Nassar claims that the words in the books matter less than the conversation that the books start. A parent who stops to ask what the bear will do next, he says, is teaching more than one who reads beautifully to the end.
+Q Which finding, if true, would most directly support Nassar's claim?
++ Children whose parents read them one book and talked about it learned more new words than children whose parents read them three books without stopping.
+- Children whose parents read them three books every evening learned more new words than children whose parents read them one. || Nhiều sách hơn thì tốt hơn: ủng hộ "the words in the books".
+- Children whose parents read beautifully asked to be read to more often than other children did. || Nói về việc thích nghe, không đo số từ học được.
+- Children whose parents talked with them a great deal had usually begun to speak at an earlier age. || Không có sách; và là tuổi biết nói, không phải từ mới nhờ đọc.
+E Ít chữ hơn (một quyển) mà có TRÒ CHUYỆN thì học nhiều hơn ba quyển đọc một mạch.
+#COT M
+P "Recessional" is an 1897 poem by Rudyard Kipling that was written for a celebration of the British Empire. A student claims that the poem warns that the power of the empire will pass away.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Far-called, our navies melt away; / On dune and headland sinks the fire: / Lo, all our pomp of yesterday / Is one with Nineveh and Tyre!"
+- "God of our fathers, known of old, / Lord of our far-flung battle-line" || Lời gọi Chúa và nhắc đạo quân trải rộng: nói về sức mạnh, không nói nó mất đi.
+- "If, drunk with sight of power, we loose / Wild tongues that have not Thee in awe" || Lo về sự kiêu ngạo, chưa nói quyền lực sẽ tàn.
+- "Lord God of Hosts, be with us yet, / Lest we forget—lest we forget!" || Lời cầu xin đừng quên; không nhắc đế quốc suy tàn.
+E Hải quân "melt away", vinh quang hôm qua thành như Nineveh và Tyre, hai thành phố cổ đã mất.
+#COQ H
+T Average Number of Mistakes in a Page of Typing
+G line
+R Hour of work|With no breaks|With a five-minute break each hour
+R 1st|4|4
+R 2nd|5|4
+R 3rd|9|5
+R 4th|16|5
+P An office manager did not want to give her typists a break every hour. She had watched them for a morning, she said, and for the first two hours the breaks had made hardly any difference. A consultant did not dispute this. He asked her to look at the rest of the morning. Tiredness, he told her, does not grow by the same amount every hour; it waits, and then it comes all at once. The record of the typists who had been given no breaks shows what he meant: ______
+Q Which choice most effectively uses data from the graph to complete the text?
++ their mistakes rose by only 1 a page from the first hour to the second, but by 7 from the third hour to the fourth.
+- in the fourth hour, they made 16 mistakes a page, while typists who had been given breaks made only 5. || So hai nhóm trong một giờ; không cho thấy mệt tăng KHÔNG ĐỀU qua các giờ.
+- their mistakes rose from 4 a page in the first hour to 16 in the fourth, which is an average of 4 more in each hour. || Lấy trung bình làm mất đúng điều cần nói: lúc đầu ít, sau vọt lên.
+- in the second hour, they made 5 mistakes a page, while typists who had been given breaks made 4. || Đây là điều người quản lý đã thấy.
+E "waits, and then... all at once": bước tăng đầu nhỏ (4→5: 1), bước cuối lớn (9→16: 7).
+K Cần so sánh hai MỨC TĂNG trong cùng một đường, không so hai đường với nhau.
+#INF H
+P Sponges have no brain, no nerves, and no muscles, and for a long time they were believed not to move. Then researchers filmed some of them for several weeks on the floor of a cold northern sea and left the camera to take one picture an hour. When the pictures were run together, the sponges could be seen to creep along. They cover a few centimeters in a month. Divers had visited the same sponges many times, and had written in their notes that they stayed where they were. The divers had looked carefully, and there was nothing wrong with their eyes. They had simply ______
+Q Which choice most logically completes the text?
++ not looked for long enough at a time for the movement to be seen.
+- not known that an animal without muscles is unable to move. || Ngược: bọt biển không có cơ mà vẫn di chuyển.
+- looked at the sponges only when there was no camera beside them. || Camera không làm bọt biển di chuyển.
+- written down what they saw in notes that nobody took the trouble to read. || Vấn đề là ghi SAI thực tế, không phải không ai đọc.
+E Vài xăng-ti-mét một tháng: nhìn vài phút thì không thấy; ảnh chụp nhiều tuần ghép lại mới thấy.
+#INF H
+P A café in a railway station raised the price of its coffee by half and expected to lose customers. It lost very few. Encouraged, the owner raised the price at his other café, which stands in a street with five more, and within a month it was nearly empty. He complained that people in the station must be richer. But the customers were largely the same people, who passed through the one on their way to the other. What differed was not what they could pay but ______
+Q Which choice most logically completes the text?
++ how easily they could go somewhere else.
+- how much they enjoyed the taste of the coffee. || Đoạn không nhắc cà phê hai nơi khác vị.
+- how well they knew the owner of the café. || Cùng một chủ, cùng khách.
+- how much they earned in the course of a month. || "largely the same people": thu nhập như nhau, đây là ý bị bác bỏ.
+E Ở ga chỉ có một quán; ngoài phố có năm quán khác: khác nhau ở chỗ DỄ ĐI NƠI KHÁC hay không.
+#BOU M
+P The bagpipe is usually thought of as a Scottish ______ it was played in the Middle East and across most of Europe long before it is known to have reached Scotland.
++ instrument, but
+- instrument, || Hai câu độc lập chỉ có dấu phẩy.
+- instrument but, || Dấu phẩy đặt sai chỗ: phải đứng trước "but".
+- instrument || Hai câu dính liền.
+E Hai mệnh đề độc lập, ý trái nhau: dấu phẩy + but.
+#BOU H
+P The sitar has as many as thirteen strings that the player hardly ever ______ vibrate by themselves when a note to which they are tuned is played on one of the others, and it is they that give the instrument its shimmer.
++ touches; they
+- touches, they || Hai câu độc lập chỉ có dấu phẩy.
+- touches they || Hai câu dính liền.
+- touches; and they, || Dấu phẩy sau "they" cắt chủ ngữ khỏi "vibrate".
+E "strings that the player hardly ever touches" hết một câu; "they vibrate by themselves" là câu mới: dấu chấm phẩy.
+#BOU M
+P Nobody at the auction knew who the small woman in the third row ______ had bought the whole collection by noon, and when she gave her name to the clerk, he asked her to spell it.
++ was. She
+- was, she || Hai câu độc lập chỉ có dấu phẩy.
+- was she || Hai câu dính liền, và dễ đọc nhầm thành câu hỏi.
+- was? She || "Nobody... knew who the woman was" là câu kể, không phải câu hỏi.
+E Câu đầu là câu trần thuật có câu hỏi gián tiếp bên trong: kết thúc bằng dấu chấm.
+#BOU M
+P Ogham, the earliest writing that is known in Ireland, was cut along the edges of standing ______ most of the inscriptions are names, and most of them are read from the bottom up.
++ stones;
+- stones, || Chỉ dấu phẩy giữa hai câu độc lập.
+- stones || Hai câu dính liền.
+- stones, which || "which most of the inscriptions are names" sai cấu trúc.
+E Hai câu độc lập liên quan nhau, không có từ nối: dấu chấm phẩy.
+#FSS M
+P The smell of the chestnuts that the old man sells outside the two theaters ______ people into buying them before they have had time to look at the price.
++ tempts
+- tempt || Chủ ngữ là "The smell" (số ít), không phải "chestnuts" hay "theaters".
+- have tempted || Số nhiều, không hợp "The smell".
+- tempting || Không phải động từ chính.
+E Bỏ "of the chestnuts that... theaters": "The smell tempts people".
+#FSS H
+P Built to last for five years and still in use after sixty, ______ has been painted so many times that its doors no longer close.
++ the temporary school
+- students at the temporary school say that it || Học sinh không được "built to last".
+- the town's affection for the temporary school || "affection" không được xây.
+- there is a temporary school that || "there" không phải vật được xây.
+E Vật "Built to last for five years" phải đứng ngay sau dấu phẩy: "the temporary school".
+#FSS H
+P By 1900, the town ______ three new bridges, and it was preparing to build a fourth when somebody asked where the road on the other side was supposed to go.
++ had built
+- has built || Mốc "By 1900" ở quá khứ, không dùng hiện tại hoàn thành.
+- builds || Hiện tại đơn lệch thì.
+- will have built || Tương lai hoàn thành trái với "was preparing".
+E "By 1900" + việc đã xong trước một mốc quá khứ: had built.
+#TRA M
+P The magician Jean-Eugène Robert-Houdin began his career as a maker of clocks. He had sent for a book about clockmaking, and the bookseller wrapped up the wrong volume, which was about conjuring. ______ he did not give up his first trade when he took to the stage. Many of his best-known tricks were done by clockwork.
++ Even so,
+- As a result of this, || Chuyện gói nhầm sách không làm ông GIỮ nghề cũ; nó đẩy ông sang nghề mới.
+- In the same way, || Không có hai việc giống nhau.
+- To begin with, || Không mở đầu danh sách nào.
+E Chuyển sang ảo thuật nhưng VẪN không bỏ nghề đồng hồ: Even so.
+#TRA H
+P When the museum let visitors vote on which painting to clean first, it expected them to choose the most famous. They chose a small picture of a dog. Curators were at first inclined to treat this as a joke. ______ cleaning revealed, in the lower corner, under three layers of brown varnish, a signature that they had been looking for since 1911.
++ They were less amused when
+- They were therefore not surprised when || Họ coi là trò đùa, nên chữ ký hẳn làm họ ngạc nhiên.
+- This was in spite of the fact that || Việc coi là trò đùa xảy ra TRƯỚC khi làm sạch, không thể "bất chấp" điều chưa biết.
+- They had said as much when || Họ chưa từng nói gì về chữ ký trên bức tranh này.
+E Từ coi là trò đùa sang giật mình: kết quả làm sạch khiến họ HẾT CƯỜI.
+K "at first inclined to treat this as a joke" báo trước một thay đổi thái độ về sau.
+#TRA H
+P Chestnut trees once made up a quarter of the forest in the eastern United States. A disease that arrived around 1900 killed nearly all of them. The roots, which the disease does not harm, go on sending up shoots, and the shoots grow for some years until they are tall enough to be infected, and then they die too. ______ the tree is not extinct. But it has been a long time since anyone could stand in the shade of one.
++ Strictly speaking,
+- For this reason alone, || Việc chồi chết đi không phải lý do cây không tuyệt chủng.
+- By comparison, || Không có loài khác để so.
+- In the meantime, || Không có hai việc diễn ra song song.
+E Xét ĐÚNG NGHĨA thì chưa tuyệt chủng (rễ còn sống), nhưng thực tế coi như mất: câu "But" sau đó xác nhận.
+#SYN H
+N Many people tap their feet to a metronome without difficulty.
+N Sixteen people were asked to tap along with a metronome that kept changing its speed.
+N Pairs of people were asked to tap along with each other, with no metronome.
+N The pairs stayed closer together than the single tappers stayed to the metronome.
+N Each member of a pair kept adjusting to the other.
+Q The student wants to explain why the pairs were more successful. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Two people who tapped with each other stayed closer together than people stayed to a changing metronome, because each of the two kept adjusting to the other.
+- Two people who tapped with each other, with no metronome, stayed closer together than sixteen people stayed to a metronome that kept changing its speed. || Nêu kết quả, chưa nêu LÝ DO.
+- Many people tap their feet to a metronome without difficulty, but it is harder to do so when the metronome keeps changing its speed. || Chỉ nói về máy nhịp, không nói về cặp đôi.
+- Each of two people who were tapping with each other kept adjusting to the other, while neither of them had a metronome. || Có cơ chế nhưng không nói họ thành công HƠN.
+E "why... more successful" cần cả hai: cặp đôi khớp nhau hơn + vì cả hai cùng điều chỉnh (máy nhịp thì không).
+#SYN M
+N The maned wolf lives in the grasslands of South America.
+N It is not a wolf, and it is not a fox.
+N It has very long legs, which help it see over tall grass.
+N About half of its food is fruit.
+N One fruit that it eats is known as the wolf apple.
+N The seeds of the wolf apple grow well after they have passed through the animal.
+Q The student wants to show how the animal and the plant help each other. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The maned wolf feeds on the wolf apple, whose seeds grow well after they have passed through the animal.
+- The maned wolf, which is neither a wolf nor a fox, eats a fruit that is known as the wolf apple. || Chỉ có lợi cho con vật.
+- The maned wolf has long legs, which help it see over the tall grass of South America. || Không liên quan tới cây.
+- About half of the food that the maned wolf eats is fruit, and its home is the grasslands of South America. || Không nói cây được lợi gì.
+E "help each other": thú được ăn quả, cây được phát tán hạt mọc tốt.

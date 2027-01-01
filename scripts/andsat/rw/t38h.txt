@@ -133,7 +133,7 @@ Q Which choice most logically completes the text?
 E Cả ba cùng một lỗi khó trùng → cùng bắt nguồn từ một bản đã SAI ở dòng ấy; không ai lấy từ bản còn đúng.
 K Áp dụng đúng quy tắc đã nêu: lỗi chung hiếm → nguồn chung. Nguồn chung ấy đã có lỗi rồi.
 #BOU X
-P There are, the old teacher used to say, only two mistakes that a beginner can ______ playing too fast and stopping; she had made both, she added, and had been forgiven for neither.
+P There are, the old teacher used to say, only two mistakes that a beginner can ______ playing too fast and stopping; she had made both, she added, and had been forgiven for neither. It was the nearest that she ever came to praising a pupil.
 + make:
 - make, || Danh sách hai lỗi cần được giới thiệu bằng dấu hai chấm sau câu đầy đủ.
 - make; || Sau dấu chấm phẩy phải là câu độc lập; "playing too fast and stopping" chỉ là cụm danh từ.
@@ -149,14 +149,14 @@ P The ship's carpenter, whose diary is the only record of the mutiny by a man wh
 E "The ship's carpenter, [whose diary is...], notes that...": đóng phần chen bằng dấu phẩy.
 K Hỏi: ai "notes"? "The ship's carpenter". Mọi thứ ở giữa là phần chen.
 #BOU H
-P Tardigrades, animals smaller than a grain of sand, have been frozen, boiled, and sent into space without a ______ of these trials, though, prepares them for being stepped on by a snail.
+P Tardigrades, animals smaller than a grain of sand, have been frozen, boiled, and sent into space without a ______ of these trials, though, prepares them for being stepped on by a snail. Scientists who admire them tend to leave this out.
 + suit; none
 - suit, none || Dấu phẩy không nối được hai câu độc lập.
 - suit none || Hai câu dính liền.
 - suit; none, || Dấu phẩy sau "none" cắt nó khỏi cụm "of these trials".
 E Hai câu độc lập đối ý ("though"): dấu chấm phẩy.
 #BOU X
-P The critic who wrote that the play would be forgotten in a week, and the producer who, believing her, closed it after four ______ lived long enough to see it performed in thirty languages.
+P The critic who wrote that the play would be forgotten in a week, and the producer who, believing her, closed it after four ______ lived long enough to see it performed in thirty languages. They met at one of them and were careful not to sit together.
 + nights, both
 - nights both || Phần chen ", and the producer who... closed it after four nights" mở bằng dấu phẩy phải đóng lại trước "both lived".
 - nights; both || Dấu chấm phẩy cắt chủ ngữ ghép khỏi động từ "lived".
@@ -164,7 +164,7 @@ P The critic who wrote that the play would be forgotten in a week, and the produ
 E "The critic who..., and the producer who..., both lived": dấu phẩy đóng cụm thứ hai.
 K Chủ ngữ là hai người, mỗi người kéo theo một mệnh đề dài. Động từ chung là "both lived".
 #FSS X
-P Few of the letters, none of which ______ been opened in a hundred years, turned out to contain anything more remarkable than complaints about the weather.
+P Few of the letters, none of which ______ been opened in a hundred years, turned out to contain anything more remarkable than complaints about the weather. The weather had been, it must be said, unusually bad. One writer devoted three pages to a single week of rain and then apologized for having no news.
 + had
 - have || Câu chính ở quá khứ ("turned out"): việc chưa mở xảy ra trước đó, cần "had".
 - having || Không phải động từ chia thì.
@@ -172,7 +172,7 @@ P Few of the letters, none of which ______ been opened in a hundred years, turne
 E Chưa ai mở cho tới lúc ấy, TRƯỚC khi "turned out" → quá khứ hoàn thành "had been opened".
 K Hai mốc quá khứ: mở ra (turned out) và một trăm năm trước đó. Mốc sớm hơn dùng "had".
 #FSS X
-P The astronomer insisted that her assistant's name ______ first on the paper, since it was he who had noticed the faint line on the photograph.
+P The astronomer insisted that her assistant's name ______ first on the paper, since it was he who had noticed the faint line on the photograph. The journal told her that this was not the custom. She replied that neither was finding a new planet, and the editor gave way.
 + be printed
 - was printed || Sau "insisted that" (đòi hỏi) dùng động từ nguyên mẫu: "be printed".
 - is printed || Thì hiện tại đơn không diễn tả yêu cầu.
@@ -180,7 +180,7 @@ P The astronomer insisted that her assistant's name ______ first on the paper, s
 E "insisted that + chủ ngữ + động từ nguyên mẫu": thể giả định.
 K "insist" có hai nghĩa. Khẳng định một sự thật: chia thì bình thường. Đòi hỏi việc phải làm: động từ nguyên mẫu. Ở đây bà ĐÒI.
 #FSS H
-P Trained to find truffles and later lent to a museum, where she discovered beetles in a wooden statue that three experts had declared to be sound, ______
+P Trained to find truffles and later lent to a museum, where she discovered beetles in a wooden statue that three experts had declared to be sound, ______ She inspects the building every Monday and has so far found two more statues, a piano, and somebody's lunch.
 + the dog has been given a badge and a key to the front door.
 - a badge and a key to the front door have been given to the dog. || Huy hiệu và chìa khóa không được huấn luyện.
 - the museum has given the dog a badge and a key to its front door. || Bảo tàng không được "trained" hay "lent".

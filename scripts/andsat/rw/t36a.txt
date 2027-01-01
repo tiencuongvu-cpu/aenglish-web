@@ -139,7 +139,7 @@ P The jet stream, a river of fast wind six miles above the ground, was described
 - Ooishi. Who || "Who published..." không phải câu đầy đủ ở đây.
 E Tên riêng đã xác định người đó; "who published..., and who was read..." là phần bổ sung: dấu phẩy.
 #BOU X
-P What the restorers had taken for a shadow in the corner of the painting was, they now ______ a dog, which a later owner, who disliked dogs, had paid somebody to cover.
+P What the restorers had taken for a shadow in the corner of the painting was, they now ______ a dog, which a later owner, who disliked dogs, had paid somebody to cover. The animal turned out to be the best thing in it.
 + realized,
 - realized || "they now realized" là phần chen: đã mở bằng dấu phẩy thì phải đóng.
 - realized; || Dấu chấm phẩy cắt "was" khỏi bổ ngữ "a dog".
@@ -147,7 +147,7 @@ P What the restorers had taken for a shadow in the corner of the painting was, t
 E "What... was, [they now realized], a dog": phần chen giữa "was" và "a dog" cần đủ hai dấu phẩy.
 K Nhấc "they now realized" ra: "What... was a dog". Câu còn nguyên, tức là phần chen.
 #BOU X
-P The two sisters agreed about almost nothing: the elder thought that the house should be sold, that the piano was worthless, and that their father had been a ______ the younger had already moved back in.
+P The two sisters agreed about almost nothing: the elder thought that the house should be sold, that the piano was worthless, and that their father had been a ______ the younger had already moved back in. They have shared the kitchen ever since, and each of them keeps her own salt.
 + fool;
 - fool, || Nối thêm câu độc lập mới bằng dấu phẩy là sai; danh sách đã khép bằng "and that...".
 - fool: || Dấu hai chấm thứ hai sai: câu sau không giải thích cho "fool", và trong câu đã có một dấu hai chấm.
@@ -162,14 +162,14 @@ P Foraminifera, single-celled creatures whose shells cover much of the ocean flo
 - geologists for, the || Dấu phẩy đứng sai chỗ: phải đứng trước liên từ "for".
 E "for" (= vì) là liên từ nối hai câu độc lập: dấu phẩy đứng trước nó.
 #FSS H
-P The choir's repertoire, which includes spirituals, work songs, and two anthems written for it by former members, ______ over the years to reflect the changing tastes of its audience.
+P The choir's repertoire, which includes spirituals, work songs, and two anthems written for it by former members, ______ over the years to reflect the changing tastes of its audience. Its oldest singer still prefers the songs that she learned in her first year, and she makes sure that one is always included.
 + has grown
 - have grown || Chủ ngữ là "repertoire" (số ít), không phải danh sách các bài.
 - growing || Không phải động từ chia thì; câu thiếu động từ chính.
 - to grow || Động từ nguyên mẫu không làm động từ chính được.
 E "The choir's repertoire... has grown": số ít.
 #FSS X
-P The company had expected every member of the laboratory to support its letter to the newspapers. Not only ______ to sign the letter, but she also persuaded two of her colleagues to take their names off it.
+P The company had expected every member of the laboratory to support its letter to the newspapers. Not only ______ to sign the letter, but she also persuaded two of her colleagues to take their names off it. The letter appeared with four names instead of seven.
 + did the chemist refuse
 - the chemist refused || "Not only" đứng đầu câu đòi đảo ngữ.
 - the chemist did refuse || Vẫn chưa đảo trợ động từ lên trước chủ ngữ.
@@ -177,7 +177,7 @@ P The company had expected every member of the laboratory to support its letter 
 E "Not only" mở câu: trợ động từ + chủ ngữ + động từ: "did the chemist refuse".
 K Đảo ngữ tiếng Anh hiện đại đảo TRỢ động từ. Động từ thường thì mượn "did".
 #FSS H
-P Church records burn, and towers are rebuilt, but bells are often simply hung up again. To judge the age of a bell, which seldom bears a date, ______
+P Church records burn, and towers are rebuilt, but bells are often simply hung up again. To judge the age of a bell, which seldom bears a date, ______ The method is seldom wrong by more than fifty years. It requires a ladder, a steady hand, and no fear of pigeons.
 + experts compare the shape of its rim with those of bells whose age is known.
 - the shape of its rim is compared with those of bells whose age is known. || "the shape" không phải người xét đoán tuổi chuông.
 - its rim has a shape that can be compared with those of other bells. || "its rim" không xét đoán được.

@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Adebayo's claim?
 - People took longer to solve puzzles in which the first idea that occurred to most of them had to be discarded, whether or not they spoke aloud. || Cho thấy loại câu đố ấy khó hơn, không cho thấy nói to gây hại.
 E Nhận định có hai phần: hại ở loại phải bỏ giả định sai VÀ chỉ ở loại ấy. Cần kết quả khác nhau giữa hai loại.
 #COT X
-P "Dover Beach" is an 1867 poem by Matthew Arnold. A student claims that the speaker turns to another person for faithfulness precisely because he finds none of the world's apparent promise to be real.
+P "Dover Beach" is an 1867 poem by Matthew Arnold. A student claims that the speaker turns to another person for faithfulness precisely because he finds none of the world's apparent promise to be real. The two of them are standing at a window above the sea at night.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Ah, love, let us be true / To one another! for the world, which seems / To lie before us like a land of dreams, / So various, so beautiful, so new, / Hath really neither joy, nor love, nor light"
 - "And we are here as on a darkling plain / Swept with confused alarms of struggle and flight, / Where ignorant armies clash by night." || Thế giới tối tăm, nhưng không có lời kêu gọi ai chung thủy, cũng không có vẻ hứa hẹn bề ngoài.
@@ -121,35 +121,35 @@ Q Which choice most logically completes the text?
 - the largest houses had been built by people who came from the distant volcano. || Không có chứng cứ nào về nguồn gốc người ở; việc trao đổi hàng đủ giải thích.
 E Loại trừ: không sắc hơn, không dùng khác, đá gần không cạn. Còn lại: nó nằm ở nhà lớn, tức là dấu hiệu địa vị.
 #BOU X
-P The astronomer had asked for one clear night, and she was given ______ by the time the clouds came in on the tenth, she had photographed the object so often that she could have drawn it from memory.
+P The astronomer had asked for one clear night, and she was given ______ by the time the clouds came in on the tenth, she had photographed the object so often that she could have drawn it from memory. The rest of the week was cloudy, and she did not mind at all.
 + nine;
 - nine, || Lỗi comma splice.
 - nine || Thiếu dấu; người đọc sẽ hiểu nhầm "nine by the time".
 - nine, and, || Dấu phẩy sau "and" cắt sai khi không có phần chèn đóng lại.
 E Mệnh đề sau là "by the time..., she had photographed...": độc lập, nên cần chấm phẩy.
 #BOU X
-P Critics who call the novel plotless are not wrong, but they have mistaken a decision for a ______ nothing happens to the two sisters because, as the author tells us on the first page, everything already has.
+P Critics who call the novel plotless are not wrong, but they have mistaken a decision for a ______ nothing happens to the two sisters because, as the author tells us on the first page, everything already has. The reader is meant to watch two people live among the consequences.
 + defect:
 - defect, || Lỗi comma splice.
 - defect || Thiếu dấu giữa hai mệnh đề độc lập.
 - defect that || "a defect that nothing happens" làm hỏng nghĩa và cấu trúc.
 E Phần sau giải thích vì sao sự thiếu cốt truyện là chủ ý: hai chấm.
 #BOU X
-P The question that the inspectors kept returning to, and that nobody in the control room, however ______ was why the alarm had been switched off eleven minutes before the pressure began to rise.
+P The question that the inspectors kept returning to, and that nobody in the control room, however ______ was why the alarm had been switched off eleven minutes before the pressure began to rise. The switch had been found in the wrong position by a cleaner, who had written down the time.
 + experienced, could answer,
 - experienced could answer, || "however experienced" là phần chèn, phải đóng bằng dấu phẩy.
 - experienced, could answer || Cụm "and that nobody... could answer" mở bằng phẩy nên phải đóng trước "was".
 - experienced could answer || Thiếu cả hai dấu phẩy đóng.
 E Hai phần chèn lồng nhau: ", however experienced," và ", and that nobody... could answer,". Bỏ hết: "The question... was why...".
 #BOU X
-P Of the four mountains that the expedition had hoped to climb, two were closed by ______ a third turned out, when the fog lifted, to be a mere shoulder of the fourth.
+P Of the four mountains that the expedition had hoped to climb, two were closed by ______ a third turned out, when the fog lifted, to be a mere shoulder of the fourth. The climbers went home with one summit, several photographs of fog, and a correction to the map.
 + snow, and
 - snow, || Hai mệnh đề độc lập chỉ nối bằng phẩy: comma splice.
 - snow and, || Dấu phẩy phải đứng trước "and".
 - snow; and, || Dấu phẩy sau "and" tách nó khỏi chủ ngữ "a third".
 E "two were closed by snow" và "a third turned out... to be...": hai mệnh đề độc lập nối bằng phẩy + and.
 #FSS X
-P Among the papers that the poet's sister left to the library ______ a list of the books that he had borrowed from her and never returned, with the date on which she had asked for each of them back.
+P Among the papers that the poet's sister left to the library ______ a list of the books that he had borrowed from her and never returned, with the date on which she had asked for each of them back. The last date is two weeks before his death.
 + is
 - are || Chủ ngữ đứng SAU động từ: "a list", số ít; "papers" thuộc cụm giới từ.
 - were || Số nhiều.

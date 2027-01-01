@@ -84,7 +84,7 @@ Q Which finding, if true, would most directly support Aubert's claim?
 - People who walked by the chairs were more likely to be carrying bags than people who sat on them. || Không cho biết chuyện gì xảy ra SAU khi ngồi.
 E Cần cho thấy người ngồi nghỉ xong thì đi mua tiếp nhiều hơn.
 #COT M
-P "Sonnet 18" is a 1609 poem by William Shakespeare that is addressed to a young person. A student claims that the speaker believes that his poem will keep the young person alive in people's minds.
+P "Sonnet 18" is a 1609 poem by William Shakespeare that is addressed to a young person. A student claims that the speaker believes that his poem will keep the young person alive in people's minds. It begins by comparing that person to a warm and pleasant day, and it finds that the day is not as good.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "So long as men can breathe or eyes can see, / So long lives this, and this gives life to thee."
 - "Shall I compare thee to a summer's day? / Thou art more lovely and more temperate" || Khen người ấy, không nói về bài thơ.
@@ -122,49 +122,49 @@ Q Which choice most logically completes the text?
 E Hai bằng chứng, hai việc: bể VUÔNG thì mắc góc, nên thành tròn chống mắc kẹt; bơm HỎNG thì chìm, nên dòng nước chống chìm.
 K Ghép từng bằng chứng với từng bộ phận trước khi đọc đáp án; bẫy chính là câu đảo thứ tự.
 #BOU E
-P My sister's first word was not "mother" or ______ was "more," and she was pointing at the soup.
+P My sister's first word was not "mother" or ______ was "more," and she was pointing at the soup. My mother wrote it in a small book, along with the date, the time, and the name of the vegetable. My sister is a cook now.
 + "father." It
 - "father," it || Hai câu độc lập nối bằng dấu phẩy: comma splice.
 - "father" it || Thiếu dấu câu giữa hai câu.
 - "father," and, it || Dấu phẩy sau "and" sai.
 E "It was 'more'..." là câu mới: dùng dấu chấm.
 #BOU M
-P The iguana, which looks as if it had been ______ for most of the day on a warm branch and does nothing at all.
+P The iguana, which looks as if it had been ______ for most of the day on a warm branch and does nothing at all. It is not being lazy. It needs the heat of the sun to digest its leaves, and a cold one can hardly move at all.
 + carved, lies
 - carved lies || Mệnh đề "which..." mở bằng phẩy thì phải đóng bằng phẩy.
 - carved; lies || Chấm phẩy không được tách chủ ngữ với động từ.
 - carved, and lies || "and" làm "The iguana" mất động từ chính.
 E "which looks as if it had been carved" chen giữa hai dấu phẩy; câu chính: "The iguana lies ... on a warm branch".
 #BOU M
-P Before the drawbridge can be raised, two things must ______ bell has to ring for a full minute, and a guard has to walk across and back.
+P Before the drawbridge can be raised, two things must ______ bell has to ring for a full minute, and a guard has to walk across and back. Then a red light comes on for the cars. Ducks are not included in the rule, and they seem to know it.
 + happen: a
 - happen a || Thiếu dấu để mở phần giải thích.
 - happen, a || Hai mệnh đề độc lập chỉ nối bằng phẩy: comma splice.
 - happen: and a || "and" thừa ngay sau dấu hai chấm.
 E "two things must happen" trọn vẹn, rồi kể ra hai việc: dấu hai chấm.
 #BOU H
-P The lightning rod does not keep lightning away from a ______ gives it an easier way to the ground, which is not at all the same thing.
+P The lightning rod does not keep lightning away from a ______ gives it an easier way to the ground, which is not at all the same thing. A thick wire carries the electricity down the wall and into the soil, and the building is left alone.
 + house; it
 - house, it || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
 - house it || Thiếu dấu câu giữa hai mệnh đề.
 - house; and it, || Dấu phẩy sau "it" tách chủ ngữ khỏi động từ "gives".
 E "it gives it an easier way..." là mệnh đề độc lập: chấm phẩy.
 #FSS E
-P The keys to the old hotel, which nobody has used since 1970, ______ still hanging behind the desk in the order of the rooms.
+P The keys to the old hotel, which nobody has used since 1970, ______ still hanging behind the desk in the order of the rooms. The guest book lies open next to them at the last page. Someone has written in it that the soup was good.
 + are
 - is || Chủ ngữ là "The keys", số nhiều; "hotel" chỉ nằm trong cụm giới từ.
 - was || Số ít.
 - being || Không phải động từ chia thì.
 E "The keys ... are still hanging".
 #FSS M
-P The artichoke is a flower that is eaten before it ______ open.
+P The artichoke is a flower that is eaten before it ______ open. Each of its green leaves was meant to protect what lies inside. If it is left on the plant, it turns into a large purple brush that bees love, and no cook will want it.
 + has had time to
 - had had time to || Câu nói sự thật chung ở hiện tại, không dùng quá khứ hoàn thành.
 - having time to || Không phải động từ chia thì.
 - will have had time to || Sau "before" chỉ thời gian không dùng "will".
 E "is eaten before it has had time to open": hiện tại hoàn thành sau "before" cho sự thật chung.
 #FSS H
-P Woken by the smell of smoke, ______ out of the window before she remembered that her neighbor was learning to cook.
+P Woken by the smell of smoke, ______ out of the window before she remembered that her neighbor was learning to cook. The two of them had a long breakfast together, and she brought him a book for beginners the next day.
 + Mrs. Adeyemi had already climbed
 - the ladder had already been let || Thành ra cái thang bị mùi khói đánh thức.
 - it was Mrs. Adeyemi who was || "it" không phải người bị đánh thức.

@@ -129,7 +129,7 @@ Q Which choice most logically completes the text?
 - players who have played a great many games. || Máy chơi nhiều ván để lấy số liệu, không phải người chơi có kinh nghiệm.
 E Đi ngẫu nhiên: 50,1% (không lợi). Đi giỏi: 57% (có lợi). Lợi thế đi trước chỉ có ích với người BIẾT DÙNG.
 #BOU H
-P The committee's report runs to nine hundred pages, and it contains, as its critics were quick to point ______ recommendation that had not been made, in nearly the same words, by a committee that sat in 1962.
+P The committee's report runs to nine hundred pages, and it contains, as its critics were quick to point ______ recommendation that had not been made, in nearly the same words, by a committee that sat in 1962. It has been sent to a new one for study.
 + out, not a single
 - out not a single || Cụm chen "as its critics were quick to point out" mở bằng dấu phẩy, phải đóng bằng dấu phẩy.
 - out; not a single || Dấu chấm phẩy cắt động từ "contains" khỏi tân ngữ.
@@ -144,28 +144,28 @@ P Of the two theories about how the walrus uses its tusks, the older holds that 
 E "the newer, [that...], is the one that fits": cặp dấu phẩy bao phần chen nói nội dung của thuyết mới.
 K Tìm động từ chính của vế sau: "is". Mọi thứ giữa "newer" và "is" là phần chen, hai đầu phải có dấu giống nhau.
 #BOU H
-P Ginger, which is neither a root nor a seed but an underground ______ the cook who cuts it a smell that is in fact its defense against being eaten.
+P Ginger, which is neither a root nor a seed but an underground ______ the cook who cuts it a smell that is in fact its defense against being eaten. Cooks have been thanking it for the wrong thing for three thousand years, and in all that time very few insects have made the same mistake.
 + stem, offers
 - stem offers || Mệnh đề "which is neither..." phải được đóng bằng dấu phẩy.
 - stem; offers || Dấu chấm phẩy cắt chủ ngữ "Ginger" khỏi "offers".
 - stem, and offers || "and" làm câu chính không còn động từ nối với "Ginger" đúng cách.
 E "Ginger, which is..., offers the cook who cuts it a smell...": mệnh đề phụ đóng trước động từ chính.
 #BOU H
-P What the auditors wanted to know was not who had signed the ______ why nobody had read it.
+P What the auditors wanted to know was not who had signed the ______ why nobody had read it. Eleven people had put their names to it. Each of them, when asked, had assumed that one of the other ten must have gone through it with a pencil in hand.
 + contract but
 - contract, but, || Dấu phẩy sau "but" cắt nó khỏi mệnh đề mà nó mở.
 - contract; but || Sau dấu chấm phẩy phải là câu đầy đủ; "why nobody had read it" không phải.
 - contract. But || Phần sau không đứng được thành câu riêng.
 E "not X but Y" là một cặp; không có dấu ngắt mạnh ở giữa.
 #FSS H
-P The discovery that several of the letters in the collection had been written by the same person using different names, and with different inks, ______ the editors to begin again.
+P The discovery that several of the letters in the collection had been written by the same person using different names, and with different inks, ______ the editors to begin again. Four authors have become one, and she appears to have disliked herself.
 + has forced
 - have forced || Chủ ngữ là "The discovery" (số ít).
 - forcing || Không phải động từ chính; câu sẽ thiếu vị ngữ.
 - were forcing || Số nhiều, không hợp "The discovery".
 E Chủ ngữ cách xa động từ: "The discovery [that...] has forced".
 #FSS X
-P Trained as a chemist and employed as a clerk, ______ that made his name, a dictionary of the slang of thieves, was begun as a way of passing the time on trains.
+P Trained as a chemist and employed as a clerk, ______ that made his name, a dictionary of the slang of thieves, was begun as a way of passing the time on trains. It is still in print, and the thieves are said to own several copies.
 + he wrote in the evenings, and the book
 - the book || Quyển sách không "trained as a chemist".
 - his evenings were given to writing, and the book || "his evenings" không được đào tạo làm nhà hóa học.
@@ -173,7 +173,7 @@ P Trained as a chemist and employed as a clerk, ______ that made his name, a dic
 E Người được "Trained... employed..." phải là chủ ngữ ngay sau dấu phẩy: "he"; và vế sau cần "the book that made his name... was begun".
 K Hai điều kiện cùng lúc: (1) sau dấu phẩy là NGƯỜI; (2) phần cuối câu "that made his name... was begun" cần một chủ ngữ là quyển sách.
 #FSS H
-P If the surveyors had carried their line another two hundred meters to the east, they ______ the lake that now bears the name of the man who found it nine years later.
+P If the surveyors had carried their line another two hundred meters to the east, they ______ the lake that now bears the name of the man who found it nine years later. They stopped for lunch instead. Their notes for that day mention a pleasant smell of water.
 + would have discovered
 - would discover || Giả định trái với quá khứ cần "would have + phân từ".
 - had discovered || Mệnh đề chính của câu điều kiện loại ba không dùng "had".

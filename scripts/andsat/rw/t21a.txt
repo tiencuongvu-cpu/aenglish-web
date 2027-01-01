@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Okafor's claim?
 - Fresh kernels of one kind popped better than fresh kernels of another kind that held as much water. || Cho thấy giống bắp quan trọng, không nói về tuổi.
 E Thêm nước lại mà nổ tốt như mới: thứ mất đi chính là nước, không phải điều gì khác.
 #COT H
-P "The Lake Isle of Innisfree" is an 1890 poem by William Butler Yeats. A student claims that the speaker, though he is in a city, seems to carry the sound of the island's water within him.
+P "The Lake Isle of Innisfree" is an 1890 poem by William Butler Yeats. A student claims that the speaker, though he is in a city, seems to carry the sound of the island's water within him. Innisfree is a small island in a lake in the west of Ireland, near the place where Yeats spent much of his childhood.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "While I stand on the roadway, or on the pavements grey, / I hear it in the deep heart's core."
 - "I will arise and go now, and go to Innisfree, / And a small cabin build there, of clay and wattles made" || Dự định ra đi, chưa có tiếng nước trong lòng.
@@ -121,21 +121,21 @@ Q Which choice most logically completes the text?
 - its makers had tossed a coin in order to decide what to print. || Đồng xu chỉ là phép so sánh về tỉ lệ đúng.
 E Đúng một nửa như tung đồng xu, nhưng ai cũng chỉ nhớ lần đúng.
 #BOU M
-P The first escalator was not a staircase at all but a moving ______ built in 1896, it carried visitors at an amusement park on Coney Island to a height of about two meters.
+P The first escalator was not a staircase at all but a moving ______ built in 1896, it carried visitors at an amusement park on Coney Island to a height of about two meters. Riders stood on sloping boards and held a rail. Tens of thousands of people are said to have tried it within two weeks.
 + belt; built
 - belt, built || Đọc tới "it carried" thì thành hai câu nối bằng phẩy: comma splice.
 - belt built || Thiếu dấu giữa hai mệnh đề độc lập.
 - belt, and, built || Dấu phẩy sau "and" cắt sai; phần chèn phải là ", built in 1896,".
 E Mệnh đề sau là "built in 1896, it carried visitors...": độc lập, nên chấm phẩy.
 #BOU M
-P Fig trees need tiny wasps to carry their pollen, and the wasps need the figs as a place to lay their ______ can live without the other.
+P Fig trees need tiny wasps to carry their pollen, and the wasps need the figs as a place to lay their ______ can live without the other. This partnership is millions of years old, and there are hundreds of kinds of figs, most of them with a wasp of their own.
 + eggs. Neither
 - eggs, neither || Lỗi comma splice.
 - eggs neither || Thiếu dấu giữa hai câu.
 - eggs, and, neither || Dấu phẩy sau "and" sai chỗ.
 E "Neither can live without the other" là một câu đầy đủ: cần dấu chấm.
 #BOU M
-P The inventor of Velcro, a Swiss engineer named George de ______ got the idea in 1941, when he looked through a microscope at the seeds that had stuck to his dog.
+P The inventor of Velcro, a Swiss engineer named George de ______ got the idea in 1941, when he looked through a microscope at the seeds that had stuck to his dog. The seeds were covered with tiny hooks. He spent years learning how to make hooks like them out of nylon.
 + Mestral,
 - Mestral || Phần chèn "a Swiss engineer named..." mở bằng phẩy thì phải đóng bằng phẩy.
 - Mestral; || Chấm phẩy cắt chủ ngữ khỏi động từ "got".
@@ -149,14 +149,14 @@ P A stilt walker in the Landes region of France could cover a hundred kilometers
 - claimed: and the || Hai chấm không đi với "and" để nối hai mệnh đề.
 E Hai mệnh đề độc lập: chấm phẩy.
 #FSS M
-P The set of fireworks that the town had ordered for its two hundredth birthday ______ in the harbor for three weeks while officials in two countries argued about which form had to be signed.
+P The set of fireworks that the town had ordered for its two hundredth birthday ______ in the harbor for three weeks while officials in two countries argued about which form had to be signed. The birthday was celebrated with music and lanterns, and the fireworks were set off two months later at a wedding.
 + was held
 - were held || Chủ ngữ là "The set", số ít; "fireworks" nằm sau "of".
 - have been held || Số nhiều.
 - being held || Không phải động từ chính.
 E "The set... was held": số ít.
 #FSS M
-P In the seventeenth century, Dutch clockmakers learned to use a pendulum, and the best clocks, which had once lost fifteen minutes a day, now ______ no more than fifteen seconds.
+P In the seventeenth century, Dutch clockmakers learned to use a pendulum, and the best clocks, which had once lost fifteen minutes a day, now ______ no more than fifteen seconds. A clock could now be trusted to tell the minute as well as the hour, and makers began to add a second hand to the dial.
 + lost
 - lose || "now" ở đây là "lúc ấy" trong quá khứ; động từ phải ở quá khứ.
 - have lost || Hiện tại hoàn thành không khớp với mốc thế kỷ 17.

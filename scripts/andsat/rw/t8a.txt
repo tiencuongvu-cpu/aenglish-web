@@ -119,7 +119,7 @@ P A bird's egg must be strong enough to bear the weight of a parent and weak eno
 - leaves the chick with too little calcium to grow. || Chim non lấy canxi để xây xương, tức là có đủ.
 E Lấy canxi từ vỏ: xương chắc lên, vỏ mỏng đi. Một quá trình, hai lợi ích.
 #BOU E
-P Horseshoe crabs have changed very little in four hundred million ______ their relatives the spiders and scorpions, by contrast, have taken on thousands of different forms. Only four species of horseshoe crab are alive today.
+P Horseshoe crabs have changed very little in four hundred million ______ their relatives the spiders and scorpions, by contrast, have taken on thousands of different forms. Only four species of horseshoe crab are alive today. Three of them live along the coasts of Asia, and one lives in North America.
 + years;
 - years, || Comma splice.
 - years || Hai câu dính liền.
@@ -140,7 +140,7 @@ P To keep the beams of the old temple from rotting, the monks coat them each spr
 - juice; which || Mệnh đề which không đứng sau chấm phẩy.
 E Mệnh đề which bổ sung: phẩy đứng trước which.
 #BOU H
-P The judges could not agree on which of the two essays was ______ so they did something that no one in the history of the contest had done before: they gave the prize to neither.
+P The judges could not agree on which of the two essays was ______ so they did something that no one in the history of the contest had done before: they gave the prize to neither. The two writers, who had never met before that evening, went out to dinner together and agreed that it was fair.
 + better,
 - better || Hai mệnh đề độc lập nối bằng so cần dấu phẩy.
 - better; and || "And so" sau chấm phẩy để lại "and so they did" chồng liên từ: "; and so".
@@ -154,7 +154,7 @@ P Last winter a family of foxes ______ a den beneath the stage of the outdoor th
 - digging || Không phải động từ chia.
 E "Last winter": quá khứ đơn, dug.
 #FSS M
-P The paintings in the cave are older than ______ in any other cave in the region, and they show animals that no longer live there. Archaeologists have closed the cave to visitors in order to protect them.
+P The paintings in the cave are older than ______ in any other cave in the region, and they show animals that no longer live there. Archaeologists have closed the cave to visitors in order to protect them. Visitors can walk through a copy of it that has been built nearby.
 + those
 - that || Số ít, trong khi paintings là số nhiều.
 - them || Them không thể có cụm "in any other cave" bổ nghĩa theo chuẩn.

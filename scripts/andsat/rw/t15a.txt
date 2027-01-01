@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Castellanos's claim?
 - Dragonflies caught in the south in autumn were larger than those caught in the north in spring. || Kích thước không cho biết vì sao chúng bay về nam.
 E Muốn tách "tự chọn hướng" khỏi "trôi theo gió", cần ngày gió thổi NGƯỢC mà chúng vẫn bay về nam.
 #COT M
-P "Invictus" is an 1888 poem by William Ernest Henley, who wrote it while he was recovering from a serious illness in a hospital. In the poem, the speaker claims that suffering has not broken his courage.
+P "Invictus" is an 1888 poem by William Ernest Henley, who wrote it while he was recovering from a serious illness in a hospital. In the poem, the speaker claims that suffering has not broken his courage. The title is a Latin word that means "unconquered," and it was added by an editor.
 Q Which quotation from "Invictus" most effectively illustrates the claim?
 + "Under the bludgeonings of chance / My head is bloody, but unbowed."
 - "Beyond this place of wrath and tears / Looms but the Horror of the shade" || Chỉ tả nỗi đau và bóng tối, chưa nói lòng can đảm.

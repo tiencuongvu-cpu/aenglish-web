@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Lindqvist's claim?
 - On a survey, most riders said that the bus was too noisy for a conversation. || Đưa ra lý do KHÁC (ồn) cho sự im lặng.
 E Claim có hai vế: mình MUỐN nói chuyện, nhưng nghĩ người khác KHÔNG muốn. Đáp án có cả hai.
 #COT M
-P "There is no Frigate like a Book" is a poem by Emily Dickinson that was written around 1873. In the poem, Dickinson claims that even people without money can travel by reading.
+P "There is no Frigate like a Book" is a poem by Emily Dickinson that was written around 1873. In the poem, Dickinson claims that even people without money can travel by reading. It is only eight lines long, and it speaks of ships, horses, and roads.
 Q Which quotation from the poem most effectively illustrates the claim?
 + "This Traverse may the poorest take / Without oppress of Toll –"
 - "There is no Frigate like a Book / To take us Lands away" || Nói sách đưa ta đi xa, chưa nói tới người NGHÈO.
@@ -121,49 +121,49 @@ Q Which choice most logically completes the text?
 - thought to be of little value by those who buried them. || Đặt vào mộ và lấy từ rất xa cho thấy ngược lại.
 E Vỏ từ biển phương nam, người chết chưa từng tới đó: vỏ đã được CHUYỂN đi rất xa.
 #BOU E
-P Mozart wrote his first symphony when he was eight years ______ family was living in London at the time.
+P Mozart wrote his first symphony when he was eight years ______ family was living in London at the time. His father was ill, and the house had to be kept quiet, so the boy could not play the piano. His sister sat beside him and copied out the notes.
 + old. His
 - old his || Hai câu đầy đủ dính liền.
 - old, his || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - old and his, || Dấu phẩy sau "his" cắt từ sở hữu khỏi "family".
 E Hai câu đầy đủ: "Mozart wrote..." và "His family was living...": ngăn bằng dấu chấm.
 #BOU E
-P The Nile floods used to cover the fields of Egypt with rich mud every ______ since a great dam was finished in 1970, farmers there have had to buy fertilizer instead.
+P The Nile floods used to cover the fields of Egypt with rich mud every ______ since a great dam was finished in 1970, farmers there have had to buy fertilizer instead. The same dam gives light to millions of homes.
 + summer, but
 - summer but, || Dấu phẩy phải đứng TRƯỚC "but", không phải sau.
 - summer, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - summer || Hai câu dính liền, không có dấu hay từ nối.
 E Hai câu đầy đủ, ý trái nhau: dấu phẩy + but.
 #BOU M
-P In the 1920s, a young paleontologist in Frankfurt named Tilly ______ began to study how the brains of animals have changed by examining the insides of fossil skulls.
+P In the 1920s, a young paleontologist in Frankfurt named Tilly ______ began to study how the brains of animals have changed by examining the insides of fossil skulls. She later had to leave Germany, and she went on with her work in the United States, where she became one of the leaders of her field.
 + Edinger
 - Edinger, || Dấu phẩy cắt chủ ngữ khỏi động từ "began".
 - Edinger; || Dấu chấm phẩy không thể đứng giữa chủ ngữ và động từ.
 - Edinger: || Dấu hai chấm không thể đứng giữa chủ ngữ và động từ.
 E "a young paleontologist in Frankfurt named Tilly Edinger" là chủ ngữ; động từ "began" theo ngay sau, không dấu.
 #BOU M
-P A solar sail has no engine and carries no ______ is pushed through space by nothing more than sunlight pressing on a very thin sheet.
+P A solar sail has no engine and carries no ______ is pushed through space by nothing more than sunlight pressing on a very thin sheet. The push is very weak, but it never stops, and so the craft goes a little faster every day. One that was launched in 2010 flew past Venus.
 + fuel; it
 - fuel, it || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - fuel it || Hai câu dính liền.
 - fuel; it, || Dấu phẩy sau "it" cắt chủ ngữ khỏi động từ "is pushed".
 E Hai câu đầy đủ, ý gắn chặt: nối bằng dấu chấm phẩy.
 #FSS E
-P The bark of some willow trees ______ a substance that people chewed to ease pain long before there was aspirin.
+P The bark of some willow trees ______ a substance that people chewed to ease pain long before there was aspirin. Chemists in the 1800s learned to make something very like it in a laboratory. The new medicine was easier to take, and it did not taste nearly as bad as the tea.
 + contains
 - contain || Chủ ngữ là "The bark" (số ít), không phải "trees".
 - have contained || Số nhiều, sai với "The bark".
 - containing || Không phải động từ chia thì; câu thiếu động từ chính.
 E Chủ ngữ "The bark" số ít; "of some willow trees" chỉ bổ nghĩa.
 #FSS M
-P When the two halves of the tunnel met under the mountain in 1870, the engineers found that ______ were less than three feet apart.
+P When the two halves of the tunnel met under the mountain in 1870, the engineers found that ______ were less than three feet apart. The men had been digging toward one another from opposite sides for more than ten years, and nobody had been sure that they would meet at all.
 + they
 - it || "the two halves" là số nhiều.
 - one || "one" không đi với "were".
 - this || "this" số ít, không đi với "were" và không rõ chỉ gì.
 E Thứ cách nhau chưa tới ba feet là "the two halves": số nhiều nên dùng "they".
 #FSS E
-P To find out how deep the lake is, ______
+P To find out how deep the lake is, ______ It went down for a long time before it touched the bottom. When they pulled it up and measured the wet part, they got twenty-six meters. A fisherman told them that he could have saved them the trouble.
 + the students lowered a weighted rope from a boat.
 - a weighted rope was lowered from a boat by the students. || Sợi dây không phải kẻ muốn tìm hiểu độ sâu.
 - the lake had a weighted rope lowered into it. || Cái hồ không tự tìm độ sâu của mình.

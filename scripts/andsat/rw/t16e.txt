@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - The ground beneath the snow is warm enough for small animals to grow and raise their young all winter. || Đoạn không nói tới việc sinh sản, và nhiệt độ chỉ gần mức đóng băng.
 E Tuyết là "blanket": giữ hơi đất; năm ít tuyết chuột chết nhiều. Cả hai chi tiết nâng đỡ một ý.
 #COT M
-P Psychologist Kerem Aksoy argues that people remember a story better when they are interrupted before its end, because an unfinished story stays active in the mind.
+P Television writers often stop an episode at the most exciting moment, and viewers complain about it and then come back the following week. Psychologist Kerem Aksoy argues that people remember a story better when they are interrupted before its end, because an unfinished story stays active in the mind.
 Q Which finding, if true, would most directly support Aksoy's argument?
 + Volunteers who were stopped before the last page recalled more details of the story a day later than volunteers who finished it.
 - Volunteers who were stopped before the last page asked the researchers more questions about the story than volunteers who finished it. || Cho thấy sự tò mò, chưa cho thấy nhớ tốt hơn.
@@ -150,7 +150,7 @@ P Photographer Dorothea Lange was driving home in the rain in 1936 when she pass
 - back; || Sau chấm phẩy, "and took the pictures" không còn nối được với "she turned".
 E Phần chêm là cả một câu, phía sau đóng bằng gạch ngang nên phía trước cũng mở bằng gạch ngang.
 #FSS M
-P The paintings that cover the walls of the small chapel, which a farmer discovered in 1952 when he moved a wardrobe, ______ now protected by glass and seen by a few hundred visitors a year.
+P The paintings that cover the walls of the small chapel, which a farmer discovered in 1952 when he moved a wardrobe, ______ now protected by glass and seen by a few hundred visitors a year. The farmer's family still keeps the key and opens the door by hand.
 + are
 - is || Bị "chapel" và "wardrobe" đánh lừa; chủ ngữ là "The paintings".
 - was || Số ít.
@@ -164,7 +164,7 @@ P The museum's guards know the collection better than most visitors suppose. One
 - to say || Không phải động từ chính.
 E "One of them ... says": One số ít.
 #FSS M
-P Afraid of heights since childhood, ______ She began with the lowest, a hill of three hundred meters behind her house, and seven years later she stood on the last of them in tears.
+P Afraid of heights since childhood, ______ She began with the lowest, a hill of three hundred meters behind her house, and seven years later she stood on the last of them in tears. Her brother, who had carried the sandwiches every time, took a picture of her there.
 + Ingrid Solberg decided to climb every mountain in her county.
 - Ingrid Solberg's decision was to climb every mountain in her county. || "Afraid of heights" không tả "decision".
 - every mountain in her county was climbed by Ingrid Solberg. || "Afraid of heights" sẽ tả các ngọn núi.

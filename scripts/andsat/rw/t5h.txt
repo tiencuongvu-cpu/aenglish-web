@@ -127,14 +127,14 @@ P Physicist Lise Meitner explained in 1939 how a uranium nucleus could split in 
 - two; but, || Phẩy sau but là thừa.
 E Hai mệnh đề độc lập + liên từ but: dấu phẩy đứng trước but.
 #BOU H
-P Three explanations have been offered for the city's ______ a drought that dried its canals; a shift in trade, which left its harbor idle; and an earthquake, for which there is so far little evidence.
+P Three explanations have been offered for the city's ______ a drought that dried its canals; a shift in trade, which left its harbor idle; and an earthquake, for which there is so far little evidence. The historians who favor each of them have been arguing for more than thirty years.
 + decline:
 - decline; || Chấm phẩy ngăn các mục của danh sách; phần giới thiệu phải dùng hai chấm.
 - decline, || Phẩy không đủ để mở một danh sách ngăn bằng chấm phẩy sau câu trọn nghĩa.
 - decline || Thiếu dấu mở danh sách.
 E Mệnh đề độc lập trọn nghĩa, rồi hai chấm mở danh sách ba lời giải thích (ngăn bằng chấm phẩy).
 #BOU H
-P The critic's claim that the painter "abandoned color" after 1910 is hard to square with the paintings ______ which grow, if anything, brighter. It is truer of the drawings, which he had begun to make in pencil.
+P The critic's claim that the painter "abandoned color" after 1910 is hard to square with the paintings ______ which grow, if anything, brighter. It is truer of the drawings, which he had begun to make in pencil. Even there, touches of red and blue appear in the margins.
 + themselves,
 - themselves; || "Which grow..." là mệnh đề quan hệ, không đứng sau chấm phẩy.
 - themselves. || Tạo câu cụt "Which grow, if anything, brighter."

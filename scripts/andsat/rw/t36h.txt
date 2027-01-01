@@ -142,7 +142,7 @@ P Of the three explanations that have been proposed for the disappearance of the
 E "the first, ..., is...; the second, ..., is...; and the third, ..., has...": các vế song song, có dấu phẩy bên trong, ngăn bằng dấu chấm phẩy.
 K Tìm dấu đã cho sẵn ở vị trí song song ("storehouse;") rồi dùng đúng dấu đó.
 #BOU X
-P The botanist who first described the flower, and who was so sure that nobody would believe him that he sent a pressed specimen with every copy of his ______ had seen it only once, at dusk, in the rain.
+P The botanist who first described the flower, and who was so sure that nobody would believe him that he sent a pressed specimen with every copy of his ______ had seen it only once, at dusk, in the rain. Nobody has found a second one.
 + paper,
 - paper || Mệnh đề chen "and who was so sure..." mở bằng dấu phẩy nên phải đóng bằng dấu phẩy.
 - paper; || Dấu chấm phẩy cắt "The botanist" khỏi động từ "had seen".
@@ -150,21 +150,21 @@ P The botanist who first described the flower, and who was so sure that nobody w
 E "The botanist who..., [and who was so sure... paper], had seen it only once": đóng phần chen bằng dấu phẩy.
 K Trong phần chen có "so sure THAT nobody... THAT he sent...": đừng lạc vào đó. Động từ chính là "had seen".
 #BOU H
-P Ozone protects us from the sun's rays when it lies high above the ground. Near the ______ is a poison, and it is made every summer afternoon in the streets of large cities.
+P Ozone protects us from the sun's rays when it lies high above the ground. Near the ______ is a poison, and it is made every summer afternoon in the streets of large cities. People with weak lungs are told to stay indoors on such days and to open their windows after dark.
 + ground, it
 - ground, and it || "and" chỉ nối hai vế ngang hàng; "Near the ground" là cụm giới từ, không phải một câu.
 - ground. It || "Near the ground." không thành câu.
 - ground; it || Trước dấu chấm phẩy chỉ là cụm giới từ.
 E Cụm mở đầu "Near the ground" + dấu phẩy + mệnh đề chính "it is a poison".
 #BOU H
-P Who carved the small ivory chess pieces that were found in the sand on a Scottish beach in 1831, and for ______ still unknown, though the worried faces of the queens have made them famous.
+P Who carved the small ivory chess pieces that were found in the sand on a Scottish beach in 1831, and for ______ still unknown, though the worried faces of the queens have made them famous. Most people think that they were made in Norway and lost by a merchant.
 + whom, is
 - whom is || Phần chen ", and for whom" mở bằng dấu phẩy nên phải đóng lại trước động từ "is".
 - whom; is || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "is".
 - whom? Is || "Who carved..." ở đây là mệnh đề làm chủ ngữ, không phải câu hỏi; "Is still unknown" không thành câu.
 E "Who carved the... pieces..., [and for whom], is still unknown": cả mệnh đề "Who..." là chủ ngữ của "is".
 #FSS X
-P For a year, two identical points of light had been listed in the catalog as a pair. The more closely the astronomers examined the two stars, ______ it became that only one of them was there.
+P For a year, two identical points of light had been listed in the catalog as a pair. The more closely the astronomers examined the two stars, ______ it became that only one of them was there. Something heavy, lying in between, had bent its light around both sides.
 + the clearer
 - the most clear || Cấu trúc "The more..., the..." cần SO SÁNH HƠN, không dùng so sánh nhất.
 - clearer || Thiếu "the" ở vế thứ hai.
@@ -172,7 +172,7 @@ P For a year, two identical points of light had been listed in the catalog as a 
 E "The more closely..., the clearer...": so sánh kép, mỗi vế "the" + so sánh hơn.
 K Thấy "The more..." ở đầu câu là đi tìm "the" + -er ở vế sau.
 #FSS X
-P A doctor who knows too much may smile at the wrong patient. It is essential to the success of the experiment that the person who hands out the pills ______ which of them contain the drug.
+P A doctor who knows too much may smile at the wrong patient. It is essential to the success of the experiment that the person who hands out the pills ______ which of them contain the drug. For the same reason, the patients are not told either.
 + not know
 - does not know || Sau "It is essential that..." dùng động từ nguyên mẫu (thể giả định): "not know".
 - not knowing || Không phải động từ chia được trong mệnh đề "that".
@@ -180,7 +180,7 @@ P A doctor who knows too much may smile at the wrong patient. It is essential to
 E "It is essential that + chủ ngữ + (not) + động từ nguyên mẫu": "that the person... not know".
 K Nhóm essential / important / insist / demand / recommend + that: động từ để trần, phủ định chỉ thêm "not" ở trước.
 #FSS H
-P The architect's drawings for the station, together with the only photograph that shows the building before the war, ______ to the city archive by her granddaughter last spring.
+P The architect's drawings for the station, together with the only photograph that shows the building before the war, ______ to the city archive by her granddaughter last spring. The family had been using them to line a cupboard. Two of the sheets still show the marks of cups, and the archive has decided not to clean them off.
 + were given
 - was given || Chủ ngữ là "drawings" (số nhiều); "together with..." không đổi số của chủ ngữ.
 - has been given || Số ít, và "last spring" cần quá khứ đơn.

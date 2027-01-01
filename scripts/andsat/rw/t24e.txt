@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Sandvik's claim?
 - People who blushed often said that they were more easily forgiven by their friends than by people whom they did not know. || So bạn với người lạ, không so đỏ mặt với không đỏ mặt.
 E Cùng một người, cùng một lỗi, chỉ đổi màu má: được tha thứ nhiều hơn khi má đỏ.
 #COT H
-P "The Second Coming" is a 1920 poem by William Butler Yeats, written soon after the First World War. A student claims that the speaker is troubled that good people have lost their resolve while harmful ones have not.
+P "The Second Coming" is a 1920 poem by William Butler Yeats, written soon after the First World War. A student claims that the speaker is troubled that good people have lost their resolve while harmful ones have not. Yeats believed that one age of history was ending and another was about to begin.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "The best lack all conviction, while the worst / Are full of passionate intensity."
 - "Things fall apart; the centre cannot hold; / Mere anarchy is loosed upon the world" || Nói về hỗn loạn chung, không so người tốt với người xấu.
@@ -120,49 +120,49 @@ Q Which choice most logically completes the text?
 - less useful for knives than the kinds of stone that distant villages had. || Không giải thích vì sao lượng giảm ĐỀU theo khoảng cách.
 E Giảm đều theo khoảng cách, không có nơi xa nào nhiều: hàng chuyền tay từ làng này sang làng kia, mỗi nơi giữ lại một ít.
 #BOU M
-P Pineapples were once so rare in England that a family could rent one for an ______ it in the middle of the table, admire it with their guests, and give it back the next morning.
+P Pineapples were once so rare in England that a family could rent one for an ______ it in the middle of the table, admire it with their guests, and give it back the next morning. A few people even carried them under their arms at parties. Eating one would have been a terrible waste of money.
 + evening, set
 - evening; set || Danh sách động từ đơn giản dùng dấu phẩy, và "set it..." không phải mệnh đề độc lập.
 - evening set || Thiếu phẩy giữa các mục "rent", "set", "admire", "give".
 - evening. Set || Tách thành mảnh câu mệnh lệnh, làm gãy chuỗi "could rent, set, admire, and give".
 E Bốn động từ sau "could": rent..., set..., admire..., and give...: ngăn bằng dấu phẩy.
 #BOU M
-P Nobody had thought to ask the night guard what he had seen on the evening of the ______ mentioned it himself, a month later, while he was buying stamps from the detective's wife.
+P Nobody had thought to ask the night guard what he had seen on the evening of the ______ mentioned it himself, a month later, while he was buying stamps from the detective's wife. She thought it was a joke until he described the coat.
 + theft; he
 - theft? He || Đây là câu kể có câu hỏi gián tiếp ("what he had seen"), không dùng dấu hỏi.
 - theft, he || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
 - theft he || Thiếu dấu câu.
 E "Nobody had thought to ask..." là câu kể: chấm phẩy nối hai mệnh đề độc lập, không phải dấu hỏi.
 #BOU H
-P The kettledrum, unlike the smaller drums that stand beside ______ be tuned to a definite note, and a player may have to change that note, with one ear against the skin, while the rest of the orchestra is playing.
+P The kettledrum, unlike the smaller drums that stand beside ______ be tuned to a definite note, and a player may have to change that note, with one ear against the skin, while the rest of the orchestra is playing. Composers once asked for little else but thunder from it.
 + it, can
 - it can || Phần chèn "unlike..." mở bằng phẩy thì phải đóng bằng phẩy.
 - it; can || Chấm phẩy tách chủ ngữ khỏi động từ.
 - it, it can || Chủ ngữ "The kettledrum" bị lặp lại bằng "it".
 E "The kettledrum, unlike..., can be tuned".
 #BOU H
-P The island's only doctor, a woman named Ana ______ two bicycles, a small boat, and a mule that had to be told in advance if a patient lived uphill.
+P The island's only doctor, a woman named Ana ______ two bicycles, a small boat, and a mule that had to be told in advance if a patient lived uphill. The mule is said to have known every house on the island. When the doctor retired, the town gave a party for both of them.
 + Ferreira, kept
 - Ferreira kept || Phần chèn mở bằng phẩy sau "doctor" nên phải có phẩy đóng.
 - Ferreira; kept || Chấm phẩy tách chủ ngữ khỏi động từ.
 - Ferreira, who kept || "who kept" làm câu mất động từ chính cho "The island's only doctor".
 E "The island's only doctor, a woman named Ana Ferreira, kept...".
 #FSS M
-P The number of visitors who ask to be shown the smallest of the painter's three portraits of her brothers ______ every year, although it hangs in a corner next to the coats.
+P The number of visitors who ask to be shown the smallest of the painter's three portraits of her brothers ______ every year, although it hangs in a corner next to the coats. The guards have been asked why, and all they can say is that people smile at it.
 + rises
 - rise || Chủ ngữ là "The number", số ít.
 - rising || Không phải động từ chia thì.
 - have risen || "have" số nhiều, sai với "The number".
 E "The number of..." + động từ số ít: rises. (Khác với "A number of...".)
 #FSS H
-P The two men had been friends since school. If the note of apology had reached the inn even an hour earlier than it did, the duel ______.
+P The two men had been friends since school. If the note of apology had reached the inn even an hour earlier than it did, the duel ______. Instead they met at dawn in a wet field. Both of them missed, and they walked back to town together in silence.
 + would never have been fought
 - had never been fought || Mệnh đề chính của câu điều kiện loại 3 cần "would have".
 - will never be fought || Chuyện đã xảy ra trong quá khứ.
 - was never fought || Trái với sự thật: cuộc đấu đã diễn ra.
 E "If ... had reached" (trái với quá khứ) → "would never have been fought".
 #FSS H
-P Unable to read the script in which the old book was written, ______ Every line of his copy is in the right place, and three of the pages are upside down.
+P Unable to read the script in which the old book was written, ______ Every line of his copy is in the right place, and three of the pages are upside down. The book itself has since been lost, so scholars are grateful for his care.
 + the monk copied it as if it were a set of drawings.
 - the book was copied by the monk as if it were a set of drawings. || Thành ra cuốn sách không biết đọc.
 - the monk's copy was made as if from a set of drawings. || Người không đọc được là nhà sư, không phải bản chép.

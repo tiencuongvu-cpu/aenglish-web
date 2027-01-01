@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - An oven that was sold by an engineer's company failed because it was as tall as a refrigerator. || Đoạn không nói lò thất bại.
 E Người khác cũng thấy nóng nhưng bỏ qua; Spencer tò mò thử, và từ đó có lò vi sóng.
 #COT M
-P Nutritionist Paula Brandão claims that people eat less when their food is served on smaller plates, because a small plate looks full even when it holds little.
+P Many people who want to lose weight find it hard to change what they eat. It may be easier to change something else. Nutritionist Paula Brandão claims that people eat less when their food is served on smaller plates, because a small plate looks full even when it holds little.
 Q Which finding, if true, would most directly support Brandão's claim?
 + Diners who were given small plates took less food and said that their plates were full.
 - Diners who were given small plates said that they preferred plates with a colored edge. || Màu viền không liên quan tới lượng ăn.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Brandão's claim?
 - Diners who were given large plates finished their meals in the same time as the others did. || Thời gian ăn không phải lượng ăn.
 E Lời khẳng định có hai phần: ăn ít hơn, và vì đĩa trông đầy. Đáp án đúng có cả hai.
 #COT M
-P "Bed in Summer" is an 1885 poem by Robert Louis Stevenson. The speaker is a child who must go to bed early. A student claims that the speaker feels that this is unfair.
+P "Bed in Summer" is an 1885 poem by Robert Louis Stevenson. The speaker is a child who must go to bed early. A student claims that the speaker feels that this is unfair. Anyone who has been sent upstairs on a summer evening, while it is still light outside, will know the feeling.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "And does it not seem hard to you, / When all the sky is clear and blue, / And I should like so much to play, / To have to go to bed by day?"
 - "In winter I get up at night / And dress by yellow candle-light." || Tả buổi sáng mùa đông, không có lời than.
@@ -123,14 +123,14 @@ Q Which choice most logically completes the text?
 - had never tasted jam from that factory before. || Đoạn không cho biết điều này.
 E Mứt giống hệt nhau mà họ thấy ngon hơn: nhãn đã ảnh hưởng tới cảm nhận.
 #BOU E
-P The first photograph of a snowflake was taken in 1885 by Wilson Bentley, a farmer in ______ took more than five thousand others before he died, and he never found two that were alike.
+P The first photograph of a snowflake was taken in 1885 by Wilson Bentley, a farmer in ______ took more than five thousand others before he died, and he never found two that were alike. He caught each one on a cold black tray and had only a few minutes to work before it was gone.
 + Vermont. He
 - Vermont, he || Lỗi comma splice: hai câu nối bằng phẩy.
 - Vermont he || Thiếu dấu giữa hai câu.
 - Vermont and, he || Dấu phẩy sau "and" sai chỗ.
 E "The first photograph... was taken..." và "He took..." là hai câu độc lập.
 #BOU E
-P Hummingbirds are the only birds that can fly ______ do so by turning their wings over at the end of each stroke, which happens as many as eighty times a second.
+P Hummingbirds are the only birds that can fly ______ do so by turning their wings over at the end of each stroke, which happens as many as eighty times a second. This takes a great deal of energy, so a hummingbird may visit more than a thousand flowers in a single day.
 + backward; they
 - backward, they || Lỗi comma splice.
 - backward they || Thiếu dấu giữa hai mệnh đề độc lập.

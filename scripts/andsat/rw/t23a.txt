@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Quicksand can be escaped easily by a person who is strong enough to pull a foot straight out. || Lực ấy bằng lực nhấc một chiếc ô tô.
 E Không nuốt chửng được, nhưng giữ chặt chân cho tới khi thủy triều lên.
 #COT M
-P Seeing somebody yawn can make a person yawn too. Psychologist Ines Carvalho claims that yawns spread more easily between people who are close to each other than between strangers.
+P Seeing somebody yawn can make a person yawn too. Dogs do it, and so do some monkeys, and nobody is quite sure what it is for. Psychologist Ines Carvalho claims that yawns spread more easily between people who are close to each other than between strangers.
 Q Which finding, if true, would most directly support Carvalho's claim?
 + People who were shown videos of friends and of strangers yawned more often after a friend had yawned.
 - People who were shown videos of strangers yawned more often in the evening than they did in the morning. || So giờ trong ngày, không so thân với lạ.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Carvalho's claim?
 - People who were shown videos of friends laughed more often than people who were shown videos of strangers. || Nói về cười, không phải ngáp.
 E Cần so BẠN với NGƯỜI LẠ và đo việc NGÁP theo: chỉ một câu có cả hai.
 #COT M
-P "Sea Fever" is a 1902 poem by John Masefield. A student claims that the speaker feels that he has no choice about returning to the sea.
+P "Sea Fever" is a 1902 poem by John Masefield. A student claims that the speaker feels that he has no choice about returning to the sea. The speaker talks of the wind, the gray morning, and the gulls, and he asks for a tall ship of his own. Masefield had gone to sea as a boy.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "for the call of the running tide / Is a wild call and a clear call that may not be denied"
 - "And all I ask is a tall ship and a star to steer her by" || Nói điều anh muốn có, không phải điều không cưỡng được.
@@ -121,49 +121,49 @@ Q Which choice most logically completes the text?
 - was correct only for the castles that had been attacked most often. || Chính những lâu đài ấy lại có cầu thang rẽ trái.
 E Ba bằng chứng đều nói người xây không nghĩ tới gươm: lời giải thích là do người đời sau nghĩ ra.
 #BOU E
-P In 1889, a baker in Naples is said to have made a pizza in the three colors of the Italian ______ gave it the red, cheese the white, and basil the green.
+P In 1889, a baker in Naples is said to have made a pizza in the three colors of the Italian ______ gave it the red, cheese the white, and basil the green. It was named after Margherita, the queen who is said to have been the first to taste it.
 + flag. Tomatoes
 - flag, tomatoes || Hai câu độc lập nối bằng dấu phẩy: comma splice.
 - flag tomatoes || Thiếu dấu câu giữa hai câu.
 - flag, and, tomatoes || Dấu phẩy sau "and" sai.
 E "Tomatoes gave it the red..." là câu mới có đủ chủ ngữ, động từ: dùng dấu chấm.
 #BOU M
-P The didgeridoo, which Aboriginal Australians have played for more than a thousand ______ made from a branch that termites have eaten hollow.
+P The didgeridoo, which Aboriginal Australians have played for more than a thousand ______ made from a branch that termites have eaten hollow. The player breathes in through the nose while still blowing out through the mouth, so that the sound never stops. Learning to do this can take months.
 + years, is
 - years is || Mệnh đề "which..." mở bằng phẩy thì phải đóng bằng phẩy.
 - years; is || Chấm phẩy không được tách chủ ngữ với động từ.
 - years, and is || "and" làm câu mất động từ chính cho "The didgeridoo".
 E Phần chèn "which... years" cần hai dấu phẩy; động từ chính là "is made".
 #BOU M
-P Before the lights go out, the guide in the cave asks visitors not to touch three ______ the walls, the water, and the bats that are asleep above their heads.
+P Before the lights go out, the guide in the cave asks visitors not to touch three ______ the walls, the water, and the bats that are asleep above their heads. Then she turns off her lamp, and for a whole minute nobody can see anything at all.
 + things:
 - things; || Sau chấm phẩy phải là mệnh đề độc lập, đây chỉ là danh sách.
 - things, and || Biến danh sách thành các thứ khác ngoài "three things".
 - things || Thiếu dấu để mở danh sách.
 E Mệnh đề trước đã trọn, sau là danh sách kể ra "three things": dấu hai chấm.
 #BOU H
-P The best flamenco singers do not warm up before a show, or so the young singer told ______ teacher, who was listening at the door, laughed so loudly that the interview had to stop.
+P The best flamenco singers do not warm up before a show, or so the young singer told ______ teacher, who was listening at the door, laughed so loudly that the interview had to stop. When it began again, the singer admitted that he practiced for two hours every morning.
 + reporters; her
 - reporters, her || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
 - reporters her || Thiếu dấu câu.
 - reporters, and, her || Dấu phẩy sau "and" sai.
 E "her teacher... laughed" là mệnh đề độc lập thứ hai: chấm phẩy.
 #FSS E
-P The row of foreign stamps that my grandfather stuck inside the covers of his old books ______ worth more today than the books themselves.
+P The row of foreign stamps that my grandfather stuck inside the covers of his old books ______ worth more today than the books themselves. He had meant only to hide the holes that worms had made. My aunt found them when she was dusting the shelves last winter.
 + is
 - are || Chủ ngữ là "The row", số ít; "stamps" chỉ nằm trong cụm giới từ.
 - were || Vừa số nhiều, vừa sai với "today".
 - being || Không phải động từ chia thì, câu sẽ thiếu vị ngữ.
 E Bỏ phần giữa: "The row ... is worth more today".
 #FSS M
-P Dominoes, which reached Europe from China in the eighteenth century, ______ at first by gluing thin pieces of bone to dark wood.
+P Dominoes, which reached Europe from China in the eighteenth century, ______ at first by gluing thin pieces of bone to dark wood. The black spots were then drilled and painted by hand. A good set could take a week to make, and many of the workers were sailors or prisoners.
 + were made
 - having been made || Câu sẽ không có động từ chính.
 - being made || Không phải động từ chia thì.
 - to be made || Nguyên mẫu không làm vị ngữ được.
 E "Dominoes, which..., ____ at first": cần động từ chính chia thì, were made.
 #FSS H
-P Buried for six hundred years in the mud beside a London river, ______ The boy who had found it handed it to a museum, where it is kept in a box of cold water.
+P Buried for six hundred years in the mud beside a London river, ______ The boy who had found it handed it to a museum, where it is kept in a box of cold water. Experts think that it belonged to a child of about five.
 + the small leather shoe was still soft.
 - a boy found the small leather shoe still soft. || Thành ra cậu bé bị chôn 600 năm.
 - there was a small leather shoe that was still soft. || "there" không thể là thứ bị chôn.

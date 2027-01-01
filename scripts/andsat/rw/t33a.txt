@@ -84,7 +84,7 @@ Q Which finding, if true, would most directly support Okoro's claim?
 - Ants that took part in a bridge were about the same size as ants that walked over it. || Cỡ kiến không cho biết cầu có thay đổi theo lưu lượng hay không.
 E Ít kiến qua hơn thì cầu cũng bớt kiến: cầu thay đổi theo LƯU LƯỢNG.
 #COT M
-P "I Hear America Singing" is an 1860 poem by Walt Whitman. In the poem, Whitman describes workers singing as they do their jobs and suggests that each worker's song is particular to that person.
+P "I Hear America Singing" is an 1860 poem by Walt Whitman. In the poem, Whitman describes workers singing as they do their jobs and suggests that each worker's song is particular to that person. Among them are a carpenter, a mason, and a mother at home.
 Q Which quotation from the poem most effectively illustrates the claim?
 + "Each singing what belongs to him or her and to none else"
 - "The carpenter singing his as he measures his plank or beam" || Chỉ cho thấy một người vừa làm vừa hát, không nói bài hát là của riêng ai.
@@ -122,28 +122,28 @@ Q Which choice most logically completes the text?
 E Nửa đầu: có khác biệt; nửa sau: mất. Cùng người, cùng giá, chỉ thời gian trôi đi: ảnh hưởng của tiền đã trả PHAI DẦN.
 K Hỏi "cái gì khác nhau giữa hai kết quả?" Ở đây chỉ có thời gian.
 #BOU E
-P Jupiter's moon Io is covered with active ______ of them throw sulfur more than two hundred miles above the surface.
+P Jupiter's moon Io is covered with active ______ of them throw sulfur more than two hundred miles above the surface. The moon is pulled in several directions at once by the planet and by its other large moons, and this squeezing keeps the inside of it hot enough to melt rock.
 + volcanoes. Some
 - volcanoes some || Hai câu đầy đủ dính liền nhau.
 - volcanoes, some || Chỉ dấu phẩy giữa hai câu độc lập ("some of them throw...") là sai.
 - volcanoes and, some || Dấu phẩy không đứng sau "and" khi nối hai câu.
 E "Io is covered..." và "Some of them throw..." là hai câu đầy đủ: ngăn bằng dấu chấm.
 #BOU M
-P Nearly three hundred years after she painted her best-known works, the Italian artist Artemisia ______ was rediscovered by scholars who had grown tired of reading only about her father.
+P Nearly three hundred years after she painted her best-known works, the Italian artist Artemisia ______ was rediscovered by scholars who had grown tired of reading only about her father. Her letters, which were published in the same years, showed a woman who knew exactly what her work was worth and expected to be paid for it.
 + Gentileschi
 - Gentileschi, || Dấu phẩy này cắt chủ ngữ khỏi động từ "was rediscovered".
 - Gentileschi: || Dấu hai chấm không thể chen giữa chủ ngữ và động từ.
 - Gentileschi; || Dấu chấm phẩy không thể chen giữa chủ ngữ và động từ.
 E "the Italian artist Artemisia Gentileschi" là chủ ngữ liền với "was rediscovered": không dấu.
 #BOU M
-P The yucca plant depends on a single kind of ______ the yucca moth, which carries pollen from flower to flower and lays its eggs in some of the blossoms.
+P The yucca plant depends on a single kind of ______ the yucca moth, which carries pollen from flower to flower and lays its eggs in some of the blossoms. The seeds feed the young insects, but enough of them are always left over to grow. Neither the plant nor the insect could go on for long without the other.
 + insect:
 - insect || Cần dấu để tách cụm giải thích "the yucca moth".
 - insect; || Sau dấu chấm phẩy phải là câu đầy đủ; ở đây chỉ là cụm danh từ.
 - insect. It is, || Dấu phẩy sau "It is" cắt động từ khỏi phần bổ nghĩa.
 E Câu trước đã đầy đủ và báo trước "a single kind of insect"; dấu hai chấm nêu tên nó.
 #BOU H
-P What the engineers of the Golden Gate Bridge had to settle first was not how the towers should look but whether the ground beneath the strait could bear ______ question on which two respected geologists gave opposite answers.
+P What the engineers of the Golden Gate Bridge had to settle first was not how the towers should look but whether the ground beneath the strait could bear ______ question on which two respected geologists gave opposite answers. The bridge was built, and it is still standing.
 + them, a
 - them. A || Phần sau chỉ là cụm danh từ "a question on which...", không thành câu.
 - them; a || Dấu chấm phẩy cần câu đầy đủ ở sau.
@@ -151,21 +151,21 @@ P What the engineers of the Golden Gate Bridge had to settle first was not how t
 E "a question on which..." là đồng vị cho điều vừa nêu (đất có chịu được tháp không): tách bằng dấu phẩy.
 K Đọc riêng phần sau chỗ trống: có động từ chính không? "gave" nằm trong mệnh đề "on which", nên không.
 #FSS E
-P The rocks on the floor of Death Valley sometimes leave long tracks behind them, as if something had pushed them across the mud. Until a camera recorded the event in 2013, nobody ______ one of them move.
+P The rocks on the floor of Death Valley sometimes leave long tracks behind them, as if something had pushed them across the mud. Until a camera recorded the event in 2013, nobody ______ one of them move. It turned out that thin sheets of ice had pushed them, helped by a light wind.
 + had seen
 - has seen || "has seen" nối tới hiện tại, không hợp với mốc đã qua "Until... 2013".
 - sees || Hiện tại đơn không đi với mốc quá khứ "Until... 2013".
 - will see || Tương lai trái với mốc quá khứ.
 E Việc "chưa ai thấy" kéo dài TỚI một mốc quá khứ (2013): dùng "had seen".
 #FSS M
-P Inside the cover of each of the three notebooks ______ a small map of the island, drawn in pencil and corrected in ink.
+P Inside the cover of each of the three notebooks ______ a small map of the island, drawn in pencil and corrected in ink. They belonged to a doctor who lived there for only one summer. He marked every well, every path, and one large tree, beside which he wrote a single word that nobody can read.
 + is
 - are || Chủ ngữ là "a small map" (số ít), đứng SAU động từ, không phải "notebooks".
 - have been || Số nhiều, sai với "a small map".
 - being || Không phải động từ chia thì nên câu không có động từ chính.
 E Câu đảo: "a small map... is inside the cover". Chủ ngữ số ít nên dùng "is".
 #FSS H
-P Having spent thirty years cataloging the living things in a single garden, ______
+P Having spent thirty years cataloging the living things in a single garden, ______ Most of them were insects, and a few had never been seen in Britain before. She found them in an ordinary garden in the city of Leicester, between a busy road and a row of houses.
 + Jennifer Owen could show that it had been home to more than two thousand species.
 - the garden was shown by Jennifer Owen to have been home to more than two thousand species. || "the garden" không thể là thứ đã bỏ ba mươi năm lập danh mục.
 - more than two thousand species were shown by Jennifer Owen to have lived there. || Các loài không tự lập danh mục.

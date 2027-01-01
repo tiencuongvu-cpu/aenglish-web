@@ -135,7 +135,7 @@ Q Which choice most logically completes the text?
 E "It might seem that the men were hiding the truth... But officers read every letter": có một lời giải thích khác, là họ viết điều được phép viết. Vậy thư không chắc cho biết họ MUỐN gia đình tin gì.
 K "But" bác cách hiểu ngay trước nó (lính tự ý giấu). Kết luận phải làm yếu đúng cách hiểu đó.
 #BOU H
-P What the divers brought up from the wreck was not gold, as the newspapers had ______ the ship's owners had claimed all along, a cargo of wet wool.
+P What the divers brought up from the wreck was not gold, as the newspapers had ______ the ship's owners had claimed all along, a cargo of wet wool. The wool, which had been insured as silk, was brought to the surface and dried on the beach.
 + promised, but, as
 - promised, but as || Phần chèn "as the ship's owners had claimed all along" đóng bằng phẩy thì phải mở bằng phẩy.
 - promised but, as || Phần chèn "as the newspapers had promised" mở bằng phẩy, thiếu phẩy đóng.
@@ -159,7 +159,7 @@ P If the clock in the station had been right, the travelers would have had time 
 E "As it was" = nhưng thực tế thì. Nó thuộc về vế sau: "as it was, they ran...". Hai vế độc lập: chấm phẩy.
 K Đọc dấu phẩy sau "it was": nó đóng cụm mở đầu của mệnh đề thứ hai, nên ranh giới nằm TRƯỚC "as".
 #BOU X
-P The question of who invented the ______ settled, at least in the opinion of the two families who had argued about it for a century, by a letter found inside a wall.
+P The question of who invented the ______ settled, at least in the opinion of the two families who had argued about it for a century, by a letter found inside a wall. It had been signed by both inventors, who seem to have been friends.
 + zipper was
 - zipper, was || Không đặt dấu phẩy giữa chủ ngữ (dù dài) và động từ.
 - zipper: was || Dấu hai chấm tách chủ ngữ khỏi động từ.
@@ -167,7 +167,7 @@ P The question of who invented the ______ settled, at least in the opinion of th
 E Chủ ngữ là cả cụm "The question of who invented the zipper"; động từ là "was settled". Giữa hai phần không có dấu nào.
 K Bỏ phần chèn giữa hai dấu phẩy: "The question of who invented the zipper was settled by a letter". Câu liền mạch, không cần dấu.
 #FSS H
-P Neither the maps that the explorers had been given nor the guide who had drawn them ______ of any use once the river had changed its course.
+P Neither the maps that the explorers had been given nor the guide who had drawn them ______ of any use once the river had changed its course. The party followed the sound of water instead, and after nine days it reached a village that was on no map at all.
 + was
 - were || Với "neither... nor...", động từ theo chủ ngữ GẦN nó nhất: "the guide", số ít.
 - have been || Số nhiều, và sai thì so với "had changed".
@@ -175,7 +175,7 @@ P Neither the maps that the explorers had been given nor the guide who had drawn
 E "Neither A nor B": động từ hợp với B. B là "the guide who had drawn them", số ít: was.
 K Gạch bỏ mệnh đề "who had drawn them": "them" không phải chủ ngữ. Còn lại "nor the guide ____ of any use".
 #FSS H
-P The harbor pilot will not take a ship out unless its captain ______ the tide table, a rule that has annoyed three generations of captains and drowned none of them.
+P The harbor pilot will not take a ship out unless its captain ______ the tide table, a rule that has annoyed three generations of captains and drowned none of them. New captains sometimes laugh at him, and he waits politely until they have finished.
 + has read
 - will have read || Sau "unless" (điều kiện) không dùng "will" để nói tương lai.
 - had read || Quá khứ hoàn thành không khớp với "will not take".
@@ -183,7 +183,7 @@ P The harbor pilot will not take a ship out unless its captain ______ the tide t
 E Mệnh đề điều kiện đi với "will" dùng hiện tại hoặc hiện tại hoàn thành: has read.
 K Nhìn động từ của mệnh đề chính ("will not take") rồi nhớ: if, unless, when không đi với "will".
 #FSS X
-P Of the many arguments for keeping the old theater, the one that finally persuaded the council, whose members had not agreed about anything since spring, ______ that nobody could remember where the keys were.
+P Of the many arguments for keeping the old theater, the one that finally persuaded the council, whose members had not agreed about anything since spring, ______ that nobody could remember where the keys were. It was therefore agreed that nobody could be sent to close it.
 + was
 - were || Chủ ngữ là "the one", số ít; "arguments" và "members" đều nằm trong phần phụ.
 - being || Câu sẽ không có động từ chính.

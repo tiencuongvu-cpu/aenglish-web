@@ -128,7 +128,7 @@ Q Which choice most logically completes the text?
 E Phòng kín → đảng không biết người ta bầu cho ai → không mua phiếu nữa → người bán phiếu ở nhà.
 K Nối hai dữ kiện: "private booth" (không ai thấy) và "paying most for a vote" (mua phiếu).
 #BOU H
-P The lighthouse keeper was asked, when he retired, whether he had ever been ______ he answered that he had been lonely twice, and that both times there had been visitors.
+P The lighthouse keeper was asked, when he retired, whether he had ever been ______ he answered that he had been lonely twice, and that both times there had been visitors. He was asked whether he would miss it, and he said that he would know when he had tried.
 + lonely;
 - lonely? || Câu hỏi gián tiếp ("was asked... whether...") không dùng dấu hỏi.
 - lonely, || Dấu phẩy không nối được hai câu độc lập.
@@ -143,14 +143,14 @@ P A dictionary is often imagined as a court in which words are tried. Its editor
 E "Its editors, [who spend... used], describe it...": đóng phần chen dài rồi tới động từ chính.
 K Phần chen có dấu phẩy của danh sách bên trong ("menus, court records, and..."): đừng nhầm chúng với dấu phẩy đóng.
 #BOU H
-P The museum's smallest object is also its most visited. It is a clay tablet no larger than a cracker, on which a customer complains, in the writing of ancient ______ he has been sold bad copper.
+P The museum's smallest object is also its most visited. It is a clay tablet no larger than a cracker, on which a customer complains, in the writing of ancient ______ he has been sold bad copper. The merchant seems to have kept a whole collection of such letters.
 + Babylon, that
 - Babylon that || Phần chen "in the writing of ancient Babylon" mở bằng dấu phẩy phải đóng bằng dấu phẩy.
 - Babylon; that || Dấu chấm phẩy cắt động từ "complains" khỏi mệnh đề "that...".
 - Babylon: that || Dấu hai chấm cắt động từ "complains" khỏi mệnh đề "that...".
 E "a customer complains, [in the writing of ancient Babylon,] that he has been sold bad copper".
 #BOU X
-P Nobody has ever explained why the town built two identical churches on opposite sides of the same ______ not even the priest, who preaches in one of them on Sundays and keeps his bicycle in the other.
+P Nobody has ever explained why the town built two identical churches on opposite sides of the same ______ not even the priest, who preaches in one of them on Sundays and keeps his bicycle in the other. Travelers use them to tell which way the wind is blowing.
 + square,
 - square; || "not even the priest..." không phải mệnh đề độc lập.
 - square. || "not even the priest, who preaches..." đứng một mình là mảnh câu.
@@ -165,7 +165,7 @@ P The library lent books to ships, and the books came back, when they came back 
 - being || Không phải động từ chia thì.
 E "Every one of the volumes... is": số ít; các danh từ số nhiều xen giữa không tính.
 #FSS X
-P The general had given the order himself, in writing, and he was the last to admit it. Had the letter not been found in the lining of an old coat, ______
+P The general had given the order himself, in writing, and he was the last to admit it. Had the letter not been found in the lining of an old coat, ______ As it is, they have had to begin again, and two of them have apologized in print.
 + historians would still be blaming his officers.
 - historians will still be blaming his officers. || Điều kiện trái với thực tế cần "would", không dùng "will".
 - historians are still blaming his officers. || Thì hiện tại khẳng định một việc thật; ở đây là giả thiết.
@@ -173,7 +173,7 @@ P The general had given the order himself, in writing, and he was the last to ad
 E "Had the letter not been found" = "If... had not been found" → "would still be blaming" (kết quả giả định ở hiện tại).
 K Đảo ngữ "Had + chủ ngữ" là dấu hiệu câu điều kiện, không phải câu hỏi.
 #FSS H
-P The two brothers built the same boat from the same plans, and only one of the boats floated. Unlike his brother, who had measured every board twice, ______
+P The two brothers built the same boat from the same plans, and only one of the boats floated. Unlike his brother, who had measured every board twice, ______ He had trusted it, he pointed out, on eleven other boats. It was his brother who reminded him that those had been for rivers.
 + Anders had trusted his eye.
 - Anders's eye had been trusted. || So "his brother" với "Anders's eye": người với con mắt.
 - the boards that Anders cut had been measured by eye. || So "his brother" với "the boards".

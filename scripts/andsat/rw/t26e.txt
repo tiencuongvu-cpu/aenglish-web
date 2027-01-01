@@ -80,7 +80,7 @@ Q Which choice best states the main idea of the text?
 E "But travelers had been crossing the ocean all along. What had changed was...": cái mới là rệp kháng thuốc.
 K Lập luận: một nguyên nhân có từ lâu không giải thích được một thay đổi mới. Tìm cái THAY ĐỔI.
 #COT M
-P Some shops play slow music. Business professor Dalia Renn claims that when the music is slow, customers walk more slowly and, because they spend more time in the shop, buy more.
+P Customers seldom notice the songs that are played in a store, but the people who own the store choose them with care. Some shops play slow music. Business professor Dalia Renn claims that when the music is slow, customers walk more slowly and, because they spend more time in the shop, buy more.
 Q Which finding, if true, would most directly support Renn's claim?
 + On days with slow music, customers in one shop stayed eight minutes longer and spent more than on days with fast music.
 - On days with slow music, customers in one shop said that the music was more pleasant than on days with fast music. || Nói về cảm nhận, không nói thời gian ở lại hay tiền mua.
@@ -129,21 +129,21 @@ Q Which choice most logically completes the text?
 E Sân bay có giờ yên tĩnh thì chim hót đúng lúc đó; sân bay ồn suốt đêm thì hót sớm vô ích, nên chúng không hót sớm. Vậy chúng chọn giờ yên để được nghe thấy.
 K Dùng cả hai sân bay. Sân bay thứ hai là phép thử: không có giờ yên tĩnh thì không hót sớm.
 #BOU M
-P The oldest roller coasters were hills of ice that were built in Russia in the seventeenth ______ sat on blocks of ice with a little straw on top and slid down a slope as high as a six-story house.
+P The oldest roller coasters were hills of ice that were built in Russia in the seventeenth ______ sat on blocks of ice with a little straw on top and slid down a slope as high as a six-story house. Later a Frenchman put wheels under the seats, so that people could enjoy the ride in summer.
 + century. Riders
 - century, riders || Hai câu độc lập nối bằng dấu phẩy: comma splice.
 - century riders || Thiếu dấu câu giữa hai câu.
 - century, and, riders || Dấu phẩy sau "and" sai.
 E "Riders sat ... and slid..." là một câu mới có đủ chủ ngữ, động từ: dùng dấu chấm.
 #BOU M
-P Although the violin had been in the river for two ______ who found it was able to play a tune on it that same evening.
+P Although the violin had been in the river for two ______ who found it was able to play a tune on it that same evening. She put it beside an open window for a week, and then she took it to a shop to have the strings changed. It belongs to her now.
 + days, the woman
 - days. The woman || "Although..." đứng riêng thì không thành câu.
 - days; the woman || Chấm phẩy cần mệnh đề độc lập ở cả hai bên.
 - days the woman || Mệnh đề "Although..." đứng đầu phải có dấu phẩy sau nó.
 E Mệnh đề phụ "Although..." đứng trước mệnh đề chính: ngăn bằng dấu phẩy.
 #BOU H
-P The photographer Gordon Parks bought his first camera in a pawnshop in 1937, taught himself to use it, and ______ the first Black staff photographer at Life magazine.
+P The photographer Gordon Parks bought his first camera in a pawnshop in 1937, taught himself to use it, and ______ the first Black staff photographer at Life magazine. He went on to write books and music and to direct films, and he said that the camera had been his way of fighting injustice.
 + became, eleven years later,
 - became, eleven years later || Phần chèn mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
 - became eleven years later, || Đóng mà không mở.
@@ -151,21 +151,21 @@ P The photographer Gordon Parks bought his first camera in a pawnshop in 1937, t
 E "eleven years later" chen giữa "became" và "the first Black staff photographer": cần đủ hai dấu phẩy.
 K Phần chèn giống một đôi ngoặc: có mở phải có đóng. Bỏ nó đi, câu vẫn trọn: "became the first...".
 #BOU M
-P There are three things that a kite needs in order to fly: a ______ something to pull against it; and a tail, which keeps it from spinning.
+P There are three things that a kite needs in order to fly: a ______ something to pull against it; and a tail, which keeps it from spinning. A kite that has lost its tail will turn in circles and then dive. A strip of old cloth is enough to replace it.
 + wind;
 - wind, || Danh sách này ngăn bằng chấm phẩy ("it; and a tail"), vì mục cuối có dấu phẩy bên trong.
 - wind: || Đã có dấu hai chấm mở danh sách; các mục không ngăn bằng hai chấm.
 - wind || Thiếu dấu ngăn giữa hai mục.
 E Các mục phải ngăn cùng một kiểu dấu: "a wind; something...; and a tail, which...".
 #FSS M
-P The list of names that was carved on the back of the two old doors ______ longer than anybody had expected.
+P The list of names that was carved on the back of the two old doors ______ longer than anybody had expected. It took the two sisters a whole morning to copy it down. They found their grandmother near the top, and beside her a name that nobody knew.
 + was
 - were || Chủ ngữ là "The list", số ít; "names" và "doors" nằm trong phần phụ.
 - have been || Số nhiều.
 - being || Không phải động từ chia thì.
 E Bỏ phần giữa: "The list ... was longer than anybody had expected".
 #FSS H
-P If the bakers had known how many people were waiting outside in the rain, they ______ the doors an hour earlier.
+P If the bakers had known how many people were waiting outside in the rain, they ______ the doors an hour earlier. Instead the line went around the corner and past the church. By the time they turned the key, somebody had started to sing, and the whole street had joined in.
 + would have opened
 - will open || Câu điều kiện về quá khứ không đi với "will".
 - had opened || Đây là dạng của mệnh đề "if", không phải của mệnh đề chính.
@@ -173,7 +173,7 @@ P If the bakers had known how many people were waiting outside in the rain, they
 E If + had known → would have + quá khứ phân từ: việc không xảy ra trong quá khứ.
 K "had known" cho biết họ đã KHÔNG biết. Mệnh đề chính phải nói điều không xảy ra: would have opened.
 #FSS M
-P A kangaroo that is moving slowly uses its tail as a fifth leg, ______ against the ground to push the body forward.
+P A kangaroo that is moving slowly uses its tail as a fifth leg, ______ against the ground to push the body forward. When it wants to go fast, it lifts the tail off the ground and hops on its two strong back legs.
 + pressing it
 - presses it || Thêm động từ chia thì mà không có từ nối thì câu sai.
 - it presses || Tạo mệnh đề độc lập sau dấu phẩy: comma splice.

@@ -126,7 +126,7 @@ P The city's museum of ships is easy to reach by tram and costs nothing on weekd
 - morning || Run-on.
 E Hai mệnh đề độc lập: ", and".
 #BOU E
-P Every summer, my parents and I take a night train down the coast to visit my mother's side of the family. My cousin lives in Da ______ a city on the central coast of Vietnam.
+P Every summer, my parents and I take a night train down the coast to visit my mother's side of the family. My cousin lives in Da ______ a city on the central coast of Vietnam. He meets us at the station with a bag of warm bread, and we walk to the beach before breakfast.
 + Nang,
 - Nang || Cần dấu phẩy trước cụm giải thích.
 - Nang; || Phần sau không phải mệnh đề độc lập.
@@ -147,21 +147,21 @@ P Success did not come early to the writer whose books now fill a whole shelf in
 - novel: || Trước hai chấm chưa phải câu hoàn chỉnh.
 E Chủ ngữ "first novel" đi thẳng với động từ "sold".
 #FSS E
-P Nothing was thrown away on their grandfather's farm. Old doors became tables, and a broken fence became a set of chairs. Last summer, Nam and his sister ______ a small boat out of recycled wood.
+P Nothing was thrown away on their grandfather's farm. Old doors became tables, and a broken fence became a set of chairs. Last summer, Nam and his sister ______ a small boat out of recycled wood. It carried both of them across the pond, although one of them had to keep removing the water with a cup.
 + built
 - build || Last summer cần quá khứ.
 - will build || Tương lai, trái với last summer.
 - builds || Sai thì và sai số.
 E "Last summer": quá khứ đơn.
 #FSS E
-P Please be careful when you help to clear out the storeroom. Take a friend with you, and use the ladder by the door. The boxes on the top shelf ______ heavier than they look.
+P Please be careful when you help to clear out the storeroom. Take a friend with you, and use the ladder by the door. The boxes on the top shelf ______ heavier than they look. They are full of old books and metal tools, and one of them fell on a teacher last year.
 + are
 - is || Hòa hợp nhầm với shelf.
 - was || Số ít.
 - has been || Số ít.
 E Chủ ngữ là "The boxes" (số nhiều).
 #FSS M
-P It was raining hard, and the station was full of people who had just come out of the theater. Running to catch the last train, ______
+P It was raining hard, and the station was full of people who had just come out of the theater. Running to catch the last train, ______ She did not go back for it. By the time she reached her own stop, the rain had turned to snow, and she walked home with a newspaper over her head.
 + Lan dropped her umbrella on the platform.
 - Lan's umbrella fell onto the platform. || Cây dù không chạy.
 - the umbrella was dropped by Lan on the platform. || Chủ ngữ là cây dù.
@@ -175,7 +175,7 @@ P Bats are often thought to be blind. ______ most bats can see, and some see qui
 - Next, || Không có trình tự.
 E Câu 2 đính chính niềm tin sai ở câu 1.
 #TRA E
-P The old library had only ten computers. The new one, ______ has more than a hundred. On weekday afternoons, every one of them is in use, and students wait on the stairs for a place.
+P The old library had only ten computers. The new one, ______ has more than a hundred. On weekday afternoons, every one of them is in use, and students wait on the stairs for a place. Several of them have asked the director to keep the building open until midnight.
 + by contrast,
 - for example, || Không phải ví dụ.
 - therefore, || Không phải hệ quả.
@@ -204,6 +204,7 @@ N Bald eagles build nests high in tall trees.
 N A bald eagle nest can be more than two meters wide.
 N Burrowing owls nest in tunnels underground.
 N Burrowing owls often use tunnels dug by other animals.
+N Both birds hunt small animals, and both are found in North America.
 Q The student wants to contrast where the two birds nest. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + While bald eagles nest high in tall trees, burrowing owls nest in tunnels underground.
 - Burrowing owls often nest in tunnels that other animals have dug. || Chỉ một loài.

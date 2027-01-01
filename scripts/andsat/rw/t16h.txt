@@ -83,7 +83,7 @@ Q Which finding, if true, would most effectively answer the critics while suppor
 - In a region where most people speak two languages, the disease is less common among those who have emigrated than among those who have remained. || Lại cho thấy người di cư khỏe hơn, đúng ý phe chỉ trích.
 E Phải loại yếu tố nhập cư: chọn nơi người nói hai thứ tiếng KHÔNG phải dân nhập cư. Nếu khoảng cách bốn năm vẫn còn thì ngôn ngữ mới là nguyên nhân.
 #COT H
-P Julius Caesar is a tragedy written by William Shakespeare around 1599. A critic argues that Cassius tries to persuade Brutus that their inferior position is something for which they alone are responsible.
+P Julius Caesar is a tragedy written by William Shakespeare around 1599. A critic argues that Cassius tries to persuade Brutus that their inferior position is something for which they alone are responsible. Cassius thinks that Julius Caesar has become far too powerful, and he wants Brutus to join a plot against him.
 Q Which quotation from Julius Caesar, spoken by Cassius to Brutus, most effectively illustrates the critic's argument?
 + "Men at some time are masters of their fates: / The fault, dear Brutus, is not in our stars, / But in ourselves, that we are underlings."
 - "Why, man, he doth bestride the narrow world / Like a Colossus, and we petty men / Walk under his huge legs and peep about / To find ourselves dishonourable graves." || Tả vị thế thấp kém của họ, nhưng chưa nói lỗi tại ai.

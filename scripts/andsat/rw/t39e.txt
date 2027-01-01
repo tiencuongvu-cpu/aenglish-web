@@ -122,49 +122,49 @@ Q Which choice most logically completes the text?
 - avoiding the nets. || Tránh lưới không bù được số quả đã ăn.
 E Có lưới, không chim → sâu đầy cây; không lưới → ít sâu: chim đã "trả công" bằng việc ĂN SÂU.
 #BOU E
-P The Suez Canal was opened with a great celebration in ______ the first time, ships could sail from Europe to India without going all the way around Africa.
+P The Suez Canal was opened with a great celebration in ______ the first time, ships could sail from Europe to India without going all the way around Africa. The trip became shorter by thousands of miles. Sailing ships could make little use of the new route, and steamships soon took their place.
 + 1869. For
 - 1869, for || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - 1869 for || Hai câu dính liền.
 - 1869 for, || Hai câu dính liền, và dấu phẩy cắt "for" khỏi "the first time".
 E Hai câu độc lập: tách bằng dấu chấm.
 #BOU M
-P Bashō, a poet who walked hundreds of miles through the north of ______ about the frogs, the rain, and the old temples that he met on the way.
+P Bashō, a poet who walked hundreds of miles through the north of ______ about the frogs, the rain, and the old temples that he met on the way. His short poems catch a single moment, often in only three lines. People still follow the same road today with his book in their bags.
 + Japan, wrote
 - Japan wrote || Phần giải thích "a poet who..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
 - Japan; wrote || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "wrote".
 - Japan, and wrote || "and" làm câu mất động từ chính.
 E "Bashō, [a poet who...], wrote...": đủ hai dấu phẩy.
 #BOU M
-P The tickets for the spring concerts go on sale on Monday. The orchestra will play in three cities this spring: Lyon, France; Turin, ______ Basel, Switzerland.
+P The tickets for the spring concerts go on sale on Monday. The orchestra will play in three cities this spring: Lyon, France; Turin, ______ Basel, Switzerland. Students can buy them for half price at the door. The concerts usually sell out within a few days, so it is a good idea to come early.
 + Italy; and
 - Italy, and || Các mục đã có dấu phẩy bên trong thì ngăn nhau bằng dấu chấm phẩy.
 - Italy and || Thiếu dấu ngăn giữa hai mục.
 - Italy: and || Dấu hai chấm không dùng để ngăn các mục.
 E "Lyon, France; Turin, Italy; and Basel, Switzerland": giữ dấu chấm phẩy cho đều.
 #BOU M
-P Anyone who visits the town in January should take a thick sweater. The old theater has no ______ the actors keep their coats on until the very moment that they step onto the stage.
+P Anyone who visits the town in January should take a thick sweater. The old theater has no ______ the actors keep their coats on until the very moment that they step onto the stage. Nobody has ever complained, because the plays are very good.
 + heating, so
 - heating so, || Dấu phẩy phải đứng trước "so".
 - heating, therefore || "therefore" không phải liên từ: hai câu nối bằng dấu phẩy là sai.
 - heating therefore || Hai câu dính liền.
 E Hai câu độc lập nối bằng dấu phẩy + "so".
 #FSS E
-P Opals get their colors from tiny balls of silica that lie in rows inside the stone. When light enters an opal, the balls ______ it into red, green, and blue, just as raindrops do in a rainbow.
+P Opals get their colors from tiny balls of silica that lie in rows inside the stone. When light enters an opal, the balls ______ it into red, green, and blue, just as raindrops do in a rainbow. A stone in which the balls are not in order shows no colors at all.
 + split
 - splits || Chủ ngữ là "the balls" (số nhiều).
 - splitting || Không phải động từ chia thì; mệnh đề thiếu động từ chính.
 - has split || "has" không đi với "the balls".
 E Chủ ngữ số nhiều "the balls", thì hiện tại → "split".
 #FSS M
-P The library keeps a box of letters that were written by children during the war. In one of the ______ a girl asks her father to bring back a parrot.
+P The library keeps a box of letters that were written by children during the war. In one of the ______ a girl asks her father to bring back a parrot. In another, a boy explains that the cat has had kittens and that he has named one of them after the postman. Visitors may read all of them.
 + letters,
 - letter's, || Không có gì thuộc về lá thư; cần danh từ số nhiều.
 - letters', || Dấu sở hữu nhưng không có vật được sở hữu.
 - letter, || "one of the" phải đi với danh từ số nhiều.
 E "one of the" + danh từ số nhiều, không sở hữu: "letters".
 #FSS M
-P Although the two men had never met, each of them built a machine for sewing in the 1840s and believed that ______ had been the first to think of it.
+P Although the two men had never met, each of them built a machine for sewing in the 1840s and believed that ______ had been the first to think of it. They argued about it in the newspapers for years. By then, families everywhere were using machines that took something from each.
 + he
 - himself || Đại từ phản thân không làm chủ ngữ của "had been".
 - him || "him" là tân ngữ, không làm chủ ngữ của "had been".
@@ -178,7 +178,7 @@ P A cashew is not really a nut. It is a seed that hangs from the bottom of a fru
 - For instance, || Câu sau là hệ quả, không phải ví dụ.
 E Vỏ có dầu gây bỏng → VÌ VẬY không bán cả vỏ.
 #TRA M
-P In 1845, a potato disease reached Ireland, where millions of people ate almost nothing else. ______ grain and cattle were still being shipped out of Irish ports to be sold in England. People starved within sight of the boats.
+P In 1845, a potato disease reached Ireland, where millions of people ate almost nothing else. ______ grain and cattle were still being shipped out of Irish ports to be sold in England. People starved within sight of the boats. Many others left the country forever.
 + At the same time,
 - As a result, || Tàu chở hàng đi không phải hậu quả của bệnh khoai tây.
 - In other words, || Câu sau thêm một sự việc khác, không diễn đạt lại.

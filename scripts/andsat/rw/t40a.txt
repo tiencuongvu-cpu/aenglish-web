@@ -88,7 +88,7 @@ Q Which finding, if true, would most directly support Achterberg's claim?
 E Hai vế: dịch bệnh KHÔNG làm làng trống (1445 vẫn gần đủ hộ) và làng trống SAU khi có cừu (1460).
 K Giả thuyết "không phải A mà là B" cần bằng chứng cho cả hai nửa: sau A chưa đổi, sau B mới đổi.
 #COT H
-P "An Essay on Man" is a 1733–34 poem by Alexander Pope. A student claims that Pope describes human beings as placed uncomfortably between greatness and weakness.
+P "An Essay on Man" is a 1733–34 poem by Alexander Pope. A student claims that Pope describes human beings as placed uncomfortably between greatness and weakness. The poem discusses the place of human beings in the universe, and it is written in rhyming pairs of lines that many readers have learned by heart.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Plac'd on this isthmus of a middle state, / A being darkly wise, and rudely great"
 - "Know then thyself, presume not God to scan; / The proper study of mankind is man." || Khuyên con người nghiên cứu chính mình, chưa nói vị trí ở giữa.
@@ -126,14 +126,14 @@ Q Which choice most logically completes the text?
 E Kem mạnh chặn nhiều nắng hơn, nhưng người dùng ở ngoài gần năm tiếng thay vì hai: phần được bảo vệ đã bị "TIÊU" vào việc ở lâu hơn.
 K Khi công cụ tốt mà kết quả không tốt hơn, hãy tìm xem HÀNH VI người dùng đã đổi thế nào.
 #BOU H
-P The Tale of Genji, a novel of more than a thousand pages that was written by a lady at the Japanese court about a thousand years ______ been called the first novel in the world.
+P The Tale of Genji, a novel of more than a thousand pages that was written by a lady at the Japanese court about a thousand years ______ been called the first novel in the world. Readers still argue about how she meant it to end.
 + ago, has often
 - ago has often || Phần chen "a novel of more than..." mở bằng dấu phẩy phải đóng bằng dấu phẩy.
 - ago; has often || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "has".
 - ago, it has often || "it" thành chủ ngữ thừa.
 E "The Tale of Genji, [a novel of...], has often been called": đủ hai dấu phẩy.
 #BOU X
-P The first night of Igor Stravinsky's ballet The Rite of Spring, in Paris in 1913, has become a ______ the audience laughed, then shouted, then fought, and the dancers could no longer hear the orchestra.
+P The first night of Igor Stravinsky's ballet The Rite of Spring, in Paris in 1913, has become a ______ the audience laughed, then shouted, then fought, and the dancers could no longer hear the orchestra. The music is now played everywhere, and people sit still for it.
 + legend: according to most accounts,
 - legend, according to most accounts, || Chỉ có dấu phẩy giữa hai câu độc lập.
 - legend, according to most accounts || Hai câu độc lập cần dấu mạnh hơn dấu phẩy.
@@ -141,14 +141,14 @@ P The first night of Igor Stravinsky's ballet The Rite of Spring, in Paris in 19
 E Câu đầu trọn ý; phần sau giải thích "legend" → dấu hai chấm, rồi cụm mở đầu + dấu phẩy.
 K Hỏi "according to most accounts" thuộc về vế nào: nó nói về việc khán giả đánh nhau, tức là vế sau.
 #BOU H
-P Before she began to sing in nightclubs, Nina Simone had hoped to become a concert ______ that she had begun to prepare for as a small child in North Carolina.
+P Before she began to sing in nightclubs, Nina Simone had hoped to become a concert ______ that she had begun to prepare for as a small child in North Carolina. She never stopped playing Bach. Listeners who knew his music could hear it underneath her own songs.
 + pianist, a career
 - pianist. A career || Phần sau là mảnh câu, không có động từ chính.
 - pianist; a career || Sau dấu chấm phẩy phải là một mệnh đề độc lập.
 - pianist a career || Cụm giải thích phải tách bằng dấu phẩy.
 E "a career that she had begun to prepare for" là cụm danh từ giải thích thêm: nối bằng dấu phẩy.
 #BOU X
-P George Balanchine was once asked what one of his ballets was about. "It is about twenty-eight minutes long," ______ which was both a joke and, to those who knew him, a fairly complete statement of his views.
+P George Balanchine was once asked what one of his ballets was about. "It is about twenty-eight minutes long," ______ which was both a joke and, to those who knew him, a fairly complete statement of his views. The reporter wrote it down and asked nothing else.
 + he replied,
 - he replied; || Sau dấu chấm phẩy phải là mệnh đề độc lập, nhưng "which was..." là mệnh đề phụ.
 - he replied. || "which was both a joke..." đứng một mình thành mảnh câu.
@@ -156,14 +156,14 @@ P George Balanchine was once asked what one of his ballets was about. "It is abo
 E Mệnh đề quan hệ "which was..." bổ sung ý cho câu trả lời → dấu phẩy.
 K "which" ở đầu phần sau: không thể đứng thành câu riêng, nên loại dấu chấm và chấm phẩy.
 #FSS H
-P The number of people who can still weave this cloth in the traditional way, with threads that are dyed before they reach the loom, ______ to fewer than a dozen since the last workshop closed.
+P The number of people who can still weave this cloth in the traditional way, with threads that are dyed before they reach the loom, ______ to fewer than a dozen since the last workshop closed. Two of them have agreed to be filmed at work.
 + has fallen
 - have fallen || Chủ ngữ là "The number" (số ít), không phải "people" hay "threads".
 - are falling || "are" không đi với "The number".
 - were falling || "were" không đi với "The number", và "since" cần thì hoàn thành.
 E "The number of..." là số ít; "since the last workshop closed" → hiện tại hoàn thành: "has fallen".
 #FSS X
-P The book had been brought from Tibet by an uncle who traded in tea. Unable to read the language but fascinated by the shapes of its letters, ______
+P The book had been brought from Tibet by an uncle who traded in tea. Unable to read the language but fascinated by the shapes of its letters, ______ Years later a printer asked where he had learned to draw a curve. He told the truth, and the printer laughed.
 + the young designer copied whole pages of the book by hand, as if they had been drawings.
 - whole pages of the book were copied by hand by the young designer, as if they had been drawings. || Trang sách không thể "unable to read".
 - the young designer's notebooks were filled with whole pages that had been copied from the book by hand. || Chủ ngữ là "notebooks", không phải nhà thiết kế.
@@ -171,7 +171,7 @@ P The book had been brought from Tibet by an uncle who traded in tea. Unable to 
 E Người "unable to read... but fascinated" phải là chủ ngữ ngay sau dấu phẩy: "the young designer".
 K Coi chừng sở hữu cách: "the designer's notebooks" là những cuốn sổ, không phải nhà thiết kế.
 #FSS H
-P The bell tower had been leaning for years, and nobody had worried about it. Had the engineers measured it even a month earlier, the square below ______ in time, and the morning market would have been held somewhere else.
+P The bell tower had been leaning for years, and nobody had worried about it. Had the engineers measured it even a month earlier, the square below ______ in time, and the morning market would have been held somewhere else. As it was, a single brick fell among the lettuces.
 + would have been closed
 - will be closed || Điều kiện trái với quá khứ, không phải dự đoán tương lai.
 - had been closed || Thiếu "would" trong mệnh đề chính của câu điều kiện.

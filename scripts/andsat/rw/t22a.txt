@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Fontes's claim?
 - The flies laid eggs on the heads of carriers more often than they did on the heads of the small ants that worked inside the nest. || Cho thấy kiến khuân bị tấn công, không nói kiến nhỏ có liên quan.
 E Nếu để chống ruồi thì phải nhiều vào giờ có ruồi, trong khi lượng lá như nhau.
 #COT H
-P Romeo and Juliet is a play by William Shakespeare from the 1590s about lovers whose families are enemies. A student claims that Juliet reasons that a person's name is separate from what the person really is.
+P Romeo and Juliet is a play by William Shakespeare from the 1590s about lovers whose families are enemies. A student claims that Juliet reasons that a person's name is separate from what the person really is. She is speaking to herself at night, on a balcony, and does not know that Romeo can hear her.
 Q Which quotation from the play most effectively illustrates the student's claim?
 + "What's in a name? that which we call a rose / By any other name would smell as sweet"
 - "O Romeo, Romeo! wherefore art thou Romeo? / Deny thy father and refuse thy name" || Nàng than về cái tên và mong chàng bỏ nó, chưa lập luận rằng tên tách khỏi con người.
@@ -128,21 +128,21 @@ P The Spanish friar who first described the city wrote that its streets were wid
 - ordered. And that || Biến phần sau thành câu cụt.
 E Chuỗi: "that its streets..., that its markets..., and that its people...".
 #BOU H
-P Slow as it is, the clock in the tower has one ______ it has been wrong by the same eleven minutes for so long that the whole town allows for them.
+P Slow as it is, the clock in the tower has one ______ it has been wrong by the same eleven minutes for so long that the whole town allows for them. Visitors miss their trains because of it, and a plan to have it repaired was voted down last spring.
 + virtue:
 - virtue, || Lỗi comma splice.
 - virtue || Thiếu dấu giữa hai mệnh đề độc lập.
 - virtue, that || "one virtue, that it has..." mở mệnh đề bằng phẩy sai cách và không giới thiệu được nội dung.
 E Phần sau nói rõ "one virtue" là gì: hai chấm.
 #BOU H
-P The bombardier beetle, when it is ______ mixes two chemicals in a chamber near its tail and fires the boiling result at its enemy in a stream of as many as five hundred bursts a second.
+P The bombardier beetle, when it is ______ mixes two chemicals in a chamber near its tail and fires the boiling result at its enemy in a stream of as many as five hundred bursts a second. The liquid is hot enough to hurt a frog, and a frog that has been hit once will seldom try again.
 + attacked,
 - attacked || Phần chèn "when it is attacked" mở bằng phẩy thì phải đóng bằng phẩy.
 - attacked; || Chấm phẩy cắt chủ ngữ khỏi động từ "mixes".
 - attacked: || Hai chấm cũng cắt chủ ngữ khỏi động từ.
 E "The bombardier beetle, when it is attacked, mixes...": cặp dấu phẩy.
 #BOU X
-P What the restorers found beneath the varnish, and what none of the letters that the painter wrote during those ______ was a second signature, in a different hand.
+P What the restorers found beneath the varnish, and what none of the letters that the painter wrote during those ______ was a second signature, in a different hand. It belonged to a pupil who had died young, and the museum has now added her name to the label beside the picture.
 + years had mentioned,
 - years had mentioned || Phần ", and what none of the letters... had mentioned," mở bằng phẩy nên phải đóng trước "was".
 - years, had mentioned || "that the painter wrote during those years" là phần cần thiết: không đặt phẩy trước "had", và lại thiếu phẩy trước "was".

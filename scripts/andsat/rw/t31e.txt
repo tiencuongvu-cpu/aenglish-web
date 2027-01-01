@@ -75,7 +75,7 @@ Q According to the text, why does the pen stay almost still during an earthquake
 - It records only earthquakes that are very weak. || Không nhắc động đất mạnh hay yếu.
 E "a pen is fixed to the weight... so heavy that it hardly moves".
 #COT E
-P A baker noticed that the pretzels in her shop sold better in the afternoon when the door was left open. She thinks that the smell of the pretzels brings people in from the street.
+P A baker noticed that the pretzels in her shop sold better in the afternoon when the door was left open. She thinks that the smell of the pretzels brings people in from the street. She has written down what was sold each day since the spring.
 Q Which finding, if true, would most directly support the baker's idea?
 + When the door was open but nothing was being baked, she sold no more pretzels than usual.
 - When the door was open, people in the shop said that it was too cold. || Nói về khách ĐÃ vào, không nói vì sao họ vào.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the baker's idea?
 - When the door was open, she baked the same number of pretzels as usual. || Số bánh nướng không cho biết vì sao khách vào.
 E Cửa mở mà không có mùi thì không bán thêm được: vậy chính MÙI, không phải cánh cửa mở, kéo khách vào.
 #COT M
-P "Sonnet 55" is a 1609 poem by William Shakespeare that is addressed to a person whom the speaker admires. A student claims that the speaker thinks that poetry lasts longer than things made of stone.
+P "Sonnet 55" is a 1609 poem by William Shakespeare that is addressed to a person whom the speaker admires. A student claims that the speaker thinks that poetry lasts longer than things made of stone. Many of Shakespeare's poems from these years talk about time and what it does to people.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Not marble nor the gilded monuments / Of princes shall outlive this powerful rhyme"
 - "'Gainst death and all-oblivious enmity / Shall you pace forth" || Nói người được ca ngợi vượt qua cái chết; không so sánh thơ với đá.
@@ -120,49 +120,49 @@ Q Which choice most logically completes the text?
 - kept them from finding the pottery. || Ngược lại: nhờ lửng mà họ tìm thấy.
 E Người không được đào; lửng đào và đẩy đất có đồ cổ ra ngoài: nó đã ĐÀO HỘ họ.
 #BOU E
-P Tornadoes can form in many parts of the ______ most of them occur in the United States, where warm wet air meets cold dry air over a wide flat country.
+P Tornadoes can form in many parts of the ______ most of them occur in the United States, where warm wet air meets cold dry air over a wide flat country. People who live there learn as children where to go when they hear the warning.
 + world, but
 - world but, || Dấu phẩy phải đứng TRƯỚC "but", không phải sau.
 - world || Hai câu đầy đủ dính liền, không có dấu hay từ nối.
 - world, || Chỉ dấu phẩy giữa hai câu độc lập là sai (comma splice).
 E Nối hai câu độc lập: dấu phẩy + but.
 #BOU E
-P Soy sauce is made from only four ______ salt, water, and wheat. It can take a year or more to reach its full taste, because the work is done by living molds and yeasts.
+P Soy sauce is made from only four ______ salt, water, and wheat. It can take a year or more to reach its full taste, because the work is done by living molds and yeasts. The dark color comes slowly, as the mixture ages.
 + things: soybeans,
 - things soybeans, || Thiếu dấu mở danh sách.
 - things; soybeans, || Sau dấu chấm phẩy phải là câu đầy đủ; đây là danh sách.
 - things. Soybeans, || Phần sau chỉ là danh sách, không thành câu.
 E Câu đầy đủ "made from only four things" + dấu hai chấm + danh sách bốn thứ.
 #BOU M
-P Mae Jemison carried several objects that mattered to her into ______ a poster of the dancer Judith Jamison, a statue from West Africa, and a photograph of the pilot Bessie Coleman.
+P Mae Jemison carried several objects that mattered to her into ______ a poster of the dancer Judith Jamison, a statue from West Africa, and a photograph of the pilot Bessie Coleman. She wanted people who had been left out of such journeys to have a place on hers.
 + space:
 - space || Danh sách giải thích "several objects" cần dấu hai chấm phía trước.
 - space; || Sau dấu chấm phẩy phải là câu đầy đủ, đây chỉ là danh sách.
 - space, and || "and" làm danh sách thành thứ thêm vào ngoài "several objects".
 E Câu trước đã đầy đủ và báo trước "several objects"; dấu hai chấm mở danh sách.
 #BOU M
-P Leeches are still used in some hospitals. After a finger has been sewn back on, blood can collect in ______ leech will drink it and, at the same time, keep the rest of the blood flowing.
+P Leeches are still used in some hospitals. After a finger has been sewn back on, blood can collect in ______ leech will drink it and, at the same time, keep the rest of the blood flowing. When it is full, it lets go by itself, and a nurse takes it away.
 + it, and a
 - it, a || Hai câu độc lập chỉ có dấu phẩy.
 - it and, a || Dấu phẩy phải đứng trước "and".
 - it a || Hai câu dính liền.
 E "blood can collect in it" và "a leech will drink it" là hai câu đầy đủ: nối bằng dấu phẩy + and.
 #FSS E
-P The roller coasters in the old park, which was built in 1927, ______ of wood and make a great deal of noise.
+P The roller coasters in the old park, which was built in 1927, ______ of wood and make a great deal of noise. Most people hear them long before they see them. A man walks along the whole track every morning with a hammer and listens to the sound of each board.
 + are made
 - is made || Chủ ngữ là "roller coasters" (số nhiều), không phải "park".
 - was made || Số ít, và còn lệch thì với "make".
 - making || Không phải động từ chính.
 E Bỏ "in the old park, which...": "The roller coasters are made... and make".
 #FSS M
-P Every one of the runners said that the hill near the end was the hardest part, and then ______ all said that they would be back next year.
+P Every one of the runners said that the hill near the end was the hardest part, and then ______ all said that they would be back next year. The town had put a band at the top of it. The musicians played for six hours, and they said that they were more tired than anyone.
 + they
 - it || Người chạy không phải "it".
 - he || "all said that they" cần đại từ số nhiều.
 - them || "them" là tân ngữ, không làm chủ ngữ của "said".
 E "all said that they would": chủ ngữ số nhiều, dạng chủ ngữ: they.
 #FSS E
-P Last winter, the lake froze so hard that people ______ across it to the island and back.
+P Last winter, the lake froze so hard that people ______ across it to the island and back. Somebody set up a table in the middle and sold hot chocolate. The fish, we supposed, looked up and wondered what had happened to the sky.
 + walked
 - walk || "Last winter... froze": quá khứ.
 - will walk || Tương lai không hợp với "Last winter".

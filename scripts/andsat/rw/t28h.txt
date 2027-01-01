@@ -135,7 +135,7 @@ Q Which choice most logically completes the text?
 E Năm không dạy vẫn có đúng hoa văn ấy: nó đến từ may rủi, nên không cho biết gì về khóa học, tốt hay xấu.
 K Phân biệt "bằng chứng này không nói lên điều gì" với "khóa học vô ích". Đề SAT rất hay gài câu trả lời đi quá một bước.
 #BOU X
-P The gardener's rule, which she had learned from her mother and which her mother, so far as anybody ______ made up, was never to plant anything on a day when you were in a hurry.
+P The gardener's rule, which she had learned from her mother and which her mother, so far as anybody ______ made up, was never to plant anything on a day when you were in a hurry. It was the one rule that her own daughter was never able to keep.
 + knew, had
 - knew had || Phần chèn "so far as anybody knew" mở bằng phẩy sau "mother" thì phải đóng bằng phẩy.
 - knew; had || Chấm phẩy tách chủ ngữ "her mother" khỏi động từ "had made up".
@@ -143,7 +143,7 @@ P The gardener's rule, which she had learned from her mother and which her mothe
 E "so far as anybody knew" chen giữa hai dấu phẩy: "which her mother, ..., had made up".
 K Có ba tầng: câu chính (The rule was...), hai mệnh đề "which", và phần chèn nhỏ. Bóc từ trong ra ngoài.
 #BOU X
-P What the two reports disagree about is not whether the bridge was safe, which nobody now believes, or who had ______ who had known, and for how long, that it was not.
+P What the two reports disagree about is not whether the bridge was safe, which nobody now believes, or who had ______ who had known, and for how long, that it was not. The first report names nobody. The second names eleven people, and two of them had written the first.
 + designed it, but
 - designed it; but || Phần sau "but" không phải mệnh đề độc lập mà là vế thứ hai của "not... but...".
 - designed it. But || Cắt đôi cặp "not... but...", phần sau thành mảnh câu.
@@ -151,7 +151,7 @@ P What the two reports disagree about is not whether the bridge was safe, which 
 E Cặp "not (whether...) or (who...), but (who had known...)": một câu, phẩy trước "but".
 K "is not A or B, but C". Tìm chữ "not" trước để biết "but" đang nối một cặp, không phải mở câu mới.
 #BOU H
-P The violinist had one rule for her students, and it was not about the ______ never practice a mistake, she told them, for it will be the only thing that you remember.
+P The violinist had one rule for her students, and it was not about the ______ never practice a mistake, she told them, for it will be the only thing that you remember. Some of them thought that this was a riddle, and the best of them slowed down.
 + violin:
 - violin, || Nối hai câu độc lập chỉ bằng phẩy: comma splice.
 - violin || Thiếu dấu câu giữa hai phần.
@@ -159,7 +159,7 @@ P The violinist had one rule for her students, and it was not about the ______ n
 E Vế trước báo có một quy tắc; vế sau nêu quy tắc ấy: dấu hai chấm.
 K Lời dặn bắt đầu bằng "never practice" là câu mệnh lệnh, tức là mệnh đề độc lập dù không thấy chủ ngữ.
 #BOU H
-P The harbor has silted up, the railroad has gone, and the factory that once employed half the town is a museum of itself; the people, ______ have stayed, and there are more of them every year.
+P The harbor has silted up, the railroad has gone, and the factory that once employed half the town is a museum of itself; the people, ______ have stayed, and there are more of them every year. They say that it is a good place in which to be out of date.
 + however,
 - however || Phần chèn mở bằng phẩy trước "however" thì phải đóng bằng phẩy sau nó.
 - however; || Chấm phẩy tách chủ ngữ "the people" khỏi "have stayed".
@@ -167,7 +167,7 @@ P The harbor has silted up, the railroad has gone, and the factory that once emp
 E "the people, however, have stayed": "however" chen giữa chủ ngữ và động từ, hai bên đều có phẩy.
 K Nhìn dấu phẩy có sẵn trước chỗ trống: nó cần một dấu phẩy thứ hai làm cặp.
 #FSS X
-P It was the kind of town in which a stranger's name, his business, and the time of the train that he hoped to catch ______ to everybody before he had finished his breakfast.
+P It was the kind of town in which a stranger's name, his business, and the time of the train that he hoped to catch ______ to everybody before he had finished his breakfast. Mr. Lowe, who had told nobody any of them, began to enjoy himself.
 + were known
 - was known || Chủ ngữ ghép ba phần (name, business, and time): số nhiều.
 - knowing || Không phải động từ chia thì.
@@ -175,7 +175,7 @@ P It was the kind of town in which a stranger's name, his business, and the time
 E "a stranger's name, his business, and the time ... were known": ba thứ nối bằng "and".
 K Danh từ sát chỗ trống là "train", và "that he hoped to catch" xen giữa. Tìm lại đủ ba mục của danh sách.
 #FSS X
-P Far from settling the question of who had painted the ceiling, ______ to a second painter, and then to a third, and by the end of the year there were scholars who doubted that it was a ceiling.
+P Far from settling the question of who had painted the ceiling, ______ to a second painter, and then to a third, and by the end of the year there were scholars who doubted that it was a ceiling. The guides now say simply that it is old.
 + the discovery of the signature pointed
 - there was a signature, which pointed || Sau dấu phẩy là "there was", không có danh từ nào cho cụm mở đầu bổ nghĩa.
 - the discovery of the signature, which pointed || Mệnh đề "which" nuốt mất động từ: "the discovery" không còn động từ chính.
@@ -183,7 +183,7 @@ P Far from settling the question of who had painted the ceiling, ______ to a sec
 E Thứ "far from settling the question" là "the discovery": nó phải là chủ ngữ ngay sau dấu phẩy.
 K Thử hỏi: cái gì đã được mong là sẽ giải quyết câu hỏi? Việc phát hiện ra chữ ký.
 #FSS H
-P The committee recommended that every ship on the route ______ two radios, one of which should never be turned off.
+P The committee recommended that every ship on the route ______ two radios, one of which should never be turned off. It had studied eleven accidents, and in seven of them another ship had been near enough to help. Nobody on board that ship had been listening at the time.
 + carry
 - carries || Sau "recommended that" dùng động từ nguyên mẫu (subjunctive), không chia.
 - carried || Không dùng quá khứ sau "recommended that".

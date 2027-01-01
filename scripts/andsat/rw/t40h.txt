@@ -135,7 +135,7 @@ P Tin cans were being sold in England by about 1813. The can opener was not pate
 - simple; "Cut || Dấu chấm phẩy không dùng để giới thiệu lời trích.
 E "the instructions... were simple" là câu trọn ý, lời trích nêu nội dung → dấu hai chấm.
 #BOU X
-P What the explorers took for the mouth of a river that would lead them to the other side of the ______ a bay so wide that they sailed in it for eleven days before they met the far shore.
+P What the explorers took for the mouth of a river that would lead them to the other side of the ______ a bay so wide that they sailed in it for eleven days before they met the far shore. They named it after their disappointment.
 + continent was
 - continent, was || Dấu phẩy cắt chủ ngữ (cả cụm "What... continent") khỏi động từ "was".
 - continent; was || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "was".
@@ -143,14 +143,14 @@ P What the explorers took for the mouth of a river that would lead them to the o
 E Chủ ngữ là cả mệnh đề danh từ "What the explorers took for... continent"; động từ "was" theo ngay sau, không dấu.
 K Chủ ngữ dài bao nhiêu cũng không được ngăn với động từ bằng một dấu phẩy lẻ.
 #BOU H
-P The architect drew the staircase first and the rest of the house afterward, because she believed that people remember how they entered a ______ and that they forget, within a day or two, almost everything else about it.
+P The architect drew the staircase first and the rest of the house afterward, because she believed that people remember how they entered a ______ and that they forget, within a day or two, almost everything else about it. Her clients complained about the kitchen for years.
 + building
 - building, || "believed that... and that...": hai mệnh đề "that" song song, không tách bằng dấu phẩy.
 - building; || Sau dấu chấm phẩy phải là mệnh đề độc lập; "and that they forget" thì không.
 - building: || Dấu hai chấm cắt đôi hai tân ngữ song song của "believed".
 E "believed that people remember... and that they forget...": hai tân ngữ nối bằng "and", không dấu.
 #BOU X
-P The report that she published in 1871 is only nine pages long. The botanist, whose notebooks had been lost in a shipwreck, had nothing left but the plants ______ these, as it happened, were enough.
+P The report that she published in 1871 is only nine pages long. The botanist, whose notebooks had been lost in a shipwreck, had nothing left but the plants ______ these, as it happened, were enough. Every later book on the subject begins by thanking her for it.
 + themselves;
 - themselves, || Dấu phẩy không nối được hai câu độc lập.
 - themselves || Hai câu dính liền.
@@ -158,14 +158,14 @@ P The report that she published in 1871 is only nine pages long. The botanist, w
 E Hai câu độc lập: "The botanist... had nothing left but the plants themselves" và "these... were enough" → dấu chấm phẩy.
 K "as it happened" đã có đủ hai dấu phẩy của nó; chỗ trống chỉ còn một việc là nối hai câu.
 #FSS H
-P Neither the letters that the poet wrote to her publisher nor the diary that she kept for sixty years ______ any mention of the long illness about which her friends wrote so often.
+P Neither the letters that the poet wrote to her publisher nor the diary that she kept for sixty years ______ any mention of the long illness about which her friends wrote so often. One of those friends, a doctor, thought that she was hiding it from herself.
 + makes
 - make || Với "neither... nor", động từ theo chủ ngữ GẦN hơn: "the diary" (số ít).
 - have made || Số nhiều, sai với "the diary".
 - are making || Số nhiều, sai với "the diary".
 E "Neither A nor B": động từ hợp với B = "the diary" → "makes".
 #FSS X
-P Every tourist who walks along the cliff takes the same photograph. Long after it had stopped being useful, ______
+P Every tourist who walks along the cliff takes the same photograph. Long after it had stopped being useful, ______ They no longer had any reason to go up there, they said, except that the ships would have noticed. No ship had passed that way for eleven years.
 + the lighthouse was still painted every spring by the two old men who had once kept its lamp.
 - the two old men who had once kept its lamp still painted the lighthouse every spring. || "it" ở cụm đầu sẽ chỉ hai ông già: sai cả số lẫn nghĩa.
 - painting the lighthouse every spring was still a habit of the two old men who had once kept its lamp. || Chủ ngữ là việc sơn; việc sơn không phải thứ "had stopped being useful".
@@ -173,7 +173,7 @@ P Every tourist who walks along the cliff takes the same photograph. Long after 
 E "it had stopped being useful" phải chỉ vật là chủ ngữ ngay sau đó: "the lighthouse".
 K Mệnh đề đầu có "it": hỏi "it" là cái gì, rồi tìm đáp án đặt đúng vật đó làm chủ ngữ.
 #FSS H
-P Eleven designs for the new pump were entered in the contest. The committee praised the young engineer's design for its simplicity, its low cost, and ______
+P Eleven designs for the new pump were entered in the contest. The committee praised the young engineer's design for its simplicity, its low cost, and ______ It was chosen over ten others that were faster. The farmers who now use it have added a few repairs of their own, mostly with wire.
 + its ability to be repaired with ordinary tools.
 - that it could be repaired with ordinary tools. || Hai mục đầu là cụm danh từ "its...": mục thứ ba phải cùng dạng.
 - it could be repaired with ordinary tools. || Là một câu, không song song với "its simplicity, its low cost".

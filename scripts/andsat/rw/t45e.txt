@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Nyman's claim?
 - A closed jar held more kinds of moss at the end of a year than it had held at the start. || Số loài rêu không cho biết nước đi đâu.
 E Lọ kín không đổi cân nặng: nước KHÔNG mất đi; lọ hở thì khô.
 #COT M
-P "Bright Star" is a poem by John Keats that was first published in 1838. A student claims that the speaker wishes to be as constant as a star that never moves.
+P "Bright Star" is a poem by John Keats that was first published in 1838. A student claims that the speaker wishes to be as constant as a star that never moves. He is speaking about someone he loves, and he thinks of a light that shines all night above the sea and the snow.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Bright star, would I were stedfast as thou art"
 - "The moving waters at their priestlike task / Of pure ablution round earth's human shores" || Tả biển, không nói điều người nói ước.
@@ -119,49 +119,49 @@ Q Which choice most logically completes the text?
 - broken by the expert who examined it. || Nứt từ trước khi chuyên gia xem.
 E Sửa tốn hơn cả giá ấm, "had not been thinking about the price" → ấm QUÝ về tình cảm.
 #BOU E
-P The tailor in the next street makes kilts for weddings. Each one takes about eight yards of wool ______ the pleats alone can keep him busy for two days.
+P The tailor in the next street makes kilts for weddings. Each one takes about eight yards of wool ______ the pleats alone can keep him busy for two days. He sews every one of them by hand, and he will not let anyone hurry him.
 + cloth, and
 - cloth, || Dấu phẩy một mình không nối được hai câu.
 - cloth || Hai câu dính liền.
 - cloth and, || Dấu phẩy phải đứng trước "and".
 E Hai mệnh đề độc lập nối bằng dấu phẩy + "and".
 #BOU M
-P George Stephenson, a builder of ______ could not read until he was eighteen, when he paid for lessons out of his wages at a coal mine.
+P George Stephenson, a builder of ______ could not read until he was eighteen, when he paid for lessons out of his wages at a coal mine. He later made one of the first engines to pull passengers, and he sent his own son to good schools. The two of them went on to work together.
 + railways,
 - railways || Cụm chú thích mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
 - railways; || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
 - railways, he || Thừa chủ ngữ "he".
 E Chú thích "a builder of railways" nằm giữa hai dấu phẩy.
 #BOU M
-P Nobody at the carnival knew who the man in the silver mask ______ when the music stopped at midnight, he bowed, got on a bicycle, and rode away.
+P Nobody at the carnival knew who the man in the silver mask ______ when the music stopped at midnight, he bowed, got on a bicycle, and rode away. In the morning the baker found his mask on the step of her shop with a flower inside it. He has not come back since.
 + was;
 - was, || Dấu phẩy không nối được hai câu độc lập.
 - was? || Câu hỏi gián tiếp, không dùng dấu hỏi.
 - was || Hai câu dính liền.
 E Câu kể đủ ý + câu độc lập mới → dấu chấm phẩy.
 #BOU M
-P The Mughal emperor Akbar, although he owned a library of twenty-four thousand ______ have had trouble reading, and he asked others to read aloud to him every evening.
+P The Mughal emperor Akbar, although he owned a library of twenty-four thousand ______ have had trouble reading, and he asked others to read aloud to him every evening. He liked to talk with scholars of every religion, and he remembered what he heard. Painters at his court filled the books with bright pictures.
 + books, may
 - books may || Thiếu dấu phẩy đóng mệnh đề nhượng bộ chen giữa.
 - books; may || Dấu chấm phẩy cắt chủ ngữ khỏi động từ.
 - books, he may || Thừa chủ ngữ "he".
 E "although... books" chen giữa hai dấu phẩy; "Akbar... may have had".
 #FSS E
-P The songs on the old cassettes were recorded from the radio. On nearly every one of ______ you can hear the voice of the announcer, who always began to talk before the music was over.
+P The songs on the old cassettes were recorded from the radio. On nearly every one of ______ you can hear the voice of the announcer, who always began to talk before the music was over. My father used to shout at him through the speaker.
 + them,
 - it, || "cassettes" số nhiều.
 - they, || Sau giới từ "of" cần tân ngữ.
 - its, || Cần đại từ tân ngữ số nhiều, không phải từ sở hữu.
 E "every one of them": thay cho "cassettes", tân ngữ số nhiều.
 #FSS M
-P Every spring, the last of the snow on the north side of the barn ______ slowly, and my grandmother bets a dollar on the day when it will be gone.
+P Every spring, the last of the snow on the north side of the barn ______ slowly, and my grandmother bets a dollar on the day when it will be gone. This year she said the tenth of April. It was gone on the ninth, and she paid the whole bet in small coins.
 + melts
 - melt || Chủ ngữ "the last of the snow" số ít.
 - melting || Không phải động từ chia thì.
 - have melted || "have" đi với số nhiều; cũng không hợp "Every spring".
 E Chủ ngữ số ít + thói quen hằng năm → "melts".
 #FSS M
-P The final round of the contest was the hardest. The judges asked each of the dancers to waltz, to samba, and ______ a dance of their own.
+P The final round of the contest was the hardest. The judges asked each of the dancers to waltz, to samba, and ______ a dance of their own. The youngest of them had prepared nothing for the last part. She pretended to be a bird that had come in by mistake, and she won.
 + to invent
 - inventing || Phá thế song song với "to waltz, to samba".
 - they invented || Mệnh đề không song song với động từ nguyên mẫu.

@@ -1,0 +1,230 @@
+#WIC X
+P Nobody in the office could say who had made the rule that forms must be signed in green ink. It was obeyed for thirty years. When a new director asked for the reason, a search of the files was made, and it was found that in 1961 the shop across the street had sold nothing but green. The rule had begun as an apology. Time had relieved it of its cause, and, having no cause, it could no longer be argued with. It had acquired, in the process, the full ______ of a law.
++ majesty
+- clarity || Không ai biết lý do: chẳng có gì rõ ràng.
+- novelty || Ba mươi năm: không mới.
+- humanity || Không bàn quy định có nhân đạo không.
+E Từ một lời xin lỗi vặt, nhờ không ai biết lý do nữa, quy định có cả VẺ UY NGHI của một đạo luật.
+K "could no longer be argued with": cần từ nói về sự oai nghiêm không thể cãi. Giọng văn mỉa mai.
+#WIC H
+P The biographer had been given every letter, every bill, and the keys of the house. It was this that ruined the book. He knew what his subject had eaten on any day of 1912, and he could not bear to keep it to himself. Page after page, the facts arrive, each of them true and each of them in its place. The poet herself, somewhere beneath them, is heard less and less distinctly, and one closes the volume with the sense of having attended a ______.
++ burial
+- celebration || Nhà thơ bị vùi lấp, không được tôn vinh.
+- rehearsal || Không có gì được chuẩn bị cho lần sau.
+- trial || Không ai bị xét xử.
+E "beneath them", "heard less and less": nhà thơ bị sự kiện CHÔN VÙI.
+#WIC X
+P Economists like to say that a thing is worth what somebody will pay for it. The village had been offered four million for the field, and it had said no. By the economists' rule, the field was therefore worth more than four million to the village. But no one there had thought of a larger sum for which he would have sold it. They had not found the price too low. They had found the question ______.
++ impertinent
+- complicated || Họ không thấy câu hỏi khó; họ thấy không nên hỏi.
+- profitable || Ngược: họ không hề nghĩ tới lợi nhuận.
+- premature || "Quá sớm" ngụ ý sau này sẽ bán; đoạn nói không ai nghĩ tới giá nào cả.
+E Không phải giá thấp; mà đem cánh đồng ra hỏi GIÁ đã là hỗn, không phải phép.
+K Hai câu cuối song song: "not the price... but the question". Cần tính từ bác cả việc ĐẶT câu hỏi.
+#WIC H
+P Young cranes that are raised by people must be taught where to fly in winter, and for some years they were led south by a small airplane. The birds learned the way. What they did not learn was how to change it. When a field where they used to rest was built over, flocks with old wild birds among them soon found another, and the plane's pupils went on landing in the parking lot. They had been given a route, it seems, where what they needed was a ______.
++ judgment
+- destination || Chúng biết nơi đến; điều thiếu là biết đổi đường.
+- schedule || Không nói về thời gian biểu.
+- disguise || Không có ai cần ẩn mình.
+E Biết đường mà không biết ĐỔI đường: thiếu khả năng tự PHÁN ĐOÁN.
+#WIC X
+P A critic complains that the detective in these stories has no inner life. We never learn what he feels, or whether he feels anything. But consider what the stories are for. In every one of them, a household is shaken by suspicion, and each person in it has something to hide. Somebody must walk through those rooms with nothing to hide at all. The detective's emptiness is no oversight on the author's part. It is his ______ for the job.
++ qualification
+- apology || Không có ai xin lỗi.
+- preference || Không nói thám tử thích gì.
+- substitute || Sự trống rỗng không thay thế công việc; nó làm anh ta hợp với việc.
+E Ai cũng giấu điều gì đó, nên người điều tra phải là người KHÔNG có gì: sự trống rỗng chính là điều kiện để anh ta ĐẠT YÊU CẦU.
+K "no oversight": không phải lỗi. Cần danh từ biến nhược điểm thành điều kiện cần.
+#TSP X
+P The following text is from John Milton's 1637 poem "Lycidas," which mourns a young man who has drowned. Fame is the spur that the clear spirit doth raise / (That last infirmity of noble mind) / To scorn delights and live laborious days; / But the fair guerdon when we hope to find, / And think to burst out into sudden blaze, / Comes the blind Fury with th' abhorred shears, / And slits the thin-spun life.
+Q Which choice best states the main purpose of the text?
++ To lament that death may come just when a life of hard work seems about to be rewarded
+- To lament that people who work hard for fame often find that it brings them little delight || Họ chưa kịp được hưởng: cái chết đến trước, không phải danh tiếng gây thất vọng.
+- To argue that noble minds should give up their labors and enjoy the pleasures of life || Đoạn than về cái chết, không khuyên bỏ lao động.
+- To praise a young man whose sudden fame continued to grow after he had died || "when we hope to find": chưa đạt được danh tiếng.
+E "scorn delights and live laborious days" → "when we hope to find [the reward]" → "slits the thin-spun life": bị cắt đứt ĐÚNG LÚC sắp được đền đáp.
+K "But" là bản lề: trước nó là công sức, sau nó là cái chết đến ngay lúc "hope to find".
+#TSP H
+P In 1966, a flood covered the lower floors of the library in Florence with mud and oil. Some of the books had been handled by scholars for four centuries with the greatest care. **Nobody had ever seen how they were made.** Now the bindings fell apart, and the men who were drying the pages could see the stitches, the scraps of older books with which the spines had been filled, and the corrections that a binder had written for himself. A good part of what is known about early bookbinding was learned that winter, from the ruins.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It identifies a gap in knowledge that the destruction described in the text unexpectedly helped to fill.
+- It identifies a failure by scholars that was responsible for much of the destruction described in the text. || Lũ lụt gây tàn phá, không phải học giả.
+- It explains why scholars had handled the books with the greatest care for four centuries. || Họ cẩn thận vì sách quý; câu in đậm nêu điều họ KHÔNG thấy được.
+- It casts doubt on the claim that much of what is known about bookbinding was learned after the flood. || Ngược: nó chuẩn bị cho điều ấy.
+E Trước lũ: chưa ai thấy bên trong; sau lũ: bìa bung ra, lộ cách đóng sách → khoảng trống được LẤP.
+#CTC X
+P1 The machine writes down the breathing, the pulse, and the sweat of a man as he answers, and no one can command his own pulse. When a guilty man lies, the needle jumps. In trials with volunteers who had been told to steal a watch, the machine picked out the thief nearly nine times in ten.
+P2 What the needle shows is fear, and a person may be afraid for many reasons, one of which is that he is innocent and is not believed. A volunteer who is suspected of taking a watch that nobody will miss has nothing to be afraid of but being caught. He makes an excellent thief for the purposes of the trial, and the volunteers who did not steal it make excellent innocents, since they have nothing to be afraid of at all.
+Q Based on the texts, how would the author of Text 2 most likely regard the trials described in Text 1?
++ As unable to show how the machine would treat innocent people who have much to lose
+- As unable to show that a guilty person's pulse is changed by the fear of being caught || Text 2 công nhận kẻ trộm tình nguyện sợ bị bắt và kim có nhảy.
+- As proof that innocent people are seldom afraid when they are questioned by the police || Ngược: người vô tội thật CÓ THỂ rất sợ.
+- As proof that volunteers are better than real thieves at hiding what they have done || Không so sánh tài giấu giếm.
+E Người vô tội trong thí nghiệm chẳng có gì để sợ; người vô tội ngoài đời thì có → thí nghiệm không cho biết máy đối xử với HỌ ra sao.
+K "make excellent innocents" là lời mỉa: họ quá lý tưởng nên kết quả không áp dụng ra ngoài đời.
+#CID X
+P The following text is from Thomas Hardy's 1878 novel "The Return of the Native." The narrator is describing Egdon Heath, a stretch of wild land. Who can say of a particular sea that it is old? Distilled by the sun, kneaded by the moon, it is renewed in a year, in a day, or in an hour. The sea changed, the fields changed, the rivers, the villages, and the people changed, yet Egdon remained.
+Q Based on the text, why does the narrator refuse to call a particular sea old?
++ Its water is always being replaced, so it is never the same sea for long.
+- It was formed long after the land that surrounds it on every side. || Không nói biển hình thành khi nào.
+- Nobody has lived beside it for long enough to remember its beginning. || "Who can say" là câu hỏi tu từ, không nói về trí nhớ của ai.
+- It is the only part of the landscape that has not changed with time. || Ngược: biển THAY ĐỔI; Egdon mới là nơi không đổi.
+E "Distilled by the sun, kneaded by the moon, it is RENEWED in a year, in a day, or in an hour": luôn mới nên không thể gọi là già.
+K Tìm câu trả lời ngay sau câu hỏi tu từ: "it is renewed" là lý do.
+#CID H
+P The steel that we call stainless owes its name to its success and its history to a failure. In 1913, Harry Brearley was looking in Sheffield for a metal that would stand the heat inside the barrel of a gun. Steels were mixed, tested, and thrown away. Some time later, it is said, he noticed that among the rusted pieces in the scrap heap there was one that still shone. It had been rejected because it was no better for guns than the rest. The makers of knives in his own city were not impressed when he brought it to them. It was, they complained, too hard to sharpen.
+Q Which choice best states the main idea of the text?
++ The value of a material went unrecognized at first because people judged it by purposes other than the one for which it was best suited.
+- The value of a material went unrecognized at first because the man who had made it kept it secret from the makers of knives. || Ông đem nó tới tận nơi cho họ xem.
+- A material that had been made for knives turned out, after many tests, to be better suited to the barrels of guns. || Đảo ngược: làm cho súng, rồi hợp với dao.
+- A material that had been thrown away was recovered because the makers of knives in the city were in need of it. || Họ không mặn mà, còn chê khó mài.
+E Bị loại vì không hợp làm SÚNG, bị chê vì khó MÀI: ai cũng xét theo tiêu chí khác, bỏ qua việc nó không gỉ.
+#COT X
+P Customers leave larger tips when a waiter repeats their orders back to them word for word. Some writers hold that the repetition simply assures customers that the order has been understood. Psychologist Sunniva Brekke claims instead that people are drawn to those who imitate them, whatever the imitation is about.
+Q Which finding, if true, would most directly support Brekke's claim over the other explanation?
++ Customers tipped more when a waiter repeated their remarks about the weather word for word, even though he took every order in silence.
+- Customers tipped more when a waiter repeated their orders in his own words than they did when he took every order in silence. || Nhắc lại ý mà không BẮT CHƯỚC lời: hợp với giả thuyết "được hiểu đúng".
+- Customers tipped more when a waiter brought exactly what they had ordered than they did when he brought something else. || Ai cũng đoán vậy; không liên quan tới bắt chước.
+- Customers tipped as much when a waiter wrote their orders down as they did when he repeated them word for word. || Ghi ra giấy cũng đủ để yên tâm: ủng hộ cách giải thích kia.
+E Nhắc lại lời về THỜI TIẾT chẳng bảo đảm gì về món ăn, mà tiền boa vẫn tăng → chính sự bắt chước có tác dụng.
+K "over the other explanation": cần tình huống có bắt chước nhưng KHÔNG có sự trấn an về món ăn.
+#COT H
+P "Brahma" is an 1857 poem by Ralph Waldo Emerson whose speaker is a divine being. A student claims that the speaker presents itself as both the one who questions and the thing that is questioned.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "I am the doubter and the doubt, / And I the hymn the Brahmin sings."
+- "Far or forgot to me is near; / Shadow and sunlight are the same" || Hợp nhất các điều trái ngược, nhưng không có người hỏi và điều bị hỏi.
+- "They reckon ill who leave me out; / When me they fly, I am the wings" || Nói rằng không thể trốn khỏi thần linh.
+- "The strong gods pine for my abode, / And pine in vain the sacred Seven" || Nói các vị thần khác khao khát nơi ở ấy.
+E "the doubter AND the doubt": vừa là người nghi ngờ vừa là điều nghi ngờ.
+#COQ X
+T Average Daily Steps of Two Groups, Before and After a Contest at Work
+R Group|Before|During the contest|Six months later
+R Offered money for walking|5,100|9,800|4,300
+R Offered nothing|5,000|6,400|5,900
+P A company offered half of its employees money for every thousand steps that they walked during a six-week contest, and it offered the other half nothing but a weekly chart of their steps. The director was delighted with the group that was paid. Psychologist Corin Adeyemi was not. She claims that a payment can weaken whatever desire to do a thing was there before it. The data in the table are consistent with her claim: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ six months later, the group that had been paid was walking less than it had before the contest, while the other group was walking more.
+- during the contest, the steps of the group that was paid rose by 4,700, while those of the other group rose by only 1,400. || Đúng số liệu, nhưng đó là điều làm GIÁM ĐỐC vui.
+- six months later, both groups were walking less than they had walked during the contest, when their steps were being counted. || Đúng, nhưng không tách được tác hại riêng của tiền.
+- before the contest, the two groups had walked almost the same number of steps a day, at 5,100 and 5,000. || Chỉ là điểm xuất phát.
+E Nhóm được trả tiền: 4.300 < 5.100 (thấp hơn cả BAN ĐẦU); nhóm kia: 5.900 > 5.000 → tiền làm yếu ý muốn vốn có.
+K "the desire that was there BEFORE it": phải so "sáu tháng sau" với "trước cuộc thi", không so với "trong cuộc thi".
+#INF X
+P Two drugs for the same disease were tested in the same hospital. The makers of the first announced that 80 percent of their patients had been free of pain within a day. The makers of the second could claim only 60 percent. The doctors nevertheless went on ordering the second. They had read both reports to the end. In the trial of the first drug, patients who had swallowed nothing but sugar had been free of pain within a day in 75 cases out of 100, and in the trial of the second, in 20. The disease, it seems, had simply been milder among the patients in the first trial, and the first drug ______
+Q Which choice most logically completes the text?
++ had added almost nothing to what would have happened anyway.
+- had been given to patients who were already free of pain. || Họ hết đau TRONG VÒNG một ngày, không phải đã hết đau từ trước.
+- had worked better because the patients believed in it. || Người uống đường ở cuộc thử ấy cũng khỏi 75%; không có gì cho thấy thuốc "better".
+- had done more good than the second in spite of its lower cost. || Không nói về giá; và thuốc thứ hai mới có ích hơn.
+E Thuốc 1: 80 − 75 = 5 điểm; thuốc 2: 60 − 20 = 40 điểm. Thuốc 1 hầu như KHÔNG thêm gì.
+K Luôn trừ đi kết quả của nhóm không dùng thuốc. Con số lớn đứng một mình chẳng nói gì.
+#INF H
+P For centuries, sailors reported that the sea sometimes glowed from one horizon to the other, as white as milk. Naturalists were politely doubtful. The reports came from simple men, they said, and hardly any scientist had seen such a thing. In 2005, researchers went back to pictures that a satellite had taken ten years before. They found a glowing patch of the Indian Ocean as large as a small country, on the very night when the crew of a British ship had written in its log that it was sailing over snow. The fact that hardly any scientist had seen it, one may now suspect, meant only that ______
+Q Which choice most logically completes the text?
++ few scientists had spent their nights at sea.
+- few sailors had told anyone what they had seen. || Ngược: họ báo cáo suốt nhiều thế kỷ.
+- the sea had seldom glowed before satellites existed. || Thủy thủ đã thấy "for centuries".
+- the crew of the ship had been mistaken about the night. || Vệ tinh xác nhận đúng đêm ấy.
+E Hiện tượng có thật, thủy thủ thấy vì họ ở ngoài biển ban đêm: nhà khoa học không thấy chỉ vì họ KHÔNG Ở ĐÓ.
+#BOU X
+P Visitors who asked the old professor for the time received a lecture. Of the forty clocks in the professor's house, only one was ever ______ that one, he liked to tell his guests, was right just twice a day, because it had stopped.
++ trusted;
+- trusted, || Dấu phẩy không nối được hai câu độc lập.
+- trusted || Hai câu dính liền.
+- trusted, and, || Dấu phẩy sau "and" cắt liên từ khỏi chủ ngữ "that one".
+E Câu 1: "only one was ever trusted"; câu 2: "that one... was right just twice a day" → dấu chấm phẩy.
+K "that one" là chủ ngữ của câu mới, không phải "that" mở mệnh đề quan hệ. Tìm "was right" để chắc chắn.
+#BOU H
+P Travelers are sometimes confused when they hear the people of the valley speak of the peak above them. The mountain has two names, one of them given by the people who live at its foot and the ______ by a surveyor who saw it once, from a distance of a hundred miles, through rain.
++ other
+- other, || Dấu phẩy không đứng giữa "the other" và cụm "by a surveyor" ("the other [given] by").
+- other; || Sau dấu chấm phẩy phải là mệnh đề độc lập.
+- other: || Dấu hai chấm không đứng giữa "the other" và phần bổ nghĩa của nó.
+E "one of them given by... and the other by...": cấu trúc song song, chữ "given" được hiểu ngầm, không cần dấu.
+#BOU X
+P A good historian is not afraid to quarrel with a stone. "The Great Fire did not begin in the bakery, whatever the monument ______ writes the historian in her first chapter, and she spends the next nine proving it.
++ says,"
+- says" || Lời trích đứng trước "writes the historian" phải được ngăn bằng dấu phẩy trong ngoặc kép.
+- says." || Dấu chấm kết thúc câu, để lại mảnh "writes the historian...".
+- says"; || Dấu chấm phẩy không đứng giữa lời trích và động từ dẫn.
+E Lời trích + dấu phẩy (trong ngoặc kép) + động từ dẫn "writes".
+K "writes the historian" cần lời trích làm tân ngữ: không được ngắt hẳn bằng dấu chấm hay chấm phẩy.
+#BOU H
+P An expert had been to the house that morning, and he had been as gentle as he could. That the letter was a forgery did not trouble the ______ what troubled him was that it was so much better written than the real ones.
++ collector;
+- collector, || Dấu phẩy không nối được hai câu độc lập.
+- collector || Hai câu dính liền.
+- collector, and, || Dấu phẩy thứ hai cắt "and" khỏi mệnh đề của nó.
+E "That the letter was a forgery did not trouble..." là một câu; "what troubled him was..." là câu thứ hai → dấu chấm phẩy.
+#FSS X
+P The report ran to two hundred pages, but what it asked for could be said in a sentence. The committee recommended that the old theater be repaired, that its name be kept, and that the seats, which had been built for smaller people, ______ with wider ones.
++ be replaced
+- are replaced || Sau "recommended that" dùng động từ nguyên mẫu, song song với "be repaired", "be kept".
+- were replaced || Quá khứ đơn phá cấu trúc song song và đổi nghĩa.
+- would be replaced || Không dùng "would" sau "recommend that"; sai song song.
+E "recommended that X BE repaired, that Y BE kept, and that Z BE replaced".
+K Phần chen "which had been built..." làm ta quên động từ "recommended". Quay lại đầu câu.
+#FSS H
+P The temple stands on a cliff above the sea, and people have been writing about it for three centuries. Only one of the many travelers who have described the temple ______ that its doors open toward the west and not toward the sunrise.
++ mentions
+- mention || Chủ ngữ là "Only one" (số ít), không phải "travelers".
+- have mentioned || Số nhiều, sai với "one".
+- mentioning || Không phải động từ chia thì: câu thiếu vị ngữ.
+E Bỏ "of the many travelers who have described the temple": "Only one... mentions".
+#FSS X
+P Most of the singer's work was the product of months of doubt. Though written in a single night and never revised, ______
++ the song contains not one word that the singer later wished to change.
+- the singer never wished to change a word of the song. || Người hát không "written in a single night".
+- not one word of the song was ever a cause of regret to the singer. || "not one word" không phải vật được viết trong một đêm và chưa từng sửa.
+- there is not one word in the song that the singer later wished to change. || "there" không thể là vật "written".
+E "Though written in a single night": vật được viết = "the song" phải là chủ ngữ ngay sau dấu phẩy.
+K Hỏi "cái gì được viết trong một đêm?" → bài hát. Đáp án nào đặt "the song" ở vị trí chủ ngữ?
+#TRA X
+P The jar for tips on the counter of the coffee shop is never allowed to be empty. Before the doors open, the staff put a few coins and a bill into it out of their own pockets. They are not being generous, and nobody is deceived about the amount. ______ they are answering a question that every customer asks and none would say aloud: do people do this here?
++ Rather,
+- Likewise, || Câu trước phủ định; câu sau nêu điều ĐÚNG, không phải điều tương tự.
+- Nonetheless, || Không có sự nhượng bộ: câu sau thay thế cách hiểu sai ở câu trước.
+- Afterward, || Không kể chuyện xảy ra tiếp theo; vẫn nói về cùng một việc.
+E "They are not being generous..." → ĐÚNG RA là họ đang trả lời một câu hỏi ngầm: "Rather".
+K Câu trước có "not" → câu sau đưa ra lời giải thích thay thế.
+#TRA H
+P The novelist wrote standing up, at a high desk, with the window nailed shut. Admirers have tried it, and some have even nailed their windows. ______ her sentences came from somewhere else, and she said so. She had once written for a year in a railway station.
++ But presumably,
+- And consequently, || Việc người hâm mộ bắt chước không làm ra câu văn của bà.
+- For instance, || Không phải ví dụ về việc bắt chước.
+- In the same way, || Câu sau bác ý các thói quen ấy quan trọng.
+E Người hâm mộ tin vào bàn và cửa sổ, NHƯNG câu văn đến từ nơi khác.
+#TRA X
+P Sand is not as common as it seems. Concrete needs grains with rough edges, which hold on to one another. The grains of the desert have been rolled by the wind until they are as round as marbles. ______ cities that stand at the edge of a desert have been known to buy sand by the shipload from the other side of the world.
++ Hence,
+- Regardless, || Hạt cát tròn chính là LÝ DO phải mua, không phải điều bị bỏ qua.
+- Conversely, || Câu sau không nêu điều ngược lại.
+- Specifically, || Câu sau là hệ quả, không phải chi tiết của hạt cát tròn.
+E Cát sa mạc tròn, không dùng làm bê tông được → VÌ THẾ thành phố bên sa mạc phải mua cát.
+K Chuỗi lập luận: cần hạt sắc cạnh + cát sa mạc tròn → kết quả có vẻ vô lý ở câu cuối.
+#SYN X
+N In 1912, Alfred Wegener proposed that the continents had once been joined and had drifted apart.
+N He pointed out that fossils of the same land animals are found in Africa and South America.
+N He could not say what force was strong enough to move a continent.
+N Most geologists rejected his idea during his lifetime.
+N In the 1960s, studies of the ocean floor showed that new rock is formed there and pushes the sea floor apart.
+Q The student wants to show how later research supplied what Wegener's proposal had lacked. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Wegener could not say what force moved the continents, but studies in the 1960s showed that new rock forms on the ocean floor and pushes it apart.
+- Wegener pointed out that fossils of the same land animals are found in Africa and South America, but most geologists rejected his idea during his lifetime. || Nêu bằng chứng ông ĐÃ có và việc bị bác, không có nghiên cứu sau này.
+- Wegener proposed in 1912 that the continents had drifted apart, and studies of the ocean floor in the 1960s led geologists to look at his idea again. || Không nói ông thiếu ĐIỀU GÌ và nghiên cứu bổ sung điều gì.
+- Studies in the 1960s showed that new rock forms on the ocean floor, where fossils of the same land animals are found in Africa and South America. || Ghép sai: hóa thạch ở trên đất liền, không ở đáy biển.
+E Ông thiếu LỰC đẩy lục địa; thập niên 1960 tìm ra: đá mới hình thành và đẩy đáy biển tách ra.
+K "supplied what ... had lacked": đáp án phải nêu đúng chỗ thiếu (lực) VÀ thứ lấp vào nó.
+#SYN H
+N A gargoyle is a carved figure through which rainwater runs off a roof.
+N A grotesque is a carved figure on a building that carries no water.
+N Both kinds of figure are often made in the shape of monsters.
+N The word "gargoyle" comes from an old French word for "throat."
+N Most of the famous monsters on the towers of Notre-Dame, in Paris, are grotesques that were added in the 1800s.
+Q The student wants to correct a reader who calls the monsters on the towers of Notre-Dame gargoyles. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A gargoyle carries rainwater off a roof, and most of the famous monsters on the towers of Notre-Dame carry none, so they are properly called grotesques.
+- Gargoyles and grotesques are both carved figures that are often made in the shape of monsters, such as those on the towers of Notre-Dame. || Làm mờ sự khác biệt thay vì sửa lỗi.
+- The famous monsters on the towers of Notre-Dame are not as old as they look, since most of them were added in the 1800s. || Sửa một hiểu lầm khác (về tuổi).
+- The word "gargoyle" comes from an old French word for "throat," which suits a carved figure through which rainwater runs. || Nói nguồn gốc từ, không nhắc các tượng ở Notre-Dame.
+E Phân biệt bằng NƯỚC: gargoyle dẫn nước, tượng ở Notre-Dame thì không → grotesque.

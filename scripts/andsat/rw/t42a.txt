@@ -1,0 +1,229 @@
+#WIC H
+P In the seventeenth century, letters were often locked. The writer cut a thin strip from the margin of the page, passed it through a slit in the folded paper, and sealed the end with wax. The letter could still be opened by anyone with a thumb. It could not be opened and closed again, however, without leaving a torn strip behind. What the lock offered, then, was not protection against a spy but ______ that one had been there.
++ proof
+- doubt || Dải giấy rách cho biết CHẮC CHẮN đã có người mở.
+- denial || Khóa thư không phủ nhận điều gì.
+- regret || Không nói về sự hối tiếc.
+E Ai cũng mở được, nhưng mở rồi thì để lại dấu rách: cái khóa cho BẰNG CHỨNG là thư đã bị mở.
+#WIC X
+P Film directors used to say of their editors, with every sign of affection, that the best cut was the one that nobody noticed. It was a generous remark, and it had a price. An actor whose work went unnoticed would have been out of a job. An editor whose work went unnoticed had, by the directors' own account, done it perfectly, and there was accordingly nothing to point to when the prizes were handed out. The profession had been praised into ______.
++ obscurity
+- arrogance || Không nói các nhà dựng phim kiêu căng.
+- competence || Họ vốn đã giỏi; lời khen dẫn tới một kết quả khác.
+- rivalry || Không nói về sự ganh đua.
+E Lời khen "không ai nhận ra" khiến không có gì để chỉ ra lúc trao giải: nghề bị khen đến mức KHÔNG AI BIẾT TỚI.
+K "had a price": cần một kết quả xấu, sinh ra từ chính lời khen "unnoticed".
+#WIC H
+P The remora has a flat disk on its head, and with it the fish fastens itself to the belly of a shark and is carried across the ocean for nothing. It was long described as a mere passenger. Later studies found small shrimplike animals in its stomach, of a kind that live on the skin of sharks and do them harm. The passenger, it appears, had been ______ after all.
++ paying
+- sleeping || Không nói cá ngủ trong lúc đi nhờ.
+- steering || Không nói nó điều khiển hướng bơi.
+- hiding || Nó bám lộ trên bụng cá mập; đoạn không bàn chuyện trốn.
+E "for nothing" ↔ "after all": ăn ký sinh trùng cho cá mập tức là có TRẢ TIỀN vé.
+#WIC X
+P The inquiry was thorough, and nobody has questioned a single fact in its report. Its authors interviewed ninety people. They recorded the hour at which each door was locked. But the company had been allowed to choose the title of the inquiry, and the title was "The Conduct of the Night Staff." Whether the building should have had only one exit was not a question that the authors had been asked. An inquiry may be honest in every line and still be ______ in its scope.
++ evasive
+- careless || "thorough": chi li tới từng giờ khóa cửa.
+- generous || Ngược: phạm vi bị bó hẹp.
+- neutral || Phạm vi do công ty chọn để có lợi cho mình, nên không trung lập.
+E Từng dòng trung thực, nhưng phạm vi bị chọn để TRÁNH câu hỏi chính (chỉ có một lối thoát).
+K "honest in every line and still be ___ in its scope": cần từ đối lập với "honest", không phải với "thorough".
+#WIC H
+P When crossword puzzles first became a craze in the 1920s, newspapers that did not print them warned that they were destroying the nation's mind. Libraries complained that the dictionaries were worn out. Within a few years, nearly every one of those newspapers had a puzzle of its own, and the editorials on the nation's mind ______.
++ ceased
+- multiplied || Báo đã tự in ô chữ thì không còn muốn chê nữa.
+- improved || Không có gì cho thấy các bài ấy hay hơn.
+- mattered || Ngược với giọng mỉa mai của đoạn.
+E Báo nào cũng có ô chữ riêng thì những bài xã luận phản đối CHẤM DỨT.
+#TSP H
+P The following text is from William Blake's 1794 poem "Infant Sorrow." The speaker is describing the day of the speaker's birth. My mother groan'd! my father wept. / Into the dangerous world I leapt: / Helpless, naked, piping loud: / Like a fiend hid in a cloud.
+Q Which choice best states the main purpose of the text?
++ To present birth as a violent event that brings grief and peril instead of joy
+- To present birth as a joyful event that makes parents forget their troubles || Mẹ rên, cha KHÓC; thế giới "dangerous".
+- To describe a dream in which the speaker was attacked by a fiend in a cloud || "Like a fiend": chính đứa trẻ được ví với quỷ.
+- To show that the speaker was born with the strength to overcome every danger || "Helpless, naked": không có sức mạnh nào.
+E "groan'd", "wept", "dangerous", "fiend": toàn hình ảnh ĐAU ĐỚN và nguy hiểm.
+#TSP X
+P A label in the gallery informs us that the painter used his own blood in the red of the sky. I had been standing in front of the picture for some minutes before I read it, and I had thought the sky rather dull. **I looked up again at once, and the sky was magnificent.** Nothing on the canvas had moved. I have since tried to decide whether the label taught me to see the picture or prevented me, from that moment on, from seeing it at all.
+Q Which choice best states the function of the bolded sentence in the text as a whole?
++ It reports a sudden change in the writer's judgment, the value of which the writer then questions.
+- It reports a sudden change in the picture, the cause of which the writer then tries to discover. || "Nothing on the canvas had moved."
+- It presents the writer's final judgment of the picture, which the label is then shown to confirm. || Người viết kết thúc bằng sự PHÂN VÂN, không phải phán quyết cuối.
+- It presents evidence that labels help visitors, which the rest of the text then illustrates. || Phần sau nghi ngờ tác dụng của tấm biển.
+E Từ "rather dull" thành "magnificent" trong nháy mắt → câu cuối hỏi: tấm biển dạy tôi nhìn hay che mắt tôi?
+K Hai vế của đáp án: (1) cái gì đổi (đánh giá, không phải bức tranh); (2) sau đó thế nào (nghi ngờ).
+#CTC X
+P1 Ask people to guess the weight of an ox, and the average of eight hundred guesses will be closer to the truth than the guess of almost any expert. The crowd is wise. We should let it decide more than we do.
+P2 The crowd at the ox fair was wise because its members guessed alone. Each wrote a number on a card, and the errors, some too high and some too low, canceled one another out. Let the same people hear one another's guesses first, and they drift together toward whoever spoke earliest or loudest. The average is then merely one man's error, repeated many times.
+Q Based on the texts, how would the author of Text 2 most likely respond to the recommendation in Text 1?
++ By warning that a crowd's judgment is reliable only so long as its members do not influence one another
+- By warning that a crowd's judgment is reliable only so long as its members are experts || Đám đông ở hội chợ không cần là chuyên gia.
+- By objecting that the average guess at the ox fair was not in fact close to the animal's true weight || Text 2 công nhận đám đông ấy "was wise".
+- By objecting that the members of a crowd are usually unwilling to write down what they really think || Text 2 không nói người ta ngại viết ra.
+E "was wise because its members guessed ALONE": nghe nhau thì hỏng. Lời khuyên chỉ đúng khi có điều kiện này.
+K Tìm chữ "because" ở Text 2: nó biến lời khen chung của Text 1 thành lời khen CÓ ĐIỀU KIỆN.
+#CID X
+P The following text is from George Eliot's 1876 novel "Daniel Deronda." Deronda is watching a young woman whom he does not know. Was she beautiful or not beautiful? and what was the secret of form or expression which gave the dynamic quality to her glance? Was the good or the evil genius dominant in those beams? Probably the evil; else why was the effect that of unrest rather than of undisturbed charm? Why was the wish to look again felt as coercion and not as a longing in which the whole being consents?
+Q According to the text, why does Deronda suspect that there is something evil in the young woman's glance?
++ Because it disturbs him and compels him to look again against some part of his will
+- Because it shows him that she is aware of her beauty and proud of its effect on others || Đoạn không nói cô biết hay tự hào về điều gì.
+- Because he has heard that she has brought unhappiness to other people who admired her || Anh không quen cô; không có lời đồn nào.
+- Because he longs with his whole being to look at her again and knows that he must not || Ngược: "NOT as a longing in which the whole being consents".
+E "else why...": hai lý do: "unrest" (bất an) và "coercion" (bị ÉP phải nhìn lại).
+K Đáp án sai số 4 dùng đúng chữ "longing... whole being" nhưng bỏ mất chữ "not".
+#CID H
+P Peat is made of plants that have died in a wet place and have only half rotted. In Ireland, where trees were scarce, it was cut, dried, and burned in the fireplace for centuries. A family might cut for a whole summer and leave a trench that a child could jump across. What altered the bogs was the arrival, in the twentieth century, of machines that could take in a day what a village had taken in a year. The bogs had grown at about one millimeter a year, and nothing in the old way of using them had made that number seem important.
+Q Based on the text, why does the writer say that the old way of using the bogs had not made their rate of growth "seem important"?
++ People had taken so little that they had no need to ask how slowly the peat was replaced.
+- People had taken so much that they no longer hoped that the peat would be replaced. || Ngược: họ lấy rất ít ("a trench that a child could jump across").
+- People had known that the peat grew slowly but had kept this knowledge from strangers. || Không có chuyện giữ bí mật.
+- People had believed that the peat grew faster in summers when families were cutting it. || Không có niềm tin nào như vậy trong đoạn.
+E Cắt tay cả mùa hè chỉ được một rãnh nhỏ: lấy ít đến mức không ai phải bận tâm than bùn mọc lại CHẬM thế nào.
+#COT X
+P A wound in the mouth heals in a few days, while the same wound on the arm may take two weeks. Most physicians put this down to saliva, which keeps the wound moist. Biologist Renske Vermeer claims instead that the cells of the mouth themselves are different and would close a wound quickly wherever they happened to be.
+Q Which finding, if true, would most directly support Vermeer's claim over the physicians' explanation?
++ When skin from the arm and lining from the mouth were kept in identical dishes without saliva, a cut in the lining closed four times as fast.
+- When skin from the arm and lining from the mouth were kept in identical dishes and washed with saliva, cuts in both of them closed equally fast. || Khi cả hai có nước bọt thì như nhau: nước bọt mới là yếu tố quyết định, hợp với các bác sĩ.
+- When wounds on the arm were washed with saliva several times a day, they healed in a few days less than wounds that had been left dry. || Ủng hộ vai trò của nước bọt.
+- When people whose mouths produced little saliva were wounded in the mouth, they healed more slowly than other people with the same wound. || Thiếu nước bọt thì chậm lại: cũng ủng hộ các bác sĩ.
+E Bỏ hẳn nước bọt mà tế bào miệng vẫn lành nhanh gấp bốn → chính TẾ BÀO khác nhau.
+K "X over Y": tìm thí nghiệm loại bỏ yếu tố của Y (nước bọt) mà kết quả vẫn còn.
+#COT H
+P "The Oxen" is a 1915 poem by Thomas Hardy. As children, the speaker and his friends were told that the oxen kneel at midnight on Christmas Eve. A student claims that the adult speaker, though he no longer shares the belief, still wishes that it were true.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "I should go with him in the gloom, / Hoping it might be so."
+- "We pictured the meek mild creatures where / They dwelt in their strawy pen" || Ký ức thời còn nhỏ, lúc họ còn tin.
+- "'Now they are all on their knees,' / An elder said as we sat in a flock" || Lời kể của người lớn tuổi khi người nói còn bé.
+- "So fair a fancy few would weave / In these years!" || Nói rằng nay ít ai tin, chưa nói người nói MONG điều ấy có thật.
+E "I should go with him... Hoping it might be so": không chắc, nhưng vẫn HY VỌNG.
+#COQ X
+T Two Ways of Warning Ships About Ice, by Year
+R Year|Warnings sent|Warnings that proved correct|Ice sightings with no warning
+R 2019 (old method)|40|36|30
+R 2020 (new method)|120|66|4
+P An agency that warns ships about floating ice changed its method in 2020. A captain complained that the new method was worse: 90 percent of the old warnings had proved correct, but only 55 percent of the new ones had. Oceanographer Signe Dahlberg replies that a missed iceberg costs far more than a needless detour and that the agency was right to change. The data in the table support her reply: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ ice was sighted without any warning 30 times under the old method but only 4 times under the new one.
+- the agency sent 120 warnings under the new method, three times as many as it had sent under the old one. || Gửi nhiều hơn chưa chắc tốt hơn; đó còn là điều thuyền trưởng than phiền.
+- 36 of the 40 warnings that were sent under the old method proved correct, but 54 of the 120 sent under the new one did not. || Đây là số liệu ủng hộ THUYỀN TRƯỞNG.
+- the new method produced 66 correct warnings, and the old method produced only 30 in the year before it was replaced. || Sai số liệu: phương pháp cũ có 36 cảnh báo đúng.
+E Lý lẽ của Dahlberg dựa vào số lần BỎ SÓT băng: 30 xuống còn 4.
+K Đọc kỹ tiêu chí của người được ủng hộ ("a missed iceberg costs far more") rồi tìm đúng cột đo tiêu chí ấy.
+#INF X
+P A rule of good manners in one old guide says that a guest who has broken a cup should on no account offer to pay for it. Money, the writer explains, would turn the host into a shopkeeper. But the guest should not be silent either, and a letter with flowers the next day is recommended, whose cost is to be roughly that of the cup. The guide sees no contradiction here. What it forbids, evidently, is not that the debt be settled but that it ______
+Q Which choice most logically completes the text?
++ be seen to be one.
+- be larger than the value of the cup. || Hoa nên có giá xấp xỉ cái tách; quy tắc cấm không nói về số tiền lớn hơn.
+- be paid before the next day. || Ngày hôm sau chỉ là lúc gửi hoa, không phải điều bị cấm.
+- be forgotten by the guest. || Cấm quên nợ thì trùng với "should not be silent"; câu hỏi là điều bị cấm khi vẫn cho trả.
+E Hoa có giá bằng cái tách = vẫn TRẢ nợ, nhưng dưới lớp áo quà tặng: điều bị cấm là để lộ ra đó là một món NỢ.
+K "not that X but that Y": X = trả xong nợ (được phép). Y = phần khác nhau giữa tiền và hoa: vẻ bên ngoài.
+#INF H
+P Two species of snail live on the same shore. Above the tide line, where the rocks are dry for most of the day, only the gray snail is found. The black snail lives lower down. It would be natural to conclude that the gray snail needs dry rocks. But when biologists moved gray snails down to the wet rocks and kept the black snails out with a fence, the gray ones grew larger than they ever had above. When the fence was taken away, the black snails drove them off within a month. The gray snail lives on dry rocks, it seems, because ______
+Q Which choice most logically completes the text?
++ that is where the black snail does not live.
+- that is where it grows best when it is left alone. || Ngược: ở chỗ ướt nó lớn hơn.
+- it cannot survive for long on rocks that are wet. || Nó sống tốt trên đá ướt khi có hàng rào.
+- it is able to drive the black snail away from them. || Ngược: ốc đen đuổi ốc xám.
+E Chỗ ướt tốt hơn cho ốc xám, nhưng bị ốc đen chiếm: nó ở chỗ khô vì đó là nơi KHÔNG CÓ đối thủ.
+#BOU X
+P Maps have sometimes grown more accurate by losing things. What the explorers took for a range of mountains, and drew with great care on a map that misled other sailors for a ______ a bank of cloud.
++ century, was
+- century was || Phần chen "and drew... for a century" mở bằng dấu phẩy phải đóng bằng dấu phẩy.
+- century; was || Dấu chấm phẩy cắt chủ ngữ khỏi "was".
+- century, it was || "it" thành chủ ngữ thừa: "What the explorers took..." đã là chủ ngữ.
+E "What the explorers took for a range of mountains[, and drew...,] was a bank of cloud": đóng phần chen rồi tới động từ.
+K Bỏ phần giữa hai dấu phẩy và đọc lại câu: "What the explorers took for a range of mountains was a bank of cloud."
+#BOU H
+P Everyone in the town had his own theory of how the barn had come to burn down. The judge asked only one question of the boy who claimed to have slept through the ______ the boy, who had prepared answers to a dozen others, could not think of a word to say.
++ fire, and
+- fire and || Hai mệnh đề độc lập nối bằng "and" cần dấu phẩy.
+- fire, || Dấu phẩy một mình không nối được hai câu độc lập.
+- fire and, || Dấu phẩy phải đứng trước "and".
+E "The judge asked..." + "the boy... could not think...": hai câu độc lập → ", and".
+#BOU X
+P Not all of the advice that our great-grandmothers followed has been confirmed by science. The old cookbook gives three rules for making ______ that the flour must be dry, that the butter must be cold, and that the cook must not be in love.
++ pastry:
+- pastry; || Sau dấu chấm phẩy phải là mệnh đề độc lập, không phải chuỗi "that...".
+- pastry. || Chuỗi "that..., that..., and that..." đứng một mình là mảnh câu.
+- pastry; these || "these that the flour..." thiếu động từ, không thành câu.
+E Câu trước đã trọn vẹn ("gives three rules"), sau đó là danh sách ba quy tắc → dấu hai chấm.
+K Thử xem phần sau có đứng một mình được không. Không → loại dấu chấm và chấm phẩy.
+#BOU H
+P Glass does not rust, rot, or burn at any ordinary temperature, and a bottle that is thrown into the sea today will still be there in a thousand ______ as a polished green pebble, perhaps, but there.
++ years,
+- years; || Phần sau ("as a polished green pebble...") không phải mệnh đề độc lập.
+- years. || "as a polished green pebble, perhaps, but there" đứng một mình là mảnh câu.
+- years || Cần dấu phẩy để tách phần bổ sung, và để "a thousand years as a pebble" không bị đọc liền.
+E Phần bổ sung không có động từ chính, gắn vào cuối câu bằng dấu phẩy.
+#FSS X
+P The river had been in the building for two days and nights. Not until the last of the floodwater had drained from the cellars ______ how much of the library had been saved by the two night porters.
++ did anyone realize
+- anyone realized || "Not until..." đứng đầu câu: phải đảo trợ động từ lên trước chủ ngữ.
+- that anyone realized || "that" biến vế chính thành mệnh đề phụ: câu thiếu động từ chính.
+- had realized anyone || Sai trật tự: trợ động từ + chủ ngữ + động từ.
+E "Not until + mệnh đề" → đảo ngữ ở mệnh đề CHÍNH: "did anyone realize".
+K Cụm phủ định đứng đầu câu (Not until, Never, Only then) → trật tự như câu hỏi.
+#FSS H
+P An expert who had come to look at the roof happened to glance at the walls. The value of the paintings, several of which had hung unrecognized for years in the corridors of a public school, ______ only after the school had sold them.
++ was discovered
+- were discovered || Chủ ngữ là "The value" (số ít), không phải "the paintings".
+- have been discovered || Số nhiều, sai với "The value".
+- being discovered || Không phải động từ chia thì: câu thiếu vị ngữ.
+E Bỏ phần chen: "The value... was discovered only after the school had sold them."
+#FSS X
+P Reporters were always hoping for a speech about courage or the future of aviation. Amelia Earhart, when asked why she wished to fly across the Atlantic alone, ______
++ said only that she wanted to.
+- her answer was only that she wanted to. || "Amelia Earhart" bị bỏ lơ, không có động từ.
+- and she said only that she wanted to. || "and she" làm "Amelia Earhart" mất động từ.
+- who said only that she wanted to. || "who" mở mệnh đề phụ: câu thiếu động từ chính.
+E "Amelia Earhart, [when asked...,] said...": chủ ngữ cần động từ chính ngay sau phần chen.
+K Gạch phần giữa hai dấu phẩy. Phần còn lại phải là một câu: "Amelia Earhart said only that she wanted to."
+#TRA X
+P The printers of the first paper money in the colony put a misspelled word on every note, in a place where a careful eye would find it. They wanted forgers to find it. ______ they expected a forger, who had his pride, to correct it.
++ More exactly,
+- Even so, || Câu sau nói rõ thêm ý định, không nhượng bộ.
+- In the end, || Đây là ý định ban đầu, không phải kết cục.
+- By contrast, || Hai câu cùng một ý: cái bẫy dành cho kẻ làm giả.
+E "They wanted forgers to find it" → nói CHÍNH XÁC HƠN: họ chờ kẻ giả mạo sửa lỗi và tự lộ.
+K Câu sau thu hẹp và làm rõ câu trước → "More exactly / More precisely".
+#TRA H
+P Johannes Kepler spent years trying to fit the path of Mars to a circle. He came so close that another man would have been satisfied. The remaining error was about a quarter of the width of the full moon, and Kepler knew that the observations he was using were better than that. ______ he threw away the circle and, with it, two thousand years of astronomy.
++ Accordingly,
+- Nevertheless, || Việc số liệu đáng tin là LÝ DO để bỏ hình tròn, không phải điều trái lại.
+- Similarly, || Không so sánh hai việc giống nhau.
+- For example, || Việc bỏ hình tròn không phải một ví dụ.
+E Số liệu tốt hơn mức sai lệch ấy → VÌ VẬY cái sai nằm ở hình tròn, và ông bỏ nó.
+#TRA X
+P A plant that is attacked by caterpillars may release a scent that attracts wasps, and the wasps kill the caterpillars. It is tempting to say that the plant is calling for help. The scent, however, drifts to the neighboring plants as well, and these begin to fill their leaves with bitter chemicals before a single caterpillar has reached them. ______ they are listening to a call that was not meant for them.
++ If the plant is calling, then
+- If the wasps are late, then || Ong bắp cày không liên quan tới các cây bên cạnh đang "nghe".
+- Since nothing is calling, then || Nếu không có ai gọi thì không có "a call" để nghe.
+- Until the caterpillars arrive, then, || Ý của câu là hệ quả của phép so sánh "gọi", không phải mốc thời gian; "a call" cần tiền đề "đang gọi".
+E Câu cuối kéo dài phép ví von "calling for help": NẾU coi là gọi, thì các cây kia đang nghe lỏm.
+K Câu chứa "listening" và "call" chỉ có nghĩa khi chấp nhận tạm phép ví von: cần cụm đặt giả định.
+#SYN X
+N In 1900, about 30 percent of the people of one valley spoke its old language.
+N In 2000, about 5 percent did.
+N The population of the valley grew from 2,000 to 30,000 in the same period.
+N Most of the newcomers moved there from cities to work in the ski hotels.
+N The language is now taught in the valley's two primary schools.
+Q The student wants to argue that the fall in the percentage of speakers gives a misleading picture of what has happened to the language. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although the share of people who speak the language fell from 30 percent to 5, the number of speakers rose from about 600 to about 1,500, because the valley's population grew.
+- Although the language is now taught in two primary schools, the share of people in the valley who speak it fell from about 30 percent in 1900 to about 5 percent in 2000. || Chấp nhận tỉ lệ giảm như bức tranh đúng, không cho thấy nó đánh lừa.
+- The share of people who speak the language fell from 30 percent to 5 as newcomers moved to the valley from cities to work in the ski hotels. || Giải thích vì sao tỉ lệ giảm, chưa chỉ ra điều tỉ lệ che giấu.
+- The population of the valley grew from 2,000 to 30,000 between 1900 and 2000, and the number of people who speak the language fell from 600 to 150. || Tính sai: 5% của 30.000 là 1.500.
+E 30% × 2.000 = 600; 5% × 30.000 = 1.500: tỉ lệ giảm mà SỐ NGƯỜI nói lại tăng.
+K "misleading percentage" → đổi phần trăm ra số người ở cả hai mốc.
+#SYN H
+N Airships called zeppelins carried passengers between 1910 and 1937.
+N They were held up by hydrogen, a light gas that burns easily.
+N Helium is almost as light as hydrogen, and it does not burn.
+N In the 1930s, the United States was nearly the only source of helium, and it refused to sell the gas to Germany.
+N The German airship Hindenburg, filled with hydrogen, burned in 1937.
+Q The student wants to explain why the Hindenburg was filled with a gas that burns easily when a safer one was known. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Helium, which does not burn, came almost entirely from the United States, which refused to sell it to Germany, so the German airship was filled with hydrogen.
+- Hydrogen burns easily, and helium, which is almost as light, does not, so airships that were filled with helium would have been safer than the Hindenburg. || Nói khí nào an toàn hơn, không nói VÌ SAO không dùng.
+- The Hindenburg, a German airship that was filled with hydrogen, burned in 1937, which was the last year in which zeppelins carried passengers. || Kể kết cục, không nêu lý do chọn khí.
+- Zeppelins were held up by hydrogen, a gas that is light enough to lift an airship and that is even lighter than helium. || Lý do kỹ thuật, không trả lời vì sao bỏ loại khí an toàn đã biết.
+E Lý do: nguồn heli duy nhất (Mỹ) TỪ CHỐI bán cho Đức.

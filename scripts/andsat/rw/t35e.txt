@@ -1,0 +1,215 @@
+#WIC E
+P A mayfly spends a year or more under water before it grows wings. Then, one evening, it rises into the air with thousands of others. The adult mayfly has no working mouth and cannot eat. It has only a few hours in which to find a mate and lay eggs, and by morning it is dead. Few animals have an adult life that is so ______.
++ brief
+- safe || Đoạn nói nó chết sau vài giờ.
+- lonely || Nó bay lên cùng hàng nghìn con khác.
+- noisy || Không có chi tiết về tiếng ồn.
+E "only a few hours... by morning it is dead": đời trưởng thành rất NGẮN.
+#WIC E
+P In the Netherlands, about a quarter of the land lies below the level of the sea. The Dutch built long walls of earth, called dikes, and then used windmills to pump out the water that was left behind them. Where there had once been waves, there are now farms, roads, and towns. The country's people like to say that they ______ part of it themselves.
++ made
+- lost || Ngược: họ có thêm đất.
+- sold || Không nhắc việc bán đất.
+- hid || Không có gì bị giấu.
+E Đắp đê, bơm nước, biển thành đất: họ tự LÀM RA một phần đất nước.
+#WIC M
+P Many people believe that they can do several things at once. Researchers asked students to sort shapes and letters at the same time. The students felt that they were doing both together. In fact, their attention was jumping from one task to the other and back, and a little time was lost at every jump. What we call doing two things at once is really a matter of ______ quickly between them.
++ switching
+- choosing || Sinh viên vẫn làm cả hai, không chọn lấy một.
+- resting || Không có lúc nào nghỉ.
+- traveling || Chỉ sự chú ý chuyển qua lại, không ai di chuyển.
+E "jumping from one task to the other and back": CHUYỂN qua lại giữa hai việc.
+#WIC M
+P Cod was once so plentiful that fishermen said they could catch it by letting down a basket. They worked in small boats with hooks and lines, and there seemed to be no end to the fish. Then came ships with engines, freezers, and nets as long as a football field. By 1992, so few cod were left off the coast of Canada that fishing for them was forbidden. People had believed that the supply was without ______, and they had been wrong.
++ limit
+- reason || Không bàn lý do có nhiều cá.
+- value || Cá có giá trị nên người ta mới đánh bắt.
+- danger || Không nói về nguy hiểm của nguồn cá.
+E "no end to the fish": họ tưởng cá là vô HẠN ("without limit").
+#WIC M
+P In many stories, a detective solves a crime because a witness remembers the criminal's face. Real witnesses are less reliable. When they are shown a row of photographs, they tend to choose the one that looks most like the person they saw, even if the real criminal is not in the row at all. Police officers are now often told to say, before the photographs are shown, that the criminal may be ______.
++ absent
+- guilty || Kẻ phạm tội thì đương nhiên có tội; điều cần cảnh báo là hắn có thể không có trong ảnh.
+- famous || Không liên quan tới sự nổi tiếng.
+- young || Không nhắc tuổi.
+E "even if the real criminal is not in the row at all": phải báo trước là hắn có thể VẮNG MẶT.
+#TSP M
+P The following text is from Robert Frost's 1916 poem "A Time to Talk." When a friend calls to me from the road / And slows his horse to a meaning walk, / I don't stand still and look around / On all the hills I haven't hoed, / And shout from where I am, What is it? / No, not as there is a time to talk.
+Q Which choice best states the main purpose of the text?
++ To explain how the speaker responds when a friend stops to see him
+- To complain that the speaker's friends visit him too often || Ông sẵn lòng nói chuyện, không than phiền.
+- To describe the work that the speaker must finish before night || Việc cuốc đất chỉ được nhắc như điều ông KHÔNG lấy làm cớ.
+- To explain why the speaker has decided to leave his farm || Không hề nói bỏ nông trại.
+E Bạn gọi thì ông không đứng đó viện cớ bận: "there is a time to talk". Đoạn nói CÁCH ông đáp lại bạn.
+#TSP E
+P Libraries used to keep track of their books with small paper cards. There was one card for each book, and the cards were kept in order in long wooden drawers. Today, most libraries use computers instead. Some have thrown their cards away. Others have given them to visitors to use as notepaper, and at least one artist has covered the walls of a library with them.
+Q Which choice best states the main purpose of the text?
++ To tell what has happened to an old tool now that libraries no longer need it
+- To argue that libraries should go back to using paper cards || Đoạn không đưa ra lời khuyên nào.
+- To explain how to find a book in a library that uses a computer || Không hướng dẫn tìm sách.
+- To compare the cost of paper cards with the cost of computers || Không nhắc chi phí.
+E Thẻ từng dùng làm gì, rồi nay: vứt đi, làm giấy nháp, làm tranh: SỐ PHẬN của một công cụ cũ.
+#CTC M
+P1 Every year, thousands of birds die when they fly into the glass walls of tall buildings. The buildings are to blame, and the only answer is to stop building with glass.
+P2 In one city, workers covered the windows of a large hall with a pattern of small white dots, which people inside hardly notice. Birds could see the dots and turned away. In the year that followed, the number of birds that hit the hall fell by ninety percent. Glass is dangerous to birds only when they cannot see it.
+Q Based on the texts, what would the author of Text 2 most likely say about the last sentence of Text 1?
++ It goes too far, because glass can be made safer for birds.
+- It goes too far, because few birds are killed by glass walls. || Text 2 không phủ nhận chim chết vì kính.
+- It is correct, because birds cannot see any kind of pattern. || Ngược: chim thấy chấm và tránh.
+- It is correct, because people do not like windows with dots. || "people inside hardly notice".
+E Text 1: cách DUY NHẤT là bỏ kính. Text 2: dán chấm thì số va chạm giảm 90%: không cần bỏ kính.
+#CID E
+P The following text is from Thomas Hardy's 1902 poem "The Man He Killed." The speaker, a former soldier, remembers a man from the enemy's army. Had he and I but met / By some old ancient inn, / We should have sat us down to wet / Right many a nipperkin! // But ranged as infantry, / And staring face to face, / I shot at him as he at me, / And killed him in his place.
+Q According to the text, what would have happened if the two men had met at an inn?
++ They would have had a friendly drink together.
+- They would have had an argument about the war. || "sat us down to wet / Right many a nipperkin" là cùng uống, không cãi nhau.
+- They would have pretended not to see each other. || Ngược: họ ngồi xuống với nhau.
+- They would have tried to hurt each other there. || Việc bắn nhau chỉ xảy ra vì họ là LÍNH hai bên.
+E "We should have sat us down to wet / Right many a nipperkin": ngồi uống với nhau như bạn.
+#CID M
+P At the end of the last ice age, people in the eastern Mediterranean began to keep cats, or so it appears. A cat was buried beside a person on the island of Cyprus about 9,500 years ago. Cats are not native to Cyprus, and a cat will not swim sixty miles. Somebody must have brought this one, or its parents, in a boat. At about the same time, farmers in the region were beginning to store grain, and grain attracts mice. It is easy to see why a farmer who was moving to a new island might have wanted to take a cat along.
+Q According to the text, why do scholars believe that people brought cats to Cyprus?
++ Cats did not live there naturally and could not have crossed the water alone.
+- Cats were shown with farmers in pictures that were found on the island. || Không nhắc tranh vẽ nào.
+- Cats were buried on the island in larger numbers than people were. || Chỉ nói MỘT con mèo được chôn cạnh người.
+- Cats had already been kept for thousands of years in other countries. || Đoạn nói đây là lúc người ta mới BẮT ĐẦU nuôi mèo.
+E "not native to Cyprus" + "will not swim sixty miles" → phải có người chở tới.
+#COT E
+P A company lets its workers choose whether to hold meetings sitting or standing. Manager Luis Ferreira claims that meetings at which people stand are shorter but that no less is decided at them.
+Q Which finding, if true, would most directly support Ferreira's claim?
++ Standing meetings took a third less time, and groups made as many decisions in them as in sitting ones.
+- Standing meetings took a third less time, and groups made fewer decisions in them than in sitting ones. || Ngắn hơn nhưng quyết định được ÍT hơn: trái vế hai.
+- Standing meetings took as long as sitting ones, but the people who attended them felt less tired. || Trái vế một (ngắn hơn).
+- Standing meetings were held more often in summer, when many of the workers were on vacation. || Không nói gì về độ dài hay số quyết định.
+E Claim có hai vế: NGẮN hơn và quyết định KHÔNG ÍT hơn.
+#COT M
+P "A Red, Red Rose" is a 1794 poem by Robert Burns. In the poem, the speaker claims that his love will last for an extremely long time.
+Q Which quotation from the poem most effectively illustrates the claim?
++ "And I will love thee still, my dear, / Till a' the seas gang dry."
+- "O my Luve is like a red, red rose / That's newly sprung in June" || So người yêu với hoa mới nở: nói về vẻ đẹp, không nói về thời gian dài.
+- "O my Luve is like the melody / That's sweetly played in tune." || So với giai điệu êm ái, không nói sự lâu bền.
+- "And fare thee weel awhile! / And I will come again, my Luve" || Nói chia tay một thời gian rồi trở lại.
+E "Till a' the seas gang dry" = tới khi mọi biển cạn khô: cực kỳ LÂU.
+#COQ M
+T Percentage of Seeds That Sprouted after Storage
+R Kind of seed|After 1 year|After 10 years|After 25 years
+R Onion|90%|12%|0%
+R Wheat|95%|78%|31%
+R Mung bean|97%|94%|88%
+P Seed banks keep seeds in cold rooms so that plants can be grown again if they disappear from the fields. Some kinds of seed last much longer than others, and workers must take out the short-lived ones and plant them often in order to collect fresh seed. A worker at one seed bank said that onion seed should be replaced well before it has been stored for ten years, pointing out that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ 90% of onion seeds sprouted after one year but only 12% after ten.
+- 90% of onion seeds sprouted after one year, compared with 97% of mung beans. || Sau một năm thì hành vẫn tốt; không cho thấy phải thay trước mười năm.
+- 78% of wheat seeds sprouted after ten years, compared with only 31% after twenty-five. || Nói về lúa mì, không phải HÀNH.
+- no onion seeds sprouted after twenty-five years, while 88% of mung beans did. || Mốc 25 năm không chứng minh được phải thay trước mốc MƯỜI năm.
+E Trước mười năm phải thay vì tới năm thứ mười chỉ còn 12% nảy mầm (từ 90%).
+#INF E
+P Knitting is often thought of as something that women do at home. In sixteenth-century Europe, however, people who wanted to knit for a living had to join a guild, train for six years, and make a carpet, a shirt, and a pair of gloves as a test. The guilds accepted only men. In that period, then, professional knitting was ______
+Q Which choice most logically completes the text?
++ a trade for trained men.
+- an easy way to earn money. || Phải học sáu năm và qua kỳ thi: không dễ.
+- done mostly at home by women. || Phường hội "accepted only men".
+- unknown in most of Europe. || Đoạn tả phường hội ở châu Âu.
+E Phải vào phường, học sáu năm, chỉ nhận đàn ông: nghề của ĐÀN ÔNG đã qua đào tạo.
+#INF M
+P Parents often give a child a prize for reading a book. In one study, children who already liked to draw were divided into two groups. One group was promised a prize for drawing, and the other was not. Two weeks later, when no prizes were offered to anyone, the children who had received prizes spent only half as much time drawing as the others. Parents whose child already loves to read might therefore want to ______
+Q Which choice most logically completes the text?
++ think twice before offering a prize for it.
+- offer a larger prize for each new book. || Thưởng làm trẻ bớt thích; thưởng lớn hơn càng không hợp lý.
+- give the child paper and pencils instead. || Nghiên cứu về vẽ chỉ là phép so sánh.
+- choose the books that the child will read. || Không bàn tới việc ai chọn sách.
+E Trẻ vốn đã thích mà được thưởng thì sau đó làm ÍT hơn: nên cân nhắc trước khi thưởng.
+#BOU E
+P Pacemakers are small machines that keep a person's heart beating ______ first ones were so large that patients had to push them around on a cart.
++ steadily. The
+- steadily the || Hai câu đầy đủ dính liền.
+- steadily, the || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- steadily and the, || Dấu phẩy sau "the" cắt mạo từ khỏi danh từ.
+E "Pacemakers are..." và "The first ones were..." là hai câu đầy đủ: dấu chấm.
+#BOU E
+P Ireland lies as far north as parts of icy Canada. The Gulf Stream, however, carries warm water across the ______ parts of Ireland are mild enough for palm trees to grow.
++ Atlantic, and
+- Atlantic and, || Dấu phẩy phải đứng TRƯỚC "and", không phải sau.
+- Atlantic, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- Atlantic || Hai câu dính liền, không có dấu hay từ nối.
+E Hai câu đầy đủ nối bằng "and": dấu phẩy + and.
+#BOU M
+P Llamas can do a job that few people would expect of ______ protect sheep from coyotes by running at them and making a loud cry.
++ them: they
+- them they || Hai câu dính liền.
+- them, they || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- them: they, || Dấu phẩy cắt chủ ngữ "they" khỏi động từ "protect".
+E Câu đầu báo trước "a job"; câu sau nói đó là việc gì: dấu hai chấm.
+#BOU M
+P Botanist Agnes Chase was about seventy when she traveled to Venezuela to help plan a collection of ______ dried plants that she had gathered over the years now fill many cabinets in Washington.
++ grasses. The
+- grasses the || Hai câu dính liền.
+- grasses, the || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- grasses, and, the || Dấu phẩy sau "and" thừa, cắt liên từ khỏi câu sau.
+E "Botanist Agnes Chase was..." và "The dried plants... now fill..." là hai câu đầy đủ.
+#FSS E
+P If you grind most colored things to dust, the color stays. The colors of a dragonfly's wings ______ not from paint or dye but from the way the surface bends the light.
++ come
+- comes || Chủ ngữ là "The colors" (số nhiều), không phải "dragonfly" hay "wings".
+- has come || Số ít, sai với "The colors".
+- coming || Không phải động từ chia thì; câu thiếu động từ chính.
+E "The colors... come": số nhiều.
+#FSS M
+P None of the famous firms that entered the contest won it. The committee gave the two young architects a small prize and asked ______ to draw plans for a new bus station.
++ them
+- they || Sau động từ "asked" cần đại từ tân ngữ, không dùng "they".
+- it || "it" số ít, không chỉ được hai kiến trúc sư.
+- their || "their" là sở hữu, cần một danh từ theo sau.
+E Tân ngữ của "asked", chỉ "the two young architects": "them".
+#FSS E
+P The path to the top of the mountain was steeper than the map had suggested, and the day was hot. Tired after the long climb, ______
++ the hikers rested beside a stream.
+- a stream was a good place for the hikers to rest. || Dòng suối không mệt.
+- there was a stream where the hikers rested. || "there" không phải người mệt.
+- resting beside a stream was what the hikers did. || "resting" không phải người mệt.
+E "Tired after the long climb" bổ nghĩa cho người leo: "the hikers".
+#TRA M
+P Many people think that bamboo is a kind of tree, since some bamboos are as tall as a house and have stems as hard as wood. ______ it is a kind of grass, and its closest relatives include rice and wheat.
++ In fact,
+- As a result, || Là cỏ không phải kết quả của việc người ta nghĩ nó là cây gỗ.
+- Similarly, || Câu sau sửa câu trước, không nêu điểm giống.
+- For example, || Câu sau không phải ví dụ.
+E Nhiều người NGHĨ là cây gỗ; THỰC RA là cỏ: từ nối dùng để sửa một hiểu lầm.
+#TRA M
+P Denim was first worn by people who worked in mines and on farms, because it was strong and cheap. In the 1950s, film stars began to appear in it, and teenagers wanted to look like them. Some schools did not allow students to wear it. ______ it only became more popular.
++ Even so,
+- Therefore, || Cấm mặc đáng lẽ làm nó bớt phổ biến; câu sau TRÁI với điều chờ đợi.
+- In particular, || Câu sau không nêu chi tiết riêng nào của lệnh cấm.
+- Instead of this, || Không có hành động nào được thay thế.
+E Bị cấm MÀ VẪN càng được ưa chuộng: nhượng bộ.
+#TRA M
+P Lichens grow on bare rock, where almost nothing else can live. They make acids that slowly break the surface of the rock into tiny pieces. When the lichens die, their remains mix with these pieces and form a thin soil. ______ mosses, then grasses, and at last trees are able to take root.
++ In time,
+- In contrast, || Rêu, cỏ mọc được là nhờ địa y, không đối lập.
+- For instance, || Không phải ví dụ mà là các bước tiếp theo.
+- Otherwise, || Không có điều kiện "nếu không".
+E Quá trình từ từ: đất mỏng hình thành, rồi THEO THỜI GIAN cây cối mọc.
+#SYN M
+N Yawning is contagious: people often yawn when they see someone else yawn.
+N Dogs sometimes yawn when their owners do.
+N In one study, children under the age of four hardly ever caught a yawn.
+N Some scientists think that catching a yawn is related to understanding how others feel.
+N Children begin to understand other people's feelings better at about four.
+Q The student wants to present evidence that catching a yawn is related to understanding how others feel. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Children hardly ever catch a yawn before they are about four, the age at which they begin to understand other people's feelings better.
+- People often yawn when they see someone else yawn, and some scientists have tried to learn why this happens. || Nêu hiện tượng, không có bằng chứng.
+- Dogs sometimes yawn when their owners do, and children sometimes yawn when they see other children yawn. || Không nhắc tới việc hiểu cảm xúc.
+- Some scientists think that catching a yawn is related to understanding how others feel, and others do not. || Chỉ nêu ý kiến; "others do not" không có trong ghi chú.
+E Bằng chứng: hai khả năng xuất hiện CÙNG MỘT TUỔI (khoảng bốn).
+#SYN M
+N Louis Braille was a French teacher who lost his sight as a child.
+N In 1821, he was shown a system called night writing.
+N It had been invented so that soldiers could read messages in the dark.
+N Night writing used up to twelve raised dots for each symbol.
+N Braille's system uses no more than six dots, so that one fingertip can cover a whole letter.
+Q The student wants to explain what made Braille's system easier to read by touch than night writing. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Night writing used as many as twelve dots for each symbol, but Braille's system uses no more than six, so that one fingertip can cover a letter.
+- Braille, a French teacher who had lost his sight as a child, was shown a system called night writing in 1821. || Kể tiểu sử, không so sánh hai hệ thống.
+- Night writing had been invented for soldiers who needed to read in the dark, but Braille's system is used by people who cannot see. || So người DÙNG, không nói cái nào dễ đọc hơn.
+- Both night writing and Braille's system use raised dots, which can be read with the fingers. || Nêu điểm GIỐNG.
+E Dễ đọc hơn vì ít chấm hơn (12 → 6), vừa một đầu ngón tay.

@@ -1,0 +1,238 @@
+#WIC X
+P The philosopher's admirers quote his remark that he would rather be wrong in an interesting way than right in a dull one, and they take it for modesty. It is nothing of the kind. A man who is willing to be wrong has accepted that there is something for him to be wrong about, and that others may show him what it is. A man who wants above all to be interesting has placed himself where nobody can ______ him. One does not refute a firework.
++ correct
+- admire || Người ta vẫn khâm phục ông ("admirers").
+- imitate || Không bàn việc bắt chước.
+- overhear || Không có nghĩa trong ngữ cảnh.
+E "One does not refute a firework": muốn thú vị chứ không muốn đúng thì không ai SỬA SAI được.
+K Câu cuối là hình ảnh tóm tắt: refute ≈ correct. Khi gặp một câu ngắn bí ẩn ở cuối, hỏi nó lặp lại ý nào.
+#WIC H
+P In 1856, the chemistry student William Perkin, who was trying to make a medicine for malaria out of coal tar, got a black sludge instead. He washed the flask with alcohol, and the alcohol turned purple. It is usual to call this an accident, and so it was. But sludge had been turning up in the flasks of chemists for years, and they had thrown it away. What Perkin had that they lacked was not luck but the ______ to wonder whether purple might be worth something.
++ inclination
+- permission || Không ai cho phép hay cấm.
+- equipment || Họ cũng có bình và cồn như ông.
+- obligation || Không có gì buộc ông phải tự hỏi.
+E Người khác cũng gặp cặn nhưng đổ đi; ông thì có XU HƯỚNG, ý muốn dừng lại tự hỏi.
+#WIC X
+P Every few years, a manuscript is offered for sale that is said to be a lost play by a famous author. The experts who are asked to judge it look first at the paper and the ink, and a forger who knows his trade will have found old paper and mixed old ink. They look next at the style, and he will have studied that as well. What usually gives him away is that the play is too ______: every line sounds like the author at his most familiar. No real work by any author does.
++ typical
+- recent || Chuyên gia chưa biết nó mới hay cũ; giấy và mực đều cũ.
+- clumsy || Kẻ giả mạo đã nghiên cứu văn phong; câu nào cũng đúng giọng.
+- obscure || Ngược: "at his most familiar".
+E "every line sounds like the author at his most familiar": quá ĐIỂN HÌNH, không tác phẩm thật nào như thế.
+K Dấu hai chấm định nghĩa từ cần điền. Nghịch lý: giống quá hóa giả.
+#WIC X
+P The treaty runs to three pages and was negotiated for eleven years. Its authors have been mocked for this, as if the time had been spent in choosing adjectives. In fact, each of the thirty governments had arrived with a list of things that it would never accept, and the lists filled a room. What the delegates did in those years was to find out, one by one, which of the things that could never be accepted could be. The brevity of the result is a measure of how much had been ______.
++ conceded
+- concealed || Không có gì bị giấu; các nước lần lượt chấp nhận điều từng nói không bao giờ chấp nhận.
+- forgotten || Việc nhượng bộ là có chủ ý, qua mười một năm.
+- added || Nếu thêm vào thì văn bản phải dài ra.
+E "which of the things that could never be accepted could be": các bên đã NHƯỢNG BỘ nhiều nên văn bản ngắn.
+K Hiệp ước ngắn vì các điều khoản phản đối đã được rút đi. Hỏi: điều gì làm danh sách đầy một phòng teo lại còn ba trang?
+#WIC H
+P The Inuit hunters who guided the expedition told its leader that the ice ahead was unsafe. He thanked them and wrote in his diary that the natives were nervous. Two sledges were lost the next day. In the published account, which appeared after his return, the loss is ascribed to "a sudden and wholly unforeseeable change in the ice." The diary, which has lately come to light, does not ______ this description.
++ bear out
+- give up || "give up a description" không có nghĩa phù hợp.
+- lead to || Nhật ký viết trước, nhưng nó trái với lời kể chứ không dẫn tới lời kể.
+- take over || Không hợp nghĩa.
+E Nhật ký ghi là đã được cảnh báo → lời "wholly unforeseeable" không được nhật ký XÁC NHẬN (bear out).
+#TSP X
+P The following text is from William Shakespeare's play The Merchant of Venice, written in the late 1590s. Shylock, a Jewish moneylender, is speaking to two Christians who have mocked him. SHYLOCK: If you prick us, do we not bleed? if you tickle us, do we not laugh? if you poison us, do we not die? and if you wrong us, shall we not revenge? If we are like you in the rest, we will resemble you in that.
+Q Which choice best describes the function of the last sentence in the text as a whole?
++ It uses the likeness established by the earlier questions to justify a conduct that his listeners would condemn.
+- It uses the likeness established by the earlier questions to persuade his listeners to treat him more kindly. || Ông không xin lòng tốt; ông biện hộ cho việc TRẢ THÙ.
+- It admits that the likeness suggested by the earlier questions does not extend to the matter of revenge. || Ngược: "we WILL resemble you in that".
+- It admits that the earlier questions were intended to conceal the wrongs that he himself has done. || Không có lời thú nhận nào.
+E Giống nhau ở chảy máu, cười, chết → thì cũng giống ở chuyện báo thù: lấy sự giống nhau làm LÝ LẼ cho trả thù.
+K "that" trong "resemble you in that" chỉ vật nào? "revenge", mục cuối của chuỗi câu hỏi. Ba câu đầu là bệ phóng cho câu thứ tư.
+#TSP X
+P The story goes that when the astronomer was asked how he had found the new planet, he said that it had been easy: he had merely looked where it was. His assistants used to tell it as a joke. It took them some time to see that it was an exact description of his method. **Other men had looked where planets ought to be.** He had spent four years in working out, from small errors in the path of a different planet, the one place in the sky in which something unseen must be pulling at it. On the first clear night, he had pointed the telescope there and called his wife.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It supplies the contrast that gives the astronomer's remark its serious meaning.
+- It supplies the contrast that shows why the astronomer's remark was meant as a joke. || Câu này giúp thấy lời ấy KHÔNG phải nói đùa.
+- It suggests that other astronomers had seen the planet without recognizing it. || Họ nhìn vào chỗ khác, chưa từng thấy nó.
+- It suggests that the astronomer had been helped by the failures of other men. || Ông dựa vào sai lệch quỹ đạo, không dựa vào thất bại của người khác.
+E "where planets OUGHT to be" (theo lý thuyết chung) >< "where it WAS" (chỗ ông tính ra): nhờ đối lập ấy câu đùa thành lời mô tả chính xác.
+K So từng chữ: "looked where it was" / "looked where planets ought to be". Câu in đậm tồn tại để làm nền cho chữ "was".
+#CTC X
+P1 The pesticide DDT was sprayed on walls all over the world after 1945, and malaria disappeared from whole countries. It was later found to be thinning the eggshells of eagles and was banned for use on crops. Writer Colin Ashdown holds that the ban has cost millions of human lives, since malaria returned to many places in which it had been almost wiped out.
+P2 Ashdown has the order of events wrong. In one country after another, malaria was returning while DDT was still being used as freely as anyone wished. Mosquitoes that had survived the spraying had left descendants that could survive it too. What had bred them was not the few grams that were put on the walls of houses but the tons that were put on cotton. Had the crops been spared earlier, the walls might have gone on killing mosquitoes for a good deal longer.
+Q Based on the texts, the author of Text 2 would most likely say that a ban on spraying crops with DDT
++ could have helped the fight against malaria if it had come sooner.
+- could have helped the fight against malaria if it had included the walls of houses. || Phun tường là việc CÓ ÍCH; hại là phun lên bông.
+- was needed in order to save eagles but made the fight against malaria harder. || Đây là cách nghĩ gần với Ashdown; Text 2 cho là lệnh cấm còn CÓ LỢI cho chống sốt rét.
+- was of no importance, because mosquitoes had never been harmed by DDT. || Lúc đầu muỗi chết nhiều; chúng kháng thuốc về sau.
+E "Had the crops been spared earlier, the walls might have gone on killing mosquitoes": ngừng phun đồng ruộng SỚM hơn thì thuốc còn hiệu quả chống muỗi lâu hơn.
+K Text 2 không chỉ bác Ashdown mà lật ngược: lệnh cấm không hại, mà đến quá muộn. Câu "Had... earlier" là chìa khóa.
+#CID X
+P The following text is from Ralph Waldo Emerson's 1834 poem "The Rhodora," in which the speaker finds a purple flower in the woods, where nobody is likely to see it. Rhodora! if the sages ask thee why / This charm is wasted on the earth and sky, / Tell them, dear, that, if eyes were made for seeing, / Then beauty is its own excuse for Being; / Why thou wert there, O rival of the rose! / I never thought to ask; I never knew; / But in my simple ignorance suppose / The self-same power that brought me there, brought you.
+Q Based on the text, how does the speaker regard the question that the sages might ask?
++ He thinks that it rests on a mistaken idea that beauty needs to serve some further purpose.
+- He thinks that it can be answered only by people who know more about flowers than he does. || "my simple ignorance" là lời khiêm tốn có ý mỉa; ông ĐÃ đưa câu trả lời.
+- He thinks that it is a good question, and he regrets that he did not ask it when he found the flower. || "I never thought to ask" nói câu hỏi không cần thiết, không có ý tiếc.
+- He thinks that it would not be asked if the flower grew in a place where more people could see it. || Đúng với các nhà thông thái, nhưng ông bác chính giả định, không bàn chuyện dời chỗ.
+E "beauty is its own excuse for Being": đẹp tự nó đã là lý do. Chữ "wasted" của các nhà thông thái vì thế sai từ gốc.
+K Câu hỏi nào cũng mang giả định. "Why is it WASTED?" giả định cái đẹp phải có người dùng. Tìm câu thơ phá giả định ấy.
+#CID X
+P For years, the village had been paid to keep its forest standing, and it had done so. An economist who visited was puzzled by this, since the forest belonged to everybody and nothing prevented a man from cutting a tree at night. He expected to find guards. There were none. What he found was a meeting, held on the first Monday of each month, at which every household said aloud what it had taken: so much firewood, so many poles. No one checked. When he asked what happened to people who lied, he was told that nobody knew of any. When he asked whether the payments might be made larger, there was a silence, and then an old woman said that in the next valley they had been, and that there people no longer held the meeting.
+Q Based on the text, what does the old woman's answer most strongly suggest?
++ That larger payments may weaken the custom by which the forest has been protected
+- That larger payments may be needed to persuade the village to go on holding the meeting || Ngược: nơi trả nhiều hơn đã THÔI họp.
+- That the people of the next valley have protected their forest better than the village has || Bà nêu việc họ bỏ họp như một lời cảnh báo.
+- That the people of the next valley were found to have lied about what they had taken || Không có thông tin về việc nói dối ở thung lũng bên.
+E Rừng còn nhờ buổi họp; nơi được trả nhiều hơn thì buổi họp mất: tiền nhiều hơn có thể LÀM HỎNG tập quán giữ rừng.
+K Bà không trả lời thẳng. Nối hai dữ kiện bà đưa ra ("they had been" + "no longer held the meeting") với thứ đoạn văn coi là có tác dụng giữ rừng.
+#COT X
+P Towns that add fluoride to their water have fewer children with decayed teeth than towns that do not. Epidemiologist Ingrid Solberg suspects that most of the difference is no longer due to the water. Towns that add fluoride, she notes, are on average richer, and children in richer families are taken to the dentist more often and are more likely to brush with a toothpaste that contains fluoride already.
+Q Which finding, if true, would most directly support Solberg's suspicion?
++ When one group of towns stopped adding fluoride and another, equally rich, continued, the number of children with decayed teeth remained about the same in both.
+- When one group of towns began adding fluoride and another, equally rich, did not, the number of children with decayed teeth fell much further in the first. || Cho thấy nước CÓ tác dụng: làm yếu nghi ngờ của bà.
+- In towns that did not add fluoride, children who brushed with a toothpaste that contained it had fewer decayed teeth than children who did not. || Chứng tỏ kem đánh răng tốt, chưa cho biết phần nào của khác biệt GIỮA các thị trấn là do nước.
+- In towns that added fluoride, children from rich families had fewer decayed teeth than children from poor ones, though all of them drank the same water. || Chứng tỏ giàu nghèo có ảnh hưởng, nhưng nước vẫn có thể là nguyên nhân chính của khác biệt giữa các thị trấn.
+E Giữ mức giàu như nhau, chỉ bỏ fluoride trong nước: răng không tệ đi → khác biệt không do NƯỚC.
+K Bà nói "không phải nước, mà là giàu". Cách thử trực tiếp nhất: cho mức giàu BẰNG nhau, thay đổi nước. Hai đáp án sai khó nhất chỉ chứng minh rằng yếu tố kia cũng có tác dụng.
+#COT X
+P "The Sun Rising" is a poem by John Donne that was published in 1633. In the poem, a lover addresses the sun, which has woken him. A student claims that the lover treats the sun's power as something that he himself could easily overcome.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "Thy beams, so reverend and strong / Why shouldst thou think? / I could eclipse and cloud them with a wink"
+- "Busy old fool, unruly sun, / Why dost thou thus, / Through windows, and through curtains call on us?" || Mắng mặt trời là kẻ quấy rầy, chưa nói mình THẮNG được sức mạnh của nó.
+- "Love, all alike, no season knows nor clime, / Nor hours, days, months, which are the rags of time." || Nói tình yêu đứng ngoài thời gian, không nói tới sức mạnh của tia nắng.
+- "Shine here to us, and thou art everywhere; / This bed thy center is, these walls, thy sphere." || Mời mặt trời chiếu vào phòng, không nói vượt qua nó.
+E "I could eclipse and cloud them with a wink": chỉ cần NHẮM MẮT là che được tia nắng "strong".
+K Claim có "power" và "easily overcome". Tìm cả hai trong một câu: "strong" + "with a wink".
+#COQ X
+T Patients Treated for the Same Illness at Two Hospitals
+R Hospital and condition on arrival|Number of patients|Number who recovered|Share who recovered
+R Lakeside, mild|100|95|95%
+R Lakeside, severe|900|540|60%
+R Parkview, mild|900|810|90%
+R Parkview, severe|100|50|50%
+P Of a thousand patients at Lakeside Hospital, 635 recovered, and of a thousand at Parkview, 860 did. A newspaper advised its readers to go to Parkview. A reader who was a nurse replied that the advice was wrong for everybody. Whatever state a patient was in, she wrote, his chances were better at Lakeside, and the hospital's total looked worse only because of the kind of patient that was sent there: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ Lakeside did better with mild cases (95% to 90%) and with severe ones (60% to 50%), but 900 of its patients were severe cases, compared with 100 of Parkview's.
+- Lakeside did better with mild cases (95% to 90%) and with severe ones (60% to 50%), although it treated the same number of patients as Parkview did. || Thiếu lý do tổng số trông tệ hơn: TỈ LỆ ca nặng.
+- Lakeside treated 900 severe cases, of which 540 recovered, while Parkview treated only 100, of which 50 recovered, and most of Parkview's 900 mild cases recovered. || Thiếu so sánh ca NHẸ giữa hai bệnh viện, nên chưa chứng minh "whatever state".
+- Lakeside did better with severe cases (60% to 50%), and it treated 900 of them, compared with 100 at Parkview, although only 635 of its patients recovered in all. || Chỉ chứng minh cho ca nặng; "Whatever state" đòi cả ca nhẹ.
+E Ba mảnh: nhẹ tốt hơn (95 > 90), nặng tốt hơn (60 > 50), và nhận nhiều ca nặng hơn (900 so với 100).
+K Tổng thể và từng nhóm có thể ngược nhau khi cơ cấu nhóm khác nhau. Gạch ba ý trong lời cô y tá rồi kiểm đủ ba.
+#INF X
+P An old census asked people their age, and the returns show a very large number of persons of thirty, forty, and fifty and very few of thirty-one or forty-nine. No one supposes that births had been arranged in this way. People who were unsure of their age gave a round number. Historians have found a use for the error. Where there is good reason to think that most people could read and keep accounts, the peaks at the round numbers are small. By measuring them, one can compare districts for which no record of schooling survives. A district in which the peaks are high, in other words, is probably one in which ______
+Q Which choice most logically completes the text?
++ relatively few people had learned to work with numbers.
+- relatively few people were of an age that ended in a zero. || Đỉnh cao nghĩa là có NHIỀU người khai tuổi tròn.
+- the officials who took the census had worked with unusual care. || Không có cơ sở; sai số đến từ người khai.
+- the records of schooling had been destroyed by people who could not read. || Đoạn chỉ nói không còn hồ sơ, không nói ai phá hủy.
+E Biết đọc, biết tính → đỉnh nhỏ. Vậy đỉnh CAO → ít người biết chữ, biết số.
+K Đảo một quan hệ: "học nhiều thì đỉnh thấp" → "đỉnh cao thì học ít". Dùng sai số làm thước đo.
+#INF X
+P Shown the word "red" printed in green ink, and asked to name the color of the ink, nearly everybody hesitates. We cannot help reading the word, and its meaning gets in the way. The hesitation has been put to a practical use. A man who claims not to know a certain language is shown the names of colors in that language, printed in inks that do not match them, and is asked to name the inks. If he is telling the truth, the words are mere shapes to him. He has no reason to hesitate, and he does not. If, on the other hand, he takes as long as a native speaker does, we may suspect that ______
+Q Which choice most logically completes the text?
++ he is able to read the words that he is being shown.
+- he has not been told the names of the inks beforehand. || Ai cũng chưa được báo trước; điều này không giải thích sự chậm trễ.
+- he is trying to learn the language while he is being tested. || Chậm vì nghĩa của từ xen vào, tức là đã BIẾT từ trước.
+- he finds it difficult to tell one color from another. || Nếu vậy thì người không biết tiếng cũng chậm; phép thử nhằm vào chữ, không nhằm vào mắt.
+E Chỉ người ĐỌC HIỂU chữ mới bị vướng: chậm như người bản xứ → ông ta biết tiếng ấy.
+K Lập luận: không biết chữ → không chậm. Vậy chậm → biết chữ (phản đảo).
+#BOU X
+P Of the three explanations that have been proposed for the disappearance of the colony, the first, that it was destroyed by enemies, is supported by no ______ the second, that its people starved, is contradicted by the full storehouse; and the third, that they simply moved, has the disadvantage of being dull.
++ evidence;
+- evidence, || Ba mục đều có dấu phẩy bên trong và mục sau ngăn bằng chấm phẩy ("storehouse;"), nên mục đầu cũng phải dùng chấm phẩy.
+- evidence: || Mục thứ hai không giải thích cho mục thứ nhất.
+- evidence || Hai mệnh đề độc lập dính liền.
+E "the first, ..., is...; the second, ..., is...; and the third, ..., has...": các vế song song, có dấu phẩy bên trong, ngăn bằng dấu chấm phẩy.
+K Tìm dấu đã cho sẵn ở vị trí song song ("storehouse;") rồi dùng đúng dấu đó.
+#BOU X
+P The botanist who first described the flower, and who was so sure that nobody would believe him that he sent a pressed specimen with every copy of his ______ had seen it only once, at dusk, in the rain.
++ paper,
+- paper || Mệnh đề chen "and who was so sure..." mở bằng dấu phẩy nên phải đóng bằng dấu phẩy.
+- paper; || Dấu chấm phẩy cắt "The botanist" khỏi động từ "had seen".
+- paper, he || "he" thành chủ ngữ thừa bên cạnh "The botanist".
+E "The botanist who..., [and who was so sure... paper], had seen it only once": đóng phần chen bằng dấu phẩy.
+K Trong phần chen có "so sure THAT nobody... THAT he sent...": đừng lạc vào đó. Động từ chính là "had seen".
+#BOU H
+P Ozone protects us from the sun's rays when it lies high above the ground. Near the ______ is a poison, and it is made every summer afternoon in the streets of large cities.
++ ground, it
+- ground, and it || "and" chỉ nối hai vế ngang hàng; "Near the ground" là cụm giới từ, không phải một câu.
+- ground. It || "Near the ground." không thành câu.
+- ground; it || Trước dấu chấm phẩy chỉ là cụm giới từ.
+E Cụm mở đầu "Near the ground" + dấu phẩy + mệnh đề chính "it is a poison".
+#BOU H
+P Who carved the small ivory chess pieces that were found in the sand on a Scottish beach in 1831, and for ______ still unknown, though the worried faces of the queens have made them famous.
++ whom, is
+- whom is || Phần chen ", and for whom" mở bằng dấu phẩy nên phải đóng lại trước động từ "is".
+- whom; is || Dấu chấm phẩy cắt chủ ngữ khỏi động từ "is".
+- whom? Is || "Who carved..." ở đây là mệnh đề làm chủ ngữ, không phải câu hỏi; "Is still unknown" không thành câu.
+E "Who carved the... pieces..., [and for whom], is still unknown": cả mệnh đề "Who..." là chủ ngữ của "is".
+#FSS X
+P For a year, two identical points of light had been listed in the catalog as a pair. The more closely the astronomers examined the two stars, ______ it became that only one of them was there.
++ the clearer
+- the most clear || Cấu trúc "The more..., the..." cần SO SÁNH HƠN, không dùng so sánh nhất.
+- clearer || Thiếu "the" ở vế thứ hai.
+- and the clearer || "and" phá cấu trúc hai vế "the more..., the...".
+E "The more closely..., the clearer...": so sánh kép, mỗi vế "the" + so sánh hơn.
+K Thấy "The more..." ở đầu câu là đi tìm "the" + -er ở vế sau.
+#FSS X
+P A doctor who knows too much may smile at the wrong patient. It is essential to the success of the experiment that the person who hands out the pills ______ which of them contain the drug.
++ not know
+- does not know || Sau "It is essential that..." dùng động từ nguyên mẫu (thể giả định): "not know".
+- not knowing || Không phải động từ chia được trong mệnh đề "that".
+- did not know || Quá khứ đơn không dùng trong cấu trúc yêu cầu này.
+E "It is essential that + chủ ngữ + (not) + động từ nguyên mẫu": "that the person... not know".
+K Nhóm essential / important / insist / demand / recommend + that: động từ để trần, phủ định chỉ thêm "not" ở trước.
+#FSS H
+P The architect's drawings for the station, together with the only photograph that shows the building before the war, ______ to the city archive by her granddaughter last spring.
++ were given
+- was given || Chủ ngữ là "drawings" (số nhiều); "together with..." không đổi số của chủ ngữ.
+- has been given || Số ít, và "last spring" cần quá khứ đơn.
+- giving || Không phải động từ chia thì; câu thiếu động từ chính.
+E Bỏ phần "together with...": "The architect's drawings... were given".
+#TRA X
+P A gene does not act alone. Chemical marks on a strand of DNA can silence a gene or wake it, and some of these marks are left by hunger, by stress, or by the food that a mother eats before her child is born. None of this alters the sequence of the gene, which is passed on exactly as it was. ______ two twins with the same genes may differ in height, in health, and in the age at which their hair turns gray.
++ Hence it is that
+- It is despite this that || Các dấu hóa học chính là LÝ DO cặp song sinh khác nhau.
+- It is no less surprising that || Câu sau không thêm một điều lạ khác mà rút ra hệ quả.
+- This is to overlook that || Câu sau không bác câu trước.
+E Dấu hóa học khác nhau bật tắt gen khác nhau → song sinh cùng gen VÌ THẾ vẫn khác nhau.
+#TRA X
+P The saga says that the chieftain's hall was so long that a man shouting at one end could not be heard at the other. Scholars smiled at this for two hundred years. Then a farmer's plow struck the foundation of a hall in the very valley that the saga names. It is more than two hundred and sixty feet long. ______ it would be rash to believe what the saga says about the dragon.
++ That said,
+- To illustrate, || Con rồng không minh họa cho tòa nhà.
+- Accordingly, || Tòa nhà có thật đáng lẽ khiến ta TIN saga hơn; câu sau hạn chế điều đó.
+- In the same way, || Câu sau không nêu trường hợp giống mà đặt giới hạn.
+E Saga đúng về tòa nhà; NÓI VẬY NHƯNG đừng tin luôn chuyện con rồng: giới hạn lại kết luận.
+K Câu trước đẩy người đọc về một phía ("tin saga"); câu sau kéo lại. "That said" = nói vậy nhưng.
+#TRA H
+P The architect was asked to design a library in which nobody would be disturbed. She put the children's room at the top of the building and the staircase that leads to it in the middle. The readers complained at once. She replied that they had misunderstood. ______ she had been asked for a library in which nobody would be disturbed, and in her experience it was children who were disturbed, by being told to be quiet.
++ After all,
+- Even so, || Câu sau giải thích lý do, không nhượng bộ.
+- Until then, || Không có mốc thời gian nào.
+- On the contrary, || Câu sau không phủ nhận lời bà vừa nói mà ủng hộ nó.
+E Bà nhắc lại yêu cầu ban đầu để biện minh: "After all" = xét cho cùng, đưa ra lý do người nghe đã biết.
+#SYN X
+N The Great Stink was a period in the summer of 1858 when the smell of the Thames became unbearable in London.
+N Most people at the time believed that disease was spread by bad smells.
+N Joseph Bazalgette built a system of sewers that carried waste away from the city.
+N The sewers were built in order to remove the smell.
+N Cholera, which is in fact spread by dirty water, disappeared from the parts of the city that the sewers served.
+N Bazalgette's sewers are still in use.
+Q The student wants to make the point that a mistaken theory led to a successful remedy. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Built to remove a smell that was wrongly believed to spread disease, Bazalgette's sewers ended cholera in the parts of London that they served by carrying away the waste that fouled its water.
+- Bazalgette's sewers, which were built after the Great Stink of 1858 to carry waste away from London, were so successful a remedy that they are still in use. || Có "successful remedy" nhưng không nêu THUYẾT SAI.
+- Most people in 1858 believed that disease was spread by bad smells, although cholera, which disappeared from parts of London, is in fact spread by dirty water. || Có thuyết sai, nhưng không nói nó DẪN TỚI việc xây cống.
+- Because cholera is spread by dirty water, Bazalgette built a system of sewers that carried waste away from the city, and the disease disappeared from the parts that it served. || Gán cho ông lý do ĐÚNG, làm mất luôn ý "mistaken theory".
+E Ba mắt xích: tin sai (mùi gây bệnh) → xây cống để khử mùi → hết dịch tả vì nước sạch.
+K "a mistaken theory LED TO a successful remedy": cần cả thuyết sai, việc làm vì thuyết ấy, và thành công.
+#SYN X
+N The Arabic word "sifr" meant "empty."
+N It was used for the number zero.
+N In medieval Latin, it became both "zephirum" and "cifra."
+N The English word "zero" comes from "zephirum."
+N The English word "cipher," which once meant "zero," comes from "cifra."
+N "Cipher" later came to mean "secret writing."
+Q The student wants to surprise readers who know both English words by revealing a connection between them. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Though one now names a number and the other secret writing, "zero" and "cipher" both go back to "sifr," an Arabic word for "empty."
+- The English word "zero" goes back, by way of the Latin "zephirum," to "sifr," an Arabic word that meant "empty" and was used for the number. || Chỉ nói về MỘT từ, không có sự nối kết.
+- The English word "cipher," which now means "secret writing," once meant "zero," since it goes back to a word that was used for that number. || Kể lịch sử của "cipher", chưa cho biết hai từ CÙNG GỐC.
+- In medieval Latin, the Arabic word "sifr" became both "zephirum" and "cifra," each of which was later taken into another language. || Không nêu hai từ tiếng Anh mà người đọc biết.
+E Bất ngờ = nay nghĩa khác hẳn nhau NHƯNG cùng một gốc "sifr".
+K "connection between them": đáp án phải nhắc cả "zero" lẫn "cipher" và điểm gặp nhau của chúng.

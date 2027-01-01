@@ -1,0 +1,236 @@
+#WIC X
+P Water-powered mills had been known since Roman times, but for centuries they were rare. It has been suggested that landowners who had slaves or servants to grind their grain saw no reason to build them. The suggestion gains force from the one exception that is well documented: monasteries, whose rule obliged the monks to do their own work, were among the first to build mills in numbers. A labor-saving device, it seems, is apt to be ______ until the labor is one's own.
++ neglected
+- concealed || Cối xay nước không bị giấu; người ta biết mà không xây.
+- imitated || Ngược: nó hiếm suốt nhiều thế kỷ.
+- perfected || Không nói về việc hoàn thiện kỹ thuật.
+E Chủ đất không phải tự xay nên không thèm xây; tu sĩ tự làm thì xây ngay: thiết bị bị BỎ MẶC cho tới khi chính mình phải làm.
+K "until the labor is one's own" đảo chiều câu: trước mốc đó là thờ ơ.
+#WIC H
+P The crocodile has hardly changed its shape in two hundred million years, and it is often called a living fossil, as though evolution had forgotten it. The phrase is unfortunate. In that time, there have been crocodiles that ate plants, crocodiles that ran on hooves, and crocodiles that never left the sea. That those we know look like their distant ancestors tells us not that nothing else was ______ but that nothing else lasted.
++ attempted
+- remembered || Câu bàn về các dạng đã xuất hiện, không bàn về trí nhớ.
+- required || Không nói dạng nào là cần thiết.
+- dangerous || Không liên quan tới nguy hiểm.
+E Đã có đủ loại cá sấu khác: không phải chưa từng THỬ, mà là không loại nào tồn tại lâu.
+K "not that nothing else was ___ but that nothing else LASTED": xuất hiện rồi biến mất, vậy từ cần điền nghĩa là "được thử".
+#WIC X
+P In her memoir, the actress describes the theater's famous director as generous, and she gives examples. He lent her money. He sent a doctor when she was ill. He told her, before her first great success, that she was not ready for the part and that he was giving it to her out of kindness. The chapter contains no complaint, and a hurried reader will take it for a tribute. The ______ of the last example is left for the rest of us to weigh.
++ kindness
+- expense || Tiền bạc thuộc ví dụ đầu (cho vay), không thuộc ví dụ cuối.
+- length || Độ dài của ví dụ không quan trọng.
+- modesty || Ông giám đốc không hề khiêm tốn trong câu chuyện ấy, và bà không khen ông điều đó.
+E Ví dụ cuối được kể như lòng tốt nhưng thật ra là lời hạ thấp: LÒNG TỐT ấy đáng ngờ, để người đọc tự cân.
+K Danh sách được đưa ra để chứng minh "generous". Hỏi: ví dụ nào không chứng minh được điều đó? Từ cần điền là thứ bị nghi ngờ.
+#WIC X
+P Historians of food are fond of saying that a national dish is usually younger than the nation believes. The remark is true of a good many dishes, and it is easy to prove: one looks for the earliest recipe and finds that it was printed in 1891. But recipes were written by people who could write, for people who could read. What peasants cooked was not thought worth setting down until someone from the city had tasted it. The date of the first recipe thus gives not the age of the dish but the date of its ______.
++ discovery by outsiders
+- disappearance from the city || Công thức được in khi người thành phố BẮT ĐẦU biết món ăn.
+- invention by a famous cook || Lập luận nói món ăn đã có trước khi được ghi lại.
+- rejection by the peasants || Nông dân vẫn nấu món ấy.
+E "until someone from the city had tasted it": năm in công thức là năm NGƯỜI NGOÀI biết tới.
+#WIC H
+P Lace was once worth more than gold by weight, and governments that did not make it tried to keep it out. The laws were strict and the profits of smuggling enormous. Lace crossed the border inside loaves of bread, in coffins, and wound around the bodies of dogs. That customs officers were sometimes paid to look elsewhere goes without saying. The effect of the laws, as one minister confessed, had been to ______ the very trade that they were meant to end.
++ enrich
+- expose || Buôn lậu vẫn kín đáo; điều nổi bật là lợi nhuận khổng lồ.
+- delay || Không có gì cho thấy việc buôn bị chậm lại.
+- simplify || Giấu ren trong quan tài, trên mình chó: không hề đơn giản hơn.
+E Luật cấm làm lợi nhuận buôn lậu "enormous": LÀM GIÀU cho chính việc buôn bán bị cấm.
+#TSP X
+P The following text is from John Milton's sonnet beginning "When I consider how my light is spent," written in the 1650s. Milton had lost his sight. Doth God exact day-labour, light denied? / I fondly ask. But Patience, to prevent / That murmur, soon replies, God doth not need / Either man's work or his own gifts; who best / Bear his mild yoke, they serve him best.
+Q Which choice best describes the function of the sentence spoken by Patience in the text as a whole?
++ It answers a complaint by rejecting the assumption on which the complaint depends.
+- It answers a complaint by promising that what the speaker has lost will be given back to him. || Kiên Nhẫn không hứa trả lại thị lực.
+- It repeats a complaint in a milder form that the speaker hopes will be more acceptable. || Đó là lời ĐÁP để ngăn lời than ("to prevent that murmur"), không lặp lại nó.
+- It supports a complaint by listing the kinds of work that the speaker is no longer able to do. || Không liệt kê công việc nào.
+E Lời than giả định Chúa đòi công việc ("exact day-labour"). Đáp: "God doth not need... man's work": giả định ấy SAI.
+K Tìm giả định ẩn trong câu hỏi trước, rồi xem câu trả lời chấp nhận hay phá nó.
+#TSP X
+P Some of the best-known experiments in psychology have been repeated in recent years, and a good many of them have not given the same result. Newspapers speak of a crisis. **The word might better be kept for a science in which such things went unnoticed.** A field that has begun to check its own work is not in worse health than it was when it took its findings on trust. It is only better informed about its health, which is seldom a comfortable thing to be.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It disputes the newspapers' description by suggesting that the failures reveal a strength of the field.
+- It disputes the newspapers' description by suggesting that only a few of the experiments have failed. || Tác giả thừa nhận "a good many of them".
+- It accepts the newspapers' description and warns that other sciences will soon be in the same situation. || "might better be kept for": từ chối dùng chữ ấy ở đây.
+- It accepts the newspapers' description but suggests that the failures ought to have been noticed earlier. || Tác giả không nhận đây là khủng hoảng.
+E Khủng hoảng thật là khi sai mà KHÔNG AI THẤY; ở đây ngành tự kiểm tra được mình, tức là điểm mạnh.
+K "might better be kept for..." là cách lịch sự để nói "dùng sai chỗ".
+#CTC X
+P1 In cities that limit how much rent a landlord may charge, tenants in the apartments concerned move less often, stay near their jobs, and pay less. Economist Rafaela Duarte concludes that rent control protects poor families from being driven out of the city.
+P2 The tenants whom Duarte interviewed were those who had an apartment under the law. Her study could not include the family that came to the city the following year and found that there was nothing to rent, because landlords had turned the buildings into offices and sitting tenants, very sensibly, never moved. That the law is good for those whom it covers was not in doubt. It would be a strange law that was not.
+Q Based on the texts, the author of Text 2 objects chiefly that Duarte's study
++ leaves out people on whom the law may have had the opposite effect.
+- leaves out tenants who moved often although their apartments were covered by the law. || Text 2 không nhắc nhóm này.
+- includes landlords who had turned their buildings into offices before the law was passed. || Chủ nhà đổi công năng SAU khi có luật, và nghiên cứu phỏng vấn người thuê.
+- exaggerates how much less rent was paid by the tenants whom the law covered. || "was not in doubt": Text 2 chấp nhận lợi ích ấy.
+E Người đến sau không thuê được nhà: luật hại họ, mà nghiên cứu không có họ.
+K "could not include": lỗi chọn mẫu. Kết luận về "poor families" chỉ dựa trên những người đã được luật che chở.
+#CID H
+P The following text is Emily Dickinson's poem "Tell all the truth but tell it slant," written around 1872. Tell all the truth but tell it slant – / Success in Circuit lies / Too bright for our infirm Delight / The Truth's superb surprise / As Lightning to the Children eased / With explanation kind / The Truth must dazzle gradually / Or every man be blind –
+Q Based on the text, why does the speaker recommend telling the truth "slant"?
++ Because the truth may overwhelm people who meet it all at once
+- Because the truth may be used to harm people who are not prepared to defend themselves || Nguy cơ là bị LÓA, không phải bị người khác hại.
+- Because the truth is usually too complicated to be explained even to adults || Vấn đề là nó quá sáng, không phải quá rắc rối.
+- Because the truth gives more pleasure to children when part of it is kept from them || "Tell ALL the truth": không giấu phần nào.
+E "Too bright for our infirm Delight", "must dazzle gradually / Or every man be blind": gặp một lúc thì quá sức chịu.
+#CID X
+P The thirteenth-century copyist was paid by the page, and a page of two columns took him most of a day. Modern readers, seeing that he had skipped a line here and written another twice there, have supposed that he was bored. It is possible. But the skipped lines are nearly always of the same kind: one line ends with a certain word, the line below it ends with the same word, and the copyist's eye, going back to the book in front of him, has landed on the second when it ought to have landed on the first. A bored man makes every sort of mistake. This man made one sort. What we are looking at is not his mood but the way in which eyes move, and scholars, who have learned to expect the error, can sometimes restore a line that no surviving copy contains.
+Q Which choice best states the main idea of the text?
++ The copyist's errors follow a pattern that reveals their cause and is of use to scholars.
+- The copyist's errors follow a pattern that shows that he was bored by the work he was paid to do. || Tác giả bác: người chán mắc ĐỦ loại lỗi, người này chỉ một loại.
+- The copyist's errors were so rare that scholars have been able to find and correct all of them. || Chỉ nói "can SOMETIMES restore a line".
+- The copyist's errors were made because he was paid by the page and had reason to work too quickly. || Tiền công được nêu như bối cảnh, không phải nguyên nhân.
+E Một loại lỗi duy nhất → nguyên nhân là chuyển động mắt → học giả dựa vào đó phục hồi dòng mất.
+#COT X
+P Children who are read to at home have larger vocabularies than children who are not. Linguist Priya Venkataraman proposes that this is not because parents explain new words but because books contain rarer words than conversation does. On this view, what matters is which words a child hears, and not whether anybody stops to explain them.
+Q Which finding, if true, would most directly support Venkataraman's proposal?
++ Children who heard recorded stories full of uncommon words, without any explanation, learned more words than children who heard stories made of common words.
+- Children whose parents stopped often to explain new words learned more of those words than children whose parents read the same books without stopping. || Ủng hộ vai trò của LỜI GIẢI THÍCH, trái với đề xuất.
+- Children whose parents read to them every day were also spoken to more often at other times than children whose parents did not read to them. || Đưa ra một lý do khác (nói chuyện nhiều), làm yếu đề xuất.
+- Children who heard recorded stories full of uncommon words, without any explanation, asked to hear them again less often than other stories. || Nói về sự ưa thích, không nói về vốn từ.
+E Không có lời giải thích mà vẫn học được nhiều hơn, chỉ nhờ TỪ HIẾM: đúng cả hai vế.
+K Đề xuất có dạng "do X, không do Y". Bằng chứng tốt: giữ Y = 0, thay đổi X.
+#COT X
+P "Elegy Written in a Country Churchyard" is a 1751 poem by Thomas Gray about the villagers buried in a country graveyard. A student claims that Gray considers that the villagers' obscurity kept them from doing harm as well as from winning fame.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "nor circumscrib'd alone / Their growing virtues, but their crimes confin'd; / Forbade to wade through slaughter to a throne"
+- "Full many a flow'r is born to blush unseen, / And waste its sweetness on the desert air." || Chỉ nói tài năng bị phí hoài, không nói về điều ÁC.
+- "Some mute inglorious Milton here may rest, / Some Cromwell guiltless of his country's blood." || Có chữ "guiltless", nhưng nêu những người CÓ THỂ đã là ai, không nói số phận ngăn tội ác một cách tổng quát như câu kia.
+- "The paths of glory lead but to the grave." || Nói vinh quang cũng kết thúc bằng cái chết.
+E "nor circumscrib'd ALONE / Their growing virtues, but their CRIMES confin'd": số phận hạn chế cả đức lẫn tội.
+K "as well as" trong claim khớp với "nor... alone... but" trong thơ: cùng một khung "không chỉ A mà cả B".
+#COQ X
+T Applicants Invited to an Interview by Two Orchestras
+R Orchestra and method|Women who applied|Women invited|Men who applied|Men invited
+R Northern, names shown|200|20|200|40
+R Northern, names hidden|210|36|190|34
+R Southern, names shown|60|12|340|70
+R Southern, names hidden|150|30|250|51
+P Two orchestras began to hide the names of applicants, and in both, the number of women who were invited to an interview rose by more than half. A newspaper concluded that both had been treating women unfairly. A statistician agreed about one of them. In the other, she said, the rise had a different explanation: women had always been as likely as men to be invited, and what had changed was that, once the new method was announced, ______
+Q Which choice most effectively uses data from the table to complete the text?
++ many more women applied to the Southern orchestra, 150 instead of 60, while the share of them who were invited remained one in five.
+- many more women were invited by the Southern orchestra, 30 instead of 12, while the number of men who were invited fell from 70 to 51. || Chỉ nhắc lại sự tăng, không nêu lời giải thích (số người NỘP ĐƠN).
+- women who applied to the Northern orchestra became almost twice as likely to be invited, with 36 invitations for 210 applicants instead of 20 for 200. || Đây là dàn nhạc MÀ BÀ ĐỒNG Ý là có bất công.
+- about as many women applied to the Northern orchestra as before, 210 instead of 200, while the number of men who applied fell from 200 to 190. || Cũng nói về dàn nhạc phía Bắc.
+E Southern: 12/60 = 20%, 30/150 = 20%; nam 70/340 và 51/250 cũng khoảng 20%. Tỉ lệ không đổi, chỉ SỐ NGƯỜI NỘP tăng.
+K Số tuyệt đối tăng có hai nguồn: nhiều người nộp hơn, hoặc tỉ lệ nhận cao hơn. Chia ra tỉ lệ cho từng dàn nhạc trước khi đọc đáp án.
+#INF X
+P It used to be taken for granted that farming made people healthier. When skeletons from before and after the change were compared, however, those of the first farmers turned out to be shorter, with worse teeth and more signs of disease in the bones. Some scholars have called farming a mistake. Others point out that a bone takes months to show a disease. Someone who dies within a week of falling ill leaves a perfect skeleton. If the early farmers were ill for longer before they died, or recovered, their bones would bear the marks. It is conceivable, then, that the handsome skeletons of the earlier people are evidence not of better health but of ______
+Q Which choice most logically completes the text?
++ sicknesses that killed them too quickly to leave a trace.
+- a way of life in which sickness was almost unknown. || Đây chính là cách hiểu "better health" đang bị nghi ngờ.
+- burial customs that protected bones better than farmers' did. || Lập luận nói về thời gian mắc bệnh, không nói cách chôn.
+- meals that were richer than any that farming could provide. || Vẫn nghiêng về sức khỏe tốt hơn.
+E Chết nhanh thì xương đẹp: bộ xương lành lặn có thể là dấu hiệu bệnh giết QUÁ NHANH.
+K Nghịch lý kiểu "người bệnh nhẹ mới để lại dấu". Tìm đáp án lật ngược ý nghĩa của bằng chứng.
+#INF X
+P A critic complains that the novelist's later books repeat her first. They have the same village, the same quarrel between brothers, and even the same flood. The novelist replied that a potter who makes a hundred bowls is not accused of repeating himself. The reply was admired, but it concedes more than she meant it to. Nobody looks at a potter's hundredth bowl in order to find out what will happen. We value it for small differences that only someone who knows the other ninety-nine can see. If her comparison is just, then her later novels can be fully appreciated only by ______
+Q Which choice most logically completes the text?
++ readers who are already familiar with the earlier ones.
+- readers who have tried to write novels of their own. || Phép so nói về người biết chín mươi chín cái bát kia, không phải người làm gốm.
+- critics who believe that every novel should be different. || Ngược: người đó sẽ không thưởng thức được.
+- people who read mainly in order to find out what will happen. || "Nobody looks at a potter's hundredth bowl in order to find out what will happen."
+E Cái bát thứ một trăm chỉ người biết chín mươi chín cái trước mới thấy hay → tiểu thuyết sau chỉ dành cho người ĐÃ ĐỌC các cuốn trước.
+K "concedes more than she meant": theo phép so sánh của bà tới cùng rồi dịch từng vế sang tiểu thuyết.
+#BOU H
+P The jet stream, a river of fast wind six miles above the ground, was described in detail in the 1920s by the Japanese scientist Wasaburo ______ published his findings in Esperanto in the hope of being read abroad, and who was read, as a result, by almost nobody.
++ Ooishi, who
+- Ooishi who || Mệnh đề bổ sung về một người đã nêu tên cần dấu phẩy phía trước.
+- Ooishi; who || Sau dấu chấm phẩy phải là câu độc lập.
+- Ooishi. Who || "Who published..." không phải câu đầy đủ ở đây.
+E Tên riêng đã xác định người đó; "who published..., and who was read..." là phần bổ sung: dấu phẩy.
+#BOU X
+P What the restorers had taken for a shadow in the corner of the painting was, they now ______ a dog, which a later owner, who disliked dogs, had paid somebody to cover.
++ realized,
+- realized || "they now realized" là phần chen: đã mở bằng dấu phẩy thì phải đóng.
+- realized; || Dấu chấm phẩy cắt "was" khỏi bổ ngữ "a dog".
+- realized that || "realized that a dog" cần một động từ cho "a dog"; câu sẽ hỏng.
+E "What... was, [they now realized], a dog": phần chen giữa "was" và "a dog" cần đủ hai dấu phẩy.
+K Nhấc "they now realized" ra: "What... was a dog". Câu còn nguyên, tức là phần chen.
+#BOU X
+P The two sisters agreed about almost nothing: the elder thought that the house should be sold, that the piano was worthless, and that their father had been a ______ the younger had already moved back in.
++ fool;
+- fool, || Nối thêm câu độc lập mới bằng dấu phẩy là sai; danh sách đã khép bằng "and that...".
+- fool: || Dấu hai chấm thứ hai sai: câu sau không giải thích cho "fool", và trong câu đã có một dấu hai chấm.
+- fool || Hai câu dính liền.
+E Sau dấu hai chấm là hai vế cân nhau: "the elder thought...; the younger had already moved back in".
+K Phần sau dấu hai chấm có thể gồm nhiều câu độc lập; giữa chúng dùng dấu chấm phẩy, nhất là khi vế đầu đã có dấu phẩy bên trong.
+#BOU H
+P Foraminifera, single-celled creatures whose shells cover much of the ocean floor, are useful to archaeologists as well as to ______ shells found in the walls of a pot can show from which beach the sand in its clay was taken.
++ geologists, for the
+- geologists, the || Chỉ dấu phẩy giữa hai câu độc lập là sai.
+- geologists the || Hai câu dính liền.
+- geologists for, the || Dấu phẩy đứng sai chỗ: phải đứng trước liên từ "for".
+E "for" (= vì) là liên từ nối hai câu độc lập: dấu phẩy đứng trước nó.
+#FSS H
+P The choir's repertoire, which includes spirituals, work songs, and two anthems written for it by former members, ______ over the years to reflect the changing tastes of its audience.
++ has grown
+- have grown || Chủ ngữ là "repertoire" (số ít), không phải danh sách các bài.
+- growing || Không phải động từ chia thì; câu thiếu động từ chính.
+- to grow || Động từ nguyên mẫu không làm động từ chính được.
+E "The choir's repertoire... has grown": số ít.
+#FSS X
+P The company had expected every member of the laboratory to support its letter to the newspapers. Not only ______ to sign the letter, but she also persuaded two of her colleagues to take their names off it.
++ did the chemist refuse
+- the chemist refused || "Not only" đứng đầu câu đòi đảo ngữ.
+- the chemist did refuse || Vẫn chưa đảo trợ động từ lên trước chủ ngữ.
+- refused the chemist || Không đảo cả động từ thường; phải dùng trợ động từ "did".
+E "Not only" mở câu: trợ động từ + chủ ngữ + động từ: "did the chemist refuse".
+K Đảo ngữ tiếng Anh hiện đại đảo TRỢ động từ. Động từ thường thì mượn "did".
+#FSS H
+P Church records burn, and towers are rebuilt, but bells are often simply hung up again. To judge the age of a bell, which seldom bears a date, ______
++ experts compare the shape of its rim with those of bells whose age is known.
+- the shape of its rim is compared with those of bells whose age is known. || "the shape" không phải người xét đoán tuổi chuông.
+- its rim has a shape that can be compared with those of other bells. || "its rim" không xét đoán được.
+- a comparison is made between its rim and those of bells whose age is known. || "a comparison" không phải người xét đoán.
+E Mục đích "To judge..." cần chủ ngữ là NGƯỜI xét đoán: "experts".
+#TRA X
+P The Silk Road was not a road, and silk was not the greater part of what moved along it. No merchant is known to have traveled its whole length. Goods passed from hand to hand, from one market town to the next, and changed owners perhaps a dozen times before they reached the sea. ______ nobody at either end knew much about the other: Romans believed that silk grew on trees, and the Chinese had heard that cotton came from a sheep that lived in water.
++ Accordingly,
+- Nonetheless, || Việc không ai đi hết đường dẫn TỚI sự thiếu hiểu biết, không trái với nó.
+- By the same token, || Câu sau là hệ quả, không phải một trường hợp tương tự.
+- In the interim, || Không có hai mốc thời gian nào để có quãng "giữa chừng".
+E Hàng qua nhiều tay, không ai đi hết → hai đầu không biết gì về nhau: nguyên nhân, kết quả.
+K Hỏi: nếu một thương nhân đi suốt con đường thì hai đầu có hiểu lầm thế không? Không. Vậy câu trước là nguyên nhân.
+#TRA H
+P Nobody knows who first thought of proofreading aloud, with one person reading and another following. It is slow, and it takes two people to do the work of one. ______ printers of Bibles, laws, and mathematical tables never gave it up, since a reader who has to pronounce every word cannot see what he expects to see.
++ For all that,
+- To that end, || Không có mục đích nào vừa nêu; câu trước kể nhược điểm.
+- For one thing, || Câu sau không phải lý do đầu tiên trong một danh sách.
+- In that event, || Không có tình huống giả định nào.
+E Chậm và tốn người, DÙ VẬY thợ in vẫn giữ: nhượng bộ.
+#TRA X
+P Acid rain was the great environmental fear of the 1980s, and it is now seldom mentioned. Some people take its disappearance from the news as proof that the danger was imaginary. ______ it is proof that the danger was dealt with. Power stations in Europe and North America were made to remove the sulfur from their smoke, lakes that had been dead were restocked with fish, and a problem that has been solved does not make the news.
++ If anything,
+- For instance, || Câu sau không phải ví dụ cho "imaginary".
+- All the more so, || Cụm này tăng cường ý trước, trong khi câu sau ĐẢO ngược nó.
+- As such, || Không có vai trò hay tư cách nào được nêu để "as such" chỉ về.
+E Họ cho là bằng chứng của A; "If anything" = nếu có chứng minh gì thì là điều NGƯỢC lại.
+K "If anything" sửa một nhận định sai bằng nhận định trái chiều. Hai câu có cùng khung "proof that the danger was ___".
+#SYN X
+N A Chinese emperor of the third century BCE had weights and measures made the same throughout his empire.
+N He also fixed the width of axles, so that all carts would fit the same ruts in the roads.
+N He had books that he disliked burned.
+N He ordered that one form of writing be used everywhere.
+N People who spoke different languages could then read the same documents.
+N His dynasty lasted only fifteen years after the unification.
+N The common system of writing is still in use, in a changed form.
+Q The student wants to argue that the emperor's most lasting achievement outlived his own dynasty by far. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although the emperor's dynasty lasted only fifteen years after the unification, the common system of writing that he ordered is still in use, in a changed form.
+- Although the emperor had books that he disliked burned, the common system of writing that he ordered let people who spoke different languages read the same documents. || Nói công và tội, không nói về sự LÂU BỀN so với triều đại.
+- The emperor's dynasty lasted only fifteen years after the unification, but in that time he had weights, measures, and the width of axles made the same throughout the empire. || Kể việc làm TRONG mười lăm năm, không nói cái gì còn lại.
+- Of the emperor's achievements, which included common weights and measures, the most useful was a common system of writing, which could be read by people who spoke different languages. || Nói "most useful", không nói "most lasting".
+E Cần hai mốc thời gian đặt cạnh nhau: triều đại 15 năm / chữ viết tới nay vẫn dùng.
+K "outlived... by far": hai khoảng thời gian. Đáp án thiếu một trong hai là loại.
+#SYN H
+N Crop rotation is the practice of growing different crops in a field in different years.
+N Cotton takes nitrogen from the soil.
+N Peanuts put nitrogen back into the soil.
+N The scientist George Washington Carver urged farmers in Alabama to plant peanuts after cotton.
+N Farmers then had more peanuts than they could sell.
+N Carver published more than one hundred ways to use peanuts.
+Q The student wants to explain why Carver, whose first concern was the soil, came to write about uses for peanuts. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Farmers who followed Carver's advice to restore their soil by planting peanuts after cotton had more peanuts than they could sell, so he published more than one hundred ways to use them.
+- Carver, who published more than one hundred ways to use peanuts, urged farmers in Alabama to grow different crops in a field in different years. || Hai việc đứng cạnh nhau, không có mối nối "vì sao".
+- Cotton takes nitrogen from the soil and peanuts put it back, which is why Carver urged farmers in Alabama to plant peanuts after cotton. || Giải thích lời khuyên TRỒNG, chưa tới chuyện viết về công dụng.
+- Since farmers in Alabama had more peanuts than they could sell, Carver urged them to plant cotton, which takes nitrogen from the soil. || Đảo lộn sự việc.
+E Chuỗi: cứu đất → trồng lạc → thừa lạc → tìm công dụng. Đáp án phải đi hết chuỗi.

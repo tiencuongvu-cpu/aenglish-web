@@ -1,33 +1,33 @@
 #WIC E
-P Woodpeckers drum on trees to send messages. A bird that wants to be heard far away will choose a hollow trunk or even a metal roof, because these make the ______ sound.
+P Woodpeckers drum on trees to send messages. A bird that wants to be heard far away will choose a hollow trunk or even a metal roof, because these make the ______ sound. People who live under such a roof may be woken up at five in the morning by a very small drummer.
 + loudest
 - saddest || Buồn: không liên quan tới việc nghe được từ xa.
 - oldest || Âm thanh không có tuổi.
 - cheapest || Không nói về giá.
 E "Wants to be heard far away": cần âm thanh to nhất, loudest.
 #WIC E
-P My grandfather keeps everything. His garage is so ______ with old radios, fishing rods, and broken chairs that he has to park his car on the street.
+P My grandfather keeps everything. His garage is so ______ with old radios, fishing rods, and broken chairs that he has to park his car on the street. My grandmother says that somewhere at the back there is still a boat, which he bought the year they were married.
 + filled
 - pleased || Garage không có cảm xúc.
 - painted || Không sơn bằng radio và ghế.
 - compared || Không hợp nghĩa.
 E Đầy đồ tới mức phải đỗ xe ngoài đường: filled with.
 #WIC E
-P The old map was no longer ______. Two of its roads had been washed away, and a village that it showed beside the lake had moved to the top of the hill.
+P The old map was no longer ______. Two of its roads had been washed away, and a village that it showed beside the lake had moved to the top of the hill. A driver who followed it last winter ended up in front of a frozen river, with no bridge in sight.
 + accurate
 - colorful || Màu sắc không liên quan.
 - heavy || Trọng lượng không liên quan.
 - popular || Đoạn nói bản đồ sai, không nói ai thích.
 E Đường mất, làng dời: bản đồ không còn đúng, accurate.
 #WIC M
-P People often ______ alligators and crocodiles, but the two are easy to tell apart. An alligator's snout is broad and rounded, while a crocodile's is long and pointed.
+P People often ______ alligators and crocodiles, but the two are easy to tell apart. An alligator's snout is broad and rounded, while a crocodile's is long and pointed. If you are near enough to look closely at its teeth, however, you are much too near.
 + confuse
 - avoid || Có thể đúng, nhưng "easy to tell apart" nói về phân biệt.
 - admire || Không khớp với vế sau.
 - protect || Không khớp với vế sau.
 E "But the two are easy to tell apart": người ta hay nhầm hai con, confuse.
 #WIC M
-P The invention was ______ in its simplicity. For two thousand years sailors had struggled to climb wet rigging in the dark; the inventor merely painted every tenth rope white.
+P The invention was ______ in its simplicity. For two thousand years sailors had struggled to climb wet rigging in the dark; the inventor merely painted every tenth rope white. The first captain who tried it is said to have laughed out loud and then to have asked why nobody had thought of it before.
 + brilliant
 - wasteful || Sơn dây là việc rẻ tiền.
 - typical || Hai nghìn năm chưa ai nghĩ ra thì không phải điển hình.
@@ -75,7 +75,7 @@ Q Based on the text, how has Martin's opinion of the picture on the wall changed
 - He used to dislike it, but now it reminds him of home. || Ngược.
 E "He had always liked it, but... It was cheap": trước thích, nay thấy rẻ tiền.
 #COT E
-P After a test, some teachers mark every mistake and write in the right answer. A teacher believes that her students learn more from their mistakes when they correct the mistakes themselves.
+P After a test, some teachers mark every mistake and write in the right answer. A teacher believes that her students learn more from their mistakes when they correct the mistakes themselves. It takes more time, she says, but a student who has found an answer remembers it.
 Q Which finding, if true, would most directly support the teacher's belief?
 + Students who corrected their own tests did better on the next test than students whose tests were corrected by the teacher.
 - Students who corrected their own tests said that the work was harder than having the teacher correct their tests for them. || Khó hơn chưa chắc học được nhiều hơn.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the teacher's belief?
 - Students whose tests were corrected by the teacher got their tests back sooner than the students in the other class did. || Nói về thời gian trả bài.
 E Cần so sánh KẾT QUẢ HỌC của hai cách sửa bài: tự sửa làm tốt hơn ở bài sau.
 #COT M
-P Some people say that plants near busy roads grow less because of the noise. Botanist Omar Aziz thinks that dust from the road, and not noise, is the cause.
+P Some people say that plants near busy roads grow less because of the noise. Botanist Omar Aziz thinks that dust from the road, and not noise, is the cause. A road makes both, however, so it is not easy to tell which of the two does the harm.
 Q Which finding, if true, would most directly support Aziz's view?
 + Plants near a busy road grew normally when their leaves were washed every day, though the noise continued.
 - Plants near a busy road grew poorly in every season of the year, even when they were given plenty of water. || Không phân biệt được bụi hay tiếng ồn.
@@ -98,7 +98,7 @@ R Lion|13|18
 R Gray wolf|7|14
 R Elephant|56|42
 R Giraffe|22|26
-P It is often said that animals live longer in zoos, where they have food and doctors. For many animals this is true, but there are exceptions. For example, ______
+P An animal in a zoo does not have to run from hunters or look for water in a dry year. It is often said that animals live longer in zoos, where they have food and doctors. For many animals this is true, but there are exceptions. For example, ______
 Q Which choice most effectively uses data from the graph to complete the text?
 + elephants live for about 56 years in the wild but only about 42 years in zoos.
 - gray wolves live for about 7 years in the wild but about 14 years in zoos. || Đây là trường hợp đúng quy luật.
@@ -120,42 +120,42 @@ P A store played French music on some days and German music on others. On the da
 - was chosen by the customers who bought the most wine. || Không ai chọn nhạc.
 E Nhạc đổi thì rượu bán ra đổi, mà khách không nhắc tới nhạc: ảnh hưởng ngầm.
 #BOU E
-P The Moon has no air and no ______ a footprint left there by an astronaut may last for millions of years. Nothing there can wash it away.
+P The Moon has no air and no ______ a footprint left there by an astronaut may last for millions of years. Nothing there can wash it away. The prints of the first visitors, who came in 1969, still look as if they had been made yesterday.
 + rain, so
 - rain so, || Dấu phẩy đặt sai chỗ, phải đứng trước so.
 - rain, || Comma splice.
 - rain || Hai câu dính liền.
 E Hai mệnh đề độc lập nối bằng so: phẩy đứng trước so.
 #BOU E
-P My uncle's favorite things are strong ______ long walks, and books about shipwrecks. He has read some of the books so often that their covers have come off.
+P My uncle's favorite things are strong ______ long walks, and books about shipwrecks. He has read some of the books so often that their covers have come off. On Sundays, he likes to have all three at once, with the book open in one hand and the cup in the other.
 + coffee,
 - coffee; || Danh sách đơn giản dùng phẩy.
 - coffee: || Hai chấm cắt đôi danh sách.
 - coffee || Thiếu phẩy sau mục đầu.
 E Danh sách A, B, and C.
 #BOU M
-P If the bees leave the hive before the orchard ______ the farmer moves it closer to the wildflowers on the hill. He does this at night, when the bees are asleep.
+P If the bees leave the hive before the orchard ______ the farmer moves it closer to the wildflowers on the hill. He does this at night, when the bees are asleep. If he is careful, they wake up in a field of blue flowers and go straight to work.
 + blooms,
 - blooms || Mệnh đề If đứng đầu cần dấu phẩy.
 - blooms; || Mệnh đề phụ không đứng trước chấm phẩy.
 - blooms. || Tạo câu cụt.
 E Mệnh đề If đứng trước + phẩy + mệnh đề chính.
 #BOU M
-P Jazz musician Mary Lou ______ taught herself to play the piano by the age of four. She later wrote music for some of the most famous bands in the country.
+P Jazz musician Mary Lou ______ taught herself to play the piano by the age of four. She later wrote music for some of the most famous bands in the country. As a small child, she was already asked to play at neighbors' parties, and she was paid for it.
 + Williams
 - Williams, || Dấu phẩy tách chủ ngữ khỏi động từ.
 - Williams; || Chấm phẩy tách chủ ngữ khỏi động từ.
 - Williams— || Một gạch ngang lẻ tách chủ ngữ khỏi động từ.
 E "Jazz musician" là danh hiệu đứng trước tên, không cần phẩy; chủ ngữ liền với động từ taught.
 #FSS E
-P The two dogs that live next door ______ at the mailman every single day, but they have never once barked at me. I think that they do not like his hat.
+P The two dogs that live next door ______ at the mailman every single day, but they have never once barked at me. I think that they do not like his hat. When he came one day without it, they lay down on the grass and went to sleep.
 + bark
 - barks || Chủ ngữ là dogs (số nhiều), không phải door.
 - barking || Không phải động từ chia.
 - has barked || Số ít.
 E The two dogs... bark.
 #FSS E
-P By the time the fire truck arrived, the neighbors ______ the fire out with buckets of water from the pond. No one was hurt, and only the kitchen was damaged.
+P By the time the fire truck arrived, the neighbors ______ the fire out with buckets of water from the pond. No one was hurt, and only the kitchen was damaged. The firefighters stayed for an hour anyway, to make sure, and were given coffee and cake.
 + had put
 - put || Sau by the time + quá khứ, việc xong trước dùng quá khứ hoàn thành.
 - will put || Tương lai: sai thời gian.
@@ -169,21 +169,21 @@ P The boat had turned over, but the shore was not far away. It was the last nigh
 - it was easy to see the campfire on the far shore. || "It" không bơi.
 E Người bơi phải là chủ ngữ: the scouts.
 #TRA E
-P Tortoises move slowly, sleep a great deal, and eat very little. ______ they use up energy more slowly than almost any other animal their size. This may be one reason that some of them live for more than a hundred years.
+P Tortoises move slowly, sleep a great deal, and eat very little. ______ they use up energy more slowly than almost any other animal their size. This may be one reason that some of them live for more than a hundred years. Scientists who study old age in people are now trying to find out what else the tortoise can teach them.
 + As a result,
 - However, || Câu sau thuận theo câu trước.
 - Instead, || Không có sự thay thế.
 - For example, || Đây là hệ quả, không phải ví dụ.
 E Chậm, ngủ nhiều, ăn ít: KẾT QUẢ là tốn ít năng lượng.
 #TRA E
-P Some foods last for years if they are kept dry. Rice and dried beans, ______ can be stored for decades without spoiling. Scientists have cooked and eaten rice that was thirty years old.
+P Some foods last for years if they are kept dry. Rice and dried beans, ______ can be stored for decades without spoiling. Scientists have cooked and eaten rice that was thirty years old. The secret is to keep out water and air, and so the food is often packed in metal boxes that are closed very tightly.
 + for example,
 - however, || Câu sau minh họa, không đối lập.
 - instead, || Không thay thế.
 - finally, || Không phải mục cuối của danh sách.
 E Gạo và đậu khô là ví dụ của thức ăn để được lâu.
 #TRA M
-P The first time the play was performed, only eleven people came. The actors performed as if the theater were full. ______ one of the eleven was a newspaper critic, and by the end of the week there were no tickets left.
+P The first time the play was performed, only eleven people came. The actors performed as if the theater were full. ______ one of the eleven was a newspaper critic, and by the end of the week there were no tickets left. He wrote that he had laughed until his glasses fell off, and that the other ten people had helped him to look for them.
 + Luckily,
 - Similarly, || Không so sánh hai điều giống nhau.
 - Therefore, || Diễn hay không làm cho nhà phê bình có mặt.

@@ -1,33 +1,33 @@
 #WIC E
-P Early lighthouse keepers had to be remarkably ______: they lit the lamps at dusk every evening, trimmed the wicks at the same hours each night, and recorded the weather without missing a day.
+P Early lighthouse keepers had to be remarkably ______: they lit the lamps at dusk every evening, trimmed the wicks at the same hours each night, and recorded the weather without missing a day. Captains who never met these keepers trusted them completely, steering by a light that was always where it had been the night before.
 + consistent
 - creative || Không có chi tiết nào về sự sáng tạo.
 - generous || Đoạn nói về nề nếp, không nói về lòng hào phóng.
 - cautious || Thận trọng nghe hợp với nghề, nhưng các ví dụ đều nói về sự đều đặn, không nói về tránh rủi ro.
 E Sau dấu hai chấm là lời giải thích: every evening, same hours, without missing a day. Từ cần điền phải tóm tắt được sự đều đặn, nên chọn consistent.
 #WIC M
-P Although the committee praised the architect's design for its beauty, members worried that the building would be ______ to maintain, since its curved glass panels would each have to be replaced by hand.
+P Although the committee praised the architect's design for its beauty, members worried that the building would be ______ to maintain, since its curved glass panels would each have to be replaced by hand. One member asked who would climb up to do the work, and where the money for a new panel would be found each time a stone or a storm broke one.
 + costly
 - pleasant || Trái với worried.
 - simple || Trái nghĩa: thay từng tấm bằng tay là không đơn giản.
 - familiar || Không liên quan tới lý do được nêu.
 E "Although... praised" báo hiệu vế sau tiêu cực; lý do "replaced by hand" chỉ ra tốn công và tốn tiền: costly.
 #WIC M
-P Marine biologist Asha Moreno's team found that the sea star's response to light is not uniform across its body. Instead, the response is ______ to the tips of the arms, where the animal's simple eyes are located.
+P Marine biologist Asha Moreno's team found that the sea star's response to light is not uniform across its body. Instead, the response is ______ to the tips of the arms, where the animal's simple eyes are located. When the team shone a narrow beam on the middle of the body, the animal did nothing. When the beam touched the end of an arm, the sea star turned at once.
 + confined
 - indifferent || Indifferent to = thờ ơ với, không hợp với response.
 - equivalent || Equivalent to = tương đương với, sai nghĩa.
 - hostile || Hostile to = thù địch với, không hợp ngữ cảnh khoa học này.
 E "Not uniform... Instead" cho biết phản ứng chỉ xảy ra ở một chỗ. Confined to = giới hạn ở.
 #WIC M
-P As used in many reviews of her early novels, the word "quiet" does not suggest that little happens. Rather, critics use it to describe the way Tran's narrators ______ the most dramatic events, mentioning a house fire, for example, only in passing.
+P As used in many reviews of her early novels, the word "quiet" does not suggest that little happens. Rather, critics use it to describe the way Tran's narrators ______ the most dramatic events, mentioning a house fire, for example, only in passing. A reader may be a page further on before realizing that anything terrible has taken place.
 + understate
 - anticipate || Đoạn không nói về dự đoán trước sự kiện.
 - celebrate || Trái với việc chỉ nhắc thoáng qua.
 - invent || Không có dấu hiệu nào về bịa chuyện.
 E Ví dụ "mentioning a house fire only in passing" là nói giảm mức độ quan trọng: understate.
 #WIC H
-P Some historians treat the diary as a transparent record of daily life in the port. Yet its author revised the entries years later with publication in mind, a fact that should make scholars ______ about accepting every detail at face value.
+P Some historians treat the diary as a transparent record of daily life in the port. Yet its author revised the entries years later with publication in mind, a fact that should make scholars ______ about accepting every detail at face value. The storms in the later version are fiercer, the quarrels are wittier, and the author himself is right a good deal more often than he was in the first.
 + circumspect
 - optimistic || Lạc quan trái với lời cảnh báo.
 - nostalgic || Hoài niệm không liên quan tới độ tin cậy.
@@ -59,7 +59,7 @@ Q Based on the texts, how would Whitlock and colleagues (Text 2) most likely res
 - They would contend that the jars are not as old as researchers once believed. || Không có thông tin về niên đại.
 E Text 2 đưa hai bằng chứng: có hài cốt quanh hầu hết các chum, không có dấu vết lương thực bên trong. Cả hai bác bỏ giả thuyết trữ đồ và hướng tới mai táng.
 #CID E
-P Bamboo bicycles are built by hand from stalks that have been dried for several months. Because each stalk differs in thickness, no two frames are identical, and builders must adjust their measurements constantly. Riders often mention the smooth feel of the frames, which absorb vibration better than many metal ones do.
+P Bamboo bicycles are built by hand from stalks that have been dried for several months. Because each stalk differs in thickness, no two frames are identical, and builders must adjust their measurements constantly. Riders often mention the smooth feel of the frames, which absorb vibration better than many metal ones do. A frame takes several weeks to finish, and a builder who makes forty in a year is considered fast. Some workshops teach customers to build their own.
 Q According to the text, why must builders of bamboo bicycles constantly adjust their measurements?
 + The stalks they use vary in thickness.
 - The frames absorb a great deal of vibration. || Đúng theo bài nhưng là lý do người đi xe thích, không phải lý do phải chỉnh số đo.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Children are safer on streets that were designed long ago. || Bài không so sánh độ an toàn.
 E Ý chính phải bao được cả hai phần: vẫn tính giao thông, nhưng thêm đời sống cộng đồng.
 #COT M
-P Ornithologist Maya Feld hypothesizes that city-dwelling great tits sing at a higher pitch than forest-dwelling ones do in order to be heard over traffic, whose noise is mostly low in pitch.
+P In the quiet of a forest, a bird can be heard from far away. In a city, a male that wants to attract a mate or warn off a rival has to compete with cars and trucks. Ornithologist Maya Feld hypothesizes that city-dwelling great tits sing at a higher pitch than forest-dwelling ones do in order to be heard over traffic, whose noise is mostly low in pitch.
 Q Which finding, if true, would most directly support Feld's hypothesis?
 + In cities, great tits living beside busy roads sing at a higher pitch than those living in quiet parks do.
 - Great tits in cities begin singing earlier in the morning than great tits in forests do throughout the spring. || Nói về thời gian hát, không nói về cao độ.
@@ -112,77 +112,77 @@ P Honeybees that find a good source of nectar perform a "waggle dance" inside th
 - bees prefer sources of nectar that are close to the hive. || Không có thông tin về khoảng cách.
 E Có bầu trời thì chỉ hướng đúng, không có bầu trời thì hướng ngẫu nhiên. Vậy thông tin từ bầu trời là điều kiện để truyền đạt vị trí.
 #INF H
-P Translations of a certain medieval epic published before 1950 almost always describe its hero as "fearless." The word in the original manuscript, however, appears elsewhere in the period's literature only in descriptions of people who act despite being afraid. If the poem's author used the word in its usual sense, then ______
+P A single word, repeated from one translation to the next, can shape what generations of readers believe about a character. Translations of a certain medieval epic published before 1950 almost always describe its hero as "fearless." The word in the original manuscript, however, appears elsewhere in the period's literature only in descriptions of people who act despite being afraid. If the poem's author used the word in its usual sense, then ______
 + the early translations misrepresent the hero as lacking an emotion that the author meant him to feel.
 - the author must have been unfamiliar with other literature of the period in which heroes openly express emotion. || Ngược với giả định rằng tác giả dùng nghĩa thông thường.
 - translations published after 1950 are more popular with readers. || Không có thông tin về mức phổ biến.
 - the hero was intended to seem weaker than the epic's other characters. || Vượt quá bài: có sợ mà vẫn hành động không phải là yếu hơn người khác.
 E Nghĩa thông thường: hành động DÙ sợ. "Fearless" là không sợ. Vậy bản dịch cũ đã bỏ mất nỗi sợ mà tác giả muốn có.
 #BOU E
-P The botanist collected seeds from three ______ then stored them in glass jars labeled with the date and location.
+P The mountains in this region are so steep that plants in one valley may differ slightly from those of the same species in the next. The botanist collected seeds from three ______ then stored them in glass jars labeled with the date and location.
 + valleys and
 - valleys, and, || Thừa dấu phẩy sau and.
 - valleys; and || Phần sau không phải mệnh đề độc lập nên không dùng chấm phẩy.
 - valleys. And || Tách thành câu mới nhưng câu sau thiếu chủ ngữ.
 E Hai động từ collected và stored dùng chung một chủ ngữ. Nối hai vị ngữ bằng "and" thì không cần dấu câu.
 #BOU M
-P Coral reefs cover less than one percent of the ocean ______ they support roughly a quarter of all known marine species.
+P Divers often call reefs the rain forests of the sea, and the comparison is a fair one. Coral reefs cover less than one percent of the ocean ______ they support roughly a quarter of all known marine species.
 + floor, yet
 - floor yet, || Dấu phẩy phải đứng TRƯỚC liên từ yet.
 - floor, || Nối hai mệnh đề độc lập chỉ bằng dấu phẩy (comma splice).
 - floor || Hai mệnh đề độc lập dính liền nhau (run-on).
 E Hai mệnh đề độc lập nối bằng dấu phẩy cộng liên từ kết hợp (FANBOYS): ", yet".
 #BOU M
-P Ibn al-Haytham, a scholar born in Basra around the year ______ is often credited with early experiments showing that vision depends on light entering the eye.
+P For a long time, many scholars believed that the eye sends out rays that touch the things it sees. Ibn al-Haytham, a scholar born in Basra around the year ______ is often credited with early experiments showing that vision depends on light entering the eye.
 + 965,
 - 965 || Đã mở phần chen bằng dấu phẩy sau tên thì phải đóng bằng dấu phẩy.
 - 965; || Chấm phẩy cắt chủ ngữ khỏi động từ is.
 - 965: || Trước dấu hai chấm phải là một mệnh đề hoàn chỉnh.
 E Cụm "a scholar born in Basra around the year 965" là phần bổ sung nằm giữa chủ ngữ và động từ, cần một cặp dấu phẩy.
 #BOU H
-P The museum's new gallery traces the history of a single ______ indigo, which was grown, traded, and fought over on four continents.
+P Most visitors give little thought to the color of their clothes, but a color can change the history of whole countries. The museum's new gallery traces the history of a single ______ indigo, which was grown, traded, and fought over on four continents.
 + dye:
 - dye; || Sau chấm phẩy phải là mệnh đề độc lập; "indigo, which..." chỉ là cụm danh từ.
 - dye || Thiếu dấu ngắt giữa danh từ chung và tên được nêu ra để giải thích.
 - dye. || Phần sau trở thành câu cụt, không có động từ chính.
 E Trước chỗ trống là câu hoàn chỉnh; phần sau nêu đích danh loại thuốc nhuộm. Dấu hai chấm dùng để giới thiệu điều vừa hứa hẹn.
 #FSS E
-P The collection of maps in the basement archives ______ been scanned and is now available online.
+P For years, anyone who wanted to see the oldest plans of the harbor had to make an appointment and wear gloves. The collection of maps in the basement archives ______ been scanned and is now available online.
 + has
 - have || Hòa hợp nhầm với maps hoặc archives.
 - are || Sai cả số lẫn cấu trúc với been.
 - were || Số nhiều, và không đi với been.
 E Chủ ngữ là "The collection" (số ít); "of maps in the basement archives" chỉ là phần bổ nghĩa.
 #FSS M
-P Having studied the migration of monarch butterflies for two decades, ______
+P Every autumn, millions of butterflies leave Canada for the mountains of Mexico. A group of universities has begun a project that will follow them along the way. Having studied the migration of monarch butterflies for two decades, ______
 + biologist Lena Ortiz was well prepared to lead the new tracking project.
 - the new tracking project was led by biologist Lena Ortiz. || Dự án không thể "nghiên cứu suốt hai thập kỷ".
 - the leadership of the new tracking project went to biologist Lena Ortiz. || Vai trò lãnh đạo không phải là người nghiên cứu.
 - there was no better leader for the new tracking project than biologist Lena Ortiz. || Chủ ngữ giả "there" không thể là người đã nghiên cứu.
 E Cụm mở đầu "Having studied..." phải bổ nghĩa cho danh từ đứng ngay sau dấu phẩy. Người nghiên cứu là Lena Ortiz.
 #FSS M
-P In 1848, before most cities had public parks, the garden cemetery ______ as a place where families could stroll, picnic, and enjoy the open air.
+P In crowded cities of the early nineteenth century, a family with a free afternoon had few green places to go. In 1848, before most cities had public parks, the garden cemetery ______ as a place where families could stroll, picnic, and enjoy the open air.
 + served
 - serves || Thì hiện tại không khớp với mốc 1848.
 - will serve || Tương lai không khớp với mốc quá khứ.
 - has served || Hiện tại hoàn thành không đi với thời điểm quá khứ đã kết thúc (In 1848).
 E "In 1848" và "before most cities had" đặt sự việc trong quá khứ: quá khứ đơn.
 #TRA E
-P Many desert animals avoid the heat by resting underground during the day. ______ the kangaroo rat stays in its cool burrow until nightfall, when it comes out to look for seeds.
+P Many desert animals avoid the heat by resting underground during the day. ______ the kangaroo rat stays in its cool burrow until nightfall, when it comes out to look for seeds. Other animals come out only at dawn, while the ground still holds the cool of the night.
 + For example,
 - However, || Câu sau không trái với câu trước.
 - As a result, || Câu sau là một ví dụ, không phải hậu quả.
 - In contrast, || Không có sự đối lập.
 E Câu 1 nói chung về nhiều loài; câu 2 nêu một loài cụ thể làm đúng điều đó.
 #TRA M
-P The first version of the bridge was designed to carry only pedestrians. During construction, the city decided that buses would use it too. ______ the engineers had to thicken every one of its supporting columns.
+P The first version of the bridge was designed to carry only pedestrians. During construction, the city decided that buses would use it too. ______ the engineers had to thicken every one of its supporting columns. They also made the roadway wider and moved the footpath to one side, so that the work took a year longer than had been planned.
 + Consequently,
 - Similarly, || Không có hai sự việc tương tự được so sánh.
 - For instance, || Việc làm dày cột không phải ví dụ cho quyết định.
 - Nevertheless, || Không có sự nhượng bộ; đây là hệ quả.
 E Quyết định cho xe buýt đi qua (nguyên nhân) dẫn tới phải làm dày cột (kết quả).
 #TRA M
-P Critics often describe the composer's late works as cold and mathematical. ______ listeners at the premieres reported being moved to tears.
+P The score of one composer's last quartet is covered with numbers, and he is known to have planned the length of every section before he wrote a note of it. Critics often describe the composer's late works as cold and mathematical. ______ listeners at the premieres reported being moved to tears.
 + Yet
 - Therefore, || Khán giả khóc không phải hệ quả của âm nhạc lạnh lùng.
 - Likewise, || Hai ý trái nhau, không giống nhau.

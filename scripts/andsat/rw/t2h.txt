@@ -1,33 +1,33 @@
 #WIC H
-P The biography is admirably ______: although its author plainly admires her subject, she devotes an entire chapter to his failures as a father.
+P The biography is admirably ______: although its author plainly admires her subject, she devotes an entire chapter to his failures as a father. Nor does she soften the chapter by blaming the times or his own unhappy childhood. She lets his daughters speak, in their letters, at length.
 + evenhanded
 - effusive || Effusive = khen ngợi dạt dào, trái với chương về thất bại.
 - concise || Độ dài không liên quan.
 - speculative || Không nói về suy đoán.
 E Ngưỡng mộ nhưng vẫn dành cả chương cho thất bại: công bằng, evenhanded.
 #WIC H
-P It would be ______ to attribute the city's recovery to any single policy; falling rents, a new rail line, and simple luck all played a part.
+P It would be ______ to attribute the city's recovery to any single policy; falling rents, a new rail line, and simple luck all played a part. Yet each of the last three mayors has written a book explaining that the change was due to the program that he or she had begun.
 + reductive
 - generous || Vấn đề là đơn giản hóa, không phải hào phóng.
 - customary || Bài không nói đó là thói quen.
 - impartial || Impartial là khen, trái với hàm ý phê phán.
 E Quy nhiều nguyên nhân về một: reductive = đơn giản hóa quá mức.
 #WIC H
-P The senator's opposition to the bill, once vocal, has grown ______ in recent weeks: she has declined interviews and removed the subject from her speeches.
+P The senator's opposition to the bill, once vocal, has grown ______ in recent weeks: she has declined interviews and removed the subject from her speeches. Her office, which used to send reporters a statement on the subject almost every morning, now replies only that the senator is studying the matter.
 + muted
 - strident || Strident = gay gắt, trái với việc im lặng.
 - principled || Không nói về nguyên tắc.
 - predictable || Không giải thích việc từ chối phỏng vấn.
 E "Once vocal" đối lập với hiện tại; từ chối phỏng vấn, không nhắc tới: trở nên lặng lẽ, muted.
 #WIC H
-P Linguists had assumed that the inscription was purely ornamental, but the discovery of the same sequence of marks on forty unrelated objects ______ that view, implying that the marks carried meaning.
+P Linguists had assumed that the inscription was purely ornamental, but the discovery of the same sequence of marks on forty unrelated objects ______ that view, implying that the marks carried meaning. Nobody can yet say what that meaning was. But a pattern that is merely decorative is not usually copied, sign for sign, by forty different hands.
 + undermined
 - typified || Typified = tiêu biểu cho, không phản bác.
 - anticipated || Dự đoán trước, sai logic.
 - reiterated || Lặp lại quan điểm, trái với "but".
 E "But" + bằng chứng rằng ký hiệu có nghĩa: làm lung lay quan điểm cũ.
 #WIC M
-P In spoken conversation, pauses are not empty. A pause of even half a second can ______ hesitation, disagreement, or respect, depending on the culture of the speakers.
+P In spoken conversation, pauses are not empty. A pause of even half a second can ______ hesitation, disagreement, or respect, depending on the culture of the speakers. Travelers who have learned the words of a language but not its silences may therefore miss half of what is being said to them.
 + signal
 - prevent || Khoảng lặng không ngăn các điều này.
 - outlast || Không hợp nghĩa.
@@ -67,7 +67,7 @@ Q Which choice best states the main idea of the text?
 - Each generation of physicists rejects the theories of the previous one. || Trái: họ thích cái giống những gì đã học.
 E Câu cuối: vẻ đẹp cho biết nơi người khen được đào tạo hơn là lý thuyết đúng hay sai.
 #CID M
-P Peat bogs form where dead plants pile up in wet ground faster than they can decay. Because the plants' carbon stays locked in the soil, bogs hold roughly twice as much carbon as all the world's forests, though they cover far less land. When a bog is drained for farming, air reaches the peat, decay resumes, and the carbon begins to escape.
+P Peat bogs form where dead plants pile up in wet ground faster than they can decay. Because the plants' carbon stays locked in the soil, bogs hold roughly twice as much carbon as all the world's forests, though they cover far less land. When a bog is drained for farming, air reaches the peat, decay resumes, and the carbon begins to escape. A layer that took a thousand years to form can be lost in a few decades. For this reason, several countries have begun to block the old ditches and let the water back in.
 Q According to the text, what happens when a peat bog is drained?
 + Plant material that had been preserved starts to break down.
 - New plants begin to pile up more quickly than before. || Bài không nói cây mới tích tụ.
@@ -75,7 +75,7 @@ Q According to the text, what happens when a peat bog is drained?
 - The land becomes too dry to be farmed. || Người ta rút nước để làm ruộng.
 E "Air reaches the peat, decay resumes": xác thực vật được giữ lại bắt đầu phân hủy.
 #COT H
-P Psychologist Nadia Karim proposes that people judge a task as harder when its instructions are printed in a font that is difficult to read, because they mistake the effort of reading for the effort of doing.
+P The feeling that something is difficult does not always come from the thing itself. We may notice that our minds are working hard without noticing what is making them do so. Psychologist Nadia Karim proposes that people judge a task as harder when its instructions are printed in a font that is difficult to read, because they mistake the effort of reading for the effort of doing.
 Q Which finding, if true, would most directly support Karim's explanation?
 + When participants were told that the font was hard to read, their judgments of the task's difficulty no longer depended on the font.
 - Participants who read the hard-to-read font took longer to finish the task itself and made more mistakes than those who read the easier font. || Nếu việc thật sự khó hơn thì không còn là "nhầm lẫn".
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Karim's explanation?
 - Participants who had done the task before judged it easier than those who had not. || Kinh nghiệm là yếu tố khác.
 E Cơ chế là NHẦM LẪN nguồn gốc của sự vất vả. Khi được chỉ rõ nguồn gốc (do font), họ hết nhầm, và tác động biến mất. Đó là kiểm chứng thẳng vào cơ chế.
 #COT H
-P Historian Rafael Duarte claims that a port city's population grew in the 1700s primarily because people moved there from the countryside, not because more children were born in the city.
+P Between 1700 and 1790, several small harbor towns on the coast grew into large cities. Historians do not agree about where all the new inhabitants came from. Historian Rafael Duarte claims that a port city's population grew in the 1700s primarily because people moved there from the countryside, not because more children were born in the city.
 Q Which finding, if true, would most directly support Duarte's claim?
 + In most years, burials in the city's records outnumbered baptisms, yet the number of households rose steadily.
 - The city's records list more baptisms in the 1700s than in the 1600s. || Gợi ý sinh nhiều hơn, nghiêng về giải thích đối lập.
@@ -118,70 +118,70 @@ P Forgers of old maps often artificially age the paper, but they rarely consider
 - confirms that the map was made in the sixteenth century. || Trái chiều bằng chứng.
 E Bản thật phải có vết mực thấm mặt sau; bản này không có. "Taken by itself" yêu cầu kết luận thận trọng: có lý do để nghi ngờ, không phải chứng minh.
 #BOU H
-P The archive holds letters, diaries, and ship ______ of these, the logs have proved the most useful to climate scientists.
+P Sailors who never thought of themselves as scientists wrote down the wind, the clouds, and the temperature of the sea several times a day. The archive holds letters, diaries, and ship ______ of these, the logs have proved the most useful to climate scientists.
 + logs;
 - logs, || Comma splice.
 - logs || Run-on.
 - logs: and || Không dùng hai chấm rồi "and" để nối hai câu.
 E "The archive holds..." và "of these, the logs have proved..." đều độc lập. "Of these" mở đầu câu thứ hai.
 #BOU H
-P Mathematician Emmy Noether's most famous result ______ that every symmetry in the laws of physics corresponds to a quantity that is conserved.
+P Albert Einstein admired her, and physicists still rely on an idea that she proved in 1915, when she was not even allowed to be paid for teaching. Mathematician Emmy Noether's most famous result ______ that every symmetry in the laws of physics corresponds to a quantity that is conserved.
 + shows
 - shows, || Không đặt phẩy giữa động từ và mệnh đề that làm tân ngữ.
 - , shows || Không đặt phẩy giữa chủ ngữ và động từ.
 - shows: || Hai chấm không đứng giữa động từ và tân ngữ.
 E Chủ ngữ + shows + that-clause: liền mạch, không dấu.
 #BOU H
-P The fungus spreads in one of two ways ______ by releasing spores into the wind or by sending threads through the soil.
+P Farmers who find the gray patches on their wheat can do little but burn the field, and by then the next field may already be lost. The fungus spreads in one of two ways ______ by releasing spores into the wind or by sending threads through the soil.
 + —either
 - ; either || Sau chấm phẩy phải là mệnh đề độc lập.
 - . Either || Tạo câu cụt.
 - either, || Dấu phẩy sau either sai chỗ và thiếu dấu ngắt trước nó.
 E Phần sau chỉ là cụm từ giải thích "two ways". Dấu gạch ngang (hoặc hai chấm) giới thiệu được phần giải thích này.
 #BOU H
-P Critics called the building ______ its architect, who had spent nine years on the design, called it finished.
+P Visitors to the new concert hall stop in front of its north wall, where the bricks end in a ragged line and the steel has been left bare. Critics called the building ______ its architect, who had spent nine years on the design, called it finished.
 + "incomplete";
 - "incomplete", || Comma splice.
 - "incomplete" || Run-on.
 - "incomplete," and, || Dấu phẩy thừa sau and.
 E Hai mệnh đề độc lập đối nhau: Critics called... / its architect... called it finished. Dùng chấm phẩy.
 #FSS H
-P Neither the director nor the actors ______ aware that the final scene had been filmed with the wrong lens.
+P The film was praised at two festivals for its strange, dreamlike ending, in which every face seems to be seen through water. Neither the director nor the actors ______ aware that the final scene had been filmed with the wrong lens.
 + were
 - was || Với neither... nor, động từ theo chủ ngữ gần nhất: actors.
 - is || Sai số và sai thì.
 - has been || Sai số.
 E Neither A nor B: hòa hợp với B. B là "the actors", số nhiều.
 #FSS H
-P The archivist recommended that each photograph ______ in a separate sleeve before the collection was moved.
+P Over the years, the newspaper's pictures had been piled in boxes, and many of them had begun to stick together in the damp. The archivist recommended that each photograph ______ in a separate sleeve before the collection was moved.
 + be stored
 - is stored || Sau recommend that dùng động từ nguyên thể (subjunctive).
 - was stored || Quá khứ đơn sai cấu trúc.
 - being stored || Mệnh đề that thiếu động từ chia.
 E Recommend / suggest / insist / require + that + S + động từ nguyên thể: "that each photograph be stored".
 #FSS H
-P The influence of the two teachers on her later work ______ in every essay she published after 1950.
+P She studied with a painter for three years and with a chemist for one, and she used to say that she had learned the same thing from both. The influence of the two teachers on her later work ______ in every essay she published after 1950.
 + is evident
 - are evident || Hòa hợp nhầm với teachers.
 - being evident || Câu thiếu động từ chính.
 - have been evident || Số nhiều.
 E Chủ ngữ là "The influence", số ít; gạch bỏ "of the two teachers on her later work".
 #TRA H
-P Many histories credit the printing press with creating the modern idea of an author. ______ readers had been collecting, comparing, and arguing about the works of named writers for centuries before the first press was built.
+P Many histories credit the printing press with creating the modern idea of an author. ______ readers had been collecting, comparing, and arguing about the works of named writers for centuries before the first press was built. A Roman bookseller could tell you which poets sold well, and his customers quarreled over which of their works were genuine.
 + However,
 - Therefore, || Câu sau không phải kết quả của lời khẳng định mà làm nó yếu đi.
 - For example, || Đây là phản chứng, không phải ví dụ ủng hộ.
 - Likewise, || Hai câu ngược chiều nhau.
 E Nếu ý niệm tác giả có trước máy in thì máy in không tạo ra nó: đối lập, However.
 #TRA H
-P Desert soils often have a dark crust made of living bacteria and lichens. The crust holds sand in place and captures nitrogen from the air. ______ a single footprint can destroy a patch that took decades to form.
+P Desert soils often have a dark crust made of living bacteria and lichens. The crust holds sand in place and captures nitrogen from the air. ______ a single footprint can destroy a patch that took decades to form. Parks in dry regions now ask visitors to stay on the paths, even where the ground beside them looks perfectly empty.
 + For all its usefulness, though,
 - Because of these benefits, || Lợi ích không phải nguyên nhân khiến nó dễ vỡ.
 - In much the same way, || Không có so sánh tương tự.
 - To that end, || Không nói về mục đích.
 E Hai câu đầu: hữu ích. Câu sau: mong manh. Cần cụm nhượng bộ "hữu ích là vậy, nhưng".
 #TRA H
-P The play closed after nine performances, and its reviews were savage. ______ it changed the career of its lighting designer, whose work on the production was noticed by three visiting directors.
+P The play closed after nine performances, and its reviews were savage. ______ it changed the career of its lighting designer, whose work on the production was noticed by three visiting directors. He had lit most of the last act with a single lantern, and one of the three offered him a contract on the sidewalk outside the theater.
 + Nonetheless,
 - Consequently, || Đánh giá tệ không dẫn tới thành công của nhà thiết kế.
 - Namely, || Không kể tên hay làm rõ điều vừa nêu.

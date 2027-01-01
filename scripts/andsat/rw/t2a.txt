@@ -1,33 +1,33 @@
 #WIC E
-P The new trail is not ______ for beginners: it climbs steeply, crosses two rivers, and has no signs for the last three kilometers.
+P The new trail is not ______ for beginners: it climbs steeply, crosses two rivers, and has no signs for the last three kilometers. Walkers who came last summer in light shoes, expecting a stroll beside the water, had to be led back down by a ranger with a lamp.
 + suitable
 - famous || Độ khó không quyết định sự nổi tiếng.
 - visible || Không nói về việc nhìn thấy.
 - necessary || Không nói về sự cần thiết.
 E Dốc, qua sông, không biển báo: không phù hợp với người mới.
 #WIC M
-P Inventor Garrett Morgan was not content to ______ a single field; his patents range from a safety hood for firefighters to an early traffic signal.
+P Inventor Garrett Morgan was not content to ______ a single field; his patents range from a safety hood for firefighters to an early traffic signal. Between the two, he repaired sewing machines, sold a cream for straightening hair, and started a newspaper.
 + specialize in
 - withdraw from || Không có dấu hiệu rời bỏ lĩnh vực nào.
 - write about || Bằng sáng chế không phải bài viết.
 - benefit from || Trái mạch: phần sau nói về sự đa dạng.
 E Phần sau dấu chấm phẩy cho thấy nhiều lĩnh vực, trái với việc chỉ chuyên một lĩnh vực.
 #WIC M
-P The treaty's language was deliberately ______, allowing each side to claim at home that it had given up nothing.
+P The treaty's language was deliberately ______, allowing each side to claim at home that it had given up nothing. Within a year, each had published its own translation of the same paragraph, and the two translations did not agree on who had promised what.
 + ambiguous
 - forceful || Mạnh mẽ không giúp mỗi bên hiểu theo ý mình.
 - precise || Trái nghĩa: chính xác thì chỉ có một cách hiểu.
 - poetic || Không giải thích được kết quả.
 E Hai bên cùng hiểu theo ý mình được vì câu chữ mơ hồ, nhiều nghĩa.
 #WIC M
-P Few of the composer's letters survive, so biographers have had to ______ her opinions from the notes she scribbled in the margins of her scores.
+P Few of the composer's letters survive, so biographers have had to ______ her opinions from the notes she scribbled in the margins of her scores. Beside a famous symphony by a rival, for instance, she wrote only the words "too long," and underlined them twice.
 + infer
 - conceal || Trái mục đích của người viết tiểu sử.
 - exaggerate || Không có dấu hiệu phóng đại.
 - borrow || Không "mượn" ý kiến từ ghi chú.
 E Không có bằng chứng trực tiếp nên phải suy ra từ manh mối: infer.
 #WIC H
-P Far from being a mere ______ to the main experiment, the calibration step produced the most surprising result of the entire study.
+P Far from being a mere ______ to the main experiment, the calibration step produced the most surprising result of the entire study. The team had planned to spend an afternoon on it before the real work began. They spent the better part of two years, and the article that made them famous hardly mentions the main experiment.
 + preliminary
 - contradiction || "Mere" cần một thứ bị coi nhẹ, không phải sự mâu thuẫn.
 - alternative || Bước hiệu chuẩn không thay thế thí nghiệm chính.
@@ -59,7 +59,7 @@ Q Based on the texts, how would the author of Text 2 most likely regard the expl
 - As accurate for tools but not for pottery || Text 2 không nói di cư giải thích được công cụ.
 E Công cụ mới, nhưng nhà cửa, gốm, mộ táng, DNA không đổi: dân địa phương tự tiếp nhận. Đây là một trường hợp mà giải thích bằng di cư không đủ.
 #CID M
-P The axolotl, a salamander native to lakes near Mexico City, can regrow a lost leg, complete with bone, muscle, and nerves. Many animals can heal wounds, but healing usually leaves scar tissue that blocks further growth. In the axolotl, cells near the wound return to a less specialized state and then rebuild the missing part in order.
+P The axolotl, a salamander native to lakes near Mexico City, can regrow a lost leg, complete with bone, muscle, and nerves. Many animals can heal wounds, but healing usually leaves scar tissue that blocks further growth. In the axolotl, cells near the wound return to a less specialized state and then rebuild the missing part in order. Researchers would like to know which signals tell the cells what to become, and when to stop. The new leg, when it is finished, looks and works so much like the old one that an observer could not say which was which.
 Q According to the text, what usually prevents other animals from regrowing lost parts?
 + The formation of scar tissue
 - A lack of nerves near the wound || Bài không nói động vật khác thiếu dây thần kinh.
@@ -75,7 +75,7 @@ Q Based on the text, why did the narrator's grandfather tell strangers that he c
 - He was embarrassed and preferred to mention it first. || Trái với "as another man might mention a medal".
 E "He was showing them the size of the thing he had built": thành quả là sáu người con được học hành.
 #COT M
-P Biologist Tomas Vega claims that a species of desert lizard changes color mainly to control its body temperature rather than to hide from predators.
+P Many lizards can change the color of their skin within a few minutes. It is usually supposed that they do so in order to match the ground and escape the notice of hungry birds. Biologist Tomas Vega claims that a species of desert lizard changes color mainly to control its body temperature rather than to hide from predators.
 Q Which finding, if true, would most directly support Vega's claim?
 + The lizards turn darker on cool mornings and paler at midday, regardless of the color of the ground they are standing on.
 - The lizards turn the same color as the sand when hawks are nearby and return to their usual color once the hawks have gone. || Ủng hộ giả thuyết ẩn nấp.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Vega's claim?
 - The lizards change color more slowly as they grow older. || Tốc độ theo tuổi không cho biết mục đích.
 E Màu đổi theo nhiệt độ trong ngày VÀ không theo màu nền: vừa ủng hộ nhiệt độ vừa loại trừ ngụy trang.
 #COT H
-P "Night Ferry" is a short story by an imagined writer, Ines Calloway. In the story, the narrator describes the ferry's captain as someone whose outward calm hides a constant attention to danger: ______
+P "Night Ferry" is a short story by an imagined writer, Ines Calloway, about a boat that crosses a wide bay after dark and the few passengers who travel on it. In the story, the narrator describes the ferry's captain as someone whose outward calm hides a constant attention to danger: ______
 Q Which quotation from "Night Ferry" most effectively illustrates the claim?
 + "She hummed as she steered, and you might have thought her half asleep, until you noticed that her eyes never once left the black water ahead."
 - "She had crossed the bay nine thousand times, she told us, and had been afraid on only two of them, both in her first winter as captain of the ferry." || Nói về nỗi sợ hiếm hoi, không cho thấy sự cảnh giác liên tục ẩn dưới vẻ bình thản.
@@ -96,7 +96,7 @@ R Form of transportation|Ages 18–29|Ages 30–49|Ages 50 and over
 R Bicycle|34|28|12
 R Bus|46|31|39
 R Private car|41|72|68
-P A researcher studying transportation in a city surveyed residents in three age groups. She was surprised to find that bus use did not simply decline with age. Instead, ______
+P In many cities, young people travel by bicycle or bus, and older people, who have more money, are supposed to prefer a car of their own. A researcher studying transportation in a city surveyed residents in three age groups. She was surprised to find that bus use did not simply decline with age. Instead, ______
 Q Which choice most effectively uses data from the table to complete the text?
 + it was lowest among respondents ages 30–49, at 31%, and higher among those 50 and over, at 39%.
 - it was highest among respondents ages 18–29, at 46%, the youngest group surveyed in the city that year. || Đúng số liệu nhưng không cho thấy điều bất ngờ: tăng lại ở nhóm lớn tuổi.
@@ -111,56 +111,56 @@ P In many languages, words for "mother" contain an m sound. Some have taken this
 - be limited to languages spoken near one another. || Trái với "everywhere".
 E "But" + lý do sinh lý của trẻ sơ sinh cho ra một cách giải thích khác, không cần tổ tiên chung.
 #INF H
-P Glass beads found at a tenth-century trading site match, in chemical makeup, beads produced two thousand kilometers away. Historians have often taken such finds as proof that merchants traveled the entire distance. Yet beads were small, durable, and valued as currency by many of the communities between the two places. The presence of the beads alone, therefore, ______
+P A trading site can tell us what people owned more easily than it can tell us who brought it to them. Glass beads found at a tenth-century trading site match, in chemical makeup, beads produced two thousand kilometers away. Historians have often taken such finds as proof that merchants traveled the entire distance. Yet beads were small, durable, and valued as currency by many of the communities between the two places. The presence of the beads alone, therefore, ______
 + does not establish that any single merchant made the whole journey.
 - shows that the beads were actually produced at the trading site. || Trái với kết quả hóa học.
 - indicates that the communities between the two places did not trade. || Ngược lại: hạt có thể qua tay họ.
 - suggests that the chemical analysis was unreliable. || Không có lý do nghi ngờ phân tích.
 E Hạt có thể đổi tay qua nhiều cộng đồng trung gian. Vì vậy không chứng minh được một người đi trọn quãng đường.
 #BOU E
-P The recipe calls for three ingredients that are easy to ______ flour, butter, and sugar.
+P You do not have to go to a special shop to make these biscuits, and you will not need a machine. The recipe calls for three ingredients that are easy to ______ flour, butter, and sugar.
 + find:
 - find; || Sau chấm phẩy phải là mệnh đề độc lập.
 - find || Thiếu dấu giới thiệu danh sách.
 - find, and || Biến danh sách thành phần nối sai nghĩa.
 E Câu hoàn chỉnh + danh sách giải thích: dấu hai chấm.
 #BOU M
-P Many of the city's oldest houses have thick stone ______ these keep the rooms cool in summer and warm in winter.
+P Travelers who arrive in July are often surprised to find that few homes in the old quarter have air conditioning. Many of the city's oldest houses have thick stone ______ these keep the rooms cool in summer and warm in winter.
 + walls;
 - walls, || Comma splice.
 - walls || Run-on.
 - walls, which || "which these" thừa chủ ngữ.
 E Hai mệnh đề độc lập, mệnh đề sau bắt đầu bằng "these keep": dùng chấm phẩy.
 #BOU M
-P The violinist ______ who had practiced the piece for only a week, performed it without a single mistake.
+P The concert was nearly called off when the soloist fell ill on Friday morning. The conductor telephoned one of her own students and asked whether she could come. The violinist ______ who had practiced the piece for only a week, performed it without a single mistake.
 + Mai Duong,
 - Mai Duong || Mệnh đề who... là phần chen, cần phẩy mở trước who vì đã có phẩy đóng sau week.
 - , Mai Duong || Tách tên khỏi danh từ mà thiếu phẩy trước who.
 - Mai Duong; || Chấm phẩy cắt chủ ngữ khỏi động từ performed.
 E Sau "week" có dấu phẩy đóng, nên trước "who" phải có dấu phẩy mở.
 #BOU H
-P The survey revealed something the park rangers had not ______ most visitors came not for the famous waterfall but for the quiet meadow beside the parking lot.
+P Each summer, tens of thousands of people buy a ticket and follow the signs along the road. Last year, they were asked at the gate what they had enjoyed most. The survey revealed something the park rangers had not ______ most visitors came not for the famous waterfall but for the quiet meadow beside the parking lot.
 + expected:
 - expected, || Comma splice.
 - expected || Run-on.
 - expected; that || Sau chấm phẩy không thể là mệnh đề "that...".
 E "Something the rangers had not expected" hứa hẹn một lời giải thích; dấu hai chấm giới thiệu điều đó. Hai chấm được phép đứng trước một mệnh đề độc lập.
 #FSS E
-P The film festival, which began with only six films, now ______ more than two hundred each year.
+P In its first year, the whole event took place in a school gymnasium, and the director sold the tickets herself. It has since moved to three theaters downtown. The film festival, which began with only six films, now ______ more than two hundred each year.
 + shows
 - show || Chủ ngữ là festival, số ít.
 - showing || Câu thiếu động từ chính.
 - to show || Câu thiếu động từ chính.
 E Bỏ phần chen "which began...": The film festival now shows.
 #FSS M
-P The new alloy is lighter than aluminum and, according to its developers, ______ to rust.
+P Builders of ships and bridges are always looking for metals that will last in salt air. A laboratory in Norway believes that it has found one. The new alloy is lighter than aluminum and, according to its developers, ______ to rust.
 + more resistant
 - more resistantly || Sau is cần tính từ, không phải trạng từ.
 - resists more || Phá vỡ cấu trúc song song với lighter.
 - it is more resistant || Lặp chủ ngữ, phá cấu trúc song song sau and.
 E "Is lighter... and more resistant": hai tính từ so sánh song song.
 #FSS H
-P Unlike most spiders, ______
+P More than fifty thousand kinds of spiders are known, and a great many of them wait for insects to fly into a web. Unlike most spiders, ______
 + the bolas spider catches prey by swinging a sticky drop at the end of a thread.
 - the bolas spider's method of catching prey is to swing a sticky drop at the end of a thread. || So sánh nhện với "phương pháp".
 - a sticky drop at the end of a thread is what the bolas spider uses to catch prey. || So sánh nhện với "giọt keo".
@@ -174,14 +174,14 @@ P Sound travels faster through water than through air. ______ it is harder for a
 - Even so, || Không có nhượng bộ.
 E Âm truyền nhanh hơn → tới hai tai gần như cùng lúc → khó xác định hướng.
 #TRA M
-P The town had no hospital until 1920. ______ midwives and herbalists provided nearly all of its medical care.
+P Old people in the valley still tell stories about doctors who came on horseback, and about babies born during snowstorms with the whole family watching. The town had no hospital until 1920. ______ midwives and herbalists provided nearly all of its medical care.
 + Before then,
 - Afterward, || Ngược thời gian: họ lo việc này khi CHƯA có bệnh viện.
 - By contrast, || Không so sánh hai đối tượng.
 - For this reason, || Từ "until 1920" không phải lý do.
 E "Until 1920" không có bệnh viện, nên trước đó bà đỡ và thầy lang chăm sóc.
 #TRA H
-P Some economists argue that raising the price of water would encourage people to conserve it. Households in the driest districts, ______ already use so little that a higher price would leave them with nothing to cut.
+P Some economists argue that raising the price of water would encourage people to conserve it. Households in the driest districts, ______ already use so little that a higher price would leave them with nothing to cut. In two of these districts, families already save the water in which they wash vegetables and use it in the garden.
 + however,
 - therefore, || Câu 2 phản bác câu 1, không phải hệ quả.
 - likewise, || Không cùng chiều.

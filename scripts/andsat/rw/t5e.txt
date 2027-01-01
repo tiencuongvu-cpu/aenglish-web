@@ -1,33 +1,33 @@
 #WIC E
-P The baker kept her grandmother's recipe a secret for forty years. Last spring she finally decided to ______ it, printing the full list of ingredients on a card and handing one to every customer who came through the door.
+P The baker kept her grandmother's recipe a secret for forty years. Last spring she finally decided to ______ it, printing the full list of ingredients on a card and handing one to every customer who came through the door. By the summer, there were loaves like hers on half the tables in town, and she said that hers had never tasted better.
 + share
 - forget || In ra và phát cho khách thì không phải là quên.
 - change || Bà in lại công thức, không nói gì về việc sửa.
 - sell || Bà phát cho mọi khách, không bán.
 E Giữ bí mật 40 năm, rồi phát thẻ cho khách: chia sẻ, share.
 #WIC E
-P Early bicycles were so uncomfortable to ride that people called them "boneshakers." The invention of the air-filled tire in the 1880s made riding far more ______, and within ten years millions of people owned a bicycle.
+P Early bicycles were so uncomfortable to ride that people called them "boneshakers." The invention of the air-filled tire in the 1880s made riding far more ______, and within ten years millions of people owned a bicycle. Doctors recommended the exercise, newspapers printed maps of good roads, and riders no longer came home with sore backs and aching hands.
 + pleasant
 - dangerous || Nguy hiểm hơn thì người ta không đổ xô đi mua.
 - expensive || Đoạn nói về độ êm, không nói về giá.
 - unusual || Hàng triệu người đi thì không còn lạ.
 E Đối lập với "uncomfortable": đi xe trở nên dễ chịu, pleasant.
 #WIC E
-P Some birds build nests that last for many years, but the nest of the mourning dove is ______. It is only a loose pile of twigs, so thin that the eggs can sometimes be seen from below.
+P Some birds build nests that last for many years, but the nest of the mourning dove is ______. It is only a loose pile of twigs, so thin that the eggs can sometimes be seen from below. A strong wind often brings it down, and the parents simply begin another one on the next branch.
 + flimsy
 - hidden || Đoạn nói tổ mỏng, không nói tổ được giấu.
 - enormous || "Only a loose pile" trái với to lớn.
 - permanent || "But" cho biết tổ này không bền.
 E Đống que lỏng, mỏng tới mức nhìn xuyên qua: flimsy = mỏng manh, yếu.
 #WIC M
-P The two scientists had worked side by side for years, but their partnership began to ______ when a newspaper gave one of them all the credit for a discovery that they had made together.
+P The two scientists had worked side by side for years, but their partnership began to ______ when a newspaper gave one of them all the credit for a discovery that they had made together. Letters that had once been full of jokes became short and cold, and within a year they were working in separate buildings.
 + deteriorate
 - originate || Bắt đầu: họ đã làm việc cùng nhau nhiều năm.
 - flourish || Phát triển tốt: trái với sự bất công ở vế sau.
 - resume || Tiếp tục lại: quan hệ chưa từng dừng.
 E "But" và chuyện một người được hết công lao: quan hệ xấu đi, deteriorate.
 #WIC M
-P The desert appears empty at noon, but this impression is ______. Beneath the sand, in cool burrows, hundreds of animals are waiting for the sun to go down.
+P The desert appears empty at noon, but this impression is ______. Beneath the sand, in cool burrows, hundreds of animals are waiting for the sun to go down. Visitors who come back after dark with a lamp can hardly take a step without seeing something run, hop, or slide away.
 + misleading
 - comforting || Đoạn không nói về cảm giác an tâm.
 - widespread || Câu sau cho thấy ấn tượng ấy sai, không phải phổ biến.
@@ -75,7 +75,7 @@ Q Based on the text, how does the Mole react to the boat?
 - He asks how it was put together. || Mole chưa hiểu cách dùng, nhưng không hỏi về cách đóng thuyền.
 E "The Mole's whole heart went out to it at once": yêu thích ngay lập tức.
 #COT E
-P Animals in zoos can become restless when they have nothing to do. Zookeeper Marta Ruiz believes that the zoo's elephants are calmer on days when they are given puzzles that hide food inside.
+P In the wild, an elephant spends most of the day looking for something to eat, and it has little time to be bored. Animals in zoos can become restless when they have nothing to do. Zookeeper Marta Ruiz believes that the zoo's elephants are calmer on days when they are given puzzles that hide food inside.
 Q Which finding, if true, would most directly support Ruiz's belief?
 + The elephants pace and swing their heads much less on days with puzzles than on days without them.
 - The elephants eat about the same amount of food on days with puzzles as they do on days without them. || Lượng ăn không cho biết voi có bình tĩnh hay không.
@@ -97,7 +97,7 @@ R Grade|Fiction|Nonfiction
 R Grade 6|120|60
 R Grade 7|90|85
 R Grade 8|55|110
-P A librarian compared the books that three grades borrowed in one week. She noticed that younger students preferred fiction but that the oldest students did not. In fact, ______
+P The library was getting ready to buy new books, and its budget was small. It wanted to know what students of each age would really read. A librarian compared the books that three grades borrowed in one week. She noticed that younger students preferred fiction but that the oldest students did not. In fact, ______
 Q Which choice most effectively uses data from the graph to complete the text?
 + grade 8 students borrowed 110 nonfiction books but only 55 books of fiction.
 - grade 6 students borrowed 120 books of fiction but only 60 nonfiction books. || Lớp 6 là nhỏ nhất, không phải lớn nhất.
@@ -126,14 +126,14 @@ P The museum's oldest clock was built in 1386 and has no ______ it tells the tim
 - face, but, || Thừa dấu phẩy sau but.
 E "The... clock was built... and has no face" và "it tells the time" đều là câu đủ: dùng chấm phẩy.
 #BOU E
-P After the rain stopped, the children ran outside to look for ______ worms, and anything else that had come up out of the wet ground. They put everything back before dinner.
+P After the rain stopped, the children ran outside to look for ______ worms, and anything else that had come up out of the wet ground. They put everything back before dinner. The smallest boy found a frog and named it after his teacher.
 + snails,
 - snails || Danh sách ba mục cần phẩy sau mục đầu.
 - snails; || Danh sách đơn giản không dùng chấm phẩy.
 - snails: || Hai chấm cắt đôi danh sách.
 E Danh sách A, B, and C: snails, worms, and anything else.
 #BOU M
-P The blue whale, which can grow to be thirty meters ______ feeds almost entirely on animals no larger than a person's thumb. In one day it may swallow several tons of them.
+P The blue whale, which can grow to be thirty meters ______ feeds almost entirely on animals no larger than a person's thumb. In one day it may swallow several tons of them. To catch them, it opens its mouth, takes in a huge amount of water, and pushes the water out again.
 + long,
 - long || Mệnh đề which mở bằng phẩy phải đóng bằng phẩy.
 - long; || Chấm phẩy cắt chủ ngữ khỏi động từ feeds.
@@ -147,42 +147,42 @@ P Because the soil on the island is too salty for most ______ farmers there grow
 - crops. || Tạo câu cụt bắt đầu bằng Because.
 E Mệnh đề phụ đứng trước, dấu phẩy, rồi mệnh đề chính "farmers there grow".
 #FSS E
-P Each of the paintings in the long hall upstairs ______ a small card beside it that gives the artist's name. Another line on the card tells visitors where the artist was born.
+P Each of the paintings in the long hall upstairs ______ a small card beside it that gives the artist's name. Another line on the card tells visitors where the artist was born. Children like to guess the town from the picture before they read it.
 + has
 - have || Chủ ngữ là Each (số ít), không phải paintings.
 - having || Không phải động từ chia.
 - are having || Sai số và sai nghĩa.
 E Each + of + danh từ số nhiều vẫn là số ít: Each... has.
 #FSS E
-P Yesterday the volunteers cleaned the beach, sorted the trash, and ______ the bottles to a recycling center. They plan to do the same thing every month until winter.
+P Yesterday the volunteers cleaned the beach, sorted the trash, and ______ the bottles to a recycling center. They plan to do the same thing every month until winter. A shopkeeper on the hill has promised to lend them his truck each time.
 + took
 - taking || Phá song song: cleaned, sorted, took.
 - take || Sai thì: yesterday cần quá khứ.
 - have taken || Hiện tại hoàn thành không đi với yesterday và phá song song.
 E Ba động từ song song ở quá khứ đơn: cleaned, sorted, took.
 #FSS M
-P When a chameleon changes color, ______ usually showing its mood or adjusting its temperature, not hiding from enemies as many people suppose. Some chameleons can change color in less than half a minute.
+P When a chameleon changes color, ______ usually showing its mood or adjusting its temperature, not hiding from enemies as many people suppose. Some chameleons can change color in less than half a minute. The change begins in tiny crystals under the skin, which move closer together or farther apart.
 + it is
 - they are || A chameleon là số ít.
 - one is || "One" không thay cho con vật cụ thể vừa nêu.
 - its || Tính từ sở hữu, câu thiếu chủ ngữ và động từ.
 E Đại từ thay cho "a chameleon" (số ít): it is.
 #TRA E
-P Many people believe that lightning never strikes the same place twice. ______ tall buildings are struck again and again; the Empire State Building is hit about twenty times a year.
+P Many people believe that lightning never strikes the same place twice. ______ tall buildings are struck again and again; the Empire State Building is hit about twenty times a year. The building is meant to be hit, in fact, and a metal rod at the top carries the current safely to the ground.
 + Actually,
 - Therefore, || Câu sau phản bác, không phải kết quả.
 - Similarly, || Hai câu trái nhau.
 - Next, || Không có trình tự.
 E Câu sau sửa lại niềm tin sai: Actually.
 #TRA E
-P The bookstore on Hill Street gives new readers a warm welcome. ______ it holds a story hour every Saturday, and it lets children choose one free book on their birthdays.
+P The bookstore on Hill Street gives new readers a warm welcome. ______ it holds a story hour every Saturday, and it lets children choose one free book on their birthdays. The owner remembers what each child is reading and asks about it weeks later.
 + For example,
 - However, || Các việc sau minh họa cho câu đầu, không trái lại.
 - As a result, || Không phải hậu quả của sự chào đón.
 - In contrast, || Không có đối lập.
 E Giờ kể chuyện và sách tặng là ví dụ của "warm welcome".
 #TRA M
-P Glass is made mostly of sand, and sand seems to be everywhere. ______ the sand used for clear windows must be unusually pure, and beaches with sand of that quality are rare.
+P Glass is made mostly of sand, and sand seems to be everywhere. ______ the sand used for clear windows must be unusually pure, and beaches with sand of that quality are rare. Some countries now bring it in by ship from thousands of kilometers away, although they have deserts of their own.
 + Still,
 - Thus, || Sand có khắp nơi không dẫn tới việc cát tốt hiếm.
 - Likewise, || Hai câu trái chiều.

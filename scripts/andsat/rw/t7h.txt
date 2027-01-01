@@ -1,26 +1,26 @@
 #WIC M
-P Paleontologists once pictured the first animals to walk on land as bold pioneers. The fossils suggest something more ______: creatures that crept onto the mud to escape predators, stayed for a few hours, and slid back into the water as soon as they safely could.
+P Paleontologists once pictured the first animals to walk on land as bold pioneers. The fossils suggest something more ______: creatures that crept onto the mud to escape predators, stayed for a few hours, and slid back into the water as soon as they safely could. Nothing in their bones suggests a creature on its way to anywhere. Their limbs could push, but they could barely lift.
 + tentative
 - heroic || Đồng nghĩa với bold, trong khi cần ý khác.
 - aggressive || Chúng chạy trốn, không tấn công.
 - permanent || "Slid back into the water" trái với vĩnh viễn.
 E Bò lên, ở vài giờ, rồi lui lại: dè dặt, thử thăm dò: tentative.
 #WIC H
-P The essayist's modesty is a kind of trap. She confesses ignorance, asks the simplest questions, and lets the experts speak at length. Only near the end does the reader notice how ______ those questions were, for each answer has quietly contradicted the one before.
+P The essayist's modesty is a kind of trap. She confesses ignorance, asks the simplest questions, and lets the experts speak at length. Only near the end does the reader notice how ______ those questions were, for each answer has quietly contradicted the one before. Several of the experts, on reading the essay in print, wrote to complain that they had been tricked, and one wrote to thank her.
 + pointed
 - naive || Ngây thơ: đó là vẻ ngoài, không phải điều người đọc nhận ra ở cuối.
 - numerous || Nhiều: không giải thích việc các câu trả lời mâu thuẫn nhau.
 - redundant || Thừa: ngược với tác dụng của chúng.
 E Câu hỏi tưởng đơn giản hóa ra có chủ đích sắc bén: pointed.
 #WIC H
-P Because sand grains settle in water at a rate that depends on their size, a layer of mud on a lake floor can serve as a ______ of ancient storms: the coarser the grains, the more violent the flood that must have carried them there.
+P Because sand grains settle in water at a rate that depends on their size, a layer of mud on a lake floor can serve as a ______ of ancient storms: the coarser the grains, the more violent the flood that must have carried them there. By counting down from the surface, one layer to a year, researchers can also say when each of the storms took place.
 + gauge
 - cause || Bùn không gây ra bão.
 - remedy || Phương thuốc: vô nghĩa.
 - semblance || Vẻ bề ngoài giống: "semblance of storms" không hợp với việc đo lường.
 E Hạt càng thô, lũ càng mạnh: lớp bùn là thước đo, gauge.
 #WIC H
-P The playwright's admirers have done her a disservice by calling her work "timeless." Her comedies are ______ with the slang, prices, and quarrels of a single decade, and their life depends on that decade as a fish's depends on water.
+P The playwright's admirers have done her a disservice by calling her work "timeless." Her comedies are ______ with the slang, prices, and quarrels of a single decade, and their life depends on that decade as a fish's depends on water. Directors who cut the jokes about rent and hats, in the hope of making the plays last forever, find that they have cut the plays.
 + saturated
 - burdened || Bị đè nặng: hàm ý xấu, trong khi đoạn coi đó là sự sống của vở kịch.
 - reconciled || Hòa giải với: không hợp nghĩa.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Spider silk was replaced in precision instruments when engineers learned to make threads that did not sag or snap. || Thay bằng kính khắc, và không vì hiệu năng.
 E Bền, mảnh, ổn; bị thay "not because it performed better but because no one had to feed it".
 #COT H
-P Psychologist Lucia Ferrante claims that people judge a stranger's honesty from the voice alone, and that what they respond to is not how high or low the voice is but how much its pitch varies from word to word.
+P We often decide whether to trust a person on the telephone before that person has finished a second sentence. Psychologist Lucia Ferrante claims that people judge a stranger's honesty from the voice alone, and that what they respond to is not how high or low the voice is but how much its pitch varies from word to word.
 Q Which finding, if true, would most directly support both parts of Ferrante's claim?
 + Listeners who heard only recordings rated speakers with varied pitch as more honest, and shifting whole recordings higher or lower left the ratings unchanged.
 - Listeners who heard only recordings rated speakers with varied pitch as more honest, and they rated speakers with low voices as more honest than those with high ones. || Vế sau trái với "not how high or low".
@@ -125,21 +125,21 @@ P Although the manuscript is unsigned, its handwriting matches that of two lette
 - Sor Juanas, || Không có sở hữu và comma splice.
 E "Letters known to be Sor Juana's" (sở hữu số ít), rồi chấm phẩy trước mệnh đề độc lập "the library has...".
 #BOU H
-P What the first readers of the novel took to be a printer's ______ a chapter consisting of a single black page—was in fact the author's boldest invention.
+P Reviewers in 1767 advised customers to take their copies back to the shop and ask for new ones. What the first readers of the novel took to be a printer's ______ a chapter consisting of a single black page—was in fact the author's boldest invention.
 + error—
 - error, || Phần chèn đóng bằng gạch ngang nên phải mở bằng gạch ngang.
 - error; || Chấm phẩy cắt chủ ngữ dài khỏi động từ was.
 - error || Thiếu dấu mở phần chèn.
 E Cặp gạch ngang bao phần chèn "a chapter consisting of a single black page". Chủ ngữ là cả cụm "What... error".
 #BOU H
-P The treaty was signed in three ______ Dutch, which the traders spoke; Malay, which the sultan's court used; and Portuguese, which neither side knew well but both could read.
+P The treaty was signed in three ______ Dutch, which the traders spoke; Malay, which the sultan's court used; and Portuguese, which neither side knew well but both could read. The third version was kept in a locked box, and it was the one to which both sides turned whenever they quarreled.
 + languages:
 - languages; || Chấm phẩy ngăn các mục, không mở danh sách.
 - languages, || Dấu phẩy làm lẫn phần mở đầu với các mục.
 - languages— which were || Sau gạch ngang là mệnh đề which cụt, phá cấu trúc danh sách.
 E Câu trọn nghĩa + hai chấm + danh sách có chấm phẩy bên trong.
 #BOU H
-P Before a concert begins, every player listens for one sound. The orchestra's tuning note is given by the ______ pitch is steadier than that of any other instrument in the hall.
+P Before a concert begins, every player listens for one sound. The orchestra's tuning note is given by the ______ pitch is steadier than that of any other instrument in the hall. If that player is late, ninety people with violins, drums, and trumpets sit and wait.
 + oboe, whose
 - oboe; whose || Mệnh đề whose là mệnh đề phụ, không đứng sau chấm phẩy.
 - oboe, its || Comma splice: "its pitch is steadier" là mệnh đề độc lập.
@@ -153,7 +153,7 @@ P The director insisted that each actor, whether playing a king or carrying a tr
 - to read || Câu thiếu động từ sau that.
 E Insist that + chủ ngữ + nguyên mẫu: that each actor read.
 #FSS H
-P Of the two proposals that the council is considering, the one that calls for restoring the old canals ______ likely to cost less over time, though its opponents, who include several engineers, disagree.
+P Of the two proposals that the council is considering, the one that calls for restoring the old canals ______ likely to cost less over time, though its opponents, who include several engineers, disagree. The other, which would cover the canals and build a road on top of them, could be finished four years sooner.
 + is
 - are || Chủ ngữ là the one (số ít), không phải canals hay proposals.
 - were || Số nhiều và sai thì.
@@ -167,7 +167,7 @@ P Some poets are nearly unknown until after their deaths. Fame, when it comes, m
 - the poems of Gerard Manley Hopkins were almost all unpublished in his lifetime. || So nhà thơ với the poems.
 E Like + người thì chủ ngữ phải là người: Gerard Manley Hopkins.
 #TRA H
-P The physician's critics complained that her cure had no theory behind it. She did not reply that it had one. She replied that patients recovered, and that theories could wait. ______ the theory arrived forty years later, long after her cure had become routine.
+P The physician's critics complained that her cure had no theory behind it. She did not reply that it had one. She replied that patients recovered, and that theories could wait. ______ the theory arrived forty years later, long after her cure had become routine. By then she was too old to be pleased. She is said to have read it, nodded, and asked whether it would change the dose.
 + As it happened,
 - For that reason, || Thuyết không đến vì lời đáp của bà.
 - In contrast, || Không có hai vật được so.

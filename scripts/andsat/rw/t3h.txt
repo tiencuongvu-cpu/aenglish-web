@@ -1,19 +1,19 @@
 #WIC M
-P Museum labels are meant to inform visitors without distracting them. The best ones, according to one designer, are nearly ______: visitors absorb the facts they contain and later cannot recall having read anything at all.
+P Museum labels are meant to inform visitors without distracting them. The best ones, according to one designer, are nearly ______: visitors absorb the facts they contain and later cannot recall having read anything at all. Her own favorite is a card of nineteen words beside a cracked bowl. In a year, not one visitor has been able to tell her what it said, and nearly all could say how the bowl was broken.
 + imperceptible
 - indecipherable || Không đọc được thì làm sao tiếp thu thông tin.
 - superfluous || Thừa: nhưng khách vẫn học được từ nhãn.
 - exhaustive || Đầy đủ chi tiết không hợp với việc không nhớ đã đọc.
 E Khách không nhớ là mình đã đọc: nhãn gần như không ai nhận ra.
 #WIC H
-P Early admirers treated the poet's plain style as a sign of artlessness, but her drafts tell another story. Forty versions of one eight-line poem survive, evidence that its apparent simplicity was ______.
+P Early admirers treated the poet's plain style as a sign of artlessness, but her drafts tell another story. Forty versions of one eight-line poem survive, evidence that its apparent simplicity was ______. In the thirty-first, a single word is changed; in the thirty-second, it is changed back. The final version looks as if it had been written in the time that it takes to read.
 + hard-won
 - accidental || Bốn mươi bản nháp cho thấy điều ngược lại.
 - overrated || Đoạn không chê giá trị bài thơ.
 - short-lived || Không nói về thời gian tồn tại.
 E "But" phản bác "artlessness" (tự nhiên, không dụng công). Bốn mươi bản nháp: giản dị nhờ công phu.
 #WIC H
-P The agency's report does not quite ______ the mayor. It finds no evidence that she broke the law, but it notes more than once that she failed to answer the investigators' questions.
+P The agency's report does not quite ______ the mayor. It finds no evidence that she broke the law, but it notes more than once that she failed to answer the investigators' questions. The mayor's office called the report a complete victory. Her opponents, quoting other pages of it, called it a disgrace.
 + exonerate
 - implicate || "Does not quite implicate" thì vế sau "but" phải có lợi cho bà; ở đây lại bất lợi.
 - acknowledge || Báo cáo có nhắc tới bà rõ ràng.
@@ -27,14 +27,14 @@ P Physicists long regarded the discrepancy between the two measurements as a nui
 - a formality || Thủ tục hình thức: không hợp với "clue".
 E Dấu hai chấm giải thích: manh mối báo trước điều lớn hơn, tức là một điềm báo (portent). "Less X than Y" loại từ đồng nghĩa với error.
 #WIC H
-P Although the senator insisted that her remarks had been ______, aides later confirmed that she had rehearsed them, pauses and all, for most of a week.
+P Although the senator insisted that her remarks had been ______, aides later confirmed that she had rehearsed them, pauses and all, for most of a week. One of them still had the cards, on which the words "pause, as if searching" had been written in red ink beside the most admired sentence.
 + extemporaneous
 - incendiary || Kích động: việc tập trước không phản bác điều này.
 - equivocal || Nước đôi: không đối lập với việc tập dượt.
 - meticulous || Tỉ mỉ thì cùng chiều với tập dượt, không hợp "although".
 E "Although" cần từ trái với "rehearsed": ứng khẩu, không chuẩn bị.
 #TSP M
-P The following text is adapted from a novel. "You will like it here," said my uncle, in the voice in which he sold horses. He showed me the orchard, the good well, the room with morning light. He did not show me the north field, and when I asked what was behind the hedge he admired the hedge.
+P The following text is adapted from a novel. "You will like it here," said my uncle, in the voice in which he sold horses. He showed me the orchard, the good well, the room with morning light. He did not show me the north field, and when I asked what was behind the hedge he admired the hedge. At supper he told me twice that the air was excellent. My cousin, across the table, looked at her plate.
 Q Which choice best describes the overall structure of the text?
 + It presents a character's praise for a place while indicating that he is hiding something about it.
 - It describes a place that the narrator remembers fondly and then explains why she had to leave it. || Người kể mới đến, không phải nhớ lại.
@@ -84,7 +84,7 @@ Q Which finding, if true, would most directly support Castell's argument?
 E Cần phân biệt hai cách giải thích. Cùng những con chim (đeo vòng), tiếng ồn mất đi, cao độ hạ xuống: từng cá thể có điều chỉnh.
 K Khi đề cho hai cách giải thích cạnh tranh, tìm đáp án mà CHỈ một bên tiên đoán được. Đáp án chỉ lặp lại hiện tượng ban đầu luôn là bẫy.
 #COT H
-P In a study of a nineteenth-century port, historian Leila Mansour contends that the city's newspapers exaggerated the danger of its waterfront in order to win support for a new police force.
+P For most of the 1840s, people who read the newspapers in one port learned almost every morning of some new robbery or fight beside the docks. In a study of a nineteenth-century port, historian Leila Mansour contends that the city's newspapers exaggerated the danger of its waterfront in order to win support for a new police force.
 Q Which finding, if true, would most seriously weaken Mansour's claim?
 + Hospital and court records from the same years show rates of waterfront violence at least as high as those the newspapers reported.
 - The newspapers printed more stories about the waterfront in the year before the police force was created than in the year after. || Ủng hộ hoặc trung tính với luận điểm.
@@ -127,42 +127,42 @@ P The physicist's notebooks reveal a pattern: she would state a problem in one l
 - blank || Hai món trước đã ngăn bằng phẩy, trước "and" món thứ ba cần phẩy theo quy ước.
 E Ba hành động song song: would state..., leave..., and return...
 #BOU H
-P Three cities bid to host the festival: Oaxaca, which had held it ______ Medellín, which had never applied before; and Quito, whose bid arrived a day late.
+P The festival moves to a different city every four years, and the committee that chooses the place meets behind closed doors. Three cities bid to host the festival: Oaxaca, which had held it ______ Medellín, which had never applied before; and Quito, whose bid arrived a day late.
 + twice;
 - twice, || Các mục trong danh sách đã chứa dấu phẩy; mục sau dùng chấm phẩy nên mục này cũng vậy.
 - twice: || Chỉ một dấu hai chấm mở danh sách là đủ.
 - twice || Thiếu dấu ngăn giữa hai mục.
 E Danh sách phức tạp: các mục có dấu phẩy bên trong nên ngăn bằng chấm phẩy. Dấu hiệu là "before; and Quito".
 #BOU H
-P What surprised the restorers was not that the ceiling had been repainted ______ that it had been repainted eleven times.
+P The chapel was closed for three years while a team cleaned away the smoke of four centuries of candles, one square meter at a time. What surprised the restorers was not that the ceiling had been repainted ______ that it had been repainted eleven times.
 + but
 - , but, || "Not that... but that" là cặp đi liền; dấu phẩy sau but là sai.
 - ; but || Vế sau không phải mệnh đề độc lập.
 - : but || Hai chấm phá cặp "not... but".
 E Cặp tương liên "not that X but that Y" không cần dấu câu chen vào.
 #BOU H
-P Paleontologist Mary Higby Schweitzer reported finding soft tissue in a dinosaur bone, a claim so ______ that other laboratories spent years trying to explain it away.
+P Soft tissue usually decays within a few years, and even the hardest bones are slowly replaced by minerals when they lie in the ground for millions of years. Paleontologist Mary Higby Schweitzer reported finding soft tissue in a dinosaur bone, a claim so ______ that other laboratories spent years trying to explain it away.
 + surprising
 - surprising, || Không chen dấu phẩy vào cấu trúc "so... that".
 - surprising: || Hai chấm cắt cấu trúc "so... that".
 - surprising; || Vế "that..." không độc lập.
 E "So surprising that" là một khối, không dấu câu ở giữa.
 #FSS M
-P The collection of letters that the two scientists exchanged during the war years ______ how often each doubted the other's results.
+P In public, the two chemists praised one another warmly, and they shared a prize in 1946. What they wrote in private was rather different. The collection of letters that the two scientists exchanged during the war years ______ how often each doubted the other's results.
 + reveals
 - reveal || Chủ ngữ chính là collection, không phải letters hay years.
 - revealing || Không phải động từ chia; câu mất vị ngữ.
 - have revealed || Số nhiều, không hợp với collection.
 E Gạch "of letters that ... during the war years": The collection reveals.
 #FSS H
-P By the time the survey ship returned in 1931, the volcano that its crew had come to map ______ beneath the sea.
+P An underwater eruption off the coast had thrown up a cone of black ash some forty meters high, and two countries had already claimed it. By the time the survey ship returned in 1931, the volcano that its crew had come to map ______ beneath the sea.
 + had vanished
 - has vanished || Hiện tại hoàn thành không dùng với mốc quá khứ 1931.
 - vanishes || Hiện tại đơn không hợp chuỗi quá khứ.
 - will have vanished || Tương lai hoàn thành không hợp "returned".
 E "By the time + quá khứ đơn": việc xảy ra trước đó dùng quá khứ hoàn thành.
 #FSS H
-P The novelist claimed to dislike research, yet her notebooks show that for each chapter she interviewed witnesses, visited the sites she described, and ______ local newspapers of the period.
+P The novelist claimed to dislike research, yet her notebooks show that for each chapter she interviewed witnesses, visited the sites she described, and ______ local newspapers of the period. A single paragraph about a flood in one of her books rests on eleven pages of notes, among them the price of a rowboat.
 + read
 - reading || Phá song song với interviewed, visited.
 - she read || Thừa chủ ngữ trong chuỗi động từ song song.
@@ -176,7 +176,7 @@ P Concrete made with seawater was long considered too weak for building. Tests o
 - Regardless, || Không gạt bỏ điều gì ở trước.
 E Câu cuối đẩy ý trước lên mức mạnh hơn (không chỉ xem lại mà còn cho rằng tốt hơn): Indeed.
 #TRA H
-P The philosopher's defenders say that he never endorsed the regime. That is true but beside the point. No one accuses him of endorsing it. ______ the charge is that he saw what was happening and said nothing.
+P The philosopher's defenders say that he never endorsed the regime. That is true but beside the point. No one accuses him of endorsing it. ______ the charge is that he saw what was happening and said nothing. To answer the first accusation at length, as they do, is a way of leaving the second one unanswered.
 + Rather,
 - Moreover, || Không phải thêm một lời buộc tội nữa mà là chỉnh lại lời buộc tội.
 - Consequently, || Không có quan hệ nhân quả.

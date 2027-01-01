@@ -1,40 +1,40 @@
 #WIC E
-P The baker was so ______ that she measured each spoonful of flour twice and wrote down the temperature of the oven every ten minutes.
+P The baker was so ______ that she measured each spoonful of flour twice and wrote down the temperature of the oven every ten minutes. Her helpers laughed about it, but not one of her loaves had ever come out burned, and customers said that each tasted exactly like the last.
 + careful
 - hungry || Không liên quan tới việc đo hai lần.
 - famous || Nổi tiếng không gây ra hành động này.
 - impatient || Trái với việc làm chậm và kỹ.
 E Đo hai lần, ghi nhiệt độ liên tục: cẩn thận.
 #WIC E
-P Heavy snow ______ the start of the concert by an hour because several of the musicians could not reach the hall on time.
+P Heavy snow ______ the start of the concert by an hour because several of the musicians could not reach the hall on time. The audience did not seem to mind. People drank tea in the lobby and cheered each time another violin player came through the door covered in white.
 + delayed
 - improved || Tuyết không cải thiện giờ bắt đầu.
 - announced || Tuyết không thông báo.
 - shortened || Rút ngắn buổi diễn khác với bắt đầu muộn một giờ.
 E Nhạc công tới trễ nên giờ bắt đầu bị lùi: delayed.
 #WIC M
-P The two paintings look nearly ______, but a careful viewer will notice that the window on the left is open in only one of them.
+P The two paintings look nearly ______, but a careful viewer will notice that the window on the left is open in only one of them. The same woman sits in the same chair, with the same letter in her hand and the same gray cat asleep at her feet.
 + identical
 - valuable || Giá trị không đối lập với chi tiết khác nhau.
 - unfinished || Không liên quan.
 - colorful || Không giải thích "but".
 E "But" + một khác biệt nhỏ: hai bức gần như giống hệt.
 #WIC M
-P Scientists once believed that the lake was too salty to ______ life. In 2010, however, divers discovered bacteria growing around springs on its floor.
+P Scientists once believed that the lake was too salty to ______ life. In 2010, however, divers discovered bacteria growing around springs on its floor. Since then, small worms and a kind of shrimp have been found there as well, feeding on the bacteria.
 + sustain
 - threaten || Trái nghĩa với việc nuôi dưỡng.
 - resemble || Hồ không "giống" sự sống.
 - describe || Không hợp nghĩa.
 E "However" + tìm thấy vi khuẩn: trước kia tưởng không duy trì được sự sống.
 #WIC M
-P The mayor's answer was ______: she spoke for six minutes without ever saying whether the school would close.
+P The mayor's answer was ______: she spoke for six minutes without ever saying whether the school would close. A reporter asked the question a second time. The mayor thanked him for it, praised the teachers, and talked about the weather on the day when the school had first opened.
 + evasive
 - brief || Sáu phút không phải ngắn.
 - honest || Không trả lời thẳng.
 - decisive || Trái nghĩa: không đưa ra quyết định.
 E Nói dài mà không trả lời đúng câu hỏi: né tránh.
 #TSP E
-P The world's smallest known reptile is a chameleon from Madagascar that can fit on a fingertip. Scientists found it by searching the forest floor at night with flashlights, because the animals climb onto low plants to sleep and are easier to see there than among fallen leaves.
+P The world's smallest known reptile is a chameleon from Madagascar that can fit on a fingertip. Scientists found it by searching the forest floor at night with flashlights, because the animals climb onto low plants to sleep and are easier to see there than among fallen leaves. Even so, a search can take many nights. The chameleon's body is only about as long as a sunflower seed, and its skin is the color of bark. A team that looks away for a moment may have to begin again.
 Q Which choice best describes the function of the second sentence?
 + It explains how and why scientists searched for the animal as they did.
 - It gives reasons that the animal is so small compared with other reptiles. || Không giải thích kích thước.
@@ -42,7 +42,7 @@ Q Which choice best describes the function of the second sentence?
 - It questions whether the animal was correctly identified. || Không có nghi ngờ.
 E Câu 2: tìm ban đêm bằng đèn pin (how), vì chúng leo lên cây thấp để ngủ (why).
 #TSP M
-P Ask a chess champion how she chose a move and she may say that it simply "looked right." This is not modesty. Studies show that experts recognize thousands of patterns from past games, so that a strong move stands out to them as a familiar face does in a crowd. What feels like instinct is memory working quickly.
+P Ask a chess champion how she chose a move and she may say that it simply "looked right." This is not modesty. Studies show that experts recognize thousands of patterns from past games, so that a strong move stands out to them as a familiar face does in a crowd. What feels like instinct is memory working quickly. The same champion, shown a board on which the pieces have been placed by chance, remembers their positions hardly better than a beginner does.
 Q Which choice best states the main purpose of the text?
 + To explain the source of what chess experts experience as intuition
 - To argue that chess champions are too modest about their own abilities || Bài nói "This is not modesty".
@@ -59,7 +59,7 @@ Q Based on the texts, how would the author of Text 2 most likely respond to the 
 - By noting that most zoos do not have elephants || Không có thông tin này.
 E Text 1: xem voi khiến trẻ quan tâm bảo tồn. Text 2: khảo sát trước và sau hầu như không đổi thái độ.
 #CID E
-P Octopuses are known for solving puzzles, such as opening jars to reach food. One octopus at an aquarium learned to turn off a bright light above its tank by squirting water at it. Workers replaced the light several times before they discovered what was happening.
+P Octopuses are known for solving puzzles, such as opening jars to reach food. One octopus at an aquarium learned to turn off a bright light above its tank by squirting water at it. Workers replaced the light several times before they discovered what was happening. A camera that was left running overnight finally gave them the answer. Since then, the staff have used a weaker lamp, and they have given the animal more toys.
 Q According to the text, why did workers have to replace the light several times?
 + An octopus was squirting water at it.
 - The light was too bright for visitors. || Bài không nhắc tới khách.
@@ -67,7 +67,7 @@ Q According to the text, why did workers have to replace the light several times
 - The aquarium had used the wrong kind of light. || Không có trong bài.
 E Câu 2 nói bạch tuộc phun nước để tắt đèn; câu 3 nói nhân viên thay đèn trước khi biết chuyện.
 #CID M
-P Before clocks were common, some towns hired people called knocker-ups to wake workers in the morning. A knocker-up walked the streets before dawn, tapping on bedroom windows with a long pole. The job survived for years even after alarm clocks were invented, because early models were expensive and not very reliable.
+P Before clocks were common, some towns hired people called knocker-ups to wake workers in the morning. A knocker-up walked the streets before dawn, tapping on bedroom windows with a long pole. The job survived for years even after alarm clocks were invented, because early models were expensive and not very reliable. The pole was not their only tool. One woman in London used a tube to shoot dried peas at the glass, and she would not move on until her customer had come to the window.
 Q What does the text indicate about early alarm clocks?
 + They did not immediately replace the people who woke workers.
 - They were invented by knocker-ups. || Không có trong bài.
@@ -75,7 +75,7 @@ Q What does the text indicate about early alarm clocks?
 - They were used mainly in small towns. || Không có thông tin.
 E "The job survived for years even after alarm clocks were invented."
 #COT E
-P A teacher claims that students at her school read more when they are allowed to choose their own books.
+P At many schools, a whole class reads one novel together and then discusses it. Some teachers worry that this turns reading into a duty. A teacher claims that students at her school read more when they are allowed to choose their own books.
 Q Which finding, if true, would most directly support the teacher's claim?
 + Students in classes that chose their own books read twice as many pages as students in classes that were assigned books.
 - Most students at the school say that they enjoy reading and that they would like more time in the school day to read on their own. || Không so sánh tự chọn với được giao.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the teacher's claim?
 - Some students chose books that their friends had recommended. || Không nói về lượng đọc.
 E Cần so sánh nhóm tự chọn với nhóm được giao, theo LƯỢNG đọc.
 #COT M
-P "Letter to the Tide" is a poem by an imagined writer, Oren Blake. The speaker of the poem addresses the sea as if it were an unreliable friend.
+P "Letter to the Tide" is a poem by an imagined writer, Oren Blake. The speaker of the poem addresses the sea as if it were an unreliable friend. The sea comes close, goes away, and never explains itself, and the speaker takes each of these movements personally.
 Q Which quotation from "Letter to the Tide" most effectively illustrates the claim?
 + "You promised you would stay till I had read / one page aloud. You left. You always leave."
 - "The gulls are loud above the harbor wall, / and someone's kite has fallen in the foam." || Không gọi biển như một người.
@@ -97,7 +97,7 @@ R Tomatoes|214
 R Potatoes|287
 R Rice|2,497
 R Chocolate|17,196
-P A student writing about the environmental effects of food wants to show how greatly foods can differ in the water needed to produce them.
+P A student writing about the environmental effects of food wants to show how greatly foods can differ in the water needed to produce them. Her readers are high school students who have never thought about the matter, so she would like to choose two foods that will surprise them.
 Q Which choice best uses data from the table to accomplish this goal?
 + Producing a kilogram of chocolate takes 17,196 liters of water, about eighty times the 214 liters needed for a kilogram of tomatoes.
 - Producing a kilogram of potatoes takes slightly more water than producing a kilogram of tomatoes does. || Khác biệt nhỏ, không cho thấy "how greatly".
@@ -105,84 +105,84 @@ Q Which choice best uses data from the table to accomplish this goal?
 - Tomatoes, potatoes, rice, and chocolate all require water to produce. || Nêu điểm chung.
 E "How greatly foods can differ": so sánh hai cực, 17.196 và 214 lít (tỉ số khoảng 80).
 #INF E
-P Fireflies flash their lights to find mates. In areas with many streetlights, researchers have counted far fewer fireflies than in nearby areas that are dark at night. The researchers suspect that in brightly lit areas, ______
+P On summer evenings fifty years ago, children in the village could fill a jar with small lights in a few minutes. Fireflies flash their lights to find mates. In areas with many streetlights, researchers have counted far fewer fireflies than in nearby areas that are dark at night. The researchers suspect that in brightly lit areas, ______
 + fireflies have trouble seeing one another's signals.
 - fireflies produce more light than they do elsewhere. || Không giải thích vì sao ít đom đóm hơn.
 - streetlights are turned off earlier in the evening. || Trái với "brightly lit".
 - researchers are unable to count insects accurately. || Không có cơ sở.
 E Đom đóm tìm bạn bằng ánh sáng; đèn đường át tín hiệu nên khó sinh sản, số lượng giảm.
 #INF M
-P A bakery found that customers who were offered six kinds of jam to taste were more likely to buy a jar than customers who were offered twenty-four kinds. The larger display attracted more people to the table, but few of them bought anything. The bakery's owner concluded that ______
+P Shops often suppose that the more they offer, the more they will sell. A bakery found that customers who were offered six kinds of jam to taste were more likely to buy a jar than customers who were offered twenty-four kinds. The larger display attracted more people to the table, but few of them bought anything. The bakery's owner concluded that ______
 + having too many options can make customers less likely to choose one.
 - customers do not enjoy tasting jam. || Nhiều người đến bàn nếm.
 - the jams in the larger display were of lower quality than those in the smaller one. || Không có thông tin chất lượng.
 - people prefer to shop at bakeries with small tables. || Kích thước bàn không phải yếu tố.
 E Nhiều lựa chọn hút người xem nhưng làm giảm tỉ lệ mua.
 #BOU E
-P The museum opens at nine o'clock in the ______ it closes at five.
+P The city's museum of ships is easy to reach by tram and costs nothing on weekdays. Plan to arrive early if you would like to see the submarine. The museum opens at nine o'clock in the ______ it closes at five.
 + morning, and
 - morning and, || Phẩy phải đứng trước and.
 - morning, || Comma splice.
 - morning || Run-on.
 E Hai mệnh đề độc lập: ", and".
 #BOU E
-P My cousin lives in Da ______ a city on the central coast of Vietnam.
+P Every summer, my parents and I take a night train down the coast to visit my mother's side of the family. My cousin lives in Da ______ a city on the central coast of Vietnam.
 + Nang,
 - Nang || Cần dấu phẩy trước cụm giải thích.
 - Nang; || Phần sau không phải mệnh đề độc lập.
 - Nang. || Phần sau thành câu cụt.
 E "A city on the central coast" là đồng vị ngữ giải thích cho Da Nang: ngăn bằng dấu phẩy.
 #BOU M
-P Because the bridge was closed for ______ drivers had to take a road that added twenty minutes to the trip.
+P Most people in the valley use the same road to get to work, and on an ordinary day the journey takes less than half an hour. Because the bridge was closed for ______ drivers had to take a road that added twenty minutes to the trip.
 + repairs,
 - repairs || Mệnh đề Because đứng đầu cần dấu phẩy.
 - repairs; || Mệnh đề phụ không đứng một mình trước chấm phẩy.
 - repairs. || Tạo câu cụt.
 E Mệnh đề phụ + phẩy + mệnh đề chính.
 #BOU M
-P The author's first ______ sold only two hundred copies, but her second became a best seller.
+P Success did not come early to the writer whose books now fill a whole shelf in our library. She wrote at night, after her children had gone to bed. The author's first ______ sold only two hundred copies, but her second became a best seller.
 + novel
 - novel, || Không đặt phẩy giữa chủ ngữ và động từ.
 - novel; || Chấm phẩy cắt chủ ngữ khỏi động từ.
 - novel: || Trước hai chấm chưa phải câu hoàn chỉnh.
 E Chủ ngữ "first novel" đi thẳng với động từ "sold".
 #FSS E
-P Last summer, Nam and his sister ______ a small boat out of recycled wood.
+P Nothing was thrown away on their grandfather's farm. Old doors became tables, and a broken fence became a set of chairs. Last summer, Nam and his sister ______ a small boat out of recycled wood.
 + built
 - build || Last summer cần quá khứ.
 - will build || Tương lai, trái với last summer.
 - builds || Sai thì và sai số.
 E "Last summer": quá khứ đơn.
 #FSS E
-P The boxes on the top shelf ______ heavier than they look.
+P Please be careful when you help to clear out the storeroom. Take a friend with you, and use the ladder by the door. The boxes on the top shelf ______ heavier than they look.
 + are
 - is || Hòa hợp nhầm với shelf.
 - was || Số ít.
 - has been || Số ít.
 E Chủ ngữ là "The boxes" (số nhiều).
 #FSS M
-P Running to catch the last train, ______
+P It was raining hard, and the station was full of people who had just come out of the theater. Running to catch the last train, ______
 + Lan dropped her umbrella on the platform.
 - Lan's umbrella fell onto the platform. || Cây dù không chạy.
 - the umbrella was dropped by Lan on the platform. || Chủ ngữ là cây dù.
 - the platform was where Lan dropped her umbrella. || Sân ga không chạy.
 E Người đang chạy phải đứng ngay sau dấu phẩy: Lan.
 #TRA E
-P Bats are often thought to be blind. ______ most bats can see, and some see quite well in dim light.
+P Bats are often thought to be blind. ______ most bats can see, and some see quite well in dim light. What makes them unusual is that they can also find their way in complete darkness, by listening for the echoes of their own calls.
 + Actually,
 - As a result, || Không phải hệ quả.
 - Similarly, || Hai câu trái nhau.
 - Next, || Không có trình tự.
 E Câu 2 đính chính niềm tin sai ở câu 1.
 #TRA E
-P The old library had only ten computers. The new one, ______ has more than a hundred.
+P The old library had only ten computers. The new one, ______ has more than a hundred. On weekday afternoons, every one of them is in use, and students wait on the stairs for a place.
 + by contrast,
 - for example, || Không phải ví dụ.
 - therefore, || Không phải hệ quả.
 - in addition, || Không phải bổ sung cùng chiều.
 E So sánh hai thư viện khác hẳn nhau: tương phản.
 #TRA M
-P Researchers expected the plants grown in shade to be shorter than those grown in sunlight. ______ the shaded plants grew taller, stretching their stems toward the light.
+P Researchers expected the plants grown in shade to be shorter than those grown in sunlight. ______ the shaded plants grew taller, stretching their stems toward the light. By the end of the month, they stood almost a hand higher than the others, although their leaves were smaller and paler.
 + Instead,
 - Accordingly, || Kết quả trái với dự đoán.
 - For instance, || Không phải ví dụ.

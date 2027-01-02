@@ -1,10 +1,10 @@
 #BOU H
-P The glassblowers of the island were forbidden to leave it, on pain of death, because the republic feared that they would carry their secrets abroad. Many left anyway. One of them, Paolo ______ reached Paris in 1665 with two apprentices and a notebook, and within a year he had been offered a pension, a house, and the protection of the king, all of which he accepted.
+P The glassblowers of the island were forbidden to leave it, on pain of death, because the republic feared that they would carry their secrets abroad. Many left anyway. One of them, Paolo ______ reached the capital of a rival kingdom with two apprentices and a notebook, and within a year he had been offered a pension, a house, and the protection of the king, all of which he accepted.
 + Ferrante, who had been hidden in a cargo of wool,
 - Ferrante who had been hidden in a cargo of wool, || Mệnh đề who bổ sung thông tin cho một tên riêng cần phẩy cả hai đầu; ở đây thiếu phẩy trước who.
 - Ferrante, who had been hidden in a cargo of wool || Thiếu phẩy đóng trước động từ chính "reached".
 - Ferrante; who had been hidden in a cargo of wool, || Chấm phẩy không thể đứng trước mệnh đề phụ who.
-K Khung: "One of them, Paolo Ferrante, reached Paris". Tên riêng đã xác định người, nên mệnh đề who là thông tin thêm: cặp phẩy.
+K Khung: "One of them, Paolo Ferrante, reached the capital". Tên riêng đã xác định người, nên mệnh đề who là thông tin thêm: cặp phẩy.
 E Mệnh đề who nằm giữa chủ ngữ và động từ chính nên phải được đóng khung bằng hai dấu phẩy.
 #BOU H
 P Before the eighteenth century, few Europeans had seen a rhinoceros, and artists relied on a famous print by Albrecht Dürer, who had not seen one either. His animal wears plates of armor and has a small extra horn on its ______ errors were copied in textbooks for more than two hundred years, even by authors who had living animals to look at.
@@ -47,13 +47,13 @@ P The city of Aldern has two museums of clocks. This is one more than most citie
 K Thấy một phẩy sau "and" thì tìm phẩy còn lại. Bỏ cụm "according to...": "one more than most cities have and one more than Aldern needs".
 E Cụm chen giữa câu cần hai dấu phẩy. Dấu đầu đã có, chỗ trống là dấu thứ hai.
 #BOU H
-P Chemists had assumed that the green pigment came from copper, which was plentiful in the region. When the paint was finally analyzed, it contained no copper at ______ contained, instead, traces of arsenic, and the wallpaper in which it had been used for thirty years was removed from the nursery that same afternoon by people wearing gloves.
+P Chemists had assumed that the green pigment came from crushed leaves, which were plentiful in the region. When the paint was finally analyzed, it contained no trace of any plant at ______ contained, instead, copper and arsenic, and the wallpaper in which it had been used for thirty years was removed from the nursery that same afternoon by people wearing gloves.
 + all. It
 - all, it || Hai câu đủ nối bằng phẩy: comma splice.
 - all it || Hai câu đủ không có dấu ngăn: run-on.
-- all; and || Sau chấm phẩy + and, mệnh đề "contained, instead, traces" không có chủ ngữ riêng.
+- all; and || Sau chấm phẩy + and, mệnh đề "contained, instead, copper and arsenic" không có chủ ngữ riêng.
 K Phía sau có chủ ngữ "It" và động từ "contained". Với đáp án có "and" thì chủ ngữ biến mất: kiểm tra xem phần sau còn là mệnh đề không.
-E "It contained, instead, traces of arsenic, and the wallpaper... was removed" là câu độc lập. Dấu chấm tách hai câu đúng.
+E "It contained, instead, copper and arsenic, and the wallpaper... was removed" là câu độc lập. Dấu chấm tách hai câu đúng.
 #BOU H
 P The composer Ruth Ansell was once asked to name the influences on her work. She mentioned ______ that her earliest music had been written for a toy piano with eleven keys; and the sound of her neighbors moving furniture. The interviewer, who had expected to hear of Bach, asked her to repeat the last of these.
 + three: her mother's singing; the fact

@@ -502,14 +502,14 @@ C Muối do gió đưa tới, không phải thứ ông dùng rồi thôi.
 D Không có gì cho thấy ông sợ người ta không tin.
 M "NOT because he was keeping a secret BUT because ______": cần một lý do khác cho cùng việc không ghi. Cách muối tới được men (gió biển) cho ngay lý do ấy.
 
-@p24.1 107d18
-S Chủ ngữ: "Paolo Ferrante". Động từ chính: "reached Paris".
+@p24.1 ebfbad
+S Chủ ngữ: "Paolo Ferrante". Động từ chính: "reached the capital".
 S Giữa hai phần là lời thêm "who had been hidden in a cargo of wool".
 S Kẹp bằng hai phẩy: "Ferrante, who... wool,".
 B Chấm phẩy không đứng trước mệnh đề who.
 C Mở bằng phẩy mà không đóng trước "reached".
 D Đóng mà không mở.
-M Tên riêng đã rõ là ai, nên mệnh đề who phía sau luôn là lời thêm và cần một ĐÔI phẩy. Bỏ nó đi: "Paolo Ferrante reached Paris", đủ câu.
+M Tên riêng đã rõ là ai, nên mệnh đề who phía sau luôn là lời thêm và cần một ĐÔI phẩy. Bỏ nó đi: "Paolo Ferrante reached the capital", đủ câu.
 
 @p24.2 4073e6
 S Câu một: "His animal wears plates of armor and has a small extra horn on its back". Đủ.
@@ -556,9 +556,9 @@ B Chấm phẩy cắt đôi khung câu.
 D Dấu hai chấm không đóng được lời chêm mở bằng phẩy.
 M Thấy một dấu phẩy đứng lạ sau "and" thì có lời chêm vừa mở. Việc của chỗ trống là đóng nó, bằng đúng loại dấu đã mở.
 
-@p24.7 b213b8
-S Câu một: "...it contained no copper at all". Đủ.
-S Câu hai: "It contained, instead, traces of arsenic". Đủ.
+@p24.7 5dcdd1
+S Câu một: "...it contained no trace of any plant at all". Đủ.
+S Câu hai: "It contained, instead, copper and arsenic". Đủ.
 S "All. It".
 B Hai câu dính nhau.
 C Hai câu đủ mà chỉ ngăn bằng phẩy.
@@ -700,7 +700,7 @@ C Likewise = tương tự. Cây già làm ngược cây non.
 D Therefore = vì vậy. Quay theo mặt trời không làm cây đứng yên.
 M However có thể nằm giữa câu, kẹp bằng hai phẩy. Cách làm không đổi: so ý câu này với câu trước. Cặp tuổi "Young plants" và "Once the flower has opened" báo trước sự đối lập.
 
-@p26.7 4ab5c4
+@p26.7 18ddb2
 S Tupaia không dùng dụng cụ nào của tàu.
 S Câu sau kể: ông chỉ đúng hướng quê nhà mỗi lần được hỏi, "to the AMAZEMENT of the officers".
 S Đó là chuyện người ta thuật lại: "Reportedly".

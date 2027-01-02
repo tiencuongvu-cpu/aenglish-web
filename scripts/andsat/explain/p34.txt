@@ -55,7 +55,7 @@ A Không có dấu vết nào của lệnh cấm. Chứng cứ đều nói về 
 C Từ mùa xuân ấy chỉ còn thức ăn cho một người. Người nấu bếp đã không còn ở đó.
 D Công việc oil và weather năm nào cũng vậy. Đoạn không nói việc nhiều lên.
 M Khi đoạn cho nhiều chi tiết rời rạc, hỏi: một sự kiện nào giải thích được tất cả? Đáp án chỉ giải thích một chi tiết là chưa đủ.
-@p34.8 50b7c7
+@p34.8 0485ca
 S Quy tắc: sinh sau các vụ thử thì có carbon thêm vào tâm lens, và nó không đổi nữa.
 S Con lớn nhất không có. Vậy nó sinh trước các vụ thử.
 S Trước bao lâu? Không có carbon thì năm 1950 hay năm 1650 đều giống nhau. Chứng cứ này chỉ vạch được một mốc.
@@ -72,9 +72,9 @@ A Từ vay mượn không có thay đổi đều đặn, mà chữ snow thì có
 B Các chữ sea, ship, salt "are all different", nghĩa là tổ tiên chung chưa có những chữ này.
 C Các chữ chung, thay đổi đều đặn, chứng tỏ trước khi chia tay họ nói cùng một thứ tiếng.
 M Bài có hai quy tắc thì chia dữ liệu thành hai cột theo quy tắc. Đáp án phải dùng cả hai cột: "inland" từ cột này, "cold winters" từ cột kia.
-@p34.10 f1ef16
+@p34.10 084ed5
 S Trên trang nhạc: hợp âm của lute bị bỏ trống, ornaments của ca sĩ lại in đầy đủ.
-S Trong manuals cũng vậy: ornaments được dạy kỹ, hợp âm gần như không nhắc.
+S Trong manuals cũng vậy: ornaments được dạy kỹ, còn hợp âm thì không ai nghĩ người đàn cần chỉ.
 S Câu then chốt: "Nobody writes a manual about what everybody can already do, and no printer needs to spend ink on it".
 S Vậy bỏ trống nghĩa là ai cũng biết chơi, chứ không phải không quan trọng.
 A Thứ dạy trong manuals là ornaments, mà ornaments thì được in ra. Phần bỏ trống là hợp âm của người đàn.

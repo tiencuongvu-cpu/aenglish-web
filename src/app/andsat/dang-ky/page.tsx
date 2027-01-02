@@ -9,7 +9,7 @@ import { vndVi } from "@/lib/fees";
 export const metadata = { title: { absolute: "Đăng ký học · ADSAT" }, description: "Đăng ký khóa Digital SAT: ADSAT Basic 1450 hoặc ADSAT Intensive 1600." };
 
 export default async function Register({ searchParams }: { searchParams: Promise<{ khoa?: string }> }) {
-  const words = await getAdsat(), pick = (await searchParams).khoa === "1600" ? "S16" : "S15";
+  const words = await getAdsat(), pick = (await searchParams).khoa === "1600" ? "S16" : "S15", deal = priceOf(words, pick);
   return (
     <div lang="vi" className="min-h-screen">
       <header className="container-x flex h-16 items-center justify-between"><AdsatLogo /><a href={A()} className="text-sm font-bold underline">Về trang ADSAT</a></header>
@@ -17,6 +17,7 @@ export default async function Register({ searchParams }: { searchParams: Promise
         <div>
           <h1 className="h1">Đăng ký học ADSAT</h1>
           <p className="mt-4 leading-7">Điền vài dòng. {words.contact.reply}</p>
+          {deal && deal.pct > 0 && <p className="mt-4 rounded-2xl bg-butter-300 p-4 leading-7"><b>{deal.offer ? `${deal.offer}: giảm` : "Đang giảm"} {deal.pct}% học phí</b>{deal.until && <>, đăng ký tới hết {deal.until.split("-").reverse().map(Number).join("/")}</>}.</p>}
           <p className="mt-4 leading-7">Chưa biết mình ở mức nào thì làm <a href={A("chan-doan")} className="font-bold text-brand-700 underline">bài chẩn đoán</a> trước, rồi ghi điểm vào đơn.</p>
         </div>
         <VForm action={registerDsat} label="Gửi đăng ký" busyLabel="Đang gửi…" button="btn btn-accent btn-lg" className="card grid gap-4 sm:grid-cols-2">

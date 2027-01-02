@@ -64,7 +64,7 @@ export default async function StudentHome() {
   const todoN = todo.length + (due ? 1 : 0), msgs = (notes ?? []).length + (com ?? []).length;
   const tabs: DeskTab[] = [
     { id: "viec", label: "Việc hôm nay", value: todoN || "Xong", note: todo.some((t) => t.due_at && Date.parse(t.due_at) < Date.now()) ? "Có bài quá hạn" : todoN ? "việc nên làm" : "không còn việc chờ", alert: todo.some((t) => t.due_at && Date.parse(t.due_at) < Date.now()), body: (
-      <div className="dgr" style={{ "--n": 3 } as React.CSSProperties}>
+      <div className="dgr" style={{ "--n": 3, ...(parent.state.required ? { gridTemplateRows: "auto minmax(0,1fr)" } : {}) } as React.CSSProperties}>
         {parent.state.required && (
           <section id="phu-huynh" className="dcd" style={{ gridColumn: "1 / -1" }}>
             <h2>Điền thông tin phụ huynh để mở buổi học</h2>

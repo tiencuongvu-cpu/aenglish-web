@@ -21,7 +21,9 @@ function get(id) {
 const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } h ^= h >>> 15; h = Math.imul(h, 2246822507); h ^= h >>> 13; return h >>> 0; };
 /* The bank grows, but a code or a test must keep its questions. BANK[v] = how many math templates release v has;
    a Reading & Writing question added after release 1 carries its release in `v`. Written by scripts/andsat/freeze.js. */
-const BANK = [0, 281, 281, 281, 378, 378, 378], NOW = BANK.length - 1; const TIX = {}; MG.templates.forEach((t, i) => { TIX[t.id] = i; });
+const BANK = [0, 281, 281, 281, 378, 378, 378, 467], NOW = BANK.length - 1; const TIX = {}; MG.templates.forEach((t, i) => { TIX[t.id] = i; });
+/* from release RET on, sets leave out the templates in MathGen.retired */
+const RET = 7;
 const TB = {}; MG.templates.forEach(t => { (TB[t.skill] = TB[t.skill] || []).push(t); });
 const ORDER = 'EMHX';
 /* one math question id for a skill; tries to give a student-produced response when asked */
@@ -67,7 +69,9 @@ const MOCKM = {
   51: '1y1x4i0x1m0g1e7j3k4m388p4c595u94857c9w9c7z57 4s0b5f4h0a0r71136s7m6b7b55486i028r8q939e8d7x 7o9e6b93749p5h6w8waba0a67x8d9i8h8b7y2k8t3g5d',
   52: '22644h5f21392e9f194u5x0i9u8g6o7v9z8u87802n5b 7a693h040r6r493z728s9610831f1s2c8l8a0v918m7u 6a1fa98y8m9x4b8a2da5240j2i2o333x32866z4p975c',
   53: '1b2a0k4762064i5m9g6u27018o589q1j827t9y8z9018 0r4v6m6g001p7m1y0a3h234j16952915430n920d8n7y 6n236d0d43290o3c4k8va68w6w8c7y9m882b302w2x2l',
-  54: '3q376s131v1c7k0h401l6a7b9l7w8b9v8ya15a8k8t4r 3r4s3h6r1m26483u8q0sa77o4t733b5n8e8j8i9k919b 63a7891g8i9k7e7620919n4a3f3w5d512g7p2p9h3o5c'
+  54: '3q376s131v1c7k0h401l6a7b9l7w8b9v8ya15a8k8t4r 3r4s3h6r1m26483u8q0sa77o4t733b5n8e8j8i9k919b 63a7891g8i9k7e7620919n4a3f3w5d512g7p2p9h3o5c',
+  55: '0x640m147a04691i024y9e3j2c6h0t8r849a8h9i7xcf 0b264v5e6m000q4s53717l9o109r558s075o0i838dcg 3i7d5g10969o55a07zchadbecn9jc97u8d9dalb5b6b3',
+  56: '1p1x7j1e654c9f3z9s928138a88l128nch0v0380b7an 473y5v1t0a37858p959p5h2e4m948259aacg8c56cm4w 5h2eaacg994wbk8xc39z88cmapaqb6b5az2ib0b2aiao'
 };
 const MIX2 = { 1: 0, E: 1, H: 2 };
 /* template list -> question ids; at most 6 of them with a typed answer */
@@ -144,7 +148,7 @@ function result(S) {
 /* practice sets */
 const poolRW = (sk, D, v) => RW.filter(q => !q.lock && !isMock(q) && (q.v || 1) <= v && sk.includes(q.skill) && D.includes(q.d));
 function pick(o) { /* {skills, diff:'MIX'|'E'..|'X'|'HX', n, seed, v, avoid:Set} : stable for one seed and bank release v */
-  const v = o.v || NOW, TV = s => TB[s].filter(t => TIX[t.id] < BANK[v]);
+  const v = o.v || NOW, TV = s => TB[s].filter(t => TIX[t.id] < BANK[v] && !(v >= RET && MG.retired.has(t.id)));
   const D = o.diff === 'MIX' ? 'EMH' : o.diff === 'ALL' ? 'EMHX' : o.diff; const sk = o.skills, out = [], used = new Set(); const rs = sk.filter(s => CT.SKILLS[s][0] === 'R'), ms = sk.filter(s => CT.SKILLS[s][0] === 'M');
   const rp = {}; rs.forEach(s => { rp[s] = poolRW([s], D, v).map(q => q.id).sort((a, b) => { const x = o.avoid ? (o.avoid.has(a) ? 1 : 0) - (o.avoid.has(b) ? 1 : 0) : 0; return x || hash(o.seed + a) - hash(o.seed + b); }); });
   const mp = {}; ms.forEach(s => { let c = TV(s).filter(t => D.includes(t.d)); if (!c.length) c = TV(s).filter(t => t.d === 'H'); mp[s] = c.sort((a, b) => hash(o.seed + a.id) - hash(o.seed + b.id)); });

@@ -1,0 +1,225 @@
+#WIC E
+P The quokka is a small animal that lives on an island off the coast of Australia. It has no natural enemies there, and for many years visitors have treated it gently. As a result, it does not run away when a person comes near. It will walk right up to a stranger and look into a bag for food. Most wild animals are afraid of people, but the quokka is ______.
++ bold
+- hungry || Con vật có tìm đồ ăn, nhưng câu cuối đối lập với "afraid of people", không nói về đói no.
+- rare || Đoạn không cho biết loài này nhiều hay ít, chỉ nói nó cư xử thế nào với người.
+- quiet || Không có chi tiết nào về tiếng kêu; chỗ trống cần từ trái với sợ hãi.
+E "Most wild animals are afraid of people, but..." → cần từ TRÁI với sợ: dạn dĩ (bold), vì nó đi thẳng tới người lạ.
+#WIC E
+P In the early 1900s, a person who wanted to make a telephone call had to speak first to an operator. She sat in front of a switchboard, a tall panel full of small holes, and she pushed a wire into the hole that belonged to the right house. Without her, the two telephones could not reach each other. Her whole job was to ______ people who wanted to talk.
++ connect
+- teach || Người trực tổng đài không dạy ai cách nói chuyện hay cách dùng điện thoại.
+- entertain || Đoạn không nhắc đến chuyện cô ấy kể chuyện hay làm ai vui.
+- replace || Cô không nói thay cho ai; hai người gọi vẫn tự nói chuyện với nhau.
+E Không có cô thì hai máy "could not reach each other" → việc của cô là NỐI họ lại (connect).
+#WIC M
+P A potter who takes a cup out of the kiln too early is likely to lose it. The oven is hotter than a thousand degrees, the air in the workshop is cool, and the clay cracks when it passes from one to the other in a few seconds. An experienced potter will therefore leave the door shut for a day or more. The change in temperature does no harm as long as it is ______.
++ gradual
+- visible || Thợ gốm không cần nhìn thấy nhiệt độ thay đổi; cái cần là nó không đổi quá nhanh.
+- extreme || Thay đổi cực lớn trong vài giây chính là thứ làm vỡ cốc, nên từ này ngược ý.
+- unexpected || Thợ giỏi chủ động đóng cửa lò để chờ, nên việc nguội đi hoàn toàn nằm trong dự tính.
+E Nứt vì đổi nhiệt "in a few seconds"; chờ cả ngày thì không sao → đổi nhiệt phải TỪ TỪ (gradual).
+#WIC M
+P When a grocery store in our town began to sell radishes with their leaves still on, the manager thought that customers would be annoyed. The leaves took up room, and nobody ate them. But sales went up. Shoppers told him that they could tell from the leaves how old the vegetable was, since the green part dries out days before the root does. To them, the leaves were a ______ of freshness.
++ guarantee
+- substitute || Lá không thay cho độ tươi; lá giúp người mua biết củ còn tươi.
+- cause || Lá xanh cho biết củ mới nhổ, chứ không làm cho củ tươi lên.
+- lack || "a lack of freshness" là không tươi, ngược với lý do khiến khách mua nhiều hơn.
+E Lá héo trước củ → lá còn xanh là dấu hiệu chắc chắn rằng củ còn tươi: một sự BẢO ĐẢM (guarantee).
+#WIC H
+P Erno Rubik did not set out to make a toy. He was teaching architecture in Budapest in 1974, and he wanted to see whether small blocks could turn around one another without the whole thing falling apart. Only when he had mixed up the colored sides did he notice that he could not put them back. It took him about a month to do so. The puzzle that has since sold in the hundreds of millions was, in its origin, almost ______.
++ incidental
+- profitable || Câu có "in its origin": đoạn kể ông không định làm đồ chơi, không nói về tiền lúc đầu.
+- colorful || Các mặt màu có thật, nhưng câu cuối tóm lại việc câu đố ra đời ngoài ý định.
+- impossible || Rubik đã tự giải được sau khoảng một tháng, nên không phải là bất khả thi.
+E "did not set out to make a toy", "Only when... did he notice" → câu đố ra đời NGOÀI Ý ĐỊNH (incidental).
+#TSP M
+P The following text is from Jules Verne's 1873 novel "Around the World in Eighty Days," translated by George Makepeace Towle. Mr. Phileas Fogg lived, in 1872, at No. 7, Saville Row, Burlington Gardens, the house in which Sheridan died in 1814. He was one of the most noticeable members of the Reform Club, though he seemed always to avoid attracting attention; an enigmatical personage, about whom little was known, except that he was a polished man of the world.
+Q Which choice best states the main purpose of the text?
++ To introduce a character whom people notice but about whom they know very little
+- To explain how a character came to live in the house of a famous man || Đoạn chỉ cho biết địa chỉ nhà, không kể vì sao hay bằng cách nào ông đến ở đó.
+- To show that a character is unhappy because other people avoid him || Chính ông tránh gây chú ý; không có câu nào nói người khác tránh ông hay ông buồn.
+- To describe the rules of a club to which a character wishes to belong || Ông đã là hội viên Reform Club, và đoạn không nêu một quy định nào của hội.
+E "one of the most noticeable members" nhưng "little was known" → GIỚI THIỆU một người nổi bật mà bí ẩn.
+#TSP M
+P A ring of soap film stretched across a wire hoop is flat. Bend the hoop, and the film bends too, always taking the shape that has the smallest possible surface. No one has to work it out; the film simply pulls itself tight. **In the 1960s, the German architect Frei Otto began to use this fact as a tool.** He dipped bent wires into soapy water, photographed the results, and built roofs of cable and cloth that followed the same curves. They covered large spaces with very little material.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It moves from describing a natural effect to telling how one person made use of it.
+- It gives a reason for doubting that the film always takes the smallest shape. || Câu in đậm gọi đó là "this fact", tức là chấp nhận, không nghi ngờ.
+- It compares the work of one architect with that of other architects of his time. || Chỉ có một kiến trúc sư được nhắc tên, không có ai khác để so sánh.
+- It sums up the steps that are needed in order to build a roof out of cable. || Các bước làm nằm ở câu sau; câu in đậm chỉ báo rằng ông bắt đầu dùng hiện tượng này.
+E Trước câu: màng xà phòng tự căng. Sau câu: Otto làm mái nhà. Câu in đậm CHUYỂN từ hiện tượng sang ứng dụng.
+#CTC M
+P1 A monorail is the best answer to a crowded city. Its trains run on a single beam above the street, so they never wait at a red light and never hit a car. A city can build one without digging a tunnel, and the passengers have a view.
+P2 Our city opened a monorail twelve years ago. It is quick, clean, and nearly empty. The line has six stations, and to reach any of them most people must first take a bus through the same traffic that the trains fly over. By the time they have climbed the stairs, they might as well have stayed on the bus.
+Q Based on the texts, what would the author of Text 2 most likely say about the argument in Text 1?
++ It describes the ride well but leaves out the trouble of getting to the train.
+- It is wrong to say that trains on a beam can move faster than the traffic below. || Text 2 đồng ý tàu "quick" và bay qua dòng xe, nên không phủ nhận điểm này.
+- It ignores the fact that a monorail costs more to build than a tunnel does. || Text 2 không nhắc đến chi phí xây dựng ở bất cứ câu nào.
+- It would be correct if the trains were kept cleaner and had a better view. || Text 2 nói tàu đã sạch rồi; vấn đề là đường đến ga, không phải tàu.
+E Text 2 công nhận tàu nhanh, sạch, nhưng phải đi xe buýt tới ga → Text 1 BỎ SÓT đoạn đường đến ga.
+#CID M
+P The following text is from George Gissing's 1891 novel "New Grub Street." As the Milvains sat down to breakfast the clock of Wattleborough parish church struck eight; it was two miles away, but the strokes were borne very distinctly on the west wind this autumn morning. Jasper, listening before he cracked an egg, remarked with cheerfulness: "There's a man being hanged in London at this moment."
+Q Based on the text, what is most surprising about Jasper's remark?
++ The mood in which he speaks does not fit what he is speaking about.
+- The event that he mentions took place long before the morning described. || Jasper nói "at this moment", tức là chuyện đang xảy ra ngay lúc đó.
+- The news that he gives has just been brought to him by the church clock. || Đồng hồ chỉ báo tám giờ; nó không mang tin tức gì về vụ hành hình.
+- The sound that he hears is too faint for the rest of his family to notice. || Tiếng chuông vọng đến "very distinctly", nghĩa là nghe rất rõ.
+E Nói về người bị treo cổ mà "with cheerfulness", lại đang đập trứng ăn sáng → GIỌNG VUI không hợp CHUYỆN nói.
+#CID M
+P Until the 1800s, English shoemakers made most shoes straight, so that either shoe could be worn on either foot. A cobbler needed only one wooden form for each size instead of two, and a customer could trade the shoes from foot to foot to make them wear evenly. They were not comfortable at first. After some weeks, the leather gave way and each shoe took the shape of the foot that was most often in it. Left and right shoes returned when machines made it cheap to carve the forms in pairs.
+Q According to the text, why did shoemakers make straight shoes?
++ They could make do with fewer wooden forms.
+- Their customers found them more comfortable. || Đoạn nói thẳng lúc đầu chúng "were not comfortable".
+- They could not get leather that was soft enough. || Da sau vài tuần vẫn mềm ra theo chân; không có chuyện thiếu da mềm.
+- Their machines could not carve forms in pairs. || Máy móc đến sau và chính chúng giúp làm khuôn theo đôi; trước đó không có máy.
+E "needed only one wooden form for each size instead of two" → lý do là ÍT KHUÔN GỖ hơn.
+#COT M
+P A stoat hunting rabbits will sometimes leap, twist, and roll in an open field as if it had gone mad. Rabbits nearby often stop eating and watch. Some naturalists think that the animal is only playing or is sick. Biologist Hanna Voss claims instead that the dance is a hunting trick, which lets the stoat come close while its prey is looking at the show.
+Q Which finding, if true, would most directly support Voss's claim?
++ Stoats that danced moved nearer to the rabbits as they did so and usually ended by seizing one of them.
+- Stoats that danced were found to carry a small worm that makes an animal twist its body without meaning to. || Ký sinh trùng làm con vật vặn mình là bằng chứng cho ý "bị bệnh", không phải mẹo săn.
+- Stoats that were kept in a large cage with no other animals danced as often as stoats in the wild did. || Không có con mồi mà vẫn nhảy thì điệu nhảy khó là mẹo săn mồi.
+- Stoats that chased rabbits over open ground caught them less often than stoats that followed them into holes. || So hai cách đuổi bắt, không cách nào có điệu nhảy.
+E Claim: nhảy để TIẾN GẦN con mồi. Cần thấy vừa nhảy vừa đến gần, rồi bắt được thỏ.
+#COT M
+P "Solitude" is an 1883 poem by Ella Wheeler Wilcox. In a paper on the poem, a student claims that Wilcox describes people as eager to join someone who is happy and quick to leave the same person in sorrow.
+Q Which quotation from "Solitude" most effectively illustrates the student's claim?
++ "Rejoice, and men will seek you; / Grieve, and they turn and go;"
+- "For the sad old earth must borrow its mirth, / But has trouble enough of its own." || Nói trái đất phải đi mượn niềm vui, không tả người ta đến hay bỏ đi.
+- "There is room in the halls of pleasure / For a large and lordly train," || Chỉ có nửa đầu: nơi vui thì đông; thiếu vế bỏ đi khi buồn.
+- "But one by one we must all file on / Through the narrow aisles of pain." || Nói ai cũng phải một mình đi qua nỗi đau, không nói người khác quay lưng.
+E Claim có HAI vế: vui thì tìm đến, buồn thì bỏ đi. Chỉ "seek you" / "turn and go" có đủ cả hai.
+#COQ M
+P Students who were learning to touch-type practiced for the same total time each week, but some did it in one long session and others in several short ones. Their teacher recorded how many correct words each group could type in a minute. She concluded that the students who practiced in short sessions learned faster, even though they were no better at the start. For example, ______
+T Average Number of Correct Words Typed per Minute
+R Group | Week 1 | Week 4 | Week 8
+R One 2-hour session a week | 14 | 21 | 27
+R Two 1-hour sessions a week | 13 | 24 | 33
+R Four half-hour sessions a week | 14 | 29 | 41
+Q Which choice most effectively uses data from the table to complete the example?
++ students with four short sessions and students with one long session both began at 14 words a minute, but by week 8 the first group reached 41 and the second only 27.
+- students with one long session a week went from 14 words a minute in week 1 to 21 words a minute in week 4 and then to 27 words a minute by the end of week 8. || Chỉ theo dõi một nhóm, không so nhóm buổi ngắn với nhóm buổi dài.
+- students with two sessions a week typed 13 words a minute in week 1, fewer than either of the other two groups did at that time. || Chỉ nói tuần 1, chưa cho thấy nhóm nào học nhanh hơn.
+- students with four short sessions a week typed 29 words a minute in week 4 and 41 in week 8, so that they were still improving in the second month. || Đúng số liệu nhưng không có nhóm buổi dài để so và không có điểm xuất phát.
+E Cần đủ HAI ý: xuất phát ngang nhau (14 và 14) và về sau nhóm buổi ngắn vượt lên (41 so với 27).
+#INF M
+P A museum in Ohio keeps a large dollhouse that was built in the 1890s. Its tiny kitchen has an iron stove, copper pans, and a sink, but there is no icebox, although families of that time who could afford such a toy nearly always owned one. The museum's records show that the toy was played with by three generations of children. Many of its chairs and plates are also gone. The missing icebox, then, probably does not mean that the builder forgot it. More likely, ______
+Q Which choice most logically completes the text?
++ it was lost by children who played with the house.
+- the builder did not know what an icebox was for. || Nhà khá giả thời đó hầu như nhà nào cũng có tủ đá, nên người làm khó mà không biết.
+- the family who bought the house had no kitchen. || Không có chi tiết nào về bếp thật của gia đình; đoạn nói về đồ chơi bị thiếu.
+- the museum removed it in order to repair it. || Hồ sơ bảo tàng được nhắc để nói ba đời trẻ con đã chơi, không nói bảo tàng lấy đi.
+E Ba thế hệ trẻ chơi + ghế, đĩa cũng mất → tủ đá nhiều khả năng bị LÀM MẤT khi chơi.
+#INF H
+P Birds called oystercatchers open mussels in one of two ways: some hammer a hole in the shell, and others push the bill between the two halves and cut the muscle. Each bird uses one method, and its bill wears to fit, so that hammerers have blunt bills and cutters have sharp ones. It was once supposed that a bird's bill decided which method it would use. But when researchers moved cutters to a beach where the shells could only be hammered, the birds learned to hammer within weeks, and their bills had grown blunt by the end of the season. This suggests that ______
+Q Which choice most logically completes the text?
++ the shape of the bill results from the method and does not determine it.
+- birds with blunt bills are unable to learn a second way of opening shells. || Thí nghiệm chuyển chim mỏ nhọn; không có dữ liệu về chim mỏ cùn học cách mới.
+- the shells on the first beach were too hard for the birds to hammer. || Đoạn không nói vỏ ở bãi cũ cứng ra sao; điều được thử là mỏ và cách mở.
+- birds choose a beach whose shells suit the kind of bill that they have. || Chính nhà nghiên cứu đã chuyển chim đi, chim không tự chọn bãi.
+E Đổi cách mở TRƯỚC, mỏ cùn đi SAU → cách mở tạo ra dáng mỏ, không phải ngược lại.
+#BOU E
+P The covered bridge near our farm is almost two hundred years old. People often suppose that the roof was added to keep travelers dry, but the builders had something else in ______ wooden beams that are rained on will rot in about fifteen years, and beams that stay dry can last for centuries.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ mind:
+- mind || Không có dấu thì hai mệnh đề độc lập dính vào nhau, thành câu run-on.
+- mind, || Chỉ dấu phẩy giữa hai mệnh đề độc lập là lỗi comma splice.
+- mind, and, || Dấu phẩy sau "and" tách liên từ khỏi mệnh đề của nó mà không có cụm chen nào đóng lại.
+E Hai câu đủ nghĩa; câu sau GIẢI THÍCH "something else" là gì → dấu hai chấm.
+#BOU M
+P Every spring, two villages on opposite sides of the river used to hold a boat race. The boats were long and narrow, and each one carried a drummer. The drummer had no oar and did none of the ______ was the drummer who decided the speed of every stroke, and a crew with a poor one seldom won.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ rowing, yet it
+- rowing, it || Hai mệnh đề độc lập chỉ cách nhau dấu phẩy, đó là lỗi comma splice.
+- rowing it || Không có dấu câu hay liên từ giữa hai mệnh đề độc lập, thành câu run-on.
+- rowing yet, it || Dấu phẩy đặt sau "yet" làm "yet" dính vào câu trước và vẫn để lại comma splice.
+E Hai mệnh đề độc lập cần dấu phẩy + liên từ: "rowing, YET it was the drummer who..." và ý cũng tương phản.
+#BOU M
+P Omar Khayyam is known to most readers in the West as a poet, because an English writer translated some verses under his name in 1859. In Persia, his own ______ knew him as a mathematician and astronomer, a man who had solved cubic equations with curves and helped to design a calendar more exact than the one used in Europe.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ contemporaries
+- contemporaries, || Một dấu phẩy lẻ chen giữa chủ ngữ "contemporaries" và động từ "knew" là sai.
+- contemporaries: || Trước dấu hai chấm phải là một câu đủ, mà "his own contemporaries" mới chỉ là chủ ngữ.
+- contemporaries; || Dấu chấm phẩy cần câu đủ ở cả hai bên, nhưng bên trái chưa có động từ.
+E Chủ ngữ "his own contemporaries" đi LIỀN động từ "knew" → không dùng dấu nào.
+#BOU H
+P Water hyacinth came to Africa as a garden plant and now covers whole bays of Lake Victoria. Fishermen cannot push their boats through it, and it uses up the oxygen in the water below. Three things have been tried against ______ which are expensive and must be used again every year; poison, which kills fish as well; and a small beetle that eats nothing else.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ it: machines,
+- it; machines, || Dấu chấm phẩy không mở được danh sách; sau nó phải là câu đủ hoặc mục ngang hàng trong chuỗi.
+- it, machines || Dấu phẩy không báo hiệu danh sách, và thiếu dấu phẩy trước mệnh đề "which".
+- it: machines || Thiếu dấu phẩy trước "which are expensive", trong khi "poison, which" có dấu phẩy.
+E Câu đủ + danh sách ba thứ → dấu HAI CHẤM; "which are expensive" là mệnh đề bổ sung → dấu PHẨY trước "which".
+#FSS E
+P Every fall, farmers in Massachusetts flood their cranberry fields with water. The berries have small pockets of air inside them. When a machine shakes the vines, the fruit comes loose and ______ to the top, where workers push it together with long wooden boards and lift it into trucks.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ floats
+- float || Chủ ngữ là "the fruit", số ít, và đi song song với "comes", nên cần -s.
+- floating || "floating" không phải động từ chính nên không nối được với "comes" bằng "and".
+- have floated || Chủ ngữ "the fruit" là số ít, không đi với "have", và thì cũng lệch với "comes".
+E "the fruit comes loose and FLOATS": hai động từ song song, cùng chủ ngữ số ít.
+#FSS M
+P Tired of being tied to a ship by a long air hose, ______ In 1943, he and the engineer Émile Gagnan tested a valve that let a diver take air from a tank on his back, only as much as he needed for each breath. Within ten years, people who had never worked on a ship were diving for pleasure.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ Jacques Cousteau wanted to swim underwater like a fish.
+- a way to swim underwater like a fish was what Jacques Cousteau wanted. || Cụm đầu tả người mệt vì ống dẫn khí, mà chủ ngữ ở đây lại là "a way".
+- Jacques Cousteau's wish was to swim underwater like a fish. || Chủ ngữ là "wish"; ước muốn thì không thể "tired of being tied to a ship".
+- there had to be a way to swim underwater like a fish, Jacques Cousteau thought. || "there had to be" không cho cụm phân từ một danh từ chỉ người đứng ngay sau.
+E "Tired of being tied to a ship" tả CON NGƯỜI → ngay sau dấu phẩy phải là "Jacques Cousteau".
+#FSS M
+P The ship that was buried at Sutton Hoo in the 600s had rotted away long before anyone dug for it. In 1939, Basil Brown noticed that the sand still held its shape, down to the last row of iron nails. The outline of the planks, together with the nails, ______ enough for him to trace a vessel almost twenty-seven meters long.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ was
+- were || Chủ ngữ là "The outline"; cụm "together with the nails" nằm giữa hai dấu phẩy, không tính vào số.
+- have been || Chủ ngữ số ít "outline" không đi với "have", và việc đã xong năm 1939.
+- being || "being" không phải động từ chia thì, nên câu sẽ không có động từ chính.
+E Bỏ cụm "of the planks, together with the nails" đi, còn "The OUTLINE WAS enough" → số ít.
+#TRA E
+P An osprey is a bird that eats almost nothing but fish. It drops into a lake feet first and comes up with its catch held in its claws. A fish that was carried sideways would push against the wind like a sail. ______ the bird turns the fish around in the air until its head points forward.
+Q Which choice completes the text with the most logical transition?
++ For this reason,
+- For example, || Việc xoay con cá là kết quả của khó khăn vừa nêu, không phải một ví dụ về nó.
+- In the same way, || Không có hai việc giống nhau; câu sau là cách giải quyết vấn đề ở câu trước.
+- Even so, || "Even so" báo điều trái với mong đợi, nhưng xoay cá là việc hợp lý vì gió cản.
+E Cá nằm ngang cản gió → VÌ THẾ chim xoay đầu cá ra trước: quan hệ nguyên nhân, kết quả.
+#TRA M
+P Aryabhata, an Indian astronomer who wrote in the year 499, explained that the stars only seem to move to the west. A person in a boat going forward sees the trees on the bank going backward, he said, and we who stand on the turning earth see the sky in the same way. Many later astronomers in India studied his book with care. ______ most of them rejected this idea and went on teaching that the earth stands still.
+Q Which choice completes the text with the most logical transition?
++ Nevertheless,
+- Accordingly, || Đọc kỹ sách rồi bác ý của ông không phải là kết quả tự nhiên, mà là điều trái mong đợi.
+- In other words, || Câu sau không nói lại câu trước; nó thêm một việc ngược chiều.
+- To begin with, || Không có chuỗi bước hay danh sách nào được mở ra ở đây.
+E Họ đọc rất kỹ NHƯNG vẫn bác ý này → cần từ nối tương phản "Nevertheless".
+#TRA M
+P Masons who repair old buildings often find that the worst damage is in the newest part. In the 1900s, many walls of soft brick were patched with cement, which is hard and does not let water through. Rain that gets into such a wall cannot leave by the joints. ______ it goes out through the bricks, and when it freezes, it breaks them.
+Q Which choice completes the text with the most logical transition?
++ Instead,
+- Likewise, || Hai đường nước đi khác nhau, không phải hai việc tương tự.
+- Meanwhile, || Không phải hai việc diễn ra cùng lúc; nước chỉ đi một đường vì đường kia bị chặn.
+- In addition, || Nước không đi cả hai đường; đường thứ nhất bị chặn nên đường thứ hai thay vào.
+E "cannot leave by the joints" → THAY VÀO ĐÓ nước đi ra qua gạch: Instead.
+#SYN M
+N A silhouette is a picture of a person's outline, usually cut from black paper.
+N Before photography, a family that wanted a painted portrait had to pay an artist for many hours of work.
+N A silhouette could be cut in a few minutes.
+N In the early 1800s, a museum in Philadelphia sold silhouettes for a few cents each.
+N Thousands of visitors to the museum bought them.
+Q The student wants to explain why silhouettes cost so much less than painted portraits. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A painted portrait took an artist many hours, whereas a silhouette could be cut from paper in a few minutes.
+- In the early 1800s, thousands of people who visited a museum in Philadelphia bought silhouettes there for a few cents. || Cho biết silhouette rẻ và bán chạy, nhưng không giải thích VÌ SAO rẻ.
+- A silhouette, which is usually cut from black paper, is a picture that shows only the outline of a person. || Định nghĩa silhouette là gì, không nói đến chi phí.
+- Before photography, a family could have a portrait painted or could buy silhouettes at a museum in Philadelphia. || Nêu hai lựa chọn, không nói cái nào rẻ hơn hay lý do.
+E "why... cost less" → lý do nằm ở THỜI GIAN làm: nhiều giờ so với vài phút.
+#SYN M
+N A hang glider is an aircraft without a motor that carries one or two people.
+N Its wing is held open by a stiff metal frame.
+N A paraglider is also an aircraft without a motor.
+N Its wing is made only of cloth and is held open by the air that flows into it.
+N Pilots of both usually take off by running down a hill.
+Q The student wants to emphasize a difference between the two aircraft. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The wing of a hang glider is held open by a metal frame, but that of a paraglider is held open only by the air that flows into it.
+- Pilots of hang gliders and paragliders, neither of which has a motor, usually take off by running down a hill. || Nêu hai điểm GIỐNG nhau: không động cơ và cách cất cánh.
+- A paraglider, an aircraft without a motor, has a wing that is made only of cloth and that is held open by the air that flows into it. || Chỉ tả một loại, không có loại kia để thấy khác biệt.
+- A hang glider has no motor and can carry one or two people, who take off by running down a hill, as paraglider pilots also do. || Từ "also" cho thấy câu này nhấn vào điểm giống nhau.
+E "a difference between the two" → phải có CẢ HAI và chỗ khác: khung kim loại ↔ chỉ có không khí.

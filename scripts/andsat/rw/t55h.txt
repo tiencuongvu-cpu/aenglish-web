@@ -1,0 +1,239 @@
+#WIC H
+P The numbat of western Australia eats nothing but termites, about twenty thousand of them a day. It has no claws that could break open their hard mounds. It therefore waits until the insects are traveling through shallow tunnels just under the soil, which they do only when the ground is warm, and it goes to sleep and gets up when they do. In summer, it rests at noon; in winter, noon is when it feeds. Its day is thus entirely ______ that of its prey.
++ dictated by
+- independent of || Giờ ngủ và giờ ăn của nó đổi theo mối, nên không thể gọi là độc lập.
+- opposed to || Nó thức khi mối đi lại, tức là trùng giờ chứ không ngược giờ với mối.
+- wasted on || Thời gian đi tìm mối là để sống; đoạn không nói nó phí công.
+E "goes to sleep and gets up when they do" → lịch của nó do con mồi QUYẾT ĐỊNH (dictated by).
+#WIC H
+P For years, guidebooks told travelers that the toilets of ancient Rome had been a triumph of public health. Archaeologists who have studied what was in the drains are more reserved. Romans who had toilets went on suffering from whipworm and dysentery at about the same rate as people before them. They shared one sponge, and the contents of the drains were spread on the fields. What the toilets did for the smell of the streets is not in doubt. As a measure against disease, they appear to have been largely ______.
++ ineffectual
+- unpopular || Đoạn không nói người La Mã ngại dùng nhà vệ sinh; họ còn dùng chung miếng bọt biển.
+- deliberate || Từ này nói về chủ ý, còn đoạn đang xét kết quả: bệnh vẫn nhiều như trước.
+- unprecedented || Đoạn so tỉ lệ bệnh trước và sau, không bàn đến việc đây có phải lần đầu.
+E Bệnh vẫn "at about the same rate" → về mặt chống bệnh, chúng hầu như VÔ HIỆU (ineffectual).
+#WIC X
+P The novelist's letters have now been published in full, and reviewers have been quick to say that they ruin her. She is mean about her friends, she lies to her publisher about a cold, and she borrows money with no sign of meaning to return it. I confess that I like her better. The saint whom her family gave us in the one-volume edition had never had a thought that could not be read aloud at breakfast. It was impossible to imagine such a person writing those novels. The woman in these letters could have done it before lunch. What the reviewers call an exposure seems to me a ______.
++ vindication
+- betrayal || Người viết "like her better" sau khi đọc thư, nên không coi việc in thư là phản bội.
+- curiosity || Người viết khẳng định thư giải thích được tài viết của bà, không chỉ coi là chuyện lạ.
+- repetition || Bản thư đầy đủ cho thấy một con người khác hẳn bản một tập, không lặp lại gì.
+E Nhà phê bình: lá thư làm bà mất mặt. Người viết: thư cho thấy bà ĐÚNG là người viết nổi những cuốn ấy → minh oan (vindication).
+K Từ cần điền đối lập với "exposure" (lột mặt nạ). Hỏi: với người viết, thư làm bà xấu đi hay làm bà đáng tin hơn?
+#WIC X
+P When the committee that runs the chess club met to discuss the noise, everyone agreed that something had to be done, and someone proposed a rule. An hour later, the rule had been given an exception for tournaments, another for beginners, and a third for members over seventy. It was adopted without a single vote against it. The secretary, who has served for thirty years, wrote it in the book and went home satisfied. He has observed that nothing keeps things as they are so well as a reform to which nobody can ______.
++ object
+- contribute || Ai cũng góp thêm một ngoại lệ vào quy định, nên "không ai góp được" là sai.
+- refer || Quy định được ghi vào sổ, ai cũng có thể mở ra nhắc tới; vấn đề không nằm ở đó.
+- belong || Người ta thuộc về câu lạc bộ, không thuộc về một quy định.
+E "without a single vote against it": thêm ngoại lệ cho tới khi không ai PHẢN ĐỐI, và quy định không còn đổi được gì.
+K Tìm cụm trong bài diễn đạt lại chỗ trống: "adopted without a single vote against it" = nobody objected.
+#WIC X
+P An exoplanet is almost never seen. What astronomers have is a star that dims by one part in a hundred every few days, or that sways a little, as a heavy man sways when a child runs around him holding his hand. From these signs, they work out the size of the planet, its weight, and the length of its year, and from these in turn they draw a picture, with blue seas and a cloud or two, that goes out to the newspapers. The seas are the artist's. The astronomers wince, but they do not complain very loudly. They have learned that the public will pay for the inference only if it is allowed to ______ the illustration.
++ enjoy
+- mistrust || Nếu công chúng nghi ngờ bức tranh thì nó đâu giúp các nhà thiên văn có tiền.
+- correct || Người nhăn mặt vì bức tranh sai là nhà thiên văn, không phải công chúng.
+- forgo || "forgo" là chịu không có. Đoạn nói ngược lại: phải cho công chúng có bức tranh đó.
+E Các nhà thiên văn nhăn mặt nhưng không than to, vì công chúng trả tiền cho nghiên cứu với điều kiện được THÍCH THÚ với tranh minh họa.
+K Câu cuối giải thích vì sao họ "do not complain very loudly": họ cần bức tranh. Thử từng từ xem từ nào cho ra lý do ấy.
+#TSP H
+P The following text is from Gustave Flaubert's 1856 novel "Madame Bovary," translated by Eleanor Marx-Aveling. Emma has recently married Charles, a country doctor. Charles's conversation was commonplace as a street pavement, and everyone's ideas trooped through it in their everyday garb, without exciting emotion, laughter, or thought. He had never had the curiosity, he said, while he lived at Rouen, to go to the theatre to see the actors from Paris.
+Q Which choice best states the main purpose of the text?
++ To portray a man whose talk offers nothing that is his own or that stirs anyone
+- To portray a man who hides his true opinions because he fears that others will laugh || Đoạn nói lời ông không gây cười và không có ý gì riêng, chứ không nói ông giấu ý.
+- To suggest that a man has been made dull by spending too many years in the city || Ở thành phố ông còn không đi xem hát; thành phố không phải nguyên nhân.
+- To contrast a man's ordinary clothes with the unusual ideas that he likes to discuss || "everyday garb" là hình ảnh nói về ý tưởng tầm thường, không nói về quần áo của ông.
+E "everyone's ideas trooped through it" = toàn ý của người khác; "without exciting emotion" = không khơi gợi gì cho ai.
+#TSP X
+P Companies like to say that they began in a garage or a kitchen, and people who write about business learn to smile. So when a maker of running shoes told how its founder, a coach named Bill Bowerman, had poured liquid rubber into the family waffle iron in 1971 in order to make a sole that would grip, I put the tale with the others. **In 2010, his family dug up the waffle iron.** It had been in a rubbish pit behind the house, rusted through. This does not prove that no one else had had the idea, or that the shoes were as good as the advertisements said. But I have been slower since then to call a story false merely because it is the kind that people make up.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It reports a discovery that leads the author to question a habit of disbelief, though not to accept every claim that was made.
+- It reports a discovery that confirms the whole of the company's story and leads the author to trust other companies as well. || Câu sau ghi rõ "This does not prove..."; tác giả chỉ bớt vội bác bỏ, không tin hết.
+- It reports a discovery that the author dismisses, since a rusted iron cannot show when or why it was thrown away. || Tác giả thay đổi cách nghĩ vì chiếc khuôn, nên không gạt nó đi.
+- It reports a discovery that explains why so many companies like to say that they began in a garage or a kitchen. || Đoạn không giải thích vì sao các công ty thích kể chuyện như vậy.
+E Trước: tác giả xếp chuyện này vào loại bịa. Sau: khuôn bánh có thật → tác giả BỚT VỘI bác bỏ, nhưng vẫn giữ chừng mực.
+K Đọc câu sau câu in đậm: "This does not prove..." rồi "But I have been slower...". Đáp án phải có cả hai vế: có đổi ý, và đổi ý có giới hạn.
+#CTC X
+P1 The great dinosaurs, like crocodiles, hatched from eggs and received little care. Parents that weighed thirty tons could hardly have sat on a nest without crushing it, and they could not have fed a hatchling the size of a goose. The young of such animals must have been left to themselves from the first day.
+P2 In Montana, nests have been found in which the baby dinosaurs were a meter long and had worn teeth, although their leg bones were still too soft for them to have walked far. Somebody had been bringing them food. These were duck-billed dinosaurs and not the giants, it is true. But it should make us slow to say what a dinosaur could not have done on the ground that we cannot picture it.
+Q Based on the texts, how would the author of Text 2 most likely characterize the argument in Text 1?
++ It treats a difficulty in imagining parental care as if it were evidence against it.
+- It overlooks nests of the giant dinosaurs in which the young had clearly been fed. || Text 2 nói rõ các tổ này là của khủng long mỏ vịt, "not the giants".
+- It is wrong to suppose that parents of great weight would have crushed their eggs. || Text 2 không bàn về việc khủng long khổng lồ có làm vỡ trứng hay không.
+- It relies on a comparison with crocodiles, which in fact take good care of their young. || Text 2 không nhắc đến cá sấu, dù chi tiết này nghe rất hợp lý ngoài đời.
+E Câu chốt Text 2: đừng nói khủng long "could not have done" gì chỉ vì "we cannot picture it" → lỗi của Text 1 là lấy KHÓ HÌNH DUNG làm BẰNG CHỨNG.
+K Text 2 tự nhận tổ này không phải của loài khổng lồ. Vậy phản bác không nhắm vào sự kiện mà nhắm vào CÁCH LẬP LUẬN.
+#CID H
+P The following text is from John Ruskin's 1856 work "Modern Painters." The greatest thing a human soul ever does in this world is to see something, and tell what it saw in a plain way. Hundreds of people can talk for one who can think, but thousands can think for one who can see. To see clearly is poetry, prophecy, and religion,—all in one.
+Q According to the text, what does Ruskin think of the ability to see clearly?
++ It is even less common among people than the ability to think.
+- It is of little use to people who cannot also think. || Ruskin đặt việc nhìn lên cao nhất, không coi nó phụ thuộc vào việc nghĩ.
+- It is found chiefly in people who have little to say. || Ông không nói người biết nhìn thì ít lời; ông khen việc nhìn rồi kể lại.
+- It is lost when a person tries to describe what was seen. || Ngược lại, "tell what it saw in a plain way" là một phần của điều vĩ đại nhất.
+E Trăm người biết nói mới có một người biết nghĩ; NGHÌN người biết nghĩ mới có một người biết nhìn → nhìn HIẾM hơn nghĩ.
+#CID X
+P A friend of mine restores old maps, and she is asked every week to remove the sea monsters' later companions: the coffee rings, the tax sums, and the child's drawing of a horse in the middle of France. She can do it. She generally refuses. An owner who wants a map as it left the printer, she says, should buy a copy, which will be cleaner and will cost less. What has come down to us is not the sheet that somebody printed in 1610 but the sheet to which four hundred years have happened. She mends tears, because a tear will go on tearing. A coffee ring has done all that it is going to do.
+Q Based on the text, how does the restorer decide whether to treat a mark of age?
++ She asks whether it will cause further harm if it is left alone.
+- She asks whether it was made before or after the map was printed. || Mọi vết đều có sau khi in, mà bà vá vết rách và để lại vết cà phê.
+- She asks whether the owner would be satisfied with a clean copy. || Bà khuyên mua bản sao để từ chối, không dùng điều đó để phân loại các vết.
+- She asks whether it was left by someone who mattered to history. || Bức vẽ của một đứa trẻ vẫn được giữ, nên người để lại vết không phải tiêu chuẩn.
+E Vá vết rách vì nó "will go on tearing"; để vết cà phê vì nó "has done all that it is going to do" → tiêu chuẩn: còn GÂY HẠI TIẾP không.
+K Hai câu cuối là cặp đối chiếu. Hỏi vết rách khác vết cà phê ở điểm nào, đó chính là tiêu chuẩn của bà.
+#COT X
+P Tuataras, reptiles that survive only in New Zealand, hatch as males when the nest is warm and as females when it is cool. In a small population on one island, males now far outnumber females. Ecologist Moana Reid blames a warming climate. Her colleague Peter Lunt is not persuaded. He points out that females, which spend weeks digging nests in the open, are more easily caught by gulls, and he thinks that as many females hatch there as ever.
+Q Which finding, if true, would most strongly favor Reid's explanation over Lunt's?
++ Among hatchlings collected on the day they left the nest, males outnumbered females to a greater degree than in collections made there fifty years earlier.
+- Among adults that were marked and followed for five years, females were twice as likely as males to be killed while they were in the open. || Con cái trưởng thành bị bắt nhiều hơn là điều Lunt nói, nên ủng hộ Lunt.
+- Among adults on a cooler island that has no gulls, males and females were found in equal numbers and lived for about equally long. || Đảo này vừa mát hơn vừa không có mòng biển, nên không tách được hai cách giải thích.
+- Among nests measured over the past fifty years, those dug in open ground were warmer on average than those dug in the shade of trees. || So chỗ nắng với chỗ râm, không cho biết tỉ lệ đực cái lúc nở có thay đổi không.
+E Hai người khác nhau ở chỗ lệch xảy ra KHI NÀO: lúc nở (Reid) hay về sau (Lunt). Phải đếm ngay lúc NỞ và so với trước đây.
+K Viết ra dự đoán của từng người về con mới nở: Reid nói đực nhiều hơn xưa, Lunt nói vẫn như xưa. Chỉ một đáp án đo đúng chỗ đó.
+#COT H
+P "The Pulley" is a 1633 poem by George Herbert in which God gives one blessing after another to the first man. A student claims that, in the poem, God holds back the blessing of rest because a person who had everything might value the gifts above the giver.
+Q Which quotation from "The Pulley" most effectively illustrates the student's claim?
++ "'For if I should,' said he, / 'Bestow this jewel also on my creature, / He would adore my gifts instead of me,'"
+- "When God at first made man, / Having a glass of blessings standing by, / 'Let us,' said he, 'pour on him all we can;'" || Đây là lúc Chúa hào phóng ban mọi thứ, chưa giữ lại gì.
+- "So strength first made a way; / Then beauty flow'd, then wisdom, honour, pleasure;" || Chỉ liệt kê các phúc lành đã ban, không nêu lý do giữ lại thứ cuối.
+- "Yet let him keep the rest, / But keep them with repining restlessness;" || Nói hậu quả là con người không yên, chưa nói vì sao Chúa giữ lại sự nghỉ ngơi.
+E Claim có LÝ DO: quý món quà hơn người tặng = "adore my gifts instead of me".
+#COQ X
+P An airline wanted passengers to board faster. In place of its old system, in which rows were called from back to front, it tried letting people sit wherever they liked. Boarding took less time, and the airline was ready to adopt the change. An analyst objected that the trial flights had also carried fewer passengers with large bags, which slow everyone down. She did not conclude that the new system was useless. She concluded that it did save time, but much less than the airline believed, since ______
+T Average Boarding Time in Minutes
+R Passengers with large bags | Rows called back to front | Sit anywhere | Share of old flights | Share of trial flights
+R Few | 18 | 17 | 30% | 80%
+R Many | 29 | 27 | 70% | 20%
+R All flights | 25.7 | 19 | 100% | 100%
+Q Which choice most effectively uses data from the table to complete the statement?
++ the average fell by 6.7 minutes overall but by only 1 or 2 minutes when flights with similar numbers of large bags are compared.
+- the average fell from 25.7 minutes to 19 minutes, and it was lower under the new system whether passengers had few large bags or many. || Nói cách mới nhanh hơn, nhưng không cho thấy mức tiết kiệm nhỏ hơn hãng tưởng.
+- flights with many large bags took 10 or 11 minutes longer to board than flights with few, no matter which of the two systems was used. || Chỉ cho thấy hành lý làm chậm, không cho biết cách mới tiết kiệm bao nhiêu.
+- 80 percent of the trial flights had few large bags, and such flights took only 17 minutes to board when passengers sat anywhere they liked. || Giải thích một phần lý do nhanh, nhưng không so cách cũ với cách mới trong cùng điều kiện.
+E Kết luận có hai vế: CÓ tiết kiệm (1–2 phút) nhưng ÍT HƠN hãng tưởng (6,7 phút). So cùng nhóm hành lý: 18→17, 29→27.
+K Hãng tin vào dòng "All flights". Muốn kiểm tra, phải so hai cách trong CÙNG một dòng hành lý rồi đặt cạnh con số chung.
+#INF H
+P Two neighboring towns both had a problem with litter. The first put up signs saying that thousands of people dropped trash in its park every month and that this had to stop. The second put up signs saying that most visitors took their trash home. Both statements were true. Within a few weeks, there was less litter in the second town's park and, to the surprise of the council, more of it in the first's. Visitors had read the first town's sign as a warning only in part. They had also learned from it that ______
+Q Which choice most logically completes the text?
++ dropping trash there was a thing that many people did.
+- the park would soon have to be closed to the public. || Biển không nói gì đến việc đóng cửa công viên.
+- people who dropped trash there would be punished. || Nếu nghĩ sẽ bị phạt thì rác phải giảm chứ không tăng.
+- visitors to the other town's park took their trash home. || Thông tin đó nằm trên biển của thị trấn kia, không phải biển thứ nhất.
+E Biển viết "thousands of people dropped trash" → người đọc hiểu việc xả rác ở đây là CHUYỆN THƯỜNG → rác tăng.
+#INF X
+P In the 1950s, a historian collected the last words of four hundred famous people and noticed how good they were. They were brief, they summed up a life, and hardly any of them concerned a glass of water. He supposed at first that great people die well. Then he compared the accounts of those whose deaths had been written down on the day by a doctor with those whose deaths had been described years afterward by an admirer. In the doctors' notes, people asked what time it was, or for a window to be opened, or said nothing that could be made out. The historian did not decide that the admirers had been lying. Most of them, he thought, had simply done for the dying what we all do for a story that we tell often, and the fine last words were evidence less of how the great had died than of ______
+Q Which choice most logically completes the text?
++ what those who remembered them had wished to hear.
+- how carefully their doctors had written down their words. || Sổ của bác sĩ ghi những lời tầm thường; lời hay lại nằm trong chuyện kể của người hâm mộ.
+- how much they had feared that they would be forgotten. || Đoạn không nói gì về tâm trạng của người sắp mất.
+- what other great people had said before they died. || Không có chi tiết nào nói lời trăng trối được chép từ người khác.
+E Lời hay chỉ có trong lời kể MUỘN của người hâm mộ, được gọt giũa qua nhiều lần kể → nó cho biết NGƯỜI KỂ muốn nghe gì.
+K "evidence less of X than of Y": X là người chết, Y phải nói về người kể lại. Loại mọi đáp án vẫn nói về người chết.
+#BOU H
+P A syringe, a boiled pin, and a great deal of patience were all that Alexander Wood had when he began, in 1853, to put drugs under the skin. His invention was copied at once in France; in ______ it was praised as a cure for nearly every pain; and, before long, in America.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ Germany, where
+- Germany; where || Dấu chấm phẩy cắt mệnh đề "where it was praised" khỏi Germany và phá chuỗi.
+- Germany where, || Dấu phẩy phải đứng trước "where", không đứng sau nó.
+- Germany where || Mệnh đề bổ sung cho tên riêng "Germany" cần dấu phẩy phía trước.
+E Chuỗi nơi chốn có dấu phẩy bên trong nên ngăn bằng chấm phẩy; "where it was praised..." bổ sung cho Germany → dấu PHẨY trước "where".
+#BOU H
+P Mahjong players in the 1920s, when the game first came to the United States, could not agree on how it should be scored. Each maker sold the tiles with a rule book of its own. The National Mah Jongg League was founded in New York in 1937 to settle the ______ it prints a new card of winning hands every year, and players who own last year's card must buy another.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ matter;
+- matter, || Hai mệnh đề độc lập chỉ cách nhau dấu phẩy là lỗi comma splice.
+- matter, and, || Dấu phẩy thừa sau "and" tách liên từ khỏi mệnh đề đi liền sau nó.
+- matter || Không có dấu câu giữa hai mệnh đề độc lập, thành câu run-on.
+E Hai mệnh đề độc lập, liên quan chặt chẽ, không có liên từ → dấu CHẤM PHẨY.
+#BOU X
+P A neutron star is what remains when a giant star collapses. It is about as wide as a city and heavier than the sun, and a spoonful of it would weigh as much as a mountain. What holds it up against its own weight is not heat, as in an ordinary ______ the refusal of neutrons to be pressed any closer together.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ star, but
+- star; but || Phần sau "but" chỉ là cụm danh từ "the refusal of neutrons...", nên chấm phẩy sai.
+- star but || Cụm chen "as in an ordinary star" mở bằng dấu phẩy nên phải đóng bằng dấu phẩy.
+- star. But || Tách câu thì phần sau không có động từ chính, thành câu cụt.
+E Bỏ cụm chen ", as in an ordinary star," → "is not heat but the refusal of neutrons": cấu trúc NOT A BUT B.
+K Xóa thử phần giữa hai dấu phẩy. Nếu câu còn lại đọc trơn "not heat but the refusal" thì cần đúng hai dấu phẩy quanh phần bị xóa.
+#BOU X
+P By 1900, astronomers had photographs of two famous nebulas and were quarreling about one of them. The one in Orion was plainly a cloud of gas. The ______ whether the one in Andromeda was a nearby cloud as well or a far-off city of stars was not settled until 1924, when Edwin Hubble found a way to measure how far away it was.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ question of
+- question, of || Dấu phẩy cắt "question" khỏi "of whether", trong khi cụm này xác định câu hỏi nào.
+- question of, || Dấu phẩy tách giới từ "of" khỏi mệnh đề "whether..." đi liền sau nó.
+- question: of || Trước dấu hai chấm phải là câu đủ, mà "The question" mới là chủ ngữ.
+E "The question of whether... was not settled": giới từ "of" nối thẳng với mệnh đề "whether", không chen dấu.
+K Tìm động từ chính: "was not settled". Mọi thứ trước nó là một chủ ngữ dài; đừng để dấu lẻ cắt vào chủ ngữ.
+#FSS H
+P The caracal, a wild cat with black tufts on its ears, was once trained in Persia to catch birds for the court. It can leap three meters straight up. Among the accounts that visitors to the court have left ______ one of a cat that was set loose among pigeons and struck down nine or ten before the rest could rise.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ is
+- are || Chủ ngữ đứng SAU động từ là "one of a cat", số ít, không phải "accounts".
+- being || "being" không phải động từ chia thì, nên câu sẽ thiếu động từ chính.
+- have been || Chủ ngữ "one" là số ít, không đi với "have".
+E Đảo ngữ: "Among the accounts... IS ONE of a cat" = One of a cat is among the accounts.
+#FSS X
+P Long dismissed by scholars as a clumsy forgery, ______ A schoolteacher in Devon had bought the small ivory box at a sale in 1961 and kept her pins in it. In 1998, a scholar showed that the strange spellings in its inscription, which had been taken for a forger's mistakes, were those of a local dialect that no forger of the time could have known.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ the box turned out to be genuine.
+- scholars now accept that the box is genuine. || Cụm đầu "dismissed by scholars" tả vật bị bác, nên chủ ngữ không thể là "scholars".
+- it was a scholar who showed that the box was genuine. || Cụm đầu phải tả cái hộp, nhưng chủ ngữ thật ở đây là một học giả.
+- the age of the box was found to be genuine. || Thứ bị coi là đồ giả là cái hộp, không phải tuổi của nó.
+E "Long dismissed... as a clumsy forgery" tả CÁI HỘP → ngay sau dấu phẩy phải là "the box".
+K Hỏi: cái gì từng bị coi là đồ giả? Chỉ có một câu trả lời, và nó phải đứng ngay sau dấu phẩy. Cẩn thận với "the age of the box".
+#FSS H
+P A watermill does not need a river that is large, only one that falls. In the hills of eastern Kentucky, where streams were narrow and steep, farmers built mills so small that one person could run them. Neither the millstones nor the wooden wheel that turned them ______ made by a specialist; neighbors cut both from what the hillside offered.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ was
+- were || Với "neither... nor", động từ theo danh từ gần hơn: "the wooden wheel", số ít.
+- have been || Danh từ gần động từ là "wheel", số ít, nên không dùng "have".
+- being || "being" không phải động từ chia thì, nên mệnh đề trước dấu chấm phẩy bị cụt.
+E Neither A nor B: động từ khớp với B gần nhất, "the wooden WHEEL... WAS made".
+#TRA H
+P Crutches have hardly changed in five thousand years. An Egyptian carving from about 2800 BCE shows a man leaning on one that could be sold in a drugstore today. This is not because nobody has tried to improve them. Patents for folding, spring-loaded, and wheeled crutches fill several boxes in the archive. ______ nearly every one of these inventions solved some small trouble by adding weight, and weight is the one thing that a person who walks on his arms cannot afford.
+Q Which choice completes the text with the most logical transition?
++ The difficulty is that
+- The result is that || Việc nặng thêm là nguyên nhân các sáng chế thất bại, không phải kết quả của việc có nhiều bằng.
+- It is fortunate that || Sáng chế làm nạng nặng thêm là điều không hay cho người dùng.
+- It was once thought that || Câu nêu lý do thật, không nêu một niềm tin cũ đã bị bác.
+E "not because nobody has tried" → đã thử nhiều, NHƯNG vướng ở chỗ nào? → "The difficulty is that" mở ra lý do.
+#TRA X
+P A bingo hall in our town has closed, and the newspaper has printed a good many letters about the loss of a tradition. The writers are sincere. I went there on its last night, out of a sense of duty, and counted eleven players. Two of them told me that the hall had been empty for years. None of the people who had written to the newspaper was there. ______ a tradition may be dearest to those who are glad that somebody else is keeping it up.
+Q Which choice completes the text with the most logical transition?
++ Not for the first time, I reflected that
+- To everyone's relief, I announced that || Người viết chỉ quan sát rồi nghĩ; không có ai nhẹ nhõm và không có lời công bố.
+- Against my own experience, I insisted that || Câu cuối rút ra từ chính điều ông vừa thấy, không trái với trải nghiệm của ông.
+- In the end, the writers agreed that || Những người viết thư không đến và không thừa nhận điều gì; đây là suy nghĩ của riêng tác giả.
+E Người viết thư thương tiếc mà không đến → rút ra một NHẬN XÉT chung: "I reflected that".
+K Câu cuối là lời ngẫm nghĩ rút từ cảnh vừa tả. Loại các cụm có thái độ hoặc mốc thời gian mà đoạn không hề nhắc.
+#TRA H
+P Sputnik did almost nothing. It was a polished ball with four antennas, and it sent out a beep. It took no pictures and measured very little. But for three weeks in 1957, anyone with a cheap radio could hear it pass overhead, and people stood in their gardens in the dark to listen. Engineers had wanted to wait a year and launch something more useful. ______ it is the beep that is remembered, and hardly anyone can name the larger satellite that followed.
+Q Which choice completes the text with the most logical transition?
++ As it turned out,
+- On that condition, || Không có điều kiện nào được đặt ra trong các câu trước.
+- For that purpose, || Tiếng bíp được nhớ không phải là mục đích của các kỹ sư.
+- By the same logic, || Câu cuối cho thấy điều ngược với suy nghĩ của các kỹ sư, không theo cùng lý lẽ.
+E Kỹ sư muốn đợi làm thứ hữu ích hơn; nhưng RỐT CUỘC thứ được nhớ lại là tiếng bíp → "As it turned out".
+#SYN H
+N Leeuwenhoek, a cloth merchant in Delft, made tiny microscopes in the 1670s.
+N He reported that he had seen living creatures in a drop of water.
+N Members of the Royal Society in London could not see them with their own instruments.
+N In 1677, Robert Hooke built a stronger microscope and saw the creatures.
+N Leeuwenhoek had refused to tell the Society how his best lenses were made.
+Q The student wants to explain why the members of the Royal Society at first had reason to doubt Leeuwenhoek's report. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The members of the Society could not see the creatures with their own instruments, and Leeuwenhoek would not tell them how his best lenses were made.
+- Leeuwenhoek, a cloth merchant in Delft, reported in the 1670s that he had seen living creatures in a drop of water with a tiny microscope. || Chỉ thuật lại báo cáo, không nêu lý do nghi ngờ nào.
+- After Robert Hooke built a stronger microscope in 1677, the creatures that Leeuwenhoek had reported seeing could be seen in London as well. || Đây là lúc hết nghi ngờ, không phải lý do nghi ngờ ban đầu.
+- Although Leeuwenhoek was only a cloth merchant, he made microscopes in the 1670s that were stronger than those of the Royal Society in London. || Nói kính của ông tốt hơn, tức là lý do nên tin, không phải nên ngờ.
+E "had reason to doubt" → tự họ KHÔNG THẤY được, và ông KHÔNG CHỈ cách làm kính nên không ai kiểm tra nổi.
+#SYN X
+N Many people believe that Viking warriors wore helmets with horns.
+N No horned helmet has ever been found in a Viking grave.
+N Two horned helmets were found in a bog at Veksø, Denmark, in 1942; they were made about 1,700 years before the Viking Age.
+N In 1876, the costume designer Carl Emil Doepler gave horned helmets to characters in an opera by Richard Wagner.
+N Pictures of Vikings with horned helmets became common in the years after the opera was performed.
+Q The student wants to account for the popular belief while making clear that it is mistaken. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ No Viking grave has yielded a horned helmet; the image spread after Carl Emil Doepler's costumes for an opera by Wagner in 1876.
+- No horned helmet has ever been found in a Viking grave, although two that are far older than the Viking Age were found in a bog at Veksø, Denmark, in 1942. || Cho thấy niềm tin sai, nhưng không giải thích nó từ đâu ra.
+- Pictures of Vikings in horned helmets became common after 1876, when Carl Emil Doepler gave such helmets to characters in an opera by Richard Wagner. || Giải thích nguồn gốc hình ảnh, nhưng không nói rõ rằng nó sai.
+- The belief that Viking warriors wore helmets with horns may come from the two helmets that were found in a bog at Veksø, Denmark, which are 1,700 years older. || Mũ Veksø tìm thấy năm 1942, sau khi hình ảnh đã phổ biến, nên không thể là nguồn gốc.
+E Cần HAI việc: nói rõ là SAI (không ngôi mộ nào có) và cho biết niềm tin TỪ ĐÂU (trang phục opera 1876).
+K Gạch hai cụm trong đề: "account for" (từ đâu) và "mistaken" (sai). Đáp án nào chỉ làm một việc thì loại.

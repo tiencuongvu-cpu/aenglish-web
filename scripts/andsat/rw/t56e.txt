@@ -1,0 +1,225 @@
+#WIC M
+P In 1869, workers who were digging a well in Cardiff, New York, uncovered a man of stone ten feet long. Crowds paid fifty cents each to look at him. Ministers preached about the giants in the Bible. Within a few months, a cigar maker named George Hull admitted that he had ordered the figure from a stonecutter in Chicago and had buried it himself. The admission did surprisingly little harm to business. People who knew perfectly well that the giant was ______ still stood in line to see it.
++ fake
+- heavy || Ai nhìn cũng biết tượng đá nặng; lời thú nhận không liên quan đến cân nặng.
+- ancient || Lời thú nhận cho biết điều ngược lại: tượng mới được đặt làm.
+- missing || Người ta xếp hàng để XEM nó, nên nó không thể đang mất.
+E Hull nhận đã đặt thợ làm rồi tự chôn → người ta biết rõ nó là ĐỒ GIẢ (fake) mà vẫn đến xem.
+#WIC M
+P A web page that asks you to copy some crooked letters is trying to find out whether you are a person or a program. The test worked well when it was invented. Programs then could not read letters that had been bent or crossed out, and people could. Now the best programs read them more accurately than people do. Some sites therefore look instead at how the mouse moves on its way to the box. A hand hesitates and drifts; a program goes straight there. What gives the human being away is no longer skill but ______.
++ clumsiness
+- honesty || Trang web không kiểm tra người dùng có nói thật không, chỉ xem cách chuột di chuyển.
+- curiosity || Chuột đi lệch vì tay người không đều, không phải vì người đó tò mò.
+- impatience || "hesitates" là ngập ngừng, chậm lại, trái với nôn nóng.
+E Tay người "hesitates and drifts" → dấu hiệu của con người giờ là sự VỤNG VỀ (clumsiness), không phải tài đọc chữ.
+#WIC H
+P Weevils in the jungles of New Guinea are so hard that an entomologist who wants to put a pin through one must first drill a hole. Engineers who study strong, light materials have cut up the wing covers and found layers of fiber, each turned a little from the one below, like plywood. The insects did not develop this armor against entomologists. Birds and lizards that bite a weevil usually drop it and do not try again. To an animal that has to swallow its food whole, a meal that cannot be crushed is simply not ______.
++ worthwhile
+- visible || Chim và thằn lằn cắn được nó nghĩa là đã nhìn thấy nó.
+- familiar || Con vật bỏ cuộc vì độ cứng, không phải vì thấy món này lạ.
+- dangerous || "not dangerous" là không nguy hiểm, không giải thích được vì sao chúng nhả ra.
+E Cắn thử rồi nhả, "do not try again" → bữa ăn không nghiền được thì KHÔNG ĐÁNG công (not worthwhile).
+#WIC H
+P The Swedish parliament appointed its first ombudsman in 1809 to hear the complaints of citizens against officials. He could not give orders, and he could not change a decision. He could only ask questions, read any file that he liked, and publish what he found. It may seem surprising that an office with so little power has been copied by more than a hundred countries. But officials who know that a file may be read tend to write it with more care. The ombudsman's influence, in other words, is largely ______.
++ preventive
+- imaginary || Viên chức viết hồ sơ cẩn thận hơn, tức là ảnh hưởng có thật.
+- temporary || Chức này có từ năm 1809 và được hơn trăm nước làm theo, không phải nhất thời.
+- excessive || Đoạn nhấn mạnh ông có RẤT ÍT quyền, không phải quá nhiều.
+E Viên chức biết có thể bị xem hồ sơ nên làm cẩn thận TỪ TRƯỚC → ảnh hưởng chủ yếu là NGĂN NGỪA (preventive).
+#WIC H
+P Most of what is scratched on the walls of an old prison is names and dates, and a visitor soon stops reading. In one cell of the Tower of London, however, a man who was kept there in 1561 cut a large and beautiful globe of the stars, with every line in its place and the day on which he finished. He had been accused of magic. He said that he was ill and had only wanted to pass the time. His judges, looking at so much astronomy on the wall, may have found the work less an amusement than a ______.
++ confession
+- decoration || Đẹp thì có, nhưng với quan tòa đang buộc tội làm phép thì điều đáng chú ý là bằng chứng.
+- mistake || Quả cầu khắc đúng từng đường, và không ai trong đoạn nói nó sai.
+- complaint || Trên tường không có lời than phiền nào, chỉ có hình thiên cầu.
+E Bị buộc tội phù thủy mà lại khắc hình thiên văn lên tường → quan tòa có thể coi đó như LỜI THÚ TỘI (confession).
+#TSP M
+P The following text is from Bret Harte's 1868 story "The Luck of Roaring Camp." There was commotion in Roaring Camp. It could not have been a fight, for in 1850 that was not novel enough to have called together the entire settlement. The ditches and claims were not only deserted, but "Tuttle's grocery" had contributed its gamblers.
+Q Which choice best states the main purpose of the text?
++ To suggest that something out of the ordinary has happened in a rough place
+- To explain how a fight in a mining camp drew all of the people who lived there || Đoạn nói rõ đó "could not have been a fight".
+- To complain that the people of a mining camp spend too much time on gambling || Việc dân cờ bạc cũng bỏ bàn ra xem chỉ để cho thấy chuyện lạ cỡ nào, không phải lời chê.
+- To describe the ordinary working day of the people who live in a mining camp || Hầm mỏ bỏ trống, dân cờ bạc bỏ bàn: đây không phải ngày thường.
+E Đánh nhau ở đây là chuyện cũ, không đủ để cả trại kéo ra → phải có chuyện KHÁC THƯỜNG ở một nơi DỮ DẰN.
+#TSP H
+P A cuckoo clock has two small bellows inside, like those of an organ, and each blows through a pipe of its own. Two notes are all it has. **Mozart's father, who wrote a whole book on how to play the violin, could not have said more with two.** When the first note is high and the second lower, a listener hears a bird; when they are turned around, he hears nothing at all, or a door that needs oil. Clockmakers in the Black Forest tried larks and roosters before they settled on the one bird whose song was within their means.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It uses a humorous comparison to stress how well the clock does with the little that it has.
+- It names an authority whose book taught the clockmakers of the Black Forest how to choose their notes. || Sách của cha Mozart dạy chơi violin, không dạy thợ làm đồng hồ.
+- It admits that the music of a clock is poor when it is set beside that of a violin. || Câu này khen đồng hồ: bậc thầy cũng không làm hơn được với hai nốt.
+- It suggests that the clock was first made for people who had learned to play an instrument. || Không có chi tiết nào nói khách mua đồng hồ biết chơi nhạc.
+E Nhạc sư nổi tiếng cũng không "said more with two" nốt → cách so sánh HÀI HƯỚC để khen hai nốt của đồng hồ.
+#CTC H
+P1 Sapphires and emeralds that are made in a laboratory have the same atoms in the same order as stones from the ground. No jeweler can tell them apart without a machine. To go on paying ten times as much for the natural stone is to pay for a story, and a buyer who understood this would never do so.
+P2 I have sold both kinds for thirty years, and I always tell my customers which is which. They understand it perfectly. Most who are buying a ring for a wedding still choose the stone that came out of the ground. They know that they are paying for a story. They would like to know what else I think a ring is.
+Q Based on the texts, how would the author of Text 2 most likely respond to the final claim in Text 1?
++ By saying that many buyers who understand the difference choose the natural stone because of its story
+- By saying that buyers would choose stones from a laboratory if jewelers told them which were which || Người bán này luôn nói rõ, mà đa số khách vẫn chọn đá tự nhiên.
+- By saying that natural stones have qualities that a machine in a laboratory is not able to measure || Text 2 không nêu phẩm chất vật lý nào; khách trả tiền cho câu chuyện.
+- By saying that few buyers understand the difference, although a jeweler has explained it to them || Text 2 viết ngược lại: "They understand it perfectly."
+E Text 1: hiểu rồi thì sẽ không mua. Text 2: họ HIỂU và VẪN mua, vì với chiếc nhẫn cưới thì câu chuyện mới là thứ đáng tiền.
+#CID M
+P The following text is from Booth Tarkington's 1914 novel "Penrod." Penrod sat morosely upon the back fence and gazed with envy at Duke, his wistful dog. A bitter soul dominated the various curved and angular surfaces known by a careless world as the face of Penrod Schofield. Except in solitude, that face was almost always cryptic and emotionless; for Penrod had come into his twelfth year wearing an expression carefully trained to be inscrutable.
+Q According to the text, what does Penrod usually do when other people are present?
++ He takes care that his face does not show what he feels.
+- He looks at his dog so that he will not have to talk. || Cậu nhìn con chó lúc ngồi một mình trên hàng rào, không phải để tránh nói chuyện.
+- He complains to them about how hard his life has been. || Mặt cậu "cryptic", khó đoán, nên cậu không than thở với ai.
+- He pretends to be older than he is so that they respect him. || Đoạn cho biết cậu vào tuổi mười hai, không nói cậu giả làm người lớn.
+E "Except in solitude" = trừ lúc ở một mình → khi có người, mặt cậu "carefully trained to be inscrutable": GIẤU cảm xúc.
+#CID H
+P In 1917, two cousins in the English village of Cottingley, Elsie Wright and Frances Griffiths, borrowed a camera and came back with a photograph of Frances among dancing fairies. Arthur Conan Doyle, who had created the most skeptical detective in fiction, wrote a book to defend it. The girls had cut the fairies out of paper and had stood them up with hatpins. They did not say so for more than sixty years. When they were asked why they had kept silent for so long, they answered that it had begun as a joke on the family, and that after a famous man had believed it they had been too embarrassed, on his account, to speak.
+Q According to the text, why did the cousins not admit sooner what they had done?
++ They did not want to make a famous man look foolish.
+- They were afraid that the village would punish them. || Không có chữ nào về hình phạt hay về phản ứng của dân làng.
+- They had come to believe that the fairies were real. || Chính hai cô cắt tiên bằng giấy và dựng lên bằng kim ghim mũ.
+- They hoped to earn money from the photograph first. || Đoạn không nhắc đến tiền bạc; họ nói nó bắt đầu như một trò đùa.
+E "too embarrassed, ON HIS ACCOUNT" = ngại thay cho ông ấy: một người nổi tiếng đã tin, nói ra thì ông thành trò cười.
+#COT M
+P Gardeners often say that a plant grows better when someone talks to it. Most scientists suppose that the talker simply waters the plant more often. Botanist Irena Kos thinks that there may be something in the belief. She claims that the sound itself matters, since a leaf that is shaken a little by sound waves opens more of the small holes through which it takes in air.
+Q Which finding, if true, would most directly support Kos's claim?
++ Of plants that were given equal amounts of water, those beside a speaker that played a recorded voice grew faster than those beside a silent one.
+- Of plants in the same garden, those whose owners talked to them were watered more often and grew faster than those whose owners did not. || Đây là lời giải thích của số đông: nói chuyện nhiều thì tưới nhiều.
+- Of gardeners who were asked, those who talked to their plants were more likely to say that they enjoyed taking care of a garden. || Nói về niềm vui của người làm vườn, không nói cây lớn ra sao.
+- Of plants that were kept beside a busy road, those with large leaves grew more slowly than those whose leaves were small. || So cỡ lá, không so có âm thanh với không có âm thanh.
+E Phải tưới BẰNG NHAU, chỉ khác có tiếng hay không, và cây có tiếng lớn nhanh hơn → âm thanh tự nó có tác dụng.
+#COT H
+P "The Soldier" is a 1914 poem by Rupert Brooke. In a paper on the poem, a student claims that the speaker imagines his death as a way in which a piece of another country would come to belong to his own.
+Q Which quotation from "The Soldier" most effectively illustrates the student's claim?
++ "That there's some corner of a foreign field / That is for ever England."
+- "A dust whom England bore, shaped, made aware, / Gave, once, her flowers to love, her ways to roam," || Nói nước Anh đã nuôi lớn anh, không nói đất nước khác thuộc về Anh.
+- "Her sights and sounds; dreams happy as her day; / And laughter, learnt of friends; and gentleness," || Liệt kê những kỷ niệm đẹp, không có đất khách nào.
+- "And think, this heart, all evil shed away, / A pulse in the eternal mind, no less" || Nói trái tim hòa vào một tinh thần vĩnh cửu, không nói về đất đai hay quốc gia.
+E Claim: một mảnh nước KHÁC ("a foreign field") trở thành của nước MÌNH ("is for ever England").
+#COQ H
+P A music teacher believed that students who learned to read notes first and only then touched an instrument would play better in the end. He taught one group in that way and another by ear, and he tested both on the same pieces. His colleague looked at the results and agreed with him only in part. Learning to read first did help, she said, but only with music that the students had not seen before, and ______
+T Average Score out of 100 after One Year
+R Task | Notes first | By ear first
+R Playing a new piece from the page | 74 | 51
+R Playing a piece that they had practiced | 80 | 81
+R Playing back a melody that they had heard | 42 | 69
+Q Which choice most effectively uses data from the table to complete the statement?
++ on a piece that they had practiced, the two groups scored almost the same, at 80 and 81.
+- on a new piece that was played from the page, the first group scored 74 and the second 51. || Đây là phần "did help" đã nêu ở trước, không phải phần giới hạn "but only".
+- the first group scored higher on a piece that they had practiced than on a new one, at 80 and 74. || So hai bài trong cùng một nhóm, không so hai cách học.
+- the second group scored 69 when they played back a melody and 51 when they played a new piece. || Cũng chỉ so trong một nhóm, không cho biết đọc nốt trước có giúp gì không.
+E "only with music that the students had not seen before" → phải cho thấy với bài ĐÃ TẬP thì hai nhóm NGANG nhau: 80 và 81.
+#INF H
+P Binoculars were given free to half of the visitors at a bird reserve. Afterward, all of the visitors were asked how many kinds of birds they had seen and were then shown a list and asked to check it. Those with binoculars named more kinds. But they also checked more often a bird that does not live in the reserve at all, and they were surer of their answers. The glasses had shown them more. It seems that they had also made the visitors ______
+Q Which choice most logically completes the text?
++ trust their own judgment more than they should have.
+- pay less attention to the birds that were near them. || Không có dữ liệu nào về chim ở gần hay ở xa.
+- forget the birds that they had seen without the glasses. || Bảng hỏi không tách chim nhìn bằng mắt thường với chim nhìn qua ống nhòm.
+- wish that they knew more about the birds in the reserve. || Họ CHẮC CHẮN hơn về câu trả lời, không tỏ ý muốn học thêm.
+E Đánh dấu cả loài không có ở đó mà lại chắc hơn → ống nhòm khiến họ TỰ TIN QUÁ MỨC.
+#INF H
+P The saw of a sawfish is a long, flat snout with teeth along both sides. It used to be assumed that the fish dug in the sand with it. Saws that are used for digging ought to be worn down at the tip, as the snouts of other digging animals are. In a collection of two hundred saws from adult fish, the tips were nearly as sharp as those of young ones. The teeth along the sides, however, were worn smooth on their front edges. Biologists now think that the saw is mostly used ______
+Q Which choice most logically completes the text?
++ to strike sideways through the water at other fish.
+- to push straight down into the sand at the bottom. || Đào cát thì đầu mũi phải mòn, mà đầu mũi vẫn sắc.
+- by young fish and very seldom by fish that are grown. || Răng hai bên của cá trưởng thành bị mòn, nghĩa là chúng có dùng.
+- to frighten other animals without ever touching them. || Răng bị mòn nhẵn cho thấy cưa có chạm vào vật gì đó.
+E Đầu mũi KHÔNG mòn, răng hai BÊN mòn → cưa được vung SANG NGANG, không cắm xuống.
+#BOU M
+P Mariachi bands did not always wear the silver buttons and wide hats by which they are known today. In the 1800s, they were farm workers in western Mexico who played at weddings in their everyday ______ the suits came later, when bands moved to Mexico City and began to play on the radio and in films.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ clothes;
+- clothes, || Chỉ dấu phẩy giữa hai mệnh đề độc lập là lỗi comma splice.
+- clothes || Không có dấu giữa hai mệnh đề độc lập, thành câu run-on.
+- clothes, when || Thêm "when" làm "the suits came later" thành thời điểm của câu trước, sai nghĩa và sai thứ tự.
+E "they were farm workers..." và "the suits came later..." là HAI mệnh đề độc lập → chấm phẩy.
+#BOU H
+P Argon makes up nearly 1 percent of the air that we breathe, and yet nobody noticed it until 1894. Lord Rayleigh found that nitrogen taken from the air was slightly heavier than nitrogen made in the laboratory. He could have blamed his ______ he spent two years checking them, and then, with William Ramsay, showed that an unknown gas was hiding in the air.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ instruments. Instead,
+- instruments, instead, || Hai dấu phẩy không nối được hai mệnh đề độc lập, nên đây là comma splice.
+- instruments instead, || "instead" bị đẩy về câu trước, và dấu phẩy vẫn để lại comma splice.
+- instruments instead || Không có dấu nào giữa hai mệnh đề độc lập, thành câu run-on.
+E Hai câu độc lập; "Instead," mở câu sau và có dấu phẩy theo sau.
+#BOU M
+P Graffiti cover the walls of Pompeii. Some are advertisements, some are love letters, and a great many are complaints about other graffiti. One ______ wonder, O wall, that you have not fallen down under the weight of so much nonsense," has been found in three different places.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ joke, "I
+- joke "I || Thiếu dấu phẩy mở cụm trích dẫn đồng vị với "joke".
+- joke. "I || Dấu chấm cắt "One joke" khỏi động từ "has been found".
+- joke; "I || Trước dấu chấm phẩy mới có chủ ngữ "One joke", chưa phải câu đủ.
+E Câu trích là tên của "One joke", chen giữa chủ ngữ và "has been found" → cần đủ HAI dấu phẩy, trước và sau.
+#BOU H
+P Reggae took its name from a song of 1968, "Do the Reggay," although the slow, heavy beat was older than the word. Musicians in Kingston have never agreed about where that beat came from. Some say that it was the hot summer of 1966, when dancers could not keep up with fast ______ others, that it was simply a new organ player with a lazy left hand.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ music;
+- music, || Trong câu có dấu phẩy thay cho động từ bị lược ("others, that"), hai vế lớn phải ngăn bằng chấm phẩy.
+- music: || Vế sau không giải thích vế trước; nó đưa ra một ý kiến khác.
+- music || Hai vế "Some say..." và "others, that..." dính liền nhau, không đọc được.
+E "Some say that...; others, [say] that...": động từ bị lược, dấu phẩy thay chỗ "say" → hai vế ngăn bằng CHẤM PHẨY.
+#FSS M
+P Most snakes leave their eggs as soon as they have laid them, but a few kinds of python stay. A female rock python coils around hers for three months. To keep them warm, she leaves them for an hour each morning, lies in the sun until her body is hot, and then ______ to the nest.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ returns
+- returning || Chuỗi "leaves... lies... and then ___" cần động từ chia thì.
+- return || Chủ ngữ "she" là số ít, giống "leaves" và "lies".
+- to return || Động từ nguyên mẫu không song song với "leaves" và "lies".
+E Chuỗi song song: "she LEAVES..., LIES..., and then RETURNS".
+#FSS H
+P Jerry Lawson, whose team built the first video game console with games that could be changed, grew up in Queens, New York, and taught himself electronics by repairing his neighbors' televisions. Before his console went on sale in 1976, a machine ______ only the games that had been wired into it, and a family that was tired of them had to buy another machine.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ played
+- will play || Câu nói về thời trước năm 1976, không dùng thì tương lai.
+- has played || Hiện tại hoàn thành không đi với mốc đã qua "Before his console went on sale in 1976".
+- playing || "playing" không phải động từ chia thì, nên mệnh đề chính bị cụt.
+E "Before... went on sale", "had to buy": kể chuyện quá khứ → "a machine PLAYED".
+#FSS M
+P Birds that eat mistletoe berries have a problem, and the plant has made use of it. The seeds are covered in a glue that does not come off in the gut. To get rid of a seed that is stuck to ______ body, a bird rubs itself against a branch, and there the seed stays and begins to grow.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ its
+- their || Câu này nói về "a bird", số ít, và dùng "itself" ngay sau đó.
+- it's || "it's" là viết tắt của "it is", không phải sở hữu.
+- one's || Chủ ngữ là "a bird", không phải đại từ chung chung "one".
+E "To get rid of... ITS body, A BIRD rubs ITSELF": sở hữu số ít của con chim.
+#TRA M
+P Bakers say that a loaf should not be cut while it is hot, however good it smells. A loaf that has just come out of the oven is still cooking. Steam is moving from the middle toward the crust, and the starch is turning from a paste into something firm. ______ a knife that goes in too soon will leave the middle wet and sticky.
+Q Which choice completes the text with the most logical transition?
++ Consequently,
+- By comparison, || Không có vật thứ hai nào để so sánh với ổ bánh.
+- Nevertheless, || Ruột bánh bị ướt đúng như điều dự đoán từ câu trước, không trái lại.
+- For one thing, || "For one thing" mở đầu một danh sách lý do, mà đây là kết luận.
+E Bánh vẫn đang "cooking", ruột chưa chắc → DO ĐÓ cắt sớm thì ruột ướt.
+#TRA M
+P The sleeping bag was an idea that came slowly. In the 1850s, mountain guards in the Pyrenees carried bags of sheepskin lined with wool, which could be rolled up and hung from the shoulders. They were warm, but each weighed ten pounds. Travelers wanted something that one person could carry all day. ______ in 1876 a Welsh maker named Pryce Jones began to sell a folding rug with a pillow that could be filled with air.
+Q Which choice completes the text with the most logical transition?
++ Then,
+- Similarly, || Tấm chăn mới ra đời để khắc phục cái nặng của túi cũ, không phải vì giống nó.
+- In other words, || Câu sau kể một sự việc mới, không diễn đạt lại nhu cầu.
+- On the contrary, || Sản phẩm mới đáp ứng nhu cầu vừa nêu, không phủ nhận nó.
+E Kể theo thời gian: thập niên 1850 → có nhu cầu nhẹ hơn → RỒI đến năm 1876 có sản phẩm mới: "Then,".
+#TRA H
+P A trophy that is handed on from winner to winner, like the silver cup for which the rowing clubs on our river compete, acquires a history that no new cup could have. It has been left by the side of a road, used to feed a dog, and dropped in a swimming pool. Each dent is listed. ______ the officials who look after it have been known to refuse offers to have it made smooth again.
+Q Which choice completes the text with the most logical transition?
++ Understandably,
+- Regrettably, || Với người viết, vết lõm là lịch sử quý, nên việc không sửa không phải điều đáng tiếc.
+- Alternatively, || Không có hai lựa chọn nào được đặt cạnh nhau trong đoạn.
+- Coincidentally, || Việc từ chối sửa gắn với giá trị của các vết lõm, không phải tình cờ.
+E Vết lõm = lịch sử mà cúp mới không có → người giữ cúp từ chối làm phẳng là điều DỄ HIỂU.
+#SYN M
+N Hip-hop began in the Bronx, in New York City, in the 1970s.
+N DJ Kool Herc noticed that dancers liked the short part of a record in which only the drums play.
+N This part, called the break, lasted only a few seconds.
+N He put the same record on two turntables.
+N By going back and forth between them, he could make the break last for several minutes.
+Q The student wants to explain how DJ Kool Herc made the break longer. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ DJ Kool Herc went back and forth between two copies of the same record, so that the break could go on for several minutes.
+- DJ Kool Herc noticed that dancers in the Bronx liked the break, the short part of a record in which only the drums can be heard. || Nói vì sao ông chú ý đến đoạn trống, không nói ông kéo dài bằng cách nào.
+- The break, a part of a record in which only the drums play, lasted only a few seconds, but dancers in the Bronx liked it. || Nêu vấn đề (quá ngắn), chưa nêu cách giải quyết.
+- In the Bronx in the 1970s, DJ Kool Herc made the break, which had lasted only a few seconds, go on for several minutes. || Nói kết quả, nhưng thiếu cách làm: hai bàn xoay, cùng một đĩa.
+E "how" = bằng CÁCH nào: cùng một đĩa trên hai bàn xoay, chuyển qua chuyển lại.
+#SYN H
+N Oliver Evans built an automatic flour mill in Delaware in the 1780s.
+N Belts and screws moved the grain through the mill without anyone's touching it.
+N Neighboring millers came to see the mill and said that it would not work.
+N On one visit, they found Evans making hay in his field while the mill ran by itself.
+N They concluded that he had arranged the show in order to fool them.
+Q The student wants to illustrate how unwilling the neighboring millers were to believe what they saw. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Even when they found the mill running by itself while Evans was out making hay, the millers concluded that he had arranged it to fool them.
+- The neighboring millers came to see the automatic mill that Evans had built in Delaware, in which belts and screws moved the grain. || Chỉ nói họ đến xem, không cho thấy thái độ không tin.
+- Evans's mill was able to run by itself while he was making hay, because belts and screws moved the grain without anyone's touching it. || Giải thích máy chạy thế nào, không nhắc phản ứng của hàng xóm.
+- The neighboring millers said that the automatic mill would not work, although Evans had built it with belts and screws to move the grain. || Họ nói vậy, nhưng câu này chưa cho thấy họ đã NHÌN thấy máy chạy mà vẫn không tin.
+E Cần cả hai: điều họ THẤY (cối tự chạy, chủ đi làm cỏ khô) và việc họ VẪN KHÔNG TIN (cho là dàn cảnh).

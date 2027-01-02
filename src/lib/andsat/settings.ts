@@ -24,7 +24,8 @@ export const ADSAT_DEFAULTS: AdsatSettings = {
   home: { title: "Học Digital SAT để chạm 1450, rồi 1600", lead: "Bài học bằng tiếng Việt, phòng thi thích ứng hai module như thi thật, và mỗi câu đều chỉ rõ vì sao từng đáp án sai." },
   contact: { hours: "", reply: "ADSAT gọi lại trong một ngày làm việc để xếp lớp và báo học phí." },
   pay: { how: "Đóng trực tiếp cho thầy cô, hoặc hỏi thầy cô số tài khoản để chuyển khoản. Nhớ ghi họ tên học sinh và tên lớp." },
-  price: { S15: 0, S16: 0, pct: 0, offer: "", until: "" },
+  // Vu, 2 Jan 2027: 12 million a course; the same 30% spring offer, with the same last day, as Aenglish.
+  price: { S15: 12_000_000, S16: 12_000_000, pct: 30, offer: "Ưu đãi mùa xuân", until: "2027-03-31" },
   stars: { list: [] },
 };
 const vnToday = () => new Date(Date.now() + 7 * 3600_000).toISOString().slice(0, 10);

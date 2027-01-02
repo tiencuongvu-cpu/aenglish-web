@@ -70,7 +70,7 @@ E "not daring to do so for fear of… Betty, whose slumbers must not be disturbe
 P In some ant colonies of the dry American Southwest, a few of the workers never leave the nest. They hang from the ceiling of a room deep underground, and the other workers feed them nectar until their bodies swell to the size of a grape. They are the colony's food store. When the rains fail and there are no flowers, a hungry ant goes to one of these swollen sisters and strokes her with its antennae, and she gives up a drop. Scientists call them honeypot ants, and one may hang in the same spot for months. To the others, she seems to be not so much a sister as a cupboard.
 Q Which choice best states the main idea of the text?
 + Some ants serve their colony by storing food in their own bodies for times when it is scarce.
-- Some ants grow very large because they eat food that the rest of the colony needs. || Chúng được các kiến khác cho ăn để dự trữ, không giành phần.
+- Some ants grow very large because they eat food that the rest of the colony needs in dry years. || Chúng được các kiến khác cho ăn để dự trữ, không giành phần.
 - Ants that live in dry places can go without food for longer than other ants can. || Không so sánh như vậy; kiến đói vẫn phải xin ăn.
 - Ants in the American Southwest dig deep nests in order to stay out of the heat. || Không nói lý do đào tổ sâu.
 E Cả đoạn: vài kiến thợ làm "kho thức ăn" sống, nhả ra khi hạn hán.
@@ -78,7 +78,7 @@ E Cả đoạn: vài kiến thợ làm "kho thức ăn" sống, nhả ra khi h�
 P A jumping spider hunts without a web. It sees its prey, creeps close, and leaps. Its two large front eyes see sharply, but only a narrow part of the world at a time. Its six smaller eyes see almost all the way around, though less clearly. Biologist Lena Ortiz claims that the smaller eyes tell the spider where to point the larger ones. The large ones are fixed in the head like a pair of binoculars, and she compares the spider to a person who is looking through such a pair at a wide field. Without some help, a person could search for a long time before finding the one bird in it.
 Q Which finding, if true, would most directly support Ortiz's claim?
 + When the smaller eyes were covered with paint, spiders did not turn toward insects that moved beside them, but they still leaped at insects in front.
-- When the larger eyes were covered with paint, spiders often leaped at small stones and leaves as well as at insects. || Nói mắt LỚN dùng để nhận ra con mồi, không nói mắt nhỏ chỉ hướng.
+- When the larger eyes were covered with paint, spiders often leaped at small stones and leaves as well as at insects, and most of their leaps fell short. || Nói mắt LỚN dùng để nhận ra con mồi, không nói mắt nhỏ chỉ hướng.
 - Spiders with larger bodies could leap farther and could catch larger insects than spiders with small bodies could. || Không liên quan đến mắt.
 - Spiders turned toward insects that moved more quickly than they turned toward insects that stayed still. || Không cho biết mắt nào làm việc đó.
 E Muốn chứng minh mắt nhỏ báo hướng: che mắt NHỎ thì nhện không quay về phía con mồi nữa, trong khi mắt lớn vẫn làm việc bình thường.

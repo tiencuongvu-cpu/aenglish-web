@@ -96,11 +96,11 @@ A Có so thành phố với rừng, nhưng đo giờ bắt đầu hót. Giả th
 C Đo độ to, không đo độ cao, và nguyên nhân là chim khác chứ không phải tiếng xe.
 D Số lượng chim tăng không cho biết chúng hót cao hay thấp.
 M Với câu support, viết "X làm Y thay đổi" rồi tìm đáp án có cả X lẫn Y. Đáp án nào đo một thứ khác Y thì loại ngay.
-@t1a.12 e81b7d
+@t1a.12 06a8be
 S Luận điểm có hai phần: có bức tường, và nó "brings two neighbors together rather than keeping them apart".
 S Vậy câu trích phải có hai người, và họ phải gần nhau hơn nhờ bức tường.
 S "We meet along its length to mend": bức tường là lý do họ gặp nhau. "Part as friend from friend": gặp xong vẫn là bạn.
-A Chỉ tả đá và rêu. Không có người hàng xóm nào nên không minh họa được quan hệ giữa họ.
+A Chỉ tả đá, rêu và thằn lằn. Không có người hàng xóm nào nên không minh họa được quan hệ giữa họ.
 B Đáp án á quân: có hai người và họ gật đầu chào. Nhưng mỗi người ở nguyên bên mình ("He keeps his apples, I my rows of rye"), tường vẫn ngăn cách họ.
 D "So none could see me grieve": bức tường dùng để tránh mặt người khác, trái hẳn với luận điểm.
 M Chia luận điểm thành từng phần rồi đánh dấu vào câu trích. Câu trích hay mà thiếu một phần thì vẫn sai.

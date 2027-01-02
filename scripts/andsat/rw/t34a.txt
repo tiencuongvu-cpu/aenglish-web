@@ -87,7 +87,7 @@ K Hai câu cuối tách điều họ NGHĨ khỏi điều họ NÓI. Tìm đáp 
 P A wandering albatross may spend five years at sea before it first returns to land. Ecologist Solveig Amundsen has shown that young birds reared on an island overrun by mice, which bite them in the nest, are less likely than others to come back. She maintains that the injured birds survive in the usual numbers and that their experience leads them to settle elsewhere. A colleague maintains that they simply die at sea.
 Q Which finding, if true, would most directly support Amundsen's position over her colleague's?
 + Birds that had been bitten as chicks were found nesting on distant islands about as often as unbitten birds were found nesting on the island of their birth.
-- Birds that had been bitten as chicks were lighter when they left the nest than birds of the same age that had not been bitten. || Nhẹ cân hơn lại nghiêng về phía đồng nghiệp (dễ chết).
+- Birds that had been bitten as chicks were lighter when they left the nest than birds of the same age that had not been bitten, and fewer of them could fly well at first. || Nhẹ cân hơn lại nghiêng về phía đồng nghiệp (dễ chết).
 - After the mice had been removed from the island, a larger proportion of the young birds that were reared there came back to it. || Cả hai giả thuyết đều dự đoán điều này: không bị cắn thì không chết VÀ cũng không bỏ đi.
 - Some birds that had not been bitten as chicks were found nesting on islands other than the one on which they had been reared. || Nói về chim KHÔNG bị cắn, không cho biết số phận chim bị cắn.
 E Chim bị cắn vẫn sống, chỉ làm tổ ở đảo khác, với tỉ lệ ngang chim bình thường quay về: không phải chết.

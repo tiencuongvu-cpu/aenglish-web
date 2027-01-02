@@ -198,7 +198,7 @@ N Some plots produced as many as seven harvests in a year.
 Q The student wants to explain how the canals contributed to the productivity of the chinampas. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Because the canals kept the soil damp in dry months and supplied fresh mud each year, some chinampas could produce as many as seven harvests annually.
 - Chinampas, which the Aztecs built by piling lake mud between fences of woven reeds, produced as many as seven harvests in a single year. || Nói về cách đắp vườn, không nhắc kênh.
-- Canals ran between the chinampas, garden plots that were built in shallow lakes and that sometimes produced seven harvests in one year. || Có kênh và có sản lượng nhưng không nói kênh giúp thế nào.
+- Canals ran between the chinampas, garden plots that the Aztecs built in shallow lakes, and some of the plots produced as many as seven harvests in a year. || Có kênh và có sản lượng nhưng không nói kênh giúp thế nào.
 - The canals between the plots provided the Aztecs with mud, which was piled between fences made of reeds that had been woven together. || Trộn hai ghi chú: bùn đắp ban đầu lấy từ đáy hồ; cũng không nói sản lượng.
 E Mục tiêu: KÊNH làm gì cho SẢN LƯỢNG. Cần cả hai tác dụng của kênh và kết quả.
 #SYN H
@@ -210,6 +210,6 @@ N Many concluded that Freeman had overstated his case, though they agreed that M
 Q The student wants to summarize how later scholars viewed the dispute. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Many scholars who studied Mead's notes judged that Freeman had overstated his case but that Mead had drawn broad conclusions from too few people.
 - Freeman argued in 1983 that Mead had been misled, more than fifty years after she published her study of adolescence in Samoa. || Chỉ nêu lời Freeman, chưa có đánh giá của học giả sau.
-- Later scholars examined the field notes that Mead had made in Samoa in order to learn whether the young women had misled her. || Nói họ đã làm gì, không nói họ kết luận gì.
+- Later scholars examined the field notes that Mead had made in Samoa in order to learn whether the young women had misled her when they spoke to her there. || Nói họ đã làm gì, không nói họ kết luận gì.
 - Many scholars have concluded that Mead was right about adolescence in Samoa and that Freeman's argument of 1983 was mistaken. || Sai so với ghi chú: họ cũng chỉ ra lỗi của Mead.
 E Đánh giá của họ có HAI vế: Freeman nói quá, Mead khái quát từ quá ít người. Câu đúng giữ cả hai.

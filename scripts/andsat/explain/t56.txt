@@ -502,7 +502,7 @@ B Ông không nói công chúng quên lỗi của mình. Thứ họ quên là v�
 C Chuyện quốc gia đại sự không được đem ra so trong mấy dòng này.
 D "Six or seven years" là khoảng cách giữa hai cơn giận, không phải mốc để so xem đức hạnh đã giảm bao nhiêu.
 M Chữ "periodical" và "but once in" cho biết điều đáng cười là sự THẤT THƯỜNG. Chọn đáp án có cả lúc này lẫn lúc kia.
-@t56h.10 31f775
+@t56h.10 f2bd7c
 S Người bảo vệ tiếc vì ống tay áo trong tranh là "the best thing in the building", dù ai vẽ đi nữa. Giá trị nằm ở cái nhìn thấy.
 S Người phụ trách đáp: khách tới để xem ống tay "that Vermeer had painted". Giá trị nằm ở người vẽ.
 S Tác giả thấy cả hai đều đúng và không dung hòa được. Câu hỏi treo lại là C.

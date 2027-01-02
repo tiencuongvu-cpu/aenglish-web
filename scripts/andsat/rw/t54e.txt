@@ -79,7 +79,7 @@ P Young baboons grow up in troops of fifty or more, in which every animal has a 
 Q Which finding, if true, would most directly support Radebe's suggestion?
 + Baboons came to the aid of a recent groomer three times as often as they came to the aid of one that had only fed beside them.
 - Baboons of high rank were groomed by others three times as often as baboons of low rank were. || Nói ai được chải lông, không nói ai được giúp.
-- Baboons that had quarreled often groomed each other within an hour and then shared food again. || Nói về làm lành sau cãi nhau.
+- Baboons that had quarreled often groomed each other within an hour and then shared food again with the rest of the troop close by. || Nói về làm lành sau cãi nhau.
 - Baboons in large troops spent more of the day cleaning fur than baboons in small troops did. || Nói về thời gian chải lông theo cỡ đàn.
 E So sánh đúng hai nhóm: kẻ đã chải lông cho mình ↔ kẻ chỉ ăn cùng; nhóm đầu được giúp nhiều hơn.
 #COT H
@@ -200,7 +200,7 @@ N The writing of the civilization has not been deciphered.
 Q The student wants to describe how the cities dealt with waste water. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + In Harappa and Mohenjo-daro, most houses had a bathroom whose drain ran into covered channels under the streets, which could be opened and cleaned.
 - Harappa and Mohenjo-daro, which flourished between about 2600 and 1900 BCE, were cities of the Indus Valley civilization. || Thời gian và tên, không nói về nước thải.
-- Although most houses in Harappa and Mohenjo-daro had a bathroom, the writing of the Indus Valley civilization has not been deciphered. || Ghép hai chi tiết không liên quan; không tả hệ thống thoát nước.
+- Although most houses in Harappa and Mohenjo-daro had a bathroom with a drain, the writing of the Indus Valley civilization has not yet been deciphered. || Ghép hai chi tiết không liên quan; không tả hệ thống thoát nước.
 - The Indus Valley civilization, whose writing has not been deciphered, had streets with channels running under them. || Không nói kênh ấy nối với nhà hay để làm gì.
 E Cần cả đường đi của nước: nhà → ống → kênh ngầm → làm sạch được.
 #SYN H
@@ -212,6 +212,6 @@ N In the 1930s she painted mainly forests and skies.
 Q The student wants to show how the year 1927 marked a turning point in Carr's career. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + After painting little for about fifteen years, Carr was shown at the National Gallery and encouraged by Lawren Harris in 1927, and she went on to paint forests and skies in the 1930s.
 - In 1927 Carr, who was a Canadian painter and writer, had her work shown at the National Gallery in Ottawa, where she also met another painter, Lawren Harris. || Có 1927 nhưng không cho thấy trước và sau khác nhau ra sao.
-- Carr painted Indigenous villages and totem poles early in her career, but in the 1930s she painted mainly forests and skies, and she was also a writer. || Có thay đổi nhưng không nhắc 1927.
+- Carr painted Indigenous villages and totem poles early in her career, but in the 1930s she painted mainly forests and skies, and she was also a writer who was born in 1871 and died in 1945. || Có thay đổi nhưng không nhắc 1927.
 - Carr's 1913 exhibition of paintings of villages and totem poles found few buyers, and she painted little for about fifteen years after it had closed. || Chỉ kể giai đoạn TRƯỚC 1927, không cho thấy sau đó có gì thay đổi.
 E Bước ngoặt = TRƯỚC (gần như ngừng vẽ) → 1927 → SAU (vẽ lại, đề tài mới).

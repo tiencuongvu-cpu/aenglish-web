@@ -76,7 +76,7 @@ K Tìm câu trả lời ngay sau câu hỏi tu từ: "it is renewed" là lý do.
 P The steel that we call stainless owes its name to its success and its history to a failure. In 1913, Harry Brearley was looking in Sheffield for a metal that would stand the heat inside the barrel of a gun. Steels were mixed, tested, and thrown away. Some time later, it is said, he noticed that among the rusted pieces in the scrap heap there was one that still shone. It had been rejected because it was no better for guns than the rest. The makers of knives in his own city were not impressed when he brought it to them. It was, they complained, too hard to sharpen.
 Q Which choice best states the main idea of the text?
 + The value of a material went unrecognized at first because people judged it by purposes other than the one for which it was best suited.
-- The value of a material went unrecognized at first because the man who had made it kept it secret from the makers of knives. || Ông đem nó tới tận nơi cho họ xem.
+- The value of a material went unrecognized at first because the man who had made it kept it a secret from the makers of knives in his own city. || Ông đem nó tới tận nơi cho họ xem.
 - A material that had been made for knives turned out, after many tests, to be better suited to the barrels of guns. || Đảo ngược: làm cho súng, rồi hợp với dao.
 - A material that had been thrown away was recovered because the makers of knives in the city were in need of it. || Họ không mặn mà, còn chê khó mài.
 E Bị loại vì không hợp làm SÚNG, bị chê vì khó MÀI: ai cũng xét theo tiêu chí khác, bỏ qua việc nó không gỉ.
@@ -84,7 +84,7 @@ E Bị loại vì không hợp làm SÚNG, bị chê vì khó MÀI: ai cũng xé
 P Customers leave larger tips when a waiter repeats their orders back to them word for word. Some writers hold that the repetition simply assures customers that the order has been understood. Psychologist Sunniva Brekke claims instead that people are drawn to those who imitate them, whatever the imitation is about.
 Q Which finding, if true, would most directly support Brekke's claim over the other explanation?
 + Customers tipped more when a waiter repeated their remarks about the weather word for word, even though he took every order in silence.
-- Customers tipped more when a waiter repeated their orders in his own words than they did when he took every order in silence. || Nhắc lại ý mà không BẮT CHƯỚC lời: hợp với giả thuyết "được hiểu đúng".
+- Customers tipped more when a waiter repeated their orders in his own words than they did when he took every order in silence and wrote it down. || Nhắc lại ý mà không BẮT CHƯỚC lời: hợp với giả thuyết "được hiểu đúng".
 - Customers tipped more when a waiter brought exactly what they had ordered than they did when he brought something else. || Ai cũng đoán vậy; không liên quan tới bắt chước.
 - Customers tipped as much when a waiter wrote their orders down as they did when he repeated them word for word. || Ghi ra giấy cũng đủ để yên tâm: ủng hộ cách giải thích kia.
 E Nhắc lại lời về THỜI TIẾT chẳng bảo đảm gì về món ăn, mà tiền boa vẫn tăng → chính sự bắt chước có tác dụng.
@@ -224,7 +224,7 @@ N The word "gargoyle" comes from an old French word for "throat."
 N Most of the famous monsters on the towers of Notre-Dame, in Paris, are grotesques that were added in the 1800s.
 Q The student wants to correct a reader who calls the monsters on the towers of Notre-Dame gargoyles. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + A gargoyle carries rainwater off a roof, and most of the famous monsters on the towers of Notre-Dame carry none, so they are properly called grotesques.
-- Gargoyles and grotesques are both carved figures that are often made in the shape of monsters, such as those on the towers of Notre-Dame. || Làm mờ sự khác biệt thay vì sửa lỗi.
+- Gargoyles and grotesques are both carved figures that are often made in the shape of monsters, such as those that were added to the towers of Notre-Dame in the 1800s. || Làm mờ sự khác biệt thay vì sửa lỗi.
 - The famous monsters on the towers of Notre-Dame are not as old as they look, since most of them were added in the 1800s. || Sửa một hiểu lầm khác (về tuổi).
 - The word "gargoyle" comes from an old French word for "throat," which suits a carved figure through which rainwater runs. || Nói nguồn gốc từ, không nhắc các tượng ở Notre-Dame.
 E Phân biệt bằng NƯỚC: gargoyle dẫn nước, tượng ở Notre-Dame thì không → grotesque.

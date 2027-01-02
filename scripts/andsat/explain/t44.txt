@@ -583,7 +583,7 @@ C Ngược chiều: khó đoán lại ngắn.
 D Giữ độ dễ đoán bằng nhau mà hay dùng vẫn ngắn hơn: ủng hộ ý CŨ.
 M Muốn chọn giữa X và Y: giữ X bằng nhau, đổi Y. Kiểm EQUALLY đứng với yếu tố nào.
 
-@t44h.12 1a692e
+@t44h.12 27f58c
 S Nhận định: vui khổ do Ý NGHĨ, không do NƠI chốn.
 S "The MIND is its own PLACE, and in itself / Can make a Heav'n of Hell, a Hell of Heav'n".
 S Đáp án D.

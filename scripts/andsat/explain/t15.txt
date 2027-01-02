@@ -43,7 +43,7 @@ C Deserved = xứng đáng. Lời khen có thể xứng, nhưng từ này không
 D Fleeting = thoáng qua. Bài không nói vẻ ấy tan nhanh.
 M Contrived thường mang ý chê (gượng, sắp đặt), nhưng ở đây chỉ nghĩa là được làm ra có chủ ý. Khuôn "not X but Y" quan trọng hơn sắc thái khen chê.
 
-@t15a.6 a458ae
+@t15a.6 7deef3
 S Câu một: sương rút đi, lộ ra đạo quân "stretched out on the hills, resting". Cảnh yên.
 S Câu hai: cảnh đổi từ nâu sang xanh, quân "awakened, and began to tremble with eagerness".
 S Từ yên tĩnh sang náo nức chờ đợi: D.
@@ -232,7 +232,7 @@ C Có Paris nhưng không có các gia đình giàu.
 D Chỉ có thái độ lúc đầu. Chưa thấy đổi.
 M "What changed X" cần trước, nguyên nhân, sau. Khi ghi chú có "then" và năm tháng, hãy kiểm tra thứ tự trong đáp án.
 
-@t15a.27 fe4a96
+@t15a.27 0d703a
 S Mục tiêu: việc làm THÊM của Bell Burnell giúp loại bỏ "an early explanation".
 S Lời giải thích ban đầu: thầy hướng dẫn nghĩ tín hiệu "was man-made". Việc làm thêm: cô tìm thấy tín hiệu tương tự ở phần khác của bầu trời.
 S D có cả hai: "thought at first... but she found similar signals".
@@ -709,16 +709,16 @@ C Likewise = cũng vậy. Mạnh và yếu không giống nhau.
 D Hence = do đó. Sai cùng kiểu với Thus.
 M A và D cùng nghĩa (vì vậy) nên không thể cùng đúng, loại cả hai. Mẹo này dùng được mỗi khi hai từ nối đồng nghĩa xuất hiện.
 
-@t15h.26 8eeaa8
+@t15h.26 23d5d7
 S Mục tiêu: "a method's EARLY results can be misleading".
 S Năm đầu: thuốc độc 90 phần trăm, hàng rào 40. Năm thứ tư: nơi dùng thuốc độc thỏ trở lại như cũ, hàng rào giảm được 75.
 S C đặt cả năm đầu và năm thứ tư cạnh nhau, cho thấy kẻ thắng lúc đầu lại thua về sau.
 A Chỉ có năm đầu, nên không thấy gì bị đánh lừa.
-B Đáp án á quân: có đầu và cuối. Nhưng hàng rào chỉ tốt dần lên; ai tin kết quả năm đầu cũng không bị lừa nhiều như với thuốc độc, mà thuốc độc thì vắng mặt.
+B Đáp án á quân: so đúng hai cách, đúng số. Nhưng chỉ có năm ĐẦU. Không có năm thứ tư thì người đọc vẫn tưởng thuốc độc là cách tốt hơn.
 D Khuyên dựa vào kết quả năm đầu, đúng cái bẫy mà câu này muốn vạch ra.
 M "Early results can be misleading" cần hai mốc thời gian và một sự ĐẢO NGƯỢC. Không có đảo ngược thì chưa phải đánh lừa.
 
-@t15h.27 5029a0
+@t15h.27 8a3cb3
 S Mục tiêu có hai việc: THÁCH THỨC cách gọi "petty traders", nhưng thừa nhận nó KHÔNG SAI với mọi người.
 S Thừa nhận: "most... sold cloth from a single stall". Thách thức: chín người có kho hàng, một người bán bằng lương năm của hai trăm công nhân bến tàu.
 S A có cả hai, nối bằng "Although".

@@ -199,7 +199,7 @@ N A text from the fourth century said to soak the plant in water and wring out t
 N Tu then prepared the plant at a low temperature, and the medicine worked in every one of the infected mice.
 Q The student wants to explain how an old text helped Tu to solve a problem. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + A fourth-century text that said to soak sweet wormwood rather than heat it led Tu to prepare the plant at a low temperature, after which her medicine worked steadily.
-- Tu, who was asked in 1969 to find a new treatment for malaria, tested sweet wormwood, a plant that is mentioned in a text from the fourth century. || Không nói văn bản cổ giúp giải quyết điều gì.
+- Tu, who was asked in 1969 to find a new treatment for malaria, tested sweet wormwood, a plant that is mentioned in a text from the fourth century and that her team prepared with heat. || Không nói văn bản cổ giúp giải quyết điều gì.
 - Tu's team had been preparing sweet wormwood with heat, and the results were not steady until the plant was prepared at a low temperature. || Có vấn đề và cách giải, nhưng thiếu vai trò của văn bản cổ.
 - A text from the fourth century said to soak sweet wormwood in water and wring out the juice, as was usual in traditional Chinese medicine. || Chỉ thuật nội dung văn bản, và "as was usual" không có trong ghi chú.
 E Cần đủ chuỗi: vấn đề (đun nóng, kết quả thất thường) → văn bản nói NGÂM → Tu hạ nhiệt độ → thuốc hiệu quả.
@@ -211,7 +211,7 @@ N By June, the number of drivers who went through red lights had fallen by 38 pe
 N It had fallen by 31 percent on Lake Street.
 Q The student wants to judge how much of the change on Mill Street was due to the longer yellow light. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Since the number also fell by 31 percent on Lake Street, where only the fine had changed, the longer yellow light can probably be credited with only a small part of the 38 percent fall on Mill Street.
-- Since the number fell by 38 percent on Mill Street after the yellow light was made longer there, a longer yellow light should be tried at every other crossing in the town. || Quên rằng mức phạt cũng tăng cùng tháng.
+- Since the number fell by 38 percent on Mill Street after the yellow light was made longer there, a longer yellow light should be tried at every other crossing in the town, where only the fine has been raised. || Quên rằng mức phạt cũng tăng cùng tháng.
 - Since the fine was raised at every crossing in the same month, it is impossible to say anything about the effect of the longer yellow light on Mill Street. || Lake Street chính là chỗ để so sánh.
 - Since the number fell by 38 percent on Mill Street and by 31 percent on Lake Street, the higher fine must have worked better on Mill Street than it did on Lake Street. || Khác biệt giữa hai nơi là đèn vàng, không phải mức phạt.
 E Lake Street chỉ bị tăng phạt mà vẫn giảm 31%; phần thêm nhờ đèn vàng chỉ khoảng 38 − 31 = 7 điểm.

@@ -78,7 +78,7 @@ E Bột chua, rồi tên gọi thợ mỏ, rồi tên gọi người sống lâu
 P Geese that fly in a V are thought to save strength, because each bird gets a lift from the air behind the wing of the bird in front. Biologist Arno Heikkinen claims that the hardest place in the V is therefore the front. The birds cannot tell us whether they agree. They do change places, however. Every so often, the one in front drops back and another moves up to take its turn, and the V goes on as before. People who watch from the ground often count the birds but seldom notice that the leader is no longer the same one.
 Q Which finding, if true, would most directly support Heikkinen's claim?
 + The hearts of birds at the front beat faster than the hearts of the birds that flew behind them.
-- The birds at the front were usually older than the birds that flew behind them. || Tuổi không cho biết chỗ nào mệt hơn.
+- The birds at the front were usually older than the birds that flew behind them, and some were larger too. || Tuổi không cho biết chỗ nào mệt hơn.
 - The birds called to one another more often in a V than when they flew alone. || Tiếng kêu không liên quan tới sức.
 - The birds flew in a V more often in autumn than they did in spring. || Mùa không liên quan.
 E Tim đập nhanh hơn là dấu hiệu phải gắng sức hơn: vị trí đầu là khó nhất.

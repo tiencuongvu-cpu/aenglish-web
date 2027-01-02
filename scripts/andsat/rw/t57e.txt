@@ -78,7 +78,7 @@ E "The falling drops also turn the grain over and over, so that... the grain nev
 P Flying fish leap out of the sea and glide for a hundred meters or more on fins that they hold out like wings. Most people suppose that they do it to escape from larger fish. Oceanographer Lena Okafor agrees that this is one reason, but she claims that they also glide to save energy on long trips, because moving through air is easier than moving through water.
 Q Which finding, if true, would most directly support Okafor's claim?
 + Fish that were traveling far with no larger fish near them glided often and used less energy than they would have used by swimming.
-- Fish that were being chased by larger fish glided farther than fish that were leaping for some other reason. || Ủng hộ lý do chạy trốn, điều ai cũng đã nghĩ.
+- Fish that were being chased by larger fish glided farther than fish that were leaping for some other reason, and they often leaped again at once. || Ủng hộ lý do chạy trốn, điều ai cũng đã nghĩ.
 - Fish that had small fins stayed in the water longer than fish of the same length that had large fins. || So kích thước vây, không cho biết bay lượn có tiết kiệm sức hay không.
 - Fish that glided at night were drawn to the lights of boats and sometimes landed on their decks. || Ánh đèn là một chuyện khác, không liên quan tới năng lượng.
 E Claim: lượn để TIẾT KIỆM SỨC khi đi xa. Bằng chứng cần có: đường dài, không bị đuổi, tốn ít sức hơn.

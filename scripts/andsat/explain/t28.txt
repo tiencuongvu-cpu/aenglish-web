@@ -88,7 +88,7 @@ B Bài chỉ nói KHÁC nhau, không nói tranh nào đẹp hơn. Đáp án á q
 C Đúng với bài, nhưng cô giáo không ngạc nhiên về điều đó, nên chỉ là chi tiết.
 M "She was NOT surprised... What DID surprise her was": ý chính nằm sau chữ did. Đáp án phải nói cả hai nhóm.
 
-@t28a.11 ed3fe1
+@t28a.11 3d0553
 S Fontana: do TRỜI TỐI lúc bảy giờ sáng, không phải do MỆT.
 S Nếu do mệt thì tai nạn phải tăng cả ngày, nhất là ở người thiếu ngủ.
 S Chỉ tăng từ sáu tới tám giờ sáng, kể cả ở người ngủ kém: đáp án A.
@@ -574,7 +574,7 @@ B Lúc đầu nước đi và lý do đều tốt, người chơi giỏi đồng
 D Đi tệ vẫn giải thích hay, vậy hai việc không dính nhau.
 M Thí nghiệm tách hai thứ vốn đi cùng (nước đi, lý do). Ý chính là chúng TÁCH được. Câu cuối mở rộng sang con người.
 
-@t28h.11 ffd44f
+@t28h.11 ea5c11
 S Greco: thấy giờ thì người ta TÍNH còn ngủ được bao lâu, chính phép tính làm mất ngủ.
 S Cần giữ đồng hồ, giữ việc nhìn, chỉ bỏ PHÉP TÍNH.
 S Đồng hồ sai giờ và người dùng biết là sai: không tính được gì, và ngủ lại sớm hơn. Đáp án A.
@@ -718,7 +718,7 @@ C Nước máy có gợn như ngoài trời, chưa tách được nguyên nhân.
 D Nêu chính lời giải thích đang cần bác.
 M X alone does not account for Y: chỉ ra chỗ CÓ X mà KHÔNG có Y. Ở đây là nước cất chảy mà không gợn.
 
-@t28h.27 11169d
+@t28h.27 6f9c7c
 S Mục tiêu: LÝ DO vài người bị sót khỏi điều tra dân số.
 S Điều tra chỉ HỎI CHỦ NHÀ. Người sót phần lớn là khách THUÊ GIƯỜNG theo tuần.
 S Nối cách hỏi với người bị sót: đáp án B.

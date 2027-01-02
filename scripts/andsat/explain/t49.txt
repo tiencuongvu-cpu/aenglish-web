@@ -61,7 +61,7 @@ C Câu đầu nói nó không giống dao, câu này không lặp lại.
 D Lùi rồi làm lại là cách thường ở băng dày, không phải lỗi. Đáp án á quân.
 M THEN ngay sau câu in đậm: câu in đậm là bước một của một quá trình.
 
-@t49a.8 f0e90a
+@t49a.8 eb13a3
 S Text 1: hàng rẻ, người thường MUA được đồ khắp nơi.
 S Text 2: hàng nghìn người BỐC hàng mất việc, phố sau bến vắng.
 S Một bên nhìn người mua, một bên nhìn cộng đồng bốc hàng: đáp án C.
@@ -466,7 +466,7 @@ B For example: không phải ví dụ.
 C Instead: chải thêm vào, không thay việc cắt. Đáp án á quân.
 M To make X... then... ___: kể quy trình. Bước cuối dùng finally.
 
-@t49e.26 40ee27
+@t49e.26 70e123
 S Mục tiêu: số sếu TĂNG bao nhiêu.
 S Cần hai mốc: khoảng HAI MƯƠI con, và nay hơn một NGHÌN.
 S Đáp án A có cả hai.
@@ -475,7 +475,7 @@ C Nói nơi ở.
 D Có số nay, thiếu số xưa. Đáp án á quân.
 M How much... has GROWN: phải có trước và sau. Một con số không cho thấy tăng.
 
-@t49e.27 8a369a
+@t49e.27 48dfef
 S Mục tiêu: SỬA điều hiểu lầm về GỐC của đàn banjo.
 S Tưởng: của nhạc đồng quê da trắng. Thật: người châu Phi bị bắt làm nô lệ làm ra, theo đàn Tây Phi.
 S Đáp án C có cả hai.
@@ -565,7 +565,7 @@ B Câu chỉ nằm trong ĐẦU ông.
 D Ngược: ông để ý từng việc mình làm.
 M Third person = he, không phải I. Kiểu kể ấy dành cho nhân vật, không dành cho chính mình.
 
-@t49h.10 f9a5b4
+@t49h.10 4b492c
 S Bản nổi tiếng in MƯỜI HAI năm sau, cho bà giọng miền Nam. Bà lớn lên ở New York, nói tiếng HÀ LAN.
 S Báo in trong tháng ấy: không có câu hỏi, không có giọng ấy, nhưng lời rất mạnh.
 S "The STRONGER speech may be the one that NOBODY QUOTES": đáp án B.
@@ -574,11 +574,11 @@ C Không nói Ý ĐỊNH của người chủ tọa. Đáp án á quân.
 D Có báo in ngay trong tháng, không hề bị lờ đi.
 M Ý chính phải có hai nửa: bản quen thì đáng ngờ, bản lạ thì có khi hay hơn. Động cơ là điều tự thêm.
 
-@t49h.11 1a6161
+@t49h.11 c1112d
 S Nasser: phần lớn là chim HOANG, không phải chim nuôi.
 S Nuôi nhiều đời thì DNA giống nhau. Bắt từ nhiều nơi thì đa dạng.
 S DNA đa dạng NHƯ chim hoang ngày nay: đáp án D.
-A Lụt nhiều thì chim hoang nhiều, nhưng trại nuôi cũng có thể lớn lên. Chưa phân biệt được. Đáp án á quân.
+A Đông khách hành hương thì cần nhiều chim hơn, nhưng chim ấy có thể lấy từ trại nuôi hay bắt ngoài đầm. Cả hai bên đều giải thích được. Đáp án á quân.
 B Có người cho chim ăn: hợp với trại nuôi.
 C Chim nào cũng có thể bị thương rồi lành.
 M Với mỗi bằng chứng hỏi: bên KIA giải thích được không? Nếu được thì nó không đủ mạnh.
@@ -718,7 +718,7 @@ C Có kết quả điều hòa, không nhắc mục đích.
 D Chọn phần thắp sáng GIẢM: lại ủng hộ mục đích.
 M Question a purpose: mục đích + kết quả ngược lại. Nhìn TOTAL use, không nhìn một phần.
 
-@t49h.27 880926
+@t49h.27 d72827
 S Mục tiêu: từ điều NHẬN THẤY tới chỗ cần TÌM.
 S Thấy: bánh, khăn, cốc đều NGỌT, tay chưa rửa. Tìm: quay lại nếm mọi thứ trên BÀN.
 S Đáp án D đủ cả hai.

@@ -88,7 +88,7 @@ K "That is part of it. But..." báo trước cấu trúc: không bác bỏ, mà 
 P Babies who hear two languages at home often say their first words in each one a little later than babies who hear one. Linguist Teodora Vasik claims that this is not a delay in learning. Bilingual babies, she argues, are learning new words just as fast as other babies, but the words are divided between two languages.
 Q Which finding, if true, would most directly support Vasik's claim?
 + At eighteen months, bilingual babies knew fewer words in each language than other babies knew in their one language, but as many words when both languages were counted.
-- At eighteen months, bilingual babies knew fewer words in each of their languages than babies who heard only one language knew in theirs. || Chỉ cho thấy ít từ hơn ở MỖI tiếng; đó là điều cần giải thích, không phải bằng chứng.
+- At eighteen months, bilingual babies knew fewer words in each of their languages than babies who heard only one language knew in theirs, and they were slower to name things in pictures. || Chỉ cho thấy ít từ hơn ở MỖI tiếng; đó là điều cần giải thích, không phải bằng chứng.
 - By the age of five, bilingual children knew as many words in each of their languages as other children knew in their one language. || Cho thấy sau này bắt kịp, vẫn có thể là đã từng chậm lúc nhỏ.
 - At eighteen months, bilingual babies turned toward a voice as quickly as other babies did, whichever language it was speaking. || Đo phản ứng nghe, không đo tốc độ học từ.
 E "divided between two languages": cộng cả hai thứ tiếng thì phải BẰNG. Đó là con số tổng trong đáp án đúng.
@@ -237,7 +237,7 @@ N Of the 214 lamps, 9 show marks of burning.
 Q The student wants to use evidence to support one archaeologist's view of the building. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The building was probably a shop, since only 9 of its 214 lamps had been burned, and lamps from temples often had been.
 - The building was probably a temple, since visitors to Roman temples often left clay lamps there as gifts. || Có quan điểm, nhưng bằng chứng về vết cháy lại chống lại nó, và câu này lờ đi.
-- Archaeologists disagree about the building, which one of them thinks was a shop and another thinks was a temple. || Nêu bất đồng, không ủng hộ bên nào.
+- Archaeologists disagree about the building, which one of them thinks was a shop and another thinks was a temple for visitors. || Nêu bất đồng, không ủng hộ bên nào.
 - Lamps from shops are usually unused, while lamps from temples have often been burned at least once. || Chỉ nêu quy tắc chung, chưa áp vào tòa nhà này.
 E Quy tắc (đèn đền thường đã cháy) + số liệu (chỉ 9/214 cháy) → là cửa hàng.
 K "use evidence to support one view" cần đủ ba thứ: quan điểm, số liệu, và quy tắc nối hai thứ đó.

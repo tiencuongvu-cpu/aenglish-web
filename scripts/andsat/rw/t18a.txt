@@ -62,7 +62,7 @@ E "the name of a difficulty and not the name of an address": vấn đề là tr�
 P The following text is from Henry James's 1898 novella The Turn of the Screw. The story had held us, round the fire, sufficiently breathless, but except the obvious remark that it was gruesome, as, on Christmas Eve in an old house, a strange tale should essentially be, I remember no comment uttered till somebody happened to say that it was the only case he had met in which such a visitation had fallen on a child.
 Q Based on the text, what is true of the comment about the child?
 + It was the first to be made that went beyond what everyone present would have thought obvious.
-- It was made by someone who believed that the story was unsuitable for a child to hear. || Lời bình nói chuyện ma xảy ra với một đứa trẻ, không phải trẻ con nghe chuyện.
+- It was made by someone who believed that the story was unsuitable for a child of that age to hear. || Lời bình nói chuyện ma xảy ra với một đứa trẻ, không phải trẻ con nghe chuyện.
 - It interrupted the story before the person who was telling it had reached the end. || "had held us" cho thấy chuyện đã kể xong.
 - It led the others to agree that the story was more gruesome than they had supposed. || Nhận xét "gruesome" có trước và được coi là hiển nhiên.
 E Trước đó chỉ có "the obvious remark"; "I remember no comment uttered till somebody..." nên đây là lời đầu tiên vượt quá điều hiển nhiên.

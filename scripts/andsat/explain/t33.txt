@@ -88,7 +88,7 @@ C Vẫn có thể bỏ sót, cách này chỉ giúp phát hiện.
 D Ngược: "took MORE time than a simple list".
 M Phát hiện (that) khác với định vị (where) và ngăn chặn (prevent). Câu có although thường đặt bẫy ở đó.
 
-@t33a.11 dfd16d
+@t33a.11 02ddc3
 S Okoro: càng ĐÔNG kiến qua thì càng nhiều kiến làm cầu.
 S Kiểm: đổi lượng kiến qua lại, xem cầu có đổi không.
 S Chặn bớt kiến, cầu hẹp lại: đáp án D.
@@ -331,7 +331,7 @@ B Gần châu Phi là xa dãy núi, tức là GIÀ. Đáp án á quân nếu đ�
 D Đá mới sinh ở GIỮA rồi bị đẩy ra, không từ bờ.
 M Câu "càng... càng" thì đảo được: xa hơn = già hơn, nên gần hơn = trẻ hơn. Vẽ một vạch giữa rồi ghi tuổi hai bên.
 
-@t33e.11 440aa0
+@t33e.11 727f13
 S Lindqvist nói hai điều: ai cũng MUỐN nói chuyện, nhưng nghĩ người KHÁC không muốn.
 S Cần kết quả có cả hai.
 S "they would ENJOY a conversation but that the OTHER riders would not": đáp án D.
@@ -466,7 +466,7 @@ B As a result: sụp là giả định, không sinh ra sức đẩy. Đáp án �
 C For example: đây không phải ví dụ của việc sụp.
 M If... would...: chuyện không có thật. Câu sau ở hiện tại nói điều thật: instead, in reality.
 
-@t33e.26 2c18a2
+@t33e.26 9f80af
 S Mục tiêu: VÌ SAO một LOẠI bài học giúp được trẻ.
 S Khó khăn: nối CHỮ với ÂM. Bài học: luyện chữ và âm CÙNG NHAU.
 S Chữa đúng chỗ khó: đáp án C.
@@ -574,7 +574,7 @@ C Nửa đầu đúng. Người dân không về, nhưng không nói họ bị c
 D Việc sơ tán không bị coi là thừa. Hậu quả là do CÁCH GỌI.
 M Main idea hai tầng: lập luận chính + điều nhượng bộ (They concede, all the same). Kiểm từng nửa của đáp án.
 
-@t33h.11 4aaaa2
+@t33h.11 7a5f66
 S Demirci: thằn lằn nhỏ lên cây vì bị ĂN THỊT. Phe kia: vì THIẾU côn trùng.
 S Tách hai lý do: tìm nơi côn trùng vẫn ĐỦ.
 S Đủ ăn mà vẫn lên cây như nơi khác: đáp án A.
@@ -583,7 +583,7 @@ C Lên cây rồi ăn gì không cho biết vì sao lên.
 D Chặt cây rồi biến mất: bị ăn hay chết đói đều được.
 M Support X OVER Y: bằng chứng hợp cả hai là vô dụng. Hỏi từng đáp án: nếu Y đúng thì có xảy ra vậy không?
 
-@t33h.12 2c0dcd
+@t33h.12 93df07
 S Nhận định: bà coi NHẸ lời dạy tôn giáo do người khác đặt ra.
 S "VAIN are the thousand CREEDS": creeds = tín điều viết thành lời, vain = vô ích.
 S "WORTHLESS as withered weeds": đáp án D.
@@ -709,7 +709,7 @@ C For instance: câu trước nói chỉ có mưa, câu sau là chỉ có cây, 
 D Consequently: trường hợp này không gây ra trường hợp kia.
 M Conversely dùng khi ĐẢO hai yếu tố: A không B, rồi B không A. Cả hai cùng thất bại nên cần cả hai.
 
-@t33h.26 8f1b80
+@t33h.26 405c7c
 S Mục tiêu: khám phá lớn do người KHÔNG đi tìm nó.
 S Họ đang làm gì? Chuẩn bị ăng-ten nghiên cứu thiên hà, còn đổ tại BỒ CÂU. Tìm ra gì? Bức xạ từ thuở đầu vũ trụ.
 S Đáp án C có đủ hai phần.

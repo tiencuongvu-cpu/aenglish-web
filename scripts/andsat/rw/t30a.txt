@@ -88,7 +88,7 @@ K Câu cuối: "thinking about birds" / "thinking like one". Ý chính phải n�
 P In towns where a bookshop closes, people read less in the following years. Sociologist Hanne Lund has been told that this proves nothing, because bookshops close in towns where people have already stopped reading. Lund answers that the closing itself does harm. She claims that a good many readers buy books only because they happen to pass a window full of them.
 Q Which finding, if true, would most directly support Lund's claim against the objection?
 + When a bookshop closed because its building had been damaged by a flood, people in that town read less in the years after, though they had been reading as much as ever.
-- In towns where a bookshop closed, the number of books that were borrowed from the library had been falling for several years before. || Ủng hộ lời phản bác: người ta đã thôi đọc từ trước.
+- In towns where a bookshop closed, the number of books that were borrowed from the library had been falling for several years before, and the librarians could not say why. || Ủng hộ lời phản bác: người ta đã thôi đọc từ trước.
 - In towns with more than one bookshop, people read more than people do in towns of the same size with only one. || Có thể vì dân ham đọc nên mới có nhiều tiệm sách.
 - When a bookshop closed, most of the people who had bought books there said that they were sorry to see it go. || Tiếc nuối không cho biết họ có đọc ít đi hay không, và vì sao.
 E Lũ làm tiệm đóng cửa, không phải vì ế: dân vẫn đọc nhiều TRƯỚC đó mà sau đó đọc ít đi, nên việc đóng cửa là nguyên nhân.
@@ -223,7 +223,7 @@ N Living smooth bacteria were found in the blood of these mice.
 Q The student wants to present the evidence that something had passed from the dead bacteria to the living ones. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Mice that were given dead smooth bacteria together with living rough ones died, and living smooth bacteria, which they had not been given, were found in their blood.
 - The smooth kind of bacteria killed the mice, but when smooth bacteria had been killed by heat, they did the mice no harm. || Chỉ cho thấy vi khuẩn chết thì vô hại, chưa có gì "truyền sang".
-- Frederick Griffith studied two kinds of bacteria in mice in 1928 and found that the smooth kind killed them and that the rough kind did not. || Chỉ nêu hai loại khác nhau.
+- Frederick Griffith studied two kinds of bacteria in mice in 1928 and found that the smooth kind killed them and that the rough kind did not, at least while the bacteria were living. || Chỉ nêu hai loại khác nhau.
 - Mice that were given dead smooth bacteria were not harmed, and neither were mice that were given living bacteria of the rough kind. || Hai trường hợp riêng rẽ đều vô hại; thiếu kết quả khi TRỘN chung.
 E Cho vào: loại nhẵn đã chết + loại nhám còn sống. Tìm thấy: loại nhẵn CÒN SỐNG. Loại nhám đã nhận được gì đó và biến thành nhẵn.
 K So thứ CHO VÀO với thứ TÌM THẤY. Chỗ chênh lệch (nhẵn mà sống) chính là bằng chứng.

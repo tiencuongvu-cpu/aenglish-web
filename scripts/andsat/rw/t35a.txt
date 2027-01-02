@@ -79,7 +79,7 @@ E Máu khác nhóm trộn vào thì vón; ghép đúng nhóm thì an toàn: trư
 P Many teachers advise students to study in one quiet place. Psychologist Mirela Fontaine claims that students remember a list of words better if they study it in two different rooms, because each room gives them a separate set of reminders. Her own students do not like to hear this. They have favorite chairs, they say, and they lose time when they have to pack up their books and move. She has asked them to try it for one week with lists of words that none of them has seen before, and to write down where they were sitting.
 Q Which finding, if true, would most directly support Fontaine's claim?
 + Students who studied a list once in each of two rooms recalled more words than those who studied it twice in the same room.
-- Students who studied a list in a quiet room recalled more words than those who studied it in a noisy room. || So yên tĩnh với ồn ào, không so một phòng với hai phòng.
+- Students who studied a list in a quiet room recalled more words than those who studied it in a noisy room with a window on the street. || So yên tĩnh với ồn ào, không so một phòng với hai phòng.
 - Students who studied a list twice recalled more words than those who studied it only once. || So số LẦN học, không so số phòng.
 - Students who studied in two rooms said that they had found the work more interesting than usual. || Nói về sự thích thú, không nói về trí nhớ.
 E Cùng học hai lần; chỉ khác là một hay hai phòng; nhóm hai phòng nhớ nhiều hơn.

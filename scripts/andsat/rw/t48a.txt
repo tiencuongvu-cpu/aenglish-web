@@ -66,7 +66,7 @@ K Tách hai lớp: bằng chứng (đúng) và điều nó chứng minh (không)
 P The following text is from Virginia Woolf's 1929 essay "A Room of One's Own." Women have served all these centuries as looking-glasses possessing the magic and delicious power of reflecting the figure of man at twice its natural size. Without that power probably the earth would still be swamp and jungle. The glories of all our wars would be unknown.
 Q Which choice best states the main idea of the text?
 + Men have depended on women for the exaggerated belief in themselves that lies behind much of what they have done.
-- Men have given women little credit for having fought beside them in the wars that made them famous. || Không nói phụ nữ ra trận.
+- Men have given women little credit for having fought beside them in the wars that made them rich and famous. || Không nói phụ nữ ra trận.
 - Women have been taught to care more about their looks than about the affairs of the world. || Gương là hình ảnh so sánh: phụ nữ LÀ gương.
 - Women have believed themselves to be half as important as the men with whom they have lived. || "twice its natural size" nói về hình ảnh ĐÀN ÔNG được phóng to.
 E Phụ nữ là gương phóng đàn ông to GẤP ĐÔI; không có nó thì không có chiến công: đàn ông DỰA vào đó.
@@ -83,7 +83,7 @@ P Many elevators have a button for closing the doors, and in many of them, the b
 Q Which finding, if true, would most directly support Ricci's claim?
 + In elevators whose doors all took six seconds to close, passengers who pressed an unconnected button guessed four seconds on average, and passengers who had no button guessed seven.
 - In elevators whose buttons were connected, passengers who pressed the button waited four seconds on average, and passengers who had no button waited seven. || Nút có tác dụng thật và thời gian chờ khác nhau.
-- In elevators whose doors all took six seconds to close, passengers who pressed an unconnected button and passengers who had no button both guessed seven seconds on average. || Không khác nhau: trái với nhận định.
+- In elevators whose doors all took six seconds to close, passengers who pressed an unconnected button and passengers who had no button to press both guessed seven seconds on average. || Không khác nhau: trái với nhận định.
 - In elevators whose buttons were unconnected, passengers who were told so beforehand pressed the button less often than passengers who were told nothing. || Nói về số lần bấm, không phải cảm giác thời gian.
 E Cần: chờ BẰNG NHAU (6 giây), nút KHÔNG nối, người bấm thấy NGẮN hơn.
 K "the same wait" là bẫy: đáp án hai làm thời gian thật khác nhau nên không chứng minh gì về cảm giác.
@@ -92,7 +92,7 @@ P William Wordsworth's 1850 poem "The Prelude" includes a memory of boyhood in w
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "the grim shape / Towered up between me and the stars, and still, / For so it seemed, with purpose of its own / And measured motion like a living thing, / Strode after me."
 - "lustily / I dipped my oars into the silent lake, / And, as I rose upon the stroke, my boat / Went heaving through the water like a swan" || Lúc đầu cậu còn vui; con thuyền như thiên nga.
-- "It was an act of stealth / And troubled pleasure, nor without the voice / Of mountain-echoes did my boat move on" || Nói cảm giác lén lút, chưa có ai đuổi theo.
+- "It was an act of stealth / And troubled pleasure, nor without the voice / Of mountain-echoes did my boat move on; / Leaving behind her still, on either side, / Small circles glittering idly in the moon" || Nói cảm giác lén lút, chưa có ai đuổi theo.
 - "There in her mooring-place I left my bark,— / And through the meadows homeward went, in grave / And serious mood" || Kể lúc trở về.
 E "with purpose of its own... like a living thing, / Strode after me": ngọn núi SỐNG và ĐUỔI theo.
 #COQ X

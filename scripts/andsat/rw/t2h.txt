@@ -55,7 +55,7 @@ P2 Translator Kenji Arata leaves certain words in his translations untranslated 
 Q Based on the texts, how would Arata (Text 2) most likely respond to Pell's argument (Text 1)?
 + By contending that making readers forget a work's origins hides something they ought to notice
 - By conceding that unexplained words are a flaw that translators should try to avoid || Ông cố ý giữ lại những từ đó.
-- By claiming that novels should be read only in the language in which they were written || Ông vẫn dịch.
+- By claiming that novels should be read only in the language in which their authors first wrote them || Ông vẫn dịch.
 - By suggesting that readers seldom notice the choices that translators make || Ông muốn họ nhận ra.
 E Pell: độc giả nên QUÊN đây là bản dịch. Arata: vấp vào từ lạ cho độc giả biết "something true" về nguồn gốc. Hai quan điểm đối lập ở chỗ có nên che nguồn gốc hay không.
 #CID H

@@ -78,7 +78,7 @@ E "conceal the shudder" = giấu sự chê; "playing upon that simple instrument
 P The owner of a small cinema has noticed that people who come to the late show leave more rubbish under their seats than people who come in the afternoon. Her brother says that the late crowd is younger and simply has worse manners. She is not so sure. In the afternoon, she says, the lights come up slowly and a boy stands at the door with a large bin. At night the boy has gone home. She claims that people leave their rubbish behind mainly because they see nowhere to put it.
 Q Which finding, if true, would most directly support the owner's claim?
 + When the boy stood at the door with the bin after the late show, the late crowd left no more rubbish than the afternoon crowd.
-- When the late show was a film for children, the audience was younger than usual and left more rubbish than before. || Kết quả này nghiêng về ý của anh trai bà: tuổi trẻ thì bừa hơn.
+- When the late show was a film for children, the audience was younger than usual and left more rubbish than before under the seats. || Kết quả này nghiêng về ý của anh trai bà: tuổi trẻ thì bừa hơn.
 - When the lights came up quickly after the afternoon show, people left the cinema sooner and talked less on the way. || Nói về ánh sáng và tốc độ ra về, không đo rác.
 - When the late crowd was asked about the rubbish, most of them said that they had not noticed it under their seats. || Không để ý thấy rác không cho biết vì sao họ bỏ lại.
 E Giữ nguyên khán giả khuya, chỉ thêm THÙNG RÁC mà rác giảm bằng buổi chiều → nguyên nhân là không có chỗ bỏ.
@@ -208,7 +208,7 @@ Q The student wants to explain why the first synchronized skating team was forme
 + Richard Porter formed the first synchronized skating team so that the crowd at hockey games would have something to watch during breaks.
 - Synchronized skating, which is performed by teams of sixteen skaters, began in 1956 in Ann Arbor, Michigan. || Cho biết khi nào và ở đâu, chưa cho biết VÌ SAO đội ra đời.
 - Richard Porter, a skating coach, formed a team in 1956, and the first world championships were held in 2000. || Hai mốc thời gian đặt cạnh nhau, không có lý do nào.
-- The first world championships in synchronized skating were held in Minneapolis, more than forty years after the sport began. || Nói về giải vô địch, không nhắc tới mục đích của đội đầu tiên.
+- The first world championships in synchronized skating were held in Minneapolis, more than forty years after the sport began in Ann Arbor. || Nói về giải vô địch, không nhắc tới mục đích của đội đầu tiên.
 E "why... was formed" → mục đích: giải trí cho khán giả lúc nghỉ giữa trận khúc côn cầu.
 #SYN H
 N Williamina Fleming was born in Scotland in 1857 and moved to Boston with her husband, who soon left her.

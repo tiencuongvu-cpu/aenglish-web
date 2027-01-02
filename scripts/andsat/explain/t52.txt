@@ -340,13 +340,13 @@ C Nói họ CHỌN loại nào, không nói chơi ra sao. Đáp án á quân.
 D Nói người chơi lâu năm.
 M Gạch động từ của nhận định: PLAY BETTER. Bằng chứng phải đo điểm, không đo lựa chọn.
 
-@t52e.12 84e1d5
+@t52e.12 eb39fd
 S Nhận định: ánh sáng MÀU làm nàng trông như THÁNH.
 S Màu: "ROSE-bloom fell on her hands", "soft AMETHYST". Thánh: "a GLORY, like a SAINT".
 S Đáp án B có cả hai.
 A Có màu xanh và vải trắng, nhưng không có ánh sáng và không có vẻ thánh. Đáp án á quân.
 C Tả tấm thảm bay trong gió.
-D Tả cú và thỏ lạnh.
+D Tả cú, thỏ và bầy cừu trong đêm lạnh.
 M Hai thứ phải có: colored light + holy. Amethyst là đá tím, glory ở đây là vầng sáng quanh đầu.
 
 @t52e.13 846fe9
@@ -574,7 +574,7 @@ B Không nói ông không giải thích. Họ thiếu dụng cụ, không thiế
 C Nghề bia cho biết vì sao ông đo GIỎI, không nói ai khinh ông.
 M Câu cuối xác nhận: người tin ông trước là người có dụng cụ TỐT như ông. Vậy người không tin là người không có.
 
-@t52h.11 cd0a23
+@t52h.11 b2d103
 S Hai ý: áo đỏ làm VẬN ĐỘNG VIÊN bạo hơn, hay làm TRỌNG TÀI chấm khác.
 S Trận đã quay sẵn: vận động viên không đổi gì. Chỉ đổi màu bằng máy.
 S Điểm đổi theo màu: lỗi ở trọng tài. Đáp án B.
@@ -583,7 +583,7 @@ C Xem đen trắng mà điểm vẫn như cũ thì màu KHÔNG tác động tớ
 D Trận sít sao thì yếu tố nhỏ nào cũng thấy rõ, ý nào cũng đoán được.
 M Tách hai người bị nghi: giữ NGUYÊN một bên (trận quay sẵn), đổi bên kia.
 
-@t52h.12 1654fd
+@t52h.12 f2b5d5
 S Lời dẫn có hai phần: người thời ông KIỆT vì nhiều mục đích, và khuyên TRÁNH xa.
 S "DIVIDED AIMS", "heads O'ERTAX'D": nhiều mục đích, mệt mỏi. "FLY hence, our contact FEAR!": hãy tránh.
 S Đáp án C có cả hai.

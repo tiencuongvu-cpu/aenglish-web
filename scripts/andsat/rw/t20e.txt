@@ -86,7 +86,7 @@ E Xóa mùi đi mà chúng không tới nữa: chúng tìm đường bằng mùi
 P Twelfth Night is a play by William Shakespeare, first performed in about 1602. A student claims that in one scene, Duke Orsino hopes to be cured of a feeling by having too much of what feeds it. The duke believes that he is in love with a rich lady, who wants nothing to do with him, and he is listening to sad music.
 Q Which quotation from the play most effectively illustrates the student's claim?
 + "If music be the food of love, play on; / Give me excess of it, that, surfeiting, / The appetite may sicken, and so die."
-- "Make me a willow cabin at your gate, / And call upon my soul within the house" || Viola nói về cách mình sẽ yêu, không phải muốn hết yêu.
+- "Make me a willow cabin at your gate, / And call upon my soul within the house; / Write loyal cantons of contemned love / And sing them loud even in the dead of night" || Viola nói về cách mình sẽ yêu, không phải muốn hết yêu.
 - "She sat like Patience on a monument, / Smiling at grief." || Tả một người chịu đựng nỗi buồn.
 - "O Time, thou must untangle this, not I; / It is too hard a knot for me t' untie." || Nói về một tình thế rối rắm, nhờ thời gian gỡ.
 E "Give me excess of it" (cho thật nhiều) để "The appetite may sicken, and so die" (cơn thèm chán rồi chết).

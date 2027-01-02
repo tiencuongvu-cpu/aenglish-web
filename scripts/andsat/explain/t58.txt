@@ -78,7 +78,7 @@ B Đảo ngược dữ kiện. Họ tin mình đoán giỏi hơn sự thật, kh
 C Nhóm nhớ đúng khác ở chỗ đã viết lý do lúc dự đoán. Đoạn không chia ai theo dõi vụ án nhiều hay ít.
 D Đây là lời giải thích mà phần thưởng đã loại. Nếu chỉ thiếu cố gắng thì có tiền họ phải nhớ khá hơn.
 M Trong đoạn kể nghiên cứu, mỗi phép thử loại một lời giải thích. Ghi ra: thử gì, kết quả nào, loại được ý nào.
-@t58a.11 614c5c
+@t58a.11 499e6a
 S Hai cách giải thích: thuốc làm môi hơi sưng, hoặc môi không đổi mà não phóng to nó trên bản đồ cơ thể.
 S Muốn ủng hộ Lindqvist thì phải có hai điều cùng lúc: người ta CẢM THẤY môi to, và môi thật KHÔNG to ra.
 S Câu C có cả hai: chọn hình cái miệng quá lớn, trong khi "measurements showed no swelling".
@@ -294,7 +294,7 @@ B "Simple" tả cây đàn, tức là con người dễ bị lay chuyển. Nó k
 C "Shudder" là rùng mình vì ghê. Người thán phục thì không rùng mình rồi giấu đi.
 D "Conceal" là che giấu. Ông không thú nhận gì, và còn bắt tay vào việc ngay.
 M Gặp ẩn dụ kéo dài (instrument, playing, stops) thì xác định ai là người chơi, ai là cây đàn. Ý của câu nằm trong quan hệ ấy.
-@t58e.11 300315
+@t58e.11 7bb9b4
 S Em trai bà chủ nói khách khuya trẻ và thiếu ý thức. Bà nói họ "see nowhere to put it".
 S Buổi chiều có cậu bé cầm thùng rác đứng ở cửa, buổi khuya thì không. Đó là điều khác nhau mà bà chỉ ra.
 S Muốn kiểm tra, giữ nguyên khách khuya và thêm thùng rác. Câu B làm vậy, và rác giảm bằng buổi chiều.
@@ -414,7 +414,7 @@ A "For that reason" nói bài hát nổi tiếng vì ông bỏ nghề. Hai chuy�
 B "In the same way" cần hai số phận giống nhau. Vở diễn chết, còn bài hát thì sống.
 D "To begin with" mở đầu một chuỗi, trong khi câu này là cái kết.
 M Không phải từ nối nào cũng là but hay so. Khi hai câu chỉ cách nhau về thời gian, hãy tìm cụm chỉ thời gian.
-@t58e.26 d21990
+@t58e.26 289b20
 S Mục tiêu hỏi VÌ SAO đội đầu tiên được lập.
 S Ghi chú ba có mục đích: "to entertain the crowd during breaks in hockey games".
 S Câu D nêu người lập và lý do, bằng chữ "so that".
@@ -486,7 +486,7 @@ A Hiểu theo mặt chữ. "In that sentence" cho biết chị tìm trong câu v
 C "For a long time" cho thấy chị đọc rất kỹ. Lỗi nằm ở cách viết của anh.
 D Câu cuối mỉa mai: gộp lại thì thành tiểu sử của "a remarkably upset woman". Chị chưa hề nguôi.
 M Câu in đậm nói bóng thì lựa chọn hiểu theo nghĩa đen gần như luôn sai. Tìm câu giải nghĩa nó ở ngay phía sau.
-@t58h.8 4697f0
+@t58h.8 b6b7d0
 S Text 1 thương hại người xưa: họ thà thêm vòng tròn còn hơn bỏ một sai lầm.
 S Text 2: các vòng tròn ấy "worked". Năm 1400, họ đoán vị trí sao Hỏa giỏi ngang Copernicus.
 S Họ thiếu "a reason to change", vì hệ mới "was no better at the one task" mà người ta cần. Câu A nói đúng điều này.
@@ -518,7 +518,7 @@ A Cảnh bữa ăn lúc đầu. Hai cái ly còn chưa xuất hiện.
 B Ly rượu và ly ngải đắng chỉ là việc xảy ra. Chưa có suy nghĩ nào của người kể.
 D Á quân. Có sự khó hiểu, có nụ cười của Cliff. Nhưng người kể chưa so mình với ông ấy, nên thiếu phần mong mỏi.
 M Nhận định dài thì đánh số từng phần. Câu trích á quân thường đúng hai phần và hụt đúng phần quan trọng nhất.
-@t58h.12 32cca0
+@t58h.12 09fb84
 S Lukic cho rằng ong theo dõi điệu nhảy chỉ học được MÙI, rồi bay về "places that they already know". Chúng bỏ qua góc nhảy.
 S Bằng chứng cần tách hai điều: bay về chỗ quen có mùi ấy, và chỗ ấy KHÔNG nằm theo hướng điệu nhảy chỉ.
 S Câu D: bay tới ruộng oải hương từng ghé, "which lay in another direction". Đủ cả hai.

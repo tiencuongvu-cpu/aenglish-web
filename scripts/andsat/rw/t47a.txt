@@ -199,7 +199,7 @@ N The effect is weaker on damp days.
 Q The student wants to explain how a charged balloon is able to stick to a wall. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The balloon pushes away the electrons in the wall's surface, and the slight positive charge that is left there attracts it.
 - Rubbing a balloon on dry hair moves electrons from the hair to the balloon, which then has a negative charge. || Nói vì sao bóng tích điện, chưa nói vì sao dính tường.
-- A balloon that has been rubbed on dry hair will stick to a wall, although the effect is weaker on damp days. || Nêu hiện tượng, không giải thích.
+- A balloon that has been rubbed on dry hair will stick to a wall, although the effect is weaker on damp days than it is on dry ones. || Nêu hiện tượng, không giải thích.
 - The electrons that a balloon gains from dry hair give it a negative charge, an effect that is weaker on damp days. || Không nhắc tới bức tường bị ảnh hưởng ra sao.
 E "how... stick to a wall": đẩy electron trên mặt tường → mặt tường hơi DƯƠNG → hút bóng.
 #SYN H

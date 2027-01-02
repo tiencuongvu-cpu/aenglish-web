@@ -88,7 +88,7 @@ B Bà KHÔNG nhận lời giải thích do tán xạ.
 D "They had been RECORDED BEFORE", và bà không cải tiến máy, bà chỉ biết máy nào đáng tin. Đáp án á quân.
 M Explain away = giải thích cho qua chuyện, ứng với put them down to. Đáp án đúng thường đổi cụm của bài sang cụm cùng nghĩa.
 
-@t32a.11 78fd7c
+@t32a.11 76cef6
 S Người quy hoạch: nhờ YÊN TĨNH. Obi: nhờ KỂ BỆNH được nhiều hơn.
 S Cần: vẫn ồn, chỉ thêm chỗ kể bệnh riêng.
 S Phòng chung, mỗi ngày được đưa ra nói riêng với y tá, hồi phục nhanh bằng phòng riêng: đáp án D.
@@ -97,7 +97,7 @@ B Ngủ ngon hơn, không có gì về hồi phục.
 C Nói chuyện như nhau mà phòng ồn khỏi chậm hơn: ủng hộ thuyết yên tĩnh.
 M Claim X over Y: giữ Y nguyên, đổi X, xem kết quả có đổi không. Dấu hiệu: "although their rooms were NO QUIETER".
 
-@t32a.12 33a4cd
+@t32a.12 ac62be
 S Nhận định: thế giới to hay nhỏ là tùy NGƯỜI NHÌN.
 S "NO WIDER than the HEART is wide", "NO HIGHER than the SOUL is high".
 S Thế giới đo bằng trái tim và tâm hồn: đáp án B.
@@ -223,7 +223,7 @@ B For example: đây là kết luận, không phải ví dụ. Đáp án á quâ
 D Otherwise = nếu không thì. Nếu không có anh thì ta đâu có cười được.
 M If anything = đúng ra thì ngược lại. Nó đứng sau một ý bị bác và đưa ra ý trái chiều mạnh hơn.
 
-@t32a.26 9a23fe
+@t32a.26 36b38b
 S Mục tiêu: CẢM GIÁC của Payne được chứng minh là đúng ra sao.
 S Ba mảnh: bà thấy rung mà không NGHE, ghi âm rồi chạy NHANH, và nghe được tiếng kêu quá trầm.
 S Đáp án B có đủ.
@@ -232,7 +232,7 @@ C Có cách làm mà thiếu kết quả. Đáp án á quân. Chi tiết chưa d
 D Chỉ có cảm giác ban đầu, chưa có bước kiểm.
 M How X was shown to be correct = điều đoán + cách thử + kết quả. Ba mảnh, đếm đủ.
 
-@t32a.27 acef48
+@t32a.27 ef5c5f
 S Mục tiêu: CÂY được lợi gì từ con vật nó KHÔNG bắt.
 S Con vật: chuột chù cây tới liếm nắp. Nó để lại PHÂN trong bình.
 S Lợi: hơn nửa NITƠ trong lá là từ phân ấy. Đáp án A có đủ.
@@ -331,7 +331,7 @@ C "It was NOT UNUSUAL": việc này khá thường.
 D Cạo da để dùng lại, không phải để cứu thú, và các tác phẩm được TÌM LẠI nhờ vậy. Đáp án á quân vì có đủ chữ toán và triết.
 M It has lately been pointed out, HOWEVER: ý mới nằm sau chữ này. Đáp án có dạng seemed X turned out Y.
 
-@t32e.11 a5d6b2
+@t32e.11 f17c0b
 S Nassar: TRÒ CHUYỆN quan trọng hơn chữ trong sách.
 S Cần: ít sách mà có trò chuyện, so với nhiều sách đọc một mạch.
 S Một cuốn có nói chuyện thắng ba cuốn không dừng: đáp án A.
@@ -574,7 +574,7 @@ C Không nói chỉ nghiên cứu được ngoài rừng.
 D Họ không kết luận ý ấy SAI, và họ không phải người chống từ đầu.
 M Chưa đủ bằng chứng khác với đã bị bác. Câu cuối (begun to report BEFORE we had learned) nói đúng mức ấy.
 
-@t32h.11 033421
+@t32h.11 1df3b8
 S Lời giải thích kia: người ÍT THAM VỌNG mới xin làm ở nhà. Reyes: sếp giao việc hay cho người mình THẤY.
 S Loại chuyện tham vọng bằng cách BỐC THĂM ai ở nhà.
 S Người ở nhà nhận ít việc quan trọng hơn, trừ khi sếp giao theo DANH SÁCH: đáp án C.
@@ -709,7 +709,7 @@ B By way of apology: ông không xin lỗi, ông bỏ chín năm để được 
 C Consequently, she thought: bà không hề nghĩ chê thì sẽ được in lên bìa. Đáp án á quân.
 M Meant as X, mà được dùng như Y: người nói ngạc nhiên. Từ nối kể PHẢN ỨNG của nhân vật.
 
-@t32h.26 9f61e2
+@t32h.26 65fac3
 S Mục tiêu: Foote thấy ý nghĩa cho CẢ HÀNH TINH.
 S Từ ống kính: khí carbon dioxide nóng nhất. Tới trái đất: bầu khí quyển như vậy sẽ làm TRÁI ĐẤT nóng.
 S Đáp án C có cả bước nhảy ấy.

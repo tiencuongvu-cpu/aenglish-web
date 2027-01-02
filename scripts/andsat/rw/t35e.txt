@@ -198,7 +198,7 @@ N Some scientists think that catching a yawn is related to understanding how oth
 N Children begin to understand other people's feelings better at about four.
 Q The student wants to present evidence that catching a yawn is related to understanding how others feel. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Children hardly ever catch a yawn before they are about four, the age at which they begin to understand other people's feelings better.
-- People often yawn when they see someone else yawn, and some scientists have tried to learn why this happens. || Nêu hiện tượng, không có bằng chứng.
+- People often yawn when they see someone else yawn, dogs sometimes yawn when their owners do, and some scientists have tried to learn why this happens. || Nêu hiện tượng, không có bằng chứng.
 - Dogs sometimes yawn when their owners do, and people of many ages often yawn when they see someone else yawn. || Không nhắc tới việc hiểu cảm xúc.
 - Some scientists think that catching a yawn is related to understanding how others feel, and others do not. || Chỉ nêu ý kiến; "others do not" không có trong ghi chú.
 E Bằng chứng: hai khả năng xuất hiện CÙNG MỘT TUỔI (khoảng bốn).
@@ -211,6 +211,6 @@ N Braille's system uses no more than six dots, so that one fingertip can cover a
 Q The student wants to explain what made Braille's system easier to read by touch than night writing. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Night writing used as many as twelve dots for each symbol, but Braille's system uses no more than six, so that one fingertip can cover a letter.
 - Braille, a French teacher who had lost his sight as a child, was shown a system called night writing in 1821. || Kể tiểu sử, không so sánh hai hệ thống.
-- Night writing had been invented for soldiers who needed to read in the dark, but Braille's system is used by people who cannot see. || So người DÙNG, không nói cái nào dễ đọc hơn.
+- Night writing had been invented so that soldiers could read messages in the dark, whereas Braille's system was made by a teacher who had lost his sight as a child. || So mục đích và người làm ra, không so cách đọc bằng ngón tay.
 - Both night writing and Braille's system use raised dots, which can be read with the fingers. || Nêu điểm GIỐNG.
 E Dễ đọc hơn vì ít chấm hơn (12 → 6), vừa một đầu ngón tay.

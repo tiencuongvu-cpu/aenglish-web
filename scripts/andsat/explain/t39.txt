@@ -43,7 +43,7 @@ B Easy to predict = dễ đoán, ông không đoán.
 C Worth the trouble = đáng công, trái ý.
 M Beside the point = lạc khỏi vấn đề. Phân biệt với out of the question = không thể được.
 
-@t39a.6 b3998b
+@t39a.6 e51f2c
 S Người mẹ nói đời mình "ain't been no CRYSTAL STAIR" = không phải cầu thang pha lê.
 S Cầu thang ấy có đinh, dằm, ván BONG, chỗ trơ không thảm.
 S Ví đời khổ với cầu thang hỏng: đáp án A.
@@ -79,7 +79,7 @@ C "DON'T tell!": không muốn ai biết. Đáp án á quân vì người đời
 D Không nói tuổi tác.
 M Dreary = buồn chán. Nhà thơ chê SOMEBODY, không chê nobody. So thái độ với hai từ viết hoa ấy.
 
-@t39a.10 839081
+@t39a.10 aae5df
 S Khách nghe thì tiếng kêu "all sound ALIKE".
 S Máy tính: kêu vì DIỀU HÂU khác kêu vì CHÓ, áo vàng khác áo xanh.
 S Chứa nhiều tin hơn người ta nghe ra: đáp án B.
@@ -88,7 +88,7 @@ C Ngược: không có diều hâu chúng vẫn chui xuống hang.
 D Không nói nhận ra bạn cùng nhóm.
 M Đối chiếu câu đầu (nghe giống nhau) với kết quả máy tính (khác nhau). Đáp án chỉ là hiệu của hai điều ấy.
 
-@t39a.11 e44393
+@t39a.11 111830
 S Overgaard: trẻ học GIAI ĐIỆU tiếng cha mẹ từ TRƯỚC khi sinh.
 S Vậy ngay những ngày ĐẦU phải khóc khác nhau theo tiếng.
 S Trẻ Pháp khóc lên giọng, trẻ Đức khóc xuống giọng: đáp án D.
@@ -223,7 +223,7 @@ B As a result: muốn khỏe không làm người ta bỏ. Đáp án á quân.
 D In particular cần chi tiết của ý trước.
 M ONLY one in five báo ít hơn mong đợi. Mong đợi bị trái: even so, however.
 
-@t39a.26 e783df
+@t39a.26 14894b
 S Mục tiêu: ƯU ĐIỂM của giống lúa mì Borlaug.
 S Lúa thường thân cao, bông nặng thì ĐỔ. Lúa của ông thân NGẮN, DÀY nên đỡ được.
 S Đáp án B.
@@ -331,7 +331,7 @@ B Chỉ người thích bướm để lại vài cây. Một chi tiết.
 C Vết rát mất khi LUỘC lá, và thiếu các ích lợi khác. Đáp án á quân.
 M C và D mở đầu giống nhau. Main idea phải gộp được mọi câu sau yet: súp, vải, bướm.
 
-@t39e.11 437319
+@t39e.11 4f37e8
 S Kolar: khách theo điều họ tin KHÁCH KHÁC làm, hơn là theo lý do môi trường.
 S So hai tấm thẻ: "MOST GUESTS... use their towels again" với "protect the ENVIRONMENT".
 S Thẻ thứ nhất thắng: đáp án B.
@@ -475,7 +475,7 @@ C Nói đo đất.
 D Almanac dùng kiến thức thiên văn, nhưng là việc SAU khi đã học. Đáp án á quân.
 M How he LEARNED khác với what he DID with it. Tìm taught, studied, read.
 
-@t39e.27 da0383
+@t39e.27 e6e673
 S Mục tiêu: đối lập ĐỀ TÀI thơ.
 S Li Bai: RƯỢU, TRĂNG. Du Fu: CHIẾN TRANH, nỗi khổ.
 S Đáp án C, có whereas.
@@ -718,7 +718,7 @@ C Gỗ năm 190 cho mốc đóng tàu, đồng xu cho mốc muộn hơn. Đáp �
 D Đồng CŨ nhất cho mốc lỏng nhất.
 M Mốc chặt nhất là vật MỚI nhất trên tàu. Năm BCE đếm ngược: 146 muộn hơn 190 và 210.
 
-@t39h.27 6a05ac
+@t39h.27 5b6b5e
 S Mục tiêu: hai bên cần nhau KHÔNG ĐỀU.
 S Tảo sống được MỘT MÌNH. Nấm không có tảo thì lớn rất kém.
 S Đáp án A, có whereas.

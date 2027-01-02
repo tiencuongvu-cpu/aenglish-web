@@ -83,7 +83,7 @@ K "however" đánh dấu chỗ lật: trước nó là "vandalism", sau nó là 
 P Children who are read to every evening know more words when they start school. Psychologist Farid Nassar claims that the words in the books matter less than the conversation that the books start. A parent who stops to ask what the bear will do next, he says, is teaching more than one who reads beautifully to the end.
 Q Which finding, if true, would most directly support Nassar's claim?
 + Children whose parents read them one book and talked about it learned more new words than children whose parents read them three books without stopping.
-- Children whose parents read them three books every evening learned more new words than children whose parents read them one. || Nhiều sách hơn thì tốt hơn: ủng hộ "the words in the books".
+- Children whose parents read them three books every evening learned more new words than children whose parents read them one, and most of them asked for the same books. || Nhiều sách hơn thì tốt hơn: ủng hộ "the words in the books".
 - Children whose parents read beautifully asked to be read to more often than other children did. || Nói về việc thích nghe, không đo số từ học được.
 - Children whose parents talked with them a great deal had usually begun to speak at an earlier age. || Không có sách; và là tuổi biết nói, không phải từ mới nhờ đọc.
 E Ít chữ hơn (một quyển) mà có TRÒ CHUYỆN thì học nhiều hơn ba quyển đọc một mạch.

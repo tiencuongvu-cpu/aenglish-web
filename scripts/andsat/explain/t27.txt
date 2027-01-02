@@ -88,7 +88,7 @@ C Ngược lại, chạm chậm mới gây cười.
 D "They were still doing it to themselves" mà vẫn cười.
 M Thí nghiệm đổi MỘT thứ (độ trễ) thì ý chính phải nói về đúng thứ đó: đoán trước được hay không.
 
-@t27a.11 a30951
+@t27a.11 6c8538
 S Lời của Prell: để TÁO cùng phòng thì khoai nảy mầm MUỘN hơn.
 S Cần hai nhóm khoai giống nhau, chỉ khác có táo hay không, và đo ngày nảy mầm.
 S Cùng ruộng, có táo muộn hơn hai tuần: đáp án D.
@@ -331,7 +331,7 @@ B Lý do là số vòng xoay, không phải bơ nặng.
 C Không có so sánh bánh có bơ với không bơ.
 M Câu đùa ở cuối minh họa ý chính, chứ không phải ý chính. Tìm câu giải thích: "It has more to do with TABLES".
 
-@t27e.11 cb1fb6
+@t27e.11 fde0aa
 S Thị trưởng: có BẢNG báo phút chờ thì người ta đi xe nhiều hơn.
 S Cần so trạm CÓ bảng với trạm KHÔNG, và đếm khách.
 S Trạm có bảng tăng, trạm khác giữ nguyên: đáp án A.
@@ -340,7 +340,7 @@ C So mái che, không so bảng.
 D Xe đúng giờ hơn là yếu tố khác, không nói số khách.
 M The other stops stayed the same là nhóm đối chứng, nó loại các lý do khác như thời tiết. Ưu tiên đáp án có nhóm này.
 
-@t27e.12 3b59f6
+@t27e.12 8225da
 S Nhận định: người nói NHỚ một người không còn nữa.
 S "O for the touch of a VANISH'D hand" = ước được chạm bàn tay đã khuất. "A voice that is STILL" = giọng nói đã im.
 S Đáp án B.
@@ -574,7 +574,7 @@ B Là bài học người đọc dễ rút từ câu cuối, nhưng bài không 
 D Thư tăng, thiên thạch thật thì không.
 M Đoạn có một cú bất ngờ ở giữa (The number of letters doubled). Ý chính phải giải thích cú bất ngờ ấy.
 
-@t27h.11 94f92f
+@t27h.11 cdcf5c
 S Solheim: không phải NHẠC, mà là TIỀN của cha mẹ, mua được thêm nhiều thứ giúp học.
 S Muốn thử: cho học nhạc mà KHÔNG phụ thuộc tiền, tức là bốc thăm.
 S Được học nhạc miễn phí mà toán không hơn: đáp án D.
@@ -583,7 +583,7 @@ B Giỏi toán rồi mới xin học nhạc: cũng gỡ công của nhạc, như
 C Học lâu thì giỏi toán hơn: nghe có lợi cho nhạc.
 M Bốc thăm (by lot) làm hai nhóm giàu nghèo như nhau. Khi ấy còn khác biệt thì do nhạc, hết khác biệt thì nhạc vô can.
 
-@t27h.12 b6201d
+@t27h.12 8fb4bc
 S Nhận định: vua cũng có NHU CẦU như mọi người.
 S "I live with BREAD LIKE YOU, feel WANT, taste GRIEF, need FRIENDS".
 S Đáp án B.

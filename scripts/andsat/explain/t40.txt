@@ -52,7 +52,7 @@ B Sóng lên rồi xuống dễ gợi vòng lặp, nhưng bài nói tới END v�
 C Không có ai đứng xem sóng.
 M Like as... so... là khung ví von. B và D cùng mở đầu, tìm chữ chỉ CHIỀU: forwards hay quay lại.
 
-@t40a.7 35eb7a
+@t40a.7 6e46a4
 S Máy Newcomen phí gần hết nhiên liệu. Câu in đậm: theo chuẩn nay, nó DỞ tệ.
 S "BUT it stood on top of a COAL MINE": đốt than vụn không ai mua.
 S Chê đúng, nhưng ở chỗ ấy chẳng quan trọng: đáp án A.
@@ -223,7 +223,7 @@ C On the contrary: hai chuyến giống nhau.
 D Until that time: quy luật cây không dừng năm 1802.
 M Same ở hai bên thì là so sánh giống. Núi vài dặm, trái đất hàng nghìn dặm: scale.
 
-@t40a.26 53fea3
+@t40a.26 913448
 S Mục tiêu: VÌ SAO việc tìm hình insulin mất LÂU.
 S Phương pháp "TOO WEAK for a molecule of that size", phải cải tiến hàng chục năm.
 S Đáp án D.
@@ -574,7 +574,7 @@ B Đất và khí hậu đổi thì hợp lý ngoài đời, nhưng đoạn khô
 D Hạt vẫn mọc tốt.
 M According to the text: chỉ dùng lý do có trong đoạn. NOT EXACTLY là bản lề, lý do nằm sau nó.
 
-@t40h.11 77dbcf
+@t40h.11 144166
 S Solheim: chơi chậm vì PHÒNG lớn, không vì THỊ HIẾU đổi.
 S Giữ cùng nhạc trưởng, cùng bản nhạc, cùng NĂM. Chỉ đổi phòng.
 S Phòng lớn thì chậm hơn: đáp án D.
@@ -583,7 +583,7 @@ B Nói người nghe thích chậm: thị hiếu.
 C Hai việc đi cùng thời, chưa cho thấy phòng GÂY ra chậm. Đáp án á quân.
 M Tách X khỏi Y: giữ Y (in the same year thì thị hiếu như nhau), đổi X. A làm ngược lại.
 
-@t40h.12 a14851
+@t40h.12 892ddb
 S Nhận định: lời TỪ CHỐI được biến thành lời KHEN.
 S "SENT'ST IT BACK to me": nàng trả hoa. "It grows, and smells... NOT of itself, but THEE": hoa thơm mùi nàng.
 S Đáp án B có đủ.

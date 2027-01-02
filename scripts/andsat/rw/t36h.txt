@@ -219,7 +219,7 @@ Q The student wants to make the point that a mistaken theory led to a successful
 + Built to remove a smell that was wrongly believed to spread disease, Bazalgette's sewers ended cholera in the parts of London that they served by carrying away the waste that fouled its water.
 - Bazalgette's sewers, which were built after the Great Stink of 1858 to carry waste away from London, were so successful a remedy that they are still in use. || Có "successful remedy" nhưng không nêu THUYẾT SAI.
 - Most people in 1858 believed that disease was spread by bad smells, although cholera, which disappeared from parts of London, is in fact spread by dirty water. || Có thuyết sai, nhưng không nói nó DẪN TỚI việc xây cống.
-- Because cholera is spread by dirty water, Bazalgette built a system of sewers that carried waste away from the city, and the disease disappeared from the parts that it served. || Gán cho ông lý do ĐÚNG, làm mất luôn ý "mistaken theory".
+- Because cholera is spread by dirty water, Bazalgette built a system of sewers that carried waste away from the city, and the disease disappeared from the parts of London that the sewers, which are still in use, served. || Gán cho ông lý do ĐÚNG, làm mất luôn ý "mistaken theory".
 E Ba mắt xích: tin sai (mùi gây bệnh) → xây cống để khử mùi → hết dịch tả vì nước sạch.
 K "a mistaken theory LED TO a successful remedy": cần cả thuyết sai, việc làm vì thuyết ấy, và thành công.
 #SYN X

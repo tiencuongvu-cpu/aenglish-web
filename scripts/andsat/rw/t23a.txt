@@ -199,7 +199,7 @@ N It showed the head of Queen Victoria.
 Q The student wants to explain how the Penny Black changed who paid for a letter. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + With the Penny Black, the cost of a letter, which had usually been paid by the person who received it, was paid by the person who sent it.
 - The Penny Black, which went on sale in Britain in May 1840 and showed the head of Queen Victoria, was the first postage stamp. || Không nói ai trả tiền.
-- Before the Penny Black went on sale, the price of a letter in Britain depended on the distance and on the number of sheets. || Nói cách tính giá, không nói ai trả.
+- Before the Penny Black went on sale, the price of a letter in Britain depended on the distance and on the number of sheets of paper in it. || Nói cách tính giá, không nói ai trả.
 - The person who sent a letter could buy a Penny Black for one penny when it went on sale in Britain in May 1840. || Chỉ có phần SAU, thiếu trước đó ai trả.
 E "changed who paid": phải có cả TRƯỚC (người nhận) và SAU (người gửi).
 #SYN H

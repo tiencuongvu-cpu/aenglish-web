@@ -43,7 +43,7 @@ B Invention = phát minh, họ không nghĩ ra phút.
 C Calculation = phép tính. Có con số sáu mươi, nhưng họ không tính, họ coi là sẵn có. Đáp án á quân.
 M "It was a reasonable ___" gọi lại nguyên ý câu trước bằng MỘT danh từ. Took it for granted = assumption.
 
-@t45a.6 742e0d
+@t45a.6 5fe101
 S Suối hòa vào sông, sông hòa vào biển, gió hòa vào nhau.
 S "NOTHING in the world is SINGLE".
 S "Why not I with THINE?": mọi thứ có đôi, sao ta không với em? Đáp án C.
@@ -52,7 +52,7 @@ B Không giải thích sông biển có từ đâu.
 D Cũng nói tới ví dụ từ thiên nhiên, nhưng ông muốn có ĐÔI, không muốn một mình. Đáp án á quân.
 M Thơ nêu một loạt ví dụ rồi kết bằng câu hỏi: câu hỏi ấy là mục đích. C và D cùng mở đầu, chỉ khác phần sau to.
 
-@t45a.7 d5c933
+@t45a.7 8d674c
 S Trước: sao chổi 1531, 1607, 1682 đi gần như cùng đường.
 S Câu in đậm: ông ngờ đó chỉ là MỘT sao chổi.
 S Sau: "IF he was right, it would RETURN" cuối 1758. Ý ấy là gốc của lời đoán: đáp án B.
@@ -61,7 +61,7 @@ C Đêm Giáng Sinh 1758 nó quay lại: ý ông được chứng thực. Đáp 
 D Người nông dân ở tận gần cuối đoạn.
 M Đọc câu NGAY SAU câu in đậm. "If he was right" cho thấy lời đoán dựng trên ý đó.
 
-@t45a.8 c417c2
+@t45a.8 6e9520
 S Text 1: không ai còn cần danh bạ giấy.
 S Text 2: bão cắt điện, máy tính "were DARK", bốn mươi người dùng MỘT cuốn danh bạ.
 S Sách giấy vẫn có ích khi máy không chạy: đáp án A.
@@ -223,7 +223,7 @@ C For all that = dù vậy, mà câu sau không trái. Đáp án á quân.
 D By contrast: câu sau rút ra từ câu trước, không đối lập.
 M In this way = bằng cách ấy: câu trước tả cơ chế, câu sau nói tác dụng của nó.
 
-@t45a.26 422db4
+@t45a.26 4e81fb
 S Mục tiêu: LÀM SAO hình phẳng trông có chiều sâu.
 S Cần hai ghi chú: mỗi mắt thấy một hình HƠI KHÁC, và não GHÉP lại.
 S Đáp án D có cả hai.
@@ -331,7 +331,7 @@ C Không nói chuyện ngăn trẻ chạy.
 D Họ ngồi vì mỏi, nhưng rồi ngắm LÂU. Đáp án á quân vì cũng nói người ngồi.
 M B và D cùng mở đầu. Kiểm phần sau: người ngồi thì xem lâu hơn hay quá mệt để xem?
 
-@t45e.11 6ab3b8
+@t45e.11 a8e4bf
 S Nyman: lọ kín sống lâu vì CÙNG một lượng nước dùng đi dùng lại.
 S Nếu đúng thì lọ kín không mất nước, còn lọ hở thì mất.
 S Lọ hở khô sau vài tuần, lọ kín sau một năm vẫn CÂN NẶNG như cũ: đáp án C.
@@ -709,7 +709,7 @@ B In that case: không có giả định nào.
 D For this purpose: câu sau đi ngược mục đích ấy.
 M He MEANT it as... rồi as it happened: ý định một đằng, thực tế một nẻo.
 
-@t45h.26 f614f1
+@t45h.26 279253
 S Mục tiêu: VÌ SAO đứng lâu ở nơi NGUY HIỂM.
 S Nguy hiểm: mưa gây lở đất. Lý do: CỐNG ngầm và MÓNG sâu.
 S Đáp án D có cả hai, và tường còn đứng.

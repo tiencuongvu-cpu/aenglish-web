@@ -91,7 +91,7 @@ K Tìm tình huống hai thuyết đoán ngược nhau: thêm món (thuyết cũ
 P "Euclid Alone Has Looked on Beauty Bare" is a 1923 poem by Edna St. Vincent Millay. A student claims that the speaker considers even a slight and distant acquaintance with true beauty to be a blessing. The title refers to the ancient Greek mathematician who wrote the most famous book about geometry.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Fortunate they / Who, though once only and then but far away, / Have heard her massive sandal set on stone."
-- "Let all who prate of Beauty hold their peace" || Bảo người nói suông về cái đẹp im lặng.
+- "Let all who prate of Beauty hold their peace, / And lay them prone upon the earth and cease / To ponder on themselves, the while they stare / At nothing" || Bảo người nói suông về cái đẹp im lặng.
 - "O blinding hour, O holy, terrible day" || Nói về khoảnh khắc choáng ngợp, không phải sự quen biết từ xa.
 - "Euclid alone / Has looked on Beauty bare." || Chỉ một người thấy trọn vẹn: không nói về người chỉ thoáng biết.
 E "once only and then but far away" (thoáng, từ xa) + "Fortunate they" (may mắn).
@@ -207,7 +207,7 @@ N No newspaper of the time mentions any such panic.
 N The story first appeared in print many years later.
 Q The student wants to suggest that a well-known story about early film may not be true. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The story that an early audience ran in terror from the Lumières' film of a train first appeared many years later, and no newspaper of the time mentions a panic.
-- It is often said that an early audience ran away in terror from a film by Louis and Auguste Lumière that shows a train coming into a station. || Kể lại chuyện, không gợi ý nó SAI.
+- It is often said that an early audience ran away in terror from a film by Louis and Auguste Lumière that shows a train coming into a station and that was shown in Paris. || Kể lại chuyện, không gợi ý nó SAI.
 - No newspaper of the time mentions that Louis and Auguste Lumière showed a film of a train to a paying audience in Paris in December 1895. || Sai: báo không nhắc tới cơn HOẢNG LOẠN, không phải buổi chiếu.
 - Louis and Auguste Lumière, who showed films in Paris in 1895, made an early film of a train about which a well-known story appeared in print. || Không có lý do nghi ngờ.
 E Hai lý do nghi ngờ: không báo nào thời ấy nhắc, và chuyện xuất hiện trên giấy nhiều năm SAU.
@@ -221,6 +221,6 @@ N The basins save about 60 percent of the water for the next boat.
 Q The student wants to emphasize an improvement that the new locks of the Panama Canal offer over ordinary locks. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Whereas an ordinary lock loses all its water to the lower level when a boat goes down, the new locks save about 60 percent of it in basins.
 - The Panama Canal, which opened in 1914, takes the water that is lost each time a boat goes down from Gatun Lake. || Nêu nguồn nước, không nêu cải tiến.
-- New locks opened in 2016 at the Panama Canal, which had opened in 1914 and which raises and lowers boats between levels of water. || Không nói cải tiến là gì.
+- New locks opened in 2016 at the Panama Canal, which had opened in 1914 and which raises and lowers boats between levels of water in the same way as before. || Không nói cải tiến là gì.
 - The new locks of the Panama Canal, like ordinary ones, raise or lower a boat between two levels of water by filling and emptying. || Điểm GIỐNG, không phải cải tiến.
 E Cửa âu thường: mất cả; cửa âu mới: GIỮ lại khoảng 60% nước.

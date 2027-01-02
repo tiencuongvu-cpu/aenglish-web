@@ -84,7 +84,7 @@ K Hai kết quả loại hai lời giải thích: tiền không có tác dụng 
 P People who are given a local anesthetic by a dentist often report that the numbed lip feels enormous. Most suppose that the drug causes a little swelling. Neurologist Farah Lindqvist thinks that nothing has happened to the lip itself. The brain keeps a map of the body, she argues, and when signals from one part stop, the brain enlarges that part on the map.
 Q Which finding, if true, would most directly support Lindqvist's explanation?
 + People whose lips had been numbed chose a drawing of a mouth that was too large, although measurements showed no swelling.
-- People whose lips had been numbed spoke less clearly than usual until the drug had completely stopped working. || Nói khó vì môi tê; điều này không cho biết não có phóng to môi hay không.
+- People whose lips had been numbed spoke less clearly than usual until the drug had completely stopped working, about three hours later. || Nói khó vì môi tê; điều này không cho biết não có phóng to môi hay không.
 - People who were given a larger amount of the drug said that the numb feeling lasted for a longer time. || Liều nhiều thì tê lâu, không liên quan tới cảm giác môi to.
 - People whose lips were slightly swollen after a fall said that their lips felt larger than they really were. || Ở đây môi có SƯNG thật, nên không tách được hai cách giải thích.
 E Cần cả hai: cảm giác môi TO và môi thật KHÔNG sưng → cái thay đổi nằm ở bản đồ trong não.

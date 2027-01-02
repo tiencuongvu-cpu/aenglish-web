@@ -200,7 +200,7 @@ Q The student wants to explain where the name of the Frisbee came from. Which ch
 + The Frisbee got its name from the Frisbie Pie Company, whose empty pans students had thrown for fun.
 - The Frisbee, a round plastic toy for throwing, was first sold by a toy company in 1957. || Nói năm bán, không nói tên từ đâu.
 - The Frisbie Pie Company sold pies in Connecticut that came in round metal pans. || Không nhắc tới món đồ chơi.
-- Students found that the empty pans of a pie company could be thrown a long way. || Không nói tới cái tên.
+- Students found that the empty pans of a pie company could be thrown a long way and began to play a game with them. || Không nói tới cái tên.
 E Tên đồ chơi ← tên hãng bánh có những chiếc khuôn được sinh viên ném chơi.
 #SYN M
 N Frogs have smooth, wet skin.
@@ -211,6 +211,6 @@ N Frogs and toads usually lay their eggs in water.
 Q The student wants to emphasize a similarity between frogs and toads. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Though their skins are different, frogs and toads are alike in that they usually lay their eggs in water.
 - Though both have back legs, frogs move in big jumps, while toads move in small hops. || Trọng tâm là chỗ khác nhau.
-- Frogs have smooth, wet skin, unlike toads, whose skin is dry and covered with small bumps. || Nêu điểm khác.
+- Frogs have smooth, wet skin and long back legs, unlike toads, whose skin is dry and covered with small bumps. || Nêu điểm khác.
 - Toads, which have dry skin with small bumps, usually lay their eggs in water. || Chỉ nói cóc, không so với ếch.
 E "a similarity": cả hai đều đẻ trứng dưới nước.

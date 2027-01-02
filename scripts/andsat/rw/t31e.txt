@@ -56,7 +56,7 @@ Q Based on the texts, what would the author of Text 2 most likely say to the aut
 + Taking a photograph of an object may make a visitor less likely to remember it without help.
 - Taking a photograph of an object may damage it if many visitors do the same. || Không ai nói ảnh làm hỏng hiện vật.
 - Taking a photograph of an object shows that a visitor has looked at it carefully. || Nghiên cứu cho thấy người chụp nhớ ÍT chi tiết hơn.
-- Taking a photograph of an object helps a visitor only if he looks at it the next day. || Hôm sau họ được kiểm tra KHÔNG có ảnh; không thử việc xem lại ảnh.
+- Taking a photograph of an object helps a visitor only if he looks at it on the day after the visit. || Hôm sau họ được kiểm tra KHÔNG có ảnh; không thử việc xem lại ảnh.
 E Text 1: chụp để nhớ. Text 2: chụp rồi lại nhớ ít hơn khi không có ảnh.
 #CID E
 P The following text is from Robert Frost's 1914 poem "After Apple-Picking." The speaker has been picking apples in an orchard. For I have had too much / Of apple-picking: I am overtired / Of the great harvest I myself desired.
@@ -72,7 +72,7 @@ Q According to the text, why does the pen stay almost still during an earthquake
 + It is fixed to a weight that is too heavy to move much.
 - It is fixed to the frame, which does not shake. || Khung rung theo mặt đất; bút gắn vào quả NẶNG.
 - It touches a roll of paper that holds it in place. || Giấy chuyển động, không giữ bút.
-- It records only earthquakes that are very weak. || Không nhắc động đất mạnh hay yếu.
+- It records only those earthquakes that are weak or far away. || Không nhắc động đất mạnh hay yếu.
 E "a pen is fixed to the weight... so heavy that it hardly moves".
 #COT E
 P A baker noticed that the pretzels in her shop sold better in the afternoon when the door was left open. She thinks that the smell of the pretzels brings people in from the street. She has written down what was sold each day since the spring. Her brother, who keeps the accounts, is not so sure. An open door may bring people in by itself, he says, because they can see that the shop is not closed. He has asked her not to buy a second oven until they know which of the two it is that sells the pretzels.
@@ -80,14 +80,14 @@ Q Which finding, if true, would most directly support the baker's idea?
 + When the door was open but nothing was being baked, she sold no more pretzels than usual.
 - When the door was open, people in the shop said that it was too cold. || Nói về khách ĐÃ vào, không nói vì sao họ vào.
 - When the door was closed, she sold more bread than pretzels. || So bánh mì với pretzel, không thử mùi thơm.
-- When the door was open, she baked the same number of pretzels as usual. || Số bánh nướng không cho biết vì sao khách vào.
+- When the door was open, she baked the same number of pretzels as usual and about the same amount of bread. || Số bánh nướng không cho biết vì sao khách vào.
 E Cửa mở mà không có mùi thì không bán thêm được: vậy chính MÙI, không phải cánh cửa mở, kéo khách vào.
 #COT M
 P "Sonnet 55" is a 1609 poem by William Shakespeare that is addressed to a person whom the speaker admires. A student claims that the speaker thinks that poetry lasts longer than things made of stone. Many of Shakespeare's poems from these years talk about time and what it does to people.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Not marble nor the gilded monuments / Of princes shall outlive this powerful rhyme"
 - "'Gainst death and all-oblivious enmity / Shall you pace forth" || Nói người được ca ngợi vượt qua cái chết; không so sánh thơ với đá.
-- "your praise shall still find room / Even in the eyes of all posterity" || Nói lời khen còn mãi với đời sau, không nhắc đá.
+- "your praise shall still find room / Even in the eyes of all posterity / That wear this world out to the ending doom." || Nói lời khen còn mãi với đời sau, không nhắc đá.
 - "You live in this, and dwell in lovers' eyes." || Người ấy sống trong bài thơ; không có vật bằng đá để so.
 E "marble" và "monuments" (đồ bằng đá) sẽ không sống lâu hơn "this powerful rhyme" (bài thơ này).
 #COQ M
@@ -200,7 +200,7 @@ Q The student wants to emphasize that Ochoa went on to lead the place where astr
 + Twenty years after she first traveled in space, Ellen Ochoa became the director of the Johnson Space Center, which trains astronauts.
 - Ellen Ochoa, an engineer, became the first Hispanic woman to travel in space in 1993. || Không nhắc chức giám đốc.
 - On her first flight, in 1993, Ellen Ochoa played the flute in space. || Chi tiết thú vị nhưng sai mục tiêu.
-- The Johnson Space Center, which Ellen Ochoa left in 2018, trains astronauts, and she herself had played the flute in space. || Chỉ nói bà rời trung tâm năm 2018 ("left"), không cho biết bà là người ĐỨNG ĐẦU nơi đó.
+- The Johnson Space Center, which Ellen Ochoa left in 2018, trains astronauts, and she herself had played the flute in space on her first flight. || Chỉ nói bà rời trung tâm năm 2018 ("left"), không cho biết bà là người ĐỨNG ĐẦU nơi đó.
 E Mục tiêu: lãnh đạo nơi đào tạo phi hành gia. Cần "director" + "trains astronauts".
 #SYN M
 N The abacus is a tool for counting that has beads on rods.

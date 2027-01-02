@@ -85,7 +85,7 @@ K Đáp án bẫy lấy chi tiết thật (brewers) gán cho vai trò sai. Với
 P At the 2004 Olympics, wrestlers and boxers were given red or blue uniforms at random, and the ones in red won somewhat more often. Some writers concluded that wearing red makes an athlete bolder. Psychologist Karin Vogel contends that the color works on the referees and not on the athletes.
 Q Which finding, if true, would most directly support Vogel's contention?
 + Referees who were shown a recorded match gave more points to the wrestler in red, and when the colors in the recording were exchanged by computer, they gave more points to the other wrestler.
-- Referees who were shown a recorded match in black and white gave about the same number of points to each wrestler as the referees at the match itself had given. || Nếu vậy thì màu KHÔNG ảnh hưởng trọng tài.
+- Referees who were shown a recorded match in black and white gave about the same number of points to each wrestler as the referees at the match itself had given, and they named the same winner each time. || Nếu vậy thì màu KHÔNG ảnh hưởng trọng tài.
 - Wrestlers who were given red uniforms said before the match that they expected to win more often than wrestlers who were given blue uniforms did. || Ủng hộ giả thuyết vận động viên táo bạo hơn.
 - Wrestlers in red won more often than wrestlers in blue did in close matches, but not in matches in which one wrestler was much stronger than the other. || Cả hai giả thuyết đều đoán được điều này.
 E Cùng một trận đã QUAY SẴN (vận động viên không đổi), chỉ đổi màu → điểm đổi theo màu → ảnh hưởng nằm ở trọng tài.
@@ -94,7 +94,7 @@ K Muốn tách A (vận động viên) khỏi B (trọng tài), hãy giữ A c�
 P "The Scholar-Gipsy" is an 1853 poem by Matthew Arnold about a student who is said to have left Oxford long ago to live with a band of wanderers. In the poem, Arnold warns the student to stay away from the people of Arnold's own time, whom he regards as worn out by having too many purposes at once: ______
 Q Which quotation from "The Scholar-Gipsy" most effectively illustrates the claim?
 + "With its sick hurry, its divided aims, / Its heads o'ertax'd, its palsied hearts, was rife— / Fly hence, our contact fear!"
-- "Thou waitest for the spark from heaven! and we, / Light half-believers of our casual creeds," || Nói về thiếu đức tin, không nói về quá nhiều mục đích.
+- "Thou waitest for the spark from heaven! and we, / Light half-believers of our casual creeds, / Who never deeply felt, nor clearly will'd" || Nói về thiếu đức tin, không nói về quá nhiều mục đích.
 - "Go, for they call you, shepherd, from the hill; / Go, shepherd, and untie the wattled cotes!" || Lời gọi người chăn cừu ở đầu bài.
 - "And near me on the grass lies Glanvil's book— / Come, let me read the oft-read tale again!" || Nói về cuốn sách kể chuyện.
 E "divided aims" = quá nhiều mục đích; "sick hurry", "heads o'ertax'd" = kiệt sức; "Fly hence" (hãy chạy khỏi đây) = lời cảnh báo tránh xa → đúng cả nhận định.

@@ -80,14 +80,14 @@ Q Which finding, if true, would most seriously weaken Brandvold's view?
 + At a firm that assigned employees to lunch groups at random, those who were assigned to eat with others earned more ten years later than those who were not.
 - At a firm where most employees ate with colleagues, outgoing employees were promoted more often than quiet ones were. || Phù hợp với bà: người cởi mở thành công hơn.
 - At a firm that closed its lunchroom, outgoing employees found other ways to spend time with their colleagues. || Phù hợp với bà: họ tìm bạn vì tính cách.
-- At a firm where employees chose whether to eat with others, those who did so described themselves as more outgoing than those who did not. || Ủng hộ vế đầu của bà.
+- At a firm where employees chose whether to eat with others, those who did so described themselves as more outgoing than those who did not, and their managers agreed with them. || Ủng hộ vế đầu của bà.
 E Bà nói tính cách là nguyên nhân chung. Chia nhóm ngẫu nhiên loại bỏ yếu tố tính cách; nếu bữa trưa chung vẫn đi với lương cao thì nó có tác dụng.
 #COT H
 P "Ulysses" is an 1842 poem by Alfred, Lord Tennyson, spoken by a hero in his old age. A student claims that the speaker admits what age has taken from him while insisting that something of value remains. After his long voyage home, he has grown tired of ruling a quiet island, and he speaks to the sailors who once traveled with him.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Tho' much is taken, much abides; and tho' / We are not now that strength which in old days / Moved earth and heaven, that which we are, we are"
 - "How dull it is to pause, to make an end, / To rust unburnish'd, not to shine in use!" || Nói về sự chán chường khi ngừng hoạt động, không nói cái gì còn lại.
-- "I am a part of all that I have met; / Yet all experience is an arch wherethro' / Gleams that untravell'd world" || Nói về trải nghiệm và khao khát đi tiếp, không nhắc sức lực đã mất.
+- "I am a part of all that I have met; / Yet all experience is an arch wherethro' / Gleams that untravell'd world, whose margin fades / For ever and for ever when I move." || Nói về trải nghiệm và khao khát đi tiếp, không nhắc sức lực đã mất.
 - "Death closes all: but something ere the end, / Some work of noble note, may yet be done" || Còn việc để làm, nhưng không có lời thừa nhận tuổi già đã lấy đi gì.
 E Cả hai vế nằm trong một câu: "much is taken" và "much abides".
 #COQ H
@@ -196,7 +196,7 @@ N Falls were reduced by 10 percent in the strength group and by 45 percent in th
 N The people in the strength group became stronger than those in the tai chi group.
 Q The student wants to use the study to argue that weakness is not the main reason that older people fall. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Although the strength group became stronger than the tai chi group, its falls were reduced by only 10 percent, compared with 45 percent among those who trained their balance.
-- Kalnina found that falls among people over the age of 70 were reduced by 10 percent in one group and by 45 percent in another, while a third group did no exercise. || Không cho biết nhóm nào khỏe hơn, nên không nói được gì về sự yếu sức.
+- Kalnina found that falls among people over the age of 70 were reduced by 10 percent in one group and by 45 percent in another, while a third group did no exercise and was used for comparison. || Không cho biết nhóm nào khỏe hơn, nên không nói được gì về sự yếu sức.
 - Exercises for strength made people over the age of 70 stronger, and falls in the group that did them were reduced by 10 percent. || Riêng vế này lại gợi ý khỏe hơn thì ngã ít hơn.
 - Tai chi, a slow exercise that trains balance, reduced falls by 45 percent among the 900 people over the age of 70 whom Kalnina studied. || Sai: chỉ nhóm tập tai chi, không phải cả 900 người; cũng không so với sức mạnh.
 E Lập luận cần nghịch lý: nhóm khỏe hơn lại giảm ngã ít hơn, nên yếu sức không phải lý do chính.
@@ -209,6 +209,6 @@ N The writers seldom mentioned farmers or sheep.
 Q The student wants to suggest that the writers' accounts concealed how far people had shaped the landscape. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Writers who praised the Lake District as "wild" seldom mentioned the farmers or sheep, though sheep had cleared its hillsides of trees and many of its stone walls were less than fifty years old.
 - Between 1760 and 1800, many English writers praised the landscapes of the Lake District, and Colm Dempsey has studied farm records from the same district and period. || Chỉ đặt hai loại tài liệu cạnh nhau, không nói chúng mâu thuẫn ở đâu.
-- Farm records studied by Colm Dempsey describe hillsides that had been cleared of trees by centuries of grazing sheep and stone walls that had been built within fifty years. || Có bàn tay con người nhưng không có việc nhà văn che đi; tường đá cũng không được ghi là lấy từ sổ nông trại.
+- Farm records studied by Colm Dempsey describe hillsides that had been cleared of trees by centuries of grazing sheep and stone walls that had been built within fifty years of the writers' visits. || Có bàn tay con người nhưng không có việc nhà văn che đi; tường đá cũng không được ghi là lấy từ sổ nông trại.
 - Many English writers who visited the Lake District between 1760 and 1800 admired its stone walls, which had been built by the farmers whom they praised in their accounts. || Trái với ghi chú: họ hiếm khi nhắc tới nông dân.
 E Cần hai vế: lời kể bỏ sót (hiếm khi nhắc nông dân, cừu; gọi là "wild") và thực tế do con người tạo ra.

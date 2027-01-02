@@ -55,7 +55,7 @@ P2 A dog can calm a nervous student, but a classroom has thirty students in it. 
 Q Based on the texts, what would the author of Text 2 most likely say about the proposal in Text 1?
 + It overlooks the students for whom a dog in the classroom would be a problem.
 - It is based on studies that have since been shown to be wrong. || Text 2 đồng ý rằng chó làm người ta bình tĩnh.
-- It should allow each student to bring a dog for only ten minutes a day. || Mười phút là chi tiết của nghiên cứu ở Text 1.
+- It should allow each student to bring a dog, but for no more than ten minutes a day. || Mười phút là chi tiết của nghiên cứu ở Text 1.
 - It would work only in schools that have more than thirty students. || Ba mươi là số học sinh trong một lớp.
 E Text 2 công nhận lợi ích nhưng kể hai em bị ốm và bốn em sợ: Text 1 bỏ sót các em này.
 #CID E
@@ -71,7 +71,7 @@ P In 1945, an engineer named Percy Spencer was standing near a machine that made
 Q Which choice best states the main idea of the text?
 + A common kitchen machine began with an engineer who grew curious about something that others had ignored.
 - A machine that was built to cook food proved to be more useful for making radar. || Ngược lại: máy radar gợi ra lò nướng.
-- An engineer was hurt by a machine and then found a way to make machines of that kind safer. || Chỉ thanh sô-cô-la chảy; không ai bị thương.
+- An engineer was hurt by a machine and then found a way to make machines of that kind safer for people to use. || Chỉ thanh sô-cô-la chảy; không ai bị thương.
 - An oven that was sold by an engineer's company failed because it was as tall as a refrigerator. || Đoạn không nói lò thất bại.
 E Người khác cũng thấy nóng nhưng bỏ qua; Spencer tò mò thử, và từ đó có lò vi sóng.
 #COT M
@@ -200,7 +200,7 @@ N A seahorse holds on to plants with its tail.
 N Some pipefish live in rivers.
 Q The student wants to describe a similarity between seahorses and pipefish. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Among both seahorses and pipefish, the male carries the eggs until they hatch.
-- Seahorses swim upright, whereas pipefish swim with their bodies level. || Đây là điểm khác nhau.
+- Seahorses swim upright, whereas pipefish swim with their bodies level as they move. || Đây là điểm khác nhau.
 - A seahorse, which swims upright, uses its tail to hold on to plants. || Không nhắc tới pipefish.
 - Pipefish, some of which live in rivers, swim with their bodies level. || Không nhắc tới seahorses.
 E "similarity" cần "both" và một nét chung: con đực mang trứng.
@@ -214,5 +214,5 @@ Q The student wants to explain why Coleman learned to fly in France. Which choic
 + Because no flying school in the United States would accept a Black woman, Bessie Coleman went to France to learn to fly.
 - Bessie Coleman learned French, went to France, and received her pilot's license there in 1921. || Kể việc nhưng không nêu lý do.
 - Bessie Coleman, who received her license in France, later performed in air shows across the United States. || Nói về việc sau đó.
-- After the First World War, Bessie Coleman wanted to become a pilot, and in 1921 she received her license. || Không nhắc lý do phải sang Pháp.
+- After the First World War, Bessie Coleman wanted to become a pilot, and in 1921 she received her license after learning to fly in France. || Không nhắc lý do phải sang Pháp.
 E "why" cần nguyên nhân: các trường ở Mỹ không nhận.

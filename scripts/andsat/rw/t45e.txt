@@ -79,7 +79,7 @@ P Some families keep a small garden of ferns and moss in a closed glass jar and 
 Q Which finding, if true, would most directly support Nyman's claim?
 + A jar that was left open dried out within weeks, while a closed jar weighed the same after a year as it had at the start.
 - A jar that was left open and a closed jar both dried out within a few weeks and had to be watered. || Trái với việc nước được dùng lại trong lọ kín.
-- A closed jar that stood in a dark cupboard lost its ferns sooner than a closed jar that stood near a window. || Nói về ánh sáng, không nói về nước.
+- A closed jar that stood in a dark cupboard lost its ferns sooner than a closed jar that stood near a window in the same office. || Nói về ánh sáng, không nói về nước.
 - A closed jar held more kinds of moss at the end of a year than it had held at the start. || Số loài rêu không cho biết nước đi đâu.
 E Lọ kín không đổi cân nặng: nước KHÔNG mất đi; lọ hở thì khô.
 #COT M

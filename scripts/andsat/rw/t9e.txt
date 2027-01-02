@@ -87,7 +87,7 @@ P In Charlotte Brontë's 1847 novel Jane Eyre, the narrator describes two sister
 Q Which quotation from Jane Eyre most effectively illustrates the student's claim?
 + "It was my nature to feel pleasure in yielding to an authority supported like hers"
 - "Diana had a voice toned, to my ear, like the cooing of a dove" || Tả giọng nói, không nói về việc thích nghe theo.
-- "Mary's countenance was equally intelligent—her features equally pretty" || Nói về Mary.
+- "Mary's countenance was equally intelligent—her features equally pretty; but her expression was more reserved, and her manners, though gentle, more distant." || Nói về Mary.
 - "She possessed eyes whose gaze I delighted to encounter" || Thích ánh mắt, chưa nói thích tuân theo.
 E "Pleasure in yielding to an authority": thích thuận theo người có uy.
 #COQ E

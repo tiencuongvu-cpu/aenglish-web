@@ -64,7 +64,7 @@ Q According to the text, what is known about the Voynich book?
 + When its pages were made
 - Who wrote it and why || Không ai biết.
 - Which plants it shows || "Plants that no one can name".
-- What language it uses || "Writing that no one can read".
+- What language its writing is in || "Writing that no one can read".
 E "Tests show that the pages were made in the early 1400s": chỉ biết niên đại.
 #CID M
 P The following text is from Jack London's 1909 novel Martin Eden. Martin, a sailor, has just come back to his sister's house after visiting a wealthy family for the first time. He gazed across the monstrous sordidness of soul to a chromo on the wall. It surprised him. He had always liked it, but it seemed that now he was seeing it for the first time. It was cheap, that was what it was, like everything else in this house.

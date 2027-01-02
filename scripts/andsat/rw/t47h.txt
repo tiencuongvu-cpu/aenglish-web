@@ -58,7 +58,7 @@ Q Based on the texts, how would the author of Text 2 most likely regard the expl
 + As true but incomplete, because it does not mention that the birds were posed after death
 - As false, because Audubon arranged the birds in positions that he had never seen || Ngược: ở tư thế ông đã thấy.
 - As false, because Audubon copied stuffed birds in the same way as earlier artists || Ông không chép chim nhồi; ông dùng chim mới chết, uốn dây theo điều đã quan sát.
-- As true of some pictures, because Audubon stopped painting from dead birds later on || Không có chi tiết này.
+- As true of only some pictures, because Audubon stopped painting from dead birds later in his life || Không có chi tiết này.
 E "Without the looking, he would not have known...": quan sát là ĐÚNG, nhưng THIẾU: chim đã chết và được uốn dây.
 #CID H
 P The following text is from Leo Tolstoy's 1877 novel "Anna Karenina," translated by Constance Garnett. Stepan's wife has just confronted him with a letter that proves his guilt. There happened to him at that instant what does happen to people when they are unexpectedly caught in something very disgraceful. He did not succeed in adapting his face to the position in which he was placed towards his wife by the discovery of his fault. Instead of being hurt, denying, defending himself, begging forgiveness, instead of remaining indifferent even—anything would have been better than what he did do—his face utterly involuntarily . . . assumed its habitual, good-humored, and therefore idiotic smile.
@@ -72,7 +72,7 @@ E "habitual" + "anything would have been better": nụ cười THƯỜNG NGÀY, 
 P At a conference of people who did not know each other, half were given name tags with their names, and half were given tags with their names and the last thing that they had cooked. The organizers counted conversations. People with cooking tags had no more of them than the others. But their conversations lasted, on average, three times as long. When asked afterward what they had talked about, hardly any mentioned food. One pair had got from soup to a grandmother, from the grandmother to a war, and from the war to a job that one of them now has.
 Q Which choice best states the main idea of the text?
 + A small piece of information did not make strangers talk to one another more often, but it gave them a way into longer talks that soon left it behind.
-- A small piece of information made strangers talk to one another more often, although what they said was seldom about anything but food. || Hai vế đều sai: không nhiều hơn, và hầu như không ai nhắc đồ ăn.
+- A small piece of information made strangers talk to one another more often, although what they said was seldom about anything but food and how to cook it. || Hai vế đều sai: không nhiều hơn, và hầu như không ai nhắc đồ ăn.
 - Strangers who talk to one another about cooking are more likely to help each other than strangers who talk about war or work. || Một cặp có việc làm chỉ là ví dụ, không có so sánh.
 - Strangers will talk for longer if they are asked beforehand to speak about their families instead of about their work. || Không ai được yêu cầu nói về gia đình.
 E Số cuộc nói chuyện KHÔNG tăng; độ dài tăng GẤP BA; nội dung rời xa món ăn.

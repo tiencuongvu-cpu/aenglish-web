@@ -88,7 +88,7 @@ K Câu cuối nối cái máy với con người. Ý chính phải đủ rộng 
 P People who sleep with a clock beside the bed report worse insomnia than those who do not. Sleep researcher Paola Greco does not think that this is because poor sleepers buy more clocks. She claims that seeing the time in the night makes people work out how little sleep they have left, and that it is this calculation that keeps them awake.
 Q Which finding, if true, would most directly support Greco's claim about the calculation?
 + Poor sleepers who were given clocks that showed the wrong time, and who knew that it was wrong, fell asleep again sooner than those who were given correct clocks.
-- Poor sleepers whose clocks were taken away for a month reported that they slept better than they had with a clock beside the bed. || Cho thấy đồng hồ có hại, nhưng có thể do ánh sáng hay tiếng tích tắc, không riêng vì PHÉP TÍNH.
+- Poor sleepers whose clocks were taken away for a month reported that they slept better than they had with a clock beside the bed that they could see from where they lay. || Cho thấy đồng hồ có hại, nhưng có thể do ánh sáng hay tiếng tích tắc, không riêng vì PHÉP TÍNH.
 - Poor sleepers said that they looked at the clock more often during the night than people who slept well did. || Có thể vì họ thức nhiều hơn; không cho biết cái gì làm họ thức.
 - Poor sleepers were no more likely than other people were to have bought the clock that stood beside the bed. || Chỉ loại bỏ lời giải thích kia, không ủng hộ riêng phép tính.
 E Đồng hồ vẫn ở đó, vẫn sáng, vẫn được nhìn; chỉ khác là không TÍNH được gì từ nó. Ngủ lại nhanh hơn thì phép tính là thủ phạm.
@@ -236,7 +236,7 @@ N Most of the 48 people who are missing from the census were lodgers who rented 
 N The census asked the owner of each house who lived there.
 Q The student wants to suggest a reason why some people were left out of the census. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The census relied on the owners of the houses to say who lived there, and most of those whom it left out were lodgers who rented a bed by the week.
-- The census lists 212 people on the street, while a priest who visited every house in the same year lists 260, a difference of 48 people. || Nêu có người bị sót, không nêu LÝ DO.
+- The census lists 212 people on the street, while a priest who visited every house in the same year lists 260, a difference of 48 people whom the census misses. || Nêu có người bị sót, không nêu LÝ DO.
 - Most of the 48 people who appear on the priest's list but not in the census were lodgers who rented a bed by the week. || Nói AI bị sót, chưa nói vì sao họ bị sót.
 - The priest, who visited every house on the street, made a longer list than the government, which made its list for the census. || So hai danh sách, không cho biết cách điều tra dân số hỏi thông tin.
 E Lý do: chỉ hỏi chủ nhà, mà chủ nhà dễ bỏ qua người thuê giường theo tuần. Cần nối CÁCH HỎI với AI BỊ SÓT.

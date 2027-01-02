@@ -45,7 +45,7 @@ E Em bé coi bóng như một bạn nhỏ: thấy nó vào ra, nhảy theo và t
 P A barcode looks like a row of black lines, but it is really a number. The lines are thick or thin, and the spaces between them are wide or narrow. **A machine can read them in less than a second.** Before there were barcodes, a worker had to type the price of every box and can. Lines were long, and mistakes were common. In 1974 a pack of chewing gum became the first thing to be sold with one.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It names a strength of barcodes that the following sentences help the reader to appreciate.
-- It gives an example of the mistakes that workers made before there were barcodes. || Câu này nói về máy, không phải lỗi của người.
+- It gives an example of the costly mistakes that workers often made before there were barcodes. || Câu này nói về máy, không phải lỗi của người.
 - It explains why the lines of a barcode are of different widths. || Câu trước tả độ rộng; câu này nói về tốc độ.
 - It tells the reader when the first barcode was used in a store. || Thông tin về lần bán đầu tiên (năm 1974) nằm ở câu cuối, không ở câu in đậm.
 E Câu in đậm nói barcode đọc NHANH; câu sau tả hồi chưa có nó thì chậm và hay sai → làm rõ điểm mạnh ấy.
@@ -210,5 +210,5 @@ Q The student wants to explain where the word "leotard" comes from. Which choice
 + The leotard is named after Jules Léotard, a trapeze performer who wore a tight suit, made in one piece, so that he could move freely.
 - Jules Léotard, who practiced above his father's swimming pool, first performed on the flying trapeze in Paris in 1859. || Kể sự nghiệp của ông nhưng không nhắc đến bộ đồ nên chưa giải thích được từ "leotard".
 - Dancers and gymnasts still wear a tight suit, made in one piece, that lets them move freely when they perform. || Tả bộ đồ nhưng không nói tên của nó lấy từ người nào.
-- Jules Léotard was a French performer who wanted to be able to move freely on the flying trapeze. || Nói ông muốn gì, chưa nối tên ông với tên một loại trang phục.
+- Jules Léotard, a French performer who is known for the flying trapeze, practiced above a swimming pool and wanted to be able to move freely. || Nói ông muốn gì, chưa nối tên ông với tên một loại trang phục.
 E Nguồn gốc của từ cần hai mảnh: TÊN người (Léotard) + BỘ ĐỒ liền mà ông mặc.

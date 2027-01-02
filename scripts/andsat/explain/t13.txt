@@ -88,7 +88,7 @@ C Chúng thôi dừng ở vài khúc sông. Số lượng sếu tăng hay giảm
 D Thứ bảo vệ chúng khỏi sói là nước ban đêm, không phải việc ăn ban ngày.
 M Câu báo trước số lượng ("two things", "three reasons") là khung của bài. Ý chính phải chứa đủ số thứ đó.
 
-@t13a.11 c3d37e
+@t13a.11 6d4fd9
 S Lập luận của Arrieta có hai phần: bỏ làng vì LŨ, và có đủ thời gian "to take what they valued most".
 S Lũ thì để lại bùn. Kịp mang đồ quý thì nhà chỉ còn đồ nặng, ít giá trị.
 S C có cả hai: "a layer of river mud" và "heavy grinding stones but almost no metal tools or jewelry".
@@ -97,7 +97,7 @@ B Ở gần sông làm cho lũ CÓ THỂ xảy ra, nhưng chưa cho thấy nó �
 D Tường được sửa nhiều lần cho thấy họ lo bị đánh, hợp với phe kia.
 M Giả thuyết có hai vế thì đánh số 1, 2 rồi chấm từng đáp án. Ở mức Medium, đáp án sai thường chỉ đạt một hoặc không vế nào.
 
-@t13a.12 93066e
+@t13a.12 d10325
 S Nhận định về TIẾNG HÓT của chim: "not an expression of happiness but an appeal for freedom". Hai vế: không phải niềm vui, mà là lời kêu xin.
 S A có đủ: "not a carol of joy or glee" là vế một, "a prayer", "a plea" là vế hai.
 S Cả hai dùng cùng khuôn "not... but", nên câu thơ gần như là bản gốc của nhận định.
@@ -475,7 +475,7 @@ C Cú ăn nhiều chuột, song vườn nho vắng mặt.
 D Có tổ cho cú mà không có chuột, nên người đọc không hiểu để làm gì.
 M Lý do thường cần hai mắt xích: vấn đề (chuột) và cách giải quyết (cú). Đáp án thiếu một mắt thì chưa trả lời "why".
 
-@t13e.27 b60f8b
+@t13e.27 591255
 S Mục tiêu có hai nửa: bản đồ "would AND would NOT have been useful for".
 S Dùng được: có đường và khoảng cách giữa các thị trấn. Không dùng được: không cho thấy hình dạng thật của nước hay biển.
 S D có đủ hai nửa, nối bằng "but".

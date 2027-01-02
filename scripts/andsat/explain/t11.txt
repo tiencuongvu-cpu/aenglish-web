@@ -709,7 +709,7 @@ C In fact = thật ra, dùng để nhấn mạnh cùng một ý. Ở đây đố
 D In the end = rốt cuộc. Không có câu chuyện nào đi tới hồi kết.
 M Cặp từ trái nghĩa ở chủ ngữ hai câu (a dirty bowl / a clean one) là dấu hiệu nhanh nhất của tương phản.
 
-@t11h.26 33f88c
+@t11h.26 007379
 S Mục tiêu có hai yêu cầu: so VAI TRÒ người biểu diễn ở Ấn Độ và châu Âu, và viết cho người "already familiar with ragas", nên không cần giải thích raga.
 S Ghi chú: người chơi raga "improvise", có khi hơn một giờ; người chơi nhạc châu Âu "usually plays notes that a composer has written down".
 S C có đủ hai phía, nối bằng "Whereas", và không định nghĩa raga.

@@ -262,7 +262,7 @@ A Giường ngủ dễ gợi tới sợ bóng tối, nhưng giọng thơ là tò
 B Đoạn thơ không nhắc mặt trời hay ánh sáng. Em nói thẳng là mình không hiểu ("more than I can see").
 D Đáp án á quân: nghe như có hai người ("him", "jump before me"). Nhưng "him" chính là cái bóng; chỉ có một đứa trẻ.
 M Thơ thiếu nhi hay gọi đồ vật là he, she. Xác định "him" là ai trước khi đếm nhân vật.
-@t53e.7 4ac826
+@t53e.7 7fc203
 S Câu in đậm: máy đọc mã vạch "in less than a second". Đây là một điểm mạnh: nhanh.
 S Các câu sau tả thời chưa có mã vạch: phải gõ từng giá, "Lines were long, and mistakes were common".
 S So với cảnh ấy, ta thấy một giây quý đến đâu. Vậy câu in đậm nêu điểm mạnh, câu sau giúp ta hiểu giá trị của nó.
@@ -418,7 +418,7 @@ A Có hồ và đài phun nước, nhưng chỉ nói chúng ở đó, chưa nói
 B Nói nước ĐẾN bằng cách nào: con kênh sáu kilômét. Câu hỏi là nước mang lại lợi ích gì.
 C Không có chữ water nào. Chỉ có năm xây và địa điểm.
 M Gạch chân tính từ trong mục tiêu (comfortable, important, unusual). Đáp án phải có một chi tiết chứng minh tính từ đó.
-@t53e.27 63e7e8
+@t53e.27 e12d6a
 S Mục tiêu: từ "leotard" từ đâu ra. Cần nối TÊN người với bộ đồ.
 S Ghép "Jules Léotard" và "He wore a tight suit, made in one piece".
 S Đáp án đúng nói thẳng "is named after Jules Léotard" và tả bộ đồ ông mặc.
@@ -514,7 +514,7 @@ A Cho biết chim trống làm gì khi mất tổ. Lời khẳng định nói v�
 C So tay nghề của chim già và chim trẻ, lại đo độ bền của tổ. Không có lựa chọn nào của chim mái.
 D Đáp án á quân nhưng làm yếu lời khẳng định: chọn tổ "most tightly woven" tức là có xét tay nghề.
 M Thí nghiệm đẹp trong SAT giữ mọi thứ y nguyên và chỉ đổi một yếu tố. Thấy cụm "the same" trong đáp án thì đọc thật kỹ.
-@t53h.12 e529d7
+@t53h.12 c8c43e
 S Nhận định có ba phần: nhắc thành tựu của thành phố, so với hạnh phúc riêng, và kết luận thành tựu kém hơn.
 S "Their triumphs and their glories and the rest" là thành tựu; "Shut them in" là gạt đi; "Love is best" là phán quyết.
 S Chỉ câu này có một sự so sánh với kết luận rõ ràng.

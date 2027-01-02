@@ -84,7 +84,7 @@ K Hỏi thứ gì "has consequences": chủ ngữ là "the phrase", không phả
 P On an island in the Pacific, a kind of lizard eats insects on the ground. After a larger lizard was brought to the island, the small one was seen more and more often in the trees. Ecologist Yusuf Demirci holds that the newcomer, which hunts only on the ground, drives the small lizards upward by eating those that stay below. Others hold that the two kinds eat the same insects and that the small lizards climb because there is too little food left for them on the ground. Either account would explain why the trees are now full of them.
 Q Which finding, if true, would most directly support Demirci's view over the other?
 + In places where the ground insects were as plentiful as before, the small lizards had moved into the trees to the same extent as elsewhere.
-- In places where the larger lizards were most numerous, the small lizards were seen in the trees more often than elsewhere. || Cả hai giả thuyết đều dự đoán: nhiều thằn lằn lớn thì vừa nguy hiểm hơn vừa ít thức ăn hơn.
+- In places where the larger lizards were most numerous, the small lizards were seen in the trees more often than elsewhere and at a greater height. || Cả hai giả thuyết đều dự đoán: nhiều thằn lằn lớn thì vừa nguy hiểm hơn vừa ít thức ăn hơn.
 - In places where the small lizards had moved into the trees, they ate insects of kinds that are never found on the ground. || Lên cây thì ăn côn trùng trên cây; không cho biết VÌ SAO lên.
 - In places where the trees had been cut down, the small lizards disappeared within a year of the larger lizard's arrival. || Cả hai đều giải thích được: bị ăn hết hoặc chết đói.
 E Thức ăn vẫn đủ mà vẫn lên cây: loại được lý do THIẾU ĂN, còn lại lý do bị săn.
@@ -95,7 +95,7 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 + "Vain are the thousand creeds / That move men's hearts: unutterably vain; / Worthless as withered weeds"
 - "No coward soul is mine, / No trembler in the world's storm-troubled sphere" || Nói về lòng can đảm của chính bà, không nhắc giáo điều của ai.
 - "I see Heaven's glories shine, / And faith shines equal, arming me from fear" || Nói niềm tin giúp bà không sợ.
-- "There is not room for Death, / Nor atom that his might could render void" || Nói về cái chết bất lực, không nói về lời dạy của người khác.
+- "There is not room for Death, / Nor atom that his might could render void: / Thou—THOU art Being and Breath, / And what THOU art may never be destroyed." || Nói về cái chết bất lực, không nói về lời dạy của người khác.
 E "creeds" = tín điều được phát biểu thành lời; "Vain", "Worthless as withered weeds" = coi thường chúng.
 #COQ X
 T Percentage of Travelers Who Stopped to Help a Stranger
@@ -213,7 +213,7 @@ N Penzias and Wilson received the Nobel Prize in 1978.
 Q The student wants to emphasize that an important discovery was made by people who were not looking for it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Penzias and Wilson, who were preparing an antenna for the study of our galaxy, blamed pigeons for a hiss that turned out to be radiation left over from the beginning of the universe.
 - Scientists at Princeton had predicted that there would be radiation left over from the beginning of the universe and were building an instrument to look for it in 1964. || Nói về những người ĐANG tìm, và họ không tìm ra trước.
-- Penzias and Wilson received the Nobel Prize in 1978 for a discovery that they had made in New Jersey, where they had heard a faint hiss that came from every direction. || Có khám phá và giải thưởng, không nói họ tình cờ.
+- Penzias and Wilson received the Nobel Prize in 1978 for a discovery that they had made in New Jersey, where they had heard a faint hiss that came from every direction and did not go away. || Có khám phá và giải thưởng, không nói họ tình cờ.
 - In 1964, Penzias and Wilson were preparing a large antenna in New Jersey, in which pigeons had nested, for the study of radio waves from our galaxy. || Có mục đích khác nhưng không nêu khám phá.
 E Cần hai phần: khám phá quan trọng (bức xạ từ thuở đầu vũ trụ) + mục đích ban đầu khác (nghiên cứu thiên hà, tưởng là do bồ câu).
 K Tách mục tiêu: "important discovery" VÀ "not looking for it". Mỗi bẫy chỉ có một phần hoặc nói về người khác.

@@ -78,7 +78,7 @@ E "They come for two things": ngô ban ngày, nước nông ban đêm. Câu cu�
 P Archaeologist Tomás Arrieta studies the remains of a village that was abandoned suddenly about 3,000 years ago. Some researchers have proposed that the villagers fled an attack. Arrieta argues instead that they left because of a flood and that they had enough warning to take what they valued most. The question is not an easy one, he admits, because people who have to leave their homes in a hurry behave in much the same way whatever the cause. They take what they can carry, and they do not sweep the floor. What matters is which things they took and what happened to the houses afterward.
 Q Which finding, if true, would most directly support Arrieta's argument?
 + The houses contain heavy grinding stones but almost no metal tools or jewelry, and a layer of river mud covers their floors.
-- The houses contain many metal tools and pieces of jewelry, and several of them show signs of having been burned. || Dấu cháy và đồ quý bỏ lại hợp với bị tấn công, không hợp với Arrieta.
+- The houses contain many metal tools and pieces of jewelry, and several of them show signs of having been burned in one great fire. || Dấu cháy và đồ quý bỏ lại hợp với bị tấn công, không hợp với Arrieta.
 - The village stood near a river in which its inhabitants fished, as fishhooks and nets found in the houses show. || Ở gần sông chưa có nghĩa là có lũ.
 - The village was surrounded by a wall that had been repaired several times in the years before it was abandoned. || Hợp với nỗi lo bị tấn công.
 E Lập luận có hai phần: lũ (bùn sông trên sàn) và kịp mang đồ quý đi (chỉ còn đá xay nặng). Chỉ một đáp án có cả hai.
@@ -86,7 +86,7 @@ E Lập luận có hai phần: lũ (bùn sông trên sàn) và kịp mang đồ 
 P "Sympathy" is an 1899 poem by Paul Laurence Dunbar. In the poem, the speaker explains that a caged bird's song is not an expression of happiness but an appeal for freedom. The speaker watches the bird in its cage, and says that he understands how it feels when spring comes.
 Q Which quotation from "Sympathy" most effectively illustrates the claim?
 + "It is not a carol of joy or glee, / But a prayer that he sends from his heart's deep core, / But a plea, that upward to Heaven he flings"
-- "I know what the caged bird feels, alas! / When the sun is bright on the upland slopes" || Nói người kể hiểu nỗi lòng con chim, chưa nói tới tiếng hót.
+- "I know what the caged bird feels, alas! / When the sun is bright on the upland slopes; / When the wind stirs soft through the springing grass, / And the river flows like a stream of glass" || Nói người kể hiểu nỗi lòng con chim, chưa nói tới tiếng hót.
 - "When the first bird sings and the first bud opes; / And the faint perfume from its chalice steals" || Tả con chim tự do và mùa xuân.
 - "I know why the caged bird beats his wing / Till its blood is red on the cruel bars" || Nói về việc đập cánh, không nói về ý nghĩa tiếng hót.
 E "Not a carol of joy" (không vui) và "a prayer... a plea" (lời cầu xin): khớp cả hai vế của nhận định.

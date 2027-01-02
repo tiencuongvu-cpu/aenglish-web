@@ -80,7 +80,7 @@ Q Which finding, if true, would most directly support Diallo's claim?
 + After a company promised a free taxi to any worker who shared a car and had to leave early, the number of workers who shared cars doubled.
 - After a company built a larger parking lot near its front door, the number of workers who shared cars fell by nearly half. || Nói chỗ đậu xe, không nói chuyện về sớm.
 - After gasoline became more expensive, the number of workers who shared cars rose in every part of the city. || Lý do là giá xăng, không phải sự an tâm khi về sớm.
-- After a company asked its workers why they did not share cars, most of them said that they liked to listen to music alone. || Đưa ra một lý do khác, làm yếu nhận định.
+- After a company asked its workers why they did not share cars, most of them said that they liked to listen to music alone or to stop for coffee on the way. || Đưa ra một lý do khác, làm yếu nhận định.
 E Bảo đảm taxi về sớm → số người đi chung tăng gấp đôi: đúng điều kiện bà nêu.
 #COT M
 P "Recuerdo" is a 1919 poem by Edna St. Vincent Millay in which the speaker remembers a night that she spent riding back and forth on a ferry with a friend. A student claims that the two friends were generous to a stranger.
@@ -199,7 +199,7 @@ Q The student wants to emphasize how early Brooks began to succeed as a poet. Wh
 + Brooks published her first poem when she was thirteen and had published about seventy-five by the age of sixteen.
 - Brooks, who was born in 1917, became the first Black writer to win a Pulitzer Prize in 1950. || Giải thưởng đến khi bà hơn ba mươi, không phải "sớm".
 - Brooks, who grew up in Chicago, was a poet who also taught at several colleges. || Không nói tới tuổi hay thành công sớm.
-- Brooks was a poet who won a Pulitzer Prize in 1950, taught at several colleges, and published many poems. || Không cho biết bà bắt đầu khi nào.
+- Brooks was a poet who won a Pulitzer Prize in 1950, the first Black writer to do so, and who taught at several colleges. || Không cho biết bà bắt đầu khi nào.
 E Mười ba tuổi có bài đầu, mười sáu tuổi có 75 bài: thành công rất SỚM.
 #SYN E
 N Dragon boat racing began in southern China.

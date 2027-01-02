@@ -86,7 +86,7 @@ E Bỏ kiến đi → voi ăn NHIỀU hơn: kiến chính là thứ giữ voi l�
 P "To an Athlete Dying Young" is an 1896 poem by A. E. Housman. A student claims that the speaker sees an advantage in the athlete's early death, since the athlete will never outlive his own fame. He was a runner, and the young men of his town once carried him home through the streets on their shoulders after he had won a race.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Now you will not swell the rout / Of lads that wore their honours out, / Runners whom renown outran / And the name died before the man."
-- "The time you won your town the race / We chaired you through the market-place" || Nhớ lại ngày chiến thắng, chưa nói về cái chết.
+- "The time you won your town the race / We chaired you through the market-place; / Man and boy stood cheering by, / And home we brought you shoulder-high." || Nhớ lại ngày chiến thắng, chưa nói về cái chết.
 - "To-day, the road all runners come, / Shoulder-high we bring you home" || Tả đám tang, không nói tới điều lợi.
 - "And silence sounds no worse than cheers / After earth has stopped the ears" || Nói người chết không nghe được nữa, không nói về danh tiếng tàn phai.
 E "the name died before the man" là điều xảy ra với người sống lâu; anh ta "will not" như vậy: danh còn mãi.

@@ -97,12 +97,12 @@ C Đưa lý do khác: được nói chuyện nhiều hơn.
 D Dừng lại giải thích thì học nhiều hơn: ủng hộ bên kia. Đáp án á quân vì cũng đo số từ.
 M X chứ không phải Y: bằng chứng tốt BỎ Y (without any explanation) mà hiệu quả vẫn còn nhờ X.
 
-@t36a.12 6a8d6d
+@t36a.12 aecca4
 S Nhận định hai vế: vô danh ngăn họ làm ÁC, và ngăn họ NỔI TIẾNG.
 S "NOR circumscrib'd ALONE / Their growing VIRTUES, but their CRIMES confin'd": số phận bó hẹp cả đức lẫn tội.
 S Đáp án B.
 A Chỉ nói cái đẹp bị phí, thiếu vế điều ác.
-C Milton câm lặng và Cromwell không vấy máu: có gợi cả hai, nhưng chỉ nêu người có thể có, không nói SỐ PHẬN ngăn tội. Đáp án á quân.
+C Bảo Ambition (kẻ nhiều tham vọng) đừng cười cuộc sống giản dị của họ. "Destiny obscure" là số phận vô danh, mới có một vế, thiếu vế điều ác. Đáp án á quân.
 D Vinh quang rồi cũng chết.
 M As well as báo hai vế, và "not alone... but" trong thơ cũng là hai vế. Confin'd = bị giam lại.
 
@@ -709,7 +709,7 @@ B On the contrary: câu sau ủng hộ lời bà, không bác nó. Chữ misunde
 C Even so: không có nhượng bộ.
 M Lời khẳng định + ___ + lý do người nghe đã biết: after all. Thay thử bằng because.
 
-@t36h.26 07155e
+@t36h.26 ae9354
 S Mục tiêu: thuyết SAI dẫn tới cách chữa THÀNH CÔNG.
 S Sai: mùi gây bệnh. Việc làm: xây cống để khử MÙI. Kết quả: hết dịch tả vì nước sạch.
 S Đáp án C có đủ ba.

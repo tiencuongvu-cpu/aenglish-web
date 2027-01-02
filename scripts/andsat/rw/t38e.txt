@@ -89,7 +89,7 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 + "O God! Can I not grasp / Them with a tighter clasp? / O God! can I not save / One from the pitiless wave?"
 - "Take this kiss upon the brow! / And, in parting from you now, / Thus much let me avow" || Lời chia tay, chưa có tuyệt vọng vì không giữ được.
 - "You are not wrong, who deem / That my days have been a dream" || Nói đời như giấc mơ, giọng bình thản.
-- "I stand amid the roar / Of a surf-tormented shore" || Chỉ cho biết ông đang đứng ở đâu.
+- "I stand amid the roar / Of a surf-tormented shore, / And I hold within my hand / Grains of the golden sand" || Chỉ cho biết ông đang đứng ở đâu.
 E "can I not save / One from the pitiless wave?": kêu lên TUYỆT VỌNG vì cát cứ trôi khỏi tay.
 #COQ H
 T Number of Birds of Three Kinds Counted on an Island
@@ -214,5 +214,5 @@ Q The student wants to explain why storms form over the lake so often. Which cho
 + At night, cold air from the mountains around the lake pushes the warm, wet air above it upward, and storm clouds form.
 - The lake, which is surrounded by mountains on three sides, has storms on about 150 nights a year. || Nêu tần suất và vị trí, không giải thích cơ chế.
 - Sailors once found their way by the lightning that is seen over the lake on many nights of the year. || Nói công dụng của tia chớp.
-- Warm, wet air rises from the lake in the evening, and sailors could then see lightning over the water. || Bỏ mất không khí LẠNH từ núi, phần quyết định tạo mây.
+- Storms, whose lightning once helped sailors to find their way, form on about 150 nights a year over the lake, which has mountains on three sides. || Có dông, có núi, nhưng không nói khí lạnh từ núi đẩy khí ấm lên.
 E Cơ chế: khí ấm ẩm + khí lạnh từ núi đẩy lên → mây dông.

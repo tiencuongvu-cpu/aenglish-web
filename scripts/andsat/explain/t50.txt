@@ -346,7 +346,7 @@ S Cần một câu SO SÁNH.
 S "Do MORE bewitch me, THAN when art / Is TOO PRECISE in every part": đáp án C.
 A Fine distraction có khen khăn lệch, nhưng không so với hoàn hảo. Đáp án á quân.
 B Chỉ tả dải ren lệch.
-D Chỉ tả cổ tay áo.
+D Chỉ tả cổ tay áo và ruy băng.
 M NOT ONLY forgives BUT finds more attractive THAN: nhìn nhận định có than thì câu trích cũng phải có hai bên.
 
 @t50e.13 a798e7
@@ -547,12 +547,12 @@ C Ông không nhường gì cả.
 D Ông hiểu rất rõ. Trả lời bằng câu hỏi về nhà hát trông như lạc đề nên là đáp án á quân.
 M Trả lời bằng một câu hỏi SONG SONG thường là để cho thấy giả định của bên kia sai. Tìm giả định: vé số là một khoản đầu tư.
 
-@t50h.8 c2c5dc
+@t50h.8 2f3b71
 S Text 1: có từ điển, ngữ pháp, băng ghi là có ĐỦ ngôn ngữ.
 S Text 2: bà cụ nói đùa, "There was NOBODY LEFT who would have LAUGHED".
 S "I have the word, and I have the tape": có hết, mà vẫn thiếu người để cùng cười. Đáp án D.
 A Bà nói nghĩa KHÔNG rộng hơn. Từ ấy vẫn ghi được. Đáp án á quân.
-B Bà đùa rồi nói rõ ngay, không lừa ai.
+B Bà nhớ rất rõ: nhớ đúng nghĩa thì mới đem ra đùa được. Cái mất là người nghe, không phải trí nhớ.
 C Tác giả có hỏi kỹ. Cái thiếu không phải câu hỏi.
 M Câu cuối ngắn và khô là lời mỉa: kể thứ mình CÓ để người đọc thấy thứ đã MẤT, là đời sống chung.
 

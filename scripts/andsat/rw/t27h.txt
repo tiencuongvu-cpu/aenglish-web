@@ -88,7 +88,7 @@ K Ý chính nằm ở chỗ bất ngờ: một việc làm để GIẢM thư l�
 P Children who learn to play an instrument do better in mathematics than children who do not. Many people conclude that music trains the mind for numbers. Educational researcher Bram Solheim doubts this. He claims that parents who can pay for music lessons can usually pay for other kinds of help as well, and that it is this help, and not the music, that makes the difference. Music teachers have not been pleased to hear this. He tells them that he has nothing against violins. There may be excellent reasons for learning to play one, he says, but the marks that a child brings home in arithmetic should not be given as one of them until somebody has looked more closely.
 Q Which finding, if true, would most directly support Solheim's claim?
 + When children were given free instruments and lessons by lot, those who received them did no better in mathematics two years later than those who did not.
-- Children who had taken music lessons for five years did better in mathematics than children who had taken them for one year. || Có thể dùng để ủng hộ ý ngược lại: học nhạc càng lâu càng giỏi toán.
+- Children who had taken music lessons for five years did better in mathematics than children who had taken them for one year, and they also practiced for more hours a week. || Có thể dùng để ủng hộ ý ngược lại: học nhạc càng lâu càng giỏi toán.
 - Children whose parents paid for music lessons said that they enjoyed mathematics more than other children did. || Nói về sở thích, và không tách nhạc khỏi tiền của cha mẹ.
 - Children who did well in mathematics were more likely than others to ask their parents for music lessons. || Đưa ra một lời giải thích KHÁC (giỏi toán trước), không phải lời của Solheim.
 E Bốc thăm làm hai nhóm có gia cảnh như nhau; nếu nhạc không tạo khác biệt nữa thì nguyên nhân phải nằm ở gia cảnh.
@@ -97,7 +97,7 @@ K "by lot" (bốc thăm) là chìa khóa: nó cắt đứt mối liên hệ gi�
 P Richard II is a play by William Shakespeare from about 1595. In the course of the play, King Richard loses his throne. A student claims that Richard comes to see that a king has the same needs as any other person.
 Q Which quotation from the play, spoken by Richard, most effectively illustrates the student's claim?
 + "I live with bread like you, feel want, / Taste grief, need friends: subjected thus, / How can you say to me, I am a king?"
-- "Not all the water in the rough rude sea / Can wash the balm off from an anointed king" || Ông tin vua KHÁC người thường: không gì xóa được.
+- "Not all the water in the rough rude sea / Can wash the balm off from an anointed king; / The breath of worldly men cannot depose / The deputy elected by the Lord" || Ông tin vua KHÁC người thường: không gì xóa được.
 - "For God's sake, let us sit upon the ground / And tell sad stories of the death of kings" || Nói về cái chết của các vua, không về nhu cầu giống người thường.
 - "I wasted time, and now doth time waste me" || Ông tiếc thời gian đã phí, không so vua với người khác.
 E "like you": ăn bánh mì, thiếu thốn, đau buồn, cần bạn: vua cũng như mọi người.

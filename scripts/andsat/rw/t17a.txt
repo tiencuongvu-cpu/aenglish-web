@@ -78,7 +78,7 @@ E Hai nét chính: gộp ba danh sách của ba nhà thiên văn và sai lệch 
 P Biologist Renata Kovar claims that honeyguide birds, which lead people to wild bees' nests and eat the wax that is left behind, respond to a particular call that honey hunters use and not simply to human noise. The birds are wild, and no one trains them. She first heard about the call from a hunter who had learned it from his father: a loud trill followed by a grunt. Visitors who go into the forest with the hunters, and who talk and laugh all the way, sometimes see the birds as well. It is not clear, then, what it is that the birds are listening for.
 Q Which finding, if true, would most directly support Kovar's claim?
 + The birds led hunters to a nest three times as often when the hunters made the call as when they spoke in ordinary voices.
-- The birds led hunters to a nest more often in dry months, when there are fewer flowers, than in rainy months. || So theo mùa, không so tiếng gọi với tiếng ồn thường.
+- The birds led hunters to a nest more often in dry months, when there are fewer flowers, than in rainy months, when the grass is high. || So theo mùa, không so tiếng gọi với tiếng ồn thường.
 - The birds ate more of the wax when the hunters left it on the ground than when they hung it from a branch. || Nói về việc ăn sáp, không nói về phản ứng với tiếng gọi.
 - The birds led children to a nest as often as they led adults, whether or not the children were quiet. || Nếu ồn hay yên đều như nhau thì tiếng gọi không có vai trò gì.
 E Cần so tiếng gọi riêng với tiếng người bình thường: tiếng gọi hiệu quả gấp ba.

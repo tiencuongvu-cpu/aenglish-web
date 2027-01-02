@@ -85,7 +85,7 @@ P When a trap-jaw ant is attacked, it may snap its jaws against the ground so ha
 Q Which finding, if true, would most directly support Salas's contention?
 + Ants that were approached by a large predator lowered their heads until their jaws faced the ground before they snapped, but ants that were approached by prey did not.
 - Ants that were thrown into the air by their jaws were more likely to survive an attack by a large predator than ants that were not thrown into the air. || Cú nhảy có ích không chứng minh nó CỐ Ý; tai nạn cũng có thể có ích.
-- Ants snapped their jaws more often when they were approached by a large predator than they did when they were approached by prey. || Hợp cả với giả thuyết tai nạn: cắn nhiều hơn thì trượt nhiều hơn.
+- Ants snapped their jaws more often when they were approached by a large predator than they did when they were approached by prey, and they snapped at both while their heads were raised. || Hợp cả với giả thuyết tai nạn: cắn nhiều hơn thì trượt nhiều hơn.
 - Ants with longer jaws were thrown farther into the air when they struck the ground than ants with shorter jaws were. || Chỉ nói về lực, không nói ý định.
 E Cần bằng chứng về CHỦ Ý: cúi đầu hướng hàm xuống đất TRƯỚC khi bập, và chỉ làm thế với kẻ thù lớn.
 K Khi hai giả thuyết cùng giải thích một hiện tượng, bằng chứng tốt là thứ một bên đoán được còn bên kia thì không. "Có ích" và "xảy ra nhiều hơn" đều hợp với tai nạn; "ngắm trước" thì không.

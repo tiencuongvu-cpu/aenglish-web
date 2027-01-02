@@ -72,14 +72,14 @@ Q Which choice best states the main idea of the text?
 + The way in which banyans grow allows a single tree to spread widely and to survive even the loss of its first trunk.
 - Banyans harm the trees in which they begin to grow and take their place within a few years. || Đoạn không nói về số phận của cây chủ.
 - A banyan near Kolkata was saved from a disease when its first trunk was removed in 1925. || Đây là một chi tiết, và đoạn không nói việc cắt đã cứu cây.
-- Birds help banyans to spread from one city to another by dropping their seeds in the branches of trees. || Chỉ là bước đầu của quá trình.
+- Birds help banyans to spread from one city to another by dropping their seeds in the branches of other trees. || Chỉ là bước đầu của quá trình.
 E Rễ thành thân, thân thêm cành, cành thêm rễ: một cây lan rộng, mất thân đầu vẫn sống.
 #COT M
 P In the mountains, a voice does not carry well from one valley to the next, and families there have long kept sheep and goats. Archaeologist Dilek Aras claims that the clay whistles found in the ruins of a mountain village were used by shepherds to signal to one another and were not toys. The whistles are small and nicely made, and the first people to study them had no doubt that they had been given to children. Aras, who grew up in the area, was less sure. Her grandfather had carried something very like one of them in his coat, and nobody had been allowed to play with it.
 Q Which finding, if true, would most directly support Aras's claim?
 + Most of the whistles were found on the slopes where sheep were grazed, and their sound can be heard two kilometers away.
 - Most of the whistles were made of the same clay as the cooking pots that were used in the village. || Chất liệu không nói lên công dụng.
-- Some of the whistles were decorated with the shapes of birds and other animals that lived near the village. || Trang trí hình thú hợp với đồ chơi không kém.
+- Some of the whistles were decorated with the shapes of birds and other animals that lived near the village, and all of them were smooth. || Trang trí hình thú hợp với đồ chơi không kém.
 - Some of the whistles were found in houses beside small clay carts and figures of horses. || Nằm cùng xe nhỏ và ngựa đất: ủng hộ giả thuyết đồ chơi.
 E Nơi tìm thấy (bãi chăn cừu) và âm thanh vang xa đều hợp với việc báo hiệu cho nhau.
 #COT H
@@ -211,6 +211,6 @@ N It is now one of the best-loved landmarks in Paris.
 Q The student wants to emphasize the change in how Pei's design has been received. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Although many critics complained that it did not belong beside an old palace, Pei's glass pyramid is now one of the best-loved landmarks in Paris.
 - The glass pyramid that I. M. Pei designed for the courtyard of the Louvre was made public as a design in 1984 and completed in 1989. || Có trình tự thời gian nhưng không nói cách đón nhận.
-- I. M. Pei's glass pyramid, which stands 21.6 meters high in the courtyard of the Louvre, is one of the best-loved landmarks in Paris. || Chỉ có sự yêu thích hiện nay.
+- I. M. Pei's glass pyramid, which stands 21.6 meters high in the courtyard of the Louvre, is one of the best-loved landmarks in Paris and was completed in 1989. || Chỉ có sự yêu thích hiện nay.
 - When Pei's design was made public in 1984, many critics complained that a modern pyramid did not belong beside an old palace. || Chỉ có phản ứng ban đầu.
 E "change" cần cả trước (bị chê) và nay (được yêu).

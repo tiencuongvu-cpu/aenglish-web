@@ -39,7 +39,7 @@ E Cãi hai năm rồi chọn màu không ai muốn: kết quả của sự MỆT
 P The following text is from Emily Dickinson's poem "The Soul selects her own Society," written around 1862. The Soul selects her own Society – / Then – shuts the Door – / To her divine Majority – / Present no more – // Unmoved – she notes the Chariots – pausing – / At her low Gate – / Unmoved – an Emperor be kneeling / Upon her Mat –
 Q Which choice best states the main purpose of the text?
 + To portray the soul as firm in its choice of company, whatever others may offer
-- To portray the soul as lonely because those whom it chose have gone away || Linh hồn TỰ đóng cửa; không ai bỏ đi.
+- To portray the soul as lonely because the companions whom it chose have gone away || Linh hồn TỰ đóng cửa; không ai bỏ đi.
 - To portray the soul as eager to receive visitors of wealth and power || "Unmoved" trước xe ngựa và cả hoàng đế.
 - To portray the soul as unsure whether to open its door to an emperor || Không hề do dự: "shuts the Door".
 E "selects", "shuts the Door", "Unmoved" (hai lần): KIÊN QUYẾT, quyền quý cũng không lay chuyển.
@@ -94,7 +94,7 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 + "Mind not the old man beseeching the young man, / Let not the child's voice be heard, nor the mother's entreaties"
 - "Through the windows—through doors—burst like a ruthless force" || Tả sức mạnh của tiếng trống, chưa có lời van xin nào.
 - "So fierce you whirr and pound you drums—so shrill you bugles blow." || Chỉ tả tiếng trống và kèn.
-- "Are beds prepared for sleepers at night in the houses? no sleepers must sleep in those beds" || Nói giấc ngủ bị phá, không nói lời van nài của người thân.
+- "Are beds prepared for sleepers at night in the houses? no sleepers must sleep in those beds, / No bargainers' bargains by day—no brokers or speculators—would they continue?" || Nói giấc ngủ bị phá, không nói lời van nài của người thân.
 E "beseeching", "child's voice", "mother's entreaties": lời VAN XIN của người nhà bị tiếng trống át đi.
 #COQ X
 T Birds Counted in One County by Volunteers, Two Springs
@@ -210,7 +210,7 @@ N In 2011, Samoa moved to the western side of the line, and it skipped December 
 N By then, most of its trade was with Australia and New Zealand.
 Q The student wants to emphasize that Samoa's two changes, although opposite, were made for the same reason. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Samoa moved to the eastern side of the date line in 1892 and to the western side in 2011, each time sharing its calendar with its main trading partners.
-- Samoa lived through one day twice when it moved to the eastern side of the date line in 1892, and it skipped a day when it moved back in 2011. || Nói hai thay đổi NGƯỢC nhau, thiếu lý do chung.
+- Samoa lived through one day twice when it moved to the eastern side of the date line in 1892, and it skipped a day when it moved back in 2011 after more than a century. || Nói hai thay đổi NGƯỢC nhau, thiếu lý do chung.
 - Samoa moved to the western side of the date line in 2011 because most of its trade was by then with Australia and New Zealand. || Chỉ có lý do của một lần.
 - Samoa's trade was mostly with merchants from California in 1892, but by 2011 it was mostly with Australia and New Zealand. || Nói buôn bán đổi, không nối với việc đổi lịch.
 E Cùng lý do: trùng lịch với BẠN HÀNG chính lúc ấy.

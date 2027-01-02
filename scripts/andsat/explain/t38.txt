@@ -223,7 +223,7 @@ B Even so: câu sau không trái với câu trước. Đáp án á quân.
 D In contrast: hai câu cùng chiều.
 M Some... for ten months rồi three... NEVER: bằng chứng mạnh hơn cùng ý. In fact, indeed.
 
-@t38a.26 874065
+@t38a.26 cd405b
 S Mục tiêu: nét của CHÓ có thể KHÔNG do người cố ý chọn.
 S Cáo chỉ được chọn vì HIỀN, "No other quality was considered". Vậy mà tai cụp, đuôi cong, đốm trắng vẫn ra.
 S Nét ấy cũng có ở chó: đáp án A.
@@ -340,7 +340,7 @@ B Số ong tới như nhau, không nói phấn.
 D Nơi không có sương hoa vẫn khép: làm yếu ý bà. Đáp án á quân vì cũng có phấn và sương.
 M Except on nights WITHOUT DEW: bỏ nguyên nhân thì hết tác dụng. Đó là dấu hiệu của bằng chứng tốt.
 
-@t38e.12 129f60
+@t38e.12 2eaee6
 S Nhận định: TUYỆT VỌNG vì không GIỮ được thứ đang trôi đi.
 S "Can I not GRASP / Them with a tighter clasp?", "can I not SAVE / One from the pitiless wave?".
 S Đáp án D.
@@ -475,13 +475,13 @@ B Khẩu hiệu của hội, không phải lời cản.
 D Tuyết lở là trở ngại do THIÊN NHIÊN. Đáp án á quân.
 M Gạch hai chữ: obstacle và ATTITUDES. D có trở ngại nhưng không có thái độ của ai.
 
-@t38e.27 d4dfff
+@t38e.27 10b6d4
 S Mục tiêu: VÌ SAO hay có dông trên hồ.
 S Khí LẠNH từ núi đẩy khí ẤM ẩm lên, mây dông sinh ra.
 S Đáp án B có cả chuỗi.
 A Nói ích lợi của tia chớp.
 C Có núi, có số đêm, nhưng không nói cơ chế. Đáp án á quân.
-D Chỉ có khí ấm, thiếu khí lạnh.
+D Ghép số đêm, tia chớp và núi, nhưng không nói núi LÀM gì: không có luồng khí nào.
 M Explain why cần động từ của nguyên nhân: pushes... upward, form. Đếm đủ hai luồng khí.
 
 @t38h.1 1f0bad
@@ -529,7 +529,7 @@ B Fear = sợ, không liên quan.
 D Injury = tổn thương. Mất mắt thì dễ nghĩ bị hư, nhưng đây là qua nhiều đời. Đáp án á quân.
 M Not through NEGLECT but through ___: trái với bỏ bê là tính toán. Expensive, energy cùng trường tiền bạc với thrift.
 
-@t38h.6 211dd0
+@t38h.6 f144b4
 S Thầy giáo làng: THUA rồi vẫn cãi, dùng từ dài, "THUND'RING sound".
 S Dân làng há hốc, "That one SMALL HEAD could carry all he knew".
 S Cười nhẹ về người nổi tiếng giỏi nhờ vẻ ngoài: đáp án B.
@@ -583,7 +583,7 @@ B Chỉ nhắc lại hiện tượng.
 C Chân đổi theo cành: ủng hộ đồng nghiệp.
 M Over her colleague's: cần chỗ hai bên đoán KHÁC nhau. Đổi chỗ nuôi là cách tách bẩm sinh với môi trường.
 
-@t38h.12 7b9574
+@t38h.12 c342b3
 S Nhận định: cô GIẾT con bọ chét, đáng lẽ ông thua, ông lại lợi dụng luôn.
 S "'Tis TRUE" = nhận là đúng. Rồi: nhận lời ta thì cô mất ít thôi, "as this flea's DEATH took life from thee".
 S Đáp án A.
@@ -709,7 +709,7 @@ C Consequently: trả lời đủ không làm biên bản ghi thiếu. Đáp án
 D Similarly: không so gì.
 M Từ nối có khi là thái độ của người viết: regrettably, fortunately. Hỏi chuyện này là tốt hay xấu.
 
-@t38h.26 78a20e
+@t38h.26 b12c4d
 S Mục tiêu: nối NÚI LỬA với cái máy, ở mức có thể nhưng CHƯA chứng minh.
 S Cần: núi lửa làm thiếu ngựa, "SOME historians believe", và Drais "NEVER" viết vậy.
 S Đáp án D có đủ.

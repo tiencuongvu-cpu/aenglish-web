@@ -78,7 +78,7 @@ E "truthful all along" (đáng tin) + "keeping two calendars" (băng và khí kh
 P People who are asked to think aloud while they solve a puzzle often solve it as well as those who work in silence. Psychologist Oluwaseun Adebayo claims that thinking aloud nevertheless does harm in one kind of puzzle: that in which a solver must give up a wrong assumption, and in which the answer, when it comes, seems to arrive all at once.
 Q Which finding, if true, would most directly support Adebayo's claim?
 + Speaking lowered the share of puzzles solved when the first idea that occurred to most people had to be discarded, but it made no difference when the answer could be reached step by step.
-- Speaking lowered the share of puzzles solved by about the same amount, whether or not the first idea that occurred to most people had to be discarded. || Tác hại xảy ra ở MỌI loại câu đố, trái với "one kind".
+- Speaking lowered the share of puzzles solved by about the same amount, whether or not the first idea that occurred to most people had to be discarded, and it made people slower at both kinds of puzzle. || Tác hại xảy ra ở MỌI loại câu đố, trái với "one kind".
 - People who had spoken aloud said more often than people who had been silent that the answer to a puzzle had seemed to arrive all at once. || Nói về cảm giác khi tìm ra, không về tác hại.
 - People took longer to solve puzzles in which the first idea that occurred to most of them had to be discarded, whether or not they spoke aloud. || Cho thấy loại câu đố ấy khó hơn, không cho thấy nói to gây hại.
 E Nhận định có hai phần: hại ở loại phải bỏ giả định sai VÀ chỉ ở loại ấy. Cần kết quả khác nhau giữa hai loại.
@@ -87,7 +87,7 @@ P "Dover Beach" is an 1867 poem by Matthew Arnold. A student claims that the spe
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Ah, love, let us be true / To one another! for the world, which seems / To lie before us like a land of dreams, / So various, so beautiful, so new, / Hath really neither joy, nor love, nor light"
 - "And we are here as on a darkling plain / Swept with confused alarms of struggle and flight, / Where ignorant armies clash by night." || Thế giới tối tăm, nhưng không có lời kêu gọi ai chung thủy, cũng không có vẻ hứa hẹn bề ngoài.
-- "The Sea of Faith / Was once, too, at the full, and round earth's shore / Lay like the folds of a bright girdle furled." || Nói về niềm tin của thời trước.
+- "The Sea of Faith / Was once, too, at the full, and round earth's shore / Lay like the folds of a bright girdle furled. / But now I only hear / Its melancholy, long, withdrawing roar, / Retreating, to the breath / Of the night-wind" || Nói về niềm tin của thời trước.
 - "Come to the window, sweet is the night-air! / Only, from the long line of spray" || Gọi người kia tới, nhưng vì cảnh đẹp chứ không vì thế giới dối trá.
 E Ba phần: "let us be true to one another" (chung thủy), "for" (vì), "seems... Hath really neither joy" (vẻ đẹp hứa hẹn là không thật).
 #COQ X

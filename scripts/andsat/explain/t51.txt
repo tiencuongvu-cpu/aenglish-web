@@ -79,7 +79,7 @@ B Có nhắc đồng hồ lúc sáu giờ, nhưng Betty tự thức. Em nằm y�
 D Wide awake là tỉnh hẳn, không mệt.
 M For fear of = vì sợ. Câu hỏi why thì tìm đúng cụm chỉ lý do ấy.
 
-@t51a.10 076e23
+@t51a.10 ae3f04
 S Vài con kiến treo trên trần, được cho ăn tới khi PHÌNH to.
 S "They are the colony's FOOD STORE". Khi hạn, chúng nhả ra từng giọt.
 S Đáp án B nói đúng việc ấy.
@@ -88,7 +88,7 @@ C Chúng có phình to vì ăn, nhưng ăn để CẤT cho cả tổ, không gi�
 D Không nói vì sao đào sâu.
 M Câu cuối ví con kiến với cái TỦ đựng thức ăn (cupboard). Câu kết bằng hình ảnh thường gói cả ý chính.
 
-@t51a.11 6c86f9
+@t51a.11 77b118
 S Ortiz: mắt NHỎ bảo nhện hướng mắt LỚN về đâu.
 S Che mắt nhỏ thì nhện phải không biết quay về phía con mồi ở bên cạnh.
 S Đáp án D đúng thế, mà mắt lớn vẫn làm việc với con mồi trước mặt.
@@ -331,7 +331,7 @@ C Câu hỏi là "What was your card?" nên dễ tưởng để biết lá bài.
 D Không so cách nào dễ học.
 M "What works BETTER is a question": tìm chỗ yếu của cách kia (suspicious), câu hỏi không có chỗ yếu ấy.
 
-@t51e.11 28fb90
+@t51e.11 cb8686
 S Weiss: cách này hiệu quả vì nhà QUEN, không chỉ vì hình dung ra hình ảnh.
 S Hai nhóm đều phải hình dung. Chỉ khác nhà quen và nhà LẠ.
 S Nhà quen nhớ nhiều hơn: đáp án C.
@@ -340,7 +340,7 @@ B Nhà mình thắng đọc to, nhưng hai nhóm khác nhau cả ở chỗ hình
 D Nói hình buồn cười hay không.
 M "BECAUSE X, and NOT simply because Y": giữ Y cho cả hai nhóm, chỉ đổi X.
 
-@t51e.12 5bbc1c
+@t51e.12 169445
 S Nhận định: xin người ta ĐỂ YÊN nơi ấy.
 S "LET them BE LEFT, / O let them be left, wildness and wet".
 S Đáp án A.
@@ -574,7 +574,7 @@ B Đó là chuyện cũ mà ông lật lại.
 C Ông nói việc nào sinh ra việc nào, không nói nơi nào sớm nhất.
 M Vẽ mũi nhân quả của hai bên. Lật lại nghĩa là đổi đầu mũi tên: temple rồi mới tới farm.
 
-@t51h.11 8295c5
+@t51h.11 42cdf6
 S Hai ý: cú nhảy là TAI NẠN, hay là CỐ Ý.
 S Cố ý thì phải thấy con kiến chuẩn bị: cúi đầu cho hàm hướng xuống ĐẤT trước khi bập, và chỉ làm vậy với kẻ thù.
 S Đáp án B.

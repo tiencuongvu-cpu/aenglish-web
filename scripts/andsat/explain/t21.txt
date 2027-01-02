@@ -61,7 +61,7 @@ B Nó không được thích vì vẻ ngoài, đã nói ở trước.
 C Ban đầu họ nghĩ tới tường nhà, không tới nông dân.
 M Chữ "as well" đếm giúp: đã có một lần hỏng trước đó. Câu in đậm là lần số hai. Đọc thêm một câu sau câu in đậm là chắc.
 
-@t21a.8 220889
+@t21a.8 829cad
 S Text 1: trọng tài giỏi là người không ai để ý, "every whistle interrupts" trận đấu.
 S Text 2 thử bỏ qua lỗi nhỏ. Hiệp hai lỗi thành lớn.
 S "An early whistle... is an interruption that prevents TEN others": thổi đúng lúc thì ít bị cắt ngang hơn. Đáp án A.
@@ -331,7 +331,7 @@ C Bài nói về tên gọi ngày nay, không nói cách làm bánh.
 D Bột chua đã có từ trước. Cô đầu bếp chỉ dùng nó.
 M Theo dõi một từ qua cả đoạn: sour dough là bột, rồi là thợ mỏ, rồi là người sống lâu. Ý chính là hành trình của từ ấy.
 
-@t21e.11 13a275
+@t21e.11 4f178f
 S Bay chữ V đỡ sức nhờ luồng khí sau cánh con trước. Con đầu không có ai phía trước.
 S Vậy chỗ đầu là mệt nhất.
 S D: tim con bay đầu đập nhanh hơn. Dấu hiệu gắng sức.
@@ -583,7 +583,7 @@ C Hai rạn xa nhau cùng loài. Tới bằng cách nào thì chưa biết.
 D Đá có lỗ để bám. Cho thấy CÓ THỂ bám, chưa cho thấy đã bám và đã đi. Đáp án á quân.
 M Phân biệt có thể xảy ra (could) với đã xảy ra. Bằng chứng trực tiếp là bắt gặp nó đang xảy ra giữa biển.
 
-@t21h.12 1aacc1
+@t21h.12 cdc014
 S Nhận định: nếu LẤY LẠI được cảm hứng đã mất, người nói sẽ có sức SÁNG TẠO.
 S D: "Could I revive within me / Her symphony and song": nếu tôi gọi lại được tiếng hát ấy.
 S "I would build that dome in air": tôi sẽ dựng được cung điện. Đủ điều kiện và kết quả.

@@ -218,7 +218,7 @@ N These features are also common in dogs.
 N Wild foxes do not have them.
 Q The student wants to suggest that some of the features of dogs may not have been chosen by people on purpose. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Foxes that were bred only for tameness came to have floppy ears, curly tails, and white patches, features that are also common in dogs.
-- Foxes on a farm in Siberia were bred for ten generations, and only the tamest tenth of them were allowed to have young in each. || Chỉ tả phương pháp, không có các đặc điểm hay loài chó.
+- Foxes on a farm in Siberia were bred for ten generations, and in each generation only the tamest tenth of them were allowed to have young. || Chỉ tả phương pháp, không có các đặc điểm hay loài chó.
 - Floppy ears, curly tails, and white patches are common in dogs, whereas wild foxes do not have any of these features. || Thiếu việc các nét ấy TỰ xuất hiện khi chỉ chọn tính hiền.
 - After ten generations, foxes on a farm in Siberia had become so tame that some of them resembled dogs more than wild foxes. || Không nói rằng các nét ấy không hề được chọn.
 E Chỉ chọn TÍNH HIỀN mà tai cụp, đuôi cong vẫn xuất hiện → ở chó cũng có thể không ai cố ý chọn.

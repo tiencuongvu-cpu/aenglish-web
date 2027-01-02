@@ -93,8 +93,8 @@ K Đề xuất có dạng "do X, không do Y". Bằng chứng tốt: giữ Y = 0
 P "Elegy Written in a Country Churchyard" is a 1751 poem by Thomas Gray about the villagers buried in a country graveyard. A student claims that Gray considers that the villagers' obscurity kept them from doing harm as well as from winning fame.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "nor circumscrib'd alone / Their growing virtues, but their crimes confin'd; / Forbade to wade through slaughter to a throne"
-- "Full many a flow'r is born to blush unseen, / And waste its sweetness on the desert air." || Chỉ nói tài năng bị phí hoài, không nói về điều ÁC.
-- "Some mute inglorious Milton here may rest, / Some Cromwell guiltless of his country's blood." || Có chữ "guiltless", nhưng nêu những người CÓ THỂ đã là ai, không nói số phận ngăn tội ác một cách tổng quát như câu kia.
+- "Full many a gem of purest ray serene, / The dark unfathom'd caves of ocean bear: / Full many a flow'r is born to blush unseen, / And waste its sweetness on the desert air." || Chỉ nói tài năng bị phí hoài, không nói về điều ÁC.
+- "Let not Ambition mock their useful toil, / Their homely joys, and destiny obscure" || Bảo người quyền thế đừng cười cuộc sống giản dị. Có nói họ vô danh (obscure), nhưng không nói điều ÁC.
 - "The paths of glory lead but to the grave." || Nói vinh quang cũng kết thúc bằng cái chết.
 E "nor circumscrib'd ALONE / Their growing virtues, but their CRIMES confin'd": số phận hạn chế cả đức lẫn tội.
 K "as well as" trong claim khớp với "nor... alone... but" trong thơ: cùng một khung "không chỉ A mà cả B".

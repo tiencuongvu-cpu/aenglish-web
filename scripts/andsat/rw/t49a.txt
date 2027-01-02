@@ -55,7 +55,7 @@ P2 In the old days, thousands of men went down to the docks each morning to load
 Q Which choice best describes a difference in how the two texts present the shipping container?
 + Text 1 emphasizes what it did for people who buy goods, while Text 2 emphasizes what it did to communities that depended on loading them.
 - Text 1 explains how the container was invented, while Text 2 explains why some countries were slow to use it. || Không đoạn nào nói về việc phát minh hay nước nào dùng chậm.
-- Text 1 argues that containers made ships faster at sea, while Text 2 argues that they made ships more dangerous to load. || Text 1 nói tàu bốc hàng nhanh ở cảng, không nói chạy nhanh; Text 2 không nói nguy hiểm.
+- Text 1 argues that containers made ships faster at sea, while Text 2 argues that they made ships more dangerous to load and to unload in port. || Text 1 nói tàu bốc hàng nhanh ở cảng, không nói chạy nhanh; Text 2 không nói nguy hiểm.
 - Text 1 claims that containers reduced the cost of moving goods, while Text 2 claims that the cost of moving goods rose. || Text 2 không nói chi phí tăng.
 E Text 1: người MUA hàng được lợi. Text 2: khu phố sống nhờ nghề BỐC hàng bị vắng đi.
 #CID E

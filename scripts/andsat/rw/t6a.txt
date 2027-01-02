@@ -87,7 +87,7 @@ P "A Noiseless Patient Spider" is a poem by Walt Whitman, published in its final
 Q Which quotation from the poem most effectively illustrates the claim about the speaker's soul?
 + "Ceaselessly musing, venturing, throwing, seeking the spheres to connect them"
 - "I mark'd where on a little promontory it stood isolated" || Tả con nhện đứng một mình, chưa nói về tâm hồn.
-- "It launch'd forth filament, filament, filament, out of itself" || Vẫn là con nhện nhả tơ.
+- "It launch'd forth filament, filament, filament, out of itself, / Ever unreeling them, ever tirelessly speeding them." || Vẫn là con nhện nhả tơ.
 - "Surrounded, detached, in measureless oceans of space" || Tả sự cô lập của tâm hồn, chưa có việc tìm kiếm sự kết nối.
 E "Seeking the spheres to connect them": tìm kiếm để kết nối, đủ cả hai ý.
 #COQ M

@@ -38,7 +38,7 @@ K "beside the point" = không liên quan tới điều đang bàn; khác với "
 P The following text is from Langston Hughes's 1922 poem "Mother to Son." Well, son, I'll tell you: / Life for me ain't been no crystal stair. / It's had tacks in it, / And splinters, / And boards torn up, / And places with no carpet on the floor— / Bare.
 Q Which choice best states the main purpose of the text?
 + To show how hard the speaker's life has been by comparing it to a worn and damaged staircase
-- To show how proud the speaker is of a house that she has repaired with her own hands || Cầu thang là hình ảnh so sánh, không phải ngôi nhà thật.
+- To show how proud the speaker is of an old wooden house that she has repaired with her own hands || Cầu thang là hình ảnh so sánh, không phải ngôi nhà thật.
 - To warn the speaker's son not to climb a staircase that may be dangerous to walk on || Đinh và dằm là hình ảnh của khó khăn trong đời.
 - To contrast the easy life of the speaker with the harder life that her son has had || Ngược: đời người mẹ mới là đời khó.
 E "Life for me ain't been no crystal stair": đời mẹ như cầu thang đầy đinh, dằm, ván bong: GIAN KHÓ.
@@ -71,7 +71,7 @@ E "How dreary to be Somebody!": làm người nổi tiếng chán ngắt như co
 P Prairie dogs live in large groups and cry out when an enemy comes near. To a visitor, the cries all sound alike. A biologist recorded them and studied them with a computer. The cry for a hawk was different from the cry for a dog, and the cry for a person in a yellow shirt was a little different from the cry for the same person in a blue one. When a recording of the cry for a hawk was played, the animals dived into their holes, although no hawk was there. They did not come out again for several minutes.
 Q Based on the text, which statement about the cries of prairie dogs is most strongly supported?
 + They carry more information than a person who listens to them is likely to notice.
-- They are made more loudly when the enemy is a hawk than when it is a dog. || Không nói cái nào to hơn, chỉ nói khác nhau.
+- They are made more loudly when the enemy is a hawk than when it is a dog or a person. || Không nói cái nào to hơn, chỉ nói khác nhau.
 - They are ignored by other prairie dogs unless the enemy can be seen. || Ngược: chúng chui xuống hang dù không có diều hâu.
 - They help prairie dogs to recognize the members of their own group. || Không có chi tiết này.
 E Người nghe thấy "all sound alike", nhưng máy tính tìm ra tiếng kêu khác nhau cho từng kẻ thù, cả màu áo.
@@ -79,7 +79,7 @@ E Người nghe thấy "all sound alike", nhưng máy tính tìm ra tiếng kêu
 P Even the sound of a baby's cry may have something to tell us. Newborn babies cry in different ways. Linguist Hanne Overgaard claims that babies begin to learn the melody of their parents' language before they are born, when they can hear voices from inside the womb. The voices that reach a child there are not clear. Words are lost, but the rise and fall of a sentence comes through, rather as it does when people are talking in the next room. Other linguists think it more likely that all babies cry alike at first and that they begin to imitate what they hear only much later.
 Q Which finding, if true, would most directly support Overgaard's claim?
 + In their first days of life, babies of French-speaking parents cry with a rising melody like that of French, and babies of German-speaking parents cry with a falling one like that of German.
-- In their first days of life, babies of French-speaking parents and babies of German-speaking parents cry with the same melody, and differences appear after a year. || Ngược: như vậy trẻ học SAU khi sinh.
+- In their first days of life, babies of French-speaking parents and babies of German-speaking parents cry with the same melody, and differences appear after a year and grow larger as they learn to speak. || Ngược: như vậy trẻ học SAU khi sinh.
 - Babies of French-speaking parents cry for more hours a day than babies of German-speaking parents do, both in their first days and a year later. || Thời lượng khóc không phải giai điệu của ngôn ngữ.
 - Parents who speak French and parents who speak German can both recognize the cry of their own baby among the cries of several others. || Nói khả năng của cha mẹ, không phải điều trẻ học được.
 E Ngay những ngày ĐẦU đời đã khóc theo giai điệu tiếng của cha mẹ → đã học từ trước khi sinh.
@@ -199,7 +199,7 @@ N Borlaug bred a kind of wheat with short, thick stalks.
 N He won the Nobel Peace Prize in 1970.
 Q The student wants to explain the advantage of the wheat that Borlaug bred. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The short, thick stalks of Borlaug's wheat could hold up heavy heads of grain that made ordinary wheat fall over.
-- Borlaug, who worked with farmers in Mexico, bred a kind of wheat with stalks that were short and thick. || Nói cây như thế nào, chưa nói LỢI gì.
+- Borlaug, an American scientist who worked with farmers in Mexico, bred a kind of wheat with stalks that were short and thick. || Nói cây như thế nào, chưa nói LỢI gì.
 - When it was given fertilizer, ordinary wheat grew heads of grain that were too heavy for its tall stalks. || Nói nhược điểm của lúa mì thường, không nhắc tới giống của Borlaug.
 - Borlaug won the Nobel Peace Prize in 1970 for the work that he had done with farmers in Mexico. || Nói về giải thưởng.
 E "advantage": thân ngắn, dày ĐỠ ĐƯỢC bông nặng, còn lúa thường thì đổ.

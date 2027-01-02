@@ -47,7 +47,7 @@ E "Like as the waves... So do our minutes": thời gian TRÔI TỚI như sóng n
 P Thomas Newcomen's steam engine, built in 1712 to pump water out of a coal mine, turned about one part in a hundred of its fuel into useful work. The rest went up the chimney or warmed the English air. **It was, by any modern measure, a dreadful machine.** But it stood on top of a coal mine. It burned the dust and broken lumps that nobody would buy, and it let miners dig where no horse-driven pump could have kept them dry. Within twenty years, there were more than a hundred of them.
 Q Which choice best states the function of the bolded sentence in the text as a whole?
 + It states a judgment that the sentences after it show to be of little importance in the setting where the machine was used.
-- It states a judgment that the sentences after it support by describing the harm that the machine did to miners. || Ngược: máy giúp thợ mỏ làm việc ở chỗ khô.
+- It states a judgment that the sentences after it support by describing the harm that the machine did to miners and to the mine itself. || Ngược: máy giúp thợ mỏ làm việc ở chỗ khô.
 - It explains why the machine was soon replaced by others that could be used outside coal mines. || Không nói tới việc bị thay thế; hơn một trăm chiếc được lắp.
 - It explains how the machine could be improved so that it would waste less of its fuel. || Không có cách cải tiến nào.
 E Tệ về hiệu suất, "But it stood on top of a coal mine": than vụn không mất tiền nên sự lãng phí KHÔNG QUAN TRỌNG.
@@ -208,7 +208,7 @@ N She announced the shape of insulin in 1969.
 N She had won the Nobel Prize in 1964 for her work on other molecules.
 Q The student wants to explain why Hodgkin's work on insulin took so long. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Hodgkin could not find the shape of insulin until methods that were too weak for so large a molecule had been improved over several decades.
-- Hodgkin, who began to study insulin in 1934, did not announce its shape until 1969, five years after she had won the Nobel Prize. || Cho biết mất BAO LÂU, không cho biết vì sao.
+- Hodgkin, who began to study insulin in 1934, did not announce its shape until 1969, five years after she had won the Nobel Prize for other work. || Cho biết mất BAO LÂU, không cho biết vì sao.
 - Hodgkin spent decades on insulin, but she won the Nobel Prize in 1964 for work that she had done on other molecules. || Gợi ý bà bận việc khác, nhưng ghi chú nói lý do là phương pháp.
 - Hodgkin used X-rays and, in later years, computers to find the shapes of large molecules, one of which was insulin. || Kể công cụ, không giải thích sự chậm trễ.
 E "why... so long": phương pháp quá YẾU cho phân tử lớn, phải mất hàng chục năm cải tiến.

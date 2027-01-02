@@ -210,7 +210,7 @@ N The old bridge is now open to people on foot.
 Q The student wants to suggest that the decision to close the old bridge to cars may have been based on a misunderstanding. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The old bridge was closed because of its cracks, but a later study found that they had been there since 1930 and had not grown.
 - The old bridge could have been repaired for 2 million dollars, but the town spent 9 million on a new one beside it. || Cho thấy tốn kém, không cho thấy HIỂU LẦM về vết nứt.
-- The old bridge was closed in 1990 after engineers found cracks in it, and it is now open only to people on foot. || Kể lại sự việc, không gợi ý quyết định sai.
+- The old bridge, which was closed in 1990 after engineers found cracks in it, would have cost 2 million dollars to repair and is now open to people on foot. || Kể lại sự việc, không gợi ý quyết định sai.
 - The old bridge had cracks as early as 1930, sixty years before engineers found them and the town closed it. || Nghe như kỹ sư phát hiện quá trễ; thiếu chi tiết quyết định: vết nứt KHÔNG lan.
 E Hiểu lầm = tưởng vết nứt nguy hiểm. Bằng chứng: có từ 1930 VÀ không lớn thêm.
 K Đáp án 4 dùng cùng con số 1930 nhưng kéo ý sang hướng khác. Chi tiết "had not grown" mới làm nên lập luận.

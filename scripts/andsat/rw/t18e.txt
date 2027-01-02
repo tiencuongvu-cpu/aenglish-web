@@ -213,5 +213,5 @@ Q The student wants to recommend a sign to a hotel and to support the recommenda
 + A hotel should tell guests that most other guests reuse their towels, since 44 percent of those who saw this message did so, compared with 35 percent of those who read about the environment.
 - A hotel should tell guests that reusing towels will help the environment, since 35 percent of the guests who saw a sign with this message used their towels more than once. || Khuyên tấm biển kém hiệu quả hơn.
 - Ravi Menon tested two signs in a hotel, one of which said that reusing towels would help the environment and the other that most guests reused their towels. || Chỉ tả thí nghiệm, không khuyên.
-- A hotel that wants its guests to reuse their towels should put up a sign, since both of the signs that Ravi Menon tested asked guests to use their towels more than once. || Không chọn tấm biển nào.
+- A hotel that wants its guests to reuse their towels should put up a sign, since more than a third of the guests who saw either of the signs that Ravi Menon tested used their towels more than once. || Không chọn tấm biển nào.
 E Cần lời khuyên cụ thể (tấm biển thứ hai) và số liệu so sánh (44 so với 35).

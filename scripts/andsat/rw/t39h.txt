@@ -224,5 +224,5 @@ Q The student wants to suggest that the partnership may not be equally necessary
 + In a laboratory, the alga in a lichen can usually live by itself, whereas the fungus grows very poorly without its partner.
 - In a lichen, the alga makes food from sunlight, while the fungus shelters the alga and holds water. || Nói mỗi bên góp gì, chưa nói bên nào CẦN bên kia hơn.
 - A lichen is a partnership in which a fungus and an alga each provide something that the other lacks. || Gợi ý hai bên cần nhau NGANG nhau.
-- In a laboratory, the fungus in a lichen grows very poorly when the alga that makes its food is taken away. || Chỉ nói một bên; thiếu vế so sánh.
+- In a laboratory, the fungus, which shelters the alga and holds water, grows very poorly when the alga that makes its food is taken away. || Chỉ nói một bên; thiếu vế so sánh.
 E "not equally necessary": phải cho thấy alga sống được MỘT MÌNH còn fungus thì không.

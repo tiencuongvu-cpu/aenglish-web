@@ -83,7 +83,7 @@ K "According to the text": chỉ nhận lý do có trong đoạn, dù lý do kh�
 P Recordings show that orchestras have played the same symphonies more and more slowly since about 1950. Many listeners blame a change in taste. Musicologist Ingrid Solheim claims that the cause is instead the size of the halls that were built after that date. In a very large hall, echoes blur fast passages, and conductors slow down to keep the music clear.
 Q Which finding, if true, would most directly support Solheim's claim?
 + Conductors who recorded the same symphony in both a small old hall and a large new one in the same year played it more slowly in the large one.
-- Conductors who recorded the same symphony in both 1950 and 1980, each time in the same small hall, played it more slowly in 1980. || Hội trường không đổi mà vẫn chậm đi: ủng hộ lý do THỊ HIẾU.
+- Conductors who recorded the same symphony in both 1950 and 1980, each time in the same small hall, played it more slowly in 1980 by several minutes in all. || Hội trường không đổi mà vẫn chậm đi: ủng hộ lý do THỊ HIẾU.
 - Conductors who recorded symphonies in large new halls said that listeners of the time preferred slow performances. || Cũng chỉ về thị hiếu, không phải kích thước hội trường.
 - Conductors who recorded symphonies after 1950 worked in large new halls more often than conductors before 1950 did. || Hai điều cùng xảy ra, nhưng chưa cho thấy hội trường GÂY RA sự chậm.
 E Cùng nhạc trưởng, cùng bản nhạc, cùng năm (thị hiếu như nhau), chỉ khác HỘI TRƯỜNG → chậm hơn ở hội trường lớn.
@@ -94,7 +94,7 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 + "But thou thereon didst only breathe, / And sent'st it back to me; / Since when it grows, and smells, I swear, / Not of itself, but thee."
 - "I sent thee late a rosy wreath, / Not so much honouring thee / As giving it a hope, that there / It could not withered be." || Lúc gửi hoa đi, chưa có sự từ chối nào.
 - "Drink to me only with thine eyes, / And I will pledge with mine" || Lời tán tỉnh mở đầu, không nhắc tới hoa hay từ chối.
-- "The thirst that from the soul doth rise / Doth ask a drink divine" || Nói về nỗi khát của tâm hồn.
+- "The thirst that from the soul doth rise / Doth ask a drink divine; / But might I of Jove's nectar sup, / I would not change for thine." || Nói về nỗi khát của tâm hồn.
 E "sent'st it back to me" = bị TRẢ LẠI; "smells... Not of itself, but thee" = hoa nay thơm mùi nàng: LỜI KHEN.
 K Nhận định có hai phần (bị từ chối + khen). Gạch chân từng phần trong trích dẫn trước khi chọn.
 #COQ X

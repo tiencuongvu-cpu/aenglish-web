@@ -223,7 +223,7 @@ C In the same way cần một trường hợp thứ hai giống trường hợp 
 D Even so = dù vậy. Câu cuối dựa vào màn trình diễn của Otis, không đi ngược lại nó.
 M Khuôn "not X but Y" ở câu cuối thường là lời đính chính. Strictly speaking hợp khi X gần đúng, chỉ chưa chuẩn.
 
-@t10a.26 bd7aa4
+@t10a.26 277a31
 S Mục tiêu nối hai đầu: kênh ("canals") và năng suất ("productivity"). Cần nói kênh làm gì và kết quả ra sao.
 S Ghi chú cho hai tác dụng: giữ đất ẩm trong tháng khô, và cho bùn để "renewed the nutrients". Kết quả là tới bảy vụ một năm.
 S D có cả hai tác dụng và kết quả, nối bằng "Because".
@@ -232,7 +232,7 @@ B Bùn đắp giữa hàng rào lấy từ "the lake bottom", không phải từ
 C Nêu năng suất nhưng gắn với cách đắp vườn. Chữ "canals" không xuất hiện.
 M "Explain how A contributed to B" đòi ba thứ: A, B, và cơ chế ở giữa. Có A và B nằm cạnh nhau vẫn chưa đủ.
 
-@t10a.27 a917cd
+@t10a.27 201147
 S Mục tiêu: các học giả VỀ SAU nhìn cuộc tranh cãi thế nào. Cần lời phán xét của họ.
 S Ghi chú cuối có hai vế: Freeman "had overstated his case", và Mead "had generalized from too few people".
 S C giữ cả hai vế, nên tóm đúng một nhận định cân bằng.

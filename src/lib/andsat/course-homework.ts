@@ -76,10 +76,11 @@ export async function giveCourse(ctx: TeacherCtx, classId: string, course: DsatC
   const moved = await Promise.all(move.map((t) => ctx.supabase.from("assignments").update({ due_at: t.due }).eq("id", old.get(t.title)!.id)));
   if (moved.some((m) => m.error)) return { error: "Chưa dời được hạn nộp. Hãy thử lại." };
   if (opt.onlyMove) return { ok: move.length ? `Đã dời hạn ${move.length} bài về nhà theo lịch mới.` : "", ids: [] };
-  const fresh = all.filter((t) => !old.has(t.title)), tail = move.length ? ` Đã dời hạn ${move.length} bài theo lịch học.` : "";
+  // A class already under way never gets homework that is late on the day it is set.
+  const fresh = all.filter((t) => !old.has(t.title) && Date.parse(t.due) > Date.now()), tail = move.length ? ` Đã dời hạn ${move.length} bài theo lịch học.` : "";
   if (!fresh.length) return { ok: `Bài của cả khóa đã giao đủ.${tail}`, ids: [] };
   const r = await addTasks(ctx, classId, fresh, null);
-  return r.error ? r : { ok: `Đã giao ${fresh.length} bài cho ${plan.length} tuần, mỗi bài có hạn nộp.${tail}`, ids: r.ids };
+  return r.error ? r : { ok: `Đã giao ${fresh.length} bài cho ${new Set(fresh.map((t) => t.title.split(" ·")[0])).size} tuần, mỗi bài có hạn nộp.${tail}`, ids: r.ids };
 }
 
 export async function dropCourse(ctx: TeacherCtx, classId: string): Promise<{ ok?: string; error?: string }> {

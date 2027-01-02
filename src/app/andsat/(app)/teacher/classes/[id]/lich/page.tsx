@@ -17,13 +17,14 @@ type M = { session_id: string; student_id: string; status: string; note: string 
 export default async function Schedule({ params }: { params: Promise<{ id: string }> }) {
   const c = await loadClass((await params).id);
   const { supabase, cls, manage } = c;
-  const [students, { data: rows }, { data: room }, mineToo] = await Promise.all([
+  const [students, { data: rows }, { data: room }, mineToo, { data: wk }] = await Promise.all([
     membersOf(supabase, [cls.id]),
     supabase.from("class_sessions").select("id, starts_at, minutes, topic, place").eq("class_id", cls.id).order("starts_at"),
     supabase.from("class_rooms").select("meet_url").eq("class_id", cls.id).maybeSingle(),
     manage ? myClasses(supabase, cls.teacher_id ?? c.user.id) : null,
+    supabase.from("assignments").select("title").eq("class_id", cls.id).eq("ielts_kind", "dsat").gte("due_at", new Date().toISOString()),
   ]);
-  const list = (rows ?? []) as S[];
+  const list = (rows ?? []) as S[], works = (wk ?? []).filter((t) => /^Tuần \d+ ·/.test(t.title as string)).length;
   const sids = list.map((s) => s.id), none = Promise.resolve({ data: [] as never[] }), other = (mineToo?.list ?? []).filter((x) => x.id !== cls.id);
   const [{ data: att }, { data: nt }, { data: fl }, { data: far }] = await Promise.all([
     sids.length ? supabase.from("attendance").select("session_id, student_id, status, note, source").in("session_id", sids) : none,
@@ -95,7 +96,7 @@ export default async function Schedule({ params }: { params: Promise<{ id: strin
       {waiting.length > 0 && students.length > 0 && <p className="rounded-2xl bg-butter-100 p-4"><b>{waiting.length} buổi chưa điểm danh.</b> Mọi em mặc định là có mặt, chỉ cần sửa em nào muộn hoặc vắng rồi lưu.</p>}
       {planned.length > 0 ? (
         <section className="card flex flex-wrap items-center justify-between gap-4">
-          <div><h2 className="font-display text-2xl font-bold">{slotsVi(slots) || "Lịch của khóa"}</h2><p className="mt-1 text-mute">Đã dạy {planned.length - ahead.length}/{planned.length} buổi của khóa{ahead.length ? `, buổi cuối ngày ${dm(partsOf(ahead.at(-1)!.starts_at).date)}/${partsOf(ahead.at(-1)!.starts_at).date.slice(0, 4)}` : ""}.</p></div>
+          <div><h2 className="font-display text-2xl font-bold">{slotsVi(slots) || "Lịch của khóa"}</h2><p className="mt-1 text-mute">Đã dạy {planned.length - ahead.length}/{planned.length} buổi của khóa{ahead.length ? `, buổi cuối ngày ${dm(partsOf(ahead.at(-1)!.starts_at).date)}/${partsOf(ahead.at(-1)!.starts_at).date.slice(0, 4)}` : ""}.{works ? <> Còn <Link href={`/andsat/teacher/classes/${cls.id}#giao-bai`} className="font-semibold text-brand-700 underline">{works} bài về nhà</Link> đã giao, hạn nộp theo lịch.</> : null}</p></div>
           <p className="flex flex-wrap gap-2"><Link href="/andsat/teacher/calendar" className="btn-soft">Lịch cả tuần</Link><a href={`/andsat/lich.ics?lop=${cls.id}`} className="btn-soft">Thêm vào lịch điện thoại</a></p>
         </section>
       ) : manage && (

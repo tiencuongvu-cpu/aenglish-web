@@ -29,13 +29,14 @@ export default function Month({ today, events, days = [], off = [], plan = "Tự
         <div className="grid grid-cols-7 text-center text-xs font-bold text-mute" aria-hidden="true">{SHORT.map((d) => <span key={d} className="py-1">{d}</span>)}</div>
         <div className="grid flex-1 auto-rows-fr grid-cols-7 gap-px overflow-hidden rounded-xl border border-line bg-line">
           {cells.map((d) => {
-            const L = on(d), lesson = L.filter((e) => e.kind === "hoc"), due = L.filter((e) => e.kind === "han"), h = offOn(d, off), work = days.find((x) => x.date === d), all = !!work?.items.length && work.items.every((x) => x.done || x.more);
+            const L = on(d), lesson = L.filter((e) => e.kind === "hoc"), due = L.filter((e) => e.kind === "han"), h = offOn(d, off), work = days.find((x) => x.date === d), todo = work?.items.filter((x) => !x.more).length ?? 0, all = !!work?.items.length && work.items.every((x) => x.done || x.more);
             return (
-              <button key={d} type="button" onClick={() => pick(d)} aria-pressed={d === day} aria-label={`${DAYS[dow(d)]} ${dm(d)}${lesson.length ? `, ${lesson.length} buổi học` : ""}${due.length ? `, ${due.length} bài đến hạn` : ""}${h ? `, ${h.name}` : ""}`}
+              <button key={d} type="button" onClick={() => pick(d)} aria-pressed={d === day} aria-label={`${DAYS[dow(d)]} ${dm(d)}${lesson.length ? `, ${lesson.length} buổi học` : ""}${due.length ? `, ${due.length} bài đến hạn` : ""}${todo ? `, ${todo} việc tự học` : ""}${h ? `, ${h.name}` : ""}`}
                 className={`flex min-h-13 flex-col gap-0.5 overflow-hidden p-1 text-left text-xs sm:min-h-16 sm:p-1.5 ${d.startsWith(month) ? "bg-white" : "bg-paper-2 text-mute"} ${d === day ? "outline-2 -outline-offset-2 outline-ink" : "hover:bg-brand-50"}`}>
                 <span className="flex items-center justify-between"><b className={`grid h-5 min-w-5 place-items-center rounded-full px-1 ${d === today ? "bg-brand-600 text-white" : ""}`}>{+d.slice(8)}</b>{all && <span className="font-bold text-lime-700" aria-label="đã học xong">✓</span>}</span>
-                {lesson.map((e) => <span key={e.id} className="truncate rounded bg-ink px-1 font-bold text-white">{e.time}<span className="hidden font-semibold xl:inline"> {e.t}</span></span>)}
-                {due.length > 0 && <span className="truncate rounded bg-tang-100 px-1 font-semibold"><span className="sm:hidden">Nộp</span><span className="max-sm:hidden">Nộp {due.length} bài</span></span>}
+                {lesson.map((e) => <span key={e.id} className="truncate rounded bg-ink px-1 font-bold text-white max-sm:px-0 max-sm:text-center max-sm:text-[11px]">{e.time}<span className="hidden font-semibold xl:inline"> {e.t}</span></span>)}
+                {due.length > 0 && <span className="truncate rounded bg-tang-100 px-1 font-semibold max-sm:px-0 max-sm:text-center max-sm:text-[11px]"><span className="sm:hidden">Nộp</span><span className="max-sm:hidden">Nộp {due.length} bài</span></span>}
+                {todo > 0 && !all && <span className="truncate px-1 text-brand-700 max-sm:px-0 max-sm:text-center max-sm:text-[11px]">{todo} việc</span>}
                 {h && !lesson.length && <span className="truncate text-rose-500">{h.name}</span>}
               </button>
             );

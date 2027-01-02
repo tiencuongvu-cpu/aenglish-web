@@ -4,6 +4,7 @@
  * It supports only the query features this app uses. Changes are kept in memory until the
  * server restarts, so the admin pages and the game can be tried out; nothing reaches a database.
  */
+import { demoAdsat } from "./adsat";
 import { NEWS_2026 } from "@/lib/content/news-2026";
 import { STUDY_TIPS } from "@/lib/content/tips";
 import { NEWS_LESSON_BODY, SAMPLE_POSTS } from "@/lib/content/sample-posts";
@@ -674,7 +675,12 @@ const g = globalThis as unknown as { __anDemoDb?: Record<string, Row[]> };
 
 /** The shared in-memory database (kept until the server restarts). */
 export function demoData() {
-  return (g.__anDemoDb ??= db());
+  if (!g.__anDemoDb) {
+    const d = db();
+    for (const [t, rows] of Object.entries(demoAdsat())) d[t] = [...(d[t] ?? []), ...rows];
+    g.__anDemoDb = d;
+  }
+  return g.__anDemoDb;
 }
 
 export function createDemoClient(uid: string | null) {

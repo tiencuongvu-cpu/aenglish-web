@@ -37,8 +37,8 @@ export default async function TeacherHome() {
   const tabs: DeskTab[] = [
     { id: "hom-nay", label: "Hôm nay", value: now ? `${now} buổi dạy` : wait || "Trống lịch", note: wait ? `${[grade ? `${grade} bài chờ chấm` : "", toMark.length ? `${toMark.length} buổi chưa điểm danh` : ""].filter(Boolean).join(", ")}` : "không có việc chờ", alert: wait > 0, body: (
       <div className="dgr" style={{ "--n": 3 } as React.CSSProperties}>
-        <div className="w2 overflow-auto" style={{ gridColumn: "span 2" }}>
-          {grade > 0 && <p className="mb-3 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-butter-100 px-4 py-3"><b>{grade} bài tự luận đang chờ chấm</b><Link href="/andsat/teacher/cham-bai" className="btn">Chấm bài</Link></p>}
+        <div className="dst2 w2">
+          {grade > 0 && <p className="flex flex-wrap items-center justify-between gap-3 self-start rounded-2xl bg-butter-100 px-4 py-3"><b>{grade} bài tự luận đang chờ chấm</b><Link href="/andsat/teacher/cham-bai" className="btn">Chấm bài</Link></p>}
           <TodayLessons lessons={lessons} toMark={toMark} names={cname} />
         </div>
         <section className="dcd"><h2>Nên hỏi thăm</h2>{quiet.length || late.length ? <div className="space-y-5">{quiet.length > 0 && <div><h3 className="font-bold">Chưa học từ 3 ngày trở lên</h3><ul className="mt-2 divide-y divide-line">{quiet.map(([id, name]) => <li key={id} className="flex justify-between gap-3 py-2 text-sm"><Link href={`/andsat/teacher/students/${id}`} className="font-bold hover:underline">{name}</Link><span className="text-mute">{lastVi(week(map.get(id)?.stats).last)}</span></li>)}</ul></div>} {late.length > 0 && <div><h3 className="font-bold">Sổ lỗi dồn lại</h3><ul className="mt-2 divide-y divide-line">{late.map((x) => <li key={x.id} className="flex justify-between gap-3 py-2 text-sm"><Link href={`/andsat/teacher/students/${x.id}`} className="font-bold hover:underline">{x.name}</Link><span className="text-mute">{x.due} câu tới hạn</span></li>)}</ul></div>}</div> : <p className="text-mute">Mọi em đều học đều và sổ lỗi không dồn.</p>}</section>

@@ -8,7 +8,7 @@ import { A } from "@/lib/andsat/site";
 type Res = { id: string; at: number; d: string; name: string; t: number | null; r: number | null; m: number | null; ok: number; n: number; min: number; sk: Result["skills"]; href: string; free?: boolean };
 type Err = { i: string; s: string; d: string; c: number; t: string; u: string; st: 0 | 1 | 2; b: number; src: string };
 export type BoardPerson = { id: string; n: string; href: string; cls: number[]; goal: number; days: Record<string, number>; sk: Stats["sk"]; res: Res[]; err: Err[] };
-export type BoardData = { me: boolean; today: string; base: string; names: typeof SKILLS; causes: string[]; lines: Record<string, string>; classes: { id: string; n: string }[]; people: BoardPerson[] };
+export type BoardData = { me: boolean; today: string; base: string; names: typeof SKILLS; causes: string[]; lines: Record<string, string>; classes: { id: string; n: string }[]; people: BoardPerson[]; money?: { months: { m: string; n: number; by: { name: string; n: number }[] }[]; owes: { id: string; name: string; n: number }[]; late: number } };
 type Source = { id: string; name: string; stats?: Partial<Stats>; err?: Record<string, Mistake> | null; classIds?: string[] };
 const lib = ((boardFile as { default?: unknown }).default ?? boardFile) as { person(o: unknown): BoardPerson };
 

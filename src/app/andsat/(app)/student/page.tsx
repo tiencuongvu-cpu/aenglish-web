@@ -69,7 +69,7 @@ export default async function StudentHome() {
           <section id="phu-huynh" className="dcd" style={{ gridColumn: "1 / -1" }}>
             <h2>Điền thông tin phụ huynh để mở buổi học</h2>
             <p className="mt-1">Dưới 18 tuổi thì cần đủ ba thông tin của phụ huynh. Từ 18 tuổi chỉ cần ngày sinh.</p>
-            <VForm action={saveParents} label="Lưu thông tin" className="mt-4 grid gap-4 sm:grid-cols-2" reset={false}>
+            <VForm action={saveParents} label="Lưu thông tin" className="mt-3 grid items-end gap-3 sm:grid-cols-2 xl:grid-cols-5" reset={false}>
               <label><span className="label">Ngày sinh của bạn</span><input name="birth_date" type="date" className="input" required defaultValue={parent.fields?.birth_date ?? ""} /></label>
               <label><span className="label">Họ tên phụ huynh</span><input name="parent_name" className="input" maxLength={120} defaultValue={parent.fields?.parent_name ?? ""} /></label>
               <label><span className="label">Di động phụ huynh</span><input name="parent_phone" type="tel" className="input" defaultValue={parent.fields?.parent_phone ?? ""} /></label>

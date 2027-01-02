@@ -10,7 +10,7 @@ type Handle = { set(s: State): void; off(): void };
 type Fx = { redo(ids: string[]): void; go(view: string, s: State): void };
 type Lib = { html(v: string, d: BoardData, s: State): string; mount(el: HTMLElement, v: string, d: BoardData, s: State, fx: Fx): Handle };
 const Kit = ((boardFile as { default?: Lib }).default ?? boardFile) as Lib;
-type View = "err" | "skill" | "score" | "study";
+type View = "err" | "skill" | "score" | "study" | "money";
 
 const Ctx = createContext<{ data: BoardData | null; go: Fx["go"]; reg(v: string, h: Handle | null): void }>({ data: null, go: () => {}, reg: () => {} });
 
@@ -41,7 +41,14 @@ export type DeskTab = { id: string; label: string; value: React.ReactNode; note?
  */
 export default function Desk({ title, sub, actions, tabs, data, label = "Các mục" }: { title: React.ReactNode; sub?: React.ReactNode; actions?: React.ReactNode; tabs: DeskTab[]; data: BoardData | null; label?: string }) {
   const [on, setOn] = useState(tabs[0].id);
-  const uid = useId(), boards = useRef(new Map<string, Handle>()), list = useRef<HTMLDivElement>(null);
+  const uid = useId(), boards = useRef(new Map<string, Handle>()), list = useRef<HTMLDivElement>(null), desk = useRef<HTMLDivElement>(null);
+  // Whatever stands above the desk (header, a notice) is taken off its height, so the page itself never scrolls.
+  useEffect(() => {
+    const fit = () => { if (desk.current) desk.current.style.setProperty("--top", `${Math.round(desk.current.getBoundingClientRect().top + scrollY)}px`); };
+    fit();
+    addEventListener("resize", fit);
+    return () => removeEventListener("resize", fit);
+  }, []);
   const open = (id: string, keep = true) => { setOn(id); if (keep) history.replaceState(history.state, "", `#${id}`); };
   useEffect(() => {
     // "#id" opens a tab; the id of anything inside a tab opens that tab and scrolls to it.
@@ -73,7 +80,7 @@ export default function Desk({ title, sub, actions, tabs, data, label = "Các m�
   };
   return (
     <Ctx.Provider value={{ data, go, reg: (v, h) => { if (h) boards.current.set(v, h); else boards.current.delete(v); } }}>
-      <div className="desk">
+      <div className="desk" ref={desk}>
         <div className="dhd"><div><h1>{title}</h1>{sub && <p>{sub}</p>}</div>{actions && <div className="flex flex-wrap items-center gap-2">{actions}</div>}</div>
         <div className="dtb" role="tablist" aria-label={label} ref={list}>
           {tabs.map((t, i) => (

@@ -49,6 +49,8 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         <Suspense fallback={null}>
           <NavProgress />
         </Suspense>
+        {/* Chrome may offer to install the app before our code is ready: keep the offer (src/components/app/install.ts). */}
+        <script dangerouslySetInnerHTML={{ __html: 'addEventListener("beforeinstallprompt",function(e){window.__bip=e},{once:true})' }} />
         <DemoBanner />
         {children}
         <AppShell />

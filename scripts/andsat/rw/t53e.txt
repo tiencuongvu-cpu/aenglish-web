@@ -1,0 +1,214 @@
+#WIC E
+P A crossing guard stands at the corner near our school in rain and snow. She knows the name of every child who walks past her. Last winter she was ill for a week, and a man whom nobody knew stood there in her place. He did the job well, but the children asked him the same question every morning. They wanted to know when she would ______.
++ return
+- pay || Câu chuyện là các em nhớ cô bảo vệ bị ốm, không có gì liên quan đến tiền.
+- begin || Cô đã làm việc này từ lâu.
+- forget || Các em mong cô quay lại, không hỏi cô quên gì.
+E Cô nghỉ ốm, người lạ đứng thay → các em hỏi khi nào cô TRỞ LẠI.
+#WIC E
+P Before vacuum cleaners were common, people cleaned a carpet by carrying it outside and hanging it over a rope. They hit it with a flat stick until no more dust came out. It was hard work, and it was done only once or twice a year. A vacuum cleaner can do the same job in a few minutes, and the carpet never has to ______ the room.
++ leave
+- enter || Thảm đã ở sẵn trong phòng.
+- fill || Bài so việc phải khiêng thảm ra ngoài với việc để yên trong phòng, không nói phòng đầy hay trống.
+- warm || Việc làm sạch thảm ở đây không liên quan gì đến giữ ấm căn phòng.
+E Trước phải mang thảm ra ngoài; nay không cần → thảm không phải RỜI phòng.
+#WIC E
+P Tuna are among the fastest fish in the sea, and they can never stop to rest. Most fish can pump water over their gills while they stay in one place. A tuna cannot. Water passes over its gills only when it moves forward, so it has to swim all day and all night. If it were held still, it would soon be unable to ______.
++ breathe
+- hide || Đoạn nói về nước chảy qua mang, tức là thở.
+- see || Đoạn văn nói về nước chảy qua mang, tức là hơi thở, không nói về mắt.
+- grow || Thiếu nước qua mang thì cá ngạt thở "soon" (rất nhanh), không phải chuyện lớn lên chậm.
+E Nước chảy qua mang = thở; đứng yên thì nước không chảy → không THỞ được.
+#WIC M
+P A restaurant owner had a menu with ninety dishes on it. She was proud of it, but her customers took a long time to order, and many of them asked her to choose for them. Last year she cut the menu to twenty dishes. She was afraid that people would be disappointed. Instead they ordered sooner and came back more often. With fewer dishes, they seemed to find it easier to ______.
++ decide
+- cook || Khách chỉ gọi món, còn nấu là việc của nhà hàng.
+- complain || Khách hài lòng hơn, không phàn nàn.
+- share || Khách gặp khó khi phải CHỌN món, bài không nói gì đến việc ăn chung.
+E 90 món: lâu gọi, nhờ chọn hộ; 20 món: gọi nhanh → dễ QUYẾT ĐỊNH hơn.
+#WIC M
+P Scientists once believed that the stickleback, a fish as long as a finger, could do very little that it had not been born able to do. Then a group of them placed two feeders in a tank and let one fish watch while others ate. The fish that had watched swam straight to the feeder that had given more food. It had not tried either one. It had ______ from what it saw.
++ learned
+- suffered || Con cá được lợi, không bị hại.
+- escaped || Nó bơi đến chỗ ăn, không chạy trốn.
+- recovered || Không có chi tiết nào cho thấy con cá bị ốm hay bị thương rồi khỏi.
+E Chỉ nhìn mà biết chỗ nào nhiều thức ăn → nó đã HỌC từ điều nhìn thấy.
+#TSP E
+P The following text is from Robert Louis Stevenson's 1885 poem "My Shadow." / I have a little shadow that goes in and out with me, / And what can be the use of him is more than I can see. / He is very, very like me from the heels up to the head; / And I see him jump before me, when I jump into my bed.
+Q Which choice best states the main purpose of the text?
++ To show how a child thinks about his shadow
+- To explain how the sun makes a shadow || Người nói là em bé chỉ thấy cái bóng ngộ nghĩnh, không hề nhắc đến mặt trời.
+- To tell how a child became afraid of the dark || Em bé nhảy vào giường và tả cái bóng rất vui, không có dấu hiệu sợ tối.
+- To describe a game that two children are playing || "him" là cái bóng, không phải bạn.
+E Em bé coi bóng như một bạn nhỏ: thấy nó vào ra, nhảy theo và tự hỏi nó để làm gì.
+#TSP M
+P A barcode looks like a row of black lines, but it is really a number. The lines are thick or thin, and the spaces between them are wide or narrow. **A machine can read them in less than a second.** Before there were barcodes, a worker had to type the price of every box and can. Lines were long, and mistakes were common. In 1974 a pack of chewing gum became the first thing to be sold with one.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It names a strength of barcodes that the following sentences help the reader to appreciate.
+- It gives an example of the mistakes that workers made before there were barcodes. || Câu này nói về máy, không phải lỗi của người.
+- It explains why the lines of a barcode are of different widths. || Câu trước tả độ rộng; câu này nói về tốc độ.
+- It tells the reader when the first barcode was used in a store. || Thông tin về lần bán đầu tiên (năm 1974) nằm ở câu cuối, không ở câu in đậm.
+E Câu in đậm nói barcode đọc NHANH; câu sau tả hồi chưa có nó thì chậm và hay sai → làm rõ điểm mạnh ấy.
+#CTC M
+P1 Children should be given sets of building blocks with no instructions. When there is a picture on the box, a child tries to make what is in the picture and then stops. A box of plain blocks can be a castle on Monday and a ship on Tuesday. Nothing teaches a child to invent like having nothing to copy.
+P2 My son would not touch a box of plain blocks. He did not know where to begin. Then his aunt gave him a set with directions, and he followed them, step by step, to make a fire truck. The next day he took it apart and made something that was not on the box at all. Copying had shown him what the blocks could do.
+Q Based on the texts, the authors would most likely disagree about which question?
++ Whether following instructions can help a child to be inventive
+- Whether children should be allowed to play with building blocks || Cả hai đều ủng hộ chơi khối.
+- Whether children enjoy making things that they have invented || Không ai phủ nhận điều này.
+- Whether boys and girls should be given the same kinds of toys || Cả hai văn bản nói về "a child" và "my son", không so đồ chơi của bé trai với bé gái.
+E Text 1: có mẫu để chép thì trẻ dừng lại. Text 2: chép theo mẫu rồi mới sáng tạo được → bất đồng về VAI TRÒ của bản hướng dẫn.
+#CID E
+P The following text is from Frances Hodgson Burnett's 1886 novel "Little Lord Fauntleroy." He knew that his papa had been an Englishman, because his mamma had told him so; but then his papa had died when he was so little a boy that he could not remember very much about him, except that he was big, and had blue eyes and a long mustache, and that it was a splendid thing to be carried around the room on his shoulder.
+Q According to the text, how does the boy know that his father was an Englishman?
++ His mother told him.
+- He remembers his father's voice. || Cậu chỉ nhớ vóc dáng, mắt xanh và ria mép.
+- He once lived in England himself. || Đoạn trích chỉ nói cha cậu là người Anh, không nói cậu từng sống ở nước Anh.
+- His father used to speak of it. || Cha mất khi cậu còn quá nhỏ; mẹ mới là người kể.
+E Chữ "because" chỉ thẳng lý do: "because his mamma had told him so" → mẹ cậu đã kể cho cậu.
+#CID M
+P A levee is a long wall of earth beside a river. It keeps the water off the fields, and farmers who live behind one sleep better at night. But a river that floods leaves a thin layer of rich mud on the land. Behind a levee, no new mud arrives. Over many years the soil dries and packs down, and the land slowly sinks. Some towns beside the Mississippi River now lie lower than the river that runs past them.
+Q Which choice best states the main idea of the text?
++ A levee protects land from floods but can cause the land to sink over time.
+- Farmers who live beside a river need to build a levee in order to have rich soil. || Ngược lại: đê chặn mất bùn màu mỡ.
+- Towns beside the Mississippi River were built on land that was already low. || Đất thấp dần đi theo thời gian.
+- The mud that a river leaves behind when it floods is harmful to fields. || Bùn ấy "rich", tốt cho đất.
+E Hai mặt của con đê: chặn lũ (lợi) NHƯNG đất lún dần (hại).
+#COT M
+P A hospital put bottles of hand sanitizer beside every door, but many visitors walked past them. Designer Tomas Reyes thought that people did not see the bottles because their eyes were on the floor signs that showed them where to go. He claimed that more visitors would use the sanitizer if it were placed where they already had to look.
+Q Which finding, if true, would most directly support Reyes's claim?
++ When a bottle was moved next to the sign that visitors followed, three times as many of them used it.
+- When a bottle with a better smell was placed beside the door, visitors said that they liked it. || Nói về mùi, không phải vị trí.
+- When there were more visitors in the hospital, more bottles had to be bought. || Nhiều người hơn thì dùng nhiều hơn, không liên quan vị trí.
+- When visitors were asked about clean hands, most of them said that they were important. || Ý kiến, không phải hành vi sau khi đổi chỗ.
+E Giả thuyết: đặt ở CHỖ MẮT NHÌN → dùng nhiều hơn. Chuyển lọ cạnh biển chỉ đường → gấp ba.
+#COT M
+P "Trees" is a 1913 poem by Joyce Kilmer. It has only twelve lines, and many American schoolchildren once learned it by heart. A student claims that in the poem, Kilmer describes a tree as if it were a person who is praying.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "A tree that looks at God all day, / And lifts her leafy arms to pray;"
+- "I think that I shall never see / A poem lovely as a tree." || Hai câu này so cái cây với một bài thơ, không tả cây như người đang cầu nguyện.
+- "Poems are made by fools like me, / But only God can make a tree." || Hai câu này nói ai làm ra thơ và ai làm ra cây, không tả cây giống một con người.
+- "Upon whose bosom snow has lain; / Who intimately lives with rain." || Có nét người nhưng không cầu nguyện.
+E "lifts her leafy arms to PRAY" = giơ cánh tay lá lên cầu nguyện.
+#COQ M
+P Two students threw the same coin two hundred times each. Noor let it land on a hard table, and Eli caught it in his hand. They also counted how many times it was lying on the same side as the one that had been facing up when it was thrown. They decided that the way in which a coin is stopped may matter, because the coin stayed on its starting side ______
+T Two Hundred Throws of One Coin
+R Way it was stopped | Heads | Tails | Same side as at the start
+R Landed on a table | 99 | 101 | 100
+R Caught in the hand | 102 | 98 | 113
+Q Which choice most effectively uses data from the table to complete the statement?
++ 113 times when it was caught but 100 times when it landed on a table.
+- 99 times when it landed on a table and 102 times when it was caught. || Đó là số lần ra mặt ngửa.
+- 100 times when it landed on a table, which was half of the throws. || Chỉ nêu một cách dừng, không so sánh được.
+- 101 times when it landed on a table but 98 times when it was caught. || Đó là số lần ra mặt sấp.
+E So cột "Same side as at the start": bắt bằng tay 113 ↔ rơi xuống bàn 100.
+#INF M
+P Snowboard shops in one mountain town rent boards by the day. The owners noticed that they sold very few boards to people who had never rented one and a great many to people who had rented three or four times. One shop began to take the price of a person's rentals off the price of a new board. Soon people who had rented from other shops for years came to rent from this one. They had probably realized that ______
+Q Which choice most logically completes the text?
++ renting there would make a board cheaper to buy later.
+- snowboarding was easier to learn in that town. || Cửa hàng không đổi độ khó của môn này.
+- the other shops in town had run out of boards. || Bài chỉ nói cửa hàng này đổi cách tính tiền, không nói các tiệm khác hết ván.
+- they would never need to buy a board of their own. || Ngược lại: ưu đãi chỉ có ích nếu sau này mua.
+E Tiền thuê được trừ vào giá mua → thuê ở đây thì sau này MUA RẺ HƠN.
+#INF M
+P A small bell hangs on the door of a bakery in Lisbon, and it rings when anyone comes in. The baker used to come out of the kitchen each time that she heard it. Then a family of sparrows discovered the bread in the window, and the door was often left open on warm days so that the birds could fly in without touching it. One morning half of the rolls were gone, although the baker had been listening all the time. She had heard nothing because ______
+Q Which choice most logically completes the text?
++ nobody had moved the door.
+- the sparrows had not come in that day. || Bánh mất một nửa, chim đã vào.
+- the bell had been too loud for the birds. || Cửa để mở nên không ai chạm vào chuông; chuông không kêu thì không thể quá to.
+- she had gone out to buy some flour. || "had been listening all the time": bà vẫn ở đó.
+E Chuông chỉ kêu khi cửa được mở/đẩy. Cửa mở sẵn, chim bay vào không chạm cửa → không ai ĐỘNG vào cửa.
+#BOU E
+P The guava is a small, round fruit with a sweet smell. Its skin may be green or ______ and its inside may be white, pink, or red. In Mexico, people boil guavas with sugar to make a drink that is served hot on winter nights. Children like to find the fruit at the bottom of the cup.
++ yellow,
+- yellow || Trước "and" nối hai mệnh đề độc lập cần dấu phẩy.
+- yellow; || Chấm phẩy không đi cùng "and" trong câu ngắn như thế này.
+- yellow. || Câu mới không thể bắt đầu bằng "and its" viết thường.
+E "Its skin may be…, AND its inside may be…" → hai mệnh đề độc lập nối bằng dấu phẩy + and.
+#BOU E
+P My grandmother keeps an old oil lamp on a shelf in her kitchen. She has electric lights in every room. When I asked her why she still has the ______ she said that a storm had once left the whole street dark for three days. Hers was the only window with a light in it, and the neighbors came to sit beside it.
++ lamp,
+- lamp. || "When I asked her…" là mệnh đề phụ, không đứng một mình.
+- lamp; || Chấm phẩy cần câu đầy đủ ở trước.
+- lamp || Thiếu dấu phẩy sau mệnh đề phụ đứng đầu câu.
+E Mệnh đề phụ "When I asked her why…" đứng trước → dấu phẩy rồi đến mệnh đề chính.
+#BOU M
+P The haka is a dance of the Maori people of New Zealand. The dancers stamp their feet, slap their chests, and call out the words together. Many people have seen it at the start of a rugby ______ it is also performed at weddings, at funerals, and when an important guest arrives. Each one has its own words and its own history.
++ match, but
+- match, || Hai câu hoàn chỉnh chỉ cách nhau bằng dấu phẩy, thiếu từ nối như "but" (comma splice).
+- match but, || Dấu phẩy phải đứng trước "but".
+- match || Hai câu hoàn chỉnh "Many people have seen…" và "it is also performed…" dính liền, không có dấu.
+E Hai mệnh đề độc lập, ý bổ sung tương phản → ", but".
+#BOU M
+P Samarkand was for centuries one of the great stopping places on the roads between China and the Mediterranean. Merchants there sold silk and ______ which the people of the city had learned to make from Chinese workers in the 700s. It was smoother and cheaper than anything that had been used before, and it soon spread to the west.
++ paper,
+- paper. || "which…" là mệnh đề quan hệ, không đứng thành câu.
+- paper; || Sau chấm phẩy phải là câu đầy đủ.
+- paper: || Dấu hai chấm không đứng trước "which".
+E "which the people… had learned to make" là mệnh đề bổ sung cho "paper", nên cần dấu phẩy phía trước.
+#FSS E
+P Every summer, my cousins carry their surfboards down to the beach before breakfast. The waves are best when the wind is still asleep. Last Sunday the sea was as flat as a plate, and they ______ on their boards for an hour and talked. Nobody minded very much. They said that it was the best day of the week.
++ sat
+- sit || "Last Sunday… was" → quá khứ.
+- will sit || "Last Sunday" là chuyện đã qua, không thể dùng thì tương lai.
+- are sitting || "Last Sunday" là chuyện đã xong, không phải việc đang diễn ra lúc nói.
+E "Last Sunday the sea was…" và "talked" đều ở quá khứ → động từ này cũng ở quá khứ đơn: sat.
+#FSS E
+P The first teddy bears were sold in the early 1900s. They were named after President Theodore Roosevelt, whose friends called him Teddy. On a hunting trip he refused to shoot a bear that had been tied to a tree, and a newspaper printed a drawing of it. A shop owner in Brooklyn saw the drawing. He and ______ wife made a toy bear and put it in their window.
++ his
+- their || Vợ của một mình ông chủ tiệm: số ít.
+- its || "its" dùng cho vật hoặc con vật, còn đây là vợ của một người đàn ông.
+- he's || "he's" là viết tắt của "he is", không phải từ chỉ sở hữu.
+E Người vợ là của ông chủ tiệm ("He and ___ wife"), nên cần tính từ sở hữu của "he" → his.
+#FSS M
+P To make a paper airplane that flies far, ______ The next step is to fold the two top corners down until they meet in the middle. The front will now look like the roof of a house. Press every fold flat with your thumb. A plane with soft folds opens in the air, turns over, and lands on its back.
++ you should start by folding a sheet of paper in half.
+- a sheet of paper should be folded in half first. || Tờ giấy không tự "make a paper airplane".
+- the first step is a sheet of paper that is folded in half. || "To make a paper airplane" cần một người làm, mà "the first step" không tự gấp máy bay.
+- folding a sheet of paper in half comes first. || Chủ ngữ ở đây là hành động "folding", không phải người muốn làm chiếc máy bay.
+E Cụm "To make a paper airplane…" cần chủ ngữ là NGƯỜI làm ra máy bay → you.
+#TRA E
+P A hornet's nest looks as if it were made of gray paper, and in a way it is. The hornets scrape tiny pieces of wood from a fence or a dead tree. ______ they chew the wood until it is soft and wet. They spread it in thin sheets, and the sheets dry and become hard.
++ Next,
+- However, || Nhai gỗ là bước tiếp theo sau khi cạo gỗ, không có gì trái ngược.
+- For example, || Câu sau kể bước kế tiếp, không đưa ví dụ cho một nhận xét chung.
+- Instead, || Ong vừa cạo gỗ VỪA nhai gỗ, không làm việc này thay cho việc kia.
+E Các bước theo thứ tự: cạo gỗ → TIẾP THEO nhai → trải ra.
+#TRA M
+P Okra is a green vegetable that some people will not eat, because it can be slippery when it is cooked. Cooks in Louisiana do not mind. They put it in a soup called gumbo, and the same thing that others complain about makes the soup thick. ______ what is a problem in one kitchen is a help in another.
++ In other words,
+- Meanwhile, || Không phải hai việc cùng lúc.
+- Even so, || Câu sau không trái với câu trước.
+- Afterward, || Không phải việc xảy ra sau.
+E Câu cuối nói lại ý của cả đoạn bằng cách khái quát → NÓI CÁCH KHÁC.
+#TRA M
+P The smiley face that is made with a colon and a parenthesis is called an emoticon. It was suggested in 1982 by Scott Fahlman, a computer scientist. People at his university wrote jokes to each other on a computer, and some readers did not see that they were jokes. ______ there were angry answers to things that nobody had meant. Fahlman's little face told readers when to smile.
++ As a result,
+- In contrast, || Không có hai điều đối lập.
+- For instance, || Câu trả lời giận dữ là hậu quả, không phải ví dụ của "không nhận ra".
+- Before that, || Giận dữ xảy ra SAU khi hiểu lầm.
+E Không nhận ra là đùa → KẾT QUẢ là có người trả lời giận dữ.
+#SYN E
+N The Alhambra is a palace on a hill in Granada, Spain.
+N Most of it was built in the 1300s.
+N A channel about six kilometers long brought water to the palace from a river.
+N The water filled pools and fountains in the courtyards.
+N It cooled the air in the hot summers.
+Q The student wants to explain how water made life in the palace more comfortable. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The water in the pools and fountains of the Alhambra cooled the air in the hot summers.
+- The Alhambra, most of which was built in the 1300s, is a palace on a hill in Granada, Spain. || Chỉ cho biết tuổi và vị trí của cung điện, không nhắc gì đến nước.
+- Water reached the Alhambra through a channel that was about six kilometers long. || Nói nước đến bằng cách nào, không nói ích lợi.
+- There were pools and fountains in the courtyards of the Alhambra, a palace in Spain. || Chưa nói chúng làm cuộc sống dễ chịu ra sao.
+E "more comfortable" cần một ích lợi cho người ở: nước làm MÁT không khí trong mùa hè nóng.
+#SYN M
+N Jules Léotard was a French performer who is known for the flying trapeze.
+N He practiced above his father's swimming pool.
+N He first performed the act in Paris in 1859.
+N He wore a tight suit, made in one piece, so that he could move freely.
+N Dancers and gymnasts still wear suits of this kind.
+Q The student wants to explain where the word "leotard" comes from. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The leotard is named after Jules Léotard, a trapeze performer who wore a tight suit, made in one piece, so that he could move freely.
+- Jules Léotard, who practiced above his father's swimming pool, first performed on the flying trapeze in Paris in 1859. || Kể sự nghiệp của ông nhưng không nhắc đến bộ đồ nên chưa giải thích được từ "leotard".
+- Dancers and gymnasts still wear a tight suit, made in one piece, that lets them move freely when they perform. || Tả bộ đồ nhưng không nói tên của nó lấy từ người nào.
+- Jules Léotard was a French performer who wanted to be able to move freely on the flying trapeze. || Nói ông muốn gì, chưa nối tên ông với tên một loại trang phục.
+E Nguồn gốc của từ cần hai mảnh: TÊN người (Léotard) + BỘ ĐỒ liền mà ông mặc.

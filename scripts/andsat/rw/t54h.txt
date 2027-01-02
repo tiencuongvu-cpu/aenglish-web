@@ -1,0 +1,231 @@
+#WIC H
+P Erasmus published his edition of the Greek New Testament in 1516, and he was soon attacked for having left out a verse that was known to everyone in Latin. He replied that he had not found it in a single Greek manuscript. His critics took this for an attack on the verse. It was something more modest and, to them, more alarming: he had treated a sacred text as one that had to be ______ like any other, by asking what the oldest copies actually said.
++ verified
+- revered || Họ vốn đã tôn kính; điều đáng lo là ông KIỂM TRA nó.
+- simplified || Bỏ câu thơ là do không có bằng chứng, không phải cho dễ hiểu.
+- translated || Bản tiếng Latin đã có; điểm mới là đối chiếu bản cổ.
+E Cụm "by asking what the oldest copies actually said" giải thích cách ông làm: đối chiếu bản cổ, tức là KIỂM CHỨNG.
+#WIC H
+P Helen Frankenthaler thinned her paint until it was as runny as ink and poured it onto canvas that had not been sealed, so that the color soaked in. She could not scrape off a mistake. People who watched her supposed that she left everything to chance. She said that a picture that looked as if it had happened all at once might be the tenth that she had tried, and that the other nine were in the trash. The ease of her paintings was ______.
++ hard-won
+- accidental || Đó là điều người xem tưởng, bà bác bỏ.
+- excessive || Không có lời chê là quá dễ dãi.
+- unmistakable || Đúng là ai cũng thấy, nhưng đoạn văn nhấn mạnh công sức đằng sau.
+E Chín bức bỏ đi cho một bức "như tự nhiên mà có" → sự nhẹ nhàng phải ĐỔI BẰNG CÔNG SỨC.
+#WIC X
+P Niels Bohr liked to say that an expert is someone who has made every possible mistake in a very narrow field. He spoke slowly, corrected himself in the middle of sentences, and began his lectures by asking his students to treat every statement as a question. Newcomers to his institute took this for uncertainty. Those who stayed came to see that he would worry at a single word for a week, because he would not let a sentence claim more than he knew. What had sounded like hesitation was ______.
++ scrupulousness
+- modesty || Gần đúng nhưng chưa trúng: bằng chứng là một tuần cho một chữ, tức sự kỹ lưỡng, không phải khiêm tốn về bản thân.
+- forgetfulness || Ông suy nghĩ một từ suốt cả tuần; không có chi tiết nào cho thấy ông hay quên.
+- evasiveness || Ông không né tránh, ông muốn chính xác.
+E "worry at a single word for a week… would not let a sentence claim more than he knew" → CẨN TRỌNG đến từng chữ.
+K Hai ứng viên: modesty và scrupulousness. Dùng bằng chứng CỤ THỂ nhất để phân xử: một tuần cho một từ là hành vi của người kỹ tính về độ chính xác. Câu đùa về "expert" chỉ là mồi cho "modesty".
+#WIC X
+P On a contour map, each line joins points of equal height. A novice sees a tangle. An experienced hiker sees that the lines crowd together here, where the slope is a cliff, and lie far apart there, where it is a meadow. Nothing on the sheet is steep. The map contains no picture of a hill, and a person who had never climbed one could be taught all its rules in ten minutes without ever seeing what the hiker sees. Such rules are necessary to reading the map well. They are plainly not ______ for it.
++ sufficient
+- arbitrary || Bài không bàn quy tắc có lý do hay không.
+- complicated || Học trong 10 phút thì đúng là không phức tạp, nhưng "complicated for it" không ghép được với việc đọc bản đồ, và câu cần cặp đối với "necessary".
+- reliable || Không có gì cho thấy quy tắc sai.
+E Cần có quy tắc, nhưng biết quy tắc mà chưa từng leo núi thì vẫn không "thấy" → cần nhưng chưa ĐỦ.
+K "not complicated" đúng với bài nên rất hấp dẫn. Nhưng hai câu cuối tạo cặp "necessary… not ___", và ý vừa nêu là người biết hết luật vẫn không thấy. Cặp logic: cần / đủ.
+#WIC X
+P When prices rise a little every year, people grumble and carry on. When they double every few days, as they did in Germany in 1923, something else gives way. Workers were paid twice a day and ran to the shops, because by evening the money would buy half as much. Nobody would lend, since nobody could say what would be paid back. The notes were as well printed as before, and there were far more of them. What they had lost was not their beauty or their number but the quality that had made them money at all: they were no longer ______.
++ trusted
+- scarce || Chúng ngày càng nhiều, nhưng "scarce" không phải điều bài nói làm nên tiền; đoạn đưa ra chi tiết về cho vay, trả lương.
+- circulated || Người ta vẫn tiêu, còn tiêu thật nhanh.
+- printed || "as well printed as before": vẫn in.
+E Không ai dám giữ tiền, không ai dám cho vay → mất NIỀM TIN.
+K "scarce" là lựa chọn của người đã học kinh tế. Nhưng câu nói rõ "not… their NUMBER": số lượng đã bị gạt ra. Còn lại điều giải thích cả hai chi tiết chạy đi tiêu và không cho vay: không tin.
+#TSP H
+P The following text is from Wallace Stevens's 1917 poem "Thirteen Ways of Looking at a Blackbird," which is made up of thirteen short, numbered sections. I do not know which to prefer, / The beauty of inflections / Or the beauty of innuendoes, / The blackbird whistling / Or just after.
+Q Which choice best describes the main purpose of the text?
++ To weigh the pleasure of a sound against that of the silence that follows it
+- To argue that the song of a bird is more beautiful than human speech is || Hai vế được cân là tiếng hót và khoảng lặng sau đó, không có tiếng người nào được nhắc đến.
+- To express regret that the blackbird has stopped whistling so very soon || Khoảng lặng cũng có vẻ đẹp; không tiếc.
+- To describe how the whistling of the blackbird changes from day to day || Chỉ hai khoảnh khắc: đang hót và ngay sau đó.
+E "inflections" ↔ "whistling"; "innuendoes" (điều gợi ý) ↔ "just after". Người nói CÂN NHẮC hai vẻ đẹp.
+#TSP X
+P It is often said that the front of the Parthenon fits inside a golden rectangle, one whose sides have a ratio of about 1.618 to 1. Books print the temple with such a rectangle drawn neatly around it. **One may ask where the bottom edge was put.** In some of these drawings it runs along the lowest step; in others it runs along the top one, or a little way into the ground. Each choice gives a different shape. The Greeks left careful accounts of the building, in which the ratio is not mentioned, and a line that may be moved until it fits will fit.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It introduces a seemingly minor detail that undermines the claim presented before it.
+- It raises a question that the written accounts of the Greeks are then used to answer. || Ghi chép Hy Lạp nói tới tỉ lệ, không nói về cạnh dưới của hình vẽ.
+- It suggests that the lowest step of the temple was built later than the rest of it was. || Bậc thềm chỉ được nhắc như chỗ người ta đặt cạnh hình vẽ, không bàn nó được xây lúc nào.
+- It points out that the authors of some books had never seen the temple that they drew. || Bài chê cách đặt đường kẻ tùy ý, không nói tác giả các sách ấy chưa từng thấy ngôi đền.
+E Chi tiết nhỏ (đặt cạnh dưới ở đâu) làm lộ ra: ai cũng dời đường kẻ cho vừa → nhận định đổ.
+K Câu hỏi nghe lịch sự, vô hại. Đọc câu cuối để biết nó phục vụ gì: "a line that may be moved until it fits will fit" là lời bác bỏ. Câu in đậm mở đầu cho lời bác bỏ ấy.
+#CTC X
+P1 The ghost story depends on belief. Readers of a hundred and fifty years ago half expected to meet a spirit on the stairs, and a writer had only to open a door. We who have electric light and no such expectation read the same pages with a smile. The form has outlived its audience, and the ghost stories still being written are exercises in nostalgia.
+P2 Edith Wharton said that she did not believe in ghosts but was afraid of them. She was not joking. What a good ghost story works upon is something older than opinion, and it does not wait for our permission. People who would sign a paper declaring that there is nothing behind the curtain will still, at the right moment in the right story, prefer not to look.
+Q Based on the texts, the author of Text 2 would most likely say that the argument in Text 1 is mistaken because it
++ assumes that readers must believe in ghosts in order to be frightened by stories about them.
+- exaggerates the number of readers who believed in ghosts a hundred and fifty years ago. || Text 2 không bàn số người tin thời xưa.
+- ignores the possibility that people today believe in ghosts but are ashamed to say so. || Họ ký giấy là không có gì, và thật sự nghĩ vậy; nỗi sợ không phải niềm tin giấu kín.
+- supposes that ghost stories were written by people who believed in ghosts themselves. || Text 1 nói về niềm tin của ĐỘC GIẢ.
+E "did not believe in ghosts but was AFRAID of them" → sợ không cần tin; Text 1 thì cho là cần.
+K Tìm tiền đề của Text 1: câu đầu, "depends on belief". Text 2 tách belief (opinion) khỏi fear. Đáp án về "ashamed to say so" lại nhập hai thứ làm một, đúng cái Text 2 phủ nhận.
+#CID H
+P The following text is from G. K. Chesterton's 1908 novel "The Man Who Was Thursday." Two poets, Syme and Gregory, are arguing. Syme is speaking. "The rare, strange thing is to hit the mark; the gross, obvious thing is to miss it. We feel it is epical when man with one wild arrow strikes a distant bird. Is it not also epical when man with one wild engine strikes a distant station?"
+Q What point is Syme making in the text?
++ The arrival of a train where it was meant to go deserves wonder.
+- Shooting a bird takes more skill than driving a train does. || Ông đặt hai việc NGANG nhau: "also epical".
+- Trains fail to reach their stations more often than people admit. || "obvious thing is to miss" nói trượt là dễ, không thống kê tàu trễ.
+- Poets ought to write about hunting and not about machines. || Ngược: ông thấy máy móc cũng hùng tráng.
+E Mũi tên trúng chim = "epical" → đoàn tàu đến đúng ga "also epical": điều tưởng bình thường đáng kinh ngạc.
+#CID X
+P European mathematicians used negative numbers for centuries while declaring that there were no such things. They called them "absurd," solved their equations with the help of them, and threw them away at the end if they appeared in the answer. Merchants had less difficulty. A man who owed ten coins had no doubt that he was worse off than a man who had none. In India, Brahmagupta had set down rules for such numbers in the year 628, and he called them "debts." What troubled the Europeans, who thought of a number as the length of a line, was that they could not draw one shorter than nothing.
+Q Based on the text, why did European mathematicians find negative numbers "absurd"?
++ The way in which they pictured numbers left no place for them.
+- The rules for using them had not yet been written down by anyone. || Brahmagupta đã viết quy tắc từ 628.
+- The equations in which they appeared had no practical use at the time. || Thương nhân hiểu rất rõ công dụng.
+- The answers that they gave turned out to be wrong more often than not. || Họ dùng chúng để giải được phương trình.
+E Số = ĐỘ DÀI đoạn thẳng → không thể ngắn hơn 0 → số âm vô lý.
+K "why" → tìm câu nói điều gì "TROUBLED the Europeans". Câu về nợ nần cho thấy vấn đề không phải ở con số mà ở hình ảnh: ai hình dung là nợ thì hiểu ngay.
+#COT H
+P Shivering and goose bumps are both responses to cold. In furry animals, goose bumps lift the hair and trap warm air. Humans have too little hair for this to help. Dermatologist Marisol Vega argues that the tiny muscles that cause goose bumps have been kept in our skin for another reason: over weeks of cold, they stimulate hair to grow.
+Q Which finding, if true, would most directly support Vega's argument?
++ In mice kept in the cold for two weeks, hair regrew more quickly where those muscles were intact than where they had been removed.
+- In mice that were kept in the cold, goose bumps appeared within a few seconds and disappeared again when the mice were warmed. || Phản ứng tức thời, không phải mọc lông qua nhiều tuần.
+- In people who live in cold places, the hair on the arms is no thicker on average than it is in people who live in warm ones. || Sống lạnh lâu mà lông không dày hơn thì lại nghiêng về phía CHỐNG giả thuyết của Vega.
+- In people who shiver often, the muscles that cause goose bumps are larger than they are in people who seldom feel cold. || Nói về cỡ cơ, không nói về mọc lông.
+E Cùng cái lạnh, chỉ khác CÓ/KHÔNG có cơ → có cơ thì lông mọc nhanh hơn → cơ kích thích mọc lông.
+#COT X
+P "Fra Lippo Lippi" is an 1855 poem by Robert Browning. Its speaker is a painter who has been told by his superiors to paint souls and not bodies. He defends his lifelike pictures of ordinary faces and things. A critic asserts that the speaker values realistic painting because it teaches people to notice what they have long overlooked in life.
+Q Which quotation from the poem most effectively illustrates the critic's assertion?
++ "we're made so that we love / First when we see them painted, things we have passed / Perhaps a hundred times nor cared to see"
+- "This world's no blot for us, / Nor blank; it means intensely, and means good" || Ca ngợi thế giới, không nói tranh giúp ta nhìn thấy.
+- "I always see the garden and God there / A-making man's wife" || Hình ảnh ông luôn nghĩ tới, không phải tác dụng của tranh.
+- "Your business is to paint the souls of men" || Lời của cấp trên, đúng điều ông phản đối.
+E "passed a hundred times nor cared to see" (đã bỏ qua) → "love first when we see them PAINTED" (tranh dạy ta nhìn).
+K Nhận định có hai phần: overlooked + painting teaches. Câu "This world's no blot" hay và đúng tinh thần ông, nhưng thiếu hẳn phần tranh. Câu cuối là lời người KHÁC trong bài thơ.
+#COQ X
+P Travelers often blame jet lag on the length of a flight. Others say that it depends only on how many time zones have been crossed. A sleep researcher, who asked passengers on three routes to record how long it took them to sleep normally again, concluded that neither account is enough. The body, she explained, finds it easier to stay up late than to fall asleep early, so the direction of travel must matter too. Her figures bear her out: ______
+T Recovery after Three Flights
+R Direction | Hours in the air | Time zones crossed | Days to normal sleep
+R South | 11 | 1 | 1
+R West | 8 | 6 | 4
+R East | 8 | 6 | 6
+Q Which choice most effectively uses data from the table to complete the text?
++ the longest flight required the fewest days, and of two flights that each crossed 6 time zones, the one to the east required 6 days and the one to the west only 4.
+- the flight to the south crossed 1 time zone and required 1 day, while the two flights that crossed 6 time zones required 4 days and 6 days. || Hợp với thuyết "chỉ tính múi giờ" gần như hoàn toàn; không chỉ ra hướng bay là yếu tố.
+- the flights to the west and to the east both lasted 8 hours, but the one to the west required 4 days and the one to the east required 6. || Bác được thuyết số giờ bay, nhưng không nói hai chuyến cùng số múi giờ nên chưa bác được thuyết thứ hai.
+- the flight to the south lasted 11 hours, 3 hours longer than either of the others, and passengers who had taken it slept normally again after 1 day. || Chỉ bác được thuyết "tại số giờ bay", chưa đụng đến thuyết "chỉ tính số múi giờ".
+E "neither account is enough" → phải bác CẢ HAI: bay lâu nhất mà hồi phục nhanh nhất (bác số giờ); cùng 6 múi mà 6 ngày và 4 ngày (bác "chỉ múi giờ").
+K Viết ra hai thuyết rồi kiểm từng đáp án: mỗi đáp án sai chỉ hạ được một. Muốn hạ thuyết múi giờ thì phải nói rõ số múi BẰNG nhau mà kết quả khác.
+#INF H
+P A violinist whose cerebellum has been injured may know perfectly well how a piece should go, and may be able to sing it, correct a pupil who plays it wrongly, and read the score. Her fingers are as strong as before. When she takes up the violin, though, the notes come late or too hard, and each movement has to be thought about. It appears that the cerebellum does not store the piece or move the hand but ______
+Q Which choice most logically completes the text?
++ adjusts the timing and force of movements that are directed elsewhere.
+- allows a musician to judge whether the playing of others is correct. || Cô vẫn sửa được lỗi của học trò.
+- supplies the strength that the fingers need in order to play well. || "fingers are as strong as before".
+- remembers what the written notes of the score are meant to stand for. || Cô vẫn đọc được bản nhạc.
+E Mất: đúng lúc ("late"), đúng lực ("too hard"), tự động. Còn: trí nhớ, sức, đọc nhạc → tiểu não CHỈNH thời điểm và lực.
+#INF X
+P Merchants of Genoa in the fourteenth century paid a fee to have their cargoes insured against shipwreck. The contracts that they signed do not say so. They describe a loan, or a sale that would be canceled if the ship came safely home. Notaries, who knew exactly what was going on, drew up hundreds of them, and judges enforced them. The church at that time condemned taking money for bearing a risk, much as it condemned lending at interest. The odd wording of the contracts was therefore probably meant ______
+Q Which choice most logically completes the text?
++ to give an acceptable form to an arrangement that everyone involved understood.
+- to hide from the notaries the true nature of the agreements that they drew up. || Notaries "knew exactly what was going on".
+- to allow merchants to avoid paying the fee when a ship came safely home. || Phí vẫn được trả để mua bảo hiểm; không có chi tiết này.
+- to make it harder for the judges to enforce an agreement after a shipwreck. || Ngược: thẩm phán vẫn thi hành và các bên muốn thế.
+E Ai cũng hiểu (công chứng, thẩm phán), chỉ có giáo hội lên án → lời văn để CÓ VẺ hợp lệ.
+K Hỏi: nếu không ai bị lừa thì viết khác đi để làm gì? Để giữ hình thức. Bài đã cố ý nói công chứng viên biết rõ nhằm loại đáp án "che giấu".
+#BOU H
+P Nadine Gordimer published her first story for adults at fifteen and her last novel at eighty-eight. Three of her books were banned in South Africa at one time or ______ went on living there, and said that a writer could do no better than to describe truthfully whatever happened to be in front of her.
++ another. She
+- another, she || Chỉ một dấu phẩy không nối được hai câu hoàn chỉnh "Three of her books were banned…" và "She went on…" (comma splice).
+- another she || Hai câu hoàn chỉnh dính liền, không có dấu nào ngăn giữa "another" và "she".
+- another, and, she || Không có lý do đặt dấu phẩy sau "and": nó cắt từ nối khỏi mệnh đề mà nó mở ra.
+E Câu đầu có chủ ngữ "Three of her books", câu sau có chủ ngữ mới "She" → tách bằng dấu chấm.
+#BOU H
+P Biruté Galdikas went to Borneo in 1971 to study orangutans, which live alone, high in the trees, and rarely make a ______ it was two months before she saw one clearly, and years before one of them, an old male, would sit on the ground and eat while she watched.
++ sound;
+- sound, || Chỉ một dấu phẩy không nối được hai câu hoàn chỉnh "Galdikas went…" và "it was two months…" (comma splice).
+- sound || Hai mệnh đề độc lập dính liền.
+- sound; because || Sau dấu chấm phẩy phải là mệnh đề độc lập, mà "because it was two months…" là mệnh đề phụ thuộc; nghĩa nhân quả cũng bị đảo ngược.
+E Hai mệnh đề độc lập liên quan chặt → dấu chấm phẩy.
+#BOU X
+P Of the ten thousand temples that the kings of Bagan are said to have built on the plain beside the Irrawaddy, more than two thousand ______ many have been shaken by earthquakes, and repaired, sometimes with more enthusiasm than accuracy, by the villagers who live among them.
++ survive;
+- survive || Hai mệnh đề độc lập không có dấu.
+- survive, || Chỉ một dấu phẩy không nối được "more than two thousand survive" với "many have been shaken" (comma splice).
+- survive and || Hai mệnh đề độc lập nối bằng "and" cần dấu phẩy trước "and"; ở đây dấu phẩy bị thiếu.
+E "more than two thousand survive" là câu đủ; "many have been shaken…" là câu đủ → chấm phẩy.
+K Cụm mở đầu dài "Of the ten thousand temples…" khiến ta tưởng câu chưa xong ở "survive". Nhưng "two thousand" (chủ ngữ) + "survive" (động từ) đã trọn.
+#BOU X
+P What surprised the engineers who tested the first plastic lenses was not that they ______ that they scratched in such a regular pattern that the cause, a cleaning cloth with one coarse thread, could be worked out from the marks alone, without anybody's having to inspect the cloth.
++ scratched but
+- scratched, but, || Hai dấu phẩy cắt rời cặp "not that… but that…".
+- scratched; but || Chấm phẩy cắt đôi cấu trúc "not… but…", vế sau không phải câu.
+- scratched. But || Tạo câu cụt "But that they scratched…".
+E "was not that X but that Y": cặp song song, không dấu ở giữa.
+K Nhận ra khung câu: "What surprised… was not [that…] but [that…]". Hai mệnh đề "that" là hai nửa của một bổ ngữ; không tách bằng dấu mạnh.
+#FSS H
+P Andrew Wyeth spent nearly all his working life in two places, a valley in Pennsylvania and a stretch of the coast of Maine, and painted the same few houses and neighbors again and again. Critics who ______ him for it in the 1960s, when abstract painting was in fashion, seldom troubled to ask what he saw there.
++ mocked
+- mock || Việc xảy ra trong thập niên 1960.
+- mocking || Mất động từ của mệnh đề "who".
+- will mock || Tương lai không hợp với mốc 1960s.
+E Mốc "in the 1960s" và các động từ "was", "troubled" đều ở quá khứ → quá khứ đơn: mocked.
+#FSS X
+P Having only two rhymes to work with in all nineteen lines, and being obliged to bring back two of those lines again and again, ______ Poets who attempt the form often find that the repeated lines have taken over. In the best examples, such as Elizabeth Bishop's "One Art," the same words come back each time meaning something slightly different.
++ the writer of a villanelle has little room in which to maneuver.
+- a villanelle leaves its writer with little room in which to maneuver. || Bài thơ không "obliged to bring back" và "work with" vần; người viết mới thế.
+- there is little room for the writer of a villanelle to maneuver in. || "there" không thể là chủ thể của "Having… being obliged".
+- the room in which the writer of a villanelle can maneuver is little. || "the room" không có vần để làm việc.
+E Ai "having only two rhymes to work with" và "being obliged"? NGƯỜI VIẾT.
+K "a villanelle" là bẫy vì bài thơ cũng "có" hai vần. Kiểm tra phân từ thứ hai: "being obliged to bring back" chỉ hợp với người. Chủ ngữ phải hợp với CẢ HAI.
+#FSS H
+P Capoeira grew up among enslaved Africans in Brazil, and it looks like a dance. Two players circle each other to the sound of a one-stringed bow, and each kick is answered with a dodge. Whether it was disguised as a dance to deceive the slaveholders or had been both dance and fight from the beginning ______ a question on which historians differ.
++ is
+- are || Cả mệnh đề "Whether… or…" là chủ ngữ số ít.
+- being || Chỉ có phân từ "being" thì chủ ngữ "Whether… or…" không có động từ chính.
+- have been || Cả mệnh đề "Whether… or…" tính là một thứ, số ít, nên không đi với "have".
+E Chủ ngữ là mệnh đề "Whether A or B" → số ít → is.
+#TRA H
+P Charles Lindbergh is remembered as the first person to fly across the Atlantic. Dozens of people had crossed it before him, two of them, Alcock and Brown, in an airplane that came down in an Irish bog in 1919. What he did in 1927 was to fly alone, and from New York to Paris, for which a prize had been offered. ______ the claim that people repeat is false, though the achievement that it is meant to honor was real.
++ Strictly speaking, then,
+- By comparison, || Câu cuối không so sánh mà kết luận.
+- In the same way, || Không có trường hợp tương tự nào.
+- Before long, || Không kể diễn biến thời gian.
+E Nói cho chặt chẽ thì câu người ta hay nói là sai → "Strictly speaking, then".
+#TRA X
+P The first stock exchange opened in Amsterdam in the early 1600s and dealt in the shares of a single company, which traded with Asia. Within a few years, people were selling shares that they did not own, in the hope of buying them more cheaply later. The company complained, and the practice was forbidden in 1610. It was forbidden again in 1624, in 1630, and in 1636. ______ no one who has looked at the dates can suppose that the law was obeyed.
++ Evidently,
+- Nevertheless, || Câu cuối rút ra TỪ các lần cấm, không đi ngược chúng.
+- Additionally, || Không thêm một sự kiện nữa.
+- Eventually, || "can suppose" là nhận xét của ta hôm nay, không phải sự việc xảy ra sau cùng.
+E Phải cấm đi cấm lại bốn lần → RÕ RÀNG không ai tuân theo.
+K "Nevertheless" cám dỗ vì có ý "cấm mà vẫn làm". Nhưng đọc kỹ: câu cuối nói về điều NGƯỜI ĐỌC có thể kết luận từ ngày tháng. Bằng chứng → kết luận.
+#TRA H
+P Roger Penrose found two simple tiles that can cover a floor of any size without ever repeating the pattern exactly. Mathematicians admired them, and he patented them, but hardly anyone thought that they described anything in nature, since atoms in a crystal were known to repeat. In 1982, Dan Shechtman saw in his microscope a metal whose atoms were arranged in a pattern of the same forbidden kind. ______ what had been invented as a puzzle turned out to be a discovery about matter.
++ In effect,
+- At any rate, || Dùng để bỏ qua chi tiết chưa chắc; ở đây câu cuối tổng kết điều chắc chắn.
+- On the contrary, || Không phủ nhận câu vừa nói về Shechtman.
+- In particular, || Câu cuối khái quát hơn, không cụ thể hơn.
+E Câu cuối tóm lại ý nghĩa của hai sự kiện → "In effect" (thực chất là).
+#SYN H
+N Lotte Reiniger made "The Adventures of Prince Achmed," which was released in 1926.
+N It is the oldest animated feature film that still survives.
+N Her figures were cut from black card and jointed with wire.
+N She moved them slightly between one photograph and the next, about 250,000 times in all.
+N Walt Disney's "Snow White and the Seven Dwarfs" was released in 1937.
+N "Snow White" is often called the first animated feature film.
+Q The student wants to correct a common belief about the history of animation. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ "Snow White," released in 1937, is often called the first animated feature film, but Lotte Reiniger's "The Adventures of Prince Achmed" had appeared in 1926.
+- Lotte Reiniger's "The Adventures of Prince Achmed," released in 1926, was made with figures that were cut from black card and jointed with wire. || Không nhắc niềm tin nào cần sửa.
+- Walt Disney's "Snow White and the Seven Dwarfs," which was released in 1937, is often called the first animated feature film in history. || Nhắc lại niềm tin sai, không sửa.
+- To make an animated feature film, Lotte Reiniger moved her figures slightly between one photograph and the next about 250,000 times. || Chi tiết kỹ thuật, không liên quan đến "đầu tiên".
+E Sửa niềm tin = nêu niềm tin + bằng chứng trái ngược (1926 trước 1937).
+#SYN X
+N The kingdom of Kush lay south of Egypt, in what is now Sudan.
+N Kushite kings conquered Egypt and ruled it from about 747 to 656 BCE.
+N They were buried under pyramids, which Egyptian kings had given up about 800 years earlier.
+N Kushite pyramids are smaller and steeper than Egyptian ones, and there are more of them.
+N Early archaeologists assumed that Kush had merely imitated Egypt.
+N Kush later developed an alphabet of its own.
+Q The student wants to challenge the assumption of the early archaeologists while conceding that there is some basis for it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Kushite kings did borrow the pyramid from Egypt, but they revived it about 800 years after Egyptian kings had given it up, and they gave it a smaller, steeper form of their own.
+- Early archaeologists assumed that Kush had merely imitated Egypt, whose kings had been buried under pyramids until about 800 years before the Kushite conquest. || Nhắc lại giả định, không phản bác.
+- Kush was no imitator of Egypt: its kings conquered that country, ruled it from about 747 to 656 BCE, and later developed an alphabet of their own. || Phản bác nhưng KHÔNG thừa nhận phần có cơ sở.
+- Although the pyramids of Kush are smaller and steeper than those of Egypt, there are more of them, and they lie to the south, in what is now Sudan. || So sánh kim tự tháp nhưng không đụng tới chuyện bắt chước.
+E Nhượng bộ: "did borrow the pyramid". Phản bác: làm sống lại sau 800 năm, dáng riêng.
+K Đề có hai việc: "challenge" + "conceding". Đáp án thứ ba phản bác rất mạnh nhưng chính vì mạnh quá ("no imitator") mà mất phần nhượng bộ.

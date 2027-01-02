@@ -1,0 +1,231 @@
+#WIC H
+P The frigatebird spends weeks at a time above the open ocean and eats almost nothing but fish and squid. Yet it never rests on the water, as other seabirds do. Its feathers soak through like a wool coat, and a bird that comes down on the waves may not be able to rise again. It snatches its food from the surface without wetting more than its beak. The sea is thus both its only table and a thoroughly ______ place.
++ treacherous
+- bountiful || Biển đúng là nhiều thức ăn, nhưng "both... and" cần vế thứ hai là mặt trái của vế đầu.
+- unfamiliar || Nó ở trên biển hàng tuần liền, nên biển không thể là nơi lạ.
+- tranquil || Đoạn nhấn vào nguy cơ rơi xuống sóng và không bay lên được, không tả cảnh yên bình.
+E Biển nuôi nó ("only table") NHƯNG đáp xuống là có thể chết → một nơi HIỂM ÁC (treacherous).
+#WIC H
+P A hospital once promised a bonus to every ward that shortened the time patients waited to be seen. Within a month the average wait had fallen from forty minutes to nine. The patients had noticed no difference. Each of them was now greeted at the door by a nurse, who asked for a name, wrote down the time, and went away again. The number had improved because it had been ______ from the thing that it was supposed to measure.
++ severed
+- derived || Con số đúng ra phải lấy từ thực tế; ở đây nó đẹp lên vì KHÔNG còn phản ánh thực tế.
+- protected || Không ai bảo vệ con số khỏi thực tế; người ta tìm cách làm nó đẹp mà không đổi gì.
+- inferred || Con số được ghi trực tiếp ở cửa, không phải suy ra từ điều nó đo.
+E Con số giảm còn chín phút mà bệnh nhân "noticed no difference" → con số đã bị CẮT RỜI (severed) khỏi việc chờ đợi thật.
+#WIC X
+P A siphonophore drifts through the deep sea like a rope of glass, and some are longer than a blue whale. It is hard to say what one should count. Every part of it grew from a single egg, as the parts of a whale do. But each part is built like a complete animal: one only swims, another only digests, and a third only stings. None could live by itself for an hour. A biologist who calls the rope one animal and a biologist who calls it a thousand have both looked carefully. The word "animal" was made for creatures that do not ______ the question.
++ raise
+- settle || Với những con vật bình thường thì câu hỏi "một hay nhiều" không hề nảy ra, nên cũng chẳng có gì để giải quyết.
+- survive || Câu hỏi không đe dọa mạng sống của con nào; "sống sót qua câu hỏi" không có nghĩa ở đây.
+- understand || Không con vật nào hiểu được câu hỏi, kể cả siphonophore, nên từ này không phân biệt được gì.
+E Con cá voi thì rõ ràng là MỘT con; từ "animal" sinh ra cho những con không làm nảy ra câu hỏi đó (raise the question).
+K Câu cuối giải thích vì sao hai nhà sinh học giỏi vẫn bất đồng: lỗi ở cái TỪ. Từ ấy hợp với loài nào? Loài mà không ai phải hỏi "một hay nhiều".
+#WIC X
+P Until he was thirty, Tomas Adeyemi believed that "picture a beach" was only a manner of speaking. He knew what a beach was and could list what belonged on one, but when he closed his eyes he saw the dark. It had not occurred to him that others saw sand. He had, he says, been surrounded by clues all his life: friends complained that the actor in a film did not look like the man in the book. He had taken every one of these remarks for a figure of speech. His condition was not hidden from him by silence, then. It was hidden by words that he found perfectly ______.
++ intelligible
+- deceitful || Bạn bè nói thật điều họ thấy; anh không hề nghĩ ai lừa mình.
+- unfamiliar || Anh nghe những câu ấy suốt đời; chúng quen đến mức anh không nghi ngờ gì.
+- precise || Anh coi đó là lối nói ví von, tức là cho rằng chúng KHÔNG chính xác theo nghĩa đen.
+E Anh tự hiểu các câu ấy theo nghĩa bóng và thấy xuôi tai → lời nói DỄ HIỂU (intelligible) nên không có gì khiến anh ngờ.
+K "Not hidden by silence... hidden by words": điều che mắt anh là những lời mà anh tưởng mình đã hiểu. Từ cần điền phải giải thích vì sao anh không hỏi lại.
+#WIC X
+P Psychologists once stopped people on a campus to ask for directions. Halfway through the answer, two workers carried a door between the speakers, and behind it the person who had asked was exchanged for another. About half of those who were giving directions went on as before. Told of the exchange, many of them laughed and did not believe it. This is the more interesting result. That we miss a great deal may be forgiven in a busy animal. But we also carry about a belief that we would have noticed, and nothing in the missing itself can ever ______ that belief.
++ correct
+- produce || Câu không hỏi niềm tin ấy từ đâu ra; nó nói vì sao niềm tin sai cứ còn mãi.
+- conceal || Niềm tin "tôi hẳn đã nhận ra" được người ta nói thẳng ra, không có gì bị che giấu; vấn đề là nó sai mà không ai biết.
+- outlast || Đoạn không so việc bỏ sót và niềm tin xem cái nào tồn tại lâu hơn.
+E Đã bỏ sót thì không biết là mình bỏ sót → bản thân sự bỏ sót không thể SỬA (correct) niềm tin "tôi hẳn đã nhận ra".
+K Niềm tin này SAI, và "ever" cho thấy nó không bao giờ bị lung lay từ bên trong. Hỏi: điều gì thường làm với một niềm tin sai? Sửa nó.
+#TSP H
+P The following text is from John Galsworthy's 1906 novel "The Man of Property." Those privileged to be present at a family festival of the Forsytes have seen that charming and instructive sight—an upper middle-class family in full plumage. But whosoever of these favoured persons has possessed the gift of psychological analysis (a talent without monetary value and properly ignored by the Forsytes), has witnessed a spectacle, not only delightful in itself, but illustrative of an obscure human problem.
+Q Which choice best states the main purpose of the text?
++ To present a family as a subject for study while poking fun at what its members value
+- To praise a family for the kindness that it shows to guests who attend its celebrations || "Privileged" và "favoured" là lời mỉa; đoạn không kể một cử chỉ tử tế nào với khách.
+- To explain how a family of modest origins came to be accepted by the upper middle class || Nhà Forsyte được giới thiệu là đã thuộc tầng lớp ấy; không có câu chuyện đi lên nào.
+- To warn readers that a family's celebrations are intended to conceal a serious quarrel || "An obscure human problem" là đề tài để quan sát, không phải một vụ cãi nhau bị che giấu.
+E Người kể nhìn gia đình như nhà quan sát ("illustrative of an obscure human problem") và chế giễu: tài phân tích tâm lý "without monetary value" nên bị họ bỏ qua.
+#TSP X
+P Drivers who have crawled along a highway for half an hour expect to pass a broken-down truck at the end of it, and often they pass nothing at all. In one experiment, twenty-two cars were asked to drive around a circular track at the same steady speed. For a few minutes they did. Then one driver slowed slightly, the driver behind slowed a little more to be safe, and soon several cars had come to a complete stop. The stop did not stay with the driver who began it. **It moved backward around the track, from car to car, like a rumor.** Each driver waited, was released, and hurried forward to wait again. None had done anything that a driving instructor would correct. The traffic engineer who ran the test was asked who had caused the jam, and he replied that the question assumed too much.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It describes the behavior of the stop in a way that prepares for the idea that no single driver was to blame for it.
+- It offers a comparison in order to suggest that the drivers had passed false information about the jam to one another. || "Like a rumor" so cách LAN truyền; các tài xế không hề báo tin gì cho nhau.
+- It explains why the driver who was the first to slow down came to a complete stop sooner than the others on the track did. || Câu nói chỗ dừng lùi dần về sau, không nói về chuyện người đầu tiên dừng sớm.
+- It gives a reason to doubt that a jam on a circular track is like the jams that drivers meet with on a real highway. || Đoạn dùng thí nghiệm để giải thích chuyện trên đường thật, không hề nghi ngờ nó.
+E Chỗ dừng tự đi lùi từ xe này sang xe khác → nó không thuộc về ai cả → dẫn tới câu kết: hỏi "ai gây ra" là đã giả định quá nhiều.
+K Đọc câu ngay trước ("did not stay with the driver who began it") và câu cuối đoạn. Câu in đậm là cầu nối: cái tắc đường có đời sống riêng, nên không có thủ phạm.
+#CTC X
+P1 In a crowded room we hear one voice and lose the rest. Attention is a gate. What does not pass through it, the sense of the words included, goes no further than the ear, and a guest who is asked what was being said behind her can report at most that it was a man's voice or a woman's.
+P2 Ask the guest and she will say that she heard nothing. Yet let someone behind her speak her name in the same low tone, and about one time in three she turns around. Something in her had been reading every word that arrived, and throwing it away.
+Q Based on the texts, how would the author of Text 2 most likely characterize the claim about attention in Text 1?
++ It mistakes what the guest is able to report for all that her mind has done with the words.
+- It overlooks that a guest who hears her own name will usually be able to repeat what was said before it. || Text 2 vẫn cho rằng cô không kể lại được gì; lời bị bỏ đi sau khi được đọc.
+- It is right about the sense of the words but wrong about whether the voice was a man's or a woman's. || Text 2 phản bác đúng phần NGHĨA của lời nói, không bàn tới giọng nam hay nữ.
+- It applies to most guests but fails to explain the third of them who listen to several voices at once. || "One time in three" là tỉ lệ quay lại khi nghe tên, không phải một phần ba số khách có tài nghe nhiều giọng.
+E Text 1 lấy việc "không kể lại được" làm bằng chứng lời nói dừng ở tai. Text 2: muốn nhận ra tên mình thì phải có phần nào đó đã đọc từng lời.
+K Hai bài đồng ý rằng khách KHÔNG KỂ được. Họ khác nhau ở chỗ suy ra điều gì từ đó. Đáp án đúng phải nêu chỗ nhầm trong bước suy luận.
+#CID H
+P The following text is from Frank R. Stockton's 1882 story "The Lady, or the Tiger?" In the very olden time there lived a semi-barbaric king, whose ideas, though somewhat polished and sharpened by the progressiveness of distant Latin neighbors, were still large, florid, and untrammeled, as became the half of him which was barbaric. He was a man of exuberant fancy, and, withal, of an authority so irresistible that, at his will, he turned his varied fancies into facts.
+Q Based on the text, what is true of the king?
++ Whatever he imagines, he has the power to bring about.
+- His neighbors have persuaded him to give up his old ideas. || Láng giềng chỉ làm ý tưởng của ông "somewhat polished"; chúng "were still large, florid".
+- He is admired by his people for the fairness of his decisions. || Đoạn nói quyền lực của ông không ai cưỡng được, không nói ông công bằng.
+- He finds it difficult to choose among the many ideas he has. || Ông có nhiều ý tưởng ("varied fancies") nhưng biến chúng thành thật, không hề lưỡng lự.
+E "at his will, he turned his varied fancies into facts" → nghĩ ra gì là làm thành thật được.
+#CID X
+P For thirty years the public has been told that the trees of a forest feed one another through threads of fungus in the soil. The threads are real, and so are the experiments in which carbon given to a birch turned up in a fir. What the experiments did not show, as ecologist Justine Karst and two colleagues pointed out in 2023, is how the carbon got there. It may have passed through the fungus; it may have leaked into the soil and been taken up like anything else. Nor is it known that the amounts matter to the fir. Karst, who has studied the threads for much of her career, does not claim that the trees never help one another. What she and her colleagues object to is the certainty. Article after article, they found, had cited the experiments as proof of more than they proved.
+Q Which choice best states the main idea of the text?
++ A scientist who knows the field well holds that a popular claim has run ahead of its evidence, though it has not been shown to be false.
+- A scientist who knows the field well has demonstrated that carbon moves from one tree to another through the soil and not through the threads. || Rò qua đất chỉ là một khả năng ("may have"); chưa ai chứng minh nó là đường đi thật.
+- A scientist has changed her mind about whether the threads of fungus that connect the trees of a forest exist at all. || "The threads are real": không ai nghi ngờ chuyện sợi nấm có thật.
+- A scientist who studied certain experiments closely now believes that they were carried out without enough care. || Thí nghiệm là thật; vấn đề nằm ở chỗ người ta kết luận quá những gì nó cho thấy.
+E Cụm chốt: "does not claim that the trees never help one another" và "proof of more than they proved" → chưa sai, nhưng nói quá bằng chứng.
+K Đáp án phải giữ được hai phía: KHÔNG bác bỏ, và KHÔNG chấp nhận như đã chứng minh. Câu nào nghiêng hẳn về một phía là sai.
+#COT X
+P A small wasp lays her eggs inside a caterpillar. The young wasps feed on it from within, come out through its skin, and spin their cocoons beside it. The caterpillar does not die at once. It stops eating, stands over the cocoons, and swings its head violently at any insect that comes near. Entomologist Ewa Lindqvist claims that the caterpillar behaves in this way because the wasps have taken control of it, and not because an injured caterpillar naturally defends itself.
+Q Which finding, if true, would most directly support Lindqvist's claim?
++ Caterpillars given wounds of the same kind by a needle neither stopped eating nor swung their heads, and one or two young wasps were always found still inside the caterpillars that did.
+- Cocoons that were guarded by a caterpillar were eaten by other insects only half as often as cocoons from which the caterpillar had been taken away. || Cho thấy việc canh gác có LỢI cho ong, nhưng không loại khả năng sâu chỉ đang tự vệ vì đau.
+- Caterpillars from which many wasps had come out swung their heads more violently than caterpillars from which only a few wasps had come out. || Nhiều ong thì vết thương cũng nhiều hơn, nên hợp với cả hai cách giải thích.
+- Caterpillars that had never been visited by a wasp of this kind also stopped eating and swung their heads from side to side for a moment when another insect of about the same size was placed on their backs. || Ủng hộ phía đối lập: lắc đầu là phản ứng tự vệ sẵn có của sâu.
+E Cần tách hai cách giải thích: bị thương y như vậy mà KHÔNG có hành vi ấy (loại tự vệ), và trong con có hành vi thì vẫn còn ong bên trong (kẻ điều khiển).
+K Claim có dạng "vì A, không phải vì B". Tìm thí nghiệm tạo ra B mà không có A. Chỉ vết kim châm làm được điều đó.
+#COT H
+P "Loving in truth, and fain in verse my love to show" is a 1591 sonnet by Sir Philip Sidney about a poet who is trying to write to the woman he loves. A student claims that, in the poem, the speaker is told to look for his subject in his own feelings and not in the work of other writers.
+Q Which quotation from the sonnet most effectively illustrates the student's claim?
++ "'Fool,' said my Muse to me, 'look in thy heart, and write.'"
+- "I sought fit words to paint the blackest face of woe, / Studying inventions fine, her wits to entertain," || Đây là lúc ông ĐANG tìm ở những sáng tác hay của người khác, trước khi được khuyên.
+- "Oft turning others' leaves, to see if thence would flow / Some fresh and fruitful showers upon my sunburned brain." || Kể việc lật sách người khác để tìm ý, đúng điều mà lời khuyên bảo ông thôi làm.
+- "But words came halting forth, wanting Invention's stay; / Invention, Nature's child, fled step-dame Study's blows," || Nói học theo sách làm ý chạy mất, nhưng chưa có ai BẢO ông nên tìm ở đâu.
+E "is told" → cần một lời bảo ban; "his own feelings" → "look in thy heart".
+#COQ X
+P A bus company painted half of its buses with an advertisement that told drivers to leave more space. A newspaper concluded that the advertisement worked, since the painted buses had been hit from behind less often than the others in the year that followed. An engineer at the company was not convinced. The painted buses had been sent, for the most part, to quiet roads. When she compared buses that had been used on the same kind of road, she found that the newspaper's conclusion did not hold: ______
+T Times That Buses Were Hit from Behind, per Million Miles
+R Buses | Quiet roads | Busy roads | All roads together
+R Painted | 2.1 | 6.4 | 2.9
+R Not painted | 2.0 | 6.2 | 5.1
+Q Which choice most effectively uses data from the table to complete the statement?
++ painted buses were hit slightly more often than the others on quiet roads, 2.1 times to 2.0, and on busy roads, 6.4 to 6.2.
+- painted buses were hit 2.9 times per million miles on all roads together, while the buses without paint were hit 5.1 times. || Đây chính là con số gộp mà tờ báo dựa vào, chưa so cùng loại đường.
+- painted buses were hit 2.1 times per million miles on quiet roads, but buses without paint were hit 6.2 times on busy roads. || So hai loại đường KHÁC nhau, đúng cái lỗi mà kỹ sư muốn tránh.
+- painted buses were hit three times as often on busy roads as on quiet roads, and the same was true of the other buses. || Đúng, nhưng chỉ cho thấy đường đông nguy hiểm hơn, chưa so xe sơn với xe không sơn.
+E So trong CÙNG loại đường: đường vắng 2,1 và 2,0; đường đông 6,4 và 6,2 → xe sơn không hề ít bị đâm hơn.
+K Khi số gộp nói một đằng mà từng nhóm nói một nẻo, hãy hỏi xe nào được đưa đi đâu. Đáp án phải so trong từng loại đường, và so cả hai loại.
+#INF H
+P Many hoverflies, which cannot sting, are striped in black and yellow like wasps. Birds that have been stung by a wasp learn to leave such insects alone. The protection has a limit, however. A young bird that tries a hoverfly first finds it good to eat and goes on looking for more. Where a region contains a great many more hoverflies than wasps, then, one would expect that the stripes ______
+Q Which choice most logically completes the text?
++ protect the hoverflies there less well than they do where wasps are common.
+- become brighter in the hoverflies there than in those that live among wasps. || Đoạn bàn về việc chim học được gì, không cho cơ sở nào về độ sáng của sọc.
+- protect the wasps there better than they do in regions without any hoverflies. || Ngược lại: chim gặp nhiều ruồi ngon có sọc thì ong vằn cũng bớt được nể.
+- teach young birds there to avoid hoverflies sooner than they would elsewhere. || Chim non ở đó dễ gặp ruồi trước, thấy ngon và lại tìm thêm, chứ không né sớm hơn.
+E Nhiều ruồi, ít ong → chim non thường gặp ruồi trước, thấy ăn được → sọc KÉM tác dụng bảo vệ.
+#INF X
+P People with prosopagnosia see faces clearly but cannot tell whose they are; many recognize even their own relatives by hair, voice, or walk. In one study, such patients were shown photographs of faces and asked to say which belonged to famous people. They did no better than if they had guessed. Yet sensors on their fingers, which measure tiny changes in sweat, responded more strongly to the famous faces than to the unknown ones. The patients were as surprised as anyone. What they lack, the result suggests, is not every trace of memory for a face, but ______
+Q Which choice most logically completes the text?
++ a way for the trace that remains to reach their awareness.
+- a memory for any faces other than those of famous people. || Họ không nhận ra cả người nổi tiếng; và thí nghiệm không so người nổi tiếng với người nhà.
+- the ability to see the details by which two faces differ. || Câu đầu nói họ "see faces clearly", nên mắt không phải chỗ thiếu.
+- a feeling of surprise when they see a face that they know. || Họ ngạc nhiên về kết quả đo; đoạn không nói họ thiếu cảm xúc nào.
+E Ngón tay phản ứng với mặt quen, tức là dấu vết trí nhớ VẪN CÒN; cái thiếu là đường để dấu vết ấy lên tới ý thức.
+K Khung "not A, but B": A là "mọi dấu vết trí nhớ", đã bị thí nghiệm bác. B phải giải thích cả hai dữ kiện: cơ thể biết, còn người ấy thì không biết là mình biết.
+#BOU H
+P The saiga, an antelope of the dry plains of Kazakhstan, has a nose so large and soft that it hangs down over the ______ in summer it filters the dust that a running herd kicks up, and in winter it warms the freezing air before the air reaches the lungs. Calves can run with their mothers only a few days after they are born.
++ mouth;
+- mouth, || Hai mệnh đề độc lập chỉ có dấu phẩy ở giữa; "in summer" không phải liên từ.
+- mouth, which || "Which in summer it filters" thừa chủ ngữ: đã có "which" thì không có "it".
+- mouth || Không có dấu thì "over the mouth in summer" gắn nhầm "in summer" vào câu trước.
+E "The saiga... has a nose so large that it hangs down over the mouth" | "in summer it filters the dust..." → chấm phẩy giữa hai câu độc lập.
+#BOU H
+P In a slot canyon, the walls may be a hundred feet high and only three feet apart. The danger for hikers comes less from the rocks than from the sky, and not even from the sky that they can ______ falling on hills twenty miles away can fill the canyon with water in minutes, while the strip of blue overhead stays perfectly clear.
++ see. Rain
+- see, rain || Dấu phẩy nối hai câu độc lập là lỗi nối câu.
+- see rain || Không có dấu thì "see rain falling" đọc thành một cụm và câu sau mất chủ ngữ.
+- see; and rain || Dấu chấm phẩy không đứng trước "and" khi chỉ nối hai mệnh đề đơn giản thế này.
+E "The danger... comes less from..., and not even from the sky that they can see." là hết câu. "Rain falling on hills... can fill" là câu mới.
+#BOU X
+P In 1726, Jonathan Swift sent the hero of "Gulliver's Travels" to a flying island whose astronomers were better than those of Europe. What nobody in Europe could then have ______ that Mars has two small moons, is reported there as an ordinary fact, together with the time that each needs to go around the planet. The moons were found in 1877. Swift had only been guessing, and his figures, though wrong, are not wildly so.
++ known,
+- known || Cụm "that Mars has two small moons" giải thích cho "What nobody... known" và đã đóng bằng dấu phẩy sau "moons", nên phải mở bằng dấu phẩy.
+- known: || Dấu hai chấm cần một câu đủ phía trước; "What nobody... could then have known" mới chỉ là chủ ngữ.
+- known is || Thêm "is" thì câu có hai động từ chính "is that..." và "is reported" mà không có gì nối.
+E Khung: "What nobody in Europe could then have known, [that Mars has two small moons], is reported there" → cụm chen giữa cần đủ cặp dấu phẩy.
+K Tìm động từ chính trước: "is reported". Chủ ngữ của nó là cả cụm "What nobody... known". Dấu phẩy sau "moons" là nửa còn lại của cặp.
+#BOU X
+P Listeners who first heard bebop in the 1940s complained that the melody had been thrown away. Musicians knew better. Many of the new tunes were written over the chords of popular songs that everyone ______ a dancer who could not recognize "Ornithology" had very likely danced the year before to "How High the Moon," from which its chords were taken.
++ knew, so that
+- knew so, that || Dấu phẩy chen vào giữa "so that" làm vỡ cụm liên từ chỉ kết quả.
+- knew; so that || Mệnh đề "so that..." là mệnh đề phụ, không đứng một mình sau dấu chấm phẩy được.
+- knew. So that || "So that a dancer... had very likely danced" là mệnh đề phụ, tách ra thành câu thiếu.
+E "so that" (kết quả) mở một mệnh đề PHỤ thuộc vào câu chính → chỉ cần dấu phẩy trước "so that".
+K Cả ba lựa chọn sai đều có "so that" đúng nghĩa, chỉ khác chỗ đặt dấu. Hỏi: phần sau dấu có đứng một mình được không? "So that..." thì không.
+#FSS H
+P Beyond the orbit of Neptune lies a wide belt of small frozen worlds. Pluto was the first of them to be found, in 1930, and for sixty-two years it seemed, apart from its own moon, to be alone. The discovery of a second object, and of hundreds more in the years that followed, ______ astronomers to ask whether Pluto had ever been a planet at all.
++ led
+- leading || Dạng "-ing" làm câu mất động từ chính.
+- have led || Chủ ngữ là "The discovery" (số ít); "of hundreds more" chỉ là phần bổ nghĩa.
+- lead || Chủ ngữ số ít không đi với "lead", và sự việc đã xảy ra trong quá khứ.
+E Chủ ngữ lõi "The discovery (of a second object, and of hundreds more...)" số ít, chuyện quá khứ → led.
+#FSS X
+P The drongo, a small black bird of the Kalahari, warns other animals when a hawk is near, and they have learned to run when it calls. Now and then there is no hawk. The animals run all the same, and the drongo eats what they have dropped. Were it to lie every time, they ______ to listen, and so it gives true warnings far more often than false ones.
++ would soon cease
+- will soon cease || "Were it to lie" là giả định khó có thật, mệnh đề chính phải dùng "would".
+- soon ceased || Quá khứ đơn kể việc đã xảy ra; đây chỉ là điều giả định.
+- would soon have ceased || Nói về quá khứ không có thật; đoạn đang nói một thói quen hiện tại của con chim.
+E "Were it to lie" = "If it were to lie" (giả định hiện tại) → would + động từ nguyên mẫu.
+K Dạng đảo không có "if" dễ làm ta bỏ qua. Viết lại: "If it were to lie every time, they would...". Kiểm tra thì: câu cuối "gives" ở hiện tại nên không dùng "would have".
+#FSS H
+P When certain metals are made cold enough, electricity runs through them without any loss at all. A current that was started in a ring of such metal in one laboratory ran for more than two years with no battery attached. Cooled in this way and ______ above a magnet, a small disk will float there by itself until it grows warm again.
++ placed
+- placing || "Cooled" ở dạng bị động nên vế sau "and" cũng phải bị động: cái đĩa ĐƯỢC đặt.
+- it is placed || Chen cả một mệnh đề vào sau "and" làm hỏng cặp song song "Cooled... and placed".
+- to place || "To place" không song song với "Cooled" và không mô tả điều được làm với cái đĩa.
+E Cụm phụ có hai phần song song cùng mô tả "a small disk": Cooled... and placed....
+#TRA H
+P Sandgrouse nest in the African desert, often twenty miles from the nearest pool, and their chicks cannot fly to drink. Each morning the father flies to the water and sits in it. The feathers on his belly are unlike those of any other bird: their tiny coils unwind when they are wet and hold water as a sponge does. ______ he can carry two tablespoons of it home through the dry air, and the chicks drink from his feathers.
+Q Which choice completes the text with the most logical transition?
++ Thus equipped,
+- By comparison, || Câu sau không so chim này với loài khác; việc so lông đã xong ở câu trước.
+- Even so, || Mang được nước là kết quả đúng như mong đợi của bộ lông giữ nước, không trái ngược.
+- Until then, || Không có mốc thời gian nào để "cho tới lúc đó" chỉ về.
+E Lông giữ được nước như bọt biển → nhờ được trang bị như thế, nó chở nước về: Thus equipped.
+#TRA X
+P The atoms of an element are not all of the same weight. Oxygen has a light form and a heavy one, and water that contains the heavy form is slower to evaporate. In cold periods, much of the light water that rose from the sea was locked up as ice on land, and the sea that was left became heavier. Small shells that formed in it kept a record of this. ______ a shell no larger than a grain of sand, taken from the mud of the sea floor, can tell us how much ice there was on mountains thousands of miles away.
+Q Which choice completes the text with the most logical transition?
++ It is for this reason that
+- It is all the more surprising, then, that || Sau khi giải thích hết cơ chế thì điều này hợp lý; "all the more surprising, then" cho rằng lời giải thích làm nó khó tin hơn.
+- It does not follow from this, however, that || Câu sau đúng là hệ quả của các bước trên; cụm này lại phủ nhận hệ quả ấy.
+- It was not until much later that || Không có mốc thời gian nào về việc con người học được điều này; động từ cũng ở hiện tại "can tell".
+E Chuỗi nhân quả: băng giữ nước nhẹ → biển nặng hơn → vỏ ghi lại → VÌ THẾ vỏ cho biết lượng băng.
+K Đếm các bước: mỗi câu là một mắt xích. Câu cuối là đầu kia của chuỗi, nên cần cụm gom cả chuỗi lại làm lý do.
+#TRA H
+P Stromatolites, the oldest visible signs of life, are low domes of rock that were built by sheets of tiny organisms, one thin layer upon another. For two billion years they covered the shallow seas of the whole world. Then animals appeared that could eat them. ______ living ones are found in only a few places, such as a bay in Western Australia whose water is too salty for snails.
+Q Which choice completes the text with the most logical transition?
++ Today,
+- Likewise, || Trước phủ khắp thế giới, nay chỉ còn vài nơi: hai tình trạng khác nhau, không giống nhau.
+- In other words, || Câu sau là tình trạng bây giờ, không phải cách nói khác của việc động vật xuất hiện.
+- Nevertheless, || Có loài ăn chúng thì chúng hiếm đi: thuận chiều, không trái ngược.
+E "For two billion years" → "Then animals appeared" → hiện nay chỉ còn vài nơi: Today.
+#SYN H
+N When a particle of matter meets its antimatter twin, both are destroyed and release energy.
+N A PET scan is a medical test that uses this effect.
+N The patient is given a sugar that has been made slightly radioactive.
+N The sugar collects where cells are most active, as in many tumors, and gives off particles of antimatter.
+N The energy released when these meet matter in the body shows the scanner where the sugar is.
+Q The student wants to explain to an audience unfamiliar with PET scans how the scanner finds active cells. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In a PET scan, a radioactive sugar gathers in active cells and gives off antimatter, and the energy released when this meets matter shows where the sugar is.
+- A PET scan, which makes use of the energy that is released when matter and antimatter meet, is a test that can help doctors to find tumors in a patient. || Nói xét nghiệm để làm gì, thiếu mắt xích chính: đường tụ ở tế bào hoạt động mạnh.
+- When a particle of matter meets its antimatter twin, both of the particles are destroyed, and the energy that is released by this can then be detected by a scanner. || Giải thích vật lý nhưng không nhắc tới đường hay tế bào, nên chưa cho biết máy TÌM RA chúng thế nào.
+- Because cells in many tumors are more active than other cells are, a sugar that is given to the patient before a PET scan collects in them. || Có bước đường tụ lại, nhưng chưa nói máy quét nhận ra chỗ ấy bằng gì.
+E Cần đủ chuỗi cho người chưa biết: đường tụ ở tế bào mạnh → phát ra phản vật chất → gặp vật chất, tỏa năng lượng → máy biết chỗ.
+#SYN X
+N Sea snakes live in salt water, but their bodies need fresh water.
+N For years, textbooks stated that sea snakes drank seawater and removed the salt with a gland under the tongue.
+N In 2014, a team led by Harvey Lillywhite showed that the gland removes too little salt for this to be possible.
+N Some of the snakes went months without drinking at all.
+N When heavy rain falls on the sea, fresh water floats on the surface for a time, and the snakes drink it.
+Q The student wants to present the team's finding as a correction of an earlier view. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Sea snakes were long thought to drink seawater and remove the salt, but a team led by Harvey Lillywhite showed in 2014 that their gland cannot remove enough of it.
+- Textbooks stated for years that sea snakes drank seawater, although it is now known that their bodies, like those of other snakes, need fresh water to live. || Có quan điểm cũ nhưng thiếu PHÁT HIỆN của nhóm: tuyến muối không đủ sức.
+- In 2014, a team led by Harvey Lillywhite studied sea snakes, some of which went for months without drinking before rain fell and fresh water floated on the sea. || Nêu nhóm nghiên cứu mà không nhắc quan điểm cũ nào, nên không có gì được sửa lại.
+- Sea snakes remove salt with a gland under the tongue, and after a heavy rain they drink the fresh water that floats for a time on the surface of the sea. || Kể hai việc như đều đúng, làm mất hẳn chỗ mâu thuẫn giữa cũ và mới.
+E "Correction" cần hai đầu: điều từng được tin (uống nước biển, thải muối) và điều nhóm chứng minh (tuyến thải quá ít muối).
+K Gạch hai ô: CŨ nói gì, MỚI bác lại bằng gì. Câu nào thiếu một ô thì loại, dù thông tin trong đó đúng.

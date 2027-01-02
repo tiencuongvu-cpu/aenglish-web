@@ -1,0 +1,231 @@
+#WIC H
+P A few dozen people in the world can say what they had for lunch on any day of the past thirty years, and what the weather was. Researchers who met the first of them expected to find a remarkable memory. But given a list of words to learn, such people do no better than anyone else, and they are as likely as others to forget where they put their keys. Their gift is strictly ______: it holds on to their own days, and to nothing besides.
++ autobiographical
+- exaggerated || Họ nhớ đúng thật từng ngày; đoạn không nói khả năng ấy bị thổi phồng.
+- temporary || Họ nhớ suốt ba mươi năm, trái hẳn với "tạm thời".
+- involuntary || Đoạn không nói trí nhớ ấy tự đến hay cố mà có; nó nói về LOẠI điều được nhớ.
+E Dấu hai chấm giải thích: chỉ giữ "their own days", không giữ gì khác → trí nhớ VỀ ĐỜI MÌNH (autobiographical).
+#WIC H
+P A rook will not touch the first worm that it finds on a new field if another rook has just been seen to drop one there. Biologists who set out worms soaked in mustard noticed that a single bird had to taste one. The rest watched it shake its head and wipe its beak on the grass, and for a week none of them fed in that corner. One unpleasant meal had been enough for forty birds, so that the lesson was learned by nearly all of them ______.
++ secondhand
+- reluctantly || Các con chim học được ngay khi nhìn; không có dấu hiệu miễn cưỡng nào.
+- incorrectly || Chúng tránh đúng góc có giun tẩm mù tạt, tức là học đúng.
+- gradually || Một bữa của một con là đủ, nên việc học diễn ra tức thì, không từ từ.
+E Chỉ một con nếm, ba mươi chín con kia nhìn mà biết → học QUA NGƯỜI KHÁC (secondhand).
+#WIC X
+P There is an old argument over whether the editors of a dictionary ought to say how words should be used or only how they are. The editors of one large dictionary thought that they had settled it by choosing the second course. They marked nothing as wrong. Readers went on writing to ask whether a word was in the dictionary, and when they were told that it was, they thanked the editors for allowing it. An authority, one editor concluded, is not something that can be ______ by those who have it; it is for others to stop consulting them.
++ resigned
+- abused || Các biên tập viên không lạm quyền; họ cố KHÔNG phán xét mà độc giả vẫn coi họ là người cho phép.
+- shared || Không ai muốn chia quyền cho người khác; họ muốn thôi không có quyền ấy.
+- earned || Họ vốn đã có quyền rồi ("those who have it"); câu này nói về việc bỏ nó đi.
+E Họ muốn thôi làm người phán xử mà độc giả vẫn "thanked the editors for allowing it" → quyền uy không thể tự mình TỪ BỎ (resigned).
+K Vế sau dấu chấm phẩy giải nghĩa: muốn hết quyền thì NGƯỜI KHÁC phải thôi hỏi. Vậy vế trước phải nói người có quyền không tự bỏ nó được.
+#WIC X
+P For three days in 1859, the sun threw out so much charged matter that telegraph wires in Europe and America gave shocks to the clerks and set fire to their paper. In several offices the batteries were disconnected, and messages went on passing by the power of the storm alone. People who read of this today are usually told to imagine what such a storm would do to us. It is worth noticing what it did to them. The most advanced machine of the age was struck by the greatest solar storm on record, and the main ______ was a pile of paper forms.
++ casualty
+- cause || Nguyên nhân là cơn bão mặt trời; giấy cháy là hậu quả.
+- remedy || Giấy cháy không chữa được điều gì; cách xử lý là tháo ắc quy.
+- novelty || Chuyện mới lạ là dây điện báo chạy không cần ắc quy, còn câu này nói về mức thiệt hại.
+E "struck by the greatest solar storm" → tổng kết thiệt hại: THIỆT HẠI chính (casualty) chỉ là một chồng giấy cháy.
+K Giọng văn hơi giễu: bão lớn nhất, thiệt hại bé xíu. Từ cần điền phải hợp với "struck by" và phải dùng được một cách hài hước cho tờ giấy.
+#WIC X
+P The physicist's memoir is free of false modesty, and freer still of boasting. Where he was right, he says so and passes on. Where he was wrong, he gives the date. His quarrel with a former student, which others have described at length and with relish, is covered in a single sentence, to the effect that the student was the better mathematician and that it took him eleven years to say it. Readers looking for a scandal will feel cheated. Others may find that so ______ a sentence tells them more than the longer accounts have done.
++ unsparing
+- evasive || Ông nhận thẳng học trò giỏi hơn và mình mất mười một năm mới chịu nói, không hề lảng tránh.
+- malicious || Lời ấy khen học trò và trách chính mình, không có ác ý với ai.
+- ornate || Cả vụ cãi nhau gói trong một câu ngắn; văn ông gọn chứ không hoa mỹ.
+E Một câu mà nhận cả hai điều khó nói về chính mình → câu văn KHÔNG NƯƠNG NHẸ (unsparing) bản thân.
+K Nhìn nội dung câu ấy, đừng nhìn độ dài: "the better mathematician" và "eleven years to say it" đều là tự phê mình. Câu cuối khen nó, nên loại nghĩa xấu.
+#TSP H
+P The following text is from Edmund Gosse's 1907 memoir "Father and Son." This book is the record of a struggle between two temperaments, two consciences and almost two epochs. It ended, as was inevitable, in disruption. Of the two human beings here described, one was born to fly backward, the other could not help being carried forward.
+Q Which choice best states the main purpose of the text?
++ To present the conflict that the book will relate as one that neither person could have avoided
+- To blame one of the two people in the book for refusing to accept the changes of his time || Cả hai đều được tả như do bản tính: "was born to", "could not help". Không ai bị trách.
+- To explain how two people who had long been divided were able to settle their differences || Câu thứ hai nói cuộc xung đột kết thúc bằng "disruption", tức là đổ vỡ.
+- To compare the customs of two periods of history in which the members of a family had lived || "Two epochs" chỉ cách nghĩ của hai con người; không có phong tục nào được so.
+E "as was inevitable", "was born to", "could not help" → ba lần nhấn rằng xung đột KHÔNG TRÁNH ĐƯỢC.
+#TSP X
+P The water of Lake Geneva sometimes rises along one shore by several feet and falls along the other, and about forty minutes later it does the reverse, although there is no tide. The movement is called a seiche. F. A. Forel, who watched it for years in the 1870s, showed that the lake rocks like the water in a bathtub that has been pushed once. **The comparison is better than it looks.** A bathtub does not choose how fast its water swings; its length and depth do. Forel worked out from the length and depth of the lake how long one swing ought to last, and the answer agreed closely with his watch. What had pushed the lake, wind or a change in the weight of the air, made no difference to the time.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It prepares the reader to see that a homely likeness also holds for what sets the speed of the movement.
+- It admits that the comparison, though useful to most readers, leaves out the cause of the movement. || Câu in đậm KHEN phép so sánh; nguyên nhân đẩy nước được nói tới sau như điều không ảnh hưởng.
+- It suggests that Forel had at first failed to see how closely a lake resembles a bathtub that has been pushed. || Chính Forel cho thấy hồ lắc như bồn tắm rồi tính nhịp từ đó; không có lúc nào ông không thấy.
+- It replaces Forel's explanation with one that relies on measurements of the length and depth of the lake. || Các số đo ấy là của Forel; câu này ủng hộ ông, không thay ông.
+E "better than it looks" = tưởng chỉ là ví von cho dễ hiểu, hóa ra đúng cả về quy luật: dài và sâu quyết định nhịp.
+K Đọc hai câu NGAY SAU câu in đậm để biết "better" ở chỗ nào: "its length and depth do". Đáp án phải nhắc tới nhịp, không chỉ hình dáng.
+#CTC X
+P1 A computer can now make a film in which a statesman says what he never said. The danger is plain: people will believe what is false. Every such film should carry a label, and those who make them without one should be punished.
+P2 In our experiments, few people were taken in by false films for long. Something else happened. After being warned that films could be made in this way, they began to doubt true ones as well, and a politician who had been caught on film could simply say that it was the work of a computer. We had set out to protect belief in the truth, and had supplied a new way to deny it.
+Q Based on the texts, what would the author of Text 2 most likely say about the view presented in Text 1?
++ It looks only to the risk that false films will be believed and misses the risk that true ones will not be.
+- It is right about the danger of false films but wrong to suppose that those who make them can be found and punished. || Text 2 không bàn việc tìm hay phạt người làm phim.
+- It exaggerates how well a computer can imitate a statesman, since few people are taken in by such films at all. || "For long": vẫn có người bị lừa một lúc; và Text 2 không đánh giá chất lượng phim.
+- It overlooks the fact that politicians are more often harmed by true films of themselves than by films that are false. || Text 2 nói chính trị gia chối được phim thật, không so phim nào hại họ hơn.
+E Text 1: nguy cơ = tin cái GIẢ. Text 2: nguy cơ = không tin cái THẬT, và có người lợi dụng điều đó.
+K Text 2 có câu chuyển "Something else happened". Điều nằm sau câu ấy chính là thứ Text 1 bỏ sót.
+#CID H
+P The following text is from F. Scott Fitzgerald's 1922 short story "Winter Dreams." Some of the caddies were poor as sin and lived in one-room houses with a neurasthenic cow in the front yard, but Dexter Green's father owned the second best grocery-store in Black Bear—the best one was "The Hub," patronized by the wealthy people from Sherry Island—and Dexter caddied only for pocket-money.
+Q What does the text most strongly suggest about Dexter?
++ He is better off than some of the other caddies but does not belong to the richest circle of the area.
+- He has taken the work of a caddy because his father's store has lost its customers to a better one. || Dexter làm "only for pocket-money", và đoạn không nói cửa hàng của cha mất khách.
+- He is ashamed to work beside boys who are so much poorer than the members of his own family. || Đoạn không cho biết Dexter cảm thấy thế nào về các bạn cùng làm.
+- He hopes that by working as a caddy he will come to know the wealthy people of Sherry Island. || Lý do duy nhất được nêu là kiếm tiền tiêu vặt.
+E Trên: có bạn "poor as sin", còn Dexter chỉ kiếm tiền tiêu vặt. Dưới: cửa hàng nhà Dexter chỉ "second best"; người giàu mua ở The Hub.
+#CID X
+P A globular cluster is a ball of several hundred thousand stars, and every star in it was born at nearly the same time. That is what makes the blue ones troublesome. Blue stars are massive, and they burn their fuel so quickly that in a cluster twelve billion years old they ought to have gone out long ago. Yet a few are found in almost every cluster, bright and apparently young, as though someone had come late to the party. They are not, it turns out, late arrivals. Where stars are packed so closely, two of them may merge, or one may draw off the gas of another. The result is a heavier star with fresh fuel. It is as old as its neighbors by the calendar, but it has been given, so to speak, a second helping.
+Q Which choice best states the main idea of the text?
++ The blue stars in old clusters look young because they gained matter from other stars, not because they formed later.
+- The blue stars in old clusters show that the clusters are not as old as astronomers had believed them to be. || Tuổi của cụm sao không bị nghi ngờ; cái được giải thích là mấy ngôi sao xanh.
+- The stars of a globular cluster are packed so closely that few of them are able to burn for twelve billion years. || Hầu hết các sao trong cụm vẫn đang cháy sau mười hai tỉ năm.
+- The blue stars in old clusters have lasted because massive stars burn their fuel more slowly when they are close together. || Sao nặng cháy NHANH; chúng còn sáng vì được thêm nhiên liệu, không phải vì cháy chậm.
+E Câu đố: sao xanh đáng lẽ đã tắt. Bác: không phải sinh sau ("not late arrivals"). Giải: nhận thêm vật chất từ sao khác.
+K Câu "They are not, it turns out, late arrivals" cho nửa "not because"; "a second helping" cho nửa "because". Đáp án phải có cả hai.
+#COT X
+P Stories for children are often said to be remembered better when the pictures show exactly what the words say. Psychologist Ines Barroso disagrees. She claims that what helps a child to remember a story is working out how a picture and a sentence fit together, and that a picture which leaves the child nothing to work out is therefore of little help, even if the child enjoys looking at it.
+Q Which finding, if true, would most directly support Barroso's claim?
++ Children remembered more of a story whose pictures showed what happened just before each sentence than of the same story with pictures of the sentences themselves, which they liked better.
+- Children remembered more of a story with pictures than of the same story without them, and they remembered most of all when they were allowed to look at the pictures for as long as they wished. || So có tranh với không tranh, không so hai loại tranh, nên không kiểm được claim.
+- Children who were asked to draw their own pictures for a story spent more time on it than children who were given pictures, and they said that they had enjoyed the story more. || Nói thời gian và sự thích thú, không đo các em nhớ được bao nhiêu.
+- Children remembered a story equally well whether its pictures showed what happened just before each sentence or showed the sentences themselves, although they preferred the former. || Nhớ bằng nhau nghĩa là phải suy luận hay không cũng vậy: kết quả này làm YẾU claim.
+E Cần: tranh buộc các em NỐI (việc xảy ra ngay trước) → nhớ nhiều hơn; tranh minh họa y hệt → nhớ ít hơn DÙ được thích hơn.
+K Claim có ba mảnh: phải suy luận thì nhớ, không có gì để suy thì ít ích, "even if the child enjoys" nó. Đáp án đúng khớp cả ba, kể cả mảnh thích.
+#COT H
+P "Since there's no help, come let us kiss and part" is a 1619 sonnet by Michael Drayton. The speaker announces to the woman he loves that everything between them is over. A student claims that, in spite of this announcement, the speaker still hopes that she will bring their love back.
+Q Which quotation from the sonnet most effectively illustrates the student's claim?
++ "Now, if thou wouldst, when all have given him over, / From death to life thou might'st him yet recover!"
+- "Since there's no help, come let us kiss and part; / Nay, I have done, you get no more of me;" || Đây là chính lời tuyên bố chấm dứt, chưa có hy vọng nào.
+- "And I am glad, yea glad with all my heart, / That thus so cleanly I myself can free." || Ông nói mình mừng vì được tự do, trái với hy vọng quay lại.
+- "Shake hands for ever, cancel all our vows," || Bắt tay vĩnh biệt và hủy mọi lời thề: vẫn là chia tay.
+E "if thou wouldst... From death to life thou might'st him yet recover": chỉ cần nàng muốn, tình yêu (him) còn có thể sống lại → hy vọng.
+#COQ X
+P Two kinds of roof tile were tested for a hospital in a hot country. Both were ceramic, and one had been given a glaze that reflects sunlight. In the laboratory the glazed tile stayed much cooler. The architect put samples of both on a roof and measured them again after a year, without washing them, because she knew that the hospital would have no money for cleaning. She then chose the plain tile, which costs half as much. Her choice was reasonable, she explained, because ______
+T Temperature of Roof Tiles at Noon (°C)
+R Tile | New | After one year, unwashed | After one year, washed
+R Glazed | 41 | 57 | 42
+R Plain | 58 | 60 | 59
+Q Which choice most effectively uses data from the table to complete the statement?
++ on a roof that is never washed, the glazed tile was after a year only 3 degrees cooler than the plain one, 57 as against 60.
+- after a year on the roof, the glazed tile was still 17 degrees cooler than the plain one, 42 as against 59, once both had been washed. || Số đúng, nhưng đó là khi RỬA, mà bệnh viện không có tiền rửa; nó lại là lý do chọn gạch tráng men.
+- when the tiles were new, the glazed one was 17 degrees cooler than the plain one, 41 as against 58, although both were ceramic. || Số đúng, nhưng ủng hộ gạch tráng men và bỏ qua tình trạng sau một năm.
+- the plain tile changed very little in a year on the roof, from 58 degrees when it was new to 60 degrees if it had not been washed. || Số đúng, nhưng không so với gạch tráng men nên chưa cho thấy vì sao không đáng trả gấp đôi.
+E Điều kiện thật: không rửa → đọc cột "unwashed": 57 và 60, chỉ kém 3 độ → không đáng trả gấp đôi.
+K Hai cột "new" và "washed" là bẫy vì chênh tới 17 độ. Câu "no money for cleaning" chỉ cho bạn đúng một cột được dùng, và phải so HAI loại gạch.
+#INF H
+P In dry grassland in Namibia, there are millions of bare circles, each ringed by taller grass. One explanation is that termites kill the grass inside. Another is that the plants themselves make the circles, since the grass around the edge draws water from the bare ground. Ecologists placed instruments in a number of circles after rain. Within a few days, the soil at the center had begun to dry, although nothing was growing in it. Where the grass around a circle had not yet come up, the center stayed wet for weeks. These measurements suggest that ______
+Q Which choice most logically completes the text?
++ the grass around the edge takes up water from the bare center.
+- termites under the bare center drink the water that falls there. || Nếu mối uống nước thì tâm vòng phải khô cả khi chưa có cỏ quanh viền.
+- grass fails to come up around a circle whose center is too wet. || Đảo nhân quả: tâm còn ướt VÌ chưa có cỏ hút, không phải cỏ không mọc vì ướt.
+- rain falls more heavily on the edge of a circle than on its center. || Các phép đo nói đất KHÔ nhanh hay chậm, không nói mưa rơi ở đâu nhiều hơn.
+E Có cỏ quanh viền → tâm khô nhanh. Chưa có cỏ → tâm ướt hàng tuần. Khác nhau duy nhất là cỏ → cỏ hút nước từ tâm.
+#INF X
+P Some leaf insects are so like leaves that they have false veins and brown edges, and others of the same family are merely green. It is tempting to suppose that the better the likeness, the safer the insect. But when the insects were set out on a bush and birds were let in, the two kinds were found equally often, as long as they kept still. Differences appeared only after a bird had already eaten several. Birds that had learned to look twice at anything green went on finding the merely green insects and passed over the others. What the false veins are good for, then, is not ______
+Q Which choice most logically completes the text?
++ escaping notice in the first place but surviving a second look from a bird that has grown suspicious.
+- protecting the insects that have them but warning a bird that has already eaten several of them. || Gân giả không cảnh báo: chim BỎ QUA chúng vì tưởng là lá.
+- hiding the insects while they keep still but hiding them from birds while they move about the bush. || Thí nghiệm chỉ thử khi côn trùng đứng yên; không có dữ liệu về lúc di chuyển.
+- deceiving birds that have never eaten such insects but teaching them to look twice at anything green. || Chim tự học từ những con đã ăn, và gân giả giúp côn trùng thoát chứ không dạy chim.
+E Lúc đầu: hai loại bị tìm thấy ngang nhau → gân giả không giúp khỏi bị để ý. Khi chim đã biết nhìn kỹ: loại có gân giả thoát.
+K Khung "not A but B": A là điều thí nghiệm đầu bác bỏ (equally often), B là điều thí nghiệm sau cho thấy (look twice... passed over).
+#BOU H
+P Caecilians look like large earthworms, but they have backbones, jaws, and sharp teeth. They are amphibians, like frogs, and they spend their lives in the soil of tropical forests. In one species the mother grows a thick, fatty ______ her young, which are born with teeth like tiny hooks, peel it off and eat it every three days.
++ skin, and
+- skin and, || Dấu phẩy phải đứng trước "and" nối hai mệnh đề, không đứng sau.
+- skin, || Chỉ có dấu phẩy thì hai mệnh đề độc lập bị nối sai.
+- skin and; || Dấu chấm phẩy không đứng sau liên từ "and".
+E "the mother grows a... skin" | "her young (, which...,) peel it off and eat it" → hai mệnh đề độc lập: dấu phẩy + and.
+#BOU H
+P Along the coast of Peru, the wind pushes the warm surface water out to sea, and cold water rises to take its place. It brings up what has sunk: the remains of plants and animals, broken down into food for new ones. This narrow strip of ocean, less than one percent of the ______ has in some years supplied a tenth of all the fish caught in the world.
++ total,
+- total || Cụm chen đã mở bằng dấu phẩy sau "ocean" nên phải đóng bằng dấu phẩy.
+- total— || Mở bằng dấu phẩy thì không đóng bằng gạch ngang được.
+- total; || Chấm phẩy cắt chủ ngữ "This narrow strip" khỏi động từ "has supplied".
+E "This narrow strip of ocean, [less than one percent of the total], has... supplied": cụm chen có dấu phẩy ở hai đầu.
+#BOU X
+P Four things can be said with confidence about the Higgs particle: it was predicted in 1964; it was found in 2012; it lasts for less than a billionth of a billionth of a ______ it would not have been found at all without a machine seventeen miles around. Everything else about it is still being argued over.
++ second; and
+- second, and || Ba mục trước đã được ngăn bằng chấm phẩy, nên mục cuối cũng phải theo đúng dấu ấy.
+- second: and || Câu đã có một dấu hai chấm mở danh sách; không dùng thêm dấu thứ hai bên trong nó.
+- second and || Thiếu dấu thì mục thứ ba và thứ tư dính làm một, chỉ còn ba điều chứ không phải bốn.
+E Danh sách bốn mục sau dấu hai chấm, ngăn bằng chấm phẩy: "...1964; ...2012; ...second; and ...around."
+K Nhìn dấu giữa mục một và mục hai (chấm phẩy) rồi giữ nguyên dấu đó cho mọi mục, kể cả trước "and".
+#BOU X
+P The midges that bite people in the Scottish Highlands do not find them by sight. They follow the breath. A cow breathes out more than a person does, and a red deer about as ______ makes a person attractive is less the amount than the company, for the first midge to bite releases a scent that brings the others.
++ much. What
+- much, what || Hai câu độc lập chỉ ngăn bằng dấu phẩy là sai: câu sau có động từ chính "is".
+- much what || Không có dấu thì "as much what makes" không thành nghĩa.
+- much; which || "Which makes a person attractive is less..." không thành mệnh đề đúng ngữ pháp.
+E "a red deer about as much." là hết câu (lược "breathes out"). Câu mới có chủ ngữ là cả cụm "What makes a person attractive".
+K Đọc tiếp tới động từ "is": nó cần chủ ngữ, và "What makes a person attractive" là chủ ngữ ấy. Trước đó "about as much" đã đủ nghĩa so với con bò.
+#FSS H
+P The tongue map that used to be printed in schoolbooks, with sweet at the tip and bitter at the back, rests on a mistake. A German paper of 1901 reported tiny differences between one part of the tongue and another. In a later book, the numbers, along with the curves that had been drawn from them, ______ without a scale, so that small differences looked like large ones.
++ were reproduced
+- was reproduced || Chủ ngữ là "the numbers", số nhiều; cụm "along with the curves" không đổi số của nó.
+- reproducing || Dạng "-ing" làm câu không có động từ chính.
+- reproduced || Các con số ĐƯỢC in lại, nên phải dùng thể bị động.
+E Chủ ngữ "the numbers (, along with the curves...,)" số nhiều, bị động, quá khứ → were reproduced.
+#FSS X
+P The basilisk lizard runs on water by slapping it so fast that a pocket of air opens under each foot. It must pull the foot out before the pocket closes. To do the same, ______ and would need muscles fifteen times as powerful as any human being has.
++ an adult person would have to run at sixty-five miles an hour
+- a speed of sixty-five miles an hour would be required of an adult person || Cụm "To do the same" phải gắn với người làm, không gắn với "a speed"; và "would need muscles" cũng cần chủ ngữ là người.
+- it would be necessary for an adult person to run at sixty-five miles an hour || Chủ ngữ giả "it" không thể là người chạy, và "it... would need muscles" sai nghĩa.
+- an adult person's speed would have to reach sixty-five miles an hour || Chủ ngữ là "speed"; tốc độ không "do the same" và không cần cơ bắp.
+E "To do the same" + "would need muscles": cả hai đòi cùng một chủ ngữ là NGƯỜI → an adult person would have to run.
+K Kiểm hai đầu: cụm mở đầu và vị ngữ sau "and" dùng chung chủ ngữ. Ba câu sai đều nhắc tới người nhưng không đặt người làm chủ ngữ.
+#FSS H
+P In the seventeenth century, the men who dug the salt caves of Cheshire left pillars of salt to hold up the roof. Two hundred years later, when water got in, the pillars dissolved. By the time the first house in the town of Northwich tilted, the salt under the whole street ______ away for years.
++ had been melting
+- has been melting || "Has been" nối với hiện tại, trong khi mốc thời gian nằm ở quá khứ ("tilted").
+- will have been melting || Thì tương lai hoàn thành không đi với mốc đã qua.
+- is melting || Hiện tại tiếp diễn không đi với "for years" trước một mốc quá khứ.
+E "By the time + quá khứ đơn" + "for years" → việc kéo dài TRƯỚC mốc đó: had been melting.
+#TRA H
+P Warthogs look fierce, and their tusks can open a lion's side. They prefer to run. A warthog does not dig its own burrow but moves into one that an aardvark has left. Young ones rush in headfirst. ______ an adult turns around at the entrance and backs in, so that anything that comes after it meets the tusks.
+Q Which choice completes the text with the most logical transition?
++ By contrast,
+- As a result, || Con lớn đi lùi vào không phải vì con nhỏ chui đầu vào trước.
+- In other words, || Chui đầu vào và đi lùi vào là hai cách trái nhau, không phải một ý nói lại.
+- At the same time, || Điểm chính là hai cách vào khác nhau, không phải hai việc xảy ra cùng lúc.
+E Con nhỏ: đầu vào trước ↔ con lớn: quay lại, đi lùi vào → By contrast.
+#TRA X
+P A stonefish can lie on the sea floor in shallow water for a day without stirring, covered with algae like any other stone. Its back carries thirteen spines, and each has its own supply of venom. Swimmers who are stung by it say that it attacked them. The spines are not used in hunting, for which the fish has a quick and enormous mouth, and they discharge only when something presses on them. ______ it is the swimmer who does the stinging.
+Q Which choice completes the text with the most logical transition?
++ Strictly speaking,
+- Even so, || Câu cuối rút ra từ chi tiết gai chỉ phun khi bị ấn, không đi ngược lại chi tiết ấy.
+- Before long, || Không có diễn biến thời gian nào giữa hai câu.
+- For instance, || Câu cuối là cách nói lại cho chính xác về mọi trường hợp, không phải một ví dụ.
+E Người bơi nói "nó tấn công tôi"; thật ra gai chỉ phun khi bị giẫm → nói cho ĐÚNG thì người bơi tự gây ra: Strictly speaking.
+K Câu cuối sửa lại một cách nói quen miệng ("it attacked them") cho chính xác. Nhóm từ nối làm việc đó: strictly speaking, more precisely, in fact.
+#TRA H
+P Woodlice, the small gray creatures found under flowerpots, are related to crabs rather than to insects. They breathe through gills under the back of the body, and the gills must be kept damp. In a dry place a woodlouse walks quickly and seldom turns; in a damp place it slows down and wanders in circles. It has no idea where the damp places are. ______ most of the woodlice in a garden are always to be found in them.
+Q Which choice completes the text with the most logical transition?
++ All the same,
+- In particular, || Câu sau không thu hẹp ý trước vào một trường hợp riêng.
+- To begin with, || Không có chuỗi lý do hay bước nào được mở ra ở đây.
+- Similarly, || "Không biết chỗ ẩm ở đâu" và "luôn ở chỗ ẩm" là hai ý trái nhau.
+E Không biết chỗ ẩm ở đâu NHƯNG vẫn luôn tụ ở đó (vì đi nhanh khi khô, chậm khi ẩm) → All the same.
+#SYN H
+N Cyanobacteria are microbes that live in water and make food from sunlight.
+N They were the first living things to give off oxygen in this way.
+N About 2.4 billion years ago, oxygen began to build up in the air because of them.
+N Oxygen was a poison to most of the life that existed then.
+N Animals, which need oxygen, did not appear until more than a billion years later.
+Q The student wants to present the effect of cyanobacteria on other life as both harmful and beneficial. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The oxygen that cyanobacteria released poisoned much of the life of their time, but it made possible the animals that came later.
+- Cyanobacteria, which make food from sunlight, were the first living things to give off oxygen, and they still live in water. || Tả chính vi khuẩn lam, không nói tác động lên sinh vật khác.
+- Oxygen began to build up in the air about 2.4 billion years ago, and it was a poison to most of the life that existed at the time. || Chỉ có mặt hại, thiếu mặt lợi.
+- Animals need the oxygen that cyanobacteria began to release, although more than a billion years passed before animals appeared. || Chỉ có mặt lợi kèm mốc thời gian, không có mặt hại.
+E "Both harmful and beneficial" → một câu có cả hai: đầu độc sinh vật đương thời, mở đường cho động vật về sau.
+#SYN X
+N A natural bridge is an arch of rock that was cut by running water.
+N Rainbow Bridge, in Utah, is one of the largest in the world.
+N It is sacred to the Navajo and to several other Native American peoples.
+N Visitors used to walk under it and climb on top of it.
+N The National Park Service now asks visitors not to walk under it but does not forbid them to.
+Q The student wants to explain, to readers who have never heard of Rainbow Bridge, why visitors are asked not to walk under it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Visitors are asked not to walk under Rainbow Bridge, a huge arch of rock in Utah, because it is sacred to the Navajo and other Native American peoples.
+- Because Rainbow Bridge is sacred to the Navajo and to several other peoples, the National Park Service asks its visitors not to walk under it. || Có lý do, nhưng người chưa nghe tên bao giờ vẫn không biết Rainbow Bridge là gì và ở đâu.
+- Rainbow Bridge, an arch of rock in Utah that was cut by running water, is so large that visitors used to walk under it and even climb on top of it. || Có giới thiệu, nhưng không nêu lý do của lời đề nghị.
+- Visitors to Rainbow Bridge, one of the largest natural bridges in the world, are now asked by the National Park Service not to walk under the arch. || Có giới thiệu và lời đề nghị, nhưng thiếu lý do "sacred".
+E Hai yêu cầu: giới thiệu cho người chưa biết (vòm đá lớn ở Utah) + lý do (thiêng liêng).
+K Đề có hai điều kiện: "never heard of" và "why". Đánh dấu từng câu: câu 2 thiếu giới thiệu, câu 3 và 4 thiếu lý do, chỉ câu đúng có đủ.

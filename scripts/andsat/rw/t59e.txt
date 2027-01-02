@@ -1,0 +1,221 @@
+#WIC E
+P A bobcat hunts alone and likes to keep other bobcats away from its home. It scratches the bark of trees and leaves its smell on rocks along the edge of the area where it lives. Another bobcat that comes to one of these trees usually turns back. The marks tell it that this place already ______ to someone else.
++ belongs
+- returns || Dấu vết trên cây báo khu này có chủ, không báo ai sắp quay về.
+- listens || Mùi và vết cào không nghe được gì; chúng chỉ báo cho con khác biết.
+- happens || "Happens to someone" dùng cho một sự việc, không dùng cho một khu đất.
+E Con khác tới thấy dấu thì quay lại → dấu cho biết nơi này đã THUỘC VỀ (belongs to) con khác.
+#WIC E
+P Bloodhounds can follow the path of a person who walked by two days ago. Their ears are so long that they drag along the ground, and some trainers believe that the ears push smells up toward the nose. In some American states, a judge will listen to what a trained bloodhound has found. Very few animals are ______ that much.
++ trusted
+- feared || Tòa nghe theo kết quả của con chó vì tin nó, không phải vì sợ nó.
+- hurried || Đoạn không nói ai bắt chó làm nhanh hơn.
+- hidden || Con chó làm việc công khai và được đưa ra tòa, không bị giấu đi.
+E Thẩm phán cũng nghe theo điều con chó tìm ra → nó được TIN (trusted) tới mức hiếm con vật nào có.
+#WIC M
+P A young antlion digs a small pit in dry sand and waits at the bottom with only its jaws showing. When an ant steps over the edge, the sand slides under its feet. The ant tries to climb out, but the antlion throws sand at it from below, and each throw brings down more of the wall. The harder the ant works, the more ______ its escape becomes.
++ unlikely
+- rapid || Con kiến càng trèo thì cát càng lở, nên nó không thoát nhanh hơn.
+- peaceful || Con kiến vừa trèo vừa bị ném cát; cảnh này không có gì yên ả.
+- familiar || Đoạn không nói con kiến từng rơi xuống hố kiểu này trước đó.
+E Càng trèo thì vách càng lở → càng cố, việc thoát ra càng KHÓ XẢY RA (unlikely).
+#WIC M
+P A click beetle that has landed on its back cannot turn over by using its legs, which are too short to reach the ground. It bends its body until a small peg under its chest catches on an edge. Then the peg slips free all at once, and the beetle shoots into the air with a loud click. It may fall on its back again, in which case it simply ______ the jump.
++ repeats
+- regrets || Con bọ không tiếc nuối; nó chỉ làm lại cho tới khi đứng được.
+- prevents || Nó cần cú nhảy để lật người, nên không có lý do gì ngăn cú nhảy.
+- measures || Đoạn không nói con bọ đo xem mình nhảy cao bao nhiêu.
+E Rơi ngửa lần nữa thì nó vẫn chưa lật được → nó NHẢY LẠI (repeats the jump).
+#WIC M
+P A rainbow can appear at night. It is made in the same way as any other, except that the light comes from the moon. Moonlight is weak, and in weak light the human eye sees shapes well but colors badly. Most people who are lucky enough to see a moonbow therefore describe it as a white arch. The colors are there, and a camera will ______ them.
++ reveal
+- replace || Máy ảnh không thay màu khác vào; nó chỉ cho thấy những màu vốn có.
+- soften || Mắt người đã thấy màu quá nhạt; máy ảnh làm chúng rõ lên chứ không nhạt thêm.
+- borrow || Máy ảnh thu ánh sáng để hiện màu, không có gì được mượn rồi trả lại.
+E Màu có thật ("The colors are there") nhưng mắt không thấy → máy ảnh sẽ LÀM HIỆN RA (reveal).
+#TSP M
+P The following text is from Stephen Leacock's 1912 book "Sunshine Sketches of a Little Town." I don't know whether you know Mariposa. If not, it is of no consequence, for if you know Canada at all, you are probably well acquainted with a dozen towns just like it. There it lies in the sunlight, sloping up from the little lake that spreads out at the foot of the hillside on which the town is built.
+Q Which choice best states the main purpose of the text?
++ To introduce a small town as a place that is typical of many others
+- To persuade readers to leave the city and move to a small town || Người kể chỉ giới thiệu thị trấn, không khuyên ai dọn nhà tới đó.
+- To complain that very few people have ever heard of a certain small town || Chưa biết cũng "of no consequence", không sao cả; giọng không phàn nàn.
+- To explain why one town has grown faster than others around it || Đoạn nói thị trấn này giống cả chục nơi khác, không nói nó lớn nhanh hơn.
+E "a dozen towns just like it" → giới thiệu Mariposa như một thị trấn nhỏ tiêu biểu, rồi tả vị trí của nó.
+#TSP M
+P In the 1890s, people paid twenty-five cents to look into a row of wooden boxes called kinetoscopes. Inside each one, a strip of pictures ran past a light, and for half a minute a tiny man sneezed or a tiny woman danced. Thomas Edison, whose company made the boxes, saw no reason to throw the pictures on a wall. **If a whole crowd could watch at once, he asked, who would buy more than one machine?** Within three years, crowds were watching at once, and the wooden boxes had gone out of fashion.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It presents a business reason for a decision that soon proved to be mistaken.
+- It explains how a strip of pictures inside a box could be made to seem to move. || Cách hình chuyển động nằm ở câu trước; câu in đậm nói về chuyện bán máy.
+- It describes a problem that customers often had when they used the wooden boxes. || Đây là nỗi lo của người bán, không phải điều khách phàn nàn.
+- It shows that Edison expected that the wooden boxes would go out of fashion one day. || Kết cục ấy nằm ở câu cuối và trái với điều ông tính.
+E In đậm: lý do kinh doanh để không chiếu lên tường. Câu sau: ba năm sau thì hộp bị bỏ → tính sai.
+#CTC M
+P1 When you cannot remember a word that you know perfectly well, and it seems to be on the tip of your tongue, look it up at once. There is no prize for suffering. The answer will be fixed in your mind the moment you see it.
+P2 We asked students for the names of rare objects. When a word would not come, some were given the answer after ten seconds, and others were given only its first sound and had to find the rest. A week later, the second group got stuck on far fewer of the same words.
+Q Based on the texts, how would the author of Text 2 most likely respond to the advice in Text 1?
++ By arguing that finding the word with a small hint helps more in the long run than being told it
+- By agreeing that a word is fixed in the mind for good as soon as a person sees it written down || Nhóm được cho ngay đáp án lại vấp nhiều hơn một tuần sau, tức là chưa nhớ chắc.
+- By objecting that people get stuck only on the names of objects that are rarely seen || Nghiên cứu dùng tên đồ vật hiếm, nhưng không nói rằng chỉ từ hiếm mới bị quên.
+- By suggesting that people who cannot remember a word should wait for exactly a week || Một tuần là khoảng cách giữa hai lần kiểm tra, không phải lời khuyên nên chờ.
+E Text 1: tra ngay. Text 2: nhóm chỉ được gợi âm đầu rồi TỰ tìm ra thì một tuần sau ít vấp hơn.
+#CID E
+P The following text is from Sui Sin Far's 1912 story "Mrs. Spring Fragrance." When Mrs. Spring Fragrance first arrived in Seattle, she was unacquainted with even one word of the American language. Five years later her husband, speaking of her, said: "There are no more American words for her learning." And everyone who knew Mrs. Spring Fragrance agreed with Mr. Spring Fragrance.
+Q According to the text, what did Mrs. Spring Fragrance do during her first five years in Seattle?
++ She learned to speak English very well.
+- She taught her husband's friends to read. || Không có ai được bà dạy; mọi người chỉ đồng ý với lời chồng bà.
+- She wrote a book of words for new arrivals. || Chồng bà nói bà không còn từ nào để HỌC, không nói bà viết sách.
+- She grew tired of life in an American city. || Đoạn không nói bà chán nơi ở mới.
+E Lúc đến không biết một từ nào; năm năm sau "no more American words for her learning" → đã học tiếng Anh rất giỏi.
+#CID M
+P For seven hundred years, miners dug salt out of the ground at Wieliczka, in the south of Poland. The work was dangerous, and the men wanted a place to pray before each day began. They made chapels from what was around them. The largest lies a hundred meters down, and everything in it was cut from salt by three miners who worked on it in turn for almost seventy years. The floor looks like polished stone. Even the lamps that hang from the ceiling are covered with crystals of salt that had been dissolved and formed again so that the light would pass through them more clearly.
+Q According to the text, why was the salt for the lamps dissolved and formed again?
++ To let more light pass through it
+- To make it as hard as polished stone || Chỉ có sàn nhà được so với đá đánh bóng; đèn thì không.
+- To remove dirt that made it unsafe || Đoạn không nói muối bẩn hay nguy hiểm; nguy hiểm là công việc dưới mỏ.
+- To shape it more quickly than by cutting || Việc làm nhanh hay chậm không được nêu làm lý do.
+E "so that the light would pass through them more clearly" → mục đích là để ánh sáng đi qua rõ hơn.
+#COT M
+P The potoo is a brown bird that hunts at night. All day it sits on top of a broken branch with its eyes closed and its beak pointing up, and it looks like part of the wood. There are small cuts in its eyelids. Ornithologist Inés Carranza claims that the cuts allow the potoo to notice danger while its eyes are shut.
+Q Which finding, if true, would most directly support Carranza's claim?
++ When a model hawk was moved silently in front of potoos whose eyes were shut, most of them slowly pressed their bodies flatter against the branch.
+- When potoos opened their eyes at night, their eyes reflected the light of a lamp so strongly that they could be seen from a hundred meters away. || Nói về mắt MỞ ban đêm, không nói về lúc mắt nhắm ban ngày.
+- Potoos that sat on branches of the same color as their feathers were found by hawks less often than potoos that sat on branches of other colors. || Cho thấy màu lông giúp ẩn nấp, không liên quan tới vết cắt trên mí mắt.
+- Several other birds that hunt at night and sleep during the day were found to have eyelids without any cuts in them at all. || So với loài khác, nhưng không cho biết vết cắt giúp potoo nhìn thấy gì.
+E Claim: mắt nhắm vẫn nhận ra nguy hiểm. Bằng chứng: diều hâu giả di chuyển KHÔNG tiếng động, chim đang nhắm mắt vẫn phản ứng → nó thấy.
+#COT M
+P "Wynken, Blynken, and Nod" is an 1889 poem by Eugene Field about three fishermen who sail through the sky in a wooden shoe. A student claims that the poem itself explains that the fishermen stand for parts of a sleepy child.
+Q Which quotation from "Wynken, Blynken, and Nod" most effectively illustrates the student's claim?
++ "Wynken and Blynken are two little eyes, / And Nod is a little head,"
+- "Wynken, Blynken, and Nod one night / Sailed off in a wooden shoe—" || Mở đầu chuyến đi, chưa cho biết ba người ấy là ai.
+- "The old moon laughed and sang a song, / As they rocked in the wooden shoe," || Kể cảnh trăng hát ru; không nói ba người là phần nào của đứa bé.
+- "The little stars were the herring fish / That lived in that beautiful sea—" || Có giải thích một hình ảnh, nhưng là các vì sao, không phải ba người đánh cá.
+E "stand for parts of a child" → câu nói thẳng: hai người là đôi mắt, người thứ ba là cái đầu.
+#COQ M
+P A zookeeper weighed a family of marmosets, tiny monkeys from Brazil, every month for five months. One of them, named Pip, had been ill in January and was given extra food from February on. The keeper wrote in her report that the food had helped, but that the change was not immediate: Pip's weight ______
+T Pip's Weight by Month
+G line read
+R Month | Weight (grams)
+R January | 200
+R February | 200
+R March | 250
+R April | 300
+R May | 350
+Q Which choice most effectively uses data from the graph to complete the statement?
++ was the same in February as in January, at 200 grams, and then rose to 350 grams by May.
+- rose by 50 grams in February and then went on rising by the same amount every month until May. || Đọc sai đoạn đầu: từ tháng Một sang tháng Hai đường nằm ngang, chưa tăng.
+- was 300 grams in April and 350 grams in May, which was the greatest weight of the five months. || Số đúng, nhưng chỉ nói hai tháng cuối nên không cho thấy "not immediate".
+- was 200 grams in January, when Pip was ill, and had risen to 250 grams by the month of March. || Số đúng, nhưng bỏ qua tháng Hai, tháng cho thấy cân nặng chưa tăng ngay.
+E "Helped, but not immediate" → cần hai phần: tháng Hai vẫn 200 (chưa tăng), rồi lên 350 vào tháng Năm.
+#INF M
+P People often put clothes away in spring and find small holes in them in the fall. The damage is not done by clothes moths, which have no working mouths and never eat. It is done by their young, which look like grains of rice. The moths lay their eggs on wool that has sweat or food on it, because clean wool alone does not give the young all that they need. Someone who wants to protect a wool sweater over the summer should therefore ______
+Q Which choice most logically completes the text?
++ wash the sweater before putting it away in the spring.
+- put it away only after the moths have eaten. || Bướm trưởng thành không hề ăn, nên không có lúc nào là "đã ăn xong".
+- keep it in the same drawer as other wool clothes. || Để chung với đồ len khác không làm sạch mồ hôi hay vết thức ăn trên áo.
+- look for holes in it at the beginning of the spring. || Tìm lỗ vào đầu xuân chỉ cho biết hư hại cũ, không ngăn được trứng mới.
+E Bướm đẻ trứng trên len có mồ hôi, thức ăn; len sạch không đủ cho con non → GIẶT trước khi cất.
+#INF M
+P At many beaches, water that the waves have pushed onto the sand flows back out to sea in one narrow, fast stream called a rip current. It is rarely wider than a road. Swimmers who are caught in it usually turn toward the beach and swim straight against the water until they are too tired to go on. Lifeguards give different advice. Because the current is so narrow, a swimmer ______
+Q Which choice most logically completes the text?
++ can get out of it by swimming along the beach for a short distance.
+- should swim toward the beach as fast as possible before getting tired. || Đây chính là điều người bơi hay làm và làm tới kiệt sức.
+- is carried out to sea more slowly than one who is caught in a wide current. || Dòng này hẹp nhưng "fast"; đoạn không so nó với dòng rộng nào.
+- will find it easier to see the current from the water than from the beach. || Đoạn nói về cách thoát ra, không nói nhìn từ đâu thì rõ hơn.
+E Dòng nước HẸP như một con đường → chỉ cần bơi ngang, dọc theo bờ một đoạn ngắn là ra khỏi.
+#BOU E
+P Each ocelot has its own pattern of spots and ______ two of them are alike. Scientists who study these wild cats in Texas leave cameras beside the paths at night. By comparing the pictures in the morning, they can tell which animals have walked by and how many live in the area.
++ stripes, and no
+- stripes and, no || "And" mở vế thứ hai nên dấu phẩy phải đứng trước "and", không đứng sau.
+- stripes no || Hai câu đủ chủ ngữ và động từ dính vào nhau, không có dấu và không có từ nối.
+- stripes, no || Một dấu phẩy không đủ để nối hai câu độc lập.
+E Hai câu độc lập: "Each ocelot has..." | "no two of them are alike" → dấu phẩy + and.
+#BOU M
+P A student of Chinese calligraphy begins with a single stroke. She may paint the same short line for weeks before her teacher lets her go ______ teacher is not being cruel. Almost every character is built from eight basic strokes, and a hand that has learned all eight can write any word.
++ on. The
+- on, the || Hai câu độc lập chỉ có dấu phẩy ở giữa, thành lỗi nối câu.
+- on the || Không có dấu thì "go on the teacher" đọc sai nghĩa và hai câu dính nhau.
+- on: and the || Dấu hai chấm không đi cùng "and"; câu sau cũng không giải thích cho "go on".
+E "She may paint... go on" là câu đủ. "The teacher is not being cruel" là câu mới → dấu chấm.
+#BOU M
+P On the island of Lanzarote, where it almost never rains and the wind never stops, farmers grow grapes in black volcanic ash. Each vine stands alone in the bottom of a round pit as wide as a ______ a low wall of stones curves around one side of it. The ash holds the dew, and the wall keeps off the wind.
++ car, and
+- car, || Chỉ có dấu phẩy thì hai mệnh đề độc lập bị nối sai.
+- car and, || Dấu phẩy phải đứng trước "and" nối hai mệnh đề, không đứng sau.
+- car || Không có dấu nào thì "a car a low wall" dính hai câu vào nhau.
+E "Each vine stands alone..." | "a low wall of stones curves..." → hai mệnh đề độc lập, nối bằng dấu phẩy + and.
+#BOU M
+P Shen Kuo, a Chinese official who lived in the eleventh ______ wrote down everything that interested him. His book describes how a needle that is rubbed with a magnet points almost, but not quite, to the south. It also tells of stone shells that he had seen high in the mountains, and he concluded that the land there had once been a shore.
++ century,
+- century || Phần thêm thông tin đã mở bằng dấu phẩy sau "Kuo" nên phải đóng bằng dấu phẩy.
+- century; || Dấu chấm phẩy cắt chủ ngữ "Shen Kuo" khỏi động từ "wrote".
+- century. He || "Shen Kuo, a Chinese official who lived in the eleventh century" chưa có động từ chính, không phải một câu.
+E "Shen Kuo, [a Chinese official who lived in the eleventh century], wrote..." → cụm đồng vị cần đủ cặp dấu phẩy.
+#FSS E
+P The voices of howler monkeys can be heard three miles away. Every morning at sunrise, the males in each group ______ together for several minutes, and the groups nearby answer them. By listening, each group learns where the others are, and it can look for fruit somewhere else.
++ call
+- calls || Chủ ngữ là "the males", số nhiều; "each group" chỉ nằm trong cụm giới từ.
+- calling || Dạng "-ing" đứng một mình không làm động từ chính được.
+- has called || Sai số, và không hợp với thói quen "Every morning".
+E Chủ ngữ "the males (in each group)" số nhiều, thói quen mỗi sáng → call.
+#FSS M
+P Grunion are small silver fish that lay their eggs on land. On certain spring nights in California, thousands of them ride a high wave up the beach, bury their eggs in the wet sand, and return to the sea with the next wave. Two weeks later, when the sea reaches that part of the beach again, the eggs hatch, and the young fish ______ out to the ocean.
++ are carried
+- were carried || Cả đoạn kể một việc lặp lại hằng năm ở thì hiện tại.
+- had been carried || Quá khứ hoàn thành cần một mốc quá khứ sau nó; ở đây không có.
+- to be carried || Dạng "to be" không chia nên mệnh đề sau "and" thiếu động từ.
+E Chuỗi hiện tại: "ride, bury, return... the eggs hatch" → vế cuối cũng ở hiện tại: are carried.
+#FSS M
+P A camera obscura is nothing more than a dark room with a small hole in one wall. Light from outside comes in through the hole and paints an upside-down picture of the street on the opposite wall. Artists used such rooms long before film was invented. By tracing the picture with a pencil, ______
++ they could draw a building in perfect proportion.
+- a building could be drawn in perfect proportion. || Cụm "By tracing..." sẽ mô tả "a building", mà tòa nhà không cầm bút đồ lại tranh.
+- perfect proportion was given to their drawings of buildings. || "Perfect proportion" không thể là người đồ tranh.
+- it was possible for a building to be drawn in perfect proportion. || "It" không chỉ người nào làm việc "tracing", nên cụm đầu câu bị treo.
+E "By tracing the picture with a pencil" → chủ ngữ phải là người đồ tranh: they (các họa sĩ).
+#TRA M
+P A sperm whale sleeps standing up. Groups of five or six of them hang in the water with their heads near the surface, as still as trees. They do not sleep for long. Each nap lasts only ten or fifteen minutes, and a whale takes just a few of them in a day. ______ it may sleep less than any other mammal on Earth.
+Q Which choice completes the text with the most logical transition?
++ All in all,
+- For instance, || Câu cuối không phải một ví dụ; nó tổng kết từ các con số phía trước.
+- Even so, || "Even so" báo ý trái ngược, mà ngủ ít nhất lại đúng hướng với các giấc ngắn.
+- At first, || Không có giai đoạn nào về sau để đối lại với "lúc đầu".
+E Mỗi giấc ngắn + ít giấc trong ngày → cộng lại là kết luận: All in all, có lẽ ngủ ít nhất trong các loài thú.
+#TRA M
+P People who play the guitar every day grow thick, hard skin on the ends of their fingers. At first the strings hurt, and new players often stop after a few minutes. The body answers the pressure by adding layers of skin. ______ the fingers of an experienced player can press on steel strings for hours without pain.
+Q Which choice completes the text with the most logical transition?
++ Eventually,
+- Instead, || Ngón tay hết đau NHỜ lớp da dày lên, không phải thay vì điều đó.
+- Likewise, || Câu sau không nói một trường hợp giống như thế; nó kể kết quả về sau.
+- In particular, || Câu sau không thu hẹp vào một chi tiết của câu trước.
+E "At first" đau → cơ thể thêm lớp da → cuối cùng hết đau: Eventually.
+#TRA M
+P On some cold mornings, thin curls of ice that look like white petals appear on the stems of certain wild plants. They are called frost flowers, and people who walk at noon never see them. Water inside the stem freezes and is pushed out through narrow cracks, where it freezes again in ribbons. The ribbons are as thin as paper. ______ they melt as soon as the sun touches them.
+Q Which choice completes the text with the most logical transition?
++ Consequently,
+- Nevertheless, || Mỏng nên mau tan; hai ý thuận nhau, không trái nhau.
+- Meanwhile, || Câu sau không kể một việc khác xảy ra cùng lúc ở nơi khác.
+- For example, || Tan nhanh là hệ quả của việc mỏng, không phải một ví dụ về độ mỏng.
+E "as thin as paper" → vì thế nắng chạm vào là tan: Consequently.
+#SYN M
+N A dhow is a wooden sailing ship used for centuries in the Indian Ocean.
+N Early dhows were built without nails.
+N The boards of the ship were sewn together with rope made from coconut fiber.
+N A sewn ship could bend a little when it hit sand or a reef.
+N European ships of the same time were held together with iron nails.
+Q The student wants to explain an advantage of the way in which early dhows were built. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because their boards were sewn together with rope, early dhows could bend a little when they hit sand or a reef.
+- Early dhows, which sailed the Indian Ocean for centuries, were made of wood and were built without any nails. || Nói cách làm (không đinh) nhưng chưa nói cách ấy có LỢI gì.
+- The boards of early dhows were sewn with rope, while European ships of the time were held together with nails. || Chỉ so hai cách đóng thuyền, không cho biết cách nào hơn ở điểm nào.
+- Rope made from coconut fiber was used in the Indian Ocean to sew together the boards of wooden sailing ships. || Nêu vật liệu và nơi dùng, chưa nói tới lợi ích.
+E "Advantage" = ích lợi: thuyền khâu bằng dây nên uốn được khi va vào cát hay đá ngầm.
+#SYN M
+N Eratosthenes was a librarian in Alexandria, Egypt, in the third century BCE.
+N He wanted to know the distance around the Earth.
+N At noon on a certain day, the sun shone straight down a well in the city of Syene.
+N At the same moment in Alexandria, a stick in the ground had a shadow.
+N He used the angle of the shadow and the distance between the cities to find his answer.
+Q The student wants to describe the method that Eratosthenes used to measure the Earth. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Eratosthenes worked from the angle of a shadow in Alexandria at noon and the distance from there to Syene, where the sun shone straight down.
+- Eratosthenes, a librarian who lived in Egypt in the third century BCE, wanted to know what the distance around the Earth was. || Nói ông là ai và muốn biết gì, chưa nói ông làm CÁCH NÀO.
+- At noon on a certain day, the sun shone straight down a well in the city of Syene, but a stick in the ground in Alexandria, far to the north, had a shadow. || Nêu điều quan sát được mà không nói ông dùng nó để tính ra sao.
+- Although he spent his life among the books of a library, Eratosthenes was able to find the distance around the whole Earth. || Ca ngợi kết quả, không hề mô tả phương pháp.
+E "Method" = cách làm: lấy góc bóng nắng ở Alexandria + khoảng cách tới Syene rồi tính.

@@ -1,0 +1,220 @@
+#WIC E
+P A chipmunk has a soft pocket inside each of its cheeks. When it finds nuts on the forest floor, it pushes them into these pockets until its face is three times as wide as before. Then it runs home and empties everything into a small room under the ground. Without the pockets, the chipmunk would have to make many trips to ______ the same amount of food.
++ gather
+- share || Con sóc chuột đem hạt về cho riêng mình, không chia cho con nào khác.
+- taste || Hạt được nhét vào túi má rồi mang về; đoạn không nói tới việc nếm thử.
+- plant || Hạt được cất trong một căn phòng dưới đất để ăn, không phải để trồng.
+E Túi má giúp chở nhiều hạt trong một chuyến → không có túi thì phải đi nhiều chuyến mới GOM (gather) được từng ấy.
+#WIC E
+P The pilot of a hot air balloon cannot turn it to the left or to the right. The balloon goes wherever the wind is going. What the pilot can do is heat the air to make the balloon rise, or let it cool to make it sink. Because the wind often blows one way near the ground and another way higher up, a good pilot ______ direction by changing height.
++ chooses
+- forgets || Người lái giỏi phải để ý hướng gió rất kỹ thì mới biết nên lên hay xuống.
+- loses || Lên hay xuống là cách để tới đúng nơi mình muốn, không phải làm mình lạc.
+- hides || Không có ai để giấu; đoạn chỉ giải thích cách điều khiển khinh khí cầu.
+E Không bẻ lái được, nhưng mỗi độ cao có một hướng gió → đổi độ cao là cách CHỌN hướng (chooses).
+#WIC M
+P The shrike is a songbird about as big as a robin, and it eats mice and lizards. Its feet are too weak to hold such large animals while it pulls them apart. The shrike gets around this problem by pushing its prey onto a long thorn, where the meat stays still. The thorn, in other words, ______ the strong claws that the bird does not have.
++ replaces
+- sharpens || Cái gai không mài vuốt; con chim vốn không có bộ vuốt khỏe để mà mài.
+- resembles || Gai có thể nhọn như vuốt, nhưng đoạn nói về việc nó LÀM thay, không nói về hình dáng.
+- damages || Chim dùng gai để giữ con mồi, không có gì cho thấy chân chim bị gai làm đau.
+E Chân yếu không giữ được mồi, gai giữ mồi đứng yên → gai THAY THẾ (replaces) cho bộ vuốt khỏe mà nó không có.
+#WIC M
+P Passengers who read in a moving car often feel ill, while the driver almost never does. One explanation is that the passenger's eyes and ears disagree. The eyes, fixed on a page, report that nothing is moving, but the inner ear feels every turn in the road. The driver, who watches the road and holds the wheel, receives no such ______ reports.
++ conflicting
+- frightening || Đoạn nói về mắt và tai báo hai điều khác nhau, không nói ai sợ hãi.
+- detailed || Vấn đề không nằm ở chỗ thông tin nhiều hay ít chi tiết, mà ở chỗ hai bên trái nhau.
+- delayed || Không có tín hiệu nào đến muộn; mắt và tai báo cùng lúc nhưng không khớp.
+E "eyes and ears disagree": mắt báo đứng yên, tai báo đang rẽ → người lái không nhận hai tin MÂU THUẪN (conflicting).
+#WIC H
+P On certain mountains in the tropics it rarely rains, and yet the ground under the trees is always wet. Clouds drift through the forest, and drops gather on the leaves and on the moss that covers every branch, until the water runs down to the roots. Where the trees on such a slope were cut for pasture, the clouds kept passing, but the streams in the valley dried up. The forest had not merely been using the water. It had been ______ it.
++ harvesting
+- wasting || Khi rừng bị chặt thì suối cạn, nên rừng đem nước về cho thung lũng chứ không phí nước.
+- measuring || Không có chi tiết nào về việc đo lượng nước.
+- resisting || Lá và rêu giữ lại giọt nước rồi cho chảy xuống gốc, tức là đón nước chứ không đẩy ra.
+E Lá và rêu gom giọt nước từ mây; chặt cây thì mây vẫn qua mà suối cạn → rừng đã THU HOẠCH (harvesting) nước.
+#TSP M
+P The following text is from Jean Webster's 1912 novel "Daddy-Long-Legs." The first Wednesday in every month was a Perfectly Awful Day—a day to be awaited with dread, endured with courage and forgotten with haste. Every floor must be spotless, every chair dustless, and every bed without a wrinkle. Ninety-seven squirming little orphans must be scrubbed and combed and buttoned into freshly starched ginghams.
+Q Which choice best states the main purpose of the text?
++ To give a humorous account of a day that is disliked for the work that it brings
+- To argue that the children in an orphanage are not given enough time to play || Đoạn chỉ kể những việc phải làm trong ngày ấy, không nói gì về giờ chơi của trẻ.
+- To describe the excitement of children who are about to receive visitors || Ngày ấy được chờ "with dread", tức là với nỗi sợ, không phải niềm háo hức.
+- To explain how an orphanage has managed to stay perfectly clean with so few workers || Không có chi tiết nào về số người làm hay về cách giữ sạch lâu dài.
+E "Perfectly Awful Day" viết hoa đùa cợt, rồi một loạt "must be" → kể vui về một ngày ai cũng ngán vì quá nhiều việc.
+#TSP M
+P In the early 1990s, Masahiro Hara was asked to make a square code for car parts that a machine could read at once. The machine had to find the code first, among all the words and pictures on a box, and for that the code needed a mark of its own. **Hara and his partner spent weeks measuring the black and white areas in magazines and leaflets.** They were looking for the pattern that printers used least. It turned out to be one black part, one white, three black, one white, and one black. That is why every QR code has a small black square inside a larger frame in three of its corners.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It describes work that was done in order to find a mark unlike anything in ordinary print.
+- It explains why a machine was able to read the words on a box more quickly than a person could. || Máy cần tìm ra cái mã giữa chữ và hình, không phải đọc chữ trên hộp.
+- It shows that the code was first designed for use in magazines and was only later used for car parts. || Mã được làm cho phụ tùng xe ngay từ đầu; tạp chí chỉ là thứ đem ra đo.
+- It gives an example of a mistake that delayed the makers of the code for several weeks. || Mấy tuần ấy là việc cần làm, và nó dẫn thẳng tới kết quả.
+E Trước: mã cần một dấu riêng. In đậm: đo đen trắng trong tạp chí. Sau: để tìm kiểu mà nhà in ÍT dùng nhất.
+#CTC M
+P1 The American pika, a small relative of the rabbit, lives among broken rocks high in the mountains. It cannot stand heat, and a few hours in the sun of a warm day can kill it. As summers grow hotter, pikas will have to move up. Any that are found low down will soon be gone.
+P2 We have studied pikas that live in Oregon almost at sea level, where summer days are far too hot for them. They do very well. Deep between the rocks, which are covered with thick moss, the air stays as cool as in a cellar, and the animals hardly need to come out, because they eat the moss.
+Q Based on the texts, how would the author of Text 2 most likely respond to the prediction in Text 1?
++ By noting that some low places offer pikas shelter from the heat and food within easy reach
+- By arguing that pikas are able to stand much higher temperatures than people have believed || Text 2 vẫn nói mùa hè ở đó "far too hot for them"; chúng trốn nóng chứ không chịu được nóng.
+- By agreeing that pikas at sea level will soon be gone, though not because of the heat there || "They do very well": tác giả không hề nói chúng sắp biến mất.
+- By suggesting that pikas first lived at sea level and moved to the mountains later in search of food || Không bài nào kể chuyện pika từng chuyển từ biển lên núi.
+E Text 1: pika ở thấp sẽ sớm mất. Text 2: ở thấp vẫn sống tốt nhờ khe đá mát và có rêu để ăn ngay đó.
+#CID M
+P The following text is from Dorothy Canfield's 1916 novel "Understood Betsy." When this story begins, Elizabeth Ann, who is the heroine of it, was a little girl of nine, who lived with her Great-aunt Harriet in a medium-sized city in a medium-sized State in the middle of this country; and that's all you need to know about the place, for it's not the important thing in the story; and anyhow you know all about it because it was probably very much like the place you live in yourself.
+Q According to the text, why does the narrator say little about the place where Elizabeth Ann lives?
++ It does not matter much to the story, and readers can easily imagine it.
+- It is a large and famous city that most of the readers have already visited. || Đó là "a medium-sized city", không lớn cũng không nổi tiếng.
+- It is a place that Elizabeth Ann has been told not to discuss with strangers. || Không có ai dặn cô bé giữ kín điều gì; chính người kể chuyện chọn nói ít.
+- It changed so much after the story ended that no one would recognize it now. || Đoạn không nói tới việc nơi ấy thay đổi về sau.
+E Hai lý do nằm ngay trong câu: "it's not the important thing in the story" và "very much like the place you live in yourself".
+#CID M
+P In a storm at sea, sailors sometimes saw a blue flame burning at the top of the mast. It hissed, but it did not burn the wood, and a hand held near it felt no heat. They called it St. Elmo's fire, after the saint who was said to protect them, and many were glad to see it. It is not really a fire. The air under a thundercloud carries a strong electric charge, and at the tip of a tall, pointed object the charge leaks into the air and makes it glow. The sailors were not entirely wrong to take comfort. The glow was often brightest toward the end of a storm.
+Q According to the text, what causes the glow that sailors called St. Elmo's fire?
++ Electric charge passing into the air from the tip of a tall object
+- Lightning that strikes the mast and for a moment sets the top of it on fire || Ngọn lửa xanh "did not burn the wood"; đoạn không nói sét đánh trúng cột buồm.
+- Heat that rises from the ship and collects at the top of the mast || Đưa tay lại gần "felt no heat", nên nguyên nhân không thể là hơi nóng.
+- Light from the thundercloud that is reflected by the wet wood || Không khí tự phát sáng khi điện thoát ra, không phải gỗ ướt phản chiếu ánh sáng.
+E "at the tip of a tall, pointed object the charge leaks into the air and makes it glow" → điện thoát ra ở đầu nhọn làm không khí phát sáng.
+#COT M
+P Burying beetles raise their young on the body of a dead mouse, which they bury and cover with a liquid from their own bodies. The liquid keeps the meat from rotting. In most insects, only the mother cares for the young, but in burying beetles the father often stays for a week or more. Entomologist Oriol Sant claims that the father's main job is not to feed the young but to keep other beetles from stealing the mouse.
+Q Which finding, if true, would most directly support Sant's claim?
++ When fathers were removed, the young that remained grew just as well, but the mouse was taken over by other beetles three times as often.
+- When fathers were removed, mothers spent more hours each day feeding the young than mothers whose mates had been allowed to stay. || Cho thấy bố CÓ góp phần cho con ăn, tức là đi ngược lại nhận định.
+- Fathers that stayed with a large mouse remained for several days longer than fathers that stayed with a small mouse did. || Chỉ nói bố ở lại lâu hay chóng theo cỡ con chuột, không cho biết bố làm việc gì.
+- Mice that had been covered with the liquid by both parents rotted more slowly than mice that had been covered by the mother alone. || Nói về việc giữ thịt khỏi hỏng, một việc thứ ba mà nhận định không nhắc tới.
+E Claim có hai vế: KHÔNG phải để cho ăn (con vẫn lớn tốt khi vắng bố), MÀ để chống cướp (bị cướp nhiều gấp ba khi vắng bố).
+#COT M
+P "The Children's Hour" is an 1860 poem by Henry Wadsworth Longfellow in which a father is surprised in his study by his three small daughters. A student claims that the father intends to keep the love that he feels for the girls forever.
+Q Which quotation from "The Children's Hour" most effectively illustrates the student's claim?
++ "I have you fast in my fortress, / And will not let you depart, / But put you down into the dungeon / In the round-tower of my heart."
+- "Between the dark and the daylight, / When the night is beginning to lower, / Comes a pause in the day's occupations, / That is known as the Children's Hour." || Chỉ cho biết giờ nào trong ngày, chưa nói tới tình cảm của ông.
+- "A sudden rush from the stairway, / A sudden raid from the hall! / By three doors left unguarded / They enter my castle wall!" || Tả các con ùa vào như đánh úp, là việc các em làm chứ không phải ý định của ông.
+- "From my study I see in the lamplight, / Descending the broad hall stair, / Grave Alice, and laughing Allegra, / And Edith with golden hair." || Giới thiệu ba cô con gái đang đi xuống, không nói ông sẽ giữ tình yêu ấy bao lâu.
+E "intends to keep... forever" → "will not let you depart", nhốt các con trong tim ("the round-tower of my heart").
+#COQ M
+P A town put water fountains with bottle taps in four of its parks and counted how many bottles were filled in each on a summer Saturday. The manager wanted to add a second tap in one park. She did not choose the park with the most visitors, which was Hill Park. She chose the one where the most bottles had been filled. Based on the graph, she chose ______
+T Bottles Filled in Four Parks on One Saturday
+G bar read
+R Park | Bottles filled
+R Hill Park | 250
+R River Park | 400
+R Oak Park | 150
+R Station Park | 300
+Q Which choice most effectively uses data from the graph to complete the statement?
++ River Park, where 400 bottles were filled, 100 more than in Station Park.
+- Hill Park, where 250 bottles were filled, 100 more than were filled in Oak Park. || Số liệu đúng, nhưng Hill Park là nơi đông khách nhất, và đoạn nói bà không chọn nơi đó.
+- Station Park, where 300 bottles were filled, 50 more than were filled in Hill Park. || Số liệu đúng nhưng đây mới là cột cao thứ hai; còn một công viên rót nhiều hơn.
+- River Park, where 300 bottles were filled, more than in any of the other three parks. || Đúng công viên nhưng đọc sai cột: cột của River Park lên tới 400.
+E Tiêu chí: nơi rót NHIỀU chai nhất → cột cao nhất là River Park, 400 chai; Station Park đứng thứ hai với 300.
+#INF M
+P A mason bee lays her eggs in a narrow tunnel, such as a hollow stem, one behind another, with a wall of mud between each two. She can decide whether an egg will be male or female. The females always go in first, at the back of the tunnel, and the males are placed near the opening. Males come out of their cells several days earlier in spring than females do. If the order were reversed, ______
+Q Which choice most logically completes the text?
++ the males would find their way out blocked by females that were not ready to leave.
+- the mother would need to collect more mud in order to build the walls of the tunnel. || Số bức vách tùy vào số trứng, không tùy vào việc trứng nào nằm trước.
+- the females would hatch several days earlier in spring than the males in the tunnel did. || Đổi chỗ nằm không đổi thời điểm chui ra; đoạn nói con đực luôn ra sớm hơn.
+- the mother would no longer be able to decide whether each egg was male or female. || Việc chọn đực hay cái diễn ra khi đẻ, không phụ thuộc vào thứ tự trong ống.
+E Ống hẹp, chỉ có một cửa. Con đực ra sớm hơn nên nằm gần cửa; nếu nằm trong cùng thì bị con cái chưa chịu ra CHẮN lối.
+#INF H
+P A tune that goes around and around in the head is called an earworm. In one study, psychologist Lena Farrow played songs to volunteers and stopped some of them a few seconds before the end. Those songs came back to people's minds later that day far more often than the songs that had been played to the finish. The mind, she suspects, keeps returning to a task that has been left undone. Farrow has therefore given her patients a piece of advice that seems strange at first. To get rid of an earworm, they should ______
+Q Which choice most logically completes the text?
++ sing the song through to its last note.
+- play only the first few seconds of a new song. || Nghe dở dang một bài khác chỉ tạo thêm một việc chưa xong, tức là thêm một bài lẩn quẩn.
+- avoid hearing any part of the song for a day. || Lời khuyên này nghe hợp lẽ thường, không "strange at first", và bài hát vẫn dở dang.
+- hum the part that they keep hearing more slowly. || Hát chậm lại đúng đoạn ấy thì bài vẫn chưa tới nốt cuối.
+E Bài bị cắt ngang thì hay quay lại vì trí óc thấy việc chưa xong → muốn hết thì phải HÁT CHO XONG, tới tận nốt cuối.
+#BOU E
+P The sun bear is the smallest bear in the world, and it has the longest ______ uses it to reach honey deep inside a hollow tree. The tongue can be almost as long as a school ruler. Farmers who grow coconuts are less fond of the bear, because it also eats the hearts of young palm trees.
++ tongue. It
+- tongue it || Hai câu đủ chủ ngữ và động từ dính vào nhau mà không có dấu nào ngăn.
+- tongue, it || Dấu phẩy một mình không nối được hai câu độc lập.
+- tongue and, it || "And" nối được hai vế, nhưng không được đặt dấu phẩy ngay sau "and".
+E "The sun bear is... tongue" là một câu đủ; "It uses it to reach honey" là câu thứ hai → ngăn bằng dấu chấm.
+#BOU M
+P To make an etching, an artist covers a copper plate with wax and draws through the wax with a ______ the plate is then lowered into acid. The acid bites only where the needle has removed the wax. When the plate is cleaned and inked, the bitten lines hold the ink, and the rest of the surface can be wiped clean.
++ needle;
+- needle, || Hai mệnh đề đều đủ chủ ngữ và động từ; một dấu phẩy không đủ để nối chúng.
+- needle || Không có dấu nào thì "a needle the plate is then lowered" dính hai câu vào nhau.
+- needle: and || Dấu hai chấm không đi kèm "and"; đã dùng liên từ thì không dùng dấu hai chấm.
+E "an artist covers... and draws... with a needle" | "the plate is then lowered into acid": hai câu độc lập liên quan chặt → chấm phẩy.
+#BOU M
+P Before there were drinking fountains in London, the poor took their water from wells and from the river, and many of them became ill. The first public ______ was opened in 1859 beside a church, was soon used by thousands of people a day. Two metal cups hung from it on chains, and a sign asked people to put them back.
++ fountain, which
+- fountain which || Câu đã có dấu phẩy sau "church", nên cụm thêm thông tin phải mở bằng một dấu phẩy nữa.
+- fountain; which || Dấu chấm phẩy không đứng trước một mệnh đề quan hệ bắt đầu bằng "which".
+- fountain || Bỏ "which" thì câu có hai động từ "was opened" và "was soon used" mà không có gì nối.
+E Câu chính: "The first public fountain was soon used by thousands". Phần "which was opened in 1859 beside a church" chen vào giữa, cần đủ cặp dấu phẩy.
+#BOU H
+P In late winter, a flock of waxwings may settle in a single tree and strip it of berries in an hour. Now and then the birds do something that looks like good manners. A berry is picked by the bird at the end of the branch and passed from beak to beak down the ______ last bird in line sometimes eats it, and sometimes sends it all the way back.
++ row; the
+- row, the || Hai mệnh đề độc lập chỉ có dấu phẩy nối, thành lỗi nối câu.
+- row the || Không có dấu thì "down the row the last bird" dính hai câu vào nhau.
+- row, and, the || "And" nối được hai vế, nhưng dấu phẩy thứ hai sau "and" là thừa và sai.
+E "A berry is picked... and passed... down the row" là câu đủ; "the last bird in line sometimes eats it" là câu đủ thứ hai → chấm phẩy.
+#FSS E
+P Alpacas are kept for their soft wool, and each of them ______ only once a year, in spring. The work must be done quickly, because an alpaca that is afraid may spit at the person who is holding it. The wool of a single animal is enough for about four sweaters.
++ is cut
+- are cut || Chủ ngữ là "each", luôn số ít, dù phía sau có "of them".
+- were cut || "Each" số ít, và cả đoạn đang kể thói quen hằng năm ở thì hiện tại.
+- have been cut || Vừa sai số (each là số ít), vừa không hợp với việc lặp lại mỗi năm.
+E Chủ ngữ "each (of them)" số ít, thói quen hằng năm → is cut.
+#FSS M
+P In the mountains of northwestern Spain, small stone granaries stand on legs as tall as a child. On top of every leg ______ a flat, round stone that is much wider than the leg itself. A mouse can climb the leg, but it cannot walk upside down around the edge of the stone, and the corn inside is safe.
++ lies
+- lie || Chủ ngữ thật đứng sau động từ: "a flat, round stone", số ít.
+- have lain || Chủ ngữ số ít, và đoạn đang tả cảnh ở hiện tại.
+- lying || Dạng "-ing" đứng một mình thì câu không có động từ chính.
+E Câu đảo: "On top of every leg" là nơi chốn, chủ ngữ là "a flat, round stone" → số ít: lies.
+#FSS M
+P At the bottom of the Gulf of Mexico there are lakes. The water in them is so salty, and therefore so heavy, that it does not mix with the sea above, and the surface of each lake has waves and a shore. Mussels crowd around the edge. ______ into the lake by mistake, a crab dies within minutes, and the salt keeps its body whole for years.
++ Falling
+- It falls || Thành câu đủ, rồi nối với câu sau chỉ bằng dấu phẩy.
+- Fell || Động từ chia ở quá khứ không có chủ ngữ, không mở được cụm phụ cho "a crab".
+- To have fallen || Chỉ mục đích hoặc giả định, không hợp với "by mistake".
+E Cụm phụ chủ động mô tả chủ ngữ "a crab": con cua rơi xuống hồ → Falling into the lake by mistake, a crab dies.
+#TRA E
+P When a puffball is young, it is white and firm inside, and some people slice it and fry it like bread. ______ it turns brown, and the inside becomes a dry powder. If a raindrop hits it then, a cloud of millions of tiny spores flies out of a hole in the top.
+Q Which choice completes the text with the most logical transition?
++ As it grows older,
+- For example, || Việc nấm già đi không phải là ví dụ cho việc người ta chiên nấm non.
+- In the same way, || Nấm non trắng và chắc, nấm già nâu và thành bột: hai điều khác nhau, không giống nhau.
+- For this reason, || Nấm đổi màu vì già đi, không phải vì có người chiên nó.
+E "When a puffball is young" → mốc thời gian đầu; câu sau là giai đoạn sau → As it grows older.
+#TRA M
+P The penny-farthing, a bicycle of the 1870s, had a front wheel as tall as a man's chest. The size was not meant to impress anyone. The pedals were fixed directly to the front wheel, so one turn of the feet gave one turn of the wheel, and a larger wheel went farther each time. ______ the chain was introduced, which let a small wheel turn several times for each turn of the feet, and the tall wheel lost its purpose.
+Q Which choice completes the text with the most logical transition?
++ In the 1880s,
+- In other words, || Câu sau kể một phát minh mới, không diễn đạt lại ý về bánh xe to.
+- For the same reason, || Dây xích làm bánh to trở nên thừa, chứ không ra đời từ cùng một lý do với bánh to.
+- Above all, || Câu sau không phải là lý do quan trọng nhất của bánh xe to; nó kể chuyện bánh to hết thời.
+E Đoạn đi theo thời gian: thập niên 1870 có bánh to, sau đó có dây xích → cụm chỉ thời điểm kế tiếp: In the 1880s.
+#TRA M
+P More than thirty thousand pieces of old satellites and rockets, each of them larger than a tennis ball, are circling the Earth. Engineers follow all of them from the ground, and a space station can move out of the way when one comes close. ______ there are more than a million pieces that are too small to follow, and at such speeds even a loose screw can break a window.
+Q Which choice completes the text with the most logical transition?
++ However,
+- As a result, || Mảnh nhỏ không sinh ra từ việc kỹ sư theo dõi mảnh lớn.
+- Similarly, || Mảnh lớn theo dõi được, mảnh nhỏ thì không: đối nhau chứ không giống nhau.
+- In fact, || "In fact" dùng để nhấn mạnh ý trước, còn câu sau cho thấy điều ngược với sự yên tâm ấy.
+E Câu trước yên tâm: mảnh lớn có người theo dõi. Câu sau: mảnh nhỏ thì không theo dõi được và vẫn nguy hiểm → However.
+#SYN M
+N Glacier mice are balls of moss that live on the surface of glaciers.
+N They were named in 1951 by an Icelandic scientist, Jón Eythórsson.
+N Each ball is about as big as a potato and has moss on every side.
+N Researchers marked thirty balls on a glacier in Alaska and followed them for two months.
+N The balls moved about an inch a day, and all of them moved in nearly the same direction.
+Q The student wants to present the results of the study in Alaska. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Over two months, thirty marked glacier mice in Alaska moved about an inch a day, nearly all in one direction.
+- Glacier mice, which are balls of moss as big as potatoes, were followed for two months on a glacier in Alaska. || Nói cách làm (theo dõi hai tháng) mà chưa nói KẾT QUẢ là gì.
+- In 1951, an Icelandic scientist named the balls of moss that live on the surface of glaciers "glacier mice." || Đây là chuyện đặt tên, không thuộc nghiên cứu ở Alaska.
+- Glacier mice have moss on every side, and thirty of them were marked by researchers on a glacier in Alaska. || Có nhắc tới Alaska nhưng vẫn chỉ tả vật và cách làm, thiếu kết quả.
+E "Results" = điều tìm ra: đi khoảng một inch mỗi ngày, gần như cùng một hướng.
+#SYN M
+N A blue hole is a deep, round pit in the floor of a shallow sea.
+N Most blue holes were caves on dry land during the last ice age, when the sea was lower.
+N When the ice melted, the sea rose, and the caves filled with water.
+N The roofs of the caves fell in, leaving a round opening.
+N Divers in the Great Blue Hole of Belize have seen stalactites, which can form only in air.
+Q The student wants to give evidence that the Great Blue Hole was once a dry cave. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Divers in the Great Blue Hole have seen stalactites, and stalactites can form only in air.
+- The Great Blue Hole is a deep, round pit in the floor of a shallow sea off the coast of Belize. || Tả hình dáng bây giờ, không chứng minh ngày xưa nó khô.
+- Most blue holes, including the one in Belize, filled with water when the ice melted and the sea rose. || Kể lại quá trình được cho là đã xảy ra, không đưa ra dấu vết nào làm bằng chứng.
+- The roof of the cave in Belize fell in, and this left the round opening that divers swim through today. || Giải thích miệng hố tròn, không cho thấy bên trong từng có không khí.
+E Bằng chứng = vật tìm thấy + vì sao nó chứng minh: thạch nhũ chỉ hình thành trong không khí → nơi ấy từng khô.

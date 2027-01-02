@@ -160,7 +160,7 @@ C Có "and" thì tường, nước, dơi là thứ THÊM ngoài ba thứ kia.
 D Chấm phẩy đòi một câu đủ phía sau. Ở đây chỉ có danh sách.
 M Số đếm (three things) ngay trước chỗ trống là dấu hiệu rõ nhất của hai chấm. Đếm thử danh sách: đúng ba.
 
-@t23a.19 54949a
+@t23a.19 26648c
 S Câu một: "The best flamenco singers do not warm up..., or so the young singer told reporters". Đủ.
 S Câu hai: "her teacher, who was listening at the door, laughed so loudly". Đủ.
 S "Reporters; her".

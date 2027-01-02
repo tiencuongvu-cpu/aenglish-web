@@ -48,15 +48,15 @@ S Người ta kể như BẰNG CHỨNG là quạ hiểu giao thông.
 S 2,000 lần thả hạt: có xe hay không xe, quạ thả NHƯ NHAU.
 S Chúng chỉ hiểu mặt cứng làm vỡ hạt. Cách giải thích đơn giản hơn: đáp án B.
 A Phim chỉ là cách thu số liệu. Đáp án á quân vì có đối chiếu reported với filmed.
-C Quạ không hề dùng xe.
-D Không so quạ với con vật nào.
+C Quạ thả hạt lúc đường vắng cũng như lúc có xe, tức là không hề học cách dùng xe.
+D Bài không chê quạ kém thông minh, cũng không đặt quạ cạnh con vật nào khác.
 M Often reported as proof that X... she found...: mục đích là thay cách hiểu X. Đáp án đúng nói về CÁCH GIẢI THÍCH, không nói về con quạ thông minh hay không.
 
 @y2.7 e2cb1f
 S Danh sách đi từ ỦNG, tới bàn cờ, chanh, rồi "Less certainty" và "EMIL".
 S Emil là người đã chết trong chuyến đi, mà sách chỉ cho một câu.
 S Tác giả xét lại cuốn sách bị gọi là LẠNH: chỉ là viết xong quá sớm. Đáp án A.
-B Chỉ có một nhà thám hiểm viết.
+B Chỉ có MỘT nhà thám hiểm viết: danh sách và cuốn sách đều của Brandt.
 C Không có chuyện độc giả thích giấy tờ riêng hơn. Đáp án á quân vì có cả sách lẫn giấy tờ.
 D Đây là đồ ông ƯỚC mang, không ai chết vì thiếu chúng.
 M Câu develops: theo dấu thứ tự. Danh sách đổi từ đồ vật sang tình cảm, rồi bài đổi từ danh sách sang cuốn sách.
@@ -83,9 +83,9 @@ M "A good one, and I would press it FURTHER": đồng ý rồi đi xa hơn. Đá
 S Text 1: viết tay nhớ hơn một phần ba, vì bút chậm.
 S Text 2: các em viết tay từ năm tuổi, gõ máy mới "a FEW MONTHS". Còn đang tìm chữ Q.
 S Khác biệt có thể do chưa quen gõ, không do bút: đáp án B.
-A Text 2 không khuyên dạy gõ sớm.
+A Text 2 nhắc tuổi lên năm là lúc các em bắt đầu viết tay, không phải lời khuyên dạy gõ sớm.
 C Quen bàn phím thì nhóm gõ nhớ tốt hơn, chênh lệch NHỎ lại. Đáp án á quân, chỉ sai đúng chiều.
-D Không ai chê khoảng cách một tuần.
+D Khoảng cách một tuần không bị chê. Text 2 chỉ nghi cách chọn học sinh.
 M Hai nhóm khác nhau ở HAI thứ thì chưa biết thứ nào gây ra kết quả. Đáp án có larger, smaller thì tự tính lại chiều.
 
 @y2.11 28252d
@@ -101,8 +101,8 @@ M Câu agree: đáp án phải có bằng chứng ở CẢ HAI bài. Thường n
 S Text 1: nhà máy mở, cá hồi giảm, vậy là do nhà máy.
 S Text 2: sông Arden KHÔNG có nhà máy mà cũng giảm từ 28,000 xuống 3,000 trong cùng thập kỷ.
 S "The SAME FEVER in two houses": phải tìm nguyên nhân chung. Đáp án C.
-A Text 2 gọi chất thải là disgraceful.
-B Số liệu cũ không bị nghi.
+A Ngược lại, Text 2 gọi chất thải của nhà máy là disgraceful.
+B Text 2 không nghi số liệu cũ, mà đưa thêm số liệu của một con sông khác.
 D Arden đổ ra biển ở chỗ khác, và ví von cơn sốt chống lại việc đổ lỗi cho một nhà. Đáp án á quân.
 M Nơi KHÔNG có nguyên nhân mà vẫn có kết quả: đó là phản bác mạnh nhất cho một lời giải thích nhân quả.
 
@@ -120,8 +120,8 @@ S Năm mươi năm mà chỉ có CHÍN đêm tìm, toàn vào mùa KHÔ, lúc �
 S Rao đi vào mùa MƯA: ồn tới mức không ngủ được.
 S Ếch vẫn ở đó, chỉ là người ta tìm ít và sai lúc: đáp án A.
 B Không có số liệu nào về việc ếch tăng lên. Đáp án á quân vì trước không thấy, sau thấy nhiều.
-C Mùa mưa chúng kêu rất to.
-D Vẫn chỉ một thung lũng.
+C Chúng im vào mùa KHÔ. Mùa mưa thì kêu to tới mức người ta mất ngủ.
+D Bài viết "the frog's ONLY valley": trước sau vẫn một thung lũng.
 M "It measures TWO things at once" (hiếm tới đâu, tìm kỹ tới đâu): câu này báo trước ý chính. Không thấy khác với không có.
 
 @y2.15 3f81cc
@@ -146,9 +146,9 @@ M Câu hỏi WHY: tìm chi tiết cho thấy điều lạ (võng) lại có ích
 S Quan niệm phổ biến: từ sống sót vì LẤP chỗ thiếu. Oduya không đồng ý.
 S Bà cho là nhờ được dùng SỚM bởi "speakers of DIFFERENT KINDS".
 S Xuất hiện trong một năm ở báo cho các độc giả khác hẳn nhau, và những từ ấy sống lâu nhất: đáp án A.
-B Đổi nghĩa là chuyện khác.
+B Nghĩa có đổi hay không là chuyện khác, không giải thích vì sao từ ấy còn sống.
 C Chỉ kể về từ đã mất, không so với từ sống sót. Đáp án á quân vì có chữ sailors.
-D Ủng hộ đúng quan niệm bà bác.
+D Ủng hộ quan niệm lấp chỗ thiếu, đúng điều Oduya bác.
 M Hai thuyết cạnh nhau thì luôn có một đáp án ủng hộ thuyết KIA. Gạch tên người cần ủng hộ trước khi đọc đáp án.
 
 @y2.18 aab4d9
@@ -173,7 +173,7 @@ M Thuyết nói X gây ra Y: bằng chứng đẹp nhất là ĐỔI X mà Y đ�
 S Nasser: tiệm nhỏ sống nhờ cho MUA CHỊU, nên vững nhất ở nơi thu nhập THẤT THƯỜNG.
 S Muốn làm yếu: nơi thu nhập thất thường mà tiệm không hề vững hơn.
 S Khu ngư dân đóng cửa với tỉ lệ BẰNG khu nhân viên lãnh lương tháng: đáp án D.
-A Nói siêu thị bán chạy ngày nào.
+A Chỉ cho biết siêu thị bán chạy ngày nào, không nói tiệm nhỏ còn hay mất.
 B Tiệm nhỏ đắt hơn thì bà đã công nhận. Đáp án á quân vì nghe bất lợi cho tiệm nhỏ.
 C Khu giàu mất khách là đúng với lời bà.
 M "It follows that...": đó là DỰ ĐOÁN kiểm được của lập luận. Đánh vào dự đoán ấy là cách làm yếu trực tiếp nhất.
@@ -191,7 +191,7 @@ M Birch tổng cao vì nhận gần hết ca NHẸ. Khi hai nơi nhận loại k
 S Cần cho thấy xe chỉ CHUYỂN từ cầu này sang cầu kia.
 S Cầu East nhanh lên 38 - 24 = 14. Cầu West chậm đi 31 - 22 = 9.
 S Một bên lên, một bên xuống cùng lúc: đáp án D.
-A Chỉ có số trước khi thu phí.
+A Chỉ có số TRƯỚC khi thu phí, chưa thấy gì thay đổi.
 B Chỉ có cầu East, chính là lời khoe của quan chức.
 C 38 - 22 = 16 là đúng, nhưng chỉ có số SAU, không thấy cầu West đã chậm đi. Đáp án á quân.
 M "Move from one to another" cần hai thứ đổi NGƯỢC chiều theo thời gian. Phải có đủ hai cầu và hai thời điểm.
@@ -201,7 +201,7 @@ S Hai phần: cơ hội của MỖI hạt tăng theo khoảng cách, và SỐ c�
 S Cơ hội: 2/200 = 1%, 6/60 = 10%, 3/10 = 30%. Số cây: 2, 6, 3, cao nhất ở 15 mét.
 S Đáp án B có đủ hai.
 A Chỉ có phần số cây. Đáp án á quân, vì mọi con số trong đó đều đúng.
-C Chỉ là hạt RƠI, chưa nói sống.
+C Chỉ là số hạt RƠI xuống, chưa nói tới cây sống sót.
 D Có cả số cây lẫn hạt ở 30 mét, nhưng không tính tỉ lệ và không nói nơi nào nhiều nhất.
 M "BOTH parts of this conclusion": đếm phần trong đáp án. Chance of each seed là phép chia, không đọc thẳng trong bảng được.
 
@@ -228,7 +228,7 @@ S Chim đáp tiếng gọi ĐỊA PHƯƠNG, lờ tiếng gọi lạ, dù to như
 S Chúng không học từ cha mẹ, vì được loài khác nuôi.
 S Còn lại: học từ chính thợ săn quanh đó. Đáp án C.
 A Chim nuôi chúng không dẫn người tới tổ ong, chẳng có gì để dạy.
-B Độ to đã được giữ bằng nhau.
+B Hai tiếng gọi to và vang xa như nhau mà chim phản ứng khác nhau, nên không phải do độ to.
 D Bẩm sinh thì cũng khớp việc không học từ cha mẹ, nhưng tiếng gọi là do NGƯỜI từng vùng đặt ra. Đáp án á quân.
 M Loại dần: không phải cha mẹ, không phải độ to. Vùng nào quen tiếng vùng ấy là dấu hiệu của việc HỌC.
 
@@ -237,7 +237,7 @@ S Trước đây tin ba người hơn một người.
 S Nay biết hai trong ba CHÉP lại từ người thứ nhất.
 S Ba nhân chứng thật ra là MỘT: đáp án D.
 A Phát hiện "does not prove that the fourth author was right".
-B Không có chuyện sai ngày tháng.
+B Phát hiện là chuyện chép lại của nhau, không phải chuyện ghi sai ngày tháng.
 C Người thứ nhất vẫn có thể "well informed". Entirely without value là quá tay. Đáp án á quân.
 M Insofar as it rested on ___: lý do CŨ của niềm tin là gì? Là số đông. Phát hiện đánh đúng vào số đông ấy.
 
@@ -246,7 +246,7 @@ S Ở mỏ: chum LÀM DỞ và đống đá vụn.
 S Ở cao nguyên: toàn chum ĐÃ XONG, gần như không có đá vụn.
 S Đẽo xong ở mỏ rồi mới chở đi: đáp án B.
 A Bài chỉ nói không có đường, không nói từng có.
-C Không có gì về tuổi con sông.
+C Con sông chỉ được nhắc là nằm ở giữa, không có dữ kiện nào về tuổi của nó.
 D Nếu chở khối đá lên rồi đẽo thì cao nguyên phải đầy đá vụn. Đáp án á quân vì cũng có mỏ đá.
 M Dấu vết của VIỆC LÀM (vụn, đồ dở dang) nằm ở đâu thì việc ấy làm ở đó.
 
@@ -254,7 +254,7 @@ M Dấu vết của VIỆC LÀM (vụn, đồ dở dang) nằm ở đâu thì vi
 S Khung câu: "what she had known... WAS when the actors were about to stop speaking to her".
 S "To the minute" chen giữa, mở bằng phẩy sau known.
 S Đóng bằng phẩy: đáp án C.
-A Chấm phẩy cắt chủ ngữ khỏi was.
+A Chấm phẩy cắt chủ ngữ "what she had known" khỏi động từ was.
 B Mở mà không đóng. Đáp án á quân.
 D Hai chấm không đóng cho dấu phẩy được.
 M Mệnh đề what làm chủ ngữ, rồi chen, rồi was. Gạch phần chen đi, câu phải chạy thẳng tới động từ.
@@ -265,7 +265,7 @@ S Phần chen lớn: and which must have been the livelier half. Trong nó lại
 S Mở lớp lớn trước and, mở lớp nhỏ sau which: "sent, and which," là đáp án D.
 A Phẩy đặt giữa and và which, sai chỗ.
 B Có phẩy trước and, nhưng thiếu phẩy sau which trong khi sau replies đã có phẩy đóng. Đáp án á quân.
-C Chấm phẩy cắt sent khỏi went.
+C Chấm phẩy cắt chủ ngữ "those that she sent" khỏi động từ went.
 M Hai lớp chen lồng nhau: đếm phẩy đóng ở phía sau (sau replies, sau correspondence), mỗi cái phải có một phẩy mở.
 
 @y2.31 660f37
@@ -274,7 +274,7 @@ S Câu hai: "EACH HAD COVERED the work of the one before". Có chủ ngữ, có 
 S Chấm phẩy: đáp án A.
 B For = bởi vì. Phủ đất sét không phải lý do có ba dân tộc.
 C Chỉ có phẩy là comma splice. Đáp án á quân vì each... nghe như phần nối thêm.
-D Không dấu thì hai câu dính nhau.
+D Không dấu thì peoples dính vào each, hai câu đủ nhập làm một (run-on).
 M Each HAD covered là câu đủ. Each HAVING covered mới là phần nối thêm dùng phẩy. Nhìn dạng động từ.
 
 @y2.32 695439
@@ -282,24 +282,24 @@ S Ba thứ: "a budget, which it received; a schedule, which it received in PART"
 S Mỗi mục có phẩy bên trong, và sau received đầu tiên đã dùng CHẤM PHẨY.
 S Trước mục cuối cũng chấm phẩy rồi and: đáp án B.
 A Dùng phẩy trước and, lạc với dấu đã có. Đáp án á quân.
-C Phẩy đặt sau and.
-D Hai chấm không ngăn các mục.
+C Phẩy đặt SAU and, còn ranh giới trước mục thứ ba thì không có dấu nào.
+D Hai chấm đã dùng để MỞ danh sách, không dùng để ngăn các mục.
 M Dấu hai chấm đầu câu mở danh sách, chấm phẩy ngăn mục. Tìm chỗ ngăn đầu tiên rồi dùng đúng dấu ấy.
 
 @y2.33 bba1ab
 S Trong mệnh đề that: chủ ngữ "the ship's MERCHANT". Gạch "together with his two assistants".
 S Số ít, và người ta NGHĨ là ông đã dùng: is thought to have used.
 S Đáp án A.
-B Thinking không chia.
+B Thinking không phải động từ chia, mệnh đề that sẽ không có động từ.
 C Are thought cộng cả hai người phụ vào chủ ngữ. Đáp án á quân.
-D Have been thought cũng là số nhiều.
+D Have been thought là số nhiều, mà merchant là một người.
 M Together with, along with, as well as không cộng chủ ngữ. Is thought to have V3 = người ta cho là đã làm.
 
 @y2.34 bfe7ef
 S "TRAINED as a chemist and EMPLOYED as a clerk": nói về một người.
 S Ngay sau phẩy phải là tên người ấy: Ottilie Renner.
 S Đáp án C.
-A Ánh sáng không được đào tạo.
+A Danh từ sau phẩy là light. Ánh sáng không được đào tạo làm nhà hóa học.
 B It không phải người, tên bà nằm quá xa.
 D "Ottilie Renner's DISCOVERIES": danh từ chính là khám phá. Đáp án á quân.
 M Đọc ba chữ đầu của mỗi đáp án là đủ. Thấy 's thì nhìn danh từ sau nó.
@@ -309,16 +309,16 @@ S "INSISTED that the final movement ___ so slowly": bà ĐÒI phải chơi chậ
 S Sau insist that nghĩa đòi hỏi dùng nguyên mẫu, bị động: be played.
 S Đáp án B.
 A Was played kể một việc đã xảy ra. Insisted ở quá khứ nên dễ chọn. Đáp án á quân.
-C Will không đi sau insisted that.
-D Is played chia động từ.
+C Will là lời đoán về tương lai, không dùng cho yêu cầu sau insisted that.
+D Is played chia động từ như kể một sự thật đang diễn ra, mà đây là yêu cầu.
 M Câu sau "The players OBJECTED" cho biết đây là yêu cầu chưa làm. Yêu cầu thì subjunctive, không chia.
 
 @y2.36 5cd1d1
 S So cái gì? "The HABITS of the island's owls" với thói quen của dơi.
 S Habits số nhiều, thay bằng those of its bats.
 S Đáp án D.
-A They không đi được với of.
-B Bats of its bats vô nghĩa.
+A They không nhận cụm of theo sau: không ai viết they of its bats.
+B Bats of its bats vô nghĩa, lại đem thói quen so với con vật.
 C That of thay cho danh từ số ÍT. Đáp án á quân.
 M Chia than thành hai bên rồi đặt cạnh nhau: habits of owls, those of bats. Xem danh từ gốc số gì để chọn that hay those.
 
@@ -336,7 +336,7 @@ S Răng cho biết ăn gì, to cỡ nào, KHÔNG cho biết đuôi.
 S Mười một năm sau tìm ra bộ xương: "the TAIL was the ONLY thing that she had got right".
 S Tình cờ trớ trêu: As it happened, đáp án A.
 B For that reason: răng không nói được gì về đuôi thì sao lại là lý do đoán đúng. Đáp án á quân.
-C Similarly cần hai việc giống nhau.
+C Similarly cần hai việc giống nhau, mà chiếc răng và cái đuôi ở đây trái nhau.
 D In other words nói lại ý cũ, mà đây là sự kiện mới.
 M As it happened = hóa ra, tình cờ. Hợp khi sự việc sau đó bất ngờ so với điều vừa giải thích.
 
@@ -353,9 +353,9 @@ M Nêu khó khăn rồi nêu lối ra: fortunately, luckily. Chữ "can be judge
 S Trước: tiếng nói đổi dần từ làng này sang làng khác, không có ranh giới.
 S Câu này: đường biên trên bản đồ CÓ đánh dấu một thứ thật, "BUT it is the reach of schools and governments".
 S Nhường một bước rồi bác: To be sure, đáp án D.
-A Until then cần mốc thời gian.
+A Until then cần một mốc thời gian ở câu trước, mà bài đang tả hiện tại.
 B Therefore: không có ranh giới thì sao suy ra ranh giới là thật. Đáp án á quân vì nghe như câu kết.
-C For instance cần một ví dụ.
+C For instance cần một ví dụ của việc tiếng nói đổi dần, mà câu sau nói về đường biên.
 M To be sure, granted, admittedly + điều nhường, BUT + ý mình. Thấy but ở vế sau thì nghĩ tới nhóm này.
 
 @y2.41 3cf140
@@ -371,7 +371,7 @@ M Refute X: tìm dữ kiện trái với ĐÚNG chữ X. Không chơi được t
 S Con vật KHÔNG ăn tảo là rái cá. Vì sao nó quyết định lượng tảo?
 S Chuỗi: rái cá ăn NHÍM BIỂN, nhím biển ăn TẢO. Mất rái cá thì nhím nhiều, tảo hết.
 S Đáp án A có đủ chuỗi.
-B Chỉ nói tảo mất rồi trở lại.
+B Chỉ kể tảo mất rồi trở lại, không nhắc con vật nào gây ra.
 C Nói rái cá không ăn tảo, nhưng thiếu nhím biển.
 D Rái cá về, tảo về: thấy có liên hệ, chưa nói VÌ SAO. Đáp án á quân.
 M Explain why cần mắt xích ở GIỮA. Đáp án nào không có nhím biển thì chưa giải thích.
@@ -381,8 +381,8 @@ S Cây được luật bảo vệ "from ANY INJURY", mà khoan lõi thì để l
 S Nhược điểm của đo chu vi: sai tới cả THẾ KỶ.
 S Đáp án D có cả lời khuyên lẫn nhược điểm.
 A Có khuyên, có nhược điểm, nhưng khuyên cách bị cấm. Đáp án á quân.
-B Khuyên đúng cách, thiếu nhược điểm.
-C Chỉ so hai cách, không khuyên gì.
+B Khuyên đúng cách và nêu đúng lý do, nhưng thiếu hẳn nhược điểm.
+C Chỉ đặt hai cách cạnh nhau, không khuyên cách nào cho cây sồi này.
 M Recommend + acknowledge a drawback: hai việc, và lời khuyên phải HỢP với ghi chú về cây này. Đủ cấu trúc chưa chắc đúng nội dung.
 
 @y2.44 ee071d
@@ -391,5 +391,5 @@ S Adler chốt vấn đề bằng shocked quartz năm 1960. Kessler nêu đúng 
 S Đáp án B cho mỗi người đúng phần.
 A Có nói Kessler bị bỏ quên, nhưng không nói bà đã làm gì. Đáp án á quân.
 C "Kessler, NOT Adler" là không công bằng với Adler.
-D Chỉ có Kessler.
+D Chỉ kể công của Kessler, Adler không được nhắc nên chưa công bằng.
 M While being fair to: câu đúng hay có dạng "A did this, BUT B had done that". Gạt hẳn một người là sai mục tiêu.

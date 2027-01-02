@@ -58,7 +58,7 @@ S Text 2: phần lớn kiến thức "is CARRIED into the new language". "What S
 S Mất nguồn sáng tạo mới hơn là mất cái cũ: đáp án C.
 A Cha mẹ có lý do đáng TÔN TRỌNG, không phải vì thiếu hiểu biết.
 B Text 2 nói tiếng mòn dần, không nói người ta không thấy mất mát. Đáp án á quân vì có gradual.
-D Là ý Text 1.
+D Là ý của Text 1. Text 2 cho rằng phần lớn kiến thức được mang sang tiếng mới.
 M Câu dạng "Not A; what stops is B": đáp án đúng có cả hai nửa, rather than A. Nửa đúng nửa đoán thì loại.
 
 @xr.8 747778
@@ -66,7 +66,7 @@ S Người ta khen dịch giả "INVISIBLE". Tác giả chê: đó là lời khe
 S Tác giả THÍCH một câu hơi khập khiễng, vì người đọc tự hỏi bản gốc nói thế nào.
 S Lý tưởng quen thuộc coi nhẹ những chỗ nhắc ta đây là sách dịch: đáp án A.
 B Accurately không được bàn. Chuyện câu khập khiễng là về cảm giác, không về đúng sai. Đáp án á quân.
-C Là quan niệm tác giả đang chê.
+C Là quan niệm tác giả đang chê: quên mất đó là sách dịch thì chưa chắc đã hay.
 D Không ai so dịch giả với tác giả.
 M Đoạn đầy hình ảnh (bridge, waiter, limp): dịch từng hình ảnh ra ý thường trước, rồi so với đáp án.
 
@@ -102,7 +102,7 @@ S Hai điều kiện: nêu chính xác một chuyện NHỎ, và TRÁNH gọi t�
 S Ấm đựng hai tách, nay chỉ đổ tới vạch MỘT tách.
 S Người kia đã không còn, mà câu thơ không nói ra: đáp án B.
 A Là hình ảnh đẹp, có ẩn dụ bàn tay của buổi tối, không phải chuyện nhỏ chính xác.
-C Nói trừu tượng về lời chữ.
+C Nói trừu tượng về lời chữ, không có một chuyện nhỏ cụ thể nào.
 D Gọi thẳng ra chuyện lớn. Có chữ plainly nên dễ chọn, nhưng hỏng vế tránh. Đáp án á quân.
 M Nhận định có hai vế thì chấm từng vế cho mỗi câu thơ. Chữ plainly trùng với plainness là mồi.
 
@@ -130,7 +130,7 @@ S Chỉ dùng hai hàng no practice. Ngủ: 95 - 71 = 24 giây. Thức: 94 - 90 
 S Đáp án A.
 B So sánh đúng kiểu, 44 và 25 cũng đúng, nhưng là nhóm CÓ luyện. Đáp án á quân.
 C 71 và 70 đúng số, nhưng đổi cả hai yếu tố một lúc.
-D Nhóm này vừa ngủ vừa luyện.
+D Nhóm này vừa ngủ vừa luyện, mà kết luận nói về lúc KHÔNG luyện.
 M Kết luận có điều kiện (không luyện) thì KHÓA vào đúng các hàng có điều kiện đó rồi mới so.
 
 @xr.16 7804f3
@@ -138,24 +138,24 @@ S Nhóm một xem MỘT bức: nghe chín năm thì khen đẹp hơn.
 S Nhóm hai xem HAI bức cạnh nhau: chất lượng chấm theo tranh, không theo công sức.
 S Công sức chỉ ảnh hưởng khi không có gì để so: đáp án D.
 A Nhóm hai vẫn đoán giá theo công sức mà không chấm đẹp theo nó. Đáp án á quân vì có nhắc giá.
-B Thứ tự câu hỏi không được nhắc.
-C Không ai nghi ngờ lời giới thiệu.
+B Hai nhóm đều chấm chất lượng rồi đoán giá, bài không nói thứ tự có tác dụng gì.
+C Không có chi tiết nào cho thấy người xem nghi ngờ lời giới thiệu.
 M Hai nhóm ra kết quả khác nhau: gạch chân điều khác nhau trong CÁCH LÀM. Câu kết phải nói tới đúng điều đó.
 
 @xr.17 38675a
 S Dấu ghi TÊN người làm, lại nằm trên hàng THÔ hơn: không phải để khoe.
 S Bình có dấu đều cỡ CHUẨN. Quan mua theo bình, bình nhỏ hơn thì người bán lời.
 S Tên để biết bắt lỗi ai khi bình nhỏ: đáp án B.
-A Dấu không ghi loại hàng bên trong.
+A Dấu ghi tên NGƯỜI LÀM, không ghi bên trong là ngũ cốc hay dầu.
 C Mua theo bình thì giá như nhau, không có dấu hiệu trả cao hơn. Đáp án á quân.
-D Trái với cruder.
+D Hàng có dấu lại THÔ hơn (cruder), nên dấu không phải để khoe tay nghề.
 M Đủ mọi manh mối thì đáp án phải dùng HẾT: tên, cỡ chuẩn, động cơ gian lận. Đáp án bỏ sót một manh mối thường là sai.
 
 @xr.18 077304
 S Hai nơi trẻ nghe dạng này "JUST AS OFTEN": loại yếu tố tần suất.
 S Nơi một: người lớn dùng với nhau VÀ VỚI TRẺ. Nơi hai: chỉ dùng với nhau.
 S Được nói thẳng với mình thì học sớm hơn: đáp án D.
-A Không có gì về sửa lỗi.
+A Bài chỉ nói trẻ nghe và được nói với, không nhắc ai sửa lỗi cho trẻ.
 B Lịch sự quan trọng hơn là một lời đoán, không có dữ kiện. Đáp án á quân.
 C Lại là tần suất, mà hai nơi bằng nhau.
 M Đề đã giữ bằng nhau yếu tố nào thì yếu tố ấy KHÔNG thể là đáp án. Tìm điểm khác còn lại.
@@ -174,7 +174,7 @@ S Câu trước: đừng kết luận rằng mua kính làm người ta giỏi t
 S Câu sau đẩy tới: NGƯỢC LẠI mới đúng, hiểu biết có trước, kính có sau.
 S Có chăng thì là...: If anything, đáp án C.
 A All the same = dù vậy, báo câu sau chống câu trước, mà ở đây cùng phía. Đáp án á quân vì câu sau nghe như lật lại.
-B For instance cần một ví dụ.
+B For instance cần một ví dụ của sai lầm vừa nêu, mà câu sau nói điều đúng.
 D By the same token = cũng theo lẽ ấy, cần hai trường hợp song song.
 M Not A. If anything, ngược của A. Cụm này phủ nhận rồi đi XA hơn, rất được SAT ưa.
 
@@ -184,14 +184,14 @@ S Động từ chính: was. Rồi tới a wall.
 S Không dấu giữa chủ ngữ và động từ: đáp án A.
 B Bên trái chấm phẩy chưa có động từ chính.
 C Phẩy lẻ giữa chủ ngữ và động từ. Đáp án á quân vì chủ ngữ dài.
-D Trước hai chấm phải là câu đủ.
+D Trước hai chấm phải là câu đủ, mà bên trái mới chỉ là chủ ngữ.
 M Mệnh đề what làm chủ ngữ: thay cả cụm bằng IT. It was a wall, không có phẩy nào.
 
 @xr.22 ac8048
 S "The committee RECOMMENDED that the bridge ___": lời đề nghị.
 S Sau recommend that dùng nguyên mẫu. Câu cầu ĐƯỢC kiểm tra: be inspected.
 S Gạch phần "along with the two smaller structures...": đáp án B.
-A Was inspected kể việc đã xong.
+A Was inspected kể việc đã xong, mà đây mới là lời đề nghị.
 C Are vừa chia động từ vừa theo structures.
 D Is inspected chia đúng số với bridge, nhưng đề nghị thì không chia. Đáp án á quân.
 M Recommend that + S + BE + V3. Nghe lạ tai nhưng đúng. Phần along with chỉ để đánh lạc hướng về số.
@@ -201,6 +201,6 @@ S Mục tiêu có BA mảnh: được dùng NHANH, dù có NHƯỢC điểm, và
 S Nhược: kém đồng hồ mặt trời. Lý do: chuông nghe được trong nhà và ban đêm. Nhanh: "soon set working hours".
 S Chỉ đáp án D đủ ba.
 A Có lý do rất rõ, nhưng thiếu nhược điểm của đồng hồ và việc dùng nhanh. Đáp án á quân.
-B Chỉ có việc dùng nhanh và chuông.
-C Chỉ có nhược điểm.
+B Chỉ có việc được dùng nhanh và tiếng chuông, không nhắc đồng hồ dở ở chỗ nào.
+C Chỉ có nhược điểm, không nói vì sao người ta vẫn dùng.
 M Account for X despite Y: đánh số từng mảnh rồi đếm trong mỗi đáp án. Câu hay mà thiếu một mảnh vẫn sai.

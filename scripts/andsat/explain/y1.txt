@@ -4,7 +4,7 @@ S Người đương thời cãi nhau về CÁCH XẾP, kể cả giám mục kh�
 S Xếp theo chữ cái là "a TRUCE", đình chiến: khỏi phải phán xét. Đáp án B.
 A Người ta chê cách xếp, còn về độ chính xác thì ít có gì để nói.
 C Tiện lợi là lời giải thích thường nghe, mà câu cuối bảo chưa đủ. Đáp án á quân.
-D Gathering was the easy part: ngược lại.
+D Bài nói ngược lại: "Gathering was the EASY part".
 M Bài dài: tìm câu CHUYỂN ("but it mistakes...") và câu CUỐI. Ý chính nối hai câu ấy.
 
 @y1.2 805fdb
@@ -38,7 +38,7 @@ M Hai phát hiện cuối nối bằng and thì câu kết phải chứa CẢ HA
 S Tranh Venn tự vẽ: bên dưới có dấu ĐỔI Ý. Tranh trợ lý chép: không có.
 S Bức này: bàn tay đặt lên sách, rồi bàn, rồi giấu vào tay áo. Đổi ý HAI lần.
 S Chỉ xét hai khả năng đã cho thì nghiêng về Venn: đáp án D.
-A Trái với dấu đổi ý.
+A Tranh chép thì không có dấu đổi ý, mà bức này đổi tới hai lần.
 B Người mẫu có thể yêu cầu thật, nhưng bài không nói.
 C Sự dè dặt là về khả năng THỨ BA (trợ lý tự sáng tác). Chữ "ONLY between" đã gạt nó ra. Đáp án á quân.
 M But if the choice is only between A and B: đề đã thu hẹp giúp bạn. Quên câu này là rơi vào đáp án dè dặt.
@@ -47,7 +47,7 @@ M But if the choice is only between A and B: đề đã thu hẹp giúp bạn. Q
 S Trước: lý do hay của quy tắc không trả lời thư ngay.
 S Câu in đậm: bọn trẻ nhìn như nghe kể chuyện CHĂM NGỰA, tức là chuyện đã lỗi thời.
 S Sau đó cân nhắc hai phía: "They are not wrong... STILL, I notice". Đáp án A.
-B Bọn trẻ không gửi thư nào.
+B Bọn trẻ chỉ nhìn ngơ ngác, không gửi lá thư vội nào.
 C Câu này nghe như nói quy tắc hết thời, nhưng từ Still trở đi người kể vẫn quý nó. Đáp án á quân.
 D Câu này về bọn trẻ, không về sự im lặng của bà.
 M Hỏi chức năng của một câu thì đọc cả phần SAU nó. Đáp án có "which the text goes on to weigh" đòi bạn kiểm phần sau.
@@ -56,7 +56,7 @@ M Hỏi chức năng của một câu thì đọc cả phần SAU nó. Đáp án
 S Hai cách nhìn: giá như CÂN NẶNG của đồ vật, và giá là "the END of a CONVERSATION".
 S Sổ sách đỡ cho cách thứ hai: cùng tấm vải, ba giá, kèm chữ cousin, rain.
 S Rồi làm rõ: "does NOT claim... What he DISPUTES is...". Đáp án B.
-A Không có lịch sử nghĩa của từ.
+A Không có đoạn nào kể chữ price đổi nghĩa qua các thời.
 C Có lý thuyết phổ biến và bằng chứng, nhưng bằng chứng CHỐNG lý thuyết và được tin. Đáp án á quân.
 D Người đọc trước coi ghi chú là chuyện phiếm, nhưng bài đứng hẳn về phía Akande.
 M Câu cấu trúc dài: chia đáp án thành ba động từ, kiểm từng cái theo thứ tự. Một động từ sai là loại.
@@ -92,7 +92,7 @@ M Text 2 khen trước rồi But consider: phản bác nằm sau but. Chú ý ng
 S Text 1: khắp nơi đều có chuyện đại hồng thủy, vậy họ cùng NHỚ một trận.
 S Text 2: "People live beside rivers, and RIVERS FLOOD". Giống nhau là chuyện thường.
 S Giống nhau nên là bằng chứng yếu: đáp án C.
-A Text 2 không cãi chuyện phổ biến.
+A Text 2 công nhận chuyện lũ có khắp nơi, chỉ giải thích khác đi.
 B Không ai nói tới giao lưu giữa các dân tộc.
 D Text 2 có nhận vài truyện giữ ký ức thật, nhưng nhờ chi tiết KHÁC, không nhờ giống. Đáp án á quân.
 M Hỏi về một thứ cụ thể (the widespread SIMILARITY) thì trả lời đúng về thứ đó, đừng lấy câu nói về the details they do NOT share.
@@ -129,7 +129,7 @@ S Lời khuyên chơi đàn một chút "is NOT the compromise it appears to be"
 S Nó không tránh được hao mòn, "it only SLOWS the wear down".
 S Câu sau nói thực chất của việc ấy: chấp nhận đàn sẽ mòn hết. In effect, đáp án D.
 A For example cần một trường hợp cụ thể.
-B By contrast cần hai thứ trái nhau.
+B By contrast cần hai thứ trái nhau, mà câu sau nói tiếp ý của câu trước.
 C Even so = dù vậy. Câu sau nghe như một nhượng bộ, nhưng nó cùng chiều với câu trước. Đáp án á quân.
 M In effect = nói cho đúng thực chất. Nó hay theo sau một câu dạng không phải A, chỉ là B, rồi nêu điều B thật sự có nghĩa là gì.
 

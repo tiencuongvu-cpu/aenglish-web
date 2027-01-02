@@ -74,7 +74,7 @@ M Even + nhóm người + grudgingly: nhóm ấy vốn ở phe CHỐNG. Detracto
 S Đường sắt "did MORE than carry goods".
 S Các thị trấn trước chỉ là "WELLS and a POST OFFICE", nay lớn lên.
 S Thúc đẩy: stimulated, đáp án B.
-A Curb = kìm hãm, ngược chiều.
+A Curb = kìm hãm. Các thị trấn lớn lên nhờ đường sắt, không bị kìm lại.
 C Commemorate = tưởng niệm, không phải việc của đường sắt.
 D Escalate = leo thang, tự nó tăng (xung đột, chi phí). Đáp án á quân vì cũng gợi sự tăng.
 M Growth hay đi với stimulate, spur, foster. Escalate mang màu xấu: escalate a conflict.
@@ -139,7 +139,7 @@ S Sách giáo khoa "REPEATING a story" ấy.
 S Làm điều sai sống tiếp: perpetuated, đáp án C.
 A Scrutinize = soi kỹ. Soi kỹ thì đã thấy nó sai.
 B Originate = khởi đầu. Câu cuối nói người khởi đầu là các tiểu thuyết gia. Đáp án á quân.
-D Dispel = xua tan, ngược với repeating.
+D Dispel = xua tan. Sách còn đang lặp lại câu chuyện thì chưa xua tan gì.
 M Notion, myth, stereotype hay đi với perpetuate (kéo dài) hoặc dispel (xóa bỏ). Repeating quyết định bên nào.
 
 @v1.17 b4b2f9
@@ -201,7 +201,7 @@ S Hỏi thích thành phố hay trang trại.
 S Ông khen CẢ HAI "in the SAME BREATH", không chọn được.
 S Nửa nọ nửa kia: ambivalent, đáp án B.
 A Adamant = kiên quyết, người ấy đã chọn một bên.
-C Resentful = oán giận, trái với praising.
+C Resentful = oán giận. Ông khen cả tiếng ồn lẫn sự yên lặng, không oán bên nào.
 D Indifferent = thờ ơ, sao cũng được. Ông lại thích cả hai. Đáp án á quân.
 M Ambivalent: có HAI cảm xúc kéo hai phía. Indifferent: KHÔNG có cảm xúc nào. Gốc ambi = cả hai.
 
@@ -211,7 +211,7 @@ S "He had NOT OPENED a single valve."
 S Làm cho có: perfunctory, đáp án A.
 B Cordial = thân mật, không có chi tiết nào về thái độ.
 C Unannounced = không báo trước. Thanh tra thì hay vậy, nhưng chi tiết chỉ nói ông làm ẩu. Đáp án á quân.
-D Meticulous = tỉ mỉ, ngược hẳn.
+D Meticulous = tỉ mỉ. Người tỉ mỉ đã mở van ra xem, không đứng ở cửa mà ký.
 M Perfunctory, cursory: qua loa. Meticulous, thorough, painstaking: kỹ lưỡng. Ba động từ ngắn liền nhau gợi sự vội.
 
 @v1.25 aa6eaf
@@ -219,7 +219,7 @@ S Hãng tặng vé cho người phải NGỦ DƯỚI SÀN sân bay: họ đang g
 S "The gesture did LITTLE to ___": mục đích là làm họ nguôi, mà không được.
 S Xoa dịu: placate, đáp án C.
 A Exasperate = làm bực thêm. Khách bực thật, nhưng did little to exasperate lại thành ít làm họ bực. Đáp án á quân.
-B Enthrall = mê hoặc, quá xa.
+B Enthrall = mê hoặc. Tấm vé là để đền bù, không ai mong khách say mê nó.
 D Commend = khen ngợi, hãng không khen ai.
 M Did little to X: X là điều người ta MUỐN đạt mà không đạt. Placate, appease, mollify cùng nghĩa.
 
@@ -229,15 +229,15 @@ S Người mẹ gấp chiếc ÁO NHỎ, cất đi, im lặng: gợi một mất
 S Xúc động, chua xót: poignant, đáp án D.
 A Serene = thanh bình. Cảnh yên tĩnh thật, nhưng chiếc áo nhỏ nói về nỗi đau. Đáp án á quân.
 B Ambiguous = mơ hồ. Câu này khen sức mạnh, không nói khó hiểu.
-C Melodramatic = cường điệu, trái với restraint.
+C Melodramatic = cường điệu. Cảnh này mạnh nhờ kìm nén (restraint), không nhờ làm quá.
 M Poignant, moving, touching: làm người ta nhói lòng. Hình ảnh nhỏ, cụ thể cho biết cảm xúc nào.
 
 @v1.27 f7bf92
 S "NEVER one to WASTE a scrap" bổ nghĩa cho người đầu bếp.
 S Cơm hôm qua thành bánh hôm nay, tới xuân còn dư cả tháng thức ăn.
 S Tiết kiệm: frugal, đáp án A.
-B Lavish = hoang phí, ngược hẳn.
-C Gullible = cả tin, không liên quan.
+B Lavish = hoang phí. Người này giữ cả nước luộc để dùng lại.
+C Gullible = cả tin. Không có ai lừa người đầu bếp trong câu chuyện.
 D Eccentric = lập dị. Giữ lại nước nấu nghe hơi lạ, nhưng lý do là không muốn phí. Đáp án á quân.
 M Cụm đứng trước danh từ thường định nghĩa luôn tính từ cần điền. Frugal, thrifty là khen, stingy là chê.
 
@@ -282,7 +282,7 @@ S Đầu tiên tưởng là LỖI của máy.
 S Máy thứ hai ghi được CÙNG thứ ấy, nên ngôi sao có gì "STRANGELY".
 S Điều bất thường: anomaly, đáp án A.
 B Remedy = cách chữa, không phải thứ kính thiên văn ghi được.
-C Criterion = tiêu chí để xét.
+C Criterion = tiêu chí để xét. Đó là thứ người ta đặt ra, không phải thứ máy ghi được.
 D Correlation = mối tương quan, cần hai đại lượng, mà đây chỉ một chỉ số. Đáp án á quân vì nghe rất khoa học.
 M The same ___ thay cho thứ vừa nhắc: the reading, a flaw. Anomaly = lệch khỏi điều bình thường.
 
@@ -308,7 +308,7 @@ M Once thought... closer study shows: hai quan niệm trái nhau. Xác định c
 S "LITTLE RAIN falls", đất mỏng, chỉ thấy bụi gai.
 S "YET farmers have coaxed barley from THIS ___ land": phải nhặt từng chút sương.
 S Khô cằn: arid, đáp án C.
-A Verdant = xanh tươi, ngược chiều.
+A Verdant = xanh tươi. Ven đường chỉ có bụi gai thì không thể xanh tươi.
 B Fertile = màu mỡ. Trồng được lúa mạch nghìn năm nên dễ chọn, nhưng yet cần đất XẤU. Đáp án á quân.
 D Remote = xa xôi, không dính tới mưa và đất.
 M This + từ cần điền + danh từ: tóm lại câu NGAY TRƯỚC. Câu trước nói ít mưa thì từ đó là khô.
@@ -328,7 +328,7 @@ S Ông nhận ra quy luật: vài ký hiệu chỉ đứng cuối từ.
 S Giải mã: deciphered, đáp án B.
 A Commemorate = tưởng niệm, không giúp đọc chữ.
 C Excavate = khai quật. Chữ cổ thường tìm thấy khi khai quật, nhưng by noticing là việc đọc. Đáp án á quân.
-D Embellish = trang trí thêm.
+D Embellish = trang trí thêm. Việc nhận ra quy luật không làm chữ đẹp hơn.
 M By + V-ing cho biết CÁCH làm. Nhìn ra quy luật là cách giải mã, không phải cách đào. Gốc cipher = mật mã.
 
 @v1.38 76479f
@@ -346,7 +346,7 @@ S Ai vi phạm chỉ bị mắng "and otherwise left alone".
 S Bắt người khác tuân theo: enforce, đáp án C.
 A Amend = sửa đổi. Cũng là việc làm với quy định, nhưng câu sau nói về PHẠT. Đáp án á quân.
 B Ratify = phê chuẩn, quy định đã có hiệu lực rồi.
-D Comprehend = hiểu, không cần power.
+D Comprehend = hiểu. Họ tự viết ra quy định nên hiểu rõ, cái thiếu là quyền lực.
 M Bốn động từ hay đi với rules: make, amend, ratify, enforce. Câu sau chỗ trống cho biết khâu nào.
 
 @v1.40 a79f0f

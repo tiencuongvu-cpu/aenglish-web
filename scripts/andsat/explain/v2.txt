@@ -2,9 +2,9 @@
 S "TECHNICALLY possible, BUT": làm được về kỹ thuật, về kinh tế thì không.
 S Hàng TỈ đô cho vài gram kim loại.
 S Không khả thi: feasible, đáp án A.
-B Stringent = nghiêm ngặt, tả quy định.
+B Stringent = nghiêm ngặt. Từ này tả quy định, không tả một dự án khai mỏ.
 C Finite = hữu hạn. Tiền thì hữu hạn thật, nhưng no one considers it finite lại thành vô hạn. Đáp án á quân.
-D Redundant = thừa, không đối với possible.
+D Redundant = thừa. Câu nói về giá quá đắt, không nói về thứ bị trùng lặp.
 M Hai trạng từ đối nhau (technically, economically) thì hai tính từ cùng nghĩa: possible và feasible, một bên có, một bên không.
 
 @v2.2 b13bfe
@@ -65,7 +65,7 @@ M Were MEANT to be: hỏi về mục đích của người viết, không phải
 S Người đọc "take the pamphlet AT ITS WORD" là hiểu theo nghĩa đen.
 S Tác giả KHÔNG muốn bán người nghèo làm thức ăn, ông muốn làm kẻ khác xấu hổ.
 S Nói một đằng để châm biếm: satire, đáp án B.
-A Excerpt = đoạn trích.
+A Excerpt = đoạn trích. Người đọc có đủ cuốn sách, họ chỉ hiểu sai giọng của nó.
 C Anecdote = mẩu chuyện nhỏ có thật, kể cho vui hay minh họa. Đáp án á quân vì cũng là từ về thể loại.
 D Stanza = khổ thơ, mà đây là văn xuôi.
 M Miss the irony, miss the satire, miss the joke: người đọc tưởng thật. At its word là dấu hiệu.
@@ -94,7 +94,7 @@ S Nó "RESTATES the argument of the first".
 S Nhắc lại, thừa: redundant, đáp án D.
 A Coherent = mạch lạc. Chương ấy có thể mạch lạc thật, nhưng therefore cần lý do để cắt. Đáp án á quân.
 B Premature = quá sớm, mà đây là chương cuối.
-C Pivotal = then chốt, ngược chiều.
+C Pivotal = then chốt. Chương then chốt thì cắt đi phải thấy mất mát.
 M Therefore + từ cần điền: từ ấy là KẾT LUẬN từ câu ngay trước. Restates, adding nothing thì là thừa.
 
 @v2.12 1dbbed
@@ -138,7 +138,7 @@ S Năm 1895: CHƯA có ngôi sao, chưa có rạp, chưa biết phim nên dài b
 S Một nghệ thuật mới ra đời.
 S Mới hình thành: nascent, đáp án B.
 A Moribund = sắp chết. Chưa có gì khác với sắp mất hết. Đáp án á quân nếu chỉ thấy toàn chữ no.
-C Belated = muộn màng.
+C Belated = muộn màng. Bài tả một nghệ thuật còn non, không nói nó tới trễ.
 D Perennial = lâu năm, lặp lại hoài, ngược chiều.
 M Nascent có gốc nasc, nat = sinh ra, như native, prenatal. Still a ___ art: vẫn còn ở giai đoạn đầu.
 
@@ -166,7 +166,7 @@ S Hơn ba mươi cách dùng.
 S Đa năng: versatile, đáp án B.
 A Fragile = mong manh, không ai dùng nhiều việc.
 C Specialized = chuyên một việc. Lúc thiết kế thì vậy, nhưng but đổi chiều. Đáp án á quân.
-D Decorative = để trang trí.
+D Decorative = để trang trí. Thủy thủ và nha sĩ dùng dao để làm việc, không để ngắm.
 M Few tools have been SO ___: lời nhận xét tóm lại câu trước. Danh sách nhiều nghề thì là versatile.
 
 @v2.20 497e5c
@@ -183,7 +183,7 @@ S Mặt vịnh thì LẶNG.
 S Ngay bên dưới là dòng chảy kéo người ra biển trong vài phút.
 S Trông thế mà không phải thế: deceptive, đáp án C.
 A Picturesque = đẹp như tranh. Mặt nước lặng thì đẹp, nhưng câu sau nói nguy hiểm. Đáp án á quân.
-B Genuine = thật, ngược với che giấu.
+B Genuine = thật. Mặt lặng mà dưới có dòng cuốn thì vẻ yên ổn là giả.
 D Perpetual = mãi mãi, không có thông tin.
 M Bề mặt một đằng, bên dưới một nẻo: deceptive, misleading. Surface và just below là cặp dấu hiệu.
 
@@ -201,7 +201,7 @@ S Kỹ sư thử nhiều năm không được.
 S Người lao công "FINALLY" làm được, "USING candle wax and a bicycle tube".
 S Nghĩ ra cách: devised, đáp án A.
 B Dismantle = tháo dỡ, không dùng với solution.
-C Discard = vứt bỏ, ngược với finally.
+C Discard = vứt bỏ. Nhiều năm mới có lời giải thì không ai vứt nó đi.
 D Embody = là hiện thân của. Người ta có thể embody một ý tưởng, nhưng không bằng sáp nến. Đáp án á quân.
 M Devise a solution, a plan, a method: nghĩ ra. Phân biệt devise (động từ) với device (danh từ, thiết bị).
 
@@ -219,15 +219,15 @@ S Không ai biết đàn là kiệt tác hay bản sao rẻ tiền.
 S Câu sau: "Their ESTIMATES of its WORTH".
 S Định giá: appraise, đáp án D.
 A Purchase = mua. Sắp đấu giá nên dễ nghĩ tới mua, nhưng hai người này chỉ đưa ước tính. Đáp án á quân.
-B Embellish = tô điểm thêm.
-C Replicate = làm bản sao.
+B Embellish = tô điểm thêm. Chuyên gia chỉ xem rồi nói giá, không sửa gì trên đàn.
+C Replicate = làm bản sao. Có chữ copy ở câu đầu, nhưng hai người này không làm đàn mới.
 M Câu sau gọi lại việc ở câu trước bằng DANH TỪ: estimates of worth thì việc là appraise. Đừng lẫn với apprise = báo cho biết.
 
 @v2.26 1c78dd
 S Sau pattern là hai chấm, kể mô hình chung: trường đóng, rồi tiệm, rồi xe buýt.
 S "A pattern seen ACROSS THE REGION": làng là một trường hợp trong đó.
 S Là ví dụ điển hình: exemplifies, đáp án C.
-A Obscure = che mờ.
+A Obscure = che mờ. Câu chuyện của làng làm mô hình chung RÕ hơn.
 B Predate = có trước. Không biết làng này trước hay sau các làng khác.
 D Disrupt = phá vỡ. Đóng trường là chuyện xáo trộn, nhưng làng vẫn THEO mô hình. Đáp án á quân.
 M Một trường hợp + một pattern: hỏi nó theo hay lệch. Theo thì exemplify, illustrate, lệch thì defy, contradict.
@@ -236,8 +236,8 @@ M Một trường hợp + một pattern: hỏi nó theo hay lệch. Theo thì ex
 S Lúc đầu là "SCATTERED groups".
 S Sau thành "a SINGLE party with a SINGLE list".
 S Hợp lại: coalesced, đáp án A.
-B Disperse = tản ra, ngược chiều.
-C Detach = tách ra, ngược chiều.
+B Disperse = tản ra. Họ vốn đã tản mát, sau đó mới thành một đảng.
+C Detach = tách ra. Tách ra thì không thể thành "a single party".
 D Lapse into = trượt vào tình trạng xấu (lapse into silence). Nó đi được với into nên dễ nhầm. Đáp án á quân.
 M Xét điểm ĐẦU (scattered) và điểm CUỐI (single). Coalesce, merge, unite into.
 
@@ -245,7 +245,7 @@ M Xét điểm ĐẦU (scattered) và điểm CUỐI (single). Coalesce, merge, 
 S Sau hai chấm: "EACH kept the OTHER'S portrait... EACH gave the OTHER credit".
 S Hai chiều như nhau.
 S Qua lại: reciprocal, đáp án B.
-A One-sided = một phía, ngược.
+A One-sided = một phía. Ở đây cả hai cùng treo ảnh và ghi công cho nhau.
 C Superficial = hời hợt. Treo ảnh và ghi công là việc thật.
 D Grudging = miễn cưỡng. Là đối thủ thì dễ nghĩ vậy, nhưng họ tự làm những việc ấy. Đáp án á quân.
 M Each... the other là dấu hiệu của reciprocal, mutual. Đừng để chữ rivals dẫn đi.
@@ -256,7 +256,7 @@ S Bản đồ là "LITTLE MORE than pencil lines and GUESSES".
 S Sơ khai: rudimentary, đáp án B.
 A Intricate = phức tạp, tinh vi, ngược chiều.
 C Misleading = gây lạc hướng. Có đoán mò, nhưng bản đồ lại giúp người sau KHỎI lạc. Đáp án á quân.
-D Redundant = thừa, mà chúng có ích.
+D Redundant = thừa. Nhờ bản đồ mà người sau khỏi lạc, nên chúng không thừa.
 M Little more than X = chỉ là X. Rudimentary, crude, primitive: thô sơ, nhưng vẫn có thể dùng được.
 
 @v2.30 a29551
@@ -272,7 +272,7 @@ M Resists X thì X trái với việc người ấy làm. Facile = dễ dãi, n�
 S Hồ chứa có lợi, "BUT those benefits are not shared equally".
 S Bốn trăm gia đình "were MOVED to a town forty miles downstream".
 S Buộc phải dời đi: displaced, đáp án A.
-B Infiltrate = thâm nhập lén lút.
+B Infiltrate = thâm nhập lén lút. Hồ nước không lẻn vào gia đình nào.
 C Employ = thuê làm. Công trình lớn hay thuê người, nhưng ở đây họ mất làng. Đáp án á quân.
 D Enclose = bao quanh, mà họ bị chuyển đi.
 M Mệnh đề most of whom were moved chính là lời giải thích từ cần điền. Displace dùng cho người mất nơi ở vì chiến tranh, công trình, thiên tai.
@@ -281,9 +281,9 @@ M Mệnh đề most of whom were moved chính là lời giải thích từ cần
 S "YEAR BY YEAR", cây kế trước, bạch dương sau.
 S Cuối cùng chỉ còn một cái cổng: rừng chiếm dần ruộng.
 S Lấn từng bước: encroached, đáp án D.
-A Retreat = rút lui, ngược chiều.
+A Retreat = rút lui. Cây mọc tới khi ruộng chỉ còn cái cổng, tức là rừng tiến lên.
 B Converge on = từ nhiều phía đổ về một chỗ. Một khu rừng lấn dần thì không phải. Đáp án á quân.
-C Reflect on = suy ngẫm về.
+C Reflect on = suy ngẫm về. Khu rừng không suy nghĩ về ruộng.
 M Encroach on: lấn từ từ vào chỗ của kẻ khác. Cả bốn từ đều đi với on, nên xét cảnh: chậm, từng bước.
 
 @v2.33 c51330
@@ -291,7 +291,7 @@ S Muỗi sinh nhanh trong nước ẤM, vậy xuân LẠNH thì chậm lại.
 S "THOUGH it seldom PREVENTS an outbreak altogether": không chặn hẳn, chỉ kìm.
 S Check = kìm hãm: đáp án B.
 A Monitor = theo dõi. Nó trùng với nghĩa quen của check là kiểm tra, nhưng mùa xuân không theo dõi ai. Đáp án á quân.
-C Register = ghi nhận.
+C Register = ghi nhận. Mùa xuân tác động lên đàn muỗi, không ghi chép số muỗi.
 D Foster = nuôi dưỡng, ngược với trời lạnh.
 M Từ quen mang nghĩa lạ: check the growth, keep in check = kìm lại. Gặp từ quá dễ trong câu khó thì nghĩ tới nghĩa thứ hai.
 
@@ -327,7 +327,7 @@ S Phe BÊNH ông nói lá thư có ích cho ông, "SINCE it shows that he ordere
 S Câu sau nhắc lại ý ấy: "declare a man BLAMELESS".
 S Giải tội cho ông: exculpates, đáp án B.
 A Implicate = cho thấy có dính líu, là lời của phe buộc tội.
-C Circumscribe = giới hạn phạm vi.
+C Circumscribe = giới hạn phạm vi. Câu hỏi ở đây là ông có lỗi hay không.
 D Antagonize = làm cho thù ghét. Đáp án á quân vì cuộc tranh cãi căng, nhưng lá thư không chọc giận ông.
 M Gốc culp = lỗi: culprit, culpable, exculpate. Câu SAU hay nói lại từ khó bằng chữ dễ, ở đây là blameless.
 
@@ -337,7 +337,7 @@ S "Though not one its authors FORESAW": một điều kéo theo không ai ngờ.
 S Hệ quả đi kèm: corollary, đáp án A.
 B Precondition = điều kiện cần có trước, mà việc đóng cửa đến SAU. Đáp án á quân nếu lẫn chiều thời gian.
 C Repudiation = sự bác bỏ. Kế hoạch vẫn thành công.
-D Semblance = vẻ ngoài.
+D Semblance = vẻ ngoài. Kế hoạch thành công thật, không phải chỉ có vẻ.
 M Corollary of X = điều tự nhiên theo sau X. Kiểm bằng thứ tự: X trước, nó sau.
 
 @v2.39 8d86ad

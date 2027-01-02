@@ -47,7 +47,7 @@ M Câu cấu trúc có dạng "X and then Y". Kiểm Y ở câu CUỐI bài trư
 S Text 1: viết tay giúp nhớ vì CHẬM, buộc phải chọn điều quan trọng.
 S Text 2: người gõ máy mà được dặn tóm tắt thì nhớ gần bằng. "What helps... is the CHOOSING, WHATEVER TOOL is used".
 S Đồng ý chọn lọc có ích, không đồng ý rằng phải viết tay: đáp án C.
-A Text 2 không khen chép được nhiều.
+A Chép được nhiều chữ hơn không được Text 2 khen. Bài chỉ khen việc chọn lọc.
 B Bài giảng dài hay ngắn không được nhắc.
 D Text 2 không nghi kết quả của Text 1, chỉ giải thích nó kỹ hơn. Đáp án á quân nếu nghĩ hai bài phải cãi nhau hoàn toàn.
 M Dạng agreeing... but denying: tìm phần CHUNG (choosing) và phần RẼ (handwriting). Hai vế đều phải có trong Text 2.
@@ -58,7 +58,7 @@ S Text 2: màu chỉ còn ở nơi không có gió và nắng. Tranh ở chỗ k
 S Chỗ còn giữ được không phải là chỗ người ta chọn vẽ: đáp án B.
 A Text 1 không nhắc tranh trên vách đá. Chính Text 2 mới nhắc. Đáp án á quân.
 C Không ai nói hang từng có ánh sáng.
-D Cách pha màu không được bàn.
+D Text 2 nói màu CÒN hay mất, không nói người xưa pha màu thế nào.
 M Cùng họ với bài máy bay trở về: cái ta THẤY chỉ là cái còn sót. Mistakes X for Y = tưởng X chính là Y.
 
 @b1.8 85c8c1
@@ -174,7 +174,7 @@ S Sổ thuế 1790 không có tiệm bánh nào, nhưng thư cùng năm khen bá
 S Chìa khóa: bánh bán từ NHÀ RIÊNG "was EXEMPT from the tax".
 S Có bánh mà không có trong sổ, vậy họ bán tại nhà: đáp án D.
 A Được miễn thì đâu có khoản nào để trốn. Đáp án á quân nếu bỏ sót câu miễn thuế.
-B Cùng năm ấy bánh vẫn được bán.
+B Thư khen bánh được viết CÙNG năm 1790, nên bánh vẫn đang được bán.
 C Du khách viết thư khen, không có nghĩa họ là khách chính.
 M Chữ since ngay trước chỗ trống đưa quy tắc để dùng. Kết luận phải dùng đúng quy tắc đó.
 
@@ -191,7 +191,7 @@ M "May therefore indicate ONLY that ___": kết luận phải HẸP hơn điều
 S Khách tự chấm hiểu khóa kéo rất tốt. Sau khi VIẾT lời giải thích thì tự hạ điểm.
 S Nhóm chỉ ngồi NGHĨ thì không đổi điểm.
 S Phải thử giải thích mới thấy mình hiểu tới đâu: đáp án B.
-A Không có vật lạ nào để so.
+A Cả hai nhóm đều được hỏi về khóa kéo, một vật quen, nên không có vật lạ để so.
 C Nhóm có thời gian suy nghĩ lại chẳng khiêm tốn hơn. Đáp án á quân, và chính nhóm ấy bác nó.
 D Nhóm ngồi nghĩ cũng được hỏi hai lần mà không đổi.
 M Nhóm đối chứng có đó để LOẠI bớt đáp án. Với từng đáp án, hỏi: nhóm đối chứng có khớp không?
@@ -218,7 +218,7 @@ M Accordingly, thus, hence, therefore là một nhóm. Xét đúng hai câu kề
 S Câu trước KHEN nồi đồng: nóng nhanh, đều.
 S Câu sau nêu điều BẤT TIỆN: phản ứng với đồ chua.
 S Hai mặt của một thứ: On the other hand, đáp án B.
-A Similarly cần hai ý cùng chiều.
+A Similarly cần hai ý cùng chiều, mà một bên khen, một bên chê.
 C Phản ứng với axit không phải vì nóng nhanh. Đáp án á quân vì câu sau có chữ so, nhưng chữ ấy nối bên trong câu.
 D In other words nói lại ý cũ, mà đây là ý mới.
 M Khen rồi chê, lợi rồi hại: on the other hand, however. Chữ so nằm bên trong câu sau không quyết định từ nối ở đầu câu.
@@ -229,7 +229,7 @@ S Câu sau: điều ông thật sự nói là ta không có cách nào BIẾT.
 S Gạt một ý, thay ý khác: Rather, đáp án C.
 A Consequently: ý thật không phải hệ quả của việc không nói ý kia.
 B Moreover thêm vào, trong khi đây là thay thế. Đáp án á quân.
-D Likewise cần hai điều giống nhau.
+D Likewise cần hai điều giống nhau, mà điều ông nói khác hẳn điều bị gán cho ông.
 M Did not X. Rather, Y. = không phải X mà là Y. Câu trước có not và câu sau cùng chủ ngữ thì nghĩ tới rather, instead.
 
 @b1.27 dac42a
@@ -256,7 +256,7 @@ S Cách: cuộn thành quả cầu gọi là tun, chịu được nhiều năm k
 S Đáp án A có điều kiện và cách làm.
 B Nói sống được nhiều năm, không nói nhờ đâu, lại thêm một so sánh ghi chú không có.
 C Kể lúc nước TRỞ LẠI, chưa nói lúc khô. Đáp án á quân.
-D Chỉ giới thiệu con vật.
+D Chỉ giới thiệu con vật là gì, không có cách nào để sống qua lúc khô.
 M How thì tìm động từ chỉ việc nó làm (curls). Cẩn thận thông tin KHÔNG có trong ghi chú: thấy là loại.
 
 @b1.30 9e7252
@@ -273,7 +273,7 @@ S Hai điều kiện: điểm GIỐNG, và người nghe ĐÃ BIẾT hai loài.
 S Giống: cùng phồng lên sau mưa. Đã biết thì khỏi giới thiệu lại.
 S "LIKE the baobab's trunk...": đáp án D.
 A Chỉ nói saguaro, lại thêm chữ roots mà ghi chú không có.
-B Whereas nêu điểm khác.
+B Whereas nêu chỗ KHÁC nhau, mà mục tiêu hỏi chỗ giống.
 C Có điểm giống là trữ nước, nhưng giải thích lại từng loài là gì, sống ở đâu. Đáp án á quân.
 M Người nghe already familiar: loại câu có phần định nghĩa. Người nghe unfamiliar: ngược lại, chọn câu có định nghĩa.
 
@@ -283,5 +283,5 @@ S Không mất: có gia đình đang trồng trọt ở đó. Không phải ngư
 S Đáp án C đặt cả hai cạnh chuyến đi của Bingham.
 A Nói báo chí biết từ 1911, gần như kể lại lời cũ.
 B Có một bằng chứng hay, nhưng không nhắc Bingham nên người đọc không biết nó bác điều gì. Đáp án á quân.
-D Nhắc lại đúng lời cần bác.
+D Kể lại đúng lời cần bác, tức là ủng hộ nó.
 M Challenge a claim: câu đúng cho thấy claim sai ở chữ NÀO. Ở đây cả discovered lẫn lost đều đổ.

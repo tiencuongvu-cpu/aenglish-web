@@ -75,7 +75,7 @@ K Mỗi dòng cho một triệu chứng. Đáp án phải gom được cả dòn
 P Archaeologists used to picture the moving of the great stone statues of Easter Island as an act of madness. The islanders, it was said, had cut down their last trees to make rollers, and so had ruined themselves for the sake of their idols. Then a team took a copy of a statue, tied ropes to its head, and had three groups of people pull in turn. The statue rocked from side to side and walked forward down the road. Eighteen people moved it, and not one tree was needed. The island did lose its forest. But the statues may have been accused of the crime only because nobody had tried the experiment.
 Q Which choice best states the main idea of the text?
 + A demonstration that the statues could be moved without wood weakens the claim that they were the cause of the loss of the forest.
-- A demonstration that the statues could be moved without wood proves that the island never had a forest. || "The island did lose its forest."
+- A demonstration that the statues could be moved without wood proves that the island never had a forest for its people to lose. || "The island did lose its forest."
 - The islanders moved their statues with ropes because they had already cut down all of their trees. || Không nói họ dùng dây vì hết cây; đoạn bác mối liên hệ ấy.
 - The islanders ruined themselves by using too many people to move statues that had little value. || Chỉ cần mười tám người.
 E Thí nghiệm "walked forward... not one tree was needed" → lời buộc tội các bức tượng làm mất rừng YẾU đi.

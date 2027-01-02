@@ -147,9 +147,9 @@ P The gardener's rule was that nothing should be watered that could be left ____
 - alone. That || "That nothing... should be pitied, and that nothing... planted again" đứng riêng là câu cụt.
 E Chuỗi ba vế song song: "that nothing should be watered..., that nothing... should be pitied, and that nothing... should be planted again". Cùng một loại dấu: phẩy.
 #FSS X
-P What the inspectors discovered behind the wall of the old mill, after the plaster had been removed and the dust had been allowed to settle, ______ three hundred pairs of children's shoes, none of them matching, arranged by size along a shelf that ran the length of the building.
+P What the inspectors discovered behind the wall of the old mill, after the plaster had been removed and the dust had been allowed to settle, ______ a collection of three hundred pairs of children's shoes, none of them matching, arranged by size along a shelf that ran the length of the building.
 + was
-- were || Chủ ngữ là mệnh đề "What the inspectors discovered", tính là số ít; "shoes" là bổ ngữ.
+- were || Chủ ngữ là mệnh đề "What the inspectors discovered", tính là số ít, và "a collection" ở phía sau cũng là số ít; "shoes" đứng gần đó không phải chủ ngữ.
 - being || Không phải động từ chính.
 - have been || Số nhiều, và thì không hợp với "discovered".
 E Mệnh đề "What..." làm chủ ngữ đi với động từ số ít: was.

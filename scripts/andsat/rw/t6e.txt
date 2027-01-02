@@ -75,7 +75,7 @@ Q Based on the text, what is true about Marilla?
 - She worries that Anne loves Matthew more than she loves her. || Không có so sánh hay ghen tị.
 E "Nature and habit had willed it otherwise": bà không nói ra được, chỉ ôm chặt Anne.
 #COT E
-P Before then, riders had to share the road with buses and trucks, and many people left their bicycles at home. Last year, a city painted bicycle lanes along twelve of its busiest streets. A city council member says that the new bicycle lanes have made riding in the city safer.
+P Last year, a city painted bicycle lanes along twelve of its busiest streets. Before then, riders had to share the road with buses and trucks, and many people left their bicycles at home. A city council member says that the new bicycle lanes have made riding in the city safer.
 Q Which finding, if true, would most directly support the council member's statement?
 + The number of injuries for every thousand bicycle trips has fallen by half since the lanes were added.
 - The number of shops that sell bicycles in the city has almost doubled since the new lanes were added. || Nhiều cửa hàng không có nghĩa là an toàn hơn.
@@ -98,7 +98,7 @@ R January|2|24
 R April|13|25
 R July|29|26
 R October|15|25
-P She has lived all her life in a place where a coat and an umbrella are seldom needed. A student is choosing between two cities for a year of study. She dislikes large changes in the weather, so she prefers City B, where the average high temperature ______
+P A student is choosing between two cities for a year of study. She has lived all her life in a place where a coat is seldom needed. She dislikes large changes in the weather, so she prefers City B, where the average high temperature ______
 Q Which choice most effectively uses data from the graph to complete the text?
 + stays between 24°C and 26°C in all four of the months shown.
 - is 26°C in July, which is lower than the high in City A that month. || Chỉ nói một tháng, không cho thấy sự ổn định.

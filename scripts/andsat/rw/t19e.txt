@@ -211,5 +211,5 @@ Q The student wants to explain how Goldman got customers to use shopping carts. 
 + When customers did not want to use his shopping carts, Goldman hired people to shop with them, and customers who saw this began to use the carts too.
 - Sylvan Goldman, who owned grocery stores in Oklahoma, put the first shopping carts in his stores in 1937. || Nói về lúc ra đời, không nói cách thuyết phục khách.
 - Although customers did not want to use shopping carts at first, they later began to use them in Goldman's stores. || Có kết quả nhưng thiếu cách làm.
-- In 1937, Goldman hired people to work in his grocery stores in Oklahoma, where customers used shopping carts. || Không nói họ được thuê để làm gì.
+- In 1937, Goldman hired people to walk around his grocery stores in Oklahoma, which had just become the first stores with shopping carts for customers. || Không nói họ được thuê để làm gì.
 E "how": thuê người đẩy xe đi mua hàng cho khách thấy và làm theo.

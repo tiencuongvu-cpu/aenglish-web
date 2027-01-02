@@ -55,7 +55,7 @@ P2 A tax changes what people buy, but it may also change where they buy it. Afte
 Q Based on the texts, how would the author of Text 2 most likely characterize Hallam's conclusion?
 + As drawn from sales in an area too small to show how much sugar the people of Marlow consumed
 - As correct about Marlow but not about the towns just beyond its border || Text 2 nghi chính con số về người Marlow, vì họ mua ở nơi khác.
-- As based on a figure for sales in Marlow that later proved to be too high || Text 2 không nói con số 30% sai, chỉ nói nó dừng ở ranh giới thành phố.
+- As based on a figure for the fall in sales within Marlow that later proved to be much too high || Text 2 không nói con số 30% sai, chỉ nói nó dừng ở ranh giới thành phố.
 - As mistaken in supposing that a tax can affect the choices that people make || Text 2 mở đầu bằng việc công nhận thuế thay đổi cái người ta mua.
 E "a figure that stops at the city limits cannot tell us": dữ liệu quá hẹp để kết luận về lượng đường tiêu thụ.
 #CID H

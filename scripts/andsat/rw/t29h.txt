@@ -238,6 +238,6 @@ Q The student wants to argue that the circle made the crossing safer although ac
 + There were 34 accidents in the three years after the circle was built and 31 in the three years before, but the later ones, which took place at lower speeds, left nobody badly hurt.
 - There were 31 accidents in the three years before the circle was built, and 4 people were badly hurt, since cars had often crossed at 60 kilometers an hour or more. || Chỉ nói giai đoạn TRƯỚC.
 - Cars enter the circle at about 25 kilometers an hour, while they had often crossed at 60 or more before the stop signs were replaced in 2015. || Nói tốc độ, không nói tai nạn hay người bị thương.
-- After the circle was built, nobody was badly hurt at the crossing in three years, although 4 people had been badly hurt there in the three years before. || Có phần an toàn hơn nhưng bỏ mất việc số tai nạn KHÔNG giảm.
+- After the circle was built in 2015, nobody was badly hurt at the crossing in three years, although 4 people had been badly hurt there in the three years before, when cars often crossed at high speed. || Có phần an toàn hơn nhưng bỏ mất việc số tai nạn KHÔNG giảm.
 E Cần cả hai vế: tai nạn không ít đi (34 so với 31) và không ai bị thương nặng (so với trước), nhờ chạy chậm.
 K Chữ "although" trong mục đích báo rằng đáp án phải THỪA NHẬN mặt bất lợi, không chỉ khoe mặt tốt.

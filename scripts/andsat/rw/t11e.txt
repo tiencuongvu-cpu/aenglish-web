@@ -75,7 +75,7 @@ Q Based on the text, why does the narrator try to appear strong?
 - He knows that no one in the town will believe he is innocent. || Ông nghĩ dễ chứng minh vô tội.
 E "That no physical debility might be construed into apprehension or conscious guilt": sợ người ta hiểu sự yếu ớt là có tội.
 #COT E
-P Young athletes often stay up late to study after a long practice. Basketball players must often decide in less than a second whether to pass or to shoot. A coach claims that her players make better decisions when they have slept at least eight hours.
+P Basketball players must often decide in less than a second whether to pass or to shoot. Many young players come to practice tired, because they stay up late to study. A coach claims that her players make better decisions when they have slept at least eight hours.
 Q Which finding, if true, would most directly support the coach's claim?
 + Players who had slept eight hours or more passed to an open teammate more often than players who had slept less.
 - Players who had slept eight hours or more arrived at practice later than the players who had slept less did. || Đến muộn không phải ra quyết định tốt.
@@ -127,12 +127,12 @@ P My cousin bakes the same cake for every birthday in the family. The recipe is 
 - old: || Hai chấm không đứng trước but.
 E Mệnh đề độc lập + , but + mệnh đề độc lập.
 #BOU E
-P Lake Baikal, the deepest lake in the ______ holds about a fifth of all the fresh water on Earth's surface. It is home to a seal that lives nowhere else. The water is so clear that a person in a boat can sometimes see a stone forty meters below.
+P Angel Falls in Venezuela, the highest waterfall in the ______ drops almost a kilometer from the top of a flat mountain. In the dry months, most of the water turns to mist before it reaches the ground. People who stand below feel it on their faces like light rain.
 + world,
-- world || Cụm chú thích mở bằng phẩy phải đóng.
-- world; || Chấm phẩy cắt chủ ngữ khỏi động từ holds.
-- world. || Tạo câu cụt.
-E "The deepest lake in the world" nằm giữa hai dấu phẩy.
+- world || "the highest waterfall in the world" mở bằng dấu phẩy sau "Venezuela" thì phải đóng bằng một dấu phẩy nữa.
+- world; || Chấm phẩy cắt chủ ngữ "Angel Falls" khỏi động từ "drops".
+- world. || Dấu chấm để lại một câu cụt: "Angel Falls in Venezuela, the highest waterfall in the world" chưa có động từ.
+E Bỏ phần chen ra, câu vẫn đủ: "Angel Falls in Venezuela drops almost a kilometer". Phần chen nằm giữa HAI dấu phẩy.
 #BOU M
 P The actor forgot his line and stood in silence for nearly a ______ the audience, thinking that the silence was part of the play, began to clap. He remembered the words at last, but he waited until the clapping had stopped before he said them.
 + minute;

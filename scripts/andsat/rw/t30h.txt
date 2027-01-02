@@ -223,7 +223,7 @@ N The second group gave higher speeds.
 N A week later, more people in the second group said that they had seen broken glass, and there was none in the film.
 Q The student wants to argue that the wording of a question can change what people remember, and not only how they answer it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + A week after they had been asked about cars that "smashed into" each other, people were more likely than others were to say that they had seen broken glass, which was not in the film.
-- People who had been asked about cars that "smashed into" each other gave higher speeds than people who had been asked about cars that "hit" each other. || Cho thấy câu TRẢ LỜI đổi ngay lúc đó, chưa phải trí nhớ.
+- People who had been asked about cars that "smashed into" each other gave higher speeds than people who had been asked about cars that "hit" each other, although both groups had seen the same film. || Cho thấy câu TRẢ LỜI đổi ngay lúc đó, chưa phải trí nhớ.
 - Elizabeth Loftus showed people a film of a car accident and asked them, in two different ways, how fast the cars had been going. || Chỉ tả cách làm, không có kết quả.
 - There was no broken glass in the film of a car accident that Elizabeth Loftus showed, although some people said a week later that they had seen it. || Có ký ức sai nhưng không nối với CÁCH HỎI.
 E "what people remember": một tuần sau nhớ ra kính vỡ không có thật, nhiều hơn ở nhóm nghe "smashed into".
@@ -238,6 +238,6 @@ Q The student wants to argue that the shorter day did not end because workers ha
 + Most of the workers whose day was cut to six hours in the 1930s said that they liked it, and it was the company's new managers who returned them to eight hours after the war.
 - In the 1930s, the company gave its workers a six-hour day, paid them somewhat more for each hour, and hired more people. || Tả chính sách, không nói công nhân nghĩ gì hay vì sao nó chấm dứt.
 - After the war, the company's new managers returned the workers, who had been paid somewhat more for each hour, to an eight-hour day. || Có việc chấm dứt, thiếu ý kiến của công nhân.
-- A survey found that most of the workers liked the shorter day, for which they were paid somewhat more for each hour than they had been before. || Có ý kiến công nhân, thiếu việc AI chấm dứt nó.
+- A survey found that most of the workers liked the shorter day, for which the company paid them somewhat more for each hour and during which it was able to hire more people. || Có ý kiến công nhân, thiếu việc AI chấm dứt nó.
 E Cần hai mảnh: công nhân thích (khảo sát), và công ty là bên đổi lại.
 K Muốn bác "vì công nhân không thích", phải đưa bằng chứng họ THÍCH và chỉ ra bên khác quyết định.

@@ -1,0 +1,234 @@
+#WIC E
+P With most cameras that used film, people had to wait days to see their pictures, because the film was sent away to be developed. In 1948 a camera went on sale that did the work by itself. It pushed out a sheet of paper, and about a minute later the photograph could be seen. Edwin Land said that he had begun to think about such a camera on a holiday, when his small daughter asked him why she could not see her picture ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ right away
+- from a distance || Không có chi tiết nào về khoảng cách khi xem ảnh.
+- in color || Đoạn không nói về màu; điều được so là thời gian chờ.
+- by herself || Cô bé hỏi vì sao không được xem, không hỏi vì sao phải xem cùng người khác.
+E Máy cũ phải đợi nhiều ngày, máy mới khoảng một phút → câu hỏi của cô bé là vì sao không xem được NGAY → "right away".
+#WIC E
+P Couples who visited Paris used to write their names on a padlock, close it on the rail of a footbridge, and throw the key into the river. One lock weighs very little. After some years there were hundreds of thousands of them, and in 2014 a piece of the rail broke under the ______ and fell. The city took the locks away and put up panels of glass, to which nothing can be fastened.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ load
+- lock || Một ổ khóa "weighs very little"; lan can gãy vì có hàng trăm nghìn ổ.
+- river || Lan can ở trên sông, không ở dưới sông.
+- glass || Kính được lắp SAU khi lan can gãy.
+E Một ổ thì nhẹ, hàng trăm nghìn ổ thì rất nặng → lan can gãy dưới sức nặng ấy → "load".
+#WIC M
+P By the 1990s every office had a fax machine, and today most people have not sent a fax in years. Yet in some hospitals and courts the machines are still in use. The people who work there know that e-mail is faster. But their rules were written at a time when a faxed signature was accepted and a typed one was not, and no one has changed them. The fax has survived in such places not because it is liked but because it is ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ required
+- admired || "Not because it is liked" đã loại ý được yêu thích.
+- faster || Ngược: "e-mail is faster".
+- forgotten || Máy vẫn được dùng hằng ngày, không bị quên.
+E Quy định cũ chỉ chấp nhận chữ ký qua fax và chưa ai sửa → dùng vì bị bắt buộc → "required".
+#WIC M
+P A table of contents seems to do no more than list what is in a book. But the writer has chosen what to call each chapter and what to put first, and a reader who runs a finger down the page learns what the writer thinks is important and how one thing leads to another. Many teachers tell students to read it before they read anything else. It is not merely a list; it is the book's argument in ______ form.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ condensed
+- corrected || Mục lục không sửa lỗi gì trong sách.
+- disguised || Nghe hợp vì lập luận không được nói thẳng, nhưng mục lục bày nó ra cho người đọc thấy, không giấu đi.
+- final || Đoạn nói đọc mục lục TRƯỚC tiên, không nói đó là bản sau cùng.
+E Một trang cho thấy cái gì quan trọng và ý nào dẫn tới ý nào → lập luận của cả cuốn sách được thu gọn → "condensed".
+#WIC M
+P To paint the word BOX on a crate, a worker cuts the letters out of a sheet of card and brushes paint through the holes. There is one difficulty. When an O is cut out, its middle falls out too, unless two thin strips of card are left to hold it. Where the strips were, the painted letter has gaps. Designers now print letters with such gaps on posters, because they like the look of them. On the crate, the gaps were ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ unavoidable
+- fashionable || Đó là chuyện của các tấm áp phích ngày nay, không phải của cái thùng.
+- invisible || Ngược: chữ sơn xong nhìn thấy rõ các khe hở.
+- mistaken || Người thợ chừa hai dải bìa có chủ ý để giữ phần giữa, không phải làm nhầm.
+E Không chừa dải bìa thì ruột chữ O rơi ra; có dải bìa thì có khe hở → khe hở là không tránh được → "unavoidable".
+#TSP M
+P The following text is from D. H. Lawrence's 1913 novel Sons and Lovers. A gin is a machine for lifting loads. Hell Row was a block of thatched, bulging cottages that stood by the brookside on Greenhill Lane. There lived the colliers who worked in the little gin-pits two fields away. The brook ran under the alder trees, scarcely soiled by these small mines, whose coal was drawn to the surface by donkeys that plodded wearily in a circle round a gin.
+Q Which choice best states the main purpose of the text?
++ To describe a place in the country where mining is carried on in a small way
+- To explain why the people of a country place gave up farming and became miners || Đoạn không nói họ từng làm ruộng hay vì sao họ đổi nghề.
+- To complain of the damage that mining has done to the brooks and the trees of a country place || Ngược: con suối "scarcely soiled" (hầu như không bị bẩn).
+- To show that the miners of a country place are treated worse than the donkeys they work with || Lừa được tả là mệt mỏi, nhưng không có sự so sánh nào với người thợ.
+E Nhà tranh bên suối, "little gin-pits", "small mines", lừa kéo than: một vùng quê có những mỏ nhỏ.
+#TSP M
+P For centuries, cheese was left to ripen in caves, and those who made it gave different reasons. Some said that the dark was good for it, and others that the rock gave it its taste. **Put a wet stone wall and a thermometer in a warehouse, and the same cheese can be made there.** A cave is cool and damp on every day of the year, and the molds that grow on a cheese need nothing else. Makers who have built such rooms say that their customers cannot taste the difference.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It casts doubt on the traditional explanations by showing that a cave is not necessary.
+- It repeats in simpler words the traditional explanations of why caves are good for cheese. || Ngược: kho hàng không có bóng tối hay loại đá đặc biệt, nên câu này phản bác hai lời giải thích.
+- It gives directions to readers who would like to make their own cheese in a cave at home. || Có dạng câu mệnh lệnh, nhưng mục đích là lập luận, không phải dạy làm phô mai.
+- It introduces the complaint of some customers about cheese that was not ripened in a cave. || Câu cuối nói khách không nhận ra khác biệt; không ai phàn nàn.
+E Hai lời giải thích cũ: bóng tối, đá. Câu in đậm: nhà kho cũng làm được. Câu sau cho biết điều thật sự cần: mát và ẩm.
+#CTC M
+P1 Old newspapers are a burden. They fill whole floors, and their paper turns brown and breaks when it is touched. Our library has now photographed every page on microfilm. A hundred years of the city's news fits in one drawer and will last for centuries. Since nothing in the papers has been lost, we have sent the bound volumes to be recycled.
+P2 I used the film in order to study how newspapers were illustrated around 1900. The words could be read. But the film is black and white, and the Sunday pages of those years were printed in red, yellow, and blue. Dark photographs had become black squares. One of the few sets of the real papers that were saved taught me more in an afternoon than the film had in a month.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that "nothing in the papers has been lost"?
++ By objecting that the film preserves the words of the papers but not their appearance
+- By objecting that the film will turn brown and break as quickly as the papers would have || Đó là điều Text 1 nói về giấy; Text 2 không nói phim có bền hay không.
+- By agreeing that the film is as useful as the papers were to people who study pictures || Ngược: tác giả nghiên cứu hình và thấy phim kém xa bản giấy.
+- By agreeing that the papers were not worth the space they filled in the city's library || Tác giả học được nhiều nhất từ bản giấy còn giữ lại.
+E Chữ đọc được, nhưng màu mất và ảnh tối thành ô đen → mất phần hình ảnh.
+#CID E
+P Most of the seats in a Roman amphitheater were reached through arches on the ground floor, and each arch had a number above it. A visitor carried a small token of bone or clay with the number of the arch, the row, and the seat. No one had to walk around the building to look for a place. It is thought that the Colosseum, which held about fifty thousand people, could be emptied in a quarter of an hour.
+Q According to the text, what did the token tell a visitor?
++ Where to enter the building and where to sit
+- How much had been paid for a seat in the building || Đoạn không nhắc tới giá tiền.
+- When the events in the building were going to start || Không có chi tiết nào về giờ giấc trên thẻ.
+- How many people the building was able to hold || Con số năm mươi nghìn là người viết cho biết, không ghi trên thẻ.
+E "The number of the arch, the row, and the seat": cửa vào, hàng, ghế.
+#CID M
+P The chamois, a goatlike animal of the Alps, can run down a slope on which a person could not stand. Its hoof is made of two different materials. The rim is hard and thin, and it bites into the smallest edge of rock. The sole inside the rim is soft, like rubber, and holds on to surfaces that are smooth. The two halves of the hoof can also spread apart, which makes the foot wider on snow.
+Q Which choice best states the main idea of the text?
++ The hoof of the chamois is made in such a way that it can hold on to several kinds of ground.
+- The chamois has to choose its path with care because its hoof is soft on the inside. || Phần mềm là một lợi thế: nó bám được mặt trơn.
+- The chamois runs faster on snow than on rock because its hoof can be spread apart. || Đoạn không so tốc độ trên tuyết với trên đá.
+- The hoof of the chamois is harder than the hooves of other goatlike animals are. || Không có con vật nào khác được đem ra so.
+E Vành cứng cho gờ đá, lòng mềm cho mặt trơn, hai nửa xòe ra cho tuyết: mỗi phần hợp với một loại mặt đất.
+#COT M
+P "The Ecchoing Green" is a 1789 poem by William Blake in which children play on the village green on a spring day. A student claims that in the poem, the sight of the children's games reminds older people of their own childhood.
+Q Which quotation from "The Ecchoing Green" most effectively illustrates the claim?
++ "They laugh at our play, / And soon they all say: / 'Such, such were the joys / When we all, girls & boys, / In our youth time were seen / On the Ecchoing Green.'"
+- "Old John, with white hair, / Does laugh away care, / Sitting under the oak, / Among the old folk." || Có người già đang vui, nhưng chưa nói họ nhớ lại tuổi nhỏ.
+- "The Sun does arise, / And make happy the skies; / The merry bells ring / To welcome the Spring" || Tả buổi sáng mùa xuân, không có người già hay ký ức.
+- "Till the little ones, weary, / No more can be merry; / The sun does descend, / And our sports have an end." || Nói về bọn trẻ lúc cuối ngày, không nói về người lớn tuổi.
+E Người già nhìn trẻ chơi ("laugh at our play") rồi nói "such were the joys... in our youth time": trò chơi gợi lại tuổi nhỏ của họ.
+#COT M
+P Children learn the names of the months sooner when the names are sung than when they are spoken. Some teachers suppose that children simply enjoy a song and pay more attention to it. Psychologist Tunde Adewale claims that what helps is rhythm: a beat tells the child how many syllables are still to come.
+Q Which finding, if true, would most directly support Adewale's claim?
++ Children who heard the names spoken in time to a drum learned them as quickly as children who heard them sung to the same beat.
+- Children who already liked to sing at home learned the names more quickly than children who seldom sang there. || Ủng hộ cách giải thích kia: thích hát thì chú ý hơn.
+- Children who heard the names sung by their own teacher learned them as quickly as children who heard a recording. || So người hát với bản ghi, cả hai đều có nhịp và có giai điệu.
+- Children who heard the names sung to a tune without a steady beat enjoyed it as much as children who heard a marching song. || Nói về việc thích hay không, không cho biết các em học nhanh ra sao.
+E Bỏ giai điệu, chỉ giữ nhịp trống, mà vẫn học nhanh bằng hát → nhịp mới là điều có ích.
+#COQ M
+P In some villages, everyone once baked in the same stone oven. It was heated only once a week, and what had to be baked at a high temperature went in first. A baker who uses such an oven today measured how it cools. Bread went in as soon as the fire was raked out. Custards, which burn above 120 degrees, had to wait until ______
+G line read
+T Temperature of the oven after the fire was raked out (degrees Celsius)
+R Hours|Temperature
+R 0|260
+R 2|200
+R 4|155
+R 6|120
+R 8|95
+Q Which choice most effectively uses data from the graph to complete the statement?
++ 6 hours after the fire was raked out.
+- 4 hours after the fire was raked out. || Lúc ấy lò còn 155 độ, trên mức làm cháy món trứng sữa.
+- 2 hours after the fire was raked out. || Lúc ấy lò còn 200 độ.
+- the oven had cooled to 95 degrees. || 95 độ thì an toàn, nhưng không phải đợi tới lúc đó: chỉ cháy khi TRÊN 120 độ.
+E "Burn above 120 degrees": phải đợi tới khi lò xuống còn 120 độ. Trên đồ thị, đó là giờ thứ 6.
+#INF M
+P The settlers who built log cabins on the American frontier owned few tools, and iron was scarce and expensive. They cut notches near the ends of the logs, so that each log locked into the one below it at the corner. The roof was held down with heavy poles, and even the door could be hung on strips of leather. A family with an ax and some neighbors could therefore build a house ______
+Q Which choice most logically completes the text?
++ without having to buy any nails.
+- without having to cut down any trees. || Nhà làm bằng thân cây; đoạn nói tới việc khắc các thân gỗ.
+- that was warmer than a house of stone. || Không có chi tiết nào về độ ấm hay về nhà đá.
+- that could be moved when they left. || Đoạn không nói tới việc tháo nhà mang đi.
+E Gỗ khóa vào nhau ở góc, mái giữ bằng cọc nặng, cửa treo bằng da → không chỗ nào cần sắt → không phải mua đinh.
+#INF M
+P Until the middle of the nineteenth century, few shops put prices on their goods. A customer asked, the clerk named a sum, the customer named a smaller one, and the two went on until they agreed. A clerk needed years to learn how high to begin and when to give in, and the owner paid him accordingly. A price tag ended the discussion. Besides saving the customer's time, then, it allowed the owner to ______
+Q Which choice most logically completes the text?
++ hire clerks who had little experience.
+- ask for more than his goods were worth. || Giá ghi sẵn thì ai cũng thấy; đoạn không nói giá cao lên.
+- learn which of his goods were popular. || Nhãn giá không cho biết món nào bán chạy.
+- teach his clerks how high they should begin. || Có giá cố định thì không còn ai phải học ra giá ban đầu.
+E Mặc cả cần nhiều năm học và lương cao; không mặc cả nữa → không cần người lành nghề → thuê được người ít kinh nghiệm.
+#BOU E
+P The minaret, the tall tower beside a mosque, was built so that a man could stand near the top and call the people to prayer. His voice carried farther from there than it would have from the ______ most mosques, the call now comes through a loudspeaker, and the stairs inside the tower are seldom climbed.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ street. In
+- street in || Hai câu đủ dính liền nhau, không có dấu ngăn.
+- street, in || Dấu phẩy một mình không nối được hai câu đủ.
+- street and in || Nối hai câu đủ bằng "and" cần dấu phẩy trước nó; ở đây còn làm câu đọc như "từ con phố và trong...".
+E "His voice carried farther..." và "In most mosques, the call now comes..." là hai câu đủ → dấu chấm.
+#BOU M
+P Before envelopes had glue on them, a letter was folded and closed with a drop of hot wax, into which the writer pressed a ring. The wax held the paper ______ it also told the reader something that glue cannot. If the seal was broken, somebody else had seen the letter first.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ shut, but
+- shut but, || Dấu phẩy phải đứng trước "but", không phải sau "but".
+- shut, moreover, || "Moreover" là trạng từ, không nối được hai câu đủ chỉ với dấu phẩy.
+- shut || Hai câu đủ dính liền nhau, không có gì nối.
+E "The wax held the paper shut" và "it also told the reader something..." là hai câu đủ → dấu phẩy + "but".
+#BOU M
+P The leek is one of the national signs of Wales, and on the first of March, Saint David's Day, many people wear one on their coats. According to an old ______ soldiers once put leeks in their hats before a battle so that they could tell their friends from their enemies. Whether this ever happened is not known.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ story, Welsh
+- story Welsh || Cụm mở đầu "According to an old story" cần dấu phẩy ngăn với chủ ngữ.
+- story; Welsh || Trước dấu chấm phẩy phải là câu đủ, mà "According to an old story" chỉ là cụm mở đầu.
+- story. Welsh || "According to an old story" không đứng riêng thành câu được.
+E Cụm mở đầu + dấu phẩy + câu đủ "Welsh soldiers once put leeks in their hats".
+#BOU M
+P A triptych is a painting in three parts, joined by hinges so that the two outer parts fold over the one in the middle. Many were made for churches. On ordinary days they were kept closed, and people saw only the backs of the outer ______ were painted in gray to look like stone. On feast days the triptych was opened, and the church was suddenly full of color.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ panels, which often
+- panels, they often || "they often were painted..." là câu đủ, không nối được bằng dấu phẩy.
+- panels, often || "often were painted" không có chủ ngữ và không có từ nối với câu trước.
+- panels. Which often || Mệnh đề "which often were painted..." không đứng riêng thành câu được.
+E "which often were painted in gray to look like stone" bổ sung cho "the outer panels" → nối bằng dấu phẩy.
+#FSS E
+P The American mink is a small, dark hunter that is as much at home in the water as on land. Its thick fur, which is covered with oil, keeps its skin dry while it swims. Each mink lives alone along its own stretch of river, and the animal ______ the edges of this territory with a strong smell that other minks understand.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ marks
+- mark || Chủ ngữ "the animal" số ít.
+- marking || Sau ", and the animal" cần một động từ được chia.
+- have marked || "Have" đi với chủ ngữ số nhiều; "the animal" là số ít.
+E Chủ ngữ "the animal" số ít, việc thường xảy ra → "marks".
+#FSS M
+P A stick of pastel is almost pure color, held together with as little glue as possible. A drawing that is made with it is therefore very bright, but the color lies on the paper like dust. It can be brushed away by a sleeve. Owners who want ______ pastels to last hang them behind glass, and museums move such drawings as seldom as they can.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ their
+- its || "Owners" số nhiều, không dùng "its".
+- there || "There" chỉ nơi chốn, không chỉ sở hữu.
+- they're || "They're" là "they are", không phải từ sở hữu.
+E Pastel của "Owners" (số nhiều) → tính từ sở hữu "their".
+#FSS M
+P In the 1930s the largest passenger planes in the world took off from water. Few cities had runways long enough for such heavy machines, but every port had a harbor. During World War II, long runways were built on every continent for bombers. When the war ended, airlines found that they no longer ______ planes that were able to float, and the great seaplanes disappeared within a few years.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ needed
+- need || Hiện tại không hợp với "found", "ended" và "disappeared".
+- will need || Tương lai không hợp với câu chuyện đã kết thúc.
+- needing || Sau "that they no longer" cần động từ được chia.
+E "When the war ended, airlines found that they..." → chuyện quá khứ → "needed".
+#TRA M
+P In the evenings of the 1890s, people gathered in the park around a bandstand, a round platform with a roof, to hear marches and waltzes. There was nowhere else to hear music without paying. Radio and records brought music into every home. ______ the crowds grew smaller, and by 1950 many bandstands had been pulled down or were used to store chairs.
+Q Which choice completes the text with the most logical transition?
++ As a result,
+- On the contrary, || Nhạc có ở nhà thì ít người ra công viên hơn: câu sau hợp với câu trước, không trái.
+- For example, || "The crowds grew smaller" là hậu quả, không phải ví dụ của việc nhạc vào từng nhà.
+- To begin with, || Không có danh sách lý do nào được mở ra ở đây.
+E Trước kia chỉ ở công viên mới có nhạc miễn phí; nay ở nhà cũng có → người nghe ít dần → "As a result".
+#TRA M
+P Wax builds up in the ear of a great whale all through its life, and since a whale has no finger to clean it out, the plug may grow as long as a pencil. It forms in light and dark layers, as the seasons change, and these can be counted like the rings of a tree. ______ each layer holds traces of what was in the animal's blood at the time, so a single plug tells not only how long a whale lived but also when it was under stress.
+Q Which choice completes the text with the most logical transition?
++ What is more,
+- Even so, || Câu sau không trái với việc đếm được các lớp mà thêm một điều lợi nữa.
+- In short, || Dấu vết trong máu là thông tin MỚI, không phải tóm tắt.
+- In contrast, || Hai điều cùng cho thấy giá trị của nút ráy tai, không đối lập.
+E Điều một: đếm lớp để biết tuổi. Điều hai, thêm vào: mỗi lớp còn giữ dấu vết trong máu ("not only... but also") → "What is more".
+#TRA M
+P A madrigal is a song for several voices, without instruments, in which each singer has a different part. In London around 1600, printers sold madrigals as sets of small books. There was no book that showed the whole song. ______ each book held the notes of only one voice, and five friends who wanted to sing after dinner needed five books and one another.
+Q Which choice completes the text with the most logical transition?
++ Rather,
+- Nevertheless, || Câu sau không trái với "no book that showed the whole song" mà cho biết sự thật là gì.
+- As a result, || Mỗi cuốn một bè không phải hậu quả của việc thiếu cuốn đầy đủ; nó là cách nói rõ cùng sự việc.
+- Later, || Không có bước thời gian nào: cả hai câu nói về cùng một bộ sách.
+E Không có cuốn nào đủ cả bài; đúng ra là mỗi cuốn một bè → "Rather" (mà là).
+#SYN M
+N In eighteenth-century Britain, local trusts were allowed to improve roads and to charge tolls for using them.
+N A road of this kind was called a turnpike.
+N In 1750 the journey from London to Edinburgh took about ten days by coach.
+N By 1830 it took about two days.
+N Travelers complained of having to stop and pay at so many gates.
+Q The student wants to present an advantage and a disadvantage of turnpikes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Turnpikes helped to shorten the coach journey from London to Edinburgh from about ten days to about two, but travelers had to stop and pay at many gates.
+- Turnpikes were roads that local trusts had improved, and a coach that used them in 1830 went from London to Edinburgh in about two days, not ten as in 1750. || Chỉ có mặt lợi (nhanh hơn), thiếu mặt hại.
+- Local trusts were allowed to improve roads in eighteenth-century Britain and to charge tolls, and travelers complained of having to stop at so many gates. || Chỉ có mặt hại, không nói lợi ích gì.
+- In eighteenth-century Britain a road was called a turnpike if it was looked after by a local trust that was allowed to charge tolls to those who used it. || Chỉ là định nghĩa, không có lợi hay hại.
+E Cần cả hai: lợi (mười ngày còn hai ngày) và hại (phải dừng trả tiền ở nhiều cổng), nối bằng "but".
+#SYN M
+N A plane that flies faster than sound makes a loud noise called a sonic boom.
+N The boom is heard on the ground along the whole path of the plane.
+N In 1964 the American government had planes fly over Oklahoma City faster than sound several times a day for six months.
+N Thousands of people complained.
+N In 1973 the United States banned ordinary planes from flying faster than sound over land.
+N The Concorde flew faster than sound only over the sea.
+Q The student wants to explain why the United States banned ordinary planes from flying faster than sound over land. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A plane that flies faster than sound makes a loud boom along its whole path, and when such flights were tried over Oklahoma City, thousands of people complained.
+- In 1973 the United States banned ordinary planes from flying faster than sound over land, and the Concorde, for that reason, flew at such a speed only over the sea. || Nói lệnh cấm dẫn tới điều gì, không nói vì sao có lệnh cấm.
+- In 1964 the American government had planes fly over Oklahoma City several times a day for six months, and they flew faster than sound each time. || Có cuộc thử nhưng thiếu kết quả: người dân phàn nàn.
+- A plane that flies faster than sound makes a noise that is called a sonic boom, and it can be heard along the whole path of the plane, on land or at sea. || Tả tiếng nổ nhưng không cho biết nó làm phiền ai.
+E Lý do cần: tiếng nổ nghe suốt đường bay + người dưới đất không chịu được ("thousands... complained").

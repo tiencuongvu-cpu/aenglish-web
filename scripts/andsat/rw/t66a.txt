@@ -1,0 +1,247 @@
+#WIC H
+P Armed with a phrase book, a traveler can walk into a station in Lisbon and ask, with a fair accent, when the last train leaves. The clerk, pleased to be addressed in his own language, tells him. He tells him quickly, and adds something about a strike. No phrase book has a page for this. It supplies the traveler with every question and leaves him to face the answers alone. The conversations for which it prepares him are oddly ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ one-sided
+- repetitive || Không có chi tiết nào cho thấy câu nào bị lặp lại.
+- informal || Đoạn không bàn người khách nói trang trọng hay thân mật.
+- unfriendly || Ngược: người bán vé còn "pleased to be addressed in his own language".
+E Sách dạy hỏi mà không dạy hiểu câu trả lời → nó chỉ chuẩn bị cho một phía của cuộc nói chuyện → "one-sided".
+#WIC H
+P Large newspapers write the obituaries of famous people long before they are needed, and a reporter is sometimes sent to interview the subject of one. This calls for tact. The reporter explains that the paper is "bringing its biographical material up to date." Statesmen of ninety, who know very well what a paper is, tend to smile at this and then to correct the dates. No one is misled by the ______, and no one would think of doing without it.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ euphemism
+- accusation || Phóng viên không buộc tội ai.
+- omission || Nghe hợp vì có điều không được nói ra, nhưng "doing without it" nói về CÂU NÓI khéo đang được dùng, không phải về chỗ bỏ trống.
+- correction || Người được phỏng vấn mới là người sửa ngày tháng.
+E "Bringing its biographical material up to date" là cách nói khéo cho "viết sẵn cáo phó của ông" → "euphemism" (nói giảm, nói tránh).
+#WIC X
+P Most of the books that copyright still protects cannot be bought anywhere. Their owners do not expect to sell enough copies to pay the printer, and nobody else is allowed to try. When the protection ends, the books come back. One study of a large online shop found more new editions of books from the 1880s than of books from the 1980s. A right that was meant to let authors profit from their work serves, for the ordinary forgotten book, chiefly as a kind of ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ quarantine
+- incentive || Đó là điều luật MUỐN làm; đoạn cho thấy với sách bị quên thì chẳng ai có động lực in.
+- subsidy || Không ai được trả tiền thêm; chủ sách còn sợ lỗ tiền in.
+- verdict || Á quân: nghe như sách bị "kết án" là dở, nhưng bản quyền không đánh giá sách, nó chỉ giữ sách cách ly cho tới khi hết hạn.
+E Còn bản quyền thì không ai in được; hết hạn thì sách "come back" → bản quyền giữ sách tách khỏi người đọc một thời gian → "quarantine".
+K Ba dấu hiệu: bị tách ra, có thời hạn, rồi trở lại. Chỉ "quarantine" có đủ cả ba.
+#WIC X
+P Lemon juice makes a good invisible ink, and for a spy in wartime it was nearly useless by itself. A blank sheet of paper, sent through the mail to a friend, invites exactly the attention that it is supposed to escape. The secret lines were therefore written between the lines of an ordinary letter about the weather and an aunt's bad knee. The censor who read it had to become bored before he became curious. What protected the message was less the chemistry of the ink than the ______ of the aunt.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ tedium
+- discretion || Người dì chỉ là nhân vật trong thư; bà không giữ bí mật gì.
+- suffering || Cái đầu gối đau được nhắc tới để làm thư nhạt, không phải để gợi thương cảm.
+- absurdity || Chuyện kỳ quặc lại khiến người kiểm duyệt để ý, trái với điều cần.
+E Người kiểm duyệt phải thấy CHÁN trước khi thấy tò mò → thứ che chở là sự nhạt nhẽo của chuyện bà dì → "tedium".
+K "Had to become bored before he became curious" là câu chìa khóa. Từ cần tìm là tính chất gây ra sự chán.
+#WIC X
+P The forger hopes that nobody will ever know. The writer of a parody hopes that everybody will know by the second line, and will laugh. Somewhere between them stands the writer of pastiche, who adds a chapter to a dead novelist's book in the novelist's own voice and signs it with his own name. His readers know perfectly well whose work it is. They ask only to be allowed to forget it for an hour. His is the one kind of imposture that is wholly ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ consensual
+- unsuccessful || Người đọc quên được trong một giờ, tức là nó thành công.
+- humorous || Gây cười là việc của nhại (parody), không phải của pastiche.
+- anonymous || Ngược: ông "signs it with his own name".
+E Người đọc biết rõ mà vẫn xin được "quên đi trong một giờ": hai bên cùng đồng ý với sự giả vờ → "consensual".
+K Xếp ba loại theo một trục: ai biết, và họ có muốn không. Giả mạo: không biết. Nhại: biết và cười. Pastiche: biết và TỰ NGUYỆN tin.
+#TSP H
+P The following text is from Joseph Conrad's 1904 novel Nostromo. In the time of Spanish rule, and for many years afterwards, the town of Sulaco—the luxuriant beauty of the orange gardens bears witness to its antiquity—had never been commercially anything more important than a coasting port with a fairly large local trade in ox-hides and indigo. The clumsy deep-sea galleons of the conquerors that, needing a brisk gale to move at all, would lie becalmed, where your modern ship built on clipper lines forges ahead by the mere flapping of her sails, had been barred out of Sulaco by the prevailing calms of its vast gulf.
+Q Which choice best states the main purpose of the text?
++ To account for the modest place that a town long had in trade by describing the winds near it
+- To praise the sailors who first succeeded in bringing large ships into the gulf of a remote town || Không có thủy thủ nào được khen; thuyền lớn đã KHÔNG vào được.
+- To explain why the people of a town preferred to trade with their neighbors and not with Spain || Họ không chọn; tàu lớn không tới được vì lặng gió.
+- To argue that modern ships have taken away from a town the trade on which it had long depended || Tàu hiện đại được nhắc tới chỉ để so với thuyền cũ cần gió mạnh.
+E Câu đầu: cảng chỉ nhỏ. Câu sau cho lý do: vịnh lặng gió, thuyền lớn đời cũ không vào được.
+#TSP X
+P The palace of Ebla, in Syria, was burned by an enemy more than four thousand years ago. Everything in it that was made of wood or cloth was lost, and whatever was made of gold had probably been carried off already. The archaeologists who dug up its walls might be expected to have cursed the man who held the torch. **They have some reason to be grateful to him.** In 1975 they came upon a room in which thousands of tablets lay where the burning shelves had dropped them. The tablets recorded deliveries of wool and silver, and they were made of plain dried clay, which crumbles in time. These had not crumbled, because they had been through a fire.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It hints at a qualification of the expected view of the fire, which the rest of the text then explains.
+- It announces the discovery of evidence that the palace was not burned by an enemy of the city. || Không ai bác việc kẻ địch đốt cung điện; chính đám cháy ấy làm cứng các tấm đất sét.
+- It criticizes archaeologists for having taken more interest in gold than in deliveries of wool. || Người viết không chê ai; câu này chuẩn bị cho một phát hiện làm người ta nhìn đám cháy khác đi.
+- It suggests that the losses listed earlier in the text were later found to have been exaggerated. || Á quân: "grateful" nghe như mất ít hơn đã tưởng, nhưng gỗ và vải vẫn mất cả; điều mới là đám cháy cũng GIỮ LẠI được một thứ.
+E Đáng lẽ phải nguyền rủa kẻ đốt, mà lại có lý do biết ơn. Vì sao thì các câu sau mới nói: lửa đã nung cứng những tấm đất sét mà nếu không thì đã vụn.
+K Câu in đậm nói nửa chừng và khiến ta hỏi "vì sao?". Chức năng của nó là mở ra lời giải thích phía sau, không phải tự giải thích.
+#CTC X
+P1 The painted field guide belongs to a time when there was no better way to print a bird. A painter shows us his idea of a thrush; a camera shows us the thrush. Now that good photographs cost so little, I can think of no reason, except habit, why anyone who wants to know what a bird really looks like should carry a book of paintings into a wood.
+P2 My photograph of a thrush is accurate. It is an accurate record of one thrush, a rather thin one, on one wet morning, with the shadow of a leaf across the spots that I needed to count. The next thrush that I saw looked nothing like it. What I want in my pocket is not a bird but what all of these birds have in common, and nobody has ever photographed that.
+Q Based on the texts, how would the author of Text 2 most likely respond to the distinction in Text 1 between the painter's "idea of a thrush" and "the thrush"?
++ By accepting it and arguing that the idea is what a person who wishes to name a bird requires
+- By rejecting it on the ground that a photograph is no less the product of an idea than a painting is || Tác giả 2 nhận ảnh là "an accurate record", không nói ảnh cũng là một ý tưởng.
+- By accepting it but adding that a painter who works from photographs is able to show both of them at once || Text 2 không nhắc tới họa sĩ vẽ từ ảnh.
+- By rejecting it on the ground that the photographs in field guides are seldom taken in a good light || Á quân vì có ánh sáng xấu, bóng lá; nhưng cái chính là ảnh chỉ ghi MỘT con chim, dù chụp đẹp tới đâu.
+E "Not a bird but what all of these birds have in common": tác giả 2 đồng ý tranh là "ý niệm" về con chim, và cho rằng đó chính là thứ cần.
+K Cách phản bác tinh tế: nhận sự phân biệt của đối phương rồi đảo giá trị của nó. Đừng tự động chọn "rejecting".
+#CID H
+P The cowboy of the films rides through a country without fences, and for about twenty years there was such a man. After the Civil War, cattle that cost four dollars in Texas could be sold for forty in the North, and the nearest railroad was hundreds of miles away. Men were hired to walk the herds to it. Then the railroads reached Texas, and farmers closed the open land with barbed wire. By 1890 most cowboys who still had work were mending fences.
+Q According to the text, what made the long drives profitable?
++ Cattle were worth far more in the North than they were in Texas.
+- Cattle could be walked to the North for less than the railroad charged. || Đoạn không so tiền thuê người với cước tàu; đường sắt còn ở quá xa.
+- The farmers of Texas paid cowboys well to keep the herds off their land. || Nông dân rào đất lại, không trả tiền cho cao bồi.
+- The railroads needed a great many men who knew how to handle cattle. || Không có chi tiết nào về việc đường sắt thuê cao bồi.
+E "Cattle that cost four dollars in Texas could be sold for forty in the North" → chênh lệch giá là nguồn lời.
+#CID X
+P When a bridge has fallen, it is easy to find the letter in which an engineer mentioned a crack. The inquiry reads it aloud, and everyone in the room wonders how his superiors could have put it in a drawer. In the drawer, however, there were four hundred other letters. They mentioned cracks, noises, rust, and a smell of gas, and nearly all of the things that they mentioned came to nothing. The fall of the bridge did not only kill people. It picked out one letter from the four hundred and made it look like the only one.
+Q Which choice best states the main idea of the text?
++ A disaster makes the warning that preceded it seem to have been much easier to recognize than it was.
+- Warnings that are sent to the superiors of an engineer should be read aloud and not be put into a drawer. || Đoạn không khuyên cách xử lý thư; nó giải thích vì sao ta phán xét sai sau khi biết kết quả.
+- An engineer who mentions too many small faults makes it unlikely that the serious ones will be noticed. || Á quân: bốn trăm lá thư khiến khó nhận ra, nhưng đoạn không nói chúng của một người và không trách người viết; điểm chính là cái nhìn SAU tai nạn.
+- An inquiry into a disaster is seldom able to discover whether anyone had been warned that it would happen. || Ngược: "it is easy to find the letter".
+E Trước tai nạn: một trong bốn trăm lá giống nhau. Sau tai nạn: nhìn như lá duy nhất. Thảm họa làm lời cảnh báo trông rõ ràng hơn thực tế.
+K Câu cuối chứa ý chính, nói bằng hình ảnh. Dịch hình ảnh ra: "picked out... made it look like the only one" = làm cho có vẻ dễ thấy.
+#COT H
+P "Death, be not proud" is a sonnet by John Donne, published in 1633, in which the speaker addresses Death as a boastful person. A student claims that the speaker humbles Death in one place by describing it not as a master but as something that others use and command.
+Q Which quotation from the sonnet most effectively illustrates the claim?
++ "Thou art slave to fate, chance, kings, and desperate men, / And dost with poison, war, and sickness dwell"
+- "Death, be not proud, though some have called thee / Mighty and dreadful, for thou art not so" || Bảo Thần Chết đừng kiêu, nhưng chưa nói ai sai khiến nó.
+- "From rest and sleep, which but thy pictures be, / Much pleasure; then from thee much more must flow" || Làm Thần Chết bớt đáng sợ bằng cách ví với giấc ngủ, không nói nó phục vụ ai.
+- "One short sleep past, we wake eternally / And death shall be no more; Death, thou shalt die." || Nói Thần Chết sẽ hết, không nói nó là tay sai.
+E "Slave to fate, chance, kings, and desperate men": Thần Chết bị số phận, sự tình cờ, vua chúa và kẻ liều mạng sai khiến.
+#COT X
+P Gardeners have long planted onions among their cabbages, and cabbages that are grown in this way suffer less from the cabbage moth. It is usually said that the moth dislikes the smell of onions and stays away. Entomologist Farida Noor claims that the moth has nothing against onions, and that their smell simply makes the smell of the cabbages harder for it to find.
+Q Which finding, if true, would most directly support Noor's claim?
++ Moths in a box came to rest beside onions as often as beside bare earth, but found a hidden cabbage more slowly when onions were near it.
+- Moths in a field laid fewer eggs on cabbages that had onions on both sides of them than on cabbages that had onions on only one side. || Cả hai cách giải thích đều đoán như vậy: càng nhiều hành càng ít trứng.
+- Moths in a box flew to a cabbage as quickly when its leaves were painted red as when they had been left their usual green color. || Cho thấy bướm tìm bằng mùi chứ không bằng mắt, nhưng không cho biết hành đuổi hay che.
+- Moths in a field that had been planted only with onions were fewer than moths in a field that had been planted only with cabbages. || Ruộng không có bắp cải thì ít bướm là đương nhiên; không cho biết chúng có ghét hành không.
+E Hai vế: (1) bướm không tránh hành (đậu cạnh hành như cạnh đất trống) → bác "ghét mùi"; (2) có hành thì tìm bắp cải chậm hơn → đúng là che mùi.
+K Nhận định có hai phần ("nothing against onions" và "harder to find") thì bằng chứng tốt nhất đụng tới CẢ HAI.
+#COQ X
+P A tutor worked for one month with the pupils who had done worst on a mathematics test. On a second test, their average was 13 points higher, and the tutor offered his method to other schools. A teacher at one of these had given the same two tests to her own pupils and had tutored no one. She replied that his figures did not yet show that the method worked, since at her school ______
+T Average score at the school with no tutoring
+R Result on the first test|First test|Second test
+R Lowest third|41|53
+R Middle third|68|69
+R Highest third|92|84
+Q Which choice most effectively uses data from the table to complete the statement?
++ pupils in the lowest third had risen by 12 points in the same month without any help.
+- pupils in the highest third had fallen by 8 points, although nobody had tutored them either. || Đúng với bảng, nhưng thầy giáo kia dạy nhóm YẾU NHẤT; phải so với nhóm yếu nhất.
+- pupils in the lowest third still scored 31 points less on the second test than the highest third. || Khoảng cách giữa hai nhóm không cho biết có cần phương pháp kia để tăng điểm hay không.
+- pupils in the middle third had scored almost the same on the two tests, 68 points and then 69. || Nếu chỉ nhìn nhóm giữa thì ngược lại: không dạy thì không tăng, nghe như ủng hộ ông thầy.
+E Nhóm yếu nhất KHÔNG được dạy vẫn tăng 12 điểm, gần bằng 13 điểm của ông. Vậy phần lớn mức tăng có thể tự nó xảy ra.
+K Muốn biết một việc có tác dụng, phải so với nhóm GIỐNG HỆT mà không được làm việc đó. Ai thấp nhất lần đầu thường tăng, ai cao nhất thường giảm.
+#INF H
+P In 1869 the Territory of Wyoming became the first place in the United States to give women a lasting right to vote. There were then about six men there for every woman. Some of the lawmakers spoke warmly of justice. Others said openly that the news would be printed in every paper in the East and might persuade women to come. That the law was passed is therefore certain, and good, but it is not enough to show that those who voted for it ______
+Q Which choice most logically completes the text?
++ had all been moved by a belief in the equality of women.
+- had been right to expect that women would come to Wyoming. || Câu nói về LÝ DO họ bỏ phiếu, không về kết quả sau đó.
+- had known how few women there were in the Territory. || Chính họ lấy chuyện thiếu phụ nữ làm lý do, nên họ biết.
+- had wanted the news to be printed in the papers of the East. || Đoạn đã cho biết một số người nói thẳng điều này.
+E Có người vì công bằng, có người vì muốn quảng bá → chỉ riêng việc luật được thông qua không chứng tỏ mọi người đều tin vào bình đẳng.
+#INF X
+P A certain story has been told for eighty years. A driver gives a girl a ride home on a wet night, she vanishes from the back seat, and at her door he learns that she died long ago. Folklorists have collected it in hundreds of towns. Each teller gives the name of the road, which everyone present has driven on, and says that it happened to a friend of a cousin. Asked why they believe it, listeners point to the road and to the cousin. The features of the story that win it belief, in other words, are just those that ______
+Q Which choice most logically completes the text?
++ are replaced whenever it moves to another town.
+- have been the same since it was told for the first time. || Ngược: cốt truyện giữ nguyên, còn tên đường và người quen thì đổi theo từng nơi.
+- folklorists have been unable to collect from its tellers. || Các nhà nghiên cứu đã ghi được chính những chi tiết ấy.
+- its tellers would leave out if they believed it themselves. || Đoạn không nói người kể có tin hay không, càng không nói họ sẽ bỏ gì.
+E Người nghe tin nhờ tên đường và người anh họ. Mà ở hàng trăm thị trấn, mỗi nơi một tên đường, một người anh họ → đó là phần bị thay đổi.
+K Tách câu chuyện thành phần CỐ ĐỊNH (cô gái biến mất) và phần THAY ĐỔI (đường, người quen). Chỗ trống hỏi về phần làm người ta tin.
+#BOU H
+P At the top of a whaling ship's mast, in a barrel that was open to the wind, stood a man whose whole duty was to look. He was paid no more than the others. But the first man to see a whale received a gold ______ the captain had nailed to the mast on the day the ship left port, so that everyone would pass it every day for three years.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ coin, which
+- coin, this || "this the captain had nailed..." sẽ là một câu đủ, không nối được bằng dấu phẩy.
+- coin; which || Sau dấu chấm phẩy phải là câu đủ, mà "which the captain had nailed..." chỉ là mệnh đề phụ.
+- coin. Which || Mệnh đề "which..." không đứng riêng thành câu được.
+E "which the captain had nailed to the mast" bổ sung cho "a gold coin" → nối bằng dấu phẩy.
+#BOU H
+P A jockey is small because he has to be, and strong because nobody can sit still on a racehorse. He does not sit at all. He crouches above the saddle with his weight on his feet, and his legs bend and straighten with every ______ his body hardly rises or falls while half a ton of horse goes up and down beneath it. Times in races fell sharply around 1900, when this way of riding was adopted.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ stride, so that
+- stride so, that || Dấu phẩy cắt đôi cụm "so that".
+- stride; so that || Sau dấu chấm phẩy phải là câu đủ, mà "so that his body hardly rises..." là mệnh đề phụ.
+- stride, his || Lặp "his" và nối hai câu đủ chỉ bằng dấu phẩy.
+E "so that + câu" chỉ kết quả là mệnh đề phụ → nối với câu chính bằng dấu phẩy.
+#BOU X
+P About 250 people live on Tristan da Cunha, an island in the South Atlantic that has no airport. The nearest town is more than two thousand kilometers away. What the islanders cannot grow or catch for ______ medicine, a new teacher—reaches them by ship, perhaps ten times a year, and then only if the sea is calm enough for a small boat to go out and meet it.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ themselves—fuel, flour,
+- themselves: fuel, flour, || Phần liệt kê đóng bằng gạch ngang sau "teacher" thì phải mở bằng gạch ngang.
+- themselves, fuel, flour, || Mở bằng dấu phẩy mà đóng bằng gạch ngang là không khớp.
+- themselves—fuel, flour— || Gạch ngang thứ hai đóng phần chen quá sớm, để "medicine, a new teacher" lơ lửng.
+E "fuel, flour, medicine, a new teacher" chen giữa chủ ngữ "What the islanders cannot grow or catch for themselves" và động từ "reaches" → một cặp gạch ngang.
+K Bỏ phần giữa hai gạch ngang mà câu vẫn trọn ("What the islanders cannot grow... reaches them by ship") thì dấu đặt đúng chỗ.
+#BOU X
+P The editors of the first folio of a poet's works had three versions of his best-known line and no means of asking him. One printed what the poet had written, another what he had read aloud in public, and the third, who was the youngest and had never met ______ he ought to have meant. It is the third version that schoolchildren learn.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ him, what
+- him what || Thiếu dấu phẩy đóng mệnh đề chen "who was the youngest and had never met him".
+- him; what || Dấu chấm phẩy không đóng được mệnh đề đã mở bằng dấu phẩy, và cắt đôi khuôn liệt kê.
+- him, printed, what || Dấu phẩy sau "printed" cắt động từ khỏi tân ngữ "what he ought to have meant".
+E Ba vế cùng khuôn: "One printed what...; another [printed] what...; and the third, who..., [printed] what...". Mệnh đề chen cần dấu phẩy đóng sau "him".
+K Động từ "printed" được lược ở vế hai và vế ba. Bỏ mệnh đề chen: "and the third what he ought to have meant", khớp với "another what he had read".
+#FSS H
+P A sari is a single piece of cloth, five to nine yards long, with no buttons and no seams. There are more than eighty recorded ways of wearing one. Farmers' wives in some regions draw it between the legs, as if it were a pair of trousers, and the pleats that are now seen in films and airports ______ only about a century and a half old. The garment is ancient; the fashion is not.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ are
+- is || Chủ ngữ là "the pleats" (số nhiều), không phải "the legs" hay "films and airports" mà cũng không phải "a sari".
+- being || Sau ", and the pleats..." cần một động từ được chia.
+- has been || "Has" đi với chủ ngữ số ít.
+E Bỏ mệnh đề chen "that are now seen in films and airports": "the pleats are only about a century and a half old".
+#FSS H
+P A wooden wheel was held together by an iron tire, and putting the tire on was a matter of minutes. The wheelwright made it a little too small. He heated it until it had grown enough to slip over the rim, dropped it in place, and poured water on it at once, before the wood could burn. As the iron cooled, it shrank, ______ every joint of the wheel together with a crack that could be heard across the village.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ driving
+- drove || Hai động từ chính "shrank" và "drove" không có từ nối giữa chúng.
+- it drove || "it shrank, it drove..." là hai câu đủ nối chỉ bằng dấu phẩy.
+- to have driven || Nguyên thể hoàn thành chỉ việc xảy ra trước, mà ở đây việc siết xảy ra CÙNG lúc với việc co lại.
+E Câu đã có động từ chính "shrank"; việc đi kèm, kết quả của nó, dùng dạng "-ing" → "driving".
+#FSS X
+P Tweed was made by people in the wet hills of Scotland for their own use. Thick, rough, and dyed with plants that grew beside the door, ______ It was the owners of the great estates who noticed that a man dressed in the cloth of a particular valley could hardly be seen against that valley, and who ordered it for their hunting parties.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ it kept out the rain and did not show the mud.
+- its wearers were kept dry, and mud did not show. || Cụm mở đầu sẽ tả "its wearers": người mặc dày, thô và được nhuộm.
+- its use was to keep out rain and to hide the mud. || Á quân: cụm mở đầu sẽ tả "its use" (công dụng), không phải tấm vải.
+- there was nothing better for keeping out the rain. || Sau dấu phẩy là "there", không phải thứ được nhuộm.
+E "Thick, rough, and dyed with plants" tả tấm vải → chủ ngữ ngay sau dấu phẩy phải là "it" (= tweed).
+K Từ "its" làm đáp án sai trông đúng. Hãy nhìn DANH TỪ đứng sau "its": wearers, use. Chúng không được nhuộm.
+#TRA H
+P A bell buoy has no clock, no battery, and no keeper. Its bell is rung by the sea itself, which tips the buoy from side to side and swings the hammers. This makes it louder in rough weather, when a ship is in most danger from the rocks. ______ it falls nearly silent in a calm, and fog, in which a sailor can see no rocks at all, is most common when there is no wind.
+Q Which choice completes the text with the most logical transition?
++ By the same token,
+- For this reason, || Việc nó to khi biển động không phải LÝ DO khiến sương mù hay có lúc lặng gió.
+- In the meantime, || Hai câu nói về hai kiểu thời tiết khác nhau, không phải cùng một lúc.
+- In other words, || Câu sau không nói lại câu trước bằng lời khác; nó thêm một điều mới, và là điều bất lợi.
+E Chính cơ chế ấy (biển lắc thì chuông kêu) cho cả mặt lợi lẫn mặt hại: biển lặng thì chuông im → "By the same token" (cũng vì lẽ ấy).
+#TRA H
+P The pocket watch of 1800 was carried by gentlemen and was seldom right. Nobody minded, for there was little to be late for. Then came the railroad. An engineer on a single track who was four minutes slow might meet another train. ______ the companies drew up strict rules: a watch could lose no more than thirty seconds in a week, and it had to be shown to an inspector twice a month.
+Q Which choice completes the text with the most logical transition?
++ Accordingly,
+- Nonetheless, || Quy định chặt là điều hợp lý sau mối nguy, không trái với nó.
+- Previously, || Quy định ra đời SAU khi có đường sắt, không phải trước.
+- Similarly, || Câu sau không nêu trường hợp giống thế mà nêu cách đối phó.
+E Chậm bốn phút có thể đâm tàu → vì vậy công ty đặt luật nghiêm về đồng hồ → "Accordingly".
+#TRA X
+P The etiquette books of the eighteenth century are full of advice about snuff, the powdered tobacco that gentlemen sniffed from small boxes. They explain how to open the box, how to offer it, and how to avoid sneezing on a lady. From this one could conclude that the gentlemen of the time took snuff gracefully. ______ one could conclude that they did not, since advice is seldom written for people who have no need of it.
+Q Which choice completes the text with the most logical transition?
++ With rather more justice,
+- More specifically, || Á quân: câu sau nghe như nói kỹ hơn về cách họ hít thuốc, nhưng "they did not" là kết luận TRÁI với câu trước, không phải chi tiết của nó.
+- As a consequence, || Kết luận sau không phải hậu quả của kết luận trước; hai cái trái nhau.
+- For the sake of argument, || Người viết không giả định tạm; ông tin kết luận này và nêu lý do.
+E Cùng sách ấy: có thể kết luận họ làm khéo; nhưng ĐÚNG hơn là họ làm vụng, vì chẳng ai viết lời khuyên cho người không cần → "With rather more justice".
+K Đọc tới "since": người viết chỉ cho lý do ở kết luận thứ hai. Vậy từ nối phải cho thấy ông ưng kết luận ấy hơn.
+#SYN H
+N Fire lookouts are people who live alone in summer in small cabins on mountaintops and watch for smoke.
+N In the 1930s the United States had thousands of them.
+N Most have been replaced by cameras, planes, and satellites.
+N A few hundred still work.
+N Satellites cannot see small fires through clouds and may pass over a place only a few times a day.
+N A lookout can also pass on radio messages for firefighters in deep valleys.
+Q The student wants to explain why some fire lookouts are still employed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A lookout on a mountaintop may see a small fire that clouds hide from satellites, and can pass on radio messages for firefighters in deep valleys.
+- Of the thousands of fire lookouts who worked in the United States in the 1930s, a few hundred still live alone on mountaintops in the summer. || Cho biết vẫn CÒN bao nhiêu người, không nói vì sao.
+- Fire lookouts live alone in small cabins and watch for smoke, work that is now done in most places by cameras, planes, and satellites. || Nói vì sao phần lớn đã bị thay thế, ngược với điều cần.
+- Satellites, which have replaced most fire lookouts, are unable to see small fires through clouds and may pass over a place only a few times a day. || Á quân: nêu điểm yếu của vệ tinh nhưng không nói người canh lửa làm được gì.
+E "Why still employed" = họ làm được điều máy móc không làm được: thấy đám cháy nhỏ dưới mây, chuyển tin cho lính cứu hỏa.
+#SYN X
+N Sea silk is made from the fine threads with which a large shellfish, the noble pen shell, holds on to the seabed.
+N It shines like gold in the sun.
+N In ancient and medieval times it was sold at very high prices.
+N About a thousand shellfish were needed for 200 grams of thread.
+N In 2016 a disease began to kill the noble pen shell, and the animal is now in danger of dying out.
+N Catching it is forbidden.
+N On the island of Sant'Antioco, near Sardinia, a very few women still know how to spin the thread.
+Q The student wants to argue that sea silk is threatened in two different ways. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The shellfish from which sea silk comes is in danger of dying out, and so is the skill of spinning it, which only a very few women on one island still have.
+- The shellfish from which sea silk comes is in danger of dying out because of a disease that began to kill it in 2016, and catching the animal is now forbidden. || Á quân: có hai sự việc nhưng cùng về MỘT mối đe dọa là con sò; thiếu mối đe dọa với tay nghề.
+- Sea silk has always been rare, since about a thousand shellfish were needed for 200 grams of thread, and it was sold at very high prices in ancient times. || Nói nó hiếm và đắt ngày xưa, không nói nó đang bị đe dọa.
+- A very few women near Sardinia still know how to spin sea silk, which shines like gold in the sun and was sold at very high prices in medieval times. || Chỉ gợi một mối đe dọa (ít người biết), rồi chuyển sang vẻ đẹp và giá tiền.
+E Hai mối đe dọa khác loại: nguyên liệu (con sò sắp tuyệt chủng) và tay nghề (rất ít người biết kéo sợi).
+K "Two different ways" nghĩa là hai THỨ khác nhau bị đe dọa. Bệnh dịch và lệnh cấm đều xoay quanh cùng một con sò nên chỉ tính là một.

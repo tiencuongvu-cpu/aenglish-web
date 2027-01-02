@@ -1,0 +1,234 @@
+#WIC E
+P The glue on the back of a sticky note is a poor glue, if glue is judged by how hard it holds. A child can pull the note away from a wall with two fingers, and neither the wall nor the paper is harmed. The note can then be put somewhere else, and moved again the next day. For this purpose, a glue that held as tightly as most glues do would be ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ useless
+- cheaper || Đoạn không nói gì về giá của loại keo nào.
+- invisible || Nhìn thấy keo hay không không liên quan tới việc gỡ ra dán lại.
+- gentler || Ngược lại: keo dính chặt sẽ làm hỏng tường và giấy.
+E Giấy nhớ cần gỡ ra và dán lại được; keo dính chặt thì không làm được việc đó → "useless".
+#WIC E
+P On the first railroads, a passenger who had to travel through the night sat up until morning on a wooden bench. Then the sleeping car appeared. By day it looked much like any other car, with seats that faced each other in pairs. In the evening a porter came by, pulled the two seats together, and let down a second bed from above. In a few minutes the whole car had been ______ a bedroom.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ turned into
+- removed from || Toa tàu không bị lấy ra khỏi phòng ngủ nào cả.
+- mistaken for || Không ai nhầm; người phục vụ thật sự kéo giường ra.
+- separated from || Đoạn tả ghế thành giường, không tả việc ngăn toa tàu với phòng ngủ.
+E Ban ngày là ghế, buổi tối ghế kéo lại thành giường → cả toa "turned into" (biến thành) phòng ngủ.
+#WIC M
+P Deer, goats, and elephants will walk for miles to reach a salt lick, a bare patch of ground where salt comes to the surface. They go because the plants they eat contain very little of it. Lions are seldom seen licking the ground. They need salt as much as any other animal does, but the blood and flesh of their prey already ______ it.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ provide them with
+- protect them from || Sư tử CẦN muối, không cần tránh nó.
+- remind them of || Đoạn nói về nhu cầu của cơ thể, không nói về trí nhớ.
+- compete with them for || Con mồi đã bị ăn thì không tranh muối với sư tử.
+E Sư tử cũng cần muối nhưng ít khi liếm đất → vì máu và thịt con mồi đã cho chúng muối → "provide them with".
+#WIC M
+P For two hundred years, a sheet of blotting paper lay on nearly every desk. A letter written with pen and ink stayed wet for some time, and a writer who folded it too soon would spoil it. Pressed on the page, the soft paper drank up whatever ink had not yet dried. It took no part in the writing itself. Its work was to make the writer's ______ shorter.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ wait
+- letter || Giấy thấm chỉ hút mực thừa, không bớt chữ nào trong thư.
+- sentences || "It took no part in the writing itself": nó không ảnh hưởng tới câu văn.
+- desk || Giấy nằm trên bàn, không làm bàn ngắn đi.
+E Mực ướt lâu, gấp sớm thì hỏng thư; giấy thấm hút mực cho khô nhanh → người viết đỡ phải đợi → "wait".
+#WIC H
+P It is easy to laugh at two strangers who tell each other that it is raining, when both of them are standing in the rain. But no one who says such a thing supposes that he is giving the other person news. He is showing that he is friendly and is willing to talk, and the reply shows him the same. To complain that small talk is ______ is like complaining that a handshake has not moved anything.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ uninformative
+- insincere || Người nói thật lòng muốn tỏ ra thân thiện; không có lời chê nào về sự giả dối ở đây.
+- impolite || Ngược lại: nói chuyện phiếm là một cách tỏ ra lịch sự.
+- interminable || Nghe hợp vì nhiều người chê chuyện phiếm dài dòng, nhưng đoạn nói về việc nó không mang TIN gì, không nói về độ dài.
+E Không ai nghĩ mình đang báo tin mới; chê chuyện phiếm "không cho biết gì" cũng như chê cái bắt tay không di chuyển được vật nào → "uninformative".
+#TSP M
+P The following text is from Virginia Woolf's 1919 short story "Kew Gardens." From the oval-shaped flower-bed there rose perhaps a hundred stalks spreading into heart-shaped or tongue-shaped leaves half way up and unfurling at the tip red or blue or yellow petals marked with spots of colour raised upon the surface; and from the red, blue or yellow gloom of the throat emerged a straight bar, rough with gold dust and slightly clubbed at the end.
+Q Which choice best states the main purpose of the text?
++ To describe the flowers in a garden bed as they would appear to someone looking very closely
+- To explain why some of the flowers in a garden bed grow taller than the others around them || Đoạn không so chiều cao của các bông hoa, cũng không giải thích gì.
+- To suggest that the flowers in a garden bed have been neglected by the people who planted them || "Rough with gold dust" là tả phấn hoa, không phải dấu hiệu bị bỏ mặc.
+- To show how the sight of a garden bed brings back a visitor's memories of an earlier summer || Không có người khách hay ký ức nào trong đoạn.
+E Từ thân, lá, cánh hoa tới tận "a straight bar, rough with gold dust" trong lòng hoa: cái nhìn rất gần.
+#TSP M
+P Every large airplane carries two recorders, one for what the machine does and one for what the pilots say. They are known as black boxes, although they are painted bright orange. **The color, like the place in the tail where the boxes are usually kept, was chosen with the worst day in mind.** In a crash the tail often suffers less than the rest of the plane, and orange can be seen among branches or broken metal. If the plane has fallen into the sea, a signal in the box sounds for weeks.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It presents two features of the boxes as choices whose reasons the next sentence gives.
+- It explains how the boxes came to be known by a name that does not fit their color. || Đoạn nêu chỗ vô lý của cái tên nhưng không giải thích nó từ đâu ra.
+- It points out a weakness of the boxes that the signal described later was meant to remove. || Màu cam và vị trí ở đuôi là ưu điểm, không phải điểm yếu.
+- It contrasts the recorder of what the machine does with the recorder of what the pilots say. || Câu in đậm nói chung cho cả hai hộp.
+E Câu in đậm: màu và chỗ đặt đều được chọn cho "the worst day". Câu sau nói lý do của từng thứ: đuôi ít hỏng hơn, màu cam dễ thấy.
+#CTC M
+P1 In the 1950s most families in our district carried their clothes to a laundromat and sat there for an hour and a half while the machines turned. Today nearly everyone has a washing machine at home, and the laundromats have closed one after another. Few changes have given people so much time for so little money, and I cannot think of anyone who has lost by it.
+P2 We asked older residents of the district where they had met the friends they still see. After work and church, the laundromat was named most often. People who came at the same hour each week came to know one another, since there was nothing to do but wait. Those who bought machines early told us that they had been glad to have them, and that they had also begun to see fewer of their neighbors.
+Q Based on the texts, how would the authors of Text 2 most likely respond to the claim in Text 1 that no one "has lost by" the change?
++ By pointing out that the hours spent waiting had brought neighbors together
+- By arguing that washing machines at home take as much time as a laundromat did || Nhóm tác giả không đo thời gian giặt ở nhà.
+- By suggesting that the people who bought machines early regretted that they had || Ngược: họ "had been glad to have them"; cái mất là ít gặp hàng xóm hơn.
+- By noting that many residents of the district had never used a laundromat at all || Không có số liệu nào về người chưa từng dùng.
+E Text 1 coi một tiếng rưỡi ngồi đợi là thời gian bỏ đi; Text 2 cho thấy chính lúc đợi ấy người ta quen nhau.
+#CID M
+P A wagtail is a small bird that is never seen to stand still, for even when its feet are at rest its long tail goes up and down. One explanation is that the movement startles insects out of the grass. But wagtails wag when they are not feeding, and they do it most when they are looking around them. Since hawks prefer to attack a bird that has not noticed them, some researchers think that the tail is a message: I am awake, and you would be wasting your time.
+Q According to the text, why do some researchers doubt that the wagging of the tail is meant to startle insects?
++ Wagtails also move their tails at times when they are not looking for food.
+- Wagtails are able to find all the insects they need without leaving the grass. || Đoạn không nói chim tìm đủ sâu bọ hay không.
+- Hawks are more likely to notice a wagtail when its tail is moving up and down. || Đoạn nói cái đuôi báo cho diều hâu biết chim đang tỉnh, không nói nó làm chim dễ bị thấy hơn.
+- Insects stay where they are when a wagtail comes near them with its tail moving. || Không có chi tiết nào về phản ứng của sâu bọ.
+E "But wagtails wag when they are not feeding": không kiếm ăn vẫn vẫy đuôi thì khó nói là để đuổi sâu bọ ra.
+#CID M
+P A tipi, the tent of the Plains peoples of North America, is not a perfect cone. Its back is steeper than its front, so that it leans a little, like a person walking into the wind, and it was set up with its back toward the side from which the strongest winds came. At the top are two flaps, each held by a long pole. By moving the poles, the woman of the house could turn the opening away from the wind, so that the smoke of the fire was drawn out and did not blow back into the room.
+Q Which choice best states the main idea of the text?
++ The shape and the parts of a tipi were well suited to a windy country.
+- A tipi kept out the wind less well than a tent that is a perfect cone would. || Ngược: lưng dốc hơn là để chống gió.
+- The flaps at the top of a tipi were its most difficult part to make. || Đoạn nói cách dùng hai vạt, không nói cách làm.
+- A tipi was warm in winter because its fire never had to be put out. || Lửa chỉ được nhắc tới vì khói; đoạn không nói về mùa đông hay việc giữ lửa.
+E Lưng dốc quay về phía gió mạnh; hai vạt xoay để khói không bị thổi ngược → cả hình dáng lẫn các bộ phận đều hợp với nơi nhiều gió.
+#COT M
+P "Sudden Light" is a poem by Dante Gabriel Rossetti in which the speaker, standing with the person whom he loves, feels that the two of them have met in some earlier life. A student claims that the speaker becomes sure of this at one moment, when a small movement catches his eye.
+Q Which quotation from "Sudden Light" most effectively illustrates the claim?
++ "But just when at that swallow's soar / Your neck turned so, / Some veil did fall,—I knew it all of yore."
+- "I have been here before, / But when or how I cannot tell" || Có cảm giác đã từng ở đây, nhưng chưa chắc chắn và không có chuyển động nào.
+- "I know the grass beyond the door, / The sweet keen smell, / The sighing sound, the lights around the shore." || Liệt kê những thứ quen thuộc ở nơi ấy, không nói tới một khoảnh khắc hay một cử động.
+- "You have been mine before,— / How long ago I may not know" || Nói về người yêu, nhưng vẫn còn "may not know" và không có cử động nào.
+E "Just when" (một khoảnh khắc), "your neck turned so" (cử động nhỏ), "I knew it all" (chắc chắn): đủ ba phần của nhận định.
+#COT M
+P On a winding road, the passengers in a car often feel sick, whereas the driver hardly ever does. The reason cannot be that drivers look out of the window, since many passengers do so as well. Psychologist Ioana Petrescu claims that drivers stay well because they know a moment in advance which way the car is about to turn.
+Q Which finding, if true, would most directly support Petrescu's claim?
++ Passengers who heard a signal just before each turn felt less sick than passengers who heard the same signal just after it.
+- Passengers who sat in the front seat of the car felt less sick than passengers who sat behind them in the back seat. || Ghế trước khác ghế sau ở nhiều điểm (rung ít hơn, nhìn thoáng hơn), nên chưa cho thấy điều quyết định là BIẾT TRƯỚC.
+- Drivers who had been driving for twenty years felt sick no less often than drivers who had just learned to drive. || So người lái với người lái, không nói về việc biết trước chỗ rẽ.
+- Passengers who slept through the whole journey felt less sick than passengers who stayed awake and read a book. || Người ngủ không hề biết trước chỗ rẽ mà vẫn khỏe: không giúp gì cho nhận định.
+E Cùng một tín hiệu, chỉ khác là nghe TRƯỚC hay SAU chỗ rẽ; nghe trước thì đỡ → biết trước chính là điều có ích.
+#COQ M
+P A school wanted to keep mud off its floors. In each of four wet weeks, it laid a doormat of a different length inside the front door and weighed the dirt that was swept up from the halls. The caretaker had asked for the longest mat, which cost twice as much as the one before it. The principal looked at the results and decided that the 6-meter mat was enough, since ______
+G bar read
+T Dirt swept from the halls in a week (kilograms)
+R Length of mat|Dirt
+R 1 m|20
+R 3 m|11
+R 6 m|4
+R 9 m|4
+Q Which choice most effectively uses data from the graph to complete the statement?
++ 4 kilograms of dirt were swept up in a week both with that mat and with the 9-meter mat.
+- 16 fewer kilograms of dirt were swept up in a week with that mat than with the 1-meter mat. || Đúng với biểu đồ, nhưng so với tấm ngắn nhất thì không cho biết vì sao khỏi cần tấm DÀI NHẤT.
+- 4 kilograms of dirt were swept up in a week with that mat, and 11 with the 3-meter mat. || Cho thấy 6 m hơn 3 m; câu hỏi là vì sao không cần 9 m.
+- 11 kilograms of dirt were swept up in a week with a mat that was only half as long as that one. || Cũng so với tấm ngắn hơn, không nói gì về tấm 9 m.
+E "Enough" = dài hơn nữa cũng không sạch hơn: 6 m và 9 m đều còn 4 kg.
+#INF M
+P In many towns, houses are numbered in the order in which they stand: 1, 3, 5, 7. If someone builds a new house between numbers 5 and 7, there is no number left for it. On some country roads in the United States, a house is numbered by its distance from the place where the road begins. A house half a mile along might be number 500, and a house a mile along, number 1000. When a new house is built between two others, then, it ______
+Q Which choice most logically completes the text?
++ can be given a number without any other house losing its own.
+- is given a number that is lower than those of both its neighbors. || Nhà nằm giữa thì khoảng cách, và cả số nhà, cũng nằm giữa hai nhà kia.
+- has to share a number with the house that is nearest to it. || Đó là kiểu rắc rối của cách đánh số 1, 3, 5, 7, không phải của cách theo khoảng cách.
+- shows that the distances along the road were measured badly. || Xây nhà mới không cho thấy điều gì về việc đo đường.
+E Số theo khoảng cách để trống rất nhiều số giữa 500 và 1000 → nhà mới có số ngay, không phải đổi số nhà ai.
+#INF H
+P In the summer of 1940, when a German landing was expected, the signposts of England were taken down, and the names of villages were painted over, so that an enemy who came by road would be lost. People who lived in a place were hardly troubled, since they knew their own roads. The enemy did not come. For years, though, English drivers who were far from home, including soldiers who had been sent to defend the coast, went in circles through the lanes. In practice, the measure hindered chiefly ______
+Q Which choice most logically completes the text?
++ people whom it had been meant to protect.
+- people who had taken the signposts down. || Đoạn không nói ai tháo biển; người ở địa phương thì "hardly troubled".
+- enemies who had no maps of the country. || Kẻ địch không tới, nên trên thực tế không ai trong số họ bị cản.
+- drivers who seldom left their own villages. || Ngược: người quen đường quê mình không bị ảnh hưởng, người đi xa nhà mới lạc.
+E Địch không đến; người lạc là tài xế và lính Anh, tức là những người mà biện pháp này nhằm bảo vệ.
+#BOU E
+P A stupa is a Buddhist monument in the shape of a great dome. It has no rooms, and most stupas have no door, because nobody is meant to go ______ walk around it, always keeping it on their right. At the center, out of sight, lies some object that is holy to them, such as a bone or a page of writing.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ inside. Visitors
+- inside visitors || Hai câu đủ dính liền nhau, không có dấu ngăn.
+- inside, visitors || Dấu phẩy một mình không nối được hai câu đủ.
+- inside and, visitors || Dấu phẩy phải đứng trước "and", không phải sau "and".
+E "...nobody is meant to go inside" và "Visitors walk around it" là hai câu đủ → dấu chấm.
+#BOU M
+P On a cold, bright morning, a person in Canada may look up and see three suns. The one in the middle is real. The other two, which are called ______ when sunlight passes through flat crystals of ice that are floating in the air. They stand at the same height as the sun, one on each side of it, and they are often red on the edge that is nearer to it.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ sundogs, appear
+- sundogs appear || Mệnh đề "which are called sundogs" mở bằng dấu phẩy sau "two" thì phải đóng bằng dấu phẩy.
+- sundogs; appear || Dấu chấm phẩy cắt chủ ngữ "The other two" khỏi động từ "appear".
+- sundogs, appear, || Dấu phẩy sau "appear" cắt động từ khỏi "when..." mà không có lý do.
+E "which are called sundogs" là phần chen giữa chủ ngữ "The other two" và động từ "appear" → cần đủ hai dấu phẩy.
+#BOU M
+P Cobblestones, which were rounded by rivers and not by tools, were set by hand in a bed of sand. They made a noisy road and a rough one, and passengers complained of both. But a horse could get a grip on them on the steepest hill, and when it rained, the water ran away between the ______ a street of packed earth turned to mud.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ stones, whereas
+- stones, however, || "However" là trạng từ, không nối được hai câu đủ chỉ với dấu phẩy.
+- stones whereas, || Thiếu dấu phẩy trước "whereas", và dấu phẩy sau nó cắt liên từ khỏi mệnh đề.
+- stones. Whereas || Mệnh đề "Whereas a street... turned to mud" đứng một mình sau dấu chấm thì chỉ là mệnh đề phụ, không thành câu.
+E "whereas" nối hai điều trái nhau (đường đá thoát nước, đường đất thành bùn) → dấu phẩy trước "whereas".
+#BOU H
+P A wave that runs up a sloping beach loses its strength little by little. One that strikes a wall is thrown back and carries sand away with it. Towns that built seawalls in order to save their shores were therefore often disappointed. The wall protected what stood ______ the hotels, and the park—while the beach in front of it grew narrower every year, until at high tide there was none.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ behind it—the road,
+- behind it: the road, || Phần liệt kê đã được ĐÓNG bằng gạch ngang sau "park", nên phải mở bằng gạch ngang.
+- behind it, the road, || Mở bằng dấu phẩy mà đóng bằng gạch ngang là không khớp, và phần liệt kê lẫn vào câu.
+- behind it; the road, || Dấu chấm phẩy cắt câu ở đây thì phần sau không có động từ chính.
+E "the road, the hotels, and the park" là phần chen giải thích "what stood behind it"; đóng bằng gạch ngang thì mở cũng bằng gạch ngang.
+#FSS E
+P An esker is a long, narrow hill of sand and gravel that winds across flat country like the back of a snake. It was made by a river that ran in a tunnel under the ice of a glacier. The river dropped its stones along the bed of the tunnel, and when the ice melted, the stones were left standing in a ridge. In Finland and Sweden, roads often ______ along the tops of eskers, since the ground there is dry.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ run
+- runs || Chủ ngữ là "roads" (số nhiều), không phải "Finland and Sweden" hay "ground".
+- has run || "Has" đi với chủ ngữ số ít.
+- running || Câu chính sẽ không có động từ được chia.
+E Chủ ngữ "roads" số nhiều, việc thường xảy ra → "run".
+#FSS M
+P Passengers on the early railroads ate at stations. The train stopped for twenty minutes, and everyone ran to a counter, where the food was often bad and the bill had to be paid before the first bite. In 1868 George Pullman introduced a car that held a kitchen and tables set with white cloths. By the end of the century, most of the great trains ______ dining cars, and the race to the counter was becoming a thing of the past.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ had acquired
+- will have acquired || Thì tương lai hoàn thành không hợp với "By the end of the century" trong chuyện đã qua ("was becoming").
+- have acquired || Hiện tại hoàn thành không đi với một mốc đã qua trong quá khứ.
+- having acquired || Không phải động từ được chia; trước ", and the race... was" cần một câu đủ.
+E Việc xong trước một mốc quá khứ ("By the end of the century", "was becoming") → quá khứ hoàn thành.
+#FSS M
+P Sunbirds are found in the warm parts of Africa and Asia, where they drink from flowers, as hummingbirds do in America. Unlike hummingbirds, they usually sit on the plant while they drink. Shining green and purple in the light, ______ One African plant grows a stiff stem beside its flowers that has no leaves or flowers of its own and seems to serve only as a perch for the birds.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ the males are often mistaken for hummingbirds by travelers.
+- travelers often mistake the males for hummingbirds. || Cụm mở đầu sẽ tả "travelers": khách du lịch lấp lánh xanh tím.
+- a hummingbird is what travelers often take the males for. || Cụm mở đầu sẽ gắn với "a hummingbird", trong khi con chim đang được tả là chim hút mật châu Phi.
+- there are males that travelers often mistake for hummingbirds. || Sau dấu phẩy là "there", không phải thứ đang lấp lánh.
+E "Shining green and purple in the light" tả con chim → chủ ngữ ngay sau dấu phẩy phải là "the males".
+#TRA E
+P The word "toboggan" comes from a language of the native peoples of eastern Canada, who used long, flat sleds to carry food and furs over deep snow. A sled with narrow runners would have sunk. A toboggan has no runners at all. ______ its whole bottom rests on the snow, and the weight is spread so widely that a loaded sled hardly leaves a mark.
+Q Which choice completes the text with the most logical transition?
++ Instead,
+- However, || Câu sau không trái với việc không có thanh trượt; nó cho biết thay vào đó là gì.
+- Similarly, || Xe có thanh trượt thì lún, xe này thì không: hai bên khác nhau.
+- For example, || "Its whole bottom rests on the snow" không phải một ví dụ của việc không có thanh trượt.
+E Không có thanh trượt; thay vào đó, cả đáy xe nằm trên tuyết → "Instead".
+#TRA M
+P The iron stairs on the fronts of old New York apartment houses were put there by law, so that people could get out if the inside stairs were on fire. The law said that they had to be kept clear. ______ families slept on them in hot weather, grew tomatoes on them, and hung their washing from the rails. To those who lived there, a fire escape was the only garden they had.
+Q Which choice completes the text with the most logical transition?
++ Even so,
+- Accordingly, || Nếu làm theo luật thì cầu thang phải trống, không có cà chua hay quần áo.
+- In particular, || Câu sau không đi vào chi tiết của điều luật mà nói người ta làm trái nó.
+- In other words, || Ngủ và trồng cây trên đó không phải là nói lại "phải để trống".
+E Luật bắt để trống; các gia đình vẫn bày đồ lên → "Even so" (dù vậy).
+#TRA M
+P Shopkeepers once rolled out cloth awnings every morning to keep the sun off their windows. When air conditioning arrived, in the middle of the twentieth century, many owners took their awnings down as old-fashioned. Engineers have since measured what an awning does. A window that faces west lets in far less heat when it is shaded from outside. ______ owners who want to pay less for cooling have begun to put awnings up again.
+Q Which choice completes the text with the most logical transition?
++ For this reason,
+- By comparison, || Câu sau không so chủ tiệm này với ai khác.
+- Until then, || "Have begun to put awnings up again" là việc xảy ra sau khi đo, không phải trước đó.
+- Despite this, || Đo thấy mái che bớt nóng là lý do để lắp lại, không phải điều cản trở.
+E Kết quả đo: bớt nóng nhiều → người muốn giảm tiền làm mát lắp lại → "For this reason".
+#SYN M
+N In 1849 Edward Coke asked a hat shop in London to design a new hat.
+N It was meant for the gamekeepers on his family's land in the country.
+N They rode under trees, and branches knocked off their tall hats.
+N The new hat was hard and low and fitted closely.
+N It is said that Coke tested it by stamping on it.
+N The hat, now called a bowler, was later worn by bankers in London.
+Q The student wants to explain why the bowler was made low. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The bowler was designed for gamekeepers who rode under trees, where branches had been knocking off the tall hats that they wore.
+- The bowler, which Edward Coke is said to have tested by stamping on it, was a hard, low hat that fitted closely on the head. || Tả mũ thấp nhưng không nói vì sao phải thấp.
+- The bowler was designed by a hat shop in London in 1849, and bankers in that same city later wore it when they went to work. || Kể nơi làm và người đội sau này, không có lý do.
+- The bowler was made so hard that Edward Coke, who had asked a hat shop to design it, was able to test it by stamping on it. || Nói về độ CỨNG, không phải độ thấp.
+E Mũ cao bị cành cây hất rơi → cần mũ thấp. Chỉ đáp án đúng có cành cây và mũ cao.
+#SYN M
+N A washboard is a board with ridges on which clothes were rubbed clean.
+N Electric washing machines took its place in most American homes.
+N In the early twentieth century, musicians in Louisiana began to use washboards as rhythm instruments.
+N They scraped the ridges with spoons, thimbles, or bottle openers.
+N In 1946 Clifton Chenier and his brother Cleveland designed a steel washboard that is worn like a vest.
+N It was made only for music.
+Q The student wants to emphasize how far the steel washboard had moved from the original purpose of washboards. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Washboards were made for rubbing clothes clean, but the steel one that the Chenier brothers designed in 1946 is worn like a vest and was made only for music.
+- Musicians in Louisiana began to use washboards as rhythm instruments in the early twentieth century, scraping the ridges with spoons, thimbles, or bottle openers. || Nói về những tấm ván giặt thường được đem ra chơi nhạc, chưa nhắc tới tấm bằng thép.
+- In 1946 Clifton Chenier and his brother Cleveland designed a washboard that is made of steel and that is worn like a vest by the musician who plays it. || Có tấm bằng thép nhưng thiếu công dụng ban đầu để thấy nó đã đi xa tới đâu.
+- Washboards, on which clothes were rubbed clean, were replaced in most American homes when electric washing machines began to be sold. || Chỉ nói số phận của ván giặt trong nhà, không nói về nhạc.
+E "How far... from the original purpose" cần cả hai đầu: ban đầu để giặt, tấm bằng thép chỉ để chơi nhạc.

@@ -1,0 +1,231 @@
+#WIC M
+P The coracle, a small round boat used on the rivers of Wales, is made of a few bent sticks with a skin stretched over them. It spins like a saucer if it is not handled with skill, and it carries one person and a fish or two. Its great merit appears when the fishing is over. A rapid river takes a boat downstream much faster than anyone can paddle it back. The coracle fisherman puts his boat on his head and walks home. No other boat is so easily ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ carried
+- steered || Ngược: nó quay tròn nếu người chèo không khéo.
+- repaired || Đoạn không nói tới việc hỏng hay sửa.
+- loaded || Nó chỉ chở được một người và một hai con cá.
+E "Puts his boat on his head and walks home": ưu điểm lớn nhất là nhẹ, mang đi được → "carried".
+#WIC M
+P Engineers usually try to make a road as quiet as they can. Along the edges of many highways, however, they cut a row of shallow grooves, and a tire that touches them sends a roar through the whole car. The grooves cost very little, and where they have been added, far fewer cars run off the road. They were put there for drivers who are falling asleep. The noise, which would be a fault anywhere else, is here the whole ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ point
+- problem || Ở chỗ khác tiếng ồn mới là vấn đề; ở đây nó đánh thức tài xế.
+- road || Rãnh chỉ nằm dọc mép đường, không phải cả con đường.
+- cost || Rãnh "cost very little", và tiếng ồn không phải là cái giá phải trả.
+E Rãnh được cắt ra chính là để gây ồn, đánh thức người ngủ gật → tiếng ồn là mục đích → "the whole point".
+#WIC H
+P "What a beautiful day," says a man who has just been soaked by a passing bus, and his friends laugh. Sent as a message to someone who is not there, the same four words will be answered with a question about the picnic. Nothing in the sentence marks it as the opposite of what it says. The mark is in the voice, or in the wet coat. Sarcasm is a remark that depends for its meaning on what is ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ left unsaid
+- widely believed || Không phải chuyện nhiều người tin; chỉ người có mặt ở đó mới hiểu.
+- rarely true || Câu nói trái sự thật, nhưng nghĩa của nó không DỰA vào việc hiếm khi đúng.
+- soon forgotten || Đoạn không nói tới trí nhớ.
+E Bốn chữ giống hệt nhau mà hiểu khác nhau; phần quyết định (giọng nói, áo ướt) không nằm trong câu chữ → "left unsaid".
+#WIC H
+P The first person who said that a man was "as busy as a bee" had watched bees. Most people who say it today have not, and could not tell you what a bee does between breakfast and noon. They are not thinking of an insect at all. The comparison has been made so often that it no longer compares; it has become a longer way of saying "very busy." A simile, like a coin, may pass through so many hands that the picture on it is ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ worn away
+- passed on || Nghe hợp với "pass through so many hands", nhưng hình con ong KHÔNG còn được truyền đi; chỉ còn nghĩa "rất bận".
+- made clearer || Ngược: càng dùng nhiều thì hình ảnh càng mờ.
+- copied out || Đoạn nói hình ảnh mất đi, không nói có ai chép lại nó.
+E Dùng quá nhiều nên không ai còn nghĩ tới con ong; đồng tiền qua nhiều tay thì hình trên mặt mòn đi → "worn away".
+#WIC H
+P In the nineteenth century, hundreds of Europeans spent a few weeks in Egypt and published a book about it. Historians once searched these books for facts and came away disappointed: the same three temples, the same rude camel driver. They now read them for something else. One traveler complains that nobody is on time; another, that everybody stares; a third is shocked by the price of eggs. As descriptions of Egypt the books are poor. As unintended ______ of the people who wrote them, they can hardly be bettered.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ portraits
+- critics || Sách không chê người viết ra nó; nó vô tình để lộ họ.
+- rivals || Không có sự tranh đua nào giữa sách và tác giả.
+- defenses || Người viết không tìm cách bào chữa cho mình, và "unintended defense" không khớp với ba ví dụ.
+E Lời than về giờ giấc, ánh mắt, giá trứng cho biết người VIẾT là ai hơn là Ai Cập ra sao → chân dung tự họa ngoài ý muốn → "portraits".
+#TSP M
+P The following text is from Virginia Woolf's 1922 novel Jacob's Room. Betty Flanders is writing a letter on a beach. Slowly welling from the point of her gold nib, pale blue ink dissolved the full stop; for there her pen stuck; her eyes fixed, and tears slowly filled them. The entire bay quivered; the lighthouse wobbled; and she had the illusion that the mast of Mr. Connor's little yacht was bending like a wax candle in the sun.
+Q Which choice best states the main purpose of the text?
++ To show a landscape as it looks through the eyes of a person who has begun to cry
+- To describe the damage that a sudden storm has done to a lighthouse and to a small boat || Ngọn hải đăng chỉ CÓ VẺ lung lay ("she had the illusion"); không có cơn bão nào.
+- To explain why a person who is writing a letter has decided that she will not finish it || Cây bút dừng lại, nhưng đoạn không nói bà quyết định bỏ thư hay vì sao.
+- To compare the beauty of a bay in sunlight with the beauty of the same bay after dark || Chỉ có một lúc trong ngày; "in the sun" nói về cây nến bị chảy.
+E "Tears slowly filled them" rồi vịnh rung, hải đăng lung lay, cột buồm cong: cảnh vật nhòe đi vì nước mắt.
+#TSP H
+P From the 1920s to the 1970s, American drivers did not buy road maps. They asked for them at gas stations, and were given them, several billion in all, printed in color and brought up to date every year. **The companies that paid for them did not greatly care whether drivers knew where they were.** They cared how far they went. A family that has unfolded a map on the kitchen table begins to notice lakes, and a family that drives to a lake buys gasoline both ways.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It rules out one possible reason for the gift so that the real one can be stated.
+- It complains that the maps were not as accurate as they were believed to be. || Bản đồ được cập nhật mỗi năm; không có lời chê nào về độ chính xác.
+- It explains why the companies decided after many years to stop giving maps away. || Đoạn không nói vì sao họ ngừng.
+- It suggests that the drivers who were given the maps seldom made any use of them. || Ngược: gia đình mở bản đồ ra rồi lái tới hồ.
+E "Did not greatly care whether..." loại lý do dễ nghĩ tới (giúp người lái). Câu sau nêu lý do thật: "They cared how far they went" (bán xăng).
+#CTC H
+P1 Cooks are fond of their wooden cutting boards, and I understand why. But wood is full of tiny holes. The juice of a raw chicken sinks into them, where no brush can reach, and the bacteria in it go down with the juice. Plastic has no holes, and can be washed until it is clean. In a kitchen, the choice ought not to be a matter of taste.
+P2 We put bacteria on boards of wood and of plastic. On the wood they did sink in, as everyone says. We then split the boards and looked for them. Within a few hours most of those inside the wood were dead, and none came back to the surface. New plastic was easily cleaned. Plastic with knife cuts in it was not: the bacteria lived in the cuts and were still there the next day.
+Q Based on the texts, how would the authors of Text 2 most likely respond to the reasoning in Text 1?
++ They would agree that bacteria sink into wood but deny that this makes wood the more dangerous material.
+- They would agree that plastic can be washed clean but deny that cooks are willing to take the trouble. || Họ nói thớt nhựa có vết dao thì KHÓ rửa sạch, không nói người nấu lười.
+- They would deny that bacteria sink into wood but agree that wooden boards are difficult to wash. || Họ xác nhận vi khuẩn có ngấm vào: "they did sink in, as everyone says".
+- They would deny that the holes in wood are large enough to hold bacteria that come from raw meat. || Họ bổ thớt ra và tìm thấy vi khuẩn bên trong.
+E Text 2 nhận sự việc (ngấm vào gỗ) nhưng bác kết luận: bên trong gỗ chúng chết và không trở lên mặt thớt.
+#CID M
+P Pitcairn, a rocky island in the Pacific, was marked on British maps in the wrong place, about three hundred kilometers from where it really is. In 1790 this suited nine English sailors very well. They had taken a ship, the Bounty, from their captain, and the navy was hunting for them. They landed on Pitcairn with a group of Tahitians, burned the ship so that nobody would see it, and were not found for eighteen years.
+Q According to the text, why was Pitcairn a good place for the sailors to hide?
++ The maps that the navy used did not show where the island really was.
+- The people who already lived on the island agreed to keep the secret. || Đoạn không nói có ai sống sẵn ở đó; người Tahiti đi cùng họ tới.
+- The navy believed that the ship had burned before it reached the island. || Họ đốt tàu để không ai nhìn thấy; hải quân không biết việc đó.
+- The rocks around the island made it impossible for other ships to land. || Đảo có đá, nhưng đoạn không nói tàu khác không vào được.
+E "Marked on British maps in the wrong place... this suited nine English sailors very well".
+#CID H
+P For more than a century, the last car of an American freight train was a caboose, a small house on wheels in which the conductor slept, cooked, and watched the cars ahead for smoke. He saw less and less. As freight cars grew taller, he could no longer see over them, and when their wheels were given better bearings, there was less smoke to see. In the 1980s the companies put a small box with a radio at the end of the train, which reported whether the brakes were working. Nobody had to lose an argument about the caboose. It had been losing its purpose for years.
+Q Which choice best states the main idea of the text?
++ The caboose disappeared after a series of changes had left it with little to do.
+- The caboose was given up because the men who worked in it did not do their duty. || Người trưởng tàu thấy ít đi vì toa cao hơn và ít khói hơn, không phải vì lười.
+- The caboose was replaced by a radio that could watch for smoke better than a man. || Á quân: chiếc hộp báo về PHANH, không canh khói; và đoạn nhấn mạnh toa này đã mất dần công dụng từ trước.
+- The caboose remained in use for years because the companies could not agree about it. || Ngược: "Nobody had to lose an argument".
+E Toa hàng cao lên, ổ trục tốt hơn, rồi hộp radio: từng thay đổi lấy bớt việc của nó; "it had been losing its purpose for years".
+#COT M
+P "Go, Lovely Rose" is a 1645 poem by Edmund Waller in which the speaker sends a rose to a woman who avoids being seen. A student claims that the speaker means the death of the flower to teach the woman that beauty does not last.
+Q Which quotation from "Go, Lovely Rose" most effectively illustrates the claim?
++ "Then die! that she / The common fate of all things rare / May read in thee; / How small a part of time they share / That are so wondrous sweet and fair!"
+- "Tell her that wastes her time and me, / That now she knows, / When I resemble her to thee, / How sweet and fair she seems to be." || Ví cô gái với hoa hồng để khen đẹp, chưa nói tới cái chết của hoa.
+- "Tell her that's young, / And shuns to have her graces spied, / That hadst thou sprung / In deserts, where no men abide, / Thou must have uncommended died." || Có chữ "died" nhưng bài học là: đẹp mà không ai thấy thì không ai khen.
+- "Bid her come forth, / Suffer herself to be desired, / And not blush so to be admired." || Khuyên cô bước ra cho người ta ngắm, không nói về thời gian.
+E "Then die! that she... may read in thee": hoa chết ĐỂ cô đọc ra bài học "how small a part of time they share".
+#COT H
+P When a loud click is played to a baby who is resting, the baby blinks. After the click has been played a dozen times, the baby hardly responds. It might be supposed that the muscles that close the eyes have grown tired, or the ears less sharp. Psychologist Kenji Morita claims that neither is the case, and that the baby has learned that this particular sound can be ignored.
+Q Which finding, if true, would most directly support Morita's claim?
++ A baby who no longer blinked at the click blinked as strongly as ever at a new sound that was no louder.
+- A baby who no longer blinked at the click blinked again when the click was played much more loudly than before. || Tiếng to hơn có thể thắng cả cơ mỏi lẫn tai kém, nên không loại được hai cách giải thích kia.
+- A baby who had slept well blinked at the click more times before ignoring it than a baby who had slept badly. || Hợp với ý mệt mỏi, tức là ủng hộ cách giải thích bị bác.
+- A baby who no longer blinked at the click blinked at it again after the room had been quiet for two hours. || Nghỉ hai giờ thì cơ hết mỏi: điều này cũng hợp với cách giải thích bằng sự mệt mỏi.
+E Âm mới, không to hơn, mà vẫn chớp mắt mạnh → cơ không mỏi, tai không kém. Chỉ riêng tiếng "click" bị bỏ qua.
+#COQ H
+P A school wanted its pupils to eat more fruit and could not decide between two plans: to cut the price by half, or to move the fruit from the back of the lunch counter to the front. It tried every combination of the two for a week each. The cook had expected price to matter most. The results suggest that place mattered far more, since ______
+T Pieces of fruit sold in a week
+R Place|Usual price|Half price
+R Back|120|135
+R Front|260|275
+Q Which choice most effectively uses data from the table to complete the statement?
++ moving the fruit to the front added 140 pieces at either price, whereas cutting the price added only 15 in either place.
+- 275 pieces were sold when the fruit was at the front and at half price, more than in any other week of the trial. || Tuần ấy có CẢ HAI thay đổi, nên không cho biết thay đổi nào quan trọng hơn.
+- cutting the price by half added 15 pieces when the fruit was at the back and the same number when it was at the front. || Chỉ nói tác dụng của giá, thiếu tác dụng của chỗ đặt để so.
+- 260 pieces were sold at the front at the usual price, whereas only 120 were sold at the back at the same price. || Á quân: cho thấy chỗ đặt có tác dụng, nhưng thiếu con số về giá nên chưa chứng minh được "far more".
+E So hai tác dụng: chuyển chỗ 120→260 và 135→275 (đều +140); giảm giá 120→135 và 260→275 (đều +15).
+#INF H
+P It is often said that every family on the Aran Islands of Ireland knitted its own pattern into its sweaters, so that the body of a drowned fisherman could be recognized. No record of such a custom has been found, and the sweaters themselves are little more than a hundred years old. But in a famous play of 1904, set on those islands, a drowned man is known by the stitches that his sister had dropped in his stocking. The play was seen all over the world. It seems likely, then, that the story of the family patterns ______
+Q Which choice most logically completes the text?
++ came from the theater and not from the islands.
+- was invented by fishermen who had seen sweaters in a play. || Trong vở kịch là chiếc TẤT, và đoạn không nói ngư dân là người bịa ra chuyện.
+- was forgotten on the islands soon after the play was written. || Chưa tìm thấy bằng chứng là tục lệ ấy từng có để mà quên.
+- is older than the sweaters in which the patterns were knitted. || Áo mới hơn một trăm năm, vở kịch 1904: câu chuyện không có vẻ cổ hơn áo.
+E Không có ghi chép nào về tục lệ + vở kịch nổi tiếng có chi tiết rất giống → câu chuyện bắt nguồn từ sân khấu.
+#INF H
+P In 1944 a soldier on an island off the north coast of Australia picked up nine old coins. Five of them had been made in Kilwa, a rich trading city in East Africa, in about the thirteenth century or a little later. Newspapers announced that Africans had discovered Australia long before Europeans did. They may have. But the other four coins were Dutch and were made hundreds of years after the first five. Coins pass from hand to hand and from port to port. What was found on the beach shows that the money of Kilwa reached Australia, not that ______
+Q Which choice most logically completes the text?
++ the people of Kilwa did.
+- it was used by the Dutch. || Đoạn không bác khả năng ấy; bốn đồng Hà Lan còn khiến ta nghĩ tới nó.
+- it was made in East Africa. || Điều này đã được coi là chắc chắn.
+- a soldier was the first to find it. || Không liên quan tới kết luận của báo chí đang bị nghi ngờ.
+E Báo chí: người Phi tới Úc. Người viết: TIỀN tới được, có thể qua nhiều tay, chưa chắc NGƯỜI tới. Câu "not that..." phải nêu đúng kết luận bị nghi ngờ.
+#BOU M
+P The word "motel" was made from "motor" and "hotel" and was first used in California in 1925. A hotel stood in the middle of a city, near the railroad station, and a guest was expected to dress for dinner. A motel stood beside the ______ could park in front of their own doors, and nobody cared what they wore.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ highway; guests
+- highway, guests || Hai câu đủ nối chỉ bằng dấu phẩy.
+- highway guests || Hai câu đủ dính liền nhau; "highway guests" còn đọc như một cụm danh từ.
+- highway and, guests || Dấu phẩy phải đứng trước "and", không phải sau "and".
+E "A motel stood beside the highway" và "guests could park..." là hai câu đủ gần ý nhau → dấu chấm phẩy.
+#BOU H
+P Pewter, a soft gray metal that is mostly tin, was once the silver of people who could not afford silver. Plates that were made of it bent and wore thin, and after ten or fifteen years a family took them back to the ______ melted them down and, for a small payment, returned the same metal as new plates. That is why so little old pewter has survived.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ maker, who
+- maker who, || Thiếu dấu phẩy trước "who", và dấu phẩy sau "who" cắt nó khỏi động từ "melted".
+- maker, he || "he melted them down" là câu đủ, không nối được chỉ bằng dấu phẩy.
+- maker; who || Sau dấu chấm phẩy phải là câu đủ, mà "who melted them down..." chỉ là mệnh đề phụ.
+E "who melted them down and... returned the same metal" bổ sung cho "the maker" → nối bằng dấu phẩy.
+#BOU M
+P A palanquin is a covered seat that hangs from long poles and is carried on the shoulders of four or more men. In the narrow streets of old cities, where a carriage could not ______ was the most comfortable way for a rich person to travel. The men had to learn to walk out of step with one another, since a seat whose bearers march in step swings from side to side.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ turn, it
+- turn it || Mệnh đề chen "where a carriage could not turn" cần dấu phẩy đóng; thiếu nó thì đọc thành "turn it".
+- turn; it || Trước dấu chấm phẩy phải là câu đủ, mà "In the narrow streets..., where..." chỉ là phần mở đầu.
+- turn, and it || "and" biến phần mở đầu thành một câu không có chủ ngữ và động từ chính.
+E Phần mở đầu "In the narrow streets of old cities, where a carriage could not turn" + dấu phẩy + câu chính "it was...".
+#BOU H
+P Early cars had no speedometers, and their drivers did not miss them, because a horse had none either. It was the police who made them necessary. Once towns had set a speed limit and begun to fine people for breaking it, every driver who was stopped gave the same ______ had had no way of knowing how fast he was going. By 1910 makers were selling cars with the instrument already fitted.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ answer: he
+- answer, he || Hai câu đủ nối chỉ bằng dấu phẩy.
+- answer he || Không có dấu thì thành "the same answer he had had", đổi hẳn nghĩa.
+- answer: that, he || Dấu phẩy sau "that" cắt nó khỏi mệnh đề của nó.
+E Câu trước đủ và hứa hẹn một nội dung ("the same answer"); câu sau cho biết câu trả lời ấy là gì → dấu hai chấm.
+#FSS M
+P The Shetland pony, which stands hardly higher than a kitchen table, comes from islands where the wind is strong, trees are few, and the grass is poor. For its size it is the strongest of all horses. In the nineteenth century, thousands of these ponies were taken to England, where they ______ carts of coal through tunnels that were too low for any other horse. Some did not see daylight for months at a time.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ pulled
+- pull || Hiện tại không hợp với "In the nineteenth century" và "were taken".
+- have pulled || Hiện tại hoàn thành không đi với một thời đã qua.
+- will pull || Tương lai không hợp với chuyện quá khứ.
+E "In the nineteenth century... were taken... did not see" → quá khứ đơn "pulled".
+#FSS H
+P In Bhutan, a small kingdom in the Himalayas, success is not measured by money alone. Every few years, officials with long lists of questions visit thousands of homes and ask people how well they sleep, how often they quarrel, and how many neighbors they could turn to for help. What the answers add up to, for the country as a whole and for each of its valleys, ______ then published as a single number.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ is
+- are || Chủ ngữ là cả mệnh đề "What the answers add up to" (số ít), không phải "answers" hay "valleys".
+- being || Câu sẽ không có động từ chính được chia.
+- have been || "Have" đi với số nhiều; chủ ngữ là một mệnh đề, tính số ít.
+E Bỏ phần chen "for the country... valleys": "What the answers add up to is then published" → mệnh đề làm chủ ngữ thì động từ số ít.
+#FSS M
+P Cooks used to put flour through a sieve in order to remove stones and insects. Flour is clean now, and they do it for another reason: it lets air in, which makes a cake lighter. It also makes trouble for anyone who measures flour by the cup. A cup of flour that has been through a sieve weighs about a fifth less than a cup that has not, so a careful recipe says which of ______ it means.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ the two
+- the both || "Both" không đi với "the" và không dùng sau "which of".
+- each || "Each" chỉ từng cái một, không thể chọn ra một cái từ "each".
+- either || "Either" nghĩa là "một trong hai"; "which of either" là hỏi chọn hai lần.
+E Có hai loại cốc bột (đã rây, chưa rây); "which of the two" = loại nào trong hai loại.
+#TRA M
+P In the caves of Waitomo, in New Zealand, the ceiling is covered with thousands of small blue lights, like a sky. Each is the tail of a young insect called a glow-worm. Below its light it hangs sticky threads, as an angler hangs a line. Small flies that have hatched in the river fly up toward what they take for the open air. ______ they are caught in the threads and eaten.
+Q Which choice completes the text with the most logical transition?
++ Instead,
+- Likewise, || Câu sau không kể việc giống thế; nó kể điều trái với điều con ruồi mong đợi.
+- For example, || Bị bắt không phải một ví dụ của việc bay lên trời.
+- In other words, || Câu sau không nói lại câu trước mà kể chuyện xảy ra tiếp.
+E Ruồi tưởng là trời thoáng; thay vì được ra ngoài, chúng mắc vào sợi dính → "Instead".
+#TRA M
+P Early teacups had no handles, and the saucer was deeper than it is now. Tea was poured into the cup very hot. A drinker who could not wait tipped some of it into the saucer, where it spread out and cooled quickly, and drank it from there. Paintings of the time show perfectly respectable ladies doing so. ______ the habit came to be thought vulgar, and the saucer, with nothing left to do but catch drops, grew flat.
+Q Which choice completes the text with the most logical transition?
++ Eventually,
+- Therefore, || Việc các quý bà vẫn làm thế không phải lý do khiến nó bị coi là thô.
+- Specifically, || Câu sau không nêu chi tiết của câu trước mà kể sự thay đổi về sau.
+- Meanwhile, || Không phải cùng lúc: lúc đầu là lịch sự, về sau mới bị coi là thô.
+E Trước: lịch sự; sau này: bị coi là thô, đĩa phẳng dần → "Eventually" (rốt cuộc, về sau).
+#TRA H
+P On some of the Galapagos Islands there is a forest whose trees are, strictly speaking, daisies. A few seeds of a small flowering plant reached the islands long ago and found no trees with which they had to compete for the light. Their descendants grew taller, and then grew trunks, and some are now fifteen meters high. Nobody who walks in their shade would think of a flower bed. ______ a botanist who is handed one of the blossoms will recognize the family at a glance.
+Q Which choice completes the text with the most logical transition?
++ All the same,
+- As such, || Việc cây trông không giống hoa không phải lý do khiến nhà thực vật nhận ra nó.
+- All in all, || Câu sau không tổng kết; nó đưa ra một dấu hiệu trái với vẻ ngoài vừa tả.
+- By then, || Không có mốc thời gian nào để "tới lúc ấy" chỉ vào; cả hai câu nói về hiện tại.
+E Nhìn cả cây thì không ai nghĩ tới hoa cúc; dù vậy, nhìn bông hoa thì nhận ra ngay → "All the same" (dẫu thế).
+#SYN M
+N A maglev train is held above its track by magnets.
+N Since it does not touch the track, it meets no resistance except that of the air.
+N A maglev line in Shanghai opened to the public in 2004.
+N Its trains have reached 431 kilometers an hour.
+N A maglev train cannot use ordinary railroad tracks.
+N A whole new line has to be built for it, which is very expensive.
+Q The student wants to explain why there are few maglev lines although the trains are fast. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Maglev trains have reached 431 kilometers an hour, but they cannot use ordinary tracks, and building a whole new line for them is very expensive.
+- Maglev trains are fast because magnets hold them above the track, and, since they do not touch it, they meet no resistance except that of the air. || Giải thích vì sao tàu NHANH, không nói vì sao có ít tuyến.
+- The maglev line in Shanghai, on which trains have reached 431 kilometers an hour, was opened to the public in 2004. || Chỉ giới thiệu một tuyến.
+- A maglev train is held above its track by magnets, so it cannot use the tracks on which ordinary railroad trains run. || Có một phần lý do nhưng thiếu cả tốc độ lẫn chi phí, hai điều câu hỏi cần.
+E Cần: tàu nhanh (nhượng bộ) + lý do ít tuyến (phải xây đường mới, rất đắt).
+#SYN H
+N The Whispering Gallery runs around the inside of the dome of St. Paul's Cathedral in London.
+N A whisper against the wall can be heard on the other side, more than thirty meters away.
+N In the 1870s Lord Rayleigh argued that the sound creeps along the curved wall.
+N Before that, it was thought that the dome above reflected the sound to one point.
+N Later, in a model of the gallery, Rayleigh put a narrow board against the wall between a whistle and a flame that moved when sound reached it.
+N With the board in place, the flame stopped moving.
+Q The student wants to present the evidence that the sound travels along the wall. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ When Rayleigh put a narrow board against the wall of a model, between a whistle and a flame that moved with sound, the flame stopped moving.
+- Rayleigh argued in the 1870s that the sound of a whisper creeps along the curved wall and is not reflected to one point by the dome above. || Nêu KẾT LUẬN của ông, không nêu bằng chứng.
+- A whisper against the wall of the gallery can be heard on the other side of the dome, although that is more than thirty meters away. || Là hiện tượng cần giải thích; cả hai cách giải thích đều hợp với nó.
+- Rayleigh built a model and used a whistle and a flame that moved when sound reached it in order to study how the sound traveled around the gallery. || Á quân: có dụng cụ nhưng thiếu tấm ván và kết quả, nên chưa chứng minh gì.
+E Chỉ một tấm ván hẹp sát tường mà chặn được tiếng → tiếng phải đi dọc theo tường. Đó là bằng chứng, không phải lời kết luận.

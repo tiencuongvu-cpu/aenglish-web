@@ -1,0 +1,247 @@
+#WIC H
+P When a famous man died in the eighteenth century, a plaster cast was often taken of his face before the burial. Sculptors valued these masks, since plaster does not flatter. They also learned to distrust them. Within hours of death the muscles loosen, the cheeks sink, and the mouth takes on a calm that it may never have had in life. Every line in the mask is exact, and the whole is a poor ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ likeness
+- material || Thạch cao làm mặt nạ tốt: "every line in the mask is exact".
+- souvenir || Đoạn nói về việc nhà điêu khắc dùng nó, không nói về kỷ niệm.
+- disguise || Không ai dùng mặt nạ này để che mặt.
+E Từng nét đều đúng, nhưng là nét của khuôn mặt đã chết: má hóp, miệng bình thản khác lúc sống → nhìn tổng thể không GIỐNG người ấy → "likeness".
+#WIC H
+P A candle that is marked with rings at equal distances will burn from one ring to the next in the same time, and such candles were used as clocks in medieval monasteries. Everything depended on still air. A draft from a door makes a candle burn faster, and nobody can see that it has done so, since a candle clock can be compared only with the sun, which has set when the clock is needed most. Its errors were not only likely but ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ undetectable
+- inexcusable || Đoạn không trách ai; nó nói không có cách nào biết đồng hồ sai.
+- negligible || Ngược: gió lùa làm nến cháy nhanh hơn là lỗi đáng kể.
+- intentional || Không ai cố ý làm nến cháy sai.
+E "Nobody can see that it has done so": ban đêm không có mặt trời để so → lỗi không thể phát hiện → "undetectable".
+#WIC X
+P Critics of the 1950s were appalled by paint-by-number kits, which sold in the millions. What could anyone learn, they asked, from a canvas on which every color had been decided in advance? The buyers seldom claimed to have learned anything. When they spoke of the kits, they spoke of an evening on which the kitchen table was cleared of bills, and nobody had to make up his mind about anything. The critics condemned as a poor apprenticeship what had been bought as ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ a respite
+- a credential || Không người mua nào muốn có bằng chứng về tài năng; họ "seldom claimed to have learned anything".
+- an extravagance || Á quân: dọn hóa đơn đi để tô tranh nghe như xa xỉ, nhưng đoạn không nói tới tốn kém mà nói tới sự nghỉ ngơi.
+- a deception || Người mua không lừa ai và cũng không bị lừa.
+E Một buổi tối không hóa đơn, không phải quyết định gì → lúc nghỉ ngơi → "a respite". Giới phê bình lại chấm nó như một bài học vẽ.
+K Câu cuối đặt hai cách nhìn cạnh nhau: bài học (giới phê bình) với... Hãy lấy từ chi tiết về BUỔI TỐI, không lấy từ lời chê.
+#WIC X
+P Henry James gave up writing by hand in his fifties and spoke his novels aloud to a secretary at a typewriter. Readers have blamed the change for the long, winding sentences of his last books. The blame assumes that a man who is talking has more words to spare. But James dictated the punctuation too, comma by comma, and he had the pages read back to him and altered them for days. Whatever made the late style what it is, it was not ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ garrulity
+- deliberation || Ngược: đọc cả dấu phẩy, sửa nhiều ngày chính là sự cân nhắc kỹ.
+- eccentricity || Văn ông có lạ hay không thì đoạn không bác; điều bị bác là ý "nói thì thừa lời".
+- fatigue || Không ai trong đoạn đổ cho sự mệt mỏi.
+E Lời chê cho rằng người đang NÓI thì dễ dư lời; đoạn cho thấy ông cân nhắc từng dấu phẩy → không phải thói nói nhiều → "garrulity".
+K Chỗ trống phải là tên gọi của chính giả định bị bác: "a man who is talking has more words to spare". Đừng chọn một lời chê khác mà đoạn không bàn tới.
+#WIC X
+P Laws of the sixteenth century told the merchants of several European cities what they might not wear: no silk sleeves, no gold buttons, no fur but rabbit. Historians used to read these lists as evidence of how plainly merchants dressed. It is now more usual to draw the opposite conclusion. Nobody troubles to forbid what nobody does, and the same cities passed the same laws every ten years. The lists are best read as a reluctant ______ to the wealth of those whom they were meant to humble.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ testimony
+- alternative || Luật không phải là thứ thay cho sự giàu có.
+- contribution || Luật không làm ai giàu thêm.
+- objection || Á quân: luật đúng là chống lại việc khoe của, nhưng câu hỏi là nhà sử học ĐỌC nó như bằng chứng của điều gì; phản đối thì không "reluctant".
+E Cấm đi cấm lại chứng tỏ người ta vẫn mặc lụa, đeo vàng → luật vô tình làm chứng cho sự giàu có → "testimony".
+K "Reluctant" là chìa khóa: luật không muốn thừa nhận mà vẫn thừa nhận. Từ nào chỉ nói luật CHỐNG sự giàu có thì không cần "reluctant".
+#TSP H
+P The following text is from Charles Dickens's 1841 novel The Old Curiosity Shop. Although I am an old man, night is generally my time for walking. In the summer I often leave home early in the morning, and roam about fields and lanes all day, or even escape for days or weeks together; but, saving in the country, I seldom go out until after dark, though, Heaven be thanked, I love its light and feel the cheerfulness it sheds upon the earth, as much as any creature living.
+Q Which choice best states the main purpose of the text?
++ To introduce an unusual habit of the narrator while guarding against a gloomy explanation of it
+- To contrast the pleasure that the narrator took in walking when young with what he feels in old age || Ông không kể gì về thời trẻ; "although I am an old man" chỉ nói tuổi bây giờ.
+- To argue that the city is a better place to walk in than the country for a person who is no longer young || Ở miền quê ông đi cả ngày và thích thú; không có lời khuyên nào.
+- To show that the narrator goes out at night chiefly because he wishes to avoid meeting other people || Đoạn không đưa ra lý do này, và ông còn nói mình yêu ánh sáng.
+E Thói quen lạ: già mà hay đi bộ ban đêm. Rồi ông nói ngay: tôi yêu ánh sáng như mọi người, để ta khỏi nghĩ ông là người u ám.
+#TSP X
+P Every list of the longest-lived people includes men and women from villages where births were not recorded until late. Scholars have checked some of these claims and found a grandfather's papers in use by his grandson, or a man who had added ten years to his age in order to escape the army. **None of this shows that people in such villages do not grow very old.** It shows that we do not know whether they do. A claim that rests on bad papers is not false on that account; it has merely lost the thing that was holding it up.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It warns against drawing from the evidence just given a conclusion stronger than it can bear.
+- It concedes that the evidence just given has probably been exaggerated by the scholars who found it. || Người viết không nghi ngờ các học giả; việc tìm ra giấy tờ sai được chấp nhận.
+- It defends the people of the villages against the charge that they lied about their ages on purpose. || Á quân vì có giọng bênh vực, nhưng đoạn vẫn nhận là có người khai thêm tuổi; câu in đậm nói về KẾT LUẬN rút ra được, không nói về đạo đức.
+- It states the view of the scholars that the rest of the text then shows to rest upon bad papers. || Phần sau ủng hộ câu in đậm ("It shows that we do not know"), không bác nó.
+E Giấy tờ sai → dễ kết luận "vậy là họ không sống lâu". Câu in đậm chặn lại: bằng chứng chỉ cho thấy ta KHÔNG BIẾT.
+K Phân biệt "chứng minh là sai" với "không còn căn cứ để tin". Cả đoạn xoay quanh khác biệt này.
+#CTC X
+P1 The workers whom we interviewed fifty years after the strike described it vividly, and they were wrong. Three out of four said that the young man was shot on the day the factory closed. The police file, the newspapers, and his gravestone agree that he was shot four years earlier, at a small march that had nothing to do with the closing. Memory of this kind can be of no use to a historian.
+P2 When forty people who have not spoken to one another make the same mistake, I stop asking whether they remember well. To have lost a friend at a march that changed nothing is hard to tell and harder to live with. Moved to the day when the whole town lost its work, his death has a cause and a meaning. I learn the date from the gravestone. What the date could not tell me, I learn from the error.
+Q Based on the texts, how would the author of Text 2 most likely characterize the conclusion of Text 1?
++ As the result of asking of the memories only the one question that other sources already answer
+- As too trusting of the police and the newspapers, which had reasons of their own to give an earlier date || Tác giả 2 tin ngày trên bia mộ: "I learn the date from the gravestone".
+- As too severe, since most of the workers had described the events of the day on which the factory closed correctly || Tác giả 2 nhận đó là "the same mistake", không nói họ nhớ đúng.
+- As a fair account of these memories but not of those that are written down soon after the events they describe || Tác giả 2 không coi kết luận ấy là đúng với các ký ức này.
+E Text 1 chỉ hỏi "ngày nào?", điều mà bia mộ đã trả lời. Text 2 dùng ký ức cho câu hỏi khác: cái chết ấy có ý nghĩa gì với họ.
+K Hai tác giả đồng ý về SỰ KIỆN (ký ức sai ngày). Họ khác nhau về việc cái sai dùng được vào đâu. Loại đáp án bắt tác giả 2 bảo vệ ngày sai.
+#CID H
+P Most people who sit in a perfectly silent room begin, after a few minutes, to hear a faint ringing. It does not come from the room. The brain, which is used to a steady flow of signals from the ears, seems to turn up its own sensitivity when the flow stops, as a person turns up a radio that is playing too softly, and it then hears its own noise. In people who have lost part of their hearing, the same thing may go on all day long. That is why a hearing aid, which lets in more sound, can make a ringing in the ears less loud.
+Q According to the text, why can a hearing aid make a ringing in the ears less loud?
++ It gives the brain the signals for lack of which it has increased its sensitivity.
+- It covers the ringing with outside sounds that are louder than the ringing itself. || Nghe rất hợp lý, nhưng đoạn giải thích khác: thêm tín hiệu thì não thôi tăng độ nhạy, không phải át tiếng ù.
+- It restores the part of the ear that had begun to produce the ringing by itself. || Tiếng ù do não tự nghe nhiễu của mình, và máy không chữa tai.
+- It plays softly enough that the brain no longer needs to listen for other sounds. || Hình ảnh cái radio nhỏ tiếng chỉ để ví việc não tự tăng độ nhạy.
+E Thiếu tín hiệu → não tăng độ nhạy → nghe thấy nhiễu. Máy trợ thính cho thêm âm thanh vào → không còn lý do để tăng.
+#CID X
+P Everyone knows that a year is about a quarter of a day longer than 365 days, and that an extra day every four years makes up the difference. Fewer people know that the quarter is a little too much. The true excess is smaller by some eleven minutes, and a calendar that ignores them gains a day in about 128 years. By 1582 it had gained ten. Pope Gregory's reform is remembered for dropping those ten days, which caused much confusion and was needed only once. Its lasting part was duller: a century year has a leap day only if it can be divided by 400.
+Q Which choice best states the main idea of the text?
++ The less remembered part of a calendar reform is the one that corrects the error for which the reform was needed.
+- The reform of 1582 dropped ten days from the calendar because too few leap days had been added in the centuries before it. || Ngược: thêm QUÁ NHIỀU ngày nhuận nên lịch bị dư mười ngày.
+- The error of eleven minutes a year was so small that nobody noticed it until the calendar had gained a total of ten days. || Đoạn không nói khi nào người ta nhận ra sai lệch.
+- The confusion that was caused by dropping ten days could have been avoided if the rule for century years had been enough by itself. || Đoạn nói bỏ mười ngày là cần một lần; quy tắc năm trăm chỉ ngăn sai lệch VỀ SAU.
+E Bỏ mười ngày: nổi tiếng, làm một lần, chữa hậu quả. Quy tắc chia hết cho 400: ít ai nhớ, nhưng chữa chính nguyên nhân (mười một phút mỗi năm).
+K Từ nối ý là "Its lasting part was duller". Ý chính nằm ở chỗ đối lập: phần được nhớ với phần có tác dụng lâu dài.
+#COT X
+P Expert billiards players look steadily at the ball for about a second longer than beginners do before they strike it. The long look might help because the eye gathers more exact information about where to aim. Psychologist Renske Bakker claims that it helps in another way: a player whose eyes are fixed on one point is less easily disturbed by thoughts about winning or losing.
+Q Which finding, if true, would most directly support Bakker's claim?
++ The long look improved the play of experts when money was at stake, but when nothing was at stake they played as well without it.
+- The long look improved the play of experts on difficult shots, but on easy shots they played just as well without it. || Cú khó cần thông tin chính xác hơn, nên điều này hợp với cách giải thích KIA.
+- Beginners who were taught to use the long look played better after a week than beginners who were not taught to do so. || Cho thấy nhìn lâu có ích, nhưng không cho biết có ích vì lý do nào.
+- Experts who were losing a match looked at the ball for a shorter time before each shot than experts who were winning it. || Thấy hai việc đi cùng nhau; có thể vì thua nên vội, không cho biết cái nhìn giúp bằng cách nào.
+E Nếu nhìn lâu là để lấy thông tin thì phải có ích cả khi không có gì để mất. Chỉ có ích khi CÓ tiền cược → nó giúp giữ đầu óc khỏi lo lắng.
+K Hai cách giải thích cùng đoán "nhìn lâu thì tốt". Tìm điều kiện mà chúng đoán KHÁC nhau: cùng cú đánh, chỉ khác có áp lực hay không.
+#COT H
+P "Luke Havergal" is an 1896 poem by Edwin Arlington Robinson in which a voice speaks to a man whose beloved has died. A student claims that the voice presents itself as one that does not belong to the world of the living.
+Q Which quotation from "Luke Havergal" most effectively illustrates the claim?
++ "Out of a grave I come to tell you this, / Out of a grave I come to quench the kiss / That flames upon your forehead"
+- "Go to the western gate, Luke Havergal, / There where the vines cling crimson on the wall, / And in the twilight wait for what will come." || Giọng nói ra lệnh và cảnh có vẻ lạ, nhưng chưa cho biết người nói là ai.
+- "The leaves will whisper there of her, and some, / Like flying words, will strike you as they fall" || Lá được tả như biết nói; câu này không nói về chính giọng đang nói.
+- "No, there is not a dawn in eastern skies / To rift the fiery night that's in your eyes" || Nói về nỗi đau của Luke, không nói người nói từ đâu tới.
+E "Out of a grave I come": người nói tự giới thiệu là đến từ dưới mộ, không thuộc thế giới người sống.
+#COQ X
+P A railroad company announced that its service had never been better, and it gave a figure to prove it: the share of its trains that arrived on time had risen from 58 percent to 91. Passengers on the same line insisted that the journey had become slower. The company's own records suggest that both were telling the truth, since between 2005 and 2025 ______
+T One Railroad Line
+R Year|Minutes allowed by the timetable|Average minutes taken|Trains on time
+R 2005|50|52|58%
+R 2015|56|54|79%
+R 2025|64|57|91%
+Q Which choice most effectively uses data from the table to complete the statement?
++ the average journey grew longer by 5 minutes, but the time that the timetable allowed for it grew by 14.
+- the share of trains that arrived on time rose by 33 percentage points, the greater part of it before 2015. || Chỉ nhắc lại con số của công ty, không cho biết vì sao hành khách cũng đúng.
+- the average journey went from 2 minutes more than the timetable allowed to 7 minutes less than it allowed. || Á quân: giải thích vì sao tàu đúng giờ hơn, nhưng nghe như tàu chạy NHANH lên; không cho thấy chuyến đi chậm đi.
+- the average journey grew longer by 5 minutes, and in 2025 nearly one train in ten still arrived late. || Chỉ đứng về phía hành khách; không giải thích vì sao tỉ lệ đúng giờ tăng.
+E Chuyến đi chậm thêm 52 → 57 (hành khách đúng). Giờ tàu cho phép nới 50 → 64 (nên "đúng giờ" dễ hơn: công ty đúng).
+K "Both were telling the truth" cần một câu có ĐỦ hai phần: thời gian thật tăng và thời gian cho phép tăng nhiều hơn.
+#INF H
+P The mud at the bottom of a lake holds pollen from every year of its history, and by counting the grains in each layer scientists can tell which plants grew nearby. They do not simply take the plant with the most grains to have been the most common. A pine tree gives its pollen to the wind, and throws out millions of grains that may travel for a hundred miles. A linden tree depends on bees and makes very little. A layer in which there are fifty grains of pine and five of linden may therefore come from a time when ______
+Q Which choice most logically completes the text?
++ lindens were more common than pines on the shores of the lake.
+- bees were too few to carry the pollen of all the lindens near the lake. || Linden vốn đã ít phấn; không cần giả định thiếu ong.
+- pines grew on the shores of the lake and lindens only farther away. || Đó là cách hiểu đơn giản mà đoạn bảo là không nên làm.
+- the wind blew less strongly across the lake than it does today. || Gió yếu thì ít phấn thông hơn; không suy ra được từ con số này.
+E Thông thả rất nhiều phấn và bay xa; linden rất ít. Năm mươi hạt thông có thể từ rất xa, năm hạt linden có thể là cả một rừng linden bên hồ.
+#INF X
+P A man whose brain had been injured could no longer keep a new memory for more than a minute. A doctor asked him to trace the outline of a star while looking at his hand only in a mirror, which is hard for anyone. He did it badly on the first day, better on the second, and almost without error on the third. Each morning the doctor had to introduce herself, and each morning he assured her that he had never seen such a task. On the last day he was surprised at how easy it was. His surprise and his skill, taken together, suggest that ______
+Q Which choice most logically completes the text?
++ learning how to do something does not depend on remembering that one has done it.
+- the injury had been less serious than his doctor supposed on the first of the three days. || Ông vẫn không nhận ra bác sĩ mỗi sáng; trí nhớ về sự việc không khá lên.
+- a task that is hard for anyone else is easier for a person who has lost his memory. || Ngày đầu ông làm tệ như mọi người.
+- he remembered the task from day to day but was ashamed to say so to his doctor. || Nếu nhớ thì ông đã không ngạc nhiên vì thấy dễ ở ngày cuối.
+E Kỹ năng tăng dần (có học), nhưng ông ngạc nhiên vì không nhớ đã tập → học CÁCH LÀM và nhớ VIỆC ĐÃ LÀM là hai chuyện khác nhau.
+K "Taken together": đáp án phải giải thích được cả hai dữ kiện. Bỏ một trong hai là sai.
+#BOU H
+P Italian potters of the Renaissance painted their plates before the last firing, on a white glaze that was still a dry powder. The powder drank the color at once, as plaster ______ line that had been drawn could not be wiped away. A plate by a master shows no hesitation, because a plate that showed any was thrown out.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ does, and a
+- does and, a || Dấu phẩy đứng sau "and" thay vì trước nó.
+- does, a || Hai câu đủ nối chỉ bằng dấu phẩy.
+- does and a || Thiếu dấu phẩy: cần đóng phần chen "as plaster does" và ngăn hai câu đủ.
+E "The powder drank the color at once, as plaster does" là câu đủ; "a line... could not be wiped away" là câu đủ → ", and".
+#BOU H
+P At White Sands, in New Mexico, a line of footprints more than ten thousand years old crosses the bed of a dry lake for almost a mile. They were made by a small adult or a teenager, and here and there beside them are the prints of a child of about ______ was carrying the child and now and then set it down to rest. The same feet came back later, alone.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ three. Whoever made them
+- three, whoever made them || Hai câu đủ nối chỉ bằng dấu phẩy.
+- three. Whoever made them, || Dấu phẩy cắt chủ ngữ "Whoever made them" khỏi động từ "was carrying".
+- three whoever made them || Hai câu đủ dính liền nhau, không có dấu ngăn.
+E "Whoever made them" là CHỦ NGỮ của "was carrying" → bắt đầu câu mới, và không có dấu phẩy giữa chủ ngữ với động từ.
+#BOU X
+P In the 1940s the air of Los Angeles turned brown and stung people's eyes, and the city blamed a factory. The factory was closed, and the air stayed brown. What Arie Haagen-Smit, a chemist who had been studying the smell of pineapples, showed in the early ______ that the haze came out of no chimney at all: it was made in the sky, by sunlight, from the exhaust of cars.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ 1950s was
+- 1950s, was || Dấu phẩy cắt chủ ngữ ("What Arie Haagen-Smit... showed in the early 1950s") khỏi động từ "was".
+- 1950s was, || Dấu phẩy cắt "was" khỏi phần "that the haze..." mà nó cần.
+- 1950s: was || Trước dấu hai chấm phải là câu đủ; ở đây mới chỉ có chủ ngữ.
+E Cả mệnh đề "What Arie Haagen-Smit... showed in the early 1950s" là CHỦ NGỮ của "was" → không có dấu nào giữa hai phần.
+K Hai dấu phẩy quanh "a chemist who..." đã đủ cặp. Chủ ngữ dài bao nhiêu cũng không được ngăn khỏi động từ bằng một dấu phẩy lẻ.
+#BOU X
+P Some of the oldest sundials in England are scratched on the south walls of churches. They have no numbers and are divided into only a few parts, because what the priest needed to know was not what time it ______ service should begin. An hour, for most people who walked past such a wall, was not a length of time but a bell.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ was but when the next
+- was? But when the next || "what time it was" là câu hỏi gián tiếp trong một câu kể, không có dấu hỏi.
+- was; but when the next || Dấu chấm phẩy cắt đôi cặp "not... but...", và phần sau không phải câu đủ.
+- was, but when, the next || Dấu phẩy sau "when" cắt nó khỏi mệnh đề của nó.
+E "was not what time it was but when the next service should begin": cặp "not... but..." nối hai mệnh đề danh từ ngang hàng, không cần dấu.
+K Thấy "what" và "when" thì đừng vội nghĩ tới dấu hỏi: đây là câu hỏi GIÁN TIẾP. Cặp "not X but Y" giữ liền một khối.
+#FSS H
+P The screw press that squeezed the juice from Roman grapes was the ancestor of the one on which Gutenberg printed. What a printer asks of a press, however, is not what a winemaker asks. Grapes need to be squeezed slowly and for a long time. A sheet of paper, pressed against wet type, ______ a single sharp pull, and a printer who let the pressure linger would have smudged the page.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ needs
+- needing || Sau chủ ngữ "A sheet of paper" cần động từ được chia, rồi mới tới ", and a printer...".
+- need || Chủ ngữ là "a sheet" (số ít), không phải "grapes" hay "paper... type".
+- to need || Động từ nguyên thể không làm động từ chính được.
+E Bỏ phần chen "pressed against wet type": "A sheet of paper needs a single sharp pull" → số ít, hiện tại.
+#FSS X
+P Brought to England by the Romans or the Normans and later raised by the million for hunting, ______ Gamekeepers feed it, kill the foxes that would eat it, and plant small woods for it to hide in. It is a bird of the Asian hills that has become, without moving a feather of its own accord, an English institution.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ the pheasant owes its place in the English countryside entirely to human beings.
+- human beings are responsible for the pheasant's place in the English countryside. || Cụm mở đầu sẽ tả "human beings": con người được đem tới và nuôi để săn.
+- the pheasant's place in the English countryside is owed entirely to human beings. || Á quân: cụm mở đầu sẽ tả "place" (chỗ đứng), không phải con chim.
+- it is to human beings that the pheasant owes its place in the English countryside. || Sau dấu phẩy là "it" giả; thứ được đem tới phải đứng ngay đó.
+E "Brought to England... and later raised" tả con chim → ngay sau dấu phẩy phải là "the pheasant".
+K "The pheasant's place" trông như nói về con chim, nhưng danh từ chính là "place". Hỏi: cái gì được "brought"? Chim, không phải chỗ đứng.
+#FSS H
+P Off the coast of Peru, cold water rises from the deep, and the anchovies that feed in it were once the largest catch of any fish in the world. In 1970 the boats took about twelve million tons. Two years later a warm current spread over the cold one. By the time the government closed the fishery in 1973, the catch ______ to less than a fifth of what it had been, and it took twenty years to recover.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ had fallen
+- has fallen || Hiện tại hoàn thành không đi với mốc quá khứ "By the time the government closed...".
+- would fall || Nói về việc sẽ xảy ra SAU mốc ấy; ở đây việc giảm đã xong trước đó.
+- was falling || Đang giảm thì không thể xác định "to less than a fifth" như một kết quả đã xong.
+E "By the time + quá khứ đơn" → việc đã xong trước mốc đó → quá khứ hoàn thành "had fallen".
+#TRA H
+P A bobsled that weighs more runs faster, since its weight pulls it down the hill while the air holds it back. The rules therefore set a limit for the sled and its crew together. A light crew may add metal to its sled until the limit is reached. One might expect heavy athletes to have no advantage left. ______ the whole load has first to be pushed from a standstill, and it is better to have weight that can run than weight that has to be carried.
+Q Which choice completes the text with the most logical transition?
++ But
+- Therefore, || Câu sau bác điều vừa nghĩ tới, không rút ra từ nó.
+- Likewise, || Câu sau không đưa thêm một trường hợp giống thế.
+- At any rate, || Dùng để gạt chuyện trước sang bên; câu sau lại trả lời thẳng vào nó.
+E "One might expect... no advantage left" → điều ngược lại: người nặng vẫn có lợi lúc đẩy → "But".
+#TRA X
+P A gutter collects the rain that falls on a roof and leads it away from the wall. Medieval builders, who had no cheap metal, made the roof reach far beyond the wall. Later builders put a stone ledge over each window, with a groove cut on the underside so that the water would let go before it ran back. None of these things looks like the others. ______ each is an answer to the same discovery, which every builder makes sooner or later: a house is destroyed not by the rain that hits it but by the rain that stays.
+Q Which choice completes the text with the most logical transition?
++ At bottom, though,
+- To be specific, || Câu sau đi từ cái riêng lên điều chung, không đi vào chi tiết.
+- By the same token, though, || "By the same token" nghĩa là "cũng vì lẽ ấy"; việc chúng trông khác nhau không phải lý do khiến chúng giống nhau.
+- In the meantime, though, || Cụm này nói hai việc xảy ra cùng một lúc. Ở đây không có chuyện thời gian, mà là bề ngoài với bản chất.
+E Bề ngoài khác nhau; về bản chất thì cùng trả lời một vấn đề → "At bottom, though" (xét tới gốc thì).
+K Hỏi quan hệ là THỜI GIAN hay TẦNG SÂU. "Looks like" (bề ngoài) đối với "each is an answer to the same discovery" (bản chất).
+#TRA H
+P Fishermen noticed long ago that some sardines taste better after a few years in the can. The oil works its way into the flesh, and the small bones grow soft. In France, good sardines are sold with the year of the catch printed on the lid, and careful owners turn the cans over every few months. ______ a fish that most people buy because it is cheap and needs no care is treated, by some, like wine.
+Q Which choice completes the text with the most logical transition?
++ In short,
+- On the other hand, || Câu sau không đưa ra mặt trái; nó gộp các chi tiết vừa kể.
+- Until recently, || Câu sau ở hiện tại và không đối chiếu với ngày trước.
+- For example, || Câu sau khái quát hơn câu trước, không phải một ví dụ của nó.
+E Ghi năm đánh bắt, xoay hộp vài tháng một lần → gộp lại: được đối xử như rượu vang → "In short".
+#SYN H
+N Cloisonné is a way of decorating metal with colored glass.
+N Thin wires are fixed to the surface to form many small cells.
+N Each cell is filled with powdered glass of one color, and the object is heated until the glass melts.
+N The wires keep the melted colors from running together.
+N Most makers let the wires show as part of the design.
+N In the 1870s the Japanese artist Namikawa Sosuke developed a way of removing the wires before the last firing.
+Q The student wants to explain why Namikawa Sosuke's work was technically surprising. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In cloisonné it is the wires that keep the melted colors from running together, yet Namikawa Sosuke developed a way of removing them before the last firing.
+- Most makers of cloisonné let the wires show as part of the design, but Namikawa Sosuke, who worked in Japan in the 1870s, did not want them to be seen. || Nói khác về SỞ THÍCH; ghi chú cũng không nói ông "không muốn". Không cho thấy khó ở chỗ nào.
+- In the 1870s the Japanese artist Namikawa Sosuke developed a new way of making cloisonné, in which metal is decorated with glass of many colors. || Nói có cách mới nhưng không cho biết mới ở điểm gì.
+- To make cloisonné, an artist fixes wires to a metal surface, fills each of the cells with powdered glass of one color, and heats the object until it melts. || Chỉ tả cách làm thông thường, không nhắc tới Namikawa.
+E Đáng ngạc nhiên vì dây là thứ GIỮ cho màu khỏi chảy lẫn vào nhau, vậy mà ông bỏ dây đi được.
+#SYN X
+N Army ants are nearly blind.
+N Each ant follows the scent left by the ants ahead of it and adds its own.
+N In this way, many thousands of ants hunt together, although none of them leads.
+N Sometimes rain cuts a group of ants off from the rest.
+N If the trail of such a group bends back on itself, the ants follow one another in a circle.
+N They may go on until they die.
+N The circle is known as an ant mill.
+Q The student wants to argue that the ants' success in hunting and their death in an ant mill have a single cause. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because each ant follows the scent of those ahead, thousands can hunt together without a leader, and, when a trail bends back on itself, can walk together to their death.
+- Although many thousands of army ants are able to hunt together without a leader, a group that rain has cut off from the rest may walk in a circle until its members die. || Á quân: có đủ hai kết cục nhưng đặt chúng đối nhau bằng "Although", không nêu nguyên nhân CHUNG.
+- Because army ants are nearly blind, a group of them that has been cut off from the rest by rain may follow one another in a circle, which is known as an ant mill. || Chỉ giải thích cái chết, không nói tới thành công khi săn mồi.
+- Each army ant follows the scent that has been left by the ants ahead of it and adds its own, and in this way many thousands of them hunt together with no leader. || Chỉ giải thích thành công, không nói tới vòng tròn chết.
+E Nguyên nhân chung: con nào cũng đi theo mùi của con trước. Nó cho ra cả hai kết cục: săn chung được, và cùng đi vòng tới chết.
+K "A single cause" đòi MỘT nguyên nhân và HAI kết quả trong cùng một câu. Đếm đủ ba thứ rồi mới chọn.

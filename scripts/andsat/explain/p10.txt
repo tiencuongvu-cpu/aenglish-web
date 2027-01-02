@@ -1,0 +1,314 @@
+@p10.1 cb3e07
+S Khách muốn "AVOID rain" và được khuyên đi tháng BẢY.
+S Hàng July ghi 12, nhỏ nhất bảng.
+S Đáp án nêu đúng số 12 của tháng Bảy: C.
+A Tháng Mười 60, tháng Bảy 12: ít hơn, không phải nhiều hơn.
+B 210 là của tháng Một, mùa mưa nhất. Đáp án á quân nếu đọc nhầm hàng.
+D Nửa của 95 là gần 48, không phải 12.
+M Hai bước cho mọi câu bảng: câu văn cần HÀNG nào (July), rồi số trong đáp án có đúng hàng ấy không.
+
+@p10.2 be954e
+S Câu nói về COOKBOOKS, từ 2015 tới 2025.
+S Hàng Cookbooks: 600, rồi 1,500.
+S "Rose from 600 to 1,500": đáp án B.
+A 350 và 900 là của sách du lịch, lại còn đảo chiều.
+C 4,200 là của tiểu thuyết.
+D Số đúng, chiều đúng, nhưng là sách du lịch. Đáp án á quân.
+M Đặt ngón tay lên đúng hàng rồi mới đọc số. Cả ba đáp án sai đều lấy số có thật từ hàng khác.
+
+@p10.3 9ba564
+S Người ta tưởng Ô TÔ nhanh nhất. "IN FACT," báo điều ngược lại.
+S Ô tô 40 phút. Cái nào dưới 40? Tàu, 35.
+S Tàu nhanh hơn 5 phút: đáp án A.
+B Số đúng, nhưng xe đạp chậm hơn thì không bác được gì.
+C Xe buýt 50, CHẬM hơn 10 phút, không phải nhanh hơn.
+D Số đúng, nhưng lại khen ô tô. Đáp án á quân.
+M Số đúng chưa đủ, phải làm đúng VIỆC câu văn cần. In fact cần một số liệu phá được niềm tin ở câu trước.
+
+@p10.4 7e8b3a
+S Cần ngọn CAO NHẤT trong bảng.
+S Hai số lớn nhất: 5,897 và 5,895. Chênh 2 mét.
+S Lớn hơn là Cotopaxi: đáp án D.
+A 3,776 chỉ đứng thứ ba.
+B 3,403 thấp nhất.
+C Kilimanjaro nổi tiếng hơn, nhưng thua 2 mét. Đáp án á quân.
+M Hai số gần giống nhau thì so từng chữ số từ trái sang. Và dùng bảng, đừng dùng tiếng tăm.
+
+@p10.5 0cc581
+S Hỏi câu lạc bộ TĂNG nhiều nhất, không hỏi đông nhất.
+S Lấy Grade 10 trừ Grade 9: chess 7, drama giảm 18, robotics 23, music 1.
+S Robotics: đáp án B.
+A Tăng 7, ít hơn 23.
+C Music có 31 bạn, khá đông, nhưng chỉ tăng 1.
+D Drama có số 40 lớn nhất bảng, mà lại mất người. Đáp án á quân vì số to hút mắt.
+M Gained, increased, grew: làm phép TRỪ. Largest, most: đọc thẳng số. Gạch động từ trong câu hỏi trước khi nhìn bảng.
+
+@p10.6 7b8e7e
+S Cô giáo: ngủ NHIỀU hơn có thể giúp.
+S Hàng 8 giờ: 83. Hàng 5 giờ: 61.
+S 83 so với 61: đáp án C.
+A Đủ hai số, nhưng gán ngược. Đáp án á quân.
+B 77 là của nhóm 7 giờ.
+D 68 là của nhóm 6 giờ, và nhóm 7 giờ được 77 chứ không phải 83.
+M Câu so sánh có HAI cặp (giờ, điểm). Kiểm từng cặp với bảng, sai một cặp là loại.
+
+@p10.7 1f47df
+S Bãi được dọn có rác GIẢM HƠN MỘT NỬA.
+S Sandy Cove: 120, nửa là 60, còn 45. Dưới 60, đạt.
+S Đáp án A.
+B East Bay tăng lên 150.
+C Pine Beach có giảm, nhưng từ 95 chỉ còn 90. Đáp án á quân.
+D Gull Point tăng nhẹ.
+M More than half: tính nửa của số ĐẦU rồi so. Bỏ ngay những hàng tăng, còn lại chỉ phải tính một hai hàng.
+
+@p10.8 420e1d
+S "At Riverside, UNLIKE at Northside": điều đúng ở Riverside mà sai ở Northside.
+S Riverside: 280 nói hai thứ tiếng trở lên, 220 nói một. Northside: 190 và 310.
+S Ở Riverside nhóm hai thứ tiếng đông hơn: đáp án D.
+A Riverside có 280, trên 200.
+B 310 là của Northside.
+C Đúng với Northside, sai với Riverside. Đáp án á quân nếu lẫn hai trường.
+M Unlike cần kiểm hai lần: đúng với nơi này, và KHÔNG đúng với nơi kia.
+
+@p10.9 37b8b4
+S Kết luận: loài A phản ứng với KHÓI chứ không phải NHIỆT.
+S Cần số của loài A cho cả khói và nhiệt: 71 và 15.
+S Và 15 gần bằng 12 khi không làm gì, nên nhiệt coi như vô ích. Đáp án C.
+A Chỉ có nhiệt, không có khói.
+B So loài A với loài B, không so khói với nhiệt. Đáp án á quân vì có số 71.
+D Chỉ có lúc không xử lý.
+M Rather than X: bảng chứng minh phải có cả hai thứ bị so. Hàng None là mốc để biết bao nhiêu thì coi là không tác dụng.
+
+@p10.10 3fa610
+S Ý cần chứng minh: KHOẢNG CÁCH từ cây tới đường quan trọng.
+S Trồng sát (Elm, Mill): giảm 52 xuống 44, 47 xuống 38. Trồng xa (Dock): 50 xuống 49.
+S 8 và 9 so với 1: đáp án B.
+A Một con số ở một đường không cho thấy điều gì.
+C Số đúng, nhưng so Dock với Elm về tốc độ, không so mức giảm. Đáp án á quân.
+D Cả ba đường đều giảm thì mất luôn chỗ khác nhau.
+M Muốn nói yếu tố X quan trọng: đặt nhóm có X cạnh nhóm không có X, và so mức THAY ĐỔI.
+
+@p10.11 f474d5
+S Quan chức: thành công chung cho mọi vùng. "HOWEVER", miền Nam "tell a DIFFERENT story".
+S Nam: 28 lên 41. Bắc: 35 lên 91.
+S Xuất phát gần nhau mà bị bỏ xa: đáp án D.
+A Chỉ nói năm 2000, chưa có câu chuyện nào.
+B Một mốc lẻ, khó thấy miền Nam tụt lại.
+C Số đúng, nhưng kết luận "every region has made progress" lại giống lời quan chức. Đáp án á quân.
+M Đọc cả phần BÌNH LUẬN gắn sau số liệu. Số đúng mà lời bình đi ngược hướng câu văn thì vẫn sai.
+
+@p10.12 351d90
+S Người đồng nghiệp: giá vé cản khách ở MỘT bảo tàng thôi.
+S Trừ hai cột: Art tăng 1,800, Science tăng 100.
+S Một bên tăng mạnh, một bên gần như không: đáp án A.
+B Chỉ nói ngày thu tiền.
+C Chỉ nói ngày miễn phí.
+D Cả hai đều tăng thì ủng hộ người đề xuất. Đáp án á quân.
+M Chữ ONLY ONE cần hai con số trái nhau. Xác định đang bênh AI trước khi chọn số.
+
+@p10.13 59f10b
+S Kết luận: cách nào tốt còn tùy phải nhớ BAO LÂU.
+S Sau 10 phút: 34 hơn 28, học một mạch thắng. Sau một tuần: 9 thua 21, học chia ngày thắng.
+S Thứ tự đảo lại: đáp án C.
+A Chỉ có một nhóm, không biết ai thắng. Đáp án á quân.
+B Tổng số phút bằng nhau là cách làm thí nghiệm, không phải kết quả.
+D Sau một tuần nhóm một mạch chỉ nhớ 9.
+M Depends on: đáp án phải có hai trường hợp với hai người thắng KHÁC nhau.
+
+@p10.14 708f89
+S "Night herons are gradually REPLACING gray herons": một loài lên, một loài xuống.
+S Gray: 140 xuống 64. Night: 60 lên 151.
+S Có cả hai chiều: đáp án A.
+B Chỉ tới 2010, lúc gray vẫn đông hơn.
+C Tổng số tăng nhẹ, không cho biết ai thay ai.
+D Night heron tăng đều, nhưng thiếu vế loài kia giảm. Đáp án á quân.
+M Replace = A giảm VÀ B tăng. Nếu chỉ B tăng thì có thể cả hai cùng đông lên.
+
+@p10.15 46bcda
+S Giả định: loại RẺ nhất bán nhiều nhất. Thực tế không phải.
+S Rẻ nhất là e-book, $10, bán 5,000. Paperback $14 bán 9,000.
+S Đặt hai loại ấy cạnh nhau: đáp án B.
+A Đắt nhất bán ít nhất, hợp với giả định.
+C Rẻ hơn bán nhiều hơn, cũng hợp với giả định. Đáp án á quân vì có e-book.
+D Chỉ nói giá, không có số bán.
+M Muốn bác câu "rẻ nhất bán chạy nhất", phải nhắc đúng món rẻ nhất và một món đắt hơn mà bán chạy hơn.
+
+@p10.16 c8f06b
+S Ý: hàng rào CÓ ÍCH nhất ở gần rừng.
+S Ích của rào = có rào trừ không rào. Gần rừng: 82 trừ 31 là 51. Ngoài đồng: 79 trừ 76 là 3.
+S Nêu cặp 82 và 31: đáp án D.
+A Đó là số ngoài đồng trống.
+B So hai nơi khi KHÔNG rào, chưa nói rào giúp gì.
+C So hai nơi khi CÓ rào: 82 và 79 gần bằng nhau. Đáp án á quân.
+M Ích của một việc đo bằng có và không có việc ấy, ở CÙNG một chỗ. Đừng so chéo hai chỗ.
+
+@p10.17 919e7c
+S Lời khuyên: tập VỪA PHẢI cũng đáng, khỏi cần nhiều.
+S 0 lên 30 phút: 76 xuống 65, giảm 11. 30 lên 60 phút: chỉ giảm thêm 1.
+S Phần lớn lợi ích tới từ 30 phút đầu: đáp án B.
+A Chỉ nói không tập thì xấu.
+C Càng tập càng thấp, nghe như nên tập thật nhiều. Đáp án á quân.
+D Khen nhóm 60 phút, ngược với ý modest.
+M Modest, enough, need not do a great deal: tìm chỗ lợi ích CHẬM lại. Tính từng khoảng giảm rồi so các khoảng.
+
+@p10.18 8abb2d
+S One-sided = chỉ một bên còn viết.
+S Thập niên 1930: Ito gửi 56, Baum gửi 12.
+S Đáp án A nêu cả hai chiều.
+B Chỉ có chiều của Ito. Ito viết nhiều hơn chưa cho biết Baum thế nào. Đáp án á quân.
+C Cộng cả hai lại thì mất sự lệch.
+D Số của thập niên 1920, và 38 với 41 gần bằng nhau.
+M One-sided, unequal, uneven: bắt buộc có HAI số của hai bên, trong CÙNG một thời kỳ.
+
+@p10.19 b41283
+S Nhà phân tích: máy bay có tốn nhất hay không còn TÙY số ghế có người.
+S Thử ca lợi nhất cho máy bay: đầy, 18. Ca bất lợi nhất cho ô tô: nửa đầy, 14.
+S 18 vẫn hơn 14, nên với hai loại xe này lời ông không đứng vững: đáp án C.
+A Nói ngược: 18 không ít hơn 14. Đáp án á quân nếu đọc nhanh.
+B Đúng số, nhưng không so với ô tô.
+D Khi đầy, máy bay 18 còn ô tô 7.
+M Even khi so hai phía: lấy trường hợp TỐT nhất của bên này đấu với XẤU nhất của bên kia. Vẫn thua thì kết luận chắc chắn.
+
+@p10.20 1a3b0c
+S Ý: lợi thế của đồng KHÔNG tùy điều kiện phòng.
+S Cần cả hai phòng: đồng 6 và 4, thép 82 và 88.
+S "In EITHER room": đáp án D.
+A Chỉ phòng ẩm, và chỉ nói nhựa.
+B Chỉ nói thép đổi theo phòng.
+C Đồng hơn nhựa rất rõ, nhưng chỉ ở phòng khô. Đáp án á quân.
+M Does not depend on, regardless of, in all cases: số liệu phải có ĐỦ mọi điều kiện. Một phòng là chưa đủ.
+
+@p10.21 4c6a25
+S Quảng cáo hứa hai điều: nhanh gấp đôi, và "MISS NOTHING". Nhà nghiên cứu KHÔNG đồng ý.
+S Tốc độ 430 thì gần đúng lời hứa. Chỗ hỏng là mức hiểu: 59%.
+S Chỉ ngang đọc lướt, 58%: đáp án D.
+A So tốc độ, không chạm tới miss nothing.
+B Số của người đọc thường, chưa nhắc học viên.
+C Khen khóa học nhanh, ủng hộ quảng cáo. Đáp án á quân.
+M Lời hứa có hai vế thì tìm vế SAI. So với nhóm skimming cho thấy khóa học chẳng hơn gì tự đọc lướt.
+
+@p10.22 823bcb
+S Cần cho thấy mái TRỒNG CÂY hơn mái SƠN TRẮNG.
+S Trồng cây 33, không khí 32. Sơn trắng 44.
+S Một bên gần bằng không khí, một bên hơn 12 độ: đáp án B.
+A Chỉ nói mái tối.
+C Trồng cây so với mái TỐI, chưa chạm tới sơn trắng. Đáp án á quân.
+D Khen sơn trắng, ngược ý kiến trúc sư.
+M More than white paint: cả hai thứ bị so phải có mặt trong đáp án. Gạch tên hai thứ ấy rồi dò.
+
+@p10.23 4d3717
+S Chính sách của nước B có tác dụng mà "WORLDWIDE TRENDS alone" không giải thích được.
+S B: 3 lên 19, tăng 16. A tăng 3. C tăng 2.
+S Nếu chỉ do xu hướng chung thì nước nào cũng tăng như nhau. Đáp án C.
+A Không so với nước khác.
+B Nói thập niên 1990, trước chính sách.
+D Cả ba nước đều tăng: đó chính là xu hướng chung. Đáp án á quân.
+M Hai nước không có chính sách là nhóm đối chứng. Mức tăng của chúng cho biết bao nhiêu là do thời thế.
+
+@p10.24 1f75d6
+S Câu nói "PER YEAR of expected life": lấy giá chia số năm.
+S Sỏi 8 chia 2 là 4. Bê tông 42 chia 30 là 1.4. Nhựa đường 2. Gạch 1.5.
+S Sỏi $4, bê tông $1.40: đáp án A.
+B $8 và $20 là giá chưa chia, làm sỏi trông rẻ. Đáp án á quân.
+C 8 chia 2 là 4, không phải 2.
+D Sỏi tính theo năm, gạch tính giá gốc: trộn hai loại số.
+M Per = chia. Tính xong cả bốn hàng rồi mới nhìn đáp án. Hai số trong cùng một so sánh phải cùng ĐƠN VỊ.
+
+@p10.25 3dec17
+S Tin nhắn có ích bằng mức GIẢM: cột đầu trừ cột sau.
+S Dưới 30: 12. Từ 30 tới 60: 5. Trên 60: 0.
+S Nên gửi cho nhóm dưới 30, từ 24% xuống 12%: đáp án D.
+A 9 nhỏ hơn 12, nhưng đó là mức CUỐI, không phải mức giảm. Đáp án á quân.
+B Đoán thái độ bệnh nhân, không nói tin nhắn giúp gì.
+C Nhắc lại nhóm trên 60, trong khi chữ while cần một nhóm khác.
+M Nơi cần nhất chưa chắc là nơi việc ấy có TÁC DỤNG nhất. Lấy trước trừ sau rồi chọn số lớn.
+
+@p10.26 13aa03
+S Kaur: băng thu thiếu sự ĐÁP LẠI hành động của chim, không phải thiếu chất âm.
+S Giữ nguyên băng, chỉ cho chim tự bấm phím: 22 lên 61.
+S Âm vẫn vậy mà học hơn hẳn: đáp án A.
+B Chim thật 80, băng 22: hai thuyết đều giải thích được. Đáp án á quân.
+C Chim thật hơn cả hai loại băng, có thể vì âm tốt hơn.
+D Số bài bằng nhau là điều kiện thí nghiệm.
+M Khi hai thuyết tranh nhau, tìm hai hàng chỉ KHÁC nhau đúng một điều. Điều ấy mà làm đổi kết quả thì thuyết nhắc tới nó thắng.
+
+@p10.27 5c48b6
+S Lương Belmar tăng nhiều hơn, nhưng nhà báo bảo họ không khá hơn. Phải nhìn TIỀN NHÀ.
+S Belmar 2020: 1,890 chia 4,200 là 45%. Ashford: 1,080 chia 3,600 là 30%.
+S Tiền nhà ăn mất phần lớn hơn: đáp án B.
+A Năm 2010 hai nơi như nhau, chưa cho thấy gì.
+C Lương Belmar tăng gấp đôi: ủng hộ quan chức.
+D Chỉ có tiền nhà ở Ashford. Đáp án á quân vì đúng chủ đề tiền nhà.
+M Kiểm bằng phép trừ: Belmar còn 2,310, Ashford còn 2,520. Lương cao hơn mà còn lại ít hơn, đúng ý nhà báo.
+
+@p10.28 894afe
+S Ý: TRỒNG GÌ quan trọng hơn RỘNG BAO NHIÊU.
+S Cho hai yếu tố đấu nhau: vườn NHỎ có hoa, vườn LỚN toàn cỏ.
+S 31 so với 14, hoa thắng dù nhỏ: đáp án C.
+A Nhỏ và lớn gần bằng nhau: diện tích ít quan trọng, nhưng thiếu vế trồng gì. Đáp án á quân.
+B Lớn hơn nhỏ: ủng hộ diện tích.
+D Vừa lớn vừa có hoa, không biết công của yếu tố nào.
+M X matters more than Y: tìm ô có X tốt mà Y kém, đặt cạnh ô có X kém mà Y tốt. Ô nào thắng thì yếu tố ấy mạnh hơn.
+
+@p10.29 528bcf
+S Quảng cáo: máy học hơn ở "EVERY range". Muốn bác chỉ cần vài khoảng không hơn.
+S Một ngày: 96 và 96, bằng nhau. Mười lăm ngày: 51 và 52, gần như đoán mò 50%.
+S Đáp án C.
+A Kém dần theo ngày thì mô hình nào cũng vậy.
+B Hơn 13 điểm ở ngày thứ mười: đúng con số họ in chữ to. Đáp án á quân nếu quên đang PHẢN ĐỐI.
+D Khen mô hình cũ, nhưng ở năm ngày nó vẫn thua 89.
+M Chữ every chỉ cần một ngoại lệ. Câu trong ngoặc về 50% được đặt ở đó để bạn đọc đúng hai số 51 và 52.
+
+@p10.30 199990
+S Nghị viên dùng khảo sát để đòi xây hồ NGAY. Người phản đối lấy chính khảo sát ấy để khuyên thận trọng.
+S 62% nói cần hồ, mà chỉ 34% chịu đóng thêm thuế.
+S Muốn mà không muốn trả tiền: đáp án B.
+A Hai số đều yếu, nhưng bỏ mất con số 62% mà bên kia dựa vào.
+C Ý nhấn nằm ở vế cuối: chỉ 18% bảo không cần, lại ủng hộ xây.
+D 62 so với 38 vẫn là đa số rõ. Đáp án á quân.
+M Trong câu although A, B thì B là ý chính. Người phản đối cần B chống lại việc xây.
+
+@p10.31 a16f5c
+S Giải thích: phi công tự xét bằng việc QUEN, mà ở đó mệt ít lộ ra.
+S Việc đơn giản: 2 lên 4. Việc phức tạp: 5 lên 29.
+S Một bên gần như đứng yên, một bên tăng vọt: đáp án A.
+B Chỉ có việc phức tạp, thiếu chỗ ít lộ. Đáp án á quân.
+C Doubled thì đúng, nhưng kết luận rằng phi công biết lỗi mình thì ngược với giải thích.
+D Gộp hai loại lại thì mất điểm khác nhau.
+M Shows LEAST là so sánh, nên phải có cả hai loại việc. Cẩn thận chữ doubled: 2 lên 4 là gấp đôi mà vẫn rất ít.
+
+@p10.32 6638f3
+S Reyes đã nhận chính phủ có nhiều cây sống hơn. Cần lý do KHÁC để chú ý tới các làng.
+S Tỉ lệ sống: làng 45,000 trên 60,000 là 75%. Chính phủ 100,000 trên 500,000 là 20%.
+S Cách làm của làng hiệu quả hơn: đáp án D.
+A Chê chính phủ mất nhiều cây, chưa nói cách của làng hay ở đâu.
+B Trồng ít hơn không phải điểm mạnh.
+C So số cây sống thì làng thua, và đó là điều bà vừa nhận. Đáp án á quân.
+M Hai nhóm khác cỡ thì so TỈ LỆ. Chữ "agrees... BUT" cho biết số tuyệt đối đã dùng xong ở vế trước.
+
+@p10.33 8bb253
+S Báo: màn hình LÀM MẤT giấc ngủ. Bác sĩ: bảng không chứng minh được điều đó.
+S Trong bảng, tuổi cũng tăng cùng lúc với giờ màn hình.
+S Có thể lớn hơn thì ngủ ít hơn, không do màn hình: đáp án D.
+A Nhiều màn hình nhất thì ngủ ít nhất: đúng số liệu tờ báo dùng. Đáp án á quân.
+B Cũng hợp với lời báo.
+C Giờ màn hình chênh 3.1, không phải dưới 3, và cũng không phải chỗ yếu của lập luận.
+M Cannot establish: tìm YẾU TỐ THỨ BA đi kèm. Nhìn cột đầu của bảng, thứ dùng để chia nhóm, rất hay là thủ phạm.
+
+@p10.34 d6b699
+S Giả thuyết: vỏ dày lên vì CUA, không vì nước biển (nước đổi ở cả hai vịnh).
+S Vịnh có cua: 1.6 lên 2.6. Vịnh không cua: 1.6 còn 1.5.
+S Chỉ nơi có cua mới dày: đáp án C.
+A Chỉ có vịnh có cua, nên vẫn có thể do nước biển. Đáp án á quân.
+B Chỉ có vịnh không cua.
+D Cùng mốc 1.6 năm 1985 là điều tốt cần có, nhưng chưa cho thấy thay đổi.
+M Câu "affected BOTH bays alike" biến vịnh kia thành nhóm đối chứng. Đáp án phải nhắc cả hai vịnh và cả thay đổi.
+
+@p10.35 71a559
+S Cố vấn: điểm năm 2021 là mốc so KÉM. Vì sao kém?
+S Cột thứ ba: 2021 chỉ có 12 đánh giá, sau đó 160 và 910. Chủ mới lại hay nhờ BẠN chấm trước.
+S Ít người quá nên 4.8 không đáng tin: đáp án A.
+B Mức giảm từng năm đúng số, nhưng không nói 2021 có vấn đề gì.
+C Nhiều đánh giá hơn chưa chắc nhiều khách hơn, và không nói về mốc 2021.
+D 4.8 cao nhất chính là điều làm ông chủ lo. Đáp án á quân.
+M Trung bình của nhóm rất nhỏ dễ lệch. Bảng có cột number of thì kiểm cột ấy trước khi tin cột average.

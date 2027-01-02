@@ -121,7 +121,7 @@ E Khi giữ nguyên thu nhập, học vấn và thói quen đọc, sách không 
 #BOU H
 P The first dictionary of the language contains no entry for the word "silence." Its compiler, a priest who had lived in the islands for thirty years, explains the omission in his ______ islanders, he says, have eleven words for it, and he could not decide which of them to put first.
 + preface: the
-- preface, the || Lỗi comma splice.
+- preface, the || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - preface the || Thiếu dấu giữa hai mệnh đề độc lập.
 - preface: that the || "that the islanders, he says, have" sai cấu trúc; sau hai chấm ở đây là lời giải thích thành câu đầy đủ.
 E Vế sau chính là lời giải thích ("explains the omission"): hai chấm + mệnh đề độc lập.

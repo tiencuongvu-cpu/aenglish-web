@@ -145,7 +145,7 @@ E "a young paleontologist in Frankfurt named Tilly Edinger" là chủ ngữ; đ�
 P A solar sail has no engine and carries no ______ is pushed through space by nothing more than sunlight pressing on a very thin sheet. The push is very weak, but it never stops, and so the craft goes a little faster every day. One that was launched in 2010 flew past Venus.
 + fuel; it
 - fuel, it || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- fuel it || Hai câu dính liền.
+- fuel it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - fuel; it, || Dấu phẩy sau "it" cắt chủ ngữ khỏi động từ "is pushed".
 E Hai câu đầy đủ, ý gắn chặt: nối bằng dấu chấm phẩy.
 #FSS E

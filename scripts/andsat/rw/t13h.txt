@@ -123,14 +123,14 @@ E Phe phản đối: chính xác là nhờ nhớ cảm giác ở cổ họng. Ng
 P When surveyors measured the height of a peak in the Himalayas in 1856, their calculations gave exactly 29,000 feet. They feared that so round a number would be taken for a rough ______ according to a story that has often been repeated, they announced a height of 29,002 feet instead.
 + guess;
 - guess, || Hai mệnh đề độc lập nối chỉ bằng phẩy: comma splice.
-- guess || Hai câu dính liền.
+- guess || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - guess, and, || Phẩy sau "and" rồi lại phẩy sau "repeated" có thể kẹp phần chêm, nhưng phần chêm ở đây bắt đầu bằng "according to", nên "and," tách sai chỗ.
 E "They feared that..." và "they announced..." là hai câu đủ. "According to a story..." mở đầu câu thứ hai. Dùng chấm phẩy.
 #BOU H
 P The oldest known star map, a scroll found in a cave near the Chinese town of Dunhuang, shows more than 1,300 stars. Its makers grouped the stars into small clusters unlike the constellations of the Greeks, and they marked them in three ______ black, red, and white correspond to the catalogs of three ancient astronomers whose own works have been lost.
 + colors:
 - colors, || Comma splice: phần sau "black, red, and white correspond to..." là câu độc lập.
-- colors || Hai câu dính liền.
+- colors || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - colors: which are || "Which are black, red, and white correspond" thừa động từ.
 E Câu đủ + hai chấm + câu giải thích: ba màu ứng với ba danh mục. Bẫy: "black, red, and white" ở đây là CHỦ NGỮ của "correspond", không chỉ là danh sách.
 #BOU H

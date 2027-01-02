@@ -130,7 +130,7 @@ E "Of which the one that she finally chose is the fourth" là mệnh đề quan 
 P Asked why the bridge had been closed for eleven weeks, the engineer gave an answer that the reporters did not print. The cracks had been repaired within three days. What had taken so long was deciding who would sign the paper that declared the bridge ______ no one, she said, was in doubt about the bridge, but everyone was in doubt about the paper.
 + safe:
 - safe, || Comma splice: phần sau "no one... was in doubt" là câu độc lập.
-- safe || Hai câu dính liền.
+- safe || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - safe, that || "That no one was in doubt" không nối được vào "declared the bridge safe".
 E Câu đủ, rồi một câu đủ giải thích vì sao việc ký giấy mất thời gian: dấu hai chấm. "She said" chỉ là phần chêm.
 #BOU X

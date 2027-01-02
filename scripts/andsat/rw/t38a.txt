@@ -144,7 +144,7 @@ P What the two rulers wanted from the treaty could hardly have been more ______ 
 + different:
 - different, || Dấu phẩy không nối được hai câu độc lập.
 - different: and || "and" ngay sau dấu hai chấm làm hỏng quan hệ giải thích.
-- different || Hai câu dính liền.
+- different || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E "could hardly have been more different" → nói rõ khác thế nào: dấu hai chấm; hai vế bên trong ngăn bằng chấm phẩy.
 K Câu có ba phần: nhận định / vế một; vế hai. Dấu hai chấm mở phần giải thích, chấm phẩy chia phần giải thích.
 #BOU X
@@ -159,7 +159,7 @@ K Chủ ngữ "The house" cách động từ hơn hai mươi chữ. Nhấc phầ
 P Paper was unknown in Rome, and papyrus was expensive. The wax tablet was the notebook of the ancient ______ could be scratched with a point, smoothed with the blunt end, and used again. A letter could be written on one, sent, and answered on the same surface.
 + world: it
 - world, it || Dấu phẩy không nối được hai câu độc lập.
-- world it || Hai câu dính liền.
+- world it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - world: and it || "and" làm hỏng quan hệ giải thích sau dấu hai chấm.
 E Vế sau giải thích vì sao gọi là "sổ tay": dấu hai chấm.
 #FSS X

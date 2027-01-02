@@ -123,14 +123,14 @@ E Tháng 7 khác tháng 3 ở chỗ trường nghỉ, ít xe. So cùng tháng 3 
 P Tea bags were invented by accident. In about 1908, a New York merchant sent samples of tea to his customers in small silk ______ not knowing that they were supposed to open them, some customers dropped them into hot water whole.
 + bags;
 - bags, || Hai câu đủ nối bằng phẩy: comma splice.
-- bags || Hai câu dính liền.
+- bags || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - bags: and || Không đặt hai chấm trước "and".
 E "A merchant sent samples..." và "some customers dropped them..." đều là câu đủ: chấm phẩy.
 #BOU E
 P The violin maker Antonio Stradivari made more than a thousand instruments during his long ______ about six hundred of his violins, violas, and cellos survive, and many of them are still played in concerts. A few of them have been sold for more than ten million dollars.
 + career. Today,
 - career, today, || Comma splice: hai câu đủ nối bằng phẩy.
-- career today || Hai câu dính liền.
+- career today || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - career, today || Vẫn là hai câu đủ nối chỉ bằng phẩy.
 E Hai câu đủ, thời gian khác nhau (lúc sống, ngày nay): tách bằng dấu chấm.
 #BOU M

@@ -145,7 +145,7 @@ P Leeches are still used in some hospitals. After a finger has been sewn back on
 + it, and a
 - it, a || Hai câu độc lập chỉ có dấu phẩy.
 - it and, a || Dấu phẩy phải đứng trước "and".
-- it a || Hai câu dính liền.
+- it a || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E "blood can collect in it" và "a leech will drink it" là hai câu đầy đủ: nối bằng dấu phẩy + and.
 #FSS E
 P The roller coasters in the old park, which was built in 1927, ______ of wood and make a great deal of noise. Most people hear them long before they see them. A man walks along the whole track every morning with a hammer and listens to the sound of each board.

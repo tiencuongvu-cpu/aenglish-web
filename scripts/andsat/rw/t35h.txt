@@ -135,7 +135,7 @@ K Hỏi: qua các thí nghiệm, cái gì đổi khi gen đổi? Chỉ có vị 
 P Carillons, sets of bells that are played from a keyboard, were once found in nearly every large town in the Low ______ during the First World War alone, several dozen of them were melted down to make guns. Some towns later bought new ones with money that their citizens had collected.
 + Countries;
 - Countries, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- Countries || Hai câu dính liền.
+- Countries || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - Countries, although, || Dấu phẩy sau "although" cắt liên từ khỏi mệnh đề của nó.
 E Hai câu độc lập gắn ý: dấu chấm phẩy; "during the First World War alone" mở câu sau.
 #BOU X

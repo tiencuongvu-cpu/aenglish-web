@@ -122,7 +122,7 @@ E Sửa tốn hơn cả giá ấm, "had not been thinking about the price" → �
 P The tailor in the next street makes kilts for weddings. Each one takes about eight yards of wool ______ the pleats alone can keep him busy for two days. He sews every one of them by hand, and he will not let anyone hurry him.
 + cloth, and
 - cloth, || Dấu phẩy một mình không nối được hai câu.
-- cloth || Hai câu dính liền.
+- cloth || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - cloth and, || Dấu phẩy phải đứng trước "and".
 E Hai mệnh đề độc lập nối bằng dấu phẩy + "and".
 #BOU M
@@ -137,7 +137,7 @@ P Nobody at the carnival knew who the man in the silver mask ______ when the mus
 + was;
 - was, || Dấu phẩy không nối được hai câu độc lập.
 - was? || Câu hỏi gián tiếp, không dùng dấu hỏi.
-- was || Hai câu dính liền.
+- was || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Câu kể đủ ý + câu độc lập mới → dấu chấm phẩy.
 #BOU M
 P The Mughal emperor Akbar, although he owned a library of twenty-four thousand ______ have had trouble reading, and he asked others to read aloud to him every evening. He liked to talk with scholars of every religion, and he remembered what he heard. Painters at his court filled the books with bright pictures.

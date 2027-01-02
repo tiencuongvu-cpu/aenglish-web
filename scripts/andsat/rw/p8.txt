@@ -3,9 +3,9 @@ P Bamboo is a kind of grass, not a tree, and some species grow faster than any o
 Q According to the text, how does a bamboo shoot grow so quickly?
 + It stretches cells that already exist.
 - It produces new cells every few minutes. || Bài nói "not by making many new cells".
-- It takes in water from nearby trees. || Không được nhắc tới.
-- It rests for several days between bursts. || Không được nhắc tới.
-E Câu cuối: "by stretching the cells that it already has".
+- It takes in water from nearby trees. || Đoạn văn không nhắc tới việc lấy nước từ cây bên cạnh.
+- It rests for several days between bursts. || Không có chỗ nào nói măng nghỉ nhiều ngày; măng có thể cao gần một mét trong một ngày.
+E Câu cuối nêu cách mọc: "not by making many new cells but by stretching the cells that it already has", tức là kéo dài tế bào sẵn có.
 #CID E
 P The following text is from a short story. Every evening at six, Mr. Kim closed his bakery and set the unsold bread on a chair outside the door. He never put up a sign. In the morning the chair was always empty, and once, in winter, someone had left a pair of gloves on it.
 Q Based on the text, what is most likely true about the bread that Mr. Kim leaves outside?
@@ -19,14 +19,14 @@ P Most people know that bees make honey, but few know how little each bee makes.
 Q Which choice best states the main idea of the text?
 + Honey is produced by the combined work of a great many bees.
 - Worker bees live for only about six weeks in most hives. || Chi tiết đúng nhưng chỉ là một phần nhỏ.
-- Bees prefer to visit flowers that grow close to their hive. || Không được nhắc tới.
-- Honey is more expensive today than it was in earlier times. || Không nói về giá.
-E Câu cuối tóm lại: "thousands of small efforts added together".
+- Bees prefer to visit flowers that grow close to their hive. || Đoạn văn không so hoa gần với hoa xa tổ.
+- Honey is more expensive today than it was in earlier times. || Đoạn văn không nhắc gì tới giá mật ong.
+E Mỗi con ong chỉ làm được một phần mười hai thìa, nên câu cuối kết lại: mật ong là "thousands of small efforts added together".
 #CID E
 P In the 1970s, the city of Curitiba, in Brazil, had wide avenues but few parks. When floods struck, engineers advised building concrete canals. The city chose instead to turn low land near the rivers into parks with lakes. When the rivers rise, the lakes fill and the houses stay dry. For the rest of the year, people walk, fish, and picnic there.
 Q According to the text, what is one benefit of the parks?
 + They hold water when the rivers rise.
-- They provide the city with drinking water. || Không được nhắc tới.
+- They provide the city with drinking water. || Hồ giữ nước lũ, nhưng đoạn văn không nói nước đó dùng để uống.
 - They have made the avenues less crowded. || Không nói về giao thông.
 - They cost less to build than houses do. || Không so chi phí với nhà.
 E "When the rivers rise, the lakes fill and the houses stay dry."
@@ -36,8 +36,8 @@ Q According to the text, who thought of the word that became "robot"?
 + Josef Čapek
 - Karel Čapek || Karel viết vở kịch, nhưng từ này do anh trai gợi ý.
 - A factory worker || Nhà máy chỉ có trong vở kịch.
-- An English translator || Không được nhắc tới.
-E "His brother Josef suggested 'roboti.'"
+- An English translator || Không có người dịch nào trong đoạn; từ này do anh em nhà Čapek nghĩ ra.
+E Karel định dùng "labori" nhưng không thích âm của nó. "His brother Josef suggested 'roboti'": người nghĩ ra từ này là Josef.
 #CID E
 P Some trees talk to one another, in a way. When caterpillars begin to eat the leaves of a willow, the tree releases chemicals into the air. Nearby willows detect them and fill their own leaves with a bitter substance before any caterpillar arrives. The insects then find the leaves unpleasant and go elsewhere.
 Q Which choice best states the main idea of the text?
@@ -59,7 +59,7 @@ P Pencils do not contain lead. The mistake goes back to the 1500s, when people i
 Q According to the text, why is the inside of a pencil called "lead"?
 + People once confused graphite with lead.
 - Pencils were made of lead until chemists changed them. || Bút chì chưa bao giờ có chì theo đoạn này.
-- Graphite is mined in the same places as lead. || Không được nhắc tới.
+- Graphite is mined in the same places as lead. || Đoạn văn không nói than chì và chì được khai thác cùng một nơi.
 - Chemists wanted a name that was easy to remember. || Các nhà hóa học chỉ phát hiện ra sự nhầm lẫn.
 E "Took it for a kind of lead": tưởng nhầm là một loại chì.
 #CID E
@@ -69,7 +69,7 @@ Q According to the text, what was the result of asking the fishermen?
 - The wind farm was built on land instead. || Vẫn ở biển, chỉ dời mười cột.
 - The fishermen agreed to use smaller nets. || Việc đánh cá "went on as before".
 - The engineers canceled their work in spring. || Mùa xuân chỉ liên quan tới chim.
-E "Ten turbines were moved."
+E Câu cuối nêu kết quả: câu trả lời của ngư dân "changed the plan: ten turbines were moved", tức là một số tua-bin được đặt chỗ khác.
 #CID E
 P Sleep is not the same for all animals. A giraffe may sleep less than two hours a day, a few minutes at a time, while a brown bat sleeps nearly twenty. Scientists think that the difference has much to do with safety and food. A bat in a dark cave has little to fear, but a giraffe lying down is an easy meal for a lion.
 Q Which choice best states the main idea of the text?
@@ -92,7 +92,7 @@ Q According to the text, why does the grandmother object to the clock?
 + She feels that it is judging her for staying in bed.
 - She finds that its ticking prevents her from sleeping. || "It was not the ticking".
 - She believes that it no longer shows the correct time. || Không nói đồng hồ sai.
-- She prefers to be woken by a member of her family. || Không được nhắc tới.
+- She prefers to be woken by a member of her family. || Bà không nói ai nên đánh thức bà; bà chỉ phàn nàn về chiếc đồng hồ.
 E "It sits there thinking that I ought to be up": bà thấy như bị chê trách.
 #CID M
 P For years, shipping companies painted the undersides of their vessels with poisons to keep barnacles from attaching. The paint worked, but the poisons spread through harbors and harmed shellfish. A newer approach borrows from sharks. Their skin is covered with tiny ridges on which small organisms find it hard to settle. Coatings printed with a similar pattern stay nearly clean and release nothing into the water.
@@ -125,7 +125,7 @@ Q What does the text indicate about the valley that Tharp noticed?
 - It was discovered during Tharp's first voyage on a research ship. || Bà không được lên tàu.
 - It was first measured by the colleague who dismissed Tharp's map. || Đồng nghiệp chỉ gạt đi.
 - It appeared on earlier maps that Tharp had been asked to correct. || Không nói có bản đồ trước đó.
-E "Strong evidence that continents move".
+E Câu cuối cho biết thung lũng đó là nơi đáy biển tách ra, "strong evidence that continents move". Điều từng bị gạt đi lại thành bằng chứng quan trọng.
 #CID M
 P The following text is from a memoir. The summer that I was ten, my brother taught me to swim by explaining it. We sat on the dock with our feet in the water while he described the proper angle of the elbow. By August I knew everything about swimming and had not yet been wet above the knee. It was my sister who pushed me in.
 Q Which choice best states the main idea of the text?
@@ -140,7 +140,7 @@ Q What does the text say about the khipus whose knots do not fit the number syst
 + They may hold information of a kind that is not numerical.
 - They were tied by people who had not learned the system. || Không có giả thuyết này trong bài.
 - They have been shown to contain the names of villages. || "No one has yet been able to read them".
-- They are the oldest examples that have been discovered. || Không nói về tuổi.
+- They are the oldest examples that have been discovered. || Đoạn văn không so tuổi của các khipu với nhau.
 E "May record names or even stories": thông tin không phải số, và mới chỉ là khả năng.
 #CID M
 P Because mirrors reverse left and right, or so we say, people are puzzled that they do not also reverse up and down. The puzzle dissolves when one points at the glass. Point left, and the image points left. Point up, and it points up. Point at the mirror, and the image points back at you. What a mirror reverses is front and back; the rest is our habit of imagining the image as a person who has turned around to face us.
@@ -156,24 +156,24 @@ Q Based on the text, how did Sagan view the record?
 + As an expression of hope more than a practical means of contact
 - As a scientific instrument for measuring the distance to a star || Chi tiết khoảng cách chỉ cho thấy khó có ai nghe.
 - As proof that life exists somewhere beyond the planet Earth || Ông nói về sự sống "on this planet".
-- As a mistake, since the languages on it would soon be forgotten || Không có ý này.
+- As a mistake, since the languages on it would soon be forgotten || Sagan nói "something very hopeful"; đoạn văn không coi bản ghi là sai lầm.
 E So với cái chai thả ra biển, và "very hopeful": giá trị ở niềm hy vọng.
 #CID M
 P When a honeybee colony outgrows its hive, thousands of bees leave with the queen and gather on a branch. Scouts fly out to look for a new home. A scout that finds a good one returns and dances, and the better the site, the longer she dances. Others visit the sites being advertised and dance in turn. Once enough scouts have gathered at one site, the swarm departs for it. The queen has no part in the choice.
 Q According to the text, what determines how long a scout dances?
 + The quality of the site that she has found
 - The number of scouts who are watching her || Số trinh sát quyết định lúc bay đi, không quyết định độ dài điệu nhảy.
-- The distance between the branch and the hive || Không được nhắc tới.
+- The distance between the branch and the hive || Đoạn văn không nói khoảng cách từ cành cây tới tổ ảnh hưởng tới điệu nhảy.
 - The signals that she receives from the queen || Ong chúa không tham gia.
-E "The better the site, the longer she dances."
+E Câu "the better the site, the longer she dances" nối thẳng hai thứ: chỗ càng tốt thì ong trinh sát nhảy càng lâu.
 #CID M
 P It is often said that the Great Wall of China can be seen from the Moon. Astronauts report that it cannot, and arithmetic agrees: though the wall is thousands of kilometers long, it is only a few meters wide, and seeing it from the Moon would be like seeing a single hair from more than two kilometers away. The claim was in print decades before anyone had been to the Moon to check.
 Q According to the text, why can the wall not be seen from the Moon?
 + It is too narrow to be visible at such a distance.
 - It is too short to stand out from the hills around it. || Bài nói nó dài hàng nghìn kilômét.
 - It has the same color as the ground on either side. || Lý do có thật ngoài đời hay nêu, nhưng bài không nói.
-- It is hidden by clouds during most months of the year. || Không được nhắc tới.
-E "Only a few meters wide", so với sợi tóc.
+- It is hidden by clouds during most months of the year. || Đoạn văn không nhắc tới mây; lý do nêu ra là bề rộng.
+E Tường dài hàng nghìn kilômét nhưng "only a few meters wide", giống như nhìn một sợi tóc từ hơn hai kilômét. Nó quá hẹp.
 #CID M
 P The following text is from a novel. The new doctor was younger than the town had hoped, and she knew it. She let them bring her their small complaints, a splinter, a cough, a dream that kept returning. She treated each as though it were rare and interesting. By the first snow they had begun to bring her the things that were really the matter.
 Q Which choice best states the main idea of the text?
@@ -194,16 +194,16 @@ E Rễ lấy không khí (cho cây), che cá con, chắn sóng (cho loài khác 
 P Statistician Florence Nightingale is remembered as a nurse, but some of her most effective work was done with colored ink. Returning from the Crimean War, she knew that far more soldiers had died of disease than of wounds. She knew also that officials would not read her tables. So she drew a diagram shaped like a flower, in which the blue petals of preventable disease dwarfed the red ones of battle. Reform followed.
 Q According to the text, why did Nightingale draw the diagram?
 + She thought that officials would ignore the same information in tables.
-- She had discovered that the tables given to her contained many errors. || Không nói bảng sai.
+- She had discovered that the tables given to her contained many errors. || Đoạn văn không nói các bảng số có lỗi, chỉ nói quan chức sẽ không đọc.
 - She wanted to show that nurses had saved a great number of soldiers. || Biểu đồ nói về bệnh có thể ngăn.
-- She had been asked by officials to describe the wounds of the soldiers. || Không ai yêu cầu.
+- She had been asked by officials to describe the wounds of the soldiers. || Đoạn văn không nói quan chức yêu cầu bà; bà tự vẽ vì biết họ sẽ không đọc bảng.
 E "She knew also that officials would not read her tables. So she drew..."
 #CID M
 P A chef in Lima cooks with ingredients arranged by altitude. One dish uses only what grows below sea level; another, what is found at four thousand meters. Diners sometimes meet a potato that they have never seen or a clay that is safe to eat. The point, the chef has said, is not to surprise anyone. It is to let people taste how many countries there are inside one.
 Q What does the text indicate is the chef's goal?
 + To make diners aware of the variety within a single country
-- To make diners try foods that they would usually refuse || "Not to surprise anyone".
-- To show that food grown at high altitudes tastes better || Không so ngon dở.
+- To make diners try foods that they would usually refuse || Trái với lời đầu bếp: mục đích "is not to surprise anyone", cũng không ép ai thử món lạ.
+- To show that food grown at high altitudes tastes better || Đầu bếp không nói món ở độ cao nào ngon hơn; độ cao chỉ là cách sắp xếp.
 - To bring together ingredients from many foreign nations || Hiểu sai câu cuối: "nhiều nước trong một nước".
 E "How many countries there are inside one": sự đa dạng của riêng Peru.
 #CID M
@@ -220,7 +220,7 @@ Q What does the text most strongly suggest about Mrs. Dalby's remark?
 + She does not expect or want anyone to agree with it.
 - She makes it in order to persuade her family to move. || Không có ý chuyển nhà.
 - She makes it because the size of the house embarrasses her. || Giọng "invited contradiction" cho thấy bà đang khéo khoe.
-- She has come to regret it because of how often she says it. || Không hối tiếc gì.
+- She has come to regret it because of how often she says it. || Bà vẫn lặp lại câu đó với mọi khách, không có dấu hiệu hối tiếc.
 E "Invited contradiction": bà mong người ta cãi lại rằng nhà vừa đẹp. Người đồng ý bị coi là vô cảm.
 K "Invited contradiction": bà nói một điều để người ta cãi lại. Vậy người đồng ý là người làm sai luật chơi.
 #CID H
@@ -272,7 +272,7 @@ K Với phép so sánh, ghép từng phần: cái giếng = lòng tốt, "glad t
 P In the 1960s, psychologists reported that people in noisy rooms were less likely to help a stranger who had dropped some books. The finding was first explained by irritation: noise puts people in a bad temper. This satisfied readers for a decade, perhaps because most of them had at some time been in a bad temper in a noisy room. It also had the advantage of being easy to teach. Later work suggested something else. In noise, people narrow their attention to what is directly before them. They had not refused to help. Asked afterward, many could not recall that any books had fallen.
 Q According to the text, how did later work change the understanding of the original finding?
 + It suggested that people in noisy rooms had failed to notice the need for help.
-- It suggested that people in noisy rooms had been embarrassed to offer any help. || Không nhắc ngại ngùng.
+- It suggested that people in noisy rooms had been embarrassed to offer any help. || Nghiên cứu sau nói họ không nhận ra sách rơi, không nói họ ngại ngùng.
 - It suggested that people in quiet rooms were just as unlikely to help a stranger. || Phát hiện ban đầu không bị bác.
 - It suggested that people in quiet rooms were better at remembering what they read. || Sách rơi, không phải đọc sách.
 E Không phải bực mình mà từ chối; họ không để ý thấy sách rơi.
@@ -281,7 +281,7 @@ K Kết quả giữ nguyên (ít giúp), chỉ lời giải thích đổi. "They
 P Historians of printing like to tell how scribes, thrown out of work by the press, protested in the streets. The scribes of Paris did nothing of the sort. The picture of an angry crowd with ink on its fingers is a pleasing one, but no document from the city supports it. Many became printers; others found that the flood of cheap books created a demand for beautiful ones, and charged more than before, since a customer who can buy print cheaply will pay a great deal for something that is not print. Those who suffered were the parchment makers, about whom there are no stories, perhaps because they could not write.
 Q Which choice best states the main idea of the text?
 + The usual story about who was harmed by the printing press is misleading.
-- The usual story about scribes was invented by the printers who hired them. || Không nói ai bịa.
+- The usual story about scribes was invented by the printers who hired them. || Tác giả nói không tài liệu nào xác nhận câu chuyện, nhưng không nói ai bịa ra nó.
 - The scribes of Paris produced more beautiful books than the printers did. || Chi tiết phụ, và không so sánh như vậy.
 - The printing press did little harm to any of the trades connected with books. || Thợ làm giấy da thì bị thiệt thật.
 E Người ta kể scribes bị thiệt; thật ra họ xoay xở được, người khổ là thợ làm giấy da.
@@ -291,7 +291,7 @@ P A star that explodes as a supernova can outshine its whole galaxy for weeks. Y
 Q According to the text, what is true of the light produced by a supernova?
 + It represents only a small share of the energy that is released.
 - It reaches Earth before any of the neutrinos can be detected. || Neutrino tới trước vài giờ.
-- It passes through Earth without being absorbed by any matter. || Đó là neutrino.
+- It passes through Earth without being absorbed by any matter. || Đó là neutrino: chính chúng xuyên qua Trái Đất, không phải ánh sáng.
 - It is released only after most of the neutrinos have been absorbed. || Neutrino hầu như không bị hấp thụ; chúng chỉ tới Trái Đất trước.
 E "The light is a small part of what is released, about one percent."
 K Câu có hai thứ (ánh sáng và neutrino): ghi hai cột chi tiết. Bẫy thường lấy chi tiết của cột này gán cho cột kia.
@@ -329,5 +329,5 @@ Q Based on the text, how does the author believe that distance has affected the 
 - It has made the friends unwilling to discuss their problems. || Không nói né chuyện buồn.
 - It has made it too costly for the friends to write very often. || "Worth the stamp" là nói ví về giá trị, không phải than tiền tem.
 - It has led the friends to joke about things that are serious. || Người khác tưởng tác giả đùa, không phải hai người bạn.
-E Ở xa, viết thư, nên chỉ kể điều đáng kể.
+E Họ ở cách nhau 400 km và viết thư, nên "tell each other only what is worth the stamp": chỉ kể điều đáng kể.
 K "Worth the stamp" là nói ví: chỉ điều đáng kể mới được gửi. Chuyện hàng rào của người hàng xóm là ví dụ ngược.

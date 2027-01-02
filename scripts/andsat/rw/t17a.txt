@@ -129,7 +129,7 @@ E "people have made there for nine hundred years" kết thúc một câu; "The w
 #BOU M
 P Naturalist Jeanne Baret sailed around the world in the 1760s disguised as a ______ French navy did not allow women on its ships, and she was hired as the assistant of the expedition's botanist. On an island in the Pacific, people are said to have seen at once that she was a woman.
 + man: the
-- man, the || Lỗi comma splice.
+- man, the || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - man the || Thiếu dấu giữa hai mệnh đề.
 - man: because the || "because..." thành mệnh đề phụ, và "and she was hired" bị gắn vào lý do; dấu hai chấm không đứng trước "because" như vậy.
 E Vế sau giải thích vì sao bà phải cải trang: hai chấm nối hai mệnh đề độc lập.
@@ -137,7 +137,7 @@ E Vế sau giải thích vì sao bà phải cải trang: hai chấm nối hai m�
 P The bark of the cork oak can be stripped from the living tree without harming it. The tree must be at least twenty-five years old before it is first ______ then the bark is allowed to grow back for nine years before it is cut again.
 + stripped, and
 - stripped and || Hai mệnh đề độc lập nối bằng "and" cần dấu phẩy.
-- stripped, || Lỗi comma splice.
+- stripped, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - stripped and, || Dấu phẩy phải đứng trước "and".
 E Hai mệnh đề độc lập ("The tree must be..." và "the bark is allowed...") nối bằng phẩy + and.
 #BOU H

@@ -42,3 +42,22 @@ Site: `public/andsat` (static). Open `/andsat`.
 - `deep/*.txt` holds longer text that `deepen.js` puts into chapters; it also adds the closing block "Vượt đề thật". Edit the source in `deep/`, not the inserted block. `en-lines.txt` = Vietnamese meaning of every `> en` line. `figures.js` = the figures. `teacher-key.txt` = answers, words to say and levels for the 40 lessons in `gv`.
 - `rw/y1.txt` (long passages) and `rw/y2.txt` (4 a skill) are harder than the real test on purpose and are used only by the books. Difficulty is the author's judgement.
 - Long timed modules (Reading and Writing 1–3, Math 1–5; class tasks `long:<key>`): `build-long.js` writes `public/andsat/js/long.js` from the books' "vượt sức" chapters and `mathpath.js`. A module never changes once live; add new ones at the end of its list. If a book chapter changes its questions, the script stops: keep the old ids in the list by hand.
+
+## Full explanations
+
+Every Reading & Writing question should get one (`explain/*.txt`, done so far: mock test 1). The bank keeps the short `E` and `||` reasons, shown without internet and while the full one loads; the page fetches `private/andsat/ex/<set>.json` when a question is corrected. Never edit `ex/` by hand.
+
+    @t1a.12 1a2b3c          set and number, then a stamp written by the tool
+    S ...                   2 to 4 steps: where to look, the words quoted from the text, what they mean, the answer
+    A ...                   one line for each wrong choice, by the letter the site shows
+    B ...
+    D ...
+    M ...                   what to remember for the next question of this type
+
+Rules: Vietnamese with the English terms mixed in. Quote the exact words that decide the question. For a wrong choice say what it means or claims, which words of the text rule it out, and why it tempts people when it is the runner-up. Never write only "not mentioned" or "wrong tense". No sentence used twice. Say "the text does not say" only after checking that it does not.
+
+1. `node scripts/andsat/explain.js show t3a` prints a set with its letters and key.
+2. Write `explain/t3.txt`, then `node scripts/andsat/explain.js stamp t3`, `node scripts/andsat/build-rw.js`, `node scripts/andsat/explain.js check`.
+3. Read every line that `check` prints: a quote that is not in the question is either a mistake or a deliberate rewording.
+
+If a passage or choice is edited later, `build-rw.js` stops and names the explanation to reread and stamp again. `c-why.txt` holds longer short-reasons for the generated file `rw/p3.txt`.

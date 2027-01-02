@@ -137,7 +137,7 @@ K Mẫu "not A but B" khi A là câu hỏi sai: B phải chất vấn GIẢ Đ�
 P Saunas in Finland used to be places where one did a good deal more than sweat. Meat was smoked in them, clothes were washed in them, and, since the smoke made them the cleanest rooms on the farm, children were born in ______ even now, a guest who has been invited into the sauna is expected to behave as he would in church.
 + them;
 - them, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- them || Hai câu dính liền.
+- them || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - them, for, || Dấu phẩy sau "for" cắt liên từ khỏi mệnh đề của nó.
 E Hai câu độc lập trọn vẹn: nối bằng dấu chấm phẩy. Các dấu phẩy trước đó chỉ tách ba vế của danh sách.
 #BOU X
@@ -145,7 +145,7 @@ P Of the four scientists whose names are on the paper, one had built the instrum
 + project;
 - project, || Nối thêm một mệnh đề độc lập mới bằng dấu phẩy là sai; danh sách đã khép bằng "and one...".
 - project: || Câu sau không giải thích hay nêu chi tiết của câu trước mà thêm một vế đối lập.
-- project || Hai câu dính liền.
+- project || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Danh sách ba người đã khép lại với "and one"; "the fourth... had been on vacation" là câu độc lập mới: dấu chấm phẩy.
 K Chữ "and" trước mục cuối cho biết danh sách đã kết thúc. Mọi thứ sau đó là câu mới.
 #BOU X

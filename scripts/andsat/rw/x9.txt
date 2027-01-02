@@ -21,7 +21,7 @@ P Among patients admitted to a hospital, those with disease A were found to have
 - only if disease B were rare among people outside the hospital. || Không cần; cô nói ngoài dân số hai bệnh không liên quan.
 - entirely from errors made in identifying patients with disease B. || Không có chẩn đoán sai.
 K Ai vào viện? Người có A, hoặc người có lý do khác (thường là B). Vậy trong nhóm KHÔNG có A, B nhiều bất thường. Nhìn ngược lại sẽ tưởng A "ngừa" B. Quy luật sinh ra từ cửa vào.
-E Thiên lệch chọn mẫu: chỉ xét người đã nhập viện.
+E Hai bệnh không liên quan trong dân số chung. Chỉ vì xét riêng người đã nhập viện, mà ai không có A thì thường vào vì B, nên mới thấy A "bảo vệ". Đây là thiên lệch chọn mẫu.
 #INF X
 P The two surviving copies of the treatise share eleven errors, among them a line repeated by accident. The ink of both has been dated to the same century, and neither bears the name of a scribe. One was found in a monastery in the north and the other, centuries later, in the binding of a book about horses. It would be extraordinary for two scribes to make the same eleven mistakes independently. Yet neither can have copied the other, for each contains passages that the other lacks and that no scribe could have invented. It follows that both ______
 + descend from a lost copy that already contained the errors.
@@ -35,7 +35,7 @@ P Advocates of a new teaching method point out that nearly every school to adopt
 + is what one would expect to see even if the method were useless.
 - shows that the method works only in schools with low test scores. || Không cho thấy nó có tác dụng ở đâu cả.
 - shows that the method is worse than the one that it replaced. || Quá xa: bằng chứng không nói theo hướng nào.
-- is unreliable because test scores do not vary from year to year. || Trái với bài.
+- is unreliable because test scores do not vary from year to year. || Trái với bài: "scores vary from year to year for many reasons".
 K Hỏi "nếu phương pháp vô dụng thì ta sẽ thấy gì?" Sau năm quá tệ là năm khá hơn (hồi quy về trung bình). Đó đúng là thứ ta đang thấy. Bằng chứng không phân biệt được. Cẩn thận: không có nghĩa phương pháp dở.
 E Điểm tăng có thể chỉ do năm trước tệ bất thường.
 #INF X
@@ -66,10 +66,10 @@ E Linh mục ký thay, nên dấu thập giảm mà chưa chắc người biết
 P The economist who first proposed the tax expected it to raise a great deal of money and to discourage smoking. She was reminded that it could not do both equally well. Supporters of each aim had voted for the bill, and each had gone home believing that the other aim was a useful decoration. The money would come from cigarettes that people went on buying. The more completely the tax succeeded as a discouragement, ______
 + the less it would bring in as revenue.
 - the higher it would have to be set. || Có thể đúng ngoài đời, nhưng lập luận là hai mục tiêu xung khắc.
-- the more people would object to it. || Không bàn phản đối.
+- the more people would object to it. || Đoạn văn chỉ xét hai mục đích thuế (thu tiền, giảm hút thuốc), không nói dân phản đối nhiều hay ít.
 - the less it would affect heavy smokers. || Không chia loại người hút.
 K "Could not do both equally well" + cấu trúc "The more X, ___": điền vế xung khắc. Tiền đến từ người VẪN mua. Bỏ thuốc nhiều thì tiền...
-E Ai cũng bỏ thuốc thì không còn ai nộp thuế.
+E Tiền thuế đến từ thuốc lá người ta vẫn mua. Càng nhiều người bỏ thuốc thì càng ít thuốc được bán, nên tiền thu càng giảm.
 #INF X
 P Sleepers who are awakened during a certain stage of sleep usually report a dream; those awakened in other stages usually do not. It was long inferred that dreams occur only in that stage. The inference seems natural, and textbooks repeated it for a generation. But a report requires that a dream be not only had but remembered, and the stage in question is also the one from which people wake with their memory most intact. The evidence is therefore also consistent with the view that dreams ______
 + occur throughout sleep but are forgotten when they occur in other stages.
@@ -85,7 +85,7 @@ P A dictionary of 1806 marks forty words as "vulgar, not to be used." Social his
 - proof that the dictionary was seldom read. || "No one does" nói về dùng từ, không về đọc từ điển.
 - a sign that the word had just been invented. || Không có thông tin về từ mới.
 K Câu then chốt: "No one troubles to forbid what no one does." Lật lại: đã cấm thì phải có người làm. Vậy mỗi lời cấm chứng tỏ điều gì? Mỉa mai: mục đích và tác dụng ngược nhau.
-E Có cấm tức là có nhiều người dùng.
+E "No one troubles to forbid what no one does": không ai cấm điều không ai làm. Vậy một từ bị cấm trong từ điển hẳn đang được nhiều người dùng.
 #INF X
 P Engineers wished to know whether warning lights in a cockpit were being noticed. They reviewed every accident of the past decade and found that in 80 percent of them the pilot had overlooked a warning. They recommended brighter lights. The review had been thorough, and nobody disputed its figures. A critic observed that flights on which a warning was noticed and acted upon would seldom appear in such a review. From these data alone, she concluded, one cannot tell ______
 + how often pilots overlook the warnings that they are given.

@@ -123,14 +123,14 @@ E Chỗ ngồi đổi mà điểm không đổi theo: học sinh giỏi chọn n
 #BOU M
 P Leonhard Euler lost the sight of both his eyes, but he went on producing mathematics at a remarkable ______ dictated his papers to his sons and assistants, and he did long calculations in his head. By some counts he wrote almost half of all his works after he had become blind.
 + rate. He
-- rate, he || Lỗi comma splice.
+- rate, he || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - rate he || Thiếu dấu giữa hai câu.
 - rate and, he || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: "he went on producing..." và "He dictated his papers".
 #BOU M
 P Yurts, the round tents of Central Asia, can be taken down in an hour and carried on two or three ______ frames are made of light wooden bars that fold together, and their walls are made of felt. A family that moves with its animals can have a warm house standing again by evening.
 + camels; their
-- camels, their || Lỗi comma splice.
+- camels, their || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - camels their || Thiếu dấu giữa hai mệnh đề độc lập.
 - camels; and, their || Dấu phẩy sau "and" cắt sai chỗ.
 E Hai mệnh đề độc lập có ý liên quan: chấm phẩy.

@@ -130,7 +130,7 @@ E "The harbormaster, asked whether..., replied": cặp dấu phẩy, câu hỏi 
 #BOU X
 P It was not the cost of the tunnel that troubled the council, nor even the ______ was the discovery that no one could say, after forty years of planning, where the tunnel was meant to go. The members voted to put the question off until spring.
 + delay; it
-- delay, it || Lỗi comma splice.
+- delay, it || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - delay it || Thiếu dấu giữa hai mệnh đề độc lập.
 - delay, which || "which was the discovery" bổ nghĩa cho "delay" và làm sai nghĩa: sự chậm trễ không phải là phát hiện ấy.
 E "It was not A..., nor even B; it was C": hai mệnh đề độc lập.

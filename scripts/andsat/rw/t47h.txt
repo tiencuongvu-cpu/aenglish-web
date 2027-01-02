@@ -135,7 +135,7 @@ E Mệnh đề đủ + cụm danh từ nói rõ "what" → dấu hai chấm.
 P Of the two men who are said to have invented television, one, Philo Farnsworth, was a farm boy who had drawn his plan for a teacher at ______ other, Vladimir Zworykin, had a great company behind him. They met only once, and they were polite.
 + fourteen; the
 - fourteen, the || Dấu phẩy không nối được hai câu độc lập.
-- fourteen the || Hai câu dính liền.
+- fourteen the || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - fourteen: and the || Không dùng dấu hai chấm trước "and".
 E Hai câu độc lập, đối chiếu "one... the other" → dấu chấm phẩy.
 #BOU X
@@ -150,7 +150,7 @@ K Bỏ phần giữa hai dấu phẩy: "Giacometti's figures... now stand in mus
 P Avicenna's book of medicine was so long that few students owned all of ______ they did own, in many cases, was a poem that he had written to help them remember it. It ran to more than a thousand lines, and doctors recited it for centuries.
 + it. What
 - it, what || Hai câu độc lập nối bằng dấu phẩy.
-- it what || Hai câu dính liền.
+- it what || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - it; that what || "that what" sai cấu trúc.
 E "What they did own... was a poem" là câu hoàn chỉnh có chủ ngữ là mệnh đề "What..." → dấu chấm.
 K Chủ ngữ của câu sau là cả cụm "What they did own"; động từ là "was". Đã là câu độc lập thì cần dấu chấm.

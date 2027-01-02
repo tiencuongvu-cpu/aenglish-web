@@ -573,7 +573,7 @@ export const R57: ReadingTest = {
                 n: 39,
                 text: "The writer uses the example of a first-year medical student to show that",
                 options: [
-                  "medical textbooks are too difficult for beginners.",
+                  "medical textbooks are much too difficult for beginners to use.",
                   "medical students should take open-book exams.",
                   "diagnosing patients requires a textbook.",
                   "looking things up is of little use without existing knowledge.",

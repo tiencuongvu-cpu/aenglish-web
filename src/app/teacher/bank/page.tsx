@@ -30,10 +30,10 @@ function hrefOf(value: string) {
 
 export default async function BankPage() {
   const { supabase, profile } = await requireRole("teacher");
-  await loadCustomIelts();
   const [{ data: classes }, { data: co }] = await Promise.all([
     supabase.from("classes").select("id, name, level, teacher_id").order("created_at", { ascending: false }),
     supabase.from("class_teachers").select("class_id, role").eq("teacher_id", profile.id),
+    loadCustomIelts(),
   ]);
   const full = new Set((co ?? []).filter((r) => r.role === "full").map((r) => r.class_id as string));
   const mine = (classes ?? []).filter((c) => profile.role === "admin" || c.teacher_id === profile.id || full.has(c.id));

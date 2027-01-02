@@ -561,7 +561,7 @@ export const R64: ReadingTest = {
                 options: [
                   "Mathematics is a more important subject than physical education.",
                   "Weak sports players face a kind of public exposure that weak mathematics students rarely do.",
-                  "Most pupils enjoy mathematics more than games lessons.",
+                  "Most pupils enjoy mathematics more than games lessons because they can work quietly alone.",
                   "Physical education should aim to produce champions.",
                 ],
                 answer: "B",

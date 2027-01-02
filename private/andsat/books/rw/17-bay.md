@@ -59,11 +59,11 @@ Câu hỏi: *Which finding would most directly support the researchers' conclusi
 | Rhetorical Synthesis | 10 wrong question: ghi chú đúng, sai mục tiêu |
 > think Đừng chỉ nói "B sai". Nói **"B sai kiểu 8, vế sau trái với chữ *persisted*"**. Gọi được tên và chỉ được chữ, bạn sẽ không mất thời gian nhìn lại B lần nữa.
 @drill Bẫy kiểu nào? (dựa trên đoạn về ong)
-- Scientists have finally explained how all bees navigate. => Kiểu 1 và 3: nói quá, rộng quá
-- The young bees did not dance at all. => Kiểu 4: trái với *still danced*
-- Bees are among the most studied insects. => Kiểu 7: đoạn không nói
-- The dances of bees without teachers were inaccurate at first but later matched those of other bees. => Kiểu 8: vế sau trái với *persisted*
-- Hives without experienced dancers will produce less honey. => Kiểu 9: đi thêm một bước
+- Scientists have finally explained how all bees navigate. => Kiểu 1 và 3: nói quá, rộng quá || Chữ *finally* và *all*: nghiên cứu chỉ nói về một điệu múa.
+- The young bees did not dance at all. => Kiểu 4: trái với *still danced* || Đoạn nói các ong non vẫn múa, chỉ kém chính xác.
+- Bees are among the most studied insects. => Kiểu 7: đoạn không nói || Có thể đúng ngoài đời, nhưng không dòng nào nhắc tới.
+- The dances of bees without teachers were inaccurate at first but later matched those of other bees. => Kiểu 8: vế sau trái với *persisted* || Vế đầu đúng nên rất dễ dừng lại ở đó.
+- Hives without experienced dancers will produce less honey. => Kiểu 9: đi thêm một bước || Đoạn nói về độ chính xác của điệu múa, chưa nói về mật.
 :::sum Nhớ sau chương này
 - Đáp án sai có **kiểu**. Gọi tên kiểu, chỉ ra chữ.
 - Đọc đáp án tới chữ cuối cùng.

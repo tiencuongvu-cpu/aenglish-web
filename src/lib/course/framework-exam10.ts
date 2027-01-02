@@ -59,7 +59,7 @@ export const EXAM10_FRAMEWORK: LevelPlan[] = [
     exam: "Hà Nội Grade 10 entrance exam, English paper: 40 multiple-choice questions in 60 minutes",
     writing: "sentence building and rewriting in the exam's formats, then a paragraph or email of 100–130 words",
     speaking: "short answers and a one-minute talk on each topic, to use the words and grammar actively",
-    aim: "Learn the 12 topics and the grammar of Tiếng Anh 9 (Global Success) in the order schools teach them, master every part of the Hà Nội Grade 10 entrance paper, close the gaps from Grades 6–8, and finish six full mock exams aiming at 9 points or more.",
+    aim: "Learn the 12 topics and the grammar of Tiếng Anh 9 (Global Success) in the order schools teach them, master every part of the Hà Nội Grade 10 entrance paper, close the gaps from Grades 6–8, and finish the full mock exams (20 in all) aiming at 9 points or more.",
     starter: { no: 0, title: "How the exam works", theme: "School life and study", grammar: "word classes and the parts of a sentence; the tenses at a glance", vocab: "school subjects and study words; how to keep a word notebook", skills: "the 40 questions and 12 parts of the paper, timing and answer sheet; a starter check", pron: "vowel sounds and how the paper tests them", ielts: "The whole paper · Reading comprehension · Pronunciation · Sentence completion" },
     units: [
       { no: 1, title: "Local community", theme: "Local community and crafts", grammar: "question words before to-infinitives (what to do, where to go, how to make); phrasal verbs (set up, take over, pass down, close down, look around)", vocab: "community services, local crafts and the people who work in a town (artisan, craft village, handicraft, preserve, speciality)", skills: "an article about a craft workshop; give directions and advice about your area; an email about a local place", pron: "stress in two-syllable nouns and verbs (record, present, export)", ielts: "Reading comprehension: main idea and reference · Notice completion: phrasal verbs · Word stress" },
@@ -88,7 +88,9 @@ export const EXAM10_CAN = [
   "Score 8.5–9 or more out of 10 in the mock exams, with a list of the few points still to revise before the exam.",
 ];
 
-/** The six full mock exams (G9-M1 … G9-M6) and when the course sets them. */
+/** All the full mock exams online and in the book: G9-M1 … G9-M20. Mocks 17–20 are a little harder than the real paper. */
+export const EXAM10_MOCKS = 20;
+/** The six that the class homework plan sets, and their weeks. The others are for extra practice, in any week and up to exam day. */
 export const MOCK_WEEKS: { code: string; week: number }[] = [
   { code: "G9-M1", week: 8 },
   { code: "G9-M2", week: 10 },

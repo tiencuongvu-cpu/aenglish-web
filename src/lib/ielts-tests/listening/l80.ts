@@ -238,7 +238,7 @@ export const L80: ListeningTest = {
               {
                 n: 14,
                 text: "During the trial, which item was borrowed most often?",
-                options: ["the drill", "the ladder", "the wallpaper steamer"],
+                options: ["the electric drill set", "the ladder", "the wallpaper steamer"],
                 answer: "C",
                 why: "The coordinator expected the drills to be most popular, but the wallpaper steamer went out more than anything else.",
                 quote: "the item that's gone out more than any other is the wallpaper steamer",

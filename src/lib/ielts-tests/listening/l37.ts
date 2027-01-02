@@ -420,7 +420,7 @@ export const L37: ListeningTest = {
                 "n": 14,
                 "text": "What new safety feature will night buses have?",
                 "options": [
-                  "a security guard on board",
+                  "a security guard on every bus",
                   "cameras inside the bus",
                   "a button for contacting a control room"
                 ],
@@ -836,7 +836,7 @@ export const L37: ListeningTest = {
                 "n": 21,
                 "text": "Why did the students choose school uniforms as their topic?",
                 "options": [
-                  "It was on their tutor's list of topics.",
+                  "It was on the list of topics their tutor gave them.",
                   "It had been in the news recently.",
                   "A school known to one of them had changed its rules."
                 ],
@@ -852,7 +852,7 @@ export const L37: ListeningTest = {
                 "text": "What problem did the students have with their pilot questionnaire?",
                 "options": [
                   "Few pupils returned it.",
-                  "It took too long to complete.",
+                  "It took most pupils too long to complete.",
                   "Some words were too difficult for younger pupils."
                 ],
                 "answer": "C",

@@ -1,0 +1,96 @@
+#WIC X
+P The magistrate's private diary would seem to settle the matter. In it he deplores the eviction orders, pities the tenants, and calls the landlords "wolves." Yet he signed every order that was laid before him, generally on the day it arrived, and he never asked for so much as a postponement. A diary that condemns what its author goes on doing may be sincere; what it cannot do is ______ him. At most, it shows that he understood perfectly well what he was putting his name to.
++ exculpate
+- incriminate || Ngược chiều. Câu sau nói cuốn nhật ký còn cho thấy ông "understood perfectly well", tức là nó CÓ THỂ buộc tội ông; chỗ trống lại cần việc nó KHÔNG làm được.
+- disparage || "Chê bai ông": nhật ký là của chính ông, và cả đoạn không bàn việc nó có chê ông hay không. Từ này hợp với "wolves" (chê địa chủ), nhưng tân ngữ ở đây là "him".
+- impersonate || "Đóng giả ông" không có nghĩa gì với một cuốn nhật ký. Từ này chỉ giống các từ kia ở vẻ khó.
+K Đoạn đặt hai cột: lời trong nhật ký (thương người thuê) và việc làm (ký hết). "May be sincere; what it cannot do is..." nghĩa là: dù thật lòng, nó vẫn không đạt được điều người ta mong nó làm. Người ta mong gì khi nói "would seem to settle the matter"? Mong nó gỡ tội cho ông.
+E Từ cần tìm là "gỡ tội". Manh mối 1: nhật ký có vẻ "settle the matter" theo hướng có lợi cho ông. Manh mối 2: câu cuối nói nó chỉ chứng minh ông biết rõ mình ký gì, tức là tội còn nặng thêm. Exculpate = chứng minh ai đó không có lỗi (ex- "ra khỏi" + culpa "lỗi").
+#WIC X
+P Popular accounts treat the two rival surveyors as opposites: Lambert the plodder, who measured everything twice, and Osei the visionary, who guessed and was right. Their field books make the contrast hard to sustain. Osei's supposed guesses are preceded by pages of arithmetic that he simply neglected to mention in print, while Lambert, in the margins, ventures conjectures as wild as any his rival published. The difference between the men was thus largely ______: one advertised his leaps and the other his labor.
++ presentational
+- temperamental || "Khác nhau về tính khí" chính là cách kể phổ biến (người cần cù, người bay bổng) mà đoạn văn đang bác bỏ bằng sổ tay thực địa.
+- methodological || Sổ tay cho thấy cả hai đều vừa tính toán vừa phỏng đoán, nên phương pháp của họ giống nhau chứ không khác nhau.
+- generational || Đoạn không nói gì về tuổi tác hay thế hệ của hai người.
+K Đọc phần sau dấu hai chấm trước: nó định nghĩa luôn chỗ trống. "Advertised" là từ then chốt: khác nhau ở chỗ KHOE cái gì, không phải LÀM cái gì.
+E Sau dấu hai chấm: một người khoe những bước nhảy, người kia khoe công sức. Sổ tay lại cho thấy hai người làm việc như nhau. Vậy khác biệt nằm ở cách trình bày bản thân: presentational. Hai đáp án temperamental và methodological là hai cách hiểu mà bằng chứng trong đoạn đã loại.
+#WIC X
+P That the village's harvest songs have survived is usually credited to the collectors who wrote them down in the 1890s. The debt is real but smaller than it looks. The collectors recorded only songs that the singers were still performing, and grandchildren of those singers, who had never seen the printed volumes, knew versions richer than anything in them. The books did not so much rescue a dying tradition as ______ a living one.
++ document
+- resurrect || "Hồi sinh" đòi truyền thống phải chết trước, trong khi chỗ trống đi với "a living one". Từ này gần nghĩa với "rescue", đúng vế đang bị bác.
+- supplant || "Thay thế": nếu sách đã thay truyền thống hát thì con cháu chưa từng thấy sách đã không biết những bản phong phú hơn.
+- embellish || "Thêm thắt": đoạn nói ngược lại, các bản của con cháu "richer than anything in" sách, tức là sách nghèo hơn chứ không tô vẽ thêm.
+K Khung "not so much A as B": bác A (rescue a dying tradition), đưa B nhẹ hơn. B phải hợp với "a living one" và với việc người sưu tầm đã làm trong đoạn: "wrote them down", "recorded".
+E Người sưu tầm chỉ ghi lại những bài vẫn đang được hát. Vì vậy sách ghi chép (document) một truyền thống còn sống chứ không cứu nó. Hai động từ "wrote down" và "recorded" trong đoạn là từ đồng nghĩa trực tiếp của đáp án.
+#WIC X
+P Economist Dana Ferreira is often enlisted by opponents of the harbor tax, who quote her finding that it reduced traffic by a tenth. They rarely quote the next page, where she observes that the lost traffic consisted almost entirely of ships that had been stopping only to avoid paying elsewhere. Her study, read whole, is thus an awkward ally for either camp: it ______ the claim that the tax drove ships away while denying that their going did the port any harm.
++ concedes
+- refutes || Bà chính là người tìm ra lượng tàu giảm một phần mười, nên bà không bác bỏ điều đó.
+- belabors || "Nói đi nói lại": đoạn không hề cho biết bà nhấn quá mức; thật ra chính phe phản đối mới hay nhắc điều này.
+- anticipates || "Đoán trước": bà báo cáo một kết quả đã đo được, không dự đoán một lời khẳng định sẽ xuất hiện.
+K "While denying..." báo một cặp tương phản: vế đầu chấp nhận, vế sau phủ nhận. Thêm "awkward ally for either camp": mỗi phe được một nửa.
+E Nghiên cứu thừa nhận tàu có bỏ đi (giảm 1/10) nhưng phủ nhận việc đó gây hại (các tàu ấy chỉ ghé để tránh phí nơi khác). Cặp "concede X while denying Y" là khung quen của người nhượng bộ một điểm mà giữ điểm còn lại.
+#WIC X
+P Visitors to the laboratory expected the director to be proud of its famous accident, the spilled culture that led to a new drug. Instead she grew impatient whenever it was raised. Hundreds of cultures are spilled every year, she would say, and nearly all are wiped up; this one was kept because a technician had spent six years learning what an ordinary spill looks like. To call the discovery lucky was, in her view, to ______ the only part of the story worth telling.
++ elide
+- epitomize || "Là hình ảnh tiêu biểu của": nếu gọi là may mắn mà tiêu biểu cho phần đáng kể thì bà đã không khó chịu.
+- corroborate || "Xác nhận": gọi là may mắn không xác nhận công sáu năm học của kỹ thuật viên, nó làm người ta quên công đó.
+- romanticize || Bẫy gần nhất. Người ta có thể lãng mạn hóa vụ tai nạn, nhưng tân ngữ ở đây là "phần duy nhất đáng kể", tức là kỹ năng của kỹ thuật viên; chữ "lucky" bỏ qua phần đó chứ không tô hồng nó.
+K Xác định tân ngữ trước: "the only part of the story worth telling" là gì? Là sáu năm tập nhìn của kỹ thuật viên. Rồi hỏi: gọi là "lucky" thì làm gì với phần đó? Lờ nó đi.
+E Với giám đốc, điều đáng kể là sự chuẩn bị của kỹ thuật viên. Chữ "lucky" gạt phần ấy ra khỏi câu chuyện, nên động từ cần là elide = bỏ qua, lược mất.
+#WIC X
+P The composer's letters to her publisher are full of apologies for the simplicity of her songs, which she calls "trifles, hardly worth the ink." Scholars who take these remarks at face value have missed the joke. In the same weeks she was telling a friend that the songs had cost her more revision than either of her symphonies and that only a fool would think them easy. The modesty of the letters was ______, and the publisher, who knew her well, doubled his offer.
++ feigned
+- excessive || Gần đúng nhưng chưa đủ: "quá mức" vẫn cho là bà khiêm tốn thật. Bức thư cho bạn cho thấy bà không hề nghĩ các bài hát là đồ bỏ.
+- habitual || "Theo thói quen": đoạn không cho biết bà lúc nào cũng khiêm tốn; với bạn bà còn nói ngược lại.
+- contagious || "Dễ lây": nhà xuất bản không khiêm tốn theo, ông tăng gấp đôi giá.
+K Hai manh mối phải cùng khớp: "missed the joke" (không được hiểu theo mặt chữ) và lời nói trái ngược với bạn cùng thời gian đó. Cùng lúc nói hai điều trái nhau thì một điều là giả.
+E "Missed the joke" + thư cho bạn nói các bài hát tốn công hơn cả giao hưởng: sự khiêm tốn là giả vờ, feigned. Chi tiết nhà xuất bản "knew her well" và tăng giá cho thấy ông hiểu đó là trò đùa.
+#WIC X
+P For decades the standard history of the region leaned on a single chronicle, and doubts about the chronicle were answered by pointing out how well it agreed with the other sources. That agreement has turned out to be worthless as evidence. The other sources, it is now clear, were copied from the chronicle itself. Their testimony is not independent but ______, and ten witnesses who all repeat what the eleventh told them are still only one witness.
++ derivative
+- contradictory || Các nguồn ấy khớp với biên niên sử ("how well it agreed"), không mâu thuẫn.
+- inadvertent || "Vô tình": vấn đề không phải là chép có cố ý hay không, mà là chúng có nguồn riêng hay không.
+- circumstantial || Bẫy từ vựng pháp lý: nghe hợp với "witness" và "testimony", nhưng bằng chứng gián tiếp vẫn có thể độc lập. Đoạn cần từ trái nghĩa với "independent".
+K "Not independent but ______": cần từ đối lập thẳng với independent. Hình ảnh mười nhân chứng nhắc lại lời người thứ mười một nói rõ thêm lần nữa.
+E Các nguồn khác được chép từ chính cuốn biên niên sử, nghĩa là chúng bắt nguồn từ nó: derivative = lấy lại từ nguồn khác, không có gốc riêng.
+#WIC X
+P The philosopher's admirers complain that her work is neglected, and her footnotes bear them out: she is cited less each year. But there is a kind of neglect that is hard to tell from triumph. Her once startling distinction between a rule and a habit is now drawn by writers who have never heard of her, in textbooks that do not name its source. If her name has become ______, it is because her idea no longer needs it.
++ dispensable
+- illustrious || "Lừng lẫy" trái với "cited less each year" và "never heard of her".
+- synonymous || "Đồng nghĩa (với ý tưởng đó)" ngược với đoạn: người ta dùng ý tưởng mà không hề nhắc tên bà. Ngoài ra synonymous cần "with".
+- notorious || "Khét tiếng": không có gì cho thấy bà bị tai tiếng, và người bị quên thì không thể khét tiếng.
+K Vế "because her idea no longer needs it" đã giải thích chỗ trống: cái không còn được cần đến thì gọi là gì? Trả lời thẳng bằng tiếng Việt trước, rồi tìm từ.
+E "No longer needs it" = có thể bỏ đi được = dispensable. Ý "neglect that is hard to tell from triumph" khớp: tên bị quên vì ý tưởng đã thắng tới mức thành của chung.
+#WIC X
+P Ornithologists long assumed that the female's plain coloring was simply the absence of the male's display, a blank where the ornament would have been. Recent work suggests that drabness has its own history. In several lineages the common ancestor of both sexes was brightly colored, and it was the females that changed, losing their color as they took to nesting in the open. Plainness in these birds is not a default but an ______.
++ acquisition
+- aberration || "Điều bất thường": đoạn nói nó xảy ra ở nhiều nhánh và có lý do thích nghi, không phải một ca lệch lạc.
+- imitation || Con cái không bắt chước ai; chúng thay đổi vì làm tổ nơi trống trải.
+- impediment || "Trở ngại": màu xỉn ở đây giúp con cái khi làm tổ lộ thiên, không gây vướng.
+K "Not a default but an ______": default = tình trạng có sẵn từ đầu. Trái với có sẵn là thứ gì? Thứ có được về sau. Đừng để chữ "losing" kéo bạn sang hướng mất mát: cái bị mất là màu, cái có thêm là vẻ xỉn.
+E Tổ tiên vốn sặc sỡ, vẻ xỉn xuất hiện sau. Vậy vẻ xỉn là thứ có được trong quá trình tiến hóa: an acquisition. Câu này khó vì phải coi một sự mất màu là một thứ "đạt được".
+#WIC X
+P The minister's defenders say that his memoir, for all its faults, is candid, since he admits to dozens of errors. So he does: he was too trusting, too patient, too ready to shoulder the failures of others. It takes some pages to notice that every fault confessed would be welcome in a friend, and that the one decision for which he is remembered, the closing of the border, is mentioned in a subordinate clause. His confessions are a form of ______.
++ evasion
+- contrition || "Ăn năn" là cách hiểu của người bênh ông. Đoạn cho thấy các "lỗi" ông nhận thật ra là lời khen mình.
+- indiscretion || "Hớ hênh, nói lộ": ông giấu kỹ việc đóng biên giới, không hề lộ điều gì.
+- pedantry || "Câu nệ tiểu tiết": ông kể nhiều lỗi, nhưng vấn đề là chọn lỗi có lợi và lờ lỗi lớn, không phải quá tỉ mỉ.
+K Giọng văn mỉa: "So he does" rồi liệt kê ba lỗi bắt đầu bằng "too" mà thực ra là đức tính. Ghép với việc quyết định lớn nhất bị nhét vào một mệnh đề phụ. Hai chi tiết cùng chỉ về một hành động: né.
+E Nhận các lỗi dễ thương để khỏi phải nói về lỗi thật: lời thú nhận trở thành cách lảng tránh, evasion. Nghịch lý confession = evasion chính là điểm của đoạn.
+#WIC X
+P Linguists who set out to rank languages by difficulty soon discover that complexity does not disappear; it moves. A language with few verb endings makes up for them with a strict word order, and one that lets its words stand anywhere must mark each of them with care. Measured feature by feature, languages differ enormously. Measured whole, they prove surprisingly ______, as though every speech community had been issued the same budget and left to spend it as it liked.
++ commensurate
+- intelligible || "Dễ hiểu": đoạn nói về tổng độ phức tạp, không nói người nghe có hiểu hay không.
+- malleable || "Dễ uốn nắn": hình ảnh "spend it as it liked" gợi sự linh hoạt, nhưng linh hoạt là ở từng khoản; còn "measured whole" và "the same budget" nói về tổng bằng nhau.
+- idiosyncratic || "Mỗi thứ một kiểu riêng" hợp với vế trước ("feature by feature, languages differ enormously"), không hợp với vế đối lập sau nó.
+K Hai câu song song: "Measured feature by feature... differ enormously" và "Measured whole... ______". Chỗ trống phải trái nghĩa với differ enormously. Hình ảnh cùng một ngân sách xác nhận: tổng như nhau.
+E Đo từng mặt thì khác, đo tổng thì ngang nhau. Commensurate = tương xứng, ngang tầm về lượng. "The same budget" là manh mối mạnh nhất.
+#WIC X
+P The critic Ines Okafor is sometimes accused of inconsistency because she praised in one decade what she had mocked in the one before. She never denied it. Asked how readers could trust a judge who reversed herself, she answered that they should worry about one who did not, since paintings are hung beside new neighbors every year and cannot go on looking the same. What her accusers took for a lapse was to her a point of ______.
++ principle
+- contention || Cụm "point of contention" (điểm tranh cãi) rất quen tai, và đúng là có tranh cãi. Nhưng "to her" và "what accusers took for a lapse" đòi điều BÀ coi trọng, trái với "lỗi sơ suất".
+- departure || "Point of departure" (điểm xuất phát) cũng là cụm có thật, nhưng việc đổi ý không phải chỗ bà bắt đầu một lập luận nào trong đoạn.
+- weakness || Cùng chiều với "lapse"; câu lại cần ý trái chiều: người ta tưởng là lỗi, với bà thì không.
+K Khung "What X took for a lapse was to her ______": cần từ trái với lapse. Cẩn thận với những cụm quen tai (point of contention, point of departure): quen tai không có nghĩa là đúng ngữ cảnh.
+E Bà bảo vệ việc đổi ý bằng lý lẽ: tranh treo cạnh tranh mới thì trông khác đi, nên người không đổi ý mới đáng lo. Với bà đó là nguyên tắc: a point of principle.

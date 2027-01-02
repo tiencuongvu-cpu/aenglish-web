@@ -433,11 +433,11 @@ export const L49: ListeningTest = {
                 "n": 13,
                 "text": "What must every new volunteer do before starting?",
                 "options": [
-                  "have a formal interview",
                   "attend a session on infection control",
+                  "have a formal interview with a nurse",
                   "provide two references"
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "Every volunteer, with no exceptions, must attend a half-day session on infection control.",
                 "quote": "The one thing that every single volunteer must do, with no exceptions, is attend a half-day session on infection control.",
                 "para": "\"every new volunteer\" = \"every single volunteer ... with no exceptions\"",
@@ -463,11 +463,11 @@ export const L49: ListeningTest = {
                 "n": 15,
                 "text": "What does the speaker say about what volunteers wear?",
                 "options": [
-                  "They must buy their own uniform.",
                   "They are given a shirt at no cost.",
+                  "They must buy their own uniform.",
                   "They may wear their own clothes with a badge."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "Volunteers are given a green polo shirt free of charge.",
                 "quote": "You'll be given a green polo shirt to wear, free of charge",
                 "para": "\"at no cost\" = \"free of charge\"",
@@ -479,10 +479,10 @@ export const L49: ListeningTest = {
                 "text": "What benefit do volunteers receive?",
                 "options": [
                   "free parking",
-                  "a free meal when they volunteer",
-                  "a discount in the hospital shop"
+                  "a discount in the hospital shop",
+                  "a free meal when they volunteer"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Volunteers get a free hot meal in the staff restaurant on any day they volunteer.",
                 "quote": "What we can offer is a free hot meal in the staff restaurant on any day you volunteer.",
                 "para": "\"a free meal when they volunteer\" = \"a free hot meal ... on any day you volunteer\"",
@@ -722,10 +722,10 @@ export const L49: ListeningTest = {
                 "text": "Why did the students change from primary to secondary schools?",
                 "options": [
                   "A teacher at a secondary school offered to help.",
-                  "Younger pupils found the questionnaire difficult.",
-                  "Secondary classrooms were easier to change."
+                  "Secondary classrooms were easier to change.",
+                  "Younger pupils found the questionnaire difficult."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "In the pilot, the eight-year-olds found the rating scale confusing, which was the main reason for the change.",
                 "quote": "they found the rating scale really confusing",
                 "para": "\"found the questionnaire difficult\" = \"found the rating scale really confusing\"",

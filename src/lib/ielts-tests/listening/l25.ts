@@ -596,10 +596,10 @@ export const L25: ListeningTest = {
                 "text": "How many flights does the airport handle on most days?",
                 "options": [
                   "about 30",
-                  "about 60",
-                  "about 90"
+                  "about 90",
+                  "about 60"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Karen says the airport handles around sixty flights on a normal day, which is true for most of the year.",
                 "quote": "for most of the year it's sixty",
                 "para": "\"on most days\" = \"for most of the year\" and \"On a normal day\"",
@@ -627,7 +627,7 @@ export const L25: ListeningTest = {
                 "options": [
                   "make the runway longer",
                   "put solar panels on the terminal",
-                  "build a new terminal"
+                  "build a new terminal building"
                 ],
                 "answer": "B",
                 "why": "The runway plan was rejected; next year the terminal roof will be covered with solar panels.",
@@ -656,10 +656,10 @@ export const L25: ListeningTest = {
                 "text": "What are visitors not allowed to photograph?",
                 "options": [
                   "the aircraft",
-                  "the security checkpoints",
-                  "the airport staff"
+                  "the airport's own staff",
+                  "the security checkpoints"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Visitors may photograph the aircraft, the runway and the team, but not the security checkpoints.",
                 "quote": "But please don't photograph the security checkpoints.",
                 "para": "\"not allowed to photograph\" = \"please don't photograph\" and \"a strict rule\"",

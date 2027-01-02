@@ -203,8 +203,8 @@ export const L74: ListeningTest = {
               {
                 n: 11,
                 text: "Why did the printing works close?",
-                options: ["A fire damaged the building.", "Its main customer moved its work elsewhere.", "No one in the family wanted to run it."],
-                answer: "B",
+                options: ["Its main customer moved its work elsewhere.", "A fire damaged the building.", "No one in the family wanted to run it."],
+                answer: "A",
                 why: "The local newspaper, more than half of the firm's work, moved to a plant in another city, and the works closed two years later.",
                 quote: "What really happened was that the local newspaper, which had always been printed here, moved to a big modern plant in another city",
                 para: "\"main customer\" = \"the local newspaper ... more than half of the firm's work\"; \"moved its work elsewhere\" = \"moved to a big modern plant in another city\"",

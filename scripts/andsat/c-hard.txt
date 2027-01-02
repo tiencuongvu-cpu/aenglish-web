@@ -311,7 +311,7 @@ P It is a mistake to call the poet repetitive. ______ the word "river" appears i
 E Tác giả thừa nhận lời chê có phần đúng trước khi phản bác bằng "But".
 K Đọc tới chữ But ở câu ba. Mẫu: khẳng định, nhượng bộ (To be sure), rồi But quay lại khẳng định.
 #129 WIC X
-P The prime minister's candor was itself a kind of ______: by confessing freely to small errors, he kept anyone from asking about large ones. Reporters who came prepared to accuse him left with a list of missed meetings and misspelled names, charmed by his honesty.
+P The prime minister's candor was itself a kind of ______: by confessing freely to small errors, he kept anyone from asking about large ones. Reporters who came prepared to accuse him left with a list of missed meetings and misspelled names, charmed by his honesty. Not until his papers were opened did anyone ask why a man so eager to be blamed had been blamed for so little.
 + concealment
 - integrity || integrity = sự chính trực: không khớp manh mối của câu.
 - naivete || naivete = sự ngây thơ: không khớp manh mối của câu.
@@ -319,7 +319,7 @@ P The prime minister's candor was itself a kind of ______: by confessing freely 
 E Manh mối: thú nhận lỗi nhỏ để giấu lỗi lớn. concealment = sự che giấu.
 K Câu nghịch lý: sự thẳng thắn lại là một kiểu ___. Phần sau hai chấm cho biết nó có tác dụng gì: không ai hỏi tới lỗi lớn. Integrity, contrition hợp với bề mặt nhưng bỏ mất tác dụng đó.
 #130 WIC X
-P The philosopher's prose is difficult, but its difficulty is not ______; each knotted sentence turns out, on rereading, to be the plainest way of saying what it says. Editors who have tried to simplify it have found that they changed its meaning.
+P The philosopher's prose is difficult, but its difficulty is not ______; each knotted sentence turns out, on rereading, to be the plainest way of saying what it says. Editors who have tried to simplify it have found that they changed its meaning. The passages that look simplest are, by contrast, the ones that his students have found it hardest to agree about.
 + gratuitous
 - apparent || apparent = thấy rõ: không khớp manh mối của câu.
 - instructive || instructive = có tính giáo dục: không khớp manh mối của câu.
@@ -327,7 +327,7 @@ P The philosopher's prose is difficult, but its difficulty is not ______; each k
 E Manh mối: câu khó ấy hóa ra là cách nói giản dị nhất có thể. gratuitous = vô cớ, không cần thiết.
 K "Difficult, but its difficulty is not ___": but cho biết từ cần điền là lời chê bị phủ định. Phần sau nói câu khó nhất lại là cách nói đơn giản nhất, tức là khó có lý do. Vậy phủ định "khó vô cớ". Unavoidable cho nghĩa ngược hẳn.
 #131 WIC X
-P It is a measure of how thoroughly her methods have been ______ that students now regard them as common sense and are surprised to learn that anyone had to invent them. A first-year student who draws a graph of her data is following a practice that was once thought eccentric.
+P It is a measure of how thoroughly her methods have been ______ that students now regard them as common sense and are surprised to learn that anyone had to invent them. A first-year student who draws a graph of her data is following a practice that was once thought eccentric. Her name, which one might have expected to travel with the method, has dropped out of the textbooks.
 + assimilated
 - contested || contested = bị tranh cãi: không khớp manh mối của câu.
 - neglected || neglected = bị bỏ quên: không khớp manh mối của câu.
@@ -335,7 +335,7 @@ P It is a measure of how thoroughly her methods have been ______ that students n
 E Manh mối: sinh viên coi đó là lẽ thường. assimilated = tiếp thu trọn vẹn.
 K Cấu trúc "how thoroughly... ___ that students regard them as common sense": kết quả là phương pháp đã thành của chung, không ai còn thấy nó mới. Hỏi: điều gì xảy ra triệt để thì dẫn tới kết quả đó?
 #132 WIC X
-P The historian concedes that her sources are biased but denies that they are therefore ______; a lie, she observes, tells us precisely what someone wished to be believed. Even a forged letter, she argues, is evidence of something, if only of the forger's hopes.
+P The historian concedes that her sources are biased but denies that they are therefore ______; a lie, she observes, tells us precisely what someone wished to be believed. Even a forged letter, she argues, is evidence of something, if only of the forger's hopes. What she will not do is take any of them at its word, and her footnotes, which are longer than her chapters, explain in each case why.
 + worthless
 - partisan || partisan = thiên vị: không khớp manh mối của câu.
 - plentiful || plentiful = dồi dào: không khớp manh mối của câu.

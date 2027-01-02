@@ -682,7 +682,7 @@ export const L31: ListeningTest = {
                 "options": [
                   "phoning the council",
                   "scanning a code on the fountain",
-                  "filling in a form"
+                  "filling in an online form"
                 ],
                 "answer": "B",
                 "why": "The quickest way is to scan the code on the small sign attached to each fountain.",
@@ -897,10 +897,10 @@ export const L31: ListeningTest = {
                 "text": "Why did Mia choose secondary schools?",
                 "options": [
                   "There is less research on older students.",
-                  "She had worked in one of the schools.",
-                  "Her tutor recommended them."
+                  "Her tutor recommended them.",
+                  "She had worked in one of the schools."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "The main reason was that she had worked as a classroom assistant in one school, which made getting permission easy.",
                 "quote": "mainly because I'd worked as a classroom assistant in one of the schools",
                 "para": "\"Why did Mia choose\" = \"why you chose\"; the main reason follows \"mainly because\"",
@@ -942,7 +942,7 @@ export const L31: ListeningTest = {
                 "text": "According to Mia, what helped the stronger students?",
                 "options": [
                   "explaining things to others",
-                  "working with friends",
+                  "working with close friends",
                   "having extra tasks"
                 ],
                 "answer": "A",
@@ -956,11 +956,11 @@ export const L31: ListeningTest = {
                 "n": 29,
                 "text": "What does the tutor think about giving students roles?",
                 "options": [
-                  "It rarely works with older students.",
                   "It works when the roles change regularly.",
+                  "It rarely works with older students.",
                   "It is better for small groups."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The tutor thinks roles help only when they change, and in the class where it worked, roles rotated every lesson.",
                 "quote": "roles help, but only when they change",
                 "para": "\"change regularly\" = \"rotate, every lesson\"",
@@ -971,7 +971,7 @@ export const L31: ListeningTest = {
                 "n": 30,
                 "text": "What will Mia do next?",
                 "options": [
-                  "write her conclusion",
+                  "write the conclusion of her report",
                   "observe more classes",
                   "discuss her findings with the teachers"
                 ],

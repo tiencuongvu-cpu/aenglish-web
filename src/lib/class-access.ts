@@ -7,12 +7,14 @@
  *   "marking" teaching assistant: sees the class, materials and students, takes attendance, writes lesson notes,
  *             marks and gives feedback; can't change the course, timetable, fees, tasks or students
  */
+import { cache } from "react";
 import type { createClient } from "@/lib/supabase/server";
 
 type Supa = Awaited<ReturnType<typeof createClient>>;
 export type ClassRole = "owner" | "full" | "marking";
 
-export async function classRole(supabase: Supa, classId: string): Promise<ClassRole | null> {
+/** Asked once per page, however many parts of the page need it. */
+export const classRole = cache(async (supabase: Supa, classId: string): Promise<ClassRole | null> => {
   const {
     data: { user },
   } = await supabase.auth.getUser();
@@ -28,7 +30,7 @@ export async function classRole(supabase: Supa, classId: string): Promise<ClassR
   if (co?.role === "full") return "full";
   if (co?.role === "marking") return "marking";
   return null;
-}
+});
 
 export const canManage = (r: ClassRole | null) => r === "owner" || r === "full";
 

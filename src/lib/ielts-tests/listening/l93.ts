@@ -212,8 +212,8 @@ export const L93: ListeningTest = {
               {
                 n: 11,
                 text: "Why was the Village Link set up?",
-                options: ["Residents organised a petition.", "A commercial bus route was withdrawn.", "The council suggested the idea."],
-                answer: "B",
+                options: ["A commercial bus route was withdrawn.", "Residents organised a petition.", "The council suggested the idea."],
+                answer: "A",
                 why: "The bus company withdrew route 46, leaving four villages with no bus, and this is what started the project.",
                 quote: "what really set things in motion was that the bus company withdrew the old route forty-six last spring",
                 para: "\"Why was it set up\" = \"what really set things in motion\"; \"withdrawn\" = \"withdrew\"",
@@ -306,8 +306,8 @@ export const L93: ListeningTest = {
               {
                 n: 19,
                 text: "According to Helen, the greatest benefit of the service so far is that",
-                options: ["fewer cars drive into Kingsbury.", "older people feel less lonely.", "shops in Kingsbury are busier."],
-                answer: "B",
+                options: ["fewer cars drive into Kingsbury.", "shops in Kingsbury are busier.", "older people feel less lonely."],
+                answer: "C",
                 why: "Helen says the biggest change has been for older people living alone, who feel far less cut off.",
                 quote: "For me, the biggest change has been for older people who live on their own.",
                 para: "\"greatest benefit\" = \"the biggest change\"; \"feel less lonely\" = \"feel far less cut off\"",
@@ -317,7 +317,7 @@ export const L93: ListeningTest = {
               {
                 n: 20,
                 text: "What will definitely happen next year?",
-                options: ["A Sunday service will start.", "The route will go to the railway station.", "A second bus will be added."],
+                options: ["A Sunday service will start.", "The route will go to the railway station.", "A second bus will be added to the route."],
                 answer: "B",
                 why: "From next April the route will be extended to Kingsbury railway station, and Helen says this is definite.",
                 quote: "What is definitely happening is that from next April the route will be extended to Kingsbury railway station",
@@ -402,8 +402,8 @@ export const L93: ListeningTest = {
               {
                 n: 23,
                 text: "What surprised the students about the participants' phone use?",
-                options: ["Most kept their phone beside the bed.", "Many wanted to use their phone less at night.", "Most used their phone as an alarm clock."],
-                answer: "B",
+                options: ["Many wanted to use their phone less at night.", "Most kept their phone beside the bed.", "Most used their phone as an alarm clock."],
+                answer: "A",
                 why: "Over half said they would like to spend less time on their phones at night, which the students had not expected.",
                 quote: "What we really didn't see coming was that over half said they'd like to spend less time on their phones at night.",
                 para: "\"surprised\" = \"didn't see coming\"; \"wanted to use their phone less\" = \"would like to spend less time on their phones\"",
@@ -413,8 +413,8 @@ export const L93: ListeningTest = {
               {
                 n: 24,
                 text: "What does the tutor say about the link between screen time and sleep?",
-                options: ["It shows that screens cause poor sleep.", "Poor sleep may lead to more screen use.", "It is too weak to include in the report."],
-                answer: "B",
+                options: ["It shows that screens cause poor sleep.", "It is too weak to include in the report.", "Poor sleep may lead to more screen use."],
+                answer: "C",
                 why: "The tutor says students who already sleep badly may use their phones because they are awake, so the cause may run the other way.",
                 quote: "the cause might run in the opposite direction",
                 para: "\"Poor sleep may lead to more screen use\" = \"students who already sleep badly pick up their phones because they're lying awake\"",

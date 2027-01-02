@@ -1,5 +1,5 @@
 #WIC X
-P Reviewers have called the novelist's prose "transparent," as if it were a window one looks through without noticing. The compliment is ______: her sentences are so carefully weighted that readers who slow down discover how much the supposed window has been arranging the view.
+P Reviewers have called the novelist's prose "transparent," as if it were a window one looks through without noticing. The compliment is ______: her sentences are so carefully weighted that readers who slow down discover how much the supposed window has been arranging the view. One critic, who went back to the first chapter for an example of its plainness, reported that he had not been able to find one.
 + misplaced
 - gratuitous || Gratuitous = vô cớ, không cần thiết. Lời khen có lý do, chỉ là sai chỗ.
 - grudging || Grudging = miễn cưỡng. Người khen không hề miễn cưỡng.
@@ -7,7 +7,7 @@ P Reviewers have called the novelist's prose "transparent," as if it were a wind
 K Bước 1: xác định tác giả đồng ý hay phản đối lời khen. Phần sau dấu hai chấm nói văn KHÔNG trong suốt. Bước 2: vậy lời khen sai. Bước 3: trong các từ chê, từ nào chê đúng lỗi "khen nhầm điểm"?
 E Văn được khen là "trong suốt" nhưng thật ra được sắp đặt rất kỹ. Lời khen nhắm sai đặc điểm: misplaced.
 #WIC X
-P The committee's report does not so much refute the earlier findings as ______ them, showing that they hold only for engines operating at sea level. Within that range, the authors note, every one of the original measurements was correct, and engineers near the coast have no reason to stop relying on them.
+P The committee's report does not so much refute the earlier findings as ______ them, showing that they hold only for engines operating at sea level. Within that range, the authors note, every one of the original measurements was correct, and engineers near the coast have no reason to stop relying on them. The mountain railways that had also borrowed the figures are advised, in a single sentence on the last page, to measure again.
 + circumscribe
 - corroborate || Corroborate = xác nhận hoàn toàn, không khớp với "only".
 - obviate || Obviate = làm cho không cần thiết nữa.
@@ -15,7 +15,7 @@ P The committee's report does not so much refute the earlier findings as ______ 
 K "Not so much A as B": B nhẹ hơn hoặc khác hướng với A (bác bỏ). Phần sau cho định nghĩa của B: "hold only for...", tức là đúng nhưng trong phạm vi hẹp.
 E Circumscribe = giới hạn phạm vi. Gốc: circum (quanh) + scribe (vẽ): vẽ một vòng quanh.
 #WIC X
-P That the two chroniclers agree on the date of the battle is less telling than it seems, for neither account is ______ of the other: both draw on the same lost letter. Where that letter was mistaken, both of them will be mistaken too, and in the same way.
+P That the two chroniclers agree on the date of the battle is less telling than it seems, for neither account is ______ of the other: both draw on the same lost letter. Where that letter was mistaken, both of them will be mistaken too, and in the same way. Scholars who count the chronicles as two witnesses are in fact hearing one witness twice.
 + independent
 - critical || Phê phán nhau hay không chẳng liên quan tới việc trùng ngày.
 - worthy || Không bàn về giá trị.
@@ -23,7 +23,7 @@ P That the two chroniclers agree on the date of the battle is less telling than 
 K Vì sao hai nguồn trùng nhau mà lại "ít ý nghĩa hơn ta tưởng"? Vì chúng cùng chép từ một nguồn. Từ cần điền phải phủ định đúng điều khiến sự trùng hợp có giá trị.
 E Hai nhân chứng chỉ củng cố nhau khi độc lập. Cùng lấy từ một bức thư thì không độc lập.
 #WIC X
-P Though often described as ______, the inventor in fact kept detailed records of every failed design and spoke of them freely to anyone who visited her workshop. The rumor seems to have begun with a rival who had asked to see her plans before a patent was granted and had been told to wait.
+P Though often described as ______, the inventor in fact kept detailed records of every failed design and spoke of them freely to anyone who visited her workshop. The rumor seems to have begun with a rival who had asked to see her plans before a patent was granted and had been told to wait. Her neighbors recalled that the difficulty with her inventions was not finding out how they worked but getting away before she had finished explaining.
 + secretive
 - meticulous || Ghi chép tỉ mỉ xác nhận tính từ này, trong khi "Though... in fact" cần đối lập.
 - prolific || Số lượng phát minh không bị phản bác.
@@ -234,6 +234,9 @@ N In the 1890s she made hundreds of detailed drawings of fungi.
 N In 1897 a paper of hers on the germination of fungus spores was presented to the Linnean Society of London.
 N Women were not then permitted to attend the society's meetings.
 N Her drawings are still consulted by people who study fungi.
+N The Tale of Peter Rabbit was published commercially in 1902.
+N Charles McIntosh, a Scottish postman who studied nature, encouraged her work on fungi.
+N Many of her drawings are kept in a museum in the English Lake District.
 Q The student wants to present Potter's scientific work to an audience that knows her only as a children's author, emphasizing its lasting value. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Beatrix Potter did more than create Peter Rabbit: the detailed drawings of fungi that she made in the 1890s are still consulted by people who study fungi.
 - Best known for The Tale of Peter Rabbit, Beatrix Potter wrote a paper that was presented to the Linnean Society of London in 1897, when women could not attend its meetings. || Có tác giả thiếu nhi + khoa học, nhưng nhấn vào rào cản, không phải giá trị lâu dài.
@@ -247,6 +250,9 @@ N In the 1960s, geochemist Clair Patterson measured lead in ice layers from Gree
 N Ice formed after 1923, when leaded gasoline was first sold, contained far more lead than older ice.
 N The gasoline industry had claimed that lead levels in the environment were natural.
 N The United States began phasing out leaded gasoline in the 1970s.
+N Layers of polar ice can be dated because new snow is added to them every year.
+N Patterson is also known for having calculated the age of Earth.
+N The sale of leaded gasoline for cars ended in the United States in 1996.
 Q The student wants to explain how Patterson's measurements challenged a claim made by the gasoline industry. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + By showing that ice formed after leaded gasoline went on sale held far more lead than older ice, Patterson undercut the industry's claim that environmental lead levels were natural.
 - The gasoline industry claimed that lead levels were natural, but the United States began phasing out leaded gasoline in the 1970s, after Patterson had measured lead in polar ice. || Có claim và Patterson nhưng không nói phép đo CHỨNG MINH gì.

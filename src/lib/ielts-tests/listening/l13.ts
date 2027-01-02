@@ -358,15 +358,15 @@ export const L13: ListeningTest = {
                 "n": 12,
                 "text": "Why will the entrance be on Mill Lane this year?",
                 "options": [
-                  "The main gate is being repaired.",
                   "There is building work near the main gate.",
+                  "The main gate is being repaired and painted.",
                   "Mill Lane has more parking."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The entrance moves to Mill Lane because building work is going on near the main gate.",
                 "quote": "Because of building work near the main gate",
                 "para": "\"Why ... Mill Lane this year?\" = \"Because of building work near the main gate, the entrance will be on Mill Lane\"",
-                "trap": "Option A says the gate is being \"repaired\", but the work is near the gate, not on it. Parking is never given as a reason.",
+                "trap": "Option B says the gate is being \"repaired\", but the work is near the gate, not on it. Parking is never given as a reason.",
                 "tip": "For a why-question, listen for \"because\", \"since\" or \"so\"; the reason is joined to these words."
               },
               {
@@ -374,10 +374,10 @@ export const L13: ListeningTest = {
                 "text": "Visitors have to pay for",
                 "options": [
                   "entry to the park.",
-                  "the guided rides.",
-                  "the repair tent."
+                  "the repair tent.",
+                  "the guided rides."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Entry and most activities are free; only the guided rides cost money because each group has a qualified leader.",
                 "quote": "The only events you need to pay for are the guided rides",
                 "para": "\"have to pay for\" = \"need to pay for\"",

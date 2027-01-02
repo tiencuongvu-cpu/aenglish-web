@@ -437,7 +437,7 @@ export const L03: ListeningTest = {
                 "text": "Dogs must be kept on a lead because",
                 "options": [
                   "some birds make their nests on the ground.",
-                  "the main path is very narrow.",
+                  "the main path is narrow in many places.",
                   "other visitors have complained."
                 ],
                 "answer": "A",

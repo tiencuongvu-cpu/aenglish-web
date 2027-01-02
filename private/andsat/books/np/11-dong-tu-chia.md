@@ -45,13 +45,13 @@ Số động từ chia trong câu = số từ nối (and, when, which, that ...)
 - She opened the box, found a key. => She opened the box, finding a key. || Hai động từ chia mà không có từ nối.
 %end
 @drill Chọn dạng đúng
-- The crew, exhausted by the storm, (sleeping / slept) for two days. => slept
-- The engine overheated, (forced / forcing) the pilot to land. => forcing
-- Letters (written / wrote) in lemon juice become visible when heated. => written
-- She was the first (to map / mapped) the cave. => to map
+- The crew, exhausted by the storm, (sleeping / slept) for two days. => slept || Cắt phần chen *exhausted by the storm*: câu chưa có động từ chính.
+- The engine overheated, (forced / forcing) the pilot to land. => forcing || Đã có động từ *overheated*; sau phẩy là hệ quả, dùng *-ing*.
+- Letters (written / wrote) in lemon juice become visible when heated. => written || Động từ chính là *become*; thư **được** viết nên dùng *written*.
+- She was the first (to map / mapped) the cave. => to map || Sau *the first* dùng *to* + động từ.
 - Birds that (feeding / feed) at night have larger eyes. => feed || Mệnh đề that cũng cần động từ chia.
 - The museum is devoted to (preserve / preserving) toys. => preserving || To là giới từ.
-- Raised in a fishing village, the painter (returning / returned) there each summer. => returned
+- Raised in a fishing village, the painter (returning / returned) there each summer. => returned || *Raised ...* chỉ là cụm mở đầu; chủ ngữ *painter* cần động từ chia thì.
 ## Câu mẫu
 @ex r.g11.3
 %deep

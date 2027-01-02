@@ -235,11 +235,11 @@ export const L91: ListeningTest = {
                 n: 13,
                 text: "What does the guide say about the restoration of the engines?",
                 options: [
-                  "It was paid for by the water company.",
                   "It was carried out mainly by volunteers.",
+                  "It was paid for by the water company.",
                   "It was completed more quickly than planned.",
                 ],
-                answer: "B",
+                answer: "A",
                 why: "The engines were restored almost entirely by volunteers, most of them retired engineers.",
                 quote: "the engines themselves were restored almost entirely by volunteers",
                 para: "\"carried out mainly by volunteers\" = \"restored almost entirely by volunteers\"",
@@ -446,7 +446,7 @@ export const L91: ListeningTest = {
               {
                 n: 23,
                 text: "What kind of text will the students use in their study?",
-                options: ["a short story", "a science article", "a news report"],
+                options: ["a modern short story", "a science article", "a news report"],
                 answer: "B",
                 why: "The review found no difference for stories, so they choose a factual text, a science article.",
                 quote: "A science article it is.",

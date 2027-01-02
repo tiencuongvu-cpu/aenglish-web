@@ -214,8 +214,8 @@ export const L95: ListeningTest = {
               {
                 n: 12,
                 text: "Most of the money for the project came from",
-                options: ["the town council.", "a national grant.", "local fundraising."],
-                answer: "B",
+                options: ["a national grant.", "the town council.", "local fundraising."],
+                answer: "A",
                 why: "Nearly seven million of the nine million pounds came from a national heritage grant.",
                 quote: "by far the largest share, nearly seven million, came from a national heritage grant",
                 para: "\"most of the money\" = \"by far the largest share\"",
@@ -379,7 +379,7 @@ export const L95: ListeningTest = {
               {
                 n: 21,
                 text: "According to the case study, why did Pennant Software introduce walking meetings?",
-                options: ["to improve staff health", "because there were not enough meeting rooms", "to make meetings shorter"],
+                options: ["to improve staff health", "because there were not enough meeting rooms", "because long meetings had to be made shorter"],
                 answer: "B",
                 why: "The company had grown so fast that its meeting rooms were always booked, so space started the change.",
                 quote: "what actually started it was space",
@@ -401,7 +401,7 @@ export const L95: ListeningTest = {
               {
                 n: 23,
                 text: "What is the tutor's concern about the research?",
-                options: ["The study period was too short.", "The company was too small.", "Only one group was asked for their views."],
+                options: ["The study period was much too short.", "The company was too small.", "Only one group was asked for their views."],
                 answer: "C",
                 why: "Only managers filled in the questionnaire, so the finding about junior staff is only the managers' impression.",
                 quote: "if only the managers were asked",

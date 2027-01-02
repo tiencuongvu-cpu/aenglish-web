@@ -529,7 +529,7 @@ export const R61: ReadingTest = {
                   "They have been exaggerated by the platforms.",
                   "They show that even experts are unsure how large the problem is.",
                   "They prove that most reviews are genuine.",
-                  "They are based on research that is now out of date."
+                  "They are based on research that is now several years out of date."
                 ],
                 "answer": "B",
                 "why": "The writer says the uncertainty is revealing, because experts cannot agree on the scale of the problem.",
@@ -575,7 +575,7 @@ export const R61: ReadingTest = {
                 "text": "What is the writer's point about the 'upward drift' in ratings?",
                 "options": [
                   "It is found on only a few platforms.",
-                  "It has been caused mainly by fake reviews.",
+                  "It has been caused mainly by companies that pay for fake reviews.",
                   "It makes small differences between average ratings hard to interpret.",
                   "It has been reduced by the new rules."
                 ],

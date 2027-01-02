@@ -357,7 +357,7 @@ export function generalResult(m: GeneralMark): Omit<Placement, "course" | "cours
     next.push(m.secure === "C2" ? "Your English is ready for Academic IELTS: take the IELTS level check to choose a course." : "Aiming at IELTS? Take the IELTS level check too.");
   // Grade 10 Entrance English (Vu, 24 Dec 2026): the course starts at about A2 and ends at B1.
   if (m.secure === "A2" || m.secure === "B1")
-    next.push("In Grade 9 and sitting the Hà Nội Grade 10 entrance exam? The Grade 10 Entrance English course trains every question type of the paper, with six full mock exams.");
+    next.push("In Grade 9 and sitting the Hà Nội Grade 10 entrance exam? The Grade 10 Entrance English course trains every question type of the paper, with 20 full mock exams.");
   else if (m.secure === "A1")
     next.push("In Grade 9 and sitting the Hà Nội Grade 10 entrance exam? Start with Core English A2 first, or join Grade 10 Entrance English with extra practice from your teacher.");
   next.push("Your teacher confirms your level with a short speaking chat in the first class.");

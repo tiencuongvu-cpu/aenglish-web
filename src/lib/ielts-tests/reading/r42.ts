@@ -734,7 +734,7 @@ export const R42: ReadingTest = {
                   "Rankings should no longer be published.",
                   "Students should use only national student surveys.",
                   "Students should first decide what they want from university.",
-                  "Visiting universities is the best way to choose one."
+                  "Visiting several universities is the best way to choose one."
                 ],
                 "answer": "C",
                 "why": "The writer says students should first decide what they want from their education and then find universities that offer it.",

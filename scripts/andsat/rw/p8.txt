@@ -51,7 +51,7 @@ P The following text is from a novel. Lan had practiced the speech so often that
 Q According to the text, what happens when Lan sees her father?
 + She can no longer remember her speech.
 - She decides to leave the stage at once. || Cô ở lại và bắt đầu nói.
-- She realizes that he is late for a wedding. || Cà vạt đám cưới chỉ cho thấy ông ăn mặc trang trọng.
+- She notices that she has left her speech at home. || Cô quên lời trong đầu; không có chi tiết nào về bài viết để ở nhà.
 - She becomes angry that he has come. || Cô mỉm cười với ông.
 E "She forgot every one of them": quên hết từng chữ của bài nói.
 #CID E
@@ -75,7 +75,7 @@ P Sleep is not the same for all animals. A giraffe may sleep less than two hours
 Q Which choice best states the main idea of the text?
 + How much an animal sleeps depends partly on the dangers it faces.
 - Animals that live in caves need more food than other animals do. || Không so lượng thức ăn.
-- Giraffes would live longer if they were able to sleep in caves. || Suy diễn không có căn cứ.
+- Large animals need more hours of sleep than small ones do. || Ngược với ví dụ: hươu cao cổ to lớn lại ngủ ít hơn nhiều so với con dơi nhỏ.
 - Scientists have not yet measured how long most animals sleep. || Bài đưa ra số liệu cụ thể.
 E Hươu cao cổ gặp nguy hiểm thì ngủ ít, dơi an toàn thì ngủ nhiều.
 #CID M

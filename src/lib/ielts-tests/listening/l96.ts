@@ -218,7 +218,7 @@ export const L96: ListeningTest = {
               {
                 n: 12,
                 text: "What can visitors try for the first time this year?",
-                options: ["a tree-top walkway", "a trail for young children", "a larger café"],
+                options: ["a walkway in the tree tops", "a trail for young children", "a larger café"],
                 answer: "B",
                 why: "The new sensory trail for younger children opened last week and can be tried today.",
                 quote: "what you can try today is our new sensory trail",
@@ -229,8 +229,8 @@ export const L96: ListeningTest = {
               {
                 n: 13,
                 text: "What does the guide say about the zip wire?",
-                options: ["There is an extra charge for it.", "Children must be a minimum height.", "It closes in wet weather."],
-                answer: "B",
+                options: ["There is an extra charge for it.", "It closes in wet weather.", "Children must be a minimum height."],
+                answer: "C",
                 why: "Children must be at least 120 centimetres tall, and there is a post to measure them.",
                 quote: "Children have to be at least a hundred and twenty centimetres tall",
                 para: "\"a minimum height\" = \"at least a hundred and twenty centimetres tall\"",
@@ -433,8 +433,8 @@ export const L96: ListeningTest = {
               {
                 n: 23,
                 text: "What was the main difference between card customers and cash customers?",
-                options: ["Card customers chose more expensive cakes.", "Card customers more often bought a drink as well.", "Cash customers bought fewer cakes each."],
-                answer: "B",
+                options: ["Card customers chose more expensive cakes.", "Cash customers bought fewer cakes each.", "Card customers more often bought a drink as well."],
+                answer: "C",
                 why: "The extra spending by card customers came from drinks, which they were far more likely to add.",
                 quote: "Card customers were far more likely to add a coffee or a hot chocolate.",
                 para: "\"more often bought a drink as well\" = \"far more likely to add a coffee or a hot chocolate\"",

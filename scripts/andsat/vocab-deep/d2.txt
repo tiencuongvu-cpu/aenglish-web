@@ -187,7 +187,7 @@ extinct|extinction (n), extinguish (v)|died out, gone|living, extant|an extinct 
 fauna|flora (từ đi cặp)|wildlife, animal life|flora (thực vật)|native fauna|The island's fauna includes no large predators.|
 forage|forager (n)|hunt, search|(không có)|forage in groups|Bees that forage in cities make surprisingly varied honey.|
 habitat|inhabit (v), habitation (n), inhabitant (n)|environment, territory|(không có)|a natural habitat|Roads divide the habitat into pieces too small for bears.|*Inhabit* là sống ở; *in-* ở đây không phải phủ định.
-hibernate|hibernation (n)|lie dormant|be active|hibernate through the winter|Bears do not truly hibernate, because their body temperature hardly falls.|
+hibernate|hibernation (n)|lie dormant|be active|hibernate through the winter|Some frogs hibernate in the mud at the bottom of a pond.|
 hybrid|hybridize (v), hybrid (adj)|mixture, blend|purebred|a hybrid car|The novel is a hybrid of history and invention.|
 invasive|invade (v), invasion (n), invasively (adv)|intrusive, aggressive|native; harmless|invasive plants|The invasive vine now covers a third of the forest.|
 lush|lushly (adv), lushness (n)|luxuriant, green|barren, sparse|a lush garden|Ash from the eruption later fed lush forests.|

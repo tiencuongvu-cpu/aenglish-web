@@ -388,7 +388,7 @@ export const L15: ListeningTest = {
                 "options": [
                   "are free for local residents.",
                   "can be bought from the information tent.",
-                  "can only be bought online."
+                  "can only be bought on the website."
                 ],
                 "answer": "B",
                 "why": "Concert tickets can be bought online or from the information tent by the main bridge.",
@@ -418,7 +418,7 @@ export const L15: ListeningTest = {
                 "options": [
                   "a children's activity tent",
                   "live painting",
-                  "a film programme"
+                  "a programme of films"
                 ],
                 "answer": "A",
                 "why": "This year's new feature is a large tent in the park where children can try pottery, printing and masks.",
@@ -676,10 +676,10 @@ export const L15: ListeningTest = {
                 "text": "Why have the students chosen plastic packaging?",
                 "options": [
                   "It is the easiest topic to research.",
-                  "It is the largest use of plastic.",
-                  "Their tutor suggested it."
+                  "Their tutor suggested it.",
+                  "It is the largest use of plastic."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Amy says they chose plastic packaging because it is the biggest single use of plastic.",
                 "quote": "it's the biggest single use of plastic",
                 "para": "\"the largest use of plastic\" = \"the biggest single use of plastic\"",
@@ -691,7 +691,7 @@ export const L15: ListeningTest = {
                 "text": "What does the tutor say about their main source?",
                 "options": [
                   "They should check the dates of the figures.",
-                  "It covers too few countries.",
+                  "It covers too few of the countries.",
                   "It is not reliable."
                 ],
                 "answer": "A",

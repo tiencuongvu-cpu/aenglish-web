@@ -663,7 +663,7 @@ export const L16: ListeningTest = {
                 "options": [
                   "Few volunteers mentioned saving money on food.",
                   "Most volunteers were retired.",
-                  "Many volunteers grew rare plants."
+                  "Many of the volunteers grew rare plants."
                 ],
                 "answer": "A",
                 "why": "Ruby expected people to talk about growing food to save money, but very few mentioned it.",

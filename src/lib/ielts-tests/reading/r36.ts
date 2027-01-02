@@ -364,11 +364,11 @@ export const R36: ReadingTest = {
                 "text": "According to the passage, the snow leopard's long tail helps it to",
                 "options": [
                   "climb trees.",
-                  "keep its balance on steep ground.",
+                  "signal to other snow leopards.",
                   "carry food back to its cubs.",
-                  "signal to other snow leopards."
+                  "keep its balance on steep ground."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "The tail helps the cat to balance on steep slopes; it also covers its face when it rests.",
                 "quote": "helps it to balance on steep slopes",
                 "para": "\"steep ground\" = \"steep slopes\"",
@@ -379,12 +379,12 @@ export const R36: ReadingTest = {
                 "n": 21,
                 "text": "Before new technology was used, most information about snow leopards came from",
                 "options": [
-                  "animals kept in zoos.",
                   "herders and signs left in the snow.",
+                  "animals kept in zoos.",
                   "photographs taken by tourists.",
                   "people who hunted snow leopards."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "Almost everything known came from local herders and from tracks and droppings in the snow.",
                 "quote": "almost everything that was known came from local herders and from the tracks and droppings that researchers found in the snow",
                 "para": "\"signs left in the snow\" = \"tracks and droppings\"",
@@ -396,11 +396,11 @@ export const R36: ReadingTest = {
                 "text": "The blue sheep and the ibex",
                 "options": [
                   "are smaller than the snow leopard.",
-                  "can be much heavier than the snow leopard.",
+                  "are rarely eaten by snow leopards in winter.",
                   "are only caught in summer.",
-                  "are rarely eaten by snow leopards."
+                  "can be much heavier than the snow leopard."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "They can weigh two or three times as much as the snow leopard.",
                 "quote": "which can weigh two or three times as much as the cat itself",
                 "para": "\"much heavier\" = \"two or three times as much\"",
@@ -427,12 +427,12 @@ export const R36: ReadingTest = {
                 "n": 24,
                 "text": "Unlike a cheetah, a snow leopard usually",
                 "options": [
-                  "chases its prey over long distances.",
-                  "gets close without being seen before it attacks.",
+                  "chases its prey over long distances across open ground.",
+                  "hunts on flat open ground.",
                   "hunts in groups.",
-                  "hunts on flat open ground."
+                  "gets close without being seen before it attacks."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "It moves slowly and quietly, using rocks to hide, and rushes forward when it is close.",
                 "quote": "it moves slowly and quietly along ridges and cliffs, using rocks to hide its body",
                 "para": "\"without being seen\" = \"using rocks to hide its body\"",
@@ -461,7 +461,7 @@ export const R36: ReadingTest = {
                 "options": [
                   "moving snow leopards to new areas.",
                   "paying farmers when a snow leopard kills their animals.",
-                  "stopping herders from using the mountains.",
+                  "stopping herders from using the mountains in summer.",
                   "providing food for snow leopards."
                 ],
                 "answer": "B",

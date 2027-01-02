@@ -445,7 +445,7 @@ export const L81: ListeningTest = {
               {
                 n: 24,
                 text: "What was the main problem when recording at the roadside sites?",
-                options: ["rain", "wind", "members of the public"],
+                options: ["rain on the microphone", "wind", "members of the public"],
                 answer: "C",
                 why: "People kept stopping to ask questions, so the students had to stop recording and lost a lot of material.",
                 quote: "The real problem at the roadside sites was people.",

@@ -424,7 +424,7 @@ export const L38: ListeningTest = {
                 "options": [
                   "leave electronic items in a locker",
                   "sign a safety form",
-                  "watch a short film"
+                  "watch a short film about the mine"
                 ],
                 "answer": "A",
                 "why": "Anything with a battery must be left in the lockers because a spark is dangerous.",
@@ -777,7 +777,7 @@ export const L38: ListeningTest = {
                 "text": "Why does Marcus think the claim about classical music is still popular?",
                 "options": [
                   "The first result got a lot of media attention.",
-                  "Parents want it to be true.",
+                  "Many parents would like it to be true.",
                   "It is still taught in schools."
                 ],
                 "answer": "A",

@@ -55,19 +55,19 @@ Ngoại lệ về nghĩa: suggest và insist khi mang nghĩa "cho thấy" và "k
 :::
 %end
 @drill Sửa nếu sai
-- She likes hiking, swimming, and to read. => hiking, swimming, and reading
-- The population of Hanoi is larger than Da Nang. => larger than that of Da Nang
-- The doctor suggested that he rests for a week. => that he rest
+- She likes hiking, swimming, and to read. => hiking, swimming, and reading || Ba mục phải cùng dạng *-ing*.
+- The population of Hanoi is larger than Da Nang. => larger than that of Da Nang || So dân số với dân số; *that* thay cho *the population*.
+- The doctor suggested that he rests for a week. => that he rest || *Suggest that* + động từ nguyên mẫu, không thêm *s*.
 - The fossils suggest that the lake dried up slowly. => Đúng || Suggest = cho thấy.
-- There were less visitors this year. => fewer visitors
-- It is essential that each sample is labeled. => be labeled
+- There were less visitors this year. => fewer visitors || *Visitors* đếm được thì dùng *fewer*.
+- It is essential that each sample is labeled. => be labeled || *It is essential that* + nguyên mẫu: *be*.
 ## Câu mẫu
 @ex r.g15.3
 %deep
 :::sum Nhớ sau chương này
 - Tìm *and, or, than, but also*, rồi nhìn dạng của vế trước.
 - Cặp từ nối thiếu một nửa là sai.
-- Danh sách có *; ;* thì mọi mục đều ngăn bằng chấm phẩy.
+- *Suggest, require, essential* + *that*: động từ giữ nguyên mẫu, không thêm *s*.
 :::
 %end
 @qs Bài luyện chương 15: r.g15.1 r.g15.2 r.g15.4 r.g15.5

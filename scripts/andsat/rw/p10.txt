@@ -242,7 +242,7 @@ R Vehicle|Half full|Full
 R Airplane|36|18
 R Bus|9|4.5
 R Car|14|7
-P Engineers compare vehicles by asking how much fuel is burned to carry one person a certain distance. It is often said that flying is always the least efficient way to travel. A transportation analyst points out that this depends on how many seats are occupied. For instance, ______
+P Engineers compare vehicles by asking how much fuel is burned to carry one person a certain distance. It is often said that flying is always the least efficient way to travel. A transportation analyst replies that the answer depends on how many seats are occupied. In the case of airplanes and cars, the table shows that ______
 Q Which choice best uses data from the table to evaluate the analyst's point for airplanes and cars?
 + an airplane uses more fuel per passenger than a car does even when the airplane is full and the car is half full.
 - an airplane uses less fuel per passenger when it is full than a car does when the car is only half full. || 18 lớn hơn 14, nên sai.

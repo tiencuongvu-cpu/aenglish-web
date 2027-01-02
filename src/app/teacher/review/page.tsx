@@ -13,8 +13,7 @@ export const metadata = { title: "AI marks to check" };
 
 export default async function ReviewQueue() {
   const { supabase, profile, user } = await requireRole("teacher");
-  await loadCustomIelts();
-  const items = await loadReviewQueue(supabase, user.id);
+  const [items] = await Promise.all([loadReviewQueue(supabase, user.id), loadCustomIelts()]);
   return (
     <>
       <AppHeader name={profile.full_name} role={profile.role} />

@@ -494,7 +494,7 @@ export const R85: ReadingTest = {
                 n: 34,
                 text: "What is the writer's main point in the fifth paragraph?",
                 options: [
-                  "Customers make more scanning mistakes than staff do.",
+                  "Customers make more scanning mistakes than trained shop staff usually do.",
                   "Shops should employ more security guards.",
                   "Customers are given unpaid work and then treated as possible thieves.",
                   "Cameras have greatly reduced theft at self-service tills.",
@@ -512,7 +512,7 @@ export const R85: ReadingTest = {
                 options: [
                   "It has some truth but ignores the problems of the new role.",
                   "It has no basis at all.",
-                  "It is accepted by most shop workers.",
+                  "It is accepted by most of the people who work in shops.",
                   "It applies only to staff in large stores.",
                 ],
                 answer: "A",
@@ -528,7 +528,7 @@ export const R85: ReadingTest = {
                 options: [
                   "It shows that the machines will soon disappear.",
                   "It has happened only in Britain.",
-                  "It was mainly the result of pressure from staff.",
+                  "It was mainly the result of pressure from shop staff.",
                   "It is too early to know whether the change is permanent.",
                 ],
                 answer: "D",

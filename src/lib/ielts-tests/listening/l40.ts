@@ -398,10 +398,10 @@ export const L40: ListeningTest = {
                 "text": "Why did the printing works move to its present site?",
                 "options": [
                   "to be close to the motorway",
-                  "because new presses would not fit in the old building",
-                  "because the old building was sold to become a hotel"
+                  "because the old building was sold to become a hotel",
+                  "because new presses would not fit in the old building"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "The new presses bought in the late 1990s were too big for the old building, so the new site was built around them.",
                 "quote": "they were simply too big to fit in the old building",
                 "para": "\"would not fit\" = \"too big to fit\"",
@@ -442,7 +442,7 @@ export const L40: ListeningTest = {
                 "n": 14,
                 "text": "What does the guide say about the paper used at the works?",
                 "options": [
-                  "Most of it comes from Canada.",
+                  "Most of it comes by ship from Canada.",
                   "Most of it is made from recycled material.",
                   "It is delivered by train."
                 ],
@@ -473,7 +473,7 @@ export const L40: ListeningTest = {
                 "text": "Why might the presses be stopped during the night?",
                 "options": [
                   "to clean them",
-                  "to add more ink",
+                  "to add some more ink",
                   "to change the front page"
                 ],
                 "answer": "C",
@@ -703,11 +703,11 @@ export const L40: ListeningTest = {
                 "n": 22,
                 "text": "Why did the first trial of the app fail?",
                 "options": [
-                  "Older visitors could not use it.",
                   "The park's wireless network could not cope.",
+                  "Older visitors could not see how to use it.",
                   "Too few visitors had smartphones."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "Thousands of people logged in at once on a busy Saturday and the park's wireless network collapsed.",
                 "quote": "The issue was the park's wireless network.",
                 "para": "\"could not cope\" = \"it just collapsed\"",
@@ -719,7 +719,7 @@ export const L40: ListeningTest = {
                 "text": "Which change to the physical queues do the students agree worked best?",
                 "options": [
                   "having entertainers",
-                  "showing videos on screens",
+                  "showing short videos on large screens",
                   "displaying signs with the waiting time"
                 ],
                 "answer": "C",

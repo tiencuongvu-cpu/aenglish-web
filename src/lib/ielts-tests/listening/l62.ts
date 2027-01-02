@@ -399,10 +399,10 @@ export const L62: ListeningTest = {
                 "text": "Just before the park was created, the land was used as",
                 "options": [
                   "farmland.",
-                  "a golf course.",
-                  "a gravel pit."
+                  "a gravel pit.",
+                  "a golf course."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "The site was a golf course for nearly sixty years until the golf club closed and the council bought it.",
                 "quote": "this site was actually a golf course for nearly sixty years",
                 "para": "\"just before the park was created\" = \"when the golf club closed, the council bought the land\"",
@@ -429,10 +429,10 @@ export const L62: ListeningTest = {
                 "text": "What does the ranger say about dogs?",
                 "options": [
                   "They are not allowed in the café.",
-                  "They must be on a lead near the lake.",
-                  "They must stay on the trails."
+                  "They must stay on the trails.",
+                  "They must be on a lead near the lake."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Dogs can be off the lead almost everywhere, but must be on a lead around the lake.",
                 "quote": "The one place we do ask you to keep them on a lead is around the lake",
                 "para": "\"near the lake\" = \"around the lake\"",

@@ -375,15 +375,15 @@ export const L30: ListeningTest = {
                 "n": 12,
                 "text": "What does the guide say about pandas' diet?",
                 "options": [
-                  "They never eat anything but bamboo.",
                   "They digest bamboo poorly.",
+                  "They never eat anything but bamboo.",
                   "They always prefer the leaves."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "Their stomach is designed for meat, so they digest bamboo very poorly.",
                 "quote": "so they digest bamboo very poorly",
                 "para": "\"digest bamboo poorly\" = \"digest bamboo very poorly\"",
-                "trap": "They occasionally eat other things (A), and their preference depends on the season (C).",
+                "trap": "They occasionally eat other things (B), and their preference depends on the season (C).",
                 "tip": "Absolute words like \"never\" and \"always\" are often wrong in IELTS options."
               },
               {
@@ -392,7 +392,7 @@ export const L30: ListeningTest = {
                 "options": [
                   "to keep them warm",
                   "to protect them from infection",
-                  "because they cannot see"
+                  "because they cannot see well"
                 ],
                 "answer": "B",
                 "why": "Their immune system is weak, so the risk of infection is high.",
@@ -421,10 +421,10 @@ export const L30: ListeningTest = {
                 "text": "How are young pandas prepared for release into the wild?",
                 "options": [
                   "They are fitted with tracking collars.",
-                  "Keepers wear panda costumes.",
-                  "They are released in groups."
+                  "They are released in groups.",
+                  "Keepers wear panda costumes."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Keepers dress in panda costumes so the young pandas don't learn to trust humans.",
                 "quote": "they dress in panda costumes",
                 "para": "\"wear panda costumes\" = \"dress in panda costumes\"",
@@ -633,10 +633,10 @@ export const L30: ListeningTest = {
                 "text": "What will be their main method?",
                 "options": [
                   "analysing wifi data",
-                  "counting people at fixed times",
-                  "giving out questionnaires"
+                  "giving out questionnaires",
+                  "counting people at fixed times"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Wifi data was refused and questionnaires only show what people think, so they will count people at fixed times.",
                 "quote": "our main method should be counting how many people are in each space at fixed times",
                 "para": "\"main method\" is the same in the recording",
@@ -662,11 +662,11 @@ export const L30: ListeningTest = {
                 "n": 24,
                 "text": "What problem with counting do they discuss?",
                 "options": [
-                  "Students may not want to be watched.",
-                  "It is hard to decide what counts as using a space.",
-                  "There are too many spaces to count."
+                  "Students may not want other people to watch them.",
+                  "There are too many spaces to count.",
+                  "It is hard to decide what counts as using a space."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "A sleeping student or a bag on a desk makes it unclear what using a space means.",
                 "quote": "What does it mean to use a space?",
                 "para": "\"what counts as using a space\" = \"what it means to use a space\" and \"clear rules about what counts\"",
@@ -845,7 +845,7 @@ export const L30: ListeningTest = {
                 "options": [
                   "some people developed serious smallpox.",
                   "it was very expensive.",
-                  "it left large scars."
+                  "it often left people with scars."
                 ],
                 "answer": "A",
                 "why": "A small number of people developed a serious case of smallpox and died.",

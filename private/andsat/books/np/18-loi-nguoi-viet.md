@@ -31,12 +31,12 @@ Ba thói quen dưới đây không làm bạn viết sai, nhưng làm bạn **ch
 3. **Ngại câu không dấu.** Câu dài làm ta muốn thêm dấu phẩy để thở. Đề biết điều đó và đặt sẵn dấu phẩy thừa trong ba đáp án.
 > think Mỗi lần sai một câu ngữ pháp, hỏi thêm: "Mình sai vì chưa biết quy tắc, hay vì nghĩ bằng tiếng Việt?". Ghi chữ **V** cạnh lỗi loại hai. Sau hai tuần, nếu quá nửa là chữ V thì hãy học lại chương này trước các chương khác.
 @drill Tìm và sửa lỗi
-- Since the bridge was old, so engineers replaced it. => Bỏ *so*
+- Since the bridge was old, so engineers replaced it. => Bỏ *so* || Tiếng Việt nói "vì ... nên"; tiếng Anh chỉ giữ một từ nối.
 - The information in these letters are useful. => is useful || *Information* không đếm được.
 - After reading the report, the decision was changed by the mayor. => After reading the report, the mayor changed the decision. || Ai đọc báo cáo?
-- One of the oldest temple stands here. => One of the oldest **temples** stands here
-- The museum is small, it attracts many visitors. => The museum is small, but it attracts many visitors.
-- Nobody knows where does the path end. => Nobody knows where the path ends.
+- One of the oldest temple stands here. => One of the oldest **temples** stands here || *One of the* + danh từ số nhiều; động từ vẫn theo *one*.
+- The museum is small, it attracts many visitors. => The museum is small, but it attracts many visitors. || Hai câu đủ nối bằng mỗi dấu phẩy là comma splice.
+- Nobody knows where does the path end. => Nobody knows where the path ends. || Câu hỏi nằm trong câu khác thì trở lại thứ tự thường, bỏ *does*.
 - A species of ants build these towers. => A species of ants builds these towers. || Chủ ngữ là *a species*.
 - The students' opinions differ from the teacher. => differ from the teacher's || So ý kiến với ý kiến.
 :::sum Năm câu tự hỏi trước khi chọn

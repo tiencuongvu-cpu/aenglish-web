@@ -529,7 +529,7 @@ export const R89: ReadingTest = {
                 text: "According to the writer, the energy a van uses per parcel can be very low because",
                 options: [
                   "most vans are now electric.",
-                  "vans travel shorter distances than drones.",
+                  "vans travel much shorter distances than drones do.",
                   "a van carries a large number of parcels on each trip.",
                   "vans can be loaded at local depots.",
                 ],

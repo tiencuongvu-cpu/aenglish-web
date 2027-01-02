@@ -484,7 +484,7 @@ export const L27: ListeningTest = {
                 "options": [
                   "selling wool",
                   "selling lambs and visitors",
-                  "the farm shop"
+                  "the farm shop and café"
                 ],
                 "answer": "B",
                 "why": "Wool hardly pays for shearing; income comes from selling lambs and from visitors.",
@@ -724,7 +724,7 @@ export const L27: ListeningTest = {
                 "options": [
                   "It is too long.",
                   "It asks for unnecessary information.",
-                  "It does not work properly."
+                  "It does not work properly on phones."
                 ],
                 "answer": "B",
                 "why": "The form asks whether volunteers are married, which a food bank does not need to know.",

@@ -65,7 +65,7 @@ Hai câu gốc: *The river froze. The barges stopped.* Đề có thể đưa b�
 - The room went dark__ when the lamp flickered. => không dấu || Mệnh đề phụ đứng sau.
 - The lamp flickered__ then the room went dark. => ; || Then không phải FANBOYS.
 - The lamp was old__ yet it never failed. => , || Yet là FANBOYS.
-- The lamp was old__ it had belonged to a ship's captain. => ;
+- The lamp was old__ it had belonged to a ship's captain. => ; || Hai bên đều là câu đủ, không có FANBOYS: dấu phẩy thì thành comma splice.
 ## Câu mẫu
 @ex r.g04.4
 %deep

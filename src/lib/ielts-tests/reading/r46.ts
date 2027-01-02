@@ -532,7 +532,7 @@ export const R46: ReadingTest = {
                 "options": [
                   "included too few students to be reliable.",
                   "compared groups of students who were different from the start.",
-                  "showed that Latin helps weaker readers most.",
+                  "showed that Latin helps the weakest readers more than others.",
                   "measured mathematical rather than verbal ability."
                 ],
                 "answer": "B",

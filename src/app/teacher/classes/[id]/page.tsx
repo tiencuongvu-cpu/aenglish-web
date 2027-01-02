@@ -62,6 +62,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const { id } = await params;
   const { supabase, profile } = await requireRole("teacher");
 
+  const pickerP = studentCandidates(supabase, id); // needs only the class id; checks the role itself
   // Everything that only needs the class id starts at once (Row Level Security keeps other teachers' classes out).
   const [{ data: cls }, { data: members }, { data: materials }, { data: assignments }, { data: subs }, , role, { data: staffRows }, pricing] = await Promise.all([
     supabase.from("classes").select("*").eq("id", id).single(),
@@ -97,7 +98,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
       ? supabase.from("speaking_attempts").select("id, user_id, mode, set_id, overall, created_at").in("user_id", ids).order("created_at", { ascending: false }).limit(200)
       : Promise.resolve({ data: [] }),
     loadPulse(supabase, students),
-    studentCandidates(supabase, id),
+    pickerP,
     libraryOptions(cls.level),
     loadContactEmails(ids),
   ]);

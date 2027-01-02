@@ -547,11 +547,11 @@ export const R38: ReadingTest = {
                 "text": "What does the writer say about large-scale studies of courses on intelligence?",
                 "options": [
                   "They found no effect on any students.",
-                  "They found small average effects that may be greater for weaker students.",
-                  "They found the courses helped the best students most.",
-                  "They found the courses worked only in mathematics."
+                  "They found the courses worked only in mathematics.",
+                  "They found that the courses helped the students who were already the best.",
+                  "They found small average effects that may be greater for weaker students."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "The studies found only small effects on average, although the courses may help students who are already struggling.",
                 "quote": "such brief interventions produce only small effects on average, although they may help students who are already struggling",
                 "para": "\"weaker students\" = \"students who are already struggling\"",

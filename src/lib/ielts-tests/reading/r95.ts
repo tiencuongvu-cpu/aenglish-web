@@ -585,7 +585,7 @@ export const R95: ReadingTest = {
                 options: [
                   "It would be impossible for the authorities to enforce.",
                   "It would place unfair costs on some small sellers for little gain.",
-                  "Most customers would not want to pay in cash anyway.",
+                  "Most customers today would not want to pay in cash anyway.",
                   "Supermarkets would lose money as a result.",
                 ],
                 answer: "B",

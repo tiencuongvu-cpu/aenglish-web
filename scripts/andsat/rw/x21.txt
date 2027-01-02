@@ -1,0 +1,96 @@
+#BOU X
+P The lighthouse at Cape Morrow, which three generations of the same family had kept, and which ships' captains, who rarely agreed about anything, described as the best on the ______ dark for the first time in 1974, when the last of the family, finding that an electric timer could do in a second what had taken her an hour, climbed down, locked the door, and mailed the key to the government without a letter.
++ coast, went
+- coast went || Mệnh đề "which ships' captains... described as the best on the coast" mở bằng dấu phẩy thì phải đóng bằng dấu phẩy trước động từ chính.
+- coast; went || Chấm phẩy cắt chủ ngữ "The lighthouse" khỏi động từ "went"; phía sau không có chủ ngữ nên không phải mệnh đề độc lập.
+- coast, and went || "And" nối thêm một động từ, nhưng trước đó câu chưa có động từ chính nào để nối với nó.
+K Gạch bỏ dần: hai mệnh đề which, rồi mệnh đề who nằm bên trong mệnh đề which thứ hai. Còn lại "The lighthouse... ______ dark". Vậy từ đầu tiên sau phần chèn phải là động từ chính.
+E Khung câu: "The lighthouse at Cape Morrow went dark for the first time in 1974." Phần chèn dài kết thúc ở "coast", cần đúng một dấu phẩy để đóng, và không được có gì ngăn giữa chủ ngữ và động từ ngoài cặp phẩy đó.
+#BOU X
+P Astronomers had expected the comet to brighten steadily as it neared the Sun. It did nothing of the kind: it flared in March, faded in April, and in May, when telescopes around the world had been reserved to record its closest approach, broke into a dozen ______ which was, one of them admitted, far more instructive than what they had been hoping to see.
++ pieces,
+- pieces; || Chấm phẩy đòi mệnh đề độc lập phía sau; "which was... instructive" là mệnh đề phụ.
+- pieces || Thiếu phẩy thì "which" bị đọc là bổ nghĩa riêng cho "pieces"; mà "pieces" số nhiều không đi với "was". Mệnh đề này nói về cả sự việc nên phải tách bằng phẩy.
+- pieces: || Hai chấm phải dẫn tới phần giải thích hoặc liệt kê, không dẫn tới mệnh đề which không hạn định.
+K "Which was" số ít, còn "pieces" số nhiều: which không chỉ các mảnh mà chỉ cả việc sao chổi vỡ. Which chỉ cả câu thì luôn có phẩy trước nó.
+E Mệnh đề which nhận xét về cả sự kiện (sao chổi vỡ tan có ích hơn điều họ mong), nên là thông tin thêm và cần dấu phẩy. Động từ "was" là manh mối loại cách đọc không phẩy.
+#BOU X
+P The archivist had been warned that the collection was in disorder. What she found was worse: an order, but one that made sense to nobody living. Letters were filed by the color of their ______ by the weight of the paper on which they were drawn; and photographs, as far as she could tell, by whether the people in them were smiling.
++ ink; maps,
+- ink, maps, || Các mục trong chuỗi có phẩy bên trong và mục cuối đã ngăn bằng chấm phẩy ("drawn; and photographs"), nên mục đầu cũng phải ngăn bằng chấm phẩy.
+- ink; maps; || Chấm phẩy thứ hai cắt "maps" khỏi phần "by the weight of the paper" nói về chính nó, làm một mục vỡ thành hai.
+- ink: maps, || Hai chấm biến "maps" và "photographs" thành phần giải thích cho "the color of their ink", trong khi chúng là các mục ngang hàng.
+K Nhìn sang phải: "drawn; and photographs," cho biết kiểu dấu câu của cả chuỗi. Dấu phẩy sau "maps" thay cho cụm động từ đã lược "were filed".
+E Ba mục song song: letters were filed by...; maps, by...; and photographs, by.... Dấu phẩy giữ chỗ cho động từ được lược, chấm phẩy ngăn các mục. Mục thứ ba là khuôn mẫu cho hai mục trước.
+#BOU X
+P Asked whether the bridge would stand for a hundred years, the engineer replied that it ______ that no one had thought to ask whether the river would. In the event she was right on both counts. The bridge, handsome and entirely sound, now crosses a mile of reeds, and the river, which shifted its course in the floods of 1998, passes quietly to the north of it.
++ would and
+- would, and, || Phẩy sau "and" tách "and" khỏi mệnh đề "that" mà nó nối.
+- would; and || Chấm phẩy cắt đôi hai mệnh đề "that" cùng làm tân ngữ cho "replied"; phần sau không phải mệnh đề độc lập.
+- would: and || Hai chấm không đứng giữa hai tân ngữ song song của cùng một động từ.
+K "Replied that A and that B": hai mệnh đề that là hai vật được nối bằng and. Hai vật thì không cần dấu gì. Động từ "would" lược "stand", đừng tưởng câu hết ở đó.
+E Khung: "the engineer replied that it would [stand] and that no one had thought to ask...". Hai mệnh đề that song song, cùng phụ thuộc "replied", nên nối thẳng bằng "and", không dấu câu.
+#BOU X
+P The word "silly" once meant "blessed." Its decline took centuries and passed through stages that would each have seemed small at the time. The blessed are ______ the innocent are easily harmed, and so are to be pitied; the pitiable are weak; and the weak, in the judgment of those who are not, have only themselves to blame.
++ innocent;
+- innocent, || Chuỗi này gồm các mệnh đề độc lập; sau đó câu dùng chấm phẩy giữa các mệnh đề ("pitied;", "weak;"), nên phẩy ở đây vừa là comma splice vừa phá kiểu.
+- innocent || Hai mệnh đề độc lập dính liền nhau không có dấu: run-on, và dễ đọc thành "are innocent the innocent".
+- innocent; and, || Phẩy ngay sau "and" tách liên từ khỏi mệnh đề mà nó nối; và trong chuỗi này "and" chỉ đứng trước mục cuối ("and the weak").
+K Đếm mệnh đề: blessed → innocent; innocent → pitied; pitiable → weak; weak → blame. Dấu giữa mệnh đề 2, 3, 4 đã cho sẵn. Dấu giữa 1 và 2 phải giống vậy.
+E Một chuỗi các mệnh đề độc lập, trong đó có mệnh đề chứa phẩy bên trong, được ngăn đều bằng chấm phẩy. Chỗ trống là khớp nối đầu tiên của chuỗi.
+#BOU X
+P Of the two pianists who recorded the sonata that year, one was hailed for her fidelity to the ______ for having ignored it, and neither, when the two met long afterward at a dinner in Vienna, could remember which had been which. They ended by playing it together on one piano, badly, to the great happiness of everyone present.
++ score, the other
+- score; the other || Sau chấm phẩy phải là mệnh đề đủ; "the other for having ignored it" đã lược "was hailed" nên không có động từ.
+- score: the other || Hai chấm đòi phần sau giải thích phần trước; đây là vế đối chiếu ngang hàng.
+- score the other || Thiếu dấu ngăn, hai vế "one" và "the other" dính vào nhau.
+K "One was hailed for X, the other for Y": vế hai lược động từ "was hailed". Vế lược động từ thì không phải câu đủ, nên chỉ cần phẩy.
+E Vế thứ hai dùng chung động từ với vế thứ nhất, vì vậy nó là một phần của cùng mệnh đề và được tách bằng dấu phẩy. Chấm phẩy là bẫy, vì nghe thì giống hai câu.
+#BOU X
+P Historians of the siege have relied on a diary kept by a girl of twelve. She records what there was to eat, which is little, and who has stopped coming to school, which is more; she records the cold; she does not record, until the last page, and then only in a list of things to be done when it is ______ she had, throughout, been keeping the diary for her brother, who was at the front and could not read.
++ over, that
+- over that || Mất phẩy đóng cho phần chen "until the last page, and then only in a list of... over"; đọc thành "over that".
+- over; that || Chấm phẩy cắt động từ "record" khỏi tân ngữ của nó là mệnh đề "that she had been keeping...".
+- over. That || Dấu chấm tách tân ngữ thành câu riêng: "That she had been keeping..." đứng một mình không phải câu, và "does not record" mất tân ngữ.
+K Tìm tân ngữ của "does not record". Nó nằm rất xa: "that she had... been keeping the diary for her brother". Mọi thứ ở giữa là phần chen, mở bằng phẩy sau "record" và phải đóng bằng phẩy.
+E Khung: "she does not record, [until the last page, and then only in a list...], that she had been keeping the diary for her brother." Một cặp phẩy bọc phần chen, rồi mới tới mệnh đề that.
+#BOU X
+P The physicist Lise Meitner was offered a place on the project that would build the atomic bomb. Her answer, which she gave at once and never afterward ______ "I will have nothing to do with a bomb." It is often quoted as if it had cost her nothing, by people who do not mention that she was at the time a refugee, working in a borrowed room with borrowed instruments.
++ softened, was
+- softened was || Thiếu phẩy đóng mệnh đề which đã mở bằng phẩy sau "answer".
+- softened, was: || Hai chấm sau "was" cắt động từ nối khỏi phần bổ ngữ của nó; lời trích ở đây là bổ ngữ của "was".
+- softened: || Mất động từ chính: "Her answer: ..." với mệnh đề which chưa đóng thì không thành câu.
+K Khung: "Her answer was '...'". Lời trích làm bổ ngữ cho "was" nên không cần dấu gì sau was. Chỉ cần đóng mệnh đề which.
+E Mệnh đề "which she gave at once and never afterward softened" là phần chèn, cần phẩy hai đầu. Sau đó là động từ "was" nối thẳng với câu trích.
+#BOU X
+P There is a kind of scholar who cannot pass a footnote without correcting it. Professor Hale was of the opposite ______ he found an error, he would write to the author to say how much he had enjoyed the book, mention the page, and ask whether he had understood it properly. His files contain some four hundred replies, and in nearly all of them the author thanks him for a discovery that the author believes to be his own.
++ kind: when
+- kind, when || "When he found an error, he would write" là một câu đủ; phẩy trước nó tạo comma splice.
+- kind when || Không dấu thì "when he found an error" bị hút vào câu trước ("was of the opposite kind when he found an error"), và mệnh đề "he would write" bị dính vào không có dấu ngăn.
+- kind; when, || Chấm phẩy ổn, nhưng phẩy ngay sau "when" tách "when" khỏi mệnh đề của chính nó.
+K "When" đầu mệnh đề có thể bám vào trước hoặc sau. Thử bám vào sau: "when he found an error, he would write": trọn nghĩa. Vậy chỗ trống là ranh giới hai câu, và câu sau giải thích "the opposite kind".
+E Trước chỗ trống là câu đủ; sau đó là câu đủ giải thích ông khác thế nào. Hai chấm vừa ngăn hai mệnh đề vừa báo lời giải thích.
+#BOU X
+P What the committee had not foreseen, and what its chairman, in a speech that was otherwise notable for its length, mentioned only as he was putting on his ______ that the prize, which had been established to encourage young composers, had been won for the third year in succession by a man of eighty-one.
++ coat, was
+- coat was || Thiếu phẩy đóng phần chen mở sau "foreseen".
+- coat; was || Chấm phẩy cắt chủ ngữ "What the committee had not foreseen" khỏi động từ "was".
+- coat, was, || Phẩy sau "was" tách động từ khỏi bổ ngữ "that the prize... had been won".
+K Chủ ngữ của cả câu là mệnh đề What. "and what its chairman... coat" là phần chen mở bằng phẩy. Vì vậy trước "was" cần một phẩy, và sau "was" không có gì.
+E Khung: "What the committee had not foreseen was that the prize had been won by a man of eighty-one." Phần "and what its chairman... mentioned only as he was putting on his coat" được bọc bằng hai phẩy.
+#BOU X
+P Two explanations have been offered for the silence of the songbirds that spring. The first, that a cold March had delayed their return, was easily checked and turned out to be ______ that they had returned on time and had found nothing to sing for, was proposed by a retired schoolteacher, who had noticed that there were no insects on her windscreen.
++ wrong; the second,
+- wrong, the second, || Hai mệnh đề độc lập ("The first... was checked", "the second... was proposed") nối bằng phẩy: comma splice.
+- wrong; the second || Thiếu phẩy mở cho phần đồng vị "that they had returned on time...", vốn được đóng bằng phẩy sau "for"; và lệch với khuôn "The first, that..., was".
+- wrong the second, || Không có dấu giữa hai mệnh đề độc lập: run-on.
+K Dùng vế đầu làm khuôn: "The first, that [...], was easily checked". Vế hai phải y như vậy: "the second, that [...], was proposed". Rồi chọn dấu ngăn hai câu đủ.
+E Hai việc cùng lúc: chấm phẩy ngăn hai mệnh đề độc lập, và phẩy sau "the second" mở cặp phẩy bọc mệnh đề đồng vị. Dấu phẩy sau "sing for" là nửa còn lại của cặp.
+#BOU X
+P My grandfather, a man of few words and fewer opinions, had one theory about weather. It was that the sky keeps accounts. A mild winter would be paid for in the ______ a wet spring, he held, was merely interest on the dry autumn before. He was wrong about as often as the newspaper was, but he was wrong, my grandmother used to say, with so much more conviction that one took an umbrella anyway.
++ summer;
+- summer, || "A wet spring, he held, was merely interest" là mệnh đề độc lập thứ hai: comma splice.
+- summer || Không có dấu thì hai câu chập vào nhau: "in the summer a wet spring".
+- summer, while, || Phẩy sau "while" tách liên từ khỏi mệnh đề của nó, nên sai dù ý "while" nghe hợp.
+K Cụm "he held" bọc bằng phẩy là phần chen, dễ làm ta tưởng câu chưa bắt đầu. Bỏ nó đi: "a wet spring was merely interest": đủ chủ ngữ, động từ.
+E Hai mệnh đề độc lập, mỗi mệnh đề là một ví dụ cho "the sky keeps accounts". Chấm phẩy nối hai ví dụ song song.

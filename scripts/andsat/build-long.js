@@ -4,6 +4,8 @@
 const fs = require('fs'), path = require('path'), at = p => path.join(__dirname, '../../public/andsat', p);
 const MP = require(at('js/mathpath.js')), E = require(at('js/engine.js')); E.setRW(JSON.parse(fs.readFileSync(at('../../private/andsat/rw.json'))));
 const book = f => [...fs.readFileSync(at('../../private/andsat/books/' + f + '.md'), 'utf8').matchAll(/^@qs [^:]*: (.*)$/gm)].flatMap(m => m[1].trim().split(/\s+/));
+/* 33 questions, three a skill in the order of the real test: one Hard (p17-p27), then two Extreme (x14-x24) */
+const fresh = m => Array.from({ length: 11 }, (_, i) => [`r.p${17 + i}.${7 + m}`, `r.x${14 + i}.${9 + 2 * m}`, `r.x${14 + i}.${10 + 2 * m}`]).flat();
 const LIST = [
   { k: 'R1', sec: 'R', t: 'Reading and Writing dài 1', min: 40, ids: book('bt/17-vuot-suc-1') },
   { k: 'R2', sec: 'R', t: 'Reading and Writing dài 2', min: 40, ids: book('bt/18-vuot-suc-2') },
@@ -13,6 +15,8 @@ const LIST = [
   { k: 'M3', sec: 'M', t: 'Math dài 3', min: 50, ids: book('bm/25-vuot-suc-1') },
   { k: 'M4', sec: 'M', t: 'Math dài 4', min: 50, ids: book('bm/26-vuot-suc-2') },
   { k: 'M5', sec: 'M', t: 'Math dài 5, toàn câu cực khó', min: 50, ids: book('x/19-toan-vuot-suc') },
+  { k: 'R4', sec: 'R', t: 'Reading and Writing dài 3, khó hơn đề thật', min: 42, ids: fresh(0) },
+  { k: 'R5', sec: 'R', t: 'Reading and Writing dài 4, khó hơn đề thật', min: 42, ids: fresh(1) },
   { k: 'M6', sec: 'M', t: 'Math dài 6, toàn câu cực khó', min: 50, ids: MP.LONG[2].ids },
   { k: 'M7', sec: 'M', t: 'Math dài 7, toàn câu cực khó', min: 50, ids: MP.LONG[3].ids },
 ];

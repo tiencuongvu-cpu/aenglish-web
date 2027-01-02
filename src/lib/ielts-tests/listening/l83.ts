@@ -262,8 +262,8 @@ export const L83: ListeningTest = {
               {
                 n: 16,
                 text: "The library especially needs volunteers to",
-                options: ["serve refreshments.", "help people use computers.", "drive people to the library."],
-                answer: "B",
+                options: ["serve refreshments.", "drive people to the library.", "help people use computers."],
+                answer: "C",
                 why: "There are enough tea-makers and drivers; what is missing is people confident with computers to help learners.",
                 quote: "What we're really short of is people who are confident with computers",
                 para: "\"especially needs\" = \"really short of\"; \"help people use computers\" = \"sit alongside learners in the digital sessions\"",
@@ -351,8 +351,8 @@ export const L83: ListeningTest = {
               {
                 n: 21,
                 text: "What was the main reason the students chose this topic?",
-                options: ["They wanted to improve their own revision habits.", "Earlier research had mostly involved school pupils.", "Their tutor had suggested it."],
-                answer: "B",
+                options: ["Earlier research had mostly involved school pupils.", "They wanted to improve their own revision habits.", "Their tutor had suggested it."],
+                answer: "A",
                 why: "Most earlier studies were done with teenagers at school, and there was little on university students; Chloe says this is really why they chose it.",
                 quote: "That's really why we went for it.",
                 para: "\"Earlier research had mostly involved school pupils\" = \"nearly all the research ... had been done with teenagers at school\"",
@@ -362,7 +362,7 @@ export const L83: ListeningTest = {
               {
                 n: 22,
                 text: "How did the students get most of their responses?",
-                options: ["by sending emails", "by putting up posters", "by approaching people in the library"],
+                options: ["by sending emails", "by putting up posters in the library", "by approaching people in the library"],
                 answer: "C",
                 why: "Going up to people in the library with a tablet worked best and produced most of the responses.",
                 quote: "what really worked was going up to people in the library",
@@ -373,8 +373,8 @@ export const L83: ListeningTest = {
               {
                 n: 23,
                 text: "What problem did they have with the questionnaire?",
-                options: ["It took too long to complete.", "One word was understood in different ways.", "Many people did not answer every question."],
-                answer: "B",
+                options: ["One word was understood in different ways.", "It took too long to complete.", "Many people did not answer every question."],
+                answer: "A",
                 why: "The word \"regularly\" meant different things to different people, from every few minutes to once an hour.",
                 quote: "'regularly' meant completely different things to different people",
                 para: "\"understood in different ways\" = \"meant completely different things to different people\"",

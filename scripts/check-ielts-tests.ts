@@ -127,6 +127,21 @@ for (const t of [...READING_TESTS, ...LISTENING_TESTS]) {
 // Diagrams drawn in the Learn lessons follow the same drawing rules.
 for (const l of Object.values(LEARN).flat()) if (l.diagram) for (const m of drawingProblems(l.diagram)) problems.push(`learn ${l.skill}/${l.slug}: ${m}`);
 
+// Over the whole bank, the right option of a multiple-choice question must not be recognisable by its length or its letter.
+for (const [skill, tests] of [["reading", READING_TESTS], ["listening", LISTENING_TESTS]] as const) {
+  const items = tests.flatMap((t) => ("passages" in t ? t.passages : t.parts).flatMap((x) => x.sections.flatMap((s) => (s.group.kind === "mcq" ? s.group.items : []))));
+  const letters: Record<string, number> = {};
+  let longest = 0;
+  for (const i of items) {
+    letters[i.answer] = (letters[i.answer] ?? 0) + 1;
+    const right = i.options["ABCD".indexOf(i.answer)].length;
+    if (i.options.every((o, k) => k === "ABCD".indexOf(i.answer) || o.length * 1.3 < right)) longest++;
+  }
+  if (longest > items.length * 0.05) problems.push(`${skill}: in ${longest} of ${items.length} multiple-choice questions the right option is clearly the longest`);
+  const n = skill === "reading" ? 4 : 3;
+  for (const l of "ABCD".slice(0, n)) if ((letters[l] ?? 0) < (items.length / n) * 0.8) problems.push(`${skill}: only ${letters[l] ?? 0} of ${items.length} multiple-choice answers are ${l}`);
+}
+
 if (problems.length) {
   console.log(problems.join("\n"));
   process.exit(1);

@@ -494,12 +494,12 @@ export const R59: ReadingTest = {
                 "n": 28,
                 "text": "According to public health specialists, traffic pollution is a particular problem because",
                 "options": [
-                  "it is hardest to measure in city centres.",
+                  "it is hardest to measure accurately in busy city centres.",
                   "it affects children more than adults.",
-                  "it is worst in the places where most people gather.",
-                  "it has increased in recent decades."
+                  "it has increased in recent decades.",
+                  "it is worst in the places where most people gather."
                 ],
-                "answer": "C",
+                "answer": "D",
                 "why": "Specialists point out that pollutants are most concentrated exactly where most people walk, work and shop.",
                 "quote": "these pollutants are most concentrated precisely where the largest numbers of people walk, work and shop",
                 "para": "\"worst in the places where most people gather\" = \"most concentrated precisely where the largest numbers of people walk, work and shop\"",

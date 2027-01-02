@@ -64,9 +64,9 @@ Khi đoạn chỉ nói *suggest* mà đáp án nói *prove*, đáp án đó sai 
 - The idea that rivers have rights, once dismissed, has gained support. => The idea has gained || "that rivers have rights" cho biết ý tưởng gì.
 - Not until the roof was repaired did anyone notice the painting. => anyone did notice || Not until đứng đầu làm trợ động từ did đảo lên trước.
 @drill Nói lại bằng tiếng Việt, càng ngắn càng tốt
-- The evidence is far from conclusive. => Bằng chứng chưa hề đủ để kết luận.
+- The evidence is far from conclusive. => Bằng chứng chưa hề đủ để kết luận. || *Far from* nghĩa là "hoàn toàn không", không nói về khoảng cách.
 - Her influence on the movement can scarcely be overstated. => Ảnh hưởng của bà cực kỳ lớn. || Nói quá đến mấy cũng khó mà quá.
-- If anything, the new road made traffic worse. => Đường mới không giúp gì, có khi còn làm kẹt xe hơn.
+- If anything, the new road made traffic worse. => Đường mới không giúp gì, có khi còn làm kẹt xe hơn. || *If anything* báo rằng sự thật nghiêng về phía **ngược** với điều người ta chờ đợi.
 - The report was criticized less for its errors than for its tone. => Bản báo cáo bị chê vì giọng điệu hơn là vì lỗi. || less A than B: B mới là ý chính.
 - Few critics have failed to notice the debt he owes to his teacher. => Gần như nhà phê bình nào cũng thấy ông chịu ơn thầy mình. || Few + fail: hai lần phủ định.
 ## Bài tập mỗi ngày, 5 phút

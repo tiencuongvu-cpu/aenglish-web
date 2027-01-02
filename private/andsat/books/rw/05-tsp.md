@@ -57,11 +57,11 @@ Câu "Bees also visit flowers in winter" **nói** rằng ong đi hoa cả mùa �
 :::
 %end
 @drill Câu in nghiêng làm việc gì?
-- Many people think bats are blind. *In fact, all bats can see.* => Bác một quan niệm phổ biến
-- The festival brings the town money. *It also brings noise, litter, and traffic.* => Đưa ra mặt trái
-- Some birds use tools. *One crow bent a wire to lift a basket.* => Đưa ví dụ cụ thể
-- The drug works in mice. *Whether it works in people is not yet known.* => Giới hạn kết luận (qualify)
-- Why did the city move its port? *The river had filled with sand.* => Trả lời câu hỏi, nêu nguyên nhân
+- Many people think bats are blind. *In fact, all bats can see.* => Bác một quan niệm phổ biến || *In fact* đứng ngay sau *Many people think*.
+- The festival brings the town money. *It also brings noise, litter, and traffic.* => Đưa ra mặt trái || *Also brings* nhưng toàn điều xấu, sau một câu nói điều tốt.
+- Some birds use tools. *One crow bent a wire to lift a basket.* => Đưa ví dụ cụ thể || *One crow* là một trường hợp của *some birds*.
+- The drug works in mice. *Whether it works in people is not yet known.* => Giới hạn kết luận (qualify) || *Not yet known* không bác kết quả trên chuột, chỉ chặn việc suy rộng ra người.
+- Why did the city move its port? *The river had filled with sand.* => Trả lời câu hỏi, nêu nguyên nhân || *Had filled* xảy ra trước khi dời cảng, nên là lý do.
 ## Câu mẫu
 @ex r.p1.9
 @ex r.b1.1

@@ -26,8 +26,8 @@ export default async function Record({ searchParams }: { searchParams: Promise<{
     ["Số câu đã làm", `${f.st.n ?? 0} câu, đúng ${f.st.n ? Math.round(((f.st.c ?? 0) / f.st.n) * 100) : 0}%`],
     ["Số ngày học", `${days} ngày, dài nhất ${run.best} ngày liền`],
     ["Giáo trình", f.courses.length ? f.courses.map((c) => `${courseName(c.key)}: xong ${c.done}/${c.n} tuần${c.at ? `, đang ở tuần ${c.at}` : ""}`).join("; ") : "Chưa bắt đầu"],
-    ["Bài thầy cô giao", f.tasks.set ? `Đã nộp ${f.tasks.done}/${f.tasks.set} bài` : "Chưa có"],
-    ["Đi học", f.marked ? `${f.came}/${f.marked} buổi` : "Chưa có"],
+    ["Bài thầy cô giao", f.tasks.set ? `Đã nộp ${f.tasks.done}/${f.tasks.set} bài` : "–"],
+    ["Đi học", f.marked ? `${f.came}/${f.marked} buổi` : "–"],
     ["Sổ lỗi", `${f.st.err ?? 0} câu đang sửa, ${f.st.fixed ?? 0} câu đã sửa xong`],
   ];
   const skills = (sec: "R" | "M") => Object.entries(SKILLS).filter(([, v]) => v[0] === sec).map(([s, v]) => ({ s, name: v[2], st: f.st.sk?.[s] }));

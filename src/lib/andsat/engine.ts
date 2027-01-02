@@ -46,7 +46,7 @@ export const BOOKS = (BOOK_LIST as { id: string; t: string; ch: { n: string; t: 
 export const SKILLS = Content.SKILLS;
 export const CAUSES = Content.CAUSES;
 export const skillName = (s: string) => SKILLS[s]?.[2] ?? s;
-export const LEVEL_VI = ["Chưa đủ dữ liệu", "Yếu", "Đang lên", "Khá", "Vững"];
+export const LEVEL_VI = ["Mới", "Yếu", "Đang lên", "Khá", "Vững"];
 export const DIFF_VI: Record<string, string> = { E: "Dễ", M: "Vừa", H: "Khó", X: "Cực khó", MIX: "Trộn", HX: "Khó và cực khó", EM: "Dễ và vừa", MH: "Vừa và khó", ALL: "Mọi mức" };
 
 /** What a class task stores in assignments.ielts_item: "set:<code>", "full:3", "rw:3", "math:5", "long:R1", or "own" (the teacher's own task, handed in as text or files and marked by a teacher). */

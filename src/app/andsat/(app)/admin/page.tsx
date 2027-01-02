@@ -99,7 +99,7 @@ export default async function AdminHome() {
     ) },
     { id: "diem", label: "Điểm", value: S.avg ?? "Chưa thi", note: S.avg ? `trung bình ${S.tested} em` : "chưa em nào thi", view: "score" },
     { id: "luyen-tap", label: "Luyện tập", value: `${S.week} câu`, note: `${S.active}/${inClass.length} em tuần này`, view: "study" },
-    { id: "ky-nang", label: "Kỹ năng", value: S.weakPct === null ? "Chưa có" : `${S.weakPct}%`, note: S.weakPct === null ? "cần thêm bài làm" : `yếu nhất: ${skillName(S.weak)}`, view: "skill" },
+    { id: "ky-nang", label: "Kỹ năng", value: S.weakPct === null ? "–" : `${S.weakPct}%`, note: S.weakPct === null ? "hiện khi có bài làm" : `yếu nhất: ${skillName(S.weak)}`, view: "skill" },
     { id: "so-loi", label: "Sổ lỗi", value: S.err, note: `${S.due} câu tới hạn`, view: "err" },
     { id: "thu-tien", label: "Thu tháng này", value: short(got), note: money.owed ? `còn thu ${short(money.owed)}` : "không còn nợ", alert: money.overdueBills > 0, view: "money" },
   ];

@@ -8,6 +8,7 @@ import { homeFor, loginToEmail, type Profile } from "@/lib/auth";
 import { FX_ADSAT, FX_PROFILES } from "@/lib/demo/fixtures";
 import { adsatHome, isAdsat } from "@/lib/andsat/site";
 import { belongs, type School } from "@/lib/school";
+import { endSession } from "@/lib/sign-out";
 import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
 import { adsatConfirm, adsatNewStudent, adsatNewTeacher, sendAdsat } from "@/lib/andsat/mail";
 import { mailReady, notifyNewStudent, notifyNewTeacher, SITE } from "@/lib/mail";
@@ -176,19 +177,7 @@ export async function signUpTeacher(_prev: AuthState, formData: FormData) {
 
 export async function signOut() {
   const out = (await isAdsat()) ? "/andsat" : "/";
-  if (DEMO) {
-    (await cookies()).delete(DEMO_COOKIE);
-    (await cookies()).delete("an_demo_hint");
-    redirect(out);
-  }
-  const supabase = await createClient();
-  const { data: { session } } = await supabase.auth.getSession();
-  await supabase.auth.signOut();
-  // The admin may be signed in on both platforms with the same account: leave both. A different account stays.
-  for (const s of ["aenglish", "adsat"] as const) {
-    const other = await createClient(s), { data } = await other.auth.getSession();
-    if (session && data.session?.user.id === session.user.id) await other.auth.signOut({ scope: "local" });
-  }
+  await endSession();
   redirect(out);
 }
 

@@ -10,7 +10,7 @@ export function whereIs(p: CoursePerson, weeks: CourseWeek[]) {
   return { at, left, started, end, done: s.filter((x) => x >= 1).length, stopped: started && !end && p.quiet !== null && p.quiet >= STOP };
 }
 export function sayWhere(p: CoursePerson, weeks: CourseWeek[]) {
-  if (!p.w) return "Chưa có dữ liệu";
+  if (!p.w) return "Chưa bắt đầu";
   const x = whereIs(p, weeks);
   return x.end ? "Đã xong cả khóa" : !x.started ? "Chưa bắt đầu" : `Tuần ${x.at + 1}, còn ${x.left} việc`;
 }

@@ -91,7 +91,7 @@ export function MistakeHead({ m }: { m: MistakeRow }) {
       <p className="flex flex-wrap items-center gap-2 text-sm">
         <b>{skillName(m.skill)}</b>
         <span className="chip">{DIFF_VI[m.d]}</span>
-        {m.cause !== null && m.cause !== undefined ? <span className="chip bg-rose-100">{CAUSES[m.cause]}</span> : <span className="chip">Chưa ghi nguyên nhân</span>}
+        {m.cause !== null && m.cause !== undefined ? <span className="chip bg-rose-100">{CAUSES[m.cause]}</span> : null}
         {(m.back ?? 0) > 0 && <span className="chip bg-butter-100">Sai lại {m.back} lần</span>}
         {m.done && <span className="chip bg-lime-100">Đã sửa xong</span>}
       </p>

@@ -19,7 +19,7 @@ function target(hash: string): { section: string; inside: HTMLElement | null } |
     id = decodeURIComponent(id);
   } catch {}
   if (!id) return null;
-  const el = id.startsWith("report=") ? document.querySelector<HTMLElement>("[data-live-report]") : document.getElementById(id);
+  const el = id.startsWith("report=") ? document.querySelector<HTMLElement>(id.startsWith("report=rec.") ? '[data-live-report="rec"]' : '[data-live-report]:not([data-live-report="rec"])') : document.getElementById(id);
   const part = el?.closest<HTMLElement>("[data-part]");
   return part ? { section: part.dataset.part!, inside: el === part || id.startsWith("report=") ? null : el } : null;
 }

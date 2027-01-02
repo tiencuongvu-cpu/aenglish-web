@@ -8,7 +8,7 @@ import { ChartCard, Facts, Go, Lines, Part, Tile } from "./bits";
 import { Bars, Columns, Empty, Split } from "./charts";
 import { Sheet, useReport } from "./Sheet";
 
-export type AdminClass = { id: string; name: string; course: string; teachers: string; students: number; handed: number | null; avg: number | null; toMark: number; missing: number; quiet: string[]; owed: number; overdue: number };
+export type AdminClass = { id: string; name: string; course: string; teachers: string; students: number; handed: number | null; here: number | null; avg: number | null; toMark: number; missing: number; quiet: string[]; owed: number; overdue: number };
 export type AdminReport = {
   feesOn: boolean;
   classes: AdminClass[];
@@ -28,7 +28,7 @@ const mName = (m: string) => `${MONTHS[Number(m.slice(5)) - 1]} ${m.slice(0, 4)}
 /** 12,500,000 as "12.5M", so it fits over a bar. */
 const short = (n: number) => (n >= 1e6 ? `${(n / 1e6).toFixed(n >= 1e7 ? 0 : 1).replace(/\.0$/, "")}M` : n >= 1000 ? `${Math.round(n / 1000)}K` : String(n));
 const BILL = [["paid", "Paid", "#0f7446"], ["partial", "Part paid", "#ffc629"], ["due", "Due", "#cfcfd9"], ["overdue", "Overdue", "#e83d72"]] as const;
-const MEASURES = [["handed", "Handed in"], ["avg", "Average mark"], ["quiet", "Quiet students"], ["owed", "Fees owed"]] as const;
+const MEASURES = [["handed", "Handed in"], ["avg", "Average mark"], ["here", "Attendance"], ["quiet", "Quiet students"], ["owed", "Fees owed"]] as const;
 type Measure = (typeof MEASURES)[number][0];
 
 export default function AdminCharts({ r, needs, today }: { r: AdminReport; needs: ReactNode; today: ReactNode }) {
@@ -43,7 +43,7 @@ export default function AdminCharts({ r, needs, today }: { r: AdminReport; needs
     <Bars rows={r.classes.map((c) => ({
       key: c.id, label: c.name, note: many(c.students, "student"), color: BLUE, onOpen: () => open(`class.${c.id}`),
       value: k === "owed" ? (c.owed / maxOwed) * 100 : k === "quiet" ? (c.students ? (c.quiet.length / c.students) * 100 : 0) : c[k],
-      text: k === "owed" ? vnd(c.owed) : k === "quiet" ? `${c.quiet.length} of ${c.students}` : c[k] == null ? (k === "avg" ? "No marks yet" : "Nothing due yet") : `${c[k]}%`,
+      text: k === "owed" ? vnd(c.owed) : k === "quiet" ? `${c.quiet.length} of ${c.students}` : c[k] == null ? (k === "avg" ? "No marks yet" : k === "here" ? "No register yet" : "Nothing due yet") : `${c[k]}%`,
     }))} />
   );
   const topMoney = Math.max(1, ...r.months.map((x) => x.received));
@@ -60,10 +60,11 @@ export default function AdminCharts({ r, needs, today }: { r: AdminReport; needs
         eyebrow: [c.course, c.teachers].filter(Boolean).join(" · "), title: c.name,
         body: (
           <>
-            <Facts items={[[String(c.students), "students"], [c.handed == null ? "–" : `${c.handed}%`, "handed in"], [c.avg == null ? "–" : `${c.avg}%`, "average mark"]]} />
+            <Facts items={[[String(c.students), "students"], [c.handed == null ? "–" : `${c.handed}%`, "handed in"], [c.avg == null ? "–" : `${c.avg}%`, "average mark"], [c.here == null ? "–" : `${c.here}%`, "attendance"]]} />
             <Lines rows={[
               { key: "mark", title: "Waiting for marking", value: String(c.toMark), href: `/teacher/classes/${c.id}/dashboard#report=tasks.waiting` },
               { key: "missing", title: "Missing work", value: String(c.missing), href: `/teacher/classes/${c.id}/dashboard#report=tasks.missing` },
+              { key: "all", title: "Every result, student by student", href: `/teacher/classes/${c.id}/dashboard#all-results` },
               { key: "owed", title: "Fees owed", sub: c.overdue ? `${vnd(c.overdue)} is overdue` : undefined, value: vnd(c.owed), href: `/teacher/classes/${c.id}#fees` },
             ]} />
             <Part title="Quiet for 7 days"><Lines rows={c.quiet.map((n, i) => ({ key: String(i), title: n }))} empty="Nobody. Every student has studied." /></Part>

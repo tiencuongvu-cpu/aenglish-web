@@ -8,10 +8,11 @@ import { TYPE_LABEL } from "@/lib/ielts-tests/marking";
 import { loadCustomIelts } from "@/lib/ielts-custom";
 import { vnDay } from "@/lib/pig/engine";
 import { allRows, exercisesOfBody, loadStudyLog, pct, statsFromLog, type LogRow, type PartResult } from "@/lib/progress/study";
+import { courseTitle } from "@/lib/course/certificate";
 import { setTitle } from "@/lib/speaking";
 import { getPrompt } from "@/lib/writing";
 import {
-  addDays, asSkill, critAverages, IELTS_SKILLS, meanPct, mondayOf, taskState,
+  addDays, asSkill, attendancePct, critAverages, IELTS_SKILLS, meanPct, mondayOf, SOON_DAYS, sumTypes, taskState,
   type Attempt, type ClassGlance, type ClassReport, type LessonRow, type LogItem, type StudentReport, type TaskRow,
 } from "./types";
 
@@ -69,6 +70,7 @@ export async function loadStudentReport(supabase: Reader, studentId: string, sta
     .reverse()
     .sort((a, b) => a.at.localeCompare(b.at));
 
+  const soon = addDays(vnDay(), SOON_DAYS);
   const subOf = new Map(subs.map((x) => [x.assignment_id as string, x]));
   const taskRows: TaskRow[] = tasks
     .map((a): TaskRow => {
@@ -81,6 +83,7 @@ export async function loadStudentReport(supabase: Reader, studentId: string, sta
         pct: score == null ? null : Math.round((score / Number(a.max_score)) * 100), feedback: (sub?.feedback ?? "").slice(0, 600), href: `/${staff ? "teacher" : "student"}/assignments/${a.id}`,
       };
     })
+    .filter((t) => t.state !== "todo" || !t.due || t.due <= soon) // a whole course is set at once: only work that is near
     .sort((a, b) => String(a.at ?? a.due ?? "9").localeCompare(String(b.at ?? b.due ?? "9")));
 
   const bySlug = new Map(posts.map((p) => [p.slug, p]));
@@ -121,6 +124,7 @@ export async function loadStudentReport(supabase: Reader, studentId: string, sta
 /** The class dashboard's numbers in the shape the live charts read. No extra database reads. */
 export function classReport(b: ClassBoard): ClassReport {
   const stats = new Map(b.pulse.map((p) => [p.id, p.stats]));
+  const levels = new Map(b.pulse.map((p) => [p.id, p.level?.level ?? null]));
   const log: ClassReport["log"] = {};
   for (const r of b.log) {
     const list = (log[r.day] ??= []);
@@ -128,20 +132,26 @@ export function classReport(b: ClassBoard): ClassReport {
     if (!mine) list.push({ id: r.student_id, kinds: [KIND[r.kind] ?? "Practice"] });
     else if (!mine.kinds.includes(KIND[r.kind] ?? "Practice")) mine.kinds.push(KIND[r.kind] ?? "Practice");
   }
+  const soon = addDays(vnDay(), SOON_DAYS);
   return {
     id: b.cls.id,
     today: vnDay(),
     log,
-    tasks: b.tasks.map((t) => ({ id: t.id, title: t.title, skill: asSkill(t.skill), due: t.due_at && day(t.due_at), at: day(t.created_at) })),
+    sessions: b.sessions.map((s) => ({ ...s, at: day(s.at) })),
+    course: b.course && { title: courseTitle(b.course.code).replace(/^Aenglish /, ""), units: b.course.units },
+    tasks: b.tasks.filter((t) => t.handed > 0 || !t.due_at || day(t.due_at) <= soon).map((t) => ({ id: t.id, title: t.title, skill: asSkill(t.skill), due: t.due_at && day(t.due_at), at: day(t.created_at) })),
     students: b.students.map((s) => {
       const mine = b.ielts.filter((x) => x.user_id === s.id).sort((x, y) => x.at.localeCompare(y.at));
       const of = (skill: string) => critAverages(mine.filter((x) => x.skill === skill).map((x) => x.crits));
+      const types = (skill: string) => sumTypes(mine.filter((x) => x.skill === skill).slice(-5).map((x) => ({ types: Object.entries(x.types ?? {}).map(([k, v]) => ({ label: TYPE_LABEL[k] ?? k, right: v.right, total: v.total })) }))).map(({ label, right, total }) => ({ label, right, total }));
       const st = stats.get(s.id);
       return {
-        id: s.id, name: s.name, avg: s.avgPct, done: s.done, missing: s.missing, writing: s.writing, speaking: s.speaking, streak: st?.streak ?? 0, lastDay: st?.lastDay ?? null,
+        id: s.id, name: s.name, avg: s.avgPct, done: s.done, missing: s.missing, listening: s.listening, reading: s.reading, writing: s.writing, speaking: s.speaking, streak: st?.streak ?? 0, lastDay: st?.lastDay ?? null,
         cells: Object.fromEntries(Object.entries(s.cells).map(([k, c]) => [k, { s: c.state === "open" ? "todo" : c.state === "late" || c.state === "to-mark" ? "waiting" : c.state, p: c.pct }])),
         crits: { writing: of("writing"), speaking: of("speaking") },
-        bands: mine.slice(-12).map((x) => ({ skill: x.skill, band: x.overall, at: day(x.at), href: `/${x.skill}/attempts/${x.id}` })),
+        types: { listening: types("listening"), reading: types("reading") },
+        register: Object.fromEntries(s.register.map((x) => [x.session, x.status])), here: attendancePct(s.register), units: s.units, level: levels.get(s.id) ?? null,
+        bands: (["listening", "reading", "writing", "speaking"] as const).flatMap((k) => mine.filter((x) => x.skill === k).slice(-10)).map((x) => ({ skill: x.skill, band: x.overall, at: day(x.at) })),
       };
     }),
   };
@@ -154,6 +164,7 @@ export function classGlances(input: {
   tasks: { id: string; class_id: string; title: string; skill: string; max_score: number; due_at: string | null; created_at: string }[];
   subs: { assignment_id: string; student_id: string; score: number | null; graded_at: string | null }[];
   log: LogRow[];
+  register: { student_id: string; status: string; class_id: string }[];
 }): ClassGlance[] {
   const today = vnDay();
   const monday = mondayOf(today);
@@ -184,10 +195,18 @@ export function classGlances(input: {
       avg: meanPct(tasks.flatMap((t) => t.pcts)),
       active: activeIn(monday),
       toMark: tasks.reduce((n, t) => n + t.rows.filter((s) => !s.graded_at).length, 0),
+      here: attendancePct(input.register.filter((x) => x.class_id === c.id && ids.has(x.student_id))),
       quiet: people.map((p) => ({ id: p.student_id, name: p.name, last: daysOf.get(p.student_id)?.reduce((a, b) => (a > b ? a : b)) ?? null })).filter((p) => !p.last || p.last <= addDays(today, -7)),
       skills,
       weeks: Array.from({ length: 8 }, (_, i) => addDays(monday, (i - 7) * 7)).map((m) => ({ monday: m, active: activeIn(m) })),
       tasks: due.sort((a, b) => String(b.due_at).localeCompare(String(a.due_at))).slice(0, 8).map((t) => ({ id: t.id, title: t.title, handed: t.rows.length, avg: meanPct(t.pcts) })),
     };
   });
+}
+
+/** Who came to which class's lessons, for the attendance numbers. Empty until a register is taken. */
+export async function loadRegister(supabase: Reader, classIds: string[]) {
+  if (!classIds.length) return [];
+  const rows = await allRows<{ student_id: string; status: string; class_sessions: { class_id: string } | null }>((a, b) => supabase.from("attendance").select("session_id, student_id, status, class_sessions!inner(class_id)").in("class_sessions.class_id", classIds).order("session_id").order("student_id").range(a, b));
+  return rows.flatMap((r) => (r.class_sessions ? [{ student_id: r.student_id, status: r.status, class_id: r.class_sessions.class_id }] : []));
 }

@@ -68,22 +68,30 @@ export type StudentReport = {
   stats: { streak: number; best: number; activeDays30: number; lastDay: string | null };
 };
 
+export type TypeScore = { label: string; right: number; total: number };
 export type ClassStudent = {
   id: string;
   name: string;
   avg: number | null;
   done: number;
   missing: number;
+  listening: number | null;
+  reading: number | null;
   writing: number | null;
   speaking: number | null;
+  register: Record<string, Presence>; // lesson -> here or not
+  here: number | null; // % of lessons
+  units: number | null; // finished units of the class's course
+  level: string | null; // newest level check
   streak: number;
   lastDay: string | null;
   cells: Record<string, { s: TaskState; p: number | null }>;
   crits: { writing: number[] | null; speaking: number[] | null }; // averages of the last five answers
-  bands: { skill: "writing" | "speaking"; band: number; at: string; href: string }[]; // oldest first
+  types: { listening: TypeScore[]; reading: TypeScore[] }; // question types in the last five tests
+  bands: { skill: Skill; band: number; at: string }[]; // oldest first
 };
 export type ClassTask = { id: string; title: string; skill: Skill; due: string | null; at: string };
-export type ClassReport = { id: string; today: string; students: ClassStudent[]; tasks: ClassTask[]; log: Record<string, { id: string; kinds: string[] }[]> };
+export type ClassReport = { id: string; today: string; students: ClassStudent[]; tasks: ClassTask[]; log: Record<string, { id: string; kinds: string[] }[]>; sessions: { id: string; at: string; topic: string }[]; course: { title: string; units: { label: string; title: string; done: number; avg: number | null }[] } | null };
 
 export type ClassGlance = {
   id: string;
@@ -93,6 +101,7 @@ export type ClassGlance = {
   avg: number | null;
   active: number; // students who studied since Monday
   toMark: number;
+  here: number | null; // attendance, %
   quiet: { id: string; name: string; last: string | null }[];
   skills: Partial<Record<Skill, number>>;
   weeks: { monday: string; active: number }[];
@@ -100,6 +109,9 @@ export type ClassGlance = {
 };
 
 // ---------------------------------------------------------------- small helpers
+
+/** Course homework is set for the whole course at once, so "not due yet" shows only the next days (as on My dashboard). */
+export const SOON_DAYS = 8;
 
 /** Where a class task stands for one student. */
 export function taskState(sub: { graded_at: string | null } | undefined, due: string | null, now = Date.now()): TaskState {
@@ -141,7 +153,7 @@ export function lowest(xs: number[]) {
 }
 
 /** Question types added up over several tests, weakest first. */
-export function sumTypes(rows: Attempt[]) {
+export function sumTypes(rows: { types: TypeScore[] }[]) {
   const by = new Map<string, { right: number; total: number }>();
   for (const a of rows)
     for (const t of a.types) {
@@ -172,4 +184,38 @@ export function studyWeeks(log: { day: string; student_id: string }[], today: st
     (seen.get(m) ?? seen.set(m, new Set()).get(m)!).add(r.student_id);
   }
   return Array.from({ length: 8 }, (_, i) => addDays(mondayOf(today), (i - 7) * 7)).map((monday) => ({ monday, active: seen.get(monday)?.size ?? 0, of }));
+}
+
+// ---------------------------------------------------------------- every other result that is saved
+
+/** The register. Colours are kept for these states only. */
+export const REGISTER = ["present", "late", "excused", "absent"] as const;
+export type Presence = (typeof REGISTER)[number];
+export const REGISTER_HEX: Record<Presence, string> = { present: "#0f7446", late: "#ffc629", excused: "#9a99a6", absent: "#e83d72" };
+/** Share of lessons somebody came to (late counts, excused lessons are left out), or null before the first register. */
+export function attendancePct(rows: { status: string }[]) {
+  const counted = rows.filter((r) => r.status !== "excused");
+  return counted.length ? Math.round((counted.filter((r) => r.status === "present" || r.status === "late").length / counted.length) * 100) : null;
+}
+
+export type CourseUnitRow = { slug: string; label: string; title: string; done: number; all: number; pct: number | null; at: string | null };
+export type CourseRow = { code: string; title: string; units: CourseUnitRow[]; done: number; total: number; avg: number | null; test: number | null; extras: number };
+export type Records = {
+  courses: CourseRow[];
+  register: { id: string; at: string; cls: string; topic: string; status: Presence }[]; // oldest first
+  checks: { id: string; at: string; line: string; level: string; score: number; total: number }[]; // oldest first
+  forms: { id: string; at: string; stage: string; title: string; ratings: { label: string; n: number }[]; overall: string; next: string; comment: string }[]; // newest first
+  words: { total: number; learning: number; fresh: number; mastered: number; due: number; hard: { word: string; meaning: string; lapses: number }[] };
+  writings: { id: string; title: string; part: string; words: number; at: string }[]; // newest first
+  talks: { n: number; spoken: number; days: number; last: string | null };
+};
+export const CEFR_ORDER = ["A1", "A2", "B1", "B2", "C1", "C2"];
+
+/** Tasks past their deadline that somebody has handed in or missed. */
+export const dueTasks = (r: ClassReport) => r.tasks.filter((t) => t.due && t.due < r.today && r.students.some((s) => s.cells[t.id] && s.cells[t.id].s !== "todo")).map((t) => t.id);
+
+/** How much of that work these students have handed in, %. */
+export function handedPct(students: ClassStudent[], due: string[]) {
+  const n = students.length * due.length;
+  return n ? Math.round((students.reduce((x, s) => x + due.filter((id) => s.cells[id]?.s === "marked" || s.cells[id]?.s === "waiting").length, 0) / n) * 100) : null;
 }

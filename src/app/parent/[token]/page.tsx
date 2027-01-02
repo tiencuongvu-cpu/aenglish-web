@@ -7,6 +7,8 @@ import { firstName, fmtDate } from "@/lib/format";
 import Workspace, { type Section } from "@/components/dash/Workspace";
 import ParentCharts from "@/components/report/ParentCharts";
 import { loadStudentReport } from "@/lib/report/load";
+import { loadRecords } from "@/lib/report/records";
+import RecordCharts from "@/components/report/RecordCharts";
 import HowToUse from "@/components/HowToUse";
 import AssessmentList, { assessmentTexts, ScaleNote } from "@/components/assess/AssessmentList";
 import type { EntryRow } from "@/lib/assessment-entries";
@@ -108,7 +110,7 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
   const name = String((st as { full_name: string }).full_name ?? "");
   const [now, prev] = [vnMonth(0), vnMonth(-1)];
   // One round trip for everything the page needs (each read is independent).
-  const [a, b, { data: letters }, { data: cls }, feeRes, settings, check, assessRes, prefs, live] = await Promise.all([
+  const [a, b, { data: letters }, { data: cls }, feeRes, settings, check, assessRes, prefs, live, record] = await Promise.all([
     monthFacts(sid, name, now),
     monthFacts(sid, name, prev),
     db.from("parent_reports").select("period, body, sent_at, updated_at").eq("student_id", sid).order("period", { ascending: false }).limit(6),
@@ -121,6 +123,7 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
     // Email notices switch (update 024). Hidden until the database has it.
     db.from("email_prefs").select("parent_notices").eq("student_id", sid).maybeSingle(),
     loadStudentReport(db, sid),
+    loadRecords(db, sid, true),
   ]);
   // Parents have no account: the charts carry no links, and no feedback the page did not show before.
   const report = {
@@ -155,6 +158,7 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
 
   const sections: Section[] = [
     { id: "overview", label: "Overview", vi: "Tổng quan", icon: "📊", body: <ParentCharts r={report} month={{ days: a.studyDays, handedIn: t.handedIn, set: t.set, missing: t.missing }} /> },
+    { id: "all-results", label: "All results", vi: "Mọi kết quả", icon: "🗂️", body: <RecordCharts r={record} today={report.today} both /> },
     ...(letter && words ? [{ id: "letter", label: "Teacher's letter", vi: "Thư của giáo viên", icon: "💌", body: (
           <section className="card">
             <h2 className="h2">Teacher&apos;s letter for {monthName(letter.period)}<Vi>Thư của giáo viên, {viPeriod(letter.period)}</Vi></h2>

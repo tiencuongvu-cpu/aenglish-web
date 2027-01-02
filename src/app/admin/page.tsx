@@ -6,7 +6,8 @@ import { firstName, initials, relTime } from "@/lib/format";
 import { setPublished, setTeacherStatus } from "./actions";
 import Workspace, { type Section } from "@/components/dash/Workspace";
 import AdminCharts, { type AdminReport } from "@/components/report/AdminCharts";
-import { studyWeeks } from "@/lib/report/types";
+import { loadRegister } from "@/lib/report/load";
+import { attendancePct, studyWeeks } from "@/lib/report/types";
 import { vnDay } from "@/lib/pig/engine";
 import HowToUse from "@/components/HowToUse";
 import PointsBoardCard from "@/components/points/PointsBoardCard";
@@ -46,9 +47,10 @@ export default async function AdminHome() {
     return { people, log: await loadStudyLog(supabase, people.map((x) => x.id)) };
   });
   const pointsBoard = PointsBoardCard();
+  const registerLoad = Promise.resolve(supabase.from("classes").select("id")).then((c) => loadRegister(supabase, ((c.data ?? []) as { id: string }[]).map((x) => x.id)));
   const today = vnToday();
   // The whole school today: classes, study this week and money, each read once.
-  const [[toCheck, newRegs], [{ count: waitingStudents }, { data: pendingT }, { count: studentCount }, { count: teacherCount }, { count: classCount }, { count: liveCount }, { data: drafts }, { data: msgs }], { people, log }, report, fees, { data: courseRows }, weekEvents] = await Promise.all([
+  const [[toCheck, newRegs], [{ count: waitingStudents }, { data: pendingT }, { count: studentCount }, { count: teacherCount }, { count: classCount }, { count: liveCount }, { data: drafts }, { data: msgs }], { people, log }, report, fees, { data: courseRows }, weekEvents, register] = await Promise.all([
     firstLoad,
     countsLoad,
     activeLoad,
@@ -56,6 +58,7 @@ export default async function AdminHome() {
     loadFees(supabase),
     supabase.from("classes").select("id, course, course_request").then((r) => (r.error ? supabase.from("classes").select("id, course") : r)),
     loadSchoolEvents(supabase, today, addDays(today, 6), today),
+    registerLoad,
   ]);
   const pending = (pendingT ?? []) as Person[];
   const first = firstName(profile.full_name);
@@ -100,7 +103,7 @@ export default async function AdminHome() {
     })),
     classes: report.classes.map((c) => ({
       id: c.id, name: c.name, course: courseName(c.id), teachers: c.teachers.map((t) => t.name).filter(Boolean).join(", "), students: c.students, avg: c.avgPct, toMark: c.toMark, missing: c.missing, quiet: c.quiet,
-      handed: c.expected ? Math.round((c.handedDue / c.expected) * 100) : null, owed: owedByClass.get(c.id)?.owed ?? 0, overdue: owedByClass.get(c.id)?.overdue ?? 0,
+      handed: c.expected ? Math.round((c.handedDue / c.expected) * 100) : null, here: attendancePct(register.filter((x) => x.class_id === c.id)), owed: owedByClass.get(c.id)?.owed ?? 0, overdue: owedByClass.get(c.id)?.overdue ?? 0,
     })),
   };
   const toMark = report.classes.reduce((t, c) => t + c.toMark, 0);

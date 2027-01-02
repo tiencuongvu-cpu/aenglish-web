@@ -3,7 +3,7 @@
 /** A class's live dashboard for its teacher and the admin: the whole class at once, and one press to the report behind any mark. */
 import { useMemo, useState } from "react";
 import {
-  addDays, BINS, CRITERIA, dm, IELTS_SKILLS, initials, longDay, lowest, many, mean, meanPct, mondayOf, seen, SKILL_HEX, SKILL_NAME, STATE_HEX, STATE_NAME, STATES,
+  addDays, attendancePct, BINS, CRITERIA, dm, dueTasks, handedPct, IELTS_SKILLS, initials, longDay, lowest, many, mean, meanPct, mondayOf, seen, SKILL_HEX, SKILL_NAME, STATE_HEX, STATE_NAME, STATES, sumTypes,
   type ClassReport, type ClassStudent, type Skill, type TaskState,
 } from "@/lib/report/types";
 import { Advice, ChartCard, Facts, Go, Lines, Part, Tile, type Line } from "./bits";
@@ -13,8 +13,8 @@ import { Sheet, useReport } from "./Sheet";
 const WEEKS = 13;
 const BLUE = "#2643f5";
 const b1 = (n: number) => n.toFixed(1);
-type Measure = "avg" | "writing" | "speaking";
-const MEASURES: [Measure, string][] = [["avg", "Class marks"], ["writing", "IELTS Writing"], ["speaking", "IELTS Speaking"]];
+type Measure = "avg" | Skill;
+const MEASURES: [Measure, string][] = [["avg", "Class marks"], ...IELTS_SKILLS.map((k): [Measure, string] => [k, `IELTS ${SKILL_NAME[k]}`])];
 const BANDS: [string, number, number][] = [["Below 5", -1, 5], ["5.0–5.5", 5, 6], ["6.0–6.5", 6, 7], ["7.0–7.5", 7, 8], ["8.0–9.0", 8, 10]];
 
 export default function ClassCharts({ r, toMark }: { r: ClassReport; toMark: number }) {
@@ -46,16 +46,17 @@ export default function ClassCharts({ r, toMark }: { r: ClassReport; toMark: num
     const monday = mondayOf(r.today);
     const week = Array.from({ length: 7 }, (_, k) => addDays(monday, k));
     const active = r.students.filter((s) => week.some((x) => r.log[x]?.some((p) => p.id === s.id)));
-    const band = (k: "writing" | "speaking") => mean(r.students.map((s) => s[k]).filter((x): x is number => x != null));
+    const units = r.students.map((s) => s.units).filter((x): x is number => x != null);
     return {
       days, person, tasks, live, count, skills, crits, active,
       quiet: r.students.filter((s) => !s.lastDay || s.lastDay <= addDays(r.today, -7)),
       avg: meanPct(r.students.flatMap((s) => Object.values(s.cells).map((c) => c.p))),
-      writing: band("writing"), speaking: band("speaking"),
-      due: live.filter((t) => t.due && t.due < r.today),
+      here: attendancePct(r.students.flatMap((s) => Object.values(s.register).map((status) => ({ status })))),
+      units: r.course && units.length ? mean(units) : null,
+      due: dueTasks(r),
     };
   }, [r]);
-  const handed = d.due.length && n ? Math.round((d.due.reduce((x, t) => x + t.by.marked.length + t.by.waiting.length, 0) / (d.due.length * n)) * 100) : null;
+  const handed = handedPct(r.students, d.due);
   const top = Math.max(1, Math.min(n, Math.max(...d.days.map((x) => x.n))));
 
   const personLine = (s: ClassStudent, sub: string, value?: string): Line => ({ key: s.id, title: s.name, sub, value, onOpen: () => open(`student.${s.id}`) });
@@ -109,7 +110,7 @@ export default function ClassCharts({ r, toMark }: { r: ClassReport; toMark: num
         const missing = cells.filter((t) => s.cells[t.id].s === "missing");
         const strip = Array.from({ length: 28 }, (_, i) => addDays(r.today, i - 27));
         const studied = strip.filter((x) => r.log[x]?.some((p) => p.id === s.id)).length;
-        const bands = (k: "writing" | "speaking") => s.bands.filter((x) => x.skill === k);
+        const bands = (k: Skill) => s.bands.filter((x) => x.skill === k);
         return {
           eyebrow: `Last studied ${seen(s.lastDay, r.today)}`, title: s.name,
           body: (
@@ -123,7 +124,7 @@ export default function ClassCharts({ r, toMark }: { r: ClassReport; toMark: num
                   </>
                 ) : <Empty>No marked tasks yet.</Empty>}
               </Part>
-              {(["writing", "speaking"] as const).filter((k) => bands(k).length).map((k) => (
+              {IELTS_SKILLS.filter((k) => bands(k).length).map((k) => (
                 <Part key={k} title={`IELTS ${SKILL_NAME[k]} bands`}>
                   <DotLine min={3} max={9} ticks={[3, 5, 7, 9]} color={SKILL_HEX[k]} points={bands(k).map((x, i) => ({ key: String(i), value: x.band, tip: [`Band ${b1(x.band)}`, dm(x.at)], onOpen: () => open(`bands.${k}`) }))} />
                 </Part>
@@ -223,15 +224,20 @@ export default function ClassCharts({ r, toMark }: { r: ClassReport; toMark: num
       };
     }
 
-    if (kind === "bands" && (id === "writing" || id === "speaking")) {
-      const people = r.students.filter((s) => s[id] != null).sort((a, b) => a[id]! - b[id]!);
+    if (kind === "bands" && id in SKILL_NAME) {
+      const k = id as Skill;
+      const people = r.students.filter((s) => s[k] != null).sort((a, b) => a[k]! - b[k]!);
       return {
-        eyebrow: "IELTS", title: `${SKILL_NAME[id]} bands`,
+        eyebrow: "IELTS", title: `${SKILL_NAME[k]} bands`,
         body: (
           <>
-            <Part title="Where each student stands" note="The average of each student's last five answers.">{dots(id)}</Part>
-            <Part title="The four criteria" note="The class average. Press one to see who needs it most.">{critBars(id)}</Part>
-            <Part title="Lowest band first"><Lines rows={people.map((s) => personLine(s, many(s.bands.filter((x) => x.skill === id).length, "recent answer"), b1(s[id]!)))} empty="No marked answers yet." /></Part>
+            <Part title="Where each student stands" note="The average of each student's last five answers.">{dots(k)}</Part>
+            {k === "writing" || k === "speaking" ? (
+              <Part title="The four criteria" note="The class average. Press one to see who needs it most.">{critBars(k)}</Part>
+            ) : (
+              <Part title="Question types, weakest first" note="Right answers in each student's last five tests."><Bars rows={sumTypes(r.students.map((s) => ({ types: s.types[k] }))).map((x) => ({ key: x.label, label: x.label, note: `${x.right} of ${x.total}`, value: x.pct, text: `${x.pct}%`, color: SKILL_HEX[k] }))} /></Part>
+            )}
+            <Part title="Lowest band first"><Lines rows={people.map((s) => personLine(s, many(s.bands.filter((x) => x.skill === k).length, "recent answer"), b1(s[k]!)))} empty="No marked answers yet." /></Part>
           </>
         ),
       };
@@ -305,16 +311,16 @@ export default function ClassCharts({ r, toMark }: { r: ClassReport; toMark: num
         <Tile label="Handed in" value={handed == null ? "–" : `${handed}%`} sub={d.count("missing") ? `${d.count("missing")} missing` : "of tasks past their deadline"} onOpen={() => open(d.count("missing") ? "tasks.missing" : "tasks")} />
         <Tile label="To mark" value={String(toMark)} sub="handed in, not marked" onOpen={() => open("tasks.waiting")} />
         <Tile label="Active this week" value={`${d.active.length}/${n}`} sub={d.quiet.length ? `${d.quiet.length} quiet for a week` : "nobody is quiet"} onOpen={() => open("active")} />
-        <Tile label="IELTS Writing" value={d.writing == null ? "–" : b1(d.writing)} sub="class average band" onOpen={() => open("bands.writing")} />
-        <Tile label="IELTS Speaking" value={d.speaking == null ? "–" : b1(d.speaking)} sub="class average band" onOpen={() => open("bands.speaking")} />
+        <Tile label="Attendance" value={d.here == null ? "–" : `${d.here}%`} sub={r.sessions.length ? `in ${many(r.sessions.length, "lesson")}` : "no register yet"} onOpen={() => open("rec.col.here")} />
+        {r.course ? <Tile label="Course units" value={d.units == null ? "–" : `${Math.round(d.units * 10) / 10}/${r.course.units.length}`} sub="finished, on average" onOpen={() => open("rec.col.units")} /> : <Tile label="Tasks" value={String(r.tasks.length)} sub="set so far" onOpen={() => open("tasks")} />}
       </div>
 
       <div className="grid gap-3 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
         <ChartCard
-          title="Where each student stands" sub="Each dot is a student. A red mark means work is missing."
+          wide title="Where each student stands" sub="Each dot is a student. A red mark means work is missing." onOpen={() => open(measure === "avg" ? "marks" : `bands.${measure}`)}
           side={
             <div className="flex flex-wrap gap-1" role="group" aria-label="What to show">
-              {MEASURES.map(([m, label]) => <button key={m} type="button" aria-pressed={measure === m} onClick={() => setMeasure(m)} className={`chip cursor-pointer ${measure === m ? "!bg-ink text-white" : "hover:border-ink"}`}>{label}</button>)}
+              {MEASURES.filter(([m]) => m === "avg" || r.students.some((s) => s[m] != null)).map(([m, label]) => <button key={m} type="button" aria-pressed={measure === m} onClick={() => setMeasure(m)} className={`chip cursor-pointer ${measure === m ? "!bg-ink text-white" : "hover:border-ink"}`}>{label}</button>)}
             </div>
           }
         >

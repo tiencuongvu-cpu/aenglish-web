@@ -1,0 +1,230 @@
+#WIC H
+P The Maori word for a certain New Zealand reptile was written down by early naturalists in eleven different spellings. Each man had listened carefully and had set down what he heard, and each was sure that the others had been careless. The language had no fixed spelling then, and its sounds did not match the letters that the visitors had brought with them. Their disagreement tells us little about how attentive they were. It tells us that their alphabet was ______.
++ inadequate
+- ancient || Tuổi của bảng chữ cái không giải thích vì sao có 11 cách viết.
+- uniform || Chữ cái giống nhau thì cách viết phải giống hơn.
+- unfamiliar || Họ dùng bảng chữ của chính mình, rất quen.
+E Âm của tiếng Maori "did not match the letters" → bảng chữ KHÔNG ĐỦ để ghi, chứ không phải người nghe cẩu thả.
+#WIC H
+P Opinion polls before an election are reported with a margin of error, usually about three points. The number is correct, as far as it goes. It describes the errors that come from questioning a thousand people rather than everyone. It does not describe what happens when the people who answer the telephone differ from those who do not, or when voters have yet to make up their minds. A reader who takes the margin as a measure of how wrong the poll might be will therefore be too ______.
++ confident
+- skeptical || Người đọc tin con số quá mức, không phải nghi ngờ quá mức.
+- impatient || Không liên quan đến kiên nhẫn.
+- precise || Lỗi của người đọc là tin quá, không phải chính xác quá.
+E Sai số thật còn lớn hơn 3 điểm → ai coi 3 điểm là tất cả thì quá TIN.
+#WIC X
+P The paintings that Paul Cézanne made of a single mountain near his home number in the dozens, and he was seldom satisfied with any of them. Visitors wondered that he did not choose another subject. He once wrote to his son, from a riverbank, that a single view offered so many different motifs that he could be occupied for months without changing his place, merely by leaning a little to the right or the left. What looked to the visitors like a failure of invention was, to the painter, a kind of ______.
++ abundance
+- discipline || Nghe hợp, nhưng ông nói về SỐ LƯỢNG motif tìm được, không nói về sự khổ luyện.
+- loyalty || Ông không nói vì yêu ngọn núi mà ở lại.
+- caution || Không có gì cho thấy ông sợ đề tài mới.
+E "so many different motifs… occupied for months" → với ông, một ngọn núi là sự DỒI DÀO.
+K Câu có dạng "X với người này là Y với người kia". "failure of invention" = nghèo ý. Từ cần tìm phải là mặt trái đúng nghĩa của "nghèo": dồi dào. "discipline" là lời khen quen thuộc nhưng không đối lại được chữ "failure of invention" theo bằng chứng trong lời ông.
+#WIC X
+P A company that invents a product hopes that its name will be on everyone's lips, and its lawyers dread exactly that. "Escalator" and "thermos" were once trademarks. So many people used them for any moving stairway and any flask that courts ruled that they no longer belonged to anyone in particular. Companies now pay for advertisements begging the public not to use their names as verbs. It must be one of the few cases in commerce in which a firm can be ruined, or at least robbed, by its own ______.
++ ubiquity
+- secrecy || Tên bị mất vì AI CŨNG dùng, không phải vì giấu.
+- generosity || Công ty không tự cho đi.
+- negligence || Công ty ra sức ngăn; cái hại đến từ sự phổ biến.
+E Tên có mặt KHẮP NƠI (ubiquity) đến mức tòa coi là từ chung.
+K "its own ______" phải là thứ công ty vừa mong ("hopes… on everyone's lips") vừa sợ ("dread exactly that"). Chỉ sự phổ biến khắp nơi mới là cả hai.
+#WIC X
+P Kazimir Malevich exhibited a black square on a white ground in 1915 and hung it high across the corner of the room, where a Russian household would have placed its holiest icon. The square itself could have been painted by a child, as visitors were not slow to remark. Nobody remarked that a child would have hung it at eye level. Those who mocked the picture for having nothing in it had looked only at the canvas. The provocation lay in its ______.
++ placement
+- simplicity || Đó là điều người ta đã chế giễu; tác giả bảo họ nhìn nhầm chỗ.
+- technique || Kỹ thuật không có gì: trẻ con cũng vẽ được.
+- color || Màu không được nói là lý do gây sốc.
+E Treo ở GÓC cao, chỗ của tượng thánh → sự khiêu khích nằm ở VỊ TRÍ.
+K Câu "had looked only at the canvas" loại ngay mọi đáp án nói về bản thân bức tranh: đơn giản, kỹ thuật, màu. Còn lại thứ nằm NGOÀI khung vải.
+#TSP H
+P The following text is from Virginia Woolf's 1927 novel "To the Lighthouse." James Ramsay is six years old. "Yes, of course, if it's fine tomorrow," said Mrs. Ramsay. "But you'll have to be up with the lark," she added. To her son these words conveyed an extraordinary joy, as if it were settled, the expedition were bound to take place, and the wonder to which he had looked forward, for years and years it seemed, was, after a night's darkness and a day's sail, within touch.
+Q Which choice best describes the main purpose of the text?
++ To show how a child turns a conditional promise into a certainty
+- To suggest that a mother regrets a promise that she has made || Không có dấu hiệu hối tiếc.
+- To explain why an expedition has been put off for many years || "for years and years it seemed" là cảm giác của cậu bé.
+- To contrast a child's fear of the dark with his love of the sea || "a night's darkness" chỉ là một đêm chờ đợi.
+E Mẹ nói "IF it's fine" nhưng cậu nghe "AS IF it were settled" → điều kiện biến thành chắc chắn.
+#TSP X
+P Suppose that twenty-three people are in a room. Most of us, asked for the chance that two of them share a birthday, will say that it must be small, and the correct answer, slightly better than one in two, is met with disbelief. **We have answered a question that nobody asked.** We have thought of the chance that somebody in the room shares a birthday with us, which is indeed small. But any two people will do, and twenty-three people can be paired in 253 ways. The mistake is not in our arithmetic.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It offers a diagnosis of a common error, which the sentences that follow explain.
+- It concedes that the problem has been worded in a way that is unfair to most people. || Tác giả không đổ lỗi cho câu hỏi; lỗi ở người nghe.
+- It presents a second problem, which the sentences that follow show to be harder than the first. || Câu hỏi kia là cái ta TƯỞNG mình được hỏi, không phải bài thứ hai khó hơn.
+- It questions the correct answer, which the sentences that follow go on to revise. || Đáp án không bị sửa; nó được giải thích.
+E "answered a question that nobody asked" = chẩn đoán: ta hiểu nhầm câu hỏi. Sau đó: ta nghĩ đến người trùng VỚI MÌNH.
+K Bỏ ngoặc câu in đậm ra và hỏi: câu sau trả lời "câu hỏi nào?" → "the chance that somebody… shares a birthday with us". Vậy câu in đậm đặt tên cho lỗi, phần sau giải thích lỗi.
+#CTC X
+P1 In the 1950s, American situation comedies began to add recorded laughter, and critics have complained of it ever since. It tells us when to be amused, as though we could not be trusted to notice a joke. A good comedy has no need of it. A bad one is not improved by it, and the sound of strangers laughing at nothing is among the saddest that television has produced.
+P2 In one experiment, volunteers rated the same jokes as funnier when laughter followed them, and this was true of the good jokes as well as the poor ones. The volunteers were not deceived. Most of them said that they disliked recorded laughter. We laugh far more often in company than we do alone, and a person watching television alone at night may be given, by that despised sound, something like company.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that a bad comedy "is not improved by" recorded laughter?
++ By citing evidence that people find even weak jokes funnier when they hear laughter, whether or not they approve of it
+- By arguing that the critics who dislike recorded laughter are in fact amused by it more often than other viewers are || Thí nghiệm không so nhà phê bình với người khác.
+- By agreeing that laughter cannot improve a bad comedy but insisting that it can make a good one seem better || "the good jokes as well as the poor ones": cả hai loại đều tăng.
+- By suggesting that viewers fail to notice recorded laughter and so cannot say whether it has affected them || "were not deceived": họ nhận ra và còn ghét nó.
+E Text 2: cả joke DỞ cũng được chấm buồn cười hơn, dù người nghe nói là ghét tiếng cười thu sẵn.
+K Có hai chi tiết phải giữ cùng lúc: (1) tác dụng lên joke dở; (2) người ta KHÔNG thích mà vẫn bị tác động. Mỗi đáp án sai làm méo một trong hai.
+#CID H
+P The following text is from William Hazlitt's 1822 essay "On Going a Journey," in which he explains why he prefers to walk alone. The soul of a journey is liberty, perfect liberty, to think, feel, do, just as one pleases. We go a journey chiefly to be free of all impediments and of all inconveniences; to leave ourselves behind, much more to get rid of others.
+Q According to the text, what does Hazlitt most want from a journey?
++ Release from his everyday self as well as from other people
+- Time in which to reflect upon his own character and faults || Ngược lại: "to leave ourselves behind".
+- The chance to meet people who are unlike those at home || Ông muốn "get rid of others".
+- Proof that he can bear inconvenience better than others do || Ông muốn THOÁT khỏi bất tiện, không phải thử sức.
+E "to leave ourselves behind, much more to get rid of others": bỏ lại cả mình lẫn người khác.
+#CID X
+P Two knots are the same, to a mathematician, if one can be turned into the other without cutting the rope. This sounds easy to check. It is easy only when the answer is yes: one performs the change, and the matter is closed. When nobody has managed the change, it may be that the knots are different, or it may be that nobody has tried long enough. In 1974 a lawyer named Kenneth Perko noticed that two entries in a table of knots, listed as different for some seventy-five years, were the same one. What the subject needed, and has slowly acquired, was quantities that can be worked out for any knot and that never change when it is twisted. If two knots give different values, no amount of patience will turn one into the other.
+Q Based on the text, what do the quantities described near the end of the text make it possible to do?
++ Prove that two knots are different without trying every way of changing one into the other
+- Find the series of twists that will turn one knot into another that is known to be the same || Đó là trường hợp "yes", chỉ cần làm ra; đại lượng này không chỉ cách làm.
+- Show that two knots are the same whenever they are found to give the same value || Bài chỉ nói giá trị KHÁC thì nút khác; không nói giá trị giống thì nút giống.
+- Count how many knots had been listed more than once in tables made before 1974 || Ví dụ Perko chỉ cho thấy khó khăn.
+E "If two knots give DIFFERENT values, no amount of patience will turn one into the other" → chứng minh được là KHÁC.
+K Bẫy logic: "khác giá trị → khác nút" không cho phép suy "cùng giá trị → cùng nút". Đọc đúng chiều mũi tên.
+#COT H
+P Male weaver birds build hanging nests out of grass, and a female inspects several before she settles in one. Ornithologist Thandi Mokoena noticed that females seldom chose nests that had turned brown. Green grass is flexible and dries into a tight weave; old brown nests fall from the tree more often. Mokoena contends that females are judging the age of a nest by its color and not judging the skill of the male that built it.
+Q Which finding, if true, would most directly support Mokoena's contention?
++ When fresh nests were dyed brown, females avoided them, although they accepted undyed nests that the same males had built.
+- When males that had built many nests were compared with young males, their nests were found to stay on the tree longer. || Nói về tay nghề, không cho biết con cái dựa vào gì.
+- When brown nests were pulled down by researchers, the males quickly built new green ones in the same places. || Cho biết con đực làm gì khi mất tổ, không cho biết con cái dựa vào đâu để chọn.
+- When females were offered green nests only, they chose the ones that were most tightly woven. || Ủng hộ ý "đánh giá tay nghề", ngược với Mokoena.
+E Giữ nguyên NGƯỜI XÂY (cùng con đực), chỉ đổi MÀU → con cái tránh → chúng dựa vào màu.
+#COT X
+P "Love Among the Ruins" is an 1855 poem by Robert Browning. Its speaker looks over a quiet pasture where a great city once stood and thinks of the young woman who is waiting for him there. A scholar argues that by the end of the poem, the speaker has weighed the achievements of the vanished city against his own happiness and has judged them to be worth less.
+Q Which quotation from the poem most effectively illustrates the scholar's argument?
++ "Shut them in, / With their triumphs and their glories and the rest! / Love is best."
+- "Where the quiet-coloured end of evening smiles, / Miles and miles" || Tả cảnh mở đầu, chưa phán xét gì.
+- "Was the site once of a city great and gay, / (So they say)" || Chỉ nói nơi đây từng là thành phố lớn.
+- "That a girl with eager eyes and yellow hair / Waits me there" || Có tình yêu nhưng không đặt lên cân với thành phố.
+E "triumphs… glories" (thành tựu thành phố) bị "shut in"; "LOVE IS BEST" → so sánh và kết luận.
+K Nhận định có ba phần: thành tựu thành phố + hạnh phúc riêng + phán quyết cái nào hơn. Chỉ một trích dẫn có đủ cả ba; hai câu kia mỗi câu chỉ chứa một vế của cái cân.
+#COQ X
+P A firm moved its workers from small rooms into one large open space in the hope that they would talk to one another more. Badges recorded how long each worker spent in conversation, and a computer counted messages. Managers, seeing that the workers sent many more messages, announced that the new office had brought people together. A researcher disagreed. She argued that workers had not become more sociable but had exchanged one way of communicating for another, noting that after the move ______
+T Communication per Worker per Day
+R Measure | Small rooms | Open space
+R Minutes of conversation | 348 | 102
+R Messages sent | 21 | 35
+R Different people spoken or written to | 9 | 9
+Q Which choice most effectively uses data from the table to complete the text?
++ conversation fell from 348 minutes to 102 while messages rose from 21 to 35, and each worker was in touch with 9 people, as before.
+- messages rose from 21 to 35 for each worker, which is an increase of two-thirds, and workers were still in touch with 9 different people on an average day. || Thiếu việc nói chuyện giảm nên không cho thấy sự ĐỔI cách liên lạc.
+- workers spent 102 minutes in conversation, which is still far more time than they can have needed to write the 35 messages that they sent each day. || So nói với viết trong cùng văn phòng mới; không phải trước–sau.
+- conversation fell from 348 minutes to 102, a drop of more than four hours, which shows that the workers had begun to dislike one another. || Số liệu không cho biết họ ghét nhau; và bỏ mất phần tin nhắn.
+E Nói ↓, nhắn ↑, số người liên lạc không đổi → ĐỔI cách, không phải thân hơn.
+K Hai ý cần chứng minh: "not more sociable" (9 người, như cũ) và "exchanged one way for another" (một cột giảm, một cột tăng). Đáp án phải dùng cả ba dòng.
+#INF H
+P The aye-aye, a lemur of Madagascar, has one very long, thin finger on each hand. It taps on a branch, listens, gnaws a hole, and uses the finger to hook out an insect grub. In most forests this is how woodpeckers live, except that a woodpecker uses its beak. Madagascar has thousands of species of insects that burrow in wood, but it has no woodpeckers. Some biologists therefore suggest that the strange finger of the aye-aye was able to evolve there because ______
+Q Which choice most logically completes the text?
++ no other animal was already making full use of the same food.
+- the grubs of Madagascar live deeper in the wood than others do. || Bài không so sâu bọ ở Madagascar nằm nông hay sâu hơn nơi khác.
+- woodpeckers had taught its ancestors how to find insects. || Madagascar không có chim gõ kiến.
+- the trees of Madagascar have softer wood than other trees have. || Bài chỉ nói có nhiều côn trùng đục gỗ, không nhắc gỗ cứng hay mềm.
+E Không có chim gõ kiến → món ăn ấy chưa ai khai thác → có CHỖ TRỐNG cho aye-aye.
+#INF X
+P The Domesday Book, a survey of England made in 1086, lists more than 13,000 places, and in most of them it records a mill, a wood, or a number of plows. It records only a few hundred churches in some counties and almost none in others that lay beside them. No one supposes that the people of one county were devout and their neighbors were not. Parish churches that were certainly standing in 1086, and can be visited today, are missing from the survey. The officials were divided into groups, each with its own counties, and they had been told to find out what could be taxed. It seems that ______
+Q Which choice most logically completes the text?
++ the groups differed on whether a church was something to be counted.
+- most of the churches in England were built after the survey had been made. || Nhiều nhà thờ chắc chắn đã có năm 1086 mà vẫn thiếu.
+- the officials were prevented by the people from visiting many churches. || Không có chi tiết nào về cản trở.
+- churches were taxed more heavily in some counties than they were in others. || Nhầm: khác nhau ở việc GHI, không phải ở mức thuế.
+E Nhà thờ có thật mà không được ghi; chênh lệch theo ranh giới HẠT, mà mỗi nhóm phụ trách một số hạt → khác nhau do cách làm của từng nhóm.
+K Hỏi: cái gì THAY ĐỔI đúng theo ranh giới của chênh lệch? Không phải dân, không phải nhà thờ, mà là nhóm người đi ghi. Câu "each with its own counties" được đặt vào chỉ để dẫn đến đó.
+#BOU H
+P The echidna lays eggs, as birds and reptiles do, and feeds its young on milk, as other mammals do. What it lacks is a place for the young to ______ the milk seeps out through the skin of the mother's belly, and the baby, which is called a puggle, laps it from the fur.
++ suck:
+- suck || Hai mệnh đề độc lập dính liền.
+- suck, || Chỉ một dấu phẩy không nối được hai câu hoàn chỉnh "What it lacks is…" và "the milk seeps…" (comma splice).
+- suck: because || "because" biến vế sau thành mệnh đề phụ cụt sau dấu hai chấm, và làm sai quan hệ giải thích.
+E Vế sau GIẢI THÍCH vế trước (không có núm vú thì bú thế nào) → dấu hai chấm.
+#BOU H
+P Lizzie Magie, who in 1904 patented a board game that was meant to show how landlords grow rich at the expense of their ______ lived to see another version of it, Monopoly, sold by the million under a man's name. She had received five hundred dollars for her patent. Her own game had come with a second set of rules, in which everyone gained when anyone did.
++ tenants,
+- tenants || Thiếu dấu phẩy đóng mệnh đề chèn "who…".
+- tenants; || Chấm phẩy tách chủ ngữ khỏi động từ "lived".
+- tenants— || Mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
+E Chủ ngữ "Lizzie Magie, who…, lived": mệnh đề chèn mở và đóng bằng dấu phẩy.
+#BOU H
+P Some patients who are given a sugar pill and warned that it may cause headaches will get headaches. Doctors call this the nocebo effect, and it puts them in an awkward ______ to say nothing about the side effects of a medicine would be dishonest, but to describe them may help to bring them on.
++ position:
+- position, || Chỉ một dấu phẩy không nối được hai câu hoàn chỉnh "it puts them…" và "to say nothing… would be…" (comma splice).
+- position || Thiếu dấu giữa hai mệnh đề độc lập.
+- position, where || "where to say nothing… would be" gượng và để mệnh đề sau thành phụ thuộc không hoàn chỉnh với "but to describe".
+E Vế sau nói rõ "awkward position" là gì → dấu hai chấm.
+#BOU X
+P Tarsila do Amaral painted "Abaporu" as a birthday present for her husband in 1928. Nobody knew what to call the creature in ______ with its huge foot and tiny head, until a friend looked through a dictionary of the Tupi language and put together a name that means "the man who eats."
++ it, sitting beside a cactus
+- it; sitting beside a cactus || Sau chấm phẩy chỉ còn cụm phân từ và "until…", không có câu đầy đủ.
+- it. Sitting beside a cactus || "Sitting… until a friend looked…" là câu cụt: không có động từ chính.
+- it, it was sitting beside a cactus || "Nobody knew…" và "it was sitting…" đều là câu hoàn chỉnh, dấu phẩy không đủ để nối (comma splice).
+E "sitting beside a cactus with…" là cụm phân từ bổ nghĩa cho con vật → nối bằng dấu phẩy.
+K Đọc đến hết câu trước khi chọn: phần sau chỗ trống có "until a friend looked… and put", động từ nằm trong mệnh đề "until". Vì thế phần sau KHÔNG đứng thành câu được; mọi dấu ngắt câu mạnh đều sai.
+#FSS H
+P The Hanseatic League had no king, no army of its own, and no founding document. What it did have was a habit of acting together: when a ruler mistreated the merchants of one of its towns, the ships of all the others ______ calling at his ports, and within a year or two he was usually ready to talk.
++ stopped
+- had been stopping || Thì quá khứ hoàn thành tiếp diễn không hợp với thói quen "when a ruler mistreated…".
+- stopping || Phân từ, mất động từ chính.
+- to stop || Nguyên mẫu, mất động từ chính.
+E Chủ ngữ "the ships" cần động từ chia quá khứ, cùng mạch với "mistreated… was".
+#FSS H
+P Known for most of its history only from the shapes of its letters, which are borrowed from Greek and easy to sound out, ______ Scholars can read aloud nearly every one of the thirteen thousand inscriptions that survive. They know the words for "son," "wife," and "year." Of a longer text they can often say no more than that it seems to concern a boundary.
++ the Etruscan language is still largely not understood.
+- scholars still do not understand much of the Etruscan language. || Học giả không "known only from the shapes of its letters".
+- much of the Etruscan language's meaning is still not understood. || "meaning" không phải thứ được biết qua hình chữ.
+- there is still much in the Etruscan language that is not understood. || "there" không thể là chủ thể của cụm "Known…".
+E "Known… only from the shapes of ITS letters" → chủ ngữ phải là ngôn ngữ Etruscan.
+#FSS X
+P Claude Shannon showed in 1948 that the information in a message can be measured without asking what the message means. A page of random letters, each of which ______ as surprising as the last, holds more information, in his sense, than a page of Shakespeare. Engineers were delighted with the definition, and nearly everyone else has been misled by the word.
++ is
+- are || Chủ ngữ là "each", số ít, không phải "letters".
+- being || Mất động từ của mệnh đề "each of which".
+- have been || "each" số ít cần "has been".
+E Chủ ngữ của mệnh đề là "each" (từng chữ cái một), luôn là số ít → is.
+K Ba danh từ số nhiều đứng gần chỗ trống ("letters") kéo tai về "are". Gạch "of which" đi: "each ___ as surprising as the last" → is.
+#TRA H
+P Hoopoes have a reputation for filth. Their nests stink, and a brooding female smears her feathers with a dark, foul liquid from a gland near her tail. For a long time this was put down to laziness. The liquid turns out to be full of bacteria that kill other bacteria, and eggs that have been coated with it are less likely to become infected. ______ the dirtiest-seeming bird in the meadow keeps one of its cleanest nurseries.
++ In a sense, then,
+- By the same token, || Không có hai lập luận song song.
+- Until recently, || Việc này luôn đúng, không chỉ trước đây.
+- Even so, || Câu cuối rút ra từ bằng chứng, không đi ngược lại nó.
+E Câu cuối là KẾT LUẬN có chút nghịch lý → "In a sense, then".
+#TRA H
+P In 1819, a British officer who was hunting near Ajanta, in western India, came upon a row of caves whose walls were covered with paintings more than a thousand years old. He scratched his name on one of them, and books have credited him with the discovery ever since. A local boy had pointed out the entrance to him, and people who lived nearby had long taken shelter inside. ______ what he had discovered was that his own countrymen knew nothing of the place.
++ If anything,
+- By contrast, || Không có hai thứ được đem ra đối chiếu.
+- Before that, || Câu cuối không kể việc xảy ra sớm hơn.
+- To be sure, || Dùng để nhượng bộ trước khi phản bác; ở đây câu cuối chính là lời đính chính.
+E Ông không tìm ra hang (dân đã biết); NẾU CÓ tìm ra gì thì là sự thiếu hiểu biết của người nước ông → "If anything".
+#TRA X
+P Rosa Bonheur obtained permission from the police in 1857 to wear trousers, without which a woman in Paris could not legally go about in them. She needed them, she said, for her visits to horse markets and slaughterhouses, where skirts were a nuisance and a danger. Biographers have made the permit a symbol, and she did not altogether discourage them. ______ she told an interviewer that the trousers were only her working clothes, and that she was entirely ready to put on a skirt when guests arrived.
++ At other times, though,
+- To that end, || Lời bà nói với phóng viên không nhằm biến tờ giấy thành biểu tượng.
+- More precisely, || Câu sau không nói rõ hơn mà kéo về hướng ngược lại.
+- As a consequence, || Lời ấy không phải kết quả của việc bà để yên cho người viết.
+E Có lúc bà để người ta coi là biểu tượng; LÚC KHÁC bà nói chỉ là quần áo làm việc.
+K "did not ALTOGETHER discourage them" là một nửa; câu sau là nửa kia. Từ nối cần vừa chuyển thời điểm vừa báo tương phản.
+#SYN H
+N Gian Lorenzo Bernini carved "Apollo and Daphne" between 1622 and 1625.
+N In the myth, the god Apollo chases Daphne, who escapes by turning into a tree.
+N Earlier artists usually showed Daphne after she had become a tree.
+N Bernini's marble shows bark closing around her body while her fingers sprout leaves.
+N The statue is in the Galleria Borghese in Rome.
+N Some of the marble leaves are so thin that they ring when they are tapped.
+Q The student wants to emphasize what set Bernini's treatment of the myth apart from that of earlier artists. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ While earlier artists had usually shown Daphne after her change into a tree, Bernini carved her in the middle of it, with bark closing around her body.
+- In Bernini's "Apollo and Daphne," which is in the Galleria Borghese in Rome, some of the marble leaves are so thin that they ring when they are tapped. || Chi tiết kỹ thuật, không so với nghệ sĩ trước.
+- Like earlier artists, Bernini chose the myth in which Daphne escapes from the god Apollo by turning into a tree as the subject of a work of art. || Nêu điểm GIỐNG giữa Bernini và các nghệ sĩ trước, trong khi đề hỏi điểm khác.
+- Bernini carved "Apollo and Daphne" between 1622 and 1625, showing the god as he chases Daphne, whose fingers have begun to sprout leaves. || Không nhắc nghệ sĩ trước nên không nổi bật sự khác.
+E Cần đối chiếu: trước đây = sau khi đã hóa cây ↔ Bernini = ĐANG hóa cây.
+#SYN X
+N Cinderella stories are told in many parts of the world.
+N The Chinese tale of Ye Xian was written down in the 800s.
+N Ye Xian is helped by the bones of a magic fish, and she loses a golden shoe at a festival.
+N Charles Perrault's French tale was published in 1697.
+N Perrault's heroine is helped by a fairy godmother, and she loses a glass slipper at a ball.
+N Some scholars think that the tale traveled along trade routes; others think that similar tales arose independently.
+Q The student wants to present a detail that could be used to support the scholars who think that the tale traveled. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In both the Chinese tale of Ye Xian, written down in the 800s, and Perrault's tale of 1697, the heroine loses a shoe at a public celebration.
+- In the Chinese tale the heroine is helped by the bones of a magic fish, whereas in Perrault's tale, published in 1697, she is helped by a fairy godmother. || Điểm KHÁC lại ủng hộ phía nảy sinh độc lập.
+- Cinderella stories are told in many parts of the world, and some scholars think that the tale traveled along trade routes from one place to another. || Nhắc lại quan điểm, không đưa chi tiết làm bằng chứng.
+- The Chinese tale of Ye Xian was written down in the 800s, about eight hundred years before Perrault's tale was published in France. || Chỉ cho thấy tale Trung Quốc có trước, không cho thấy hai truyện có liên hệ.
+E Một chi tiết lạ mà TRÙNG nhau (mất giày ở lễ hội) gợi ý chuyện đã truyền đi.
+K "a detail that could support" cần BẰNG CHỨNG, không phải nhắc lại kết luận. Và trong hai loại chi tiết, chỉ điểm trùng cụ thể mới giúp bên "traveled"; điểm khác giúp bên kia.

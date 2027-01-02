@@ -1,0 +1,231 @@
+#WIC M
+P A blowgun is a tube as long as a tall man, and a hunter in the forests of Borneo or the Amazon can hit a small bird with it at thirty meters. Its range is less than that of a bow. But a bow twangs and a gun roars, and the other birds in the tree are gone in a second. After a dart has flown, they go on eating. What the hunter values in the weapon is that it is ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ silent
+- powerful || Ngược: tầm bắn của nó kém hơn cây cung.
+- ancient || Đoạn không nói vũ khí này có từ bao giờ.
+- portable || Nó dài bằng người cao; đoạn không khen nó dễ mang.
+E Cung kêu, súng nổ làm chim bay hết; phi tiêu bay xong các con khác vẫn ăn → không gây tiếng động → "silent".
+#WIC M
+P In the 1920s, a driver who let strangers ride with him was thought polite, and there were poems about the friendships that were made in this way. By the 1950s the police were printing posters that showed a smiling man at the side of the road, with his thumb in the air, and asked whether he was "death in disguise." There is no good evidence that hitchhiking had become more dangerous. What had changed was its ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ reputation
+- speed || Đoạn không nói tới tốc độ xe chạy.
+- price || Đi nhờ không mất tiền, và đoạn không nhắc tới giá.
+- purpose || Người ta vẫn đi nhờ để tới nơi; cái đổi là cách người khác nhìn họ.
+E Trước thì lịch sự, có thơ ca ngợi; sau thì bị vẽ như kẻ giết người, mà không có bằng chứng nguy hiểm hơn → chỉ tiếng tăm thay đổi → "reputation".
+#WIC H
+P A lucid dream is one in which the sleeper knows that he is dreaming. He may even decide to fly. For a long time scientists doubted such reports, since a person who is asleep can hardly raise his hand. In the 1970s a sleeper agreed to move his eyes to the left and to the right, a certain number of times, as soon as he knew that he was in a dream. The machine beside his bed recorded exactly that. A private experience had become ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ verifiable
+- enjoyable || Việc bay có thể vui, nhưng chỗ trống nói về điều máy ghi được.
+- predictable || Không ai đoán trước được khi nào giấc mơ tới; người ngủ báo khi nó đã tới.
+- unforgettable || Đoạn không nói về việc nhớ giấc mơ sau khi thức.
+E Trước chỉ có lời kể, bị nghi ngờ; nay máy ghi được tín hiệu mắt đã hẹn trước → người ngoài kiểm chứng được → "verifiable".
+#WIC H
+P Free verse has neither rhyme nor a regular beat, and one famous poet compared writing it to playing tennis with the net down. Those who write it tend to smile at this. A line that rhymes can at least be seen to have ended where it should. In free verse nothing tells the poet where to stop but his own ear, and nothing excuses him if he is wrong. The net is not down, they say. It is ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ invisible
+- lower || Vẫn nhận là dễ hơn, đúng điều các nhà thơ này không chịu.
+- unnecessary || Không có lưới thì không có khó khăn; họ cho là khó khăn vẫn còn đó.
+- broken || Lưới hỏng thì cũng như không có lưới, trái với ý họ.
+E Luật vẫn có (phải ngắt dòng cho đúng), chỉ là không có gì bên ngoài cho thấy luật ấy → lưới vẫn căng mà không ai nhìn thấy → "invisible".
+#WIC H
+P Anyone who rides a paternoster, an elevator that never stops, must step in and out of it while it moves. Its open boxes go slowly up one side of the shaft and down the other, all day long. Visitors are frightened of it, and it has been forbidden in new buildings in Germany since the 1970s. The clerks who use the old ones every morning with a cup of coffee in one hand regard the fear, and the law, as equally ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ unfounded
+- contagious || Đoạn không nói nỗi sợ lây từ người này sang người kia.
+- profitable || Không có chi tiết nào về tiền bạc.
+- unavoidable || Ngược: với họ, không có gì đáng sợ nên cũng chẳng cần có luật.
+E Họ bước vào bước ra, tay còn cầm cà phê → thấy không có gì nguy hiểm → nỗi sợ và luật cấm đều vô căn cứ → "unfounded".
+#TSP M
+P The following text is from Stephen Crane's 1893 novel Maggie: A Girl of the Streets. A very little boy stood upon a heap of gravel for the honor of Rum Alley. He was throwing stones at howling urchins from Devil's Row who were circling madly about the heap and pelting at him. His infantile countenance was livid with fury. His small body was writhing in the delivery of great, crimson oaths.
+Q Which choice best states the main purpose of the text?
++ To present a fight between children as though it were a battle over a point of honor
+- To explain how a quarrel between the children of two streets had first begun || Đoạn đưa ta vào giữa trận đánh, không nói vì sao nó bắt đầu.
+- To show that a small boy is too frightened to go on with a fight against children from another street || Cậu "livid with fury": giận dữ chứ không sợ hãi.
+- To praise the children of a poor street for the kindness that they show one another || Đây là cảnh ném đá, không có lòng tốt nào.
+E "For the honor of Rum Alley", đống sỏi như một pháo đài: trận đánh trẻ con được tả như chiến trận.
+#TSP H
+P The star cluster in Hercules was twenty-five thousand light-years away, and so, in 1974, was anyone who might live there. From the great dish at Arecibo, in Puerto Rico, astronomers sent it a message of 1,679 bits. Arranged in rows, they make a picture with a human being in it. **No reply can arrive for fifty thousand years.** The astronomers knew this as well as anybody. The dish had just been rebuilt, there were guests to be impressed, and for three minutes it was the brightest thing in our part of the galaxy.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It raises a doubt about the apparent purpose of the message, which the following sentences then resolve.
+- It criticizes the astronomers for having chosen to send their message to a place that was so far away. || Người viết không trách; câu sau nói họ biết rõ và cho lý do khác.
+- It gives the reason for which the astronomers decided to arrange the message in the form of a picture. || Dạng hình ảnh không liên quan gì tới thời gian chờ thư trả lời.
+- It admits that the message may not be understood by anyone who lives at the place to which it was sent. || Câu này nói về THỜI GIAN chờ, không nói có hiểu hay không.
+E Năm mươi nghìn năm mới có trả lời thì gửi làm gì? Câu sau đáp: để mừng chảo mới, để khách thán phục, không phải để chờ thư.
+#CTC H
+P1 Since most things in a room are at the height of an adult, a person who wants to know what a small child finds interesting has only to ask the child. We asked sixty of them, aged three, what they had looked at in our museum. They named the dinosaur, as their parents had done.
+P2 We put a camera the size of a button on the hats of thirty children of three and let them walk through a museum. What they spent their time on was mainly a grating in the floor, through which warm air came, and a guard's shoes. When we asked them afterward what they had seen, they said, "The dinosaur."
+Q Based on the texts, how would the authors of Text 2 most likely respond to the method described in Text 1?
++ They would say that the children's answers do not reveal what the children had really paid attention to.
+- They would say that sixty children were too few for the authors of Text 1 to draw any conclusion from them. || Chính họ chỉ có ba mươi em; con số không phải điều họ phản đối.
+- They would say that children who wear a camera behave in a different way from children who are only questioned. || Đó là lời có thể dùng để chê cách của HỌ, không phải cách của Text 1.
+- They would say that the parents should have been asked instead, since they remembered more than the children. || Cha mẹ cũng nói "khủng long"; Text 2 không đề nghị hỏi cha mẹ.
+E Máy quay: nhìn lưới sàn, đôi giày. Hỏi thì vẫn đáp "khủng long" → câu trả lời không cho biết trẻ thật sự chú ý tới gì.
+#CID M
+P The republic of San Marino, a small state on a mountain inside Italy, has had the same form of government since 1243. At its head are two captains, who have equal powers, so that each can stop the other. They hold office for six months and cannot be chosen again for three years. In the days after they have stepped down, any citizen may make a complaint about what they have done, and a court must hear it.
+Q According to the text, what happens in the days after the two captains leave office?
++ Citizens may bring complaints about their conduct before a court.
+- Each of the captains may put a stop to what the other has done. || Đó là quyền của họ trong lúc ĐANG giữ chức.
+- The citizens choose which of the two will serve for another term. || Họ không được chọn lại trong ba năm.
+- A court decides whether they may keep the powers that they had while in office. || Tòa nghe lời khiếu nại, không xét việc giữ quyền.
+E "In the days after they have stepped down, any citizen may make a complaint about what they have done, and a court must hear it".
+#CID H
+P Everyone knows the sort of street sign that says "Slow Children." Nobody, on reading it, has ever felt sorry for the children. A great deal of what we read would be absurd if we took it word by word, and we are not even aware of having set the absurd meaning aside. Computers are aware of nothing else. A program that was asked in the 1960s to explain the sentence "Time flies like an arrow" reported that it had five meanings, one of which was about a kind of fly that is fond of arrows.
+Q Which choice best states the main idea of the text?
++ Readers reject unlikely meanings without noticing it, as the trouble that a computer has with them shows.
+- Signs and sentences that have more than one meaning should be rewritten so that nobody can mistake them. || Đoạn không khuyên viết lại; nó nói con người hiểu đúng ngay.
+- Computers understand written sentences better than people do, because they can find all of the meanings. || Á quân: máy tìm ra đủ nghĩa, nhưng đoạn coi đó là điểm yếu: nó không bỏ được nghĩa vô lý.
+- Readers are often confused by signs whose words could be taken in more than one way by a careless person. || Ngược: "Nobody... has ever felt sorry for the children".
+E Người đọc gạt nghĩa vô lý mà không hề hay biết; máy tính thì đưa ra đủ năm nghĩa, kể cả loài ruồi thích mũi tên.
+#COT M
+P "Cavalry Crossing a Ford" is an 1865 poem by Walt Whitman that describes soldiers on horseback at a river. A student claims that the poem draws attention to individual men and not only to the army as a whole.
+Q Which quotation from "Cavalry Crossing a Ford" most effectively illustrates the claim?
++ "Behold the brown-faced men, each group, each person a picture, the negligent rest on the saddles"
+- "A line in long array where they wind betwixt green islands" || Tả cả đoàn quân như một đường dài, không có ai riêng lẻ.
+- "They take a serpentine course, their arms flash in the sun—hark to the musical clank" || Nói "they" chung; ánh vũ khí và tiếng kêu là của cả đoàn.
+- "Behold the silvery river, in it the splashing horses loitering stop to drink" || Tả con sông và những con ngựa, không tả người.
+E "Each person a picture": mỗi người là một bức tranh riêng.
+#COT H
+P A snowball that is packed by hand holds together on some winter days and falls apart on others. Most people say that the snow is "too dry" on the bad days. Physicist Mei Tanaka claims that what matters is not how much water the snow contains when it lies on the ground but whether the pressure of the hands can melt a little of it, which then freezes again and acts as a glue.
+Q Which finding, if true, would most directly support Tanaka's claim?
++ Snow that fell apart when it was packed by hand held together, without any water being added, when it was pressed much harder by a machine.
+- Snow that fell apart when it was packed by hand held together after a little water had been sprinkled on it by the researchers. || Ủng hộ cách nói thông thường: tuyết khô quá, thêm nước thì dính.
+- Snow that had been packed by hand on a warm day held together for longer than snow that had been packed by hand on a very cold day. || Hợp với cả hai: ngày ấm tuyết vừa ướt hơn vừa dễ chảy hơn.
+- Snow that lay on the ground for a week held together less well, when it was packed by hand, than snow that had fallen an hour before. || Nói về tuyết cũ và mới, không tách được lượng nước với sức ép.
+E Không thêm nước, chỉ tăng SỨC ÉP mà tuyết dính → đúng là nhờ ép chảy một ít rồi đông lại.
+#COQ H
+P A school that wished to help its weakest readers sent half of them, chosen by lot, to a summer class and tested all of them in June and in September. The September scores of those who had gone to the class were no higher than their June scores, and a member of the school board asked why money should be spent on a class that taught nothing. The teacher answered that the class had done a good deal, since ______
+T Average reading score of the weakest readers
+R Group|June|September
+R Went to the summer class|62|62
+R Stayed at home|62|54
+Q Which choice most effectively uses data from the table to complete the statement?
++ the readers who stayed at home had fallen from 62 points to 54 over the same summer.
+- the readers who went to the class had begun the summer with the same score as the others. || Cần để so sánh cho công bằng, nhưng tự nó chưa nói lớp học có ích gì.
+- the readers who went to the class had 62 points in September, just as they had had in June. || Chính là con số mà người kia dùng để chê.
+- the two groups together had an average of 62 points in June and of 58 points in September. || Gộp hai nhóm lại thì mất đi chính sự khác nhau cần nêu.
+E Không đi học thì tụt 8 điểm; đi học thì giữ nguyên → lớp học có tác dụng: nó ngăn sự sa sút.
+#INF H
+P A noria is a tall wheel that stands in a river. The current turns it, and the pots on its rim carry water up to a channel that leads to the fields. It needs no animal and no fuel. Farmers on one river in Syria used norias for more than fifteen hundred years. In the twentieth century, a dam was built above them so that the fields could have water all summer, and the river below the dam grew slow. The dam was meant to help the same farmers. Those who had counted on their wheels found that ______
+Q Which choice most logically completes the text?
++ there was no longer a current strong enough to turn them.
+- the pots could carry more water than the channels could hold. || Nước chảy chậm thì bánh xe múc ÍT hơn, không phải nhiều hơn.
+- the animals that had turned them were now needed in the fields. || Đoạn nói noria "needs no animal": chưa bao giờ có con vật nào quay nó.
+- the river had become too deep for the wheels to stand in. || Đoạn nói sông chậm lại, không nói sâu thêm.
+E Noria quay nhờ dòng chảy; đập làm sông chảy chậm → không đủ sức quay bánh xe.
+#INF H
+P The faint glow that can sometimes be seen in the west after sunset or in the east before dawn, in the shape of a leaning cone, is sunlight that falls on dust between the planets. Mohammed is said to have warned his followers not to mistake it for the dawn. The dust ought to have disappeared long ago. Its grains are always drifting inward, and within some tens of thousands of years each of them falls into the sun. The sun and the planets are more than four billion years old. That the glow can still be seen means that ______
+Q Which choice most logically completes the text?
++ new dust must be taking the place of the old.
+- the grains of dust are as old as the planets. || Mỗi hạt chỉ tồn tại vài chục nghìn năm.
+- the sun gives more light than it did long ago. || Độ sáng của mặt trời không giải thích được vì sao còn bụi.
+- the dust has stopped drifting toward the sun. || Ngược: "always drifting inward".
+E Hạt bụi nào cũng rơi vào mặt trời sau vài chục nghìn năm, mà nay vẫn còn bụi → phải có bụi mới bù vào.
+#BOU M
+P In the fairy tale, Hansel drops crumbs of bread so that he and his sister can find the way home, and the birds eat ______ programmers who put a small line at the top of a web page, which shows where a reader is and how to go back, call it a trail of bread crumbs. They must be hoping that there are no birds.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ them. The
+- them, the || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- them the || Thiếu dấu thì hai câu đủ dính liền nhau.
+- them; The || Sau dấu chấm phẩy không viết hoa chữ đầu của một từ thường.
+E "the birds eat them" kết thúc câu một; "The programmers who... call it a trail of bread crumbs" là câu mới → dấu chấm.
+#BOU H
+P Mont-Saint-Michel is an island in the bay between Normandy and Brittany for a few hours at a time. The sea there, whose tides are among the highest in ______ come in, as people like to say, at the speed of a galloping horse. That is not quite true. But it moves faster than a person can walk on wet sand, and every year somebody has to be fetched by helicopter.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ Europe, can
+- Europe can || Mệnh đề chen "whose tides are among the highest in Europe" cần dấu phẩy thứ hai để đóng.
+- Europe; can || Dấu chấm phẩy cắt chủ ngữ "The sea there" khỏi động từ "can come in".
+- Europe, and can || "and" làm câu mất động từ chính: bỏ mệnh đề chen thì còn "The sea there... and can come in".
+E Câu trần: "The sea there can come in... at the speed of a galloping horse"; mệnh đề "whose..." mở bằng dấu phẩy thì đóng bằng dấu phẩy.
+#BOU M
+P The Potala Palace, which was the winter home of the Dalai Lamas, rises thirteen stories above the city of Lhasa, and its walls are in places five meters ______ the builders, who knew that the ground there shakes, poured melted copper into the foundations in order to make them stronger. It has come through several strong earthquakes since.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ thick;
+- thick, || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- thick || Thiếu dấu thì hai câu đủ dính liền nhau.
+- thick, and, || Dấu phẩy sau "and" cắt liên từ khỏi câu mà nó dẫn vào.
+E "its walls are in places five meters thick" và "the builders... poured melted copper" là hai câu đủ → dấu chấm phẩy.
+#BOU H
+P Most people who have been hit by a tile think first of their heads and only later of the law. In ancient Rome, whoever lived in an apartment was responsible for anything that fell out of ______ was a stranger who had been hit required to show who had thrown it, or whether it had been thrown at all. The rule was hard on tenants, and it kept the streets a little safer.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ it, nor
+- it, not || "Not" không nối được hai câu đủ và không đi với trật tự đảo "was a stranger... required".
+- it; or || Trật tự đảo "was a stranger... required" cần "nor"; "or" cũng làm đảo nghĩa của câu.
+- it nor || Thiếu dấu phẩy ngăn hai câu đủ trước liên từ "nor".
+E "nor" + đảo ngữ ("was a stranger... required") nối hai câu đủ, trước nó cần dấu phẩy → "it, nor".
+#FSS M
+P A school yearbook looks as if it had been put together in a week at the end of the year. In fact the first photographs are taken in September, and the last page goes to the printer in April. By the time the finished books arrive in June, the students who made them ______ on them for most of a year, and will have stopped being able to see the mistakes.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ will have been working
+- had been working || "Arrive in June" nói về tương lai hoặc việc lặp lại, không phải quá khứ; và phải song song với "will have stopped".
+- were working || Quá khứ tiếp diễn không hợp với "By the time the finished books arrive".
+- would be working || Không có điều kiện hay lời kể ở quá khứ nào để dùng "would".
+E "By the time... arrive" + "for most of a year" và vế sau "will have stopped" → tương lai hoàn thành: "will have been working".
+#FSS H
+P The shape of the mortar in which a pharmacist used to crush roots and seeds has hardly changed since Roman times. What has changed is where it is found. It is now on the sign above the door, in gold, and the machines in the back room that do its work ______ hidden from the customers, who would rather not think of them.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ are
+- is || Chủ ngữ là "the machines" (số nhiều), không phải "the back room" hay "its work".
+- being || Sau ", and the machines..." cần một động từ được chia.
+- has been || "Has" đi với số ít; "the machines" là số nhiều.
+E Bỏ "in the back room that do its work": "the machines are hidden from the customers" → số nhiều.
+#FSS M
+P In an acrostic, the first letters of the lines of a poem spell a name or a message when they are read from top to bottom. Lewis Carroll was fond of this game. At the end of Through the Looking-Glass there is a quiet poem about a boat on a summer evening. The full name of a girl for whom he had once made up his stories ______ hidden in its twenty-one lines.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ is
+- are || Chủ ngữ là "The full name" (số ít), không phải "his stories".
+- being || Câu sẽ không có động từ chính được chia.
+- having been || Dạng "-ing" cũng không làm động từ chính của câu.
+E Bỏ "of a girl for whom he had once made up his stories": "The full name is hidden in its twenty-one lines" → số ít, hiện tại.
+#TRA M
+P Nobody likes to fill in a report card less than the teacher who has thirty of them on his table. He has known each child for months, and the card has room for eleven words. He may write that a boy "must try harder," which is true of everybody. ______ he may write that the boy explained an eclipse to the class with an orange, and then there is no room left for the grade in music.
+Q Which choice completes the text with the most logical transition?
++ Alternatively,
+- Consequently, || Viết câu này không phải kết quả của việc viết câu kia; đó là hai lựa chọn.
+- In other words, || Chuyện quả cam không phải cách nói khác của "must try harder".
+- Until then, || Không có mốc thời gian nào để chờ tới.
+E "He may write that..." rồi "he may write that...": hai khả năng để chọn một → "Alternatively".
+#TRA M
+P A meteor shower seems to come from a single point in the sky, as if somebody were standing there and throwing stones. The stones are in fact moving side by side. Railroad tracks do not meet in the distance either, although anyone who stands between them will see that they do. ______ the paths of the meteors seem to spread out from one place only because we are looking along them.
+Q Which choice completes the text with the most logical transition?
++ Similarly,
+- Nevertheless, || Câu sau không trái với chuyện đường ray; nó giống hệt.
+- Afterward, || Không có trình tự thời gian giữa đường ray và sao băng.
+- For this reason, || Đường ray không phải nguyên nhân của điều ta thấy ở sao băng; nó là hình ảnh so sánh.
+E Đường ray song song mà trông như gặp nhau; đường đi của sao băng cũng thế → "Similarly".
+#TRA H
+P A person who buys a washing machine cannot see whether it was well made, and every maker will tell him that it was. A warranty says it more convincingly. A maker who knows that his machines last for ten years can promise to repair them free of charge for ten, since the promise will cost him almost nothing. ______ a maker whose machines break down in the third year cannot afford to say the same, and his silence tells the buyer something.
+Q Which choice completes the text with the most logical transition?
++ Conversely,
+- Therefore, || Người làm máy dở không phải kết quả của người làm máy tốt; đó là trường hợp ngược lại.
+- In particular, || Câu sau không nêu chi tiết của câu trước mà nêu điều trái lại.
+- In the meantime, || Không có việc nào xảy ra trong lúc chờ việc khác; đây là hai loại nhà sản xuất khác nhau.
+E Máy tốt thì hứa được vì không tốn; ngược lại, máy dở thì không dám hứa → "Conversely".
+#SYN M
+N Britain introduced a test for new drivers in 1935.
+N From March of that year, a person could take the test if he wished.
+N From June, every new driver had to take it.
+N Officials had been afraid of a rush of candidates if everybody came at once.
+N There were no test centers, and an examiner might meet a candidate at a railway station.
+N About 63 percent of the candidates passed.
+Q The student wants to explain why the test was at first a matter of choice. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Since officials feared a rush of candidates, people could take the new test if they wished from March 1935, and not until June did every new driver have to.
+- A person who wished to take the new driving test in March 1935 could do so, whereas every new driver had to take it from June of the same year onward. || Á quân: nêu đúng hai giai đoạn, nhưng thiếu LÝ DO.
+- There were no test centers when Britain introduced its driving test in 1935, and so an examiner might have to meet a candidate at a railway station. || Giải thích vì sao gặp ở nhà ga, không phải vì sao thi tự nguyện.
+- Although officials had been afraid of a rush of candidates, about 63 percent of those who took the driving test in Britain in 1935 passed it. || Có nỗi lo nhưng ghép với tỉ lệ đỗ, hai việc không liên quan.
+E "Why... at first a matter of choice": cần lý do (sợ ùn người thi) nối với việc thi tự nguyện từ tháng 3.
+#SYN H
+N Gravitational waves are tiny changes in the size of space itself.
+N Einstein predicted them in 1916 but doubted that they could ever be measured.
+N They were first measured on September 14, 2015.
+N Two detectors, three thousand kilometers apart, recorded the same signal within seven thousandths of a second.
+N A passing truck can shake one of the detectors more than a gravitational wave does.
+N The signal came from two black holes that had joined more than a billion years ago.
+Q The student wants to explain why two detectors were needed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A passing truck can shake a detector more than a wave does, but it cannot make two detectors that are three thousand kilometers apart record the same signal.
+- Two detectors recorded the same signal within seven thousandths of a second in 2015, almost a hundred years after Einstein had predicted that such waves existed. || Kể điều đã xảy ra, không nói vì sao MỘT máy là không đủ.
+- The waves are tiny changes in the size of space itself, and Einstein, who predicted them in 1916, doubted that anyone would ever be able to measure them. || Nói việc đo khó, không nói tới hai máy.
+- The signal that the two detectors recorded came from two black holes, which had joined more than a billion years before the waves were measured for the first time. || Á quân vì có hai chữ "two", nhưng hai hố đen không phải lý do cần hai máy.
+E Một máy có thể bị xe tải làm rung; hai máy cách ba nghìn cây số cùng ghi một tín hiệu thì không thể do xe tải.

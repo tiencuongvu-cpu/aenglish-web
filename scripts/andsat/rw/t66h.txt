@@ -1,0 +1,248 @@
+#WIC H
+P A patent is a bargain: the inventor tells the world how the thing is made, and in return nobody may copy it for twenty years. A trade secret makes no bargain. The recipe for a famous drink has been locked in a safe for more than a century, and no law obliges its owner ever to open it. But no law helps him, either, if a rival tastes the drink, goes home, and works out the recipe. Such protection may last forever, and at every moment it is ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ precarious
+- temporary || Nghe hợp vì đối lại với "forever", nhưng nó KHÔNG có thời hạn; nó chỉ có thể mất bất cứ lúc nào.
+- expensive || Đoạn không nói tới chi phí giữ bí mật.
+- illegal || Giữ bí mật không phạm luật; luật chỉ không giúp khi người khác tự tìm ra.
+E Có thể kéo dài mãi, nhưng đối thủ nếm rồi tự tìm ra công thức là hết → lúc nào cũng bấp bênh → "precarious".
+#WIC H
+P The short films that advertise other films are called trailers, and nothing could trail less. They come first, and people arrive late in order to miss them. The name is a relic of the 1910s, when they were shown after the main film. Theaters soon noticed what any child could have told them: when the story is over, the audience goes home. The advertisement was moved to the front of the program, and the name, now wholly ______, went with it.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ inapt
+- obsolete || Từ "trailer" vẫn được dùng hằng ngày, nên không lỗi thời; nó chỉ không còn khớp nghĩa.
+- obscure || Ai cũng biết "trailer" là gì.
+- neglected || Cái tên đi theo đoạn phim, không bị bỏ quên.
+E "Nothing could trail less": tên nghĩa là "đi sau" mà nay chiếu trước → tên không còn hợp → "inapt".
+#WIC X
+P Medieval copyists were forbidden to speak at their work, and some of them spoke on the last page. "Now I have written the whole thing; for Christ's sake give me a drink," wrote one. Others complained of thin ink, hairy parchment, and the cold. The books over which they suffered are commentaries of great solemnity, and generations of scholars went through them without mentioning these notes, or excused them in a footnote as the lapses of tired men. It did not occur to them that the only sentence in the volume that the man had actually composed might deserve something better than ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ indulgence
+- translation || Đoạn không nói các ghi chú cần được dịch.
+- admiration || Ngược: các học giả chưa từng khâm phục chúng; "better than admiration" không khớp.
+- preservation || Á quân: các ghi chú đã được giữ lại cùng cuốn sách; điều chúng thiếu là sự quan tâm thật sự, không phải sự bảo quản.
+E Học giả hoặc lờ đi, hoặc bỏ qua cho, coi là lỗi của người mệt. Câu duy nhất do chính người ấy nghĩ ra đáng được hơn thế → "indulgence" (sự châm chước).
+K Câu dạng "deserve something better than X": X là cách mà người ta ĐÃ đối xử. Tìm lại trong đoạn: im lặng hoặc "excused them".
+#WIC X
+P "Should the city go on protecting its parks?" drew a yes from 81 percent of those who were asked. "Should the city go on forbidding new homes near its parks?" drew a yes from 44. The law in question was the same. Those who design such surveys are sometimes accused of wanting a certain answer, and some do. But there is no third wording to which an honest designer could retreat, for any sentence that describes the law must mention either the parks or the homes, or put one of them first. In this matter, neutrality is not neglected. It is ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ unavailable
+- unnecessary || Hai cách hỏi cho hai kết quả rất khác, nên trung lập vẫn đáng mong muốn.
+- undervalued || Nghĩa này gần với "neglected", điều vừa bị phủ nhận.
+- unconvincing || Á quân: không ai trong đoạn đưa ra một câu hỏi trung lập để người khác tin hay không tin; nó KHÔNG CÓ.
+E "There is no third wording to which an honest designer could retreat": không có câu nào trung lập để mà chọn → "unavailable".
+K "Not neglected. It is ___": từ cần tìm phải mạnh hơn "bị bỏ quên", tức là có muốn cũng không có.
+#WIC X
+P Psychologists who wished to study willpower gave volunteers small telephones and asked them, several times a day, whether they were resisting anything. They expected the people who did best in life to report the hardest struggles. These people reported hardly any. They did not walk home past the bakery. They had left the telephone in another room. What looks from outside like unusual strength in the face of temptation is, in those who seem to have most of it, largely a talent for ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ evasion
+- endurance || Chính điều các nhà tâm lý chờ đợi, và bị kết quả bác bỏ: họ hầu như không phải chịu đựng gì.
+- concealment || Họ không giấu chuyện mình đang vật lộn; họ thật sự ít phải vật lộn.
+- indifference || Á quân: nếu dửng dưng với bánh thì đâu cần tránh đi ngang tiệm bánh.
+E Không đi ngang tiệm bánh, để điện thoại ở phòng khác: họ TRÁNH gặp cám dỗ chứ không chống lại nó → "evasion" (né tránh).
+K Hai ví dụ ngắn ở giữa đoạn là bằng chứng duy nhất. Hỏi: hai việc ấy có điểm gì chung? Đều làm TRƯỚC khi cám dỗ xuất hiện.
+#TSP H
+P The following text is from Mark Twain's 1872 book Roughing It. My brother had just been appointed Secretary of Nevada Territory—an office of such majesty that it concentrated in itself the duties and dignities of Treasurer, Comptroller, Secretary of State, and Acting Governor in the Governor's absence. A salary of eighteen hundred dollars a year and the title of "Mr. Secretary," gave to the great position an air of wild and imposing grandeur. I was young and ignorant, and I envied my brother.
+Q Which choice best states the main purpose of the text?
++ To make gentle fun of the awe with which the narrator once regarded his brother's position
+- To express the narrator's lasting regret that he was never offered a position like his brother's || Giọng văn đùa cợt; "young and ignorant" cho thấy ông không còn thèm muốn nữa.
+- To complain that the narrator's brother was expected to do the work of four men for one salary || Nhiều chức vụ gộp lại được kể như "majesty", để đùa, không phải để than phiền.
+- To explain to readers how the government of a distant territory was organized at the time || Các chức danh được liệt kê để phóng đại, không phải để giảng giải.
+E "Such majesty", "wild and imposing grandeur" dùng cho một chức lương 1.800 đô, rồi "I was young and ignorant": ông cười chính mình hồi trẻ.
+#TSP X
+P A committee that has worked together for years rarely quarrels. Its members know one another's views, and each is spared the trouble of stating his own. When somebody proposes a thing that three of them privately think foolish, each of the three looks around the table, sees two calm faces, and concludes that he must have missed something. **The minutes will record that the decision was unanimous, and the minutes will be right.** It is for this reason that some boards now ask one member, chosen by lot, to argue against whatever has been proposed.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It points out with irony that an accurate record can hide the very doubts that have just been described.
+- It defends the committee against the charge that its members are not honest when they write the minutes. || Không ai nghi ngờ tính trung thực của biên bản; vấn đề là điều nó KHÔNG cho thấy.
+- It shows that the three members had been mistaken in thinking that the proposal was a foolish one. || Đoạn không cho biết đề xuất có ngớ ngẩn thật không; "right" nói về biên bản, không nói về quyết định.
+- It presents the agreement of the members as proof that years of working together lead to good decisions. || Ngược hẳn: câu cuối nêu cách chống lại chính sự đồng thuận kiểu này.
+E Ba người đều nghĩ là dở nhưng không ai nói → bỏ phiếu thuận hết. Biên bản ghi "nhất trí" là đúng sự thật, mà lại che mất sự nghi ngờ.
+K "The minutes will be right" nghe như lời khen. Hỏi: đúng về CÁI GÌ? Đúng về lá phiếu, không đúng về ý nghĩ. Đó là chỗ mỉa mai.
+#CTC X
+P1 In the 1920s and 1930s, arches and columns from ruined French monasteries were bought by Americans, shipped across the Atlantic, and put together again in New York. It is fashionable to be sad about this. But one of these cloisters had been used as a drying room for laundry, and the stones of another held up a farmer's grapes. They are now whole, dry, and seen by thousands. I cannot regret a rescue.
+P2 A cloister is a square of covered walks around a garden, and it was built so that a monk, going from his bed to the church seven times a day, would pass the same twelve columns in the sun and in the snow. I have admired the columns in New York. They are beautifully kept. Nobody there is on his way to anything. I do not say that they ought to have been left to the grapes; I say only that what was carried over the sea was the stones.
+Q Based on the texts, how would the author of Text 2 most likely respond to the use of the word "rescue" in Text 1?
++ By allowing that the stones were saved while denying that the cloister itself was
+- By arguing that the stones would have been saved even if they had been left where they were || Tác giả 2 nói rõ không cho là nên để chúng cho giàn nho.
+- By objecting that the columns have been damaged by the way in which they are kept in New York || Ngược: "They are beautifully kept".
+- By granting that the cloister was saved while regretting that so few monks are able to visit it || Á quân: có tiếc nuối, nhưng tác giả 2 không nhận rằng "cloister" đã được cứu; với tác giả, nó là một lối đi có người dùng, không phải đống đá.
+E "What was carried over the sea was the stones": đá thì cứu được; còn cloister, nơi người tu sĩ đi qua mỗi ngày, thì không mang theo được.
+K Tác giả 2 dùng một ĐỊNH NGHĨA khác về "cloister". Đáp án đúng phải tách "the stones" khỏi "the cloister".
+#CID H
+P Tikal, a great city of the Maya, stood in a forest that has no river and no lake, and where hardly any rain falls for four months of the year. Its people paved their squares so that they sloped toward large basins, which caught the rain. In one of these basins, diggers have found a layer of sand mixed with crystals of zeolite, a mineral that holds back bacteria and poisonous metals. Neither is found in the ground at Tikal. The nearest place where the two occur together is about thirty kilometers away, and there the water is known for being clear and sweet.
+Q According to the text, what suggests that the zeolite in the basin had been put there by people?
++ It does not occur naturally in the ground on which the city stood.
+- It was found in a layer that lay deeper than the rest of the sand. || Zeolite và cát nằm CHUNG một lớp; đoạn không nói tới độ sâu.
+- It is known to hold back bacteria and metals that are poisonous. || Cho biết nó có ích gì, không chứng minh là người mang tới; tự nhiên đưa tới thì nó vẫn lọc.
+- It had been carried into the basin by rain that fell on the squares. || Nếu mưa mang tới thì không phải do người đặt vào, và quanh đó cũng không có.
+E "Neither is found in the ground at Tikal"; chỗ gần nhất cách ba mươi cây số → phải có người chở tới.
+#CID X
+P In 1520 Magellan's crew saw men on the shore of Patagonia who were so tall, one of them wrote, that the sailors reached only to their waists. For two hundred and fifty years maps marked the place as a land of giants, and each ship that called there confirmed it. Then an officer came ashore with a measuring stick. The people were indeed tall, about six feet on average, and they wore high fur cloaks. They were met by sailors who stood, on average, five feet four. The sailors had seen what they expected to see, but they had not seen it where there was nothing at all.
+Q Which choice best states the main idea of the text?
++ The giants of Patagonia were an exaggeration that grew from a real difference in height and from expectation.
+- The giants of Patagonia were invented by a member of Magellan's crew and were believed in because no one went to look. || Ngược: tàu nào ghé qua cũng "confirmed it"; và có một khác biệt thật.
+- The people of Patagonia were thought to be giants because of their cloaks, which hid how tall they really were. || Á quân: áo choàng góp phần, nhưng họ cao thật, và đoạn còn nhấn vào sự chờ đợi của thủy thủ.
+- The people of Patagonia were no taller than the sailors, as an officer with a measuring stick was the first to show. || Viên sĩ quan đo được họ cao hơn: sáu feet so với năm feet bốn.
+E Hai phần: có khác biệt thật (sáu feet với năm feet bốn) và có sự chờ đợi ("what they expected to see") → phóng đại từ một điều có thật.
+K Câu cuối có "but": nhận ra lỗi của thủy thủ RỒI nói lỗi ấy không phải từ hư không. Đáp án phải giữ cả hai vế.
+#COT X
+P On the cold, high plain around Lake Titicaca, the people of Tiwanaku grew potatoes on long raised beds with water standing in the ditches between them. Most scholars suppose that the ditches were dug to bring water to the roots. Archaeologist Lucía Mamani claims that their chief use was another one: water that has been warmed by the sun all day gives off heat at night and protects the plants from frost.
+Q Which finding, if true, would most directly support Mamani's claim?
++ Raised beds and flat fields that were watered equally gave the same harvest in a year without frost, but after a frost the raised beds gave five times as much.
+- Raised beds gave a larger harvest than flat fields did in dry years, whereas in rainy years there was no difference between the two kinds of field. || Khác biệt khi KHÔ hạn cho thấy mương có ích vì nước: đúng với cách giải thích bị bác.
+- Raised beds whose ditches were kept full of water gave a larger harvest than raised beds whose ditches had been allowed to dry out. || Mương đầy thì vừa có nước cho rễ vừa giữ nhiệt, nên hợp với cả hai cách giải thích.
+- Raised beds were found near the lake, where nights are warmer, as well as on higher ground, where there is frost in every month of the year. || Có ở cả hai nơi thì không cho biết mương dùng để làm gì.
+E Cho hai loại ruộng ĐỦ NƯỚC NHƯ NHAU để loại lợi ích về nước; chỉ khi có sương giá mới khác nhau → lợi ích chính là giữ ấm.
+K "Watered equally" là chi tiết quyết định: nó giữ yên cách giải thích kia để chỉ còn lại cách giải thích cần kiểm tra.
+#COT H
+P "Is My Team Ploughing" is an 1896 poem by A. E. Housman in which a dead man puts questions to a friend who is still alive. A student claims that the friend, while answering, warns the dead man away from a truth that would hurt him.
+Q Which quotation from "Is My Team Ploughing" most effectively illustrates the claim?
++ "Yes, lad, I lie easy, / I lie as lads would choose; / I cheer a dead man's sweetheart, / Never ask me whose."
+- "Ay, the horses trample, / The harness jingles now; / No change though you lie under / The land you used to plough." || Trả lời thẳng về bầy ngựa, không giấu điều gì.
+- "Ay, she lies down lightly, / She lies not down to weep: / Your girl is well contented. / Be still, my lad, and sleep." || Á quân: bảo người chết ngủ yên, nhưng đó là lời trấn an, chưa phải lời cảnh báo đừng hỏi tới một sự thật cụ thể.
+- "Is my girl happy, / That I thought hard to leave, / And has she tired of weeping / As she lies down at eve?" || Đây là câu hỏi của người chết, không phải câu trả lời của người bạn.
+E "I cheer a dead man's sweetheart, / Never ask me whose": có một sự thật (chính người yêu của anh ta) và lời ngăn không cho hỏi.
+#COQ X
+P Citizens of a town voted on whether to build a new swimming pool. The next day, a newspaper printed a map on which one district was colored green and four were colored red, and many readers supposed that the plan had been defeated or that the votes had been miscounted. It had passed, and the count was correct. Nothing about the map was false either. The plan could lose in four districts out of five and still win in the town, since ______
+T Votes on the Swimming Pool
+R District|Yes|No
+R North|900|300
+R East|240|260
+R South|210|290
+R West|230|270
+R Center|245|255
+Q Which choice most effectively uses data from the table to complete the statement?
++ in North there were 600 more votes for it than against it, and in the other four districts together only 150 more against it than for it.
+- in North 900 people voted for it, which was a larger number than voted for it in any of the four districts in which it was defeated. || Đúng, nhưng chưa so với TỔNG thua ở bốn khu kia nên chưa giải thích được vì sao thắng chung cuộc.
+- in Center it was defeated by only 10 votes, and in East by only 20, so the result in those two districts might easily have been different. || Nói về điều có thể đã xảy ra; kế hoạch thắng mà không cần hai khu ấy đổi màu.
+- in North 1,200 people voted, whereas in each of the other four districts 500 people did, so North had more voters than any other district. || Á quân: North đông hơn, nhưng đông người mà chia đều phiếu thì cũng không thắng; cần chênh lệch PHIẾU THUẬN.
+E Thắng ở North: 900 − 300 = 600. Thua ở bốn khu: 20 + 80 + 40 + 10 = 150. Lấy 600 bù 150 còn dư → thắng toàn thị trấn.
+K Bản đồ đếm KHU, cuộc bỏ phiếu đếm NGƯỜI. Đáp án đúng phải cộng số phiếu chênh của tất cả các khu.
+#INF H
+P In a silent film, what the characters say appears on a card between two pictures. A studio in Berlin that wished to sell a film in Brazil had only to take out the German cards and put in Portuguese ones, which was a day's work, and audiences in the two countries wept at the same face. When the actors began to speak, in the late 1920s, studios at first made some films three or four times over, with a different set of actors for each language. They did so because sound had made it impossible to ______
+Q Which choice most logically completes the text?
++ prepare a film for another country by changing a few cards.
+- find actors whose faces were known in more than one country. || Khán giả vẫn có thể nhận ra một gương mặt; cái khó là tiếng nói.
+- sell a film in a country where its language was not spoken. || Ngược: họ quay lại nhiều bản chính là để vẫn bán được.
+- tell a story that audiences in two countries would understand. || Câu chuyện vẫn hiểu được khi quay lại bằng tiếng khác.
+E Thời câm: đổi thẻ chữ là xong. Có tiếng nói rồi thì cách ấy không còn dùng được → phải quay lại cả phim.
+#INF X
+P For centuries the small white shells called cowries were used as money in Bengal and in much of West Africa. They came from the Maldives, where anyone could gather a basketful in a morning. In the islands themselves a cowrie bought almost nothing, and ships carried them away as ballast, the weight that keeps a hull steady. In Bengal a few thousand bought a cow. Farther on, among people who had never seen the sea, they bought more still. The shell was pretty and lasted well, but it was pretty in the Maldives too. What made it money elsewhere must have been, in part, that ______
+Q Which choice most logically completes the text?
++ those who used it could not simply pick it up.
+- those who used it did not know where it came from. || Á quân: có người chưa từng thấy biển, nhưng giá trị đến từ việc KHÔNG TỰ LẤY được, chứ không phải từ sự thiếu hiểu biết.
+- it was more beautiful than the goods that it could buy. || Đẹp thì ở Maldives cũng đẹp, mà ở đó không mua được gì.
+- it weighed so little that a ship could carry a great many. || Ngược: vỏ ốc được chở làm vật NẶNG dằn tàu.
+E Cùng một vỏ ốc: nơi nhặt được thì vô giá trị, càng xa biển càng đắt → nó là tiền vì người dùng không tự nhặt được.
+K Đoạn đã loại sẵn hai lý do ("pretty", "lasted well") bằng câu "pretty in the Maldives too". Tìm thứ KHÁC nhau giữa Maldives và nơi khác.
+#BOU H
+P The kingdom of Aksum, in what is now Ethiopia, was one of the few ancient states that struck coins in gold as well as bronze. Its kings had their own faces stamped on ______ on many of them, the words, in Greek, "May this please the people." Few rulers have put a wish of that kind on their money.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ them and,
+- them and— || Phần chen "on many of them" được đóng bằng dấu phẩy, nên phải mở bằng dấu phẩy, không mở bằng gạch ngang.
+- them; and, || Phần sau không có động từ chính nên không đứng sau dấu chấm phẩy được.
+- them and || Cũng thiếu dấu phẩy mở cho phần chen "on many of them".
+E "stamped their own faces and, on many of them, the words...": "on many of them" là phần chen → cần dấu phẩy ở cả hai đầu.
+#BOU H
+P Early film was made of a material that burned fiercely, even under water, and it ran within a few inches of a lamp that was hot enough to light a cigar. Theaters therefore put the projectionist in a small room with iron ______ over the windows through which the light passed would fall by themselves in a fire. They protected the audience. The projectionist was on the other side.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ walls, and shutters
+- walls and, shutters || Dấu phẩy đứng sau "and" thay vì trước nó.
+- walls, shutters || Hai câu đủ nối chỉ bằng dấu phẩy.
+- walls and shutters || Thiếu dấu phẩy thì "iron walls and shutters" đọc liền một cụm, rồi "would fall" mất chủ ngữ.
+E "Theaters put the projectionist in a small room with iron walls" và "shutters... would fall by themselves" là hai câu đủ → ", and".
+#BOU X
+P Mongol messengers of the thirteenth century could cover three hundred kilometers in a day. They rode from one post station to the next, and at each a fresh horse stood ready with its saddle on. What held the empire together, a historian has remarked, was not the courage of its ______ of its stablemen.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ horsemen but the punctuality
+- horsemen; but the punctuality || "not X but Y" là một cặp; dấu chấm phẩy cắt đôi cặp ấy và phần sau không phải câu đủ.
+- horsemen, it was the punctuality || Hai câu đủ nối chỉ bằng dấu phẩy; đã có "was not" thì phải theo bằng "but".
+- horsemen, but, the punctuality || Dấu phẩy sau "but" cắt liên từ khỏi vế nó dẫn vào.
+E "was not the courage of its horsemen but the punctuality of its stablemen": cặp "not... but..." nối hai danh từ ngang hàng, không cần dấu.
+K Phần chen "a historian has remarked" đã có đủ hai dấu phẩy. Sau đó chỉ còn một khuôn: was not X but Y.
+#BOU X
+P For years, viewers who turned on a television before breakfast saw no program but a card covered with circles, lines, and, in the most famous version, the head of an American Indian in feathers. It was not decoration. An engineer could see at a glance whether the circles were ______ lines were sharp, and whether the feathers, which had been drawn in several exact shades of gray, could be told apart.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ round, whether the
+- round; whether the || Dấu chấm phẩy tách các vế trong khi vế cuối được ngăn bằng dấu phẩy (", and whether"), nên không đồng bộ; phần sau cũng không phải câu đủ.
+- round whether the || Thiếu dấu phẩy ngăn vế một với vế hai trong chuỗi ba vế.
+- round, the || Thiếu "whether" thì "the lines were sharp" thành một câu đủ chen vào, phá khuôn ba vế.
+E Chuỗi ba vế cùng khuôn: "whether the circles were round, whether the lines were sharp, and whether the feathers... could be told apart".
+K Đọc tới ", and whether" mới biết đây là chuỗi ba vế. Các vế phải cùng bắt đầu bằng "whether" và cùng ngăn bằng dấu phẩy.
+#FSS H
+P Most of the first castles that the Normans built in England after 1066 were not of stone. A motte, which is a steep mound of earth, was thrown up by the people of the village, and a wooden tower was built on top of it. The work went quickly, and a castle of this sort could be ready within a few weeks. Stone walls, which are what most visitors now come to see, ______ only later, when the earth had had time to settle.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ were added
+- was added || Chủ ngữ là "Stone walls" (số nhiều).
+- adding || Câu sẽ không có động từ chính được chia.
+- have been added || Hiện tại hoàn thành không hợp với "only later, when the earth had had time to settle" trong quá khứ.
+E Bỏ mệnh đề chen "which are what most visitors now come to see": "Stone walls were added only later" → số nhiều, quá khứ, bị động.
+#FSS X
+P Ancient books were rolls, and a reader who wanted a line near the end had to unwind the whole. The codex, which is the book with pages that we know, could be opened anywhere. Early Christians took to it at once and other readers only slowly. Having grown up with rolls, ______ The change took three hundred years, which ought to comfort anyone who still prefers paper to a screen.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ scholars regarded the codex as a thing for notes and accounts.
+- the codex seemed to scholars to be a thing for notes and accounts. || Cụm mở đầu sẽ tả "the codex": quyển sách lớn lên cùng các cuộn giấy.
+- scholars' opinion was that the codex was for notes and accounts. || Á quân: có chữ "scholars'" nhưng danh từ chính là "opinion"; ý kiến không "lớn lên" được.
+- it was for notes and accounts that scholars thought the codex fit. || Sau dấu phẩy là "it" giả, không phải người đã lớn lên với cuộn giấy.
+E "Having grown up with rolls" tả NGƯỜI → chủ ngữ ngay sau dấu phẩy phải là "scholars".
+K Từ sở hữu "scholars'" là bẫy: nó chỉ bổ nghĩa cho "opinion". Hỏi "ai đã lớn lên?" rồi kiểm danh từ CHÍNH sau dấu phẩy.
+#FSS H
+P In the 1840s, six newspapers in New York grew tired of paying for the same telegram six times. They agreed to hire one reporter between them and to share whatever he sent. Since the papers held quite different opinions, he had to write in such a way that none of them ______ to what he said. Some historians trace the dry, factual style of modern news to this arrangement.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ would object
+- will object || Câu chuyện ở quá khứ ("had to write"), nên "will" phải lùi thành "would".
+- objecting || Sau "that none of them" cần động từ được chia.
+- would have objected || Nói về điều đã không xảy ra trong quá khứ; ở đây là điều anh ta phải phòng trước mỗi lần viết.
+E "had to write in such a way that none of them would object": mục đích nhìn từ quá khứ về phía trước → "would object".
+#TRA H
+P A newsboy of 1890 did not work for the newspaper. He bought a hundred copies each morning with his own money and sold them one by one in the street. What he had not sold by evening, he could not give back. ______ it was he, and not the publisher, who lost when the news was dull, and nobody had a better reason to shout the headline a little louder than the facts allowed.
+Q Which choice completes the text with the most logical transition?
++ In effect, then,
+- Even then, || Câu sau không nói điều trái với mong đợi; nó rút ra hệ quả của việc không được trả báo.
+- In his absence, || Cậu bé không vắng mặt trong chuyện này.
+- At the very least, || Câu sau không nêu mức tối thiểu của điều gì.
+E Tự bỏ tiền mua, bán ế không được trả lại → thực chất người chịu rủi ro là cậu bé → "In effect, then".
+#TRA X
+P When the Great Depression emptied the theaters, many owners began to show two films for the price of one. Studios disliked the custom, which obliged them to turn out a great many short, cheap pictures to fill the second half of the program, and critics hardly ever reviewed these. Nobody was watching them closely. ______ nobody was there to object when a young director lit a scene strangely or let a story end badly, and several of the cheap pictures are now studied more than the films that they accompanied.
+Q Which choice completes the text with the most logical transition?
++ But then,
+- Nor, for that matter, || Cần đảo ngữ sau "Nor", và câu sau đã có "nobody" nên thành phủ định hai lần.
+- All the more, || Cụm này cần đi với một so sánh; câu sau không nói "càng" gì hơn.
+- As a rule, || Á quân: nghe trôi chảy, nhưng câu sau không nêu thói quen chung; nó cho thấy mặt LỢI của chính điều vừa bị coi là bất lợi.
+E Không ai để ý (nghe như điều dở); nhưng mặt khác, không ai để ý thì cũng không ai cấm đoán → "But then" (mà nghĩ lại thì).
+K "Nobody was watching... nobody was there to object": cùng một sự việc, nhìn từ mặt thiệt rồi mặt lợi. Từ nối phải xoay hướng nhìn, không thêm ý mới.
+#TRA H
+P The daily dramas that American radio began to broadcast in the 1930s were paid for by companies that made soap. The companies wished to reach women who were at home during the day, and they wanted them to come back. A story that ended on Friday might lose its listeners by Monday. ______ the stories did not end, and some of them went on, with the same families and new disasters, for more than fifty years.
+Q Which choice completes the text with the most logical transition?
++ Hence
+- Still, || Truyện không kết thúc là điều hợp lý khi sợ mất người nghe, không trái với nó.
+- Conversely, || Câu sau không đảo ngược tình huống; nó kể cách giải quyết.
+- At first, || Không có giai đoạn sau nào đối lại với "lúc đầu".
+E Truyện kết thúc thì mất người nghe → bởi thế truyện không kết thúc → "Hence".
+#SYN H
+N Before 1886, type for newspapers was set by hand, one letter at a time.
+N The letters had to be put back in their boxes after the printing.
+N In 1886 the linotype machine was first used by the New York Tribune.
+N An operator pressed keys, and the machine cast a whole line of type in hot metal.
+N After the printing, the lines were melted down and the metal was used again.
+N One operator could do the work of about five men who set type by hand.
+Q The student wants to explain how the linotype saved labor after a newspaper had been printed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Letters that had been set by hand had to be put back in their boxes one by one, whereas the lines that the linotype cast were simply melted down.
+- An operator of the linotype pressed keys to cast a whole line at once and could do the work of about five men who set each letter by hand. || Á quân: có tiết kiệm công, nhưng là lúc XẾP chữ, trước khi in; đề hỏi SAU khi in.
+- The linotype, which was first used by the New York Tribune in 1886, cast each line in hot metal, and the metal could be used again after the printing. || Nói tiết kiệm KIM LOẠI, không so công sức với cách cũ.
+- Before 1886 the type for a newspaper was set by hand, one letter at a time, and the letters were used again after the newspaper had been printed. || Chỉ nói cách cũ, không nhắc tới máy linotype.
+E "After a newspaper had been printed": cách cũ phải xếp từng chữ vào hộp; cách mới chỉ việc nấu chảy.
+#SYN X
+N In 2016 the roads of the Faroe Islands had not been photographed for Google Street View.
+N Durita Andreassen, who worked for the tourist office, fixed cameras to the backs of five sheep.
+N The sheep wandered where they liked, and the pictures were put on the Internet.
+N There are more sheep than people on the islands.
+N Newspapers in many countries reported on "Sheep View."
+N Within a few months Google sent the islands cameras of its own, for use on cars, bicycles, and sheep.
+Q The student wants to argue that Sheep View succeeded as publicity and not as a map. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Five sheep that wandered where they liked could hardly have recorded the roads, but the newspapers of many countries wrote about them, and Google soon sent its own cameras.
+- Because there are more sheep than people on the islands, Andreassen was able to photograph roads that Google had not, and the pictures were put on the Internet. || Ngược: câu này khen Sheep View như một BẢN ĐỒ.
+- Andreassen fixed cameras to the backs of five sheep because the roads of the islands had not been photographed for Street View, and Google then sent cameras of its own. || Á quân: có nguyên nhân và kết quả nhưng không nói vì sao nó KHÔNG thành bản đồ, cũng không nhắc tới báo chí.
+- Newspapers in many countries reported on Sheep View, in which pictures that had been taken by cameras on the backs of five sheep were put on the Internet. || Có phần quảng bá, thiếu phần "not as a map" và thiếu kết quả.
+E Cần hai vế: không thành bản đồ (năm con cừu đi đâu tùy thích) và thành công về quảng bá (báo nhiều nước, Google gửi máy quay tới).
+K "X and not Y" đòi bằng chứng cho CẢ HAI vế. Đáp án chỉ có vế quảng bá, dù đúng, vẫn thiếu một nửa.

@@ -1,0 +1,53 @@
+@g09.1 67c304
+S Chủ ngữ: "THE NUMBER of languages". Con số ấy đã tăng.
+S The number of luôn số ít. "Since the 1980s" cần hiện tại hoàn thành.
+S Has grown: đáp án C.
+A Have hợp với languages. Đáp án á quân.
+B Are grown sai cả số lẫn nghĩa.
+D Having không chia, câu thiếu động từ.
+M THE number = số ít. A number of = nhiều, số nhiều. Chỉ khác một chữ đầu.
+
+@g09.2 64913e
+S "NEITHER the original manuscript NOR the two COPIES": động từ theo phần đứng GẦN nó.
+S Gần nhất là copies, số nhiều.
+S Contain: đáp án D.
+A Containing không chia.
+B Contains theo manuscript hoặc sister. Đáp án á quân vì sister đứng sát chỗ trống.
+C Has contained là số ít.
+M Neither A nor B, either A or B: chia theo B. Rồi gạch tiếp cụm bổ nghĩa của B ("made by the author's sister").
+
+@g09.3 f084eb
+S Chủ ngữ: "EACH". Gạch "of the instruments that the ensemble uses on tour".
+S Each là số ít.
+S Has been rebuilt: đáp án B.
+A Were là số nhiều.
+C Are là số nhiều.
+D Have been là số nhiều, hợp với instruments. Đáp án á quân vì thì hoàn thành nghe hợp.
+M Each, every, either, neither, one: số ít, dù sau of là cả trăm thứ.
+
+@g09.4 80994d
+S Chủ ngữ: "The CURATOR". Cụm "TOGETHER WITH four conservators and..." nằm giữa hai phẩy.
+S Nó chỉ đi kèm, không cộng vào chủ ngữ. Curator số ít.
+S Plans: đáp án A.
+B Planning không chia.
+C Have planned là số nhiều.
+D Plan là số nhiều, như thể cả nhóm là chủ ngữ. Đáp án á quân, đúng theo nghĩa nhưng sai ngữ pháp.
+M Chỉ có AND mới cộng người vào chủ ngữ. Together with, along with, as well as thì không.
+
+@g09.5 6a0cc5
+S "One of the few choreographers WHO ___ THEIR dances". Who thay cho choreographers.
+S Chữ their xác nhận: số nhiều.
+S Develop: đáp án D.
+A Develops theo one hoặc she. Đáp án á quân.
+B Is developing cũng là số ít.
+C Has developed cũng là số ít.
+M One of the X who + động từ SỐ NHIỀU: cả nhóm đều làm vậy. Nhìn đại từ phía sau (their hay her) để chắc.
+
+@g09.6 d45ffd
+S "NOT ONLY the shape... BUT ALSO the ARRANGEMENT of the veins within them".
+S Động từ theo phần sau but also: the arrangement, số ít.
+S Matters: đáp án A.
+B Mattering không chia.
+C Have mattered là số nhiều.
+D Matter theo veins hay them, mà chúng nằm sau of. Đáp án á quân.
+M Not only A but also B chia theo B, như neither nor. Rồi gạch cụm of sau B.

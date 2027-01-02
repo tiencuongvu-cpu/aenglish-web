@@ -1,0 +1,35 @@
+@g02.1 02a8e1
+S Gạch cụm "of the bells hanging in the cathedral's three towers".
+S Còn lại: "The OLDEST ___ cast in 1411". Chiếc cổ nhất là MỘT chiếc.
+S Số ít, quá khứ: was, đáp án D.
+A Are sai cả số lẫn thì, vì có mốc 1411.
+B Were đúng thì nhưng là số nhiều, hợp với bells hay towers. Đáp án á quân.
+C Have been là số nhiều, lại không đi với một năm đã qua.
+M Chủ ngữ không bao giờ nằm sau of. The oldest of the bells = một chiếc chuông.
+
+@g02.2 c60a9b
+S Chủ ngữ: "A SET of nineteen letters". Một bộ, số ít.
+S "Exchanged by the two astronomers..." chỉ bổ nghĩa cho letters, chưa phải động từ chính.
+S Cần động từ chia, số ít: reveals, đáp án B.
+A Revealing không chia, câu thành một cụm danh từ dài.
+C To reveal cũng không chia.
+D Reveal là số nhiều, hợp với letters hay astronomers. Đáp án á quân.
+M Exchanged trông như quá khứ đơn. Hỏi: thư có tự trao đổi không? Không, chúng ĐƯỢC trao đổi, nên đó là V3 bổ nghĩa.
+
+@g02.3 5e762e
+S Chủ ngữ là cả cụm "WHAT historians of the canal have only recently begun to appreciate".
+S Mệnh đề what được tính là số ít: điều mà họ vừa nhận ra.
+S Is: đáp án A.
+B Being không phải động từ chia.
+C Are bị kéo theo workers ở phía sau. Nhưng động từ theo chủ ngữ đứng TRƯỚC. Đáp án á quân.
+D Having been cũng không phải động từ chia.
+M What + mệnh đề làm chủ ngữ: đọc thành "the thing that...", động từ số ít.
+
+@g02.4 f13338
+S Câu mở bằng "IN the shallow lakes left behind by the retreating glacier": cụm chỉ nơi, chưa phải chủ ngữ.
+S Chủ ngữ đứng sau chỗ trống: "A SPECIES of shrimp", số ít.
+S Lives: đáp án C.
+A Living không chia, câu thiếu động từ.
+B Have lived là số nhiều.
+D Live hợp với lakes. Đáp án á quân vì lakes là danh từ số nhiều đứng trước.
+M Lật câu cho xuôi: A species of shrimp lives in the lakes. Câu mở bằng in, on, among thì nghĩ ngay tới đảo ngữ.

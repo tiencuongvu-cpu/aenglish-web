@@ -1,0 +1,44 @@
+@g15.1 8819ff
+S Danh sách sau learned: "TO GRIND the pigments, TO STRETCH the canvas, and ___".
+S Mục ba phải cùng dạng to V.
+S To clean: đáp án B.
+A She cleaned chen một câu vào danh sách.
+C The cleaning of là danh từ.
+D Cleaning là V-ing. Đáp án á quân vì đứng riêng thì nghe ổn.
+M Gạch chân mục một và mục hai, rồi chép đúng dạng cho mục ba.
+
+@g15.2 867292
+S So cái gì? "The WINGS of the common swift are longer... than ___".
+S Phải so cánh với cánh. Wings số nhiều nên thay bằng those.
+S Those of most other birds its size: đáp án A.
+B So cánh với con chim. Đáp án á quân vì nói hằng ngày vẫn vậy.
+C Cũng so với con chim.
+D That thay cho danh từ số ít.
+M Than, as, like, unlike: hai bên cùng loại. That of cho số ít, those of cho số nhiều.
+
+@g15.3 5a38c7
+S "The safety board RECOMMENDED that every ferry ___": lời đề nghị.
+S Sau recommend that dùng nguyên mẫu, không thêm s.
+S Carry: đáp án D.
+A Carries chia theo every ferry như câu thường. Đáp án á quân.
+B Carried kể việc đã xảy ra.
+C Will carry không dùng trong lời đề nghị.
+M Recommend, suggest, insist, demand, require + that + S + V nguyên mẫu. Vế sau "crews practice" cùng dạng.
+
+@g15.4 cf9c0e
+S "Of the TWO routes": chỉ so hai con đường.
+S So hai thứ dùng so sánh HƠN. Short là từ ngắn, thêm -er.
+S The shorter: đáp án C.
+A More short sai dạng.
+B Shortest dùng từ ba thứ trở lên. Đáp án á quân.
+D Short không có so sánh.
+M Of the two: the -er. Of the three trở lên: the -est. Vế sau "the MORE dangerous" cũng là so sánh hơn.
+
+@g15.5 2731eb
+S Khung: "less FOR the speed of her playing than ___".
+S Hai vế phải cùng cấu trúc, tức là cũng bắt đầu bằng for.
+S For the clarity with which...: đáp án C.
+A Shaping là V-ing, không có for.
+B Because + câu, khác hẳn for + danh từ.
+D Đúng danh từ nhưng thiếu for. Đáp án á quân.
+M Less X than Y, not X but Y, both X and Y: nhìn CHỮ ngay sau less, chữ ngay sau than phải giống vậy.

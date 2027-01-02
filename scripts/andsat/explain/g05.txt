@@ -1,0 +1,53 @@
+@g05.1 fe7170
+S Trước chỗ trống: "The recipe... CALLS for just three ingredients". Đủ câu.
+S Sau đó: barley, water, and honey, ba thứ vừa hứa.
+S Câu đủ + danh sách: hai chấm, đáp án A.
+B Chấm câu thì sau đó chỉ còn ba danh từ trơ trọi.
+C Thiếu dấu báo danh sách.
+D Chấm phẩy cần câu đủ ở bên phải. Đáp án á quân.
+M Thấy số đếm (three ingredients, two reasons) rồi tới đúng chừng ấy thứ: dấu hai chấm.
+
+@g05.2 6dbdf7
+S Trước chỗ trống: gió mang theo "SOMETHING the soils of the Amazon badly need". Đủ câu, và gợi câu hỏi là thứ gì.
+S Sau đó chỉ một từ trả lời: phosphorus.
+S Hai chấm dẫn câu trả lời: đáp án B.
+A Need phosphorus nghe xuôi, nhưng khi ấy something không còn được giải thích và câu hỏng. Đáp án á quân.
+C Which cần động từ theo sau.
+D Sau chấm phẩy phải là câu, một từ thì không đủ.
+M Sau hai chấm có thể là MỘT từ, một danh sách, hay cả câu. Điều bắt buộc nằm ở phía trước: phải đủ câu.
+
+@g05.3 769c7c
+S Trước chỗ trống: "The gallery owner had ONE RULE for new employees". Đủ câu.
+S Sau đó là chính quy tắc: "HANG nothing that you would not want to look at for a year". Một câu mệnh lệnh, cũng đủ câu.
+S Câu sau nói rõ quy tắc: hai chấm, đáp án C.
+A That biến phần sau thành lời tả nhân viên, đổi hẳn nghĩa.
+B Không dấu thì hai câu dính nhau.
+D Chỉ có phẩy là comma splice. Đáp án á quân vì câu mệnh lệnh không có chủ ngữ nên khó nhận ra là câu đủ.
+M Câu mệnh lệnh (hang, stop, remember) là câu ĐỦ, chủ ngữ you được hiểu ngầm.
+
+@g05.4 e6b297
+S Câu đảo: "AMONG the items that... WERE peppercorns, a copper ladle, and a set of bone dice".
+S Trước were chưa có câu đủ, nên không được đặt hai chấm sau were.
+S Danh sách ba thứ đơn giản, ngăn bằng phẩy: đáp án D.
+A Trộn chấm phẩy với phẩy trong một danh sách.
+B Hai chấm sau and là sai.
+C Hai chấm ngay sau were, trong khi bên trái chưa đủ câu. Đáp án á quân vì theo sau đúng là danh sách.
+M Không đặt hai chấm giữa động từ to be và phần sau nó. Kiểm: che phần sau đi, bên trái có đứng một mình được không?
+
+@g05.5 2b50e6
+S Câu một: họ "EXPECTED the glacier to have thinned by a meter or two since their last visit".
+S Câu hai: "what they found WAS a drop of eleven". Chủ ngữ là what they found.
+S Hai câu đủ: chấm phẩy, đáp án D.
+A Which what they found sai cấu trúc.
+B Chỉ có phẩy là comma splice. Đáp án á quân.
+C Thêm which sau gạch ngang cũng hỏng như trên.
+M What they found là chủ ngữ, không phải phần nối thêm của câu trước. Mệnh đề what + động từ = có câu mới.
+
+@g05.6 5127ad
+S Trước chỗ trống: "ONLY ONE bird in the region builds a nest that swings in the wind". Đủ câu.
+S Sau đó là tên con chim ấy: "the village weaver, whose...". Chỉ là cụm danh từ.
+S Gạch ngang dẫn lời làm rõ: đáp án C.
+A Thiếu dấu thì wind dính vào the village weaver.
+B Phẩy tách swings khỏi in the wind, lại thiếu dấu ở cuối.
+D Chấm phẩy cần câu đủ bên phải, mà whose woven chambers hang chỉ nằm trong mệnh đề phụ. Đáp án á quân.
+M Một gạch ngang làm được việc của hai chấm: câu đủ bên trái, lời giải thích bên phải.

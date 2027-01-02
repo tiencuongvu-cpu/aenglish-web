@@ -21,7 +21,6 @@ import {
   FX_SUBMISSIONS,
 } from "./fixtures";
 import { C1, C2, C3 } from "./fixtures";
-import { formView } from "@/lib/assessment-entries";
 import { demoFees } from "./fees";
 import { boardName, computePoints, percentFor } from "@/lib/points";
 
@@ -228,9 +227,9 @@ function demoLessons(): Record<string, Row[]> {
   return {
     class_sessions: sessions,
     assessment_entries: [
-      { id: "de000000-0000-4000-8000-000000000001", class_id: C1, student_id: kids[0], form_id: "B2-01-c1", stage: "session", session_id: L(1), overall: null, next_step: null, comment: "Clear description of the main trend. Next time, compare two figures in one sentence.", shared: true, n: 5 },
-      { id: "de000000-0000-4000-8000-000000000002", class_id: C1, student_id: kids[0], form_id: "B2-01-c2", stage: "session", session_id: L(2), overall: null, next_step: null, comment: "Good use of while and whereas.", shared: true, n: 2 },
-    ].map(({ n, ...x }) => ({ ...x, can_do: {}, ratings: Object.fromEntries((formView(x.form_id)?.criteria ?? []).map((c, i) => [c.id, n === 2 ? 3 : 2 + (i % 2)])), teacher_id: teacher, created_at: iso(-24 * n), updated_at: iso(-24 * n) })),
+      { id: "de000000-0000-4000-8000-000000000001", class_id: C1, student_id: kids[0], form_id: "B2-01-c1", stage: "session", session_id: L(1), overall: null, next_step: null, comment: "Clear description of the main trend. Next time, compare two figures in one sentence.", shared: true, ratings: { reading: 3, warmup: 3, words: 2 }, n: 5 },
+      { id: "de000000-0000-4000-8000-000000000002", class_id: C1, student_id: kids[0], form_id: "B2-01-c2", stage: "session", session_id: L(2), overall: null, next_step: null, comment: "Good use of while and whereas.", shared: true, ratings: { "grammar-form": 3, "grammar-use": 3, "grammar-trap": 2, words: 4 }, n: 2 },
+    ].map(({ n, ...x }) => ({ ...x, can_do: {}, teacher_id: teacher, created_at: iso(-24 * n), updated_at: iso(-24 * n) })),
     attendance,
     class_rooms: [{ class_id: C1, meet_url: "https://meet.google.com/abc-defg-hij", updated_by: teacher, updated_at: iso(-24 * 9) }],
     lesson_notes: [

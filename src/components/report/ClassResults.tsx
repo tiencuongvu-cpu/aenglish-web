@@ -6,7 +6,7 @@
  */
 import { useRouter } from "next/navigation";
 import { useMemo, useState, type ReactNode } from "react";
-import { addDays, CEFR_ORDER, dm, IELTS_SKILLS, many, mean, REGISTER, REGISTER_HEX, SKILL_HEX, SKILL_NAME, type ClassReport, type ClassStudent, type Presence, type Skill } from "@/lib/report/types";
+import { addDays, attendancePct, CEFR_ORDER, dm, dueTasks, handedPct, IELTS_SKILLS, many, mean, meanPct, REGISTER, REGISTER_HEX, SKILL_HEX, SKILL_NAME, type ClassReport, type ClassStudent, type Presence, type Skill } from "@/lib/report/types";
 import { Facts, Lines, Part } from "./bits";
 import { Bars, Columns, Empty } from "./charts";
 import { Sheet, useReport } from "./Sheet";
@@ -21,6 +21,7 @@ export default function ClassResults({ r }: { r: ClassReport }) {
   const { view, open, back, close } = useReport("rec.");
   const [sort, setSort] = useState<{ key: Key | "name"; up: boolean }>({ key: "name", up: true });
   const n = r.students.length;
+  const due = useMemo(() => dueTasks(r), [r]);
 
   const cols = useMemo(() => {
     const days = new Map<string, number>();
@@ -30,7 +31,7 @@ export default function ClassResults({ r }: { r: ClassReport }) {
     const band = (k: Skill): Col => ({ key: k, head: SKILL_NAME[k], title: `IELTS ${SKILL_NAME[k]} band`, max: 9, color: SKILL_HEX[k], value: (s) => s[k], show: (v) => v.toFixed(1), to: `skill.${k}` });
     const all: Col[] = [
       { key: "avg", head: "Average", title: "Average mark", max: 100, color: BLUE, value: (s) => s.avg, show: pct, to: "marks" },
-      { key: "handed", head: "Handed in", title: "Work handed in", max: 100, color: BLUE, value: (s) => (s.done + s.missing ? (s.done / (s.done + s.missing)) * 100 : null), show: pct, to: "tasks" },
+      { key: "handed", head: "Handed in", title: "Work handed in", max: 100, color: BLUE, value: (s) => handedPct([s], due), show: pct, to: "tasks" },
       { key: "here", head: "Attendance", title: "Attendance", max: 100, color: BLUE, value: (s) => s.here, show: pct, to: "rec.register" },
       ...(r.course ? [{ key: "units", head: "Units", title: "Course units finished", max: r.course.units.length, color: BLUE, value: (s: ClassStudent) => s.units, show: (v: number) => String(Math.round(v * 10) / 10), to: "rec.courses" } satisfies Col] : []),
       { key: "days", head: "Study days", title: "Days studied in the last four weeks", max: 28, color: BLUE, value: (s) => days.get(s.id) ?? 0, show: (v) => String(Math.round(v)), to: "study" },
@@ -38,8 +39,14 @@ export default function ClassResults({ r }: { r: ClassReport }) {
       { key: "level", head: "Level", title: "Newest level check", max: 6, color: BLUE, value: (s) => (s.level ? CEFR_ORDER.indexOf(s.level) + 1 || null : null), show: (v) => CEFR_ORDER[Math.round(v) - 1] ?? "–", to: "rec.levels" },
     ];
     return all;
-  }, [r]);
-  const classMean = (c: Col) => mean(r.students.map(c.value).filter((x): x is number => x != null));
+  }, [r, due]);
+  // The same sums as on the Charts page: marks, hand-ins and lessons count one by one, not student by student.
+  const classMean = (c: Col) => {
+    if (c.key === "avg") return meanPct(r.students.flatMap((s) => Object.values(s.cells).map((x) => x.p)));
+    if (c.key === "handed") return handedPct(r.students, due);
+    if (c.key === "here") return attendancePct(r.students.flatMap((s) => Object.values(s.register).map((status) => ({ status }))));
+    return mean(r.students.map(c.value).filter((x): x is number => x != null));
+  };
   const rows = useMemo(() => {
     const c = cols.find((x) => x.key === sort.key);
     const d = sort.up ? 1 : -1;

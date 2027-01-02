@@ -24,7 +24,7 @@ type Props = { r: Records; today: string; /** the page with every answer; left o
 
 export default function RecordCharts({ r, today, work, you = false, both = false }: Props) {
   const { view, open, back, close } = useReport("rec.");
-  const [pick, setPick] = useState(r.courses[0]?.code);
+  const [pick, setPick] = useState((r.courses.find((c) => c.units.some((u) => u.at)) ?? r.courses[0])?.code);
   const t = (en: string, vi: string) => (both ? `${en} · ${vi}` : en);
   const day = (d: string) => (both ? `${dm(d)} · ${Number(d.slice(8))}/${Number(d.slice(5, 7))}` : dm(d));
   const course = r.courses.find((c) => c.code === pick) ?? r.courses[0];
@@ -209,7 +209,7 @@ export default function RecordCharts({ r, today, work, you = false, both = false
 
       <div className="grid gap-3 lg:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)]">
         <ChartCard
-          {...card} title={t("Course progress", "Tiến độ khóa học")} sub={t("The best score in each unit.", "Điểm cao nhất từng bài.")} onOpen={() => open("rec.courses")}
+          {...card} wide title={t("Course progress", "Tiến độ khóa học")} sub={t("The best score in each unit.", "Điểm cao nhất từng bài.")} onOpen={() => open("rec.courses")}
           side={r.courses.length > 1 ? (
             <div className="flex flex-wrap gap-1" role="group" aria-label={t("Which course", "Chọn khóa")}>
               {r.courses.map((c) => <button key={c.code} type="button" aria-pressed={c.code === course?.code} onClick={() => setPick(c.code)} className={`chip cursor-pointer ${c.code === course?.code ? "!bg-ink text-white" : "hover:border-ink"}`}>{c.title}</button>)}
@@ -219,7 +219,7 @@ export default function RecordCharts({ r, today, work, you = false, both = false
           {course ? <div key={course.code} className="space-y-2">{unitCols(course, 130)}{unitLegend}</div> : <Empty>{t("Course units appear here after the first one.", "Các bài của khóa sẽ hiện ở đây.")}</Empty>}
         </ChartCard>
         <ChartCard {...card} title={t("Attendance", "Chuyên cần")} sub={t("Each square is a lesson, oldest first.", "Mỗi ô là một buổi học.")} onOpen={() => open("rec.register")}>
-          {r.register.length ? <div className="space-y-4">{register(r.register.slice(-30))}{registerSplit}</div> : <Empty>{t("The first register appears here.", "Buổi điểm danh đầu tiên sẽ hiện ở đây.")}</Empty>}
+          {r.register.length ? <div className="space-y-4">{register(r.register.slice(-30))}{registerSplit}{lessonLines(r.register.slice(-2))}</div> : <Empty>{t("The first register appears here.", "Buổi điểm danh đầu tiên sẽ hiện ở đây.")}</Empty>}
         </ChartCard>
       </div>
 

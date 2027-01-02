@@ -3,7 +3,7 @@
 /** A class's live dashboard for its teacher and the admin: the whole class at once, and one press to the report behind any mark. */
 import { useMemo, useState } from "react";
 import {
-  addDays, BINS, CRITERIA, dm, IELTS_SKILLS, initials, longDay, lowest, many, mean, meanPct, mondayOf, seen, SKILL_HEX, SKILL_NAME, STATE_HEX, STATE_NAME, STATES, sumTypes,
+  addDays, attendancePct, BINS, CRITERIA, dm, dueTasks, handedPct, IELTS_SKILLS, initials, longDay, lowest, many, mean, meanPct, mondayOf, seen, SKILL_HEX, SKILL_NAME, STATE_HEX, STATE_NAME, STATES, sumTypes,
   type ClassReport, type ClassStudent, type Skill, type TaskState,
 } from "@/lib/report/types";
 import { Advice, ChartCard, Facts, Go, Lines, Part, Tile, type Line } from "./bits";
@@ -46,18 +46,17 @@ export default function ClassCharts({ r, toMark }: { r: ClassReport; toMark: num
     const monday = mondayOf(r.today);
     const week = Array.from({ length: 7 }, (_, k) => addDays(monday, k));
     const active = r.students.filter((s) => week.some((x) => r.log[x]?.some((p) => p.id === s.id)));
-    const here = r.students.map((s) => s.here).filter((x): x is number => x != null);
     const units = r.students.map((s) => s.units).filter((x): x is number => x != null);
     return {
       days, person, tasks, live, count, skills, crits, active,
       quiet: r.students.filter((s) => !s.lastDay || s.lastDay <= addDays(r.today, -7)),
       avg: meanPct(r.students.flatMap((s) => Object.values(s.cells).map((c) => c.p))),
-      here: here.length ? Math.round(mean(here)!) : null,
+      here: attendancePct(r.students.flatMap((s) => Object.values(s.register).map((status) => ({ status })))),
       units: r.course && units.length ? mean(units) : null,
-      due: live.filter((t) => t.due && t.due < r.today),
+      due: dueTasks(r),
     };
   }, [r]);
-  const handed = d.due.length && n ? Math.round((d.due.reduce((x, t) => x + t.by.marked.length + t.by.waiting.length, 0) / (d.due.length * n)) * 100) : null;
+  const handed = handedPct(r.students, d.due);
   const top = Math.max(1, Math.min(n, Math.max(...d.days.map((x) => x.n))));
 
   const personLine = (s: ClassStudent, sub: string, value?: string): Line => ({ key: s.id, title: s.name, sub, value, onOpen: () => open(`student.${s.id}`) });
@@ -318,7 +317,7 @@ export default function ClassCharts({ r, toMark }: { r: ClassReport; toMark: num
 
       <div className="grid gap-3 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
         <ChartCard
-          title="Where each student stands" sub="Each dot is a student. A red mark means work is missing." onOpen={() => open(measure === "avg" ? "marks" : `bands.${measure}`)}
+          wide title="Where each student stands" sub="Each dot is a student. A red mark means work is missing." onOpen={() => open(measure === "avg" ? "marks" : `bands.${measure}`)}
           side={
             <div className="flex flex-wrap gap-1" role="group" aria-label="What to show">
               {MEASURES.filter(([m]) => m === "avg" || r.students.some((s) => s[m] != null)).map(([m, label]) => <button key={m} type="button" aria-pressed={measure === m} onClick={() => setMeasure(m)} className={`chip cursor-pointer ${measure === m ? "!bg-ink text-white" : "hover:border-ink"}`}>{label}</button>)}

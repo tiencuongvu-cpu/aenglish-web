@@ -162,9 +162,10 @@ export function demoLessonResults(): Row[] {
       score: number,
       total: number,
       day: number,
+      who = first.id as string,
     ) =>
       out.push({
-        student_id: first.id,
+        student_id: who,
         slug: `course-${code.toLowerCase()}`,
         title,
         level,
@@ -202,6 +203,11 @@ export function demoLessonResults(): Row[] {
         10,
         -12 + u * 2,
       );
+    // The class's own course, Core English B2: everyone is at a different unit.
+    [3, 2, 3, 4, 2, 1].forEach((units, i) => {
+      const s = students()[i];
+      for (let u = 1; s && u <= units; u++) course(`B2-${String(u).padStart(2, "0")}`, `Core English B2, Unit ${u}`, "B2", 6 + ((i + u * 2) % 4), 10, -22 + u * 5, s.id as string);
+    });
   }
   return out;
 }

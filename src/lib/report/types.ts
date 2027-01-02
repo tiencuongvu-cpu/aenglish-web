@@ -210,3 +210,12 @@ export type Records = {
   talks: { n: number; spoken: number; days: number; last: string | null };
 };
 export const CEFR_ORDER = ["A1", "A2", "B1", "B2", "C1", "C2"];
+
+/** Tasks past their deadline that somebody has handed in or missed. */
+export const dueTasks = (r: ClassReport) => r.tasks.filter((t) => t.due && t.due < r.today && r.students.some((s) => s.cells[t.id] && s.cells[t.id].s !== "todo")).map((t) => t.id);
+
+/** How much of that work these students have handed in, %. */
+export function handedPct(students: ClassStudent[], due: string[]) {
+  const n = students.length * due.length;
+  return n ? Math.round((students.reduce((x, s) => x + due.filter((id) => s.cells[id]?.s === "marked" || s.cells[id]?.s === "waiting").length, 0) / n) * 100) : null;
+}

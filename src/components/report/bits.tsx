@@ -4,7 +4,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 /** A dashboard card with a chart. The heading opens the full report, like every mark inside. */
-export function ChartCard({ title, sub, onOpen, children, className = "", side, more = "Report" }: { title: string; sub?: string; onOpen?: () => void; children: ReactNode; className?: string; side?: ReactNode; /** the words that open the report */ more?: string }) {
+export function ChartCard({ title, sub, onOpen, children, className = "", side, wide = false, more = "Report" }: { title: string; /** the side buttons get their own line under the title */ wide?: boolean; sub?: string; onOpen?: () => void; children: ReactNode; className?: string; side?: ReactNode; /** the words that open the report */ more?: string }) {
   return (
     <section className={`card min-w-0 space-y-3 !p-4 ${className}`}>
       <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-2">
@@ -12,8 +12,9 @@ export function ChartCard({ title, sub, onOpen, children, className = "", side, 
           <h3 className="font-display text-base leading-5 font-bold">{title}</h3>
           {sub && <p className="mt-0.5 text-xs text-mute">{sub}</p>}
         </div>
-        {side}
+        {!wide && side}
         {onOpen && <button type="button" onClick={onOpen} className="rp-mark shrink-0 px-1 text-sm font-bold text-brand-600 hover:underline" aria-label={`${title}: ${more}`}>{more} ›</button>}
+        {wide && side && <div className="basis-full">{side}</div>}
       </div>
       {children}
     </section>
@@ -25,7 +26,7 @@ export function Tile({ label, value, sub, onOpen }: { label: string; value: stri
     <button type="button" onClick={onOpen} className="rp-mark group min-w-0 !rounded-xl border border-line bg-white px-3.5 py-2.5 text-left transition hover:border-ink">
       <span className="block text-xs font-bold text-ink-2">{label}</span>
       <span className="mt-0.5 block font-display text-2xl leading-7 font-extrabold">{value}</span>
-      <span className="block text-xs text-mute">{sub}</span>
+      <span className="line-clamp-1 text-xs text-mute" title={sub}>{sub}</span>
     </button>
   );
 }

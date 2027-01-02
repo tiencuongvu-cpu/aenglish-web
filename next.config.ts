@@ -39,8 +39,10 @@ const nextConfig: NextConfig = {
   // Always written into the browser code (empty on the live site), so the build can leave the
   // demo data out of the JavaScript that phones download.
   env: { NEXT_PUBLIC_DEMO_MODE: process.env.NEXT_PUBLIC_DEMO_MODE ?? "", NEXT_PUBLIC_BUILD: process.env.NEXT_PUBLIC_BUILD },
+  // preloadEntriesOnStart off: loading every page's code before answering kept visitors waiting about 5 s after each update of
+  // the site (2 Jan 2027). src/lib/ops/warm.ts loads it bit by bit instead, once the server is already answering.
   // Admin "Add an IELTS question" sends up to 3 photos (shrunk in the browser) to a server action.
-  experimental: { serverActions: { bodySizeLimit: "6mb" } },
+  experimental: { serverActions: { bodySizeLimit: "6mb" }, preloadEntriesOnStart: false },
   // Plain /library (no filter or search) is served from the ready-made /lesson-index page.
   async rewrites() {
     const none = (key: string) => ({ type: "query" as const, key });

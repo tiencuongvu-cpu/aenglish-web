@@ -1,0 +1,359 @@
+@p8.1 891c68
+S Hỏi măng mọc nhanh bằng CÁCH nào. Tìm câu có cách làm.
+S Câu cuối: "NOT by making many new cells BUT by stretching the cells that it already has".
+S Kéo dài tế bào có sẵn: đáp án D.
+A Gần một mét trong một ngày thì không có chuyện nghỉ vài ngày.
+B Warm, wet conditions nói về khí hậu ẩm, không nói lấy nước từ cây bên.
+C Chính là điều bị chữ not loại. Đáp án á quân nếu đọc vội.
+M Not by X but by Y: câu hỏi chi tiết gần như luôn lấy Y làm đáp án và X làm bẫy.
+
+@p8.2 021059
+S Ông Kim để bánh ngoài cửa MỖI tối, không treo biển.
+S Sáng nào ghế cũng trống, có lần ai để lại đôi GĂNG.
+S Người cần bánh tới lấy và cảm ơn: đáp án B.
+A Không có lời chê nào.
+C "Every evening at six" là thói quen, không phải quên.
+D Nếu ông mang về thì không cần đặt ra ghế. Chi tiết ghế trống có thể làm ta nghĩ vậy. Đáp án á quân.
+M Câu hỏi suy luận trong truyện: gom hai ba chi tiết lại (ghế trống, đôi găng) rồi chọn lời giải thích được TẤT CẢ.
+
+@p8.3 c0879e
+S Mỗi con ong cả đời chỉ làm một phần mười hai thìa.
+S Một hũ cần khoảng hai triệu bông hoa.
+S Câu cuối gói lại: "THOUSANDS of small efforts ADDED TOGETHER". Đáp án A.
+B Không so hoa gần hay xa.
+C Sáu tuần là chi tiết có thật trong bài, nhưng chỉ là một mẩu. Đáp án á quân.
+D Không nhắc giá mật.
+M Main idea khác với true detail. Hỏi: câu này có gói được câu đầu và câu cuối không? Chi tiết đúng vẫn có thể là đáp án sai.
+
+@p8.4 1caaa1
+S Hỏi một LỢI ÍCH của công viên.
+S "When the rivers rise, the LAKES FILL and the houses stay DRY."
+S Chúng giữ nước lũ: đáp án C.
+A Hồ có nước, nhưng không nói để uống. Đáp án á quân.
+B Avenues chỉ tả thành phố lúc đầu.
+D Chi phí không được nhắc, dù ta có thể đoán rẻ hơn kênh.
+M According to the text: chỉ tay được vào câu chứng minh. Đoán hợp lý mà không có câu thì bỏ.
+
+@p8.5 5f4457
+S Đoạn có hai anh em: Karel viết kịch, Josef gợi ý.
+S "His brother JOSEF suggested 'roboti'."
+S Người nghĩ ra từ ấy: đáp án B.
+A Karel là tên nổi bật nhất và viết vở kịch, nhưng ông định dùng "labori". Đáp án á quân.
+C Nhà máy chỉ có trong vở kịch.
+D Không có người dịch nào.
+M Khi có hai tên, gạch động từ đi với từng tên: Karel planned, Josef suggested. Câu hỏi "thought of" khớp với suggested.
+
+@p8.6 1e1332
+S Sâu ăn một cây liễu, cây thả hóa chất vào không khí.
+S Liễu bên cạnh nhận được, làm lá đắng "BEFORE any caterpillar arrives".
+S Tín hiệu giúp hàng xóm tự vệ: đáp án A.
+B Không so cây gần với cây xa về sức khỏe.
+C Không so liễu với loài cây khác.
+D Lá đắng chỉ làm sâu bỏ đi, không nói gây hại. Đáp án á quân.
+M Câu đầu "trees talk to one another" nêu ý chính bằng hình ảnh. Các câu sau dịch hình ảnh ấy ra việc thật.
+
+@p8.7 80e435
+S Hỏi chuyện gì xảy ra khi Lan THẤY cha.
+S "She FORGOT every one of them": them = the words, lời bài nói.
+S Không nhớ bài nữa: đáp án C.
+A Forgot ở đây là quên lời, không phải để quên tờ giấy ở nhà. Đáp án á quân.
+B Cô mỉm cười với cha.
+D Cô ở lại và "began to talk about the shop".
+M Tìm đại từ them thay cho gì: nhìn ngược lên câu trước, the words. Hiểu đúng chữ them là xong câu này.
+
+@p8.8 43e808
+S Thế kỷ 16 người ta gặp một thứ đen, mềm "and TOOK IT FOR a kind of lead".
+S Thật ra là graphite. Tên cũ đã dính luôn.
+S Do nhầm lẫn: đáp án D.
+A Các nhà hóa học tới sau, chỉ biết ra sự thật.
+B Không nói hai thứ đào cùng chỗ.
+C Câu đầu: bút chì không có chì. Từ xưa tới nay vẫn là graphite. Đáp án á quân.
+M Take X for Y = tưởng nhầm X là Y. Cụm động từ này hay mang cả đáp án.
+
+@p8.9 50867f
+S Hỏi kết quả của việc HỎI ngư dân.
+S "The answers CHANGED the plan: ten turbines were MOVED."
+S Vài tua-bin được đặt chỗ khác: đáp án D.
+A Chỉ dời mười cái, trang trại vẫn ở biển. Đáp án á quân.
+B Việc đánh cá "went on AS BEFORE", không đổi lưới.
+C Mùa xuân là chuyện chim bay, không phải dừng thi công.
+M Result of: tìm chữ changed, led to, so, as a result. Dấu hai chấm ngay sau đó nêu đúng kết quả.
+
+@p8.10 38e2d6
+S Hươu cao cổ ngủ dưới hai giờ, dơi gần hai mươi.
+S Khác nhau vì "SAFETY and food": hươu nằm xuống dễ bị sư tử ăn, dơi trong hang thì an toàn.
+S Ngủ nhiều hay ít một phần tùy nguy hiểm: đáp án C.
+A Ngược: con to ngủ ít hơn.
+B Có nhắc food và cave, nhưng không so ai ăn nhiều. Đáp án á quân vì ghép chữ quen.
+D Bài có con số rõ ràng.
+M Chữ PARTLY trong đáp án khớp với safety AND food. Đáp án đúng thường giữ đúng mức độ như vậy.
+
+@p8.11 4fe4f5
+S Công ty nói không khí tốt, còn bổ phổi.
+S Nhân viên của chính họ xin để RÂU, mong râu "would FILTER what they breathed".
+S Họ không tin lời ấy: đáp án A.
+B Lúc đó là đầu máy hơi nước, không có tàu điện.
+C Healthy, good for the lungs là lời công ty, không phải bác sĩ. Đáp án á quân.
+D Không nói công ty rút lời.
+M Người ta nói gì và người ta LÀM gì: việc làm của nhân viên là bằng chứng. Suggest = bài không nói thẳng, ta suy từ hành động.
+
+@p8.12 f4f98c
+S "It was NOT the ticking... BUT the OPINION."
+S Đồng hồ "sits there thinking that I ought to be UP".
+S Bà thấy nó chê mình còn nằm: đáp án B.
+A Không nói đồng hồ chạy sai.
+C Bà không nói ai nên gọi bà dậy.
+D Chính điều bị chữ not loại, và là lý do người ta hay đoán. Đáp án á quân.
+M Nhân hóa: đồng hồ biết nghĩ. Chuyển hình ảnh ấy thành cảm giác của BÀ, người đang tưởng tượng.
+
+@p8.13 300414
+S Cách cũ: sơn độc, "HARMED shellfish".
+S Cách mới mượn từ DA CÁ MẬP: bề mặt có gờ, con bám khó đậu, không thải gì ra nước.
+S Bề mặt ấy có thể thay sơn độc: đáp án A.
+B Không nói các hãng chậm nhận lỗi.
+C Mượn KIỂU da, không dùng cá mập thật. Đáp án á quân.
+D Không so mức hại như vậy.
+M Khuôn vấn đề, rồi "a NEWER approach". Main idea phải chứa cả hai: cái mới thay cái cũ vì cái cũ có hại.
+
+@p8.14 5e37e2
+S Hỏi luật sư bênh chuột BẰNG lý lẽ nào.
+S Chuột "could not be expected to APPEAR, since CATS waited along every road".
+S Đường tới tòa quá nguy hiểm: đáp án D.
+A Mèo chỉ là mối nguy, không ăn lúa mạch. Đáp án á quân vì có chữ cats.
+B Đây là lý lẽ ta sẽ dùng ngày nay, ông thì không.
+C Ông không bàn chuột có ăn hay không.
+M Since ở đây = vì. Câu hỏi về lý lẽ: tìm since, because rồi chép ý ngay sau đó.
+
+@p8.15 4e7661
+S Hũ men ghi năm 1923, bốn đời cho ăn mỗi ngày.
+S Khoa học: vi sinh trong hũ sớm đổi theo bột và căn bếp hiện tại. Vậy men không còn là men cũ.
+S "Then it is the FEEDING that is old": cái truyền lại là việc làm. Đáp án C.
+A "NOT disappointed": bà chấp nhận kết quả.
+B Không có ý bỏ hũ men.
+D Feeding là VIỆC cho ăn, không phải loại bột. Bài không nói bột có đổi không. Đáp án á quân.
+M It is X that is old = chính X mới cũ. Câu chẻ này đối lại với thứ người ta tưởng là cũ: vi sinh vật.
+
+@p8.16 821431
+S Tharp thấy một thung lũng dài ở đáy biển. Đồng nghiệp gạt đi.
+S Cuối cùng: nơi đáy biển tách ra, "STRONG EVIDENCE that continents move".
+S Nó ủng hộ một ý lớn về lục địa: đáp án B.
+A Bà LÀM bản đồ từ số đo, không sửa bản đồ cũ.
+C Đồng nghiệp chỉ chê, không đo.
+D "NOT allowed on research ships": bà làm trên bờ. Đáp án á quân nếu quên câu đầu.
+M "Proved to be" = hóa ra là. Câu chứa cụm này nói số phận thật của phát hiện, và hay là câu được hỏi.
+
+@p8.17 d086d0
+S Anh dạy bơi bằng cách GIẢI THÍCH, ngồi trên cầu tàu.
+S Tháng Tám: "knew EVERYTHING about swimming and had not yet been WET above the knee".
+S Lý thuyết không thay được việc xuống nước: đáp án C.
+A Chưa xuống nước thì chưa biết bơi.
+B Không có tai nạn nào.
+D Chị gái chỉ đẩy xuống, không ai so tài bơi. Đáp án á quân vì câu cuối có chị.
+M Câu hài nằm ở chỗ hai vế cãi nhau (biết hết, chưa ướt). Main idea là bài học từ chỗ cãi nhau ấy.
+
+@p8.18 9dade8
+S Nút thắt thường chỉ số. "Some khipus, HOWEVER," có nút không khớp.
+S "These MAY record NAMES or even STORIES."
+S Có thể chứa thông tin không phải số: đáp án A.
+B Chưa ai đọc được, nên không thể nói "have been SHOWN". Village size còn là con số. Đáp án á quân.
+C Không so tuổi.
+D Không ai cho là thắt sai.
+M May trong bài thì đáp án cũng phải là may. Đáp án dùng have been shown, prove là nói quá.
+
+@p8.19 22fa85
+S Người ta tưởng gương đảo TRÁI PHẢI.
+S Thử chỉ tay: trái vẫn trái, trên vẫn trên. Chỉ trước và sau bị đảo.
+S Nhầm do ta tưởng ảnh là một người quay lại: đáp án D.
+A Không nói ảnh nhanh hay chậm.
+B Đoạn giải thích xong, "the puzzle DISSOLVES". Đáp án á quân nếu chỉ đọc câu đầu.
+C Gương không đảo cái nào trong hai chiều ấy.
+M "Or so we SAY" báo tác giả không tin điều vừa nói. Ý chính nằm sau chỗ giải câu đố.
+
+@p8.20 0cb6e6
+S Đĩa vàng bay đi, bốn mươi nghìn năm nữa mới gần một ngôi sao. Không ai chờ nó được nghe.
+S Sagan ví với cái CHAI thả ra biển, nói điều "very HOPEFUL".
+S Giá trị là hy vọng, không phải liên lạc thật: đáp án B.
+A "Life on THIS planet": ông nói về Trái Đất. Đáp án á quân.
+C Khoảng cách chỉ cho thấy khó có ai nghe.
+D Không ai coi nó là sai lầm.
+M View = thái độ. Tìm chữ mang cảm xúc trong lời trích (hopeful) rồi đối với hoàn cảnh (không mong được nghe).
+
+@p8.21 a4d05c
+S Hỏi điều gì quyết định nhảy LÂU hay mau.
+S "The BETTER the site, the LONGER she dances."
+S Chất lượng chỗ ở: đáp án A.
+B "The queen has NO part in the choice."
+C Không nhắc khoảng cách tới điệu nhảy. Ai từng học về ong dễ chọn. Đáp án á quân.
+D Số trinh sát quyết định lúc cả đàn bay, không quyết định điệu nhảy.
+M The + so sánh hơn, the + so sánh hơn: hai thứ tăng cùng nhau. Dùng bài, đừng dùng kiến thức sinh học ở trường.
+
+@p8.22 2b8f53
+S Hỏi VÌ SAO không thấy được tường từ Mặt Trăng.
+S "Though... thousands of kilometers long, it is ONLY A FEW METERS WIDE", như một sợi tóc.
+S Quá hẹp: đáp án D.
+A Nghe có lý ngoài đời, nhưng bài không nói màu. Đáp án á quân.
+B Tường rất dài. Bài không so chiều cao với đồi.
+C Không nhắc mây.
+M Though X, Y: lý do nằm ở Y. Phép ví với sợi tóc nhắc lại đúng ý hẹp.
+
+@p8.23 6b4859
+S Bác sĩ trẻ hơn dân mong, họ thử bằng chuyện nhỏ: dằm, ho, giấc mơ.
+S Cô coi mỗi chuyện "as though it were RARE and INTERESTING".
+S Tới tuyết đầu mùa họ đem tới chuyện THẬT. Cô được tin: đáp án C.
+A Cô không chán, cô coi trọng từng việc.
+B Tuổi trẻ làm dân ngại, nhưng không ai đuổi cô. Đáp án á quân.
+D "The things that were REALLY the matter": họ có bệnh thật.
+M Truyện có trước và sau (by the first snow). Hỏi: điều gì ĐỔI, và nhờ đâu? Đáp án phải có cả hai.
+
+@p8.24 d6da11
+S Rễ làm gì cho cây? "Take in AIR", giúp sống trong bùn mặn.
+S Cho loài khác? Cá con trốn, sóng chậm lại, làng ít mất nhà.
+S Vừa nuôi cây vừa giúp kẻ khác: đáp án B.
+A Rừng đã có TRƯỚC sóng thần 2004.
+C Rễ nhô lên khỏi mặt nước, bài không nói chỉ lấy khí lúc nước rút. Đáp án á quân.
+D Không so tốc độ mọc.
+M Đáp án có hai vế (help the trees AND benefit others): kiểm từng vế với một câu trong bài. Chữ only ở đáp án sai là dấu hiệu nói quá.
+
+@p8.25 f77e69
+S Hỏi VÌ SAO bà vẽ biểu đồ.
+S "She knew also that officials would NOT READ her tables. SO she drew..."
+S Bảng thì họ lờ đi: đáp án D.
+A Biểu đồ cho thấy bệnh giết nhiều hơn chiến trận, không khoe công y tá. Đáp án á quân vì bà là y tá.
+B Không ai nhờ bà.
+C Bảng không sai, chỉ là không ai đọc.
+M Chữ so nối lý do với việc làm. Hỏi why thì nhìn câu NGAY TRƯỚC so.
+
+@p8.26 f8fd18
+S "The point... is NOT to surprise anyone."
+S "It is to let people taste HOW MANY COUNTRIES there are inside ONE."
+S Cho thấy một nước có rất nhiều vùng khác nhau: đáp án A.
+B Inside one: tất cả từ MỘT nước, không phải nhiều nước ngoài. Đáp án á quân.
+C Độ cao chỉ là cách sắp món, không so ngon dở.
+D Có món lạ, nhưng mục đích không phải ép ai thử.
+M Not X. It is to Y: mục đích là Y. Câu nói ví (nhiều nước trong một nước) phải dịch ra nghĩa thật trước khi chọn.
+
+@p8.27 42d234
+S Thế kỷ 20 dập MỌI đám cháy.
+S Củi khô dồn lại. Cháy lớn "KILLED the old trees", trước kia chỉ làm sém.
+S Cố ngăn hết lửa lại làm lửa tàn phá hơn: đáp án B.
+A Họ dập được gần hết, chính vì thế mới có chuyện.
+C Cháy nhỏ chỉ "merely SCORCHED". Ngược. Đáp án á quân nếu lẫn hai loại cháy.
+D Trước kia cháy nhẹ "FREQUENT".
+M Nghịch lý làm tốt hóa hại: ghi chuỗi ra nháp. Dập lửa, củi dồn, cháy to. Đáp án phải đi từ đầu tới cuối chuỗi.
+
+@p8.28 c0cb6d
+S Bà nói nhà to quá "in a voice that INVITED CONTRADICTION".
+S Khách nào cũng cãi lại, rồi kết luận nhà hơi nhỏ.
+S Một người ĐỒNG Ý, và bị chê là vô tâm. Bà không muốn ai đồng ý: đáp án C.
+A Không có ý dọn đi.
+B Chữ too large nghe như ngại, nhưng giọng mời cãi lại cho thấy bà đang khoe khéo. Đáp án á quân.
+D Bà vẫn nói với mọi khách.
+M Xem phản ứng với người làm KHÁC lệ: cái im lặng sau khi cậu thanh niên đồng ý cho biết bà mong điều ngược lại.
+
+@p8.29 d0dfce
+S Tre cùng loài ở nhiều châu lục nở CÙNG NĂM.
+S "CANNOT be responding to local weather... or to one another". Loại hết nguyên nhân bên ngoài.
+S "They seem to be COUNTING": đồng hồ ở trong cây. Đáp án B.
+A "Local weather, which DIFFERS": thời tiết không nối nhau.
+C Chúng chết SAU khi nở, và không nói thế kỷ trước chết hết. Đáp án á quân vì có chữ century.
+D Chuyện hạt ở cuối là hạt bị ăn, không phải chở qua biển.
+M Significance = sự việc ấy cho ta KẾT LUẬN gì. Lập luận loại trừ: không phải ngoài thì là trong.
+
+@p8.30 ae35df
+S Trước giải: người đọc cãi nhau, mở nhiều sách.
+S Sau giải: "they buy the WINNER", năm cuốn kia biến mất. "To END conversations."
+S Gom chú ý vào nhiều cuốn rồi thu về một: đáp án C.
+A Không đề nghị đổi ngày.
+B Chỉ cuốn thắng bán chạy. Đáp án á quân vì có sales figures ở cuối.
+D Họ vừa cãi vừa ĐỌC.
+M In the weeks BEFORE... In the weeks AFTER...: main idea phải chứa cả hai thời điểm và sự đổi giữa chúng.
+
+@p8.31 814a63
+S "I DISTRUST the phrase 'a born teacher.'"
+S Sổ của cô ghi lỗi từng bài. Có bài viết lại năm lần.
+S Cái người ta gọi là năng khiếu là món nợ trả "for THIRTY YEARS": rèn mà có. Đáp án D.
+A Năm đầu nhiều lỗi, nhưng không nói muốn bỏ nghề. Đáp án á quân.
+B Chính cô tự ghi, không ai chê oan.
+C Tác giả phục cô, chỉ không tin chữ born.
+M "What people... CALL a gift, IS a debt": gọi là X, thật ra là Y. Ý tác giả là Y.
+
+@p8.32 534060
+S Thập niên 1930 "FEW young men" tặng nhẫn kim cương.
+S Một công ty thuê quảng cáo: đưa vào phim, cho diễn viên mượn, đặt khẩu hiệu.
+S Hai mươi năm sau "the custom was thought to be ANCIENT". Mới và do người tạo: đáp án A.
+B Công ty có "a LARGE supply", không hiếm.
+C Không nói tục này từng phổ biến rồi bị quên. Đáp án á quân.
+D Nó MỚI hơn người ta tưởng, không phải cũ hơn.
+M Was thought to be = người ta tưởng. So với sự thật ở trên rồi chọn chiều: mới hơn hay cũ hơn lời đồn.
+
+@p8.33 8d2051
+S Lòng tốt của ông như cái GIẾNG cuối vườn.
+S "Everyone is glad to know about and NO ONE has actually DRUNK from."
+S Ai cũng tin, chưa ai được nhờ: đáp án D. Cuối truyện ông chỉ nói tiếc.
+A Người trong nhà cũng nói vậy, không chỉ người lạ.
+B Chưa ai uống thì chưa ai lợi dụng. Đáp án á quân vì có chữ well known.
+C Không so xưa với nay.
+M Hỏi về phép so sánh: dịch từng vế. Giếng = lòng tốt, biết tới = được tin, chưa uống = chưa ai nhận được.
+
+@p8.34 98986b
+S Ban đầu: ồn thì người ta BỰC, nên không giúp.
+S Nghiên cứu sau: ồn thì người ta chỉ chú ý thứ trước mắt. "They had NOT REFUSED to help."
+S Nhiều người không nhớ có sách rơi: họ không thấy. Đáp án B.
+A Phòng yên vẫn giúp nhiều hơn. Kết quả ban đầu không bị bác.
+C Recall ở đây là nhớ chuyện sách rơi, không phải nhớ bài đọc. Đáp án á quân.
+D Không nói họ ngại.
+M Cùng kết quả, đổi LỜI GIẢI THÍCH. Ghi hai cột: cũ là bực, mới là không để ý. Câu hỏi muốn cột mới.
+
+@p8.35 7cf8ee
+S Chuyện quen: thợ chép sách mất việc, biểu tình. "The scribes of Paris did NOTHING of the sort."
+S Họ thành thợ in, hoặc bán sách đẹp giá cao hơn.
+S Người khổ thật là thợ làm GIẤY DA. Chuyện quen kể sai người: đáp án A.
+B Sách đẹp là chi tiết, không so với thợ in.
+C Thợ giấy da bị hại thật. Đáp án á quân nếu bỏ qua câu cuối.
+D Tác giả không nói ai bịa ra chuyện.
+M Historians LIKE to tell...: giọng này báo sắp bị bác. Đọc tới câu cuối mới đủ ý chính.
+
+@p8.36 867217
+S Hỏi về ÁNH SÁNG, không hỏi neutrino.
+S "The light is a SMALL PART of what is released, about ONE PERCENT."
+S Phần nhỏ của năng lượng: đáp án C.
+A Xuyên qua Trái Đất là neutrino. Đáp án á quân vì chi tiết này chiếm nhiều chỗ nhất.
+B Neutrino gần như không bị hấp thụ.
+D Neutrino tới "some hours BEFORE the light".
+M Bài có hai thứ thì chia hai cột: ánh sáng, neutrino. Đáp án sai hay lấy tính chất cột này gán cho cột kia.
+
+@p8.37 6ffca7
+S Ủy ban khen, rồi bỏ phiếu xem xét "at some LATER date". Một cách từ chối lịch sự.
+S Cô đi họp hai mươi năm rồi, nên hiểu ngay.
+S "Went home and UNPACKED her suitcase": chuyến đi không có. Đáp án B.
+A Dỡ va li là bỏ chuyến đi, không phải bỏ họp. Đáp án á quân.
+C Họ khen "its thoroughness", vậy không phải thiếu kỹ.
+D Ai phấn khởi thì không dỡ va li.
+M Lời nói thì tử tế, VIỆC LÀM cuối cùng mới nói thật. Hỏi: vì sao đã xếp va li, và vì sao nay dỡ ra?
+
+@p8.38 c5ee9a
+S Câu áp cuối: tác phẩm của bà bao lấy khoảng trống "WITHOUT shutting anything out".
+S Câu cuối: nhãn của giới phê bình "were made TO SHUT THINGS OUT".
+S Mở và đóng: đáp án D.
+A Không nhắc đá hay gỗ.
+B Kỹ thuật học từ làng quê, nhưng hai câu cuối không nói cũ với mới. Đáp án á quân.
+C Không nói đơn giản với phức tạp.
+M Câu hỏi chỉ về HAI CÂU CUỐI. Tìm cụm lặp lại ở cả hai (shut out), sự đối lập nằm ngay trên cụm ấy.
+
+@p8.39 92389f
+S Cúc chỉ nở khi đêm đủ DÀI.
+S Ngắt đêm bằng "a SINGLE MINUTE of light", cây làm như mùa hè trở lại. Ngày vẫn ngắn mà cây vẫn đổi.
+S Vậy cây theo đêm tối liền mạch, không theo ngày ngắn: đáp án C.
+A Phút sáng ấy làm cây KHÔNG nở.
+B Cây cần đêm dài. Người trồng che vải đen là để kéo dài đêm.
+D Đo ngày là điều cái TÊN gợi ra, thí nghiệm cho thấy ngược lại. Đáp án á quân.
+M Thí nghiệm hay: chỉ đổi MỘT thứ (đêm), giữ thứ kia (ngày). Cây phản ứng thì thứ bị đổi mới là nguyên nhân.
+
+@p8.40 5ea46c
+S Bí quyết: sống cách nhau bốn trăm cây số.
+S Bạn ở sát nhà thì cãi nhau vì hàng rào.
+S Họ "tell each other ONLY what is WORTH THE STAMP": chỉ kể điều đáng kể. Đáp án A.
+B Con tem là hình ảnh cho sự đáng giá, không phải than tốn tiền. Đáp án á quân.
+C Không nói họ né chuyện buồn.
+D Người hỏi tưởng tác giả đùa, không phải hai người bạn đùa.
+M Worth the stamp: hiểu sát chữ thì ra tiền, hiểu theo ý thì ra lựa chọn. Nhìn chữ BUT: nó đối chuyện đáng kể với chuyện cái hàng rào.

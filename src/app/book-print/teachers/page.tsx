@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import TeacherNotes from "@/components/book/TeacherNotes";
 import "../[vol]/book-fonts.css";
 import "../[vol]/book.css";
+import "../../course-print/[level]/course.css";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Teacher's notes print view", robots: { index: false, follow: false } };

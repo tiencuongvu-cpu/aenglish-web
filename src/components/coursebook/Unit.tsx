@@ -178,7 +178,7 @@ export default function Unit({
           </span>
           <span className="bk-topic">{TOPIC_LABEL[u.topic]}</span>
         </div>
-        <h4 className="bk-unit-title">{u.title}</h4>
+        <h4 className="bk-unit-title" data-toc={`${unitLabel(u.no)}: ${u.title}`}>{u.title}</h4>
       </header>
 
       <div className="cb-goals">

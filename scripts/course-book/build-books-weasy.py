@@ -56,6 +56,8 @@ def finish(src, outline, vol, out):
     r = pypdf.PdfReader(src)
     w = pypdf.PdfWriter(clone_from=r)
     dests = {k.lstrip("/"): r.get_destination_page_number(v) for k, v in r.named_destinations.items()}
+    # WeasyPrint has already made bookmarks from the headings; the book's own list replaces them, or every line shows twice.
+    w._root_object.pop("/Outlines", None)
     def add(items, parent=None):
         for it in items:
             page = dests.get(it["anchor"])

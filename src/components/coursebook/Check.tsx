@@ -38,7 +38,7 @@ export default function Check({
             {kindName} · {c.covers}
           </span>
         </div>
-        <h4 className="bk-unit-title">{c.title}</h4>
+        <h4 className="bk-unit-title" data-toc={c.title}>{c.title}</h4>
       </header>
 
       <Panel

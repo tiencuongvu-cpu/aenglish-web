@@ -9,7 +9,8 @@ soup = BeautifulSoup(urllib.request.urlopen(url).read().decode("utf8"), "lxml")
 for _ in range(50):
     done = True
     for t in soup.find_all("template", id=lambda x: x and x[:2] in ("B:", "P:")):
-        seg = soup.find("div", id="S:" + t["id"][2:])
+        # Rows and cells of a table arrive in a table of their own, so the id can be on a <tbody> or a <tr>, not only on a <div>.
+        seg = soup.find(id="S:" + t["id"][2:])
         if seg is None:
             continue
         done = False

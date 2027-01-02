@@ -30,7 +30,7 @@ export function Chips({ items, tone = "plain" }: { items: string[]; tone?: "plai
 
 export function SecTitle({ icon, children, sub }: { icon?: string; children: ReactNode; sub?: ReactNode }) {
   return (
-    <div className="bk-sec">
+    <div className="bk-sec" data-toc={icon && typeof children === "string" ? children : undefined}>
       {icon && <span className="bk-sec-icon" aria-hidden="true">{icon}</span>}
       <span className="bk-sec-title">{children}</span>
       {sub && <span className="bk-sec-sub">{sub}</span>}

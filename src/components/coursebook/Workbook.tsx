@@ -14,6 +14,7 @@ import { type Part, UNIT_DAY_PARTS } from "@/lib/course/homework-parts";
 import { isCambridge, type CourseCheck, type CourseUnit, type Exercise } from "@/lib/course/types";
 import { CollabTask, LongTurnCard } from "./CambridgeSpeaking";
 import { Back, Cover, COURSE_BOOK } from "./CourseBook";
+import PrintContents from "./PrintContents";
 import { ExerciseBlock, numberedThrough, startsOf } from "./Exercise";
 import { isExamLevel } from "@/lib/course/numbering";
 import TaskBody from "./TaskBody";
@@ -53,7 +54,7 @@ function Exercises({ list, prefix, through }: { list: Exercise[]; prefix: string
 function DayHead({ week, d, online }: { week: number; d: Day; online?: string }) {
   return (
     <div className="wb-day bk-avoid">
-      <p className="wb-day-head">
+      <p className="wb-day-head" data-toc={`Week ${week}, Day ${d.day}: ${d.title}`}>
         <span className="wb-tick" aria-hidden="true" />
         <span className="wb-day-when">
           Week {week} · Day {d.day} ({DAY_NAME[d.day - 1]})
@@ -258,7 +259,7 @@ function UnitHomework({ weeks, u, vn }: { weeks: Week[]; u: CourseUnit; vn: bool
           <span>{span}</span>
           <span className="bk-topic">{u.theme}</span>
         </div>
-        <h4 className="bk-unit-title">
+        <h4 className="bk-unit-title" data-toc={`${unitLabel(u.no)}: ${u.title}`}>
           {unitLabel(u.no)}: {u.title}
         </h4>
       </header>
@@ -287,7 +288,7 @@ function CheckHomework({ w, c }: { w: Week; c?: CourseCheck }) {
           <span className="bk-code">{w.code}</span>
           <span>Week {w.no}</span>
         </div>
-        <h4 className="bk-unit-title">{w.title}</h4>
+        <h4 className="bk-unit-title" data-toc={w.title}>{w.title}</h4>
       </header>
       {w.kind === "test" && (
         <Panel tone="info" title="Test week">
@@ -391,7 +392,7 @@ function PlanTable({ weeks }: { weeks: Week[] }) {
                   <span className="cb-map-no">{w.no}</span>
                 </th>
                 <td>
-                  <b>{w.title}</b>
+                  <b>{w.code ? <a href={`#hw${w.code.toLowerCase()}`}>{w.title}</a> : w.title}</b>
                   {w.code && <span className="cb-map-theme">{w.code}</span>}
                 </td>
                 <td>
@@ -469,6 +470,19 @@ export default function Workbook({ level, units, checks, vn = true }: { level: s
           <p>IELTS is a registered trademark of the University of Cambridge, the British Council and IDP Education Australia. This book is independent and not endorsed by them.</p>
         </div>
       </section>
+      <PrintContents
+        rows={[
+          { id: "intro", label: "How to use this homework book" },
+          { id: "plan", label: "Your homework plan" },
+          ...[...byCode.entries()].map(([code, ws]) => {
+            const u = units.find((x) => x.code === code);
+            return { id: `hw${code.toLowerCase()}`, code, label: u ? `${unitLabel(u.no)}: ${u.title}` : ws[0].title };
+          }),
+          { id: "appx-audio", label: "Audio scripts" },
+          { id: "appx-key", label: "Answer key" },
+        ]}
+        note="Tap a line to go to its page. In the app or a PDF reader, open the contents or bookmarks list to jump to any part of a unit."
+      />
       <HowToUseHomework ielts={ielts} exam={exam} />
       <PlanTable weeks={weeks} />
       {[...byCode.entries()].map(([code, ws]) => {

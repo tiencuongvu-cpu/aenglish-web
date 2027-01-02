@@ -6,8 +6,10 @@ import LessonFiles, { type LessonFile } from "@/components/notes/LessonFiles";
 import NotesEditor from "@/components/notes/NotesEditor";
 import NoteText from "@/components/notes/NoteText";
 import { ATT_VI, timeVi } from "@/lib/andsat/data";
-import { skillName } from "@/lib/andsat/engine";
-import { planOf, weekNo } from "@/lib/andsat/lesson";
+import { LessonCard } from "@/components/andsat/CourseWeeks";
+import { PLANNED } from "@/lib/andsat/lesson";
+import { courseKit, lessonsByWeek } from "@/lib/andsat/weeks";
+import { weekOfTask } from "@/lib/andsat/week-data";
 import { A, adsatHome } from "@/lib/andsat/site";
 import { getSessionProfile } from "@/lib/auth";
 import { isDsat, type DsatCourse } from "@/lib/class-course";
@@ -39,9 +41,12 @@ export default async function LessonPage({ params, searchParams }: { params: Pro
   const list = (all ?? []) as { id: string; starts_at: string; topic: string | null }[], at = list.findIndex((s) => s.id === id);
   const prev = list[at - 1], next = list[at + 1];
   const course = (cls?.course ?? cls?.course_request) as string | null;
-  const week = isDsat(course) ? (planOf(course as DsatCourse)[weekNo(list[0]?.starts_at ?? lesson.starts_at, lesson.starts_at, lesson.topic)] ?? null) : null;
+  // The week of the course this lesson belongs to, and which of its two lessons (a third one in a week is for review).
+  const by = isDsat(course) ? lessonsByWeek(course as DsatCourse, list) : [], wi = by.findIndex((l) => l.some((s) => s.id === id));
+  const week = wi >= 0 ? courseKit(course as DsatCourse, teacher)[wi] : null, nth = Number(PLANNED.exec(lesson.topic ?? "")?.[2]) || (by[wi]?.findIndex((s) => s.id === id) ?? 0) + 1;
   const until = next?.starts_at ?? new Date(Date.parse(lesson.starts_at) + 8 * 86_400_000).toISOString();
-  const { data: homework } = await supabase.from("assignments").select("id, title, due_at").eq("class_id", lesson.class_id).eq("ielts_kind", "dsat").gte("due_at", lesson.starts_at).lte("due_at", until).order("due_at").limit(10);
+  const { data: tasks } = await supabase.from("assignments").select("id, title, due_at").eq("class_id", lesson.class_id).eq("ielts_kind", "dsat").order("due_at").limit(300);
+  const homework = (tasks ?? []).filter((t) => (wi >= 0 && weekOfTask(t.title) === wi) || (weekOfTask(t.title) < 0 && t.due_at && Date.parse(t.due_at) >= Date.parse(lesson.starts_at) && Date.parse(t.due_at) <= Date.parse(until)));
   const rows = (notes ?? []) as unknown as Note[], mine = rows.find((n) => n.author_id === user.id);
   const theirs = rows.filter((n) => n.author_id !== user.id && (teacher || n.shared) && n.body.trim());
   const my = teacher ? null : ((marks ?? []) as { student_id: string; status: string }[]).find((m) => m.student_id === user.id);
@@ -71,10 +76,10 @@ export default async function LessonPage({ params, searchParams }: { params: Pro
           </div>
         </section>
         {week && (
-          <section className="card">
-            <h2 className="font-display text-2xl font-bold">{week.t}</h2>
-            <p className="mt-1">{week.goal}</p>
-            <div className="mt-4 grid gap-5 sm:grid-cols-2">{([["Reading and Writing", week.rw], ["Math", week.m]] as [string, string[]][]).map(([l, s]) => s.length > 0 && <div key={l}><h3 className="font-bold">{l}</h3><ul className="mt-1 space-y-1">{s.map((x) => <li key={x}><a href={A(`bai-${x.toLowerCase()}`)} className="font-semibold text-brand-700 underline">{skillName(x)}</a></li>)}</ul></div>)}</div>
+          <section>
+            <h2 className="h2 text-2xl">{week.title}</h2>
+            <p className="mt-1 mb-4">{week.goal}</p>
+            <div className="grid gap-4 md:grid-cols-2">{nth > 2 ? week.lessons.map((l, i) => <LessonCard key={i} l={l} n={i + 1} staff={teacher} />) : <LessonCard l={week.lessons[nth - 1]} n={nth} staff={teacher} />}</div>
           </section>
         )}
         <div className="grid gap-8 lg:grid-cols-[3fr_2fr]">
@@ -93,7 +98,7 @@ export default async function LessonPage({ params, searchParams }: { params: Pro
             <section><h2 className="h2 text-2xl">Tài liệu</h2><div className="card mt-4"><LessonFiles vi sessionId={id} classId={lesson.class_id} files={(files ?? []) as LessonFile[]} teacher={teacher} /></div></section>
             <section>
               <h2 className="h2 text-2xl">Bài về nhà</h2>
-              {(homework ?? []).length ? <ul className="card mt-4 divide-y divide-line">{(homework ?? []).map((h) => <li key={h.id} className="py-2.5"><a href={teacher ? `/andsat/teacher/classes/${lesson.class_id}` : A(`giao-${h.id}`)} className="font-bold text-brand-700 underline">{h.title}</a><span className="block text-sm text-mute">Hạn {timeVi(h.due_at)}</span></li>)}</ul> : <p className="mt-3">Không có bài nào tới hạn trước buổi sau.</p>}
+              {(homework ?? []).length ? <ul className="card mt-4 divide-y divide-line">{(homework ?? []).map((h) => <li key={h.id} className="py-2.5"><a href={teacher ? `/andsat/teacher/classes/${lesson.class_id}` : A(`giao-${h.id}`)} className="font-bold text-brand-700 underline">{h.title}</a><span className="block text-sm text-mute">{h.due_at ? `Hạn ${timeVi(h.due_at)}` : "Không có hạn"}</span></li>)}</ul> : <p className="mt-3">{teacher ? <>Chưa giao bài cho tuần này. <Link href={`/andsat/teacher/classes/${lesson.class_id}`} className="font-bold text-brand-700 underline">Giao ở mục Chương trình của lớp</Link></> : "Buổi này không có bài về nhà."}</p>}
             </section>
             {(prev || next) && <section className="space-y-2">{prev && <p>Buổi trước: <Link href={`/andsat/buoi-hoc/${prev.id}`} className="font-bold text-brand-700 underline">{name(prev)}</Link></p>}{next && <p>Buổi sau: <Link href={`/andsat/buoi-hoc/${next.id}`} className="font-bold text-brand-700 underline">{name(next)}</Link></p>}</section>}
           </div>

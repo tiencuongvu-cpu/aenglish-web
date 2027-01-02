@@ -8,7 +8,7 @@ import { CERT } from "@/lib/andsat/awards";
 import { resultsOf, timeVi } from "@/lib/andsat/data";
 import { Content, type Stats } from "@/lib/andsat/engine";
 import { A, classDsat, requireAdsat } from "@/lib/andsat/site";
-import { courseHref, courseShort, startSteps } from "@/lib/andsat/start";
+import { courseShort, startSteps } from "@/lib/andsat/start";
 import { keyIn, slotsOf, slotsVi } from "@/lib/andsat/timetable";
 import { courseKit } from "@/lib/andsat/weeks";
 import { loadParentState } from "@/lib/parent-details";
@@ -44,7 +44,7 @@ export default async function StartCourse({ params }: { params: Promise<{ lop: s
     worked: set.some((t) => sent.has(t.id)), task: todo?.title,
   });
   const left = steps.filter((x) => !x.ok).length, tests = kit.filter((w) => w.work.some((x) => x.step === "t")).map((w) => `${w.work.find((x) => x.step === "t")!.label} (${w.tag.toLowerCase()})`);
-  const nums: [string, string][] = [[`${kit.length} tuần`, `mỗi tuần 2 buổi chính`], [`${kit.reduce((a, w) => a + w.work.length, 0)} bài về nhà`, "bộ luyện và bài kiểm tra"], [`${kit.flatMap((w) => w.lessons).flatMap((l) => l.skills).flatMap((s) => s.videos).length} video`, "xem trước hoặc sau buổi học"], [`${hard ? 90 : 75} phút`, "tự học mỗi ngày"]];
+  const nums: [string, string][] = [[`${kit.length} tuần`, `mỗi tuần 2 buổi chính`], [`${kit.reduce((a, w) => a + w.work.length, 0)} bài về nhà`, "bộ luyện và bài kiểm tra"], [`${kit.flatMap((w) => w.lessons).flatMap((l) => l.skills).flatMap((s) => s.videos).length} video`, "xem trước hoặc sau buổi học"], [`60 đến ${hard ? 90 : 75} phút`, "tự học mỗi ngày"]];
   const round: [string, string][] = [
     ["Trước buổi học", "Xem trang kỹ năng của buổi đó khoảng 10 phút. Ghi sẵn một chỗ chưa hiểu để hỏi."],
     ["Trong buổi học", "Tự làm trước khi nghe chữa. Với mỗi câu sai, ghi một quy tắc bằng lời của mình."],
@@ -53,7 +53,7 @@ export default async function StartCourse({ params }: { params: Promise<{ lop: s
     ["Mỗi ngày", "Một bài từ vựng và các câu tới hạn trong sổ lỗi, khoảng 20 phút. Ngày bận nhất vẫn giữ phần này."],
   ];
   const use: Row[] = [
-    ["Lịch học", "Mỗi ngày có sẵn việc cần làm và số phút. Bấm Xem cả khóa để thấy từng ngày tới buổi cuối.", lessons.length ? "/andsat/student#lich" : courseHref(course)],
+    [lessons.length ? "Lịch học" : "Chương trình từng tuần", lessons.length ? "Mỗi ngày có sẵn việc cần làm và số phút. Bấm Xem cả khóa để thấy từng ngày tới buổi cuối." : "Mỗi tuần có bài học, video, chương sách và bài về nhà, xếp theo thứ tự nên học.", lessons.length ? "/andsat/student#lich" : "/andsat/student#chuong-trinh"],
     ["Bài được giao", "Bài làm xong tự nộp, kèm điểm và lời chữa từng câu. Có thể tắt đồng hồ khi mới học dạng bài.", "/andsat/student#viec"],
     ["Sổ lỗi", "Câu sai tự vào sổ và hẹn bạn làm lại sau 2, 7 và 21 ngày. Ghi lý do sai thì lần sau đỡ lặp lại.", A("so-loi")],
     ["Hỏi thầy cô", "Dưới lời chữa của mỗi câu có nút Hỏi thầy cô. Câu trả lời hiện ở trang của bạn.", A("kho")],

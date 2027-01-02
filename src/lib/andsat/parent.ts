@@ -2,6 +2,7 @@
 import { Eng, skillName, SKILLS, type Progress, type Stats } from "@/lib/andsat/engine";
 import { daysAgo, dsatClasses, latestScore, resultsOf, week } from "@/lib/andsat/data";
 import { courseFacts, courseKey, courseName, progOf } from "@/lib/andsat/course";
+import { isNear } from "@/lib/andsat/week-data";
 import { billState, owed, vnd, vndVi } from "@/lib/fees";
 import { loadFees } from "@/lib/fees-data";
 import type { createClient } from "@/lib/supabase/server";
@@ -29,7 +30,7 @@ export async function parentFacts(db: Supa, sid: string) {
   const se = (sessions ?? []) as { id: string; class_id: string; starts_at: string; minutes: number; topic: string | null }[];
   const { data: att } = se.length ? await db.from("attendance").select("session_id, status").eq("student_id", sid).in("session_id", se.map((s) => s.id)) : { data: [] };
   const done = new Set((subs ?? []).map((s) => s.assignment_id as string));
-  const T = (tasks ?? []) as { id: string; title: string; due_at: string | null }[];
+  const T = ((tasks ?? []) as { id: string; title: string; due_at: string | null }[]).filter((t) => done.has(t.id) || isNear(t.due_at));
   const st = (prog?.stats ?? {}) as Partial<Stats>, m = (att ?? []) as { status: string }[];
   const month = Object.entries(st.days ?? {}).filter(([d]) => d >= daysAgo(30));
   const sk = Object.entries(st.sk ?? {}).filter(([s, v]) => SKILLS[s] && v[1] !== null).sort((a, b) => b[1][1]! - a[1][1]!);

@@ -106,7 +106,7 @@ export function courseRoadmap(level: string): Roadmap | null {
     if (n === 6 || n === lastUnitOf(lv)) pushCheck(n === 6 ? "R1" : "R2");
   }
   pushCheck("T");
-  // Mock exams go right after the stop of the week they are set in.
+  // Mock exams go right after the stop of the week they are set in (1–6; the other mocks are extra practice, listed under the units).
   if (exam)
     for (let m = 6; m >= 1; m--) {
       const before = stops.length;

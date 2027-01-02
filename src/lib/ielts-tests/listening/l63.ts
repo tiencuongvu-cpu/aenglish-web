@@ -232,8 +232,8 @@ export const L63: ListeningTest = {
               {
                 n: 13,
                 text: "The sculpture in the main hall was",
-                options: ["designed by a well-known artist.", "made from old railway track.", "made by local schoolchildren."],
-                answer: "B",
+                options: ["made from old railway track.", "designed by a well-known artist.", "made by local schoolchildren."],
+                answer: "A",
                 why: "Retired railway engineers made the sculpture from sections of old track dug up during the work.",
                 quote: "using sections of old track that were dug up during the building work",
                 para: "\"old railway track\" = \"sections of old track\"",
@@ -456,7 +456,7 @@ export const L63: ListeningTest = {
               {
                 n: 25,
                 text: "What does the tutor suggest doing about the missing data?",
-                options: ["removing some students from the analysis", "using the diary data instead", "collecting more data next term"],
+                options: ["removing some students from the analysis", "using the diary data instead", "collecting more data from students next term"],
                 answer: "A",
                 why: "The tutor says the cleanest solution is to leave the eight students out and explain why.",
                 quote: "leave those eight students out of the analysis altogether",

@@ -55,7 +55,7 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
             <div className="mt-5 flex flex-wrap items-center gap-2">
               <LevelChip level={lv} />
               <span className="chip bg-paper-2">{exam ? plan.ielts : `IELTS ${plan.ielts}`}</span>
-              <span className="chip bg-paper-2">{plan.hours}</span>
+              <span className="chip bg-paper-2 whitespace-normal">{plan.hours}</span>
             </div>
             <h1 className="h1 mt-4">{exam ? course.name : ielts ? `Academic IELTS ${plan.name}` : `${lv} ${plan.name}`}</h1>
             <p className="mt-4 max-w-3xl text-xl leading-8 text-ink-2">{plan.aim}</p>
@@ -98,7 +98,7 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
               const inner = (
                 <>
                   <span className={`flex h-12 w-14 shrink-0 items-center justify-center rounded-xl border-2 border-ink font-display text-sm font-bold ${i.kind === "unit" ? "bg-white" : "bg-butter-300"}`}>
-                    {i.kind === "unit" ? String(i.no).padStart(2, "0") : i.kind === "test" ? "Test" : i.kind === "mock" ? i.code.slice(-2) : "Rev"}
+                    {i.kind === "unit" ? String(i.no).padStart(2, "0") : i.kind === "test" ? "Test" : i.kind === "mock" ? i.code.split("-")[1] : "Rev"}
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className="flex flex-wrap items-center gap-2">

@@ -100,7 +100,7 @@ export function Cover({ level, homework = false, teacher = false }: { level: str
           ) : exam ? (
             <li>
               <strong>12</strong> units
-              <br />2 reviews, a test and 6 mock exams
+              <br />2 reviews, a test and 20 mock exams
             </li>
           ) : (
             <li>
@@ -227,7 +227,7 @@ function BookMap({ level, have }: { level: string; have: Set<number> }) {
       <p className="bk-toc-note">
         Review 1 comes after Unit 6; Review 2 and the{" "}
         {isIeltsBook(level) || isExamBook(level) ? "end-of-course" : "end-of-level"} test come after Unit {lastUnitOf(level)}
-        {isExamBook(level) ? ", followed by Mock exams 1 to 6 in the exact format of the paper" : ""}. The audio scripts and the answer key are at the back of
+        {isExamBook(level) ? ", followed by Mock exams 1 to 20 in the exact format of the paper" : ""}. The audio scripts and the answer key are at the back of
         the book.
       </p>
     </section>
@@ -262,9 +262,10 @@ export function HowToUse({ ielts = false, exam = false }: { ielts?: boolean; exa
           always know where to look, and ends with Exam practice in the exact
           question types of the Hà Nội Grade 10 entrance paper, numbered as in the
           real exam. The course takes 16 weeks: two classes of 90 minutes and about
-          three hours of online practice each week. The six mock exams are full
+          three hours of online practice each week. The 20 mock exams are full
           40-question papers: do each one in 60 minutes, then check every answer
-          with its explanation.
+          with its explanation. Your class does mocks 1 to 6; use mocks 7 to 20
+          for extra practice up to exam day (17 to 20 are a little harder).
         </p>
       ) : ielts ? (
         <p>

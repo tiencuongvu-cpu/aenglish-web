@@ -61,7 +61,7 @@ export default async function IeltsCentre() {
               <Tag kind="free" />
               <p className="mt-2 font-extrabold">Free with an account</p>
               <p className="mt-1 text-sm text-ink-2">
-                Practice sets, full Reading and Listening tests, full mock tests, Writing and Speaking with AI marking, and all the books.{" "}
+                Practice sets, full Reading and Listening tests, full mock tests, Writing and Speaking with AI marking, and the six Academic IELTS books.{" "}
                 <Link href="/join" className="font-bold text-brand-600 underline">Create a free account</Link>
               </p>
             </div>

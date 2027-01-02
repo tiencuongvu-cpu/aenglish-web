@@ -382,7 +382,7 @@ export const L35: ListeningTest = {
                 "text": "What must every walker carry?",
                 "options": [
                   "a paper map",
-                  "walking poles",
+                  "a pair of walking poles",
                   "at least two litres of water"
                 ],
                 "answer": "C",
@@ -879,7 +879,7 @@ export const L35: ListeningTest = {
                 "text": "What surprised Ella most?",
                 "options": [
                   "Younger children washed more carefully than older ones.",
-                  "Most children washed for twenty seconds.",
+                  "Most of the children washed for a full twenty seconds.",
                   "Girls washed more carefully than boys."
                 ],
                 "answer": "A",

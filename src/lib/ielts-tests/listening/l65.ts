@@ -390,11 +390,11 @@ export const L65: ListeningTest = {
                 "n": 12,
                 "text": "Why has the route been changed?",
                 "options": [
-                  "to make the course flatter",
                   "to avoid closing a main road",
+                  "to make the course flatter",
                   "to include a more attractive path"
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The police would not allow the High Road to be closed again because of problems for buses.",
                 "quote": "The police told us they couldn't allow us to close the High Road again",
                 "para": "\"avoid closing a main road\" = \"couldn't allow us to close the High Road\"",
@@ -436,10 +436,10 @@ export const L65: ListeningTest = {
                 "text": "What does the speaker say about dogs?",
                 "options": [
                   "They must be registered in advance.",
-                  "Their owners must start at the back.",
-                  "They have to pay a small entry fee."
+                  "They have to pay a small entry fee.",
+                  "Their owners must start at the back."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Dog owners are asked to start at the back so that nobody trips over a lead.",
                 "quote": "We do ask dog owners to start at the back",
                 "para": "\"must start at the back\" = \"ask dog owners to start at the back\"",
@@ -988,11 +988,11 @@ export const L65: ListeningTest = {
                 "n": 27,
                 "text": "What was the problem on the first day of testing?",
                 "options": [
-                  "The tank was not high enough.",
                   "Air was trapped in the pipe.",
+                  "The tank was not high enough.",
                   "The water in the collector stayed cold."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "An air bubble at the top of the pipe blocked the flow; letting it out solved the problem.",
                 "quote": "there was an air bubble trapped at the top of the pipe",
                 "para": "\"Air was trapped in the pipe\" = \"an air bubble trapped at the top of the pipe\"",

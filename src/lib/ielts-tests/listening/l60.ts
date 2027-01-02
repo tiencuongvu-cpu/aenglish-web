@@ -383,7 +383,7 @@ export const L60: ListeningTest = {
                 "n": 11,
                 "text": "What was the main reason the council agreed to fund the scheme?",
                 "options": [
-                  "to improve air quality",
+                  "to improve the quality of the air",
                   "to reduce flooding",
                   "to lower temperatures in hot weather"
                 ],
@@ -414,7 +414,7 @@ export const L60: ListeningTest = {
                 "text": "Which areas are being planted first?",
                 "options": [
                   "areas around schools",
-                  "new housing estates",
+                  "the new housing estates",
                   "streets with the least shade"
                 ],
                 "answer": "C",
@@ -428,11 +428,11 @@ export const L60: ListeningTest = {
                 "n": 14,
                 "text": "What is the council's rule about tree species now?",
                 "options": [
-                  "At least half the trees must be native.",
                   "No species may be more than ten percent of the trees in an area.",
+                  "At least half of the new trees in an area must be native.",
                   "Plane trees can no longer be planted."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "No single species can make up more than ten percent of the trees in any area.",
                 "quote": "no single species can make up more than ten percent of the trees in any area",
                 "para": "\"may be more than\" = \"can make up more than\"",
@@ -459,7 +459,7 @@ export const L60: ListeningTest = {
                 "text": "What is now the main cause of young trees dying?",
                 "options": [
                   "vandalism",
-                  "lack of water",
+                  "a lack of water in summer",
                   "damage from grass-cutting machines"
                 ],
                 "answer": "C",
@@ -710,10 +710,10 @@ export const L60: ListeningTest = {
                 "text": "What is the tutor's main concern about the study?",
                 "options": [
                   "Too few shops were included.",
-                  "All the observations were made on weekday mornings.",
-                  "The timing of customers may be inaccurate."
+                  "The timing of customers may be inaccurate.",
+                  "All the observations were made on weekday mornings."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Every session was on a weekday morning, when shoppers are mostly retired people.",
                 "quote": "But every session was on a weekday morning.",
                 "para": "\"main concern\" is the same in the recording",

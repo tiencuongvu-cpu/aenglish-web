@@ -516,7 +516,7 @@ export const R47: ReadingTest = {
                   "emissions from local factories.",
                   "the energy used to heat homes.",
                   "carbon from making goods that residents buy.",
-                  "emissions from public transport."
+                  "emissions from public transport within the city."
                 ],
                 "answer": "C",
                 "why": "Territorial figures leave out carbon released elsewhere to produce the food, clothing and electronics that residents buy.",

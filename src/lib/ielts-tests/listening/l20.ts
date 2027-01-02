@@ -424,14 +424,14 @@ export const L20: ListeningTest = {
                 "text": "How did the number of parcels last year compare with the year before?",
                 "options": [
                   "It was about the same.",
-                  "It was about forty per cent higher.",
-                  "It was twice as high."
+                  "It was almost exactly twice as high.",
+                  "It was about forty per cent higher."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Last year's twelve thousand parcels were about forty per cent more than the year before, so the number rose.",
                 "quote": "about forty per cent more than the year before",
                 "para": "\"about forty per cent higher\" = \"about forty per cent more\"",
-                "trap": "\"Twice as many\" is heard at the end of the talk, but it describes the volunteers needed before Christmas, not the parcels. Option C borrows that idea.",
+                "trap": "\"Twice as many\" is heard at the end of the talk, but it describes the volunteers needed before Christmas, not the parcels. Option B borrows that idea.",
                 "tip": "If an option's words appear elsewhere in the talk, check what they describe there; they may belong to a different topic."
               },
               {
@@ -712,11 +712,11 @@ export const L20: ListeningTest = {
                 "n": 22,
                 "text": "What did the study Mei read find?",
                 "options": [
-                  "Most trips replaced car journeys.",
-                  "Most trips replaced walking or bus journeys.",
-                  "Most users were tourists."
+                  "Most trips replaced journeys made by car.",
+                  "Most users were tourists.",
+                  "Most trips replaced walking or bus journeys."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "The study found that most scooter trips replaced walking or the bus; only one trip in ten replaced a car.",
                 "quote": "most scooter trips replaced walking or taking the bus, not driving",
                 "para": "\"Most trips replaced walking or bus journeys\" = \"most scooter trips replaced walking or taking the bus\"",
@@ -727,15 +727,15 @@ export const L20: ListeningTest = {
                 "n": 23,
                 "text": "Why does Ollie not want to rely only on a survey?",
                 "options": [
-                  "It would take too long.",
                   "Users might not answer truthfully.",
+                  "It would take too long.",
                   "Few people would take part."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "Ollie thinks people might not say honestly how they would have travelled otherwise, so a survey alone is not reliable.",
                 "quote": "people might not answer honestly about how they would have travelled otherwise",
                 "para": "\"Users might not answer truthfully\" = \"people might not answer honestly\"",
-                "trap": "Mei later keeps the survey under three minutes, which may suggest time (option A), but that is about its length, not Ollie's reason. Nobody worries about too few people.",
+                "trap": "Mei later keeps the survey under three minutes, which may suggest time (option B), but that is about its length, not Ollie's reason. Nobody worries about too few people.",
                 "tip": "\"But\" after \"We could\" often introduces a speaker's doubt; the reason stated straight after it is the answer."
               },
               {
@@ -758,7 +758,7 @@ export const L20: ListeningTest = {
                 "text": "Why does Ollie want to survey at different times?",
                 "options": [
                   "to avoid bad weather",
-                  "to get more responses",
+                  "to get a larger number of responses",
                   "to avoid a sample of mainly commuters"
                 ],
                 "answer": "C",

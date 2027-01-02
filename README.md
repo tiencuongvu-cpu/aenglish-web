@@ -1,16 +1,19 @@
 # Aenglish – trang chủ và nền tảng lớp học
 
-Web học tiếng Anh cho **aenglish.online**, gồm hai phần:
+Web học tiếng Anh cho **aenglish.online**, gồm trang công khai và nền tảng lớp học.
 
-**Toàn bộ web và mọi nội dung (trang, bài học, bài viết, vinh danh, nhận xét, dữ liệu mẫu) đều bằng tiếng Anh.** Hướng dẫn này viết bằng tiếng Việt để Vu dễ đọc.
+**Web và mọi nội dung đều bằng tiếng Anh**, trừ hai phần: tin gửi phụ huynh (song ngữ Anh – Việt) và trang ADSAT (tiếng Việt). Hướng dẫn này viết bằng tiếng Việt để Vu dễ đọc.
 
-- **Trang công khai** (ai cũng xem được): trang chủ (`/`), thư viện bài học (`/library`, có lọc theo loại, trình độ và ô tìm kiếm), trang bài học có nút **Listen** đọc to, thẻ từ vựng lật được và câu hỏi tự chấm, **Hall of Fame** (`/hall-of-fame`), trang khóa học A2–C1 (`/courses`), bài **kiểm tra trình độ** 12 câu (`/level-test`), một nút **Sign in** chung (`/login`, tự đưa mỗi người đến đúng trang theo vai trò) và hai trang đăng ký **học viên** (`/join`) và **giáo viên** (`/teach`). Địa chỉ tiếng Việt cũ (`/dang-nhap`, `/tin-tuc`...) tự chuyển sang địa chỉ mới.
-- **Khu vực đăng nhập**, chia theo 3 vai trò.
-- **Pig Talk** (`/play`, và nút chú heo nổi ở góc dưới mỗi trang công khai): trò chơi luyện nói. Chú heo kể một tin trong bài học tuần này rồi hỏi; học viên bấm mic một lần, nói, ngừng nói là câu trả lời tự gửi. Trả lời hay thì heo lên ký, kém thì sụt ký. Có nút nghe lại giọng mình, nghe câu sửa đúng. Heo của học viên được lưu và lên bảng **The Pig Pen Champions** trong Hall of Fame (top tuần và nặng nhất mọi thời đại).
-- **Trang quản trị** (`/admin`): sửa, thêm, xóa mọi nội dung web khi đăng nhập bằng tài khoản admin (xem mục "Trang quản trị" bên dưới).
+- **Trang công khai** (ai cũng xem được): trang chủ, thư viện bài học (`/library`, mỗi tuần thêm bài mới, đủ cấp A1 đến C2), các khóa học và bảng giá (`/courses`), kiểm tra trình độ (`/level-test`), sách (`/books`), giới thiệu, liên hệ, Hall of Fame, trang tải app (`/get-app`).
+- **Các khóa học** (`/course`): Core English A1 đến C2, Academic IELTS (Band 5–7, 7–8, 8+) và Grade 10 Entrance English (thi vào 10, 20 đề thi thử có giải thích). Danh sách khóa học chỉ nằm ở một chỗ: `src/lib/course/series.ts`.
+- **Luyện IELTS**: `/ielts`, `/writing`, `/speaking`, `/tests` (đề Reading, Listening và mock test đủ 4 kỹ năng).
+- **Pig Talk** (`/play`): trò chơi luyện nói với chú heo.
+- **Khu vực đăng nhập** chia theo 3 vai trò: học viên (`/student`), giáo viên (`/teacher`), quản trị (`/admin`: bài viết, chữ trên web, tài khoản, lớp, học phí, sao lưu, nghiên cứu, marketing).
+- **ADSAT** (`/andsat`): trang luyện Digital SAT bằng tiếng Việt, có tài khoản, lớp và trang quản trị riêng.
 
+Cách mọi phần hoạt động và các quy tắc khi sửa code nằm trong [CLAUDE.md](CLAUDE.md). Khi README và CLAUDE.md khác nhau thì theo CLAUDE.md.
 
-> **Trạng thái 9/12/2026:** web chạy thật tại https://aenglish.online (Hostinger, tự build khi có code mới trên nhánh `main`). Database: Supabase project `aenglish` (Singapore), đã cài `schema.sql` + migration 004. Khoá AI cho Pig Talk đặt ở biến `GROK` (hoặc `AI_API_KEY`). Kho 48 bài 2026: đăng nhập admin → **Posts & lessons** → nút **Load the 2026 lessons**.
+> **Trạng thái 2/1/2027:** web chạy thật tại https://aenglish.online (Hostinger, tự build khi có code mới trên nhánh `main`). Database: Supabase project `aenglish` (Singapore), đã có mọi cập nhật đến migration 040. Mỗi ngày web tự sao lưu dữ liệu (xem `docs/BACKUP-RESTORE.md`).
 
 ## Mô hình quản lý
 
@@ -40,7 +43,7 @@ Bảo mật dùng Supabase Row Level Security và đã kiểm tra bằng bộ te
 
    Đăng nhập lại là vào trang **Admin** (`/admin`). Không ai tự trở thành quản trị qua form đăng ký được.
 
-   **Kho 48 bài đọc báo năm 2026:** sau khi đã có tài khoản admin, chạy file `supabase/news-2026.sql` một lần trong SQL Editor. Web sẽ có sẵn một bài mỗi tuần từ tháng 1 đến hết tháng 11/2026, ghi đúng ngày của tuần đó, tác giả là admin. Chạy lại cũng không sao (bài đã có thì bỏ qua). Bài gốc nằm trong `content/news-2026/`; sửa xong thì chạy `node --experimental-strip-types scripts/build-news-2026.ts` để tạo lại file SQL. Bài tháng 12 là bài Colombia (có sẵn trong `schema.sql`) và các bài tự động hằng tuần.
+   **Kho bài học năm 2026:** sau khi đã có tài khoản admin, chạy file `supabase/news-2026.sql` một lần trong SQL Editor. Web sẽ có sẵn một bài mỗi tuần từ tháng 1 đến hết tháng 11/2026, ghi đúng ngày của tuần đó, tác giả là admin. Chạy lại cũng không sao (bài đã có thì bỏ qua). Bài gốc nằm trong `content/news-2026/`; sửa xong thì chạy `node --experimental-strip-types scripts/build-news-2026.ts` để tạo lại file SQL. Bài tháng 12 là bài Colombia (có sẵn trong `schema.sql`) và các bài tự động hằng tuần.
 
 6. Vào **Project Settings → API Keys** (hoặc **API**) và chép 3 giá trị: Project URL, khóa anon/publishable, khóa service_role/secret. **Khóa service_role là bí mật**, không gửi cho ai, không dán vào code.
 
@@ -80,21 +83,13 @@ Chạy file `supabase/demo-data.sql` trong SQL Editor. Web sẽ có 3 lớp, 12 
 4. Cửa sổ ẩn danh khác → **Start learning** → đăng ký → nhập class code → làm bài, ghi âm, **Hand in**.
 5. Giáo viên chấm (có sẵn **comment bank** để bấm chèn nhận xét) → học viên thấy điểm, nhận xét, streak, điểm thưởng, biểu đồ kỹ năng và bảng xếp hạng lớp.
 
-### Cập nhật database (khi đã cài bản cũ)
+### Cập nhật database
 
-Chạy file `supabase/migrations/001-class-leaderboard.sql` trong SQL Editor (thêm bảng xếp hạng cho học viên; học viên chỉ thấy tên gọi, số bài đã nộp và điểm trung bình của bạn cùng lớp, không thấy bài làm). Nếu cài mới thì `schema.sql` đã có sẵn phần này.
-
-Chạy thêm `supabase/migrations/002-contact-messages.sql` (lưu tin nhắn gửi từ trang Contact; chỉ admin đọc được, xem ở trang Admin > Messages).
-
-Chạy thêm `supabase/migrations/003-pig-talk-and-site-settings.sql` (12/2026): bảng điểm Pig Talk, bảng xếp hạng heo cho Hall of Fame, và bảng lưu chữ trên web mà admin sửa ở **Admin > Site text**. Chưa chạy thì web vẫn mở bình thường với chữ mặc định, nhưng heo của học viên chưa được lưu.
-
-Chạy thêm `supabase/migrations/005-writing-practice.sql` (11/12/2026): bảng `writing_attempts` lưu bài luyện viết IELTS và điểm của học viên. Học viên chỉ xem được bài của mình, giáo viên xem được bài của học viên trong lớp mình, admin xem tất cả. Chưa chạy thì trang `/writing` vẫn mở được (đề, dàn ý, bài mẫu), nhưng nộp bài sẽ báo lỗi.
-
-Chạy thêm `supabase/migrations/006-speaking-and-progress.sql` (12/12/2026, cần chạy 005 trước): bảng `speaking_attempts` (bài luyện nói), `student_notes` (nhận xét, dặn dò, cổ vũ của giáo viên), `progress_summaries` (tổng kết tự động trên dashboard), và thêm cột để giáo viên giao bài IELTS cho lớp. File chỉ thêm bảng và cột mới, không xoá dữ liệu nào. Phần chấm nói dùng chung khoá Groq (`GROK`) hoặc Gemini như phần Writing; không có khoá thì dùng điểm ước lượng.
+Cài mới: chỉ cần chạy `supabase/schema.sql`, file này đã có đủ mọi phần. Database cũ: chạy lần lượt các file còn thiếu trong `supabase/migrations/` theo số thứ tự trong SQL Editor.
 
 ### Luyện viết IELTS (`/writing`)
 
-100 đề (50 Task 1, 50 Task 2), mỗi đề có dàn ý, 2 bài mẫu Band 9 kèm giải thích theo 4 tiêu chí. Thành viên đã đăng nhập được nộp bài và nhận điểm + nhận xét; kết quả lưu ở **My writing** (`/writing/progress`), trên trang học viên và trong trang lớp của giáo viên (mục IELTS Writing).
+Hơn 200 đề (Task 1 và Task 2), mỗi đề có dàn ý, 2 bài mẫu Band 9 kèm giải thích theo 4 tiêu chí. Thành viên đã đăng nhập được nộp bài và nhận điểm + nhận xét; kết quả lưu ở **My writing** (`/writing/progress`), trên trang học viên và trong trang lớp của giáo viên (mục IELTS Writing).
 
 Chấm bằng AI miễn phí, thử lần lượt:
 1. **Google Gemini** (khuyên dùng, miễn phí): tạo khoá ở https://aistudio.google.com/apikey, đặt biến môi trường `GEMINI_API_KEY` trên Hostinger. Model mặc định `gemini-2.5-flash` (đổi bằng `WRITING_GEMINI_MODEL`).
@@ -113,7 +108,7 @@ Khi đã có tên miền và hộp thư: sửa email liên hệ trong `src/lib/c
 |---|---|
 | Overview | Việc cần làm hôm nay: duyệt giáo viên, duyệt bài nháp, tin nhắn mới; nút tắt "Viết bài", "Đổi chữ trang chủ"... |
 | Posts & lessons | Mọi bài trên web (bài học tin tức, mẹo học, ghi chú Hall of Fame): lọc, tìm, **thêm, sửa, đăng/gỡ, xóa**. Trình soạn có nút chèn sẵn (tiêu đề, thẻ từ vựng, câu hỏi quiz, hộp mẹo) và nút **Preview** xem trước. Bài học tin tức mới cũng tự thành chủ đề trong Pig Talk. |
-| Site text | Sửa chữ trên web không cần code: thanh thông báo trang chủ, tiêu đề lớn, dòng chữ chạy, từ của tuần, câu hỏi FAQ, 4 khóa học, 5 bước học, câu hỏi kiểm tra trình độ, thông tin liên hệ, cài đặt Pig Talk. Mỗi mục có nút **Reset to original** để trả lại chữ ban đầu. |
+| Site text | Sửa chữ trên web không cần code: thanh thông báo trang chủ, tiêu đề lớn, dòng chữ chạy, từ của tuần, câu hỏi FAQ, 5 bước học, câu hỏi kiểm tra trình độ, thông tin liên hệ, cài đặt Pig Talk. Mỗi mục có nút **Reset to original** để trả lại chữ ban đầu. |
 | People | Mọi tài khoản: đổi tên, đổi vai trò (học viên/giáo viên/admin), duyệt hoặc khóa, **đặt mật khẩu mới**, xóa tài khoản. |
 | Classes | Mọi lớp của trường: sửa tên, trình độ, giáo viên phụ trách, mô tả; mở lớp; xóa lớp. |
 | Pig Talk | Bật/tắt game, xem ai đang chơi, đổi tên heo, ẩn heo khỏi Hall of Fame, reset heo. |
@@ -145,11 +140,5 @@ npm run build                # kiểm tra trước khi đẩy lên GitHub
 - Supabase gói miễn phí tạm dừng dự án sau 7 ngày không có ai dùng; vào dashboard bấm **Restore** nếu gặp. Khi lớp học chạy thật nên cân nhắc gói Pro.
 - Học viên dưới 18 tuổi: cần phụ huynh đồng ý trước khi cấp tài khoản, trước khi vinh danh trên trang chủ và trước khi dùng bài làm cho nghiên cứu.
 - Lời vinh danh: chỉ đăng khi học viên đồng ý; dùng tên gọi hoặc tên viết tắt, không đăng ảnh khi chưa được phép.
-- Cập nhật database cho bản cũ (MVP 1): chạy lại toàn bộ `supabase/schema.sql`; file an toàn khi chạy nhiều lần.
+- Cập nhật database cho bản cũ : chạy lại toàn bộ `supabase/schema.sql`; file an toàn khi chạy nhiều lần.
 - Video bài giảng nên để trên YouTube (không công khai) rồi dán link, để tiết kiệm dung lượng Supabase.
-
-## Lộ trình tiếp theo
-
-- **Đã có (12/2026):** Pig Talk (game luyện nói, ghi âm một chạm, bảng xếp hạng trong Hall of Fame), trang quản trị đầy đủ (sửa mọi bài và chữ trên web, tài khoản, lớp), giao diện mới, toàn bộ tiếng Anh, streak + điểm thưởng, bảng xếp hạng lớp cho học viên, biểu đồ tiến bộ, comment bank, bài học có Listen/thẻ từ vựng/quiz tự chấm, kiểm tra trình độ, trang khóa học.
-- **MVP 2:** rubric gắn Can-do CEFR, huy hiệu, ảnh bìa bài viết, bản A2/C1 của cùng một bài báo trên một trang, báo cáo PDF.
-- **MVP 3:** AI gợi ý nhận xét (Claude API), AI Speaking Lab, phiếu đồng ý nghiên cứu, xuất dữ liệu ẩn danh.

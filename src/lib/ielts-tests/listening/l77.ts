@@ -213,7 +213,7 @@ export const L77: ListeningTest = {
               {
                 n: 12,
                 text: "On their first morning, new volunteers will",
-                options: ["clean out the animal pens.", "work alongside an experienced volunteer.", "fill in some forms."],
+                options: ["clean out all of the animal pens.", "work alongside an experienced volunteer.", "fill in some forms."],
                 answer: "B",
                 why: "Each new volunteer is paired with a long-term volunteer and follows them around to learn the routine.",
                 quote: "each of you will be paired with one of our long-term volunteers",

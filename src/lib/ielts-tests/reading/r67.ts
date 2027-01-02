@@ -688,7 +688,7 @@ export const R67: ReadingTest = {
                 "text": "What is the writer's view of timed-entry booking systems?",
                 "options": [
                   "They are a better way to manage crowds than higher prices, though not perfect.",
-                  "They are fair to everyone because they do not depend on wealth.",
+                  "They are fair to everyone because access to them does not depend on a visitor's wealth.",
                   "They work well only in parks with very few visitors.",
                   "They should replace entry fees completely."
                 ],

@@ -206,10 +206,10 @@ export const L42: ListeningTest = {
                 "text": "What was the main reason for building the food hall?",
                 "options": [
                   "to attract more tourists",
-                  "to protect trade from bad weather",
-                  "because the car park was needed for housing"
+                  "because the car park was needed for housing",
+                  "to protect trade from bad weather"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Traders lost money in winter when bad weather kept customers away, so the hall lets them trade all year.",
                 "quote": "The real reason is the weather.",
                 "para": "\"main reason\" = \"The real reason\"; \"bad weather\" = \"wet or icy Saturdays\"",

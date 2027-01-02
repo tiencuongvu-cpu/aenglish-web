@@ -407,11 +407,11 @@ export const L50: ListeningTest = {
                 "n": 11,
                 "text": "What was the studio building first used as?",
                 "options": [
-                  "a laundry",
                   "a cinema",
+                  "a laundry",
                   "a factory"
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The building was put up in the 1930s as a cinema and stayed one for nearly forty years.",
                 "quote": "This building was put up in the nineteen thirties as a cinema",
                 "para": "\"first used as\" = \"was put up ... as\"",
@@ -437,11 +437,11 @@ export const L50: ListeningTest = {
                 "n": 13,
                 "text": "Why is Studio 2 closed today?",
                 "options": [
-                  "A quiz show is being recorded there.",
                   "New lights are being installed.",
+                  "A quiz show is being recorded there.",
                   "Rehearsals are taking place there."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The old lighting system in Studio 2 is being replaced with a new one.",
                 "quote": "the old lighting system is being taken out and a new one put in",
                 "para": "\"New lights are being installed\" = \"a new one put in\"",

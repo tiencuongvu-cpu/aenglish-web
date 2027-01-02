@@ -228,11 +228,11 @@ export const R35: ReadingTest = {
                 "text": "According to the passage, Netflix's recommendations save it money mainly by",
                 "options": [
                   "reducing the cost of advertising.",
-                  "keeping customers who might cancel.",
+                  "reducing the number of staff needed.",
                   "lowering the cost of making programmes.",
-                  "reducing the number of staff needed."
+                  "keeping customers who might cancel."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "The savings come mainly from persuading customers who might cancel their subscriptions to stay.",
                 "quote": "mainly by persuading customers who might otherwise cancel their subscriptions to stay",
                 "para": "\"keeping customers\" = \"persuading customers ... to stay\"",
@@ -245,7 +245,7 @@ export const R35: ReadingTest = {
                 "options": [
                   "It suggests a wide variety of items.",
                   "It does not need information about other users.",
-                  "It works faster than other methods.",
+                  "It works much faster than any of the other methods.",
                   "It uses the ratings of many customers."
                 ],
                 "answer": "B",
@@ -277,7 +277,7 @@ export const R35: ReadingTest = {
                 "options": [
                   "The winners refused to share it.",
                   "The improvement was not worth the work involved.",
-                  "It did not reach the accuracy required.",
+                  "It did not reach the accuracy that Netflix had required.",
                   "Customers did not like its suggestions."
                 ],
                 "answer": "B",
@@ -293,7 +293,7 @@ export const R35: ReadingTest = {
                 "options": [
                   "It does not really exist.",
                   "It is often less serious than people feared.",
-                  "It only affects news websites.",
+                  "It only affects people who use news websites.",
                   "It is worse on music apps."
                 ],
                 "answer": "B",
@@ -307,12 +307,12 @@ export const R35: ReadingTest = {
                 "n": 19,
                 "text": "The writer mentions Spotify's Discover Weekly as an example of",
                 "options": [
-                  "popularity bias.",
                   "an attempt to add variety.",
+                  "popularity bias.",
                   "the cold-start problem.",
                   "a content-based system."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "Discover Weekly was designed to introduce listeners to songs they had never played, as an attempt to add variety.",
                 "quote": "Some companies have tried to address these problems by deliberately adding variety.",
                 "para": "\"an attempt to add variety\" = \"tried to ... by deliberately adding variety\"",
@@ -450,7 +450,7 @@ export const R35: ReadingTest = {
                   "has now been settled.",
                   "often asks the wrong question.",
                   "is mainly about money.",
-                  "interests only historians."
+                  "interests only professional historians."
                 ],
                 "answer": "B",
                 "why": "The writer believes the debate is often framed in the wrong way: the real question is which inaccuracies matter.",
@@ -464,11 +464,11 @@ export const R35: ReadingTest = {
                 "text": "Why does the writer accept that dialogue in historical films is invented?",
                 "options": [
                   "Audiences prefer modern language.",
-                  "Private conversations were rarely recorded.",
+                  "Actors need time to develop characters.",
                   "Historians also invent dialogue.",
-                  "Actors need time to develop characters."
+                  "Private conversations were rarely recorded."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "For most of history, nobody recorded what people said to each other in private.",
                 "quote": "nobody recorded what people actually said to each other in private",
                 "para": "\"rarely recorded\" = \"nobody recorded\"",
@@ -480,11 +480,11 @@ export const R35: ReadingTest = {
                 "text": "What is the writer's view of the costume error in Braveheart?",
                 "options": [
                   "It seriously misleads viewers.",
-                  "It does not change viewers' understanding.",
+                  "It should have been corrected before the film was released.",
                   "It was a deliberate choice.",
-                  "It should have been corrected before the film was released."
+                  "It does not change viewers' understanding."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "The writer says the kilt error does not change viewers' understanding of who Wallace was or why he fought.",
                 "quote": "it does not change their understanding of who Wallace was",
                 "para": "\"does not change viewers' understanding\" is almost the same in the passage",

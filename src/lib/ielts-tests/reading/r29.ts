@@ -282,7 +282,7 @@ export const R29: ReadingTest = {
                 "text": "What makes the modern amphibious house different from older floating homes?",
                 "options": [
                   "It is cheaper to build.",
-                  "It can rise higher.",
+                  "It can rise much higher during a serious flood.",
                   "It is a permanent home with ordinary foundations.",
                   "It is always made of concrete."
                 ],
@@ -330,15 +330,15 @@ export const R29: ReadingTest = {
                 "text": "What is said about the system developed in the Mekong Delta?",
                 "options": [
                   "It is now used in thousands of homes.",
-                  "It can be added to houses that already exist.",
+                  "It is made from bamboo and plastic drums.",
                   "It was designed by Dutch engineers.",
-                  "It is made from bamboo and plastic drums."
+                  "It can be added to houses that already exist."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "The low-cost system can be fitted to existing wooden houses.",
                 "quote": "can be fitted to existing wooden houses",
                 "para": "\"added to houses that already exist\" = \"fitted to existing wooden houses\"",
-                "trap": "Bamboo and plastic drums are used in Bangladesh, not Vietnam (D). It was tested in several villages, not thousands of homes (A).",
+                "trap": "Bamboo and plastic drums are used in Bangladesh, not Vietnam (B). It was tested in several villages, not thousands of homes (A).",
                 "tip": "Two similar examples next to each other are a common trap; check which country each detail belongs to."
               },
               {
@@ -346,11 +346,11 @@ export const R29: ReadingTest = {
                 "text": "According to supporters, one advantage of amphibious houses compared with flood walls is that they",
                 "options": [
                   "are easier to insure.",
-                  "can be built on any coast.",
-                  "do not push water onto neighbouring homes.",
-                  "never need maintenance."
+                  "can be built safely on any part of the coast.",
+                  "never need maintenance.",
+                  "do not push water onto neighbouring homes."
                 ],
-                "answer": "C",
+                "answer": "D",
                 "why": "Because an amphibious house does not block the flow of water, it does not push the flood onto neighbouring properties.",
                 "quote": "it does not push the flood onto neighbouring properties",
                 "para": "\"neighbouring homes\" = \"neighbouring properties\"",

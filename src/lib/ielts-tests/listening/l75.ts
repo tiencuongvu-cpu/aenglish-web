@@ -226,8 +226,8 @@ export const L75: ListeningTest = {
               {
                 n: 13,
                 text: "What is the station's newest piece of equipment?",
-                options: ["the aerial ladder platform", "the drone", "the rescue boat"],
-                answer: "B",
+                options: ["the aerial ladder platform", "the rescue boat", "the drone"],
+                answer: "C",
                 why: "The drone is the newest arrival; the station has only had it since March.",
                 quote: "Our newest arrival is the drone",
                 para: "\"newest piece of equipment\" = \"newest arrival\"; \"only had it since March\"",
@@ -248,7 +248,7 @@ export const L75: ListeningTest = {
               {
                 n: 15,
                 text: "What does the speaker say about the home safety visits?",
-                options: ["They include fitting smoke alarms for free.", "They are only for people over 65.", "They have to be booked by phone."],
+                options: ["They include fitting smoke alarms for free.", "They are only for people who are over the age of 65.", "They have to be booked by phone."],
                 answer: "A",
                 why: "On a visit, two firefighters check escape routes and fit smoke alarms free of charge if needed.",
                 quote: "fit smoke alarms free of charge if you need them",
@@ -421,8 +421,8 @@ export const L75: ListeningTest = {
               {
                 n: 25,
                 text: "What do the students decide to do next?",
-                options: ["send a questionnaire to every household", "interview people who are not members", "interview more members of the scheme"],
-                answer: "B",
+                options: ["interview people who are not members", "send a questionnaire to every household", "interview more members of the scheme"],
+                answer: "A",
                 why: "The tutor suggests talking to villagers who decided not to join, and the students agree to find four or five.",
                 quote: "We'll try to find four or five people who aren't members.",
                 para: "\"people who are not members\" = \"people in the village who decided not to join\"",

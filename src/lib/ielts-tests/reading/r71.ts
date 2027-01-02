@@ -576,7 +576,7 @@ export const R71: ReadingTest = {
                 options: [
                   "They appeal to feelings about the past rather than to present-day usefulness.",
                   "They demand opening hours that libraries cannot afford.",
-                  "They are opposed to any use of digital technology.",
+                  "They are opposed to the use of any kind of digital technology in library buildings.",
                   "They exaggerate the number of books that are borrowed.",
                 ],
                 answer: "A",

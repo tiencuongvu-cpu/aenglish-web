@@ -503,11 +503,11 @@ export const R53: ReadingTest = {
                 "text": "What does the writer say about the study published in 2003?",
                 "options": [
                   "It was carried out only in European zoos.",
-                  "It linked repetitive behaviour to the size of an animal's natural range.",
+                  "It showed that stereotypic behaviour is not caused by stress.",
                   "It found that polar bears suffered more than elephants in captivity.",
-                  "It showed that stereotypic behaviour is not caused by stress."
+                  "It linked repetitive behaviour to the size of an animal's natural range."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "The study found stereotypic behaviour was most common in carnivores that range over very large areas in the wild.",
                 "quote": "such behaviour was most common in carnivores that range over very large areas in the wild",
                 "para": "\"repetitive behaviour\" = \"such behaviour\" (stereotypic behaviour); \"the size of an animal's natural range\" = \"range over very large areas in the wild\"",

@@ -448,7 +448,7 @@ export const L01: ListeningTest = {
                 "text": "To join the library, people need to bring",
                 "options": [
                   "a passport.",
-                  "a photograph.",
+                  "a recent photograph.",
                   "proof of their address."
                 ],
                 "answer": "C",

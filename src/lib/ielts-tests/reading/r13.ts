@@ -171,7 +171,7 @@ export const R13: ReadingTest = {
               {
                 n: 29,
                 text: "Why, according to the writer, do children eventually catch up with adults?",
-                options: ["Their brains are more flexible.", "They use dictionaries more effectively.", "They spend far more time exposed to the language.", "Their teachers are better trained."],
+                options: ["Their brains are more flexible.", "They use dictionaries more effectively.", "They spend far more time exposed to the language.", "Their teachers are better trained than teachers of adults."],
                 answer: "C",
                 why: "The writer says children catch up later mainly because they spend so much more time surrounded by the language.",
                 quote: "Children catch up later mainly because they spend so much more time surrounded by the language",

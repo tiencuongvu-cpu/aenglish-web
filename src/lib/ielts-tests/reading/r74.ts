@@ -519,7 +519,7 @@ export const R74: ReadingTest = {
                 n: 32,
                 text: "Why does the writer compare rubbish collection to an all-you-can-eat restaurant?",
                 options: [
-                  "to suggest that councils offer too generous a service",
+                  "to suggest that councils offer residents a service that is too generous",
                   "to show that people throw away too much food",
                   "to point out that people pay the same whatever amount they put out",
                   "to argue that the service is poor value for money",
@@ -537,7 +537,7 @@ export const R74: ReadingTest = {
                 options: [
                   "the present system does not reward people who produce little waste.",
                   "older people find it difficult to recycle.",
-                  "people who live alone should pay lower local taxes.",
+                  "people who live alone should pay lower local taxes than families.",
                   "charging by weight would be unfair to elderly people.",
                 ],
                 answer: "A",

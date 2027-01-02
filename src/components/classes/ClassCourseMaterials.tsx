@@ -78,7 +78,7 @@ export default function ClassCourseMaterials({ course, teacher, className = "", 
           <p className="eyebrow">Everything for this class</p>
           <h2 className="h2 text-2xl">{c.name}</h2>
           <p className="mt-1 text-sm text-mute">
-            {c.weeks} weeks · {c.series !== "core" ? "Starter unit · " : ""}{unitCountOf(c.level)} units · 2 reviews · final test{c.series === "exam10" ? " · 6 mock exams" : ""} · {withAudio} unit recordings. Tap a skill to go straight to it.
+            {c.weeks} weeks · {c.series !== "core" ? "Starter unit · " : ""}{unitCountOf(c.level)} units · 2 reviews · final test{c.series === "exam10" ? " · 20 mock exams" : ""} · {withAudio} unit recordings. Tap a skill to go straight to it.
           </p>
         </div>
         <span className={`badge text-white ${color.solid}`}>{c.short}</span>
@@ -151,6 +151,7 @@ export default function ClassCourseMaterials({ course, teacher, className = "", 
         {c.series === "exam10" && (
           <div className="rounded-2xl border border-line p-4" data-mock-exams>
             <p className="font-bold">Mock exams (40 questions, 60 minutes)</p>
+            <p className="mt-1 text-sm text-mute">Mocks 1 to 6 are in the homework plan. Use mocks 7 to 20 for extra practice; 17 to 20 are a little harder than the real paper.</p>
             <div className="mt-2 flex flex-wrap gap-2 text-sm">
               {items.filter((i) => i.kind === "mock").map((i) => (
                 <Link key={i.code} href={coursePath(i.code)} className="chip bg-butter-100">⏱️ {i.title}</Link>

@@ -506,7 +506,7 @@ export const R62: ReadingTest = {
                   "They strongly support higher spending on space.",
                   "They believe far more is spent on space than is really the case.",
                   "They know little about the Apollo programme.",
-                  "They would prefer the money to go to hospitals.",
+                  "They would prefer all of the money to be given to public hospitals.",
                 ],
                 answer: "B",
                 why: "Surveys found people greatly overestimate the figures, sometimes guessing a quarter of spending goes on space.",

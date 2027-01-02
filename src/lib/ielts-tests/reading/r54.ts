@@ -551,7 +551,7 @@ export const R54: ReadingTest = {
                 "text": "According to paragraph C, when students from similar backgrounds were compared,",
                 "options": [
                   "the advantage of a gap year disappeared completely.",
-                  "students who had taken a gap year did less well.",
+                  "students who had taken a gap year did less well in their final exams.",
                   "some advantage remained, especially for students with disappointing grades.",
                   "only students who had travelled showed any advantage."
                 ],
@@ -567,7 +567,7 @@ export const R54: ReadingTest = {
                 "text": "In paragraph D, the writer says that one advantage of a year out is that students",
                 "options": [
                   "can apply to university knowing their actual results.",
-                  "earn enough money to pay for their course.",
+                  "earn enough money to pay for all of their course.",
                   "have time to visit a range of universities.",
                   "find it easier to change course later."
                 ],
@@ -583,7 +583,7 @@ export const R54: ReadingTest = {
                 "text": "Why does the writer think the economists' calculation is misleading?",
                 "options": [
                   "Graduate salaries have been falling for many years.",
-                  "Most students earn money during their gap year.",
+                  "Most students earn a good deal of money in their gap year.",
                   "The earnings that are lost would come at the end of a career.",
                   "University fees increase every year."
                 ],

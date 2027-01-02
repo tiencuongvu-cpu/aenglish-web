@@ -95,7 +95,7 @@ export const ACTIVE_STUDY = [
 ];
 
 export const TEST_AT_A_GLANCE: [paper: string, time: string, what: string][] = [
-  ["Listening", "about 30 minutes", "Four recorded sections, 40 questions."],
+  ["Listening", "about 30 minutes", "Four recorded parts, 40 questions."],
   ["Reading", "60 minutes", "Three long academic texts, 40 questions."],
   ["Writing", "60 minutes", "Task 1: report on a visual (150+ words, ~20 min). Task 2: essay (250+ words, ~40 min)."],
   ["Speaking", "11–14 minutes", "A face-to-face interview in three parts with an examiner, recorded."],

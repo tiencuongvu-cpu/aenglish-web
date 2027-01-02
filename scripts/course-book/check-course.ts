@@ -132,7 +132,7 @@ function checkCheck(c: CourseCheck) {
   if (c.reading) c.reading.tasks.forEach((ex) => checkEx(`${w} reading`, ex, ex.kind === "gaps" ? c.reading!.paras.join(" ") : undefined));
   c.exercises.forEach((ex) => checkEx(w, ex));
   // The Grade 10 entrance paper is 40 multiple-choice questions with no writing part, so its test and mocks have none.
-  const paperOnly = /^G9-(T|M\d)$/.test(c.code) && !c.writing.prompt.trim();
+  const paperOnly = /^G9-(T|M\d+)$/.test(c.code) && !c.writing.prompt.trim();
   if (!paperOnly && !c.writing.model.trim()) errors.push(`${w}: writing model missing`);
   if (paperOnly && c.exercises.reduce((n, ex) => n + ex.items.length, 0) !== 40) errors.push(`${w}: the paper should have 40 questions`);
 }

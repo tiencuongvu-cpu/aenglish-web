@@ -21,7 +21,7 @@ or tasks: only its topics and grammar list. Read that file, then `src/lib/course
 - File and export: `src/lib/course/units/g9-05.ts` → `export const G9_05: CourseUnit = { ... };` with
   `import type { CourseUnit } from "../types";`. Starter = `g9-00.ts` / `G9_00`, `no: 0`, code "G9-00".
   Reviews `g9-r1.ts` (`G9_R1`, code "G9-R1"), `g9-r2.ts` (`G9_R2`, "G9-R2"); end-of-course test `g9-test.ts`
-  (`G9_TEST`, code "G9-T"); mock exams `g9-m1.ts` … `g9-m6.ts` (`G9_M1`, code "G9-M1"). Those use
+  (`G9_TEST`, code "G9-T"); mock exams `g9-m1.ts` … `g9-m20.ts` (`G9_M1`, code "G9-M1"). Those use
   `import type { CourseCheck } from "../types";`. `level: "G9"`. `reading.words: 0`.
 - `topic` (units only), one of: environment, nature, health, science, education, work, society, culture,
   food, places, language.
@@ -109,7 +109,7 @@ Grade 9 students really make and exam strategy. 2–3 `vn` notes per unit + `vnT
 - `speaking`: 4–5 lines (questions, and one "Talk for one minute about …" cue).
 - `writing`: { prompt, target: "100–130 words", model (100–130 words) }. `vnTip`.
 
-## End-of-course test (G9-T) and mock exams (G9-M1 … G9-M6): `CourseCheck`
+## End-of-course test (G9-T) and mock exams (G9-M1 … G9-M20): `CourseCheck`
 - kind "test" (G9-T, title "End-of-course test", covers "Units 1–12") or "mock" (title "Mock exam 1", covers
   "The whole paper"), `minutes: 60`, no `reading`, `speaking: []`,
   `writing: { prompt: "", target: "", model: "" }`, `vnTip` (one exam-day tip in Vietnamese).
@@ -137,6 +137,9 @@ Grade 9 students really make and exam strategy. 2–3 `vn` notes per unit + `vnT
   not whole sentences; only one fits each gap by meaning, grammar and linking, e.g. after "However,").
 - Each paper uses its own set of topics (like the 2026 paper: energy at school, automation and future jobs,
   time management, a Green Week notice, traditions). Never repeat a text or a question across papers.
+- Every `why` says why the key is right and why the tempting wrong options fail (about 15–40 words). Never
+  refer to an option by its letter or its place.
+- Mocks 17–20 are a little harder than the real paper (inversion, mixed conditionals, reduced clauses).
 - Answer key spread: about 10 of each letter A–D (8–12), never four in a row the same.
 
 ## Check before you finish
@@ -148,7 +151,7 @@ Grade 9 students really make and exam strategy. 2–3 `vn` notes per unit + `vnT
 
 ## Where the course lives on the site (24 Dec 2026)
 - Exam format, sources and the 12 parts (rebuilt 25 Dec 2026 from the 2026 paper, test code 021): `src/lib/course/framework-exam10.ts` (header comment and `EXAM_PARTS`).
-- Catalogue, schedule (16 weeks, mocks in weeks 8, 10, 12, 14, 15, 16), price: `src/lib/course/catalogue.ts`
+- Catalogue, schedule (16 weeks, mocks 1–6 in weeks 8, 10, 12, 14, 15, 16; 7–20 are extra practice, `EXAM10_MOCKS`), price: `src/lib/course/catalogue.ts`
   (series `exam10`, slug `grade-10-entrance`). Course page `/courses/grade-10-entrance`; units `/course/g9`.
 - Book PDFs (`?book=homework`, `?book=teacher` on `/course-print/g9`, server with BOOK_PRINT=1, then
   `scripts/course-book/render.py`); file names in `src/lib/course/book-files.ts`.

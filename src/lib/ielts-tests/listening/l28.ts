@@ -442,7 +442,7 @@ export const L28: ListeningTest = {
                 "text": "Who buys most of the village's hats?",
                 "options": [
                   "tourists",
-                  "local farmers",
+                  "farmers who live nearby",
                   "traders for city shops"
                 ],
                 "answer": "C",
@@ -806,7 +806,7 @@ export const L28: ListeningTest = {
                 "text": "What will the students write together?",
                 "options": [
                   "the case study",
-                  "the section on carbon",
+                  "the section on carbon emissions",
                   "the introduction and conclusion"
                 ],
                 "answer": "C",

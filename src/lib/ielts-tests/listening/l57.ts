@@ -425,7 +425,7 @@ export const L57: ListeningTest = {
                 "n": 12,
                 "text": "What does the guide say about the original lens?",
                 "options": [
-                  "It was made in France.",
+                  "It was made by a company in France.",
                   "It is on display in another museum.",
                   "It was damaged in a storm."
                 ],
@@ -455,11 +455,11 @@ export const L57: ListeningTest = {
                 "n": 14,
                 "text": "What does the guide say about the foghorn?",
                 "options": [
-                  "It is sounded every day at noon.",
                   "It is only sounded on special occasions.",
+                  "It is sounded every day at noon.",
                   "It no longer works."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "After complaints from the village, the foghorn is now only sounded on special occasions.",
                 "quote": "now we only sound it on special occasions",
                 "para": "\"is only sounded\" = \"we only sound it\"",

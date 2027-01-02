@@ -546,7 +546,7 @@ export const R84: ReadingTest = {
                 options: [
                   "It is entirely unrealistic.",
                   "It has some support from history but ignores an important difference.",
-                  "It describes what is already happening in most esports.",
+                  "It describes what is already happening in most of the world's esports.",
                   "It depends on publishers losing money.",
                 ],
                 answer: "B",

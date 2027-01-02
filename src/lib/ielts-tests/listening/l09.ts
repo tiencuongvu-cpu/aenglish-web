@@ -496,7 +496,7 @@ export const L09: ListeningTest = {
                 "n": 15,
                 "text": "Cycle training in schools will be",
                 "options": [
-                  "only for older pupils.",
+                  "only for the older pupils.",
                   "provided by trained instructors.",
                   "paid for by parents."
                 ],
@@ -840,7 +840,7 @@ export const L09: ListeningTest = {
                 "text": "What do they say is the main weakness of research in this area?",
                 "options": [
                   "Too few studies are done in real study situations.",
-                  "The samples are always too small.",
+                  "The samples are always much too small.",
                   "Researchers ignore personality."
                 ],
                 "answer": "A",
@@ -855,10 +855,10 @@ export const L09: ListeningTest = {
                 "text": "What will Emily prepare for the seminar?",
                 "options": [
                   "the slides",
-                  "the handout",
-                  "both the slides and the handout"
+                  "both the slides and the handout",
+                  "the handout"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Jack first offers to do the handout, but Emily changes the plan: she will do the handout and Jack the slides.",
                 "quote": "I'd rather do the handout",
                 "para": "\"What will Emily prepare\" = \"Actually, I'd rather do the handout\"",

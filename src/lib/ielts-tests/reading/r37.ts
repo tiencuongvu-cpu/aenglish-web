@@ -52,11 +52,11 @@ export const R37: ReadingTest = {
                 "text": "What does the writer say about many of the Nazca drawings?",
                 "options": [
                   "They are mostly pictures of birds.",
-                  "Their shapes are clearest when seen from above.",
+                  "They are found only near the town of Nazca.",
                   "They were made in a few hours.",
-                  "They are found only near the town of Nazca."
+                  "Their shapes are clearest when seen from above."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "Many drawings are so large that their shapes can only be understood from the air or the hills.",
                 "quote": "their shapes can only be properly understood from the air or from the surrounding hills",
                 "para": "\"seen from above\" = \"from the air or from the surrounding hills\"",
@@ -83,12 +83,12 @@ export const R37: ReadingTest = {
                 "n": 3,
                 "text": "Why are the stones on the desert surface dark?",
                 "options": [
-                  "They are covered in dust.",
                   "The iron in them has rusted.",
+                  "They are covered in dust.",
                   "They have been burnt by the sun.",
                   "They came from a volcano."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "Iron in the stones has slowly rusted over time, turning them reddish-brown.",
                 "quote": "because iron in the stones has slowly rusted",
                 "para": "\"The iron in them has rusted\" = \"iron in the stones has slowly rusted\"",
@@ -100,11 +100,11 @@ export const R37: ReadingTest = {
                 "text": "Paul Kosok's idea about the lines came from",
                 "options": [
                   "old documents he found.",
-                  "something he noticed at sunset.",
+                  "photographs taken from planes.",
                   "conversations with local people.",
-                  "photographs taken from planes."
+                  "something he noticed at sunset."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "Standing on a line at sunset, Kosok saw the sun going down at its end.",
                 "quote": "he noticed that the sun was going down almost exactly at the end of it",
                 "para": "\"something he noticed at sunset\" = \"he noticed that the sun was going down\"",
@@ -134,7 +134,7 @@ export const R37: ReadingTest = {
                   "were larger than the older figures.",
                   "were meant to be seen by people walking past.",
                   "showed only plants.",
-                  "were further from footpaths."
+                  "were much further away from the ancient footpaths."
                 ],
                 "answer": "B",
                 "why": "The smaller figures seem designed to be seen by travellers walking past.",
@@ -632,7 +632,7 @@ export const R37: ReadingTest = {
                 "text": "The Big Five model was developed by",
                 "options": [
                   "studying the words people use to describe each other.",
-                  "observing young children over many years.",
+                  "observing young children over a period of many years.",
                   "testing people in one country only.",
                   "comparing the results of type-based tests."
                 ],

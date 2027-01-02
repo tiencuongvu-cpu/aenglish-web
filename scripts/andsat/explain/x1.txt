@@ -1,0 +1,251 @@
+@x1.1 8d1891
+S Lời khen: văn "TRANSPARENT", trong như cửa kính, không ai để ý.
+S Sau dấu hai chấm: câu văn cân nhắc kỹ tới mức cửa kính ấy "has been ARRANGING the view". Văn không hề trong suốt.
+S Khen mà khen nhầm đặc điểm: misplaced (đặt sai chỗ), đáp án C.
+A Grudging = miễn cưỡng. Giới phê bình khen thật lòng, không ai tiếc lời.
+B Gratuitous = vô cớ, không đáng có. Lời khen có lý do, chỉ là lý do ấy sai. Đáp án á quân.
+D Prescient = biết trước tương lai, lại là lời đánh giá tốt, trái với phần sau.
+M Câu cuối là bằng chứng chốt: nhà phê bình quay lại tìm ví dụ cho sự giản dị mà KHÔNG tìm được. Bằng chứng ấy bác nội dung lời khen, không bác thái độ người khen.
+
+@x1.2 82e286
+S "Does NOT so much refute... as ___": không phải bác bỏ, mà là một việc nhẹ hơn.
+S Việc ấy: cho thấy kết quả "hold ONLY for engines operating at sea level". Trong phạm vi đó vẫn đúng hết.
+S Vẽ giới hạn quanh kết quả: circumscribe, đáp án B.
+A Obviate = làm cho không còn cần tới. Nhưng kỹ sư ven biển vẫn cần các số liệu ấy.
+C Supersede = thay thế cái cũ. Các số đo cũ vẫn dùng được, không bị thay. Đáp án á quân.
+D Corroborate = xác nhận. Nếu chỉ xác nhận thì các tuyến đường sắt trên núi đâu cần đo lại.
+M Not so much A as B = B đúng hơn là A. Gốc từ: circum (quanh) + scribe (vẽ), tức là khoanh vùng.
+
+@x1.3 bbf09c
+S Hai sử gia cùng ghi một ngày, nghe như hai nhân chứng. Nhưng điều đó "is LESS telling than it seems".
+S Lý do: "both draw on the SAME lost letter". Thư sai thì cả hai cùng sai.
+S Neither is INDEPENDENT of the other: đáp án A.
+B Critical of = phê phán. Họ có chê nhau hay không thì việc trùng ngày vẫn vậy. Đáp án á quân vì ta hay nghĩ nhân chứng tốt phải biết nghi ngờ.
+C Worthy of = xứng đáng với. Bài không chấm giá trị của ai.
+D Representative of = đại diện cho. Không ai nói cuốn này đại diện cho cuốn kia.
+M Hai nguồn trùng nhau chỉ đáng tin khi chúng ĐỘC LẬP. Câu cuối nói hộ: "hearing one witness twice".
+
+@x1.4 a7c6b1
+S "Though often described as ___, the inventor IN FACT...": từ cần điền trái với việc bà làm.
+S Bà kể mọi thiết kế hỏng "FREELY to anyone who visited". Hàng xóm chỉ khổ vì bà giải thích mãi không hết.
+S Trái với cởi mở là giấu giếm: secretive, đáp án D.
+A Unsuccessful = không thành công. Ghi lại thất bại không bác điều này. Đáp án á quân vì có failed design.
+B Prolific = làm ra nhiều. Số lượng phát minh không bị bàn tới.
+C Meticulous = tỉ mỉ. Ghi chép kỹ càng lại xác nhận từ này, trong khi cần điều trái ngược.
+M Though thought to be X, in fact Y: X là điều Y BÁC. Tìm Y ở chi tiết mạnh nhất (freely to anyone), rồi lật lại.
+
+@x1.5 90cf90
+S Câu thứ tư có hai nửa. "They decided WELL": công nhận kết quả đúng.
+S "Does NOT mean that they had no decision to make": nhưng vẫn phải phán đoán, vì tấm kính ảnh ít và mờ.
+S Nhận vế này, giữ vế kia: đáp án B.
+A Độ cong đo được, "by ROUGHLY the predicted amount".
+C Câu cuối phân biệt bị buộc phải tin với có lý để tin, không bác bỏ sự phân biệt nào.
+D Tác giả nói họ có lý do tốt, không nói họ thiên vị. Đáp án á quân vì chuyện chọn ảnh dễ gợi nghi ngờ.
+M Mẫu "That X does not mean Y": tác giả ĐỒNG Ý với X và chặn kết luận Y. Đáp án đúng phải có cả grants lẫn insists.
+
+@x1.6 2c0b56
+S Cô Vail khen học sinh "improving" khi cha mẹ vừa GHÉ thăm.
+S Người kể học dốt cả năm. Chú gửi một xe THAN tháng Giêng, thế là "DISCOVERED to have been improving all along".
+S Lời nhận xét chạy theo món quà, kể bằng giọng hóm: đáp án A.
+B Cô có nói tránh bằng "finding their feet", nhưng mấu chốt là lời khen đổi theo việc gia đình làm. Đáp án á quân.
+C Than là món quà, không phải chuyện lớp học lạnh.
+D Học lực không hề khá lên. Hiểu câu đùa theo nghĩa đen mới thấy vậy.
+M Wry = hóm hỉnh, hơi chua. Khi hai việc đặt cạnh nhau (có than, có tiến bộ), hỏi xem tác giả muốn ta nối chúng thế nào.
+
+@x1.7 48965f
+S Text 1: phải thuyết phục CHA MẸ nói với con. Trường học không thay được gia đình.
+S Text 2: cha mẹ dưới năm mươi gần như KHÔNG BIẾT tiếng. Trường mầm non dạy trẻ, trẻ mang tiếng về nhà, rồi cha mẹ đi học theo.
+S Nơi cha mẹ không biết, trường có thể đưa ngôn ngữ vào nhà: đáp án D.
+A Text 2 cho thấy trường có ích ngay cả khi cha mẹ chưa biết tiếng.
+B Ông bà là người dạy, không bị đổ lỗi.
+C Text 2 vẫn coi việc nói ở nhà là quan trọng, chỉ đổi con đường tới đó. Đáp án á quân nếu nghĩ hai bài trái nhau hoàn toàn.
+M Hai tác giả có thể cùng MỤC TIÊU mà khác CHIỀU: Text 1 từ nhà ra, Text 2 từ trường vào nhà. Đừng chọn đáp án bác luôn mục tiêu chung.
+
+@x1.8 2b4669
+S Text 1: điếc nên nhạc sĩ viết cho TRANG GIẤY, không theo tai nữa.
+S Text 2: sổ nháp đầy sửa đổi về MÀU ÂM, chuyển nốt từ viola sang violin. Người không quan tâm tiếng vang ra sao thì không sửa vậy.
+S Mất thính giác khác với mất quan tâm tới âm thanh: đáp án C.
+A Text 2 không so các tứ tấu sau với tứ tấu đầu.
+B Sổ nháp là bằng chứng của Text 2. Text 1 không dùng tới. Đáp án á quân nếu lẫn hai bài.
+D Lý do ông viết tiếp không được nhắc.
+M "Mistakes X for Y" = tưởng X là Y. Dạng này rất hay cho Cross-Text: Text 1 có dữ kiện đúng (điếc) nhưng suy ra sai.
+
+@x1.9 9bc1a6
+S Người chê nhìn vào TỈ LỆ: đa số khách là người đủ tiền.
+S Tác giả nhìn cả tổng số: người thu nhập thấp từ 4% của tổng nhỏ lên 9% của tổng GẤP BA.
+S Lấy tổng cũ là 100: trước có 4 người, nay 9% của 300 là 27 người. Đông hơn nhiều: đáp án D.
+A Tác giả không đề nghị thu phí ai.
+B 9% thì còn xa mới thành đa số. Đáp án á quân vì nửa đầu đúng giọng tác giả.
+C Tác giả nhận rằng nhận xét về người đủ tiền là "accurate".
+M Tỉ lệ nhỏ trên tổng lớn vẫn có thể là số đông người. Gặp share và total cùng lúc thì thử ngay với số 100.
+
+@x1.10 3194f8
+S Tác giả "DISTRUST" người đi về với đầy câu trả lời.
+S Người đi hay hơn trở về với "old certainties a little LOOSENED", cả về con phố mình rời đi.
+S Giá trị của chuyến đi là làm lung lay điều tưởng chắc, kể cả ở nhà: đáp án B.
+A Hiểu chắc về người khác là điều tác giả không tin.
+C Chợ lúc bình minh là ví dụ cho hiểu biết hẹp, không phải điều đáng khen. Đáp án á quân vì chi tiết ấy rất đẹp.
+D Loosened = nới lỏng, không phải hài lòng hơn với phố nhà mình.
+M Có hai kiểu người được so thì đáp án lấy từ người tác giả KHEN ("the better traveler"). Chi tiết của người bị chê thường làm mồi.
+
+@x1.11 0cec70
+S Hai thuyết. Okada: nai SỢ nên không đứng lâu ở chỗ trống bên suối. Thuyết kia: sói ăn bớt nên ÍT nai đi.
+S Để tách: số nai phải không đổi, và liễu chỉ cao ở chỗ TRỐNG.
+S Đáp án C có cả hai điều kiện.
+A Liễu cao cả nơi chưa có sói thì nguyên nhân là thứ khác.
+B Nai ăn nhiều loại cây hơn, không nói chúng đứng ở đâu.
+D Liễu cao khắp nơi đúng lúc nai giảm mạnh: ủng hộ thuyết kia. Đáp án á quân vì cũng có sói, nai và liễu khớp nhau.
+M Với mỗi thuyết, viết ra điều nó DỰ ĐOÁN về nơi chốn: sợ thì chỉ chỗ trống, ít nai thì chỗ nào cũng vậy. Đáp án nằm ở chỗ hai dự đoán khác nhau.
+
+@x1.12 252c5d
+S Lý lẽ của Berg: nét cọ ở BÀN TAY giống lối của cô con gái, nên cô vẽ BỨC TRANH.
+S Lý lẽ ấy ngầm cho rằng ai vẽ bàn tay thì người đó vẽ cả tranh.
+S Nếu xưởng thường để PHỤ TÁ vẽ tay thì cái ngầm ấy sụp: đáp án A.
+B Cô ký các tranh đã BÁN. Bức này có thể chưa từng bán, và điều này không chạm tới nét cọ. Đáp án á quân.
+C Cùng người mẫu không cho biết ai cầm cọ.
+D Tay giống nhau là củng cố cho Berg.
+M Undermine the REASONING khác với bác kết luận: phải đánh vào mắt xích nối bằng chứng với kết luận. Viết mắt xích ấy ra trước.
+
+@x1.13 323ea5
+S Nhà báo nhìn tổng: X 50%, Y 30%.
+S Từng ngành. Design: X 48 trên 80 là 60%, Y 14 trên 20 là 70%. Law: X 2 trên 20 là 10%, Y 16 trên 80 là 20%.
+S Ngành nào Y cũng CAO hơn. Tổng của Y thấp vì 80 trong 100 người nộp vào Law, ngành khó vào. Đáp án C.
+A Cho thấy Law khó hơn, nhưng chưa nói hai nhóm ra sao. Đáp án á quân vì là một nửa lời giải.
+B So 16 với 2 người mà quên số người nộp khác nhau.
+D Chính là số liệu của nhà báo.
+M Nghịch lý Simpson: nhóm thắng ở từng phần vẫn thua ở tổng, vì dồn vào phần khó. Lời giải đủ cần TỈ LỆ từng phần và lý do tổng bị lệch.
+
+@x1.14 0813b6
+S Lý lẽ của cô: với trại nhỏ, tránh mùa THẢM HỌA quan trọng hơn được mùa thật to.
+S Mùa tệ nhất là năm khô: Sarno 1.9, Teva 3.8.
+S Teva gấp đôi đúng lúc nguy nhất: đáp án A.
+B Năm thường chênh 0.5 không phải chuyện thảm họa.
+C Trung bình của Sarno cao hơn là điều cô đã biết và chấp nhận. Đáp án á quân nếu quên đang cần ủng hộ ai.
+D Năm mưa Sarno hơn là lý do để chọn Sarno.
+M Avoid disaster = so mức THẤP NHẤT của từng bên. Maximize = so mức cao nhất. Xác định đang so cái nào trước khi nhìn bảng.
+
+@x1.15 c322e6
+S Mẫu chỉ gồm máy bay ĐÃ TRỞ VỀ.
+S Lỗ ở cánh và đuôi: bị bắn ở đó vẫn bay về được.
+S Ít lỗ ở động cơ vì máy bay trúng chỗ ấy không về nổi: đáp án D.
+A Không có thông tin động cơ được bọc kỹ hơn.
+B Đó là cách hiểu khi quên những chiếc đã mất. Đạn bắn khắp nơi, chỉ là ta không thấy chúng. Đáp án á quân.
+C Ông nói về việc hiểu mẫu, không đề nghị bỏ chiếc nào.
+M Thiên lệch sống sót: hỏi ai KHÔNG có mặt trong mẫu, và vì sao. Chỗ trống trong dữ liệu có khi là chỗ nguy nhất.
+
+@x1.16 d73747
+S Nghĩ BA lý do thì tin hơn. Nghĩ MƯỜI lý do thì bớt tin.
+S Danh sách mười lý do lại thuyết phục HƠN, nên không phải do chất lượng lý do.
+S Khác nhau ở chỗ nghĩ ba cái thì dễ, mười cái thì vất vả. Họ dựa vào sự dễ dàng: đáp án B.
+A Giám khảo thấy danh sách dài hay hơn, mà người viết nó lại kém tin.
+C Nhiều lý do hơn thì phải tin hơn, kết quả lại ngược. Đáp án á quân vì số lượng là thứ thay đổi rõ nhất.
+D Mức tin ban đầu không được nêu là khác nhau.
+M Less by X than by ___: loại dần từng yếu tố bằng kết quả. Số lượng loại, chất lượng loại, còn lại là CẢM GIÁC lúc làm.
+
+@x1.17 1f505b
+S Sổ cảng này KHÔNG ghi thiếc. Sổ ba cảng nước ngoài lại ghi thiếc tới từ đây gần như mỗi năm.
+S Ai có lý do khai sai? Quan nước ngoài "had NO reason to invent shipments". Thuyền trưởng thì phải nộp THUẾ cho mỗi tấn khai ra.
+S Mỏ vẫn mua máy bơm, tức là vẫn khai thác. Thiếc có đi, chỉ là không khai: đáp án D.
+A Thiếc vẫn tới nơi đều đặn, nhu cầu không mất.
+B Thuyền trưởng vẫn bị thu thuế.
+C Nói ngược bên đáng tin với bên có động cơ gian. Đáp án á quân nếu đọc nhanh cụm rather than.
+M Hai nguồn trái nhau: tin bên KHÔNG có lợi khi nói dối. Tìm câu nói về động cơ (had no reason, paid a duty).
+
+@x1.18 26d088
+S Vế trước, bỏ phần chen: "The conductor... HAD one unbreakable rule about the final movement". Đủ câu.
+S Vế sau: "once it began, NO ONE... WAS to be let into the hall". Đủ câu, và chính là nội dung của quy tắc.
+S Câu đủ + lời giải thích: dấu hai chấm, đáp án A.
+B Không có dấu thì hai câu dính nhau.
+C Chấm phẩy rồi and là thừa, và mất ý đây là nội dung quy tắc.
+D Chỉ có phẩy là comma splice. Đáp án á quân vì once it began trông như phần nối thêm của vế trước.
+M Cụm "one rule", "one thing", "a simple reason" ở cuối vế trước gần như gọi dấu hai chấm. Vẫn phải kiểm vế trước đủ câu.
+
+@x1.19 680be3
+S Chủ ngữ: notebooks. Động từ chính: DESCRIBE.
+S "Which she kept from 1921 until her death" chen giữa, đã mở bằng phẩy sau notebooks.
+S Đóng bằng phẩy trước describe: đáp án C.
+A Chấm phẩy cắt chủ ngữ khỏi động từ.
+B Thiếu dấu đóng. Đáp án á quân vì đọc liền vẫn thấy xuôi.
+D They thành chủ ngữ thứ hai, notebooks bị bỏ lơ lửng.
+M Mệnh đề which mở bằng phẩy thì phải đóng bằng phẩy. Thử bỏ cả cụm: "The botanist's notebooks describe..." còn nguyên câu.
+
+@x1.20 da8b56
+S Chủ ngữ là CẢ cụm "Whether the manuscript was lost... or... sold in secret... to pay the owner's debts".
+S Động từ chính là IS: cả chuyện đó là một câu hỏi.
+S Không đặt dấu giữa chủ ngữ và động từ: đáp án B.
+A Phẩy trước is cắt chủ ngữ khỏi động từ. Cụm "as a rival family always claimed" đã đóng bằng phẩy của riêng nó rồi. Đáp án á quân.
+C Chấm phẩy cũng cắt, lại còn cần câu đủ hai bên.
+D Trước hai chấm chưa phải câu đủ.
+M Chủ ngữ dài tới đâu cũng không có phẩy trước động từ. Đếm phẩy: phần chen nào đã đủ cặp thì đừng thêm phẩy thứ ba.
+
+@x1.21 dfefdd
+S Danh sách ba chất liệu: "in STONE, which was cheap; in BRONZE, when...; and... in ICE".
+S Các mục có dấu phẩy bên trong, nên ngăn nhau bằng chấm phẩy. Dấu đầu tiên sau cheap đã là chấm phẩy.
+S Mục hai kết thúc ở found, cần chấm phẩy nữa: đáp án D.
+A Thiếu dấu thì bronze dính vào ice.
+B Hai chấm không ngăn các mục.
+C Phẩy khác loại với dấu đã dùng ở trên. Đáp án á quân vì trước and ta quen dùng phẩy.
+M Danh sách có phẩy bên trong thì dùng chấm phẩy giữa MỌI mục, kể cả trước and. Nhìn dấu sau mục đầu để bắt chước.
+
+@x1.22 179bf2
+S Chủ ngữ: "NOT ONE". Gạch "of the many theories that...", rồi cụm including giữa hai phẩy.
+S Còn lại: Not one ___ for the tools. Số ít.
+S Accounts: đáp án A.
+B Have accounted là số nhiều.
+C Account cũng số nhiều, hợp với theories chứ không hợp với one. Đáp án á quân.
+D Accounting không phải động từ chia, câu sẽ không có động từ chính.
+M Càng nhiều danh từ số nhiều chen giữa (theories, settlers, two) thì càng phải quay lại đầu câu. Not one = số ít.
+
+@x1.23 ab0c15
+S "Like THOSE of many composers": those thay cho một danh từ số nhiều ở sau dấu phẩy.
+S Của các nhạc sĩ khác là TÁC PHẨM, nên bên này cũng phải là tác phẩm.
+S "Boulanger's early WORKS show...": đáp án B.
+A So those với the influence, lại khác số.
+C So với older French music.
+D So tác phẩm của người khác với chính BÀ. Nghe thuận tai vì câu trước nói về bà. Đáp án á quân.
+M Like A, B: A và B phải cùng LOẠI. Gặp those of thì hỏi those là gì, và chữ ấy phải đứng ngay sau dấu phẩy.
+
+@x1.24 52b128
+S Mệnh đề whose: chủ ngữ là "CEILING AND BALCONIES", hai thứ, số nhiều.
+S "Blackened by a century of smoke" là phần chen. Động từ cần điền: bị sơn lại.
+S Were: đáp án C.
+A They were thêm một chủ ngữ thừa.
+B Was hợp với theater, nhưng theater đi với reopens ở cuối câu. Đáp án á quân.
+D Being không phải động từ chia, mệnh đề whose sẽ thiếu động từ.
+M Câu có hai mệnh đề lồng nhau thì ghép từng cặp: theater... reopens, ceiling and balconies... were. Mỗi chủ ngữ một động từ.
+
+@x1.25 d5f5b0
+S Câu trước: tốn kém, sáu năm, mà thuốc KHÔNG hơn giả dược. Tin xấu.
+S Câu sau: các nhà nghiên cứu lại "ENCOURAGED".
+S Dù vậy vẫn vui: Still, đáp án C.
+A Thus = vì vậy. Kết quả kém không làm người ta phấn khởi. Lý do thật nằm sau because. Đáp án á quân.
+B Specifically đưa chi tiết của ý trước, ở đây ý đổi chiều.
+D Meanwhile chỉ hai việc cùng lúc.
+M Because nằm sau chỗ trống giải thích vì sao có sự bất ngờ. Nó không biến quan hệ giữa hai câu thành nhân quả.
+
+@x1.26 e2f477
+S Hai câu trước: bản đồ ĐỦ mọi thứ thì to bằng mặt đất, không mang, không mở ra được.
+S Câu cuối rút ra: giá trị của bản đồ ở chỗ nó BỎ BỚT.
+S Kết luận, nói hơi nghịch lý: In a sense, then, đáp án A.
+B At the same time thêm một mặt khác, mà câu này suy ra từ hai câu trên.
+C Ví dụ phải cụ thể hơn, câu này lại khái quát hơn. Đáp án á quân nếu không để ý chiều từ cụ thể lên chung.
+D On the other hand cần hai mặt trái nhau.
+M Chữ THEN trong cụm nối = vậy thì. In a sense làm dịu một kết luận nghe lạ tai.
+
+@x1.27 f1d956
+S Ba yêu cầu: nhắc điều người nghe ĐÃ BIẾT (tác giả thiếu nhi), giới thiệu KHOA HỌC, nhấn giá trị LÂU DÀI.
+S Đã biết: Peter Rabbit. Khoa học: tranh vẽ nấm. Lâu dài: "STILL consulted".
+S Đáp án B có đủ ba.
+A Chỉ có khoa học, thiếu hai yêu cầu kia.
+C Có Peter Rabbit và bài báo khoa học, nhưng kết ở chuyện phụ nữ không được dự họp, tức là rào cản. Đáp án á quân.
+D Nói sách thiếu nhi vẫn được đọc, không có khoa học, và ghi chú cũng không nói vậy.
+M Mục tiêu dài thì đánh số từng yêu cầu rồi chấm. Lasting value phải có dấu hiệu của HIỆN TẠI: still, today, now.
+
+@x1.28 021e2a
+S Mục tiêu: phép đo của Patterson CHỐNG lại lời của ngành xăng ra sao.
+S Lời ngành xăng: chì trong môi trường là TỰ NHIÊN. Phép đo: băng sau 1923 nhiều chì hơn hẳn băng cũ.
+S Đáp án D nối phép đo với lời bị bác.
+A Có lời ngành xăng, có Patterson, nhưng không nói ông tìm thấy GÌ. Đáp án á quân.
+B Tả ông đo ở đâu, dừng trước kết quả.
+C Cũng chỉ nói tìm thấy chì, không nhắc lời nào bị bác.
+M How X challenged Y: cần KẾT QUẢ của X, lời Y, và chỗ hai bên đụng nhau. Nếu chì là tự nhiên thì băng cũ cũng phải nhiều chì.

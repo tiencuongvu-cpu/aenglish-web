@@ -1,0 +1,323 @@
+@p15.1 e16266
+S Gạch mục tiêu: điều làm axolotl UNUSUAL (khác thường).
+S Trong ghi chú, điều con vật khác không làm được là mọc lại chân, một phần tim và não.
+S Đáp án nêu khả năng ấy: D.
+A Nói việc của nhà khoa học. Họ nghiên cứu nó vì nó lạ, nhưng câu này không nói lạ ở đâu. Đáp án á quân.
+B Là salamander và sống trong hồ thì nhiều con khác cũng vậy.
+C Nói về mấy cái hồ, còn không nhắc tới axolotl.
+M Dạng Synthesis: mọi đáp án đều ĐÚNG với ghi chú. Chỉ hỏi một điều: câu nào làm đúng mục tiêu?
+
+@p15.2 2fa97d
+S Mục tiêu: nhấn mạnh CHIỀU DÀI.
+S Ghi chú về chiều dài chỉ có một: 165 kilometers.
+S Câu duy nhất có con số ấy, lại đặt ngay đầu: đáp án C.
+A Nhấn vào tàu cao tốc và năm mở.
+B Chỉ có năm mở và tên nước.
+D Giống câu đúng về cách viết, nhưng mở đầu bằng năm 2011 thay vì chiều dài. Đáp án á quân.
+M Mục tiêu nhắc một đại lượng (length, age, cost) thì dò con số tương ứng trước. Câu thiếu số ấy bị loại ngay.
+
+@p15.3 a30b53
+S Mục tiêu có hai phần: PHÁT HIỆN năm 1823, và người đọc CHƯA BIẾT bà.
+S Phát hiện: bộ xương plesiosaur hoàn chỉnh đầu tiên. Giới thiệu: "English fossil collector".
+S Câu có đủ cả hai: đáp án B.
+A Tính khoảng cách năm mà không nói bà tìm thấy gì.
+C Giới thiệu bà và anh trai, nhưng thiếu phát hiện năm 1823.
+D Có năm, có nơi, nhưng chỉ nói "her discovery", không cho biết là gì. Đáp án á quân.
+M Người nghe chưa biết (never heard of) thì câu phải cho biết nhân vật LÀ AI. Tách mục tiêu thành từng phần rồi đánh dấu từng phần.
+
+@p15.4 f5d7fc
+S Mục tiêu: một điểm KHÁC nhau giữa HAI loại trà.
+S Trà xanh: làm nóng sớm. Trà đen: để ngoài không khí hàng giờ.
+S Đáp án A nhắc cả hai loại và nối bằng "but".
+B Chỉ nói về trà đen, không có gì để so. Đáp án á quân vì có chi tiết đúng chỗ khác nhau.
+C Cùng cây, cùng có caffeine: đó là hai điểm giống.
+D Nói trà nói chung, không tách hai loại.
+M Difference cần đủ HAI bên và một từ đối lập (but, whereas, while). Thiếu một bên là loại.
+
+@p15.5 0829a6
+S Mục tiêu: vai trò của con ĐỰC trong việc chăm TRỨNG.
+S Ghi chú: giữ trứng trên chân khoảng hai tháng, và nhịn ăn suốt thời gian đó.
+S Đáp án D có cả con đực và quả trứng.
+A Đây là việc của con cái.
+B Nói mùa sinh sản, không nhắc con đực.
+C Có con đực nhịn ăn, nhưng không nói nó giữ trứng. Đáp án á quân.
+M Gạch HAI từ khóa trong mục tiêu (male, egg). Câu đúng phải chứa cả hai, không chỉ một.
+
+@p15.6 97a7ef
+S Mục tiêu: một ƯU ĐIỂM của HỆ THỐNG chữ Braille.
+S Ghi chú: mỗi chữ đủ nhỏ để sờ bằng một đầu ngón tay, trong khi sách cũ dùng chữ to.
+S Đáp án A nêu đúng điểm tiện ấy.
+B Có nhắc sách cũ nhưng không nói hệ thống mới hơn ở đâu. Đáp án á quân.
+C Mười lăm tuổi là điều đáng khen ở ông, không phải ở hệ thống.
+D Tiểu sử, không nhắc gì tới hệ thống.
+M Phân biệt khen NGƯỜI với khen VẬT. Mục tiêu hỏi hệ thống thì câu phải nói hệ thống làm được gì.
+
+@p15.7 e3ba46
+S Mục tiêu có chữ WHY: cần lý do ra đời.
+S Ghi chú: ông "needed an INDOOR game for his students in winter".
+S Câu có "because" và lý do ấy: đáp án B.
+A Chuyện trèo thang là chi tiết vui của những trận đầu.
+C Có người, có năm, nhưng chữ and chỉ nối thêm chuyện cái rổ. Đáp án á quân.
+D Chỉ kể nguồn gốc mấy cái rổ.
+M Why thì tìm because, so that, in order to. Nhưng nhớ đọc lý do sau đó có đúng lý do được hỏi không.
+
+@p15.8 f6421c
+S Mục tiêu: dương xỉ SINH SẢN thế nào.
+S Hai ghi chú ghép lại: bằng bào tử nhỏ, gió mang đi.
+S Đáp án C có cả hai.
+A Nói chúng KHÔNG có hạt từ xưa, chưa nói chúng có gì.
+B Không có hoa cũng chỉ là điều không có. Đáp án á quân vì hoa liên quan tới sinh sản.
+D Nói dương xỉ có từ bao giờ.
+M How cần CÁCH LÀM. Câu chỉ nói "không bằng cách này" thì chưa trả lời how.
+
+@p15.9 10daf0
+S Mục tiêu: chiến thắng của Lin BẤT NGỜ tới mức nào.
+S Bất ngờ đến từ sự tương phản: sinh viên 21 tuổi, thắng hơn một nghìn bài khác.
+S Câu có cả tuổi trẻ lẫn số đối thủ: đáp án B.
+A Tả bức tường, không nói gì về cuộc thi.
+C Luật chấm giấu tên giúp hiểu vì sao cô thắng được, nhưng chưa làm nổi bật điều lạ.
+D Có 1,421 bài thi, nhưng không nói cô còn là sinh viên, cũng không nói cô thắng. Đáp án á quân.
+M Surprising = điều người ta không ngờ. Tìm hai chi tiết đặt cạnh nhau thấy vênh (còn rất trẻ, thắng rất lớn). Số 1,420 là 1,421 trừ bài của cô.
+
+@p15.10 4539b0
+S Mục tiêu: KẾT QUẢ chính (main finding), không phải cách làm.
+S Kết quả là sự khác nhau: đã xem thì 60% kéo dây, chưa xem thì gần như không con nào.
+S Đáp án C nêu kết luận rồi đưa đủ hai nhóm.
+A Tả cách bố trí thí nghiệm.
+B Nêu câu hỏi nghiên cứu, dừng ở chỗ họ thiết kế.
+D Nghe như kết quả, nhưng không nói con nào được XEM, nên mất hết ý nghĩa. Đáp án á quân.
+M Phân biệt ba phần của nghiên cứu: câu hỏi (wanted to know), cách làm (trained, measured), kết quả (found, số liệu hai nhóm).
+
+@p15.11 bd5813
+S Người đọc chỉ biết bà là tác giả TRUYỆN. Mục tiêu: giới thiệu việc KHOA HỌC của bà.
+S Câu tốt đi từ cái quen (Peter Rabbit) sang cái mới (nghiên cứu nấm, viết bài khoa học).
+S Đáp án A làm đúng hai bước ấy.
+B Có 300 bức tranh nhưng không nói vẽ nấm, người đọc sẽ tưởng tranh minh họa truyện. Đáp án á quân.
+C Kể luật của hội, không kể việc của bà.
+D Chỉ nhắc lại điều người đọc đã biết.
+M Mục tiêu có nêu NGƯỜI ĐỌC thì hỏi: họ đã biết gì, cần biết thêm gì? Câu đúng nối hai điều đó.
+
+@p15.12 d1d7b5
+S Mục tiêu: vì sao saffron ĐẮT.
+S Đắt vì hai thứ: hái bằng tay, và cần khoảng 150,000 bông cho một ký.
+S Đáp án D gộp cả hai.
+A Dùng từ nghìn năm trước không làm nó đắt.
+B Ba sợi mỗi bông gợi ý là ít, nhưng chưa cho thấy phải cần bao nhiêu hoa. Đáp án á quân.
+C Món nào cũng phải hái. Câu này không có gì riêng của saffron.
+M Đề hỏi lý do mà không ghi chú nào viết chữ because: bạn phải tự chọn chi tiết TẠO RA kết quả (tốn công, tốn nguyên liệu).
+
+@p15.13 4e453e
+S Mục tiêu: một điểm GIỐNG nhau.
+S Ghi chú chung: gần cùng kích thước, và đều là hành tinh đá.
+S Đáp án C dùng both và nêu đủ hai điều.
+A "Đều đã được đo nhiệt độ" là nói về nhà khoa học, không phải đặc điểm của hành tinh. Đáp án á quân vì cũng có chữ both.
+B Far hotter là điểm khác nhau.
+D Chỉ nói sao Kim, không có Trái Đất.
+M Similarity: tìm both, like, similarly, rồi kiểm điều giống có THỰC CHẤT không. Có chữ both chưa đủ.
+
+@p15.14 ad443a
+S Mục tiêu có hai đầu phải NỐI: việc học nhân học, và MỘT cuốn sách.
+S Nhà nhân học đi sưu tầm chuyện dân gian, rồi in trong Mules and Men.
+S Đáp án B nối đào tạo, việc làm và cuốn sách.
+A Có sách nhưng là tiểu thuyết, và không nhắc nhân học.
+C Có việc học nhưng không có cuốn sách nào. Đáp án á quân.
+D Liệt kê hai cuốn và năm in, không nói ảnh hưởng.
+M "How X shaped Y": câu đúng phải có X, có Y, và đường đi từ X tới Y. Có một đầu thôi là chưa đủ.
+
+@p15.15 fa8b2c
+S Mục tiêu: một THAY ĐỔI trong cách làm, tức là cần TRƯỚC và SAU.
+S Trước: trồng cây mới, nhiều cây chết. Sau: giúp nông dân giữ cây tự mọc.
+S Đáp án A có "after... turned to", đủ hai giai đoạn.
+B Chỉ có kết quả ở Niger.
+C Chỉ kể thất bại lúc đầu, chưa có cách mới. Đáp án á quân.
+D Chỉ kể kế hoạch ban đầu.
+M Change, shift, development: đếm xem câu có mấy giai đoạn. Một giai đoạn thì loại.
+
+@p15.16 0797cf
+S Mục tiêu: một LỜI KHUYÊN, cho người BẬN, DỰA trên nghiên cứu.
+S Cortisol giảm nhanh nhất ở 20 tới 30 phút. Người bận cần đúng con số đó.
+S Đáp án D khuyên 20 tới 30 phút, không cầm điện thoại như trong nghiên cứu.
+A Tả nghiên cứu, không khuyên ai.
+B Khuyên nhà nghiên cứu, sai đối tượng.
+C Người bận không ngồi công viên hàng giờ được, và sau 30 phút hiệu quả chậm lại. Đáp án á quân vì đúng dạng lời khuyên.
+M Kiểm ba thứ: có phải recommendation không, cho ai, dữ liệu có ủng hộ không. Lời khuyên thường bắt đầu bằng try, should hoặc động từ nguyên mẫu.
+
+@p15.17 9b8917
+S Mục tiêu: ví dụ về công dụng THỰC TẾ của origami.
+S Ghi chú: thấu kính kính viễn vọng gấp lại để vừa trong tên lửa.
+S Đáp án B nêu origami giúp làm ra vật ấy.
+A Toán giúp origami, không phải origami giúp việc khác.
+C Mẫu gấp phức tạp thì đẹp và khó, nhưng chưa phải công dụng. Đáp án á quân.
+D Kể chuyện ông bỏ việc.
+M Practical use: origami phải là thứ GIÚP, và có một vật dùng được ngoài đời. Xem ai giúp ai.
+
+@p15.18 1e2402
+S Mục tiêu: đối chiếu LÁ của hai cây.
+S Baobab rụng lá mùa khô. Saguaro có gai thay cho lá.
+S Đáp án C nói lá của cả hai, nối bằng whereas.
+A Cũng có whereas và đủ hai cây, nhưng so chỗ chứa nước. Đáp án á quân.
+B Nơi sống là điểm giống.
+D Nói đúng về lá nhưng chỉ của baobab.
+M Mục tiêu đối chiếu có ba điều kiện: hai đối tượng, từ đối lập, và ĐÚNG khía cạnh được hỏi (leaves).
+
+@p15.19 bdcf1f
+S Mục tiêu: ẢNH HƯỞNG của Williams tới NHẠC SĨ khác.
+S Bà khuyên dạy các nhạc sĩ trẻ, trong đó có Monk và Gillespie.
+S Đáp án D có việc bà làm và người nhận.
+A Lớn tuổi hơn không có nghĩa là có ảnh hưởng. Đáp án á quân vì có hai cái tên.
+B Có chữ teacher, nhưng không nói dạy được ai ra sao.
+C Chỉ là tiểu sử và chỗ ở.
+M Influence = A làm gì đó CHO B. Tìm động từ như advised, taught, inspired, kèm tên người nhận.
+
+@p15.20 d54c43
+S Mục tiêu: một ý NGHĨ SAI của những người làm bóng.
+S Họ tin KHÓI nâng bóng. Thật ra là không khí nóng.
+S Đáp án A nêu cả điều họ nghĩ lẫn sự thật.
+B Chỉ có sự thật, không có ai nghĩ sai.
+C Kể chuyến bay, không có ý nghĩ nào.
+D Nói họ tin khói bay lên. Điều đó thì đúng. Cái sai là tin khói nâng bóng. Đáp án á quân.
+M Mistaken idea cần hai vế: nghĩ gì, và thật ra là gì. Đọc kỹ câu á quân xem nó có kể đúng điều sai không.
+
+@p15.21 e8fc3b
+S Mục tiêu: lập luận nuôi tảo bẹ tốt cho MÔI TRƯỜNG.
+S Ghi chú về môi trường: hút carbon dioxide, không cần nước ngọt, không cần phân bón.
+S Đáp án A gom cả ba.
+B Mọc nhanh nghe hay, nhưng câu không nói môi trường được lợi gì. Đáp án á quân.
+C Thực phẩm, mỹ phẩm, thức ăn gia súc là lợi ích kinh tế.
+D Cũng chỉ là nhiều công dụng, nói chung chung.
+M "Good for X": chia ghi chú thành nhóm (môi trường, kinh tế, sinh học) rồi chỉ lấy nhóm X.
+
+@p15.22 9eaa98
+S Hiểu lầm cần sửa: thương nhân chở lụa ĐI SUỐT từ Trung Quốc tới Địa Trung Hải.
+S Ghi chú: ít người đi hết, hàng "passed from one trader to ANOTHER".
+S Đáp án C phủ định đúng chỗ "all the way".
+A Nghe như lụa đi suốt con đường, càng làm người ta tin điều sai.
+B Sửa một hiểu lầm khác: một con đường hay cả mạng lưới. Đáp án á quân vì cũng là câu đính chính.
+D Sửa ý chỉ chở lụa, không phải ý đi suốt.
+M Correct the idea that...: viết lại ý sai, rồi tìm câu nói NGƯỢC đúng ý đó. Đính chính chuyện khác vẫn là sai.
+
+@p15.23 f50b2b
+S Mục tiêu có hai phần: THÀNH CÔNG, và đến MUỘN trong đời.
+S Muộn: 68 tuổi mới vẽ toàn thời gian. Thành công: triển lãm riêng ở Whitney.
+S Đáp án B có đủ.
+A Chỉ nói nghề dạy học.
+C Thành công lớn, nhưng không có gì cho biết bà đã lớn tuổi. Đáp án á quân.
+D Có chữ many years after, nhưng tính từ lúc bắt đầu dạy, người đọc không biết bà bao nhiêu tuổi.
+M Late in life cần một con số TUỔI hoặc chữ retired. Nhiều năm sau một việc khác chưa chắc là muộn.
+
+@p15.24 47038c
+S Mục tiêu: so TIẾNG CHIM với IM LẶNG.
+S Số cần có: 3.1 (chim) và 5.4 (không âm thanh).
+S Đáp án D có đúng hai số đó.
+A Có chữ lower nhưng không nói thấp hơn nhóm nào.
+B Im lặng với xe cộ, thiếu tiếng chim.
+C Tiếng chim với xe cộ. Chênh lệch lớn hơn nên hấp dẫn, nhưng sai nhóm so. Đáp án á quân.
+M Ba nhóm thì có ba cặp. Ghi ra cặp được hỏi (birdsong, silence) trước khi nhìn số. Silence chính là no sound.
+
+@p15.25 416e4c
+S Mục tiêu: khoảng THỜI GIAN từ công trình tới giải Nobel.
+S Bài báo 1985, giải 2018. Lấy 2018 trừ 1985 được 33 năm.
+S Đáp án D nói thẳng "33 years earlier".
+A Từ công trình tới phẫu thuật mắt, không phải tới giải.
+B Có năm giải và chữ doctoral research, nhưng người đọc không biết cách nhau bao lâu. Đáp án á quân.
+C Từ 1903 tới 2018 là khoảng giữa hai nhà khoa học nữ.
+M Mục tiêu về khoảng thời gian: cần đúng HAI mốc, hoặc con số đã trừ sẵn. Số 33 không có trong ghi chú nhưng tính ra được thì vẫn đúng.
+
+@p15.26 17f220
+S Hai yêu cầu: dùng bằng chứng của HODELL cho một cách giải thích, và thừa nhận một HẠN CHẾ.
+S Bằng chứng: lớp thạch cao, tức là hạn hán. Hạn chế: vài thành phố ở xa không bị bỏ.
+S Đáp án C có cả hai, nối bằng "though".
+A Có bằng chứng và thời gian trùng nhau, nhưng thiếu hạn chế. Đáp án á quân.
+B Có hạn chế, không có bằng chứng của Hodell.
+D Có chữ although, nhưng chưa nói thạch cao nghĩa là hạn hán hay vì sao người ta đi.
+M While acknowledging = phải có vế nhượng bộ. Chấm từng đáp án theo hai ô: giải thích có bằng chứng? hạn chế?
+
+@p15.27 410488
+S Mục tiêu: CẤU TRÚC cuốn sách, cho người CHƯA BIẾT nó.
+S Cấu trúc: 55 thành phố, xếp theo 11 chủ đề. Người lạ cần tên sách và tác giả.
+S Đáp án B có đủ cả bốn thông tin.
+A Nói ảnh hưởng tới kiến trúc sư.
+C Kể một ý trong nội dung, lại là ý ở cuối truyện.
+D Đúng cấu trúc, nhưng không có tên sách hay tác giả, người lạ không hiểu đang nói về gì. Đáp án á quân.
+M Audience unfamiliar: kiểm xem câu có tự đứng được không. Nếu phải hỏi "the cities nào?" thì câu chưa hợp người nghe.
+
+@p15.28 0deff8
+S Mục tiêu: GIẢI THÍCH vì sao hai kết quả khác nhau.
+S Hai tuần thì sao biển còn sống và ăn nhiều. Năm năm thì nhiều con đã CHẾT vì nước ấm, nên tổng số trai bị ăn giảm.
+S Đáp án A nối thời gian với việc chết.
+B Nêu khác biệt trong cách làm, có cả chữ longer, nhưng chưa nối tới kết quả. Đáp án á quân.
+C Nêu điểm giống, không giải thích được gì.
+D Chỉ kể lại hai kết quả trái nhau, tức là nhắc lại câu hỏi.
+M Ba tầng khác nhau: kể kết quả khác, kể cách làm khác, và nói cách làm khác ấy GÂY RA kết quả khác ra sao. Why cần tầng thứ ba.
+
+@p15.29 f81a97
+S Mục tiêu: dùng chữ NICE làm ví dụ cho khái niệm AMELIORATION.
+S Khái niệm: nghĩa đổi theo hướng tốt lên. Ví dụ: "foolish" thành "pleasant".
+S Đáp án C có tên khái niệm, định nghĩa và ví dụ đúng chiều.
+A Chỉ nói nice có nhiều nghĩa, không nhắc khái niệm.
+B Minh họa một từ có hai nghĩa cùng lúc, là chuyện khác.
+D Định nghĩa rất rõ, nhưng không có chữ nice. Đáp án á quân.
+M Illustrate a concept = khái niệm CỘNG ví dụ. Và ví dụ phải cho thấy chiều từ xấu sang tốt.
+
+@p15.30 f7a1d2
+S Mục tiêu: THIẾT KẾ của biểu đồ đi TRƯỚC thời đại.
+S Cần hai mốc: làm năm 1900, mà giống nghệ thuật hiện đại thập niên 1920.
+S Đáp án A nói rõ "two decades later".
+B Cùng phần mở đầu về màu và hình xoắn, nhưng sau đó chuyển sang nội dung. Đáp án á quân.
+C Người nay khen không có nghĩa là thời ấy đã đi trước.
+D Nói biểu đồ cho thấy điều gì, không nói trông thế nào.
+M Ahead of its time luôn cần so với một thời SAU đó. Không có mốc sau thì loại.
+
+@p15.31 188a54
+S Mục tiêu: lưới bắt sương cải thiện ĐỜI SỐNG hằng ngày.
+S Trước: phụ nữ mất ba giờ mỗi ngày đi lấy nước. Sau: nước theo ống về làng.
+S Đáp án D cho thấy đời sống của người thật đổi ra sao.
+A Không cần điện là đặc điểm của lưới.
+B 200 lít là số ấn tượng, nhưng chưa thấy ai được nhờ. Đáp án á quân.
+C Nêu chuyện rách và phải sửa, tức là nhược điểm.
+M Argue that X improves life: tìm câu có CON NGƯỜI, có trước và sau. Thông số kỹ thuật chưa phải lợi ích.
+
+@p15.32 a23ea2
+S Mục tiêu: gợi ý Franklin KHÔNG được ghi nhận đủ cho ĐÓNG GÓP của mình.
+S Đóng góp: tấm ảnh DNA. Thiếu ghi nhận: Watson xem mà bà không biết, bài báo chỉ nhắc qua.
+S Đáp án B có cả hai, nối bằng "yet".
+A Nói bà mất trước khi có giải, nghe như lý do chính đáng, và không nhắc đóng góp của bà. Đáp án á quân.
+C Có tấm ảnh và mô hình, nhưng không cho thấy có gì bất công.
+D Chỉ là thứ tự thời gian.
+M Suggest = để sự kiện tự nói. Tìm câu đặt ĐÓNG GÓP cạnh cách người ta ĐỐI XỬ với đóng góp đó.
+
+@p15.33 37fa17
+S Mục tiêu: một GIẢ THUYẾT về vì sao san hô Biển Đỏ chịu nóng.
+S Cơ chế: tổ tiên phải qua vùng nước rất nóng ở cửa biển, chỉ con chịu được mới lọt vào.
+S Đáp án A có may, because và cơ chế ấy.
+B Có chuyện đi qua nước nóng, nhưng không nối tới khả năng chịu nóng ngày nay. Đáp án á quân.
+C Giải thích việc san hô bị tẩy trắng, không phải san hô Biển Đỏ.
+D Nêu hiện tượng cần giải thích, không giải thích.
+M Hypothesis about why = lời giải thích dè dặt (may, might) kèm nguyên nhân. Nhắc lại hiện tượng không phải là giả thuyết.
+
+@p15.34 f24a2c
+S Mục tiêu: trình bày phát hiện như một lời THÁCH THỨC niềm tin phổ biến.
+S Niềm tin: phím xếp để người gõ CHẬM lại. Phát hiện: xếp theo nhu cầu ghi NHANH của người đánh điện tín.
+S Đáp án C: "Far from being meant to slow typists...", có cả hai vế trái nhau.
+A Có niềm tin, nhưng đổi cách xếp vài lần không chứng tỏ niềm tin sai. Đáp án á quân.
+B Có phát hiện, không có niềm tin để bác.
+D Chỉ kể họ xem máy cũ và bằng sáng chế.
+M Challenge a belief: niềm tin CỘNG bằng chứng NGƯỢC lại. Các chữ hay gặp: far from, contrary to, rather than.
+
+@p15.35 9533c8
+S Mục tiêu: thiết kế giúp tháp đứng vững THẾ NÀO.
+S Các tầng không gắn chặt, lắc ngược chiều nhau. Trụ giữa giữ cho chúng không lắc quá xa.
+S Đáp án B nêu từng bộ phận và việc nó làm.
+A Có nhắc trụ giữa, nhưng chỉ nói kỹ sư nghiên cứu nó. Đáp án á quân.
+C Kể tuổi và số trận động đất, không nói cách hoạt động.
+D Nói thành tích và sự quan tâm của kỹ sư, không có cơ chế.
+M How a design helps = bộ phận nào, LÀM gì khi có động đất. Câu chỉ khen thành tích thì chưa trả lời.
+
+@p15.36 656332
+S Mục tiêu: cái nhìn CÂN BẰNG, tức là một mặt yếu và một mặt mạnh.
+S Yếu: thu nhập chỉ tăng nhẹ. Mạnh: người vay tự do hơn trong việc kiếm và tiêu tiền.
+S Đáp án D có cả hai, nối bằng "but".
+A Thông tin nền về ngân hàng, không đánh giá.
+B Có số liệu nghiên cứu nên nghe khách quan, nhưng chỉ nêu mặt yếu. Đáp án á quân.
+C Chỉ có lời phe ủng hộ.
+M Balanced: đếm số mặt. Một mặt, dù từ nguồn tốt tới đâu, vẫn không phải cân bằng.

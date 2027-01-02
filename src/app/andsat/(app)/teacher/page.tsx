@@ -3,8 +3,12 @@ import { createDsatClass } from "@/app/andsat/actions";
 import AdsatHeader from "@/components/andsat/AdsatHeader";
 import NewClassForm from "@/components/andsat/NewClassForm";
 import { ResultTable } from "@/components/andsat/bits";
+import Desk, { type DeskTab } from "@/components/andsat/Desk";
 import TodayLessons from "@/components/andsat/TodayLessons";
-import { myClasses, lastVi, latestScore, membersOf, progressOf, resultsOf, week, daysAgo, dayStart, lessonsOf, plusDays, today, untaken } from "@/lib/andsat/data";
+import { myClasses, lastVi, latestScore, membersOf, errorsOf, progressOf, resultsOf, week, daysAgo, dayStart, lessonsOf, plusDays, today, untaken, vnDate } from "@/lib/andsat/data";
+import { summary } from "@/lib/andsat/summary";
+import { skillName } from "@/lib/andsat/engine";
+import { boardData } from "@/lib/andsat/board-data";
 import { toGrade } from "@/lib/andsat/hand-in";
 import { requireAdsat } from "@/lib/andsat/site";
 import { DSAT_COURSES } from "@/lib/class-course";
@@ -18,31 +22,32 @@ export default async function TeacherHome() {
   // Started together: only progress and results have to wait for the list of students.
   const people = membersOf(supabase, cids).then(async (members) => {
     const ids = [...new Set(members.map((m) => m.id))];
-    const [{ map }, results] = await Promise.all([progressOf(supabase, ids), resultsOf(supabase, ids, 200)]);
-    return { members, ids, map, results };
+    const [{ map }, results, errs] = await Promise.all([progressOf(supabase, ids), resultsOf(supabase, ids, 600), errorsOf(supabase, ids)]);
+    return { members, ids, map, results, errs };
   });
-  const [{ members, ids, map, results }, lessons, toMark, own] = await Promise.all([people, lessonsOf(supabase, cids, dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, cids), toGrade(supabase, cids)]);
+  const [{ members, ids, map, results, errs }, lessons, toMark, own] = await Promise.all([people, lessonsOf(supabase, cids, dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, cids), toGrade(supabase, cids)]);
   const grade = own.reduce((a, x) => a + x.n, 0);
   const cname = new Map(list.map((c) => [c.id, c.name]));
   const names = new Map(members.map((m) => [m.id, m.full_name]));
   const quiet = [...names].filter(([id]) => (week(map.get(id)?.stats).last ?? "") < daysAgo(3)).slice(0, 8);
   const late = [...names].map(([id, name]) => ({ id, name, due: map.get(id)?.stats.due ?? 0 })).filter((x) => x.due >= 10).sort((a, b) => b.due - a.due).slice(0, 5);
-  return (
-    <>
-      <AdsatHeader name={profile.full_name} role={profile.role} />
-      <main className="container-x space-y-10 py-8 sm:py-10">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <h1 className="h1">Lớp của tôi</h1>
-            <p className="mt-2 text-mute">{list.length ? `${list.length} lớp, ${ids.length} học sinh.` : "Mở lớp đầu tiên ở bên dưới, rồi thêm học sinh."}</p>
-          </div>
-          <div className="flex gap-2"><Link href="/andsat/teacher/calendar" className="btn-soft">Lịch dạy cả tuần</Link><a href="#mo-lop" className="btn">Mở lớp mới</a></div>
+  const S = summary(ids, map, results);
+  const bd = boardData({ people: [...names].map(([id, name]) => ({ id, name, stats: map.get(id)?.stats, err: errs.get(id), classIds: members.filter((m) => m.id === id).map((m) => m.class_id) })), results, classes: list.map((c) => ({ id: c.id, name: c.name })) });
+  const wait = grade + toMark.length, now = lessons.filter((l) => vnDate(l.starts_at) === today()).length;
+  const tabs: DeskTab[] = [
+    { id: "hom-nay", label: "Hôm nay", value: now ? `${now} buổi dạy` : wait || "Trống lịch", note: wait ? `${[grade ? `${grade} bài chờ chấm` : "", toMark.length ? `${toMark.length} buổi chưa điểm danh` : ""].filter(Boolean).join(", ")}` : "không có việc chờ", alert: wait > 0, body: (
+      <div className="dgr" style={{ "--n": 3 } as React.CSSProperties}>
+        <div className="w2 overflow-auto" style={{ gridColumn: "span 2" }}>
+          {grade > 0 && <p className="mb-3 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-butter-100 px-4 py-3"><b>{grade} bài tự luận đang chờ chấm</b><Link href="/andsat/teacher/cham-bai" className="btn">Chấm bài</Link></p>}
+          <TodayLessons lessons={lessons} toMark={toMark} names={cname} />
         </div>
-        {grade > 0 && <p className="card-pop flex flex-wrap items-center justify-between gap-3"><b>{grade} bài tự luận đang chờ chấm</b><Link href="/andsat/teacher/cham-bai" className="btn">Chấm bài</Link></p>}
-        {(lessons.length > 0 || toMark.length > 0) && <TodayLessons lessons={lessons} toMark={toMark} names={cname} />}
-        {list.length > 0 && (
-          <div className="grid gap-4 md:grid-cols-2">
-            {list.map((c) => {
+        <section className="dcd"><h2>Nên hỏi thăm</h2>{quiet.length || late.length ? <div className="space-y-5">{quiet.length > 0 && <div><h3 className="font-bold">Chưa học từ 3 ngày trở lên</h3><ul className="mt-2 divide-y divide-line">{quiet.map(([id, name]) => <li key={id} className="flex justify-between gap-3 py-2 text-sm"><Link href={`/andsat/teacher/students/${id}`} className="font-bold hover:underline">{name}</Link><span className="text-mute">{lastVi(week(map.get(id)?.stats).last)}</span></li>)}</ul></div>} {late.length > 0 && <div><h3 className="font-bold">Sổ lỗi dồn lại</h3><ul className="mt-2 divide-y divide-line">{late.map((x) => <li key={x.id} className="flex justify-between gap-3 py-2 text-sm"><Link href={`/andsat/teacher/students/${x.id}`} className="font-bold hover:underline">{x.name}</Link><span className="text-mute">{x.due} câu tới hạn</span></li>)}</ul></div>}</div> : <p className="text-mute">Mọi em đều học đều và sổ lỗi không dồn.</p>}</section>
+      </div>
+    ) },
+    { id: "lop", label: "Lớp", value: list.length, note: `${ids.length} học sinh`, body: (
+      <div className="space-y-4">
+        <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+          {list.map((c) => {
               const mine = members.filter((m) => m.class_id === c.id);
               const active = mine.filter((m) => week(map.get(m.id)?.stats).n > 0).length;
               const scores = mine.map((m) => latestScore(results.filter((r) => r.user_id === m.id))?.total).filter((x): x is number => !!x);
@@ -56,17 +61,20 @@ export default async function TeacherHome() {
                 </Link>
               );
             })}
-          </div>
-        )}
-        {(quiet.length > 0 || late.length > 0) && (
-          <section className="card-pop grid gap-6 md:grid-cols-2">
-            {quiet.length > 0 && <div><h2 className="font-display text-xl font-bold">Chưa học từ 3 ngày trở lên</h2><ul className="mt-2 divide-y divide-line">{quiet.map(([id, name]) => <li key={id} className="flex justify-between gap-3 py-2 text-sm"><Link href={`/andsat/teacher/students/${id}`} className="font-bold hover:underline">{name}</Link><span className="text-mute">{lastVi(week(map.get(id)?.stats).last)}</span></li>)}</ul></div>}
-            {late.length > 0 && <div><h2 className="font-display text-xl font-bold">Sổ lỗi dồn lại</h2><ul className="mt-2 divide-y divide-line">{late.map((x) => <li key={x.id} className="flex justify-between gap-3 py-2 text-sm"><Link href={`/andsat/teacher/students/${x.id}`} className="font-bold hover:underline">{x.name}</Link><span className="text-mute">{x.due} câu tới hạn</span></li>)}</ul></div>}
-          </section>
-        )}
-        {results.length > 0 && <section><h2 className="h2 text-2xl">Bài mới làm</h2><div className="card mt-4"><ResultTable list={results.slice(0, 12)} names={names} /></div></section>}
-        <section id="mo-lop" className="scroll-mt-24"><h2 className="h2 text-2xl">Mở lớp mới</h2><div className="card mt-4 max-w-2xl"><NewClassForm action={createDsatClass} /></div></section>
-      </main>
+        </div>
+        <section id="mo-lop" className="dcd max-w-3xl"><h2>Mở lớp mới</h2><NewClassForm action={createDsatClass} /></section>
+      </div>
+    ) },
+    { id: "diem", label: "Điểm", value: S.avg ?? "Chưa thi", note: S.avg ? `trung bình ${S.tested} em` : "chưa em nào thi thử", view: "score" },
+    { id: "luyen-tap", label: "Luyện tập", value: `${S.week} câu`, note: `${S.active}/${ids.length} em học tuần này`, view: "study" },
+    { id: "ky-nang", label: "Kỹ năng", value: S.weakPct === null ? "Chưa có" : `${S.weakPct}%`, note: S.weakPct === null ? "cần thêm bài làm" : `yếu nhất: ${skillName(S.weak)}`, view: "skill" },
+    { id: "so-loi", label: "Sổ lỗi", value: S.err, note: `${S.due} câu tới hạn`, alert: S.due > 0, view: "err" },
+    { id: "bai-moi", label: "Bài mới làm", value: results.filter((r) => r.created_at >= daysAgo(6)).length, note: "trong 7 ngày", body: results.length ? <div className="dcd"><ResultTable list={results.slice(0, 40)} names={names} /></div> : <p>Chưa có bài nào.</p> },
+  ];
+  return (
+    <>
+      <AdsatHeader name={profile.full_name} role={profile.role} />
+      <main><Desk title="Bàn làm việc của giáo viên" sub={list.length ? "Bấm một ô để mở báo cáo, bấm tiếp vào biểu đồ để xem chi tiết." : "Mở lớp đầu tiên ở mục Lớp, rồi thêm học sinh."} actions={<><Link href="/andsat/teacher/calendar" className="btn-soft">Lịch dạy cả tuần</Link><a href="#mo-lop" className="btn">Mở lớp mới</a></>} tabs={tabs} data={bd} /></main>
     </>
   );
 }

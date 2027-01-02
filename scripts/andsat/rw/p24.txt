@@ -7,7 +7,7 @@ P The glassblowers of the island were forbidden to leave it, on pain of death, b
 K Khung: "One of them, Paolo Ferrante, reached the capital". Tên riêng đã xác định người, nên mệnh đề who là thông tin thêm: cặp phẩy.
 E Mệnh đề who nằm giữa chủ ngữ và động từ chính nên phải được đóng khung bằng hai dấu phẩy.
 #BOU H
-P Before the eighteenth century, few Europeans had seen a rhinoceros, and artists relied on a famous print by Albrecht Dürer, who had not seen one either. His animal wears plates of armor and has a small extra horn on its ______ errors were copied in textbooks for more than two hundred years, even by authors who had living animals to look at.
+P Before the eighteenth century, few Europeans had seen a rhinoceros, and artists relied on a famous print by Albrecht Dürer, who had not seen one either. His animal wears plates of armor and has a small extra horn on its ______ errors were copied in textbooks for more than two hundred years, even after living animals had been shown in Madrid and London.
 + back. These
 - back, these || Hai câu đủ nối bằng phẩy: comma splice.
 - back these || Hai câu đủ không có dấu ngăn: run-on.

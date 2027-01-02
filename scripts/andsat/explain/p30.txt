@@ -22,9 +22,9 @@ A Có khác biệt rất lớn: nói chuyện giảm, e-mail tăng.
 B Đoạn chỉ đo trước và sau, không dự đoán rằng về sau sẽ khác đi.
 C Nửa đầu trái với số liệu: nói chuyện trực tiếp "fell by about seventy percent". Đoạn cũng không đo năng suất.
 M Một bên là dự đoán, một bên là số đo. Phản hồi của bên có số đo thường là: kết quả thật ngược lại, và đây là lý do.
-@p30.4 e2ac1a
+@p30.4 76c9f5
 S Claim cuối của Text 1: in dash ra thì "we at last read what she wrote".
-S Text 2 tả nét bút thật: nghiêng lên, nghiêng xuống, từ một chấm tới một vạch dài. Bản in biến tất cả thành "one identical line".
+S Text 2 tả nét bút thật: mỗi nét một độ dài, một độ nghiêng. Bản in biến tất cả thành "one identical line".
 S Vậy bản in dash cũng đã thay đổi chữ viết của bà. Câu hỏi "what exactly it was that later editors put in" nhắm đúng vào giả định ấy.
 A Không đoạn nào nói Dickinson nghĩ gì về người biên tập. Đây là thông tin tự thêm.
 C Text 2 nghi ngờ bản in dash, nhưng không hề nói dấu phẩy hay dấu chấm sát hơn.

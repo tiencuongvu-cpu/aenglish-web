@@ -511,7 +511,7 @@ C Mở bằng phẩy mà không đóng trước "reached".
 D Đóng mà không mở.
 M Tên riêng đã rõ là ai, nên mệnh đề who phía sau luôn là lời thêm và cần một ĐÔI phẩy. Bỏ nó đi: "Paolo Ferrante reached the capital", đủ câu.
 
-@p24.2 4073e6
+@p24.2 c64d09
 S Câu một: "His animal wears plates of armor and has a small extra horn on its back". Đủ.
 S Câu hai: "These errors were copied in textbooks". Đủ.
 S "Back. These".
@@ -718,13 +718,13 @@ C To begin with = trước hết. Không mở danh sách nào.
 D For this reason = vì lý do này. In đắt không phải lý do để rẻ hơn.
 M All the same = dù vậy, không phải tất cả giống nhau. Cùng nhóm với even so, still, nevertheless. Đề hay dùng cụm này vì học sinh dịch từng chữ.
 
-@p27.1 a5949e
+@p27.1 0657c5
 S Mục tiêu: GIỚI HẠN của điều học giả HIỂU về quipu.
 S Đọc được số. Không ai đọc được loại có thể chứa chuyện kể.
 S D vạch đúng ranh giới ấy.
 A Nói điều đã biết, không nói giới hạn. "Know" cũng mạnh hơn "reported" trong ghi chú.
 B Giới thiệu công dụng.
-C "Only about a thousand survive" là giới hạn về SỐ LƯỢNG còn lại, không phải về hiểu biết. Đáp án á quân.
+C "Little more than a thousand quipus survive" là giới hạn về SỐ LƯỢNG còn lại, không phải về hiểu biết. Đáp án á quân.
 M Giới hạn hiểu biết cần khuôn "được cái này, chưa được cái kia": can... but not. Chữ "may" trong D cũng giữ đúng mức dè dặt của ghi chú.
 
 @p27.2 73b7eb

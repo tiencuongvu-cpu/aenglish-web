@@ -45,5 +45,7 @@ jobs:
         run: npx jiti scripts/check-academic-books.ts
       - name: AnDSAT question bank (format, one answer each, maths answers)
         run: node scripts/andsat/build-rw.js && node scripts/andsat/build-long.js && git diff --exit-code private/andsat/rw.json public/andsat/js/long.js && node scripts/andsat/check-math.js && node scripts/andsat/check-engine.js
+      - name: ADSAT file versions (run node scripts/andsat/stamp.js after changing public/andsat/js or css)
+        run: node scripts/andsat/stamp.js && git diff --exit-code public/andsat/index.html
       - name: Build
         run: npm run build

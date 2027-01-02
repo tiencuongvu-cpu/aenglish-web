@@ -14,10 +14,15 @@ export const metadata = { title: "Lớp của tôi" };
 export default async function TeacherHome() {
   const { supabase, user, profile } = await requireAdsat("teacher");
   const { list, assists } = await myClasses(supabase, user.id);
-  const members = await membersOf(supabase, list.map((c) => c.id));
-  const ids = [...new Set(members.map((m) => m.id))];
-  const [{ map }, results, lessons, toMark] = await Promise.all([progressOf(supabase, ids), resultsOf(supabase, ids, 200), lessonsOf(supabase, list.map((c) => c.id), dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, list.map((c) => c.id))]);
-  const grade = (await toGrade(supabase, list.map((c) => c.id))).reduce((a, x) => a + x.n, 0);
+  const cids = list.map((c) => c.id);
+  // Started together: only progress and results have to wait for the list of students.
+  const people = membersOf(supabase, cids).then(async (members) => {
+    const ids = [...new Set(members.map((m) => m.id))];
+    const [{ map }, results] = await Promise.all([progressOf(supabase, ids), resultsOf(supabase, ids, 200)]);
+    return { members, ids, map, results };
+  });
+  const [{ members, ids, map, results }, lessons, toMark, own] = await Promise.all([people, lessonsOf(supabase, cids, dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, cids), toGrade(supabase, cids)]);
+  const grade = own.reduce((a, x) => a + x.n, 0);
   const cname = new Map(list.map((c) => [c.id, c.name]));
   const names = new Map(members.map((m) => [m.id, m.full_name]));
   const quiet = [...names].filter(([id]) => (week(map.get(id)?.stats).last ?? "") < daysAgo(3)).slice(0, 8);

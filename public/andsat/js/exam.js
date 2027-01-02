@@ -3,7 +3,7 @@
 'use strict';
 const E = root.Eng, C = root.Content, L = 'ABCD';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const tex = s => { try { return root.katex.renderToString(s, { throwOnError: false, strict: false }); } catch (e) { return esc(s); } };
+const TX = new Map(), tex = s => { let h = TX.get(s); if (h === undefined) { try { h = root.katex.renderToString(s, { throwOnError: false, strict: false }); } catch (e) { h = esc(s); } if (TX.size > 3000) TX.clear(); TX.set(s, h); } return h; };
 /* text -> html: $TeX$, **bold**, ______ , ¤ */
 /* a formula alone on its line is drawn in display style, so fractions stay readable on a phone */
 const md = s => String(s).replace(/(^|\n)\$([^$\n]+)\$(?=[.,]?(\n|$))/g, '$1$\\displaystyle $2$').replace(/(\$[^$]+\$)([?.,;:!)%]+)/g, '\u0001$1$2\u0002').split(/(\$[^$]+\$)/).map(p => p.length > 2 && p[0] === '$' && p.endsWith('$') ? tex(p.slice(1, -1)) : esc(p).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/_{4,}/g, '<span class="blank" role="img" aria-label="chỗ trống"></span>').replace(/\n/g, '<br>')).join('').replace(/\u0001/g, '<span class="nw">').replace(/\u0002/g, '</span>').replace(/¤/g, '$');
@@ -58,7 +58,7 @@ const X = document.getElementById('exam'); let S = null, tick = null, last = 0, 
 const mod = () => S.mods[S.mi], cur = () => mod().qs[S.qi];
 const keep = () => { if (S && !S.practice) { E.D.cur = S; } else if (S) E.D.cur = S; E.save(); };
 const mmss = s => { s = Math.max(0, Math.ceil(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
-function open(s) { S = s; hist = {}; panel = null; cut = false; hl = false; E.D.cur = S; E.save(); X.hidden = false; document.body.style.overflow = 'hidden'; document.getElementById('main').inert = true; document.getElementById('top').inert = true; last = performance.now(); clearInterval(tick); tick = setInterval(beat, 500); draw(); }
+function open(s) { const w = root.Bank.need(s.mods.flatMap(m => m.qs), s.kind === 'full' || s.kind === 'rw' ? ['t' + s.key] : []); if (w) return root.App.wait(w, () => open(s)); S = s; hist = {}; panel = null; cut = false; hl = false; E.D.cur = S; E.save(); X.hidden = false; document.body.style.overflow = 'hidden'; document.getElementById('main').inert = true; document.getElementById('top').inert = true; last = performance.now(); clearInterval(tick); tick = setInterval(beat, 500); draw(); }
 function close(go) { clearInterval(tick); X.hidden = true; X.innerHTML = ''; document.body.style.overflow = ''; document.getElementById('main').inert = false; document.getElementById('top').inert = false; S = null; if (go) root.App.go(go); }
 let saved = 0;
 function beat() {
@@ -130,5 +130,5 @@ X.addEventListener('input', e => { if (e.target.id !== 'spr') return; setAns(e.t
 X.addEventListener('pointerup', e => { if (!hl) return; const p = X.querySelector('#psg'); if (!p) return; setTimeout(() => { const s = getSelection(); if (e.target.tagName === 'MARK' && s.isCollapsed) { e.target.replaceWith(...e.target.childNodes); p.normalize(); hist[cur()] = p.innerHTML; return; } if (!s.rangeCount || s.isCollapsed) return; const r = s.getRangeAt(0); if (!p.contains(r.commonAncestorContainer)) return; try { const k = document.createElement('mark'); r.surroundContents(k); hist[cur()] = p.innerHTML; s.removeAllRanges(); } catch (x) { root.App.toast('Hãy tô trong cùng một đoạn'); } }, 10); });
 document.addEventListener('keydown', e => { if (!S || X.hidden || document.getElementById('dlg').open) return; if (e.target.matches('input,textarea') || e.ctrlKey || e.metaKey || e.altKey) { if (e.key === 'Enter' && e.target.id === 'spr' && S.practice) check(); return; } if (S.phase !== 'run') return; const k = e.key.toUpperCase(), i = 'ABCD'.indexOf(k); if (i >= 0) { const b = X.querySelector(`[data-a="${i}"]`); if (b && !b.disabled) b.click(); } else if (e.key === 'ArrowRight' || (e.key === 'Enter' && e.target === document.body)) { const b = X.querySelector('[data-e=next]') || X.querySelector('[data-e=chk]'); if (b && !b.disabled) b.click(); } else if (e.key === 'ArrowLeft') { const b = X.querySelector('[data-e=prev]'); if (b && !b.disabled) b.click(); } else if (e.key === 'Escape' && panel) X.querySelector('[data-e=xp]').click(); });
 addEventListener('pagehide', () => { if (S) keep(); });
-root.Exam = { open, md, esc, tex, passage, stem, choices, explain, causeBox, said, tags, DN, L, mmss, ansText };
+root.Exam = { open, hold: () => { if (S) keep(); }, md, esc, tex, passage, stem, choices, explain, causeBox, said, tags, DN, L, mmss, ansText };
 })(window);

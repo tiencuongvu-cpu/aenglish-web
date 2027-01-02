@@ -48,10 +48,10 @@ Dữ kiện: đèn tắt, xe không ở sân, thư nằm ngoài cửa.
 :::
 %end
 @drill Kết luận một bước là gì?
-- The museum has two copies of the vase. Only one was made before 1700, the year the potter died. => Bản còn lại không phải do người thợ đó làm
-- Frogs in the pond call only after rain. It has not rained for a month. => Tháng này ếch trong ao có lẽ không kêu
-- Reported thefts doubled in the year after the police began accepting reports online. => Có thể chỉ là việc báo cáo dễ hơn, chưa chắc trộm nhiều hơn
-- Bees visit blue flowers and white flowers equally in the dark but prefer blue ones in daylight. => Ong chọn màu xanh nhờ nhìn, không nhờ mùi
+- The museum has two copies of the vase. The potter died in 1690, and one of the copies was made after 1700. => Bản đó không phải do người thợ này làm || Người chết không làm bình được nữa. Đừng đi thêm tới "đồ giả": có thể học trò làm theo mẫu.
+- Frogs in the pond call only after rain. It has not rained for a month. => Tháng này ếch trong ao có lẽ không kêu || Ghép hai dữ kiện; chữ *only after rain* làm hết việc.
+- Reported thefts doubled in the year after the police began accepting reports online. => Có thể chỉ là việc báo cáo dễ hơn, chưa chắc trộm nhiều hơn || Hai thứ thay đổi cùng lúc: số vụ trộm và cách báo cáo.
+- Bees visit blue flowers and white flowers equally in the dark but prefer blue ones in daylight. => Ong chọn màu xanh nhờ nhìn, không nhờ mùi || Trong tối còn mùi mà không có sở thích; có ánh sáng mới có.
 ## Câu mẫu
 @ex r.p1.24
 @ex r.b1.20

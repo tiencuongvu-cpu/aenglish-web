@@ -55,12 +55,12 @@ Mỗi module có khoảng hai đến ba câu Transitions, và đây là điểm 
 :::
 %end
 @drill Đặt tên quan hệ, rồi chọn từ
-- He did not sell the farm. ______ he gave it to the village. => Thay thế: Instead
-- The bird cannot fly. ______ it runs at 70 kilometers an hour. => Ngược hoặc bù lại: However
-- The team wanted to reduce noise. ______ they replaced the metal wheels with rubber. => Mục đích: To that end
-- The soup was popular. ______ it sold out by noon every day. => Nhấn mạnh: In fact, Indeed
-- Lan paints in oils. ______ her sister works only in pencil. => Đặt cạnh nhau: By contrast
-- The road was closed. ______ the buses went through the village. => Kết quả: As a result
+- He did not sell the farm. ______ he gave it to the village. => Thay thế: Instead || Không làm A mà làm B: B thế chỗ A.
+- The bird cannot fly. ______ it runs at 70 kilometers an hour. => Ngược hoặc bù lại: However || Không bay được thì ta chờ chim chậm chạp, nhưng nó rất nhanh.
+- The team wanted to reduce noise. ______ they replaced the metal wheels with rubber. => Mục đích: To that end || Câu trước là *wanted to*, câu sau là việc làm để đạt điều đó.
+- The soup was popular. ______ it sold out by noon every day. => Nhấn mạnh: In fact, Indeed || Câu sau nói **cùng ý** nhưng mạnh và cụ thể hơn.
+- Lan paints in oils. ______ her sister works only in pencil. => Đặt cạnh nhau: By contrast || Hai người, hai cách làm, không ai phủ nhận ai.
+- The road was closed. ______ the buses went through the village. => Kết quả: As a result || Đường đóng là lý do xe phải đi lối khác.
 ## Câu mẫu
 @ex r.p1.39
 @ex r.b1.26

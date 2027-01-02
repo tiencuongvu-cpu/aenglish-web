@@ -67,7 +67,7 @@ Nếu cả *flaw:* và *flaw;* cùng xuất hiện, hãy tìm lỗi khác ở ph
 | cụm giới từ dài | The town, **like many on the coast**, depends on fishing. |
 @vs Mở loại nào, đóng loại đó
 - The bell, which weighs two tons still rings. => The bell, which weighs two tons, still rings. || Mở phẩy thì phải đóng phẩy.
-- The bell — which weighs two tons, still rings. => The bell — which weighs two tons — still rings. || Không trộn gạch với phẩy.
+- The bell—which weighs two tons, still rings. => The bell—which weighs two tons—still rings. || Không trộn gạch với phẩy.
 - The pilot, Hoang repairs clocks. => The pilot Hoang repairs clocks. || Tên cần để biết phi công nào: không phẩy.
 ## Tên riêng sau danh từ chung
 Phép thử: **bỏ tên đi, người đọc còn biết là ai không?**
@@ -270,5 +270,5 @@ Ngay sau dấu phẩy phải là **người hoặc vật** thực hiện cụm m
 :::sum Nhớ sau chương này
 - Tìm *and, or, than, but also*, rồi nhìn dạng của vế trước.
 - Cặp từ nối thiếu một nửa là sai.
-- Danh sách có *; ;* thì mọi mục đều ngăn bằng chấm phẩy.
+- *Suggest, require, essential* + *that*: động từ giữ nguyên mẫu, không thêm *s*.
 :::

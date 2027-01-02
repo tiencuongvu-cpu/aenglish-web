@@ -73,11 +73,11 @@ $V(t) = 300(1{,}44)^{t}$ với $t$ là số lần 6 tháng. Muốn theo năm: m�
 > desmos Gõ hàm, bấm vào đường cong: đỉnh, nghiệm và giao điểm trục $y$ hiện thành chấm xám. Nhớ chỉnh khung nhìn khi số lớn: bấm hình cờ lê, đặt $y$ từ 0 tới 200.
 %end
 @drill Đọc nhanh
-- Đỉnh của $y = 2(x + 3)^2 - 5$ => $(-3, -5)$
-- Nghiệm của $f(x) = (x - 2)(x + 6)$; đỉnh tại $x$ bằng? => 2 và $-6$; đỉnh tại $x = -2$
-- $f(x) = 500(0{,}9)^x$ giảm mấy phần trăm mỗi bước? => 10%
-- Doubles every 3 hours, bắt đầu 50. Sau 9 giờ? => 400
-- $f(1) = 7$ và $f(9) = 7$, $f$ bậc hai. Trục đối xứng? => $x = 5$
+- Đỉnh của $y = 2(x + 3)^2 - 5$ => $(-3, -5)$ || $x + 3 = 0$ khi $x = -3$: dấu trong ngoặc bị ngược.
+- Nghiệm của $f(x) = (x - 2)(x + 6)$; đỉnh tại $x$ bằng? => 2 và $-6$; đỉnh tại $x = -2$ || Đỉnh nằm chính giữa: $\frac{2 + (-6)}{2}$.
+- $f(x) = 500(0{,}9)^x$ giảm mấy phần trăm mỗi bước? => 10% || $1 - 0{,}9 = 0{,}1$.
+- Doubles every 3 hours, bắt đầu 50. Sau 9 giờ? => 400 || 9 giờ là 3 lần gấp đôi: $50 \cdot 2^3$.
+- $f(1) = 7$ và $f(9) = 7$, $f$ bậc hai. Trục đối xứng? => $x = 5$ || Hai điểm cùng độ cao: $\frac{1 + 9}{2}$.
 @ex r.ma.15
 @ex r.ma.16
 %deep

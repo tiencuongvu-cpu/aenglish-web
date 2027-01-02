@@ -63,9 +63,9 @@ Thành $m + c = 26$ và $3m + 9c = 126$.
 %end
 @drill Bao nhiêu nghiệm?
 - $y = 2x + 1$ và $y = 2x - 4$ => Không || Cùng hệ số góc, khác giao điểm.
-- $2x + 3y = 6$ và $4x + 6y = 12$ => Vô số
-- $x + y = 5$ và $x - y = 1$ => Một: $(3, 2)$
-- $3x - y = 2$ và $6x - 2y = 5$ => Không
+- $2x + 3y = 6$ và $4x + 6y = 12$ => Vô số || Phương trình sau gấp đôi phương trình trước, cả vế phải.
+- $x + y = 5$ và $x - y = 1$ => Một: $(3, 2)$ || Cộng hai phương trình: $2x = 6$.
+- $3x - y = 2$ và $6x - 2y = 5$ => Không || Vế trái gấp đôi, nhưng $2 \cdot 2 = 4 \ne 5$: song song.
 @ex r.ma.7
 @ex r.ma.8
 %deep

@@ -36,11 +36,11 @@ Ngay sau dấu phẩy phải là **người hoặc vật** thực hiện cụm m
 %end
 @drill Câu nào bị bổ ngữ treo?
 - Walking through the market, the rain began. => Sai || Sửa: As I walked through the market, the rain began.
-- Walking through the market, she felt the first drops of rain. => Đúng
+- Walking through the market, she felt the first drops of rain. => Đúng || Người đi qua chợ là *she*, đứng ngay sau phẩy.
 - Painted in 1660, the museum bought the portrait for a small sum. => Sai || Bảo tàng không được vẽ. Sửa: Painted in 1660, the portrait was bought...
-- To reach the island, visitors take a small ferry. => Đúng
+- To reach the island, visitors take a small ferry. => Đúng || Người muốn tới đảo là *visitors*.
 - As a child, his grandmother taught him to sew. => Sai || Nghĩa thành bà là đứa trẻ. Sửa: When he was a child, his grandmother...
-- Although tired, the hikers reached the hut by dark. => Đúng
+- Although tired, the hikers reached the hut by dark. => Đúng || Người mệt là *the hikers*.
 ## Câu mẫu
 @ex r.g14.2
 %deep

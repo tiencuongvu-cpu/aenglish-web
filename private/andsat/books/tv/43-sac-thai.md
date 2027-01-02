@@ -39,6 +39,6 @@
 - Far from ______, the harbor was crowded at every hour. (vắng / đông) => vắng || Far from X: ngược với crowded.
 - The critics were not so much hostile as ______. (thờ ơ / căm ghét) => thờ ơ || B nhẹ hơn A.
 - The task was difficult, if not ______. (dễ / bất khả thi) => bất khả thi || Mạnh hơn, cùng chiều.
-- There is no dearth of ______ in the city; every corner has one. (nhiều / ít) => nhiều
-- Once dismissed as a toy, the device is now considered ______. (vô ích / thiết yếu) => thiết yếu
+- There is no dearth of ______ in the city; every corner has one. (nhiều / ít) => nhiều || *No dearth* là hai lần phủ định: không thiếu, tức là nhiều.
+- Once dismissed as a toy, the device is now considered ______. (vô ích / thiết yếu) => thiết yếu || *Once ... now* báo đổi chiều: từ *toy* sang điều ngược lại.
 - She was hardly ______; she had planned the trip for years. (bốc đồng / cẩn thận) => bốc đồng || Hardly impulsive = không hề bốc đồng.

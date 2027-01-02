@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { speak, stopSpeaking } from "@/components/Speak";
+import { speak, stopSpeaking, useRecordedVoices } from "@/components/Speak";
 
 /** Exam speed (natural, like a real test) by default; learners can slow it down. */
 const RATES = { exam: 1.02, slow: 0.82 } as const;
@@ -18,6 +18,7 @@ function speakRate() {
 export default function ListenText({ text, label = "Listen", startShown = false, className = "", children }: { text: string; label?: string; startShown?: boolean; className?: string; children?: React.ReactNode }) {
   const [shown, setShown] = useState(startShown);
   const [playing, setPlaying] = useState(false);
+  useRecordedVoices();
 
   // a page-wide "Always show text" switch (SpeakingTextSwitch) can open every box at once
   useEffect(() => {

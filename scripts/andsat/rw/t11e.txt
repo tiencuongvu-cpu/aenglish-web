@@ -136,8 +136,8 @@ E "The deepest lake in the world" nằm giữa hai dấu phẩy.
 #BOU M
 P The actor forgot his line and stood in silence for nearly a ______ the audience, thinking that the silence was part of the play, began to clap. He remembered the words at last, but he waited until the clapping had stopped before he said them.
 + minute;
-- minute, || Comma splice.
-- minute || Hai câu dính liền.
+- minute, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- minute || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - minute, so, || Dấu phẩy sau so thừa.
 E Hai mệnh đề độc lập, không liên từ: chấm phẩy.
 #BOU M

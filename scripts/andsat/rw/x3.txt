@@ -77,7 +77,7 @@ P Though the committee described its proposal as a compromise, the opposition fo
 - comprehend || Comprehend = hiểu. Vấn đề là không chấp nhận được, không phải khó hiểu.
 - revise || Revise = sửa. Còn quá nhiều chỗ họ muốn sửa, "little" sẽ sai.
 K Hai lớp phủ định: "found little to ___". Mọi điều họ phản đối vẫn còn, nên ít điều để... chấp nhận. Từ cần điền mang nghĩa dương. Countenance ở đây là động từ.
-E Countenance (động từ) = chấp thuận, chịu được.
+E Mọi điều họ phản đối vẫn còn nguyên, nên phe đối lập gần như không thấy gì chấp nhận được. Countenance (động từ) = chấp thuận.
 #WIC X
 P The following text is from a novel. Mrs. Vane received the news of her rival's success with perfect composure. She praised the book twice, once more than was necessary, and it was this second compliment that ______ her. Her sister, who had been watching her hands, quietly moved the glass out of her reach.
 + betrayed

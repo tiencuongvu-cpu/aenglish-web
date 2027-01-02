@@ -4,32 +4,32 @@ P The island has only one river, and until a survey in 1951 the ______ source wa
 - rivers || Thiếu sở hữu cách: source của river.
 - rivers' || Sở hữu của nhiều con sông, nhưng đề nói "only one river".
 - rivers's || Cách viết này không tồn tại.
-E Một con sông, sở hữu: river's.
+E Chỉ có một con sông ("only one river") và nguồn là của nó. Sở hữu số ít: thêm 's vào river thành river's.
 #FSS M
 P Two university laboratories, one in Oslo and the other in Seoul, set out separately to measure how quickly the same alloy corrodes in seawater. The two ______ findings, published a week apart, contradicted each other on nearly every point. It later emerged that they had used water of very different temperatures.
 + laboratories'
-- laboratory's || "Two" đòi số nhiều.
+- laboratory's || Laboratory's là sở hữu số ít, trái với "the two".
 - laboratories || Thiếu sở hữu cách trước "findings".
 - laboratorys' || Số nhiều của laboratory là laboratories.
-E Hai phòng thí nghiệm, sở hữu: laboratories'.
+E Có hai phòng thí nghiệm, nên viết số nhiều trước: laboratories. Từ đã tận cùng bằng s thì chỉ thêm dấu phẩy trên: laboratories'.
 #FSS M
 P The small chapel stands at the end of a farm road, and nothing about its plain exterior prepares visitors for what an unknown painter left inside it around 1480. The ______ show scenes from daily life: a woman mending a net, two boys arguing over a kite, a dog asleep in a doorway. Saints and angels, which one would expect to find there, appear only on the ceiling.
 + chapel's walls
-- chapels walls || Thiếu sở hữu cách.
+- chapels walls || Thiếu dấu phẩy trên: những bức tường là của nhà nguyện nên phải viết chapel's.
 - chapel's wall's || "Walls" chỉ là số nhiều, không sở hữu gì. Động từ "show" theo ngay sau.
-- chapels' wall's || Sai cả hai chỗ.
+- chapels' wall's || Chapels' là nhiều nhà nguyện, trong khi chỉ có một; wall's là sở hữu, trong khi walls không sở hữu gì.
 E Hỏi hai câu riêng: chapel sở hữu walls (có dấu phẩy trên); walls không sở hữu gì (không dấu).
 #FSS M
 P Fire ants survive floods by linking their legs to form living rafts. When ______ nests fill with water, thousands of workers assemble around the queen in under two minutes.
 + their
-- there || There chỉ nơi chốn.
-- they're || They're = they are.
+- there || There nghĩa là "ở đó", không chỉ sở hữu.
+- they're || They're = they are: "when they are nests fill" không có nghĩa.
 - its || Số ít, không thay được cho "fire ants".
-E Fire ants → their nests.
+E Tổ là của fire ants, danh từ số nhiều, nên cần từ sở hữu số nhiều: their. Its chỉ dùng cho một vật.
 #FSS H
 P Historians of education have long relied on official reports, which record attendance and budgets but seldom say what a day in a classroom was like. The archive's newest collection consists of several ______ diaries, all written in the 1890s by schoolteachers on the northern plains. The writers describe stoves that would not light, pupils who rode ten miles to school, and the loneliness of winter.
 + women's
 - womens' || Women đã là số nhiều; thêm 's, không thêm s'.
 - woman's || "Several ... all written by schoolteachers" cho thấy nhiều người.
-- womens || Không có từ này.
+- womens || Womens không tồn tại: women đã là số nhiều rồi, không thêm s.
 E Danh từ số nhiều bất quy tắc (women, children, people) thêm 's như số ít.

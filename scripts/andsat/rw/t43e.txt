@@ -138,7 +138,7 @@ E "Ashoka, [an emperor who... ago], had his laws cut...": đủ hai dấu phẩy
 P Mail still reaches the cabin at the top of the pass, but nobody drives it there. In summer, it goes up by ______ in winter, a neighbor takes it on skis. It takes most of a day either way, and a letter is always answered with a cup of soup.
 + mule;
 - mule, || Dấu phẩy không nối được hai câu độc lập.
-- mule || Hai câu dính liền.
+- mule || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - mule, and, || Dấu phẩy sau "and" cắt liên từ khỏi cụm "in winter" một cách không cần thiết; cấu trúc ", and," sai ở đây.
 E Hai câu độc lập cân nhau ("In summer...; in winter..."): dấu chấm phẩy.
 #BOU M

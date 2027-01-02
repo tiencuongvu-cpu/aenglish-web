@@ -1,0 +1,91 @@
+47|is|Is đi với chủ ngữ số ít. Chủ ngữ ở đây là boxes, không phải shelf hay closet.
+47|was|Was đi với chủ ngữ số ít. Đừng để closet, từ đứng sát chỗ trống, đánh lừa.
+47|has been|Has been đi với chủ ngữ số ít, còn boxes là số nhiều.
+48|have been felt across|Have been là số nhiều, và hiện tại hoàn thành không đi với mốc đã kết thúc "in the spring of 2011".
+48|are felt across|Are là số nhiều và ở hiện tại, trong khi chuyện xảy ra năm 2011.
+48|were felt across|Đúng thì nhưng sai số: were hợp với earthquakes, mà earthquakes nằm sau of nên không phải chủ ngữ.
+49|were|Were là số nhiều và ở quá khứ, trong khi still cho biết việc nghiên cứu vẫn đang diễn ra.
+49|are|Are hợp với rules hoặc farms, nhưng cả hai đều nằm sau giới từ. Chủ ngữ là the effect, số ít.
+49|have been|Have been là số nhiều, không hợp với chủ ngữ số ít the effect.
+50|has been|Has been là số ít. Chủ ngữ thật đứng sau chỗ trống: hundreds of letters.
+50|is|Is hợp với school, nhưng school nằm sau giới từ of nên không phải chủ ngữ.
+50|was|Was là số ít, trong khi thứ nằm dưới sàn là hundreds of letters, số nhiều.
+51|were|Were hợp với paintings, nhưng với neither... nor động từ theo danh từ gần nhất là frame. Were been cũng không phải dạng đúng.
+51|are|Are là số nhiều, và are been insured không tồn tại trong tiếng Anh.
+51|have|Have hợp với paintings. Quy tắc neither... nor bắt động từ theo frame, số ít.
+52|were growing|Were là số nhiều. "The number of" luôn là số ít, và since cần thì hoàn thành.
+52|are growing|Are là số nhiều, và hiện tại tiếp diễn không đi với "since the ferry began to run".
+52|have grown|Đúng thì nhưng sai số: have hợp với visitors, còn chủ ngữ là the number.
+53|were|Were hợp với roofs hoặc boats, hai từ nằm trong phần chen giữa hai dấu phẩy.
+53|have been|Have been là số nhiều, còn mệnh đề What... được tính là một thứ, số ít.
+53|are|Are hợp với villagers hoặc roofs, nhưng chủ ngữ là cả mệnh đề What..., số ít.
+54|are|Are là số nhiều và ở hiện tại. Chủ ngữ each là số ít.
+54|were|Were hợp với maps hoặc photographs, nhưng maps nằm sau of. Chủ ngữ là each.
+54|have been|Have been là số nhiều, không hợp với each.
+55|have walked|Hiện tại hoàn thành không đi với một mốc đã kết thúc như "In 1969".
+55|will walk|Will walk nói về tương lai, trong khi năm 1969 đã qua.
+55|walk|Walk là hiện tại đơn, dùng cho thói quen hoặc sự thật chung, không dùng cho một việc của năm 1969.
+55|E|"In 1969" là một mốc đã kết thúc trong quá khứ, nên dùng quá khứ đơn: walked. Câu sau cũng ở quá khứ (circled, was).
+56|planted|Planted coi việc trồng cây đã xong hẳn, còn since nối năm 2005 với hiện tại.
+56|plant|Plant là hiện tại đơn, không cho biết việc đã kéo dài từ 2005.
+56|will plant|Will plant nói về tương lai, trong khi since 2005 nói về khoảng thời gian đã qua.
+57|put out|Put out (quá khứ đơn) không cho thấy lửa đã tắt trước khi lính cứu hỏa tới. "By the time" cần had + V3.
+57|will put out|Will put out là tương lai, không đi với arrived ở quá khứ.
+57|have put out|Have put out gắn với hiện tại, còn mốc so sánh arrived nằm ở quá khứ.
+58|had overflowed|Had overflowed cần một việc khác trong quá khứ xảy ra sau nó; câu này nói về thói quen.
+58|overflowed|Overflowed là quá khứ, lệch với leaves ở hiện tại trong cùng một câu.
+58|will have overflowed|Will have overflowed cần một mốc hoàn tất ở tương lai, câu không có mốc nào.
+59|had not kept|Had not kept là dạng dùng ở vế If, không dùng ở mệnh đề kết quả.
+59|did not keep|Did not keep khẳng định họ đã không để tượng ngoài trời, trái với "for sixty years, where rain softened its face".
+59|will not have kept|Will not have kept nói về tương lai, còn câu này giả định trái với quá khứ.
+60|completes|Completes là hiện tại. Argues ở hiện tại vì nhà sử học đang nói, nhưng việc vẽ thuộc về mùa đông trước năm 1610.
+60|has completed|Has completed gắn với hiện tại, trong khi họa sĩ đã mất từ năm 1610.
+60|will complete|Will complete là tương lai, không thể nói về một người đã mất.
+60|E|Họa sĩ mất mùa xuân 1610, nên "his last winter" đã kết thúc hẳn: dùng quá khứ đơn completed. Argues ở hiện tại không kéo động từ này theo.
+61|their's|Their's không phải từ tiếng Anh. Dạng đúng là theirs, và cũng không đứng trước danh từ.
+61|it's|It's = it is. Đọc thử "celebrated it is victory" là thấy sai ngay.
+61|they're|They're = they are, không phải từ chỉ sở hữu.
+62|it|It không dùng cho người, mà a scientist là người.
+62|they've|They've = they have; "they have uses" sai ngữ pháp, và uses cần chủ ngữ số ít.
+62|one's|One's là sở hữu, không làm chủ ngữ cho uses được.
+63|that|That là số ít, còn thứ được thay thế là plants, số nhiều.
+63|them|Them không nhận cụm bổ nghĩa "in the garden" theo sau, và không làm chủ ngữ cho do.
+63|it|It là số ít, không thay cho plants được.
+64|myself|Myself chỉ dùng khi chủ ngữ là I, không tự làm chủ ngữ.
+64|me|Me là dạng tân ngữ. Bỏ "The sisters and" đi: "me traveled" sai ngay.
+64|mine|Mine nghĩa là "cái của tôi", không phải người đi cùng.
+65|it|It không nhận cụm "of the mountain towns" theo sau.
+65|them|Them là số nhiều, và cũng không đứng trước cụm "of the mountain towns" được.
+65|those|Those là số nhiều. Bẫy nằm ở mountain towns, nhưng thứ đang so là climate, số ít.
+65|E|So khí hậu với khí hậu, nên cần đại từ thay cho the climate (số ít) và đứng được trước "of the mountain towns": that.
+66|who's|Who's = who is. "A poet who is first book" không có nghĩa.
+66|whom|Whom là tân ngữ chỉ người, không đứng trước danh từ để chỉ sở hữu.
+66|which|Which không chỉ sở hữu, nên không nối được poet với first book.
+66|E|Cuốn sách đầu tay là của nhà thơ, nên chỗ trống cần từ chỉ sở hữu đứng trước "first book": whose.
+67|they listen|They listen là cả một mệnh đề, trong khi hai phần trước là to read, to write.
+67|listening|Listening là V-ing, không cùng dạng với to read, to write.
+67|listened|Listened là quá khứ, không cùng dạng với to read, to write.
+68|it is quieter|It is quieter là cả một mệnh đề, trong khi hai phần trước chỉ là tính từ so sánh.
+68|quiet|Quiet chưa ở dạng so sánh, nên không đi được với than ở phía sau.
+68|more quietly|More quietly là trạng từ, không mô tả được engine sau động từ is.
+69|she developed|She developed là mệnh đề có chủ ngữ, không song song với winning.
+69|the development|The development là danh từ, và "the development players" thiếu of nên không đúng ngữ pháp.
+69|to develop|Sau giới từ for không dùng to develop; phải là V-ing như for winning.
+70|it was a student repairing the wall who found the mural.|Chủ ngữ it không phải là thứ bị giấu dưới lớp vữa.
+70|a student who was repairing the wall found the mural.|Câu thành ra a student bị giấu dưới lớp vữa suốt ba thế kỷ.
+70|the repair of the wall led a student to the mural.|Câu thành ra the repair, tức việc sửa tường, bị giấu dưới lớp vữa.
+71|Tomas's envelope fell before he could deliver it.|Chủ ngữ là envelope: câu thành ra chiếc phong bì chạy theo phà.
+71|it was the envelope that Tomas dropped.|Chủ ngữ it không phải là người đang chạy.
+71|the envelope that Tomas had promised to deliver was dropped.|Chủ ngữ vẫn là the envelope, mà phong bì thì không chạy được.
+71|E|Ai chạy theo chuyến phà? Tomas. Người đó phải đứng ngay sau dấu phẩy, làm chủ ngữ của câu.
+74|to become|To become là dạng không chia. Câu sẽ chỉ có chủ ngữ The bridge mà thiếu động từ chính.
+74|having become|Having become là phân từ, không làm động từ chính được.
+74|becoming|Becoming đứng một mình, không có is hay was, nên không phải động từ chính.
+75|having concluded|Having concluded là phân từ, câu vẫn thiếu động từ chính.
+75|to conclude|To conclude là dạng không chia, không đi với chủ ngữ Researchers để thành câu.
+75|concluding|Concluding thiếu were hoặc are đứng trước. Câu đã có studying là phân từ rồi, vẫn chưa có động từ chính.
+76|having received|Having received là phân từ, nên The idea vẫn chưa có động từ chính.
+76|to receive|To receive là dạng không chia, câu thành câu cụt.
+76|receiving|Receiving thiếu is đứng trước, không làm động từ chính được.
+86|E|Hội đồng cãi nhau suốt mùa đông; cùng lúc đó, chiếc đồng hồ cũ được sửa. Hai việc song song về thời gian: Meanwhile.
+104|E|Manh mối nằm ở hai phía: ba ngày không ăn, rồi ăn hết bánh và súp mà vẫn xin thêm. Famished = đói lả.

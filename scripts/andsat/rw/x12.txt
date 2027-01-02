@@ -27,7 +27,7 @@ P Nothing in the contract, which runs to ninety pages and mentions the river ele
 + for that matter,
 - as a result, || Không cấm không phải hệ quả của không bắt buộc.
 - in contrast, || Hai câu cùng cấu trúc "Nothing in...", cùng nói hợp đồng im lặng: không phải đối lập giữa hai nội dung hợp đồng.
-- for example, || Không phải ví dụ.
+- for example, || Câu sau thêm một sự thật ngang hàng về hợp đồng, không phải ví dụ cho câu trước.
 E For that matter = mà nói cho cùng thì cũng: thêm một ý song song có sức nặng ngang bằng.
 K Hai câu lặp "Nothing in the contract / Nothing in it": tác giả đặt hai sự thiếu vắng cạnh nhau. Quan hệ là thêm ý, dù hai động từ obliged và prevented nghe trái nghĩa.
 #TRA X
@@ -42,7 +42,7 @@ K Hai câu cùng nói về "việc bà ấy từng thắng": (1) lạ, (2) có �
 P It would be convenient for the novelist who has based a book on them to believe that the two sisters stopped speaking because of their father's will. The letters show no such thing. They show, ______ a disagreement about a dog: the animal, a brown spaniel, is mentioned in eleven of the letters, and the will is mentioned in none.
 + rather,
 - moreover, || "No such thing" đã phủ định; cần từ thay thế, không phải thêm ý.
-- accordingly, || Không phải hệ quả.
+- accordingly, || Cuộc cãi nhau về con chó không phải hệ quả của câu trước mà thay cho lời giải thích sai.
 - similarly, || Hai nguyên nhân không giống nhau.
 E Không phải di chúc mà là con chó: phủ định A, nêu B. Rather.
 K Mẫu cố định: "not A. Rather, B" hay "no such thing... rather". Khi câu trước là phủ định và câu sau cho điều đúng, đừng chọn từ thêm ý.
@@ -67,7 +67,7 @@ P Ecologists could not say whether the beetle had always lived in the valley or 
 + then,
 - however, || Kết luận thuận theo bằng chứng, không ngược.
 - meanwhile, || Không có việc song song.
-- for example, || Không phải ví dụ.
+- for example, || "Không phải kẻ mới đến" là kết luận rút ra từ mẫu vật, không phải ví dụ.
 E Mẫu vật năm 1802 có trước đường sắt: suy ra nó đã ở đó. Then = vậy thì.
 K Then ở giữa câu, giữa hai phẩy, không mang nghĩa "sau đó" mà là "vậy thì" (kết luận). Kiểm tra: câu trước có phải bằng chứng cho câu sau không? Có.
 #TRA X
@@ -91,6 +91,6 @@ P An allergy is a kind of mistake: the body attacks something harmless, such as 
 + In other words,
 - By contrast, || Câu sau không đối lập, mà gói cả hai ý trước.
 - In addition, || Không có thông tin mới.
-- Even so, || Không nhượng bộ.
+- Even so, || Câu cuối tóm lại ý đã nói, không trái với nó.
 E Vũ khí tốt (cuộc tấn công hiệu quả), ngắm sai (nhầm vật vô hại): nói lại bằng hình ảnh.
 K Ghép từng phần của câu cuối với đoạn trước: weapon = the attack (tốt), aim = chọn mục tiêu (sai). Nếu mọi phần đều đã có sẵn thì đó là diễn đạt lại.

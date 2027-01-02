@@ -153,7 +153,7 @@ E "believed that people remember... and that they forget...": hai tân ngữ n�
 P The report that she published in 1871 is only nine pages long. The botanist, whose notebooks had been lost in a shipwreck, had nothing left but the plants ______ these, as it happened, were enough. Every later book on the subject begins by thanking her for it.
 + themselves;
 - themselves, || Dấu phẩy không nối được hai câu độc lập.
-- themselves || Hai câu dính liền.
+- themselves || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - themselves, and, || Dấu phẩy sau "and" cắt liên từ khỏi chủ ngữ "these".
 E Hai câu độc lập: "The botanist... had nothing left but the plants themselves" và "these... were enough" → dấu chấm phẩy.
 K "as it happened" đã có đủ hai dấu phẩy của nó; chỗ trống chỉ còn một việc là nối hai câu.

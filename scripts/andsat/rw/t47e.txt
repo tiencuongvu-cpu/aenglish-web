@@ -124,7 +124,7 @@ E "he had enough money and more than enough fame": không phải vì TIỀN hay 
 P Cheddar cheese takes its name from a village in the west of ______ used to be left in the cool caves there until it was ready to eat. The caves stay cool and damp all year, so the cheese dries slowly. Today cheese of this kind is made in factories all over the world.
 + England. It
 - England, it || Dấu phẩy không nối được hai câu độc lập.
-- England it || Hai câu dính liền.
+- England it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - England and, it || Dấu phẩy sau "and" sai.
 E Hai câu độc lập → dấu chấm.
 #BOU E
@@ -132,7 +132,7 @@ P In a square dance, four couples stand in a ______ a caller tells them what to 
 + square, and
 - square, || Dấu phẩy không nối được hai câu độc lập.
 - square and, || Dấu phẩy phải đứng trước "and".
-- square || Hai câu dính liền.
+- square || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Hai câu độc lập + "and" → dấu phẩy trước "and".
 #BOU M
 P The javelin that athletes throw today was changed in ______ throws had become so long that they were landing near the people watching. The new one has its weight closer to the front, so it comes down sooner and its point sticks in the ground. Athletes needed time to get used to it.

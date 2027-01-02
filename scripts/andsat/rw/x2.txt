@@ -123,7 +123,7 @@ P The orchestra's oldest instrument, a cello that was made in 1690, dropped from
 + times, is
 - times is || Phần chú thích mở bằng phẩy sau instrument nên phải đóng bằng phẩy.
 - times; is || Chấm phẩy cắt chủ ngữ khỏi động từ.
-- times, it is || Thừa chủ ngữ "it".
+- times, it is || Chủ ngữ đã có là "instrument", thêm it thành hai chủ ngữ.
 E Khung câu: The orchestra's oldest instrument, [a cello ... times], is less remarkable.
 K Gạch bỏ phần chèn để thấy khung: "The oldest instrument ___ less remarkable". Cần đúng một dấu phẩy đóng và một động từ.
 #BOU X
@@ -162,7 +162,7 @@ K Tìm hai cặp đối lập: không nhãn và 600 trang, công chúng và nhâ
 P To anyone comparing the two on paper, a vaccine that prevents ninety percent of infections sounds twice as good as one that prevents forty-five percent. In a city where the first, which requires three painful injections, is refused by most people and the second is accepted by nearly everyone, ______ the second will prevent more illness.
 + however,
 - therefore, || Câu sau không phải hệ quả của câu đầu mà đảo ngược ấn tượng của nó.
-- likewise, || Không cùng chiều.
+- likewise, || Câu sau đảo ngược ấn tượng của câu đầu, không nêu điểm giống.
 - in short, || Không tóm tắt câu trước.
 E Câu đầu: tưởng loại 90% tốt hơn. Câu sau: trong tình huống này loại 45% lại tốt hơn. Đối lập.
 K Từ nối nằm GIỮA câu vẫn nối câu này với câu trước. Che từ nối, tóm mỗi câu thành một vế: "A trông tốt hơn" và "B thật ra tốt hơn".
@@ -188,7 +188,7 @@ N In Study 2, music with lyrics lowered scores slightly.
 N Study 1 used only music with lyrics.
 Q The student wants to show that the two studies' findings are more consistent than they first appear. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Study 1, which found that music lowered reading scores, used only music with lyrics, and in Study 2 such music also lowered scores slightly.
-- Study 1 found that music lowered reading scores, but Study 2, which had many more participants, found that music had no overall effect on reading. || Nhấn mạnh mâu thuẫn.
+- Study 1 found that music lowered reading scores, but Study 2, which had many more participants, found that music had no overall effect on reading. || Nhấn vào chỗ hai nghiên cứu trái nhau, ngược với mục tiêu cho thấy chúng hợp nhau.
 - Study 2, which had 640 participants, is more reliable than Study 1, which had only 24 participants and used only music with lyrics. || Hạ thấp Study 1, không cho thấy sự nhất quán.
 - Both studies asked whether background music affects reading, and both of them included at least some participants who listened to music with lyrics. || Giống về đề tài, không phải về kết quả.
 E Hòa giải: Study 1 chỉ dùng nhạc có lời, và Study 2 với nhạc có lời cũng cho kết quả giảm.

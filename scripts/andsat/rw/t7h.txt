@@ -143,7 +143,7 @@ P Before a concert begins, every player listens for one sound. The orchestra's t
 + oboe, whose
 - oboe; whose || Mệnh đề whose là mệnh đề phụ, không đứng sau chấm phẩy.
 - oboe, its || Comma splice: "its pitch is steadier" là mệnh đề độc lập.
-- oboe its || Hai câu dính liền.
+- oboe its || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Mệnh đề quan hệ "whose pitch is steadier" nối bằng dấu phẩy.
 #FSS H
 P The director insisted that each actor, whether playing a king or carrying a tray, ______ the entire script before the first rehearsal. An actor who knows only one part, she believed, cannot listen to the others. Several of them later said that they had never worked so hard for so few lines.

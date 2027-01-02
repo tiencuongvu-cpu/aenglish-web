@@ -340,187 +340,187 @@ E Câu tường thuật chứa câu hỏi gián tiếp kết thúc bằng dấu 
 #FSS E
 P We finally cleaned the back bedroom last weekend. The boxes on the top shelf of the closet ______ full of old photographs. My mother sat down on the floor to look at them, and no more cleaning was done that day.
 + are
-- is || Chủ ngữ là boxes, số nhiều, nên động từ không hợp về số hoặc thì.
-- was || Chủ ngữ là boxes, số nhiều, nên động từ không hợp về số hoặc thì.
-- has been || Chủ ngữ là boxes, số nhiều, nên động từ không hợp về số hoặc thì.
+- is || Is đi với chủ ngữ số ít. Chủ ngữ ở đây là boxes, không phải shelf hay closet.
+- was || Was đi với chủ ngữ số ít. Đừng để closet, từ đứng sát chỗ trống, đánh lừa.
+- has been || Has been đi với chủ ngữ số ít, còn boxes là số nhiều.
 E Tìm chủ ngữ thật: boxes, số nhiều. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
 #FSS M
 P A series of small earthquakes ______ the region in the spring of 2011. Few buildings were damaged, but many people slept outdoors for several nights in case a larger one should follow.
 + was felt across
-- were felt across || Chủ ngữ là a series, số ít, nên động từ không hợp về số hoặc thì.
-- are felt across || Chủ ngữ là a series, số ít, nên động từ không hợp về số hoặc thì.
-- have been felt across || Chủ ngữ là a series, số ít, nên động từ không hợp về số hoặc thì.
+- were felt across || Đúng thì nhưng sai số: were hợp với earthquakes, mà earthquakes nằm sau of nên không phải chủ ngữ.
+- are felt across || Are là số nhiều và ở hiện tại, trong khi chuyện xảy ra năm 2011.
+- have been felt across || Have been là số nhiều, và hiện tại hoàn thành không đi với mốc đã kết thúc "in the spring of 2011".
 E Tìm chủ ngữ thật: a series, số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
 #FSS M
 P In January, the government changed the way in which farmland is taxed. The effect of the new rules on small farms ______ still being studied. Researchers expect to publish their first report in the autumn.
 + is
-- are || Chủ ngữ là the effect, số ít, nên động từ không hợp về số hoặc thì.
-- were || Chủ ngữ là the effect, số ít, nên động từ không hợp về số hoặc thì.
-- have been || Chủ ngữ là the effect, số ít, nên động từ không hợp về số hoặc thì.
+- are || Are hợp với rules hoặc farms, nhưng cả hai đều nằm sau giới từ. Chủ ngữ là the effect, số ít.
+- were || Were là số nhiều và ở quá khứ, trong khi still cho biết việc nghiên cứu vẫn đang diễn ra.
+- have been || Have been là số nhiều, không hợp với chủ ngữ số ít the effect.
 E Tìm chủ ngữ thật: the effect, số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
 #FSS M
 P Beneath the floorboards of the old school ______ hundreds of letters that had never been mailed. Most were addressed to the same person, a teacher who had left the town in 1934.
 + were
-- was || Chủ ngữ là hundreds of letters, số nhiều, đứng sau động từ, nên động từ không hợp về số hoặc thì.
-- is || Chủ ngữ là hundreds of letters, số nhiều, đứng sau động từ, nên động từ không hợp về số hoặc thì.
-- has been || Chủ ngữ là hundreds of letters, số nhiều, đứng sau động từ, nên động từ không hợp về số hoặc thì.
+- was || Was là số ít, trong khi thứ nằm dưới sàn là hundreds of letters, số nhiều.
+- is || Is hợp với school, nhưng school nằm sau giới từ of nên không phải chủ ngữ.
+- has been || Has been là số ít. Chủ ngữ thật đứng sau chỗ trống: hundreds of letters.
 E Tìm chủ ngữ thật: hundreds of letters, số nhiều, đứng sau động từ. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
 #FSS H
 P Neither the six small paintings, which a private collector lent to the museum on the condition that they never be separated, nor the carved frame that surrounds them ______ been insured, and until this is done, the gallery will stay closed.
 + has
-- have || Chủ ngữ là the frame, danh từ gần động từ nhất sau nor, số ít, nên động từ không hợp về số hoặc thì.
-- are || Chủ ngữ là the frame, danh từ gần động từ nhất sau nor, số ít, nên động từ không hợp về số hoặc thì.
-- were || Chủ ngữ là the frame, danh từ gần động từ nhất sau nor, số ít, nên động từ không hợp về số hoặc thì.
+- have || Have hợp với paintings. Quy tắc neither... nor bắt động từ theo frame, số ít.
+- are || Are là số nhiều, và are been insured không tồn tại trong tiếng Anh.
+- were || Were hợp với paintings, nhưng với neither... nor động từ theo danh từ gần nhất là frame. Were been cũng không phải dạng đúng.
 E Tìm chủ ngữ thật: the frame, danh từ gần động từ nhất sau nor, số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
 K Neither A nor B: động từ theo B. B là the carved frame, còn them đứng sát chỗ trống chỉ là tân ngữ.
 #FSS H
 P The number of visitors who return to the island each year, many of them to the same hotel and even the same room, ______ steadily since the ferry began to run in 2004.
 + has grown
-- have grown || Chủ ngữ là the number, số ít, nên động từ không hợp về số hoặc thì.
-- are growing || Chủ ngữ là the number, số ít, nên động từ không hợp về số hoặc thì.
-- were growing || Chủ ngữ là the number, số ít, nên động từ không hợp về số hoặc thì.
+- have grown || Đúng thì nhưng sai số: have hợp với visitors, còn chủ ngữ là the number.
+- are growing || Are là số nhiều, và hiện tại tiếp diễn không đi với "since the ferry began to run".
+- were growing || Were là số nhiều. "The number of" luôn là số ít, và since cần thì hoàn thành.
 E Tìm chủ ngữ thật: the number, số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
 K Hai việc phải đúng: số ít (the number) và thì hiện tại hoàn thành (since). Loại theo từng việc.
 #FSS H
 P What the villagers who lived through the storm of 1987 remember most, more than the forty roofs torn off in an hour or the boats found in the fields, ______ the silence that followed: no birds sang, and even the sea seemed to have stopped moving.
 + is
-- are || Chủ ngữ là cả mệnh đề What..., số ít, nên động từ không hợp về số hoặc thì.
-- were || Chủ ngữ là cả mệnh đề What..., số ít, nên động từ không hợp về số hoặc thì.
-- have been || Chủ ngữ là cả mệnh đề What..., số ít, nên động từ không hợp về số hoặc thì.
+- are || Are hợp với villagers hoặc roofs, nhưng chủ ngữ là cả mệnh đề What..., số ít.
+- were || Were hợp với roofs hoặc boats, hai từ nằm trong phần chen giữa hai dấu phẩy.
+- have been || Have been là số nhiều, còn mệnh đề What... được tính là một thứ, số ít.
 E Tìm chủ ngữ thật: cả mệnh đề What..., số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
 K Roofs, boats, fields nằm trong phần chèn "more than...". Chủ ngữ là cả mệnh đề What the villagers... remember most.
 #FSS H
 P Each of the maps drawn by the two sisters, including the three that were lost in the fire and are known only from photographs, ______ signed in the lower left corner in letters so small that for years they were mistaken for a stain.
 + was
-- were || Chủ ngữ là each, số ít, nên động từ không hợp về số hoặc thì.
-- are || Chủ ngữ là each, số ít, nên động từ không hợp về số hoặc thì.
-- have been || Chủ ngữ là each, số ít, nên động từ không hợp về số hoặc thì.
+- were || Were hợp với maps hoặc photographs, nhưng maps nằm sau of. Chủ ngữ là each.
+- are || Are là số nhiều và ở hiện tại. Chủ ngữ each là số ít.
+- have been || Have been là số nhiều, không hợp với each.
 E Tìm chủ ngữ thật: each, số ít. Gạch bỏ mọi cụm giới từ và mệnh đề chen giữa rồi chia động từ.
 K "Were lost" và "are known" thuộc mệnh đề that, nói về ba tấm bản đồ. Chủ ngữ chính vẫn là each.
 #FSS E
 P In 1969, two astronauts ______ on the surface of the Moon for the first time. A third circled above them, alone, and for part of each orbit he was out of contact with everyone on Earth.
 + walked
-- walk || Sai thì so với dấu hiệu thời gian trong câu.
-- have walked || Sai thì so với dấu hiệu thời gian trong câu.
-- will walk || Sai thì so với dấu hiệu thời gian trong câu.
-E Dấu hiệu thời gian: mốc In 1969 đã kết thúc.
+- walk || Walk là hiện tại đơn, dùng cho thói quen hoặc sự thật chung, không dùng cho một việc của năm 1969.
+- have walked || Hiện tại hoàn thành không đi với một mốc đã kết thúc như "In 1969".
+- will walk || Will walk nói về tương lai, trong khi năm 1969 đã qua.
+E "In 1969" là một mốc đã kết thúc trong quá khứ, nên dùng quá khứ đơn: walked. Câu sau cũng ở quá khứ (circled, was).
 #FSS M
 P Since the park opened in 2005, its owners ______ more than nine thousand trees. A path that was once in full sun is now in shade from one end to the other.
 + have planted
-- planted || Sai thì so với dấu hiệu thời gian trong câu.
-- plant || Sai thì so với dấu hiệu thời gian trong câu.
-- will plant || Sai thì so với dấu hiệu thời gian trong câu.
+- planted || Planted coi việc trồng cây đã xong hẳn, còn since nối năm 2005 với hiện tại.
+- plant || Plant là hiện tại đơn, không cho biết việc đã kéo dài từ 2005.
+- will plant || Will plant nói về tương lai, trong khi since 2005 nói về khoảng thời gian đã qua.
 E Dấu hiệu thời gian: Since 2005 kéo dài tới nay, cần hiện tại hoàn thành.
 #FSS M
 P A fire broke out behind the bakery on Mill Street shortly after midnight. By the time the firefighters arrived, neighbors ______ the fire with buckets of water. Only the back door and a stack of empty flour sacks had burned.
 + had put out
-- have put out || Sai thì so với dấu hiệu thời gian trong câu.
-- put out || Sai thì so với dấu hiệu thời gian trong câu.
-- will put out || Sai thì so với dấu hiệu thời gian trong câu.
+- have put out || Have put out gắn với hiện tại, còn mốc so sánh arrived nằm ở quá khứ.
+- put out || Put out (quá khứ đơn) không cho thấy lửa đã tắt trước khi lính cứu hỏa tới. "By the time" cần had + V3.
+- will put out || Will put out là tương lai, không đi với arrived ở quá khứ.
 E Dấu hiệu thời gian: việc dập lửa xong trước lúc arrived, cần quá khứ hoàn thành.
 #FSS M
 P Every spring, the river ______ its banks and leaves a layer of rich mud on the fields. Farmers welcome it, for the mud feeds their rice better than anything they could buy.
 + overflows
-- overflowed || Sai thì so với dấu hiệu thời gian trong câu.
-- had overflowed || Sai thì so với dấu hiệu thời gian trong câu.
-- will have overflowed || Sai thì so với dấu hiệu thời gian trong câu.
+- overflowed || Overflowed là quá khứ, lệch với leaves ở hiện tại trong cùng một câu.
+- had overflowed || Had overflowed cần một việc khác trong quá khứ xảy ra sau nó; câu này nói về thói quen.
+- will have overflowed || Will have overflowed cần một mốc hoàn tất ở tương lai, câu không có mốc nào.
 E Dấu hiệu thời gian: Every spring và leaves đều ở hiện tại đơn.
 #FSS H
 P If the museum's experts had known that the statue, which a donor had described to them as a modern copy, was nearly two thousand years old, they ______ it outdoors for sixty years, where rain softened its face and frost took two of its fingers.
 + would not have kept
-- will not have kept || Sai thì so với dấu hiệu thời gian trong câu.
-- did not keep || Sai thì so với dấu hiệu thời gian trong câu.
-- had not kept || Sai thì so với dấu hiệu thời gian trong câu.
+- will not have kept || Will not have kept nói về tương lai, còn câu này giả định trái với quá khứ.
+- did not keep || Did not keep khẳng định họ đã không để tượng ngoài trời, trái với "for sixty years, where rain softened its face".
+- had not kept || Had not kept là dạng dùng ở vế If, không dùng ở mệnh đề kết quả.
 E Dấu hiệu thời gian: vế If dùng had known: điều kiện trái quá khứ.
 K Vế If có had known: giả định trái với quá khứ. Vế chính phải là would (not) have + V3.
 #FSS H
 P The historian argues that the painter, whose final illness is described in his daughter's letters and who died in the spring of 1610, ______ the portrait during his last winter, and she points as evidence to a bill for blue paint dated that January.
 + completed
-- completes || Sai thì so với dấu hiệu thời gian trong câu.
-- has completed || Sai thì so với dấu hiệu thời gian trong câu.
-- will complete || Sai thì so với dấu hiệu thời gian trong câu.
-E Dấu hiệu thời gian: mốc trước 1610 đã kết thúc.
+- completes || Completes là hiện tại. Argues ở hiện tại vì nhà sử học đang nói, nhưng việc vẽ thuộc về mùa đông trước năm 1610.
+- has completed || Has completed gắn với hiện tại, trong khi họa sĩ đã mất từ năm 1610.
+- will complete || Will complete là tương lai, không thể nói về một người đã mất.
+E Họa sĩ mất mùa xuân 1610, nên "his last winter" đã kết thúc hẳn: dùng quá khứ đơn completed. Argues ở hiện tại không kéo động từ này theo.
 K Argues, points ở hiện tại là việc của nhà sử học. Việc của họa sĩ có mốc riêng: "during his last winter".
 #FSS E
 P On Saturday, the girls' soccer team won the national cup for the first time. The team celebrated ______ victory with a parade through the center of town. Even the mayor, who is known to dislike sports, was seen waving a flag.
 + its
-- it's || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
-- their's || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
-- they're || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- it's || It's = it is. Đọc thử "celebrated it is victory" là thấy sai ngay.
+- their's || Their's không phải từ tiếng Anh. Dạng đúng là theirs, và cũng không đứng trước danh từ.
+- they're || They're = they are, không phải từ chỉ sở hữu.
 E Cần đại từ: team là danh từ tập hợp số ít, cần sở hữu its.
 #FSS M
 P A scientist who works alone may find it hard to notice errors in the methods that ______ uses every day. A colleague who sees the work for the first time may find them in a minute.
 + she or he
-- they've || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
-- it || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
-- one's || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- they've || They've = they have; "they have uses" sai ngữ pháp, và uses cần chủ ngữ số ít.
+- it || It không dùng cho người, mà a scientist là người.
+- one's || One's là sở hữu, không làm chủ ngữ cho uses được.
 E Cần đại từ: người (a scientist) làm chủ ngữ cho uses, số ít.
 #FSS M
 P The plants on the roof need less water than ______ in the garden do. The soil on the roof is covered with small stones, which keep it from drying out.
 + those
-- that || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
-- them || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
-- it || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- that || That là số ít, còn thứ được thay thế là plants, số nhiều.
+- them || Them không nhận cụm bổ nghĩa "in the garden" theo sau, và không làm chủ ngữ cho do.
+- it || It là số ít, không thay cho plants được.
 E Cần đại từ: thay cho the plants, số nhiều, có cụm bổ nghĩa theo sau.
 #FSS M
 P The four of us left the capital by bus early on a Monday morning. The sisters and ______ traveled together as far as the border. There they turned north, toward the mountains, and I went on alone.
 + I
-- me || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
-- myself || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
-- mine || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
+- me || Me là dạng tân ngữ. Bỏ "The sisters and" đi: "me traveled" sai ngay.
+- myself || Myself chỉ dùng khi chủ ngữ là I, không tự làm chủ ngữ.
+- mine || Mine nghĩa là "cái của tôi", không phải người đi cùng.
 E Cần đại từ: chủ ngữ của traveled, dùng đại từ chủ ngữ.
 #FSS H
 P The climate of the coast, where lemons grow in gardens beside the sea, is far milder than ______ of the mountain towns that lie only two hours away and that may be under snow until April.
 + that
-- those || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
-- it || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
-- them || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
-E Cần đại từ: thay cho the climate, số ít.
+- those || Those là số nhiều. Bẫy nằm ở mountain towns, nhưng thứ đang so là climate, số ít.
+- it || It không nhận cụm "of the mountain towns" theo sau.
+- them || Them là số nhiều, và cũng không đứng trước cụm "of the mountain towns" được.
+E So khí hậu với khí hậu, nên cần đại từ thay cho the climate (số ít) và đứng được trước "of the mountain towns": that.
 K So khí hậu với khí hậu: climate số ít nên là that. Towns số nhiều đứng ngay sau là mồi nhử cho those.
 #FSS H
 P The award went to Mara Lind, a poet ______ first book, which is now read in schools, had been rejected by eleven publishers, all of whom she thanked by name in her speech for having taught her to be patient.
 + whose
-- who's || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
-- whom || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
-- which || Sai dạng, sai số, hoặc không tồn tại trong vị trí này.
-E Cần đại từ: sở hữu: cuốn sách của nhà thơ.
+- who's || Who's = who is. "A poet who is first book" không có nghĩa.
+- whom || Whom là tân ngữ chỉ người, không đứng trước danh từ để chỉ sở hữu.
+- which || Which không chỉ sở hữu, nên không nối được poet với first book.
+E Cuốn sách đầu tay là của nhà thơ, nên chỗ trống cần từ chỉ sở hữu đứng trước "first book": whose.
 K First book cần một từ sở hữu đứng trước. Who's = who is, nghe giống hệt whose.
 #FSS M
 P The school's new program is built around three skills that employers often say they miss. The program teaches students to read closely, to write clearly, and ______ with care.
 + to listen
-- listening || Phá cấu trúc song song.
-- they listen || Phá cấu trúc song song.
-- listened || Phá cấu trúc song song.
+- listening || Listening là V-ing, không cùng dạng với to read, to write.
+- they listen || They listen là cả một mệnh đề, trong khi hai phần trước là to read, to write.
+- listened || Listened là quá khứ, không cùng dạng với to read, to write.
 E Các thành phần trong chuỗi phải cùng dạng: song song với to read, to write.
 #FSS M
 P Engineers spent five years redesigning the engine of the city's buses. The new engine is lighter, cheaper, and ______ than the one it replaced. Passengers noticed the last of these changes first.
 + quieter
-- more quietly || Phá cấu trúc song song.
-- it is quieter || Phá cấu trúc song song.
-- quiet || Phá cấu trúc song song.
+- more quietly || More quietly là trạng từ, không mô tả được engine sau động từ is.
+- it is quieter || It is quieter là cả một mệnh đề, trong khi hai phần trước chỉ là tính từ so sánh.
+- quiet || Quiet chưa ở dạng so sánh, nên không đi được với than ở phía sau.
 E Các thành phần trong chuỗi phải cùng dạng: song song với lighter, cheaper: tính từ so sánh.
 #FSS H
 P The coach was known less for winning championships, though she won nine of them, than for ______ players whom more famous coaches had overlooked or given up on, eleven of whom later became coaches themselves.
 + developing
-- to develop || Phá cấu trúc song song.
-- she developed || Phá cấu trúc song song.
-- the development || Phá cấu trúc song song.
+- to develop || Sau giới từ for không dùng to develop; phải là V-ing như for winning.
+- she developed || She developed là mệnh đề có chủ ngữ, không song song với winning.
+- the development || The development là danh từ, và "the development players" thiếu of nên không đúng ngữ pháp.
 E Các thành phần trong chuỗi phải cùng dạng: song song với for winning.
 K Cặp "less for X than for Y": X là winning, Y phải cùng dạng. Bỏ phần though... để thấy hai vế.
 #FSS M
 P The church had been painted white in the 1600s, and no one remembered what lay underneath. Hidden beneath a layer of plaster for three centuries, ______
 + the mural was found by a student who was repairing the wall.
-- a student who was repairing the wall found the mural. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
-- it was a student repairing the wall who found the mural. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
-- the repair of the wall led a student to the mural. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
+- a student who was repairing the wall found the mural. || Câu thành ra a student bị giấu dưới lớp vữa suốt ba thế kỷ.
+- it was a student repairing the wall who found the mural. || Chủ ngữ it không phải là thứ bị giấu dưới lớp vữa.
+- the repair of the wall led a student to the mural. || Câu thành ra the repair, tức việc sửa tường, bị giấu dưới lớp vữa.
 E Ngay sau dấu phẩy phải là the mural: thứ bị giấu dưới lớp vữa.
 #FSS M
 P Running to catch the last ferry, ______ He did not notice until the boat had left the harbor, and by then a gull was standing on it.
 + Tomas dropped the envelope that he had promised to deliver.
-- the envelope that Tomas had promised to deliver was dropped. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
-- Tomas's envelope fell before he could deliver it. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
-- it was the envelope that Tomas dropped. || Danh từ ngay sau dấu phẩy không phải đối tượng mà cụm mở đầu mô tả.
-E Ngay sau dấu phẩy phải là Tomas: người đang chạy.
+- the envelope that Tomas had promised to deliver was dropped. || Chủ ngữ vẫn là the envelope, mà phong bì thì không chạy được.
+- Tomas's envelope fell before he could deliver it. || Chủ ngữ là envelope: câu thành ra chiếc phong bì chạy theo phà.
+- it was the envelope that Tomas dropped. || Chủ ngữ it không phải là người đang chạy.
+E Ai chạy theo chuyến phà? Tomas. Người đó phải đứng ngay sau dấu phẩy, làm chủ ngữ của câu.
 #FSS H
 P The fennec, a small desert fox, is active even when the sand of the Sahara is hot enough to burn. Unlike the dogs that travelers sometimes bring with them, which soon begin to limp, ______ Zoologists think that this helps it to cross the dunes at midday.
 + the fennec has fur on the soles of its feet.
@@ -540,23 +540,23 @@ K Ba cụm phân từ cùng bổ nghĩa cho một danh từ. "The film's run" c�
 #FSS M
 P The bridge, designed to sway slightly in strong winds, ______ a common sight on postcards of the city. When it opened, however, many people were afraid to cross it, and the first to do so was a circus elephant.
 + has become
-- having become || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
-- to become || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
-- becoming || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
+- having become || Having become là phân từ, không làm động từ chính được.
+- to become || To become là dạng không chia. Câu sẽ chỉ có chủ ngữ The bridge mà thiếu động từ chính.
+- becoming || Becoming đứng một mình, không có is hay was, nên không phải động từ chính.
 E Câu cần động từ chia: chủ ngữ The bridge chưa có động từ chia.
 #FSS M
 P Researchers studying the bones of the giant bird ______ that it could not have flown. Its wings were short, and the breastbone lacked the ridge to which strong flying muscles are attached.
 + concluded
-- concluding || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
-- to conclude || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
-- having concluded || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
+- concluding || Concluding thiếu were hoặc are đứng trước. Câu đã có studying là phân từ rồi, vẫn chưa có động từ chính.
+- to conclude || To conclude là dạng không chia, không đi với chủ ngữ Researchers để thành câu.
+- having concluded || Having concluded là phân từ, câu vẫn thiếu động từ chính.
 E Câu cần động từ chia: chủ ngữ Researchers chưa có động từ chia.
 #FSS H
 P The idea that plants might respond to sound, long dismissed as a fantasy by most botanists and kept alive mainly by gardeners who talk to their roses, ______ serious attention in recent years, as several laboratories have reported that roots grow toward the sound of running water.
 + has received
-- receiving || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
-- having received || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
-- to receive || Dạng không chia (V-ing, to V, having V) không làm động từ chính được, câu thành câu cụt.
+- receiving || Receiving thiếu is đứng trước, không làm động từ chính được.
+- having received || Having received là phân từ, nên The idea vẫn chưa có động từ chính.
+- to receive || To receive là dạng không chia, câu thành câu cụt.
 E Câu cần động từ chia: chủ ngữ The idea chưa có động từ chia.
 K Dismissed và kept ở đây là phân từ, talk thuộc mệnh đề who. The idea vẫn chưa có động từ chia.
 #TRA E
@@ -628,7 +628,7 @@ P The town council spent the winter arguing about where to put the new clock. __
 - Therefore, || Báo hiệu kết quả, không khớp quan hệ giữa hai câu này.
 - For example, || Báo hiệu ví dụ hoặc chi tiết cụ thể, không khớp quan hệ giữa hai câu này.
 - In other words, || Báo hiệu diễn đạt lại, không khớp quan hệ giữa hai câu này.
-E Hai việc diễn ra cùng lúc ở hai nơi.
+E Hội đồng cãi nhau suốt mùa đông; cùng lúc đó, chiếc đồng hồ cũ được sửa. Hai việc song song về thời gian: Meanwhile.
 #TRA M
 P Honey contains very little water, and it is slightly acidic. ______ bacteria have difficulty growing in it. Jars of honey found in ancient tombs were still safe to eat after thousands of years.
 + Consequently,
@@ -764,7 +764,7 @@ P A rescue team found the family beside a stream late on Sunday evening. After t
 - amused || amused = thích thú: không khớp manh mối của câu.
 - punctual || punctual = đúng giờ: không khớp manh mối của câu.
 - generous || generous = hào phóng: không khớp manh mối của câu.
-E Manh mối: ba ngày không ăn. famished = đói lả.
+E Manh mối nằm ở hai phía: ba ngày không ăn, rồi ăn hết bánh và súp mà vẫn xin thêm. Famished = đói lả.
 #WIC E
 P From the kitchen window, we watched a small drama in the garden. The cat remained ______, not moving even its tail, until the bird had landed. Then, in a single leap, it crossed the grass, and the bird flew off with a cry.
 + motionless

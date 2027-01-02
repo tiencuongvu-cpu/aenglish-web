@@ -155,7 +155,7 @@ E "The mapmakers [who...], [an undertaking that...], found...": phần chen đó
 P Telomeres, the caps at the ends of chromosomes, grow shorter each time a cell divides. Whether their length can tell us how long a person will live is another ______ of the studies that say that it can have followed the same people for more than a few years.
 + matter, as few
 - matter, few || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- matter few || Hai câu dính liền.
+- matter few || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - matter as, few || Dấu phẩy sau "as" cắt liên từ khỏi mệnh đề của nó.
 E "as" (= vì) mở mệnh đề phụ "few of the studies... have followed": dấu phẩy trước "as", không có dấu sau.
 #FSS H

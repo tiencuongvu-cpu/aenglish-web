@@ -136,7 +136,7 @@ E Cả cụm "What distinguishes... contemporaries" là chủ ngữ. Giữa ch�
 P For thirty years, students learned that the continents had once been joined by bridges of land that later sank into the sea. The theory was elegant, widely taught, and almost certainly ______ by the time its author died, three separate experiments had contradicted it.
 + wrong;
 - wrong, || Comma splice giữa hai mệnh đề độc lập.
-- wrong || Run-on.
+- wrong || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - wrong, and, || Dấu phẩy thừa sau and.
 E Trước: "The theory was... wrong" (độc lập). Sau: "by the time..., three separate experiments had contradicted it" (độc lập). Nối bằng chấm phẩy.
 #BOU H

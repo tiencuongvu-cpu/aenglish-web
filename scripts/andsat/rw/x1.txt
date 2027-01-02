@@ -127,7 +127,7 @@ R Teva|5.0|4.6|3.8
 P Of the two varieties of wheat that grow well in one region, Sarno has long been the favorite, and the farmers who won prizes with it still have the ribbons on their walls. Now that the climate there is becoming less predictable, an agronomist has recommended Teva to them, even though Sarno has the higher average yield across the three kinds of years. She reasoned that for small farms, avoiding a disastrous season matters more than maximizing a good one.
 Q Which choice best describes data from the table that support the agronomist's reasoning?
 + In a dry year, Teva yields 3.8 tons per hectare, twice as much as Sarno, whose yield falls to 1.9.
-- In a wet year, Sarno yields 6.8 tons per hectare, whereas Teva yields only 5.0 tons per hectare. || Ủng hộ Sarno.
+- In a wet year, Sarno yields 6.8 tons per hectare, whereas Teva yields only 5.0 tons per hectare. || Số liệu năm mưa cho thấy Sarno hơn, tức là chống lại lời khuyên chọn Teva.
 - In an average year, the yields of Sarno and Teva differ by only half a ton per hectare. || Khác biệt nhỏ không nói về mùa thảm họa.
 - Across the three kinds of years, Sarno's average yield is 4.6, slightly higher than Teva's. || Đúng số liệu nhưng là điều cô ấy chấp nhận bỏ qua.
 K Đừng tìm số liệu "có lợi cho Teva" chung chung. Khoanh lý do cụ thể: "avoiding a disastrous season". Chỉ cột năm khô nói về mùa thảm họa.
@@ -161,7 +161,7 @@ P The conductor, who forgave wrong notes, late rehearsals, and even, on one famo
 + movement:
 - movement, || Comma splice: phần sau có mệnh đề chính "no one... was to be let in".
 - movement; and || Sau chấm phẩy không cần and; và mất quan hệ giải thích.
-- movement || Run-on.
+- movement || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 K Bỏ hết phần chen: "once it began" (mệnh đề phụ), "not even a latecomer..." (chen). Còn lại "no one was to be let into the hall": độc lập. Phần trước hứa "one rule", phần sau nêu quy tắc: hai chấm.
 E Hai mệnh đề độc lập, mệnh đề sau nêu nội dung của "one unbreakable rule".
 #BOU X
@@ -195,7 +195,7 @@ P Not one of the many theories that have been proposed to explain the disappeara
 - have accounted || Not one là số ít.
 - accounting || Câu thiếu động từ chính.
 K Gạch bỏ từng lớp: "of the many theories", "that have been proposed to explain...". Còn lại: "Not one ___". Not one = số ít.
-E Chủ ngữ thật là "Not one".
+E Chủ ngữ thật là "Not one", số ít. Mọi thứ từ "of the many theories" tới "most seriously" chỉ chen vào giữa; bỏ đi còn: Not one accounts for the tools.
 #FSS X
 P Nadia Boulanger is remembered chiefly as a teacher whose pupils included many of the best-known composers of the twentieth century, but when she was young, she also wrote music of her own. Like those of many composers of her generation who had studied at the same school, ______
 + Boulanger's early works show the influence of older French music.
@@ -203,7 +203,7 @@ P Nadia Boulanger is remembered chiefly as a teacher whose pupils included many 
 - the influence of older French music can be heard in Boulanger's early works. || So "those" với "the influence".
 - older French music influenced the early works of Boulanger. || So "those" với "older French music".
 K "Those" thay cho danh từ nào? Danh từ đó phải xuất hiện ngay sau dấu phẩy. "Those of many composers" = works of many composers, nên sau phẩy phải là works.
-E So tác phẩm với tác phẩm: "Boulanger's early works".
+E "Like those of many composers" nói về tác phẩm của người khác, nên ngay sau dấu phẩy cũng phải là tác phẩm: "Boulanger's early works", không phải bà hay ảnh hưởng.
 #FSS X
 P The restored theater, whose ceiling and balconies, blackened by a century of smoke, ______ painstakingly repainted over six years by workers who matched the original colors to flakes of paint that had fallen behind the seats, reopens tonight with the play that closed it in 1931.
 + were
@@ -211,7 +211,7 @@ P The restored theater, whose ceiling and balconies, blackened by a century of s
 - they were || Thừa chủ ngữ trong mệnh đề quan hệ.
 - being || Mệnh đề whose thiếu động từ chia.
 K Có hai mệnh đề: "The theater... reopens" và "whose ceiling and balconies ___". Chỗ trống thuộc mệnh đề thứ hai, có chủ ngữ riêng: hai thứ, số nhiều.
-E "Ceiling and balconies" là số nhiều: were.
+E Trong mệnh đề whose, chủ ngữ là "ceiling and balconies", số nhiều, và cần một động từ chia: were painstakingly repainted. Động từ của mệnh đề chính là reopens.
 #TRA X
 P The study, which took six years and cost more than any other that the hospital had run, found that the new drug worked no better than a placebo in patients over sixty. ______ the researchers were encouraged, because the trial had been designed mainly to test the drug's safety, and on that score it had done very well.
 + Still,

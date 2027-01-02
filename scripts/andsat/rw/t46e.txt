@@ -139,7 +139,7 @@ E "one question" được nêu ra ngay sau → dấu hai chấm.
 P George Gershwin wrote most of "Rhapsody in Blue" in a few weeks. He had forgotten that he had promised it until his brother read in a newspaper that the piece was nearly ______ the newspaper, he used to say, was better informed than he was.
 + finished;
 - finished, || Dấu phẩy không nối được hai câu độc lập.
-- finished || Hai câu dính liền.
+- finished || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - finished, while, || Dấu phẩy thừa sau "while".
 E Hai câu độc lập; câu sau là lời bình → dấu chấm phẩy.
 #BOU H
@@ -147,7 +147,7 @@ P A blimp has no skeleton. It keeps its shape as a balloon does, by the pressure
 + inside it, and
 - inside it and, || Dấu phẩy phải đứng TRƯỚC "and".
 - inside it, || Dấu phẩy một mình không nối được hai câu.
-- inside it || Hai câu dính liền.
+- inside it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Hai mệnh đề độc lập nối bằng dấu phẩy + "and".
 #FSS M
 P Fred Astaire practiced a dance until he no longer had to think about it. Each of his partners, whether she had danced for years or had just begun, ______ expected to do the same. One of them said that she had danced until her shoes were full of blood.

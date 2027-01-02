@@ -124,7 +124,7 @@ E Người có giày hỏng sớm đã bỏ hãng, nên không nằm trong nhóm
 #BOU H
 P Volcanologists Katia and Maurice Krafft filmed eruptions from closer than most people would have thought ______ one of their films, which explains what a volcano can do to a town, was shown to officials and residents near Mount Pinatubo before it erupted in 1991.
 + wise;
-- wise, || Lỗi comma splice.
+- wise, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - wise || Thiếu dấu giữa hai mệnh đề độc lập.
 - wise, and, || Dấu phẩy sau "and" cắt sai khi không có phần chèn đóng lại.
 E Hai mệnh đề độc lập: "Volcanologists... filmed..." và "one of their films... was shown...".
@@ -139,7 +139,7 @@ E Danh sách có dấu phẩy bên trong từng mục: ngăn các mục bằng c
 P The surgeon whose portrait hangs in the hall sat for it eleven times and disliked ______ the hands, he said, were right, and nobody but his patients had ever looked at anything else. The painter, a woman with little patience, replied that she had thought so too, and that she would gladly have left out the rest.
 + all of it but one part:
 - all of it, but one part || Thiếu dấu câu mạnh trước một mệnh đề độc lập mới.
-- all of it but one part, || Lỗi comma splice.
+- all of it but one part, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - all of it; but one part || Tách "but one part" (nghĩa là "trừ một phần") khỏi cụm của nó và để hai mệnh đề dính nhau.
 E "all of it but one part" = tất cả trừ một phần; dấu hai chấm mở ra phần ấy là gì: đôi tay.
 #BOU X

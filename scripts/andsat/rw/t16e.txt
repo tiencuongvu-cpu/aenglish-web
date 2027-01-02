@@ -125,21 +125,21 @@ E Nhóm chọn video vốn đã kém hơn từ trước: điểm thấp có th�
 P Dancer Katherine Dunham studied anthropology at the University of Chicago, and in 1935 she traveled to the Caribbean to learn its ______ what she saw there shaped the technique that she later taught in New York and that dancers still study today.
 + dances;
 - dances, || Hai câu đủ nối bằng phẩy: comma splice.
-- dances || Hai câu dính liền.
+- dances || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - dances; that || "That what she saw there shaped..." không thành câu.
 E "What she saw there shaped the technique" là câu đủ (chủ ngữ là mệnh đề "what"): chấm phẩy.
 #BOU M
 P The stone heads of Easter Island were long believed to be only heads. In fact, most of them have ______ shoulders, arms, and carved hands lie hidden beneath the soil that has washed down from the hills over the centuries.
 + bodies:
 - bodies, || Hai câu đủ nối bằng phẩy: comma splice.
-- bodies || Hai câu dính liền.
+- bodies || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - bodies: with || "With shoulders, arms, and carved hands lie" không thành câu.
 E Câu đủ + hai chấm + câu đủ giải thích: thân tượng có vai, tay, bàn tay nằm dưới đất.
 #BOU M
 P Before the invention of the lawn mower in 1830, grass was cut by men with ______ sheep were also used, and on some large estates a flock was brought up to the house every evening so that guests could watch it at work.
 + scythes;
-- scythes, || Comma splice.
-- scythes || Hai câu dính liền.
+- scythes, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- scythes || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - scythes: and || Không đặt hai chấm trước "and".
 E "Grass was cut by men with scythes" và "sheep were also used" là hai câu đủ: chấm phẩy.
 #BOU M

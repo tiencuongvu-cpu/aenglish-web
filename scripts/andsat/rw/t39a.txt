@@ -125,7 +125,7 @@ E Quấn đồng làm dây NẶNG hơn, nhờ thế dây ngắn vẫn cho nốt 
 P Chopin left Poland at the age of twenty and never went ______ carried with him, according to a well-known story, a silver cup filled with Polish soil. He lived in Paris for the rest of his life, and he wrote dances that recalled the music of the villages he had known.
 + back. He
 - back, he || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- back he || Hai câu dính liền.
+- back he || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - back, and, he || Dấu phẩy sau "and" đứng sai chỗ.
 E Hai câu độc lập: tách bằng dấu chấm.
 #BOU M

@@ -10,7 +10,7 @@ K Có nhiều cặp chèn lồng nhau. Tìm động từ chính (were), rồi l�
 P That the two languages are related, though they are now spoken on opposite sides of a continent by peoples who share little else, was suspected long before it was proved by ______ who first remarked on the likeness had noticed, among other things, that both used nearly the same words for "mother," "water," and "two." Proof came only when scholars could show that the sounds of one language matched those of the other in a regular way, not in three words but in hundreds.
 + linguists; the travelers
 - linguists, the travelers || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
-- linguists the travelers || Run-on.
+- linguists the travelers || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - linguists, and travelers, || Phẩy trước who mở phần chèn nhưng không có phẩy đóng trước had noticed, và and làm "travelers" dính sai vào "linguists".
 E "That the two languages are related was suspected..." là câu trọn vẹn với chủ ngữ là mệnh đề That.
 K Đừng để That đầu câu đánh lừa: nó mở một mệnh đề làm CHỦ NGỮ, động từ là was suspected. Bên phải có "the travelers had noticed": thêm một câu nữa.
@@ -18,8 +18,8 @@ K Đừng để That đầu câu đánh lừa: nó mở một mệnh đề làm 
 P She was, her students agreed when they gathered to celebrate her ninetieth birthday, a difficult teacher to please and an impossible one to ______ years later, several of them, including one who had long since given up writing, could still recite, comma by comma, the corrections that she had written in their margins. She had never, they recalled, written the word "good." She had written "yes" four times in thirty-one years, and each of the four could say exactly where.
 + forget;
 - forget, || "years later, several of them could..." là mệnh đề độc lập: comma splice.
-- forget || Run-on.
-- forget, when, || Thừa phẩy sau when.
+- forget || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
+- forget, when, || Không đặt dấu phẩy ngay sau when, và dấu phẩy trước nó không tách được hai câu đủ.
 E Hai mệnh đề độc lập, mệnh đề sau mở bằng cụm thời gian "years later".
 K "Years later" có thể đọc dính vào phía trước ("forget years later"). Thử: phần sau có chủ ngữ + động từ riêng không? "several of them could recite": có. Vậy cần dấu mạnh.
 #BOU X
@@ -28,7 +28,7 @@ P The expedition's cook, whose diary, kept in pencil on the backs of labels, is 
 - survived records || Thiếu phẩy đóng mệnh đề whose, lại dễ đọc thành "survived records".
 - survived; records || Chấm phẩy cắt chủ ngữ cook khỏi records.
 - survived, and records || And làm mất động từ chính: cook không còn động từ riêng ngoài phần chèn.
-E Khung: "The expedition's cook records no heroes".
+E Bỏ mệnh đề whose và phần chen giữa hai phẩy, khung câu là "The expedition's cook records no heroes". Mệnh đề whose kết thúc ở survived nên cần phẩy đóng tại đó.
 K Records ở đây là ĐỘNG TỪ. Bỏ phần whose... giữa hai phẩy rồi đọc lại khung để kiểm tra.
 #BOU X
 P For two centuries, visitors had admired the painting for its fruit. Only when it was examined under ultraviolet light, a step that the museum had put off for years because of the cost, did the restorers see what the artist had ______ beneath the bowl of pears lay a second face, that of a young man who appeared to be laughing.
@@ -59,7 +59,7 @@ P It is not, whatever the posters at the starting line suggest, the length of th
 + runners;
 - runners, || Comma splice, vì "it is the speed" là câu đầy đủ.
 - runners, but || But rather, với phẩy sau rather và chủ ngữ mới: thừa từ nối.
-- runners || Run-on.
+- runners || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Rather là trạng từ nối như however: chấm phẩy trước, phẩy sau.
 K So với "not A but rather B" (B là cụm từ, dùng phẩy). Ở đây sau rather là câu đầy đủ "it is the speed...", nên phải tách bằng chấm phẩy.
 #BOU X
@@ -84,13 +84,13 @@ P Among the objects that divers recovered from the harbor, where they had lain b
 - loaded, || Các mục đã có phẩy bên trong; phải dùng chấm phẩy như sau bright.
 - loaded: || Hai chấm không ngăn mục.
 - loaded || Thiếu dấu ngăn trước mục cuối.
-E Ba mục: lamp...; dice...; and a letter....
+E Danh sách có ba vật: a bronze lamp...; a set of dice...; and a letter.... Mỗi mục đã có phẩy bên trong, nên ngăn các mục bằng chấm phẩy.
 K Khi thấy một chấm phẩy giữa danh sách, tìm xem các mục khác có theo cùng quy tắc không. Dấu trước and cũng phải là chấm phẩy.
 #BOU X
 P How a bird with a brain the size of a walnut can remember, months later and under snow, where it hid thirty thousand seeds is something that biologists have long wanted to ______ recent work, in which the same birds were scanned in spring and again in fall, suggests that part of the brain itself grows each autumn.
 + explain;
 - explain? || Câu mở bằng How nhưng là câu kể: cả mệnh đề How... là chủ ngữ của is.
-- explain, || Comma splice.
-- explain || Run-on.
+- explain, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- explain || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Chủ ngữ: How a bird... seeds; động từ: is. Câu trọn vẹn, câu sau mới, nên chấm phẩy.
 K Từ hỏi đầu câu chưa chắc là câu hỏi. Tìm động từ chính: "How... seeds IS something". Có is sau cả mệnh đề nên đây là câu kể.

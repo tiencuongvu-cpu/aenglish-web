@@ -130,7 +130,7 @@ E Chuỗi: "that its streets..., that its markets..., and that its people...".
 #BOU H
 P Slow as it is, the clock in the tower has one ______ it has been wrong by the same eleven minutes for so long that the whole town allows for them. Visitors miss their trains because of it, and a plan to have it repaired was voted down last spring.
 + virtue:
-- virtue, || Lỗi comma splice.
+- virtue, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - virtue || Thiếu dấu giữa hai mệnh đề độc lập.
 - virtue, that || "one virtue, that it has..." mở mệnh đề bằng phẩy sai cách và không giới thiệu được nội dung.
 E Phần sau nói rõ "one virtue" là gì: hai chấm.

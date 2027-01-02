@@ -123,7 +123,7 @@ E Bắt hỏi mà không tốt hơn: câu hỏi chỉ là dấu hiệu của ng�
 #BOU M
 P The great stone city of Göbekli Tepe, in Turkey, is about eleven thousand years ______ is older than writing, older than the wheel, and older, perhaps, than farming. People carved foxes, snakes, and birds into its tall pillars. Only a small part of it has been dug up so far.
 + old. It
-- old, it || Lỗi comma splice.
+- old, it || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - old it || Thiếu dấu giữa hai câu.
 - old and, it || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: dấu chấm.
@@ -144,7 +144,7 @@ E "The horseshoe crab, which is not a crab, has blood...".
 #BOU H
 P The first typewriters wrote only in capital ______ the writer's page was hidden inside the machine, so that a mistake was not discovered until four lines later. Later machines let the writer see each word as it appeared, and that change did more than any other to make them popular in offices.
 + letters, and
-- letters, || Lỗi comma splice.
+- letters, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - letters and, || Dấu phẩy phải đứng trước "and".
 - letters; and, || Dấu phẩy sau "and" sai chỗ.
 E Hai mệnh đề độc lập: phẩy + and.

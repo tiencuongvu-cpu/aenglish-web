@@ -121,8 +121,8 @@ E Nhanh hơn, hút thêm xe, lại đông: đường nhanh tạo thêm nhu cầu
 #BOU E
 P Most foods go bad within a few days or weeks, because tiny living things begin to feed on them. Honey contains too little water for them. Honey never spoils if it is kept in a closed ______ jars found in ancient tombs still held honey that could be eaten.
 + container:
-- container, || Comma splice.
-- container || Hai câu dính liền.
+- container, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- container || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - container because, || Dấu phẩy sau because là sai.
 E Hai mệnh đề độc lập, câu sau minh chứng cho câu trước: hai chấm nối được.
 #BOU E
@@ -144,7 +144,7 @@ P In many dry countries, people walk for hours to find something to burn under t
 + smoke, so
 - smoke, || Thiếu liên từ: comma splice.
 - smoke so || Thiếu dấu phẩy trước so nối hai mệnh đề.
-- smoke || Hai câu dính liền.
+- smoke || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Hai mệnh đề độc lập + quan hệ kết quả: ", so".
 #FSS E
 P It was the first windy afternoon of spring, and no one wanted to stay indoors. The whole street came out to watch. Yesterday the children ______ a kite that they had made from old newspapers. It rose higher than the church tower, and then the string broke and it sailed away over the river.

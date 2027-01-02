@@ -122,7 +122,7 @@ E Thời gian như nhau, chỉ khác thông tin, nên thông tin làm chờ đ�
 P It was the last day of a long walk over the mountains, and nobody had spoken for an hour. They could see a light in the window. The hikers reached the cabin just before ______ snow had already covered the path behind them.
 + dark;
 - dark, || Hai mệnh đề độc lập nối bằng phẩy là comma splice.
-- dark || Hai câu dính liền.
+- dark || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - dark, and, || Dấu phẩy thừa sau "and".
 E Hai câu đầy đủ, không có liên từ: chấm phẩy.
 #BOU E

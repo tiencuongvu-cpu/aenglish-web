@@ -122,7 +122,7 @@ E Kẻ ăn thịt no rồi mà ve vẫn còn đầy: an toàn nhờ SỐ LƯỢN
 P The terracotta army was buried near the tomb of China's first emperor more than two thousand years ______ was found by accident in 1974, when farmers were digging a well. Each of the thousands of soldiers has a face of its own. They were once painted in bright colors that faded soon after they were dug up.
 + ago. It
 - ago, it || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- ago it || Hai câu dính liền.
+- ago it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - ago and, it || Dấu phẩy đứng sai chỗ.
 E Hai câu độc lập: tách bằng dấu chấm.
 #BOU M
@@ -136,7 +136,7 @@ E "The oldest surviving copy of Beowulf, [a poem about...], was damaged": đủ 
 P Cormorants are so good at catching fish that people in Japan have trained them to do an unusual ______ a cord around each bird's neck, loose enough for it to breathe, a fisherman lets it dive and then takes the larger fish from its beak.
 + job: with
 - job, with || Dấu phẩy không nối được hai câu độc lập.
-- job with || Hai câu dính liền.
+- job with || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - job: with, || Dấu phẩy ngay sau "with" cắt giới từ khỏi "a cord".
 E Vế sau nói rõ "an unusual job" là việc gì: dấu hai chấm.
 #BOU E

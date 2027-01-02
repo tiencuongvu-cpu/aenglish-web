@@ -125,7 +125,7 @@ E Có lưới, không chim → sâu đầy cây; không lưới → ít sâu: ch
 P The Suez Canal was opened with a great celebration in ______ the first time, ships could sail from Europe to India without going all the way around Africa. The trip became shorter by thousands of miles. Sailing ships could make little use of the new route, and steamships soon took their place.
 + 1869. For
 - 1869, for || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- 1869 for || Hai câu dính liền.
+- 1869 for || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - 1869 for, || Hai câu dính liền, và dấu phẩy cắt "for" khỏi "the first time".
 E Hai câu độc lập: tách bằng dấu chấm.
 #BOU M
@@ -147,7 +147,7 @@ P Anyone who visits the town in January should take a thick sweater. The old the
 + heating, so
 - heating so, || Dấu phẩy phải đứng trước "so".
 - heating, therefore || "therefore" không phải liên từ: hai câu nối bằng dấu phẩy là sai.
-- heating therefore || Hai câu dính liền.
+- heating therefore || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Hai câu độc lập nối bằng dấu phẩy + "so".
 #FSS E
 P Opals get their colors from tiny balls of silica that lie in rows inside the stone. When light enters an opal, the balls ______ it into red, green, and blue, just as raindrops do in a rainbow. A stone in which the balls are not in order shows no colors at all.

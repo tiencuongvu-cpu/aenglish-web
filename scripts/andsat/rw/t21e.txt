@@ -122,28 +122,28 @@ E Kệ gần trống khiến khách nghĩ bánh được ưa chuộng.
 #BOU E
 P The banana that most people eat today is not the one that their grandparents ______ older kind, which was sweeter, was nearly wiped out by a disease in the 1950s. Today nearly all of the bananas in shops are of a single kind, and scientists worry that it too could be lost to a disease.
 + ate. An
-- ate, an || Lỗi comma splice.
+- ate, an || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - ate an || Thiếu dấu giữa hai câu; "ate an older kind" bị đọc nhầm.
 - ate and, an || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: dấu chấm.
 #BOU E
 P A tornado can lift a truck, but it may leave a cup on a table a few meters ______ scientists still find it hard to say exactly why. They have begun to drive toward storms with cameras and radar in order to see what happens close to the ground.
 + away, and
-- away, || Lỗi comma splice.
+- away, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - away and, || Dấu phẩy phải đứng trước "and".
 - away; and, || Dấu phẩy sau "and" sai chỗ.
 E Hai mệnh đề độc lập nối bằng phẩy + and.
 #BOU M
 P Teflon was found by accident. In 1938, a chemist opened a bottle of gas and nothing came out, although the bottle was still ______ cut it in half and found a white powder on which nothing would stick. It was soon used to cover pots and pans.
 + heavy. He
-- heavy, he || Lỗi comma splice.
+- heavy, he || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - heavy he || Thiếu dấu giữa hai câu.
 - heavy and, he || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: dấu chấm rồi "He cut it in half...".
 #BOU M
 P Hail begins as a drop of water that is carried up by the wind into the coldest part of a ______ falls, is carried up again, and grows a new layer of ice each time. When the ball is too heavy for the wind to hold, it drops to the ground.
 + cloud. It
-- cloud, it || Lỗi comma splice.
+- cloud, it || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - cloud it || Thiếu dấu giữa hai câu.
 - cloud; and, it || Dấu phẩy sau "and" sai chỗ.
 E Hai câu độc lập: "Hail begins..." và "It falls, is carried up again, and grows...".

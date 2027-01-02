@@ -34,7 +34,7 @@ R Shaded|1,150|990
 P Agronomist Beatriz Lemos advises growers on whether to plant coffee in full sun or beneath shade trees. Many of them choose sun, having seen what a field in full sun can produce in a good season, and regard shade as a luxury for people who like birds. If a pest strikes about one year in two, she tells them, shade is the better choice even for a grower who cares only about total yield. She bases this advice on the fact that ______
 Q Which choice most effectively uses data from the table to complete the text?
 + over one year of each kind, a shaded farm would yield 2,140 kilograms and a farm in full sun 2,100.
-- in a year without pests, a farm in full sun would yield 350 kilograms more than a shaded farm would. || Ủng hộ trồng nắng.
+- in a year without pests, a farm in full sun would yield 350 kilograms more than a shaded farm would. || Số liệu năm không sâu bệnh lại ủng hộ trồng ngoài nắng, ngược với lời khuyên.
 - in a year with pests, a shaded farm would yield 990 kilograms, only 160 fewer than in a year without. || Cho thấy ổn định, nhưng người trồng này "cares only about total yield".
 - in a year with pests, a farm in full sun would lose 900 kilograms, more than half of its usual yield. || Rủi ro lớn, nhưng chưa so tổng hai năm.
 K Khoanh điều kiện: "one year in two" và "only about total yield". Vậy phải CỘNG hai cột: bóng râm 1,150+990, nắng 600+1,500. Các đáp án nói về ổn định đúng mà lạc tiêu chí.
@@ -53,7 +53,7 @@ Q Which choice best uses the table to complete the trustee's reasoning?
 - since the price rose by $5 in each of those seasons, attendance should have fallen by the same number each time. || Không có lý do phải giảm đều.
 - since attendance fell to 310 in the fourth season, the price must have been too high in the first three as well. || Mùa 1–3 kín chỗ nên không thể nói giá quá cao.
 K Nhìn cột cuối: 400/400/400. Số vé bán bị CHẶN TRÊN ở 400. Nếu cầu giảm từ 900 xuống 500 thì bảng vẫn ghi 400. Tìm đáp án nói tới giới hạn chỗ ngồi.
-E Kín chỗ thì không thấy được cầu giảm.
+E Ba mùa đầu đều kín 400 ghế. Nếu số người muốn mua vé có giảm từ 600 xuống 450 thì rạp vẫn đầy, nên bảng không cho thấy được cầu đã giảm.
 #COQ X
 T Performance of Runners before and after a Training Program
 R Group|First race (minutes)|Second race (minutes)
@@ -148,7 +148,7 @@ Q Which choice best uses data from the table to support the researcher's argumen
 + Deaths per vehicle rose on Highway 7, where traffic fell by more than deaths did, but fell on Highway 9.
 - Deaths fell from 20 to 15 on Highway 7, whereas the number of deaths on Highway 9 remained at 18. || Chưa tính lưu lượng, và lại ủng hộ việc giảm tốc độ.
 - Traffic fell on Highway 7, which suggests that drivers avoided it because of the lower speed limit. || Giải thích lưu lượng, chưa nói mức nguy hiểm.
-- Traffic rose by 6,000 vehicles per day on Highway 9, although its speed limit was never changed. || Thiếu số tử vong.
+- Traffic rose by 6,000 vehicles per day on Highway 9, although its speed limit was never changed. || Có số xe nhưng thiếu số tử vong, nên chưa tính được mức nguy hiểm trên mỗi xe.
 K "Once traffic is taken into account" = chia số tử vong cho lưu lượng. Đường 7: 20/40 = 0.50, rồi 15/24 = 0.625, TĂNG. Đường 9: 18/30 = 0.60, rồi 18/36 = 0.50, GIẢM.
 E Xe giảm 40% mà tử vong chỉ giảm 25%, nên tính trên mỗi xe thì nguy hiểm hơn.
 #COQ X

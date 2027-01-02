@@ -1,0 +1,259 @@
+#WIC H
+P My uncle does not drive, but he is never without advice for those who do. From the back seat he has told my father when to pass a truck, which bridge to take, and how to park on a hill. Some of it was good. When the car rolled into a fence last spring, however, it was my father who had to write to the farmer. Advice comes easily to a man who will not be held ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ accountable
+- back || Không ai giữ ông lại; ông nói suốt chuyến đi.
+- competent || Á quân: ông không biết lái thật, nhưng "Some of it was good"; điều làm lời khuyên dễ nói là ông không phải chịu hậu quả.
+- superior || Đoạn không nói ai coi ông hơn người.
+E Xe đâm vào hàng rào thì cha phải viết thư xin lỗi, không phải ông → ông không bao giờ phải chịu trách nhiệm → "accountable".
+K Chi tiết cái hàng rào có mặt để làm gì? Nó cho thấy AI phải trả giá. Từ cần điền gọi tên điều ấy.
+#WIC H
+P For years she taught the same poem every autumn, and by the end she could have recited it in her sleep. Then she lost her voice, and a pupil had to read it aloud to the class in her place. He stumbled, went back, and stopped where nobody had ever stopped before. She says that it was the first time in ten years that she had listened to it. Until that morning her own ease had kept her from ______ it.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ hearing
+- teaching || Ngược: năm nào bà cũng dạy bài thơ này.
+- memorizing || Á quân: gợi bởi "recited it in her sleep", nhưng bà đã thuộc từ lâu.
+- praising || Đoạn không nói bà khen hay chê bài thơ.
+E "The first time in ten years that she had listened to it" → trước đó vì quá trôi chảy nên bà không thật sự nghe → "hearing".
+K Từ cần điền nhắc lại một động từ ở câu ngay trước, bằng chữ khác. Tìm điều bà vừa làm được lần đầu sau mười năm.
+#WIC X
+P Three hundred years ago every gentleman in London wore a wig, and so a judge wore one too. Nobody remarked on it. Then the gentlemen, one after another, took theirs off. The judges did not hold a meeting about the matter. They did not decide that the law required gray curls. They only went on getting dressed in the morning as they always had, and what looks to us like the most solemn of customs was the work of ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ inertia
+- vanity || Ngày trước ai cũng đội tóc giả; thẩm phán không đội để làm đẹp hơn người.
+- conviction || Á quân: trông như một niềm tin trang nghiêm, nhưng đoạn nói họ chẳng hề quyết định điều gì.
+- rivalry || Không có chi tiết nào về việc đua tranh với ai.
+E Người khác đổi, thẩm phán không làm gì cả ("did not hold a meeting", "did not decide", "only went on") → do quán tính → "inertia".
+K Ba câu phủ định liên tiếp cho biết không có quyết định nào. Loại mọi từ nói về một ý muốn.
+#WIC X
+P The novel came out in weekly parts, and at the end of the ninth the hero was locked in a cellar that was filling with water. Letters arrived from all over the country. Readers begged the author to tell them what he was keeping from them. He answered politely that they must wait. In fact he was walking up and down his room at night, for he had no idea. What his readers took for a secret was a ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ predicament
+- clue || Không có manh mối nào được đưa ra.
+- promise || Á quân: ông bảo họ chờ, nghe như một lời hứa, nhưng điều độc giả tưởng là bí mật thật ra là việc chính ông đang bí.
+- forgery || Không có gì giả mạo trong chuyện này.
+E Độc giả tưởng ông biết mà giấu; ông thì "had no idea" và mất ngủ → không phải bí mật mà là thế bí → "predicament".
+K So điều độc giả tin (ông BIẾT) với sự thật (ông KHÔNG biết). Từ cần điền phải gọi tên tình cảnh của người không biết.
+#WIC X
+P Each generation of explorers went out to fill a white space on the map, and each was honored for having filled it. Nobody seems to have done the sum. There were only so many white spaces. A man who came home with a river and two mountains had left the young people who cheered him at the harbor with one thing less to do. The greatest of the explorers were, without intending it, the ______ of their own profession.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ undertakers
+- founders || Á quân: người vĩ đại nhất thường được gọi là người khai sáng, nhưng phép tính trong đoạn cho thấy họ làm nghề ấy cạn việc.
+- critics || Họ không chê nghề của mình; "without intending it".
+- pupils || Họ là người được đám trẻ hoan hô, không phải người đi học.
+E Khoảng trắng có hạn; mỗi lần thành công là bớt một việc cho người sau → thành công đưa nghề tới chỗ hết → người chôn nghề → "undertakers".
+K "Nobody seems to have done the sum": tác giả mời em làm phép trừ. Mỗi lần khám phá thì còn lại bao nhiêu?
+#TSP H
+P The following text is from Herman Melville's 1855 story "Benito Cereno." A ship lies at anchor near the coast of Chile. Everything was mute and calm; everything gray. The sea, though undulated into long roods of swells, seemed fixed, and was sleeked at the surface like waved lead that has cooled and set in the smelter's mould. The sky seemed a gray surtout [overcoat]. Flights of troubled gray fowl, kith and kin with flights of troubled gray vapors among which they were mixed, skimmed low and fitfully over the waters, as swallows over meadows before storms. Shadows present, foreshadowing deeper shadows to come.
+Q Which choice best states the main purpose of the text?
++ To describe a quiet scene in a way that makes the reader expect trouble
+- To show that the sailors were glad to have reached a calm part of the sea || Không có thủy thủ nào nói vui hay buồn; cảnh thì xám và "troubled".
+- To explain how the color of the sea changes when a storm is about to begin || Á quân: có so với chim én trước cơn bão, nhưng đó là hình ảnh, không phải lời giải thích về biển.
+- To compare the work of sailors with the work of those who melt metal || Chì nguội chỉ là hình ảnh tả mặt nước.
+E "Mute and calm" nhưng chim và hơi nước đều "troubled", "before storms", "deeper shadows to come" → yên lặng mà báo điềm chẳng lành.
+K Câu cuối nói thẳng việc mà cả đoạn đang làm ("foreshadowing"). Gom các chữ tả cảnh xem chúng đẩy cảm giác về phía nào.
+#TSP X
+P People who do not care for long novels complain that nothing happens in them. **In the one that I have just finished, a family spends forty pages in getting ready to leave the house.** My own family left the house this morning. There was a lost shoe and a quarrel about a hat, my grandmother went back to look at the stove, and for a moment all seven of us stood in the hall with our coats on. I would give a great deal for forty pages of it.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It offers what looks like support for a complaint that the writer goes on to answer.
+- It explains why the writer stopped reading a novel before the family had left the house. || Ngược: người viết vừa đọc xong quyển truyện ("I have just finished").
+- It gives an example of a novel in which more things happen than in the writer's own life. || Hai bên giống nhau: cùng là chuyện chuẩn bị ra khỏi nhà.
+- It shows that the writer agrees with those who would like novels to be as short as possible. || Á quân: đọc riêng câu ấy thì giống lời chê, nhưng câu cuối lại ước có bốn mươi trang như vậy.
+E Bốn mươi trang chỉ để ra khỏi nhà: nghe như bằng chứng cho lời chê; sau đó tác giả kể buổi sáng nhà mình và muốn giữ nó lại → trả lời lời chê.
+K Đừng dừng ở câu in đậm. Câu cuối ("I would give a great deal for forty pages") cho biết con số ấy rốt cuộc là khen hay chê.
+#CTC X
+P1 The computer that brings couples together has nothing to be ashamed of. It compares their answers to a hundred questions and introduces those who agree. I followed two hundred such couples for a year, and they quarreled less than couples who had met by chance.
+P2 We were told that our answers agreed on ninety-two questions out of a hundred, and we went to our first dinner as if we had known each other for years. Long afterward the company wrote that some letters had been mixed up. Ours had agreed on thirty-one. We have been married since 2009, and I should like to thank whoever it was.
+Q Based on the texts, what would the author of Text 2 most likely say about the finding described in Text 1?
++ The couples may have gotten along because they had been told that they would.
+- The couples may have answered the questions in a way that was meant to please. || Text 2 không nói ai trả lời dối.
+- The couples may have quarreled more often than they were willing to admit to a stranger. || Á quân: là một cách nghi ngờ nghiên cứu, nhưng không dựa vào câu chuyện của Text 2.
+- The couples may have needed more than a year to find out how few of their answers agreed. || Cặp này biết con số thật mà vẫn sống với nhau.
+E Text 2: con số thật là 31 nhưng được báo 92, và họ hợp nhau → thứ giúp họ là NIỀM TIN rằng mình hợp. Cặp đôi ở Text 1 cũng được báo là hợp.
+K Ở Text 1 có hai thứ luôn đi cùng nhau: hợp thật và được báo là hợp. Text 2 là trường hợp tách chúng ra.
+#CID H
+P When Adam Bede appeared in 1859, nobody knew who "George Eliot" was. People in the town of Nuneaton thought that they did. They named a Mr. Liggins, who was poor and clever, and Mr. Liggins did not contradict them. He let it be known that the publisher had paid him nothing. Kind neighbors were indignant on his behalf, and a clergyman wrote to the newspapers. In the end the woman who had written the book had to give up a secret that she would have preferred to keep.
+Q Which choice best states the main idea of the text?
++ A false claim to a book forced its real author to come forward.
+- A poor man was never paid by the publisher for the book that he had written. || Ngược: ông không hề viết quyển sách, chỉ để người ta tưởng như vậy.
+- A clergyman's letter to the newspapers made a new novel popular in one small town. || Lá thư bênh ông Liggins, không quảng cáo cho sách.
+- A writer chose a false name because her neighbors did not approve of her novels. || Á quân: đúng là bà dùng bút danh, nhưng đoạn không nói vì sao bà chọn; nó kể vì sao bà phải bỏ bí mật.
+E Ông Liggins nhận vơ → hàng xóm phẫn nộ thay, báo chí vào cuộc → tác giả thật buộc phải lộ diện.
+K Chuỗi nguyên nhân có ba mắt: nhận vơ, ồn ào, lộ bí mật. Ý chính phải nối mắt đầu với mắt cuối.
+#CID X
+P The professor told a long joke about a horse. It depended on two words that sound alike in his language and in no other, and the interpreter had four seconds. In the front row the guests from abroad looked up at her booth. Then all of them laughed, and some of them wiped their eyes. The professor was delighted, and he told her at dinner that he had never been so well translated. What she had said was, "He has made a joke that cannot be translated. Please laugh."
+Q Based on the text, why did the guests laugh when they did?
++ They had been asked to, and were helping the interpreter out.
+- They knew the professor's language well enough to understand him. || Họ phải nhìn lên buồng phiên dịch để nghe.
+- They had been given a new joke about a horse by the interpreter. || Á quân: dễ đoán là cô thay bằng chuyện khác, nhưng câu cuối cho biết đúng lời cô nói.
+- They thought that the two words sounded funny in any language. || Ngược: hai từ ấy chỉ giống nhau trong tiếng của giáo sư.
+E Cô không dịch câu đùa mà nói "Please laugh" → khách cười vì được nhờ, không phải vì hiểu.
+K Đoạn giấu thông tin quyết định tới câu cuối. Đọc xong câu ấy thì quay lại đọc tiếng cười bằng mắt khác.
+#COT X
+P Alexander Pope's 1714 poem "The Rape of the Lock" makes fun of life at the court of Queen Anne. A student claims that in the poem Pope mocks this world by naming great matters and small ones in the same breath, as if it could not tell them apart.
+Q Which quotation from "The Rape of the Lock" most effectively illustrates the claim?
++ "Here thou, great ANNA! whom three realms obey, / Dost sometimes counsel take—and sometimes tea."
+- "Where wigs with wigs, with sword-knots sword-knots strive, / Beaux banish beaux, and coaches coaches drive." || Á quân: có giễu giới ăn chơi, nhưng cả hai dòng chỉ kể toàn chuyện nhỏ, không có việc lớn nào đứng cạnh.
+- "Charms strike the sight, but merit wins the soul." || So vẻ ngoài với giá trị bên trong, không so việc lớn với việc nhỏ.
+- "Fair tresses man's imperial race ensnare, / And beauty draws us with a single hair." || Nói sức mạnh của mái tóc đẹp, không kể hai việc cùng một hơi.
+E Nữ hoàng của ba vương quốc "takes" lời bàn việc nước và "takes" trà bằng cùng một động từ → lớn nhỏ ngang nhau.
+K "In the same breath" đòi MỘT câu có cả việc lớn lẫn việc nhỏ ở vị trí ngang nhau. Tìm động từ dùng chung cho cả hai.
+#COT H
+P Almost everyone has walked into a strange room and felt that he had been in it before. Some people take this as a sign of an earlier life. Psychologist Renata Cole offers a plainer explanation. She claims that the feeling comes when a place is arranged like one that we have really seen but cannot call to mind.
+Q Which finding, if true, would most directly support Cole's claim?
++ Visitors had the feeling most often in rooms whose furniture stood just as it had in a room that they had been shown earlier and could not recall.
+- Visitors had the feeling most often in rooms that looked exactly like one in their own house, and they were able to say at once which room it was. || Á quân: có sự sắp xếp giống nhau, nhưng họ nhớ ra ngay, còn nhận định nói "cannot call to mind".
+- Visitors who believed in an earlier life had the feeling more often than others did, and they were able to describe it in much greater detail. || Ngược: hợp với lời giải thích mà bà bác.
+- Visitors who had the feeling in one room had it again on the following day, when they were brought back to the same room without being told. || Hôm sau thì họ đã thật sự ở đó rồi, không kiểm tra được điều gì.
+E Hai điều kiện: căn phòng xếp giống một phòng đã thấy thật + không nhớ ra phòng ấy.
+K Gạch hai phần "really seen" và "cannot call to mind". Lựa chọn nào thiếu một phần thì bỏ.
+#COQ X
+P A maker of cough syrup is proud of a test in which ninety percent of those who took his syrup were well within a week. A doctor who read about it was not moved. A cough of this kind goes away, she said, and one should ask what it does when nobody interferes. Here the syrup had done nothing that time would not have done: ______
+T Patients who were well again (percent)
+R What they drank|After 3 days|After 7 days
+R the syrup|34|90
+R warm water|33|91
+R nothing|31|89
+Q Which choice most effectively uses data from the table to complete the argument?
++ after seven days 89 percent of those who had drunk nothing were well, compared with 90 percent of those who had taken the syrup.
+- after seven days 90 percent of those who had taken the syrup were well, compared with only 34 percent of them after three days. || Á quân: cho thấy thời gian có tác dụng, nhưng chỉ nhìn nhóm uống thuốc, không có ai để so.
+- after seven days 91 percent of those who had drunk warm water were well, which is more than in any other group in the test. || Chỉ nói nước ấm đứng đầu; không so thuốc với việc để yên.
+- after three days 34 percent of those who had taken the syrup were well, compared with 31 percent of those who had drunk nothing. || Số liệu này hơi nghiêng về phía thuốc, và người bán khoe mốc một tuần.
+E "What it does when nobody interferes" → nhóm không uống gì; so đúng mốc một tuần mà người bán khoe: 89 và 90.
+K Một con số đẹp (90%) chưa nói gì nếu thiếu nhóm để yên. Chọn đúng nhóm so sánh VÀ đúng mốc thời gian.
+#INF H
+P A guard in the wax museum was tired, and for a few minutes he stood quite still beside the door. A family stopped in front of him. The father admired the hands. One of the children pulled his sleeve, and the mother read the sign next to him and said that he did not look at all like a prime minister. He could have spoken, but by then it would have been embarrassing for everyone. He waited until they had gone on to the next room. Then he ______
+Q Which choice most logically completes the text?
++ allowed himself to move from where he stood.
+- asked them what they had thought of him. || Họ đã đi sang phòng khác, và ông tránh làm họ ngượng.
+- took down the sign that they had read. || Tấm biển là của bức tượng bên cạnh, không có gì sai.
+- apologized for having been so still. || Á quân: ông nghĩ tới sự ngượng ngùng thật, nhưng chờ họ đi rồi thì không còn ai để xin lỗi.
+E Ông đứng im để họ khỏi ngượng; họ đi rồi thì không cần giả làm tượng nữa → mới dám cử động.
+K Hỏi ông đang chờ điều gì. Người ta chờ cho khách đi để làm đúng cái việc không thể làm trước mặt khách.
+#INF X
+P A professor wished to know whether his students read the book that he had asked them to read. He put a five-dollar bill between pages 200 and 201 of every copy in the library. In May he found all the bills where he had left them, and he told his colleagues that nobody had gotten as far as page 200. A student of his was sorry to disagree. What the bills showed, she said, was only that nobody had ______
+Q Which choice most logically completes the text?
++ both reached that page and kept the money.
+- read any of the books in the library that spring. || Cô bênh bạn bè; kết luận này còn rộng hơn cả kết luận của giáo sư.
+- needed five dollars badly enough to open a book. || Á quân: nói về lòng ham tiền, nhưng không ai biết trước có tiền trong sách.
+- told the professor that there was money in it. || Đoạn không nói có ai báo cho ông; đó không phải điều các tờ tiền cho thấy.
+E Tiền còn nguyên có hai cách giải thích: chưa ai đọc tới, HOẶC có người đọc tới mà để lại. Nó chỉ loại trường hợp vừa đọc tới vừa lấy.
+K Hỏi bằng chứng loại được đúng những ai. Tiền chỉ mất khi có đủ hai điều: tới trang ấy VÀ không trung thực.
+#BOU H
+P Ida was found on the second morning, half a mile from her tent, and she was in a better temper than the people who had been looking for her. She has been called brave in three newspapers. It was her coat, not her ______ that kept her alive, and she has written to the company that made it.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ courage, she insists,
+- courage she insists, || Phần chen "she insists" cần dấu phẩy ở cả hai đầu.
+- courage, she insists || Á quân: mở phần chen mà không đóng, và "not her courage, she insists" cần kết thúc trước "that".
+- courage; she insists, || Trước dấu chấm phẩy phải là câu đủ, mà "It was her coat, not her courage" còn chờ "that kept her alive".
+E Khung câu: "It was her coat, not her courage, that kept her alive"; "she insists" chen vào → dấu phẩy trước và sau nó.
+K Bỏ "she insists" ra xem khung câu còn đứng không. Phần bỏ ra được thì cần dấu ở cả hai đầu.
+#BOU H
+P The hot tub behind the hotel was made for six. There is a card on the wall beside it, and it has grown longer over the years. The first line asks for silence after ten. The last, which was added on the morning after a wedding, is ______ cello may be played in the water.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ plain enough: no
+- plain enough: no, || Á quân: dấu hai chấm đúng, nhưng dấu phẩy sau "no" cắt nó khỏi "cello", và lời cấm biến thành lời cho phép.
+- plain enough, no || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- plain enough no || Thiếu dấu thì hai câu đủ chạy liền vào nhau.
+E "The last... is plain enough" là câu đủ; phần sau là nội dung của dòng ấy → dấu hai chấm.
+K Dấu hai chấm báo "nội dung là đây". Hỏi phần sau có phải chính là điều phần trước vừa nhắc tới không.
+#BOU X
+P The cook and the gardener were questioned in separate rooms, and each of them was asked what the other had been doing at eleven. Both told the police the very same ______ neither of them had paused, or smiled, or looked for a word suggested to the inspector that they had practiced it.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ story. That
+- story: that || Á quân: dấu hai chấm nghe rất tự nhiên ("the very same story: that..."), nhưng khi ấy "suggested" không còn chủ ngữ.
+- story, that || Dấu phẩy biến phần sau thành phần bổ nghĩa cho "story", và "suggested" mất chủ ngữ.
+- story that || "Story that neither of them had paused" làm đổi nghĩa, và "suggested" mất chủ ngữ.
+E Câu hai: "That neither of them had paused, or smiled, or looked for a word" (chủ ngữ) + "suggested" (động từ) → phải bắt đầu câu mới.
+K Đi tìm chủ ngữ của "suggested". Cả mệnh đề "That neither..." là chủ ngữ, nên "That" phải đứng đầu câu.
+#BOU X
+P There were eleven guests, two of whom had once been married to each other, and one long table. Deciding who might sit beside whom, which the hostess had put off until ______ her the whole of the afternoon, and in the end she gave everybody a plate and sent them out into the garden.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ noon, took
+- noon took || Á quân: mệnh đề "which the hostess had put off until noon" mở bằng dấu phẩy nên phải đóng bằng dấu phẩy.
+- noon; took || Sau dấu chấm phẩy phải là câu đủ, mà "took her the whole of the afternoon" không có chủ ngữ.
+- noon, and took || "And" nối thêm một động từ cho mệnh đề "which", và chủ ngữ "Deciding..." còn lại không có động từ.
+E Chủ ngữ: "Deciding who might sit beside whom"; phần chen: ", which... until noon,"; động từ chính: "took".
+K Chủ ngữ ở đây là một việc ("Deciding..."), không phải một người. Tìm động từ của việc ấy rồi đóng phần chen ngay trước nó.
+#FSS H
+P The old bridge has been closed since 2016, and the workers who are painting it have become part of the view. They have a cat there now, and a small kitchen. By the time the bridge opens again next spring, they ______ on it for eleven years, which is three years longer than it took to build.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ will have worked
+- have worked || Á quân: hợp nếu tính tới hôm nay, nhưng mốc là "next spring".
+- had worked || Mốc nằm ở tương lai, không ở quá khứ.
+- would work || "Would" không nói một việc đã kéo dài tính tới một mốc tương lai.
+E "By the time the bridge opens... next spring" + "for eleven years" → việc kéo dài tính tới một mốc tương lai → "will have worked".
+K Gạch mốc ("next spring") và độ dài ("for eleven years"). Có cả hai và mốc ở tương lai thì dùng "will have".
+#FSS X
+P Old Marek has looked after the church tower for forty years. He knows every chimney in the town, and he can tell you whose cat sleeps behind which of them. Last week my mother met him in the market square, looking about him with a piece of paper in his hand. Used to seeing the streets from above, ______ She took him by the arm and led him to the post office.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ he had lost his way on the ground.
+- it was easy for him to lose his way. || "It" là chủ ngữ giả, không phải người quen nhìn từ trên cao.
+- the way to the post office had confused him. || Con đường không quen nhìn phố từ trên cao.
+- his sense of direction had left him there. || Á quân: có nhắc tới ông ("his"), nhưng chủ ngữ là "sense of direction", không phải chính ông.
+E Người "used to seeing the streets from above" là ông Marek → chủ ngữ phải là "he".
+K Sở hữu ("his ...") không thay được cho người. Chủ ngữ phải chính là người làm việc trong cụm mở đầu.
+#FSS H
+P Two endings of the film were made, and the studio has never said which of them it prefers. The rumor that there was a third, in which the dog drives the car, and that the director keeps it in his cellar ______ alive by people who have not seen the other two.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ is kept
+- are kept || Á quân: có hai mệnh đề "that" nên trông như số nhiều, nhưng chủ ngữ là "The rumor" (số ít).
+- keeping || Câu sẽ không có động từ chính được chia.
+- kept || "Kept alive by people" một mình là phân từ, không phải động từ chính ở thể bị động.
+E "The rumor [that there was a third...] [and that the director keeps it...] is kept alive by people...": số ít, bị động.
+K Gạch cả hai mệnh đề "that". Còn lại "The rumor ___ alive by people": một lời đồn, được người ta giữ cho sống.
+#TRA H
+P Forty years ago a small society was formed to protect the last silent valley in the country. It wrote letters, it printed maps, and every Sunday it led visitors to the place so that they might hear for themselves what would be lost. ______ it is the society's own buses that now make it impossible to hear anything there.
+Q Which choice completes the text with the most logical transition?
++ Ironically,
+- Similarly, || Câu sau không kể một việc giống với việc bảo vệ.
+- Otherwise, || Câu sau nói việc đã xảy ra, không phải điều xảy ra nếu không làm.
+- For instance, || Á quân: xe buýt thuộc về hội, nhưng chúng không minh họa cho việc giữ yên tĩnh; chúng phá nó.
+E Hội lập ra để giữ yên lặng, mà xe của chính hội làm mất yên lặng → trớ trêu → "Ironically".
+K So mục đích với kết quả. Kết quả ngược với mục đích và do chính người ấy gây ra thì đó là chuyện trớ trêu.
+#TRA X
+P The council has forbidden ball games under the windows of the town hall, on the ground that somebody walking there might be struck on the head. Nobody has been. Three people, on the other hand, have been struck by nuts from the old chestnut trees. ______ the council should have the trees cut down, and I hope that it will not be told so.
+Q Which choice completes the text with the most logical transition?
++ By the same reasoning,
+- By contrast, || Á quân: cây và bóng khác nhau thật, nhưng câu sau áp DỤNG lý lẽ của hội đồng cho cây, không đối chiếu.
+- In the meantime, || Câu sau không kể việc xảy ra trong lúc chờ.
+- In other words, || Câu sau rút ra một hệ quả mới, không nói lại câu trước.
+E Lý do cấm bóng: có thể rơi trúng đầu. Hạt dẻ đã rơi trúng ba người → theo đúng lý ấy thì phải chặt cây → "By the same reasoning".
+K Tác giả không muốn chặt cây; ông đem quy tắc của hội đồng dùng cho trường hợp khác để cho thấy nó vô lý.
+#TRA H
+P The man who rented our attic for a summer told us that he was a count. He had lost his castle, he said, and his papers had been in the castle. My father did not believe a word of it, and my mother thought that it might be true. ______ he paid on the first of every month, and he taught us all to bow.
+Q Which choice completes the text with the most logical transition?
++ In any case,
+- As a result, || Ông trả tiền đúng hạn không phải vì cha mẹ nghĩ gì về ông.
+- To be specific, || Câu sau không nói rõ hơn điều cha mẹ tin.
+- On the contrary, || Á quân: có hai ý kiến trái nhau, nhưng câu sau không bác ý nào; nó gạt cả hai sang bên.
+E Cha không tin, mẹ thì nghĩ có thể; dù thế nào thì ông cũng trả tiền đúng hạn → "In any case".
+K Khi đoạn để ngỏ câu hỏi (thật hay không) rồi chuyển sang điều chắc chắn, từ nối mang nghĩa "dù sao đi nữa".
+#SYN H
+N The ancient Olympic Games had one winner in each event and no second or third place.
+N At the Games of 1896 the winner stood on the same ground as everyone else.
+N Steps of three heights were used at a sports meeting in Hamilton, Canada, in 1930.
+N They were first used at the Olympic Games in 1932.
+N The winner stands in the middle, on the highest step.
+N Many spectators suppose that the steps come from ancient Greece.
+Q The student wants to correct a mistake that many spectators make. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The three steps do not come from ancient Greece, where there was no second or third place; they were first used at the Olympic Games in 1932.
+- The three steps are so well known that many spectators suppose that they come from ancient Greece, where the first Olympic Games were held. || Á quân: nêu điều người ta tưởng, nhưng không sửa nó.
+- The three steps are of different heights, and the winner stands on the highest of them, which is in the middle, between second and third place. || Tả cái bục, không đụng tới sự nhầm lẫn.
+- The three steps were used in Canada in 1930, two years before spectators could see them for the first time at the Games that were held in 1932. || Cho biết năm, nhưng không nói điều này trái với điều người ta tưởng.
+E Sửa nhầm = nói điều tưởng là sai ("do not come from ancient Greece"), vì sao (không có hạng hai, ba) và sự thật (1932).
+K "Correct a mistake" cần cả điều sai lẫn điều đúng. Câu chỉ nhắc lại điều sai làm cho nó được nhớ thêm.
+#SYN X
+N A town wanted cars to go more slowly past its school.
+N It had a child painted on the road so that the picture looked solid from a distance.
+N In the first week the average speed fell from 51 to 38 kilometers an hour.
+N After three months it was 50 again.
+N Drivers said that they had gotten used to the picture.
+N A neighboring town moves its picture to another street every two weeks.
+Q The student wants to persuade the town council that the picture failed because of how it was used and not because the idea was bad. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The picture slowed drivers at once and lost its power only as they got used to it, so it should be moved every two weeks, as it is in the neighboring town.
+- The picture brought the average speed down from 51 to 38 kilometers an hour in the first week, which shows that a child painted on the road makes drivers careful. || Á quân: cho thấy ý tưởng hay, nhưng giấu chuyện nó đã thất bại và không nói vì sao.
+- The picture had so little effect after three months that the average speed was 50 kilometers an hour again, and the town would do better to spend its money on something else. || Kết luận ngược: bỏ luôn ý tưởng, trong khi mục tiêu là cứu nó.
+- The picture was made to look solid from a distance, whereas the one in the neighboring town, which is moved to another street every two weeks, has to be painted again each time. || So hai bức tranh về chuyện vẽ, không nói vì sao bức này thất bại.
+E "Because of how it was used": để yên một chỗ nên tài xế quen; "not because the idea was bad": tuần đầu có tác dụng ngay → câu đúng có cả hai và cách sửa.
+K Mục tiêu có hai vế trái nhau: thất bại VÀ ý tưởng không dở. Bỏ câu chỉ nhắc một vế.

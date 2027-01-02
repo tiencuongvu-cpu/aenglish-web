@@ -1,0 +1,44 @@
+@g12.1 ec74a1
+S Tổ của ai? Của "a honeybee COLONY", một đàn, số ít.
+S Cần từ sở hữu số ít, cho vật.
+S Its: đáp án C.
+A It's = it is. Đọc thử: outgrows it is hive.
+B Their là số nhiều. Một đàn có nhiều con nhưng danh từ colony là số ít. Đáp án á quân.
+D They're = they are, không chỉ sở hữu.
+M Động từ outgrows có s: dấu hiệu colony là số ít. Đại từ phải khớp với nó.
+
+@g12.2 b5579c
+S Động từ "APPEAR" là số nhiều, nên loại chủ ngữ số ít.
+S Câu trước có nhiều danh từ số nhiều: biologists, dives, species.
+S Phải nói rõ là các con vật: These animals, đáp án B.
+A This là số ít.
+C It là số ít.
+D They đúng số, nhưng không biết là nhà sinh học, chuyến lặn hay loài vật. Đáp án á quân.
+M Đại từ phải trỏ về đúng MỘT danh từ. Có nhiều ứng viên thì chọn đáp án gọi tên ra.
+
+@g12.3 96afdb
+S Câu nói về "A good TRANSLATOR", một người, ngôi thứ ba.
+S Đại từ giữ nguyên ngôi và số.
+S He or she: đáp án A.
+B You đổi sang nói với người đọc. Đáp án á quân vì khi nói ta hay dùng you chung chung.
+C We đổi sang chúng ta.
+D It không dùng cho người.
+M Không đổi ngôi giữa câu. Tìm danh từ gốc rồi hỏi: người hay vật, một hay nhiều?
+
+@g12.4 dc93f8
+S Chỗ trống đứng trước "SET the type": nó là chủ ngữ của set.
+S Ada là người.
+S Người, làm chủ ngữ: who, đáp án D.
+A Whose cần một danh từ ngay sau.
+B Which dùng cho vật.
+C Whom làm tân ngữ. Nghe trang trọng nên dễ chọn. Đáp án á quân.
+M Thử thay: she set the type thì who. Her set the type nghe sai, nên không phải whom.
+
+@g12.5 da4d09
+S Câu chính: "Unlike the paintings of her contemporaries, ..., MOREAU'S CANVASES SHOW laundresses".
+S Phần giữa hai phẩy chỉ nói thêm về the paintings, cần đại từ quan hệ cho vật.
+S Which depict: đáp án D.
+A Whom dùng cho người. Đáp án á quân vì contemporaries là người và đứng sát chỗ trống.
+B Those depict tạo một câu đủ chen giữa câu khác.
+C They depict cũng vậy.
+M Hỏi: cái gì depict battles? Tranh, không phải người. Which luôn nối được, they thì không.

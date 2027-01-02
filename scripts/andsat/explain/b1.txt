@@ -1,0 +1,287 @@
+@b1.1 7f7458
+S Câu đầu nêu cách nhìn quen: cây đổ để lại một "WOUND" (vết thương).
+S Câu hai đổi góc nhìn: đó là "an OPENING", ánh sáng vào và nhiều loài mọc lên.
+S Cuối bài khép vòng: chỗ này kín lại thì cây khác đã đổ nơi khác. Mất mát nằm trong một chu kỳ nuôi sự đa dạng: đáp án A.
+B Không có lời khuyên nào, và cây đổ để yên đó chứ không bị dọn đi.
+C Hạt giống có được nhắc, nhưng không ai đếm chúng.
+D Chỗ trống có NHIỀU loài hơn rừng quanh nó. Chuyện newcomers sẽ biến mất làm câu này trông có lý. Đáp án á quân.
+M "Is often described as X. Ecologists see Y": mục đích bài nằm ở Y. Đáp án đúng thường giữ cả X (a loss) lẫn Y (a cycle).
+
+@b1.2 8ab8f8
+S Sách công thức đòi hồng hạc, chuột sóc, gia vị Ấn Độ. Đọc xong "one MIGHT SUPPOSE" người La Mã tối nào cũng ăn vậy.
+S Câu cuối: hố rác nhà thường "tell ANOTHER story", chỉ có bắp cải, đậu lăng, xương cá nhỏ.
+S Nó đưa bằng chứng để sửa ấn tượng sai: đáp án B.
+A Không có lý do nào của người viết sách được nêu.
+C Câu cuối cũng là một danh sách món ăn, nhưng toàn đồ thường, trái với danh sách trước. Đáp án á quân.
+D Tác giả tin hố rác, dùng nó làm chứng cứ.
+M Might suppose, one would think: báo trước một hiểu lầm. Câu đứng sau đó thường có nhiệm vụ SỬA.
+
+@b1.3 6fe945
+S Ông khoe với mọi khách là không còn NGHE thấy tàu.
+S Nhưng ông giơ tay đúng lúc chuyến 4:15 chạy qua, và tàu trễ thì bồn chồn, hỏi đồng hồ có chết không.
+S Việc làm cho thấy ông nghe rất rõ: lời ông nói không đúng. Đáp án D.
+A Ông không hề dần quen, ông đang chờ tàu từng chuyến.
+B Người vợ chỉ bị hỏi về đồng hồ, không than phiền gì.
+C Tin lời ông theo nghĩa đen. Tai ông không hỏng chút nào. Đáp án á quân.
+M Nhân vật "CLAIMED" điều gì thì so ngay với việc họ LÀM. Chỗ vênh giữa hai thứ là mục đích của đoạn văn.
+
+@b1.4 1e8157
+S Trước câu in đậm: kinh tế học coi cái khăn là lãng phí, vì có thể không đúng ý người nhận.
+S Câu in đậm: cách tính ấy "ASSUMES that the scarf is what is being given". Nó lôi ra điều được ngầm coi là đúng.
+S Câu sau bác điều ngầm đó: thứ được trao là bằng chứng ta đã nghĩ tới nhau. Đáp án C.
+A Nó không nói lại kết luận (khăn là lãng phí), mà nói cái nằm DƯỚI kết luận ấy. Đáp án á quân.
+B Không có chỗ nào nhận rằng cách tính kia đúng.
+D Nhà nhân học ở phía PHẢN đối, và câu này không phải ví dụ.
+M Premise = tiền đề, điều một lập luận dựa vào. Chữ assumes, takes for granted báo câu đang chỉ ra tiền đề.
+
+@b1.5 f7f5d0
+S Hai lần đếm: 4,100 rồi 2,600. Trái nhau.
+S "Nothing had happened to the dogs": số chó không đổi.
+S Câu cuối cho lý do: lần đầu đúng ngày CHỢ PHIÊN. Hai kết quả vênh rồi giải thích: đáp án D.
+A Không ai nêu một niềm tin phổ biến nào.
+B Không có dự đoán. Hai con số đều là kết quả đếm. Đáp án á quân nếu coi lần đầu như lời đoán bị sai.
+C Hai lần đếm không phải hai cách chữa một vấn đề.
+M Câu cấu trúc có dạng "X and then Y". Kiểm Y ở câu CUỐI bài trước, vì nhiều đáp án sai hỏng ngay ở vế đó.
+
+@b1.6 b22bae
+S Text 1: viết tay giúp nhớ vì CHẬM, buộc phải chọn điều quan trọng.
+S Text 2: người gõ máy mà được dặn tóm tắt thì nhớ gần bằng. "What helps... is the CHOOSING, WHATEVER TOOL is used".
+S Đồng ý chọn lọc có ích, không đồng ý rằng phải viết tay: đáp án C.
+A Chép được nhiều chữ hơn không được Text 2 khen. Bài chỉ khen việc chọn lọc.
+B Bài giảng dài hay ngắn không được nhắc.
+D Text 2 không nghi kết quả của Text 1, chỉ giải thích nó kỹ hơn. Đáp án á quân nếu nghĩ hai bài phải cãi nhau hoàn toàn.
+M Dạng agreeing... but denying: tìm phần CHUNG (choosing) và phần RẼ (handwriting). Hai vế đều phải có trong Text 2.
+
+@b1.7 b88838
+S Text 1: tranh nằm sâu trong hang, vậy người xưa CHỌN chỗ sâu vì linh thiêng.
+S Text 2: màu chỉ còn ở nơi không có gió và nắng. Tranh ở chỗ khác có thể đã MẤT.
+S Chỗ còn giữ được không phải là chỗ người ta chọn vẽ: đáp án B.
+A Text 1 không nhắc tranh trên vách đá. Chính Text 2 mới nhắc. Đáp án á quân.
+C Không ai nói hang từng có ánh sáng.
+D Text 2 nói màu CÒN hay mất, không nói người xưa pha màu thế nào.
+M Cùng họ với bài máy bay trở về: cái ta THẤY chỉ là cái còn sót. Mistakes X for Y = tưởng X chính là Y.
+
+@b1.8 85c8c1
+S Text 1 đếm: ngày xưa ba lá thư một tuần, nay bốn mươi tin nhắn một buổi sáng. Ta viết cho nhau NHIỀU hơn.
+S Text 2: thư đi cả tuần nên người viết phải hình dung điều gì còn đúng khi thư tới. "COUNTING messages will NOT tell us" thói quen ấy còn không.
+S Đếm thì đúng, nhưng không nói gì về chất: đáp án A.
+B Con số lá thư không bị cãi. Đáp án á quân nếu nghĩ phản bác là bác số liệu.
+C Text 2 nghi rằng thói quen nghĩ tới người đọc đã mất.
+D Việc có trả lời hay không chẳng ai nhắc.
+M Accurate about X but silent on Y: nhận dữ kiện, chê phạm vi. Rất hợp khi Text 2 nói con số không đo được điều quan trọng.
+
+@b1.9 9d4608
+S Người ta từng tin ong chúa CAI TRỊ. "In fact she makes ALMOST NO decisions."
+S Chọn nhà mới là việc của hàng trăm con ong trinh sát, nhảy múa tới khi cùng ý.
+S Việc lớn do cả đàn quyết, không do ong chúa: đáp án A.
+B Một hai ngày là chi tiết thời gian.
+C Họ luôn biết có ong chúa, chỉ hiểu sai việc của nó.
+D Đúng, nhưng chỉ là CÁCH đàn ong quyết định, chưa phải ý chính. Đáp án á quân.
+M Main idea phải dính tới câu đầu. Câu đầu nói về ong chúa, nên đáp án bỏ quên ong chúa thường chỉ là chi tiết.
+
+@b1.10 7a9078
+S Câu hỏi: những người khác trong nhà TIN gì về dì?
+S Câu cuối: "The rest of us SUSPECTED that it gave her a reason to TELEPHONE the caretaker all winter".
+S Một cái cớ để giữ liên lạc: đáp án D.
+A Dì không chịu quay lại lấy đồ, cũng không rủ ai về nhà nghỉ.
+B Không có lời chê nào với người trông nhà.
+C Dì để quên đồ năm nào cũng vậy, nhưng cả nhà nghĩ đó là cố ý. Đáp án á quân.
+M Trong truyện có hai lời giải thích: dì NÓI (cho ngôi nhà có việc) và cả nhà NGHĨ. Câu hỏi hỏi bên nào thì lấy bên đó.
+
+@b1.11 19d514
+S Giả định: kiểu gốm lan đều từ chỗ sinh ra, nên ở xa là "later". Giả định này "CONVENIENT".
+S Đo bằng phòng thí nghiệm: "SOME of the distant pots proved to be the OLDEST".
+S Cách đo độc lập làm giả định lung lay: đáp án B.
+A Lúc ấy chưa có cách đo mới, không phải vì đắt.
+C Some bị đổi thành generally. Đáp án á quân.
+D Chỉ giả định về hướng lan bị bác, việc nghiên cứu kiểu gốm vẫn làm được.
+M Để ý chữ chỉ mức độ trong bài (some, sometimes). Đáp án nâng nó lên generally, always là sai.
+
+@b1.12 f8315f
+S Giả thuyết: TIẾNG ĐỘNG CƠ làm cua mất tập trung nên BỎ DỞ thức ăn.
+S Cách thử sạch: cùng vịnh yên tĩnh ấy, chỉ thêm tiếng ồn.
+S Bật tiếng tàu thì cua bỏ dở nhiều hơn: đáp án C.
+A Ít thức ăn hơn là một nguyên nhân khác, làm giả thuyết yếu đi.
+B Cá cũng ăn ít, nhưng hai nơi còn khác nhau nhiều thứ ngoài tiếng ồn. Đáp án á quân.
+D Nhỏ con là hậu quả của ăn ít, không cho biết vì sao ăn ít.
+M Hai NƠI khác nhau thì có nhiều thứ khác nhau. Bằng chứng mạnh là cùng một nơi, chỉ thêm đúng yếu tố đang xét.
+
+@b1.13 196181
+S Luận điểm: phòng trống của Marr là phòng "someone has JUST LEFT or is ABOUT TO ENTER".
+S Cần căn phòng trống có dấu người còn mới.
+S Ghế đẩy ra, trà còn BỐC KHÓI: đáp án B.
+A Sân ga đông người, không phải phòng trống.
+C Dây leo phủ kín tay nắm: lâu lắm không ai qua.
+D Phòng trống trơn, hợp với tiếng tăm vẽ sự cô độc mà nhà phê bình cho là SAI. Đáp án á quân.
+M Khi nhà phê bình bác một cách hiểu phổ biến, luôn có một đáp án minh họa đúng cách hiểu cũ ấy. Đừng chọn nó.
+
+@b1.14 f20c23
+S Hai bên đều nhận almanac và việc biết chữ ĐI CÙNG nhau. Họ cãi nhau cái nào có TRƯỚC.
+S Lindqvist: biết chữ trước, almanac sau.
+S Chữ ký trên hợp đồng phổ biến "DECADES BEFORE the first almanacs": đáp án C.
+A Chữ to, nhiều tranh cho người đọc khó: hợp với thuyết almanac dạy chữ.
+B Nơi bán nhiều cũng là nơi nhiều người biết chữ. Cả hai thuyết đều nói vậy, nên không phân xử được. Đáp án á quân.
+D Đọc mùa đông nhiều hơn không cho biết cái nào có trước.
+M Cãi nhau về CHIỀU nhân quả thì cần bằng chứng về THỨ TỰ thời gian. Tìm before, decades earlier.
+
+@b1.15 c515cc
+S Đề xuất: chính việc ĐI BỘ giúp sáng tạo, không phải CẢNH thay đổi.
+S Muốn làm yếu: có đổi cảnh, không đi bộ, mà tác dụng vẫn như vậy.
+S Người ngồi xe lăn được đẩy qua công viên: cảnh đổi, chân không đi, kết quả bằng nhau. Đáp án A.
+B Đi nhanh thì hơn đi chậm: việc đi có tác dụng, ủng hộ họ.
+C Đi trên máy, nhìn tường trống mà vẫn hơn: bỏ cảnh đi, tác dụng còn. Ủng hộ rất mạnh. Đáp án á quân nếu quên đang cần WEAKEN.
+D Thích ô chữ hay không là chuyện khác.
+M Hai yếu tố dính nhau thì lập bốn ô: có đi, không đi, có cảnh, không cảnh. Muốn làm yếu X thì tìm ô KHÔNG có X mà vẫn có kết quả.
+
+@b1.16 758f41
+S Quản lý: "sleep ALONE determines" số lỗi. Tư vấn bác lại.
+S Cần hai đội ngủ NHƯ NHAU mà lỗi KHÁC nhau.
+S A 7.8 giờ, 4 lỗi. D 7.7 giờ, 12 lỗi, gấp ba: đáp án D.
+A Không nhắc giấc ngủ thì không bác được gì.
+B Ngủ nhiều hơn thì ít lỗi hơn: đúng ý quản lý. Đáp án á quân vì cũng so một cặp đội.
+C Ngủ ít nhất thì lỗi nhiều nhất: cũng đúng ý quản lý.
+M X alone determines Y: phá bằng cặp có X BẰNG nhau mà Y khác nhau. Nhìn cột X tìm hai số gần nhau trước.
+
+@b1.17 87d723
+S Kết luận: NẤM giúp nhiều nhất ở nơi KHẮC NGHIỆT nhất, tức là ngoài nắng gắt.
+S Phần của nấm = có phân và nấm, trừ đi chỉ có phân. Nắng: 61 trừ 35 là 26. Bóng râm: 63 trừ 58 là 5.
+S 26 so với 5: đáp án C.
+A 13 và 17 là phần của PHÂN, trừ từ hàng None. Đáp án á quân.
+B Cho thấy ngoài nắng khó sống hơn, nhưng chưa nói tới nấm.
+D Một con số, không có gì để so.
+M Muốn biết tác dụng của thứ được THÊM vào, trừ hai hàng chỉ khác nhau đúng thứ ấy: hàng có compost và hàng có compost cùng nấm.
+
+@b1.18 882d56
+S Bảng cho PHẦN TRĂM trong tổng nước của mỗi thị trấn.
+S Câu nói của học sinh là về LƯỢNG nước. 45% của tổng nhỏ có thể ít hơn 30% của tổng lớn.
+S Bảng không cho tổng: đáp án B.
+A Đúng, nhưng nước tưới vườn không giải thích chỗ yếu.
+C Mỗi cột cộng lại đã đủ 100, không thiếu loại nào.
+D Chính là căn cứ của học sinh kia. Đáp án á quân nếu quên ai đang nói.
+M Share, percent khác với amount. Thử ví dụ: Marlow dùng 1,000 lít thì tắm 300, Easton dùng 500 lít thì tắm 225.
+
+@b1.19 b9f46d
+S Bướm trưởng thành không ăn, sống bằng năng lượng DỰ TRỮ từ trước.
+S Năm ấm sống 9 ngày, năm mát tới 15 ngày, mà "the SAME store in both".
+S Cùng một bình xăng mà đi lâu hơn thì là đốt CHẬM hơn: đáp án A.
+B Bài nói lượng dự trữ như nhau. Đáp án á quân nếu bỏ sót vế cuối.
+C Không có miệng dùng được thì mật hoa cũng vô ích.
+D Bay nhiều hơn thì hết năng lượng sớm hơn.
+M Câu có chữ though, the same: bài đang loại sẵn một cách giải thích. Gạch nó rồi xem còn lại gì.
+
+@b1.20 05c215
+S Sổ thuế 1790 không có tiệm bánh nào, nhưng thư cùng năm khen bánh của thị trấn.
+S Chìa khóa: bánh bán từ NHÀ RIÊNG "was EXEMPT from the tax".
+S Có bánh mà không có trong sổ, vậy họ bán tại nhà: đáp án D.
+A Được miễn thì đâu có khoản nào để trốn. Đáp án á quân nếu bỏ sót câu miễn thuế.
+B Thư khen bánh được viết CÙNG năm 1790, nên bánh vẫn đang được bán.
+C Du khách viết thư khen, không có nghĩa họ là khách chính.
+M Chữ since ngay trước chỗ trống đưa quy tắc để dùng. Kết luận phải dùng đúng quy tắc đó.
+
+@b1.21 5f5a0f
+S Bản thảo sạch, ít sửa, nên người ta nghĩ bà viết NHANH.
+S Nhưng giấy đắt, và bà mua nhiều bảng SÁP, loại cạo phẳng viết lại được.
+S Bà sửa trên sáp, xong mới chép ra giấy: đáp án D.
+A Bà vẫn có bản thảo trên giấy, nên bà mua được giấy.
+B Bảng sáp cho thấy bà có sửa, tức là không nhanh như tưởng.
+C Không cần đoán có bản bị mất, bảng sáp đã giải thích đủ. Đáp án á quân.
+M "May therefore indicate ONLY that ___": kết luận phải HẸP hơn điều người ta tưởng. Ưu tiên cách giải thích dùng hết dữ kiện đã cho.
+
+@b1.22 e3003f
+S Khách tự chấm hiểu khóa kéo rất tốt. Sau khi VIẾT lời giải thích thì tự hạ điểm.
+S Nhóm chỉ ngồi NGHĨ thì không đổi điểm.
+S Phải thử giải thích mới thấy mình hiểu tới đâu: đáp án B.
+A Cả hai nhóm đều được hỏi về khóa kéo, một vật quen, nên không có vật lạ để so.
+C Nhóm có thời gian suy nghĩ lại chẳng khiêm tốn hơn. Đáp án á quân, và chính nhóm ấy bác nó.
+D Nhóm ngồi nghĩ cũng được hỏi hai lần mà không đổi.
+M Nhóm đối chứng có đó để LOẠI bớt đáp án. Với từng đáp án, hỏi: nhóm đối chứng có khớp không?
+
+@b1.23 98aed0
+S Nơi khác hót dài thì nhiều bạn tình. Riêng thung lũng này chim hót NGẮN.
+S Riêng nơi đây có diều hâu "finds its prey by SOUND".
+S Hót dài dễ bị bắt, cái hại lớn hơn cái lợi: đáp án A.
+B Chim mái không THÍCH bài dài hơn, chưa chắc không nghe ra. Đáp án á quân.
+C Không biết diều hâu còn ăn loài nào khác.
+D Diều hâu ở ngay thung lũng, tới đó thì không phải là trốn.
+M Hai điều RIÊNG của một nơi (hót ngắn, có diều hâu) được đặt cạnh nhau để bạn nối chúng lại.
+
+@b1.24 d2fe08
+S Câu trước: cầu được thiết kế để LẮC, đã thử nhiều năm.
+S Câu sau: cầu lắc mà KHÔNG AI lo. Đó là hệ quả.
+S Accordingly = do đó: đáp án C.
+A Nevertheless cần điều bất ngờ. Không lo lúc này là hợp lý. Đáp án á quân vì cầu lắc nghe đáng sợ.
+B Không ai lo không phải ví dụ của việc thử nghiệm.
+D In addition chỉ thêm ý, bỏ mất quan hệ nhân quả.
+M Accordingly, thus, hence, therefore là một nhóm. Xét đúng hai câu kề nhau, đừng để câu thứ ba (the alarm came later) kéo đi.
+
+@b1.25 9b38f3
+S Câu trước KHEN nồi đồng: nóng nhanh, đều.
+S Câu sau nêu điều BẤT TIỆN: phản ứng với đồ chua.
+S Hai mặt của một thứ: On the other hand, đáp án B.
+A Similarly cần hai ý cùng chiều, mà một bên khen, một bên chê.
+C Phản ứng với axit không phải vì nóng nhanh. Đáp án á quân vì câu sau có chữ so, nhưng chữ ấy nối bên trong câu.
+D In other words nói lại ý cũ, mà đây là ý mới.
+M Khen rồi chê, lợi rồi hại: on the other hand, however. Chữ so nằm bên trong câu sau không quyết định từ nối ở đầu câu.
+
+@b1.26 187cc0
+S Câu trước: ông KHÔNG nói máy sẽ không bao giờ biết nghĩ.
+S Câu sau: điều ông thật sự nói là ta không có cách nào BIẾT.
+S Gạt một ý, thay ý khác: Rather, đáp án C.
+A Consequently: ý thật không phải hệ quả của việc không nói ý kia.
+B Moreover thêm vào, trong khi đây là thay thế. Đáp án á quân.
+D Likewise cần hai điều giống nhau, mà điều ông nói khác hẳn điều bị gán cho ông.
+M Did not X. Rather, Y. = không phải X mà là Y. Câu trước có not và câu sau cùng chủ ngữ thì nghĩ tới rather, instead.
+
+@b1.27 dac42a
+S Câu trước: loài dơi này KHÁC họ hàng, ăn xong là đi bộ.
+S Câu sau: nó "STILL sleeps, LIKE all its relatives", treo ngược.
+S Khác nhiều, dù vậy vẫn giống ở đây: Even so, đáp án D.
+A Specifically đưa chi tiết của ý trước, mà cách ngủ là chuyện khác.
+B Meanwhile là cùng lúc đó. Đi bộ và ngủ không diễn ra cùng lúc. Đáp án á quân.
+C Thus: đi bộ không làm nó treo ngược.
+M Still trong câu sau rất hay đi với even so, nevertheless: dù đã đổi nhiều, điều này vẫn giữ.
+
+@b1.28 1bb1e8
+S Câu trước: tìm thấy titanium dioxide, chất chỉ làm ra từ thế kỷ hai mươi. Bản đồ có vẻ GIẢ.
+S Câu sau: bản thảo trung cổ THẬT cũng có chất ấy.
+S Bằng chứng hết chắc: However, đáp án A.
+B Therefore: thấy ở bản thảo khác không phải do thấy ở bản đồ.
+C In particular nêu chi tiết của ý trước, mà bản thảo khác không thuộc bản đồ. Đáp án á quân vì hai câu cùng nói về traces.
+D To that end cần một mục đích ở câu trước.
+M Hỏi mỗi câu đẩy kết luận về phía nào: câu trước về phía giả, câu sau về phía chưa chắc. Ngược phía thì however.
+
+@b1.29 b65d4a
+S Mục tiêu: tardigrade sống qua lúc KHÔ bằng CÁCH NÀO.
+S Cách: cuộn thành quả cầu gọi là tun, chịu được nhiều năm không nước.
+S Đáp án A có điều kiện và cách làm.
+B Nói sống được nhiều năm, không nói nhờ đâu, lại thêm một so sánh ghi chú không có.
+C Kể lúc nước TRỞ LẠI, chưa nói lúc khô. Đáp án á quân.
+D Chỉ giới thiệu con vật là gì, không có cách nào để sống qua lúc khô.
+M How thì tìm động từ chỉ việc nó làm (curls). Cẩn thận thông tin KHÔNG có trong ghi chú: thấy là loại.
+
+@b1.30 9e7252
+S Mục tiêu: nối PHÁT MINH với NGHỀ của một người.
+S Nghề: Antheil là nhà soạn nhạc. Phát minh: 88 tần số. Cầu nối: 88 phím đàn.
+S Chỉ đáp án B có đủ ba mảnh.
+A Có số 88 mà không nối tới đàn.
+C Nêu hai nghề, nhưng although còn ngụ ý nghề không dính gì tới phát minh.
+D Có nghề, có phát minh, chỉ đặt cạnh nhau. Đáp án á quân.
+M Connection cần CÂY CẦU, không chỉ hai đầu cầu. Hỏi: chi tiết nào thuộc về cả hai bên?
+
+@b1.31 ebf267
+S Hai điều kiện: điểm GIỐNG, và người nghe ĐÃ BIẾT hai loài.
+S Giống: cùng phồng lên sau mưa. Đã biết thì khỏi giới thiệu lại.
+S "LIKE the baobab's trunk...": đáp án D.
+A Chỉ nói saguaro, lại thêm chữ roots mà ghi chú không có.
+B Whereas nêu chỗ KHÁC nhau, mà mục tiêu hỏi chỗ giống.
+C Có điểm giống là trữ nước, nhưng giải thích lại từng loài là gì, sống ở đâu. Đáp án á quân.
+M Người nghe already familiar: loại câu có phần định nghĩa. Người nghe unfamiliar: ngược lại, chọn câu có định nghĩa.
+
+@b1.32 c4af79
+S Cần BÁC lời: Bingham KHÁM PHÁ một thành phố đã MẤT.
+S Không mất: có gia đình đang trồng trọt ở đó. Không phải người đầu tiên: có tên khắc từ 1902.
+S Đáp án C đặt cả hai cạnh chuyến đi của Bingham.
+A Nói báo chí biết từ 1911, gần như kể lại lời cũ.
+B Có một bằng chứng hay, nhưng không nhắc Bingham nên người đọc không biết nó bác điều gì. Đáp án á quân.
+D Kể lại đúng lời cần bác, tức là ủng hộ nó.
+M Challenge a claim: câu đúng cho thấy claim sai ở chữ NÀO. Ở đây cả discovered lẫn lost đều đổ.

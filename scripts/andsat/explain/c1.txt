@@ -1,0 +1,71 @@
+@c1.1 e15a25
+S Hai câu không có từ nối: câu sau GIẢI THÍCH câu trước.
+S Nặn ổ này, với lấy ổ khác, từ bốn giờ tới bảy giờ.
+S Tay không bao giờ nghỉ: rest, đáp án D.
+A Ache = đau mỏi. Làm ba tiếng thì mỏi thật, nhưng câu sau tả sự liên tục, không tả đau. Đáp án á quân.
+B Shake = run, không có dấu hiệu nào.
+C Matter = quan trọng. Nói tay không quan trọng thì trái với cả đoạn.
+M Từ cần điền tóm lại chi tiết ngay sau nó. Đọc chi tiết, tự nghĩ một từ tiếng Việt, rồi mới nhìn đáp án.
+
+@c1.2 a79e1b
+S Lúc đầu "ONLY two or three neighbors".
+S Cuối hè: đông tới mức "people had to STAND in the street".
+S Khán giả trở nên đông: large, đáp án A.
+B Familiar = quen thuộc. Cả mùa hè thì quen nhau thật, nhưng quen không làm hết chỗ. Đáp án á quân.
+C Young = trẻ, không có gì về tuổi.
+D Quiet = yên lặng, không khiến ai phải đứng ngoài đường.
+M So... that: phần sau that là HẬU QUẢ. Từ đúng phải gây ra được hậu quả đó.
+
+@c1.3 b59c91
+S "Differently, BUT": kể khác nhau, nhưng không tới mức ___.
+S Mỗi người đứng một chỗ, tả điều mình thấy, nên cả hai đều có thể đúng.
+S Khác mà không chống nhau: contradict, đáp án C.
+A Resemble = giống. "Không giống nhau" cùng ý với differently, không hợp với but.
+B Complete = bổ sung cho đủ. Hai bản kể thật ra CÓ bổ sung nhau, nên đặt sau do not là sai. Đáp án á quân.
+D Mention = nhắc tới, không phải điều đang bàn.
+M Chỗ trống nằm sau NOT: điền từ vào rồi đọc cả cụm phủ định. Nhiều bạn chọn từ hợp nghĩa mà quên chữ not.
+
+@c1.4 cb234a
+S Không thể trưng hết bốn mươi nghìn bức ảnh.
+S Khách chỉ xem một phần NHỎ, "CHOSEN anew each spring".
+S Phần được chọn ra: selection, đáp án B.
+A Description = lời mô tả. Khách xem ảnh, không đọc mô tả.
+C Improvement = sự cải thiện, không có gì tốt lên.
+D Majority = phần lớn, trái với small. Đáp án á quân vì cũng chỉ một phần của tổng.
+M Cụm sau dấu phẩy (chosen anew...) tả chính từ cần điền. Chosen gọi ra selection.
+
+@c1.5 71f5e0
+S Họ tưởng máy bơm HỎNG trong một năm. "INSTEAD" báo điều ngược lại.
+S Mười một năm dùng mỗi ngày, chưa thay bộ phận nào.
+S Bền: durable, đáp án A.
+B Adjustable = điều chỉnh được, không có thông tin.
+C Complicated = phức tạp, máy phức tạp thường dễ hỏng hơn.
+D Affordable = giá vừa túi tiền. Không phải thay đồ thì đỡ tốn, nhưng bài nói về độ bền chứ không nói giá. Đáp án á quân.
+M Instead lật lại câu trước: fail within a year thành không hỏng. Dấu hai chấm đưa bằng chứng để bạn kiểm lại.
+
+@c1.6 e0a05b
+S Nhân chứng nói "A WHILE", có thể là mười phút hay hai giờ.
+S Vấn đề là lời khai MƠ HỒ, nên quan tòa cần nó rõ hơn.
+S Làm rõ: clarify, đáp án D.
+A Repeat = nhắc lại. Nhắc lại a while thì vẫn mơ hồ. Đáp án á quân.
+B Withdraw = rút lại. Rút đi thì mất luôn thông tin.
+C Defend = bảo vệ. Không ai nói lời khai sai.
+M Since nêu VẤN ĐỀ, từ cần điền là CÁCH CHỮA đúng vấn đề ấy. Mơ hồ thì làm rõ.
+
+@c1.7 f7b8ec
+S Chim yến gần như không đậu, chân "HARDLY EVER uses".
+S "CORRESPONDINGLY" = tương ứng với điều đó.
+S Ít dùng thì yếu: weak, đáp án C.
+A Visible = nhìn thấy được, không liên quan việc ít dùng. Đáp án á quân vì bài tả hình dáng con chim.
+B Numerous = nhiều. Chân chim luôn là hai.
+D Useful = có ích, trái với hầu như không dùng.
+M Correspondingly, accordingly báo hai điều đi CÙNG chiều: dùng ít, sức ít.
+
+@c1.8 10a810
+S Có người thấy các lá thư TẺ NHẠT. "HOWEVER" đổi sang lời khen.
+S Lý do sau since: chúng ghi lại điều hồ sơ chính thức BỎ SÓT.
+S Rất quý: invaluable, đáp án B.
+A Fictional = hư cấu. Thư trong tiểu thuyết là hư cấu thật, nhưng đó không phải lời khen trái với tedious.
+C Repetitive = lặp lại, cùng chiều chê với tedious.
+D Incomplete = thiếu. Thư lại ghi được điều nơi khác thiếu. Đáp án á quân nếu lẫn cái gì thiếu.
+M Invaluable KHÔNG phải vô dụng. Nó nghĩa là quý tới mức không định giá được. Vô dụng là valueless, worthless.

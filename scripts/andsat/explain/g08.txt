@@ -1,0 +1,53 @@
+@g08.1 3a3909
+S Câu một: "Early maps... SHOW a large bay just north of the river's mouth".
+S Câu hai: "NO SUCH BAY EXISTS today". Trái với câu một.
+S Chấm câu rồi However, có phẩy theo sau: đáp án B.
+A Hai phẩy quanh however chỉ dùng khi nó chen trong MỘT câu. Ở đây nó đứng giữa hai câu. Đáp án á quân.
+C Thiếu dấu mạnh giữa hai câu.
+D Chấm phẩy đứng SAU however thì gán sự trái ngược cho câu một.
+M However nối hai câu: dấu chấm hoặc chấm phẩy đứng trước, phẩy đứng sau.
+
+@g08.2 b3a05e
+S Xem có mấy câu: "The largest of them... WAS carved in 1974". Chỉ MỘT câu.
+S However chen giữa chủ ngữ và động từ.
+S Phẩy hai bên: đáp án A.
+B Trước chấm phẩy là "The largest of them", chưa có động từ. Đáp án á quân vì ; however, trông rất quen.
+C Thiếu phẩy sau.
+D Thiếu phẩy trước.
+M Đừng chọn theo thói quen ; however,. Luôn kiểm bên trái đã đủ câu chưa.
+
+@g08.3 2f3f6b
+S Câu một: dàn nhạc chỉ tập "for only two DAYS".
+S Câu hai: "the CRITICS... PRAISED its precision". Trái với điều ta chờ.
+S Chấm phẩy + nevertheless + phẩy: đáp án C.
+A Không có dấu giữa hai câu.
+B Nevertheless là trạng từ, không nối hai câu chỉ bằng phẩy được. Đáp án á quân.
+D Chấm phẩy đặt sau nevertheless thì chữ dù vậy rơi vào câu một, sai nghĩa.
+M Nevertheless, therefore, moreover, however không phải liên từ. But nối bằng phẩy được, chúng thì không.
+
+@g08.4 77adf0
+S Câu: "They had been LENT... TO a second laboratory". Một câu liền.
+S Rather chen vào để đính chính (không phải bị trộm), đã có phẩy phía trước.
+S Cần phẩy phía sau: đáp án D.
+A Sau chấm phẩy chỉ còn một cụm giới từ.
+B Mở mà không đóng. Đáp án á quân.
+C Chấm câu để lại mảnh câu "To a second laboratory...".
+M Từ chen một chữ (rather, however, indeed) ở giữa câu vẫn cần đủ hai phẩy.
+
+@g08.5 df01c1
+S Câu chính: các nhà khảo cổ "COULD NOT SAY why...". Đây là câu kể.
+S Phần why chỉ là câu hỏi gián tiếp: "why the well had been filled", chủ ngữ trước động từ.
+S Kết bằng dấu chấm: đáp án D.
+A Không câu nào kết thúc bằng phẩy.
+B Dấu hỏi chỉ dành cho câu hỏi trực tiếp. Đáp án á quân vì có chữ why.
+C Hai chấm mà không có gì theo sau.
+M Có why, what, how chưa chắc là câu hỏi. Nhìn câu CHÍNH: nó đang kể hay đang hỏi?
+
+@g08.6 a8da63
+S Câu chính: "she WANTED TO KNOW not whether... but what ___". Câu kể.
+S Trong câu hỏi gián tiếp, trật tự là chủ ngữ + động từ: they called it.
+S Kết bằng dấu chấm: đáp án C.
+A Trật tự đúng, dấu hỏi sai. Đáp án á quân.
+B Vừa đảo ngữ vừa dùng dấu hỏi.
+D Dấu chấm đúng, nhưng did they là đảo ngữ.
+M Câu hỏi gián tiếp: không did, không đảo, không dấu hỏi.

@@ -9,6 +9,7 @@ const PRIVATE = ["/teacher", "/student", "/admin", "/andsat/teacher", "/andsat/s
 
 export async function middleware(request: NextRequest) {
   const path = request.nextUrl.pathname;
+  if (path === "/start") return NextResponse.next(); // the apps' opening screen: a fixed page, nothing to check
   // Which school this page belongs to (src/lib/school.ts). Always written here, so a visitor can't choose it.
   request.headers.set(SCHOOL_HEADER, schoolOfPath(path));
   // The book's print view only exists while scripts/build-ielts-book.mjs runs (BOOK_PRINT=1).

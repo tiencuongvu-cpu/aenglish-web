@@ -23,6 +23,11 @@ export default function AppShell() {
 
   useEffect(() => catchInstallPrompt(), []);
 
+  // Keeps the opening screen on the device (public/app-start-sw.js); its scope is /start only.
+  useEffect(() => {
+    if (inApp() && "serviceWorker" in navigator) navigator.serviceWorker.register("/app-start-sw.js", { scope: "/start" }).catch(() => {});
+  }, []);
+
   useEffect(() => {
     if (!inApp() || !BUILD) return;
     const check = async (gap: number) => {

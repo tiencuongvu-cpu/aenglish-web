@@ -1,0 +1,81 @@
+@p30.1 2311ef
+S Pike kể: dọn sạch cây đổ, để lại con suối "as clean as a street".
+S Roux tìm thấy: sau khúc gỗ nước chậm và sâu, cá con nghỉ và trốn được. Nơi gỗ bị lấy đi, "she found few of them".
+S Câu cuối của bà mượn lại chữ "street" của Pike để nói: sạch như đường phố thì không nuôi được cá con.
+B Birds trong Text 2 là kẻ săn cá con. Đoạn không nói gì về tổ chim.
+C Ngày nay bang trả tiền để thả cây trở lại, tức là sửa hậu quả chứ không phải tiết kiệm.
+D Đó là điều người ta tin lúc bấy giờ, ở Text 1. Roux đếm được rất ít cá con ở những suối đã dọn.
+M Khi Text 2 nhắc lại một hình ảnh của Text 1, xem nó được dùng khen hay chê. Đó thường là câu trả lời.
+@p30.2 536a8f
+S Text 1 thuật lại quan niệm phổ biến: thời Trung cổ sợ nước, chỉ rửa tay.
+S Text 2 đưa giấy tờ: danh sách thuế có hai mươi sáu chủ nhà tắm, người rao nước nóng mỗi sáng, một quy định về giờ rao.
+S Câu cuối chốt ý: có luật tức là có nhiều người làm. Tắm là chuyện thường ngày.
+A Text 2 có nhắc "In other towns, bakers ran baths", nên bằng chứng không chỉ ở Paris.
+B Text 2 không nói gì về người Romans. Họ chỉ xuất hiện ở Text 1.
+D Không có chữ nào về bệnh tật trong cả hai đoạn. Text 2 chỉ bàn chuyện người ta có tắm hay không.
+M Text 2 chỉ kể sự kiện mà không nói "Text 1 sai". Hãy tự hỏi: những sự kiện này làm câu nào của Text 1 khó tin?
+@p30.3 9d0398
+S Moreau: "People who can see each other, she says, will speak to each other."
+S Số đo ở Text 2 đi ngược hẳn: bỏ tường xong, thời gian nói chuyện trực tiếp giảm khoảng bảy mươi percent.
+S Họ còn nêu lý do: "With everyone in view", người ta đeo headphones và cố tỏ ra bận. Chính việc bị nhìn thấy làm họ ít nói hơn.
+A Có khác biệt rất lớn: nói chuyện giảm, e-mail tăng.
+B Đoạn chỉ đo trước và sau, không dự đoán rằng về sau sẽ khác đi.
+C Nửa đầu trái với số liệu: nói chuyện trực tiếp "fell by about seventy percent". Đoạn cũng không đo năng suất.
+M Một bên là dự đoán, một bên là số đo. Phản hồi của bên có số đo thường là: kết quả thật ngược lại, và đây là lý do.
+@p30.4 e2ac1a
+S Claim cuối của Text 1: in dash ra thì "we at last read what she wrote".
+S Text 2 tả nét bút thật: nghiêng lên, nghiêng xuống, từ một chấm tới một vạch dài. Bản in biến tất cả thành "one identical line".
+S Vậy bản in dash cũng đã thay đổi chữ viết của bà. Câu hỏi "what exactly it was that later editors put in" nhắm đúng vào giả định ấy.
+A Không đoạn nào nói Dickinson nghĩ gì về người biên tập. Đây là thông tin tự thêm.
+C Text 2 nghi ngờ bản in dash, nhưng không hề nói dấu phẩy hay dấu chấm sát hơn.
+D Text 2 nhắc letters và recipe để nói cùng những nét ấy có ở khắp nơi, không phải để chia ra chỗ đúng chỗ sai.
+M Text 2 không đứng về phe kia, mà cho thấy cả hai phe cùng dựa trên một giả định. Tìm đáp án có "assumes" hay "takes for granted" và kiểm tra giả định có đúng là của Text 1 không.
+@p30.5 e9c417
+S Câu đầu của Text 2 chấp nhận sự kiện: carbon có đi từ cây này sang cây kia.
+S Chữ "But" đổi người hành động: nấm "is a living thing with needs of its own" và lấy phần đường của mình.
+S Hình ảnh "A dealer" nói rằng chuyển hàng không phải là tử tế. Người hưởng lợi có thể là nấm, không phải cây.
+A Tác giả có bác hình ảnh gia đình, nhưng không thay bằng chuyện cây cướp của nhau. Nhân vật ông đưa vào là nấm.
+B "That carbon passes from tree to tree is not in dispute": tác giả không bác quan sát này.
+D Nửa đầu đúng, nhưng Text 2 không chê điều kiện thí nghiệm. Câu hỏi của tác giả là ai đứng sau việc vận chuyển.
+M "Is not in dispute" nghĩa là đồng ý về sự kiện. Sau đó phải tìm xem họ cãi nhau về cách giải thích sự kiện ra sao.
+@p30.6 ef8358
+S Text 1 tả họ là người "afraid of progress", ghét máy móc.
+S Text 2 đưa ba chi tiết chống lại: họ quen dùng máy, họ chỉ đập máy của chủ trả lương thấp làm vải xấu, và họ viết thư nêu lý do.
+S Câu cuối rút ra: người sợ thì không chọn lọc như vậy. Điều họ chống là cách dùng máy.
+A Text 2 không bàn tới con cháu hay lợi ích về sau. Tác giả chỉ cãi về động cơ của người thợ.
+B Chi tiết bốn trên mười khung dệt dùng để cho thấy họ lựa chọn, không phải để giảm nhẹ thiệt hại. Và đó là máy trong một xưởng, không phải số xưởng.
+C Text 2 không chia Luddites thành hai nhóm. Cùng những người ấy vừa đập máy vừa để lại thư.
+M Text 2 cho nhiều chi tiết thì hỏi: chúng cùng chứng minh điều gì? Ở đây là sự chọn lọc, mà chọn lọc nghĩa là có lý do chứ không phải sợ hãi.
+@p30.7 bc2cb5
+S Text 1 lập luận: bật đèn ít hơn, vậy điện dùng ít hơn.
+S Text 2 đồng ý phần đèn: "They did switch on their lamps later". Nhưng tổng điện lại tăng.
+S Phần tăng đến từ air conditioning, thứ mà "A century ago, there was none to turn on". Lập luận cũ không tính tới khoản này.
+B Text 2 không nói các bang khác tiết kiệm được. Khác biệt được nhấn mạnh là thời đại, "A century ago", không phải nơi chốn.
+C Điều này đúng: "They did switch on their lamps later". Lập luận cũ không sai ở chỗ ấy.
+D Người so hóa đơn là các nhà kinh tế ở Text 2. Lập luận ở Text 1 không dựa trên hóa đơn nào.
+M Khi dự đoán sai dù một bước của nó đúng, hãy tìm khoản bị bỏ sót. Đáp án phải giữ lại bước đúng và chỉ ra phần thiếu.
+@p30.8 1a3188
+S Oakes nhìn vào lúc nào? "pointed across the courtroom", tức là ngày xử án. Từ đó bà kết luận sự chắc chắn không cho biết gì.
+S Text 2 tách hai thời điểm: lần đầu chọn ảnh thì sự chắc chắn "is worth a good deal"; đến ngày xử thì đã bị khen, bị báo chí, bị kể lại tác động.
+S Hình ảnh cuối: "The thermometer was sound. It has been held over a stove." Dụng cụ tốt, chỉ đo sai lúc.
+S Vậy kết luận của Oakes dựa trên số đo lấy quá muộn.
+A Text 2 không bàn về bồi thẩm đoàn. Hình ảnh nhiệt kế nói về sự chắc chắn của nhân chứng.
+C Các nhân chứng ở Text 1 rất chắc chắn khi ra tòa. Text 2 nói sự chắc chắn ấy bị thổi lên, không nói họ chưa bao giờ chắc.
+D Kể mười lần được nêu như một thứ làm hỏng số đo, không phải làm ký ức đúng hơn.
+M Hai tác giả trông như trái nhau có thể đang nói về hai thời điểm khác nhau. Gạch dưới các mốc thời gian trong từng đoạn trước khi đọc đáp án.
+@p30.9 371638
+S Kemp: thợ săn "were enough to do it", tức là một mình con người là đủ.
+S Text 2: khí hậu một mình không đủ (mammoths đã qua cả chục lần). Cái mới là "a shrinking range with hunters in it", hai thứ cùng lúc.
+S Hình ảnh cái kéo: phải có cả hai lưỡi mới cắt được. Vậy Kemp đúng khi nêu con người, sai ở chữ "enough".
+B Text 2 chỉ nói về mammoths và khí hậu, không so với các vùng đất khác mà Kemp nhắc tới.
+C Tác giả nói mammoths "had come through each time", nên quan điểm chỉ do khí hậu cũng bị bác.
+D Những lần đổi khí hậu trước cho thấy riêng khí hậu không đủ giết mammoths. Chúng không hề chứng minh con người vô can.
+M Hình ảnh ở câu cuối của Text 2 thường gói trọn lập trường. Dịch nó ra lời thường (hai nguyên nhân cùng cần) rồi so với claim ở Text 1.
+@p30.10 a10e0e
+S Gladstone đi từ "how few there were" (ít chữ chỉ màu) tới "saw colors only dimly" (mắt nhìn mờ).
+S Text 2 cắt đứt bước đó: thiếu chữ là vì không cần gọi tên. Người ngày nay không có chữ ấy vẫn phân biệt được xanh dương với xanh lá.
+S Câu cuối nói thẳng: người ta không chỉ nhìn thấy những gì họ có nhắc tới.
+A Gladstone cho rằng mắt họ kém, không nói họ có cần hay không. Chuyện nhu cầu là cách giải thích của Text 2.
+C Không đoạn nào nhắc tới nhà văn Greek khác. Đây là lời phê tự nghĩ ra.
+D Text 2 không nghi ngờ con số. Vấn đề là rút ra điều gì từ con số đó.
+M Câu hỏi "criticize for" hỏi lỗi trong bước suy luận. Viết ra: từ bằng chứng nào, nhảy tới kết luận nào. Đáp án đúng gọi tên đúng bước nhảy đó.

@@ -1,0 +1,80 @@
+#COT M
+P Elephants make calls so low that people cannot hear them, and these calls shake the ground as well as the air. An elephant that hears one from far away will sometimes stop, lean forward, and press its front feet against the earth. Biologist Marta Quill claims that elephants can receive a warning through their feet alone. Some of her colleagues are not convinced. An animal that stands still with its ears spread is listening, they say, and there is no need to bring its feet into it. Quill has buried a machine in the sand beside a water hole. With it she can shake the ground in the pattern of a call without making any sound in the air.
+Q Which finding, if true, would most directly support Quill's claim?
++ When the ground was shaken in the pattern of a warning call, elephants at the water hole drew close together and left.
+- When a warning call was played through the air and not through the ground, elephants at the water hole drew close together and left. || Chứng minh elephants nghe bằng tai, đúng ý các đồng nghiệp.
+- When the ground was shaken in the pattern of a warning call, elephants at the water hole went on drinking as before. || Nếu vậy thì chúng không nhận được gì qua chân: làm yếu claim.
+- When one elephant at the water hole leaned forward on its front feet, others that were standing near it soon did the same. || Bắt chước nhau thì có thể nhờ mắt. Không cho biết chân có nhận được cảnh báo hay không.
+E Không có tiếng trong không khí mà chúng vẫn tụ lại và bỏ đi: cảnh báo đã đến qua chân.
+#COT M
+P At the counter of a café, a small screen asks customers whether they would like to leave a tip and offers them three amounts. Economist Pilar Ansah claims that customers do not think much about how good the service was. They avoid the smallest amount on the screen because choosing it makes them feel mean, she says, and they avoid the largest because it seems foolish, so most of them press the button in the middle, whatever it says. The owner of the café is doubtful. Her customers know what a cup of coffee is worth, in her opinion, and would not be led by a row of buttons. She has agreed to let Ansah change the amounts for a month.
+Q Which finding, if true, would most directly support Ansah's claim?
++ When the amounts were raised from 1, 2, and 3 dollars to 2, 3, and 4, most customers left 3 dollars instead of 2.
+- When the amounts were raised from 1, 2, and 3 dollars to 2, 3, and 4, most customers went on leaving 2 dollars. || Nếu họ vẫn để 2 dollars thì họ có con số riêng trong đầu, đúng ý bà chủ quán.
+- When customers had waited a long time for their coffee, most of them chose the smallest amount or left no tip at all. || Cho thấy khách có nghĩ tới chất lượng phục vụ, trái với "do not think much about how good the service was".
+- When the screen was taken away for a week, customers left fewer tips but spent more money on food. || Chỉ nói có màn hình thì nhiều tip hơn. Không cho biết khách chọn nút nào và vì sao.
+E Nút giữa đổi từ 2 thành 3 và khách đổi theo: họ chọn vị trí chứ không chọn số tiền.
+#COT M
+P In one Roman town, archaeologists found dozens of rooms that open on the street and have stone counters with large clay jars set into them. They have long been described as places where hot food was sold. Archaeologist Silvio Renn claims that the jars held dry goods such as nuts and beans. The clay is rough and was never sealed, he says, so that soup would have soaked into it, and a jar that is fixed in stone cannot be lifted out and washed. The older view is more attractive. Guides like to describe the steam rising over the street, and visitors like to hear about it. Renn admits that he does not enjoy spoiling a good lunch.
+Q Which finding, if true, would most directly support Renn's claim?
++ Tests of the clay in the jars found bits of nuts and beans but no trace of fat or broth.
+- Paintings on the walls behind the counters show people eating and drinking at small tables. || Gợi ý nơi đây có bán đồ ăn, gần với quan điểm cũ.
+- Most of the rooms with counters stood on busy streets or near the gates of the town. || Chỗ đông người thì bán gì cũng tiện, hàng khô hay đồ nóng đều được.
+- Some of the jars were much larger than the ones that were used in the kitchens of private houses. || Kích thước không cho biết bên trong đựng thứ gì.
+E Có vụn hạt và đậu, không có mỡ hay nước dùng: jars đựng đồ khô.
+#COT H
+P A wall painting in an Egyptian tomb shows a colossal statue on a wooden sledge. Rows of men are pulling it across the desert, and one man stands at the front of the sledge and pours water on the sand. For a long time, scholars took him for a priest. Water was poured at many ceremonies, and it seemed natural that so great an object should be moved with a blessing. Physicist Daniel Bos proposes a plainer reason: the water made the work of pulling lighter. His idea was received with some amusement, since anyone who has pushed a cart on a wet beach may feel that he knows better. Bos replies that it depends on how much water is used.
+Q Which finding, if true, would most directly support Bos's proposal?
++ A loaded sledge needed about half as much force to pull it over slightly damp sand as it needed on dry sand.
+- A loaded sledge sank so deep into soaked sand that it needed more force there than it needed on dry sand. || Đây là kinh nghiệm trên bãi biển của những người cười ông.
+- In paintings from other tombs, priests are shown pouring water in front of statues that are not being moved. || Ủng hộ cách hiểu cũ: rót nước là nghi lễ, không liên quan tới việc kéo.
+- In the painting, the man who pours the water is dressed in the same way as the men who are pulling the sledge. || Gợi ý ông ta không phải priest, nhưng chưa chứng minh nước làm việc kéo nhẹ đi.
+E Cát hơi ẩm làm lực kéo giảm một nửa: đúng điều Bos đề nghị.
+#COT H
+P Shoppers who read the label on a jar often put it back if the list of contents alarms them. Psychologist Yusuf Brandt found that people rate an invented food additive as more dangerous when its name is hard to pronounce. One might suppose that long, awkward names simply look chemical and that shoppers have learned to distrust chemicals. Brandt thinks otherwise. What is hard to say feels unfamiliar, he argues, and what feels unfamiliar feels unsafe; how chemical a name looks has nothing to do with it. His students have pointed out that the two explanations are not easy to pull apart, since nearly every name that is hard to say looks chemical as well.
+Q Which finding, if true, would most directly support Brandt's explanation over the other one?
++ After people had practiced saying the hard names until they came easily, they rated those additives as no more dangerous than the rest.
+- After people had been told that an additive was made from a plant, they rated it as safer, whether its name was hard or easy to say. || Cho thấy thông tin về nguồn gốc có tác dụng.
+- People rated additives with long names as more dangerous than additives with short ones, even if they had never studied chemistry. || Tên dài vừa khó đọc vừa trông hóa học, nên cả hai cách giải thích đều đoán được kết quả này.
+- People who had studied chemistry rated all of the additives as less dangerous than other people did, and hard names did not trouble them. || Người quen hóa chất bớt sợ: điều này nghiêng về cách giải thích kia, rằng vấn đề là ngờ vực hóa chất.
+E Mặt chữ không đổi, chỉ hết khó đọc, và nỗi sợ hết theo: Brandt đúng.
+#COT H
+P In 1707, the town of Averne forbade roofs of straw. In the forty years before the rule, fire had destroyed some part of the town eleven times; in the forty years after it, only twice. Historian Clara Voigt gives the credit to the rule. A roof of tile does not catch a spark, she writes, and by 1720 nearly every house in Averne had one. She finds the case so clear that she recommends it to her students: a danger, a rule, and a result that anyone may count. She is less interested in other changes of the same years, such as a second well in the market square and a watchman who walked about at night with a bell.
+Q Which finding, if true, would most directly weaken Voigt's explanation?
++ In a town nearby that kept its straw roofs but hired a night watchman in 1707, fires became just as rare.
+- In a town nearby that kept its straw roofs and never hired a night watchman, fires remained as common as before. || Nơi không đổi gì thì cháy vẫn nhiều. Kết quả này hợp với cả mái ngói lẫn người gác đêm, nên không làm yếu Voigt.
+- In Averne, the two fires that broke out after 1707 both began in houses that still had roofs of straw. || Ủng hộ Voigt: còn mái rơm thì còn cháy.
+- In Averne, many owners complained that tile cost more than straw and waited for years before they bought it. || Đoạn đã nói tới 1720 gần như nhà nào cũng có mái ngói.
+E Mái rơm vẫn còn mà cháy vẫn giảm nhờ người gác: khó nói quy định về mái là nguyên nhân.
+#COT H
+P The skin of certain bright little frogs of Central America carries a poison that is strong enough to kill a bird. Chemist Inés Duarte claims that the frogs do not make it themselves. They take it from the ants and mites that they eat, she says, and store it in their skin. Skeptics reply that frogs of the same species from different valleys carry different mixtures of poisons, which suggests to them that each population has inherited a recipe of its own. Duarte is not troubled by this. Valleys differ in their ants, she says, as well as in their frogs. She is now raising young frogs from several valleys in one room and feeding them all from one box.
+Q Which finding, if true, would most directly support Duarte's claim against that of the skeptics?
++ Young frogs from different valleys, fed on the same ants, came to carry the same mixture of poisons.
+- Young frogs from different valleys, fed on the same ants, came to carry the mixtures found in their own valleys. || Cùng thức ăn mà vẫn khác nhau theo quê quán: đó là công thức di truyền, đúng ý phe nghi ngờ.
+- Ants from several valleys were found to carry poisons, and birds avoided them as carefully as they avoided the frogs. || Kiến có độc thì hợp với Duarte, nhưng chưa chứng minh frogs lấy độc từ kiến.
+- Adult frogs that had been caught in one valley carried larger amounts of poison than young frogs from the same valley did. || Con lớn có nhiều hơn thì do ăn lâu hơn hay do tự làm lâu hơn đều được.
+E Ăn giống nhau thì độc giống nhau, dù quê khác nhau: độc đến từ thức ăn.
+#COT X
+P The director of a choir school has kept notes for thirty years. A pupil who sings unusually well one week and is praised, she has found, nearly always sings less well the next; a pupil who sings unusually badly and is scolded nearly always improves. She concludes that praise makes singers lazy and that scolding makes them careful. Statistician Arvid Holm has read the notes and does not question a line of them. An unusually good week, he says, is partly skill and partly luck, and luck does not come back on request; the same is true of an unusually bad one. The weeks that followed would have looked much the same, in his view, if the director had said nothing at all.
+Q Which finding, if true, would most directly support Holm's view over the director's?
++ While the director was ill and nobody was praised or scolded, very good weeks were still followed by worse ones and very bad weeks by better ones.
+- While the director was ill and nobody was praised or scolded, pupils who had sung very well went on singing well and those who had sung very badly did not improve. || Không có lời khen chê thì không có thay đổi: vậy lời khen chê mới có tác dụng, đúng ý director.
+- Pupils who were often scolded said that they practiced more than other pupils did, and over the years their singing improved more than that of the others. || Ủng hộ ý rằng scolding làm học trò cẩn thận hơn.
+- Pupils who were praised after an unusually good week sang less well the next week, whether they had been at the school for one year or for several. || Lặp lại đúng điều director đã ghi. Holm không cãi sự việc này, ông cãi nguyên nhân.
+E Không khen không chê mà mọi thứ vẫn diễn ra như cũ: lời khen chê không phải nguyên nhân.
+#COT X
+P On the walls of many caves, people of the Ice Age placed a hand against the rock and blew paint around it. In some of the outlines, parts of the fingers are missing. An older explanation is that these people had lost their fingers to frost. Archaeologist Oona Veil argues that the fingers were not missing at all but folded, and that the shapes were signs with fixed meanings, like those that some hunters use when they must not speak. The thumb, she notes, is never missing. Critics answer that this proves little, since a cold person tucks the thumb into the fist and frost would spare it too. No skeleton found near the caves is complete enough to settle the question.
+Q Which finding, if true, would most directly support Veil's argument over the older explanation?
++ The same few patterns of missing fingers appear again and again, each beside the same kind of animal, in caves that are far apart.
+- Volunteers who folded their fingers and blew paint around their hands produced outlines that look very much like those in the caves. || Chỉ cho thấy gập ngón là làm được. Người mất ngón cũng để lại hình y như vậy, nên chưa bên nào hơn.
+- Hands with missing fingers are more common in caves that were used in the coldest centuries than in caves that were used in milder ones. || Càng lạnh càng nhiều: đúng điều mà cách giải thích do frost sẽ đoán.
+- Some of the hands with missing fingers are as small as the hands of children, who would have taken part in hunts with their parents. || Bàn tay trẻ con thì gập ngón hay mất ngón đều được.
+E Cùng mẫu ngón đi với cùng con vật ở nhiều hang xa nhau: đó là ký hiệu, frost không làm được thế.
+#COT X
+P Bats find moths in the dark by crying out and listening for the echo. One kind of moth answers an approaching bat with a burst of loud clicks, and the bat usually misses. Three explanations have been offered. The clicks may startle the bat, as a sudden noise startles anyone. They may warn it that the moth tastes bad, a lesson that a bat has to learn by eating one. Biologist Ren Okada claims that they do something simpler: they drown out the echo, so that the bat cannot tell where the moth is. She has raised a number of young bats indoors on a diet of beetles, and she intends to let one of these moths into the room each night for a week.
+Q Which finding, if true, would most directly support Okada's claim over both of the other explanations?
++ The young bats missed the moths on the first night, and they missed them just as often on the last.
+- The young bats missed the moths on the first night, but they caught most of them on the last. || Ban đầu giật mình, sau quen dần: đây là điều mà cách giải thích "startle" đoán.
+- The young bats caught the moths on the first night, but they left them alone on the last. || Ăn thử rồi mới tránh: đây là điều mà cách giải thích về vị dở đoán.
+- The young bats caught beetles on the first night, and they caught just as many on the last. || Beetles không kêu clicks. Kết quả này không nói gì về moths.
+E Trượt ngay đêm đầu (chưa kịp học vị) và vẫn trượt đêm cuối (không quen dần): clicks che tiếng vọng.

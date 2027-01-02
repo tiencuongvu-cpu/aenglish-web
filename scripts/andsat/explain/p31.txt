@@ -1,0 +1,82 @@
+@p31.1 c70c19
+S Câu hỏi "why does... need people in order to survive" hỏi lý do cây không tự sống tiếp được.
+S Chi tiết trả lời: "The plant makes no seeds that will grow."
+S Vì vậy năm nào nông dân cũng phải đào củ, tách củ con và trồng lại. Họ dừng thì cây hết.
+A Đoạn chỉ nói mỗi bông có ba sợi đỏ, không nói gì tới sức nặng.
+B Hái trước bình minh là để giữ vị của saffron, không phải để cây sống được.
+D Hai tuần là thời gian hoa nở mỗi mùa thu, không phải tuổi thọ của cây.
+M Đoạn có nhiều con số và chi tiết thú vị. Chỉ giữ chi tiết trả lời đúng chữ hỏi, ở đây là "survive", không phải "picked" hay "expensive".
+@p31.2 cdf3f1
+S Tìm chữ "because": "He was called Little Chandler because...".
+S Sau đó là hai vế: thật ra chỉ thấp hơn trung bình một chút, "though", nhưng tạo cảm giác là người nhỏ bé.
+S Câu kế tiếp nói vì sao có cảm giác đó: tay nhỏ, người mảnh khảnh, giọng nhẹ, cử chỉ lịch thiệp.
+A Ý này nghe hợp, nhưng đoạn đặt biệt danh vào ngoại hình: "he gave one the idea of being a little man".
+C Ông nghĩ nhiều về cuộc gặp, nhưng không có hành vi trẻ con nào được tả. Dáng vẻ của ông lại rất chỉn chu.
+D Đoạn nói ông chỉ "slightly under the average stature", tức là gần như trung bình.
+M Câu hỏi "why" và đoạn có sẵn "because" thì đọc trọn câu đó, cả phần bị chen bởi "though". Phần chen thường chính là cái bẫy.
+@p31.3 5f4978
+S Nửa đầu đoạn: tốc độ chưa từng có, chưa tới một giờ cho hơn hai trăm kilometers.
+S Nửa sau: các hạn chế (cần ban ngày, trời quang, tốn kém), rồi điện báo "worked at night and in fog" thay thế.
+S Ý chính phải ôm cả hai nửa: nhanh, nhưng có giới hạn và bị vượt qua.
+B Họ không hiểu thật, nhưng chỉ cần chép đúng vị trí cánh tay. Tháp ngừng vì có electric telegraph.
+C Hệ thống đắt tới mức "carried little except the business of the government", không dành cho dân thường.
+D Ban đêm và sương mù là điểm yếu của chính các tháp, không phải của ngựa.
+M Main idea phải phủ được cả đầu lẫn cuối đoạn. Thử che câu cuối: nếu đáp án vẫn đúng y nguyên thì có thể nó còn thiếu.
+@p31.4 22905a
+S Ý của Mrs. Kronborg: "people talked when they felt like it, and said what they chose". Cư xử thế nào cũng vậy.
+S Ý của Thea: "public opinion could be placated", tức là có thể làm dịu lòng người.
+S Hình ảnh đàn gà nói cùng điều đó: cứ kêu cục cục cho giống thì sẽ được coi là một con trong bầy. Cô tin vào việc chiều theo.
+A Bà không nói gossip vô hại. Bà chỉ tin rằng không ngăn được, "no matter how the minister's family conducted themselves".
+B Không ai trong đoạn bàn chuyện đáng hay không đáng.
+C Bà không định đáp lại ai. Bà còn giấu ý nghĩ của mình với các con.
+M So hai nhân vật: tìm câu nói về từng người rồi viết mỗi bên một chữ. Ở đây: mẹ "vô ích", con "có ích". Đáp án phải khớp cả hai bên.
+@p31.5 40f1af
+S Dữ kiện gốc: coral chỉ sống ở nước nông. Vậy mỗi lớp coral trong mũi khoan từng nằm gần mặt nước.
+S Mũi khoan qua khoảng mười bốn trăm meters coral mới tới đá núi lửa. Lớp dưới cùng giờ nằm rất sâu.
+S Chỉ có một cách hiểu: đá chìm dần và coral mọc lên kịp, đúng như Darwin "proposed".
+A Ngược chiều. Theo Darwin, ngọn núi chìm xuống, và đá núi lửa nằm sâu mười bốn trăm meters.
+C Mũi khoan đo bề dày của coral, không cho biết reef ngừng lớn hay chưa.
+D Coral "can grow only in shallow water", nên không thể bắt đầu từ đáy sâu không có ánh sáng.
+M Câu hỏi "what did X show" cần ghép kết quả đo với dữ kiện ở đầu đoạn. Con số một mình chưa nói gì; con số cộng với "only in shallow water" mới nói.
+@p31.6 7b4d82
+S Chuỗi sự việc: mỗi nơi một giờ, tàu hỏa làm việc đó thành phiền, các công ty tự đặt múi giờ, ba mươi lăm năm sau mới có luật.
+S Chi tiết được nhấn: "They had asked no government for permission".
+S Vậy ý chính là nhu cầu thực tế đi trước, luật theo sau.
+B Chỉ "some towns" chống, và rồi ai cũng theo: đến 1918 người ta quên cả giờ cũ.
+C Di chuyển nhanh làm người ta nhận ra các giờ lệch nhau và bỏ giờ mặt trời, không phải đo nó kỹ hơn.
+D Thứ tự bị đảo. Công ty đường sắt tự chia múi giờ năm 1883, còn Congress chỉ làm luật năm 1918.
+M Đoạn kể theo thời gian thì kiểm tra ai làm trước, ai làm sau. Đáp án sai hay dùng đủ nhân vật nhưng đảo thứ tự nhân quả.
+@p31.7 f1591e
+S Câu đầu nêu chủ đề: "strong feelings about the various railway termini".
+S Câu hai giải thích: nhà ga là "our gates to the glorious and the unknown". Giá trị của chúng nằm ở nơi chúng dẫn tới.
+S Bốn ví dụ tiếp theo, mỗi ga là một vùng đất. Câu cuối quay lại cảm xúc: "fear and love".
+S Ghép lại: yêu nhà ga vì những miền đất phía sau nó.
+A Chỉ có một tiếng "alas!" cho lúc trở về. Phần lớn đoạn nói về háo hức: "adventure and sunshine".
+B Ngược lại. Người có tình cảm mạnh chính là "others who have lived long in a great capital".
+C Cornwall "is latent" ở Paddington theo nghĩa tưởng tượng: từ đó đi tới Cornwall. Đoạn không nói về kiểu xây.
+M Gặp đoạn văn nhiều tên riêng lạ, bỏ hết tên đi và hỏi chúng cùng làm một việc gì. Ở đây mỗi tên ga đều đi với một nơi xa.
+@p31.8 5d138b
+S Theo định nghĩa, cái trụ luôn nặng đúng một kilogram, dù nó có mòn đi.
+S So với bản sao thì lệch năm mươi phần triệu gram. Trụ không được phép sai, nên phần lệch phải tính cho bên kia.
+S "Strictly speaking" cho biết câu này là hệ quả của cách định nghĩa, không phải sự thật vật lý.
+S Câu sau nói luôn lỗi nằm ở đâu: dùng làm chuẩn "a thing to which something might happen".
+A Không ai tin như vậy. Đó là hệ quả buồn cười của định nghĩa, được đánh dấu bằng "strictly speaking".
+B Hiểu câu này theo nghĩa đen. Tác giả nói "Common sense says" rằng cái trụ nhẹ đi, chứ vũ trụ không nặng lên thật.
+D Đoạn cho thấy chính vật trong hầm có lẽ đã hao đi. Không có so sánh nào về tốc độ thay đổi.
+M Gặp một câu nghe vô lý, tìm chữ báo giọng điệu quanh nó ("strictly speaking", "by definition", "common sense says"). Tác giả đang chỉ ra hậu quả của một quy ước.
+@p31.9 08e47f
+S Hai lỗi được nêu: tin rằng làng đầy bạo lực, và (tinh vi hơn) bỏ tài liệu đi.
+S Lý do không nên bỏ: nhân chứng kể kèm việc mình đang làm, và "has no motive to lie" về những việc đó.
+S Hai câu cuối chốt bằng đối xứng: điều tòa muốn biết thì mờ, điều tòa không hỏi thì còn nguyên.
+A Đây mới là bước đầu. Tác giả nói gạt tài liệu đi vì lý do ấy là "a subtler mistake".
+B Chuyện không nói dối chỉ áp dụng cho các việc vặt kể kèm. Về cú đánh, tài liệu "usually leave in doubt".
+D Ngược với kết luận. Tác giả cho rằng đời thường nằm ngay trong những chi tiết bên lề.
+M "It would be a mistake... It would be a subtler mistake..." báo rằng cả hai ý đó đều không phải của tác giả. Ý chính nằm ở phần giải thích vì sao lỗi thứ hai là lỗi.
+@p31.10 410e25
+S Ông chê người đi bộ thời nay "faint-hearted": chiều nào cũng quay về lò sưởi cũ.
+S Câu then chốt: "We should go forth on the shortest walk... in the spirit of undying adventure, never to return". Quãng ngắn cũng được, tinh thần mới là chính.
+S Câu cuối phóng đại điều kiện: trả nợ, viết di chúc, chia tay mọi người, rồi mới "ready for a walk". Ý là sẵn sàng bỏ lại tất cả.
+B Thoreau nói tinh thần ấy cần có cả ở "the shortest walk". Điều ông đòi là thái độ, không phải phải đi xa.
+C Ông nói "ready to leave" gia đình, tức là có gia đình mà sẵn lòng rời đi, chứ không phải không có.
+D Ông trách lòng can đảm ("faint-hearted"), không trách thiếu thời gian.
+M Văn cũ hay phóng đại để nói một thái độ. Đừng biến lời phóng đại thành quy định theo nghĩa đen; hỏi xem nó đòi tinh thần gì.

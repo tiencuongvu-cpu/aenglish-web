@@ -1,0 +1,438 @@
+#COQ E
+P Hikers often ask the tourist office in the town of Tarn when they ought to come. The office answers by showing them how much rain falls in four different months, and it adds that the paths are pleasant only when the ground is dry. Anyone who wants the driest of these four months should therefore come in ______
+T Average Rainfall in Tarn (millimeters)
+G bar read
+R Month|Rainfall
+R January|80
+R April|40
+R July|10
+R October|60
+Q Which choice most effectively uses data from the graph to complete the text?
++ July, when only about 10 millimeters of rain fall.
+- April, when only about 40 millimeters of rain fall. || Đọc đúng cột April, nhưng đó chưa phải cột thấp nhất.
+- January, when about 80 millimeters of rain fall. || Đây là cột cao nhất, tức tháng ướt nhất.
+- October, when only about 10 millimeters of rain fall. || Con số 10 thuộc về July, còn cột October cao tới khoảng 60.
+E "Driest" = cột thấp nhất: July, khoảng 10 millimeters.
+#COQ E
+P A town paid for a term of swimming lessons at three of its schools. At the end of the term, a teacher counted the children in each school who were able to swim twenty-five meters and compared the numbers with those from before the lessons. All three schools had improved, she reported, but the lessons had clearly made the greatest difference at one of them: ______
+T Children Able to Swim 25 Meters
+G bar read
+R School|Before lessons|After lessons
+R Ash|20|60
+R Birch|30|40
+R Cedar|50|60
+Q Which choice most effectively uses data from the graph to complete the text?
++ Ash School, where the number rose from about 20 to about 60.
+- Cedar School, where the number rose from about 50 to about 60. || Số đọc đúng, nhưng mức tăng chỉ khoảng 10 em.
+- Birch School, where the number rose from about 20 to about 60. || Cặp số 20 và 60 là của Ash, không phải Birch.
+- Cedar School, where about 50 children could swim before the lessons. || Chỉ nói tình hình trước khi học. Không có số sau thì không thể biết lessons "made the greatest difference" ở đâu.
+E Ash tăng khoảng 40 em; Birch và Cedar chỉ tăng khoảng 10.
+#COQ E
+P Two candles of the same kind were lit at the same moment. One stood in a room where the air was still, and the other stood beside an open window. A student measured their heights every hour. He had expected the moving air to keep the second candle cool and make it last longer. In fact, the candle in the draft burned down much faster: after three hours, ______
+T Height of Two Candles (centimeters)
+G line read
+R Hours|Still air|Draft
+R 0|20|20
+R 1|17.5|15
+R 2|15|10
+R 3|12.5|5
+Q Which choice most effectively uses data from the graph to complete the text?
++ it was about 5 centimeters tall, while the other was still over 10.
+- it was still taller than 10 centimeters, while the other was about 5. || Hai đường bị đổi chỗ cho nhau. Đường nét đứt (Draft) mới là đường xuống tới 5; nhìn chú thích dưới hình để không nhầm.
+- it was about 20 centimeters tall, and so was the other candle. || Đó là chiều cao lúc vừa thắp, ở mốc 0 giờ.
+- it was about 10 centimeters tall, while the other was about 15. || Hai số này nằm ở mốc 2 giờ. Đọc đúng đường nhưng sai cột thời gian.
+E Mốc 3 giờ: nến ở chỗ gió còn khoảng 5, nến kia còn hơn 10.
+#COQ E
+P For years, a woman fed the birds in her garden with a mixture of four kinds of seed. The mixture was expensive, and much of it was left on the ground. Last spring, she put each kind in a dish of its own and counted the birds that came. She has decided to buy only the two kinds that drew the most birds: ______
+T Birds Visiting Each Dish per Hour
+G bar read
+R Seed|Birds
+R Oats|5
+R Sunflower|45
+R Corn|10
+R Millet|20
+Q Which choice most effectively uses data from the graph to complete the text?
++ sunflower seeds, which drew about 45 an hour, and millet, which drew about 20.
+- sunflower seeds, which drew about 45 an hour, and corn, which drew about 20. || Nửa đầu đúng, nhưng cột corn chỉ khoảng 10.
+- millet, which drew about 20 an hour, and corn, which drew about 10. || Hai loại đứng thứ nhì và thứ ba. Câu này bỏ sót sunflower, cột cao nhất đồ thị.
+- corn, which drew about 10 an hour, and oats, which drew about 5. || Đây là hai loại ít chim nhất, đúng những loại mà bà nên thôi mua.
+E Hai cột cao nhất: sunflower (khoảng 45) và millet (khoảng 20).
+#COQ E
+P Hens lay fewer eggs in winter. Many people suppose that the cold is to blame. A farmer suspected that it was the short days, and she kept three groups of ten hens in equally warm barns with lamps that burned for different numbers of hours. Her results agree with her idea, for hens laid more eggs when they had more light: ______
+T Eggs Laid per Week by Ten Hens
+G bar read
+R Hours of light|Eggs
+R 8 hours|15
+R 12 hours|25
+R 16 hours|35
+Q Which choice most effectively uses data from the graph to complete the text?
++ about 15 a week with 8 hours of light but about 35 with 16 hours.
+- about 35 a week with 8 hours of light but about 15 with 16 hours. || Hai cột bị đổi chỗ. Nếu đúng như vậy thì càng nhiều ánh sáng càng ít trứng, ngược với "laid more eggs when they had more light".
+- about 25 a week with 12 hours of light in an equally warm barn. || Số đúng nhưng chỉ có một nhóm. Muốn cho thấy "more" thì phải đặt ít nhất hai nhóm cạnh nhau.
+- about 15 a week with 8 hours of light and the same with 12 hours. || Cột 12 giờ cao khoảng 25, không bằng cột 8 giờ.
+E Nhiều ánh sáng hơn thì nhiều trứng hơn: 8 giờ khoảng 15, 16 giờ khoảng 35.
+#COQ E
+P A small beach has enough money to pay lifeguards for only part of the summer. The town has agreed that there must be lifeguards in any month in which more than 500 people come on an average day. To find out which months these are, the mayor looked at the numbers from last year. She has asked the lifeguards to work in ______
+T Average Number of Visitors per Day
+G line read
+R Month|Visitors
+R May|200
+R June|400
+R July|900
+R August|800
+R September|300
+Q Which choice most effectively uses data from the graph to complete the text?
++ July and August, the only months with more than 500 visitors a day.
+- June and July, the only months with more than 500 visitors a day. || Điểm June nằm ở vạch 400, dưới mức 500. Đường đi từ June lên July có cắt mức 500, nhưng đó là đoạn nối chứ không phải số liệu của June.
+- July only, since it had more visitors a day than any other month. || July đúng là cao nhất, nhưng luật là hơn 500 chứ không phải cao nhất.
+- June, July, and August, when more than 200 visitors came each day. || Dùng sai mốc. Town đặt ra 500, và June chỉ khoảng 400.
+E Trên 500: July (khoảng 900) và August (khoảng 800).
+#COQ E
+P At one school, cooks used to fill every plate in the same way. Last year, the school began to let the children serve themselves. The head cook had weighed the food that was left on the plates each day before the change, and she weighed it again afterward. For most kinds of food, nothing was different. The only waste that had become smaller was that of ______
+T Food Left on Plates per Day (kilograms)
+G bar read
+R Food|Before|After
+R Vegetables|30|15
+R Rice|20|20
+R Fruit|10|10
+Q Which choice most effectively uses data from the graph to complete the text?
++ vegetables, of which about 15 kilograms were left, down from about 30.
+- vegetables, of which about 30 kilograms were left, up from about 15. || Đúng món nhưng đảo thứ tự trước và sau. "Up from" nói lãng phí tăng, trong khi đoạn nói "had become smaller".
+- fruit, of which about 10 kilograms were left, less than of any other food. || Fruit ít nhất thật, nhưng hai cột của nó bằng nhau.
+- rice, of which about 20 kilograms were left, down from about 30. || Hai cột rice đều ở vạch 20. Số 30 là của vegetables lúc trước.
+E Chỉ vegetables giảm: từ khoảng 30 xuống khoảng 15 kilograms.
+#COQ M
+P Before there were refrigerators, many families kept apples, potatoes, and milk in a cellar dug into the ground. A cellar is not especially cold, and visitors to old farmhouses are sometimes surprised to learn that it could keep food at all. What made it useful, a guide explains, was that its temperature changed so little. At one farm, over four months of the year, the temperature in the cellar ______
+T Temperature at One Farm (degrees Celsius)
+G line read
+R Month|Outside|In the cellar
+R January|0|10
+R April|10|10
+R July|25|15
+R October|10|10
+Q Which choice most effectively uses data from the graph to complete the text?
++ stayed between about 10 and 15 degrees, while outside it ranged from about 0 to 25.
+- was about 10 degrees in April and in October, exactly as it was outside. || Hai điểm này đúng, nhưng chúng cho thấy cellar giống bên ngoài.
+- rose to about 15 degrees in July, when it was higher than in any other month. || Nói về tháng cellar ấm nhất, tức là nhấn vào chỗ nó có thay đổi.
+- ranged from about 0 to 25 degrees, while outside it stayed between about 10 and 15. || Hai đường bị đổi tên. Đường lên tới 25 và xuống tới 0 là nhiệt độ ngoài trời.
+E Cellar dao động khoảng 5 độ, ngoài trời khoảng 25 độ.
+#COQ M
+P When people in Harrow Vale began to write e-mails, it was widely expected that the village post office would have nothing left to do and would close. It is still open. What its two clerks carry to the door has changed, though. In 2010, a clerk on his rounds delivered mainly letters. In 2020, however, the office ______
+T Items Handled per Month at Harrow Vale Post Office (hundreds)
+G line read
+R Year|Letters|Parcels
+R 2000|80|10
+R 2010|50|20
+R 2020|20|50
+Q Which choice most effectively uses data from the graph to complete the text?
++ handled about 5,000 parcels a month and about 2,000 letters, the reverse of the numbers for 2010.
+- handled about 50 parcels a month and about 20 letters, the reverse of the numbers for 2010. || Quên đơn vị "(hundreds)" trên tiêu đề. Điểm 50 trên đồ thị nghĩa là 5.000 bưu kiện.
+- handled about 2,000 letters a month, a quarter of the number that it had handled in 2000. || Số đúng (2.000 so với 8.000), nhưng chỉ nói thư giảm.
+- handled about 5,000 letters a month and about 2,000 parcels, the reverse of the numbers for 2000. || Đó là số của năm 2010, và cũng không phải đảo ngược của năm 2000.
+E 2020: khoảng 5.000 parcels, 2.000 letters; 2010 thì ngược lại. Nhớ đơn vị hundreds.
+#COQ M
+P Gardeners disagree about the best time of day to water tomatoes. Those who water in the evening say that less water is lost to the sun. Those who water in the morning say that it makes no difference. Agronomist Pilar Quesada suspects that both are right, and that the answer depends on how quickly water drains away through the soil. In her trial, ______
+T Tomatoes Harvested per Plant (kilograms)
+G bar read
+R Soil|Watered in the morning|Watered in the evening
+R Sand (drains fast)|6|10
+R Clay (drains slowly)|9|9
+Q Which choice most effectively uses data from the graph to complete the text?
++ evening watering added about 4 kilograms per plant in sand but made no difference in clay.
+- evening watering gave about 10 kilograms per plant in sand, the largest harvest in the trial. || Số đúng, nhưng chỉ ủng hộ phe tưới buổi tối.
+- plants in clay gave about 9 kilograms each, whether they were watered in the morning or evening. || Chỉ chứng minh phe buổi sáng đúng. Thiếu một nửa: ở đất cát thì giờ tưới có ảnh hưởng.
+- plants watered in the morning gave about 3 kilograms more in clay than they gave in sand. || Phép trừ đúng (9 trừ 6), nhưng so hai loại đất với nhau chứ không so sáng với tối.
+E Cát: tối hơn sáng khoảng 4 kg. Đất sét: bằng nhau. Đủ hai nửa của "both are right".
+#COQ M
+P In 2005, the island of Skarn got most of its electricity from a single power station that burned coal. Wind turbines were added a few at a time. At first they did little more than supply new houses, and the old station went on as before. Engineer Tor Hovland tells visitors that the retreat from coal was not steady: it began slowly and then picked up speed. As evidence, he points out that ______
+T Sources of Electricity on Skarn (percent)
+G line read
+R Year|Coal|Wind
+R 2005|70|10
+R 2010|60|20
+R 2015|40|30
+R 2020|20|50
+Q Which choice most effectively uses data from the graph to complete the text?
++ coal's share fell by about 10 points in the first five years but by about 20 in each five years after that.
+- coal's share fell from about 70 percent in 2005 to about 20 percent in 2020, a drop of about 50 points. || Tổng mức giảm đúng, nhưng chỉ lấy điểm đầu và điểm cuối thì không thấy tốc độ thay đổi giữa chừng.
+- wind's share rose by about 10 points in the first five years and by about 20 in the last five years. || Số đúng và cũng cho thấy tăng tốc, nhưng là của wind.
+- coal's share was still about twice as large as wind's in 2015 but was smaller than wind's by 2020. || Năm 2015 là khoảng 40 so với 30, không phải gấp đôi.
+E Coal giảm khoảng 10 điểm, rồi 20, rồi 20: đúng nghĩa "picked up speed".
+#COQ M
+P Male fireflies flash in order to be seen, and a bright lamp can drown out their signals. A village that wanted to protect its fireflies asked how far apart its new streetlights ought to be. Ecologist Mina Sato counted the insects at four distances from a single lamp. She concluded that the lamp does harm, but that beyond about 50 meters the harm is slight, because ______
+T Fireflies Counted per Hour
+G bar read
+R Distance from lamp|Fireflies
+R 5 m|10
+R 20 m|25
+R 50 m|40
+R 100 m|45
+Q Which choice most effectively uses data from the graph to complete the text?
++ the count rose by about 30 between 5 and 50 meters but by only about 5 between 50 and 100.
+- the count was about 45 at 100 meters, higher than it was at any of the other three distances. || Đúng, nhưng chỉ cho thấy càng xa càng nhiều.
+- the count rose by about 15 between 5 and 20 meters and by about 15 more between 20 and 50. || Số đúng, chứng minh đèn có hại khi ở gần.
+- the count rose by about 5 between 5 and 50 meters but by about 30 between 50 and 100. || Hai mức tăng bị đổi chỗ. Nếu đúng thế thì ngoài 50 mét hại vẫn còn rất lớn.
+E Trong 50 mét tăng khoảng 30 con, ngoài 50 mét chỉ tăng khoảng 5.
+#COQ M
+P Teachers often ask young children to tell a story about a picture. Education researcher Delphine Marchand tried giving some children a pair of hand puppets instead and letting the puppets do the talking. Nearly every child said more. The puppets, she argues, are especially useful with the youngest children, who may be too shy to speak in their own voices. In her study, ______
+T Average Number of Words in a Child's Story
+G bar read
+R Age|With a picture|With puppets
+R 4 years|40|70
+R 6 years|80|90
+Q Which choice most effectively uses data from the graph to complete the text?
++ puppets added about 30 words to the stories of four-year-olds but only about 10 to those of six-year-olds.
+- six-year-olds used about 90 words with puppets, more than four-year-olds used with either method. || Đúng, nhưng chỉ cho thấy trẻ lớn nói nhiều hơn, điều ai cũng đoán được.
+- four-year-olds used about 70 words with puppets, which was fewer than six-year-olds used with a picture. || So trẻ nhỏ với trẻ lớn bằng hai cách kể khác nhau.
+- puppets added about 10 words to the stories of four-year-olds but about 30 to those of six-year-olds. || Hai mức tăng bị gán nhầm nhóm. Nếu đúng thế thì puppets lại có ích hơn với trẻ lớn.
+E Nhóm 4 tuổi thêm khoảng 30 từ, nhóm 6 tuổi chỉ thêm khoảng 10.
+#COQ M
+P The power station at Glen Orrin has two lakes, one high on a hill and one at its foot. At certain times water is let down from the upper lake to turn the turbines, and at other times it is pumped back up. Visitors who see the upper lake nearly empty often suppose that the water has been used up. Guides use a graph to show them that none of it has been lost: ______
+T Depth of the Two Lakes (meters)
+G line read
+R Month|Upper lake|Lower lake
+R March|10|2
+R June|8|4
+R September|4|8
+R December|2|10
+Q Which choice most effectively uses data from the graph to complete the text?
++ between March and December, the upper lake fell by about 8 meters and the lower one rose by about 8.
+- in December, the lower lake was about 8 meters deeper than the upper one, which was nearly empty. || Phép trừ đúng, nhưng chỉ tả một thời điểm.
+- between March and December, the upper lake fell from about 10 meters to about 2, its lowest level. || Đây chính là điều làm khách lo lắng. Nếu chỉ nói hồ trên cạn thì càng giống như nước đã mất.
+- between June and September, the upper lake fell by about 4 meters, more than in the other periods. || Số đúng nhưng nói hồ trên cạn nhanh nhất khi nào.
+E Hồ trên giảm khoảng 8 mét, hồ dưới tăng khoảng 8 mét.
+#COQ M
+P A student at a music school believed that the longer a pianist practices on the day before a concert, the fewer mistakes the pianist will make on the stage. To test this, she asked pianists of about the same ability how long they had practiced on the day before and then counted their mistakes. Her teacher looked at the results and told her that she would have to change her hypothesis.
+T Average Number of Mistakes in the Concert
+G bar read
+R Practice the day before|Mistakes
+R 1 hour|10
+R 2 hours|6
+R 3 hours|4
+R 4 hours|8
+Q Which choice best describes data from the graph that weaken the student's hypothesis?
++ Pianists who practiced for four hours made about 8 mistakes, more than those who practiced for two or three.
+- Pianists who practiced for three hours made about 4 mistakes, fewer than those who practiced for one or two. || Số đúng, nhưng lại ủng hộ giả thuyết: tập lâu hơn, sai ít hơn.
+- Pianists who practiced for one hour made about 10 mistakes, more than those in any other group. || Cũng ủng hộ giả thuyết, vì nhóm tập ít nhất sai nhiều nhất.
+- Pianists who practiced for four hours made about 4 mistakes, half as many as those who practiced for three. || Hai cột 3 hours và 4 hours bị đọc ngược.
+E Tập 4 giờ sai khoảng 8 lỗi, nhiều hơn 2 giờ (6) và 3 giờ (4).
+#COQ H
+P Salmon swim up rivers from the sea to lay their eggs, and a dam can stop them. In 2012, the old dam on the Elder River was taken down. Salmon have since come back in large numbers, and those who had paid for the work were quick to take the credit. A fisherman objected that the ocean had been unusually rich in food in those years and that salmon must have been doing well everywhere, dam or no dam. Ecologist Ruth Ferreira answers him with a graph that also shows the nearby Ash River, where a dam still stands: ______
+T Salmon Returning to Two Rivers (thousands)
+G line read
+R Year|Elder River|Ash River
+R 2008|30|50
+R 2012|20|40
+R 2016|40|30
+R 2020|70|20
+Q Which choice most effectively uses data from the graph to complete the text?
++ after 2012, returns to the Elder rose by about 50 thousand, while returns to the Ash went on falling.
+- in 2020, about 70 thousand salmon returned to the Elder, more than twice as many as had returned there in 2008. || Số đúng, nhưng chỉ nói về sông Elder. Người đánh cá không phủ nhận Elder có nhiều cá; ông nói cá ở đâu cũng nhiều.
+- between 2008 and 2012, before the dam was taken down, the number returning to each of the rivers fell by about 10 thousand. || Đúng, và hữu ích để thấy hai sông từng giống nhau.
+- in 2012, when the dam was taken down, about twice as many salmon returned to the Ash as returned to the Elder. || Đúng (40 so với 20), nhưng chỉ là điểm xuất phát.
+E Cùng thời gian, sông bỏ đập tăng khoảng 50 nghìn, sông còn đập vẫn giảm: lời giải thích "biển tốt" không đủ.
+#COQ H
+P A charity that had always asked for money in a short, plain letter tried enclosing a story about one family. The director wanted to send the story to everyone on the list. Her assistant, who had divided the results into three groups, advised against the expense. A story, he said, neither hurries the faithful nor converts the indifferent. What it does is to wake a habit that has gone to sleep: ______
+T People Who Gave Money (percent)
+G bar read
+R Group|Plain letter|Letter with story
+R Gave last year|50|50
+R Gave in the past, then stopped|20|40
+R Never gave|10|10
+Q Which choice most effectively uses data from the graph to complete the text?
++ with the story, the share who gave doubled to about 40 percent among former givers and did not change in the other groups.
+- with the story, the share who gave was about 50 percent among last year's givers, higher than it was in the other groups. || Số đúng, nhưng nhóm này vốn đã 50 percent với thư thường.
+- with the story, about 10 percent of those who had never given sent money, the same share as with the plain letter. || Đúng, và khớp với "nor converts the indifferent", nhưng mới là một mảnh.
+- with the story, the share who gave was higher than with the plain letter in two of the three groups of people. || Sai số liệu: chỉ có một nhóm tăng, nhóm giữa.
+E Chỉ nhóm từng cho rồi thôi tăng gấp đôi; hai nhóm kia đứng yên.
+#COQ H
+P The sailing boats Tern and Gull left the harbor together. For an hour the Tern was far ahead, and yet by the third hour the two were side by side. People on the shore praised the crew of the Gull for its brilliant chase. The captain of the Gull, an honest woman, would not accept the compliment. Her boat had done nothing special, she said. The Tern had run into a patch of calm air and had given its lead away, for ______
+T Distance from the Harbor (kilometers)
+G line read
+R Hours|Tern|Gull
+R 0|0|0
+R 1|20|10
+R 2|25|20
+R 3|30|30
+R 4|50|40
+Q Which choice most effectively uses data from the graph to complete the text?
++ between hours 1 and 3, the Gull kept its pace of 10 kilometers an hour, while the Tern went only about 10 in all.
+- after three hours, both boats were about 30 kilometers from the harbor, though the Tern had been about 10 ahead after one. || Đúng, nhưng chỉ kể lại điều đám đông đã thấy.
+- in the fourth hour, the Tern went about 20 kilometers, twice as far as the Gull went, and it was soon in the lead again. || Số đúng nhưng xảy ra sau khi hai thuyền gặp nhau.
+- from the first hour to the third, the Gull went about 20 kilometers, which was about twice as far as the Tern went. || Số đúng, và dễ chọn, nhưng nghe như Gull đua giỏi, đúng lời khen mà bà từ chối.
+E Gull đều đặn 10 km mỗi giờ; Tern hai giờ chỉ đi được khoảng 10 km.
+#COQ H
+P A county had enough money to rebuild one of its three main roads. Coast Road has more crashes than either of the others, and the local newspaper demanded that the work be done there. Engineer Callum Reyes disagreed. Coast Road has many crashes because it has many cars, he wrote. The road on which a driver runs the greatest risk on any one trip is a different one, as anybody can see from the fact that ______
+T Crashes and Traffic on Three Roads
+G bar read
+R Road|Crashes per year|Vehicles per day (thousands)
+R Coast Road|40|80
+R Mill Road|30|20
+R North Road|10|20
+Q Which choice most effectively uses data from the graph to complete the text?
++ Mill Road has about three-quarters as many crashes as Coast Road but only about a quarter as many vehicles.
+- Mill Road has about three times as many crashes as North Road and carries about the same number of vehicles. || Số đúng, và cho thấy Mill nguy hiểm hơn North.
+- Coast Road has about 40 crashes a year and carries about 80 thousand vehicles a day, more than both others together. || Đúng là Coast đông xe nhất, nhưng dừng ở đó thì chưa biết con đường nào nguy hiểm hơn cho một chuyến đi.
+- North Road has about a quarter as many crashes as Coast Road and about a quarter as many vehicles each day. || Số đúng, nhưng nghĩa là hai đường nguy hiểm ngang nhau.
+E Mill: 30 vụ trên 20 nghìn xe; Coast: 40 vụ trên 80 nghìn xe. Rủi ro mỗi chuyến cao nhất ở Mill.
+#COQ H
+P After a day of heavy rain, people in the river town of Sabe expect mosquitoes the next morning, and when none come they say that the old belief is false. Entomologist Joana Prates thinks that the belief is sound and that only the calendar is wrong. Mosquitoes lay eggs in the pools that rain leaves behind, she explains, but the young need about two weeks to grow wings. In her traps, ______
+T Rain and Mosquitoes in Sabe
+G line read
+R Week|Rain (millimeters)|Mosquitoes per trap
+R Week 1|10|10
+R Week 2|50|10
+R Week 3|20|20
+R Week 4|10|50
+R Week 5|10|20
+Q Which choice most effectively uses data from the graph to complete the text?
++ the number of mosquitoes reached its peak of about 50 in week 4, two weeks after the week with the most rain.
+- there were only about 10 mosquitoes in week 2, no more than in week 1, although that week had the most rain. || Số đúng, nhưng chỉ xác nhận điều dân làng thấy: mưa xong không có muỗi ngay.
+- the number of mosquitoes fell from about 50 in week 4 to about 20 in week 5, though the rain did not change. || Đúng, nhưng nói về lúc muỗi giảm. Giả thuyết nói về lúc chúng xuất hiện sau mưa.
+- both the rain, in millimeters, and the number of mosquitoes per trap were about 50 in their highest weeks. || Hai đỉnh cùng cao 50 chỉ là trùng số, vì một bên là millimeters, một bên là con.
+E Đỉnh mưa tuần 2, đỉnh muỗi tuần 4: cách đúng hai tuần như lời giải thích.
+#COQ H
+P In March, the Royal Theater raised the price of its tickets, and in April it sold far fewer of them. The manager announced that the higher price had driven people away and promised to lower it. Before he did so, his accountant asked two other theaters in the city for their numbers. Neither of them had changed its prices. She showed the manager a graph and suggested that he look for another explanation.
+T Tickets Sold at Three Theaters (thousands)
+G bar read
+R Theater|February|April
+R Royal|80|60
+R Grand|70|50
+R Park|60|40
+Q Which choice best describes data from the graph that weaken the manager's explanation?
++ Sales also fell by about 20 thousand tickets at the Grand and at the Park between February and April.
+- Sales at the Royal fell by about 20 thousand tickets, from about 80 thousand to about 60, between February and April. || Đây chính là sự việc mà manager dựa vào.
+- In April, even after the price had gone up, the Royal still sold more tickets than the Grand or the Park did. || Đúng, và nghe như giá cao không sao. Nhưng Royal vốn đã bán nhiều hơn từ February, nên điều này không nói gì về mức giảm.
+- In February, before the price had gone up, the Royal sold about 20 thousand more tickets than the Park did. || Số đúng nhưng là chuyện trước khi tăng giá.
+E Hai rạp không tăng giá cũng giảm khoảng 20 nghìn vé, nên khó đổ cho giá.
+#COQ H
+P Lizards cannot warm their own blood. They run fastest at a certain temperature and more slowly when it is either cooler or warmer. Since climates are changing, biologist Edson Vila wanted to know whether a few degrees in one direction matter as much as a few in the other. For the forest lizard, which already lives close to its best temperature, he believes that they do not: a little extra heat is far more dangerous than a little cold. His measurements show that ______
+T Running Speed of Two Lizards (centimeters per second)
+G line read
+R Temperature|Forest lizard|Desert lizard
+R 15°C|20|0
+R 20°C|30|10
+R 25°C|40|20
+R 30°C|10|30
+R 35°C|0|40
+Q Which choice most effectively uses data from the graph to complete the text?
++ the forest lizard was about 30 centimeters per second slower at 30 degrees than at 25 but only about 10 slower at 20.
+- the forest lizard ran at about 40 centimeters per second at 25 degrees, faster than it ran at any other temperature. || Đúng, và cần để biết nhiệt độ tốt nhất là 25, nhưng chưa so nóng với lạnh.
+- at 30 degrees, the forest lizard ran about 20 centimeters per second more slowly than the desert lizard did. || Số đúng, nhưng so hai loài. Câu hỏi của Vila là về một loài, lệch về hai phía.
+- the forest lizard was about 30 centimeters per second slower at 20 degrees than at 25 but only about 10 slower at 30. || Hai phía bị đảo. Nếu đúng như vậy thì lạnh mới nguy hiểm hơn, ngược với điều ông tin.
+E Từ 25 độ: thêm 5 độ mất khoảng 30, bớt 5 độ chỉ mất khoảng 10.
+#COQ H
+P The people of Port Selby remember the 1830s as the time when their harbor died. Farmers inland had begun to send their grain to the city by canal, and the grain ships stopped coming. Historian Agnes Loy has counted the ships in the harbor's record books. The grain trade did collapse, she finds, but a collapse of one trade is not the death of a port. The harbor was as busy in 1840 as it had been in 1820, since ______
+T Ships Entering Port Selby, by Cargo
+G bar read
+R Cargo|1820|1840
+R Grain|50|20
+R Wool|10|40
+R Timber|20|20
+Q Which choice most effectively uses data from the graph to complete the text?
++ the number of wool ships rose by about 30, as many as had been lost from the grain trade, and timber did not change.
+- the number of wool ships rose from about 10 to about 40, so that wool had become the harbor's most common cargo. || Số đúng, nhưng hàng nào đứng đầu không cho biết tổng có giữ nguyên hay không.
+- the number of grain ships fell from about 50 to about 20, while about 20 timber ships came in each of the two years. || Đúng, nhưng một giảm, một đứng yên thì tổng phải giảm.
+- the number of timber ships was the same in both years, and more wool ships than timber ships came in 1840. || Hai điều đều đúng mà không nhắc gì tới grain.
+E Wool thêm 30 bù cho grain mất 30, timber đứng yên: tổng vẫn khoảng 80.
+#COQ X
+P Some tropical trees have fruit that is red, some have fruit that is pale, and in either group there are some whose fruit has a strong scent. Ecologist Ada Nwosu set out dishes of all four kinds. That birds go to red fruit, whatever it smells like, was already well known and nobody disputes it. Her claim about bats is more controversial. It is not merely that scent attracts them, she says, but that color means nothing to them at all. In support of this further claim, she notes that ______
+T Visits per Night to Four Kinds of Fruit
+G bar read
+R Fruit|Birds|Bats
+R Red, no scent|40|5
+R Red, scented|40|30
+R Pale, no scent|10|5
+R Pale, scented|10|30
+Q Which choice most effectively uses data from the graph to complete the text?
++ bats made about 30 visits to scented fruit whether it was red or pale and about 5 to unscented fruit of either color.
+- bats made about 30 visits to red fruit that was scented but only about 5 visits to red fruit that had no scent. || Số đúng, nhưng chỉ cho thấy mùi hút dơi, phần mà bà gọi là "merely".
+- birds made about 40 visits to red fruit whether it was scented or not and only about 10 to pale fruit of either kind. || Cấu trúc câu rất giống đáp án đúng, nhưng là chuyện của chim, điều "nobody disputes".
+- bats made about 30 visits to pale fruit that was scented, while birds made only about 10 visits to fruit of that kind. || So dơi với chim trên cùng một loại quả. Muốn biết màu có ý nghĩa với dơi hay không phải so dơi với dơi, quả đỏ với quả nhạt.
+E Giữ nguyên mùi, đổi màu: số lượt của dơi không đổi (30 và 30, 5 và 5).
+#COQ X
+P In 2018, the town of Marle opened after-school reading clubs. Two years later, officials were able to announce a clear gain in reading scores. They added, to be fair, that one should compare Marle with a town that had no clubs, and in neighboring Dunmore scores had not moved. Statistician Ivo Brandt accepts every number in the announcement and still thinks that it proves nothing. The officials have looked at two years, he says, when they ought to have looked at six. ______
+T Average Reading Scores in Two Towns
+G line read
+R Year|Marle|Dunmore
+R 2014|20|50
+R 2016|30|50
+R 2018|40|50
+R 2020|50|50
+Q Which choice most effectively uses data from the graph to support Brandt's view?
++ Marle's scores rose by about 10 points every two years, both before the clubs opened and after.
+- Marle's scores rose by about 10 points in the two years after the clubs opened, while Dunmore's scores stayed at about 50. || Số đúng, nhưng đây chính là lời của officials.
+- Marle's scores, which had been about 30 points lower than Dunmore's in 2014, were about equal to Dunmore's by 2020. || Đúng, nhìn cả sáu năm thật, nhưng nghe như thành công của các club.
+- Marle's scores were still about 10 points lower than Dunmore's in 2018, although they had risen by about 20 points since 2014. || Các số đều đúng và có nhắc tới giai đoạn trước 2018, nhưng thiếu phần sau khi mở club, nên không so được hai tốc độ.
+E Điểm của Marle vốn đã tăng 10 mỗi hai năm; sau khi có club vẫn tăng đúng 10.
+#COQ X
+P A college tells applicants that its classes are small, and it has the figures to prove it. The student newspaper does not accuse the college of lying. It observes that there are two questions here and that the college has answered the one that nobody asked. An applicant who wonders what it is like to study there wants to know not how large most of the classes are but how large a class most of the students are sitting in, and the one figure gives a poor idea of the other: ______
+T Classes and Class Places at One College (percent)
+G bar read
+R Size of class|Share of all classes|Share of all students' places
+R Small|70|20
+R Medium|20|30
+R Large|10|50
+Q Which choice most effectively uses data from the graph to complete the text?
++ small classes are about 70 percent of all classes but hold only about 20 percent of the students' places.
+- small classes are about 70 percent of all classes, more than twice as many as the medium and large ones together. || Số đúng (70 so với 30), nhưng đây là câu trả lời của chính college.
+- large classes hold about 50 percent of the students' places, while medium ones hold about 30 percent of them. || Hai số đúng và trả lời câu hỏi thứ hai, nhưng thiếu con số của college.
+- small classes hold about 70 percent of the students' places but are only about 20 percent of all classes. || Hai cột bị đổi tên. Nếu đúng như vậy thì sinh viên ngồi lớp nhỏ thật, và tờ báo chẳng có gì để phàn nàn.
+E Đếm theo lớp: nhỏ chiếm 70 percent. Đếm theo chỗ ngồi: nhỏ chỉ chiếm 20 percent.
+#COQ X
+P When a thing becomes more expensive, people usually buy less of it. Economic historian Liv Aasen has found what looks like an exception in the account books of an eighteenth-century parish. As the price of bread went up, the poorest families bought more bread. She does not think that they had grown fond of it. Bread was still the cheapest food there was, and a family that had to pay more for every loaf could no longer afford anything better to go with it. The books support not only the odd fact but also her explanation of it: ______
+T Weekly Purchases of the Poorest Families
+G line read
+R Price of a loaf|Loaves of bread|Pounds of meat
+R 4 pence|6|4
+R 6 pence|7|2
+R 8 pence|8|1
+Q Which choice most effectively uses data from the graph to complete the text?
++ as the price rose from 4 pence to 8, families bought about 2 more loaves a week and about 3 fewer pounds of meat.
+- as the price rose from 4 pence to 8, the number of loaves that families bought each week went up from about 6 to about 8. || Số đúng nhưng chỉ là "the odd fact". Lời giải thích nằm ở chỗ họ phải bỏ món ngon hơn, tức là đường Pounds of meat.
+- as the price rose from 4 pence to 8, families bought less meat each week, and at 8 pence they bought only about 1 pound. || Đúng, và thuộc về phần giải thích, nhưng bỏ mất sự lạ là mua nhiều bánh mì hơn.
+- at every price, families bought more loaves of bread than pounds of meat, and the difference was smallest at 4 pence. || Đúng cả hai ý, nhưng so bánh mì với thịt trong từng cột.
+E Bánh mì tăng 2 ổ (sự lạ) và thịt giảm 3 pounds (lời giải thích).
+#COQ X
+P A young song sparrow learns to sing by listening to older birds. Early studies, in which the young heard recordings, found that they learned very little after about fifty days of age, and textbooks came to speak of a window that closes. Biologist Tamsin Hale does not believe that the ability disappears. What the older sparrows had lost, she suggests, was not the power to learn but any interest in learning from a machine. She repeated the studies with an added group and reports that ______
+T Song Elements Copied by Young Sparrows
+G bar read
+R Age when teaching began|Recording|Live singer
+R 20 days|20|20
+R 50 days|10|20
+R 80 days|0|15
+Q Which choice most effectively uses data from the graph to complete the text?
++ birds whose teaching began at 80 days copied nothing from a recording but about 15 elements from a live singer.
+- birds taught by a recording copied about 20 elements if they began at 20 days, about 10 at 50 days, and none at 80. || Số đúng, nhưng lặp lại kết quả của "early studies", bằng chứng cho quan điểm cũ về cửa sổ khép lại.
+- birds whose teaching began at 20 days copied about 20 elements, whether their teacher was a recording or a live singer. || Đúng, nhưng nói về chim non, lúc mà cả hai bên đều đồng ý là chúng học được.
+- birds taught by a live singer copied fewer elements if they began at 80 days than they did if they began at 20 or 50. || Số đúng (15 so với 20), nhưng cho thấy khả năng có giảm theo tuổi, nghiêng về phía quan điểm cũ.
+E Ở 80 ngày tuổi: máy 0, chim thật khoảng 15. Khả năng học chưa hề mất.
+#COQ X
+P A region has lost most of its forest, and there is money to plant a limited amount. Some planners want to use it all in the districts that are still well wooded, in order to create a few magnificent reserves. Ecologist Bram Oduya would spend it elsewhere. Up to a certain point, he maintains, each added strip of forest brings back bird after bird, and past that point almost nothing more is gained. The trees should therefore go to the barest districts until these have reached the point in question. The regional survey makes his case, for ______
+T Bird Species in Districts with Different Amounts of Forest
+G bar read
+R Forest cover|Species
+R 10%|5
+R 20%|15
+R 30%|40
+R 60%|45
+Q Which choice most effectively uses data from the graph to complete the text?
++ going from 10 to 30 percent cover adds about 35 species, while going from 30 to 60 percent adds only about 5.
+- districts with 60 percent cover have about 45 species, more than districts with any smaller amount of forest have. || Số đúng, nhưng lại giúp phe muốn lập "magnificent reserves", vì nó khen nơi nhiều rừng nhất.
+- districts with 30 percent cover have about 40 species, which is about eight times as many as those with 10 percent have. || Đúng và chứng minh nửa đầu, rằng rừng mang chim về.
+- going from 20 to 30 percent cover adds about 25 species, while going from 10 to 20 percent adds only about 10. || Phép tính đúng, nhưng cả hai bước đều nằm trước điểm ngưỡng.
+E Dưới 30 percent thêm khoảng 35 loài; từ 30 lên 60 chỉ thêm khoảng 5.
+#COQ X
+P For a century, a number of unsigned paintings from the same town hung in small museums and sold for very little. In 2015, scholars who had studied the brushwork published a report that assigned some of them to a famous artist and the rest to one of her pupils. Nothing on the canvases had changed. Economist Hugo Lind uses the case to argue that buyers were paying for a name. When a dealer replied that the prices of all old paintings from the region had been rising in those years, Lind pointed out that ______
+T Average Price of a Painting (thousands of dollars)
+G bar read
+R Paintings|Before the report|After the report
+R Signed by the artist|45|50
+R Unsigned, assigned to the artist|5|40
+R Unsigned, assigned to the pupil|5|5
+Q Which choice most effectively uses data from the graph to complete the text?
++ unsigned paintings assigned to the artist rose by about 35 thousand dollars, while those assigned to the pupil did not rise.
+- unsigned paintings assigned to the artist rose from about 5 thousand dollars to about 40 thousand, nearly the price of signed ones. || Số đúng và rất ấn tượng, nhưng chưa trả lời người buôn tranh: nếu mọi tranh đều tăng thì mức tăng này có thể là do thị trường.
+- paintings signed by the artist, whose name had always been known, rose by only about 5 thousand dollars after the report. || Đúng, và có phần bênh Lind, nhưng chúng vẫn tăng, nên hợp cả với lời người buôn tranh.
+- after the report, paintings signed by the artist sold for about 10 thousand dollars more than unsigned ones assigned to her. || Phép trừ đúng, nhưng chỉ so giá sau báo cáo.
+E Cùng giá ban đầu, cùng vùng; tranh mang tên họa sĩ tăng 35 nghìn, tranh mang tên học trò không tăng.

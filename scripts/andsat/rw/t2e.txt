@@ -34,7 +34,7 @@ P The mayor's answer was ______: she spoke for six minutes without ever saying w
 - decisive || Trái nghĩa: không đưa ra quyết định.
 E Nói dài mà không trả lời đúng câu hỏi: né tránh.
 #TSP E
-P The world's smallest known reptile is a chameleon from Madagascar that can fit on a fingertip. Scientists found it by searching the forest floor at night with flashlights, because the animals climb onto low plants to sleep and are easier to see there than among fallen leaves. Even so, a search can take many nights. The chameleon's body is only about as long as a sunflower seed, and its skin is the color of bark. A team that looks away for a moment may have to begin again.
+P The world's smallest known reptile is a chameleon from Madagascar that can fit on a fingertip. Scientists found it by searching the forest floor at night with flashlights, because the animals climb onto low plants to sleep and are easier to see there than among fallen leaves. Even so, a search can take many nights. The chameleon's body is only about as long as a sunflower seed, and its skin is the color of bark. A team that looks away for a moment may have to begin again. Several members of one team have said that they were never sure, until they bent down, whether they were looking at an animal or at a twig.
 Q Which choice best describes the function of the second sentence?
 + It explains how and why scientists searched for the animal as they did.
 - It gives reasons that the animal is so small compared with other reptiles. || Không giải thích kích thước.
@@ -75,7 +75,7 @@ Q What does the text indicate about early alarm clocks?
 - They were used mainly in small towns. || Không có thông tin.
 E "The job survived for years even after alarm clocks were invented."
 #COT E
-P At many schools, a whole class reads one novel together and then discusses it. Some teachers worry that this turns reading into a duty. A teacher claims that students at her school read more when they are allowed to choose their own books.
+P At many schools, a whole class reads one novel together and then discusses it. Some teachers worry that this turns reading into a duty. A teacher claims that students at her school read more when they are allowed to choose their own books. Other teachers at the school are not convinced. Young people who may choose anything, they say, often choose nothing, and a class that has read one book together at least has something to talk about. They have agreed to look at the evidence before they change the reading list.
 Q Which finding, if true, would most directly support the teacher's claim?
 + Students in classes that chose their own books read twice as many pages as students in classes that were assigned books.
 - Most students at the school say that they enjoy reading and that they would like more time in the school day to read on their own. || Không so sánh tự chọn với được giao.
@@ -112,7 +112,7 @@ P On summer evenings fifty years ago, children in the village could fill a jar w
 - researchers are unable to count insects accurately. || Không có cơ sở.
 E Đom đóm tìm bạn bằng ánh sáng; đèn đường át tín hiệu nên khó sinh sản, số lượng giảm.
 #INF M
-P Shops often suppose that the more they offer, the more they will sell. A bakery found that customers who were offered six kinds of jam to taste were more likely to buy a jar than customers who were offered twenty-four kinds. The larger display attracted more people to the table, but few of them bought anything. The bakery's owner concluded that ______
+P Shops often suppose that the more they offer, the more they will sell. A long shelf looks generous, and it is pleasant to think that there is something on it for everyone. A bakery found that customers who were offered six kinds of jam to taste were more likely to buy a jar than customers who were offered twenty-four kinds. The larger display attracted more people to the table, but few of them bought anything. The bakery's owner concluded that ______
 + having too many options can make customers less likely to choose one.
 - customers do not enjoy tasting jam. || Nhiều người đến bàn nếm.
 - the jams in the larger display were of lower quality than those in the smaller one. || Không có thông tin chất lượng.

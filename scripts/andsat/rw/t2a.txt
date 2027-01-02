@@ -59,7 +59,7 @@ Q Based on the texts, how would the author of Text 2 most likely regard the expl
 - As accurate for tools but not for pottery || Text 2 không nói di cư giải thích được công cụ.
 E Công cụ mới, nhưng nhà cửa, gốm, mộ táng, DNA không đổi: dân địa phương tự tiếp nhận. Đây là một trường hợp mà giải thích bằng di cư không đủ.
 #CID M
-P The axolotl, a salamander native to lakes near Mexico City, can regrow a lost leg, complete with bone, muscle, and nerves. Many animals can heal wounds, but healing usually leaves scar tissue that blocks further growth. In the axolotl, cells near the wound return to a less specialized state and then rebuild the missing part in order. Researchers would like to know which signals tell the cells what to become, and when to stop. The new leg, when it is finished, looks and works so much like the old one that an observer could not say which was which.
+P The axolotl, a salamander native to lakes near Mexico City, can regrow a lost leg, complete with bone, muscle, and nerves. Many animals can heal wounds, but healing usually leaves scar tissue that blocks further growth. In the axolotl, cells near the wound return to a less specialized state and then rebuild the missing part in order. Researchers would like to know which signals tell the cells what to become, and when to stop. The new leg, when it is finished, looks and works so much like the old one that an observer could not say which was which. Only the scientist who had kept a record could be sure.
 Q According to the text, what usually prevents other animals from regrowing lost parts?
 + The formation of scar tissue
 - A lack of nerves near the wound || Bài không nói động vật khác thiếu dây thần kinh.
@@ -75,7 +75,7 @@ Q Based on the text, why did the narrator's grandfather tell strangers that he c
 - He was embarrassed and preferred to mention it first. || Trái với "as another man might mention a medal".
 E "He was showing them the size of the thing he had built": thành quả là sáu người con được học hành.
 #COT M
-P Many lizards can change the color of their skin within a few minutes. It is usually supposed that they do so in order to match the ground and escape the notice of hungry birds. Biologist Tomas Vega claims that a species of desert lizard changes color mainly to control its body temperature rather than to hide from predators.
+P Many lizards can change the color of their skin within a few minutes. It is usually supposed that they do so in order to match the ground and escape the notice of hungry birds. Biologist Tomas Vega claims that a species of desert lizard changes color mainly to control its body temperature rather than to hide from predators. Vega has spent four summers watching the animals in a valley where the sand is nearly white and the rocks are nearly black. They cross from one to the other many times in a day, he says, and like all reptiles they depend on the sun for their warmth.
 Q Which finding, if true, would most directly support Vega's claim?
 + The lizards turn darker on cool mornings and paler at midday, regardless of the color of the ground they are standing on.
 - The lizards turn the same color as the sand when hawks are nearby and return to their usual color once the hawks have gone. || Ủng hộ giả thuyết ẩn nấp.
@@ -92,12 +92,13 @@ Q Which quotation from "Night Ferry" most effectively illustrates the claim?
 E Cần hai vế: bên ngoài bình thản (hummed, half asleep) và bên trong cảnh giác (eyes never left the water).
 #COQ M
 T Percentage of Survey Respondents Who Use Each Form of Transportation at Least Once a Week
+G bar
 R Form of transportation|Ages 18–29|Ages 30–49|Ages 50 and over
 R Bicycle|34|28|12
 R Bus|46|31|39
 R Private car|41|72|68
 P In many cities, young people travel by bicycle or bus, and older people, who have more money, are supposed to prefer a car of their own. A researcher studying transportation in a city surveyed residents in three age groups. She was surprised to find that bus use did not simply decline with age. Instead, ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + it was lowest among respondents ages 30–49, at 31%, and higher among those 50 and over, at 39%.
 - it was highest among respondents ages 18–29, at 46%, the youngest group surveyed in the city that year. || Đúng số liệu nhưng không cho thấy điều bất ngờ: tăng lại ở nhóm lớn tuổi.
 - bicycle use fell from 34% in the youngest group to 12% in the oldest. || Nói về xe đạp, không phải xe buýt.
@@ -111,7 +112,7 @@ P In many languages, words for "mother" contain an m sound. Some have taken this
 - be limited to languages spoken near one another. || Trái với "everywhere".
 E "But" + lý do sinh lý của trẻ sơ sinh cho ra một cách giải thích khác, không cần tổ tiên chung.
 #INF H
-P A trading site can tell us what people owned more easily than it can tell us who brought it to them. Glass beads found at a tenth-century trading site match, in chemical makeup, beads produced two thousand kilometers away. Historians have often taken such finds as proof that merchants traveled the entire distance. Yet beads were small, durable, and valued as currency by many of the communities between the two places. The presence of the beads alone, therefore, ______
+P A trading site can tell us what people owned more easily than it can tell us who brought it to them. An object may pass through many hands before it is dropped, and none of them need leave a mark on it. Glass beads found at a tenth-century trading site match, in chemical makeup, beads produced two thousand kilometers away. Historians have often taken such finds as proof that merchants traveled the entire distance. Yet beads were small, durable, and valued as currency by many of the communities between the two places. The presence of the beads alone, therefore, ______
 + does not establish that any single merchant made the whole journey.
 - shows that the beads were actually produced at the trading site. || Trái với kết quả hóa học.
 - indicates that the communities between the two places did not trade. || Ngược lại: hạt có thể qua tay họ.

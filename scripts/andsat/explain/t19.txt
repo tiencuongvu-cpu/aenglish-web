@@ -88,7 +88,7 @@ B Một chi tiết. Bài cũng không nói cắt thân đã cứu cây.
 C Số phận cây chủ không được kể.
 M Câu ý chính hay phải gồm cả cơ chế lẫn hệ quả. D gom được cả ví dụ cây ở Kolkata vào cùng một câu.
 
-@t19a.11 4404ca
+@t19a.11 e5882a
 S Aras: còi đất nung là để mục đồng báo hiệu cho nhau, không phải đồ chơi.
 S Cần bằng chứng hợp với báo hiệu mà không hợp với đồ chơi.
 S C: còi nằm ở sườn núi chăn cừu, tiếng nghe xa hai kilômét. Cả nơi chốn lẫn âm thanh đều khớp.
@@ -124,7 +124,7 @@ B Chúng vẫn băng qua đường, tức là vẫn tới ao cũ.
 D Số xe không được so.
 M Sửa một điều mà hỏng thành tốt thì cái đã sửa chính là chỗ hỏng. Gọi tên thứ mới thêm (fences that led toward the tunnel).
 
-@t19a.15 89ae18
+@t19a.15 737990
 S Học sinh ngồi trước điểm cao. Hiệu trưởng tưởng vì nghe rõ, nhìn rõ.
 S Đổi chỗ hằng tuần: ai trước kia CHỌN ngồi trước vẫn giỏi ở mọi chỗ, và không ai lên điểm nhờ lên bàn đầu.
 S Chỗ ngồi không làm ai giỏi. Người giỏi thích ngồi trước: A.
@@ -331,7 +331,7 @@ B Giun lên sau mưa có nhắc, nhưng vì sao thì không.
 D Chúng kéo lá xuống, nhưng không nói chúng tìm lá mình thích thế nào.
 M Khuôn "trông không quan trọng, NHƯNG..." đã viết sẵn ý chính. Đáp án đúng mở bằng Though là dấu hiệu tốt.
 
-@t19e.11 175bd3
+@t19e.11 860429
 S Falk: đi qua CỬA làm quên, và bản thân việc đi không phải nguyên nhân.
 S Cần hai nhóm đi cùng quãng đường, một nhóm qua cửa.
 S B: cùng mười mét, qua cửa quên nhiều hơn. Khớp cả hai phần.
@@ -349,14 +349,14 @@ C Tả con lợn đứng trong rừng.
 D Họ đi thuyền xa. Có cùng nhau, chưa có ăn mừng.
 M Gạch từng phần của nhận định: two together, celebrating, happily. Câu nào có nhiều phần nhất thì thắng.
 
-@t19e.13 81e735
+@t19e.13 909d36
 S Thủ thư đoán sách in được mượn nhiều hơn sách nói. Lịch sử là NGOẠI LỆ.
-S Hàng History: in 20, nói 35.
+S Nhóm History: in 20, nói 35.
 S A: 35 sách nói mà chỉ 20 sách in.
 B Đổi chỗ hai con số.
 C Đúng, nhưng so sách lịch sử với truyện. Ngoại lệ là về in và nói.
-D Là hàng Science.
-M "The exception" tới quy luật nào thì phải trái đúng quy luật ấy: nói > in. Kiểm tra đúng hàng trước, rồi đúng cột.
+D Là nhóm Science.
+M "The exception" tới quy luật nào thì phải trái đúng quy luật ấy: nói > in. Kiểm tra đúng loại sách trước, rồi đúng màu cột.
 
 @t19e.14 c4c12e
 S Gương ở khúc cua cho tài xế nhìn thấy phía trước.
@@ -367,7 +367,7 @@ C Không ai đổi sang phố khác.
 D Gương không làm phố hẹp lại.
 M "Easier to see, BUT they also ______": cần một mặt xấu đã có trong bài. Nhanh hơn, không còn chậm lại, đó là kém cẩn thận.
 
-@t19e.15 a2cdfe
+@t19e.15 e4c914
 S Tranh thứ nhất ghi 1861. Tranh thứ hai có chiếc đồng hồ trên tháp.
 S Đồng hồ lắp năm 1874.
 S Vẽ được đồng hồ thì phải sau 1874, tức sau tranh thứ nhất: D.
@@ -574,7 +574,7 @@ B Đúng ở câu đầu, nhưng thiếu phần vì sao.
 D Hầm gió chỉ thử sức vỗ cánh. Không nói mất khả năng lượn.
 M "In other words" trong bài mở ra câu tóm ý của chính tác giả. A và C có cùng khuôn câu, chỉ khác chữ sau "because": so hai chữ ấy với câu cuối.
 
-@t19h.11 5b8a03
+@t19h.11 81f860
 S Aubry: tượng sáp để TẠ ƠN việc đã khỏi, không phải để cầu xin.
 S Nếu đã khỏi thì lúc tới nơi người ta phải khỏe.
 S A: sổ ghi phần lớn người mang tượng đi lại, nhìn, làm việc bình thường KHI TỚI. Khớp.
@@ -610,7 +610,7 @@ C Không nói ống tay làm từ nhiều loại vải. Sự khác nhau đi theo
 D Ống tay "gave off no breath".
 M Loại dần: hơi thở không, cử động không, người không có mặt. Hỏi: cái gì của người ấy còn nằm lại trên vải?
 
-@t19h.15 ea36a7
+@t19h.15 410c91
 S Hãng giày hỏi độ bền, nhưng chỉ hỏi người đã mua HƠN một lần.
 S Người có đôi đầu hỏng sớm thì mua hãng khác, không có trong danh sách.
 S Thiếu những đôi tệ nhất thì trung bình bị đẩy LÊN: "too high", vì người có giày tệ không được hỏi. Đáp án C.

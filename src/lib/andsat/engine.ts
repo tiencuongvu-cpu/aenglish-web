@@ -20,7 +20,7 @@ export type Stats = {
   plan: { now?: number; goal?: number; date?: string; min?: number } | null; off: Record<string, { rw: number; m: number; t?: string }>;
 };
 export type SetSpec = { skills: string[]; diff: string; n: number; seed: number; v?: number };
-type Week = { t: string; goal: string; rw: string[]; m: string[]; mock?: string };
+type Week = { t: string; goal: string; rw: string[]; m: string[]; rev?: string[]; lv: string; mock?: string };
 type Engine = {
   setRW(a: unknown[]): void; split(a: unknown[]): { q: unknown[][]; parts: Record<string, unknown[]> }; get(id: string): Q | null; right(q: Q | null, a: unknown): boolean;
   start(kind: string, key: string): { mods: Mod[] }; score(mods: Mod[], hard: boolean): number; route(m: Mod): "H" | "E";
@@ -43,7 +43,7 @@ export const SKILLS = Content.SKILLS;
 export const CAUSES = Content.CAUSES;
 export const skillName = (s: string) => SKILLS[s]?.[2] ?? s;
 export const LEVEL_VI = ["Chưa đủ dữ liệu", "Yếu", "Đang lên", "Khá", "Vững"];
-export const DIFF_VI: Record<string, string> = { E: "Dễ", M: "Vừa", H: "Khó", X: "Cực khó", MIX: "Trộn", HX: "Khó và cực khó", ALL: "Mọi mức" };
+export const DIFF_VI: Record<string, string> = { E: "Dễ", M: "Vừa", H: "Khó", X: "Cực khó", MIX: "Trộn", HX: "Khó và cực khó", EM: "Dễ và vừa", MH: "Vừa và khó", ALL: "Mọi mức" };
 
 /** What a class task stores in assignments.ielts_item: "set:<code>", "full:3", "rw:3", "math:5", "long:R1", or "own" (the teacher's own task, handed in as text or files and marked by a teacher). */
 export function readItem(item: string): { kind: "code" | "full" | "rw" | "math" | "own"; key: string; text: string; max: number } | null {

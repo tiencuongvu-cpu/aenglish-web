@@ -92,12 +92,13 @@ Q Which quotation from "Delight in Disorder" most effectively illustrates the st
 E Cần SO SÁNH HƠN với sự hoàn hảo: "Do more bewitch me, than when art / Is too precise".
 #COQ M
 T Time Needed to Name 50 Ink Colors (seconds)
+G bar
 R Group|Colored squares|Words that match the ink|Words that do not match the ink
 R Adults|32|30|54
 R Children who can read|50|48|88
 R Children who cannot read yet|61|62|61
 P If the word "blue" is printed in red ink, most people are slow to say "red." They read the word before they can stop themselves. Psychologist John Ridley Stroop described this in 1935. A teacher pointed out that if reading is really the cause, then the trouble should be absent in people who cannot read. She tested three groups, and the results agreed with her: ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + words that did not match the ink slowed children who could read from 50 seconds to 88 but made no difference to children who could not read yet.
 - children who could not read yet needed 61 seconds to name the colors of the squares, which was longer than either of the other two groups needed. || Nói về ô màu, không nói về từ không khớp.
 - adults named the colors more quickly than children did in all three of the tests, even when the words did not match the ink. || So người lớn và trẻ em, không so biết đọc và chưa biết đọc.

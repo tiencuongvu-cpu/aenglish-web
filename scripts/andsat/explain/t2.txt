@@ -64,7 +64,7 @@ A Text 2 có DNA lấy từ các ngôi mộ trong khu. Nói chưa có mộ nào 
 C Di cư cũng không giải thích được công cụ, vì không có người mới nào tới mang chúng theo.
 D Có công cụ mới nhưng không có nhà mới: bố cục nhà không đổi. Và bằng chứng của Text 2 chống lại Text 1 chứ không ủng hộ.
 M Một ví dụ chỉ đủ để nói "không phải lúc nào cũng đúng". Đáp án đúng thường có at least one, may, in some cases.
-@t2a.9 9b2153
+@t2a.9 3c67e1
 S Từ khóa của câu hỏi: "prevents other animals". Tìm chỗ bài nói về các loài khác.
 S Câu hai: "Many animals can heal wounds, but healing usually leaves scar tissue that blocks further growth".
 S "Blocks further growth" chính là ngăn mọc lại. Nguyên nhân là mô sẹo.
@@ -80,7 +80,7 @@ A Ông nói với vẻ trang trọng, không phải để nhờ vả. Bài khôn
 B Nghề thợ mộc có trong bài để cho thấy ông nuôi con bằng đồng lương nhỏ. Ông không giải thích vì sao chọn nghề.
 D Đây là điều người lạ dễ nghĩ, và tác giả bác thẳng: ông không thú nhận một thiếu sót.
 M Truyện và hồi ký hay đi từ cách hiểu thông thường tới cách hiểu sâu hơn ở cuối. Đáp án dựa vào cách hiểu thông thường là bẫy.
-@t2a.11 95fd71
+@t2a.11 68b76d
 S Vega nói hai điều: đổi màu chủ yếu để giữ nhiệt độ, VÀ không phải để trốn.
 S Bằng chứng tốt phải cho màu đổi theo nhiệt độ: sẫm vào sáng lạnh để hút nhiệt, nhạt vào buổi trưa.
 S Nó cũng phải loại chuyện trốn: "regardless of the color of the ground". Nếu để ngụy trang thì màu phải theo nền đất.
@@ -96,13 +96,13 @@ A Chỉ có sự yên ả. Thuyền trưởng "with less to do" còn nghĩa là 
 B Bà quát tháo, nên vẻ ngoài không hề bình thản. Chuyện dây thừng cuộn cho đẹp cũng không phải nguy hiểm.
 C Đáp án á quân: có biển, có nỗi sợ. Nhưng chỉ sợ hai lần từ rất lâu, tức là không phải sự cảnh giác thường xuyên.
 M Luận điểm có "outward... hides...": câu trích đúng phải có chỗ rẽ (until, but, yet) từ lớp ngoài vào lớp trong.
-@t2a.13 454a3c
+@t2a.13 bcd823
 S Bài nói bất ngờ vì mức đi xe buýt "did not simply decline with age", không phải cứ già đi là giảm.
-S Đọc hàng Bus: 46, 31, 39. Giảm ở nhóm giữa rồi tăng lại ở nhóm già nhất.
+S Đọc nhóm Bus: 46, 31, 39. Giảm ở nhóm giữa rồi tăng lại ở nhóm già nhất.
 S Đáp án phải cho thấy chỗ tăng lại, nên cần cả 31 và 39.
 A Số đúng, nhưng nhóm trẻ nhất cao nhất thì hợp với ý "giảm theo tuổi". Nó không cho thấy điều bất ngờ.
-B Số đúng nhưng ở hàng Bicycle. Xe đạp còn giảm đều theo tuổi, đúng kiểu mà câu này nói là không xảy ra.
-C Số đúng nhưng ở hàng Private car, trong khi cả câu đang nói về xe buýt.
+B Số đúng nhưng ở nhóm Bicycle. Xe đạp còn giảm đều theo tuổi, đúng kiểu mà câu này nói là không xảy ra.
+C Số đúng nhưng ở nhóm Private car, trong khi cả câu đang nói về xe buýt.
 M "Instead, ______": đáp án phải trái với ý vừa bị phủ định. Viết lại ý đó bằng mũi tên (giảm, giảm) rồi tìm số liệu có mũi tên khác.
 @t2a.14 8e94d6
 S Ý bị nghi ngờ: âm m giống nhau là bằng chứng mọi ngôn ngữ có chung tổ tiên.
@@ -112,7 +112,7 @@ A Bài không nói gì về việc trẻ lớn lên và học thêm từ. Đáp 
 B Trái với chữ everywhere: nơi nào trẻ cũng làm được âm này, nên sự giống nhau không giới hạn ở các nước gần nhau.
 D Đây là lời khẳng định mà tác giả đang làm yếu đi, lại còn được nói mạnh hơn bằng chữ prove.
 M Therefore ở câu cuối phải theo phía sau chữ but. Đáp án nhắc lại ý trước chữ but thường là bẫy.
-@t2a.15 29e8eb
+@t2a.15 5b4e9c
 S Dữ kiện: hạt thủy tinh giống hạt làm ở nơi cách hai nghìn kilômét. Cách hiểu cũ: có thương nhân đi hết quãng đường.
 S "Yet" đưa chi tiết mới: hạt nhỏ, bền, được dùng như tiền bởi nhiều cộng đồng "between the two places".
 S Vậy hạt có thể đi từ tay người này sang tay người kia, mỗi người chỉ đi một đoạn.
@@ -257,7 +257,7 @@ A Brief = ngắn. Nói sáu phút cho một câu hỏi thì không ngắn.
 B Honest = thẳng thắn. Người thẳng thắn đã nói có hoặc không.
 D Decisive = dứt khoát. Bà không đưa ra quyết định nào, nên từ này trái nghĩa.
 M Evade = né. Cùng họ: evasion (sự né tránh), evasive (hay né). Trên SAT từ này hay đi với câu trả lời của chính trị gia.
-@t2e.6 b2a651
+@t2e.6 f5eca9
 S Đọc câu thứ hai và chia đôi: "searching the forest floor at night with flashlights" là cách tìm.
 S "Because the animals climb onto low plants to sleep and are easier to see" là lý do chọn cách đó.
 S Cách làm + lý do = "how and why scientists searched".
@@ -298,7 +298,7 @@ B Bài nói đồng hồ đời đầu đắt, và đó là lý do người ta v
 C "Some towns" là nơi có nghề gọi dậy. Bài không cho biết đồng hồ được dùng ở đâu.
 D Không có câu nào nói ai phát minh ra đồng hồ báo thức.
 M "Survived even after", "still", "continued": hai thứ cùng tồn tại một thời gian. Đáp án thường nói "did not immediately replace".
-@t2e.11 6da8da
+@t2e.11 f65ed5
 S Luận điểm: học sinh đọc NHIỀU hơn khi được TỰ CHỌN sách.
 S Cần so hai nhóm khác nhau ở việc tự chọn, và đo lượng đọc.
 S Đáp án đúng có đủ: lớp tự chọn so với lớp được giao, đo bằng số trang, gấp đôi.
@@ -330,7 +330,7 @@ A Nghe cũng có lý, nhưng bài nói nhà nghiên cứu đã đếm được �
 B Câu đang nói về nơi sáng đèn. Tắt đèn sớm thì nơi đó không còn sáng nữa.
 D Nếu chúng phát sáng mạnh hơn thì phải dễ gặp bạn hơn, không giải thích được vì sao số lượng ít đi.
 M Bài cho một cơ chế (nháy sáng để tìm bạn) và một kết quả (ít đi). Đáp án là mắt xích nối hai thứ đó.
-@t2e.15 473309
+@t2e.15 5968e0
 S Niềm tin lúc đầu: bày càng nhiều thì bán càng nhiều.
 S Kết quả: 24 loại hút nhiều người tới xem nhưng ít người mua; 6 loại thì người ta dễ mua hơn.
 S Chỉ số lượng lựa chọn khác nhau. Vậy quá nhiều lựa chọn làm khách khó quyết định.
@@ -508,7 +508,7 @@ A Nói quá. Bà chỉ cho rằng vẻ đẹp không chứng minh được đún
 C Trái với câu ba: mỗi thế hệ thích thứ giống với những gì mình đã học.
 D Bà cảnh báo đừng tin vào cảm giác đẹp, nên không khuyên dạy người ta nhận ra nó.
 M "May tell us less about X than about Y" chính là khung của ý chính. Tìm đáp án giữ đúng thứ tự X và Y.
-@t2h.10 2a6426
+@t2h.10 d18ea7
 S Tìm chỗ nói về rút nước: "When a bog is drained for farming, air reaches the peat, decay resumes".
 S Decay resumes = sự phân hủy bắt đầu trở lại. Trước đó xác cây được giữ nguyên vì đất ướt.
 S "Plant material that had been preserved starts to break down" viết lại đúng ý này.
@@ -516,7 +516,7 @@ B Cây chết chất đống nhanh là cách bãi than bùn HÌNH THÀNH khi đ�
 C Ngược chiều: carbon "begins to escape", thoát ra khỏi đất.
 D Người ta rút nước chính là để trồng trọt. Bài không nói đất khô quá không trồng được.
 M Câu hỏi "what happens when": tìm đúng chữ when trong bài rồi đọc tiếp. Chi tiết ở phần khác của quá trình là bẫy.
-@t2h.11 7899f9
+@t2h.11 620f39
 S Cơ chế của Karim: người ta "mistake the effort of reading for the effort of doing", nhầm công đọc thành công làm.
 S Cách kiểm tra một sự nhầm lẫn: nói cho họ biết nguồn thật. Nếu hết nhầm thì tác động phải mất.
 S Đáp án đúng: khi được báo font khó đọc, đánh giá về độ khó "no longer depended on the font".
@@ -533,16 +533,16 @@ A Buôn bán phát đạt có thể hút người tới, nhưng câu này chỉ 
 B Nếu làng cũng đông lên thì càng khó nói người làng đã bỏ ra thành phố.
 C Nhiều lễ rửa tội hơn nghĩa là nhiều trẻ sinh ra hơn, ủng hộ đúng ý mà Duarte bác.
 M Baptisms trong sổ nhà thờ = số sinh, burials = số chết. Câu về dân số: lấy sinh trừ tử, phần còn lại là di cư.
-@t2h.13 ddfce3
+@t2h.13 ef4e82
 S Kết luận có hai phần. Phần một: caffeine giúp nhiều nhất cho người ngủ ít nhất. Phần hai: nó không bù được hết giấc ngủ đã mất.
 S Phần một: ngủ 4 giờ, 342 xuống 301, giảm 41. Ngủ 8 giờ, 250 xuống 246, giảm 4.
 S Phần hai: ngủ 4 giờ có caffeine vẫn 301, chậm hơn người ngủ 8 giờ không caffeine là 250.
 S Đáp án đúng có đủ cả hai phép so sánh này.
-A Hai số đúng là hai đầu của bảng, nhưng chúng khác nhau cả về giấc ngủ lẫn caffeine, nên không biết caffeine giúp bao nhiêu.
+A Hai số đúng là hai đầu của biểu đồ, nhưng chúng khác nhau cả về giấc ngủ lẫn caffeine, nên không biết caffeine giúp bao nhiêu.
 C Chỉ cho thấy caffeine có tác dụng ở mọi mức ngủ. Không nói giúp nhiều nhất ở đâu, và không có phần hai.
 D Nói 262 gần bằng 250, nghe như caffeine gần như bù được giấc ngủ. Cũng không so mức giúp giữa các nhóm.
 M "Both parts of this conclusion": đánh số 1 và 2 rồi tìm đáp án có số liệu cho từng phần. Thiếu một phần là loại.
-@t2h.14 c8f73f
+@t2h.14 609f58
 S Con đực câm được lợi vì ruồi không tìm ra nó.
 S Nhưng nó gặp con cái bằng cách nào? "Only by waiting near a male that still sings".
 S Nếu mọi con đực đều câm thì không còn con nào hát để dựa vào, nên không con nào gặp được con cái.

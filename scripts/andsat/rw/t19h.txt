@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Swifts that are kept in wind tunnels lose the ability to glide for long distances. || Đoạn không nói vậy.
 E Câu cuối tóm ý: sức bền nằm ở cách bay (lượn, nhờ khí nóng), không ở cơ thể.
 #COT H
-P Pilgrims to a medieval shrine left small wax figures there, many of them in the shape of a leg, an arm, or an eye. Historian Clémence Aubry claims that most of these were left in thanks for a cure that had already taken place, not in the hope of a cure to come.
+P Pilgrims to a medieval shrine left small wax figures there, many of them in the shape of a leg, an arm, or an eye. Historian Clémence Aubry claims that most of these were left in thanks for a cure that had already taken place, not in the hope of a cure to come. The figures were hung on the walls in such numbers, one visitor complained, that it was hard to see the saint. Few of the people who brought them could write, and the figures themselves do not say why they were made. A wax leg looks the same whether its owner is hoping or is grateful.
 Q Which finding, if true, would most directly support Aubry's claim?
 + The shrine's records describe most of the people who brought wax figures as walking, seeing, or working without difficulty when they arrived.
 - The shrine's records show that figures of legs were brought more often than those of arms or eyes. || Loại bệnh hay gặp, không nói trước hay sau khi khỏi.
@@ -114,7 +114,7 @@ Q Which choice most logically completes the text?
 - the kind of nylon from which some of the sleeves had been made. || Đoạn không nói ống tay khác chất liệu; sự ưa thích đi theo người.
 E Loại trừ hơi thở và sự có mặt của người; thứ còn lại trên ống tay là mùi hay chất từ da.
 #INF X
-P A company that makes hiking boots asked its customers how long their last pair had lasted. The average answer was nine years, and the company printed the figure in its advertisements. An engineer there was uneasy. The question had been sent only to people who had bought boots from the company more than once. A customer whose first pair fell apart within a year would probably have bought the next pair from someone else. The figure of nine years, she concluded, was likely to be ______
+P A company that makes hiking boots asked its customers how long their last pair had lasted. Almost everyone who was asked sent back the form, and many added a few kind words. The average answer was nine years, and the company printed the figure in its advertisements. An engineer there was uneasy. The question had been sent only to people who had bought boots from the company more than once. A customer whose first pair fell apart within a year would probably have bought the next pair from someone else. The figure of nine years, she concluded, was likely to be ______
 Q Which choice most logically completes the text?
 + too high, since those with the worst boots had tended not to be asked.
 - too low, since loyal customers tend to replace their boots before they wear out. || Đoạn không nói vậy; lỗi chọn mẫu làm con số cao lên.

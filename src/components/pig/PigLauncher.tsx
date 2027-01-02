@@ -16,6 +16,7 @@ export const OPEN_EVENT = "open-pig-talk";
 
 /** Pages where the floating "Play" button would get in the way. */
 const HIDE_ON = [
+  "/parent",
   "/admin",
   "/teacher",
   "/play",

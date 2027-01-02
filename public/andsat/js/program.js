@@ -1,0 +1,61 @@
+/* The weeks of a course, as five days of work with ticks. Week data: C.COURSE15 and C.COURSE in content.js.
+   Ticks live in E.D.wk: "a0" = the whole week 1 of Basic ("0" for Intensive), "a0.r" = one part of it. Sets and tests tick themselves. */
+(function (root) {
+'use strict';
+const E = root.Eng, C = root.Content, W = {}, PASS = .8;
+const BK = { np: 'Ngữ pháp', rw: 'Reading & Writing', tv: 'Từ vựng', math: 'Math', x: 'Intensive 1600', bt: 'Bài tập R&W', bm: 'Bài tập Math' };
+const plan = id => (String(id) === '16' ? C.COURSE : C.COURSE15).weeks, pre = id => String(id) === '16' ? '' : 'a';
+const two = n => String(n).padStart(2, '0');
+const books = s => s.split(' ').map(x => { const [b, n] = x.split(':'); return `<span class="wkb"><b>${BK[b]}, chương</b>${n.split(',').map(c => `<a href="#sach-${b}-${two(c)}" aria-label="${BK[b]}, chương ${c}">${c}</a>`).join('')}</span>`; }).join('');
+const lessons = L => L.map(s => `<a class="wkl" href="#bai-${s.toLowerCase()}">${C.SKILLS[s][2]}</a>`).join('');
+/* the last time a set of this week was finished */
+const lastOf = (k, p) => E.D.tests.filter(t => t.key === `WK:${k}:${p}`).pop();
+const sum = t => t.mods.reduce((a, m) => [a[0] + m.n, a[1] + m.qs.length], [0, 0]);
+const parts = w => ['a', 'r', 'b', 'm', ...(w.rev ? ['o'] : []), ...(w.voc ? ['v'] : []), 'e', w.mock ? 't' : 'c'];
+/* finished sets and tests become ticks: results are kept only for the last 60, ticks stay */
+function sync(id) {
+  const D = E.D, P = pre(id); let ch = false; const on = k => { if (!D.wk[k]) { D.wk[k] = true; ch = true; } };
+  D.tests.forEach(t => { const m = /^WK:(a?\d+):([rmoc])$/.exec(t.key || ''); if (!m || (m[1][0] === 'a') !== !!P) return; const [ok, n] = sum(t); if (m[2] === 'c' ? ok / n >= PASS : n >= 8) on(m[1] + '.' + m[2]); });
+  plan(id).forEach((w, i) => { const k = P + i; if (w.mock) { const [a, b] = w.mock.split(':'); if (D.tests.some(t => t.kind === a && String(t.key) === b)) on(k + '.t'); } if (!D.wk[k] && parts(w).every(p => D.wk[`${k}.${p}`])) on(k); });
+  if (ch) E.save();
+}
+const box = (k, t) => `<label class="wkt"><input type="checkbox" data-wk="${k}" ${E.D.wk[k] ? 'checked' : ''}><span>${t}</span></label>`;
+const auto = (k, t) => `<span class="wkt${E.D.wk[k] ? ' on' : ''}"><i aria-hidden="true">${E.D.wk[k] ? '✓' : ''}</i><span>${t}${E.D.wk[k] ? '<span class="vh"> (đã xong)</span>' : ''}</span></span>`;
+const btn = (o, i, p, t, y) => `<button class="btn s${y ? ' y' : ''}" data-do="wk" data-c="${o.id}" data-i="${i}" data-p="${p}">${t}</button>`;
+const names = L => L.map(s => C.SKILLS[s][2]).join(', ');
+function last(k, p) {
+  const t = lastOf(k, p); if (!t) return ''; const [ok, n] = sum(t); if (p !== 'c') return `<p class="mu sm">Lần gần nhất đúng ${ok} trên ${n} câu.</p>`;
+  const bad = Object.entries(t.sk || {}).filter(([, v]) => v[0] < v[1]).map(([s]) => s);
+  return `<p class="mu sm">Lần gần nhất đúng ${ok} trên ${n} câu. ${ok / n >= PASS ? 'Đạt.' : 'Chưa đạt: xem lại các bài dưới đây, hôm sau kiểm tra lại.'}</p>${ok / n < PASS && bad.length ? `<p class="wkls">${lessons(bad)}</p>` : ''}`;
+}
+const state = (k, P) => { const n = P.filter(p => E.D.wk[`${k}.${p}`]).length; return E.D.wk[k] ? '<b class="wkok">Đã xong</b>' : n ? `${n}/${P.length} việc` : ''; };
+function week(w, i, o, open) {
+  const k = o.k + i, h = o.id === 16, n = h ? 10 : 15, P = parts(w), [mk, mn] = (w.mock || ':').split(':');
+  const day = (d, t, b) => `<li><div class="wkd"><b>Ngày ${d}</b><span>${t}</span></div><div>${b}</div></li>`;
+  return `<details class="card wk" id="tuan-${o.id}-${i + 1}" ${open ? 'open' : ''}><summary><h3>${w.t}</h3><span class="mu sm" data-wks="${k}">${state(k, P)}</span><span class="wkg">${w.goal}</span></summary>
+<p class="wki">${w.think}</p><ol class="wkw">
+${day(1, 'Học đọc viết', `${box(k + '.a', 'Xem bài học và đọc sách')}<p class="wkls">${lessons(w.rw)}</p><p class="wkbs">${books(w.rd)}</p>`)}
+${day(2, 'Luyện đọc viết', `${auto(k + '.r', `${n} câu về ${names(w.rw)}`)}<p class="row">${btn(o, i, 'r', 'Làm bộ đọc viết', 1)}</p>${last(k, 'r')}`)}
+${day(3, 'Học Toán', `${box(k + '.b', 'Xem bài học và đọc sách')}<p class="wkls">${lessons(w.m)}</p><p class="wkbs">${books(w.md)}</p>`)}
+${day(4, 'Luyện Toán', `${auto(k + '.m', `${n} câu về ${names(w.m)}`)}<p class="row">${btn(o, i, 'm', 'Làm bộ Toán', 1)}</p>${last(k, 'm')}${w.rev ? `${auto(k + '.o', `10 câu ôn lại ${names(w.rev)}`)}<p class="row">${btn(o, i, 'o', 'Làm bộ ôn')}</p>${last(k, 'o')}` : ''}`)}
+${day(5, 'Chốt tuần', `${box(k + '.e', 'Làm lại các câu tới hạn trong <a href="#so-loi">sổ lỗi</a>')}${w.mock ? `${auto(k + '.t', `${w.task}`)}<p class="row"><button class="btn s y" data-do="${mk}" data-k="${mn}">${mk === 'full' ? 'Mở mock test' : mk === 'rw' ? 'Mở đề Reading and Writing' : 'Mở đề Toán'} ${mn}</button></p>` : `${auto(k + '.c', `Kiểm tra cuối tuần: 12 câu, ${mins} phút, đúng từ ${need} câu là đạt`)}<p class="row">${btn(o, i, 'c', 'Làm bài kiểm tra', 1)}</p>${last(k, 'c')}<p class="mu sm">Việc thêm của tuần: ${w.task}.</p>`}`)}
+</ol>${w.voc ? `<div class="wkv">${box(k + '.v', h ? `Ôn từ vựng bài ${w.voc[0]} đến ${w.voc[1]}` : 'Từ vựng, mỗi ngày một bài')}<p class="wkbs"><span class="wkb"><b>Bài</b>${Array.from({ length: w.voc[1] - w.voc[0] + 1 }, (_, j) => w.voc[0] + j).map(u => `<a href="#sach-tv-${two(u + 1)}" aria-label="Từ vựng, bài ${u}">${u}</a>`).join('')}</span></p></div>` : ''}<label class="wkt wka"><input type="checkbox" data-wk="${k}" ${E.D.wk[k] ? 'checked' : ''}><span>Đánh dấu cả tuần đã xong</span></label></details>`;
+}
+const SEC = 6 * 71 + 6 * 95, mins = Math.round(SEC / 60), need = Math.ceil(12 * PASS);
+const head = (a, n) => `<span class="bar"><i style="width:${a / n * 100}%"></i></span><b>${a}/${n} tuần</b>`;
+W.weeks = (K, o) => { sync(o.id); const now = Math.max(0, K.weeks.findIndex((w, i) => !E.D.wk[o.k + i])), dn = K.weeks.filter((w, i) => E.D.wk[o.k + i]).length; return `<p class="wkp">${head(dn, K.weeks.length)}</p>${K.weeks.map((w, i) => week(w, i, o, i === now)).join('')}`; };
+/* one set of a week, ready to open. p: r reading and writing, m math, o review, c end-of-week check */
+W.set = (id, i, p, seed) => {
+  const w = plan(id)[i], h = String(id) === '16', k = pre(id) + i, avoid = new Set(Object.keys(E.D.att)), go = (skills, n, diff) => E.pick({ skills, n, diff, seed, avoid }), key = `WK:${k}:${p}`, t = w.t.split(':')[0];
+  if (p === 'r') return E.practice(`${t}, đọc viết`, go(w.rw, h ? 10 : 15, w.lv), { key });
+  if (p === 'm') return E.practice(`${t}, Toán`, go(w.m, h ? 10 : 15, h ? 'X' : w.lv), { key });
+  if (p === 'o') return E.practice(`${t}, ôn Toán`, go(w.rev, 10, w.lv), { key });
+  return E.practice(`${t}, kiểm tra cuối tuần`, [...go(w.rw, 6, w.lv), ...go([...w.m, ...(w.rev || [])], 6, w.lv)], { key, timed: mins * 60 });
+};
+/* a tick changes the count beside it; the page itself is not drawn again, so nothing closes or jumps */
+document.addEventListener('change', e => { const x = e.target.dataset.wk; if (x === undefined) return; setTimeout(() => {
+  const k = x.split('.')[0], id = k[0] === 'a' ? '15' : '16', w = plan(id)[k.replace('a', '')]; sync(id);
+  const el = document.querySelector(`[data-wks="${k}"]`), all = document.querySelector(`.wka [data-wk="${k}"]`), top = document.querySelector('.wkp'); if (el) el.innerHTML = state(k, parts(w)); if (all) all.checked = !!E.D.wk[k]; if (top) top.innerHTML = head(plan(id).filter((_, i) => E.D.wk[pre(id) + i]).length, plan(id).length);
+}); });
+root.Program = W;
+})(window);

@@ -59,7 +59,7 @@ Q Which choice best describes the relationship between the texts?
 - Text 1 warns against a change, while Text 2 gives several examples of schools that made it. || Text 1 ủng hộ, không cảnh báo.
 E Text 1: ngủ nhiều hơn. Text 2: tập trong bóng tối, mất giờ làm, không ai trông em.
 #CID E
-P Sweetgrass baskets have been made on the coast of South Carolina for more than three hundred years. The skill was brought there by enslaved people from West Africa, who first used the baskets to clean rice. Today the baskets are sewn mostly as works of art. Many makers learned from their mothers or grandmothers, and some of their baskets are displayed in museums.
+P Sweetgrass baskets have been made on the coast of South Carolina for more than three hundred years. The skill was brought there by enslaved people from West Africa, who first used the baskets to clean rice. Today the baskets are sewn mostly as works of art. Many makers learned from their mothers or grandmothers, and some of their baskets are displayed in museums. A large one may take several weeks to finish. The makers still gather the grass by hand, as their families did, though it has become harder to find now that so much of the coast has been built over.
 Q According to the text, how were the baskets first used in South Carolina?
 + To clean rice
 - To carry sweetgrass || Sweetgrass là nguyên liệu, không phải thứ được chở.
@@ -75,7 +75,7 @@ Q Based on the text, how does the Mole react to the boat?
 - He asks how it was put together. || Mole chưa hiểu cách dùng, nhưng không hỏi về cách đóng thuyền.
 E "The Mole's whole heart went out to it at once": yêu thích ngay lập tức.
 #COT E
-P In the wild, an elephant spends most of the day looking for something to eat, and it has little time to be bored. Animals in zoos can become restless when they have nothing to do. Zookeeper Marta Ruiz believes that the zoo's elephants are calmer on days when they are given puzzles that hide food inside.
+P In the wild, an elephant spends most of the day looking for something to eat, and it has little time to be bored. Animals in zoos can become restless when they have nothing to do. Zookeeper Marta Ruiz believes that the zoo's elephants are calmer on days when they are given puzzles that hide food inside. She has worked with the animals for eleven years, and she says that she can tell from across the yard what sort of day it has been. Other keepers would like something more than her word. The puzzles take a whole morning to prepare, and the zoo has only two people to do it.
 Q Which finding, if true, would most directly support Ruiz's belief?
 + The elephants pace and swing their heads much less on days with puzzles than on days without them.
 - The elephants eat about the same amount of food on days with puzzles as they do on days without them. || Lượng ăn không cho biết voi có bình tĩnh hay không.
@@ -112,7 +112,7 @@ P Polar bears look white, but their skin is black, and each of their hairs is a 
 - appeared because the bears' skin had changed its color. || Da vẫn đen, chỉ tảo trong lông có màu.
 E Lông trong suốt; tảo xanh mọc bên trong: màu xanh là của tảo.
 #INF M
-P A town put up new streetlights on half of its streets. In the following year, the number of accidents on those streets fell by a third. It would be easy to give the lights all the credit. During the same year, however, the town also lowered the speed limit on every street, and accidents fell by almost as much on the streets that had not received new lights. This suggests that ______
+P A town put up new streetlights on half of its streets. In the following year, the number of accidents on those streets fell by a third. The mayor invited reporters to see the lights switched on and told them that money had never been better spent. It would be easy to give the lights all the credit. During the same year, however, the town also lowered the speed limit on every street, and accidents fell by almost as much on the streets that had not received new lights. This suggests that ______
 + most of the improvement was probably due to the lower speed limit.
 - the new streetlights had made driving in the town more dangerous. || Tai nạn vẫn giảm ở đường có đèn.
 - drivers in the town paid no attention to the lower speed limit. || Tai nạn giảm khắp nơi, nên có vẻ họ có tuân theo.

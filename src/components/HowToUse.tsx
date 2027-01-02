@@ -68,7 +68,7 @@ const STUDENT_PRACTICE: Step[] = [
 const STUDENT_CLASS: Step[] = [
   {
     title: "Do your teacher's tasks first",
-    text: "Tasks and today's homework are at the top of this page, with their deadlines. Open one, do it and hand it in on time.",
+    text: "Tasks and today's homework are in the Overview and under My tasks, with their deadlines. Open one, do it and hand it in on time.",
     vi: { title: "Làm bài giáo viên giao trước", text: "Bài giáo viên giao và bài tập về nhà hôm nay nằm ở đầu trang, kèm hạn nộp. Mở bài, làm và nộp đúng hạn." },
     href: "#tasks",
     link: "See my tasks",
@@ -130,7 +130,7 @@ const GUIDES: Record<GuideRole, Guide> = {
     title: "How to use Aenglish: a 2-minute guide for teachers",
     intro: "You teach the classes the school gives you, as lead teacher or teaching assistant. Here is the usual week.",
     steps: [
-      { title: "Open a class", text: "Each class card below opens the class page: students, the join code, the class team, the timetable, tasks, results and the course materials.", href: "#classes", link: "My classes" },
+      { title: "Open a class", text: "Each card in the class list opens the class page: students, the join code, the class team, the timetable, tasks, results and the course materials.", href: "#classes", link: "My classes" },
       { title: "Know your role", text: "Lead teachers do everything in the class. Teaching assistants see the materials and students, take attendance, write lesson notes and mark work, but can't change the course, timetable, tasks, students or fees. Your role shows on each class." },
       { title: "Teach each lesson from its page", text: "Every lesson on the timetable has a page with the course lesson it covers: aims, materials, the full lesson plan and the homework. For an online lesson, paste the Google Meet or Zoom link; students join from Aenglish and are marked present." },
       { title: "Write notes and add files", text: "On the lesson page, write notes with the note tool (headings, lists, links) and upload outside notes, slides or worksheets. Students in the class see what you publish, lesson after lesson." },

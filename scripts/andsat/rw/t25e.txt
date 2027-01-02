@@ -67,7 +67,7 @@ Q According to the text, what does Hiawatha do on summer evenings?
 - He tells stories that are full of wonder. || Cậu nghe, không kể.
 E "Sat", "Heard... Heard...": ngồi và nghe tiếng thông, tiếng nước.
 #CID M
-P Rainbows are never where they seem to be. Each one is made by sunlight that has bent inside drops of rain and come back toward the person who is looking. If you take a step to the left, the light reaches your eye from other drops, and the rainbow takes a step with you. Two people who stand side by side and point at the same rainbow are, strictly speaking, pointing at two different ones. This is why nobody has ever walked to the end of one.
+P Rainbows are never where they seem to be. Each one is made by sunlight that has bent inside drops of rain and come back toward the person who is looking. If you take a step to the left, the light reaches your eye from other drops, and the rainbow takes a step with you. Two people who stand side by side and point at the same rainbow are, strictly speaking, pointing at two different ones. This is why nobody has ever walked to the end of one. People have tried, of course, and some of them have been very wet when they came home.
 Q Which choice best states the main idea of the text?
 + A rainbow depends on where the person who sees it is standing.
 - A rainbow can be seen only by people who are standing still. || Bước đi thì cầu vồng đi theo, vẫn thấy.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - A rainbow looks nearer to one person than it does to another. || Đoạn nói hai người thấy hai cầu vồng khác nhau, không nói gần xa.
 E Bước một bước là cầu vồng khác; mỗi người thấy một cái riêng: tùy chỗ đứng của người nhìn.
 #COT M
-P Many children come home from school thirsty, and some of them have headaches because of it. Doctors say that they should drink several times a day. A school wants its students to drink more water. The school nurse claims that students will drink more if the water is colder.
+P Many children come home from school thirsty, and some of them have headaches because of it. Doctors say that they should drink several times a day. A school wants its students to drink more water. The school nurse claims that students will drink more if the water is colder. Not everyone at the school agrees with her. Some of the teachers think that students simply forget to drink, and that a sign on the wall would do more good. The head of the school has said that he will pay for a machine that cools the water, but only if somebody can show him that it works.
 Q Which finding, if true, would most directly support the nurse's claim?
 + Students drank more from a fountain in the week when its water was cooled than in the week before.
 - Students drank more from the fountain near the gym than from the one near the library. || Khác chỗ đặt, không biết có khác nhiệt độ hay không.
@@ -92,12 +92,13 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 E "no sadness of farewell" = xin đừng buồn khi tôi ra đi.
 #COQ M
 T Time Needed to Boil One Liter of Water (in Minutes)
+G bar
 R Pot|With a lid|Without a lid
 R Thin steel|6|8
 R Cast iron|9|13
 R Glass|8|11
 P Mina's class wanted to know how much time a lid saves when water is boiled. The students tested three pots, each with the same amount of water on the same stove. They found that a lid helped with every pot, and that it saved the most time with the one made of cast iron, ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + in which water boiled after 9 minutes with a lid but after 13 minutes without one.
 - in which water with a lid boiled after 9 minutes, one minute later than it did in glass. || So hai nồi với nhau, không cho thấy cái nắp tiết kiệm bao nhiêu.
 - in which water without a lid boiled after 13 minutes, the longest time of all. || Chỉ có số không nắp.
@@ -112,7 +113,7 @@ Q Which choice most logically completes the text?
 - the people of the town eat less bread than on other days. || Nếu vậy bánh phải thừa nhiều hơn.
 E Tiệm kia đóng cửa thứ Hai, khách phải mua ở đây, nên bánh hết sạch.
 #INF M
-P Walruses have a mustache of about five hundred stiff hairs, and they feed on the floor of cold seas where there is very little light. A trainer covered the eyes of a tame walrus and gave it small plastic shapes to feel. The animal could tell a triangle from a circle no larger than a coin, and it did so by touching the shapes only with its mustache. In the wild, it is likely that walruses use these hairs to ______
+P Walruses have a mustache of about five hundred stiff hairs, and they feed on the floor of cold seas where there is very little light. Each hair can be moved by itself, and an animal that is looking for food moves all of them without stopping, like someone who is feeling for a key in a deep bag. A trainer covered the eyes of a tame walrus and gave it small plastic shapes to feel. The animal could tell a triangle from a circle no larger than a coin, and it did so by touching the shapes only with its mustache. In the wild, it is likely that walruses use these hairs to ______
 Q Which choice most logically completes the text?
 + find shellfish that they cannot see.
 - keep their faces warm in the cold sea. || Thí nghiệm cho thấy ria dùng để CẢM NHẬN hình dạng.

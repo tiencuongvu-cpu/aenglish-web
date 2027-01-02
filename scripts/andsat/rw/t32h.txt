@@ -104,12 +104,13 @@ E "Who knows upon what soil they fed / Their... roots?": không biết cây đư
 K Claim có hai phần: NGỜ VỰC + vì KHÔNG BIẾT nguồn. Hai câu bẫy mỗi câu chỉ có một phần.
 #COQ X
 T Share of Drivers Who Stopped for a Person Waiting to Cross
+G bar
 R Crossing|Before the sign|First month|After one year
 R Sign that flashes all the time|41%|63%|44%
 R Sign that flashes when a button is pressed|40%|71%|69%
 R No new sign|42%|41%|43%
 P A city tested two kinds of warning sign at crossings and left a third group of crossings as they were. After a month, an official announced that both signs worked and that, since they worked about equally well, the city would buy the one that flashed all the time, which was cheaper. An engineer asked the city to wait. People stop seeing what is always there, she said, and a sign that flashes when nobody is crossing teaches drivers that it means nothing. She predicted that the effect of the cheaper sign would not last, and that the effect of the other would. A year later, she was shown to have been right on both counts: ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + at crossings where the sign flashed all the time, the share had fallen from 63% to 44%, and where it flashed at the press of a button, it was still 69%.
 - at crossings where the sign flashed at the press of a button, 69% of drivers stopped, compared with 43% at crossings that had been given no new sign. || Chỉ chứng minh một vế (loại nút bấm còn tác dụng).
 - at crossings where the sign flashed all the time, the share had risen from 41% to 63% in the first month but had then fallen to 44%. || Chỉ chứng minh vế kia (loại rẻ hết tác dụng).

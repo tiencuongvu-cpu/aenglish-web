@@ -42,7 +42,7 @@ Q Which choice best states the main purpose of the text?
 - To claim that the speaker has at last understood what God and man are || "if I could understand": giả định, ông CHƯA hiểu.
 E Hiểu được bông hoa nhỏ thì hiểu được cả Chúa và con người: điều bé nhất chứa BÍ ẨN lớn nhất.
 #TSP M
-P In 1324, Mansa Musa, the ruler of Mali, crossed the desert on his way to Mecca with thousands of followers and camels loaded with gold. **He stopped in Cairo, and he was generous.** He gave gold to officials, to the poor, and to the shopkeepers who overcharged him. So much of it passed into the city that gold lost part of its value there. An Arab writer who visited twelve years later reported that the price had still not recovered.
+P In 1324, Mansa Musa, the ruler of Mali, crossed the desert on his way to Mecca with thousands of followers and camels loaded with gold. **He stopped in Cairo, and he was generous.** He gave gold to officials, to the poor, and to the shopkeepers who overcharged him. So much of it passed into the city that gold lost part of its value there. An Arab writer who visited twelve years later reported that the price had still not recovered. Few visitors have ever done so much harm by giving so much away.
 Q Which choice best states the function of the bolded sentence in the text as a whole?
 + It introduces the behavior whose unexpected effect the rest of the text describes.
 - It explains why Mansa Musa had decided to make a long journey across the desert. || Ông đi Mecca; không phải đi để ban phát.
@@ -75,7 +75,7 @@ Q Based on the text, why were the voyages brought to an end?
 - They had failed to find the lands that they had been sent to discover. || "They were not voyages of discovery."
 E "They cost a fortune... that a merchant could not have brought for less": lợi KHÔNG BÕ chi phí.
 #COT M
-P In some cities, sparrows and finches weave the ends of used cigarettes into their nests. Biologist Tobias Lindgren claims that the birds do this because the tobacco that is left in them drives away the tiny insects that feed on young birds.
+P In some cities, sparrows and finches weave the ends of used cigarettes into their nests. Biologist Tobias Lindgren claims that the birds do this because the tobacco that is left in them drives away the tiny insects that feed on young birds. Tobacco has been used against insects in gardens for hundreds of years, he notes, so the idea is not as strange as it sounds. Others suppose that the birds simply take whatever is soft and lies near at hand. A city offers few feathers and little dry grass, and it offers a great many cigarettes.
 Q Which finding, if true, would most directly support Lindgren's claim?
 + Nests with many cigarette ends held fewer insects than nests with few cigarette ends did.
 - Nests with many cigarette ends held more insects than nests with few cigarette ends did. || Ngược với giả thuyết.
@@ -106,7 +106,7 @@ Q Which choice most effectively uses data from the graph to complete the text?
 - the share of visitors who came by bus fell from 24 to 9 percent while the share who came by car rose from 61 to 78. || Đảo ngược hai năm.
 E Cần cả hai chiều: xe buýt TĂNG 9 → 24, xe hơi GIẢM 78 → 61.
 #INF M
-P In old portraits of farm animals, the cows and pigs are enormous. Their bodies are as big as barns, and their heads and legs are tiny. Art historians once put this down to the clumsiness of country painters. But the same painters drew trees, gates, and people quite correctly. Letters show that the pictures were paid for by breeders, who sent them to customers far away to advertise their animals. The strange shapes of the animals therefore show not that the painters could not draw but that ______
+P In old portraits of farm animals, the cows and pigs are enormous. Their bodies are as big as barns, and their heads and legs are tiny. Art historians once put this down to the clumsiness of country painters. The pictures were hung in back halls and sold for very little. But the same painters drew trees, gates, and people quite correctly. Letters show that the pictures were paid for by breeders, who sent them to customers far away to advertise their animals. The strange shapes of the animals therefore show not that the painters could not draw but that ______
 Q Which choice most logically completes the text?
 + they drew what their customers wished to sell.
 - they had never seen a cow or a pig from close by. || Họa sĩ nông thôn vẽ mọi thứ khác đều đúng; không có bằng chứng này.

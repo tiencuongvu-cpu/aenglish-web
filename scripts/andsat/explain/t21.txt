@@ -52,11 +52,11 @@ B Gương mặt ở đây là của chính mình, không phải mặt người k
 D Soi gương chỉ là hình ảnh so sánh.
 M Tìm câu rời khỏi hình ảnh để nói thẳng với người đọc: "and so let...". Câu ấy cho biết mục đích là khuyên.
 
-@t21a.7 6f5455
+@t21a.7 fcb5f0
 S Tấm bọt khí lúc đầu định làm giấy dán tường. "Nobody did" (không ai thích).
 S Câu in đậm: "They THEN tried to sell it as a way of keeping greenhouses warm".
 S "That failed as well": lần thử thứ hai, cũng hỏng. Đáp án D.
-A Công dụng nổi tiếng là gói hàng, ở câu cuối.
+A Công dụng nổi tiếng là gói hàng, mãi gần cuối đoạn mới kể tới.
 B Nó không được thích vì vẻ ngoài, đã nói ở trước.
 C Ban đầu họ nghĩ tới tường nhà, không tới nông dân.
 M Chữ "as well" đếm giúp: đã có một lần hỏng trước đó. Câu in đậm là lần số hai. Đọc thêm một câu sau câu in đậm là chắc.
@@ -88,7 +88,7 @@ C Đây là giả thuyết cũ, đã bị bác.
 D Không nói vì trứng nhỏ nên bay được.
 M "It was long supposed" là bẫy cho người đọc nửa bài. Đáp án C viết lại đúng giả thuyết ấy. Đáp án đúng phải nằm sau "otherwise".
 
-@t21a.11 1d68b7
+@t21a.11 6377c1
 S Okafor: bắp cũ nổ kém vì mất NƯỚC, không vì điều gì khác.
 S Nếu đúng thì trả nước lại là nổ tốt.
 S C: bắp cũ để ba ngày với một thìa nước thì nổ như bắp mới.
@@ -115,12 +115,12 @@ C Mì lạnh bán chạy nhất khi nóng, nhưng khi mát chỉ 20. Rất phụ
 D Súp từ 85 xuống 15. Cũng phụ thuộc.
 M "No longer looks at it" = thời tiết không ảnh hưởng. Trong bảng, tìm CỘT có các số gần nhau nhất.
 
-@t21a.14 6f23bc
+@t21a.14 5d6b25
 S Bồ nông thấy rõ mẩu cá chết nhưng không lao xuống. Ném cá SỐNG thì tới ngay.
 S Khác nhau duy nhất là sống hay chết, tức là có động đậy.
 S Chúng thích cá cử động: C.
 A Không có gì về đói hay no.
-B Mòng biển có đó, nhưng khi có cá sống bồ nông vẫn tới.
+B Sai ở chỗ "on mornings when there were no gulls about" bồ nông cũng vẫn bỏ đi, nên không phải chúng bị mòng biển đuổi.
 D "Could see the scraps quite well from above."
 M Hai lần ném, một kết quả có, một không. Tìm điều KHÁC giữa hai lần. Mỗi câu trong bài đã loại sẵn một đáp án.
 
@@ -331,7 +331,7 @@ C Bài nói về tên gọi ngày nay, không nói cách làm bánh.
 D Bột chua đã có từ trước. Cô đầu bếp chỉ dùng nó.
 M Theo dõi một từ qua cả đoạn: sour dough là bột, rồi là thợ mỏ, rồi là người sống lâu. Ý chính là hành trình của từ ấy.
 
-@t21e.11 3b4429
+@t21e.11 13a275
 S Bay chữ V đỡ sức nhờ luồng khí sau cánh con trước. Con đầu không có ai phía trước.
 S Vậy chỗ đầu là mệt nhất.
 S D: tim con bay đầu đập nhanh hơn. Dấu hiệu gắng sức.
@@ -349,14 +349,14 @@ B Tả một cô gái nhỏ mà dữ.
 D Tả bờ đất nhiều hoa.
 M Ghép từ: foolish với fools, human beings với mortals. Văn cổ khó, nhưng chỉ cần hai từ khớp là đủ.
 
-@t21e.13 dfe105
+@t21e.13 c0c25c
 S Ý cần đỡ: buổi TỐI hộp LỚN bán chạy nhất.
-S Hàng Evening: nhỏ 12, vừa 33, lớn 47.
+S Nhóm Evening: nhỏ 12, vừa 33, lớn 47.
 S C nêu 47 hộp lớn và chỉ 12 hộp nhỏ.
-A Là hàng buổi chiều.
-B Là hàng buổi sáng.
+A Là nhóm buổi chiều.
+B Là nhóm buổi sáng.
 D Đúng buổi tối, nhưng nói hộp vừa. Không chứng minh được hộp lớn nhất.
-M Khóa hàng (Evening) trước, rồi cột (Large). A và B sai hàng, D sai cột.
+M Khóa nhóm (Evening) trước, rồi màu cột (Large). A và B sai nhóm, D sai màu cột.
 
 @t21e.14 1a588f
 S Chó Tess ra cổng lúc bốn giờ. Nhà tưởng nó biết giờ.
@@ -574,7 +574,7 @@ B Nhịp cho biết ai mệt, ai mới. Không nói là cách dạy, và chỉ l
 D "Came to an end" là sai.
 M Hai chi tiết lạ cuối bài (không ai mặc được, mua bông thì nhanh) cho thấy lý do KHÔNG phải là cần vải. Ý chính phải trả lời: vậy vì sao vẫn làm?
 
-@t21h.11 b4a618
+@t21h.11 8ae554
 S Morioka: bè đá bọt đã CHỞ san hô qua vùng biển rộng.
 S Bằng chứng tốt: đá ngoài khơi, sau nhiều tháng, có san hô SỐNG từ gần núi lửa.
 S A đúng từng điểm.
@@ -592,7 +592,7 @@ B Cung điện do Kubla Khan dựng, không phải người nói.
 C Có cô gái là nguồn cảm hứng. Nhưng chưa có mất, lấy lại hay sáng tạo.
 M "Could I" đảo ngữ = If I could. Nhận định có khuôn nếu thì, nên tìm câu thơ có điều kiện: could... would.
 
-@t21h.13 6fd2dc
+@t21h.13 87876e
 S Ủy viên: chuyển nhãn lên ngang mắt là đủ. Cô giám tuyển: ĐỘ DÀI mới là chính.
 S Lời cô: nhãn ngắn ở chỗ xấu vẫn nhiều người đọc, nhãn dài ở chỗ nào cũng bị bỏ qua.
 S D: 25 chữ dưới tầm mắt 52, 150 chữ ngang tầm mắt chỉ 19.
@@ -601,7 +601,7 @@ B Đổi cả độ dài lẫn vị trí. Không biết do cái nào. Đáp án 
 C Cả hai nhãn đều không ngắn, và 23 với 19 gần bằng nhau.
 M Muốn cho thấy X mạnh hơn Y: lấy X tốt + Y xấu so với X xấu + Y tốt. Bên có X tốt vẫn thắng là xong.
 
-@t21h.14 862f16
+@t21h.14 7d464b
 S Có cặp tinh tinh kéo khay không được. Tưởng chúng không hiểu việc.
 S Đổi bạn thì thành công "at the first attempt". Ghép lại thì hỏng như cũ.
 S Vậy chúng HIỂU, chỉ không chịu hợp tác với nhau: A. Trong khung câu "not that... but that".

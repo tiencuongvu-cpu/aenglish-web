@@ -1,6 +1,6 @@
 /** Checks the rules behind the live reports. Run: npx jiti scripts/check-reports.ts */
 import assert from "node:assert/strict";
-import { addDays, BINS, critAverages, CRITERIA, dm, initials, longDay, lowest, meanPct, mondayOf, seen, sumTypes, taskState, type Attempt } from "../src/lib/report/types";
+import { addDays, BINS, critAverages, CRITERIA, dm, initials, longDay, lowest, meanPct, mondayOf, seen, studyWeeks, sumTypes, taskState, type Attempt } from "../src/lib/report/types";
 
 // Every mark from 0 to 100, and a bonus above it, falls in exactly one column.
 for (let p = 0; p <= 110; p++) assert.equal(BINS.filter(([, lo, hi]) => p >= lo && p < hi).length, 1, `mark ${p}`);
@@ -31,4 +31,8 @@ assert.equal(initials("Nguyễn Minh Anh"), "MA");
 
 const a = (types: Attempt["types"]) => ({ types }) as Attempt;
 assert.deepEqual(sumTypes([a([{ label: "x", right: 1, total: 4 }, { label: "y", right: 4, total: 4 }]), a([{ label: "x", right: 2, total: 4 }])]).map((t) => [t.label, t.pct]), [["x", 38], ["y", 100]]);
+
+const wk = studyWeeks([{ day: "2026-12-28", student_id: "a" }, { day: "2027-01-02", student_id: "a" }, { day: "2027-01-02", student_id: "b" }, { day: "2026-12-27", student_id: "b" }], "2027-01-02", 3);
+assert.equal(wk.length, 8);
+assert.deepEqual(wk.slice(-2), [{ monday: "2026-12-21", active: 1, of: 3 }, { monday: "2026-12-28", active: 2, of: 3 }], "each student counts once a week");
 console.log("Live reports: all checks passed.");

@@ -67,7 +67,7 @@ Q According to the text, why does the little girl stay in bed?
 - She is hiding because she has done something wrong. || Không nói em làm gì sai.
 E "not daring to do so for fear of… Betty, whose slumbers must not be disturbed" → sợ đánh thức Betty.
 #CID M
-P In some ant colonies of the dry American Southwest, a few of the workers never leave the nest. They hang from the ceiling of a room deep underground, and the other workers feed them nectar until their bodies swell to the size of a grape. They are the colony's food store. When the rains fail and there are no flowers, a hungry ant goes to one of these swollen sisters and strokes her with its antennae, and she gives up a drop. Scientists call them honeypot ants, and one may hang in the same spot for months.
+P In some ant colonies of the dry American Southwest, a few of the workers never leave the nest. They hang from the ceiling of a room deep underground, and the other workers feed them nectar until their bodies swell to the size of a grape. They are the colony's food store. When the rains fail and there are no flowers, a hungry ant goes to one of these swollen sisters and strokes her with its antennae, and she gives up a drop. Scientists call them honeypot ants, and one may hang in the same spot for months. To the others, she seems to be not so much a sister as a cupboard.
 Q Which choice best states the main idea of the text?
 + Some ants serve their colony by storing food in their own bodies for times when it is scarce.
 - Some ants grow very large because they eat food that the rest of the colony needs. || Chúng được các kiến khác cho ăn để dự trữ, không giành phần.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Ants in the American Southwest dig deep nests in order to stay out of the heat. || Không nói lý do đào tổ sâu.
 E Cả đoạn: vài kiến thợ làm "kho thức ăn" sống, nhả ra khi hạn hán.
 #COT M
-P A jumping spider hunts without a web. It sees its prey, creeps close, and leaps. Its two large front eyes see sharply, but only a narrow part of the world at a time. Its six smaller eyes see almost all the way around, though less clearly. Biologist Lena Ortiz claims that the smaller eyes tell the spider where to point the larger ones.
+P A jumping spider hunts without a web. It sees its prey, creeps close, and leaps. Its two large front eyes see sharply, but only a narrow part of the world at a time. Its six smaller eyes see almost all the way around, though less clearly. Biologist Lena Ortiz claims that the smaller eyes tell the spider where to point the larger ones. The large ones are fixed in the head like a pair of binoculars, and she compares the spider to a person who is looking through such a pair at a wide field. Without some help, a person could search for a long time before finding the one bird in it.
 Q Which finding, if true, would most directly support Ortiz's claim?
 + When the smaller eyes were covered with paint, spiders did not turn toward insects that moved beside them, but they still leaped at insects in front.
 - When the larger eyes were covered with paint, spiders often leaped at small stones and leaves as well as at insects. || Nói mắt LỚN dùng để nhận ra con mồi, không nói mắt nhỏ chỉ hướng.
@@ -93,16 +93,17 @@ E Giọng nói của chính mình là điều bình thường nhất, vậy mà 
 #COQ M
 P A river is fresh and the sea is salty, and in an estuary the two meet. Salt water is heavier than fresh water, so it does not simply mix in. A student measured the salt in an estuary at two depths at four places along its length. She concluded that at every place the water near the bottom was saltier than the water at the surface, but that the difference was greatest in the middle of the estuary, where ______
 T Salt in the Water of an Estuary (grams per kilogram)
+G bar
 R Distance from the sea | At the surface | Near the bottom
 R 1 km | 29 | 33
 R 6 km | 12 | 27
 R 11 km | 5 | 18
 R 16 km | 1 | 2
-Q Which choice most effectively uses data from the table to complete the statement?
+Q Which choice most effectively uses data from the graph to complete the statement?
 + the water 6 km from the sea had 12 grams of salt at the surface and 27 near the bottom.
 - the water 1 km from the sea had 29 grams of salt at the surface and 33 near the bottom. || Chênh chỉ 4, và là nơi sát biển chứ không ở giữa.
 - the water near the bottom had 33 grams of salt at 1 km from the sea and 2 grams at 16 km. || So hai NƠI ở đáy, không so đáy với mặt.
-- the water 11 km from the sea had 5 grams of salt at the surface and 27 near the bottom. || Đọc sai bảng: ở 11 km, đáy là 18; 27 là của 6 km.
+- the water 11 km from the sea had 5 grams of salt at the surface and 27 near the bottom. || Đọc sai biểu đồ: ở 11 km, đáy là 18; 27 là của 6 km.
 E Chênh lệch: 4, 15, 13, 1. Lớn nhất là 15 ở 6 km (12 và 27).
 #INF M
 P A camera on a country road showed that drivers slowed down for a sign with a picture of a deer on it, but only for the first few weeks after the sign was put up. After that they passed it at their usual speed. On a second road, the same sign was covered for most of the year and was uncovered only in the two months when deer cross most often. There, drivers slowed down every year when the sign appeared. These results suggest that a warning sign may work best when ______

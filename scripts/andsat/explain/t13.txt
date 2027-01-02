@@ -52,13 +52,13 @@ B Căn nhà không có người ở là một chi tiết của cảnh, bài khô
 D Giọng kể có chút lạnh, nhưng người kể không nói mình muốn đi khỏi đó.
 M Khi đồ vật được tả như con người (personification), hãy hỏi: nếu là một người thì người ấy tính tình ra sao? Đó chính là "character of a place".
 
-@t13a.7 2c3b74
+@t13a.7 18ebeb
 S Câu trước: trộn bào tử vi khuẩn vào bê tông, chúng nằm ngủ nhiều năm.
 S Câu in đậm: khi nứt và nước thấm vào, vi khuẩn "awaken and begin to produce limestone". Đây là lúc vật liệu phản ứng với hư hỏng.
 S Câu sau: đá vôi lấp vết nứt. Vậy câu in đậm giải thích cơ chế: B.
-A Điểm yếu nằm ở câu CUỐI: vết nứt rộng hơn một milimét thì vi khuẩn không lấp nổi.
+A Điểm yếu nằm ở CUỐI đoạn: vết nứt rộng hơn một milimét thì vi khuẩn không lấp nổi.
 C Vấn đề cũ (bê tông nứt) được nêu ở câu đầu.
-D Kết quả thử qua "five winters" cũng nằm ở câu cuối, không phải câu in đậm.
+D Kết quả thử qua "five winters" cũng nằm ở phần cuối đoạn, không phải câu in đậm.
 M Trong bài về phát minh, các câu thường theo thứ tự: vấn đề, ý tưởng, cách hoạt động, kết quả, giới hạn. Gán nhãn từng câu rồi đáp án tự hiện ra.
 
 @t13a.8 5a74f1
@@ -88,7 +88,7 @@ C Chúng thôi dừng ở vài khúc sông. Số lượng sếu tăng hay giảm
 D Thứ bảo vệ chúng khỏi sói là nước ban đêm, không phải việc ăn ban ngày.
 M Câu báo trước số lượng ("two things", "three reasons") là khung của bài. Ý chính phải chứa đủ số thứ đó.
 
-@t13a.11 fcf5db
+@t13a.11 c3d37e
 S Lập luận của Arrieta có hai phần: bỏ làng vì LŨ, và có đủ thời gian "to take what they valued most".
 S Lũ thì để lại bùn. Kịp mang đồ quý thì nhà chỉ còn đồ nặng, ít giá trị.
 S C có cả hai: "a layer of river mud" và "heavy grinding stones but almost no metal tools or jewelry".
@@ -124,7 +124,7 @@ B "Proved" và "discourage" đều quá đà. Tiệm có ghế vẫn bán nhiề
 C Việc đọc ở nhà không hề được nghiên cứu.
 M Khi nhiều thứ đi cùng nhau thì không thể quy công cho một thứ. Đáp án đúng ở loại bài này hay dùng "might", "may", "could".
 
-@t13a.15 d23153
+@t13a.15 06c06d
 S Kêu suốt đêm rất tốn sức. Có con không kêu, chỉ ngồi cạnh con đang kêu để đón con cái.
 S Thí nghiệm: bỏ con kêu đi thì phần lớn con im lặng "began to call within minutes".
 S Vậy chúng vốn biết kêu, chỉ là không chịu tốn sức khi có con khác kêu thay: B.
@@ -322,7 +322,7 @@ C "Reserve" là kín đáo, và bài không nói ông thay đổi theo năm thá
 D Người kể chê bà "mean understanding". Không có câu nào cho biết ông nghĩ bà khôn hơn mình.
 M Đoạn tả hai người thì chia đôi: từ "Her mind" trở đi là bà Bennet. Chi tiết ở nửa sau không dùng để trả lời về ông được.
 
-@t13e.10 45ef65
+@t13e.10 77b99f
 S Lịch cũ: nông dân họp ở đền, định ngày cho từng nhóm tưới ruộng.
 S Bỏ lịch thì hỏng: sâu bọ trước kia "starved when all the fields were dry together" nay chuyển từ ruộng này sang ruộng khác, và mùa màng kém đi.
 S Vậy lịch chia nước còn bảo vệ cây khỏi sâu: C. Chữ "also" bao cả hai công dụng.
@@ -331,7 +331,7 @@ B Quan chức khuyên trồng càng nhiều càng tốt. Sâu bọ là hậu qu�
 D Ruộng trên đồi dùng ít hay nhiều nước hơn nơi khác không được so.
 M Bài kể "có X, bỏ X thì hỏng, đem X về" có ý chính là: X có công dụng mà người ta không ngờ tới.
 
-@t13e.11 e5de04
+@t13e.11 9b4bf7
 S Lund nói kiến nhận ra bạn cùng tổ bằng MÙI.
 S Muốn kiểm tra, giữ nguyên con kiến, chỉ đổi mùi của nó.
 S D: con cùng tổ bị rửa và bôi mùi tổ khác thì bị tấn công. Mùi đổi là bị coi thành kẻ lạ.
@@ -349,7 +349,7 @@ C Kể anh chọn con đường kia, không kèm sự tiếc nuối.
 D Nêu lý do chọn: cỏ còn nhiều, ít người đi.
 M Nhận định có từ chỉ cảm xúc (regret) thì câu trích phải có từ cảm xúc tương ứng (sorry). Dò từ cảm xúc trước.
 
-@t13e.13 6c2960
+@t13e.13 ef873e
 S Nhận định có hai phần: ngày thường học sinh lớn ngủ ÍT hơn hẳn; cuối tuần khác biệt "nearly disappeared".
 S Cần so nhóm 16 tới 18 với nhóm nhỏ ở cả hai cột. Ngày thường 6,9 so với 9,1; cuối tuần 9,2 so với 9,6.
 S Cách 2,2 giờ rồi chỉ còn 0,4 giờ: D.
@@ -358,7 +358,7 @@ B Chỉ có một nhóm tuổi so với chính nó.
 C Con số có thật nhưng đổi chỗ hai cột: 9,2 là cuối tuần, 6,9 mới là ngày thường.
 M Hai đáp án có cùng bộ số (C và D) thì khác nhau ở nhãn cột. Kiểm tra từng số với đúng tên cột của nó.
 
-@t13e.14 4c5047
+@t13e.14 615a74
 S Chim đất liền, nơi có cáo và mèo, thấy người là bay.
 S Chim trên đảo không bay, và đảo "have never had any large animals that hunt birds".
 S Chưa từng có kẻ săn thì chưa từng cần thói quen bỏ chạy: A.
@@ -574,7 +574,7 @@ C Bài không đo ngôn ngữ ít chữ viết đổi nhanh hay chậm hơn ngô
 D Bài nêu nhược điểm của cách so VĂN BẢN, nên câu này đảo ngược đánh giá.
 M Bài giới thiệu phương pháp mới luôn có hai phần: cách làm và điều tìm ra. Ý chính tốt phải ôm đủ cả hai.
 
-@t13h.11 7b08d7
+@t13h.11 f09e30
 S Có hai giả thuyết cạnh tranh. Ô nhiễm: cây bị hại trực tiếp. Brandt: cây "healthy", chỉ thiếu ong vì tiếng ồn.
 S Phép thử tách hai bên: đem phấn tới tận nơi thay ong. Nếu cây bệnh thì vẫn ít hạt; nếu cây khỏe thì hạt bình thường.
 S C: thụ phấn bằng tay thì "as many seeds as plants elsewhere". Cây khỏe, chỉ thiếu ong, đúng như Brandt nói.

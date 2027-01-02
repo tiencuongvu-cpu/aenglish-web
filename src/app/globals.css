@@ -112,6 +112,11 @@ a, button, summary, label, input, select, textarea {
     @apply mx-auto w-full max-w-6xl px-4 sm:px-8;
   }
 
+  /* Dashboards use the whole width of a laptop screen. */
+  .container-wide {
+    @apply mx-auto w-full max-w-[90rem] px-4 sm:px-6;
+  }
+
   /* Cards: a quiet one for everyday content and a raised one for highlights */
   .card {
     @apply rounded-2xl border border-line bg-white p-6;
@@ -373,4 +378,31 @@ dialog.rp-sheet::backdrop { background: rgb(18 17 23 / 0.45); }
 }
 @media (prefers-reduced-motion: reduce) {
   .rp-up, .rp-right, .rp-draw, .rp-pop, dialog.rp-sheet[open] { animation: none; }
+}
+
+/* Dashboards (components/dash/Workspace.tsx): compact, so that one part fits one computer screen. */
+.dash .card,
+.dash .card-pop { border-radius: 14px; padding: 16px; box-shadow: none; }
+.dash .h1 { font-size: 26px; line-height: 1.15; }
+.dash .h2 { font-size: 17px; line-height: 1.3; }
+.dash .btn,
+.dash .btn-ghost { min-height: 38px; padding: 6px 14px; }
+.dash-part { display: flex; flex-direction: column; gap: 14px; scroll-margin-top: 96px; }
+.dash-part[hidden] { display: none; }
+.dash-row { @apply -mx-4 flex gap-1.5 overflow-x-auto px-4 pb-1 sm:mx-0 sm:px-0; }
+.dash-item,
+.dash-page { @apply flex items-center gap-2 rounded-lg border border-line bg-white px-3 py-1.5 text-sm font-semibold whitespace-nowrap text-ink transition hover:border-ink focus-visible:outline-3 focus-visible:outline-brand-500; }
+.dash-item[aria-current] { @apply border-brand-600 bg-brand-50 font-bold text-brand-700; }
+.dash-page[aria-current] { @apply border-ink bg-ink font-bold text-white; }
+.dash-badge { @apply rounded-full bg-tang-500 px-1.5 text-xs leading-5 font-bold text-ink tabular-nums; }
+.dash-under { display: none; }
+/* A list that is longer than its card scrolls inside it on a computer. */
+@media (min-width: 1024px) {
+  .dash-scroll { max-height: var(--scroll, 300px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+  [data-side] .dash-row { @apply mx-0 flex-col gap-0.5 overflow-visible px-0 pb-0; }
+  [data-side] .dash-item,
+  [data-side] .dash-page { @apply border-transparent whitespace-normal hover:border-transparent hover:bg-paper-2; }
+  [data-side] .dash-page[aria-current] { @apply bg-ink hover:bg-ink; }
+  [data-side] .dash-item[aria-current] { @apply bg-brand-50; }
+  [data-side] .dash-under { display: block; @apply my-1 ml-4 border-l border-line pl-1.5; }
 }

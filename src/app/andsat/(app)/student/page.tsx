@@ -168,12 +168,12 @@ export default async function StudentHome() {
         <div className="mx-auto max-w-[1560px] space-y-3 px-4 pt-4 empty:hidden lg:px-6">
           {error && <NeedsUpdate />}
           {profile.status === "pending" && <p className="rounded-2xl bg-butter-100 p-4">Tài khoản đang chờ duyệt. Duyệt xong, bạn nhận được email và mọi phần học mở ngay. Trong lúc chờ, bạn xem được chương trình của hai khóa.</p>}
-          {active && starts.map(({ c, left }) => (
-            <section key={c.id} aria-label="Bắt đầu khóa học" className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 rounded-2xl border-2 border-ink bg-brand-50 px-4 py-3">
-              <p className="min-w-0 flex-1 basis-72 text-[15px]"><b>Bắt đầu {courseShort(c.course)}.</b> Chương trình, cách học và cách dùng tài khoản. Bước tiếp theo: {left[0].t.toLowerCase()}.</p>
-              <Link href={`/andsat/bat-dau/${c.id}`} className="btn-soft">Mở hướng dẫn</Link>
+          {active && starts.length > 0 && (
+            <section aria-label="Bắt đầu khóa học" className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 rounded-2xl border-2 border-ink bg-brand-50 px-4 py-3">
+              <p className="min-w-0 flex-1 basis-72 text-[15px]"><b>Bắt đầu khóa học.</b> Chương trình, cách học và cách dùng tài khoản. Bước tiếp theo: {starts[0].left[0].t.toLowerCase()}.</p>
+              <p className="flex flex-wrap gap-2">{starts.map(({ c }) => <Link key={c.id} href={`/andsat/bat-dau/${c.id}`} className="btn-soft">{starts.length > 1 ? courseShort(c.course) : "Mở hướng dẫn"}</Link>)}</p>
             </section>
-          ))}
+          )}
           <Soon next={next} today={now0} day={cal.days.find((d) => d.date === now0)} open={due1} />
         </div>
         <Desk title={`Chào ${profile.full_name.split(" ").at(-1)}`} sub={sc && goal && sc.total < goal ? `Còn ${goal - sc.total} điểm tới mục tiêu ${goal}.` : "Bấm một ô để mở báo cáo của mục đó."} actions={<><a href={A("luyen")} className="btn">Luyện tập</a><a href={A("thi-thu")} className="btn-soft">Thi thử</a></>} tabs={tabs} data={bd} />

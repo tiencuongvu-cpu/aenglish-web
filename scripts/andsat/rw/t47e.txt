@@ -67,15 +67,15 @@ Q According to the text, what can people who live in a wood do?
 - They can keep the trees from being moved by the breeze. || Không ai giữ được cây.
 E "every species of tree has its voice": mỗi loài có TIẾNG riêng.
 #CID M
-P In 1921, in a hot laboratory in Toronto, Frederick Banting and Charles Best were looking for something that would lower the sugar in the blood of sick dogs. They found it, and called it insulin. Within a year, it was saving the lives of children. Banting could have become very rich. Instead, his name was left off the patent, and the others sold it to the University of Toronto for one dollar each. They wanted to be sure that no single company would ever control it.
+P In 1921, in a hot laboratory in Toronto, Frederick Banting and Charles Best were looking for something that would lower the sugar in the blood of sick dogs. They found it, and called it insulin. Within a year, it was saving the lives of children. Banting could have become very rich. Instead, his name was left off the patent, and the others sold it to the University of Toronto for one dollar each. They wanted to be sure that no single company would ever control it. Many of the people who owed their lives to it never learned his name.
 Q According to the text, why was the patent sold for so little?
 + To keep any one company from controlling insulin
 - To thank the university for the use of its laboratory || Không nêu việc cảm ơn.
 - To pay for the treatment of children who were ill || Một đô không trả được gì; đoạn nêu lý do khác.
 - To show that insulin had not yet been tested well || Nó đã cứu trẻ em trong một năm.
-E Câu cuối: để KHÔNG một công ty nào nắm riêng insulin.
+E Gần cuối đoạn: để KHÔNG một công ty nào nắm riêng insulin.
 #COT E
-P A park keeper wanted people to stop walking across the grass. Designer Ana Ruiz told him that a second sign would do no good. People cross the grass, she claims, because the path takes too long, and they will use a path if it goes where they want to go.
+P A park keeper wanted people to stop walking across the grass. Designer Ana Ruiz told him that a second sign would do no good. People cross the grass, she claims, because the path takes too long, and they will use a path if it goes where they want to go. The keeper was not pleased. The first sign had cost a good deal, and he had chosen the words himself. Ruiz asked him to come and stand with her at the gate for an hour. They watched forty people go by. Nearly all of them read the sign, and nearly all of them then walked past it toward the bus stop on the other side.
 Q Which finding, if true, would most directly support Ruiz's claim?
 + After a straight path was built across the park, few people walked on the grass.
 - After a second sign was put up, few people walked on the grass. || Ngược: tấm biển lại có tác dụng.
@@ -105,7 +105,7 @@ Q Which choice most effectively uses data from the table to complete the example
 - they sold 34 glasses on Wednesday and 21 glasses on Tuesday. || Không nhắc nhiệt độ.
 E Trời nóng hơn → bán nhiều hơn: 68°F = 12 ly, 90°F = 51 ly.
 #INF E
-P A falafel shop near the station sells only one thing. There is no soup, no fish, and no cake. The line outside is often twenty people long, but it moves quickly, because nobody has to choose, and the cook is never waiting for something to come out of the oven. The restaurant next door has a menu of ninety dishes. There, people sit for a long time before they eat. Having less to offer may be one reason the shop can ______
+P A falafel shop near the station sells only one thing. There is no soup, no fish, and no cake. The line outside is often twenty people long, but it moves quickly, because nobody has to choose, and the cook is never waiting for something to come out of the oven. People have their money ready in their hands before they reach the door. The restaurant next door has a menu of ninety dishes. There, people sit for a long time before they eat. Having less to offer may be one reason the shop can ______
 Q Which choice most logically completes the text?
 + serve its customers so quickly.
 - sell so many kinds of food. || Ngược: chỉ bán một món.

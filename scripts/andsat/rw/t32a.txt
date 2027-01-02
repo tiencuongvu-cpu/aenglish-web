@@ -103,12 +103,13 @@ E Thế giới rộng bằng trái tim, trời cao bằng tâm hồn: kích thư
 K Ba câu kia cũng nói về rộng, cao, xa. Hỏi: điều gì QUYẾT ĐỊNH kích thước ấy? Chỉ câu đúng trả lời "heart" và "soul".
 #COQ X
 T Nestlings That Survived, by Number of Eggs Laid
+G bar
 R Nest|Chicks hatched|Chicks that left the nest|Chicks alive a year later
 R 5 eggs|4.8|4.5|1.6
 R 7 eggs|6.7|5.9|2.1
 R 9 eggs|8.5|7.0|1.4
 P Biologists who studied a small woodland bird wondered why most pairs lay seven eggs when many are able to lay nine. An assistant proposed that nine were simply too many to feed, and that the chicks starved in the nest. The senior biologist agreed that food was the key but thought that the assistant had put the losses in the wrong place. Larger families, she noted, did send more young birds out into the wood. But each of these had been given less to eat, and had left the nest underweight, and it was the winter that presented the bill. Her view is supported by the fact that ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + nests of nine eggs sent out 7.0 chicks, compared with 5.9 from nests of seven, but only 1.4 of them were alive a year later, compared with 2.1.
 - nests of nine eggs hatched 8.5 chicks, of which only 7.0 left the nest, while nests of five eggs hatched 4.8, of which 4.5 left the nest. || Mất trong tổ: đây là ý của người PHỤ TÁ.
 - nests of seven eggs had 2.1 chicks alive a year later, which was more than nests of five eggs had and more than nests of nine eggs had. || Cho biết bảy là tốt nhất, nhưng không cho biết chim chết Ở ĐÂU.

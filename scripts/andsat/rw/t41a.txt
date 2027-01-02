@@ -8,7 +8,7 @@ E Chỉ cần ấm nước nóng là có bữa ăn: ai cũng CHUẨN BỊ đư�
 #WIC M
 P A scallop has as many as two hundred small blue eyes along the edge of its shell. For a long time, biologists could not see what use they were to an animal without much of a brain. Then they showed scallops films of drifting specks. When the specks were of the right size to eat, the scallops opened their shells. When the specks were too small, they stayed shut. The eyes were evidently not there for ______.
 + decoration
-- protection || Đoạn không so mắt với việc bảo vệ; điều được chứng minh là mắt CÓ tác dụng thật.
+- warmth || Đoạn không hề nói tới nhiệt độ; thí nghiệm chỉ thử xem mắt có nhìn thấy vật trôi không.
 - food || Mắt giúp nhận ra thức ăn, nên câu phủ định này sai.
 - movement || Không nói gì về việc di chuyển của mắt.
 E Mắt nhìn được vật trôi để biết lúc nào mở vỏ: chúng CÓ ÍCH, không phải để trang trí.
@@ -67,7 +67,7 @@ Q Based on the text, what is true of the speaker?
 - He has lost his way in the city at night and has asked another man for help. || "dropped my eyes, unwilling to explain": tránh nói chuyện chứ không hỏi đường.
 E Đi một mình trong mưa, gặp người gác thì cúi mắt: CÔ ĐỘC và tránh người khác.
 #CID M
-P Much of the Netherlands lies below the level of the sea. For a thousand years, the Dutch have built walls around wet land and pumped the water out, first with windmills and then with engines. The land that is won in this way is called a polder. But there is a difficulty. When wet soil dries, it shrinks and sinks, and the ground falls a little lower every year. The pumps must then work harder, which dries the soil further. Engineers have begun to let water back into some of the polders.
+P Much of the Netherlands lies below the level of the sea. For a thousand years, the Dutch have built walls around wet land and pumped the water out, first with windmills and then with engines. The land that is won in this way is called a polder. But there is a difficulty. When wet soil dries, it shrinks and sinks, and the ground falls a little lower every year. The pumps must then work harder, which dries the soil further. Engineers have begun to let water back into some of the polders. Farmers there have not all welcomed the change, since a cow does not stand easily on wet ground.
 Q Based on the text, what is a result of pumping water out of the land?
 + The land sinks, so that more pumping is needed.
 - The land rises, so that the walls are no longer needed. || Ngược: đất lún xuống mỗi năm.
@@ -75,7 +75,7 @@ Q Based on the text, what is a result of pumping water out of the land?
 - The soil becomes wetter, so that engines must replace windmills. || Bơm làm đất KHÔ hơn.
 E Bơm → đất khô, co lại, lún → phải bơm mạnh hơn: vòng luẩn quẩn.
 #COT M
-P Some of the acacia trees on the plains of East Africa are home to small ants, which live inside the thorns. The thorns alone do not stop an elephant, which will eat almost any tree that it can reach. Ecologist Siv Aaltonen claims that the ants protect the trees from being eaten by elephants.
+P Some of the acacia trees on the plains of East Africa are home to small ants, which live inside the thorns. The thorns alone do not stop an elephant, which will eat almost any tree that it can reach. Ecologist Siv Aaltonen claims that the ants protect the trees from being eaten by elephants. The idea has its doubters. An elephant weighs several tons, they point out, and an ant weighs next to nothing. But the inside of the trunk is soft, and the ants go straight for it. A driver who once leaned against one of the trees told Aaltonen that he would not do so a second time.
 Q Which finding, if true, would most directly support Aaltonen's claim?
 + When the ants were removed from some of the trees, elephants ate far more from those trees than from others nearby.
 - When the ants were removed from some of the trees, elephants ate equally from those trees and from others nearby. || Có kiến hay không cũng như nhau: bác giả thuyết.
@@ -107,7 +107,7 @@ Q Which choice most effectively uses data from the graph to complete the text?
 - Sunday, when she rented 84 boats. || Gần như đông nhất.
 E "lose as little business as possible" → chọn ngày ít khách nhất: thứ Hai, 12 thuyền.
 #INF M
-P Desert rocks are often covered with a thin, dark skin that forms very slowly, perhaps the thickness of a sheet of paper in several thousand years. Long ago, people in the deserts of the American West made pictures on such rocks by scratching the dark skin away, so that the pale stone showed through. In some of the pictures, the scratched lines are still pale. In others, they have turned almost as dark as the rock around them. The pictures with dark lines are therefore likely to be ______
+P Desert rocks are often covered with a thin, dark skin that forms very slowly, perhaps the thickness of a sheet of paper in several thousand years. Long ago, people in the deserts of the American West made pictures on such rocks by scratching the dark skin away, so that the pale stone showed through. Sheep, hunters, and large spirals are among the things that can still be made out. In some of the pictures, the scratched lines are still pale. In others, they have turned almost as dark as the rock around them. The pictures with dark lines are therefore likely to be ______
 Q Which choice most logically completes the text?
 + older than the pictures with pale lines.
 - more carefully made than the pictures with pale lines. || Màu của nét không nói lên tay nghề.

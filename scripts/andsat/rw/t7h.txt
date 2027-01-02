@@ -67,7 +67,7 @@ Q Based on the text, what is true about Lucy?
 - She wishes that her cousin would be more open about her own feelings. || Không nói tới.
 E "So Lucy felt, or strove to feel" (cố ép mình khâm phục) nhưng "there was a rebellious spirit in her".
 #CID H
-P Of the many uses that people have found for spider silk, the oddest may be the one that proved most practical. During the Second World War, makers of gunsights and telescopes needed crosshairs finer than any metal wire. They kept black widow spiders in jars and drew out the silk by hand, winding it on small frames. The threads neither sagged in damp weather nor snapped in cold. Etched glass eventually replaced them, not because it performed better but because no one had to feed it.
+P Of the many uses that people have found for spider silk, the oddest may be the one that proved most practical. During the Second World War, makers of gunsights and telescopes needed crosshairs finer than any metal wire. They kept black widow spiders in jars and drew out the silk by hand, winding it on small frames. The threads neither sagged in damp weather nor snapped in cold. Etched glass eventually replaced them, not because it performed better but because no one had to feed it. Nobody, as far as we know, has ever proposed to bring the spiders back.
 Q Which choice best states the main idea of the text?
 + Spider silk served remarkably well in precision instruments and was given up only for reasons of convenience.
 - Spider silk was used in precision instruments because metal wire had become scarce during the Second World War. || Lý do là độ mảnh, không phải khan hiếm.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Spider silk was replaced in precision instruments when engineers learned to make threads that did not sag or snap. || Thay bằng kính khắc, và không vì hiệu năng.
 E Bền, mảnh, ổn; bị thay "not because it performed better but because no one had to feed it".
 #COT H
-P We often decide whether to trust a person on the telephone before that person has finished a second sentence. Psychologist Lucia Ferrante claims that people judge a stranger's honesty from the voice alone, and that what they respond to is not how high or low the voice is but how much its pitch varies from word to word.
+P We often decide whether to trust a person on the telephone before that person has finished a second sentence. Psychologist Lucia Ferrante claims that people judge a stranger's honesty from the voice alone, and that what they respond to is not how high or low the voice is but how much its pitch varies from word to word. She became interested in the question when she noticed how readily she believed one caller and how quickly she hung up on another, although the two had said almost the same words. Most of the people whom she asked about it were certain that they, at least, judged only by what was said.
 Q Which finding, if true, would most directly support both parts of Ferrante's claim?
 + Listeners who heard only recordings rated speakers with varied pitch as more honest, and shifting whole recordings higher or lower left the ratings unchanged.
 - Listeners who heard only recordings rated speakers with varied pitch as more honest, and they rated speakers with low voices as more honest than those with high ones. || Vế sau trái với "not how high or low".
@@ -92,14 +92,15 @@ Q Which quotation from The House of Mirth most effectively illustrates the stude
 E "Her simplest acts seemed the result of far-reaching intentions": hành động đơn giản nhất cũng trông như có tính toán.
 #COQ H
 T Survival of Two Kinds of Oyster Larvae (percent alive after ten days)
+G bar
 R Acidity of water|Wild larvae|Hatchery larvae
 R Present-day|74|78
 R Slightly raised|70|61
 R Strongly raised|58|22
 P Hatcheries breed oysters that grow quickly in today's oceans. Some biologists worry that in selecting for speed, breeders have unknowingly discarded traits that oysters will need as seawater becomes more acidic. The results of one experiment give weight to this worry: ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + hatchery larvae did slightly better than wild larvae in present-day water (78% versus 74%) but far worse in strongly acidic water (22% versus 58%).
-- both kinds of larvae survived less well as the water became more acidic, with the wild larvae falling from 74% to 58% and to levels lower still. || Không so hai loại; "lower still" không có trong bảng.
+- both kinds of larvae survived less well as the water became more acidic, with the wild larvae falling from 74% to 58% and to levels lower still. || Không so hai loại; "lower still" không có trong biểu đồ.
 - in water whose acidity had been slightly raised, 61% of the hatchery larvae survived, a smaller share than the 78% that survived in present-day water. || Chỉ nói loại trại giống, thiếu so với loại hoang dã.
 - wild larvae survived at a rate of 70% in slightly acidic water, nearly the same as the rate at which they survived in water of present-day acidity. || Chỉ nói loại hoang dã.
 E Nỗi lo: trại giống được cái này mất cái kia. Số liệu: hơn chút ở nước hiện nay, thua xa khi axit tăng mạnh.
@@ -111,7 +112,7 @@ P Travelers in the seventeenth century reported that the people of one Pacific i
 - the islanders considered pale blue shells to be more valuable than pale green ones. || Phân loại không cho biết giá trị.
 E Không có từ, nhưng tách được vỏ xanh dương với xanh lá: nhìn phân biệt được dù không gọi tên.
 #INF H
-P When a city replaced the stairs of one subway station with a wide ramp, planners predicted that crowding would ease, since a ramp of that width can carry more people per minute. Crowding grew worse. Cameras showed that on the stairs, people had kept to the right and moved at one another's pace, while on the ramp they passed, paused, and crossed in front of one another. Measured one at a time, walkers were faster on the ramp. The planners' error was to assume that ______
+P Stairs are slow, and nobody enjoys climbing them with a suitcase. When a city replaced the stairs of one subway station with a wide ramp, planners predicted that crowding would ease, since a ramp of that width can carry more people per minute. Crowding grew worse. Cameras showed that on the stairs, people had kept to the right and moved at one another's pace, while on the ramp they passed, paused, and crossed in front of one another. Measured one at a time, walkers were faster on the ramp. The planners' error was to assume that ______
 + whatever lets each person move more quickly will also let a crowd do so.
 - people walking on a ramp will move more quickly than people climbing stairs. || Điều này ĐÚNG khi đo từng người.
 - a wide ramp can be built in a station where there had been only stairs before. || Họ đã xây được, không phải sai lầm.

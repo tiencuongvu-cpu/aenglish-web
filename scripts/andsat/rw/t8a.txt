@@ -42,7 +42,7 @@ Q Which choice best states the main purpose of the text?
 - To suggest that a character is pretending not to notice that others are unhappy with her || Không có sự giả vờ hay bất mãn.
 E Bà vào nhầm mà chẳng ngạc nhiên, "as usual, bound on some quest of her own": đãng trí một cách dễ mến.
 #TSP M
-P Most trees that grow at the edge of the sea are killed by salt. Mangroves survive by several means. **Some species keep salt out altogether, filtering it at the root.** Others let it in and push it out again through their leaves, which glitter with crystals on dry days. Still others collect salt in old leaves and then drop them. No single method explains the success of the group; what its members share is a problem.
+P Most trees that grow at the edge of the sea are killed by salt. Mangroves survive by several means. **Some species keep salt out altogether, filtering it at the root.** Others let it in and push it out again through their leaves, which glitter with crystals on dry days. Still others collect salt in old leaves and then drop them. No single method explains the success of the group; what its members share is a problem. It is a problem, moreover, that returns twice a day with the tide.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It describes the first of several ways in which a group of trees meets a challenge.
 - It explains why one species of mangrove is more successful than the others are. || Không so sánh loài nào thành công hơn.
@@ -75,7 +75,7 @@ Q Based on the text, how does Mrs. Fitz-Adam respond to being ignored by Mrs. Ja
 - She pretends that she has not noticed Mrs. Jamieson come in. || Chính bà Jamieson giả vờ không thấy.
 E Đứng dậy, cúi chào rất thấp, "still Mrs. Fitz-Adam persevered": tiếp tục chào hỏi lễ phép thấy rõ.
 #COT M
-P A map of a South American coast, printed in Seville in 1561, made the man who signed it famous. He told his readers that he had seen every bay with his own eyes. Historian Diego Salas argues that the map was drawn from the reports of sailors and not, as its maker claimed, from his own voyage there.
+P A map of a South American coast, printed in Seville in 1561, made the man who signed it famous. He told his readers that he had seen every bay with his own eyes. Historian Diego Salas argues that the map was drawn from the reports of sailors and not, as its maker claimed, from his own voyage there. Salas has compared the map with letters in the archives of the port. Sailors were often paid, he says, for an hour of talk in a tavern about the coasts that they had passed, and a man with a good pen could make a handsome chart without once getting his feet wet. Buyers did not think to ask.
 Q Which finding, if true, would most directly support Salas's argument?
 + The map shows harbors that could be seen from the sea in detail but leaves out towns that any visitor who had landed would have passed.
 - The map contains several errors that also appear in maps of the same coast that were drawn by other people more than fifty years later. || Bản đồ sau chép lại lỗi, không cho biết nguồn của bản này.

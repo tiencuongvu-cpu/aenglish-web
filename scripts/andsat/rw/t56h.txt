@@ -100,15 +100,16 @@ E "he look'd, and sank": chỉ NHÌN các vì sao rồi CHÌM xuống; không ai
 #COQ X
 P A town replaced half of its streetlamps with brighter ones, and a year later, the streets with the new lamps had 30 burglaries, while those with the old lamps had 60. The mayor asked for money to replace the rest. A member of the council asked him to look at the year before as well. Burglaries had been falling everywhere, she said, and the new lamps had been put up first in streets that were already safe. She did not claim that the lamps were bad. She claimed only that the figures gave no sign that they had helped, since ______
 T Burglaries per Year
+G bar
 R Streets | Year before the change | Year after the change
 R Given new lamps | 40 | 30
 R Kept old lamps | 80 | 60
 R Whole town | 120 | 90
-Q Which choice most effectively uses data from the table to complete the statement?
+Q Which choice most effectively uses data from the graph to complete the statement?
 + burglaries fell by the same share, one-fourth, in the streets that were given new lamps and in the streets that kept their old ones.
 - burglaries fell by 10 in the streets that were given new lamps, from 40 in the year before the change to 30 in the year after it. || Chỉ nhìn nhóm có đèn mới thì thấy giảm, nghe như đèn có tác dụng, trái với điều bà nói.
 - there were half as many burglaries in the streets with new lamps as in the streets with old lamps in the year after the change. || Đây chính là con số mà thị trưởng dựa vào.
-- burglaries in the whole town fell from 120 to 90, which was the largest fall that the town had seen in a single year. || Bảng không có các năm khác, nên không thể nói là mức giảm lớn nhất.
+- burglaries in the whole town fell from 120 to 90, which was the largest fall that the town had seen in a single year. || Biểu đồ không có các năm khác, nên không thể nói là mức giảm lớn nhất.
 E 40→30 và 80→60 đều giảm MỘT PHẦN TƯ → có đèn mới hay không cũng giảm như nhau.
 K Khi hai nhóm xuất phát khác nhau (40 và 80), so TỈ LỆ thay đổi, không so số trừ. Luôn cần nhóm KHÔNG có đèn mới để đối chiếu.
 #INF H

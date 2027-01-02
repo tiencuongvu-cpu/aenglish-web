@@ -42,7 +42,7 @@ Q Which choice best states the main purpose of the text?
 - To explain why the speaker has decided to leave his farm || Không hề nói bỏ nông trại.
 E Bạn gọi thì ông không đứng đó viện cớ bận: "there is a time to talk". Đoạn nói CÁCH ông đáp lại bạn.
 #TSP E
-P Libraries used to keep track of their books with small paper cards. There was one card for each book, and the cards were kept in order in long wooden drawers. Today, most libraries use computers instead. Some have thrown their cards away. Others have given them to visitors to use as notepaper, and at least one artist has covered the walls of a library with them.
+P Libraries used to keep track of their books with small paper cards. There was one card for each book, and the cards were kept in order in long wooden drawers. Today, most libraries use computers instead. Some have thrown their cards away. Others have given them to visitors to use as notepaper, and at least one artist has covered the walls of a library with them. A few libraries still keep one drawer near the door, so that children can see how it worked. Older visitors often stop beside it and pull out a card or two, just to hear the sound of the drawer.
 Q Which choice best states the main purpose of the text?
 + To tell what has happened to an old tool now that libraries no longer need it
 - To argue that libraries should go back to using paper cards || Đoạn không đưa ra lời khuyên nào.
@@ -75,7 +75,7 @@ Q According to the text, why do scholars believe that people brought cats to Cyp
 - Cats had already been kept for thousands of years in other countries. || Đoạn nói đây là lúc người ta mới BẮT ĐẦU nuôi mèo.
 E "not native to Cyprus" + "will not swim sixty miles" → phải có người chở tới.
 #COT E
-P Meetings take up a great deal of time in most offices. A company lets its workers choose whether to hold meetings sitting or standing. Manager Luis Ferreira claims that meetings at which people stand are shorter but that no less is decided at them.
+P Meetings take up a great deal of time in most offices. A company lets its workers choose whether to hold meetings sitting or standing. Manager Luis Ferreira claims that meetings at which people stand are shorter but that no less is decided at them. Some of the workers are doubtful. A meeting that is short, they say, may be short only because everyone is in a hurry to sit down again, and the questions that were not settled come back on the following day. Ferreira has begun to keep a record of how long each meeting lasts and what is agreed at it.
 Q Which finding, if true, would most directly support Ferreira's claim?
 + Standing meetings took a third less time, and groups made as many decisions in them as in sitting ones.
 - Standing meetings took a third less time, and groups made fewer decisions in them than in sitting ones. || Ngắn hơn nhưng quyết định được ÍT hơn: trái vế hai.
@@ -92,12 +92,13 @@ Q Which quotation from the poem most effectively illustrates the claim?
 E "Till a' the seas gang dry" = tới khi mọi biển cạn khô: cực kỳ LÂU.
 #COQ M
 T Percentage of Seeds That Sprouted after Storage
+G bar
 R Kind of seed|After 1 year|After 10 years|After 25 years
 R Onion|90%|12%|0%
 R Wheat|95%|78%|31%
 R Mung bean|97%|94%|88%
 P Seed banks keep seeds in cold rooms so that plants can be grown again if they disappear from the fields. Some kinds of seed last much longer than others, and workers must take out the short-lived ones and plant them often in order to collect fresh seed. A worker at one seed bank said that onion seed should be replaced well before it has been stored for ten years, pointing out that ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + 90% of onion seeds sprouted after one year but only 12% after ten.
 - 90% of onion seeds sprouted after one year, compared with 97% of mung beans. || Sau một năm thì hành vẫn tốt; không cho thấy phải thay trước mười năm.
 - 78% of wheat seeds sprouted after ten years, compared with only 31% after twenty-five. || Nói về lúa mì, không phải HÀNH.
@@ -112,7 +113,7 @@ Q Which choice most logically completes the text?
 - unknown in most of Europe. || Đoạn tả phường hội ở châu Âu.
 E Phải vào phường, học sáu năm, chỉ nhận đàn ông: nghề của ĐÀN ÔNG đã qua đào tạo.
 #INF M
-P Parents often give a child a prize for reading a book. In one study, children who already liked to draw were divided into two groups. One group was promised a prize for drawing, and the other was not. Two weeks later, when no prizes were offered to anyone, the children who had received prizes spent only half as much time drawing as the others. Parents whose child already loves to read might therefore want to ______
+P It is natural to reward a child for doing something that is good for him, and most children are delighted with the reward. Parents often give a child a prize for reading a book. In one study, children who already liked to draw were divided into two groups. One group was promised a prize for drawing, and the other was not. Two weeks later, when no prizes were offered to anyone, the children who had received prizes spent only half as much time drawing as the others. Parents whose child already loves to read might therefore want to ______
 Q Which choice most logically completes the text?
 + think twice before offering a prize for it.
 - offer a larger prize for each new book. || Thưởng làm trẻ bớt thích; thưởng lớn hơn càng không hợp lý.

@@ -65,7 +65,7 @@ A Text 2 không cãi về độ đúng của bản in. Nó coi điểm đó là 
 B Text 2 nói họ KHÔNG có điện thoại phù hợp, không nói họ thích dùng cái gì.
 D Chi phí của thành phố không được nhắc ở cả hai đoạn. Chữ poorer nói về hành khách.
 M "The question is not X. It is Y": tác giả không cãi về X mà đổi sang Y. Đáp án đúng phải nói về Y.
-@t5a.9 9f0408
+@t5a.9 562a3e
 S Câu hỏi: chồi mọc tự nhiên hơn cây con trồng ở điểm nào?
 S Cây con trồng: nhiều cây chết vì thiếu nước.
 S Chồi mọc từ rễ và gốc cũ: không cần tưới, hợp đất sẵn, nên "far more of them survive".
@@ -82,7 +82,7 @@ A Anh ngồi nhìn lửa, có vẻ buồn, nhưng không câu nào nói anh hố
 B Họ nhìn anh dễ chịu, nhưng điều anh bực là tưởng họ nghi ngờ mình, không phải vì họ vui khi anh đi.
 C Biddy nhìn anh nhiều nhất. Pip không nói Biddy nghi ngờ anh nhiều hơn người kia.
 M As if + rồi một câu đính chính: nhân vật có cảm xúc mà chính họ biết là không có cơ sở. Đáp án phải giữ cả hai phần.
-@t5a.11 c0f2d7
+@t5a.11 8794ee
 S Giả thuyết: cây CANH GIỜ tỏa hương theo giờ bướm bay.
 S Nếu đúng thế thì khi bướm đổi giờ bay, hương cũng phải đổi giờ theo.
 S Đáp án đúng: nơi bướm bay lúc bình minh, hoa thơm nhất ngay trước bình minh.
@@ -114,7 +114,7 @@ A Bài kể chỗ bản được GIỮ suốt nhiều thế kỷ. Không có chu
 B Cùng người chép, cùng lọ mực mà kết quả khác nhau, nên độ mạnh của axit không phải lý do.
 C Axit có từ mực làm bằng mụn sồi và sắt. Hầm là nơi cất sách về sau, không phải chỗ chép.
 M "Even when" + những điều giống nhau: tác giả đang loại các nguyên nhân khác. Điều duy nhất còn khác chính là nguyên nhân.
-@t5a.15 da5076
+@t5a.15 4dc293
 S Lần thử hai: thẻ mười hai ô đã đóng sẵn hai dấu, và thẻ mười ô trống. Cả hai cần đúng mười lần mua.
 S Người có thẻ đóng sẵn đầy thẻ sớm hơn.
 S Quãng còn lại bằng nhau, phần thưởng bằng nhau. Khác biệt duy nhất là thẻ trông như đã bắt đầu.
@@ -284,7 +284,7 @@ A Text 1 ủng hộ việc đổi giờ, không cảnh báo. Nhãn của hai đo
 B Text 1 khẳng định ngay "Later school start times help teenagers". Text 2 thì khuyên suy nghĩ kỹ, không giục làm ngay.
 D Text 2 nói về việc nên cân nhắc TRƯỚC khi đổi. Không có chuyện đổi rồi bỏ.
 M Gắn nhãn cho từng đoạn bằng một hai chữ (lợi ích / vấn đề), rồi chọn đáp án có đúng hai nhãn đó theo đúng thứ tự.
-@t5e.9 803978
+@t5e.9 984e08
 S Chữ khóa: first used.
 S Câu hai: người bị bắt làm nô lệ từ Tây Phi "first used the baskets to clean rice".
 S Đáp án: làm sạch gạo.
@@ -300,7 +300,7 @@ B Mole chưa hiểu thuyền dùng làm gì, nhưng trong đoạn không hỏi c
 C Màu thuyền chỉ được tả. Không có ý chê.
 D Thuyền "just the size for two animals", vừa khít cho hai bạn.
 M "One's heart goes out to" thường là thương cảm, nhưng với đồ vật thì là yêu thích ngay. Đọc theo cảnh, đừng dịch từng chữ.
-@t5e.11 b0bb0c
+@t5e.11 2c18c8
 S Niềm tin: có đồ chơi giấu thức ăn thì voi BÌNH TĨNH hơn.
 S Cần hai thứ: so ngày có với ngày không, và một dấu hiệu của bình tĩnh hay bồn chồn.
 S Đi tới đi lui và lắc đầu là bồn chồn; ngày có đồ chơi thì ít hơn hẳn.
@@ -332,7 +332,7 @@ A Da gấu đen từ đầu tới cuối. Không có chi tiết da đổi màu.
 B Tảo MỌC trong lông, gấu không ăn nó.
 C Không ai nói gấu được lợi hay cần ẩn nấp trong vườn thú.
 M Chữ then giữa hai dấu phẩy ("The green color, then,") = "vậy là". Câu cần điền chỉ gom lại điều vừa nói.
-@t5e.15 93536b
+@t5e.15 a75dd9
 S Đường có đèn mới: tai nạn giảm một phần ba. Dễ tưởng là nhờ đèn.
 S Nhưng cùng năm đó thị trấn hạ tốc độ trên MỌI đường, và đường không có đèn mới cũng giảm gần bằng.
 S Cái chung của hai loại đường là giới hạn tốc độ. Nó là nguyên nhân chính.
@@ -520,7 +520,7 @@ A Họ tranh luận vì sao giống. Việc có giống nhau thì đã được 
 B Đúng một phần, nhưng đó là kết quả thí nghiệm, không phải điều cả đoạn hướng tới.
 C Trái với "do not conclude that lullabies share an ancestor".
 M Đoạn mở bằng một câu hỏi why thì ý chính là câu trả lời, thường ở cuối. Kết quả thí nghiệm ở giữa là bẫy.
-@t5h.11 ea5edc
+@t5h.11 7bf34d
 S Farouk: các vòng đá là CHUỒNG gia súc.
 S Bằng chứng trực tiếp phải là dấu vết của gia súc ở trong vòng.
 S Đất bên trong có nhiều phốt pho từ phân hơn hẳn đất ngay bên ngoài. Gia súc đã bị nhốt trong đó.
@@ -553,7 +553,7 @@ A Không có chi tiết nào về việc trả lời cho vừa ý người hỏi
 B Trái với dữ kiện "accuracy rose steadily", và bài không nói phép đo sót điều gì.
 D Nghe rất tự nhiên, nhưng bài không nhắc tới lỗi họ mắc. Lý do được đưa ra là cách chấm đã đổi.
 M "Whereas" trong câu trước chỗ trống chỉ ra điểm khác giữa hai lúc. Đáp án đúng đặt tên cho điểm khác đó: tiêu chuẩn.
-@t5h.15 576ca6
+@t5h.15 9f86f1
 S Một nửa số trại bị bỏ. Tường sập, "but only on farms that lay between other abandoned farms".
 S Chỉ cần một hàng xóm còn làm ruộng thì tường quanh đó đứng, vì người ấy dọn rãnh nước "that all of them shared".
 S Vậy điều quyết định là có ai gần đó chăm hệ thống chung, không phải thửa đất đó của ai.

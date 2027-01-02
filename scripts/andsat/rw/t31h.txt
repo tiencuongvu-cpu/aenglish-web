@@ -47,11 +47,11 @@ Q Which choice best describes the overall structure of the text?
 E Bốn dòng đầu: đau, tê dại. Hai dòng sau: nguyên nhân không phải ghen tị mà là QUÁ VUI với niềm vui của con chim, điều khá bất ngờ.
 K Chia đoạn ở dấu hai chấm sau "sunk", rồi gọi tên từng nửa: triệu chứng / nguyên nhân lạ.
 #TSP H
-P Physicians in the seventeenth century kept careful notes of the weather, because they believed that it governed disease. Modern historians of medicine usually pass over these pages with a smile. **Historians of climate have gone through them line by line.** From the physicians' daily entries on frost, wind, and the flowering of trees, they have been able to reconstruct the winters of several decades for which no other continuous record exists. The notes did not explain a single illness. They turned out, all the same, to be among the most useful things that their authors wrote.
+P Physicians in the seventeenth century kept careful notes of the weather, because they believed that it governed disease. Modern historians of medicine usually pass over these pages with a smile. **Historians of climate have gone through them line by line.** From the physicians' daily entries on frost, wind, and the flowering of trees, they have been able to reconstruct the winters of several decades for which no other continuous record exists. The notes did not explain a single illness. They turned out, all the same, to be among the most useful things that their authors wrote. Few of the physicians would have been pleased to learn why.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It introduces a group of readers for whom a neglected record has a value that its authors did not foresee.
 - It introduces a group of readers who agree with the physicians about the influence of weather on disease. || Họ dùng số liệu thời tiết, không tin thuyết về bệnh.
-- It criticizes a group of readers for spending too much time on notes that did not explain any illness. || Câu cuối khen: "among the most useful things".
+- It criticizes a group of readers for spending too much time on notes that did not explain any illness. || Phần cuối khen: "among the most useful things".
 - It explains why historians of medicine have paid so little attention to the physicians' notes on the weather. || Câu in đậm đối lập với họ, không giải thích họ.
 E Người này cười bỏ qua, người kia đọc từng dòng: cùng trang giấy, giá trị khác.
 #CTC X
@@ -82,7 +82,7 @@ Q Which choice best states the main idea of the text?
 E Dọn loài dưới đi, loài trên tràn xuống và lớn tốt hơn: nó ở trên cao vì bị cạnh tranh, không vì thích.
 K Đoạn đi từ giả định, qua hai phép thử, tới "then, were not what... preferred". Ý chính luôn là câu sửa giả định.
 #COT X
-P Sociologist Imre Halasz has found that people who own a dog know more of their neighbors by name than people who do not. Critics reply that sociable people may simply be more likely to get a dog. Halasz maintains that the dog itself makes the difference, because it forces its owner to be outdoors at the same hours as others every day.
+P Sociologist Imre Halasz has found that people who own a dog know more of their neighbors by name than people who do not. Critics reply that sociable people may simply be more likely to get a dog. Halasz maintains that the dog itself makes the difference, because it forces its owner to be outdoors at the same hours as others every day. Nobody doubts the numbers themselves. In the street where he lives, he says, he knew only the couple next door until his daughter came home with a puppy, and now he cannot buy a newspaper without being asked how it is. His critics smile at this story and remark that he has always been a talkative man.
 Q Which finding, if true, would most effectively support Halasz's position against that of his critics?
 + People who were given a dog by a relative who had died, and had not wanted one, knew more of their neighbors a year later than they had before.
 - People who owned a dog described themselves as more sociable than people who did not own one, and their friends agreed with them. || Ủng hộ phe PHÊ BÌNH: người quảng giao mới nuôi chó.
@@ -100,11 +100,12 @@ Q Which quotation from the song most effectively illustrates the student's claim
 E "task hast done" (xong việc), "ta'en thy wages" (đã nhận tiền công), "Home art gone" (về nhà nghỉ).
 #COQ X
 T Average Weight of Seedlings after Ten Weeks (grams)
+G bar
 R Soil|Without the fungus|With the fungus
 R Poor in phosphorus|4|9
 R Rich in phosphorus|14|12
 P A fungus that lives on the roots of many plants passes phosphorus to them and takes sugar in return. It is usually described as the plant's partner. Ecologist Rosalind Achebe prefers to speak of a tenant, who is welcome or not according to what he brings. The sugar, she points out, has to be paid in any case, whereas phosphorus is worth paying for only where it is scarce. The same fungus, on the same kind of plant, can therefore be a gain in one place and a cost in another. Her experiment bears this out: ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + in poor soil, seedlings with the fungus weighed 9 grams and those without it 4, but in rich soil, those with the fungus weighed 12 grams and those without it 14.
 - seedlings with the fungus weighed more than twice as much as those without it in soil that was poor in phosphorus, 9 grams as against 4, which was the largest difference that was found in the experiment. || Chỉ cho thấy "a gain"; thiếu nơi nấm thành gánh nặng.
 - seedlings without the fungus weighed 4 grams in soil that was poor in phosphorus and 14 grams in soil that was rich in it. || Cho thấy phốt pho quan trọng, không nói gì về nấm.
@@ -121,7 +122,7 @@ Q Which choice most logically completes the text?
 E Mỗi con lột vỏ hơn hai mươi lần, vỏ nào cũng hóa thạch được: một con có thể để lại nhiều hóa thạch.
 K "It is tempting... But": chỗ cám dỗ là coi mỗi hóa thạch bằng một con. Đáp án phải phá đúng phép tính đó.
 #INF H
-P Domino players have a saying that the first tile decides the game. To test it, a mathematician had a computer play a million games between equal players who chose their moves at random. The player who began won 50.1 percent of them. She then had it play a million games between equal players who chose their moves well. This time, the player who began won 57 percent. An early advantage, she concluded, is worth something only to ______
+P Domino players have a saying that the first tile decides the game. To test it, a mathematician had a computer play a million games between equal players who chose their moves at random. The player who began won 50.1 percent of them. That is hardly more than one would expect from tossing a coin. She then had it play a million games between equal players who chose their moves well. This time, the player who began won 57 percent. An early advantage, she concluded, is worth something only to ______
 Q Which choice most logically completes the text?
 + players who have the skill to make use of it.
 - players who are stronger than their opponents. || Hai người chơi trong cả hai lần đều NGANG nhau.

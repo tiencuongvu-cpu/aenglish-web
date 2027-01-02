@@ -65,7 +65,7 @@ B Text 2 không bảo tránh kể chuyện. Tác giả muốn người dân cùn
 C Text 2 nói dân quý tranh do họ góp ý, "whatever their colors or size". Màu và cỡ không phải điều quyết định.
 D Text 2 không chống việc chi tiền cho tranh tường, chỉ bàn cách làm cho đúng.
 M Hai đoạn không phải lúc nào cũng trái nhau. Ở đây Text 2 thêm điều Text 1 bỏ sót, nên đáp án có dạng "consider... not only...".
-@t3a.9 d56bfd
+@t3a.9 2de44a
 S Tìm câu nói về túi da: "keeps the eggs damp and hides them from the fish and insects that would otherwise eat them".
 S Có hai cái lợi: giữ ẩm và giấu trứng khỏi loài ăn trứng.
 S "Protects the eggs from animals that would eat them" viết lại cái lợi thứ hai.
@@ -82,7 +82,7 @@ A Bài so số câu hỏi, không so độ chính xác của sổ sách và thư
 C Nói về giá trị với nhà nghiên cứu (scholars), trong khi bài kể về khách tham quan. Cũng không có chuyện đoán sai nhiều lần.
 D Không ai đề nghị cất các lá thư đi. Đáp án biến một nhận xét thành một đề xuất.
 M Câu có "she concluded" ở cuối thường mang nửa sau của ý chính. Ghép nó với sự việc bất ngờ ở giữa bài.
-@t3a.11 67042f
+@t3a.11 835ed8
 S Giả thuyết có hai mắt xích: đốm hiện ra làm chim chần chừ, và nhờ vậy bướm có thời gian thoát.
 S Cần so bướm có đốm với bướm bị che đốm, để chắc chắn là nhờ đốm.
 S Đáp án đúng: chim "took longer to strike" bướm có đốm (mắt xích một) và nhiều con thoát hơn (mắt xích hai).
@@ -98,16 +98,16 @@ B Nói về bánh răng đồng đối xử như nhau với ăn mày và vua. Kh
 C Lên dây cho trẻ con miễn phí cho thấy ông tốt bụng, một nét khác của nhân vật.
 D Tả cửa tiệm hẹp và cửa sổ tối. Đây là bối cảnh, không phải con người.
 M Đáp án sai hay cùng nhân vật, cùng đồ vật (đồng hồ, chim cúc cu) nhưng cho thấy một nét tính cách khác. Bám vào đúng nét trong luận điểm.
-@t3a.13 473f6f
+@t3a.13 87167c
 S Kết luận có hai phần: từng thay đổi riêng lẻ đều giúp, và làm cả hai thì giúp nhiều nhất.
 S Nhìn tuần 4: không đổi gì 30, mỗi nhóm đổi một thứ 21 và 24, nhóm đổi cả hai 15.
 S Đáp án phải đặt 15 cạnh 21 và 24 để thấy cả hai tốt hơn một.
 A Nhóm không đổi gì chỉ cho thấy không làm gì thì không khá hơn. Chưa nói gì về việc kết hợp.
 C Con số 11 phút đúng, nhưng "a greater gain than any other group" thì sai: nhóm đổi cả hai giảm từ 31 xuống 15, tức là 16 phút.
 D Số liệu đúng, nhưng tuần 1 là trước khi thay đổi. Nó không cho thấy thay đổi nào có tác dụng.
-M Đáp án có so sánh nhất (greater than any other) phải kiểm tra với mọi hàng. Một hàng trái lại là đủ loại.
-@t3a.14 3f8052
-S Câu đầu nêu hai vấn đề: phải có con vật tới mang phấn, và không được khô trong lúc chờ.
+M Đáp án có so sánh nhất (greater than any other) phải kiểm tra với mọi nhóm. Một nhóm trái lại là đủ loại.
+@t3a.14 f9b8a3
+S Đoạn nêu hai vấn đề: phải có con vật tới mang phấn, và không được khô trong lúc chờ.
 S Nở ban đêm giải quyết vấn đề khô: nóng ban ngày làm mất nhiều nước.
 S Nở ban đêm cũng giải quyết vấn đề kia: bướm đêm và dơi hoạt động sau khi trời tối.
 S Kết luận phải gom cả hai: giữ được nước mà vẫn được thụ phấn.
@@ -293,16 +293,16 @@ A Bài không nhắc tới giá của loại gỗ nào.
 B Mặt sau dùng gỗ maple và tự nó khỏe. Không có chuyện mặt trước che cho mặt sau.
 D Ngược: maple mới là loại "heavier and stronger".
 M Khi bài tả hai thứ (spruce và maple), ghi đặc điểm của từng thứ ra hai cột. Đáp án sai hay đổi cột.
-@t3e.10 c049e1
+@t3e.10 4a9f86
 S Bắt đầu: bà Adeyemi chở ba người hàng xóm đi chợ.
 S Lớn dần: sáu người và hai xe, một lịch dán tường, rồi tên nhóm, danh sách chờ, kế hoạch mua xe.
-S Câu cuối nhắc lại sự khởi đầu nhỏ: bà "only asked whether anyone needed a ride".
+S Gần cuối đoạn có câu nhắc lại sự khởi đầu nhỏ: bà "only asked whether anyone needed a ride".
 S Ý chính: một việc giúp nhỏ thành một dịch vụ có tổ chức.
 B Nhóm định mua xe, nhưng bài không so chi phí với việc dùng nhiều xe nhỏ.
 C Thứ Bảy là ngày họ đi chợ. Bài không nói chợ đông hay vắng.
 D Tuyến xe buýt bị cắt là lý do bắt đầu. Không ai phải dọn đi.
 M Đoạn văn kể một chuỗi lớn dần: ý chính nối điểm đầu với điểm cuối. Chọn đáp án có grew, became, led to.
-@t3e.11 b21bc4
+@t3e.11 cdbdb0
 S Luận điểm so hai cách học: tự đặt câu và chép định nghĩa. Thứ được đo là NHỚ từ.
 S Đáp án đúng phải có cả hai nhóm và một phép đo trí nhớ sau một thời gian.
 S "A week later... recalled more of the words": đúng hai nhóm, đúng thứ cần đo.
@@ -326,7 +326,7 @@ A Có số học sinh của South nhưng không cho biết trường đó dạy 
 B So North với South mà thiếu số học sinh của South. Người đọc không so được.
 D East có nhiều ngôn ngữ nhất, nhưng không cho biết bao nhiêu học sinh. Mới có một nửa.
 M Luận điểm nối hai cột thì đáp án phải có số của CẢ hai cột. Thiếu một cột là loại.
-@t3e.14 edf99d
+@t3e.14 8f9252
 S Bướu lạc đà là mỡ. Khi thiếu thức ăn, cơ thể dùng mỡ đó và "the hump grows smaller".
 S Đọc ngược lại: bướu nhỏ và xệ nghĩa là mỡ đã bị dùng.
 S Mỡ bị dùng vì thiếu ăn một thời gian. Đáp án dùng probably, vừa mức.
@@ -487,7 +487,7 @@ B Người kể không nói mình mong đợi gì, và cũng không gặp điề
 C Người kể vừa mới tới ("You will like it here"), chưa rời đi.
 D Vườn và giếng được khoe để thuyết phục, không phải để cho thấy ông giỏi trồng cây.
 M Trong truyện, điều nhân vật KHÔNG trả lời quan trọng ngang điều họ nói. Tìm câu hỏi bị lảng đi.
-@t3h.7 c2c85d
+@t3h.7 07c895
 S "It is tempting to call this a simple mistake" đưa ra một cách hiểu dễ dãi.
 S "Yet" làm nó kém chắc: người sở hữu biết điều người mua không biết, nên giá cao hơn có thể có lý.
 S Câu cuối dè dặt: lý do này "surely accounts for some of it", chỉ một phần. Cách hiểu đầu không bị bác hẳn.
@@ -530,7 +530,7 @@ B Lặp lại điều đã biết: nơi ồn hơn thì giọng cao hơn. Cả ha
 C Cho thấy giọng cao có lợi cho việc sinh con, tức là chọn lọc qua nhiều đời, không phải một con tự điều chỉnh.
 D Nói về việc chọn chỗ ở, gần với cách giải thích mà Castell bác.
 M Khi có hai cách giải thích, hỏi với từng đáp án: "cách kia có giải thích được điều này không?" Nếu được thì đáp án chưa đủ mạnh.
-@t3h.12 1754c8
+@t3h.12 3e7375
 S Đề hỏi WEAKEN. Luận điểm của Mansour: báo "exaggerated the danger", phóng đại mức nguy hiểm.
 S Phóng đại nghĩa là báo viết nhiều hơn thực tế. Cần biết thực tế là bao nhiêu từ một nguồn khác.
 S Hồ sơ bệnh viện và tòa án cho thấy bạo lực "at least as high as" báo đăng. Vậy báo không phóng đại.
@@ -538,7 +538,7 @@ A Đăng nhiều trước khi có cảnh sát rồi bớt đi hợp với ý bá
 B Chủ báo có kho hàng ở bến cảng là có động cơ để phóng đại. Nó làm luận điểm mạnh hơn.
 D Báo nơi khác viết tương tự không cho biết báo ở đây viết đúng hay sai sự thật.
 M Chữ then chốt là exaggerated, misled, underestimated: muốn bác phải có số liệu độc lập về sự thật. Tìm đáp án có nguồn ngoài.
-@t3h.13 115e3a
+@t3h.13 a04ccd
 S Nửa một về Species A: chỉ khi có CẢ khói và nhiệt mới nảy mầm nhiều, riêng từng thứ thì không.
 S Số liệu: cả hai 71, chỉ khói 15, chỉ nhiệt 14, không có gì 12.
 S Nửa hai về Species B: bị hại bởi một thứ, không phải thứ kia. Nhiệt làm 58 xuống 21, khói vẫn 57.
@@ -546,8 +546,8 @@ S Đáp án đúng có "only with smoke and heat together" cho A, và tách nhi�
 B Có 71 cho A nhưng không nói riêng từng thứ thì sao. Với B, con số 20 là khi có cả hai nên không biết thứ nào gây hại.
 C Chỉ có số khi không xử lý gì. Chưa đụng tới lửa, khói hay nhiệt.
 D So A với B ở từng điều kiện. Luận điểm cần so các điều kiện với nhau trong CÙNG một loài.
-M "X alone", "but not by the other": cần số liệu của từng yếu tố riêng lẻ. Hàng kết hợp không nói được yếu tố nào có tác dụng.
-@t3h.14 9852ce
+M "X alone", "but not by the other": cần số liệu của từng yếu tố riêng lẻ. Nhóm kết hợp không nói được yếu tố nào có tác dụng.
+@t3h.14 18370c
 S Trồng vài giống tốt nhất: bốn năm thu hoạch tăng, năm thứ năm gần như mất trắng vì bệnh.
 S Trồng lẫn nhiều giống: năm thường thu ít hơn, nhưng năm có bệnh chỉ mất khoảng một phần mười.
 S Nông dân đổi một phần sản lượng lấy sự an toàn: tránh năm mất trắng.

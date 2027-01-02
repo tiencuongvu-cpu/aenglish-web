@@ -70,15 +70,15 @@ A Chuông nhà thờ chỉ báo tám giờ. Nó nhắc Jasper rằng đã tới 
 C Tiếng chuông được gió đưa tới "very distinctly", nghĩa là nghe rất rõ, không hề yếu.
 D Ông ta nói "at this moment", tức là việc đang xảy ra ngay sáng hôm đó.
 M Khi câu hỏi có chữ surprising, tìm một trạng từ hay cụm chỉ thái độ rồi đặt nó cạnh nội dung lời nói xem có chỏi nhau không.
-@t55a.10 116f40
+@t55a.10 0fc62b
 S Câu hỏi về lý do của người thợ. Câu thứ hai cho ngay lý do ấy: thợ chỉ cần "only one wooden form for each size instead of two".
 S Một khuôn thay vì hai là ít khuôn hơn. C nói lại đúng ý này bằng từ khác.
-S Câu cuối củng cố: giày trái phải chỉ trở lại khi máy làm cho việc đẽo khuôn theo cặp trở nên rẻ.
+S Gần cuối đoạn có câu củng cố: giày trái phải chỉ trở lại khi máy làm cho việc đẽo khuôn theo cặp trở nên rẻ.
 A Máy móc xuất hiện ở cuối truyện và chúng đẽo ĐƯỢC khuôn theo cặp, nhờ đó giày thẳng mới hết thời.
 B Da có mềm ra, "the leather gave way", sau vài tuần mang. Bài không nói thợ thiếu da mềm.
 D Bài viết thẳng "They were not comfortable at first", ngược với lựa chọn này.
 M Câu hỏi why thường được trả lời bằng chi tiết về lợi ích. Tìm chữ needed, could, instead of ở gần sự việc.
-@t55a.11 d3b690
+@t55a.11 f202bd
 S Voss cho rằng điệu múa là mẹo săn: nó giúp chồn "come close while its prey is looking at the show".
 S Bằng chứng tốt phải cho thấy hai việc: trong lúc múa, chồn tiến lại gần; và kết cục là bắt được thỏ.
 S D có đủ cả hai: "moved nearer to the rabbits as they did so" rồi "seizing one of them".
@@ -94,7 +94,7 @@ B Hai dòng này nói về trái đất buồn phải đi mượn niềm vui. Kh
 C Đám đông ở "halls of pleasure" chỉ cho thấy nửa vui. Nửa còn lại của nhận định không có gì minh họa.
 D "One by one" qua lối hẹp của nỗi đau gợi sự cô đơn, nhưng thiếu cảnh người ta kéo tới lúc vui.
 M Nhận định có chữ "and" thì đánh số từng nửa, rồi kiểm tra câu trích có đủ mọi số hay chưa.
-@t55a.13 4bd953
+@t55a.13 742e98
 S Kết luận của cô giáo có hai ý: nhóm tập buổi ngắn học nhanh hơn, và lúc đầu họ "were no better at the start".
 S Muốn chứng minh cả hai, phải có số tuần 1 bằng nhau và số tuần 8 chênh nhau.
 S A làm đúng vậy: cả hai nhóm cùng 14 từ ở tuần 1, rồi 41 so với 27 ở tuần 8.
@@ -102,7 +102,7 @@ B Chỉ nêu tuần 1 của nhóm hai buổi. Số liệu đúng nhưng không c
 C Theo dõi một nhóm duy nhất thì không có gì để so, nên không nói được buổi ngắn hơn hay kém buổi dài.
 D Nhóm bốn buổi vẫn tiến bộ trong tháng thứ hai là thật, nhưng thiếu nhóm buổi dài và thiếu điểm xuất phát.
 M Kết luận kiểu "học nhanh hơn dù xuất phát ngang nhau" cần bốn con số: đầu và cuối của hai nhóm.
-@t55a.14 42efe8
+@t55a.14 75710f
 S Hồ sơ cho biết ba thế hệ trẻ con đã chơi với ngôi nhà, và "Many of its chairs and plates are also gone".
 S Đồ nhỏ trong nhà đã mất dần vì bị chơi. Cái tủ đá cũng là một món nhỏ như thế.
 S Tác giả đã gạt khả năng thợ quên làm, nên cách giải thích còn lại là trẻ con làm mất nó: C.
@@ -286,7 +286,7 @@ B Bây giờ mới "the middle of May", chỉ ấm NHƯ giữa hè. Ông cũng k
 C Ông đang đi chậm để đỡ cho ngựa. Chuyện thư trễ một ngày là do người ra đề thêm vào.
 D Đường bụi là chi tiết tả cảnh. Cái làm ông thương ngựa là thời tiết nóng.
 M To favor trong văn cũ có nghĩa nương nhẹ, giữ sức cho. Gặp từ quen mà nghĩa quen không khớp, hãy dựa vào ngữ cảnh.
-@t55e.10 7ee954
+@t55e.10 0e0a8e
 S Câu đầu nêu hiện tượng: ở vùng đá vôi, sông "have a habit of disappearing".
 S Các câu giữa giải thích: nước mưa hơi chua đục lỗ trong đá, suối rơi xuống lỗ rồi chui ra ở sườn đồi khác.
 S C gộp nguyên nhân với hiện tượng: nước khoét đường trong đá nên sông chảy ngầm.
@@ -294,7 +294,7 @@ A Người ta thả lươn đánh dấu để THEO DÕI dòng nước, không ai
 B Bài nói mưa lấy chút axit từ không khí và đất, không so mưa vùng này với nơi khác.
 D Không câu nào nhắc tới nhà cửa hay sự an toàn khi xây trên đồi.
 M Ý chính phải phủ được câu đầu lẫn phần giải thích. Chi tiết lạ như con lươn thường bị đem ra làm bẫy.
-@t55e.11 1c3c49
+@t55e.11 b7584c
 S Menon cho rằng nhạc nhanh khiến người ta nhai nhanh. Người bồi bàn cho rằng trời sắp mưa mới là lý do.
 S Muốn nghiêng về Menon phải giữ thời tiết như nhau và chỉ đổi nhịp nhạc.
 S D làm đúng thế: "the same clear weather", nhạc nhanh thì khách ăn xong sớm hơn nhạc chậm.
@@ -310,7 +310,7 @@ A Hai dòng này nói vợ chồng là một và anh được yêu. Không có v
 C "I can no way repay" có chữ trả lại, nghe như tiền nong, nhưng ý là tình chồng quá lớn để đáp đền, không so với của cải.
 D Dòng này nói về tình của CHÍNH NGƯỜI VỢ, "My love", không phải tình của chồng dành cho bà.
 M Trong thơ cũ, thy là của anh, my là của em. Kiểm tra xem câu trích đang nói về tình cảm của ai.
-@t55e.13 d72a6d
+@t55e.13 f583ec
 S Cô giám đốc định mở lớp ballet vì đông người mới, rồi đổi ý sang taiko "instead". Lý do phải cho thấy taiko giữ người tốt hơn.
 S Tỉ lệ ở lại: taiko 28 trên 32, gần như đủ cả; ballet 21 trên 60, chừng một phần ba.
 S A nêu đúng hai cặp số này, nên giải thích được vì sao cô bỏ ballet chọn taiko.
@@ -326,7 +326,7 @@ A Nếu nhìn đồ ăn làm bớt đói thì dâu đã không hết sạch "at 
 B Độ đói của tuần đầu không được nhắc tới, và nó không giải thích vì sao trẻ chỉ dồn vào dâu.
 C Bánh quy vẫn là món cũ. Bài không cho lý do nào để nghĩ vị của nó đã đổi.
 M So hai lần thử, tìm đúng MỘT thứ thay đổi. Kết luận phải dựa trên thứ đó.
-@t55e.15 d3f128
+@t55e.15 951c8e
 S Giả thuyết cũ: cột nước là nước biển bị hút lên mây. Nếu đúng, mưa từ đám mây ấy "ought to taste of salt".
 S Thực tế, thủy thủ báo mưa "was fresh", không mặn. Dự đoán sai nên giả thuyết đổ.
 S Vậy nước trong cột đến từ không khí là chính, không phải từ biển: C.

@@ -85,7 +85,7 @@ Q Which choice best states the main idea of the text?
 E Công bố danh sách → người ta cầm danh sách đi tìm → xỉ sắt khớp gần hết danh sách → càng nhiều người nhầm.
 K Ý chính nằm ở chỗ bất ngờ: một việc làm để GIẢM thư lại làm thư TĂNG. Đáp án phải giải thích nghịch lý ấy.
 #COT H
-P Children who learn to play an instrument do better in mathematics than children who do not. Many people conclude that music trains the mind for numbers. Educational researcher Bram Solheim doubts this. He claims that parents who can pay for music lessons can usually pay for other kinds of help as well, and that it is this help, and not the music, that makes the difference.
+P Children who learn to play an instrument do better in mathematics than children who do not. Many people conclude that music trains the mind for numbers. Educational researcher Bram Solheim doubts this. He claims that parents who can pay for music lessons can usually pay for other kinds of help as well, and that it is this help, and not the music, that makes the difference. Music teachers have not been pleased to hear this. He tells them that he has nothing against violins. There may be excellent reasons for learning to play one, he says, but the marks that a child brings home in arithmetic should not be given as one of them until somebody has looked more closely.
 Q Which finding, if true, would most directly support Solheim's claim?
 + When children were given free instruments and lessons by lot, those who received them did no better in mathematics two years later than those who did not.
 - Children who had taken music lessons for five years did better in mathematics than children who had taken them for one year. || Có thể dùng để ủng hộ ý ngược lại: học nhạc càng lâu càng giỏi toán.
@@ -104,11 +104,12 @@ E "like you": ăn bánh mì, thiếu thốn, đau buồn, cần bạn: vua cũng
 K Nhận định có chữ "same... as any other person", nên trích dẫn phải có sự SO SÁNH: "like you".
 #COQ X
 T Average Time to Finish a Maze (in Seconds)
+G bar
 R Group|First try|Second try, same day|Second try, next day
 R Slept eight hours|102|88|61
 R Stayed awake|104|87|86
 P Volunteers were timed as they worked through a maze on a screen, and timed again later in the same day. That night, half of them slept for eight hours and half were kept awake, and in the morning all of them tried the maze once more. One of the researchers had predicted that sleeping would not only keep what had been learned from being lost but would add to it. A colleague had predicted that sleeping would merely protect it. The results favor the first prediction, because ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + the group that slept went from 88 seconds before the night to 61 after it, while the other group stayed almost the same, at 87 and 86.
 - the group that slept finished in 61 seconds the next day, while the group that stayed awake took 86 seconds. || Chỉ cho thấy nhóm ngủ nhanh hơn, có thể do nhóm kia bị MẤT bớt; chưa phân biệt được hai dự đoán.
 - both groups finished more quickly on their second try than on their first, by 14 seconds in one case and by 17 in the other. || Chuyện xảy ra trước đêm đó, không liên quan tới giấc ngủ.

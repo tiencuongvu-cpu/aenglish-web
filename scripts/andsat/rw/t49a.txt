@@ -42,7 +42,7 @@ Q Which choice best states the main purpose of the text?
 - To contrast the great age of the creature with the youth of the sponges around it || Bọt biển cũng "millennial growth" (nghìn năm), không trẻ.
 E "Far, far beneath", "uninvaded sleep", ánh sáng cũng chỉ lờ mờ → nơi nằm XA XÔI, không ai quấy rầy.
 #TSP M
-P An icebreaker does not cut through ice as a knife cuts through bread. Its front is rounded and slopes backward under the water. **The engines drive the ship forward until its front end rides up on top of the ice.** Then the great weight of the ship does the work, and the ice gives way beneath it. In very thick ice the captain may have to back up and do this again and again, moving ahead by only a ship's length each time.
+P An icebreaker does not cut through ice as a knife cuts through bread. Its front is rounded and slopes backward under the water. **The engines drive the ship forward until its front end rides up on top of the ice.** Then the great weight of the ship does the work, and the ice gives way beneath it. In very thick ice the captain may have to back up and do this again and again, moving ahead by only a ship's length each time. People who stand at the front of the ship say that they can feel it climb and then drop.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It describes a step in a process that the following sentence completes.
 - It gives an example of a mistake that new captains often make in the ice. || Lên trên băng là cách làm đúng, không phải lỗi.
@@ -75,7 +75,7 @@ Q Based on the text, why would pointing to one person be more effective than sho
 - It lets the person who has fallen know that the people nearby are not cruel. || Không liên quan đến suy nghĩ của người bị ngã.
 E Đám đông không giúp vì ai cũng nghĩ NGƯỜI KHÁC đã lo. Chỉ đích danh một người → người ấy không nghĩ thế được nữa.
 #COT M
-P Weaver ants live in the trees of warm countries, in nests that they make by pulling living leaves together. They attack almost any insect that comes near. Farmers in southern China have tied bamboo strips between their orange trees for centuries so that the ants can walk from one to the next. Agricultural scientist Mei Tan claims that a farmer with enough weaver ants can protect an orchard from insects as well as a farmer who uses chemical sprays.
+P Weaver ants live in the trees of warm countries, in nests that they make by pulling living leaves together. They attack almost any insect that comes near. Farmers in southern China have tied bamboo strips between their orange trees for centuries so that the ants can walk from one to the next. Agricultural scientist Mei Tan claims that a farmer with enough weaver ants can protect an orchard from insects as well as a farmer who uses chemical sprays. She does not expect everyone to agree. The ants bite, and nobody who picks oranges is fond of them.
 Q Which finding, if true, would most directly support Tan's claim?
 + Trees with weaver ants and sprayed trees in the same region lost about the same share of their fruit to insects.
 - Trees with weaver ants were visited by more birds and butterflies than sprayed trees in the same region were. || Chim bướm không cho biết trái cây có bị sâu hại không.
@@ -92,12 +92,13 @@ Q Which quotation from "The Inchcape Rock" most effectively illustrates the stud
 E "the very thing that he destroyed" = cái chuông. Lúc lạc trong biển, hắn ước được NGHE CHUÔNG.
 #COQ M
 T Minutes from Hill Road to the Train Station by Bus
+G bar
 R Time of day|Old route|New route
 R 8 a.m.|34|21
 R Noon|18|19
 R 5 p.m.|38|23
 P When the city gave buses their own lane on Hill Road, a shop owner complained that the lane had taken away his customers' parking and had not made the buses any faster. He had timed them himself, he said. It turned out that he rode the bus only once a day, to go home for lunch at noon. A rider who takes it to work in the morning and back in the evening would give a very different report, because ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + the new route saves 13 minutes at 8 a.m. and 15 minutes at 5 p.m.
 - the new route takes 1 minute longer at noon than the old route did. || Đúng số nhưng là giờ của chủ tiệm, không phải của người đi làm.
 - the old route took longer at 5 p.m. than it did at 8 a.m. or at noon. || Chỉ nói tuyến cũ, không so với tuyến mới.

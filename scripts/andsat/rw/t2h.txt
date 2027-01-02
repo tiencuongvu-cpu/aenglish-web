@@ -67,7 +67,7 @@ Q Which choice best states the main idea of the text?
 - Each generation of physicists rejects the theories of the previous one. || Trái: họ thích cái giống những gì đã học.
 E Câu cuối: vẻ đẹp cho biết nơi người khen được đào tạo hơn là lý thuyết đúng hay sai.
 #CID M
-P Peat bogs form where dead plants pile up in wet ground faster than they can decay. Because the plants' carbon stays locked in the soil, bogs hold roughly twice as much carbon as all the world's forests, though they cover far less land. When a bog is drained for farming, air reaches the peat, decay resumes, and the carbon begins to escape. A layer that took a thousand years to form can be lost in a few decades. For this reason, several countries have begun to block the old ditches and let the water back in.
+P Peat bogs form where dead plants pile up in wet ground faster than they can decay. Because the plants' carbon stays locked in the soil, bogs hold roughly twice as much carbon as all the world's forests, though they cover far less land. When a bog is drained for farming, air reaches the peat, decay resumes, and the carbon begins to escape. A layer that took a thousand years to form can be lost in a few decades. For this reason, several countries have begun to block the old ditches and let the water back in. The work is slow, but it costs little.
 Q According to the text, what happens when a peat bog is drained?
 + Plant material that had been preserved starts to break down.
 - New plants begin to pile up more quickly than before. || Bài không nói cây mới tích tụ.
@@ -75,7 +75,7 @@ Q According to the text, what happens when a peat bog is drained?
 - The land becomes too dry to be farmed. || Người ta rút nước để làm ruộng.
 E "Air reaches the peat, decay resumes": xác thực vật được giữ lại bắt đầu phân hủy.
 #COT H
-P The feeling that something is difficult does not always come from the thing itself. We may notice that our minds are working hard without noticing what is making them do so. Psychologist Nadia Karim proposes that people judge a task as harder when its instructions are printed in a font that is difficult to read, because they mistake the effort of reading for the effort of doing.
+P The feeling that something is difficult does not always come from the thing itself. We may notice that our minds are working hard without noticing what is making them do so. Psychologist Nadia Karim proposes that people judge a task as harder when its instructions are printed in a font that is difficult to read, because they mistake the effort of reading for the effort of doing. A student who has struggled through a page of cramped gray letters, she says, closes the book with the impression that the subject itself is hard. Nobody has told the student otherwise, and the student does not think of asking whether the page might be to blame.
 Q Which finding, if true, would most directly support Karim's explanation?
 + When participants were told that the font was hard to read, their judgments of the task's difficulty no longer depended on the font.
 - Participants who read the hard-to-read font took longer to finish the task itself and made more mistakes than those who read the easier font. || Nếu việc thật sự khó hơn thì không còn là "nhầm lẫn".
@@ -92,19 +92,20 @@ Q Which finding, if true, would most directly support Duarte's claim?
 E Chết nhiều hơn sinh mà số hộ vẫn tăng: phần tăng phải đến từ người nhập cư. Loại được giải thích đối lập.
 #COQ H
 T Mean Reaction Time (Milliseconds) by Hours of Sleep and Caffeine
+G bar
 R Hours of sleep|No caffeine|Caffeine
 R 8|250|246
 R 6|281|262
 R 4|342|301
 P Researchers measured how quickly participants responded to a signal after different amounts of sleep, with and without caffeine. They concluded that caffeine is most helpful to people who have slept the least but does not fully make up for lost sleep. The data support both parts of this conclusion: ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + caffeine shortened reaction time by 41 milliseconds after four hours of sleep but by only 4 after eight, and participants who slept four hours with caffeine (301) were still slower than those who slept eight without it (250).
 - participants who slept four hours without caffeine had the slowest mean reaction time, 342 milliseconds, and those who slept eight hours with caffeine had the fastest, 246. || Chỉ nêu hai cực, không cho thấy mức giúp của caffeine theo giờ ngủ.
 - caffeine shortened reaction time after eight, six, and four hours of sleep, and participants who slept six hours with caffeine (262) were faster than those who slept six hours without it, which shows how useful caffeine can be. || Chỉ nói có tác dụng, không chứng minh hai phần của kết luận.
 - participants who slept six hours with caffeine (262) were nearly as fast as those who slept eight hours without it (250). || Chỉ hỗ trợ một phần, và không so sánh mức giúp giữa các nhóm.
 E Kết luận có HAI phần. Phần 1: so mức giảm 342−301 = 41 với 250−246 = 4. Phần 2: 301 vẫn chậm hơn 250.
 #INF H
-P When a species of cricket arrived on an island about a century ago, its males sang to attract females. A parasitic fly that locates crickets by their song arrived later. Within about twenty generations, most males on the island had a wing shape that makes singing impossible. Silent males can mate only by waiting near a male that still sings and intercepting the females he attracts. If every male on the island became silent, then ______
+P When a species of cricket arrived on an island about a century ago, its males sang to attract females. A parasitic fly that locates crickets by their song arrived later. It lays its young on the singer, and within about a week they have killed him. Within about twenty generations, most males on the island had a wing shape that makes singing impossible. Silent males can mate only by waiting near a male that still sings and intercepting the females he attracts. If every male on the island became silent, then ______
 + the advantage that silence gives an individual male would come at the cost of his ability to find mates.
 - the flies would locate crickets more easily than before. || Ruồi tìm bằng tiếng hát; không còn tiếng thì khó hơn.
 - females would begin to sing in order to attract males that had stopped singing on the island. || Vô căn cứ.

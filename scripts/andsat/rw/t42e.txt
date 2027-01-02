@@ -92,12 +92,13 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 E "Come to my arms, my beamish boy!": lời người cha ôm mừng con SAU chiến thắng.
 #COQ M
 T Average Speed of Cars on One Road (kilometers per hour)
+G bar
 R Place|Before the camera|After the camera
 R 1 kilometer before the camera|82|81
 R At the camera|80|58
 R 1 kilometer after the camera|82|86
 P A town put up a speed camera on a straight road where the limit was 60 kilometers per hour. The mayor was proud of the result. An engineer measured the speed of the cars in three places and was less pleased. Drivers slowed down for the camera, she said, but they then seemed to make up for the time that they had lost: one kilometer after the camera, the average speed ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + had risen from 82 to 86 kilometers per hour.
 - had fallen from 80 to 58 kilometers per hour. || Đó là số đo ngay tại chỗ đặt máy.
 - had fallen from 82 to 81 kilometers per hour. || Đó là chỗ trước máy 1 km.

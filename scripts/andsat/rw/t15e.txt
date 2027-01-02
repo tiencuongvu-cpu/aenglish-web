@@ -67,7 +67,7 @@ Q According to the text, why was the house small?
 - The winds of the prairie made large houses unsafe. || Đoạn này không nhắc tới gió.
 E "For the lumber to build it had to be carried by wagon many miles": "for" ở đây nghĩa là "vì".
 #CID M
-P In the early 1700s, paper was made from old rags, and there were never enough of them. A French scientist, René de Réaumur, noticed that wasps build their nests from a kind of paper, which they make by chewing wood. He suggested that people might learn from the wasps and make paper from trees. He never tried it himself, and no one took up his idea during his lifetime. More than a century later, mills in Europe and America began to turn wood into paper, and it is made in this way today.
+P In the early 1700s, paper was made from old rags, and there were never enough of them. A French scientist, René de Réaumur, noticed that wasps build their nests from a kind of paper, which they make by chewing wood. He suggested that people might learn from the wasps and make paper from trees. He never tried it himself, and no one took up his idea during his lifetime. More than a century later, mills in Europe and America began to turn wood into paper, and it is made in this way today. Few of the people who write on it have ever heard of Réaumur.
 Q Which choice best states the main idea of the text?
 + A scientist who watched wasps foresaw a way of making paper that was adopted only long after his time.
 - A scientist who studied wasps persuaded the mills of his day to make their paper from wood and not from rags. || Không ai làm theo ý ông khi ông còn sống.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - A machine for making paper from wood was built by a scientist but was forgotten for more than a century. || Ông chỉ gợi ý, "never tried it himself".
 E Hai vế: ông nghĩ ra nhờ quan sát ong; hơn một thế kỷ sau người ta mới làm.
 #COT E
-P Winter in the high mountains is long, and there is little to eat. Some birds hide seeds in autumn and dig them up in winter. Biologist Anton Weiss claims that one such bird, the nutcracker, finds its seeds by remembering where they are and not by smelling them.
+P Winter in the high mountains is long, and there is little to eat. Some birds hide seeds in autumn and dig them up in winter. Biologist Anton Weiss claims that one such bird, the nutcracker, finds its seeds by remembering where they are and not by smelling them. A single bird may hide thousands of seeds in a season, in places that are spread over many kilometers, and by the time it comes back they lie under deep snow. A visitor who watches one land on an empty white slope and begin to dig is likely to think that it must be guessing.
 Q Which finding, if true, would most directly support Weiss's claim?
 + Nutcrackers dug at the right places even when researchers had secretly removed the seeds.
 - Nutcrackers hid more seeds in years when the trees produced a large number of cones. || Nói về số lượng, không về cách tìm lại.
@@ -106,7 +106,7 @@ Q Which choice most effectively uses data from the graph to complete the text?
 - fluorescent bulbs cost 10 dollars a month and LED bulbs cost 4, while incandescent bulbs cost 14. || Đọc nhầm cột của halogen và fluorescent.
 E Lời gia đình có hai vế: cả hai loại đều rẻ hơn (14 so với 4 và 3) và hai loại gần như nhau (4 so với 3).
 #INF M
-P Runes are letters that were used in northern Europe before the Latin alphabet arrived. They are made almost entirely of straight lines, and none of the lines run from side to side. Most early runes were cut into wood. Wood has a grain, that is, lines of its own that run along its length, and a cut made in the same direction as the grain is hard to see and may split the wood. The shapes of runes were probably chosen ______
+P Runes are letters that were used in northern Europe before the Latin alphabet arrived. They are made almost entirely of straight lines, and none of the lines run from side to side. Most early runes were cut into wood. People carved them on boxes, on tools, and on small sticks that were passed from hand to hand like letters. Wood has a grain, that is, lines of its own that run along its length, and a cut made in the same direction as the grain is hard to see and may split the wood. The shapes of runes were probably chosen ______
 Q Which choice most logically completes the text?
 + to suit the material on which they were written.
 - to make them difficult for strangers to read. || Đoạn không nói tới việc giữ bí mật.

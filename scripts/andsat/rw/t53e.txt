@@ -67,7 +67,7 @@ Q According to the text, how does the boy know that his father was an Englishman
 - His father used to speak of it. || Cha mất khi cậu còn quá nhỏ; mẹ mới là người kể.
 E Chữ "because" chỉ thẳng lý do: "because his mamma had told him so" → mẹ cậu đã kể cho cậu.
 #CID M
-P A levee is a long wall of earth beside a river. It keeps the water off the fields, and farmers who live behind one sleep better at night. But a river that floods leaves a thin layer of rich mud on the land. Behind a levee, no new mud arrives. Over many years the soil dries and packs down, and the land slowly sinks. Some towns beside the Mississippi River now lie lower than the river that runs past them.
+P A levee is a long wall of earth beside a river. It keeps the water off the fields, and farmers who live behind one sleep better at night. But a river that floods leaves a thin layer of rich mud on the land. Behind a levee, no new mud arrives. Over many years the soil dries and packs down, and the land slowly sinks. Some towns beside the Mississippi River now lie lower than the river that runs past them. The people who live there cannot simply take the wall away, and so every few years they make it a little higher.
 Q Which choice best states the main idea of the text?
 + A levee protects land from floods but can cause the land to sink over time.
 - Farmers who live beside a river need to build a levee in order to have rich soil. || Ngược lại: đê chặn mất bùn màu mỡ.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - The mud that a river leaves behind when it floods is harmful to fields. || Bùn ấy "rich", tốt cho đất.
 E Hai mặt của con đê: chặn lũ (lợi) NHƯNG đất lún dần (hại).
 #COT M
-P A hospital put bottles of hand sanitizer beside every door, but many visitors walked past them. Designer Tomas Reyes thought that people did not see the bottles because their eyes were on the floor signs that showed them where to go. He claimed that more visitors would use the sanitizer if it were placed where they already had to look.
+P A hospital put bottles of hand sanitizer beside every door, but many visitors walked past them. Designer Tomas Reyes thought that people did not see the bottles because their eyes were on the floor signs that showed them where to go. He claimed that more visitors would use the sanitizer if it were placed where they already had to look. The manager of the hospital had another plan. She wanted to buy larger bottles in a brighter color, and she had already chosen one. Reyes asked her to walk from the front door to the elevator and then to tell him what she had seen on the walls. She could not remember anything except the blue line that she had followed.
 Q Which finding, if true, would most directly support Reyes's claim?
 + When a bottle was moved next to the sign that visitors followed, three times as many of them used it.
 - When a bottle with a better smell was placed beside the door, visitors said that they liked it. || Nói về mùi, không phải vị trí.
@@ -111,7 +111,7 @@ Q Which choice most logically completes the text?
 - they would never need to buy a board of their own. || Ngược lại: ưu đãi chỉ có ích nếu sau này mua.
 E Tiền thuê được trừ vào giá mua → thuê ở đây thì sau này MUA RẺ HƠN.
 #INF M
-P A small bell hangs on the door of a bakery in Lisbon, and it rings when anyone comes in. The baker used to come out of the kitchen each time that she heard it. Then a family of sparrows discovered the bread in the window, and the door was often left open on warm days so that the birds could fly in without touching it. One morning half of the rolls were gone, although the baker had been listening all the time. She had heard nothing because ______
+P A small bell hangs on the door of a bakery in Lisbon, and it rings when anyone comes in. The baker used to come out of the kitchen each time that she heard it. She knew most of her customers by the way they pushed the door: the postman gave it one quick knock, and the children from the school kept it ringing for half a minute. Then a family of sparrows discovered the bread in the window, and the door was often left open on warm days so that the birds could fly in without touching it. One morning half of the rolls were gone, although the baker had been listening all the time. She had heard nothing because ______
 Q Which choice most logically completes the text?
 + nobody had moved the door.
 - the sparrows had not come in that day. || Bánh mất một nửa, chim đã vào.

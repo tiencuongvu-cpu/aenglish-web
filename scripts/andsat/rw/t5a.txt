@@ -59,13 +59,13 @@ Q Based on the texts, how would the author of Text 2 most likely respond to the 
 - By objecting that the app costs the city more than the printed schedules || Không ai bàn chi phí của thành phố.
 E Text 1 dựa vào độ chính xác. Text 2 đổi câu hỏi: "whether they will have any schedule at all", tức là khả năng tiếp cận.
 #CID E
-P The Great Green Wall began in 2007 as a plan to plant a band of trees across the full width of Africa, just south of the Sahara. Many of the first seedlings died for lack of water. The project has since changed its approach: in Niger and elsewhere, farmers protect the shoots that rise naturally from the roots and stumps of old trees. These need no watering, and because they are already suited to the soil, far more of them survive.
+P The Great Green Wall began in 2007 as a plan to plant a band of trees across the full width of Africa, just south of the Sahara. Many of the first seedlings died for lack of water. The project has since changed its approach: in Niger and elsewhere, farmers protect the shoots that rise naturally from the roots and stumps of old trees. These need no watering, and because they are already suited to the soil, far more of them survive. A farmer's main task is to choose which shoots to keep, and to see that goats do not eat them in the first few years.
 Q According to the text, what advantage do the naturally rising shoots have over planted seedlings?
 + They survive at a higher rate.
 - They produce more seeds each year. || Không nhắc tới hạt.
 - They can be moved from field to field. || Chồi mọc từ gốc cũ, không nói tới di chuyển.
 - They grow taller than planted trees do. || Không so chiều cao.
-E Câu cuối: "far more of them survive".
+E Gần cuối đoạn: "far more of them survive".
 #CID M
 P The following text is from Charles Dickens's 1861 novel Great Expectations. The narrator, Pip, has recently learned that he will leave home to become a gentleman. Anyhow, I sat with my elbow on my knee and my face upon my hand, looking into the fire, as those two talked about my going away, and about what they should do without me, and all that. And whenever I caught one of them looking at me, though never so pleasantly (and they often looked at me—particularly Biddy), I felt offended: as if they were expressing some mistrust of me. Though Heaven knows they never did by word or sign.
 Q Based on the text, what is true about Pip?
@@ -75,7 +75,7 @@ Q Based on the text, what is true about Pip?
 - He believes that Biddy distrusts him more than the others do. || Biddy nhìn anh nhiều hơn; chính Pip nói họ không hề tỏ ý nghi ngờ.
 E "I felt offended: as if they were expressing some mistrust", rồi "they never did by word or sign": anh tự cảm thấy lời trách không có thật.
 #COT M
-P Many flowering plants release scent only at certain hours. Botanist Leila Haddad hypothesizes that one species of tobacco plant times its scent to attract the hawk moths that pollinate it. In the plant's native range, the moths fly only after dark, and the flowers are most fragrant between nine in the evening and midnight.
+P Many flowering plants release scent only at certain hours. Botanist Leila Haddad hypothesizes that one species of tobacco plant times its scent to attract the hawk moths that pollinate it. In the plant's native range, the moths fly only after dark, and the flowers are most fragrant between nine in the evening and midnight. A scent that is released when no visitor is near is wasted, she points out, and it takes the plant a good deal of sugar to make. Other scientists have suggested that the hour has nothing to do with moths. Cool night air may simply carry a smell farther than hot air does.
 Q Which finding, if true, would most directly support Haddad's hypothesis?
 + In a region where the moths that pollinate the species fly at dawn, its flowers are most fragrant just before sunrise.
 - In a greenhouse without any moths, the flowers of the species continue to open every evening and to close every morning. || Nói về việc nở và khép, không nói về giờ tỏa hương hay thụ phấn.
@@ -112,7 +112,7 @@ P The ink on certain medieval manuscripts has eaten small holes in the page. Che
 - can be removed by moving a manuscript to a dry room. || Đoạn không nói axit có thể bị loại bỏ.
 E Cùng mực, chỉ khác khô và ẩm, mà chỉ bản ở nơi ẩm bị thủng: axit cần độ ẩm để gây hại.
 #INF H
-P Economists studying a chain of coffee shops noticed that customers who paid with a stamp card, which offered the tenth cup free, bought coffee more often as the card filled up. In a second trial, some customers received a card requiring twelve stamps on which two had already been marked. These customers needed ten more purchases, exactly as many as customers with an empty ten-stamp card did, yet they filled their cards sooner. What spurs customers, the economists concluded, is not only how much remains to be done but also ______
+P A small card with ten empty squares on it costs a shop almost nothing to print. Economists studying a chain of coffee shops noticed that customers who paid with a stamp card, which offered the tenth cup free, bought coffee more often as the card filled up. In a second trial, some customers received a card requiring twelve stamps on which two had already been marked. These customers needed ten more purchases, exactly as many as customers with an empty ten-stamp card did, yet they filled their cards sooner. What spurs customers, the economists concluded, is not only how much remains to be done but also ______
 + the impression that they have already made a start.
 - the size of the reward that is waiting for them at the end. || Phần thưởng như nhau.
 - the number of purchases that they have made in the past. || Hai dấu là tặng sẵn, không phải mua trước đó.

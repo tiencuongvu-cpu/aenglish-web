@@ -42,7 +42,7 @@ Q Which choice best states the main purpose of the text?
 - To correct a mistake about cars || Không ai hiểu sai về ô tô.
 E Mở bằng câu hỏi "Why do we see faces…?" rồi trả lời → GIẢI THÍCH một trải nghiệm quen thuộc.
 #TSP M
-P For two hundred years, people who studied earthquakes in Japan wrote down the date of every strong one. **They also wrote down what the catfish had been doing.** According to an old belief, a giant catfish lived under the islands and shook them when it moved, and so the small ones in the rivers were watched carefully. Nobody today expects a fish to give a warning. But the dates that were written beside the notes about the fish are still used by scientists.
+P For two hundred years, people who studied earthquakes in Japan wrote down the date of every strong one. **They also wrote down what the catfish had been doing.** According to an old belief, a giant catfish lived under the islands and shook them when it moved, and so the small ones in the rivers were watched carefully. Nobody today expects a fish to give a warning. But the dates that were written beside the notes about the fish are still used by scientists. A habit of writing things down, it seems, may be useful for reasons that the writer never thought of.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It introduces a practice that the text then explains by describing a belief.
 - It presents a discovery that modern scientists have been able to confirm. || "Nobody today expects a fish to give a warning".
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - It is easier to remember what was eaten than who ate it. || Không có so sánh này.
 E Chưa xong → nhớ; xong → quên. Ý chính: việc ở lại trong đầu CHO TỚI KHI xong.
 #COT E
-P Lemon trees have sharp thorns when they are young, and many of them lose their thorns as they grow tall. Gardener Inés Molina thinks that the thorns protect young trees from animals that would eat the leaves. A tall tree does not need them, she says, because its leaves are too high for a goat to reach.
+P Lemon trees have sharp thorns when they are young, and many of them lose their thorns as they grow tall. Gardener Inés Molina thinks that the thorns protect young trees from animals that would eat the leaves. A tall tree does not need them, she says, because its leaves are too high for a goat to reach. Her husband is not sure that she is right. Thorns may have nothing to do with animals, he says, and may fall off simply because an old tree no longer troubles to make them. They have two goats, a fence, and a row of young lemon trees, and she thinks that this should be enough to settle the matter.
 Q Which finding, if true, would most directly support Molina's idea?
 + Goats ate far more leaves from young trees whose thorns had been cut off than from young trees with thorns.
 - Goats ate more leaves from lemon trees than from orange trees that were growing in the same field. || So hai loại cây, không so có gai và không gai.
@@ -107,7 +107,7 @@ Q Which choice most effectively uses data from the graph to complete the text?
 - people borrowed about the same number of books on each of the five days. || Sai: thứ Năm gấp đôi.
 E Ngày mở đến 9 giờ tối sẽ có nhiều sách mượn hơn hẳn: thứ Năm 110 so với tối đa 52.
 #INF E
-P Voles are small animals, like mice, that live in fields. Owls hunt them. In some years there are ten times as many voles in the valley as in others, and nobody is sure why. In a year with many voles, an owl may raise six or seven chicks. In a year with few of them, it may raise only one, or none at all. This suggests that the number of chicks that an owl raises depends on ______
+P Voles are small animals, like mice, that live in fields. Owls hunt them. In some years there are ten times as many voles in the valley as in others, and nobody is sure why. A person who walks across the grass in such a year may see one at almost every step. In other years, it is possible to look for a whole morning and not find any. In a year with many voles, an owl may raise six or seven chicks. In a year with few of them, it may raise only one, or none at all. This suggests that the number of chicks that an owl raises depends on ______
 Q Which choice most logically completes the text?
 + how much food it can find.
 - how old the two parents are. || Không có dữ kiện về tuổi.

@@ -67,7 +67,7 @@ Q According to the text, why did the narrator decide to go to sea?
 - He was lonely, and he wanted to meet people on a ship. || Không nói tới sự cô đơn hay việc gặp người.
 E "little or no money in my purse" (nghèo) + "nothing particular to interest me on shore" (chán đất liền).
 #CID E
-P Few people are glad to find nettles in a garden. The plant is covered with tiny hairs that break off in the skin and burn. Yet the burn disappears when the leaves are boiled, and nettle soup has been eaten in Europe for centuries. The stems can be made into a strong cloth. Some butterflies lay their eggs on nettles and nowhere else, so gardeners who like butterflies leave a few of the plants in a corner.
+P Few people are glad to find nettles in a garden. The plant is covered with tiny hairs that break off in the skin and burn. Yet the burn disappears when the leaves are boiled, and nettle soup has been eaten in Europe for centuries. The stems can be made into a strong cloth. Some butterflies lay their eggs on nettles and nowhere else, so gardeners who like butterflies leave a few of the plants in a corner. A few people go further and keep a whole bed of them behind a fence. They wear thick gloves, pick only the young leaves at the top, and give the rest of the plant to anyone who asks.
 Q Which choice best states the main idea of the text?
 + Nettles are unpleasant to touch, but they are useful in several ways.
 - Nettles are unpleasant to touch, but the burn that they cause soon disappears. || Vết rát mất đi khi LUỘC lá, và đây chỉ là một chi tiết.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Nettles were once eaten in Europe, but people now use them mainly for cloth. || Đoạn không nói công dụng nào đã thay công dụng nào.
 E Gây rát, NHƯNG nấu súp được, dệt vải được, nuôi bướm: có nhiều ích lợi.
 #COT M
-P Hotels save water and soap when guests use the same towel for more than one day. Many hotels therefore put a card in the bathroom that asks guests to help protect the environment. Psychologist Ines Kolar claims that guests are influenced less by such reasons than by what they believe other guests are doing.
+P Hotels save water and soap when guests use the same towel for more than one day. Many hotels therefore put a card in the bathroom that asks guests to help protect the environment. Psychologist Ines Kolar claims that guests are influenced less by such reasons than by what they believe other guests are doing. People do not like to hear this about themselves, she says. When she asks guests why they hung up a towel instead of dropping it on the floor, nearly all of them speak of rivers and the sea. Hardly anyone says that it seemed to be the usual thing to do. She does not think that they are lying, only that they have not noticed.
 Q Which finding, if true, would most directly support Kolar's claim?
 + Guests who read "Most guests in this hotel use their towels again" used theirs again more often than guests who read "Use your towel again and protect the environment."
 - Guests who read "Use your towel again and protect the environment" used theirs again more often than guests who read no card at all. || Chỉ cho thấy tấm thẻ về môi trường CÓ tác dụng; chưa so với ảnh hưởng của khách khác.
@@ -106,7 +106,7 @@ Q Which choice most effectively uses data from the graph to complete the stateme
 - January, when the snow was 80 centimeters deep. || 80 lớn hơn 50: chưa được mở.
 E Tìm tháng đầu tiên có tuyết dưới 50 cm: chỉ tháng Tư (10 cm).
 #INF M
-P Before the Erie Canal was finished in 1825, moving a ton of flour from Buffalo to New York City cost about a hundred dollars, more than the flour itself was worth. Farmers in the west sold their grain to their neighbors or fed it to pigs. After the canal opened, the price of moving a ton fell to about ten dollars. Within a few years, boats loaded with grain from the west filled the canal. For the farmers, it had finally become ______
+P Before the Erie Canal was finished in 1825, moving a ton of flour from Buffalo to New York City cost about a hundred dollars, more than the flour itself was worth. Farmers in the west sold their grain to their neighbors or fed it to pigs. In some places, there was so much of it that it was left in the fields to rot. After the canal opened, the price of moving a ton fell to about ten dollars. Within a few years, boats loaded with grain from the west filled the canal. For the farmers, it had finally become ______
 Q Which choice most logically completes the text?
 + worthwhile to sell their grain in a distant city.
 - cheaper to feed their grain to pigs at home. || Đó là việc họ làm TRƯỚC khi có kênh.

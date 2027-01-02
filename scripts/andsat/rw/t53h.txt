@@ -45,7 +45,7 @@ Q Which choice best describes the main purpose of the text?
 - To contrast a child's fear of the dark with his love of the sea || "a night's darkness" chỉ là một đêm chờ đợi.
 E Mẹ nói "IF it's fine" nhưng cậu nghe "AS IF it were settled" → điều kiện biến thành chắc chắn.
 #TSP X
-P Suppose that twenty-three people are in a room. Most of us, asked for the chance that two of them share a birthday, will say that it must be small, and the correct answer, slightly better than one in two, is met with disbelief. **We have answered a question that nobody asked.** We have thought of the chance that somebody in the room shares a birthday with us, which is indeed small. But any two people will do, and twenty-three people can be paired in 253 ways. The mistake is not in our arithmetic.
+P Suppose that twenty-three people are in a room. Most of us, asked for the chance that two of them share a birthday, will say that it must be small, and the correct answer, slightly better than one in two, is met with disbelief. **We have answered a question that nobody asked.** We have thought of the chance that somebody in the room shares a birthday with us, which is indeed small. But any two people will do, and twenty-three people can be paired in 253 ways. The mistake is not in our arithmetic. It lies in having heard our own name in a question that did not mention us.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It offers a diagnosis of a common error, which the sentences that follow explain.
 - It concedes that the problem has been worded in a way that is unfair to most people. || Tác giả không đổ lỗi cho câu hỏi; lỗi ở người nghe.
@@ -81,7 +81,7 @@ Q Based on the text, what do the quantities described near the end of the text m
 E "If two knots give DIFFERENT values, no amount of patience will turn one into the other" → chứng minh được là KHÁC.
 K Bẫy logic: "khác giá trị → khác nút" không cho phép suy "cùng giá trị → cùng nút". Đọc đúng chiều mũi tên.
 #COT H
-P Male weaver birds build hanging nests out of grass, and a female inspects several before she settles in one. Ornithologist Thandi Mokoena noticed that females seldom chose nests that had turned brown. Green grass is flexible and dries into a tight weave; old brown nests fall from the tree more often. Mokoena contends that females are judging the age of a nest by its color and not judging the skill of the male that built it.
+P Male weaver birds build hanging nests out of grass, and a female inspects several before she settles in one. Ornithologist Thandi Mokoena noticed that females seldom chose nests that had turned brown. Green grass is flexible and dries into a tight weave; old brown nests fall from the tree more often. Mokoena contends that females are judging the age of a nest by its color and not judging the skill of the male that built it. It is easy to confuse the two, she says, because a male who weaves badly will also be left with an old nest on his hands. Nobody can ask the female which of these things she has noticed.
 Q Which finding, if true, would most directly support Mokoena's contention?
 + When fresh nests were dyed brown, females avoided them, although they accepted undyed nests that the same males had built.
 - When males that had built many nests were compared with young males, their nests were found to stay on the tree longer. || Nói về tay nghề, không cho biết con cái dựa vào gì.
@@ -112,7 +112,7 @@ Q Which choice most effectively uses data from the table to complete the text?
 E Nói ↓, nhắn ↑, số người liên lạc không đổi → ĐỔI cách, không phải thân hơn.
 K Hai ý cần chứng minh: "not more sociable" (9 người, như cũ) và "exchanged one way for another" (một cột giảm, một cột tăng). Đáp án phải dùng cả ba dòng.
 #INF H
-P The aye-aye, a lemur of Madagascar, has one very long, thin finger on each hand. It taps on a branch, listens, gnaws a hole, and uses the finger to hook out an insect grub. In most forests this is how woodpeckers live, except that a woodpecker uses its beak. Madagascar has thousands of species of insects that burrow in wood, but it has no woodpeckers. Some biologists therefore suggest that the strange finger of the aye-aye was able to evolve there because ______
+P The aye-aye, a lemur of Madagascar, has one very long, thin finger on each hand. It taps on a branch, listens, gnaws a hole, and uses the finger to hook out an insect grub. The finger is so thin that it looks like a piece of bent wire, and the animal keeps it folded out of the way when it walks. In most forests this is how woodpeckers live, except that a woodpecker uses its beak. Madagascar has thousands of species of insects that burrow in wood, but it has no woodpeckers. Some biologists therefore suggest that the strange finger of the aye-aye was able to evolve there because ______
 Q Which choice most logically completes the text?
 + no other animal was already making full use of the same food.
 - the grubs of Madagascar live deeper in the wood than others do. || Bài không so sâu bọ ở Madagascar nằm nông hay sâu hơn nơi khác.

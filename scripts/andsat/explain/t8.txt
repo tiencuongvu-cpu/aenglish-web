@@ -47,7 +47,7 @@ A Bà không chọn tới phòng này. Bà chỉ may mắn mở trúng phòng ă
 C Unnecessary nghe như chê, nhưng bà không khó chịu, và không có chuyện không được mời.
 D Bà không giả vờ. Không ai trong đoạn bực với bà.
 M Đáp án đúng dùng từ trừu tượng (agreeably remote) để gói nhiều chi tiết. Ghép từng chữ: agreeably = pleasantly, remote = quest of her own.
-@t8a.7 d985a2
+@t8a.7 663817
 S Câu trước: cây đước sống được với muối "by several means", bằng nhiều cách.
 S Câu in đậm: "Some species keep salt out altogether". Đây là cách thứ nhất.
 S "Others... Still others" là cách thứ hai và thứ ba.
@@ -81,7 +81,7 @@ A Đảo vai: người giả vờ không thấy là bà Jamieson.
 B Không có lời than phiền nào với các bà khác.
 C Bà có mặt ở tiệc mỗi lần bà Jamieson bước vào, không hề tránh.
 M Cảnh có hai bà tên dài: viết tắt F và J rồi ghi ai làm gì. Bẫy thường là đúng hành động, sai người.
-@t8a.11 b8aecb
+@t8a.11 59e8eb
 S Salas: bản đồ vẽ theo LỜI KỂ CỦA THỦY THỦ, không phải do tác giả tự đi.
 S Thủy thủ biết rõ thứ gì? Thứ nhìn từ biển, như bến cảng. Họ không biết trong đất liền.
 S Bản đồ tả kỹ bến cảng nhưng thiếu những thị trấn mà ai lên bờ cũng phải đi qua.
@@ -284,13 +284,13 @@ A Gia đình chính là bên chưa mua nổi.
 B Không đoạn nào nói về cách đối xử với người làm.
 C Text 2 chỉ nói về GIÁ, không nói nhanh chậm.
 M Text 2 chia người đọc thành hai nhóm (large farm, family). Đáp án đúng giữ cả hai nhóm, mỗi nhóm một kết quả.
-@t8e.9 ff28e4
+@t8e.9 812140
 S Câu hỏi: điều gì ĐÃ BIẾT về cuốn sách?
 S "Tests show that the pages were made in the early 1400s": biết niên đại.
 S Những điều khác đều chưa ai biết.
 B "Writing that no one can read": chữ không đọc được thì không biết tiếng gì.
 C "Plants that no one can name": có hình vẽ nhưng không biết cây gì.
-D Câu cuối nói không ai giải thích nổi cuốn sách.
+D Đoạn nói không ai giải thích nổi cuốn sách.
 M Ba đáp án sai đều rơi vào cụm có "no one". Khi bài đầy những điều chưa biết, tìm câu có show, prove, know.
 @t8e.10 d05324
 S Trước: "He had always liked it".
@@ -308,7 +308,7 @@ A Thi sáng hay thi chiều là chuyện khác.
 B Khó hơn là cảm giác của học sinh, chưa phải học được nhiều hơn.
 C Có so hai nhóm, nhưng đo thời gian trả bài.
 M "Learn more" phải đo bằng bài làm SAU đó. Thấy khó, thấy thích, xong sớm đều chưa phải là học được.
-@t8e.12 ab93c1
+@t8e.12 5397f8
 S Aziz: thủ phạm là BỤI, không phải tiếng ồn. Đường có cả hai nên khó biết.
 S Phải bỏ một thứ, giữ thứ kia.
 S Rửa lá mỗi ngày là bỏ bụi; "though the noise continued" là giữ tiếng ồn. Cây lớn bình thường. Vậy bụi có hại.
@@ -332,7 +332,7 @@ A "Like the rings of a tree" chỉ là so sánh cho dễ hình dung.
 C Ngọc bắt đầu từ hạt cát hay con vật nhỏ, không từ viên ngọc khác.
 D Cắt đôi là để xem bên trong, không làm ngọc to lên.
 M Nối thành chuỗi: to = nhiều lớp = nhiều năm. Kết luận là mắt xích cuối, không phải một chi tiết phụ như cái cây.
-@t8e.15 945a88
+@t8e.15 314a49
 S Ngày mở nhạc Pháp: phần lớn rượu bán ra là rượu Pháp. Ngày nhạc Đức: phần lớn là rượu Đức. Nhạc có ảnh hưởng.
 S Khách được hỏi lý do thì "hardly anyone mentioned the music". Họ không nhận ra.
 S Kết luận giữ cả hai: có ảnh hưởng mà không biết.
@@ -528,7 +528,7 @@ A Khắc cẩn thận thì cả thơ lẫn lễ vật đều có thể.
 B Xa đền một chút làm yếu ý danh sách, nhưng không cho thấy đó là thơ.
 C Tên thức ăn và con vật có trong thơ, nhưng danh sách lễ vật càng hay có.
 M Muốn chứng minh "là X chứ không phải Y": tìm dấu hiệu có ở X và vắng ở Y. Dấu hiệu có ở cả hai thì vô ích.
-@t8h.12 cca8c3
+@t8h.12 2fb185
 S Hai cách giải thích việc cua vẫy càng đều nhau. Một: chúng HỢP TÁC để được nhìn thấy từ xa. Hai (Rahimi): chúng TRANH NHAU vẫy trước.
 S Nếu tranh nhau, con bị vẫy sau sẽ làm gì? Bỏ dở và cố vẫy trước ở lượt sau.
 S Đáp án đúng tả đúng việc đó. Nếu hợp tác, nó sẽ vẫy nốt cho đều.

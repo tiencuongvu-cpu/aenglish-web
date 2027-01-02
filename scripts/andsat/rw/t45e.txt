@@ -1,7 +1,7 @@
 #WIC E
 P Alfred Hitchcock is remembered for frightening films, yet on the set he was calm, even dull. He had drawn every scene beforehand, like the pages of a comic book. When the cameras came, he said, the real work was already over. Actors who hoped to change a line or try something new were politely told no. Nothing in his films was left to ______.
 + chance
-- actors || Diễn viên vẫn đóng; điều ông loại bỏ là sự ngẫu nhiên.
+- silence || Đoạn không nói gì về âm thanh hay im lặng; điều ông loại bỏ là sự ngẫu nhiên.
 - fear || Phim của ông đầy nỗi sợ.
 - work || Ông làm việc rất kỹ từ trước.
 E Vẽ sẵn mọi cảnh, không cho đổi: không để gì cho NGẪU NHIÊN ("leave to chance").
@@ -75,7 +75,7 @@ Q Based on the text, why did the guard want the museum to have more benches?
 - He wanted to keep children from running across the floor to see the lions. || Không nói về việc ngăn trẻ con.
 E Người ngồi nghỉ chân → ngước lên → xem tới nửa giờ: ghế giúp NGẮM TRANH LÂU HƠN.
 #COT M
-P Some families keep a small garden of ferns and moss in a closed glass jar and never water it. Biologist Oskar Nyman claims that such a garden can live for years because the same water is used again and again: it rises from the leaves, gathers on the glass, and runs back down to the soil.
+P Some families keep a small garden of ferns and moss in a closed glass jar and never water it. Biologist Oskar Nyman claims that such a garden can live for years because the same water is used again and again: it rises from the leaves, gathers on the glass, and runs back down to the soil. Visitors to his office always ask about the one on his desk. Some think that he adds a little water when nobody is looking. Others suppose that ferns hardly need any. He tells them that an ordinary fern on the same desk would be dead within a month if he forgot it, and that he often does.
 Q Which finding, if true, would most directly support Nyman's claim?
 + A jar that was left open dried out within weeks, while a closed jar weighed the same after a year as it had at the start.
 - A jar that was left open and a closed jar both dried out within a few weeks and had to be watered. || Trái với việc nước được dùng lại trong lọ kín.
@@ -92,11 +92,12 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 E "would I were stedfast as thou art": ước gì ta VỮNG VÀNG như ngôi sao.
 #COQ M
 T Average Time Needed to Learn to Type a Short Text on Two Keyboards
+G bar
 R Group|First day (seconds)|After 10 days (seconds)|After 30 days (seconds)
 R Usual keyboard|62|50|41
 R New keyboard|95|58|40
 P A company designed a new keyboard and asked people who had never learned to type to practice on it. Others practiced on the usual one. After the first day, the new keyboard looked like a failure, and the company almost gave it up. The designer begged for more time. A month later, she could show that the early results had been misleading, for the people who used the new keyboard ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + had needed 95 seconds on the first day but needed only 40 after 30 days, about the same as the others.
 - had needed 95 seconds on the first day, while the others had needed only 62 to type the same text. || Chính là kết quả ngày đầu khiến công ty nản.
 - needed 58 seconds after 10 days, while the others needed 50, so that they were still behind. || Cho thấy vẫn chậm hơn, không ủng hộ nhà thiết kế.
@@ -111,7 +112,7 @@ Q Which choice most logically completes the text?
 - our ancestors walked upright only when the ground was wet. || Đất ướt chỉ giúp giữ dấu chân.
 E Đi bằng hai chân + não còn nhỏ → đi thẳng có TRƯỚC não lớn.
 #INF M
-P A man bought an old teapot at a market for two dollars. It had a crack, and it had been mended with three small metal clips. He nearly threw it away. An expert told him that the pot itself was common and had been cheap when it was new. What interested her were the clips, which had been made by a skilled worker and must have cost more than the pot. Somebody, she said, had not been thinking about the price. The pot had been mended because it was ______
+P A man bought an old teapot at a market for two dollars. It had a crack, and it had been mended with three small metal clips. The handle was loose as well, and the lid did not match. He nearly threw it away. An expert told him that the pot itself was common and had been cheap when it was new. What interested her were the clips, which had been made by a skilled worker and must have cost more than the pot. Somebody, she said, had not been thinking about the price. The pot had been mended because it was ______
 Q Which choice most logically completes the text?
 + dear to the person who owned it.
 - rare at the time when it was made. || "common".

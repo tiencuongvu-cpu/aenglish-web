@@ -70,7 +70,7 @@ A Nửa đầu "agree with it" đã sai hướng. Text 2 cũng không nhắc gì
 C Vị trí gần đường buôn bán là chi tiết của Text 1. Text 2 không bàn tới nó, càng không nói các chum ở quá xa.
 D Text 2 phân tích đất để tìm hài cốt và thức ăn, không đo tuổi của chum. Đáp án này trả lời một câu hỏi khác.
 M Với hai đoạn văn, viết mỗi đoạn một câu: "Text 1 tin rằng...", "Text 2 cho thấy...". Câu trả lời nằm ở chỗ hai câu đó chạm nhau.
-@t1a.9 b0fd0e
+@t1a.9 8d288c
 S Đề hỏi "why must builders... constantly adjust their measurements", nên tìm đúng cụm này trong bài.
 S Câu 2 có nó, và chữ "Because" đứng ngay trước đưa lý do: "each stalk differs in thickness".
 S "Differ in thickness" được viết lại thành "vary in thickness". Nghĩa giữ nguyên, chỉ đổi từ.
@@ -87,7 +87,7 @@ A Trẻ em chỉ là một trong ba ví dụ ở câu 2. Bài không nói gì v�
 B Cửa hàng mở cũng chỉ là một ví dụ. Bài không nói chúng làm xe chạy chậm lại.
 C "No longer matters" là nói quá. Câu 3 nói thẳng điều ngược lại: họ không gạt bỏ giao thông.
 M Ý chính phải che được mọi câu trong đoạn. Đáp án chỉ che một ví dụ thì quá hẹp; đáp án có "no longer", "always", "only" thì kiểm tra xem có quá mạnh không.
-@t1a.11 3eb795
+@t1a.11 e6eb5d
 S Viết giả thuyết thành nguyên nhân và kết quả: tiếng xe (âm trầm) khiến chim thành phố hót cao hơn để được nghe thấy.
 S Bằng chứng mạnh phải cho thấy: nơi nhiều tiếng xe thì hót cao, nơi ít tiếng xe thì không.
 S Chim thành phố và chim rừng khác nhau ở rất nhiều thứ (thức ăn, ánh đèn, người). So hai nhóm cùng ở thành phố, chỉ khác mức ồn, thì loại được các thứ đó.
@@ -104,14 +104,14 @@ A Chỉ tả đá và rêu. Không có người hàng xóm nào nên không minh
 B Đáp án á quân: có hai người và họ gật đầu chào. Nhưng mỗi người ở nguyên bên mình ("He keeps his apples, I my rows of rye"), tường vẫn ngăn cách họ.
 D "So none could see me grieve": bức tường dùng để tránh mặt người khác, trái hẳn với luận điểm.
 M Chia luận điểm thành từng phần rồi đánh dấu vào câu trích. Câu trích hay mà thiếu một phần thì vẫn sai.
-@t1a.13 77142b
-S Đọc luận điểm trước khi nhìn bảng: chi nhánh được kéo dài giờ mở cửa có lượng khách TĂNG, ba chi nhánh kia đứng yên hoặc giảm.
-S So 2019 với 2024 từng hàng: Harbor 310 xuống 295, Hillside 180 lên 265, Northgate 240 xuống 238, Old Town 205 xuống 120.
-S Chỉ một hàng tăng: Hillside. Đáp án phải nêu chi nhánh này và cả hai con số.
+@t1a.13 858c16
+S Đọc luận điểm trước khi nhìn biểu đồ: chi nhánh được kéo dài giờ mở cửa có lượng khách TĂNG, ba chi nhánh kia đứng yên hoặc giảm.
+S So 2019 với 2024 từng nhóm: Harbor 310 xuống 295, Hillside 180 lên 265, Northgate 240 xuống 238, Old Town 205 xuống 120.
+S Chỉ một nhóm tăng: Hillside. Đáp án phải nêu chi nhánh này và cả hai con số.
 A Harbor đúng là đông nhất cả hai năm. Nhưng luận điểm nói về sự thay đổi, và Harbor lại giảm từ 310 xuống 295.
 B Số liệu đúng, nhưng Old Town giảm. Đây là một trong ba chi nhánh "stayed about the same or fell", không phải chi nhánh được nói tới.
 C Sai cả số liệu: năm 2024 Northgate có 238 khách, ít hơn Hillside với 265.
-M Câu có bảng thường có hai đáp án số liệu đúng nhưng không chứng minh luận điểm. Hỏi "con số này có chứng minh điều họ nói không?" trước khi hỏi "con số này có đúng không?"
+M Câu có biểu đồ thường có hai đáp án số liệu đúng nhưng không chứng minh luận điểm. Hỏi "con số này có chứng minh điều họ nói không?" trước khi hỏi "con số này có đúng không?"
 @t1a.14 6ff935
 S Hai điều kiện được đối chiếu. Còn thấy một mảng trời: ong xác định được mặt trời. Che hết bầu trời: ong "danced in random directions".
 S Giữa hai lần chỉ khác một thứ: có nhìn thấy bầu trời hay không.
@@ -120,7 +120,7 @@ B Câu 1 nói thẳng điệu nhảy báo hướng nguồn mật. Không có chi
 C Trái với câu 2: trời u ám ong vẫn xác định được mặt trời. Bài cũng không nói hoa khép lại.
 D Thí nghiệm đo hướng nhảy, không đo khoảng cách. Không có gì để kết luận ong thích nguồn gần hơn.
 M Câu Inferences kể thí nghiệm: tìm điều duy nhất bị thay đổi, rồi nối nó với kết quả. Kết luận an toàn nhất chính là mối nối đó.
-@t1a.15 50ee91
+@t1a.15 5291ab
 S Bản dịch cũ: người hùng "fearless", tức là không biết sợ.
 S Từ gốc: trong văn học thời đó chỉ dùng cho người "act despite being afraid", có sợ mà vẫn làm.
 S "If the poem's author used the word in its usual sense" bảo ta chấp nhận nghĩa thứ hai. Vậy tác giả muốn người hùng có sợ.
@@ -316,7 +316,7 @@ B Cả hai mươi cây đều cao lên thì không biết nhạc có giúp khôn
 C Đo màu lá, trong khi giả thuyết nói về chiều cao.
 D Đáp án á quân: nhóm có nhạc cao hơn thật, nhưng nhóm đó còn được thêm phân bón. Không biết cây cao nhờ nhạc hay nhờ phân.
 M Thấy hai thứ thay đổi cùng lúc trong một nhóm (nhạc và phân bón) thì bằng chứng hỏng, dù kết quả nghe rất hợp.
-@t1e.12 05e795
+@t1e.12 80691d
 S Đề hỏi WEAKEN: cần điều làm lời giải thích yếu đi.
 S Chuỗi lập luận: viết tay chậm, nên phải diễn đạt lại bằng lời mình, nên nhớ tốt hơn. Mắt xích quan trọng là "diễn đạt lại".
 S Cách đánh vào đó: cho người ta viết tay mà không diễn đạt lại. Nếu họ vẫn nhớ tốt như nhau thì diễn đạt lại không phải nguyên nhân.
@@ -325,14 +325,14 @@ A Sinh viên thích cách nào không cho biết cách nào giúp nhớ hơn.
 C Số trang giấy có thể do chữ to chữ nhỏ. Nó không chạm tới trí nhớ hay việc diễn đạt lại.
 D Đánh máy nhanh hơn là điều nhóm nghiên cứu đã nói. Chi tiết này hợp với lời giải thích của họ, nên không làm yếu nó.
 M Khi gặp weaken, viết lập luận thành chuỗi mũi tên rồi tìm đáp án bẻ gãy một mũi tên.
-@t1e.13 980202
-S Câu trước chỗ trống nói: hầu hết loại sách, lớp 10 mượn nhiều hơn lớp 9. Cần tìm ngoại lệ, tức là hàng có lớp 9 lớn hơn.
-S Đi từng hàng: Fiction 84 và 61 (lớp 9 nhiều hơn), Science 32 và 47, History 25 và 28, Biography 12 và 19.
+@t1e.13 80e1c8
+S Câu trước chỗ trống nói: hầu hết loại sách, lớp 10 mượn nhiều hơn lớp 9. Cần tìm ngoại lệ, tức là nhóm có lớp 9 lớn hơn.
+S Đi từng nhóm: Fiction 84 và 61 (lớp 9 nhiều hơn), Science 32 và 47, History 25 và 28, Biography 12 và 19.
 S Chỉ Fiction đi ngược lại.
 A Số đọc đúng, nhưng 32 lên 47 là tăng. Science theo đúng quy luật, không phải ngoại lệ.
 C Đúng là loại ít được mượn nhất, nhưng 12 lên 19 vẫn là tăng. Ngoại lệ ở đây không phải là "ít nhất".
-D Đổi chỗ hai con số để trông như giảm. Trong bảng, lớp 9 là 25 và lớp 10 là 28.
-M Trước khi tin một con số, dò lại cả hàng lẫn cột. Đảo hai cột là bẫy phổ biến nhất của câu có bảng.
+D Đổi chỗ hai con số để trông như giảm. Trong biểu đồ, lớp 9 là 25 và lớp 10 là 28.
+M Trước khi tin một con số, dò lại cả nhóm lẫn màu cột. Đảo hai cột là bẫy phổ biến nhất của câu có biểu đồ.
 @t1e.14 b05ca5
 S Hai dữ kiện đi cùng nhau: Chủ nhật đầu tháng vào cửa miễn phí, và hôm đó quán bán gấp ba.
 S Câu mở đầu gợi câu hỏi: giá vé có giữ khách ở ngoài không?
@@ -341,7 +341,7 @@ A Bài chỉ có số liệu về đồ ăn, không có gì về lời lỗ củ
 B Quán giảm giá cũng có thể làm bán chạy, nhưng bài không nói gì về giá đồ ăn. Chọn nó là tự thêm một dữ kiện.
 C Bán được nhiều đồ ăn không cho biết khách thích quán hơn hiện vật.
 M Đáp án suy luận đúng chỉ dùng những gì đã có trong bài. Nếu phải tự nghĩ thêm "có thể là vì..." thì nên loại.
-@t1e.15 bb286c
+@t1e.15 b09a67
 S Hai dữ kiện trái nhau: bảng đất sét ghi rất ít lần bán cá, nhưng bếp nào cũng đầy xương cá.
 S "Yet" nhấn vào mâu thuẫn đó, và ta phải tìm cách để cả hai cùng đúng.
 S Ăn nhiều cá mà ít ghi chép, vậy cá đến tay họ mà không qua ghi chép: tự bắt, hoặc đổi chác.
@@ -512,7 +512,7 @@ A Text 1 nói rõ có điểm thi: trẻ biết chờ "later earned higher test 
 B Text 2 không so trẻ em xưa với nay, chỉ so khi có và không tính tới thu nhập.
 C Đảo ngược phát hiện: thu nhập giải thích phần lớn mối liên hệ, chứ không phải sự tự chủ.
 M Hai thứ đi cùng nhau chưa chắc thứ này gây ra thứ kia. Cụm "once X was taken into account" báo rằng X mới là lời giải thích.
-@t1h.9 c53959
+@t1h.9 f95d10
 S Câu 1 loại sẵn một lời giải thích: phí "too small to affect most shoppers' budgets".
 S Câu 2 nêu ý của Adeyemi: phí hoạt động như "an interruption". Người vẫn lấy túi "without thinking" nay "had to make a decision".
 S Nói gọn: từ thói quen tự động thành lựa chọn có ý thức. "Automatic behavior" và "conscious choice" là cách viết lại của hai cụm đó.
@@ -529,7 +529,7 @@ A Trái với bài: họa sĩ hiện thực "bought cameras as soon as they coul
 B Quá mạnh. Tác giả chỉ nói ảnh hưởng không gọn như người ta kể, và còn nêu họa sĩ dùng ảnh.
 C Đảo thứ tự: nét cọ phóng khoáng có "decades before photographs became common".
 M "It is tempting to say", "the usual story is", "it is often said": ý chính là lời phản bác đi sau. Đừng chọn đáp án nhắc lại ý bị bác, và cũng đừng đẩy lời phản bác thành "no effect of any kind".
-@t1h.11 39d0ee
+@t1h.11 6ce495
 S Lập luận của Reis có hai vế: vì huýt sáo vang xa qua thung lũng sâu, và KHÔNG phải vì huýt sáo dễ học hơn.
 S Nếu đúng là do địa hình thì nơi dốc có huýt sáo, nơi bằng không có, dù nói cùng ngôn ngữ.
 S Đáp án đúng so hai nhóm "who speak the same languages", chỉ khác địa hình. Cùng ngôn ngữ thì độ khó khi học như nhau, nên loại luôn vế kia.
@@ -561,7 +561,7 @@ A Nhận ra được lan nghĩa là ong biết nó không có mật, nên tránh
 C Lan được ghé vì giống các cây có mật gần đó. Không có cây có mật thì không còn gì để bị nhầm.
 D Trái với bài ở hai chỗ: lan cần cây có mật để bắt chước, và số lan xung quanh quyết định ong học nhanh hay chậm.
 M Với suy luận nhiều bước, viết mũi tên ra giấy nháp. Kiểm tra đáp án bằng cách đi dọc mũi tên từ đầu tới cuối.
-@t1h.15 a01596
+@t1h.15 4ed077
 S Xếp các mốc theo thời gian: phần lớn gia đình đã đi trước năm 1120, hạn hán tới khoảng năm 1150.
 S "If both sets of dates are accurate" bảo ta tin cả hai mốc.
 S Nguyên nhân phải xảy ra trước kết quả. Hạn hán đến sau ba mươi năm nên không thể là lý do đầu tiên khiến họ đi.

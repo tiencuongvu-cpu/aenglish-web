@@ -99,11 +99,12 @@ E "sent'st it back to me" = bị TRẢ LẠI; "smells... Not of itself, but thee
 K Nhận định có hai phần (bị từ chối + khen). Gạch chân từng phần trong trích dẫn trước khi chọn.
 #COQ X
 T Percentage of Schoolchildren with Goiter in Two Towns
+G bar
 R Town|1920|1935|1950
 R Arlen|38|4|3
 R Brack|40|5|21
 P Goiter, a swelling of the neck, appears where food contains too little iodine. In 1922, the towns of Arlen and Brack both began to sell salt to which iodine had been added. In 1936, the council of Brack decided that goiter had been conquered and that the treated salt was no longer worth its price. Arlen went on selling it. Physician Karin Dahlqvist argues that the council had mistaken a disease that was being held back for one that had been cured. The record bears her out: ______
-Q Which choice most effectively uses data from the table to support Dahlqvist's argument?
+Q Which choice most effectively uses data from the graph to support Dahlqvist's argument?
 + between 1935 and 1950, the percentage of schoolchildren with goiter rose from 5 to 21 in Brack, while in Arlen it stayed low.
 - between 1920 and 1935, the percentage of schoolchildren with goiter fell from 40 to 5 in Brack and from 38 to 4 in Arlen. || Đây chính là số liệu khiến hội đồng tưởng bệnh đã hết.
 - in 1950, the percentage of schoolchildren with goiter in Brack was still only about half of what it had been in 1920. || Số liệu đúng nhưng nghe như lời bênh vực hội đồng.

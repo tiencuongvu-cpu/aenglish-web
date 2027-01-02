@@ -38,7 +38,7 @@ A Ornamental = trồng làm cảnh. Hoa nở hoang trong thung lũng, và địn
 C Ephemeral = chóng tàn. Nói về thời gian, trong khi định nghĩa nói về nơi chốn.
 D Invasive = xâm lấn, từ nơi khác tràn vào. Gần như trái với "chỉ có ở đây".
 M Cụm sau dấu phẩy không có động từ chính thường là định nghĩa của từ ngay trước. Gặp nó là có đáp án.
-@t4a.6 b8aafd
+@t4a.6 191f31
 S Câu trước: đa số bác sĩ tin dịch tả lây qua không khí bẩn.
 S Câu in đậm: Snow "suspected water instead". Chữ instead báo một cách giải thích khác.
 S Các câu sau đưa chi tiết ủng hộ ông: ca chết tập trung quanh một máy bơm, cả người phụ nữ ở xa cũng uống nước từ đó.
@@ -79,7 +79,7 @@ A Bài nói tiền giữ được còn giờ thì không. Nó không nói tiền
 B Lời khuyên "lên kế hoạch giờ như tiền" dựa vào chính phép so sánh mà tác giả đang bác.
 D Hiểu ví dụ thành số liệu. Buổi tối "was coming anyway", tức là ăn nhanh hay chậm thì tối cũng như nhau.
 M Chữ flatters, tempting, convenient đi với một ý tưởng cho biết tác giả không tin nó. Ý chính sẽ là lời phê bình.
-@t4a.11 aaf878
+@t4a.11 f66cf7
 S Đề đòi bằng chứng cho "both parts". Phần một: nhiều tiền hơn thì trả lại nhiều hơn.
 S Phần hai: vì giữ số tiền lớn khiến họ "feel more like thieves".
 S Đáp án đúng có cả hành vi (trả nhiều hơn) và lý do (giữ thì như ăn cắp).
@@ -111,7 +111,7 @@ A Never quá mạnh, và răng cứng là một loại dấu vết.
 B Bài nói cá mập có bộ xương sụn. Không có nhóm cá mập xương cứng nào để so.
 D Bài nói răng được thay nhiều lần, không so số răng cá mập xưa với nay.
 M "On the other hand" chia hai thứ: một thứ mất đi, một thứ còn lại. Kết luận sẽ dựa vào thứ còn lại.
-@t4a.15 80ddcb
+@t4a.15 26ab4f
 S Ba dữ kiện: dân hết than phiền sau 1790; chợ bán nhiều cá hơn mỗi năm; khách từ nơi khác vẫn thấy hôi.
 S Mùi vẫn còn. Chỉ người sống ở đó không nhắc tới nữa.
 S Điều khác nhau giữa dân và khách là dân ngửi mùi đó mỗi ngày. Họ đã quen.
@@ -255,7 +255,7 @@ A Healthy = lành mạnh. Bài không khen chê thói quen nào tốt cho sức 
 C Similar = giống nhau. Trái với chi tiết ở câu sau.
 D Secret = bí mật. Chữ secret có trong bài ("the secret of getting along") nhưng nói về bí quyết, không nói thói quen bị giấu.
 M Từ trong đáp án trùng với từ trong bài chưa chắc đúng. Xem từ đó trong bài đang nói về cái gì.
-@t4e.6 8f000d
+@t4e.6 f31a23
 S Câu đầu là một câu hỏi: muốn biết con cá bao nhiêu tuổi?
 S Phần còn lại trả lời: đá trong tai cá thêm lớp mỗi ngày, cắt ra đếm lớp là biết tuổi.
 S Mục đích: tả một cách tìm ra tuổi cá.
@@ -304,7 +304,7 @@ A Đo số loài chim gọi đúng tên, tức là kiến thức.
 B Cho biết ai hay tham gia nghiên cứu. Không đo tác dụng nào.
 D Căng thẳng thay đổi theo ngày trong tuần "whether or not they had heard any birds", tức là không nhờ chim.
 M Khi nhiều nguyên nhân trộn lẫn, bằng chứng tốt chỉ giữ lại một nguyên nhân và so với trường hợp không có nó.
-@t4e.12 209472
+@t4e.12 fdb127
 S Luận điểm: thành phố "never rests", không bao giờ nghỉ, kể cả giữa đêm.
 S Cần hoạt động vào giờ mọi người thường ngủ.
 S "At three the trams still sing, at four the bakers wake": ba giờ sáng còn tàu, bốn giờ thợ bánh dậy, cửa sổ vẫn sáng.
@@ -328,7 +328,7 @@ A Da nằm dưới lớp lông trắng nên không ai thấy. Nó không giúp �
 B Bài không nói gì về bơi, và màu da không liên quan tới tốc độ.
 C Không có câu nào nói về việc lông mọc nhanh hay chậm.
 M Câu mở đầu thường nêu vấn đề (giữ ấm) mà câu cuối phải trả lời. Đọc lại câu một trước khi chọn.
-@t4e.15 9712fd
+@t4e.15 e2aa9c
 S Đường mới làm chuyến đi nhanh hơn hai mươi phút.
 S "The faster trip attracted more drivers", tới năm thứ ba thì đông như đường cũ.
 S Bài học: làm đường nhanh hơn có thể khiến nhiều người dùng hơn.
@@ -481,11 +481,11 @@ A Chuyện lát đường là phép so sánh của người kể. Ông không c�
 B Ông không biết con gái ở đó cho tới cuối, nên không thể ngại nói vì cô. Ông cũng không tỏ ý phản đối.
 D Ông nhìn thấy cô một cách bất ngờ, không phải do ông sắp đặt.
 M Phép so sánh "exactly as... as he would have given..." cho biết thái độ. Đừng đọc nó như một sự việc thật.
-@t4h.7 89fff9
+@t4h.7 1af0b5
 S Câu trước: người ta hay kể chữ viết bắt đầu từ văn học hay luật pháp.
 S Câu in đậm: tấm cổ nhất đọc được "are receipts", biên nhận lúa mạch, bia, cừu. Nghe rất tẻ.
 S "This has disappointed some readers, but it should not": tác giả chống lại sự chán đó.
-S Câu cuối cho thấy biên nhận sâu sắc: nó là "a small argument with the future".
+S Nửa sau đoạn cho thấy biên nhận sâu sắc: nó là "a small argument with the future".
 A Ngược: biên nhận có trước, nên văn học và luật không hề sớm hơn.
 B Tác giả chưa từng lập luận rằng luật viết là quan trọng. Câu này cũng không phải sự nhượng bộ.
 C Người đọc không đọc sai tấm đất sét. Họ chỉ thất vọng, và cái tác giả sửa là sự thất vọng.
@@ -526,7 +526,7 @@ B So lúc nói chuyện với lúc đọc to, lại chỉ ở vùng ẩm. Không
 C Đúng như Tanaka nói: tổ tiên đã thiếu âm trước khi tới vùng khô.
 D Nghe như ủng hộ khí hậu, nhưng "descend from only three ancestral languages" lại hợp với Tanaka: chỉ cần ba tổ tiên tình cờ thiếu âm.
 M "Support X over Y": đáp án phải làm X mạnh VÀ làm Y yếu. Nhiều trường hợp độc lập là cách tốt nhất để loại sự tình cờ.
-@t4h.12 f98552
+@t4h.12 050682
 S Ferreira nói luật cấm làm dưới ánh nến là để giữ chất lượng hàng, không phải để bảo vệ thợ khỏi làm nhiều giờ.
 S Nếu để bảo vệ thợ thì phải cấm MỌI việc ban đêm.
 S Thực tế luật chỉ cấm cắt và may vải, việc cần nhìn rõ, còn quét dọn, đóng gói, khuân vác được làm "until any hour".
@@ -535,7 +535,7 @@ A Ra luật cùng năm thợ than phiền giờ làm là bằng chứng cho các
 B Lỏng luật vào mùa đông vì nhiều đơn hàng cho thấy chủ muốn tiền. Không cho biết ban đầu luật để làm gì.
 C Nơi khác chép lại mà không nêu lý do thì không giúp biết mục đích.
 M Muốn biết mục đích của một luật, xem nó cấm gì và CHO PHÉP gì. Phần được phép thường lộ ra lý do thật.
-@t4h.13 ff49df
+@t4h.13 596fd6
 S Giả thuyết có hai chiều: nơi dễ sống, cây gần nhau tranh nhau; nơi khắc nghiệt, chúng che cho nhau.
 S Nơi dễ (lower slope): trồng một mình 64, dưới bụi cây 41. Bụi cây gây hại.
 S Nơi khắc nghiệt (upper slope): một mình 15, dưới bụi cây 46. Bụi cây giúp.
@@ -543,7 +543,7 @@ S Đáp án đúng nêu cả hai chiều với đủ bốn con số.
 B Sườn giữa 48 và 50 gần bằng nhau, tức là không thấy hại hay lợi. Chỉ là điểm chuyển tiếp.
 C Chỉ dùng cột dưới bụi cây. Không so với trồng một mình thì không biết bụi cây giúp hay hại.
 D Chỉ dùng cột trồng một mình. Cho thấy sườn trên khắc nghiệt, chưa nói gì về bụi cây.
-M Giả thuyết đảo chiều (giúp ở đây, hại ở kia): cần hai hàng VÀ hai cột, tức là bốn con số. Đáp án có hai số thường chưa đủ.
+M Giả thuyết đảo chiều (giúp ở đây, hại ở kia): cần hai nhóm VÀ hai cột, tức là bốn con số. Đáp án có hai số thường chưa đủ.
 @t4h.14 46feb6
 S Kết luận cũ: dân vùng này thích bài buồn, vì bốn trên năm bài thu được là bài than khóc.
 S "However": người thu trả tiền theo bài và "routinely stopped anyone who began a dance tune".
@@ -553,7 +553,7 @@ A Bài vui "were thought to be recent" là ý của người thu. Bộ sưu tậ
 B Nghi ngờ về tuổi được nêu cho các điệu nhảy, mà những bài đó không được thu.
 C Người hát được trả tiền và vẫn hát. Không có chuyện họ từ chối.
 M Mẫu bị lọc từ đầu thì chỉ nói lên cách lọc. Hỏi: "ai quyết định thứ gì được đưa vào?"
-@t4h.15 8d79f7
+@t4h.15 8ed59d
 S Dữ kiện một: nơi người ta không còn lấy mật, chim "mostly stopped approaching them". Không được thưởng thì bớt dẫn.
 S Dữ kiện hai: chim non được loài khác nuôi, "never meet their parents", mà vẫn dẫn giỏi như chim lớn. Không ai dạy, vậy là bẩm sinh.
 S Kết luận phải giữ cả hai: bẩm sinh, nhưng yếu đi khi không có thưởng.

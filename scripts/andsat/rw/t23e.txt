@@ -42,7 +42,7 @@ Q Which choice best states the main purpose of the text?
 - To suggest that people should stop trusting those who have been hurt || Không có lời khuyên nào.
 E "With torn and bleeding hearts we smile": nụ cười là mặt nạ che nỗi đau.
 #TSP M
-P Most streets in Japan have no names. It is the blocks between the streets that have numbers, and the buildings on a block were often numbered in the order in which they were built. **Number 3 may stand between number 12 and number 7.** Visitors get lost, and so do taxi drivers. People who invite a guest to dinner often send a little map, and police officers in many neighborhoods spend a good part of the day telling people where to go.
+P Most streets in Japan have no names. It is the blocks between the streets that have numbers, and the buildings on a block were often numbered in the order in which they were built. **Number 3 may stand between number 12 and number 7.** Visitors get lost, and so do taxi drivers. People who invite a guest to dinner often send a little map, and police officers in many neighborhoods spend a good part of the day telling people where to go. Nobody seems to mind this very much. The system is old, people say, and everyone who lives there knows where everything is.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It gives an example of the result of a system that has just been described.
 - It gives a reason for which the streets of a country were never given names. || Không nói vì sao chọn cách này.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - The words "once in a blue moon" were first used after a volcano threw dust into the air. || Đoạn không nói câu ấy ra đời từ núi lửa.
 E Hai nửa nối bằng "But": "blue moon" theo tên gọi thì không xanh, còn bụi núi lửa từng làm trăng xanh thật.
 #COT E
-P A coconut is light, and its shell keeps out water. Coconut trees grow on beaches all over the Pacific, even on small islands that are far from any other land. Biologist Mele Taufa claims that some of these trees grew from coconuts that had floated there across the sea.
+P A coconut is light, and its shell keeps out water. Coconut trees grow on beaches all over the Pacific, even on small islands that are far from any other land. Biologist Mele Taufa claims that some of these trees grew from coconuts that had floated there across the sea. Other people have another idea. Sailors carried coconuts in their boats, they say, because the nuts are full of food and drink, and they planted some wherever they landed. Taufa agrees that this happened often. But there are trees, she says, on islands where no sailor is known to have stopped.
 Q Which finding, if true, would most directly support Taufa's claim?
 + Coconuts that had been in seawater for a hundred days grew into trees when they were planted.
 - Coconuts that were kept in a dry room for a hundred days were too hard to open by hand. || Phòng khô không giống mặt biển.
@@ -92,17 +92,18 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 E Con vật hiền là "the Lamb": cùng một người đã tạo ra cừu và hổ chăng?
 #COQ E
 T Time Needed to Reach the City Center (in Minutes)
+G bar
 R Distance|On foot|By bicycle|By bus, with waiting
 R 1 kilometer|12|5|15
 R 3 kilometers|36|13|21
 R 8 kilometers|96|34|28
 P Many people in the city take the bus for every trip, however short. A newspaper compared three ways of reaching the center. It found that the best choice depends on the distance. For someone who lives only a kilometer away, the bus is the slowest choice of all, slower even than walking. For someone who lives eight kilometers away, however, the bus is the fastest: ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + it takes 28 minutes, while a bicycle takes 34 minutes.
 - it takes 21 minutes, while a bicycle takes 13 minutes. || Số của 3 km, và ở đó xe đạp nhanh hơn.
 - it takes 15 minutes, while walking takes 12 minutes. || Số của 1 km.
 - walking takes 96 minutes, while a bicycle takes 34 minutes. || Không có xe buýt trong phép so này.
-E Hàng 8 km: buýt 28, xe đạp 34, đi bộ 96. Buýt nhanh nhất.
+E Nhóm 8 km: buýt 28, xe đạp 34, đi bộ 96. Buýt nhanh nhất.
 #INF E
 P The owner of a small restaurant wrote "the cook's favorite" beside the soup on her menu. That week, she sold twice as much soup as before. The next week, she took the words away from the soup and wrote them beside the salad. Now she sold twice as much salad, and the soup went back to its old number. The food had not changed at all. Many of her guests, it seems, choose a dish because ______
 Q Which choice most logically completes the text?
@@ -112,7 +113,7 @@ Q Which choice most logically completes the text?
 - they ate it when they came the week before. || Món bán chạy đổi theo tờ thực đơn, không theo thói quen.
 E Mấy chữ ấy ở đâu thì món đó bán chạy: khách chọn theo lời khen trên thực đơn.
 #INF M
-P The mayor wanted to close a small park. A man whom he had sent to count the visitors had gone there every day at eleven in the morning for a month, and he had never found more than two people in it. At the meeting, a girl of nine put up her hand. She went to the park every day, she said, and so did everyone in her class, but never at eleven. The mayor's count was not a good reason to close the park, because ______
+P The mayor wanted to close a small park. A man whom he had sent to count the visitors had gone there every day at eleven in the morning for a month, and he had never found more than two people in it. He wrote the numbers in a neat table, and the mayor read them aloud at a meeting in the town hall. At the meeting, a girl of nine put up her hand. She went to the park every day, she said, and so did everyone in her class, but never at eleven. The mayor's count was not a good reason to close the park, because ______
 Q Which choice most logically completes the text?
 + it had been made while the children were at school.
 - it had been made by a man who did not like the park. || Không nói ông ấy thích hay ghét.

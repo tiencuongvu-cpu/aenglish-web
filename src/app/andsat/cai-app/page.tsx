@@ -1,8 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import AdsatLogo from "@/components/andsat/AdsatLogo";
-import DeviceHint from "@/components/andsat/DeviceHint";
-import { InstallButton } from "@/components/app/InstallHelp";
+import { InstallCard, InstallHere } from "@/components/andsat/InstallAdsat";
 import { ADSAT_APK } from "@/lib/andsat/app";
 import { A } from "@/lib/andsat/links";
 
@@ -30,7 +29,7 @@ const FAQ: [string, React.ReactNode][] = [
   ["Có phải đăng nhập lại không?", "Đăng nhập một lần trong app. Những lần sau app mở thẳng trang của bạn: học sinh vào trang học, thầy cô vào lớp, quản trị vào trang quản trị."],
   ["Mất mạng có học được không?", "Phần bài học, luyện tập và sổ lỗi vẫn mở được nếu bạn đã mở app khi có mạng. Bài làm lúc mất mạng được gửi lên tài khoản khi có mạng lại. Lớp học trực tuyến, video và trang của thầy cô cần có mạng."],
   ["Khác gì app Aenglish?", "Đây là hai app riêng với hai loại tài khoản riêng. Biểu tượng ADSAT có chữ DSAT màu vàng dưới chữ A."],
-  ["Gỡ app thế nào?", "Giữ biểu tượng rồi chọn Gỡ hoặc Xóa, như mọi app khác. Tài khoản và bài làm vẫn còn nguyên."],
+  ["Gỡ app thế nào?", "Trên điện thoại, giữ biểu tượng rồi chọn Gỡ hoặc Xóa. Trên Windows, bấm chuột phải vào ADSAT trong menu Start rồi chọn Gỡ cài đặt. Tài khoản và bài làm vẫn còn nguyên."],
 ];
 
 export default function InstallAdsat() {
@@ -45,7 +44,7 @@ export default function InstallAdsat() {
             <div>
               <h1 className="max-w-2xl text-4xl leading-[1.1] font-extrabold tracking-tight sm:text-5xl">Cài app ADSAT, mở là học ngay</h1>
               <p className="mt-4 max-w-xl text-lg text-white/85">Miễn phí, chạy toàn màn hình trên điện thoại, máy tính bảng và máy tính.</p>
-              <DeviceHint />
+              <InstallHere />
             </div>
             <div className="hidden rounded-3xl bg-white p-5 text-center text-ink md:block">
               <Image src="/andsat/icons/app-qr.svg" alt="Mã QR mở trang cài app ADSAT" width={176} height={176} unoptimized />
@@ -67,7 +66,7 @@ export default function InstallAdsat() {
             <div className="mt-6 border-t border-line pt-5">
               <h3 className="font-extrabold">Không muốn tải tệp?</h3>
               <p className="mt-1">Trong Chrome, bấm <b>⋮</b>, chọn <b>Thêm vào màn hình chính</b>, rồi <b>Cài đặt</b>. App dùng giống hệt.</p>
-              <InstallButton label="Cài ngay" />
+              <InstallCard on="android" />
             </div>
           </section>
           <section id="iphone" className="card-pop scroll-mt-24">
@@ -84,12 +83,19 @@ export default function InstallAdsat() {
           <section id="mac" className="card-pop scroll-mt-24">
             <h2 className="h2 text-2xl">Máy Mac</h2>
             <p className="mt-2">Cần macOS Sonoma (14) trở lên. Máy cũ hơn thì dùng Chrome và làm theo phần Windows.</p>
+            <InstallCard on="mac" />
             <Steps items={[<>Mở {url} bằng <b>Safari</b>.</>, <>Trên thanh menu, chọn <b>Tệp</b> (File), rồi <b>Thêm vào Dock</b> (Add to Dock).</>, <>Bấm <b>Thêm</b>, rồi mở ADSAT từ Dock.</>]} />
           </section>
           <section id="windows" className="card-pop scroll-mt-24">
             <h2 className="h2 text-2xl">Windows và Chromebook</h2>
-            <InstallButton label="Cài ngay" />
-            <Steps items={[<>Mở {url} bằng <b>Chrome</b> hoặc <b>Edge</b>.</>, <>Bấm biểu tượng cài đặt ở cuối thanh địa chỉ. Mục này cũng có trong menu của trình duyệt.</>, <>Bấm <b>Cài đặt</b>. ADSAT mở trong cửa sổ riêng.</>]} />
+            <p className="mt-2">Không cần tải tệp. Trình duyệt cài thẳng, mất vài giây.</p>
+            <InstallCard on="windows" />
+            <Steps items={[
+              <>Mở {url} bằng <b>Edge</b> (có sẵn trên Windows) hoặc <b>Chrome</b>.</>,
+              <>Bấm <b>Cài trên máy tính này</b> ở đầu trang.</>,
+              <>Trình duyệt hỏi lại: bấm <b>Cài đặt</b>. ADSAT mở trong cửa sổ riêng và có trong menu Start.</>,
+            ]} />
+            <p className="mt-4 text-sm text-mute">Đã có app Aenglish trên máy vẫn cài được: hai app nằm cạnh nhau.</p>
           </section>
         </div>
         <section className="container-x pb-16" aria-labelledby="hoi">

@@ -1,6 +1,7 @@
 /**
  * What to study on each day between two lessons (Vu, 2 Jan 2027: the timetable carries homework and which book to read, and uses
  * everything the site has). Worked out from the class's lessons and the course weeks, never saved: when a lesson moves, the days move.
+ * Every day of the course has something, a lesson day too (the skill page to look at before class, words, the error log).
  * Reading and videos come first, then the homework sets, then the workbook; words and the error log every day. Server only.
  */
 import BOOK_LIST from "../../../private/andsat/books/index.json";
@@ -61,6 +62,14 @@ export function dayPlan(course: DsatCourse, sessions: Session[], tasks: Task[] =
     let after = [...read(B1, "b"), ...set("m"), ...set("o")];
     if (!d2.length && d1.length) { before = [...before, ...after]; after = []; }
     else if (!d1.length) { after = [...before, ...after]; before = []; d1 = []; }
+    // Few days before the second lesson (Tuesday and Thursday classes): the homework and videos stay, reading that does not fit goes on after it.
+    const room = (cap - WORDS - LOG) * d1.filter((d) => !offOn(d, off)).length;
+    if (d1.length && d2.length) {
+      let sum = before.reduce((a, x) => a + (x.k === "doc" ? 0 : x.min), 0);
+      const late = before.filter((x) => x.k === "doc" && (sum += x.min) > room);
+      before = before.filter((x) => !late.includes(x));
+      after = [...late, ...after];
+    }
     // The test of the week takes a day of its own at the end, a weekend day when there is one.
     const last = d2.length ? d2 : d1, testDay = test.length && last.length ? (test[0].min > 60 ? last.findLast((d) => dow(d) > 4 && !offOn(d, off)) : undefined) ?? last.at(-1)! : "";
     const full = test[0]?.min > 60 && last.length > 1, share = (jobs: Job[], days: string[]) => {
@@ -86,5 +95,18 @@ export function dayPlan(course: DsatCourse, sessions: Session[], tasks: Task[] =
       out.push({ date, week: i + 1, items: [...jobs, ...daily, ...extra].map(({ step, ...x }) => ({ ...x, done: !!x.done || (!!step && got(step)) })) });
     });
   });
+  // A lesson day: a short warm-up before class.
+  const seen = new Set<string>();
+  for (const h of held) {
+    const w = kit[h.week];
+    if (!w || seen.has(h.date)) continue;
+    seen.add(h.date);
+    const l = w.lessons[h.n - 1], u = w.voc.length ? w.voc[(Date.parse(h.date) / 86_400_000) % w.voc.length] : 0;
+    out.push({ date: h.date, week: h.week + 1, items: [
+      ...(l?.skills.length ? [{ k: "doc" as const, t: `Xem trước bài học: ${l.skills[0].name}`, href: A(`bai-${l.skills[0].id.toLowerCase()}`), min: 10 }] : []),
+      ...(u ? [{ k: "tu" as const, t: `Từ vựng, bài ${u}`, href: A(`tu-vung-${u}`), min: WORDS }] : []),
+      { k: "loi", t: "Sổ lỗi: làm lại câu tới hạn", href: A("so-loi"), min: LOG },
+    ] });
+  }
   return out.sort((a, b) => a.date.localeCompare(b.date));
 }

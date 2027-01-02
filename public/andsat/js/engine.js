@@ -21,7 +21,9 @@ function get(id) {
 const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } h ^= h >>> 15; h = Math.imul(h, 2246822507); h ^= h >>> 13; return h >>> 0; };
 /* The bank grows, but a code or a test must keep its questions. BANK[v] = how many math templates release v has;
    a Reading & Writing question added after release 1 carries its release in `v`. Written by scripts/andsat/freeze.js. */
-const BANK = [0, 281, 281, 281, 378, 378, 378], NOW = BANK.length - 1; const TIX = {}; MG.templates.forEach((t, i) => { TIX[t.id] = i; });
+const BANK = [0, 281, 281, 281, 378, 378, 378, 467], NOW = BANK.length - 1; const TIX = {}; MG.templates.forEach((t, i) => { TIX[t.id] = i; });
+/* from release RET on, sets leave out the templates in MathGen.retired */
+const RET = 7;
 const TB = {}; MG.templates.forEach(t => { (TB[t.skill] = TB[t.skill] || []).push(t); });
 const ORDER = 'EMHX';
 /* one math question id for a skill; tries to give a student-produced response when asked */
@@ -143,7 +145,7 @@ function result(S) {
 /* practice sets */
 const poolRW = (sk, D, v) => RW.filter(q => !q.lock && !isMock(q) && (q.v || 1) <= v && sk.includes(q.skill) && D.includes(q.d));
 function pick(o) { /* {skills, diff:'MIX'|'E'..|'X'|'HX', n, seed, v, avoid:Set} : stable for one seed and bank release v */
-  const v = o.v || NOW, TV = s => TB[s].filter(t => TIX[t.id] < BANK[v]);
+  const v = o.v || NOW, TV = s => TB[s].filter(t => TIX[t.id] < BANK[v] && !(v >= RET && MG.retired.has(t.id)));
   const D = o.diff === 'MIX' ? 'EMH' : o.diff === 'ALL' ? 'EMHX' : o.diff; const sk = o.skills, out = [], used = new Set(); const rs = sk.filter(s => CT.SKILLS[s][0] === 'R'), ms = sk.filter(s => CT.SKILLS[s][0] === 'M');
   const rp = {}; rs.forEach(s => { rp[s] = poolRW([s], D, v).map(q => q.id).sort((a, b) => { const x = o.avoid ? (o.avoid.has(a) ? 1 : 0) - (o.avoid.has(b) ? 1 : 0) : 0; return x || hash(o.seed + a) - hash(o.seed + b); }); });
   const mp = {}; ms.forEach(s => { let c = TV(s).filter(t => D.includes(t.d)); if (!c.length) c = TV(s).filter(t => t.d === 'H'); mp[s] = c.sort((a, b) => hash(o.seed + a.id) - hash(o.seed + b.id)); });

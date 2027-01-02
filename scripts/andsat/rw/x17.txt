@@ -1,0 +1,108 @@
+#CID X
+P A glass of water drawn from the city's old fountain is, by every chemical test, the same as a glass drawn from any kitchen tap; both come from one reservoir through one set of pipes. Yet residents cross town with bottles to fill them at the fountain, and will tell you that it tastes of stone. Chemist Livia Moro, who conducted the tests, fills her own bottle there on Sundays. Asked whether she had not disproved the taste, she replied that she had located it: it was not, she had been able to establish, in the water.
+Q Which choice best states the main idea of the text?
++ Moro's tests showed where the fountain's appeal does not lie without showing that it is unreal.
+- Moro's tests showed that the residents who prefer the fountain's water have been deceived. || Bà cố ý nói mình không bác bỏ vị ấy, và chính bà cũng ra đó lấy nước. "Deceived" là kết luận mà câu trả lời của bà né tránh.
+- Moro's tests found a difference in the water that is too slight for most residents to notice. || Nước "by every chemical test, the same"; không có khác biệt nào, dù nhỏ.
+- Moro's tests persuaded her that the fountain's water is better than that of any kitchen tap. || Bà lấy nước ở đó, nhưng các phép thử cho thấy hai thứ nước như nhau.
+K Câu cuối là câu đùa có lý: "located it... not in the water". Nghĩa là vị ngon có thật, nhưng nằm ở chỗ khác (ở người uống, ở chuyến đi, ở nơi chốn). Giữ cả hai vế.
+E Kết quả hóa học loại trừ nước là nguồn của vị ngon. Moro không nói cư dân tưởng tượng; bà nói vị đó không nằm trong nước. Đáp án đúng giữ đúng hai mức: biết nó KHÔNG ở đâu, và không kết luận nó không có thật.
+#CID X
+P The following text is adapted from a novel. Mr. Aldous had been generous all his life, and had kept the receipts. He did not show them to anyone; he would have thought that vulgar. But on winter evenings he liked to take down the box and go through them, and if he came upon the name of some person who had lately passed him in the street with a mere nod, he would put that receipt at the front, where he could find it again.
+Q What does the text most strongly suggest about Mr. Aldous?
++ He regards his gifts as having created obligations that he tracks in silence.
+- He regrets his gifts because those who received them have all proved ungrateful. || Không có từ nào về hối tiếc, và "some person", "a mere nod" chỉ là vài người; "all" là nói quá.
+- He hopes that the people whom he has helped will learn how much he has given. || Ông cố tình không cho ai xem vì cho thế là tầm thường.
+- He has begun to forget the names of many of the people who received his gifts. || Ông xem lại để nhớ ai chào hờ hững, không phải vì hay quên.
+K Đọc hành động cuối: ai chào qua loa thì biên lai của người đó được để lên trước, "where he could find it again". Để làm gì? Để nhớ món nợ.
+E Ông không khoe, nhưng ghi sổ trong lòng: cái gật đầu hờ hững bị xem là chưa trả ơn đủ. "Generous... and had kept the receipts" đã báo trước nghịch lý đó.
+#CID X
+P It is easy to show that memory is unreliable and hard to say what follows. Witnesses misremember the colors of cars, and so do their juries, their judges, and the psychologists who testify that witnesses misremember. If the discovery that memory errs were a reason to distrust it altogether, we should have to distrust the discovery, since it was written down by people who remembered what they had just seen. What the research supports is something less exciting: that we should ask of each memory what we already ask of each thermometer, under what conditions it is known to go wrong.
+Q Which choice best states the main idea of the text?
++ Research on memory gives us grounds for testing particular memories, not for rejecting memory in general.
+- Research on memory has been weakened by the unreliable memories of the psychologists who conduct it. || Đoạn dùng ý này để cho thấy nghi ngờ tất cả là tự mâu thuẫn, không để chê nghiên cứu.
+- Research on memory shows that juries and judges make more errors than the witnesses whom they hear. || Đoạn nói họ CŨNG nhớ sai, không so ai sai nhiều hơn.
+- Research on memory has shown that human beings are about as dependable as ordinary thermometers are. || Nhiệt kế là hình ảnh về cách kiểm tra từng cái, không phải so mức độ chính xác.
+K Cấu trúc: "If [kết luận cực đoan], we should have to [vô lý]. What the research supports is something less exciting". Ý chính nằm ngay sau câu đó.
+E Tác giả bác kết luận "đừng tin trí nhớ nữa" vì nó tự phá mình, rồi đưa kết luận vừa phải: hỏi từng ký ức sai trong điều kiện nào. Đáp án đúng có cả phần nên làm và phần không nên làm.
+#CID X
+P The following text is adapted from an essay. My neighbor's dog has never forgiven the postman for going away. Each morning the man comes to the gate; the dog barks; the man leaves. From the dog's side of the fence the matter is plain: a threat appears, he raises his voice, and the threat retreats. He has now succeeded some two thousand times. I have known statesmen with less evidence. Nobody has thought of a way to tell him that the man was leaving in any case, and I am not certain that he would thank us.
+Q Which choice best states the main idea of the text?
++ A long record of apparent success can rest on a mistaken belief about what caused it.
+- A long record of apparent success makes a person less willing to attempt anything new. || Không có chi tiết nào về việc ngại thử điều mới.
+- A dog that is never corrected will come to regard all visitors to a house as threats. || Đoạn chỉ có người đưa thư; đây cũng không phải lời khuyên nuôi chó.
+- Statesmen are more likely than others to take credit for what would have happened anyway. || Chính khách chỉ là một câu đùa so sánh; đoạn không so họ với người khác.
+K Người viết mượn chuyện con chó để nói về lỗi nhân quả: sủa rồi người đi, nên tưởng sủa LÀM người đi. Câu "the man was leaving in any case" là chìa khóa.
+E Hai nghìn lần "thành công" không chứng minh được gì, vì người đưa thư đằng nào cũng đi. Ý chung: thành công lặp lại có thể dựa trên niềm tin sai về nguyên nhân.
+#CID X
+P Historians of technology distinguish between the date at which a thing is invented and the date at which it becomes impossible to do without. Of the two, the second is the harder to establish and the more worth knowing. The telephone was invented in the 1870s; but a doctor who had none in 1900 was merely old-fashioned, and one who had none in 1930 was negligent. Nothing about the instrument had changed as much as the meaning of its absence.
+Q According to the text, what makes the second date more worth knowing than the first?
++ It marks a change in what people expect of one another.
+- It marks the point at which an invention starts to work reliably. || Câu cuối nói chiếc máy thay đổi ít hơn ý nghĩa của việc không có nó.
+- It can be fixed more exactly than the date of an invention can. || Ngược: đoạn nói mốc thứ hai "harder to establish".
+- It shows how long inventors must wait for their work to be used. || Đoạn không quan tâm đến thời gian chờ của nhà phát minh.
+K Lý do không được nêu bằng "because", mà nằm trong ví dụ: cùng việc không có điện thoại, năm 1900 là cổ lỗ, năm 1930 là tắc trách. Cái gì đã đổi? Sự kỳ vọng ở bác sĩ.
+E "The meaning of its absence" thay đổi: từ sở thích cá nhân thành thiếu trách nhiệm. Đó là thay đổi trong điều người ta trông đợi ở nhau, và vì vậy mốc này đáng biết hơn.
+#CID X
+P The following text is adapted from a novel. "You will find the work dull," said Mrs. Orme, "and the pay poor, and my brother will shout at you; but he shouts at everyone, and it is only when he is polite that you need to look for another place." Thomas said that he would be glad to be shouted at. He was, every day for a year, and took such comfort in it that when Mr. Orme came into the office one morning and asked him, very gently, to sit down, he had begun to clear his desk before the sentence was finished.
+Q Based on the text, why does Thomas begin to clear his desk?
++ He takes his employer's gentleness as a sign that he is to be dismissed.
+- He takes his employer's gentleness as a sign that he is to be promoted. || Lời bà Orme: khi ông lịch sự thì nên tìm chỗ khác. Đó là điềm xấu.
+- He has grown tired of being shouted at by Mr. Orme every day for a year. || Ông la thì anh thấy yên lòng ("took such comfort in it").
+- He has already found another place, as Mrs. Orme had advised him to do. || Bà chỉ nói khi nào cần tìm; không có chi tiết nào cho thấy anh đã tìm.
+K Ghép câu cuối với lời dặn ở câu đầu: "it is only when he is polite that you need to look for another place". "Very gently" kích hoạt lời dặn đó.
+E Thomas nhớ lời bà Orme: lịch sự là điềm mất việc. Nghe giọng dịu dàng, anh dọn bàn ngay, chưa cần nghe hết câu.
+#CID X
+P For a long time the migration of eels was explained by what no one had seen. Every eel in Europe was known to leave its river in autumn, and the smallest young were known to arrive from the sea in spring, so it was inferred that somewhere between the two the eels must breed. Early in the twentieth century Johannes Schmidt towed nets across the Atlantic for the better part of two decades, following ever smaller larvae westward until he reached the Sargasso Sea, where they were smallest of all. He never caught a breeding eel. His conclusion that they breed there is accepted everywhere, and nobody, for a hundred years, much minded the gap.
+Q Which choice best states the main idea of the text?
++ Schmidt's conclusion won acceptance through indirect evidence, though the event itself had not been witnessed.
+- Schmidt's conclusion won acceptance only after others had witnessed the event that he had failed to see. || Đoạn nói suốt trăm năm không ai bận tâm về chỗ trống, tức là công nhận mà chưa ai thấy.
+- Schmidt's conclusion is now in doubt because he had never caught an eel in the act of breeding. || "Is accepted everywhere" trái với "in doubt".
+- Schmidt's conclusion surprised scientists, who had believed that eels breed in the rivers of Europe. || Người ta đã suy ra lươn sinh sản ngoài biển từ trước.
+K Theo dõi hai dòng: điều đã THẤY (ấu trùng nhỏ dần về phía tây) và điều chưa thấy (lươn sinh sản). Câu cuối ghép hai dòng lại.
+E Ấu trùng nhỏ nhất ở biển Sargasso, nên nơi sinh ở đó: bằng chứng gián tiếp. Kết luận được mọi người chấp nhận dù chưa ai bắt gặp cảnh sinh sản. "The gap" chính là khoảng trống ấy.
+#CID X
+P The following text is adapted from a memoir. My mother kept two accents. One was for the shop, the school, and the telephone; the other came out when she was tired, or laughing, or speaking to her sister. As a child I was ashamed of the second and proud of how well she managed the first. It did not occur to me to ask what the managing cost. I know now, because I have two of my own, and because my daughter, last week, when I had been laughing with my brother on the telephone, asked me why I was talking like that.
+Q What does the narrator most strongly suggest by mentioning the daughter's question?
++ That the daughter now sees the narrator as the narrator once saw the mother
+- That the daughter speaks with an accent that the narrator's mother had avoided || Đoạn không tả giọng của người con gái.
+- That the narrator has managed to hide the second accent better than the mother did || Giọng ấy vừa lộ ra khi cười với anh trai, nên không phải giấu giỏi hơn.
+- That the narrator wishes the daughter to learn to speak in two accents as well || Không có mong muốn nào như vậy; giọng đoạn là ngậm ngùi nhận ra cái giá.
+K Ba thế hệ, một tình huống: cười nói với người ruột thịt, giọng thật lộ ra, đứa con thấy lạ. Đặt vai: người con gái = người kể ngày bé; người kể = người mẹ.
+E Người kể từng xấu hổ vì giọng thứ hai của mẹ. Nay chính mình bị con hỏi về giọng ấy. Câu hỏi cho thấy vai trò đã lặp lại, nhờ đó người kể mới hiểu cái giá mẹ từng trả.
+#CID X
+P A forest that is never allowed to burn does not become a forest without fires. Dead wood gathers on its floor, young trees crowd beneath the old, and the fire that comes at last, climbing by these from the ground to the crowns, destroys what a dozen smaller fires would have spared. Foresters in the region therefore set small fires on purpose, and are sometimes photographed doing so by visitors who have heard that foresters are supposed to put fires out. Both the visitors and the foresters, it should be said, are trying to save the same trees.
+Q Which choice best states the main idea of the text?
++ Preventing every small fire makes a far more harmful one likely, which is why foresters light small ones.
+- Preventing every small fire was once thought wise, but visitors have persuaded foresters to light some. || Khách tham quan là người ngạc nhiên trước việc đốt, không phải người thuyết phục.
+- Small fires are harmful to young trees, which is why foresters try to keep them from reaching the old ones. || Đoạn không nói mục tiêu là bảo vệ cây non; cây non chen chúc còn giúp lửa leo lên.
+- Foresters and visitors disagree about how fires start, although both of them hope to save the same trees. || Họ khác nhau về việc nên đốt hay dập, không về nguyên nhân cháy.
+K Chuỗi nhân quả: cấm cháy → tích củi khô, cây non → một trận cháy lớn. "Therefore" nối sang cách làm của kiểm lâm. Câu về khách chỉ là chi tiết cho sinh động.
+E Ý chính gồm hai phần: cấm mọi đám cháy nhỏ dẫn tới đám cháy lớn, và vì thế kiểm lâm chủ động đốt nhỏ. Chỉ một đáp án có đủ nguyên nhân và hành động.
+#CID X
+P The critic Hana Vesely wrote that one can tell a great building by its back door. Her readers took this for a joke about deliveries. She meant it. The front of a building, she argued, is designed for people whom the architect hopes to impress, and anyone with money can be impressive for the width of a street; the back is designed for the people who will use it every day and will never be asked what they think of it. What an architect gives to those who cannot praise him is, she thought, the only reliable measure of what he is.
+Q Based on the text, Vesely would most likely judge an architect by
++ the care taken over what is made for those with no influence on the architect's reputation.
+- the degree to which a building's back door resembles the front in cost and appearance. || Bà không đòi hai mặt giống nhau; bà nhìn vào sự quan tâm dành cho người dùng hằng ngày.
+- the opinions of the workers who go in and out of a building by the back door every day. || Bà nói những người này "will never be asked"; thước đo là thứ họ được nhận, không phải ý kiến của họ.
+- the ability to make an impressive front without spending a large amount of money on it. || Mặt tiền là thứ bà cho là không đáng tin để đánh giá.
+K Đổi chi tiết cụ thể (cửa sau) thành nguyên tắc: "what an architect gives to those who cannot praise him". Tìm đáp án diễn đạt lại đúng nguyên tắc này.
+E "Those who cannot praise him" = những người không ảnh hưởng tới danh tiếng của kiến trúc sư. Sự chu đáo dành cho họ mới là thước đo. Đáp án về ý kiến công nhân gần đúng nhưng sai đối tượng: đo việc làm của kiến trúc sư, không đo lời người dùng.
+#CID X
+P When a star much heavier than the Sun exhausts its fuel, it collapses, and the collapse throws off its outer layers in an explosion that may for weeks outshine a galaxy. We see the explosion and speak of the star's death. But nearly all of the oxygen that we breathe and much of the iron in our blood were made in such stars or in such explosions, and were scattered by them. Astronomer Femi Balogun likes to tell audiences that the language of death is a matter of where one is standing.
+Q Which choice best states the point of Balogun's remark?
++ What ends the star can also be seen as what supplies the material of other things.
+- What appears to be the star's explosion is only an effect of the observer's position. || Vụ nổ là có thật ("throws off its outer layers"); cái tùy vào chỗ đứng là CÁCH GỌI, không phải hiện tượng.
+- What is called the star's death takes place long before observers are able to see it. || Điều này có thể đúng ngoài đời nhưng đoạn không nhắc đến thời gian ánh sáng đi.
+- What audiences believe about stars is less accurate than what astronomers believe. || Balogun không chê khán giả hiểu sai; ông nói về góc nhìn.
+K "Where one is standing" không nên hiểu theo nghĩa đen (vị trí quan sát) mà theo nghĩa góc nhìn: với ngôi sao là cái chết, với chúng ta là nguồn gốc.
+E Câu trước nói oxy và sắt của ta được tạo và rải ra từ những vụ nổ đó. Vì vậy cùng một sự kiện là kết thúc của ngôi sao và là khởi đầu của thứ khác. Bẫy chính là đọc "where one is standing" theo nghĩa đen.
+#CID X
+P The following text is adapted from a novel. Everyone in the village knew that the Hallorans and the Quills did not speak. What had begun it nobody under sixty could have said, and the two who were over sixty gave different accounts. Yet when the Quills' barn burned, there was hay in their yard by noon, and it was known to be Halloran hay, for no one else had cut so early; and when old Halloran lay ill that winter, his path was clear of snow each morning. Neither matter was mentioned. They did not speak.
+Q Which choice best describes the relationship between the two families as presented in the text?
++ They keep up the form of a quarrel whose substance has given way to mutual aid.
+- They keep up a quarrel whose cause is well remembered by the village's older residents. || Hai người trên sáu mươi kể hai nguyên nhân khác nhau: không ai nhớ chắc.
+- They have ended their quarrel and now speak openly of the help that each has given. || "Neither matter was mentioned. They did not speak."
+- They help each other chiefly in order to win the good opinion of the rest of the village. || Giúp lặng lẽ, không nhắc tới; không có dấu hiệu làm để được khen.
+K Hai dòng song song: bề ngoài (không nói chuyện) và việc làm (cỏ khô, dọn tuyết). Câu cuối lặp lại "They did not speak" nhưng lúc này nghe đã khác.
+E Cái còn lại của mối bất hòa chỉ là hình thức im lặng. Việc làm thì là giúp nhau lúc hoạn nạn. "Form" và "substance" là cặp trừu tượng tương ứng với hai dòng đó.

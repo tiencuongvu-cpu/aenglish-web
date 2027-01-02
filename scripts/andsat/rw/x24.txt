@@ -1,0 +1,187 @@
+#SYN X
+N Conservator Elif Aydin studied why some books in an old library had become brittle.
+N She marked the brittle books on a plan of the building.
+N Most of them stood on the sunny south side, and librarians blamed sunlight.
+N Most books on the south side were printed after 1850 on paper made from wood, which contains acid.
+N A few books on the south side were printed earlier on paper made from rags; they were sound.
+N A dozen books on wood paper had been kept in a dark cellar; they were brittle.
+N The library has 40,000 books.
+Q The student wants to explain why the books that seem to break the pattern on Aydin's plan actually point to the true cause. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Rag-paper books on the sunny side were sound, while wood-paper books in a dark cellar were brittle, which points to the paper.
+- Most of the brittle books stood on the south side, where the majority of the books had been printed after 1850 on paper that contains acid. || Đây là chính cái mẫu hình trên sơ đồ, không phải các cuốn phá mẫu hình; nắng và giấy vẫn lẫn vào nhau.
+- Rag-paper books on the sunny side were sound, and a dozen books in a dark cellar were brittle, which shows that sunlight protects old books. || Có đủ hai ngoại lệ nhưng bỏ mất loại giấy của sách dưới hầm, nên rút ra kết luận ngược đời.
+- Books printed on wood paper contain acid, whereas the few that were printed on paper made from rags were still sound when Aydin studied them. || So hai loại giấy nhưng không nhắc chỗ đặt sách, nên không cho thấy vì sao chúng phá mẫu hình.
+K "Seem to break the pattern": ở chỗ nắng mà lành; ở chỗ tối mà giòn. "Point to the true cause": phải nói hai nhóm đó in trên giấy gì. Thiếu chữ về giấy thì hai ngoại lệ chỉ còn là chuyện lạ.
+E Mẫu hình theo ánh nắng bị hai ngoại lệ phá vỡ, nhưng cả hai đều đúng theo LOẠI GIẤY: giấy giẻ ở chỗ nắng vẫn lành, giấy gỗ ở chỗ tối vẫn giòn. Nhờ vậy tách được nắng khỏi giấy và biết giấy mới là nguyên nhân.
+#SYN X
+N Archaeologists disagree about when people first reached the island of Koru.
+N Some have relied on old charcoal found in the soil.
+N Charcoal may come from natural fires as well as from hearths.
+N Archaeologist Sana Idris looked instead for seeds gnawed by rats.
+N Rats cannot swim to Koru; they came only in people's boats.
+N Tooth marks on a seed show that a rat was present while the seed was fresh.
+N Idris dated 40 gnawed seeds; none was older than about 1150.
+N Koru lies 900 kilometers from the nearest land.
+Q The student wants to emphasize how Idris's choice of evidence avoids a weakness of the evidence used earlier. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Charcoal may be left by natural fires, but a seed gnawed by a rat is a sure sign of people, whose boats alone could bring rats.
+- Charcoal found in the soil had led some to disagree about the date, but Idris found that none of 40 gnawed seeds was older than about 1150. || Có bằng chứng cũ, mới và kết quả, nhưng không nói điểm YẾU của than và vì sao hạt tránh được nó.
+- Charcoal may come from hearths as well as from natural fires, but Idris dated 40 seeds to learn when people had first reached the island. || Nêu điểm yếu của than, nhưng không nói hạt bị gặm chứng tỏ có người ra sao.
+- Rats cannot swim to an island that lies 900 kilometers from the nearest land, and tooth marks show that they were there when a seed was fresh. || Chỉ nói về bằng chứng mới, không nhắc bằng chứng cũ để thấy nó tránh được điểm yếu nào.
+K Đề đòi hai nửa khớp nhau: điểm yếu của bằng chứng cũ (than có thể do cháy tự nhiên, không cần người) và lý do bằng chứng mới không mắc lỗi đó (chuột chỉ đến cùng người). Nửa này phải trả lời đúng nửa kia.
+E Than không chắc do người tạo ra; hạt bị chuột gặm thì chắc chắn có người, vì chuột chỉ tới đảo bằng thuyền. Chỉ đáp án đúng đặt hai nửa cạnh nhau. Con số 1150 là kết quả, không phải lý do phương pháp tốt.
+#SYN X
+N Mimicry helps some harmless animals to avoid being eaten.
+N The harmless scarlet kingsnake resembles the venomous coral snake.
+N Predators that have learned to avoid coral snakes avoid kingsnakes as well.
+N Biologist David Pfennig placed plasticine models of kingsnakes in the wild.
+N Where coral snakes live, the models were seldom attacked.
+N Where coral snakes do not live, the models were attacked often.
+N Kingsnakes are found in both kinds of region.
+N Plasticine keeps the marks of teeth and claws.
+Q The student wants to present Pfennig's results as support for the idea that the kingsnake's protection depends on the presence of another species. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Models of kingsnakes were attacked often in regions without coral snakes but seldom where coral snakes live.
+- Models of kingsnakes, made of plasticine that keeps the marks of teeth and claws, were placed in the wild by Pfennig. || Chỉ nói phương pháp, không có kết quả.
+- Kingsnakes resemble venomous coral snakes, so predators that have learned to avoid the one avoid the other as well. || Nêu lý thuyết; đề đòi KẾT QUẢ của Pfennig làm chỗ dựa.
+- Kingsnakes live both in regions where coral snakes are found and in others where they are not, and are often attacked. || "Are often attacked" gộp hai vùng, làm mất đúng sự khác biệt cần nêu; và đối tượng bị tấn công trong thí nghiệm là mô hình.
+K "Depends on the presence of another species" → phải so hai vùng: có và không có rắn san hô. "Results" → phải có tỉ lệ bị tấn công.
+E Cùng một mô hình, nơi có rắn san hô thì ít bị cắn, nơi không có thì bị cắn nhiều. So sánh đó chứng minh sự bảo vệ phụ thuộc vào loài kia.
+#SYN X
+N The philosopher Ada Quist published one book, in 1931.
+N It sold ninety copies.
+N It argues that promises create facts.
+N The writer H. L. Dane called it "a pebble" in a review.
+N In 1962, the philosopher J. Marsh cited it in a famous lecture.
+N Marsh said that the review had sent him to the book: "I wanted to know what sort of pebble made a critic stumble."
+N Quist's book has since been translated into eleven languages.
+N Quist died in 1950.
+Q The student wants to make the ironic point that an attack on Quist's book helped it to find readers. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Dane dismissed the book as "a pebble," yet it was this very review that led Marsh to read it and then to cite it in a famous lecture.
+- Dane dismissed the book as "a pebble," yet it was cited by Marsh in a famous lecture and has since been translated into eleven languages. || Gần nhất: có lời chê và có thành công, nhưng không nói lời chê GIÚP. "Yet" ở đây chỉ là "dù bị chê vẫn nổi".
+- The book sold only ninety copies in 1931, yet it has now been translated into eleven languages, a success that Quist did not live to see. || Trớ trêu kiểu khác (tác giả mất trước khi nổi tiếng), không có lời chê.
+- Marsh, who wanted to know what sort of pebble made a critic stumble, cited the book in 1962 in a lecture that has itself become famous. || Trích câu đùa nhưng người đọc không biết bài phê bình là gì và ai chê.
+K Phân biệt "dù bị chê vẫn nổi" và "nhờ bị chê mà nổi". Đề đòi cái thứ hai: cần mắt xích nhân quả "the review had sent him to the book".
+E Đáp án đúng nói rõ: chính bài chê dẫn Marsh tới cuốn sách, rồi ông đưa nó vào bài giảng nổi tiếng. Đủ cả lời chê, quan hệ nhân quả và kết quả trớ trêu.
+#SYN X
+N Engineers measured two ways of cooling a city's streets.
+N White paint on roads lowered the surface temperature by 6°C.
+N White paint also reflected heat toward people who were walking; they reported feeling hotter.
+N Trees lowered the surface temperature by 4°C.
+N People walking under trees reported feeling much cooler.
+N Paint costs $3 per square meter, and trees cost $20.
+N Painted roads must be repainted every five years.
+N The city's stated aim is to make walking in summer more comfortable.
+Q The student wants to recommend one of the two methods on the basis of the city's stated aim. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Trees are the better choice because people walking under them felt much cooler, whereas those on painted roads felt hotter.
+- White paint is the better choice because it cooled the surface of roads by 6°C, whereas planting trees cooled it by 4°C. || Nhiệt độ mặt đường không phải mục tiêu; mục tiêu là người đi bộ thấy dễ chịu.
+- White paint is the better choice because it costs much less than trees do, although roads must be repainted every five years. || Dựa trên chi phí, không phải mục tiêu đã nêu.
+- Trees are the better choice because, unlike painted roads, they do not need to be renewed every five years by the city. || Đúng phương án nhưng sai căn cứ; ghi chú cũng không nói gì về việc chăm cây.
+K Tìm mục tiêu trong ghi chú trước: "make walking in summer more comfortable". Tiêu chí duy nhất là cảm giác của người đi bộ. Các con số khác đều là mồi.
+E Cảm giác: dưới cây mát hơn nhiều, trên đường sơn trắng nóng hơn. Dù sơn hạ nhiệt mặt đường nhiều hơn và rẻ hơn, nó trái mục tiêu. Đáp án "do not need to be renewed" chọn đúng cây nhưng bằng lý do khác.
+#SYN X
+N The word "nice" comes from a Latin word meaning "ignorant."
+N In the 1300s, English writers used it to mean "foolish."
+N In the 1500s, it often meant "precise" or "careful."
+N A "nice distinction" still means a fine or precise one.
+N By the 1700s, it had begun to mean "pleasant."
+N In Jane Austen's Northanger Abbey, a character mocks people who use "nice" for everything.
+N Dictionaries today list "pleasant" first.
+Q The student wants to show, to an audience unfamiliar with the word's history, that an older meaning of "nice" survives in present-day English. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although "nice" now usually means "pleasant," its sense in the 1500s, "precise," lives on in the phrase "a nice distinction."
+- Although "nice" now usually means "pleasant," it meant "foolish" in the 1300s and comes from a Latin word for "ignorant." || Có nghĩa cũ nhưng là những nghĩa đã mất, không phải nghĩa còn sống.
+- Although "nice" often meant "precise" in the 1500s, it had begun to mean "pleasant" by the 1700s, the meaning listed first today. || Kể sự thay đổi, không cho thấy nghĩa cũ còn tồn tại.
+- Although a character in Northanger Abbey mocks its use, "nice" is still used for everything that is pleasant or distinct. || "Still" ở đây nói về nghĩa "pleasant", và "distinct" là bịa từ "distinction".
+K "Survives" = một nghĩa CŨ + một cách dùng HÔM NAY. Ghi chú có chữ "still" là chỗ cần dùng. Khán giả không biết lịch sử nên phải nói rõ nghĩa cũ là gì.
+E Nghĩa "precise" (thế kỷ 16) còn trong cụm "a nice distinction". Đáp án đúng nêu nghĩa hiện nay, nghĩa cũ kèm thời gian, và ví dụ còn dùng.
+#SYN X
+N Two studies examined whether background music helps people to concentrate.
+N Study 1 (40 students): those who heard music solved 15% more problems.
+N In Study 1, the students chose whether to have music.
+N Study 2 (400 students): music made no difference.
+N In Study 2, students were assigned to music or silence by chance.
+N Study 1 was reported in more than sixty newspapers.
+N Study 2 was reported in two.
+N Both studies used the same set of problems.
+Q The student wants to argue that the public has been given a misleading picture of the evidence. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A small study in which students chose to have music was widely reported, while a larger one that assigned it by chance and found no effect was nearly ignored.
+- A study of 40 students found that music helped, while a study of 400 students, which used the same set of problems, found that it made no difference at all. || So bằng chứng với nhau nhưng không nói công chúng được nghe gì.
+- A study that was reported in more than sixty newspapers found that students who heard music solved 15 percent more problems than students who did not hear it. || Chỉ nhắc lại điều báo chí đưa, tức là lặp lại bức tranh sai lệch.
+- Two studies of the same question were reported in very different numbers of newspapers, even though both of them had used exactly the same set of problems. || Có chênh lệch đưa tin nhưng không cho biết nghiên cứu nào yếu, nên không thấy "misleading".
+K Luận điểm cần hai mảnh: (1) báo chí đưa nghiên cứu nào, (2) nghiên cứu đó YẾU hơn vì sao (ít người, tự chọn). Thiếu một mảnh là chưa thành "misleading picture".
+E Nghiên cứu nhỏ, sinh viên tự chọn nhạc, được hơn sáu mươi báo đưa; nghiên cứu lớn, phân ngẫu nhiên, không thấy tác dụng thì gần như bị bỏ qua. Đáp án đúng ghép cả chất lượng lẫn mức đưa tin.
+#SYN X
+N William Playfair (1759-1823) was a Scottish engineer and writer.
+N As a young man, he made drawings for the inventor James Watt.
+N Writers on trade in his time printed their figures in long tables.
+N In 1786, Playfair published a book on England's trade with other countries.
+N In it, he drew imports and exports as lines rising and falling across a page.
+N He wrote that the eye could take in at once what would take hours to learn from figures.
+N He also wrote many books on politics, and was often in debt.
+N Line graphs are now printed daily in newspapers.
+Q The student wants to specify what was new about the way in which Playfair's 1786 book presented information. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Where other writers on trade had printed long tables of figures, Playfair showed imports and exports as lines rising and falling.
+- Where other writers on trade had been engineers, Playfair had worked for James Watt and had learned from him to make drawings. || Không có ghi chú nào nói các tác giả khác là kỹ sư; và đề hỏi cách TRÌNH BÀY, không hỏi tiểu sử.
+- Playfair's book of 1786 dealt with England's trade with other countries, a subject on which he believed the eye could learn at once. || Nêu chủ đề, không nêu cách vẽ; người đọc không biết điều mới là gì.
+- Playfair's book of 1786 led to the line graphs that are now printed daily in newspapers and that readers can take in at once. || Nói về ảnh hưởng về sau ("led to" cũng không có trong ghi chú), không nói điều mới so với sách cùng thời.
+K "What was new" → phải có cái CŨ để so. "The way... presented" → cách trình bày. Lọc hai điều kiện đó qua từng đáp án.
+E Sách cùng thời: bảng số dài. Sách Playfair: đường lên xuống. Đó đúng là điểm mới về trình bày. Đáp án bắt đầu bằng "Where other writers... had been engineers" cũng có khung "cũ và mới", nhưng so sai thứ và bịa thông tin.
+#SYN X
+N A "lost" silent film, The Harbor, was made in 1921.
+N Only one reel, lasting nine minutes, was known to survive.
+N In 2015, a second reel was found in a shed in New Zealand.
+N Distant theaters often kept films because returning them cost too much.
+N Studios at the time frequently destroyed their own copies to recover the silver in them.
+N About 75 percent of American silent films are lost.
+N The New Zealand reel contains the film's ending.
+Q The student wants to explain why a place far from Hollywood was a likely place for a lost American film to turn up. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Studios often destroyed their copies for the silver, but distant theaters kept theirs because returning them was too expensive.
+- Studios often destroyed their copies for the silver, and about 75 percent of American silent films are therefore lost today. || Giải thích vì sao phim MẤT, không giải thích vì sao tìm thấy ở nơi xa; "therefore" cũng quá tay.
+- The second reel of The Harbor, which contains the film's ending, was found in 2015 in a shed as far away as New Zealand. || Nói rằng nó được tìm thấy, không nói vì sao nơi xa lại dễ có.
+- Only one reel of The Harbor was known to survive until 2015, when another was found in a shed far away in New Zealand. || Cũng chỉ thuật sự việc.
+K Câu hỏi "why... a likely place": cần NGUYÊN NHÂN chung, không cần kể vụ The Harbor. Hai ghi chú nguyên nhân: nơi xa giữ phim vì trả lại đắt; hãng phim tự hủy bản của mình.
+E Bản ở Hollywood bị hủy lấy bạc, bản ở rạp xa được giữ vì cước gửi trả đắt. Hai nửa ghép lại giải thích vì sao phải tìm ở nơi xa. Các đáp án kể lại sự việc đúng nhưng không trả lời "why".
+#SYN X
+N Sociologist Ryo Hatta studied 30 neighborhood gardens.
+N He expected that gardens with more rules would last longer.
+N Gardens with many rules lasted 4 years on average.
+N Gardens with few rules lasted 4 years on average.
+N Gardens whose members ate together at least once a month lasted 11 years on average.
+N Some of these had many rules, and some had few.
+N Most gardens closed because members stopped coming, not because of lack of money.
+Q The student wants to present Hatta's main finding together with the expectation that it replaced. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Hatta had expected rules to matter, but what set the longest-lasting gardens apart was that their members regularly ate together.
+- Hatta had expected rules to matter, but gardens that had many rules and gardens that had few lasted four years on average. || Có kỳ vọng và sự sụp đổ của nó, nhưng thiếu phát hiện CHÍNH thay thế nó (ăn cùng nhau).
+- Hatta found that gardens whose members ate together at least once a month lasted eleven years, whether their rules were many or few. || Có phát hiện chính nhưng không cho biết ông từng kỳ vọng điều gì.
+- Hatta found that most gardens closed because their members stopped coming, and not, as he had expected, because they lacked money. || Ông không hề kỳ vọng về tiền; kỳ vọng của ông là về nội quy.
+K "Together with the expectation that it replaced": hai mảnh, kỳ vọng (nội quy) + phát hiện thay thế (ăn cùng nhau). Đáp án chỉ so nhiều và ít nội quy cho thấy kỳ vọng sai, chưa có cái thay thế.
+E Kỳ vọng: nhiều nội quy thì bền. Phát hiện: nội quy không quan trọng, ăn cùng nhau mỗi tháng mới làm vườn sống lâu (11 năm so với 4). Đáp án đúng có đủ cả hai.
+#SYN X
+N The Mpemba effect is the claim that hot water can freeze faster than cold water.
+N It is named for Erasto Mpemba, a student in Tanzania.
+N In 1963, he noticed the effect while making ice cream at school.
+N His teacher told him that he was mistaken.
+N He later asked the physicist Denis Osborne about it, and Osborne tested it.
+N They published a paper together in 1969.
+N Later experiments have given conflicting results.
+N Aristotle had described something similar more than 2,000 years earlier.
+Q The student wants to introduce the Mpemba effect to readers without implying that it has been firmly established. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The Mpemba effect is the claim, tested with conflicting results, that hot water can freeze faster than cold water does.
+- The Mpemba effect, by which hot water freezes faster than cold, was noticed in 1963 by Erasto Mpemba, a student in Tanzania. || "By which hot water freezes faster" trình bày như sự thật đã chắc chắn.
+- The Mpemba effect, which Aristotle had described 2,000 years earlier, was proved in 1969 in a paper by Mpemba and Osborne. || "Proved" trái với ghi chú về kết quả mâu thuẫn.
+- The Mpemba effect is named for a student who was told that he was mistaken but who later published a paper with a physicist. || Không nói hiệu ứng là gì, nên không "introduce" được cho người đọc mới.
+K Hai yêu cầu: introduce (định nghĩa nó là gì) và without implying established (từ giữ khoảng cách: claim, conflicting). Gạch từng từ quá chắc: "by which", "proved".
+E Đáp án đúng định nghĩa hiệu ứng và dùng "claim", "conflicting results" để giữ mức độ. Câu có "by which hot water freezes faster" đọc rất tự nhiên, nhưng mệnh đề đó đã coi hiệu ứng là sự thật.
+#SYN X
+N Coral reefs cover less than 1 percent of the ocean floor.
+N About 25 percent of marine species depend on them.
+N When water grows too warm, corals expel the algae that feed them and turn white.
+N This is called bleaching.
+N A bleached coral is still alive and can recover if the water cools within weeks.
+N Newspapers often call bleached reefs "dead."
+N In 2016, about 30 percent of the corals on the Great Barrier Reef died after bleaching.
+Q The student wants to correct a common misunderstanding about bleached coral while acknowledging that bleaching is dangerous. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Bleached corals are often called dead, but they are alive and may recover; if the water stays warm, however, many can die, as in 2016.
+- Bleached corals are often called dead, but they are still alive and can recover completely once the water around them has become cool. || Sửa hiểu lầm nhưng không thừa nhận nguy hiểm; còn bỏ mất điều kiện "within weeks".
+- Bleached corals have expelled the algae that feed them, and in 2016 about 30 percent of the corals on the Great Barrier Reef died afterward. || Có nguy hiểm nhưng không nêu hay sửa hiểu lầm nào.
+- Bleached corals turn white when the water grows too warm, a serious matter since about 25 percent of marine species depend on the reefs. || Giải thích vì sao nghiêm trọng; không nhắc hiểu lầm "đã chết".
+K Ba mảnh: hiểu lầm (gọi là dead) → sửa (still alive, can recover) → nhưng nguy hiểm (2016). Chữ "while acknowledging" nghĩa là thiếu mảnh thứ ba là sai.
+E Chỉ đáp án đúng có đủ ba mảnh theo đúng thứ tự. Đáp án "can recover completely" sửa hiểu lầm rất rõ nhưng để người đọc tưởng tẩy trắng là vô hại.

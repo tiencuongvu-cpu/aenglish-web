@@ -1,0 +1,72 @@
+#COT H
+P Ornithologist Dina Marsh believes that the island's gulls drop shells onto rocks to break them because they have learned from watching older gulls. Her colleague thinks that the behavior is inborn and needs no teacher. Both agree that every adult gull on the island does it, and that young gulls begin in their second summer, and neither has yet been able to raise a gull alone.
+Q Which finding, if true, would most strongly support Marsh's belief?
++ Gulls raised away from adults never drop shells, even when they are given both shells and rocks.
+- Gulls raised away from adults drop shells at the same age at which other gulls begin to do so. || Ủng hộ đồng nghiệp: không cần thầy vẫn làm được.
+- Gulls on the island break more shells in their third summer than they do in their second summer. || Giỏi lên nhờ luyện tập hoặc lớn hơn; không nói gì về việc học từ chim già.
+- Gulls on other islands feed mainly on fish and have few opportunities to gather any shells. || Không cho biết hành vi là học được hay bẩm sinh.
+K Muốn biết có cần thầy không thì bỏ thầy đi. Hai đáp án có "raised away from adults" là hai kết quả ngược nhau của cùng một thí nghiệm.
+E Không có chim lớn để nhìn thì chim non không bao giờ làm, dù có đủ vỏ sò và đá. Vậy hành vi cần học.
+#COT H
+P A bookseller noticed that novels displayed face out sold twice as well as novels shown spine out. She concluded that the display itself was responsible. Her assistant suggested that staff had simply been turning their favorite books face out, and that good books sell well however they are shown. The two have argued about it pleasantly for most of a winter.
+Q Which result, if true, would best support the bookseller's conclusion?
++ Books chosen by lot to be shown face out sold better than the rest.
+- Books that the staff had named as favorites sold better than the rest. || Ủng hộ người phụ việc: sách hay thì bán chạy.
+- Books that were shown face out were picked up by many customers who did not buy them. || Cầm lên rồi không mua: không cho thấy cách trưng bày làm bán chạy, cũng không loại được yếu tố sách hay.
+- Books that were shown spine out had been on the shelves longer than the rest. || Đưa thêm yếu tố gây nhiễu thứ ba, không ủng hộ chủ tiệm.
+K Người phụ việc nói về sự LỰA CHỌN của nhân viên. Muốn loại nó thì để may rủi chọn: "chosen by lot".
+E Bốc thăm khiến sách quay mặt ra không hay hơn sách khác. Nếu vẫn bán chạy hơn thì chính cách trưng bày tạo ra khác biệt.
+#COT H
+P Historian Carlo Venn claims that the town's medieval walls were built to display its wealth and not to defend it. He notes that the walls are tallest beside the main road, where merchants arrived. Other scholars reply that an army would have come by the main road too, and that a tall wall looks much the same to a merchant and to a general.
+Q Which finding about the walls, if true, would most strongly support Venn's claim?
++ Behind their carved stone face, they are thin and filled with loose rubble.
+- Behind their carved stone face, they contain narrow stairs leading to the top. || Cầu thang lên đỉnh giúp lính phòng thủ: chống Venn.
+- They were repaired soon after the town had been attacked by a neighboring one. || Sửa sau khi bị tấn công gợi ý mục đích phòng thủ.
+- They took longer to build than the walls of any other town in the region did. || Xây lâu có thể vì đẹp, cũng có thể vì chắc; không phân biệt được.
+K Tường để khoe thì đẹp ở mặt ngoài; tường để giữ thì phải chắc bên trong. Tìm chi tiết đẹp mà yếu.
+E Mặt đá chạm trổ nhưng bên trong mỏng, toàn đá vụn: đầu tư cho vẻ ngoài, không cho sức chống đỡ. Đúng với mục đích phô trương.
+#COT H
+P The imagined poet Ada Lorrimer is often called a poet of solitude. Critic June Okoro argues that the label misleads. Lorrimer's speakers may be alone, Okoro says, but they are nearly always addressing someone who is not there, and the poems are shaped by the wait for a reply. The loneliness in them, on this reading, is a form of conversation.
+Q Which quotation from a poem by Lorrimer most effectively illustrates Okoro's argument?
++ "I have set down your cup beside my own; / You may be late. I only ask how late."
+- "No step but mine has marked the early snow, / and I have all the morning to myself." || Một mình và hài lòng, không nói với ai: đúng cái nhãn mà Okoro cho là sai.
+- "The crowd went by; I knew no face in it, / and not a face in it was turned to me." || Cô đơn giữa đám đông, nhưng không có lời gửi tới người vắng mặt.
+- "They told me of the city and its lights, / and I have thought about them every night." || Có người khác, nhưng người nói không trò chuyện với họ hay chờ trả lời.
+K Đổi lời Okoro thành hai điều kiện: (1) gọi một người VẮNG MẶT, (2) CHỜ trả lời. Tìm chữ "you" và một câu hỏi.
+E "Your cup", "You may be late", "I only ask how late": nói với người chưa đến và chờ đáp lại. Đủ cả hai điều kiện.
+#COT H
+P Engineers at a power company claim that their new turbine blades, which are notched like the fins of a humpback whale, produce more electricity than smooth blades in light wind. In strong wind, they admit, the two kinds perform about equally. A rival company has called the notches a decoration, and has offered to paint whales on its own blades at no extra charge.
+Q Which finding, if true, would most directly support the engineers' claim?
++ On calm days, notched blades generated 20 percent more power than smooth blades at the same site.
+- On stormy days, notched blades generated as much power as smooth blades at the same site did. || Xác nhận phần họ THỪA NHẬN (gió mạnh thì như nhau), không phải phần họ khẳng định.
+- On calm days, notched blades generated 20 percent less power than they did on stormy days. || So gió yếu với gió mạnh của cùng một loại cánh; không so với cánh trơn.
+- On calm days, notched blades made less noise than smooth blades of the same length did. || Tiếng ồn không phải sản lượng điện.
+K Lời khẳng định có ba phần: nhiều điện hơn + so với cánh trơn + lúc gió nhẹ. Gạch từng phần trong đáp án.
+E Chỉ một đáp án có đủ: gió yếu, cánh khía so với cánh trơn, sản lượng cao hơn, cùng địa điểm.
+#COT H
+P Nutritionist Paula Renn noticed that people who eat breakfast weigh less, on average, than people who skip it. Breakfast, she proposed, prevents overeating later in the day. Before recommending breakfast to her patients, however, she decided to test the idea directly. She asked a group who usually skipped breakfast to eat it for two months, and recorded everything they ate.
+Q Which result of Renn's test, if true, would most strongly weaken her proposal?
++ The group ate as much at lunch and dinner as they had before.
+- The group ate less at lunch and dinner than they had before. || Ủng hộ bà: ăn sáng làm bữa sau ăn ít lại.
+- The group said that they had felt less hungry in the morning. || Chỉ nói về buổi sáng; giả thuyết nói về phần còn lại của ngày.
+- The group ate smaller breakfasts than people who had always eaten it. || Khẩu phần sáng nhỏ hơn không cho biết họ ăn bữa sau ra sao.
+K Giả thuyết: ăn sáng → ăn ít hơn VỀ SAU. Kết quả chống lại mạnh nhất là về sau vẫn ăn y như cũ.
+E Nếu bữa trưa và tối không giảm thì bữa sáng không ngăn việc ăn quá nhiều, cơ chế bà đề xuất không xảy ra.
+#COT H
+P Archaeologist Simon Achebe maintains that the stone circle on the hill was used to mark the longest day of the year. On that day, seen from the center, the sun rises directly above the tallest stone. Skeptics point out that the circle has thirty stones and that the sun must rise above something.
+Q Which finding, if true, would best answer the skeptics' objection?
++ At nine other circles in the region, the tallest stone also marks the sunrise on that day.
+- At nine other circles in the region, the stones were brought from the same distant quarry. || Cùng nguồn đá không liên quan tới hướng mặt trời mọc.
+- The tallest stone in the circle can be seen from farther away than any of the other stones. || Dễ thấy từ xa không chứng minh mục đích đánh dấu ngày.
+- The tallest stone in the circle was set in place several years after the others had been. || Thời điểm dựng không cho biết sự trùng khớp có ngẫu nhiên hay không.
+K Người hoài nghi nói: TRÙNG HỢP. Trả lời sự trùng hợp bằng cách cho thấy nó lặp lại nhiều lần.
+E Một lần thẳng hàng có thể là ngẫu nhiên; mười vòng đá đều thẳng hàng cùng kiểu, cùng ngày thì khó là ngẫu nhiên.
+#COT H
+P A language teacher, Rosa Lind, holds that students remember new words better when they guess the meaning before being told it, even if the guess is wrong. She reasons that a guess, right or wrong, makes the mind reach for what it already knows. Some of her colleagues worry that students will remember the wrong guesses instead, and have asked to see results before they change how they teach.
+Q Which result, if true, would most directly support Lind's claim and answer her colleagues' worry?
++ A week later, students recalled words that they had guessed wrongly better than words they had merely been told.
+- A week later, students recalled words that they had guessed rightly better than words they had merely been told. || Chỉ nói về đoán ĐÚNG; nỗi lo của đồng nghiệp là về đoán SAI.
+- A week later, students recalled their wrong guesses better than they recalled the meanings they had been told. || Đúng là điều đồng nghiệp lo sợ.
+- A week later, students who had made guesses said that they enjoyed the lesson more than the others did. || Thích học không phải nhớ từ.
+K Hai yêu cầu: ủng hộ "even if the guess is wrong" và xóa nỗi lo về đoán sai. Vậy đáp án phải nói về đoán sai mà vẫn nhớ đúng nghĩa.
+E Từ từng đoán sai lại được nhớ tốt hơn từ chỉ được nghe giảng: việc đoán có ích ngay cả khi sai, và lỗi đoán không lấn át nghĩa đúng.

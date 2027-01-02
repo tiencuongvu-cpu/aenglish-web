@@ -1,0 +1,64 @@
+#WIC H
+P Early reviewers of Lucia Marchetti's cookbook complained that her instructions were vague: cook the onions "until they smell right," she writes, and add flour "as the day requires." Professional cooks now defend the book on exactly those grounds. Flour absorbs more water in damp weather, they note, and no two onions brown at the same speed. What looked like carelessness was in fact a ______ refusal to promise a precision that kitchens do not allow.
++ principled
+- grudging || "Miễn cưỡng": đoạn không cho thấy bà tiếc hay khó chịu khi từ chối; các đầu bếp khen đó là lựa chọn có lý.
+- belated || "Muộn màng": không có chi tiết nào về việc bà làm điều này trễ.
+- careless || Lặp lại đúng ý "carelessness" mà câu đang bác ("looked like carelessness was in fact...").
+K "What looked like X was in fact Y": Y trái với X. X là carelessness, vậy Y là có chủ ý, có lý do.
+E Bà cố ý không hứa số đo chính xác vì bếp núc thật sự thay đổi theo thời tiết và nguyên liệu. Từ chối vì lý lẽ đúng đắn = principled refusal.
+#WIC H
+P The two witnesses described the same robbery, but the detective was troubled by how well their stories fit. Both mentioned the thief's limp, both got the color of the car wrong in the same way, and both used the odd phrase "a hat like a bell." Honest witnesses, she knew, tend to ______ on small points, since each sees from a different spot and remembers different things.
++ diverge
+- concur || Ngược lại. Trùng nhau từng chi tiết nhỏ chính là điều làm thám tử nghi ngờ.
+- elaborate || "Kể thêm chi tiết" nghe hợp với "small points", nhưng lý do đi sau (mỗi người đứng một chỗ, nhớ một khác) giải thích sự khác nhau, không giải thích việc kể nhiều.
+- capitulate || "Đầu hàng, chịu thua": không có ai ép nhân chứng trong đoạn.
+K Vế "since each sees from a different spot" là lý do; kết quả tự nhiên của việc nhìn từ chỗ khác nhau là lời kể khác nhau.
+E Thám tử lo vì hai lời kể quá khớp. Người trung thực thì thường lệch nhau ở chi tiết nhỏ: diverge = rẽ ra, khác nhau.
+#WIC H
+P Because the island has no written records from before 1780, historians once treated its past as unknowable. Archaeologist Tomasi Vaea disagrees. The islanders' genealogies, recited at weddings and funerals, name ancestors across twenty generations, and wherever he has been able to check a name against a dated grave, the two have matched. Oral tradition on the island, he concludes, is far more ______ than scholars trained on paper archives have been willing to believe.
++ reliable
+- elaborate || "Cầu kỳ": hai mươi thế hệ thì dài thật, nhưng bằng chứng đưa ra là khớp với mộ có niên đại, tức là độ đúng, không phải độ cầu kỳ.
+- perishable || "Dễ mất": ngược với việc truyền được hai mươi thế hệ.
+- secretive || Gia phả được đọc ở đám cưới, đám tang, tức là công khai.
+K Hỏi: bằng chứng của Vaea chứng minh điều gì? "Wherever he has been able to check... matched" chứng minh độ chính xác.
+E Mỗi lần kiểm được, gia phả đều khớp với ngôi mộ có ngày tháng. Vì vậy truyền khẩu đáng tin hơn giới học giả nghĩ: reliable.
+#WIC H
+P When the theater announced that it would stage the play with no scenery at all, subscribers assumed that money had run short. The director let them think so, though the truth was less flattering to the play. She had found that whenever a painted forest stood on the stage, audiences admired the forest and stopped listening. The bare boards were meant to ______ the words, which she privately thought too delicate to survive any competition.
++ shield
+- upstage || "Chiếm hết sự chú ý của": đó là điều khu rừng vẽ đã làm với lời thoại; sân khấu trống được dùng để tránh điều này.
+- abridge || "Cắt ngắn": bỏ cảnh trí, không bỏ lời.
+- translate || Đoạn không nói về ngôn ngữ khác hay việc diễn giải lời.
+K Lời thoại được tả là "too delicate to survive any competition". Với thứ mong manh, người ta làm gì? Che chở.
+E Cảnh trí lấn át lời, lời thì mong manh, nên bỏ cảnh để bảo vệ lời: shield. "Survive" và "delicate" cùng kéo về nghĩa che chở.
+#WIC H
+P Critics of the new trail complain that it was built without regard for wildlife. The planning records suggest otherwise. The route was moved three times to avoid nesting sites, and one bridge was raised by two meters so that deer could pass beneath it. If animals have nonetheless left the valley, the cause cannot be that their needs were ______; it may simply be that no trail, however thoughtful, goes unnoticed by a deer.
++ overlooked
+- accommodated || Nhu cầu của thú ĐÃ được đáp ứng (đổi tuyến ba lần, nâng cầu), nên nói nguyên nhân "không thể là do được đáp ứng" thì trái mạch lý luận.
+- exaggerated || Không ai trong đoạn nói nhu cầu của thú bị thổi phồng.
+- predictable || Việc đoán trước được hay không không phải lời chỉ trích đang được trả lời ("without regard for wildlife").
+K Câu có phủ định "cannot be that their needs were ______". Lời chỉ trích là gì? "Without regard". Hồ sơ bác lời đó, nên điều bị bác = bị bỏ qua.
+E Hồ sơ cho thấy người làm đường có để tâm. Vậy thú bỏ đi không phải vì nhu cầu của chúng bị bỏ qua: overlooked, cùng nghĩa với "without regard for".
+#WIC H
+P The senator's speech was praised for its clarity, and every sentence in it is indeed easy to follow. Its difficulty lies elsewhere. Having promised in the opening to explain how the dam would be paid for, she describes the dam, its builders, the farms it will water, and the festival that will mark its completion, and then sits down. The speech is lucid throughout and, on the only question that mattered, entirely ______.
++ silent
+- candid || Nếu thẳng thắn về câu hỏi tiền nong thì bà đã nói tiền lấy ở đâu; bà không nói.
+- ambiguous || Bẫy gần: "mập mờ" đòi bà phải nói điều gì đó hiểu được theo hai cách. Ở đây bà không nói gì cả về tiền.
+- redundant || "Thừa, lặp": đoạn không nói bà nhắc lại điều gì.
+K Phân biệt "nói không rõ" với "không nói". Danh sách những gì bà tả không có mục tiền, rồi "sits down".
+E Câu hỏi quan trọng duy nhất là tiền trả cho con đập. Bà hứa giải thích rồi kết thúc mà không nhắc tới: silent on the question.
+#WIC H
+P Beekeepers in the valley insist that their bees recognize them and grow calm at their approach. Entomologist Ruth Adeyemi took the claim seriously enough to test it. Hives were visited by their own keepers and by strangers wearing identical suits and moving at the same slow pace, and the bees were equally calm with both. The calm was genuine, she reported, but the keepers had ______ it to the wrong thing: it was owed to how they moved, not to who they were.
++ attributed
+- confined || "Giới hạn nó vào": người nuôi ong không thu hẹp sự bình tĩnh, họ giải thích sai nguyên nhân.
+- sacrificed || "Hy sinh nó cho": không ai từ bỏ sự bình tĩnh của ong.
+- compared || "So sánh nó với": họ không so sánh; họ nói ong yên VÌ nhận ra mình.
+K Cấu trúc "______ it to the wrong thing" và "it was owed to": đang nói về gán nguyên nhân.
+E Người nuôi ong cho rằng ong yên vì nhận ra chủ; thí nghiệm cho thấy là vì cách di chuyển. Họ gán kết quả cho sai nguyên nhân: attributed it to the wrong thing.
+#WIC H
+P Biographers have made much of the poet's poverty, and she encouraged them, dating her letters from "the garret" and joking about candles she could not afford. Her bank records, opened last year, show a steady income from two rented houses. None of this proves that she lied. Garrets can be chosen, and candles can be saved for. But it does suggest that her hardship was at least partly ______, a life she had arranged rather than one that had befallen her.
++ elective
+- hereditary || "Di truyền, thừa kế": không có chi tiết nào về gia đình bà nghèo.
+- unbearable || Bà còn đùa về nó, và có thu nhập đều, nên không phải không chịu nổi.
+- contagious || "Dễ lây" không hợp với cảnh nghèo trong đoạn này.
+K Phần sau dấu phẩy là định nghĩa: "a life she had arranged rather than one that had befallen her". Tự sắp đặt = tự chọn. "Garrets can be chosen" cũng nói vậy.
+E Bà có tiền nhưng chọn sống như người nghèo. Elective = do mình chọn (cùng gốc với elect, election).

@@ -59,9 +59,10 @@ function dueOf(course: DsatCourse, sessions: Lesson[], start: string) {
 /**
  * Sets every week's homework that the class does not have yet, and moves the deadlines of what it has when the timetable changed.
  * Reading and writing is due at the second lesson of the week, the rest at the first lesson of the week after.
+ * onlyMove: only the deadlines follow the timetable, nothing is set (a teacher may have taken a task away).
  * start = first day, used only for weeks without a lesson on the timetable (default: next Monday).
  */
-export async function giveCourse(ctx: TeacherCtx, classId: string, course: DsatCourse, start = ""): Promise<{ ok?: string; error?: string; ids?: string[] }> {
+export async function giveCourse(ctx: TeacherCtx, classId: string, course: DsatCourse, start = "", { onlyMove = false } = {}): Promise<{ ok?: string; error?: string; ids?: string[] }> {
   const now = vnToday(), day = start || addDays(now, 7 - weekdayMon0(now));
   if (!fromVn(day) || Math.abs(Date.parse(day) - Date.now()) > 200 * DAY) return { error: "Hãy kiểm tra lại ngày bắt đầu." };
   const [{ data: sessions }, { data: have, error }] = await Promise.all([
@@ -75,8 +76,8 @@ export async function giveCourse(ctx: TeacherCtx, classId: string, course: DsatC
   const move = se.length ? all.filter((t) => old.has(t.title) && Date.parse(old.get(t.title)!.due_at ?? "") !== Date.parse(t.due)) : [];
   const moved = await Promise.all(move.map((t) => ctx.supabase.from("assignments").update({ due_at: t.due }).eq("id", old.get(t.title)!.id)));
   if (moved.some((m) => m.error)) return { error: "Chưa dời được hạn nộp. Hãy thử lại." };
-  const fresh = all.filter((t) => !old.has(t.title)), tail = move.length ? ` Đã dời hạn ${move.length} bài theo lịch học.` : "";
-  if (!fresh.length) return { ok: `Bài của cả khóa đã giao đủ.${tail}`, ids: [] };
+  const fresh = onlyMove ? [] : all.filter((t) => !old.has(t.title)), tail = move.length ? ` Đã dời hạn ${move.length} bài theo lịch học.` : "";
+  if (!fresh.length) return { ok: onlyMove ? tail.trim() : `Bài của cả khóa đã giao đủ.${tail}`, ids: [] };
   const r = await addTasks(ctx, classId, fresh, null);
   return r.error ? r : { ok: `Đã giao ${fresh.length} bài cho ${plan.length} tuần, mỗi bài có hạn nộp.${tail}`, ids: r.ids };
 }

@@ -15,6 +15,9 @@ import { dayVi, dsatClasses, latestScore, resultsOf, timeVi, today, week } from 
 import { Content, type Progress, type Stats } from "@/lib/andsat/engine";
 import { A, requireAdsat } from "@/lib/andsat/site";
 import { DSAT_COURSES } from "@/lib/class-course";
+import CourseWeeks from "@/components/andsat/CourseWeeks";
+import { courseKit, lessonsByWeek, weekNow } from "@/lib/andsat/weeks";
+import { isNear, studentView, weekData } from "@/lib/andsat/week-data";
 import { getAdsat } from "@/lib/andsat/settings";
 import { dmy, owed, vndVi } from "@/lib/fees";
 import { badges } from "@/lib/andsat/awards";
@@ -50,13 +53,13 @@ export default async function StudentHome() {
   const none = Promise.resolve({ data: [] as never[] });
   const [{ data: tasks }, { data: subs }, { data: sessions }] = await Promise.all([
     cids.length ? supabase.from("assignments").select("id, title, instructions, due_at, class_id, ielts_item").in("class_id", cids).eq("ielts_kind", "dsat").order("due_at", { ascending: true, nullsFirst: false }) : none,
-    supabase.from("submissions").select("assignment_id").eq("student_id", user.id),
+    supabase.from("submissions").select("assignment_id, score, graded_at, attempt_path").eq("student_id", user.id),
     cids.length ? supabase.from("class_sessions").select("id, class_id, starts_at, minutes, topic").in("class_id", cids).order("starts_at", { ascending: false }).limit(200) : none,
   ]);
   type T = { id: string; title: string; instructions: string | null; due_at: string | null; class_id: string; ielts_item: string };
   type Se = { id: string; class_id: string; starts_at: string; minutes: number; topic: string | null };
   const done = new Set((subs ?? []).map((x) => x.assignment_id as string));
-  const todo = ((tasks ?? []) as T[]).filter((t) => !done.has(t.id));
+  const todo = ((tasks ?? []) as T[]).filter((t) => !done.has(t.id) && isNear(t.due_at));
   const se = (sessions ?? []) as Se[];
   const next = se.filter((x) => Date.parse(x.starts_at) + x.minutes * 60_000 > Date.now()).at(-1);
   const inClass = new Set(se.map((x) => x.id));
@@ -72,6 +75,10 @@ export default async function StudentHome() {
   const steps = progOf(st, data) ?? {};
   const road = courseProgress([{ id: user.id, name: profile.full_name, prog: steps }], classes.length ? [...new Set(classes.map((c) => courseKey(c.course)))] : Object.keys(steps).length ? [] : ["n"]);
   const r0 = road[0], me0 = r0.people[0], at0 = whereIs(me0, r0.weeks);
+  // In a class, the programme of its course leads: the week's lessons, lectures and homework.
+  const c0 = classes[0], mineT = ((tasks ?? []) as T[]).filter((t) => t.class_id === c0?.id), mineS = se.filter((x) => x.class_id === c0?.id);
+  const wks = c0 && { kit: courseKit(c0.course, false), now: weekNow(c0.course, mineS, mineT, Math.max(0, (me0.w ?? []).findLastIndex((x) => x.length > 0))), data: weekData(c0.course, mineT, mineS, studentView(new Map((subs ?? []).map((s) => [s.assignment_id as string, s]))), me0.w) };
+  const wk = wks?.kit[wks.now], held = wks ? lessonsByWeek(c0.course, mineS)[wks.now].length : 0;
   const goal = st.plan?.goal, log = Object.values(data?.err ?? {}), openN = log.filter((e) => !e.done).length, good = Object.values(st.sk ?? {}).filter((x) => x[0] >= 3).length;
   const bd = boardData({ me: true, people: [{ id: user.id, name: profile.full_name, stats: st, err: data?.err }], results });
   // Without a class nobody sets work, so the page itself leads: diagnostic, the advised path, a first mock test.
@@ -84,7 +91,7 @@ export default async function StudentHome() {
   ];
   const active = profile.status === "active";
   const first = way.some((x) => !x.ok), now = way.findIndex((x) => !x.ok), fresh = !last && !todo.length && !due;
-  const todoN = todo.length + (due ? 1 : 0) + (first || fresh ? 1 : 0), msgs = (notes ?? []).length + (com ?? []).length;
+  const todoN = todo.length + (due ? 1 : 0) + (wk && active ? 1 : 0) + (first || fresh ? 1 : 0), msgs = (notes ?? []).length + (com ?? []).length;
   const tabs: DeskTab[] = [
     { id: "viec", label: "Việc hôm nay", value: active ? todoN || "Xong" : "Chờ duyệt", note: !active ? "xem các bước đầu" : todo.some((t) => t.due_at && Date.parse(t.due_at) < Date.now()) ? "Có bài quá hạn" : todoN ? "việc nên làm" : "không còn việc chờ", alert: todo.some((t) => t.due_at && Date.parse(t.due_at) < Date.now()), body: (
       <div className="dgr" style={{ "--n": 3, ...(parent.state.required ? { gridTemplateRows: "auto minmax(0,1fr)" } : {}) } as React.CSSProperties}>
@@ -103,6 +110,7 @@ export default async function StudentHome() {
         <section className="dcd w2">
           <h2>{!active ? "Ba bước đầu tiên khi tài khoản được duyệt" : fresh && first ? "Ba bước đầu tiên của bạn" : "Làm lần lượt từ trên xuống"}</h2>
           <ol className="divide-y divide-line">
+            {wk && active && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><div className="min-w-0 flex-1 basis-64"><b>{wk.title}</b><p className="text-sm text-mute">{held ? "Xem trước bài học và bài giảng của tuần" : "Học bài và xem bài giảng của tuần"}: {[...wk.lessons[0].skills, ...wk.lessons[1].skills].map((x) => x.name).join(", ")}.</p></div><a href="#chuong-trinh" className="btn">Mở bài học</a></li>}
             {todo.slice(0, 6).map((t) => {
               const late = t.due_at && Date.parse(t.due_at) < Date.now();
               return <li key={t.id} className="flex flex-wrap items-center justify-between gap-3 py-3"><div><b>{t.title}</b><p className={`text-sm ${late ? "font-bold text-rose-500" : "text-mute"}`}>{t.due_at ? `${late ? "Đã quá hạn" : "Hạn"} ${timeVi(t.due_at)}` : "Không có hạn"}</p>{t.instructions && <p className="mt-1 max-w-2xl text-sm whitespace-pre-line">{t.instructions}</p>}</div><a href={t.ielts_item === "own" ? `/andsat/bai-nop/${t.id}` : A(`giao-${t.id}`)} className="btn btn-accent">Làm bài</a></li>;
@@ -110,7 +118,7 @@ export default async function StudentHome() {
             {due > 0 && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><div><b>Làm lại {due} câu trong sổ lỗi</b><p className="text-sm text-mute">Đúng ba lần cách ngày thì câu đó mới tính là đã sửa xong.</p></div><a href={A("so-loi")} className="btn">Mở sổ lỗi</a></li>}
             {first && way.map((x, i) => <li key={x.t} className="flex flex-wrap items-center justify-between gap-3 py-4"><div className="flex min-w-0 flex-1 basis-64 gap-3"><span aria-hidden="true" className={`grid size-8 shrink-0 place-items-center rounded-full text-sm font-bold ${x.ok ? "bg-brand-600 text-white" : i === now ? "bg-ink text-white" : "bg-paper-2"}`}>{x.ok ? "✓" : i + 1}</span><div><b>{x.t}</b>{x.ok && <span className="ml-2 text-sm font-bold text-brand-700">Đã xong</span>}<p className="text-sm text-mute">{x.d}</p></div></div>{active && (!x.ok || i === 1) && <a href={A(x.href)} className={i === now ? "btn btn-accent" : "btn-soft"}>{x.b}</a>}</li>)}
             {!first && !classes.length && tip && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><div className="min-w-0 flex-1 basis-64"><b>{tip.t}</b><p className="text-sm text-mute">{tip.d}</p></div><a href={A(tip.href.slice(1))} className="btn">{tip.b}</a></li>}
-            {!first && !(tip && !classes.length) && !todo.length && !due && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><p>{results.length ? "Hết bài giao và sổ lỗi hôm nay đã xong. Học tiếp theo giáo trình." : "Làm bài chẩn đoán để biết nên học kỹ năng nào trước."}</p><a href={A(results.length ? (course === "S16" ? "khoa-1600" : "khoa-1450") : "chan-doan")} className="btn">{results.length ? "Mở giáo trình" : "Làm bài chẩn đoán"}</a></li>}
+            {!first && !wk && !(tip && !classes.length) && !todo.length && !due && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><p>{results.length ? "Hết bài giao và sổ lỗi hôm nay đã xong. Học tiếp theo giáo trình." : "Làm bài chẩn đoán để biết nên học kỹ năng nào trước."}</p><a href={A(results.length ? (course === "S16" ? "khoa-1600" : "khoa-1450") : "chan-doan")} className="btn">{results.length ? "Mở giáo trình" : "Làm bài chẩn đoán"}</a></li>}
           </ol>
         </section>
         {!classes.length && !msgs ? <section className="dcd">
@@ -122,14 +130,15 @@ export default async function StudentHome() {
         </section>}
       </div>
     ) },
+    ...(wks ? [{ id: "chuong-trinh", label: "Chương trình", value: `Tuần ${wks.now + 1}/${wks.kit.length}`, note: "bài học, bài về nhà", body: <CourseWeeks course={DSAT_COURSES[c0.course]} kit={wks.kit} data={wks.data} now={wks.now} /> }] : []),
     { id: "diem", label: "Điểm", value: sc?.total ?? "Chưa thi", note: goal ? `mục tiêu ${goal}` : "trên 1600", view: "score" },
     { id: "luyen-tap", label: "Luyện tập", value: `${w.n} câu`, note: `7 ngày qua, hôm nay ${doneToday}`, view: "study" },
     { id: "ky-nang", label: "Kỹ năng", value: `${good}/30`, note: "khá hoặc vững", view: "skill" },
     { id: "so-loi", label: "Sổ lỗi", value: openN, note: due ? `${due} câu tới hạn hôm nay` : "câu đang sửa", alert: due > 0, view: "err" },
-    { id: "giao-trinh", label: "Giáo trình", value: at0.end ? "Xong" : `Tuần ${at0.at + 1}/${r0.weeks.length}`, note: at0.stopped ? sayQuiet(me0) : at0.started && !at0.end ? `còn ${at0.left} việc` : sayWhere(me0, r0.weeks).toLowerCase(), alert: at0.stopped, body: <CourseMap courses={road} me /> },
+    { id: "giao-trinh", label: wks ? "Tiến độ tuần" : "Giáo trình", value: at0.end ? "Xong" : `Tuần ${at0.at + 1}/${r0.weeks.length}`, note: at0.stopped ? sayQuiet(me0) : at0.started && !at0.end ? `còn ${at0.left} việc` : sayWhere(me0, r0.weeks).toLowerCase(), alert: at0.stopped, body: <CourseMap courses={road} me /> },
     { id: "lop", label: "Lớp của tôi", value: next ? dayVi(next.starts_at) : classes.length || "–", note: bills.length ? "có học phí cần đóng" : next ? "buổi học tới" : classes.length ? "lớp đang học" : "học cùng thầy cô", alert: bills.length > 0, body: (
       <div className="dgr" style={{ "--n": 2 } as React.CSSProperties}>
-        <section className="dcd"><h2>Lớp của tôi</h2><div className="space-y-4">{!classes.length && <div><p>Học cùng lớp, bạn có bài của từng tuần theo khóa, thầy cô dạy, giao bài, chấm và nhận xét từng lỗi.</p><p className="mt-3"><Link href="/andsat/dang-ky" className="btn">Đăng ký học cùng lớp</Link></p></div>}{classes.map((c) => <div key={c.id}><p className="font-bold">{c.name}</p><p className="text-sm text-mute">{DSAT_COURSES[c.course]}. <Link href={`/andsat/lop/${c.id}`} className="font-bold text-brand-700 underline">Buổi học, tài liệu, bài đã giao</Link></p></div>)}
+        <section className="dcd"><h2>Lớp của tôi</h2><div className="space-y-4">{!classes.length && <div><p>Học cùng lớp, bạn có bài của từng tuần theo khóa, thầy cô dạy, giao bài, chấm và nhận xét từng lỗi.</p><p className="mt-3"><Link href="/andsat/dang-ky" className="btn">Đăng ký học cùng lớp</Link></p></div>}{classes.map((c) => <div key={c.id}><p className="font-bold">{c.name}</p><p className="text-sm text-mute">{DSAT_COURSES[c.course]}. <Link href={`/andsat/lop/${c.id}`} className="font-bold text-brand-700 underline">Chương trình, buổi học, tài liệu, bài đã giao</Link></p></div>)}
               {next && <p className="rounded-xl bg-lilac-100 px-3 py-2 text-sm"><b>Buổi học tới:</b> {timeVi(next.starts_at)}, {next.minutes} phút{next.topic ? `. ${next.topic}` : ""}. <Link href={`/andsat/buoi-hoc/${next.id}`} className="font-bold underline">Vào trang buổi học</Link></p>}
               {att.length > 0 && <p className="text-sm">Đã đi học {came}/{att.length} buổi.</p>}
               {bills.map((b) => <p key={b.id} className="rounded-xl bg-tang-100 px-3 py-2 text-sm"><b>Học phí {b.period}:</b> còn {vndVi(owed(b, feeData.payments))}{b.due_date ? `, hạn ${dmy(b.due_date)}` : ""}</p>)}

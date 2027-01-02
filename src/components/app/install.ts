@@ -1,6 +1,7 @@
 /** Small browser helpers shared by AppShell and the Get the app page. */
 
 type InstallEvent = Event & { prompt: () => Promise<{ outcome: "accepted" | "dismissed" }> };
+type Early = Window & { __bip?: Event };
 let saved: InstallEvent | null = null;
 const CHANGED = "aenglish-install-change";
 
@@ -21,6 +22,10 @@ export function catchInstallPrompt() {
   };
   window.addEventListener("beforeinstallprompt", keep);
   window.addEventListener("appinstalled", clear);
+  // Sent before this code was ready: the small script in the root layout kept it.
+  const early = (window as Early).__bip;
+  if (early && !saved) keep(early);
+  delete (window as Early).__bip;
   return () => {
     window.removeEventListener("beforeinstallprompt", keep);
     window.removeEventListener("appinstalled", clear);
@@ -32,12 +37,40 @@ export function onInstallChange(cb: () => void) {
   window.addEventListener(CHANGED, cb);
   return () => window.removeEventListener(CHANGED, cb);
 }
-export async function askInstall() {
+/** Opens the browser's own install window. null = the browser has not offered one. */
+export async function askInstall(): Promise<"accepted" | "dismissed" | null> {
   const e = saved;
-  if (!e) return;
+  if (!e) return null;
   saved = null; // the browser allows each event to be used once
-  await e.prompt();
+  const { outcome } = await e.prompt();
   window.dispatchEvent(new Event(CHANGED));
+  return outcome;
+}
+
+/**
+ * For an install button that is always there. Chrome and Edge offer their own window only after a click and 30 seconds on
+ * the site, and never while another app of this address is installed (ADSAT lies inside Aenglish's address). Then try
+ * navigator.install (Chrome and Edge 158, computers), and otherwise answer "guide": show the steps in the menu.
+ */
+export async function installNow(): Promise<"done" | "cancelled" | "guide"> {
+  if (saved) return (await askInstall()) === "accepted" ? "done" : "cancelled";
+  const nav = navigator as Navigator & { install?: () => Promise<unknown> };
+  if (typeof nav.install !== "function") return "guide";
+  try {
+    await nav.install();
+    return "done";
+  } catch (e) {
+    return (e as Error).name === "AbortError" ? "cancelled" : "guide";
+  }
+}
+
+export type Browser = "edge" | "chrome" | "safari" | "other";
+export function thisBrowser(): Browser {
+  const ua = navigator.userAgent;
+  if (/Edg(A|iOS)?\//.test(ua)) return "edge";
+  if (/OPR\/|SamsungBrowser|Firefox|FxiOS|coc_coc|UCBrowser|YaBrowser/i.test(ua)) return "other";
+  if (/Chrome\/|CriOS/.test(ua)) return "chrome";
+  return /Safari\//.test(ua) ? "safari" : "other";
 }
 
 export type Device = "android" | "iphone" | "ipad" | "mac" | "windows";

@@ -47,7 +47,7 @@ A Cánh đồng chỉ là bối cảnh. Cô không nói mình muốn ngắm nó.
 B Không có nguy hiểm thật. Bò và người đều do cô tưởng ra.
 C "Reflection" nghe như sắp có câu hỏi và câu trả lời, nhưng đoạn dừng ở chỗ cô bắt đầu nghĩ được.
 M Tìm chữ however trong đoạn truyện: nó chia đoạn làm hai. Đáp án về cấu trúc phải tả đúng cả trước và sau chữ đó.
-@t6a.7 a54e95
+@t6a.7 44f19e
 S Câu trước: kho hạt giống bị gọi là ngân hàng tận thế, "as though it waited for the end of the world".
 S Câu in đậm: lần rút hạt đầu tiên "was more ordinary", bình thường hơn nhiều.
 S Câu sau kể chuyện thật: năm 2015 các nhà khoa học mất kho ở Syria xin lại bản sao.

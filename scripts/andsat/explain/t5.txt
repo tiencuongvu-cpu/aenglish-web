@@ -114,7 +114,7 @@ A Bài kể chỗ bản được GIỮ suốt nhiều thế kỷ. Không có chu
 B Cùng người chép, cùng lọ mực mà kết quả khác nhau, nên độ mạnh của axit không phải lý do.
 C Axit có từ mực làm bằng mụn sồi và sắt. Hầm là nơi cất sách về sau, không phải chỗ chép.
 M "Even when" + những điều giống nhau: tác giả đang loại các nguyên nhân khác. Điều duy nhất còn khác chính là nguyên nhân.
-@t5a.15 4dc293
+@t5a.15 da5076
 S Lần thử hai: thẻ mười hai ô đã đóng sẵn hai dấu, và thẻ mười ô trống. Cả hai cần đúng mười lần mua.
 S Người có thẻ đóng sẵn đầy thẻ sớm hơn.
 S Quãng còn lại bằng nhau, phần thưởng bằng nhau. Khác biệt duy nhất là thẻ trông như đã bắt đầu.

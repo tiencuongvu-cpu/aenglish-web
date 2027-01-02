@@ -326,7 +326,7 @@ A Nếu các cửa hàng khác hết ván thì khách chuyển vì không còn l
 B Không cần mua ván thì việc trừ tiền vào giá ván chẳng có gì hấp dẫn.
 D Dễ học hay không là như nhau với mọi cửa hàng trong cùng thị trấn, nên không giải thích được vì sao chọn cửa hàng NÀY.
 M Khi người ta đổi hành vi, hãy tìm điều gì vừa thay đổi ngay trước đó. Đáp án phải dùng tới thay đổi ấy.
-@t53e.15 4ba1d5
+@t53e.15 c611c8
 S Chuông reo khi nào? Nó "hangs on the door" và reo khi có người vào, tức là khi cánh cửa chuyển động.
 S Ngày ấm, cửa thường "left open", chim cứ thế bay vào. Cửa không động đậy thì chuông không kêu.
 S Bà không nghe thấy gì vì không ai làm cửa chuyển động.

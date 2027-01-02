@@ -358,7 +358,7 @@ B Chỉ có một nhóm tuổi so với chính nó.
 C Con số có thật nhưng đổi chỗ hai cột: 9,2 là cuối tuần, 6,9 mới là ngày thường.
 M Hai đáp án có cùng bộ số (C và D) thì khác nhau ở nhãn cột. Kiểm tra từng số với đúng tên cột của nó.
 
-@t13e.14 048ab5
+@t13e.14 615a74
 S Chim đất liền, nơi có cáo và mèo, thấy người là bay.
 S Chim trên đảo không bay, và đảo "have never had any large animals that hunt birds".
 S Chưa từng có kẻ săn thì chưa từng cần thói quen bỏ chạy: A.

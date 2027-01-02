@@ -304,7 +304,7 @@ A Đo số loài chim gọi đúng tên, tức là kiến thức.
 B Cho biết ai hay tham gia nghiên cứu. Không đo tác dụng nào.
 D Căng thẳng thay đổi theo ngày trong tuần "whether or not they had heard any birds", tức là không nhờ chim.
 M Khi nhiều nguyên nhân trộn lẫn, bằng chứng tốt chỉ giữ lại một nguyên nhân và so với trường hợp không có nó.
-@t4e.12 fdb127
+@t4e.12 71fa95
 S Luận điểm: thành phố "never rests", không bao giờ nghỉ, kể cả giữa đêm.
 S Cần hoạt động vào giờ mọi người thường ngủ.
 S "At three the trams still sing, at four the bakers wake": ba giờ sáng còn tàu, bốn giờ thợ bánh dậy, cửa sổ vẫn sáng.

@@ -81,7 +81,7 @@ A Đảo vai: người giả vờ không thấy là bà Jamieson.
 B Không có lời than phiền nào với các bà khác.
 C Bà có mặt ở tiệc mỗi lần bà Jamieson bước vào, không hề tránh.
 M Cảnh có hai bà tên dài: viết tắt F và J rồi ghi ai làm gì. Bẫy thường là đúng hành động, sai người.
-@t8a.11 59e8eb
+@t8a.11 192eaf
 S Salas: bản đồ vẽ theo LỜI KỂ CỦA THỦY THỦ, không phải do tác giả tự đi.
 S Thủy thủ biết rõ thứ gì? Thứ nhìn từ biển, như bến cảng. Họ không biết trong đất liền.
 S Bản đồ tả kỹ bến cảng nhưng thiếu những thị trấn mà ai lên bờ cũng phải đi qua.

@@ -65,7 +65,7 @@ B Text 2 không bảo tránh kể chuyện. Tác giả muốn người dân cùn
 C Text 2 nói dân quý tranh do họ góp ý, "whatever their colors or size". Màu và cỡ không phải điều quyết định.
 D Text 2 không chống việc chi tiền cho tranh tường, chỉ bàn cách làm cho đúng.
 M Hai đoạn không phải lúc nào cũng trái nhau. Ở đây Text 2 thêm điều Text 1 bỏ sót, nên đáp án có dạng "consider... not only...".
-@t3a.9 2de44a
+@t3a.9 d56bfd
 S Tìm câu nói về túi da: "keeps the eggs damp and hides them from the fish and insects that would otherwise eat them".
 S Có hai cái lợi: giữ ẩm và giấu trứng khỏi loài ăn trứng.
 S "Protects the eggs from animals that would eat them" viết lại cái lợi thứ hai.
@@ -106,7 +106,7 @@ A Nhóm không đổi gì chỉ cho thấy không làm gì thì không khá hơn
 C Con số 11 phút đúng, nhưng "a greater gain than any other group" thì sai: nhóm đổi cả hai giảm từ 31 xuống 15, tức là 16 phút.
 D Số liệu đúng, nhưng tuần 1 là trước khi thay đổi. Nó không cho thấy thay đổi nào có tác dụng.
 M Đáp án có so sánh nhất (greater than any other) phải kiểm tra với mọi nhóm. Một nhóm trái lại là đủ loại.
-@t3a.14 f9b8a3
+@t3a.14 192c37
 S Cây sa mạc cần hai thứ khó kiếm: nước, và con vật chịu mang phấn đi "a long way".
 S Nở ban đêm giải quyết vấn đề khô: nóng ban ngày làm mất nhiều nước.
 S Nở ban đêm cũng giải quyết vấn đề kia: bướm đêm và dơi hoạt động sau khi trời tối.

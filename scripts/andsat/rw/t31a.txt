@@ -214,7 +214,7 @@ N In 1952, scientists drilled through an atoll in the Pacific Ocean.
 N Under more than 1,200 meters of coral, they reached volcanic rock.
 Q The student wants to present the evidence that supported Darwin's proposal. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Darwin proposed that an atoll begins around a volcanic island that slowly sinks, and in 1952, drilling through an atoll reached volcanic rock under more than 1,200 meters of coral.
-- Darwin, who studied atolls in the 1830s, proposed that the coral of an atoll goes on growing upward while the island that it surrounds slowly sinks. || Chỉ có giả thuyết, chưa có bằng chứng.
+- Darwin, who studied ring-shaped reefs called atolls in the 1830s, proposed that the coral of an atoll goes on growing upward while the volcanic island that it surrounds slowly sinks. || Chỉ có giả thuyết, chưa có bằng chứng.
 - In 1952, more than a hundred years after Darwin had studied atolls, scientists drilled through more than 1,200 meters of coral in the Pacific Ocean. || Thiếu kết quả quan trọng nhất: gặp đá NÚI LỬA.
 - An atoll is a ring-shaped reef that surrounds a lagoon, and under the coral of one atoll in the Pacific Ocean there is volcanic rock. || Có đá núi lửa nhưng không nói nó ủng hộ giả thuyết nào.
 E Cần cả hai: Darwin nói có đảo núi lửa bên dưới, và mũi khoan tìm thấy đúng đá núi lửa dưới lớp san hô dày.

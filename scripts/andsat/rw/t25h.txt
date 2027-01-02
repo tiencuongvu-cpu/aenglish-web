@@ -72,7 +72,7 @@ Q According to the text, why does the narrator compare himself to a criminal?
 + He feels driven to reveal something although he expects that revealing it will harm him.
 - He feels guilty about a crime that he has kept secret for some years. || Đây là so sánh về sự THÔI THÚC, đoạn không nói anh phạm tội.
 - He has been found out and must now explain his actions to other people. || "un-found-out": chưa bị phát hiện.
-- He has told his secret to one person who he fears will not keep it. || Anh sắp kể bằng sách này, chưa kể riêng cho ai.
+- He has told his secret to one person, for whom he is writing, and he fears that this person will not keep it. || Anh sắp kể bằng sách này, chưa kể riêng cho ai.
 E "the same impulse which forces the un-found-out criminal to take somebody into his confidence, although he knows...": bị thôi thúc phải nói dù biết sẽ hại mình.
 K Trong phép so sánh, tìm đúng điểm GIỐNG mà tác giả nêu ("the same impulse"), đừng kéo thêm nét khác của hình ảnh, như tội lỗi.
 #CID H
@@ -130,7 +130,7 @@ P Letters from soldiers of the First World War are full of cheerful remarks abou
 Q Which choice most logically completes the text?
 + necessarily what the men wanted their families to believe, since they may only have written what they knew would be allowed.
 - how officers felt about the food, since the officers and the men were served very different meals. || Đoạn không nói gì về bữa ăn của sĩ quan.
-- that the food was bad, since the diaries may have been written by men who complained about everything. || Đoạn dùng nhật ký làm bằng chứng đáng tin, không nghi ngờ nó.
+- that the food was bad, since the diaries may have been written mainly by men who were in the habit of complaining about everything. || Đoạn dùng nhật ký làm bằng chứng đáng tin, không nghi ngờ nó.
 - that the letters were censored, since officers struck out only those remarks that could help the enemy. || Lệnh là gạch những gì "harm morale", gồm cả lời chê đồ ăn.
 E "It might seem that the men were hiding the truth... But officers read every letter": có một lời giải thích khác, là họ viết điều được phép viết. Vậy thư không chắc cho biết họ MUỐN gia đình tin gì.
 K "But" bác cách hiểu ngay trước nó (lính tự ý giấu). Kết luận phải làm yếu đúng cách hiểu đó.
@@ -224,7 +224,7 @@ Q The student wants to explain to an audience unfamiliar with Cannon how her sys
 + Earlier systems had sorted stars into more than fifteen classes named in alphabetical order; Annie Jump Cannon, an astronomer at Harvard, kept only seven and put them in order of temperature.
 - Annie Jump Cannon, who worked at the Harvard College Observatory from 1896, sorted stars into classes by the pattern of lines in their light. || Giới thiệu người, nhưng không so với hệ thống cũ.
 - Unlike earlier systems, which had used more than fifteen classes, Cannon's system is one that astronomers still use. || Có so sánh, nhưng không nói Cannon là ai, và điểm khác nêu ra là việc còn được dùng, không phải cách xếp.
-- Cannon's classes, which astronomers still use, are O, B, A, F, G, K, and M, and they are arranged in order of temperature. || Không nhắc hệ thống cũ, cũng không giới thiệu Cannon.
+- Cannon's classes, which were worked out at the Harvard College Observatory and which astronomers still use, are O, B, A, F, G, K, and M, and they are arranged in order of temperature. || Không nhắc hệ thống cũ, cũng không giới thiệu Cannon.
 E Hai yêu cầu: người đọc CHƯA BIẾT Cannon (phải giới thiệu), và nêu KHÁC BIỆT với hệ thống trước (số lớp, thứ tự).
 K Gạch hai điều kiện trong đề rồi chấm từng đáp án theo từng điều kiện. Ba đáp án sai đều thiếu ít nhất một.
 #SYN H
@@ -235,7 +235,7 @@ N Beans under blue glass grew to 22 centimeters and those under green glass to 1
 N The beans under red glass had thin, weak stems, and those under blue glass had thick ones.
 Q The student wants to emphasize that a taller plant is not always a stronger one. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Beans under red glass grew to an average of 34 centimeters but had thin, weak stems, while those under blue glass reached only 22 centimeters and had thick ones.
-- Beans under red glass grew to an average of 34 centimeters, while those under green glass reached only 12 centimeters. || Chỉ so chiều cao, không nói tới độ khỏe.
+- Beans under red glass grew to an average of 34 centimeters, while those under clear glass reached 31 centimeters and those under green glass reached only 12 in the same six weeks. || Chỉ so chiều cao, không nói tới độ khỏe.
 - Beans under red glass had thin, weak stems, while those under blue glass had thick ones. || Chỉ so thân cây, không cho biết cây nào cao hơn.
 - Beans that were grown for six weeks under glass of different colors differed both in height and in the strength of their stems. || Nói chung chung, không cho thấy cây CAO lại YẾU.
 E Cần đủ cả hai số đo cho hai nhóm: cao mà yếu (đỏ), thấp mà khỏe (xanh dương).

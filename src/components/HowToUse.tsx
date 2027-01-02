@@ -75,14 +75,14 @@ const STUDENT_CLASS: Step[] = [
   },
   {
     title: "Join your class",
-    text: "Your next lesson shows its date and time. For an online lesson, the Join class button opens shortly before the start and marks you present. After class, the lesson page keeps the teacher's notes and files.",
-    vi: { title: "Vào lớp học", text: "Buổi học tiếp theo hiện ngày và giờ học. Với buổi học trực tuyến, nút Join class mở ngay trước giờ học và tự ghi bạn có mặt. Sau buổi học, trang buổi học lưu ghi chú và tài liệu của giáo viên." },
+    text: "Your next lesson shows its date and time. If your teacher made a timetable, the Timetable tab has every lesson with its homework, the book pages to read and more practice, and Day by day says what to do each day. For an online lesson, the Join class button opens shortly before the start and marks you present. After class, the lesson page keeps the teacher's notes and files.",
+    vi: { title: "Vào lớp học", text: "Buổi học tiếp theo hiện ngày và giờ học. Nếu giáo viên đã lập lịch, mục Timetable có đủ các buổi học, kèm bài về nhà, phần cần đọc trong sách và bài luyện thêm; mục Day by day ghi rõ việc của từng ngày. Với buổi học trực tuyến, nút Join class mở ngay trước giờ học và tự ghi bạn có mặt. Sau buổi học, trang buổi học lưu ghi chú và tài liệu của giáo viên." },
     href: "#today",
     link: "My next lesson",
   },
   {
     title: "Open your course",
-    text: "My courses shows each course you study, with units done and today's homework. In more than one course? Everything is shown together; tap a course name to see only that course.",
+    text: "My courses shows each course you study, with its start page (the programme and how to study it), units done and today's homework. In more than one course? Everything is shown together; tap a course name to see only that course.",
     vi: { title: "Mở khóa học của bạn", text: "Mục My courses hiện từng khóa bạn đang học, số bài đã xong và bài tập hôm nay. Nếu học nhiều khóa, mọi thứ được gộp chung; bấm tên khóa để chỉ xem khóa đó." },
     href: "#my-courses",
     link: "My courses",
@@ -132,6 +132,7 @@ const GUIDES: Record<GuideRole, Guide> = {
     steps: [
       { title: "Open a class", text: "Each card in the class list opens the class page: students, the join code, the class team, the timetable, tasks, results and the course materials.", href: "#classes", link: "My classes" },
       { title: "Know your role", text: "Lead teachers do everything in the class. Teaching assistants see the materials and students, take attendance, write lesson notes and mark work, but can't change the course, timetable, tasks, students or fees. Your role shows on each class." },
+      { title: "Make the timetable once", text: "Open a class, then Timetable > Make the timetable. Choose the first day and the class days: every lesson of the course gets a date, public holidays stay free, and the homework is set between your classes. If a class is called off, press No class this day and the rest moves on. Students also get a plan for every day and a start page for their course. It is optional.", href: "/teacher/timetable", link: "My timetable" },
       { title: "Teach each lesson from its page", text: "Every lesson on the timetable has a page with the course lesson it covers: aims, materials, the full lesson plan and the homework. For an online lesson, paste the Google Meet or Zoom link; students join from Aenglish and are marked present." },
       { title: "Write notes and add files", text: "On the lesson page, write notes with the note tool (headings, lists, links) and upload outside notes, slides or worksheets. Students in the class see what you publish, lesson after lesson." },
       { title: "Take attendance and fill in assessments", text: "Correct attendance on the lesson page. Then fill in the ready-made assessment form for the lesson or unit: tap Met for everyone, change the few who differ, add a line and save once for the whole class. Students and parents see it.", href: "#classes", link: "My classes" },

@@ -113,7 +113,9 @@ const MOCKM = {
   71: '5222dl1md5fueb6gd4e315di4n0y5u830h4a9i3l5a2b 7m0kfe5md81ye10a713r9o8r9548f08p819pfy92058k 95819o3z8rfh9205808ead1g9nab6w179075ao4fbzb7',
   72: 'dy7ad16rft385x3u9694ekeu0e4l991a8j8ab84b2q2l 4vfi3h0q0re59p6da7db256n828pd67l8x4x8i7e0j7t 238p4w0j8z6ja17e8k8i7t1razb12pam3pak7q51cccj',
   73: 'd75f0kfv14frcz5v4je885e21qe90o5o0c113a9b7n9k 26fk0x4h0be1ds1tfaesde3k939g9r0dfq8s02g38l56 9r8s0dg301821nc34x4d89208y247cc88x8n45anb0b5',
-  74: 'e5fo1e1be62cdn84213seq16879xa09v8w9l660v444z 13523q3ydc3729f7g14y59flf21v0ydxco0p8m4k7z8d 7ddxca0z8d8mcf9yc2ae8u6c97b6ar4e3nap5ccp2nau'
+  74: 'e5fo1e1be62cdn84213seq16879xa09v8w9l660v444z 13523q3ydc3729f7g14y59flf21v0ydxco0p8m4k7z8d 7ddxca0z8d8mcf9yc2ae8u6c97b6ar4e3nap5ccp2nau',
+  75: 'd0dmdfdp3r5e13ete40s73f99f8o3j1zd3a86o9m568l 691i470b004s7jdy5371fw59dg93436u071h08550w8v 6b5907dz3bd9dq1k7z0waf768vcg57129d8h7f3xbg2g',
+  76: '374sdj4v1lfzfddkdv6t55ee8g9jcn4k9c3c887u678t 3q0aey3h3yf4fxfme3dr9q96e0dgfsei18915a2d9u8j 1f93co3m9ucha6180p91a28c2m3v5b4q9h3w4pcx2f2i'
 };
 const MIX2 = { 1: 0, E: 1, H: 2 };
 /* template list -> question ids; at most 6 of them with a typed answer */

@@ -32,6 +32,14 @@ import { LessonResultsList, StudyWeekCard } from "@/components/progress/StudyCar
 import StudentCharts from "@/components/report/StudentCharts";
 import { loadStudentReport } from "@/lib/report/load";
 import { loadBandSeries } from "@/lib/progress/bands";
+import WelcomeCard from "@/components/course/WelcomeCard";
+import { startSteps } from "@/lib/course/welcome";
+import LessonReminder from "@/components/schedule/LessonReminder";
+import DayByDay from "@/components/schedule/DayByDay";
+import TimetableList from "@/components/schedule/TimetableList";
+import TimetableView from "@/components/schedule/TimetableView";
+import { timetableLessons, type SessionRow } from "@/lib/course/timetable-data";
+import { vnParts } from "@/lib/schedule";
 import NextLesson from "@/components/schedule/NextLesson";
 import BadgesCard from "@/components/progress/Badges";
 import WeeklyEmailCard from "@/components/student/WeeklyEmailCard";
@@ -60,9 +68,10 @@ import { recommend } from "@/lib/recommend";
 export const metadata = { title: "My dashboard" };
 
 type Cls = { id: string; name: string; level: string; description: string; course?: string | null };
-type Tab = "today" | "practice" | "progress" | "work";
+type Tab = "today" | "timetable" | "practice" | "progress" | "work";
 const TABS: [Tab, string, string][] = [
   ["today", "Today", "📅"],
+  ["timetable", "Timetable", "🗓️"],
   ["practice", "Practice", "🎯"],
   ["progress", "Progress", "📈"],
   ["work", "My work", "📂"],
@@ -125,7 +134,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   const shownIds = new Set(classes.map((c) => c.id));
   const nextLesson = NextLesson({ userId: user.id, classes });
 
-  const [[{ data: assignments }, { data: materials }, board], [{ data: subs }, { data: latest }, { data: pigRow }, { data: writingRows }, { data: speakingRows }, { data: summaryRow }, { data: noteRows }]] =
+  const [[{ data: assignments }, { data: materials }, board, { data: sessionRows }], [{ data: subs }, { data: latest }, { data: pigRow }, { data: writingRows }, { data: speakingRows }, { data: summaryRow }, { data: noteRows }]] =
     await Promise.all([
       Promise.all([
         classIds.length
@@ -135,6 +144,9 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
           ? supabase.from("materials").select("*").in("class_id", classIds).order("created_at", { ascending: false })
           : Promise.resolve({ data: [] as never[] }),
         classes.length ? supabase.rpc("class_leaderboard", { cid: classes[0].id }) : Promise.resolve({ data: null, error: null }),
+        classIds.length
+          ? supabase.from("class_sessions").select("id, class_id, starts_at, minutes, topic, place").in("class_id", classIds).order("starts_at").limit(1000)
+          : Promise.resolve({ data: [] as never[] }),
       ]),
       mine,
     ]);
@@ -167,9 +179,14 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
     const m = /Exercises checked: (\d+) of (\d+)/.exec(String(s.text_answer ?? ""));
     return m && !/\(all done\)/.test(String(s.text_answer ?? "")) ? `${m[1]} of ${m[2]} exercises done` : null;
   };
+  const dueSoon = (a: (typeof all)[number]) => !a.due_at || new Date(a.due_at).getTime() <= now + 8 * 86_400_000;
   const todo = all.filter((a) => !subBy.has(a.id) || inProgress(a));
+  // What the counts say: a course set for months ahead is not "40 tasks to do" today.
+  const todoNow = todo.filter(dueSoon);
   const done = all.length - todo.length;
   const homeworkToday = all.map((a) => ({ a, line: todayLine(a.instructions) })).filter((t): t is { a: typeof t.a; line: string } => !!t.line);
+  // The class timetable, if the teacher made one: its own tab, and a reminder on the first page.
+  const timetable = timetableLessons(classes, ((sessionRows ?? []) as SessionRow[]).filter((r) => shownIds.has(r.class_id)));
   const graded = all
     .filter((a) => subBy.get(a.id)?.score != null)
     .map((a) => ({ a, s: subBy.get(a.id)!, pct: Math.round((Number(subBy.get(a.id)!.score) / Number(a.max_score)) * 100) }))
@@ -215,7 +232,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
     return {
       code,
       status: statusFromRows(lessons as CourseRow[], code),
-      todo: work.filter((a) => !subBy.has(a.id)).length,
+      todo: work.filter((a) => !subBy.has(a.id) && dueSoon(a)).length,
       today: work.filter((a) => !!todayLine(a.instructions)).length,
       classNames: allClasses.filter((c) => ids.has(c.id)).map((c) => c.name),
     };
@@ -225,7 +242,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   const pricing = await getPricing();
   const forYou = newLessons(news, lessons, myLevel);
   const lessonsFinished = lessons.filter((l) => l.all_parts > 0 && l.done_parts >= l.all_parts).length;
-  const todayBadge = todo.length + (classes.length ? 0 : forYou.newCount);
+  const todayBadge = todoNow.length + (classes.length ? 0 : forYou.newCount);
   const recs = recommend({
     level: myLevel,
     levelDate: levelCheck ? new Date((levelCheck as { taken_at?: string }).taken_at ?? Date.now()).toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "Asia/Ho_Chi_Minh" }) : null,
@@ -237,9 +254,26 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
     shown: [...(classes.length ? [] : forYou.list.map((x) => x.p.slug)), ...(suggested ? [suggested.slug] : [])],
   });
 
+  // A new course starts with its own page: the card stays until the steps are done or two units are finished.
+  const emailCard = await emailReminder;
+  const welcomes = (waitingApproval ? [] : classes).flatMap((c) => {
+    const card = courseCards.find((x) => x.code === c.course);
+    if (!card || card.status.doneUnits >= 2) return [];
+    const steps = startSteps(card.code, {
+      email: !emailCard,
+      details: parent.state.paid ? parent.state.complete : null,
+      levelCheck: !!levelCheck,
+      words: words.total,
+      handedIn: everything.filter((a) => a.class_id === c.id && subBy.has(a.id)).length,
+      lessons: lessons.map((l) => l.slug),
+    });
+    const ok = steps.filter((x) => x.done).length;
+    return ok < steps.length ? [{ id: c.id, name: courseOfLevel(card.code)?.name ?? c.name, ok, all: steps.length }] : [];
+  });
+
   const assessedRows = await assessed;
   const withCourse = courseFilter ? `&course=${courseFilter}` : "";
-  const pages: PageLink[] = TABS.map(([t, label, icon]) => ({ href: t === "today" && !withCourse ? "/student" : `/student?tab=${t}${withCourse}`, label, icon, active: t === tab, badge: t === "today" ? todayBadge : null }));
+  const pages: PageLink[] = TABS.filter(([t]) => t !== "timetable" || timetable.length > 0 || tab === t).map(([t, label, icon]) => ({ href: t === "today" && !withCourse ? "/student" : `/student?tab=${t}${withCourse}`, label, icon, active: t === tab, badge: t === "today" ? todayBadge : null }));
   const week7 = stats.weekDays.map((n, i) => ({ day: addDays(mondayOf(vnDay()), i), n: Number(n) }));
   const part = (on: unknown, id: string, label: string, icon: string, body: () => React.ReactNode, badge?: number | null): Section[] => (on ? [{ id, label, icon, badge, body: body() }] : []);
   let sections: Section[] = [];
@@ -250,9 +284,11 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
     sections = [
       ...part(true, "overview", "Overview", "🏠", () => (
         <>
-          {emailReminder}
+          {emailCard}
+          {welcomes.map((w) => <WelcomeCard key={w.id} href={`/welcome/${w.id}`} course={w.name} done={w.ok} total={w.all} />)}
+          <LessonReminder lessons={timetable} plan href={`/student?tab=timetable${withCourse}`} />
           <nav aria-label="My progress in numbers" className="grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-6" data-progress-strip>
-            {classes.length > 0 ? <Kpi label="Tasks to do" value={todo.length} sub={waiting ? `${waiting} waiting for marking` : `${done} of ${current.length} handed in`} href="#my-tasks" tone={todo.some((a) => a.due_at && new Date(a.due_at).getTime() < now) ? "warn" : ""} /> : <Kpi label="New lessons" value={forYou.newCount} sub="free, with points" href="#for-you" />}
+            {classes.length > 0 ? <Kpi label="Tasks to do" value={todoNow.length} sub={waiting ? `${waiting} waiting for marking` : `${done} of ${current.length} handed in`} href="#my-tasks" tone={todo.some((a) => a.due_at && new Date(a.due_at).getTime() < now) ? "warn" : ""} /> : <Kpi label="New lessons" value={forYou.newCount} sub="free, with points" href="#for-you" />}
             <Kpi label="Study streak" value={`${stats.streak} day${stats.streak === 1 ? "" : "s"}`} sub={stats.today ? "✓ you studied today" : "study today to keep going"} href="/student?tab=progress#report=study" />
             <Kpi label="Average mark" value={avg == null ? "–" : `${avg}%`} sub={`in ${graded.length} marked task${graded.length === 1 ? "" : "s"}`} href="/student?tab=progress#report=marks" />
             <Kpi label="IELTS answers marked" value={totals.writing + totals.speaking} sub="see my bands" href="/student?tab=progress#report=ielts" />
@@ -437,7 +473,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 </div>
               </section>
         </>
-      ), todo.length),
+      ), todoNow.length),
       ...part(!waitingApproval && myCourses.length > 0, "courses", myCourses.length > 1 ? "My courses" : "My course", "📘", () => (
         <div className="space-y-3" id="my-courses" data-my-courses>
           <h2 className="h2">{myCourses.length > 1 ? "My courses" : "My course"}</h2>
@@ -453,10 +489,11 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                       {c.status.doneUnits} of {c.status.units.length} units done{c.status.test ? ` · final test ${c.status.test.pct}%` : ""}
                     </p>
                     <p className="mt-1 text-sm text-ink-2">
-                      {c.today ? `${c.today} homework for today` : "No homework for today"} · {c.todo ? `${c.todo} task${c.todo > 1 ? "s" : ""} to do` : "all tasks done"}
+                      {c.today ? `${c.today} homework for today` : "No homework for today"} · {c.todo ? `${c.todo} task${c.todo > 1 ? "s" : ""} to do` : "nothing due now"}
                     </p>
                     <div className="mt-3 flex flex-wrap gap-2">
                       <Link href={`/course/${c.code.toLowerCase()}`} className="btn-soft">Open the units</Link>
+                      {allClasses.filter((x) => x.course === c.code && isCourseCode(c.code) && courseOfLevel(c.code)).slice(0, 1).map((x) => <Link key={x.id} href={`/welcome/${x.id}`} className="btn-ghost">👋 Start page: how to study</Link>)}
                       {myCourses.length > 1 && <Link href={`/student?tab=today&course=${c.code}`} className="btn-ghost">Only this course</Link>}
                       {c.status.eligible && <Link href={`/course/${c.code.toLowerCase()}/certificate`} className="btn-ghost">🎓 Certificate</Link>}
                     </div>
@@ -552,6 +589,15 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
       )),
       ...part(true, "guide", "How to use", "🧭", () => <HowToUse role="student" free={!classes.length} open />),
     ];
+  } else if (tab === "timetable") {
+    const dues = all.filter((a) => a.due_at).map((a) => ({ id: a.id as string, title: a.title as string, date: vnParts(a.due_at).date, href: `/student/assignments/${a.id}`, done: subBy.has(a.id) && !inProgress(a) }));
+    sections = timetable.length
+      ? [
+          ...part(true, "calendar", "Calendar", "📅", () => <TimetableView lessons={timetable} now={now} dues={dues} />),
+          ...part(timetable.some((l) => l.work), "day-by-day", "Day by day", "🗒️", () => <DayByDay lessons={timetable.filter((l) => l.work || l.homework)} now={now} />),
+          ...part(true, "all-lessons", "All lessons", "📋", () => <TimetableList lessons={timetable} now={now} />),
+        ]
+      : part(true, "calendar", "Calendar", "📅", () => <p className="card text-mute">Your teacher has not made a timetable for this class. Your tasks and their deadlines are under <Link href="/student#my-tasks" className="font-bold text-brand-700 underline">My tasks</Link>.</p>);
   } else if (tab === "practice") {
     sections = part(true, "practise", "Practice", "🎯", () => (
       <>
@@ -831,7 +877,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
           </div>
           <Link href="/student/work" className="btn-soft self-start">My work: every answer and piece of writing →</Link>
         </>
-      ), todo.length),
+      ), todoNow.length),
       ...part(true, "feedback", "Feedback", "💬", () => (
         <>
                 <section className="card">
@@ -935,8 +981,8 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   <h1 className="h1">{greeting()}, {firstName(profile.full_name)}!</h1>
                   <p className="mt-0.5 max-w-3xl text-sm text-ink-2">
                 {classes.length
-                  ? todo.length
-                    ? `You have ${todo.length} task${todo.length > 1 ? "s" : ""} to do.${streak > 1 ? ` ${streak} weeks in a row of handing in work!` : ""}`
+                  ? todoNow.length
+                    ? `You have ${todoNow.length} task${todoNow.length > 1 ? "s" : ""} to do.${streak > 1 ? ` ${streak} weeks in a row of handing in work!` : ""}`
                     : "You're all caught up with your class work."
                   : <>{forYou.newCount > 0 && <><Link href="/student#new-lessons" className="font-bold text-brand-600 underline">{forYou.newCount} new News Lesson{forYou.newCount > 1 ? "s" : ""}</Link> waiting for you. </>}{waitingApproval ? "Welcome! News Lessons, the level check and Aenglish points are open to you now." : <>You&apos;re a free learner: every lesson, IELTS practice and game is open to you. Got a class code from a teacher? <Link href="/student#join" className="font-bold text-brand-600 underline">Join a class</Link>.</>}</>}
                   </p>

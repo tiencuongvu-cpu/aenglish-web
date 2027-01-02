@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import Link from "next/link";
-import { addSessions, deleteSession, saveAttendance } from "@/app/teacher/schedule-actions";
+import { addSessions, saveAttendance } from "@/app/teacher/schedule-actions";
 import { stateLabel, useBusy } from "@/lib/use-action";
 
 export type Session = { id: string; starts_at: string; minutes: number; topic: string | null; place: string | null };
@@ -98,27 +98,14 @@ function Register({ classId, s, students, marks, canEdit }: { classId: string; s
   );
 }
 
-export default function ClassSchedule({ classId, sessions, marks, students, canEdit, canPlan = canEdit, now }: { classId: string; sessions: Session[]; marks: Mark[]; students: Student[]; canEdit: boolean; canPlan?: boolean; now: number }) {
+/** "add": one lesson by hand, or the same one for some weeks. "registers": attendance. The calendar itself is TimetableView. */
+export function AddLesson({ classId, now }: { classId: string; now: number }) {
   const router = useRouter();
   const [pending, start, done] = useBusy();
   const [msg, setMsg] = useState<{ ok?: string; error?: string }>({});
   const today = new Date(now + 7 * 3600_000).toISOString().slice(0, 10);
   const [form, setForm] = useState({ date: today, time: "18:00", minutes: 90, topic: "", place: "", weeks: 1 });
-  const upcoming = sessions.filter((s) => new Date(s.starts_at).getTime() > now).sort((a, b) => a.starts_at.localeCompare(b.starts_at));
-  const past = sessions.filter((s) => new Date(s.starts_at).getTime() <= now).sort((a, b) => b.starts_at.localeCompare(a.starts_at));
-  const taken = new Set(marks.filter((m) => m.source !== "join").map((m) => m.session_id));
-
-  // Attendance rate per student over the lessons with a register.
-  const rows = students.map((st) => {
-    const mine = marks.filter((m) => m.student_id === st.id);
-    const c = (k: string) => mine.filter((m) => m.status === k).length;
-    const n = mine.length;
-    return { st, present: c("present"), late: c("late"), absent: c("absent"), excused: c("excused"), rate: n ? Math.round(((c("present") + c("late")) / n) * 100) : null };
-  });
-
   return (
-    <div className="space-y-6">
-      {canPlan && (
         <form
           className="card grid gap-3 sm:grid-cols-6"
           onSubmit={(e) => {
@@ -133,7 +120,7 @@ export default function ClassSchedule({ classId, sessions, marks, students, canE
             });
           }}
         >
-          <h2 className="h2 text-2xl sm:col-span-6">Add a lesson</h2>
+          <h2 className="h2 text-2xl sm:col-span-6">Add one lesson by hand</h2>
           <label className="sm:col-span-2"><span className="label">Date</span><input type="date" className="input" value={form.date} onChange={(e) => setForm({ ...form, date: e.target.value })} required /></label>
           <label className="sm:col-span-2"><span className="label">Start (Vietnam time)</span><input type="time" className="input" value={form.time} onChange={(e) => setForm({ ...form, time: e.target.value })} required /></label>
           <label className="sm:col-span-2"><span className="label">Minutes</span><input type="number" min={15} max={300} className="input" value={form.minutes} onChange={(e) => setForm({ ...form, minutes: Number(e.target.value) })} /></label>
@@ -150,40 +137,23 @@ export default function ClassSchedule({ classId, sessions, marks, students, canE
             {msg.error && <span className="text-sm font-semibold text-rose-500">{msg.error}</span>}
           </div>
         </form>
-      )}
+  );
+}
 
-      <section className="card space-y-3">
-        <h2 className="h2 text-2xl">Coming up</h2>
-        {!upcoming.length && <p className="text-mute">No lessons on the timetable yet.</p>}
-        <ul className="divide-y divide-line">
-          {upcoming.slice(0, 20).map((s) => (
-            <li key={s.id} className="flex flex-wrap items-center gap-3 py-2">
-              <span className="font-bold">{fmt(s.starts_at)}</span>
-              <span className="text-sm text-mute">{s.minutes} min</span>
-              {s.topic && <span className="text-sm">{s.topic}</span>}
-              {s.place && <span className="text-sm text-mute">· {s.place}</span>}
-              <Link href={`/lesson/${s.id}`} className="text-sm font-bold text-brand-700 underline">Lesson page</Link>
-              {canPlan && (
-                <button
-                  type="button"
-                  className="ml-auto text-sm font-semibold text-rose-500 hover:underline"
-                  onClick={() => {
-                    if (!confirm("Remove this lesson from the timetable?")) return;
-                    start(async () => {
-                      await deleteSession(classId, s.id);
-                      router.refresh();
-                    });
-                  }}
-                >
-                  Remove
-                </button>
-              )}
-            </li>
-          ))}
-        </ul>
-        {upcoming.length > 20 && <p className="text-sm text-mute">and {upcoming.length - 20} more.</p>}
-      </section>
+export default function Registers({ classId, sessions, marks, students, canEdit, now }: { classId: string; sessions: Session[]; marks: Mark[]; students: Student[]; canEdit: boolean; now: number }) {
+  const past = sessions.filter((s) => new Date(s.starts_at).getTime() <= now).sort((a, b) => b.starts_at.localeCompare(a.starts_at));
+  const taken = new Set(marks.filter((m) => m.source !== "join").map((m) => m.session_id));
 
+  // Attendance rate per student over the lessons with a register.
+  const rows = students.map((st) => {
+    const mine = marks.filter((m) => m.student_id === st.id);
+    const c = (k: string) => mine.filter((m) => m.status === k).length;
+    const n = mine.length;
+    return { st, present: c("present"), late: c("late"), absent: c("absent"), excused: c("excused"), rate: n ? Math.round(((c("present") + c("late")) / n) * 100) : null };
+  });
+
+  return (
+    <div className="space-y-6">
       <section className="card space-y-3">
         <h2 className="h2 text-2xl">Registers</h2>
         {!past.length && <p className="text-mute">Registers appear here once a lesson has started.</p>}

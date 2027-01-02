@@ -54,6 +54,7 @@ export default async function NextLesson({ userId, classes }: { userId: string; 
               {online && state === "open" && <a href={`/lesson/${s.id}/join`} className="btn btn-accent" data-join-button>🎥 Join class now</a>}
               <a href={`/lesson/${s.id}`} className="btn-soft">Lesson page: notes and files</a>
               <a href={`/lesson/notebook/${s.class_id}`} className="text-sm font-bold text-brand-700 underline">📓 Class notebook</a>
+              <a href="/student?tab=timetable" className="text-sm font-bold text-brand-700 underline">🗓️ Whole timetable</a>
             </p>
           </>
         ) : (

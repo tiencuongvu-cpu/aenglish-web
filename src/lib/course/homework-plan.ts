@@ -8,7 +8,7 @@
  */
 import { schedule, type Course, type Day } from "./catalogue";
 /** Same as unitSlug in ./online (not imported: online.ts reads files and this module is also used in the browser demo). */
-const unitSlug = (code: string) => `course-${code.toLowerCase()}`;
+export const unitSlug = (code: string) => `course-${code.toLowerCase()}`;
 
 export const PLAN_MARK = "Course homework plan";
 const TZ = "Asia/Ho_Chi_Minh";
@@ -39,8 +39,11 @@ const dayLine = (date: string, d: Day) => {
   return `${dayLabel(date)} · ${what}: ${d.tasks.join("; ")}`;
 };
 
+/** For a class with a timetable: the real date of each course day (a unit with a day left out gets no task), and the book pages to name. */
+export type PlanOptions = { dateOf?: (week: number, day: number) => string | undefined; read?: (code: string) => string[] };
+
 /** Every task of the plan, in course order, for a course that starts on `start` (YYYY-MM-DD, day 1 of week 1). */
-export function buildHomeworkPlan(c: Course, start: string): PlanTask[] {
+export function buildHomeworkPlan(c: Course, start: string, opts: PlanOptions = {}): PlanTask[] {
   const weeks = schedule(c);
   // A day with its own code (a mock exam) is its own task; every other day belongs to its week's item.
   const byCode = new Map<string, { w: (typeof weeks)[number]; d: Day }[]>();
@@ -52,8 +55,12 @@ export function buildHomeworkPlan(c: Course, start: string): PlanTask[] {
   const out: PlanTask[] = [];
   for (const [code, entries] of byCode) {
     const ws = [...new Set(entries.map((e) => e.w))];
-    const days = entries.map(({ w, d }) => ({ d, date: addDays(start, (w.no - 1) * 7 + d.day - 1) }));
-    if (!days.length) continue;
+    const days = entries.flatMap(({ w, d }) => {
+      const date = opts.dateOf ? opts.dateOf(w.no, d.day) : addDays(start, (w.no - 1) * 7 + d.day - 1);
+      return date ? [{ d, date }] : [];
+    });
+    if (!days.length || days.length < entries.length) continue;
+    if (opts.dateOf) days.sort((a, b) => a.date.localeCompare(b.date)); // a moved lesson may change the order
     const last = [...days].reverse().find((x) => x.d.kind === "homework") ?? days[days.length - 1];
     const weekText = ws.length > 1 ? `Weeks ${ws[0].no}–${ws[ws.length - 1].no}` : `Week ${ws[0].no}`;
     const mock = !!entries[0].d.code;
@@ -76,6 +83,7 @@ export function buildHomeworkPlan(c: Course, start: string): PlanTask[] {
         `Deadline: ${dayLabel(last.date)} at 9 pm.`,
         "",
         ...days.map((x) => dayLine(x.date, x.d)),
+        ...(!mock && opts.read?.(code).length ? ["", "Read in the books:", ...opts.read(code).map((r) => `- ${r}`)] : []),
       ].join("\n"),
     });
   }
@@ -96,8 +104,9 @@ export function planClasses(c: Course, start: string, time: string): PlanClass[]
 export function todayLine(instructions: string | null | undefined, now = Date.now()): string | null {
   if (!instructions?.startsWith(PLAN_MARK)) return null;
   const today = dayLabel(hanoiToday(now));
-  const line = instructions.split("\n").find((l) => l.startsWith(`${today} · `));
-  return line ? line.slice(today.length + 3) : null;
+  // Two lines when classes are close together: both are today's work.
+  const lines = instructions.split("\n").filter((l) => l.startsWith(`${today} · `));
+  return lines.length ? lines.map((l) => l.slice(today.length + 3)).join(" Then: ") : null;
 }
 
 /** Is this task part of a course homework plan? */

@@ -3,6 +3,7 @@ import { notFound, redirect } from "next/navigation";
 import AppHeader from "@/components/AppHeader";
 import CourseSessionCard from "@/components/classes/CourseSessionCard";
 import { courseSessions } from "@/lib/course/assessment";
+import { matchLessons, timetableLessons, type SessionRow } from "@/lib/course/timetable-data";
 import LessonFiles, { type LessonFile } from "@/components/notes/LessonFiles";
 import NoteText from "@/components/notes/NoteText";
 import NotesEditor from "@/components/notes/NotesEditor";
@@ -81,7 +82,7 @@ export default async function LessonPage({
       .order("created_at"),
     supabase
       .from("class_sessions")
-      .select("id, starts_at, topic")
+      .select("id, class_id, starts_at, minutes, topic, place")
       .eq("class_id", lesson.class_id)
       .order("starts_at"),
     access.student && !teacher
@@ -99,15 +100,13 @@ export default async function LessonPage({
           .eq("session_id", id)
       : Promise.resolve({ data: [] as { status: string; source: string }[] }),
   ]);
-  const list = (all ?? []) as {
-    id: string;
-    starts_at: string;
-    topic: string | null;
-  }[];
+  const list = (all ?? []) as SessionRow[];
   const at = list.findIndex((s) => s.id === id);
-  // The course plan for this lesson, matched by order (Vu, 17 Dec 2026).
+  // The course plan for this lesson: by its topic when the timetable was made by the site, else by order.
   const plan = access.course ? courseSessions(access.course) : [];
-  const planned = plan.length && at >= 0 ? (plan[at] ?? null) : null;
+  const match = matchLessons(access.course, list);
+  const planned = plan.find((x) => x.no === match.get(id)?.no) ?? null;
+  const dated = planned ? timetableLessons([{ id: lesson.class_id, name: className, course: access.course }], list).find((l) => l.id === id) : undefined;
   const prev = at > 0 ? list[at - 1] : null;
   const next = at >= 0 && at < list.length - 1 ? list[at + 1] : null;
   const until = next
@@ -163,11 +162,11 @@ export default async function LessonPage({
             href={
               teacher
                 ? `/teacher/classes/${lesson.class_id}/schedule`
-                : "/student"
+                : "/student?tab=timetable"
             }
-            className="text-sm font-bold text-brand-600 hover:underline"
+            className="block w-fit text-sm font-bold text-brand-600 hover:underline"
           >
-            ← {teacher ? `${className}: timetable` : "My dashboard"}
+            ← {teacher ? `${className}: timetable` : "My timetable"}
           </Link>
           <p className="eyebrow mt-3">{className} · class lesson</p>
           <h1 className="h1 mt-1">{lesson.topic || "Class lesson"}</h1>
@@ -255,7 +254,7 @@ export default async function LessonPage({
             ) : null}
             {teacher && (
               <Link
-                href={`/teacher/classes/${lesson.class_id}/schedule`}
+                href={`/teacher/classes/${lesson.class_id}/schedule#registers`}
                 className="btn-soft"
               >
                 Take the register
@@ -265,7 +264,7 @@ export default async function LessonPage({
         </section>
 
         {access.course && plan.length > 0 && at >= 0 && (
-          <CourseSessionCard level={access.course} session={planned} total={plan.length} lessonNo={at + 1} teacher={teacher} classId={lesson.class_id} lessonId={id} />
+          <CourseSessionCard level={access.course} session={planned} total={plan.length} lessonNo={at + 1} teacher={teacher} classId={lesson.class_id} lessonId={id} dated={dated} />
         )}
 
         <div className="grid gap-6 lg:grid-cols-[3fr_2fr]">
@@ -381,7 +380,7 @@ export default async function LessonPage({
                 </ul>
               ) : (
                 <p className="text-sm text-mute">
-                  No homework is due between this lesson and the next one.
+                  No class task has its deadline between this lesson and the next one.
                 </p>
               )}
             </section>

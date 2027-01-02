@@ -1,7 +1,7 @@
 @id nle-1
 @sk NLE
 @sec M
-@lv 1600
+@lv 1400
 @t Discriminant và Viète: đừng giải khi đề không hỏi nghiệm
 @d Ba câu hỏi khó về phương trình bậc hai, mỗi câu một phép tính ngắn.
 
@@ -35,10 +35,10 @@ M $x^2 - 4x + 7 = 2x + k$
 E Then move everything to one side. || Rồi chuyển hết về một vế.
 V Bước này nhiều bạn quên nhất nè.
 M[a] $x^2 - 6x + (7 - k) = 0$
-? Bây giờ a, b, c của phương trình này là gì?
-- $a = 1,\ b = -4,\ c = 7$ || Đó là hệ số của parabol, chưa chuyển vế.
-+ $a = 1,\ b = -6,\ c = 7 - k$ || Đúng, cả cụm $7 - k$ là $c$.
-- $a = 1,\ b = -6,\ c = 7$ || Thiếu $k$. Số hạng tự do là cả cụm $7 - k$.
+? What are a, b, and c in this equation now?
+- $a = 1,\ b = -4,\ c = 7$ || Đó là hệ số của parabol, chưa chuyển vế. || Those are the coefficients of the parabola, before moving everything to one side.
++ $a = 1,\ b = -6,\ c = 7 - k$ || Đúng, cả cụm $7 - k$ là $c$. || Correct: the whole expression $7 - k$ is $c$.
+- $a = 1,\ b = -6,\ c = 7$ || Thiếu $k$. Số hạng tự do là cả cụm $7 - k$. || The $k$ is missing. The constant term is all of $7 - k$.
 
 V Cả cụm [[7 − k|bảy trừ k]] mới là c nhé. Một intersection nghĩa là một solution, nên discriminant bằng không.
 M $(-6)^2 - 4(7 - k) = 0$
@@ -53,12 +53,12 @@ C Cứ thấy **"exactly one / two / no solutions"** là gom hết về một si
 V Câu này họ twist một chút. Đọc thật kỹ condition của k nha.
 ?sat 1 H
 Q In the equation $9x^2 + kx + 4 = 0$, $k$ is an integer constant. If the equation has no real solution, what is the greatest possible value of $k$?
-- $12$ || Với $k = 12$, biệt thức bằng 0, phương trình có đúng một nghiệm.
+- $12$ || Với $k = 12$, biệt thức bằng 0, phương trình có đúng một nghiệm. || With $k = 12$, the discriminant is 0 and there is exactly one solution.
 + $11$
-- $13$ || Với $k = 13$, biệt thức là $169 - 144 > 0$: có hai nghiệm.
-- $143$ || Đây là số nguyên lớn nhất nhỏ hơn 144, tức là giá trị của $k^2$, chưa lấy căn.
-X Không có nghiệm thực khi $k^2 - 4(9)(4) < 0$, tức là $k^2 < 144$.
-X Suy ra $-12 < k < 12$. Số nguyên lớn nhất là $11$.
+- $13$ || Với $k = 13$, biệt thức là $169 - 144 > 0$: có hai nghiệm. || With $k = 13$, the discriminant is $169 - 144 > 0$, so there are two solutions.
+- $143$ || Đây là số nguyên lớn nhất nhỏ hơn 144, tức là giá trị của $k^2$, chưa lấy căn. || This is the largest integer less than 144, a value of $k^2$ before the square root.
+X Không có nghiệm thực khi $k^2 - 4(9)(4) < 0$, tức là $k^2 < 144$. || There is no real solution when $k^2 - 4(9)(4) < 0$, that is, $k^2 < 144$.
+X Suy ra $-12 < k < 12$. Số nguyên lớn nhất là $11$. || So $-12 < k < 12$, and the largest integer is $11$.
 K Hai chữ quyết định đáp án: **no** (nhỏ hơn 0, không bằng 0) và **integer**.
 D Vẽ $y = 9x^2 + kx + 4$ với thanh trượt $k$, tìm giá trị nguyên lớn nhất mà parabol chưa chạm trục $x$.
 
@@ -83,13 +83,13 @@ E The sum of the solutions is negative b over a. || Tổng các nghiệm bằng 
 V Người ra đề biết formula này dễ, nên họ giấu a và b đi. Xem câu tiếp theo nhé.
 ?sat 2 X
 Q In the equation $(2x - 5)(x + 1) = 4x + k$, $k$ is a constant. If the equation has two distinct real solutions, what is the sum of the solutions?
-- $\dfrac{3}{2}$ || Đây là tổng nghiệm của riêng vế trái $(2x-5)(x+1) = 0$. Bạn chưa chuyển $4x$ sang.
-- $-\dfrac{7}{2}$ || Sai dấu: tổng là $-b/a$ với $b = -7$.
-- $7$ || Quên chia cho $a = 2$.
+- $\dfrac{3}{2}$ || Đây là tổng nghiệm của riêng vế trái $(2x-5)(x+1) = 0$. Bạn chưa chuyển $4x$ sang. || This is the sum for the left side alone, $(2x-5)(x+1) = 0$. You have not moved $4x$ over.
+- $-\dfrac{7}{2}$ || Sai dấu: tổng là $-b/a$ với $b = -7$. || The sign is wrong: the sum is $-b/a$ with $b = -7$.
+- $7$ || Quên chia cho $a = 2$. || You forgot to divide by $a = 2$.
 + $\dfrac{7}{2}$
-X Khai triển: $2x^2 - 3x - 5 = 4x + k$.
-X Gom về một vế: $2x^2 - 7x - (5 + k) = 0$.
-X Tổng nghiệm $= -\dfrac{-7}{2} = \dfrac{7}{2}$. Hằng số $k$ không ảnh hưởng tới tổng.
+X Khai triển: $2x^2 - 3x - 5 = 4x + k$. || Expand: $2x^2 - 3x - 5 = 4x + k$.
+X Gom về một vế: $2x^2 - 7x - (5 + k) = 0$. || Move everything to one side: $2x^2 - 7x - (5 + k) = 0$.
+X Tổng nghiệm $= -\dfrac{-7}{2} = \dfrac{7}{2}$. Hằng số $k$ không ảnh hưởng tới tổng. || The sum is $-\dfrac{-7}{2} = \dfrac{7}{2}$. The constant $k$ does not affect it.
 K $k$ chỉ nằm trong $c$. Tổng nghiệm chỉ cần $a$ và $b$, nên không biết $k$ vẫn tính được.
 D Đặt $k = 0$ rồi vẽ hai vế, cộng hoành độ hai giao điểm.
 
@@ -112,10 +112,10 @@ V Câu này gài đúng mấy bạn vừa học Viète xong. Mình square cả h
 M $2x + 6 = x^2 - 2x + 1$
 M $x^2 - 4x - 5 = 0$
 V Viète cho sum bằng bốn, quá nhanh. Nhưng khoan, đừng chọn vội.
-? Phương trình bậc hai có nghiệm 5 và −1. Tổng cần tìm là bao nhiêu?
-- 4 || $x = -1$ cho vế trái $\sqrt{4} = 2$, vế phải $-2$. Nó không phải nghiệm của phương trình gốc.
-+ 5 || Đúng, chỉ $x = 5$ thỏa phương trình gốc.
-- −1 || $x = -1$ là nghiệm ngoại lai, phải bỏ.
+? The quadratic equation has solutions 5 and −1. What is the sum you need?
+- 4 || $x = -1$ cho vế trái $\sqrt{4} = 2$, vế phải $-2$. Nó không phải nghiệm của phương trình gốc. || At $x = -1$, the left side is $\sqrt{4} = 2$ and the right side is $-2$, so it is not a solution of the original equation.
++ 5 || Đúng, chỉ $x = 5$ thỏa phương trình gốc. || Correct: only $x = 5$ satisfies the original equation.
+- −1 || $x = -1$ là nghiệm ngoại lai, phải bỏ. || $x = -1$ is an extraneous solution and must be dropped.
 
 M $x = 5:\ \sqrt{16} = 4,\quad 5 - 1 = 4$
 E Five works. Both sides are four. || Thay 5 vào: hai vế cùng bằng 4, nhận.

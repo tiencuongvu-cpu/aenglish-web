@@ -1,7 +1,7 @@
 @id syn-1
 @sk SYN
 @sec R
-@lv 1600
+@lv 1400
 @t Rhetorical Synthesis: đọc mục tiêu, bỏ qua ghi chú
 @d Câu ăn điểm nhanh nhất phần Reading and Writing, nếu bạn đọc đúng thứ tự.
 
@@ -13,10 +13,10 @@ V Goal nằm trong question, ngay sau cụm wants to. Khoanh từng condition l�
 L difference → phải có điểm khác nhau
 L between the two methods → phải nhắc cả hai
 V Ở đây có hai conditions: có điểm khác nhau, và nhắc tới cả hai method.
-? Câu nào đạt mục tiêu này?
-- Method A was developed in 1950 and is still used today. || Chỉ nhắc một phương pháp.
-- Both methods were developed by chemists. || Nhắc cả hai, nhưng là điểm giống nhau.
-+ Method A needs heat, whereas Method B works at room temperature. || Đúng: cả hai phương pháp và một điểm khác.
+? Which sentence meets this goal?
+- Method A was developed in 1950 and is still used today. || Chỉ nhắc một phương pháp. || It mentions only one method.
+- Both methods were developed by chemists. || Nhắc cả hai, nhưng là điểm giống nhau. || It mentions both, but this is a similarity.
++ Method A needs heat, whereas Method B works at room temperature. || Đúng: cả hai phương pháp và một điểm khác. || Correct: both methods and one difference.
 
 R All four answers are usually true. Only one meets the goal. || Cả bốn đáp án thường đều đúng thông tin. Chỉ một đáp án đạt mục tiêu.
 
@@ -40,11 +40,11 @@ N Sona Jobarteh is a kora player from The Gambia and the United Kingdom.
 N The kora was traditionally played by men in certain families.
 N Jobarteh was the first woman from one of those families to become a professional kora player.
 Q The student wants to introduce Jobarteh to an audience unfamiliar with the kora. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-- Jobarteh was the first woman from one of the traditional kora families to become a professional player. || Có Jobarteh, nhưng không giải thích kora là gì cho người chưa biết.
-- The kora, a West African instrument with 21 strings, has a body made from a gourd. || Giải thích kora nhưng không giới thiệu Jobarteh.
+- Jobarteh was the first woman from one of the traditional kora families to become a professional player. || Có Jobarteh, nhưng không giải thích kora là gì cho người chưa biết. || Jobarteh is here, but nothing explains what a kora is.
+- The kora, a West African instrument with 21 strings, has a body made from a gourd. || Giải thích kora nhưng không giới thiệu Jobarteh. || It explains the kora but does not introduce Jobarteh.
 + Sona Jobarteh is a professional player of the kora, a West African instrument with 21 strings.
-- Traditionally, the kora was played by men in certain families, but that has begun to change. || Không nhắc tới Jobarteh, cũng không giải thích kora.
-X Hai điều kiện: giới thiệu Jobarteh, và giải thích kora cho người chưa biết. Chỉ C có đủ.
+- Traditionally, the kora was played by men in certain families, but that has begun to change. || Không nhắc tới Jobarteh, cũng không giải thích kora. || It neither mentions Jobarteh nor explains the kora.
+X Hai điều kiện: giới thiệu Jobarteh, và giải thích kora cho người chưa biết. Chỉ C có đủ. || There are two jobs: introduce Jobarteh, and explain the kora to readers who do not know it. Only C does both.
 K Hai điều kiện: tên Jobarteh và lời giải thích kora. Quét đáp án, thiếu một là loại.
 
 E Two conditions. Introduce Jobarteh, and explain the kora. || Hai điều kiện: giới thiệu Jobarteh, và giải thích kora.
@@ -69,11 +69,11 @@ N Sleeping glass frogs store about 89 percent of their red blood cells in the li
 N In most animals, packing red blood cells together causes dangerous clots.
 N The frogs show no sign of clotting.
 Q The student wants to explain how a process works and to emphasize why it is surprising. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-- In 2022, researchers used imaging to find out how glass frogs become up to three times more transparent as they sleep. || Nói có nghiên cứu, nhưng chưa giải thích cơ chế và chưa nói điều gì đáng ngạc nhiên.
+- In 2022, researchers used imaging to find out how glass frogs become up to three times more transparent as they sleep. || Nói có nghiên cứu, nhưng chưa giải thích cơ chế và chưa nói điều gì đáng ngạc nhiên. || It says that there was a study but gives neither the process nor the surprise.
 + Sleeping glass frogs turn transparent by packing most of their red blood cells into the liver, yet they avoid the clots that this would cause in most animals.
-- Glass frogs become more transparent during sleep by storing about 89 percent of their red blood cells in the liver. || Có cơ chế nhưng thiếu phần đáng ngạc nhiên. Đây là đáp án á quân.
-- Although packed red blood cells cause clots in most animals, glass frogs of Central and South America show no sign of clotting. || Có phần ngạc nhiên nhưng không cho biết quá trình trong suốt diễn ra thế nào.
-X Mục tiêu có hai việc: how it works (dồn hồng cầu vào gan để trong suốt) và why it is surprising (loài khác sẽ bị đông máu). Chỉ B có cả hai.
+- Glass frogs become more transparent during sleep by storing about 89 percent of their red blood cells in the liver. || Có cơ chế nhưng thiếu phần đáng ngạc nhiên. Đây là đáp án á quân. || It gives the process but not the surprise. This is the second-best choice.
+- Although packed red blood cells cause clots in most animals, glass frogs of Central and South America show no sign of clotting. || Có phần ngạc nhiên nhưng không cho biết quá trình trong suốt diễn ra thế nào. || It gives the surprise but not how the frog becomes transparent.
+X Mục tiêu có hai việc: how it works (dồn hồng cầu vào gan để trong suốt) và why it is surprising (loài khác sẽ bị đông máu). Chỉ B có cả hai. || The goal has two parts: how it works (red blood cells are packed into the liver) and why it is surprising (in other animals this would cause clots). Only B has both.
 K Mục tiêu có chữ and: hai việc. Đáp án có số 89 percent rất hấp dẫn nhưng thiếu một việc.
 
 E The goal has the word and. So there are two jobs. || Mục tiêu có chữ and, tức là có hai việc.

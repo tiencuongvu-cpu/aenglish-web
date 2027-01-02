@@ -13,12 +13,12 @@ L giống hết → **vô số nghiệm**
 E Infinitely many solutions means the two sides are identical. || Vô số nghiệm nghĩa là hai vế giống hệt nhau.
 ?sat 1 X
 Q In the equation $a(3x + 4) - 6 = 15x + b$, $a$ and $b$ are constants. If the equation has infinitely many solutions, what is the value of $a + b$?
-- $3$ || Bạn chỉ nhân $a$ với $3x$, quên nhân với 4, nên ra $b = 4 - 6 = -2$.
-- $14$ || Đây mới là $b$. Đề hỏi $a + b$.
+- $3$ || Bạn chỉ nhân $a$ với $3x$, quên nhân với 4, nên ra $b = 4 - 6 = -2$. || You multiplied $a$ by $3x$ but not by 4, which gave $b = 4 - 6 = -2$.
+- $14$ || Đây mới là $b$. Đề hỏi $a + b$. || This is only $b$. The question asks for $a + b$.
 + $19$
-- $25$ || Bạn bỏ quên số $-6$, nên lấy $b = 4a = 20$.
-X Khai triển vế trái: $3ax + 4a - 6$.
-X Hệ số của $x$: $3a = 15$, nên $a = 5$. Số hạng tự do: $4a - 6 = 14 = b$.
+- $25$ || Bạn bỏ quên số $-6$, nên lấy $b = 4a = 20$. || You forgot the $-6$ and used $b = 4a = 20$.
+X Khai triển vế trái: $3ax + 4a - 6$. || Expand the left side: $3ax + 4a - 6$.
+X Hệ số của $x$: $3a = 15$, nên $a = 5$. Số hạng tự do: $4a - 6 = 14 = b$. || Coefficients of $x$: $3a = 15$, so $a = 5$. Constants: $4a - 6 = 14 = b$.
 X $a + b = 5 + 14 = 19$.
 K Hai vế phải giống hệt nhau: so hệ số của $x$, rồi so phần số.
 
@@ -41,11 +41,11 @@ V Khi một cụm xuất hiện hai lần, đừng mở ngoặc. Coi cả cụm 
 E Give the repeated group a name. Call it u. || Đặt tên cho cụm lặp lại, gọi nó là u.
 ?sat 2 X
 Q If $\dfrac{5(2x - 3)}{4} - \dfrac{2x - 3}{6} = 13$, what is the value of $6x - 9$?
-- $7.5$ || Đây là giá trị của $x$.
-- $12$ || Đây là giá trị của $2x - 3$. Còn phải nhân 3.
+- $7.5$ || Đây là giá trị của $x$. || This is the value of $x$.
+- $12$ || Đây là giá trị của $2x - 3$. Còn phải nhân 3. || This is the value of $2x - 3$. Multiply it by 3.
 + $36$
-- $45$ || Đây là $6x$, chưa trừ 9.
-X Đặt $u = 2x - 3$: $\dfrac{15u}{12} - \dfrac{2u}{12} = \dfrac{13u}{12} = 13$, nên $u = 12$.
+- $45$ || Đây là $6x$, chưa trừ 9. || This is $6x$. Subtract 9.
+X Đặt $u = 2x - 3$: $\dfrac{15u}{12} - \dfrac{2u}{12} = \dfrac{13u}{12} = 13$, nên $u = 12$. || Let $u = 2x - 3$: $\dfrac{15u}{12} - \dfrac{2u}{12} = \dfrac{13u}{12} = 13$, so $u = 12$.
 X $6x - 9 = 3(2x - 3) = 3u = 36$.
 K Nhìn cái đề hỏi trước: $6x - 9$ chính là 3 lần $2x - 3$.
 
@@ -68,11 +68,11 @@ V Dạng cuối không có số nào để tính. Nó chỉ hỏi có bao nhiêu
 ?sat 3 X
 Q In the equation $6x + 5a = 3(2x + a) + 14$, $a$ is a constant and $a > 7$. How many solutions does the equation have?
 + Zero
-- Exactly one || Phải có hệ số $x$ khác nhau ở hai vế. Ở đây cả hai đều là 6.
-- Exactly two || Phương trình bậc nhất không bao giờ có đúng hai nghiệm.
-- Infinitely many || Chỉ đúng khi $a = 7$, mà đề cho $a > 7$.
-X Vế phải là $6x + 3a + 14$. Trừ $6x$ ở hai vế: $5a = 3a + 14$, tức là $a = 7$.
-X Đề cho $a > 7$, nên đẳng thức này luôn sai. Phương trình vô nghiệm.
+- Exactly one || Phải có hệ số $x$ khác nhau ở hai vế. Ở đây cả hai đều là 6. || The coefficients of $x$ would have to differ. Here both are 6.
+- Exactly two || Phương trình bậc nhất không bao giờ có đúng hai nghiệm. || A linear equation never has exactly two solutions.
+- Infinitely many || Chỉ đúng khi $a = 7$, mà đề cho $a > 7$. || This is true only when $a = 7$, but the question says $a > 7$.
+X Vế phải là $6x + 3a + 14$. Trừ $6x$ ở hai vế: $5a = 3a + 14$, tức là $a = 7$. || The right side is $6x + 3a + 14$. Subtract $6x$ from both sides: $5a = 3a + 14$, which means $a = 7$.
+X Đề cho $a > 7$, nên đẳng thức này luôn sai. Phương trình vô nghiệm. || Since $a > 7$, this statement is always false, so the equation has no solution.
 K Khi $x$ biến mất, xét câu còn lại đúng hay sai.
 
 M $6x + 5a = 6x + 3a + 14$
@@ -84,6 +84,33 @@ V Nhưng đề nói a lớn hơn bảy. Vậy hai bên không bao giờ bằng n
 > ch D x
 > ch A g
 R When x disappears, check whether the rest is true. || Khi x biến mất, xem phần còn lại đúng hay sai.
+
+## The rest of the rest
+M $\dfrac{a}{b}$ of the whole
+V Dạng cuối là word problem nhiều bước: phần còn lại của phần còn lại.
+E Of what? Ask it every time you see a fraction. || Mỗi lần thấy phân số, hỏi: của cái gì?
+M[a] spent $\dfrac{1}{3}$ → $\dfrac{2}{3}$ is left
+> hl a y
+V Phân số thứ hai thường là của phần còn lại, không phải của số ban đầu.
+?sat 4 X
+Q Kai spent $\dfrac{1}{3}$ of a gift on books. Then Kai spent $\dfrac{1}{4}$ of the remaining money on a game and had ¤48 left. What was the amount of the gift, in dollars?
+- $115.20$ || Bạn tính $\dfrac{1}{4}$ của số ban đầu: $\dfrac{5}{12}x = 48$. || You took $\dfrac{1}{4}$ of the original amount: $\dfrac{5}{12}x = 48$.
+- $72$ || Đây là $48 \div \dfrac{2}{3}$, bỏ quên lần mua game. || This is $48 \div \dfrac{2}{3}$, which leaves out the game.
++ $96$
+- $64$ || Đây là số tiền còn lại sau khi mua sách. || This is the amount left after the books.
+X Sau khi mua sách còn $\dfrac{2}{3}x$. Sau khi mua game còn $\dfrac{3}{4}$ của phần đó. || After the books, $\dfrac{2}{3}x$ is left. After the game, $\dfrac{3}{4}$ of that is left.
+X $\dfrac{3}{4} \cdot \dfrac{2}{3}x = \dfrac{1}{2}x = 48$, nên $x = 96$. || $\dfrac{3}{4} \cdot \dfrac{2}{3}x = \dfrac{1}{2}x = 48$, so $x = 96$.
+K Mỗi lần tiêu, tính phần còn lại.
+
+V Tiêu một phần ba thì còn hai phần ba. Nhớ viết phần còn lại, đừng viết phần đã tiêu.
+M $\dfrac{2}{3}x$
+V Rồi tiêu một phần tư của remaining money, vậy còn ba phần tư của phần đó.
+M $\dfrac{3}{4} \cdot \dfrac{2}{3}x = \dfrac{1}{2}x$
+E Exactly half of the gift is left. || Còn đúng một nửa.
+M $\dfrac{1}{2}x = 48 \Rightarrow x = 96$
+> ch A B D x
+> ch C g
+V Đáp án A là bẫy chính: lấy một phần tư của cả món quà thay vì của phần còn lại.
 
 ## Recap in English
 N **1.** Identical sides: infinitely many.

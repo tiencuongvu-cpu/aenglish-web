@@ -12,11 +12,11 @@ E Turn the sentence around. Two boats are under the bridge. || Đảo câu lại
 ?sat 1 X
 P Engineers repairing the town square were surprised by what they uncovered. {a:Beneath the stone floor of the old market} ______ {b:two wells and a narrow brick drain} that had supplied the town with water for more than a century.
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
-- lies || Động từ số ít. Bạn hòa hợp với floor hoặc market, nhưng chủ ngữ đứng phía sau.
-- has been lying || Cũng là số ít, trong khi chủ ngữ là "two wells and a narrow brick drain".
+- lies || Động từ số ít. Bạn hòa hợp với floor hoặc market, nhưng chủ ngữ đứng phía sau. || Singular. It agrees with "floor" or "market," but the subject comes after the verb.
+- has been lying || Cũng là số ít, trong khi chủ ngữ là "two wells and a narrow brick drain". || Also singular, while the subject is "two wells and a narrow brick drain."
 + lie
-- is || Số ít. Chủ ngữ có hai phần nối bằng and nên là số nhiều.
-X Chủ ngữ là "two wells and a narrow brick drain" (số nhiều), nên động từ là lie.
+- is || Số ít. Chủ ngữ có hai phần nối bằng and nên là số nhiều. || Singular. Two parts joined by "and" make a plural subject.
+X Chủ ngữ là "two wells and a narrow brick drain" (số nhiều), nên động từ là lie. || The subject is "two wells and a narrow brick drain," which is plural, so the verb is "lie."
 K Câu mở đầu bằng beneath, among, behind: chủ ngữ nằm sau động từ.
 
 > hl a r
@@ -36,11 +36,11 @@ E Cross out every part that begins with which. || Gạch bỏ mọi phần bắt
 ?sat 2 X
 P {a:The method,} {b:which geologists developed to find the age of volcanic rock} {c:and which archaeologists have since used to date the layers around ancient tools,} ______ {d:on the slow decay of potassium.}
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
-- relying || Dạng V-ing không làm động từ chính được. Câu sẽ không có vị ngữ.
+- relying || Dạng V-ing không làm động từ chính được. Câu sẽ không có vị ngữ. || An "-ing" form cannot be the main verb, so the sentence would have none.
 + relies
-- to rely || Dạng nguyên mẫu có to không làm động từ chính được.
-- having relied || Cũng không phải động từ chia thì, câu vẫn thiếu vị ngữ.
-X Bỏ hai mệnh đề which: "The method ______ on the slow decay of potassium." Câu cần một động từ chia thì: relies.
+- to rely || Dạng nguyên mẫu có to không làm động từ chính được. || A "to" form cannot be the main verb.
+- having relied || Cũng không phải động từ chia thì, câu vẫn thiếu vị ngữ. || This is not a main verb either, so the sentence is still incomplete.
+X Bỏ hai mệnh đề which: "The method ______ on the slow decay of potassium." Câu cần một động từ chia thì: relies. || Take out the two "which" clauses: "The method ______ on the slow decay of potassium." The sentence needs a main verb: "relies."
 K Câu có developed và have used, nhưng cả hai đều thuộc về mệnh đề which.
 
 > hl b c x
@@ -61,11 +61,11 @@ E Ask two questions. How many owners? Does the second word own anything? || Hỏ
 ?sat 3 H
 P The archive holds the notebooks of {a:two sisters} who watched the sky from different towns. On one clear night in 1835, both women saw the same comet, and the ______ of it agree in nearly every detail.
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
-- sister's drawings || Đây là một người chị hoặc em. Đoạn văn nói tới hai người.
-- sisters drawings' || Người sở hữu là hai chị em, không phải các bức vẽ.
-- sisters' drawing's || Từ thứ hai chỉ là số nhiều, không sở hữu gì.
+- sister's drawings || Đây là một người chị hoặc em. Đoạn văn nói tới hai người. || This means one sister, but the text mentions two people.
+- sisters drawings' || Người sở hữu là hai chị em, không phải các bức vẽ. || The owners are the sisters, not the drawings.
+- sisters' drawing's || Từ thứ hai chỉ là số nhiều, không sở hữu gì. || The second word is a simple plural. It does not own anything.
 + sisters' drawings
-X Hai chị em sở hữu: sisters'. Các bức vẽ là số nhiều bình thường: drawings (động từ agree cũng là số nhiều).
+X Hai chị em sở hữu: sisters'. Các bức vẽ là số nhiều bình thường: drawings (động từ agree cũng là số nhiều). || Two sisters own the drawings: "sisters'." The drawings are a simple plural, which also fits the plural verb "agree."
 K Người có thì thêm dấu. Vật được có thì không.
 
 > hl a g
@@ -76,6 +76,32 @@ V Còn mấy bức vẽ thì có sở hữu gì không? Không, sau nó là ch�
 > ch D g
 V Vậy từ đầu có dấu, từ sau thì không. Đáp án D.
 C Trong hai danh từ đứng cạnh nhau, thường chỉ **danh từ đầu** mới có **apostrophe**.
+
+## If, were, and would
+L real → If it **rains**, we **will** stay.
+L not real → If it **rained** now, we **would** stay.
+L past, not real → If it **had rained**, we **would have** stayed.
+V Câu điều kiện cũng là chuyện verb forms. Ba kiểu này phải đi đúng cặp.
+E Look at the other half of the sentence. It tells you which pair. || Nhìn nửa câu còn lại để biết cặp nào.
+V Lưu ý: trong tiếng Anh chuẩn, would không đứng ngay trong mệnh đề if.
+?sat 4 X
+P In 1911, a clerk copied the village's only map by hand, and the original burned a year later. If the clerk {a:______} that copy, {b:historians today would have no record} of where the first mill stood.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
+- did not make || Việc này thuộc về năm 1911, trước hiện tại, nên giả định ngược với quá khứ cần had. || The copying happened in 1911, so imagining the opposite of a past fact requires "had."
+- would not have made || "Would" không đứng trong mệnh đề if. || "Would" does not belong in the "if" clause.
+- has not made || Hiện tại hoàn thành không dùng cho giả định trái với quá khứ. || The present perfect cannot express something contrary to a past fact.
++ had not made
+X Thực tế, người thư ký đã chép bản đồ năm 1911. Giả sử ngược lại với một việc đã qua: "if" + had + V3. Vế kia nói về hôm nay (historians today) nên là would + động từ. || In fact, the clerk did make the copy in 1911. To imagine the opposite of a past event, use "if" with "had" and a past participle. The other half is about today, so it uses "would."
+K Việc chép bản đồ có thật sự xảy ra không? Vào lúc nào?
+
+V Chuyện chép bản đồ xảy ra năm nào? Một chín một một, quá khứ rồi. Và nó có thật.
+E We imagine the opposite of a past fact. So, had not made. || Giả sử ngược với một việc đã qua: had not made.
+> ch B x
+V Đáp án B có would ngay sau if, loại luôn.
+> hl b y
+V Còn vế sau là would have no record. Have ở đây là động từ chính, có nghĩa là có. Chữ today cho biết đang nói hiện tại.
+> ch A C x
+> ch D g
 
 ## Recap in English
 N **1.** Place first? Subject after the verb.

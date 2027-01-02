@@ -1,7 +1,7 @@
 @id tra-1
 @sk TRA
 @sec R
-@lv 1600
+@lv 1400
 @t Transitions: gọi tên quan hệ trước khi nhìn từ
 @d Phân biệt các cặp dễ lẫn: in fact, instead, still, by contrast, to that end.
 
@@ -11,10 +11,10 @@ V Câu Transitions chỉ hỏi đúng một điều: câu sau có relationship g
 E Name the relationship before you look at the words. || Gọi tên quan hệ trước khi nhìn đáp án.
 > hl a b
 > hl b y
-? Câu sau có quan hệ gì với câu trước?
-- Kết quả || Mọc một mét mỗi ngày không phải là kết quả của việc mọc nhanh.
-- Bổ sung một ý mới || Không có ý mới, chỉ cụ thể hơn.
-+ Cụ thể hóa || Đúng: từ "nhanh" thành "gần một mét mỗi ngày".
+? How does the second sentence relate to the first?
+- It gives a result. || Mọc một mét mỗi ngày không phải là kết quả của việc mọc nhanh. || Growing a meter a day is not a result of growing fast.
+- It adds a new idea. || Không có ý mới, chỉ cụ thể hơn. || There is no new idea, only more detail.
++ It makes the idea more specific. || Đúng: từ "nhanh" thành "gần một mét mỗi ngày". || Correct: "fast" becomes "nearly a meter a day."
 
 V Vậy mình cần for example, specifically hoặc in fact. Còn nếu dịch từng từ sang tiếng Việt rồi đọc cho xuôi, thì từ nào nghe cũng được hết.
 R If you cannot name the relationship, you are guessing. || Không gọi được tên quan hệ tức là đang đoán.
@@ -45,10 +45,10 @@ C Câu trước có **not** và câu sau **thế chỗ** cho nó, thì chọn **
 P {a:Many visitors assume that the garden's designer planned every detail in advance.} {b:Her notebooks contain no such plan.} ______ {c:they show page after page of changes made as the plants grew.}
 Q Which choice completes the text with the most logical transition?
 + Instead,
-- Nevertheless, || Hai câu cuối không trái ngược nhau. Cả hai đều chống lại giả định của khách.
-- For example, || Trang giấy đầy thay đổi không phải là ví dụ của việc không có kế hoạch, mà là thứ có thay cho kế hoạch.
-- Consequently, || Các thay đổi không phải là kết quả của việc sổ tay thiếu bản kế hoạch.
-X Sổ tay không có bản kế hoạch; thay vào đó là những trang sửa đổi liên tục. Có phủ định và có thứ thế chỗ: Instead.
+- Nevertheless, || Hai câu cuối không trái ngược nhau. Cả hai đều chống lại giả định của khách. || The last two sentences are not opposites. Both go against what visitors assume.
+- For example, || Trang giấy đầy thay đổi không phải là ví dụ của việc không có kế hoạch, mà là thứ có thay cho kế hoạch. || Pages full of changes are not an example of having no plan. They are what is there in place of a plan.
+- Consequently, || Các thay đổi không phải là kết quả của việc sổ tay thiếu bản kế hoạch. || The changes are not a result of the missing plan.
+X Sổ tay không có bản kế hoạch; thay vào đó là những trang sửa đổi liên tục. Có phủ định và có thứ thế chỗ: Instead. || The notebooks hold no plan. In its place are pages of constant changes. Something is denied and something takes its place: "Instead."
 K Chỉ xét hai câu ngay hai bên chỗ trống. Câu một chỉ là bối cảnh.
 
 V Cẩn thận nhé. Text có ba câu, nhưng transition chỉ nối hai câu đứng ngay hai bên nó.
@@ -74,11 +74,11 @@ V Still nói về một subject, làm ngược với điều mình expect. By co
 ?sat 2 X
 P {a:Compared with other novels of its day, Amara Diallo's first book sold poorly, and few newspapers reviewed it.} ______ {b:it reached a small circle of young writers, several of whom later named it as the work that taught them how to begin.}
 Q Which choice completes the text with the most logical transition?
-- By contrast, || Cần hai đối tượng khác nhau, nhưng ở đây cả hai câu đều nói về cùng một cuốn sách.
-- Accordingly, || Bán chậm không dẫn tới việc sách có ảnh hưởng.
-- In other words, || Câu sau không diễn đạt lại câu trước.
+- By contrast, || Cần hai đối tượng khác nhau, nhưng ở đây cả hai câu đều nói về cùng một cuốn sách. || This needs two different things, but both sentences are about one book.
+- Accordingly, || Bán chậm không dẫn tới việc sách có ảnh hưởng. || Poor sales do not lead to influence.
+- In other words, || Câu sau không diễn đạt lại câu trước. || The second sentence does not restate the first.
 + Even so,
-X Sách bán chậm, ít được chú ý, vậy mà vẫn để lại ảnh hưởng. Đây là điều trái với mong đợi về cùng một đối tượng: Even so.
+X Sách bán chậm, ít được chú ý, vậy mà vẫn để lại ảnh hưởng. Đây là điều trái với mong đợi về cùng một đối tượng: Even so. || The book sold slowly and drew little notice, yet it was influential. That is unexpected for the same book: "Even so."
 K Có Compared with trong câu một, nhưng so sánh đó đã xong. Xét quan hệ giữa hai câu.
 
 > hl a r

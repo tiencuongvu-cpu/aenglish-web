@@ -16,10 +16,10 @@ V Câu inequality sai nhiều nhất ở bước dịch chữ, chứ không ph�
 E At least ten means ten or more. || At least ten: từ mười trở lên.
 E No less than ten also means ten or more. || No less than ten cũng là từ mười trở lên.
 V Nghe chữ less nên nhiều bạn viết dấu nhỏ hơn. Đó là trap về language, không phải trap về math.
-? "The elevator holds no more than 12 people." Gọi $p$ là số người. Bất phương trình nào đúng?
-- $p < 12$ || 12 người vẫn được phép.
-+ $p \le 12$ || Đúng: no more than là nhỏ hơn hoặc bằng.
-- $p \ge 12$ || Ngược chiều.
+? "The elevator holds no more than 12 people." If $p$ is the number of people, which inequality is correct?
+- $p < 12$ || 12 người vẫn được phép. || 12 people are still allowed.
++ $p \le 12$ || Đúng: no more than là nhỏ hơn hoặc bằng. || Correct: "no more than" means less than or equal to.
+- $p \ge 12$ || Ngược chiều. || The sign points the wrong way.
 
 R When you multiply or divide by a negative number, flip the sign. || Nhân hoặc chia cho số âm thì đổi chiều.
 
@@ -31,13 +31,13 @@ L điều kiện 2 cho biết thứ kia ít nhất là bao nhiêu
 E To get the most of one thing, use the least of the other. || Muốn thứ này nhiều nhất thì dùng thứ kia ít nhất.
 ?sat 1 X
 Q A truck can carry at most 500 kilograms. Small boxes weigh 4 kilograms each, and large boxes weigh 10 kilograms each. The truck must carry at least twice as many small boxes as large boxes. What is the greatest number of large boxes the truck can carry?
-- $28$ || Bạn làm tròn 27.7 lên. 28 hộp lớn sẽ vượt 500 kg.
-- $41$ || Bạn viết ngược điều kiện: số hộp lớn gấp đôi số hộp nhỏ.
+- $28$ || Bạn làm tròn 27.7 lên. 28 hộp lớn sẽ vượt 500 kg. || You rounded 27.7 up. 28 large boxes would go over 500 kilograms.
+- $41$ || Bạn viết ngược điều kiện: số hộp lớn gấp đôi số hộp nhỏ. || You reversed the condition and used twice as many large boxes as small ones.
 + $27$
-- $50$ || Bạn quên các hộp nhỏ.
-X Gọi $s$ và $l$ là số hộp nhỏ và lớn: $4s + 10l \le 500$ và $s \ge 2l$.
-X Muốn $l$ lớn nhất thì lấy $s$ nhỏ nhất: $s = 2l$, nên $8l + 10l \le 500$.
-X $l \le 27.7\ldots$, vậy nhiều nhất là $27$.
+- $50$ || Bạn quên các hộp nhỏ. || You forgot the small boxes.
+X Gọi $s$ và $l$ là số hộp nhỏ và lớn: $4s + 10l \le 500$ và $s \ge 2l$. || Let $s$ and $l$ be the numbers of small and large boxes: $4s + 10l \le 500$ and $s \ge 2l$.
+X Muốn $l$ lớn nhất thì lấy $s$ nhỏ nhất: $s = 2l$, nên $8l + 10l \le 500$. || For the largest $l$, use the smallest $s$: $s = 2l$, so $8l + 10l \le 500$.
+X $l \le 27.7\ldots$, vậy nhiều nhất là $27$. || $l \le 27.7\ldots$, so the most is $27$.
 K Thử với số nhỏ: có 3 hộp lớn thì cần ít nhất mấy hộp nhỏ? 6. Vậy $s \ge 2l$.
 
 V Có hai condition. Một là total weight.
@@ -71,12 +71,12 @@ V Nếu hai line không parallel thì sao? Chúng sẽ cắt nhau, và luôn có
 R Two half-planes miss each other only when their lines are parallel. || Hai nửa mặt phẳng chỉ tránh được nhau khi hai đường biên song song.
 ?sat 2 X
 Q $y > 3x + 4$ \n $y < kx + 1$ \n In the given system of inequalities, $k$ is a constant. If the system has no solution, what is the value of $k$?
-- $-3$ || Hai đường biên sẽ cắt nhau nên hệ có nghiệm.
+- $-3$ || Hai đường biên sẽ cắt nhau nên hệ có nghiệm. || The boundary lines would cross, so the system would have solutions.
 + $3$
-- $-\dfrac{1}{3}$ || Đây là điều kiện vuông góc. Hai đường vuông góc thì cắt nhau.
-- $4$ || Bạn lấy số hạng tự do. Hai đường biên có độ dốc 3 và 4 vẫn cắt nhau.
-X Nếu hai đường biên cắt nhau thì hai miền luôn chồng lên nhau ở một góc. Vậy muốn vô nghiệm, hai đường biên phải song song: $k = 3$.
-X Kiểm tra: phía trên $y = 3x + 4$ và phía dưới $y = 3x + 1$ không có điểm chung.
+- $-\dfrac{1}{3}$ || Đây là điều kiện vuông góc. Hai đường vuông góc thì cắt nhau. || This makes the lines perpendicular, and perpendicular lines cross.
+- $4$ || Bạn lấy số hạng tự do. Hai đường biên có độ dốc 3 và 4 vẫn cắt nhau. || You used the constant. Boundary lines with slopes 3 and 4 still cross.
+X Nếu hai đường biên cắt nhau thì hai miền luôn chồng lên nhau ở một góc. Vậy muốn vô nghiệm, hai đường biên phải song song: $k = 3$. || If the boundary lines cross, the two regions always overlap. For no solution, the lines must be parallel: $k = 3$.
+X Kiểm tra: phía trên $y = 3x + 4$ và phía dưới $y = 3x + 1$ không có điểm chung. || Check: the region above $y = 3x + 4$ and the region below $y = 3x + 1$ share no point.
 K Vẽ nhanh hai đường. Khi nào hai miền không thể gặp nhau?
 D Gõ hai bất phương trình với thanh trượt $k$, kéo tới khi không còn vùng chồng nhau.
 

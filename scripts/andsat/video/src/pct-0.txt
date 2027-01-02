@@ -1,0 +1,81 @@
+@id pct-0
+@sk PCT
+@sec M
+@lv 1000
+@t Percent of, tăng và giảm phần trăm
+@d Đổi phần trăm thành số thập phân rồi nhân, và tính phần trăm thay đổi.
+
+## Percent means out of one hundred
+M $35\% = \dfrac{35}{100} = 0.35$
+V Percent nghĩa là trên một trăm. Ba mươi lăm phần trăm là không phẩy ba lăm.
+E Percent of means multiply. || "Percent of" là phép nhân.
+M[a] $35\% \text{ of } 80 = 0.35 \times 80 = 28$
+> hl a y
+V Chữ of trong toán phần trăm là nhân. Ba mươi lăm phần trăm của tám mươi là hai mươi tám.
+? What is 5% of 60?
+- $30$ || Bạn nhân với 0.5, tức là 50%. || You multiplied by 0.5, which is 50%.
++ $3$ || Đúng: $0.05 \times 60 = 3$. || Correct: $0.05 \times 60 = 3$.
+- $12$ || Bạn lấy 60 chia 5. || You divided 60 by 5.
+
+V Năm phần trăm là không phẩy không năm. Thiếu một số không là sai gấp mười lần.
+
+## Up and down
+T
+Words | Multiply by
+20% more | $1.20$
+20% off | $0.80$
+V Giảm hai mươi phần trăm thì bạn còn trả tám mươi phần trăm. Nên nhân thẳng với không phẩy tám.
+E Twenty percent off means you pay eighty percent. || Giảm 20% nghĩa là trả 80%.
+V Một phép nhân là xong, khỏi tính phần giảm rồi trừ.
+?sat 1 E
+Q A jacket that regularly costs ¤75 is on sale for 20% off. What is the sale price of the jacket?
+- ¤15 || Đây là số tiền được giảm. || This is the discount, not the price.
+- ¤55 || Bạn trừ thẳng 20 đô. 20% không phải 20 đô. || You subtracted ¤20, but 20% is not ¤20.
+- ¤90 || Bạn tăng 20% thay vì giảm. || You raised the price by 20%.
++ ¤60
+X Giảm 20% thì trả 80%: $0.80 \times 75 = 60$. || With 20% off you pay 80%: $0.80 \times 75 = 60$.
+K Giảm 20% thì còn trả bao nhiêu phần trăm?
+
+M $0.80 \times 75 = 60$
+> ch A x
+V Mười lăm là tiền được giảm. Đề hỏi sale price, tức là giá sau khi giảm.
+> ch B x
+V B trừ hai mươi đô. Phần trăm với đô la là hai chuyện khác nhau.
+> ch C x
+> ch D g
+E You pay sixty dollars. || Bạn trả 60 đô.
+
+## Percent change
+M $\text{percent change} = \dfrac{\text{new} - \text{old}}{\text{old}} \times 100$
+V Kiểu thứ hai: cho số cũ, số mới, hỏi tăng hay giảm bao nhiêu phần trăm.
+V Lấy mới trừ cũ, rồi chia cho số cũ. Luôn là số cũ.
+E Divide by the old number, the one you started with. || Chia cho số cũ, số lúc ban đầu.
+?sat 2 M
+Q The number of members in a chess club increased from 40 to 50. By what percent did the number of members increase?
+- $10\%$ || 10 là số người tăng thêm, không phải phần trăm. || Ten is the number of new members, not the percent.
+- $20\%$ || Bạn chia cho 50. Phải chia cho số ban đầu, 40. || You divided by 50. Divide by the starting number, 40.
++ $25\%$
+- $80\%$ || Đây là 40 chia 50. || This is 40 divided by 50.
+X Tăng thêm $50 - 40 = 10$. || The increase is $50 - 40 = 10$.
+X $\dfrac{10}{40} = 0.25 = 25\%$. || Divide by the starting number: $\dfrac{10}{40} = 0.25 = 25\%$.
+K From 40: số ban đầu là 40.
+
+M $50 - 40 = 10$
+> ch A x
+V Tăng mười người, mà mười người thì chưa phải mười phần trăm.
+M $\dfrac{10}{40} = 0.25$
+> ch B x
+V B chia cho năm mươi, tức là chia cho số mới. Đây là trap có mặt trong gần như mọi câu kiểu này.
+> ch D x
+> ch C g
+E Ten out of forty is one fourth, twenty-five percent. || 10 trên 40 là một phần tư, 25%.
+C Chữ **from** đứng trước số **ban đầu**. Chia cho số đó.
+
+## Recap in English
+N **1.** "Percent of" means multiply.
+E One. Percent of means multiply. || "Percent of" là nhân.
+N **2.** 20% off: pay 80%.
+E Two. Twenty percent off means pay eighty percent. || Giảm 20% là trả 80%.
+N **3.** Divide by the old number.
+E Three. For percent change, divide by the old number. || Phần trăm thay đổi thì chia cho số cũ.
+V Lần sau đi mua đồ giảm giá, thử nhẩm bằng một phép nhân nhé, luyện đó.

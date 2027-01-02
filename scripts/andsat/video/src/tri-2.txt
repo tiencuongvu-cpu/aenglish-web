@@ -25,12 +25,12 @@ V Hypotenuse bằng một thì cạnh đối góc A chính là k.
 V Cạnh còn lại lấy Pythagorean theorem là ra.
 ?sat 1 X
 Q In triangle $ABC$, angle $C$ is a right angle and $\sin A = k$. Which expression is equal to $\tan B$?
-- $k$ || Đây là $\sin A$, cũng là $\cos B$.
-- $\sqrt{1 - k^2}$ || Đây là $\cos A$, cũng là $\sin B$.
-- $\dfrac{k}{\sqrt{1 - k^2}}$ || Đây là $\tan A$. Đề hỏi $\tan B$.
+- $k$ || Đây là $\sin A$, cũng là $\cos B$. || This is $\sin A$, and also $\cos B$.
+- $\sqrt{1 - k^2}$ || Đây là $\cos A$, cũng là $\sin B$. || This is $\cos A$, and also $\sin B$.
+- $\dfrac{k}{\sqrt{1 - k^2}}$ || Đây là $\tan A$. Đề hỏi $\tan B$. || This is $\tan A$. The question asks for $\tan B$.
 + $\dfrac{\sqrt{1 - k^2}}{k}$
-X Cho $AB = 1$: $BC = k$, $AC = \sqrt{1 - k^2}$.
-X $\tan B = \dfrac{\text{đối } B}{\text{kề } B} = \dfrac{AC}{BC} = \dfrac{\sqrt{1 - k^2}}{k}$.
+X Cho $AB = 1$: $BC = k$, $AC = \sqrt{1 - k^2}$. || Let $AB = 1$: $BC = k$ and $AC = \sqrt{1 - k^2}$.
+X $\tan B = \dfrac{\text{opposite}}{\text{adjacent}} = \dfrac{AC}{BC} = \dfrac{\sqrt{1 - k^2}}{k}$.
 K Đứng ở góc B mà nhìn: cạnh đối bây giờ là AC.
 
 G x=-1.5..10 y=-1.5..7.5 plain h=300 alt=Tam_giác_vuông_tại_C
@@ -65,12 +65,12 @@ V Tam giác đều cắt đôi ra là thành tam giác ba mươi, sáu mươi, c
 E The short side is x. The height is x times the square root of three. || Cạnh ngắn là x, chiều cao là x√3.
 ?sat 2 H
 Q The height of an equilateral triangle is 9 inches. What is the perimeter of the triangle, in inches?
-- $6\sqrt{3}$ || Đây là một cạnh, chưa nhân 3.
+- $6\sqrt{3}$ || Đây là một cạnh, chưa nhân 3. || This is one side. Multiply it by 3.
 + $18\sqrt{3}$
-- $27$ || Bạn lấy chiều cao làm cạnh.
-- $27\sqrt{3}$ || Bạn nhân 9 với $\sqrt{3}$ để ra cạnh, trong khi phải chia.
-X $x\sqrt{3} = 9$, nên $x = \dfrac{9}{\sqrt{3}} = 3\sqrt{3}$.
-X Cạnh: $2x = 6\sqrt{3}$. Chu vi: $18\sqrt{3}$.
+- $27$ || Bạn lấy chiều cao làm cạnh. || You used the height as the side.
+- $27\sqrt{3}$ || Bạn nhân 9 với $\sqrt{3}$ để ra cạnh, trong khi phải chia. || You multiplied 9 by $\sqrt{3}$ to get the side. Divide instead.
+X $x\sqrt{3} = 9$, nên $x = \dfrac{9}{\sqrt{3}} = 3\sqrt{3}$. || $x\sqrt{3} = 9$, so $x = \dfrac{9}{\sqrt{3}} = 3\sqrt{3}$.
+X Cạnh: $2x = 6\sqrt{3}$. Chu vi: $18\sqrt{3}$. || The side is $2x = 6\sqrt{3}$, and the perimeter is $18\sqrt{3}$.
 K Chiều cao là cạnh $x\sqrt{3}$, không phải cạnh huyền.
 
 G x=-7..7 y=-1.5..10.5 plain h=300 alt=Tam_giác_đều_có_đường_cao
@@ -96,11 +96,11 @@ M $\dfrac{17\pi}{6} - \dfrac{12\pi}{6} = \dfrac{5\pi}{6}$
 ?sat 3 X
 Q What is the value of $\cos\left(\dfrac{17\pi}{6}\right)$?
 + $-\dfrac{\sqrt{3}}{2}$
-- $-\dfrac{1}{2}$ || Bạn đổi chỗ sin và cos. $\dfrac{1}{2}$ là độ lớn của sin.
-- $\dfrac{1}{2}$ || Đây là $\sin\left(\dfrac{17\pi}{6}\right)$.
-- $\dfrac{\sqrt{3}}{2}$ || Đúng độ lớn nhưng sai dấu. Điểm nằm bên trái trục $y$.
-X $\dfrac{17\pi}{6} = 2\pi + \dfrac{5\pi}{6}$, nên cos bằng $\cos\dfrac{5\pi}{6}$.
-X Góc $\dfrac{5\pi}{6}$ cách trục $x$ âm một góc $\dfrac{\pi}{6}$, nên $\cos = -\dfrac{\sqrt{3}}{2}$.
+- $-\dfrac{1}{2}$ || Bạn đổi chỗ sin và cos. $\dfrac{1}{2}$ là độ lớn của sin. || You switched sine and cosine. The sine has size $\dfrac{1}{2}$.
+- $\dfrac{1}{2}$ || Đây là $\sin\left(\dfrac{17\pi}{6}\right)$. || This is $\sin\left(\dfrac{17\pi}{6}\right)$.
+- $\dfrac{\sqrt{3}}{2}$ || Đúng độ lớn nhưng sai dấu. Điểm nằm bên trái trục $y$. || The size is right, but the sign is wrong. The point is to the left of the y-axis.
+X $\dfrac{17\pi}{6} = 2\pi + \dfrac{5\pi}{6}$, nên cos bằng $\cos\dfrac{5\pi}{6}$. || $\dfrac{17\pi}{6} = 2\pi + \dfrac{5\pi}{6}$, so the cosine equals $\cos\dfrac{5\pi}{6}$.
+X Góc $\dfrac{5\pi}{6}$ cách trục $x$ âm một góc $\dfrac{\pi}{6}$, nên $\cos = -\dfrac{\sqrt{3}}{2}$. || The angle $\dfrac{5\pi}{6}$ is $\dfrac{\pi}{6}$ away from the negative x-axis, so $\cos = -\dfrac{\sqrt{3}}{2}$.
 K Trừ vòng, tìm góc với trục $x$, rồi xét dấu.
 
 G x=-1.6..1.6 y=-1.3..1.3 alt=Đường_tròn_đơn_vị_và_góc_5π/6
@@ -118,6 +118,43 @@ M $\cos 30^\circ = \dfrac{\sqrt{3}}{2}$
 > ch A g
 V Cos ba mươi độ là căn ba trên hai, thêm dấu âm là xong.
 C Trừ vòng, tìm **góc với trục x**, rồi mới xét **dấu**.
+
+## Make your own right angle
+G x=-2..12 y=-1.5..13.5 plain k=22 alt=Tam_giác_cân_và_đường_cao
+poly !t k bold | 0,0 10,0 5,12
+tx !A k mid | 5,12 | A | 0,-8
+tx !B k | 0,0 | B | -16,10
+tx !C k | 10,0 | C | 8,10
+ln h r dash | 5,0 5,12
+tx !b k mid | 5,0 | 10 | 0,24
+
+V Sine, cosine chỉ dùng trong tam giác vuông. Đề không có góc vuông thì mình tự tạo ra.
+> show h
+E Draw the height. Now there are two right triangles. || Kẻ đường cao: có ngay hai tam giác vuông.
+V Tam giác cân thì đường cao chia đôi cạnh đáy.
+M half of the base $= 5$
+M $\sin B = \dfrac{\text{height}}{AB}$
+?sat 4 X
+Q In triangle $ABC$, $AB = AC$ and $BC = 10$. The area of the triangle is $60$. What is the value of $\sin B$?
++ $\dfrac{12}{13}$
+- $\dfrac{5}{13}$ || Đây là $\cos B$. || This is $\cos B$.
+- $\dfrac{12}{5}$ || Đây là $\tan B$. Sin không bao giờ lớn hơn 1. || This is $\tan B$. Sine is never greater than 1.
+- $\dfrac{6}{\sqrt{61}}$ || Bạn quên $\dfrac{1}{2}$ trong công thức diện tích nên ra chiều cao 6. || You forgot the $\dfrac{1}{2}$ in the area formula, which gave a height of 6.
+X Chiều cao: $\dfrac{1}{2}(10)h = 60$, nên $h = 12$. || Height: $\dfrac{1}{2}(10)h = 60$, so $h = 12$.
+X Nửa đáy là 5, nên $AB = \sqrt{5^2 + 12^2} = 13$. || Half of the base is 5, so $AB = \sqrt{5^2 + 12^2} = 13$.
+X $\sin B = \dfrac{12}{13}$. || Opposite over hypotenuse: $\sin B = \dfrac{12}{13}$.
+K Kẻ đường cao từ A. Diện tích cho bạn chiều cao.
+
+V Từ diện tích tìm chiều cao trước.
+M $\dfrac{1}{2}(10)h = 60 \Rightarrow h = 12$
+> ch D x
+V Đáp án D là quên một phần hai.
+V Nửa cạnh đáy là năm. Năm với mười hai, hypotenuse là mười ba.
+M $\sin B = \dfrac{12}{13}$
+> ch B C x
+V Đáp án C lớn hơn một, nên loại ngay từ đầu cũng được. Sine không bao giờ vượt quá một.
+> ch A g
+E Opposite over hypotenuse. Twelve over thirteen. || Đối trên huyền: 12/13.
 
 ## Recap in English
 N **1.** No numbers? Make the hypotenuse 1.

@@ -1,0 +1,232 @@
+#WIC E
+P The best straw hats of Ecuador are made of leaves that have been split into threads as thin as hair. A weaver works on a single hat for months, mostly in the early morning, when the air is damp. In the dry heat of noon the threads become stiff and would ______ in the fingers. A finished hat can be rolled up, carried in a pocket, and shaken open again.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ snap
+- grow || Sợi lá đã cắt thì không mọc thêm.
+- float || Đoạn nói sợi bị cứng lại, không nói nó nhẹ đi hay bay lên.
+- shine || Sợi có bóng hay không thì cũng không buộc người thợ phải nghỉ buổi trưa.
+E Khô và cứng thì giòn, cầm vào là gãy → vì thế phải đan lúc không khí ẩm → "snap".
+#WIC E
+P A person who drinks through a straw does not pull the lemonade up. What she does is take away some of the air inside the straw. The air of the whole room, which is still pressing on the lemonade in the glass, then ______ it up into the empty space. On the moon, where there is no air outside, a straw would be useless.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ pushes
+- cools || Không khí trong phòng không làm nước chanh lạnh đi, và nhiệt độ không được nhắc tới.
+- spills || Nước đi lên trong ống, không đổ ra ngoài.
+- hides || Nước chanh vẫn thấy rõ trong cốc; không khí đè lên nó chứ không che nó.
+E Không khí "pressing on the lemonade" đè xuống mặt nước, nên đẩy nước lên ống → "pushes".
+#WIC M
+P A slot machine pays back a little at a time. A player who puts in a dollar may win thirty cents, and when she does, lights flash and bells ring, as they do for a real prize. She has lost seventy cents. Studies have found that her heart beats faster all the same, and that an hour later she remembers winning far more often than she did. The machine has learned to ______ a loss as a victory.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ disguise
+- repay || Máy trả lại ba mươi xu, nhưng "repay a loss as a victory" không nói được việc làm cho thua trông như thắng.
+- admit || Ngược: máy không để lộ là người chơi đã thua.
+- forgive || Không có lỗi nào để tha; đoạn nói về vẻ ngoài của lần thua.
+E Mất bảy mươi xu mà đèn nháy, chuông reo như trúng lớn → cái thua được khoác vỏ cái thắng → "disguise".
+#WIC M
+P People who were shown a photograph of a stranger for a tenth of a second were asked whether he could be trusted. Others were allowed to look for as long as they wished. The two groups gave nearly the same answers. All that the extra time did was to make people more ______ of a judgment that they had already made.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ certain
+- ashamed || Không có chi tiết nào về việc hối hận hay xấu hổ.
+- doubtful || Ngược: nhìn lâu hơn mà ý kiến không đổi thì không phải là nghi ngờ thêm.
+- unaware || Họ biết mình nghĩ gì, vì họ được hỏi và trả lời.
+E Nhìn lâu không đổi câu trả lời, chỉ đổi mức tin chắc vào điều đã nghĩ → "certain of a judgment".
+#WIC M
+P Haggis is made of the parts of a sheep that are left when the good meat has been sold, chopped up with oats and onions. It was once the food of people who could not afford to waste anything. Today it is carried into Scottish dining rooms on a silver dish, behind a man who plays the bagpipes. No dish has ever ______ so far without changing its recipe.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ risen
+- spread || Á quân: đi được xa tới nhiều nước thì hợp với "so far", nhưng đoạn nói từ bữa của người nghèo lên bàn tiệc, tức là đi LÊN.
+- fallen || Ngược: món ăn được coi trọng hơn trước, không phải kém đi.
+- varied || Câu nói rõ công thức không hề đổi, nên không thể nói món ăn đã biến tấu.
+E Từ thức ăn của người nghèo thành món bày đĩa bạc, có kèn đi trước → địa vị đi lên → "risen".
+#TSP M
+P The following text is from Willa Cather's 1912 novel Alexander's Bridge. Late one brilliant April afternoon Professor Lucius Wilson stood at the head of Chestnut Street, looking about him with the pleased air of a man of taste who does not very often get to Boston.
+Q Which choice best states the main purpose of the text?
++ To introduce a visitor who enjoys finding himself in a city that he rarely sees
+- To show that a professor has lost his way in a city that he used to know well || Ông nhìn quanh vì thích thú ("pleased air"), không phải vì lạc đường.
+- To explain why a professor has decided to leave his work and move to Boston || Ông chỉ là khách ít khi tới; không có ý định dọn nhà.
+- To contrast the pleasant weather of the city with the bad mood of a visitor || Cả thời tiết và tâm trạng đều tươi sáng.
+E "Pleased air" + "does not very often get to Boston": giới thiệu một vị khách đang thích thú.
+#TSP M
+P When the last video arcade in our town closed, the newspaper wrote that children would now be able to play at home for nothing. That was true. For a quarter, however, a boy used to get more than three minutes of a game. **He got six strangers standing behind him.** They groaned when he lost a ship, and they told him about the door on the fourth level, and some of them are his friends to this day.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It names something that the arcade offered and that playing at home does not.
+- It explains why the arcade in the town was no longer able to earn enough money. || Đoạn không nói vì sao tiệm đóng cửa; câu này nói điều hay của nó.
+- It complains that the arcade was so crowded that a boy could seldom get a turn. || Người đứng sau được kể là điều quý, không phải phiền toái.
+- It gives an example of the kind of game that boys in the town preferred to play. || "Six strangers" là người thật đứng xem, không phải trò chơi.
+E "More than three minutes of a game" rồi câu in đậm nói "more" là gì: những người lạ đứng xem, sau thành bạn.
+#CTC M
+P1 A friend who tells you how a film ends has stolen it from you. The makers worked for two years so that you would sit in the dark without knowing. There is only one first time, and it cannot be given back.
+P2 Students were given short stories to read, and some of them were told the ending in advance. They enjoyed the stories slightly more than the others did. This should not surprise us. A reader who knows who the thief is can watch him pour the tea. And people who love a story have always asked to hear it again.
+Q Based on the texts, how would the author of Text 2 most likely respond to the first sentence of Text 1?
++ By replying that knowing the end of a story can add to the pleasure of following it
+- By agreeing that a story can be enjoyed only by someone who does not know its end || Ngược: sinh viên biết trước lại thích hơn một chút.
+- By replying that most films have endings that anyone would be able to guess || Text 2 không nói kết phim dễ đoán.
+- By agreeing that people who love films ought not to talk about them to friends || Không có lời khuyên nào về việc nói chuyện phim.
+E Người biết trước "enjoyed the stories slightly more"; biết kẻ trộm là ai thì xem hắn rót trà càng thú → biết kết không làm mất vui.
+#CID E
+P On some dark nights the sea shines blue wherever it is touched. A wave breaks in light, and a swimmer leaves a glowing track. The light comes from living things that are too small to be seen one by one. Each gives a flash when the water around it is shaken. In a bay where nothing moves, the sea is black, although millions of them are there.
+Q According to the text, what causes the tiny living things to give light?
++ Movement of the water around them
+- The light of the moon on the waves || Đoạn nói "dark nights"; ánh trăng không được nhắc tới.
+- A great number of them in one place || Trong vịnh lặng có hàng triệu con mà biển vẫn đen.
+- The fear of being eaten by a swimmer || Người bơi chỉ làm nước động; không có chuyện ăn thịt hay sợ hãi.
+E "Each gives a flash when the water around it is shaken".
+#CID M
+P Caviar, the salted eggs of a large fish, was once so common in America that bars gave it away. Like peanuts today, it made people thirsty, and they bought more beer. The fish were caught by the thousand in the Delaware River and had nearly disappeared by 1900. Only then did caviar become a food for the rich. It had not become any better. There was less of it.
+Q Which choice best states the main idea of the text?
++ Caviar came to be thought of as a luxury because it had become rare, not because it had improved.
+- Caviar was given away in bars because most people in America did not like its salty taste. || Nó được cho để khách khát và mua thêm bia, không phải vì ai cũng chê.
+- Caviar became too expensive for bars because rich people had begun to ask for more of it. || Đảo nguyên nhân: cá hiếm đi trước, rồi mới thành món của người giàu.
+- Caviar lost its popularity in America after the fish had disappeared from the Delaware River. || Nó thành món sang, không phải bị bỏ quên.
+E "It had not become any better. There was less of it": hiếm nên thành sang.
+#COT M
+P "Anthem for Doomed Youth" is a poem by Wilfred Owen about soldiers who die in the First World War. A student claims that in the poem the noises of battle take the place of the prayers that would be said at a funeral.
+Q Which quotation from "Anthem for Doomed Youth" most effectively illustrates the claim?
++ "Only the stuttering rifles' rapid rattle / Can patter out their hasty orisons."
+- "And bugles calling for them from sad shires." || Kèn ở quê nhà gọi họ, không phải tiếng súng thay lời cầu nguyện.
+- "The pallor of girls' brows shall be their pall; / Their flowers the tenderness of patient minds" || Thay khăn phủ và hoa, không phải lời cầu nguyện, và không có tiếng trận đánh.
+- "And each slow dusk a drawing-down of blinds." || Nói về buổi chiều ở nhà, kéo rèm xuống để tang.
+E "Orisons" là lời cầu nguyện; "rifles' rapid rattle" là tiếng súng → súng đọc thay lời cầu nguyện.
+#COT M
+P Athletes say that it is bad luck to appear on the cover of a certain sports magazine, since those who do so often play worse in the following weeks. Some think that fame makes them nervous. Statistician Joon Park claims that the cover has nothing to do with it. Athletes are chosen for the cover just after an unusually good month, and after such a month most players go back to their ordinary level.
+Q Which finding, if true, would most directly support Park's claim?
++ Players who had had an equally good month but were not put on the cover played worse afterward by the same amount.
+- Players who had been on the cover twice played worse after the first time than they did after the second time. || Hợp với cách giải thích kia: lần đầu nổi tiếng thì hồi hộp hơn.
+- Players who were on the cover said that they had slept badly during the week in which the magazine was sold. || Ủng hộ ý cho rằng nổi tiếng làm họ lo lắng.
+- Players who were on the cover had on average played in more games that year than players who were not. || Số trận không cho biết vì sao sau đó họ chơi kém đi.
+E Cũng tháng hay như thế, không lên bìa mà vẫn sút y như vậy → bìa báo không phải nguyên nhân.
+#COQ M
+P A magazine sold two kinds of subscription: one for the website at 50 dollars a year, and one for the website and the printed magazine at 110 dollars. Most readers took the cheaper one. The owner then added a third offer, the printed magazine alone, also at 110 dollars. He did not expect anyone to want it. But next to it, he thought, the website and the printed magazine together for the same price would look like a present. The results showed that he was right: ______
+T Choices made by 100 new readers
+R Offer|Two offers|Three offers
+R Website only, $50|64|20
+R Printed magazine only, $110|not offered|0
+R Website and printed magazine, $110|36|80
+Q Which choice most effectively uses data from the table to complete the statement?
++ the number of readers who chose both for 110 dollars rose from 36 to 80, although nobody chose the new offer itself.
+- with three offers, 80 readers chose the website and the printed magazine, and 20 chose the website alone for 50 dollars. || Chỉ có kết quả SAU khi thêm, không so được với lúc trước.
+- with two offers, not quite twice as many readers chose the website alone as chose the website and the printed magazine. || Chỉ có kết quả TRƯỚC khi thêm gói thứ ba, nên không cho thấy gói ấy có tác dụng gì.
+- the number of readers who chose the website alone fell from 64 to 20 when a third offer was added to the other two. || Á quân: cho thấy có thay đổi, nhưng không nói họ chuyển sang gói nào, tức là chưa chứng minh gói 110 đô trông hời hơn.
+E Ông đoán: không ai mua gói mới (0), nhưng nó làm gói cả hai trông như món quà (36 lên 80).
+#INF M
+P A child who has been stung by a nettle is told to rub the place with a dock leaf, which usually grows close by. Chemists have found nothing in the leaf that could act on the sting. One teacher gave half of the children in such trouble a dock leaf and the other half a leaf of lettuce, and told them which was which. Both halves rubbed, and both felt better at once, while a child who did nothing went on crying. What helps, it seems, is ______
+Q Which choice most logically completes the text?
++ the rubbing and not the plant.
+- the juice that is in a dock leaf. || Các nhà hóa học không tìm thấy gì trong lá, và rau diếp cũng có tác dụng y như thế.
+- the belief that dock is a medicine. || Á quân: nghe hợp lý, nhưng trẻ dùng rau diếp BIẾT đó là rau diếp mà vẫn đỡ.
+- the cool air where nettles grow. || Đứa trẻ không làm gì cũng ở chỗ ấy mà vẫn khóc.
+E Hai nhóm khác nhau ở cái lá, giống nhau ở việc xoa; cả hai đều đỡ → thứ giúp là việc xoa.
+#INF M
+P In 1920 it became illegal to sell beer and wine in the United States. Thousands of bars closed. Some of the largest makers of beer turned to ice cream, for which they already had everything that was needed: cold rooms, trucks, and customers in every town. At the same time drugstores put in long counters at which a person could sit for an hour over a glass of something sweet. Americans, it seems, had not gone to bars only for the beer. They had also gone for ______
+Q Which choice most logically completes the text?
++ a place in which to spend time.
+- the low price of what was sold. || Giá cả không được nhắc tới ở cả quán bia lẫn quầy nước ngọt.
+- the chance to buy ice cream there. || Kem là thứ các hãng bia làm SAU khi có lệnh cấm.
+- the medicines that the owners sold. || Hiệu thuốc bán thuốc, quán bia thì không.
+E Không còn bia, người ta vẫn tới ngồi cả tiếng ở quầy nước ngọt → điều họ cần là chỗ để ngồi chơi.
+#BOU E
+P The word "milkshake" once meant a drink for grown men, made with whiskey and eggs and sold as a kind of ______ was only in the 1920s, when the electric blender was invented and ice cream was added, that it became the thick, cold drink that children ask for today.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ medicine. It
+- medicine, it || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- medicine it || Thiếu dấu thì hai câu đủ chạy liền vào nhau.
+- medicine; It || Sau dấu chấm phẩy không viết hoa chữ đầu của một từ thường.
+E Câu một kết thúc ở "a kind of medicine"; "It was only in the 1920s... that it became..." là câu đủ mới → dấu chấm.
+#BOU M
+P In the 1860s almost nobody in Boston used a toothpick from a box. Charles Forster, who had a machine that could make millions of ______ young men to eat in the best restaurants and to ask loudly for a toothpick when they had finished. Soon every restaurant in the city was buying them, and Forster was the only person who sold them.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ them, hired
+- them hired || Mệnh đề chen "who had a machine..." cần dấu phẩy thứ hai để đóng.
+- them; hired || Dấu chấm phẩy cắt chủ ngữ "Charles Forster" khỏi động từ "hired".
+- them, and hired || "and" làm câu mất động từ chính: bỏ mệnh đề chen thì còn "Charles Forster... and hired".
+E Câu trần: "Charles Forster hired young men to eat in the best restaurants". Mệnh đề chen mở bằng dấu phẩy thì đóng bằng dấu phẩy.
+#BOU M
+P A prisoner who is released early is said to be on parole, from the French word for "word." The term comes from war. A captured officer could once go home if he gave his word that he would not fight ______ his own side, if he broke his promise, was expected to send him back to the enemy.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ again, and
+- again and || Thiếu dấu phẩy trước "and" khi nó nối hai câu đủ.
+- again, || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- again and, || Dấu phẩy phải đứng trước "and", không phải sau nó.
+E "A captured officer could once go home..." và "his own side... was expected to send him back" là hai câu đủ → ", and".
+#BOU M
+P A roulette wheel has no memory. If the ball has fallen on red ten times in a row, the players around the table begin to put their money on ______ black must be due by now. But the chance of black on the next turn is exactly what it was on the first one, and the owner of the casino, who knows this, is glad to let them wait.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ black, for they believe that
+- black, they believe that || Hai câu đủ "the players... begin to put" và "they believe" không nối được chỉ bằng dấu phẩy.
+- black they believe that || Thiếu dấu và thiếu liên từ thì hai câu đủ chạy liền vào nhau.
+- black; for believing that || Sau dấu chấm phẩy phải là câu đủ, mà "for believing that..." không có chủ ngữ và động từ chính.
+E "For" ở đây là liên từ nghĩa là "vì", nối hai câu đủ, trước nó có dấu phẩy → "black, for they believe that".
+#FSS E
+P At a barn dance, nobody has to know the steps. A man with a loud voice stands beside the fiddler and ______ out what the dancers must do next, a moment before they do it. Strangers take hands, turn around, and pass on to other strangers, and after an hour everyone in the room has danced with everyone else.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ calls
+- call || Chủ ngữ là "A man" (số ít), không phải "the dancers".
+- calling || Cần một động từ đã chia để nối với "stands" bằng "and".
+- called || Quá khứ không hợp với "stands", "take", "turn".
+E "A man... stands... and calls out...": hai động từ hiện tại, số ít, song song → "calls".
+#FSS M
+P Marmalade is made from oranges that nobody would want to eat. The bitter oranges of Seville, whose trees line the streets of the city and drop their fruit on the sidewalks every winter, ______ almost entirely to Britain, where they are boiled with sugar for breakfast. Few people in Seville have ever tasted the result.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ are sent
+- is sent || Chủ ngữ là "oranges" (số nhiều), không phải "the city" hay "fruit".
+- being sent || Câu sẽ không có động từ chính được chia.
+- sending || Cam không gửi gì đi; và câu vẫn thiếu động từ đã chia.
+E Bỏ mệnh đề "whose trees line the streets...": "The bitter oranges of Seville are sent almost entirely to Britain" → số nhiều, bị động.
+#FSS M
+P A canteen that is carried across a desert is usually covered with thick cloth, and an old hand keeps the cloth wet. This looks like a waste of water. But the water in the cloth dries in the hot wind, and as it does so it takes heat from the metal underneath. ______ by this simple means, the drink inside stays cooler than the air for hours.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ Protected
+- Protects || Động từ đã chia không mở được một cụm bổ nghĩa; câu đã có động từ chính "stays".
+- To protect || Nguyên thể chỉ mục đích, không hợp với "by this simple means, the drink... stays cooler".
+- It is protected || Thành câu đủ thứ nhất, rồi nối với "the drink inside stays" chỉ bằng dấu phẩy.
+E Cụm mở đầu tả "the drink inside": nó được bảo vệ → phân từ bị động "Protected".
+#TRA M
+P For religious Jews, the day of rest begins on Friday evening, and from then until Saturday night no work may be done, not even the lighting of a lamp. An outsider may think of this as a day full of rules. Those who keep it describe something different. No one can telephone them, and nothing can be bought. ______ it is the one day of the week on which nobody can ask them for anything.
+Q Which choice completes the text with the most logical transition?
++ In other words,
+- Nonetheless, || Câu sau không trái với "no one can telephone them"; nó nói lại ý ấy.
+- Beforehand, || Không có việc gì xảy ra trước ngày nghỉ được kể.
+- In addition, || Câu sau không thêm một điều mới; nó gộp các điều vừa nói.
+E Không ai gọi được, không mua được gì → nói cách khác: ngày duy nhất không ai đòi hỏi gì ở họ → "In other words".
+#TRA M
+P Doctors long advised people with an upset stomach to drink ginger ale. Ginger does seem to help a little. Many of the ginger ales that are sold today, however, contain no ginger at all, only a flavor made in a factory and a good deal of sugar, which can make matters worse. ______ patients often report that a glass of it has made them feel better, perhaps because it is what their mothers gave them.
+Q Which choice completes the text with the most logical transition?
++ Even so,
+- As a result, || Ngược: không có gừng và nhiều đường thì không khiến người bệnh khỏe hơn.
+- That is, || Câu sau không diễn đạt lại câu trước.
+- Similarly, || Câu sau kể điều trái với điều ta chờ đợi, không giống.
+E Không có gừng, lại nhiều đường; dẫu vậy người bệnh vẫn thấy đỡ → "Even so".
+#TRA M
+P The posters that offered a reward for an outlaw in the American West hardly ever carried his picture. Printing a photograph was slow and expensive. ______ the sheriff described the man as well as he could, by his height, his hair, and the finger that he had lost, and trusted that there were not two of him.
+Q Which choice completes the text with the most logical transition?
++ Instead,
+- Likewise, || Tả bằng lời không giống in ảnh; nó thay cho việc in ảnh.
+- In particular, || Câu sau không nêu chi tiết của việc in ảnh tốn kém.
+- Eventually, || Không có chuyện sau một thời gian; đây là cách làm ngay lúc ấy.
+E Không in ảnh được, thay vào đó ông tả bằng lời → "Instead".
+#SYN M
+N Before 1950, most of the metal lunch boxes that children carried were plain, and they lasted for many years.
+N Parents seldom had a reason to buy a second one.
+N In 1950 a company in Nashville put a picture of a television cowboy on its lunch boxes.
+N It sold 600,000 of them in the first year.
+N New television heroes appeared every season.
+N Plastic lunch boxes took the place of metal ones in the 1980s.
+Q The student wants to explain why pictures gave parents a reason to buy a second lunch box. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A plain metal lunch box lasted for years, but once the boxes showed television heroes, who changed every season, there was a reason to buy another.
+- In 1950 a company in Nashville put a picture of a television cowboy on its lunch boxes, and it sold 600,000 of them in the first year after it had done so. || Á quân: cho thấy bán chạy, nhưng không giải thích BẰNG CÁCH NÀO hình vẽ làm người ta mua thêm.
+- Parents seldom had a reason to buy a second lunch box for a child until 1950, since the plain ones that they bought were made of metal. || Nói vì sao trước kia ít mua, không nói hình vẽ đã thay đổi điều đó ra sao.
+- Metal lunch boxes, which had lasted for many years, were replaced in the 1980s by plastic ones, some of which also had pictures on them. || Nói về chất liệu, và ghi chú không nói hộp nhựa có hình.
+E "How": hộp cũ bền nên không cần mua lại; hình nhân vật đổi theo mùa phim → có lý do mua cái mới.
+#SYN M
+N Ikebana is the Japanese art of arranging flowers.
+N Western arrangements usually fill a vase with many flowers.
+N An ikebana arrangement may have only three stems.
+N The empty space between the stems is considered part of the work.
+N The stems often stand on a heavy metal plate that is covered with sharp points.
+N Ikebana began more than five hundred years ago with flowers that were offered in temples.
+Q The student wants to emphasize a difference between ikebana and Western flower arranging. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Whereas a Western arrangement usually fills a vase with many flowers, ikebana may use only three stems and treats the space between them as part of the work.
+- Ikebana, the Japanese art of arranging flowers, began more than five hundred years ago, when flowers were offered in temples, and is still practiced today. || Nói về lịch sử, không so với cách cắm hoa phương Tây.
+- In ikebana, the empty space between the stems is considered part of the work, and the stems often stand on a metal plate that is covered with sharp points. || Á quân: có điểm đặc biệt của ikebana, nhưng không nhắc tới bên phương Tây nên chưa thành so sánh.
+- Both Western arrangements and ikebana make use of flowers, although the stems in an ikebana arrangement may stand on a plate and not in a vase. || Mở bằng điểm GIỐNG, và ghi chú không nói ikebana không dùng bình.
+E "Difference" cần hai bên: phương Tây đầy hoa, ikebana ba cành và coi trọng khoảng trống. "Whereas" nối hai bên.

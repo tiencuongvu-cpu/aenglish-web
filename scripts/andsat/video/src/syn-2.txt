@@ -16,11 +16,11 @@ N Both bridges were designed by engineer Clara Whitmore.
 N The Arden Footbridge is made of steel.
 N The Tolland Footbridge is made of wood.
 Q The student wants to emphasize a similarity between the two bridges while acknowledging a difference between them. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-- The Arden Footbridge opened in 1902 and is 40 meters long, whereas the Tolland Footbridge opened in 1911 and is 65 meters long. || Chỉ có điểm khác, không có điểm giống.
-- Engineer Clara Whitmore designed both the Arden Footbridge and the Tolland Footbridge. || Chỉ có điểm giống, không có điểm khác.
-- The Tolland Footbridge, which was designed by Clara Whitmore and opened in 1911, is made of wood. || Chỉ nói về một cây cầu.
+- The Arden Footbridge opened in 1902 and is 40 meters long, whereas the Tolland Footbridge opened in 1911 and is 65 meters long. || Chỉ có điểm khác, không có điểm giống. || It gives only differences and no similarity.
+- Engineer Clara Whitmore designed both the Arden Footbridge and the Tolland Footbridge. || Chỉ có điểm giống, không có điểm khác. || It gives only the similarity and no difference.
+- The Tolland Footbridge, which was designed by Clara Whitmore and opened in 1911, is made of wood. || Chỉ nói về một cây cầu. || It is about only one bridge.
 + Though one is made of steel and the other of wood, the Arden and Tolland footbridges were both designed by engineer Clara Whitmore.
-X Cần đủ hai việc: điểm giống (cùng do Clara Whitmore thiết kế) được nhấn mạnh, và điểm khác (thép, gỗ) được nhắc tới.
+X Cần đủ hai việc: điểm giống (cùng do Clara Whitmore thiết kế) được nhấn mạnh, và điểm khác (thép, gỗ) được nhắc tới. || Two jobs: stress the similarity (both designed by Clara Whitmore) and mention the difference (steel and wood).
 K Gạch hai ô giống và khác ra nháp, rồi tích cho từng đáp án.
 
 V Kẻ hai ô ra nháp, một ô giống nhau, một ô khác nhau. Rồi chấm từng đáp án.
@@ -43,11 +43,11 @@ N In a 2017 study, bumblebees learned to move a ball to a target after watching 
 N In a 2024 study, bumblebees learned to open a two-step puzzle box from trained bees.
 N Each task was one that bees do not perform in nature.
 Q The student wants to make a generalization about what the studies show. Which choice most effectively uses relevant information from the notes to accomplish this goal?
-- In a 2024 study, bumblebees learned to open a two-step puzzle box from bees that had been trained to open it. || Chỉ là một nghiên cứu, không phải nhận định chung.
+- In a 2024 study, bumblebees learned to open a two-step puzzle box from bees that had been trained to open it. || Chỉ là một nghiên cứu, không phải nhận định chung. || This is one study, not a general statement.
 + Several studies suggest that bumblebees can learn unfamiliar tasks from other bees.
-- Researchers studied bumblebees in 2016, 2017, and 2024, using a string, a ball, and a puzzle box. || Kể đủ ba nghiên cứu nhưng không nói chúng cho thấy điều gì. Đây là đáp án dễ nhầm nhất.
-- Bumblebees that watched another bee learned to move a ball to a target, a task that bees do not perform in nature. || Vẫn chỉ là một nghiên cứu, dù có thêm chi tiết chung.
-X Nhận định chung phải đúng cho cả ba nghiên cứu và nói được kết quả: ong nghệ học được việc lạ từ những con ong khác.
+- Researchers studied bumblebees in 2016, 2017, and 2024, using a string, a ball, and a puzzle box. || Kể đủ ba nghiên cứu nhưng không nói chúng cho thấy điều gì. Đây là đáp án dễ nhầm nhất. || It lists all three studies but never says what they show. This is the choice most easily mistaken for the answer.
+- Bumblebees that watched another bee learned to move a ball to a target, a task that bees do not perform in nature. || Vẫn chỉ là một nghiên cứu, dù có thêm chi tiết chung. || This is still only one study, with an added detail.
+X Nhận định chung phải đúng cho cả ba nghiên cứu và nói được kết quả: ong nghệ học được việc lạ từ những con ong khác. || A general statement must fit all three studies and give the result: bumblebees can learn unusual tasks from other bees.
 K Đáp án có tên một năm hoặc một đồ vật cụ thể thì thường không phải nhận định chung.
 
 > ch A D x
@@ -59,6 +59,33 @@ E But it is only a list. It never says what the studies show. || Nhưng nó ch�
 E Choice B covers all three, and it states the result. || Đáp án B bao cả ba, và nêu được kết quả.
 V Chữ several studies suggest là giọng rất quen của một generalization.
 C **Danh sách** không phải **nhận định**. Nhận định phải nói ra **kết quả chung**.
+
+## The audience already knows
+V Kiểu thứ ba: đề nói người đọc đã biết gì rồi. Khi đó, giải thích lại thứ họ đã biết là sai.
+L familiar with X → do **not** explain X
+L unfamiliar with X → explain X
+E One small word, familiar, can remove two choices. || Chỉ một chữ familiar có thể loại hai đáp án.
+?sat 3 X
+N Cyanotype is a photographic process that uses iron salts and sunlight.
+N It produces blue images.
+N Anna Atkins (1799–1871) was an English botanist.
+N In 1843, she began publishing a book of cyanotypes of algae.
+N It is widely considered the first book illustrated with photographs.
+Q The student wants to emphasize the historical significance of Atkins's book to an audience already familiar with cyanotype. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Anna Atkins's book of algae cyanotypes, which she began publishing in 1843, is widely considered the first book illustrated with photographs.
+- Anna Atkins made her book with cyanotype, a photographic process that uses iron salts and sunlight to produce blue images. || Giải thích cyanotype cho người đã biết, và không nói vì sao quyển sách quan trọng. || It explains cyanotype to readers who already know it and never says why the book matters.
+- In 1843, the English botanist Anna Atkins began publishing a book of cyanotypes of algae. || Đúng, nhưng không có ý nghĩa lịch sử nào. || True, but it says nothing about historical significance.
+- Widely considered the first of its kind, Atkins's book used cyanotype, a process in which iron salts and sunlight produce blue images. || Có ý "first", nhưng không nói first về cái gì, và vẫn giải thích cyanotype. || It says "first" without saying first of what, and it still explains cyanotype.
+X Hai điều kiện: nêu ý nghĩa lịch sử (the first book illustrated with photographs) và không giải thích lại cyanotype. Chỉ A đạt cả hai. || There are two conditions: state the historical significance (the first book illustrated with photographs) and do not explain cyanotype again. Only A meets both.
+K Gạch chân: historical significance và already familiar.
+
+E Condition one, historical significance. Condition two, they already know cyanotype. || Hai điều kiện: ý nghĩa lịch sử, và người đọc đã biết cyanotype.
+V Ý nghĩa lịch sử nằm ở ghi chú cuối: quyển sách đầu tiên có minh họa bằng ảnh chụp.
+> ch B D x
+V Đáp án B với D đều giải thích lại quy trình. D khó ở chỗ có chữ first, nhưng first of its kind là loại gì thì không nói.
+> ch C x
+V Đáp án C toàn là thông tin đúng, mà thiếu hẳn điều kiện một.
+> ch A g
 
 ## Recap in English
 N **1.** Count the jobs in the goal.

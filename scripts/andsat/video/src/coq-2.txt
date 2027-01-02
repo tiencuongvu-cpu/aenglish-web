@@ -20,11 +20,11 @@ R Under 5 km | 120 | 210
 R 5 to 20 km | 90 | 96
 R Over 20 km | 60 | 62
 Q Which choice best describes data from the table that support the director's claim?
-- In May, more visitors came from under 5 km away than from the other two distances combined. || Đúng ($210 > 158$), nhưng chỉ nói về tháng 5, không cho thấy mức tăng.
-- The average number of visitors from 5 to 20 km away rose from 90 to 96 per day. || Có tăng, nhưng đây không phải nhóm ở gần.
-- In March, the museum already had twice as many visitors from under 5 km away as from over 20 km away. || Đúng, nhưng đó là trước khi miễn phí.
+- In May, more visitors came from under 5 km away than from the other two distances combined. || Đúng ($210 > 158$), nhưng chỉ nói về tháng 5, không cho thấy mức tăng. || True ($210 > 158$), but it describes only May and shows no increase.
+- The average number of visitors from 5 to 20 km away rose from 90 to 96 per day. || Có tăng, nhưng đây không phải nhóm ở gần. || This is an increase, but not among people who live nearby.
+- In March, the museum already had twice as many visitors from under 5 km away as from over 20 km away. || Đúng, nhưng đó là trước khi miễn phí. || True, but that was before the museum became free.
 + Visitors from under 5 km away rose from 120 to 210 per day, while visitors from the two other groups together rose by only 8.
-X Claim có hai nửa: tổng số khách tăng, và gần như toàn bộ mức tăng đến từ người ở gần. Nhóm gần tăng 90, hai nhóm kia tăng $6 + 2 = 8$.
+X Claim có hai nửa: tổng số khách tăng, và gần như toàn bộ mức tăng đến từ người ở gần. Nhóm gần tăng 90, hai nhóm kia tăng $6 + 2 = 8$. || The claim has two halves: total visitors rose, and nearly all of the rise came from people living nearby. The nearest group rose by 90, and the other two by only $6 + 2 = 8$.
 K "Increase" là một sự thay đổi, nên cần cả tháng 3 lẫn tháng 5.
 
 > hl a y
@@ -50,11 +50,11 @@ R Soil | No fertilizer | Fertilizer
 R Wet | 20 | 31
 R Dry | 12 | 13
 Q Which choice best describes data from the table that support the team's conclusion?
-- The tallest plants, which averaged 31 cm, received both water and fertilizer. || Đúng, nhưng có thể chỉ vì nước. Chưa tách được tác dụng của phân bón.
+- The tallest plants, which averaged 31 cm, received both water and fertilizer. || Đúng, nhưng có thể chỉ vì nước. Chưa tách được tác dụng của phân bón. || True, but water alone could explain it. The effect of fertilizer is not separated.
 + Fertilizer was linked to an 11 cm difference in average height in wet soil but only a 1 cm difference in dry soil.
-- Plants in wet soil were taller on average than plants in dry soil, both with and without fertilizer. || Đúng, nhưng đây là tác dụng của nước.
-- In dry soil, plants that received fertilizer averaged 13 cm, compared with 12 cm for plants that did not. || Mới có nửa đất khô, chưa so với đất ướt.
-X Cần so hai khoảng chênh: đất ướt $31 - 20 = 11$, đất khô $13 - 12 = 1$.
+- Plants in wet soil were taller on average than plants in dry soil, both with and without fertilizer. || Đúng, nhưng đây là tác dụng của nước. || True, but this is the effect of water.
+- In dry soil, plants that received fertilizer averaged 13 cm, compared with 12 cm for plants that did not. || Mới có nửa đất khô, chưa so với đất ướt. || This covers only dry soil and makes no comparison with wet soil.
+X Cần so hai khoảng chênh: đất ướt $31 - 20 = 11$, đất khô $13 - 12 = 1$. || Compare the two gaps: $31 - 20 = 11$ in wet soil and $13 - 12 = 1$ in dry soil.
 K Tác dụng là một hiệu số. Claim này cần hai hiệu số.
 
 > hl a y
@@ -67,6 +67,39 @@ V Đáp án A nghe rất thuyết phục, nhưng biết đâu cây cao chỉ nh�
 > ch B g
 V Đáp án B dùng cả bốn con số trong bảng, gom lại thành hai mức chênh.
 C Claim có chữ **more than** hay **depends on**: đáp án phải **so hai mức chênh**.
+
+## Compare the change, not the size
+V Kiểu thứ ba: claim nói về mức thay đổi, còn đáp án bẫy thì nói về con số lớn nhất.
+N biggest number ≠ biggest **growth**
+E Look for words like grew, gained, or fell by. || Tìm các chữ như grew, gained, fell by.
+V Gặp những chữ đó thì phải làm phép trừ hoặc phép chia, không đọc thẳng số trong bảng được.
+?sat 3 X
+T Visitors to four museums (thousands)
+R Museum | 2015 | 2020
+R Harbor | 300 | 330
+R Glass | 40 | 80
+R Rail | 120 | 165
+R Folk | 90 | 85
+P A tourism officer claims that between 2015 and 2020, {a:the museum with the fewest visitors at the start grew the fastest relative to its original size, even though another museum gained more visitors in total.}
+Q Which choice best describes data from the table that support the officer's claim?
+- The Harbor Museum had the most visitors in both 2015 and 2020. || Đúng theo bảng, nhưng claim nói về mức tăng, không nói về số lớn nhất. || True, but the claim is about growth, not about the largest totals.
+- The Glass Museum doubled its visitors, from 40,000 to 80,000, while the number of visitors to the Folk Museum fell. || Nửa đầu đúng, nhưng thiếu vế một bảo tàng khác tăng nhiều hơn về tổng số. || The first half fits, but it leaves out the museum that gained more visitors in total.
++ The Glass Museum doubled its visitors, from 40,000 to 80,000, while the Rail Museum gained 45,000 visitors.
+- The Rail Museum gained 45,000 visitors, more than any other museum did. || Chỉ có vế sau của claim. || This supports only the second half of the claim.
+X Glass có ít khách nhất năm 2015 và tăng gấp đôi (tăng 100%). Rail tăng 45 nghìn, nhiều hơn mức 40 nghìn của Glass. Claim có hai vế nên cần cả hai dữ kiện. || Glass had the fewest visitors in 2015 and doubled (up 100%). Rail gained 45,000, more than Glass's 40,000. The claim has two parts, so both facts are needed.
+K Claim có chữ even though. Vậy cần mấy dữ kiện?
+
+> hl a y
+V Trong claim có chữ even though, nên nó có hai vế. Vế một: bảo tàng nhỏ nhất tăng nhanh nhất theo tỉ lệ. Vế hai: có một bảo tàng khác tăng nhiều khách hơn.
+V Glass từ bốn mươi lên tám mươi, gấp đôi. Rail thêm bốn mươi lăm nghìn khách.
+E Forty-five is more than forty. || 45 lớn hơn 40.
+> ch A x
+> ch D x
+V Đáp án D chỉ có vế hai.
+> ch B y
+V Đáp án B là á quân: có Glass, nhưng ghép với Folk, mà Folk thì giảm. Không có chỗ nào cho vế hai.
+> ch B x
+> ch C g
 
 ## Recap in English
 N **1.** All four may be true.

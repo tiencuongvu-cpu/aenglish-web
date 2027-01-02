@@ -1,0 +1,105 @@
+@id ang-0
+@sk ANG
+@sec M
+@lv 1000
+@t Góc, hai đường song song và tam giác
+@d Góc đối đỉnh, góc kề bù, tổng ba góc và tam giác đồng dạng.
+
+## Angles on a line
+G x=-5..5 y=-2.5..3 plain k=32 alt=Hai_đường_thẳng_cắt_nhau
+ln !a k | -4.5,0 4.5,0
+ln !b k | -2.4,-2.4 2.9,2.9
+tx !p b | 0,0 | 45° | 40,-10
+tx q r mid | 0,0 | x° | -28,-14
+tx r g | 0,0 | y° | -68,26
+
+V Hai đường thẳng cắt nhau tạo ra bốn góc. Biết một góc là biết hết.
+E Angles on a straight line add up to one hundred eighty degrees. || Các góc trên một đường thẳng cộng lại bằng 180 độ.
+> show q
+M $x = 180 - 45 = 135$
+V Góc x với góc bốn mươi lăm nằm trên một đường thẳng, nên x bằng một trăm ba mươi lăm.
+> show r
+E Opposite angles are equal. || Hai góc đối đỉnh bằng nhau.
+M $y = 45$
+V Góc y đối diện với góc bốn mươi lăm qua giao điểm, nên bằng luôn. Tiếng Anh gọi là vertical angles.
+
+## Parallel lines
+G x=-5..5 y=-2.5..3.5 plain k=32 alt=Hai_đường_song_song_và_một_cát_tuyến
+ln !a k | -4.5,2 4.5,2
+ln !b k | -4.5,-1 4.5,-1
+ln !t k | -2.5,-2.5 3.5,3.5
+tx !p b | 2,2 | 45° | 24,-8
+tx q r | -1,-1 | ? | 26,-8
+
+V Parallel lines là hai đường song song. Một đường thứ ba cắt qua cả hai.
+V Lúc này chỉ có hai cỡ góc: cỡ nhỏ và cỡ lớn. Góc nhỏ nào cũng bằng nhau, góc lớn nào cũng bằng nhau.
+> show q
+? What is the measure of the angle marked "?"
++ $45^\circ$ || Đúng: cùng vị trí ở hai đường song song thì bằng nhau. || Correct: angles in the same position on parallel lines are equal.
+- $135^\circ$ || Đây là góc lớn, còn góc được đánh dấu là góc nhỏ. || That is the large angle. The marked angle is a small one.
+- $90^\circ$ || Hai đường không vuông góc với nhau. || The lines are not perpendicular.
+
+R One small, one large: together one hundred eighty. || Một góc nhỏ cộng một góc lớn bằng 180 độ.
+
+## Three angles in a triangle
+M $a + b + c = 180$
+V Tam giác nào cũng vậy: ba góc cộng lại bằng một trăm tám mươi độ.
+V Nếu là isosceles triangle, tức là tam giác cân, thì có hai cạnh bằng nhau và hai góc đáy bằng nhau.
+?sat 1 E
+Q In triangle $ABC$, the measure of angle $A$ is $40^\circ$ and the measure of angle $B$ is $65^\circ$. What is the measure of angle $C$?
+- $105^\circ$ || Đây là tổng của hai góc đã cho. || This is the sum of the two given angles.
+- $25^\circ$ || Đây là hiệu của hai góc. || This is the difference of the two angles.
++ $75^\circ$
+- $255^\circ$ || Bạn lấy tổng ba góc là 360. Đó là tứ giác. || You used 360 as the total. That is for a four-sided figure.
+X $40 + 65 = 105$. || Add the known angles: $40 + 65 = 105$.
+X $180 - 105 = 75$. || Subtract from 180: $180 - 105 = 75$.
+K Ba góc cộng lại bằng bao nhiêu?
+
+M $40 + 65 = 105$
+> ch A y
+V Chưa xong. Còn phải lấy một trăm tám mươi trừ đi.
+M $180 - 105 = 75$
+> ch A B D x
+> ch C g
+
+## Same shape, different size
+G x=-1..14 y=-1.5..6 plain k=24 alt=Hai_tam_giác_đồng_dạng
+poly !s b bold | 0,0 4,0 0,3
+poly !t r bold | 6,0 13,0 6,5.25
+tx !a b mid | 2,0 | 4 | 0,22
+tx !b b | 0,1.5 | 3 | -16,4
+tx !c r mid | 9.5,0 | 12 | 0,22
+tx !d r | 6,2.6 | ? | -18,4
+
+V Similar triangles là tam giác đồng dạng: cùng hình, khác cỡ. Góc bằng nhau, còn cạnh thì nhân cùng một số.
+E Four times three is twelve. So every side is three times as long. || 4 nhân 3 là 12, nên cạnh nào cũng dài gấp 3.
+M $3 \times 3 = 9$
+V Cạnh bốn thành mười hai là nhân ba. Vậy cạnh ba thành chín.
+R Match the sides, then find the multiplier. || Ghép đúng cạnh tương ứng, rồi tìm số nhân.
+?sat 2 M
+Q Triangle $PQR$ is similar to triangle $XYZ$, where $P$, $Q$, and $R$ correspond to $X$, $Y$, and $Z$, respectively. If $PQ = 6$, $QR = 10$, and $XY = 15$, what is the length of $YZ$?
++ $25$
+- $19$ || Bạn cộng thêm 9 vì 6 thành 15. Đồng dạng thì nhân. || You added 9 because 6 became 15. Similar figures use multiplication.
+- $9$ || Bạn ghép $XY$ với $QR$. Phải ghép $XY$ với $PQ$. || You matched $XY$ with $QR$. It corresponds to $PQ$.
+- $4$ || Bạn chia cho 2.5 thay vì nhân. || You divided by 2.5 instead of multiplying.
+X $PQ$ tương ứng với $XY$: số nhân là $15 \div 6 = 2.5$. || $PQ$ corresponds to $XY$, so the multiplier is $15 \div 6 = 2.5$.
+X $QR$ tương ứng với $YZ$: $10 \times 2.5 = 25$. || $QR$ corresponds to $YZ$: $10 \times 2.5 = 25$.
+K P với X, Q với Y, R với Z.
+
+V Thứ tự chữ cái cho biết cạnh nào đi với cạnh nào: P Q đi với X Y, Q R đi với Y Z.
+M $15 \div 6 = 2.5$
+M $10 \times 2.5 = 25$
+> ch B x
+V B là cộng chín. Đồng dạng thì nhân, không cộng.
+> ch C D x
+> ch A g
+E The second triangle is two and a half times as large. || Tam giác thứ hai lớn gấp 2.5 lần.
+
+## Recap in English
+N **1.** A straight line: 180. A triangle: 180.
+E One. A straight line is one hundred eighty degrees, and so is a triangle. || Đường thẳng 180 độ, tam giác cũng 180 độ.
+N **2.** Parallel lines make only two sizes of angle.
+E Two. Parallel lines make only two sizes of angle. || Hai đường song song chỉ tạo hai cỡ góc.
+N **3.** Similar: multiply, do not add.
+E Three. For similar triangles, multiply. Do not add. || Đồng dạng thì nhân, không cộng.
+V Hình trên đề thi có thể không vẽ đúng tỉ lệ, nên tính chứ đừng đo bằng mắt nhé.

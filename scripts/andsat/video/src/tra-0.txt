@@ -1,0 +1,89 @@
+@id tra-0
+@sk TRA
+@sec R
+@lv 1000
+@t Bốn nhóm từ nối phải thuộc
+@d However, therefore, for example, in addition và cách chọn bằng quan hệ.
+
+## Four jobs
+T
+Job | Words
+opposite | however, but
+result | therefore, as a result
+example | for example, for instance
+one more idea | in addition, also
+V Transition là từ nối giữa hai câu. Bài này chỉ cần bốn nhóm, thuộc bốn nhóm là làm được phần lớn câu dễ.
+V Opposite: trái ngược. Result: kết quả. Example: ví dụ. One more idea: thêm một ý nữa.
+E However, for the opposite. Therefore, for a result. || However cho ý trái ngược. Therefore cho kết quả.
+E For example, for an example. In addition, for one more idea. || For example cho ví dụ. In addition cho một ý nữa.
+R Each transition has one job. || Mỗi từ nối có một việc.
+
+## Ask before you choose
+P {a:It rained all night.} ______ {b:the river rose by a meter.}
+V Cách làm là che đáp án, đọc hai câu, rồi hỏi: câu sau là gì của câu trước?
+> hl a b
+> hl b y
+? How does the second sentence relate to the first?
+- It is the opposite. || Mưa rồi nước dâng thì không trái ngược gì. || Rain and a rising river are not opposites.
++ It is a result. || Đúng: mưa cả đêm nên nước sông dâng. || Correct: the rain made the river rise.
+- It is an example. || Nước dâng không phải một ví dụ của mưa. || A rising river is not an example of rain.
+
+V Vậy mình chọn therefore hoặc as a result.
+V Giờ đổi câu sau thành: con sông vẫn cạn khô. Trái với điều mình chờ, vậy phải dùng however.
+?sat 1 E
+P {a:Most owls hunt at night, when their sharp hearing helps them find mice.} ______ {b:the burrowing owl is often awake during the day and hunts insects in full sunlight.}
+Q Which choice completes the text with the most logical transition?
+- Therefore, || Việc loài này săn ban ngày không phải là kết quả của việc các loài khác săn ban đêm. || Hunting in the day is not a result of other owls hunting at night.
+- For example, || Loài này làm ngược lại, nên không thể là ví dụ. || This owl does the opposite, so it cannot be an example.
+- In addition, || Câu sau không thêm ý cùng chiều, mà nêu điều trái lại. || The second sentence does not add a similar idea. It turns the other way.
++ However,
+X Câu 1: phần lớn cú săn đêm. Câu 2: loài này săn ban ngày. Hai ý trái ngược nên dùng However. || Most owls hunt at night, but this one hunts in the day. The ideas are opposite, so "However" fits.
+K Most owls và the burrowing owl: giống hay khác nhau?
+
+> hl a b
+V Chữ owl nghĩa là con cú. Câu đầu nói phần lớn cú săn mồi ban đêm.
+> hl b y
+V Câu sau: con burrowing owl này lại săn ban ngày.
+E Night, then day. That is the opposite. || Đêm, rồi ngày: trái ngược.
+> ch B x
+V Nhiều bạn chọn for example vì thấy nhắc tới một loài cụ thể. Nhưng ví dụ thì phải làm đúng như câu trước, còn con này làm ngược lại.
+> ch A C x
+> ch D g
+
+## Example or one more idea?
+N General: She plays **many instruments**.
+N[a] **For example**, she plays the violin.
+N[b] **In addition**, she writes her own songs.
+V Hai nhóm này hay lẫn. Câu chung là: cô ấy chơi nhiều nhạc cụ.
+> hl a y
+V Violin nằm bên trong nhóm nhạc cụ, nên là ví dụ.
+> hl b g
+V Còn viết nhạc là một việc khác hẳn, nên là thêm một ý.
+E Inside the first idea, or next to it? || Nằm trong ý trước, hay đứng cạnh ý trước?
+?sat 2 M
+P {a:The new library building was designed to save energy.} Its large windows let in so much daylight that lamps are rarely needed before evening. ______ {b:panels on its roof produce more electricity than the building uses in summer.}
+Q Which choice completes the text with the most logical transition?
+- However, || Hai câu cùng chiều, đều nói về tiết kiệm năng lượng. || Both sentences point the same way: the building saves energy.
++ In addition,
+- As a result, || Cửa sổ lớn không làm cho tấm pin sản xuất điện. || The large windows do not cause the panels to produce electricity.
+- For instance, || Tấm pin không phải ví dụ cho cửa sổ hay ánh sáng ban ngày. || Roof panels are not an example of windows or daylight.
+X Câu 2 nêu cách tiết kiệm thứ nhất: cửa sổ. Câu 3 nêu cách thứ hai: tấm pin. Đó là thêm một ý: In addition. || The second sentence gives one way the building saves energy, and the third gives another. That is one more idea.
+K Từ nối nằm giữa câu 2 và câu 3. Xét hai câu đó.
+
+V Để ý nhé: chỗ trống nằm giữa câu hai và câu ba, nên mình nối hai câu đó.
+E Windows are one way. Panels are another way. || Cửa sổ là một cách. Tấm pin là cách khác.
+> hl b g
+> ch A C x
+> ch D x
+V D là for instance. Nó sẽ đúng nếu đứng ngay sau câu đầu. Nhưng câu đứng trước chỗ trống nói về cửa sổ, mà tấm pin thì đâu phải ví dụ của cửa sổ.
+> ch B g
+V Thêm một cách nữa, nên là in addition.
+
+## Recap in English
+N **1.** Cover the choices.
+E One. Cover the choices. || Che đáp án.
+N **2.** Ask: opposite, result, example, or more?
+E Two. Ask, is it opposite, a result, an example, or more? || Hỏi: trái ngược, kết quả, ví dụ, hay thêm ý?
+N **3.** Then pick the word.
+E Three. Then pick the word. || Rồi mới chọn từ.
+V Thuộc bốn nhóm này rồi thì sang bài Khó, mình học thêm mấy cặp dễ lẫn nhé.

@@ -1,0 +1,89 @@
+@id dat1-0
+@sk DAT1
+@sec M
+@lv 1000
+@t Mean, median và range
+@d Tính trung bình, trung vị, khoảng biến thiên và đọc bảng tần số.
+
+## Three words
+N Data: $4,\ 9,\ 2,\ 5,\ 5$
+V Cho năm con số. Mean là trung bình: cộng hết lại rồi chia cho số lượng.
+M[a] $\text{mean} = \dfrac{4 + 9 + 2 + 5 + 5}{5} = \dfrac{25}{5} = 5$
+> hl a y
+V Median là số đứng giữa, nhưng phải xếp thứ tự trước đã.
+N Ordered: $2,\ 4,\ 5,\ 5,\ 9$
+E Put the numbers in order, then find the middle one. || Xếp theo thứ tự rồi tìm số ở giữa.
+M[b] $\text{median} = 5$
+V Range là khoảng cách giữa số lớn nhất và số nhỏ nhất: chín trừ hai bằng bảy.
+M[c] $\text{range} = 9 - 2 = 7$
+? What is the median of $8,\ 1,\ 6,\ 3,\ 10$?
++ $6$ || Đúng: xếp lại $1, 3, 6, 8, 10$, số giữa là 6. || Correct: in order, $1, 3, 6, 8, 10$, the middle number is 6.
+- $5.6$ || Đây là trung bình. || This is the mean.
+- $9$ || Đây là $10 - 1$, tức là range. || This is the range, $10 - 1$.
+
+V Nếu có chẵn số, như sáu số, thì có hai số ở giữa. Median là trung bình của hai số đó.
+R Order first, then count to the middle. || Xếp thứ tự trước, rồi đếm tới giữa.
+?sat 1 E
+Q Data set: $12,\ 7,\ 15,\ 10,\ 7,\ 9$ \n\nWhat is the median of the data set?
+- $10$ || Đây là trung bình: $60 \div 6$. || This is the mean: $60 \div 6$.
++ $9.5$
+- $12.5$ || Bạn lấy hai số giữa khi chưa xếp: 15 và 10. || You used the middle two numbers before ordering: 15 and 10.
+- $7$ || Đây là số xuất hiện nhiều nhất. || This is the number that appears most often.
+X Xếp lại: $7, 7, 9, 10, 12, 15$. || In order: $7, 7, 9, 10, 12, 15$.
+X Hai số giữa là 9 và 10: $\dfrac{9 + 10}{2} = 9.5$. || The two middle numbers are 9 and 10: $\dfrac{9 + 10}{2} = 9.5$.
+K Có sáu số, nên có hai số ở giữa.
+
+V Việc đầu tiên: xếp thứ tự.
+M $7,\ 7,\ 9,\ 10,\ 12,\ 15$
+> ch C x
+V C là quên xếp, cứ thế lấy hai số ở giữa.
+V Sáu số nên có hai số giữa, chín và mười.
+M $\dfrac{9 + 10}{2} = 9.5$
+> ch A D x
+> ch B g
+
+## A frequency table
+T
+Books read | Students
+0 | 2
+1 | 5
+2 | 3
+V Đề hay cho bảng tần số, frequency table. Đọc cho đúng nhé: năm học sinh đọc một quyển, ba học sinh đọc hai quyển.
+E The second column tells you how many times each value appears. || Cột hai cho biết mỗi giá trị xuất hiện mấy lần.
+V Vậy tổng số học sinh là hai cộng năm cộng ba, mười bạn. Không phải ba bạn đâu.
+M $0(2) + 1(5) + 2(3) = 11$
+V Tổng số sách: nhân từng hàng rồi cộng lại, được mười một quyển.
+M $\text{mean} = \dfrac{11}{10} = 1.1$
+?sat 2 M
+T Number of pets in each home
+R Pets | Homes
+R 0 | 6
+R 1 | 8
+R 2 | 4
+R 3 | 2
+Q The table shows the number of pets in each of 20 homes. What is the mean number of pets per home?
+- $1.5$ || Bạn lấy trung bình của 0, 1, 2, 3 mà quên số nhà. || You averaged 0, 1, 2, and 3 and ignored how many homes had each number.
+- $5$ || Bạn chia 20 cho 4 hàng. || You divided 20 homes by 4 rows.
+- $5.5$ || Bạn chia 22 cho 4 hàng, phải chia cho 20 nhà. || You divided 22 by 4 rows instead of by 20 homes.
++ $1.1$
+X Tổng số thú cưng: $0(6) + 1(8) + 2(4) + 3(2) = 22$. || Total pets: $0(6) + 1(8) + 2(4) + 3(2) = 22$.
+X Chia cho 20 nhà: $\dfrac{22}{20} = 1.1$. || Divide by 20 homes: $\dfrac{22}{20} = 1.1$.
+K Nhân từng hàng, cộng lại, chia cho số nhà.
+
+M $0(6) + 1(8) + 2(4) + 3(2) = 22$
+V Tổng cộng hai mươi hai con.
+> ch A x
+V A là lấy trung bình cột bên trái. Làm vậy là coi như hàng nào cũng có số nhà bằng nhau.
+M $\dfrac{22}{20} = 1.1$
+> ch B C x
+> ch D g
+E Divide by the number of homes, not the number of rows. || Chia cho số nhà, không phải số hàng.
+
+## Recap in English
+N **1.** Mean: add, then divide.
+E One. Mean. Add, then divide. || Trung bình: cộng rồi chia.
+N **2.** Median: order, then middle.
+E Two. Median. Put them in order, then find the middle. || Trung vị: xếp rồi tìm số giữa.
+N **3.** In a table, multiply each row first.
+E Three. In a frequency table, multiply each row first. || Bảng tần số: nhân từng hàng trước.
+V Trong tiếng Anh, mean với median chỉ khác mấy chữ cái, nên đọc đề chậm chỗ này nha.

@@ -12,11 +12,11 @@ E Had means earlier. The sentence jumps back in time. || "Had" nghĩa là trư�
 ?sat 1 X
 P For years, an observatory in Chile recorded a faint radio signal every fourteen hours. {a:In 2011, a team finally traced the signal to a pair of spinning stars.} ______ {b:most astronomers had blamed it on faulty equipment.}
 Q Which choice completes the text with the most logical transition?
-- Subsequently, || Nghĩa là "sau đó", nhưng had blamed cho biết chuyện này xảy ra trước 2011.
-- Consequently, || Tìm ra hai ngôi sao không phải là lý do để họ đổ lỗi cho máy móc.
-- Similarly, || Hai câu không nói hai điều giống nhau.
+- Subsequently, || Nghĩa là "sau đó", nhưng had blamed cho biết chuyện này xảy ra trước 2011. || It means "later," but "had blamed" shows that this happened before 2011.
+- Consequently, || Tìm ra hai ngôi sao không phải là lý do để họ đổ lỗi cho máy móc. || Finding two stars is not a reason for them to blame the equipment.
+- Similarly, || Hai câu không nói hai điều giống nhau. || The two sentences do not describe similar things.
 + Previously,
-X "had blamed" là quá khứ hoàn thành, nên việc này xảy ra trước năm 2011. Cần từ chỉ thời gian đi lùi: Previously.
+X "had blamed" là quá khứ hoàn thành, nên việc này xảy ra trước năm 2011. Cần từ chỉ thời gian đi lùi: Previously. || "Had blamed" is the past perfect, so this happened before 2011. The word must point back in time: "Previously."
 K Khoanh động từ của câu sau trước khi nhìn đáp án.
 
 > hl a b
@@ -37,10 +37,10 @@ E If the sentence after the blank is followed by yet, it is probably an admissio
 P {a:The bridge at Corran is often called the best bargain in the history of the region.} ______ {b:it cost more than its designers had promised,} since workers struck hard rock on the eastern bank. {c:Yet even the final price was a third lower than that of any similar bridge nearby.}
 Q Which choice completes the text with the most logical transition?
 + Admittedly,
-- Therefore, || Là món hời không dẫn tới việc chi phí vượt dự tính.
-- In other words, || Câu sau không nhắc lại ý "món hời". Nó đi ngược lại.
-- For instance, || Chi phí vượt dự tính không phải ví dụ cho một món hời.
-X Câu 2 nêu một điểm trừ cho ý "món hời". Câu 3 mở bằng Yet để quay lại bảo vệ ý đó. Câu 2 là lời thừa nhận: Admittedly.
+- Therefore, || Là món hời không dẫn tới việc chi phí vượt dự tính. || Being a bargain does not lead to higher costs than planned.
+- In other words, || Câu sau không nhắc lại ý "món hời". Nó đi ngược lại. || The second sentence does not repeat the idea of a bargain. It goes against it.
+- For instance, || Chi phí vượt dự tính không phải ví dụ cho một món hời. || Going over the planned cost is not an example of a bargain.
+X Câu 2 nêu một điểm trừ cho ý "món hời". Câu 3 mở bằng Yet để quay lại bảo vệ ý đó. Câu 2 là lời thừa nhận: Admittedly. || Sentence 2 gives a point against the bargain. Sentence 3 opens with "Yet" and returns to defend it. So sentence 2 is something the writer admits: "Admittedly."
 K Đọc luôn câu đứng sau. Yet là nửa còn lại của admittedly.
 
 > hl a g
@@ -61,11 +61,11 @@ L đưa **một trường hợp** → **for example**
 ?sat 3 X
 P {a:Linguist Farah Idris found that speakers of Velani have no words for "left" and "right."} They describe everything by the points of the compass, even objects on a table. ______ {b:a speaker who turns around will say that the cup that was "south" of the plate is still south of it.}
 Q Which choice completes the text with the most logical transition?
-- Nevertheless, || Câu sau không trái ngược. Nó đúng như điều vừa nói.
-- Moreover, || Câu sau không thêm một phát hiện mới. Nó minh họa chính điều vừa nói.
+- Nevertheless, || Câu sau không trái ngược. Nó đúng như điều vừa nói. || The last sentence is not a contrast. It fits exactly what was just said.
+- Moreover, || Câu sau không thêm một phát hiện mới. Nó minh họa chính điều vừa nói. || The last sentence adds no new finding. It illustrates the one just stated.
 + For example,
-- Instead, || Không có điều gì bị thay thế.
-X Câu 2 nói người Velani luôn dùng hướng la bàn, kể cả với đồ vật trên bàn. Câu 3 đưa một trường hợp cụ thể: cái cốc và cái đĩa.
+- Instead, || Không có điều gì bị thay thế. || Nothing is being replaced.
+X Câu 2 nói người Velani luôn dùng hướng la bàn, kể cả với đồ vật trên bàn. Câu 3 đưa một trường hợp cụ thể: cái cốc và cái đĩa. || Sentence 2 says Velani speakers always use compass directions, even for things on a table. Sentence 3 gives one case: the cup and the plate.
 K Từ chung (everything, objects) sang vật cụ thể (the cup, the plate) là dấu hiệu của ví dụ.
 
 > hl a b
@@ -78,6 +78,32 @@ V Moreover là thêm một ý mới. Ở đây không có ý mới nào cả.
 > ch B x
 > ch C g
 C **Chung** rồi tới **cụ thể**: for example. **Khó** rồi tới **dễ hiểu**: in other words.
+
+## What was it for?
+V Thêm một nhóm mà nhiều bạn không quen: từ nối chỉ mục đích.
+N goal → **To that end,** → action
+E To that end means, in order to reach that goal. || To that end nghĩa là để đạt mục tiêu đó.
+V Câu trước nêu một mong muốn. Câu sau kể việc người ta làm để đạt được nó.
+?sat 4 H
+P {a:The Harlow Library wanted teenagers to feel that its new reading room belonged to them.} ______ {b:it asked forty students to choose the room's furniture, paint colors, and opening hours.}
+Q Which choice completes the text with the most logical transition?
++ To that end,
+- Even so, || Việc hỏi ý học sinh không trái với mong muốn đó. || Asking students does not go against the goal.
+- In other words, || Câu sau là một việc làm, không phải cách nói lại mong muốn. || The second sentence is an action, not another way to state the goal.
+- By comparison, || Không có hai thứ nào được so sánh. || Nothing is being compared.
+X Câu 1 nêu mục tiêu (wanted teenagers to feel ...). Câu 2 là việc làm để đạt mục tiêu đó: To that end. || The first sentence gives a goal, and the second gives an action taken to reach it: "To that end."
+K Chữ wanted ở câu đầu báo điều gì?
+
+> hl a y
+V Wanted. Thấy chữ này là biết câu đầu nêu một mục tiêu.
+> hl b g
+V Câu sau là hành động cụ thể: mời bốn mươi học sinh chọn nội thất, màu sơn.
+> ch B D x
+> ch C y
+V In other words dễ làm bạn phân vân. Nhưng mong muốn và việc làm là hai chuyện khác nhau, không phải một ý nói hai lần.
+> ch C x
+> ch A g
+E A goal, then an action. To that end. || Mục tiêu, rồi hành động.
 
 ## Recap in English
 N **1.** Check the verb tense.

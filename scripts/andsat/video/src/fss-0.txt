@@ -1,0 +1,87 @@
+@id fss-0
+@sk FSS
+@sec R
+@lv 1000
+@t Chia động từ theo chủ ngữ và thời gian
+@d Số ít, số nhiều, ba thì hay gặp và its khác it's ở đâu.
+
+## One or more than one?
+T
+Subject | Verb
+The bird | **sings**
+The birds | **sing**
+V Tiếng Việt mình nói con chim hót, những con chim hót, động từ không đổi. Tiếng Anh thì đổi.
+V Subject là một con thì verb có s: the bird sings. Subject nhiều con thì verb không có s: the birds sing.
+E One bird sings. Two birds sing. || Một con chim thì sings. Hai con thì sing.
+V Nhiều bạn nhớ ngược, vì thấy s là nghĩ tới số nhiều. Với noun thì s là số nhiều, còn với verb thì s lại là số ít.
+? Choose the correct sentence.
+- The box of pencils are on the desk. || Chủ ngữ là the box, một cái hộp, không phải pencils. || The subject is "the box," which is singular, not "pencils."
++ The box of pencils is on the desk. || Đúng. Một cái hộp thì dùng is. || Correct. One box takes "is."
+
+V Chữ of pencils chỉ nói hộp đựng gì. Subject vẫn là the box, một cái thôi.
+R Cover the "of" part, then choose the verb. || Che phần "of" lại, rồi mới chọn động từ.
+?sat 1 E
+P {a:The color} {b:of the leaves on these trees} ______ {c:from green to dark red in early October.} Visitors come from nearby towns to take photographs.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
+- change || Dùng cho số nhiều. Chủ ngữ là the color, số ít. || "Change" goes with a plural subject, but "the color" is singular.
+- are changing || Are cũng dùng cho số nhiều. || "Are" also goes with a plural subject.
++ changes
+- have changed || Have dùng cho số nhiều. Số ít phải là has. || "Have" is plural. A singular subject takes "has."
+X Che "of the leaves on these trees", còn lại The color ______ from green to dark red. Số ít nên là changes. || Cover "of the leaves on these trees." What is left is "The color ... from green to dark red," and a singular subject takes "changes."
+K Cái gì đổi từ xanh sang đỏ?
+
+> hl b x
+V Che phần of the leaves on these trees đi.
+> hl a g
+E The color changes from green to dark red. || Màu đổi từ xanh sang đỏ sẫm.
+> ch A B D x
+V Ba đáp án kia đều dành cho số nhiều. Tụi nó đợi bạn nhìn vào chữ leaves hoặc trees.
+> ch C g
+
+## When did it happen?
+T
+Time | Verb
+every day | she **walks**
+yesterday, in 1990 | she **walked**
+since 2010 | she **has walked**
+V Câu hỏi thứ hai là thời gian. Có ba thì hay gặp nhất.
+V Every day, việc lặp lại, thì walks. Yesterday hay một năm đã qua, thì walked. Since, tức là từ đó tới giờ, thì has walked.
+E Look for a time word before you choose. || Tìm từ chỉ thời gian trước khi chọn.
+?sat 2 M
+P Workers finished the Ashford Canal in 1804. {a:For the next forty years,} boats ______ coal and grain along it every day. {b:The canal closed when the railway opened in 1845.}
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ carried
+- carry || Thì hiện tại, nhưng kênh đã đóng cửa từ năm 1845. || This is the present tense, but the canal closed in 1845.
+- have carried || Dùng cho việc kéo dài tới bây giờ. Việc này đã kết thúc. || This is for an action that continues until now. This one ended long ago.
+- will carry || Tương lai, không hợp với những năm 1800. || This is the future tense, which does not fit the 1800s.
+X Bốn mươi năm sau 1804 đã qua hẳn, và kênh đóng cửa năm 1845. Việc đã kết thúc thì dùng quá khứ: carried. || The forty years after 1804 are over, and the canal closed in 1845. A finished action takes the past tense, "carried."
+K Khoanh mọi con số chỉ năm.
+
+> hl a b y
+V Các mốc thời gian đều nằm ở thế kỷ mười chín, và đã kết thúc rồi.
+E The action is finished. So we use the past. || Việc đã xong, nên dùng quá khứ.
+> ch B D x
+> ch C x
+V Đáp án C là have carried. Nó dành cho việc còn nối tới bây giờ, mà con kênh đã đóng rồi.
+> ch A g
+
+## Its or it's?
+T
+Word | Means
+**its** | belonging to it
+**it's** | it is
+V Chỗ này mất điểm oan nè. Its không có dấu nghĩa là của nó. It's có dấu là viết tắt của it is.
+E The dog wagged its tail. It's a happy dog. || Con chó vẫy đuôi của nó. Nó là một con chó vui vẻ.
+V Mẹo: đọc thành it is. Nghe được thì có dấu, nghe kỳ thì không có dấu.
+? The museum will open ______ new wing in June.
++ its || Đúng: khu mới của bảo tàng. Đọc "open it is new wing" là sai. || Correct: the new wing belongs to the museum. "Open it is new wing" makes no sense.
+- it's || It's là it is. || "It's" means "it is," which does not fit here.
+
+## Recap in English
+N **1.** Find the real subject.
+E One. Find the real subject. || Tìm chủ ngữ thật.
+N **2.** Find the time word.
+E Two. Find the time word. || Tìm từ chỉ thời gian.
+N **3.** Read it's as "it is".
+E Three. Read the short form as it is. || Đọc dạng viết tắt thành "it is".
+V Viết tiếng Anh mỗi ngày ba câu và tự soát lỗi s, cách đó tiến bộ nhanh lắm.

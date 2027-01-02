@@ -1,0 +1,98 @@
+@id le2-0
+@sk LE2
+@sec M
+@lv 1000
+@t Slope và y-intercept là gì?
+@d Đọc đồ thị đường thẳng, tính độ dốc và viết phương trình y = mx + b.
+
+## A line has two numbers
+G x=-1..6 y=-1..9 h=340 alt=Đường_thẳng_y_=_2x_+_1
+fn !l b | 2*x+1
+pt p r | 0,1 | (0, 1) | 10,8
+ln u g | 1,3 2,3
+ln v m | 2,3 2,5
+
+M $y = mx + b$
+V Hai biến x và y trong một linear equation thì vẽ ra một đường thẳng. Đường thẳng nào cũng chỉ cần hai con số: m và b.
+> show p
+V b là y-intercept, chỗ đường thẳng cắt trục y. Ở đây là một.
+E The y-intercept is where the line crosses the y-axis. || Tung độ gốc là chỗ đường thẳng cắt trục tung.
+> show u
+> show v
+V m là slope, độ dốc. Đi sang phải một ô thì lên mấy ô? Ở đây là lên hai.
+E Slope means, go one to the right, and see how far you go up. || Độ dốc: sang phải 1, xem lên bao nhiêu.
+M $y = 2x + 1$
+V Vậy slope là hai, y-intercept là một, và phương trình là y bằng hai x cộng một.
+? What is the slope of the line $y = -3x + 7$?
+- $7$ || Đây là tung độ gốc. || This is the y-intercept.
++ $-3$ || Đúng: số đứng trước $x$. || Correct: it is the number in front of $x$.
+- $3$ || Thiếu dấu trừ. Đường này đi xuống. || The negative sign is missing. This line goes down.
+
+## Slope from two points
+M $m = \dfrac{y_2 - y_1}{x_2 - x_1}$
+V Nếu đề cho hai điểm thì sao? Slope bằng hiệu của y chia cho hiệu của x.
+E The change in y, over the change in x. || Thay đổi của y chia cho thay đổi của x.
+N $(1, 4)$ and $(3, 10)$
+M[a] $m = \dfrac{10 - 4}{3 - 1} = \dfrac{6}{2} = 3$
+> hl a y
+V Mười trừ bốn là sáu, ba trừ một là hai. Sáu chia hai bằng ba.
+V Chú ý thứ tự nha: điểm nào đứng trước ở trên thì cũng phải đứng trước ở dưới.
+R y goes on top, and x goes on the bottom. || y ở trên, x ở dưới.
+?sat 1 E
+Q What is the slope of the line that passes through the points $(2, 5)$ and $(6, 13)$ in the $xy$-plane?
+- $\dfrac{1}{2}$ || Bạn để $x$ ở trên và $y$ ở dưới. || You put the change in $x$ on top.
+- $8$ || Đây là hiệu của $y$. Còn phải chia cho hiệu của $x$. || This is only the change in $y$. Divide by the change in $x$.
+- $\dfrac{9}{4}$ || Bạn cộng các tọa độ: $\dfrac{5 + 13}{2 + 6}$. Phải trừ. || You added the coordinates, $\dfrac{5 + 13}{2 + 6}$. Subtract them instead.
++ $2$
+X Hiệu của $y$: $13 - 5 = 8$. Hiệu của $x$: $6 - 2 = 4$. || The change in $y$ is $13 - 5 = 8$. The change in $x$ is $6 - 2 = 4$.
+X Độ dốc: $\dfrac{8}{4} = 2$. || The slope is $\dfrac{8}{4} = 2$.
+K y ở trên, x ở dưới.
+
+M $13 - 5 = 8$
+M $6 - 2 = 4$
+V y tăng tám, x tăng bốn.
+M $\dfrac{8}{4} = 2$
+> ch A x
+V A là lật ngược phân số, lỗi này hay gặp lắm.
+> ch B C x
+> ch D g
+E When x goes up by one, y goes up by two. || x tăng 1 thì y tăng 2.
+
+## Put a point into the equation
+N slope $= 2$, passes through $(3, 11)$
+V Biết slope rồi mà chưa biết b thì làm sao? Lấy điểm đã cho thay vào.
+M $y = 2x + b$
+M $11 = 2(3) + b$
+V Chỗ x viết ba, chỗ y viết mười một.
+M $11 = 6 + b$
+M[b] $b = 5$
+> hl b g
+E The line is y equals two x plus five. || Đường thẳng là y = 2x + 5.
+?sat 2 M
+Q In the $xy$-plane, line $k$ has a slope of $4$ and passes through the point $(2, 3)$. Which equation defines line $k$?
+- $y = 4x + 3$ || 3 là tung độ của điểm có $x = 2$, không phải tung độ gốc. || The 3 belongs to the point where $x = 2$, so it is not the y-intercept.
++ $y = 4x - 5$
+- $y = 4x + 11$ || Bạn cộng 8 thay vì trừ khi tìm $b$. || You added 8 instead of subtracting it to find $b$.
+- $y = 3x + 4$ || Bạn đổi chỗ độ dốc và một số khác. Độ dốc phải đứng trước $x$. || The slope, 4, must be the number in front of $x$.
+X Viết $y = 4x + b$, thay $(2, 3)$: $3 = 4(2) + b$. || Write $y = 4x + b$ and substitute $(2, 3)$: $3 = 4(2) + b$.
+X $b = 3 - 8 = -5$, nên $y = 4x - 5$. || $b = 3 - 8 = -5$, so $y = 4x - 5$.
+K Điểm (2, 3) không nằm trên trục tung.
+
+V Slope là bốn, nên đáp án phải có bốn x. Loại D.
+> ch D x
+M $3 = 4(2) + b$
+M $b = -5$
+> ch A x
+V A thì lấy luôn số ba làm b. Nhưng điểm này có x bằng hai, đâu nằm trên trục y.
+> ch C x
+> ch B g
+V Thay thử lại: bốn nhân hai là tám, trừ năm còn ba. Đúng điểm đề cho.
+
+## Recap in English
+N **1.** $y = mx + b$: slope $m$, y-intercept $b$.
+E One. m is the slope, and b is the y-intercept. || m là độ dốc, b là tung độ gốc.
+N **2.** Slope: change in $y$ over change in $x$.
+E Two. Slope is the change in y over the change in x. || Độ dốc là thay đổi của y chia thay đổi của x.
+N **3.** Use a point to find $b$.
+E Three. Use a point to find b. || Dùng một điểm để tìm b.
+V Ba ý này theo bạn suốt phần Algebra, nên học cho thật chắc nhé.

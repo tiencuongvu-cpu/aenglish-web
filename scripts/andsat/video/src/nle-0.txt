@@ -1,0 +1,89 @@
+@id nle-0
+@sk NLE
+@sec M
+@lv 1000
+@t Ba cách giải phương trình bậc hai
+@d Lấy căn, phân tích nhân tử và dùng công thức nghiệm.
+
+## When x is squared
+M $x^2 = 49$
+V Khi có x bình phương, phương trình thường có hai đáp án.
+E What number times itself is forty-nine? Seven. And negative seven. || Số nào nhân với chính nó được 49? 7, và cả -7.
+M[a] $x = 7$ or $x = -7$
+> hl a y
+V Âm bảy nhân âm bảy cũng là bốn mươi chín. Nhiều bạn quên mất nghiệm âm.
+M $(x - 2)^2 = 49$
+V Có ngoặc thì cũng vậy. Cả cái ngoặc bằng bảy, hoặc bằng âm bảy.
+M $x - 2 = 7$ or $x - 2 = -7$
+M[b] $x = 9$ or $x = -5$
+> hl b g
+? What are the solutions to $(x + 1)^2 = 16$?
+- $x = 3$ only || Còn trường hợp $x + 1 = -4$. || There is a second case: $x + 1 = -4$.
++ $x = 3$ and $x = -5$ || Đúng: $x + 1 = 4$ hoặc $x + 1 = -4$. || Correct: $x + 1 = 4$ or $x + 1 = -4$.
+- $x = 15$ and $x = -17$ || Phải lấy căn của 16, là 4. || Take the square root of 16 first, which is 4.
+
+## Factor, then use zero
+M $x^2 + 7x + 12 = 0$
+V Cách hai là factoring, phân tích thành tích. Tìm hai số có tổng là bảy, tích là mười hai.
+E Three and four. Three plus four is seven. Three times four is twelve. || 3 và 4: tổng 7, tích 12.
+M $(x + 3)(x + 4) = 0$
+V Hai thứ nhân nhau bằng không thì một trong hai phải bằng không.
+M[a] $x = -3$ or $x = -4$
+> hl a g
+V Để ý dấu nhé: trong ngoặc là cộng ba, mà nghiệm là âm ba.
+R If a product is zero, one of the factors is zero. || Tích bằng 0 thì có một thừa số bằng 0.
+?sat 1 E
+Q $x^2 - 9x + 20 = 0$ \n\nWhat is the sum of the solutions to the given equation?
+- $-9$ || Sai dấu. Hai nghiệm là 4 và 5. || The sign is wrong. The solutions are 4 and 5.
+- $20$ || Đây là tích của hai nghiệm. || This is the product of the solutions.
++ $9$
+- $5$ || Đây mới là một nghiệm. || This is only one of the solutions.
+X Hai số có tổng $-9$, tích 20: $-4$ và $-5$. Vậy $(x - 4)(x - 5) = 0$. || Two numbers with sum $-9$ and product 20 are $-4$ and $-5$, so $(x - 4)(x - 5) = 0$.
+X $x = 4$ hoặc $x = 5$, tổng là 9. || $x = 4$ or $x = 5$, and the sum is 9.
+K Hai số nào có tích 20 và tổng âm 9?
+
+V Tích dương mà tổng âm, vậy hai số đều âm: âm bốn và âm năm.
+M $(x - 4)(x - 5) = 0$
+M $x = 4$ or $x = 5$
+> ch D x
+V D mới là một nghiệm thôi. Đề hỏi sum, tức là tổng.
+M $4 + 5 = 9$
+> ch A B x
+> ch C g
+
+## The quadratic formula
+M $ax^2 + bx + c = 0$
+M $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$
+V Cách ba dùng được cho mọi phương trình bậc hai: quadratic formula, công thức nghiệm. Trên lớp bạn gọi b bình trừ bốn a c là delta.
+E Use it when you cannot find the two numbers. || Dùng khi không tìm ra hai số.
+V Trong phòng thi có Desmos nữa. Gõ phương trình vào, xem đồ thị cắt trục x ở đâu.
+?sat 2 M
+Q $x^2 + 4x - 3 = 0$ \n\nWhat is one of the solutions to the given equation?
+- $-2 + \sqrt{28}$ || Chưa chia căn cho 2: $\sqrt{28} \div 2 = \sqrt{7}$. || The square root was not divided by 2: $\sqrt{28} \div 2 = \sqrt{7}$.
+- $2 + \sqrt{7}$ || Sai dấu của $-b$. || The sign of $-b$ is wrong.
+- $-1$ || $b^2 - 4ac = 16 + 12 = 28$, không phải $16 - 12 = 4$. || $b^2 - 4ac$ is $16 + 12 = 28$, not $16 - 12 = 4$.
++ $-2 + \sqrt{7}$
+X $a = 1$, $b = 4$, $c = -3$: $b^2 - 4ac = 16 + 12 = 28$. || $a = 1$, $b = 4$, $c = -3$, so $b^2 - 4ac = 16 + 12 = 28$.
+X $x = \dfrac{-4 \pm \sqrt{28}}{2} = \dfrac{-4 \pm 2\sqrt{7}}{2} = -2 \pm \sqrt{7}$. || $\sqrt{28} = 2\sqrt{7}$. Divide both parts by 2 to get $-2 \pm \sqrt{7}$.
+K c là âm ba, nên trừ bốn a c thành cộng.
+D Gõ $y = x^2 + 4x - 3$, đồ thị cắt trục $x$ ở khoảng $0.646$ và $-4.646$. $-2 + \sqrt{7}$ cũng khoảng $0.646$.
+
+V Viết a, b, c ra trước: một, bốn, âm ba.
+M $b^2 - 4ac = 16 + 12 = 28$
+V Trừ với âm thành cộng. C sai đúng chỗ này.
+> ch C x
+M $x = \dfrac{-4 \pm 2\sqrt{7}}{2}$
+V Căn hai mươi tám là hai căn bảy. Rồi chia cả hai phần cho hai.
+M $x = -2 \pm \sqrt{7}$
+> ch A B x
+> ch D g
+E Negative two plus the square root of seven. || Âm 2 cộng căn 7.
+
+## Recap in English
+N **1.** A square has two roots.
+E One. A square gives two answers, plus and minus. || Bình phương cho hai đáp án, cộng và trừ.
+N **2.** Factor, then set each part to zero.
+E Two. Factor, then set each part to zero. || Phân tích rồi cho từng phần bằng 0.
+N **3.** The formula always works.
+E Three. The quadratic formula always works. || Công thức nghiệm luôn dùng được.
+V Cứ thử factoring khoảng mười giây. Không ra thì chuyển sang công thức hoặc Desmos.

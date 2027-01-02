@@ -1,7 +1,7 @@
 @id coq-1
 @sk COQ
 @sec R
-@lv 1600
+@lv 1400
 @t Quantitative Evidence: đọc luận điểm trước, bảng sau
 @d Ba đáp án có số liệu đúng mà vẫn sai. Đây là cách chọn cái còn lại.
 
@@ -15,10 +15,10 @@ V Đây là dạng có table hoặc graph. Phần lớn đáp án đều đọc 
 E Accurate is not the same as relevant. || Đọc đúng số chưa chắc đã liên quan.
 N Claim: bicycle use **grew fastest** in Bexley.
 V Giả sử claim là: số xe đạp tăng nhanh nhất ở Bexley.
-? Số liệu nào chứng minh được luận điểm này?
-- Năm 2020, Arden có tỉ lệ cao nhất, 15% || Đúng số, nhưng nói về mức cao nhất, không nói về mức tăng.
-- Bexley tăng từ 4% lên 11% || Mới có một nửa: muốn nói nhanh nhất thì phải so với thành phố khác.
-+ Bexley tăng 7 điểm phần trăm, còn Arden chỉ tăng 3 || Đúng: có mức tăng và có so sánh.
+? Which data support this claim?
+- In 2020, Arden had the highest rate, 15%. || Đúng số, nhưng nói về mức cao nhất, không nói về mức tăng. || The number is right, but it gives the highest rate, not the increase.
+- Bexley rose from 4% to 11%. || Mới có một nửa: muốn nói nhanh nhất thì phải so với thành phố khác. || Only half of the proof: "fastest" needs a comparison with another city.
++ Bexley rose by 7 percentage points, while Arden rose by only 3. || Đúng: có mức tăng và có so sánh. || Correct: it gives the increase and a comparison.
 
 > hl e f y
 V Fastest là so sánh nhất, nên phải có cái để compare.
@@ -41,11 +41,11 @@ R 25% | 61
 R 50% | 57
 R 75% | 40
 Q Which choice most effectively uses data from the table to complete the statement?
-- plants grown under 25% shade were the tallest, with an average height of 61 cm. || Đúng số nhưng chỉ chứng minh nửa đầu: một ít bóng râm thì tốt.
-- average height fell from 61 cm under 25% shade to 57 cm under 50% shade. || Đúng số, nhưng 57 vẫn cao hơn 48, nên chưa cho thấy tệ hơn không có bóng.
-- plants under 75% shade averaged 40 cm, the lowest height of any group. || Đúng số nhưng chỉ có nửa sau, thiếu bằng chứng rằng một ít bóng râm có ích.
+- plants grown under 25% shade were the tallest, with an average height of 61 cm. || Đúng số nhưng chỉ chứng minh nửa đầu: một ít bóng râm thì tốt. || The number is right, but it proves only the first half: a little shade helps.
+- average height fell from 61 cm under 25% shade to 57 cm under 50% shade. || Đúng số, nhưng 57 vẫn cao hơn 48, nên chưa cho thấy tệ hơn không có bóng. || The numbers are right, but 57 is still above 48, so this does not show a result worse than no shade.
+- plants under 75% shade averaged 40 cm, the lowest height of any group. || Đúng số nhưng chỉ có nửa sau, thiếu bằng chứng rằng một ít bóng râm có ích. || The number is right, but this covers only the second half. Nothing shows that a little shade helps.
 + plants averaged 61 cm under 25% shade and 40 cm under 75% shade, compared with 48 cm under no shade.
-X Luận điểm có hai nửa: một ít bóng râm tốt hơn (61 > 48) và quá nhiều thì tệ hơn không có (40 < 48). Chỉ D có đủ cả hai và có mốc so sánh 0%.
+X Luận điểm có hai nửa: một ít bóng râm tốt hơn (61 > 48) và quá nhiều thì tệ hơn không có (40 < 48). Chỉ D có đủ cả hai và có mốc so sánh 0%. || The claim has two halves: a little shade is better than none (61 > 48), and too much is worse than none (40 < 48). Only D shows both and uses 0% as the baseline.
 K Than none nghĩa là mốc so sánh phải là 0% shade.
 
 > hl a y
@@ -75,11 +75,11 @@ R Pell | +35% | −18%
 R Quade | −10% | −15%
 R Rusk | +12% | +9%
 Q Which choice most effectively uses data from the table to complete the example?
-- in Quade, clarity fell by 10% and fish numbers fell by 15%. || Hai thứ cùng giảm, tức là vẫn theo quy luật đi cùng nhau.
+- in Quade, clarity fell by 10% and fish numbers fell by 15%. || Hai thứ cùng giảm, tức là vẫn theo quy luật đi cùng nhau. || Both fell together, so this lake still follows the pattern.
 + in Pell, clarity rose by 35%, yet fish numbers fell by 18%.
-- in Orrin, clarity rose by 40%, the largest increase of any lake. || Orrin theo đúng quy luật, cá cũng tăng.
-- in Rusk, clarity rose by only 12%, and fish numbers rose by only 9%. || Vẫn cùng tăng, chỉ là tăng ít.
-X Cần một hồ nước trong hơn nhưng cá không tăng. Chỉ Pell có clarity +35% mà cá −18%.
+- in Orrin, clarity rose by 40%, the largest increase of any lake. || Orrin theo đúng quy luật, cá cũng tăng. || Orrin follows the pattern: fish rose too.
+- in Rusk, clarity rose by only 12%, and fish numbers rose by only 9%. || Vẫn cùng tăng, chỉ là tăng ít. || Both still rose, only by less.
+X Cần một hồ nước trong hơn nhưng cá không tăng. Chỉ Pell có clarity +35% mà cá −18%. || We need a lake that became clearer while its fish did not increase. Only Pell shows clarity up 35% and fish down 18%.
 K Dịch luận điểm thành dấu: clarity dương, fish âm.
 
 E Clear water, but not more fish. || Nước trong hơn, nhưng cá không nhiều hơn.

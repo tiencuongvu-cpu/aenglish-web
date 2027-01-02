@@ -4,6 +4,7 @@ import AppHeader from "@/components/AppHeader";
 import Workspace, { type Section } from "@/components/dash/Workspace";
 import { classPages } from "@/lib/class-pages";
 import ClassCharts from "@/components/report/ClassCharts";
+import ClassResults from "@/components/report/ClassResults";
 import { PulseTable } from "@/components/progress/StudyCards";
 import { requireRole } from "@/lib/auth";
 import { loadClassBoard, type Cell } from "@/lib/class-board";
@@ -51,8 +52,14 @@ export default async function ClassDashboard({ params }: { params: Promise<{ id:
   const n = b.students.length;
   const attention = b.students.filter((s) => s.missing > 0 || (s.avgPct != null && s.avgPct < 60)).sort((a, c) => c.missing - a.missing);
 
+  const report = classReport(b);
+  // A whole course of homework is set at once: the table shows what is near or already has work.
+  const near = new Set(report.tasks.map((t) => t.id));
+  const tableTasks = b.tasks.filter((t) => near.has(t.id));
+
   const sections: Section[] = [
-    { id: "overview", label: "Charts", icon: "📈", body: <ClassCharts r={classReport(b)} toMark={b.totals.toMark} /> },
+    { id: "overview", label: "Charts", icon: "📈", body: <ClassCharts r={report} toMark={b.totals.toMark} /> },
+    { id: "all-results", label: "All results", icon: "🗂️", body: <ClassResults r={report} /> },
     { id: "marks", label: "Marks table", icon: "🧮", body: (
       <>
               {n > 0 && (
@@ -87,15 +94,15 @@ export default async function ClassDashboard({ params }: { params: Promise<{ id:
         <section className="card space-y-4">
           <div>
             <h2 className="h2">Marks for every task</h2>
-            <p className="text-sm text-mute">Newest tasks first. Click a mark to open the task and mark or comment. Outlined = handed in and waiting for you.</p>
+            <p className="text-sm text-mute">Newest tasks first, without work due more than a week from now. Click a mark to open the task and mark or comment. Outlined = handed in and waiting for you.</p>
           </div>
-          {b.tasks.length && n ? (
+          {tableTasks.length && n ? (
             <div className="overflow-x-auto">
               <table className="w-full text-sm">
                 <thead>
                   <tr className="border-b-2 border-ink align-bottom">
                     <th className="sticky left-0 z-10 bg-white py-2 pr-3 text-left text-xs font-extrabold tracking-wide text-mute uppercase">Student</th>
-                    {b.tasks.map((t) => (
+                    {tableTasks.map((t) => (
                       <th key={t.id} className="min-w-28 px-1.5 py-2 text-left align-bottom font-semibold">
                         <Link href={`/teacher/assignments/${t.id}`} className="block max-w-40 text-xs leading-4 hover:text-brand-700 hover:underline" title={t.title}>
                           <span aria-hidden>{KIND_ICON[t.kind] ?? "📝"} </span>
@@ -113,7 +120,7 @@ export default async function ClassDashboard({ params }: { params: Promise<{ id:
                       <td className="sticky left-0 z-10 bg-white py-2 pr-3 font-semibold whitespace-nowrap">
                         <Link href={`/teacher/students/${s.id}`} className="hover:text-brand-700 hover:underline">{s.name}</Link>
                       </td>
-                      {b.tasks.map((t) => (
+                      {tableTasks.map((t) => (
                         <td key={t.id} className="px-1.5 py-2">
                           <CellBadge c={s.cells[t.id]} max={t.max} href={`/teacher/assignments/${t.id}`} />
                         </td>
@@ -150,38 +157,6 @@ export default async function ClassDashboard({ params }: { params: Promise<{ id:
               {!b.recent.length && <li className="py-2 text-sm text-mute">Nothing handed in yet.</li>}
             </ul>
           </section>
-    ) },
-    { id: "ielts-bands", label: "IELTS bands", icon: "🎓", body: (
-        <section className="card space-y-4">
-          <div>
-            <h2 className="h2">IELTS bands</h2>
-            <p className="text-sm text-mute">Average of each student&apos;s last 5 marked answers on the Writing and Speaking pages (tasks and free practice).</p>
-          </div>
-          <div className="overflow-x-auto">
-            <table className="w-full min-w-[480px] text-sm">
-              <thead>
-                <tr className="border-b border-line text-left text-xs font-extrabold tracking-wide text-mute uppercase">
-                  <th className="py-2 pr-3">Student</th>
-                  <th className="py-2 pr-3">Answers</th>
-                  <th className="py-2 pr-3">Writing</th>
-                  <th className="py-2 pr-3">Speaking</th>
-                  <th className="py-2" />
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-line">
-                {[...b.students].sort((a, c) => c.ieltsCount - a.ieltsCount).map((s) => (
-                  <tr key={s.id}>
-                    <td className="py-2 pr-3 font-semibold">{s.name}</td>
-                    <td className="py-2 pr-3">{s.ieltsCount}</td>
-                    <td className="py-2 pr-3 font-bold">{s.writing == null ? "–" : s.writing.toFixed(1)}</td>
-                    <td className="py-2 pr-3 font-bold">{s.speaking == null ? "–" : s.speaking.toFixed(1)}</td>
-                    <td className="py-2 text-right"><Link href={`/teacher/students/${s.id}`} className="btn-soft">Progress &amp; notes</Link></td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
     ) },
     { id: "study", label: "Study this week", icon: "📆", body: (
         <section className="card space-y-4">

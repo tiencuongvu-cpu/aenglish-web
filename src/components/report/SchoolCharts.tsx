@@ -9,7 +9,7 @@ import { Bars, Columns, Empty } from "./charts";
 import { Sheet, useReport } from "./Sheet";
 
 const BLUE = "#2643f5";
-const MEASURES = [["handed", "Work handed in"], ["avg", "Average mark"], ["active", "Active this week"]] as const;
+const MEASURES = [["handed", "Work handed in"], ["avg", "Average mark"], ["here", "Attendance"], ["active", "Active this week"]] as const;
 
 export default function SchoolCharts({ classes, today, weeks }: { classes: ClassGlance[]; today: string; /** students who studied in each of the last eight weeks, each person once */ weeks: { monday: string; active: number; of: number }[] }) {
   const router = useRouter();
@@ -40,7 +40,7 @@ export default function SchoolCharts({ classes, today, weeks }: { classes: Class
         <div key={m} className="dash-scroll" style={{ "--scroll": "220px" } as React.CSSProperties}>
           <Bars rows={classes.map((x) => {
             const v = value(x);
-            return { key: x.id, label: x.name, value: v, text: m === "active" ? `${x.active} of ${x.students}` : v == null ? (m === "avg" ? "No marks yet" : "Nothing due yet") : `${v}%`, note: many(x.students, "student"), color: BLUE, onOpen: () => open(`class.${x.id}`) };
+            return { key: x.id, label: x.name, value: v, text: m === "active" ? `${x.active} of ${x.students}` : v == null ? (m === "avg" ? "No marks yet" : m === "here" ? "No register yet" : "Nothing due yet") : `${v}%`, note: many(x.students, "student"), color: BLUE, onOpen: () => open(`class.${x.id}`) };
           })} />
         </div>
       </ChartCard>
@@ -67,7 +67,7 @@ export default function SchoolCharts({ classes, today, weeks }: { classes: Class
           </>
         ) : !c ? <Empty>This report is not here any more. Close this panel and pick another one.</Empty> : (
           <>
-            <Facts items={[[c.handed == null ? "–" : `${c.handed}%`, "handed in"], [c.avg == null ? "–" : `${c.avg}%`, "average mark"], [String(c.toMark), "to mark"]]} />
+            <Facts items={[[c.handed == null ? "–" : `${c.handed}%`, "handed in"], [c.avg == null ? "–" : `${c.avg}%`, "average mark"], [c.here == null ? "–" : `${c.here}%`, "attendance"], [String(c.toMark), "to mark"]]} />
             <Part title="Students who studied, week by week" note="The last eight weeks.">
               <Columns max={top} cols={c.weeks.map((w, i) => ({ key: w.monday, label: dm(w.monday), value: w.active, text: w.active ? String(w.active) : undefined, color: i === 7 ? BLUE : "#7d92ff", tip: [`${w.active} of ${c.students}`, i === 7 ? "This week" : `Week of ${dm(w.monday)}`], onOpen: () => router.push(`/teacher/classes/${c.id}/dashboard#report=active.${w.monday}`) }))} />
             </Part>

@@ -21,6 +21,7 @@ import {
   FX_SUBMISSIONS,
 } from "./fixtures";
 import { C1, C2, C3 } from "./fixtures";
+import { formView } from "@/lib/assessment-entries";
 import { demoFees } from "./fees";
 import { boardName, computePoints, percentFor } from "@/lib/points";
 
@@ -226,6 +227,10 @@ function demoLessons(): Record<string, Row[]> {
   ];
   return {
     class_sessions: sessions,
+    assessment_entries: [
+      { id: "de000000-0000-4000-8000-000000000001", class_id: C1, student_id: kids[0], form_id: "B2-01-c1", stage: "session", session_id: L(1), overall: null, next_step: null, comment: "Clear description of the main trend. Next time, compare two figures in one sentence.", shared: true, n: 5 },
+      { id: "de000000-0000-4000-8000-000000000002", class_id: C1, student_id: kids[0], form_id: "B2-01-c2", stage: "session", session_id: L(2), overall: null, next_step: null, comment: "Good use of while and whereas.", shared: true, n: 2 },
+    ].map(({ n, ...x }) => ({ ...x, can_do: {}, ratings: Object.fromEntries((formView(x.form_id)?.criteria ?? []).map((c, i) => [c.id, n === 2 ? 3 : 2 + (i % 2)])), teacher_id: teacher, created_at: iso(-24 * n), updated_at: iso(-24 * n) })),
     attendance,
     class_rooms: [{ class_id: C1, meet_url: "https://meet.google.com/abc-defg-hij", updated_by: teacher, updated_at: iso(-24 * 9) }],
     lesson_notes: [
@@ -279,6 +284,7 @@ const PK: Record<string, string> = { lesson_results: "student_id,slug", study_lo
 // relation name -> [table, local key, foreign key, one|many]
 const REL: Record<string, Record<string, [string, string, string, "one" | "many"]>> = {
   lesson_notes: { profiles: ["profiles", "author_id", "id", "one"] },
+  attendance: { class_sessions: ["class_sessions", "session_id", "id", "one"] },
   class_members: { classes: ["classes", "class_id", "id", "one"], profiles: ["profiles", "student_id", "id", "one"] },
   classes: {
     class_members: ["class_members", "id", "class_id", "many"],
@@ -387,6 +393,8 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
       return myClasses.includes(row.class_id);
     case "submissions":
       return me?.role === "teacher" ? myClasses.includes(classOfAssignment(row.assignment_id)) : row.student_id === uid;
+    case "assessment_entries":
+      return me?.role === "teacher" ? myClasses.includes(row.class_id) : row.student_id === uid && row.shared === true;
     case "class_sessions":
     case "class_rooms":
     case "session_files":

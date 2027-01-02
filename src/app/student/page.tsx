@@ -31,6 +31,8 @@ import LevelSync from "@/components/progress/LevelSync";
 import { LessonResultsList, StudyWeekCard } from "@/components/progress/StudyCards";
 import StudentCharts from "@/components/report/StudentCharts";
 import { loadStudentReport } from "@/lib/report/load";
+import { loadRecords } from "@/lib/report/records";
+import RecordCharts from "@/components/report/RecordCharts";
 import { loadBandSeries } from "@/lib/progress/bands";
 import NextLesson from "@/components/schedule/NextLesson";
 import BadgesCard from "@/components/progress/Badges";
@@ -106,6 +108,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   // Fee notices and Aenglish points (migrations 017 and 020); each comes back empty until its update has run.
   const feesAndPoints = Promise.all([loadFees(supabase, { studentId: user.id }), loadPoints(supabase), loadBoard(supabase, "month", 5), getSettings()]);
   const liveReport = tab === "progress" ? loadStudentReport(supabase, user.id) : null;
+  const records = tab === "progress" ? loadRecords(supabase, user.id) : null;
   const study = loadAchievements(supabase, user.id);
   const parentInfo = loadParentState(supabase, user.id);
   const myPlacements = placementsOf(supabase, user.id, 10);
@@ -665,9 +668,10 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
       </>
     ));
   } else if (tab === "progress") {
-    const report = await liveReport;
+    const [report, record] = await Promise.all([liveReport, records]);
     sections = [
       ...part(report, "charts", "Charts", "📊", () => <StudentCharts r={report!} you />),
+      ...part(record, "all-results", "All results", "🗂️", () => <RecordCharts r={record!} today={report!.today} work="/student/work" you />),
       ...part(true, "week-level", "This week and level", "📆", () => (
         <>
             <section className="grid gap-6 lg:grid-cols-2 [&>*]:min-w-0" id="my-week">

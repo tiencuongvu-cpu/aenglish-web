@@ -14,7 +14,7 @@ import PointsBoardCard from "@/components/points/PointsBoardCard";
 import ActionForm from "@/components/ActionForm";
 import { allRows, loadStudyLog, statsFromLog } from "@/lib/progress/study";
 import SchoolCharts from "@/components/report/SchoolCharts";
-import { classGlances } from "@/lib/report/load";
+import { classGlances, loadRegister } from "@/lib/report/load";
 import { loadFees } from "@/lib/fees-data";
 import { addToTotals, emptyTotals, vnd, vnToday } from "@/lib/fees";
 import { courseOfLevel } from "@/lib/course/catalogue";
@@ -68,7 +68,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
   const toMark = isAdmin && !showAll ? queueAll.length : (toMarkAll ?? 0);
   const ids = list.map((c) => c.id);
   // Who has been quiet for a week, what is overdue and which course each class studies (update 021), for "Needs you today".
-  const [{ members, study, log }, { data: courseRows }, fees, reviewQueue] = await Promise.all([
+  const [{ members, study, log }, { data: courseRows }, fees, reviewQueue, register] = await Promise.all([
     (async () => {
       const { data } = ids.length ? await supabase.from("class_members").select("class_id, student_id, profiles(full_name)").in("class_id", ids) : { data: [] };
       const members = ((data ?? []) as unknown as { class_id: string; student_id: string; profiles: { full_name: string } | null }[]).map((m) => ({ class_id: m.class_id, student_id: m.student_id, name: m.profiles?.full_name || "Student" }));
@@ -79,6 +79,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
     ids.length ? supabase.from("classes").select("id, course, course_request").in("id", ids).then((r) => (r.error ? supabase.from("classes").select("id, course").in("id", ids) : r)) : Promise.resolve({ data: [] as { id: string; course: string | null }[] }),
     loadFees(supabase, { classIds: ids }),
     reviewP,
+    loadRegister(supabase, ids),
   ]);
   const toCheck = reviewQueue.length;
   const courseOf = new Map(((courseRows ?? []) as { id: string; course?: string | null }[]).map((c) => [c.id, c.course ?? null]));
@@ -107,7 +108,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
   }
 
   const noClass = isAdmin && !showAll ? "You don't teach a class yet. Add yourself as a lead teacher in Manage classes, or open All classes." : canCreate ? "No classes yet. Create your first class below." : "No classes yet. The admin will add you to a class.";
-  const glances = classGlances({ classes: list, members, tasks: assignments, subs, log });
+  const glances = classGlances({ classes: list, members, tasks: assignments, subs, log, register });
   const pct = (of: number, n: number) => (n ? `${Math.round((of / n) * 100)}%` : "–");
   const dueAll = glances.filter((c) => c.handed != null);
   const handedAll = dueAll.length ? Math.round(dueAll.reduce((t, c) => t + c.handed! * c.students, 0) / Math.max(1, dueAll.reduce((t, c) => t + c.students, 0))) : null;

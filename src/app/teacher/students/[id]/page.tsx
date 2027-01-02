@@ -28,6 +28,8 @@ import { EMPTY_STATS, loadStudyStats, type LessonResult } from "@/lib/progress/s
 import Workspace, { type Section } from "@/components/dash/Workspace";
 import StudentCharts from "@/components/report/StudentCharts";
 import { loadStudentReport } from "@/lib/report/load";
+import { loadRecords } from "@/lib/report/records";
+import RecordCharts from "@/components/report/RecordCharts";
 import ActionForm from "@/components/ActionForm";
 
 import PointsCard from "@/components/points/PointsCard";
@@ -62,7 +64,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
     loadPoints(supabase, id),
     supabase.from("points_ledger").select("id, points, kind, reason, created_at").eq("student_id", id).order("created_at", { ascending: false }).limit(10),
   ]);
-  const liveReport = loadStudentReport(supabase, id, true);
+  const liveReport = Promise.all([loadStudentReport(supabase, id, true), loadRecords(supabase, id)]);
   const [{ data: st }, { data: pf }] = await studentLoad;
   if (!st || st.role !== "student") notFound();
   const parentFields = (pf as ParentFields | null) ?? null;
@@ -79,9 +81,10 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
   const canEmail = profile.role === "admin" || cls.length > 0;
   const mail = canEmail ? (await loadContactEmails([id])).get(id) : undefined;
 
-  const report = await liveReport;
+  const [report, record] = await liveReport;
   const sections: Section[] = [
     { id: "charts", label: "Charts", icon: "📈", body: <StudentCharts r={report} you={false} name={fname} /> },
+    { id: "all-results", label: "All results", icon: "🗂️", body: <RecordCharts r={record} today={report.today} work={`/teacher/students/${id}/work`} /> },
     { id: "notes", label: "Summary and notes", icon: "💬", body: (
         <div className="grid gap-3 lg:grid-cols-[1.4fr_1fr] [&>*]:min-w-0">
           <section className="card space-y-3">

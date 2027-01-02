@@ -3,10 +3,11 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 
 const HASH = /^#report=(.+)$/;
-const read = () => {
+const read = (own: string) => {
   const m = HASH.exec(location.hash);
   try {
-    return m ? decodeURIComponent(m[1]) : null;
+    const v = m ? decodeURIComponent(m[1]) : null;
+    return v && (own ? v.startsWith(own) : !v.startsWith("rec.")) ? v : null;
   } catch {
     return null;
   }
@@ -15,14 +16,15 @@ type Here = { rpDepth?: number; rpRoot?: boolean } | null;
 
 /**
  * Which report is open. It lives in the address (#report=task.123), so the phone's Back button goes back one
- * report and then closes, and coming back from a full page opens the same report again.
+ * report and then closes, and coming back from a full page opens the same report again. `own` is the start of
+ * the addresses that belong to this part, when a page has two parts with reports ("rec." = RecordCharts).
  */
-export function useReport() {
+export function useReport(own = "") {
   const [view, setView] = useState<string | null>(null);
   const [depth, setDepth] = useState(0);
   useEffect(() => {
     const sync = () => {
-      setView(read());
+      setView(read(own));
       setDepth((history.state as Here)?.rpDepth ?? 0);
     };
     sync();
@@ -32,16 +34,16 @@ export function useReport() {
       window.removeEventListener("popstate", sync);
       window.removeEventListener("hashchange", sync);
     };
-  }, []);
+  }, [own]);
   const open = useCallback((next: string) => {
-    const now = read();
+    const now = read(own);
     if (now === next) return;
     const here = history.state as Here;
     const d = now ? (here?.rpDepth ?? 0) + 1 : 1;
     history.pushState({ rpDepth: d, rpRoot: now ? !!here?.rpRoot : true }, "", `#report=${encodeURIComponent(next)}`);
     setView(next);
     setDepth(d);
-  }, []);
+  }, [own]);
   const back = useCallback(() => history.back(), []);
   const close = useCallback(() => {
     const here = history.state as Here;

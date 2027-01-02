@@ -48,6 +48,10 @@ export default async function MyClass({ params }: { params: Promise<{ id: string
           <CourseWeeks course={DSAT_COURSES[course]} kit={courseKit(course, false)} now={weekNow(course, se, T, own)} data={weekData(course, T, se, studentView(done), w)} />
         </section>
         <section>
+          <h2 className="h2 mb-4 text-2xl">Chương trình từng tuần</h2>
+          <CourseWeeks course={DSAT_COURSES[course]} kit={courseKit(course, false)} now={weekNow(course, se, T, own)} data={weekData(course, T, se, studentView(done), w)} />
+        </section>
+        <section>
           <h2 className="h2 text-2xl">Các buổi học</h2>
           {(sessions ?? []).length ? <ul className="card mt-4 divide-y divide-line">{(sessions ?? []).map((s) => {
             const has = [(notes ?? []).some((n) => n.session_id === s.id && n.shared && n.author_id !== user.id) && "có bài giảng", (files ?? []).filter((f) => f.session_id === s.id).length && `${(files ?? []).filter((f) => f.session_id === s.id).length} tài liệu`, came.get(s.id) && (ATT_VI[came.get(s.id)!] ?? "").toLowerCase()].filter(Boolean).join(", ");

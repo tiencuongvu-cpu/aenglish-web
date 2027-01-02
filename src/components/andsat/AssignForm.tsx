@@ -12,15 +12,17 @@ type Props = {
   skills: { domain: string; list: { id: string; name: string; vi: string }[] }[];
   tests: { value: string; label: string }[];
   weak: string[];
+  /** Skills already chosen, when the teacher comes from a report. */
+  preset?: string[];
   books: { id: string; name: string; chapters: { value: string; name: string }[] }[];
 };
 const MODES = [["week", "Theo tuần của khóa"], ["skills", "Theo kỹ năng"], ["test", "Đề thi và module dài"], ["own", "Bài tự ra"]] as const;
 
 /** Set ADSAT work for a class: a week of its course, a set on chosen skills, or a test. */
-export default function AssignForm({ action, courseName, weeks, nextWeek, skills, tests, weak, books }: Props) {
-  const [mode, setMode] = useState<(typeof MODES)[number][0]>("week");
+export default function AssignForm({ action, courseName, weeks, nextWeek, skills, tests, weak, books, preset = [] }: Props) {
+  const [mode, setMode] = useState<(typeof MODES)[number][0]>(preset.length ? "skills" : "week");
   const [week, setWeek] = useState(nextWeek);
-  const [picked, setPicked] = useState<string[]>([]);
+  const [picked, setPicked] = useState<string[]>(preset);
   const toggle = (s: string) => setPicked((p) => (p.includes(s) ? p.filter((x) => x !== s) : [...p, s]));
   return (
     <VForm action={action} label="Giao bài" busyLabel="Đang giao…" reset={false} button="btn btn-accent">

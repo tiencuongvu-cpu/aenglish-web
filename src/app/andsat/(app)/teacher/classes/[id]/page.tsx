@@ -4,14 +4,19 @@ import Docs, { AddDocs } from "@/components/andsat/Docs";
 import { classDocs } from "@/lib/andsat/hand-in";
 import { addDsatStudent, addOldStudents, assignDsat, deleteDsatTask, importDsat, remindDsat } from "@/app/andsat/actions";
 import AssignForm from "@/components/andsat/AssignForm";
-import ClassFrame, { loadClass } from "@/components/andsat/ClassFrame";
+import { loadClass } from "@/components/andsat/ClassFrame";
 import Act from "@/components/andsat/Act";
 import DeleteTask from "@/components/andsat/DeleteTask";
 import PickStudents from "@/components/andsat/PickStudents";
 import VForm from "@/components/andsat/VForm";
-import { NeedsUpdate, questionLine } from "@/components/andsat/bits";
-import { daysAgo, lastVi, latestScore, membersOf, progressOf, resultsOf, timeVi, week } from "@/lib/andsat/data";
-import { BOOKS, Content, Eng, LONG, readItem, SKILLS, skillName, type Mistake } from "@/lib/andsat/engine";
+import { NeedsUpdate } from "@/components/andsat/bits";
+import AdsatHeader from "@/components/andsat/AdsatHeader";
+import Copy from "@/components/andsat/Copy";
+import Desk, { type DeskTab } from "@/components/andsat/Desk";
+import { boardData } from "@/lib/andsat/board-data";
+import { summary } from "@/lib/andsat/summary";
+import { errorsOf, lastVi, latestScore, membersOf, progressOf, resultsOf, timeVi, week } from "@/lib/andsat/data";
+import { BOOKS, Content, Eng, LONG, readItem, SKILLS, skillName } from "@/lib/andsat/engine";
 import { A } from "@/lib/andsat/site";
 import { studentCandidates } from "@/lib/class-roster";
 import { DSAT_COURSES } from "@/lib/class-course";
@@ -20,8 +25,9 @@ export const metadata = { title: "Lớp" };
 type Task = { id: string; title: string; ielts_item: string; max_score: number; due_at: string | null };
 type Sub = { assignment_id: string; student_id: string; score: number | null; attempt_path: string | null; graded_at: string | null };
 
-export default async function ClassPage({ params }: { params: Promise<{ id: string }> }) {
+export default async function ClassPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ kn?: string }> }) {
   const { id } = await params;
+  const preset = ((await searchParams).kn ?? "").split(",").filter((x) => x in SKILLS);
   const c = await loadClass(id);
   const { supabase, cls, course, manage } = c;
   const [students, pool, { data: taskRows }] = await Promise.all([
@@ -29,27 +35,15 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
     manage ? studentCandidates(supabase, id) : null,
     supabase.from("assignments").select("id, title, ielts_item, max_score, due_at").eq("class_id", id).eq("ielts_kind", "dsat").order("created_at", { ascending: false }).limit(60),
   ]);
-  const ids = students.map((s) => s.id), days = Array.from({ length: 14 }, (_, i) => daysAgo(13 - i));
+  const ids = students.map((s) => s.id);
   const tasks = (taskRows ?? []) as Task[];
-  const [{ ready, map }, results, { data: subRows }, { data: books }] = await Promise.all([
+  const [{ ready, map }, results, { data: subRows }, errs] = await Promise.all([
     progressOf(supabase, ids),
     resultsOf(supabase, ids, 400),
     tasks.length ? supabase.from("submissions").select("assignment_id, student_id, score, attempt_path, graded_at").in("assignment_id", tasks.map((t) => t.id)) : Promise.resolve({ data: [] }),
-    ids.length ? supabase.from("andsat_progress").select("user_id, err:data->err").in("user_id", ids) : Promise.resolve({ data: [] }),
+    errorsOf(supabase, ids),
   ]);
   const subs = new Map(((subRows ?? []) as Sub[]).map((s) => [`${s.assignment_id} ${s.student_id}`, s]));
-
-  // The error logs of the whole class put together: what to teach again in the next lesson.
-  const missed = new Map<string, number>(), missSkill = new Map<string, number>();
-  for (const b of (books ?? []) as unknown as { err: Record<string, Mistake> | null }[])
-    for (const [q, e] of Object.entries(b.err ?? {})) {
-      const x = e.done ? null : Eng.get(q);
-      if (!x) continue;
-      missed.set(q, (missed.get(q) ?? 0) + 1);
-      missSkill.set(x.skill, (missSkill.get(x.skill) ?? 0) + 1);
-    }
-  const top = [...missed].sort((a, b) => b[1] - a[1]).slice(0, 8);
-  const topSkills = [...missSkill].sort((a, b) => b[1] - a[1]).slice(0, 4);
 
   const avg = Object.keys(SKILLS).map((s) => {
     const v = ids.map((x) => map.get(x)?.stats.sk?.[s]?.[1]).filter((x): x is number => typeof x === "number");
@@ -69,21 +63,13 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const docs = await classDocs(supabase, id);
   const cell = (t: Task, s: Sub | undefined) => (!s ? null : t.ielts_item === "own" && s.score === null ? (s.graded_at ? "Đã xem" : "Chờ chấm") : t.max_score === 10 ? `${s.score ?? 0}/10` : `${s.score ?? 0}`);
 
-  return (
-    <>
-      <ClassFrame c={c} tab="">
-        <p className="flex flex-wrap gap-2 text-sm">
-          {manage && <a href="#giao-bai" className="btn btn-accent">Giao bài</a>}
-          <a href={A(course === "S16" ? "khoa-1600" : "khoa-1450")} className="btn-soft">Giáo trình của khóa</a>
-          <a href={A("giao-vien")} className="btn-soft">Ra đề và in phiếu</a>
-          {students.length > 0 && <a href={`/andsat/teacher/classes/${id}/bang-diem`} download className="btn-soft">Tải bảng điểm</a>}
-        </p>
-        {!ready && <NeedsUpdate />}
-
-        <section>
-          <h2 className="h2 text-2xl">Học sinh</h2>
-          {students.length ? (
-            <div className="card mt-4 relative overflow-x-auto">
+  const S = summary(ids, map, results);
+  const bd = boardData({ people: students.map((s) => ({ id: s.id, name: s.full_name, stats: map.get(s.id)?.stats, err: errs.get(s.id), classIds: [id] })), results, classes: manage ? [{ id, name: cls.name }] : [], lines: 120 });
+  const want = tasks.length * students.length, base = `/andsat/teacher/classes/${id}`;
+  const tabs: DeskTab[] = [
+    { id: "hoc-sinh", label: "Học sinh", value: students.length, note: `${S.active} em học tuần này`, body: (
+      <div className="dgr" style={{ "--n": 3 } as React.CSSProperties}>
+        <section className="dcd w2"><h2>Từng em</h2>{students.length ? <div className="relative overflow-x-auto">
               <table className="w-full text-left text-sm">
                 <thead><tr className="text-mute"><th className="py-2 pr-4 font-semibold">Tên</th><th className="py-2 pr-4 font-semibold">Điểm gần nhất</th><th className="py-2 pr-4 font-semibold">7 ngày qua</th><th className="py-2 pr-4 font-semibold">Sổ lỗi</th><th className="py-2 pr-4 font-semibold">Bài lớp</th><th className="py-2 font-semibold">Học lần cuối</th></tr></thead>
                 <tbody className="divide-y divide-line">
@@ -102,8 +88,8 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                   })}
                 </tbody>
               </table>
-            </div>
-          ) : <p className="mt-3">Chưa có học sinh. Đưa mã <b className="font-mono">{cls.join_code}</b> cho học sinh nhập, hoặc tạo tài khoản ngay bên dưới.</p>}
+            </div> : <p>Chưa có học sinh. Đưa mã <b className="font-mono">{cls.join_code}</b> cho học sinh nhập, hoặc tạo tài khoản ngay bên cạnh.</p>}</section>
+        <div className="space-y-3 overflow-auto [&>details]:mt-0 [&>details]:p-4">
           {manage && (
             <details className="card mt-4" open={!students.length}>
               <summary className="cursor-pointer font-bold">Tạo tài khoản và thêm học sinh</summary>
@@ -129,32 +115,15 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               <PickStudents list={pool.list.map((s) => ({ id: s.id, name: s.full_name, note: s.username ?? s.hint ?? "" }))} action={addOldStudents.bind(null, id)} />
             </details>
           )}
-        </section>
-
-        {students.length > 0 && (
-          <section>
-            <h2 className="h2 text-2xl">Học đều mỗi ngày</h2>
-            <p className="mt-2">Số câu mỗi em làm trong 14 ngày qua. Ô trống là ngày không học.</p>
-            <div className="card mt-4 relative overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead><tr className="text-mute"><th className="py-2 pr-4 text-left font-semibold">Tên</th>{days.map((d) => <th key={d} className="px-0.5 py-2 text-center font-semibold">{Number(d.slice(8))}/{Number(d.slice(5, 7))}</th>)}<th className="py-2 pl-3 text-right font-semibold">Số ngày</th></tr></thead>
-                <tbody>{students.map((s) => { const D = map.get(s.id)?.stats.days ?? {}; return <tr key={s.id}><td className="py-1 pr-4 font-bold whitespace-nowrap">{s.full_name}</td>{days.map((d) => <td key={d} className="p-0.5"><span className={`flex h-9 min-w-9 items-center justify-center rounded-lg ${!D[d] ? "bg-paper-2" : D[d] >= 30 ? "bg-lime-300 font-bold" : D[d] >= 10 ? "bg-lime-100 font-bold" : "bg-butter-100"}`}>{D[d] || <span className="sr-only">Không học</span>}</span></td>)}<td className="pl-3 text-right font-bold">{days.filter((d) => D[d]).length}/14</td></tr>; })}</tbody>
-              </table>
-            </div>
-          </section>
-        )}
-
-        {manage && (
-          <section id="giao-bai" className="scroll-mt-24">
-            <h2 className="h2 text-2xl">Giao bài</h2>
-            <div className="card mt-4"><AssignForm action={assignDsat.bind(null, id)} courseName={DSAT_COURSES[course]} weeks={weeks} nextWeek={nextWeek} skills={[...domains].map(([domain, list]) => ({ domain, list }))} tests={tests} books={BOOKS} weak={weak} /></div>
-          </section>
-        )}
-
-        <section>
-          <h2 className="h2 text-2xl">Bài đã giao</h2>
-          {tasks.length ? (
-            <div className="card mt-4 relative overflow-x-auto">
+          <ClassBoard classId={id} />
+        </div>
+      </div>
+    ) },
+    { id: "giao-bai", label: "Bài giao", value: want ? `${Math.round((subs.size / want) * 100)}%` : tasks.length, note: want ? `đã nộp, ${tasks.length} bài` : "chưa giao bài nào", body: (
+      <div className="dgr" style={{ "--n": manage ? 5 : 3 } as React.CSSProperties}>
+        {manage && <section className="dcd w2"><h2>Giao bài mới</h2><AssignForm action={assignDsat.bind(null, id)} courseName={DSAT_COURSES[course]} weeks={weeks} nextWeek={nextWeek} skills={[...domains].map(([domain, list]) => ({ domain, list }))} tests={tests} books={BOOKS} weak={weak} preset={preset} key={preset.join()} /></section>}
+        <section className="dcd w3"><h2>Bài đã giao</h2>{tasks.length ? (
+            <div className="relative overflow-x-auto">
               <table className="w-full text-left text-sm">
                 <thead><tr className="text-mute"><th className="min-w-56 py-2 pr-4 font-semibold">Bài</th>{students.map((s) => <th key={s.id} className="px-2 py-2 text-center font-semibold whitespace-nowrap">{s.full_name.split(" ").slice(-2).join(" ")}</th>)}</tr></thead>
                 <tbody className="divide-y divide-line">
@@ -171,35 +140,29 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                 </tbody>
               </table>
             </div>
-          ) : <p className="mt-3">Chưa giao bài nào. Bắt đầu từ {plan[0].t.split(":")[0]} của khóa ở phần Giao bài.</p>}
-        </section>
-
-        {top.length > 0 && (
-          <section>
-            <h2 className="h2 text-2xl">Sổ lỗi chung của lớp</h2>
-            <p className="mt-2">Lớp đang sai nhiều nhất ở {topSkills.map(([s, n]) => `${skillName(s)} (${n} câu)`).join(", ")}.</p>
-            <ol className="card mt-4 divide-y divide-line">
-              {top.map(([q, n]) => <li key={q} className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 py-3"><p lang="en" className="max-w-2xl text-sm">{questionLine(q)}</p><p className="text-sm whitespace-nowrap"><b>{n} em sai</b> · <a href={A(`cau-${q}`)} className="font-bold text-brand-700 underline">Xem câu</a></p></li>)}
-            </ol>
-            <a href={A(`chieu-${top.map(([q]) => q).join(",")}`)} className="btn mt-4">Chiếu {top.length} câu này để chữa trên lớp</a>
-          </section>
-        )}
-
-        {students.length > 0 && avg.some((x) => x.p !== null) && (
-          <section>
-            <h2 className="h2 text-2xl">Kỹ năng của lớp</h2>
-            <p className="mt-2 text-sm text-mute">Tỉ lệ đúng trung bình của những em đã làm đủ câu ở kỹ năng đó.</p>
-            <ul className="card mt-4 grid gap-x-10 md:grid-cols-2">
-              {avg.map(({ s, p, n }) => <li key={s} className="flex justify-between gap-3 border-b border-line py-2 text-sm"><a href={A(`bai-${s.toLowerCase()}`)} className="hover:underline">{skillName(s)}</a><span className={`shrink-0 rounded-full px-2.5 py-0.5 text-xs font-bold ${p === null ? "text-mute" : p >= 85 ? "bg-lime-100" : p >= 70 ? "bg-sky-100" : p >= 50 ? "bg-butter-100" : "bg-rose-100"}`}>{p === null ? "Chưa đủ dữ liệu" : `${p}% · ${n} em`}</span></li>)}
-            </ul>
-          </section>
-        )}
-        <ClassBoard classId={id} />
-        <section id="tai-lieu" className="scroll-mt-24">
-          <h2 className="h2 text-2xl">Tài liệu của lớp</h2>
-          <div className="card mt-4 space-y-5">{docs.length ? <Docs list={docs} classId={manage ? id : undefined} /> : <p>Chưa có tài liệu. Tệp và đường dẫn thêm ở đây thì cả lớp mở được.</p>}{manage && <AddDocs classId={id} />}</div>
-        </section>
-      </ClassFrame>
+          ) : <p className="mt-3">Chưa giao bài nào. Bắt đầu từ {plan[0].t.split(":")[0]} của khóa ở phần bên trái.</p>}</section>
+      </div>
+    ) },
+    { id: "diem", label: "Điểm", value: S.avg ?? "Chưa thi", note: S.avg ? `trung bình ${S.tested} em` : "chưa em nào thi thử", view: "score" },
+    { id: "luyen-tap", label: "Luyện tập", value: `${S.week} câu`, note: "trong 7 ngày qua", view: "study" },
+    { id: "ky-nang", label: "Kỹ năng", value: S.weakPct === null ? "Chưa có" : `${S.weakPct}%`, note: S.weakPct === null ? "cần thêm bài làm" : `yếu nhất: ${skillName(S.weak)}`, view: "skill" },
+    { id: "so-loi", label: "Sổ lỗi", value: S.err, note: `${S.due} câu tới hạn`, alert: S.due > 0, view: "err" },
+    { id: "tai-lieu", label: "Tài liệu", value: docs.length, note: "tệp và đường dẫn", body: <div className="dcd max-w-4xl space-y-5">{docs.length ? <Docs list={docs} classId={manage ? id : undefined} /> : <p>Chưa có tài liệu. Tệp và đường dẫn thêm ở đây thì cả lớp mở được.</p>}{manage && <AddDocs classId={id} />}</div> },
+  ];
+  const links: [string, string][] = [[`${base}/lich`, "Lịch và điểm danh"], ...(manage ? ([[`${base}/hoc-phi`, "Học phí"], [`${base}/cai-dat`, "Cài đặt lớp"]] as [string, string][]) : [])];
+  return (
+    <>
+      <AdsatHeader name={c.profile.full_name} role={c.profile.role} />
+      <main>
+        {!ready && <div className="p-4"><NeedsUpdate /></div>}
+        <Desk
+          title={cls.name}
+          sub={<><Link href="/andsat/teacher" className="font-bold text-brand-700 hover:underline">Tất cả lớp</Link> · {DSAT_COURSES[course]}{c.role === "marking" ? " · Bạn là trợ giảng" : ""}{cls.course !== course ? " · Đang chờ quản trị xác nhận khóa" : ""} · Mã vào lớp <b className="font-mono tracking-widest text-ink">{cls.join_code}</b> <Copy text={cls.join_code} label="Chép" className="font-bold text-brand-700 underline" /></>}
+          actions={<>{links.map(([h, t]) => <Link key={h} href={h} className="btn-soft">{t}</Link>)}<a href={A("giao-vien")} className="btn-soft">Ra đề, in phiếu</a>{students.length > 0 && <a href={`${base}/bang-diem`} download className="btn-soft">Tải bảng điểm</a>}</>}
+          tabs={tabs}
+          data={bd}
+        />
+      </main>
     </>
   );
 }

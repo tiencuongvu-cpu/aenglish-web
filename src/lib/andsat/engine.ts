@@ -65,6 +65,8 @@ export function readItem(item: string): { kind: "code" | "full" | "rw" | "math" 
 }
 
 export type Marked = { kind: string; key: string; name: string; rw: number | null; math: number | null; total: number | null; correct: number; questions: number; seconds: number; skills: Record<string, [number, number]>; detail: Record<string, unknown> };
+/** Added to the saved name of a set done with the clock off, so teachers and parents see it everywhere. */
+export const UNTIMED = " (không tính giờ)";
 const KINDS = new Set(["full", "rw", "math", "code", "diag", "practice"]);
 const text = (v: unknown, n: number) => String(v ?? "").slice(0, n);
 
@@ -111,8 +113,9 @@ export function markResult(raw: unknown): (Marked & { clientId: string; date: nu
   }
   const date = Number(r.date) > 0 && Number(r.date) <= Date.now() + 60_000 ? Number(r.date) : Date.now();
   const total = kind === "full" ? rw! + math! : null;
-  const detail = { id: clientId, kind, key, name: text(r.name, 200), date, mods, ...(rR ? { rR } : {}), ...(rM ? { rM } : {}), ...(rw ? { rw } : {}), ...(math ? { math } : {}), ...(total ? { total } : {}), ...(kind === "code" ? { code: key } : {}) };
-  return { clientId, date, kind, key, name: text(r.name, 200), rw, math, total, correct, questions, seconds: Math.min(86400, seconds), skills, detail };
+  const free = !!(raw as { free?: unknown }).free; // done with the clock off
+  const detail = { id: clientId, kind, key, name: text(r.name, 200), date, mods, ...(rR ? { rR } : {}), ...(rM ? { rM } : {}), ...(rw ? { rw } : {}), ...(math ? { math } : {}), ...(total ? { total } : {}), ...(kind === "code" ? { code: key } : {}), ...(free ? { free: 1 } : {}) };
+  return { clientId, date, kind, key, name: text(r.name, 200) + (free ? UNTIMED : ""), rw, math, total, correct, questions, seconds: Math.min(86400, seconds), skills, detail };
 }
 
 /** Keeps saved progress to a sane shape and size before it is stored. */

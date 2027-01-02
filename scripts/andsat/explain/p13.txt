@@ -1,0 +1,386 @@
+@p13.1 abb679
+S Gạch cụm "on the balcony". Chủ ngữ còn lại: "The flowers".
+S Flowers là số nhiều, và "every morning" cần hiện tại đơn.
+S "The flowers need water".
+B Has needed là số ít, lại là hiện tại hoàn thành, không hợp "every morning".
+C Needing không có are ở trước nên không làm động từ chính.
+D Needs là số ít, hợp với balcony, chữ đứng sát chỗ trống. Đáp án á quân.
+M Danh từ sau on, of, in, with không bao giờ là chủ ngữ. Gạch cụm giới từ trước, chia động từ sau.
+
+@p13.2 c5da0c
+S "Last winter" là mốc đã xong.
+S Động từ cùng câu "SKATED" ở quá khứ đơn.
+S Theo cùng thì: "froze".
+A Has frozen nối tới hiện tại, không đi với last winter. Đáp án á quân, vì "for the first time in thirty years" hay đi với hoàn thành.
+B Will freeze là tương lai.
+D Freezes là hiện tại, lệch với skated.
+M Last, ago, in + năm đã qua, yesterday: quá khứ đơn. Mốc thời gian đã đóng thì không dùng has/have + V3.
+
+@p13.3 1c07a7
+S Ai tự đóng thuyền? "Mia AND her cousins", nhiều người.
+S Phản thân số nhiều: "themselves".
+A Herself chỉ một mình Mia. Đáp án á quân nếu chỉ nhìn tên đầu.
+C Theirselves không có trong tiếng Anh chuẩn.
+D Themself không dùng cho một nhóm người.
+M Câu sau xác nhận: "The work took THEM", "THEY put it". Dạng đúng ghép từ them + selves, không phải their.
+
+@p13.4 e96df1
+S Mái nhà của ai? Của "The new library", một thư viện.
+S Sở hữu số ít của vật: "its", không dấu phẩy trên.
+A Its' không tồn tại.
+B Their là của nhiều người hoặc vật, mà thư viện chỉ có một. Đáp án á quân, vì khi nói người ta hay dùng their cho một tổ chức.
+C It's = it is. "On it is roof" vô nghĩa.
+M Mở it's thành it is: đọc được thì giữ, không đọc được thì là its. His, her, its, their đều không có dấu phẩy trên.
+
+@p13.5 0d5013
+S Sau "asked the players TO" là chuỗi: "ARRIVE early, WARM UP slowly, and ______".
+S Chữ to dùng chung cho cả ba.
+S Mục ba là động từ nguyên mẫu: "drink".
+B To drinking sai dạng, to ở đây cần nguyên mẫu.
+C Drinking lệch với arrive và warm. Đáp án á quân.
+D They should drink là cả một mệnh đề.
+M Với to A, B, and C: to chỉ cần nói một lần. Đọc thử riêng từng mục: asked the players to drink.
+
+@p13.6 7c4a03
+S Gạch "of the paintings in the hallway". Còn "Every one".
+S Every one = từng bức một, số ít.
+S "Has".
+A Having không chia thì.
+B Have hợp với paintings. Đáp án á quân.
+D Are having vừa số nhiều, vừa sai vì have nghĩa là có thì không dùng tiếp diễn.
+M Each, every one, either, neither, one + of + danh từ số nhiều: động từ vẫn số ít.
+
+@p13.7 d6ca47
+S Hai việc trong quá khứ: ta TỚI ga, và tàu RỜI đi.
+S "The platform was empty": tàu đi trước khi ta tới.
+S Việc trước trong quá khứ: "had left".
+A Has left tính tới hiện tại, mà câu chuyện đã qua. Đáp án á quân.
+C Leaves là hiện tại.
+D Will have left cũng đi với by the time, nhưng cho tương lai. Ở đây reached là quá khứ.
+M By the time + quá khứ đơn: had + V3. By the time + hiện tại đơn: will have + V3.
+
+@p13.8 4b8da1
+S Tháp của ai? "Male bowerbirds" và "THE BIRDS decorate": nhiều con.
+S Danh từ số nhiều đã có s thì thêm dấu phẩy sau s.
+S "Birds' towers".
+A Birds's là dạng không tồn tại.
+B Birds thiếu sở hữu, hai danh từ đứng trơ cạnh nhau.
+C Bird's là của một con. Đáp án á quân.
+M Viết số trước (birds), rồi thêm sở hữu ('). Danh từ số nhiều không có s như children thì thêm 's.
+
+@p13.9 e10f1e
+S So vị súp HÔM NAY với HÔM QUA: "better today than ______ yesterday".
+S "The soup" là số ít: it. Yesterday là quá khứ: did.
+S "Than it did yesterday" (did = tasted).
+B Thừa một chữ it ở cuối, và taste nghĩa là có vị thì không dùng tiếp diễn.
+C Does là hiện tại, không đi với yesterday. Đáp án á quân.
+D They là số nhiều, mà súp thì số ít.
+M Do, does, did thay cho động từ đã nói. Chia nó theo mốc thời gian của VẾ SAU than, không theo vế trước.
+
+@p13.10 a72925
+S Gạch "of letters written by the two sisters during the war". Còn "A collection".
+S Số ít, và "recently discovered" là việc đã xong: "was".
+A Have been hợp với letters. Chủ ngữ thì không phải letters.
+B Being không chia thì.
+D Were hợp với letters hoặc sisters, đúng thì nhưng sai số. Đáp án á quân.
+M A collection of, a group of, a list of, a series of: chia theo danh từ ĐẦU. Ngoại lệ hay gặp là a number of (nhiều), dùng số nhiều.
+
+@p13.11 218350
+S "Since 1950" và "HAVE STUDIED": quãng thời gian kéo tới nay.
+S "In that time" chỉ đúng quãng ấy.
+S Hiện tại hoàn thành: "has shrunk".
+A Shrank coi chuyện đã đóng lại trong quá khứ. Đáp án á quân.
+C Will shrink nói về tương lai.
+D Shrinks là thói quen hoặc sự thật chung, không tính tổng từ 1950.
+M Since + mốc, for + khoảng, in that time, so far: has/have + V3. Shrink, shrank, shrunk: sau has dùng cột ba.
+
+@p13.12 32a366
+S "NEITHER the coach NOR her assistants": chia theo vế GẦN động từ.
+S Assistants là số nhiều. Câu sau "They WAITED" là quá khứ.
+S "Were".
+A Is là hiện tại và số ít.
+B Was đúng thì, nhưng chia theo coach ở xa. Đáp án á quân.
+C Has been cũng số ít.
+M Either A or B, neither A nor B: nhìn B. Nếu đổi chỗ (neither her assistants nor the coach) thì thành was.
+
+@p13.13 a23307
+S "What ______ HAS agreed to do": has là số ít.
+S Người hứa là "a company", số ít.
+S "It".
+A They không đi với has. Nói hằng ngày ta hay gọi công ty là they. Đáp án á quân.
+B One = người ta nói chung, không chỉ công ty ấy.
+D Those là số nhiều.
+M Đại từ phải khớp với DANH TỪ nó thay và ĐỘNG TỪ đi sau. Company, team, committee, government trong SAT dùng it.
+
+@p13.14 549a0a
+S "BUILT in 1889 as a temporary attraction": cái gì được xây? Tháp.
+S Ngay sau phẩy phải là tháp.
+S "THE TOWER was nearly taken down in 1909."
+B Plans không được xây năm 1889.
+C It was 1909 when...: it chỉ thời gian. Tháp chỉ xuất hiện về sau. Đáp án á quân.
+D Parisians là người, không được xây.
+M Hỏi ai hoặc cái gì + cụm mở đầu, rồi chỉ đọc chủ ngữ của bốn đáp án. Nội dung cả bốn câu đều đúng sự thật, khác nhau ở chủ ngữ.
+
+@p13.15 3d2222
+S Gạch phần giữa hai phẩy: ", together with the tunnels that lead to it,".
+S Còn: "the cave ______ formed". Số ít, chuyện đã xong: "was".
+A Are là số nhiều và hiện tại.
+C Have been là số nhiều.
+D Were cộng thêm tunnels vào. Chỉ chữ AND mới cộng được. Đáp án á quân.
+M Together with, along with, as well as, in addition to không làm chủ ngữ thành số nhiều. Chúng nằm giữa hai phẩy nên gạch đi.
+
+@p13.16 0c0c16
+S Khuôn "prefers VEGETABLES... to ______ shipped from other countries".
+S Cần đại từ thay cho vegetables và nhận được cụm "shipped from..." theo sau.
+S Số nhiều: "those".
+A Them là số nhiều, nhưng không có cụm bổ nghĩa đứng sau được. Đáp án á quân.
+B It là số ít.
+C That nhận được bổ nghĩa, nhưng là số ít.
+M Trong so sánh: that of/that + V3 thay danh từ số ít, those of/those + V3 thay số nhiều. Không dùng it, them ở chỗ này.
+
+@p13.17 4604a6
+S "The director ASKED THAT every actor ______": đây là yêu cầu.
+S Sau ask/demand/insist/recommend that, động từ để nguyên mẫu, không chia.
+S "Be".
+A Is chia theo every actor như câu thường. Đáp án á quân.
+B Was chia theo asked, cũng sai khuôn.
+C Being không làm động từ của mệnh đề that.
+M Dấu hiệu: động từ yêu cầu, đề nghị + that. Nguyên mẫu của is/are/was là BE. Phủ định là not be.
+
+@p13.18 6984ea
+S Chỗ trống đứng sau người: "The archaeologist".
+S Nó làm chủ ngữ cho "discovered".
+S Người + chủ ngữ: "who".
+B Which dùng cho vật.
+C Whom là tân ngữ, không tự discovered được. Nghe trang trọng nên dễ chọn. Đáp án á quân.
+D Whose cần danh từ theo sau, như whose team.
+M Thử thay: HE/SHE discovered thì dùng who. Discovered HIM/HER thì dùng whom.
+
+@p13.19 ea4f95
+S Chủ ngữ: "its streets", số nhiều.
+S Đường phố ĐƯỢC thiết kế, không tự thiết kế: bị động.
+S "Are still designed".
+A Is là số ít, hợp với city chứ không hợp với streets. Đáp án á quân.
+C Still designing không có động từ chia.
+D Designs là số ít và chủ động.
+M Hai câu hỏi: mấy cái, và làm hay bị? Loại theo số trước (A, D), rồi loại theo dạng (C).
+
+@p13.20 0ff8f2
+S Khuôn: SPEND + thời gian + V-ing.
+S "Spent years searching for a safe cure".
+A To search nghe như chỉ mục đích, nhưng spend time không đi với to. Đáp án á quân.
+B Searched là động từ chia thứ hai mà không có and.
+D Search nguyên mẫu không theo sau được "years".
+M Spend/waste time + V-ing, have trouble + V-ing, keep + V-ing. Học theo cụm.
+
+@p13.21 f55bb7
+S Chỗ trống tả cách làm gì? Cách "were WRITTEN".
+S Tả động từ thì cần trạng từ: "confusingly".
+S "So confusingly THAT three of the four teams" dựng ngược kệ.
+A Confused tả NGƯỜI bị rối.
+B Confusion là danh từ.
+C Confusing tả vật gây rối. Instructions đúng là confusing, nhưng chỗ trống tả written. Đáp án á quân.
+M The instructions were confusing (tả instructions). The instructions were written confusingly (tả written). Nhìn động từ đứng trước chỗ trống.
+
+@p13.22 e2414d
+S "AMONG the museum's treasures" là cụm giới từ, không phải chủ ngữ.
+S Chủ ngữ đứng sau: "a wooden comb". Số ít.
+S "Is".
+B Are hợp với treasures. Đáp án á quân.
+C Were cũng theo treasures, và lệch với "that IS more than six thousand years old".
+D Have been là số nhiều.
+M Câu mở bằng among, on, in, behind + nơi chốn: lật lại. A wooden comb is among the treasures.
+
+@p13.23 2540ed
+S Mệnh đề sau: "the crime changes a small town". Có chủ ngữ, động từ, tân ngữ, không thiếu gì.
+S Cần từ chỉ cách thức: "how".
+A What phải làm chủ ngữ hoặc tân ngữ, mà mệnh đề đã đủ. Đáp án á quân.
+C Which cần danh từ hoặc vài thứ để chọn.
+D That không đứng ngay sau giới từ about.
+M About what + câu THIẾU (about what the crime changes). About how + câu ĐỦ. Đếm xem mệnh đề sau đã đủ thành phần chưa.
+
+@p13.24 85f719
+S "If the bees HAD NOT BEEN moved": trái với chuyện đã qua.
+S Vế chính: would have + V3.
+S "Would have died". Câu sau "Instead" xác nhận ong đã được cứu.
+A Had died lặp dạng của vế if. Đáp án á quân.
+B Would die đi với if + quá khứ đơn, nói về hiện tại.
+D Will die đi với if + hiện tại, nói về tương lai.
+M If + had V3, ... would have V3. Had chỉ ở vế if, would chỉ ở vế chính.
+
+@p13.25 a9f0ef
+S Khuôn: HAVE + người + nguyên mẫu (nhờ, bảo ai làm gì).
+S "By having employees stand in a shower".
+A To stand đi với get, ask, tell, không đi với have. Đáp án á quân.
+B Stood là quá khứ, không theo khuôn.
+C Have stood chồng thêm một chữ have vô cớ.
+M Have/make/let + người + V nguyên mẫu. Get/ask/allow + người + to V. Having ở đây vẫn là động từ have ấy, chỉ đứng sau by.
+
+@p13.26 3330b4
+S "THE number of species": chủ ngữ là the number, số ít.
+S "Since the factory closed": hiện tại hoàn thành.
+S "Has doubled".
+A Doubling không chia thì.
+C Double là số nhiều và hiện tại đơn.
+D Have doubled đúng thì, nhưng chia theo species. Đáp án á quân.
+M THE number of + số nhiều: has (con số ấy). A number of + số nhiều: have (nhiều cái).
+
+@p13.27 bec210
+S "HANGING from the ceiling": cái gì treo? Những cây đàn.
+S Ngay sau phẩy phải là "dozens of violins".
+S Đáp án A. Câu sau "SOME had no strings" cũng nói về đàn.
+B Ông chủ không treo trên trần.
+C Chúng tôi cũng không. Nghe tự nhiên vì là lời kể. Đáp án á quân.
+D Repairs không treo được.
+M Cụm V-ing mở đầu tả chủ ngữ ngay sau phẩy. Dựng hình trong đầu: ai đang đu trên trần nhà?
+
+@p13.28 0dae9a
+S Chủ ngữ là cả cụm "What makes them so different", tính là số ít.
+S Gạch ", according to museum guides who have listened... for a decade,".
+S Còn "What makes them so different IS not the notes".
+A Being không chia thì.
+B Have been là số nhiều.
+D Are hợp với guides đứng trước hoặc notes đứng sau. Cả hai không phải chủ ngữ. Đáp án á quân.
+M What + mệnh đề làm chủ ngữ: động từ số ít. Đừng chia theo danh từ đứng SAU be.
+
+@p13.29 0e1380
+S Gạch "of the city's older buses" và phần dài giữa hai phẩy.
+S Còn: "the RELIABILITY ______ higher than THAT of the electric buses".
+S Số ít, kể chuyện đã qua: "was".
+B Having been không chia thì.
+C Are là số nhiều và hiện tại.
+D Were hợp với buses, thirty years, parts, others. Đáp án á quân.
+M Chữ that ở vế sau than thay cho reliability và là số ít. Nó xác nhận chủ ngữ của bạn.
+
+@p13.30 e55937
+S "A FINDING that, ..., ______ the belief": that thay cho a finding.
+S Gạch ", as those who teach her work... like to point out,".
+S "A finding that contradicts".
+A Contradict chia theo those hoặc students trong lời chen. Đáp án á quân.
+B Contradicting để mệnh đề that không có động từ.
+D To contradict cũng vậy.
+M Danh từ + that + lời chen + động từ: động từ chia theo DANH TỪ đứng trước that. Lời chen có động từ riêng (teach, like), đừng lấy nhầm.
+
+@p13.31 ea9ce0
+S "By REQUESTING THAT the soloist ______ given an hour to rest": một lời yêu cầu.
+S Gạch hai mệnh đề whose ở giữa.
+S Nguyên mẫu: "the soloist BE given".
+A Were thường gặp sau if hoặc wish, không sau request.
+B Was chia theo quá khứ của surprised. Đáp án á quân.
+C Is chia theo soloist như câu thường.
+M Request, demand, insist, suggest, recommend + that + ai + V nguyên mẫu. Người ra đề chèn câu dài để bạn quên chữ requesting.
+
+@p13.32 f8050c
+S "UNLIKE a photograph": so một BỨC ẢNH với thứ gì?
+S Phải là một tác phẩm cùng loại: "a painting".
+S Đáp án B có a painting làm chủ ngữ.
+A So bức ảnh với "the changes".
+C So bức ảnh với họa sĩ, tức là vật với người. Đáp án á quân.
+D "In a painting" chỉ là cụm giới từ, chủ ngữ là an entire afternoon.
+M Unlike A, B: B là CHỦ NGỮ sau phẩy. Có chữ painting trong câu chưa đủ, nó phải đứng làm chủ ngữ.
+
+@p13.33 1f6652
+S Gạch phần giữa hai phẩy ", having evolved... to be afraid,".
+S Còn: "The island's BIRDS ______ visitors to walk". Thiếu động từ chính, chủ ngữ số nhiều.
+S "Allow". Câu sau "have not changed" cho biết chuyện vẫn đúng hôm nay.
+A Allowing để câu không có động từ chính. Đáp án á quân.
+C To allow cũng không chia.
+D Allows là số ít, hợp với island hoặc animal.
+M Having evolved là V-ing nên không tính. Might have taught, be afraid nằm trong mệnh đề phụ. Mỗi câu phải có một động từ chia cho chủ ngữ chính.
+
+@p13.34 26f165
+S Chủ ngữ đầu câu: "EACH of the eleven poems". Each là số ít.
+S Gạch hai mệnh đề "that the critics... had dismissed" và "that the poet's own publisher had advised...".
+S "Each... WAS later set to music".
+B Have been là số nhiều.
+C Being không chia thì.
+D Were hợp với poems. Cụm "some of THEM" phía sau càng kéo về số nhiều. Đáp án á quân.
+M Each of + số nhiều: số ít. Dù phía sau có them, chủ ngữ của động từ vẫn là each.
+
+@p13.35 0ab6da
+S Hai việc: đối thủ "ANNOUNCED their solution in 1931", và bà giải ra "MONTHS BEFORE".
+S Việc xảy ra trước một việc quá khứ: had + V3.
+S "Had solved".
+A Solves là hiện tại. Suggest ở hiện tại vì sổ còn đó, nhưng việc giải thì đã qua.
+B Will have solved là tương lai.
+D Has solved nối tới bây giờ, không đi với mốc 1931. Đáp án á quân vì hợp với suggest.
+M Before + quá khứ đơn: việc kia lùi thêm một bước thành had V3. Chia theo mốc gần việc ấy, không theo động từ đầu câu.
+
+@p13.36 4b289d
+S Khuôn: "less FOR its beauty... than FOR ______ it revealed".
+S "It revealed" thiếu tân ngữ: tiết lộ CÁI GÌ?
+S What vừa là tân ngữ của revealed, vừa đứng sau for: "what".
+A How không làm tân ngữ. Revealed vẫn thiếu. Đáp án á quân.
+B That không đứng ngay sau giới từ.
+C Which cần một danh từ trước nó để thay.
+M What = the thing that. Thử thay: for THE THING THAT it revealed, nghe trọn.
+
+@p13.37 41ed32
+S Chủ ngữ: "NEITHER of the proposals". Neither là số ít.
+S Gạch "that the architects submitted..." và phần giữa hai phẩy.
+S "Neither... takes into account".
+A Are taking là số nhiều.
+B Having taken không chia thì.
+C Take hợp với proposals hoặc residents. Đáp án á quân.
+M Neither OF + số nhiều: số ít. Neither A NOR B: chia theo B. Hai khuôn khác nhau.
+
+@p13.38 c0ae7b
+S "Few OF ______ had ever seen the sea": sau giới từ of, chỉ người.
+S Người + tân ngữ: "whom".
+A Which dùng cho vật.
+B Few of them had seen là một câu đủ, đặt giữa hai phẩy sẽ thành hai câu dính phẩy. Đáp án á quân.
+D Who là chủ ngữ, không đứng sau of.
+M Few of whom, most of which, some of whose: mệnh đề phụ, đi sau phẩy được. Few of them: câu riêng, cần chấm hoặc chấm phẩy.
+
+@p13.39 c8971c
+S Câu chính đã đủ: "the researchers KEEP every sample on ice".
+S Phần sau phẩy chú thêm cách làm, không có and.
+S Dùng V-ing: "transferring".
+B They transfer là câu mới, chỉ có phẩy ở trước thì sai. Đáp án á quân.
+C Transferred là quá khứ hoặc bị động, không hợp với keep.
+D Transfers là số ít và là động từ chia thứ hai không có liên từ.
+M Câu đủ, V-ing...: việc đi kèm của cùng chủ ngữ. Muốn dùng transfer thì phải có and ở trước.
+
+@p13.40 52f184
+S "Of these TWO": chỉ so hai bản.
+S So hai thì dùng so sánh hơn, kể cả khi có the: "by far the SHORTER".
+A More short sai dạng, tính từ một âm tiết thêm -er.
+C Most short sai cả hai điều.
+D Shortest dành cho ba trở lên. By far the thường đi với nhất nên dễ nhầm. Đáp án á quân.
+M Tìm con số: two, both, pair thì -er/more. Three, all, among thì -est/most.
+
+@p13.41 cc44a0
+S Gạch ", which a survey... had predicted would take at least a century,".
+S Còn: "the RECOVERY of the reefs ______ after only fifteen years".
+S Cần động từ chia, số ít: "was nearly complete".
+B Nearly completing không chia thì.
+C Were hợp với reefs. Đáp án á quân.
+D Nearly complete là tính từ trơ, thiếu be.
+M Lời chen có hai động từ (had predicted, would take), nhưng không cái nào của recovery. Gạch lời chen rồi hỏi: recovery làm gì?
+
+@p13.42 bf4979
+S "TO UNDERSTAND why a structure... had failed": ai muốn hiểu? Các kỹ sư.
+S Ngay sau phẩy phải là người ấy.
+S "ENGINEERS built a model". Câu sau "THEY placed it" cũng cần engineers ở trước.
+A The failure không muốn hiểu gì.
+B Chủ ngữ là building a model. Có engineers, nhưng chỉ ở dạng sở hữu. Đáp án á quân.
+C A model không đi tìm hiểu.
+M Cụm To + động từ mở đầu chỉ mục đích của CHỦ NGỮ sau phẩy. Dùng đại từ they ở câu sau để kiểm lại.
+
+@p13.43 437824
+S Sau "have announced THAT" cần một câu: chủ ngữ + động từ.
+S "______ considering a move": cần they + are.
+S "They're".
+A There = ở đó. Không có are.
+B Their = của họ, cần danh từ. Đọc nghe giống hệt nên dễ nhầm. Đáp án á quân.
+D Theirs = cái của họ, đứng một mình.
+M Mở they're thành they are rồi đọc lại. Câu sau "not, THEY added" cho biết người làm là organizers.
+
+@p13.44 951a19
+S Chủ ngữ: "THE SPREAD of coffeehouses". Số ít.
+S Gạch ", along with cheaper printing, faster mail, and the habit...,".
+S "The spread SEEMS to have changed".
+A Seem cộng cả printing, mail, habit vào. Along with không cộng được. Đáp án á quân.
+C Seeming không chia thì.
+D Have seemed là số nhiều.
+M Danh sách dài có and nằm trong lời chen along with vẫn phải gạch hết. Chỉ giữ danh từ đầu tiên: the spread.

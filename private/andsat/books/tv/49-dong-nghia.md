@@ -80,14 +80,14 @@ Khi hai đáp án "đều đúng nghĩa tiếng Việt", câu trả lời nằm 
 @drill Chọn từ khớp nhất
 - After three days, the fever finally ______. (abated / curtailed) => abated || Tự dịu đi, không có ai cắt.
 - A ship's log found in 1998 ______ the sailor's story. (refutes / corroborates), confirming both the date and the place. => corroborates || Clue: confirming.
-- The minister was ______ in public, weighing every word. (circumspect / fastidious) => circumspect
+- The minister was ______ in public, weighing every word. (circumspect / fastidious) => circumspect || *Circumspect*: thận trọng. *Fastidious*: kỹ tính tới từng chi tiết.
 - The ending is ______: she may be leaving or arriving. (vague / ambiguous) => ambiguous || Đúng hai cách hiểu.
 - Some reviewers ______ the conclusion, though none has shown it to be false. (refute / dispute) => dispute || Clue: chưa ai chứng minh sai.
-- The chorus is ______ to the play; remove it and nothing makes sense. (integral / significant) => integral
+- The chorus is ______ to the play; remove it and nothing makes sense. (integral / significant) => integral || *Integral*: bỏ đi là hỏng. *Significant* chỉ là quan trọng.
 - He ______ that his own estimate had been too high. (conceded / concurred) => conceded || Nhận điều bất lợi cho mình.
-- Her reply was ______: "No." (succinct / verbose) => succinct
+- Her reply was ______: "No." (succinct / verbose) => succinct || Trả lời một chữ là rất ngắn gọn; *verbose* là dài dòng.
 - Tenants ______ to the rule without a word, though none liked it. (endorsed / acquiesced) => acquiesced || Miễn cưỡng, im lặng.
-- The 2020 guide was ______ by a corrected edition. (displaced / superseded) => superseded
+- The 2020 guide was ______ by a corrected edition. (displaced / superseded) => superseded || Bản mới thay vì bản cũ **lỗi thời**. *Displaced* là đẩy khỏi chỗ.
 :::sum Ba câu hỏi tách đồng nghĩa
 - **Mức độ**: nhẹ hay mạnh? *dispute* hay *refute*?
 - **Khen hay chê**: *tenacious* hay *obstinate*?

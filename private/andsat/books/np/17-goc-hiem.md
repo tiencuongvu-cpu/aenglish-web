@@ -49,10 +49,10 @@ Không *remains*, không *remained*.
 @drill Sửa câu, hoặc ghi "đúng"
 - The novelist, Kim Do, wrote nine books. => Bỏ hai dấu phẩy || *The novelist* chưa đủ để biết là ai.
 - My phone's battery lasts longer than my sister. => longer than my sister's || So pin với pin.
-- The rule requires that every visitor signs the book. => requires that every visitor sign the book
+- The rule requires that every visitor signs the book. => requires that every visitor sign the book || *Require that* + nguyên mẫu, dù chủ ngữ là *every visitor*.
 - The conductor, who the players admired, retired. => whom the players admired || They admired **him**.
-- The islands that lie farthest north are uninhabited. => Đúng
-- Tools including, hammers and saws, were sold. => Tools, including hammers and saws, were sold.
+- The islands that lie farthest north are uninhabited. => Đúng || Mệnh đề *that* cần thiết nên không phẩy; *islands* đi với *are*.
+- Tools including, hammers and saws, were sold. => Tools, including hammers and saws, were sold. || Phần chen mở **trước** *including*, và đóng sau *saws*.
 :::sum Nhớ sau chương này
 - Bỏ được thì hai dấu phẩy; không bỏ được thì không dấu.
 - So sánh: *that of* cho số ít, *those of* cho số nhiều.

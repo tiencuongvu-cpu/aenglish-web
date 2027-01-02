@@ -50,10 +50,10 @@
 :::
 %end
 @drill Cần so sánh những số nào?
-- Fertilizer helped wheat but not barley. => Lúa mì có và không có phân; lúa mạch có và không có phân
-- The older the bridge, the more repairs it needed. => Tuổi và số lần sửa của nhiều cầu, xếp theo tuổi
-- Ticket price is not the only thing that affects attendance. => Hai nơi cùng giá vé mà số khách khác nhau
-- The gap between the two schools narrowed. => Hiệu số năm đầu và hiệu số năm cuối
+- Fertilizer helped wheat but not barley. => Lúa mì có và không có phân; lúa mạch có và không có phân || Hai tác dụng trên hai loại cây: bốn con số, hai hiệu.
+- The older the bridge, the more repairs it needed. => Tuổi và số lần sửa của nhiều cầu, xếp theo tuổi || *The older ... the more* là một xu hướng, cần nhiều cặp chứ không phải một.
+- Ticket price is not the only thing that affects attendance. => Hai nơi cùng giá vé mà số khách khác nhau || Giữ giá vé như nhau mà khách vẫn khác thì phải có yếu tố khác.
+- The gap between the two schools narrowed. => Hiệu số năm đầu và hiệu số năm cuối || *Narrowed* so hai khoảng cách ở hai thời điểm: bốn con số.
 ## Câu mẫu
 @ex r.p1.20
 @ex r.b1.16

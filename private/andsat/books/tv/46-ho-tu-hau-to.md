@@ -62,13 +62,13 @@ Bạn học *skeptic*. Nếu dừng ở đó, bạn có một từ. Nếu học 
 - Her ______ (skeptic) about the results was shared by the editors. => skepticism || Sau tính từ sở hữu *her* cần danh từ.
 - The evidence, though ______ (speculate), is intriguing. => speculative || Tính từ tả evidence.
 - The council voted to ______ (null) the agreement. => nullify || Sau *to* cần động từ.
-- The ______ (scarce) of water shaped every custom. => scarcity
-- The instructions were ______ (ambiguity), and the crew chose the wrong door. => ambiguous
+- The ______ (scarce) of water shaped every custom. => scarcity || Sau *The* và trước *of* là danh từ.
+- The instructions were ______ (ambiguity), and the crew chose the wrong door. => ambiguous || Sau *were* cần tính từ.
 - He argued ______ (persuade) that the letters were genuine. => persuasively || Tả động từ argued.
-- The witness's account is hardly ______ (rely). => reliable
-- The ______ (resilient) of the coral surprised the team. => resilience
+- The witness's account is hardly ______ (rely). => reliable || *Hardly* đứng trước tính từ: hầu như không đáng tin.
+- The ______ (resilient) of the coral surprised the team. => resilience || *The ... of the coral* cần danh từ.
 - The two species are ______ (distinguish) only by their songs. => distinguishable || Có thể phân biệt được.
-- Editors praised the ______ (original) of the plot. => originality
+- Editors praised the ______ (original) of the plot. => originality || *Praised the ...* cần danh từ: **tính độc đáo**.
 :::sum Mang theo từ chương này
 - Mỗi từ mới: hỏi đủ danh, động, tính, trạng, phủ định.
 - Đuôi từ cho biết từ loại, nhưng *costly, timely, appraisal, initiative* là ngoại lệ hay gặp.

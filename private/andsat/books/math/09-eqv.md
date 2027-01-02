@@ -78,12 +78,12 @@ Chỉ được rút gọn **nhân tử**, không rút gọn số hạng. $\frac{
 :::
 %end
 @drill Viết gọn
-- $(2x - 3)^2$ => $4x^2 - 12x + 9$
-- $x^2 - 49$ => $(x - 7)(x + 7)$
-- $\frac{x^2 + 5x}{x}$ với $x \ne 0$ => $x + 5$
+- $(2x - 3)^2$ => $4x^2 - 12x + 9$ || Số hạng giữa: $2 \cdot 2x \cdot 3 = 12x$.
+- $x^2 - 49$ => $(x - 7)(x + 7)$ || Hiệu hai bình phương: $49 = 7^2$.
+- $\frac{x^2 + 5x}{x}$ với $x \ne 0$ => $x + 5$ || Rút nhân tử: $x(x + 5)$, rồi mới giản ước $x$.
 - $(3x^2)^3$ => $27x^6$ || Số 3 cũng được lũy thừa.
-- $\sqrt{x^5}$ với $x > 0$ => $x^{\frac{5}{2}}$
-- $8^{\frac{2}{3}}$ => 4
+- $\sqrt{x^5}$ với $x > 0$ => $x^{\frac{5}{2}}$ || Căn bậc hai là mũ $\frac{1}{2}$: $5 \cdot \frac{1}{2}$.
+- $8^{\frac{2}{3}}$ => 4 || Căn bậc ba của 8 là 2, rồi $2^2$.
 @ex r.ma.11
 @ex r.ma.12
 %deep

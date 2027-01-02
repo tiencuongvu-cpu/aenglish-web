@@ -77,12 +77,12 @@
 | margin of error | biên sai số |
 | population, sample | tổng thể, mẫu |
 @drill Viết thành ký hiệu
-- 7 less than twice a number n => $2n - 7$
-- The product of 4 and the sum of x and 3 => $4(x + 3)$
-- m is at least 20 more than k => $m \ge k + 20$
-- p is 15% less than q => $p = 0{,}85q$
-- The square of a number is 6 more than the number. => $x^2 = x + 6$
-- w is 250% of z => $w = 2{,}5z$
+- 7 less than twice a number n => $2n - 7$ || *Less than* đảo thứ tự: số 7 viết sau.
+- The product of 4 and the sum of x and 3 => $4(x + 3)$ || *The sum* là một khối nên cần ngoặc; $4x + 3$ là sai.
+- m is at least 20 more than k => $m \ge k + 20$ || *At least* là từ mức đó trở lên: $\ge$.
+- p is 15% less than q => $p = 0{,}85q$ || Bớt 15% thì còn 85%, không phải nhân 0,15.
+- The square of a number is 6 more than the number. => $x^2 = x + 6$ || Chữ *is* chính là dấu bằng.
+- w is 250% of z => $w = 2{,}5z$ || 250% là 2,5 lần, chưa cộng thêm gì.
 - r is 250% greater than z => $r = 3{,}5z$ || Phải cộng thêm chính $z$.
-- The ratio of cats to dogs is 3 to 5, and there are 40 animals. => $3k + 5k = 40$
+- The ratio of cats to dogs is 3 to 5, and there are 40 animals. => $3k + 5k = 40$ || Mèo 3 phần, chó 5 phần, tổng 8 phần: $k = 5$.
 > tip Mỗi ngày đọc to 10 dòng và viết ký hiệu mà không nhìn cột phải. Khi bảng này thành phản xạ, bạn đọc đề nhanh hơn hẳn.

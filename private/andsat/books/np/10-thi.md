@@ -46,13 +46,13 @@ Không có will hay would trong mệnh đề if.
 :::
 %end
 @drill Chọn thì đúng
-- Since 1990 the lake (lost / has lost) half its water. => has lost
-- By the time rescuers arrived, the crew (left / had left). => had left
-- Every spring the river (floods / flooded) the lower field. => floods
-- In 1969 she (has sold / sold) her first painting. => sold
-- In the film, a boy (learns / learned) to fly a kite. => learns
-- The mayor promised that the bridge (will / would) open in May. => would
-- If the bees (disappeared / would disappear), the orchards would fail. => disappeared
+- Since 1990 the lake (lost / has lost) half its water. => has lost || *Since 1990* kéo từ lúc đó đến nay.
+- By the time rescuers arrived, the crew (left / had left). => had left || *By the time* + quá khứ: việc xảy ra trước dùng *had*.
+- Every spring the river (floods / flooded) the lower field. => floods || *Every spring* là thói quen ở hiện tại.
+- In 1969 she (has sold / sold) her first painting. => sold || *In 1969* là thời điểm đã qua hẳn, không dùng *has*.
+- In the film, a boy (learns / learned) to fly a kite. => learns || Kể nội dung phim, sách thì dùng hiện tại.
+- The mayor promised that the bridge (will / would) open in May. => would || Lời hứa trong quá khứ về tương lai: *will* lùi thành *would*.
+- If the bees (disappeared / would disappear), the orchards would fail. => disappeared || Vế sau có *would* thì vế *if* dùng quá khứ, không dùng *would*.
 ## Câu mẫu
 @ex r.g10.1
 %deep

@@ -44,11 +44,11 @@ Mỗi module thường chỉ có một câu, nhưng nó dài và nhiều học s
 :::
 %end
 @drill Quan hệ giữa hai ý là gì?
-- 1: Coffee improves memory. 2: The tests measured attention, not memory. => Nghi ngờ phương pháp đo
-- 1: The wall was built to keep enemies out. 2: It had fifty gates and no towers; it was built to tax trade. => Giải thích khác về mục đích
-- 1: Planting trees cools cities. 2: It does, provided that the trees are watered through their first summers. => Bác một phần, thêm điều kiện
-- 1: Crows remember human faces. 2: In another city, crows scolded a man years after he had trapped them. => Ủng hộ, thêm bằng chứng
-- 1: The poet wrote alone. 2: Her drafts are covered in another person's handwriting. => Bác bằng bằng chứng trực tiếp
+- 1: Coffee improves memory. 2: The tests measured attention, not memory. => Nghi ngờ phương pháp đo || Text 2 không nói cà phê vô ích, chỉ nói bài thử đo **nhầm thứ**.
+- 1: The wall was built to keep enemies out. 2: It had fifty gates and no towers; it was built to tax trade. => Giải thích khác về mục đích || Cùng công nhận bức tường; khác nhau ở chỗ xây để **làm gì**.
+- 1: Planting trees cools cities. 2: It does, provided that the trees are watered through their first summers. => Bác một phần, thêm điều kiện || *It does* là đồng ý; *provided that* là điều kiện thêm vào.
+- 1: Crows remember human faces. 2: In another city, crows scolded a man years after he had trapped them. => Ủng hộ, thêm bằng chứng || Nơi khác, thời gian dài hơn, kết quả giống.
+- 1: The poet wrote alone. 2: Her drafts are covered in another person's handwriting. => Bác bằng bằng chứng trực tiếp || Nét chữ người khác chống lại đúng chữ *alone*.
 ## Câu mẫu
 @ex r.p1.12
 @ex r.b1.7

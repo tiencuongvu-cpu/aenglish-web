@@ -147,7 +147,7 @@
   "d": "Một nghìn từ học thuật chia 40 bài theo chủ đề. Mỗi từ có phiên âm, họ từ, đồng nghĩa, trái nghĩa, collocation và hai câu ví dụ. Có 40 gốc từ và các nhóm từ dễ nhầm.",
   "q": 106,
   "pdf": "adsat-tv.pdf",
-  "mb": 12.6,
+  "mb": 12.7,
   "ch": [
    {
     "n": "01",
@@ -508,9 +508,9 @@
   "g": "¶",
   "who": "Sách chính của khóa Basic 1400.",
   "d": "Mỗi dạng câu một chương: dấu hiệu nhận ra, cách nghĩ từng bước, câu mẫu mổ xẻ kỹ, rồi bài luyện từ dễ tới khó.",
-  "q": 145,
+  "q": 164,
   "pdf": "adsat-rw.pdf",
-  "mb": 3.8,
+  "mb": 4.4,
   "ch": [
    {
     "n": "01",
@@ -630,6 +630,20 @@
     "t": "Từ điển đáp án sai",
     "p": "Phần 6: Sổ tay",
     "d": "Mười kiểu đáp án sai lặp lại trong mọi dạng, cách nhận ra và cách gọi tên"
+   },
+   {
+    "n": "18",
+    "f": "18-van-chuong.md",
+    "t": "Văn chương: truyện, thơ và kịch",
+    "p": "Phần 7: Đào sâu",
+    "d": "Đọc câu cổ, câu đảo, giọng mỉa mai; hai bài thơ, một cảnh kịch, hai đoạn truyện mổ từng dòng"
+   },
+   {
+    "n": "19",
+    "f": "19-bieu-do.md",
+    "t": "Đọc biểu đồ cột và biểu đồ đường",
+    "p": "Phần 7: Đào sâu",
+    "d": "Từ hình sang câu: trục, đơn vị, khoảng cách giữa hai đường, và chín câu luyện có biểu đồ"
    }
   ]
  },

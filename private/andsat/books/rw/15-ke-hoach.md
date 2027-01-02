@@ -6,8 +6,8 @@
 | 1 | Chương 1 đến 3; Ngữ pháp 1 đến 4 | Bài chẩn đoán, tập tháo câu dài mỗi ngày |
 | 2 | Chương 4, 5; Ngữ pháp 5 đến 8 | 20 câu mỗi dạng, chưa tính giờ |
 | 3 | Chương 6, 7; Ngữ pháp 9 đến 12 | Bắt đầu tính giờ từng nhóm 9 câu |
-| 4 | Chương 8, 9; Ngữ pháp 13 đến 16 | Đề thi thử số 1, chữa cả hai ngày sau |
-| 5 | Chương 10, 12, 13 | Làm lại toàn bộ câu trong sổ lỗi |
+| 4 | Chương 8, 9, 19; Ngữ pháp 13 đến 16 | Đề thi thử số 1, chữa cả hai ngày sau |
+| 5 | Chương 10, 12, 13, 18 | Làm lại toàn bộ câu trong sổ lỗi |
 | 6 | Chương 11, 14, 16 | Đề thi thử số 2, chữa, nghỉ một ngày trước khi thi |
 Mỗi ngày thêm một bài trong sách Từ vựng, 15 phút, và phần từ đến hạn ôn.
 ## Một buổi 60 phút

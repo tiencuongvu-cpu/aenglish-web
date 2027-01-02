@@ -68,10 +68,10 @@ At this level almost every lost point is careless. Sau mỗi câu, đúng ba vi�
 2. Thay kết quả vào một điều kiện **chưa dùng**.
 3. Hỏi: đơn vị, dấu, nguyên hay không nguyên?
 @drill Nước đi nào mở bài?
-- $3x + 5y = 21$, $5x + 3y = 27$. Find $x + y$. => Ask for less: cộng, $8(x + y) = 48$, được 6
-- $f(2) = f(10)$, $f$ bậc hai. Hoành độ đỉnh? => Symmetry: 6
-- $a(x + 3) = 4x + b$ đúng với mọi $x$. Find $b$. => Match the forms: $a = 4$, $b = 12$
-- Pha 10 lít dung dịch 30% với nước để còn 12%. Thêm mấy lít? => What does not change: chất tan 3 lít, tổng $3 \div 0{,}12 = 25$, thêm 15 lít
+- $3x + 5y = 21$, $5x + 3y = 27$. Find $x + y$. => Ask for less: cộng, $8(x + y) = 48$, được 6 || Hệ số 3, 5 và 5, 3 đổi chỗ cho nhau: cộng lại là đều.
+- $f(2) = f(10)$, $f$ bậc hai. Hoành độ đỉnh? => Symmetry: 6 || $\frac{2 + 10}{2}$.
+- $a(x + 3) = 4x + b$ đúng với mọi $x$. Find $b$. => Match the forms: $a = 4$, $b = 12$ || *Mọi $x$* thì so từng hệ số: $3a = b$.
+- Pha 10 lít dung dịch 30% với nước để còn 12%. Thêm mấy lít? => What does not change: chất tan 3 lít, tổng $3 \div 0{,}12 = 25$, thêm 15 lít || Thêm nước thì chất tan giữ nguyên, chỉ tổng đổi.
 %deep
 :::sum One question for each move
 - Mình đang tìm **nhiều hơn** đề hỏi không?

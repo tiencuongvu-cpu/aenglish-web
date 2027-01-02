@@ -75,10 +75,10 @@ Lõi: **the discovery was among the results**. Cả câu nói: các loài ấy k
 - The map of the city's underground rivers hangs in the mayor's office. => map ... hangs || Rivers nằm trong cụm of.
 - Several paintings donated by the widow of a sea captain remain in storage. => paintings ... remain || Donated là bổ nghĩa.
 - At the edge of the desert stands a row of wooden houses. => a row ... stands || Đảo ngữ, chủ ngữ là a row, số ít.
-- What surprised the committee was the low cost of the repairs. => What surprised the committee ... was
+- What surprised the committee was the low cost of the repairs. => What surprised the committee ... was || Cả mệnh đề *What ...* là chủ ngữ, tính là số ít. *Surprised* chỉ là động từ bên trong nó.
 - The theory that birds descended from dinosaurs gained support in the 1970s. => theory ... gained || Descended là động từ của mệnh đề that.
-- Learning the names of the stars helped sailors cross the ocean. => Learning the names of the stars ... helped
-- The scientist who discovered the first of the caves never returned to it. => scientist ... returned
+- Learning the names of the stars helped sailors cross the ocean. => Learning the names of the stars ... helped || Cụm *-ing* làm chủ ngữ; *stars* không phải chủ ngữ.
+- The scientist who discovered the first of the caves never returned to it. => scientist ... returned || *Discovered* nằm trong mệnh đề *who*; động từ chính là *returned*.
 - Between the two hills runs a stream fed by melting snow. => a stream ... runs || Fed là bổ nghĩa.
 ## Câu mẫu
 @ex r.g02.1

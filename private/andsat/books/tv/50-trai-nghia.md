@@ -76,13 +76,13 @@ Câu Words in Context rất hay có hai vế ngược nhau: *although, but, unli
 :::
 > warn Không phải câu nào cũng cần trái nghĩa. *Because, indeed, in fact, so ... that* và dấu hai chấm báo **cùng chiều**. Đọc từ nối trước, rồi mới quyết định lấy đồng nghĩa hay trái nghĩa.
 @drill Điền từ nhờ cặp trái nghĩa
-- Far from being lush, the plateau is ______. (arid / humid) => arid
-- Although the drug alleviates pain, it can ______ nausea. (exacerbate / ameliorate) => exacerbate
-- The guide was loquacious; his brother, by contrast, was ______. (candid / reticent) => reticent
-- Once abundant, the birds are now ______. (scarce / copious) => scarce
-- The damage was not inadvertent but ______. (deliberate / impulsive) => deliberate
-- Rather than gradual, the decline was ______. (abrupt / incremental) => abrupt
-- The lecture was meant for the public, yet it was so ______ that only specialists followed it. (accessible / esoteric) => esoteric
-- The finding is tentative, not ______. (conclusive / dubious) => conclusive
+- Far from being lush, the plateau is ______. (arid / humid) => arid || *Far from* đảo chiều: *lush* là xanh tốt, trái với khô cằn.
+- Although the drug alleviates pain, it can ______ nausea. (exacerbate / ameliorate) => exacerbate || *Although*: giảm cái này nhưng làm nặng cái kia. *Ameliorate* là làm tốt lên.
+- The guide was loquacious; his brother, by contrast, was ______. (candid / reticent) => reticent || *By contrast* với *loquacious* (nói nhiều). *Candid* là thẳng thắn, không phải ít nói.
+- Once abundant, the birds are now ______. (scarce / copious) => scarce || *Once ... now* đảo *abundant*; *copious* lại cùng nghĩa với nó.
+- The damage was not inadvertent but ______. (deliberate / impulsive) => deliberate || *Not ... but* đảo *inadvertent* (vô ý). *Impulsive* là bốc đồng.
+- Rather than gradual, the decline was ______. (abrupt / incremental) => abrupt || *Rather than* đảo *gradual*; *incremental* lại cùng nghĩa với nó.
+- The lecture was meant for the public, yet it was so ______ that only specialists followed it. (accessible / esoteric) => esoteric || *Only specialists followed* nghĩa là quá chuyên sâu.
+- The finding is tentative, not ______. (conclusive / dubious) => conclusive || *Not* đảo *tentative* (tạm thời); *dubious* là đáng ngờ.
 - The population is hardly homogeneous; indeed, it is among the most ______ in the region. (uniform / diverse) => diverse || *Indeed* cùng chiều với "hardly homogeneous".
-- While his rivals were idealistic, she was ______. (pragmatic / quixotic) => pragmatic
+- While his rivals were idealistic, she was ______. (pragmatic / quixotic) => pragmatic || *While* đảo *idealistic*; *quixotic* lại cùng chiều với nó.

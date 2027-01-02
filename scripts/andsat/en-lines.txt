@@ -88,3 +88,5 @@ After recommend, suggest|Sau các động từ yêu cầu, đề nghị + that, 
 Grammar questions test|Câu ngữ pháp chỉ hỏi một danh sách quy tắc ngắn và cố định. Thuộc danh sách là lấy điểm như phản xạ.
 An independent clause|Mệnh đề độc lập đứng một mình thành câu được. Mệnh đề phụ thì không, dù cũng có chủ ngữ và động từ.
 Match the verb|Chia động từ theo chủ ngữ thật, đừng theo danh từ đứng gần nhất.
+A literary passage|Đoạn văn chương không lập luận. Nó cho thấy một con người trong một khoảnh khắc. Hãy hỏi khoảnh khắc ấy lộ ra điều gì.
+A graph can support|Một biểu đồ đỡ được rất nhiều câu đúng. Đề chỉ hỏi câu làm đúng việc được giao.

@@ -55,8 +55,8 @@ Cách nhanh nhất cho câu "which point is a solution" là thay từng điểm.
 > desmos Gõ bất phương trình y như đề, dùng `<=` và `>=`. Máy tô màu. Vùng tô **hai lần** là nghiệm của hệ. Gõ thêm bốn điểm của đáp án là thấy ngay.
 %end
 @drill Viết và giải
-- 4 less than x is at most 9. => $x - 4 \le 9$, nên $x \le 13$
-- $-2x > 8$ => $x < -4$
+- 4 less than x is at most 9. => $x - 4 \le 9$, nên $x \le 13$ || *4 less than x* là $x - 4$; *at most* là $\le$.
+- $-2x > 8$ => $x < -4$ || Chia cho $-2$ thì đổi chiều.
 - Taxi: ¤3 plus ¤2 per mile, at most ¤20. Số dặm nguyên lớn nhất? => 8 || $3 + 2n \le 20$, $n \le 8{,}5$.
 - Mỗi xe chở 8 người, có 50 người. Ít nhất mấy xe? => 7 || $50 \div 8 = 6{,}25$, làm tròn lên.
 @ex r.ma.9

@@ -59,10 +59,10 @@ density = mass ÷ volume. Muốn khối lượng thì nhân, muốn thể tích 
 :::
 %end
 @drill Tính nhanh
-- Red to blue is 2 to 5, có 35 viên. Mấy viên red? => 10
-- 90 km/h ra m/s => 25
+- Red to blue is 2 to 5, có 35 viên. Mấy viên red? => 10 || 7 phần là 35 nên mỗi phần 5; red có 2 phần.
+- 90 km/h ra m/s => 25 || $90 \cdot 1000 \div 3600$.
 - 5 square feet ra square inches => 720 || $5 \cdot 144$.
-- 12 trang trong 8 phút. 30 trang mất? => 20 phút
+- 12 trang trong 8 phút. 30 trang mất? => 20 phút || Mỗi trang $\frac{2}{3}$ phút, nhân 30.
 @ex r.ma.17
 @ex r.ma.18
 %deep

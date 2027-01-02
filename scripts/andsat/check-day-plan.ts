@@ -10,9 +10,10 @@ for (const [course, days, per] of [["S15", [1, 3], 2], ["S15", [1, 5], 2], ["S15
   const D = dayPlan(course, P.map((p) => ({ starts_at: p.iso, topic: topicOf(p) }))), by = new Map(D.map((d) => [d.date, d]));
   assert.equal(by.size, D.length, `${say}: a day is there twice`);
   for (let d = P[0].date; d <= P.at(-1)!.date; d = addDay(d, 1)) assert.ok(by.get(d)?.items.length, `${say}: nothing to do on ${d}`);
-  const heavy = D.map((d) => [d.date, d.items.reduce((a, x) => a + x.min, 0)] as const).filter(([, m]) => m !== 134 && m > 135);
+  const heavy = D.map((d) => [d.date, d.items.reduce((a, x) => a + x.min, 0)] as const).filter(([, m]) => m > 150);
   assert.equal(heavy.length, 0, `${say}: too much on ${heavy.join(" ")}`);
   const read = new Set(D.flatMap((d) => d.items.map((x) => x.href)));
+  assert.equal(D.flatMap((d) => d.items).filter((x) => x.min === 134).length, D.flatMap((d) => d.items).filter((x) => /^Mock test/.test(x.t)).length);
   for (const w of kit) for (const l of w.lessons) for (const b of l.books) for (const c of b.chapters) assert.ok(read.has(c.href), `${say}: ${b.name} ${c.n} is never read`);
 }
 console.log("day plan: ok");

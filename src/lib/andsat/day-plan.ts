@@ -33,6 +33,26 @@ function spread(jobs: Job[], days: string[]): Map<string, Job[]> {
   return out;
 }
 
+const total = (d: PlanDay) => d.items.reduce((a, x) => a + x.min, 0);
+/** A class that hurries has full days: what does not fit goes on to the next days, in place of the extra practice there. Nothing is dropped. */
+function even(days: PlanDay[], cap: number) {
+  let wait: DayItem[] = [];
+  days.forEach((d, i) => {
+    const last = i === days.length - 1, max = cap + 15, big = d.items.some((x) => x.min > 60);
+    const put: DayItem[] = [];
+    while (wait.length && !big) {
+      if (!last && total(d) + put.reduce((a, x) => a + x.min, 0) + wait[0].min > cap) { const k = d.items.findLastIndex((x) => x.more); if (k < 0) break; d.items.splice(k, 1); continue; }
+      put.push(wait.shift()!);
+    }
+    d.items.unshift(...put);
+    // Reading goes on first, then videos, then sets; words, the error log and the test of the day stay.
+    const out: DayItem[] = [];
+    for (const k of ["doc", "xem", "lam"] as const) for (let j = d.items.length - 1; j >= 0 && !last && total(d) > (big ? 150 : max); j--) { const x = d.items[j]; if (x.k === k && !x.more && x.min <= 60) out.unshift(...d.items.splice(j, 1)); }
+    wait = [...wait, ...out];
+  });
+  return days;
+}
+
 export function dayPlan(course: DsatCourse, sessions: Session[], tasks: Task[] = [], steps: string[] = []): PlanDay[] {
   const kit = courseKit(course, false), hard = course === "S16", cap = CAP[course as "S15" | "S16"];
   const held = sessions.flatMap((s) => { const k = keyIn(s.topic); return k ? [{ date: partsOf(s.starts_at).date, week: +k.split(".")[0] - 1, n: +k.split(".")[1] }] : []; }).sort((a, b) => a.date.localeCompare(b.date));
@@ -108,5 +128,5 @@ export function dayPlan(course: DsatCourse, sessions: Session[], tasks: Task[] =
       { k: "loi", t: "Sổ lỗi: làm lại câu tới hạn", href: A("so-loi"), min: LOG },
     ] });
   }
-  return out.sort((a, b) => a.date.localeCompare(b.date));
+  return even(out.sort((a, b) => a.date.localeCompare(b.date)), cap);
 }

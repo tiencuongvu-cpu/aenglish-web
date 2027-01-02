@@ -1,0 +1,239 @@
+#WIC H
+P When salesmen for the first self-service elevators called on office buildings, they met a resistance that had nothing to do with the machines. An elevator operator did little by then except to close a gate and turn a handle. But passengers had known his face for years, and they did not care to step into an empty box and have the doors close on them. The makers put in a telephone, a red button marked STOP, and a recorded voice that spoke slowly. None of these made the elevator any safer. They made it seem ______.
++ attended
+- faster || Giọng nói chậm rãi và nút dừng không làm khách thấy thang chạy nhanh hơn.
+- cheaper || Đoạn không nói về giá; điều khách sợ là ở một mình trong hộp kín.
+- simpler || Thêm điện thoại, nút đỏ, giọng nói là thêm thứ, không phải bớt đi cho đơn giản.
+E Khách quen có NGƯỜI trong thang, sợ "an empty box" → điện thoại và giọng nói làm thang như vẫn CÓ NGƯỜI TRÔNG (attended).
+#WIC H
+P Andy Goldsworthy works outdoors with whatever is lying about: leaves pinned together with thorns, icicles joined with spit, stones balanced on a beach at low tide. He takes a photograph, and the tide comes in. People who see the photographs sometimes grieve that the works could not have been made to last. He has pointed out that the collapse is often what he was waiting for. To his mind, a leaf sculpture that was kept in a case behind glass would have been not preserved but ______.
++ thwarted
+- completed || Với ông, tác phẩm trọn vẹn khi nó tan đi; giữ trong tủ kính thì không bao giờ trọn.
+- concealed || Trong tủ kính thì ai cũng nhìn thấy, nên không thể nói là bị che giấu.
+- imitated || Câu nói về chính tác phẩm đó bị giữ lại, không nói về bản bắt chước.
+E Sự tan rã là "what he was waiting for" → giữ nó lại tức là CHẶN mất điều nó hướng tới (thwarted).
+#WIC X
+P The word "manifesto" suggests a shout, and most of the famous ones were shouted. The one that I keep returning to was typed on a single sheet by two Danish film directors in 1995. It forbids artificial light, borrowed music, and the director's own name in the credits. Everyone who signed it had grown up on the things that it forbids. They broke the rules, too, almost at once, and wrote public confessions when they did so. It is a mistake to read the sheet as a creed. It was closer to what a runner does when he straps weights to his ankles: a handicap, taken up for a season, and entirely ______.
++ tactical
+- sincere || Từ này nói về lòng thành, còn hình ảnh vận động viên đeo tạ nói về một cách tập có tính toán.
+- accidental || Họ tự đánh máy và tự ký tên, nên không có gì là tình cờ.
+- permanent || "taken up for a season" là chỉ trong một thời gian, trái với vĩnh viễn.
+E Không phải "a creed" (tín điều) mà như đeo tạ để tập: một trở ngại tự chọn có TÍNH TOÁN, để đạt mục đích khác (tactical).
+K Câu chốt so sánh với người chạy đeo tạ. Hỏi: người ta đeo tạ vì tin vào tạ, hay vì nó giúp chạy tốt hơn sau đó?
+#WIC X
+P My grandfather's generation of farmers did not say that a neighbor was lazy. They said that his gate was "resting." A drunkard had been "a little late." I once asked my grandfather whether such phrases had not been a way of hiding the truth, and he was surprised. Everyone knew exactly what was meant; a stranger would have had it explained to him within the hour. The phrases were not there for the sake of anyone's ignorance. They were there because one would be borrowing that neighbor's ladder on Thursday, and the truth, which nobody disputed, had to be left in a condition in which it could be ______.
++ lived with
+- looked into || Không ai cần điều tra gì, vì ai cũng đã biết rõ sự thật.
+- done without || "done without" là bỏ hẳn sự thật đi, mà sự thật vẫn được nói ra, chỉ nói nhẹ.
+- argued over || Câu cuối viết "which nobody disputed": không ai tranh cãi về sự thật đó.
+E Thứ Năm còn phải mượn thang của nhau → nói nhẹ để sự thật ở dạng mà hàng xóm vẫn SỐNG CHUNG được với nó.
+K Loại nghĩa "che giấu" trước, vì đoạn bác nó thẳng. Lý do thật nằm ở cái thang: họ còn phải gặp nhau.
+#WIC X
+P Helvetica was drawn in Switzerland in 1957 by people who wanted a typeface with no character at all. Letters, they thought, should carry a meaning as a pane of glass carries a view. They succeeded so well that tax offices, airlines, and the makers of a hundred brands of soap all chose it. And there lay the difficulty. By the 1980s, nobody could look at a notice set in those letters without hearing the voice of an office. The typeface had not changed by a hair. But what has been used for everything by everyone who wished to sound like no one has come to have, in spite of itself, an unmistakable ______.
++ accent
+- purpose || Ai cũng dùng nó cho mọi việc, nên nó không có riêng một mục đích nào.
+- transparency || Trong suốt như kính là điều người vẽ MUỐN; câu cuối nói điều trái với ý họ ("in spite of itself").
+- error || Chữ không sai và "had not changed by a hair"; đoạn không nói về lỗi.
+E Muốn không có giọng riêng, rốt cuộc lại nghe ra "the voice of an office" → nó có một GIỌNG (accent) không lẫn được.
+K "in spite of itself" báo từ cần điền trái với ý định ban đầu (no character). Hình ảnh giọng nói ("hearing the voice", "sound like no one") chỉ ra đúng từ.
+#TSP H
+P The following text is from Ambrose Bierce's 1890 story "An Occurrence at Owl Creek Bridge." Soldiers stand at their posts on a bridge where a prisoner is to be put to death. Death is a dignitary who when he comes announced is to be received with formal manifestations of respect, even by those most familiar with him. In the code of military etiquette silence and fixity are forms of deference.
+Q Which choice best describes the main purpose of the text?
++ To account for the soldiers' stillness by likening death to a guest of high rank
+- To suggest that the soldiers are motionless because they have never seen a death || "even by those most familiar with him": có những người đã rất quen với cái chết.
+- To criticize the soldiers for showing respect to a man who does not deserve it || Sự kính trọng dành cho cái chết, được ví như quan khách, không phải cho người tù.
+- To show that the rules of military etiquette are ignored when a prisoner is to die || Ngược lại, lính đứng im chính là làm đúng quy tắc đó.
+E "Death is a dignitary" = cái chết như vị khách quý; "silence and fixity are forms of deference" = ĐỨNG IM là cách tỏ lòng kính trọng.
+#TSP X
+P In 1964, two newspapers on the same street in the same city sent reporters to the same meeting. One wrote that four hundred people had attended, and the other wrote that the hall had been half empty. Each was accused, by readers of the other, of taking a side. **The hall had eight hundred seats.** I keep the two pages framed above my desk for the students who come to tell me that they want only the facts, and who are a little offended when I ask them which ones.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It shows that the two reports agreed about the number, so that the difference lay in what each had chosen to say.
+- It shows that one of the two reports was mistaken, so that the readers who complained of it had been right to do so. || 400 người trong phòng 800 ghế đúng là "half empty", nên không bài nào sai.
+- It supplies a fact that both of the reporters had overlooked, so that neither of the two accounts could be relied on. || Muốn viết "half empty" thì phóng viên phải biết số ghế, nên chi tiết này không bị bỏ sót.
+- It supplies a reason for the small attendance, so that the reader sees why the meeting was reported by both papers. || Số ghế không giải thích vì sao ít người đến, cũng không giải thích vì sao có hai bài báo.
+E 400/800 = nửa phòng: hai bài ĐỀU ĐÚNG, khác nhau ở chỗ CHỌN sự thật nào để kể → dẫn tới câu hỏi "which ones".
+K Làm phép tính: 800 ghế, 400 người. Câu in đậm là chỗ hai bài báo tưởng trái nhau hóa ra khớp nhau.
+#CTC X
+P1 When districts are drawn by the party in power, the map can be bent until the voters no longer choose their representatives but are chosen by them. The cure is to take the pencil away from politicians. Let a computer that knows nothing about parties draw districts that are equal in population and as compact as possible, and the result will be fair.
+P2 We asked a computer for ten thousand maps of the same state. All were compact, all were equal, and it had been told nothing about parties. In nearly every one of them, the party that won half of the votes won well over half of the seats. Its rival's voters live packed together in three cities, and a compact line drawn around a city packs them together again. The pencil had no opinion. The ground that it was moving over did.
+Q Based on the texts, how would the author of Text 2 most likely respond to the final sentence of Text 1?
++ By arguing that a method with no bias of its own may still favor one party because of where voters live
+- By arguing that a computer will favor one party whenever the people who wrote its instructions belong to it || Text 2 nói rõ máy "had been told nothing about parties" và "had no opinion".
+- By arguing that the results will be fair only if many maps are drawn and one of them is chosen by lot || Gần như cả mười nghìn bản đồ đều lệch, nên rút thăm cũng không giúp được gì.
+- By arguing that districts cannot be both compact and equal in population where many voters live in cities || Text 2 viết "All were compact, all were equal": làm được cả hai.
+E "The pencil had no opinion. The ground... did." → máy KHÔNG thiên vị, nhưng CHỖ Ở của cử tri làm kết quả lệch.
+K Text 1 suy từ "máy không biết gì về đảng" sang "kết quả công bằng". Text 2 chấp nhận vế đầu, bác vế sau. Đáp án phải giữ đủ hai phần.
+#CID H
+P The following text is from Walter Pater's 1873 book "Studies in the History of the Renaissance." Not the fruit of experience, but experience itself, is the end. A counted number of pulses only is given to us of a variegated, dramatic life. How may we see in them all that is to be seen in them by the finest senses?
+Q According to the text, how should experience be regarded?
++ As something to be valued for its own sake, since life is limited
+- As something whose lessons will be of use only late in life || "Not the fruit of experience": bài học rút ra không phải là điều quan trọng.
+- As something that matters less than the finest works of art || Đoạn không so trải nghiệm với tác phẩm nghệ thuật nào.
+- As something to be avoided, since too much of it dulls the senses || Ông muốn thấy được TẤT CẢ trong đó, ngược với né tránh.
+E "experience itself, is the end" (end = mục đích) + "a counted number of pulses" (đời có hạn) → quý trải nghiệm VÌ CHÍNH NÓ.
+#CID X
+P Bonobos are often described as peaceful apes, and chimpanzees as violent ones, and we are then asked which of the two we take after. Primatologist Ruth Adeyemi has spent eleven years in the forest with bonobos. She has seen males bitten and a quarrel over fruit that lasted two days. She has also never seen one bonobo kill another. What irritates her is not the word "peaceful," which she uses herself, but the question that comes after it. Apes that parted from our line millions of years ago have been busy ever since, she says, becoming bonobos and chimpanzees. They have not been standing still in order to be our portrait.
+Q Based on the text, what is Adeyemi's main objection to the way in which bonobos are usually discussed?
++ They are treated as a guide to human nature, although they have had a long and separate history of their own.
+- They are called peaceful, although she has seen them quarrel and injure one another in the forest. || Chính bà cũng dùng từ "peaceful"; điều làm bà bực là câu hỏi theo sau.
+- They are compared with chimpanzees, although the two kinds of ape have little in common with each other. || Bà không bác việc so hai loài vượn với nhau, mà bác việc dùng chúng để tả con người.
+- They are studied for too short a time by people who then draw conclusions about all of the great apes. || Đoạn nêu bà ở rừng mười một năm nhưng không chê ai nghiên cứu quá ngắn.
+E "What irritates her is not the word 'peaceful'... but the question that comes after it": câu hỏi ta giống loài nào. Chúng tiến hóa riêng, không phải "OUR PORTRAIT".
+K Cấu trúc "not X but Y" cho sẵn đáp án và cho sẵn bẫy: X (chữ peaceful) chính là đáp án sai hấp dẫn nhất.
+#COT H
+P A bystander who sees a stranger fall in the street is less likely to help when other people are present. Psychologists usually explain that each person in a crowd feels less responsible. Lena Brandt offers another account. People who are unsure whether something is an emergency look at the faces around them, she argues, and since everyone is trying to look calm, each concludes that nothing is wrong.
+Q Which finding, if true, would most directly support Brandt's account over the usual one?
++ People in a crowd helped as readily as people who were alone when it was perfectly clear that the stranger was badly hurt.
+- People in a crowd were less likely to help than people who were alone, whether or not it was clear that the stranger was badly hurt. || Nếu rõ ràng là nguy cấp mà đám đông vẫn ít giúp thì nghiêng về lời giải thích trách nhiệm.
+- People who helped a stranger said afterward that they had felt responsible because no one else had seemed willing to do anything. || Nhắc đến cảm giác trách nhiệm, tức là ủng hộ cách giải thích thông thường.
+- People who were standing with friends were more likely to help a stranger than people who were standing among strangers. || Hai cách giải thích đều có thể cho ra kết quả này, nên không phân định được.
+E Brandt: lỗi ở chỗ KHÔNG CHẮC có chuyện. Nếu chuyện đã rõ ràng thì đám đông không còn làm giảm việc giúp đỡ.
+#COT X
+P "The Garden of Proserpine" is an 1866 poem by Algernon Charles Swinburne. Its speaker is in a quiet land to which the dead come. In an essay, a student claims that the speaker treats the certainty of an end not as something to be feared or merely put up with but as a cause for gratitude.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "We thank with brief thanksgiving / Whatever gods may be / That no life lives for ever;"
+- "I am tired of tears and laughter, / And men that laugh and weep;" || Cho thấy người nói mệt mỏi với đời, chưa nói đến sự biết ơn vì đời có kết thúc.
+- "She waits for each and other, / She waits for all men born;" || Nói cái chết chờ mọi người, tức là sự chắc chắn, nhưng không có thái độ biết ơn.
+- "Here, where the world is quiet; / Here, where all trouble seems / Dead winds' and spent waves' riot / In doubtful dreams of dreams;" || Tả nơi yên tĩnh; không nhắc đến kết thúc của đời sống hay lời cảm tạ.
+E Claim có hai phần: sự kết thúc là CHẮC CHẮN ("no life lives for ever") và BIẾT ƠN ("We thank").
+K Ba đáp án sai đều đúng không khí bài thơ. Chỉ giữ câu nào có đủ từ ngữ cho cả hai phần của claim.
+#COQ X
+P A city raised the fine for parking in a bus lane from $40 to $120. A year later, the number of fines had fallen by only a tenth, and a newspaper concluded that drivers cannot be frightened into obeying the law. The head of the traffic office disagreed. Halfway through the year, she pointed out, cameras had been put up, which catch nearly everyone. To learn what drivers had done, one must count the cars in the lane and not the fines. Judged in that way, the higher fine had worked, since ______
+T Parking in Bus Lanes
+R Period | Cars in the lane per day | Share that were fined | Fines per day
+R Old fine, no cameras | 500 | 10% | 50
+R Higher fine, no cameras | 300 | 10% | 30
+R Higher fine and cameras | 75 | 80% | 60
+Q Which choice most effectively uses data from the table to complete the statement?
++ the number of cars parked in the lane fell from 500 a day to 300 before any cameras had been put up, while the share that were fined was unchanged.
+- the number of cars parked in the lane fell from 500 a day under the old fine to 75 a day once the higher fine and the cameras were both in use. || Mức giảm này gồm cả tác dụng của camera, nên không chứng minh riêng mức phạt.
+- the number of fines fell from 50 a day to 30 when the fine was raised and then rose to 60 a day after the cameras had been put up in the lanes. || Bà nói phải đếm XE chứ không đếm số vé phạt.
+- the share of cars that were fined rose from 10 percent to 80 percent once the cameras were in use, so that few drivers could hope to escape a fine. || Nói camera bắt được nhiều xe hơn, không nói mức phạt cao có tác dụng.
+E Muốn thấy riêng tác dụng của MỨC PHẠT, phải so lúc CHƯA có camera: 500 → 300 xe, trong khi tỉ lệ bị phạt vẫn 10%.
+K Bảng đổi hai thứ: mức phạt và camera. Chọn hai hàng chỉ khác nhau đúng MỘT thứ (hàng 1 và hàng 2), và đọc cột số xe.
+#INF H
+P Whalers on long voyages in the 1800s carved pictures on the teeth of the whales that they had caught, a craft known as scrimshaw. The ships in the carvings are remarkably exact, down to the last rope. The women, by contrast, often wear dresses that had been out of fashion for five or six years when the carving was made. Nobody supposes that the sailors preferred old clothes. A man copies a ship from the deck that he is standing on. For a woman's dress, he had to rely on ______
+Q Which choice most logically completes the text?
++ pictures or memories that were at least as old as his voyage.
+- other sailors who were better at carving than he was. || Người khắc giỏi hơn trên tàu cũng đi biển lâu như vậy, nên không giải thích váy lỗi mốt.
+- the fashions that were worn in the ports that he visited. || Nếu nhìn người ở bến cảng thì anh ta đã thấy mốt mới, không phải mốt cũ.
+- customers who had told him what they wished to have carved. || Đoạn không nhắc đến khách đặt hàng, và khách cũng sẽ không đòi mốt cũ.
+E Tàu thì nhìn tận mắt nên chính xác; váy lạc mốt năm, sáu năm → anh ta dựa vào HÌNH hoặc KÝ ỨC từ lúc rời nhà.
+#INF X
+P The tiny worm C. elegans has exactly 302 nerve cells, and by 1986 every connection between them had been drawn on a map. It was hoped that anyone who had the map would be able to say what the worm was going to do. That has not happened. The same cells, connected in the same way, make the worm turn left when it is hungry and right when it is not, because chemicals that drift among them change how strongly each one speaks to the next. Nobody has found a mistake in the map. Still, when a much larger project to map the human brain was announced, several of the worm's students gave it a cautious welcome. They did not doubt that the map could be made. They wished only to warn that ______
+Q Which choice most logically completes the text?
++ knowing how cells are connected is not the same as knowing what they will do.
+- a map of so many cells would be certain to contain a large number of mistakes. || Họ "did not doubt that the map could be made"; vấn đề không phải sai sót.
+- the human brain is too different from a worm's for the two to be compared. || Họ cảnh báo chính là dựa trên bài học từ con giun, tức là coi hai bên so được.
+- chemicals that change the behavior of a worm may have no effect on a person. || Bài không đưa ra thông tin nào về tác dụng của các chất này lên người.
+E Bản đồ giun ĐÚNG và ĐỦ mà vẫn không đoán được hành vi → biết nối thế nào KHÁC với biết sẽ làm gì.
+K Ba câu "not" loại dần: không phải bản đồ sai, không phải không làm được. Còn lại: làm được, đúng, mà vẫn chưa đủ.
+#BOU H
+P Giovanni Battista Velluti, for whom Rossini and Meyerbeer both wrote ______ the last castrato to have a great career in opera. By the time of his visit to London in 1825, nobody there had heard such a voice on the stage for twenty-five years, and the audience did not know whether to applaud or to laugh.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ parts, was
+- parts was || Mệnh đề chen "for whom... parts" mở bằng dấu phẩy nên phải đóng bằng dấu phẩy.
+- parts; was || Chấm phẩy cắt chủ ngữ Velluti khỏi động từ "was".
+- parts, and was || "and was" cần một động từ khác đứng trước nó, mà chủ ngữ Velluti chưa có.
+E Bỏ mệnh đề chen: "Velluti, [for whom... parts], WAS the last castrato" → cần đủ hai dấu phẩy.
+#BOU H
+P The slow loris, a small primate of the forests of southern Asia, is one of the very few mammals with a poisonous bite. It licks a gland on the inside of its arm, and the oil mixes with its saliva. Videos in which a pet loris raises its arms to be tickled have been watched by ______ what they show is a frightened animal reaching for its poison.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ millions;
+- millions, || Hai mệnh đề độc lập chỉ cách nhau một dấu phẩy là lỗi comma splice.
+- millions || Không có dấu giữa hai mệnh đề độc lập, thành câu run-on.
+- millions, and, || Dấu phẩy thừa sau "and" tách liên từ khỏi mệnh đề đi sau nó.
+E "Videos... have been watched by millions" và "what they show is..." là HAI mệnh đề độc lập → chấm phẩy.
+#BOU X
+P At Çatalhöyük, in what is now Turkey, several thousand people lived nine thousand years ago in a town without streets. The houses were built wall against wall, and a visitor walked over the roofs and came down by a ladder. What puzzles archaeologists is not how the town was ______ why, in a place where so many lived so close together, no house was much larger than any other.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ built but
+- built, but, || Dấu phẩy sau "but" cùng dấu phẩy sau "why" làm câu bị cắt vụn, và "not A but B" không cần dấu.
+- built; but || Sau chấm phẩy phải là câu đủ; "why no house was larger" chỉ là một mệnh đề danh ngữ.
+- built. But || Tách câu thì phần sau "But why... no house was" không khớp dấu chấm cuối và "not" mất vế đối.
+E Cấu trúc "not [how the town was built] but [why no house was larger]": hai mệnh đề danh ngữ song song → không dấu.
+K Tìm "not" trước khi xét "but". Khi "not A but B" nối hai mảnh cùng loại, đừng dùng dấu như khi nối hai câu.
+#BOU X
+P Edvard Munch made four versions of "The Scream," and in 1895 he wrote on the frame of one of them how the idea had come to him. He had been walking with two friends at sunset. The friends went on; he stood still, trembling, and felt a great scream pass through nature. The figure in the picture, that is to ______ is not screaming. It is covering its ears.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ say,
+- say || Cụm "that is to say" chen giữa chủ ngữ và động từ, đã mở bằng dấu phẩy nên phải đóng lại.
+- say: || Trước dấu hai chấm phải là câu đủ, mà "The figure in the picture" chưa có động từ.
+- say; || Chấm phẩy cắt chủ ngữ "The figure" khỏi động từ "is not screaming".
+E "The figure in the picture, THAT IS TO SAY, is not screaming": cụm chen cần hai dấu phẩy.
+K "that is to say" trông như một mệnh đề có động từ, nhưng chỉ là cụm chen. Xóa nó đi: "The figure in the picture is not screaming."
+#FSS H
+P The goblin shark lives in deep water and is rarely seen alive. Its jaws are attached by long bands that are stretched like the rubber of a slingshot, and when a fish comes near, they shoot forward out of the face. The speed of the strike, which a team in Japan filmed on several occasions between 2008 and 2011, ______ to be higher than that of any other shark.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ was found
+- were found || Chủ ngữ là "The speed", số ít; "occasions" nằm trong mệnh đề chen.
+- having been found || Dạng phân từ không làm động từ chính được, nên câu bị cụt.
+- have been found || "have" không đi với chủ ngữ số ít "The speed of the strike".
+E Bỏ mệnh đề "which a team... 2011": "The SPEED of the strike... WAS FOUND to be higher".
+#FSS H
+P In 1897, British soldiers took several thousand works of brass and ivory from the royal palace of Benin, in what is now Nigeria. Sold off in London to pay for the expedition, ______ Museums that own them have begun, after more than a century, to give some of them back.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ the works were soon scattered across Europe and North America.
+- museums across Europe and North America soon owned the works. || Cụm đầu nói về thứ "sold off in London", mà chủ ngữ này lại là các bảo tàng.
+- there were soon works scattered across Europe and North America. || "there were" không cho cụm phân từ một chủ ngữ để bổ nghĩa.
+- collectors soon scattered the works across Europe and North America. || Thứ bị bán là tác phẩm, không phải nhà sưu tập.
+E "Sold off in London" tả cái BỊ BÁN → ngay sau dấu phẩy phải là "the works".
+#FSS X
+P Two laws of 1807 are easily confused. One, passed by Congress in March, forbade ships to bring enslaved people into the United States. The other, the Embargo Act, which President Jefferson signed in December, forbade American ships to sail for foreign ports at all. He hoped that Britain and France would miss American goods. It was instead the merchants of Boston and New York who ______ ruined, and the act was repealed within two years.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ were
+- was || "who" thay cho "the merchants", số nhiều, không phải cho "It".
+- is being || Vừa sai số (merchants là số nhiều) vừa sai thì, vì chuyện xảy ra năm 1807.
+- are || Cả đoạn kể chuyện năm 1807–1809, nên không dùng thì hiện tại.
+E Câu chẻ "It was the merchants... WHO were ruined": động từ theo "merchants", không theo "It".
+K Câu chẻ có hai động từ: "was" đi với "It", còn động từ sau "who" đi với danh từ đứng ngay trước "who".
+#TRA H
+P Captain Charles Boycott managed an estate in Ireland for a landlord who would not lower the rents. In 1880, his neighbors stopped speaking to him. Nobody harvested his crops, the shops refused his money, and the postman left his letters on the road. Fifty men came from the north to bring in the harvest, guarded by a thousand soldiers. It was saved. ______ the government was said to have spent ten thousand pounds to rescue a crop that was worth about three hundred and fifty.
+Q Which choice completes the text with the most logical transition?
++ At what cost may be imagined:
+- There was little left to harvest: || Câu sau nói chi phí bảo vệ, không nói mùa màng còn bao nhiêu.
+- His neighbors were persuaded in the end: || Không có chi tiết nào cho thấy hàng xóm đổi ý.
+- The landlord had lowered the rents by then: || Đoạn chỉ nói chủ đất không chịu giảm; câu sau cũng không liên quan đến tiền thuê.
+E Câu sau so 10.000 bảng với vụ mùa 350 bảng → cụm nối phải nói về CÁI GIÁ phải trả.
+#TRA H
+P People with face blindness cannot recognize a friend, or even themselves in a photograph, by the features of the face. They learn to use a walk, a voice, or a pair of red glasses instead. Many have no idea that there is anything unusual about this. They have never seen faces in any other way, and they suppose that everyone finds it hard. ______ a good number are in their thirties before a chance remark leads them to take a test.
+Q Which choice completes the text with the most logical transition?
++ Small wonder, then, that
+- It is all the stranger that || Đoạn đã giải thích vì sao họ không biết, nên việc biết muộn không còn lạ.
+- It does not follow that || Việc biết muộn chính là điều suy ra được từ các câu trước.
+- There is no evidence that || Câu sau nêu một sự việc được khẳng định, không phải điều thiếu bằng chứng.
+E Họ tưởng ai cũng vậy → biết muộn là điều DỄ HIỂU: "Small wonder, then, that".
+#TRA X
+P A telephone booth is a poor place for a conversation. It is cold, it smells, and somebody is always waiting. When the last one in our district was taken away, there was nevertheless a small ceremony. An old man said that he had proposed to his wife from it. A nurse had used it every night for a year to hear her son say good night. I thought of the excellent telephone in my pocket, on which I have never said anything that I remember. ______ it was the discomfort that had made people say what they had come to say.
+Q Which choice completes the text with the most logical transition?
++ Perhaps, after all,
+- In the meantime, || Không có hai việc diễn ra song song; câu cuối là một suy ngẫm.
+- To be more exact, || Câu cuối không nói lại cho chính xác hơn câu trước; nó đưa ra lời giải thích mới.
+- On the other side, || Câu cuối không thêm một phía đối lập mà rút ra ý từ cả hai hình ảnh.
+E Buồng điện thoại khó chịu mà lại có những lời đáng nhớ → người viết ĐOÁN ngược với ý đầu: "Perhaps, after all".
+K Câu đầu chê buồng điện thoại. Câu cuối biến chính cái dở đó thành lý do của cái hay. Cụm nối phải vừa dè dặt vừa quay lại đánh giá ban đầu.
+#SYN H
+N Quasars look like stars, but they are far brighter than whole galaxies.
+N In 1963, Maarten Schmidt studied the light of a quasar called 3C 273.
+N The pattern of its light did not match that of any known substance.
+N He realized that it was the pattern of ordinary hydrogen, shifted far toward the red.
+N A large shift toward the red means that an object is very far away.
+Q The student wants to explain how Schmidt's realization solved a puzzle. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The light of 3C 273 had seemed to match no known substance until Schmidt realized that it was that of hydrogen, shifted far toward the red.
+- In 1963, Schmidt studied the light of 3C 273, a quasar, which looks like a star although it is far brighter than a whole galaxy. || Giới thiệu đối tượng nghiên cứu, chưa nêu câu đố lẫn lời giải.
+- Schmidt studied a quasar whose light was shifted far toward the red, which means that the quasar is very far away from the earth. || Nói hệ quả về khoảng cách, không nói trước đó người ta vướng ở đâu.
+- The light of the quasar 3C 273, which Schmidt studied in 1963, had a pattern that did not match that of any substance known at the time. || Có câu đố nhưng không có lời giải.
+E "solved a puzzle" cần HAI nửa: câu đố (không khớp chất nào) và lời giải (hydro bị dịch về phía đỏ).
+#SYN X
+N Many people believe that "Ring around the Rosie" is about the plague that struck London in 1665.
+N In this reading, the ring is a rash and "we all fall down" means that everyone dies.
+N The rhyme was first printed in English in 1881.
+N The plague reading does not appear in print until after the Second World War.
+N Early versions of the rhyme differ widely, and many of them mention neither sneezing nor ashes.
+Q The student wants to argue that the plague reading was invented late, without discussing when the rhyme itself was first printed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The plague reading of "Ring around the Rosie" is not found in print until after the Second World War, almost three centuries after the plague itself.
+- "Ring around the Rosie" was not printed in English until 1881, more than two hundred years after the plague that it is supposed to describe. || Dùng đúng thông tin mà đề yêu cầu tránh: năm in bài đồng dao.
+- Early versions of "Ring around the Rosie" differ widely, and many of them leave out the sneezing and the ashes on which the plague reading depends. || Cho thấy cách hiểu này yếu, nhưng không nói nó ra đời MUỘN.
+- In the plague reading of "Ring around the Rosie," the ring is a rash, and the words "we all fall down" mean that everyone dies. || Chỉ trình bày cách hiểu đó, không lập luận gì về thời điểm.
+E Cần: cách hiểu này ra đời MUỘN (sau Thế chiến II) và KHÔNG nhắc năm 1881 bài được in.
+K Đề có một điều cấm. Loại ngay câu có 1881, rồi tìm câu nói về thời điểm của CÁCH HIỂU, không phải của bài đồng dao.

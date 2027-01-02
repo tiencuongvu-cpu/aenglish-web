@@ -1,0 +1,239 @@
+#WIC H
+P Stop-motion animators move a puppet a little, take a picture, and move it again, twenty-four times for every second of film. Computers can now produce a puppet that never trembles. The studios that still work by hand have noticed that audiences like to see a thumbprint in the clay or fur that stirs for no reason, and some computer animators have begun to add such flaws on purpose. What used to be an unavoidable defect of the method has become, in short, its ______.
++ signature
+- substitute || Dấu tay trên đất sét là một phần của cách làm, không thay thế cho cách làm đó.
+- limitation || Trước đây nó là hạn chế; câu cuối nói nó ĐÃ TRỞ THÀNH điều khác, được yêu thích.
+- secret || Khán giả thích NHÌN thấy dấu tay, nên nó không phải điều bí mật.
+E Từ "defect" thành thứ người khác phải bắt chước → nó là DẤU ẤN nhận ra phương pháp này (signature).
+#WIC H
+P For a century, visitors to Gee's Bend, Alabama, saw quilts on the beds and bought none of them. They had been made from work clothes, by women who needed to be warm, and they followed no pattern that could be found in a book. In 2002, seventy of them were hung on the white walls of a museum, and a critic compared them to the best abstract paintings of their time. The quilts had not altered. It was the walls, several of the makers remarked with some amusement, that had been so ______.
++ persuasive
+- colorful || Tường bảo tàng màu trắng, và thứ có màu là những tấm chăn.
+- expensive || Người làm chăn đùa về việc bức tường làm người ta đổi ý, không nói về giá tường.
+- familiar || Với những người phụ nữ này, giường mới là nơi quen thuộc, không phải tường bảo tàng.
+E Chăn không đổi, chỉ chỗ treo đổi, mà người ta đổi ý → chính những bức tường đã THUYẾT PHỤC họ (lời đùa).
+#WIC X
+P A friend who sells houses has taught me to read the advertisements. "Cozy" means that the bed will touch three walls. "Full of character" means that the floor slopes. I used to think of this as lying. But she tells me that buyers learn the language within a week, and that an agent who wrote "small" would be supposed to be hiding a room too small to stand in. Everyone subtracts the same amount. A word that deceives no one does a humble sort of work: it tells the truth at a rate of exchange, and the agent who insists on plain speech is merely, to everyone's confusion, ______ the currency.
++ debasing
+- spending || Ai dùng từ ngữ cũng "tiêu" đồng tiền đó; chỗ trống cần việc làm rối người khác.
+- counting || Đếm tiền không làm ai rối; câu viết "to everyone's confusion".
+- admiring || Người nói thẳng không khen cách nói quen dùng, mà phá cách quy đổi của nó.
+E Mọi người đều trừ đi cùng một mức. Ai nói thẳng "small" thì người nghe vẫn trừ, hiểu sai → làm LOẠN GIÁ trị của đồng tiền (debasing).
+K Theo hết hình ảnh tiền tệ: "rate of exchange" → "currency". Ai không theo tỉ giá chung thì làm gì với đồng tiền? Làm nó mất giá, mất tin cậy.
+#WIC X
+P Gustav Klimt's drawings were left in heaps on the floor of his studio, where his cats slept on them. Visitors protested. He told one of them that the cats did no harm, since he had already learned what he wanted to know. Nowadays, the sheets are kept in the dark at a constant temperature, and a scholar who wishes to see one puts on gloves. I do not suggest that this is wrong. But it is well to remember, as one turns them over, that what we handle as treasure he had regarded as ______.
++ spent
+- priceless || Đó là cách CHÚNG TA nhìn; với Klimt thì để mèo ngủ lên cũng được.
+- unfinished || Ông nói đã học được điều cần biết, tức là với ông chúng đã xong việc.
+- private || Ông để bản vẽ trên sàn cho khách nhìn thấy, không giấu giếm gì.
+E "he had already learned what he wanted to know" → với ông, bản vẽ đã DÙNG XONG (spent), như que diêm đã cháy.
+K "what we handle as treasure he had regarded as ___": cần từ trái với treasure, nhưng phải khớp với lý do ông nêu ra: đã lấy hết điều cần lấy.
+#WIC X
+P A con artist who was asked by a judge why he had cheated so many people replied that he had never asked anyone for money. It was true. He would mention, with reluctance, that he knew of an investment, and would say that it was closed. He had refused one widow three times. By the fourth visit, she had sold her house and was begging him to take the money as a favor. The judge observed that he had sold her nothing in the whole affair but the one thing that she could not get from an honest banker, which was the pleasure of ______.
++ overcoming his objections
+- saving for her old age || Ngân hàng lương thiện nào cũng giúp bà tiết kiệm được, nên không phải điều "could not get".
+- helping a stranger in need || Bà nài ông nhận tiền vì muốn đầu tư, không phải vì thương người túng thiếu.
+- being asked for her money || Hắn khoe là chưa hề xin tiền ai; cái bẫy nằm ở chỗ hắn TỪ CHỐI.
+E Hắn từ chối ba lần, lần thứ tư bà nài nỉ → bà được cái thích thú là VƯỢT QUA lời từ chối của hắn. Ngân hàng thật thì đâu từ chối.
+K Hỏi: ngân hàng lương thiện không thể cho bà cái gì? Họ nhận tiền ngay. Chỉ kẻ lừa mới cho bà cảm giác phải giành được cơ hội.
+#TSP H
+P The following text is from Amy Lowell's 1915 poem "Patterns." The speaker is a woman of the eighteenth century. I walk down the garden paths, / And all the daffodils / Are blowing, and the bright blue squills. / I walk down the patterned garden-paths / In my stiff, brocaded gown. / With my powdered hair and jewelled fan, / I too am a rare / Pattern.
+Q Which choice best states the main purpose of the text?
++ To suggest that the speaker is as carefully arranged as the garden in which she walks
+- To suggest that the speaker takes more pleasure in her clothes than in the flowers || Áo "stiff" là áo cứng, không có chữ nào cho thấy cô thích áo hơn hoa.
+- To contrast the disorder of the garden with the neat appearance of the speaker || Lối đi trong vườn là "patterned", tức là vườn cũng ngay hàng thẳng lối.
+- To show that the speaker has designed a garden that is unlike any other || Cô đi dạo trong vườn; không có chi tiết nào nói cô thiết kế nó.
+E "patterned garden-paths" và "I TOO am a rare Pattern" → cô cũng bị sắp đặt như khu vườn: áo cứng, tóc rắc phấn.
+#TSP X
+P Economists like to tell how a restaurant that put one very expensive wine at the top of its list sold more of the second most expensive. The first figure that we see, they explain, becomes an anchor, and everything after it looks cheap. I have told the story myself. **Last year, I asked the restaurant.** It had closed in 1994, and the owner's son, who had kept the accounts, was polite about it. There had been an expensive wine. It had been put there for a customer who liked it. What the story shows about wine I can no longer say, but it has shown me how high a price a good story can ask before anyone thinks of checking the bill.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It marks a turn from repeating a story to testing it, which leads the author to draw a different lesson from it.
+- It marks a turn from describing a theory to applying it, which leads the author to recommend it to restaurant owners. || Sau câu này tác giả thấy câu chuyện không có cơ sở, chứ không khuyên ai áp dụng.
+- It introduces a witness whose account confirms that the first price on a list makes later prices seem low. || Con trai chủ quán cho biết chai rượu để đó vì một khách thích, không phải để làm mồi.
+- It introduces an objection to the work of economists, which the author goes on to answer with evidence from accounts. || Tác giả không trả lời phản bác; chính tác giả là người đi kiểm tra và mất niềm tin.
+E Trước: "I have told the story myself". Sau: đi hỏi, thấy không đúng, rút ra BÀI HỌC KHÁC về những câu chuyện hay.
+K Câu in đậm rất ngắn vì nó là bản lề. Đọc câu đầu và câu cuối: bài học về giá rượu đã đổi thành bài học về chuyện không ai kiểm tra.
+#CTC X
+P1 The elephants that Hannibal led over the Alps in 218 BCE have left no bones, and so the pass that he used is still disputed. A layer of churned mud found below one high pass may settle the matter. It contains the remains of bacteria that live in the guts of horses, and it dates from about the right time. Thousands of animals stood here.
+P2 Bacteria of that kind tell us that animals stood in a place, and the date tells us that they did so within a century or two of Hannibal. Shepherds had been taking herds over those passes every summer for a thousand years before he was born. I should be delighted if the mud were his. I should be more easily convinced if someone would dig below the other passes and find nothing.
+Q Based on the texts, how would the author of Text 2 most likely evaluate the evidence presented in Text 1?
++ As consistent with the conclusion drawn from it but not enough to rule out more ordinary explanations
+- As too uncertain in date to show that any animals had crossed the pass before the time of Hannibal || Tác giả 2 chấp nhận thú vật đã đứng ở đó, và nói chúng qua đèo cả nghìn năm trước Hannibal.
+- As weaker than similar evidence that has already been found below the other passes in the Alps || Chưa ai đào ở các đèo khác; tác giả 2 đang đề nghị làm việc đó.
+- As convincing about horses but not about elephants, whose bones would have been preserved in the mud || Text 2 không nhắc đến voi hay việc xương còn hay mất.
+E "I should be delighted if the mud were his" = có thể đúng; nhưng đàn gia súc của người chăn cừu cũng để lại y như vậy → KHỚP mà CHƯA ĐỦ.
+K Để ý lời đề nghị cuối: đào ở đèo khác và "find nothing". Nó chỉ ra lỗ hổng: bằng chứng chưa phân biệt được đèo này với đèo nào khác.
+#CID H
+P The following text is from an 1831 essay by Thomas Babington Macaulay. We know no spectacle so ridiculous as the British public in one of its periodical fits of morality. In general, elopements, divorces, and family quarrels, pass with little notice. We read the scandal, talk about it for a day, and forget it. But once in six or seven years our virtue becomes outrageous.
+Q According to the text, what does Macaulay find ridiculous about the British public?
++ It is shocked from time to time by conduct that it usually ignores.
+- It takes more interest in family quarrels than in matters of state. || Ông không so chuyện gia đình với chuyện quốc gia.
+- It forgets its own faults while it talks about those of other people. || Ông nói công chúng quên VỤ TAI TIẾNG sau một ngày, không nói họ quên lỗi của mình.
+- It has become less virtuous than it was six or seven years earlier. || "once in six or seven years" chỉ nhịp lặp lại, không phải sự sa sút dần.
+E "In general... pass with little notice" ↔ "But once in six or seven years our virtue becomes outrageous": bình thường LỜ ĐI, thỉnh thoảng lại NỔI GIẬN.
+#CID X
+P A museum in our city owns a painting that hung for eighty years as a Vermeer and has hung for forty as a fake. I am told that attendance in that room has never recovered. The guard, who has been there through both periods, says that he was sorry to see people stop looking at the woman's sleeve, which is the best thing in the building. I mentioned this to a curator. She said, kindly, that it is a fine sleeve, but that what people had come to see was a sleeve that Vermeer had painted, and that there had never been one. Each of them seemed to me to be right, and I have not been able to put the two remarks together since.
+Q Which choice best describes the disagreement that the author has not been able to settle?
++ Whether the worth of a painting lies in what can be seen in it or in who it was that made it
+- Whether a painting that is known to be a fake ought to be hung in a public museum || Cả hai người đều không nói nên gỡ bức tranh xuống.
+- Whether the painting in the museum is by Vermeer or by an artist who imitated him || Cả bài coi việc tranh là giả như chuyện đã rõ; không ai tranh cãi.
+- Whether museum visitors are able to tell a fine painting from one that is ordinary || Người phụ trách cũng đồng ý "it is a fine sleeve"; vấn đề không phải khả năng nhìn.
+E Người gác: cái tay áo ĐẸP thì vẫn đẹp. Người phụ trách: người ta đến vì VERMEER vẽ nó. → giá trị nằm ở hình hay ở người vẽ?
+K Viết mỗi ý kiến thành một câu "giá trị nằm ở...". Loại các đáp án nói về điều mà hai người đồng ý với nhau.
+#COT X
+P Sleepers who are awakened during a dream report that it lasted about as long as it would have taken to live through. Some researchers conclude that time passes in dreams at its usual rate. Psychologist Piotr Adamski suspects that the reports prove very little. People who remember any event, he argues, judge its length by how much they can tell about it, and a sleeper does the same with a dream however long it truly lasted.
+Q Which finding, if true, would most directly support Adamski's view?
++ Of sleepers awakened after equally long dreams, those who could recall more of what had happened judged their dreams to have been longer.
+- Of sleepers awakened after equally long dreams, nearly all judged their dreams to have lasted about as long as the dreams had really lasted. || Kết quả này hợp với ý "thời gian trôi đúng tốc độ", tức là bên kia.
+- Of sleepers awakened after dreams of different lengths, those who had dreamed longest could recall the most and gave the longest estimates. || Ở đây dài thật và nhớ nhiều đi cùng nhau, nên không biết yếu tố nào quyết định.
+- Of sleepers awakened after dreams of different lengths, those who were asked at once recalled more than those who were asked an hour later. || Nói về việc quên dần, không nói gì đến ước lượng độ dài.
+E Muốn tách hai cách hiểu phải giữ ĐỘ DÀI THẬT bằng nhau, chỉ cho lượng NHỚ khác nhau, rồi xem ước lượng theo cái nào.
+K Đáp án C là bẫy mạnh: nó đúng với cả hai giả thuyết. Bằng chứng tốt là bằng chứng mà bên kia không giải thích được.
+#COT H
+P "Lucifer in Starlight" is an 1883 sonnet by George Meredith in which Satan, called Lucifer, rises one night from hell and flies above the earth. A student claims that, in the poem, Lucifer is turned back not by force but by the mere sight of an order greater than himself.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "He reach'd a middle height, and at the stars, / Which are the brain of heaven, he look'd, and sank."
+- "On a starr'd night Prince Lucifer uprose. / Tired of his dark dominion swung the fiend" || Đây là lúc hắn bay lên, chưa bị đẩy lùi.
+- "Poor prey to his hot fit of pride were those." || Nói về những kẻ tội lỗi dưới trần mà hắn khinh, không nói điều gì chặn hắn lại.
+- "Soaring through wider zones that prick'd his scars / With memory of the old revolt from Awe," || Nhắc vết sẹo của cuộc nổi loạn cũ, tức là lần bị đánh bằng sức mạnh.
+E "he look'd, and sank": chỉ NHÌN các vì sao rồi CHÌM xuống; không ai đánh hắn.
+#COQ X
+P A town replaced half of its streetlamps with brighter ones, and a year later, the streets with the new lamps had 30 burglaries, while those with the old lamps had 60. The mayor asked for money to replace the rest. A member of the council asked him to look at the year before as well. Burglaries had been falling everywhere, she said, and the new lamps had been put up first in streets that were already safe. She did not claim that the lamps were bad. She claimed only that the figures gave no sign that they had helped, since ______
+T Burglaries per Year
+R Streets | Year before the change | Year after the change
+R Given new lamps | 40 | 30
+R Kept old lamps | 80 | 60
+R Whole town | 120 | 90
+Q Which choice most effectively uses data from the table to complete the statement?
++ burglaries fell by the same share, one-fourth, in the streets that were given new lamps and in the streets that kept their old ones.
+- burglaries fell by 10 in the streets that were given new lamps, from 40 in the year before the change to 30 in the year after it. || Chỉ nhìn nhóm có đèn mới thì thấy giảm, nghe như đèn có tác dụng, trái với điều bà nói.
+- there were half as many burglaries in the streets with new lamps as in the streets with old lamps in the year after the change. || Đây chính là con số mà thị trưởng dựa vào.
+- burglaries in the whole town fell from 120 to 90, which was the largest fall that the town had seen in a single year. || Bảng không có các năm khác, nên không thể nói là mức giảm lớn nhất.
+E 40→30 và 80→60 đều giảm MỘT PHẦN TƯ → có đèn mới hay không cũng giảm như nhau.
+K Khi hai nhóm xuất phát khác nhau (40 và 80), so TỈ LỆ thay đổi, không so số trừ. Luôn cần nhóm KHÔNG có đèn mới để đối chiếu.
+#INF H
+P Ravens were shown two boxes, one of which held meat. A person who had seen the meat being hidden pointed to the right box, and a person who had been out of the room pointed to the wrong one. The ravens soon followed the first person. It was possible, of course, that they had simply learned to trust a face. So the researchers had the two people change places, and the one who had been out of the room now stayed in it. If the birds had been following a face, they would have gone on choosing as before. They switched at once. What they had been following, it seems, was ______
+Q Which choice most logically completes the text?
++ the person who had been in a position to see where the meat was put.
+- the person who had been kind enough to give them meat before. || Nếu theo người từng cho ăn thì chúng sẽ giữ lựa chọn cũ, mà chúng đổi ngay.
+- the smell of the meat, which was stronger in one of the boxes. || Nếu chỉ ngửi mùi thì chúng không cần theo người nào, và việc đổi chỗ không có ý nghĩa gì.
+- the box that had held the meat on the first day of the experiment. || Chúng đổi người để theo, không bám vào một chiếc hộp cố định.
+E Đổi vai thì quạ đổi theo NGAY → chúng theo người ĐÃ THẤY chỗ giấu, không theo một khuôn mặt.
+#INF X
+P The composer's widow told everyone that he had written the slow movement in a single night, after the death of their son, and she showed visitors the date on the last page. Listeners have wept at it ever since. His sketchbooks came to light in 1970. They show the same melody, in a quicker time and a brighter key, worked over for months in the year before the boy was born. A few critics felt cheated and said that the grief in the music was false. But the date on the last page was genuine, and nobody had written it but the composer. On that night, he had gone to a cheerful tune that he had long ago put aside, had slowed it down, and had changed its key. If the sketchbooks prove anything about his grief, it is only that ______
+Q Which choice most logically completes the text?
++ it found its expression in a melody that he had already made for another purpose.
+- it was less deep than his widow had wanted visitors to believe. || Chính người viết bác ý này: ngày tháng là thật, và đêm đó ông thật sự ngồi viết.
+- it had begun some time before the death that is said to have caused it. || Giai điệu cũ vốn vui tươi; sổ nháp không cho thấy nỗi buồn nào trước khi con mất.
+- it led him to put aside music that he had been working on for months. || Ngược lại: nỗi đau khiến ông lấy lại một giai điệu đã bỏ xó.
+E Giai điệu có TRƯỚC, nỗi đau đến SAU và biến nó thành nhạc chậm → nỗi đau mượn một thứ ĐÃ CÓ SẴN để nói.
+K "prove anything... it is only that": cần kết luận khiêm tốn nhất. Hai việc phải khớp: giai điệu cũ là thật, đêm đau buồn cũng là thật.
+#BOU H
+P In the 1920s, a biologist named Georgii Karpechenko, who had crossed a radish with a cabbage in the hope of getting a plant with the roots of the one and the leaves of the ______ that nature had combined them the other way around, with the leaves of a radish above and the roots of a cabbage below.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ other, found
+- other found || Mệnh đề "who had crossed..." mở bằng dấu phẩy nên phải đóng bằng dấu phẩy.
+- other; found || Chấm phẩy cắt chủ ngữ "a biologist" khỏi động từ "found".
+- other, and found || Thêm "and" thì câu không còn động từ chính nào cho "a biologist".
+E Bỏ mệnh đề chen: "a biologist named Georgii Karpechenko, [who...], FOUND that" → đủ hai dấu phẩy.
+#BOU H
+P Nobody knows who invented the beret. Shepherds in the Pyrenees wore them long before the French army did, and a figure in a flat round cap can be seen on a church wall in Navarre that was carved in the thirteenth ______ what is certain is that by the 1920s the factories of one small town, Oloron, were making millions of them and selling them as far away as Argentina.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ century;
+- century, || Một dấu phẩy giữa hai mệnh đề độc lập là lỗi comma splice.
+- century || Không có dấu nào giữa hai mệnh đề độc lập, thành câu run-on.
+- century, and, || Dấu phẩy thừa sau "and" tách liên từ khỏi mệnh đề đi sau.
+E Mệnh đề sau bắt đầu bằng "what is certain is that...": đó là một mệnh đề độc lập mới → chấm phẩy.
+#BOU X
+P Of the several ways in which a forger may be caught, the one that he can least guard against is fashion. He paints what he believes the old master would have painted, and so does everyone else of his time; the faces look right to all of them. Thirty years ______ the same faces look like film stars of the 1930s, and people ask how anyone could have been deceived.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ later,
+- later; || Trước dấu chấm phẩy chỉ có cụm thời gian "Thirty years later", chưa phải câu đủ.
+- later, when || Thêm "when" thì vế đầu thành mệnh đề phụ, và câu mất mệnh đề chính trước "and".
+- later: || Dấu hai chấm cũng cần một câu đủ đứng trước nó.
+E "Thirty years later" là cụm trạng ngữ mở đầu → dấu PHẨY rồi tới mệnh đề chính "the same faces look...".
+K Kiểm tra phần trước chỗ trống từ sau dấu chấm gần nhất: "Thirty years later". Không có động từ thì không dùng được ; hay :
+#BOU X
+P The patients were asked to rate their pain from one to ten. Dr. Osei, who had worked in four countries, had learned to put a second question to herself before she wrote the number down: not how much a seven ______ how much it had cost this particular man, who had apologized for taking up her time, to say so.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ was but
+- was, but, || Dấu phẩy sau "but" tách nó khỏi mệnh đề "how much it had cost" đi liền sau.
+- was; but || Sau chấm phẩy phải là câu đủ; ở đây chỉ có mệnh đề danh ngữ "how much it had cost".
+- was. But || Tách câu thì "not how much a seven was" và phần sau đều thành mảnh câu.
+E "not [how much a seven was] but [how much it had cost...]": hai mệnh đề danh ngữ song song nối bằng not... but → không dấu.
+K Đừng để mệnh đề chen ", who had apologized...," làm rối. Xóa nó đi, câu còn: "not how much a seven was but how much it had cost this man to say so".
+#FSS H
+P The camera with which the mountaineers had meant to prove that they had reached the summit was lost in the snow. Found by a hiker eighty years later at the foot of the glacier, ______ By then, the last member of the party had been dead for a decade, and the question that the pictures might have answered had been argued over in eleven books.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ the camera still held its film.
+- there was still film inside the camera. || "there was" không cho cụm "Found by a hiker" một danh từ làm chủ ngữ để bổ nghĩa.
+- it was clear that the film was still in the camera. || "it" ở đây là chủ ngữ giả, không phải vật được tìm thấy.
+- a team of experts took the film out of the camera. || Cụm đầu nói về thứ "found by a hiker", không phải nhóm chuyên gia.
+E "Found by a hiker eighty years later" tả vật ĐƯỢC TÌM THẤY → ngay sau dấu phẩy phải là "the camera".
+#FSS X
+P Among the items that the crew of the International Space Station were asked to repair in 2007, with no spare parts and only a few hooks made of wire and scraps of metal, ______ a solar panel whose hinges had torn in two places. An astronaut reached it by riding on the end of a long metal arm, and the work took about seven hours.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ was
+- were || Chủ ngữ đứng SAU động từ là "a solar panel", số ít; "items", "hooks", "scraps" đều nằm trong các cụm phụ.
+- being || "being" không phải động từ chia thì, nên câu không có động từ chính.
+- have been || Năm 2007 là mốc đã qua và "a solar panel" là số ít, nên "have been" sai cả hai.
+E Đảo ngữ: "Among the items... WAS a solar panel" = A solar panel was among the items.
+K Câu mở đầu bằng "Among..." thì chủ ngữ nằm sau chỗ trống. Bỏ qua mọi danh từ số nhiều đứng trước, đọc danh từ ngay sau đó.
+#FSS H
+P Sandstone is easy to carve and quick to wear. The guide told us that the faces on the north side of the temple, which have stood in the shade for nine hundred years, ______ as sharp as on the day when they were finished, whereas those on the south side could be taken for stones in a river.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ are
+- is || Chủ ngữ là "the faces", số nhiều; "the temple" và "the shade" chỉ nằm trong các cụm phụ.
+- being || "being" không làm động từ chính cho mệnh đề sau "that".
+- has been || Chủ ngữ số nhiều "the faces" không đi với "has".
+E Bỏ mệnh đề chen: "the FACES on the north side of the temple... ARE as sharp as..." → số nhiều.
+#TRA H
+P A watermark is made while the paper is still wet, by a wire bent into a letter or a crown. It cannot be added afterward, and it cannot be seen until the sheet is held up to the light. Mills changed their wires every year or two as the old ones wore out. A letter that bears the date 1610 on paper whose mark was first used in 1640 has therefore a good deal to explain. ______ a mark of the right year proves only that the forger knew where to buy old paper.
+Q Which choice completes the text with the most logical transition?
++ The reverse does not hold:
+- The same is true of ink: || Câu sau vẫn nói về giấy và hình chìm, không nói về mực.
+- This is easily shown: || Câu sau không chứng minh câu trước mà nêu giới hạn của phép thử.
+- There is a simpler test: || Không có phép thử nào khác được đưa ra sau dấu hai chấm.
+E Dấu sai năm → chắc là giả. Nhưng dấu ĐÚNG năm → CHƯA chắc là thật: chiều ngược lại không đúng.
+#TRA X
+P Two things are said against the autocorrect on my telephone: that it makes mistakes, and that it is making us forget how to spell. I have no quarrel with the first. The second I have heard before. It was said of the dictionary, which was going to ruin the memory, and a Greek philosopher said it of writing itself. They were not altogether mistaken. I know no one who can recite a poem of twelve thousand lines. ______ I know a good many people who have read one.
+Q Which choice completes the text with the most logical transition?
++ On the other hand,
+- To put it differently, || Đọc một bài thơ dài không phải cách nói khác của việc không thuộc nó.
+- For that very reason, || Việc không ai thuộc thơ không phải là nguyên nhân khiến nhiều người đọc nó.
+- As I have already said, || Trước đó tác giả chưa hề nói mình biết nhiều người đã đọc thơ dài.
+E Mất: không ai thuộc 12.000 câu. Được: nhiều người đã đọc → hai mặt ĐỐI LẬP: "On the other hand".
+K Câu trước thừa nhận cái mất ("not altogether mistaken"). Câu cuối đặt cái được lên phía bên kia của cán cân.
+#TRA H
+P The philosopher David Hume noticed that writers on morals begin by telling us what is and end by telling us what ought to be, and that they do not say how they got from the one to the other. He did not say that it could not be done. He asked only that it be explained. Later philosophers have often quoted the passage as a proof that no "ought" can ever be drawn from an "is." ______ they have drawn from Hume's question a conclusion that he was careful not to draw.
+Q Which choice completes the text with the most logical transition?
++ In so doing,
+- In his honor, || Đoạn phê bình cách họ đọc Hume, không nói họ làm để vinh danh ông.
+- In the same spirit, || Hume chỉ hỏi, còn họ kết luận; hai tinh thần khác nhau.
+- In the long run, || Câu sau nói chính việc trích dẫn ấy sai ở đâu, không nói kết quả lâu dài.
+E Họ trích đoạn đó như "a proof" → KHI LÀM NHƯ VẬY, họ rút ra kết luận mà Hume tránh: "In so doing".
+#SYN H
+N The telephone number of the speaking clock in Paris was announced in the newspapers in February 1933.
+N On the first day, 140,000 people called it.
+N It had been set up by Ernest Esclangon, the director of the Paris Observatory.
+N Before then, people had telephoned the observatory so often to ask the time that its one line was always busy.
+N The astronomers could not use their own telephone.
+Q The student wants to explain why the director of an observatory would set up a speaking clock. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ So many people had been telephoning the Paris Observatory to ask the time that its astronomers could not use their own line to telephone anyone.
+- When the speaking clock in Paris was announced in the newspapers in February 1933, 140,000 people called it on the first day. || Cho thấy đồng hồ được đón nhận, không nói vì sao ông giám đốc lập ra nó.
+- Ernest Esclangon, who was the director of the Paris Observatory, set up a speaking clock that people could call by telephone to ask the time. || Nói ai làm và làm gì, không có lý do.
+- The speaking clock in Paris was set up by Ernest Esclangon, whose observatory had only one telephone line before February 1933. || Có một đường dây, nhưng thiếu điều quan trọng: nó luôn bận vì người hỏi giờ.
+E "why" → lý do: người gọi hỏi giờ nhiều đến nỗi đài thiên văn KHÔNG DÙNG được điện thoại của mình.
+#SYN X
+N It is often said that lemmings, small animals of the Arctic, throw themselves into the sea in large numbers.
+N When their numbers grow too large, lemmings do leave an area in search of food, and some drown in crossing water.
+N A film that won an Academy Award in 1958 shows lemmings leaping from a cliff.
+N A Canadian television program reported in 1982 that the scene had been staged in a place where lemmings do not live.
+N The filmmakers had bought the animals and pushed them over the edge.
+Q The student wants to acknowledge that the belief about lemmings has some basis while challenging the best-known evidence for it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Lemmings do sometimes drown when they leave a crowded area, but the famous scene in which they leap from a cliff was staged with animals that had been bought and pushed.
+- Although a film that won an Academy Award in 1958 shows lemmings leaping from a cliff, a Canadian program reported in 1982 that the scene had been staged by the filmmakers. || Thách thức bằng chứng, nhưng không thừa nhận niềm tin có phần đúng.
+- When their numbers grow too large, lemmings leave an area in search of food, and some of them drown in crossing water, which is the basis of a well-known belief. || Thừa nhận phần đúng, nhưng không đụng đến cảnh phim.
+- It is often said that lemmings throw themselves into the sea, and a scene in a film of 1958 shows them leaping from a cliff in a place where they do not in fact live. || Không nói rõ cảnh phim là dàn dựng, và cũng không nêu phần có thật của niềm tin.
+E Cần HAI phần: có cơ sở (một số con thật sự chết đuối) + bác bằng chứng nổi tiếng nhất (cảnh phim dàn dựng).
+K Đề có cấu trúc "acknowledge X while challenging Y". Kiểm từng đáp án: có X không, có Y không; chỉ một câu có cả hai.

@@ -1,0 +1,1187 @@
+@p3.1 e04e39
+S Bên trái: "The library closes at six". Có chủ ngữ, có động từ, đủ câu.
+S Bên phải: "the reading room stays open until nine". Cũng đủ câu.
+S Hai câu đủ đứng cạnh nhau mà không có and, but: dùng chấm phẩy. "Six;".
+B Không có dấu nào, hai câu dính liền: "six the reading room".
+C Dấu phẩy một mình không đủ sức nối hai câu. Lỗi này tên là comma splice. Đáp án á quân.
+D Có "and" thì phẩy chỉ đứng TRƯỚC nó. Phẩy sau "and" cắt nó khỏi câu nó nối.
+M Mẹo thử: thay chấm phẩy bằng dấu chấm. Hai bên vẫn là câu trọn thì chấm phẩy đúng.
+
+@p3.2 7561bc
+S "Penguins cannot fly" là một câu đủ.
+S "Their wings work like paddles" cũng là một câu đủ.
+S Không có liên từ ở giữa: "fly;".
+A Phẩy sau "and" là thừa.
+C Đọc thành "fly their wings", như thể chim cánh cụt bay đôi cánh. Thiếu dấu ngăn làm người đọc vấp.
+D Hai câu đủ mà chỉ ngăn bằng phẩy. Đáp án á quân.
+M Ý hai câu gần nhau (không bay, mà bơi) nên hợp với chấm phẩy. Their là từ sở hữu, không phải từ nối.
+
+@p3.3 9890f1
+S "The first printing... SOLD only four hundred copies": đủ câu.
+S "The second, issued after the film appeared, SOLD two million": đủ câu. Cụm giữa hai phẩy chỉ là lời thêm.
+S Hai câu đối nhau, không có liên từ: "copies;".
+A Phẩy một mình. Ở đây dễ nhầm vì sau đó còn hai dấu phẩy nữa. Đáp án á quân.
+B Hai câu dính liền.
+D Phẩy đặt sai chỗ, sau "and".
+M Gạch lời chen trước, rồi tìm động từ: the second... sold. Có động từ riêng thì là câu riêng. The first..., the second... rất hay đi với chấm phẩy.
+
+@p3.4 fa5c06
+S Câu một: "Sailors once steered by the stars on clear nights".
+S Câu hai: "on cloudy ones, they relied on a compass". Mở bằng cụm "on cloudy ones", chủ ngữ là "they".
+S Hai câu đủ: "nights;".
+A Đọc thành "clear nights on cloudy ones", rất rối.
+B Phẩy ở đây làm "on cloudy ones" như dính vào câu trước. Vẫn là hai câu đủ. Đáp án á quân.
+D Phẩy sau "and" là thừa.
+M Câu sau không nhất thiết mở bằng chủ ngữ. Thấy giới từ (on, in, after) thì đi tiếp tới chủ ngữ và động từ rồi mới quyết định.
+
+@p3.5 abfd73
+S Câu một: "The two cities are only forty kilometers apart".
+S Câu hai: "their dialects, however, DIFFER". Chữ "however" nằm giữa câu hai, chỉ là lời chen.
+S Trước câu hai cần chấm phẩy: "apart;".
+A Phẩy sau "and" là thừa, và "and" cũng lạc ý với "however".
+B Hai câu dính liền.
+C Thấy "however" có phẩy hai bên nên tưởng đã đủ dấu. Nhưng chỗ NỐI hai câu nằm ở trước "their". Đáp án á quân.
+M However có thể đứng giữa câu sau. Khi ấy nó cần hai phẩy của riêng nó, còn ranh giới hai câu vẫn cần chấm phẩy.
+
+@p3.6 1efb1e
+S Câu một: "WHAT the committee had approved... WAS a footbridge". Chủ ngữ là cả mệnh đề What.
+S Câu hai cùng khuôn: "WHAT the contractor built... WAS a road".
+S Hai câu đủ, không liên từ: "footbridge;".
+A Hai câu dính liền.
+C Hai câu đủ mà chỉ ngăn bằng phẩy. Câu dài nhiều phẩy nên dễ lọt. Đáp án á quân.
+D Sau "with" chỉ có thể là danh từ, mà ở đây là cả câu có động từ "was".
+M Mệnh đề What... làm chủ ngữ thì số ít và đi với was. Gạch các lời chen, hai câu hiện ra song song: What they approved was X; what he built was Y.
+
+@p3.7 b81312
+S Câu một: "The physicist never sought attention for her discovery".
+S "Indeed" là trạng từ, không nối câu. Câu hai: "she mentioned it to her own family only when...".
+S Chấm phẩy trước, phẩy sau "indeed" đã có: "discovery;".
+A Hai câu dính liền.
+B Dấu hai chấm không đi kèm "and".
+D Coi "indeed" như liên từ. Nó không phải, nên đây vẫn là hai câu ngăn bằng phẩy. Đáp án á quân.
+M Chỉ bảy từ nối được hai câu với dấu phẩy: for, and, nor, but, or, yet, so. Indeed, however, therefore, instead đều cần chấm phẩy hoặc dấu chấm.
+
+@p3.8 e5cdeb
+S Câu một: "Some ARRIVE in April and LEAVE in August".
+S Câu hai: "others, among them the small gray owl, ..., never LEAVE at all". Chủ ngữ others, động từ leave.
+S Hai câu đủ: "August;".
+B Sau "with" không thể có động từ đã chia "never leave".
+C Hai câu dính liền.
+D Hai câu đủ mà chỉ ngăn bằng phẩy. Câu hai dài nên dễ quên nó là câu đủ. Đáp án á quân.
+M Some..., others...: mỗi vế một động từ thì là hai câu. Gạch phần among them và whose, còn lại: others never leave.
+
+@p3.9 f7f8c4
+S Câu một: "The old theater needed a new roof". Câu hai: "the town could not afford one until 1998".
+S "However" mở câu hai. Nó không phải liên từ.
+S Chấm phẩy trước, phẩy sau: "roof; however,".
+A Phẩy hai bên "however" làm nó như lời chen, còn hai câu thì chỉ nối bằng phẩy. Đáp án á quân.
+B Thiếu phẩy sau "however" ở đầu câu.
+D Không có dấu ngăn giữa hai câu.
+M However đứng GIỮA một câu thì hai phẩy. However đứng giữa HAI câu thì chấm phẩy trước, phẩy sau. Kiểm: bên trái đã đủ câu chưa, bên phải có chủ ngữ mới chưa?
+
+@p3.10 5dc556
+S Câu một: "Most cacti grow slowly and live for many decades".
+S Câu hai: "a few bloom and die within a single year". Chủ ngữ "a few".
+S "However" báo ý trái và thuộc về câu hai: "decades; however,".
+B Không có ranh giới giữa hai câu.
+C Chấm phẩy đúng, mà thiếu phẩy sau "however".
+D Hai phẩy không nối được hai câu. Đáp án á quân.
+M "A few" ở đây là chủ ngữ (một vài loài), nên phần sau là câu đủ. Đừng nhầm nó với phần đuôi của câu trước.
+
+@p3.11 98a5cb
+S Câu một: "The composer had finished the first version in six weeks".
+S Câu hai: "REVISING it, a task that..., OCCUPIED the rest of her life". Chủ ngữ là "revising it".
+S Ý trái nhau, hai câu đủ: "weeks; however,".
+A Thiếu phẩy sau "however".
+C Không có dấu ngăn hai câu.
+D Nếu coi "revising it" là cụm phụ thì tưởng chỉ có một câu. Nhưng "occupied" là động từ của nó. Đáp án á quân.
+M V-ing có thể làm chủ ngữ. Thấy V-ing thì đi tìm xem phía sau có động từ đã chia nào dành cho nó không. Ở đây có occupied, sau lời chen "a task that...".
+
+@p3.12 74b7fb
+S Bên trái: "The hikers packed only what they needed". Câu đủ.
+S Bên phải: "water, a map, and dry socks". Chỉ là danh sách, không có động từ.
+S Danh sách cho biết họ cần gì: hai chấm, "needed:".
+A Không dấu thì đọc thành "needed water", và "only what they needed" mất nghĩa.
+B Dấu chấm để danh sách đứng một mình, không thành câu.
+C Chấm phẩy cũng đòi câu đủ ở phía sau. Đáp án á quân.
+M Hai chấm: bên trái phải đủ câu, bên phải là gì cũng được (danh sách, một từ, một câu) miễn là nói rõ bên trái.
+
+@p3.13 7134bd
+S "The chef's soup depends on THREE INGREDIENTS": đủ câu, và ta hỏi ba thứ nào?
+S Phần sau trả lời: muối hun khói, đu đủ xanh, sự kiên nhẫn.
+S "Ingredients:".
+B Ba danh từ đứng riêng không thành câu.
+C Ba món dính vào "ingredients", không có gì báo đó là danh sách.
+D Chấm phẩy cần câu đủ ở sau. Đáp án á quân.
+M Con số (three), chữ following, hoặc một danh từ chung rồi tới danh sách: gần như chắc là hai chấm.
+
+@p3.14 ed77ff
+S "The survey asked residents about the services they used MOST": đủ câu.
+S Sau đó là tên các dịch vụ: xe buýt, phòng khám, công viên, thư viện.
+S Danh sách nói rõ "services": "most:".
+A Sau chấm phẩy chỉ có bốn danh từ, không đủ câu. Đáp án á quân.
+B Đọc thành "most buses", nghĩa là đa số xe buýt.
+D Bốn danh từ thành câu cụt.
+M Most ở đây bổ nghĩa cho used (dùng nhiều nhất), không đi với buses. Dấu hai chấm giữ cho hai chữ không dính nhau.
+
+@p3.15 4fd9df
+S Gạch lời mở đầu, còn: "the engineers had at last identified the SOURCE of the vibration". Câu đủ.
+S Phần sau: "a single loose bolt..., which... took less than a minute to replace". Một cụm danh từ, "took" thuộc về which.
+S Con bu lông CHÍNH là nguồn rung: "vibration:".
+A Cụm danh từ dính vào "vibration" mà không có dấu.
+C Thấy "took" nên tưởng phía sau là câu đủ. Nhưng nó thuộc mệnh đề which. Đáp án á quân.
+D Cụm danh từ đứng riêng thành câu cụt.
+M Trước khi chọn chấm phẩy, gạch mọi mệnh đề which, that, who. Nếu không còn động từ thì phía sau chỉ là danh từ, và hai chấm mới đúng.
+
+@p3.16 4b0b27
+S Khung: "The explorer's journal... ENDS with a word that no one... has been able to explain". Đủ câu.
+S Từ nào? "Orchard". Phần sau gọi tên nó rồi tả: viết to, gạch dưới hai lần.
+S "Explain:".
+A Đọc thành "explain 'orchard'", làm "orchard" thành tân ngữ thứ hai của explain. Đáp án á quân.
+B "Orchard, written in large letters..." không có động từ chính, là câu cụt.
+C Chấm phẩy đòi câu đủ.
+M Câu trước treo một ẩn số (a word, one thing, a problem), hai chấm mở đáp án. Written, underlined, dated đều là V3 tả chữ ấy, không phải động từ chính.
+
+@p3.17 8fdc4b
+S "Before the invention of the refrigerator" là cụm mở đầu, chưa có chủ ngữ và động từ chính.
+S Câu chính: "families in many towns BOUGHT ice from a cart".
+S Cụm mở đầu ngăn bằng phẩy: "refrigerator,".
+A Chấm phẩy đòi bên trái là câu đủ, mà "Before the invention..." thì chưa.
+C Dấu chấm biến cụm mở đầu thành câu cụt.
+D Không dấu thì "refrigerator families" dính nhau, đọc vấp. Đáp án á quân.
+M Câu mở bằng Before, After, In, With + danh từ: đặt phẩy ngay trước chủ ngữ chính. Tìm chủ ngữ chính trước.
+
+@p3.18 04a745
+S "If the soil is too dry": mệnh đề phụ, chưa đứng riêng được.
+S Câu chính: "the seeds will not open".
+S If đứng đầu thì phẩy trước câu chính: "dry,".
+A Chấm phẩy không đứng sau mệnh đề If.
+B "If the soil is too dry." là câu lửng, chưa nói điều gì xảy ra.
+D Thiếu dấu thì đọc thành "dry the seeds", như bảo đi phơi hạt. Đáp án á quân.
+M If, When, Although, Because đứng đầu: cần phẩy. Đứng giữa câu (The seeds will not open if...) thì thường không cần.
+
+@p3.19 6df3b8
+S "ALTHOUGH the comet is visible to the naked eye": mệnh đề phụ.
+S Câu chính: "most people see it only in photographs".
+S "Eye,".
+B Chấm phẩy cần câu đủ ở trước, mà có "Although" thì chưa đủ. Đáp án á quân vì hai ý trái nhau.
+C Thành câu lửng.
+D Hai mệnh đề dính nhau.
+M Bỏ chữ Although thì vế đầu là câu đủ. CÓ Although thì không. Một từ ấy quyết định phẩy hay chấm phẩy.
+
+@p3.20 993597
+S "Carved from a single piece of jade": cụm V3, tả cái bát, chưa phải câu.
+S Câu chính: "the bowl is thin enough".
+S Cụm mở đầu + phẩy + vật được tả: "jade,".
+A Đọc thành "jade the bowl", hai danh từ dính nhau. Đáp án á quân.
+B Chấm phẩy đòi câu đủ bên trái.
+C "Carved from a single piece of jade." là câu cụt.
+M Cụm mở đầu bằng V3 hoặc V-ing luôn có phẩy, và danh từ ngay sau phẩy là thứ được tả. Cái gì được khắc? The bowl.
+
+@p3.21 931c9e
+S "BECAUSE the ink... was made by mixing... an acid drawn from oak galls": cả khúc dài là mệnh đề phụ.
+S Câu chính: "many of the manuscripts... HAVE... been slowly eaten away".
+S Ngăn bằng phẩy: "galls,".
+A Thiếu dấu, người đọc không biết nguyên nhân hết ở đâu.
+B Bên trái có động từ "was made" nên tưởng đủ câu, nhưng "Because" làm nó thành phụ. Đáp án á quân.
+C Thành câu lửng.
+M Mệnh đề phụ có thể dài hai dòng mà vẫn là phụ. Nhìn từ ĐẦU TIÊN của câu, đừng nhìn độ dài.
+
+@p3.22 cb02e2
+S "To reach the villages that had been cut off by the landslide": cụm chỉ mục đích.
+S Câu chính: "a team of doctors... TRAVELED for two days on foot".
+S "Landslide,".
+B Bên trái không có động từ chính: "had been cut off" thuộc về "villages". Đáp án á quân.
+C Cụm mục đích đứng riêng là câu cụt.
+D Thiếu dấu, "landslide a team" dính nhau.
+M To + động từ đứng đầu câu: hỏi AI làm để đạt mục đích ấy? Người đó là chủ ngữ và đứng ngay sau phẩy.
+
+@p3.23 f30f82
+S Chủ ngữ: "Mount Kinabalu". Động từ: "is home to".
+S Giữa chúng là lời thêm: ", the highest mountain on the island of Borneo". Mở bằng phẩy.
+S Đóng bằng phẩy: "Borneo,".
+A Dấu hai chấm tách chủ ngữ khỏi động từ.
+B Chấm phẩy cũng vậy.
+D Có phẩy mở mà không có phẩy đóng. Đáp án á quân.
+M Lời thêm như một cái hộp có hai nắp giống nhau. Bỏ cả hộp: Mount Kinabalu is home to... vẫn trọn câu.
+
+@p3.24 2b1a32
+S Khung: "The company's first computer... COULD store less information than a wristwatch".
+S Hộp ở giữa: ", which filled an entire room". Nắp đầu là phẩy.
+S Nắp sau cũng là phẩy: "room,".
+A Thiếu nắp sau, đọc thành "an entire room could store". Đáp án á quân.
+C Chấm phẩy tách "computer" khỏi "could".
+D Dấu hai chấm cũng vậy.
+M Which có phẩy trước thì phải có phẩy sau, trừ khi nó nằm cuối câu. Tìm động từ chính (could) để biết hộp đóng ở đâu.
+
+@p3.25 500eb1
+S Khung: "Poet Joy Harjo... SERVED three terms".
+S Hộp: ", a member of the Muscogee Nation".
+S Đóng bằng phẩy: "Nation,".
+A Chấm phẩy tách chủ ngữ khỏi "served".
+B Dấu hai chấm cũng vậy.
+D Mở mà không đóng, đọc thành "Nation served". Đáp án á quân.
+M Giữa chủ ngữ và động từ chỉ có hai khả năng: không dấu nào, hoặc một CẶP dấu. Một dấu lẻ là sai.
+
+@p3.26 65affc
+S Khung: "The letter... HAD plainly been opened by someone else".
+S Hộp: ", though it was addressed... and closed with wax that bore the impression of his private seal".
+S Đóng bằng phẩy: "seal,".
+B Chấm phẩy tách "The letter" khỏi "had".
+C Hộp dài nên dễ quên nắp đầu sau "letter". Đáp án á quân.
+D Dấu hai chấm cũng tách chủ ngữ khỏi động từ.
+M Gặp chỗ trống ngay trước một động từ, tìm ngược lại xem chủ ngữ của nó ở đâu. Cái gì đã bị mở? The letter. Rồi đếm phẩy ở giữa.
+
+@p3.27 1f427d
+S Khung: "The city's oldest bakery... still SELLS two kinds".
+S Hộp: ", founded in 1851 by two brothers who agreed about everything except how to make bread".
+S Đóng: "bread,".
+A Dấu hai chấm tách chủ ngữ khỏi "still sells". Trong câu cũng đã có một dấu hai chấm khác ở sau "loaf". Đáp án á quân vì phần sau nghe như lời giải thích.
+C Chấm phẩy cũng tách.
+D Mở mà không đóng.
+M Founded ở đây là V3 (được lập), không phải động từ chính. Động từ chính là sells, nên câu chưa xong ở bread.
+
+@p3.28 cbad5a
+S Nhìn ra sau: "who lives in Hue," có phẩy ĐÓNG.
+S Có nắp sau thì phải có nắp trước.
+S "My oldest cousin, who lives in Hue, sends us lotus tea".
+A Dấu hai chấm không mở được lời thêm giữa câu.
+B Chấm phẩy cũng không.
+C Có phẩy đóng mà không có phẩy mở. Đáp án á quân.
+M "My OLDEST cousin" chỉ có một người, nên mệnh đề who chỉ là tin thêm, cần phẩy. Nếu là "the cousin who lives in Hue" để phân biệt với người khác thì không phẩy.
+
+@p3.29 9b54dc
+S Sau "Lisbon" có phẩy, rồi động từ "visited".
+S "A quiet woman from Lisbon" là lời thêm về bác sĩ.
+S Mở bằng phẩy: "doctor,".
+A Chấm phẩy tách chủ ngữ khỏi "visited".
+C Dấu hai chấm cũng vậy. Đáp án á quân vì phần sau có vẻ giải thích "doctor".
+D Thiếu nắp mở.
+M Hai chấm chỉ đứng sau một câu đã đủ. "The town's only doctor" mới là chủ ngữ, chưa đủ câu.
+
+@p3.30 edd3b6
+S Phẩy sau "darkest" đóng một lời thêm.
+S Lời thêm là "that patients in the brightest rooms slept longer...", cho biết kết quả ấy là gì.
+S Mở bằng phẩy: "result,". Khung: "The study's most surprising result... HAS yet to be repeated".
+B Mệnh đề that thường không có phẩy, nên dễ chọn câu này. Nhưng phẩy đóng ở sau bắt phải có phẩy mở. Đáp án á quân.
+C Chấm phẩy tách chủ ngữ khỏi động từ.
+D Chưa đủ câu thì không dùng hai chấm.
+M Đừng dựa vào luật "that không có phẩy". Ở đây that... gọi tên lại "result" như một lời thêm. Luôn nhìn dấu đề đã cho ở phía sau.
+
+@p3.31 c073fa
+S Chủ ngữ: "The scientists WHO first described the reef". Who cho biết nhà khoa học nào.
+S Động từ chính ngay sau: "did not realize".
+S Giữa chủ ngữ và động từ không có dấu: "reef".
+A Một phẩy lẻ cắt chủ ngữ khỏi động từ. Dễ chọn vì đọc tới đây ta muốn ngừng. Đáp án á quân.
+B Chấm phẩy cũng cắt.
+C Dấu hai chấm cũng cắt, và bên trái chưa đủ câu.
+M Trước "who" không có phẩy thì sau mệnh đề ấy cũng không có phẩy. Ngừng để thở không phải là lý do đặt dấu.
+
+@p3.32 5970a9
+S "The architect explained THAT the windows had been placed": that mở điều được giải thích.
+S That dính liền với cả hai phía.
+S Không dấu: "that".
+A Chấm phẩy cắt "explained" khỏi điều được giải thích.
+B Dấu hai chấm sau "that" cũng vậy. Đáp án á quân vì explain nghe như sắp có lời giải thích.
+D Phẩy sau "that" chỉ đúng khi có lời chen ngay sau nó, ở đây không có.
+M Say that, explain that, believe that: không dấu trước và sau that. Muốn dùng hai chấm thì phải bỏ that và có câu đủ ở trước.
+
+@p3.33 bc5e4e
+S "Novelist and playwright" là chức danh đứng ngay trước tên "Ama Ata Aidoo".
+S Chức danh trước tên thì dính liền, không dấu.
+S "And playwright".
+A Chấm phẩy tách chức danh khỏi tên.
+C Dấu hai chấm cũng vậy.
+D Phẩy chỉ dùng khi chức danh có a hoặc the, hoặc đứng SAU tên. Đáp án á quân.
+M So sánh: "Novelist Ama Ata Aidoo was born" (không phẩy) và "Ama Ata Aidoo, a novelist, was born" (hai phẩy).
+
+@p3.34 e1b182
+S "The flood THAT swept away three newer ones": that cho biết trận lũ nào.
+S Mệnh đề cần thiết thì không có phẩy.
+S "Flood".
+A Bên trái chưa đủ câu thì không dùng hai chấm.
+B Chấm phẩy cũng vậy.
+C Phẩy cắt "flood" khỏi phần xác định nó. Đáp án á quân.
+M Khung câu: One of the reasons... WAS that its builders had left openings. Chủ ngữ dài nhưng không có lời chen nào, nên không có dấu nào trước was.
+
+@p3.35 e8eb21
+S Chủ ngữ là cả mệnh đề: "Whoever designed the staircase that is hidden behind the library's east wall".
+S Động từ: "WANTED it to be found".
+S Không dấu giữa chủ ngữ và động từ: "wall".
+B Chấm phẩy đòi câu đủ bên trái, mà cả khúc ấy mới là chủ ngữ.
+C Chủ ngữ dài làm ta muốn đặt phẩy để nghỉ. Một phẩy lẻ ở đây là sai. Đáp án á quân.
+D Dấu hai chấm cũng vậy, và câu đã có một dấu hai chấm sau "thief".
+M Whoever = người nào mà. Thay cả mệnh đề bằng "He": He wanted it to be found. Không ai viết "He, wanted".
+
+@p3.36 62b775
+S Chủ ngữ: "The bird's HABIT of burying its seeds... in thousands of widely separated places".
+S Động từ: "DEMANDS so exact a memory".
+S Không có lời chen, nên không có dấu: "places".
+A Chấm phẩy tách chủ ngữ khỏi động từ.
+B Phẩy lẻ, do chủ ngữ quá dài. Đáp án á quân.
+D Chưa đủ câu thì không dùng hai chấm.
+M Thay chủ ngữ bằng "It": It demands so exact a memory. Chủ ngữ dài mấy cũng không cần dấu trước động từ.
+
+@p3.37 9cc635
+S Ba câu ngắn: "The bus was late", "the rain was heavy", "nobody had brought an umbrella".
+S Chuỗi ba mục: A, B, and C.
+S Trước mục cuối: phẩy + and. "Heavy, and".
+A Hai câu dính liền.
+B Thiếu "and" trước mục cuối của chuỗi. Đáp án á quân.
+D Nối hai câu đủ bằng "and" thì cần phẩy trước nó.
+M Ba câu ngắn nối thành chuỗi được, với phẩy và một chữ and trước câu cuối. Dấu phẩy đầu (sau late) đã cho biết đây là chuỗi.
+
+@p3.38 e9df20
+S "Lan wanted to paint the door red" là câu đủ. "Her brother had already painted it green" cũng vậy.
+S Ý trái nhau: "but".
+S Hai câu đủ nối bằng but thì có phẩy trước: "red, but".
+A Hai câu đủ mà chỉ ngăn bằng phẩy.
+C Hai câu dính liền.
+D Có "but" mà thiếu phẩy. Đáp án á quân.
+M Công thức: câu đủ + phẩy + FANBOYS (for, and, nor, but, or, yet, so) + câu đủ. Thiếu một trong hai, phẩy hoặc liên từ, đều sai.
+
+@p3.39 f67d5a
+S Không dời được bộ xương. Vì vậy xây sảnh quanh nó.
+S Hai câu đủ, quan hệ kết quả: "so".
+S Phẩy trước so: "whale skeleton, so".
+A Hai câu dính liền.
+B Hai câu đủ mà chỉ ngăn bằng phẩy. Đáp án á quân.
+C Thiếu phẩy trước "so".
+M Kiểm bên phải có chủ ngữ riêng không: "IT built the new hall". Có chủ ngữ riêng thì là câu đủ, và cần phẩy trước liên từ.
+
+@p3.40 842879
+S Hai cách: "may be planted in autumn" HOẶC "may be stored".
+S Cả hai bên đều có chủ ngữ và động từ.
+S "Autumn, or".
+B Hai câu đủ mà chỉ ngăn bằng phẩy.
+C Thiếu phẩy trước "or". Đáp án á quân.
+D Hai câu dính liền.
+M Nếu phần sau là "or stored in a cool place" (không có they may) thì không cần phẩy, vì đó chỉ là nửa câu. Chữ they làm nó thành câu đủ.
+
+@p3.41 64646e
+S Câu một: "The senator had promised... that she would answer every question".
+S Câu hai: "she LEFT the stage after the third one". Trái với lời hứa: "yet".
+S Hai câu đủ: "question, yet".
+A Thiếu phẩy trước "yet".
+C Hai câu đủ mà chỉ ngăn bằng phẩy. Đáp án á quân.
+D Đọc thành "every question she left", sai hẳn nghĩa.
+M Yet làm liên từ = but. Gạch lời chen và mệnh đề that để thấy hai động từ chính: had promised và left.
+
+@p3.42 32d2d9
+S Khung: "Three of the dancers... HAD never performed".
+S Lời thêm là ba cái tên, mở bằng gạch ngang sau "dancers".
+S Đóng cũng bằng gạch ngang: "Thuy—".
+B Chấm phẩy không đóng được, lại tách chủ ngữ khỏi động từ.
+C Mở mà không đóng.
+D Mở bằng gạch ngang mà đóng bằng phẩy: hai nắp khác loại. Đáp án á quân.
+M Nắp mở loại nào, nắp đóng loại ấy. Ở đây gạch ngang rất tiện vì bên trong đã có phẩy của danh sách.
+
+@p3.43 9b9b1c
+S Khung: "The recipe's secret ingredient... CANNOT be tasted".
+S Lời thêm mở bằng gạch ngang: "—a single spoonful of strong, black coffee".
+S Đóng bằng gạch ngang: "coffee—".
+A Không đóng, đọc thành "coffee cannot be tasted". Đáp án á quân.
+B Phẩy trong "strong, black" dễ làm ta chọn phẩy. Nhưng đó là phẩy giữa hai tính từ, không phải nắp.
+D Chấm phẩy tách chủ ngữ khỏi động từ.
+M Tìm dấu mở bằng mắt trước: gạch ngang, ngoặc đơn hay phẩy. Các phẩy khác bên trong không tính.
+
+@p3.44 9ad378
+S Khung: "The treaty's shortest clause... CAUSED more arguments".
+S Chen giữa là cả một câu: "—it is, in the English version, only six words long".
+S Một câu đủ chen vào giữa thì phải dùng cặp gạch ngang: "long—".
+A Chấm phẩy không đóng được gạch ngang.
+B Không đóng, động từ "caused" lạc chủ ngữ.
+C Cặp phẩy trong lời chen ("in the English version") đã trọn. Thêm phẩy nữa là nắp sai loại. Đáp án á quân.
+M Trong hộp có thể có hộp nhỏ với cặp phẩy riêng. Đóng hộp nhỏ rồi vẫn phải đóng hộp lớn, bằng đúng dấu đã mở.
+
+@p3.45 634db3
+S "Reporters ASKED the mayor when the station WOULD OPEN": kể lại câu hỏi, trật tự câu kể.
+S Câu kể thì kết thúc bằng dấu chấm.
+S Chữ "She" viết hoa mở câu mới: "open.".
+A Hai câu đủ mà chỉ ngăn bằng phẩy, lại còn chữ hoa.
+B Hai câu dính liền.
+C Có chữ "asked" và "when" nên tưởng là câu hỏi. Nhưng không có đảo ngữ. Đáp án á quân.
+M Câu hỏi thật: When will the station open? Câu kể lại: They asked when the station would open. Xem chủ ngữ đứng trước hay sau trợ động từ.
+
+@p3.46 8b6b49
+S "Nobody knew WHO had left the piano": kể rằng không ai biết. Là câu kể.
+S "By noon" mở câu mới.
+S "Square.".
+A Chữ "who" nghe như câu hỏi, nhưng động từ chính là "knew", và cả câu là lời kể. Đáp án á quân.
+B Hai câu đủ mà chỉ ngăn bằng phẩy.
+D Hai câu dính liền.
+M Nobody knew, she wondered, he asked + who, what, when, whether: câu hỏi gián tiếp, kết thúc bằng dấu chấm.
+
+@p3.47 6a2937
+S Chủ ngữ: "The BOXES". Gạch "on the top shelf of the closet".
+S Số nhiều, và là sự việc nói chung.
+S "The boxes ARE full of old photographs".
+B Is theo "shelf" hoặc "closet".
+C Was cũng là số ít. Hợp thì quá khứ nên dễ chọn. Đáp án á quân.
+D Has been cũng là số ít.
+M Chỉ một đáp án là số nhiều thì chọn ngay, không cần băn khoăn về thì. Danh từ sau of, on, in không bao giờ là chủ ngữ.
+
+@p3.48 6bf0fa
+S Chủ ngữ: "A SERIES of small earthquakes". A series là số ít.
+S "In the spring of 2011": quá khứ đã xong.
+S "A series WAS FELT across the region".
+A Have been là số nhiều, lại không đi với mốc đã xong.
+C Are là số nhiều và ở hiện tại.
+D Đúng thì, nhưng theo "earthquakes". Đáp án á quân.
+M A series, a collection, a group of + danh từ số nhiều: động từ theo chữ đứng trước of. Series viết giống nhau ở số ít và số nhiều, nên nhìn mạo từ A.
+
+@p3.49 f259ad
+S Chủ ngữ: "The EFFECT". Gạch "of the new rules on small farms".
+S "STILL being studied": đang diễn ra lúc này.
+S "The effect IS still being studied".
+A Were là số nhiều và ở quá khứ.
+B Are theo "rules" hoặc "farms". Đáp án á quân.
+D Have been là số nhiều, và "have been being" cũng không ai dùng.
+M Có hai cụm giới từ liền nhau (of..., on...). Gạch cả hai. Câu sau "Researchers expect to publish" xác nhận hiện tại.
+
+@p3.50 4b3bdc
+S Câu mở bằng cụm nơi chốn: "Beneath the floorboards of the old school".
+S Chủ ngữ đứng sau: "HUNDREDS of letters", số nhiều.
+S "Beneath the floorboards... WERE hundreds of letters".
+A Has been là số ít.
+B Is là số ít, theo "school".
+C Was là số ít, đúng thì nên dễ chọn. Đáp án á quân.
+M Đảo lại để thử: Hundreds of letters were beneath the floorboards. Câu mở bằng giới từ chỉ nơi chốn thì nghi đảo ngữ ngay.
+
+@p3.51 4ad0e6
+S "NEITHER the six small paintings... NOR the carved frame ______ been insured."
+S Động từ theo danh từ gần hơn: "the frame", số ít. Gạch "that surrounds them".
+S "The frame HAS been insured".
+B Were theo "paintings", và "were been" sai dạng.
+C Are là số nhiều, và "are been" không tồn tại.
+D Have theo "paintings" hoặc "them". Đáp án á quân.
+M Neither... nor, either... or, not only... but also: nhìn danh từ sau vế thứ hai. Mệnh đề which dài chỉ để bạn quên mất khuôn câu.
+
+@p3.52 622295
+S Chủ ngữ: "THE NUMBER of visitors", số ít: nói về con số.
+S "SINCE the ferry began to run in 2004": kéo dài tới nay, dùng has + V3.
+S "The number HAS GROWN steadily".
+A Were là số nhiều, sai cả thì.
+C Are là số nhiều, và since không đi với hiện tại tiếp diễn.
+D Đúng thì, sai số: theo "visitors". Đáp án á quân.
+M THE number of: số ít. A number of: số nhiều. Kiểm hai việc riêng: số (theo the number), thì (theo since).
+
+@p3.53 bfd8b2
+S Chủ ngữ là cả mệnh đề: "WHAT the villagers... remember most". Tính là số ít.
+S Gạch lời chen "more than the forty roofs... or the boats...".
+S "What they remember most IS the silence".
+A Were theo "roofs" hoặc "boats".
+B Have been là số nhiều.
+D Are theo "villagers". Đáp án á quân.
+M Mệnh đề What làm chủ ngữ thường số ít, nhất là khi thứ đứng sau động từ cũng số ít (the silence). Remember đã là động từ của villagers.
+
+@p3.54 f5af78
+S Chủ ngữ: "EACH of the maps". Each là số ít.
+S Gạch "drawn by the two sisters" và ", including the three that were lost...,".
+S Chuyện quá khứ ("were mistaken"): "WAS signed".
+A Are là số nhiều.
+B Were theo "maps" hoặc "photographs". Đáp án á quân.
+C Have been là số nhiều.
+M Each of + danh từ số nhiều vẫn là số ít. Chữ including cũng không làm chủ ngữ tăng số.
+
+@p3.55 239fbf
+S "IN 1969": một năm đã qua hẳn.
+S Việc xảy ra một lần và đã xong: quá khứ đơn.
+S "Two astronauts WALKED".
+A Have walked nối với hiện tại, không đi với năm cụ thể. Đáp án á quân.
+C Will walk là tương lai.
+D Walk là hiện tại.
+M In + năm đã qua, ago, yesterday, last...: quá khứ đơn. Câu sau "circled", "was" cùng thì.
+
+@p3.56 d6caf3
+S "SINCE the park opened in 2005": từ 2005 tới nay.
+S Kéo dài tới hiện tại: have + V3. Chủ ngữ "its owners" số nhiều.
+S "HAVE PLANTED more than nine thousand trees".
+B Planted coi như đã dừng ở quá khứ. Đáp án á quân vì có năm 2005.
+C Plant chỉ thói quen chung, không có điểm bắt đầu.
+D Will plant là tương lai.
+M Since + mốc: động từ chính ở hiện tại hoàn thành. Động từ trong mệnh đề since (opened) thì ở quá khứ đơn. Đừng chép thì của nó.
+
+@p3.57 9176af
+S "BY THE TIME the firefighters ARRIVED": mốc quá khứ.
+S Hàng xóm dập xong TRƯỚC lúc ấy, vì chỉ cháy cánh cửa và mấy bao bột.
+S "HAD PUT OUT the fire".
+A Put out là quá khứ đơn, không cho thấy việc nào trước. Đáp án á quân.
+C Will put out là tương lai.
+D Have put out lấy mốc hiện tại.
+M By the time + quá khứ đơn thì vế kia dùng had + V3. Vẽ đường thời gian: dập lửa, rồi lính cứu hỏa tới.
+
+@p3.58 62aea2
+S "EVERY SPRING": chuyện lặp lại hằng năm.
+S Động từ song song: "and LEAVES a layer of rich mud".
+S Hiện tại đơn: "OVERFLOWS its banks and leaves".
+B Had overflowed cần một việc quá khứ khác ở sau.
+C Overflowed lệch với "leaves". Đáp án á quân.
+D Will have overflowed cần một mốc tương lai.
+M Hai động từ nối bằng and cùng chủ ngữ thì cùng thì. Leaves là động từ (để lại), không phải danh từ lá cây.
+
+@p3.59 c6478f
+S "If the experts HAD KNOWN": giả định trái với quá khứ. Thật ra họ không biết.
+S Vế kết quả: would + have + V3.
+S "They WOULD NOT HAVE KEPT it outdoors".
+A Had not kept là dạng của vế If. Đáp án á quân.
+B Did not keep nói họ không để ngoài trời, trái với sự thật "for sixty years".
+D Will not have kept là tương lai.
+M If + had V3, would have + V3. Mỗi vế một dạng, đừng dùng had cho cả hai. Mệnh đề which dài ở giữa không đổi khuôn này.
+
+@p3.60 8171b9
+S Chủ ngữ của chỗ trống: "the painter". Gạch "whose final illness..." và "who died in the spring of 1610".
+S Việc xảy ra "during his LAST WINTER", trước 1610, đã xong hẳn.
+S "COMPLETED the portrait".
+A Completes theo "argues". Nhưng argues là việc của sử gia hôm nay. Đáp án á quân.
+B Has completed nối với hiện tại, mà ông đã mất từ lâu.
+C Will complete là tương lai.
+M Argues that...: lời tranh luận ở hiện tại, điều được tranh luận ở quá khứ. Mỗi động từ nhìn mốc thời gian của RIÊNG nó.
+
+@p3.61 ca1707
+S Chiến thắng CỦA ai? Của đội.
+S "The team" ở đây số ít: "its".
+S "The team celebrated ITS victory".
+B Their's không có trong tiếng Anh.
+C It's = it is. "Celebrated it is victory" vô nghĩa. Đáp án á quân.
+D They're = they are.
+M Có dấu phẩy trên (') thì luôn đọc thành hai từ: it's = it is, they're = they are. Đọc ra mà vô nghĩa thì loại.
+
+@p3.62 87ba6f
+S Ai dùng phương pháp mỗi ngày? "A SCIENTIST".
+S Một người, chưa rõ nam nữ, làm chủ ngữ của "uses" (số ít).
+S "The methods that SHE OR HE uses every day".
+A It không dùng cho người.
+B They've = they have, mà "they have uses" sai ngữ pháp.
+C One's là sở hữu, không làm chủ ngữ được. Đáp án á quân.
+M Động từ uses có s đòi chủ ngữ số ít. Nhìn động từ đứng ngay sau chỗ trống là loại được vài đáp án.
+
+@p3.63 407a09
+S So "The PLANTS on the roof" với cái gì trong vườn? Với plants.
+S Thay "the plants" số nhiều: "those".
+S "Less water than THOSE in the garden do".
+A That thay danh từ số ít. Chữ "water" ở gần có thể kéo bạn về đây. Đáp án á quân.
+B Them không làm chủ ngữ của "do", cũng không đứng trước "in the garden" như vậy.
+D It là số ít.
+M That of, those of, those in: dùng để khỏi lặp danh từ trong phép so sánh. Số ít thì that, số nhiều thì those.
+
+@p3.64 8719f7
+S "The sisters and ______ TRAVELED": chỗ trống là chủ ngữ.
+S Bỏ "The sisters and" để thử: "______ traveled".
+S "I traveled".
+A Myself chỉ dùng khi câu đã có I làm chủ ngữ.
+C "Me traveled" sai. Dễ chọn vì khi nói người ta hay dùng. Đáp án á quân.
+D Mine = cái của tôi.
+M Cặp A and B: bỏ A, đọc riêng với B. Trước động từ dùng I, he, she. Sau động từ hoặc giới từ dùng me, him, her.
+
+@p3.65 5b8285
+S So "The CLIMATE of the coast" với khí hậu của các thị trấn trên núi.
+S Thay "the climate", số ít, và đứng được trước "of": "that".
+S "Milder than THAT of the mountain towns".
+A It không đứng trước "of the mountain towns" được.
+B Them là số nhiều, cũng không đứng trước "of".
+D Those theo "towns" hoặc "gardens". Đáp án á quân.
+M Hỏi: cái gì milder? The climate. Vậy that. Đừng nhìn danh từ gần nhất, hãy nhìn chủ ngữ của phép so sánh.
+
+@p3.66 60cf38
+S Cuốn sách đầu tay CỦA ai? Của nhà thơ.
+S Cần từ vừa nối vừa chỉ sở hữu: "whose".
+S "A poet WHOSE first book... had been rejected".
+A Who's = who is. "A poet who is first book" vô nghĩa. Đáp án á quân vì nghe giống hệt.
+B Whom là tân ngữ, không đứng trước danh từ để chỉ sở hữu.
+C Which dùng cho vật, cũng không chỉ sở hữu.
+M Whose + danh từ = danh từ của người ấy. Thử: her first book had been rejected. Thay her bằng whose là nối được hai câu.
+
+@p3.67 214319
+S Chuỗi ba việc: "TO READ closely, TO WRITE clearly, and ______ with care".
+S Hai mục đầu cùng dạng to + động từ.
+S Mục ba theo khuôn: "TO LISTEN".
+A They listen là cả một mệnh đề, lệch hẳn khuôn.
+C Listening là V-ing. Dễ chọn vì nghe vẫn trôi. Đáp án á quân.
+D Listened là quá khứ.
+M Thấy A, B, and C: gạch chân dạng của A và B rồi chép sang C. Trạng từ đi kèm (closely, clearly, with care) không ảnh hưởng.
+
+@p3.68 1a3da2
+S Chuỗi sau "is": "LIGHTER, CHEAPER, and ______ than the one it replaced".
+S Hai mục đầu là tính từ so sánh hơn, và sau đó có "than".
+S "QUIETER than the one it replaced".
+B Thêm chủ ngữ "it is" vào giữa chuỗi tính từ.
+C Quiet chưa phải so sánh hơn, không đi với "than". Đáp án á quân.
+D More quietly là trạng từ, không đứng sau "is" để tả động cơ.
+M Khuôn song song và chữ than cùng chỉ về một đáp án. Sau be dùng tính từ, sau động từ hành động mới dùng trạng từ.
+
+@p3.69 51b332
+S "Known LESS FOR WINNING championships... THAN FOR ______ players".
+S Hai vế đều sau "for", nên cùng dạng V-ing.
+S "Than for DEVELOPING players".
+A She developed là mệnh đề, không theo "for" ở đây.
+C The development cần có "of" trước "players". Đáp án á quân.
+D For không đi với to + động từ.
+M Less X than Y, more X than Y, not X but Y: X và Y cùng khuôn. Gạch lời chen "though she won nine of them" để thấy for winning... than for developing.
+
+@p3.70 48965a
+S "HIDDEN beneath a layer of plaster for three centuries": cái gì bị giấu? Bức tranh tường.
+S Chủ ngữ sau phẩy phải là "the mural".
+S Đáp án A.
+B Chủ ngữ là "it", không phải bức tranh.
+C Câu thành sinh viên bị trét trong vữa ba thế kỷ. Nghe tự nhiên nên dễ chọn. Đáp án á quân.
+D "The repair" cũng không bị giấu.
+M Cụm V3 hoặc V-ing mở đầu + phẩy + THỨ ĐƯỢC TẢ. Hỏi ai hoặc cái gì, rồi chỉ nhìn chủ ngữ của bốn đáp án.
+
+@p3.71 0899e5
+S "RUNNING to catch the last ferry": ai chạy? Tomas.
+S Chủ ngữ sau phẩy phải là người ấy.
+S "TOMAS dropped the envelope": D.
+A Chủ ngữ là "envelope". "Tomas's" chỉ là sở hữu, không phải chủ ngữ. Đáp án á quân.
+B Chủ ngữ là "it".
+C Chủ ngữ là phong bì, mà phong bì không biết chạy.
+M Tên người có 's thì không phải chủ ngữ. Cả bốn câu đều có chữ Tomas, chỉ một câu để anh làm chủ ngữ.
+
+@p3.72 583f3c
+S "UNLIKE THE DOGS that travelers sometimes bring": so chó với con gì? Con cáo fennec.
+S Chủ ngữ sau phẩy phải là con vật ấy.
+S "THE FENNEC has fur on the soles of its feet": C.
+A So chó với gan bàn chân.
+B Chủ ngữ giả "there", không có con vật nào để so.
+D "The fennec's FEET": so chó với bàn chân. Đáp án á quân.
+M Unlike X, Y: X và Y cùng loại. Có 's thì coi chừng, vì thứ làm chủ ngữ là danh từ đứng SAU 's.
+
+@p3.73 f2dbcc
+S Ba cụm V3: "PRAISED by every critic", "COMPARED... to the greatest works", "IGNORED... by the public". Cái gì? Bộ phim.
+S Chủ ngữ sau phẩy: "the film".
+S D: "THE FILM closed after only nine days".
+A "Theaters" không được nhà phê bình so với tác phẩm lớn.
+B "The film's RUN" là đợt chiếu, không phải bộ phim. Đáp án á quân.
+C "Nine days" không được ai khen.
+M Dù có ba cụm mở đầu, cả ba cùng tả một thứ. Thử ghép thứ ấy với từng cụm. The film's run và the film khác nhau ở đúng chữ 's.
+
+@p3.74 14100a
+S Chủ ngữ: "The bridge". Cụm ", designed to sway slightly...," là V3 tả cái cầu.
+S Câu chưa có động từ chính.
+S "The bridge HAS BECOME a common sight".
+A To become không chia thì.
+B Having become cũng không. Nó có chữ have nên trông như động từ. Đáp án á quân.
+D Becoming cần có is hoặc was ở trước.
+M Trong bốn đáp án, chỉ một cái đứng thành câu với chủ ngữ: "The bridge has become". Designed không phải động từ chính, vì cầu được thiết kế, không tự thiết kế.
+
+@p3.75 dc34a6
+S Chủ ngữ: "Researchers". "STUDYING the bones of the giant bird" chỉ tả họ.
+S Câu còn thiếu động từ chính.
+S "Researchers CONCLUDED that it could not have flown".
+B Having concluded không chia thì.
+C To conclude cũng không.
+D Concluding thành V-ing thứ hai, câu vẫn không có động từ. Đáp án á quân.
+M V-ing đứng một mình không bao giờ là động từ chính. Studying không có are đứng trước, nên nó là tính ngữ. Tìm đáp án chia được thì.
+
+@p3.76 85abe1
+S Chủ ngữ: "The IDEA". Gạch "that plants might respond to sound" và ", long dismissed... and kept alive...,".
+S Còn lại: "The idea ______ serious attention in recent years". Thiếu động từ chính.
+S "In recent years" đi với hiện tại hoàn thành: "HAS RECEIVED".
+A Having received không chia thì. Đáp án á quân.
+C To receive cũng không.
+D Receiving cũng không.
+M Dismissed và kept ở đây là V3 (bị gạt, được giữ), không phải động từ chính. Sau khi gạch hết lời chen mà câu chưa có động từ thì chọn dạng đã chia.
+
+@p3.77 014482
+S Câu trước: cầu đóng để sửa.
+S Câu sau: tài xế phải đi đường vòng xa hơn.
+S Cầu đóng NÊN phải vòng: "As a result".
+A For example = ví dụ. Đường vòng không phải một ví dụ của việc đóng cầu.
+B Similarly = tương tự. Không có hai việc giống nhau.
+D However = tuy nhiên. Chuyện này đúng như ta chờ đợi, không trái ý. Đáp án á quân vì cả hai đều là tin xấu, dễ phân vân.
+M Thử chữ vì: vì cầu đóng, tài xế phải vòng. Nghe xuôi thì là quan hệ kết quả: as a result, therefore, consequently, thus.
+
+@p3.78 455a02
+S Câu trước: quán không biển hiệu, không điện thoại. Ta tưởng vắng khách.
+S Câu sau: tối nào cũng ĐÔNG.
+S Trái với điều ta tưởng: "Nevertheless".
+A For example = ví dụ. Quán đông không minh họa cho việc không có biển.
+B Therefore = vì vậy. Không có biển hiệu đâu làm quán đông. Đáp án á quân.
+C In addition = thêm vào đó. Hai ý ngược chiều nhau, không cộng được.
+M Hỏi: sau câu trước, ta CHỜ đợi điều gì? Câu sau trái với điều chờ đợi thì dùng nevertheless, however, still, even so.
+
+@p3.79 f007f8
+S Câu trước nói chung: nhiều thứ ta gọi là rau thật ra là QUẢ.
+S Câu sau kể tên: cà chua, dưa chuột, bí ngô.
+S Kể vài trường hợp: "For example".
+A Afterward = sau đó. Không có trình tự thời gian.
+C As a result = kết quả là. Ba loại quả này không sinh ra từ câu trước. Đáp án á quân.
+D However = tuy nhiên. Câu sau ủng hộ câu trước.
+M Câu trước có many, some, several + danh từ chung, câu sau gọi tên cụ thể: for example, for instance.
+
+@p3.80 cd482c
+S Câu trước: công ty sẽ GIẢM GIÁ.
+S Câu sau: công ty sẽ GIAO HÀNG miễn phí. Thêm một việc cùng mục đích.
+S "The TWO changes together" xác nhận: "In addition".
+B For example = ví dụ. Giao hàng không phải một kiểu giảm giá. Đáp án á quân.
+C In contrast = trái lại. Hai việc cùng chiều.
+D Nevertheless = tuy vậy. Không có gì trái mong đợi.
+M Đếm: câu sau thêm một mục vào danh sách, hay minh họa cho mục đang có? Thêm mục mới thì in addition, moreover, also.
+
+@p3.81 ea76d6
+S Hướng dẫn gấp thuyền: gấp đôi tờ giấy.
+S Bước tiếp: mở ra, lật lại.
+S Hai bước nối nhau theo thứ tự: "Then".
+A However = tuy nhiên. Mở ra sau khi gấp nghe như ngược lại, nhưng đó là bước tiếp theo. Đáp án á quân.
+C For example = ví dụ. Không minh họa gì.
+D In other words = nói cách khác. Đây là việc làm mới, không phải nói lại.
+M Động từ mệnh lệnh (fold, open, turn, press) báo bài hướng dẫn. Nối các bước bằng first, then, next, finally.
+
+@p3.82 3637bb
+S Câu trước: người ta ĐỒN cá vàng quên hết sau vài giây ("are said to").
+S Câu sau: thí nghiệm cho thấy chúng nhớ hàng THÁNG.
+S Sự thật trái với lời đồn: "In fact".
+A Likewise = tương tự. Vài giây và vài tháng trái nhau.
+B As a result = kết quả là. Lời đồn không sinh ra thí nghiệm.
+C For example = ví dụ. Câu sau bác lời đồn, không minh họa nó. Đáp án á quân.
+M Is said to, many people believe, it is often thought: câu sau thường bác lại bằng in fact, actually, in reality.
+
+@p3.83 a3ef30
+S Bản ĐẦU của phần mềm hỏng vài lần mỗi ngày.
+S Bản NAY chạy hai năm không lỗi.
+S Đặt hai bản cạnh nhau, trái ngược: "By contrast".
+A That is = nghĩa là. Câu sau nói về một bản khác.
+B For instance = ví dụ. Bản nay không phải ví dụ cho bản đầu.
+D Consequently = vì vậy. Bản đầu hỏng không tự làm bản nay tốt. Các kỹ sư viết lại nó. Đáp án á quân.
+M First... current..., old... new..., one... the other...: hai đối tượng trái nhau thì by contrast. Khác với however, by contrast luôn cần hai thứ để so.
+
+@p3.84 550065
+S Câu trước: sa mạc mưa chưa tới hai phân một năm.
+S Câu sau: cây có cách lạ để lấy nước từ SƯƠNG.
+S Ít mưa nên cây phải thích nghi: "Accordingly" (theo đó, vì vậy).
+B Meanwhile = trong lúc đó. Không phải hai việc song song.
+C For instance = ví dụ. Cách lấy nước không phải ví dụ của việc ít mưa.
+D Nevertheless = tuy vậy. Dễ nghĩ là khô mà VẪN có nước. Nhưng câu nói cây đã PHÁT TRIỂN cách thích nghi vì khô. Đáp án á quân.
+M Accordingly là từ kết quả, cùng nhóm với therefore. Chữ "have developed" (đã hình thành) cho biết đây là phản ứng trước hoàn cảnh.
+
+@p3.85 25c31c
+S Câu trước phủ định: bà KHÔNG muốn khách nhìn vào tòa nhà.
+S Câu sau: bà muốn họ nhìn XUYÊN qua nó, ra biển.
+S Không phải A mà là B: "Rather".
+A Consequently = vì vậy. Ý muốn sau không sinh ra từ ý trước.
+B For example = ví dụ. Câu sau không minh họa điều bị phủ định.
+C Moreover = hơn nữa. Câu sau THAY cho điều bị phủ định, không cộng thêm. Đáp án á quân.
+M Câu trước có not, câu sau có cùng động từ ở dạng khẳng định (did not want..., wanted...): rather hoặc instead.
+
+@p3.86 531eb7
+S Câu trước: hội đồng cãi nhau suốt MÙA ĐÔNG về chỗ đặt đồng hồ mới.
+S Câu sau: có người lặng lẽ sửa cái CŨ.
+S Hai việc xảy ra cùng lúc: "Meanwhile".
+B In other words = nói cách khác. Câu sau kể một việc khác.
+C For example = ví dụ. Việc sửa đồng hồ không minh họa cuộc cãi vã.
+D Therefore = vì vậy. Người ấy không sửa vì hội đồng cãi nhau, đồng hồ đang bị quên. Đáp án á quân.
+M Hai nhóm người, hai nơi, cùng một quãng thời gian: meanwhile. Câu cuối (hội đồng ngẩng lên thấy nó đang chạy) cho hai việc gặp nhau.
+
+@p3.87 ec6d14
+S Mật ong ít nước và hơi chua.
+S Câu sau: vi khuẩn khó sống trong đó.
+S Ít nước và chua NÊN vi khuẩn khó sống: "Consequently".
+A For example = ví dụ. Vi khuẩn khó sống là hệ quả, không phải ví dụ của độ chua. Đáp án á quân.
+C Nevertheless = tuy vậy. Không có gì trái mong đợi.
+D Similarly = tương tự. Không so hai thứ.
+M Nguyên nhân ở câu trước thường là một tính chất (very little water, acidic). Câu sau là điều tính chất ấy gây ra.
+
+@p3.88 c4df3e
+S Câu trước: mỗi cá heo có tiếng huýt riêng, con khác dùng nó để GỌI.
+S Câu sau: mỗi con có một thứ như cái TÊN.
+S Cùng một ý, nói gọn và dễ hiểu hơn: "In other words".
+A Afterward = sau đó. Không có trình tự.
+B However = tuy nhiên. Hai câu đồng ý với nhau.
+D Similarly = tương tự. Không có con vật thứ hai để so. Chữ "like a name" dễ kéo về đây. Đáp án á quân.
+M Câu sau không có tin mới, chỉ gói lại bằng từ quen: in other words, that is. Thử bỏ câu sau: ta có mất thông tin nào không?
+
+@p3.89 b94964
+S Xe đạp ĐẦU TIÊN có bánh gỗ và sắt.
+S Thập niên 1880 mới có lốp cao su bơm hơi.
+S Chuyện xảy ra về sau: "Later".
+A Therefore = vì vậy. Bánh gỗ không trực tiếp sinh ra lốp cao su, và câu có mốc thời gian. Đáp án á quân.
+C Likewise = tương tự. Hai loại bánh khác nhau.
+D For example = ví dụ. Lốp cao su không phải ví dụ của bánh gỗ.
+M Early... rồi tới một mốc năm (in the 1880s) là trình tự thời gian: later, then, eventually.
+
+@p3.90 788690
+S Câu trước: cây làm đường phố MÁT hơn.
+S Câu sau: chúng còn hút tiếng ồn và giữ nước mưa.
+S Thêm lợi ích cùng chiều: "Moreover".
+A For example = ví dụ. Hút tiếng ồn không phải ví dụ của việc hạ nhiệt. Đáp án á quân.
+B Nevertheless = tuy vậy. Cả hai đều là điều tốt.
+D Consequently = vì vậy. Mát hơn không làm bớt ồn.
+M Câu cuối nhắc "SEVERAL OTHER benefits": vậy câu giữa đang cộng thêm lợi ích. Đọc câu sau chỗ trống để xác nhận.
+
+@p3.91 a47916
+S Hai cuốn viết cách nhau một thế kỷ, khác ngôn ngữ. Ta tưởng chẳng có gì chung.
+S Vậy mà mở đầu gần như cùng một câu.
+S Trái mong đợi: "Still" (dù vậy).
+A In addition = thêm vào đó. Hai câu không cùng chiều: một nói xa nhau, một nói giống nhau.
+B For example = ví dụ. Câu mở đầu giống nhau không minh họa cho việc cách xa.
+C Therefore = vì vậy. Xa nhau không làm chúng giống nhau. Đáp án á quân.
+M Still đứng đầu câu, có phẩy theo sau = tuy vậy, không phải vẫn còn. Cùng nhóm với even so, nevertheless.
+
+@p3.92 30e3ca
+S Ong báo động bằng mùi. Kiến cũng vậy.
+S Câu sau: vài loài CÂY cũng thả chất báo cho cây bên cạnh.
+S Thêm một trường hợp giống: "Similarly".
+B Therefore = vì vậy. Cây không làm thế vì ong và kiến.
+C However = tuy nhiên. Cây khác côn trùng, nhưng hành vi được nêu lại giống nhau. Đáp án á quân.
+D Finally = cuối cùng. Không có trình tự thời gian.
+M Chủ ngữ khác mà hành vi giống: similarly, likewise. Cặp từ lặp lại ở đây là warn one another và warn their neighbors.
+
+@p3.93 9c9f35
+S Câu trước toàn KHEN: nhanh hơn, ít tác dụng phụ.
+S Câu sau toàn hạn chế: đắt gấp bốn mươi, phải vào viện, chưa thử cho trẻ em.
+S Khen xong rồi nêu mặt kém: "That said" (dù nói vậy).
+A Specifically = cụ thể là. Giá đắt không phải chi tiết của việc thuốc tốt.
+C Indeed = quả vậy. Từ này tăng thêm lời khen, mà câu sau không khen. Đáp án á quân.
+D Accordingly = vì vậy. Thuốc tốt không làm nó đắt.
+M That said, having said that = nói vậy chứ. Dùng khi chính người viết vừa khen rồi rào lại. Câu sau nên bắt đầu kể nhược điểm.
+
+@p3.94 645f5e
+S Phim đầu tay: máy quay mượn, diễn viên không lương, kịch bản viết sau. Làm DỞ.
+S Câu sau: chúng có sự tươi mới mà phim đắt tiền sau này không có.
+S Dở mà vẫn hay: "Even so".
+A In other words = nói cách khác. Khen tươi mới không phải nói lại chuyện làm dở.
+B For example = ví dụ. Sự tươi mới không minh họa cho tay nghề kém. Đáp án á quân.
+C Specifically = cụ thể là. Câu sau đổi chiều, không làm rõ.
+M Cụm "By every ORDINARY standard" ở đầu câu trước đã báo sắp có một cách nhìn khác. Even so = dù thế.
+
+@p3.95 704bba
+S Bà chống dự luật ở ủy ban, trên báo, rồi cả buổi chiều ở nghị trường.
+S Câu sau: lúc bỏ phiếu, bà giơ tay THUẬN.
+S Trái hẳn: "Yet".
+B Similarly = tương tự. Chống và thuận ngược nhau.
+C Indeed = quả vậy. Từ này để tăng ý trước, mà ý sau đảo lại. Đáp án á quân.
+D Thus = vì vậy. Chống tới cùng không dẫn tới bỏ phiếu thuận.
+M Ba động từ opposed, attacked, arguing against dồn về một hướng để câu sau bẻ ngược. Hướng càng mạnh, chỗ bẻ càng rõ.
+
+@p3.96 be62c7
+S Người ta bảo bà tìm KEO, nhưng "she had NO such aim".
+S Câu sau: bà cố làm thứ KHÔNG GÌ dính vào được. Ngược hẳn với keo.
+S Phủ định rồi nêu điều trái lại: "On the contrary".
+A As a result = kết quả là. Mục đích thật không sinh ra từ lời đồn.
+B For example = ví dụ. Đây không phải ví dụ cho việc không có mục đích ấy.
+D Even so = dù vậy. Câu sau không nhượng bộ câu trước, nó làm rõ thêm lời phủ định. Đáp án á quân.
+M On the contrary chỉ dùng khi câu trước phủ định và câu sau nêu điều NGƯỢC lại. Dính và không dính là cặp ngược rõ nhất.
+
+@p3.97 b16c5e
+S Câu trước nói chung: nhà phê bình than về ÁNH SÁNG.
+S Câu sau nêu rõ hai điểm: không đọc được nhãn, kính phản chiếu đèn.
+S Từ chung sang rõ: "Specifically".
+A Consequently = vì vậy. Hai điểm ấy CHÍNH là lời than, không phải kết quả của nó. Đáp án á quân.
+C Meanwhile = trong lúc đó. Vẫn cùng những người ấy, cùng lời than ấy.
+D Nevertheless = tuy vậy. Câu sau cùng chiều.
+M For example đưa một trong nhiều trường hợp, specifically nói rõ chính xác nội dung của câu trước. Hỏi: than về cái gì, cụ thể?
+
+@p3.98 602ca0
+S Nếu khí hậu ẨM hơn, có khi khỏi cần hồ chứa khác.
+S Nếu KHÔ hơn, hồ này có thể cạn trong một thế hệ.
+S Hai giả thiết đảo nhau, hai kết quả đảo nhau: "Conversely".
+A For example = ví dụ. Khô hơn không phải ví dụ của ẩm hơn.
+B Likewise = tương tự. Cùng khuôn câu "If it grows..." nhưng nghĩa trái nhau. Đáp án á quân.
+D Consequently = vì vậy. Trường hợp này không sinh ra trường hợp kia.
+M Conversely = ngược lại, khi cả điều kiện lẫn kết quả đều bị đảo. Cặp wetter và drier là dấu hiệu.
+
+@p3.99 3de3b6
+S Danh mục mới làm được MỌI điều danh mục cũ làm.
+S Câu sau: nó còn ghi NƠI tìm thấy, nhờ vậy lần ra được đường đi của đồng tiền.
+S Thêm một điểm cùng chiều, mà giá trị hơn: "More important".
+A For instance = ví dụ. Danh mục cũ không ghi nơi tìm thấy, nên đây không phải ví dụ cho điều nó làm. Đáp án á quân.
+B As a result = kết quả là. Liệt kê ngày tháng không khiến người ta ghi nơi chốn.
+C In other words = nói cách khác. Câu sau có tin mới.
+M "The FIRST to record" và "something that dates alone could NEVER reveal" cho thấy điểm này nặng hơn. Xếp hạng ý thì dùng more important, above all.
+
+@p3.100 d807cf
+S Họ được báo rõ, hai lần: viên này KHÔNG có thuốc.
+S Câu sau: hơn nửa vẫn đỡ đau đầu.
+S Biết là giả mà vẫn đỡ, trái mong đợi: "Nonetheless".
+B In other words = nói cách khác. Đỡ đau không phải là cách nói lại của việc không có thuốc.
+C Accordingly = theo đó. Không có thuốc thì theo đó phải KHÔNG đỡ. Đáp án á quân.
+D Moreover = hơn nữa. Hai ý ngược chiều.
+M Chữ "told PLAINLY... at all" nhấn rất mạnh để câu sau thành bất ngờ. Nonetheless = nevertheless = tuy vậy.
+
+@p3.101 4f2886
+S Giấy bông bền nhiều thế kỷ, giấy GỖ vài chục năm là giòn. Thế kỷ 19 thợ in đổi sang giấy gỗ.
+S Câu sau: sách năm 1900 nay hỏng nặng hơn sách 1600.
+S Ghép hai điều trước thì ra đúng điều này: "Thus".
+A Similarly = tương tự. Không có trường hợp giống.
+B Meanwhile = trong lúc đó. Không có hai việc cùng lúc.
+D Nevertheless = tuy vậy. Sách mới hỏng hơn sách cũ nghe lạ, nhưng đã được giải thích xong. Đáp án á quân.
+M Lạ so với lẽ thường khác với trái câu trước. Từ nối xét quan hệ với CÂU TRƯỚC: hai câu trước dẫn thẳng tới kết luận này.
+
+@p3.102 89665c
+S Câu đầu: bảo nhà thơ lặp đi lặp lại là SAI.
+S Câu sau: đúng là chữ river có trong ba mươi bài. Nghe như bằng chứng cho lời chê.
+S Câu kế mở bằng "But": tác giả nhường một bước rồi phản bác. "To be sure" (đúng là).
+B Therefore = vì vậy. Chữ river lặp lại không suy ra từ câu đầu.
+C By contrast = trái lại. Không có nhà thơ thứ hai để so. Đáp án á quân.
+D Afterward = sau đó. Không có trình tự.
+M Khuôn ba bước: ý của tôi, ĐÚNG LÀ có điều này, NHƯNG.... Thấy But ở câu sau nữa thì chỗ trống hay là to be sure, granted, admittedly.
+
+@p3.103 8e7c2a
+S Manh mối: "SO ______ THAT even a child could follow them".
+S Trẻ sáu tuổi dựng lều trong mười phút. Hướng dẫn phải rất dễ.
+S "Simple" (đơn giản).
+A Formal = trang trọng. Văn trang trọng không giúp trẻ con làm theo.
+C Puzzling = khó hiểu. Ngược hẳn: khó hiểu thì trẻ không theo được.
+D Lengthy = dài. Chỉ có MỘT trang và bốn hình.
+M So X that Y: X gây ra Y. Câu đầu (một trang, bốn hình) và câu cuối (mười phút) cùng xác nhận.
+
+@p3.104 997243
+S Manh mối: "After three days WITHOUT FOOD".
+S Họ ăn hết bánh và súp rồi còn xin thêm.
+S Đói lả: "famished".
+A Careless = bất cẩn. Có thể vì vậy mà lạc, nhưng chuyện nhịn đói không dẫn tới bất cẩn.
+B Talkative = nói nhiều. Không ai nói gì ngoài xin thêm đồ ăn.
+C Satisfied = no nê, hài lòng. Ba ngày không ăn thì ngược lại. Đáp án á quân nếu đọc vội câu cuối.
+M Famished là hungry ở mức rất mạnh, cùng gốc với famine (nạn đói). Manh mối có ở cả trước và sau chỗ trống.
+
+@p3.105 d4a7dd
+S Manh mối nằm giữa hai phẩy: "not moving even its TAIL".
+S Cụm ấy định nghĩa luôn từ cần điền.
+S Không nhúc nhích: "motionless".
+A Playful = ham chơi. Con mèo đang rình rất nghiêm túc.
+C Visible = nhìn thấy được. Người kể thấy nó, nhưng cụm về cái đuôi không nói chuyện đó.
+D Hungry = đói. Có thể nó đói thật, mà không phải điều cụm ấy mô tả. Đáp án á quân.
+M Cụm ngay sau chỗ trống, sau dấu phẩy, thường giải nghĩa từ cần điền. Motion + less = không chuyển động.
+
+@p3.106 39b388
+S Nhân chứng chỉ nói "SOMETIME in the evening", rất chung.
+S Thẩm phán hỏi: "At what hour, EXACTLY?"
+S Ông muốn câu trả lời cụ thể hơn: "specific".
+A General = chung chung. Đó là lỗi của câu trả lời cũ.
+B Cautious = dè dặt. Ông không bảo nói dè dặt, ông bảo nói rõ giờ. Đáp án á quân vì hợp với không khí tòa án.
+C Patient = kiên nhẫn. Không ai sốt ruột.
+M Dấu hai chấm rồi lời nói: câu hỏi trực tiếp cho biết ông muốn gì. Exactly = specific.
+
+@p3.107 e43330
+S "ALTHOUGH the island looks ______, more than three hundred families LIVE" ở đó.
+S Although báo hai vế trái nhau. Có người ở, mà nhìn từ biển thì như không.
+S "Uninhabited" (không người ở).
+B Dangerous = nguy hiểm. Trái nghĩa phải là an toàn, mà vế sau không nói an toàn.
+C Enormous = khổng lồ. Ba trăm gia đình không trái với to.
+D Inviting = hấp dẫn. Có nhiều nhà ở không trái với hấp dẫn.
+M Với although, tìm từ TRÁI với vế kia. Un + inhabited (có người ở) = không người ở. Chú ý inhabited không mang nghĩa phủ định dù có in-.
+
+@p3.108 8da6f8
+S Khuôn: "can ______ it USELESS": làm cho nó thành vô dụng.
+S Nắng một giờ thì hỏng vắc-xin. Đây là tác động thật.
+S "Render" + vật + tính từ = làm cho trở nên.
+A Declare = tuyên bố. Cũng đi được với khuôn này, nhưng giờ nắng không biết tuyên bố. Đáp án á quân.
+B Consider = xem là. Cần một người biết nghĩ.
+D Imagine = tưởng tượng. Cũng vậy.
+M Chủ ngữ là "an hour in the SUN", không phải người. Loại mọi động từ của suy nghĩ và lời nói. Render something + tính từ = make something + tính từ.
+
+@p3.109 6935f1
+S Hai nhân chứng không quen nhau, hỏi riêng.
+S Chuyện kể "on EVERY point, EVEN on the color of the driver's gloves". Cảnh sát tin cả hai.
+S Khớp nhau hết: "coincided".
+A Collided = va chạm. Nghe gần giống coincided, mà nghĩa là đâm vào nhau. Đáp án á quân.
+B Expanded = mở rộng. Chuyện không dài thêm.
+D Depended = phụ thuộc. "Depended on every point" nghe xuôi, nhưng không giải thích vì sao cảnh sát tin.
+M Câu cuối cho kết luận: cả hai nói thật, vậy lời kể phải GIỐNG nhau. Coincide = trùng khớp, danh từ là coincidence.
+
+@p3.110 1faefe
+S Đám đông đang giận, la hét.
+S Thị trưởng hoãn thuế, và trong một giờ họ VỀ hết.
+S Ông làm dịu cơn giận: "defuse".
+B Provoke = chọc giận thêm. Ngược với kết quả.
+C Justify = biện minh. Ông không nói họ giận là đúng. Đáp án á quân.
+D Measure = đo. Hoãn thuế không phải cách đo.
+M Defuse = tháo ngòi nổ (de- + fuse), nghĩa bóng là làm dịu tình thế. Câu cuối cho biết kết quả, dùng nó để chọn chiều.
+
+@p3.111 1065d7
+S Dấu hai chấm giải thích: "a SINGLE button, found on a beach forty kilometers away".
+S Cả bằng chứng chỉ có một chiếc cúc.
+S Rất ít: "scant".
+A Elaborate = công phu. Một chiếc cúc thì không công phu.
+B Abundant = dồi dào. Ngược hẳn.
+C Conclusive = đủ để kết luận. Câu sau nói bản đồ nào cũng chỉ là đoán. Đáp án á quân.
+M Hai chấm sau chỗ trống gần như luôn là định nghĩa. Scant = ít ỏi, trái nghĩa với abundant và ample.
+
+@p3.112 5335b9
+S "ONCE common..., the custom NOW ______ ONLY in a few mountain villages."
+S Ngày trước khắp nơi, nay chỉ còn vài làng.
+S Còn tồn tại: "persists".
+A Originates = bắt nguồn. Việc bắt nguồn đã xong từ lâu, không nói now.
+C Vanishes = biến mất. Ở vài làng ấy nó lại là nơi CÒN. "Vanishes only in a few villages" nghĩa là mất ở đó mà còn ở nơi khác, ngược ý. Đáp án á quân.
+D Competes = cạnh tranh. Không có gì để tranh.
+M Khuôn once... now only... chờ từ chỉ sự sót lại: persists, survives, remains. Câu "Even THERE" cho biết ở đó vẫn còn người làm.
+
+@p3.113 c89d17
+S "RATHER THAN state her opinion OPENLY": không nói thẳng.
+S Bà khen trang phục thật dài và im về vở kịch. Người quen hiểu ngay là bà chán.
+S Nói ngầm: "implied".
+A Repeated = lặp lại. Bà có nói ra lần nào đâu mà lặp.
+B Abandoned = từ bỏ. Ý kiến vẫn còn, độc giả vẫn nhận ra. Đáp án á quân.
+C Defended = bảo vệ. Không ai công kích ý của bà.
+M Rather than X, Y: Y trái với X. Trái với nói thẳng là nói ngầm. Imply là người nói ngụ ý, infer là người nghe suy ra.
+
+@p3.114 c30e8e
+S Lông xám và vỏ cây: người đi bộ "walk past WITHOUT SEEING it".
+S Khung: "nearly ______ FROM the bark".
+S Gần như không phân biệt được: "indistinguishable".
+B Protected = được che chở. Có ý đúng (nó được an toàn), nhưng "protected from the bark" là được bảo vệ KHỎI vỏ cây. Đáp án á quân.
+C Absent = vắng mặt. Con chim đang ở đó.
+D Detached = tách rời. Nó áp sát vào cây.
+M Giới từ from sau chỗ trống giúp loại từ. Distinguish A from B = phân biệt A với B. Thêm in- và -able là không phân biệt được.
+
+@p3.115 d429cc
+S Dấu hai chấm: ba phòng thí nghiệm làm đúng quy trình mà "found NOTHING".
+S Người khác làm LẠI không ra.
+S "Could not be REPLICATED" (lặp lại được).
+A Published = được đăng. Bài đã đăng rồi, sau mới bị rút.
+B Summarized = tóm tắt. Ba phòng kia không tóm tắt.
+D Doubted = bị nghi ngờ. Ba lần thất bại thì càng đáng nghi, nên "could not be doubted" ngược ý. Đáp án á quân.
+M Chú ý chữ NOT ở trước chỗ trống: ghép cả cụm rồi mới dịch. Replicate = làm lại thí nghiệm để kiểm.
+
+@p3.116 d556dd
+S Dấu chấm phẩy rồi lời giải thích: "ALL NINE members voted for the SAME design".
+S Cả hai kiến trúc sư hay cãi nhau cũng giơ tay.
+S Nhất trí tuyệt đối: "unanimous".
+A Temporary = tạm thời. Không nói quyết định kéo dài bao lâu.
+C Hasty = vội vàng. Không có gì về thời gian bàn.
+D Controversial = gây tranh cãi. Trước kia họ cãi nhau, lần này thì không. Đáp án á quân.
+M Uni- = một, anim- = tâm trí: cùng một lòng. Manh mối là all nine và the same, không phải chữ quarreled.
+
+@p3.117 78efb6
+S Biên tập giỏi chỉ bỏ thứ ______, "LEAVING every sentence that DOES SOME WORK".
+S Giữ câu có việc, vậy bỏ câu không có việc.
+S Thừa: "superfluous".
+A Original = độc đáo. Bỏ cái độc đáo thì tác giả nhận ra ngay.
+B Grammatical = đúng ngữ pháp. Không ai bỏ câu vì nó đúng.
+D Essential = thiết yếu. Ngược hẳn: đó là thứ được giữ. Đáp án á quân nếu đọc nhầm remove thành keep.
+M Removes và leaving là cặp đối: bỏ gì, giữ gì. Super- (quá) + flu- (chảy) = tràn ra, thừa.
+
+@p3.118 461d02
+S Nhà báo sợ phỏng vấn anh, vì anh đáp bằng cái GẬT ĐẦU.
+S "______ in private, became ON STAGE a man who could not be SILENCED": ngoài đời ngược với trên sân khấu.
+S Ít nói: "taciturn".
+B Affable = dễ gần. Nhà báo không sợ người dễ gần.
+C Flamboyant = phô trương. Giống con người trên sân khấu hơn.
+D Eloquent = hùng biện. Đó cũng là anh trên sân khấu. Đáp án á quân.
+M Cặp in private và on stage báo hai mặt trái nhau. Xác định chỗ trống thuộc mặt nào trước khi chọn. Taciturn cùng gốc với tacit (ngầm, không nói ra).
+
+@p3.119 7c4b1d
+S "FAR FROM being ______, the choice... was the result of FORTY TRIALS."
+S Bà thử, so, ghi lý do loại từng màu. Rất có cân nhắc.
+S Far from = hoàn toàn không, nên cần từ trái lại: "arbitrary" (tùy tiện).
+A Controversial = gây tranh cãi. Bốn mươi lần thử không trái với tranh cãi.
+B Meticulous = tỉ mỉ. Bà đúng là tỉ mỉ, mà far from thì phủ định. Đáp án á quân.
+C Deliberate = có chủ ý. Cũng đúng với bà, nên cũng sai chiều.
+M Far from, anything but, hardly là phủ định ngầm. Hai từ hợp với bà (B, C) là bẫy cho người bỏ sót chữ far from.
+
+@p3.120 c895bc
+S Hồi ký cho trận đánh chín mươi trang, cho cuộc rút quân MỘT CÂU.
+S Ông gần như không nói gì về nó.
+S Kín tiếng: "reticent".
+A Candid = thẳng thắn. Người thẳng thắn đã kể.
+C Effusive = nói dạt dào. Ngược hẳn với một câu.
+D Eloquent = hùng hồn. Có thể ông viết trận đánh rất hay, nhưng câu hỏi là về cuộc rút quân. Đáp án á quân.
+M Khoanh "ON THE SUBJECT OF the retreat": từ cần điền chỉ nói về phần ấy. Reticent = ngại nói, kín đáo, gần với reserved.
+
+@p3.121 7612ac
+S Chính sách GÂY RA hồi phục, "or MERELY ______ with it"?
+S Nước láng giềng không có luật ấy cũng hồi nhanh như vậy.
+S Chỉ xảy ra cùng lúc: "coincided with".
+A Complied with = tuân theo. Chính sách không tuân theo sự hồi phục.
+B Contended with = đối phó với. Hồi phục đâu phải khó khăn phải chống. Đáp án á quân.
+D Interfered with = cản trở. Trái với việc hai thứ cùng xảy ra.
+M Caused or merely coincided: cặp kinh điển, nhân quả và trùng hợp. Merely báo mức yếu hơn cause. Cả bốn từ đều đi với with, nên giới từ không giúp ở đây.
+
+@p3.122 2fa12c
+S "Did not OVERTURN the theory SO MUCH AS ______ it."
+S Quy tắc vẫn đúng ở mọi nơi TRỪ cỡ rất nhỏ. Sách chỉ thêm một chú thích.
+S Giới hạn lại chút ít: "qualify".
+A Obscure = che mờ. Phát hiện làm rõ hơn chỗ áp dụng, không làm mờ.
+C Refute = bác bỏ. Gần như overturn, mà câu nói không phải vậy.
+D Vindicate = chứng minh là đúng. Nó tìm ra một chỗ SAI, nên chưa phải là minh oan. Đáp án á quân.
+M Not so much X as Y: Y nhẹ hơn hoặc khác X. Qualify ở đây = thêm điều kiện, không phải đủ tiêu chuẩn. SAT rất hay dùng nghĩa này.
+
+@p3.123 c1ddcb
+S "No one could be SURE whether he had LIKED the performance or merely survived it."
+S "I have never seen anything like it" hiểu khen cũng được, chê cũng được.
+S Mơ hồ: "ambiguous".
+B Predictable = dễ đoán. Người ta không đoán được ông nghĩ gì.
+C Succinct = ngắn gọn. Lời ông ngắn thật, nhưng ngắn không làm người ta phân vân. Đáp án á quân.
+D Effusive = nồng nhiệt. Nồng nhiệt thì đã rõ là thích.
+M So X that Y: X phải gây ra Y, ở đây là không chắc. Ambi- = hai phía, như ambidextrous (thuận cả hai tay).
+
+@p3.124 7f54f9
+S "THOUGH they are COMPLETE for every year before and after."
+S Những năm có bê bối thì ngược lại: thiếu. Mà cháy hay lụt đều không có.
+S Thiếu một cách lộ liễu: "conspicuously sparse".
+A Remarkably thorough = đầy đủ lạ thường. Giống các năm kia, không trái. Đáp án á quân.
+B Widely quoted = được trích nhiều. Không trái với complete.
+C Needlessly formal = trang trọng thừa. Cũng không dính tới đủ hay thiếu.
+M Though + complete thì chỗ trống là thiếu. Đáp án hai chữ thì kiểm cả hai: sparse (thưa) hợp nghĩa, conspicuously (lộ rõ) hợp giọng ngờ vực của đoạn.
+
+@p3.125 907dea
+S "To call the village ______ is to OVERLOOK" sổ tàu: buôn bán với ba châu lục.
+S Gọi như vậy là sai, vì làng giao lưu rất rộng.
+S Từ sai ấy là "insular" (biệt lập).
+A Cosmopolitan = giao lưu quốc tế. Đó là sự THẬT về làng, nên gọi vậy thì không bỏ sót gì. Đáp án á quân.
+C Venerable = lâu đời đáng kính. Sổ tàu không cãi chuyện ấy.
+D Prosperous = giàu có. Buôn bán nhiều còn hợp với giàu có.
+M To call X ___ is to overlook Y: từ điền vào TRÁI với Y. Insular cùng gốc với insula (đảo): như ở trên đảo, cô lập, hẹp hòi.
+
+@p3.126 ea8df6
+S "NOT for invention BUT for ______": không phải phát minh.
+S Sau hai chấm: bà lấy ý NGƯỜI KHÁC đề ra riêng rẽ, gộp thành MỘT chương trình.
+S Tổng hợp: "synthesis".
+B Provocation = khiêu khích. Đối thủ có bực, nhưng đó không phải tài được định nghĩa sau hai chấm.
+C Persuasion = thuyết phục. Luật có được thông qua, mà phần định nghĩa nói về việc GỘP. Đáp án á quân.
+D Originality = độc đáo. Gần như invention, đã bị chữ not loại.
+M Syn- = cùng nhau, thesis = đặt: đặt lại thành một. Dùng lời giải thích sau hai chấm làm thước, không dùng những điều có thể đúng về bà.
+
+@p3.127 bd3fe3
+S Khủng hoảng "had been BUILDING for years". Hạn hán "did not CREATE it".
+S Nó chỉ "brought matters to a head": làm bùng ra.
+S "Precipitated" (làm xảy ra sớm, đột ngột).
+A Alleviated = làm dịu. Hạn hán làm tệ hơn.
+B Protracted = kéo dài. Nó làm sự việc bùng ra, không phải dài thêm. Đáp án á quân.
+C Averted = ngăn được. Khủng hoảng đã xảy ra.
+M Ba mức: create (tạo ra), precipitate (kích cho bùng), prolong (kéo dài). Hóa học cũng dùng từ này: chất có sẵn trong dung dịch, chỉ cần một cú là kết tủa.
+
+@p3.128 d8c156
+S "THOUGH the reviewer found the argument ______, she could not say WHERE it went wrong."
+S Từng bước có vẻ đúng, mà bà "did NOT BELIEVE the conclusion".
+S Không thuyết phục: "unpersuasive".
+A Rigorous = chặt chẽ. Thấy chặt thì đâu đi tìm lỗi.
+B Incoherent = rời rạc. "Each step seemed to FOLLOW from the last", nên nó mạch lạc. Đáp án á quân.
+D Flawless = không tì vết. Bà tin chắc có lỗi.
+M Phân biệt cảm giác về KẾT LUẬN (không tin) với nhận xét về CÁC BƯỚC (có vẻ ổn). B chê các bước, C chê sức thuyết phục của cả bài.
+
+@p3.129 4e8695
+S Dấu hai chấm: thú nhận lỗi NHỎ để không ai hỏi lỗi LỚN.
+S Sự thẳng thắn ấy lại là cách GIẤU.
+S "Concealment" (sự che giấu).
+A Integrity = chính trực. Người ngoài tưởng vậy, và đoạn lật tẩy điều ấy. Đáp án á quân.
+B Naivete = ngây thơ. Ông tính toán rất khéo.
+C Contrition = ăn năn. Ông nhận lỗi để né, không phải vì hối.
+M "Candor was ITSELF a kind of ______" báo nghịch lý: từ cần điền trái với candor. Câu cuối (sau khi mở giấy tờ) xác nhận có điều bị giấu.
+
+@p3.130 8a34b2
+S Văn khó, "but its difficulty is NOT ______".
+S Sau chấm phẩy: mỗi câu rối hóa ra là cách nói GIẢN DỊ NHẤT có thể. Cái khó là cần thiết.
+S Không phải khó vô cớ: "gratuitous".
+B Unavoidable = không tránh được. Cái khó ấy ĐÚNG là không tránh được, nên "not unavoidable" ngược ý. Đáp án á quân.
+C Instructive = bổ ích. Việc có dạy được gì không thì không bàn.
+D Apparent = lộ rõ. Văn khó thì ai cũng thấy khó.
+M Có chữ not thì tìm từ TRÁI với lời giải thích. Gratuitous = không có lý do, thừa, như gratuitous violence (bạo lực vô cớ).
+
+@p3.131 f51b93
+S Phương pháp của bà "so THOROUGHLY... ______ that students now regard them as COMMON SENSE".
+S Ai cũng dùng tới mức quên rằng có người phát minh ra.
+S Được thấm vào thành của chung: "assimilated".
+A Neglected = bị bỏ quên. TÊN bà bị quên, còn phương pháp thì ai cũng dùng. Đáp án á quân.
+B Contested = bị tranh cãi. Lẽ thường thì không ai cãi.
+D Simplified = bị đơn giản hóa. Không có gì nói phương pháp bị rút gọn.
+M Chủ ngữ của chỗ trống là "her METHODS", không phải tên bà. Assimilate = tiếp thu thành một phần của mình.
+
+@p3.132 4dc1eb
+S Bà NHẬN nguồn có thiên lệch, "but DENIES that they are therefore ______".
+S Lời nói dối vẫn cho biết người ta MUỐN ta tin gì. Vẫn có ích.
+S Bà chối rằng chúng vô giá trị: "worthless".
+A Partisan = thiên vị. Đó là điều bà đã nhận (biased), không thể vừa nhận vừa chối. Đáp án á quân.
+C Plentiful = dồi dào. Thiên lệch không dẫn tới nhiều hay ít.
+D Corroborated = được xác nhận. Lệch thì không ai suy ra là đã được xác nhận.
+M Concede X but deny Y: Y là điều người ta hay vội suy ra từ X. Chữ THEREFORE cho biết vậy: lệch, nên tưởng là vứt đi. Denies là phủ định, nhớ tính vào.

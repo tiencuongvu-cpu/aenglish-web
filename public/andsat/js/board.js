@@ -2,7 +2,9 @@
    The same file draws on the static site and, through src/components/andsat/Board.tsx, on every dashboard.
    data: { me, today, base, names: {SK: [sec, domain, name, vi]}, causes, goal, assign, lines: {id: text}, classes: [{id, n}],
      people: [{id, n, href, cls: [i], days: {day: n}, sk: {SK: [level, %, answers, seconds]}, res: [{d, name, t, r, m, ok, n, sk, href}], err: [{i, s, d, c, t, u, st, b, src}]}] }
-   err.st: 0 waiting for its day, 1 due, 2 mended. */
+   err.st: 0 waiting for its day, 1 due, 2 mended.
+   Homework and lessons (signed-in dashboards only, src/lib/andsat/work.ts): tasks [{id, n, c, d, href}], ses [{c, d, n}], items {id: name};
+   in a person: hw [[task, state, %, mark, day, href]] with state 0 to come, 1 on time, 2 late, 3 missing; att [[lesson, status]]; learn {n: [videos, lessons, chapters, words], l: [[day, item]]}. */
 (function (root) {
 'use strict';
 const K = typeof module !== 'undefined' && typeof require !== 'undefined' ? require('./charts.js') : root.Charts;
@@ -83,14 +85,62 @@ function score(D, S) {
 
 /* ---------- study days ---------- */
 function study(D, S) {
-  const many = D.people.length > 1 && S.who === '', T = scope(D, S), q = n => !n ? 0 : n < 10 ? 1 : n < 25 ? 2 : n < 50 ? 3 : 4, tot = d => T.reduce((a, [p]) => a + (p.days[d] || 0), 0), day = S.day && S.day <= D.today ? S.day : [...Array(60).keys()].map(i => add(D.today, -i)).find(d => tot(d)) || D.today;
+  const many = D.people.length > 1 && S.who === '', T = scope(D, S), q = n => !n ? 0 : n < 10 ? 1 : n < 25 ? 2 : n < 50 ? 3 : 4, tot = d => T.reduce((a, [p]) => a + (p.days[d] || 0), 0), learnt = d => T.flatMap(([p]) => p.learn.l.filter(x => x[0] === d).map(x => [p, x[1]])), day = S.day && S.day <= D.today ? S.day : [...Array(60).keys()].map(i => add(D.today, -i)).find(d => tot(d) || learnt(d).length) || D.today;
   const LEG = `<ul class="clg">${[[1, 'Dưới 10'], [2, '10 tới 24'], [3, '25 tới 49'], [4, 'Từ 50 câu']].map(([i, t]) => `<li><i class="q${i}"></i>${t}</li>`).join('')}</ul>`;
   const days14 = [...Array(14).keys()].map(i => add(D.today, i - 13)), W = [...Array(9).keys()].map(i => add(monday(D.today), -7 * (8 - i))), wk = w => [...Array(7).keys()].reduce((a, i) => a + tot(add(w, i)), 0);
   const main = many ? panel('Số câu mỗi em làm trong 14 ngày', grid('pday', T.map(([p, i]) => ({ v: i, name: p.n, p })), days14.map(d => ({ v: d, name: dm(d) })), (r, c) => { const n = r.p.days[c.v] || 0; return { n: n || '', q: 'q' + q(n), tip: `${n} câu|${r.name}, ${dm(c.v)}`, on: c.v === day }; }, 'Học sinh', 'who'), { cls: 'full', right: LEG })
-    : panel('Ngày nào cũng học một ít', heat('day', 9, D.today, day, d => { const n = tot(d); return { q: q(n), tip: `${n} câu|${DAYS[K.dow(d)]} ${dm(d)}` }; }, DAYS, dm), { cls: 'tall', right: LEG }) + panel('Số câu mỗi tuần', cols('wk1', W.map(w => ({ v: w, lab: dm(w), long: 'Tuần từ ' + dm(w), n: [wk(w)] })), '', [BLUE], ['câu']), { cls: 'tall' });
+    : panel('Ngày nào cũng học một ít', heat('day', 9, D.today, day, d => { const n = tot(d); const l = learnt(d).length; return { q: n || !l ? q(n) : 1, tip: `${n} câu${l ? `, ${l} bài học và video` : ''}|${DAYS[K.dow(d)]} ${dm(d)}` }; }, DAYS, dm), { cls: 'tall', right: LEG }) + panel('Số câu mỗi tuần', cols('wk1', W.map(w => ({ v: w, lab: dm(w), long: 'Tuần từ ' + dm(w), n: [wk(w)] })), '', [BLUE], ['câu']), { cls: 'tall' });
   const res = T.flatMap(([p, i]) => p.res.filter(r => r.d === day).map(r => ({ ...r, w: many ? p.n : '', i }))), ne = T.reduce((a, [p]) => a + p.err.filter(x => x.t === day).length, 0), P = T[0]?.[0]; let st = 0; if (!many && P) { let d = P.days[D.today] ? D.today : add(D.today, -1); while (P.days[d]) { st++; d = add(d, -1); } }
-  const on = many ? T.map(([p, i]) => [i, p.n, p.days[day] || 0]).sort((a, b) => b[2] - a[2]) : [], idle = on.filter(x => !x[2]);
-  return frame(D, S, '', main, `<p class="mu">${DAYS[K.dow(day)] === 'CN' ? 'Chủ nhật' : 'Thứ ' + DAYS[K.dow(day)].slice(1)}, ${dm(day)}</p><p class="cbig">${tot(day)}<span>câu đã làm${many ? `, ${on.length - idle.length}/${on.length} em có học` : ''}</span></p>${!many && st > 1 ? `<p>Chuỗi học hiện tại: <b>${st} ngày liền</b>.</p>` : ''}${ne ? `<p>${ne} câu mới vào sổ lỗi hôm đó.</p>` : ''}${res.length ? `<h4>Bài đã xong</h4><ul class="cql">${res.slice(0, 12).map(r => `<li><a href="${esc(r.href || '#')}"><b>${esc(r.name)}</b><small>${[r.w, r.t ? r.t + '/1600' : r.r || r.m ? (r.r || r.m) + '/800' : `${r.ok}/${r.n} câu`].filter(Boolean).map(esc).join(' · ')}</small></a></li>`).join('')}</ul>` : ''}${idle.length ? `<h4>Không học hôm đó</h4><p>${idle.slice(0, 12).map(x => esc(short(x[1]))).join(', ')}${idle.length > 12 ? ` và ${idle.length - 12} em nữa` : ''}</p>` : ''}${D.me && !P?.days[D.today] ? `<div class="cac">${act(D.base + '#luyen', 'Luyện hôm nay', 1)}</div>` : ''}`);
+  const on = many ? T.map(([p, i]) => [i, p.n, p.days[day] || 0]).sort((a, b) => b[2] - a[2]) : [], idle = on.filter(x => !x[2] && !learnt(day).some(l => l[0] === D.people[x[0]]));
+  return frame(D, S, '', main, `<p class="mu">${DAYS[K.dow(day)] === 'CN' ? 'Chủ nhật' : 'Thứ ' + DAYS[K.dow(day)].slice(1)}, ${dm(day)}</p><p class="cbig">${tot(day)}<span>câu đã làm${many ? `, ${on.length - idle.length}/${on.length} em có học` : ''}</span></p>${!many && st > 1 ? `<p>Chuỗi học hiện tại: <b>${st} ngày liền</b>.</p>` : ''}${ne ? `<p>${ne} câu mới vào sổ lỗi hôm đó.</p>` : ''}${res.length ? `<h4>Bài đã xong</h4><ul class="cql">${res.slice(0, 12).map(r => `<li><a href="${esc(r.href || '#')}"><b>${esc(r.name)}</b><small>${[r.w, r.t ? r.t + '/1600' : r.r || r.m ? (r.r || r.m) + '/800' : `${r.ok}/${r.n} câu`].filter(Boolean).map(esc).join(' · ')}</small></a></li>`).join('')}</ul>` : ''}${learnt(day).length ? `<h4>Video, bài học, sách</h4><ul class="cql">${learnt(day).slice(0, 12).map(([p, k]) => `<li><a href="${esc(openItem(D, k))}"><b>${esc((D.items || {})[k] || k)}</b><small>${KIND[kindOf(k)][1]}${many ? ` · ${esc(p.n)}` : ''}</small></a></li>`).join('')}</ul>` : ''}${idle.length ? `<h4>Không học hôm đó</h4><p>${idle.slice(0, 12).map(x => esc(short(x[1]))).join(', ')}${idle.length > 12 ? ` và ${idle.length - 12} em nữa` : ''}</p>` : ''}${D.me && !P?.days[D.today] ? `<div class="cac">${act(D.base + '#luyen', 'Luyện hôm nay', 1)}</div>` : ''}`);
+}
+
+/* ---------- homework, lessons attended, self-study ---------- */
+const KIND = [['Video đã xem hết', 'Video'], ['Bài học đã mở', 'Bài học'], ['Chương sách đã đọc', 'Sách'], ['Từ vựng đã thuộc', 'Từ vựng']], kindOf = k => /^sach-/.test(k) ? 2 : /^[A-Z]/.test(k) ? 1 : 0;
+const openItem = (D, k) => `${D.base}#${kindOf(k) === 2 ? k : kindOf(k) ? 'bai-' + k.toLowerCase() : 'video-' + k}`;
+const LATE = '#e39a00', HW = ['Chưa tới hạn', 'Đúng hạn', 'Nộp muộn', 'Còn thiếu'], HUE = ['#8b8a97', GOOD, LATE, BAD], ATT = { present: ['Có mặt', GOOD], late: ['Đến muộn', LATE], excused: ['Nghỉ có phép', '#8c9eff'], absent: ['Vắng', BAD] };
+function workNum(P) { const h = P.flatMap(p => p.hw.filter(x => x[1])), a = P.flatMap(p => p.att.filter(x => x[1] !== 'excused')), m = h.map(x => x[2]).filter(x => x !== null), n = s => h.filter(x => x[1] === s).length; return { want: h.length, ok: n(1), late: n(2), miss: n(3), pct: h.length ? Math.round((n(1) + n(2)) / h.length * 100) : null, avg: avg(m), came: a.filter(x => x[1] !== 'absent').length, held: a.length, self: P.reduce((t, p) => t + p.learn.n[0] + p.learn.n[1] + p.learn.n[2], 0) }; }
+function work(D, S) {
+  const many = D.people.length !== 1 && S.who === '', sel = k => S.f && S.f[0] === k ? S.f : '', T = scope(D, S), P = T.map(x => x[0]), N = workNum(P), [fk, fv] = S.f ? [S.f[0], S.f.slice(2)] : ['', ''];
+  const wkOf = t => monday(t.d || D.today), all = T.flatMap(([p, i]) => p.hw.map(h => ({ h, p, i, t: D.tasks[h[0]] }))), W = [...Array(8).keys()].map(i => add(monday(D.today), 7 * (i - 6)));
+  const top = many ? seg('by', [['', 'Cả nhóm'], ['p', 'Từng em']], S.by, 'Cách xem') : '', has = all.length || P.some(p => p.att.length);
+  const weekly = panel('Bài về nhà theo tuần hạn nộp', all.length ? cols('f', W.map(w => { const L = all.filter(x => wkOf(x.t) === w); return { v: 'w:' + w, lab: dm(w), long: 'Tuần từ ' + dm(w), n: [1, 2, 3].map(s => L.filter(x => x.h[1] === s).length) }; }), sel('w'), [GOOD, LATE, BAD], ['đúng hạn', 'nộp muộn', 'còn thiếu']) : none(D.me ? 'Bài thầy cô giao hiện ở đây, kèm điểm và hạn nộp.' : 'Giao bài ở trang lớp, kết quả từng em hiện ở đây.'), { right: all.length ? legend([[GOOD, 'Đúng hạn'], [LATE, 'Muộn'], [BAD, 'Thiếu']]) : '' });
+  const row = (x, name) => `<li><button type="button" data-k="f" data-v="t:${x.h[0]}"><b>${esc(name || x.t.n)}</b><small>${HW[x.h[1]]}${x.h[3] ? ` · ${esc(x.h[3])}` : x.t.d ? ` · hạn ${dm(x.t.d)}` : ''}</small></button></li>`;
+  let main;
+  if (many && S.by === 'p') {
+    const used = [...new Set(all.map(x => x.h[0]))].sort((a, b) => a - b).slice(-12);
+    main = panel('Từng em, từng bài', used.length ? grid('hwp', T.map(([p, i]) => ({ v: i, name: p.n, p })), used.map(i => ({ v: i, name: D.tasks[i].d ? dm(D.tasks[i].d) : 'Mở' })), (r, c) => { const h = r.p.hw.find(x => x[0] === c.v); return h ? { n: h[1] === 3 ? 'Thiếu' : h[1] === 0 ? '' : h[2] === null ? 'Nộp' : h[2] + '%', q: h[1] === 3 ? 'to-a' : h[1] === 0 ? 'to-z' : h[2] === null ? 'to-c' : 'to-' + tone(h[2]), tip: `${h[3] || HW[h[1]]}|${r.name}, ${D.tasks[c.v].n}`, on: S.f === 't:' + c.v } : { n: '', q: 'to-n', tip: `Không giao|${r.name}, ${D.tasks[c.v].n}` }; }, 'Hạn nộp', 'who') : none('Giao bài ở trang lớp, kết quả từng em hiện ở đây.'), { cls: 'full', right: used.length ? TONES.replace('Mới', 'Chưa tới hạn') : '' });
+  } else if (many) {
+    const per = T.map(([p, i]) => ({ i, p, n: workNum([p]) }));
+    main = weekly + panel('Tỉ lệ nộp bài của từng em', bars('who', per.filter(x => x.n.want).sort((a, b) => a.n.pct - b.n.pct).map(x => ({ v: x.i, name: x.p.n, n: x.n.pct, show: x.n.pct + '%', hue: x.n.miss ? BAD : GOOD, tip: `${x.n.ok + x.n.late}/${x.n.want} bài|${x.p.n}${x.n.miss ? `, thiếu ${x.n.miss}` : ''}` })), '', { max: 100, none: 'Hiện khi có bài tới hạn.' }))
+      + panel('Đi học của từng em', bars('who', per.filter(x => x.n.held).sort((a, b) => a.n.came / a.n.held - b.n.came / b.n.held).map(x => ({ v: x.i, name: x.p.n, n: x.n.came / x.n.held * 100, show: `${x.n.came}/${x.n.held}`, hue: x.n.came < x.n.held * .8 ? BAD : BLUE, tip: `${x.n.came} trên ${x.n.held} buổi|${x.p.n}` })), '', { max: 100, none: 'Điểm danh một buổi học là có số ở đây.' }))
+      + panel('Tự học: video, bài học, chương sách', bars('who', per.slice().sort((a, b) => b.n.self - a.n.self).filter(x => x.n.self).map(x => ({ v: x.i, name: x.p.n, n: x.n.self, tip: `${x.p.learn.n[0]} video, ${x.p.learn.n[1]} bài học, ${x.p.learn.n[2]} chương sách|${x.p.n}` })), '', { none: 'Học sinh xem video hay đọc bài học là hiện ở đây.' }));
+  } else {
+    const p = P[0], L = all.filter(x => x.h[1]).sort((a, b) => (b.t.d || b.h[4] || '') < (a.t.d || a.h[4] || '') ? -1 : 1).slice(0, 14), at = count(p.att, x => x[1]);
+    main = weekly + panel('Điểm từng bài về nhà', bars('f', L.map(x => ({ v: 't:' + x.h[0], name: x.t.n, n: x.h[2] || 0, show: x.h[1] === 3 ? 'Thiếu' : x.h[3] || 'Đã nộp', hue: x.h[1] === 2 ? LATE : BLUE, tip: `${x.h[3] || HW[x.h[1]]}|${x.t.n}` })), sel('t'), { max: 100, wide: 1, none: 'Điểm hiện khi có bài tới hạn hoặc đã nộp.' }))
+      + panel('Đi học', p.att.length ? split('f', Object.entries(ATT).map(([k, [n, h]]) => ({ v: 'a:' + k, name: n, n: at[k] || 0, hue: h, ink: k === 'late' || k === 'excused' ? '#121117' : '#fff' })), sel('a')) + `<ul class="cql">${p.att.slice(-5).reverse().map(([i, s]) => `<li><button type="button" data-k="f" data-v="a:${s}"><b>${esc(D.ses[i].n)}</b><small>${dm(D.ses[i].d)} · ${ATT[s] ? ATT[s][0] : ''}</small></button></li>`).join('')}</ul>` : none(D.me ? 'Buổi học thầy cô đã điểm danh hiện ở đây.' : 'Điểm danh một buổi học là có số ở đây.'))
+      + panel('Tự học', bars('f', KIND.map((k, i) => ({ v: 'l:' + i, name: k[0], n: p.learn.n[i] })), sel('l'), { wide: 1 }));
+  }
+  /* the report on the right */
+  let side;
+  const back = S.f ? '<div class="cch"><button type="button" class="l" data-k="f" data-v="">Về tổng quan</button></div>' : '', goTask = t => D.me ? '' : act(t.href, 'Mở ở trang lớp', 1);
+  if (fk === 't' && D.tasks[+fv]) {
+    const t = D.tasks[+fv], L = all.filter(x => x.h[0] === +fv).sort((a, b) => b.h[1] - a.h[1] || (a.h[2] ?? 0) - (b.h[2] ?? 0)), n = workNum(L.map(x => ({ hw: [x.h], att: [], learn: { n: [0, 0, 0, 0] } }))), x = L[0];
+    side = `${back}<h3>${esc(t.n)}</h3><p class="mu">${t.d ? `Hạn ${dm(t.d)}` : 'Không có hạn'}</p>` + (many ? `<p class="cbig">${n.ok + n.late}/${L.length}<span>em đã nộp${n.avg === null ? '' : `, trung bình ${n.avg}%`}</span></p><ul class="cql">${L.map(y => `<li><button type="button" data-k="who" data-v="${y.i}"><b>${esc(y.p.n)}</b><small>${HW[y.h[1]]}${y.h[3] ? ` · ${esc(y.h[3])}` : ''}</small></button></li>`).join('')}</ul><div class="cac">${goTask(t)}</div>`
+      : x ? `<p class="cbig">${x.h[1] === 3 ? 'Thiếu' : esc(x.h[3] || (x.h[1] ? 'Đã nộp' : 'Chưa nộp'))}<span>${HW[x.h[1]]}${x.h[4] ? `, nộp ngày ${dm(x.h[4])}` : ''}</span></p>${x.h[2] !== null ? meter('Đúng', x.h[2], 100, x.h[2] + '%') : ''}<div class="cac">${x.h[5] ? act(x.h[5], x.h[1] === 1 || x.h[1] === 2 ? 'Xem bài làm' : 'Làm bài này', 1) : ''}${goTask(t)}</div>` : '<p>Bài này không giao cho em.</p>');
+  } else if (fk === 'w') {
+    const L = all.filter(x => wkOf(x.t) === fv), ts = [...new Set(L.map(x => x.h[0]))], n = workNum(L.map(x => ({ hw: [x.h], att: [], learn: { n: [0, 0, 0, 0] } })));
+    side = `${back}<h3>Tuần từ ${dm(fv)}</h3>${n.want ? `<p class="cbig">${n.pct}%<span>đã nộp, ${n.ok} đúng hạn${n.late ? `, ${n.late} muộn` : ''}${n.miss ? `, thiếu ${n.miss}` : ''}</span></p>` : ''}${ts.length ? `<ul class="cql">${many ? ts.map(i => { const M = L.filter(x => x.h[0] === i), d = M.filter(x => x.h[1] === 1 || x.h[1] === 2).length; return `<li><button type="button" data-k="f" data-v="t:${i}"><b>${esc(D.tasks[i].n)}</b><small>${d}/${M.length} em đã nộp</small></button></li>`; }).join('') : L.map(x => row(x)).join('')}</ul>` : '<p>Tuần này không có bài tới hạn.</p>'}`;
+  } else if (fk === 'a' && !many) {
+    const L = P[0].att.filter(x => x[1] === fv).reverse(); side = `${back}<h3>${ATT[fv][0]}: ${L.length} buổi</h3><ul class="cql">${L.map(([i]) => `<li><a href="/andsat/buoi-hoc/${esc(D.ses[i].id)}"><b>${esc(D.ses[i].n)}</b><small>${dm(D.ses[i].d)}</small></a></li>`).join('')}</ul>`;
+  } else if (fk === 'l' && !many) {
+    const k = +fv, L = P[0].learn.l.filter(x => kindOf(x[1]) === k); side = `${back}<h3>${KIND[k][0]}: ${P[0].learn.n[k]}</h3>${L.length ? `<ul class="cql">${L.slice(0, 40).map(([d, i]) => `<li><a href="${esc(openItem(D, i))}"><b>${esc((D.items || {})[i] || i)}</b><small>${dm(d)}</small></a></li>`).join('')}</ul>` : ''}<div class="cac">${act(`${D.base}#${['video', 'hoc', 'sach', 'tu-vung'][k]}`, ['Mở kho video', 'Mở các bài học', 'Mở tủ sách', 'Mở từ vựng'][k], D.me)}</div>`;
+  } else {
+    const miss = all.filter(x => x.h[1] === 3).sort((a, b) => (a.t.d || '') < (b.t.d || '') ? 1 : -1), todo = all.filter(x => x.h[1] === 0), owe = ranked(count(miss, x => x.i));
+    side = `<h3>${many ? 'Bài về nhà đã nộp' : D.me ? 'Bài về nhà của bạn' : esc(P[0].n)}</h3><p class="cbig">${N.pct === null ? '–' : N.pct + '%'}<span>${N.want ? `${N.ok + N.late}/${N.want} ${many ? 'lượt' : 'bài'} đã nộp, ${N.ok} đúng hạn` : has ? 'có số khi bài đầu tiên tới hạn' : D.me ? 'Vào lớp là có bài thầy cô giao' : 'giao bài ở trang lớp để bắt đầu'}</span></p>${N.avg !== null ? meter('Điểm trung bình', N.avg, 100, N.avg + '%', N.avg < 60 ? BAD : BLUE) : ''}${N.held ? meter('Đi học', N.came, N.held, `${N.came}/${N.held} ${many ? 'lượt' : 'buổi'}`, N.came < N.held * .8 ? BAD : BLUE) : ''}`
+      + (many ? owe.length ? `<h4>Cần nhắc</h4><ul class="cql">${owe.slice(0, 8).map(([i, n]) => `<li><button type="button" data-k="who" data-v="${i}"><b>${esc(D.people[i].n)}</b><small>thiếu ${n} bài</small></button></li>`).join('')}</ul>` : N.want ? '<p>Không em nào thiếu bài.</p>' : '' : `${miss.length ? `<h4>Còn thiếu</h4><ul class="cql">${miss.slice(0, 8).map(x => row(x)).join('')}</ul>` : ''}${todo.length ? `<h4>Sắp tới hạn</h4><ul class="cql">${todo.slice(0, 6).map(x => row(x)).join('')}</ul>` : ''}${!D.me && P[0].href ? `<div class="cac">${D.people.length > 1 ? act(P[0].href, 'Trang của em') : ''}</div>` : ''}`);
+  }
+  return frame(D, S, top, main, side);
 }
 
 /* ---------- money (admin) ---------- */
@@ -100,23 +150,23 @@ function money(D, S) {
     + panel('Lớp còn phải thu', M.owes.length ? bars('lc', M.owes.map(x => ({ v: x.id, name: x.name, n: x.n, show: vnd(x.n) })), '') : none('Không lớp nào còn nợ học phí.'), { cls: 'tall' }), `<p class="mu">Tháng ${lab(cur.m)}</p><p class="cbig" style="font-size:34px">${vnd(cur.n)}<span>đã thu</span></p>${cur.by.length ? `<h4>Theo lớp</h4>${bars('lc', cur.by.map(x => ({ v: '', name: x.name, n: x.n, show: vnd(x.n) })), '')}` : '<p>Tháng này chưa thu khoản nào.</p>'}<p>Còn phải thu tất cả ${vnd(sum)}${M.late ? `, trong đó ${M.late} khoản quá hạn` : ''}.</p><div class="cac">${act('/andsat/admin/fees', 'Mở Thu, chi', 1)}${act('/andsat/admin/uu-dai', 'Học phí và ưu đãi')}</div>`);
 }
 
-const VIEW = { err, skill, score, study, money };
-const blank = () => ({ who: '', cls: '', st: 'open', s: '', c: '', d: '', src: '', wk: '', p: '', sk: '', by: '', part: 't', test: '', bd: '', day: '', mon: '' });
+const VIEW = { err, skill, score, study, work, money };
+const blank = () => ({ who: '', cls: '', st: 'open', s: '', c: '', d: '', src: '', wk: '', p: '', sk: '', by: '', part: 't', test: '', bd: '', day: '', mon: '', f: '' });
 const html = (v, D, S) => `<div class="bdv${S && S.up ? ' up' : ''}" data-view="${v}">${VIEW[v](D, { ...blank(), ...S })}</div>`;
 /* what a tap does. fx: {redo(ids), go(view, key, value)} */
-const SHEET = [...DIMS.filter(k => k !== 'st'), 'sk', 'test', 'bd', 'day', 'pday', 'mon'], narrow = () => root.innerWidth < 1024;
+const SHEET = [...DIMS.filter(k => k !== 'st'), 'sk', 'test', 'bd', 'day', 'pday', 'mon', 'f', 'hwp'], narrow = () => root.innerWidth < 1024;
 function act1(D, S, k, v, fx) {
   /* on a phone the report slides up over the charts; on a computer it is always beside them */
   if (k === 'up') { S.up = ''; return; }
-  const r = act2(D, S, k, v, fx); S.up = r !== false && narrow() && SHEET.includes(k) && (S[k] !== '' || k === 'pday') ? 1 : ''; return r;
+  const r = act2(D, S, k, v, fx); S.up = r !== false && narrow() && SHEET.includes(k) && (S[k] !== '' || k === 'pday' || k === 'hwp') ? 1 : ''; return r;
 }
 function act2(D, S, k, v, fx) {
   if (k === 'redo') { fx.redo(hit(mistakesIn(D, S), S).filter(x => x.st < 2).sort((a, b) => b.st - a.st || (a.u < b.u ? -1 : 1)).slice(0, 20).map(x => x.i)); return false; }
   if (k === 'go') { const [w, key, val] = v.split(' '); fx.go(w, { ...(w === 'err' ? { s: '', c: '', d: '', src: '', wk: '', p: '', st: 'open' } : {}), [key]: val, who: S.who, cls: S.cls }); return false; }
   if (k === 'all') { DIMS.forEach(d => { if (d !== 'st') S[d] = ''; }); return; }
   if (k === 'lc' || k === 'wk1') return false;
-  if (k === 'pday') { S.day = v.split(' ')[1]; return; } if (k === 'pd') { S.who = v.split(' ')[0]; return; }
-  if (k === 'cls') { S.cls = v; S.who = ''; S.p = ''; return; } if (k === 'who') { S.who = v; S.p = ''; S.test = ''; return; }
+  if (k === 'pday') { S.day = v.split(' ')[1]; return; } if (k === 'hwp') { S.f = 't:' + v.split(' ')[1]; return; } if (k === 'pd') { S.who = v.split(' ')[0]; return; }
+  if (k === 'cls') { S.cls = v; S.who = ''; S.p = ''; S.f = ''; return; } if (k === 'who') { S.who = v; S.p = ''; if (!/^[tw]:/.test(S.f || '')) S.f = ''; S.test = ''; return; }
   if (k === 'part') { S.part = v; S.bd = ''; return; }
   const always = ['st', 'sk', 'by', 'test', 'day', 'mon'].includes(k); S[k] = !always && String(S[k]) === v ? '' : v;
 }
@@ -125,7 +175,7 @@ function mount(el, view, D, S, fx, after) { const st = { ...blank(), ...S }; ret
 /* one student's saved progress in the shape above */
 function person(o) {
   const day = t => new Date(+t + 7 * 3600e3).toISOString().slice(0, 10), e = Object.entries(o.err || {}).flatMap(([i, x]) => { const q = o.q(i); return q ? [{ i, s: q.skill, d: q.d, c: typeof x.cause === 'number' ? x.cause : -1, t: day(x.t || 0), u: day(x.u || x.t || 0), st: x.done ? 2 : x.due <= o.today ? 1 : 0, b: x.back || 0, src: x.src || '' }] : []; });
-  return { id: o.id || '', n: o.n || '', href: o.href || '', cls: o.cls || [], goal: o.goal || 0, days: o.days || {}, sk: o.sk || {}, res: o.res || [], err: e };
+  return { id: o.id || '', n: o.n || '', href: o.href || '', cls: o.cls || [], goal: o.goal || 0, days: o.days || {}, sk: o.sk || {}, res: o.res || [], err: e, hw: o.hw || [], att: o.att || [], learn: o.learn || { n: [0, 0, 0, 0], l: [] } };
 }
 const api = { html, mount, person, blank, srcOf };
 if (typeof module !== 'undefined') module.exports = api; else root.Board = api;

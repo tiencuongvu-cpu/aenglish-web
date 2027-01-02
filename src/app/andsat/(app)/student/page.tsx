@@ -13,6 +13,7 @@ import VForm from "@/components/andsat/VForm";
 import { NeedsUpdate, questionLine, ResultTable } from "@/components/andsat/bits";
 import Desk, { type DeskTab } from "@/components/andsat/Desk";
 import { boardData } from "@/lib/andsat/board-data";
+import { learnOf, workOf, workTile } from "@/lib/andsat/work";
 import { dayVi, dsatClasses, hourVi, latestScore, resultsOf, timeVi, today, week } from "@/lib/andsat/data";
 import { Content, type Progress, type Stats } from "@/lib/andsat/engine";
 import { A, requireAdsat } from "@/lib/andsat/site";
@@ -82,10 +83,11 @@ export default async function StudentHome() {
   const c0 = classes[0], mineT = ((tasks ?? []) as T[]).filter((t) => t.class_id === c0?.id), mineS = se.filter((x) => x.class_id === c0?.id);
   const wks = c0 && { kit: courseKit(c0.course, false), now: weekNow(c0.course, mineS, mineT, Math.max(0, (me0.w ?? []).findLastIndex((x) => x.length > 0))), data: weekData(c0.course, mineT, mineS, studentView(new Map((subs ?? []).map((s) => [s.assignment_id as string, s]))), me0.w) };
   const wk = wks?.kit[wks.now], held = wks ? lessonsByWeek(c0.course, mineS)[wks.now].length : 0;
+  const work = await workOf(supabase, classes, [user.id], results, true);
   const goal = st.plan?.goal, log = Object.values(data?.err ?? {}), openN = log.filter((e) => !e.done).length, good = Object.values(st.sk ?? {}).filter((x) => x[0] >= 3).length;
   // The class calendar: lessons, deadlines and what to study each day in between.
   const cal = agenda(classes, se, (tasks ?? []) as T[], { student: true, done, steps: (c) => steps[courseKey(c)]?.w ?? [] }), now0 = today(), due1 = next ? todo.filter((t) => t.due_at && Date.parse(t.due_at) <= Date.parse(next.starts_at)).length : 0;
-  const bd = boardData({ me: true, people: [{ id: user.id, name: profile.full_name, stats: st, err: data?.err }], results });
+  const bd = boardData({ me: true, people: [{ id: user.id, name: profile.full_name, stats: st, err: data?.err, learn: learnOf(data as never, st.voc) }], results, work });
   // Without a class nobody sets work, so the page itself leads: diagnostic, the advised path, a first mock test.
   const last = results.find((r) => r.kind === "diag" || r.total), tip = last ? Content.advise({ kind: last.kind, ok: last.correct, n: last.questions, total: last.total }) : null;
   const mock = results.some((r) => r.total), moving = !!last && (Object.keys(steps).length > 0 || results.some((r) => r.kind !== "diag" && !r.total));
@@ -138,11 +140,12 @@ export default async function StudentHome() {
         </section>}
       </div>
     ) },
-    ...(wks ? [{ id: "chuong-trinh", label: "Chương trình", value: `Tuần ${wks.now + 1}/${wks.kit.length}`, note: "bài học, bài về nhà", body: <CourseWeeks course={DSAT_COURSES[c0.course]} kit={wks.kit} data={wks.data} now={wks.now} /> }] : []),
+    ...(wks ? [{ id: "chuong-trinh", label: "Chương trình", value: `Tuần ${wks.now + 1}/${wks.kit.length}`, note: "bài của tuần", body: <CourseWeeks course={DSAT_COURSES[c0.course]} kit={wks.kit} data={wks.data} now={wks.now} /> }] : []),
     { id: "diem", label: "Điểm", value: sc?.total ?? "Chưa thi", note: goal ? `mục tiêu ${goal}` : "trên 1600", view: "score" },
-    { id: "luyen-tap", label: "Luyện tập", value: `${w.n} câu`, note: `7 ngày qua, hôm nay ${doneToday}`, view: "study" },
+    { id: "luyen-tap", label: "Luyện tập", value: `${w.n} câu`, note: `tuần này, hôm nay ${doneToday}`, view: "study" },
+    { id: "bai-tap", label: "Bài tập", ...workTile(work, false), view: "work" },
     { id: "ky-nang", label: "Kỹ năng", value: `${good}/30`, note: "khá hoặc vững", view: "skill" },
-    { id: "so-loi", label: "Sổ lỗi", value: openN, note: due ? `${due} câu tới hạn hôm nay` : "câu đang sửa", alert: due > 0, view: "err" },
+    { id: "so-loi", label: "Sổ lỗi", value: openN, note: due ? `${due} câu tới hạn` : "câu đang sửa", alert: due > 0, view: "err" },
     { id: "giao-trinh", label: wks ? "Tiến độ tuần" : "Giáo trình", value: at0.end ? "Xong" : `Tuần ${at0.at + 1}/${r0.weeks.length}`, note: at0.stopped ? sayQuiet(me0) : at0.started && !at0.end ? `còn ${at0.left} việc` : sayWhere(me0, r0.weeks).toLowerCase(), alert: at0.stopped, body: <CourseMap courses={road} me /> },
     ...(cal.events.some((e) => e.kind === "hoc") ? [{ id: "lich", label: "Lịch học", value: next ? dayVi(next.starts_at) : "Xong", note: next ? `buổi tới, ${hourVi(next.starts_at)}` : "hết buổi học", body: <Month today={now0} events={cal.events} days={cal.days} off={cal.off} /> }] : []),
     { id: "lop", label: "Lớp của tôi", value: classes.length || "–", note: bills.length ? "có học phí cần đóng" : classes.length ? "lớp đang học" : "học cùng thầy cô", alert: bills.length > 0, body: (

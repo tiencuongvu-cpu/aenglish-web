@@ -10,7 +10,7 @@ type Handle = { set(s: State): void; off(): void };
 type Fx = { redo(ids: string[]): void; go(view: string, s: State): void };
 type Lib = { html(v: string, d: BoardData, s: State): string; mount(el: HTMLElement, v: string, d: BoardData, s: State, fx: Fx): Handle };
 const Kit = ((boardFile as { default?: Lib }).default ?? boardFile) as Lib;
-type View = "err" | "skill" | "score" | "study" | "money";
+type View = "err" | "skill" | "score" | "study" | "work" | "money";
 
 const Ctx = createContext<{ data: BoardData | null; go: Fx["go"]; reg(v: string, h: Handle | null): void }>({ data: null, go: () => {}, reg: () => {} });
 

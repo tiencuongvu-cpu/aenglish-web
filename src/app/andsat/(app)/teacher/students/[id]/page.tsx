@@ -12,6 +12,7 @@ import { commentMistake, deleteMistakeComment, noteDsat } from "@/app/andsat/act
 import AdsatHeader from "@/components/andsat/AdsatHeader";
 import Desk, { type DeskTab } from "@/components/andsat/Desk";
 import { boardData } from "@/lib/andsat/board-data";
+import { learnOf, workOf, workTile } from "@/lib/andsat/work";
 import VForm from "@/components/andsat/VForm";
 import { MistakeHead, mistakes, NeedsUpdate, ResultTable } from "@/components/andsat/bits";
 import { dayVi, dsatClasses, lastVi, latestScore, resultsOf, week } from "@/lib/andsat/data";
@@ -63,13 +64,15 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
   ]);
   const letters = periods.map((p, i) => { const r = (reps ?? []).find((x) => x.period === p); return { period: p, label: `Tháng ${Number(p.slice(5))}/${p.slice(0, 4)}`, saved: r ? splitBi(r.body as string) : null, draft: draftLetter(s.full_name, p, months[i], i ? undefined : facts.courses[0]), sent: r?.sent_at ? dayVi(r.sent_at as string) : null }; });
   const link = pl?.token ? `${SITE}/andsat/phu-huynh/${pl.token}` : null, message = parentMessage(s.full_name, facts, link);
-  const bd = boardData({ people: [{ id, name: s.full_name, stats: st, err: data?.err, classIds: mine.map((c) => c.id) }], results, classes: lead ? mine.map((c) => ({ id: c.id, name: c.name })) : [] });
+  const work = await workOf(supabase, mine, [id], results);
+  const bd = boardData({ people: [{ id, name: s.full_name, stats: st, err: data?.err, classIds: mine.map((c) => c.id), learn: learnOf(data as never, st.voc) }], results, work, classes: lead ? mine.map((c) => ({ id: c.id, name: c.name })) : [] });
   const good = Object.values(st.sk ?? {}).filter((x) => x[0] >= 3).length;
   const steps = progOf(st, data), keys = [...new Set(mine.map((c) => courseKey(c.course)))];
   const road = courseProgress([{ id, name: s.full_name, prog: steps }], keys.length || Object.keys(steps ?? {}).length ? keys : ["n"]), r0 = road[0], em0 = r0.people[0], at0 = whereIs(em0, r0.weeks);
   const tabs: DeskTab[] = [
     { id: "diem", label: "Điểm", value: sc?.total ?? "Chưa thi", note: st.plan?.goal ? `mục tiêu ${st.plan.goal}` : "trên 1600", view: "score" },
     { id: "luyen-tap", label: "Luyện tập", value: `${w.n} câu`, note: `học ${w.days}/7 ngày qua`, view: "study" },
+    { id: "bai-tap", label: "Bài tập", ...workTile(work, false), view: "work" },
     { id: "ky-nang", label: "Kỹ năng", value: `${good}/30`, note: "khá hoặc vững", view: "skill" },
     { id: "so-loi", label: "Sổ lỗi", value: open.length, note: st.due ? `${st.due} câu tới hạn` : "câu đang sửa", alert: !!st.due, view: "err" },
     { id: "giao-trinh", label: "Giáo trình", value: at0.end ? "Xong" : at0.started ? `Tuần ${at0.at + 1}/${r0.weeks.length}` : "Chưa có", note: at0.stopped ? `dừng ${em0.quiet} ngày` : at0.started && !at0.end ? (sayQuiet(em0) || `còn ${at0.left} việc`) : sayWhere(em0, r0.weeks).toLowerCase(), alert: at0.stopped, body: <CourseMap courses={road} /> },

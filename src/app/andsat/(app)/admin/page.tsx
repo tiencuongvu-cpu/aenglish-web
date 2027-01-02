@@ -4,13 +4,14 @@ import NewClassForm from "@/components/andsat/NewClassForm";
 import { NeedsUpdate, ResultTable } from "@/components/andsat/bits";
 import Desk, { type DeskTab } from "@/components/andsat/Desk";
 import { boardData } from "@/lib/andsat/board-data";
+import { learnOf, workOf, workTile } from "@/lib/andsat/work";
 import { summary } from "@/lib/andsat/summary";
 import { skillName } from "@/lib/andsat/engine";
 import TodayLessons from "@/components/andsat/TodayLessons";
 import { addToTotals, emptyTotals, receivedInMonth, vndVi } from "@/lib/fees";
 import { loadFees } from "@/lib/fees-data";
 import { askThreads } from "@/lib/andsat/asks";
-import { dayStart, daysAgo, dsatClasses, errorsOf, lessonsOf, plusDays, today, untaken, lastVi, membersOf, progressOf, resultsOf, week } from "@/lib/andsat/data";
+import { dayStart, daysAgo, dsatClasses, logsOf, lessonsOf, plusDays, today, untaken, lastVi, membersOf, progressOf, resultsOf, week } from "@/lib/andsat/data";
 import { toGrade } from "@/lib/andsat/hand-in";
 import { getAdsat } from "@/lib/andsat/settings";
 import { requireAdsat } from "@/lib/andsat/site";
@@ -30,7 +31,7 @@ export default async function AdminHome() {
   const ofClass = dsatClasses(supabase).then(async (classes) => {
     const cids = classes.map((c) => c.id);
     const [[members, errs], ...rest] = await Promise.all([
-      membersOf(supabase, cids).then(async (m) => [m, await errorsOf(supabase, [...new Set(m.map((x) => x.id))])] as const),
+      membersOf(supabase, cids).then(async (m) => [m, await logsOf(supabase, [...new Set(m.map((x) => x.id))])] as const),
       lessonsOf(supabase, cids, dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, cids), loadFees(supabase, { classIds: cids }), toGrade(supabase, cids),
     ]);
     return { classes, members, errs, rest };
@@ -75,8 +76,9 @@ export default async function AdminHome() {
   const S = summary(inClass, map, results);
   const months = Array.from({ length: 6 }, (_, i) => { const d = new Date(Date.now() + 7 * 3600_000); return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() - 5 + i, 1)).toISOString().slice(0, 7); });
   const got = receivedInMonth(fee.bills, fee.payments, today().slice(0, 7));
+  const work = await workOf(supabase, classes, inClass, results);
   const bd = {
-    ...boardData({ people: inClass.map((x) => ({ id: x, name: names.get(x) ?? "Học sinh", stats: map.get(x)?.stats, err: errs.get(x), classIds: members.filter((m) => m.id === x).map((m) => m.class_id) })), results, classes: classes.map((c) => ({ id: c.id, name: c.name })) }),
+    ...boardData({ people: inClass.map((x) => ({ id: x, name: names.get(x) ?? "Học sinh", stats: map.get(x)?.stats, err: errs.get(x)?.err, learn: learnOf(errs.get(x), map.get(x)?.stats.voc), classIds: members.filter((m) => m.id === x).map((m) => m.class_id) })), results, work, classes: classes.map((c) => ({ id: c.id, name: c.name })) }),
     money: {
       months: months.map((m) => ({ m, n: receivedInMonth(fee.bills, fee.payments, m), by: classes.map((c) => ({ name: c.name, n: receivedInMonth(fee.bills.filter((b) => b.class_id === c.id), fee.payments, m) })).filter((x) => x.n > 0) })),
       owes: classes.map((c) => ({ id: c.id, name: c.name, n: owes.get(c.id) ?? 0 })).filter((x) => x.n > 0).sort((a, b) => b.n - a.n), late: money.overdueBills,
@@ -99,6 +101,7 @@ export default async function AdminHome() {
     ) },
     { id: "diem", label: "Điểm", value: S.avg ?? "Chưa thi", note: S.avg ? `trung bình ${S.tested} em` : "chưa em nào thi", view: "score" },
     { id: "luyen-tap", label: "Luyện tập", value: `${S.week} câu`, note: `${S.active}/${inClass.length} em tuần này`, view: "study" },
+    { id: "bai-tap", label: "Bài tập", ...workTile(work, true), view: "work" },
     { id: "ky-nang", label: "Kỹ năng", value: S.weakPct === null ? "–" : `${S.weakPct}%`, note: S.weakPct === null ? "hiện khi có bài làm" : `yếu nhất: ${skillName(S.weak)}`, view: "skill" },
     { id: "so-loi", label: "Sổ lỗi", value: S.err, note: `${S.due} câu tới hạn`, view: "err" },
     { id: "thu-tien", label: "Thu tháng này", value: short(got), note: money.owed ? `còn thu ${short(money.owed)}` : "không còn nợ", alert: money.overdueBills > 0, view: "money" },

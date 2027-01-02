@@ -73,7 +73,7 @@ export default function PrivacyPage() {
         {
           id: "cookies",
           title: "Cookies",
-          body: <p>We use cookies only to keep you signed in. Your settings, unfinished answers, recent test results and a guest&apos;s pig are remembered in your browser&apos;s local storage. We do not use advertising or tracking cookies.</p>,
+          body: <p>We use cookies to keep you signed in and, in the installed app, to remember which dashboard to open. Your settings, unfinished answers, recent test results and a guest&apos;s pig are remembered in your browser&apos;s local storage. We do not use advertising or tracking cookies.</p>,
         },
         {
           id: "children",

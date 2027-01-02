@@ -1,0 +1,245 @@
+#WIC H
+P Every few years, a museum is offered a clay lamp that was made last month in order to look two thousand years old. The forgers are good at shapes. They know which soil to rub into the cracks. What gives them away is that they try too hard: a real lamp was made quickly, by a bored man, at the rate of several hundred a day, and it shows. The forger's lamp is beautiful. It is its ______ that an expert distrusts.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ refinement
+- antiquity || Đèn giả không hề cổ; điều chuyên gia ngờ là nó đẹp quá.
+- fragility || Không có chi tiết nào về việc dễ vỡ.
+- carelessness || Ngược: đèn THẬT mới được làm ẩu, đèn giả làm quá kỹ.
+E Đèn thật làm nhanh, ẩu; đèn giả "try too hard", "beautiful" → sự trau chuốt khiến chuyên gia ngờ → "refinement".
+#WIC H
+P A blood bank must throw away what it has not used after six weeks, and a hospital that runs out cannot wait until tomorrow. The manager of one bank in a small city had to guess each Monday how much would be needed by Friday. For nineteen years, she guessed well. When she was asked for her method, she mentioned the weather, the football calendar, and a feeling in her knees. Her successor, who was given a computer, found the knees hard to ______ and left them out.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ quantify
+- forgive || Không ai có lỗi gì để tha thứ.
+- exaggerate || Người kế nhiệm muốn đưa vào máy tính, không muốn nói quá.
+- imitate || Có vẻ hợp, nhưng chi tiết "given a computer" cho biết khó ở chỗ biến cảm giác thành CON SỐ.
+E Máy tính cần số liệu; cảm giác ở đầu gối không đổi thành số được → "quantify".
+#WIC X
+P It is often claimed that the guillotine was adopted because it was cruel. The doctor who proposed it in 1789 had meant it to be the opposite. Nobles had until then been beheaded, more or less quickly, while common thieves were hanged or broken on a wheel, and he asked that the law should kill every man in the same way and without pain. The speed of the machine was therefore offered as a mercy. That it also made it possible to kill forty people before lunch was a consequence that its ______ sponsor does not seem to have foreseen, and he spent his old age wishing that it had been given another name.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ humane
+- vindictive || Ngược: ông muốn cái chết không đau đớn và công bằng cho mọi người.
+- prescient || "Does not seem to have foreseen" nói ông KHÔNG nhìn xa.
+- disinterested || Có thể đúng là ông không vụ lợi, nhưng đoạn không nói tới lợi riêng; đối lập ở đây là giữa lòng nhân đạo và hậu quả tàn khốc.
+E "Meant it to be the opposite [of cruel]", "without pain", "a mercy" → người đề xuất có lòng nhân đạo → "humane".
+K Từ cần điền tạo tương phản với hậu quả: ý định nhân đạo ↔ bốn mươi người trước bữa trưa. Đáp án á quân chỉ khen chung chung.
+#WIC X
+P The composer set out to write a piece that repeated one tune for a quarter of an hour over one rhythm on a drum, and that never became anything but louder. He told his friends that it had no music in it. He thought that orchestras would refuse to play it. It was an exercise, he said, and he could not understand why audiences stood on their chairs. Whether he was as puzzled as he claimed is hard to know. An author's contempt for his most popular work may be sincere, but it may also be a kind of ______, since it lets him keep the applause without seeming to have asked for it.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ posture
+- remorse || Hối hận không cho phép ông "keep the applause"; và đoạn không nói ông thấy có lỗi.
+- candor || "But it may also be" cần ý trái với "sincere"; "candor" là thẳng thắn, cùng nghĩa với nó.
+- apathy || Thờ ơ thì không cần quan tâm mình "seem" thế nào trước người khác.
+E "May be sincere, BUT it may also be..." → điều không thật lòng, một thái độ làm ra cho người khác thấy → "posture".
+K Đọc cặp "may be A, but it may also be B": B trái A. Mệnh đề "since" phía sau cho biết B có lợi gì.
+#WIC X
+P In the islands where strings of shell beads are still used to pay for weddings and to settle quarrels, a visitor once asked why people did not simply use the national currency, which was accepted everywhere. They did use it, he was told, to buy soap. But a debt between families was not a price. It was a reason for the two families to go on meeting, and a man who had paid it in banknotes would have seemed to be saying that he wished to have no more to do with them. What the visitor had taken for an inconvenient kind of money was valued for the very thing that he found ______ in it.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ cumbersome
+- counterfeit || Không ai nghi chuỗi vỏ ốc là giả.
+- universal || Ngược: tiền quốc gia mới "accepted everywhere".
+- picturesque || Dễ chọn vì khách du lịch hay thấy đẹp mắt, nhưng đoạn nói ông coi nó là "inconvenient".
+E "An inconvenient kind of money" → điều ông thấy ở nó là sự bất tiện, rườm rà → "cumbersome"; chính sự chậm, rườm ấy giữ hai nhà qua lại.
+K "The very thing that he found ___ in it" trỏ về từ đã có: "inconvenient". Tìm từ cùng nghĩa, đừng tìm nhận xét mới.
+#TSP H
+P The following text is from James Joyce's 1914 short story "The Boarding House." Mrs. Mooney was a butcher's daughter. She was a woman who was quite able to keep things to herself: a determined woman. She had married her father's foreman and opened a butcher's shop near Spring Gardens. But as soon as his father-in-law was dead Mr. Mooney began to go to the devil. He drank, plundered the till, ran headlong into debt. It was no use making him take the pledge: he was sure to break out again a few days after.
+Q Which choice best describes the overall structure of the text?
++ It introduces a woman of strong character and then recounts the decline of the man whom she had married.
+- It describes a family's business and then explains how the death of its founder led a woman to take it over. || Người chết là cha vợ, nhưng đoạn chuyển sang chuyện ông chồng hư hỏng, không kể bà tiếp quản.
+- It presents a woman's view of her own marriage and then contrasts it with the view that her husband had of it. || Không có cách nhìn nào của ông chồng; người kể chỉ thuật việc ông làm.
+- It lists the faults of a man who drank and then shows how his wife was at last able to persuade him to change. || Ngược: "It was no use making him take the pledge".
+E Nửa đầu: "a determined woman"; từ "But as soon as...": ông chồng uống rượu, lấy tiền, mắc nợ.
+#TSP X
+P The doctors of a Vienna hospital in the 1840s went from the room where they examined the dead to the room where women were giving birth, and they did not wash their hands between the two. One of them, Ignaz Semmelweis, made his students wash in chlorine. Deaths fell within weeks from about one mother in ten to fewer than one in forty. It is usually said that his colleagues rejected the idea because they were proud. **He had no explanation to give them that they could accept, and for thirteen years he did not publish a full account of what he had done.** They were proud too. But a man who has found the answer and will not show his work asks a good deal of other people's faith.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It adds to a familiar account of the colleagues' conduct by showing that Semmelweis himself bore part of the blame.
+- It rejects a familiar account of the colleagues' conduct by showing that pride had nothing to do with what they did. || Câu sau nói ngay "They were proud too": tác giả vẫn giữ lý do cũ.
+- It gives the evidence that later led the colleagues to accept that washing hands had saved the lives of the mothers. || Câu in đậm nói về điều ông KHÔNG đưa ra, không phải bằng chứng thuyết phục họ.
+- It suggests that the fall in the number of deaths may have had a cause other than the washing of the students' hands. || Tác giả gọi ông là "a man who has found the answer", không nghi ngờ kết quả.
+E Cách kể quen thuộc: đồng nghiệp kiêu ngạo. Câu in đậm thêm: ông không giải thích được, mười ba năm không công bố đầy đủ → ông cũng có phần lỗi.
+K "They were proud TOO" là chìa khóa: cách kể cũ không bị bác mà được BỔ SUNG. Phân biệt "adds to" với "rejects".
+#CTC X
+P1 A machine that lets customers scan and pay for their own shopping does not do a cashier's work. It hands that work to the customer, who is not paid for it. The shop has found a way to employ forty thousand people a week for nothing, and it has persuaded them to call this convenience.
+P2 I am asked whether I mind doing the cashier's job. In my grandmother's day, the man behind the counter fetched the flour from the shelf, weighed it, and wrapped it, while she stood and waited. Then shops let people take things from the shelves for themselves. I have never met anyone who feels that he is being robbed of wages when he picks up a bag of flour.
+Q Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?
++ By pointing out that customers have long done work in shops that was once done for them and do not regard it as unpaid labor
+- By pointing out that customers in the past had to wait for so long that they would have been glad to scan their own shopping || Bà "stood and waited" có được nhắc, nhưng điểm chính là việc lấy hàng đã đổi người làm, không phải chuyện chờ lâu.
+- By pointing out that a shop which employs fewer cashiers is able to sell flour and other goods at a lower price than before || Text 2 không nói gì về giá.
+- By pointing out that scanning takes a customer so little time that it cannot be compared with the work of a real cashier || Text 2 so việc quét mã với việc tự lấy bột, không nói nó nhanh hay ít.
+E Text 1: bắt khách làm việc không công. Text 2: tự lấy bột trên kệ cũng từng là việc của người bán, mà chẳng ai thấy mình bị mất tiền công.
+K Text 2 trả lời bằng TIỀN LỆ. Khi một đoạn kể chuyện xưa, hỏi xem câu cuối rút ra điều gì từ chuyện ấy.
+#CID H
+P The following text is from O. Henry's 1904 short story "The Furnished Room." Restless, shifting, fugacious as time itself is a certain vast bulk of the population of the red brick district of the lower West Side. Homeless, they have a hundred homes. They flit from furnished room to furnished room, transients forever—transients in abode, transients in heart and mind.
+Q Based on the text, what does the narrator mean by saying that the people of the district "have a hundred homes"?
++ They move from one rented room to another so often that no place is really a home to them.
+- They know so many people in the district that they are welcome in any house that they visit. || Không có chi tiết nào về bạn bè hay sự chào đón.
+- They would rather own several small houses than settle down in a single large one. || Họ ở phòng thuê có sẵn đồ ("furnished room"), không sở hữu nhà.
+- They share their rooms with others, so that a hundred families may live in one building. || "A hundred" là số nơi một người từng ở, không phải số gia đình trong một tòa nhà.
+E "Homeless, they have a hundred homes" + "flit from furnished room to furnished room": ở quá nhiều chỗ nên không chỗ nào là nhà.
+#CID X
+P Rhyming slang is usually explained as a code. The street sellers of London, it is said, called the stairs "apples and pears" so that the police would not understand them. This is possible. But a code is of little use to people who explain it to everyone, as the sellers did with delight, and the things for which they had secret names were on the whole things that the police already knew about: stairs, feet, hats, and tea. One looks in vain for a rhyme that would have been of any help to a thief.
+Q Based on the text, what does the author suggest about the usual explanation of rhyming slang?
++ It fits poorly with the way in which the slang was treated and with the subjects that it covered.
+- It was invented by the sellers in order to hide from the police the real reason for the slang. || Đoạn không nói người bán bịa ra lời giải thích.
+- It has been proved to be false by the discovery that the police understood the slang very well. || "This is possible": tác giả chưa nói đã bị chứng minh là sai; cảnh sát biết về ĐỒ VẬT, không nói là biết tiếng lóng.
+- It is true of the words for stairs, feet, hats, and tea but not of the words that thieves used. || Ngược: chính những từ thường ngày ấy làm cho lời giải thích khó tin.
+E Hai lý do ngờ: người bán giải thích cho mọi người nghe (không giữ bí mật), và từ lóng chỉ nói về cầu thang, chân, mũ, trà.
+K Tác giả NGỜ chứ không bác hẳn: "This is possible. But...". Đáp án phải giữ đúng mức ấy.
+#COT X
+P The leafy sea dragon, a fish that is covered with flaps of skin shaped like leaves, is thought to be safe from larger fish because it looks like seaweed. Biologist Owen Teale doubts that looks are enough. He claims that the sea dragon is protected mainly by the way it moves, drifting and rocking as loose seaweed does.
+Q Which finding, if true, would most directly support Teale's claim?
++ Larger fish soon bit a model with leafy flaps that was pulled along in a straight line but ignored the same model when it was allowed to rock.
+- Larger fish soon bit a smooth model that was pulled along in a straight line but ignored a model with leafy flaps that was allowed to rock. || Hai mô hình khác nhau ở CẢ hình dáng lẫn cách chuyển động, nên không biết cái nào có tác dụng.
+- Larger fish ignored a model with leafy flaps when it was placed among seaweed but soon bit it when it was placed on a bare patch of sand. || Thứ thay đổi là chỗ đặt, không phải cách chuyển động.
+- Larger fish ignored real sea dragons, which drifted and rocked, for as long as the fish were watched, even when they had not eaten for two days. || Cá thật có cả hai đặc điểm nên không tách được đặc điểm nào quan trọng hơn.
+E CÙNG một mô hình có "lá", chỉ đổi cách chuyển động: kéo thẳng thì bị cắn, để đung đưa thì không → cách chuyển động mới là thứ bảo vệ chính.
+K Giữ hình dáng nguyên, đổi chuyển động. Đáp án á quân đổi cả hai cùng lúc.
+#COT H
+P "She dwelt among the untrodden ways" is an 1800 poem by William Wordsworth about a young woman named Lucy. A student claims that the poem contrasts how little notice the world took of Lucy with how much her death means to the speaker.
+Q Which quotation from "She dwelt among the untrodden ways" most effectively illustrates the claim?
++ "She lived unknown, and few could know / When Lucy ceased to be; / But she is in her grave, and, oh, / The difference to me!"
+- "She dwelt among the untrodden ways / Beside the springs of Dove, / A Maid whom there were none to praise / And very few to love" || Chỉ có nửa đầu: ít người biết tới; chưa có nỗi đau của người nói.
+- "A violet by a mossy stone / Half hidden from the eye!" || Hình ảnh kín đáo, không nhắc tới cái chết hay người nói.
+- "Fair as a star, when only one / Is shining in the sky" || Khen vẻ đẹp của Lucy, không có tương phản.
+E "Few could know" (thế giới không để ý) ↔ "The difference to me!" (với người nói thì khác hẳn).
+#COQ X
+P A theater tried printing closed captions on a small screen above the stage at some of its performances. The captions had been meant for people who could not hear well, and a critic expected that other people would find them a nuisance. The theater asked everyone at the end of the evening whether the captions should be kept. The critic's expectation was not borne out: ______
+T Should the Captions Be Kept?
+R Audience members|Yes|No
+R Hear well|210|90
+R Do not hear well|38|2
+Q Which choice most effectively uses data from the table to complete the statement?
++ among those who heard well, more than twice as many people wanted to keep the captions as wanted to remove them.
+- among those who did not hear well, 38 out of 40 people wanted to keep the captions, and only 2 wanted to remove them. || Nhà phê bình đoán về những người NGHE TỐT; nhóm này không kiểm tra được dự đoán ấy.
+- of all the people who wanted to remove the captions, 90 heard well, and only 2 belonged to the group that did not. || Con số đúng, nhưng nghe như ủng hộ nhà phê bình.
+- taken together, 248 of the 340 people who were asked wanted to keep the captions, and 92 wanted to remove them. || Gộp cả hai nhóm, trong khi dự đoán chỉ nói về "other people".
+E Dự đoán: người nghe tốt sẽ thấy phiền. Thực tế trong nhóm ấy: 210 giữ, 90 bỏ; 210 / 90 > 2.
+K Xác định dự đoán nói về NHÓM NÀO rồi chỉ đọc hàng ấy. Ba đáp án sai đều dùng số đúng.
+#INF H
+P Drivers of dogsleds do not put the fastest dog at the front. They put the one that listens, and they spend years in teaching it to turn left or right at a word. But on a river in spring, a driver may order the team onto ice that is too thin, which he cannot see and the dog can feel. Every old driver has a story of the day on which the leader lay down and would not move. These stories are told with pride. What a driver hopes for in a lead dog, it seems, is not simply ______
+Q Which choice most logically completes the text?
++ that it will do whatever it is told to do.
+- that it will be braver than the dogs behind it. || Các câu chuyện kể con chó KHÔNG đi tiếp; đoạn không bàn nó gan hay không.
+- that it will be able to tell when ice is too thin. || Đây là một phần điều họ MONG; chỗ trống sau "not simply" cần điều chưa đủ.
+- that it will run faster than any other dog in the team. || Câu đầu đã loại: con nhanh nhất không được đặt ở đầu; không ai nghĩ đó là điều họ mong.
+E Họ dạy nó vâng lời nhiều năm, nhưng lại tự hào khi nó không vâng lời lúc băng mỏng → không chỉ cần một con chó bảo gì làm nấy.
+#INF X
+P A pine that had been known only from rocks ninety million years old was found alive in 1994 in a canyon near Sydney. There were fewer than a hundred grown trees. The place was kept secret, and young trees grown from cuttings were sold to gardeners all over the world. This seemed strange to some people, who thought that so rare a plant ought not to be in shops. But thieves had been the chief danger, and a collector will not climb down into a canyon at night for something that ______
+Q Which choice most logically completes the text?
++ he can buy at any garden center.
+- he knows to be ninety million years old. || Tuổi của loài làm cây thêm hấp dẫn, không giảm ham muốn lấy trộm.
+- will not grow outside the canyon. || Ngược: cây con được trồng khắp thế giới.
+- has never been seen by anyone else. || Hiếm thì kẻ trộm càng muốn có.
+E Mối nguy chính là kẻ trộm; bán cây rộng rãi → không ai cần lén xuống vực lấy nữa.
+K "This seemed strange... But" báo lời giải cho việc bán: nó bảo vệ cây thật. Đáp án phải nối việc bán với việc trộm.
+#BOU H
+P Paper with a picture cut into it is called kirigami in Japan. A sheet that has been cut in a certain pattern can be stretched like rubber, although paper itself hardly stretches at ______ engineers have used such patterns to make shoe soles that grip ice when they bend and bandages that stay on a knee.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ all;
+- all, || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- all || Hai câu đủ dính liền nhau.
+- all, which || "Which" phải làm chủ ngữ hoặc tân ngữ trong mệnh đề của nó, mà "engineers have used such patterns" đã đủ cả hai.
+E "A sheet... can be stretched..." và "engineers have used..." là hai câu đủ → dấu chấm phẩy.
+#BOU H
+P The house stood on wooden legs over the water, and the fisherman who had built it was asked by his grandson what would happen in a real flood. He answered that there had been three in his lifetime and that the house, as the boy could ______ still there.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ see, was
+- see was || Phần chen "as the boy could see" mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
+- see: was || Không đóng phần chen bằng dấu hai chấm khi nó mở bằng dấu phẩy.
+- see; was || "Was still there" không phải câu đủ.
+E Gạch phần chen: "the house, [as the boy could see,] was still there" → cần đủ cặp dấu phẩy.
+#BOU X
+P Travelers on the old road to the capital counted the milestones, and it puzzled them that the last ten miles seemed so much longer than the first ______ had been set up by a builder who was paid in advance, as a later survey proved, and who had put them farther and farther apart toward the end, when his money was running out.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ ten. The stones
+- ten, the stones || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- ten the stones || "Seemed longer than the first ten" đã trọn; câu sau có chủ ngữ riêng nên phải tách.
+- ten; the stones, || Dấu phẩy lẻ sau "the stones" cắt chủ ngữ khỏi động từ "had been set up".
+E Câu một kết ở "the first ten" (miles); câu hai: "The stones had been set up by...".
+K "The first ten the stones" có thể đọc nhầm là một cụm. Tìm động từ "had been set up" rồi hỏi: cái gì được dựng? → "The stones" mở câu mới.
+#BOU X
+P Linocut is a cheap way to print a picture: the artist cuts away the parts of a sheet of linoleum that are to stay ______ the rest, and presses paper onto it. For many years it was thought fit only for schools. Then Picasso, who was living in a village where there was a good printer, made more than a hundred.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ white, inks
+- white; inks || Dùng dấu chấm phẩy ở đây thì mục sau cũng phải dùng; mục cuối lại tách bằng dấu phẩy.
+- white inks || Thiếu dấu phẩy thì đọc thành "white inks" (mực trắng).
+- white, and inks || Thêm "and" ở đây thì thành hai chữ "and" trong một chuỗi ba việc có dấu phẩy.
+E Chuỗi ba động từ: "cuts away..., inks the rest, and presses paper onto it".
+K "Inks" ở đây là ĐỘNG TỪ. Đọc tới cuối câu để thấy khuôn "cuts..., inks..., and presses...".
+#FSS H
+P A beginner at the potter's wheel is told to keep the clay wet and the hands still. Hardly anyone can do it in the first month. What the teacher, who has watched hundreds of pots fall over, and the books, most of which were written by people who no longer remember being beginners, ______ to mention is that the wheel can be slowed down.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ fail
+- fails || Chủ ngữ ghép "the teacher... AND the books" là số nhiều.
+- failing || V-ing một mình không làm động từ của mệnh đề "What...".
+- has failed || Số ít, không hợp với chủ ngữ ghép.
+E Gạch hai mệnh đề chen: "What the teacher and the books FAIL to mention is...".
+#FSS X
+P The markhor, a wild goat with horns like corkscrews, was once shot for sport in the mountains of Pakistan until few were left. In some valleys a small number of permits are now sold each year to foreign hunters for very high prices, and most of the money goes to the villages. The plan has its critics. Were it not for the villagers, however, who now guard the animals day and night, there ______ none at all in those valleys today.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ might be
+- might have been || "Today" cho biết kết quả ở HIỆN TẠI, và "Were it not for" cũng nói về hiện tại.
+- are || "Were it not for" đặt điều trái sự thật, cần "might/would", không dùng thì hiện tại thường.
+- had been || Quá khứ hoàn thành không dùng ở mệnh đề chính của câu điều kiện.
+E "Were it not for X" = "If it were not for X" → mệnh đề chính: might/would + động từ nguyên mẫu, hợp với "today".
+K Đảo ngữ che mất chữ "if". Đổi lại thành "If it were not for..." rồi nhìn từ chỉ thời gian ở cuối câu.
+#FSS H
+P People who live on houseboats in the middle of Amsterdam pay a fee for their place on the canal, have a mailbox on the quay, and must take the boat to a yard every few years to have its bottom checked. Heated, lighted, and connected to the city's pipes, ______ although it can in principle be untied and taken away.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ such a boat is a house in every way that matters,
+- there is little difference between such a boat and a house, || "There" không phải thứ được sưởi và thắp sáng.
+- the owner of such a boat lives as people in houses do, || Thành ra người chủ được nối vào đường ống của thành phố.
+- it is hard to tell such a boat from a house, || "It" là chủ ngữ giả, không được sưởi hay thắp sáng.
+E "Heated, lighted, and connected to the city's pipes" tả chiếc thuyền → "such a boat" phải đứng ngay sau dấu phẩy.
+#TRA H
+P George Washington is often said to have had wooden teeth. Several sets of his false teeth have been kept, and experts have examined them closely. They are made of ivory, metal, and the teeth of animals and of other people. No wood has been found in any of them. ______ the story is an old one, and it is easy to see how it began, since ivory that has been stained by wine develops lines like those in a piece of wood.
+Q Which choice completes the text with the most logical transition?
++ All the same,
+- In short, || Câu sau không tóm tắt; nó chuyển sang giải thích vì sao chuyện sai vẫn được tin.
+- Likewise, || Không có gì tương tự giữa việc không có gỗ và việc chuyện kể đã lâu đời.
+- As a consequence, || Câu chuyện không phải hệ quả của việc không tìm thấy gỗ.
+E Không có gỗ → chuyện sai; dù vậy chuyện đã có từ lâu và dễ hiểu vì sao → nhượng bộ → "All the same".
+#TRA X
+P An engineer wrote to a newspaper that part of a bridge had been made of the wrong steel. Her firm moved her to a smaller office. It never denied her facts. It complained only that she had gone to the newspaper before she had gone to her manager, and the other papers, which printed this, thought her hasty. ______ she had gone to her manager four times in the year before that, and he had asked her each time to write nothing down.
+Q Which choice completes the text with the most logical transition?
++ In point of fact,
+- By the same token, || Câu sau không thêm một lý do cùng kiểu; nó bác lời phàn nàn của công ty.
+- Accordingly, || Việc báo quản lý bốn lần xảy ra TRƯỚC, không phải hệ quả của việc bị chê là vội vàng.
+- From then on, || "In the year before that" cho biết việc này có trước lá thư, không phải từ đó về sau.
+E Công ty nói cô chưa báo quản lý; sự thật là cô đã báo bốn lần → đính chính một điều sai → "In point of fact".
+K Câu trước nêu điều người ta TƯỞNG ("thought her hasty"). Câu sau cho sự thật trái lại: cần từ đính chính.
+#TRA H
+P The crossbow could be used after a week of practice, while an archer with a longbow needed years. A knight who had trained since childhood could be killed from a safe distance by a man who had been a baker in the spring. In 1139, the church forbade Christians to use crossbows against each other. ______ rulers all over Europe went on buying them by the thousand, and the bakers went on practicing.
+Q Which choice completes the text with the most logical transition?
++ Notwithstanding the ban,
+- In keeping with the ban, || Ngược: họ vẫn mua nỏ hàng nghìn chiếc.
+- Before the ban, || "Went on" cho biết việc mua tiếp diễn SAU lệnh cấm.
+- Because of the ban, || Lệnh cấm không phải lý do để mua thêm.
+E Cấm mà vẫn mua, vẫn tập → bất chấp → "Notwithstanding the ban".
+#SYN H
+N Encaustic is a kind of paint in which color is mixed with hot beeswax.
+N It was used for portraits that were placed on mummies in Roman Egypt.
+N About 900 of these portraits are known.
+N Their colors are still bright after almost 2,000 years.
+N Wax keeps out water and does not turn yellow as oil does.
+N The paint hardens within seconds, so the artist has to work fast.
+Q The student wants to present both an advantage and a drawback of painting with encaustic. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Encaustic gives the artist only seconds to work before it hardens, but the wax in it can keep colors bright for almost 2,000 years.
+- Encaustic, a paint in which color is mixed with hot beeswax, was used for the portraits that were placed on mummies in Roman Egypt. || Nói nó là gì và dùng ở đâu, không có ưu hay nhược điểm.
+- The wax in encaustic keeps out water and does not turn yellow as oil does, so the colors of the portraits from Egypt are still bright. || Chỉ có ưu điểm.
+- About 900 portraits in encaustic are known from Roman Egypt, and the artists who made them had to work fast, since the paint hardens. || Có nhược điểm nhưng không nêu ưu điểm nào.
+E "Both": nhược điểm (đông trong vài giây) VÀ ưu điểm (giữ màu tươi gần hai nghìn năm).
+#SYN X
+N The Hippodrome of Constantinople was a track for chariot races.
+N It could hold many thousands of people.
+N The teams were named after colors, and the largest were the Blues and the Greens.
+N The emperor watched the races from a box that was joined to his palace.
+N Crowds at the races shouted requests and complaints to him.
+N In January 532, the Blues and the Greens joined together against the emperor Justinian and burned much of the city.
+Q The student wants to argue that the Hippodrome was a place of politics as well as sport. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ At the Hippodrome, crowds who had come for the chariot races could shout their complaints to the emperor himself, and in 532 supporters of rival teams united against him.
+- The Hippodrome, a track for chariot races that could hold many thousands of people, was visited by the emperor, who had a box of his own that was joined to his palace. || Vua tới XEM đua; chưa có gì cho thấy chính trị diễn ra ở đó.
+- The largest teams in the chariot races at the Hippodrome were named after colors, and in January 532 the Blues and the Greens burned much of the city of Constantinople. || Nghe như người hâm mộ quậy phá; thiếu việc họ chống lại hoàng đế.
+- Although the emperor Justinian had a box at the Hippodrome from which he could watch the chariot races, the Blues and the Greens burned much of his city in January 532. || Hai sự việc nối bằng "although" không hợp lý, và không nói đám đông nêu yêu sách ở trường đua.
+E "Politics as well as sport": đám đông tới xem đua (thể thao) mà kêu với hoàng đế và hợp sức chống ông (chính trị).
+K Ba đáp án sai đều có hoàng đế hoặc vụ cháy. Hỏi: câu nào NÓI RA mối liên hệ giữa khán giả và quyền lực?

@@ -1,0 +1,248 @@
+#WIC H
+P A smoke detector whose battery is running low gives a short chirp once a minute, and everyone who owns one will tell you that it always begins at three in the morning. It is not malice. A battery works less well when it is cold, and a house is coldest shortly before dawn. The battery that was just strong enough at bedtime is no longer so. By breakfast the rooms have grown warm, the chirping has stopped, and the owner, who has slept badly, is easily ______ that nothing needs to be done.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ persuaded
+- alarmed || Ngược: tiếng kêu đã ngừng, nên người chủ yên tâm chứ không hoảng.
+- reminded || Á quân: tiếng kêu là lời nhắc, nhưng điều theo sau là "nothing needs to be done", một kết luận sai mà người ta dễ tin.
+- annoyed || Bực thì bực vì mất ngủ, không phải bực "that nothing needs to be done".
+E Sáng ra nhà ấm, máy thôi kêu → người chủ dễ tin rằng chẳng cần làm gì, dù pin vẫn yếu → "persuaded".
+K Từ cần điền phải đi được với "that + điều sai": tin nhầm một điều vì dấu hiệu đã tạm mất.
+#WIC H
+P People who walk over fields with metal detectors find nails, bottle tops, and now and then a coin. A few have found gold. Archaeologists do not grudge them the gold, but they wish that it had been left in the ground for a week. A coin that lies in a drawer can say who was king when it was made. A coin that lies beside a hearth, under a burned roof, can say when the house burned. What the finder digs up with his little spade is the coin; what he destroys is its ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ setting
+- value || Á quân: người ta hay nghĩ tới giá tiền, nhưng đồng vàng vẫn là vàng; cái mất là thông tin từ chỗ nó nằm.
+- date || Đồng xu trong ngăn kéo vẫn cho biết làm ra dưới thời vua nào.
+- metal || Kim loại không hề bị cái xẻng nhỏ phá hỏng.
+E Cùng một đồng xu: trong ngăn kéo nói được ít, nằm cạnh bếp lò dưới mái nhà cháy nói được nhiều → thứ bị phá là hoàn cảnh xung quanh → "setting".
+K Hai câu "A coin that lies..." chỉ khác nhau ở NƠI nằm. Cái khác nhau ấy là cái mất đi.
+#WIC X
+P A boy who hid on a ship in 1914 to go to the South Pole was found three days out. The captain, a famous explorer, shouted at him before the whole crew. He ended by asking whether the boy knew that on such voyages, when food runs out, the stowaway is the first to be eaten. The boy looked the captain up and down and said that they would get more meat off him. The captain turned away to hide his face. Then he told someone to take the boy to the cook, and it was understood that he had been ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ hired
+- condemned || Á quân: "the cook" làm ta nhớ lời dọa ăn thịt, nhưng ông quay đi để giấu nụ cười; cậu được đưa xuống bếp làm việc.
+- ignored || Ông nói chuyện với cậu rồi sắp xếp chỗ cho cậu, không hề lờ cậu đi.
+- insulted || Lời mắng xảy ra trước đó; việc đưa tới chỗ đầu bếp là kết quả tốt.
+E Thuyền trưởng "turned away to hide his face" (giấu nụ cười) rồi giao cậu cho đầu bếp: cậu được nhận vào làm → "hired".
+K Chi tiết phải đọc hai lần là "to hide his face". Hiểu ông đang cười thì câu cuối đổi nghĩa.
+#WIC X
+P Every June, a student who has done everything right is asked to tell the others to take risks. She speaks of failure as of a friend. Her classmates, some of whom have met that friend, look at their shoes. I do not blame the speaker. She has been told that humility is expected of a person with the best marks in the school, and she has done that assignment as she did the rest. What troubles me is the thought that the advice may be sound, and that she is the one person on the field who is not ______ to give it.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ qualified
+- permitted || Cô được mời lên nói, nên không thiếu sự cho phép.
+- willing || Cô làm đúng bài tập được giao, không hề từ chối.
+- paid || Á quân về giọng mỉa: không ai bàn chuyện tiền thù lao cho bài phát biểu.
+E Lời khuyên "chấp nhận thất bại" có thể đúng, nhưng người nói chưa từng thất bại ("has done everything right") → không đủ tư cách nói → "qualified".
+K Tác giả tách LỜI KHUYÊN (đúng) khỏi NGƯỜI NÓI (không hợp). Từ cần điền phải nói về tư cách của người nói.
+#WIC X
+P The guinea pig in our classroom was supposed to teach the children responsibility. They fed it by turns for eleven years, and it seemed never to grow old, which the science teacher had some trouble in explaining. I learned the truth from the janitor. There had been five guinea pigs. Each time, over a weekend, somebody had driven forty miles to find one with the same brown ear. The children were learning about responsibility, no doubt. It was we who had decided what they should be ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ spared
+- taught || Á quân: trùng ý "responsibility" ở trên, nhưng bài học về cái chết là thứ người lớn đã giấu đi, không phải dạy.
+- blamed for || Không ai trách bọn trẻ về những con vật đã chết.
+- given to eat || Thức ăn là của con chuột lang; bọn trẻ là người cho ăn.
+E Người lớn âm thầm thay con mới mỗi khi con cũ chết → họ quyết định không để bọn trẻ phải biết tới cái chết → "spared".
+K "It was we who..." đối lại với câu trước: trẻ học một điều, còn người lớn thì quyết định giấu một điều khác.
+#TSP H
+P The following text is from F. Scott Fitzgerald's 1920 novel This Side of Paradise. Amory Blaine inherited from his mother every trait, except the stray inexpressible few, that made him worth while. His father, an ineffectual, inarticulate man with a taste for Byron and a habit of drowsing over the Encyclopedia Britannica, grew wealthy at thirty through the death of two elder brothers, successful Chicago brokers, and in the first flush of feeling that the world was his, went to Bar Harbor and met Beatrice O'Hara.
+Q Which choice best states the main purpose of the text?
++ To describe a young man's parentage in such a way that his father appears to have contributed little to what is best in him
+- To explain how a young man came to inherit a large fortune from two uncles who had been successful brokers || Á quân: có hai người anh môi giới, nhưng tiền về tay người cha chứ không phải Amory.
+- To compare the many faults of a young man with those of his father, who had read a good deal more than he had || Không nêu lỗi nào của Amory, cũng không so việc đọc sách.
+- To show that a young man's mother was attracted to his father by a taste for poetry that the two of them shared || Chỉ người cha thích Byron; đoạn không nói mẹ cậu thích gì.
+E Câu đầu: nét đáng giá đều từ mẹ. Câu sau tả cha: "ineffectual, inarticulate", hay ngủ gật, giàu nhờ hai người anh mất → cha góp phần rất ít.
+#TSP X
+P A black cat crossed the street in front of my uncle on the morning of his wedding. He spoke of it for the rest of his life. The rain on that day, the priest's cold, and the cake that fell were all put down to the cat. **It was a large town, and there were a good many cats.** He could not remember having seen one on the day when he lost his position, or on the day when the bank failed, but he supposed that it must have been there, and that he had been too busy to look.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It quietly suggests that meeting a cat on an important day called for no explanation.
+- It offers a reason for the uncle's belief that cats were to blame for his misfortunes. || Ngược: câu này làm yếu niềm tin ấy đi, chứ không bênh vực nó.
+- It prepares for the discovery that a cat had been present on two other unlucky days. || Á quân: ông "supposed" có mèo, nhưng không ai phát hiện ra con nào cả.
+- It adds a detail about the town in order to show how the uncle came to lose his work. || Việc mất chỗ làm không liên quan gì tới số mèo trong thị trấn.
+E Thị trấn đông mèo thì gặp một con vào ngày nào cũng là chuyện thường → tác giả nhẹ nhàng bác niềm tin của ông chú.
+K Câu in đậm trông như một chi tiết thừa. Hỏi: nếu đúng thế thì việc gặp mèo còn lạ không?
+#CTC X
+P1 Our sixth-grade classes no longer visit the museum. A tour of it can be made from the classroom, on a screen, in forty minutes, and a test given afterward showed that the children remembered as many facts as those who had gone by bus in other years. The bus took the whole day.
+P2 I remember one thing from my school's visit to the museum. It is not about the mummies. A guard let me put my hand flat on a stone that had been carved before there was a Rome, when the teacher was not looking, and it was cold. I have been in some two hundred museums since.
+Q Based on the texts, how would the author of Text 2 most likely regard the test described in Text 1?
++ As a measure that would have missed what mattered most in the author's own visit
+- As proof that children can learn nothing about ancient objects from seeing them on a screen || Quá mạnh: Text 2 không nói học qua màn hình là vô ích.
+- As a fair trial, provided that the children were asked about the mummies and not about the guard || Á quân: có nhắc xác ướp, nhưng tác giả nói rõ điều mình nhớ không phải chuyện ấy.
+- As a sign that the children who went by bus had been badly looked after by their teachers || Cô giáo không để ý chỉ là chi tiết vui; đoạn không trách thầy cô.
+E Bài kiểm tra đo số sự kiện nhớ được. Tác giả Text 2 chỉ nhớ tảng đá lạnh, không phải kiến thức, nhưng chính nó đưa ông tới hai trăm viện bảo tàng sau này.
+K Hỏi bài kiểm tra ĐO cái gì, rồi hỏi cái Text 2 quý có nằm trong đó không.
+#CID H
+P Adolf Kussmaul, a German doctor of the 1860s, had made a long metal tube through which he hoped to look into a living stomach. His patients could not bear it. Then he heard of a man who swallowed swords at fairs. The sword swallower had taught his throat, over years, to do what every throat refuses to do, and he let the doctor's tube go down without trouble. The doctor saw very little, for he had no good light. But he knew now that the passage was straight enough, and that the difficulty lay in the patient and not in the plan.
+Q According to the text, what did Kussmaul learn from the sword swallower?
++ That a straight tube could reach the stomach if the throat did not resist it
+- That ordinary patients could be taught to swallow a tube within a short time || Người nuốt kiếm phải tập "over years"; đoạn không nói bệnh nhân học được nhanh.
+- That the stomach could be seen clearly as long as the tube was made of metal || "The doctor saw very little": thiếu ánh sáng nên không nhìn rõ.
+- That swallowing swords did less harm to the stomach than doctors had supposed || Không có chi tiết nào về tác hại của việc nuốt kiếm.
+E "He knew now that the passage was straight enough, and that the difficulty lay in the patient and not in the plan."
+#CID X
+P Shown a photograph of a famous singer whose eyes had been painted out, people in one experiment could usually say who she was. When the eyes were left alone and the eyebrows were removed, far fewer of them could. They were surprised, and some complained that the picture had been spoiled in another way, which they could not name. Nobody had thought of the eyebrows. We look at a face and believe that we are looking at its eyes, and the two dark lines above them do a good part of the work and are never thanked for it.
+Q Which choice best states the main idea of the text?
++ Eyebrows help us to recognize faces more than we are aware that they do.
+- People recognize the faces of singers more easily than those of other people. || Ca sĩ chỉ là ví dụ trong thí nghiệm; đoạn không so với người khác.
+- The eyes of a famous person are the part of the face that is most often remembered. || Á quân: đó là điều ta TIN, và thí nghiệm cho thấy không đúng.
+- A photograph in which part of a face has been removed is unpleasant to look at. || Có người than ảnh bị hỏng, nhưng đó là vì họ không nhận ra thiếu lông mày.
+E Xóa mắt vẫn nhận ra, xóa lông mày thì khó hơn; "Nobody had thought of the eyebrows" → lông mày giúp nhiều mà ta không biết.
+K Ý chính có hai phần: lông mày quan trọng, và ta không nhận ra điều đó. Đáp án thiếu một phần là chưa đủ.
+#COT H
+P "Il Penseroso" is a poem of the 1640s by John Milton in praise of a quiet and thoughtful life. A student claims that the speaker wishes at one point to be concealed from the bright light of the sun.
+Q Which quotation from "Il Penseroso" most effectively illustrates the claim?
++ "There in close covert by some brook, / Where no profaner eye may look, / Hide me from Day's garish eye"
+- "Or let my lamp at midnight hour / Be seen in some high lonely tower, / Where I may oft outwatch the Bear" || Á quân: cũng là cảnh một mình, nhưng vào ban đêm và ngọn đèn lại được nhìn thấy.
+- "And may at last my weary age / Find out the peaceful hermitage, / The hairy gown and mossy cell" || Ước tuổi già được sống yên tĩnh, không nhắc tới ánh nắng.
+- "Hence, vain deluding Joys, / The brood of Folly without father bred!" || Đuổi những niềm vui hão đi, không nói tới việc ẩn mình khỏi ánh sáng.
+E "Hide me" = muốn được che giấu; "Day's garish eye" = mặt trời chói chang.
+#COT X
+P Many people who say that they will stay in good health then knock on wood. Asked about it, they laugh. Psychologists have assumed that the gesture calms them, as any small habit might. Jane Risen and her colleagues suggested something more precise: that the gesture works because it is a movement away from the body, as though bad luck were being pushed off.
+Q Which finding, if true, would most directly support the suggestion made by Risen and her colleagues?
++ People who had knocked downward on a table felt less anxious about bad luck than people who had knocked upward, toward themselves, on its underside.
+- People who had knocked on a table felt less anxious about bad luck than people who had sat the whole time without moving their hands or arms at all. || Á quân: cho thấy gõ có ích, nhưng thói quen nào cũng có thể thế; chưa nói gì về hướng tay.
+- People who had knocked on wood felt no less anxious about bad luck than people who had knocked in the same way on plastic. || Nói chất liệu không quan trọng, không kiểm tra hướng của động tác.
+- People who believed in bad luck knocked on wood more often and more loudly than people who said that they did not. || Nói ai hay gõ, không nói vì sao cái gõ làm người ta yên tâm.
+E Ý riêng của nhóm: có tác dụng vì tay đẩy RA XA người. Gõ xuống mặt bàn = đẩy ra; gõ lên từ dưới = kéo về phía mình. Cùng là gõ bàn, chỉ khác hướng.
+K Hai lý thuyết: "thói quen nào cũng làm dịu" và "phải là động tác đẩy ra". Chỉ bằng chứng so HAI HƯỚNG mới tách được chúng.
+#COQ X
+P A school kept a list of pupils who came late. Under the old rule, a late pupil stayed after class for half an hour. Under the new one, he paid a dollar. The head teacher announced that the new rule was a success because fewer of the pupils who had already been late came late again. A parent who was good at numbers was not convinced. The rule, she pointed out, was meant to keep everyone on time, and ______
+T Pupils of one school in a month
+R Group|Old rule|New rule
+R came late at least once|80|140
+R came late more than once|40|56
+R never came late|420|360
+Q Which choice most effectively uses data from the table to complete the statement?
++ the number of pupils who came late at least once had risen from 80 to 140 under the new rule.
+- the share of late pupils who came late again had fallen from a half under the old rule to two in five under the new one. || Á quân: 40/80 và 56/140 tính đúng, nhưng đó là con số ủng hộ thầy hiệu trưởng.
+- the number of pupils who never came late under the new rule, 360, was still much greater than the number who did. || Đúng với bảng, nhưng nghe như luật mới vẫn ổn, trái ý người mẹ.
+- the number of pupils who came late more than once had been as high as 40 even under the old rule. || Chỉ nhìn luật cũ, không cho thấy luật mới làm tình hình xấu đi.
+E "Meant to keep everyone on time" → phải nhìn số người đi muộn ít nhất một lần: 80 → 140, tức là luật mới làm nhiều người đi muộn hơn.
+K Thầy dùng tỉ lệ trong số người ĐÃ muộn. Mẫu số ấy phình to ra nên tỉ lệ đẹp lên, trong khi tình hình chung xấu đi.
+#INF H
+P The American two-dollar bill is printed by the millions, and a bank will give one to anybody who asks. Most people think that it is rare. When they are handed one in a shop, they do not spend it. They put it in a drawer or send it to a grandchild. The shops, who almost never see the bill come back, have no place for it in their cash registers. And so a person may live for years without meeting one. He concludes that the bill is rare, and as far as his own pocket goes he is right, but the cause of it is that ______
+Q Which choice most logically completes the text?
++ so many people believe what he believes.
+- the bills are no longer printed in large numbers. || "Printed by the millions": vẫn in rất nhiều.
+- the banks refuse to give them to ordinary people. || "A bank will give one to anybody who asks."
+- the shops ask their customers not to use them. || Á quân: cửa hàng không có ngăn cho nó, nhưng đó là hậu quả của việc không ai tiêu, không phải do họ cấm.
+E Tưởng hiếm → cất đi → không lưu hành → ít gặp → càng tưởng hiếm. Niềm tin tự làm cho mình thành đúng.
+#INF X
+P Pirates in novels bury their gold on an island and draw a map. Real pirates hardly ever did. A crew shared out what it had taken as soon as it could, and the men had usually spent their part before the month was over. This was not mere folly. A pirate who buried his gold would have needed to come back for it, perhaps after years, and a sailor in that trade knew how few of his friends had grown old. The habit of saving belongs to a person who ______
+Q Which choice most logically completes the text?
++ expects to be there when the money is wanted.
+- has come by his money in an honest way. || Á quân về mặt đạo đức: đoạn không so tiền sạch với tiền bẩn mà nói về tuổi thọ.
+- does not trust the men with whom he lives. || Không có chi tiết nào về việc nghi ngờ bạn cùng tàu.
+- knows an island that nobody else has found. || Hòn đảo và tấm bản đồ là chuyện trong tiểu thuyết, không phải lý do để dành tiền.
+E Cướp biển không để dành vì ít ai sống tới già để quay lại lấy → để dành là thói quen của người tin rằng mình còn sống tới lúc cần.
+K Câu cuối lật ngược lý do: vì sao họ KHÔNG để dành? Vì không chắc còn sống. Vậy người để dành là người thế nào?
+#BOU H
+P Before there were newspapers, news was sold in the street on a single large sheet called a broadside. It might give the last words of a ______ a list of the prizes in a lottery; or the words of a new song, to be sung to a tune that everyone knew. The sheets cost a penny, and many of them were printed the day before the events that they described.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ thief;
+- thief, || Ba mục của danh sách ngăn nhau bằng chấm phẩy ("a lottery; or the words..."), vì mục cuối có dấu phẩy bên trong.
+- thief || Thiếu dấu thì mục một chạy liền vào mục hai.
+- thief: || Dấu hai chấm khiến "a list of the prizes" giải thích cho "a thief", sai nghĩa.
+E Danh sách: "the last words of a thief; a list of the prizes...; or the words of a new song, to be sung..." → cùng một loại dấu.
+#BOU H
+P In 1911 a newspaper editor in western Canada listened to a farmer and a hotel keeper quarrel about some broken eggs. Each blamed the other. The editor, Joseph Coyle, went home and folded a sheet of paper into little ______ held one egg and kept it from touching its neighbors, and it is his box, with small changes, that we still bring home from the shop.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ pockets, each of which
+- pockets, each of them || Á quân: "each of them held one egg" là câu đủ, nên dấu phẩy không nối nổi.
+- pockets; each of which || Sau dấu chấm phẩy phải là câu đủ, mà "each of which held one egg" là mệnh đề phụ.
+- pockets each of which || Mệnh đề "each of which..." thêm thông tin, cần dấu phẩy ngăn trước nó.
+E "Each of which held one egg..." là mệnh đề phụ bổ nghĩa cho "pockets" → đi sau dấu phẩy.
+#BOU X
+P What a white flag means has been agreed on for some two thousand years. What it is made of has not. Soldiers have used shirts, napkins, and on one occasion a tablecloth on which dinner had just been ______ the enemy, who could see the gravy, understood perfectly well. An officer who rides out under such a flag may not be shot at, whatever it smells of.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ served, and
+- served and || Á quân: có "and" nhưng thiếu dấu phẩy, nên hai câu đủ chạy liền vào nhau.
+- served, || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- served, and, || Dấu phẩy sau "and" là thừa; ", who could see the gravy," đã có cặp dấu riêng của nó.
+E Hai câu đủ: "Soldiers have used..." và "the enemy... understood perfectly well" → dấu phẩy + "and". Mệnh đề "who could see the gravy" đã có đủ hai dấu phẩy.
+K Trước khi chọn, gạch mệnh đề "who could see the gravy" đi để thấy chủ ngữ "the enemy" nối thẳng với "understood".
+#BOU X
+P Mark Twain once went without giving his name to a phrenologist, a man who read people's characters from the bumps on their heads. The expert found a hollow in the place where a sense of humor ought to ______ three months later, when Twain came back under his famous name, the hollow was gone, and where it had been the expert found a mountain.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ be;
+- be, || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- be || Á quân: đọc nhanh thấy trôi, như thể "be three months later", nhưng "the hollow was gone" là câu đủ thứ hai đang chờ một dấu ngăn.
+- be, however, || "However" không nối được hai câu đủ bằng dấu phẩy.
+E Câu một kết thúc ở "ought to be". Câu hai: "three months later, when Twain came back..., the hollow was gone" → hai câu đủ → dấu chấm phẩy.
+K "Three months later" thuộc về câu nào? Ông chuyên gia không thể nói chỗ lõm "phải có ba tháng sau", nên cụm ấy mở đầu câu hai.
+#FSS H
+P A man who eats fire for a living knows that flames go up. He tips back his head, breathes out slowly, and closes his lips, and the fire, which cannot burn without air, goes out. The danger is in the fuel. The cause of most deaths among fire-eaters, in the few cases that have been studied, ______ the flames that the crowd is afraid of but the drops of oil that find their way into the lungs.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ is not
+- are not || Chủ ngữ là "The cause" (số ít), không phải "deaths", "cases" hay "flames".
+- not being || Câu sẽ không có động từ chính được chia.
+- have not been || "Have" đi với số nhiều, mà chủ ngữ là "The cause".
+E Bỏ các phần bổ nghĩa: "The cause... is not the flames... but the drops of oil".
+#FSS H
+P The ants that are sold with a glass box, so that children may watch them dig, are all workers. The law forbids the shop to send a queen. Without one, no eggs are laid, and the tunnels, which are beautiful by the end of the second week, ______ home to fewer and fewer ants until, after two or three months, the child is given a reason to ask a question.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ are
+- is || Chủ ngữ là "the tunnels" (số nhiều), không phải "the second week".
+- being || Câu sẽ không có động từ chính được chia.
+- were || Cả đoạn ở hiện tại ("are sold," "forbids," "is given").
+E Bỏ mệnh đề "which are beautiful...": "the tunnels are home to fewer and fewer ants".
+#FSS X
+P American high schools have sold class rings to their students since the nineteenth century. A ring is ordered in the spring, worn proudly in the fall, and by the following summer, more often than not, ______ A company in Texas that tries to send lost rings back to their owners has found them in lakes, in ovens, and in one case inside a fish.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ lost.
+- it is lost. || Chuỗi ba quá khứ phân từ "is ordered..., worn..., and... lost" bị hỏng nếu vế cuối thành cả câu.
+- to be lost. || Nguyên thể không song song với "ordered" và "worn".
+- losing it. || "Losing" ngược nghĩa (chiếc nhẫn không làm mất gì) và không song song.
+E "A ring is ordered in the spring, worn proudly in the fall, and by the following summer... lost": ba phân từ cùng dùng chung chữ "is".
+K Tìm chữ "is" duy nhất và ba thứ treo vào nó. "By the following summer, more often than not" chỉ là phần chen.
+#TRA H
+P The doors of theaters open outward because of a fire in Chicago in 1903, when people pressed so hard against doors that opened inward that nobody could pull them. The lesson was learned at the cost of six hundred lives. ______ one may still find, in old halls, an exit that has been locked to keep people from coming in without a ticket.
+Q Which choice completes the text with the most logical transition?
++ All the same,
+- As a result, || Ngược: khóa lối thoát không phải là kết quả của việc đã rút ra bài học.
+- To illustrate, || Cửa bị khóa là điều trái với bài học, không phải một ví dụ cho nó.
+- In addition, || Á quân: nghe như thêm một ý về cửa, nhưng ý ấy ngược với "the lesson was learned".
+E Bài học phải trả bằng sáu trăm mạng người; vậy mà vẫn còn lối ra bị khóa → "All the same".
+#TRA H
+P Two people with walkie-talkies cannot speak at the same moment. While one holds down the button, he can hear nothing, and the other can do nothing but listen. Each must therefore say "over" when he has finished. Married couples who have borrowed a pair for a journey in two cars sometimes report that they have never had such a good talk. ______ a fault in the machine turned out to be a lesson in manners.
+Q Which choice completes the text with the most logical transition?
++ For them, at least,
+- On the contrary, || Câu sau đồng ý với lời kể của các cặp vợ chồng, không phủ nhận nó.
+- Before that, || Không có việc nào xảy ra trước việc nào ở đây.
+- For example, || Á quân: câu trước đã là một trường hợp; câu sau rút ra ý nghĩa chứ không cho thêm ví dụ.
+E Câu sau rút kết luận nhưng chỉ cho nhóm vừa kể: với họ, nhược điểm của máy hóa ra lại hay → "For them, at least".
+#TRA X
+P The Christmas tree in the square is a present from a city in Norway, which sends one every year in thanks for help in a war that few people now remember. Each December the newspapers complain that it is thin. A plastic tree would be fuller. It would also last for twenty years, and the city would need to send it only once. ______ there would be no reason for anyone in the square to ask, when the next winter came, why a tree from Norway was standing there.
+Q Which choice completes the text with the most logical transition?
++ In that case, however,
+- Better still, || Á quân: hai câu trước kể cái lợi của cây nhựa, nhưng việc không ai hỏi nữa là cái MẤT.
+- In the meantime, || Không có hai việc xảy ra cùng lúc; đây là một tình huống giả định.
+- For the same reason, || Việc không ai hỏi không có chung lý do với việc cây nhựa bền.
+E Giả định "chỉ gửi một lần" kéo theo một cái giá: không còn dịp mỗi năm nhắc lại chuyện cũ → vừa nối giả định ("In that case"), vừa quay ngược ("however").
+K Xếp các câu vào hai cột lợi và hại. Câu cuối là câu đầu tiên rơi vào cột hại.
+#SYN H
+N Braces move teeth by pressing on them gently for many months.
+N Bone in front of a moving tooth is slowly broken down.
+N New bone is built up behind the tooth.
+N The new bone is soft at first and takes about a year to harden.
+N Patients are told to wear a retainer, a thin wire or plate, after the braces come off.
+N Many patients stop wearing it within a few weeks.
+Q The student wants to explain why a retainer is needed after the braces have been taken off. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The bone that is built up behind a moved tooth takes about a year to harden, and until then a retainer has to hold the tooth in place.
+- A retainer, which is a thin wire or plate, is given to patients after their braces come off, but many stop wearing it within a few weeks. || Á quân: tả cái hàm duy trì và thói quen bỏ dở, không nói vì sao cần nó.
+- Braces press gently on the teeth for many months, and as they do so the bone in front of each moving tooth is slowly broken down. || Giải thích niềng răng làm gì, chưa tới giai đoạn sau khi tháo.
+- Patients who have worn braces for many months are told to wear a thin wire or plate as well, which is known as a retainer. || Chỉ nhắc lại lời dặn mà không cho lý do.
+E Lý do: xương mới phía sau răng còn mềm khoảng một năm → phải có thứ giữ răng.
+#SYN X
+N Joan of Arc signed a paper in 1431 in which she promised to give up wearing men's clothes.
+N In her trial, she had refused many times to take the oath in the form that the judges wanted.
+N She could not read, and the paper was read aloud to her.
+N Witnesses later said that the paper read to her had about eight lines.
+N The paper that was kept in the record of the trial has nearly fifty lines.
+N The record was written by clerks who worked for her judges.
+Q The student wants to raise a doubt about whether Joan knew what she had signed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Joan could not read, and the paper that witnesses had heard read to her was about eight lines long, while the one in the record has nearly fifty.
+- Joan had refused many times to take the oath in the form that the judges wanted, and yet in 1431 she signed a paper of nearly fifty lines. || Á quân: gợi sự khó hiểu, nhưng không cho thấy bà không biết nội dung tờ giấy.
+- Joan signed a paper in which she promised to give up wearing men's clothes, and the clerks who recorded this worked for her judges. || Nghi ngờ người ghi chép, chưa nối tới việc bà có biết mình ký gì không.
+- Joan could not read, and so the paper in which she promised to give up wearing men's clothes was read aloud to her before she signed it. || Ngược: việc được đọc cho nghe làm người ta nghĩ là bà CÓ biết.
+E Không biết đọc + bản được đọc chỉ tám dòng + bản lưu gần năm mươi dòng → có thể bà đã ký một tờ khác với tờ bà nghe.
+K Nghi ngờ chỉ nảy ra khi đặt hai con số cạnh nhau: tám dòng nghe được và năm mươi dòng trong hồ sơ.

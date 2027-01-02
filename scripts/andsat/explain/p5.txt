@@ -1,0 +1,431 @@
+@p5.1 7ca4db
+S Nông dân chỉ có "a few hours to act".
+S Họ dời bò, chất bao cát, chuyển hạt giống: ba việc lớn làm dồn trong vài giờ.
+S "This ______ response" gọi tên cách phản ứng ấy: "rapid" (nhanh chóng).
+A Gradual = từ từ. Nước đang lên mà làm từ từ thì đã mất hết.
+B Reluctant = miễn cưỡng. Không ai chần chừ.
+C Costly = tốn kém. Bao cát và công sức cũng tốn, nhưng đoạn không nói tới tiền. Đáp án á quân.
+M This + danh từ gói lại các câu trước. Muốn biết tính từ nào hợp, hỏi: các câu trước nhấn điều gì? Ở đây là thời gian.
+
+@p5.2 01bd93
+S "So ______ THAT visitors may not touch it": vì thế nên cấm chạm.
+S Câu sau cho lý do: giấy "cracks at the slightest pressure".
+S Dễ hỏng: "fragile".
+A Confusing = khó hiểu. Khó đọc thì đâu cần cấm chạm.
+C Detailed = chi tiết. Bản đồ nhiều chi tiết không vì thế mà nứt.
+D Valuable = quý giá. Ngoài đời đồ quý cũng bị cấm chạm, nhưng lý do đoạn nêu là giấy nứt, mực nhòe. Đáp án á quân.
+M Chọn từ mà ĐOẠN chứng minh, không chọn từ chỉ đúng với hiểu biết của mình. Gạch câu giải thích rồi mới nhìn đáp án.
+
+@p5.3 e1f312
+S Chuỗi: rái cá ăn nhím biển, nhím biển ăn tảo bẹ.
+S Mất rái cá thì nhím biển "strip the seafloor bare", tảo hết sạch.
+S Còn rái cá thì tảo còn: "preserve" (giữ gìn).
+B Replace = thay thế. Rái cá không mọc lên thay tảo.
+C Shrink = làm nhỏ lại. Đó là việc của nhím biển. Đáp án á quân nếu lẫn hai con vật.
+D Observe = quan sát. Con vật ăn mồi, không đi quan sát rừng tảo.
+M Với chuỗi ba mắt xích, ghi mũi tên ra nháp: rái cá nhiều, nhím biển ít, tảo nhiều. Hai lần giảm thành một lần tăng.
+
+@p5.4 192488
+S Cô không bao giờ nói "add some salt".
+S Cô nói "FOUR GRAMS of salt" và "NINETY SECONDS": có con số rõ.
+S "Precise" (chính xác).
+A Brief = ngắn. Câu cô nói dài hơn câu cô tránh.
+B Surprising = gây ngạc nhiên. Học sinh phàn nàn chứ không ngạc nhiên. Đáp án á quân.
+D Vague = mơ hồ. Đó là kiểu "add some salt" mà cô không dùng.
+M Never said X; she said Y: Y cho nghĩa cần điền, X cho nghĩa trái lại. Coi chừng đáp án tả X.
+
+@p5.5 6b246d
+S Hoa chỉ nở "for only a week or two".
+S Khách phải vội "before they are gone".
+S "This ______ display": "brief" (ngắn ngủi).
+A Familiar = quen thuộc. Khách hằng năm có thể quen, mà đoạn nói về thời gian nở. Đáp án á quân.
+C Lasting = lâu dài. Ngược với một hai tuần.
+D Gradual = từ từ. Hoa tàn nhanh, không có gì diễn ra dần dần.
+M Ba manh mối cùng chỉ về thời gian ngắn: only a week or two, hurry, gone. SAT thường đặt nhiều manh mối cùng hướng để bạn kiểm lại.
+
+@p5.6 f1a2b6
+S "The twins look alike, BUT their characters...": but báo tính cách trái với vẻ ngoài.
+S Mai nói chuyện với mọi người, Linh ngồi đọc ở góc.
+S Khác nhau: "distinct".
+B Similar = giống nhau. Chữ but không cho phép. Đáp án á quân nếu chỉ nhìn chữ "alike".
+C Mysterious = bí ẩn. Tính hai chị em được tả rất rõ.
+D Steady = ổn định. Không đối lại với look alike.
+M Thấy but, tìm từ TRÁI với vế trước, rồi dùng câu ví dụ phía sau để xác nhận. Distinct còn có nghĩa rõ ràng, nhưng ở đây là khác biệt.
+
+@p5.7 24c2bb
+S Lúc đầu "few residents supported the plan".
+S "However, many CHANGED THEIR MINDS": từ không ủng hộ thành ủng hộ.
+S Hơn hai trăm người ghi tên trồng cây: "enthusiastic" (hào hứng).
+A Cautious = dè dặt. Người dè dặt chưa vội ghi tên. Đáp án á quân.
+B Doubtful = nghi ngờ. Đó là lúc trước khi đổi ý.
+D Confused = bối rối. Xem mô hình xong họ hiểu rõ hơn.
+M Đoạn có trước và sau: xác định chỗ trống ở phía nào của chữ however. Câu cuối bằng con số thường là bằng chứng mạnh nhất.
+
+@p5.8 1241e1
+S Dơi nghe "the ECHOES", tức là tiếng vọng.
+S Muốn có tiếng vọng thì phải phát ra âm trước.
+S "Emit" (phát ra).
+A Ignore = phớt lờ. Dơi sống nhờ những âm này.
+B Avoid = tránh. Tránh âm thanh thì không có gì vọng lại.
+C Muffle = làm nhỏ tiếng. Cũng là một việc làm với âm thanh, nhưng tiếng nhỏ thì khó vọng. Đáp án á quân.
+M Đọc tiếp sau chữ and: "and listen for the echoes" cho biết việc trước nó phải tạo ra tiếng vọng. E- hoặc ex- = ra ngoài, như emit, export.
+
+@p5.9 5ec7d7
+S "The change was small, BUT its effect was ______": trái với nhỏ.
+S App từ mười giây thành mở ngay.
+S Đáng kể: "considerable".
+B Harmful = có hại. Người dùng hết phải chờ, vậy là có lợi.
+C Temporary = tạm thời. Không có chữ nào nói app chậm lại.
+D Unclear = không rõ. Kết quả thấy ngay. Đáp án á quân vì cũng đứng được sau but.
+M Small, but...: cặp thường gặp là nhỏ và lớn. Considerable = lớn, đáng kể, đừng nhầm với considerate (chu đáo).
+
+@p5.10 59a31b
+S Thư qua hẻm núi mất "three days".
+S Bạn bè nhìn thấy nhau mà mỗi năm gặp một hai lần.
+S Gần như bị cắt rời: "isolated from each other".
+A Protected = được bảo vệ. Không làng nào đe dọa làng nào.
+B Distinguished = được phân biệt. Đi được với from, nhưng đoạn không so hai làng khác nhau ra sao. Đáp án á quân.
+D Hidden = bị che khuất. "Within sight of one another" nói họ VẪN nhìn thấy nhau.
+M Cả bốn từ đều đi với from, nên phải dựa vào nghĩa. Câu đầu có before the bridge was built: có cầu thì hết bị gì? Hết bị cô lập.
+
+@p5.11 8d0aa5
+S Lá rộng và mỏng hợp với bóng râm. "In full sun, HOWEVER, such leaves lose water quickly."
+S Cây ngã, nắng đổ xuống: cây mất nước nhanh.
+S Kết quả: "wither" (héo).
+A Blossom = nở hoa. Nhiều cây gặp nắng thì nở, nhưng cây này đang mất nước. Đáp án á quân.
+B Spread = lan rộng. Mất nước thì không mọc lan.
+C Compete = cạnh tranh. Không phải hậu quả của việc mất nước.
+M Therefore buộc bạn dùng câu NGAY TRƯỚC: mất nước nhanh, VÌ VẬY cây héo. Đừng dùng hiểu biết chung rằng cây thích nắng.
+
+@p5.12 015344
+S Mỗi tin cần "at least TWO INDEPENDENT SOURCES".
+S Nghe từ một người thì phải gọi điện tiếp, dù người ấy đáng tin.
+S Tin phải được xác nhận: "corroborated".
+A Anticipated = được đoán trước. Nguồn tin không cần đoán trước điều gì.
+C Simplified = được đơn giản hóa. Đó là việc của người viết, không phải của hai nguồn. Đáp án á quân.
+D Concealed = bị che giấu. Báo muốn đăng, không muốn giấu.
+M Corroborate = xác nhận bằng bằng chứng độc lập, gần nghĩa với confirm. Câu hỏi về nghiên cứu, tòa án, báo chí rất hay dùng từ này.
+
+@p5.13 b3b3d4
+S Trước kia tiếng đàn bị chê là lạnh. Mười năm sau mới ấm dần.
+S "Natural style was, IN FACT, DELIBERATELY ______": tưởng tự nhiên mà là cố ý.
+S Sổ ghi các đoạn bà tập cho mục đích ấy: "cultivated" (rèn mà có).
+B Criticized = bị chê. Cái bị chê là tiếng đàn cũ, mà đây là cái được khen.
+C Inherited = thừa hưởng. Hợp với "natural", nên trái với "in fact, deliberately". Đáp án á quân.
+D Overlooked = bị bỏ sót. Giới phê bình đang nói tới nó.
+M In fact lật lại ấn tượng ban đầu. Cultivate = trồng trọt, nghĩa bóng là vun đắp một kỹ năng hay phong cách.
+
+@p5.14 24c877
+S Tiền xu xếp chồng gọn, phân theo cỡ, trong hũ kín: có người cất cẩn thận.
+S Câu cuối: người ấy định quay lại lấy.
+S Vậy chuyện đánh rơi là "unlikely" (khó có khả năng).
+A Irrelevant = không liên quan. Cách cất giấu liên quan trực tiếp tới câu hỏi rơi hay giấu.
+B Apparent = rõ ràng. Nếu rơi thì đã vương vãi. Ngược chiều. Đáp án á quân.
+C Unfortunate = đáng tiếc. Câu cân nhắc khả năng, không than tiếc.
+M "Makes it ______ that...": bằng chứng làm điều sau that dễ tin hay khó tin hơn? Chỉ cần quyết định chiều là loại được gần hết.
+
+@p5.15 89c365
+S Hoa hướng dương "do NOT simply shade one another", không chỉ che nắng nhau.
+S Cây nghiêng trái, cây kế nghiêng phải: cây nào cũng có chỗ đón nắng.
+S Cách xếp ấy làm ánh sáng nhiều nhất: "maximizes".
+A Imitates = bắt chước. Cách xếp cây không bắt chước ánh sáng.
+C Filters = lọc. Lá có thể lọc bớt nắng, nhưng nghiêng ra là để nhận thêm. Đáp án á quân.
+D Delays = làm chậm. Nắng không tới muộn vì cây nghiêng.
+M Hỏi mục đích: nghiêng ra hai phía thì cây ĐƯỢC gì? Động từ cần điền phải cho kết quả có lợi.
+
+@p5.16 910626
+S Người ta tả hiệp ước là "the work of a SINGLE brilliant diplomat".
+S "HOWEVER": thư từ cho thấy "DOZENS of clerks, translators, and advisers".
+S Của nhiều người: "collective" (tập thể).
+A Controversial = gây tranh cãi. Không ai phản đối hiệp ước.
+B Temporary = tạm thời. Không có gì về thời hạn.
+D Personal = của cá nhân. Đó là quan niệm vừa bị bác. Đáp án á quân.
+M Single và dozens là cặp đối. Sau however, từ cần điền thuộc về phía dozens. Câu cuối (người viết không có tên) củng cố thêm.
+
+@p5.17 8798df
+S "BOTH the birds and the people gain from it."
+S Câu cuối: một mình thì bên nào cũng khó.
+S Có lợi cho cả hai: "mutually beneficial".
+A Secretly = bí mật. Hai bên hợp tác công khai.
+B Formerly = trước kia. Câu dùng hiện tại: lead, eat, gain.
+D Rarely = hiếm khi. Trái với việc cả hai đều được lợi.
+M Because both...: từ cần điền gần như dịch lại chữ both. Mutually beneficial = đôi bên cùng có lợi, cụm cố định nên thuộc.
+
+@p5.18 c02f54
+S Bà viết nhanh, rồi mất nhiều tháng làm gì đó với trang viết.
+S "CUTTING a sentence here, MOVING a paragraph there": đang sửa cho gọn.
+S "Refining" (trau chuốt).
+A Defending = bảo vệ. Không ai chê bản thảo.
+B Memorizing = học thuộc. Cắt câu không phải để thuộc.
+C Publishing = xuất bản. Sửa xong mới đăng. Đáp án á quân vì là bước kế tiếp của việc viết.
+M Các V-ing sau dấu phẩy (cutting, moving) là ví dụ của từ cần điền. Refine = làm cho tinh hơn.
+
+@p5.19 b7480d
+S "ALTHOUGH glass SEEMS to be the very picture of stillness": trông thì yên.
+S Nguyên tử lại xếp lộn xộn như chất lỏng. Vẻ ngoài khác bên trong.
+S "Deceptive" (đánh lừa).
+A Permanent = vĩnh viễn. Đoạn không hỏi thủy tinh tồn tại bao lâu. Đáp án á quân.
+C Attractive = đẹp mắt. Sắp xếp nguyên tử không làm nó đẹp hơn.
+D Reassuring = làm yên lòng. Không ai lo lắng.
+M Seems, appears, looks like... rồi chữ although: bề ngoài đánh lừa. Từ hay gặp: deceptive, misleading, illusory.
+
+@p5.20 2dd5b2
+S Trước thập niên 1990, "FEW people had read" thơ bà.
+S Có bản dịch, thơ được trích khắp nơi.
+S Kéo bà ra khỏi chỗ vô danh: "rescued her from obscurity".
+B Distracted = làm xao lãng. Bản dịch không làm bà mất tập trung.
+C Distinguished = phân biệt. Cũng đi với from và nghe trang trọng, nhưng không diễn tả sự thay đổi từ vô danh sang nổi tiếng. Đáp án á quân.
+D Discouraged = làm nản lòng. Trái với kết quả tốt đẹp.
+M In short = tóm lại: câu này gói ý trên. Obscurity = sự vô danh. Ra khỏi chỗ xấu thì dùng rescue, save, free.
+
+@p5.21 27afe6
+S "Thorough, BUT it is HARDLY ______ reading": đủ nhưng thiếu một điểm.
+S Ba trăm trang bảng, một ảnh ống nước, chính người viết cũng chưa đọc hết. Chán.
+S Hardly = hầu như không, nên cần từ trái với chán: "gripping" (cuốn hút).
+A Technical = kỹ thuật. Nó đúng là kỹ thuật, nên "hardly technical" sai.
+B Lengthy = dài. Ba trăm trang mà bảo không dài thì sai.
+C Accurate = chính xác. Đi được sau thorough but, nhưng không câu nào nói số liệu sai. Đáp án á quân.
+M Hardly, scarcely, barely là phủ định ngầm. Ghép thử cả cụm với chữ không: không cuốn hút.
+
+@p5.22 99b508
+S Đuôi rời ra vẫn ngoe nguẩy vài phút.
+S "WHILE the predator is ______ by the movement, the lizard slips away": nó đang mải nhìn.
+S "Preoccupied" (bị hút hết chú ý).
+B Satisfied = hài lòng. Nó có thể ăn cái đuôi, nhưng câu nói "by the MOVEMENT", không phải bằng miếng ăn. Đáp án á quân.
+C Identified = bị nhận dạng. Chuyển động không nhận ra con thú.
+D Injured = bị thương. Cái đuôi không làm đau ai.
+M Đọc cả cụm by + danh từ sau chỗ trống: cái gì gây ra? Chuyển động gây ra sự chú ý.
+
+@p5.23 3b237c
+S Thẩm phán KHÔNG nghi ông nói dối.
+S Nhưng ông nhìn xe ban đêm, từ xa, không đeo kính.
+S "Sincere but not ______": thật lòng mà chưa chắc đúng, "reliable" (đáng tin cậy).
+A Relevant = có liên quan. Lời khai về chiếc xe vẫn liên quan.
+B Truthful = thành thật. Gần trùng với sincere, nên "sincere but not truthful" tự mâu thuẫn. Đáp án á quân.
+D Emotional = giàu cảm xúc. Không có gì nói về cảm xúc.
+M X but not Y: Y phải khác X. Người thành thật vẫn có thể nhìn nhầm. SAT thích phân biệt thật lòng và chính xác.
+
+@p5.24 7304fd
+S Giả định: lốp nhám luôn bám hơn.
+S Sau hai chấm: lốp TRƠN "held on longest".
+S Kết quả trái với giả định: "contradicted".
+A Inspired = gợi ra. Giả định có từ nhiều năm trước thử nghiệm.
+C Repeated = lặp lại. Thử nghiệm không nói lại điều cũ.
+D Softened = làm nhẹ bớt. Trên đường khô thì trái hẳn, không phải nhẹ bớt. Đáp án á quân.
+M For years, people assumed... rồi tests, studies, records: câu sau thường lật lại. Từ hay gặp: contradicted, challenged, undermined.
+
+@p5.25 cc0ecd
+S Người lạ không hiểu đồ trong tiệm xếp theo lối nào.
+S "HE HIMSELF could ______ any item IN SECONDS": trái với người lạ.
+S Tìm ra: "locate".
+A Misplace = để lạc. Tiệm lộn xộn nên dễ nghĩ vậy, nhưng câu đang khen ông. Đáp án á quân.
+C Repair = sửa. Không món nào hỏng.
+D Describe = mô tả. Người lạ gặp khó vì không TÌM được, không phải vì không tả được.
+M Chữ himself nhấn sự đối lập giữa ông và khách. Khách không làm được gì thì ông làm được điều đó.
+
+@p5.26 bd2caf
+S Cô nhớ ngôi nhà "grand" (lớn), mà nó "small and square".
+S "NOTHING had been altered": nhà không đổi.
+S Chính trí nhớ đã làm nó to ra: "enlarged".
+B Destroyed = phá hủy. Nhà vẫn đứng trước mặt.
+C Forgotten = quên. Cô nhớ, chỉ là nhớ sai cỡ. Đáp án á quân.
+D Preserved = giữ nguyên. Giữ nguyên thì cô đã không ngỡ ngàng.
+M It was X that...: câu chẻ chỉ ra thủ phạm. Nhà không đổi thì ký ức đã đổi, và đổi theo chiều lớn hơn.
+
+@p5.27 8f0f83
+S Cỏ dại là cây mọc "where people do not WANT it".
+S Hoa hồng trong ruộng lúa là cỏ dại, bồ công anh trồng để ăn thì không.
+S Tùy con người muốn hay không: "preference" (ý thích).
+A Cooperation = hợp tác. Không ai hợp tác với ai.
+B History = lịch sử. Không có chuyện theo thời gian. Đáp án á quân.
+C Ignorance = thiếu hiểu biết. Người ta biết rõ cây gì, chỉ là không muốn nó ở đó.
+M In other words = nói lại câu trước. Tìm động từ chính của câu trước (want), rồi chọn danh từ cùng nghĩa (preference).
+
+@p5.28 d84a7f
+S Bà chống trang trí "that served no PURPOSE".
+S Tay vịn cong tưởng "mere decoration", mà dẫn nước mưa khỏi bậc thang.
+S Có công dụng: "functional".
+A Accidental = tình cờ. Bà tính trước cả.
+B Fashionable = hợp mốt. Dẫn nước không dính tới mốt.
+D Elegant = thanh lịch. Hợp với tay vịn cong, nhưng vậy vẫn là trang trí. Đáp án á quân.
+M "Which visitors took for MERE decoration" báo khách nhầm. Trái với chỉ để đẹp là có ích. Dấu hai chấm cho ví dụ.
+
+@p5.29 f6ff2e
+S Tro núi lửa có thể là "a GIFT to farmers".
+S Nó nhả chất khoáng, nhờ vậy "crops often grow well".
+S Làm đất màu mỡ: "enrich".
+A Dissolve = hòa tan. Tro tan ra chứ không làm đất tan. Đáp án á quân vì có chữ "breaks down".
+B Bury = chôn vùi. Đó là tác hại lúc mới phun.
+C Resemble = giống với. Giống đất không làm cây tốt.
+M "Which is why crops grow well" là kết quả. Đi ngược lại: cây tốt vì đất được gì? En- + rich = làm cho giàu.
+
+@p5.30 3bdc33
+S Người viết tiểu sử coi những năm ở tỉnh là một quãng gián đoạn đáng tiếc.
+S "YET the manuscripts... crowded with folk melodies" sau này có trong các tác phẩm lớn. Quãng ấy rất màu mỡ.
+S "Anything but ______" = hoàn toàn không. Không hề cằn cỗi: "barren".
+A Formative = góp phần hình thành. Đúng là vậy, nên "anything but formative" thành nói ngược. Đáp án á quân.
+C Brief = ngắn. Không nói bà ở đó bao lâu.
+D Voluntary = tự nguyện. Chữ exile gợi bị ép, nhưng bản thảo không chứng minh điều ấy.
+M Anything but X = không phải X. Nothing but X = chỉ toàn X. Từ tả ĐÚNG tình hình lại là bẫy khi có anything but.
+
+@p5.31 299f79
+S Hai lý thuyết thường được coi là đối thủ, BUT nhà vật lý thấy khác.
+S Cả hai "made EXACTLY THE SAME predictions". Chọn bên nào chỉ là sở thích.
+S Cuộc đấu không có thật: "illusory".
+B Lopsided = nghiêng hẳn một bên. Dự đoán y như nhau thì không bên nào hơn.
+C Momentous = trọng đại. Đồng nghiệp bà nghĩ vậy (dựng cả sự nghiệp), còn bà thì không. Đáp án á quân.
+D Productive = có ích. Chọn bên chẳng phát hiện được gì.
+M Regarded the contest as: đây là ý của BÀ, không phải của đồng nghiệp. Luôn hỏi chỗ trống là quan điểm của ai.
+
+@p5.32 69fd65
+S Người ta đoán các làng sẽ SỤP ĐỔ.
+S Thực tế: mỗi năm vài nhà đi, trường đóng, rồi chợ. "NO SINGLE season ever seemed disastrous".
+S Hại ngấm dần, khó thấy: "insidious".
+A Dramatic = dữ dội. Đó là dự đoán, không phải thực tế.
+B Localized = chỉ ở một chỗ. Trường, chợ, gia đình đều dính. Đáp án á quân.
+D Avoidable = tránh được. Không ai bàn cách tránh.
+M Câu cuối nói bằng hình ảnh: tìm một SỰ KIỆN mà cái làng chịu lại là một THÓI QUEN. Insidious = âm thầm mà tai hại.
+
+@p5.33 6bdeaa
+S Bà "CLAIMS to despise nostalgia, BUT": thực tế ngược lại.
+S Nhắc điện thoại là nhớ ống nghe cũ, nhắc tàu là nhớ mùi than.
+S Trang viết thấm đầy hoài niệm: "suffused with".
+B Unfamiliar with = không quen. Bà hoài niệm liên tục.
+C Impatient with = khó chịu với. Hợp với lời bà TỰ NHẬN, không hợp với trang viết. Đáp án á quân.
+D Incompatible with = không hợp với. Hai ví dụ cho thấy hòa hợp quá mức.
+M Claims to... but...: lời nói một đằng, việc làm một nẻo. Từ cần điền đi theo VIỆC LÀM. Suffuse = lan khắp, thấm đẫm.
+
+@p5.34 31b726
+S Tu viện nhận đất từ vua, nên khen vua là chuyện dễ hiểu.
+S Lời CHÊ thì nặng ký, vì bỏ chúng đi mới có lợi cho tác giả.
+S "Every ______ to leave them out": mọi lý do để bỏ, "incentive" (động cơ).
+A Obligation = nghĩa vụ. Không có lệnh nào buộc họ bỏ. Đáp án á quân.
+B Hesitation = ngần ngại. Nếu họ ngại bỏ thì lời chê còn lại chẳng có gì lạ.
+D Failure = thất bại. "Every failure to leave them out" không thành nghĩa.
+M Lập luận hay gặp: lời nói TRÁI với lợi ích của người nói thì đáng tin. Have every incentive to = có đủ lý do để làm.
+
+@p5.35 b5ca29
+S Bài nói được khen cân bằng, "BUT the balance was largely ______".
+S Thời gian chia đều, mà một bên được nói bằng lời người giỏi nhất, bên kia bằng lời người dở nhất.
+S Cân bằng bề ngoài: "superficial".
+A Commendable = đáng khen. Người ta đã khen, còn đoạn thì lật lại.
+B Unintentional = vô tình. Đoạn không cho biết bà có cố ý hay không. Đáp án á quân.
+C Excessive = quá mức. Lỗi là cân bằng giả, không phải cân bằng quá tay.
+M Equal time... YET...: số đo thì đều, chất thì lệch. Superficial = chỉ ở bề mặt (super- = trên, -fici- = mặt).
+
+@p5.36 ca2fb5
+S Người ta từng nghĩ rừng tiến tới một trạng thái CỐ ĐỊNH.
+S Cháy, bão, côn trùng tới quá thường nên không có gì kéo dài.
+S "What looks like permanence is MERELY a ______ BETWEEN disturbances": quãng nghỉ, "respite".
+A Collision = va chạm. Không thể trông giống sự vĩnh viễn.
+C Distinction = sự phân biệt. Cũng đi với between, nhưng ở đây between chỉ khoảng thời gian. Đáp án á quân.
+D Barrier = rào cản. Lúc yên không chặn được trận cháy sau.
+M Looks like X, is merely Y: Y là bản yếu hơn của X. Vĩnh viễn rút lại còn một lúc tạm yên.
+
+@p5.37 afe3e4
+S Một bức tường bị gọi là pháo đài, rồi đền thờ, hóa ra để chặn DÊ.
+S Nay phải hai mùa đào không bác được thì mới công bố.
+S Họ đã học cách dè chừng: "wary of".
+A Capable of = có khả năng. Không hợp với bài học từ hai lần sai.
+B Supportive of = ủng hộ. Họ đang hãm các giả thuyết lại.
+C Ignorant of = không biết. Họ biết rõ, chỉ là không vội tin. Đáp án á quân.
+M "Have LEARNED to be": bài học rút từ lần sai. Tidy explanations = lời giải thích gọn ghẽ quá, chữ tidy ở đây hơi mỉa.
+
+@p5.38 eec94c
+S Người nay thấy lời khen vua quá đà, "BUT such language was ______ at court".
+S Chỉ khen vua sáng suốt đã là XÚC PHẠM. Ai cũng phải khen như thế.
+S Theo lệ thường: "conventional".
+B Persuasive = thuyết phục. Không bàn vua có tin hay không.
+C Forbidden = bị cấm. Ngược lại, thiếu lời khen mới có lỗi.
+D Insincere = không thật lòng. Nghe hợp với nịnh, nhưng đoạn nói ông KHÔNG nịnh, chỉ giữ phép. Đáp án á quân.
+M Ví dụ cuối, "yours sincerely", là chìa khóa: ai cũng viết, chẳng ai bảo là giả dối. Đó là quy ước.
+
+@p5.39 1b796b
+S Luật: mỗi mẫu dán nhãn HAI lần. Người mới nghĩ gì?
+S "THEN a freezer failed..., only the second set" cứu sáu năm công sức. Sự cố làm họ đổi ý.
+S Lúc đầu họ cho là thừa: "excessive".
+A Ambiguous = mơ hồ. Luật nói rõ hai lần.
+C Lenient = dễ dãi. Dán hai lần là nghiêm.
+D Ingenious = tài tình. Đó là điều họ nghĩ SAU sự cố. Đáp án á quân.
+M "Struck newcomers as" là ấn tượng BAN ĐẦU. Chữ then đánh dấu chỗ đổi, nên từ cần điền trái với bài học về sau.
+
+@p5.40 3762e6
+S Arber "took NOTHING on trust", tự cắt mẫu, tự vẽ.
+S "WHERE other writers... were content to ______ the diagrams of their predecessors, she...": người khác thì ngược lại.
+S Họ chép lại hình cũ: "reproduce".
+A Challenge = nghi ngờ. Đó là việc của bà. Đáp án á quân.
+B Discard = vứt bỏ. Vứt thì không còn "inherited pictures" để bà thấy sai.
+D Commission = đặt làm. Hình của người đi trước thì đã có sẵn.
+M Where ở đầu câu có thể nghĩa là trong khi, báo đối lập. Content to = bằng lòng với việc dễ. Ghép lại: người khác thì chép, bà thì tự vẽ.
+
+@p5.41 af1cac
+S Phe chê: bà không có niềm tin, chỉ biết tính toán.
+S Phe bênh: ĐÚNG là bà đếm phiếu, nhờ vậy luật mới được thông qua.
+S Họ không cãi lời chê, mà nhìn nó theo cách khác: "did not DISPUTE... so much as reframe".
+A Comprehend = hiểu. Họ hiểu rất rõ.
+B Repeat = lặp lại. Họ có nhắc ý ấy theo một nghĩa, nhưng người bênh thì điều đáng nói là có bác hay không. Đáp án á quân.
+D Originate = khởi xướng. Lời chê là của phe kia.
+M Not X so much as Y = không hẳn X mà là Y. X là phản ứng ta CHỜ ở người bênh vực: cãi lại. Reframe = đặt vào khung nhìn khác.
+
+@p5.42 f8de90
+S Ban đầu người ta bảo ngôn ngữ này "simple", vì ít từ trừu tượng.
+S Sau mới thấy động từ đổi dạng theo việc thấy, nghe kể hay suy ra. Rất tinh vi.
+S Kết luận đầu đưa ra quá sớm: "hasty".
+A Charitable = rộng lượng. Chê là đơn giản thì không rộng lượng.
+B Scholarly = uyên bác. Họ chưa xem động từ mà đã kết luận.
+C Influential = có ảnh hưởng. Động từ phức tạp chứng minh nó SAI, không chứng minh nó nổi tiếng. Đáp án á quân.
+M "Later study... REVEALED how ______ that judgment had been": nghiên cứu sau phơi ra chỗ yếu của nhận định trước. Hỏi: yếu ở đâu? Ở chỗ chưa xem hết.
+
+@p5.43 ee5984
+S "He never gave a coin WITHOUT A WITNESS."
+S "Like a man singing with ONE EYE ON THE AUDIENCE."
+S Lòng tốt như diễn cho người xem: "theatrical".
+B Grudging = miễn cưỡng. Ông cho rất sẵn lòng. Đáp án á quân vì cũng chê sự rộng rãi.
+C Spontaneous = tự phát. Ông canh lúc có người.
+D Anonymous = ẩn danh. Ngược hẳn: ông muốn ai cũng biết.
+M Phép so sánh ngay sau chỗ trống chính là định nghĩa. Chi tiết cuối (để cửa MỞ) cho thấy ông vẫn cần khán giả.
+
+@p5.44 1fa214
+S Đây là nghĩa cổ. Nhìn lời giải thích đi kèm.
+S "Would not let a MISSING FARTHING pass": thiếu một xu cũng không bỏ qua.
+S Tỉ mỉ, chính xác: "exact".
+A Người generous (rộng rãi) sẽ bỏ qua một xu. Trái nghĩa.
+C Skilled = giỏi. Thư ký chắc cũng giỏi, nhưng ví dụ nói về việc không sót một xu. Đáp án á quân.
+D Pleasant = dễ chịu. Nghĩa quen nhất của nice, và là bẫy.
+M Từ quen trong văn cũ: bỏ nghĩa quen đi, thay từng đáp án vào. Nice nghĩa chính xác còn sót trong cụm a nice distinction (sự phân biệt tinh tế).
+
+@p5.45 911e96
+S Người hoa tiêu không la. Ông "merely ADDRESSED HIMSELF TO the wheel".
+S So sánh: "as another man might SIT DOWN TO HIS DINNER", bắt tay vào một việc quen.
+S "Applied (himself to)" = chuyên chú vào.
+A Complained = than phiền. Ông là người ít lời.
+B Introduced = giới thiệu. Chẳng ai tự giới thiệu với bánh lái.
+C Mailed = gửi thư. Nghĩa quen của address trên phong bì. Đáp án á quân.
+M Address oneself to = apply oneself to = tập trung vào việc gì. Thay cả cụm, không thay riêng một chữ.
+
+@p5.46 8204c1
+S Thầy thuốc "were not wrong to ENTERTAIN the idea".
+S Ý ấy chưa đúng hẳn (thủ phạm là muỗi), nhưng là "a reasonable suspicion".
+S Họ cân nhắc nó: "consider".
+A Prove = chứng minh. Ý sai thì không chứng minh được.
+B Welcome = chào đón. Entertain guests là tiếp khách, nên từ này kéo mắt. Đáp án á quân.
+D Amuse = giải trí. Không ai làm một ý tưởng vui.
+M Entertain an idea, a doubt, a hope = nuôi trong đầu, xem xét. Nhìn tân ngữ: là ý tưởng hay là người?
+
+@p5.47 8a0846
+S Chỉ còn "TWO walls and a doorway". Phần còn lại phải nghĩ ra.
+S Họ dựa vào "similar buildings elsewhere". Việc này gọi là "a conjecture" (phỏng đoán).
+S Suy ra từ cái đã biết: "extrapolate".
+A Salvage = cứu vớt. Phần kia đã mất, không còn gì để cứu. Đáp án á quân vì hay đi với đống đổ nát.
+C Distinguish = phân biệt. Không dựng lại được phần đã mất.
+D Conceal = che giấu. Giấu thì giống giả mạo, mà đoạn nói không phải giả mạo.
+M Extrapolate = từ dữ liệu có sẵn suy ra ngoài phạm vi ấy. Từ này hay gặp cả trong bài khoa học lẫn bài toán về đồ thị.
+
+@p5.48 9555a8
+S Bản tứ tấu "is NOT... a farewell": phác thảo có từ nhiều năm trước, thư chỉ nói về đơn đặt kế tiếp.
+S Vậy vẻ từ biệt người nghe cảm thấy từ đâu ra? Từ "our knowledge of what came after".
+S Chính ta thêm nó vào: "supplied".
+B Obscured = che khuất. Nếu bị che thì ta đã không nghe thấy. Đáp án á quân.
+C Predicted = đoán trước. Hiểu biết này tới SAU bản nhạc.
+D Dispelled = xua tan. Người nghe vẫn đang cảm thấy nó.
+M Khi một cảm giác không có trong tác phẩm mà người nghe vẫn thấy, nó do người nghe mang tới. Supply ở đây = thêm vào, bù vào chỗ không có.

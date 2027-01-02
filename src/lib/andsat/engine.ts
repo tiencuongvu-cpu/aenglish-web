@@ -32,7 +32,7 @@ type Engine = {
 };
 type Long = { k: string; sec: "R" | "M"; t: string; min: number; ids: string[] };
 type Advice = { to: "n" | "a" | "x" | "mock"; t: string; d: string; href: string; b: string };
-type Content = { advise(r: { kind: string; ok: number; n: number; total: number | null }): Advice; SKILLS: Record<string, [sec: "R" | "M", domain: string, name: string, note: string]>; CAUSES: string[]; COURSE: { weeks: Week[] }; COURSE15: { weeks: Week[] }; COURSE10: { weeks: Week[] } };
+type Content = { advise(r: { kind: string; ok: number; n: number; total: number | null }): Advice; SKILLS: Record<string, [sec: "R" | "M", domain: string, name: string, note: string]>; CAUSES: string[]; COURSE: { intro: string; gate: string[]; method: [string, string][]; weeks: Week[] }; COURSE15: { intro: string; gate: string[]; method: [string, string][]; weeks: Week[] }; COURSE10: { intro: string; gate: string[]; method: [string, string][]; weeks: Week[] } };
 
 const pickDefault = <T,>(m: unknown) => ((m as { default?: T }).default ?? m) as T;
 export const Eng = pickDefault<Engine>(engineFile);

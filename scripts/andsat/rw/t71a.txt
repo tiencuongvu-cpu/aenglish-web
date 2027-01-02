@@ -1,0 +1,233 @@
+#WIC E
+P The camera that decides a close race does not photograph the whole track. It looks at the finish line and at nothing else, and it takes thousands of thin pictures a second. Two runners may cross the line so close together that the crowd sees no difference. The camera can nearly always say which of them was ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ first
+- tired || Máy ảnh chỉ nhìn vạch đích, không đo được ai mệt hơn ai.
+- angry || Không có chi tiết nào về tâm trạng của hai vận động viên.
+- older || Tuổi của người chạy không liên quan tới ảnh chụp vạch đích.
+E Hai người về sát nhau tới mức mắt thường không phân biệt được; máy "decides a close race" → cho biết ai về trước → "first".
+#WIC E
+P In towns where the winters are long, tall orange sticks are set along both sides of the road in October. They look foolish standing there in the sunshine. By January the snow has covered the road, the ditch, and the fields alike, and the driver of the snowplow could not otherwise tell where the road ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ ends
+- freezes || Cả vùng đều lạnh; cọc cắm hai bên để báo mép đường, không báo chỗ đóng băng.
+- leads || Cọc ở hai bên đường cho biết bề rộng, còn người lái vẫn biết đường đi tới đâu.
+- melts || Đang giữa tháng Giêng, tuyết phủ kín; đoạn không nói gì về tan chảy.
+E Tuyết phủ đường, mương và ruộng "alike" → không thấy mép đường; cọc hai bên chỉ chỗ con đường hết → "ends".
+#WIC M
+P When telephone answering machines first came into people's homes, many callers hung up as soon as they heard the tone. They had been ready to talk with a friend. Now they were asked to make a short speech, alone, to a machine that would keep every word. Nothing in ordinary conversation had ______ them for it.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ prepared
+- forgiven || Người gọi không làm điều gì sai để cần ai tha thứ.
+- replaced || Cái máy thay người bạn nghe máy, còn cuộc trò chuyện không thay người gọi.
+- thanked || Không ai cảm ơn người gọi; đoạn nói về việc họ bị bất ngờ.
+E Họ sẵn sàng nói chuyện với bạn, lại phải "make a short speech, alone" → chuyện trò thường ngày chưa hề giúp họ quen với việc đó → "prepared".
+#WIC M
+P Soccer's offside rule is hard to explain and easy to defend. Suppose that it did not exist. Each team would leave its tallest player standing beside the other team's goal for the whole match, and everyone else would kick the ball to him over the heads of the rest. The rule makes that plan ______, and so the ball has to be carried up the field.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ useless
+- necessary || Ngược: luật việt vị làm cho kế hoạch đứng chờ không dùng được nữa.
+- popular || Á quân: không có luật thì ai cũng làm thế; nhưng có luật rồi thì bóng phải được dẫn lên sân.
+- mysterious || Kế hoạch ấy rất dễ hiểu; thứ khó giải thích là luật việt vị.
+E Nhờ luật, "the ball has to be carried up the field", tức là cách đứng chờ cạnh khung thành không còn ăn thua → "useless".
+#WIC H
+P Novels that came out in weekly parts had to end each part in such a way that readers would buy the next. The hero was left hanging from a rock by his fingers. The trick soon had its price, for readers who have seen a man rescued on fifty Saturdays do not worry about him on the fifty-first. A writer who wanted to frighten them now had to let somebody ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ fall
+- escape || Ngược: năm mươi lần được cứu chính là lý do độc giả hết lo.
+- climb || Á quân: hợp với hình ảnh vách đá, nhưng leo lên được thì cũng là thoát nạn như mọi lần.
+- wait || Tuần nào nhân vật cũng bị bỏ lửng chờ cứu; chờ thêm thì không ai sợ.
+E Độc giả không còn lo vì nhân vật luôn được cứu → muốn họ sợ thì phải có người không được cứu, tức là rơi thật → "fall".
+#TSP M
+P The following text is from Arnold Bennett's 1908 novel The Old Wives' Tale. Those two girls, Constance and Sophia Baines, paid no heed to the manifold interest of their situation, of which, indeed, they had never been conscious. They were, for example, established almost precisely on the fifty-third parallel of latitude.
+Q Which choice best states the main purpose of the text?
++ To introduce two characters by noting, with some humor, a thing about their position that they have never noticed
+- To show that two sisters have been taught so little that they are ashamed to speak about geography || Hai cô không để ý tới vị trí của mình; đoạn không nói họ xấu hổ hay học kém.
+- To describe the house in which two girls live so that a reader could find it on a map || Chỉ có một vĩ tuyến, không có ngôi nhà nào được tả.
+- To explain why two girls have decided to leave the place where they were born || Không có quyết định ra đi nào trong đoạn.
+E Hai cô "paid no heed" tới điều thú vị ở chỗ mình sống; ví dụ đưa ra là nằm gần đúng vĩ tuyến 53, một điều chẳng ai sống ở đó bận tâm → giọng hóm hỉnh.
+#TSP M
+P My new coffee machine came with a book of ninety-six pages in eleven languages. The first six pages warn me against putting the machine in the bath. **On page seven there is a drawing of a hand pressing a button, without a word of explanation.** I have owned the machine for two years, and that drawing is the only part of the book that I have ever used.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It points out the one useful thing in a book that is otherwise of little help to the writer.
+- It gives an example of the warnings that take up most of the book that came with the machine. || Lời cảnh báo nằm ở sáu trang đầu; trang bảy là hình vẽ cách bấm nút.
+- It shows that the people who made the machine had forgotten to translate a part of the book. || Hình vẽ không cần chữ; không ai quên dịch.
+- It explains how the writer came to break the machine after having owned it for only two years. || Không có chi tiết nào về việc máy bị hỏng.
+E Câu cuối: "that drawing is the only part of the book that I have ever used" → hình vẽ là thứ duy nhất có ích trong 96 trang.
+#CTC M
+P1 A mascot earns its place. Since our college put a student into a goose costume, the crowd at basketball games has grown, and children ask their parents to bring them. They wave at the goose from the first minute to the last.
+P2 I took my son to see the goose. He had a wonderful evening. On the way home I asked him who had won, and he looked at me with surprise. He had not known that there was a game.
+Q Based on the texts, what would the author of Text 2 most likely say about the children described in Text 1?
++ They may be coming to the games without taking any interest in basketball.
+- They may be too frightened by the goose to enjoy the evening with their parents. || Cậu bé ở Text 2 "had a wonderful evening", không hề sợ con ngỗng.
+- They will come to understand the game if their parents explain the rules to them. || Text 2 không khuyên cha mẹ giải thích luật chơi.
+- They would rather watch a team that wins than one that has an amusing mascot. || Ngược: cậu bé còn không biết có trận đấu, nói gì tới thắng thua.
+E Con trai tác giả vui cả tối mà "had not known that there was a game" → trẻ em ở Text 1 có thể đến vì con ngỗng, không vì bóng rổ.
+#CID M
+P On some bridges, drivers pay in one direction only. It is not a kindness. Nearly everyone who crosses a bridge in the morning crosses it again in the evening, so a double toll collected once brings in as much as a single toll collected twice. It needs half as many workers, and half as many cars have to stop. A few drivers know another way home and never pay at all, but the bridge can afford them.
+Q According to the text, why do some bridges collect a toll in only one direction?
++ It brings in about the same money with fewer workers and fewer stops.
+- It encourages drivers to take another way home at the end of the day. || Có vài người đi đường khác để né phí, nhưng đó là cái giá phải chịu, không phải mục đích.
+- It allows people who cross the bridge every day to pay less than others do. || Người qua lại hằng ngày vẫn trả đủ: một lần phí gấp đôi.
+- It makes drivers who cross in the morning wait for less time than those who cross in the evening. || Đoạn không so giờ chờ buổi sáng với buổi tối.
+E "Brings in as much" + "half as many workers, and half as many cars have to stop".
+#CID M
+P Most baseball pitchers make the ball spin. A knuckleball pitcher holds it with the tips of his fingers and pushes it so that it hardly turns at all. The air then catches on the stitches, first on one side and then on the other, and the ball wanders on its way. The batter does not know where it will go. Neither does the pitcher, and the catcher, who has to stop it, often wears a larger glove than usual.
+Q Which choice best states the main idea of the text?
++ A ball that is thrown almost without spin takes a path that nobody can foresee.
+- A knuckleball is harder for a pitcher to learn than any other way of throwing. || Đoạn tả quả bóng bay ra sao, không nói học ném khó hay dễ.
+- Catchers need larger gloves because modern pitchers throw harder than they used to. || Găng to là vì bóng bay lung tung, không phải vì bóng mạnh hơn.
+- The stitches on a baseball were put there in order to make the ball wander in the air. || Đường chỉ làm không khí vướng lại; đoạn không nói người ta khâu vì mục đích ấy.
+E Bóng "hardly turns at all" → "wanders on its way"; người đánh, người ném và người bắt đều không đoán được.
+#COT M
+P "To ——" is a poem by Percy Bysshe Shelley, written in 1821 and addressed to a person whom the speaker loves. A student claims that the speaker imagines a time after this person has gone and says that love will find its rest in what the person leaves behind.
+Q Which quotation from "To ——" most effectively illustrates the claim?
++ "And so thy thoughts, when thou art gone, / Love itself shall slumber on."
+- "Music, when soft voices die, / Vibrates in the memory—" || Có ý "còn lại sau khi tắt", nhưng nói về tiếng nhạc chứ chưa nói tới người yêu.
+- "Odours, when sweet violets sicken, / Live within the sense they quicken." || Nói về mùi hoa còn vương lại, không nhắc tới người được yêu hay tình yêu.
+- "Rose leaves, when the rose is dead, / Are heaped for the belovèd's bed" || Á quân: có chữ "belovèd", nhưng đây là hình ảnh cánh hồng, chưa phải điều người yêu để lại.
+E Cần đủ hai vế: người ấy đã đi ("when thou art gone") và tình yêu yên nghỉ trên điều để lại ("Love itself shall slumber on" trên "thy thoughts").
+#COT M
+P People who hear that a friend has lost a parent often put off writing. They fear that they will use the wrong words, and some never write at all. Psychologist Irene Falk claims that this fear is mistaken: what matters to those who receive such letters is that somebody wrote, and not how well.
+Q Which finding, if true, would most directly support Falk's claim?
++ People who had lost a parent were as grateful for clumsy letters as for graceful ones, and could name friends who had sent nothing.
+- People who had lost a parent said that the letters with the most beautiful wording were the ones that they had read more than once. || Ngược với nhận định: ở đây lời hay lại được quý hơn.
+- People who had written to a friend in mourning said that they had spent more than an hour in looking for the right words. || Nói về người viết mất bao lâu, không về cảm nhận của người nhận.
+- People who had lost a parent received more letters from friends of their own age than from friends who were much older. || Nói ai viết nhiều hơn, không nói thư hay hay dở có quan trọng không.
+E Cần hai điều: viết hay hay vụng đều như nhau ("as grateful for clumsy letters as for graceful ones") và việc có viết hay không thì được nhớ.
+#COQ M
+P The chairs on a ski lift have four seats, but skiers come in pairs and threes, and many seats go up the mountain empty. One resort opened a second line for people willing to ride with strangers. The workers used them to fill the gaps. The manager concluded that the change had helped even those who stayed in the ordinary line: ______
+G bar read
+T Average wait at the lift (minutes)
+R Line|Minutes
+R ordinary line, before|24
+R ordinary line, after|19
+R strangers' line, after|7
+Q Which choice most effectively uses data from the graph to complete the statement?
++ their average wait fell from 24 minutes to 19 after the second line had been opened.
+- their average wait was 19 minutes, while people in the strangers' line waited for only 7. || Á quân: cho thấy hàng mới nhanh hơn, nhưng chưa cho thấy hàng thường được lợi gì so với trước.
+- people who were willing to ride with strangers waited for only 7 minutes on average. || Nói về người ở hàng mới, trong khi kết luận nói về người ở lại hàng thường.
+- their average wait had been 24 minutes before the resort opened the second line. || Mới có con số trước khi đổi, thiếu con số sau để so.
+E "Helped even those who stayed in the ordinary line" → so hàng thường trước và sau: 24 → 19.
+#INF M
+P A bottle of water from a shop has a date on it, and after that date many people pour it away. Yet water does not turn sour like milk. It may have lain under a mountain for a thousand years before anyone put it in the bottle. The bottle is another matter. Plastic slowly lets in air and the smells of whatever stands near it. The date on the label, then, tells the customer ______
+Q Which choice most logically completes the text?
++ how long the bottle can be trusted.
+- how old the water inside the bottle is. || Nước có thể đã nghìn năm tuổi; con số trên nhãn không nói điều ấy.
+- when the water will begin to turn sour. || "Water does not turn sour like milk": nước không hỏng kiểu đó.
+- which mountain the water was taken from. || Ngọn núi chỉ được nhắc để cho thấy nước để lâu vẫn không sao.
+E Nước không hỏng, chỉ có vỏ nhựa dần để không khí và mùi lọt vào → ngày ghi trên nhãn là hạn của cái chai.
+#INF H
+P In the country, ten houses once shared a single telephone line. Each had its own pattern of rings, and a family was supposed to answer only its own. Everyone listened to the calls of others, and everyone knew that everyone did. When a barn caught fire, one call brought nine families. When a couple quarreled by telephone, they did it politely. The line was a poor place to keep a secret, yet few of the people who used it ever asked for a private one. Perhaps they understood that the neighbors who overheard too much were also the ones who ______
+Q Which choice most logically completes the text?
++ came running when something went wrong.
+- had secrets that were worse than their own. || Đoạn không so bí mật của nhà nào tệ hơn.
+- could not remember what they had heard. || Không có chi tiết nào về việc hàng xóm chóng quên.
+- paid the greatest part of the telephone bill. || Đoạn không nói gì về tiền điện thoại.
+E Chung một đường dây: mất riêng tư, nhưng cháy chuồng thì "one call brought nine families" → người nghe lỏm cũng là người tới giúp.
+#BOU E
+P At an American wedding, the bridesmaids are usually asked to buy the dresses that they will wear. The bride chooses the color. She often tells them that they will be able to wear the dress ______ has ever been known to do so, and most of the dresses hang at the back of a closet until somebody moves house.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ again. Hardly anyone
+- again, hardly anyone || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- again hardly anyone || Thiếu dấu thì hai câu đủ chạy liền vào nhau.
+- again; Hardly anyone || Sau dấu chấm phẩy không viết hoa chữ đầu của một từ thường.
+E "...wear the dress again" kết thúc câu một; "Hardly anyone has ever been known to do so" là câu mới → dấu chấm.
+#BOU M
+P In 1904, before a crowd of four thousand in a London theater, Harry ______ a magician who had promised to escape from any handcuffs in the world, was locked into a pair that had taken a craftsman five years to make. He was out of them in a little more than an hour, and the crowd carried him around the stage.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ Houdini,
+- Houdini || Phần "a magician who had promised..." giải thích cho tên riêng, cần dấu phẩy ở cả hai đầu.
+- Houdini; || Trước dấu chấm phẩy phải là câu đủ, mà "Harry Houdini" ở đây mới chỉ là chủ ngữ.
+- Houdini: || Trước dấu hai chấm cần một câu đủ; "Harry Houdini" chưa có động từ.
+E Chủ ngữ "Harry Houdini", động từ "was locked"; phần chen giữa đã có dấu phẩy sau "world" nên cần dấu phẩy trước nó.
+#BOU M
+P Sprinters used to bring a small trowel to the track. There were no starting blocks before the late 1920s, and a runner who wanted something to push against had to make it ______ he dug two little holes in the cinders behind the line, one for each foot, and filled them in again when the race was over.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ himself:
+- himself, || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- himself || Thiếu dấu thì hai câu đủ chạy liền vào nhau.
+- himself: because || Sau "because" chỉ còn mệnh đề phụ, và đào hố là CÁCH làm chứ không phải lý do.
+E Câu trước đủ: "a runner... had to make it himself"; câu sau cho biết làm bằng cách nào → dấu hai chấm.
+#BOU H
+P A person who was born on February 29 has a true birthday only once in four years. In the years between, some keep the last day of February, some keep the first of ______ a few, who like to say that they are nine years old and have a driver's license, keep none at all. The law has had to choose for them.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ March, and
+- March; and || Ba vế của chuỗi đang ngăn nhau bằng dấu phẩy ("some..., some..."), không đổi sang chấm phẩy ở vế cuối.
+- March and || Thiếu dấu phẩy ngăn vế hai với vế ba, trong khi vế một và vế hai đã ngăn bằng dấu phẩy.
+- March, || Chuỗi ba vế cần "and" đứng trước vế cuối, mà ở đây không có.
+E Chuỗi ba vế: "some keep..., some keep..., and a few... keep none" → dấu phẩy + "and".
+#FSS E
+P The hammer that athletes throw is not a hammer at all. It is a heavy metal ball at the end of a wire. The thrower turns around three or four times with it, faster each time, and the ball ______ on him so hard that he has to lean back to keep his balance.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ pulls
+- pull || Chủ ngữ là "the ball" (số ít), không phải "times" đứng gần đó.
+- pulling || Câu sẽ không có động từ chính được chia sau ", and the ball".
+- have pulled || "Have" đi với chủ ngữ số nhiều, mà "the ball" là số ít.
+E Chủ ngữ "the ball" số ít, đoạn ở hiện tại → "pulls".
+#FSS M
+P In the triple jump, an athlete lands twice before the landing that counts. The first jump must end on the same foot that it began with, and the second on the other. An athlete who puts all of his strength into the first of the three jumps usually ______ that he has nothing left for the last.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ finds
+- find || Chủ ngữ là "An athlete" (số ít), không phải "the three jumps".
+- finding || Câu sẽ không có động từ chính được chia.
+- to find || Nguyên thể không làm động từ chính của câu.
+E Bỏ mệnh đề "who puts all of his strength...": "An athlete usually finds that..." → số ít, hiện tại.
+#FSS M
+P The lock on a school locker opens with three numbers. Every student is told what they are on the first day of school and is warned never to write them down. By the middle of October, the janitor says, about half of the students have scratched ______ into the paint beside the lock, where any thief can read them.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ the numbers
+- it || Không rõ thay cho gì, và câu sau nói "read them", tức là thứ được khắc phải là số nhiều.
+- themselves || "Themselves" trỏ lại "the students": học sinh không tự khắc mình vào lớp sơn.
+- this || Số ít và mơ hồ, trong khi cuối câu dùng "them".
+E Khắc cái gì mà kẻ trộm "can read them"? Ba con số → phải gọi rõ "the numbers".
+#TRA E
+P The scoreboard at our school had lights that went out one by one. First a 9 began to look like a 4, and then an 8 began to look like a 3. Nobody had the money to mend it. ______ the crowd learned to keep the score in their heads and looked at the board only to see what time it was.
+Q Which choice completes the text with the most logical transition?
++ Eventually,
+- For example, || Câu sau không phải một ví dụ về đèn hỏng; nó là chuyện xảy ra sau cùng.
+- Otherwise, || "Nếu không thì" ngược nghĩa: bảng không được sửa nên đám đông mới phải tự nhớ.
+- In other words, || Câu sau kể việc mới, không nói lại việc thiếu tiền bằng lời khác.
+E Đèn tắt dần, không ai sửa, rồi cuối cùng mọi người quen tự nhớ tỉ số → "Eventually".
+#TRA M
+P After a turkey dinner, two people take hold of the dry wishbone and pull until it breaks. The one with the longer piece gets a wish. It is supposed to be a matter of luck. ______ the person who holds the bone closer to the top, and who lets the other do the pulling, has by far the better chance of winning.
+Q Which choice completes the text with the most logical transition?
++ In practice,
+- As a result, || Mẹo cầm xương không phải là kết quả của việc trò này "được coi là" may rủi.
+- Similarly, || Câu sau trái với câu trước chứ không giống nó.
+- To begin with, || Không có danh sách các điểm nào được mở ra ở đây.
+E "Supposed to be a matter of luck", nhưng thực tế người biết cách cầm dễ thắng hơn nhiều → "In practice".
+#TRA M
+P At a petting zoo, the goats decide how the day will go. They walk up to a child who holds a paper cup of food and walk away from one whose cup is empty. Parents like to say that the goats are fond of children. ______ they are fond of corn, and a child who wants a friend for more than a minute had better bring two cups.
+Q Which choice completes the text with the most logical transition?
++ More precisely,
+- For the same reason, || Việc dê thích ngô không có cùng lý do với việc cha mẹ nói chúng thích trẻ con.
+- Afterward, || Không có việc gì xảy ra trước hay sau giữa hai câu.
+- Even so, || "Dù vậy" phải dẫn tới một điều vẫn đúng bất chấp câu trước; ở đây câu sau sửa lại câu trước.
+E Cha mẹ nói dê thích trẻ con; câu sau chỉnh lại cho đúng: chúng thích ngô → "More precisely".
+#SYN M
+N A lightbulb in a fire station in Livermore, California, has been burning since 1901.
+N It gives about as much light as a night-light in a child's bedroom.
+N It is almost never turned off.
+N Turning a bulb on and off heats and cools the thread inside it, which wears the thread out.
+N A camera shows the bulb on the internet.
+N The camera has had to be replaced more than once.
+Q The student wants to offer an explanation for the long life of the bulb. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The bulb in Livermore is almost never turned off, and so the thread inside it is spared the heating and cooling that wear out others.
+- The bulb in Livermore, which has been burning in a fire station since 1901, gives about as much light as a night-light in a child's bedroom. || Á quân: có ánh sáng yếu, nhưng câu không nêu nó như một lý do, và ghi chú cũng không nói vậy.
+- The bulb in Livermore can be seen on the internet by means of a camera, which has had to be replaced more than once. || Nói về cái máy quay, không giải thích vì sao bóng đèn bền.
+- The bulb in Livermore has been burning since 1901, which is a longer time than any camera that has shown it has lasted. || So tuổi bóng với tuổi máy quay, không cho lý do nào.
+E Lý do có trong ghi chú: bật tắt làm dây tóc nóng lạnh và mòn đi; bóng này "almost never turned off".
+#SYN M
+N Until the end of the nineteenth century, the price of a cab ride was settled by argument.
+N A meter for cabs was invented in Germany in 1891.
+N It was connected to a wheel and measured how far the cab had gone.
+N Drivers were the first to dislike it.
+N They thought that it took away their best customers, strangers who did not know the city.
+N Passengers soon refused to ride in cabs without one.
+Q The student wants to contrast the views that drivers and passengers had of the meter. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Drivers disliked the meter, which they thought would cost them their best customers, but passengers soon refused to ride without one.
+- Drivers and passengers had settled the price of a ride by argument until the meter was invented in Germany in 1891. || Kể thời chưa có đồng hồ, không nêu ý kiến của bên nào về đồng hồ.
+- Drivers disliked the meter because their best customers were strangers, who did not know the city and could be asked for more. || Á quân: giải thích kỹ ý của tài xế, nhưng thiếu hẳn ý của hành khách.
+- Passengers soon refused to ride in a cab without a meter, which was connected to a wheel and measured how far the cab had gone. || Chỉ có ý của hành khách và cách máy chạy, không có phía tài xế.
+E Cần cả hai bên: tài xế "disliked" + hành khách "refused to ride without one", nối bằng "but".

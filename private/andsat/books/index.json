@@ -8,133 +8,151 @@
   "d": "Mọi quy tắc mà Digital SAT kiểm tra, và chỉ những quy tắc đó, giảng từ gốc cho người nói tiếng Việt.",
   "q": 88,
   "pdf": "adsat-np.pdf",
-  "mb": 3.3,
+  "mb": 3.5,
   "ch": [
    {
     "n": "01",
     "f": "01-ban-do.md",
     "t": "Bản đồ ngữ pháp của Digital SAT",
     "p": "Phần 1: Nền móng",
-    "d": "Đề hỏi gì, không hỏi gì, và vì sao đây là phần dễ lấy điểm tuyệt đối nhất"
+    "d": "Đề hỏi gì, không hỏi gì, và vì sao đây là phần dễ lấy điểm tuyệt đối nhất",
+    "h": [ "Đề hỏi đúng hai nhóm", "Đề KHÔNG hỏi", "Ba câu hỏi phải tự hỏi, theo đúng thứ tự", "Từ vựng ngữ pháp song ngữ", "Cách học cuốn này" ]
    },
    {
     "n": "02",
     "f": "02-loi-cau.md",
     "t": "Tìm lõi câu: chủ ngữ và động từ chính",
     "p": "Phần 1: Nền móng",
-    "d": "Kỹ năng gốc của mọi câu ngữ pháp và của cả việc đọc hiểu câu dài"
+    "d": "Kỹ năng gốc của mọi câu ngữ pháp và của cả việc đọc hiểu câu dài",
+    "h": [ "Bốn thứ phải gạch bỏ", "Động từ chính giả", "Khi chủ ngữ đứng sau động từ", "Khi cả một mệnh đề làm chủ ngữ", "Bốn kiểu câu dài và cách bóc từng lớp", "Câu mẫu", "Bài luyện chương 2" ]
    },
    {
     "n": "03",
     "f": "03-menh-de.md",
     "t": "Câu đủ, mệnh đề phụ và mảnh câu",
     "p": "Phần 1: Nền móng",
-    "d": "Trả lời một câu hỏi duy nhất: chỗ này có đứng một mình thành câu được không?"
+    "d": "Trả lời một câu hỏi duy nhất: chỗ này có đứng một mình thành câu được không?",
+    "h": [ "Câu đủ cần hai điều", "Từ phụ thuộc: chỉ một từ là đổi thân phận cả câu", "Mệnh đề phụ đi với dấu câu nào", "Mảnh câu hay gặp trong đề", "Bốn kiểu mảnh câu, và bốn cách chữa", "Câu mẫu", "Bài luyện chương 3" ]
    },
    {
     "n": "04",
     "f": "04-noi-hai-cau.md",
     "t": "Nối hai câu: chấm, chấm phẩy, phẩy + FANBOYS",
     "p": "Phần 2: Boundaries, ranh giới câu",
-    "d": "Dạng hỏi nhiều nhất về dấu câu và lỗi số một của học sinh Việt"
+    "d": "Dạng hỏi nhiều nhất về dấu câu và lỗi số một của học sinh Việt",
+    "h": [ "Ba lỗi đề luôn đưa ra", "Dấu chấm và chấm phẩy là một", "Không phải lúc nào có and cũng có dấu phẩy", "Cách nghĩ mẫu", "Bảy cách nối hai câu, cùng một ý", "Câu mẫu", "Bài luyện chương 4" ]
    },
    {
     "n": "05",
     "f": "05-hai-cham.md",
     "t": "Dấu hai chấm và gạch ngang",
     "p": "Phần 2: Boundaries, ranh giới câu",
-    "d": "Hai dấu báo hiệu \"sau đây là lời giải thích\""
+    "d": "Hai dấu báo hiệu \"sau đây là lời giải thích\"",
+    "h": [ "Quy tắc hai chấm chỉ có một nửa bắt buộc", "Gạch ngang có hai vai", "Chọn dấu nào giữa hai câu đủ?", "Bốn việc của dấu hai chấm", "Câu mẫu", "Bài luyện chương 5" ]
    },
    {
     "n": "06",
     "f": "06-phan-chen.md",
     "t": "Phần chen: hai đầu cùng một loại dấu",
     "p": "Phần 2: Boundaries, ranh giới câu",
-    "d": "Phẩy với phẩy, gạch với gạch, và khi nào không được có dấu"
+    "d": "Phẩy với phẩy, gạch với gạch, và khi nào không được có dấu",
+    "h": [ "Phép thử bỏ đi", "Hai đầu phải khớp", "That và which", "Tên riêng và chức danh", "Phần chen có những hình dạng nào", "Tên riêng sau danh từ chung", "Câu mẫu", "Bài luyện chương 6" ]
    },
    {
     "n": "07",
     "f": "07-khong-dau.md",
     "t": "Chỗ không được có dấu, và danh sách",
     "p": "Phần 2: Boundaries, ranh giới câu",
-    "d": "Bốn chỗ cấm dấu câu; cách ngăn danh sách đơn giản và phức tạp"
+    "d": "Bốn chỗ cấm dấu câu; cách ngăn danh sách đơn giản và phức tạp",
+    "h": [ "Bốn chỗ cấm", "Danh sách đơn giản", "Danh sách có dấu phẩy bên trong mục", "Ba dạng câu trong đề", "Câu mẫu", "Bài luyện chương 7" ]
    },
    {
     "n": "08",
     "f": "08-however.md",
     "t": "However, therefore và câu hỏi gián tiếp",
     "p": "Phần 2: Boundaries, ranh giới câu",
-    "d": "Trạng từ nối không nối được hai câu; câu kể không mang dấu hỏi"
+    "d": "Trạng từ nối không nối được hai câu; câu kể không mang dấu hỏi",
+    "h": [ "However đứng ở đâu?", "Hai bước giải", "Nhóm từ giống however", "Câu hỏi gián tiếp", "Câu mẫu", "Bài luyện chương 8" ]
    },
    {
     "n": "09",
     "f": "09-hoa-hop.md",
     "t": "Hòa hợp chủ ngữ và động từ",
     "p": "Phần 3: Form, Structure, and Sense",
-    "d": "Bốn đáp án lẫn cả số ít và số nhiều: đi tìm chủ ngữ thật"
+    "d": "Bốn đáp án lẫn cả số ít và số nhiều: đi tìm chủ ngữ thật",
+    "h": [ "Dấu hiệu nhận ra", "Bảng các chủ ngữ gây nhầm", "Bẫy \"one of the ... who\"", "Đảo ngữ", "Bảy chỗ giấu chủ ngữ thật", "Or, nor và danh từ tập hợp", "Câu mẫu", "Bài luyện chương 9" ]
    },
    {
     "n": "10",
     "f": "10-thi.md",
     "t": "Thì của động từ",
     "p": "Phần 3: Form, Structure, and Sense",
-    "d": "Đề chỉ hỏi một điều: việc này xảy ra khi nào so với những việc khác trong đoạn?"
+    "d": "Đề chỉ hỏi một điều: việc này xảy ra khi nào so với những việc khác trong đoạn?",
+    "h": [ "Chỉ cần sáu thì", "Quy trình", "Kể nội dung tác phẩm dùng thì hiện tại", "Câu điều kiện và lời đề nghị", "Thì nào, dấu hiệu nào", "Câu mẫu", "Bài luyện chương 10" ]
    },
    {
     "n": "11",
     "f": "11-dong-tu-chia.md",
     "t": "Động từ chia hay V-ing, to V, V-ed?",
     "p": "Phần 3: Form, Structure, and Sense",
-    "d": "Mỗi câu cần đúng một động từ chính cho mỗi chủ ngữ"
+    "d": "Mỗi câu cần đúng một động từ chính cho mỗi chủ ngữ",
+    "h": [ "Dấu hiệu nhận ra", "Hai trường hợp", "Cách nghĩ mẫu", "V-ing sau dấu phẩy", "To V", "Phép đếm: mỗi câu một động từ chia", "Câu mẫu", "Bài luyện chương 11" ]
    },
    {
     "n": "12",
     "f": "12-dai-tu.md",
     "t": "Đại từ",
     "p": "Phần 3: Form, Structure, and Sense",
-    "d": "Thay cho ai, mấy người, và có rõ ràng không"
+    "d": "Thay cho ai, mấy người, và có rõ ràng không",
+    "h": [ "Ba điều kiện", "Bảng dễ nhầm", "Who, whom, which, that", "Where, when, hay in which?", "Số nhiều có mệnh đề of", "Bốn bước cho mọi câu đại từ", "Câu mẫu", "Bài luyện chương 12" ]
    },
    {
     "n": "13",
     "f": "13-so-huu.md",
     "t": "Sở hữu cách và số nhiều",
     "p": "Phần 3: Form, Structure, and Sense",
-    "d": "Dấu phẩy trên đặt ở đâu, và khi nào không cần"
+    "d": "Dấu phẩy trên đặt ở đâu, và khi nào không cần",
+    "h": [ "Hai câu hỏi cho mỗi danh từ", "Phép thử of", "Manh mối về số", "Ba câu hỏi, một đáp án", "Câu mẫu", "Bài luyện chương 13" ]
    },
    {
     "n": "14",
     "f": "14-bo-ngu.md",
     "t": "Cụm mở đầu và bổ ngữ treo",
     "p": "Phần 3: Form, Structure, and Sense",
-    "d": "Bốn đáp án là bốn câu dài khác trật tự: chỉ cần đọc ba chữ đầu"
+    "d": "Bốn đáp án là bốn câu dài khác trật tự: chỉ cần đọc ba chữ đầu",
+    "h": [ "Quy tắc", "Giải trong 10 giây", "Hai bẫy", "Cụm đứng đầu câu phải nói về chủ ngữ", "Câu mẫu", "Bài luyện chương 14" ]
    },
    {
     "n": "15",
     "f": "15-song-song.md",
     "t": "Song song, so sánh và lời đề nghị",
     "p": "Phần 3: Form, Structure, and Sense",
-    "d": "Các quy tắc nhỏ còn lại, mỗi quy tắc đáng giá một câu"
+    "d": "Các quy tắc nhỏ còn lại, mỗi quy tắc đáng giá một câu",
+    "h": [ "Song song", "So sánh cùng loại", "Động từ nguyên thể sau lời đề nghị", "Nhóm lượng từ", "Song song ở ba nơi", "Cặp từ nối phải đủ đôi", "Câu mẫu", "Bài luyện chương 15" ]
    },
    {
     "n": "16",
     "f": "16-tong-hop.md",
     "t": "Quy trình 15 giây, bảng tra và bài tổng hợp",
     "p": "Phần 4: Tổng hợp",
-    "d": "Gom 15 chương vào một trang, rồi kiểm tra bằng 12 câu trộn"
+    "d": "Gom 15 chương vào một trang, rồi kiểm tra bằng 12 câu trộn",
+    "h": [ "Nhìn đáp án, biết ngay chương cần mở", "Quy trình 15 giây", "Mười quy tắc phải thuộc", "Bài tổng hợp", "Bài kiểm tra cuối sách", "Vượt đề thật" ]
    },
    {
     "n": "17",
     "f": "17-goc-hiem.md",
     "t": "Bảy quy tắc ít gặp nhưng dễ mất điểm",
     "p": "Phần 5: Sổ tay",
-    "d": "Restrictive và nonrestrictive, such as, so sánh sai đối tượng, đại từ không rõ, whom, giả định, hơn kém"
+    "d": "Restrictive và nonrestrictive, such as, so sánh sai đối tượng, đại từ không rõ, whom, giả định, hơn kém",
+    "h": [ "1. Mệnh đề cần thiết hay chỉ thêm vào?", "2. Tên riêng cạnh chức danh", "3. Such as, including", "4. So sánh sai đối tượng", "5. Đại từ không rõ thay cho ai", "6. Who hay whom", "7. Giả định sau động từ yêu cầu" ]
    },
    {
     "n": "18",
     "f": "18-loi-nguoi-viet.md",
     "t": "Mười hai lỗi do thói quen tiếng Việt",
     "p": "Phần 5: Sổ tay",
-    "d": "Vì sao học sinh Việt sai khác học sinh Mỹ, và cách sửa từng lỗi"
+    "d": "Vì sao học sinh Việt sai khác học sinh Mỹ, và cách sửa từng lỗi",
+    "h": [ "Mười hai lỗi, từng lỗi một", "Lỗi đọc, không phải lỗi viết" ]
    }
   ]
  },
@@ -147,357 +165,407 @@
   "d": "Một nghìn từ học thuật chia 40 bài theo chủ đề. Mỗi từ có phiên âm, họ từ, đồng nghĩa, trái nghĩa, collocation và hai câu ví dụ. Có 40 gốc từ và các nhóm từ dễ nhầm.",
   "q": 106,
   "pdf": "adsat-tv.pdf",
-  "mb": 13.1,
+  "mb": 13.7,
   "ch": [
    {
     "n": "01",
     "f": "01-cach-hoc.md",
     "t": "Học 1.000 từ để dùng được, không phải để thuộc",
     "p": "Phần 1: Lập luận",
-    "d": "Vì sao đúng 1.000 từ này, và 25 phút mỗi ngày nên trôi qua thế nào"
+    "d": "Vì sao đúng 1.000 từ này, và 25 phút mỗi ngày nên trôi qua thế nào",
+    "h": [ "1.000 từ này được chọn thế nào", "25 phút mỗi ngày", "Học một từ gồm bốn thứ", "Bốn bước cho một câu Words in Context" ]
    },
    {
     "n": "02",
     "f": "02-bai-1.md",
     "t": "Bài 1: Bằng chứng và chứng minh",
     "p": "Phần 1: Lập luận",
-    "d": "Evidence and proof"
+    "d": "Evidence and proof",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "03",
     "f": "03-bai-2.md",
     "t": "Bài 2: Suy đoán và kết luận",
     "p": "Phần 1: Lập luận",
-    "d": "Reasoning"
+    "d": "Reasoning",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "04",
     "f": "04-bai-3.md",
     "t": "Bài 3: Đồng tình, ủng hộ",
     "p": "Phần 1: Lập luận",
-    "d": "Agreement and support"
+    "d": "Agreement and support",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "05",
     "f": "05-bai-4.md",
     "t": "Bài 4: Phản đối, chỉ trích",
     "p": "Phần 1: Lập luận",
-    "d": "Opposition and criticism"
+    "d": "Opposition and criticism",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "06",
     "f": "06-bai-5.md",
     "t": "Bài 5: Tăng lên, phát triển",
     "p": "Phần 2: Thay đổi và so sánh",
-    "d": "Growth and increase"
+    "d": "Growth and increase",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "07",
     "f": "07-bai-6.md",
     "t": "Bài 6: Giảm đi, hạn chế",
     "p": "Phần 2: Thay đổi và so sánh",
-    "d": "Decline and limits"
+    "d": "Decline and limits",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "08",
     "f": "08-bai-7.md",
     "t": "Bài 7: Thay đổi",
     "p": "Phần 2: Thay đổi và so sánh",
-    "d": "Change"
+    "d": "Change",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "09",
     "f": "09-bai-8.md",
     "t": "Bài 8: Giữ nguyên, bền vững",
     "p": "Phần 2: Thay đổi và so sánh",
-    "d": "Stability and endurance"
+    "d": "Stability and endurance",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "10",
     "f": "10-bai-9.md",
     "t": "Bài 9: Giống nhau và khác nhau",
     "p": "Phần 2: Thay đổi và so sánh",
-    "d": "Similarity and difference"
+    "d": "Similarity and difference",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "11",
     "f": "11-bai-10.md",
     "t": "Bài 10: Rõ ràng và mơ hồ",
     "p": "Phần 3: Con người",
-    "d": "Clear and unclear"
+    "d": "Clear and unclear",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "12",
     "f": "12-bai-11.md",
     "t": "Bài 11: Nói và viết",
     "p": "Phần 3: Con người",
-    "d": "Speaking and writing"
+    "d": "Speaking and writing",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "13",
     "f": "13-bai-12.md",
     "t": "Bài 12: Thái độ",
     "p": "Phần 3: Con người",
-    "d": "Attitudes"
+    "d": "Attitudes",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "14",
     "f": "14-bai-13.md",
     "t": "Bài 13: Cảm xúc",
     "p": "Phần 3: Con người",
-    "d": "Emotions"
+    "d": "Emotions",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "15",
     "f": "15-bai-14.md",
     "t": "Bài 14: Tính cách",
     "p": "Phần 3: Con người",
-    "d": "Character"
+    "d": "Character",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "16",
     "f": "16-bai-15.md",
     "t": "Bài 15: Nguyên nhân và kết quả",
     "p": "Phần 4: Khoa học và tự nhiên",
-    "d": "Cause and effect"
+    "d": "Cause and effect",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "17",
     "f": "17-bai-16.md",
     "t": "Bài 16: Thí nghiệm khoa học",
     "p": "Phần 4: Khoa học và tự nhiên",
-    "d": "Scientific experiments"
+    "d": "Scientific experiments",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "18",
     "f": "18-bai-17.md",
     "t": "Bài 17: Sinh vật và hệ sinh thái",
     "p": "Phần 4: Khoa học và tự nhiên",
-    "d": "Living things and ecosystems"
+    "d": "Living things and ecosystems",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "19",
     "f": "19-bai-18.md",
     "t": "Bài 18: Trái đất và khí hậu",
     "p": "Phần 4: Khoa học và tự nhiên",
-    "d": "Earth and climate"
+    "d": "Earth and climate",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "20",
     "f": "20-bai-19.md",
     "t": "Bài 19: Lịch sử và khảo cổ",
     "p": "Phần 5: Lịch sử và xã hội",
-    "d": "History and archaeology"
+    "d": "History and archaeology",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "21",
     "f": "21-bai-20.md",
     "t": "Bài 20: Luật pháp và chính quyền",
     "p": "Phần 5: Lịch sử và xã hội",
-    "d": "Law and government"
+    "d": "Law and government",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "22",
     "f": "22-bai-21.md",
     "t": "Bài 21: Kinh tế và công việc",
     "p": "Phần 5: Lịch sử và xã hội",
-    "d": "Economy and work"
+    "d": "Economy and work",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "23",
     "f": "23-bai-22.md",
     "t": "Bài 22: Xã hội và văn hóa",
     "p": "Phần 5: Lịch sử và xã hội",
-    "d": "Society and culture"
+    "d": "Society and culture",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "24",
     "f": "24-bai-23.md",
     "t": "Bài 23: Nghệ thuật",
     "p": "Phần 6: Nghệ thuật",
-    "d": "The arts"
+    "d": "The arts",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "25",
     "f": "25-bai-24.md",
     "t": "Bài 24: Văn chương",
     "p": "Phần 6: Nghệ thuật",
-    "d": "Literature"
+    "d": "Literature",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "26",
     "f": "26-bai-25.md",
     "t": "Bài 25: Phổ biến và hiếm gặp",
     "p": "Phần 7: Mức độ, thời gian, đánh giá",
-    "d": "Common and rare"
+    "d": "Common and rare",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "27",
     "f": "27-bai-26.md",
     "t": "Bài 26: Quan trọng và không quan trọng",
     "p": "Phần 7: Mức độ, thời gian, đánh giá",
-    "d": "Important and unimportant"
+    "d": "Important and unimportant",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "28",
     "f": "28-bai-27.md",
     "t": "Bài 27: Mức độ và số lượng",
     "p": "Phần 7: Mức độ, thời gian, đánh giá",
-    "d": "Degree and quantity"
+    "d": "Degree and quantity",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "29",
     "f": "29-bai-28.md",
     "t": "Bài 28: Thời gian và thứ tự",
     "p": "Phần 7: Mức độ, thời gian, đánh giá",
-    "d": "Time and order"
+    "d": "Time and order",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "30",
     "f": "30-bai-29.md",
     "t": "Bài 29: Khó khăn và nguy hiểm",
     "p": "Phần 7: Mức độ, thời gian, đánh giá",
-    "d": "Difficulty and danger"
+    "d": "Difficulty and danger",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "31",
     "f": "31-bai-30.md",
     "t": "Bài 30: Hiệu quả và thành công",
     "p": "Phần 7: Mức độ, thời gian, đánh giá",
-    "d": "Effectiveness and success"
+    "d": "Effectiveness and success",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "32",
     "f": "32-bai-31.md",
     "t": "Bài 31: Thật và giả",
     "p": "Phần 8: Hành động và cấu trúc",
-    "d": "True and false"
+    "d": "True and false",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "33",
     "f": "33-bai-32.md",
     "t": "Bài 32: Tạo ra và phá bỏ",
     "p": "Phần 8: Hành động và cấu trúc",
-    "d": "Making and breaking"
+    "d": "Making and breaking",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "34",
     "f": "34-bai-33.md",
     "t": "Bài 33: Nghiên cứu và xem xét",
     "p": "Phần 8: Hành động và cấu trúc",
-    "d": "Study and analysis"
+    "d": "Study and analysis",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "35",
     "f": "35-bai-34.md",
     "t": "Bài 34: Kết hợp và tách rời",
     "p": "Phần 8: Hành động và cấu trúc",
-    "d": "Joining and separating"
+    "d": "Joining and separating",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "36",
     "f": "36-bai-35.md",
     "t": "Bài 35: Đơn giản và phức tạp",
     "p": "Phần 8: Hành động và cấu trúc",
-    "d": "Simple and complex"
+    "d": "Simple and complex",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "37",
     "f": "37-bai-36.md",
     "t": "Bài 36: Chuyển động và không gian",
     "p": "Phần 8: Hành động và cấu trúc",
-    "d": "Movement and space"
+    "d": "Movement and space",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "38",
     "f": "38-bai-37.md",
     "t": "Bài 37: Nghĩa thứ hai của từ quen",
     "p": "Phần 9: Từ khó",
-    "d": "Familiar words, second meanings"
+    "d": "Familiar words, second meanings",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "39",
     "f": "39-bai-38.md",
     "t": "Bài 38: Nghĩa thứ hai của từ quen (2)",
     "p": "Phần 9: Từ khó",
-    "d": "Familiar words, second meanings, set 2"
+    "d": "Familiar words, second meanings, set 2",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "40",
     "f": "40-bai-39.md",
     "t": "Bài 39: Từ khó mức 1600 (1)",
     "p": "Phần 9: Từ khó",
-    "d": "Harder words, set 1"
+    "d": "Harder words, set 1",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "41",
     "f": "41-bai-40.md",
     "t": "Bài 40: Từ khó mức 1600 (2)",
     "p": "Phần 9: Từ khó",
-    "d": "Harder words, set 2"
+    "d": "Harder words, set 2",
+    "h": [ "Nhớ lại từ câu ví dụ", "Dùng từ trong câu học thuật", "Từ trái nghĩa", "Dùng trong câu hỏi kiểu đề" ]
    },
    {
     "n": "42",
     "f": "42-goc-tu.md",
     "t": "Gốc từ: đoán một từ chưa gặp",
     "p": "Phần 10: Công cụ",
-    "d": "60 gốc và tiền tố giúp đoán chiều nghĩa của từ lạ"
+    "d": "60 gốc và tiền tố giúp đoán chiều nghĩa của từ lạ",
+    "h": [ "Tiền tố chỉ chiều", "Gốc hay gặp" ]
    },
    {
     "n": "43",
     "f": "43-sac-thai.md",
     "t": "Sắc thái: khen hay chê, mạnh hay nhẹ",
     "p": "Phần 10: Công cụ",
-    "d": "Khi hai đáp án gần nghĩa nhau, hãy hỏi về chiều và cường độ"
+    "d": "Khi hai đáp án gần nghĩa nhau, hãy hỏi về chiều và cường độ",
+    "h": [ "Cùng sự việc, khác lời khen chê", "Thang cường độ", "Những khung câu quyết định chiều" ]
    },
    {
     "n": "44",
     "f": "44-cap-nham.md",
     "t": "Những cặp từ dễ nhầm",
     "p": "Phần 10: Công cụ",
-    "d": "24 cặp nhìn giống nhau mà nghĩa khác hẳn"
+    "d": "24 cặp nhìn giống nhau mà nghĩa khác hẳn",
+    "h": []
    },
    {
     "n": "45",
     "f": "45-kiem-tra.md",
     "t": "Kiểm tra cuối sách: 26 câu Words in Context",
     "p": "Phần 10: Công cụ",
-    "d": "Ba chặng từ dễ tới khó, có tính giờ"
+    "d": "Ba chặng từ dễ tới khó, có tính giờ",
+    "h": [ "Chặng 1", "Chặng 2", "Chặng 3", "Sau khi chấm" ]
    },
    {
     "n": "46",
     "f": "46-ho-tu-hau-to.md",
     "t": "Họ từ: học một từ, được năm từ",
     "p": "Phần 11: Họ từ, đồng nghĩa, trái nghĩa",
-    "d": "Đuôi từ cho biết từ loại, và cách nhân vốn từ lên nhiều lần"
+    "d": "Đuôi từ cho biết từ loại, và cách nhân vốn từ lên nhiều lần",
+    "h": [ "Đuôi danh từ", "Đuôi động từ", "Đuôi tính từ", "Cùng gốc nhưng khác nghĩa" ]
    },
    {
     "n": "47",
     "f": "47-ho-tu-goc-1.md",
     "t": "Họ từ theo gốc: 20 gia đình đầu tiên",
     "p": "Phần 11: Họ từ, đồng nghĩa, trái nghĩa",
-    "d": "Mỗi gốc sinh ra 5 đến 8 từ học thuật hay gặp trong bài đọc"
+    "d": "Mỗi gốc sinh ra 5 đến 8 từ học thuật hay gặp trong bài đọc",
+    "h": [ "Nhìn, nói, viết, nghe", "Tin, thật, biết, nghĩ", "Đi, đứng, mang, ném, giữ", "Dẫn, kéo, xoay, đổ, cắt" ]
    },
    {
     "n": "48",
     "f": "48-ho-tu-goc-2.md",
     "t": "Họ từ theo gốc: 20 gia đình tiếp theo",
     "p": "Phần 11: Họ từ, đồng nghĩa, trái nghĩa",
-    "d": "Gốc về ánh sáng, thời gian, con người, số lượng và xây dựng"
+    "d": "Gốc về ánh sáng, thời gian, con người, số lượng và xây dựng",
+    "h": [ "Ánh sáng, thời gian, cái mới", "Con người và cảm xúc", "Số lượng, đầy, trống, giới hạn", "Xây, đặt, đổi, vỡ" ]
    },
    {
     "n": "49",
     "f": "49-dong-nghia.md",
     "t": "Đồng nghĩa mà không thay nhau được",
     "p": "Phần 11: Họ từ, đồng nghĩa, trái nghĩa",
-    "d": "16 nhóm từ gần nghĩa và điểm khác quyết định"
+    "d": "16 nhóm từ gần nghĩa và điểm khác quyết định",
+    "h": [ "Làm giảm", "Chứng minh và bác bỏ", "Mơ hồ", "Quan trọng", "Phổ biến", "Cẩn thận", "Thừa nhận và đồng ý", "Ngắn gọn và dài dòng", "Cứng đầu và kiên trì", "Thay thế và đổi" ]
    },
    {
     "n": "50",
     "f": "50-trai-nghia.md",
     "t": "Trái nghĩa: 60 cặp làm clue trong đề",
     "p": "Phần 11: Họ từ, đồng nghĩa, trái nghĩa",
-    "d": "Đề đặt từ trái nghĩa ở nửa kia của câu, nên hãy nhớ theo cặp"
+    "d": "Đề đặt từ trái nghĩa ở nửa kia của câu, nên hãy nhớ theo cặp",
+    "h": [ "Lập luận và bằng chứng", "Thay đổi và mức độ", "Con người và thái độ", "Khoa học và tự nhiên", "Tác phẩm và phong cách" ]
    }
   ]
  },
@@ -510,140 +578,159 @@
   "d": "Mỗi dạng câu một chương: dấu hiệu nhận ra, cách nghĩ từng bước, câu mẫu mổ xẻ kỹ, rồi bài luyện từ dễ tới khó.",
   "q": 164,
   "pdf": "adsat-rw.pdf",
-  "mb": 5,
+  "mb": 5.3,
   "ch": [
    {
     "n": "01",
     "f": "01-ban-do.md",
     "t": "Bản đồ phần Reading and Writing",
     "p": "Phần 1: Nền móng",
-    "d": "54 câu, 11 dạng, luôn đi theo một thứ tự. Biết thứ tự là đã biết trước câu tiếp theo hỏi gì"
+    "d": "54 câu, 11 dạng, luôn đi theo một thứ tự. Biết thứ tự là đã biết trước câu tiếp theo hỏi gì",
+    "h": [ "Thứ tự trong một module", "Module 2 phụ thuộc vào module 1", "Bốn việc làm với mọi câu", "Năm kiểu đáp án sai, lặp lại ở mọi dạng", "Có gì mới trong kỳ thi 2027", "Dùng cuốn này thế nào" ]
    },
    {
     "n": "02",
     "f": "02-cau-dai.md",
     "t": "Đọc câu dài không bị lạc",
     "p": "Phần 1: Nền móng",
-    "d": "Tìm lõi câu, gấp phần chen, và đọc theo cụm"
+    "d": "Tìm lõi câu, gấp phần chen, và đọc theo cụm",
+    "h": [ "Ba bước tháo một câu", "Năm khối phụ hay gặp", "Từ phủ định và từ hạn chế", "Từ chỉ thái độ của người viết", "Ba mẫu câu dài đề dùng đi dùng lại", "Bài tập mỗi ngày, 5 phút" ]
    },
    {
     "n": "03",
     "f": "03-bon-loai-van-ban.md",
     "t": "Bốn loại đoạn văn và cách đọc từng loại",
     "p": "Phần 1: Nền móng",
-    "d": "Khoa học, lịch sử xã hội, nhân văn, văn học: mỗi loại có một bộ khung"
+    "d": "Khoa học, lịch sử xã hội, nhân văn, văn học: mỗi loại có một bộ khung",
+    "h": [ "1. Khoa học", "2. Lịch sử và khoa học xã hội", "3. Nhân văn: nghệ thuật, phê bình", "4. Văn học: truyện và thơ", "Đọc thơ trong 40 giây", "Bốn đoạn mẫu, đọc cùng nhau" ]
    },
    {
     "n": "04",
     "f": "04-wic.md",
     "t": "Words in Context",
     "p": "Phần 2: Craft and Structure",
-    "d": "Chọn từ hợp nghĩa nhất với chỗ trống, hoặc giải nghĩa một từ trong đoạn"
+    "d": "Chọn từ hợp nghĩa nhất với chỗ trống, hoặc giải nghĩa một từ trong đoạn",
+    "h": [ "Cách nghĩ: từ của tôi trước, từ của đề sau", "Bốn loại manh mối", "Ba cái bẫy", "Ba câu giải mẫu, từng bước nghĩ", "Khi còn lại hai từ", "Câu mẫu", "Kiểu \"most nearly mean\"", "Bài luyện chương 4", "Vượt đề thật" ]
    },
    {
     "n": "05",
     "f": "05-tsp.md",
     "t": "Text Structure and Purpose",
     "p": "Phần 2: Craft and Structure",
-    "d": "Đoạn này để làm gì, được dựng thế nào, và câu gạch chân giữ vai trò gì"
+    "d": "Đoạn này để làm gì, được dựng thế nào, và câu gạch chân giữ vai trò gì",
+    "h": [ "Nói và làm là hai việc khác nhau", "Cách nghĩ từng bước", "Bẫy riêng của dạng này", "Ba câu giải mẫu, từng bước nghĩ", "Câu mẫu", "Bài luyện chương 5", "Vượt đề thật" ]
    },
    {
     "n": "06",
     "f": "06-ctc.md",
     "t": "Cross-Text Connections",
     "p": "Phần 2: Craft and Structure",
-    "d": "Hai đoạn ngắn, hai ý kiến: tác giả đoạn 2 sẽ nói gì về đoạn 1?"
+    "d": "Hai đoạn ngắn, hai ý kiến: tác giả đoạn 2 sẽ nói gì về đoạn 1?",
+    "h": [ "Bốn bước", "Phản bác một phần là đáp án hay gặp nhất", "Bẫy riêng", "Hai câu giải mẫu, từng bước nghĩ", "Câu mẫu", "Bài luyện chương 6", "Vượt đề thật" ]
    },
    {
     "n": "07",
     "f": "07-cid.md",
     "t": "Central Ideas and Details",
     "p": "Phần 3: Information and Ideas",
-    "d": "Ý chính của cả đoạn, hoặc một chi tiết đoạn nói rõ"
+    "d": "Ý chính của cả đoạn, hoặc một chi tiết đoạn nói rõ",
+    "h": [ "Ý chính: phép thử cái ô", "Chi tiết: chỉ tay vào dòng", "Truyện: cảm xúc phải có bằng chứng", "Ba câu giải mẫu, từng bước nghĩ", "Câu mẫu", "Bài luyện chương 7", "Vượt đề thật" ]
    },
    {
     "n": "08",
     "f": "08-cot.md",
     "t": "Command of Evidence: bằng chứng bằng lời",
     "p": "Phần 3: Information and Ideas",
-    "d": "Tìm phát hiện ủng hộ, làm yếu, hoặc minh họa cho một luận điểm"
+    "d": "Tìm phát hiện ủng hộ, làm yếu, hoặc minh họa cho một luận điểm",
+    "h": [ "Tháo luận điểm thành mảnh", "Ba tầng của câu khó", "Bảng làm yếu", "Câu trích thơ và truyện", "Ba câu giải mẫu, từng bước nghĩ", "Câu mẫu", "Bài luyện chương 8", "Vượt đề thật" ]
    },
    {
     "n": "09",
     "f": "09-coq.md",
     "t": "Command of Evidence: bảng và biểu đồ",
     "p": "Phần 3: Information and Ideas",
-    "d": "Số liệu đúng chưa đủ, phải là số liệu chứng minh đúng ý"
+    "d": "Số liệu đúng chưa đủ, phải là số liệu chứng minh đúng ý",
+    "h": [ "Thứ tự làm, tiết kiệm nhất", "Bẫy số liệu", "Hai câu giải mẫu, từng bước nghĩ", "Câu mẫu", "Bài luyện chương 9", "Vượt đề thật" ]
    },
    {
     "n": "10",
     "f": "10-inf.md",
     "t": "Inferences",
     "p": "Phần 3: Information and Ideas",
-    "d": "Hoàn thành lập luận: kết luận nào bắt buộc phải theo sau?"
+    "d": "Hoàn thành lập luận: kết luận nào bắt buộc phải theo sau?",
+    "h": [ "Cách nghĩ: gom dữ kiện rồi cộng", "Đi đúng một bước", "Từ dẫn trước chỗ trống", "Ba khung lập luận hay gặp", "Ba câu giải mẫu, từng bước nghĩ", "Câu mẫu", "Bài luyện chương 10", "Vượt đề thật" ]
    },
    {
     "n": "11",
     "f": "11-ngu-phap.md",
     "t": "Ngữ pháp trong 15 phút: bảng tra nhanh",
     "p": "Phần 4: Writing",
-    "d": "Tóm tắt cuốn Ngữ pháp cho DSAT trong ba bảng, để ôn trước ngày thi"
+    "d": "Tóm tắt cuốn Ngữ pháp cho DSAT trong ba bảng, để ôn trước ngày thi",
+    "h": [ "Bốn đáp án khác nhau ở đâu?", "Bảng dấu câu", "Bốn lỗi học sinh Việt mất điểm nhiều nhất", "Câu mẫu", "Bài luyện chương 11" ]
    },
    {
     "n": "12",
     "f": "12-tra.md",
     "t": "Transitions",
     "p": "Phần 4: Writing",
-    "d": "Chọn từ nối theo quan hệ giữa hai câu, không theo cảm giác"
+    "d": "Chọn từ nối theo quan hệ giữa hai câu, không theo cảm giác",
+    "h": [ "Bảng từ nối theo quan hệ", "Cách nghĩ", "Các cặp dễ nhầm", "Ba câu giải mẫu, từng bước nghĩ", "Câu mẫu", "Bài luyện chương 12", "Vượt đề thật" ]
    },
    {
     "n": "13",
     "f": "13-syn.md",
     "t": "Rhetorical Synthesis",
     "p": "Phần 4: Writing",
-    "d": "Ghi chú của học sinh và một mục tiêu: chỉ mục tiêu quyết định đáp án"
+    "d": "Ghi chú của học sinh và một mục tiêu: chỉ mục tiêu quyết định đáp án",
+    "h": [ "Quy trình 40 giây", "Mục tiêu và dấu hiệu của đáp án đúng", "Hai câu giải mẫu, từng bước nghĩ", "Câu mẫu", "Bài luyện chương 13", "Vượt đề thật" ]
    },
    {
     "n": "14",
     "f": "14-nhip.md",
     "t": "Nhịp thời gian và cách xử lý câu kẹt",
     "p": "Phần 5: Vào phòng thi",
-    "d": "32 phút cho 27 câu: tiêu ở đâu, tiết kiệm ở đâu"
+    "d": "32 phút cho 27 câu: tiêu ở đâu, tiết kiệm ở đâu",
+    "h": [ "Ba mốc kiểm tra đồng hồ", "Quy tắc hai lượt", "Còn hai đáp án: phép thử cuối", "Công cụ trong phòng thi", "Một module thật diễn ra thế nào" ]
    },
    {
     "n": "15",
     "f": "15-ke-hoach.md",
     "t": "Kế hoạch 6 tuần cho phần đọc viết",
     "p": "Phần 5: Vào phòng thi",
-    "d": "Mỗi ngày 60 phút: học, làm, chữa. Phần chữa quan trọng nhất"
+    "d": "Mỗi ngày 60 phút: học, làm, chữa. Phần chữa quan trọng nhất",
+    "h": [ "Một buổi 60 phút", "Chữa một câu cho đáng", "Mỗi lỗi một liều thuốc" ]
    },
    {
     "n": "16",
     "f": "16-bai-tron.md",
     "t": "Bài trộn 27 câu, 32 phút",
     "p": "Phần 5: Vào phòng thi",
-    "d": "Đúng thứ tự và số câu của một module thật"
+    "d": "Đúng thứ tự và số câu của một module thật",
+    "h": [ "Câu 1 đến 9, Craft and Structure", "Câu 10 đến 16, Information and Ideas", "Câu 17 đến 23, Standard English Conventions", "Câu 24 đến 27, Expression of Ideas", "Đọc kết quả" ]
    },
    {
     "n": "17",
     "f": "17-bay.md",
     "t": "Từ điển đáp án sai",
     "p": "Phần 6: Sổ tay",
-    "d": "Mười kiểu đáp án sai lặp lại trong mọi dạng, cách nhận ra và cách gọi tên"
+    "d": "Mười kiểu đáp án sai lặp lại trong mọi dạng, cách nhận ra và cách gọi tên",
+    "h": [ "Mười kiểu đáp án sai", "Dạng câu nào hay có bẫy nào" ]
    },
    {
     "n": "18",
     "f": "18-van-chuong.md",
     "t": "Văn chương: truyện, thơ và kịch",
     "p": "Phần 7: Đào sâu",
-    "d": "Đọc câu cổ, câu đảo, giọng mỉa mai; hai bài thơ, một cảnh kịch, hai đoạn truyện mổ từng dòng"
+    "d": "Đọc câu cổ, câu đảo, giọng mỉa mai; hai bài thơ, một cảnh kịch, hai đoạn truyện mổ từng dòng",
+    "h": [ "Ba chất liệu, ba cách vào bài", "Từ cổ hay gặp", "Từ quen mang nghĩa cũ", "Đưa câu đảo về trật tự thường", "Năm đoạn mổ từng dòng", "Câu hỏi chọn câu trích", "Tác phẩm thật", "Luyện thêm" ]
    },
    {
     "n": "19",
     "f": "19-bieu-do.md",
     "t": "Đọc biểu đồ cột và biểu đồ đường",
     "p": "Phần 7: Đào sâu",
-    "d": "Từ hình sang câu: trục, đơn vị, khoảng cách giữa hai đường, và chín câu luyện có biểu đồ"
+    "d": "Từ hình sang câu: trục, đơn vị, khoảng cách giữa hai đường, và chín câu luyện có biểu đồ",
+    "h": [ "Mười lăm giây đầu tiên", "Biểu đồ cột: so cao thấp", "Biểu đồ đường: nhìn sự thay đổi", "Tăng bao nhiêu, và tăng gấp mấy", "Hai câu giải mẫu, từng bước nghĩ", "Khởi động", "Khó hơn", "Vượt đề thật" ]
    }
   ]
  },
@@ -656,189 +743,215 @@
   "d": "Đủ 19 kỹ năng Toán của đề, kèm từ vựng Toán tiếng Anh và cách dùng máy tính đồ thị.",
   "q": 250,
   "pdf": "adsat-math.pdf",
-  "mb": 6.7,
+  "mb": 7,
   "ch": [
    {
     "n": "01",
     "f": "01-ban-do.md",
     "t": "Bản đồ phần Math",
     "p": "Phần 1: Nền móng",
-    "d": "44 câu, 70 phút, 19 kỹ năng. Toán không khó bằng cách hỏi"
+    "d": "44 câu, 70 phút, 19 kỹ năng. Toán không khó bằng cách hỏi",
+    "h": [ "Vì sao học sinh Việt giỏi Toán vẫn mất điểm", "Bốn bước cho mọi câu", "Đáp án sai được làm ra thế nào", "Thời gian" ]
    },
    {
     "n": "02",
     "f": "02-tieng-anh.md",
     "t": "Tiếng Anh trong đề Toán",
     "p": "Phần 1: Nền móng",
-    "d": "Hơn 100 từ và cụm từ quyết định phương trình"
+    "d": "Hơn 100 từ và cụm từ quyết định phương trình",
+    "h": [ "Phép tính", "Dấu bất phương trình", "Số", "Phần trăm", "Hàm số và đồ thị", "Hình học", "Dữ liệu" ]
    },
    {
     "n": "03",
     "f": "03-desmos.md",
     "t": "Desmos: khi nào dùng, dùng thế nào",
     "p": "Phần 1: Nền móng",
-    "d": "Bảy thao tác đủ dùng cho cả kỳ thi, và khi nào giải tay nhanh hơn"
+    "d": "Bảy thao tác đủ dùng cho cả kỳ thi, và khi nào giải tay nhanh hơn",
+    "h": [ "Bảy thao tác", "Khi nào dùng, khi nào không", "Ba lỗi khi dùng máy", "Thay số, công cụ thứ hai", "Tám bài giải bằng Desmos, từng phím một" ]
    },
    {
     "n": "04",
     "f": "04-le1.md",
     "t": "Linear equations in one variable",
     "p": "Phần 2: Algebra",
-    "d": "Phương trình bậc nhất một ẩn, và câu hỏi về số nghiệm"
+    "d": "Phương trình bậc nhất một ẩn, và câu hỏi về số nghiệm",
+    "h": [ "Đọc thứ được hỏi trước", "Số nghiệm", "Lập phương trình từ lời văn", "Phương trình có mẫu số", "Năm dạng câu trong đề", "Bài luyện chương 4", "Vượt đề thật" ]
    },
    {
     "n": "05",
     "f": "05-le2.md",
     "t": "Linear equations in two variables",
     "p": "Phần 2: Algebra",
-    "d": "Đường thẳng: hệ số góc, giao điểm, song song, vuông góc"
+    "d": "Đường thẳng: hệ số góc, giao điểm, song song, vuông góc",
+    "h": [ "Song song và vuông góc", "Phương trình trong đời thực", "Tìm điểm nằm trên đường", "Năm dạng câu trong đề", "Bài luyện chương 5", "Vượt đề thật" ]
    },
    {
     "n": "06",
     "f": "06-lf.md",
     "t": "Linear functions",
     "p": "Phần 2: Algebra",
-    "d": "Hàm bậc nhất: đọc ký hiệu, đọc bảng, hiểu ý nghĩa con số"
+    "d": "Hàm bậc nhất: đọc ký hiệu, đọc bảng, hiểu ý nghĩa con số",
+    "h": [ "Ký hiệu", "Từ bảng sang hàm", "Ý nghĩa trong ngữ cảnh", "Tịnh tiến", "Năm dạng câu trong đề", "Bài luyện chương 6", "Vượt đề thật" ]
    },
    {
     "n": "07",
     "f": "07-sys.md",
     "t": "Systems of two linear equations",
     "p": "Phần 2: Algebra",
-    "d": "Hệ hai phương trình: ba cách giải, và ba khả năng về số nghiệm"
+    "d": "Hệ hai phương trình: ba cách giải, và ba khả năng về số nghiệm",
+    "h": [ "Ba cách, chọn theo hình dạng", "Số nghiệm", "Bài toán lời văn", "Năm dạng câu trong đề", "Bài luyện chương 7", "Vượt đề thật" ]
    },
    {
     "n": "08",
     "f": "08-inq.md",
     "t": "Linear inequalities",
     "p": "Phần 2: Algebra",
-    "d": "Bất phương trình, làm tròn đúng chiều, và vùng nghiệm"
+    "d": "Bất phương trình, làm tròn đúng chiều, và vùng nghiệm",
+    "h": [ "Một quy tắc phải nhớ", "Làm tròn trong bài thực tế", "Vùng nghiệm trên mặt phẳng", "Tìm giá trị lớn nhất, nhỏ nhất", "Bốn dạng câu trong đề", "Bài luyện chương 8", "Vượt đề thật" ]
    },
    {
     "n": "09",
     "f": "09-eqv.md",
     "t": "Equivalent expressions",
     "p": "Phần 3: Advanced Math",
-    "d": "Khai triển, phân tích thành nhân tử, lũy thừa, phân thức"
+    "d": "Khai triển, phân tích thành nhân tử, lũy thừa, phân thức",
+    "h": [ "Hằng đẳng thức phải thuộc", "Phân tích $ax^2 + bx + c$", "Lũy thừa", "Phân thức", "Hai cách kiểm tra 15 giây", "Sáu dạng câu trong đề", "Bài luyện chương 9", "Vượt đề thật" ]
    },
    {
     "n": "10",
     "f": "10-nle.md",
     "t": "Nonlinear equations and systems",
     "p": "Phần 3: Advanced Math",
-    "d": "Phương trình bậc hai, căn, giá trị tuyệt đối, hệ có parabol"
+    "d": "Phương trình bậc hai, căn, giá trị tuyệt đối, hệ có parabol",
+    "h": [ "Bốn đường giải phương trình bậc hai", "Discriminant (delta)", "Tổng và tích hai nghiệm", "Phương trình có căn", "Giá trị tuyệt đối", "Hệ gồm đường thẳng và parabol", "Sáu dạng câu trong đề", "Bài luyện chương 10", "Vượt đề thật" ]
    },
    {
     "n": "11",
     "f": "11-nlf.md",
     "t": "Nonlinear functions",
     "p": "Phần 3: Advanced Math",
-    "d": "Parabol ba dạng, hàm mũ, đa thức và đồ thị"
+    "d": "Parabol ba dạng, hàm mũ, đa thức và đồ thị",
+    "h": [ "Parabol có ba bộ mặt", "Hàm mũ", "Bậc nhất hay mũ?", "Đa thức", "Đơn vị thời gian trong số mũ", "Sáu dạng câu trong đề", "Bài luyện chương 11", "Vượt đề thật" ]
    },
    {
     "n": "12",
     "f": "12-rat.md",
     "t": "Ratios, rates, and units",
     "p": "Phần 4: Data Analysis",
-    "d": "Tỉ lệ, tốc độ và đổi đơn vị không bao giờ nhầm nhân với chia"
+    "d": "Tỉ lệ, tốc độ và đổi đơn vị không bao giờ nhầm nhân với chia",
+    "h": [ "Phần và tổng", "Đổi đơn vị bằng triệt tiêu", "Đơn vị Mỹ hay gặp", "Khối lượng riêng", "Năm dạng câu trong đề", "Bài luyện chương 12", "Vượt đề thật" ]
    },
    {
     "n": "13",
     "f": "13-pct.md",
     "t": "Percentages",
     "p": "Phần 4: Data Analysis",
-    "d": "Mọi bài phần trăm là một phép nhân. Câu hỏi duy nhất: phần trăm của cái gì?"
+    "d": "Mọi bài phần trăm là một phép nhân. Câu hỏi duy nhất: phần trăm của cái gì?",
+    "h": [ "Đi ngược", "Nhiều lần liên tiếp", "Phần trăm thay đổi", "Chuỗi a, b, c", "Năm dạng câu trong đề", "Bài luyện chương 13", "Vượt đề thật" ]
    },
    {
     "n": "14",
     "f": "14-dat1.md",
     "t": "One-variable data",
     "p": "Phần 4: Data Analysis",
-    "d": "Mean, median, standard deviation và ảnh hưởng của giá trị lạ"
+    "d": "Mean, median, standard deviation và ảnh hưởng của giá trị lạ",
+    "h": [ "Mean là bài toán tổng", "Median từ bảng tần số", "Standard deviation: so bằng mắt", "Năm dạng câu trong đề", "Bài luyện chương 14", "Vượt đề thật" ]
    },
    {
     "n": "15",
     "f": "15-dat2.md",
     "t": "Two-variable data",
     "p": "Phần 4: Data Analysis",
-    "d": "Đồ thị phân tán, đường khớp nhất, tuyến tính hay mũ"
+    "d": "Đồ thị phân tán, đường khớp nhất, tuyến tính hay mũ",
+    "h": [ "Đọc đường khớp nhất (line of best fit)", "Điểm nằm trên hay dưới đường", "Chọn mô hình", "Bốn dạng câu trong đề", "Bài luyện chương 15", "Vượt đề thật" ]
    },
    {
     "n": "16",
     "f": "16-prb.md",
     "t": "Probability",
     "p": "Phần 4: Data Analysis",
-    "d": "Xác suất từ bảng: chọn đúng mẫu số là xong"
+    "d": "Xác suất từ bảng: chọn đúng mẫu số là xong",
+    "h": [ "Khi bảng không cho số mà cho phần trăm", "Phần bù", "Bốn dạng câu trong đề", "Bài luyện chương 16", "Vượt đề thật" ]
    },
    {
     "n": "17",
     "f": "17-infs.md",
     "t": "Inference and margin of error",
     "p": "Phần 4: Data Analysis",
-    "d": "Từ mẫu suy ra tổng thể, và hiểu đúng biên sai số"
+    "d": "Từ mẫu suy ra tổng thể, và hiểu đúng biên sai số",
+    "h": [ "1. Ước lượng", "2. Khoảng hợp lý", "3. Thu hẹp biên sai số", "Ba dạng câu trong đề", "Bài luyện chương 17", "Vượt đề thật" ]
    },
    {
     "n": "18",
     "f": "18-clm.md",
     "t": "Evaluating statistical claims",
     "p": "Phần 4: Data Analysis",
-    "d": "Hai chữ random quyết định được kết luận đến đâu"
+    "d": "Hai chữ random quyết định được kết luận đến đâu",
+    "h": [ "Mẫu lệch (biased sample)", "Ba dạng câu trong đề", "Bài luyện chương 18", "Vượt đề thật" ]
    },
    {
     "n": "19",
     "f": "19-arv.md",
     "t": "Area and volume",
     "p": "Phần 5: Geometry and Trigonometry",
-    "d": "Diện tích, thể tích, và quy tắc tỉ lệ bình phương, lập phương"
+    "d": "Diện tích, thể tích, và quy tắc tỉ lệ bình phương, lập phương",
+    "h": [ "Tỉ lệ", "Diện tích toàn phần (surface area)", "Năm dạng câu trong đề", "Bài luyện chương 19", "Vượt đề thật" ]
    },
    {
     "n": "20",
     "f": "20-ang.md",
     "t": "Lines, angles, and triangles",
     "p": "Phần 5: Geometry and Trigonometry",
-    "d": "Song song, góc ngoài, tam giác cân và đồng dạng"
+    "d": "Song song, góc ngoài, tam giác cân và đồng dạng",
+    "h": [ "Các quy tắc đủ dùng", "Đồng dạng (similar)", "Năm dạng câu trong đề", "Bài luyện chương 20", "Vượt đề thật" ]
    },
    {
     "n": "21",
     "f": "21-tri.md",
     "t": "Right triangles and trigonometry",
     "p": "Phần 5: Geometry and Trigonometry",
-    "d": "Pythagoras, hai tam giác đặc biệt, sin và cos của góc phụ nhau"
+    "d": "Pythagoras, hai tam giác đặc biệt, sin và cos của góc phụ nhau",
+    "h": [ "Pythagoras và các bộ số nên nhớ", "Hai tam giác đặc biệt", "SOH CAH TOA", "Góc phụ nhau", "Năm dạng câu trong đề", "Bài luyện chương 21", "Vượt đề thật" ]
    },
    {
     "n": "22",
     "f": "22-cir.md",
     "t": "Circles",
     "p": "Phần 5: Geometry and Trigonometry",
-    "d": "Phương trình đường tròn, cung, hình quạt, radian"
+    "d": "Phương trình đường tròn, cung, hình quạt, radian",
+    "h": [ "Phương trình", "Hoàn thành bình phương (completing the square)", "Cung và hình quạt", "Góc và tiếp tuyến", "Sáu dạng câu trong đề", "Bài luyện chương 22", "Vượt đề thật" ]
    },
    {
     "n": "23",
     "f": "23-spr.md",
     "t": "Câu tự điền và cách kiểm tra",
     "p": "Phần 6: Vào phòng thi",
-    "d": "Quy tắc nhập đáp án, và bốn phép thử 10 giây"
+    "d": "Quy tắc nhập đáp án, và bốn phép thử 10 giây",
+    "h": [ "Quy tắc nhập", "Bốn phép thử", "Nhịp cho một module 35 phút" ]
    },
    {
     "n": "24",
     "f": "24-bai-tron.md",
     "t": "Bài trộn 22 câu, 35 phút",
     "p": "Phần 6: Vào phòng thi",
-    "d": "Đúng số câu và thời gian của một module thật"
+    "d": "Đúng số câu và thời gian của một module thật",
+    "h": [ "Câu 1 đến 8, dễ", "Câu 9 đến 16, vừa", "Câu 17 đến 22, khó", "Đọc kết quả" ]
    },
    {
     "n": "25",
     "f": "25-goc-nho.md",
     "t": "Mười hai góc nhỏ hay bị bỏ qua",
     "p": "Phần 7: Sổ tay",
-    "d": "Các ý ít ra nhưng vẫn ra: căn thức, hàm hợp, đọc hàm từ bảng, lãi kép, histogram, box plot, đường khớp, lượng giác radian"
+    "d": "Các ý ít ra nhưng vẫn ra: căn thức, hàm hợp, đọc hàm từ bảng, lãi kép, histogram, box plot, đường khớp, lượng giác radian",
+    "h": [ "Đại số và hàm số", "Dữ liệu", "Hình học và lượng giác" ]
    },
    {
     "n": "26",
     "f": "26-so-tay-cong-thuc.md",
     "t": "Sổ tay công thức: đề cho gì, phải thuộc gì",
     "p": "Phần 7: Sổ tay",
-    "d": "Hai trang để in ra dán góc học tập, kèm bảng dịch câu hỏi sang phép tính"
+    "d": "Hai trang để in ra dán góc học tập, kèm bảng dịch câu hỏi sang phép tính",
+    "h": [ "Đề đã cho sẵn (mở bằng nút Reference)", "Đề không cho: phải thuộc", "Câu hỏi nói gì, tay làm gì", "Hai mươi cụm từ dễ đọc nhầm" ]
    }
   ]
  },
@@ -851,140 +964,159 @@
   "d": "Những câu phân loại 1500 và 1600: mỗi câu có phần cách nghĩ, lời giải và lý do đáp án á quân vẫn thua.",
   "q": 238,
   "pdf": "adsat-x.pdf",
-  "mb": 5.5,
+  "mb": 5.7,
   "ch": [
    {
     "n": "01",
     "f": "01-khoang-cach.md",
     "t": "From 1450 to 1600",
     "p": "Part 1: Tư duy của điểm tuyệt đối",
-    "d": "Những điểm cuối không nằm ở kiến thức mới mà ở độ chính xác khi suy nghĩ"
+    "d": "Những điểm cuối không nằm ở kiến thức mới mà ở độ chính xác khi suy nghĩ",
+    "h": [ "Con số để hình dung", "The runner-up rule", "Ba loại lỗi còn lại ở mức trên 1450", "Cách dùng cuốn này" ]
    },
    {
     "n": "02",
     "f": "02-doc-giong.md",
     "t": "Reading tone, irony, and restraint",
     "p": "Part 1: Tư duy của điểm tuyệt đối",
-    "d": "Đoạn khó không khó vì từ mà vì người viết không nói thẳng"
+    "d": "Đoạn khó không khó vì từ mà vì người viết không nói thẳng",
+    "h": [ "1. Irony: nói một đằng, ý một nẻo", "2. Concession: nhường một bước để tiến hai bước", "3. Qualification: thu hẹp lại", "4. Restraint: truyện kể mà không bình luận" ]
    },
    {
     "n": "03",
     "f": "03-wic.md",
     "t": "Words in Context at the top level",
     "p": "Part 2: Reading and Writing, câu cực khó",
-    "d": "Khi cả bốn từ đều hợp chủ đề, chỉ logic của câu quyết định"
+    "d": "Khi cả bốn từ đều hợp chủ đề, chỉ logic của câu quyết định",
+    "h": [ "Four checks", "Mổ hai câu cực khó", "Practice, chapter 3" ]
    },
    {
     "n": "04",
     "f": "04-tsp.md",
     "t": "Purpose and structure when the text turns twice",
     "p": "Part 2: Reading and Writing, câu cực khó",
-    "d": "Nêu ý, bác lại, rồi bác cả lời bác"
+    "d": "Nêu ý, bác lại, rồi bác cả lời bác",
+    "h": [ "Verb ladder", "Function questions: before and after", "Mổ một đoạn rẽ hai lần", "Practice, chapter 4" ]
    },
    {
     "n": "05",
     "f": "05-ctc.md",
     "t": "Two texts, one precise disagreement",
     "p": "Part 2: Reading and Writing, câu cực khó",
-    "d": "Hai tác giả đồng ý nhiều hơn bạn tưởng. Điểm nằm ở chỗ họ rẽ nhau"
+    "d": "Hai tác giả đồng ý nhiều hơn bạn tưởng. Điểm nằm ở chỗ họ rẽ nhau",
+    "h": [ "Mổ một cặp đoạn cực khó", "Practice, chapter 5" ]
    },
    {
     "n": "06",
     "f": "06-cid.md",
     "t": "Central ideas behind images",
     "p": "Part 2: Reading and Writing, câu cực khó",
-    "d": "Bỏ hình ảnh đi, tác giả đang nói một điều rất đơn giản"
+    "d": "Bỏ hình ảnh đi, tác giả đang nói một điều rất đơn giản",
+    "h": [ "Three steps for essays", "Three steps for fiction", "Mổ một đoạn tiểu luận nhiều hình ảnh", "Practice, chapter 6" ]
    },
    {
     "n": "07",
     "f": "07-cot.md",
     "t": "Evidence that separates two stories",
     "p": "Part 2: Reading and Writing, câu cực khó",
-    "d": "Bằng chứng chỉ có giá trị khi câu chuyện kia không giải thích được nó"
+    "d": "Bằng chứng chỉ có giá trị khi câu chuyện kia không giải thích được nó",
+    "h": [ "The rival-story method", "Bốn đối thủ quen mặt", "Quotations", "Mổ một câu bằng chứng có đối thủ", "Practice, chapter 7" ]
    },
    {
     "n": "08",
     "f": "08-coq.md",
     "t": "Data that argues",
     "p": "Part 2: Reading and Writing, câu cực khó",
-    "d": "Hai hiệu số, tỉ lệ bên trong nhóm, và nghịch lý Simpson"
+    "d": "Hai hiệu số, tỉ lệ bên trong nhóm, và nghịch lý Simpson",
+    "h": [ "Ba công việc khó nhất của số liệu", "Đọc chỗ trống như một bản đặt hàng", "Mổ một bảng có nghịch lý", "Practice, chapter 8" ]
    },
    {
     "n": "09",
     "f": "09-inf.md",
     "t": "Inference with no spare facts",
     "p": "Part 2: Reading and Writing, câu cực khó",
-    "d": "Mỗi dữ kiện là một ràng buộc. Kết luận đúng dùng hết mọi ràng buộc"
+    "d": "Mỗi dữ kiện là một ràng buộc. Kết luận đúng dùng hết mọi ràng buộc",
+    "h": [ "Constraint table", "Survivorship and missing data", "Two groups, one difference", "Mổ một câu suy luận bốn ràng buộc", "Practice, chapter 9" ]
    },
    {
     "n": "10",
     "f": "10-sec.md",
     "t": "Grammar under camouflage",
     "p": "Part 2: Reading and Writing, câu cực khó",
-    "d": "Quy tắc vẫn cũ, chỉ có câu dài hơn và giấu kỹ hơn"
+    "d": "Quy tắc vẫn cũ, chỉ có câu dài hơn và giấu kỹ hơn",
+    "h": [ "Mổ bốn câu ngữ pháp ngụy trang", "Practice, chapter 10" ]
    },
    {
     "n": "11",
     "f": "11-eoi.md",
     "t": "Transitions and synthesis with a twist",
     "p": "Part 2: Reading and Writing, câu cực khó",
-    "d": "Từ nối hiếm gặp và mục tiêu có ba điều kiện"
+    "d": "Từ nối hiếm gặp và mục tiêu có ba điều kiện",
+    "h": [ "Từ nối ít gặp", "Synthesis: ba điều kiện", "Mổ một câu Transitions và một câu Synthesis", "Practice, chapter 11" ]
    },
    {
     "n": "12",
     "f": "12-nam-nuoc.md",
     "t": "Five moves for hard math",
     "p": "Part 3: Math, câu cực khó",
-    "d": "Năm nước đi mở được gần như mọi câu cuối module"
+    "d": "Năm nước đi mở được gần như mọi câu cuối module",
+    "h": [ "1. Ask for less", "2. Match the forms", "3. Use the symmetry", "4. Let the parameter vanish", "5. Find what does not change", "Năm nước đi trên năm bài thật khó", "Khi hai nước đi phải phối hợp", "Phép thử của điểm 800" ]
    },
    {
     "n": "13",
     "f": "13-dai-so.md",
     "t": "Algebra at the limit",
     "p": "Part 3: Math, câu cực khó",
-    "d": "Tham số, số nghiệm, hàm lồng nhau và bài toán lời văn nhiều điều kiện"
+    "d": "Tham số, số nghiệm, hàm lồng nhau và bài toán lời văn nhiều điều kiện",
+    "h": [ "Số nghiệm, viết gọn", "Hàm viết lạ", "Lời văn nhiều điều kiện", "Bốn kiểu câu khóa điểm 800", "Practice, chapter 13" ]
    },
    {
     "n": "14",
     "f": "14-nang-cao.md",
     "t": "Advanced Math at the limit",
     "p": "Part 3: Math, câu cực khó",
-    "d": "Parabol, tham số trong delta, hàm mũ và đa thức"
+    "d": "Parabol, tham số trong delta, hàm mũ và đa thức",
+    "h": [ "Bản đồ phản xạ", "Biến đổi hàm số, tách làm ba", "Hàm mũ và đơn vị thời gian", "Năm kiểu câu khóa điểm 800", "Practice, chapter 14" ]
    },
    {
     "n": "15",
     "f": "15-du-lieu-hinh.md",
     "t": "Data and geometry at the limit",
     "p": "Part 3: Math, câu cực khó",
-    "d": "Phần trăm lồng nhau, ép giá trị, tỉ lệ diện tích, đường tròn và tam giác ẩn"
+    "d": "Phần trăm lồng nhau, ép giá trị, tỉ lệ diện tích, đường tròn và tam giác ẩn",
+    "h": [ "Dữ liệu", "Hình học", "Năm kiểu câu khóa điểm 800", "Practice, chapter 15, data", "Practice, chapter 15, geometry" ]
    },
    {
     "n": "16",
     "f": "16-module-kho.md",
     "t": "Running the hard module",
     "p": "Part 4: Ngày thi",
-    "d": "Ba lượt, quy tắc 60 giây, và sổ lỗi của người nhắm 1600"
+    "d": "Ba lượt, quy tắc 60 giây, và sổ lỗi của người nhắm 1600",
+    "h": [ "Three passes", "When to change an answer", "Sổ lỗi ở mức này", "Hai tuần cuối", "Một module khó, từng phút" ]
    },
    {
     "n": "17",
     "f": "17-mo-phong.md",
     "t": "Hard simulation: 22 câu Math, 35 phút",
     "p": "Part 4: Ngày thi",
-    "d": "Khó hơn module khó thật. Mục tiêu: 18 câu"
+    "d": "Khó hơn module khó thật. Mục tiêu: 18 câu",
+    "h": [ "Câu 1 đến 11", "Câu 12 đến 22", "Đọc kết quả" ]
    },
    {
     "n": "18",
     "f": "18-doan-dai.md",
     "t": "Long passages: đoạn dài hơn đề thật",
     "p": "Part 5: Vượt đề thật",
-    "d": "16 đoạn, trung bình hơn 170 từ, dài hơn mức tối đa 150 từ của đề"
+    "d": "16 đoạn, trung bình hơn 170 từ, dài hơn mức tối đa 150 từ của đề",
+    "h": [ "Đọc đoạn 200 từ mà không phải đọc lại", "Nhịp luyện", "Nhóm 1, tìm ý chính và suy luận", "Nhóm 2, chức năng, bằng chứng, hai đoạn văn", "Nhóm 3, từ vựng, ghi chú, từ nối" ]
    },
    {
     "n": "19",
     "f": "19-toan-vuot-suc.md",
     "t": "Math overload: 30 câu cực khó, 50 phút",
     "p": "Part 5: Vượt đề thật",
-    "d": "Dài hơn module thật 8 câu, và mọi câu đều ở mức cực khó"
+    "d": "Dài hơn module thật 8 câu, và mọi câu đều ở mức cực khó",
+    "h": [ "Trước khi bắt đầu", "Câu 1 đến 10", "Câu 11 đến 20", "Câu 21 đến 30", "Đọc kết quả" ]
    }
   ]
  },
@@ -997,133 +1129,151 @@
   "d": "Hơn 450 câu khác với sách chính, xếp theo dạng và mức khó, cộng bốn module trộn và hai module dài hơn đề thật, tính giờ. Câu nào cũng giải thích từng đáp án sai.",
   "q": 460,
   "pdf": "adsat-bt.pdf",
-  "mb": 8.7,
+  "mb": 9,
   "ch": [
    {
     "n": "01",
     "f": "01-cach-dung.md",
     "t": "Cách dùng tập bài tập này",
     "p": "Mở đầu",
-    "d": "11 dạng, bốn mức khó, bốn module trộn tính giờ, rồi hai module vượt sức dài và khó hơn đề thật"
+    "d": "11 dạng, bốn mức khó, bốn module trộn tính giờ, rồi hai module vượt sức dài và khó hơn đề thật",
+    "h": [ "Cách dùng", "Bảng theo dõi" ]
    },
    {
     "n": "02",
     "f": "02-wic.md",
     "t": "Words in Context",
     "p": "Phần 1: Craft and Structure",
-    "d": "Từ vựng trong ngữ cảnh"
+    "d": "Từ vựng trong ngữ cảnh",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "03",
     "f": "03-tsp.md",
     "t": "Text Structure and Purpose",
     "p": "Phần 1: Craft and Structure",
-    "d": "Cấu trúc và mục đích đoạn văn"
+    "d": "Cấu trúc và mục đích đoạn văn",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "04",
     "f": "04-ctc.md",
     "t": "Cross-Text Connections",
     "p": "Phần 1: Craft and Structure",
-    "d": "So sánh hai đoạn văn"
+    "d": "So sánh hai đoạn văn",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "05",
     "f": "05-cid.md",
     "t": "Central Ideas and Details",
     "p": "Phần 2: Information and Ideas",
-    "d": "Ý chính và chi tiết"
+    "d": "Ý chính và chi tiết",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "06",
     "f": "06-cot.md",
     "t": "Command of Evidence: Textual",
     "p": "Phần 2: Information and Ideas",
-    "d": "Bằng chứng bằng lời"
+    "d": "Bằng chứng bằng lời",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "07",
     "f": "07-coq.md",
     "t": "Command of Evidence: Quantitative",
     "p": "Phần 2: Information and Ideas",
-    "d": "Bằng chứng số liệu"
+    "d": "Bằng chứng số liệu",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "08",
     "f": "08-inf.md",
     "t": "Inferences",
     "p": "Phần 2: Information and Ideas",
-    "d": "Suy luận"
+    "d": "Suy luận",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "09",
     "f": "09-bou.md",
     "t": "Boundaries",
     "p": "Phần 3: Standard English Conventions",
-    "d": "Ranh giới câu và dấu câu"
+    "d": "Ranh giới câu và dấu câu",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "10",
     "f": "10-fss.md",
     "t": "Form, Structure, and Sense",
     "p": "Phần 3: Standard English Conventions",
-    "d": "Hình thái và cấu trúc câu"
+    "d": "Hình thái và cấu trúc câu",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "11",
     "f": "11-tra.md",
     "t": "Transitions",
     "p": "Phần 4: Expression of Ideas",
-    "d": "Từ nối"
+    "d": "Từ nối",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "12",
     "f": "12-syn.md",
     "t": "Rhetorical Synthesis",
     "p": "Phần 4: Expression of Ideas",
-    "d": "Tổng hợp ghi chú"
+    "d": "Tổng hợp ghi chú",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "13",
     "f": "13-module-1.md",
     "t": "Module trộn 1: mức vừa sức",
     "p": "Phần 5: Module trộn tính giờ",
-    "d": "27 câu, 32 phút, đúng thứ tự dạng câu của đề thật"
+    "d": "27 câu, 32 phút, đúng thứ tự dạng câu của đề thật",
+    "h": [ "Craft and Structure, câu 1 đến 9", "Information and Ideas, câu 10 đến 17", "Standard English Conventions, câu 18 đến 23", "Expression of Ideas, câu 24 đến 27", "Chữa bài" ]
    },
    {
     "n": "14",
     "f": "14-module-2.md",
     "t": "Module trộn 2: mức vừa sức",
     "p": "Phần 5: Module trộn tính giờ",
-    "d": "27 câu, 32 phút, đúng thứ tự dạng câu của đề thật"
+    "d": "27 câu, 32 phút, đúng thứ tự dạng câu của đề thật",
+    "h": [ "Craft and Structure, câu 1 đến 9", "Information and Ideas, câu 10 đến 17", "Standard English Conventions, câu 18 đến 23", "Expression of Ideas, câu 24 đến 27", "Chữa bài" ]
    },
    {
     "n": "15",
     "f": "15-module-3.md",
     "t": "Module trộn 3: mức khó",
     "p": "Phần 5: Module trộn tính giờ",
-    "d": "27 câu, 32 phút, đúng thứ tự dạng câu của đề thật"
+    "d": "27 câu, 32 phút, đúng thứ tự dạng câu của đề thật",
+    "h": [ "Craft and Structure, câu 1 đến 9", "Information and Ideas, câu 10 đến 17", "Standard English Conventions, câu 18 đến 23", "Expression of Ideas, câu 24 đến 27", "Chữa bài" ]
    },
    {
     "n": "16",
     "f": "16-module-4.md",
     "t": "Module trộn 4: mức khó",
     "p": "Phần 5: Module trộn tính giờ",
-    "d": "27 câu, 32 phút, đúng thứ tự dạng câu của đề thật"
+    "d": "27 câu, 32 phút, đúng thứ tự dạng câu của đề thật",
+    "h": [ "Craft and Structure, câu 1 đến 9", "Information and Ideas, câu 10 đến 17", "Standard English Conventions, câu 18 đến 23", "Expression of Ideas, câu 24 đến 27", "Chữa bài" ]
    },
    {
     "n": "17",
     "f": "17-vuot-suc-1.md",
     "t": "Module vượt sức 1: 33 câu, 40 phút",
     "p": "Phần 6: Vượt đề thật",
-    "d": "Dài hơn và khó hơn module thật (27 câu, 32 phút), để ngày thi thấy đề thật nhẹ hơn"
+    "d": "Dài hơn và khó hơn module thật (27 câu, 32 phút), để ngày thi thấy đề thật nhẹ hơn",
+    "h": [ "Craft and Structure", "Information and Ideas", "Standard English Conventions", "Expression of Ideas", "Chữa bài" ]
    },
    {
     "n": "18",
     "f": "18-vuot-suc-2.md",
     "t": "Module vượt sức 2: 33 câu, 40 phút",
     "p": "Phần 6: Vượt đề thật",
-    "d": "Dài hơn và khó hơn module thật (27 câu, 32 phút), để ngày thi thấy đề thật nhẹ hơn"
+    "d": "Dài hơn và khó hơn module thật (27 câu, 32 phút), để ngày thi thấy đề thật nhẹ hơn",
+    "h": [ "Craft and Structure", "Information and Ideas", "Standard English Conventions", "Expression of Ideas", "Chữa bài" ]
    }
   ]
  },
@@ -1136,189 +1286,215 @@
   "d": "Gần 600 câu theo từng kỹ năng, bốn module trộn và hai module dài hơn đề thật, lời giải từng bước và cách bấm máy khi nhanh hơn.",
   "q": 585,
   "pdf": "adsat-bm.pdf",
-  "mb": 9.8,
+  "mb": 10.1,
   "ch": [
    {
     "n": "01",
     "f": "01-cach-dung.md",
     "t": "Cách dùng tập bài tập này",
     "p": "Mở đầu",
-    "d": "19 kỹ năng, bốn mức khó, bốn module trộn tính giờ, rồi hai module vượt sức dài và khó hơn đề thật"
+    "d": "19 kỹ năng, bốn mức khó, bốn module trộn tính giờ, rồi hai module vượt sức dài và khó hơn đề thật",
+    "h": [ "Cách dùng", "Bảng theo dõi" ]
    },
    {
     "n": "02",
     "f": "02-le1.md",
     "t": "Linear equations in one variable",
     "p": "Phần 1: Algebra",
-    "d": "Phương trình bậc nhất một ẩn"
+    "d": "Phương trình bậc nhất một ẩn",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "03",
     "f": "03-le2.md",
     "t": "Linear equations in two variables",
     "p": "Phần 1: Algebra",
-    "d": "Phương trình bậc nhất hai ẩn"
+    "d": "Phương trình bậc nhất hai ẩn",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "04",
     "f": "04-lf.md",
     "t": "Linear functions",
     "p": "Phần 1: Algebra",
-    "d": "Hàm số bậc nhất"
+    "d": "Hàm số bậc nhất",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "05",
     "f": "05-sys.md",
     "t": "Systems of two linear equations",
     "p": "Phần 1: Algebra",
-    "d": "Hệ hai phương trình bậc nhất"
+    "d": "Hệ hai phương trình bậc nhất",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "06",
     "f": "06-inq.md",
     "t": "Linear inequalities",
     "p": "Phần 1: Algebra",
-    "d": "Bất phương trình bậc nhất"
+    "d": "Bất phương trình bậc nhất",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "07",
     "f": "07-eqv.md",
     "t": "Equivalent expressions",
     "p": "Phần 2: Advanced Math",
-    "d": "Biểu thức tương đương"
+    "d": "Biểu thức tương đương",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "08",
     "f": "08-nle.md",
     "t": "Nonlinear equations and systems",
     "p": "Phần 2: Advanced Math",
-    "d": "Phương trình phi tuyến và hệ"
+    "d": "Phương trình phi tuyến và hệ",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "09",
     "f": "09-nlf.md",
     "t": "Nonlinear functions",
     "p": "Phần 2: Advanced Math",
-    "d": "Hàm số phi tuyến"
+    "d": "Hàm số phi tuyến",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "10",
     "f": "10-rat.md",
     "t": "Ratios, rates, and units",
     "p": "Phần 3: Problem-Solving and Data Analysis",
-    "d": "Tỉ lệ, tốc độ, đơn vị"
+    "d": "Tỉ lệ, tốc độ, đơn vị",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "11",
     "f": "11-pct.md",
     "t": "Percentages",
     "p": "Phần 3: Problem-Solving and Data Analysis",
-    "d": "Phần trăm"
+    "d": "Phần trăm",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "12",
     "f": "12-dat1.md",
     "t": "One-variable data",
     "p": "Phần 3: Problem-Solving and Data Analysis",
-    "d": "Dữ liệu một biến"
+    "d": "Dữ liệu một biến",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "13",
     "f": "13-dat2.md",
     "t": "Two-variable data",
     "p": "Phần 3: Problem-Solving and Data Analysis",
-    "d": "Dữ liệu hai biến"
+    "d": "Dữ liệu hai biến",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "14",
     "f": "14-prb.md",
     "t": "Probability",
     "p": "Phần 3: Problem-Solving and Data Analysis",
-    "d": "Xác suất"
+    "d": "Xác suất",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "15",
     "f": "15-infs.md",
     "t": "Inference and margin of error",
     "p": "Phần 3: Problem-Solving and Data Analysis",
-    "d": "Suy rộng từ mẫu, biên sai số"
+    "d": "Suy rộng từ mẫu, biên sai số",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "16",
     "f": "16-clm.md",
     "t": "Evaluating statistical claims",
     "p": "Phần 3: Problem-Solving and Data Analysis",
-    "d": "Đánh giá kết luận thống kê"
+    "d": "Đánh giá kết luận thống kê",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "17",
     "f": "17-arv.md",
     "t": "Area and volume",
     "p": "Phần 4: Geometry and Trigonometry",
-    "d": "Diện tích và thể tích"
+    "d": "Diện tích và thể tích",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "18",
     "f": "18-ang.md",
     "t": "Lines, angles, and triangles",
     "p": "Phần 4: Geometry and Trigonometry",
-    "d": "Đường thẳng, góc, tam giác"
+    "d": "Đường thẳng, góc, tam giác",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "19",
     "f": "19-tri.md",
     "t": "Right triangles and trigonometry",
     "p": "Phần 4: Geometry and Trigonometry",
-    "d": "Tam giác vuông và lượng giác"
+    "d": "Tam giác vuông và lượng giác",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "20",
     "f": "20-cir.md",
     "t": "Circles",
     "p": "Phần 4: Geometry and Trigonometry",
-    "d": "Đường tròn"
+    "d": "Đường tròn",
+    "h": [ "Nhắc nhanh", "Khởi động", "Vừa sức", "Khó", "Cực khó" ]
    },
    {
     "n": "21",
     "f": "21-module-1.md",
     "t": "Module trộn 1: mức vừa sức",
     "p": "Phần 5: Module trộn tính giờ",
-    "d": "22 câu, 35 phút, từ dễ tới khó như đề thật"
+    "d": "22 câu, 35 phút, từ dễ tới khó như đề thật",
+    "h": [ "Câu 1 đến 7", "Câu 8 đến 15", "Câu 16 đến 22", "Chữa bài" ]
    },
    {
     "n": "22",
     "f": "22-module-2.md",
     "t": "Module trộn 2: mức vừa sức",
     "p": "Phần 5: Module trộn tính giờ",
-    "d": "22 câu, 35 phút, từ dễ tới khó như đề thật"
+    "d": "22 câu, 35 phút, từ dễ tới khó như đề thật",
+    "h": [ "Câu 1 đến 7", "Câu 8 đến 15", "Câu 16 đến 22", "Chữa bài" ]
    },
    {
     "n": "23",
     "f": "23-module-3.md",
     "t": "Module trộn 3: mức khó",
     "p": "Phần 5: Module trộn tính giờ",
-    "d": "22 câu, 35 phút, từ dễ tới khó như đề thật"
+    "d": "22 câu, 35 phút, từ dễ tới khó như đề thật",
+    "h": [ "Câu 1 đến 7", "Câu 8 đến 15", "Câu 16 đến 22", "Chữa bài" ]
    },
    {
     "n": "24",
     "f": "24-module-4.md",
     "t": "Module trộn 4: mức khó",
     "p": "Phần 5: Module trộn tính giờ",
-    "d": "22 câu, 35 phút, từ dễ tới khó như đề thật"
+    "d": "22 câu, 35 phút, từ dễ tới khó như đề thật",
+    "h": [ "Câu 1 đến 7", "Câu 8 đến 15", "Câu 16 đến 22", "Chữa bài" ]
    },
    {
     "n": "25",
     "f": "25-vuot-suc-1.md",
     "t": "Module vượt sức 1: 30 câu, 50 phút",
     "p": "Phần 6: Vượt đề thật",
-    "d": "Dài hơn và khó hơn module thật (22 câu, 35 phút), để ngày thi thấy đề thật nhẹ hơn"
+    "d": "Dài hơn và khó hơn module thật (22 câu, 35 phút), để ngày thi thấy đề thật nhẹ hơn",
+    "h": [ "Câu 1 đến 10", "Câu 11 đến 20", "Câu 21 đến 30", "Chữa bài" ]
    },
    {
     "n": "26",
     "f": "26-vuot-suc-2.md",
     "t": "Module vượt sức 2: 30 câu, 50 phút",
     "p": "Phần 6: Vượt đề thật",
-    "d": "Dài hơn và khó hơn module thật (22 câu, 35 phút), để ngày thi thấy đề thật nhẹ hơn"
+    "d": "Dài hơn và khó hơn module thật (22 câu, 35 phút), để ngày thi thấy đề thật nhẹ hơn",
+    "h": [ "Câu 1 đến 10", "Câu 11 đến 20", "Câu 21 đến 30", "Chữa bài" ]
    }
   ]
  },
@@ -1331,182 +1507,207 @@
   "d": "Giáo án từng buổi: mục tiêu, thời lượng, câu hỏi gợi mở có đáp án, lời dẫn, lỗi học sinh sẽ mắc, cách chia trình độ và bài về nhà.",
   "q": 238,
   "pdf": "adsat-gv.pdf",
-  "mb": 8.4,
+  "mb": 8.7,
   "ch": [
    {
     "n": "01",
     "f": "01-cach-dung.md",
     "t": "Dạy bằng cuốn này thế nào",
     "p": "Phần 1: Trước khi vào lớp",
-    "d": "Khung một buổi 90 phút, và ba nguyên tắc giữ cho lớp học thật sự làm việc"
+    "d": "Khung một buổi 90 phút, và ba nguyên tắc giữ cho lớp học thật sự làm việc",
+    "h": [ "Khung một buổi 90 phút", "Ba nguyên tắc", "Dùng tiếng Việt và tiếng Anh ra sao" ]
    },
    {
     "n": "02",
     "f": "02-chan-doan.md",
     "t": "Tuần 0: chẩn đoán và xếp lớp",
     "p": "Phần 1: Trước khi vào lớp",
-    "d": "90 phút đầu tiên cho biết nên dạy gì trước"
+    "d": "90 phút đầu tiên cho biết nên dạy gì trước",
+    "h": [ "Trước buổi học", "Buổi gặp đầu tiên, 60 đến 90 phút", "Chọn khóa nào?", "Thỏa thuận lớp học" ]
    },
    {
     "n": "03",
     "f": "03-chua-bai.md",
     "t": "Kỹ thuật chữa bài",
     "p": "Phần 1: Trước khi vào lớp",
-    "d": "Bốn câu hỏi thay cho lời giảng, và cách nhận xét để học sinh tiến bộ"
+    "d": "Bốn câu hỏi thay cho lời giảng, và cách nhận xét để học sinh tiến bộ",
+    "h": [ "Bốn câu hỏi, theo đúng thứ tự", "Đọc lỗi thành nguyên nhân", "Nhận xét viết thế nào", "Khi học sinh nản" ]
    },
    {
     "n": "04",
     "f": "04-k1400-tuan-1.md",
     "t": "Basic 1450, tuần 1: Khởi động",
     "p": "Phần 2: Khóa Basic 1450, 12 tuần",
-    "d": "Words in Context, ranh giới câu, phương trình và hàm bậc nhất"
+    "d": "Words in Context, ranh giới câu, phương trình và hàm bậc nhất",
+    "h": [ "Buổi 1: Từ của mình trước, từ của đề sau", "Câu trên lớp, buổi 1", "Buổi 2: Đề hỏi gì mới tính nấy", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "05",
     "f": "05-k1400-tuan-2.md",
     "t": "Basic 1450, tuần 2: Câu và đường thẳng",
     "p": "Phần 2: Khóa Basic 1450, 12 tuần",
-    "d": "Chấm phẩy, hai chấm, ý chính; hệ số góc trong đời thực"
+    "d": "Chấm phẩy, hai chấm, ý chính; hệ số góc trong đời thực",
+    "h": [ "Buổi 1: I hay D: hai bên dấu câu", "Câu trên lớp, buổi 1", "Buổi 2: Hệ số góc là một câu chuyện", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "06",
     "f": "06-k1400-tuan-3.md",
     "t": "Basic 1450, tuần 3: Từ nối và hệ phương trình",
     "p": "Phần 2: Khóa Basic 1450, 12 tuần",
-    "d": "Transitions, Words in Context mức khó, hệ và bất phương trình"
+    "d": "Transitions, Words in Context mức khó, hệ và bất phương trình",
+    "h": [ "Buổi 1: Đặt tên quan hệ", "Câu trên lớp, buổi 1", "Buổi 2: Hai đường thẳng gặp nhau ở đâu", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "07",
     "f": "07-k1400-tuan-4.md",
     "t": "Basic 1450, tuần 4: Hòa hợp và biểu thức",
     "p": "Phần 2: Khóa Basic 1450, 12 tuần",
-    "d": "Chủ ngữ thật, mục đích đoạn văn, phân tích nhân tử, phần trăm"
+    "d": "Chủ ngữ thật, mục đích đoạn văn, phân tích nhân tử, phần trăm",
+    "h": [ "Buổi 1: Chủ ngữ đang trốn", "Câu trên lớp, buổi 1", "Buổi 2: Phần trăm của cái gì", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "08",
     "f": "08-k1400-tuan-5.md",
     "t": "Basic 1450, tuần 5: Tổng hợp ghi chú và tỉ lệ",
     "p": "Phần 2: Khóa Basic 1450, 12 tuần",
-    "d": "Rhetorical Synthesis, đại từ và bổ ngữ, đổi đơn vị"
+    "d": "Rhetorical Synthesis, đại từ và bổ ngữ, đổi đơn vị",
+    "h": [ "Buổi 1: Chỉ mục tiêu quyết định", "Câu trên lớp, buổi 1", "Buổi 2: Để đơn vị dẫn đường", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "09",
     "f": "09-k1400-tuan-6.md",
     "t": "Basic 1450, tuần 6: Bằng chứng và phương trình bậc hai",
     "p": "Phần 2: Khóa Basic 1450, 12 tuần",
-    "d": "Command of Evidence, delta, mean và median"
+    "d": "Command of Evidence, delta, mean và median",
+    "h": [ "Buổi 1: Nếu đúng thì ta sẽ thấy gì", "Câu trên lớp, buổi 1", "Buổi 2: Delta đếm nghiệm", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "10",
     "f": "10-k1400-tuan-7.md",
     "t": "Basic 1450, tuần 7: Suy luận và hàm số",
     "p": "Phần 2: Khóa Basic 1450, 12 tuần",
-    "d": "Inferences, chi tiết trong truyện, parabol và hàm mũ"
+    "d": "Inferences, chi tiết trong truyện, parabol và hàm mũ",
+    "h": [ "Buổi 1: Đi đúng một bước", "Câu trên lớp, buổi 1", "Buổi 2: Ba bộ mặt của parabol", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "11",
     "f": "11-k1400-tuan-8.md",
     "t": "Basic 1450, tuần 8: Hai đoạn văn và hình học",
     "p": "Phần 2: Khóa Basic 1450, 12 tuần",
-    "d": "Cross-Text Connections, diện tích, thể tích, đồng dạng"
+    "d": "Cross-Text Connections, diện tích, thể tích, đồng dạng",
+    "h": [ "Buổi 1: Hai tác giả rẽ nhau ở đâu", "Câu trên lớp, buổi 1", "Buổi 2: Cạnh gấp đôi, thể tích gấp mấy", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "12",
     "f": "12-k1400-tuan-9.md",
     "t": "Basic 1450, tuần 9: Tam giác, đường tròn",
     "p": "Phần 2: Khóa Basic 1450, 12 tuần",
-    "d": "Ôn Words in Context và Transitions, lượng giác, đường tròn"
+    "d": "Ôn Words in Context và Transitions, lượng giác, đường tròn",
+    "h": [ "Buổi 1: Nâng tốc độ hai dạng dễ lấy điểm", "Câu trên lớp, buổi 1", "Buổi 2: Kẻ thêm một đường", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "13",
     "f": "13-k1400-tuan-10.md",
     "t": "Basic 1450, tuần 10: Xác suất, thống kê",
     "p": "Phần 2: Khóa Basic 1450, 12 tuần",
-    "d": "Bằng chứng và suy luận mức khó, xác suất, biên sai số, kết luận nghiên cứu"
+    "d": "Bằng chứng và suy luận mức khó, xác suất, biên sai số, kết luận nghiên cứu",
+    "h": [ "Buổi 1: Câu chuyện đối thủ", "Câu trên lớp, buổi 1", "Buổi 2: Mẫu số là ai", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "14",
     "f": "14-k1400-tuan-11.md",
     "t": "Basic 1450, tuần 11: Trộn đề, tăng tốc",
     "p": "Phần 2: Khóa Basic 1450, 12 tuần",
-    "d": "Ngữ pháp và Synthesis không sai câu nào, Toán trộn dạng"
+    "d": "Ngữ pháp và Synthesis không sai câu nào, Toán trộn dạng",
+    "h": [ "Buổi 1: Mười câu ngữ pháp trong sáu phút", "Câu trên lớp, buổi 1", "Buổi 2: Chọn đường trước khi đi", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "15",
     "f": "15-k1400-tuan-12.md",
     "t": "Basic 1450, tuần 12: Tổng duyệt",
     "p": "Phần 2: Khóa Basic 1450, 12 tuần",
-    "d": "Giữ phong độ, ôn sổ lỗi, chuẩn bị ngày thi"
+    "d": "Giữ phong độ, ôn sổ lỗi, chuẩn bị ngày thi",
+    "h": [ "Buổi 1: Đọc sổ lỗi như đọc bản đồ", "Câu trên lớp, buổi 1", "Buổi 2: Chắc tay những câu chắc ăn", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "16",
     "f": "16-k1600-tuan-1.md",
     "t": "Intensive 1600, tuần 1: Định vị",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
-    "d": "Biết chính xác mất điểm ở đâu; quy tắc đáp án á quân"
+    "d": "Biết chính xác mất điểm ở đâu; quy tắc đáp án á quân",
+    "h": [ "Buổi 1: The runner-up rule", "Câu trên lớp, buổi 1", "Buổi 2: Năm nước đi mở bài", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "17",
     "f": "17-k1600-tuan-2.md",
     "t": "Intensive 1600, tuần 2: Tham số",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
-    "d": "Structure khi đoạn rẽ hai lần; tham số trong hệ và phương trình"
+    "d": "Structure khi đoạn rẽ hai lần; tham số trong hệ và phương trình",
+    "h": [ "Buổi 1: Khi đoạn văn rẽ hai lần", "Câu trên lớp, buổi 1", "Buổi 2: Khi nào, chứ không phải bằng mấy", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "18",
     "f": "18-k1600-tuan-3.md",
     "t": "Intensive 1600, tuần 3: Chuỗi lập luận",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
-    "d": "Bằng chứng, suy luận, số liệu; mean và xác suất mức khó"
+    "d": "Bằng chứng, suy luận, số liệu; mean và xác suất mức khó",
+    "h": [ "Buổi 1: Hai câu chuyện, một bằng chứng", "Câu trên lớp, buổi 1", "Buổi 2: Ép về mức thấp nhất", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "19",
     "f": "19-k1600-tuan-4.md",
     "t": "Intensive 1600, tuần 4: Dấu câu tầng sâu",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
-    "d": "Ngữ pháp đạt 100%, hàm số và biến đổi đồ thị"
+    "d": "Ngữ pháp đạt 100%, hàm số và biến đổi đồ thị",
+    "h": [ "Buổi 1: Lột lớp ngụy trang", "Câu trên lớp, buổi 1", "Buổi 2: Biến đổi đồ thị, tách làm ba", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "20",
     "f": "20-k1600-tuan-5.md",
     "t": "Intensive 1600, tuần 5: Hình học ghép tầng",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
-    "d": "Cross-Text mức khó; tam giác vuông ẩn"
+    "d": "Cross-Text mức khó; tam giác vuông ẩn",
+    "h": [ "Buổi 1: Bất đồng ở đúng một mắt xích", "Câu trên lớp, buổi 1", "Buổi 2: Đại lượng trung gian", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "21",
     "f": "21-k1600-tuan-6.md",
     "t": "Intensive 1600, tuần 6: Giọng văn và văn chương",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
-    "d": "Mỉa mai, ẩn dụ, nói giảm; phần trăm và tốc độ mức khó"
+    "d": "Mỉa mai, ẩn dụ, nói giảm; phần trăm và tốc độ mức khó",
+    "h": [ "Buổi 1: Nghe được điều không nói ra", "Câu trên lớp, buổi 1", "Buổi 2: Cái gì không đổi", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "22",
     "f": "22-k1600-tuan-7.md",
     "t": "Intensive 1600, tuần 7: Tốc độ có kiểm soát",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
-    "d": "Transitions và Synthesis mức khó, ba lượt trong một module"
+    "d": "Transitions và Synthesis mức khó, ba lượt trong một module",
+    "h": [ "Buổi 1: Ba điều kiện trong một mục tiêu", "Câu trên lớp, buổi 1", "Buổi 2: Ba lượt", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "23",
     "f": "23-k1600-tuan-8.md",
     "t": "Intensive 1600, tuần 8: Tổng duyệt",
     "p": "Phần 3: Khóa Intensive 1600, 8 tuần",
-    "d": "Lặp lại phong độ, sổ lỗi, ngày thi"
+    "d": "Lặp lại phong độ, sổ lỗi, ngày thi",
+    "h": [ "Buổi 1: Học sinh làm giáo viên", "Câu trên lớp, buổi 1", "Buổi 2: Một ngày không mắc lỗi", "Câu trên lớp, buổi 2", "Khởi động từ vựng, 5 phút", "Bài về nhà" ]
    },
    {
     "n": "24",
     "f": "24-bao-cao.md",
     "t": "Theo dõi tiến bộ và báo cáo phụ huynh",
     "p": "Phần 4: Đánh giá và phụ huynh",
-    "d": "Đo gì, đo khi nào, và viết cho phụ huynh ra sao"
+    "d": "Đo gì, đo khi nào, và viết cho phụ huynh ra sao",
+    "h": [ "Lịch đo", "Khi một học sinh đứng yên ba tuần", "Báo cáo phụ huynh, mỗi tháng một lần" ]
    },
    {
     "n": "25",
     "f": "25-day-online.md",
     "t": "Dạy trực tuyến cho hiệu quả",
     "p": "Phần 4: Đánh giá và phụ huynh",
-    "d": "Digital SAT thi trên máy, nên học trên máy là lợi thế, nếu lớp học được thiết kế đúng"
+    "d": "Digital SAT thi trên máy, nên học trên máy là lợi thế, nếu lớp học được thiết kế đúng",
+    "h": [ "Trên lớp online", "Trước và sau buổi học", "Khi lớp im lặng", "Kiểm tra trước giờ dạy" ]
    }
   ]
  }

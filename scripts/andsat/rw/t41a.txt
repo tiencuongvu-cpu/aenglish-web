@@ -126,14 +126,14 @@ E Giá trị cũ nằm ở chỗ phải leo vách đá NGUY HIỂM; nay mua ch�
 P The ruby in the front of the British crown is not a ruby at ______ is a large red stone of another kind, called a spinel, and nobody noticed the difference for several centuries. Both stones are often found in the same rocks.
 + all. It
 - all, it || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- all it || Hai câu dính liền.
+- all it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - all, and, it || Dấu phẩy sau "and" đứng sai chỗ.
 E Hai câu độc lập: tách bằng dấu chấm.
 #BOU M
 P Rattlesnakes, which shake their tails to warn large animals away, have become quieter in some parts of the American ______ the noisy ones, it is thought, were the ones that people found and killed. A hiker should therefore not trust the silence.
 + West;
 - West, || Dấu phẩy không nối được hai câu độc lập.
-- West || Hai câu dính liền.
+- West || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - West, for, || Dấu phẩy sau "for" cắt liên từ khỏi mệnh đề của nó.
 E Hai câu độc lập có quan hệ giải thích: dùng dấu chấm phẩy.
 #BOU M

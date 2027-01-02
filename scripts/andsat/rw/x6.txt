@@ -31,7 +31,7 @@ Q Which choice best states the main idea of the text?
 + A theory's success is meaningful only if the theory ran a real risk of failing.
 - A theory's success is meaningful only if it is repeated by several astronomers. || Không nói về lặp lại.
 - Astronomers celebrate their predictions because the predictions seldom succeed. || Không bàn tỉ lệ đúng.
-- Astrologers would be more successful if they consulted a greater number of planets. || Hiểu sai giọng mỉa.
+- Astrologers would be more successful if they consulted a greater number of planets. || Hiểu sai giọng mỉa: "consults a further planet" là lời chê cách chống chế của nhà chiêm tinh.
 K So hai người: nhà chiêm tinh thua thì viện thêm hành tinh (không bao giờ sai được), nhà thiên văn nêu đích danh tháng (có thể sai). Từ khóa "could have been embarrassed" = có rủi ro.
 E Có thể bị bẽ mặt nên khi đúng mới đáng mừng.
 #CID X
@@ -57,10 +57,10 @@ P The following text is from a novel. "I shall not say a word against her," Mrs.
 Q What does the text most strongly suggest about Mrs. Pell?
 + She criticizes someone at length while claiming not to.
 - She is prevented from saying what she had hoped to say. || Bà nói rất thoải mái tới quá bốn giờ.
-- She regrets having once spoken against an old friend. || Không có hối tiếc.
+- She regrets having once spoken against an old friend. || Bà Pell không tỏ ra hối tiếc; bà còn ngồi lại cho thoải mái để nói tiếp.
 - She changes the subject in order to protect someone. || Bà nói đúng chuyện đó suốt.
 K "Finished not saying it" là câu đùa: bà tuyên bố không nói, rồi nói mấy tiếng liền. "Settled more comfortably" là dấu hiệu chuẩn bị nói lâu.
-E Hứa không nói xấu, rồi nói xấu cả buổi chiều.
+E Bà mở đầu "I shall not say a word against her", nhưng tới hơn bốn giờ mới "finished not saying it". Cách nói mỉa này cho biết bà đã nói xấu cả buổi.
 #CID X
 P Physicians have known since the 1980s that patients recover faster in wards that look out on trees. What the first study in fact compared was two sides of one corridor: windows on one side faced a grove, and windows on the other, a brick wall. The patients had undergone the same operation and were cared for by the same nurses, and those who faced the grove went home nearly a day sooner. It is a pretty result, and it is always reported as evidence of what trees can do. No one has ever cited it as evidence of what a wall can do.
 Q What point does the author make about the study?

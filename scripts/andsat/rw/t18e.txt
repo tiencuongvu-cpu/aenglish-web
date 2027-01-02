@@ -145,7 +145,7 @@ E Mệnh đề quan hệ không xác định "who was waiting in another" nối 
 #BOU H
 P Baker Yusra Haddad says that there is only one secret to good flat bread, and that anyone can learn ______ oven must be so hot that the bread is ready before you have finished counting to sixty. In her own bakery, she says, the oven has not been cold for twenty years.
 + it: the
-- it, the || Lỗi comma splice.
+- it, the || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - it the || Thiếu dấu giữa hai mệnh đề.
 - it and, the || Dấu phẩy phải đứng trước "and", không đứng sau.
 E Vế sau nói bí quyết là gì: hai chấm sau mệnh đề đầy đủ.

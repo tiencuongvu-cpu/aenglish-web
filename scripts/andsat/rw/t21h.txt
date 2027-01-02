@@ -129,7 +129,7 @@ E "when the city, tired of..., forbade any other color": hai dấu phẩy quanh 
 #BOU H
 P Nobody at the observatory could explain the signal, which came every evening at the same ______ was an apprentice who noticed that it stopped on the nights when the kitchen was closed. He was told to go and look at the oven, which had been repaired with a part from an old radio.
 + hour. It
-- hour, it || Lỗi comma splice.
+- hour, it || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - hour it || Thiếu dấu giữa hai câu.
 - hour, and, it || Dấu phẩy sau "and" sai chỗ.
 E "It was an apprentice who noticed..." là câu độc lập: dấu chấm.

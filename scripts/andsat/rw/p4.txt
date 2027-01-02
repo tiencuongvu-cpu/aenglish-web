@@ -73,8 +73,8 @@ P2 In the theater of the period, a script was a proposal. Actors cut speeches th
 Q Based on the texts, the author of Text 2 would most likely say that the task described in Text 1
 + rests on the doubtful assumption that a play had a single correct version.
 - would be easier if more of the early editions of plays had been preserved. || Text 2 nghi ngờ mục tiêu, không phải thiếu tài liệu.
-- should be carried out by actors rather than by historians of literature. || Đi quá xa.
-- has been completed for most of the plays that were printed in the period. || Không có thông tin.
+- should be carried out by actors rather than by historians of literature. || Text 2 kể rằng diễn viên có sửa kịch bản, nhưng không hề đề nghị giao việc nghiên cứu cho họ.
+- has been completed for most of the plays that were printed in the period. || Text 2 không nói công việc này đã xong tới đâu.
 E Text 1 tìm "bản tác giả viết". Text 2: kịch bản thay đổi liên tục, tác giả cũng sửa lại, nên không có một bản duy nhất đúng.
 K Hỏi: nhiệm vụ ở Text 1 chỉ có nghĩa nếu điều gì đúng? Phải có MỘT bản gốc. Text 2 phá đúng điều đó.
 #CTC H
@@ -83,8 +83,8 @@ P2 Fishing nets let small fish slip through. Where nets are used heavily for man
 Q Which choice best describes how the information in Text 2 could be used to challenge the biologists' explanation in Text 1?
 + It indicates that small size in perch can be an inherited result of fishing rather than a direct effect of hunger.
 - It indicates that perch in the lake had more food available to them than the biologists in Text 1 realized. || Text 2 không nói về lượng thức ăn trong hồ này.
-- It indicates that fishing nets catch the insects that perch would otherwise have been able to feed on. || Không có trong bài.
-- It indicates that perch raised in tanks grow larger than perch that live in lakes where nets are used. || Ngược: chúng vẫn nhỏ.
+- It indicates that fishing nets catch the insects that perch would otherwise have been able to feed on. || Text 2 chỉ nói lưới để lọt cá nhỏ, không nói lưới bắt côn trùng.
+- It indicates that perch raised in tanks grow larger than perch that live in lakes where nets are used. || Ngược: cá nuôi trong bể với thức ăn không giới hạn vẫn nhỏ.
 E Cho ăn không giới hạn mà vẫn nhỏ: do di truyền qua chọn lọc của lưới, không phải do đói.
 K Câu quyết định là câu cuối Text 2: cho ăn thoải mái mà vẫn nhỏ. Nó tách "đói" khỏi "nhỏ".
 #CTC E
@@ -94,7 +94,7 @@ Q Based on the texts, what would the author of Text 2 most likely say about the 
 + Their results might be different if students were asked to read more carefully.
 - Their results show that screens should not be allowed in any classroom. || Text 2 cho thấy màn hình vẫn dùng tốt được.
 - Their results prove that students dislike reading chapters on paper. || Không nói về sở thích.
-- Their results are based on chapters that were too short to be useful. || Không nói độ dài.
+- Their results are based on chapters that were too short to be useful. || Text 2 không nhắc gì tới độ dài của các chương sách.
 E Text 2: khi buộc dừng lại viết một câu, đọc màn hình cũng tốt như giấy.
 #CTC X
 P1 Why do people help strangers whom they will never meet again? Economist Yusuf Adan answers that such help is a habit formed in small communities, where a kindness was usually returned. In a city of millions the habit no longer pays, but habits outlive their reasons. We hold doors for strangers, he says, as we salt our food before tasting it.
@@ -111,9 +111,9 @@ P Sofia Kovalevskaya's interest in mathematics is said to have begun with wallpa
 Q According to the text, what did Kovalevskaya try to do as a girl?
 + Determine the proper order of the pages on the nursery walls
 - Solve the problems that were printed on the walls of the nursery || Công thức lúc đó chưa có nghĩa với bà.
-- Persuade her family to hire someone to teach her calculus || Không có trong đoạn.
+- Persuade her family to hire someone to teach her calculus || Lúc nhỏ cô chỉ tự mày mò trước bức tường; người dạy kèm xuất hiện nhiều năm sau.
 - Replace the nursery's wallpaper with pages that she preferred || Gia đình dán, không phải bà.
-E "Trying to work out in what order the pages belonged".
+E Câu "trying to work out in what order the pages belonged" trả lời thẳng: cô cố tìm ra thứ tự đúng của các trang giấy dán tường.
 #CID M
 P In the nineteenth century, telegraph operators who had never met came to know one another by touch. Each operator tapped out the code with a slightly different rhythm, called a "fist," and an experienced listener could tell within a few words who was at the other end of the wire. Operators noticed when a distant colleague was tired or ill. Some fell in love. During wartime, armies followed the movements of enemy units by listening for the fists of the operators who traveled with them, even when the messages themselves could not be read.
 Q Which choice best states the main idea of the text?
@@ -128,7 +128,7 @@ Q Based on the text, why does the author consider turning back to be difficult?
 + It means giving up a chance for a story of success in order to trust one's own judgment.
 - It means going down a mountain in weather that is worse than it was on the way up. || Thời tiết chỉ là chi tiết.
 - It means admitting to other climbers that one has made a mistake in planning the climb. || "No one to blame" không phải thừa nhận lỗi kế hoạch.
-- It means allowing someone else to be the first person to reach the summit of a mountain. || Không phải trọng tâm.
+- It means allowing someone else to be the first person to reach the summit of a mountain. || Đoạn văn có nhắc người lên đỉnh đầu tiên, nhưng cái khó tác giả nêu là "nothing to show", không phải nhường chỗ cho ai.
 E "Value her judgment more than her story": phải coi phán đoán quan trọng hơn câu chuyện để kể.
 K Câu hỏi "why difficult": lý do nằm sau chữ requires. "Her story" là câu chuyện thành công để kể.
 #CID H
@@ -137,30 +137,30 @@ Q Which choice best states the main idea of the text?
 + Accurate observations made one generation at a time can hide the full extent of a long decline.
 - Researchers often exaggerate how healthy the sea was when they first began to study it. || "Every one of the reports is accurate".
 - Old menus and diaries give more accurate counts of fish than researchers' reports do. || Chúng giúp nhìn dài hạn, không nói chính xác hơn.
-- The number of fish in the sea falls fastest when researchers fail to agree on what is normal. || Nhầm nhân quả.
+- The number of fish in the sea falls fastest when researchers fail to agree on what is normal. || Đoạn văn nói mốc so sánh trượt đi che mất mức giảm, không nói các nhà nghiên cứu bất đồng làm cá giảm nhanh hơn.
 E Từng báo cáo đúng, nhưng mốc so sánh cứ trượt đi, nên mất mát tổng cộng bị che khuất.
 K "No one is careless... every report is accurate. It is only when...": từng phần đúng mà cả chuỗi vẫn che mất sự thật. Ý chính phải giữ cả hai vế.
 #CID E
 P Every winter, the town of Harbin, in northeastern China, builds a city out of ice. Workers cut thick blocks from the frozen river and stack them into towers, bridges, and slides. Lights placed inside the blocks make the buildings glow at night. By March, the warm weather has begun to melt them, and the ice city disappears.
 Q According to the text, where does the ice for the buildings come from?
 + A frozen river
-- A nearby mountain || Không được nhắc tới.
-- A factory in the town || Không được nhắc tới.
-- The town's rooftops || Không được nhắc tới.
-E "Workers cut thick blocks from the frozen river".
+- A nearby mountain || Đoạn văn không nhắc ngọn núi nào gần thành phố.
+- A factory in the town || Đoạn văn không nói tới nhà máy; băng được cắt ngoài trời.
+- The town's rooftops || Mái nhà không xuất hiện trong đoạn; băng đến từ dòng sông.
+E Câu hai trả lời thẳng: "Workers cut thick blocks from the frozen river". Nguồn băng là dòng sông đóng băng.
 #COT M
 P Marine biologist Teo Lindgren hypothesizes that cleaner fish, which eat parasites from the skin of larger fish, behave more honestly when other fish are watching. A cleaner fish would rather bite off the healthy, nutritious layer that covers a larger fish's skin, but a large fish that is bitten swims away, and any others waiting nearby may leave too.
 Q Which finding, if true, would most directly support Lindgren's hypothesis?
 + Cleaner fish took fewer bites of healthy skin when other large fish were waiting nearby than when none were.
 - Cleaner fish took fewer bites of healthy skin from large fish that had many parasites than from those that had few. || Nói về lượng ký sinh, không về việc bị nhìn.
 - Large fish that had been bitten by a cleaner fish were less likely than others to return to it on the following day. || Hậu quả sau đó, không cho thấy cá đổi hành vi khi có khán giả.
-- Large fish waited for longer periods near cleaner fish that were brightly colored than near those that were not. || Nói về màu sắc.
+- Large fish waited for longer periods near cleaner fish that were brightly colored than near those that were not. || So màu sắc của cá dọn vệ sinh, không so lúc có và không có cá khác đứng nhìn.
 E Biến cần so sánh: có cá khác đứng chờ và không có. Kết quả: ít cắn gian hơn khi bị nhìn.
 #COT M
 P "Instructions for My Daughter" is a poem by an imagined writer. In the poem, the speaker suggests that caring for old things is a way of staying connected to the people who once used them. It takes the form of advice about a house in which the family has lived for three generations.
 Q Which quotation from the poem most effectively illustrates the claim?
 + "Oil the hinge twice a year. My mother's hand / is in that door; each spring it opens still."
-- "Keep nothing you must dust. A house should hold / the things you use, and air, and little else." || Ngược: khuyên bỏ bớt.
+- "Keep nothing you must dust. A house should hold / the things you use, and air, and little else." || Ngược: câu này khuyên đừng giữ thứ gì phải phủi bụi, tức là bỏ bớt đồ cũ.
 - "The roof was new the year that you were born; / it will outlast us both if it is lucky." || Nói về độ bền, không nói gắn bó với người xưa.
 - "Learn which boards creak, and step across them late, / so that the baby sleeps and you can read." || Mẹo thực tế trong nhà.
 E Chăm đồ cũ (tra dầu bản lề) + gắn với người từng dùng (my mother's hand is in that door).
@@ -184,9 +184,9 @@ E Mang theo đồ quý (có chủ ý) + thời điểm rời khác nhau tới 40
 P Plants cannot walk, but they are not completely still. Over hours or days, their stems and leaves may slowly change position. A student claims that plants grow toward light. To test this idea, the student grows several kinds of beans in different places.
 Q Which finding, if true, would most directly support the student's claim?
 + Bean plants in a box with one window all bent in the direction of the window.
-- Bean plants in a sunny garden needed more water than bean plants in the shade. || Nói về nước.
-- Bean plants that were given fertilizer grew more leaves than those that were not. || Nói về phân bón.
-- Bean plants stopped growing when the weather became too cold for them in autumn. || Nói về nhiệt độ.
+- Bean plants in a sunny garden needed more water than bean plants in the shade. || Có nhắc nắng và bóng râm, nhưng kết quả là lượng nước, không phải hướng mọc.
+- Bean plants that were given fertilizer grew more leaves than those that were not. || Nói về phân bón và số lá, không liên quan tới ánh sáng.
+- Bean plants stopped growing when the weather became too cold for them in autumn. || Nói về nhiệt độ làm cây ngừng lớn, không nói cây mọc về hướng nào.
 E Chỉ một nguồn sáng và cây đều nghiêng về phía đó.
 #COT X
 P Infants are surrounded by talk about things that are out of sight, out of reach, or of no interest to them, and yet by the age of two most have attached hundreds of words to the right objects. Linguist Hana Petrov claims that children learn the word for a new object from the direction of a speaker's gaze: hearing an unknown word, a child assumes that it names whatever the speaker is looking at, not whatever the child is looking at. On an ordinary day the two usually coincide, since parents tend to name what a child is already watching, and for that reason recordings made at home cannot settle the question.
@@ -221,7 +221,7 @@ P Advertising once paid most of the cost of producing a magazine, and readers pa
 Q Which choice most effectively uses data from the table to complete the example?
 + advertising in Lantern rose from 20 pages in 2005 to 33 pages in 2020, even as it fell sharply in Harvest.
 - advertising in Harvest fell from 70 pages in 2005 to 22 pages in 2020, a decline of more than half in fifteen years. || Ủng hộ giả định phổ biến.
-- advertising in all three of the magazines rose between 1990 and 2005, with the largest increase occurring in Orbit. || Sai khoảng thời gian.
+- advertising in all three of the magazines rose between 1990 and 2005, with the largest increase occurring in Orbit. || Nhận định là về thời gian sau 2005, còn đáp án này nói về 1990 tới 2005.
 - advertising in Orbit reached 58 pages in 2005, which was fewer than the 70 pages of advertising in Harvest that year. || Chỉ so trong một năm.
 E Cần phản ví dụ cho "sụp đổ từ 2005": Lantern tăng.
 #COQ H
@@ -249,9 +249,9 @@ R Other|16|7|7
 P Traffic apps usually offer every traveler the route that takes the least time. Speed, the makers of such apps assume, is what everyone wants. City planners designing a network of routes want to know whether one principle can serve everyone. The survey suggests that it cannot: ______
 Q Which choice most effectively uses data from the table to complete the statement?
 + most drivers (68%) choose a route for speed, whereas cyclists more often choose one for safety (47%) than for speed (31%).
-- drivers (68%) and walkers (44%) both name the shortest time more often than they name any other reason for choosing a route. || Cho thấy điểm chung.
+- drivers (68%) and walkers (44%) both name the shortest time more often than they name any other reason for choosing a route. || Nêu điểm giống nhau giữa hai nhóm, trong khi cần cho thấy các nhóm khác nhau.
 - walkers name pleasant surroundings (28%) more often than cyclists do (15%), though both groups also care about safety. || Có khác, nhưng không phải lý do hàng đầu; yếu hơn nhiều.
-- only 9% of drivers name safety as their main reason, while 16% of drivers name reasons that the survey did not list. || Chỉ nói một nhóm.
+- only 9% of drivers name safety as their main reason, while 16% of drivers name reasons that the survey did not list. || Chỉ nói về người lái xe, nên không cho thấy các nhóm cần những nguyên tắc khác nhau.
 E "Một nguyên tắc không phục vụ được tất cả": lý do hàng đầu của hai nhóm phải KHÁC nhau.
 K "It cannot serve everyone": tìm hai nhóm có lý do ĐỨNG ĐẦU khác nhau, không chỉ khác vài phần trăm.
 #COQ E
@@ -263,10 +263,10 @@ R Saturday|140|90
 P The library on Oak Street is open three days a week, and it lends books to people of all ages. A librarian noticed that families visit the library mostly on weekends. The number of children's books borrowed supports this observation: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + 140 were borrowed on Saturday, compared with 45 on Monday.
-- 90 adult books were borrowed on Saturday and 80 on Monday. || Sai loại sách.
-- 60 were borrowed on Wednesday, more than on Monday. || Không nói cuối tuần.
+- 90 adult books were borrowed on Saturday and 80 on Monday. || Đây là số sách người lớn, còn nhận định nói về sách thiếu nhi.
+- 60 were borrowed on Wednesday, more than on Monday. || Thứ Tư và thứ Hai đều là ngày thường, không chứng minh được gì về cuối tuần.
 - fewer children's books than adult books were borrowed on Monday. || Không so ngày thường với cuối tuần.
-E So Saturday với ngày thường, đúng cột Children's books.
+E Nhận định: gia đình tới chủ yếu vào cuối tuần. Cần so thứ Bảy với một ngày thường, trong cột Children's books: 140 so với 45.
 #INF M
 P A song that is stuck in a person's head is usually only a fragment, a line or two that repeats without reaching the end. Psychologists asked one group of volunteers who were troubled by such fragments to listen to the whole song from beginning to end. For most of them, the repetition stopped. Volunteers who simply tried not to think about the song reported that it came back more often. These results suggest that a song may stick in the mind because ______
 + the mind treats it as something unfinished.
@@ -277,9 +277,9 @@ E Chỉ có một đoạn lặp lại; nghe tới hết thì thôi. Vậy nó m�
 #INF M
 P When fishermen on one coast began to use nets with a small green light attached, they expected to catch more fish. They caught about the same number. What changed was the number of sea turtles tangled in the nets, which fell by more than sixty percent. Turtles see green light well; the fish in question see it poorly. It seems likely, then, that ______
 + the lights warned turtles away without affecting the fish.
-- the lights attracted fish that had previously avoided the nets. || Số cá không đổi.
+- the lights attracted fish that had previously avoided the nets. || Nếu đèn thu hút thêm cá thì lượng cá bắt được phải tăng, nhưng nó gần như không đổi.
 - the turtles left the coast when fishing with nets began. || Đoạn nói về nets có đèn, không phải khi bắt đầu đánh cá.
-- the fishermen placed the nets in places with fewer fish. || Số cá không đổi.
+- the fishermen placed the nets in places with fewer fish. || Ở nơi ít cá hơn thì lượng cá phải giảm, nhưng nó gần như không đổi.
 E Rùa thấy đèn nên tránh; cá không thấy rõ nên không đổi.
 #INF H
 P An economist studying two neighboring towns found that the one with more doctors also had more recorded illness. Residents of the towns were of similar age and income, and measurements of air and water showed no difference between them. When traveling nurses later examined a random sample of residents in both towns, they found the same amount of illness in each. The higher figure in the first town, therefore, is probably best explained by the fact that ______
@@ -293,16 +293,16 @@ K Hai con số: hồ sơ (khác nhau) và khám ngẫu nhiên (bằng nhau). B�
 P The painter's early landscapes are signed in the lower right corner. After 1880 her signature moves to the lower left, and the brushstrokes, which had slanted from upper right to lower left, begin to slant the other way. Her letters from these years mention no change in technique, though they do complain of a fall from a horse and of the clumsiness of "my new apprentice," a joke whose meaning her friends seem to have understood. Taken together, the evidence suggests that after 1880 the painter ______
 + worked with her other hand.
 - allowed an apprentice to finish her paintings. || Bẫy: "apprentice" là câu đùa về bàn tay kia, và chữ ký vẫn của bà.
-- gave up painting landscapes for portraits. || Không có thông tin.
+- gave up painting landscapes for portraits. || Đoạn văn nói về chữ ký và nét cọ, không nhắc tới tranh chân dung.
 - had grown dissatisfied with her earlier style. || Thư không nhắc đổi kỹ thuật, và điều này không giải thích cú ngã ngựa hay "my new apprentice".
 E Ngã ngựa + nét cọ đổi hướng + chữ ký đổi góc + "người học việc mới" vụng về: bà đổi tay vẽ.
 K Đừng tin nghĩa đen của "my new apprentice": bài nói đó là a joke. Tìm một điều giải thích được cả bốn manh mối.
 #INF E
 P Woodpeckers hit trees with their beaks thousands of times a day. Scientists once thought that a woodpecker's skull must be soft enough to absorb the shock. New video shows that the skull hardly gives way at all; it moves as stiffly as the head of a hammer. A stiff skull means that less energy is lost and more goes into the wood. This suggests that the woodpecker's skull is suited to ______
 + striking the tree with as much force as possible.
-- protecting the bird from other animals. || Không liên quan.
+- protecting the bird from other animals. || Không con vật nào khác được nhắc tới; hộp sọ cứng có lợi khi gõ gỗ.
 - absorbing the shock of each strike. || Đây là ý cũ đã bị bác.
-- helping the bird to see small insects. || Không nói về mắt.
+- helping the bird to see small insects. || Đoạn văn chỉ nói hộp sọ cứng và truyền lực, không nói gì về mắt.
 E Cứng như búa nên năng lượng vào gỗ nhiều hơn: hợp với việc gõ mạnh.
 #SYN M
 N Mangrove rivulus is a small fish that lives in mangrove swamps.
@@ -312,10 +312,10 @@ N Lungfish can also survive out of water.
 N Lungfish breathe with lungs.
 Q The student wants to contrast how the two fish breathe out of water. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Out of water, the mangrove rivulus breathes through its skin, whereas the lungfish breathes with lungs.
-- Both the mangrove rivulus, which lives in mangrove swamps, and the lungfish can survive out of water. || Điểm giống.
-- The mangrove rivulus, a small fish, can survive out of water for up to 66 days in mangrove swamps. || Chỉ một loài.
-- While the mangrove rivulus can survive out of water for up to 66 days, the lungfish can also survive there. || Không nói cách thở.
-E "Contrast how... breathe": da và phổi.
+- Both the mangrove rivulus, which lives in mangrove swamps, and the lungfish can survive out of water. || Nêu điểm giống (cả hai sống được trên cạn), trong khi mục tiêu là sự khác nhau về cách thở.
+- The mangrove rivulus, a small fish, can survive out of water for up to 66 days in mangrove swamps. || Chỉ nói về một loài, không có gì để đối chiếu.
+- While the mangrove rivulus can survive out of water for up to 66 days, the lungfish can also survive there. || Có nhắc hai loài nhưng chỉ nói thời gian sống trên cạn, không nói cách thở.
+E Mục tiêu có hai phần: đối chiếu (contrast) và cách thở (breathe). Đáp án nêu đủ cả hai: một loài thở bằng da, whereas loài kia thở bằng phổi.
 #SYN M
 N The Atacama Desert is in Chile.
 N Some weather stations there have never recorded rain.
@@ -326,8 +326,8 @@ Q The student wants to explain how some residents of the Atacama Desert obtain w
 + Some residents of the Atacama Desert hang large nets on hills, where water from fog collects and runs into tanks.
 - The Atacama Desert, which is located in Chile, is so dry that some of its weather stations have never recorded rain. || Nêu vấn đề, không nêu cách lấy nước.
 - Although some weather stations in the Atacama Desert have never recorded rain, fog often covers the desert's hills. || Có sương mà chưa có cách thu nước.
-- Fog from the Pacific often covers the hills of the Atacama Desert, where the residents of some villages live. || Không có quy trình.
-E "How": lưới, sương đọng, chảy vào bể.
+- Fog from the Pacific often covers the hills of the Atacama Desert, where the residents of some villages live. || Nói về sương và dân làng nhưng không cho biết họ lấy nước bằng cách nào.
+E Mục tiêu hỏi người dân lấy nước bằng cách nào. Chỉ đáp án này kể đủ các bước: treo lưới, sương đọng lại, nước chảy vào bể.
 #SYN H
 N Researchers studied two groups of violin students for one month.
 N Group A practiced for 60 minutes in one session each day.
@@ -337,8 +337,8 @@ N Students in Group A reported feeling more confident.
 N Both groups played the same two pieces for the judges.
 Q The student wants to point out a discrepancy between how students felt and how they performed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Students who practiced in one long session reported more confidence, yet judges gave higher ratings to those who divided their practice.
-- Students who practiced in three short sessions each day were rated higher than students who practiced in one long session each day. || Thiếu cảm nhận.
-- Judges who did not know which group each student belonged to rated the playing of two groups that had practiced for the same total time. || Không nêu kết quả.
+- Students who practiced in three short sessions each day were rated higher than students who practiced in one long session each day. || Chỉ có kết quả biểu diễn, thiếu vế học sinh cảm thấy tự tin ra sao.
+- Judges who did not know which group each student belonged to rated the playing of two groups that had practiced for the same total time. || Chỉ nói giám khảo đã chấm điểm, không nêu nhóm nào hơn và học sinh cảm thấy thế nào.
 - Students in both groups practiced for sixty minutes each day, but only one group divided the time into sessions of twenty minutes. || Chỉ nêu thiết kế nghiên cứu.
 E Mâu thuẫn giữa cảm thấy (nhóm A tự tin hơn) và làm được (nhóm B điểm cao hơn).
 K Discrepancy = hai điều không khớp: cảm thấy và làm được. Phải có cả confidence lẫn ratings.
@@ -364,7 +364,7 @@ N Some baobabs are more than 1,000 years old.
 N Its leaves fall during the dry season.
 Q The student wants to emphasize how long baobab trees can live. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Some baobab trees are more than 1,000 years old.
-- The trunk of a baobab can store thousands of liters of water. || Nói về nước.
-- The fruit of the baobab, an African tree, is rich in vitamin C. || Nói về quả.
-- The baobab is a tree that grows in Africa and bears fruit. || Giới thiệu chung.
-E "How long... live": hơn 1.000 năm tuổi.
+- The trunk of a baobab can store thousands of liters of water. || Nói về lượng nước thân cây chứa được, không nói tuổi thọ.
+- The fruit of the baobab, an African tree, is rich in vitamin C. || Nói về quả và vitamin C, không nói cây sống bao lâu.
+- The baobab is a tree that grows in Africa and bears fruit. || Chỉ giới thiệu chung về cây, không có con số nào về tuổi.
+E Mục tiêu là "how long baobab trees can live", nên đáp án phải có tuổi thọ: hơn 1.000 năm. Các chi tiết khác đúng nhưng lạc đề.

@@ -124,7 +124,7 @@ E Ảnh toàn từ 1 tới 4 giờ sáng: nó đi lúc thợ săn NGỦ.
 P Jean-Michel Basquiat began by painting on the walls of ______ the time he was twenty-two, his pictures were being shown beside Andy Warhol's. He filled them with words, crowns, and faces that look like masks. He worked fast, often with the television on, and he made hundreds of pictures in a few years.
 + New York. By
 - New York, by || Hai câu độc lập nối bằng dấu phẩy.
-- New York by || Hai câu dính liền.
+- New York by || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - New York and, by || Dấu phẩy sau "and" cắt sai, trước "and" lại thiếu dấu phẩy.
 E Câu mới bắt đầu từ "By the time" → dấu chấm.
 #BOU M

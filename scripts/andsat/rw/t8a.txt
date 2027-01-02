@@ -121,8 +121,8 @@ E Lấy canxi từ vỏ: xương chắc lên, vỏ mỏng đi. Một quá trình
 #BOU E
 P Horseshoe crabs have changed very little in four hundred million ______ their relatives the spiders and scorpions, by contrast, have taken on thousands of different forms. Only four species of horseshoe crab are alive today. Three of them live along the coasts of Asia, and one lives in North America.
 + years;
-- years, || Comma splice.
-- years || Hai câu dính liền.
+- years, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- years || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - years, while, || Dấu phẩy thừa sau while.
 E Hai mệnh đề độc lập, "by contrast" không phải liên từ: chấm phẩy.
 #BOU M

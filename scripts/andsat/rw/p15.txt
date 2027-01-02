@@ -9,7 +9,7 @@ Q The student wants to describe what makes the axolotl unusual. Which choice mos
 - The axolotl is a salamander, and it is found in lakes near Mexico City. || Nơi sống không phải điều khác thường.
 - Scientists study the axolotl because they want to know how healing works. || Nói việc của nhà khoa học, không nêu khả năng lạ.
 - There are lakes near Mexico City in which salamanders have been found. || Không nói gì về điều đặc biệt.
-E Mục tiêu "unusual": khả năng mọc lại chân, tim, não.
+E Mục tiêu là điều khiến axolotl khác thường. Khả năng mọc lại chân, một phần tim và não mới đặc biệt; nơi sống hay việc được nghiên cứu thì không.
 #SYN E
 N The Danyang–Kunshan Grand Bridge is in China.
 N It carries high-speed trains.
@@ -20,9 +20,9 @@ N Much of it crosses rice fields, lakes, and canals.
 Q The student wants to emphasize the length of the bridge. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Stretching about 165 kilometers, China's Danyang–Kunshan Grand Bridge carries high-speed trains.
 - Opened in 2011, China's Danyang–Kunshan Grand Bridge was designed to carry high-speed trains. || Không có con số chiều dài.
-- The Danyang–Kunshan Grand Bridge, which opened in 2011, is one of the bridges found in China. || Không nhắc chiều dài.
+- The Danyang–Kunshan Grand Bridge, which opened in 2011, is one of the bridges found in China. || Chỉ nói năm khai trương và nước có cầu, không nhắc chiều dài.
 - High-speed trains have been able to cross the Danyang–Kunshan Grand Bridge since it opened in 2011. || Nhấn vào tàu và năm mở.
-E "Length" cần con số 165 km, đặt ngay đầu câu.
+E Mục tiêu là nhấn mạnh chiều dài, nên đáp án phải có con số 165 kilômét. Câu đúng còn đặt nó ngay đầu câu.
 #SYN E
 N Mary Anning was born in Lyme Regis, England, in 1799.
 N She collected fossils from the cliffs near her home.
@@ -46,7 +46,7 @@ Q The student wants to explain a difference between the two teas. Which choice m
 - Leaves for both green tea and black tea come from the same plant, and both kinds of tea contain caffeine. || Đây là hai điểm giống.
 - Leaves for black tea are left for hours so that they can react with the air, and black tea contains caffeine. || Chỉ nói về trà đen.
 - Leaves that are used to make tea must be picked, and what happens to them afterward can take many hours. || Chung chung, không phân biệt hai loại.
-E "Difference": cách xử lý lá khác nhau, có từ but.
+E Mục tiêu là một điểm khác nhau. Đáp án đúng nêu cả hai loại trà và nối bằng but: lá trà xanh được làm nóng sớm, lá trà đen để ngoài không khí hàng giờ.
 #SYN E
 N Emperor penguins breed during the Antarctic winter.
 N The female lays one egg and returns to the sea to feed.
@@ -79,10 +79,10 @@ N Someone had to climb a ladder to get the ball out.
 N He taught at a school in Springfield, Massachusetts.
 Q The student wants to explain why basketball was invented. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + James Naismith invented basketball in 1891 because his students needed an indoor game for winter.
-- James Naismith invented basketball in 1891, and the first baskets were ones used to carry peaches. || Không có lý do.
+- James Naismith invented basketball in 1891, and the first baskets were ones used to carry peaches. || Nêu năm ra đời và chiếc rổ đầu tiên, không nêu lý do tạo ra môn này.
 - In the first games of basketball, someone had to climb a ladder in order to get the ball out. || Chi tiết vui, không phải lý do ra đời.
-- In 1891, the baskets that were used for the new game had been made for carrying peaches. || Nói về rổ.
-E "Why": cần trò chơi trong nhà cho mùa đông.
+- In 1891, the baskets that were used for the new game had been made for carrying peaches. || Chỉ kể nguồn gốc của những chiếc rổ, không trả lời câu hỏi "why".
+E Mục tiêu hỏi vì sao bóng rổ ra đời. Đáp án đúng có chữ because và lý do: học trò cần một trò chơi trong nhà cho mùa đông.
 #SYN E
 N Ferns do not produce seeds or flowers.
 N They reproduce by means of tiny spores.
@@ -92,10 +92,10 @@ N Many ferns grow in damp, shady places.
 N There are more than 10,000 species of ferns.
 Q The student wants to explain how ferns reproduce. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Ferns reproduce by means of tiny spores that are carried by the wind.
-- Ferns, which have no flowers, existed before the first flowering plants. || Nói về lịch sử.
+- Ferns, which have no flowers, existed before the first flowering plants. || Nói dương xỉ có từ bao giờ, không nói chúng sinh sản bằng cách nào.
 - Ferns differ from many other plants in that they have no flowers. || Nói điều không có, chưa nói sinh sản thế nào.
 - Ferns existed long ago, and they did not produce any seeds then. || Không giải thích cách sinh sản.
-E "How": bằng bào tử, nhờ gió mang đi.
+E Mục tiêu hỏi dương xỉ sinh sản thế nào. Đáp án đúng nêu cả phương tiện (bào tử nhỏ) lẫn cách phát tán (gió mang đi).
 #SYN M
 N Maya Lin designed the Vietnam Veterans Memorial in Washington, D.C.
 N She won a national competition with 1,421 entries.
@@ -116,7 +116,7 @@ N Of the bees that had watched, 60% pulled the string on their own.
 N Of the bees that had not watched, almost none did.
 Q The student wants to present the study's main finding. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Bumblebees can learn by watching: 60% of those that had observed trained bees pulled the string, while almost none of the others did.
-- Bumblebees were trained to pull a string so that they could reach a flower holding sugar water, while others watched them from behind a wall. || Đây là phương pháp.
+- Bumblebees were trained to pull a string so that they could reach a flower holding sugar water, while others watched them from behind a wall. || Đây là cách làm thí nghiệm, chưa nói thí nghiệm tìm ra điều gì.
 - Researchers wanted to know whether bumblebees are able to solve a problem by watching other bees solve it, so they designed a study. || Đây là câu hỏi nghiên cứu.
 - Researchers found that some bumblebees pulled a string to reach a flower and that others did not, even though sugar water was offered. || Bỏ mất yếu tố quyết định là có được xem hay không.
 E Finding = kết quả so sánh hai nhóm và ý nghĩa: ong học bằng cách quan sát.
@@ -153,10 +153,10 @@ N Venus's atmosphere is mostly carbon dioxide, which traps heat.
 N Venus is the second planet from the Sun, and Earth is the third.
 Q The student wants to emphasize a similarity between the two planets. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Venus and Earth are both rocky planets, and they are nearly the same size.
-- Venus is far hotter than Earth because its atmosphere traps a great deal of heat. || Đây là khác biệt.
+- Venus is far hotter than Earth because its atmosphere traps a great deal of heat. || Đây là điểm khác nhau (nhiệt độ), trong khi mục tiêu là điểm giống nhau.
 - Venus and Earth both have average surface temperatures that scientists have measured. || Giống nhau vô nghĩa, không phải đặc điểm hành tinh.
 - Venus, a rocky planet, has an atmosphere that is made mostly of carbon dioxide. || Chỉ nói về sao Kim.
-E Similarity: cùng là hành tinh đá, cùng cỡ.
+E Mục tiêu là một điểm giống. Đáp án đúng nêu hai điều chung bằng chữ both: cùng là hành tinh đá và gần bằng nhau về kích thước.
 #SYN M
 N Zora Neale Hurston was a novelist and an anthropologist.
 N She studied anthropology with Franz Boas at Barnard College.
@@ -214,8 +214,8 @@ N The saguaro has spines instead of leaves.
 Q The student wants to contrast how the two plants' leaves differ. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The baobab has leaves that it drops in the dry season, whereas the saguaro has spines instead.
 - The baobab stores water in its trunk, whereas the saguaro, a cactus, stores water in its stem. || So chỗ chứa nước, không so lá.
-- The baobab and the saguaro both live in places in which there are long seasons without rain. || Điểm giống nhau.
-- The baobab drops its leaves in the dry season, when it uses the water stored in its trunk. || Chỉ một cây.
+- The baobab and the saguaro both live in places in which there are long seasons without rain. || Nêu điểm giống về nơi sống, không đối chiếu lá của hai cây.
+- The baobab drops its leaves in the dry season, when it uses the water stored in its trunk. || Chỉ nói về baobab, không có saguaro để đối chiếu.
 E Đọc đúng chữ "leaves": rụng lá so với gai thay lá.
 #SYN M
 N Jazz pianist Mary Lou Williams was born in 1910.
@@ -251,7 +251,7 @@ Q The student wants to argue that kelp farming is good for the environment. Whic
 + Kelp farms absorb carbon dioxide and require neither fresh water nor fertilizer.
 - Kelp farms can supply food, cosmetics, and feed for a great many animals. || Lợi ích kinh tế, không phải môi trường.
 - Kelp, a kind of large seaweed, can grow up to 60 centimeters in one day. || Mọc nhanh chưa nói lợi cho môi trường.
-- Kelp farms produce a seaweed that has a surprising number of different uses. || Nói công dụng.
+- Kelp farms produce a seaweed that has a surprising number of different uses. || Nói về công dụng của sản phẩm, không nói lợi ích cho môi trường.
 E Hai lý do môi trường: hút CO₂, không tốn nước ngọt và phân bón.
 #SYN M
 N The Silk Road was a network of trade routes, not one road.
@@ -262,7 +262,7 @@ N Goods passed from one trader to another along the way.
 Q The student wants to correct the idea that merchants usually carried silk all the way from China to the Mediterranean. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Few merchants made the whole journey; goods instead passed from one trader to another.
 - The Silk Road was in fact a network of routes, and not a single road as its name suggests. || Sửa một hiểu lầm khác.
-- The Silk Road linked China with the Mediterranean, and silk was traded along the routes. || Củng cố hiểu lầm.
+- The Silk Road linked China with the Mediterranean, and silk was traded along the routes. || Câu này nghe như lụa đi suốt con đường, tức là củng cố đúng hiểu lầm cần sửa.
 - Merchants on the Silk Road carried not only silk but also other goods, such as glass. || Sửa hiểu lầm về hàng hóa.
 E Hiểu lầm nằm ở "all the way": hàng được chuyền tay.
 #SYN M
@@ -273,10 +273,10 @@ N In 1972 the Whitney Museum gave her a solo exhibition.
 N She was the first African American woman to receive one there.
 Q The student wants to emphasize that Thomas's success came late in life. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Thomas, who began to paint full-time only at 68, went on to have a solo exhibition at the Whitney.
-- Thomas, an American painter, was also a teacher of art for 35 years at a school in Washington, D.C. || Không có thành công.
+- Thomas, an American painter, was also a teacher of art for 35 years at a school in Washington, D.C. || Nói về nghề dạy học của bà, không nhắc thành công nào với hội họa.
 - Thomas was the first African American woman to have a solo exhibition at the Whitney Museum. || Thành công lịch sử, nhưng không nói muộn.
 - Thomas had a solo exhibition in 1972, many years after she had first begun to teach art in a school. || Không cho biết tuổi hay việc bắt đầu muộn.
-E "Late in life": tuổi 68 + triển lãm riêng.
+E Mục tiêu có hai phần: thành công và đến muộn. Đáp án đúng có cả hai: tới 68 tuổi mới vẽ toàn thời gian, rồi có triển lãm riêng ở Whitney.
 #SYN M
 N Some hospitals now play recordings of birdsong in waiting rooms.
 N In one study, patients in rooms with birdsong rated their stress at 3.1 out of 10.
@@ -286,7 +286,7 @@ N The study included 240 patients.
 Q The student wants to compare the effect of birdsong with that of silence. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Patients who heard birdsong rated their stress at 3.1, but those who heard no sound rated theirs at 5.4.
 - Patients who heard birdsong rated their stress at 3.1, but those who heard traffic rated theirs at 6.8. || So với tiếng xe, không phải im lặng.
-- Patients who heard no sound rated their stress at 5.4, but those who heard traffic rated theirs at 6.8. || Không có tiếng chim.
+- Patients who heard no sound rated their stress at 5.4, but those who heard traffic rated theirs at 6.8. || So im lặng với tiếng xe cộ, thiếu hẳn nhóm nghe tiếng chim.
 - Patients rated their stress lower when they heard birdsong, which some hospitals now play for them. || Không nói lower so với gì.
 E Đúng hai nhóm được yêu cầu: tiếng chim (3.1) và im lặng (5.4).
 #SYN H
@@ -382,7 +382,7 @@ Q The student wants to emphasize that the charts' design was ahead of its time. 
 + With bold colors and spirals, the charts that Du Bois prepared in 1900 resemble modern art made two decades later.
 - With bold colors and spirals, the charts that Du Bois prepared for the Paris Exposition showed how Black Americans had progressed. || Có thiết kế và nội dung, thiếu so sánh thời gian.
 - The charts, which designers today still admire, were drawn by hand in 1900 and are now kept in the Library of Congress. || Không nói đi trước thời đại.
-- The charts showed the progress that Black Americans had made in the decades between the end of slavery and the year 1900. || Nói về nội dung.
+- The charts showed the progress that Black Americans had made in the decades between the end of slavery and the year 1900. || Nói về nội dung của các biểu đồ, không nói về thiết kế đi trước thời đại.
 E "Ahead of its time": làm năm 1900 mà giống nghệ thuật thập niên 1920.
 K "Ahead of its time" cần hai thời điểm: khi làm (1900) và khi kiểu đó trở nên quen (1920s).
 #SYN H
@@ -397,7 +397,7 @@ N The water must be tested before it is used for drinking.
 Q The student wants to argue that fog catchers can improve daily life. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + In a Moroccan village where women once spent three hours a day fetching water, fog catchers now supply it by pipe.
 - In Chile, a fog catcher that covers 40 square meters can collect about 200 liters of water on a day when there is fog. || Số liệu kỹ thuật, chưa nói đời sống ai thay đổi.
-- Fog catchers, which are nets that collect drops of water from the fog, are able to work without any electricity. || Cách hoạt động.
+- Fog catchers, which are nets that collect drops of water from the fog, are able to work without any electricity. || Chỉ tả lưới hoạt động thế nào, không nói đời sống của ai tốt lên.
 - Fog catchers must be repaired often because the wind tears them, but villages in several countries have installed them. || Nêu cả nhược điểm, không có lợi ích.
 E Trước: ba giờ mỗi ngày. Sau: nước theo ống. Thay đổi trong đời sống.
 K "Daily life" là đời sống của người thật. Số lít và mét vuông chưa phải đời sống; ba giờ gánh nước mới là đời sống.
@@ -463,7 +463,7 @@ Q The student wants to explain how the pagoda's design helps it to survive earth
 - Having survived dozens of strong earthquakes in about 1,300 years, its design has been studied by engineers of modern towers. || Nói thành tích và ảnh hưởng, không nói cơ chế (và cụm mở đầu bị treo).
 - Its five floors, which are about 1,300 years old, have been through dozens of earthquakes, some of which were quite strong. || Không giải thích cách hoạt động.
 - Its central pillar has been studied by the engineers of modern towers, who also want their buildings to survive earthquakes. || Nhắc trụ nhưng không nói trụ làm gì.
-E "How": tầng lỏng, lắc ngược nhau, trụ giữa giới hạn.
+E Mục tiêu hỏi thiết kế giúp tháp đứng vững ra sao. Đáp án đúng nêu cơ chế: các tầng lỏng lắc ngược chiều nhau, trụ giữa giới hạn độ lắc.
 K "How" hỏi cơ chế. Tìm động từ chỉ chuyển động (sway, limits). Tuổi thọ và danh tiếng không phải cơ chế.
 #SYN H
 N Economist Muhammad Yunus founded Grameen Bank in Bangladesh in 1983.
@@ -476,8 +476,8 @@ N Most of the bank's borrowers are women.
 N Yunus and the bank shared the Nobel Peace Prize in 2006.
 Q The student wants to present a balanced view of small loans. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Small loans appear to raise incomes only slightly, but they do give borrowers more freedom in earning and spending.
-- Small loans, according to their supporters, allow people who are too poor to borrow elsewhere to start businesses. || Chỉ một phía.
-- Small loans raised average incomes only slightly, according to a review of six studies of lending to people too poor to borrow elsewhere. || Chỉ có mặt yếu.
+- Small loans, according to their supporters, allow people who are too poor to borrow elsewhere to start businesses. || Chỉ nêu ý của phe ủng hộ, thiếu kết quả nghiên cứu ở phía kia.
+- Small loans raised average incomes only slightly, according to a review of six studies of lending to people too poor to borrow elsewhere. || Chỉ nêu mặt yếu (thu nhập tăng ít), nên chưa cân bằng.
 - Small loans have been made in Bangladesh since 1983 by a bank that was founded by the economist Muhammad Yunus. || Thông tin nền, không đánh giá.
 E Balanced = một hạn chế (thu nhập tăng ít) + một lợi ích (tự do hơn), từ cùng một nghiên cứu.
 K Balanced = một mặt yếu + một mặt mạnh. Đánh dấu cộng và trừ cạnh từng đáp án; chỉ một đáp án có cả hai dấu.

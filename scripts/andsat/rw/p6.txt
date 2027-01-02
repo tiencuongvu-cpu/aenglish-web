@@ -12,14 +12,14 @@ Q Which choice best states the main purpose of the text?
 + To show how an object connects Tam to his grandmother
 - To explain how buttons for coats and jackets were made || Không nói cách làm nút áo.
 - To suggest that Tam's grandmother worked as a sailor || Chiếc áo thủy thủ chỉ là nguồn của một cái nút.
-- To describe a quarrel over who would receive a jar || Không có cãi nhau.
+- To describe a quarrel over who would receive a jar || Không có cuộc cãi vã nào; chiếc lọ đến tay Tam trong một cái hộp.
 E Chiếc lọ nút gắn hai bà cháu; nhiều năm sau Tâm vẫn nhớ từng câu chuyện.
 #TSP E
 P Paper cups look simple, but most cannot be recycled with ordinary paper. A thin layer of plastic on the inside keeps the coffee from leaking out. **That layer is stuck so tightly to the paper that most recycling plants cannot remove it.** A few cities now collect cups separately and send them to special factories.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It explains why recycling paper cups is difficult.
 - It describes how paper cups were first invented. || Không nói về lịch sử.
-- It gives a reason for drinking coffee more slowly. || Không liên quan.
+- It gives a reason for drinking coffee more slowly. || Đoạn văn không bàn tới việc uống nhanh hay chậm; câu in đậm nói về lớp nhựa.
 - It names cities that have solved a common problem. || Việc này ở câu cuối, và không có tên thành phố.
 E Câu 1 nêu vấn đề khó tái chế; câu in đậm nêu lý do: lớp nhựa dính quá chặt.
 #TSP E
@@ -83,7 +83,7 @@ P When a city turns off a street's traffic lights, drivers expect chaos. In seve
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It suggests a reason for a result that drivers do not expect.
 - It provides an example of the chaos that drivers often predict. || Nó tả điều ngược với hỗn loạn.
-- It explains how the towns chose which crossings to redesign. || Không nói cách chọn.
+- It explains how the towns chose which crossings to redesign. || Đoạn văn không cho biết các thị trấn chọn ngã tư nào và vì sao.
 - It questions whether the results in Europe were measured well. || Không có nghi ngờ nào.
 E Kết quả bất ngờ là không hỗn loạn. Câu in đậm giải thích: vì không có đèn nên người ta để ý nhau.
 #TSP M
@@ -92,7 +92,7 @@ Q Which choice best states the main purpose of the text?
 + To hint at a man's reluctance to face something he knows only from study
 - To describe the thorough training that is required of a geography teacher || Đây là chuyện riêng một người, không phải yêu cầu nghề.
 - To criticize a school for giving a thoughtless present to a loyal teacher || Món quà hợp với ông; vấn đề ở phía ông.
-- To show that a teacher has forgotten most of the facts he used to know || Ông nhớ rất rõ.
+- To show that a teacher has forgotten most of the facts he used to know || Ngược: ông vẽ được bờ biển Chile từ trí nhớ và thuộc độ sâu các đại dương.
 E Biết hết về biển mà lờ tấm vé đi: ông ngại gặp biển thật.
 #TSP M
 P Visitors to old European cities admire the narrow, curving streets and assume that no one planned them. Records from one medieval town tell another story. Its council set the width of each street, fined owners whose houses leaned over it, and ordered curves so that carts would not gather speed on the hill. What looks like accident was often policy.
@@ -116,7 +116,7 @@ Q Which choice best describes the overall structure of the text?
 + It traces the stages by which a tree's stored food becomes a product.
 - It compares two ways of collecting sap and recommends one of them. || Chỉ có một cách lấy nhựa.
 - It describes a problem that farmers face and shows how they solved it. || Không có vấn đề cần giải quyết.
-- It explains a scientific debate about trees and suggests an answer. || Không có tranh luận.
+- It explains a scientific debate about trees and suggests an answer. || Không ai tranh luận với ai; đoạn văn chỉ kể một quá trình.
 E Tinh bột, đường, nhựa cây, siro: trình tự từng giai đoạn.
 #TSP M
 P We are told to write down our goals, share them with friends, and picture ourselves succeeding. Psychologist Rana Idris suggests that the last of these may do harm. In her study, students who spent a few minutes each day imagining a high grade went on to study less than those who imagined themselves studying. The pleasant picture, she argues, gives a small taste of the reward before the work is done.
@@ -147,7 +147,7 @@ P Some birds that nest on the ground perform a strange act when a fox approaches
 Q Which choice best states the main purpose of the text?
 + To explain how certain birds protect their young from predators
 - To describe the injuries that birds suffer when foxes attack them || Cánh gãy chỉ là giả vờ.
-- To show that foxes are unable to tell birds from other animals || Không có ý này.
+- To show that foxes are unable to tell birds from other animals || Con cáo bị lừa vì tưởng chim gãy cánh, không phải vì nhầm chim với con vật khác.
 - To compare birds that nest on the ground with those in trees || Không nhắc chim làm tổ trên cây.
 E Giả gãy cánh để dụ cáo đi xa tổ: cách bảo vệ con.
 #TSP M
@@ -172,7 +172,7 @@ Q Which choice best states the main purpose of the text?
 + To create a sense that the landlady's words may not be trustworthy
 - To show how relieved Vera is to have found a comfortable place to stay || Không có dấu hiệu nhẹ nhõm; cửa sổ không mở được.
 - To explain the rules that guests in the landlady's house must follow || Không có quy định nào.
-- To describe the friendship that develops between Vera and the landlady || Họ vừa gặp.
+- To describe the friendship that develops between Vera and the landlady || Hai người mới gặp và chưa có tình bạn nào; chi tiết căn phòng còn gây bất an.
 E Lặp lại ba lần như đọc thông báo, cửa sổ kẹt, vạch khắc trên cửa: lời nói và cảnh vật lệch nhau.
 #TSP M
 P In 1854, doctor John Snow marked on a map of London the home of each person who had died in an outbreak of cholera. The marks clustered around a single water pump on Broad Street. A few did not fit: some victims lived closer to other pumps. **When Snow visited their families, he learned that they had gone out of their way to fetch water from Broad Street because they preferred its taste.**
@@ -211,7 +211,7 @@ P The town clock ran seven minutes fast, and everyone knew it. Trains were caugh
 Q Which choice best states the main purpose of the text?
 + To tell an amusing story about how a shared habit outweighed accuracy
 - To explain why public clocks in the 1930s were difficult to repair || Người thợ sửa được ngay trong một đêm.
-- To criticize a council for spending money on an unnecessary repair || Không nói tới tiền.
+- To criticize a council for spending money on an unnecessary repair || Đoạn văn không nói tới tiền sửa đồng hồ hay chê hội đồng hoang phí.
 - To describe a railway's efforts to make the residents more punctual || Tàu chỉ là một chi tiết.
 E Đồng hồ đúng làm cả thị trấn trễ, nên phải chỉnh sai lại: thói quen chung thắng độ chính xác.
 #TSP M
@@ -308,7 +308,7 @@ P Supporters of standard time zones promised that they would end confusion, and 
 Q Which choice best describes the overall structure of the text?
 + It acknowledges a reform's success in one setting, then describes its very different effect in another.
 - It acknowledges that a reform was unpopular at first, then lists the benefits that farmers eventually came to see in it. || Không có lợi ích nào cho nông dân.
-- It describes the confusion that existed before a reform, then lists the steps by which it was removed. || Không có các bước.
+- It describes the confusion that existed before a reform, then lists the steps by which it was removed. || Có nhắc sự lộn xộn, nhưng không liệt kê bước nào để xóa bỏ nó.
 - It describes how farmers opposed a reform, then shows how the railways forced them to accept it. || Không có chống đối hay ép buộc.
 E Đường sắt: hết lộn xộn. Nông thôn: chẳng ích gì, chỉ sinh ra khái niệm "trễ giờ".
 K Hai nơi, hai kết quả: đường sắt và nông thôn. Câu cuối đùa, nhưng vẫn là "tác động" của cải cách.
@@ -345,7 +345,7 @@ Q Which choice best describes the overall structure of the text?
 + It poses a question, shows why it matters in practice, and draws a general conclusion from the case.
 - It poses a question, reviews several conflicting answers to it, and concludes that it has no solution. || Không có nhiều câu trả lời trái nhau.
 - It poses a question, shows that engineers long gave a mistaken answer to it, and reports the answer that they now accept. || Không nói các kỹ sư từng trả lời sai câu hỏi này.
-- It describes a failure, blames it on careless engineers, and concludes with advice on avoiding it. || Không trách kỹ sư.
+- It describes a failure, blames it on careless engineers, and concludes with advice on avoiding it. || Tác giả nói máy "is doing exactly what it was told to do", không trách kỹ sư cẩu thả.
 E Hỏi, rồi trường hợp robot xem nhiễu sóng, rồi kết luận về bản chất của sự chán.
 K "Sounds idle until": câu hỏi hóa ra quan trọng khi làm thật. "It appears" ở câu cuối báo một kết luận chung.
 #TSP H
@@ -353,7 +353,7 @@ P The following text is from an essay. My neighbor is ninety and has planted a w
 Q Which choice best states the main purpose of the text?
 + To portray a man who takes pleasure in work whose results he may never see
 - To portray a man who does not realize how long a walnut tree takes to bear || Chính ông nói mười lăm năm.
-- To advise older gardeners to choose trees that will bear within a few years || Không có lời khuyên.
+- To advise older gardeners to choose trees that will bear within a few years || Người hàng xóm còn cảm ơn rồi bỏ qua lời gợi ý về giống cây nhanh ra quả; tác giả không khuyên ai.
 - To complain of a neighbor who argues with everyone who stops at his garden || "Won an argument" là so sánh về vẻ mặt vui.
 E 90 tuổi trồng cây 15 năm mới có quả, biết rõ và vẫn vui.
 K Đừng kết luận ông không biết: "He tells them this first" cho thấy ông biết rõ. Tìm đáp án giữ được cả tuổi, cái cây và niềm vui.
@@ -361,7 +361,7 @@ K Đừng kết luận ông không biết: "He tells them this first" cho thấy
 P Reports of "ghost" heartbeats puzzled engineers who tested a new wristwatch monitor: it found a steady pulse in a rolled towel. The device worked by shining green light at the skin and measuring what came back. Blood absorbs green light, so each beat dims the reflection slightly, and the software's task was to pick that rhythm out of a noisy signal. Nothing in the towel was beating. But the software had been trained only on wrists, and so it had never been taught that the answer to the question "How fast?" might be "Not at all."
 Q Which choice best states the main purpose of the text?
 + To explain a device's strange error by describing what it was never prepared for
-- To explain how a device that measures the pulse was adapted for use in hospitals || Không nhắc bệnh viện.
+- To explain how a device that measures the pulse was adapted for use in hospitals || Đoạn văn không nhắc tới bệnh viện, chỉ kể lỗi khi thử nghiệm.
 - To argue that green light is less suitable than other colors for measuring a pulse || Lỗi do phần mềm, không do màu đèn.
 - To warn that a device which finds a pulse in a towel will fail on a wrist as well || Trên cổ tay thì phần mềm đã được huấn luyện; bài không nói nó sai ở đó.
 E Hiện tượng lạ (khăn có mạch), rồi nguyên nhân: phần mềm chỉ học trên cổ tay, chưa học trường hợp "không có mạch".

@@ -122,7 +122,7 @@ E Mùi còn nguyên (khách vẫn chê), chợ lớn hơn, chỉ người dân n
 P She begins work every morning at seven, before the neighbors leave for their offices, and does not stop until lunch. The pianist practices the hardest passages ______ then she plays the whole piece slowly from beginning to end. After lunch she answers letters and teaches, and she never plays in the evening.
 + first;
 - first, || Hai mệnh đề độc lập; "then" không phải liên từ kết hợp nên phẩy là comma splice.
-- first || Hai câu dính liền.
+- first || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - first, and, || Thừa dấu phẩy sau "and".
 E "Then" là trạng từ, không nối được hai câu bằng phẩy. Dùng chấm phẩy.
 #BOU M
@@ -137,7 +137,7 @@ P The ferry runs four times a day in July, and every hotel room is taken by the 
 + harbor, but
 - harbor but || Hai mệnh đề độc lập dài nối bằng but cần dấu phẩy, và mệnh đề "when..." cũng cần phẩy đóng.
 - harbor, || Thiếu liên từ: comma splice.
-- harbor || Hai câu dính liền.
+- harbor || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Mệnh đề chèn "when storms close the harbor" cần phẩy đóng, và hai mệnh đề độc lập nối bằng ", but".
 #BOU H
 P According to the curator, the vase was broken in transit, repaired with ordinary ______ and only later, when an expert noticed the uneven glaze, identified as the work of a master. The repair has been left as it was, because it is now a part of the object's history.

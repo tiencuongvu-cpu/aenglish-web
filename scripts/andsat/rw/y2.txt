@@ -4,7 +4,7 @@ P The obituaries called the judge "beloved," which would have astonished the law
 - feigned || Đoạn không nói sự nghiêm khắc là giả vờ.
 - excessive || Luật sư quý bà vì sự nghiêm khắc ấy, không coi là quá mức.
 - infrequent || Mọi ví dụ cho thấy bà nghiêm khắc luôn luôn.
-E "Exactly the same severity" với mọi bên: công bằng, impartial.
+E Câu trước chỗ trống nói mọi bên đều chịu "exactly the same severity". Bà gắt với tất cả như nhau, không thiên vị ai: impartial = công bằng.
 K "In short" báo hiệu chỗ trống tóm lại câu trước. Câu trước có hai phần: severity và *the same*. Harshness đã là severity, vậy chỗ trống phải là *the same for every party*.
 #WIC X
 P When the archive was opened, scholars expected that the poet's drafts would show a mind working toward its effects by stages. They found the reverse. The first versions are the smoothest; it is in revision that the rhymes are broken, the easy adjectives struck out, the last lines cut before they can console. One critic has compared the process to a man sanding a table until it gives splinters. The roughness for which the poems were once excused, as the mark of an untrained hand, turns out to have been ______.
@@ -235,7 +235,7 @@ K Gạch chân thước đo: *not where the groups finished but how far they cam
 P Paper made before 1850 often survives in better condition than paper made a century later. The usual explanation is that early paper was made from rags and later paper from wood, which contains acids that slowly destroy it. But wood paper can be made without acid, and some of it was, even in the nineteenth century, by mills that washed the pulp in lime. Chemist Odile Farrow compared 300 books printed between 1860 and 1900. Those on washed wood paper were as sound as those on rag, while a number of rag papers that had been treated with an acidic glue, popular in those years, crumbled when they were opened. Farrow's comparison therefore suggests that the survival of a book depends less on ______
 Q Which choice most logically completes the text?
 + what its paper was made from than on how that paper was treated.
-- how its paper was treated than on what that paper was made from. || Đảo ngược kết luận.
+- how its paper was treated than on what that paper was made from. || Đảo ngược kết luận: thí nghiệm cho thấy cách xử lý quan trọng hơn nguyên liệu.
 - when its paper was made than on whether it was made from rags. || Giấy từ giẻ có loại vẫn mủn.
 - whether its paper was washed than on how often it was opened. || Không có dữ liệu về số lần mở.
 E Gỗ mà rửa vôi: bền. Giẻ mà dán keo axit: mủn. Vậy nguyên liệu không quyết định, cách xử lý mới quyết định.
@@ -304,7 +304,7 @@ P Among the objects recovered from the wreck was a set of brass weights, each no
 + is thought
 - are thought || Chủ ngữ là *the merchant*; "together with his two assistants" không làm thành số nhiều.
 - thinking || V-ing, mệnh đề *that* thiếu động từ chia.
-- have been thought || Số nhiều.
+- have been thought || Have been thought là số nhiều. "Together with his two assistants" không làm the merchant thành số nhiều.
 E Mệnh đề: "that the merchant ... is thought to have used". *Together with* không cộng chủ ngữ như *and*.
 K Ba danh từ số nhiều đứng gần (objects, weights, assistants) đều là mồi. Hỏi: ai được cho là đã dùng? The merchant.
 #FSS X

@@ -121,8 +121,8 @@ E Biển "bảo vệ bạn" vô tác dụng, biển "bảo vệ bệnh nhân" c�
 P The train was three hours ______ nobody on the platform complained, because the station's cat had climbed into the stationmaster's hat and fallen asleep. Someone took a photograph, and it was in the newspaper the next day. The cat still sleeps in the station, and travelers bring it fish.
 + late, but
 - late but || Hai mệnh đề độc lập nối bằng but cần dấu phẩy.
-- late, || Comma splice.
-- late || Hai câu dính liền.
+- late, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- late || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Hai mệnh đề độc lập + but: có dấu phẩy trước but.
 #BOU E
 P Chocolate is made from the seeds of the cacao ______ which grows only in warm, wet places near the equator. Each tree produces enough seeds in a year for only a few dozen bars. The seeds are bitter when they are picked, and they have to be dried and roasted before they taste like chocolate.

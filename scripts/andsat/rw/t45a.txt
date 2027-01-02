@@ -140,14 +140,14 @@ P Hovercraft once carried passengers across the English Channel in thirty-five m
 + them, but
 - them but, || Dấu phẩy đặt sai: phải đứng TRƯỚC "but".
 - them, || Dấu phẩy một mình không nối được hai câu.
-- them || Hai câu dính liền.
+- them || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Hai mệnh đề độc lập nối bằng dấu phẩy + "but".
 #BOU H
 P Throat singers in Tuva can produce two notes at once, a low hum and a whistle that floats above it. Visitors ask how this is ______ the singers, who learned it as children by copying the sound of wind and water, often find the question hard to answer.
 + done;
 - done, || Dấu phẩy không nối được hai câu độc lập.
 - done? || Câu hỏi gián tiếp không dùng dấu hỏi.
-- done || Hai câu dính liền.
+- done || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E "Visitors ask how this is done" là câu kể đủ ý; sau đó là câu độc lập mới → dấu chấm phẩy.
 #FSS M
 P Dorothea hires out three tricycles and a single tandem from a shed near the beach. The tandem, which is older than any of the tricycles, ______ more than all of them together. Couples ask for it by name, and some of them come back to her every summer.

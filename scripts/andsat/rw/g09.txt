@@ -16,27 +16,27 @@ E Với either... or và neither... nor, động từ theo phần đứng gần 
 P The ensemble performs music from the seventeenth century, but flutes and viols of that age are too fragile to survive months of trains and hotel rooms. Each of the instruments that the ensemble uses on tour ______ rebuilt from parts of older ones. The musicians say that audiences cannot hear the difference, though they themselves can.
 + has been
 - have been || Chủ ngữ là "Each", không phải "instruments".
-- are || Số nhiều.
-- were || Số nhiều.
-E Each, every, either, neither, one of...: số ít.
+- are || Are là số nhiều, hợp với instruments, nhưng chủ ngữ là each.
+- were || Were là số nhiều, hợp với instruments, nhưng chủ ngữ là each.
+E Chủ ngữ là each, số ít; "of the instruments that the ensemble uses" chỉ bổ nghĩa. Nhóm each, every, either, neither, one of... luôn đi với động từ số ít: has been.
 #FSS H
 P The curator, together with four conservators and a specialist in Tang dynasty textiles, ______ to unroll the banner next spring, provided that humidity can be controlled.
 + plans
 - plan || "Together with" chỉ là phần đi kèm, không cộng thêm chủ ngữ như "and".
-- planning || Mất động từ chính.
-- have planned || Số nhiều.
+- planning || Planning thiếu is đứng trước nên không làm động từ chính, câu thành câu cụt.
+- have planned || Have planned là số nhiều. "Together with" không cộng thêm người vào chủ ngữ.
 E Gạch phần chen: The curator plans. Tương tự: along with, as well as, in addition to, accompanied by.
 #FSS H
 P She is one of the few choreographers who ______ their dances by writing them out as musical scores before a single dancer enters the studio.
 + develop
 - develops || Who thay cho "choreographers", không phải "one". Đại từ "their" xác nhận điều đó.
-- is developing || Số ít.
-- has developed || Số ít.
+- is developing || Is developing là số ít, hợp với she hoặc one, nhưng who thay cho choreographers.
+- has developed || Has developed là số ít; who ở đây thay cho choreographers, số nhiều.
 E One of the X who + động từ số nhiều. Trong X đó ai cũng làm vậy, và cô ấy là một người trong số họ.
 #FSS H
 P Not only the shape of the leaves but also the arrangement of the veins within them ______ to botanists trying to tell the two species apart.
 + matters
 - matter || Danh từ gần động từ là "veins, them" nhưng chủ ngữ là "the arrangement".
 - mattering || Không phải động từ chia.
-- have mattered || Số nhiều.
+- have mattered || Have mattered là số nhiều. Với "not only... but also", động từ theo vế sau: the arrangement, số ít.
 E Not only A but also B: theo B. B = the arrangement (số ít).

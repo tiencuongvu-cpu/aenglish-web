@@ -136,7 +136,7 @@ E Xương câu: "Whether the bridge was destroyed by the army or by the townspeo
 P The poet kept two notebooks. In the first she wrote down what people said on trains, in shops, and at funerals, exactly as they had said it. The second she showed to no one, and it was found only after her death, locked in a drawer to which she had left the ______ it contained the same sentences, with a word or two changed.
 + key;
 - key, || Hai mệnh đề độc lập nối chỉ bằng phẩy.
-- key || Hai câu dính liền.
+- key || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - key, which || "Which it contained" sai cấu trúc.
 E "It was found only after her death..." và "it contained the same sentences" đều đủ câu: chấm phẩy.
 #BOU X

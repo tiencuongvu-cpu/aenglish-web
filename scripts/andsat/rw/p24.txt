@@ -1,0 +1,64 @@
+#BOU H
+P The glassblowers of the island were forbidden to leave it, on pain of death, because the republic feared that they would carry their secrets abroad. Many left anyway. One of them, Paolo ______ reached Paris in 1665 with two apprentices and a notebook, and within a year he had been offered a pension, a house, and the protection of the king, all of which he accepted.
++ Ferrante, who had been hidden in a cargo of wool,
+- Ferrante who had been hidden in a cargo of wool, || Mệnh đề who bổ sung thông tin cho một tên riêng cần phẩy cả hai đầu; ở đây thiếu phẩy trước who.
+- Ferrante, who had been hidden in a cargo of wool || Thiếu phẩy đóng trước động từ chính "reached".
+- Ferrante; who had been hidden in a cargo of wool, || Chấm phẩy không thể đứng trước mệnh đề phụ who.
+K Khung: "One of them, Paolo Ferrante, reached Paris". Tên riêng đã xác định người, nên mệnh đề who là thông tin thêm: cặp phẩy.
+E Mệnh đề who nằm giữa chủ ngữ và động từ chính nên phải được đóng khung bằng hai dấu phẩy.
+#BOU H
+P Before the eighteenth century, few Europeans had seen a rhinoceros, and artists relied on a famous print by Albrecht Dürer, who had not seen one either. His animal wears plates of armor and has a small extra horn on its ______ errors were copied in textbooks for more than two hundred years, even by authors who had living animals to look at.
++ back. These
+- back, these || Hai câu đủ nối bằng phẩy: comma splice.
+- back these || Hai câu đủ không có dấu ngăn: run-on.
+- back, and, these || Phẩy sau "and" tách liên từ khỏi mệnh đề mà nó mở.
+K "These errors were copied" có chủ ngữ và động từ riêng. Hỏi: trước chỗ trống đã là câu đủ chưa? Rồi. Vậy cần dấu mạnh.
+E Hai câu độc lập. Dấu chấm là cách ngăn đúng duy nhất trong bốn đáp án.
+#BOU H
+P The marine biologist Edith Widder wanted to film the giant squid without frightening it away. Earlier expeditions had used bright lights and noisy engines. Widder used neither; she lowered a silent camera that carried a ring of blue ______ a jellyfish gives off when it is being attacked. Something enormous soon came to see what was doing the attacking.
++ lights imitating the glow that
+- lights, imitating the glow, that || Phẩy trước "that" cắt mệnh đề quan hệ hạn định khỏi "glow" và làm mệnh đề "a jellyfish gives off" mất chỗ bám.
+- lights; imitating the glow that || Sau chấm phẩy chỉ có cụm phân từ, không phải câu đủ.
+- lights. Imitating the glow that || Dấu chấm biến cụm phân từ thành một câu cụt.
+K "Imitating the glow that a jellyfish gives off" là một khối bổ nghĩa cho "lights". Trong khối đó, "that" hạn định "glow" nên không bao giờ có phẩy trước nó.
+E Đèn bắt chước thứ ánh sáng mà con sứa phát ra. Cụm phân từ gắn liền vào "lights", mệnh đề that gắn liền vào "glow": không cần dấu câu nào.
+#BOU H
+P A good knot, sailors say, must do three things: it must hold under ______ and it must come undone when it is asked to. The third is the one that beginners forget. A knot that cannot be untied has to be cut, and every cut makes the rope a little shorter and the sailor a little poorer.
++ strain, it must not slip when the strain is gone,
+- strain, it must not slip, when the strain is gone || Phẩy giữa "slip" và "when" thừa, còn phẩy trước "and it must" lại thiếu, nên mục thứ hai không được đóng.
+- strain; it must not slip when the strain is gone, || Trộn chấm phẩy và phẩy giữa các mục cùng cấp trong một chuỗi ba mục.
+- strain it must not slip when the strain is gone, || Thiếu dấu ngăn giữa mục một và mục hai.
+K Sau hai chấm là danh sách ba mục: it must..., it must..., and it must.... Các mục cùng cấp phải dùng cùng một loại dấu.
+E Ba mục ngắn, không có phẩy bên trong, nên ngăn bằng phẩy và có "and" trước mục cuối.
+#BOU H
+P Nobody knows why the two halves of the manuscript were separated. One belonged to a monastery in Spain; the other turned up in 1903 in the attic of a Scottish ______ wife had been using the pages to line jam jars. About a third of the text survives, and some of that third still smells faintly of raspberries.
++ farmer whose
+- farmer, who's || "Who's" = "who is/has": "who is wife had been using" vô nghĩa. Cần sở hữu.
+- farmer's whose || Hai dấu sở hữu chồng nhau; "attic of a Scottish farmer" đã đủ.
+- farmer, his || "his wife had been using..." thành câu đủ, nối bằng phẩy là comma splice.
+K Cần từ vừa nối vừa chỉ sở hữu (vợ CỦA người nông dân): whose. Kiểm tra who's bằng cách đọc thành "who is".
+E "Whose wife had been using the pages" là mệnh đề quan hệ bổ nghĩa cho "farmer". Whose chỉ sở hữu; who's là viết tắt.
+#BOU H
+P The city of Aldern has two museums of clocks. This is one more than most cities have and, according to the director of the older ______ one more than Aldern needs. Relations between the two are cordial but strained, and their striking collections, it has been noticed, have never once agreed about the hour.
++ museum,
+- museum; || Chấm phẩy cắt đôi cặp bổ ngữ "one more than most cities have and one more than Aldern needs".
+- museum || Thiếu phẩy đóng cho cụm chen "according to the director of the older museum", đã mở bằng phẩy sau "and".
+- museum: || Hai chấm không đóng được cụm chen mở bằng phẩy.
+K Thấy một phẩy sau "and" thì tìm phẩy còn lại. Bỏ cụm "according to...": "one more than most cities have and one more than Aldern needs".
+E Cụm chen giữa câu cần hai dấu phẩy. Dấu đầu đã có, chỗ trống là dấu thứ hai.
+#BOU H
+P Chemists had assumed that the green pigment came from copper, which was plentiful in the region. When the paint was finally analyzed, it contained no copper at ______ contained, instead, traces of arsenic, and the wallpaper in which it had been used for thirty years was removed from the nursery that same afternoon by people wearing gloves.
++ all. It
+- all, it || Hai câu đủ nối bằng phẩy: comma splice.
+- all it || Hai câu đủ không có dấu ngăn: run-on.
+- all; and || Sau chấm phẩy + and, mệnh đề "contained, instead, traces" không có chủ ngữ riêng.
+K Phía sau có chủ ngữ "It" và động từ "contained". Với đáp án có "and" thì chủ ngữ biến mất: kiểm tra xem phần sau còn là mệnh đề không.
+E "It contained, instead, traces of arsenic, and the wallpaper... was removed" là câu độc lập. Dấu chấm tách hai câu đúng.
+#BOU H
+P The composer Ruth Ansell was once asked to name the influences on her work. She mentioned ______ that her earliest music had been written for a toy piano with eleven keys; and the sound of her neighbors moving furniture. The interviewer, who had expected to hear of Bach, asked her to repeat the last of these.
++ three: her mother's singing; the fact
+- three, her mother's singing, the fact || Mục cuối được ngăn bằng chấm phẩy ("keys; and"), nên các mục trước cũng phải dùng chấm phẩy; phẩy sau "three" cũng không báo được danh sách.
+- three; her mother's singing; the fact || Chấm phẩy sau "three" đòi mệnh đề đủ phía sau; ở đây là danh sách.
+- three: her mother's singing, the fact || Trộn phẩy với chấm phẩy giữa các mục cùng cấp.
+K Trước danh sách là câu đủ ("She mentioned three"): hai chấm. Giữa các mục: nhìn dấu đã cho phía sau, "keys; and".
+E Hai chấm mở danh sách, chấm phẩy ngăn đều ba mục: her mother's singing; the fact that...; and the sound of....

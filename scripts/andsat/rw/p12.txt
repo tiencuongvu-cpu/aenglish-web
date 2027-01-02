@@ -153,7 +153,7 @@ P Lightning is hotter than the surface of the ______ in a fraction of a second, 
 - Sun, and, || Không đặt dấu phẩy ngay sau and; ở đây còn cắt rời cụm "in a fraction of a second".
 E Câu sau chứng minh câu trước, nên hai chấm rất hợp. Hai chấm có thể đứng trước một câu đầy đủ.
 #BOU M
-P The orchestra's youngest ______ joined at sixteen and is now, forty years later, its conductor. She keeps the chair in which she sat on her first night in her office, and new members are invited to try it.
+P The orchestra's youngest ______ joined at sixteen and is now, forty years later, its conductor. In her office she keeps the chair in which she sat on her first night, and new members are invited to try it.
 + violinist
 - violinist, || Phẩy lẻ cắt chủ ngữ khỏi động từ joined.
 - violinist— || Gạch ngang lẻ cắt chủ ngữ khỏi động từ.

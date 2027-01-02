@@ -1,0 +1,64 @@
+#INF H
+P Archaeologists digging at the edge of a dry lake found hundreds of fish bones beside an ancient hearth. Fish, it was clear, had been eaten there. But no hooks, nets, or spears turned up, although the site is otherwise rich in tools. Geologist Ana Ferro then showed that the lake used to shrink every summer to a few shallow pools, in which fish would have been trapped. Her finding suggests that the people at the site ______
++ could have gathered fish by hand without needing any special tools.
+- must have traded with other groups in order to obtain their fish. || Hồ ở ngay cạnh và cá mắc trong vũng nông; không cần đến buôn bán.
+- had carried their hooks and nets away with them when they left. || Có thể, nhưng phát hiện của Ferro về vũng nước không gợi ý điều này.
+- ate fish mainly in the winter, when the lake was at its deepest. || Ngược: cá dễ bắt vào mùa HÈ, khi hồ cạn.
+K Câu đố: ăn cá mà không có đồ bắt cá. Mảnh ghép mới: cá mắc trong vũng nông. Ghép lại.
+E Cá nằm trong vũng cạn thì bắt tay không cũng được, nên việc không thấy lưỡi câu hay lưới trở nên dễ hiểu.
+#INF H
+P For years a hospital asked its patients to rate their nurses, and the nurses on the night shift always scored lowest. Managers arranged extra training for them. Then a clerk noticed that when nurses moved from nights to days their ratings rose at once, and that when day nurses were moved to nights theirs fell. The low ratings, it would seem, had less to do with the nurses than with ______
++ the conditions under which night patients meet them.
+- the training that they had received before they were hired. || Cùng một người đổi ca thì điểm đổi ngay, nên đào tạo trước đó không giải thích được.
+- the number of years that they had worked at the hospital. || Số năm làm việc không thay đổi khi đổi ca.
+- the unwillingness of night patients to answer the questions. || Bệnh nhân ban đêm CÓ trả lời, và cho điểm thấp.
+K Cùng một y tá, hai ca, hai mức điểm. Thứ gì đổi theo điểm? Ca làm việc, tức là hoàn cảnh.
+E Điểm đi theo ca chứ không theo người. Vậy nguyên nhân nằm ở điều kiện ban đêm (người bệnh mệt, khó ngủ, ít nhân viên), không nằm ở tay nghề y tá.
+#INF H
+P The desert ant walks out from its nest in a winding search for food and then returns in a straight line. Researchers lengthened the legs of some ants with tiny stilts after the ants had reached the food. On the way home, these ants marched past the nest and began to look for it well beyond the right spot. Ants whose legs had been lengthened before they set out made no such mistake. The ants, the researchers concluded, judge distance by ______
++ counting, in some way, the number of steps that they take.
+- remembering what the ground around the nest looks like. || Nếu nhớ cảnh vật thì kiến đi cà kheo đã nhận ra tổ khi đi ngang qua.
+- following the scent that they left on their outward walk. || Nếu theo mùi thì chúng đi lại đường ngoằn ngoèo, không đi thẳng, và dừng đúng tổ.
+- watching how high the sun stands above the horizon. || Mặt trời cao thấp không phụ thuộc vào độ dài chân, nên cà kheo không thể làm kiến đi quá tổ.
+K Chân dài hơn → bước dài hơn → cùng số bước đi xa hơn → quá tổ. Nhóm có cà kheo từ đầu: lượt đi và lượt về cùng bước dài nên không sai.
+E Chỉ cách "đếm bước" dự đoán đúng cả hai nhóm: lắp cà kheo giữa chừng thì đi quá, lắp từ đầu thì đúng.
+#INF H
+P In the novel's first edition the villain is a banker; in the second, printed a year later, he is a lawyer, though he still spends his mornings counting other people's money and his evenings refusing loans. Scholars have suggested that the author had come to think more kindly of bankers. A letter found this spring shows that her new publisher was owned by a bank. The change, in light of this letter, ______
++ may have been made to please others and not to express a new opinion.
+- may have been made by mistake when the second edition was printed. || Đổi nghề nhân vật là sửa có chủ ý; chi tiết còn sót là do sửa sơ sài.
+- shows that the author had begun to think badly of lawyers instead. || Bức thư nói về nhà xuất bản, không nói về cách bà nghĩ về luật sư.
+- shows that the author had refused to work with the new publisher. || Bản thứ hai do chính nhà xuất bản này in.
+K Bức thư đưa ra động cơ mới: chủ nhà xuất bản là ngân hàng. Câu hỏi: động cơ đó thay cho lời giải thích nào? "Think more kindly of bankers".
+E Nhân vật vẫn hành xử như chủ ngân hàng, chỉ đổi tên nghề. Kết hợp với việc ngân hàng sở hữu nhà xuất bản, thay đổi có thể để vừa lòng họ.
+#INF H
+P Many songbirds sing most at dawn. One explanation is that the air is stillest then and carries sound farthest. Ecologist Lars Holm tested this by playing recorded songs at different hours and measuring how far they could be heard. Dawn proved no better than midmorning. He then put out extra food in the evening for one group of birds, and the next day these birds sang longer at dawn than their neighbors did. Holm's results suggest that dawn singing ______
++ reflects the energy a bird has left after the night, not how far sound travels.
+- reflects how far sound travels, except when a bird has been given extra food. || Phép đo đầu tiên đã loại yếu tố âm truyền xa: bình minh không hơn giữa buổi sáng.
+- is meant to tell other birds where food was found on the evening before. || Đoạn không có dấu hiệu chim khác hiểu bài hát là chỉ chỗ có thức ăn.
+- is less common among birds that find it hard to hear their neighbors. || Không có dữ liệu nào về khả năng nghe.
+K Hai thí nghiệm: thí nghiệm một loại một thuyết, thí nghiệm hai gợi ý thuyết khác. Kết luận nên phản ánh cả hai.
+E Âm thanh không truyền xa hơn lúc bình minh; được ăn thêm buổi tối thì hót lâu hơn. Vậy việc hót phản ánh năng lượng còn dư sau đêm.
+#INF H
+P A town replaced a dangerous crossroads with a traffic circle. Drivers complained that the circle made them nervous, since they had to watch for cars from every side. Accidents fell by two-thirds. An engineer then proposed adding bright signs to tell drivers exactly when to enter, so that they would feel at ease. The town declined, on the ground that ______
++ the nervousness may have been part of what made the circle safe.
+- the signs would have made the drivers even more nervous than before. || Biển báo được đề xuất để họ YÊN TÂM hơn; nỗi lo của thị trấn là điều ngược lại.
+- the number of accidents had not yet fallen as much as was hoped. || Giảm hai phần ba là nhiều, và đoạn không nói tới mục tiêu nào.
+- the drivers had stopped complaining about the circle by that time. || Không có thông tin này.
+K Lý do tài xế lo: phải để ý mọi phía. Lý do an toàn: để ý mọi phía. Cùng một nguyên nhân.
+E Lo lắng làm tài xế quan sát kỹ. Biển báo làm họ yên tâm thì có thể cũng làm họ bớt quan sát, nên thị trấn từ chối.
+#INF H
+P Linguists had long believed that a certain island language was dying, since every survey found that its speakers were over fifty. But surveys taken in 1950, in 1980, and in 2010 all reported the same thing, and the number of speakers had hardly changed. Linguist Mele Tau finally asked the islanders about their lives. Young people there, she learned, leave to work in the city and return in middle age. The language was not dying; rather, its speakers ______
++ took it up again when they came home.
+- were living much longer than they used to. || Nếu chỉ sống lâu hơn thì từ 1950 tới 2010 số người nói vẫn phải giảm dần.
+- had hidden their use of it from the surveys. || Không có dấu hiệu nào về việc giấu giếm.
+- were teaching it to young people in the city. || Các khảo sát thấy mọi người nói đều trên năm mươi.
+K Sáu mươi năm, lúc nào người nói cũng trên năm mươi mà số lượng không giảm: phải có người mới liên tục bước vào nhóm đó. Từ đâu? Từ những người trở về.
+E Người trẻ đi xa, trung niên quay về và dùng lại tiếng đó. Vì vậy nhóm người nói luôn già mà không cạn.
+#INF H
+P The recipe for the glaze died with the potter, or so his family always said. His notebooks give the ingredients and the heat of the kiln, and modern potters who follow them produce a dull brown. Chemist Rie Sato analyzed a broken bowl and found in its surface traces of salt that the notebooks never mention. The potter's workshop, she observed, stood forty meters from the sea, and its kiln was open to the wind. The notebooks, she concluded, omit the salt not because the potter was keeping a secret but because ______
++ he did not know that it played any part in his glaze.
+- he expected his family to remember it after his death. || Nếu dặn gia đình thì ông phải biết về muối, và gia đình đã nói công thức bị mất.
+- he had stopped using it by the time that he wrote them. || Muối đến từ gió biển; đoạn không nói ông chủ động dùng rồi thôi.
+- he thought that other potters would not believe him. || Không có căn cứ về việc ông sợ người khác không tin.
+K Hai chi tiết sát biển và lò hở gió cho biết muối tự bay vào. Người không cho vào thì cũng không biết để ghi.
+E Muối từ gió biển bám lên men trong lò. Ông không thêm nó nên không ghi lại. Không phải giấu nghề mà là không biết.

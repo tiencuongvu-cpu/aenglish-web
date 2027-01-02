@@ -1,4 +1,4 @@
-/* solved.txt + the h*.txt hard questions -> public/andsat/js/mathpath.js: worked solutions and three fixed question sets for each math skill.
+/* solved.txt + the h*.txt hard questions -> public/andsat/js/mathpath.js: worked solutions and three fixed question sets for each skill.
    solved.txt block: "@question id = correct answer", R how to read it, W name of a method, s its steps, X a typical wrong attempt, T what to remember.
    A set never changes once live: add a new set after the others instead. Run after build-rw.js. */
 const fs = require('fs'), path = require('path'), at = p => path.join(__dirname, p);
@@ -33,6 +33,10 @@ const LONG = [0, 1].map(m => {
   if (all.length !== 30 || new Set(all).size !== 30) err.push('long ' + all.length);
   return { t: 'Module Toán dài ' + (m + 1), min: 50, ids: all };
 });
+/* Reading & Writing: three fixed sets a skill. p17-p27 hold 8 Hard, x14-x24 and x3-x13 hold 12 Extreme each, one file a skill in this order */
+const RS = ['WIC', 'TSP', 'CTC', 'CID', 'COT', 'COQ', 'INF', 'BOU', 'FSS', 'TRA', 'SYN'], RSK = {};
+RS.forEach((s, i) => { const file = (f, n) => Array.from({ length: n }, (_, j) => `r.${f}.${j + 1}`), set = (t, d, ids) => { for (const id of ids) if (!RI[id] || RI[id].skill !== s || RI[id].d !== d) err.push(s + ' set: ' + id); return { t, d, ids }; };
+  RSK[s] = { solved: [], sets: [set('Bộ câu khó', 'H', file('p' + (17 + i), 8)), set('Bộ câu cực khó', 'X', file('x' + (3 + i), 12)), set('Bộ vượt đề thật', 'X', file('x' + (14 + i), 12))] }; });
 for (const s in SK) if (SK[s].solved.length !== 2) err.push(s + ' solved ' + SK[s].solved.length);
-fs.writeFileSync(at('../../public/andsat/js/mathpath.js'), `/* Written by scripts/andsat/build-mathpath.js: do not edit by hand. */\n(function (root) {\nconst api = { SK: {\n${Object.entries(SK).map(([k, v]) => k + ': ' + JSON.stringify(v)).join(',\n')}\n}, LONG: ${JSON.stringify(LONG)} };\nif (typeof module !== 'undefined') module.exports = api; else root.MathPath = api;\n})(typeof window !== 'undefined' ? window : globalThis);\n`);
+fs.writeFileSync(at('../../public/andsat/js/mathpath.js'), `/* Written by scripts/andsat/build-mathpath.js: do not edit by hand. */\n(function (root) {\nconst api = { SK: {\n${Object.entries({ ...SK, ...RSK }).map(([k, v]) => k + ': ' + JSON.stringify(v)).join(',\n')}\n}, LONG: ${JSON.stringify(LONG)} };\nif (typeof module !== 'undefined') module.exports = api; else root.MathPath = api;\n})(typeof window !== 'undefined' ? window : globalThis);\n`);
 console.log('worked solutions', Object.values(SK).reduce((a, x) => a + x.solved.length, 0), 'set sizes', Object.values(SK).map(x => x.sets.map(y => y.ids.length).join('+')).join(' ')); console.log(err); if (err.length) process.exitCode = 1;

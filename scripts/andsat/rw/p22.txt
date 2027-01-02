@@ -1,0 +1,114 @@
+#COQ H
+T Trees Planted in Four Districts, 2015
+R District|Trees planted|Alive in 2020|Share alive (%)
+R Eastgate|1,000|350|35
+R Millbrook|400|320|80
+R Northside|600|300|50
+R Riverside|800|400|50
+P When the city reported on its tree-planting campaign, it congratulated the district of Eastgate, where more trees had been planted than anywhere else. Forester Yara Costa suggests that planting a tree is only the beginning of the work. Judged by how well districts cared for what they had planted, she argues, the honor belongs to a district that was hardly mentioned: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ Millbrook, where 80 percent of the trees planted in 2015 were still alive in 2020.
+- Riverside, where 400 of the trees planted in 2015 were still alive in 2020. || Số cây sống nhiều nhất, nhưng chỉ là 50% số đã trồng; câu hỏi là chăm sóc tốt tới đâu những cây ĐÃ trồng.
+- Northside, where 300 of the 600 trees planted in 2015 were alive in 2020. || Một nửa số cây chết: kém Millbrook.
+- Millbrook, where fewer trees were planted in 2015 than in any other district. || Đúng quận nhưng sai bằng chứng: trồng ít không chứng minh chăm tốt.
+K "How well districts cared for what they had planted" = tỉ lệ sống, không phải tổng số. Phân biệt cột đếm với cột phần trăm.
+E Tỉ lệ sống cao nhất là Millbrook, 80%. Riverside có nhiều cây sống nhất về số đếm nên là bẫy. Đáp án "fewer trees were planted" chọn đúng quận nhưng đưa lý do không liên quan.
+#COQ H
+T Average Hours of Sleep and Errors on a Morning Test
+R Group|Hours slept|Errors before coffee|Errors after coffee
+R Long sleepers|8|4|4
+R Short sleepers|5|11|6
+P Many people swear that coffee makes them sharper in the morning. Sleep researcher Ola Bergqvist gave the same test to volunteers before and after a cup of coffee and came to a less flattering view. Coffee, she says, does not add to what a rested mind can do; it gives back part of what a tired one has lost. Her results support both halves of this statement, since ______
+Q Which choice most effectively uses data from the table to complete the text?
++ coffee left the long sleepers' errors at 4 but cut the short sleepers' from 11 to 6.
+- coffee cut the short sleepers' errors from 11 to 6, a reduction of nearly one half. || Chỉ chứng minh vế thứ hai (trả lại cho người mệt); thiếu vế về người ngủ đủ.
+- the long sleepers made 4 errors before coffee, while the short sleepers made 11. || Nói về tác hại của thiếu ngủ, không nói tác dụng của cà phê.
+- the long sleepers slept 3 hours more than the short sleepers and made fewer errors. || Cùng vấn đề: không có cà phê trong so sánh.
+K "Both halves": (1) không thêm cho người khỏe, (2) trả lại một phần cho người mệt. Đáp án phải có hai nhóm và trước/sau cà phê.
+E Ngủ đủ: 4 và 4, không đổi. Ngủ thiếu: 11 xuống 6, khá hơn nhưng vẫn chưa bằng 4, đúng chữ "part of".
+#COQ H
+T Passengers on a City's Bus Lines (per Day)
+R Line|Before fare cut|After fare cut
+R Line 1 (downtown)|5,000|5,200
+R Line 4 (hospital)|2,000|2,100
+R Line 9 (outer suburbs)|800|1,600
+P To encourage people to leave their cars at home, a city cut its bus fares by half. Newspapers noted that ridership on the busy downtown line hardly changed and called the policy a failure. Transport analyst Grace Umeh disagrees. Lower fares matter most, she argues, to those who travel farthest and had been paying the most, and the table bears her out: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ ridership doubled on Line 9, which serves the outer suburbs, but rose only slightly on the others.
+- ridership rose by 200 passengers on Line 1, which was still the busiest of the three lines. || Đúng số, nhưng chính là chi tiết báo chí dùng để chê.
+- ridership rose on all three of the lines after the fare cut, including the line to the hospital. || Đúng nhưng chung chung: không cho thấy người đi XA hưởng lợi nhất.
+- ridership on Line 9 was lower than on the other two lines both before and after the fare cut. || Đúng nhưng chỉ nói tuyến 9 ít khách, không nói tác động của giá vé.
+K Lập luận: đi xa nhất → tác động lớn nhất. Cần tuyến xa (Line 9), sự THAY ĐỔI, và so sánh với tuyến khác.
+E Line 9: 800 lên 1.600 = gấp đôi. Line 1 tăng 4%, Line 4 tăng 5%. Chênh lệch này đúng với ý người đi xa được lợi nhất.
+#COQ H
+T Words Learned per Week by Two Methods
+R Weeks since start|Flash cards|Reading stories
+R 1|30|12
+R 4|24|18
+R 8|11|22
+P Students who want to build a vocabulary quickly usually reach for flash cards, and at first they seem to be right. Language teacher Ana Duarte advises patience. As the most common words are used up, she explains, cards become harder to remember, while readers find that each new story rests on the words of the last. In her own classes, ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the weekly number fell from 30 to 11 with cards but rose from 12 to 22 with stories.
+- the weekly number in the first week was 30 with cards but only 12 with stories. || Chỉ có phần "at first they seem to be right", thiếu sự đảo chiều về sau.
+- the weekly number in the fourth week was still higher with cards than with stories. || Đúng (24 và 18), nhưng ủng hộ thẻ từ, trái lời khuyên kiên nhẫn.
+- the weekly number with stories rose by 6 words between the first and fourth weeks. || Đúng, nhưng không có phần nói thẻ từ giảm.
+K Lời giải thích có hai dòng: thẻ GIẢM dần, truyện TĂNG dần. Đáp án cần cả hai chiều từ tuần đầu tới tuần cuối.
+E Thẻ 30 xuống 11, truyện 12 lên 22: đến tuần 8 truyện vượt thẻ. Đủ hai vế "cards become harder" và "each new story rests on the words of the last".
+#COQ H
+T Length of Songs and Number of Mates in Male Warblers
+R Age (years)|Average song length (seconds)|Average number of mates
+R 1|20|0.6
+R 2|31|1.3
+R 3|32|1.4
+R 4|33|1.9
+P It was once thought that female warblers simply prefer males with long songs. Biologist Helen Strand is not so sure that the song itself is what they are after. Older males sing longer, and older males may also hold better territories. She points to males of two and four years, whose songs are nearly equal in length, as evidence that something besides the song must matter, since ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the songs differed by only 2 seconds, yet the older males had 0.6 more mates on average.
+- the songs of the older males were 2 seconds longer, and they had more mates on average. || Cách nói "and" biến số liệu thành bằng chứng cho thuyết cũ: dài hơn thì nhiều bạn tình hơn.
+- males of one year had songs of 20 seconds and the smallest average number of mates. || Nhóm một tuổi không nằm trong so sánh của bà, và lại hợp với thuyết cũ.
+- males of three years had songs of 32 seconds and 1.4 mates, more than younger males had. || Sai cặp tuổi, và lại hợp với ý bài hát dài thì nhiều bạn tình.
+K Logic: giữ bài hát gần như bằng nhau, số bạn tình vẫn khác nhiều → có yếu tố khác. Chữ "only... yet" thể hiện đúng logic này.
+E Dài 31 và 33 giây: gần bằng nhau. Bạn tình 1,3 và 1,9: chênh nhiều. Vậy độ dài bài hát chưa giải thích hết.
+#COQ H
+T Time Spent Waiting at a Clinic (Minutes)
+R Month|Average actual wait|Average wait as patients remembered it
+R March (no screen)|24|35
+R April (screen showing wait)|26|25
+P A clinic that was often criticized for its long waits installed a screen telling patients how many minutes remained. Complaints fell sharply the following month, and the director announced that the clinic had become faster. The head nurse, who had kept the records, thought that something else had happened. Patients were not waiting less, she said; they only felt that they were: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the actual wait grew by 2 minutes from March to April while the remembered wait fell by 10.
+- the actual wait in March was 24 minutes, but patients remembered it as 11 minutes longer. || Đúng số, nhưng chỉ nói tháng Ba; cần so TRƯỚC và SAU khi có màn hình.
+- the remembered wait in April was 25 minutes, which was very close to the actual wait. || Đúng, nhưng không cho thấy thời gian chờ thật không giảm.
+- the actual wait fell by 2 minutes from March to April while the remembered wait fell by 10. || Chờ thật TĂNG từ 24 lên 26; nếu giảm thì giám đốc đúng chứ không phải y tá.
+K Cần hai chuyển động từ tháng Ba sang tháng Tư: thật (không giảm) và cảm nhận (giảm). Đọc kỹ chiều tăng giảm.
+E Thật: 24 lên 26, tăng 2. Nhớ lại: 35 xuống 25, giảm 10. Màn hình thay đổi cảm giác chứ không thay đổi tốc độ.
+#COQ H
+T Yield of Two Kinds of Rice (Tons per Hectare)
+R Year|Rainfall|Variety K|Variety L
+R 2018|Normal|7.0|5.5
+R 2019|Drought|2.1|4.8
+R 2020|Normal|7.2|5.6
+R 2021|Flood|1.9|4.9
+P Seed companies advertise Variety K by its harvest in a normal year, and by that measure it has no rival in the valley. Farmers who have to live on what they grow are less easily impressed. Many of them plant Variety L. Agronomist Tran Hoa explains that what such a farmer fears is not a modest harvest but a ruined one, and that in the two years of bad weather ______
+Q Which choice most effectively uses data from the table to complete the text?
++ Variety L still gave nearly 5 tons per hectare, while Variety K gave about 2.
+- Variety K gave about 7 tons per hectare, while Variety L gave only about 5.5. || Đây là số của các năm BÌNH THƯỜNG (2018, 2020).
+- Variety L gave slightly more in the flood than it had given in the drought. || Đúng (4.9 và 4.8), nhưng không so với K nên không giải thích vì sao chọn L.
+- Variety K gave slightly less in the flood than it had given in the drought. || Đúng (1.9 và 2.1), nhưng thiếu L để so.
+K Giới hạn thời gian: "the two years of bad weather" = 2019 và 2021. Và phải so hai giống.
+E Năm hạn: L 4,8, K 2,1. Năm lụt: L 4,9, K 1,9. L không bao giờ mất mùa nặng, đúng điều người nông dân cần.
+#COQ H
+T Number of Words in Editions of One Dictionary
+R Edition|Total entries|Words added|Words removed
+R 1900|40,000|(first edition)|(first edition)
+R 1930|52,000|15,000|3,000
+R 1960|61,000|20,000|11,000
+R 1990|63,000|24,000|22,000
+P A glance at the size of a dictionary's editions may suggest that a language has nearly stopped changing. Between 1960 and 1990, for example, one dictionary grew by only 2,000 entries, its smallest increase of the century. Lexicographer Piet Jansen calls this the quietest-looking and least quiet period in the book's history. Behind the small increase, he points out, ______
+Q Which choice most effectively uses data from the table to complete the text?
++ 24,000 words came in and 22,000 went out, more in each case than for any earlier edition.
+- 20,000 words came in and 11,000 went out, more in each case than for the edition of 1930. || Đó là số của bản 1960, tức giai đoạn 1930 tới 1960.
+- 24,000 words came in, which brought the dictionary to a total of 63,000 entries in 1990. || Đúng nhưng thiếu số từ bị bỏ, nên không giải thích được vì sao mức tăng nhỏ.
+- the total rose to 63,000 entries, more than in any other edition of the dictionary so far. || Chỉ nói tổng số, đúng thứ "quietest-looking" mà Jansen muốn nhìn xuyên qua.
+K "Quietest-looking and least quiet": tổng tăng ít (trông yên) nhưng ra vào nhiều (thật ra không yên). Cần cả hai cột added và removed của bản 1990.
+E 24.000 − 22.000 = 2.000, đúng mức tăng nhỏ trong đoạn. Nhưng cả hai con số đều lớn nhất: thay đổi mạnh nhất ẩn sau mức tăng nhỏ nhất.

@@ -67,6 +67,8 @@ N She called this "eyes on the street."
 N A 2015 study compared streets in one city.
 N Streets with many shops open at night had less crime than quiet residential ones.
 N Streets with many bars had more crime than either.
+N Jacobs was living in New York City when she wrote the book.
+N She also argued that a street needs a mix of homes, shops, and offices.
 Q The student wants to use the study to qualify Jacobs's argument. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Streets busy with shoppers do tend to be safer, as Jacobs argued, but a 2015 study found more crime on those busy with bars.
 - Streets with many shops open at night had less crime than residential ones, a finding that supports what Jacobs argued in 1961. || Ủng hộ, không phải qualify.
@@ -81,6 +83,8 @@ N He first tried to make one symbol for each word but found that there were too 
 N He then made one symbol for each syllable, 86 in all.
 N The system was adopted by the Cherokee Nation in 1825.
 N Within a few years, thousands of Cherokee could read.
+N He had noticed that settlers sent messages to one another on paper.
+N A newspaper printed partly in Cherokee, the Cherokee Phoenix, first appeared in 1828.
 Q The student wants to show how solving a problem contributed to the success of Sequoyah's system. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Finding that symbols for whole words were too numerous, Sequoyah used just 86 for syllables, and thousands soon learned to read.
 - Although he could not read any language himself, Sequoyah created a writing system that thousands of Cherokee soon learned to read. || Có thành công và nghịch cảnh, nhưng không có vấn đề được giải quyết trong hệ thống.
@@ -94,12 +98,15 @@ N The average answer was 46 hours.
 N The same adults then kept time diaries for a month.
 N The diaries showed an average of 39 hours.
 N The gap was largest among people who said that they worked more than 60 hours.
+N The adults included nurses, drivers, teachers, and office workers.
+N In the diaries, they wrote down what they were doing every half hour.
+N Neither the survey nor the diaries counted unpaid work at home.
 Q The student wants to caution readers about relying on surveys of working hours. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Adults who reported working 46 hours a week on average recorded only 39 in diaries, which suggests that such surveys can overstate hours.
 - Adults who recorded their hours in diaries for a month were found to work an average of 39 hours a week, according to a study of 2,000 people. || Không có so sánh với khảo sát nên không cảnh báo gì.
 - Adults in a 2020 survey said that they worked an average of 46 hours a week, and some said that they worked more than 60 hours every week. || Chính là thứ không nên tin.
 - Adults who say that they work more than 60 hours a week work fewer hours than those who say that they work 46, according to their diaries. || Ghi chú không nói điều này; chỉ nói chênh lệch của nhóm này lớn nhất.
-K Muốn cảnh báo về phương pháp A, phải đặt A cạnh một thước đo tốt hơn B trên CÙNG những người đó. Đáp án D nghe giống dòng cuối: kiểm tra lại, "gap largest" không có nghĩa "làm ít hơn".
+K Muốn cảnh báo về phương pháp A, phải đặt A cạnh một thước đo tốt hơn B trên CÙNG những người đó. Đáp án nói về nhóm "more than 60 hours" nghe giống ghi chú về chênh lệch: kiểm tra lại, "gap largest" không có nghĩa "làm ít hơn".
 E 46 (khai) so với 39 (ghi nhật ký), cùng một nhóm người.
 #SYN X
 N The painter Hilma af Klint completed abstract works as early as 1906.
@@ -107,6 +114,9 @@ N Wassily Kandinsky, often called the first abstract painter, made his first abs
 N Af Klint rarely showed her abstract paintings.
 N She asked that they not be shown until twenty years after her death.
 N She died in 1944; the works were first widely exhibited in 1986.
+N Af Klint studied at the Royal Academy of Fine Arts in Stockholm.
+N Kandinsky also published a book about the ideas behind his art.
+N An exhibition of af Klint's work in New York drew more than 600,000 visitors in 2018 and 2019.
 Q The student wants to explain why Kandinsky rather than af Klint was long credited as the first abstract painter. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Af Klint's abstract works, though begun by 1906, were not widely exhibited until 1986, so few people knew that they came before Kandinsky's.
 - Af Klint completed abstract works about five years before Kandinsky made his first, so she and not he should be called the first abstract painter. || Lập luận ai xứng đáng, không giải thích vì sao người ta lầm.
@@ -120,6 +130,9 @@ N She covered fir seedlings with cloth to shade them.
 N The shaded firs received more carbon from nearby birches than unshaded firs did.
 N Some scientists say that this shows trees helping one another.
 N Others say that the fungi, not the trees, may control where the carbon goes.
+N Simard published the study in 1997.
+N She marked the carbon so that its movement could be followed.
+N Birches and Douglas firs grow side by side in the forests of British Columbia.
 Q The student wants to describe Simard's result without favoring either interpretation of it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + In Simard's study, fir seedlings that had been shaded received more carbon from nearby birches than unshaded ones did.
 - In Simard's study, birches responded to the needs of shaded fir seedlings by sending more carbon to them through the soil. || "Responded to the needs", "sending": đứng về phe cây giúp nhau.
@@ -133,6 +146,9 @@ N The number of bus trips rose by 38%.
 N Surveys showed that most of the new trips replaced walking or cycling.
 N Car traffic fell by 1%.
 N The city's stated goal had been to reduce car traffic.
+N Oslen has about 90,000 residents.
+N The test cost the city $4 million.
+N The buses were most crowded on weekday mornings.
 Q The student wants to evaluate the test in terms of the city's goal. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Free travel did little to meet Oslen's goal, since car traffic fell by just 1% and most new bus trips replaced walking or cycling.
 - Free travel was a clear success for Oslen, since the number of bus trips rose by 38% in the single year during which the test was held. || Đo bằng số chuyến xe buýt, không phải mục tiêu của thành phố.
@@ -146,6 +162,9 @@ N She published Poems on Various Subjects, Religious and Moral in London in 1773
 N Boston printers had refused to publish it.
 N Many doubted that an enslaved woman could have written the poems.
 N The book opens with a statement, signed by eighteen Boston men, that she was the author.
+N The book was dedicated to the countess of Huntingdon.
+N Wheatley was named after the ship that had carried her to Boston.
+N The book contains 39 poems.
 Q The student wants to use a detail about the book itself to illustrate the prejudice that Wheatley faced. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Wheatley's book opens with a statement by eighteen men confirming her authorship, evidence of how widely it was doubted.
 - Wheatley's book was published in London in 1773 because printers in Boston, where she was living, had refused to publish it. || Cho thấy định kiến, nhưng là lịch sử xuất bản, không phải chi tiết trong chính cuốn sách.
@@ -159,6 +178,8 @@ N Some point to 100,000-year-old engraved pieces of ochre as evidence of symboli
 N Others note that symbols can be made without language.
 N The shape of the throat needed for modern speech may be more than 200,000 years old.
 N Sign languages show that language does not require speech.
+N The ochre was found in Blombos Cave, in South Africa.
+N The earliest known writing is a little more than 5,000 years old.
 Q The student wants to argue that neither engravings nor throat shape can settle when language began. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Symbols can be made without language, and language can exist without speech, so neither kind of evidence is decisive.
 - Engraved ochre is 100,000 years old, but the throat needed for speech may be twice that age, so language must be older. || Dùng chính hai bằng chứng để kết luận, trái mục tiêu.

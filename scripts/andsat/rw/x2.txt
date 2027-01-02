@@ -1,5 +1,5 @@
 #WIC X
-P Though the biographer professes to have no thesis, her neutrality is ______: the chapters are arranged so that each of the general's victories is followed at once by an account of what it cost. No reader reaches the final page in any doubt as to what she thinks of him.
+P Though the biographer professes to have no thesis, her neutrality is ______: the chapters are arranged so that each of the general's victories is followed at once by an account of what it cost. No reader reaches the final page in any doubt as to what she thinks of him. She has, to be sure, written no sentence of blame, and reviewers who went looking for one came back empty-handed.
 + illusory
 - exemplary || Khen ngợi sự trung lập, trong khi dấu hai chấm chứng minh nó không có thật.
 - inadvertent || Vô ý: việc sắp xếp chương cho thấy chủ ý.
@@ -7,7 +7,7 @@ P Though the biographer professes to have no thesis, her neutrality is ______: t
 E Bà nói không có luận điểm, nhưng cách sắp chương cho thấy có: sự trung lập chỉ là ảo.
 K Hai đáp án gần nghĩa nhau (exemplary, laudable) thường cùng sai. Đọc phần sau hai chấm trước: đó là bằng chứng. Hỏi: bằng chứng này ủng hộ hay lật tẩy sự trung lập?
 #WIC X
-P The minister's critics accuse him of vacillation, but the record suggests something closer to ______: at every stage he adopted whichever position his audience of the moment preferred. He spoke for the tax to teachers and against it to shopkeepers, and he was never seen to hesitate before either.
+P The minister's critics accuse him of vacillation, but the record suggests something closer to ______: at every stage he adopted whichever position his audience of the moment preferred. He spoke for the tax to teachers and against it to shopkeepers, and he was never seen to hesitate before either. People who waver, a rival remarked, at least have the look of being in doubt.
 + opportunism
 - indecision || Đồng nghĩa với vacillation, trong khi "but" đòi một thứ khác.
 - obstinacy || Cố chấp: ngược với việc đổi theo người nghe.
@@ -15,7 +15,7 @@ P The minister's critics accuse him of vacillation, but the record suggests some
 E Dao động là không biết chọn gì; ông thì luôn biết chọn điều có lợi trước mắt: cơ hội.
 K "Accuse him of X, but the record suggests something closer to Y": Y phải KHÁC X. Gạch ngay từ đồng nghĩa với X, dù nó hợp với bề mặt câu chuyện.
 #WIC X
-P Few of the treatise's readers have noticed that its most quoted sentence is offered not as the author's own view but as one she means to refute. To cite it in her name is thus to ______ her with the very error she wrote to correct.
+P Few of the treatise's readers have noticed that its most quoted sentence is offered not as the author's own view but as one she means to refute. To cite it in her name is thus to ______ her with the very error she wrote to correct. The mistake is easily made: the sentence is a good one, it stands at the head of a chapter, and the reply to it does not begin until eleven pages later.
 + saddle
 - acquaint || Làm quen: không hợp nghĩa "gán lỗi cho".
 - entrust || Giao phó việc quý; error không phải thứ được giao phó.
@@ -173,6 +173,8 @@ N Some scholars think that the text is a real language or a code.
 N Others think that it is meaningless and was made to fool a buyer.
 N The frequencies of its "words" follow a pattern found in real languages.
 N In 2019, a researcher showed that a simple copying method can produce the same pattern in meaningless text.
+N The manuscript is named for Wilfrid Voynich, a bookseller who bought it in 1912.
+N It contains drawings of plants, stars, and bathing figures.
 Q The student wants to explain why the word-frequency pattern does not settle the debate over the manuscript. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Although the manuscript's word frequencies follow a pattern found in real languages, a simple copying method can produce the same pattern in meaningless text.
 - Some scholars think that the Voynich manuscript is written in a real language or a code, whereas others think that it is meaningless and was made to fool a buyer. || Nêu hai phe, không nói vì sao mẫu tần suất chưa phân xử được.
@@ -186,6 +188,9 @@ N Study 1 had 24 participants and found that music lowered reading scores.
 N Study 2 had 640 participants and found no overall effect.
 N In Study 2, music with lyrics lowered scores slightly.
 N Study 1 used only music with lyrics.
+N Participants in both studies were university students.
+N Both studies used passages of about 500 words.
+N In Study 2, music without lyrics had no measurable effect.
 Q The student wants to show that the two studies' findings are more consistent than they first appear. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Study 1, which found that music lowered reading scores, used only music with lyrics, and in Study 2 such music also lowered scores slightly.
 - Study 1 found that music lowered reading scores, but Study 2, which had many more participants, found that music had no overall effect on reading. || Nhấn vào chỗ hai nghiên cứu trái nhau, ngược với mục tiêu cho thấy chúng hợp nhau.

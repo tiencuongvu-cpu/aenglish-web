@@ -1,0 +1,72 @@
+#TSP H
+P For years, geologists explained the valley's strange round boulders as the work of a river, since rivers are known to wear stones smooth. Hydrologist Amara Singh noticed that no river in the region had ever been strong enough to move stones of that size. She cut several boulders open and found that each had formed in layers around a small shell, like a pearl. **The boulders had never been rolled smooth; they had grown round.**
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It states the conclusion that replaces an earlier explanation.
+- It states the assumption on which an earlier explanation rested. || Giả định của cách giải thích cũ là "sông mài nhẵn đá"; câu in đậm phủ định điều đó.
+- It presents new evidence that Singh found by opening the boulders. || Bằng chứng là các lớp quanh vỏ sò, ở câu trước; câu in đậm là điều rút ra từ bằng chứng.
+- It raises a question that Singh's study was unable to answer. || Câu khẳng định dứt khoát, không đặt câu hỏi nào.
+K Phân biệt bằng chứng (điều nhìn thấy: lớp đá, vỏ sò) với kết luận (điều suy ra: đá lớn dần thành tròn).
+E Nửa đầu câu gạt bỏ thuyết cũ ("never been rolled smooth"), nửa sau đưa thuyết mới ("had grown round"). Vậy nó là kết luận thay cho lời giải thích trước.
+#TSP H
+P The following text is adapted from a novel. Grandfather's watch had not worked since the war, but he wound it every night. He did it at the window, with his back to us, and he counted the turns under his breath. My sister once offered to have it mended for his birthday. He thanked her very much. The next evening he wound it in his own room, with the door closed, and for a week nobody mentioned watches.
+Q Which choice best states the main purpose of the text?
++ To suggest that the watch matters to the grandfather for reasons that he keeps private
+- To suggest that the grandfather has failed to notice that his watch no longer works || Ông cảm ơn lời đề nghị sửa rồi tránh đi, tức là ông biết đồng hồ hỏng.
+- To show how the offer of a gift brought the grandfather closer to the narrator's sister || Sau lời đề nghị ông đóng cửa phòng: xa hơn, không gần hơn.
+- To show that the grandfather was eager to have the watch repaired before his birthday || Ông lịch sự từ chối bằng hành động: chuyển việc lên dây vào phòng riêng.
+K Văn không nói thẳng cảm xúc. Gom hành động: quay lưng, đếm thầm, đóng cửa. Tất cả đều là che đi.
+E Ông lên dây một chiếc đồng hồ không chạy, mỗi đêm, kín đáo. Khi có người đề nghị sửa, ông giấu hẳn. Chiếc đồng hồ có ý nghĩa riêng (có lẽ từ chiến tranh) và ông không muốn giải thích.
+#TSP H
+P City planners usually measure a park by its visitors. By that standard the small square behind the law courts is a failure, since few people ever sit in it. But sociologist Tomas Reyes interviewed office workers whose windows overlook the square and found that they mentioned it more often, and more warmly, than any park they visited. A green space, he concludes, may do its work on people who never set foot in it.
+Q Which choice best describes the overall structure of the text?
++ It describes a common measure, gives a case that the measure misjudges, and draws a broader lesson.
+- It describes a common measure, gives a case that the measure explains, and recommends its wider use. || Trường hợp quảng trường cho thấy thước đo SAI, và tác giả không đề nghị dùng rộng hơn.
+- It introduces a public space, lists the reasons for its failure, and suggests how it could be improved. || "Failure" chỉ là kết quả theo thước đo cũ; không có đề xuất cải tạo.
+- It introduces a sociologist's theory, reports evidence against it, and offers a different theory. || Ý của Reyes xuất hiện ở cuối và được bằng chứng ủng hộ, không bị bác.
+K Đánh số từng câu: 1 thước đo, 2 áp dụng vào quảng trường, 3 "But" phát hiện ngược, 4 bài học chung. So từng vế của đáp án với bốn số này.
+E Thước đo: số người đến. Ca bị đánh giá sai: quảng trường ít người ngồi nhưng được nhìn và yêu mến. Bài học: cây xanh có ích cho cả người không bước vào.
+#TSP H
+P Historians like to say that the printing press ended the age of the scribe. In the city of Lorne, the records show something odder. In the fifty years after the first press arrived, the number of professional scribes nearly doubled. **Printed forms, it turned out, had to be filled in by hand, and there had never been so many forms.** Only when schools had taught most people to write for themselves did the scribes begin to disappear.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It accounts for a development that the previous sentence presents as surprising.
+- It gives a second example of a development that the previous sentence describes. || Không phải ví dụ thứ hai; nó nêu nguyên nhân của cùng một hiện tượng.
+- It explains why the scribes of Lorne finally disappeared from the city. || Nguyên nhân biến mất là trường học dạy viết, ở câu sau.
+- It supports the claim with which historians usually describe the press. || Người ta hay nói máy in xóa nghề chép thuê; câu này giải thích vì sao nghề đó TĂNG.
+K "It turned out" thường mở lời giải thích cho điều lạ vừa nêu. Điều lạ: số người chép tăng gấp đôi sau khi có máy in.
+E Vì biểu mẫu in cần điền tay, nhu cầu người viết tăng. Câu in đậm giải thích hiện tượng ngược đời ở câu trước.
+#TSP H
+P The following text is adapted from an essay. I keep a list of the words I have looked up more than twice. It is a humbling list and a long one. But I have noticed that the words on it are never the rare ones; a rare word, met once and looked up, stays where it is put. The words I lose are those that I almost know, whose meanings I can guess at closely enough to get by. It is the near miss, in vocabulary as in other things, that one goes on making.
+Q Which choice best states the main purpose of the text?
++ To draw a general observation from a pattern in the author's own mistakes
+- To recommend a method by which readers can learn rare words more quickly || Tác giả không khuyên ai cách học; danh sách chỉ là thói quen cá nhân.
+- To complain that some common words have meanings that are impossible to guess || Ngược: tác giả đoán được gần đúng, và chính vì vậy mới hay quên.
+- To explain why rare words are harder to remember than words in everyday use || Đoạn nói từ hiếm lại nhớ được ("stays where it is put").
+K Câu cuối mở rộng: "in vocabulary as in other things". Đi từ chuyện riêng tới nhận xét chung.
+E Từ danh sách từ hay quên, tác giả thấy quy luật: lỗi lặp lại là lỗi "gần đúng". Câu cuối nói quy luật ấy đúng cả ngoài chuyện từ vựng.
+#TSP H
+P Some scholars hold that the cave's handprints were made by children at play. The prints are small, and many overlap as if their makers had been in a hurry. Archaeologist Lena Brandt does not dispute the size of the hands. She points out, however, that the prints lie at the end of a passage that can be reached only by crawling for an hour in the dark, with lamps, and that the pigment had been ground elsewhere and carried in. Play, she observes, seldom requires so much planning.
+Q Which choice best describes the function of the description of the passage in the text as a whole?
++ It provides a reason to doubt that the handprints were made casually.
+- It provides a reason to doubt that the handprints were made by small hands. || Brandt "does not dispute the size of the hands": bà chấp nhận tay nhỏ.
+- It explains how the pigment in the cave has lasted for so many years. || Bột màu được nhắc để nói về việc chuẩn bị, không nói về độ bền.
+- It shows how difficult the archaeologists' work in the cave has been. || Khó khăn là của người làm ra dấu tay, không phải của nhà khảo cổ.
+K Chi tiết lối đi khó phục vụ câu kết "Play seldom requires so much planning". Hỏi: chi tiết này chống lại phần nào của thuyết trẻ em chơi đùa? Phần "chơi đùa".
+E Phải bò một giờ trong bóng tối, mang đèn và bột màu nghiền sẵn: việc có kế hoạch. Chi tiết này làm yếu ý rằng dấu tay được làm ngẫu hứng.
+#TSP H
+P When the orchestra replaced its printed programs with a phone application, the managers expected complaints from older concertgoers. The complaints came, but mostly from the young. Those who had grown up with phones said that a concert was the one place where they were glad to put them away. **The managers had asked who could use the new device and had not thought to ask who would want to.**
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It identifies the oversight that led the managers to a mistaken expectation.
+- It defends the managers by showing that their expectation was a reasonable one. || "Had not thought to ask" là nêu thiếu sót, không phải bênh vực.
+- It summarizes the complaints that older concertgoers made about the application. || Lời phàn nàn chủ yếu đến từ người trẻ, và câu này nói về ban quản lý.
+- It predicts that the managers will soon bring back the printed programs. || Không có dự đoán nào về tương lai.
+K Hai động từ đối nhau: could use / would want to. Ban quản lý lo về KHẢ NĂNG, còn vấn đề là MONG MUỐN.
+E Họ tưởng người già sẽ phàn nàn vì khó dùng. Thật ra người trẻ phàn nàn vì không muốn dùng. Câu in đậm chỉ ra câu hỏi mà họ đã quên đặt: đó là sơ suất dẫn tới dự đoán sai.
+#TSP H
+P Botanist Irene Falk spent nine summers recording when each flower in one meadow opened. Her colleagues teased her for it, since nothing she wrote down was new: everyone knew that the cowslip came before the clover. Forty years later the notebooks are among the most consulted in the country. The meadow now blooms eleven days sooner, and hers is the only record exact enough to show it. What was dull as a discovery has proved precious as a measurement.
+Q Which choice best states the main purpose of the text?
++ To explain how work that seemed trivial when it was done later acquired value
+- To argue that botanists should study common flowers instead of looking for rare ones || Không có lời khuyên và không có so sánh hoa thường với hoa hiếm.
+- To describe a discovery that was ignored because it contradicted what everyone knew || Điều bà ghi ĐÚNG với điều mọi người đã biết, nên mới bị coi là tầm thường.
+- To show that meadow flowers open at different times from one summer to the next || Đó chỉ là chi tiết giúp thấy giá trị của sổ ghi, không phải mục đích cả đoạn.
+K So lúc đầu và về sau: bị trêu, rồi "among the most consulted". Câu cuối gói lại: "dull as a discovery... precious as a measurement".
+E Sổ ghi bị xem là vô ích vì không có gì mới; bốn mươi năm sau nó là mốc so sánh duy nhất đủ chính xác để thấy khí hậu thay đổi. Mục đích đoạn là giải thích sự đổi giá trị ấy.

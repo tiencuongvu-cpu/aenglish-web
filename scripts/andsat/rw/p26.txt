@@ -1,0 +1,64 @@
+#TRA H
+P Salt was so valuable in the ancient city that soldiers guarded the wagons that carried it. Historians long took this as proof that salt was rare there. Recent digging has uncovered salt pans along the whole length of the coast, enough to supply the city ten times over. What was scarce, ______ was not the salt but the right to sell it, which the king kept for himself.
++ it turns out,
+- for example, || Câu không đưa ví dụ cho ý trước; nó sửa lại cách hiểu cũ bằng phát hiện mới.
+- in addition, || Không cộng thêm một thứ khan hiếm; nó THAY thứ này bằng thứ khác ("not the salt but...").
+- as a rule, || "Thường thì" nói về quy luật chung, còn đây là một phát hiện về một thành phố.
+K Cũ: muối hiếm. Mới: muối đầy bờ biển. Câu cuối hé ra sự thật bất ngờ: hóa ra thứ hiếm là quyền bán.
+E "It turns out" báo điều mới lộ ra trái với suy nghĩ cũ, hợp với "Recent digging has uncovered".
+#TRA H
+P The violinist practiced for exactly three hours a day and would not be persuaded to do more. His students, some of whom practiced for eight, thought him lazy or gifted. He was neither, he told them. After three hours, he could no longer hear his own mistakes. ______ he would only have been practicing them.
++ Beyond that point,
+- Up to that point, || Trong ba giờ đầu ông vẫn nghe được lỗi, nên không phải đang luyện lỗi.
+- For that matter, || Dùng để thêm một ý liên quan; ở đây cần mốc thời gian nối với "after three hours".
+- In that respect, || "Về mặt đó" so sánh một khía cạnh; câu không so sánh gì.
+K "He would only have been practicing THEM" (các lỗi). Khi nào thì luyện lỗi? Khi không còn nghe ra lỗi: sau ba giờ.
+E Câu cuối nói về điều sẽ xảy ra nếu luyện tiếp sau mốc ba giờ: "Beyond that point".
+#TRA H
+P Zoologists have often remarked that the giraffe's long neck allows it to feed where other animals cannot reach. Observers in the field, however, report that giraffes spend much of the dry season, when food is hardest to find, eating from low bushes with their necks bent. ______ the usual explanation of the neck may need to be reconsidered.
++ If so,
+- Even then, || "Ngay cả khi đó" nhấn điều vẫn đúng trong hoàn cảnh khó; câu này là kết luận có điều kiện.
+- In turn, || Báo bước kế tiếp trong chuỗi qua lại; không có chuỗi nào như vậy.
+- Until then, || Chỉ thời gian trước một mốc; không khớp nghĩa.
+K "Observers report" = lời báo cáo, có thể đúng. Kết luận "may need to be reconsidered" phụ thuộc vào việc báo cáo đó đúng.
+E Nếu quả thật hươu cao cổ ăn thấp đúng mùa khó khăn, thì lời giải thích quen thuộc gặp vấn đề. "If so" nối báo cáo với hệ quả có điều kiện.
+#TRA H
+P The architect was asked to design a library that would be completely silent. She studied several and noticed that in the quietest of them readers were the most easily disturbed, since a dropped pencil could be heard from one end to the other. She ______ designed a building with a faint, steady sound of running water, in which nobody has ever complained of noise.
++ therefore
+- nevertheless || Thiết kế này đi theo điều bà quan sát được, không phải bất chấp nó.
+- similarly || Bà không làm giống các thư viện kia; bà làm khác đi.
+- previously || Bà thiết kế SAU khi khảo sát.
+K Quan sát: im quá thì tiếng nhỏ cũng gây khó chịu. Việc làm: thêm âm nền. Quan sát là nguyên nhân của việc làm.
+E Từ điều nhận ra (im lặng tuyệt đối làm người ta dễ bị quấy rầy) bà chọn âm thanh đều nhẹ. Nhân → quả: therefore. Bẫy: thiết kế trái với yêu cầu ban đầu nên dễ chọn nevertheless, nhưng câu ngay trước là phát hiện của bà.
+#TRA H
+P Critics accused the historian of relying too heavily on the letters of a single merchant. She replied that the merchant wrote to two hundred people in thirty cities, and that his letters quote, often at length, from the letters that they had sent to him. ______ the collection is less one man's view of the world than a conversation in which one man happened to keep the minutes.
++ In effect,
+- In contrast, || Câu sau không đối lập với câu trước mà nói rõ ý nghĩa của nó.
+- In the end, || Không có chuỗi sự kiện đi tới kết cục.
+- In theory, || "Trên lý thuyết" ngụ ý thực tế thì khác, trong khi bà khẳng định đó là thực chất.
+K Chi tiết: trích dài thư của hai trăm người. Vậy thực chất bộ thư là gì? Một cuộc trò chuyện nhiều người.
+E "In effect" = về thực chất. Câu cuối gọi tên điều mà các chi tiết trước cộng lại.
+#TRA H
+P Sunflowers are famous for turning to follow the Sun across the sky. Young plants do exactly this, and turn back during the night to be ready for the morning. Once the flower has opened, ______ the plant stops moving and faces east for the rest of its life, warming early and so attracting more bees.
++ however,
+- likewise, || Cây trưởng thành làm điều NGƯỢC lại với cây non.
+- for instance, || Cây trưởng thành đứng yên không phải ví dụ cho việc cây non quay theo mặt trời.
+- therefore, || Việc quay theo mặt trời không phải nguyên nhân làm cây đứng yên.
+K So hai giai đoạn: cây non thì quay, hoa nở rồi thì đứng yên. Tương phản.
+E Hai hành vi trái nhau ở hai giai đoạn sống, nên cần "however".
+#TRA H
+P The expedition carried a chronometer, two compasses, and the best charts that money could buy. It also carried Tupaia, a navigator from the island of Raiatea, who used none of them. ______ he was asked at many points of the voyage in which direction his home lay, and each time, to the amazement of the officers, he pointed to it without hesitation.
++ Reportedly,
+- Otherwise, || "Nếu không thì" không khớp; không có điều kiện nào được nêu.
+- Rather, || Dùng để sửa lại điều vừa phủ định; câu sau không sửa gì, nó kể điều người ta thuật lại.
+- Similarly, || Không có hai điều nào được so là giống nhau; câu trước nói ông không dùng dụng cụ nào.
+K Hỏi: câu sau có quan hệ gì với câu trước? Nó không sửa, không so sánh, không nêu điều kiện. Nó kể một chuyện gần như khó tin, do người khác chứng kiến.
+E Câu cuối thuật một giai thoại do các sĩ quan kể ("to the amazement of the officers"), nên từ hợp là "Reportedly" = theo lời kể.
+#TRA H
+P Most paper money is not made of paper. In many countries it is made from cotton, which survives folding and even an occasional trip through a washing machine. A growing number of countries have turned to plastic, which lasts longer still. Plastic notes cost about twice as much to print. ______ they are cheaper in the long run, because they do not have to be replaced nearly as often.
++ All the same,
+- For this reason, || Giá in đắt gấp đôi không phải lý do làm chúng RẺ hơn.
+- In short, || Câu sau không tóm tắt; nó trái với câu ngay trước.
+- To begin with, || Mở đầu một danh sách lý do; không hợp vị trí này.
+K Câu trước: đắt hơn khi in. Câu sau: rẻ hơn về lâu dài. Trái chiều.
+E "All the same" = dù vậy. Chi phí in cao không ngăn được lợi thế lâu dài. Lưu ý: "all the same" không phải "tất cả giống nhau".

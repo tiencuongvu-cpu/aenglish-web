@@ -76,7 +76,7 @@ export default async function StudentHome() {
   const bd = boardData({ me: true, people: [{ id: user.id, name: profile.full_name, stats: st, err: data?.err }], results });
   // Without a class nobody sets work, so the page itself leads: diagnostic, the advised path, a first mock test.
   const last = results.find((r) => r.kind === "diag" || r.total), tip = last ? Content.advise({ kind: last.kind, ok: last.correct, n: last.questions, total: last.total }) : null;
-  const mock = results.some((r) => r.total), moving = Object.keys(steps).length > 0 || (st.read ?? 0) > 0;
+  const mock = results.some((r) => r.total), moving = !!last && (Object.keys(steps).length > 0 || results.some((r) => r.kind !== "diag" && !r.total));
   const way = classes.length ? [] : [
     { ok: !!last, t: "Làm bài chẩn đoán", d: "22 câu, 28 phút. Biết ngay kỹ năng nào yếu và nên học từ đâu.", href: "chan-doan", b: "Bắt đầu" },
     { ok: moving, t: tip && tip.to !== "mock" ? tip.t : "Học theo lộ trình được gợi ý", d: tip && tip.to !== "mock" ? tip.d : "Mỗi kỹ năng có bài học, video và bộ luyện chữa kỹ từng đáp án.", href: tip && tip.to !== "mock" ? tip.href.slice(1) : "hoc", b: tip && tip.to !== "mock" ? tip.b : "Xem các bài học" },
@@ -127,7 +127,7 @@ export default async function StudentHome() {
     { id: "ky-nang", label: "Kỹ năng", value: `${good}/30`, note: "khá hoặc vững", view: "skill" },
     { id: "so-loi", label: "Sổ lỗi", value: openN, note: due ? `${due} câu tới hạn hôm nay` : "câu đang sửa", alert: due > 0, view: "err" },
     { id: "giao-trinh", label: "Giáo trình", value: at0.end ? "Xong" : `Tuần ${at0.at + 1}/${r0.weeks.length}`, note: at0.stopped ? sayQuiet(me0) : at0.started && !at0.end ? `còn ${at0.left} việc` : sayWhere(me0, r0.weeks).toLowerCase(), alert: at0.stopped, body: <CourseMap courses={road} me /> },
-    { id: "lop", label: "Lớp của tôi", value: next ? dayVi(next.starts_at) : classes.length || "Chưa có", note: bills.length ? "có học phí cần đóng" : next ? "buổi học tới" : classes.length ? "lớp đang học" : "có thầy cô dạy và chấm", alert: bills.length > 0, body: (
+    { id: "lop", label: "Lớp của tôi", value: next ? dayVi(next.starts_at) : classes.length || "Chưa có", note: bills.length ? "có học phí cần đóng" : next ? "buổi học tới" : classes.length ? "lớp đang học" : "học cùng thầy cô", alert: bills.length > 0, body: (
       <div className="dgr" style={{ "--n": 2 } as React.CSSProperties}>
         <section className="dcd"><h2>Lớp của tôi</h2><div className="space-y-4">{!classes.length && <div><p>Học cùng lớp, bạn có bài của từng tuần theo khóa, thầy cô dạy, giao bài, chấm và nhận xét từng lỗi.</p><p className="mt-3"><Link href="/andsat/dang-ky" className="btn">Đăng ký học cùng lớp</Link></p></div>}{classes.map((c) => <div key={c.id}><p className="font-bold">{c.name}</p><p className="text-sm text-mute">{DSAT_COURSES[c.course]}. <Link href={`/andsat/lop/${c.id}`} className="font-bold text-brand-700 underline">Buổi học, tài liệu, bài đã giao</Link></p></div>)}
               {next && <p className="rounded-xl bg-lilac-100 px-3 py-2 text-sm"><b>Buổi học tới:</b> {timeVi(next.starts_at)}, {next.minutes} phút{next.topic ? `. ${next.topic}` : ""}. <Link href={`/andsat/buoi-hoc/${next.id}`} className="font-bold underline">Vào trang buổi học</Link></p>}

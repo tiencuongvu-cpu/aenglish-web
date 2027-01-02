@@ -1,5 +1,8 @@
 import ClassBoard from "@/components/andsat/ClassBoard";
 import Link from "next/link";
+import CourseMap from "@/components/andsat/CourseMap";
+import { courseKey, courseProgress, progMap } from "@/lib/andsat/course";
+import { sayWhere, whereIs } from "@/lib/andsat/course-say";
 import Docs, { AddDocs } from "@/components/andsat/Docs";
 import { classDocs } from "@/lib/andsat/hand-in";
 import { addDsatStudent, addOldStudents, assignDsat, deleteDsatTask, importDsat, remindDsat } from "@/app/andsat/actions";
@@ -64,6 +67,10 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
   const cell = (t: Task, s: Sub | undefined) => (!s ? null : t.ielts_item === "own" && s.score === null ? (s.graded_at ? "Đã xem" : "Chờ chấm") : t.max_score === 10 ? `${s.score ?? 0}/10` : `${s.score ?? 0}`);
 
   const S = summary(ids, map, results);
+  const progs = await progMap(supabase, map);
+  const road = courseProgress(students.map((s) => ({ id: s.id, name: s.full_name, href: `/andsat/teacher/students/${s.id}`, prog: progs.get(s.id) })), [courseKey(course)]), r0 = road[0];
+  const at = new Map(r0.people.map((p) => [p.id, { p, ...whereIs(p, r0.weeks) }])), going = [...at.values()].filter((x) => x.started), stopped = going.filter((x) => x.stopped).length;
+  const mid = going.map((x) => (x.end ? r0.weeks.length : x.at + 1)).sort((a, b) => a - b)[Math.floor((going.length - 1) / 2)];
   const bd = boardData({ people: students.map((s) => ({ id: s.id, name: s.full_name, stats: map.get(s.id)?.stats, err: errs.get(s.id), classIds: [id] })), results, classes: manage ? [{ id, name: cls.name }] : [], lines: 120 });
   const want = tasks.length * students.length, base = `/andsat/teacher/classes/${id}`;
   const tabs: DeskTab[] = [
@@ -71,7 +78,7 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
       <div className="dgr" style={{ "--n": 3 } as React.CSSProperties}>
         <section className="dcd w2"><h2>Từng em</h2>{students.length ? <div className="relative overflow-x-auto">
               <table className="w-full text-left text-sm">
-                <thead><tr className="text-mute"><th className="py-2 pr-4 font-semibold">Tên</th><th className="py-2 pr-4 font-semibold">Điểm gần nhất</th><th className="py-2 pr-4 font-semibold">7 ngày qua</th><th className="py-2 pr-4 font-semibold">Sổ lỗi</th><th className="py-2 pr-4 font-semibold">Bài lớp</th><th className="py-2 font-semibold">Học lần cuối</th></tr></thead>
+                <thead><tr className="text-mute"><th className="py-2 pr-4 font-semibold">Tên</th><th className="py-2 pr-4 font-semibold">Điểm gần nhất</th><th className="py-2 pr-4 font-semibold">7 ngày qua</th><th className="py-2 pr-4 font-semibold">Sổ lỗi</th><th className="py-2 pr-4 font-semibold">Giáo trình</th><th className="py-2 pr-4 font-semibold">Bài lớp</th><th className="py-2 font-semibold">Học lần cuối</th></tr></thead>
                 <tbody className="divide-y divide-line">
                   {students.map((s) => {
                     const st = map.get(s.id)?.stats, w = week(st), sc = latestScore(results.filter((r) => r.user_id === s.id));
@@ -81,6 +88,7 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
                         <td className="py-2.5 pr-4 whitespace-nowrap">{sc ? <><b>{sc.total}</b> <span className="text-mute">({sc.rw} + {sc.math})</span></> : "Chưa thi"}</td>
                         <td className="py-2.5 pr-4 whitespace-nowrap">{w.n} câu, {w.days} ngày</td>
                         <td className="py-2.5 pr-4 whitespace-nowrap">{st?.err ?? 0} câu{st?.due ? <span className="font-bold text-rose-500">, {st.due} tới hạn</span> : null}</td>
+                        <td className="py-2.5 pr-4 whitespace-nowrap">{at.get(s.id)?.stopped ? <>Tuần {at.get(s.id)!.at + 1}, <span className="font-bold text-rose-500">dừng {at.get(s.id)!.p.quiet} ngày</span></> : sayWhere(at.get(s.id)!.p, r0.weeks)}</td>
                         <td className="py-2.5 pr-4 whitespace-nowrap">{tasks.filter((t) => subs.has(`${t.id} ${s.id}`)).length}/{tasks.length}</td>
                         <td className="py-2.5 whitespace-nowrap">{lastVi(w.last)}</td>
                       </tr>
@@ -147,6 +155,7 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
     { id: "luyen-tap", label: "Luyện tập", value: `${S.week} câu`, note: "trong 7 ngày qua", view: "study" },
     { id: "ky-nang", label: "Kỹ năng", value: S.weakPct === null ? "Chưa có" : `${S.weakPct}%`, note: S.weakPct === null ? "cần thêm bài làm" : `yếu nhất: ${skillName(S.weak)}`, view: "skill" },
     { id: "so-loi", label: "Sổ lỗi", value: S.err, note: `${S.due} câu tới hạn`, alert: S.due > 0, view: "err" },
+    { id: "giao-trinh", label: "Giáo trình", value: mid ? `Tuần ${mid}` : "Chưa có", note: stopped ? `${stopped} em đang dừng` : going.length ? `${going.length}/${students.length} em đang học` : "chưa em nào bắt đầu", alert: stopped > 0, body: <CourseMap courses={road} /> },
     { id: "tai-lieu", label: "Tài liệu", value: docs.length, note: "tệp và đường dẫn", body: <div className="dcd max-w-4xl space-y-5">{docs.length ? <Docs list={docs} classId={manage ? id : undefined} /> : <p>Chưa có tài liệu. Tệp và đường dẫn thêm ở đây thì cả lớp mở được.</p>}{manage && <AddDocs classId={id} />}</div> },
   ];
   const links: [string, string][] = [[`${base}/lich`, "Lịch và điểm danh"], ...(manage ? ([[`${base}/hoc-phi`, "Học phí"], [`${base}/cai-dat`, "Cài đặt lớp"]] as [string, string][]) : [])];

@@ -1,6 +1,7 @@
 /** What a parent is told about one student: the same facts feed the parent page and the message a teacher copies. */
 import { Eng, skillName, SKILLS, type Progress, type Stats } from "@/lib/andsat/engine";
 import { daysAgo, dsatClasses, latestScore, resultsOf, week } from "@/lib/andsat/data";
+import { courseFacts, courseKey, courseName, progOf } from "@/lib/andsat/course";
 import { billState, owed, vnd, vndVi } from "@/lib/fees";
 import { loadFees } from "@/lib/fees-data";
 import type { createClient } from "@/lib/supabase/server";
@@ -35,6 +36,7 @@ export async function parentFacts(db: Supa, sid: string) {
   const bills = fee.bills.filter((b) => inn.has(b.class_id ?? "") && ids.includes(b.class_id ?? "")), open = bills.filter((b) => owed(b, fee.payments) > 0);
   return {
     classes, st, results, score: latestScore(results), week: week(st),
+    courses: courseFacts(progOf(st, (prog?.data ?? null) as Progress | null), [...new Set(classes.map((c) => courseKey(c.course)))]),
     month: { days: month.length, n: month.reduce((a, [, n]) => a + n, 0) },
     tasks: { set: T.length, done: T.filter((t) => done.has(t.id)).length, late: T.filter((t) => !done.has(t.id) && t.due_at && Date.parse(t.due_at) < Date.now()) },
     came: m.filter((x) => x.status === "present" || x.status === "late").length, marked: m.length, absent: m.filter((x) => x.status === "absent").length,
@@ -50,10 +52,12 @@ export type Facts = Awaited<ReturnType<typeof parentFacts>>;
 
 /** A message for Zalo or email, in both languages (Vu's rule for every text to parents). */
 export function parentMessage(name: string, f: Facts, link: string | null) {
+  const c = f.courses[0];
   const vi = [
     `Kính gửi phụ huynh em ${name},`,
     `7 ngày qua em học ${f.week.days} ngày và làm ${f.week.n} câu trên ADSAT.${f.score ? ` Điểm thi thử gần nhất: ${f.score.total}/1600${f.st.plan?.goal ? `, mục tiêu ${f.st.plan.goal}` : ""}.` : ""}`,
     f.marked ? `Em đã đi học ${f.came}/${f.marked} buổi${f.tasks.set ? ` và nộp ${f.tasks.done}/${f.tasks.set} bài` : ""}.` : f.tasks.set ? `Em đã nộp ${f.tasks.done}/${f.tasks.set} bài.` : "",
+    c ? `Khóa ${courseName(c.key)}: đã xong ${c.done}/${c.n} tuần${c.at ? `, đang ở tuần ${c.at}` : ""}.` : "",
     f.weak.length ? `Phần cần luyện thêm: ${f.weak.join(", ")}.` : "",
     link ? `Phụ huynh xem đầy đủ tại: ${link}` : "",
   ];
@@ -61,6 +65,7 @@ export function parentMessage(name: string, f: Facts, link: string | null) {
     `Dear parents of ${name},`,
     `In the last 7 days ${name} studied on ${f.week.days} day${f.week.days === 1 ? "" : "s"} and answered ${f.week.n} questions on ADSAT.${f.score ? ` Latest practice test: ${f.score.total}/1600${f.st.plan?.goal ? `, goal ${f.st.plan.goal}` : ""}.` : ""}`,
     f.marked ? `Attendance: ${f.came} of ${f.marked} lessons${f.tasks.set ? `. Homework: ${f.tasks.done} of ${f.tasks.set}` : ""}.` : f.tasks.set ? `Homework: ${f.tasks.done} of ${f.tasks.set}.` : "",
+    c ? `${courseName(c.key, "en")}: ${c.done} of ${c.n} weeks finished${c.at ? `, now in week ${c.at}` : ""}.` : "",
     f.weak.length ? `To practise more: ${f.weak.join(", ")}.` : "",
     link ? `Full report: ${link}?lang=en` : "",
   ];

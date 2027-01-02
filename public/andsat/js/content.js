@@ -1249,6 +1249,19 @@ const SOURCES = [
  ['TestDaily (Trung Quốc): chiến lược câu sai trên đề máy tính', 'https://www.testdaily.cn/103844/'],
  ['Tân Đông Phương (Trung Quốc): chiến lược cho đề thích ứng', 'https://liuxue.xdf.cn/blog/blog_7772233.shtml'],
  ['Korea Daily (Hàn Quốc): chiến lược nâng điểm SAT', 'https://www.koreadaily.com/article/20260907200055827']];
-const api = { SKILLS, LESSONS, TIPS, COURSE, COURSE10, COURSE15, VOCAB, UNITS, OFFICIAL, DATES, CAUSES, SOURCES };
+/* Where to go after a result, in one place for the result page, "Hôm nay" and the student's dashboard. R = { kind, ok, n, total }.
+   The diagnostic is 22 Medium questions: it tells "not ready" from "ready", but not 1400 from 1500. */
+const CLASS = 'Học cùng lớp thì có thầy cô dạy, giao bài, chấm và theo sát từng tuần.';
+const advise = R => {
+  const N = { to: 'n', href: '#nen-tang', b: 'Mở chặng nền tảng' }, A = { to: 'a', href: '#khoa-1450', b: 'Xem khóa Basic 1450' };
+  if (R.total) return R.total < 1000 ? { ...N, t: 'Nên học chặng nền tảng trước', d: 'Điểm ước lượng của bạn dưới 1000. Bốn tuần tự học miễn phí sẽ giúp phần ngữ pháp, từ vựng và tiếng Anh Toán chắc hơn trước khi vào khóa.' }
+    : R.total < 1450 ? { ...A, t: 'Điểm này hợp với khóa Basic 1450', d: `Khóa đi hết 30 kỹ năng trong 12 tuần. ${CLASS}` }
+    : { to: 'x', t: 'Bạn đã sẵn sàng cho khóa Intensive 1600', d: `Từ mức này, điểm tăng nhờ không mất câu nào ở nhóm khó và cực khó. ${CLASS}`, href: '#khoa-1600', b: 'Xem khóa Intensive 1600' };
+  const x = R.ok / R.n;
+  return x < .5 ? { ...N, t: 'Bắt đầu từ chặng nền tảng', d: 'Bạn đúng chưa tới một nửa số câu mức vừa. Bốn tuần tự học miễn phí sẽ giúp phần ngữ pháp, từ vựng và tiếng Anh Toán chắc trước khi vào khóa.' }
+    : x < .9 ? { ...A, t: 'Bạn hợp với khóa Basic 1450', d: 'Bạn đã có nền. Khóa này đi hết 30 kỹ năng trong 12 tuần. Các kỹ năng làm sai là chỗ cần chú ý nhất.' }
+    : { to: 'mock', t: 'Làm một mock test để chọn khóa', d: 'Bạn làm rất tốt các câu mức vừa. Bài này chưa đủ khó để biết bạn đã tới 1450 chưa. Mock test từ 1450 trở lên thì vào Intensive 1600, dưới mức đó thì học Basic 1450.', href: '#thi-thu', b: 'Mở phòng thi thử' };
+};
+const api = { advise, SKILLS, LESSONS, TIPS, COURSE, COURSE10, COURSE15, VOCAB, UNITS, OFFICIAL, DATES, CAUSES, SOURCES };
 if (typeof module !== 'undefined') module.exports = api; else root.Content = api;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -14,7 +14,7 @@ export function demoAdsat(): Record<string, Row[]> {
   let seed = 20270102;
   const rnd = () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; };
   const vn = (t: number) => new Date(t + 7 * 3600_000).toISOString().slice(0, 10), now = Date.now();
-  const kids = FX_ADSAT.filter((p) => p.role === "student" && p.status === "active"), skills = Object.keys(Content.SKILLS);
+  const kids = FX_ADSAT.filter((p) => p.role === "student" && p.status === "active" && p.username !== "my.adsat"), skills = Object.keys(Content.SKILLS);
   const bank = skills.map((s) => Eng.pick({ skills: [s], diff: "ALL", n: 30, seed: 11 }).map((id) => eng.get(id)).filter((q): q is Q => !!q));
   const progress: Row[] = [], results: Row[] = [];
   const miss = (q: Q) => (q.type === "spr" ? "7" : (Number(q.ans) + 1 + Math.floor(rnd() * 3)) % 4);
@@ -46,7 +46,11 @@ export function demoAdsat(): Record<string, Row[]> {
         for (let i = Math.round(per * (0.5 + rnd())); i > 0; i--) { const s = Math.floor(rnd() * skills.length), q = bank[s][Math.floor(rnd() * bank[s].length)]; if (!q) continue; const ok = rnd() < base + up + bent[s] - ("HX".includes(q.d) ? 0.15 : 0); note(q, ok, Math.round(20 + rnd() * 100), t, rnd() < 0.15 ? "Video: " + Content.SKILLS[q.skill][2] : rnd() < 0.2 ? "Bài tập Reading & Writing" : Content.SKILLS[q.skill][2], ok ? undefined : miss(q)); }
       }
     }
-    const data = { ...d, tests: [], voc: {}, off: {}, read: {}, plan: { now: 1200, goal, date: "2027-05-01", min: 60 }, name: p.full_name } as unknown as Progress;
+    // Course ticks: some students are ahead, some stopped, one has only old ticks without a date, one has none.
+    const wk: Record<string, number | true> = {}, done = [3, 7, 1, 4, 2, 9, 0, 2][k] ?? 2, stop = [0, 1, 12, 2, 9, 0, 0, 3][k] ?? 1;
+    if (done) Content.COURSE15.weeks.slice(0, done + 1).forEach((w, i) => { const L = Eng.parts(w), t = (j: number) => (k === 7 ? true as const : now - (stop + (done - i) * 5 + (i < done ? 1 - j / L.length : (3 - j) * 0.3)) * DAY); L.slice(0, i < done ? L.length : 3).forEach((p2, j) => { wk[`a${i}.${p2}`] = t(j); }); if (i < done) wk[`a${i}`] = t(L.length - 1); });
+    if (k === 2) ["a", "r", "b", "m", "o", "v", "e", "c"].forEach((p2) => { wk[`n0.${p2}`] = now - 40 * DAY; });
+    const data = { ...d, wk, tests: [], voc: {}, off: {}, read: {}, plan: { now: 1200, goal, date: "2027-05-01", min: 60 }, name: p.full_name } as unknown as Progress;
     progress.push({ user_id: p.id, data, stats: Eng.summary(data), updated_at: new Date(now).toISOString() });
   });
   const at = (days: number, h = 12) => new Date(Date.parse(`${vn(now + days * DAY)}T00:00:00Z`) + h * 3600_000).toISOString();

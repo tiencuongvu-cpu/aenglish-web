@@ -10,7 +10,7 @@ import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { Readable } from "node:stream";
 import { NextResponse, type NextRequest } from "next/server";
-import { adsatAccess, freeBank, freeFull } from "@/lib/andsat/access";
+import { adsatAccess, freeBank } from "@/lib/andsat/access";
 import { Eng } from "@/lib/andsat/engine";
 
 export const runtime = "nodejs";
@@ -48,7 +48,7 @@ export async function GET(req: NextRequest) {
   if (!kind) return new NextResponse("Not found", { status: 404 });
   const a = await adsatAccess(kind === "bank");
   const staffOnly = /^(books\/gv\/|pdf\/adsat-gv)/.test(p);
-  const allowed = kind === "all" || kind === "bank" || kind === "part" || kind === "ex" || (staffOnly ? a.level === "staff" : a.level !== "free");
+  const allowed = kind === "all" || kind === "bank" || kind === "part" || (staffOnly ? a.level === "staff" : a.level !== "free");
   if (!allowed) {
     // A link opened in the browser goes somewhere useful; the page's own requests get a plain "no".
     if (kind === "pdf") return NextResponse.redirect(new URL(!a.signedIn ? "/andsat/login" : a.waiting ? "/andsat/cho-duyet" : "/andsat/index.html#sach", req.url));
@@ -64,8 +64,8 @@ export async function GET(req: NextRequest) {
       if (!f) return new NextResponse("Not found", { status: 404, headers: { "Cache-Control": "no-store" } });
       return new NextResponse(f.body, { headers: { "Cache-Control": req.nextUrl.searchParams.get("v") === f.tag ? "private, max-age=31536000, immutable" : "no-store", "Content-Type": "application/json; charset=utf-8" } });
     }
-    const locked = (kind === "bank" || kind === "ex") && a.level === "free";
-    const f = p === "bank.json" ? bankOf(locked).list : await pack(locked ? `free:${p}` : p, async () => (!locked ? readFile(path.join(DIR, p)) : JSON.stringify(kind === "bank" ? freeBank() : freeFull(p.slice(3, -5), JSON.parse(await readFile(path.join(DIR, p), "utf8"))))));
+    const locked = kind === "bank" && a.level === "free";
+    const f = p === "bank.json" ? bankOf(locked).list : await pack(locked ? `free:${p}` : p, async () => (!locked ? readFile(path.join(DIR, p)) : JSON.stringify(freeBank())));
     const who = kind === "bank" ? `${a.level}${a.waiting ? "-wait" : ""}.${a.courses.join("")}` : "", tag = `"${f.tag}${who}"`;
     const headers: Record<string, string> = { "Cache-Control": "private, no-cache", ETag: tag, Vary: "Cookie" };
     if (kind === "bank") Object.assign(headers, { "X-Adsat": a.waiting ? "waiting" : a.level, "X-Adsat-Courses": a.courses.join(",") });

@@ -14,7 +14,10 @@ export type Progress = Record<string, unknown> & { ep?: number; days?: Record<st
 export type Mistake = { cause: number | null; note: string; box: number; due: string; t: number; u?: number; done?: boolean; back?: number; w?: number | string; src?: string };
 /** [level 0–4, % right or null, questions counted, average seconds] */
 export type SkillStat = [number, number | null, number, number];
+/** Each started course: the steps done in every week, and when the last one was done (engine.js, courses()). n = foundation stage, a = Basic, x = Intensive. */
+export type Prog = Partial<Record<"n" | "a" | "x", { w: string[]; t: number }>>;
 export type Stats = {
+  prog?: Prog;
   sk: Record<string, SkillStat>; err: number; due: number; cz: Record<string, number>; days: Record<string, number>;
   n: number; c: number; voc: number; read: number; fixed?: number;
   plan: { now?: number; goal?: number; date?: string; min?: number } | null; off: Record<string, { rw: number; m: number; t?: string }>;
@@ -25,10 +28,11 @@ type Engine = {
   setRW(a: unknown[]): void; split(a: unknown[]): { q: unknown[][]; parts: Record<string, unknown[]> }; get(id: string): Q | null; right(q: Q | null, a: unknown): boolean;
   start(kind: string, key: string): { mods: Mod[] }; score(mods: Mod[], hard: boolean): number; route(m: Mod): "H" | "E";
   pick(o: SetSpec): string[]; readCode(s: string): SetSpec | null; codeOf(o: SetSpec): string; mocks(): string[];
-  merge(a: Progress, b: Progress): Progress; summary(d: Progress): Stats; insight(d: Progress): [kind: string, text: string, skill?: string][]; RW: Q[];
+  merge(a: Progress, b: Progress): Progress; summary(d: Progress): Stats; courses(d: { wk?: unknown; tests?: unknown }): Prog; parts(w: Week): string[]; insight(d: Progress): [kind: string, text: string, skill?: string][]; RW: Q[];
 };
 type Long = { k: string; sec: "R" | "M"; t: string; min: number; ids: string[] };
-type Content = { SKILLS: Record<string, [sec: "R" | "M", domain: string, name: string, note: string]>; CAUSES: string[]; COURSE: { weeks: Week[] }; COURSE15: { weeks: Week[] } };
+type Advice = { to: "n" | "a" | "x" | "mock"; t: string; d: string; href: string; b: string };
+type Content = { advise(r: { kind: string; ok: number; n: number; total: number | null }): Advice; SKILLS: Record<string, [sec: "R" | "M", domain: string, name: string, note: string]>; CAUSES: string[]; COURSE: { weeks: Week[] }; COURSE15: { weeks: Week[] }; COURSE10: { weeks: Week[] } };
 
 const pickDefault = <T,>(m: unknown) => ((m as { default?: T }).default ?? m) as T;
 export const Eng = pickDefault<Engine>(engineFile);
@@ -122,7 +126,7 @@ export function markResult(raw: unknown): (Marked & { clientId: string; date: nu
 export function cleanProgress(raw: unknown): Progress | null {
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
   const d = raw as Record<string, unknown>;
-  for (const k of ["att", "log", "err", "voc", "days", "off", "read", "wk", "qt", "sv", "myv"]) if (d[k] !== undefined && (typeof d[k] !== "object" || d[k] === null || Array.isArray(d[k]))) return null;
+  for (const k of ["att", "log", "err", "voc", "days", "off", "read", "wk", "qt", "sv", "myv", "wu"]) if (d[k] !== undefined && (typeof d[k] !== "object" || d[k] === null || Array.isArray(d[k]))) return null;
   if (d.tests !== undefined && !Array.isArray(d.tests)) return null;
   return d as Progress;
 }

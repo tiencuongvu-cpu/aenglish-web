@@ -43,10 +43,21 @@ const init = async () => {
   if (!v || !v.user) { ls.set(UID, null); E.useKey('andsat.v1'); return; }
   Sync.user = v.user; Sync.tasks = v.tasks || []; Sync.comments = v.comments || []; Sync.on = true; ls.set(UID, v.user.id);
   /* work done on this device before the first sign-in moves into the account once */
-  const guest = E.useKey('andsat.v1'), had = Object.keys(guest.att).length || Object.keys(guest.voc).length; const mine = E.useKey(box());
-  let all = v.data ? E.merge(mine, v.data) : mine; const move = had && !v.data && v.user.role === 'student'; if (move) { all = E.merge(all, guest); }
-  if (!all.name) all.name = v.user.name; E.raw = all; if (move) { if (E.ok) E.drop('andsat.v1'); later(100); } if (outbox().length) later(500); else if (!move && JSON.stringify(all) !== JSON.stringify(v.data) && Object.keys(all.days).length) later(3000); /* work this device saved but never sent */ Sync.state = 'ok'; hook(); if (examOpen()) root.Exam.hold();
+  const guest = E.useKey('andsat.v1'), had = ['att', 'voc', 'wk', 'read', 'vid'].some(k => Object.keys(guest[k]).length); const mine = E.useKey(box());
+  let all = v.data ? E.merge(mine, v.data) : mine; const move = had && !v.data && v.user.role === 'student'; if (move) { all = E.merge(all, guest); sendAll(guest); }
+  if (!all.name) all.name = v.user.name; E.raw = all; if (move) { if (E.ok) E.drop('andsat.v1'); later(100); } if (outbox().length) later(500); else if (!move && JSON.stringify(all) !== JSON.stringify(v.data) && Object.keys(all.days).length) later(3000); /* work this device saved but never sent */ Sync.state = 'ok'; hook(); if (had && !move && v.user.role === 'student') offer(guest); if (examOpen()) root.Exam.hold();
 };
+/* finished sets done signed out go to the server too, so the teacher sees them; it marks them again and never keeps one twice */
+const sendAll = g => { const L = (g.tests || []).filter(t => t.mods).slice(-20); if (L.length) ls.set(outKey(), JSON.stringify([...outbox(), ...L].slice(-30))); };
+/* Work done signed out on a device whose account already has progress: it may be a brother's or sister's, so ask. "No" leaves it where it is and asks again only if more is done. */
+const NO = 'andsat.guest.no';
+function offer(g) {
+  const n = Object.keys(g.att).length, sig = [n, ...['voc', 'wk', 'read', 'vid'].map(k => Object.keys(g[k]).length), (g.tests || []).length, Sync.user.id].join('.'); if (ls.get(NO) === sig) return;
+  const d = document.createElement('section'); d.className = 'gst'; d.setAttribute('aria-label', 'Bài làm lúc chưa đăng nhập');
+  d.innerHTML = `<p><b>Máy này có bài làm lúc chưa đăng nhập${n ? `, ${n} câu` : ''}.</b> Nếu là bài của bạn, hãy đưa vào tài khoản ${root.Exam.esc(Sync.user.name)} để được lưu và báo cáo.</p><p class="row"><button class="btn s y" data-g="1">Đưa vào tài khoản</button><button class="btn s" data-g="0">Không phải của tôi</button></p>`;
+  d.onclick = e => { const b = e.target.closest('[data-g]'); if (!b) return; d.remove(); if (b.dataset.g === '0') return ls.set(NO, sig); E.raw = E.merge(E.D, g); sendAll(g); if (E.ok) E.drop('andsat.v1'); later(50); root.App.toast('Đã đưa bài vào tài khoản'); if (root.App.redraw) root.App.redraw(); };
+  document.getElementById('main').before(d);
+}
 function hook() { if (ready) return; ready = true; E.onsave = () => later(10000); document.addEventListener('visibilitychange', () => { if (document.hidden && timer) push(); }); addEventListener('online', () => later(500)); }
 /* one marked result, for the student, their teacher or the admin */
 Sync.get = async id => { const r = await call('/result?id=' + encodeURIComponent(id)); if (!r.ok) throw new Error(r.status); return r.json(); };

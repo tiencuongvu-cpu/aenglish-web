@@ -1,0 +1,44 @@
+@g10.1 d77faf
+S Mốc quá khứ: năm 1938, người ta THẤY con cá.
+S TRƯỚC lúc đó khoa học tin nó đã tuyệt chủng.
+S Việc trước một mốc quá khứ: had believed, đáp án C.
+A Will believe là tương lai.
+B Have believed kéo tới hôm nay, mà từ 1938 chẳng ai tin nữa. Đáp án á quân.
+D Believe nói họ bây giờ vẫn tin.
+M Had V3 = xảy ra trước một việc quá khứ khác. Vẽ trục: tin, rồi 1938, rồi bây giờ.
+
+@g10.2 0aca71
+S "EVERY autumn" + "LEAVE": thói quen lặp lại, hiện tại đơn.
+S "leave... AND ___": hai động từ song song, cùng chủ ngữ butterflies.
+S Fly: đáp án D.
+A Flew là quá khứ, lạc với leave.
+B Had flown cần một mốc quá khứ.
+C Flying không song song với leave. Đáp án á quân vì thiếu and thì nó lại đúng.
+M Thấy and thì tìm động từ mà nó nối, rồi chép đúng dạng.
+
+@g10.3 ad32fd
+S "SINCE the dam was removed in 2014": từ một mốc quá khứ tới nay.
+S Việc kéo dài tới nay, câu sau còn nói số cá sẽ tăng.
+S Have returned: đáp án B.
+A Return là hiện tại đơn, không đi với since + mốc.
+C Returned coi như chuyện đã xong. Đáp án á quân vì was removed cũng là quá khứ.
+D Had returned là trước một mốc quá khứ khác.
+M Since + mốc: mệnh đề since dùng quá khứ, mệnh đề CHÍNH dùng have V3.
+
+@g10.4 5e2dea
+S Kể lại tiểu thuyết thì dùng HIỆN TẠI: "a young clerk FINDS a key", "the reader HAS BEGUN".
+S Tới cuối sách thì việc thử chìa đã xong, tính từ mạch hiện tại.
+S Has tried: đáp án A.
+B Had tried chỉ dùng khi mạch kể ở quá khứ. Đáp án á quân vì by the end thường gọi had.
+C Would try không hợp mạch kể.
+D Tried phá mạch hiện tại.
+M By + mốc không tự quyết định thì. Nhìn các động từ KHÁC trong đoạn để biết mạch: finds, has begun là hiện tại.
+
+@g10.5 b78c23
+S Vế kia: "its center of gravity WOULD lie outside its base".
+S Would ở mệnh đề chính thì mệnh đề if dùng quá khứ đơn.
+S Leaned: đáp án C.
+A Leans đi với will. Đáp án á quân.
+B Would không đặt trong mệnh đề if.
+D Will cũng không đặt trong mệnh đề if.
+M If + V2, would + V. Nhìn vế không bị hỏi để biết loại câu điều kiện.

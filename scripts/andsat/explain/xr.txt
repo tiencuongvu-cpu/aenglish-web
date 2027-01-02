@@ -1,0 +1,206 @@
+@xr.1 1940d2
+S Đầu tiên các đoạn nhạc bị coi là dấu hiệu SUY TÀN, nay cũng chính chúng được coi là TÁO BẠO.
+S "Both judgments rest on the assumption that the passages are STRANGE": lời mô tả vẫn y nguyên.
+S Chỉ đổi từ chê sang khen, tức là đổi sắc thái tốt xấu: valence, đáp án B.
+A Subject = đối tượng. Cả hai phía nói về the very passages, cùng một đối tượng.
+C Origin = nguồn gốc, không ai bàn lời mô tả do ai nghĩ ra.
+D Accuracy = độ chính xác. Trước chê nay khen dễ tưởng là nay mới đúng, nhưng strange vẫn là strange ở cả hai thời. Đáp án á quân.
+M Từ lạ chưa chắc sai. Loại chắc ba từ quen thì chọn từ còn lại. Valence gốc val = giá trị, như value, equivalent.
+
+@xr.2 00f589
+S Hội đồng "merely OBSERVES" và "ASKS who will" trả tiền. Đó là một CÂU HỎI.
+S Người ta lại gọi báo cáo là thù địch, tức là tưởng đó là lời KẾT ÁN.
+S Mistake A for B = tưởng A là B: đáp án C.
+A Exchange A for B = đổi A lấy B, là việc cố ý. Đáp án á quân vì cũng đi với for.
+B Substitute A for B = dùng A THAY cho B, tức là bỏ verdict và dùng question. Ngược chiều.
+D Prepare for = chuẩn bị cho, chẳng ai chuẩn bị gì.
+M Cả bốn từ đều đi được với for, nên phải xét chiều của A và B. Viết ra: A là điều THẬT (question), B là điều TƯỞNG (verdict).
+
+@xr.3 156755
+S Người ngoài nghe ra hy vọng. Người từng làm với ông "heard it DIFFERENTLY".
+S Sau hai chấm: lời ấy "PROMISED NOTHING" và không ai bắt bẻ được về sau.
+S Không cam kết: noncommittal, đáp án D.
+A Undiplomatic = thiếu khéo léo, mà ông rất khéo.
+B Transparent = minh bạch, mà ông chừa lối thoát (exits).
+C Optimistic = lạc quan, là cách hiểu của công chúng, đã bị chữ differently gạt đi. Đáp án á quân.
+M Hai nhóm nghe, hai cách hiểu: xem chỗ trống thuộc về nhóm nào (they thought = người quen ông). Rồi đọc phần sau dấu hai chấm.
+
+@xr.4 900fce
+S Mở đầu: dễ cười các nhà thiên văn. "BUT consider their position": bênh họ, kính thời đó đầy lỗi.
+S Câu in đậm: lỗi KHÔNG nằm ở chỗ nghi ngờ dụng cụ, MÀ ở chỗ không hỏi khi nào nên thôi nghi.
+S Vẫn giữ lời bênh, nhưng chỉ đúng chỗ sai trong thái độ ấy: đáp án A.
+B Kính có lỗi là chuyện được nêu, không được giải thích vì sao.
+C Not in doubting: nghi ngờ kính không phải là sai.
+D Câu có chữ error nên trông như rút lại lời bênh, nhưng nó còn nhắc lại phần đúng. Đáp án á quân.
+M Khung "lay not in X but in Y" vừa GIỮ X vừa CHỈ RA Y. Nó khoanh hẹp, không lật đổ.
+
+@xr.5 79aa9c
+S Đĩa quý để sau kính, "waiting for an OCCASION". Đám cưới, giám mục tới, vẫn không dùng.
+S Dì mất, ngay tối ấy cả nhà lấy ra ăn, vỡ hai chiếc.
+S Theo số phận những chiếc đĩa, người đọc thấy cái giá của việc để dành: đáp án D.
+A Các dịp ấy là lúc đĩa KHÔNG được dùng. Đáp án á quân vì có nhắc weddings, bishop.
+B Giọng kể không trách ai, câu cuối còn có chút ấm áp.
+C Không có hành động nào của dì là không tử tế.
+M Truyện kể không bình luận thì đáp án đúng hay dùng suggests. Động từ nặng như criticize, dishonor cần bằng chứng nặng.
+
+@xr.6 e40135
+S Text 1: thử mù, nhạc công chọn đàn MỚI, vậy đàn cổ hơn chỉ là trong đầu.
+S Text 2: hai mươi phút chỉ biết đàn DỄ chơi hay không. Cái quý của đàn cổ lộ ra "OVER MONTHS".
+S "A trial can be perfectly blind and still be TOO SHORT": phép thử bỏ lỡ điều cần đo. Đáp án B.
+A Text 2 không nhận đàn mới hơn, cũng không nói tới vẻ ngoài.
+C Nghe gần với over months, nhưng đó là quen tay với MỌI cây đàn. Text 2 nói riêng về đàn cổ. Đáp án á quân.
+D Text 2 công nhận phép thử có thể mù hoàn toàn.
+M Khi Text 2 nói một câu dạng "có thể đúng X mà vẫn hỏng Y", phản bác nằm ở Y. Ở đây Y là thời gian.
+
+@xr.7 f00855
+S Text 1: tiếng chết là thư viện cháy, kiến thức cũ MẤT.
+S Text 2: phần lớn kiến thức "is CARRIED into the new language". "What STOPS is the MAKING of anything more."
+S Mất nguồn sáng tạo mới hơn là mất cái cũ: đáp án C.
+A Cha mẹ có lý do đáng TÔN TRỌNG, không phải vì thiếu hiểu biết.
+B Text 2 nói tiếng mòn dần, không nói người ta không thấy mất mát. Đáp án á quân vì có gradual.
+D Là ý của Text 1. Text 2 cho rằng phần lớn kiến thức được mang sang tiếng mới.
+M Câu dạng "Not A; what stops is B": đáp án đúng có cả hai nửa, rather than A. Nửa đúng nửa đoán thì loại.
+
+@xr.8 747778
+S Người ta khen dịch giả "INVISIBLE". Tác giả chê: đó là lời khen dành cho bồi bàn.
+S Tác giả THÍCH một câu hơi khập khiễng, vì người đọc tự hỏi bản gốc nói thế nào.
+S Lý tưởng quen thuộc coi nhẹ những chỗ nhắc ta đây là sách dịch: đáp án A.
+B Accurately không được bàn. Chuyện câu khập khiễng là về cảm giác, không về đúng sai. Đáp án á quân.
+C Là quan niệm tác giả đang chê: quên mất đó là sách dịch thì chưa chắc đã hay.
+D Không ai so dịch giả với tác giả.
+M Đoạn đầy hình ảnh (bridge, waiter, limp): dịch từng hình ảnh ra ý thường trước, rồi so với đáp án.
+
+@xr.9 bb6470
+S Thuyền chia sẻ bắt được ít hơn, nhưng bài học "secrecy pays" là SAI.
+S Lý do: họ "shared information ONLY WHEN catches were POOR".
+S Tháng xấu thì vốn đã ít cá, chia sẻ không phải nguyên nhân: đáp án D.
+A Nghe rất hợp lý ngoài đời, nhưng bài không nói cá bị thuyền khác lấy. Đáp án á quân.
+B Không có chữ nào về thông tin sai.
+C Không ai kể chuyện từ chối chia lại.
+M Nhân quả NGƯỢC: không phải chia sẻ nên ít cá, mà ít cá nên chia sẻ. Gặp on average thì hỏi hai nhóm có ở cùng hoàn cảnh không.
+
+@xr.10 805b2a
+S Anh ta MỖI TUẦN đều nói "không vội đâu". Nhắc đều đặn như vậy chính là nhắc nợ.
+S Edith trả bằng cả BAO tiền xu, đúng buổi có khách.
+S Cô bực kiểu tử tế ấy: đáp án A.
+B Có khách mà cô vẫn chọn lúc ấy, lại mang bao tiền to: cố ý, không xấu hổ. Đáp án á quân.
+C Câu she knew there had been no hurry là mỉa, không phải cảm ơn.
+D Nợ trả đủ, chẳng có gì để cãi.
+M Truyện khó giấu cảm xúc trong CHI TIẾT LẠ: tiền xu, bao bột, người chị dừng tay với lọ mứt. Hỏi vì sao tác giả kể chi tiết ấy.
+
+@xr.11 ef62b6
+S Lind: nhà cao tầng KHÔNG làm người ta xa lạ. Người thích riêng tư tự CHỌN ở đó.
+S Nếu đúng thì họ vốn đã ít quen hàng xóm TỪ TRƯỚC khi dọn tới.
+S Trước và sau như nhau: đáp án C.
+A Là hiện tượng ban đầu, cả hai cách giải thích đều đoán ra.
+B Ở lâu quen nhiều là chuyện thời gian.
+D Bốc thăm thì bỏ được việc tự chọn. Vậy mà vẫn khác nhau, tức là tại tòa nhà: CHỐNG Lind. Đáp án á quân vì thiết kế rất chuẩn.
+M Tự chọn hay nhân quả: nhìn TRƯỚC khi chọn, hoặc bốc thăm. Rồi kiểm kết quả nghiêng về bên nào, đừng chọn vì thiết kế đẹp.
+
+@xr.12 799753
+S Hai điều kiện: nêu chính xác một chuyện NHỎ, và TRÁNH gọi tên chuyện LỚN.
+S Ấm đựng hai tách, nay chỉ đổ tới vạch MỘT tách.
+S Người kia đã không còn, mà câu thơ không nói ra: đáp án B.
+A Là hình ảnh đẹp, có ẩn dụ bàn tay của buổi tối, không phải chuyện nhỏ chính xác.
+C Nói trừu tượng về lời chữ, không có một chuyện nhỏ cụ thể nào.
+D Gọi thẳng ra chuyện lớn. Có chữ plainly nên dễ chọn, nhưng hỏng vế tránh. Đáp án á quân.
+M Nhận định có hai vế thì chấm từng vế cho mỗi câu thơ. Chữ plainly trùng với plainness là mồi.
+
+@xr.13 97f38c
+S Reuss: mào để phát ÂM THANH. Bà tự nêu điều kiện: "must let AIR PASS through it".
+S Hỏng điều kiện ấy thì hỏng cả giả thuyết.
+S Khoang rỗng KHÔNG nối với đường thở: đáp án C.
+A Loài khác nghe được dải âm ấy không cho biết gì về cái mào.
+B Mào con đực dài hơn hợp với để khoe, nhưng mào phát âm cũng có thể vậy. Đáp án á quân.
+D Có màu thì thêm một công dụng phụ, chữ mainly vẫn đứng.
+M Most seriously challenge: đánh vào điều BẮT BUỘC (must), không đánh vào điều có thêm cũng được.
+
+@xr.14 5ee103
+S Cần cho thấy không phòng nào thiên vị nhóm 1, dù tổng là 50 so với 23.
+S Tính tỉ lệ từng phòng. Sales: 2/20 = 10% và 10/80 = 12.5%. Service: 48/80 = 60% và 13/20 = 65%.
+S Phòng nào nhóm 2 cũng CAO hơn, nhưng 80 người nhóm 2 nộp vào Sales, nơi khó: đáp án B.
+A Số đơn bằng nhau không giải thích được 50 và 23.
+C Đúng là Sales nhận ít, nhưng chưa nói nhóm nào nộp vào đó. Đáp án á quân.
+D So 48 với 13 mà bỏ quên 80 người nộp so với 20.
+M Tổng nói một đằng, từng nhóm nói một nẻo: nghịch lý Simpson. Số người nộp khác nhau thì luôn đổi ra TỈ LỆ.
+
+@xr.15 3110a5
+S Kết luận: ngủ có ích "even in the ABSENCE OF PRACTICE".
+S Chỉ dùng hai hàng no practice. Ngủ: 95 - 71 = 24 giây. Thức: 94 - 90 = 4 giây.
+S Đáp án A.
+B So sánh đúng kiểu, 44 và 25 cũng đúng, nhưng là nhóm CÓ luyện. Đáp án á quân.
+C 71 và 70 đúng số, nhưng đổi cả hai yếu tố một lúc.
+D Nhóm này vừa ngủ vừa luyện, mà kết luận nói về lúc KHÔNG luyện.
+M Kết luận có điều kiện (không luyện) thì KHÓA vào đúng các hàng có điều kiện đó rồi mới so.
+
+@xr.16 7804f3
+S Nhóm một xem MỘT bức: nghe chín năm thì khen đẹp hơn.
+S Nhóm hai xem HAI bức cạnh nhau: chất lượng chấm theo tranh, không theo công sức.
+S Công sức chỉ ảnh hưởng khi không có gì để so: đáp án D.
+A Nhóm hai vẫn đoán giá theo công sức mà không chấm đẹp theo nó. Đáp án á quân vì có nhắc giá.
+B Hai nhóm đều chấm chất lượng rồi đoán giá, bài không nói thứ tự có tác dụng gì.
+C Không có chi tiết nào cho thấy người xem nghi ngờ lời giới thiệu.
+M Hai nhóm ra kết quả khác nhau: gạch chân điều khác nhau trong CÁCH LÀM. Câu kết phải nói tới đúng điều đó.
+
+@xr.17 38675a
+S Dấu ghi TÊN người làm, lại nằm trên hàng THÔ hơn: không phải để khoe.
+S Bình có dấu đều cỡ CHUẨN. Quan mua theo bình, bình nhỏ hơn thì người bán lời.
+S Tên để biết bắt lỗi ai khi bình nhỏ: đáp án B.
+A Dấu ghi tên NGƯỜI LÀM, không ghi bên trong là ngũ cốc hay dầu.
+C Mua theo bình thì giá như nhau, không có dấu hiệu trả cao hơn. Đáp án á quân.
+D Hàng có dấu lại THÔ hơn (cruder), nên dấu không phải để khoe tay nghề.
+M Đủ mọi manh mối thì đáp án phải dùng HẾT: tên, cỡ chuẩn, động cơ gian lận. Đáp án bỏ sót một manh mối thường là sai.
+
+@xr.18 077304
+S Hai nơi trẻ nghe dạng này "JUST AS OFTEN": loại yếu tố tần suất.
+S Nơi một: người lớn dùng với nhau VÀ VỚI TRẺ. Nơi hai: chỉ dùng với nhau.
+S Được nói thẳng với mình thì học sớm hơn: đáp án D.
+A Bài chỉ nói trẻ nghe và được nói với, không nhắc ai sửa lỗi cho trẻ.
+B Lịch sự quan trọng hơn là một lời đoán, không có dữ kiện. Đáp án á quân.
+C Lại là tần suất, mà hai nơi bằng nhau.
+M Đề đã giữ bằng nhau yếu tố nào thì yếu tố ấy KHÔNG thể là đáp án. Tìm điểm khác còn lại.
+
+@xr.19 9d5f0f
+S Câu trước CẤM chụp ảnh. Câu sau: KHÔNG cấm vẽ.
+S Nhờ kẽ hở ấy, ông thợ bản đồ vẽ lại cả bộ sưu tập.
+S Thật tiện cho ông: Conveniently, đáp án A.
+B Accordingly = vì vậy. Không cấm vẽ đâu phải do cấm chụp.
+C Similarly = tương tự, mà một bên cấm một bên không.
+D In particular = cụ thể là. Cũng nói về nội quy nên dễ chọn, nhưng điều không bị cấm không phải chi tiết của lệnh cấm. Đáp án á quân.
+M Không thấy however thì nghĩ tới trạng từ BÌNH LUẬN: conveniently, admittedly, tellingly, curiously. Chúng nói thái độ của người viết.
+
+@xr.20 94f45e
+S Câu trước: đừng kết luận rằng mua kính làm người ta giỏi thiên văn.
+S Câu sau đẩy tới: NGƯỢC LẠI mới đúng, hiểu biết có trước, kính có sau.
+S Có chăng thì là...: If anything, đáp án C.
+A All the same = dù vậy, báo câu sau chống câu trước, mà ở đây cùng phía. Đáp án á quân vì câu sau nghe như lật lại.
+B For instance cần một ví dụ của sai lầm vừa nêu, mà câu sau nói điều đúng.
+D By the same token = cũng theo lẽ ấy, cần hai trường hợp song song.
+M Not A. If anything, ngược của A. Cụm này phủ nhận rồi đi XA hơn, rất được SAT ưa.
+
+@xr.21 52c5ed
+S "WHAT the surveyors had taken for a natural RIDGE" là cả một chủ ngữ.
+S Động từ chính: was. Rồi tới a wall.
+S Không dấu giữa chủ ngữ và động từ: đáp án A.
+B Bên trái chấm phẩy chưa có động từ chính.
+C Phẩy lẻ giữa chủ ngữ và động từ. Đáp án á quân vì chủ ngữ dài.
+D Trước hai chấm phải là câu đủ, mà bên trái mới chỉ là chủ ngữ.
+M Mệnh đề what làm chủ ngữ: thay cả cụm bằng IT. It was a wall, không có phẩy nào.
+
+@xr.22 ac8048
+S "The committee RECOMMENDED that the bridge ___": lời đề nghị.
+S Sau recommend that dùng nguyên mẫu. Câu cầu ĐƯỢC kiểm tra: be inspected.
+S Gạch phần "along with the two smaller structures...": đáp án B.
+A Was inspected kể việc đã xong, mà đây mới là lời đề nghị.
+C Are vừa chia động từ vừa theo structures.
+D Is inspected chia đúng số với bridge, nhưng đề nghị thì không chia. Đáp án á quân.
+M Recommend that + S + BE + V3. Nghe lạ tai nhưng đúng. Phần along with chỉ để đánh lạc hướng về số.
+
+@xr.23 88eb8e
+S Mục tiêu có BA mảnh: được dùng NHANH, dù có NHƯỢC điểm, và LÝ DO vì sao.
+S Nhược: kém đồng hồ mặt trời. Lý do: chuông nghe được trong nhà và ban đêm. Nhanh: "soon set working hours".
+S Chỉ đáp án D đủ ba.
+A Có lý do rất rõ, nhưng thiếu nhược điểm của đồng hồ và việc dùng nhanh. Đáp án á quân.
+B Chỉ có việc được dùng nhanh và tiếng chuông, không nhắc đồng hồ dở ở chỗ nào.
+C Chỉ có nhược điểm, không nói vì sao người ta vẫn dùng.
+M Account for X despite Y: đánh số từng mảnh rồi đếm trong mỗi đáp án. Câu hay mà thiếu một mảnh vẫn sai.

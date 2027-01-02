@@ -1,0 +1,80 @@
+#CID M
+P The crocus from which saffron is taken no longer grows wild anywhere. Each of its purple flowers holds three red threads, which are picked out by hand, and about a hundred and fifty flowers are needed for a single gram. The flowers open for only two weeks in autumn, and pickers go out before sunrise, since the sun spoils the taste. The plant makes no seeds that will grow. When summer comes, farmers dig up the small bulbs, separate the new ones from the old, and plant them again by hand in the next field. They have been doing this for more than three thousand years. If they were to stop for a few seasons, there would soon be no saffron left to pick.
+Q According to the text, why does the saffron crocus need people in order to survive?
++ It does not produce seeds from which new plants can grow.
+- Its flowers must be picked before the sun comes up. || Hái trước bình minh là để giữ vị của saffron, không phải để cây sống được.
+- Its red threads are too heavy for the flowers to hold. || Đoạn chỉ nói mỗi bông có ba sợi đỏ, không nói gì tới sức nặng.
+- It can live for only two weeks after it has been planted. || Hai tuần là thời gian hoa nở mỗi mùa thu, không phải tuổi thọ của cây.
+E Cây không có hạt mọc được, nên phải nhờ người tách củ và trồng lại.
+#CID M
+P The following text is from James Joyce's 1914 short story "A Little Cloud." Little Chandler is on his way to see an old friend. Little Chandler's thoughts ever since lunch-time had been of his meeting with Gallaher, of Gallaher's invitation and of the great city London where Gallaher lived. He was called Little Chandler because, though he was but slightly under the average stature, he gave one the idea of being a little man. His hands were white and small, his frame was fragile, his voice was quiet and his manners were refined. He took the greatest care of his fair silken hair and moustache and used perfume discreetly on his handkerchief.
+Q Based on the text, why do people call Chandler "little"?
++ His delicate appearance and manner make him seem smaller than he is.
+- He is a good deal shorter than most of the other men of his city. || Đoạn nói ông chỉ "slightly under the average stature", tức là gần như trung bình.
+- He behaves like a boy whenever he is going to meet an old friend. || Ông nghĩ nhiều về cuộc gặp, nhưng không có hành vi trẻ con nào được tả.
+- He feels unimportant beside an old friend who lives in a great city. || Ý này nghe hợp, nhưng đoạn đặt biệt danh vào ngoại hình: "he gave one the idea of being a little man".
+E Ông không hẳn thấp; dáng mảnh và cử chỉ nhẹ nhàng làm người ta thấy ông nhỏ.
+#CID M
+P In 1794, news of a victory traveled from Lille to Paris, a distance of more than two hundred kilometers, in less than an hour. No horse could have done it. Claude Chappe had built a line of towers, each within sight of the next, with long wooden arms on their roofs. A man with a telescope watched the tower behind him and set his own arms in the same position, and so the message ran on from hill to hill. He did not know what it meant. The system needed daylight and clear air, and it cost so much that it carried little except the business of the government. Fifty years later came the electric telegraph, which worked at night and in fog, and the towers fell silent.
+Q Which choice best states the main idea of the text?
++ A chain of towers carried news with new speed but had limits that electricity later removed.
+- A chain of towers was built because horses could not carry messages at night or in foggy weather. || Ban đêm và sương mù là điểm yếu của chính các tháp, không phải của ngựa.
+- A chain of towers failed because the men who worked in them did not understand the messages. || Họ không hiểu thật, nhưng chỉ cần chép đúng vị trí cánh tay.
+- A chain of towers allowed the people of Lille and Paris to send one another news of their families. || Hệ thống đắt tới mức "carried little except the business of the government", không dành cho dân thường.
+E Tháp truyền tin rất nhanh, nhưng cần trời sáng và quang; điện báo khắc phục được điều đó.
+#CID H
+P The following text is from Willa Cather's 1915 novel The Song of the Lark. Thea is the daughter of a minister in a small town. The fear of the tongue, that terror of little towns, is usually felt more keenly by the minister's family than by other households. Whenever the Kronborgs wanted to do anything, even to buy a new carpet, they had to take counsel together as to whether people would talk. Mrs. Kronborg had her own conviction that people talked when they felt like it, and said what they chose, no matter how the minister's family conducted themselves. But she did not impart these dangerous ideas to her children. Thea was still under the belief that public opinion could be placated; that if you clucked often enough, the hens would mistake you for one of themselves.
+Q Based on the text, how does Mrs. Kronborg's view of gossip differ from Thea's?
++ She thinks that good behavior cannot prevent it, while Thea still hopes that it can.
+- She thinks that it does a family little harm, while Thea fears it more than anything. || Bà không nói gossip vô hại. Bà chỉ tin rằng không ngăn được, "no matter how the minister's family conducted themselves".
+- She thinks that her family has deserved it, while Thea believes that it is unfair. || Không ai trong đoạn bàn chuyện đáng hay không đáng.
+- She thinks that it should be answered openly, while Thea would prefer to keep silent. || Bà không định đáp lại ai. Bà còn giấu ý nghĩ của mình với các con.
+E Mẹ tin dư luận không chiều được; con còn tin rằng cư xử khéo thì người ta thôi nói.
+#CID H
+P A coral reef can grow only in shallow water, where there is light. Yet in the middle of the Pacific there are rings of reef that rise from a floor thousands of meters down, with nothing inside the ring but a quiet lagoon. Charles Darwin proposed that each ring had begun as a fringe around a volcano. The volcano slowly sank under its own weight, he said, and the coral, growing upward, kept its place near the light until the mountain had gone and only the ring was left. He had no means of proving it. In 1952, more than a century after he had thought of it, a drill was sent down through the reef at Enewetak. It passed through some fourteen hundred meters of coral before it struck volcanic rock.
+Q Based on the text, what did the drilling at Enewetak show about the reef there?
++ It had kept growing upward over a long period while the rock beneath it sank.
+- It had begun to grow on the floor of the ocean and had slowly reached the light. || Coral "can grow only in shallow water", nên không thể bắt đầu từ đáy sâu không có ánh sáng.
+- It had formed around a volcano that was still rising when the drill reached it. || Ngược chiều. Theo Darwin, ngọn núi chìm xuống, và đá núi lửa nằm sâu mười bốn trăm meters.
+- It had stopped growing long before Darwin proposed his account of such rings. || Mũi khoan đo bề dày của coral, không cho biết reef ngừng lớn hay chưa.
+E Coral dày mười bốn trăm meters mà chỉ mọc được ở nước nông: nền đá đã chìm trong khi reef mọc lên.
+#CID H
+P Before 1883, noon in an American town was the moment at which the sun stood highest over it, so that clocks in Boston ran about twelve minutes ahead of clocks in New York. Nobody minded, because nobody could travel fast enough to notice. The railroads changed that. A station that served several lines might need a clock for each of them. On November 18, 1883, the companies divided the country into zones and set every clock in a zone to the same hour. They had asked no government for permission, and some towns refused for years to let a railroad tell them when to have lunch. Congress did not make the zones law until 1918. By then, most people had forgotten that noon had ever belonged to the sun.
+Q Which choice best states the main idea of the text?
++ A practical need of the railroads created a shared measure of time that the law later confirmed.
+- American towns could not agree on the hour until Congress required the railroads to share one clock. || Thứ tự bị đảo. Công ty đường sắt tự chia múi giờ năm 1883, còn Congress chỉ làm luật năm 1918.
+- Faster travel allowed American towns to measure the position of the sun more exactly than before. || Di chuyển nhanh làm người ta nhận ra các giờ lệch nhau và bỏ giờ mặt trời, không phải đo nó kỹ hơn.
+- The railroads' division of the country into zones failed because many towns refused to accept it. || Chỉ "some towns" chống, và rồi ai cũng theo: đến 1918 người ta quên cả giờ cũ.
+E Đường sắt cần giờ chung nên tự đặt ra; Congress chỉ xác nhận lại sau nhiều năm.
+#CID H
+P The following text is adapted from E. M. Forster's 1910 novel Howards End. Margaret lives in London. Like many others who have lived long in a great capital, she had strong feelings about the various railway termini. They are our gates to the glorious and the unknown. Through them we pass out into adventure and sunshine, to them alas! we return. In Paddington all Cornwall is latent and the remoter west; down the inclines of Liverpool Street lie fenlands and the illimitable Broads; Scotland is through the pylons of Euston; Wessex behind the poised chaos of Waterloo. And he is a chilly Londoner who does not endow his stations with some personality, and extend to them, however shyly, the emotions of fear and love.
+Q Which choice best states the main idea of the text?
++ Stations may stir deep feeling in people because of the places to which they lead.
+- Stations please people most when they are built to resemble the regions that they serve. || Cornwall "is latent" ở Paddington theo nghĩa tưởng tượng: từ đó đi tới Cornwall.
+- Stations make people sad because every journey that begins there must also end there. || Chỉ có một tiếng "alas!" cho lúc trở về.
+- Stations are loved by travelers but seldom noticed by people who live in the capital. || Ngược lại. Người có tình cảm mạnh chính là "others who have lived long in a great capital".
+E Nhà ga gợi cảm xúc mạnh vì nó là cửa ngõ tới những miền xa.
+#CID X
+P From 1889 until 2019, a kilogram was whatever a certain metal cylinder, kept in a vault near Paris, happened to weigh. The arrangement had a curious consequence. When the cylinder was compared with its copies in the late 1980s, most of the copies were found to have become heavier than it by some fifty millionths of a gram. Common sense says that the cylinder had lost a little of itself. But the cylinder could not, by definition, weigh anything other than one kilogram; strictly speaking, it was the copies, and with them the rest of the universe, that had gained. The fault lay in using as a standard a thing to which something might happen. The kilogram is now fixed by a constant of nature, which nobody can drop.
+Q What does the text most strongly suggest by saying that "the rest of the universe" had gained?
++ If an object defines a unit, any change in the object must be counted as a change in everything else.
+- If an object is kept in a vault, it will change more slowly than things that are in daily use will. || Đoạn cho thấy chính vật trong hầm có lẽ đã hao đi.
+- Most metal objects grow slightly heavier with age, so no copy of a standard can be trusted for long. || Hiểu câu này theo nghĩa đen. Tác giả nói "Common sense says" rằng cái trụ nhẹ đi, chứ vũ trụ không nặng lên thật.
+- Scientists in the 1980s believed by mistake that objects everywhere had become heavier than before. || Không ai tin như vậy. Đó là hệ quả buồn cười của định nghĩa, được đánh dấu bằng "strictly speaking".
+E Cái trụ luôn đúng theo định nghĩa, nên mọi thay đổi của nó bị tính thành thay đổi của mọi vật khác.
+#CID X
+P A historian who works from the records of a village court meets a strange population. Nearly everyone in them is quarreling, and the neighbors who lived in peace have left nothing behind. It would be a mistake to infer that the village was violent. It would be a subtler mistake to put the records aside and look elsewhere for ordinary life. A witness who is called to describe a blow has to explain what he was doing when he saw it: mending a net, carrying milk to a sister, sitting up with a sick cow. He does not think that these things matter, and so he has no motive to lie about them. What the court wanted to know, the records usually leave in doubt. What it did not ask, they have preserved.
+Q Which choice best states the main idea of the text?
++ Court records are most reliable about matters that seemed unimportant to those who made them.
+- Court records give a false idea of village life, since peaceful people seldom appear in them. || Đây mới là bước đầu. Tác giả nói gạt tài liệu đi vì lý do ấy là "a subtler mistake".
+- Court records show that witnesses lied less often about violence than historians have supposed. || Chuyện không nói dối chỉ áp dụng cho các việc vặt kể kèm.
+- Court records are more useful to historians of the law than to historians of ordinary life. || Ngược với kết luận. Tác giả cho rằng đời thường nằm ngay trong những chi tiết bên lề.
+E Chi tiết bên lề, kể mà không ai để ý, lại là phần đáng tin nhất của hồ sơ tòa án.
+#CID X
+P The following text is from Henry David Thoreau's 1862 essay "Walking." It is true, we are but faint-hearted crusaders, even the walkers, nowadays, who undertake no persevering, never-ending enterprises. Our expeditions are but tours, and come round again at evening to the old hearth-side from which we set out. Half the walk is but retracing our steps. We should go forth on the shortest walk, perchance, in the spirit of undying adventure, never to return,—prepared to send back our embalmed hearts only as relics to our desolate kingdoms. If you are ready to leave father and mother, and brother and sister, and wife and child and friends, and never see them again,—if you have paid your debts, and made your will, and settled all your affairs, and are a free man; then you are ready for a walk.
+Q Which choice best states the main idea of the text?
++ True walking is less a matter of distance than of a readiness to leave everything behind.
+- True walking should lead people to distant lands and not back to the place where they started. || Thoreau nói tinh thần ấy cần có cả ở "the shortest walk".
+- True walking can be enjoyed only by people who have neither families nor debts to trouble them. || Ông nói "ready to leave" gia đình, tức là có gia đình mà sẵn lòng rời đi, chứ không phải không có.
+- True walking has become rare because people's affairs leave them too little time to spend outdoors. || Ông trách lòng can đảm ("faint-hearted"), không trách thiếu thời gian.
+E Điều Thoreau đòi ở người đi bộ là lòng sẵn sàng bỏ lại mọi thứ, dù chỉ đi một quãng ngắn.

@@ -1,0 +1,44 @@
+@g07.1 1841a2
+S Chủ ngữ: "The narrow STREETS that wind through the oldest quarter of the city". Dài nhưng chỉ là một chủ ngữ.
+S Động từ: WERE designed.
+S Không dấu nào ở giữa: đáp án B.
+A Phẩy lẻ trước động từ. Đáp án á quân.
+C Chấm phẩy để bên phải mất chủ ngữ.
+D Hai chấm cũng cắt chủ ngữ khỏi động từ.
+M Chủ ngữ dài tới mấy, động từ vẫn đi liền. Chỗ bạn ngừng lấy hơi không phải chỗ đặt phẩy.
+
+@g07.2 fdc7a8
+S Chủ ngữ: "The team's ANALYSIS of pollen trapped in the lake bed". Động từ: SUGGESTS.
+S Tân ngữ là cả mệnh đề "that the valley had been farmed...".
+S Một mạch, không dấu: đáp án A.
+B Phẩy giữa suggests và that. Đáp án á quân vì tiếng Việt hay ngừng trước chữ rằng.
+C Hai chấm giữa động từ và tân ngữ.
+D Phẩy giữa chủ ngữ và động từ.
+M Suggest that, show that, believe that: dính liền, không dấu.
+
+@g07.3 42c4fa
+S Danh sách ba người: người gác hải đăng, cô giáo ở Cork, bác sĩ trên tàu.
+S Sau Cork đã là CHẤM PHẨY, vậy cả danh sách ngăn bằng chấm phẩy.
+S Sau Galway cũng vậy: đáp án D.
+A Phẩy khác với dấu đã dùng. Đáp án á quân vì danh sách thường dùng phẩy.
+B Hai chấm không ngăn các mục.
+C Không dấu thì Galway dính vào a schoolteacher.
+M Nhìn các chỗ ngăn KHÁC của danh sách, chúng không bị hỏi nên luôn đúng. Bắt chước chúng.
+
+@g07.4 68f029
+S Mỗi mục là "thành phố, nước", nên có phẩy BÊN TRONG mục.
+S Giữa các mục phải dùng chấm phẩy: "Lima, Peru; Quito, Ecuador; and Nairobi, Kenya".
+S Đáp án C.
+A Sau Ecuador dùng phẩy, lạc với dấu sau Peru. Đáp án á quân.
+B Đổi chỗ hai dấu: chấm phẩy lại cắt Quito khỏi Ecuador.
+D Hai chấm không ngăn các mục.
+M Phẩy trong mục, chấm phẩy giữa mục. Kể cả trước and vẫn là chấm phẩy.
+
+@g07.5 d925c4
+S Trong mệnh đề why: chủ ngữ "a PAINTER so celebrated for color", động từ "SPENT", tân ngữ "his final decade".
+S Ba phần đi liền nhau.
+S Không dấu: đáp án A.
+B Bên phải chấm phẩy không có chủ ngữ.
+C Phẩy lẻ trước động từ. Đáp án á quân.
+D Hai chấm cắt động từ khỏi tân ngữ.
+M Trong mệnh đề phụ quy tắc cũng vậy: chủ ngữ, động từ, tân ngữ không bị dấu nào chen vào.

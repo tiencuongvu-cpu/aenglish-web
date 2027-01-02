@@ -1,0 +1,44 @@
+@g13.1 155988
+S "Only ONE river": một con sông.
+S Nguồn CỦA con sông ấy: cần sở hữu.
+S Số ít thêm 's: river's, đáp án A.
+B Rivers's không tồn tại.
+C Rivers' là của nhiều con sông. Đáp án á quân.
+D Rivers chỉ là số nhiều, không có sở hữu.
+M Hai câu hỏi: một hay nhiều, và có sở hữu danh từ sau không? One river + source = river's.
+
+@g13.2 db9931
+S "TWO university laboratories": nhiều.
+S Findings là CỦA chúng: cần sở hữu.
+S Số nhiều laboratories rồi thêm dấu phẩy trên: laboratories', đáp án D.
+A Laboratory's là của một phòng, trái với the two.
+B Laboratories đúng số nhiều nhưng thiếu sở hữu. Đáp án á quân.
+C Laboratorys' viết sai số nhiều.
+M Viết số nhiều TRƯỚC (y thành ies), rồi mới thêm dấu. Tận cùng bằng s thì chỉ thêm dấu phẩy trên.
+
+@g13.3 27eec4
+S Tường CỦA nhà nguyện: chapel's, một nhà nguyện.
+S Walls có sở hữu gì không? Sau nó là động từ "SHOW", nên không.
+S Chapel's walls: đáp án C.
+A Chapels thiếu dấu phẩy trên.
+B Wall's cho bức tường sở hữu chữ show, vô lý. Đáp án á quân.
+D Sai cả hai: chỉ có một nhà nguyện, và walls không sở hữu gì.
+M Xét từng từ riêng. Từ nào đứng trước ĐỘNG TỪ thì chỉ là số nhiều, không có dấu phẩy trên.
+
+@g13.4 2869c6
+S Tổ của ai? Của "FIRE ANTS", số nhiều.
+S Từ sở hữu số nhiều.
+S Their: đáp án B.
+A There = ở đó. Đáp án á quân vì đọc giống hệt their.
+C They're = they are. Đọc thử: when they are nests fill.
+D Its là số ít.
+M Ba chữ đọc giống nhau: their là của họ, there là ở đó, they're là they are. Thay thử they are vào để loại.
+
+@g13.5 1e879c
+S "SEVERAL ___ diaries, all written... by schoolteachers": nhiều người.
+S Women đã là số nhiều sẵn, không tận cùng bằng s.
+S Thêm 's: women's, đáp án C.
+A Woman's là của một người.
+B Womens không tồn tại.
+D Womens' cũng không tồn tại. Đáp án á quân nếu nhớ máy móc rằng số nhiều thì s'.
+M Số nhiều bất quy tắc (women, men, children, people) thêm 's. Dấu s' chỉ dành cho số nhiều tận cùng bằng s.

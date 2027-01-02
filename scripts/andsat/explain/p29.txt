@@ -1,0 +1,82 @@
+@p29.1 339dfc
+S Câu trước nêu toàn điểm yếu: "soft, slow, and nearly blind". Chữ "however" trong câu in đậm báo rằng con vật vẫn có cách sống sót.
+S Câu in đậm chỉ mới hứa "a way of surviving" mà chưa nói cách gì.
+S Hai câu tiếp theo trả lời: nó phun nội tạng ra, cua mải ăn, nó bò đi. Vậy câu in đậm là lời giới thiệu cho phần tả đó.
+A Câu hỏi chưa có lời đáp nằm ở cuối đoạn: nội tạng mới làm sao có đúng hình cũ. Câu in đậm khẳng định chứ không hỏi.
+C Đoạn không hề nói cua ít tấn công. Ngược lại, câu sau tả đúng lúc con vật "is seized".
+D Câu in đậm có "however", tức là quay sang hướng ngược lại. Các điểm yếu (mềm, chậm, gần như mù) đã nằm trọn ở câu trước và không được nhắc lại.
+M Câu in đậm nói "a way", "a reason", "a surprise" mà chưa nói rõ là gì thì hầu như luôn để giới thiệu. Đọc ngay câu sau để thấy nó giới thiệu cái gì.
+@p29.2 415bfb
+S Chia đoạn theo mốc: 1829, một việc tình cờ ("What caught his eye instead was a small fern").
+S Tiếp theo là phát minh: "larger cases built of wood and glass", thử trên tàu năm 1833.
+S Câu cuối là hệ quả rộng lớn: tea, rubber, "whole industries had moved with them".
+S Ghép lại: tình cờ, phát minh, thay đổi lớn.
+B Không có chỗ nào chê hay bớt công của Ward. Đoạn kết thúc bằng ảnh hưởng lớn của phát minh.
+C Thủy thủ chỉ là bên chở hàng. Đoạn cũng chỉ có một giải pháp, không so sánh nhiều cách.
+D Ward có thất bại với ferns trong vườn, nhưng đoạn không kể ai khác lặp lại thí nghiệm của ông. Chính ông là người thành công.
+M Hỏi overall structure: ghi mỗi phần bằng một chữ ở lề rồi so với hai vế của đáp án. Chỉ cần một vế sai là loại.
+@p29.3 3eeb46
+S Câu đầu có hai nửa: không thể gọi là "industrious", "and yet he can hardly be called an idler". Cả đoạn triển khai nửa sau.
+S Ba câu tiếp theo là bằng chứng: xuất bản sách nhạc, nâng ca đoàn, làm hơn phần việc của mình.
+S Giọng kể vẫn đùa nhẹ (sách bìa mạ vàng, chơi đàn cho "no audience at all"), nên đây là bênh vực có chừng mực chứ không phải ca ngợi.
+A Đoạn liệt kê việc ông làm "Since his appointment", tức là sau khi đã nhận chức, không giải thích vì sao ông vào làm.
+B Ông làm "something more than his fair share" trong các buổi lễ, tức là không bỏ bê việc. Chơi đàn được thêm vào như một nét dễ thương.
+C Câu đầu nói ngay rằng ông chưa bao giờ "an industrious man". Đoạn cũng không kể ông lên chức nhờ đâu.
+M Câu có "and yet" ở đầu đoạn thường chứa luôn ý chính. Đáp án phải giữ được cả hai nửa, không nghiêng hẳn về khen hoặc chê.
+@p29.4 55d2a9
+S "This" chỉ phát hiện ở câu trước: phần lớn ong xem múa rồi lại bỏ qua.
+S Người đọc dễ kết luận rằng điệu múa chỉ để làm cảnh ("an ornament"). Câu in đậm chặn kết luận đó: "does not mean".
+S Phần sau giải thích vì sao: mùa no đủ thì không cần, tháng đói thì cần, giống tấm bản đồ.
+A Ngược chiều. Câu này giữ lại giá trị của dance, và phần sau cho thấy nó vẫn cần trong "a hungry month".
+B Tác giả không nghi ngờ rằng đa số ong bỏ qua điệu múa. Bằng chứng về "a hungry month" cho thấy khi nào điệu múa có ích, chứ không phủ nhận phát hiện kia.
+D Các nhà nghiên cứu chỉ được báo là "have found that most of them ignore it". Đoạn không gán kết luận nào cho họ; câu in đậm là lời của tác giả.
+M "This does not mean that..." là công thức chặn một suy luận vội. Nó không phủ nhận sự kiện vừa nêu, chỉ phủ nhận cách hiểu sự kiện ấy.
+@p29.5 1a554f
+S Câu in đậm lặp "nor of... looking for..." ba lần. Các việc nhỏ dần: tìm con, tìm bạn, rồi tìm hộp thuốc lá.
+S Đứng cạnh chuỗi việc vặt đó là Lucy, người không để ý gì cả.
+S Câu sau cho biết vì sao: cô "was intoxicated by the mere feel of the notes". Người khác bận tìm đồ, cô thì chìm trong tiếng đàn.
+B Lý do họ bỏ đi đã nằm ở câu trước: "finding that she made no reply".
+C Ba cuộc tìm kiếm chỉ là chuyện vặt (con trai, bạn, hộp thuốc lá). Câu sau vẫn ở bên cây đàn, không ai kéo cô đi đâu.
+D Muốn bực mình thì phải để ý. Câu này nói cô "took no notice", tức là không hề bận tâm tới họ.
+M Trong văn học, một danh sách việc vặt đặt cạnh một nhân vật thường tạo tương phản. Hỏi: nhân vật khác họ ở điểm nào?
+@p29.6 61ffcd
+S Đi theo các bước: lời chê (câu trả lời phụ thuộc chuyện vặt), kết luận của phe chê ("measure nothing"), rồi "Yet".
+S Sau "Yet" là tác giả: cân hơi sai vẫn phân biệt được con ngựa với con chó. Sai số ngẫu nhiên triệt tiêu khi hỏi mười nghìn người.
+S Tác giả thừa nhận có lỗi, nhưng nói lỗi ấy không làm hỏng việc so sánh các nước hay các thập kỷ.
+A Tác giả coi chuyện đồng xu là nhiễu, lên xuống "at random". Không có chữ nào nói tác động ấy kéo dài.
+B Cái cân sai một pound vẫn "good enough". Ý là dùng tiếp được, không phải thay cái khác.
+C Đó là kết luận của "the critics". Chữ "Yet" ngay sau đó cho thấy tác giả không đồng ý.
+M Tìm chỗ tác giả quay đầu ("Yet", "But", "However"). Mục đích của đoạn nằm sau chỗ đó, còn phần trước thường là ý của người khác.
+@p29.7 af5270
+S Nửa đầu: bài thơ kể một người cưỡi ngựa tới Concord; sự thật là có nhiều người, và Revere bị chặn lại.
+S Nửa sau bắt đầu từ "Longfellow probably knew this". Từ đây câu hỏi không còn là đúng hay sai mà là vì sao ông viết như vậy.
+S Lý do: năm 1860, sắp nội chiến, ông cần hình ảnh "one ordinary person". Vậy cấu trúc là sửa sai rồi giải thích.
+A Chuyện bị sửa là ai cưỡi ngựa tới Concord, không phải tầm quan trọng của đêm đó.
+C Tác giả không để ngỏ: "The real Revere never got there". Bài thơ sai đã được nói thẳng.
+D Nửa đầu nghe được, nhưng không có "later writers" nào. Nửa sau đoạn nói về động cơ của chính Longfellow.
+M Với đáp án dạng "It does X and then does Y", kiểm tra Y trước. Đáp án nhiễu thường đúng ở X và sai ở Y.
+@p29.8 54704e
+S Theo dõi thời gian: một ngày lạ thường, rồi "a month or two", rồi "began to fade".
+S Giai đoạn đầu: chuyến đi làm cô thấy làng mình nhỏ và khát hiểu biết.
+S Giai đoạn sau: ấn tượng phai đi, cô quay về nếp nghĩ cũ. Đáp án phải có cả lúc bùng lên lẫn lúc tắt.
+A Cô coi North Dormer là "the norm of the universe" vì như thế dễ hơn, không phải vì yêu quý nó. Chuyến đi chỉ cho cô thấy làng mình nhỏ.
+B Đúng được "a month or two". Câu cuối cho thấy cô bỏ cuộc: dễ hơn là không "go on reading".
+D Tủ kính và bánh dừa chỉ ở câu đầu. Từ đó trở đi đoạn theo dõi sự thay đổi trong Charity, không so hai nơi.
+M Đoạn văn kể một diễn biến thì đáp án phải đi tới tận câu cuối. Đáp án dừng ở giữa chừng là bẫy quen thuộc nhất.
+@p29.9 1b919b
+S Câu trước nêu đối lập: kỹ sư "can put it aside and begin again on a clean sheet", còn tiến hóa "can only alter what is already there".
+S Câu in đậm tả một đường đi quá vòng vèo: vài inch mà phải xuống tận tim rồi vòng lên. Kỹ sư vẽ lại từ đầu sẽ không làm thế.
+S Các câu sau nối hai bên: tổ tiên chưa có cổ thì đường ấy thẳng; tiến hóa chỉ kéo dài thêm.
+S Vậy đây là ví dụ chứng minh cho sự khác nhau giữa kỹ sư và tiến hóa.
+A Dây thần kinh dài dần theo cổ chứ không ngắn lại. Đoạn nói nó không thể "be unhooked and sent round the other way".
+B Tổ tiên giống cá được dùng để giải thích dây thần kinh, không phải được suy ra từ nó. Đoạn không nói ai tìm ra tổ tiên bằng cách nào.
+D Phép so sánh "tempting" là tiến hóa giống kỹ sư. Con đường vòng vô lý này cho thấy điều ngược lại: "No engineer would have drawn it".
+M Một câu cụ thể đứng sau một câu khái quát thường là ví dụ. Việc còn lại là hỏi: ví dụ ấy ủng hộ ý nào, ý tác giả nêu hay ý tác giả bác?
+@p29.10 9f2d34
+S Hai yêu cầu: cho người xem một bức tranh trọn vẹn, và thành thật về chỗ nào không còn là bản gốc.
+S Cách cũ cho bức tranh trọn nhưng "kept quiet". Để trống thì thành thật nhưng làm lệch bức tranh. Mỗi cách được một, mất một.
+S Nét song song làm được cả hai: xa hai mét thì liền, gần hai mươi centimeters thì lộ ra. Đó là "two truths".
+B Nét vẽ "declare themselves" khi nhìn gần, tức là cố ý để lộ. Giấu kín là việc của cách cũ.
+C Tác giả bác chữ "compromise": "It would be truer to say that they tell two truths". Nhìn gần thì khách nào cũng thấy.
+D Để trống bị chê vì mảng trắng chiếm hết ánh nhìn. Cách được nói tới là lấp bằng nét song song.
+M Khi đoạn lần lượt xét cách một, cách hai, cách ba, lập bảng nhỏ: cách nào được gì, mất gì. Đáp án đúng thường là ô "được cả hai".

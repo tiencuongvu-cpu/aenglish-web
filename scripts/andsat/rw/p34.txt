@@ -1,0 +1,80 @@
+#INF M
+P Libraries have long charged people who bring their books back late. Without the fines, it was thought, nobody would be careful. In one city, the library stopped charging them, and the director expected to lose a good many books. At the end of the first year, books were coming back about as late as they always had, and no more of them were missing than before. One thing did change. Thousands of people whose cards had been blocked because they owed money, many of them children, began to borrow books again. The librarians, who no longer had to argue at the desk about small coins, were glad as well. In that city, it seems, the fines had ______
+Q Which choice most logically completes the text?
++ kept some readers away without making the others more punctual.
+- persuaded most of the readers to bring their books back on time. || Bỏ tiền phạt rồi mà sách về trễ "about as late as they always had".
+- helped the library to buy the books that children wanted to read. || Đoạn không nói tiền phạt dùng làm gì. Trẻ em xuất hiện vì thẻ của các em bị khóa.
+- cost the library more money than the missing books were worth. || Không có con số nào về chi phí hay giá trị sách mất.
+E Bỏ phạt thì sách không trễ hơn, mà người đọc quay lại: tiền phạt chỉ đuổi người, không làm ai đúng hẹn.
+#INF M
+P Two groups of tomato seedlings were grown indoors in the same soil and the same light. Every morning, a gardener drew her hand gently across the tops of the first group for about ten seconds. She never touched the second group. After a month, the plants that she had brushed were shorter than the others and had thicker stems, and they hardly moved when a fan was turned on them. The untouched plants were tall and thin, and several of them fell over. In a garden, the wind does every day what the gardener's hand had done. A seedling that has been raised indoors, where the air is still, and is then planted outside on a windy day is therefore likely to ______
+Q Which choice most logically completes the text?
++ be less able to stand up than one that has felt the wind from the start.
+- grow taller than it would have grown if it had been left indoors. || Gió làm cây thấp và chắc hơn, không cao hơn.
+- need richer soil than one that has been raised in the open garden. || Hai nhóm dùng "the same soil". Đất không phải thứ tạo ra khác biệt.
+- develop a thicker stem than one that has been brushed every day. || Cây trong nhà giống nhóm không được chạm: thân mảnh.
+E Cây trong nhà chưa quen gió thì thân mảnh, ra gió dễ đổ.
+#INF M
+P A farmer who was plowing a field struck a clay pot with about three hundred Roman coins in it. The oldest of them had been made in the year 190 and the newest in 270. People used to bury their money when there was danger and dig it up again when the danger had passed, and this owner, for some reason, did not come back. Coins that were made in the years after 270 are common in the fields nearby, but there were none in the pot, although it had room for more. A man may keep his grandfather's money all his life. He cannot keep a coin that has not been made. The pot was therefore most likely buried ______
+Q Which choice most logically completes the text?
++ not long after the year 270.
+- not long after the year 190. || Năm 190 không thể có đồng tiền đúc năm 270 trong bình.
+- many years after 270, when danger had returned. || Khi đó phải có lẫn tiền đúc sau 270, vốn "are common in the fields nearby".
+- by the grandfather of the man who had owned it. || Câu về grandfather chỉ giải thích vì sao có đồng tiền cũ.
+E Có tiền năm 270 nhưng không có tiền đúc sau đó: chôn ngay sau năm 270.
+#INF H
+P All along one avenue stand trees of the same kind and the same age, and every autumn they drop their leaves at about the same time. Three years ago, the city put lamps beside the trees on the north side. These trees now keep their leaves almost three weeks longer than the trees on the south side do. It was first supposed that the lamps warmed them. But the lamps are of a new kind that gives off hardly any heat, and thermometers hung among the branches showed no difference between the two sides. Last autumn, the lamps were switched off for repairs from August to December, and both sides lost their leaves in the same week. It appears that these trees ______
+Q Which choice most logically completes the text?
++ use the length of the dark hours as a sign that winter is coming.
+- lose their leaves as soon as the air falls to a certain temperature. || Nhiệt độ hai bên như nhau mà phía bắc vẫn giữ lá lâu hơn ba tuần.
+- have been damaged by lamps that were placed too near their branches. || Tắt đèn một mùa là cây trở lại bình thường.
+- keep their leaves longer on the side of a street that faces the sun. || Trước khi có đèn, và khi tắt đèn, hai bên rụng cùng lúc.
+E Loại nhiệt, còn lại ánh sáng: cây dựa vào độ dài của đêm để biết mùa.
+#INF H
+P A city wanted to know why so few people used its bicycle lanes. It put the question to riders in the lanes themselves, and four out of five of them said that the lanes felt safe. The council was about to conclude that safety was not the difficulty and to spend its money on maps. Then a member who had once been a teacher asked leave to speak. If one wishes to know why pupils are absent, she said, it is not of much use to ask those who are sitting in the front row. Anyone who thought the lanes dangerous had had every reason to stay out of them, and nobody had gone to look for such people. The council's survey, in other words, ______
+Q Which choice most logically completes the text?
++ could not show whether fear was keeping other people from riding.
+- showed that most people in the city thought the lanes dangerous. || Nhảy quá xa. Chưa ai hỏi những người không đi xe, nên cũng chưa biết họ sợ hay không.
+- had been answered untruthfully by people who wished to please the council. || Người trả lời nói thật. Vấn đề là hỏi sai người, như hỏi học sinh ngồi bàn đầu.
+- proved that maps would do nothing to bring new riders to the lanes. || Khảo sát không đụng tới maps. Nó không chứng minh được gì về chuyện đó.
+E Chỉ hỏi người đang đi xe thì không biết được vì sao người khác không đi.
+#INF H
+P In the north of one English county, dozens of villages have names that end in "-by," the Danish word for a farm. It is easy to imagine how they came by them. Danish warriors landed on the coast, drove the English out, and called the places what they pleased. But the villages with Danish names lie mostly on high, stony ground. The older villages, which stand along the rivers where the soil is deep, have kept their English names, and the graves beside their churches show no break in the years when the Danes arrived. Conquerors who could take what they liked would hardly have taken the worst. The names suggest, rather, that most of the newcomers ______
+Q Which choice most logically completes the text?
++ settled on land that the English had not thought worth using.
+- took the best land and gave new names to the villages on it. || Đất tốt ven sông vẫn mang tên English. Làng tên Danish nằm trên đất cao, nhiều đá.
+- arrived before the villages along the rivers had been founded. || Đoạn gọi các làng ven sông là "the older villages", tức là có trước.
+- learned English before they founded any villages of their own. || Nếu thế thì sao họ lại đặt tên bằng tiếng Danish?
+E Tên Danish chỉ có trên đất xấu: người mới tới lập làng ở chỗ người English không dùng.
+#INF H
+P For eleven years, the keeper of the lighthouse at Skell wrote remarks in the margins of his official log, beside the figures for oil and weather. They were about burned porridge, the draft under the kitchen door, and the length of Sundays. In the twelfth year, the margins are white. The editor of the log first supposed that the keeper had become contented. But a list of supplies shows that the door was never mended, and that from the same spring the boat brought food for one person instead of two. Looking again, she noticed that many of the remarks had been answered, in a smaller hand, by the cook. The remarks had stopped, she concluded, not because he had nothing left to complain of but because ______
+Q Which choice most logically completes the text?
++ there was no longer anyone at the lighthouse to answer them.
+- the cook whom he had teased had learned to do her work well. || Từ mùa xuân ấy chỉ còn thức ăn cho một người.
+- the officials who read the log had told him to leave them out. || Không có dấu vết nào của lệnh cấm. Chứng cứ đều nói về người thứ hai trong nhà.
+- he had become too busy with the oil and the weather to write. || Công việc oil và weather năm nào cũng vậy.
+E Một phần ăn biến mất, chữ trả lời cũng biến mất: không còn ai để ông nói chuyện.
+#INF X
+P A Greenland shark grows less than a centimeter a year, and nobody has ever watched one grow up. Its age can be judged from its eyes. The center of the lens is formed before the animal is born and never changes afterward. In the late 1950s and early 1960s, tests of nuclear weapons added radioactive carbon to the sea, and every animal that has been born there since then carries some of it in the center of its lenses. Researchers examined the eyes of twenty-eight Greenland sharks. They found the added carbon only in the smallest ones, which were about two meters long. The largest was five meters long. From the absence of the added carbon alone, one can conclude that this shark ______
+Q Which choice most logically completes the text?
++ was born before the tests but not how long before.
+- was born about three hundred years before the tests. || Lấy chênh ba meters chia cho một centimeter mỗi năm thì ra số này.
+- had lived far from the waters where the tests took place. || Đoạn nói mọi con vật sinh ra ở biển từ đó về sau đều mang carbon này.
+- had lost the added carbon as its lenses slowly grew older. || Tâm thủy tinh thể "never changes afterward".
+E Không có carbon bom nghĩa là sinh trước thời thử bom; trước bao lâu thì chứng cứ này không nói được.
+#INF X
+P The languages of a certain family are spoken today from a warm coast to the edge of a desert. They have almost the same words for snow, wolf, and honey, although many of their speakers have never seen snow. Their words for sea, ship, and salt are all different. A word that the languages share, and that has changed in each of them in the regular way, must be as old as the family itself. A word that each language has by itself was found after the peoples had parted. Borrowing can blur the picture, but a borrowed word does not show the regular changes, and the words for snow, wolf, and honey do. Before they parted, then, the ancestors of these peoples most likely ______
+Q Which choice most logically completes the text?
++ lived inland in a place that had cold winters.
+- sailed from one coast to another in search of salt. || Các chữ sea, ship, salt "are all different", nghĩa là tổ tiên chung chưa có những chữ này.
+- borrowed their word for snow from people to the north. || Từ vay mượn không có thay đổi đều đặn, mà chữ snow thì có.
+- spoke several languages that had few words in common. || Các chữ chung, thay đổi đều đặn, chứng tỏ trước khi chia tay họ nói cùng một thứ tiếng.
+E Có chữ chung cho tuyết, không có chữ chung cho biển: quê gốc lạnh và nằm trong đất liền.
+#INF X
+P In the printed songs of the early seventeenth century, the lute player who accompanies the singer is given only a bass line and a few numbers. Later editors supposed that the printers were saving paper, and they kindly supplied the missing chords. But in the same books the singer's ornaments are often written out to the last tiny note. Teachers' manuals of the period spend page after page on how ornaments ought to be sung, and they hardly mention the chords at all. Nobody writes a manual about what everybody can already do, and no printer needs to spend ink on it. What such a page leaves out, then, may show us not what its makers thought unimportant but ______
+Q Which choice most logically completes the text?
++ what they could trust every player to supply.
+- what they could not afford to print in full. || Đây là ý của "later editors". Cùng cuốn sách in ornaments tới từng nốt nhỏ, nên tiết kiệm giấy không phải lý do.
+- what they hoped that singers would learn from manuals. || Thứ dạy trong manuals là ornaments, mà ornaments thì được in ra.
+- what they wished to keep secret from other players. || Không có chữ nào về giữ bí mật. Ai cũng biết chơi thì không còn gì để giấu.
+E Chỗ bỏ trống là chỗ người chơi nào cũng tự làm được.

@@ -1,0 +1,245 @@
+@p28.1 e0608e
+S Đề cần "the driest of these four months", nghĩa là tháng ít mưa nhất, nên tìm cột thấp nhất.
+S Cột thấp nhất là July. Đỉnh cột nằm giữa vạch 0 và vạch 20, tức khoảng 10 millimeters.
+S Đáp án phải đúng cả hai phần, tên tháng và con số: July, khoảng 10.
+A Đây là cột cao nhất, tức tháng ướt nhất. Ai đọc vội "wants the driest" thành tháng mưa nhiều nhất sẽ rơi vào đây.
+B Con số 10 thuộc về July, còn cột October cao tới khoảng 60. Câu này ghép số đúng với tháng sai.
+D Đọc đúng cột April, nhưng đó chưa phải cột thấp nhất. Chữ "only" nghe hợp tai, song cột July còn thấp hơn nhiều.
+M Đồ thị SAT thường không ghi số trên cột. Gióng ngang từ đỉnh cột sang trục bên trái, xem nó nằm ở vạch nào hoặc giữa hai vạch nào.
+@p28.2 405a69
+S "The greatest difference" là khoảng cách lớn nhất giữa cột "before" và cột "after" của cùng một trường.
+S Ash tăng từ khoảng 20 lên khoảng 60, tức khoảng 40 em. Birch và Cedar mỗi trường chỉ tăng khoảng 10 em.
+S Vậy trường cần nêu là Ash, kèm đủ hai con số trước và sau.
+A Số đọc đúng, nhưng mức tăng chỉ khoảng 10 em. Cột sau của Cedar cao ngang Ash nên dễ bị chọn nhầm, trong khi đề hỏi sự thay đổi.
+B Cặp số 20 và 60 là của Ash, không phải Birch. Ở Birch, hai cột chỉ khoảng 30 và 40.
+C Chỉ nói tình hình trước khi học. Không có số sau thì không thể biết lessons "made the greatest difference" ở đâu.
+M Hỏi "difference" hay "improved" thì so độ chênh của hai cột trong một nhóm, đừng tìm cột cao nhất trên cả đồ thị.
+@p28.3 0f395d
+S Xác định điểm cần đọc: "after three hours", nên nhìn mốc 3 trên trục ngang.
+S Ở mốc 3, đường Draft xuống khoảng 5, còn đường Still air ở giữa vạch 10 và vạch 15.
+S Cây nến trong gió thấp hơn hẳn, đúng với "burned down much faster".
+A Hai đường bị đổi chỗ cho nhau. Đường nét đứt (Draft) mới là đường xuống tới 5; nhìn chú thích dưới hình để không nhầm.
+C Đó là chiều cao lúc vừa thắp, ở mốc 0 giờ. Đề hỏi "after three hours".
+D Hai số này nằm ở mốc 2 giờ. Đọc đúng đường nhưng sai cột thời gian.
+M Đồ thị hai đường: xem chú thích trước để biết đường nào là ai, rồi mới gióng theo mốc mà đề hỏi.
+@p28.4 71f06c
+S "The two kinds that drew the most birds" nghĩa là hai cột cao nhất.
+S Cao nhất là Sunflower, giữa vạch 40 và vạch 50, khoảng 45. Cao thứ nhì là Millet, đúng vạch 20.
+S Ghép đủ hai tên với hai số: sunflower khoảng 45, millet khoảng 20.
+B Nửa đầu đúng, nhưng cột corn chỉ khoảng 10. Số 20 là của millet, cột nằm ngay bên phải.
+C Hai loại đứng thứ nhì và thứ ba. Câu này bỏ sót sunflower, cột cao nhất đồ thị.
+D Đây là hai loại ít chim nhất, đúng những loại mà bà nên thôi mua.
+M Các cột không xếp theo thứ tự cao thấp. Đánh số 1 và 2 cho hai cột cao nhất rồi mới nhìn đáp án.
+@p28.5 fab369
+S Câu cần minh họa là "hens laid more eggs when they had more light", một phép so giữa nhóm ít sáng và nhóm nhiều sáng.
+S Cột 8 hours nằm giữa vạch 10 và vạch 20, khoảng 15. Cột 16 hours nằm giữa vạch 30 và vạch 40, khoảng 35.
+S Từ 15 lên 35 khi giờ sáng tăng gấp đôi: đúng chiều mà người nông dân dự đoán.
+A Hai cột bị đổi chỗ. Nếu đúng như vậy thì càng nhiều ánh sáng càng ít trứng, ngược với "laid more eggs when they had more light".
+C Số đúng nhưng chỉ có một nhóm. Muốn cho thấy "more" thì phải đặt ít nhất hai nhóm cạnh nhau.
+D Cột 12 giờ cao khoảng 25, không bằng cột 8 giờ. Nếu bằng nhau thật thì ánh sáng đã không có tác dụng.
+M Câu có chữ "more... when more" cần hai điểm số liệu đi cùng chiều. Đáp án chỉ nêu một điểm thì không chứng minh được gì.
+@p28.6 2b5e8a
+S Ghi lại điều kiện: "more than 500 people... on an average day". Kẻ một đường ngang tưởng tượng ở mức 500, giữa vạch 400 và vạch 600.
+S Điểm nằm trên đường đó: July khoảng 900 và August khoảng 800. May, June, September đều nằm dưới.
+S Vậy hai tháng cần lifeguards là July và August.
+A Điểm June nằm ở vạch 400, dưới mức 500. Đường đi từ June lên July có cắt mức 500, nhưng đó là đoạn nối chứ không phải số liệu của June.
+B July đúng là cao nhất, nhưng luật là hơn 500 chứ không phải cao nhất. August với khoảng 800 cũng vượt mức.
+C Dùng sai mốc. Town đặt ra 500, và June chỉ khoảng 400.
+M Khi đề cho một mức (more than 500), kẻ mức đó lên đồ thị rồi chọn các điểm nằm trên. Đừng nhìn đoạn nối giữa hai điểm.
+@p28.7 0fb023
+S "The only waste that had become smaller": tìm món có cột After thấp hơn cột Before.
+S Rice và Fruit có hai cột bằng nhau. Chỉ Vegetables giảm, từ khoảng 30 xuống khoảng 15.
+S Đáp án phải nói đúng chiều: còn 15, "down from" 30.
+B Fruit ít nhất thật, nhưng hai cột của nó bằng nhau. Nó vốn đã ít, không phải "had become smaller".
+C Hai cột rice đều ở vạch 20. Số 30 là của vegetables lúc trước.
+D Đúng món nhưng đảo thứ tự trước và sau. "Up from" nói lãng phí tăng, trong khi đoạn nói "had become smaller".
+M Phân biệt "ít" với "đã giảm". Một cột thấp có thể chưa hề thay đổi; muốn biết giảm hay không phải so Before với After.
+@p28.8 fbf541
+S Ý cần chứng minh là "its temperature changed so little". Phải nói về khoảng dao động trong cả bốn tháng, không phải một tháng.
+S Đường In the cellar chỉ đi từ khoảng 10 lên khoảng 15. Đường Outside đi từ khoảng 0 lên tới khoảng 25.
+S Đặt hai khoảng dao động cạnh nhau thì mới thấy thế nào là ít.
+A Nói về tháng cellar ấm nhất, tức là nhấn vào chỗ nó có thay đổi. Câu cần chứng minh thì ngược lại: "changed so little".
+B Hai đường bị đổi tên. Đường lên tới 25 và xuống tới 0 là nhiệt độ ngoài trời.
+D Hai điểm này đúng, nhưng chúng cho thấy cellar giống bên ngoài. Người hướng dẫn cần sự khác biệt về mức dao động.
+M "Changed little", "steady", "stable" cần giá trị thấp nhất và cao nhất của cả đường. Một điểm đơn lẻ không nói được gì về sự ổn định.
+@p28.9 881dd3
+S Chữ "however" đối lập năm 2020 với năm 2010, khi người đưa thư "delivered mainly letters". Vậy năm 2020 phải chủ yếu là parcels.
+S Ở mốc 2020, Parcels khoảng 50 và Letters khoảng 20. Tiêu đề ghi "(hundreds)", nên là 5.000 và 2.000.
+S Năm 2010 thì Letters khoảng 50, Parcels khoảng 20: đúng là hai con số đổi chỗ.
+A Số đúng (2.000 so với 8.000), nhưng chỉ nói thư giảm. Đoạn cần thứ đã thay chỗ cho thư, vì "What its two clerks carry... has changed".
+B Quên đơn vị "(hundreds)" trên tiêu đề. Điểm 50 trên đồ thị nghĩa là 5.000 bưu kiện.
+D Đó là số của năm 2010, và cũng không phải đảo ngược của năm 2000. Nhầm một mốc trên trục ngang là nhầm cả câu.
+M Đọc tiêu đề trước khi đọc số. Chữ nhỏ trong ngoặc như (hundreds), (thousands), (percent) là chỗ SAT hay gài.
+@p28.10 bcdae0
+S Giả thuyết có hai nửa: "both are right", và điều quyết định là đất thoát nước nhanh hay chậm.
+S Ở đất cát, buổi tối khoảng 10, buổi sáng khoảng 6: hơn khoảng 4 kilograms. Ở đất sét, cả hai khoảng 9.
+S Đáp án phải cho thấy giờ tưới có tác dụng ở nơi này và không có tác dụng ở nơi kia.
+A Chỉ chứng minh phe buổi sáng đúng. Thiếu một nửa: ở đất cát thì giờ tưới có ảnh hưởng.
+C Số đúng, nhưng chỉ ủng hộ phe tưới buổi tối. Quesada nói "both are right", nên cần thêm kết quả ở đất sét.
+D Phép trừ đúng (9 trừ 6), nhưng so hai loại đất với nhau chứ không so sáng với tối.
+M "It depends on X" luôn đòi hai phép so: có khác biệt khi X thế này, không khác biệt khi X thế kia.
+@p28.11 130e0d
+S "It began slowly and then picked up speed" đòi so mức giảm của giai đoạn đầu với mức giảm của các giai đoạn sau.
+S Coal: 70 xuống 60 là khoảng 10 điểm; 60 xuống 40 và 40 xuống 20, mỗi lần khoảng 20 điểm.
+S Giảm gấp đôi trong cùng năm năm nghĩa là đã nhanh hơn.
+A Số đúng và cũng cho thấy tăng tốc, nhưng là của wind. Hovland nói về "the retreat from coal", nên phải dùng đường Coal.
+B Năm 2015 là khoảng 40 so với 30, không phải gấp đôi. Hơn nữa, chuyện ai vượt ai không nói về tốc độ.
+C Tổng mức giảm đúng, nhưng chỉ lấy điểm đầu và điểm cuối thì không thấy tốc độ thay đổi giữa chừng.
+M Nói về tốc độ thì phải có ít nhất hai khoảng thời gian bằng nhau để so. Nhìn độ dốc của đường: đoạn nào dốc hơn là nhanh hơn.
+@p28.12 e136af
+S Kết luận có hai phần: đèn gây hại, và "beyond about 50 meters the harm is slight". Cần so mức tăng ở phía trong với phía ngoài mốc 50.
+S Từ 5 m đến 50 m: khoảng 10 lên 40, tăng 30. Từ 50 m đến 100 m: khoảng 40 lên 45, chỉ tăng 5.
+S Đi xa gấp đôi mà hầu như không thêm con nào, nên ở 50 mét đèn đã gần hết ảnh hưởng.
+B Hai mức tăng bị đổi chỗ. Nếu đúng thế thì ngoài 50 mét hại vẫn còn rất lớn.
+C Số đúng, chứng minh đèn có hại khi ở gần. Nhưng kết luận nói về phía ngoài 50 mét, mà câu này dừng ở đúng 50.
+D Đúng, nhưng chỉ cho thấy càng xa càng nhiều. Nó không cho biết vì sao mốc 50 mét đặc biệt.
+M Claim có chữ "beyond" hay "after a point" cần số liệu ở cả hai phía của mốc đó.
+@p28.13 fc2dc9
+S "Especially useful with the youngest children": puppets phải giúp nhóm 4 tuổi nhiều hơn nhóm 6 tuổi.
+S Nhóm 4 years: khoảng 40 lên 70, thêm 30 từ. Nhóm 6 years: khoảng 80 lên 90, thêm 10 từ.
+S Ích lợi là phần tăng thêm, nên so 30 với 10 chứ không so chiều cao các cột.
+B So trẻ nhỏ với trẻ lớn bằng hai cách kể khác nhau. Phép so này không đo được puppets giúp thêm bao nhiêu.
+C Đúng, nhưng chỉ cho thấy trẻ lớn nói nhiều hơn, điều ai cũng đoán được. Marchand nói về ích lợi của puppets.
+D Hai mức tăng bị gán nhầm nhóm. Nếu đúng thế thì puppets lại có ích hơn với trẻ lớn.
+M "Especially", "most of all", "above all" là so mức tác động giữa các nhóm. Tính hiệu trong từng nhóm trước, rồi mới so các hiệu với nhau.
+@p28.14 3e6653
+S Điều cần chứng minh: nước không mất đi ("none of it has been lost") mà chỉ chuyển chỗ. Vậy phải nhắc cả hai hồ trong cùng một khoảng thời gian.
+S Upper lake: khoảng 10 xuống 2, giảm 8 mét. Lower lake: khoảng 2 lên 10, tăng 8 mét.
+S Bên này mất bao nhiêu, bên kia nhận bấy nhiêu.
+A Số đúng nhưng nói hồ trên cạn nhanh nhất khi nào. Muốn chứng minh "none of it has been lost" phải nói tới hồ dưới.
+B Đây chính là điều làm khách lo lắng. Nếu chỉ nói hồ trên cạn thì càng giống như nước đã mất.
+C Phép trừ đúng, nhưng chỉ tả một thời điểm. Nó không cho biết nước ở hồ dưới từ đâu mà có.
+M Lập luận "không mất đi, chỉ chuyển sang chỗ khác" cần hai thay đổi bằng nhau và ngược chiều.
+@p28.15 352df2
+S Giả thuyết: "the longer a pianist practices... the fewer mistakes". Dữ liệu làm yếu nó phải là chỗ tập lâu hơn mà sai nhiều hơn.
+S Ba cột đầu đi đúng hướng: khoảng 10, 6, 4. Cột 4 hours bật lên khoảng 8.
+S Bốn giờ sai nhiều hơn cả hai giờ và ba giờ, nên câu "càng lâu càng tốt" không đứng vững.
+A Cũng ủng hộ giả thuyết, vì nhóm tập ít nhất sai nhiều nhất.
+B Hai cột 3 hours và 4 hours bị đọc ngược. Mà nếu đọc như vậy thì giả thuyết lại càng đúng.
+D Số đúng, nhưng lại ủng hộ giả thuyết: tập lâu hơn, sai ít hơn. Đề hỏi dữ liệu làm yếu nó.
+M Câu hỏi có chữ weaken: viết giả thuyết thành một chiều (tập tăng, lỗi giảm), rồi tìm chỗ đồ thị đi ngược chiều đó.
+@p28.16 8b27f0
+S Phản đối của người đánh cá: salmon "must have been doing well everywhere, dam or no dam". Muốn trả lời phải chỉ ra một con sông còn đập mà cá không khá lên, trong cùng những năm đó.
+S Ash River còn đập: khoảng 40 (2012), 30 (2016), 20 (2020), tiếp tục giảm.
+S Elder River đã bỏ đập: khoảng 20 lên 70 trong cùng thời gian. Nếu nguyên nhân là biển thì hai sông phải cùng tăng.
+A Đúng, và hữu ích để thấy hai sông từng giống nhau. Nhưng ông nói về những năm sau 2012, khi biển nhiều thức ăn.
+C Số đúng, nhưng chỉ nói về sông Elder. Người đánh cá không phủ nhận Elder có nhiều cá; ông nói cá ở đâu cũng nhiều.
+D Đúng (40 so với 20), nhưng chỉ là điểm xuất phát. Không cho biết về sau sông còn đập có khá lên hay không.
+M Muốn bác "ở đâu cũng thế", cần nhóm đối chứng: nơi không có thay đổi, cùng thời gian, kết quả khác. Đáp án chỉ nói một nhóm là thiếu.
+@p28.17 a350a3
+S Dịch các hình ảnh thành nhóm: "the faithful" là Gave last year, "the indifferent" là Never gave, "a habit that has gone to sleep" là người từng cho rồi thôi.
+S Nhóm giữa: khoảng 20 lên 40, gấp đôi. Nhóm đầu vẫn khoảng 50, nhóm cuối vẫn khoảng 10.
+S Câu nói có ba vế nên đáp án phải nói cả nhóm thay đổi lẫn hai nhóm không đổi.
+A Đúng, và khớp với "nor converts the indifferent", nhưng mới là một mảnh. Phần chính, người từng cho rồi thôi, bị bỏ mất.
+C Sai số liệu: chỉ có một nhóm tăng, nhóm giữa. Hai nhóm kia có hai cột bằng nhau.
+D Số đúng, nhưng nhóm này vốn đã 50 percent với thư thường. Đây là "the faithful", những người mà câu chuyện không tác động.
+M Lời văn bóng bẩy trong câu hỏi số liệu chỉ là tên khác của các hàng. Dán từng hình ảnh vào một nhóm rồi mới đọc đồ thị.
+@p28.18 0053f6
+S Bà khẳng định hai điều: thuyền mình "had done nothing special", và Tern "had given its lead away" vì gặp vùng lặng gió.
+S Gull: mỗi giờ khoảng 10 kilometers, từ giờ đầu đến giờ cuối, tức là không hề nhanh lên.
+S Tern: giờ đầu khoảng 20, rồi cả hai giờ tiếp theo chỉ từ 20 lên 30. Chính nó chậm lại.
+S Đáp án phải có cả hai: Gull giữ nguyên tốc độ, Tern gần như đứng lại.
+B Số đúng nhưng xảy ra sau khi hai thuyền gặp nhau. Lời của thuyền trưởng giải thích vì sao họ gặp nhau.
+C Đúng, nhưng chỉ kể lại điều đám đông đã thấy. Nó không cho biết ai nhanh lên hay ai chậm lại.
+D Số đúng, và dễ chọn, nhưng nghe như Gull đua giỏi, đúng lời khen mà bà từ chối. Nó không nói Gull vẫn giữ tốc độ cũ.
+M Trên đồ thị quãng đường, tốc độ là độ dốc. Khoảng cách khép lại có thể vì người sau nhanh lên hoặc người trước chậm lại; xem đường nào đổi độ dốc.
+@p28.19 60fa5c
+S "The greatest risk on any one trip" là số vụ tai nạn chia cho số xe, không phải tổng số vụ.
+S Coast: khoảng 40 vụ với 80 nghìn xe. Mill: khoảng 30 vụ với chỉ 20 nghìn xe. North: khoảng 10 vụ với 20 nghìn xe.
+S Mill có gần bằng số vụ của Coast mà chỉ bằng một phần tư số xe, nên rủi ro mỗi chuyến cao hơn hẳn.
+A Đúng là Coast đông xe nhất, nhưng dừng ở đó thì chưa biết con đường nào nguy hiểm hơn cho một chuyến đi.
+B Số đúng, và cho thấy Mill nguy hiểm hơn North. Nhưng Reyes đang tranh luận với tờ báo về Coast Road, nên phải so với Coast.
+C Số đúng, nhưng nghĩa là hai đường nguy hiểm ngang nhau. Nó không chỉ ra con đường nguy hiểm nhất.
+M Thấy "risk", "per trip", "on average", "for any one person" thì nghĩ tới tỉ số. Phải có cả hai cột của cùng một hàng.
+@p28.20 76ad46
+S Prates cho rằng mưa đúng là mang muỗi tới, nhưng chậm "about two weeks". Cần hai mốc thời gian: đỉnh mưa và đỉnh muỗi.
+S Mưa cao nhất ở Week 2, khoảng 50. Muỗi cao nhất ở Week 4, cũng khoảng 50.
+S Từ tuần 2 đến tuần 4 là hai tuần, khớp với thời gian con non mọc cánh.
+A Số đúng, nhưng chỉ xác nhận điều dân làng thấy: mưa xong không có muỗi ngay. Nó chưa chứng minh niềm tin cũ là "sound".
+B Đúng, nhưng nói về lúc muỗi giảm. Giả thuyết nói về lúc chúng xuất hiện sau mưa.
+D Hai đỉnh cùng cao 50 chỉ là trùng số, vì một bên là millimeters, một bên là con. Điều quan trọng là hai đỉnh cách nhau bao lâu.
+M Khi giả thuyết nói về độ trễ, tìm đỉnh của từng đường rồi đếm khoảng cách theo trục ngang. Chiều cao hai đỉnh không quan trọng.
+@p28.21 6b664f
+S Lời giải thích của manager: giá tăng làm khách bỏ đi. Nếu đúng, các rạp không tăng giá phải không giảm.
+S Đoạn cho biết hai rạp kia: "Neither of them had changed its prices".
+S Đồ thị cho thấy Grand từ khoảng 70 xuống 50, Park từ khoảng 60 xuống 40, đều giảm khoảng 20, bằng đúng Royal.
+S Cùng kết quả mà không có nguyên nhân bị nghi, nên nguyên nhân ấy đáng ngờ.
+A Số đúng nhưng là chuyện trước khi tăng giá. Khoảng cách lúc đó không cho biết vì sao sau này doanh số giảm.
+B Đúng, và nghe như giá cao không sao. Nhưng Royal vốn đã bán nhiều hơn từ February, nên điều này không nói gì về mức giảm.
+D Đây chính là sự việc mà manager dựa vào. Nó hợp với lời giải thích của ông, không làm yếu.
+M Làm yếu "A gây ra B": tìm chỗ không có A mà vẫn có B với mức tương đương.
+@p28.22 86958d
+S Claim: "a little extra heat is far more dangerous than a little cold". So mức chậm đi khi nóng thêm vài độ với mức chậm đi khi lạnh đi vài độ, tính từ nhiệt độ tốt nhất.
+S Nhiệt độ tốt nhất của forest lizard là 25 độ, khoảng 40. Nóng thêm 5 độ còn khoảng 10, mất 30.
+S Lạnh đi 5 độ còn khoảng 30, chỉ mất 10. Cùng 5 độ, phía nóng hại gấp ba.
+A Hai phía bị đảo. Nếu đúng như vậy thì lạnh mới nguy hiểm hơn, ngược với điều ông tin.
+C Số đúng, nhưng so hai loài. Câu hỏi của Vila là về một loài, lệch về hai phía.
+D Đúng, và cần để biết nhiệt độ tốt nhất là 25, nhưng chưa so nóng với lạnh.
+M So hai hướng lệch thì phải đi cùng một quãng từ cùng một điểm gốc. Ở đây gốc là đỉnh của đường.
+@p28.23 2ff8ed
+S "As busy in 1840 as it had been in 1820" nghĩa là tổng số tàu bằng nhau. Cộng thử: 50 + 10 + 20 = 80, và 20 + 40 + 20 = 80.
+S Grain mất khoảng 30 tàu. Để tổng không đổi, chỗ khác phải thêm đúng 30.
+S Wool thêm khoảng 30, timber không đổi. Nêu cả ba thì mới giải thích được vì sao tổng giữ nguyên.
+B Đúng, nhưng một giảm, một đứng yên thì tổng phải giảm. Đó lại là câu chuyện của người dân Port Selby.
+C Số đúng, nhưng hàng nào đứng đầu không cho biết tổng có giữ nguyên hay không. Phải đặt phần tăng cạnh phần mất.
+D Hai điều đều đúng mà không nhắc gì tới grain. Chưa bù được phần đã mất thì chưa thể nói cảng vẫn "as busy".
+M Claim về tổng thì phải tính tổng. Đáp án tốt cho thấy phần tăng bù vừa đủ phần giảm, không chỉ nói có thứ tăng.
+@p28.24 2a8a88
+S Tìm đúng claim cần chứng minh: không phải "scent attracts them" mà là "color means nothing to them at all".
+S Muốn biết màu có tác dụng không, giữ nguyên mùi và đổi màu. Có mùi: đỏ khoảng 30, nhạt khoảng 30. Không mùi: đỏ khoảng 5, nhạt khoảng 5.
+S Đổi màu mà số lượt không đổi, ở cả hai trường hợp, thì màu quả thật không có ý nghĩa với dơi.
+A So dơi với chim trên cùng một loại quả. Muốn biết màu có ý nghĩa với dơi hay không phải so dơi với dơi, quả đỏ với quả nhạt.
+B Cấu trúc câu rất giống đáp án đúng, nhưng là chuyện của chim, điều "nobody disputes".
+C Số đúng, nhưng chỉ cho thấy mùi hút dơi, phần mà bà gọi là "merely". Cả hai món đều đỏ nên không kiểm tra được màu.
+M "X không có tác dụng": tìm hai cột chỉ khác nhau ở X và cao bằng nhau. Đề đã nói phần nào không ai cãi thì đừng chọn đáp án chứng minh phần đó.
+@p28.25 bf6e28
+S Brandt không cãi số liệu. Ông nói phải nhìn sáu năm thay vì hai, tức là xem chuyện gì đã xảy ra trước khi có club.
+S Marle: khoảng 20, 30, 40 trước và đến khi mở club. Mỗi hai năm đã tăng 10.
+S Sau khi mở club: 40 lên 50, vẫn tăng 10. Đường thẳng không hề dốc hơn.
+S Nếu không có club, điểm có lẽ vẫn lên như vậy. Dunmore đứng yên vì nó vốn đứng yên từ 2014.
+A Đúng, nhìn cả sáu năm thật, nhưng nghe như thành công của các club. Nó không tách được phần trước và phần sau năm 2018.
+B Số đúng, nhưng đây chính là lời của officials. Brandt chấp nhận con số này và nói nó chưa chứng minh được gì.
+C Các số đều đúng và có nhắc tới giai đoạn trước 2018, nhưng thiếu phần sau khi mở club, nên không so được hai tốc độ.
+M Trước khi tin "sau A thì B tăng", xem B đã tăng từ trước A hay chưa. Đường không đổi độ dốc tại mốc A thì A chưa chắc có tác dụng.
+@p28.26 0a5c05
+S Hai câu hỏi trong đoạn: "how large most of the classes are" là cột Share of all classes; "how large a class most of the students are sitting in" là cột Share of all students' places.
+S "The one figure gives a poor idea of the other" đòi đặt hai con số ấy cạnh nhau và cho thấy chúng lệch xa.
+S Lớp nhỏ: khoảng 70 percent số lớp nhưng chỉ khoảng 20 percent số chỗ. Lệch hẳn.
+A Số đúng (70 so với 30), nhưng đây là câu trả lời của chính college. Tờ báo cần số liệu về chỗ ngồi của sinh viên.
+C Hai số đúng và trả lời câu hỏi thứ hai, nhưng thiếu con số của college. Không có cả hai thì chưa thấy "the one figure gives a poor idea of the other".
+D Hai cột bị đổi tên. Nếu đúng như vậy thì sinh viên ngồi lớp nhỏ thật, và tờ báo chẳng có gì để phàn nàn.
+M Khi đoạn phân biệt hai cách đếm, đáp án phải lấy một số từ mỗi cách, trên cùng một hàng. Hai số cùng một cách đếm thì không cho thấy sự khác nhau.
+@p28.27 1935df
+S "Not only the odd fact but also her explanation": đáp án phải có hai phần.
+S Sự lạ: giá tăng mà mua nhiều bánh mì hơn. Đường Loaves: khoảng 6 lên 8, thêm 2.
+S Lời giải thích: không còn tiền mua "anything better", tức là thịt. Đường Pounds of meat: khoảng 4 xuống 1, bớt 3.
+S Chỉ đáp án nêu cả hai thay đổi trong cùng khoảng giá mới đủ.
+A Số đúng nhưng chỉ là "the odd fact". Lời giải thích nằm ở chỗ họ phải bỏ món ngon hơn, tức là đường Pounds of meat.
+B Đúng, và thuộc về phần giải thích, nhưng bỏ mất sự lạ là mua nhiều bánh mì hơn. Đề đòi "not only... but also".
+D Đúng cả hai ý, nhưng so bánh mì với thịt trong từng cột. Cái cần là mỗi thứ thay đổi ra sao khi giá tăng.
+M Gặp "not only X but also Y" ngay trước chỗ trống, gạch ra hai ô X và Y rồi kiểm tra đáp án có lấp đủ cả hai không.
+@p28.28 3b7d87
+S Hale nói chim lớn không mất "the power to learn", chỉ mất "any interest in learning from a machine". Bằng chứng phải là chim lớn vẫn học được khi thầy là chim thật.
+S Nhóm 80 days: recording là 0, live singer khoảng 15. Cùng tuổi, chỉ khác người dạy.
+S Học được 15 thì khả năng vẫn còn; không học được từ máy là vì cái máy.
+B Số đúng, nhưng lặp lại kết quả của "early studies", bằng chứng cho quan điểm cũ về cửa sổ khép lại.
+C Đúng, nhưng nói về chim non, lúc mà cả hai bên đều đồng ý là chúng học được.
+D Số đúng (15 so với 20), nhưng cho thấy khả năng có giảm theo tuổi, nghiêng về phía quan điểm cũ.
+M Hai cách giải thích cạnh tranh nhau: tìm trường hợp mà chúng đoán kết quả khác nhau. Ở đây là chim lớn với thầy thật: bên cũ đoán gần 0, Hale đoán vẫn học được.
+@p28.29 03ba04
+S Lập luận có hai nửa quanh một điểm: trước điểm ấy, thêm rừng là thêm nhiều chim; sau điểm ấy, "almost nothing more is gained".
+S Trước 30 percent: khoảng 5 lên 40, thêm 35 loài. Sau 30 percent: khoảng 40 lên 45, thêm 5 loài.
+S Lần sau tốn nhiều rừng hơn (30 điểm so với 20) mà được ít hơn bảy lần. Vì vậy nên trồng ở nơi trơ trụi.
+A Đúng và chứng minh nửa đầu, rằng rừng mang chim về. Nhưng thiếu nửa sau: qua điểm ấy thì "almost nothing more is gained".
+B Phép tính đúng, nhưng cả hai bước đều nằm trước điểm ngưỡng. Nó không cho biết chuyện gì xảy ra ở những nơi đã nhiều rừng.
+D Số đúng, nhưng lại giúp phe muốn lập "magnificent reserves", vì nó khen nơi nhiều rừng nhất.
+M Lập luận về ngưỡng cần số liệu hai bên ngưỡng. Kiểm tra cả trục ngang: các cột không cách đều nhau (30 nhảy tới 60).
+@p28.30 7e4b37
+S Lind phải trả lời đúng phản đối: "the prices of all old paintings from the region had been rising". Cần một loại tranh cũ cùng vùng mà giá không tăng.
+S Tranh gán cho học trò: khoảng 5 trước, khoảng 5 sau. Thị trường không hề kéo nó lên.
+S Tranh gán cho họa sĩ: cùng vốn khoảng 5, lên khoảng 40. Hai nhóm chỉ khác nhau ở cái tên được gán.
+S Vậy phần tăng 35 nghìn là giá của cái tên.
+B Đúng, và có phần bênh Lind, nhưng chúng vẫn tăng, nên hợp cả với lời người buôn tranh.
+C Phép trừ đúng, nhưng chỉ so giá sau báo cáo. Nó không cho biết giá nào tăng và vì sao.
+D Số đúng và rất ấn tượng, nhưng chưa trả lời người buôn tranh: nếu mọi tranh đều tăng thì mức tăng này có thể là do thị trường.
+M Khi có người đưa ra nguyên nhân chung ("tất cả đều tăng"), bằng chứng mạnh nhất là một nhóm giống hệt mà không tăng.

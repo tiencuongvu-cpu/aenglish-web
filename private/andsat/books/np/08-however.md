@@ -46,12 +46,12 @@ Hai điều kiện cùng lúc: **không đảo** và **dấu chấm**. Loại ha
 :::
 %end
 @drill Chọn dấu đúng
-- The trail is steep__ however__ it is well marked. => ; however, 
-- The trail__ however__ is well marked. => , however,
-- We packed for snow__ instead__ it rained for a week. => ; instead,
-- He was not lost__ rather__ he was early. => ; rather,
+- The trail is steep__ however__ it is well marked. => ; however,  || Hai bên đều là câu đủ: chấm phẩy trước, phẩy sau.
+- The trail__ however__ is well marked. => , however, || *However* chen giữa chủ ngữ và động từ của **một** câu.
+- We packed for snow__ instead__ it rained for a week. => ; instead, || *We packed ...* và *it rained ...* là hai câu đủ.
+- He was not lost__ rather__ he was early. => ; rather, || Hai câu đủ; *rather* không phải FANBOYS nên không tự nối được.
 - She wondered whether the letter had been sent__ => . || Câu hỏi gián tiếp.
-- The soil was poor__ therefore__ the farmers kept goats. => ; therefore,
+- The soil was poor__ therefore__ the farmers kept goats. => ; therefore, || *Therefore* cũng là trạng từ, không nối câu như *so*.
 ## Câu mẫu
 @ex r.g08.1
 %deep

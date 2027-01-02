@@ -64,15 +64,15 @@ Không có luận điểm. Thay vào đó hãy hỏi ba câu:
 :::
 %end
 @drill Đoán phần tiếp theo sau câu mở đầu
-- For decades, textbooks have presented the invention as the work of one man. => Sắp nói nhiều người khác cũng góp công
-- Not all deserts are hot. => Sắp đưa ví dụ một sa mạc lạnh
-- Critics who call the novel cold have missed its humor. => Sắp chỉ ra chỗ hài hước trong tiểu thuyết
-- To test whether the birds were following sound or light, researchers covered the lamps. => Sắp kể chim có đổi hướng hay không
-- Although cheap to build, the houses were not cheap to heat. => Sắp nói chi phí sưởi hoặc lý do nhà tốn nhiệt
+- For decades, textbooks have presented the invention as the work of one man. => Sắp nói nhiều người khác cũng góp công || *Have presented ... as* báo trước một quan niệm sắp bị sửa.
+- Not all deserts are hot. => Sắp đưa ví dụ một sa mạc lạnh || *Not all* hứa hẹn một ngoại lệ.
+- Critics who call the novel cold have missed its humor. => Sắp chỉ ra chỗ hài hước trong tiểu thuyết || Chữ *missed* cho thấy tác giả không đồng ý với các nhà phê bình.
+- To test whether the birds were following sound or light, researchers covered the lamps. => Sắp kể chim có đổi hướng hay không || Đã kể cách làm thì câu sau kể kết quả.
+- Although cheap to build, the houses were not cheap to heat. => Sắp nói chi phí sưởi hoặc lý do nhà tốn nhiệt || *Although* đã nhắc chi phí xây; trọng tâm nằm ở vế sau.
 @drill Thay cụm khó bằng chữ cái, rồi nói quan hệ
-- Cyanobacteria in the crust secrete polysaccharides that bind grains of sand. => X tiết ra Y, Y giữ cát lại
+- Cyanobacteria in the crust secrete polysaccharides that bind grains of sand. => X tiết ra Y, Y giữ cát lại || Tên khó chỉ cần đánh chữ cái; quan hệ nằm ở *secrete* và *bind*.
 - Elevated levels of the enzyme were associated with reduced growth in seedlings. => Nhiều X đi cùng với cây lớn chậm || "associated with" là đi cùng, chưa phải gây ra.
-- The pigment degrades when exposed to ultraviolet light, which explains the loss of color. => Ánh sáng làm hỏng X, nên mất màu
+- The pigment degrades when exposed to ultraviolet light, which explains the loss of color. => Ánh sáng làm hỏng X, nên mất màu || *When* cho nguyên nhân, *which explains* cho kết quả.
 > tip Cách luyện nhanh nhất là đọc mỗi ngày hai đoạn thuộc loại bạn **ghét nhất**. Ai sợ thơ thì đọc thơ. Loại đoạn bạn quen rồi không còn cho thêm điểm.
 %deep
 :::sum Nhớ sau chương này

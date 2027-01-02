@@ -71,10 +71,10 @@ Phần của đường tròn = $\frac{\text{góc}}{360}$.
 :::
 %end
 @drill Tính nhanh
-- Tâm và bán kính của $(x + 2)^2 + (y - 7)^2 = 36$ => $(-2, 7)$, bán kính 6
-- 60° ra radian => $\frac{\pi}{3}$
-- Bán kính 9, góc 40°. Độ dài cung? => $2\pi$
-- Góc ở tâm 80°, góc nội tiếp cùng chắn cung đó? => 40°
+- Tâm và bán kính của $(x + 2)^2 + (y - 7)^2 = 36$ => $(-2, 7)$, bán kính 6 || Tâm ngược dấu; $r = \sqrt{36}$.
+- 60° ra radian => $\frac{\pi}{3}$ || $60 \cdot \frac{\pi}{180}$.
+- Bán kính 9, góc 40°. Độ dài cung? => $2\pi$ || $\frac{40}{360} = \frac{1}{9}$ của chu vi $18\pi$.
+- Góc ở tâm 80°, góc nội tiếp cùng chắn cung đó? => 40° || Góc nội tiếp bằng nửa góc ở tâm cùng chắn cung đó.
 @ex r.ma.37
 @ex r.ma.38
 %deep

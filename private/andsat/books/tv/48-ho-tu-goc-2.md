@@ -97,12 +97,12 @@ Làm như chương trước: nhớ hình ảnh của gốc, rồi kể lại t�
 - replete with footnotes => đầy ắp chú thích || ple = đầy.
 - a definitive biography => cuốn tiểu sử đầy đủ, đáng tin nhất || fin = kết thúc: không cần viết thêm.
 @drill Chọn đúng thành viên của gia đình
-- The essays ______ two paintings to show how taste changed. (juxtapose / impose) => juxtapose
-- Overfishing ______ the stock within a decade. (completed / depleted) => depleted
+- The essays ______ two paintings to show how taste changed. (juxtapose / impose) => juxtapose || *juxta* là cạnh, *pose* là đặt. *Impose* là áp đặt.
+- Overfishing ______ the stock within a decade. (completed / depleted) => depleted || *de-* là ra hết: rút cạn đàn cá.
 - The ability appears to be ______: chicks do it an hour after hatching. (nascent / innate) => innate || Bẩm sinh.
-- The report is long but not ______; its parts pull in different directions. (cohesive / adhesive) => cohesive
-- His ______ toward critics was well known; he refused to shake their hands. (empathy / antipathy) => antipathy
-- The change was ______, with no warning at all. (abrupt / disrupted) => abrupt
+- The report is long but not ______; its parts pull in different directions. (cohesive / adhesive) => cohesive || *Cohesive*: các phần gắn với nhau. *Adhesive*: dính như keo.
+- His ______ toward critics was well known; he refused to shake their hands. (empathy / antipathy) => antipathy || *anti* là chống: ác cảm. *Empathy* là thấu cảm.
+- The change was ______, with no warning at all. (abrupt / disrupted) => abrupt || *Abrupt* là đột ngột. *Disrupted* là bị gián đoạn.
 :::sum Bốn mươi gốc, hơn 150 từ
 - Gốc cho **hình ảnh**, tiền tố cho **chiều**, hậu tố cho **từ loại**.
 - Gặp từ lạ trong phòng thi: tách từ, đoán chiều, thử vào câu, rồi mới quyết định.

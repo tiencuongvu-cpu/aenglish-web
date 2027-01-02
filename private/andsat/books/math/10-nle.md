@@ -76,9 +76,9 @@ Cho hai vế $y$ bằng nhau, chuyển hết về một vế, được phương 
 :::
 %end
 @drill Có bao nhiêu nghiệm thực?
-- $x^2 + 6x + 9 = 0$ => Một
-- $x^2 + 4 = 0$ => Không
-- $|x + 2| = -3$ => Không
+- $x^2 + 6x + 9 = 0$ => Một || $(x + 3)^2 = 0$, hay $36 - 36 = 0$.
+- $x^2 + 4 = 0$ => Không || $x^2 = -4$: không số thực nào có bình phương âm.
+- $|x + 2| = -3$ => Không || Giá trị tuyệt đối không bao giờ âm.
 - $\sqrt{x} = -5$ => Không || Căn bậc hai không âm.
 - $x^2 = 5x$ => Hai: 0 và 5 || Chia cho $x$ sẽ làm mất nghiệm 0.
 @ex r.ma.13

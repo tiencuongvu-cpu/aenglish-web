@@ -81,11 +81,11 @@ Cẩn thận: đường **nét đứt** không thuộc nghiệm.
 :::
 %end
 @drill Chọn đường ngắn nhất: tay hay máy?
-- If $4x + 6 = 22$, what is $2x + 3$? => Tay: chia đôi hai vế, được 11
-- How many solutions: $2x^2 + 3x + 7 = 0$? => Máy hoặc delta: đồ thị không chạm trục $x$, nên 0 nghiệm
-- $y = 2.3x + 7.1$ and $y = -1.7x + 15.1$. Find $x$. => Máy: giao điểm có $x = 2$
-- Which expression equals $(x + a)^2 - a^2$? => Tay: $x^2 + 2ax$
-- What does 45 represent in $C = 45 + 12n$? => Tay: đọc hiểu, đó là phí cố định
+- If $4x + 6 = 22$, what is $2x + 3$? => Tay: chia đôi hai vế, được 11 || $2x + 3$ đúng bằng một nửa $4x + 6$, không cần tìm $x$.
+- How many solutions: $2x^2 + 3x + 7 = 0$? => Máy hoặc delta: đồ thị không chạm trục $x$, nên 0 nghiệm || $9 - 56 = -47 < 0$.
+- $y = 2.3x + 7.1$ and $y = -1.7x + 15.1$. Find $x$. => Máy: giao điểm có $x = 2$ || Hệ số lẻ thì máy nhanh hơn. Thử lại: $2{,}3 \cdot 2 + 7{,}1 = 11{,}7 = -1{,}7 \cdot 2 + 15{,}1$.
+- Which expression equals $(x + a)^2 - a^2$? => Tay: $x^2 + 2ax$ || $(x + a)^2 = x^2 + 2ax + a^2$, bớt $a^2$. Có chữ $a$ nên gõ máy còn lâu hơn.
+- What does 45 represent in $C = 45 + 12n$? => Tay: đọc hiểu, đó là phí cố định || $n = 0$ thì $C = 45$. Câu hỏi ý nghĩa thì máy không giúp được.
 %deep
 :::sum Nhớ sau chương này
 - Trước khi gõ, nói được mình tìm **điểm nào**.

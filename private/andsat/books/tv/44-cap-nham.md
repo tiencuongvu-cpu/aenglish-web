@@ -32,9 +32,9 @@ Người ra đề biết bạn đọc nhanh. Đặt *ingenuous* cạnh *ingeniou
 @drill Chọn từ đúng
 - The speaker (implied / inferred) that funds were running low. => implied || Người nói ngụ ý.
 - A judge should be (disinterested / uninterested). => disinterested || Vô tư, không vụ lợi, chứ không phải không quan tâm.
-- The process has three (discreet / discrete) stages. => discrete
-- The joke was meant to (elicit / illicit) a smile. => elicit
+- The process has three (discreet / discrete) stages. => discrete || *Discrete*: tách rời từng phần. *Discreet*: kín đáo.
+- The joke was meant to (elicit / illicit) a smile. => elicit || *Elicit* là động từ: gợi ra. *Illicit* là tính từ: trái phép.
 - The council voted to (prescribe / proscribe) fireworks inside the old town. => proscribe || Cấm pháo trong phố cổ.
-- With clouds that dark, rain was (eminent / imminent). => imminent
-- Only a (credible / credulous) buyer would believe the label. => credulous
-- The path up the hill is (tortuous / torturous), with thirty bends. => tortuous
+- With clouds that dark, rain was (eminent / imminent). => imminent || *Imminent*: sắp xảy ra. *Eminent*: nổi tiếng, xuất chúng.
+- Only a (credible / credulous) buyer would believe the label. => credulous || *Credulous*: cả tin, nói về người. *Credible*: đáng tin.
+- The path up the hill is (tortuous / torturous), with thirty bends. => tortuous || *Tortuous*: quanh co. *Torturous*: đau đớn.

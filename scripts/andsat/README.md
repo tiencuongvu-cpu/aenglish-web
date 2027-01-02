@@ -32,6 +32,7 @@ Site: `public/andsat` (static). Open `/andsat`.
 - Hard sets and worked solutions: `mq/h1.txt` … `h4.txt` hold 4 Hard and 4 Extreme hand-written questions for each skill (`G =expr` in a block draws a figure with `MathGen.figs`); `solved.txt` holds 2 long worked solutions for each skill. `build-mathpath.js` (after `build-rw.js`) checks them and writes `public/andsat/js/mathpath.js`: `MathPath.SK[skill] = { solved, sets }`. `mq/u1.txt` … `u3.txt` hold 4 questions a skill that are harder than the real test (third set, "Bộ vượt đề thật"); `MathPath.LONG` = two 30-question, 50-minute modules made from them. Never change the questions of a set that is live, and keep the order in the `h` files.
 
 ## Books (`#sach`)
+- Every `@drill` item must carry its reason: `- prompt => answer || why`. rw/18 (literature) and rw/19 (graphs) use the questions in `rw/y3.txt`; real literary quotes there are public domain.
 
 - Text: `private/andsat/books/<book>/<NN-slug>.md`; shown by `js/books.js` + `css/books.css`; PDFs in `private/andsat/pdf`. Books: np grammar, tv vocabulary, rw, math, x (1600), bt workbook, gv teacher.
 - First lines: `# Title`, `% part: ...`, `% desc: ...`. Then `##`, `###`, `- `, `1. `, `| table |` (first row = header), `" English example`, `> vn|tip|warn|think|en text`, `@ex id` (worked example), `@qs Title: id id` (exercise, answers after the chapter in the PDF), `@drill Title` + `- prompt => answer || why`, `@words N`, `@recall N` (vocabulary unit N). Marks: `[S:subject] [V:verb] [X:removable] [C:signal]`.

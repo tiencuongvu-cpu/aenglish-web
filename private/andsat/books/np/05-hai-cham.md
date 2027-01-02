@@ -46,11 +46,11 @@ Nếu cả *flaw:* và *flaw;* cùng xuất hiện, hãy tìm lỗi khác ở ph
 %end
 @drill Đúng hay sai? Nếu sai, vì sao?
 - The kit contains: a needle, thread, and wax. => Sai || "The kit contains" chưa phải câu đủ.
-- The kit contains three items: a needle, thread, and wax. => Đúng
+- The kit contains three items: a needle, thread, and wax. => Đúng || Trước dấu hai chấm là câu đủ.
 - The reason was simple: the bridge had been built backward. => Đúng || Sau hai chấm là câu giải thích.
 - She studied birds such as: owls, hawks, and kites. => Sai || Bỏ dấu hai chấm sau such as.
 - The answer lay in one place; the attic. => Sai || Sau chấm phẩy phải là câu đủ. Dùng hai chấm hoặc gạch ngang.
-- He feared only one thing—silence. => Đúng
+- He feared only one thing—silence. => Đúng || Trước gạch ngang là câu đủ, sau đó là phần nói rõ.
 ## Câu mẫu
 @ex r.g05.2
 %deep

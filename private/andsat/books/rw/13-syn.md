@@ -48,11 +48,11 @@
 :::
 %end
 @drill Mục tiêu này cần thấy gì trong đáp án?
-- emphasize how long the project took => năm bắt đầu và năm kết thúc, hoặc số năm
-- contrast the two methods => cả hai phương pháp và một từ chỉ sự khác
-- introduce the sculptor to a new audience => người đó là ai, quê ở đâu, làm gì
-- present the researchers' conclusion => suggest, conclude, show + điều rút ra
-- describe the bird to people who know the species => chi tiết mới, không giới thiệu loài
+- emphasize how long the project took => năm bắt đầu và năm kết thúc, hoặc số năm || *How long* là một khoảng thời gian; một năm đơn lẻ không đủ.
+- contrast the two methods => cả hai phương pháp và một từ chỉ sự khác || Thiếu một trong hai phương pháp thì không còn là *contrast*.
+- introduce the sculptor to a new audience => người đó là ai, quê ở đâu, làm gì || Người nghe chưa biết gì, nên phải nói người đó là ai.
+- present the researchers' conclusion => suggest, conclude, show + điều rút ra || *Conclusion* là điều rút ra, khác với cách làm và số liệu.
+- describe the bird to people who know the species => chi tiết mới, không giới thiệu loài || Nói lại điều họ đã biết là sai mục tiêu.
 ## Câu mẫu
 @ex r.p1.41
 @ex r.b1.30

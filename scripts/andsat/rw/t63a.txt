@@ -1,0 +1,232 @@
+#WIC E
+P A tide mill is a mill that is driven by the sea. When the tide comes in, it fills a pond behind a gate, and when the tide goes out, the miller lets the water run back over a wheel. The tide is about an hour later each day. A miller who began work at noon on Monday might have to begin in the middle of the night before the next week was over. His hours were never ______ for long.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ the same
+- too short || Đoạn nói giờ làm đổi mỗi ngày, không nói giờ làm ngắn hay dài.
+- forgotten || Ông phải theo đúng giờ thủy triều, không có chuyện quên.
+- his own || Nghe hợp vì biển quyết định giờ làm, nhưng "for long" cần một trạng thái kéo dài: giờ giữ nguyên được bao lâu.
+E Thủy triều mỗi ngày trễ khoảng một giờ → giờ làm việc đổi liên tục, không bao giờ giữ nguyên lâu → "the same".
+#WIC E
+P Every home in the city used to be given a new telephone book each year, free of charge, and the book was three inches thick. People looked up a number in it now and then. They also stood on it to reach a high shelf, put it under a small child at the dinner table, and used it to hold a door open. For something that nobody had asked for, it was surprisingly ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ useful
+- expensive || Ngược lại: sách được phát "free of charge".
+- accurate || Đoạn không nói các số trong sách đúng hay sai.
+- heavy || Sách dày thật, nhưng các ví dụ đều là những VIỆC người ta dùng nó để làm.
+E Tra số, đứng lên, kê cho trẻ ngồi, chặn cửa: nhiều cách dùng → "useful".
+#WIC M
+P The old stone walls that cross the hills of northern England contain no cement. Each stone is held only by the weight of those above it. This sounds like a weakness, but the ground under a wall is never quite still, for it swells when it freezes and sinks when it dries. A wall that is joined with cement fights these movements until it cracks. A dry wall ______ them: its stones shift a little and settle again, and it may stand for two hundred years.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ yields to
+- prevents || Tường không ngăn được đất nở ra hay lún xuống; đá của nó dịch theo.
+- records || Đoạn không nói tường lưu lại dấu vết của các chuyển động.
+- causes || Chuyển động là do đất đóng băng và khô đi, không phải do tường.
+E Tường xi măng "fights these movements"; tường đá khô thì ngược lại, đá dịch một chút rồi nằm yên → "yields to" (nương theo).
+#WIC M
+P The treecreeper, a small brown bird, looks for insects in the bark of trees, and it has a habit that makes it easy to recognize. It begins near the ground and climbs in a spiral, pressing its stiff tail against the trunk as a person leans on a stick. Near the top it lets go, flies down to the foot of the next tree, and begins again. The tail is of no help to a bird that is facing the ground, so a treecreeper that has reached the top of a trunk does not ______ it.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ walk down
+- recognize || "Recognize" là việc của người xem chim ở câu đầu, không phải của con chim với thân cây.
+- return to || Đoạn không nói chim có quay lại cây cũ hay không; lý do về cái đuôi chỉ giải thích vì sao nó không đi xuống.
+- feed on || Chim vẫn kiếm ăn trên vỏ cây; đuôi không liên quan tới chuyện này.
+E Cái đuôi vô dụng khi đầu chim hướng xuống đất → chim không đi xuống theo thân cây mà bay xuống → "walk down".
+#WIC H
+P Educated Romans read from scrolls. They did own books with pages, but those were notebooks, in which a cook wrote down what he had bought and a schoolboy did his sums. When someone suggested that poetry might be sold in the same form, since pages take less room and can be written on both sides, few of them were persuaded. They did not doubt that it would be convenient. To put Virgil in a notebook simply struck them as ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ undignified
+- impractical || Bị loại bởi "They did not doubt that it would be convenient": họ biết là tiện.
+- dishonest || Không ai bị lừa khi thơ được in thành trang.
+- ambitious || "Ambitious" là lời khen hoặc nói việc quá lớn; ở đây việc ấy bị coi là tầm thường.
+E Quyển có trang là đồ của người đầu bếp và học trò làm toán; đặt thơ Virgil vào đó là hạ thấp nhà thơ → "undignified".
+#TSP M
+P The following text is from O. Henry's 1905 short story "The Last Leaf." In November a cold, unseen stranger, whom the doctors called Pneumonia, stalked about the colony, touching one here and there with his icy fingers. Over on the east side this ravager strode boldly, smiting his victims by scores, but his feet trod slowly through the maze of the narrow and moss-grown "places."
+Q Which choice best states the main purpose of the text?
++ To present the spread of a disease as if it were the visit of a cruel person
+- To explain how doctors discovered the cause of a disease in one part of a city || Bác sĩ chỉ gọi tên bệnh; đoạn không kể việc tìm ra nguyên nhân.
+- To describe a man who was feared by his neighbors because he rarely spoke || "Stranger" là hình ảnh cho bệnh viêm phổi, không phải một người thật.
+- To contrast the way in which the sick were treated in two parts of a city || Hai khu được so về tốc độ lan của bệnh, không phải về cách chữa.
+E "A cold, unseen stranger, whom the doctors called Pneumonia", có ngón tay, có bàn chân: căn bệnh được tả như một kẻ độc ác đi khắp nơi.
+#TSP M
+P Old houses in the desert city of Yazd, in Iran, have tall towers on their roofs with openings near the top. They have no stairs and no bells. **A tower catches the wind that blows high above the street and sends it down into the rooms below.** On days without wind it works the other way, since warm air rises through the tower and leaves the house. Some families lead the falling air over a pool of water in the cellar, and sitting there on a hot afternoon, they are as cool as if they were under a tree.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It explains what the towers, whose purpose has not yet been made clear, are for.
+- It describes a problem with the towers that the families of Yazd later solved. || Đưa gió xuống nhà là công dụng, không phải vấn đề.
+- It gives a reason why the towers of Yazd have neither stairs nor bells in them. || Câu trước chỉ loại bỏ vài cách đoán; câu in đậm không giải thích vì sao không có cầu thang.
+- It compares the towers of Yazd with the towers of other cities in the desert. || Không có thành phố nào khác được nhắc tới.
+E Hai câu đầu tả tháp mà chưa nói để làm gì ("no stairs and no bells"); câu in đậm cho biết: hứng gió đưa xuống nhà.
+#CTC M
+P1 A hedge between two fields is land that grows nothing we can sell. It takes up a strip six feet wide, its roots drink the water meant for the wheat, and a modern tractor has to slow down and turn at every one of them. A farmer who pulls his hedges out will harvest more, and do it in less time.
+P2 For six years we compared fields that still had their hedges with fields that had lost them. In the yard or two beside a hedge, the wheat was poorer. Farther in, it was better than in the open fields, because hedges slow the wind that dries the soil, and they shelter the beetles that eat the pests. Over the whole field, the hedges paid for the ground they stood on.
+Q Based on the texts, how would the authors of Text 2 most likely respond to the claim in Text 1 that a farmer who removes hedges "will harvest more"?
++ They would say that it considers the loss of wheat near the hedge but not the gain in the rest of the field.
+- They would say that it is true of wheat but would not be true of crops that need less water to grow. || Text 2 chỉ đo lúa mì và không nhắc cây trồng nào khác.
+- They would say that wheat planted right beside a hedge grows better than wheat in the middle of the field. || Ngược lại: sát hàng rào "the wheat was poorer".
+- They would say that a hedge is worth keeping for its beauty even if it makes the harvest smaller. || Text 2 nói về sản lượng, không nói về vẻ đẹp, và cho biết sản lượng không giảm.
+E Text 2 nhận là sát hàng rào lúa kém hơn, nhưng vào trong thì tốt hơn, tính cả ruộng thì bù đủ.
+#CID M
+P The following text is from Oscar Wilde's 1888 story "The Happy Prince." High above the city, on a tall column, stood the statue of the Happy Prince. He was gilded all over with thin leaves of fine gold, for eyes he had two bright sapphires, and a large red ruby glowed on his sword-hilt. He was very much admired indeed. "He is as beautiful as a weathercock," remarked one of the Town Councillors who wished to gain a reputation for having artistic tastes; "only not quite so useful," he added, fearing lest people should think him unpractical, which he really was not.
+Q According to the text, why does the Town Councillor say that the statue is "not quite so useful"?
++ He wants people to see that he is a practical man.
+- He wants the city to replace the statue with a weathercock. || Ông chỉ so sánh; không có đề nghị nào về việc thay bức tượng.
+- He wants people to believe that he knows a great deal about art. || Đây là lý do của nửa ĐẦU câu nói ("as beautiful as a weathercock").
+- He wants to show that he does not admire the statue as others do. || Ông khen tượng đẹp; điều ông sợ là bị coi là người thiếu thực tế.
+E "fearing lest people should think him unpractical" = sợ người ta nghĩ mình không thực tế → ông nói thêm câu về sự hữu ích.
+#CID M
+P On coral reefs, small striped fish called cleaners keep "stations" where larger fish come to have tiny pests removed from their skin. A cleaner would rather eat something else, the slippery coat that protects its customer's skin, and now and then it takes a bite. The customer jerks and swims off. Biologists noticed that cleaners behave better when other fish are waiting nearby. A fish that has just seen a cleaner cheat goes to another station, and one that has seen honest work comes closer.
+Q According to the text, why do cleaners behave better when other fish are nearby?
++ The other fish are possible customers who choose a station by what they see there.
+- The other fish would attack a cleaner that took a bite from one of its customers. || Cá khác không tấn công; chúng chỉ bỏ sang chỗ khác.
+- The other fish eat the pests before the cleaner is able to reach them. || Không có chi tiết nào nói cá đang chờ ăn mất con ký sinh.
+- The other fish have thicker skin, so there is less for the cleaner to bite. || Đoạn không so sánh da của các loài cá.
+E Cá đứng chờ thấy gian lận thì "goes to another station", thấy làm thật thì "comes closer" → chúng là khách hàng tương lai.
+#COT M
+P "When We Two Parted" is an 1816 poem by Lord Byron in which the speaker remembers the end of a secret love. A student claims that the speaker, looking back, sees in the day of the parting a sign of the pain that was still to come.
+Q Which quotation from "When We Two Parted" most effectively illustrates the claim?
++ "The dew of the morning / Sunk chill on my brow— / It felt like the warning / Of what I feel now."
+- "When we two parted / In silence and tears, / Half broken-hearted / To sever for years" || Kể nỗi buồn của chính ngày chia tay, chưa nói nó báo trước điều gì.
+- "They know not I knew thee, / Who knew thee too well" || Nói về việc mối tình phải giữ kín, không nói về ngày chia tay.
+- "If I should meet thee / After long years, / How should I greet thee?— / With silence and tears." || Hướng tới một cuộc gặp trong tương lai, không tìm điềm báo trong quá khứ.
+E "It felt like the warning / Of what I feel now": hơi lạnh buổi sáng ấy như lời báo trước cho nỗi đau bây giờ.
+#COT M
+P The resurrection plant, which grows among rocks in the desert, curls up into a dry brown ball when there is no rain and turns green again within a day of being watered. Botanist Hana Siddiq claims that the plant curls up in order to protect its leaves from strong sunlight, which would damage them while they are dry.
+Q Which finding, if true, would most directly support Siddiq's claim?
++ Dry plants that were held flat in the sun recovered poorly when they were watered, whereas dry plants that were held flat in the shade recovered well.
+- Plants that had been dry for five years turned green more slowly when they were watered than plants that had been dry for only one year. || Nói về thời gian khô, không nói về ánh sáng hay việc cuộn lại.
+- Plants that grew in the shade of large rocks curled up just as tightly when they were dry as plants that grew in full sunlight did. || Cuộn cả ở chỗ râm thì không cho thấy cuộn lại là để tránh nắng; còn hơi ngược với ý ấy.
+- Curled plants were blown about by the wind and often came to rest in low places, where water collects after a desert rain. || Gợi ý một ích lợi KHÁC của việc cuộn tròn: lăn tới chỗ có nước.
+E Giữ cây phẳng ra (không cho cuộn) rồi so nắng với râm: chỉ dưới nắng mới hỏng → cuộn lại là để che nắng.
+#COQ M
+P A shop wanted to know whether the first price that customers see affects what they are willing to pay. On some days a lamp carried only its price, and on other days it carried the same price below a higher one that had been crossed out. The owner expected the crossed-out price to help sell every lamp. It helped with most of them, but with the cheapest lamp it made no difference, since ______
+T Number of lamps sold in a week
+R Lamp|One price shown|Higher price crossed out
+R $20 lamp|31|31
+R $45 lamp|18|26
+R $80 lamp|9|15
+R $150 lamp|4|7
+Q Which choice most effectively uses data from the table to complete the statement?
++ 31 of the $20 lamps were sold in a week whether or not a higher price was shown.
+- more of the $20 lamps were sold in a week than of any other lamp in the shop. || Đúng với bảng, nhưng bán chạy nhất không có nghĩa là giá gạch đi không có tác dụng.
+- 26 of the $45 lamps were sold when a higher price was shown, and 18 when it was not. || Cho thấy giá gạch CÓ tác dụng với đèn khác, không nói về đèn rẻ nhất.
+- only 7 of the $150 lamps were sold in a week, even when a higher price was shown. || Nói về đèn đắt nhất.
+E "made no difference" = hai cột bằng nhau: đèn $20 bán 31 và 31.
+#INF M
+P Most reptiles are as warm or as cold as the air or water around them, and sea turtles are found mainly in warm seas. The leatherback, the largest turtle of all, follows its food, jellyfish, into the cold water off Canada and Norway. Scientists who caught some there and took their temperature found that the animals were many degrees warmer than the water. A leatherback has a thick layer of fat, and its great body loses heat slowly. Its size and its fat, then, probably help to explain why it ______
+Q Which choice most logically completes the text?
++ is able to feed in waters that are too cold for other sea turtles.
+- prefers jellyfish to the plants that are eaten by other sea turtles. || Đoạn không nói vì sao nó chọn ăn sứa; kích thước và mỡ liên quan tới nhiệt.
+- returns to the warm seas in order to keep its temperature from rising. || Ngược: vùng biển ấm không giúp cơ thể mát đi, và đoạn không nói tới việc quay về.
+- swims more slowly than other sea turtles when the water is cold. || Không có chi tiết nào về tốc độ bơi.
+E Rùa khác ở biển ấm; rùa da mất nhiệt chậm nên ấm hơn nước → vì thế nó kiếm ăn được ở vùng nước lạnh.
+#INF H
+P When a language borrows a word, it may take it by ear or by eye. English "beef" came from French in the Middle Ages, when few people could read, and it has the shape that English speakers gave to what they heard. "Ballet" and "depot," which came in later centuries, still carry letters at the end that neither the French nor the English pronounce. Nobody who had only heard these words would have written a "t" there. The spelling of such words suggests that the people who brought them into English ______
+Q Which choice most logically completes the text?
++ had seen them on a page and not only heard them.
+- did not know how the French pronounced them. || Chữ "t" vẫn câm trong tiếng Anh, tức là người ta biết cách đọc của người Pháp.
+- had learned them from people who could not read. || Ngược: người chỉ nghe thì không thể viết chữ "t" câm.
+- wished to make them look more English than French. || Giữ nguyên chữ câm thì từ trông vẫn giống tiếng Pháp.
+E Chữ "t" câm chỉ có thể biết được khi NHÌN thấy từ → những từ này vào tiếng Anh bằng mắt, qua chữ viết.
+#BOU E
+P In many Japanese homes the floor is covered with tatami, thick mats that are made of straw and covered with woven grass. A mat is about as long as a person who is lying ______ size of a room is still often given not in square meters but in mats. A room of six mats is large enough for a small family to eat in.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ down. The
+- down the || Hai câu đủ chủ ngữ, động từ dính liền nhau, không có dấu ngăn.
+- down, the || Dấu phẩy một mình không nối được hai câu đủ.
+- down and, the || Dấu phẩy phải đứng trước "and", không phải sau "and".
+E "A mat is about as long as..." và "The size of a room is still often given..." là hai câu đủ → dấu chấm.
+#BOU M
+P The black skimmer is the only bird in America whose lower bill is longer than its upper one. It flies just above the surface of a quiet bay, with its mouth open and the lower bill cutting through the ______ it touches a fish, the upper bill snaps shut. The bird can do this in complete darkness.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ water. When
+- water when || Không có dấu thì "when it touches a fish" dính vào câu trước, còn "the upper bill snaps shut" thành câu thứ hai chỉ cách bằng dấu phẩy.
+- water, when || Cũng vậy: hai câu đủ bị nối chỉ bằng dấu phẩy sau "fish".
+- water and when, || Dấu phẩy sau "when" cắt nó khỏi mệnh đề của nó.
+E Câu hai: "When it touches a fish, the upper bill snaps shut", mệnh đề "When" mở đầu câu mới → dấu chấm trước "When".
+#BOU M
+P A hurdy-gurdy looks like a violin that has swallowed a machine. The player turns a handle with one hand, and the handle turns a wooden ______ rubs against the strings as a bow does. With the other hand the player presses keys to change the notes. Since the wheel never has to change direction, the sound never stops.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ wheel, which
+- wheel, it || "it rubs against the strings" là câu đủ, không nối được bằng dấu phẩy.
+- wheel. Which || Mệnh đề "which rubs..." không đứng riêng thành câu được.
+- wheel; which || Sau dấu chấm phẩy phải là câu đủ, mà "which rubs..." chỉ là mệnh đề phụ.
+E "which rubs against the strings as a bow does" bổ sung cho "a wooden wheel" → nối bằng dấu phẩy.
+#BOU H
+P Benjamin Franklin once heard a man play music on wineglasses by rubbing their edges with a wet finger. He was charmed by the sound but not by the glasses, which had to be filled with water and tuned before every concert. In 1761 he invented an instrument that needed no ______ glass bowls of different sizes, fixed one inside another on a rod that the player turned with a foot pedal.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ tuning: a row of
+- tuning; a row of || Sau dấu chấm phẩy phải là câu đủ, mà "a row of glass bowls..." chỉ là một cụm danh từ.
+- tuning. A row of || Phần sau không có động từ chính nên không đứng riêng được.
+- tuning a row of || Không có dấu thì thành "việc chỉnh âm một dãy bát", đổi hẳn nghĩa.
+E Câu trước đủ; phần sau là cụm danh từ cho biết nhạc cụ ấy là gì → dấu hai chấm.
+#FSS E
+P Dik-diks are antelopes that are hardly bigger than a cat. They live in pairs, and a male and a female stay together for life. Each pair marks the edge of its land with drops of a dark liquid that comes from a spot near the eye. If another dik-dik comes too close, the male lowers his head and ______ at the stranger until it leaves.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ runs
+- run || Chủ ngữ "the male" là số ít, và động từ phải cùng dạng với "lowers".
+- running || "and" nối hai động từ cùng dạng: "lowers... and runs".
+- to run || Không song song với "lowers", và câu mất động từ thứ hai.
+E "the male lowers his head and RUNS": hai động từ số ít, hiện tại.
+#FSS M
+P In 1870 a tailor named Jacob Davis was asked to make a pair of trousers that a woodcutter could not tear. He fastened the corners of the pockets with small copper rivets of the kind that he used on horse blankets. Soon other workers wanted trousers like these. Davis could not pay for a patent, so he wrote to the merchant from whom he ______ his cloth, Levi Strauss, and the two became partners.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ bought
+- buys || Câu chuyện ở quá khứ: "wrote", "became".
+- has bought || Hiện tại hoàn thành không hợp với mốc quá khứ của câu chuyện.
+- will buy || Thương gia này đã bán vải cho ông từ trước khi có bức thư.
+E Cả đoạn kể ở quá khứ → "bought".
+#FSS M
+P A narrow canoe is fast, but it turns over easily. The sailors of the Pacific islands solved the problem by fixing a long wooden float beside the canoe, at the end of two poles. When a wave pushes the canoe to one side, the float holds it back. With such boats, which a family could build without metal tools, people ______ islands that lie more than a thousand miles from any other land.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ reached
+- reaching || V-ing một mình không làm động từ chính.
+- to reach || "To reach" không làm động từ chính của câu.
+- having reached || Cụm phân từ cũng không làm động từ chính.
+E Chủ ngữ "people" cần một động từ đã chia → "reached".
+#TRA E
+P For seven hundred years, men cut salt out of the ground at Wieliczka, in Poland. Fires were a constant danger there, and the miners prayed before every shift. Wooden figures of saints would have burned, and there was no stone at hand but salt. ______ the miners carved their saints, and in time a whole church with lamps and stairs, out of salt.
+Q Which choice completes the text with the most logical transition?
++ So
+- For example, || Việc khắc tượng bằng muối không phải ví dụ của việc thiếu đá.
+- However, || Khắc bằng muối là điều hợp lý khi chỉ có muối, không trái với câu trước.
+- Likewise, || Không có hai việc giống nhau được đặt cạnh nhau.
+E Gỗ thì cháy, đá thì không có, chỉ có muối → vì thế họ khắc bằng muối → "So".
+#TRA M
+P The colugo of Southeast Asia is often called the flying lemur. The name gives a good idea of its size and of its large round eyes. ______ it is misleading, since the animal does not fly, and it is not a lemur. It glides from tree to tree on a sheet of skin that is stretched between its legs, and its nearest relatives are the monkeys and apes.
+Q Which choice completes the text with the most logical transition?
++ Otherwise,
+- For this reason, || Tên đúng về kích thước và đôi mắt thì không phải lý do khiến nó gây hiểu lầm.
+- In the same way, || Một bên là tên đúng, một bên là tên gây hiểu lầm, không giống nhau.
+- As a result, || Việc tên gây hiểu lầm không phải hậu quả của việc tên đúng về đôi mắt.
+E Tên đúng về kích thước và đôi mắt; ngoài ra thì sai cả hai chữ "flying" và "lemur" → "Otherwise" (còn các mặt khác thì).
+#TRA M
+P The cups that cathedrals use are often cast by a method in which the model is destroyed. A craftsman carves the cup in wax, packs clay around it, and heats the clay until the wax runs out. Metal is poured into the empty space, and then the clay is broken. ______ no two cups that are made in this way are exactly alike.
+Q Which choice completes the text with the most logical transition?
++ Not surprisingly,
+- For instance, || "No two cups... alike" không phải ví dụ của việc đập khuôn; nó là điều dẫn tới từ đó.
+- In spite of this, || Mẫu chảy mất, khuôn bị đập là lý do các cốc KHÁC nhau, không trái với điều ấy.
+- In the meantime, || Câu sau không kể một việc xảy ra cùng lúc.
+E Mẫu sáp chảy mất, khuôn đất bị đập → mỗi cốc phải làm lại từ đầu → khác nhau là phải → "Not surprisingly".
+#SYN M
+N In the 1930s, places where people could cross the road in Britain were marked with poles at each side.
+N Drivers often failed to notice the poles until they were very close.
+N Beginning in 1949, researchers tested several patterns painted on the road itself.
+N Wide black and white stripes could be seen from the greatest distance.
+N Britain adopted the striped "zebra crossing" in 1951.
+Q The student wants to explain why Britain chose stripes for its road crossings. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Drivers often missed the poles that had marked crossings, and tests showed that wide black and white stripes could be seen from farther away than other patterns.
+- Britain, which had marked its road crossings with poles at each side in the 1930s, adopted the striped pattern that is known as the "zebra crossing" in 1951. || Kể việc đổi và năm đổi, không nói vì sao chọn sọc.
+- In 1949, researchers in Britain began to test several patterns that could be painted on the road itself, and two years later the country adopted one of them. || Nói có thử nghiệm nhưng không cho biết kết quả.
+- The places where people could cross the road in Britain were marked with poles, which drivers often failed to notice until they were very close to them. || Chỉ nói điểm yếu của cách cũ, chưa nói sọc hơn ở chỗ nào.
+E "why stripes" cần kết quả thử: sọc nhìn thấy được từ xa nhất, trong khi cột hay bị bỏ sót.
+#SYN M
+N Avocets are black and white wading birds with long bills that curve upward.
+N They stopped nesting in Britain in the 1840s.
+N During World War II, marshes on the east coast of England were flooded to keep enemy soldiers from landing.
+N The flooded land was a good place for avocets to nest.
+N In 1947, several pairs were found nesting there.
+N More than a thousand pairs now nest in Britain.
+Q The student wants to emphasize that the avocet's return to Britain was an unplanned result of human action. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Marshes that the English had flooded to keep enemy soldiers out turned out to suit avocets, which were found nesting there in 1947 after an absence of a century.
+- Avocets, which had stopped nesting in Britain in the 1840s, were found nesting there again in 1947, and more than a thousand pairs of the birds nest in the country now. || Kể sự trở lại nhưng không nói con người đã làm gì.
+- During World War II, the marshes on the east coast of England were flooded, because it was feared that enemy soldiers would land there. || Có việc con người làm, không có con chim nào.
+- Avocets, whose long bills curve upward, nest in marshes, and the flooded land on the east coast of England was a good place for them to do so. || Nói chỗ ấy hợp với chim, nhưng không cho biết nó bị ngập do con người và với mục đích khác.
+E "unplanned result of human action" cần: việc con người làm vì mục đích KHÁC (chặn địch) và kết quả ngoài ý muốn (chim trở lại).

@@ -1,0 +1,232 @@
+#WIC E
+P A child was given a china pig with a hole in its back and no other opening. Every week she dropped a coin through the hole. Coins that went in could not be taken out again, and after a year the pig was too heavy for her to lift. There was only one way to reach the money, and when the day came, she found that she was too fond of the pig to ______ it.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ break
+- sell || Bán con lợn không lấy được tiền ở trong ra; đoạn nói chỉ có "one way to reach the money".
+- feed || Bỏ thêm tiền thì cô bé vẫn làm mỗi tuần, không phải điều cô không nỡ làm.
+- fill || Con lợn đã đầy sau một năm; đổ đầy không giúp lấy tiền ra.
+E Lợn sứ không có lỗ nào khác → cách duy nhất là đập vỡ, mà cô bé thương nó quá → "break".
+#WIC E
+P Before a film is shot, an artist often draws it scene by scene, like a comic strip. Everyone can see where the actors will stand and when the camera will move. If a scene does not work, it is rubbed out with an eraser, which costs nothing. The same mistake discovered later, with a hundred people waiting and the lights on, may cost a fortune. A mistake is never so ______ as when it is made in pencil.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ cheap
+- common || Đoạn không nói vẽ bằng bút chì thì mắc nhiều lỗi hơn.
+- funny || Không có gì nói lỗi trên giấy gây cười.
+- serious || Ngược lại: lỗi trên giấy xóa đi là xong, lỗi lúc quay mới nghiêm trọng.
+E Tẩy đi "costs nothing", còn phát hiện muộn thì "may cost a fortune" → lỗi bằng bút chì là rẻ nhất → "cheap".
+#WIC M
+P In old films a castle on a cliff was often nothing but paint. An artist painted the cliff and the castle on a large sheet of glass and left one corner clear. The camera looked through the glass, and the actors, who stood far behind it, appeared in the corner as if they were at the foot of the castle wall. The painting had to ______ the real scene exactly, for if the light fell from the left on the actors and from the right on the castle, nobody was fooled.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ match
+- hide || Bức tranh phải nằm cạnh cảnh thật mà vẫn để lộ diễn viên, không che cảnh thật đi.
+- improve || Vẽ đẹp hơn cảnh thật không giúp gì; điều cần là ánh sáng giống nhau.
+- describe || "Describe" là tả bằng lời; ví dụ sau đó nói về sự khớp của ánh sáng.
+E Ánh sáng trên tranh và trên diễn viên lệch hướng thì "nobody was fooled" → tranh phải khớp với cảnh thật → "match".
+#WIC M
+P In an orchestra the double basses are seldom given the tune, and a listener who is asked about them afterward may not remember that they were there. Conductors sometimes make a point of this at a rehearsal. They stop the music, ask the basses to rest, and begin the same page again. The violins play every note as before, but the sound has become thin, like a house without a floor. The basses, it turns out, were ______ everything else.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ supporting
+- drowning out || Nếu át tiếng nhạc cụ khác thì khi basses nghỉ, tiếng violin phải rõ hơn, không "thin".
+- copying || Đoạn không nói basses chơi lại các nốt của nhạc cụ khác.
+- following || Chơi theo sau thì bỏ đi cũng không làm dàn nhạc "like a house without a floor".
+E "like a house without a floor": bỏ basses như bỏ sàn nhà → basses nâng đỡ tất cả → "supporting".
+#WIC M
+P Farmers once beat their grain with sticks to separate it from the straw, and the work lasted all winter. A machine that could do it in a few days should have been welcome. In 1830, however, farm workers across the south of England went from village to village at night, breaking the new machines with hammers. They had nothing against iron. Winter was the season when there was no other work to be had, and a machine that ______ that work left them with nothing to live on until spring.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ robbed them of
+- paid them for || Nếu máy trả công cho họ thì họ đã không phá máy.
+- reminded them of || Nhắc tới việc ấy thì không làm họ mất thu nhập.
+- prepared them for || Máy không giúp họ làm việc; nó làm thay họ.
+E Máy làm xong trong vài ngày việc vốn nuôi họ cả mùa đông → máy lấy mất việc → "robbed them of".
+#TSP M
+P The following text is from Jack London's 1908 short story "To Build a Fire." But all this—the mysterious, far-reaching hair-line trail, the absence of sun from the sky, the tremendous cold, and the strangeness and weirdness of it all—made no impression on the man. It was not because he was long used to it. He was a newcomer in the land, a chechaquo, and this was his first winter. The trouble with him was that he was without imagination.
+Q Which choice best describes the overall structure of the text?
++ It notes that a man is unaffected by his surroundings, rejects one explanation, and then offers another.
+- It describes a strange land, tells how a man came to live there, and then explains why he wished to leave. || Đoạn không kể vì sao ông tới hay muốn rời đi.
+- It lists the dangers of a journey, praises a man for his courage, and then admits that he was afraid. || Ông không để tâm vì thiếu trí tưởng tượng, không phải vì can đảm; cũng không có nỗi sợ nào.
+- It introduces a man who has spent many winters in the cold and then shows what he has learned from them. || Ngược lại: "this was his first winter".
+E "made no impression" (không để tâm) → "It was not because he was long used to it" (bác một lý do) → "he was without imagination" (lý do thật).
+#TSP M
+P In 1774 a party of scientists camped for months on a mountain in Scotland in order to work out, from its pull on a hanging weight, how heavy the earth is. For this they had to know the size and shape of the mountain. They measured the height of it at more than a thousand points, and the result was a map black with numbers. **Charles Hutton, who was given the map, drew a line through all the points that had the same height.** The mountain appeared on the paper at once. Hikers have used such lines ever since, most of them without a thought for the weight of the earth.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It describes a solution to one problem that turned out to have a much wider use.
+- It explains why the scientists needed to measure the mountain at so many points. || Việc đo nhiều điểm là để biết hình dạng núi; câu in đậm nói cách xử lý các con số.
+- It points out an error that Hutton found in the work of the scientists on the mountain. || Hutton không tìm ra lỗi nào; ông làm cho bản đồ dễ đọc.
+- It gives the result of the attempt to find out how heavy the earth is. || Trọng lượng trái đất không được nêu ra.
+E Bản đồ đầy số không đọc nổi → Hutton nối các điểm cùng độ cao → núi hiện ra; câu cuối: người đi bộ đường dài dùng mãi tới nay.
+#CTC M
+P1 A film that was shot in black and white should not be colored afterward by a computer. The people who made it chose their light and their costumes for a world of grays. To add a blue dress and a green lawn is to paint over the work of artists who are no longer here to object.
+P2 My students will not watch a black-and-white film. I have tried. Last year I showed them a colored version of an old comedy, and they laughed in all the right places. Then eleven of the thirty went home, found the original, and watched that too. Several of them told me that they preferred it.
+Q Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?
++ By saying that a colored version may bring new viewers to the original film
+- By saying that the makers of old films would have used color if they had been able to || Text 2 không nói gì về ý muốn của người làm phim.
+- By saying that a colored version is usually better than the black-and-white original || Nhiều học sinh lại thích bản gốc hơn: "Several of them told me that they preferred it".
+- By saying that students can be taught to understand the light and costumes of old films || Text 2 không dạy về ánh sáng hay trang phục; học sinh tự đi tìm bản gốc.
+E Học sinh xem bản tô màu, rồi 11 em tự tìm bản gốc → bản tô màu mở đường tới phim gốc.
+#CID E
+P The following text is from O. Henry's 1907 short story "The Ransom of Red Chief." It looked like a good thing: but wait till I tell you. We were down South, in Alabama—Bill Driscoll and myself—when this kidnapping idea struck us. It was, as Bill afterward expressed it, "during a moment of temporary mental apparition"; but we didn't find that out till later. There was a town down there, as flat as a flannel-cake, and called Summit, of course. (A flannel-cake is a pancake.)
+Q Based on the text, what does the narrator now think of the kidnapping idea?
++ It was a mistake, although it seemed promising at first.
+- It was a good idea, although it was difficult to carry out. || "It looked like a good thing: but wait till I tell you" báo rằng nó KHÔNG hay như tưởng.
+- It was Bill's idea, and the narrator had been against it. || "this kidnapping idea struck us": cả hai cùng nghĩ ra.
+- It was only a joke that nobody in the town believed. || Không có chi tiết nào nói người trong thị trấn biết chuyện.
+E "It looked like a good thing: but wait till I tell you", rồi họ thấy lúc ấy đầu óc không tỉnh táo → một sai lầm.
+#CID M
+P A trap-door spider digs a hole, lines it with silk, and closes it with a round lid of silk and soil that fits like a cork. At night it waits under the lid with its feet on a few threads that run out over the ground. When an insect touches a thread, the spider throws the lid open, seizes its prey, and is gone again in less than a second. Certain wasps hunt the spider in turn. When a wasp pulls at the lid, the spider hooks its claws into the silk below and holds on, and the wasp often gives up.
+Q According to the text, what does the lid do for the spider?
++ It hides the spider from insects and can be held shut against wasps.
+- It keeps the spider warm at night and makes a noise when an insect is near. || Đoạn không nói tới hơi ấm; con mồi được báo qua sợi tơ, không qua tiếng động.
+- It traps insects that walk over it and cannot be opened again from below. || Nhện tự mở nắp từ bên dưới để bắt mồi.
+- It carries the threads that catch the wasps on which the spider feeds. || Ong bắp cày săn nhện, không phải mồi của nhện.
+E Nắp đậy kín như nút chai (nhện nấp chờ mồi) và nhện giữ chặt nắp khi ong kéo.
+#COT M
+P "The Destruction of Sennacherib" is an 1815 poem by Lord Byron about a great army that dies in a single night. A student claims that Byron uses the same natural image twice in order to show how quickly the army passed from strength to ruin.
+Q Which quotation from "The Destruction of Sennacherib" most effectively illustrates the claim?
++ "Like the leaves of the forest when Summer is green, / That host with their banners at sunset were seen: / Like the leaves of the forest when Autumn hath blown, / That host on the morrow lay withered and strown."
+- "The Assyrian came down like the wolf on the fold, / And his cohorts were gleaming in purple and gold; / And the sheen of their spears was like stars on the sea" || Có hình ảnh thiên nhiên, nhưng chỉ tả lúc quân đội còn mạnh.
+- "And there lay the rider distorted and pale, / With the dew on his brow, and the rust on his mail" || Chỉ tả lúc đã chết, không có hình ảnh nào được lặp lại.
+- "And the tents were all silent, the banners alone, / The lances unlifted, the trumpet unblown." || Cảnh im lặng sau cái chết, không so với lúc trước.
+E "Like the leaves of the forest" xuất hiện hai lần: lá mùa hè (chiều hôm trước, mạnh) và lá mùa thu (sáng hôm sau, tàn).
+#COT M
+P At one college, the printers in the library print on one side of the paper unless a student clicks a box. In the science building, they print on both sides unless a student clicks a box. Far less paper is used in the science building. Economist Dale Okafor claims that this is not because science students care more about saving paper, but because most students in both buildings never think about the box at all.
+Q Which finding, if true, would most directly support Okafor's claim?
++ When they were asked, most students in both buildings said that they had not known that there was a choice to be made.
+- When they were asked, most students in the science building said that it was very important to them not to waste any paper. || Ngược với claim: họ in hai mặt vì có ý thức tiết kiệm.
+- The students who clicked the box in the library printed many more pages each week than the other students there did. || Nói về số trang, không nói vì sao người khác không bấm.
+- The printers in the science building were newer than those in the library and ran out of paper a good deal less often. || Máy mới hay cũ không cho biết sinh viên có nghĩ tới ô chọn hay không.
+E Cả HAI nơi, phần lớn sinh viên không biết có lựa chọn → họ để nguyên cài đặt sẵn, không phải vì quan tâm hay không quan tâm tới giấy.
+#COQ M
+P A town planted four kinds of trees along its streets and counted them again ten years later. The gardener had argued for lindens, which are beautiful in June, and the mayor for plane trees, which are cheap. The town has money for only one kind of tree this year. Since it wants as few as possible to die, the count suggests that it should choose ______
+T Street Trees Still Alive after Ten Years
+G bar read
+R Tree | Trees alive per 100 planted
+R Linden | 60
+R Plane | 75
+R Maple | 45
+R Hornbeam | 90
+Q Which choice most effectively uses data from the graph to complete the statement?
++ neither man's favorite but the hornbeam, of which 90 in every 100 were still alive.
+- the mayor's favorite, the plane tree, of which 75 in every 100 were still alive. || Số đúng, và hơn cây của người làm vườn, nhưng vẫn kém hornbeam (90).
+- the gardener's favorite, the linden, which did better than the maple did. || 60 hơn 45, nhưng chỉ đứng thứ ba.
+- the maple, of which more than half had died by the end of the ten years. || Đây là cây chết nhiều nhất.
+E "as few as possible to die" = số sống cao nhất: hornbeam 90, không phải cây của ai trong hai người.
+#INF M
+P In 1806 Frederic Tudor of Boston cut ice from a frozen pond and shipped it to the hot island of Martinique. His friends laughed at him, but most of the ice was still solid when it arrived. Then his troubles began. Nobody on the island had ever owned ice, and nobody knew how to keep it. People carried it home in the sun, put it in a tub of water, and complained. Within weeks the rest had melted, and Tudor had lost a great deal of money. Before he could sell ice in hot countries, he would evidently have to ______
+Q Which choice most logically completes the text?
++ provide places to store it and teach people how to use it.
+- find faster ships, so that less of it would melt on the way. || Phần lớn đá tới nơi vẫn còn cứng; chuyến đi không phải chỗ hỏng.
+- cut it from a pond where the winter was colder than in Boston. || Đá không hỏng vì nguồn; nó tan sau khi tới đảo.
+- lower the price until people in those countries could pay for it. || Người ta đã mua; họ phàn nàn vì đá tan, không phải vì giá.
+E Hỏng ở chỗ: không ai biết giữ đá → phải có chỗ chứa và dạy cách dùng.
+#INF M
+P Long before the bow was invented, hunters threw their spears with the help of a short stick. One end of the stick was held in the hand, and a hook at the other end pushed the back of the spear. The stick made the thrower's arm longer, and the spear flew much faster. On many old sites the wood has rotted away, and only the stone points of the weapons are left. Points for bows are usually small and light, whereas the points thrown with sticks are larger. Archaeologists who find nothing but small points on a site therefore have reason to think that the people who lived there ______
+Q Which choice most logically completes the text?
++ had already begun to hunt with bows.
+- threw their spears without using a stick. || Mũi nhỏ gắn với cung, không gắn với việc ném giáo bằng tay không.
+- hunted smaller animals than their neighbors did. || Đoạn nối cỡ mũi với loại VŨ KHÍ, không nối với cỡ con mồi.
+- had not yet learned how to make stone points. || Các nhà khảo cổ tìm thấy mũi đá, nên họ đã biết làm.
+E Mũi nhỏ nhẹ → thường là của cung → người ở đó đã dùng cung.
+#BOU E
+P The koto of Japan has thirteen strings, and each string passes over a small bridge of its own that is shaped like an upside-down "V." The bridges are not fixed. A player who wants to change from one scale to another slides them along the ______ can do it in the middle of a piece, while the other hand goes on playing.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ strings. Some
+- strings some || Hai câu đủ dính liền, không có dấu ngăn.
+- strings, some || Dấu phẩy một mình không nối được hai câu đủ.
+- strings, some, || Thêm dấu phẩy sau "some" còn tách chủ ngữ khỏi động từ "can do".
+E "A player... slides them along the strings" và "Some can do it in the middle of a piece" là hai câu đủ → dấu chấm.
+#BOU M
+P The alphorn, a wooden horn that may be twelve feet long, has no holes and no keys. Herdsmen in the Swiss mountains used it to call their ______ to send messages from one valley to the next. Its sound can be heard six miles away on a still evening.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ cows and
+- cows, and, || Dấu phẩy sau "and" là thừa.
+- cows; and || Sau dấu chấm phẩy phải là câu đủ, mà "to send messages" chỉ là một cụm.
+- cows. And || "And to send messages..." không có chủ ngữ và động từ chính.
+E Hai cụm cùng dạng: "to call their cows AND to send messages" → không cần dấu.
+#BOU M
+P Pyotr Tchaikovsky heard the celesta, a small keyboard instrument that sounds like bells, in Paris in 1891. He asked his publisher to buy one and to tell no ______ was afraid that other Russian composers would hear of it and use it first. The next year it was played in his ballet "The Nutcracker."
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ one: he
+- one he || Hai câu đủ dính nhau; "no one he was afraid" còn dễ bị đọc sai.
+- one, he || Dấu phẩy một mình không nối được hai câu đủ.
+- one: because he || Sau dấu hai chấm đã mang nghĩa giải thích, mà "because he was afraid..." là mệnh đề phụ đứng cụt.
+E Câu sau nêu lý do phải giữ kín → dấu hai chấm, rồi một câu đủ "he was afraid...".
+#BOU M
+P A bookplate is a small printed label that is glued inside the cover of a book to show whose it is. The oldest ones known, which were made in Germany in the fifteenth ______ the pictures of an angel, a hedgehog, and a coat of arms. The hedgehog was a joke on the owner's name.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ century, bear
+- century bear || Mệnh đề chen mở bằng dấu phẩy trước "which" thì phải đóng bằng một dấu phẩy nữa.
+- century; bear || Dấu chấm phẩy cần câu đủ ở cả hai bên.
+- century, and bear || "and" thừa: chủ ngữ "The oldest ones known" chưa có động từ nào trước đó.
+E Gạch phần chen: "The oldest ones known bear the pictures..." → đóng dấu phẩy rồi tới động từ.
+#FSS E
+P The names of villages can tell us who once lived in them. In the north and east of England there are hundreds of villages whose names end in "-by," which ______ "farm" or "village" in the language of the Vikings. Few such names are found in the south, where fewer Vikings settled.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ meant
+- mean || Số nhiều; "which" thay cho phần đuôi "-by", số ít.
+- meaning || V-ing không làm động từ của mệnh đề "which".
+- to mean || Động từ nguyên mẫu không làm động từ của mệnh đề "which".
+E "-by" là một phần đuôi, số ít; tiếng của người Viking thuộc quá khứ → "meant".
+#FSS M
+P Candles that were made from the oil in the head of the sperm whale burned with a clear white flame and almost no smoke. Scientists liked them because every candle gave the same light. When they needed a unit for the strength of a lamp, they chose the light of one such candle, and for many years lamps of every kind ______ by comparison with it.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ were measured
+- was measured || Chủ ngữ "lamps" là số nhiều; "kind" nằm trong cụm "of every kind".
+- measured || Chủ động: đèn đi đo thứ khác; ở đây đèn ĐƯỢC đo.
+- were measuring || Cũng là chủ động, sai nghĩa.
+E "lamps of every kind" số nhiều, được người ta đo → "were measured".
+#FSS M
+P Before there were cheap photocopies, a draftsman who wanted a second copy of a plan put it on paper that had been treated with iron salts and left both in the sun. The paper turned blue except where the lines had been. Washed in plain water and hung up to dry, ______ The process was so common that any plan is still called a "blueprint."
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ the copy was ready to use within an hour.
+- the draftsman had a copy that was ready to use within an hour. || Thành ra người vẽ bị rửa nước và treo lên phơi.
+- it took only an hour for the copy to be ready to use. || "it" ở đây là chủ ngữ giả, không phải tờ giấy.
+- an hour was all that the draftsman needed for a copy. || Một giờ đồng hồ không thể được rửa và treo lên.
+E "Washed in plain water and hung up to dry" tả bản sao → "the copy" phải đứng ngay sau dấu phẩy.
+#TRA M
+P A spinning top stands on its point as long as it turns fast, and falls over when it slows down. Push it gently while it is spinning, and it does not fall but leans and swings around in a slow circle. ______ a wheel that is kept spinning inside a ship can be used to steady the ship when waves push against its side.
+Q Which choice completes the text with the most logical transition?
++ In much the same way,
+- On the contrary, || Con tàu được giữ vững nhờ cùng nguyên lý, không trái với con quay.
+- Before long, || Câu sau không kể việc tiếp theo trong thời gian.
+- In particular, || Con tàu không phải một trường hợp riêng của con quay đồ chơi; đó là một vật khác hoạt động giống thế.
+E Con quay đang quay khó bị đẩy đổ; bánh xe quay trong tàu cũng giúp tàu khó bị sóng đẩy → "In much the same way".
+#TRA M
+P In 1610 Galileo saw through his telescope that Saturn seemed to have a small companion on each side. He wanted to look again before he told the world. He also wanted nobody else to claim the discovery. ______ he sent his friends a line of mixed-up letters, which, put in the right order, described what he had seen. Months later he gave them the solution.
+Q Which choice completes the text with the most logical transition?
++ To satisfy both wishes,
+- In spite of both wishes, || Dãy chữ xáo trộn làm được đúng cả hai điều ông muốn, không trái với chúng.
+- Long before that, || Việc gửi dãy chữ xảy ra SAU khi nhìn thấy sao Thổ.
+- In other words, || Câu sau kể một việc ông làm, không diễn đạt lại điều ông muốn.
+E Hai điều ông muốn: chưa công bố, mà vẫn giữ được quyền phát hiện → dãy chữ làm được cả hai → "To satisfy both wishes".
+#TRA M
+P Runners in a hurdles race are often said to jump, but good ones would object to the word. A jump takes a runner up, and time that is spent going up is lost. The best hurdlers stay as low as they can and barely clear the bar. They knock some of the hurdles down. ______ the rules allow this, and a runner who never touches a hurdle is probably going too high.
+Q Which choice completes the text with the most logical transition?
++ As it happens,
+- For this purpose, || Luật không được đặt ra để người chạy làm đổ rào.
+- By comparison, || Không có cuộc đua hay người chạy nào khác được so.
+- Until then, || Không có mốc thời gian nào để "then" trỏ tới.
+E Người đọc có thể tưởng làm đổ rào là phạm lỗi; câu sau cho biết thật ra luật cho phép → "As it happens".
+#SYN M
+N A pantograph is a set of four rods that are joined so that they move together.
+N When a pointer on one rod follows the lines of a drawing, a pencil on another rod draws the same lines.
+N The copy can be larger or smaller than the original.
+N Christoph Scheiner described the device in 1631.
+N In the nineteenth century, makers of large wooden letters for posters used machines based on it.
+Q The student wants to explain to an audience unfamiliar with the pantograph what it does. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ With a pantograph, a person who follows the lines of a drawing with a pointer makes a pencil draw the same lines in a larger or a smaller size.
+- The pantograph, which was described by Christoph Scheiner in 1631, was still of use to the makers of large wooden letters two centuries later. || Nói ai mô tả và ai dùng, không nói nó làm gì.
+- A pantograph consists of four rods that have been joined in such a way that none of them can be moved without moving the others. || Tả cấu tạo, chưa cho biết nó dùng để sao chép hình.
+- In the nineteenth century, large wooden letters for posters were made with machines that were based on a much older device. || Không giải thích thiết bị ấy hoạt động ra sao.
+E Người chưa biết cần câu trả lời "nó làm gì": đưa đầu trỏ theo hình thì bút chì vẽ lại hình ấy, to hơn hoặc nhỏ hơn.
+#SYN M
+N Sherpas are a people who live in the high valleys of Nepal.
+N At great height, the bodies of most visitors make more red blood cells.
+N Red blood cells carry oxygen, but too many of them make the blood thick and hard to pump.
+N The bodies of Sherpas make fewer extra red blood cells than those of visitors.
+N The muscles of Sherpas use oxygen more efficiently.
+Q The student wants to emphasize a difference between the way in which the bodies of Sherpas and of visitors respond to great height. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ At great height, visitors' bodies make many extra red blood cells, whereas those of Sherpas make fewer and use oxygen more efficiently in the muscles.
+- Red blood cells carry oxygen through the body, but when there are too many of them, as may happen at great height, the blood becomes thick and hard to pump. || Nói chung về hồng cầu, không so hai nhóm người.
+- Sherpas, who live in the high valleys of Nepal, have muscles that use oxygen more efficiently, which is a help to them at great height. || Chỉ nói về người Sherpa, thiếu bên khách.
+- Most people who visit the high valleys of Nepal make more red blood cells while they are there than they made before they came. || Chỉ nói về khách, thiếu người Sherpa.
+E "difference between" cần cả hai bên trong một câu: khách tạo nhiều hồng cầu, Sherpa tạo ít hơn và cơ dùng oxy tốt hơn.

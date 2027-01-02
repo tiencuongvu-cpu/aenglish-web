@@ -1,0 +1,246 @@
+#WIC H
+P Welwitschia, a plant of the Namib Desert, grows only two leaves in a life that may last a thousand years. They never stop growing. The wind splits them lengthwise into ribbons and piles the ribbons into a heap, and a traveler who comes upon the heap supposes that it is made of dozens of leaves from a plant that is almost dead. Both suppositions are wrong. Few plants are so badly ______ by the way they look.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ misrepresented
+- nourished || Đoạn không nói cây được nuôi bằng cái gì.
+- protected || Hình dạng ấy làm người ta hiểu sai, đoạn không nói nó che chở cho cây.
+- outlived || Lá mọc suốt đời cây, không có gì sống lâu hơn cái cây.
+E Nhìn vào thì tưởng có hàng chục lá và sắp chết; cả hai đều sai → vẻ ngoài "nói sai" về cây → "misrepresented".
+#WIC H
+P Economists once sent the same students to sell the same old bicycle on two weekends. On the first, they asked for 200 dollars; on the second, for 300. Buyers were free to ignore the figure, and nearly all of them said that they had. They had looked at the tires, they explained, and had made up their own minds. On the second weekend, the bicycle brought in about 60 dollars more. Whatever the buyers believed, their offers had been ______ by the first number they heard.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ swayed
+- justified || Con số không làm cho giá họ trả trở nên hợp lý; nó kéo giá lên.
+- rejected || Người bán không từ chối giá nào trong đoạn.
+- preceded || Đúng là con số có trước, nhưng "Whatever the buyers believed" cần từ nói về TÁC ĐỘNG mà họ không nhận ra.
+E Người mua tưởng mình tự quyết, nhưng giá hỏi cao hơn thì họ trả cao hơn → bị ảnh hưởng → "swayed".
+#WIC X
+P The laws that forbade a shopkeeper's wife to wear velvet were repeated in one city eleven times in sixty years. Each new version describes more fabrics than the last and sets a higher fine. Historians used to quote these laws in order to show how strictly dress was controlled. It is a strange kind of control that has to be announced so often. Read together, the eleven laws are better evidence of how widely they were ______ than of anything that the city council achieved.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ flouted
+- published || Luật được công bố nhiều lần, nhưng điều các sử gia bỏ qua là nó không được TUÂN THEO.
+- admired || Không có chi tiết nào về việc luật được khen.
+- enforced || Ngược: luật phải nhắc lại mười một lần vì không ai nghe; đây chính là cách hiểu cũ bị bác.
+E Phải nhắc lại mãi, phạt ngày càng nặng → luật bị coi thường, cố tình vi phạm → "flouted".
+K "Better evidence of X than of anything that the council achieved": X phải trái với thành công của hội đồng.
+#WIC X
+P The engineer who was sent to write a report on the bridge was a careful man, and his superiors were sorry to receive it. He did not say that the bridge was dangerous. He wrote that he had "not been able to satisfy himself" about two of the cables, that he "would prefer" the trucks to go around by the valley, and that his own family had lately been enjoying the longer road. No sentence in the report could have been quoted against him, and none of his readers mistook his meaning. It was a warning of the most ______ kind.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ oblique
+- ambiguous || "None of his readers mistook his meaning": lời lẽ vòng vo nhưng ý không hề mơ hồ.
+- strident || Ngược: giọng ông rất nhẹ, không gay gắt.
+- belated || Không có chi tiết nào nói lời cảnh báo đến muộn.
+E Ông không nói thẳng, chỉ nói vòng, nhưng ai cũng hiểu → lời cảnh báo gián tiếp → "oblique".
+K "Oblique" (nói vòng) khác "ambiguous" (không rõ ý). Câu "none of his readers mistook his meaning" tách hai từ này.
+#WIC X
+P The sea lily, an animal that looks like a flower on a stem, was known to the professors of one university only from rocks. They taught that it had died out long ago. Fishermen on a distant island said that it sometimes came up on their lines. The professors explained that fishermen were fond of stories, or had mistaken a piece of weed for it. The reports were detailed, and they agreed. Nobody asked to see a line. It was easier to ______ the witnesses than to ask how anyone could know that a thing was no longer alive.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ impugn
+- consult || Ngược: họ không hỏi ai, cũng không đòi xem sợi dây câu nào.
+- emulate || Không ai tìm cách bắt chước các nhân chứng.
+- placate || Xoa dịu không hợp: họ gạt đi, cho là ngư dân thích kể chuyện hoặc nhìn nhầm.
+E Nói ngư dân thích kể chuyện hay nhìn nhầm = nghi ngờ độ tin cậy của nhân chứng → "impugn".
+K Ở dạng "easier to A than to B", A là việc họ ĐÃ làm. Tìm trong đoạn: họ đổ cho ngư dân bịa chuyện, nhìn nhầm.
+#TSP H
+P The following text is from Katherine Mansfield's 1920 short story "Miss Brill." Although it was so brilliantly fine—the blue sky powdered with gold and great spots of light like white wine splashed over the Jardins Publiques—Miss Brill was glad that she had decided on her fur. The air was motionless, but when you opened your mouth there was just a faint chill, like a chill from a glass of iced water before you sip, and now and again a leaf came drifting—from nowhere, from the sky. Miss Brill put up her hand and touched her fur. Dear little thing! It was nice to feel it again.
+Q Which choice best describes the function of the second sentence in the text as a whole?
++ It gives a slight sensation that bears out a choice which the fine weather might have made seem unnecessary.
+- It introduces a worry about the coming winter that turns the character's thoughts away from the beauty of the day. || Bà không lo gì; ngay sau đó bà vui vẻ vuốt chiếc khăn lông.
+- It corrects the description in the first sentence by revealing that the day is in fact a cold and windy one. || "The air was motionless" và "just a faint chill": không gió, chỉ hơi se lạnh, và trời vẫn đẹp.
+- It shows that the character has noticed a change in the weather that the other people in the gardens have missed. || Không có ai khác được nhắc tới trong đoạn.
+E Trời rất đẹp "although... glad that she had decided on her fur": câu hai cho lý do nhỏ, không khí hơi lạnh như nước đá trước khi uống, nên khăn lông là hợp.
+#TSP X
+P Ramps were cut into the edges of American sidewalks after people in wheelchairs had spent years demanding them. Officials in one city had objected that hardly any such people were ever seen downtown. When the ramps had been built, they were used from the first morning by mothers with strollers, by travelers with suitcases, and by men delivering beer. This result is often quoted in praise of the ramps, and the praise is well meant. **It has a way of suggesting that a thing made for a few must be excused by its usefulness to the many.** Those who had asked for the ramps did not think that they needed the beer.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It points to an assumption that the author finds in a common way of praising the ramps and does not share.
+- It states the principle by which the officials finally decided that the ramps would be worth what they cost. || Đoạn không kể vì sao quan chức đồng ý; câu in đậm nói về những người KHEN sau này.
+- It explains why so many people who did not use wheelchairs began to use the ramps as soon as they were built. || Việc họ dùng được kể ở câu trước, không cần giải thích.
+- It offers a reason for doubting that the ramps have turned out to be as widely used as people often say they are. || Tác giả không nghi ngờ việc nhiều người dùng; điều bị nghi là ý ngầm trong lời khen.
+E "It" là lời khen "ai cũng dùng được". Tác giả thấy trong đó ý ngầm: làm cho số ít thì phải có ích cho số đông mới đáng. Câu cuối bác ý ấy.
+K Câu cuối, giọng mỉa, cho biết tác giả KHÔNG đồng ý với điều câu in đậm nêu ra. Phân biệt "nêu một ý" và "tán thành ý ấy".
+#CTC X
+P1 Blind people who go to the cinema can listen through an earphone to a voice that describes the picture. The rule for the describer is simple. Say what the camera shows and nothing else. The man does not "leave in anger"; he closes the door loudly. What he feels is for the audience to decide, and the description in this way adds nothing of its own to the film.
+P2 There is a silence of four seconds in which to describe a room. It contains a lamp, a dog, an unmade bed, a letter, and a woman who has just seen the letter. I have time for one of these, and I shall say "a letter." I have not said a word about anybody's feelings. But I have told my listeners what the scene is about, and I cannot see how I could have avoided it.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that the description "adds nothing of its own to the film"?
++ By arguing that a describer who reports only what can be seen must still choose which of many things to report
+- By arguing that a describer who has so little time should tell the audience what the characters are feeling || Text 2 tự hào là không nói gì về cảm xúc; không đòi thay quy tắc ấy.
+- By arguing that a describer cannot know what is important in a scene until the film has come to its end || Text 2 biết rõ lá thư là điều quan trọng.
+- By arguing that films should be made with longer silences so that every object in a room can be described || Bốn giây là điều kiện của nghề; tác giả không đòi đổi phim.
+E Text 1: chỉ nói điều máy quay cho thấy → không thêm gì. Text 2: theo đúng quy tắc mà vẫn phải CHỌN một trong năm thứ, và chọn đã là nói cảnh ấy về cái gì.
+K Text 2 làm đúng quy tắc của Text 1 rồi chỉ ra nó không đủ. Đáp án phải giữ cả hai: "only what can be seen" và "must still choose".
+#CID H
+P A planimeter is a small brass arm with a wheel on it. A clerk who traces the outline of a field on a map, all the way around to the point at which he began, can read the area of the field from the wheel. He does not measure the inside at all. Many clerks who used one for years suspected that the thing was guessing. The mathematics that proves it right had been published before the instrument was sold, but it was the custom of the trade to check each new planimeter on a square.
+Q Which choice best states the main idea of the text?
++ A planimeter finds an area correctly in a way that its own users, who tested it, did not always trust.
+- A planimeter gives the correct area of a square but only a good guess at the area of a field on a map. || Toán học chứng minh nó đúng; hình vuông chỉ dùng để kiểm tra máy.
+- A planimeter was sold before anyone had been able to prove that the way in which it worked was correct. || Ngược: chứng minh đã công bố TRƯỚC khi máy được bán.
+- A planimeter allowed clerks to find the area of a field without having a map on which it had been drawn. || Họ phải lần theo đường viền của thửa ruộng trên bản đồ.
+E Máy đúng (toán học chứng minh) nhưng chỉ đi quanh viền, nên người dùng vẫn ngờ và phải thử trên hình vuông.
+#CID X
+P The game of go has a board of 361 points and two kinds of stone, and a child can learn the rules in ten minutes. Strong players are often asked how many moves ahead they see. Some answer with a number in order to be polite. When their eyes are followed by a camera, they turn out to look at fewer points than beginners do, and for the most part at good ones. What takes ten years to learn, it would seem, is not how to look further but what need not be looked at.
+Q Based on the text, what does the evidence from the camera suggest about strong players?
++ Their skill lies largely in not considering moves that are of little value.
+- Their answers to questions about the game are usually given in order to mislead. || "In order to be polite": họ trả lời cho phải phép, không phải để lừa.
+- They see about as many moves ahead as beginners do but remember them for longer. || Đoạn không so trí nhớ và không đo số nước nhìn trước.
+- They look at the whole board before a beginner has had time to look at half of it. || Ngược: họ nhìn ÍT điểm hơn người mới.
+E "They turn out to look at fewer points than beginners do, and for the most part at good ones"; "what need not be looked at" → giỏi là biết bỏ qua nước kém.
+K "Evidence from the camera" chỉ là câu về mắt: ít điểm hơn, phần lớn là điểm tốt. Đáp án không được thêm điều máy quay không đo.
+#COT H
+P "Love (III)" is a 1633 poem by George Herbert in which a guest speaks with a host named Love. The two of them talk beside a table at which a meal is waiting. A student claims that the guest's reluctance to be welcomed comes from a sense of his own unworthiness.
+Q Which quotation from "Love (III)" most effectively illustrates the claim?
++ "Love bade me welcome: yet my soul drew back, / Guilty of dust and sin"
+- "You must sit down, says Love, and taste my meat: / So I did sit and eat" || Lúc này khách đã nhận lời, không còn ngần ngại.
+- "Love took my hand, and smiling did reply, / Who made the eyes but I?" || Lời đáp của chủ nhà, không cho thấy khách ngần ngại vì sao.
+- "But quick-ey'd Love, observing me grow slack / From my first entrance in, / Drew nearer to me" || Khách có chùn lại, nhưng câu này không nói vì cảm thấy mình không xứng.
+E "My soul drew back" = ngần ngại; "Guilty of dust and sin" = lý do: thấy mình có lỗi, không xứng.
+#COT X
+P Red and yellow milk cartons were replaced with plain white ones at twelve schools, and the children there began to drink less milk. Some parents concluded that children are attracted by bright colors. Nutritionist Bea Tran has another explanation. The children had learned which carton held the milk that they liked, she claims, and when they could no longer tell, some of them stopped taking any.
+Q Which finding, if true, would most directly support Tran's claim?
++ At four of the schools, the white cartons were later marked with a large letter for each kind of milk, and the children drank as much as before.
+- At four of the schools, the white cartons were later replaced with bright blue and green ones, and the children drank as much as they had before. || Hợp với cả hai: màu sặc sỡ trở lại, mà cũng lại phân biệt được loại sữa.
+- At schools where the cartons had always been plain white, the children drank less milk than those at schools where the cartons were red and yellow. || Hợp với ý của phụ huynh (trẻ thích màu sặc sỡ) không kém ý của Tran.
+- At all twelve schools, the children who stopped taking milk said that they had liked the old cartons much better than the new white ones. || Thích vỏ cũ hơn có thể vì màu đẹp, đúng như phụ huynh nói.
+E Vỏ vẫn TRẮNG, chỉ thêm chữ để phân biệt → trẻ uống lại như cũ. Vậy thứ trẻ cần là biết loại nào, không phải màu sặc sỡ.
+K Cần trường hợp tách hai yếu tố: phân biệt được mà KHÔNG sặc sỡ. Đáp án màu xanh gộp cả hai nên không tách được gì.
+#COQ X
+P A city gave away white canes that fold, and a year later it asked the people who had received them how often they used them. The department that had paid for the canes reported that most of the people who answered used theirs every day. An auditor replied that the figure, though correct, told the city very little, since ______
+T Survey of People Who Received Folding Canes
+R Group|People
+R Received a cane|800
+R Answered the survey|120
+R Said they used it every day|90
+Q Which choice most effectively uses data from the table to complete the statement?
++ 680 of the 800 people who received a cane did not answer, and those who had put theirs away may have had little reason to do so.
+- only 90 of the 800 people who received a cane used it every day, and the other 710 must have found it of no use to them at all. || Không biết gì về 680 người không trả lời; "must" là kết luận vượt quá dữ liệu.
+- 90 of the 120 people who answered used their canes every day, and the other 30 had presumably put theirs away in a drawer. || Không dùng hằng ngày không có nghĩa là cất đi, và câu này không nói vì sao con số ít có giá trị.
+- 120 of the 800 people who received a cane answered the survey, and three out of four of them used it every day of the week. || Con số đúng, nhưng chỉ nhắc lại báo cáo của cơ quan, chưa nêu chỗ yếu.
+E 800 − 120 = 680 người không trả lời, và người không dùng gậy có lẽ ít muốn trả lời nhất → 75% không đại diện cho tất cả.
+K Con số "most of the people who answered" yếu ở chỗ AI đã trả lời. Cẩn thận với đáp án coi người im lặng là người không dùng.
+#INF H
+P A small glass bead set in rubber in the middle of a road shines back the light of a car's own lamps. Beads of this kind were placed along forty miles of dark road in one county, and it was expected that fewer cars would leave the road at night. Fewer did. But drivers who could now see the curves from far away also drove faster than before, and the cars that did leave the road were more badly damaged. An engineer who wishes to know whether the beads have made the road safer ______
+Q Which choice most logically completes the text?
++ will have to weigh the accidents that no longer happen against the greater harm done in those that do.
+- can be certain that they have, because fewer cars now leave the road at night than did before. || Bỏ qua chi tiết các vụ còn lại nặng hơn.
+- should compare the number of cars that used the road by day with the number that used it at night. || So lưu lượng ngày và đêm không trả lời câu hỏi về mức nguy hiểm.
+- must first find out whether drivers went faster because they could see the curves or for another reason. || Đoạn đã nói vì nhìn thấy đường cong; và nguyên nhân không thay đổi việc tính được, mất.
+E Ít vụ hơn (tốt) nhưng mỗi vụ nặng hơn (xấu) → phải đặt hai bên lên cân.
+#INF X
+P Two friends bargain over a lamp in a market. The seller's first price is 50. The first friend says that it is too much, offers 20, and gets the lamp for 30, and she is delighted. The second friend goes back alone the next day, offers 20 for a lamp of the same kind, and is told at once that she may have it. She has paid a third less than her friend did. She walks home annoyed, and it is not the lamp that annoys her. She is thinking that ______
+Q Which choice most logically completes the text?
++ an offer that was accepted so quickly could have been lower.
+- her friend should have told her that the lamp was worth 30. || Bạn mua giá 30; cô mua rẻ hơn, nên không có gì để trách bạn.
+- the seller must have sold her a lamp that was of poorer quality. || "A lamp of the same kind", và "it is not the lamp that annoys her".
+- she would have paid less if she had gone to the market with her friend. || Đi cùng hôm trước thì giá là 30, cao hơn 20.
+E Người bán gật ngay → 20 có lẽ vẫn là giá lời cho họ → cô nghĩ mình đã có thể trả thấp hơn.
+K Trả ít hơn mà lại bực: nghịch lý chỉ gỡ được bằng chi tiết "at once". Đáp án phải dùng đúng chi tiết ấy.
+#BOU H
+P Hyphens are disappearing from English. In 2007, the editors of one large dictionary took them out of some sixteen thousand ______ had been written with one for two centuries, became "bumblebee," while "ice-cream" was simply cut in two. Readers wrote to complain, and several of their letters, the editors noted, used no hyphens at all.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ words; "bumble-bee," which
+- words, "bumble-bee," which || Hai câu đủ ("the editors took them out..." và "bumble-bee became...") không nối được chỉ bằng dấu phẩy.
+- words; "bumble-bee" which || Mệnh đề "which had been written... centuries" có dấu phẩy ở cuối nên phải có dấu phẩy ở đầu.
+- words "bumble-bee," which || Không có dấu thì hai câu đủ dính vào nhau.
+E Dấu chấm phẩy tách hai câu đủ; cặp dấu phẩy bao mệnh đề chen "which had been written with one for two centuries".
+#BOU H
+P Boys who set up the pins in a bowling alley were paid by the game and sat on a shelf above the lane with their feet drawn up. The work was dangerous and badly paid. When a machine that could do it was shown to the public in 1946, the owners of the alleys asked only one ______ it would cost.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ question: what
+- question; what || Sau dấu chấm phẩy phải là câu đủ; "what it would cost" chỉ là mệnh đề danh từ.
+- question. What || "What it would cost." đứng riêng không thành câu, cũng không phải câu hỏi trực tiếp.
+- question what || Thiếu dấu để giới thiệu chính câu hỏi ấy.
+E "The owners asked only one question" là câu đủ; phần sau nói rõ câu hỏi nào → dấu hai chấm.
+#BOU X
+P The argonaut, a small octopus of the open sea, makes a shell as thin as paper. Sailors used to say that it held up two of its arms to catch the wind. The truth was found by Jeanne ______ in the 1830s kept argonauts in cages off the coast of Sicily and watched them use those two arms to build and mend their shells.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ Villepreux-Power, who
+- Villepreux-Power who, || Dấu phẩy phải đứng TRƯỚC "who", không đứng giữa "who" và phần còn lại của mệnh đề khi không có dấu đóng.
+- Villepreux-Power; who || "Who in the 1830s kept..." ở đây là mệnh đề quan hệ, không đứng sau dấu chấm phẩy được.
+- Villepreux-Power, who, || Dấu phẩy mở phần chen sau "who" nhưng sau "1830s" không có dấu đóng.
+E Tên riêng + mệnh đề không xác định: một dấu phẩy trước "who". "In the 1830s" không có dấu phẩy sau nên cũng không được có dấu phẩy trước.
+K Phần chen cần ĐỦ cặp dấu. Nhìn sang phải chỗ trống: sau "1830s" không có dấu phẩy thì trước "in" cũng không.
+#BOU X
+P Visitors to the cliffs often ask why the bee-eater, a bird that swallows stinging insects, is not ______ it holds the bee by the middle, rubs the tail against a branch until the sting comes off, and only then throws back its head. A young bird that has not yet learned the trick is stung once or twice and becomes more patient.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ hurt. First,
+- hurt? First, || Câu đầu là câu KỂ có câu hỏi gián tiếp ("ask why... is not hurt"), không kết bằng dấu hỏi.
+- hurt, first || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- hurt first, || "Hurt first" làm đổi nghĩa, và sau đó vẫn là hai câu đủ nối bằng dấu phẩy.
+E "Visitors often ask why the bee-eater... is not hurt" là câu kể → dấu chấm; câu mới bắt đầu bằng "First,".
+K Thấy "ask why" đừng vội đặt dấu hỏi: trật tự "the bee-eater is not" là của câu hỏi gián tiếp.
+#FSS H
+P Lost in the praise that is usually given to the long white beaks and black robes of the plague doctors of Venice ______ the plain fact that most of their patients died. The beak was filled with herbs, which were supposed to clean the air. What protected the doctor, when anything did, was the robe, since it was made of waxed cloth and fleas could not hold on to it.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ is
+- are || Chủ ngữ đứng SAU động từ: "the plain fact", số ít. "Beaks", "robes", "doctors" chỉ nằm trong phần đảo lên trước.
+- being || "Being" một mình không làm động từ chính.
+- have been || Số nhiều, không hợp với "the plain fact".
+E Câu đảo: "The plain fact... IS lost in the praise..." → chủ ngữ số ít.
+#FSS H
+P When the Latin word "alibi" came into English in the eighteenth century, it was used in courts of law, where it kept its old meaning of "elsewhere." A man who was accused of theft might say that on the night in question he ______ alibi, that is, in some other place. The word soon became a noun, and in the twentieth century people began to use it for an excuse of any kind.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ had been
+- has been || Lời khai kể về một đêm đã qua, đặt sau "might say"; không dùng hiện tại hoàn thành với "on the night in question".
+- will have been || Tương lai hoàn thành không hợp với việc đã qua.
+- is || Thì hiện tại không hợp với "on the night in question".
+E Đêm xảy ra vụ trộm có TRƯỚC lúc khai → quá khứ hoàn thành "had been".
+#FSS X
+P Neither the organ grinder's monkey, which had once stolen a hat and was known to every child on the street, nor the three tunes that his organ could play, which the neighbors heard forty times in a day, ______ in the letter that was sent to the police: it complained only that he stood in front of a shop.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ were to be found
+- was to be found || Với "neither A nor B", động từ theo B là "the three tunes", số nhiều; "was" theo "monkey" ở xa.
+- finding themselves || V-ing không làm động từ chính.
+- to be found || Động từ nguyên mẫu không làm động từ chính của câu.
+E Gạch các mệnh đề phụ: "Neither the monkey nor the three TUNES were to be found in the letter...".
+K "Neither A nor B" → chia theo B, danh từ gần động từ. Nhớ gạch mệnh đề "which", "that" trước khi tìm B.
+#TRA H
+P Small wooden boxes of free books, from which anyone may take one and in which anyone may leave one, now stand in front gardens in more than a hundred countries. They are praised for bringing books to places that have few. A study of one large city found that most of its boxes stood in neighborhoods where the houses were expensive and a public library was close by. ______ the boxes do good; it is only that they tend to do it where it is least needed.
+Q Which choice completes the text with the most logical transition?
++ To be sure,
+- As a result, || Việc hộp sách có ích không phải hệ quả của việc chúng nằm ở khu giàu.
+- In other words, || Câu sau không diễn đạt lại kết quả nghiên cứu.
+- For example, || "The boxes do good" không phải ví dụ cho kết quả nghiên cứu.
+E Sau khi nêu điểm yếu, tác giả thừa nhận hộp sách vẫn có ích, rồi giới hạn bằng "it is only that" → nhượng bộ → "To be sure".
+#TRA H
+P The pillory held a man by the neck and the hands in the marketplace for an hour, and the law left the rest to the crowd. It was for this reason a very uneven punishment. A baker who had sold false weights could be badly hurt by stones. When the writer Daniel Defoe was sentenced to it in 1703 for a pamphlet that made fun of the church, people are said to have thrown flowers. ______ his friends stood below him and sold a new poem in which he made fun of the pillory.
+Q Which choice completes the text with the most logical transition?
++ What is more,
+- By contrast, || Việc bán thơ không trái với việc ném hoa; cả hai đều cho thấy đám đông đứng về phía ông.
+- That is, || Câu sau thêm một chi tiết MỚI, không giải thích lại việc ném hoa.
+- For this reason, || Hoa không phải nguyên nhân khiến bạn bè bán thơ.
+E Dấu hiệu một: người ta ném hoa; dấu hiệu hai: bạn bè bán thơ ngay dưới chân ông → thêm ý cùng chiều, mạnh hơn → "What is more".
+#TRA X
+P A drawer of cards once stood in every library, with a card for each book, and librarians had added notes to the cards in pencil for a hundred years: that a map was missing, that an author's real name was something else. When the cards were copied into computers, the typists were told to enter the printed lines only. The notes were not thought worth a discussion. ______ nobody objected when the cards were sold as scrap paper later in the same year.
+Q Which choice completes the text with the most logical transition?
++ Accordingly,
+- Regardless, || Không ai phản đối là THUẬN theo việc coi ghi chú không đáng bàn, không phải bất chấp việc ấy.
+- To that end, || Không ai đặt ra mục đích nào; "nobody objected" không phải việc làm để đạt mục đích.
+- Before long, || Chỉ nói thời gian, mà cuối câu đã có "later in the same year"; mất quan hệ nhân quả giữa hai câu.
+E Ghi chú bị coi là không đáng bàn → thẻ mang ghi chú bị bán giấy vụn mà không ai phản đối → hệ quả → "Accordingly".
+K Câu sau có "nobody objected": hỏi VÌ SAO không ai phản đối, và câu trả lời nằm ngay câu trước.
+#SYN H
+N In the US Senate, a member may speak for as long as he or she likes in order to delay a vote.
+N This is called a filibuster.
+N The Constitution does not mention it.
+N In 1806, the Senate dropped a rule that had allowed a majority to end a debate.
+N The rule had hardly ever been used, and nobody is known to have objected.
+N The first filibuster took place in 1837.
+Q The student wants to argue that the filibuster came into being by accident. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The filibuster became possible when the Senate dropped a little-used rule in 1806, and more than thirty years went by before anyone took advantage of the change.
+- The filibuster, which allows a member of the Senate to delay a vote by speaking for as long as he or she likes, is not mentioned in the Constitution. || Không có trong Hiến pháp chưa có nghĩa là tình cờ; người ta vẫn có thể chủ ý đặt ra sau.
+- The first filibuster took place in the US Senate in 1837, when a member made use of the right to speak for as long as he liked in order to delay a vote. || Kể lần đầu xảy ra, không nói vì sao nó thành có thể.
+- Nobody is known to have objected when the Senate dropped one of its rules in 1806, although that rule had allowed a majority to bring a debate to an end. || Có chi tiết liên quan nhưng không nhắc tới filibuster, nên không lập luận được gì về nguồn gốc của nó.
+E "By accident": bỏ một quy tắc ít dùng, và hơn ba mươi năm sau mới có người lợi dụng → không ai chủ ý tạo ra.
+#SYN X
+N In 2010, a garden designer in Otsuchi, Japan, put an old telephone in a glass booth on a hill.
+N The telephone is not connected to anything.
+N He had lost a cousin and wanted to speak to him.
+N In March 2011, a tsunami killed more than a thousand people in the town.
+N Thousands of visitors have since used the telephone to speak to people they have lost.
+N Booths of the same kind have been set up in other countries.
+Q The student wants to emphasize the contrast between the private purpose for which the booth was made and what it has become. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ One man put an unconnected telephone on a hill so that he could speak to his cousin; thousands of other people have since come there to speak to their own dead.
+- In 2010, a garden designer in Otsuchi put an old telephone in a glass booth on a hill, and a year later a tsunami killed more than a thousand people in the town. || Hai sự kiện đặt cạnh nhau, không nói mục đích ban đầu cũng không nói nó đã thành gì.
+- Thousands of visitors have used a telephone in Otsuchi that is not connected to anything, and booths of the same kind have been set up in other countries. || Chỉ có nửa sau: nó đã thành gì; thiếu mục đích riêng tư lúc đầu.
+- The telephone that a garden designer in Otsuchi put in a glass booth after he had lost his cousin is an old one, and it has never been connected to anything. || Chỉ có nửa đầu và chi tiết về chiếc điện thoại.
+E Hai vế tương phản: MỘT người, một người anh em họ (riêng tư) ↔ HÀNG NGHÌN người đến nói với người đã mất của họ.
+K "Contrast between A and B": đáp án nào chỉ có A hoặc chỉ có B thì loại, dù chi tiết đúng và cảm động.

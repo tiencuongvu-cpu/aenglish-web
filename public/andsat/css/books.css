@@ -53,3 +53,4 @@
 .bf{margin:14px auto;text-align:center}.bf .fig{max-width:440px;margin:0 auto}.bf figcaption{font-size:14px;color:var(--mute);margin-top:4px}.bkpr .bf{break-inside:avoid;margin:3mm auto}.bkpr .bf .fig{max-width:104mm}.bkpr .bf figcaption{font-size:8.5pt}
 .bkpr .wex>.row{break-after:avoid}.bkpr .wex>.q,.bkpr .wex>.q+*{break-after:avoid}.bkpr .wex>.pch{break-inside:avoid;break-before:avoid}
 .co.en p.mu{font-family:Jakarta,system-ui,sans-serif;font-size:.94em}
+.bkpr .ex .stp{padding-left:0}.bkpr .ex .stp li{min-height:5.2mm;padding:.5mm 0 0 7mm;margin:0 0 1.2mm}.bkpr .ex .stp li::before{width:4.6mm;height:4.6mm;font-size:7.8pt;top:.3mm}

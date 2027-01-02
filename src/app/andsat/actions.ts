@@ -157,9 +157,10 @@ export async function assignDsat(classId: string, _prev: VState, f: FormData): P
     const w = (course === "S16" ? Content.COURSE : Content.COURSE15).weeks[i];
     if (!w) return { error: "Hãy chọn tuần." };
     const hard = course === "S16", tag = w.t.split(":")[0];
-    const rw = setItem(w.rw, hard ? "HX" : "MIX", hard ? 10 : 15), m = setItem(w.m, hard ? "X" : "MIX", hard ? 10 : 15);
+    const rw = setItem(w.rw, w.lv, hard ? 10 : 15), m = setItem(w.m, hard ? "X" : w.lv, hard ? 10 : 15), rev = w.rev ? setItem(w.rev, w.lv, 10) : null;
     if (rw) tasks.push({ title: `${tag} · Reading and Writing: ${w.rw.map(skillName).join(", ")}`, item: rw, note });
     if (m) tasks.push({ title: `${tag} · Math: ${w.m.map(skillName).join(", ")}`, item: m, note });
+    if (rev) tasks.push({ title: `${tag} · Ôn Math: ${w.rev!.map(skillName).join(", ")}`, item: rev, note });
     if (w.mock) tasks.push({ title: `${tag} · ${w.mock.startsWith("full") ? "Mock test" : w.mock.startsWith("rw") ? "Reading and Writing" : "Đề Toán"} ${w.mock.split(":")[1]}`, item: w.mock, note });
   } else if (mode === "skills") {
     const skills = f.getAll("skill").map(String).filter((s) => SKILLS[s]);

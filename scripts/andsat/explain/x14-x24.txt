@@ -232,13 +232,13 @@ B Text 2 bảo Text 1 đếm THIẾU chỗ mất, không phải đếm thừa.
 D Không ai bàn có bao nhiêu học giả.
 M Cách đo nào cũng có điểm mù. Hỏi: phép đếm này KHÔNG thấy được gì? Thứ không có tên trong danh mục thì không thể bị đếm là mất.
 
-@x16.3 fc3582
+@x16.3 1fa973
 S Text 1: cầm cốc ấm thì thấy người lạ dễ mến, vậy cơ thể ảnh hưởng phán đoán.
 S Text 2: làm lại với gấp ba số người, không thấy.
 S "This does NOT show that bodies never influence judgments." Chỉ mất một lý do để tin. Ý có thể đúng, bằng chứng thì hết: B.
 A Ông không xét hồi ấy kết luận có hợp lý không.
 C Đẩy quá: ông nói rõ thí nghiệm không chứng minh được là sai. Đáp án á quân.
-D Người "hoped that it was true" là các nhà nghiên cứu làm lại, không phải người dự thí nghiệm.
+D Text 2 không nói hiệu ứng có thật ở nhóm đầu rồi mất ở nhóm sau. Nó nói thí nghiệm đầu không còn là lý do để tin.
 M Ba mức: đúng, sai, chưa biết. Mất bằng chứng thì về mức CHƯA BIẾT, không nhảy sang sai. Câu cuối của Text 2 giữ đúng mức ấy.
 
 @x16.4 c23f5a
@@ -412,7 +412,7 @@ C Mặt tiền là thứ bà cho là không đáng tin.
 D Bà không đòi hai mặt giống nhau.
 M Thước đo là hành động của người bị đánh giá. "Will never be ASKED what they think" loại luôn A. Ý này cũng dùng để xét người: cách họ đối xử với kẻ không giúp gì được họ.
 
-@x17.11 a7c30a
+@x17.11 e97366
 S Ngôi sao nổ, ta gọi là CHẾT.
 S Nhưng oxy ta thở và sắt trong máu sinh ra từ đó và được nó rải ra.
 S Cùng một việc, với sao là hết, với ta là bắt đầu: A.
@@ -663,7 +663,7 @@ C Mất bằng chứng không phải có bằng chứng ngược lại. Họ v�
 D Tên do tổng đốc đặt thì không cho biết ai từng ở đâu.
 M Một lời giải thích mới làm bằng chứng cũ thành vô dụng, chứ không biến nó thành bằng chứng ngược. Chọn câu không nói gì thêm về thương nhân.
 
-@x20.3 808a0c
+@x20.3 ff6940
 S Lan không có mật, chỉ giả dạng hoa có mật. Ong bị lừa vài lần thì tránh.
 S Nơi lan giả nhiều thì ong tới ÍT. Ong mất tin theo số lần bị lừa.
 S Muốn lừa được thì đa số hoa dáng ấy phải có mật thật: D.

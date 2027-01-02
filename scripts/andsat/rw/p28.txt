@@ -394,7 +394,7 @@ Q Which choice most effectively uses data from the graph to complete the text?
 - at every price, families bought more loaves of bread than pounds of meat, and the difference was smallest at 4 pence. || Đúng cả hai ý, nhưng so bánh mì với thịt trong từng cột.
 E Bánh mì tăng 2 ổ (sự lạ) và thịt giảm 3 pounds (lời giải thích).
 #COQ X
-P A young song sparrow learns to sing by listening to older birds. Early studies, in which the young heard recordings, found that they learned very little after about fifty days of age, and textbooks came to speak of a window that closes. Biologist Tamsin Hale does not believe that the ability disappears. What the older sparrows had lost, she suggests, was not the power to learn but any interest in learning from a machine. She repeated the studies with an added group and reports that ______
+P A young white-crowned sparrow learns to sing by listening to older birds. Early studies, in which the young heard recordings, found that they learned very little after about fifty days of age, and textbooks came to speak of a window that closes. Biologist Tamsin Hale does not believe that the ability disappears. What the older sparrows had lost, she suggests, was not the power to learn but any interest in learning from a machine. She repeated the studies with an added group and reports that ______
 T Song Elements Copied by Young Sparrows
 G bar read
 R Age when teaching began|Recording|Live singer

@@ -15,13 +15,13 @@ P In one district of the old city, every street name of Persian origin lies with
 K "If the list is complete": mọi tên Ba Tư đều do tổng đốc đặt. Vậy bằng chứng cho thuyết cũ biến mất. Nhưng biến mất bằng chứng khác với chứng minh điều ngược lại: coi chừng chữ "never".
 E Mẫu hình trên bản đồ được giải thích trọn vẹn bằng lộ trình và sở thích của ông. Nó không còn nói gì về thương nhân, dù theo hướng nào.
 #INF X
-P Certain orchids offer no nectar. They only look like flowers that do, and bees, having been fooled once or twice, learn to avoid them. Botanist Silvia Renner observed that such orchids are almost always rarer than the flowers that they resemble, and that where they become common, the number of bees visiting each of them drops. This is not hard to understand. A bee learns to distrust a certain shape in proportion to how often that shape disappoints it, and so the deception ______
+P Certain orchids offer no nectar. They only look like flowers that do, and bees, having been fooled once or twice, learn to avoid them. Botanists have observed that such orchids are usually rarer than the flowers that they resemble, and that where they become common, the number of bees visiting each of them drops. This is not hard to understand. A bee learns to distrust a certain shape in proportion to how often that shape disappoints it, and so the deception ______
 + can succeed only as long as most flowers of that shape are honest.
 - can succeed only as long as bees are unable to learn from experience. || Ong CÓ học ("learn to avoid them"), và trò lừa vẫn có tác dụng khi lan hiếm.
 - will succeed more often as the orchids become more common than before. || Ngược với quan sát: lan nhiều lên thì ong tới ít đi.
 - will fail wherever the orchids grow near the flowers they resemble. || Trò lừa cần có hoa thật gần đó để ong tin hình dáng ấy.
 K Tỉ lệ thất vọng = số lan giả chia tổng số hoa cùng dáng. Trò lừa sống nhờ tỉ lệ đó thấp, tức là đa số hoa dáng ấy phải có mật thật.
-E Ong mất lòng tin theo tỉ lệ bị lừa. Chỉ khi phần lớn hoa cùng hình dáng có mật thì ong mới tiếp tục ghé. Đó là lý do lan giả luôn hiếm hơn hoa thật.
+E Ong mất lòng tin theo tỉ lệ bị lừa. Chỉ khi phần lớn hoa cùng hình dáng có mật thì ong mới tiếp tục ghé. Đó là lý do lan giả thường hiếm hơn hoa thật.
 #INF X
 P The chronicler tells us that no wolves were seen in the kingdom after the year 1290. Later historians repeated this as the date at which the animal disappeared. But the chronicler's abbey received its reports of wolves from a single source, the king's hunters, who were paid a bounty for each one they killed, and a charter shows that the bounty was abolished in 1289. What ended in 1290, then, may have been ______
 + the reporting of wolves and not the wolves themselves.

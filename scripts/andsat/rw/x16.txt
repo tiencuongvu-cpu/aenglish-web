@@ -20,10 +20,10 @@ K Câu cuối của Text 2 là câu mỉa dưới dạng câu hỏi: "how many o
 E Text 1 đo mất mát bằng số tác phẩm CHỈ biết qua catalog (bốn). Text 2 chỉ ra chín phòng "sundry papers" không được liệt kê từng cái, nên phép đo đó không thể thấy chúng. Lỗi là chỉ đếm những thứ từng được ghi tên.
 #CTC X
 P1 In the experiment, subjects who held a warm cup judged a stranger to be friendlier than did subjects who held a cold one. The psychologists concluded that our words for affection, such as "warm" and "cold," are not mere figures of speech. The body, they wrote, lends its sensations to our judgments.
-P2 The study of the warm cup has been repeated, with three times as many subjects, by people who hoped that it was true. The effect did not appear. This does not show that bodies never influence judgments; no experiment could show that. It shows that one famous reason for believing so is no longer a reason.
+P2 The study of the warm cup has been repeated, with three times as many subjects, by another group of psychologists. The effect did not appear. This does not show that bodies never influence judgments; no experiment could show that. It shows that one famous reason for believing so is no longer a reason.
 Q Based on the texts, the author of Text 2 would most likely say that the conclusion reached in Text 1
 + may be true but has lost the support that the experiment seemed to give it.
-- may be true but only of subjects who already hoped that it would be confirmed. || Người "hoped" là các nhà nghiên cứu lặp lại thí nghiệm, không phải người tham gia; và họ vẫn không thấy hiệu ứng.
+- may be true but only of the few subjects who took part in the first experiment. || Text 2 không nói hiệu ứng có thật ở nhóm đầu và không có ở nhóm sau. Nó nói thí nghiệm đầu không còn là lý do để tin.
 - has been shown to be false by a study that included many more subjects. || Text 2 nói rõ "This does not show that bodies never influence judgments".
 - was reasonable, since later failures could not have been foreseen at the time. || Text 2 không đánh giá việc kết luận khi ấy có hợp lý không.
 K Phân biệt hai mệnh đề: "kết luận sai" và "kết luận mất bằng chứng". Text 2 cố tình tách chúng ra. Đáp án nói "shown to be false" là bẫy của người đọc vội.

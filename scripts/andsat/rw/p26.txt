@@ -47,7 +47,7 @@ P Sunflowers are famous for turning to follow the Sun across the sky. Young plan
 K So hai giai đoạn: cây non thì quay, hoa nở rồi thì đứng yên. Tương phản.
 E Hai hành vi trái nhau ở hai giai đoạn sống, nên cần "however".
 #TRA H
-P The expedition carried a chronometer, two compasses, and the best charts that money could buy. It also carried Tupaia, a navigator from the island of Raiatea, who used none of them. ______ he was asked at many points of the voyage in which direction his home lay, and each time, to the amazement of the officers, he pointed to it without hesitation.
+P The expedition carried an astronomical quadrant, two compasses, and the best charts that money could buy. It also carried Tupaia, a navigator from the island of Raiatea, who used none of them. ______ he was asked at many points of the voyage in which direction his home lay, and each time, to the amazement of the officers, he pointed to it without hesitation.
 + Reportedly,
 - Otherwise, || "Nếu không thì" không khớp; không có điều kiện nào được nêu.
 - Rather, || Dùng để sửa lại điều vừa phủ định; câu sau không sửa gì, nó kể điều người ta thuật lại.

@@ -218,7 +218,7 @@ A Số đúng nhưng chỉ là "the odd fact". Lời giải thích nằm ở ch�
 B Đúng, và thuộc về phần giải thích, nhưng bỏ mất sự lạ là mua nhiều bánh mì hơn. Đề đòi "not only... but also".
 D Đúng cả hai ý, nhưng so bánh mì với thịt trong từng cột. Cái cần là mỗi thứ thay đổi ra sao khi giá tăng.
 M Gặp "not only X but also Y" ngay trước chỗ trống, gạch ra hai ô X và Y rồi kiểm tra đáp án có lấp đủ cả hai không.
-@p28.28 3b7d87
+@p28.28 6cb240
 S Hale nói chim lớn không mất "the power to learn", chỉ mất "any interest in learning from a machine". Bằng chứng phải là chim lớn vẫn học được khi thầy là chim thật.
 S Nhóm 80 days: recording là 0, live singer khoảng 15. Cùng tuổi, chỉ khác người dạy.
 S Học được 15 thì khả năng vẫn còn; không học được từ máy là vì cái máy.

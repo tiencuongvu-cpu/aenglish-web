@@ -30,7 +30,7 @@ A Bà không nói gossip vô hại. Bà chỉ tin rằng không ngăn được, 
 B Không ai trong đoạn bàn chuyện đáng hay không đáng.
 C Bà không định đáp lại ai. Bà còn giấu ý nghĩ của mình với các con.
 M So hai nhân vật: tìm câu nói về từng người rồi viết mỗi bên một chữ. Ở đây: mẹ "vô ích", con "có ích". Đáp án phải khớp cả hai bên.
-@p31.5 40f1af
+@p31.5 cd6414
 S Dữ kiện gốc: coral chỉ sống ở nước nông. Vậy mỗi lớp coral trong mũi khoan từng nằm gần mặt nước.
 S Mũi khoan qua khoảng mười bốn trăm meters coral mới tới đá núi lửa. Lớp dưới cùng giờ nằm rất sâu.
 S Chỉ có một cách hiểu: đá chìm dần và coral mọc lên kịp, đúng như Darwin "proposed".

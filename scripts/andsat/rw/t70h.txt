@@ -1,0 +1,246 @@
+#WIC H
+P On the night before the wedding, the bride's mother sits at the kitchen table with a hundred small cards, moving them about like a general. Two uncles who have not spoken since 1994 must not be put together, nor so far apart that either can say he was given the worse place. A cousin has asked not to face the door. To the guests it will look like an arrangement of chairs. To anyone who can read it, it is a ______ of forty years of quarrels.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ map
+- cause || Cách xếp chỗ không gây ra các cuộc cãi nhau; nó có sau chúng.
+- repetition || Bà xếp chỗ để các cuộc cãi nhau KHÔNG lặp lại.
+- settlement || Á quân: bà giữ cho yên một buổi, nhưng hai ông chú vẫn không nói chuyện; không có gì được giải quyết.
+E "To anyone who can read it": nhìn chỗ ngồi là đọc được ai giận ai → như một tấm bản đồ → "map".
+#WIC H
+P Winston Churchill read through the lists of code names that were to be given to attacks in the Second World War, and struck out every one that was comic. The name was of no importance to the enemy, who was never to hear it, and a silly one would have hidden the plan quite as well. But some mother, he wrote, would have to say that her son had been killed in an operation called "Bunnyhug." He was choosing names for the ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ bereaved
+- victorious || Chi tiết được nêu là người con đã chết, không phải người thắng trận.
+- suspicious || Đoạn nói cái tên không có gì quan trọng với kẻ địch hay với việc giữ bí mật.
+- courageous || Á quân: lính thì can đảm, nhưng người phải NÓI cái tên ấy ra là bà mẹ mất con.
+E Người phải sống với cái tên là bà mẹ có con tử trận → ông chọn tên cho những người có người thân đã mất → "bereaved".
+#WIC X
+P Parents whose child has an invisible friend sometimes fear that she cannot tell what is real. Psychologists who study such friends have less fear of it. They ask the child, with a serious face, how tall he is, what he eats, and whether he minds being sat on, and they write down the answers. After ten minutes of this the child may stop, put a hand on the psychologist's arm, and say gently, "You know that he's not really there?" She has begun to worry about the ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ grown-up
+- answers || Em không lo câu trả lời đúng hay sai; em lo vì người hỏi có vẻ tin thật.
+- friend || Á quân: cả cuộc nói chuyện là về người bạn, nhưng em biết rõ bạn ấy không có thật nên không lo cho bạn ấy.
+- time || Mười phút chỉ cho biết câu chuyện kéo dài bao lâu.
+E Em "put a hand on the psychologist's arm, and say gently": em lo cho NGƯỜI LỚN, sợ cô ấy không phân biệt được thật giả → "grown-up".
+K Đoạn lật ngược: cha mẹ lo cho trẻ, rồi trẻ lo cho người lớn. Hỏi: ai là người có vẻ tin vào người bạn vô hình?
+#WIC X
+P Juan Pujol worked for British intelligence while the Germans believed that he was working for them. On the night of the landings in Normandy, in 1944, he was allowed to send them a true report that the ships had sailed. It had been timed to arrive when nothing could be done about it. The Germans, whose radio operator had not answered until the morning, blamed themselves, and for months they believed everything that Pujol told them. Nothing that he ever sent them was more accurate, and nothing was a more successful ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ deception
+- warning || Á quân: trông như lời cảnh báo, nhưng nó được tính để tới quá muộn nên không cảnh báo được ai.
+- confession || Ông không thú nhận điều gì; quân Đức càng tin ông hơn.
+- prediction || Khi bản tin tới thì tàu đã đi; nó không đoán trước việc gì.
+E Tin thật, gửi muộn có chủ ý, làm quân Đức tin mọi điều sau đó → tin thật mà lại là cú LỪA thành công nhất → "deception".
+K Câu cuối đặt "accurate" cạnh một từ trái với điều ta chờ đợi. Đừng hỏi bản tin đúng hay sai; hỏi nó được gửi để LÀM gì.
+#WIC X
+P "You are often more anxious than you let people see," says the fortune teller, and the man across the table is amazed. He tells her about his interview. She looks at his hand, sees a journey, and waits, and he tells her about his sister in Canada. An hour later he assures his wife that the woman had known everything. If someone had kept a record of the conversation, it would have shown that nearly every fact in it had been ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ volunteered
+- predicted || Ngược: bà chỉ nói điều chung chung; chi tiết là do ông kể ra.
+- concealed || Ông khách không giấu điều gì; ngược lại, ông tự kể hết cho bà nghe.
+- flattering || Á quân: thầy bói hay nịnh, nhưng buổi phỏng vấn và người chị ở Canada không phải lời khen.
+E Mỗi lần bà nói mơ hồ rồi "waits", ông lại tự kể → các chi tiết đều do ông tự nói ra → "volunteered".
+K Đếm xem AI nêu mỗi chi tiết: buổi phỏng vấn (ông), người chị (ông). Điều ông kể với vợ thì ngược hẳn.
+#TSP H
+P The following text is from Willa Cather's 1922 novel One of Ours. Claude Wheeler opened his eyes before the sun was up and vigorously shook his younger brother, who lay in the other half of the same bed. "Ralph, Ralph, get awake! Come down and help me wash the car." "What for?" "Why, aren't we going to the circus today?" "Car's all right. Let me alone." The boy turned over and pulled the sheet up to his face, to shut out the light which was beginning to come through the curtainless windows.
+Q Which choice best states the main purpose of the text?
++ To show how much more eager one brother is for the day to begin than the other
+- To suggest that two brothers are too poor to own curtains or a bed for each of them || Giường chung và cửa không rèm chỉ là chi tiết của căn phòng; nhà này có cả ô tô.
+- To explain why a boy does not want to go to the circus with the rest of his family || Ralph chỉ muốn ngủ tiếp và không muốn rửa xe; em không nói gì về rạp xiếc.
+- To criticize a boy for expecting his younger brother to do the work of washing a car || Á quân: Claude có nhờ em, nhưng rủ em cùng làm ("help me"), và người kể không chê ai.
+E Claude dậy trước mặt trời, lay em thật mạnh; Ralph "Let me alone", kéo chăn che mặt → hai anh em trái nhau về sự háo hức.
+#TSP X
+P My grandfather never said goodbye on the telephone. He said what he had called to say, and the line went dead, and my grandmother spent a good part of her life apologizing for it. **In the village where he grew up there had been one telephone, and eleven people stood in line behind you.** When he died I asked for his telephone bills. He had called me every Sunday at six o'clock for sixteen years. Not one of the calls had lasted a minute.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It supplies a fact that lets a habit be understood as something other than rudeness.
+- It shows that the grandfather had disliked using the telephone ever since he was a boy. || Ông gọi cho cháu mỗi Chủ nhật suốt mười sáu năm; không có dấu hiệu nào là ông ghét điện thoại.
+- It gives the excuse that the grandmother used to make to those whom he had offended. || Á quân: bà có xin lỗi hộ, nhưng đoạn không nói bà dùng lý do này; chính người kể đưa nó ra.
+- It contrasts the poverty of the grandfather's childhood with the comfort of his later life. || Chi tiết một chiếc điện thoại là để giải thích thói quen nói nhanh, không để so giàu nghèo.
+E Cúp máy không chào có vẻ thô lỗ; nhưng lớn lên với mười một người đợi sau lưng thì nói nhanh là lịch sự. Các cuộc gọi đều đặn sau đó cho thấy ông quý cháu.
+K Câu in đậm đứng giữa lời xin lỗi của bà và các hóa đơn. Nó đổi cách đọc hành vi ấy, từ vô tâm sang thói quen.
+#CTC X
+P1 Those who explain in public how a magic trick is done believe that they are educating people. They are robbing them. A card that has come back to the top of the pack is a wonder, and wonder lasts exactly as long as ignorance does. Once the sleeve has been turned inside out there is nothing left to look at.
+P2 I once showed a hall full of children how my best card trick is done. I did it slowly, and then again at the proper speed. The first time they had gasped. Now they knew where the card was going and watched my hand for it, and they could not see it go. Nobody made a sound. Then a girl asked how long it had taken me to learn. I told her four years, and the whole hall breathed in.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that wonder "lasts exactly as long as ignorance does"?
++ By describing an audience whose wonder moved from the trick to the skill when they learned the method
+- By describing an audience that remained amazed because it had not understood the explanation it was given || Á quân: bọn trẻ vẫn kinh ngạc, nhưng vì đã HIỂU: "they knew where the card was going".
+- By conceding that the children were less impressed the second time but insisting that they had been educated || Ngược: lần sau cả hội trường nín lặng rồi hít vào vì kinh ngạc.
+- By conceding that a trick is spoiled when it is explained and regretting that the children were ever shown it || Không có lời hối tiếc nào; người kể tự hào về khoảnh khắc ấy.
+E Trẻ biết bí quyết mà vẫn không nhìn kịp, rồi nghe "four years" thì cả hội trường kinh ngạc → biết rồi vẫn kỳ diệu, nhưng kỳ diệu ở tài khéo.
+K Text 1 cho là hết bí mật thì hết điều để xem. Text 2 chỉ ra một thứ khác để xem: bàn tay đã tập bốn năm.
+#CID H
+P When bombs began to fall on London in 1940, the government did not want the stations of the underground railway to be used as shelters. It feared that people who had gone down would refuse to come up again, and that the trains would be unable to run. Notices were put on the walls. Nobody fought with the police. People bought the cheapest ticket that was sold, went down with their blankets, and did not get on a train. Within a few weeks the notices had been taken away and beds were being put in.
+Q According to the text, how did people get around the wishes of the government?
++ They paid to enter the stations as if they meant to travel.
+- They stayed on the trains all night instead of getting off. || Ngược: họ "did not get on a train".
+- They went down in such numbers that the police had to fight them. || Đoạn nói ngược lại: "Nobody fought with the police", và họ xuống ga một cách êm thấm.
+- They took down the notices and put up beds of their own in their place. || Á quân: biển bị gỡ và giường được đặt là việc xảy ra SAU, khi chính quyền đã chịu thua.
+E "Bought the cheapest ticket that was sold, went down with their blankets, and did not get on a train".
+#CID X
+P Since he retired, the detective has read a great many detective novels, and he enjoys them as a fisherman might enjoy a book about mermaids. A button is found, a clock has stopped, and a clever man walks up and down and sees what nobody else has seen. In thirty years he never found a button. What he learned was how long a person can sit in a small room with something that he wants to say. It is about forty minutes. He used to put a cup of tea in front of them, and look out of the window.
+Q Which choice best states the main idea of the text?
++ In the detective's experience, cases were solved less by reasoning than by leaving people time to speak.
+- In the detective's opinion, novels would be better if those who wrote them had known real detectives. || Ông THÍCH các cuốn ấy như người ta thích truyện tiên cá; ông không đòi chúng phải thật.
+- In the detective's experience, people will say anything at all if they are kept long enough in a small room. || Á quân: cũng có căn phòng và thời gian, nhưng đoạn nói họ có điều "he WANTS to say", không phải bị ép nói bừa.
+- In the detective's opinion, the clues that the police overlook are as important as those that they are able to find. || Ông nói mình chưa từng tìm được cái cúc nào, không nói về manh mối bị bỏ sót.
+E Tiểu thuyết: cúc áo, đồng hồ chết, người thông minh suy luận. Đời thật: đợi bốn mươi phút, tách trà, nhìn ra cửa sổ.
+K Chi tiết "look out of the window" cho biết ông không ép. Cái ông biết là người ta vốn đã muốn nói.
+#COT X
+P To find out whether a witness can recognize a thief, the police may show her six people in a row, one of whom they suspect. Psychologist Theo Lindqvist claims that many witnesses do not compare each face with their memory. They compare the six with one another and choose the one that looks most like the thief.
+Q Which finding, if true, would most directly support Lindqvist's claim?
++ When the thief was left out of the row, most of those who would have chosen him chose someone else instead of saying that he was not there.
+- When the thief was left out of the row, most of those who would have chosen him said that they could not see anyone whom they remembered. || Trái hẳn với ý ông: họ có đối chiếu với trí nhớ nên thấy không có ai.
+- When witnesses were shown the six people a second time, most of them chose the same person whom they had chosen on the first occasion. || Á quân: cho thấy họ nhất quán, nhưng so với trí nhớ hay so sáu người với nhau thì đều có thể nhất quán.
+- When witnesses had seen the thief in a good light, they were more likely to choose the right person from the row than those who had seen him in the dark. || Hợp với việc họ dùng trí nhớ, điều ông cho là nhiều người không làm.
+E Nếu so với trí nhớ, thiếu kẻ trộm thì phải nói "không có". Họ vẫn chọn một người → họ chỉ chọn người GIỐNG NHẤT trong số có mặt.
+K Tìm tình huống mà hai cách làm cho kết quả khác nhau: khi kẻ trộm VẮNG MẶT. So với trí nhớ → không ai; so với nhau → vẫn có người giống nhất.
+#COT H
+P "The Canonization" is a poem by John Donne, first printed in 1633, in which the speaker defends his love against those who mock it. A student claims that the speaker thinks a short poem may honor a pair of lovers as well as a great monument could.
+Q Which quotation from "The Canonization" most effectively illustrates the claim?
++ "We'll build in sonnets pretty rooms; / As well a well-wrought urn becomes / The greatest ashes, as half-acre tombs"
+- "For God's sake hold your tongue, and let me love, / Or chide my palsy, or my gout, / My five gray hairs, or ruined fortune flout" || Bảo người chế giễu im đi; không nói gì về thơ hay đài tưởng niệm.
+- "Alas, alas, who's injured by my love? / What merchant's ships have my sighs drowned?" || Nói tình yêu của họ không hại ai.
+- "Call us what you will, we are made such by love; / Call her one, me another fly, / We're tapers too, and at our own cost die" || Nói tình yêu làm họ như con thiêu thân và ngọn nến tự cháy hết, không nói về cách tưởng nhớ.
+E "Sonnets" là bài thơ ngắn, như những căn phòng xinh; chiếc bình nhỏ khéo làm hợp với tro cốt người vĩ đại chẳng kém ngôi mộ nửa mẫu đất.
+#COQ X
+P The newspaper printed a list of the stations at which the most wallets had been stolen in the past year. Central was at the top, and people began to avoid it. An officer who had worked at all three stations said that they were making a mistake. What matters to a passenger, she said, is not how many wallets are stolen at a station but how likely it is that his own will be. By that measure, a passenger was in fact much safer at Central than at Harbor, where ______
+T Wallets stolen in one year
+R Station|Wallets stolen|Passengers
+R Central|600|30 million
+R Harbor|200|2 million
+R Park|90|3 million
+Q Which choice most effectively uses data from the table to complete the statement?
++ 100 wallets were stolen for every million passengers, compared with 20 for every million at Central.
+- there were only 2 million passengers in the whole of the year, compared with the 30 million who used Central in the same time. || Á quân: số khách đúng là cần thiết, nhưng một mình nó chưa cho biết khả năng bị mất ví.
+- 200 wallets were stolen in the course of the year, which was more than twice as many as were stolen at Park in the same time. || So với Park, không so với Central, và vẫn đếm tổng số ví.
+- 400 fewer wallets were stolen in the course of the year than were stolen at Central, which was at the top of the newspaper's list. || Chính là cách đếm của tờ báo, và làm Harbor trông AN TOÀN hơn.
+E Khả năng = số ví ÷ số khách. Harbor: 200/2 triệu = 100 mỗi triệu; Central: 600/30 triệu = 20 mỗi triệu → Central an toàn hơn năm lần.
+K "How likely it is that his own will be" báo phải chia. Bảng cho hai cột, đáp án phải dùng cả hai cột của cả hai ga.
+#INF H
+P A historian was puzzled by the account book of an inn. The innkeeper had not written down the name of a single guest. Instead there were entries such as "Gray mare, two nights" and "Black with white foot, lame, four nights." She wondered at first whether he had simply liked horses better than people. But a bed at the inn cost the same for everyone, and a guest paid for it when he arrived. Oats were paid for at the end, and no two horses eat alike. The book, she concluded, had been kept in order to show ______
+Q Which choice most logically completes the text?
++ what was still owed for feeding each of the animals.
+- which of the guests had been at the inn once before. || Không có tên khách nào thì không biết được ai từng tới.
+- how many beds had been slept in on a given night. || Tiền giường trả ngay khi tới và giá như nhau, nên không cần ghi.
+- what each of the horses would be worth if it was sold. || Á quân: có tả ngựa, nhưng số đêm ("two nights") chỉ có ích cho việc tính thức ăn.
+E Giường: giá như nhau, trả trước → không cần ghi. Yến mạch: trả sau, mỗi con ăn khác nhau → phải ghi theo từng con ngựa.
+#INF X
+P A valley below a dam has a siren, and in the past ten years it has sounded four times. Each time the people climbed the hill in their nightclothes, and each time the dam held. At a meeting, somebody asked why the town could not have a siren that sounded only when it was needed. The engineer said that she could give them one that had never sounded at all. The water does not say beforehand what it is going to do. She can only choose how high it must rise before the siren sounds. If she sets the mark so high that it will never wake them for nothing, it will ______
+Q Which choice most logically completes the text?
++ sooner or later fail to wake them when it should.
+- sound a little earlier than it has done up to now. || Ngược: mốc càng cao thì còi càng kêu muộn.
+- have to be tested at night much more frequently. || Việc thử còi không được nhắc tới; điều kỹ sư bàn là mốc nước làm còi kêu.
+- show them that the dam had never been in danger. || Á quân: còi im không có nghĩa là đập an toàn; đó chính là điều kỹ sư cảnh báo.
+E Nước không báo trước. Mốc cao thì hết báo nhầm, nhưng có lần nước dâng nguy hiểm mà chưa tới mốc thì còi im.
+K Hai loại sai đổi chỗ cho nhau: kêu khi không cần, và im khi cần. Bớt hết loại này thì phải chịu loại kia.
+#BOU H
+P For a few months in 1975, more than a million Americans bought a stone. It was sold in a cardboard box with straw to lie on and holes for air. The booklet that came with ______ how to teach it to sit, to stay, and to play dead, and most of the stones were found to learn the last of these in no time.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ it explained
+- it, explained || Dấu phẩy cắt chủ ngữ "The booklet that came with it" khỏi động từ "explained".
+- it: explained || Trước dấu hai chấm phải là câu đủ, mà ở đây mới có chủ ngữ.
+- it; explained || Dấu chấm phẩy cũng cắt chủ ngữ khỏi động từ.
+E "That came with it" cho biết cuốn sách nào nên không có dấu phẩy; động từ chính "explained" theo ngay sau → không có dấu.
+#BOU H
+P One of the first firms to build bumper cars for fairgrounds sold them as a pleasant way to practice driving. A notice beside the track asked people to keep to the right and not to run into one ______ of which nobody, from the first evening on, took the least notice. The firm was sensible. It changed the sign and put more rubber on the cars.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ another, a request
+- another; a request || Sau dấu chấm phẩy phải là câu đủ, mà "a request of which nobody... took the least notice" chỉ là một cụm danh từ.
+- another a request || Thiếu dấu phẩy trước cụm danh từ nói thêm về lời yêu cầu.
+- another. A request || "A request of which nobody... took the least notice" đứng riêng không phải câu đủ.
+E "A request of which nobody... took the least notice" là cụm danh từ gọi lại tên việc vừa kể → nối vào câu bằng dấu phẩy.
+#BOU X
+P What the soldiers who had climbed out of their trenches on Christmas Day in 1914 remembered best, when they were old and were asked about it by ______ not the singing or the football. It was how quiet it had been. They had not known, until the guns stopped, that there were birds.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ schoolchildren, was
+- schoolchildren was || Mệnh đề chen "when they were old..." mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
+- schoolchildren; was || Dấu chấm phẩy cắt chủ ngữ ("What the soldiers... remembered best") khỏi động từ "was".
+- schoolchildren, it was || Á quân: phần chen được đóng đúng, nhưng chủ ngữ là cả mệnh đề "What...", nên "it" là chủ ngữ thừa.
+E Bỏ phần chen: "What the soldiers... remembered best was not the singing". Phần chen "when they were old and were asked about it by schoolchildren" có phẩy ở cả hai đầu.
+K Tìm động từ chính trước: "What... remembered best ___ was". Mọi thứ giữa "best" và "was" là phần chen; đếm dấu phẩy ở hai đầu.
+#BOU X
+P Our team for the quiz at the library has three members: my sister, who knows the kings of France; her husband, who knows the rivers of ______ who knows nothing whatever, has never read a book to the end, and is nevertheless asked to guess whenever the other two disagree.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ Asia; and our neighbor,
+- Asia, and our neighbor, || Các món đã có dấu phẩy bên trong và món đầu đã ngăn bằng chấm phẩy, nên món cuối cũng phải ngăn bằng chấm phẩy.
+- Asia; and our neighbor || Á quân: chấm phẩy đúng, nhưng thiếu dấu phẩy trước "who", trong khi hai món kia đều có.
+- Asia; and, our neighbor, || Dấu phẩy sau "and" tách nó khỏi "our neighbor" một cách vô cớ.
+E Danh sách ba món có dấu phẩy bên trong → ngăn bằng chấm phẩy: "my sister, who...; her husband, who...; and our neighbor, who...".
+K Ba món phải cùng khuôn: người + dấu phẩy + who. Kiểm cả hai dấu: chấm phẩy trước "and" VÀ dấu phẩy trước "who".
+#FSS H
+P The thieves had planned for everything but the traffic, and the police came upon their car within the hour, standing empty beside a bakery with its doors open. Among the things that they had left behind on the back seat ______ a wedding cake, three stories high, from which somebody had cut two slices with what appeared to be a screwdriver.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ was
+- were || Chủ ngữ đứng sau động từ: "a wedding cake" (số ít), không phải "the things" hay "slices".
+- being || Câu sẽ không có động từ chính được chia.
+- have been || Số nhiều, và hiện tại hoàn thành không hợp với "came", "had cut".
+E Đảo ngữ: "a wedding cake was among the things..." → số ít, quá khứ → "was".
+#FSS X
+P At four in the morning the museum guard sat down for five minutes on a chair outside the room with the paintings, and took off one shoe. That was all he would admit to. Had he only raised his eyes to the glass of the door in front of him, he told the police again and again, he ______ two men carrying a ladder across the courtyard behind his back.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ would have seen
+- had seen || Á quân: lặp lại "had", nhưng vế chính của câu điều kiện không có thật cần "would have".
+- will have seen || "Will have" nói về tương lai; việc này đã không xảy ra trong quá khứ.
+- has seen || Ông đã KHÔNG thấy; đây là điều giả định, không phải việc có thật.
+E "Had he only raised his eyes" = "If he had only raised his eyes": điều kiện trái với sự thật trong quá khứ → vế chính "would have seen".
+K Câu không có chữ "if"; dấu hiệu là "Had" đứng trước chủ ngữ. Đó là cách viết khác của câu điều kiện loại ba.
+#FSS H
+P Airplanes dropped paper as well as bombs, and each side was sure that a few well-chosen words would persuade the other to go home. Pushed out through a hatch at night and scattered by the wind over three counties, ______ Farmers who came upon them in the morning were glad to have them, since there was a shortage of paper in which to wrap butter.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ most of the leaflets were never read.
+- few people ever read any of the leaflets. || Cụm "Pushed out through a hatch" khi ấy tả "people".
+- the wind carried most of them to the wrong side. || Cụm mở đầu khi ấy tả "the wind", mà chính gió đã làm chúng bay tán loạn.
+- it was seldom that anyone read one of the leaflets. || "It" chỉ là chủ ngữ giả, không phải thứ được thả xuống.
+E "Pushed out... and scattered by the wind" phải tả những tờ giấy → "most of the leaflets"; "them" ở câu sau cũng chỉ vào đó.
+#TRA H
+P A letter written in lemon juice cannot be read until the paper is held near a lamp, when the words turn brown. By 1915 this was known to every schoolchild in Europe and, one would suppose, to every policeman. ______ spies were sent to England in that year with a pen and a lemon, and more than one was arrested with both of them in his pocket.
+Q Which choice completes the text with the most logical transition?
++ Nevertheless,
+- Consequently, || Ngược: mẹo ai cũng biết thì đáng lẽ KHÔNG nên dùng nữa.
+- In other words, || Câu sau kể một việc trái với điều ta chờ đợi, không nói lại câu trước.
+- By the same token, || Câu sau không rút ra từ cùng một lý lẽ; nó đi ngược lý lẽ ấy.
+E Ai cũng biết mẹo nước chanh; vậy mà điệp viên vẫn dùng → "Nevertheless".
+#TRA X
+P Nobody at the wedding looked at a clock during the best man's speech. ______ he read it from a set of cards, dropped them, went on in the wrong order, and called the bride by her sister's name. But he had taught the groom to swim, in a cold river, when they were both nine years old, and when he came to that part he put the cards away.
+Q Which choice completes the text with the most logical transition?
++ True,
+- As a result, || Việc đọc lộn thẻ không phải kết quả của việc không ai nhìn đồng hồ.
+- For example, || Các lỗi này không phải ví dụ cho việc khách chăm chú nghe; chúng trái với nó.
+- In the end, || Á quân: bài nói kết thúc hay thật, nhưng phần kể ngay sau chỗ trống là các LỖI, và phần hay tới sau "But".
+E Khách mê nghe. "Đúng là" anh mắc đủ thứ lỗi; "But" phần về con sông thì hay → "True, ... But ...".
+K Đọc tới chữ "But" rồi mới chọn. Khuôn "True... But..." nhường một điểm trước khi khẳng định lại; chỗ trống mở phần nhường.
+#TRA H
+P A shop that was losing a great deal to thieves stood a policeman made of cardboard beside the door. In the first month, it lost only half as much as before. By the third, it was losing as much as ever, for it had been noticed that he never moved. The owner could not decide whether to throw him away or to paint him a new face. ______ he was spared the decision. On a Monday in the fourth month, the policeman was found to have been stolen.
+Q Which choice completes the text with the most logical transition?
++ As it turned out,
+- In that case, || Không có trường hợp giả định nào được nêu để câu sau rút ra hệ quả.
+- To that end, || Á quân: ông chủ đúng là đang muốn quyết định, nhưng vụ trộm không phải việc ông làm để đạt điều ấy.
+- By comparison, || Câu sau kể kết cục, không so hai thứ với nhau.
+E Ông còn đang phân vân thì sự việc tự ngã ngũ theo cách không ngờ → "As it turned out" (hóa ra là).
+#SYN H
+N In the United States, a child who has lost a tooth puts it under the pillow for the tooth fairy.
+N The tooth fairy takes it in the night and leaves some money.
+N In Spain, a tooth that is put under the pillow is taken in the night by a mouse named Pérez.
+N A story about Pérez was written in 1894 for the king of Spain, who was eight years old.
+N Pérez leaves a small gift.
+N In some countries of Asia, children throw a lost tooth onto the roof.
+Q The student wants to emphasize a similarity between the tooth fairy and Pérez. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Both the tooth fairy and Pérez come in the night for a tooth under a pillow and leave something in its place.
+- Whereas a child in the United States expects a visit from a fairy, a child in Spain expects one from a mouse, whose name is Pérez. || "Whereas" nêu điểm KHÁC nhau giữa hai nước, trong khi mục tiêu hỏi điểm giống.
+- A story about Pérez, the mouse who leaves a small gift in return for a tooth, was written for a king of Spain who was eight years old at the time. || Chỉ nói về Pérez và ông vua nhỏ, không nhắc tới tiên răng nên không có điểm giống nào.
+- Children in many countries do something special with a lost tooth: in some it is put under the pillow, and in others it is thrown onto the roof. || Á quân: nói điểm chung của trẻ em các nước, không so tiên răng với Pérez.
+E "Similarity" cần cả hai và điểm chung: lấy răng dưới gối, để lại quà.
+#SYN X
+N In 2018 a town put cameras in its shopping streets.
+N Thefts reported to the police rose from 200 in 2017 to 260 in 2019.
+N Before 2018 many shopkeepers had not reported thefts, since they had no proof, such as a picture of the thief.
+N Each shopkeeper counts his goods once a year.
+N The value of the goods found to be missing fell by a quarter between 2017 and 2019.
+N A member of the town council said that the cameras had led to more stealing.
+Q The student wants to argue against the council member's statement. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Shopkeepers with proof from the cameras reported more of the thefts, but what was stolen had in fact declined, for the value of missing goods fell by a quarter.
+- After the cameras were put in, the number of thefts that were reported to the police rose from 200 to 260, although the cameras had been meant to make the streets safer. || Nhắc lại đúng con số mà thành viên hội đồng dựa vào.
+- Before the cameras were put in, many shopkeepers had not reported thefts to the police, because they had had no proof of them, and so the true number in 2017 is not known. || Á quân: làm con số 200 đáng ngờ, nhưng chưa cho thấy trộm cắp KHÔNG tăng.
+- Each of the shopkeepers in the town counts his goods once a year, and the number of thefts that they reported to the police was higher in 2019 than it had been two years earlier. || Kể cách kiểm hàng mà không nêu kết quả, rồi nhắc lại con số bất lợi.
+E Cần hai phần: vì sao số BÁO tăng (có bằng chứng nên chịu báo) và số MẤT thật ra sao (hàng thiếu giảm một phần tư).
+K Phân biệt "thefts reported" với "thefts". Chỉ việc kiểm hàng hằng năm mới đo được cái thứ hai.

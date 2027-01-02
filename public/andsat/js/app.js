@@ -315,8 +315,23 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') addEventList
 E.load(); const S = root.Sync, SK_SITE = 'andsat.site', here = () => location.hash.slice(1) || 'home';
 let up = false, touched = false; const room = () => !$('#exam').hidden || !!pr || $('#dlg').open;
 ['pointerdown', 'keydown', 'input'].forEach(t => addEventListener(t, () => { touched = true; }, { capture: true, passive: true })); addEventListener('hashchange', () => { touched = false; });
+/* ---------- a newer version ----------
+   A slow network opens the saved copy of the site (sw.js), and a tab can stay open for days. So the page compares its own files with the
+   server's index.html. Newer: an untouched page reloads at once, otherwise at the next change of page or with the button; never during a test, a video or a dialog. */
+let newer = '', asked = 0; const VS = 'andsat.ver', files = h => [...h.matchAll(/(?:src|href)="((?:js|css|vendor)\/[^"]+\?v=\w+)"/g)].map(m => m[1]).sort().join();
+const MINE = files([...document.querySelectorAll('script[src],link[rel=stylesheet]')].map(x => `src="${x.getAttribute('src') || x.getAttribute('href')}"`).join());
+const busy = () => room() || M.inert || !!document.querySelector('dialog[open],.fv');
+/* each version is tried once by itself, so a server that answers now old, now new can never make the page reload in circles */
+const turn = () => { if (!newer || busy()) return; try { const t = sessionStorage.getItem(VS) || ''; if (t.includes(newer)) return; sessionStorage.setItem(VS, (t + ' ' + newer).slice(-400)); } catch (e) { return; } location.reload(); };
+const tell = () => { if ($('#moi')) return; document.body.insertAdjacentHTML('beforeend', '<div id="moi" class="noprint" role="status"><span>ADSAT vừa có bản mới</span><button class="btn y s" type="button">Cập nhật</button></div>'); $('#moi button').onclick = () => { E.save(); location.reload(); }; };
+const look = async gap => { if (document.hidden || newer || !MINE || Date.now() - asked < gap) return; asked = Date.now(); try { const r = await fetch('index.html?ktra=' + asked, { cache: 'no-store' }), v = r.ok ? files(await r.text()) : ''; if (!v || v === MINE) return; let n = 7; for (const c of v) n = (n * 31 + c.charCodeAt(0)) >>> 0; newer = n.toString(36); if (!touched) turn(); tell(); } catch (e) { /* no internet, or the site is being updated: asked again later */ } };
+if (location.protocol !== 'file:') { look(0); document.addEventListener('visibilitychange', () => look(60000)); addEventListener('online', () => look(60000)); setInterval(look, 600000, 590000); }
+addEventListener('hashchange', () => { if (!/^(ket-qua|kq-|video-|giao-(?!vien))/.test(here())) turn(); });
+if ('serviceWorker' in navigator) { navigator.serviceWorker.addEventListener('message', e => { if (e.data === 'adsat-who' && e.ports[0]) e.ports[0].postMessage(1); }); navigator.serviceWorker.startMessages(); }
+/* opened again by sw.js (?moi=1): a test that was on screen a moment ago comes back by itself */
+const BACK = /[?&]moi=/.test(location.search); if (BACK) history.replaceState(null, '', location.pathname + location.hash);
 const fixCur = () => { if (!room() && E.D.cur && !E.D.cur.mods.every(m => m.qs.every(id => E.get(id)))) E.D.cur = null; };
-const show = () => { up = true; fixCur(); newsBar(); $('#acc').outerHTML = S.button(); draw(); if (!E.ok) App.toast('Trình duyệt đang chặn lưu dữ liệu, tiến độ sẽ không được giữ.'); };
+const show = () => { up = true; fixCur(); newsBar(); $('#acc').outerHTML = S.button(); draw(); if (BACK && E.D.cur && Date.now() - E.D.ct < 45000) Q.open(E.D.cur); if (!E.ok) App.toast('Trình duyệt đang chặn lưu dữ liệu, tiến độ sẽ không được giữ.'); };
 const again = re => { if (!up || room()) return; if (!touched && re.test(here())) { const y = scrollY; draw(); App.top(y); } else badge(); };
 const live = v => { Object.values(v.price || {}).forEach(p => { if (p && p.until && p.until < E.day()) Object.assign(p, { now: p.list, pct: 0, offer: '', until: '' }); }); return v; };
 try { SITE = live(JSON.parse(localStorage.getItem(SK_SITE) || '{}') || {}); } catch (e) { SITE = {}; }

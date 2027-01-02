@@ -36,6 +36,7 @@ export default function ClassFrame({ c, tab, children }: { c: Loaded; tab: "" | 
               <p className="flex flex-wrap gap-2"><span className={`badge ${c.course === "S16" ? "bg-ink text-white" : "bg-butter-300"}`}>{DSAT_COURSES[c.course]}</span><span className="badge bg-sky-100">{c.role === "marking" ? "Bạn là trợ giảng" : c.admin && c.cls.teacher_id !== c.user.id ? "Bạn là quản trị" : "Bạn là giáo viên chính"}</span></p>
               <h1 className="h1 mt-2">{c.cls.name}</h1>
               {c.cls.description && <p className="mt-1 text-mute">{c.cls.description}</p>}
+              <p className="mt-2 text-sm"><Link href={`/andsat/bat-dau/${c.cls.id}`} className="font-bold text-brand-700 underline">Trang giới thiệu khóa học cho học sinh</Link></p>
               {c.cls.course !== c.course && <p className="mt-2 rounded-2xl bg-butter-100 px-3 py-2 text-sm">Đang chờ quản trị xác nhận khóa. Bạn vẫn giao bài được bình thường.</p>}
             </div>
             <div className="rounded-2xl border-2 border-ink bg-butter-100 px-5 py-3"><p className="text-sm">Mã vào lớp</p><p className="font-mono text-2xl font-bold tracking-widest">{c.cls.join_code}</p></div>

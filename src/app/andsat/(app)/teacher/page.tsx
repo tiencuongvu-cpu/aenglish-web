@@ -4,8 +4,10 @@ import AdsatHeader from "@/components/andsat/AdsatHeader";
 import NewClassForm from "@/components/andsat/NewClassForm";
 import { ResultTable } from "@/components/andsat/bits";
 import Desk, { type DeskTab } from "@/components/andsat/Desk";
+import Month from "@/components/andsat/Month";
 import TodayLessons from "@/components/andsat/TodayLessons";
-import { myClasses, lastVi, latestScore, membersOf, errorsOf, progressOf, resultsOf, week, daysAgo, dayStart, lessonsOf, plusDays, today, untaken, vnDate } from "@/lib/andsat/data";
+import { myClasses, dayVi, hourVi, lastVi, latestScore, membersOf, errorsOf, progressOf, resultsOf, week, daysAgo, dayStart, lessonsOf, plusDays, today, untaken, vnDate } from "@/lib/andsat/data";
+import { agenda } from "@/lib/andsat/agenda";
 import { summary } from "@/lib/andsat/summary";
 import { skillName } from "@/lib/andsat/engine";
 import { boardData } from "@/lib/andsat/board-data";
@@ -14,6 +16,7 @@ import { toGrade } from "@/lib/andsat/hand-in";
 import { requireAdsat } from "@/lib/andsat/site";
 import { DSAT_COURSES } from "@/lib/class-course";
 
+const NONE = Promise.resolve({ data: [] as never[] });
 export const metadata = { title: "Lớp của tôi" };
 
 export default async function TeacherHome() {
@@ -26,7 +29,10 @@ export default async function TeacherHome() {
     const [{ map }, results, errs] = await Promise.all([progressOf(supabase, ids), resultsOf(supabase, ids, 600), errorsOf(supabase, ids)]);
     return { members, ids, map, results, errs };
   });
-  const [{ members, ids, map, results, errs }, lessons, toMark, own, asks] = await Promise.all([people, lessonsOf(supabase, cids, dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, cids), toGrade(supabase, cids), askThreads(supabase)]);
+  const [{ members, ids, map, results, errs }, lessons, toMark, own, asks, { data: se }, { data: due }] = await Promise.all([people, lessonsOf(supabase, cids, dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, cids), toGrade(supabase, cids), askThreads(supabase),
+    cids.length ? supabase.from("class_sessions").select("id, class_id, starts_at, minutes, topic").in("class_id", cids).gte("starts_at", dayStart(plusDays(today(), -62))).order("starts_at").limit(1000) : NONE,
+    cids.length ? supabase.from("assignments").select("id, class_id, title, due_at, ielts_item").in("class_id", cids).eq("ielts_kind", "dsat").gte("due_at", dayStart(plusDays(today(), -31))).limit(1000) : NONE,
+  ]);
   const asked = asks.filter((t) => t.open && ids.includes(t.student)).length;
   const grade = own.reduce((a, x) => a + x.n, 0);
   const cname = new Map(list.map((c) => [c.id, c.name]));
@@ -35,6 +41,8 @@ export default async function TeacherHome() {
   const late = [...names].map(([id, name]) => ({ id, name, due: map.get(id)?.stats.due ?? 0 })).filter((x) => x.due >= 10).sort((a, b) => b.due - a.due).slice(0, 5);
   const S = summary(ids, map, results);
   const bd = boardData({ people: [...names].map(([id, name]) => ({ id, name, stats: map.get(id)?.stats, err: errs.get(id), classIds: members.filter((m) => m.id === id).map((m) => m.class_id) })), results, classes: list.map((c) => ({ id: c.id, name: c.name })) });
+  const cal = agenda(list, se ?? [], due ?? [], { student: false }), bare = new Set(list.filter((c) => !(se ?? []).some((x) => x.class_id === c.id && Date.parse(x.starts_at) > Date.now())).map((c) => c.id));
+  const soon = lessons.find((l) => Date.parse(l.starts_at) + l.minutes * 60_000 > Date.now());
   const wait = grade + asked + toMark.length, now = lessons.filter((l) => vnDate(l.starts_at) === today()).length;
   const tabs: DeskTab[] = [
     { id: "hom-nay", label: "Hôm nay", value: now ? `${now} buổi dạy` : wait || "Trống lịch", note: wait ? `${[asked ? `${asked} câu học sinh hỏi` : "", grade ? `${grade} bài chờ chấm` : "", toMark.length ? `${toMark.length} buổi chưa điểm danh` : ""].filter(Boolean).join(", ")}` : "không có việc chờ", alert: wait > 0, body: (
@@ -47,6 +55,7 @@ export default async function TeacherHome() {
         <section className="dcd"><h2>Nên hỏi thăm</h2>{quiet.length || late.length ? <div className="space-y-5">{quiet.length > 0 && <div><h3 className="font-bold">Chưa học từ 3 ngày trở lên</h3><ul className="mt-2 divide-y divide-line">{quiet.map(([id, name]) => <li key={id} className="flex justify-between gap-3 py-2 text-sm"><Link href={`/andsat/teacher/students/${id}`} className="font-bold hover:underline">{name}</Link><span className="text-mute">{lastVi(week(map.get(id)?.stats).last)}</span></li>)}</ul></div>} {late.length > 0 && <div><h3 className="font-bold">Sổ lỗi dồn lại</h3><ul className="mt-2 divide-y divide-line">{late.map((x) => <li key={x.id} className="flex justify-between gap-3 py-2 text-sm"><Link href={`/andsat/teacher/students/${x.id}`} className="font-bold hover:underline">{x.name}</Link><span className="text-mute">{x.due} câu tới hạn</span></li>)}</ul></div>}</div> : <p className="text-mute">Mọi em đều học đều và sổ lỗi không dồn.</p>}</section>
       </div>
     ) },
+    { id: "lich", label: "Lịch dạy", value: soon ? (vnDate(soon.starts_at) === today() ? hourVi(soon.starts_at) : dayVi(soon.starts_at)) : "–", note: soon ? `buổi tới, ${cname.get(soon.class_id)}` : bare.size ? "xếp lịch trong trang lớp" : "7 ngày tới không có buổi", body: <Month today={today()} events={cal.events} days={cal.days} off={cal.off} plan="Học sinh tự học" /> },
     { id: "lop", label: "Lớp", value: list.length, note: `${ids.length} học sinh`, body: (
       <div className="dgr" style={{ "--n": 5 } as React.CSSProperties}>
         <div className="w3 grid content-start gap-3 overflow-auto md:grid-cols-2">
@@ -55,13 +64,14 @@ export default async function TeacherHome() {
               const active = mine.filter((m) => week(map.get(m.id)?.stats).n > 0).length;
               const scores = mine.map((m) => latestScore(results.filter((r) => r.user_id === m.id))?.total).filter((x): x is number => !!x);
               return (
-                <Link key={c.id} href={`/andsat/teacher/classes/${c.id}`} className="card block transition hover:-translate-y-0.5 hover:border-ink">
+                <div key={c.id} className="card relative transition hover:-translate-y-0.5 hover:border-ink">
                   <span className={`badge ${c.course === "S16" ? "bg-ink text-white" : "bg-butter-300"}`}>{DSAT_COURSES[c.course]}</span> <span className="badge bg-sky-100">{assists(c.id) ? "Trợ giảng" : "Giáo viên chính"}</span>
-                  <h2 className="mt-2 font-display text-2xl font-bold">{c.name}</h2>
+                  <h2 className="mt-2 font-display text-2xl font-bold"><Link href={`/andsat/teacher/classes/${c.id}`} className="after:absolute after:inset-0">{c.name}</Link></h2>
                   {c.description && <p className="mt-1 text-sm text-mute">{c.description}</p>}
                   <p className="mt-3 text-sm">{mine.length} học sinh, {active} em có học trong 7 ngày qua{scores.length ? `, điểm trung bình ${Math.round(scores.reduce((a, b) => a + b, 0) / scores.length / 10) * 10}` : ""}</p>
                   <p className="mt-1 text-sm text-mute">Mã lớp <b className="font-mono tracking-widest text-ink">{c.join_code}</b>{c.confirmed ? "" : ". Đang chờ quản trị xác nhận khóa"}</p>
-                </Link>
+                  {bare.has(c.id) && !assists(c.id) && <p className="mt-2"><Link href={`/andsat/teacher/classes/${c.id}/lich`} className="relative z-1 text-sm font-bold text-brand-700 underline">Xếp lịch cả khóa</Link></p>}
+                </div>
               );
             })}
         </div>

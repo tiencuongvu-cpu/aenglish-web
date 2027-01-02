@@ -4,14 +4,16 @@ import { courseKey, courseProgress, progOf } from "@/lib/andsat/course";
 import { sayQuiet, sayWhere, whereIs } from "@/lib/andsat/course-say";
 import { joinDsat } from "@/app/andsat/actions";
 import { saveParents } from "@/app/andsat/ops";
-import { lessonState } from "@/lib/online-class";
+import Month from "@/components/andsat/Month";
+import Soon from "@/components/andsat/Soon";
+import { agenda } from "@/lib/andsat/agenda";
 import { loadParentState } from "@/lib/parent-details";
 import AdsatHeader from "@/components/andsat/AdsatHeader";
 import VForm from "@/components/andsat/VForm";
 import { NeedsUpdate, questionLine, ResultTable } from "@/components/andsat/bits";
 import Desk, { type DeskTab } from "@/components/andsat/Desk";
 import { boardData } from "@/lib/andsat/board-data";
-import { dayVi, dsatClasses, latestScore, resultsOf, timeVi, today, week } from "@/lib/andsat/data";
+import { dayVi, dsatClasses, hourVi, latestScore, resultsOf, timeVi, today, week } from "@/lib/andsat/data";
 import { Content, type Progress, type Stats } from "@/lib/andsat/engine";
 import { A, requireAdsat } from "@/lib/andsat/site";
 import { DSAT_COURSES } from "@/lib/class-course";
@@ -23,6 +25,7 @@ import { dmy, owed, vndVi } from "@/lib/fees";
 import { badges } from "@/lib/andsat/awards";
 import { loadFees } from "@/lib/fees-data";
 import { loadPoints } from "@/lib/points-data";
+import { courseShort, startSteps } from "@/lib/andsat/start";
 
 export const metadata = { title: "Trang của tôi" };
 const NOTE: Record<string, string> = { praise: "Lời khen", advice: "Lời khuyên", reminder: "Nhắc" };
@@ -80,6 +83,8 @@ export default async function StudentHome() {
   const wks = c0 && { kit: courseKit(c0.course, false), now: weekNow(c0.course, mineS, mineT, Math.max(0, (me0.w ?? []).findLastIndex((x) => x.length > 0))), data: weekData(c0.course, mineT, mineS, studentView(new Map((subs ?? []).map((s) => [s.assignment_id as string, s]))), me0.w) };
   const wk = wks?.kit[wks.now], held = wks ? lessonsByWeek(c0.course, mineS)[wks.now].length : 0;
   const goal = st.plan?.goal, log = Object.values(data?.err ?? {}), openN = log.filter((e) => !e.done).length, good = Object.values(st.sk ?? {}).filter((x) => x[0] >= 3).length;
+  // The class calendar: lessons, deadlines and what to study each day in between.
+  const cal = agenda(classes, se, (tasks ?? []) as T[], { student: true, done, steps: (c) => steps[courseKey(c)]?.w ?? [] }), now0 = today(), due1 = next ? todo.filter((t) => t.due_at && Date.parse(t.due_at) <= Date.parse(next.starts_at)).length : 0;
   const bd = boardData({ me: true, people: [{ id: user.id, name: profile.full_name, stats: st, err: data?.err }], results });
   // Without a class nobody sets work, so the page itself leads: diagnostic, the advised path, a first mock test.
   const last = results.find((r) => r.kind === "diag" || r.total), tip = last ? Content.advise({ kind: last.kind, ok: last.correct, n: last.questions, total: last.total }) : null;
@@ -90,6 +95,8 @@ export default async function StudentHome() {
     { ok: mock, t: "Thi thử lần đầu", d: "2 giờ 14 phút, hai module thích ứng như thi thật. Biết điểm ước lượng trên 1600.", href: "thi-thu", b: "Mở phòng thi" },
   ];
   const active = profile.status === "active";
+  // Each class has its introduction waiting; the card stays until the first steps are done.
+  const starts = classes.map((c) => { const L = ((tasks ?? []) as T[]).filter((t) => t.class_id === c.id); return { c, left: startSteps({ course: c.course, parentNeeded: parent.state.required, tested: !!last, goal: goal ?? undefined, worked: L.some((t) => done.has(t.id)) }).filter((x) => !x.ok) }; }).filter((x) => x.left.length);
   const first = way.some((x) => !x.ok), now = way.findIndex((x) => !x.ok), fresh = !last && !todo.length && !due;
   const todoN = todo.length + (due ? 1 : 0) + (wk && active ? 1 : 0) + (first || fresh ? 1 : 0), msgs = (notes ?? []).length + (com ?? []).length;
   const tabs: DeskTab[] = [
@@ -137,9 +144,10 @@ export default async function StudentHome() {
     { id: "ky-nang", label: "Kỹ năng", value: `${good}/30`, note: "khá hoặc vững", view: "skill" },
     { id: "so-loi", label: "Sổ lỗi", value: openN, note: due ? `${due} câu tới hạn hôm nay` : "câu đang sửa", alert: due > 0, view: "err" },
     { id: "giao-trinh", label: wks ? "Tiến độ tuần" : "Giáo trình", value: at0.end ? "Xong" : `Tuần ${at0.at + 1}/${r0.weeks.length}`, note: at0.stopped ? sayQuiet(me0) : at0.started && !at0.end ? `còn ${at0.left} việc` : sayWhere(me0, r0.weeks).toLowerCase(), alert: at0.stopped, body: <CourseMap courses={road} me /> },
-    { id: "lop", label: "Lớp của tôi", value: next ? dayVi(next.starts_at) : classes.length || "–", note: bills.length ? "có học phí cần đóng" : next ? "buổi học tới" : classes.length ? "lớp đang học" : "học cùng thầy cô", alert: bills.length > 0, body: (
+    ...(cal.events.some((e) => e.kind === "hoc") ? [{ id: "lich", label: "Lịch học", value: next ? dayVi(next.starts_at) : "Xong", note: next ? `buổi tới, ${hourVi(next.starts_at)}` : "hết buổi học", body: <Month today={now0} events={cal.events} days={cal.days} off={cal.off} /> }] : []),
+    { id: "lop", label: "Lớp của tôi", value: classes.length || "–", note: bills.length ? "có học phí cần đóng" : classes.length ? "lớp đang học" : "học cùng thầy cô", alert: bills.length > 0, body: (
       <div className="dgr" style={{ "--n": 2 } as React.CSSProperties}>
-        <section className="dcd"><h2>Lớp của tôi</h2><div className="space-y-4">{!classes.length && <div><p>Học cùng lớp, bạn có bài của từng tuần theo khóa, thầy cô dạy, giao bài, chấm và nhận xét từng lỗi.</p><p className="mt-3"><Link href="/andsat/dang-ky" className="btn">Đăng ký học cùng lớp</Link></p></div>}{classes.map((c) => <div key={c.id}><p className="font-bold">{c.name}</p><p className="text-sm text-mute">{DSAT_COURSES[c.course]}. <Link href={`/andsat/lop/${c.id}`} className="font-bold text-brand-700 underline">Chương trình, buổi học, tài liệu, bài đã giao</Link></p></div>)}
+        <section className="dcd"><h2>Lớp của tôi</h2><div className="space-y-4">{!classes.length && <div><p>Học cùng lớp, bạn có bài của từng tuần theo khóa, thầy cô dạy, giao bài, chấm và nhận xét từng lỗi.</p><p className="mt-3"><Link href="/andsat/dang-ky" className="btn">Đăng ký học cùng lớp</Link></p></div>}{classes.map((c) => <div key={c.id}><p className="font-bold">{c.name}</p><p className="text-sm text-mute">{DSAT_COURSES[c.course]}. <Link href={`/andsat/lop/${c.id}`} className="font-bold text-brand-700 underline">Chương trình, buổi học, tài liệu, bài đã giao</Link>. <Link href={`/andsat/bat-dau/${c.id}`} className="font-bold text-brand-700 underline">Giới thiệu và cách học</Link>{se.some((x) => x.class_id === c.id) && <>. <a href={`/andsat/lich.ics?lop=${c.id}`} className="font-bold text-brand-700 underline">Thêm vào lịch điện thoại</a></>}</p></div>)}
               {next && <p className="rounded-xl bg-lilac-100 px-3 py-2 text-sm"><b>Buổi học tới:</b> {timeVi(next.starts_at)}, {next.minutes} phút{next.topic ? `. ${next.topic}` : ""}. <Link href={`/andsat/buoi-hoc/${next.id}`} className="font-bold underline">Vào trang buổi học</Link></p>}
               {att.length > 0 && <p className="text-sm">Đã đi học {came}/{att.length} buổi.</p>}
               {bills.map((b) => <p key={b.id} className="rounded-xl bg-tang-100 px-3 py-2 text-sm"><b>Học phí {b.period}:</b> còn {vndVi(owed(b, feeData.payments))}{b.due_date ? `, hạn ${dmy(b.due_date)}` : ""}</p>)}
@@ -157,11 +165,17 @@ export default async function StudentHome() {
     <>
       <AdsatHeader name={profile.full_name} role="student" />
       <main>
-        {(error || profile.status === "pending" || (next && lessonState(next) === "open")) && <div className="mx-auto max-w-[1560px] space-y-3 px-4 pt-4 lg:px-6">
+        <div className="mx-auto max-w-[1560px] space-y-3 px-4 pt-4 empty:hidden lg:px-6">
           {error && <NeedsUpdate />}
           {profile.status === "pending" && <p className="rounded-2xl bg-butter-100 p-4">Tài khoản đang chờ duyệt. Duyệt xong, bạn nhận được email và mọi phần học mở ngay. Trong lúc chờ, bạn xem được chương trình của hai khóa.</p>}
-          {next && lessonState(next) === "open" && <section className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border-2 border-ink bg-lime-100 p-5"><p><b className="block text-lg">Lớp đang mở</b>{next.topic || timeVi(next.starts_at)}</p><Link href={`/andsat/buoi-hoc/${next.id}`} className="btn btn-accent btn-lg">Vào buổi học</Link></section>}
-        </div>}
+          {active && starts.length > 0 && (
+            <section aria-label="Bắt đầu khóa học" className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 rounded-2xl border-2 border-ink bg-brand-50 px-4 py-3">
+              <p className="min-w-0 flex-1 basis-72 text-[15px]"><b>Bắt đầu khóa học.</b> Chương trình, cách học và cách dùng tài khoản. Bước tiếp theo: {starts[0].left[0].t.toLowerCase()}.</p>
+              <p className="flex flex-wrap gap-2">{starts.map(({ c }) => <Link key={c.id} href={`/andsat/bat-dau/${c.id}`} className="btn-soft">{starts.length > 1 ? courseShort(c.course) : "Mở hướng dẫn"}</Link>)}</p>
+            </section>
+          )}
+          <Soon next={next} today={now0} day={cal.days.find((d) => d.date === now0)} open={due1} />
+        </div>
         <Desk title={`Chào ${profile.full_name.split(" ").at(-1)}`} sub={sc && goal && sc.total < goal ? `Còn ${goal - sc.total} điểm tới mục tiêu ${goal}.` : "Bấm một ô để mở báo cáo của mục đó."} actions={<><a href={A("luyen")} className="btn">Luyện tập</a><a href={A("thi-thu")} className="btn-soft">Thi thử</a></>} tabs={tabs} data={bd} />
       </main>
     </>

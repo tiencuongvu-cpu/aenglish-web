@@ -26,8 +26,8 @@ export default async function AdminHome() {
     msgs(true), msgs(false), schoolReport(supabase), getAdsat(),
   ]);
   const cids = classes.map((c) => c.id);
-  const [members, lessons, toMark, fee] = await Promise.all([membersOf(supabase, cids), lessonsOf(supabase, cids, dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, cids), loadFees(supabase, { classIds: cids })]);
-  const grade = (await toGrade(supabase, cids)).reduce((a, x) => a + x.n, 0);
+  const [members, lessons, toMark, fee, own] = await Promise.all([membersOf(supabase, cids), lessonsOf(supabase, cids, dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, cids), loadFees(supabase, { classIds: cids }), toGrade(supabase, cids)]);
+  const grade = own.reduce((a, x) => a + x.n, 0);
   const names = new Map(members.map((m) => [m.id, m.full_name]));
   const others = [...new Set(results.map((r) => r.user_id))].filter((x) => !names.has(x));
   if (others.length) {

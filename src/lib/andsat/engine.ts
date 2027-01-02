@@ -22,7 +22,7 @@ export type Stats = {
 export type SetSpec = { skills: string[]; diff: string; n: number; seed: number; v?: number };
 type Week = { t: string; goal: string; rw: string[]; m: string[]; mock?: string };
 type Engine = {
-  setRW(a: unknown[]): void; get(id: string): Q | null; right(q: Q | null, a: unknown): boolean;
+  setRW(a: unknown[]): void; split(a: unknown[]): { q: unknown[][]; parts: Record<string, unknown[]> }; get(id: string): Q | null; right(q: Q | null, a: unknown): boolean;
   start(kind: string, key: string): { mods: Mod[] }; score(mods: Mod[], hard: boolean): number; route(m: Mod): "H" | "E";
   pick(o: SetSpec): string[]; readCode(s: string): SetSpec | null; codeOf(o: SetSpec): string; mocks(): string[];
   merge(a: Progress, b: Progress): Progress; summary(d: Progress): Stats; insight(d: Progress): [kind: string, text: string, skill?: string][]; RW: Q[];

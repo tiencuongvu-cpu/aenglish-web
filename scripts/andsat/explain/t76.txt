@@ -1,0 +1,728 @@
+@t76a.1 c519f9
+S Cá ngoài chợ còn rẻ hơn mồi: họ không đi vì cá.
+S Trong lều có lò sưởi, đài, ghế cho bạn: họ đi để ngồi chơi.
+S Về nhà bị hỏi cả ngày làm gì thì có cái hố để trả lời: excuse.
+A Có câu cá thật, nhưng cá ngoài chợ còn rẻ hơn mồi, nên không ai sống bằng việc này. Đáp án á quân.
+B Ngược: có lò sưởi, đài và ghế cho bạn; họ thích ngồi ở đó.
+D Cái hố do họ đục, không phải thứ tìm ra.
+M Khi đoạn gạt đi lý do bề ngoài, đáp án phải là lý do thật. Gạch câu "will be asked what he has been doing".
+
+@t76a.2 07f092
+S Ai cũng tự đẩy được cửa, nên tiền không phải để mở cửa.
+S Ông biết chuyện riêng của mọi nhà, mà chỉ nói về thời tiết.
+S Biết mà không kể: đó là discretion.
+B Ông nhớ hết mọi chuyện, nhưng thứ đáng tiền là ông không kể ra. Đáp án á quân.
+C Không ai trả tiền để bị tò mò chuyện riêng.
+D "With one finger": cánh cửa không cần sức.
+M Chi tiết "He remarks that it looks like rain" có vẻ thừa. Chi tiết trông thừa thường là chìa khóa của câu WIC khó.
+
+@t76a.3 d1d3c4
+S Bà mối: khách cưới được thì bà có bánh, ít khi gặp lại.
+S Công ty: thu tiền theo tháng, khách tìm được người là mất khách.
+S Vì thế đừng chờ họ chữa khỏi sự cô đơn nuôi sống họ: cure.
+A Họ không nói ra thật, nhưng đoạn nói về việc mất khách, không về lời quảng cáo.
+C Không có chi tiết nào về việc công ty cũng cô đơn.
+D Đúng là họ kiếm tiền từ sự cô đơn, nhưng đó lại là điều ta NÊN chờ đợi ở họ, mà câu có "should not expect". Đáp án á quân.
+M So cách trả tiền của bà mối và công ty. Ai được lợi khi khách THÀNH CÔNG? Câu trả lời dẫn thẳng tới đáp án.
+
+@t76a.4 3492d6
+S Sáu mươi năm tìm mà chỉ có ảnh mờ, họ vẫn không nản.
+S Nếu bắt được con vật thì các hội đóng cửa trong một năm.
+S Thứ giữ họ lại là việc nó cứ tránh được họ: elusiveness.
+A Nghe gần đúng, nhưng con vật hiếm mà bắt được thì các hội cũng đóng cửa; điều giữ họ lại là không bắt được nó. Đáp án á quân.
+B Không có chi tiết nào về việc con vật hung dữ.
+C Tên Latin chỉ là điều sẽ xảy ra nếu bắt được.
+M Phân biệt hiếm với khó bắt: hiếm thì bắt được rồi vẫn hiếm; khó bắt thì bắt được là hết.
+
+@t76a.5 b9518c
+S Chuyện đi trên tấm ván gần như không có bằng chứng, có lẽ sinh ra ở nhà hát.
+S Người bước khỏi tấm ván biến mất, không ai phải khiêng đi.
+S Với nhà viết kịch, đó là cách rời sân khấu tiện nhất: exit.
+B Đoạn không nói tới việc tập kịch, chỉ nói cảnh diễn trước khán giả.
+C Nghe hợp với cướp biển, nhưng nhà viết kịch cần cách cho diễn viên biến mất, không cần vũ khí. Đáp án á quân.
+D Tấm ván không phải nhân vật; đoạn nói cách đưa một người ra khỏi sân khấu.
+M Gạch lý do thực tế: "nobody has to be carried away". Nó nói về việc đưa một người RA khỏi cảnh.
+
+@t76a.6 56ba7c
+S Ba cái tên theo thời gian: Honest, Old, Poor.
+S Từ được tin, tới già, tới đáng thương: vị trí trong nhà đi xuống.
+S Đoạn để những cái tên tự kể điều ấy → B.
+A Ngược: tên đầu tiên họ đặt cho ông là "Honest Thady".
+C Họ gọi gì thì ông kể lại; không có lời xin nào.
+D Có nhắc Sir Murtagh, nhưng chỉ để đánh dấu thời gian. Đáp án á quân.
+M Gạch chữ chỉ thời gian: "always", "in the time of", "now". Có mốc thời gian là có sự thay đổi.
+
+@t76a.7 e97851
+S Câu in đậm: dì ngủ say vào đúng giờ phải canh.
+S Câu sau: dì không bao giờ ngủ trước nửa đêm và nghe được tiếng thìa rơi ở nhà bên.
+S Vậy dì giả vờ ngủ để hai người được yên → D.
+A Có vẻ canh như vậy thì vô ích, nhưng đoạn không nói làng bỏ tục ấy. Đáp án á quân.
+B Không có chi tiết nào về việc ông hối hận hay lừa bà.
+C Ngược: ba mươi năm sau bà vẫn thức tới nửa đêm.
+M Khi người viết không kết luận giúp, hãy tự hỏi: vì sao câu cuối được đặt ở đây? Câu trả lời là chức năng của câu trước.
+
+@t76a.8 96612b
+S Text 1: sẵn sàng trả nhiều nghĩa là muốn nhiều.
+S Text 2: tôi muốn tới mức lau văn phòng ba tháng, mà vẫn không đủ tiền.
+S Người mua được thì giàu và chỉ rảnh rỗi: giá đo cả cái túi tiền → C.
+A Bà mong vở diễn hơn thật, nhưng điều bà bác là dùng GIÁ làm bằng chứng của lòng mong muốn. Đáp án á quân.
+B Text 2 không nói gì về thu nhập của người bán lại.
+D Text 2 không đề nghị quy tắc ai tới trước.
+M Text 2 kể HAI người: một muốn nhiều mà ít tiền, một nhiều tiền mà không mấy muốn. Cặp ấy tách "muốn" khỏi "có".
+
+@t76a.9 1d2dec
+S Câu chuyện dấu thập phân dạy ta phải kiểm lại con số.
+S Học giả tìm thì không thấy dấu thập phân sai nào.
+S Vậy chính câu chuyện dạy phải kiểm tra lại chưa ai kiểm tra → B.
+A Ông tìm dấu thập phân đặt sai và không thấy; đoạn không nói lượng sắt cao hơn.
+C Popeye chỉ được dẫn ra để bác câu chuyện về sắt.
+D Đó chính là câu chuyện mà học giả không tìm thấy bằng chứng. Đáp án á quân.
+M Coi chừng lựa chọn chép lại câu chuyện ở đầu đoạn: phần sau vừa cho thấy câu chuyện ấy không có chứng cứ.
+
+@t76a.10 32e955
+S Quy tắc: ba mươi năm không ai hỏi thì đốt.
+S Cô gửi phiếu xin, hồ sơ được mang lên, cô ký rồi trả lại không mở.
+S Chỉ cần CÓ người hỏi là hồ sơ thoát → A.
+B Cô gửi trả lại ngay; không mang về nhà.
+C Cô chép số từ hộp, nhưng để xin hồ sơ, không để tìm hồ sơ thất lạc. Đáp án á quân.
+D Đoạn không nhắc tới lệnh cấm mở nào.
+M "Unopened" nói rằng nội dung không quan trọng với cô. Vậy việc quan trọng là bản thân tờ phiếu.
+
+@t76a.11 f737d0
+S Ý cần minh họa: tuổi trẻ có là VÌ tuổi già.
+S "The last of life, for which the first was made": phần đầu được làm ra cho phần cuối.
+S Đủ cả hai phần đời và quan hệ mục đích → D.
+A Nói tuổi trẻ mới là một nửa, chưa nói nửa đầu có là VÌ nửa sau.
+B Là lời người già nhìn lại tuổi trẻ, nhưng nói về ước mơ không thành, không nói tuổi trẻ có vì tuổi già. Đáp án á quân.
+C Khuyên đón nhận trở ngại, không nói về tuổi già.
+M Có nhắc cả trẻ lẫn già vẫn chưa đủ. Kiểm xem câu thơ nói quan hệ gì giữa hai tuổi ấy.
+
+@t76a.12 18b14f
+S Ortega: họ BIẾT chữ viết tắt, và thêm từ để GIÚP người nghe.
+S "Could all explain the letters": họ biết.
+S Đường dây xấu thì nói thêm nhiều hơn: vì người nghe khó nghe → C.
+A Ngược: thêm chữ mà không giúp được người nghe.
+B Biết mà vẫn nói, nhưng lý do là thói quen, không phải giúp người nghe. Đáp án á quân.
+D Ngược: hợp với ý rằng họ không biết mình nói gì.
+M Hành động để giúp người khác phải tăng lên khi người ấy cần giúp hơn. Tìm lựa chọn có sự tăng ấy.
+
+@t76a.13 865055
+S Lập luận: mang áo phao theo mà không mặc thì như không có.
+S So nhóm áo để trong thuyền (41) với nhóm không có áo (43).
+S Gần bằng nhau → C.
+A Chỉ đếm người, không cho biết chuyện gì xảy ra với họ.
+B Cho thấy mặc áo phao thì tốt, nhưng không nói gì về áo phao nằm trong thuyền. Đáp án á quân.
+D Cho thấy khách không nói dối, không cho thấy câu hỏi của bà vô ích.
+M "No better than" cần hai con số GẦN NHAU, không phải hai con số chênh lớn.
+
+@t76a.14 d95498
+S Em biết: có người nói câu này, người kia đáp đúng chỗ, rồi cả nhà vui.
+S Câu cuối của em, "Cow has a hat", không có gì để cười.
+S Em chưa biết câu cuối phải là lý do gây cười → B.
+A Ngược: cả nhà cùng cười khi thấy em cười ngã khỏi ghế.
+C Bò gõ cửa thì vô lý thật, nhưng chuyện đùa nào kiểu này cũng vậy; cái em thiếu là câu cuối phải có gì đáng cười. Đáp án á quân.
+D Ngược: đoạn nói em đã để ý điều này.
+M Câu đùa của em thiếu đúng một bộ phận. So nó với một câu đùa thật để thấy bộ phận nào thiếu.
+
+@t76a.15 9a9122
+S Ông nói: lúc một mình tôi cũng không mắc lỗi, vì chưa ai bảo có.
+S Nhưng lúc một mình thì đâu có ai để bảo.
+S Nên không ai báo là chuyện đương nhiên, dù ông có lỗi hay không → D.
+A Không có chi tiết nào về chuyện trước khi cưới.
+B Đó là điều ông muốn chứng minh, nhưng bằng chứng của ông không đứng được. Đáp án á quân.
+C Hai người không đồng ý điều gì; ông chỉ tự thấy lý lẽ của mình yếu.
+M "It struck me" báo người kể vừa tự thấy lý lẽ của mình hỏng. Đáp án phải làm ông yếu đi, không phải mạnh lên.
+
+@t76a.16 6098c8
+S Ba món: "a swimmer, who...", "a minister, who...", "a singer, who...".
+S Mỗi món có dấu phẩy bên trong, nên giữa các món dùng chấm phẩy.
+S Sau "2004" đã là chấm phẩy, trước "and" cũng vậy → A.
+B Thiếu dấu thì "a minister" và "a singer" dính vào nhau.
+C Danh sách thường dùng dấu phẩy, nhưng các món ở đây có dấu phẩy bên trong và đã ngăn nhau bằng dấu chấm phẩy. Đáp án á quân.
+D Dấu phẩy sau "and" cắt nó khỏi món cuối cùng.
+M Danh sách mà mỗi món tự có dấu phẩy thì nâng dấu ngăn lên một bậc: chấm phẩy ở MỌI chỗ ngăn.
+
+@t76a.17 1991bf
+S Câu hỏi gốc: "Who had paid for these?"
+S "He wanted to know" chen vào giữa, mở bằng dấu phẩy sau "Who".
+S Đóng bằng dấu phẩy sau "know" → B.
+A Nghe như "know" nối thẳng với "had", nhưng "he wanted to know" là phần chen và cần dấu phẩy ở cả hai đầu. Đáp án á quân.
+C Câu hỏi chưa hết: "Who... had paid for these".
+D Sau dấu chấm phẩy phải là câu đủ, mà "had paid for these" không có chủ ngữ.
+M Dấu hỏi nằm ở tận cuối câu, sau "such a name". Một câu chỉ cần một dấu hỏi, nên đừng thêm ở giữa.
+
+@t76a.18 760e00
+S Câu một đã đủ: đèn không ở đó để ngắm, dù khách có ngắm.
+S Câu hai: "a camera films them day and night...": cho biết chúng ở đó để làm gì.
+S Câu sau giải thích câu trước → dấu hai chấm → C.
+A Thiếu dấu thì hai câu đủ chạy liền vào nhau.
+B Dấu phẩy sau "camera" cắt chủ ngữ khỏi động từ "films".
+D Nghe liền mạch sau một loạt dấu phẩy, nhưng hai câu đủ không nối được chỉ bằng dấu phẩy. Đáp án á quân.
+M "They are not there to be admired" làm người đọc hỏi "vậy để làm gì?". Dấu hai chấm mở ra câu trả lời.
+
+@t76a.19 6679a0
+S Danh sách nằm giữa hai gạch ngang: thang, đài, và một con mèo.
+S "As we discovered from the noise" chen vào, có dấu phẩy ở hai đầu.
+S Sau "a cat" đóng bằng gạch ngang, rồi tới động từ "made" → A.
+B Phần kể đồ đạc mở bằng gạch ngang thì phải đóng bằng gạch ngang.
+C Gạch ngang đóng đúng, nhưng "as we discovered from the noise" là phần chen nhỏ và còn thiếu dấu phẩy đóng. Đáp án á quân.
+D Dấu chấm phẩy cắt đôi danh sách đang nằm giữa hai gạch ngang.
+M Bỏ hết phần giữa hai gạch ngang: "What they had left behind on the roof made it plain". Đọc được là đóng đúng.
+
+@t76a.20 2f5b03
+S Khuôn: "asks that every guest ___ ... and be out".
+S Sau "ask that", động từ giữ dạng nguyên mẫu.
+S Song song với "be" → bring → D.
+A Lời yêu cầu đang có hiệu lực, và "be" cho thấy khuôn cần nguyên mẫu.
+B Mệnh đề "that every guest..." cần động từ được chia.
+C "every guest" là số ít, nhưng sau "asks that" động từ ở dạng nguyên mẫu, như "be" ở cuối câu. Đáp án á quân.
+M Ask, demand, insist, suggest + that: động từ sau đó không thêm s và không chia quá khứ.
+
+@t76a.21 ee762e
+S Chủ ngữ: "The number" (số ít), không phải "families".
+S "Since the ice began..." kéo từ trước tới nay.
+S Số ít + hiện tại hoàn thành → has fallen → C.
+A "Since the ice began..." kéo tới nay, cần hiện tại hoàn thành.
+B Câu sẽ không có động từ chính được chia.
+D "families" là số nhiều, nhưng chủ ngữ là "The number" (số ít). Đáp án á quân.
+M Hai việc phải kiểm: số ít hay nhiều, rồi thì. Mỗi việc loại được ít nhất một lựa chọn.
+
+@t76a.22 899773
+S "Unlike a book": một thứ khác với quyển sách.
+S Thứ đem so phải là vở kịch.
+S Ngay sau dấu phẩy là "a play" → B.
+A Ý đúng, nhưng theo cấu trúc thì quyển sách bị so với các diễn viên. Đáp án á quân.
+C "There" không phải thứ đem ra so với quyển sách.
+D Theo cấu trúc thì "you" bị so với quyển sách.
+M So sánh phải cùng loại: sách với kịch, không phải sách với diễn viên hay với "you".
+
+@t76a.23 d5ca73
+S Chương một: kết bằng cảnh ngủ yên, người đọc tắt đèn được.
+S Chương hai: kết bằng bàn tay trên nắm cửa, người đọc thức.
+S Cùng kiểu câu, tác dụng ngược → Conversely → D.
+A Chương thứ hai không phải kết quả của chương thứ nhất.
+B Câu sau nói về một kiểu chương khác, không diễn đạt lại.
+C Cũng nói về cách kết chương, nhưng đó là trường hợp ngược, không phải ví dụ cho sự tử tế. Đáp án á quân.
+M Gạch kết quả ở hai câu: "turn off the lamp" và "kept more people awake". Trái nhau thì loại các từ cùng hướng.
+
+@t76a.24 2d8279
+S Lý do: trước thế kỷ hai mươi gần như không ai ghép chữ cái đầu thành từ.
+S Kết luận: từ có ở thời Shakespeare thì khó mà sinh ra như vậy.
+S Từ lý do tới điều nên làm → Therefore → A.
+B Cùng nói về chữ viết tắt, nhưng câu sau là kết luận rút ra, không phải một trường hợp giống vậy. Đáp án á quân.
+C Câu sau không nhượng bộ điều gì; nó rút ra một kết luận.
+D Câu sau không kể việc xảy ra cùng lúc.
+M "You may smile" là cách nói "đừng tin". Người viết có quyền nói thế là nhờ hai câu trước.
+
+@t76a.25 947ba4
+S Chuông được treo để học sinh bớt muộn.
+S Câu giữa: không làm các em đúng giờ hơn.
+S Câu sau: còn muộn hơn trước → If anything → A.
+B Gợi trái ngược, nhưng câu sau đi CÙNG hướng với câu trước và còn mạnh hơn. Đáp án á quân.
+C Không có hai việc nào được so là giống nhau.
+D Tới muộn hơn không phải mục đích của ai.
+M "If anything" dùng khi sự thật không chỉ bằng không, mà còn lệch sang phía ngược lại.
+
+@t76a.26 c0b395
+S Mục tiêu: vì sao nay người ta CHẮC một điều mà người La Mã không nói rõ.
+S Không rõ: nhà thơ chỉ viết "turned".
+S Chắc: bức tranh 1872 vẽ ngón tay chúc xuống, phim làm theo → C.
+A Chỉ kể tục lệ, không nói tới sự chắc chắn của ngày nay.
+B Nói bức tranh nổi tiếng, không nói điều gì chưa rõ.
+D Nói điều người La Mã không rõ, nhưng thiếu lý do vì sao ngày nay ai cũng chắc. Đáp án á quân.
+M Câu đúng phải có hai mốc thời gian: thời La Mã (chưa rõ) và từ 1872 (thành chắc).
+
+@t76a.27 9feb71
+S Mục tiêu: kích thước là thỏa hiệp giữa HAI nhu cầu.
+S Nhỏ để người cưỡi giữ thăng bằng; đủ to để ngựa phi.
+S Bốn mươi hai feet được cả hai → B.
+A Chỉ nêu một nhu cầu là vòng phải nhỏ, thiếu nhu cầu của con ngựa.
+C Chỉ nêu nhu cầu còn lại là vòng đủ to, thiếu việc giữ thăng bằng.
+D Nói kích thước và nguồn gốc, nhưng không nêu hai nhu cầu kéo về hai phía. Đáp án á quân.
+M "Small enough... yet large enough" là khuôn của một sự thỏa hiệp. Câu chỉ có một phía thì bỏ.
+
+@t76e.1 239823
+S Cha tưởng bé vụng tay.
+S Bé chờ tới lúc cha nhìn mới thả: bé cố ý.
+S Thả, nhặt, rồi lại thả: với bé đó là một game.
+A Con vịt là đồ của em từ đầu, không phải thứ mới tìm ra.
+B Không có gì nguy hiểm trong việc này.
+D Lặp đi lặp lại thì giống thói quen, nhưng em chờ cha NHÌN rồi mới thả, tức là đang chơi với ông. Đáp án á quân.
+M "Not a fault in her hands but a ___": cần từ nói về việc cố ý và lặp lại, không phải một thiếu sót.
+
+@t76e.2 3108cc
+S Tủ của dì: cất gì vào là không ai tìm ra nữa.
+S Lá thư dì không muốn thấy lại thì không cần đốt.
+S Chỉ cần cất theo hệ thống của dì: files.
+B Trả lời thì thư sẽ còn tới nữa, không phải cách để khỏi thấy nó.
+C Nghe cũng hợp với việc giấy tờ, nhưng chép thêm một bản thì lá thư càng khó biến mất. Đáp án á quân.
+D Đóng khung thì ngày nào cũng nhìn thấy.
+M Câu đùa nằm ở chữ "system". Chọn động từ gọi tên đúng việc mà cái tủ được mua để làm.
+
+@t76e.3 23b4b2
+S Bốn phút không đủ để chọn.
+S Nhưng để biết ngay "không phải người này" thì đủ.
+S Việc ngược với chọn: rejecting.
+A Bốn phút càng không đủ để cưới nhau.
+C Đoạn không nói tới việc ai giả vờ.
+D Bốn phút đủ để chào hỏi thật, nhưng câu đối lại với "choosing" là việc ngược với chọn. Đáp án á quân.
+M "Not long enough for A. Quite long enough for ___": chỗ trống đối với A và dễ làm nhanh hơn A.
+
+@t76e.4 6d404d
+S Tay khỏe thì bị mọi người nhắm.
+S Người còn lại cuối cùng là em nhỏ không ai nghĩ tới.
+S Phần thưởng thuộc về người bị bỏ quên nhất: overlooked.
+A Đứa trẻ đứng yên phía sau không phải đứa mệt nhất.
+B Đứa khỏe nhất thì bị sợ, và chính vì thế bị nhắm trước. Đáp án á quân.
+C Không có chi tiết nào về việc luyện tập.
+M Câu cuối nói gọn lại câu trước. Tìm một từ thay được cho "whom nobody has thought of".
+
+@t76e.5 84e573
+S Cây trượng vốn là cái gậy để đánh.
+S Nay bọc vàng, mỏng, không làm đau được ai, "and that is the point of it".
+S Nó tỏ quyền lực bằng cách không dùng được vào việc gì: useless.
+B Nó bọc vàng thật, nhưng "that is the point of it" trỏ về việc nó không làm đau ai. Đáp án á quân.
+C Ngược: nó được làm "too thin to hurt anybody", nên không hại được ai.
+D Nó có gốc xa xưa, nhưng đoạn nói điều làm nên ý nghĩa là nó không đánh được ai.
+M Vua phải tự đánh thì không ra vua. Từ cần điền mô tả cây trượng như một VŨ KHÍ, không như một món trang sức.
+
+@t76e.6 e1a18f
+S Nửa đầu: đọc sách là nơi trú, "the most delightful habit".
+S Nửa sau: thế giới không thật ấy làm đời thật thành "bitter disappointment".
+S Vừa an ủi vừa làm đau → C.
+A Nỗi thất vọng tới SAU, do thế giới trong sách gây ra.
+B Có nói tác hại, nhưng cũng gọi đó là "the most delightful habit", và không khuyên cấm ai. Đáp án á quân.
+D Đoạn không nói tới việc giấu sách, cũng không nhắc ông chú cấm đọc.
+M Câu dài có hai lần "he did not know": mỗi lần là một kết quả, một tốt và một xấu. Đáp án cần đủ hai.
+
+@t76e.7 4fb06d
+S Mẹ giấu mười món; bọn trẻ tìm ra mười một.
+S Món thứ mười một là chiếc nhẫn mẹ mất từ trước khi con ra đời.
+S Trò chơi bỗng thành chuyện của người lớn → D.
+A Các em tìm đủ cả danh sách, chỉ thừa ra một thứ.
+B Lý do là sinh nhật, nằm ở câu đầu.
+C Mười thành mười một thì dễ nghĩ bà đếm nhầm, nhưng món thứ mười một là chiếc nhẫn bà làm mất từ lâu. Đáp án á quân.
+M Con số lệch (mười, rồi mười một) là bất ngờ. Đọc câu sau xem bất ngờ ấy làm ai thay đổi: mẹ ngồi xuống.
+
+@t76e.8 160064
+S Text 1: tượng sáp dạy người ta nhìn kỹ.
+S Text 2: khách quay lưng lại tượng, chụp, rồi nhìn vào điện thoại.
+S Đặt nhầm tổng thống cũ cũng không ai hay → B.
+A Người gác có thể nghĩ tượng lẫn lộn, nhưng ông chê cách khách nhìn, không chê cách làm tượng. Đáp án á quân.
+C Tổng thống chỉ là một ví dụ; điều được bàn là cách khách nhìn tượng.
+D Ngược: họ quay lưng lại với tượng rồi chỉ nhìn vào điện thoại.
+M Text 2 không nói tượng xấu hay đẹp. Nó chỉ kể khách LÀM gì, và việc ấy trái với chữ "look" ở Text 1.
+
+@t76e.9 4651f1
+S Vé có tên, không đổi được.
+S Ông Lee ốm thì "his seat stays empty".
+S Ghế để trống suốt buổi diễn → B.
+A Vé của ai người ấy dùng, không đổi tên được.
+C Bà quý người vắng mặt, nhưng vở kịch vẫn diễn. Đáp án á quân.
+D Ngược: người ta khuyên bà bán lại, bà không làm.
+M Câu hỏi về chi tiết: tìm câu có đúng tình huống được hỏi (người mua không tới), rồi nói lại bằng chữ khác.
+
+@t76e.10 1f0edd
+S Một người ném được hai tay gặp một người đánh được hai phía.
+S Ai cũng chờ người kia chọn trước; luật không nói gì.
+S Vài tuần sau mới có luật → C.
+A Ngược: trước đó chưa ai viết luật nào cho chuyện này ("No one had written one before").
+B Ngược: trọng tài đã ra quyết định ngay trong trận đấu ấy.
+D Có quy tắc mới, nhưng vì hai người cứ đổi bên mãi, không phải vì anh thắng nhiều. Đáp án á quân.
+M Câu cuối ("since no one had needed it") giải thích vì sao luật thiếu. Ý chính nối cuộc gặp với chỗ thiếu ấy.
+
+@t76e.11 bc143f
+S Ý cần minh họa: để người kia TỰ quyết định có nhớ hay không.
+S "If thou wilt" nghĩa là nếu anh muốn.
+S Muốn nhớ thì nhớ, muốn quên thì quên → D.
+A Chỉ nói về cỏ và sương trên mộ, không nói việc nhớ hay quên.
+B Nói về chính người đã khuất, không nói người ở lại.
+C Có lời dặn người yêu, nhưng là dặn đừng hát và đừng trồng hoa, không phải để người ấy tự chọn. Đáp án á quân.
+M "Leaves it to" cần hai khả năng đặt ngang nhau. Lời dặn hay lời cấm thì không phải là để tự chọn.
+
+@t76e.12 6c78cb
+S Cách hiểu thường: khách lấy vì khăn mềm.
+S Brandt: khách lấy để làm kỷ niệm.
+S Bỏ tên khách sạn đi, khăn vẫn mềm mà chỉ còn mất một nửa → A.
+B Người từ xa phải thích quà lưu niệm hơn, nên kết quả này không giúp bà.
+C Nói về lời khách kể, không cho biết họ lấy khăn vì điều gì.
+D Tên khách sạn có trên khăn, nhưng thứ thay đổi là độ mềm, nên lại hợp với ý của người quản lý. Đáp án á quân.
+M Câu đúng chỉ đổi MỘT thứ (cái tên) và giữ nguyên độ mềm. Nhờ vậy mới biết cái tên là lý do.
+
+@t76e.13 1a1e91
+S Hình phạt được báo ở tuần ba.
+S Thầy toán: có điều khác đã làm việc TRƯỚC đó.
+S Tuần một tới tuần ba đã giảm từ 64 xuống 29 → C.
+A Chỉ nói kết quả cuối, không cho thấy chuyện gì xảy ra trước hình phạt.
+B Đúng số liệu, nhưng là quãng SAU khi có hình phạt, chính điều người ta đem ra khen. Đáp án á quân.
+D Không tách quãng trước với quãng sau khi có hình phạt.
+M Chữ "before" chỉ đúng khoảng thời gian cần đọc trong bảng. Số liệu sau tuần ba không giúp được thầy.
+
+@t76e.14 84dc56
+S Góc trang gấp ở 9, 21, 30, 38; sau đó giấy còn phẳng nguyên.
+S Gấp góc là chỗ người đọc dừng lại mỗi tối.
+S Người viết "This book changed my life" chỉ đọc tới gần trang 38 → B.
+A Cũng giải thích được trang sạch, nhưng giấy còn cứng như mới, tức là chưa ai lật tới. Đáp án á quân.
+C Không có chi tiết nào về việc mua đi bán lại.
+D Ngược: góc gấp cho thấy người ấy dừng lại nhiều lần ngay ở đầu.
+M Có hai loại chứng cứ: lời người ta viết và dấu vết trên giấy. Khi chúng trái nhau, chủ tiệm tin dấu vết.
+
+@t76e.15 363a5b
+S Con đường vắng vì ít ai biết.
+S Ông kể trên đài, hôm sau đường tắc.
+S Nó nhanh chỉ khi ít người biết → A.
+B Đoạn không nói nhà máy đóng cửa lúc nào.
+C Con đường nhanh vì vắng, không phải vì tay lái giỏi.
+D Có ít xe thì nhanh, nhưng suốt mười một năm ngày nào cũng có người ra sân bay; thứ thay đổi là lời ông kể. Đáp án á quân.
+M Hỏi điều gì đã ĐỔI giữa mười một năm trước và sáng hôm sau. Chỉ có một thứ: số người biết.
+
+@t76e.16 589eeb
+S Câu một: "...she put a photograph of six children on her desk."
+S Câu hai: "They are not hers, and she has never said that they were."
+S Hai câu đủ, không có từ nối → dấu chấm → D.
+A Thiếu dấu thì hai câu đủ chạy liền vào nhau.
+B Hai câu đủ không nối được chỉ bằng dấu phẩy.
+C Dấu phẩy sau "and" cắt liên từ khỏi câu mà nó mở ra. Đáp án á quân.
+M Ngay sau chỗ trống là "are": nó cần một chủ ngữ mới ("They"), vậy một câu mới đã bắt đầu.
+
+@t76e.17 4ab7de
+S Câu một: ông thuê tàu chở người từ Leicester tới Loughborough.
+S Câu hai: "they had paid a shilling each, and for that...".
+S Hai câu đủ gần ý nhau → dấu chấm phẩy → C.
+A Thiếu dấu thì hai câu đủ chạy liền vào nhau.
+B Dấu phẩy sau "they" cắt chủ ngữ khỏi động từ "had paid".
+D Nghe liền mạch, nhưng hai câu đủ không nối được chỉ bằng dấu phẩy. Đáp án á quân.
+M Sau chấm phẩy viết liền chủ ngữ và động từ. Dấu phẩy chen giữa "they" và "had paid" luôn sai.
+
+@t76e.18 8e6f49
+S "Two tall men" đứng sau ghế: hai người.
+S Số nhiều của "footman" là "footmen", không có s ở cuối.
+S Sở hữu của từ số nhiều không có s: thêm 's → footmen's → B.
+A "Two" cho biết có hai người, mà "footman" là một người.
+C Thiếu dấu sở hữu: đôi găng CỦA hai người hầu.
+D "Footmen" đã là số nhiều; dấu sở hữu thêm sau nó là 's. Đáp án á quân.
+M Viết số nhiều trước (men, women, children), rồi mới thêm sở hữu: men's, women's, children's.
+
+@t76e.19 d020c0
+S Câu một: máy tốt không làm ai thành người chụp giỏi hơn.
+S Câu hai: "What it does, however, is to leave a poor one without an excuse."
+S Hai câu đủ → dấu chấm → A.
+B Nghe liền mạch, nhưng "What it does... is to leave..." là câu đủ thứ hai, không nối bằng dấu phẩy được. Đáp án á quân.
+C Thiếu dấu thì hai câu đủ chạy liền vào nhau.
+D Câu đầu là câu kể ("does not make"), không phải câu hỏi.
+M "What it does" ở đây là chủ ngữ, không phải câu hỏi. Tìm động từ "is" của nó thì thấy một câu mới.
+
+@t76e.20 3faf09
+S Bỏ "of things that the doctor has had to take away from him".
+S Còn lại: "The list ___ longer every month."
+S "List" là số ít → grows → D.
+A Chủ ngữ là "The list" (số ít), không phải "things".
+B Câu sẽ không có động từ chính được chia.
+C "Have" đi với số nhiều, mà "the list" là số ít. Đáp án á quân.
+M Chủ ngữ đứng xa động từ thì gạch hết phần "of..." và "that..." ở giữa, rồi đọc lại.
+
+@t76e.21 909dcb
+S Cụm mở đầu: "Painted with ten fingers and no brush".
+S Thứ được vẽ là bức tranh.
+S Ngay sau dấu phẩy phải là "the picture" → C.
+A Nghe thuận tai, nhưng theo cấu trúc câu thì cả lớp bị vẽ bằng mười ngón tay. Đáp án á quân.
+B "It" là chủ ngữ giả, không phải thứ được vẽ.
+D "There" không phải thứ được vẽ bằng mười ngón tay.
+M "Painted" ở đầu câu mang nghĩa bị động. Lớp học là người vẽ, không phải thứ được vẽ.
+
+@t76e.22 810cee
+S "If he had walked around": giả định về chuyện đã qua; thật ra ông không đi vòng.
+S Vế kết quả của giả định quá khứ: would have + V3.
+S → would have seen → A.
+B "Had" thuộc về vế "if"; vế chính cần "would have".
+C "Will have" nói về tương lai, mà mái nhà đã hỏng rồi.
+D Chuyện không có thật trong quá khứ cần "would have" + phân từ. Đáp án á quân.
+M If + had V3 ở một vế thì vế kia gần như luôn là would/could/might have V3.
+
+@t76e.23 390614
+S Các yêu cầu: kiên nhẫn, nấu ăn, nhớ tên mười chín con gấu.
+S Câu sau thêm một yêu cầu nữa, rồi "The rest can be learned from a book".
+S Yêu cầu quan trọng nhất → Above all → B.
+A Trông như thêm một chi tiết, nhưng nó không minh họa cho việc nhớ tên gấu; câu cuối cho biết đây là điều quan trọng nhất. Đáp án á quân.
+C Không có hai người nào được đem so.
+D Biết thua bài không phải hệ quả của việc nhớ tên gấu.
+M Câu đứng SAU chỗ trống hai bậc cũng giúp: "the rest" cho biết điều vừa nêu đứng riêng, cao hơn các điều kia.
+
+@t76e.24 d7dc8b
+S Thợ bánh: làm việc lúc ba giờ sáng, không ai nghĩ tới.
+S Người rắc muối: làm lúc cả thị trấn ngủ, cũng không ai nhắc tới.
+S Hai nghề giống nhau → In the same way → D.
+A Cùng một ý chung, nhưng câu sau kể về những người khác, không nói lại câu trước. Đáp án á quân.
+B Người rải muối không đi làm VÌ thợ làm bánh dậy sớm.
+C Hai nghề giống nhau ở cả giờ làm lẫn sự bị lãng quên, không trái nhau.
+M Ghép từng cặp: giờ làm việc giống nhau, và sự vô ơn cũng giống nhau. Giống cả hai điểm là tương đồng.
+
+@t76e.25 0247f0
+S Kế hoạch: năm nhà, mỗi nhà lái một tuần trong năm tuần.
+S Thực tế: một ông đau lưng, một xe hỏng, và tôi lái suốt.
+S Câu có chỗ trống chỉ đúng trên giấy → In theory → D.
+A Đúng cặp từ nhưng ngược phía: thực tế được kể ở câu cuối, và khác hẳn. Đáp án á quân.
+B Không ai được gì để đổi lại; câu chỉ nói bản kế hoạch.
+C Câu sau không thêm một việc mới; nó nói bản kế hoạch quy định gì.
+M Đọc tiếp câu sau chỗ trống: khi thực tế trái với kế hoạch thì câu trước nó là lý thuyết.
+
+@t76e.26 afc519
+S Mục tiêu: vì sao ông không giữ ý tưởng làm của riêng.
+S Ghi chú có lời ông: muốn nó lan rộng, không muốn làm nó chậm lại.
+S Câu có chữ "because" nối với đúng lý do ấy → B.
+A Có chuyện bị từ chối, nhưng đó không phải lý do ông không xin bằng sáng chế. Đáp án á quân.
+C Kể ý tưởng lan ra thế nào, không nói về việc sở hữu.
+D Nói lúc nào ông bị hỏi, không nói câu trả lời.
+M Mục tiêu hỏi lý do của MỘT người. Tìm ghi chú mở đầu bằng "He said that".
+
+@t76e.27 d1c039
+S Mục tiêu có hai phần: bỏ bắt tay, và giữ điều bệnh nhân quý.
+S Điều bệnh nhân quý là sự chạm tay.
+S Cụng nắm tay vẫn là chạm mà chỉ khoảng một phần mười vi khuẩn → A.
+B Cách này kém cú chạm nắm tay, và cũng không nhắc tới bệnh nhân.
+C Có lý do bỏ bắt tay, nhưng quên điều bệnh nhân quý. Đáp án á quân.
+D Giữ điều bệnh nhân quý nhưng không đưa ra cách thay thế nào.
+M Gạch "without giving up". Câu chỉ nói về vi khuẩn mới được một nửa mục tiêu.
+
+@t76h.1 5c4eaf
+S Chú ngồi ghế sau ra lời khuyên.
+S Xe lăn vào hàng rào thì cha phải viết thư cho bác nông dân.
+S Khuyên dễ vì không phải chịu trách nhiệm: accountable.
+A Ông không biết lái thật, nhưng "Some of it was good"; điều làm lời khuyên dễ nói là ông không phải chịu hậu quả. Đáp án á quân.
+B Đoạn không nói ai coi ông hơn người.
+D Không ai giữ ông lại; ông nói suốt chuyến đi.
+M "Will not be held ___" là một khuôn có sẵn. Hỏi "held" đi với từ nào để nói về người phải trả giá.
+
+@t76h.2 ad727e
+S Bà thuộc bài thơ tới mức đọc được trong lúc ngủ.
+S Cậu học trò đọc vấp, và bà lần đầu lắng nghe bài thơ.
+S Sự trôi chảy đã làm bà không còn nghe thấy nó: hearing.
+B Gợi bởi "recited it in her sleep", nhưng bà đã thuộc từ lâu. Đáp án á quân.
+C Ngược: năm nào bà cũng dạy bài thơ này.
+D Đoạn không nói bà khen hay chê bài thơ.
+M "Her own ease had kept her from" nói ngược lại câu trước. Câu trước có "listened", nên từ cần điền cùng nghĩa với nó.
+
+@t76h.3 12d511
+S Ai cũng đội tóc giả, rồi mọi người bỏ.
+S Các quan tòa không họp, không quyết định, chỉ tiếp tục mặc như cũ.
+S Giữ nguyên chỉ vì không ai đổi: inertia.
+A Ngày trước ai cũng đội tóc giả; thẩm phán không đội để làm đẹp hơn người.
+B Trông như một niềm tin trang nghiêm, nhưng đoạn nói họ chẳng hề quyết định điều gì. Đáp án á quân.
+C Không có chi tiết nào về việc đua tranh với ai.
+M Câu cuối đối "what looks to us like" với sự thật. Bên kia là trang nghiêm, bên này phải là thứ tầm thường nhất.
+
+@t76h.4 d7cdc7
+S Độc giả tin ông đang giấu cách nhân vật thoát ra.
+S Thật ra ông cũng không biết, đêm nào cũng đi đi lại lại.
+S Đó là một thế bí: predicament.
+A Không có gì giả mạo trong chuyện này.
+C Ông bảo họ chờ, nghe như một lời hứa, nhưng điều độc giả tưởng là bí mật thật ra là việc chính ông đang bí. Đáp án á quân.
+D Không có manh mối nào được đưa ra.
+M "In fact" là bản lề. Phần sau nó tả người đang mắc kẹt, nên từ cần điền nói về cảnh mắc kẹt.
+
+@t76h.5 5f15d9
+S Chỗ trắng trên bản đồ có hạn.
+S Mỗi lần khám phá thì người sau còn ít việc hơn.
+S Người giỏi nhất lại là người chôn nghề của mình: undertakers.
+B Họ là người được đám trẻ hoan hô, không phải người đi học.
+C Họ không chê nghề của mình; "without intending it".
+D Người vĩ đại nhất thường được gọi là người khai sáng, nhưng phép tính trong đoạn cho thấy họ làm nghề ấy cạn việc. Đáp án á quân.
+M "Without intending it" báo một kết quả họ không muốn. Từ cần điền phải xấu cho nghề, dù họ được hoan hô.
+
+@t76h.6 1a75c2
+S Cảnh yên: "mute and calm", biển như chì đã đông.
+S Nhưng chim và hơi nước đều "troubled", như trước cơn bão.
+S "Foreshadowing deeper shadows to come": báo chuyện xấu sắp tới → D.
+A Chì nguội chỉ là hình ảnh tả mặt nước.
+B Có so với chim én trước cơn bão, nhưng đó là hình ảnh, không phải lời giải thích về biển. Đáp án á quân.
+C Không có thủy thủ nào nói vui hay buồn; cảnh thì xám và "troubled".
+M Yên tĩnh mà bất an: đáp án phải giữ cả hai. Câu chỉ nói cảnh yên là mới đọc nửa đầu.
+
+@t76h.7 7c21c5
+S Câu đầu: có người chê truyện dài chẳng có gì xảy ra.
+S Câu in đậm: bốn mươi trang chỉ để ra khỏi nhà, nghe như lời chê đúng.
+S Rồi tác giả tả buổi sáng của nhà mình và ước có bốn mươi trang như thế → B.
+A Hai bên giống nhau: cùng là chuyện chuẩn bị ra khỏi nhà.
+C Đọc riêng câu ấy thì giống lời chê, nhưng câu cuối lại ước có bốn mươi trang như vậy. Đáp án á quân.
+D Ngược: người viết vừa đọc xong quyển truyện ("I have just finished").
+M Hỏi câu in đậm có vẻ đứng về phía ai, rồi hỏi cuối đoạn tác giả đứng về phía ai. Hai câu trả lời khác nhau.
+
+@t76h.8 a57e05
+S Text 1: máy ghép người hợp nhau, nên họ ít cãi nhau.
+S Text 2: hai vợ chồng chỉ hợp 31 câu, nhưng được báo là 92, và vẫn sống với nhau.
+S Vậy có khi lời báo mới làm nên chuyện, không phải sự hợp → C.
+A Là một cách nghi ngờ nghiên cứu, nhưng không dựa vào câu chuyện của Text 2. Đáp án á quân.
+B Text 2 không nói ai trả lời dối.
+D Cặp này biết con số thật mà vẫn sống với nhau.
+M Một trường hợp bị nhầm thư là một thí nghiệm tình cờ: bỏ sự hợp đi, giữ lời báo lại, xem kết quả.
+
+@t76h.9 0913a1
+S Ông Liggins để người ta tưởng mình viết sách.
+S Hàng xóm bênh ông, giáo sĩ viết cho báo: chuyện ồn lên.
+S Tác giả thật phải bỏ bí mật → D.
+A Ngược: ông không hề viết quyển sách, chỉ để người ta tưởng như vậy.
+B Lá thư bênh ông Liggins, không quảng cáo cho sách.
+C Đúng là bà dùng bút danh, nhưng đoạn không nói vì sao bà chọn; nó kể vì sao bà phải bỏ bí mật. Đáp án á quân.
+M "In the end... had to" cho biết kết quả và sự ép buộc. Ý chính phải nói ai bị ép và vì sao.
+
+@t76h.10 a23fe0
+S Câu đùa không dịch được; người phiên dịch chỉ có bốn giây.
+S Cô nói: "Please laugh."
+S Khách cười để giúp cô → A.
+B Dễ đoán là cô thay bằng chuyện khác, nhưng câu cuối cho biết đúng lời cô nói. Đáp án á quân.
+C Ngược: hai từ ấy chỉ giống nhau trong tiếng của giáo sư.
+D Họ phải nhìn lên buồng phiên dịch để nghe.
+M Hỏi vì sao khách cười, không hỏi vì sao giáo sư vui. Ông tin một điều, còn khách biết một điều khác.
+
+@t76h.11 995d4a
+S Ý cần minh họa: việc lớn và việc nhỏ được kể cùng một hơi.
+S "Counsel" là bàn việc nước, "tea" là uống trà.
+S Một động từ dùng cho cả hai, ngang nhau → B.
+A Nói sức mạnh của mái tóc đẹp, không kể hai việc cùng một hơi.
+C So vẻ ngoài với giá trị bên trong, không so việc lớn với việc nhỏ.
+D Có giễu giới ăn chơi, nhưng cả hai dòng chỉ kể toàn chuyện nhỏ, không có việc lớn nào đứng cạnh. Đáp án á quân.
+M Cần ba thứ trong câu trích: một việc lớn, một việc nhỏ, và chúng đứng ngang hàng. Thiếu một là loại.
+
+@t76h.12 ee7a9b
+S Cole: căn phòng lạ xếp giống một phòng đã thấy thật mà không nhớ ra.
+S Cần đủ: đã thấy, xếp giống, và quên.
+S Cảm giác tới nhiều nhất ở phòng có bàn ghế đặt y như phòng đã xem mà không nhớ → C.
+A Hôm sau thì họ đã thật sự ở đó rồi, không kiểm tra được điều gì.
+B Ngược: hợp với lời giải thích mà bà bác.
+D Có sự sắp xếp giống nhau, nhưng họ nhớ ra ngay, còn nhận định nói "cannot call to mind". Đáp án á quân.
+M Lời giải thích có ba điều kiện thì bằng chứng phải có đủ ba. Đánh số chúng rồi dò từng lựa chọn.
+
+@t76h.13 19cfc9
+S Bác sĩ hỏi: không làm gì thì bệnh ra sao?
+S Sau 7 ngày: uống si-rô 90, không uống gì 89.
+S Gần như bằng nhau: thời gian chữa, không phải si-rô → D.
+A Chỉ nói nước ấm đứng đầu; không so thuốc với việc để yên.
+B Cho thấy thời gian có tác dụng, nhưng chỉ nhìn nhóm uống thuốc, không có ai để so. Đáp án á quân.
+C Số liệu này hơi nghiêng về phía thuốc, và người bán khoe mốc một tuần.
+M Lời quảng cáo nói về một tuần, nên số so sánh cũng phải ở cột 7 ngày, và ở hàng "nothing".
+
+@t76h.14 a2c4be
+S Khách tưởng ông bảo vệ là tượng sáp.
+S Lên tiếng lúc ấy thì ai cũng ngượng, nên ông đứng im chờ họ đi.
+S Họ đi rồi thì ông mới cử động → B.
+A Ông nghĩ tới sự ngượng ngùng thật, nhưng chờ họ đi rồi thì không còn ai để xin lỗi. Đáp án á quân.
+C Tấm biển là của bức tượng bên cạnh, không có gì sai.
+D Họ đã đi sang phòng khác, và ông tránh làm họ ngượng.
+M "He waited until..., then he ___": việc sau chữ "then" là việc ông đã phải nhịn trong lúc chờ.
+
+@t76h.15 2bbeea
+S Giáo sư: tiền còn nguyên nên không ai đọc tới trang 200.
+S Cô sinh viên: người đọc tới đó có thể thấy tiền mà để lại.
+S Tiền còn chỉ loại được người vừa đọc tới VÀ vừa lấy tiền → A.
+B Nói về lòng ham tiền, nhưng không ai biết trước có tiền trong sách. Đáp án á quân.
+C Đoạn không nói có ai báo cho ông; đó không phải điều các tờ tiền cho thấy.
+D Cô bênh bạn bè; kết luận này còn rộng hơn cả kết luận của giáo sư.
+M "Showed only that nobody had..." đòi kết luận HẸP nhất mà bằng chứng chịu được. Câu rộng hơn là lỗi của giáo sư.
+
+@t76h.16 972bfd
+S Khung câu: "It was her coat, not her courage, that kept her alive."
+S "Not her courage" chen vào, cần dấu phẩy hai đầu; "she insists" cũng vậy.
+S Dấu phẩy sau "courage" và sau "insists" → C.
+A Trước dấu chấm phẩy phải là câu đủ, mà "It was her coat, not her courage" còn chờ "that kept her alive".
+B Mở phần chen mà không đóng, và "not her courage, she insists" cần kết thúc trước "that". Đáp án á quân.
+D Phần chen "she insists" cần dấu phẩy ở cả hai đầu.
+M Hai phần chen đứng cạnh nhau thì dùng chung dấu phẩy ở giữa. Đếm: trước "not", sau "courage", sau "insists".
+
+@t76h.17 188228
+S "The last... is plain enough" là câu đủ.
+S Phần sau là nguyên văn dòng ấy: "no cello may be played in the water".
+S Dấu hai chấm mở ra nội dung, và "no" viết liền với "cello" → D.
+A Hai câu đủ không nối được chỉ bằng dấu phẩy.
+B Thiếu dấu thì hai câu đủ chạy liền vào nhau.
+C Dấu hai chấm đúng, nhưng dấu phẩy sau "no" cắt nó khỏi "cello", và lời cấm biến thành lời cho phép. Đáp án á quân.
+M Xét cả hai đầu của chỗ trống: dấu trước "no", rồi có cần dấu sau "no" không. "No cello" là một cụm, không chặt được.
+
+@t76h.18 3c81e4
+S Câu một: "Both told the police the very same story."
+S Câu hai: "That neither of them had paused... suggested to the inspector...".
+S Mệnh đề "That..." làm chủ ngữ của "suggested" → câu mới → A.
+B "Story that neither of them had paused" làm đổi nghĩa, và "suggested" mất chủ ngữ.
+C Dấu phẩy biến phần sau thành phần bổ nghĩa cho "story", và "suggested" mất chủ ngữ.
+D Dấu hai chấm nghe rất tự nhiên ("the very same story: that..."), nhưng khi ấy "suggested" không còn chủ ngữ. Đáp án á quân.
+M Thay cả mệnh đề "That neither... a word" bằng "This". "This suggested to the inspector" là một câu đủ.
+
+@t76h.19 5832e1
+S Chủ ngữ: "Deciding who might sit beside whom".
+S "Which the hostess had put off until noon" chen vào, mở bằng dấu phẩy.
+S Đóng bằng dấu phẩy, rồi tới động từ "took" → C.
+A Sau dấu chấm phẩy phải là câu đủ, mà "took her the whole of the afternoon" không có chủ ngữ.
+B "And" nối thêm một động từ cho mệnh đề "which", và chủ ngữ "Deciding..." còn lại không có động từ.
+D Mệnh đề "which the hostess had put off until noon" mở bằng dấu phẩy nên phải đóng bằng dấu phẩy. Đáp án á quân.
+M Gạch phần "which..." rồi đọc: "Deciding who might sit beside whom took her the whole of the afternoon".
+
+@t76h.20 2d464c
+S Mốc: mùa xuân tới, lúc cầu mở lại.
+S Độ dài tính tới mốc: mười một năm.
+S Tương lai hoàn thành → will have worked → B.
+A Mốc nằm ở tương lai, không ở quá khứ.
+C "Would" không nói một việc đã kéo dài tính tới một mốc tương lai.
+D Hợp nếu tính tới hôm nay, nhưng mốc là "next spring". Đáp án á quân.
+M "By the time + hiện tại" chỉ tương lai; "by the time + quá khứ" mới gọi "had". Nhìn động từ "opens".
+
+@t76h.21 129610
+S Cụm mở đầu: người quen nhìn phố từ trên cao.
+S Người ấy là ông Marek.
+S Chủ ngữ ngay sau dấu phẩy phải là "he" → D.
+A Con đường không quen nhìn phố từ trên cao.
+B Có nhắc tới ông ("his"), nhưng chủ ngữ là "sense of direction", không phải chính ông. Đáp án á quân.
+C "It" là chủ ngữ giả, không phải người quen nhìn từ trên cao.
+M "Used to seeing" tả một người. Đường, cảm giác và "it" không quen nhìn được cái gì.
+
+@t76h.22 60da63
+S Chủ ngữ: "The rumor", số ít.
+S Hai mệnh đề "that" chỉ kể nội dung lời đồn.
+S Lời đồn được người ta giữ cho sống: bị động → is kept → A.
+B Câu sẽ không có động từ chính được chia.
+C "Kept alive by people" một mình là phân từ, không phải động từ chính ở thể bị động.
+D Có hai mệnh đề "that" nên trông như số nhiều, nhưng chủ ngữ là "The rumor" (số ít). Đáp án á quân.
+M Cụm "by people" ở sau là dấu hiệu của bị động. Kiểm thêm số ít để chọn is, không phải are.
+
+@t76h.23 9323d3
+S Hội lập ra để giữ thung lũng yên tĩnh.
+S Xe buýt của chính hội nay làm nó ồn.
+S Kết quả ngược mục đích, do chính họ → Ironically → B.
+A Câu sau nói việc đã xảy ra, không phải điều xảy ra nếu không làm.
+C Xe buýt thuộc về hội, nhưng chúng không minh họa cho việc giữ yên tĩnh; chúng phá nó. Đáp án á quân.
+D Câu sau không kể một việc giống với việc bảo vệ.
+M Gạch "the society's own": chữ "own" nhấn vào chỗ trớ trêu.
+
+@t76h.24 0e13a8
+S Quy tắc của hội đồng: có thể làm đau ai thì cấm.
+S Bóng chưa trúng ai; hạt dẻ đã trúng ba người.
+S Áp dụng cùng lý lẽ thì phải chặt cây → By the same reasoning → C.
+A Câu sau rút ra một hệ quả mới, không nói lại câu trước.
+B Câu sau không kể việc xảy ra trong lúc chờ.
+D Cây và bóng khác nhau thật, nhưng câu sau áp DỤNG lý lẽ của hội đồng cho cây, không đối chiếu. Đáp án á quân.
+M Câu cuối ("I hope that it will not be told so") cho biết tác giả đang đùa. Ông mượn lý lẽ của họ, không đồng ý với nó.
+
+@t76h.25 83a233
+S Hai khả năng: khách là bá tước thật, hoặc không.
+S Điều chắc chắn: trả tiền đúng hạn và dạy cả nhà cúi chào.
+S Thật hay không thì vẫn vậy → In any case → A.
+B Có hai ý kiến trái nhau, nhưng câu sau không bác ý nào; nó gạt cả hai sang bên. Đáp án á quân.
+C Câu sau không nói rõ hơn điều cha mẹ tin.
+D Ông trả tiền đúng hạn không phải vì cha mẹ nghĩ gì về ông.
+M Thử thay bằng "dù thế nào thì". Nếu câu sau đúng với CẢ hai khả năng thì chọn từ này.
+
+@t76h.26 88619e
+S Điều sai: nhiều người tưởng bục ba bậc có từ Hy Lạp cổ.
+S Sự thật: thời ấy không có hạng nhì, hạng ba; Olympic dùng bục lần đầu năm 1932.
+S Câu có cả hai → C.
+A Cho biết năm, nhưng không nói điều này trái với điều người ta tưởng.
+B Tả cái bục, không đụng tới sự nhầm lẫn.
+D Nêu điều người ta tưởng, nhưng không sửa nó. Đáp án á quân.
+M Sửa một điều sai tốt nhất là nói rõ nó sai, cho một lý do, rồi đưa sự thật thay vào.
+
+@t76h.27 079ecf
+S Cần cho thấy ý tưởng không dở: tuần đầu xe chậm hẳn.
+S Cần cho thấy lỗi ở cách dùng: để yên một chỗ nên tài xế quen.
+S Cách sửa có sẵn ở thị trấn bên: dời tranh hai tuần một lần → D.
+A Cho thấy ý tưởng hay, nhưng giấu chuyện nó đã thất bại và không nói vì sao. Đáp án á quân.
+B Kết luận ngược: bỏ luôn ý tưởng, trong khi mục tiêu là cứu nó.
+C So hai bức tranh về chuyện vẽ, không nói vì sao bức này thất bại.
+M Muốn thuyết phục người sắp bỏ một ý tưởng, đưa cho họ cả lý do nó hỏng lẫn cách làm cho nó chạy.

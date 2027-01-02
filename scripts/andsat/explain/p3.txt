@@ -22,7 +22,7 @@ S "The second, issued after the film appeared, SOLD two million": đủ câu. C�
 S Hai câu đối nhau, không có liên từ: "copies;".
 A Phẩy một mình. Ở đây dễ nhầm vì sau đó còn hai dấu phẩy nữa. Đáp án á quân.
 B Hai câu dính liền.
-D Phẩy đặt sai chỗ, sau "and".
+C Chữ "and" nối được hai câu, nhưng dấu phẩy phải đứng TRƯỚC nó. Dấu phẩy sau "and" là thừa.
 M Gạch lời chen trước, rồi tìm động từ: the second... sold. Có động từ riêng thì là câu riêng. The first..., the second... rất hay đi với chấm phẩy.
 
 @p3.4 fa5c06

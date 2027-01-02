@@ -70,7 +70,7 @@ B Quá tay: người thích xếp hình đã thấy dịu hơn. Đáp án á qu�
 C Tarrant chỉ thử nửa giờ, không so với thời gian dài hơn.
 M Text 1 nói anyone, everybody, all: Text 2 thường đáp bằng only some. Tránh đáp án nhảy sang nobody.
 
-@t31a.9 34f994
+@t31a.9 0458d6
 S "It will NOT LAST the night": nến sắp hết.
 S "BUT ah... It gives a LOVELY light!": nhưng đẹp.
 S Cháy ngắn mà đẹp: đáp án C.
@@ -88,7 +88,7 @@ B Đúng với đa số loài, sai với vài loài, mà vài loài ấy mới l
 C Bài không so con mọc từ cánh tay với con nguyên vẹn.
 M Usually... But in a few...: ý chính nằm sau But. Chữ every trong đáp án thường quá tay.
 
-@t31a.11 19caf4
+@t31a.11 2ae462
 S Brandt: lúc miệng lá KHÔ cũng có lợi, vì kiến về gọi thêm bầy tới lúc lá ướt.
 S Nếu đúng, cây ƯỚT suốt ngày phải bắt được ÍT kiến hơn cây có lúc khô.
 S Đáp án A.
@@ -223,7 +223,7 @@ B Nói ngược hẳn: ví dụ cho thấy núi KHÔNG cần.
 D Much later: bài không nói bên nào có trước. Đáp án á quân nếu chỉ thấy hai nơi kể lần lượt.
 M Câu cuối "what the two places have in common" là chìa khóa: điểm chung không phải núi. Đọc tới hết rồi mới chọn.
 
-@t31a.26 a3cfbb
+@t31a.26 62a29d
 S Hiểu lầm: Ride là người phụ nữ ĐẦU TIÊN bay vào vũ trụ.
 S Sửa: Ride là người MỸ đầu tiên, còn Tereshkova đã bay năm 1963, sớm hơn HAI MƯƠI năm.
 S Đáp án B có cả hai.
@@ -304,7 +304,7 @@ C Chấm có mục đích rõ, không phải lỗi máy.
 D Khó thấy vì quá NHỎ, điều này nằm ở câu trước.
 M Câu in đậm ngắn và có hình ảnh (signature) thường là lời tóm. Hai câu sau mở hình ảnh ấy ra.
 
-@t31e.8 c4891f
+@t31e.8 5dad0d
 S Text 1: nên CHỤP, vì ảnh giữ lại tất cả.
 S Text 2: vật đã chụp thì lại nhớ ÍT hơn, "as if they had LEFT the work of remembering to the CAMERA".
 S Chụp có thể làm mình kém nhớ khi không có ảnh: đáp án C.
@@ -322,7 +322,7 @@ C Không có ai khác để so.
 D Không nhắc tới người giúp. Mệt thì dễ tưởng ông trách ai đó. Đáp án á quân.
 M Hai mảnh: cảm giác bây giờ (overtired) và trước đây (desired). Đáp án có although là hợp nhất.
 
-@t31e.10 60276b
+@t31e.10 a5dd8e
 S Hỏi vì sao BÚT gần như đứng yên.
 S "A pen is fixed to the WEIGHT". Quả nặng "so HEAVY that it hardly moves".
 S Bút đứng yên theo quả nặng: đáp án A.
@@ -331,7 +331,7 @@ C Giấy rung theo khung, không giữ bút lại.
 D Bài không bàn động đất mạnh hay yếu.
 M According to the text, why: tìm câu có so... that hoặc because quanh vật được hỏi. Kiểm xem vật gắn với cái gì.
 
-@t31e.11 77a509
+@t31e.11 6d089f
 S Cô chủ: MÙI bánh kéo khách. Anh trai: chỉ vì CỬA MỞ.
 S Cần tách hai thứ: cửa mở mà không có mùi.
 S Cửa mở, không nướng bánh, bán không hơn ngày thường: vậy là nhờ mùi, đáp án C.
@@ -340,7 +340,7 @@ B So bánh mì với bánh xoắn lúc cửa đóng, không thử được mùi.
 D Số bánh nướng vẫn vậy không cho biết điều gì kéo khách. Đáp án á quân vì có cửa mở.
 M Hai lời giải thích đi cùng nhau thì tìm trường hợp CÓ cái này mà KHÔNG có cái kia.
 
-@t31e.12 3895f7
+@t31e.12 8cb4bc
 S Nhận định có hai bên: THƠ bền hơn ĐÁ.
 S "Not MARBLE nor the gilded MONUMENTS... shall OUTLIVE this powerful RHYME".
 S Đá cẩm thạch không sống lâu hơn bài thơ: đáp án D.
@@ -466,7 +466,7 @@ B Similarly: hai thứ khác nhau.
 D Therefore: nó thành đầy đủ nhờ TRẺ EM, không phải vì không ai nói ở nhà. Đáp án á quân.
 M Few words, hardly any grammar đối với can say anything: trái chiều. Kiểm tính chất hai bên trước khi nghĩ tới nhân quả.
 
-@t31e.26 1aa883
+@t31e.26 577285
 S Mục tiêu: bà LÃNH ĐẠO nơi đào tạo phi hành gia.
 S Cần: "DIRECTOR of the Johnson Space Center" và "trains ASTRONAUTS".
 S Đáp án A có cả hai.
@@ -574,7 +574,7 @@ C Chính là giả định mà thí nghiệm bác bỏ. Đáp án á quân vì n
 D Loài trên bị ảnh hưởng bởi ĐỐI THỦ nhiều hơn bởi độ khô.
 M "It was NATURAL TO ASSUME": điều sau đó gần như luôn sai. Đáp án nói lại giả định ấy là bẫy.
 
-@t31h.11 6f368d
+@t31h.11 8a6b67
 S Phê bình: người QUẢNG GIAO mới hay nuôi chó. Halasz: chính CON CHÓ làm quen thêm.
 S Cần người có chó mà KHÔNG do mình chọn.
 S Được để lại chó, không muốn nuôi, mà một năm sau quen nhiều hàng xóm hơn: đáp án B.

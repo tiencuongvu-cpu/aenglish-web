@@ -263,7 +263,7 @@ A "Many fish" được nói chung. Không có hai loài nào được so tuổi.
 B Bài cho biết cách làm, không kêu gọi ai nghiên cứu thêm.
 D Có nhắc tai cá, nhưng chỉ để nói về viên đá trong đó. Không có câu nào về việc nghe.
 M Đoạn mở bằng câu hỏi thì mục đích là trả lời câu hỏi đó. Chọn đáp án có cùng đề tài với câu hỏi đầu.
-@t4e.7 71af21
+@t4e.7 0dd879
 S Ông đùa về chiếc đồng hồ hỏng: "It's right twice a day".
 S Câu in đậm: lúc cười, ông che đồng hồ bằng tay kia "as if to keep it warm". Cử chỉ nâng niu.
 S Ngày nào ông cũng đeo nó, sáng ra đeo trước cả khi đi giày.
@@ -272,7 +272,7 @@ A Đồng hồ đã dừng nhiều năm, và bài không nói vì sao hỏng hay
 B Ông tự đem chuyện đó ra đùa. Người xấu hổ sẽ giấu đi.
 C Người kể chỉ tả lại. Không có dấu hiệu nào là không hiểu câu đùa.
 M Lời nói và cử chỉ không khớp nhau thì tin cử chỉ. Đáp án đúng thường chỉ ra khoảng cách giữa hai thứ.
-@t4e.8 fa4192
+@t4e.8 dc8a49
 S Text 1: mỗi người đi scooter là bớt một người lái xe hơi.
 S Text 2: nếu không có scooter, chỉ khoảng một phần ba đi xe hơi, gần một nửa sẽ đi bộ.
 S Vậy nhiều chuyến scooter thay cho đi bộ, không thay xe hơi. Con số của Text 1 bị tính quá cao.
@@ -304,7 +304,7 @@ A Đo số loài chim gọi đúng tên, tức là kiến thức.
 B Cho biết ai hay tham gia nghiên cứu. Không đo tác dụng nào.
 D Căng thẳng thay đổi theo ngày trong tuần "whether or not they had heard any birds", tức là không nhờ chim.
 M Khi nhiều nguyên nhân trộn lẫn, bằng chứng tốt chỉ giữ lại một nguyên nhân và so với trường hợp không có nó.
-@t4e.12 71fa95
+@t4e.12 c4fd14
 S Luận điểm: thành phố "never rests", không bao giờ nghỉ, kể cả giữa đêm.
 S Cần hoạt động vào giờ mọi người thường ngủ.
 S "At three the trams still sing, at four the bakers wake": ba giờ sáng còn tàu, bốn giờ thợ bánh dậy, cửa sổ vẫn sáng.
@@ -526,7 +526,7 @@ B So lúc nói chuyện với lúc đọc to, lại chỉ ở vùng ẩm. Không
 C Đúng như Tanaka nói: tổ tiên đã thiếu âm trước khi tới vùng khô.
 D Nghe như ủng hộ khí hậu, nhưng "descend from only three ancestral languages" lại hợp với Tanaka: chỉ cần ba tổ tiên tình cờ thiếu âm.
 M "Support X over Y": đáp án phải làm X mạnh VÀ làm Y yếu. Nhiều trường hợp độc lập là cách tốt nhất để loại sự tình cờ.
-@t4h.12 050682
+@t4h.12 ce14c0
 S Ferreira nói luật cấm làm dưới ánh nến là để giữ chất lượng hàng, không phải để bảo vệ thợ khỏi làm nhiều giờ.
 S Nếu để bảo vệ thợ thì phải cấm MỌI việc ban đêm.
 S Thực tế luật chỉ cấm cắt và may vải, việc cần nhìn rõ, còn quét dọn, đóng gói, khuân vác được làm "until any hour".

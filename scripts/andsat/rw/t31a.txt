@@ -65,7 +65,7 @@ Q Based on the text, what does the speaker say about her candle?
 + It will burn out soon, but it is beautiful while it burns.
 - It has been put out by someone who is not her friend. || Nến vẫn đang cháy; "foes" chỉ là người được gọi tới nghe.
 - It will last longer because it burns at both ends. || Ngược lại: "It will not last the night".
-- It gives too little light for her friends to see by. || "It gives a lovely light!"
+- It gives far too little light for her foes and friends to see by. || "It gives a lovely light!"
 E "will not last the night" (sắp hết) NHƯNG "a lovely light" (đẹp).
 #CID M
 P When a starfish loses an arm, it can usually grow another. In most species, the lost arm simply dies. But in a few, the arm lives on by itself. Biologists who have watched this happen describe an odd creature called a comet: one large arm, which is the old one, with four tiny new arms at the end of it. The large arm contains parts of all the organs that the animal needs, and so it can feed the small ones while they grow. In these species, an attack that was meant to kill one starfish may end by producing two.
@@ -79,7 +79,7 @@ E Ý chính là phần sau "But": ở một số loài, cánh tay rời sống t
 P Pitcher plants catch insects in leaves that are shaped like cups. The rim of each cup is smooth and becomes very slippery when it is wet. Botanist Ilse Brandt noticed that on dry afternoons, ants walk around the rim in safety. She claims that these safe visits help the plant, because an ant that finds sweet liquid on the rim goes home and brings back many others, which arrive when the rim is wet again. Other botanists have taken a simpler view. A rim that cannot hold an ant on a dry afternoon is a trap that is out of order, they say, and the plant would surely do better if it could stay wet from morning to night.
 Q Which finding, if true, would most directly support Brandt's claim?
 + Plants whose rims were kept wet all day caught fewer ants altogether than plants whose rims were dry for part of the day.
-- Plants whose rims were kept wet all day caught single ants at every hour, in the morning and in the afternoon. || Không so sánh với cây có lúc khô, nên không biết việc khô có lợi hay không.
+- Plants whose rims were kept wet all day caught single ants at every hour, in the morning and in the afternoon and also at night. || Không so sánh với cây có lúc khô, nên không biết việc khô có lợi hay không.
 - Plants whose rims were dry for part of the day were visited by ants and also by beetles and flies. || Loài nào tới thăm không cho biết cây bắt được bao nhiêu.
 - Plants that grew in the shade had wetter rims than plants of the same age that grew in the sun. || Chỉ nói về độ ẩm, không nói số kiến bị bắt.
 E Nếu lúc khô là có ích thì cây lúc nào cũng ướt phải bắt được ÍT kiến hơn: đúng điều tìm thấy.
@@ -203,7 +203,7 @@ Q The student wants to correct the mistaken belief that Ride was the first woman
 + Sally Ride was the first American woman to travel in space, but Valentina Tereshkova, of the Soviet Union, had done so twenty years earlier.
 - Sally Ride, a physicist, became the first American woman to travel in space in 1983. || Không nhắc ai bay trước, nên hiểu lầm vẫn còn.
 - Valentina Tereshkova flew alone when she traveled in space in 1963. || Không nhắc tới Ride, cũng không nói Tereshkova là người đầu tiên.
-- Both Sally Ride and Valentina Tereshkova traveled in space, one of them for the United States and the other for the Soviet Union. || Không cho biết ai bay trước.
+- Both Sally Ride and Valentina Tereshkova traveled in space, one of them for the United States and the other for the Soviet Union, and Tereshkova flew alone. || Không cho biết ai bay trước.
 E Sửa hiểu lầm cần nói rõ Ride là người MỸ đầu tiên và ai đã bay TRƯỚC (1963 so với 1983).
 #SYN H
 N Coral reefs often surround a lagoon, an area of calm, shallow water.

@@ -223,7 +223,7 @@ B Likewise = tương tự. Một ưu điểm, một khuyết điểm.
 C Accordingly = theo đó. Lý tưởng không dẫn tới gãy.
 M Unfortunately vừa báo đổi chiều vừa cho biết điều sau là xấu. Câu tiếp theo nói mất "years of work" để khắc phục, xác nhận đó là trở ngại.
 
-@t23a.26 bbfefa
+@t23a.26 b0a781
 S Mục tiêu: Penny Black đổi NGƯỜI TRẢ TIỀN thế nào.
 S Trước: người nhận trả. Sau: người gửi mua tem.
 S A có cả trước và sau.
@@ -466,7 +466,7 @@ B Likewise = tương tự. Không có hai điều giống nhau.
 D In addition = thêm vào đó. Lịch trôi lệch không phải việc làm thêm.
 M Câu sau đổi sang would: chuyện giả định. Câu trước là biện pháp có thật. Hai dấu hiệu ấy gặp nhau là otherwise.
 
-@t23e.26 d0bf8b
+@t23e.26 db24c9
 S Mục tiêu: TÊN Frisbee từ đâu mà có.
 S Ghi chú: hãng bánh Frisbie, sinh viên ném khuôn bánh chơi, hãng đồ chơi lấy tên ấy.
 S D nối tên với hãng bánh và trò ném.
@@ -475,7 +475,7 @@ B Có tên hãng, không nói gì về món đồ chơi.
 C Có món đồ chơi và năm bán, không nói tên từ đâu.
 M Tìm chữ trả lời thẳng: "got its name from". Ba đáp án kia mỗi câu giữ một mảnh của câu chuyện mà không ghép lại.
 
-@t23e.27 f40427
+@t23e.27 415799
 S Mục tiêu: điểm GIỐNG giữa ếch và cóc.
 S Ghi chú chung cho cả hai: thường đẻ trứng dưới nước.
 S A nêu điều ấy, với "are alike in that".
@@ -709,7 +709,7 @@ B "Nevertheless" đòi điều trái ngược. Ở đây câu sau thuận theo.
 C "However" cũng báo ngược chiều. Chữ "less often noticed" làm nó nghe hay, nhưng bỏ however đi mới tạm được.
 M Lập luận từng bước: biết nghĩa thì tự điền, tự điền thì sót lỗi, vậy càng biết càng sót. Bước cuối của chuỗi mở bằng it follows that.
 
-@t23h.26 ef7a2c
+@t23h.26 17a1e4
 S Mục tiêu: văn bản CỔ đã giúp Tu GIẢI QUYẾT vấn đề ra sao.
 S Chuỗi: đun nóng thì thuốc lúc được lúc không. Sách cổ nói NGÂM và vắt. Tu làm ở nhiệt độ thấp, thuốc hiệu quả.
 S B có đủ sách cổ, việc đổi cách làm và kết quả.
@@ -718,7 +718,7 @@ C Có vấn đề và cách giải, nhưng mất hẳn vai trò của sách. Đ�
 D Kể nội dung sách, lại thêm "as was usual" mà ghi chú không có.
 M "How X helped Y to solve Z": phải thấy cả X, Y, Z. Gạch từng thứ trong mỗi đáp án, thiếu một là loại.
 
-@t23h.27 9434f9
+@t23h.27 191706
 S Mill Street có HAI thay đổi: phạt nặng hơn và đèn vàng lâu hơn. Giảm 38%.
 S Lake Street chỉ có MỘT: phạt nặng hơn. Giảm 31%.
 S Vậy phần của đèn vàng chỉ khoảng 38 - 31 = 7. Đáp án A: "only a small part".

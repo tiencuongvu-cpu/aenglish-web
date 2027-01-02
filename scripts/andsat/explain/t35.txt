@@ -88,7 +88,7 @@ C Máu của chính mình thì an toàn. Đáp án á quân vì có chi tiết �
 D Không bàn lượng máu.
 M "ONCE doctors began to match the groups, blood could be given SAFELY": sửa điều gì thì hết chết, điều đó là nguyên nhân.
 
-@t35a.11 4bb80c
+@t35a.11 d43eeb
 S Fontaine: học ở HAI PHÒNG nhớ tốt hơn.
 S So cho công bằng: cùng số lần học, chỉ khác số phòng.
 S Mỗi phòng một lần thắng hai lần cùng một phòng: đáp án B.
@@ -466,7 +466,7 @@ B For instance: rêu, cỏ, cây là bước tiếp theo, không phải ví dụ
 C In contrast: cây mọc được là nhờ địa y.
 M Then, at last báo một trình tự kéo dài. In time khác in time for (kịp giờ).
 
-@t35e.26 a0714e
+@t35e.26 7db4a4
 S Mục tiêu: BẰNG CHỨNG lây ngáp dính tới HIỂU cảm xúc.
 S Dưới bốn tuổi gần như không lây. Khoảng bốn tuổi bắt đầu hiểu cảm xúc người khác.
 S Hai điều cùng xuất hiện một tuổi: đáp án B.
@@ -475,12 +475,12 @@ C Nói chó cũng ngáp, không dính tới cảm xúc.
 D Chỉ nêu Ý KIẾN của nhà khoa học, và "others do not" không có trong ghi chú. Đáp án á quân.
 M Evidence là SỐ LIỆU hay SỰ VIỆC, không phải "scientists think". Nối hai ghi chú có cùng con số (four).
 
-@t35e.27 0d387f
+@t35e.27 f7b52f
 S Mục tiêu: vì sao chữ Braille DỄ SỜ hơn.
 S Night writing tới MƯỜI HAI chấm. Braille nhiều nhất SÁU, một đầu ngón tay phủ hết.
 S Đáp án C.
 A Nêu điểm giống: cả hai có chấm nổi.
-B So người dùng. Đáp án á quân vì có nhắc cả hai hệ thống.
+B So mục đích và người làm ra hai hệ thống, không so số chấm. Đáp án á quân vì có nhắc cả hai hệ thống.
 D Kể tiểu sử.
 M What made X easier than Y: cần chi tiết của cả hai và phần so that cho thấy lợi ích.
 
@@ -574,7 +574,7 @@ C Trả được nợ không chứng minh hết nghèo.
 D Chuyện con bò là một lợi ích, không phải lý do họ không giàu.
 M Đoạn bác cả hai phe thì ý chính phải có cả hai. Câu cuối (depends on what one had been TOLD) giải thích vì sao thấy thất bại.
 
-@t35h.11 9bf7b1
+@t35h.11 612521
 S Thuyết thường: khán giả làm CẦU THỦ hăng. Roos: khán giả làm TRỌNG TÀI nhẹ tay.
 S Cần: bỏ khán giả, xem cái gì đổi.
 S Chạy và sút vẫn như cũ, chỉ ưu đãi về phạt biến mất: đáp án D.
@@ -709,7 +709,7 @@ B For the same reason: phải chọn không phải vì khiêm tốn.
 D To put it simply phải nói lại cùng ý.
 M Sounds, seems, in theory rồi in practice, in fact: cặp vẻ ngoài và thực tế.
 
-@t35h.26 cee41a
+@t35h.26 0abcb7
 S Mục tiêu: bị quên vì PHƯƠNG PHÁP, KHÔNG phải vì khó tìm.
 S Không khó tìm: có ở thư viện NHIỀU thành phố. Phương pháp: dùng TOÁN, ít ai dùng.
 S Đáp án B có đủ.

@@ -97,7 +97,7 @@ C Nói kiến thích cây nhiều gai.
 D Cũng bỏ kiến, nhưng voi ăn như NHAU: bác ý ông. Đáp án á quân.
 M B và D cùng thí nghiệm, khác kết quả. Ủng hộ thì bỏ kiến phải tạo ra chênh lệch.
 
-@t41a.12 dac0c6
+@t41a.12 cf226d
 S Nhận định: chết sớm có LỢI, vì không sống lâu hơn DANH tiếng.
 S "Runners whom RENOWN outran / And the NAME DIED before the man": người khác thì tên chết trước người.
 S Anh "will NOT swell the rout" ấy: đáp án A.
@@ -466,7 +466,7 @@ B Also: câu trước khen, câu sau là chuyện buồn. Đáp án á quân.
 D Thus: cùng lỗi với so.
 M Lý do thật (xe buýt) ở câu cuối, sau chỗ trống. Chỗ trống chỉ nối khen với vắng.
 
-@t41e.26 c1a9e3
+@t41e.26 6fecab
 S Mục tiêu: VÌ SAO Fitzgerald HÁT.
 S Cô định NHẢY, nhưng người nhảy trước quá giỏi.
 S Đáp án A.
@@ -475,7 +475,7 @@ C Nói kết quả.
 D Có nói cô hát, nhưng không nói vì sao. Đáp án á quân.
 M Why: tìm so... that, because, hoặc một kế hoạch bị đổi (had planned to).
 
-@t41e.27 3162db
+@t41e.27 a0f4d9
 S Mục tiêu: quả cầu tuyết ra từ thí nghiệm HỎNG thế nào.
 S Đèn KHÔNG sáng hơn, nhưng bột rơi trông như TUYẾT.
 S Đáp án B có cả hỏng lẫn ra ý tưởng.
@@ -709,7 +709,7 @@ B Lúc ấy nó CHƯA nổi tiếng. Đáp án á quân vì cuối câu có most
 D Trước khi mất thì không có chỗ trống.
 M Xếp mốc: chưa ai biết, bị trộm, xem chỗ trống, tìm lại được. Câu này nằm giữa bị trộm và WHEN the painting was found.
 
-@t41h.26 8676d5
+@t41h.26 0c5002
 S Mục tiêu: gợi ý đóng cầu do HIỂU LẦM.
 S Đóng vì có vết NỨT. Sau mới biết vết nứt có từ 1930 và "had NOT GROWN".
 S Đáp án B có cả lý do lẫn điều bác nó.

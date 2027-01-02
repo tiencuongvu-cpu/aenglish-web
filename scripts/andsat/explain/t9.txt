@@ -88,7 +88,7 @@ B Oscar chỉ là anh trai được đem ra so sánh ("more elastic than his old
 C Họ "hated experiments", nhưng bài không kể cách làm mới nào từng thất bại.
 M Khi bài nói về cả nhóm rồi tách một người bằng "Even Lou", câu hỏi về người đó thường có đáp án ở phần tách riêng.
 
-@t9a.11 3540d1
+@t9a.11 ae1e66
 S Giả thuyết của Castellanos: cách XẾP đồ vật từ nhỏ tới lớn tạo ảo giác làm con đực trông to hơn trong mắt con cái.
 S Nếu đúng, phá thứ tự ấy thì con đực phải kém hấp dẫn đi. Ta cần một thí nghiệm thay đổi thứ tự.
 S A làm đúng vậy: đảo thứ tự thì con cái xem ít hơn, và con đực xếp lại như cũ. Cả hai phía đều cho thấy thứ tự quan trọng.
@@ -97,7 +97,7 @@ C Con già và nặng dựng công trình lớn là chuyện về tuổi, sức 
 D Đáp án á quân, vì nói về đá, vỏ sò và sức hút. Nhưng nó đo SỐ LƯỢNG, còn giả thuyết nói về THỨ TỰ.
 M Trước khi đọc đáp án, gạch chân biến số của giả thuyết (ở đây là "arrangement"). Đáp án đúng phải làm thay đổi đúng biến số đó.
 
-@t9a.12 d4d20e
+@t9a.12 97ea34
 S Nhận định cần minh họa: "people are formed by whatever they encounter in the world when they are young". Nó có hai phần: gặp một thứ, và bị thứ ấy tạo nên.
 S B có đủ cả hai: "the first object he look'd upon" là gặp, "that object he became" và "became part of him" là bị tạo nên.
 S Các câu còn lại chỉ có phần thứ nhất: thứ đứa trẻ nhìn thấy.
@@ -340,7 +340,7 @@ B Có số trứng, nhưng khác biệt là do tuổi, và câu còn nói chuồ
 C Đáp án á quân vì có đèn. Nhưng nó đo tốc độ ăn, không cho biết gà đẻ nhiều hay ít.
 M Viết ý cần chứng minh thành "X nhiều hơn thì Y nhiều hơn", rồi kiểm tra đáp án có cả X lẫn Y không. Thiếu một là loại.
 
-@t9e.12 fb956f
+@t9e.12 17f542
 S Lời khẳng định có hai ý: người kể bị cuốn hút bởi Diana, và lý do là "she enjoys following a strong person".
 S Ý thứ hai là ý khó, nên đi tìm câu có việc nghe theo một người mạnh mẽ.
 S A: "pleasure" là thích, "yielding to" là thuận theo, "an authority supported like hers" là người có uy như Diana. Đủ cả hai ý.

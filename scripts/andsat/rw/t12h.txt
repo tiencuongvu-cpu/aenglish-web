@@ -211,7 +211,7 @@ N Many people came to believe that she was the bridge's real designer.
 N In 1883, she was the first person to cross the finished bridge by carriage.
 Q The student wants to explain why some people came to think of Roebling as the designer of the bridge. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Because Roebling had studied engineering subjects and brought instructions to the workers daily for eleven years, many believed that she had designed the bridge.
-- Roebling, whose husband was the chief engineer of the Brooklyn Bridge, became in 1883 the first person to cross the finished bridge by carriage. || Không giải thích niềm tin ấy.
+- Roebling, whose husband was the chief engineer of the Brooklyn Bridge, became in 1883 the first person to cross the finished bridge by carriage after eleven years of work. || Không giải thích niềm tin ấy.
 - When her husband became too ill to visit the site in 1872, Roebling, whom many believed to be the real designer, began to study mathematics. || Có nhắc niềm tin nhưng không nêu nó là do đâu.
 - Many people believed that Roebling, and not her husband, was the real designer of the Brooklyn Bridge, which was finished and opened in 1883. || Nêu niềm tin, không nêu lý do.
 E "Why": có kiến thức + ngày nào cũng ra công trường truyền lệnh suốt 11 năm.

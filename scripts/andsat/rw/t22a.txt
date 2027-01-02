@@ -47,7 +47,7 @@ Q Which choice best describes the function of the bolded sentence in the text as
 + It reports both the recognition that an observation received and the uncertainty that still surrounds it.
 - It reveals that a student's observation has been shown to be the result of a mistake. || "nobody is sure" khác với đã chứng minh là sai.
 - It explains why a teacher had been right to tell a student that he was confused. || Tác giả đứng về phía câu hỏi của cậu.
-- It criticizes a physicist for having taken credit for a discovery that was made by a student. || Hiệu ứng mang tên cậu; "to his credit" là lời khen.
+- It criticizes a physicist for having taken credit for a discovery that was made by a student many years before. || Hiệu ứng mang tên cậu; "to his credit" là lời khen.
 E Hai vế: mang tên cậu học sinh (được công nhận) và không ai chắc nó có thật (còn bất định).
 #CTC H
 P1 The best way to reduce litter in a park is to put out more bins. Most people would rather not drop their rubbish on the grass, but few will carry it for more than fifty steps.
@@ -62,7 +62,7 @@ E Công viên gần ga (người qua đường): bỏ thùng thì rác gấp đ�
 P The following text is from A. E. Housman's 1896 poem "Loveliest of trees, the cherry now." "Now, of my threescore years and ten, / Twenty will not come again, / And take from seventy springs a score, / It only leaves me fifty more. / And since to look at things in bloom / Fifty springs are little room, / About the woodlands I will go / To see the cherry hung with snow." (A score is twenty.)
 Q Based on the text, why does the speaker decide to go to the woodlands?
 + He considers that even a long remaining life offers few chances to see the trees in bloom.
-- He believes that he has only one more spring in which to see the trees in bloom. || Ông tính còn năm mươi mùa xuân.
+- He believes that he may have only one more spring left in which to see the trees in bloom. || Ông tính còn năm mươi mùa xuân.
 - He is now an old man who wishes to see again what he saw when he was twenty. || Ông đang hai mươi: "Twenty will not come again" trong bảy mươi năm.
 - He has been told that the trees bloom only once in the course of fifty years. || Cây nở mỗi mùa xuân; năm mươi là số mùa xuân còn lại.
 E Bảy mươi trừ hai mươi còn năm mươi, mà "Fifty springs are little room" để ngắm hoa: vẫn là ít.
@@ -80,7 +80,7 @@ Q Which finding, if true, would most directly support Fontes's claim?
 + Many more small ants rode on leaves at the hours when the flies were active than at the hours when they were not, though as many leaves were carried in both.
 - Small ants that rode on leaves reached the nest sooner than small ants of the same size that walked beside the carriers. || Hợp với giả thuyết cũ: đỡ tốn sức.
 - Carriers whose leaves bore a small ant walked more slowly than carriers of leaves of the same size that bore none. || Cho thấy cái giá phải trả, chưa cho thấy mục đích bảo vệ.
-- The flies laid eggs on the heads of carriers more often than they did on the heads of the small ants that worked inside the nest. || Cho thấy kiến khuân bị tấn công, không nói kiến nhỏ có liên quan.
+- The flies laid eggs on the heads of carriers more often than they did on the heads of the small ants that worked inside the nest or cleared the ground around it. || Cho thấy kiến khuân bị tấn công, không nói kiến nhỏ có liên quan.
 E Nếu để chống ruồi thì phải nhiều vào giờ có ruồi, trong khi lượng lá như nhau.
 #COT H
 P Romeo and Juliet is a play by William Shakespeare from the 1590s about lovers whose families are enemies. A student claims that Juliet reasons that a person's name is separate from what the person really is. She is speaking to herself at night, on a balcony, and does not know that Romeo can hear her.
@@ -200,7 +200,7 @@ Q The student wants to explain why echo sounders replaced the lead line while ac
 + Though it does not bring up sand, mud, or shells from the sea floor as the lead weight did, an echo sounder can measure in seconds, from a moving ship, a depth that once took hours to measure.
 - An echo sounder can measure the depth of the sea in seconds while a ship is moving, whereas a measurement with a lead weight could take hours and required the ship to stop. || Chỉ nêu lý do thay thế, không nêu điều bị mất.
 - The lead weight, which had soft fat on the bottom, could bring up sand, mud, or shells from the sea floor, but an echo sounder, which came into use in the 1920s, brings nothing up. || Chỉ nêu điều bị mất, không nói vì sao máy mới thay thế.
-- Sailors once measured the depth of the sea with a lead weight on a long line, but since the 1920s they have been able to time a sound that is sent to the sea floor and back. || Chỉ nói hai cách đo khác nhau, thiếu cả lý do lẫn điều bị mất.
+- Sailors once measured the depth of the sea with a lead weight on a long line, but since the 1920s they have been able to time a sound that is sent to the sea floor and back in only a few seconds. || Chỉ nói hai cách đo khác nhau, thiếu cả lý do lẫn điều bị mất.
 E Đề đòi HAI ý: vì sao thay (nhanh, tàu không phải dừng) và mất gì (không còn mẫu đáy biển). Chỉ một câu có đủ cả hai.
 #SYN X
 N Archaeologists found a clay tablet and a wooden comb in the same layer of a well.

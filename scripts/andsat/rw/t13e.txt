@@ -212,5 +212,5 @@ Q The student wants to describe what the map would and would not have been usefu
 + The map shows roads and the distances between towns, but someone who wanted to know the true shape of a country would have found it of no help.
 - The map, which is almost seven meters long but only 34 centimeters high, is a medieval copy of a Roman map that has been lost. || Mô tả kích thước và nguồn gốc.
 - The Peutinger Table shows roads and towns, and it also gives the distances between the towns that it shows. || Chỉ có mặt có ích.
-- The Peutinger Table does not show the true shapes of countries or seas, and the original from which it was copied has been lost. || Chỉ có mặt không dùng được.
+- The Peutinger Table, a copy that was made in the Middle Ages, does not show the true shapes of countries or seas, and the original map has been lost. || Chỉ có mặt không dùng được.
 E Cần cả hai mặt: dùng được để đi đường (đường, khoảng cách), không dùng được để biết hình dạng.

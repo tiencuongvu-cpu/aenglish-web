@@ -56,7 +56,7 @@ Q Based on the texts, how would the author of Text 2 most likely respond to the 
 + By suggesting that a fire could bring about the very neglect that Text 1 regards as the greater danger
 - By denying that a scroll that nobody recopied would eventually have been lost to decay || Text 2 không phủ nhận việc giấy cói mục.
 - By arguing that fires destroyed more scrolls than have usually been supposed || Text 2 nói về con người, không đếm số cuộn.
-- By conceding that scholars and copyists were able to replace most of what had been burned || Ngược lại: sách "are then not replaced".
+- By conceding that scholars and copyists were able to replace most of what had been burned within a few years || Ngược lại: sách "are then not replaced".
 E Text 1: thủ phạm chính là không ai chép lại. Text 2: cháy làm mất người chép, nên chính cháy gây ra việc không ai chép lại.
 #CID H
 P The following text is from Jonathan Swift's 1726 novel Gulliver's Travels. The narrator has swum ashore after a shipwreck and fallen asleep. I attempted to rise, but was not able to stir: for, as I happened to lie on my back, I found my arms and legs were strongly fastened on each side to the ground; and my hair, which was long and thick, tied down in the same manner. I likewise felt several slender ligatures across my body, from my arm-pits to my thighs. I could only look upwards.
@@ -79,7 +79,7 @@ P Pilgrims to a medieval shrine left small wax figures there, many of them in th
 Q Which finding, if true, would most directly support Aubry's claim?
 + The shrine's records describe most of the people who brought wax figures as walking, seeing, or working without difficulty when they arrived.
 - The shrine's records show that figures of legs were brought more often than those of arms or eyes. || Loại bệnh hay gặp, không nói trước hay sau khi khỏi.
-- Letters from pilgrims describe the figures as expensive and say that families saved for months to buy them. || Giá tiền hợp với cả hai cách giải thích.
+- Letters from pilgrims describe the figures as expensive and say that families saved for months to buy them from the wax makers beside the shrine. || Giá tiền hợp với cả hai cách giải thích.
 - Letters from pilgrims ask the keepers of the shrine to pray for those who were too ill to travel there. || Cầu xin cho người đang bệnh: nghiêng về phía hy vọng, trái với nhận định.
 E Nếu tới nơi mà đã đi lại, nhìn thấy bình thường thì tượng sáp là để tạ ơn việc đã khỏi.
 #COT H
@@ -199,7 +199,7 @@ N The date of a parchment shows when the animal died, not when the page was writ
 N Large amounts of unused old parchment are very hard to find.
 Q The student wants to present evidence against the suggestion that Voynich forged the manuscript while acknowledging a limit of that evidence. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The manuscript's parchment dates from the early fifteenth century, which makes a forgery by Voynich unlikely, although such a date does not show when the pages were written on.
-- The manuscript's parchment was dated in 2009 by a laboratory at the University of Arizona, although the script in which its 240 pages are written is still unknown. || Không nói tới việc giả mạo; "although" nêu một điều khác, không phải giới hạn của bằng chứng.
+- The manuscript's parchment was dated in 2009 by a laboratory at the University of Arizona, although the script in which its 240 pages are written is still unknown to those who study it. || Không nói tới việc giả mạo; "although" nêu một điều khác, không phải giới hạn của bằng chứng.
 - Because the date of a parchment shows only when the animal died, Voynich, who bought the manuscript in 1912, may have written on its pages himself. || Dùng giới hạn để ủng hộ giả thuyết giả mạo, ngược mục tiêu.
 - Since large amounts of unused old parchment are very hard to find, and the manuscript has about 240 pages, Voynich is unlikely to have forged it. || Có bằng chứng chống giả mạo nhưng thiếu phần thừa nhận giới hạn.
 E Hai yêu cầu: bằng chứng chống (da từ đầu thế kỷ 15) VÀ giới hạn (niên đại da không cho biết lúc viết).

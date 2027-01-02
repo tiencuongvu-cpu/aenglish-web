@@ -78,7 +78,7 @@ E Góc nhô ra gặp nhiều hơi nước → mọc nhanh hơn → càng nhô ra
 P A swimming teacher thinks that children learn to float sooner if they are first taught to blow bubbles under the water. Another teacher says that the bubbles are fun but make no difference. They teach two classes of the same age in the same pool. They have argued about it for years, in the friendly way of people who share an office. Each of them can name a child who proves the point, and each of them has forgotten the children who do not. This summer, they have at last agreed to keep a list and to count the lessons.
 Q Which finding, if true, would most directly support the first teacher?
 + Children who had been taught to blow bubbles floated after four lessons, and other children of the same age after seven.
-- Children who had been taught to blow bubbles said that they enjoyed their lessons more than other children did. || Ủng hộ ý "fun", không nói gì về việc nổi sớm hơn.
+- Children who had been taught to blow bubbles said that they enjoyed their lessons more than other children did and came to more of them. || Ủng hộ ý "fun", không nói gì về việc nổi sớm hơn.
 - Children who learned to float after four lessons were able to swim by the end of the summer. || Không nhắc tới việc thổi bong bóng.
 - Children who were older learned to blow bubbles more quickly than children who were younger. || Nói về tuổi và bong bóng, không về nổi.
 E So nhóm có học thổi bong bóng với nhóm không học, đo số buổi tới khi nổi được: 4 và 7.

@@ -195,7 +195,7 @@ N Many ragas are associated with a particular time of day or season.
 Q The student wants to contrast a performer's role in Indian and European classical music for an audience already familiar with ragas. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Whereas a performer in the European tradition usually plays notes that a composer has written down, a performer of a raga improvises, sometimes for more than an hour.
 - A raga, the melodic framework used in Indian classical music, gives a performer a set of notes and characteristic phrases within which to improvise. || Giải thích điều người nghe đã biết, thiếu phía châu Âu.
-- In European classical music, a performer usually plays what a composer has written, but many ragas are associated with a particular time of day or season. || Vế sau không nói về vai trò người biểu diễn.
+- In European classical music, a performer usually plays what a composer has written, but many ragas are associated with a particular time of day or season in the Indian tradition. || Vế sau không nói về vai trò người biểu diễn.
 - Raga, the melodic framework used in Indian classical music, asks something of a performer that is different from what European classical music usually asks. || Nói "khác" mà không nói khác thế nào, lại định nghĩa thừa.
 E Người nghe đã biết raga: không cần định nghĩa; nêu thẳng vai trò: ứng tấu và chơi theo bản viết.
 #SYN H

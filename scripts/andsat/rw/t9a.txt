@@ -78,7 +78,7 @@ E "It made them conspicuous and gave people a chance to talk about them".
 P Bowerbirds build elaborate structures of twigs and decorate the ground before them with stones and shells. In one species, males place small objects near the entrance and larger ones farther away. Biologist Rhea Castellanos proposes that this arrangement is an optical trick: seen by a female from inside, the graded objects appear equal in size, which makes the court look smaller and the male who stands on it look larger.
 Q Which finding, if true, would most directly support Castellanos's proposal?
 + When researchers reversed the order of the objects, females watched the males for less time, and the males soon restored the original order.
-- Males that collected the greatest number of stones and shells attracted more females than males that collected only a few of them. || Nói về số lượng, không nói về cách xếp theo cỡ.
+- Males that collected the greatest number of stones and shells attracted more females than males that collected only a few of them or none at all. || Nói về số lượng, không nói về cách xếp theo cỡ.
 - Males that built the largest structures of twigs were usually older and heavier than males whose structures were small. || Nói về tuổi và công trình, không phải ảo giác thị giác.
 - Females visited several structures before choosing a mate, and they often returned to a structure that they had visited earlier. || Hành vi chọn bạn nói chung, không liên quan thứ tự đồ vật.
 E Giả thuyết đặt vào THỨ TỰ cỡ đồ vật. Đảo thứ tự thì hiệu quả giảm và con đực xếp lại: thứ tự có tác dụng thật.
@@ -86,7 +86,7 @@ E Giả thuyết đặt vào THỨ TỰ cỡ đồ vật. Đảo thứ tự thì
 P "There Was a Child Went Forth" is a poem by Walt Whitman that first appeared in 1855. In the poem, Whitman suggests that people are formed by whatever they encounter in the world when they are young. It lists the sights and sounds of an ordinary childhood, from the animals in a farmyard to the streets of a town.
 Q Which quotation from the poem most effectively illustrates the claim?
 + "And the first object he look'd upon, that object he became, / And that object became part of him for the day or a certain part of the day, / Or for many years"
-- "The mother at home quietly placing the dishes on the supper-table, / The mother with mild words, clean her cap and gown" || Tả người mẹ, chưa nói điều gì hình thành đứa trẻ.
+- "The mother at home quietly placing the dishes on the supper-table, / The mother with mild words, clean her cap and gown, a wholesome odor falling off her person and clothes as she walks by" || Tả người mẹ, chưa nói điều gì hình thành đứa trẻ.
 - "The streets themselves and the facades of houses, and goods in the windows, / Vehicles, teams, the heavy-plank'd wharves" || Chỉ liệt kê cảnh phố.
 - "The strata of color'd clouds, the long bar of maroon-tint away solitary by itself" || Chỉ tả mây.
 E "That object he became... became part of him": điều gặp phải trở thành một phần con người.

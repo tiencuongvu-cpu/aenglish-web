@@ -45,7 +45,7 @@ E "dread", "in awful fear", "no escape", "encompassed about with terrors": nỗi
 P A lake in Indonesia turned from blue to red in 2016, and visitors blamed the ghosts that are said to live in it. Scientists had a different answer. Gas rises from the volcano beneath the lake and changes the chemistry of the water, and with it the color. **There are three lakes on the same mountain, and each of them changes on its own.** One may be green while another is black. The people of the village below do not quarrel with the scientists. The ghosts, they say, are of three kinds, and it is natural that they should not agree.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It gives a fact for which the villagers offer an explanation of their own.
-- It gives evidence that the scientists were wrong about the volcano. || Dân làng "do not quarrel with the scientists", và câu này không bác bỏ gì.
+- It gives evidence that the scientists were wrong about the effect of the volcano. || Dân làng "do not quarrel with the scientists", và câu này không bác bỏ gì.
 - It explains why gas from the volcano changes the color of the water. || Cơ chế đã nói ở câu trước.
 - It shows that visitors had confused one of the lakes with another. || Không có sự nhầm lẫn nào.
 E Ba hồ đổi màu độc lập; cuối đoạn, dân làng giải thích: ba loại hồn ma không đồng ý với nhau.
@@ -54,7 +54,7 @@ P1 To find out whether a dog understands a word, ask it to fetch. Dogs that are 
 P2 A dog called Biscuit brought the right toy nine times in ten when his owner asked for it. We then asked the owner to wear dark glasses and to keep her head still. Biscuit now brought the right toy about as often as he would have by chance. When she took off the glasses, he was clever again.
 Q Based on the texts, what do the observations in Text 2 suggest about the test in Text 1?
 + That a dog may pass it by following a person's eyes rather than by understanding the word
-- That a dog may fail it because the word that is used is one that it has never heard || Biscuit nghe cùng các từ ấy và làm được khi cô không đeo kính.
+- That a dog may fail it because the word that is used is one that it has never heard from its owner || Biscuit nghe cùng các từ ấy và làm được khi cô không đeo kính.
 - That a dog may pass it only when it is asked to fetch a toy that it likes || Không nói gì về sở thích.
 - That a dog may fail it because it is afraid of people who wear dark glasses || Nó vẫn mang đồ chơi về, chỉ là chọn như ngẫu nhiên.
 E Che mắt và giữ yên đầu thì nó chỉ đoán mò: nó dựa vào ánh mắt chủ, không dựa vào từ.

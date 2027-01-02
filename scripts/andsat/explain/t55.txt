@@ -38,7 +38,7 @@ A Impossible = không thể. Ông mất "about a month" để xếp lại, tức
 B Colorful = nhiều màu. Các mặt khối có màu thật, nhưng chữ "almost" và cụm "in its origin" đang nói về cách nó ra đời.
 C Profitable = sinh lời. Tiền bạc thuộc về vế "sold in the hundreds of millions", còn lúc khởi đầu thì chưa ai nghĩ tới bán.
 M Câu cuối hay gói lại câu đầu bằng từ khác. "Did not set out to" và incidental cùng nói một chuyện.
-@t55a.6 eb8dc6
+@t55a.6 989d0c
 S Đoạn văn mở bằng tên và địa chỉ của một người, tức là lời giới thiệu nhân vật.
 S Nét đáng nhớ là sự trái ngược: ông là một trong "the most noticeable members" nhưng "about whom little was known".
 S Lựa chọn B giữ cả hai nửa ấy: ai cũng để ý tới ông mà gần như không ai biết gì về ông.
@@ -294,7 +294,7 @@ A Người ta thả lươn đánh dấu để THEO DÕI dòng nước, không ai
 B Bài nói mưa lấy chút axit từ không khí và đất, không so mưa vùng này với nơi khác.
 D Không câu nào nhắc tới nhà cửa hay sự an toàn khi xây trên đồi.
 M Ý chính phải phủ được câu đầu lẫn phần giải thích. Chi tiết lạ như con lươn thường bị đem ra làm bẫy.
-@t55e.11 b7584c
+@t55e.11 755606
 S Menon cho rằng nhạc nhanh khiến người ta nhai nhanh. Người bồi bàn cho rằng trời sắp mưa mới là lý do.
 S Muốn nghiêng về Menon phải giữ thời tiết như nhau và chỉ đổi nhịp nhạc.
 S D làm đúng thế: "the same clear weather", nhạc nhanh thì khách ăn xong sớm hơn nhạc chậm.
@@ -302,7 +302,7 @@ A Số khách tới quán nhiều hay ít không cho biết họ ăn nhanh hay c
 B Nhạc to làm khó nói chuyện. Menon nói về nhịp nhanh chậm, không nói về âm lượng.
 C Mây đen làm khách ăn nhanh là bằng chứng cho người bồi bàn, tức là cho cách giải thích kia.
 M Có hai cách giải thích cạnh tranh thì tìm kết quả giữ nguyên yếu tố của bên này và chỉ thay đổi yếu tố của bên kia.
-@t55e.12 3ac922
+@t55e.12 9d5ca1
 S Nhận định cần hai thứ trong câu trích: tình yêu của chồng, và sự so sánh với của cải.
 S B có cả hai: "I prize thy love more than whole mines of gold", rồi thêm "all the riches that the East doth hold".
 S "More than" cho thấy tình yêu được đặt cao hơn, khớp với "finds the love worth more".
@@ -422,7 +422,7 @@ B Cho biết rắn sống ở đâu và mang làm bằng gì. Chất liệu khô
 C Nói về các loài rắn khác cũng dẹt cổ được, không đụng tới lý do phùng mang.
 D Giải thích NHỜ ĐÂU rắn phùng mang được. Đây là đáp án á quân: nó trả lời "how" trong khi đề hỏi "what for".
 M Purpose trả lời câu "để làm gì". Lựa chọn tả cấu tạo hay cách hoạt động thì chưa đủ.
-@t55e.27 c779f7
+@t55e.27 5a620c
 S Mục tiêu: nhấn lợi ích cho SỨC KHỎE của con người.
 S Chỉ ghi chú 4 chạm tới cơ thể: cách nấu này "frees a vitamin that the body cannot otherwise take from corn".
 S D giới thiệu cách nấu rồi nêu đúng lợi ích đó.
@@ -510,7 +510,7 @@ A Vết rách và vết cà phê đều có sau khi in, mà cô xử lý khác n
 B Bản sao là lời khuyên cho chủ muốn bản đồ sạch. Nó không giúp cô quyết định với từng vết.
 D Hình con ngựa do một đứa trẻ vẽ, không ai nổi tiếng, mà cô vẫn giữ lại.
 M Muốn tìm quy tắc ẩn, lấy một trường hợp được làm và một trường hợp không làm, rồi hỏi chúng khác nhau ở điểm nào.
-@t55h.11 8f51d7
+@t55h.11 719e95
 S Hai cách giải thích khác nhau ở chỗ con cái ÍT ĐI lúc nào. Reid: ngay trong trứng, vì tổ ấm lên. Lunt: về sau, vì bị mòng biển bắt.
 S Lunt còn tin "as many females hatch there as ever". Chỉ cần đếm con non lúc vừa nở là phân định được.
 S A đếm đúng lúc đó: con đực non nhiều hơn so với năm mươi năm trước. Reid đúng ở điểm Lunt phủ nhận.

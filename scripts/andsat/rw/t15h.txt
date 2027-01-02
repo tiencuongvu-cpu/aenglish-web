@@ -197,8 +197,8 @@ N Fencing reduced the number of rabbits by about 40 percent in the first year.
 N By the fourth year, fencing had reduced their number by 75 percent.
 Q The student wants to argue that a method's early results can be misleading. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Poison killed about 90 percent of the rabbits in the first year and fencing removed only 40 percent, but by the fourth year only the fenced farms still had fewer rabbits.
-- By the fourth year, fencing had reduced the number of rabbits by 75 percent, although it had reduced their number by only about 40 percent in the first year. || Chỉ có một phương pháp; cho thấy hàng rào tốt dần, chưa cho thấy kết quả ban đầu đánh lừa khi so sánh.
-- Tane Rewi, who studied three farms in New Zealand, found that poison and fencing can both reduce the number of rabbits on a farm in the first year. || Không nói điều gì xảy ra sau đó.
+- In the first year, poison killed about 90 percent of the rabbits on some farms, more than twice the share by which fencing reduced the number of rabbits on others. || Chỉ so kết quả năm ĐẦU; thiếu chuyện về sau nên chưa thấy nó đánh lừa.
+- Tane Rewi, who studied three farms in New Zealand, found that poison and fencing can both reduce the number of rabbits on a farm in the first year and that farmers can use either one. || Không nói điều gì xảy ra sau đó.
 - Because poison killed about 90 percent of the rabbits in the first year, farmers who want quick results may find it more useful than fencing. || Khuyên theo kết quả ban đầu, đúng cái bẫy mà học sinh muốn cảnh báo.
 E Cần kết quả đầu (thuốc độc thắng) VÀ kết quả sau (hàng rào thắng) để thấy năm đầu đánh lừa người xem.
 #SYN X
@@ -209,7 +209,7 @@ N Nine of the 60 women owned warehouses.
 N Most of the 60 women sold cloth from a single stall.
 Q The student wants to challenge the officials' description without suggesting that it was wrong about every trader. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Although most of the 60 women whose books Adeyemi studied sold cloth from a single stall, nine owned warehouses, and one made sales equal to the yearly wages of 200 dockworkers.
-- Officials described the women who sold cloth in Lagos as petty traders, but Adeyemi's study of their account books shows that these women in fact owned warehouses. || Khái quát quá: chỉ chín trong 60 người có kho.
+- Officials described the women who sold cloth in Lagos as petty traders, but Adeyemi's study of their account books shows that these women in fact owned warehouses and sold as much as 200 dockworkers earned in a year. || Khái quát quá: chỉ chín trong 60 người có kho.
 - Adeyemi, who studied the account books of 60 women who sold cloth in Lagos between 1890 and 1910, found that most of them sold it from a single stall. || Ủng hộ lời của quan chức, không thách thức.
 - Between 1890 and 1910, some women in Lagos sold cloth from a single stall and others from warehouses, but officials at the time described both as petty traders. || Không cho biết quy mô để thấy lời mô tả sai; câu "sold from warehouses" cũng không có trong ghi chú.
 E Hai vế: nhượng bộ (phần lớn chỉ có một sạp) và phản bác bằng số liệu cụ thể (kho hàng, doanh thu khổng lồ).

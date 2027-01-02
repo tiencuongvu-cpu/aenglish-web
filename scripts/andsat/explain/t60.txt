@@ -518,7 +518,7 @@ A So có tranh với không tranh. Nhận định bàn hai LOẠI tranh.
 B Đo thời gian và sự thích thú, không đo trẻ nhớ bao nhiêu.
 C Hai loại tranh cho kết quả như nhau thì việc phải suy luận không có tác dụng. Điều này làm yếu nhận định.
 M Nhận định có "even if" thì đáp án hay nhất thường chứa luôn trường hợp ấy, ở đây là "which they liked better".
-@t60h.12 c490e1
+@t60h.12 0b39ff
 S Nhận định: DÙ đã tuyên bố chia tay, ông vẫn HY VỌNG nàng cứu lại tình yêu.
 S Ở C, "if thou wouldst" là nếu nàng muốn. "From death to life thou might'st him yet recover" là nàng còn có thể đưa nó từ cõi chết về.
 S Chữ "yet" (vẫn còn) chính là niềm hy vọng.

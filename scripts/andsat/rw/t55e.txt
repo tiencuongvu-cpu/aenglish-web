@@ -78,7 +78,7 @@ E Mưa hơi chua khoét đá → có lỗ và đường ngầm → sông "disapp
 P Every summer evening, the owner of an outdoor café plays music, and she has noticed that her guests eat faster on some evenings than on others. A waiter says that they hurry when it looks like rain. Nutritionist Ravi Menon claims that it is the music: people chew in time with what they hear, so that a quick tune makes for a quick meal. The owner does not know whom to believe. She likes her guests to enjoy their meal, but she also likes to have a free table at eight o'clock. For the next month, she has promised to write down three things every evening: what was played, what the sky looked like, and when the plates were empty.
 Q Which finding, if true, would most directly support Menon's claim?
 + On evenings with the same clear weather, guests finished sooner when fast music was played than when slow music was played.
-- On evenings when dark clouds could be seen, guests finished sooner than they did when the sky was clear. || Đây là bằng chứng cho lời của người phục vụ: trời sắp mưa thì ăn vội.
+- On evenings when dark clouds could be seen, guests finished sooner than they did when the sky was clear and when no rain was expected. || Đây là bằng chứng cho lời của người phục vụ: trời sắp mưa thì ăn vội.
 - On evenings when the music was very loud, guests said that they found it hard to hear each other speak. || Nói về âm lượng và trò chuyện, không nói về tốc độ ăn.
 - On evenings when no music was played, fewer guests came to the café than came when there was music. || Nói số khách đến, không nói họ ăn nhanh hay chậm.
 E Cần giữ THỜI TIẾT như nhau, chỉ đổi NHỊP nhạc, và thấy nhịp nhanh thì ăn nhanh.
@@ -87,7 +87,7 @@ P "To My Dear and Loving Husband" is a poem by Anne Bradstreet, first published 
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "I prize thy love more than whole mines of gold, / Or all the riches that the East doth hold."
 - "My love is such that rivers cannot quench," || Đây là tình yêu của chính bà, và được so với sông nước, không phải của cải.
-- "Thy love is such I can no way repay; / The heavens reward thee manifold, I pray." || Nói bà không đền đáp nổi, không đặt tình yêu cạnh vàng bạc.
+- "Thy love is such I can no way repay; / The heavens reward thee manifold, I pray. / Then while we live, in love let's so persever, / That when we live no more we may live ever." || Nói bà không đền đáp nổi, không đặt tình yêu cạnh vàng bạc.
 - "If ever two were one, then surely we. / If ever man were loved by wife, then thee." || Nói hai người gắn bó, không có so sánh với sự giàu có.
 E Claim cần: tình yêu CỦA CHỒNG ("thy love") + của cải ("mines of gold", "riches") + hơn ("more than").
 #COQ M
@@ -222,5 +222,5 @@ Q The student wants to emphasize a benefit of the process for people's health. W
 + Cooking corn in water with lime, a white mineral powder, frees a vitamin that the body cannot otherwise take from it.
 - Cooking corn in water with lime loosens its skin, so that cooks can grind it into dough for tortillas. || Đây là lợi ích cho việc nấu nướng, không phải cho sức khỏe.
 - Cooks in Mexico have been preparing corn in water with lime, a white mineral powder, for over 3,000 years. || Nói lịch sử lâu đời của cách làm, không nêu lợi ích nào.
-- Europeans took corn home with them, but they did not take with them the process of cooking it with lime. || Kể chuyện người châu Âu bỏ sót cách nấu, không nói điều đó lợi gì cho sức khỏe.
+- Europeans took corn home with them, but they did not take the process, which cooks in Mexico had used for more than 3,000 years. || Kể chuyện người châu Âu bỏ sót cách nấu, không nói điều đó lợi gì cho sức khỏe.
 E "benefit... for people's health" → chi tiết VITAMIN mà cơ thể không lấy được nếu không nấu như vậy.

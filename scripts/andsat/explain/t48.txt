@@ -70,7 +70,7 @@ B Họ quên ý vì phải CHỜ lượt, không phải vì không nghe nhau.
 D Người ta tự thấy ý mình dở, Text 2 không so chất lượng. Mở đầu cũng granting nên là đáp án á quân.
 M FAIR comparison: muốn biết nói chung có ích không thì giữ số người bằng nhau, chỉ đổi cách làm.
 
-@t48a.9 0ba890
+@t48a.9 e5c7e4
 S Phụ nữ là tấm GƯƠNG soi người đàn ông "at TWICE its natural size".
 S Không có sức ấy thì không có chiến công: "The glories of all our wars would be UNKNOWN".
 S Đàn ông dựa vào đó để tin mình lớn: đáp án D.
@@ -88,7 +88,7 @@ C Ông vẽ bằng ngón tay, nhưng không nói chờ sơn khô.
 D Học trò chỉ kể lại.
 M Hỏi lý do thì tìm câu chính ông giải thích: Titian EXPLAINED to a friend that...
 
-@t48a.11 afbfcd
+@t48a.11 0ad4cc
 S Ricci: BẤM được cái gì đó thì thấy chờ ngắn hơn, dù nút không có tác dụng.
 S Cần: thời gian chờ như nhau, nút KHÔNG nối, người bấm đoán ngắn hơn.
 S Cửa đều sáu giây, người bấm đoán bốn, người không có nút đoán bảy: đáp án C.
@@ -97,7 +97,7 @@ B Cả hai nhóm đều đoán bảy: bác ông.
 D Nút CÓ nối, nên người bấm chờ ít hơn thật. Cũng có số 4 và 7 nên là đáp án á quân.
 M Phân biệt thời gian THẬT với thời gian CẢM THẤY. Waited là thật, guessed là cảm thấy.
 
-@t48a.12 1a4cc1
+@t48a.12 7ba294
 S Nhận định: cảnh vật như SỐNG và muốn BẮT cậu.
 S "Like a LIVING thing", "with PURPOSE of its own", "STRODE after me".
 S Đáp án B.
@@ -331,7 +331,7 @@ C Nghiên cứu ấy tới sau và bác lời khuyên.
 D Ở London dị ứng nhiều, nên không hề có ích. Đáp án á quân vì dùng đúng hai nơi.
 M "The advice was soon TURNED AROUND": kết quả ngược lời khuyên. Meant to prevent mà lại gây thêm.
 
-@t48e.11 b59071
+@t48e.11 d5f26f
 S Dijkstra: mỗi con mèo học tiếng kêu nào làm được việc với CHỦ CỦA NÓ.
 S Vậy tiếng ấy là riêng giữa mèo và chủ.
 S Chủ hiểu mèo mình, KHÔNG hiểu mèo lạ: đáp án B.
@@ -475,7 +475,7 @@ C Nói có từ chối, không có lý do.
 D Nói ông làm nghề khác THAY VÀO, chưa nói vì sao. Đáp án á quân.
 M Instead of cho biết ông làm gì khác, không cho biết lý do. Why thì tìm because.
 
-@t48e.27 f3a4a2
+@t48e.27 f1b021
 S Mục tiêu: VẤN ĐỀ khiến lái buôn dùng giấy.
 S Nghìn đồng tiền sắt nặng "SEVERAL KILOGRAMS".
 S Đáp án D nối nặng với việc gửi tiền, cầm biên nhận.
@@ -718,7 +718,7 @@ B Có giọng Mỹ, không có việc từ chối.
 C Có điều lạ (giọng hay hơn mà không nhận), thiếu lý do. Đáp án á quân.
 M Although cho phần lạ, because cho phần lý do. Câu có cả hai chữ ấy thường trúng mục tiêu hai phần.
 
-@t48h.27 74909e
+@t48h.27 bd964e
 S Mục tiêu: nhờ THỐNG NHẤT mẫu ren mà nhiều xưởng làm CHUNG được việc lớn.
 S Cần cầu nối: cùng mẫu, nên các phần LẮP VỪA, nên chín mươi máy xong trong chín mươi ngày.
 S Đáp án A.

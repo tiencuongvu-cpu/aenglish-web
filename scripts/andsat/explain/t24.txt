@@ -574,7 +574,7 @@ B Bài không khuyên người đọc đừng tin sách.
 D Bài không nói vì sao chẳng ai báo. Chỉ nói là không ai viết thư.
 M Câu cuối có khuôn "was not found out by A; it was found out by B". Ý chính giữ nguyên khuôn: not through A but through B. Subject ở đây là vật lý, form là các phần của mục từ.
 
-@t24h.11 e9e813
+@t24h.11 80c7b5
 S Đề hỏi bằng chứng cho LÝ DO: không khí khô làm dây thanh cứng, khó giữ đúng nốt.
 S Phép thử: cùng người, thở khô rồi thở ẩm, đo độ lệch nốt.
 S D: thở khô thì lệch nhiều hơn.
@@ -709,7 +709,7 @@ C "It makes little difference what the work is" ngược hẳn với hai thí ng
 D Thí nghiệm đã có rồi, kể ngay ở trên.
 M Câu cuối có hai nơi làm việc: bếp và phòng thiết kế. Chúng ứng với gọt khoai và câu đố. Lời nối phải nói rằng hai loại ấy khác nhau.
 
-@t24h.26 db4efb
+@t24h.26 fe9ff4
 S Mục tiêu có hai phần. Một: trang trại đứng KHÔNG phải lúc nào cũng tốt hơn cho khí hậu. Hai: nhận một ưu điểm KHÔNG phụ thuộc nguồn điện.
 S Phần một: điện than thì thải nhiều hơn rau chở xe tải. Phần hai: luôn tiết kiệm nước.
 S D có cả hai.
@@ -718,7 +718,7 @@ B Nói rau ngoài đồng thải ít hơn mà quên trường hợp điện gió
 C Có cả mặt tốt và mặt xấu, nhưng mặt tốt (điện gió) LẠI phụ thuộc nguồn điện. Đây là đáp án á quân.
 M Đọc kỹ điều kiện kèm theo trong mục tiêu: "that does not depend on the source of their electricity". Nó được viết ra chỉ để loại C. Chữ "always" trong D khớp với điều kiện ấy.
 
-@t24h.27 8eeea3
+@t24h.27 4b1108
 S Báo nói Hill Road hiệu quả gấp BỐN, vì tăng 40% so với 10%.
 S Nhưng tính số sách: Hill Road thêm 400 cuốn, trung tâm thêm 2,000 cuốn, gấp NĂM lần.
 S C đặt hai cách đo cạnh nhau để lật kết luận.

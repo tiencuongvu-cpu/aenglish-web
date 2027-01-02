@@ -199,7 +199,7 @@ N The dancers who came before her were so good that she decided to sing instead.
 N She won first prize.
 Q The student wants to explain why Fitzgerald sang in the contest. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Fitzgerald had planned to dance, but the dancers before her were so good that she decided to sing.
-- Fitzgerald, an American singer, won first prize in a contest at the Apollo Theater in 1934. || Nói kết quả, không nói VÌ SAO cô hát.
+- Fitzgerald, an American singer, won first prize in a contest at the Apollo Theater in 1934, when she was seventeen. || Nói kết quả, không nói VÌ SAO cô hát.
 - Fitzgerald was only seventeen when she entered a contest at the Apollo Theater in Harlem. || Nói tuổi, không nói lý do.
 - Fitzgerald sang in a contest at the Apollo Theater in 1934 and won first prize. || Có nói cô hát, nhưng không nói vì sao.
 E "why": người múa trước quá giỏi nên cô đổi sang HÁT.
@@ -211,7 +211,7 @@ N The lamp was no brighter, but the bits sank slowly and looked like falling sno
 N He put a tiny church in the ball and began to sell snow globes.
 Q The student wants to explain how the snow globe came out of an experiment that had failed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Perzy's ball of water and white powder did not make a lamp brighter, but the powder looked like falling snow, which gave him the idea for the snow globe.
-- Perzy, who made instruments for surgeons in Vienna around 1900, put a tiny church in a glass ball and began to sell snow globes. || Không nhắc tới thí nghiệm hay việc nó thất bại.
+- Perzy, who made instruments for surgeons in Vienna around 1900, put a tiny church in a glass ball and began to sell snow globes with water and white powder in them. || Không nhắc tới thí nghiệm hay việc nó thất bại.
 - Perzy wanted to make a lamp shine more brightly in an operating room, so he put a glass ball in front of it. || Nói ý định ban đầu, chưa nói thất bại và quả cầu tuyết.
 - Snow globes contain water and bits of a white powder that sink slowly and look like falling snow. || Chỉ tả quả cầu tuyết.
 E Cần đủ hai phần: thí nghiệm THẤT BẠI (đèn không sáng hơn) → nảy ra quả cầu tuyết.

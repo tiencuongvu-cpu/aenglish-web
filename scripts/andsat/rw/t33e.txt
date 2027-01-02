@@ -80,7 +80,7 @@ Q Which finding, if true, would most directly support Lindqvist's claim?
 + On a survey, most riders said that they would enjoy a conversation but that the other riders would not.
 - On a survey, most riders said that they preferred reading to any kind of conversation. || Trái với ý "would like to talk".
 - On a survey, most riders said that they had taken the same bus for more than a year. || Chỉ cho biết họ đi lâu, không nói họ nghĩ gì.
-- On a survey, most riders said that the bus was too noisy for a conversation. || Đưa ra lý do KHÁC (ồn) cho sự im lặng.
+- On a survey, most riders said that the bus was too noisy for a conversation with the person next to them. || Đưa ra lý do KHÁC (ồn) cho sự im lặng.
 E Claim có hai vế: mình MUỐN nói chuyện, nhưng nghĩ người khác KHÔNG muốn. Đáp án có cả hai.
 #COT M
 P "There is no Frigate like a Book" is a poem by Emily Dickinson that was written around 1873. In the poem, Dickinson claims that even people without money can travel by reading. It is only eight lines long, and it speaks of ships, horses, and roads.
@@ -200,7 +200,7 @@ Q The student wants to explain why a certain kind of lesson helps children with 
 + Since children with dyslexia often have trouble connecting letters with sounds, lessons that practice the two together help many of them.
 - Dyslexia, a condition that makes reading difficult, has nothing to do with a person's intelligence. || Định nghĩa và điều chỉnh hiểu lầm; không nhắc bài học.
 - Teachers once believed that children with dyslexia were lazy, but lessons can help many of these children. || Không nói bài học LOẠI nào và vì sao có ích.
-- Children with dyslexia, a condition that has nothing to do with intelligence, often have trouble connecting letters with sounds. || Nêu khó khăn, thiếu bài học.
+- Children with dyslexia, a condition that has nothing to do with intelligence, often have trouble connecting letters with sounds when they read. || Nêu khó khăn, thiếu bài học.
 E "why a certain kind of lesson helps": khó khăn (nối chữ với âm) + bài học luyện đúng chỗ đó.
 #SYN M
 N Raku is a kind of Japanese pottery that was first made in the sixteenth century.

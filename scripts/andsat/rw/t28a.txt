@@ -88,7 +88,7 @@ K "What did surprise her" báo ý chính ở phía sau. Coi chừng đáp án th
 P When clocks are moved forward one hour in spring, the number of traffic accidents rises for several days. Most researchers have blamed lost sleep. Transport analyst Rui Fontana proposes another cause. On the Monday after the change, people who drive to work at seven are driving in the dark again, as they were a month before. Fontana claims that it is this darkness, and not tiredness, that is mainly to blame.
 Q Which finding, if true, would most directly support Fontana's claim?
 + After the change, accidents rose between six and eight in the morning but not at other times of the day, even among drivers who said that they had slept badly.
-- After the change, drivers who said that they had slept badly had more accidents than drivers who said that they had slept well. || Ủng hộ lời giải thích bằng giấc ngủ, trái với Fontana.
+- After the change, drivers who said that they had slept badly had more accidents than drivers who said that they had slept well, and most of those accidents were slight. || Ủng hộ lời giải thích bằng giấc ngủ, trái với Fontana.
 - In autumn, when clocks are moved back an hour, the number of accidents in the evening rises for several days. || Có liên quan tới bóng tối, nhưng là mùa khác và không loại được nguyên nhân mệt mỏi vào mùa xuân.
 - After the change, the number of accidents rose by about as much in cities as it did on roads in the countryside. || Không phân biệt bóng tối với mệt mỏi.
 E Mệt thì tai nạn phải tăng cả ngày; nếu chỉ tăng vào giờ trời tối, kể cả ở người thiếu ngủ, thì bóng tối là thủ phạm.

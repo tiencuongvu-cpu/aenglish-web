@@ -89,7 +89,7 @@ A Ông giỏi địa lý và vẽ đúng nước mình. Không cho biết ông c
 B Lỗi xuất hiện ở bản đồ vẽ SAU, tức là người sau chép của ông. Không nói ông lấy thông tin từ đâu.
 D Hình con vật tưởng tượng là trang trí, bản đồ thời đó hay có.
 M Muốn biết ai là nguồn, hỏi nguồn đó biết gì và KHÔNG biết gì. Chỗ thiếu sót cũng là bằng chứng.
-@t8a.12 f15268
+@t8a.12 2bedc5
 S Luận điểm có hai phần: Edna KHÔNG THOẢI MÁI với sự cởi mở, và những người kia coi là BÌNH THƯỜNG.
 S Edna muốn đọc cuốn sách "in secret and solitude", nghe bước chân là giấu đi.
 S "Though none of the others had done so": người khác đọc công khai. Đủ cả hai phần.
@@ -284,7 +284,7 @@ A Gia đình chính là bên chưa mua nổi.
 B Không đoạn nào nói về cách đối xử với người làm.
 C Text 2 chỉ nói về GIÁ, không nói nhanh chậm.
 M Text 2 chia người đọc thành hai nhóm (large farm, family). Đáp án đúng giữ cả hai nhóm, mỗi nhóm một kết quả.
-@t8e.9 812140
+@t8e.9 e060b9
 S Câu hỏi: điều gì ĐÃ BIẾT về cuốn sách?
 S "Tests show that the pages were made in the early 1400s": biết niên đại.
 S Những điều khác đều chưa ai biết.

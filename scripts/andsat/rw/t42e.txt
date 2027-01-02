@@ -37,7 +37,7 @@ E "useless to a friend" ↔ với nhà khoa học thì CÓ GIÁ TRỊ, vì chai 
 P The following text is H.D.'s 1914 poem "Oread." In Greek myth, an oread is a spirit of the mountains. Whirl up, sea— / Whirl your pointed pines, / Splash your great pines / On our rocks, / Hurl your green over us, / Cover us with your pools of fir.
 Q Which choice best describes the overall structure of the text?
 + The speaker calls on the sea in a series of commands that describe it as if it were a forest.
-- The speaker calls on a forest in a series of commands that warn it about the sea. || Người nói gọi BIỂN ("sea"), không gọi rừng.
+- The speaker calls on a forest in a series of commands that warn it that the sea is about to cover it. || Người nói gọi BIỂN ("sea"), không gọi rừng.
 - The speaker describes a storm at sea and then explains how it destroyed a forest. || Không có lời kể hay giải thích nào; toàn câu mệnh lệnh.
 - The speaker asks the sea a series of questions and then answers them one by one. || Không có câu hỏi nào.
 E "Whirl", "Splash", "Hurl", "Cover": chuỗi MỆNH LỆNH; sóng được gọi là "pines", "pools of fir".
@@ -212,5 +212,5 @@ Q The student wants to explain what Anderson had seen that made her invention se
 + In a snowstorm, Anderson saw a streetcar driver open the front window in order to see, which let the snow blow in on the passengers.
 - In 1903, Anderson received a patent for a rubber blade that a driver could move across the front window from inside. || Tả phát minh, không nói điều bà đã THẤY.
 - Anderson was riding a streetcar in New York in the winter of 1902 when she had the idea for a blade that cleans a window. || Nói lúc nảy ý, không nói VẤN ĐỀ khiến cần đến nó.
-- Anderson's rubber blade was patented in 1903, although a Canadian company said that the invention had no commercial value. || Nói người khác đánh giá phát minh ra sao.
+- Although Anderson received a patent for her rubber blade in 1903, a Canadian company told her that the invention had no commercial value. || Nói người khác đánh giá phát minh ra sao.
 E "what she had seen... necessary": tài xế phải MỞ cửa kính mới thấy đường, tuyết tạt vào khách.

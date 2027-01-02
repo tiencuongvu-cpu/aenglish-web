@@ -58,7 +58,7 @@ P1 The coming of sound in 1927 ruined an art that had just reached perfection. S
 P2 The stiffness of the first sound films is undeniable, and it was brief. Cameras had been shut up in booths so that their noise would not be recorded; by the early 1930s, quieter cameras were moving as freely as ever. Directors who had learned their craft in silence, Alfred Hitchcock among them, went on telling stories by purely visual means for decades. They simply had one more means at their disposal.
 Q Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that "an entire language was given up"?
 + By arguing that the setback was a temporary, technical one and that visual storytelling survived within sound films
-- By denying that the earliest sound films were any less fluid than the silent films that had come before them || "stiffness… is undeniable": tác giả 2 thừa nhận.
+- By denying that the earliest sound films were any stiffer or less fluid than the silent films that had come before them || "stiffness… is undeniable": tác giả 2 thừa nhận.
 - By claiming that silent films depended on visual storytelling less than the author of Text 1 supposes || Text 2 nói đạo diễn học nghề từ phim câm, kể bằng hình.
 - By suggesting that directors trained in silent films were unwilling to make use of recorded sound || "one more means at their disposal": họ có dùng.
 E Text 2: cứng nhắc là thật nhưng NGẮN, do máy quay ồn; kể chuyện bằng hình vẫn tiếp tục.
@@ -223,7 +223,7 @@ N An engineer has proposed that her country, which lies far from any plate bound
 Q The student wants to raise a doubt about the engineer's proposal. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Iceland's system relies on hot rock close to the surface at a plate boundary; in a country far from one, reaching such rock would mean deep, expensive, and uncertain drilling.
 - Although Iceland heats about nine in ten of its homes with hot water from underground, an engineer has proposed that her own country copy its system. || "Although" tạo vẻ phản đối nhưng không nêu lý do nghi ngờ nào.
-- Iceland sits on a boundary between two of the plates that make up Earth's crust, where hot rock that can be used to heat homes lies close to the surface. || Giải thích Iceland, không nói đến nước của kỹ sư.
+- Iceland sits on a boundary between two of the plates that make up Earth's crust, and because hot rock there lies close to the surface, it can heat about nine in ten of its homes with hot water from underground. || Giải thích Iceland, không nói đến nước của kỹ sư.
 - Drilling for hot water is expensive, and for that reason Iceland heats about nine in ten of its homes, rather than all of them, from underground. || Bịa quan hệ nhân quả không có trong ghi chú.
 E Nghi ngờ cần cho thấy điều kiện của Iceland KHÔNG có ở nước kia.
 K Phản biện một đề xuất "làm như nơi khác" gồm ba bước: nơi kia dựa vào điều kiện gì → nơi này thiếu điều kiện đó → hậu quả. Chỉ một đáp án có đủ ba bước.

@@ -60,7 +60,7 @@ Q Based on the texts, how would the author of Text 2 most likely respond to the 
 + By arguing that they had no practical ground at the time for giving up a system that predicted as well as its rival
 - By arguing that they knew that the earth moved around the sun but lacked the courage to say so in public || Text 2 nói thẳng "not courage"; cũng không bảo họ đã biết sự thật.
 - By arguing that they used far fewer wheels than people who pity them today have been led to believe || Text 2 không cãi về số vòng tròn mà nói chúng có tác dụng.
-- By arguing that they made better predictions than Copernicus and were therefore right to reject his system || Text 2 nói "about as well as", ngang nhau, không nói giỏi hơn hay hệ cũ là đúng.
+- By arguing that they made better predictions than Copernicus and were therefore right to reject his system when he offered it || Text 2 nói "about as well as", ngang nhau, không nói giỏi hơn hay hệ cũ là đúng.
 E Text 1: cố chấp. Text 2: hệ cũ dự đoán NGANG hệ mới nên họ không có lý do để đổi.
 K Cẩn thận mức độ: "about as well as" và "no better" là ngang nhau. Đáp án nói "better than Copernicus" đẩy quá một bậc.
 #CID H
@@ -93,7 +93,7 @@ K Nhận định có ba phần: nghĩ tới điều đã thấy, mong sự mãn 
 P Bees that find a good patch of flowers return to the hive and dance, and the angle of the dance tells the others in which direction to fly. Entomologist Davor Lukic does not dispute this. He claims, however, that most of the bees that crowd around a dancer learn only that there is food, which they can smell on her, and then go back to places that they already know.
 Q Which finding, if true, would most directly support Lukic's claim?
 + After following a dancer that carried the scent of lavender, most bees flew to lavender that they had visited before, which lay in another direction.
-- After following a dancer that carried the scent of lavender, most bees flew in the direction that the angle of her dance had shown. || Đây là kết quả của cách hiểu thông thường: ong làm theo góc nhảy.
+- After following a dancer that carried the scent of lavender, most bees flew in the direction that the angle of her dance had shown and found the patch within minutes. || Đây là kết quả của cách hiểu thông thường: ong làm theo góc nhảy.
 - After following a dancer that carried no scent at all, most bees remained in the hive and followed another dancer later in the day. || Cho thấy mùi có quan trọng, nhưng không cho biết ong bay tới chỗ quen hay chỗ mới.
 - After following a dancer for a long time, most bees flew faster than bees that had followed her for only a few seconds. || Tốc độ bay không nói gì về hướng hay về chỗ đã biết.
 E Ý của ông có hai phần: học MÙI và về chỗ ĐÃ BIẾT, bỏ qua hướng. Oải hương từng ghé, nằm hướng khác → đủ cả hai.

@@ -84,7 +84,7 @@ K Hai câu cuối là cặp đối chiếu. Hỏi vết rách khác vết cà ph
 P Tuataras, reptiles that survive only in New Zealand, hatch as males when the nest is warm and as females when it is cool. In a small population on one island, males now far outnumber females. Ecologist Moana Reid blames a warming climate. Her colleague Peter Lunt is not persuaded. He points out that females, which spend weeks digging nests in the open, are more easily caught by gulls, and he thinks that as many females hatch there as ever.
 Q Which finding, if true, would most strongly favor Reid's explanation over Lunt's?
 + Among hatchlings collected on the day they left the nest, males outnumbered females to a greater degree than in collections made there fifty years earlier.
-- Among adults that were marked and followed for five years, females were twice as likely as males to be killed while they were in the open. || Con cái trưởng thành bị bắt nhiều hơn là điều Lunt nói, nên ủng hộ Lunt.
+- Among adults that were marked and followed for five years, females were twice as likely as males to be killed while they were in the open, above all by gulls. || Con cái trưởng thành bị bắt nhiều hơn là điều Lunt nói, nên ủng hộ Lunt.
 - Among adults on a cooler island that has no gulls, males and females were found in equal numbers and lived for about equally long. || Đảo này vừa mát hơn vừa không có mòng biển, nên không tách được hai cách giải thích.
 - Among nests measured over the past fifty years, those dug in open ground were warmer on average than those dug in the shade of trees. || So chỗ nắng với chỗ râm, không cho biết tỉ lệ đực cái lúc nở có thay đổi không.
 E Hai người khác nhau ở chỗ lệch xảy ra KHI NÀO: lúc nở (Reid) hay về sau (Lunt). Phải đếm ngay lúc NỞ và so với trước đây.

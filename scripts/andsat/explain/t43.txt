@@ -61,7 +61,7 @@ B Ông đi MECCA. Câu in đậm không nói vì sao ông đi. Đáp án á quâ
 D Không so Cairo với Mali.
 M Câu cuối nối hai đầu: so much HARM by GIVING. Câu in đậm là phần giving.
 
-@t43a.8 21b3aa
+@t43a.8 dafb6d
 S Text 1: tàu cũ nào cũng nên VỚT lên cho xem.
 S Text 2: nằm dưới bùn thì bền nghìn năm, vớt lên thì "begins to CRACK and ROT".
 S Vớt lên là đem nó ra chỗ hại: đáp án A.
@@ -304,7 +304,7 @@ B Không có con mèo cụ thể.
 D Nghe khoa học, nhưng không nhắc thí nghiệm nào. Đáp án á quân.
 M Chữ the reason báo phần giải thích. Câu in đậm mở, các câu sau làm rõ.
 
-@t43e.8 1b9d9b
+@t43e.8 e17fb0
 S Text 1: theo điện thoại thì "have NO IDEA where they ARE".
 S Text 2: theo điện thoại thì "had arrived, but they had NOT LEARNED the way".
 S Cùng ý: biết rất ít về chỗ mình ở, đáp án D.
@@ -466,7 +466,7 @@ C After all this: cối xay có TRƯỚC, không phải sau. Đáp án á quân.
 D In the same style: kiểu khác hẳn.
 M Did not BEGIN that way: câu sau phải kể lúc bắt đầu.
 
-@t43e.26 4177b8
+@t43e.26 1a6bf3
 S Mục tiêu: điều làm bà KHÁC các vua cùng họ.
 S Bà là người ĐẦU TIÊN học tiếng Ai Cập.
 S Đáp án C.
@@ -529,7 +529,7 @@ B Defiance = thách thức, không hợp.
 D Enthusiasm = hào hứng, trái ý.
 M Who was an HONEST man: báo câu trả lời thật thà, không đẹp đẽ.
 
-@t43h.6 4d1aa7
+@t43h.6 7ea306
 S "The Soul SELECTS her own Society, / Then SHUTS the Door".
 S Xe ngựa dừng, hoàng đế quỳ: "UNMOVED", hai lần.
 S Chọn rồi thì không đổi, ai tới cũng vậy: đáp án A.
@@ -583,7 +583,7 @@ C Lá xanh thì tốt hơn: ủng hộ người thiết kế.
 D Phố đổi mà kém cây: bác ông.
 M Tách đổi khỏi xanh: tìm cảnh có đổi mà KHÔNG xanh, và vẫn có ích.
 
-@t43h.12 767aaa
+@t43h.12 696360
 S Nhận định: tiếng trống LẤP lời van của người nhà.
 S "Mind not the old man BESEECHING...", "Let not the CHILD'S voice be heard, nor the MOTHER'S ENTREATIES".
 S Đáp án D.
@@ -709,7 +709,7 @@ C It is doubtful: tác giả tin điều này.
 D In spite of this: không có gì trái.
 M NOT careless. It is simply that...: bỏ một lời giải thích, đưa lời khác. Giống not X but Y.
 
-@t43h.26 2ddb6f
+@t43h.26 69b6ae
 S Mục tiêu: hai lần đổi NGƯỢC nhau, CÙNG lý do.
 S 1892 theo California, 2011 theo Úc và New Zealand: lần nào cũng theo BẠN HÀNG.
 S Đáp án D.

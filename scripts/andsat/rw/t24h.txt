@@ -78,7 +78,7 @@ E Người đọc am hiểu không phát hiện; người biên tập phát hi�
 P In a tone language, the same syllable may mean different things when it is said on a high note and on a low one. Such languages are rare in dry parts of the world. Some linguists claim that this is no accident: dry air stiffens the vocal cords, which makes it harder to hold a note exactly, so that languages that rely on exact notes do not last there.
 Q Which finding, if true, would most directly support the reason that these linguists give?
 + Speakers who had breathed dry air for fifteen minutes missed the notes at which they were aiming by more than they did after they had breathed moist air.
-- Speakers of tone languages who were given a test of musical hearing did better on it, on average, than speakers of languages without tones. || Nói về tai nghe, không về không khí khô.
+- Speakers of tone languages who were given a test of musical hearing did better on it, on average, than speakers of languages without tones, whatever the air was like. || Nói về tai nghe, không về không khí khô.
 - Most of the tone languages in moist parts of the world belong to a few large families that spread there from two or three early centers. || Đây là lời giải thích KHÁC (lịch sử lan truyền), làm yếu nhận định.
 - Several tone languages that are spoken in moist parts of the world have fewer tones today than they had a thousand years ago. || Mất thanh ngay ở vùng ẩm thì không ủng hộ lý do khô.
 E "the reason that these linguists give" = không khí khô làm khó giữ đúng nốt: cần thí nghiệm khô so với ẩm đo độ lệch nốt.
@@ -197,7 +197,7 @@ N When a vertical farm's electricity comes from coal, its lettuce causes more em
 N When the electricity comes from wind, its lettuce causes less.
 Q The student wants to argue that vertical farms are not always the better choice for the climate, while conceding an advantage that does not depend on the source of their electricity. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Vertical farms always save a great deal of water, but when their electricity comes from coal, their lettuce causes more emissions than lettuce that is trucked from distant fields.
-- Vertical farms cause less in the way of emissions than distant fields when their electricity comes from wind, but they cause more when it comes from coal. || Lợi thế nêu ra ở đây LẠI phụ thuộc nguồn điện.
+- Vertical farms cause less in the way of emissions than distant fields when their electricity comes from wind, but they cause more when it comes from coal and has been used to light their shelves. || Lợi thế nêu ra ở đây LẠI phụ thuộc nguồn điện.
 - Vertical farms use about 95 percent less water than fields do, and their lettuce does not have to be carried thousands of kilometers by truck. || Chỉ có ưu điểm, thiếu lập luận "không phải lúc nào cũng tốt hơn".
 - Vertical farms need electric lights, whereas fields do not, so lettuce that is grown in fields causes fewer emissions even when it is carried by truck. || Sai khi điện từ gió, và không có nhượng bộ nào.
 E Ưu điểm không phụ thuộc nguồn điện = tiết kiệm nước; điểm yếu cho khí hậu = khi dùng điện than.
@@ -211,5 +211,5 @@ Q The student wants to challenge the newspaper's conclusion. Which choice most e
 + Though lending grew by 40 percent on Hill Road and by only 10 percent in the center, the center lent 2,000 more books in June than in May, five times the increase on Hill Road.
 - Though both libraries had started to open on Sundays at the beginning of June, lending grew by 40 percent on Hill Road and by only 10 percent in the center. || Đây chính là phép tính của tờ báo.
 - Though the library on Hill Road lent 400 more books in June than it had lent in May, it still lent far fewer than the 22,000 that were lent in the center. || So tổng số sách, không so phần TĂNG THÊM, nên không bác được kết luận.
-- Though the library in the center lent 20,000 books in May, twenty times as many as the library on Hill Road, it had not been open on Sundays during that month. || Cả hai đều chưa mở Chủ nhật vào tháng Năm; không nói tới kết quả.
+- Though the library in the center lent 20,000 books in May, twenty times as many as the library on Hill Road, it had not been open on Sundays during that month or at any earlier time. || Cả hai đều chưa mở Chủ nhật vào tháng Năm; không nói tới kết quả.
 E Báo so phần trăm (40 với 10). Phản bác bằng số tuyệt đối: 2.000 cuốn tăng thêm so với 400, gấp năm lần.

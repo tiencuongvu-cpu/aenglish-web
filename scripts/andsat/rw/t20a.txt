@@ -87,7 +87,7 @@ P "Richard Cory" is an 1897 poem by Edwin Arlington Robinson about a wealthy man
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "In fine, we thought that he was everything / To make us wish that we were in his place."
 - "Whenever Richard Cory went down town, / We people on the pavement looked at him" || Họ nhìn ông, nhưng chưa thấy bất mãn với đời mình.
-- "He was a gentleman from sole to crown, / Clean favored, and imperially slim." || Chỉ có sự ngưỡng mộ.
+- "He was a gentleman from sole to crown, / Clean favored, and imperially slim. / And he was always quietly arrayed, / And he was always human when he talked" || Chỉ có sự ngưỡng mộ.
 - "And he was rich—yes, richer than a king— / And admirably schooled in every grace" || Ngưỡng mộ sự giàu có và phong thái, không nói về đời của người dân.
 E "he was everything" là ngưỡng mộ; "make us wish that we were in his place" là không bằng lòng với đời mình.
 #COQ H

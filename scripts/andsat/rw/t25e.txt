@@ -45,7 +45,7 @@ E "shaking in the gusts", "creaking": gió giật, lều rung, ván kêu cót k�
 P Everyone in our street has an opinion about the piano on the corner. It has stood there since the music school moved. **Some people say that it should be taken away before the rain ruins it.** Others say that the rain has ruined it already, so there is no hurry. And every evening, whatever has been said during the day, an old man in a gray hat sits down and plays it for ten minutes, and nobody closes a window.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It presents one of the opinions that people have about an object.
-- It explains how an object came to be in a certain place. || Câu trước đó nói: trường nhạc dời đi.
+- It explains how an object came to be in a certain place in our street. || Câu trước đó nói: trường nhạc dời đi.
 - It shows that an object is played by many people. || Chỉ có một ông cụ chơi đàn.
 - It gives the reason that nobody closes a window. || Điều này nằm ở cuối đoạn, vì tiếng đàn.
 E "Everyone ... has an opinion" → "Some people say..." → "Others say...": câu in đậm là một trong các ý kiến.
@@ -78,7 +78,7 @@ E Bước một bước là cầu vồng khác; mỗi người thấy một cái
 P Many children come home from school thirsty, and some of them have headaches because of it. Doctors say that they should drink several times a day. A school wants its students to drink more water. The school nurse claims that students will drink more if the water is colder. Not everyone at the school agrees with her. Some of the teachers think that students simply forget to drink, and that a sign on the wall would do more good. The head of the school has said that he will pay for a machine that cools the water, but only if somebody can show him that it works.
 Q Which finding, if true, would most directly support the nurse's claim?
 + Students drank more from a fountain in the week when its water was cooled than in the week before.
-- Students drank more from the fountain near the gym than from the one near the library. || Khác chỗ đặt, không biết có khác nhiệt độ hay không.
+- Students drank more from the fountain near the gym than from the one near the library on the floor above. || Khác chỗ đặt, không biết có khác nhiệt độ hay không.
 - Students said that they knew that drinking water was good for them. || Biết là một chuyện, uống nhiều hơn vì lạnh là chuyện khác.
 - Students drank more water in June than in January from the same fountain. || Khác mùa, không phải khác nhiệt độ của nước.
 E Cùng một vòi, chỉ đổi nhiệt độ nước, và lượng uống tăng lên: đúng điều y tá nói.
@@ -211,6 +211,6 @@ N Skaters push themselves forward with their own legs.
 Q The student wants to make a comparison between where the two sports began. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Surfing began in the Pacific islands, while ice skating began in northern Europe.
 - Surfing and ice skating are both sports in which balance is important. || Điểm giống, không nói nơi bắt đầu.
-- Surfers are carried by a wave, while skaters push themselves forward. || So cách di chuyển, không so nơi bắt đầu.
+- Surfers are carried by a wave, while skaters push themselves forward with their own legs. || So cách di chuyển, không so nơi bắt đầu.
 - Surfing began among peoples who lived on islands in the Pacific. || Chỉ nói một môn.
 E "where the two sports began": phải có nơi bắt đầu của cả hai.

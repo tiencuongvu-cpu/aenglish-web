@@ -90,7 +90,7 @@ Q Which finding, if true, would most directly support Egede's proposal over the 
 + Swifts marked with rings came back on nearly the same date every year of their lives, although each generation came earlier, on average, than the one before.
 - Swifts that arrived early raised more young in warm springs, while those that arrived late raised more young in cold ones. || Cho thấy lợi thế tùy năm, nhưng không cho biết từng con có đổi ngày hay không.
 - Swifts marked with rings came back a little earlier in each year of their lives, and their young came back as early as they did. || Từng con đổi ngày: ủng hộ quan điểm của các nhà khoa học kia.
-- Swifts in other valleys, where the springs had not become warmer, came back on about the same dates as they had fifty years before. || Hợp với cả hai cách giải thích, nên không phân biệt được.
+- Swifts in other valleys, where the springs had not become warmer, came back on about the same dates as they had fifty years before, and the number of birds had not changed. || Hợp với cả hai cách giải thích, nên không phân biệt được.
 E Khác nhau giữa hai giả thuyết: TỪNG CON có đổi ngày không? Egede: không; trung bình dịch là do thế hệ sau.
 K Với câu "support A over B", tìm chỗ hai giả thuyết dự đoán KHÁC nhau. Dữ liệu mà cả hai cùng dự đoán thì vô dụng.
 #COT H

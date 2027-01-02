@@ -232,7 +232,7 @@ C Nói làm bằng cách nào.
 D Nói ở đâu, năm nào.
 M Why: tìm in order to, since, because. Why khác với how, when, where.
 
-@t37a.27 a6fc2f
+@t37a.27 61dc66
 S Mục tiêu: điểm GIỐNG về NGUỒN GỐC.
 S Parkour từ tập luyện của LÍNH. Leo vách từ tập luyện của người leo NÚI.
 S Cả hai bắt đầu từ việc tập cho thứ khác: đáp án A.
@@ -331,7 +331,7 @@ B Dân làng tự CẮT cho nó rơi xuống sông. Đáp án á quân vì cầu
 C Không nói bán dây.
 M Hỏi why: tìm mệnh đề which... xen giữa câu. Lý do hay nấp trong phần chen.
 
-@t37e.11 43dd23
+@t37e.11 a4f76c
 S Diallo: người ta sẽ đi chung nếu CHẮC có cách về khi phải nghỉ SỚM.
 S Cần: cho họ sự chắc chắn ấy, rồi xem số người đi chung.
 S Hứa taxi miễn phí khi về sớm, số người tăng gấp đôi: đáp án B.
@@ -466,7 +466,7 @@ C In other words: câu sau là việc mới, không nói lại. Đáp án á qu�
 D Nevertheless: không có gì trái.
 M Hai động từ chỉ hai việc nối nhau (fold, drop): từ chỉ trình tự.
 
-@t37e.26 bbba0d
+@t37e.26 1792f4
 S Mục tiêu: thành công SỚM.
 S Mười ba tuổi in bài đầu, mười sáu tuổi có khoảng BẢY MƯƠI LĂM bài.
 S Đáp án C có hai mốc tuổi.
@@ -709,16 +709,16 @@ B Otherwise = nếu không thì, không có điều kiện.
 D In short cần tóm lại, không thêm tin mới.
 M As much rồi MORE: lên một bậc. Nối với câu sát trước, không nối với câu đầu đoạn.
 
-@t37h.26 3345d3
+@t37h.26 a34732
 S Mục tiêu: điều TRỚ TRÊU trong đời SAU của ghế Shaker.
 S Họ ít của cải, không ưa trang trí. Nay ghế họ vào BẢO TÀNG, giá hàng nghìn đô.
 S Đáp án A đặt hai điều ấy cạnh nhau.
 B Ghế giản dị đúng với niềm tin, không có gì trớ trêu.
-C Chỉ nói thế kỷ mười chín, thiếu chuyện về sau.
-D Trước chê xấu, nay vào bảo tàng: là thị hiếu đổi, không đụng tới điều người Shaker TIN. Đáp án á quân.
+C Nêu điều người Shaker tin nhưng không cho biết về sau ghế ra sao. Đáp án á quân vì đây là một nửa của sự trớ trêu.
+D Chỉ nói thế kỷ mười chín khách chê xấu, thiếu chuyện về sau.
 M Irony = kết quả trái với ý của chính người làm. Cần niềm tin của họ + số phận trái lại của món đồ.
 
-@t37h.27 c2a40a
+@t37h.27 234c8d
 S Mục tiêu: gợi ý cho nông dân một cách KHÔNG dùng hóa chất.
 S "CHANGE the field in which they grow potatoes each year": ít bọ hơn.
 S Đáp án B.

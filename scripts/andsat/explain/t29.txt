@@ -232,7 +232,7 @@ C Tuổi thọ trăm năm không giải thích việc trồng cây đực.
 D Chỉ nói cây cái cho hạt, làm cho cây đực càng có vẻ vô ích.
 M Explain why cần một LÝ DO. Con số và tỉ lệ chỉ trả lời how many.
 
-@t29a.27 efa251
+@t29a.27 6d852b
 S Mục tiêu: Morse HƠN semaphore ở chỗ nào khi có SƯƠNG MÙ.
 S Sương che mắt. Semaphore cần NHÌN thấy người gửi, Morse gửi được bằng ÂM THANH.
 S Nêu cả hai bên: đáp án D.
@@ -331,7 +331,7 @@ B Không phải bông nào cũng sáu cánh, và bài không nói cánh bị r�
 D Bài không so kích thước tuyết ở không khí lạnh và ấm.
 M Bài giải thích một quá trình thì ý chính có dạng X xảy ra VÌ Y. Tìm đáp án có because khớp với quá trình ấy.
 
-@t29e.11 5447b4
+@t29e.11 d8b647
 S Cô giáo thứ nhất: học thổi BONG BÓNG trước thì nổi được SỚM hơn.
 S Cần so nhóm có học với nhóm không học, cùng tuổi, đo số buổi.
 S Bốn buổi so với bảy buổi: đáp án A.
@@ -574,7 +574,7 @@ C Bài không nói vết nứt rộng ra thì ít nguy hiểm.
 D Đập nào cũng có vết nứt, không có cuộc so sánh với đập lành. Đáp án á quân vì câu đầu nói cô không lo vết nứt.
 M Ý chính thường nằm ở chỗ trái với lẽ thường: what worries her is a crack that has CLOSED. Đáp án đúng nói lại bằng lời tổng quát.
 
-@t29h.11 e082e5
+@t29h.11 44be42
 S Varga: không phải do KHÔNG KHÍ. Cái giúp là có thứ ở xa để NHÌN, lại thay đổi.
 S Thử: có cảnh để nhìn mà không có cây thì sao? Có cây mà không nhìn thấy thì sao?
 S Nhìn ra phố cũng đỡ đau đầu, cây sau lưng thì vô ích: đáp án D.

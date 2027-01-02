@@ -80,7 +80,7 @@ Q Which finding, if true, would most directly support Dijkstra's claim?
 + Owners could tell what their own cats wanted from recordings of their meows but could not do so with the meows of cats that they did not know.
 - Owners could tell what any cat wanted from recordings of its meows, whether or not they had ever met the cat. || Nếu ai cũng hiểu mọi con mèo thì tiếng kêu không phải học riêng với từng chủ.
 - Cats that lived with people meowed just as often when they were alone as when their owners were in the room. || Trái với ý mèo kêu vì có người đáp lại.
-- Cats that lived with other cats were found to sleep for more hours a day than cats that lived only with people. || Nói về giấc ngủ, không liên quan.
+- Cats that lived with other cats were found to sleep for more hours a day than cats that lived only with people and had no other animal near them. || Nói về giấc ngủ, không liên quan.
 E Mỗi con học âm thanh hợp với CHỦ CỦA NÓ → chỉ chủ mới hiểu, người lạ thì không.
 #COT M
 P "Barbara Frietchie" is an 1863 poem by John Greenleaf Whittier about an old woman who waves the flag of the United States as enemy soldiers march past her window. A student claims that the flag matters more to her than her own life does.
@@ -212,5 +212,5 @@ Q The student wants to emphasize the problem that led merchants in Sichuan to us
 + Because a string of a thousand iron coins weighed several kilograms, merchants in Sichuan began to leave their coins with a shop and carry a paper receipt.
 - Before paper money was widely used in China about a thousand years ago, merchants there had paid for things with strings of metal coins. || Không nêu vấn đề (nặng).
 - The paper receipts that merchants in Sichuan were given for their coins were soon being passed from one person to another as payment. || Nói chuyện xảy ra sau.
-- Merchants in Sichuan began to leave their coins with a shop and carry a paper receipt, which was how paper money was first used in China. || Có giải pháp, không có vấn đề.
+- Merchants in Sichuan began to leave their coins with a shop and carry a paper receipt, which was how paper money was first used in China about a thousand years ago. || Có giải pháp, không có vấn đề.
 E "the problem": tiền xu QUÁ NẶNG → gửi lại, cầm giấy.

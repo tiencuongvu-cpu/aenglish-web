@@ -491,7 +491,7 @@ A Không có câu hỏi nào được nêu, và không có đáp án nào bị b
 B Nửa đầu có phần đúng, vì bài kể một phát hiện. Nhưng tác giả dùng nó để rút ra lời khuyên, không hề hạ thấp nó.
 D Không có phương pháp nào bị chê. Lời khuyên cuối chỉ nói nên tìm ở đâu.
 M Ghi một từ cho mỗi câu (quy luật, ngoại lệ, lời khuyên) rồi khớp với ba động từ trong đáp án.
-@t2h.8 5e8575
+@t2h.8 5ec62b
 S Pell: người đọc nên "forget that it was ever written in another language".
 S Arata cố ý giữ lại từ lạ, vì như vậy người đọc "has been told something true: that the book comes from somewhere else".
 S Điều Pell muốn giấu chính là điều Arata muốn cho thấy. Ông sẽ nói che nguồn gốc là giấu đi một điều nên biết.

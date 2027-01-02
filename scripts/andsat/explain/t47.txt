@@ -223,7 +223,7 @@ C For example: giữ phim không phải ví dụ của khó xem.
 D Accordingly = vì vậy. Khó xem thì đáng ra bỏ, ông làm ngược. Đáp án á quân.
 M Hỏi việc ở câu hai có phải điều TỰ NHIÊN theo sau câu một không. Không thì even so.
 
-@t47a.26 8436f9
+@t47a.26 fba65c
 S Mục tiêu: LÀM SAO bóng dính vào TƯỜNG.
 S Bóng đẩy electron trên mặt tường ra, chỗ ấy còn điện DƯƠNG nhẹ, hút bóng lại.
 S Đáp án A.
@@ -547,7 +547,7 @@ C Không nói vì sao ông được CHỌN. Nghe như điểm mạnh của ông 
 D Ngược: ông biết, họ không biết.
 M Câu in đậm nối hai việc: từng đi dưới sông (trước) và không nghe kỹ sư (sau).
 
-@t47h.8 81cf0c
+@t47h.8 049c7a
 S Text 1: chim sống động vì ông VÀO RỪNG và NHÌN.
 S Text 2: "WITHOUT THE LOOKING, he would not have known how to bend the wires": đồng ý phần nhìn.
 S "BUT what he painted had been DEAD for an hour": thiếu phần này. Đúng mà chưa đủ: đáp án D.
@@ -565,7 +565,7 @@ B Thờ ơ (indifferent) được kể là còn ĐỠ hơn. Đáp án á quân.
 C Involuntarily = không cố ý, nên không chuẩn bị trước.
 M Habitual = ordinary. Anything would have been better = called for almost any other. Ghép từng vế của đáp án.
 
-@t47h.10 59a8b2
+@t47h.10 8df0a2
 S Thẻ có món ăn: số cuộc nói chuyện KHÔNG hơn.
 S Nhưng dài gấp BA.
 S Và hầu như không ai nhắc đồ ăn: từ súp sang bà, sang chiến tranh, sang việc làm. Đáp án B.

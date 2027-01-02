@@ -70,7 +70,7 @@ B Trống làm để bán là trường hợp lý lẽ của Nwosu KHÔNG khớp
 C Text 2 nhượng bộ điểm này: "I do not doubt that an object may lose its meaning in a museum".
 M Câu kết có hình ảnh (difficulty và address) là tóm tắt của tác giả. Dịch ra lời thường rồi mới nhìn đáp án.
 
-@t18a.9 6d1415
+@t18a.9 8482fe
 S Câu dài, lược lại: "except the obvious remark that it was gruesome..., I remember no comment uttered till somebody happened to say...".
 S Tức là sau câu chuyện, chỉ có một lời nhận xét hiển nhiên rằng nó rùng rợn.
 S Lời về đứa trẻ là lời đầu tiên KHÁC điều hiển nhiên: C.
@@ -475,13 +475,13 @@ B Năm 1956 bị gán cho việc nín thở. Không có số người.
 C Nói nghề có từ hai nghìn năm.
 M "How much... has fallen" = hai con số cùng đơn vị ở hai thời điểm. Một con số thì chưa là thay đổi.
 
-@t18e.27 4f4ac7
+@t18e.27 342bb3
 S Mục tiêu có hai phần: KHUYÊN khách sạn một tấm biển, và có BẰNG CHỨNG.
 S Biển thứ hai (nói phần lớn khách dùng lại khăn) đạt 44 phần trăm, biển môi trường 35.
 S C khuyên đúng biển thắng và nêu cả hai số.
 A Tả hai tấm biển mà không khuyên gì.
 B Khuyên tấm biển có kết quả thấp hơn.
-D Khuyên treo biển, mà không nói biển nào. Cũng không có số.
+D Khuyên treo biển, mà không nói biển nào. "More than a third" đúng cho cả hai biển, nên không giúp khách sạn chọn. Đáp án á quân vì cũng có lời khuyên và con số.
 M Recommend = phải có "should" và một lựa chọn cụ thể. Support = phải có con số so sánh. Kiểm tra từng phần.
 
 @t18h.1 6f9eae

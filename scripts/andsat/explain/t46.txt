@@ -97,7 +97,7 @@ C Thêm ở ĐẦU thì không tăng điểm: hại ý chủ quán, nhưng chưa
 D Thêm món ngon ở đầu thì điểm tăng: ủng hộ chủ quán.
 M Over the other view: tìm trường hợp hai bên đoán KHÁC nhau. Nhiều hơn + kết dở: chủ quán đoán tăng, Strand đoán giảm.
 
-@t46a.12 7e2e89
+@t46a.12 e3374c
 S Nhận định: chỉ thoáng biết từ XA cũng đã là PHÚC.
 S "FORTUNATE they / Who, though ONCE ONLY and then but FAR AWAY".
 S Đáp án D.
@@ -223,7 +223,7 @@ B In the meantime: không có thời gian.
 D As a result: giống Virgil không phải kết quả của nghiên cứu khí hậu.
 M Hỏi hai câu cùng làm yếu lời kể của Ovid hay một làm yếu, một bênh? Cùng chiều thì what is more.
 
-@t46a.26 84590b
+@t46a.26 ef135c
 S Mục tiêu: gợi ý câu chuyện nổi tiếng có thể KHÔNG thật.
 S Hai lý do ngờ: không tờ báo nào thời ấy nhắc, và chuyện in ra NHIỀU NĂM SAU.
 S Đáp án A có cả hai.
@@ -232,7 +232,7 @@ C Chỉ kể lại chuyện.
 D Không đưa lý do để ngờ.
 M Đáp án phải khớp ghi chú từng chữ: such panic là điều báo không nhắc. B đổi mất đối tượng.
 
-@t46a.27 40a0d5
+@t46a.27 27dc1b
 S Mục tiêu: chỗ TIẾN BỘ của cửa âu mới so với cửa âu THƯỜNG.
 S Thường: mất cả một âu nước mỗi lần. Mới: giữ lại khoảng 60%.
 S Đáp án B có whereas so hai bên.
@@ -340,7 +340,7 @@ B Ngắn thì đúng, nhưng kẹo NGỌT nên không biết do hàm hay do đư
 C Không vị thì đúng, nhưng tỉnh suốt chặng dài: trái với ngắn.
 M Nhận định hai ý thì chấm từng ý. B được một, C được một, D được cả hai.
 
-@t46e.12 809774
+@t46e.12 4a36cd
 S Nhận định: thà NGHỈ trên bờ còn hơn vất vả ngoài khơi.
 S "SLUMBER is more SWEET than TOIL, the SHORE / Than LABOUR in the deep mid-ocean".
 S Đáp án A.

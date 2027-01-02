@@ -78,7 +78,7 @@ E Chim đo kém hơn máy, nhưng thợ mỏ quý nó nên luôn để ý tới 
 P When people judge how well they have done at something, those who have done badly tend to overrate themselves by a great deal, and those who have done well tend to underrate themselves a little. This is often put down to the ignorance of the unskilled. Statistician Folasade Bankole claims that the pattern would appear even if skilled and unskilled people judged themselves equally well, because any score is partly luck, and people whose luck was bad will have done worse than they had reason to expect.
 Q Which finding, if true, would most directly support Bankole's claim?
 + When people were ranked by their scores on one test but their judgments were compared with their scores on a second, similar test, the unskilled no longer overrated themselves by much more than the skilled misjudged themselves.
-- When people were told how others had done on the test, the unskilled lowered their judgments of themselves by more than the skilled raised theirs. || Có thêm thông tin thì sửa; hợp với cách giải thích bằng sự thiếu hiểu biết.
+- When people were told how others had done on the test, the unskilled lowered their judgments of themselves by more than the skilled raised theirs, and both groups said afterward that they had been surprised to learn how well other people had done. || Có thêm thông tin thì sửa; hợp với cách giải thích bằng sự thiếu hiểu biết.
 - When people were trained for a month, those who had been unskilled both did better on the test and judged themselves more accurately. || Ủng hộ cách giải thích cũ: hết kém thì tự đánh giá đúng hơn.
 - When people took the test twice, the skilled had higher scores than the unskilled on both occasions, and the pattern of judgments was the same each time. || Mẫu hình lặp lại nhưng không tách may rủi khỏi năng lực.
 E Dùng bài thi thứ hai để so thì vận rủi của bài thứ nhất không còn: nếu mẫu hình gần như biến mất thì nó do may rủi.
@@ -200,7 +200,7 @@ Q The student wants to evaluate the first researcher's suggestion in light of th
 + The suggestion that the pigeon had learned to recognize a style is weakened by its failure with black-and-white pictures, which implies that it had been relying on a color that one painter used more.
 - The suggestion that the pigeon had learned to recognize a style is supported by the fact that it sorted pictures by the two painters that it had never seen before. || Dùng bằng chứng ban đầu, bỏ qua bằng chứng về sau.
 - The first researcher suggested that pigeons can learn to recognize a style, but a second researcher noted that one painter had used far more blue than the other. || Đặt hai ý cạnh nhau, không đánh giá và bỏ thử nghiệm quyết định.
-- Because the pigeon sorted black-and-white pictures no better than chance, it cannot have been trained to peck at pictures by one painter and to ignore those by another. || Nó đã được huấn luyện được; vấn đề là nó dựa vào điều gì.
+- Because the pigeon sorted black-and-white pictures no better than chance, it cannot have been trained to peck at pictures by one painter and to ignore those by another; it must have been trained in some other way. || Nó đã được huấn luyện được; vấn đề là nó dựa vào điều gì.
 E Bằng chứng về sau (nhiều màu xanh hơn, thua khi bỏ màu) cho thấy chim dựa vào màu, làm yếu ý "nhận ra phong cách".
 #SYN X
 N Lagoon City raised its sea wall by one meter in 2005.
@@ -212,5 +212,5 @@ Q The student wants to argue that the wall may not have reduced the city's expec
 + Although the wall has halved the chance of a flood in any given year, a flood is now expected to cost four times as much, so the losses that the city should expect may have doubled.
 - Although the wall was raised by one meter in 2005, the number of people living behind it has doubled, and property values there have risen by 60 percent. || Gợi ý vì sao thiệt hại tăng, nhưng không cân với việc khả năng lụt đã giảm.
 - Because the wall has halved the chance of a flood in any given year, more people have moved behind it, and property values there have risen. || Nêu quan hệ nhân quả mà ghi chú không khẳng định, và không nói về thiệt hại dự kiến.
-- If a flood does come, it is expected to cost four times as much as it would have in 2005, when the chance of a flood in any given year was lower than it is now. || Sai: năm 2005 (trước khi có tác dụng của tường) khả năng lụt CAO gấp đôi.
+- If a flood does come, it is expected to cost four times as much as it would have in 2005, when the chance of a flood in any given year was lower than it is now and fewer people lived there. || Sai: năm 2005 (trước khi có tác dụng của tường) khả năng lụt CAO gấp đôi.
 E Thiệt hại dự kiến = khả năng × chi phí: 1/2 × 4 = 2 lần. Cần cả hai con số.

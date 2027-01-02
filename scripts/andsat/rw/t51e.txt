@@ -78,7 +78,7 @@ E Vẫy tay → nghi ngờ. Câu hỏi → người ta ngước nhìn mặt và 
 P Students who must remember a long list sometimes use a memory palace. They imagine a house that they know well, and they put one item from the list in each room. To remember the list, they walk through the house in their minds. Psychologist Hanna Weiss claims that the method works because the house is familiar, and not simply because the students are picturing things. The method is more than two thousand years old, and it is often said that any picture will do as well as any other. Weiss doubts this. A person who has lived in a house for years, she says, does not have to think about which room comes next. The list can take up all of her attention, because the house takes up none of it.
 Q Which finding, if true, would most directly support Weiss's claim?
 + Students who placed the items in their own homes remembered more than students who placed them in a house they had just been shown in a photograph.
-- Students who placed the items in their own homes remembered more than students who read the list aloud several times. || Không tách được "quen thuộc" khỏi "hình dung".
+- Students who placed the items in their own homes remembered more than students who read the list aloud several times while they sat in a quiet room. || Không tách được "quen thuộc" khỏi "hình dung".
 - Students who had used a memory palace before remembered more than students who were using one for the first time. || Nói về kinh nghiệm dùng cách này, không về ngôi nhà.
 - Students remembered funny pictures better than they remembered pictures that were not funny. || Nói về loại hình ảnh.
 E Hai nhóm đều HÌNH DUNG, chỉ khác nhà quen và nhà lạ. Nhà quen nhớ hơn → chính sự quen thuộc có tác dụng.
@@ -88,7 +88,7 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 + "Let them be left, / O let them be left, wildness and wet; / Long live the weeds and the wilderness yet."
 - "This darksome burn, horseback brown, / His rollrock highroad roaring down," || Chỉ tả con suối nâu chảy ầm ầm.
 - "A windpuff-bonnet of fáwn-fróth / Turns and twindles over the broth" || Tả bọt nước xoay trên mặt suối.
-- "Degged with dew, dappled with dew / Are the groins of the braes that the brook treads through," || Tả sườn đồi ướt sương.
+- "Degged with dew, dappled with dew / Are the groins of the braes that the brook treads through, / Wiry heathpacks, flitches of fern" || Tả sườn đồi ướt sương.
 E "Let them be left" = hãy để yên chúng → lời kêu gọi giữ nguyên nơi hoang dã.
 #COQ M
 P Chefs disagree about how long a cut eggplant should be salted before it is fried. Salt draws out water, and a drier slice is thought to take up less oil. A cooking teacher salted slices for different lengths of time, fried them, and weighed the oil that each one had taken up. She told her class that salting does help but that there is little reason to wait for more than half an hour, because ______

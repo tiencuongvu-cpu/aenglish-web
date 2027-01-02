@@ -93,7 +93,7 @@ P "Fra Lippo Lippi" is an 1855 poem by Robert Browning. Its speaker is a painter
 Q Which quotation from the poem most effectively illustrates the critic's assertion?
 + "we're made so that we love / First when we see them painted, things we have passed / Perhaps a hundred times nor cared to see"
 - "This world's no blot for us, / Nor blank; it means intensely, and means good" || Ca ngợi thế giới, không nói tranh giúp ta nhìn thấy.
-- "I always see the garden and God there / A-making man's wife" || Hình ảnh ông luôn nghĩ tới, không phải tác dụng của tranh.
+- "I always see the garden and God there / A-making man's wife: and, my lesson learned, / The value and significance of flesh, / I can't unlearn ten minutes afterwards." || Hình ảnh ông luôn nghĩ tới, không phải tác dụng của tranh.
 - "Your business is to paint the souls of men" || Lời của cấp trên, đúng điều ông phản đối.
 E "passed a hundred times nor cared to see" (đã bỏ qua) → "love first when we see them PAINTED" (tranh dạy ta nhìn).
 K Nhận định có hai phần: overlooked + painting teaches. Câu "This world's no blot" hay và đúng tinh thần ông, nhưng thiếu hẳn phần tranh. Câu cuối là lời người KHÁC trong bài thơ.
@@ -211,7 +211,7 @@ N Walt Disney's "Snow White and the Seven Dwarfs" was released in 1937.
 N "Snow White" is often called the first animated feature film.
 Q The student wants to correct a common belief about the history of animation. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + "Snow White," released in 1937, is often called the first animated feature film, but Lotte Reiniger's "The Adventures of Prince Achmed" had appeared in 1926.
-- Lotte Reiniger's "The Adventures of Prince Achmed," released in 1926, was made with figures that were cut from black card and jointed with wire. || Không nhắc niềm tin nào cần sửa.
+- Lotte Reiniger's "The Adventures of Prince Achmed," released in 1926, was made with figures that were cut from black card and jointed with wire so that they could move. || Không nhắc niềm tin nào cần sửa.
 - Walt Disney's "Snow White and the Seven Dwarfs," which was released in 1937, is often called the first animated feature film in history. || Nhắc lại niềm tin sai, không sửa.
 - To make an animated feature film, Lotte Reiniger moved her figures slightly between one photograph and the next about 250,000 times. || Chi tiết kỹ thuật, không liên quan đến "đầu tiên".
 E Sửa niềm tin = nêu niềm tin + bằng chứng trái ngược (1926 trước 1937).
@@ -224,7 +224,7 @@ N Early archaeologists assumed that Kush had merely imitated Egypt.
 N Kush later developed an alphabet of its own.
 Q The student wants to challenge the assumption of the early archaeologists while conceding that there is some basis for it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Kushite kings did borrow the pyramid from Egypt, but they revived it about 800 years after Egyptian kings had given it up, and they gave it a smaller, steeper form of their own.
-- Early archaeologists assumed that Kush had merely imitated Egypt, whose kings had been buried under pyramids until about 800 years before the Kushite conquest. || Nhắc lại giả định, không phản bác.
+- Early archaeologists assumed that Kush had merely imitated Egypt, whose kings had been buried under pyramids until about 800 years before the Kushite conquest in the eighth century BCE. || Nhắc lại giả định, không phản bác.
 - Kush was no imitator of Egypt: its kings conquered that country, ruled it from about 747 to 656 BCE, and later developed an alphabet of their own. || Phản bác nhưng KHÔNG thừa nhận phần có cơ sở.
 - Although the pyramids of Kush are smaller and steeper than those of Egypt, there are more of them, and they lie to the south, in what is now Sudan. || So sánh kim tự tháp nhưng không đụng tới chuyện bắt chước.
 E Nhượng bộ: "did borrow the pyramid". Phản bác: làm sống lại sau 800 năm, dáng riêng.

@@ -87,7 +87,7 @@ K Câu lật: "was not satisfied with this". Đáp án phải có cả thái đ�
 P Patients who are given a private room recover faster from surgery than patients who share one. Hospital planners have proposed that quiet is the cause. Nurse and researcher Adaeze Obi suspects that something else is at work. In a private room, she observes, nurses are freer to talk with a patient, and a patient is freer to admit that he is in pain. She claims that it is the better reporting of symptoms, and not the quiet, that speeds recovery.
 Q Which finding, if true, would most effectively support Obi's claim over that of the planners?
 + Patients in shared rooms who were taken each day to a private office to speak with a nurse recovered as fast as patients in private rooms, although their own rooms were no quieter than before.
-- Patients in private rooms on a noisy street recovered more slowly than patients in private rooms that faced a garden, although both groups spoke with nurses equally often. || Ủng hộ phe YÊN TĨNH.
+- Patients in private rooms on a noisy street recovered more slowly than patients in private rooms that faced a garden, although both groups spoke with nurses equally often about how they were feeling. || Ủng hộ phe YÊN TĨNH.
 - Patients in private rooms reported more pain than patients in shared rooms, although the operations that the two groups had undergone were equally serious. || Cho thấy họ kể nhiều hơn, chưa nối với việc hồi phục NHANH hơn.
 - Patients in shared rooms who wore earplugs at night slept better than other patients, although they did not speak with nurses any more often. || Nói về giấc ngủ, không có tốc độ hồi phục.
 E Giữ nguyên tiếng ồn, chỉ thêm chỗ nói riêng, mà hồi phục nhanh bằng phòng riêng: việc KỂ BỆNH là nguyên nhân.
@@ -96,8 +96,8 @@ K Hai nguyên nhân luôn đi cùng nhau trong phòng riêng. Cần tình huốn
 P "Renascence" is a 1912 poem by Edna St. Vincent Millay. A student claims that the speaker comes to believe that the size of the world depends on the person who perceives it. The speaker lies on a hill and looks at three mountains and a wood, and for a time she feels that the sky is pressing down on her.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "The world stands out on either side / No wider than the heart is wide; / Above the world is stretched the sky,— / No higher than the soul is high."
-- "All I could see from where I stood / Was three long mountains and a wood" || Tầm nhìn bị giới hạn bởi CHỖ ĐỨNG, không phải bởi tâm hồn người nhìn.
-- "Over these things I could not see; / These were the things that bounded me" || Núi rừng vây lấy người nói; thế giới ở đây là bức tường bên ngoài.
+- "All I could see from where I stood / Was three long mountains and a wood; / I turned and looked another way, / And saw three islands in a bay." || Tầm nhìn bị giới hạn bởi CHỖ ĐỨNG, không phải bởi tâm hồn người nhìn.
+- "Over these things I could not see; / These were the things that bounded me; / And I could touch them with my hand, / Almost, I thought, from where I stand." || Núi rừng vây lấy người nói; thế giới ở đây là bức tường bên ngoài.
 - "But, sure, the sky is big, I said; / Miles and miles above my head" || Ngược lại: trời to sẵn, không phụ thuộc người nhìn.
 E Thế giới rộng bằng trái tim, trời cao bằng tâm hồn: kích thước tùy vào NGƯỜI cảm nhận.
 K Ba câu kia cũng nói về rộng, cao, xa. Hỏi: điều gì QUYẾT ĐỊNH kích thước ấy? Chỉ câu đúng trả lời "heart" và "soul".
@@ -218,7 +218,7 @@ N Played fast, the tape let them hear calls that had been too low for human ears
 N Low sounds travel farther than high ones.
 Q The student wants to explain how Payne's impression was shown to be correct. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Payne had felt a throbbing that she could not hear near the elephants at a zoo, and when a recording made there was played at high speed, calls too low for human ears could be heard.
-- Payne, who studied the sounds that elephants make, felt a throbbing in the air near the elephants at a zoo in Oregon in 1984, although she could not hear any sound. || Chỉ có cảm giác ban đầu, chưa có bước chứng minh.
+- Payne, who studied the sounds that elephants make, felt a throbbing in the air near the elephants at a zoo in Oregon in 1984, although she could not hear any sound while she stood beside them. || Chỉ có cảm giác ban đầu, chưa có bước chứng minh.
 - Elephants make calls that are too low for human ears, and because low sounds travel farther than high ones, such calls can be heard by elephants that are a long way off. || Suy ra công dụng của tiếng kêu, không nói Payne được xác nhận thế nào.
 - Payne and her colleagues recorded the air near the elephants at a zoo and then played the tape at high speed, a method that they had not used before. || Có phương pháp, thiếu kết quả; "had not used before" không có trong ghi chú.
 E Cần: điều bà cảm thấy + cách kiểm tra + điều nghe được.
@@ -232,7 +232,7 @@ N While they feed, their droppings fall into the pitchers.
 N The plant gets more than half of the nitrogen in its leaves from the droppings.
 Q The student wants to explain how the plant benefits from an animal that it does not catch. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Tree shrews that come to lick the lids of Nepenthes lowii leave droppings in its pitchers, and the plant gets more than half of the nitrogen in its leaves from them.
-- Nepenthes lowii, whose adult pitchers catch very few insects, offers a sweet liquid on the lids of its pitchers, and tree shrews come to lick it. || Con chuột chù được lợi; chưa nói CÂY được gì.
+- Nepenthes lowii, which catches very few insects in its adult pitchers, grows on mountains in Borneo, and tree shrews come to lick a sweet liquid from the lids of its pitchers. || Con chuột chù được lợi; chưa nói CÂY được gì.
 - Nepenthes lowii grows where the soil has little nitrogen, and most pitcher plants in such places get nitrogen from the insects that they catch. || Nói về côn trùng BỊ bắt và về các loài khác.
 - Nepenthes lowii gets more than half of the nitrogen in its leaves from a source other than insects, of which its adult pitchers catch very few. || Không nhắc con vật nào: "a source other than insects" còn bỏ ngỏ.
 E Con vật (chuột chù cây) + cách cho (phân rơi vào ấm) + lợi ích (hơn nửa lượng nitơ).

@@ -54,7 +54,7 @@ B "A bank" ở đây là ngân hàng nói chung, không phải một nhà băng 
 C Khách hàng không gian dối. Họ rút tiền của chính mình vì sợ; bài cũng không trách họ.
 D Câu đầu nói ngân hàng cho vay gần hết tiền gửi, và câu in đậm dựa trên sự thật đó chứ không sửa nó.
 M Đáp án chức năng ở mức khó thường mô tả cả câu in đậm LẪN phần sau. Chia đáp án thành từng mảnh và đánh dấu mảnh nào có thật trong bài.
-@t54a.8 81b2e8
+@t54a.8 b11870
 S Text 1: vì có tiếng nói mà "an entire language was given up", ngôn ngữ hình ảnh đã mất.
 S Text 2 nhận phần đúng: sự cứng nhắc là "undeniable", nhưng "it was brief", do máy quay phải nhốt trong buồng.
 S Rồi bác phần chính: Hitchcock và người khác "went on telling stories by purely visual means for decades". Vậy chỉ là trở ngại kỹ thuật tạm thời, ngôn ngữ ấy vẫn sống.
@@ -206,7 +206,7 @@ A Năm ký và bản trưng bày ở Liên Hợp Quốc. Không có nội dung c
 C Chỉ một bản, và chỉ nói nó viết bằng ngôn ngữ gì, cất ở đâu.
 D Đáp án á quân vì nhắc đủ hai bản. Nhưng khác NGÔN NGỮ không phải là bất đồng; câu này chưa nói hai bản kể khác nhau điều gì.
 M Disagreement khác với difference. Muốn có bất đồng, hai bên phải trả lời khác nhau cho CÙNG một câu hỏi (ai xin hòa?).
-@t54a.27 486ec1
+@t54a.27 339745
 S Đề xuất: nước của kỹ sư, "far from any plate boundary", làm theo Iceland.
 S Nghi ngờ tốt phải chỉ ra điều kiện Iceland có mà nước kia không có: đá nóng gần mặt đất, nhờ nằm trên ranh giới mảng.
 S Ghép với hậu quả ở nơi khác: đá nóng sâu mấy kilômét, khoan thì "expensive" và "may not find enough water". Đáp án A có cả điều kiện lẫn hậu quả.
@@ -294,7 +294,7 @@ A Đáp án á quân: con vật đang sợ thật. Nhưng tác giả không nói
 B Câu cuối nói nhiều thú săn bỏ đi, tức là mẹo này có ích. Tác giả không tranh cãi chuyện thành công nhiều hay ít.
 C Người ngất chỉ được đưa ra để so sánh. Bài không kể lịch sử của cụm từ.
 M "No more A than B" nghĩa là A cũng không, như B không. Con vật không quyết định ngã, cũng như người không quyết định ngất.
-@t54e.11 3c8b1e
+@t54e.11 d9eebb
 S Lời đề xuất so hai loại bạn: kẻ từng được nó chải lông, và kẻ chỉ ăn cùng. Loại đầu dễ giúp nó hơn.
 S Đáp án đúng so đúng hai loại đó và đo đúng việc giúp đỡ: giúp con vừa chải lông cho mình "three times as often".
 S Đủ hai nhóm, đúng hành động cứu giúp, và nhóm chải lông nhiều hơn.
@@ -414,7 +414,7 @@ A In other words cần nói lại cùng ý. Cây yếu hẳn đi và cây cho th
 C For the same reason: đáp án á quân vì cả hai đều do cách chăm. Nhưng lý do làm cây yếu là nóng vội, còn lý do sống lâu là kiên nhẫn.
 D To begin with mở đầu một danh sách lý do. Ở đây không có lý do thứ hai nào theo sau.
 M On the other hand không cần có "on the one hand" ở trước. Chỉ cần câu trước là mặt này, câu sau là mặt kia.
-@t54e.26 5c37d5
+@t54e.26 33940b
 S Mục tiêu: thành phố XỬ LÝ nước thải thế nào. Cần đường đi của nước.
 S Ba ghi chú ghép lại: nhà tắm có cống, cống "ran into covered channels under the streets", kênh có cửa để "be cleaned".
 S Đáp án C đi đủ ba chặng, từ nhà tắm ra tới kênh dưới phố.
@@ -422,7 +422,7 @@ A Có nhà tắm nhưng rẽ sang chữ viết chưa giải mã. Nước đi đ�
 B Chỉ có thời gian và tên nền văn minh, không có gì về nước.
 D Đáp án á quân vì có kênh ngầm dưới phố. Nhưng nó không nói kênh ấy chở nước thải từ nhà ra, nên người đọc không biết kênh để làm gì.
 M Mục tiêu hỏi how thì đếm số bước của quy trình trong ghi chú. Đáp án đúng thường giữ được nhiều bước nhất.
-@t54e.27 dd8c45
+@t54e.27 8a53ae
 S Bước ngoặt cần ba phần: trước 1927 thế nào, 1927 có gì, sau đó ra sao.
 S Trước: "she painted little for about fifteen years". 1927: triển lãm ở Ottawa và được Harris khích lệ. Sau: vẽ rừng và trời những năm 1930.
 S Chỉ đáp án D có đủ trước, trong và sau.
@@ -518,7 +518,7 @@ A Nếu lạnh kích thích mọc lông thì người xứ lạnh phải rậm h
 B Cho thấy da gà nổi lên rồi mất trong vài giây. Vega nói tới tác dụng qua nhiều tuần.
 D Đáp án á quân vì có cơ và có lạnh. Nhưng nó đo kích thước của CƠ, không đo lông, tức là thiếu hẳn kết quả.
 M Lời khẳng định "X gây ra Y": dò mỗi đáp án xem có đủ X lẫn Y không. Thiếu Y là loại ngay, dù X rất hay.
-@t54h.12 d5855a
+@t54h.12 df9c7c
 S Nhận xét: tranh tả thực dạy ta ĐỂ Ý thứ trước nay vẫn bỏ qua ngoài đời.
 S "Things we have passed / Perhaps a hundred times nor cared to see": những thứ đi ngang trăm lần mà không buồn nhìn.
 S "We love / First when we see them painted": nhờ vẽ ra ta mới biết yêu. Khớp cả hai nửa.
@@ -630,7 +630,7 @@ A At any rate = dù sao đi nữa, gạt chuyện vừa nói sang bên. Câu cu�
 C On the contrary: đáp án á quân vì trái với điều người ta từng nghĩ. Nhưng câu NGAY TRƯỚC là phát hiện năm 1982, và câu cuối đồng ý với nó.
 D In particular đi từ chung tới riêng. Ở đây ngược lại, từ một mẫu kim loại tới nhận định chung.
 M In effect mở câu nêu ý nghĩa của chuỗi sự kiện vừa kể. Thử thay bằng "nói gọn lại thì"; nếu xuôi là đúng.
-@t54h.26 df5923
+@t54h.26 d2c162
 S Mục tiêu: SỬA một niềm tin phổ biến. Cần nêu niềm tin đó và sự thật phản bác.
 S Niềm tin: "often called the first animated feature film", phim Snow White năm 1937. Sự thật: phim của Reiniger ra năm 1926.
 S Đáp án D có đủ hai bên, nối bằng but.
@@ -638,7 +638,7 @@ A Có phim năm 1926 nhưng đi vào chuyện cắt giấy. Người đọc khô
 B Đáp án á quân: nêu đúng niềm tin, rồi để nguyên. Đọc riêng câu này, người ta còn tin chắc hơn.
 C Con số 250,000 nói về công sức, không nói ai trước ai sau.
 M Correct a belief = niềm tin + "nhưng" + sự thật. Thiếu một trong hai bên thì chưa gọi là sửa.
-@t54h.27 ad7890
+@t54h.27 a8a8cd
 S Mục tiêu có hai phần: bác giả định "had merely imitated Egypt", và THỪA NHẬN nó có phần đúng.
 S Phần đúng: kim tự tháp là của Ai Cập trước. Phần bác: Kush dùng lại sau khi Ai Cập bỏ "about 800 years", với hình dáng nhỏ và dốc hơn của riêng mình.
 S Đáp án C: "did borrow the pyramid from Egypt, but they revived it" rồi cho nó một "form of their own". Nhận rồi bác.

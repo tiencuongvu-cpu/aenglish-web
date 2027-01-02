@@ -45,7 +45,7 @@ E Câu hỏi mở đầu và phần trả lời: đếm lớp đá tai để bi�
 P The following text is from a story. Grandfather's watch had stopped years ago at ten past four. He wore it every day. "It's right twice a day," he liked to say, "which is more than I can say for the radio." **When he laughed, he covered the watch with his other hand, as if to keep it warm.** At night he set it on the table by his bed, next to his glasses, and in the morning he put it on before he put on his shoes.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It suggests that the watch matters to the grandfather more than his joke implies.
-- It explains why the watch stopped working and has not yet been repaired. || Không nêu lý do hỏng.
+- It explains why the watch stopped working and why nobody has yet been able to repair it. || Không nêu lý do hỏng.
 - It shows that the grandfather is embarrassed that he cannot tell the time. || Ông đùa thoải mái, không xấu hổ.
 - It indicates that the narrator does not understand the grandfather's joke. || Không có dấu hiệu.
 E Miệng thì đùa, tay thì che chở chiếc đồng hồ: tình cảm lớn hơn lời nói.
@@ -56,7 +56,7 @@ Q Based on the texts, how does the information in Text 2 relate to the claim in 
 + It suggests that scooters replace car trips less often than Text 1 assumes.
 - It shows that scooters are more dangerous for riders than cars are. || Không nói về an toàn.
 - It proves that scooters have made the air in one city cleaner. || Không có dữ liệu không khí.
-- It explains why many people in cities prefer scooters to cars. || Không hỏi về sở thích.
+- It explains why many people in cities prefer scooters to cars or to public buses. || Không hỏi về sở thích.
 E Text 1 cho rằng mỗi người đi scooter là bớt một xe hơi. Khảo sát: chỉ khoảng một phần ba, gần một nửa vốn sẽ đi bộ.
 #CID E
 P Most owls hunt at night, but the northern hawk owl hunts during the day. It sits at the top of a tall tree and watches the ground. Its eyesight is so sharp that it can spot a mouse from hundreds of meters away. Because of this, people who walk in the northern forests in winter see it more often than they see other owls.
@@ -86,7 +86,7 @@ E Có đo căng thẳng, có so sánh với im lặng.
 P Poets have often written about cities at night, and some of them find the streets empty and sad. A student is writing about a poem set in a large city between midnight and dawn. Most of the people in it are at work. In the poem, the speaker describes the city as a place that never rests. The student wants to show that this restlessness comes from the people who keep the city going while others sleep, and that the speaker notices them with something like affection.
 Q Which quotation from the poem most effectively illustrates the claim?
 + "At three the trams still sing, at four the bakers wake; / the windows pass their light from hand to hand."
-- "I came here with a suitcase and a name; / the river took no notice of us both." || Nói về người mới đến.
+- "I came here with a suitcase and a name; / the river took no notice of us both, / and still it carries every light away." || Nói về người mới đến.
 - "The square is empty and the shutters down; / a single cat keeps watch above the well." || Ngược: yên tĩnh.
 - "My mother's village had one street, one bell, / and one old man who knew us all by sight." || Tả ngôi làng.
 E Ba giờ, bốn giờ sáng vẫn có tàu, thợ bánh và ánh đèn: không ngủ.

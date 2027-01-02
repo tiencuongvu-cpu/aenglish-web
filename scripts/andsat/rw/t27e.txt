@@ -78,7 +78,7 @@ E Bàn thường: đủ nửa vòng, bơ xuống dưới. Bàn cao ba mét: đ�
 P A town would like more people to use its new bus. The mayor claims that people will ride it more often if they can see, on a sign at the stop, how many minutes they have to wait. She has asked for two of the signs so that she can try the idea. The driver of the bus thinks that the money would be better spent on running it more often. A person who sees that there are twenty minutes to wait, he says, may simply walk home. The mayor agrees that this may happen now and then, but she believes that not knowing is worse than waiting.
 Q Which finding, if true, would most directly support the mayor's claim?
 + At stops where such signs were put up, the number of riders rose, while at the other stops it stayed the same.
-- At stops with a roof, there were more riders on rainy days than there were at stops without one. || Nói về mái che, không về bảng giờ.
+- At stops with a roof, there were more riders on rainy days than there were at stops without one in the same part of the town. || Nói về mái che, không về bảng giờ.
 - Most riders said that they did not mind waiting for a bus if they had something to read. || Nói về sách báo, không về bảng báo phút chờ.
 - The bus came on time more often in the second month than it had in the first. || Nói về giờ xe tới, không về số khách.
 E So trạm CÓ bảng với trạm KHÔNG có bảng, và đo số khách: đúng điều thị trưởng nói.
@@ -87,7 +87,7 @@ P "Break, Break, Break" is an 1842 poem by Alfred Tennyson in which the speaker 
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "But O for the touch of a vanish'd hand, / And the sound of a voice that is still!"
 - "Break, break, break, / On thy cold gray stones, O Sea!" || Chỉ gọi biển và tả sóng vỗ.
-- "O, well for the fisherman's boy, / That he shouts with his sister at play!" || Nói về niềm vui của người khác.
+- "O, well for the fisherman's boy, / That he shouts with his sister at play! / O, well for the sailor lad, / That he sings in his boat on the bay!" || Nói về niềm vui của người khác.
 - "And the stately ships go on / To their haven under the hill" || Chỉ tả những con tàu.
 E "O for the touch of a vanish'd hand": ước được chạm bàn tay đã mất, nghe giọng nói đã im.
 #COQ M

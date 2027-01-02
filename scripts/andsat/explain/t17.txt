@@ -88,7 +88,7 @@ B Ba người ấy để lại danh sách, một người khác vẽ. Màu theo 
 D Hang bị bịt kín, nhưng không nói vì sao.
 M Đáp án sai hay dùng đúng chi tiết (ba màu, ba nhà thiên văn, hang) rồi nối sai với nhau. Kiểm tra động từ nối: drew, corrected, disagreed.
 
-@t17a.11 f20a1a
+@t17a.11 3cb074
 S Kovar: chim đáp lại một TIẾNG GỌI riêng, không phải cứ nghe tiếng người là tới.
 S Cần so tiếng gọi với tiếng nói thường.
 S B: dẫn đường "three times as often" khi có tiếng gọi. Đúng phép so cần.
@@ -304,7 +304,7 @@ C Chỉ có một loài chim.
 D Nhà sinh vật quan sát, không nói trước ông mong gì.
 M Chữ "too" đếm giúp bạn: đây là vấn đề thứ hai được giải quyết. Đáp án phải có số hai.
 
-@t17e.8 399df4
+@t17e.8 22f5c4
 S Text 1: nên cho học sinh đem chó tới lớp, vì vuốt chó làm người ta bình tĩnh.
 S Text 2 công nhận lợi ích, rồi kể hai em bị ốm và bốn em sợ.
 S Text 1 đã bỏ quên những em này: C.
@@ -322,7 +322,7 @@ C Chuyện rời nhà không có trong đoạn này, dù ai đọc cả truyện
 D Các em hầu như không nghĩ tới nó, nói gì tới thích bàn luận.
 M "As a means of" = như một phương tiện để. "Never... except as X" nghĩa là chỉ là X mà thôi.
 
-@t17e.10 899a59
+@t17e.10 9f84ff
 S Thanh sô-cô-la chảy trong túi Spencer khi ông đứng gần máy radar.
 S Người khác cũng từng thấy nóng, nhưng "he was the first to ask what it might be good for".
 S Từ đó có lò nướng nay ở hầu hết bếp. A gom cả sự tò mò lẫn chiếc lò.
@@ -466,7 +466,7 @@ C As a result = kết quả là. Trẻ nhảy không phải do ông tự chọn 
 D In other words = nói cách khác. Trẻ nhảy múa là thông tin mới.
 M Best of all, above all, most importantly đứng trước mục CUỐI của một danh sách. Kiểm tra các câu trước có đang kể những điều cùng loại không.
 
-@t17e.26 20b853
+@t17e.26 ba9327
 S Mục tiêu: một điểm GIỐNG giữa cá ngựa và cá chìa vôi.
 S Ghi chú có chữ "In both": con đực mang trứng.
 S A nêu đúng điều ấy, với "both".
@@ -475,7 +475,7 @@ C "Whereas": điểm khác nhau.
 D Chỉ nói cá chìa vôi.
 M Similarity cần tên cả hai loài và một điều đúng với cả hai. Hai đáp án chỉ nhắc một loài loại được trong vài giây.
 
-@t17e.27 eaf0b9
+@t17e.27 905cbc
 S Mục tiêu: VÌ SAO Coleman học bay ở Pháp.
 S Lý do trong ghi chú: trường bay ở Mỹ không nhận vì bà là phụ nữ da đen.
 S D mở bằng "Because" và nêu đúng lý do.
@@ -574,7 +574,7 @@ B "If the instruments are superior, the reason must be sought elsewhere": bài �
 D Câu cuối "What the varnish explains is the price" là nói mỉa: chuyện kể về véc-ni làm đàn bán được giá, không phải lượng dầu quyết định giá.
 M Câu kết ngắn và lạ thường là mỉa mai. Đừng hiểu theo nghĩa đen; hỏi nó nói gì về những người trong bài.
 
-@t17h.11 d75b4f
+@t17h.11 7f7121
 S Brandvold: bữa trưa chung KHÔNG có tác dụng. Người cởi mở vừa thích ăn chung vừa thành công.
 S Muốn làm yếu bà thì phải cho thấy bữa trưa có tác dụng, dù tính cách như nhau.
 S A: chia nhóm NGẪU NHIÊN nên tính cách đều nhau, mà ai ăn chung vẫn lương cao hơn. Bữa trưa có tác dụng.
@@ -583,7 +583,7 @@ C Người cởi mở tìm bạn kiểu khác. Cũng hợp với bà.
 D Người cởi mở được thăng chức nhiều hơn. Lại hợp với bà.
 M "Weaken" mà ba đáp án sai đều ỦNG HỘ: đọc kỹ chiều của câu hỏi. Chữ "at random" là vũ khí chống lại mọi lời giải thích kiểu do tính người.
 
-@t17h.12 da14e7
+@t17h.12 69f933
 S Nhận định: thừa nhận tuổi già đã LẤY ĐI, và khẳng định CÒN LẠI điều quý.
 S D: "much is taken, much abides". Abides = còn lại. Hai vế trong sáu chữ.
 S Nửa sau lặp lại: không còn sức như xưa, nhưng "that which we are, we are".
@@ -709,7 +709,7 @@ C As a consequence = hậu quả là. Giữ điều khoản buôn bán không g�
 D Even so = dù vậy. Đáp án á quân, nhưng câu sau không chống câu trước. Nó làm rõ thêm hiệp ước đã có tác dụng gì.
 M "It would be wrong to say X" rồi một câu "not A but B" là thao tác chỉnh lời cho đúng. Nhóm từ: more precisely, more accurately, rather.
 
-@t17h.26 e0d81d
+@t17h.26 5369b2
 S Mục tiêu: lập luận rằng YẾU SỨC không phải lý do chính khiến người già ngã.
 S Nhóm tập sức mạnh KHỎE hơn mà chỉ giảm ngã 10 phần trăm. Nhóm tập thăng bằng giảm 45.
 S C đặt hai điều cạnh nhau: khỏe hơn mà vẫn ngã nhiều hơn.
@@ -718,7 +718,7 @@ B Một mình câu này lại gợi ý rằng khỏe hơn thì ngã ít hơn.
 D Nói như cả 900 người đều tập tai chi, sai dữ kiện. Cũng không nhắc tới sức mạnh.
 M Muốn bác "X là nguyên nhân chính", tìm nhóm đã sửa được X mà kết quả vẫn kém. Đáp án phải nói cả hai: X đã được sửa, và kết quả kém.
 
-@t17h.27 315d9d
+@t17h.27 20694a
 S Mục tiêu: lời kể của nhà văn CHE ĐI việc con người đã nhào nặn cảnh vật.
 S Nhà văn: khen "wild", hiếm khi nhắc nông dân hay cừu. Thực tế: cừu làm trọc đồi, tường đá chưa tới năm mươi năm.
 S B có cả hai phía, nối bằng "though".

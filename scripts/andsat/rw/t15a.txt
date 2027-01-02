@@ -39,7 +39,7 @@ Q Which choice best describes the overall structure of the text?
 + It presents a quiet scene in the early morning and then shows the scene coming to life with expectation.
 - It describes an army at rest and then explains what the army had done on the day before. || Không có chuyện hôm trước.
 - It contrasts the beauty of a landscape with the damage that an army has done to it. || Đoạn không nói quân đội phá hoại cảnh vật.
-- It introduces a rumor and then follows the way in which the rumor spreads among the soldiers. || Tin đồn chỉ xuất hiện ở cuối câu, không được kể nội dung hay đường đi.
+- It introduces a rumor and then follows the way in which the rumor spreads from one soldier to the next. || Tin đồn chỉ xuất hiện ở cuối câu, không được kể nội dung hay đường đi.
 E Câu 1: sương tan, đạo quân nằm nghỉ. Câu 2: quân thức dậy, "tremble with eagerness". Từ tĩnh sang háo hức.
 #TSP M
 P Wombats are the only animals known to produce droppings in the shape of cubes. For years, people supposed that the animals pressed the droppings into shape. In 2018, a team of engineers examined the intestines of wombats that had been killed on roads. **They found that the walls of the intestine stretch unevenly, with stiff bands beside soft ones.** As the material moves slowly past these bands, it is squeezed into flat sides and sharp corners. The engineers hope to borrow the method for shaping objects in factories without cutting them. Until they succeed, it is a trick that only the wombat can perform.
@@ -209,7 +209,7 @@ N She found similar signals in other parts of the sky.
 N The signals came from pulsars, a kind of star that had not been observed before.
 Q The student wants to emphasize how Bell Burnell's further work helped to rule out an early explanation. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Bell Burnell's supervisor thought at first that the signal was man-made, but she found similar signals in other parts of the sky, which pointed to a new kind of star.
-- In 1967, Bell Burnell, a graduate student at Cambridge, noticed a signal that repeated every 1.3 seconds in the records of a radio telescope. || Chỉ nêu phát hiện đầu tiên, không có lời giải thích bị loại bỏ.
+- In 1967, Bell Burnell, a graduate student at Cambridge whose supervisor was Antony Hewish, noticed a signal that repeated every 1.3 seconds in the records of a radio telescope. || Chỉ nêu phát hiện đầu tiên, không có lời giải thích bị loại bỏ.
 - The signal that Bell Burnell noticed in 1967 came from a pulsar, although her supervisor, Antony Hewish, first thought that it was man-made. || Có lời giải thích sai nhưng thiếu việc cô làm thêm để loại nó.
 - Bell Burnell found signals in several parts of the sky, and they came from pulsars, a kind of star that had not been observed before. || Có việc làm thêm nhưng không nhắc lời giải thích ban đầu.
 E Cần cả hai: lời giải thích ban đầu (do con người) và việc cô làm thêm (tìm thấy tín hiệu ở nơi khác) đã loại nó.

@@ -286,7 +286,7 @@ C Dangerous = nguy hiểm, không nhắc.
 D Familiar = quen thuộc. Họ dùng nhiều thì quen, nhưng câu cần từ trái với useless. Đáp án á quân.
 M What made it USELESS to X was exactly what made it ___ to Y: từ trái nghĩa với useless.
 
-@t42e.6 cc1034
+@t42e.6 9196b0
 S Toàn lời RA LỆNH: "WHIRL up, sea", "SPLASH", "HURL", "COVER us".
 S Gọi BIỂN mà dùng hình ảnh RỪNG: "pointed pines", "pools of fir".
 S Chuỗi lệnh tả biển như rừng: đáp án A.
@@ -475,7 +475,7 @@ B Kể thí nghiệm, tức là việc SAU khi có ý tưởng. Đáp án á qu�
 D Nói kết cục năm 1980.
 M Where the idea came from = điều biết TRƯỚC thí nghiệm. Had heard báo việc có trước.
 
-@t42e.27 904639
+@t42e.27 4fe2e5
 S Mục tiêu: bà THẤY gì mà nghĩ cần có phát minh.
 S Tài xế phải MỞ kính để nhìn, tuyết tạt vào khách.
 S Đáp án B.
@@ -565,7 +565,7 @@ B Không nói biển có sau đất.
 C Biển đổi, chỉ EGDON không đổi.
 M Lý do nằm ngay câu sau câu hỏi. Renewed = làm mới, nên không già.
 
-@t42h.10 fbb549
+@t42h.10 63f96e
 S Brearley tìm thép cho nòng SÚNG, thử rồi vứt. Mảnh ấy bị loại vì không hơn gì cho súng.
 S Thợ làm DAO cũng chê vì khó mài.
 S Ai cũng xét theo việc khác nên bỏ lỡ cái hay là không GỈ: đáp án B.
@@ -574,7 +574,7 @@ C Đảo: làm cho súng, sau mới hợp với dao.
 D Ông đem tới cho họ xem. Cùng khuôn mở đầu với B. Đáp án á quân.
 M B và D chỉ khác lý do sau because. Kiểm lý do: judged by OTHER purposes có đủ chứng cứ, kept it secret thì không.
 
-@t42h.11 c917a2
+@t42h.11 e545a3
 S Brekke: BẮT CHƯỚC tự nó làm khách thích. Bên kia: nhắc lại để yên tâm món đúng.
 S Nhắc lại lời về THỜI TIẾT thì không bảo đảm gì về món ăn.
 S Mà tiền boa vẫn tăng: đáp án C.
@@ -718,7 +718,7 @@ B Có cả ông lẫn nghiên cứu 1960, nhưng không nói thiếu gì, bù g�
 D Hóa thạch là ở đất liền, ghép sai.
 M What it LACKED: tìm could not say. SUPPLIED: tìm đúng thứ ấy ở ghi chú sau.
 
-@t42h.27 2fc8c4
+@t42h.27 2f6575
 S Mục tiêu: sửa người gọi tượng ở Notre-Dame là GARGOYLE.
 S Gargoyle dẫn NƯỚC mưa. Đa số tượng nổi tiếng ở đó không dẫn nước, là GROTESQUE.
 S Đáp án B.

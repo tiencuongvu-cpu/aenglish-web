@@ -73,7 +73,7 @@ E "at a little distance from his body" + viết về mình ở NGÔI THỨ BA �
 P Everyone knows the question that Sojourner Truth asked a meeting of women in Ohio in 1851: "Ain't I a woman?" It comes from an account of her speech that was published twelve years later by the woman who had chaired the meeting. That account gives Truth the accent of a slave from the South. Truth grew up in New York State, and her first language was Dutch. A newspaper that printed the speech within a month of the meeting has no accent in it, and no such question. It does have her saying that she has as much muscle as any man and can do as much work, and asking what more anyone could want. The stronger speech may be the one that nobody quotes.
 Q Which choice best states the main idea of the text?
 + The best-known version of Truth's speech is a doubtful record of it, and an earlier and less familiar one may do her more justice.
-- Truth's speech was ignored in 1851 and became well known only after an account of it appeared twelve years later. || Đoạn nói một tờ báo đã in ngay trong tháng đó; không nói bài nói bị bỏ qua.
+- Truth's speech was ignored in 1851 and became well known only after an account of it appeared twelve years later and made it famous. || Đoạn nói một tờ báo đã in ngay trong tháng đó; không nói bài nói bị bỏ qua.
 - The woman who chaired the meeting changed Truth's words in order to make her seem less intelligent than she was. || Đoạn không nêu động cơ của người chủ trì.
 - No one can now say whether Truth spoke at the meeting, since the two surviving accounts contradict each other. || Việc bà có nói không hề bị nghi ngờ; chỉ lời lẽ khác nhau.
 E Hai phần: bản nổi tiếng ĐÁNG NGỜ (12 năm sau, sai giọng) + bản sớm hơn, ít ai trích, có khi MẠNH hơn.
@@ -84,7 +84,7 @@ Q Which finding, if true, would most strongly support Nasser's position?
 + The DNA of ibises buried together at one temple is as varied as the DNA of ibises gathered today from wild flocks across Africa.
 - The bones of many buried ibises show signs of injuries that had healed some weeks before the birds were killed. || Chim hoang hay chim nuôi đều có thể bị thương rồi lành.
 - Writings from one temple record the name of a priest whose work it was to give the ibises bread and clover. || Cho ăn hợp cả với trang trại nuôi, nghiêng về phe kia.
-- The number of ibises that were buried at the temples rose in years in which the Nile flooded more land than usual. || Lụt nhiều có thể giúp cả chim hoang lẫn trại nuôi; không phân biệt rõ.
+- The number of ibises that were buried at the temples rose in years in which more visitors than usual came from distant towns along the Nile. || Đông khách thì cần nhiều chim, nhưng chim ấy có thể từ trại nuôi hay từ đầm lầy.
 E Chim nuôi trong trại nhiều đời sẽ có DNA GIỐNG nhau; đa dạng như chim hoang → bắt từ tự nhiên.
 #COT H
 P "Dulce et Decorum Est" is a poem written by Wilfred Owen in 1917 while he was a soldier in the First World War. A critic contends that Owen attacks the image of the splendid young warrior by describing soldiers as if they were old and broken.
@@ -221,5 +221,5 @@ Q The student wants to show that Fahlberg reasoned from what he noticed to where
 + When his bread, his napkin, and his cup all tasted sweet at dinner, Fahlberg, who had not washed his hands, went back to the laboratory and tasted what was on his table.
 - Fahlberg, a chemist who worked with substances made from coal tar, discovered in 1879 a sweet substance that was later sold under the name saccharin. || Nêu kết quả, không nêu suy luận.
 - Saccharin was discovered because Fahlberg went home to dinner without washing his hands, after he had been working all day with coal tar. || Nói về sự tình cờ, không cho thấy ông suy ra phải tìm ở đâu.
-- After tasting everything on his table in the laboratory, Fahlberg found the source of the sweetness, a substance that was later named saccharin. || Có nơi tìm nhưng thiếu điều ông nhận thấy trước đó.
+- After tasting everything on his table in the laboratory, Fahlberg found the source of the sweetness, a substance that was later named saccharin and was sold under that name. || Có nơi tìm nhưng thiếu điều ông nhận thấy trước đó.
 E Cần đủ hai vế: điều NHẬN THẤY (bánh, khăn, cốc đều ngọt, tay chưa rửa) → nơi cần TÌM (bàn thí nghiệm).

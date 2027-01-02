@@ -79,7 +79,7 @@ P Potatoes that are stored for a long time begin to sprout, and sprouted potatoe
 Q Which finding, if true, would most directly support Prell's claim?
 + Potatoes that were stored with apples sprouted two weeks later than potatoes from the same field that were stored in a room without them.
 - Potatoes that were stored in a dark room sprouted two weeks later than potatoes that were stored in the light. || So ánh sáng, không có táo.
-- Apples that were stored with potatoes stayed fresh for as long as apples that were stored without them. || Đo táo, không đo khoai.
+- Apples that were stored with potatoes stayed fresh for as long as apples that were stored without them in a room of the same size next door. || Đo táo, không đo khoai.
 - Potatoes that were stored with apples were sold for a higher price than those that were stored with onions. || Nói giá bán và hành, không nói lúc nảy mầm.
 E Cần: cùng loại khoai, khác nhau chỉ ở CÓ hay KHÔNG CÓ táo, và đo lúc nảy mầm.
 #COT M

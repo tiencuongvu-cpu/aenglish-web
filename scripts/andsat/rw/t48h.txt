@@ -223,7 +223,7 @@ N By the 1850s, many workshops were using Whitworth's pattern.
 N In 1855, the navy needed ninety gunboat engines at once; many workshops each made some of the parts, and the engines were ready in ninety days.
 Q The student wants to argue that agreeing on a pattern made it possible for workshops to do together what none could have done alone. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Once many workshops had adopted the one pattern of thread that Whitworth proposed, parts made in different places fitted one another, and ninety engines that the navy needed at once were finished in ninety days.
-- Before Whitworth proposed one pattern of thread for all in 1841, every English workshop had cut the threads of its screws in its own way, so that a nut from one maker seldom fitted a bolt from another. || Chỉ nêu vấn đề trước khi thống nhất.
+- Before Joseph Whitworth proposed one pattern of thread for all in 1841, every English workshop had cut the threads of its screws in its own way, and a nut that came from one maker seldom fitted a bolt from another. || Chỉ nêu vấn đề trước khi thống nhất.
 - In 1855, when the navy needed ninety gunboat engines at once, many workshops each made some of the parts, and all ninety of the engines were ready within ninety days. || Có thành quả nhưng không nhắc tới việc THỐNG NHẤT mẫu ren.
 - Whitworth proposed one pattern of thread for all in 1841, and by the 1850s, when the navy was in need of gunboat engines, many English workshops were using his pattern. || Hai việc đứng cạnh nhau, không nói cùng nhau làm được gì.
 E Cần mối nối: CÙNG mẫu ren → bộ phận từ nhiều xưởng LẮP VỪA → xong 90 máy trong 90 ngày.

@@ -37,7 +37,7 @@ E "took it for granted": mặc nhiên cho là đúng = một GIẢ ĐỊNH.
 P The following text is from Percy Bysshe Shelley's 1819 poem "Love's Philosophy." The fountains mingle with the river / And the rivers with the ocean, / The winds of heaven mix for ever / With a sweet emotion; / Nothing in the world is single; / All things by a law divine / In one spirit meet and mingle. / Why not I with thine?
 Q Which choice best states the main purpose of the text?
 + To use examples from nature to persuade another person to be joined with the speaker
-- To use examples from nature to show that the speaker prefers to live alone || Ngược: "Why not I with thine?"
+- To use examples from nature to show why the speaker would rather go on living alone || Ngược: "Why not I with thine?"
 - To explain to another person how rivers and oceans were first formed || Sông, biển chỉ là ví dụ, không phải đề tài.
 - To describe a journey that the speaker made along a river to the ocean || Không có chuyến đi nào.
 E Sông, biển, gió đều hòa vào nhau → "Why not I with thine?": lời THUYẾT PHỤC người mình yêu.
@@ -47,7 +47,7 @@ Q Which choice best states the function of the bolded sentence in the text as a 
 + It presents an idea on which a prediction described later in the text was based.
 - It presents an idea that the rest of the text goes on to prove wrong. || Ngược: sao chổi quay lại đúng như ông đoán.
 - It gives the reason why three comets were recorded by different people. || Câu nói ba lần ghi là MỘT sao chổi, không giải thích ai ghi.
-- It describes what a German farmer saw when he looked through a telescope. || Người nông dân xuất hiện ở gần cuối đoạn.
+- It describes what a German farmer saw when he looked through a telescope on Christmas night. || Người nông dân xuất hiện ở gần cuối đoạn.
 E Ý "chỉ là một sao chổi" → dự đoán năm 1758 → được xác nhận.
 #CTC M
 P1 Nobody needs a phone book any longer. Every spring, a heavy one is left on my doorstep, and every spring I carry it straight to the recycling bin. The company should stop printing them.
@@ -56,7 +56,7 @@ Q Based on the texts, how would the author of Text 2 most likely respond to the 
 + By pointing out that a printed book can still be useful when computers do not work
 - By pointing out that a phone book should be left on every doorstep in spring || "I would not want one on every doorstep."
 - By agreeing that libraries have no use for a book of phone numbers || Ngược: muốn mỗi thư viện có một cuốn.
-- By agreeing that computers give the same numbers as a book, even in a storm || Máy tính thư viện đã tắt khi mất điện.
+- By agreeing that computers give the same phone numbers as a printed book, even in a storm || Máy tính thư viện đã tắt khi mất điện.
 E Mất điện sáu ngày, bốn mươi người dùng cuốn danh bạ: sách giấy vẫn có ích khi máy KHÔNG chạy.
 #CID M
 P The following text is from Charles Dickens's 1857 novel "Little Dorrit." These are its opening lines. Thirty years ago, Marseilles lay burning in the sun, one day. A blazing sun upon a fierce August day was no greater rarity in southern France then, than at any other time, before or since. Everything in Marseilles, and about Marseilles, had stared at the fervid sky, and been stared at in return, until a staring habit had become universal there.
@@ -200,7 +200,7 @@ N After that, hundreds of thousands of stereoscopes were sold.
 Q The student wants to explain how a stereoscope makes a flat picture seem to have depth. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + A stereoscope shows each eye a slightly different picture, and the brain joins the two into one that seems to have depth.
 - Charles Wheatstone described the first stereoscope in 1838, and hundreds of thousands were later sold. || Lịch sử, không phải cách hoạt động.
-- Queen Victoria admired a stereoscope, which makes flat pictures seem to have depth, at an exhibition in 1851. || Nhắc tác dụng nhưng không nói BẰNG CÁCH NÀO.
+- Queen Victoria admired a stereoscope, which makes flat pictures seem to have depth, at an exhibition in 1851 that was held in London. || Nhắc tác dụng nhưng không nói BẰNG CÁCH NÀO.
 - Hundreds of thousands of stereoscopes were sold after an exhibition that was held in London in 1851. || Số bán ra.
 E "how": hai hình hơi khác nhau + não ghép lại.
 #SYN H

@@ -52,7 +52,7 @@ C Thế giới "can never forget what they did here". Cái bị quên là lời 
 D Ông nói sức mình quá "poor" để thêm hay bớt. Không đề nghị hoãn lễ.
 M Cùng một động từ consecrate đi hai lần: ta không làm được, họ đã làm. Sự đối lập ấy chính là mục đích của đoạn.
 
-@t22a.7 d2c3ed
+@t22a.7 7a2a97
 S Cậu học sinh thấy hỗn hợp nóng đông nhanh hơn, bị thầy bảo là nhầm. Nhà vật lý về thử.
 S Câu in đậm có hai vế: hiệu ứng "bears the student's name" (được công nhận) và "nobody is sure that it exists" (chưa chắc).
 S A nêu đủ hai vế: recognition và uncertainty.
@@ -70,7 +70,7 @@ B Lời khuyên không đúng ở mọi công viên, vì chính công viên th�
 D Ở công viên đầu, bỏ thùng làm rác tăng gấp đôi. Nói cả hai đều bớt rác là sai.
 M Hai kết quả trái nhau thì đáp án đúng phải CHIA trường hợp: đúng ở đây, không đúng ở kia. Loại ngay đáp án nói gộp. Rồi tìm điểm khác giữa hai nơi: người qua đường và người quen.
 
-@t22a.9 976d5d
+@t22a.9 645ac4
 S Đời người "threescore years and ten" là bảy mươi. "Twenty will not come again": ông đã hai mươi tuổi.
 S Bảy mươi trừ một score (hai mươi) còn năm mươi mùa xuân.
 S "Fifty springs are little room" để ngắm hoa: còn nhiều năm mà vẫn là ít. Nên ông đi ngay: B.
@@ -88,7 +88,7 @@ B "No muscle in its body could strike so hard": không phải do cơ khỏe.
 C Con mồi bị đánh bằng "one heavy drop", chỉ một giọt.
 M Câu có "more remarkable", "what is more important" chia bài thành phần phụ và phần chính. Đáp án A đúng sự thật nhưng thuộc phần phụ.
 
-@t22a.11 e8dd81
+@t22a.11 99736d
 S Fontes: kiến nhỏ cưỡi lá để bảo vệ con khuân khỏi RUỒI.
 S Nếu đúng thì lúc có ruồi phải có nhiều kiến nhỏ cưỡi hơn lúc không có.
 S C: đúng như vậy, trong khi lượng lá chở như nhau, nên không phải vì nhiều lá hơn.
@@ -223,7 +223,7 @@ B What is more = hơn nữa. Câu sau đi ngược, không cộng thêm.
 D Accordingly = theo đó. Nếu theo đó thì phải khen quyết định của anh ta.
 M Ví dụ được dựng lên để tách result khỏi decision. Từ nối nằm đúng ở chỗ hai thứ ấy rẽ đôi, nên phải là từ nhượng bộ.
 
-@t22a.26 2557e8
+@t22a.26 5b3ca1
 S Mục tiêu có HAI phần: vì sao máy dội âm thay quả chì, và điều gì bị MẤT.
 S Thay vì: đo trong vài giây, tàu vẫn chạy, trước kia mất hàng giờ. Mất: không còn lấy được cát, bùn, vỏ sò.
 S A có đủ, nối bằng "Though".
@@ -295,7 +295,7 @@ B Ông đang HỎI, chưa biết.
 C "There is no escape for me": ông không có kế hoạch trốn.
 M Đếm từ cùng nhóm nghĩa: dread, fear, fear, terrors. Khi một cảm xúc lặp bốn lần thì mục đích là truyền cảm xúc ấy. "Growing" khớp với "overpowering".
 
-@t22e.7 5f5461
+@t22e.7 b68998
 S Nhà khoa học: khí núi lửa làm hồ đổi màu. Câu in đậm: có BA hồ, hồ nào đổi theo hồ ấy.
 S Dân làng nghe vậy thì bảo: có ba loại hồn ma, và chúng không đồng ý với nhau.
 S Câu in đậm nêu sự thật để dân làng giải thích theo cách của mình: B.
@@ -304,7 +304,7 @@ C Không ai nhầm hồ này với hồ kia.
 D Dân làng "do not quarrel with the scientists", và ba hồ khác màu không bác được ý núi lửa.
 M Tìm chỗ câu in đậm được dùng lại: số ba trở lại ở cuối bài ("three kinds"). Chỗ nó được dùng lại cho biết vai trò của nó.
 
-@t22e.8 017dd9
+@t22e.8 25a4dc
 S Text 1: chó nghe "ball" mà mang đúng bóng là hiểu từ.
 S Text 2: cô chủ đeo kính tối, giữ yên đầu thì Biscuit chỉ đúng như đoán mò. Bỏ kính thì lại giỏi.
 S Nó nhìn MẮT chủ, không dựa vào từ. Vậy đậu bài thử chưa chắc là hiểu từ: A.
@@ -574,7 +574,7 @@ C "The bird was a worse detector": nó đo kém hơn.
 D Tiết kiệm có phần, "there was some of each", nhưng chữ "But" chuyển sang lý do chính.
 M D là lý do được nhắc tới TRƯỚC chữ But. Ý chính nằm sau. Câu cuối gói lại: con chim không cần một điều luật bảo người ta nhìn nó.
 
-@t22h.11 6f9db8
+@t22h.11 731cee
 S Cách hiểu cũ: người kém không biết mình kém. Bankole: do MAY RỦI trong bài thi. Ai xui thì điểm thấp hơn sức mình, nên tự chấm trông như quá cao.
 S Muốn thử thì bỏ phần xui đi: xếp hạng bằng bài thứ nhất, nhưng so lời tự chấm với bài thứ HAI.
 S A: làm vậy thì khoảng chênh gần như hết. Vậy nó do may rủi.
@@ -709,7 +709,7 @@ C Because of this = vì điều này. Thở không khí không phải lý do g�
 D Long before this = lâu trước đó. Bài không xếp thứ tự trước sau.
 M Ý của đoạn là họ không dại, chỉ dùng từ khác nghĩa. Knowing this giữ được ý ấy: họ gọi thế với đầy đủ hiểu biết.
 
-@t22h.26 8a3777
+@t22h.26 ec1ba3
 S Mục tiêu: ĐÁNH GIÁ ý "chim nhận ra phong cách" dựa trên bằng chứng VỀ SAU.
 S Về sau: một họa sĩ dùng nhiều màu xanh hơn, và khi bỏ màu thì chim xếp như đoán mò.
 S Vậy chim dựa vào màu. Ý ban đầu yếu đi: C.
@@ -718,7 +718,7 @@ B Dùng bằng chứng BAN ĐẦU để khen, lờ đi phần về sau.
 D Nói chim chưa từng được huấn luyện thì trái ghi chú. Nó học được, chỉ là học theo màu.
 M Evaluate in light of later evidence = nêu bằng chứng mới và nói nó làm ý kia mạnh hay yếu. Tìm chữ đánh giá: "is weakened by". Cẩn thận chữ quá mạnh "cannot" ở D.
 
-@t22h.27 9faaae
+@t22h.27 cd47e0
 S Mục tiêu: lập luận rằng tường CHƯA CHẮC đã làm giảm thiệt hại dự kiến.
 S Thiệt hại dự kiến = khả năng lụt nhân với thiệt hại mỗi lần. Khả năng còn một nửa, thiệt hại gấp bốn.
 S Một nửa nhân bốn là gấp hai: A.

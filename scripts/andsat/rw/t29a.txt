@@ -215,5 +215,5 @@ Q The student wants to emphasize an advantage of Morse code over semaphore in th
 + A message in semaphore can be read only by someone who can see the sender, while one in Morse code can also be sent by sound.
 - Semaphore uses the position of two flags to show a letter, while Morse code uses short and long signals. || Nêu khác biệt nhưng không nói gì tới sương mù.
 - A message in Morse code can be sent by sound, by light, or by wire, and it is made of short and long signals. || Chỉ nói Morse, không so với semaphore.
-- A message can be sent by semaphore or by Morse code, and both of them can be used to send one letter after another. || Nêu điểm giống.
+- A message can be sent by semaphore or by Morse code, and both of them can be used to send one letter after another to someone far away. || Nêu điểm giống.
 E Sương mù thì không NHÌN được: semaphore hỏng, Morse vẫn gửi bằng ÂM THANH được.

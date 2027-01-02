@@ -294,7 +294,7 @@ B Các lớp "are even on every side", nên không có bên nào nặng hơn bê
 C Hạt cát nằm ở GIỮA viên ngọc, làm lõi. Nó không lót bên dưới.
 D Khi nước nhỏ chậm lại thì viên ngọc dính vào đá, tức là chuyện ngược lại xảy ra.
 M Chữ "so that" nối nguyên nhân với kết quả. Câu hỏi cho kết quả thì đáp án là vế trước so that.
-@t57e.11 0141f3
+@t57e.11 ab22f5
 S Okafor nhận lý do chạy trốn, nhưng thêm rằng cá lượn "to save energy on long trips".
 S Bằng chứng phải có: đi xa, không bị đuổi, và tốn ít sức hơn khi lượn.
 S Câu C có đủ cả ba.
@@ -486,7 +486,7 @@ A Câu trả lời không thay đổi được gì. Báo cáo xếp nó vào cư
 B Người phàn nàn là khách nói chung, được nêu ở câu đầu. Em bé chỉ vào tránh mưa.
 D Một câu nói vui chưa phải bằng chứng về khả năng của trẻ em. Tác giả cũng không so trẻ em với người lớn.
 M Hỏi chức năng của một câu dẫn chuyện thì đọc tới hết đoạn. Ý của tác giả thường nằm ở câu cuối.
-@t57h.8 19557d
+@t57h.8 9ef8a6
 S Lập luận ở Text 1: không biết ai sẽ đọc thì không nịnh được ai, "and so it must be the most honest kind of letter".
 S Text 2 đã đọc sáu trăm lá: đa số khoe tên, chiều cao và "charming smile". Người viết tự hình dung một người đọc, "usually a beautiful one".
 S Không biết người đọc nên càng tự do vẽ ra người mình muốn làm vừa lòng. Câu D nói đúng điều đó.
@@ -630,7 +630,7 @@ A Until recently nói một tình trạng đã chấm dứt, trong khi câu sau 
 C In either case gộp hai khả năng. Đoạn chỉ kể một chuỗi: người đeo làm, rồi nhà sản xuất làm theo.
 D By contrast báo sự khác nhau. Trò cười ở đây nằm ở chỗ nơ thắt sẵn nay GIỐNG nơ tự thắt.
 M Phủ định kép như "not slow to" là khẳng định mạnh. Đổi nó thành "quick to" trước khi chọn từ nối.
-@t57h.26 90657f
+@t57h.26 dae0d4
 S Mục tiêu có hai phần: vì sao bóng tới bờ biển Oregon và Washington, và vì sao vào một mùa nhất định.
 S Ghi chú ba giữ bóng thủy tinh ngoài khơi trong vòng hải lưu. Ghi chú bốn cho cú đẩy: gió tây mạnh vào mùa xuân.
 S Câu A có đủ mùa, nguyên nhân và nơi bóng dạt vào.

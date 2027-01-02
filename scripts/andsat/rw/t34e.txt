@@ -90,7 +90,7 @@ Q Which quotation from the poem most effectively illustrates the claim?
 + "He glanced with rapid eyes / That hurried all abroad – / They looked like frightened Beads, I thought –"
 - "He bit an Angle Worm in halves / And ate the fellow, raw" || Chim đang ăn, không tỏ ra lo sợ.
 - "And then he drank a Dew / From a convenient Grass –" || Chim thong thả uống sương.
-- "And he unrolled his feathers / And rowed him softer home –" || Cảnh bay nhẹ nhàng về tổ, không lo lắng.
+- "And he unrolled his feathers / And rowed him softer home – / Than Oars divide the Ocean, / Too silver for a seam –" || Cảnh bay nhẹ nhàng về tổ, không lo lắng.
 E "rapid eyes / That hurried all abroad", "frightened": mắt đảo khắp nơi vì SỢ.
 #COQ H
 G line
@@ -202,7 +202,7 @@ N He called the Şehzade Mosque the work of his apprenticeship.
 N He called the Selimiye Mosque, finished when he was over eighty, the work of his mastery.
 Q The student wants to emphasize that Sinan believed that he had continued to improve late in life. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Sinan called the Selimiye Mosque, which was finished when he was over eighty, the work of his mastery and an earlier mosque the work of his apprenticeship.
-- Sinan, who was nearly fifty when he became chief architect, designed more than three hundred buildings, the last of them when he was over eighty. || Nói ông làm NHIỀU và lâu, không nói ông thấy mình tiến bộ.
+- Sinan, who was nearly fifty when he became chief architect, designed more than three hundred buildings, the last of them when he was over eighty and still at work. || Nói ông làm NHIỀU và lâu, không nói ông thấy mình tiến bộ.
 - Before he became chief architect in 1539, Sinan had worked as a military engineer, which gave him experience in building bridges and ships. || Nói về giai đoạn đầu, và "gave him experience" là suy thêm.
 - Sinan called the Şehzade Mosque the work of his apprenticeship, although he was nearly fifty when he became chief architect. || Chỉ có mốc "học việc", thiếu mốc "bậc thầy" nên không thấy tiến bộ.
 E "believed that he had continued to improve": phải có hai mốc do CHÍNH ông gọi tên: học việc → bậc thầy, kèm tuổi ngoài tám mươi.
@@ -214,7 +214,7 @@ N At an intersection with lights, cars can meet head-on or at a right angle at h
 N Roundabouts do not need electricity.
 Q The student wants to explain why accidents at roundabouts tend to be less serious than those at intersections with lights. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Cars in a roundabout move slowly and in the same direction, while cars at an intersection with lights can meet head-on or at a right angle at high speed.
-- Roundabouts, of which Carmel, Indiana, has more than 140, are intersections where cars drive around a circle and do not have to stop at a light. || Định nghĩa và số lượng, không giải thích mức độ tai nạn.
+- Roundabouts, of which Carmel, Indiana, has more than 140, are intersections where cars drive around a circle and do not have to stop at a light or wait for it to change. || Định nghĩa và số lượng, không giải thích mức độ tai nạn.
 - Roundabouts do not need electricity, while intersections with lights do, so that a storm can make the second kind dangerous. || Nói về điện; phần "storm" không có trong ghi chú.
 - Cars at an intersection with lights must sometimes stop, while cars in a roundabout can keep driving around the circle. || So việc dừng xe, không giải thích vì sao tai nạn NHẸ hơn.
 E Nhẹ hơn vì: chậm + cùng chiều, trái với nhanh + đối đầu hoặc vuông góc.

@@ -88,7 +88,7 @@ B "Part of it" nghĩa là kích thước vẫn có tác dụng.
 D Chỉ nghiên cứu bọ cánh cứng, không so với con khác.
 M "That is part of it. But..." nhận một phần rồi thêm phần thiếu. Đáp án đúng giữ cả hai: "not ONLY on its size". B đẩy quá thành không có tác dụng gì.
 
-@t26a.11 422d94
+@t26a.11 f3a2d6
 S Vasik: trẻ học từ nhanh như trẻ khác, chỉ là từ bị CHIA cho hai thứ tiếng.
 S Vậy từng tiếng thì ít hơn, mà CỘNG lại thì bằng.
 S B có đủ hai nửa.
@@ -232,7 +232,7 @@ B Có tuổi lúc thắng, thiếu chuyện nẹp chân.
 D Kể việc cô từ chối dự diễu hành.
 M "How quickly" đòi hai mốc thời gian. Đáp án được phép tự tính tuổi từ năm sinh, miễn phép tính đúng.
 
-@t26a.27 c15db8
+@t26a.27 2b0d9f
 S Mục tiêu: dùng BẰNG CHỨNG để ủng hộ một bên.
 S Quy tắc: đèn ở đền hay có vết cháy, đèn ở tiệm thì chưa dùng. Số liệu: chỉ 9 trong 214 cái có vết cháy.
 S Vậy nghiêng về tiệm đèn: B.
@@ -574,7 +574,7 @@ C Họ không biết bài bị rút, chưa có dịp để bất đồng.
 D Đoạn bàn việc sau khi rút, không bàn việc đăng.
 M "She does not think that..." loại một lời giải thích, câu sau cho lời giải thích thật. "Correcting their desks" là cách nói hóm: bản trên bàn họ vẫn là bản cũ.
 
-@t26h.11 79d120
+@t26h.11 056f3a
 S Hai cách giải thích: từng con chim đổi ngày (nhiều nhà khoa học), hoặc từng con GIỮ ngày, chỉ có trung bình dịch vì chim sớm đẻ nhiều con hơn (Egede).
 S Phép thử: theo dõi từng con đeo vòng.
 S C: mỗi con giữ gần một ngày cả đời, mà thế hệ sau sớm hơn thế hệ trước.

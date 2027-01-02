@@ -90,7 +90,7 @@ A Tục ngữ nghe từ ông bà nghiêng về niềm tin và kỷ niệm riêng
 C Ai sơn lâu hơn ai không cho biết họ sơn để làm gì.
 D Du khách chụp ảnh không phải là khách đi xe thường xuyên.
 M Muốn biết động cơ, xem người ta đổi hành vi khi cái gì đổi. Niềm tin riêng thì không đổi theo tuyến xe.
-@t6a.12 0eb4b3
+@t6a.12 39342c
 S Cần câu trích về TÂM HỒN người nói, và cho thấy nó đang tìm chỗ để kết nối.
 S "Seeking the spheres to connect them": có cả tìm (seeking) lẫn nối (connect).
 S Các động từ "musing, venturing, throwing" cho thấy tìm không ngừng.
@@ -524,14 +524,14 @@ A Không có loài hót bẩm sinh nào được đem ra so.
 B Dạy bằng băng ghi âm là giải pháp người đọc có thể nghĩ ra, nhưng bài không nhắc.
 C Chim non không CHỌN bài của loài khác. Chúng không có ai cùng loài để bắt chước.
 M Câu cuối có "the second hastens the first": đổi the first và the second thành tên thật (số lượng, bài hót) rồi tìm đáp án nói cả hai chiều.
-@t6h.11 83c794
+@t6h.11 5622f9
 S Kowalczyk: khách tới quán cà phê vì được đọc BÁO, không vì cà phê.
 S Cách thử tốt nhất: bỏ báo thì sao, đổi đồ uống thì sao?
 S Quán ngừng đặt báo mất gần hết khách. Quán đổi đồ uống rẻ hơn mà giữ báo thì không mất.
 S Báo mới là thứ giữ khách, cà phê thì không.
 A Cà phê đắt hơn mà vẫn đông quán: có ý rằng khách không tới vì cà phê rẻ, nhưng không nói gì về báo.
 C Chủ quán mở báo cho thấy hai việc có liên hệ làm ăn, chưa cho biết khách tới vì cái gì.
-D Hai thứ cùng tăng có thể do thành phố giàu lên. Cùng tăng chưa phải là cái này kéo cái kia.
+D Quán cà phê tăng cùng nhịp với quán rượu, và nhiều chủ quán vốn đã bán rượu. Chỉ cho biết ai mở quán, không cho biết khách tới vì cái gì.
 M Luận điểm "vì X, không vì Y": tìm phép thử bỏ X và phép thử đổi Y trong cùng một đáp án.
 @t6h.12 a52ae7
 S Arai: lông dính giữ CÁT, cát làm sâu ngại ăn. Người nghi ngờ: lông chỉ giúp giữ nước.

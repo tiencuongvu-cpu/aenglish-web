@@ -80,7 +80,7 @@ P Army ants march through the forest in long columns. Where there is a gap in th
 Q Which finding, if true, would most directly support Okoro's claim?
 + When researchers blocked most of the ants from reaching a bridge, ants began to leave the bridge until it was much narrower.
 - When researchers widened a gap, the ants in the column walked around it instead of forming a bridge. || Nói về độ rộng của khe hở, không nói về LƯỢNG kiến qua lại.
-- Bridges in dark parts of the forest lasted about as long as bridges in parts that were open to the sun. || So sánh ánh sáng, không liên quan tới lượng kiến.
+- Bridges in dark parts of the forest lasted about as long as bridges in parts that were open to the sun or by the bank of a stream. || So sánh ánh sáng, không liên quan tới lượng kiến.
 - Ants that took part in a bridge were about the same size as ants that walked over it. || Cỡ kiến không cho biết cầu có thay đổi theo lưu lượng hay không.
 E Ít kiến qua hơn thì cầu cũng bớt kiến: cầu thay đổi theo LƯU LƯỢNG.
 #COT M

@@ -41,7 +41,7 @@ P The following text is from Oliver Goldsmith's 1770 poem "The Deserted Village.
 Q Which choice best describes the main purpose of the text?
 + To portray with gentle humor a man whose reputation for learning rests partly on the impression that he makes
 - To portray with bitterness a man who uses his learning to take advantage of people who have none || Giọng hóm hỉnh, trìu mến; không có chuyện lợi dụng.
-- To praise without reservation a man whose arguments persuade even people who know more than he does || "even though vanquish'd, he could argue still": ông THUA mà vẫn cãi.
+- To praise without reservation a man whose arguments persuade even those of his neighbors who know more than he does || "even though vanquish'd, he could argue still": ông THUA mà vẫn cãi.
 - To express regret that the learning of a village schoolmaster was not respected by his neighbors || Ngược: họ há hốc kinh ngạc.
 E "vanquish'd... argue still", "words of learned length and thund'ring sound", "one small head": đùa nhẹ về ẤN TƯỢNG ông tạo ra.
 K Tìm các chi tiết "khen mà không hẳn là khen": thua vẫn cãi, chữ dài kêu như sấm. Giọng là hài hước, không cay độc.
@@ -95,7 +95,7 @@ K "over her colleague's": cần tình huống hai thuyết dự đoán khác nha
 P "The Flea" is a poem by John Donne that was published in 1633. In the poem, a man uses a flea that has bitten both him and the woman whom he loves as an argument that she should yield to him. A student claims that the man turns even the woman's killing of the flea, which ought to defeat his argument, to his own advantage.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "'Tis true; then learn how false, fears be: / Just so much honor, when thou yield'st to me, / Will waste, as this flea's death took life from thee."
-- "Mark but this flea, and mark in this, / How little that which thou deniest me is" || Mở đầu lập luận, con bọ chét còn SỐNG.
+- "Mark but this flea, and mark in this, / How little that which thou deniest me is; / Me it sucked first, and now sucks thee, / And in this flea our two bloods mingled be" || Mở đầu lập luận, con bọ chét còn SỐNG.
 - "Oh stay, three lives in one flea spare, / Where we almost, yea more than married are." || Ông xin cô ĐỪNG giết, tức là trước khi nó chết.
 - "Cruel and sudden, hast thou since / Purpled thy nail, in blood of innocence?" || Trách cô vừa giết nó, chưa biến thành lý lẽ có lợi.
 E Cô giết bọ chét mà không hại gì → ông thừa nhận ("'Tis true") rồi dùng luôn: nhận lời ông cũng mất ít như thế.
@@ -220,7 +220,7 @@ Q The student wants to present the link between the volcano and Drais's machine 
 + Tambora's eruption led to a shortage of horses, for which some historians believe Drais's machine was a substitute, though Drais himself never said so.
 - Tambora's eruption led to a shortage of horses, and as a result, Karl Drais of Germany invented a machine with two wheels in 1817. || Khẳng định chắc chắn mối liên hệ.
 - Some historians believe that Drais was looking for a substitute for the horse, which had become too expensive for many people to feed. || Không nhắc NÚI LỬA.
-- Although Tambora erupted in 1815, it was not until 1817 that Karl Drais showed a machine with two wheels that a rider pushed with his feet. || Chỉ đặt hai mốc thời gian cạnh nhau, không nói mối liên hệ.
+- Although Tambora erupted in 1815, it was not until 1817 that Karl Drais showed a machine with two wheels that a rider pushed with his feet along the ground. || Chỉ đặt hai mốc thời gian cạnh nhau, không nói mối liên hệ.
 E Cần ba phần: núi lửa → thiếu ngựa; "some historians believe"; Drais KHÔNG nói vậy.
 K "possible but not proven": một cụm cho khả năng (some historians believe) + một cụm cho sự thiếu chứng cứ (never said so).
 #SYN X

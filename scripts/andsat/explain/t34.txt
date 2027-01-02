@@ -88,7 +88,7 @@ B "NOT CHIEFLY that the drugs were dangerous". Đáp án á quân vì thuốc đ
 D Ngược: kiên nhẫn và gọn gàng bắt đầu được coi trọng.
 M What does the author SUGGEST: nối hai câu cuối. Điều họ nghĩ + điều họ nói = che giấu.
 
-@t34a.11 b7bc46
+@t34a.11 902b02
 S Amundsen: chim bị cắn vẫn SỐNG, chỉ làm tổ nơi KHÁC. Đồng nghiệp: chúng CHẾT ngoài biển.
 S Cần thấy chim bị cắn còn sống ở nơi khác, với số lượng bình thường.
 S Đáp án B có cả hai.
@@ -340,7 +340,7 @@ B "WHATEVER the size": đệm chân không giúp gì, trái với Falk.
 C Cho đệm chân một công dụng khác.
 M Cơ chế chọn lọc: trung bình đổi vì kẻ yếu BIẾN MẤT, không phải vì chân to ra. Cần số liệu trước và sau.
 
-@t34e.12 3025d1
+@t34e.12 025a81
 S Nhận định: con chim LO sợ nguy hiểm.
 S "rapid EYES / That hurried all ABROAD" = mắt đảo khắp nơi. "FRIGHTENED Beads" = như hạt cườm hoảng sợ.
 S Đáp án B.
@@ -466,7 +466,7 @@ C Likewise: không có điều gì giống được nêu. Đáp án á quân, v�
 D Instead: không có việc nào bị thay.
 M Chữ it ở câu sau vẫn là dây thép. Cùng chủ ngữ, câu sau là hậu quả của câu trước.
 
-@t34e.26 268678
+@t34e.26 ae6f52
 S Mục tiêu: SINAN TIN là mình tiến bộ tới cuối đời.
 S Ông gọi công trình sớm là HỌC VIỆC, công trình xong lúc ngoài tám mươi là BẬC THẦY.
 S Đáp án C có cả hai mốc.
@@ -475,7 +475,7 @@ B Nói về thời làm kỹ sư.
 D Chỉ có mốc học việc, thiếu bậc thầy. Đáp án á quân.
 M Continued to IMPROVE cần hai điểm để so, và BELIEVED cần lời của chính ông. Called là động từ cho thấy điều đó.
 
-@t34e.27 5cb115
+@t34e.27 812cc0
 S Mục tiêu: VÌ SAO tai nạn ở vòng xoay NHẸ hơn.
 S Vòng xoay: CHẬM, CÙNG chiều. Ngã tư có đèn: có thể đâm ĐẦU, vuông góc, tốc độ cao.
 S Đáp án A.
@@ -574,7 +574,7 @@ B "EVERY dollar of profit" đã tới trường. Đáp án á quân, vì cuối 
 C Người chuyển tiền đi là nghị viện, không phải trường.
 M "Money has NO MEMORY": tiền vào túi này thì tiền túi kia được rút ra. Câu cuối (The roads are excellent) là lời mỉa.
 
-@t34h.11 8f08b9
+@t34h.11 1f0040
 S Haddad: gần nhà thì dùng mùi, NGOÀI KHƠI thì dùng TỪ TRƯỜNG.
 S Kiểm: từ trường đổi thì đường đi có đổi không?
 S Từ trường dịch, điểm cá tới bờ dịch theo: đáp án B.
@@ -583,7 +583,7 @@ C Cho thấy cá nhớ dòng suối, điều ai cũng đồng ý.
 D Cho thấy vai trò của MÙI ở gần nhà.
 M Câu hỏi khoanh vùng: about the OPEN OCEAN. Bằng chứng về gần nhà thì loại. X gây Y: X đổi thì Y đổi theo.
 
-@t34h.12 4610fd
+@t34h.12 ae07a0
 S Nhận định: Milton chịu nhận việc KHIÊM NHƯỜNG dù có tài.
 S "LIFE'S COMMON WAY" = đường đời thường. "The LOWLIEST DUTIES on herself did lay" = tự nhận việc thấp nhất.
 S Đáp án C.

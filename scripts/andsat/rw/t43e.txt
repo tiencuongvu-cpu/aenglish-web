@@ -54,7 +54,7 @@ P1 Children today cannot read a paper map. They follow a voice from a telephone 
 P2 A telephone tells you to turn left, but it never tells you what you have passed. When people in one study walked through a strange city with a paper map, they could draw the streets afterward. Those who had followed a telephone could not. They had arrived, but they had not learned the way.
 Q Based on the texts, what would the authors of both texts most likely agree about?
 + People who follow directions from a telephone learn little about where they are.
-- People who follow directions from a telephone often fail to arrive. || Text 2: "They had arrived".
+- People who follow directions from a telephone often fail to arrive at the right place. || Text 2: "They had arrived".
 - Schools have always taught children to read a paper map well. || Text 1 nói trường học đã THÔI dạy.
 - Children are better than adults at drawing the streets of a strange city. || Không đoạn nào so sánh trẻ em với người lớn.
 E Text 1: "have no idea where they are"; Text 2: "they had not learned the way" → cùng ý.
@@ -198,7 +198,7 @@ N According to an ancient writer, she was the first of them to learn the Egyptia
 N She is said to have spoken nine languages.
 Q The student wants to point out something that made Cleopatra different from the other rulers in her family. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Cleopatra was the first ruler in her family to learn Egyptian, although the family had ruled Egypt for almost three hundred years.
-- Cleopatra's family, which came from Macedonia, in northern Greece, ruled Egypt for almost three hundred years. || Nói về cả gia đình, không nói điểm KHÁC của bà.
+- Cleopatra's family, which ruled Egypt for almost three hundred years, was not Egyptian in origin but had come from Macedonia, in northern Greece. || Nói về cả gia đình, không nói điểm KHÁC của bà.
 - Cleopatra, who is said to have spoken nine languages, was the last queen of ancient Egypt. || Không so bà với các vua khác trong gia đình.
 - Cleopatra belonged to a family that had come to Egypt from Macedonia almost three hundred years earlier. || Điểm chung của cả họ.
 E "different from the other rulers in her family": bà là người ĐẦU TIÊN học tiếng Ai Cập.

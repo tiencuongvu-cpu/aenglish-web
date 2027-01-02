@@ -79,7 +79,7 @@ C Ông ghét chính việc có lợi, trả thêm tiền cũng vậy thôi.
 D Cần câu "as long and heavy as a Tartar's lance". Người yếu không cầm nổi cả ngày.
 M "It could not be from the want of X" = không phải vì thiếu X. Want ở văn cổ nghĩa là thiếu, không phải muốn.
 
-@t19a.10 8901a7
+@t19a.10 e552a5
 S Cây đa thả rễ xuống, rễ thành thân, thân ra cành, cành lại thả rễ. Một cây có hơn ba nghìn thân.
 S Thân đầu tiên bị bỏ năm 1925, cây "went on growing as before".
 S Cách mọc ấy cho cây lan rộng và sống được cả khi mất thân gốc: D.
@@ -88,7 +88,7 @@ B Một chi tiết. Bài cũng không nói cắt thân đã cứu cây.
 C Số phận cây chủ không được kể.
 M Câu ý chính hay phải gồm cả cơ chế lẫn hệ quả. D gom được cả ví dụ cây ở Kolkata vào cùng một câu.
 
-@t19a.11 e5882a
+@t19a.11 97e65a
 S Aras: còi đất nung là để mục đồng báo hiệu cho nhau, không phải đồ chơi.
 S Cần bằng chứng hợp với báo hiệu mà không hợp với đồ chơi.
 S C: còi nằm ở sườn núi chăn cừu, tiếng nghe xa hai kilômét. Cả nơi chốn lẫn âm thanh đều khớp.
@@ -232,7 +232,7 @@ C Ngày kỷ niệm, đặt ra năm 1989.
 D Tiếng to hơn và ngày riêng, đều là chuyện về sau.
 M Origins = từ đâu mà ra. Xếp ghi chú theo thời gian rồi chọn đáp án dùng những ghi chú SỚM nhất.
 
-@t19a.27 cc4691
+@t19a.27 1fbeda
 S Mục tiêu: sự THAY ĐỔI trong cách người ta đón nhận kim tự tháp kính.
 S Xưa: nhiều nhà phê bình chê. Nay: biểu tượng được yêu mến nhất nhì Paris.
 S A có cả hai, nối bằng "Although... now".
@@ -295,7 +295,7 @@ C Có nói nó nghỉ ban ngày, nhưng không nói vì sao.
 D Không có con người nào để so.
 M Mục đích của đoạn kể một cảnh: gọi tên cảnh ấy. Liệt kê các động từ (woke, scratched, yawned, spread) là ra.
 
-@t19e.7 e30970
+@t19e.7 5103fb
 S Thời phim câm, một người chơi piano đệm theo phim.
 S Câu in đậm: bản nhạc kèm phim hay bị thất lạc dọc đường.
 S Câu sau: người giỏi không cần bản nhạc, họ nhìn màn hình mà chơi. Mất nhạc thì phải tự ứng tác: B.
@@ -547,7 +547,7 @@ C Cách biết chợ nào thiếu cá đã nói ở câu trên (hỏi giá qua �
 D Cách hiểu bị sửa là "a story about technology", ở câu sau.
 M Câu in đậm gồm hai vế nối bằng "and", mỗi vế một nhóm người. Đáp án đúng phải nhắc cả hai nhóm: sellers and buyers.
 
-@t19h.8 e7ea40
+@t19h.8 ae3111
 S Text 1: lửa không phải kẻ thù chính. Cuộn giấy mất vì không ai CHÉP LẠI.
 S Text 2: cháy thư viện thì mất luôn học giả và người chép, nên sách "are then not replaced".
 S Vậy lửa gây ra chính sự bỏ bê mà Text 1 cho là nguy hơn: C.
@@ -574,7 +574,7 @@ B Đúng ở câu đầu, nhưng thiếu phần vì sao.
 D Hầm gió chỉ thử sức vỗ cánh. Không nói mất khả năng lượn.
 M "In other words" trong bài mở ra câu tóm ý của chính tác giả. A và C có cùng khuôn câu, chỉ khác chữ sau "because": so hai chữ ấy với câu cuối.
 
-@t19h.11 81f860
+@t19h.11 16b5b5
 S Aubry: tượng sáp để TẠ ƠN việc đã khỏi, không phải để cầu xin.
 S Nếu đã khỏi thì lúc tới nơi người ta phải khỏe.
 S A: sổ ghi phần lớn người mang tượng đi lại, nhìn, làm việc bình thường KHI TỚI. Khớp.
@@ -709,7 +709,7 @@ C In particular = cụ thể là. Câu sau không phải một giới hạn nữ
 D That is = tức là. Câu sau đổi chiều, không nói lại.
 M "The method has its limits" kéo xuống, "it can often show, almost beyond doubt" kéo lên. Đổi chiều thì even so, still, nevertheless.
 
-@t19h.26 435273
+@t19h.26 15feb3
 S Mục tiêu có hai phần: bằng chứng CHỐNG việc Voynich làm giả, và THỪA NHẬN giới hạn của nó.
 S Bằng chứng: da từ đầu thế kỷ mười lăm. Giới hạn: niên đại da không cho biết lúc viết.
 S A có cả hai, nối bằng "although".

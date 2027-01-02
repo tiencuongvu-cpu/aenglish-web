@@ -87,7 +87,7 @@ P Salmon that hatch in a river spend years in the ocean and then return to the s
 Q Which finding, if true, would most directly support Haddad's contention about the open ocean?
 + Over several decades, as the magnetic field near the coast slowly shifted, the place at which salmon from one river first approached the coast shifted with it.
 - Salmon whose sense of smell had been blocked swam past the mouth of their own river and entered other rivers about as often as their own. || Ủng hộ vai trò của MÙI khi gần nhà, phần mọi người đã đồng ý.
-- Young salmon that were moved to another stream before they left for the ocean returned as adults to the stream to which they had been moved. || Cũng nói về việc ghi nhớ mùi dòng suối.
+- Young salmon that were moved to another stream before they left for the ocean returned as adults to the stream to which they had been moved and not to the one where they hatched. || Cũng nói về việc ghi nhớ mùi dòng suối.
 - Tiny crystals of a magnetic mineral were found in the heads of salmon and in those of fish that never leave the lakes in which they hatch. || Loài không đi xa cũng có, nên tinh thể không chứng tỏ cá hồi DÙNG nó để tìm đường.
 E Từ trường dịch thì điểm cá tới bờ cũng dịch theo: cá dùng TỪ TRƯỜNG ở ngoài khơi.
 K "có bộ phận" khác với "dùng bộ phận". Bằng chứng mạnh là: đổi tín hiệu thì hành vi đổi theo.
@@ -95,7 +95,7 @@ K "có bộ phận" khác với "dùng bộ phận". Bằng chứng mạnh là: 
 P "London, 1802" is a sonnet by William Wordsworth in which the speaker addresses the poet John Milton, who had died more than a century before. A student claims that, for the speaker, Milton's greatness lay partly in his willingness to take on humble tasks in spite of his gifts.
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "So didst thou travel on life's common way, / In cheerful godliness; and yet thy heart / The lowliest duties on herself did lay."
-- "Milton! thou shouldst be living at this hour: / England hath need of thee: she is a fen / Of stagnant waters" || Nói nước Anh CẦN Milton, không nói ông khiêm nhường.
+- "Milton! thou shouldst be living at this hour: / England hath need of thee: she is a fen / Of stagnant waters: altar, sword, and pen, / Fireside" || Nói nước Anh CẦN Milton, không nói ông khiêm nhường.
 - "Thy soul was like a Star, and dwelt apart: / Thou hadst a voice whose sound was like the sea" || Khen tài năng và sự cao vời; không có việc nhỏ nhặt nào, lại còn "apart".
 - "We are selfish men; / Oh! raise us up, return to us again; / And give us manners, virtue, freedom, power." || Nói về khuyết điểm của người đương thời.
 E "life's common way" và "The lowliest duties on herself did lay": nhận lấy việc THẤP nhất.

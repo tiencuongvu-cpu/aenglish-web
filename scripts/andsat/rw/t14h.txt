@@ -88,7 +88,7 @@ Q Which quotation from Hamlet most effectively illustrates the critic's argument
 + "And thus the native hue of resolution / Is sicklied o'er with the pale cast of thought, / And enterprises of great pith and moment / With this regard their currents turn awry / And lose the name of action."
 - "What a piece of work is a man! how noble in reason! how infinite in faculty! in form and moving how express and admirable! in action how like an angel! in apprehension how like a god!" || Ca ngợi lý trí và hành động của con người, không nói suy nghĩ cản hành động.
 - "The time is out of joint: O cursed spite, / That ever I was born to set it right!" || Than vì phải gánh nhiệm vụ, không đổ cho thói nghĩ nhiều.
-- "O, what a rogue and peasant slave am I! / Is it not monstrous that this player here, / But in a fiction, in a dream of passion, / Could force his soul so to his own conceit" || Tự trách vì kém cảm xúc so với diễn viên, không nói về suy nghĩ quá nhiều.
+- "O, what a rogue and peasant slave am I! / Is it not monstrous that this player here, / But in a fiction, in a dream of passion, / Could force his soul so to his own conceit / That from her working all his visage wanned" || Tự trách vì kém cảm xúc so với diễn viên, không nói về suy nghĩ quá nhiều.
 E "Resolution" bị phủ bệnh bởi "the pale cast of thought", và việc lớn "lose the name of action": nghĩ nhiều làm quyết tâm mất sức.
 #COQ X
 T Patients' Recovery Times After the Same Operation

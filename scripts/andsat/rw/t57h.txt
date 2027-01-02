@@ -60,7 +60,7 @@ Q Based on the texts, how would the author of Text 2 most likely respond to the 
 + By arguing that a writer who does not know the reader may be more tempted to flatter and not less
 - By arguing that people who find such messages seldom answer them in an honest way || Text 2 nói về người VIẾT; cách người nhặt được trả lời không được nhắc tới.
 - By arguing that most of the messages give an address to which the reader can write || Text 2 kể tên, chiều cao, nụ cười, không kể địa chỉ.
-- By arguing that such messages are honest only when they are written to a real person || Text 2 không đưa ra điều kiện nào để thư thành thật.
+- By arguing that such messages are honest only when they are written to a real person and not to an imagined one || Text 2 không đưa ra điều kiện nào để thư thành thật.
 E Text 1: không biết người đọc → không nịnh → thành thật. Text 2: không biết thì càng TỰ VẼ ra người đọc để làm vừa lòng.
 K Câu chốt "To write to nobody in particular is not to write to nobody" đánh đúng vào chữ "therefore" của Text 1. Tìm lựa chọn lật ngược suy luận đó.
 #CID H
@@ -222,7 +222,7 @@ Q The student wants to explain why the glass balls are found on beaches in Orego
 + Strong west winds in spring push some of the balls out of the current that circles the ocean and onto beaches in those states.
 - Some of the balls, which once held fishing nets, have been carried in a circle for more than fifty years by a current. || Giải thích vì sao chúng ở ngoài biển lâu, không giải thích vì sao tới bờ vào mùa xuân.
 - Glass balls that broke loose from fishing nets in Japan are found on beaches in Oregon and Washington in spring. || Nhắc lại điều cần giải thích (ở đâu, khi nào) mà không nêu lý do.
-- Although most are still floating in the Pacific, some of the balls have reached beaches in Oregon and Washington. || Không có mùa nào và cũng không có nguyên nhân.
+- Although many are still floating in the Pacific after more than fifty years, some of the balls have reached beaches in Oregon and Washington. || Không có mùa nào và cũng không có nguyên nhân.
 E "why... at a particular time of year" → cần MÙA và NGUYÊN NHÂN: gió tây mạnh vào mùa xuân đẩy chúng ra khỏi vòng hải lưu.
 #SYN X
 N It is often said that Marie Antoinette, on hearing that the poor had no bread, replied, "Let them eat cake."

@@ -88,7 +88,7 @@ B Đường kẻ gần như chấm dứt việc chim chết, vậy là có cách
 D Hình chim ưng vô ích ngay từ ĐẦU: "went on dying at the SAME rate". Đáp án á quân, vì ngoài đời chim đúng là hay quen dần.
 M Câu cuối (thinking ABOUT birds, thinking LIKE one) gói ý chính bằng lối chơi chữ. Dịch nó ra thành hai cách làm rồi so.
 
-@t30a.11 f6188a
+@t30a.11 f8b7c0
 S Lời phản bác: tiệm sách đóng VÌ dân đã thôi đọc.
 S Lund: chính việc ĐÓNG làm dân đọc ít đi. Cần một tiệm đóng vì lý do khác hẳn.
 S Đóng vì LŨ, trước đó dân đọc nhiều như thường, sau đó đọc ít đi: đáp án B.
@@ -223,7 +223,7 @@ B In contrast: người làm GIỐNG chim, không trái.
 D In short dùng để tóm tắt, mà câu sau là tin mới về phía con người.
 M Hai nhân vật, hai việc giống nhau, cùng thời gian: meanwhile. Câu cuối so sánh hai loài xác nhận chúng được đặt song song.
 
-@t30a.26 453901
+@t30a.26 ca50f8
 S Mục tiêu: bằng chứng có gì đó TRUYỀN từ vi khuẩn chết sang vi khuẩn sống.
 S Đưa vào: loại nhẵn đã CHẾT và loại nhám còn sống. Tìm thấy: loại nhẵn CÒN SỐNG.
 S Loại nhẵn sống không được đưa vào mà lại có: đáp án A.
@@ -466,7 +466,7 @@ B Therefore: nếu theo số liệu thì sếp đã không chọn như vậy. Đ
 C In the same way cần hai điều giống nhau, mà số liệu và ấn tượng thì trái nhau.
 M Nghiên cứu nói một đằng, người ta tin một nẻo: and yet = vậy mà. Almost without exception làm sự trái ngược càng rõ.
 
-@t30e.26 04007f
+@t30e.26 17f6ac
 S Mục tiêu: ĐIỀU GÌ đưa bà tới việc viết sách.
 S Chuỗi: không TÌM THẤY sách về truyện thời thơ ấu, tự kể cho trẻ, rồi XUẤT BẢN một truyện.
 S Đáp án B có đủ chuỗi ấy.
@@ -556,7 +556,7 @@ B Bà không bàn ngày xưa các tiếng ấy có bao nhiêu đuôi từ.
 C Bà công nhận nhiều tiếng có ít đuôi đi, không nói chúng đổi lấy đuôi khác. Đáp án á quân vì cũng nói tới chuyện dễ học.
 M Not use ALONE but use by...: bà không bác việc mòn, bà sửa lại nguyên nhân. Tìm nhóm bà nhấn mạnh bằng especially.
 
-@t30h.9 de0152
+@t30h.9 497ea0
 S Đời ông đo bằng "COFFEE SPOONS": toàn những buổi gặp vụn vặt.
 S "Known them ALL already": quen hết rồi.
 S "So how should I PRESUME?": làm sao tôi dám. Quen chuyện nhỏ nên không dám chuyện lớn: đáp án B.
@@ -574,7 +574,7 @@ B Trong rào cây cũng chết như ngoài, nên không phải do hươu.
 C Ngược: chỗ cây già đổ là chỗ cây con sống tốt nhất.
 M Hai đáp án giống hệt nhau nửa đầu: so nửa SAU với hai câu cuối của bài. Câu ngắn ở cuối thường mang nửa ấy.
 
-@t30h.11 3f95f4
+@t30h.11 bef258
 S Giám đốc: bác sĩ CẨN THẬN hơn nên ít người chết.
 S Haddad: họ TỪ CHỐI người bệnh nặng nhất.
 S Người rất nặng được mổ giảm một nửa, còn cùng mức bệnh thì tỉ lệ chết KHÔNG đổi: đáp án A.
@@ -583,7 +583,7 @@ C Mổ lâu hơn, ít phải mổ lại: ủng hộ ông giám đốc.
 D Bác sĩ kém nhất khá lên, có thể do cẩn thận hơn, cũng có thể do chọn bệnh nhân. Hợp cả hai bên thì không giúp bên nào. Đáp án á quân.
 M Khi hai người giải thích cùng một con số, đáp án đúng phải hợp với người này và KHÔNG hợp với người kia.
 
-@t30h.12 9389cb
+@t30h.12 f75983
 S Nhận định: bà hiểu LỜI của chính mình ít giúp được mình.
 S "The testimony on my part NO OTHER / But what comes from MYSELF": nhân chứng chỉ có bà.
 S "It shall SCARCE BOOT me / To say 'Not guilty'": nói vô tội cũng chẳng ích gì. Đáp án C.

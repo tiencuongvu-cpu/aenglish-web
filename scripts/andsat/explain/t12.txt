@@ -718,7 +718,7 @@ B Có cả hai tên, nhưng chỉ cho biết họ làm việc ở đó.
 C Có kết luận của bà năm 1929, nhưng thiếu kết luận 1905 nên không thấy sự xác nhận.
 M "Bear out" (bore, borne) = chứng thực. Các cụm đồng nghĩa: confirm, corroborate, support. Nhận ra chúng giúp chọn nhanh ở câu Synthesis.
 
-@t12h.27 e91697
+@t12h.27 c176f0
 S Mục tiêu: giải thích VÌ SAO nhiều người nghĩ bà là người thiết kế cầu.
 S Ghi chú cho hai lý do: bà học toán và sức bền vật liệu, và ngày nào cũng mang chỉ dẫn tới công trường suốt mười một năm.
 S B nối hai lý do với niềm tin ấy bằng "Because".

@@ -86,7 +86,7 @@ E Claim: được bảo loại nào tốt thì chơi tốt hơn với LOẠI Đ�
 P "The Eve of St. Agnes" is a poem that John Keats wrote in 1819. In one scene, moonlight falls through a stained-glass window on Madeline, the young woman at the center of the poem. A student claims that Keats uses the colored light to make her look holy.
 Q Which quotation from "The Eve of St. Agnes" most effectively illustrates the student's claim?
 + "Rose-bloom fell on her hands, together prest, / And on her silver cross soft amethyst, / And on her hair a glory, like a saint:"
-- "The owl, for all his feathers, was a-cold; / The hare limp'd trembling through the frozen grass," || Tả cái lạnh, không có Madeline.
+- "The owl, for all his feathers, was a-cold; / The hare limp'd trembling through the frozen grass, / And silent was the flock in woolly fold" || Tả cái lạnh, không có Madeline.
 - "The arras, rich with horseman, hawk, and hound, / Flutter'd in the besieging wind's uproar;" || Tả tấm thảm treo tường trong gió.
 - "And still she slept an azure-lidded sleep, / In blanched linen, smooth, and lavender'd," || Có màu xanh và vải trắng, nhưng không có ánh sáng màu hay vẻ thánh.
 E "Rose-bloom", "amethyst" = ánh sáng màu rơi xuống; "a glory, like a saint" = vầng hào quang của thánh.

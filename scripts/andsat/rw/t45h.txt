@@ -207,7 +207,7 @@ N This hidden work consists mainly of drains and deep foundations.
 N Most of its walls still stand after more than five hundred years.
 Q The student wants to explain why Machu Picchu has lasted so long in a dangerous place. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Although heavy rain often causes landslides on its ridge, Machu Picchu rests on hidden drains and deep foundations, and most of its walls still stand.
-- Although it was built around 1450 on a narrow ridge where heavy rain often causes landslides, Machu Picchu still has most of its walls. || Nêu điều đáng ngạc nhiên, chưa nêu LÝ DO.
+- Although it was built around 1450 on a narrow ridge where heavy rain often causes landslides, Machu Picchu still has most of its walls after more than five hundred years. || Nêu điều đáng ngạc nhiên, chưa nêu LÝ DO.
 - Machu Picchu, which was built for the Inca ruler Pachacuti around 1450, has stood for more than five hundred years on a narrow ridge. || Không nêu nguy hiểm hay lý do.
 - About 60 percent of the building work at Machu Picchu, which was built for the ruler Pachacuti, lies where visitors cannot see it. || Có phần ngầm nhưng không nói nó giúp được gì.
 E Nguy hiểm (sạt lở) + lý do (cống ngầm, móng sâu) + kết quả (tường còn đứng).

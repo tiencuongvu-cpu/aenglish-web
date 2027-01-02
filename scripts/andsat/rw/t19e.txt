@@ -47,7 +47,7 @@ Q Which choice best describes the function of the bolded sentence in the text as
 + It helps to explain why pianists had to be able to make up music as they watched.
 - It gives the reason for which early films were made without sound. || Đoạn không nêu lý do ấy.
 - It shows that theaters paid more for music than they did for films. || Không có chi tiết về tiền.
-- It describes a problem that made audiences stop going to the theater. || Khán giả còn quay lại xem lần nữa.
+- It describes a problem that made audiences stop going to the theater when no pianist came. || Khán giả còn quay lại xem lần nữa.
 E Bản nhạc hay thất lạc, nên người chơi đàn phải tự ứng tác theo màn hình.
 #CTC M
 P1 If you want to remember a face, look at the eyes. In tests, people who looked at the eyes of a stranger recognized the stranger later more often than people who looked at the mouth.

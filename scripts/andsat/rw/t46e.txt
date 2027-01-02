@@ -87,7 +87,7 @@ P "The Lotos-Eaters" is an 1832 poem by Alfred, Lord Tennyson about sailors who 
 Q Which quotation from the poem most effectively illustrates the student's claim?
 + "Surely, surely, slumber is more sweet than toil, the shore / Than labour in the deep mid-ocean, wind and wave and oar"
 - "'Courage!' he said, and pointed toward the land" || Lời động viên khi còn trên biển.
-- "In the afternoon they came unto a land / In which it seemed always afternoon." || Tả vùng đất.
+- "In the afternoon they came unto a land / In which it seemed always afternoon. / All round the coast the languid air did swoon, / Breathing like one that hath a weary dream." || Tả vùng đất.
 - "The charmed sunset linger'd low adown / In the red West" || Tả hoàng hôn.
 E "slumber is more sweet than toil, the shore / Than labour": ngủ và bờ biển HƠN lao động ngoài khơi.
 #COQ H

@@ -43,7 +43,7 @@ C Personally = coi là nhắm vào cá nhân mình. Ông không nói tới chuy�
 D Lightly = xem nhẹ. Đó là điều ông đang chịu và không muốn.
 M Take + trạng từ là một họ cụm: take seriously = coi trọng, take lightly = coi nhẹ, take personally = tự ái, take literally = hiểu nghĩa đen. Học cả bốn một lần.
 
-@t25a.6 b531ad
+@t25a.6 8715df
 S "In the days when the spinning-wheels hummed busily": dựng một thời đã qua.
 S "In districts far away among the lanes": dựng nơi chốn.
 S Rồi những người đàn ông "pallid undersized", bên cạnh dân quê "brawny" trông như giống người khác. Lạc lõng giữa nơi ấy: C.
@@ -88,7 +88,7 @@ C Vỏ "holds almost nothing that burns easily". Cây già thì an toàn.
 D Không nhắc tới côn trùng ăn hạt.
 M "People often SUPPOSE" báo điều sắp bị sửa. Câu "A fire DOES kill the young trees" chỉ là nhượng bộ. Ý chính nằm sau But.
 
-@t25a.11 5d74f6
+@t25a.11 331ec4
 S Lindqvist: điện thoại hại sự chú ý dù KHÔNG AI DÙNG, chỉ vì NHÌN THẤY nó.
 S Cần điện thoại tắt, một bên thấy, một bên không, và đo sự chú ý.
 S A: để trên bàn kém hơn để trong cặp. Đủ.
@@ -295,7 +295,7 @@ C Chỉ có một túp lều.
 D Đề cho biết cô bé ở đó, đoạn không nói vì sao.
 M Câu hỏi dễ: nhìn danh từ chính của câu đầu, "night", và tính từ của nó, "stormy". Mọi chi tiết sau đều tả thêm cho chữ ấy.
 
-@t25e.7 903c17
+@t25e.7 0759ff
 S "Everyone in our street has an OPINION about the piano."
 S "SOME people say..." là câu in đậm. "OTHERS say..." là câu sau.
 S Câu in đậm là một trong các ý kiến: D.
@@ -331,7 +331,7 @@ C "Made by SUNLIGHT": ánh sáng vẫn từ mặt trời, mưa chỉ bẻ cong n
 D Người bước đi vẫn thấy, vì nó đi theo.
 M Câu đầu nêu ý chung ("never where they seem to be"), các ví dụ giải thích. Tìm đáp án bao được cả hai ví dụ: một bước chân và hai người.
 
-@t25e.11 e1d1b7
+@t25e.11 291557
 S Y tá: nước LẠNH hơn thì học sinh uống nhiều hơn.
 S Phép thử: cùng một vòi, chỉ đổi độ lạnh.
 S B: tuần làm lạnh uống nhiều hơn tuần trước đó.
@@ -475,7 +475,7 @@ B "Look like cloth" chỉ là trông giống vải.
 D Nói nơi ông làm việc.
 M Made of = chất liệu. Look like = vẻ ngoài. B đặt chữ cloth vào để người đọc vội tưởng là chất liệu.
 
-@t25e.27 76559b
+@t25e.27 ccf636
 S Mục tiêu: so NƠI BẮT ĐẦU của hai môn.
 S Lướt sóng: các đảo Thái Bình Dương. Trượt băng: Bắc Âu.
 S B nêu cả hai, nối bằng "while".
@@ -565,7 +565,7 @@ B Anh viết sách cho mọi người, không kể riêng cho một người.
 C So sánh nằm ở sự thôi thúc, không ở tội lỗi. Anh không nhận tội nào.
 M "The same ______ which...": từ đứng ở đó cho biết điểm giống. Ở đây là "impulse" (sự thôi thúc). Một phép so sánh chỉ giống ở điểm được nêu, không giống mọi mặt.
 
-@t25h.10 3dc9a8
+@t25h.10 8a51d4
 S Bồ câu còn hàng nghìn con, không ai săn nữa, mà vẫn biến mất. Vì sao?
 S Chúng làm tổ thành đám đông khổng lồ, chồn và diều ăn không xuể. Còn vài nghìn con thì vẫn đẻ "in the same CARELESS way", mà không còn đám đông che.
 S Lối sống từng che chở, lúc còn ít lại giết chúng: A.

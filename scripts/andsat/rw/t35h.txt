@@ -87,7 +87,7 @@ Q Which finding, if true, would most directly support Roos's explanation over th
 + In games played without spectators, home teams ran as far and shot as accurately as before, but they were no longer given fewer penalties than visitors.
 - In games played without spectators, home teams won less often than they had won when the same teams had met before large crowds. || Cả hai cách giải thích đều dự đoán điều này.
 - In games played before large crowds, home teams were given fewer penalties and also ran farther than they did when the crowds were small. || Vừa có trọng tài vừa có cầu thủ hăng hơn: không phân định được.
-- In games played before large crowds, referees said afterward that they had been aware of the noise and had tried not to be influenced by it. || Lời trọng tài tự kể không cho biết họ có thiên vị hay không.
+- In games played before large crowds, referees said afterward that they had been aware of the noise and had tried not to be influenced by it in what they decided. || Lời trọng tài tự kể không cho biết họ có thiên vị hay không.
 E Không khán giả: cầu thủ chơi NHƯ CŨ (loại lý do cổ vũ), chỉ ưu ái của trọng tài mất đi.
 K Cần một kết quả đổi (phạt) và một kết quả KHÔNG đổi (chạy, sút). Chính phần không đổi mới loại được đối thủ.
 #COT H
@@ -215,7 +215,7 @@ N It was sent to libraries in many cities but was seldom mentioned.
 N In 1900, three scientists who had obtained similar results drew attention to it.
 Q The student wants to argue that Mendel's work was neglected because of its method rather than because it was hard to obtain. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Although Mendel's paper was sent to libraries in many cities, it explained heredity with mathematics, which few botanists of the time used, and it was seldom mentioned.
-- Although Mendel counted thousands of pea plants, his paper appeared in the journal of a small local society, and it was seldom mentioned until 1900. || Gợi ý nguyên nhân là tạp chí nhỏ, tức là KHÓ TÌM: đúng điều học sinh muốn bác.
+- Although Mendel counted thousands of pea plants, his paper appeared in the journal of a small local society, and it was seldom mentioned until 1900, when three scientists drew attention to it. || Gợi ý nguyên nhân là tạp chí nhỏ, tức là KHÓ TÌM: đúng điều học sinh muốn bác.
 - Mendel's work of 1866 was seldom mentioned until 1900, when three scientists who had obtained similar results drew attention to it. || Kể thời điểm được nhớ lại, không nêu lý do bị bỏ quên.
 - Mendel explained heredity with mathematics, and, in 1900, three scientists obtained results that were similar to those in his paper. || Có phương pháp nhưng không nói bị bỏ quên, cũng không bác lý do khó tìm.
 E Cần hai vế: dễ tìm (có ở thư viện nhiều thành phố) NHƯNG dùng toán, thứ ít nhà thực vật dùng.

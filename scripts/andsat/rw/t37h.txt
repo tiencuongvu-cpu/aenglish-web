@@ -215,11 +215,11 @@ N Visitors in the nineteenth century called the chairs ugly.
 N Shaker chairs are now shown in art museums and sell for thousands of dollars.
 Q The student wants to point out an irony in the later history of Shaker furniture. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Chairs made by the Shakers, who had few possessions and disapproved of decoration, are now displayed in art museums and sold for thousands of dollars.
-- Chairs made by the Shakers, who believed that useful things should be made well, are plain and light, with no carving of any kind. || Ghế hợp với niềm tin của họ: không có gì trớ trêu.
-- Shaker chairs, which visitors in the nineteenth century called ugly, were made by a religious community that disapproved of decoration. || Người chê ghế không trang trí: dễ hiểu, và chưa nói chuyện VỀ SAU.
-- Shaker chairs, which are plain and light and have no carving, were called ugly in the nineteenth century but are now shown in art museums. || Nói thị hiếu thay đổi, không nói sự trớ trêu đối với chính NGƯỜI SHAKER.
+- Chairs made by the Shakers, who believed that useful things should be made well, are light in weight and simple in design, without carving. || Ghế hợp với niềm tin của họ: không có gì trớ trêu.
+- Shaker chairs were made by a religious community whose members had few possessions, believed that useful things should be made well, and disapproved of decoration. || Chỉ nói người Shaker tin gì, chưa nói số phận của những chiếc ghế.
+- Shaker chairs, which visitors in the nineteenth century called ugly, are plain and light, with no carving of any kind. || Khách chê xấu vì ghế không trang trí: chưa nói chuyện VỀ SAU.
 E Trớ trêu: người sống giản dị, không ưa trang trí → đồ của họ thành vật TRƯNG BÀY đắt tiền.
-K "irony": kết quả trái với điều người trong cuộc tin. Hai đáp án có "art museums"; chỉ một đáp án nhắc niềm tin của người Shaker.
+K "irony": kết quả trái với điều người trong cuộc tin. Đáp án phải có cả niềm tin của người Shaker lẫn số phận về sau của những chiếc ghế.
 #SYN H
 N In 1847, John Curtis wrote that a new insect had been seen on English potatoes.
 N He advised farmers to pay children to collect it.
@@ -231,5 +231,5 @@ Q The student wants to suggest to farmers a way of controlling the Colorado pota
 + Because the Colorado potato beetle has become resistant to many chemicals, farmers may do better to grow their potatoes in a different field each year.
 - Because the Colorado potato beetle has become resistant to more than fifty chemicals, farmers cannot rely on any of them for long. || Nêu vấn đề, không đề xuất cách làm nào.
 - Because birds and toads rarely eat the Colorado potato beetle, farmers may do better to bring more of them to their potato fields. || Trái logic: chim và cóc hiếm khi ăn nó.
-- Because children once collected a new insect on English potatoes, farmers may do better to pay them to collect the Colorado potato beetle. || Lời khuyên năm 1847 là về một côn trùng KHÁC ở Anh.
+- Because children once collected a new insect on English potatoes, farmers may do better to pay them to collect the Colorado potato beetle in the same way. || Lời khuyên năm 1847 là về một côn trùng KHÁC ở Anh.
 E Đổi ruộng hằng năm → ít bọ hơn: cách làm có trong ghi chú và không dùng hóa chất.

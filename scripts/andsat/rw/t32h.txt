@@ -88,7 +88,7 @@ K Giữ đúng mức độ: "did not conclude that the forest is silent". Đáp 
 P Employees who work from home one day a week are promoted less often than those who never do. Management researcher Ottoline Reyes has been told that the explanation is simple: less ambitious people ask to stay home. She claims instead that managers, without intending it, give the best assignments to whomever they happen to see.
 Q Which finding, if true, would most directly support Reyes's claim against the explanation that she was given?
 + In a company that chose by lot who would work from home, those who were chosen received fewer important assignments, except from managers who assigned work from a written list.
-- In a company where anyone could ask to work from home, those who asked said that they cared less about promotion than about the time that they saved. || Ủng hộ lời giải thích "ít tham vọng".
+- In a company where anyone could ask to work from home, those who asked said that they cared less about promotion than about the time that they saved, which they spent with their families. || Ủng hộ lời giải thích "ít tham vọng".
 - In a company where everyone worked from home one day a week, promotions were as frequent as they had been when nobody did. || Ai cũng vắng như nhau nên không so được người bị thấy với người không bị thấy.
 - In a company that chose by lot who would work from home, those who were chosen finished their assignments sooner than those who were not. || Bốc thăm là tốt, nhưng kết quả đo là TỐC ĐỘ làm, không phải ai được giao việc hay.
 E Bốc thăm loại bỏ chuyện tham vọng; sếp giao theo danh sách thì không thiên vị: đúng là do ai lọt vào MẮT sếp.
@@ -222,7 +222,7 @@ Q The student wants to emphasize that Foote saw what her results might mean for 
 + Having found that a cylinder of carbon dioxide grew hotter in the sun than cylinders of other gases, Foote wrote that an atmosphere of that gas would give the earth a high temperature.
 - Three years before John Tyndall began to measure how gases absorb heat, Foote had placed cylinders of different gases in the sun and compared their temperatures. || Nhấn mạnh bà đi TRƯỚC, không nói tới Trái Đất.
 - Foote's cylinder of carbon dioxide became hotter in the sun than cylinders that held other gases, and when it was taken away, it took the longest to cool. || Chỉ nêu kết quả trong ống.
-- Although Tyndall's experiments were more exact, it was Foote who first showed that the sun heats carbon dioxide, a gas that is found in the atmosphere of the earth. || Có chữ "earth" nhưng không nói bà nghĩ tới hậu quả cho cả hành tinh.
+- Although Tyndall alone was given the credit for a long time, it was Foote who first showed, in 1856, that the sun heats carbon dioxide, a gas that is found in the atmosphere of the earth. || Có chữ "earth" nhưng không nói bà nghĩ tới hậu quả cho cả hành tinh.
 E "what her results might mean for the planet": từ ống kính tới khí quyển Trái Đất, chính bà đã viết ra.
 K Chữ "earth" xuất hiện ở hai đáp án. Chọn câu mà FOOTE là người rút ra kết luận về Trái Đất.
 #SYN X

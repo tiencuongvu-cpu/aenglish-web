@@ -97,7 +97,7 @@ B Đuổi được nhau khi đã gặp. Không nói tìm bằng cách nào.
 C Bỏ kền kền ĐEN đi. Cho biết loài kia không cần chúng, tức là sai chiều.
 M "X dựa vào Y" được thử bằng cách bỏ Y rồi nhìn X. C bỏ X rồi nhìn Y. Hai câu dài gần giống nhau, ghi tên loài bị bỏ ra lề.
 
-@t20a.12 e698cc
+@t20a.12 28f0e6
 S Nhận định: NGƯỠNG MỘ Cory làm dân phố KHÔNG BẰNG LÒNG với đời mình.
 S B: "we thought that he was everything" là ngưỡng mộ.
 S "To make us wish that we were in his place": ước được như ông, tức là không bằng lòng với mình.
@@ -340,7 +340,7 @@ C Đổi màu không ảnh hưởng. Loại được màu sắc, chưa chứng m
 D Nhóm đông hơn khi lạnh. Không nói tìm đường ra sao.
 M Chứng minh X là nguyên nhân: bỏ X thì kết quả mất. Bỏ thứ KHÁC mà kết quả còn (C) chỉ loại được thứ khác ấy.
 
-@t20e.12 5e87b5
+@t20e.12 b037ae
 S Nhận định: muốn hết một cảm giác bằng cách được QUÁ NHIỀU thứ nuôi nó.
 S C: nhạc là thức ăn của tình yêu. "Give me EXCESS of it".
 S "The appetite may sicken, and so die": chán ngấy rồi hết. Khớp trọn.
@@ -574,7 +574,7 @@ C Khí vẫn dùng được, miễn là tính đúng tuổi.
 D Bài nói khoảng cách "closed", tức là gần như cùng lúc, không đảo ngược.
 M Câu kết có hình ảnh: two calendars = hai cách tính tuổi, của băng và của khí. Dịch hình ảnh ra rồi so với đáp án.
 
-@t20h.11 219b76
+@t20h.11 ce3186
 S Adebayo: nghĩ ra lời làm hại, nhưng CHỈ ở loại câu đố phải bỏ giả định sai.
 S Cần thấy hại ở loại ấy VÀ không hại ở loại khác.
 S A cho đúng cả hai: kém đi khi phải bỏ ý đầu, không đổi khi giải từng bước.
@@ -583,7 +583,7 @@ C Nói về cảm giác khi có đáp án, không nói có hại hay không.
 D Loại ấy lâu hơn với mọi người, dù nói hay im. Cho thấy nó khó, không cho thấy việc nói gây hại.
 M Lời khẳng định có phạm vi ("in one kind of puzzle") thì bằng chứng phải có SỰ KHÁC BIỆT giữa trong và ngoài phạm vi.
 
-@t20h.12 756398
+@t20h.12 e5760b
 S Nhận định có ba phần: xin người kia CHUNG THỦY, VÌ, thế giới chỉ có VẺ hứa hẹn mà không thật.
 S D: "let us be true to one another!" rồi "for" (vì).
 S "The world, which SEEMS... Hath REALLY neither joy, nor love, nor light". Đủ ba.

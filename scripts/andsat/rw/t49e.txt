@@ -201,7 +201,7 @@ N Today there are more than a thousand.
 Q The student wants to show how much the number of cranes on the island has grown. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + There were only about twenty red-crowned cranes on Hokkaido by the 1920s, but today there are more than a thousand.
 - Red-crowned cranes live all year on Hokkaido, which is the northernmost of the main islands of Japan. || Không có con số.
-- In the winter of 1952, farmers on Hokkaido began to feed corn to the red-crowned cranes that live there. || Nói việc cho ăn, không nói số lượng tăng bao nhiêu.
+- In the winter of 1952, farmers on Hokkaido began to feed corn to the red-crowned cranes that live there throughout the year. || Nói việc cho ăn, không nói số lượng tăng bao nhiêu.
 - Today there are more than a thousand red-crowned cranes on Hokkaido, where farmers feed them in winter. || Chỉ có số hiện nay, thiếu số lúc trước nên không thấy tăng bao nhiêu.
 E Muốn cho thấy TĂNG BAO NHIÊU phải có cả hai mốc: khoảng 20 → hơn 1.000.
 #SYN M
@@ -213,6 +213,6 @@ N Musician Rhiannon Giddens plays and teaches the older Black music for the banj
 Q The student wants to correct a common misunderstanding about the origin of the banjo. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Although many people think of the banjo as the instrument of white country musicians, enslaved Africans made the first ones, modeling them on West African instruments.
 - The banjo, whose body is covered with a stretched skin like that of a drum, is played today by many country musicians and by Rhiannon Giddens. || Không nói nguồn gốc.
-- Rhiannon Giddens plays and teaches the older Black music for the banjo, an instrument that many people think of as belonging to country musicians. || Có quan niệm phổ biến nhưng chưa nói ai làm ra đàn.
+- Rhiannon Giddens plays and teaches the older Black music for the banjo, an instrument that many people think of as belonging to country musicians in the United States today. || Có quan niệm phổ biến nhưng chưa nói ai làm ra đàn.
 - The first banjos were made in the Caribbean and North America in the 1600s, and their bodies were covered with a stretched skin. || Không nêu điều người ta hiểu sai.
 E Sửa hiểu lầm = nêu điều người ta TƯỞNG + sự thật về NGUỒN GỐC.

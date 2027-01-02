@@ -39,7 +39,7 @@ Q Which choice best states the main purpose of the text?
 + To describe a time and place and a group of men who seemed out of place there
 - To compare the spinning wheels of farmhouses with those of rich ladies || Guồng quay sợi chỉ để dựng bối cảnh thời gian.
 - To explain why certain men had been forced to leave the country || "looked like" một giống người mất quyền thừa kế, không nói họ bị đuổi.
-- To show that people in the hills were weaker than people in the towns || Dân quê ở đó "brawny", vạm vỡ; chỉ nhóm người kia nhỏ bé.
+- To show that men in the hills were weaker than the brawny people of the towns || Dân quê ở đó "brawny", vạm vỡ; chỉ nhóm người kia nhỏ bé.
 E "In the days when..." đặt bối cảnh, rồi giới thiệu những người đàn ông xanh xao, lạc lõng bên cạnh dân quê khỏe mạnh.
 #TSP M
 P A thermometer in a car park told the drivers of one town that it was forty-one degrees on a mild day in May. The town had been about to spend money on machines to cool the buses. **Then someone noticed that the thermometer had been screwed to a black wall that faced south.** It had been measuring the wall. The machines were not bought, and the thermometer was moved to the shade of a tree, where it has been telling the truth ever since.
@@ -79,7 +79,7 @@ P Many teachers ask students to put away their phones during a lesson. Psycholog
 Q Which finding, if true, would most directly support Lindqvist's claim?
 + Students did worse on an attention test when a switched-off phone lay on the desk than when it lay in a bag.
 - Students who sent messages during an attention test did worse than students who did not. || Ở đây điện thoại ĐANG được dùng.
-- Students said that they would find it hard to spend a whole day without their phones. || Nói về cảm giác, không đo sự chú ý.
+- Students said that they would find it hard to spend a whole day without their phones, even on a weekend or a holiday. || Nói về cảm giác, không đo sự chú ý.
 - Students did as well on an attention test when a phone lay on the desk as when a book did. || Nếu vậy điện thoại không gây hại gì thêm.
 E Cần ba điều: không ai dùng (tắt máy), khác nhau ở chỗ NHÌN THẤY hay không, và đo sự chú ý.
 #COT M

@@ -70,7 +70,7 @@ K Phản ví dụ của Text 2: "Left to themselves" (thung lũng) thì lại TH
 P The following text is from T. S. Eliot's 1915 poem "The Love Song of J. Alfred Prufrock." For I have known them all already, known them all: / Have known the evenings, mornings, afternoons, / I have measured out my life with coffee spoons; / I know the voices dying with a dying fall / Beneath the music from a farther room. / So how should I presume?
 Q Based on the text, what does the speaker suggest about himself?
 + His long acquaintance with small social occasions has left him without the confidence to do something bolder.
-- His long acquaintance with small social occasions has made him eager to be invited to grander ones. || "how should I presume?": ông không dám, không háo hức.
+- His long acquaintance with small social occasions has made him eager to be invited to larger and grander ones. || "how should I presume?": ông không dám, không háo hức.
 - He has been careful to keep count of the days that he has left to live. || "measured out my life with coffee spoons" là hình ảnh cho cuộc đời vụn vặt, không phải đếm ngày.
 - He has been kept from knowing other people by the noise of the music in the next room. || Ông "known them all"; âm nhạc chỉ là khung cảnh.
 E Đời đo bằng thìa cà phê: toàn chuyện nhỏ; "So how should I presume?": nên làm sao tôi dám.
@@ -88,7 +88,7 @@ K Hai câu ngắn cuối cùng có vẻ lạc đề. Ghép "putting it off" vớ
 P When a hospital began to publish the results of each of its surgeons, the average number of deaths fell by a fifth. The hospital's director praised the surgeons, who, he said, had been moved to take more care. Health economist Noor Haddad suggests a less comfortable explanation. She claims that the surgeons have begun to turn away the patients who are most likely to die.
 Q Which finding, if true, would most directly support Haddad's claim?
 + After the results were published, the number of very ill patients who were operated on fell by half, while among patients who were equally ill the death rate did not change.
-- After the results were published, surgeons spent more time on each operation than they had before, and fewer patients had to be operated on again. || Ủng hộ lời ông giám đốc: cẩn thận hơn.
+- After the results were published, surgeons spent more time on each operation than they had before, and fewer patients had to be operated on again within the month that followed. || Ủng hộ lời ông giám đốc: cẩn thận hơn.
 - After the results were published, the number of patients who came to the hospital rose, and many of them had read about the surgeons. || Nhiều bệnh nhân hơn không cho biết ai bị từ chối.
 - After the results were published, the surgeons who had had the worst results in the first year had better results in the second. || Khớp với cả hai lời giải thích: có thể do cẩn thận, có thể do chọn bệnh nhân.
 E Người bệnh rất nặng ít được mổ hơn, còn cùng mức bệnh thì tỉ lệ tử vong y như cũ: số đẹp lên là do CHỌN bệnh nhân.
@@ -97,7 +97,7 @@ K Hai vế đều cần: vế một cho thấy có từ chối, vế hai loại 
 P The Winter's Tale is a play by William Shakespeare from about 1611. In the play, Queen Hermione is put on trial by her husband, the king, for a crime that she has not committed. A student claims that Hermione understands that her own word will do little to help her.
 Q Which quotation from the play, spoken by Hermione, most effectively illustrates the student's claim?
 + "Since what I am to say must be but that / Which contradicts my accusation, and / The testimony on my part no other / But what comes from myself, it shall scarce boot me / To say 'Not guilty.'"
-- "Sir, spare your threats. / The bug which you would fright me with I seek." || Bà không sợ chết; không nói về lời khai của mình.
+- "Sir, spare your threats. / The bug which you would fright me with I seek. / To me can life be no commodity. / The crown and comfort of my life, your favor, / I do give lost, for I do feel it gone, / But know not how it went." || Bà không sợ chết; không nói về lời khai của mình.
 - "The Emperor of Russia was my father. / O, that he were alive and here beholding / His daughter's trial!" || Bà nhớ cha, mong có người thương.
 - "You gods, look down, / And from your sacred vials pour your graces / Upon my daughter's head!" || Lời cầu chúc cho con gái.
 E "it shall scarce boot me to say 'Not guilty'": nói "vô tội" cũng chẳng ích gì, vì nhân chứng duy nhất là chính bà.

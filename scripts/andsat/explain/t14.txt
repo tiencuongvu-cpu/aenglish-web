@@ -475,7 +475,7 @@ C Có vấn đề, nhưng chỉ nói bà "worked" về nó, không nói vòng l�
 D Kể lắp dễ và lắp nhanh. Hay cho quân đội, nhưng không giải thích cách giải quyết.
 M "How X solved" đòi động từ chỉ cơ chế (limiting, blocking, cooling). Đáp án chỉ có ai, khi nào, bao nhiêu thì chưa trả lời how.
 
-@t14e.27 445dc4
+@t14e.27 b5b663
 S Mục tiêu có hai tính từ: "effective" VÀ "inexpensive".
 S Hiệu quả: cá quay về "twice as quickly". Rẻ: mỗi khung khoảng bốn đô la.
 S C gộp cả hai vào một câu: khung bốn đô la đưa cá về nhanh gấp đôi.
@@ -583,7 +583,7 @@ B Bẫy rất khéo: cũng tách được hai yếu tố, nhưng chiều ngượ
 C Người làm gần đó than phiền cho thấy họ mất chỗ đậu, song chưa nối được với lý do doanh số tăng.
 M Kẻ bảng hai cột (phí, luân chuyển) và điền có hoặc không cho mỗi đáp án. Bằng chứng cho Wolny phải là hàng: phí không, luân chuyển có, doanh số tăng.
 
-@t14h.12 58e19a
+@t14h.12 938e2e
 S Lời nhà phê bình có hai phần: thói NGHĨ quá nhiều, và nó làm quyết định MẤT SỨC.
 S A: "the native hue of resolution is sicklied o'er with the pale cast of thought". Resolution là quyết tâm, thought là suy nghĩ, suy nghĩ làm quyết tâm xanh xao như người bệnh.
 S Kết cục: việc lớn "lose the name of action". Đủ cả hai phần.

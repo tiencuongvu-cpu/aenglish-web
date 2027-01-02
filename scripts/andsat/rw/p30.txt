@@ -27,7 +27,7 @@ Q Based on the texts, what would the researchers in Text 2 most likely say about
 E Nhìn thấy nhau khiến người ta thu mình lại, nên nói chuyện trực tiếp ít đi.
 #CTC H
 P1 Early editors of Emily Dickinson's poems replaced most of her dashes with commas and periods, and they have been scolded for it ever since. A dash, her defenders say, is a held breath; take it away, and the poem no longer knows how to be silent. Only when her dashes are printed do we at last read what she wrote.
-P2 In Dickinson's manuscripts, the marks that we call dashes slope up, slope down, and vary from a dot to a long stroke. She used the same marks in her letters and even in a recipe. Print turns all of them into one identical line. Before we scold the editors who took the dashes out, we might ask what exactly it was that later editors put in.
+P2 In Dickinson's manuscripts, the marks that we call dashes differ from one another in length and in angle. She used the same marks in her letters and even in a recipe. Print turns all of them into one identical line. Before we scold the editors who took the dashes out, we might ask what exactly it was that later editors put in.
 Q Based on the texts, what would the author of Text 2 most likely say about the final claim in Text 1?
 + It assumes that a printed dash reproduces what she wrote, which is open to question.
 - It is true of Dickinson's poems but would not be true of her letters or of her recipes. || Text 2 nhắc letters và recipe để nói cùng những nét ấy có ở khắp nơi, không phải để chia ra chỗ đúng chỗ sai.

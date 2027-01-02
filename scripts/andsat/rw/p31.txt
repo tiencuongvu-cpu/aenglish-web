@@ -1,8 +1,8 @@
 #CID M
-P The crocus from which saffron is taken no longer grows wild anywhere. Each of its purple flowers holds three red threads, which are picked out by hand, and about a hundred and fifty flowers are needed for a single gram. The flowers open for only two weeks in autumn, and pickers go out before sunrise, since the sun spoils the taste. The plant makes no seeds that will grow. When summer comes, farmers dig up the small bulbs, separate the new ones from the old, and plant them again by hand in the next field. They have been doing this for more than three thousand years. If they were to stop for a few seasons, there would soon be no saffron left to pick.
+P The crocus from which saffron is taken no longer grows wild anywhere. Each of its purple flowers holds three red threads, which are picked out by hand, and about a hundred and fifty flowers are needed for a single gram. The flowers open for only two weeks in autumn, and pickers go out before sunrise, since the flowers wilt as the day goes on. The plant makes no seeds that will grow. When summer comes, farmers dig up the small bulbs, separate the new ones from the old, and plant them again by hand in the next field. They have been doing this for more than three thousand years. If they were to stop for a few seasons, there would soon be no saffron left to pick.
 Q According to the text, why does the saffron crocus need people in order to survive?
 + It does not produce seeds from which new plants can grow.
-- Its flowers must be picked before the sun comes up. || Hái trước bình minh là để giữ vị của saffron, không phải để cây sống được.
+- Its flowers must be picked before the sun comes up. || Hái trước bình minh là vì hoa héo dần trong ngày, không phải để cây sống được.
 - Its red threads are too heavy for the flowers to hold. || Đoạn chỉ nói mỗi bông có ba sợi đỏ, không nói gì tới sức nặng.
 - It can live for only two weeks after it has been planted. || Hai tuần là thời gian hoa nở mỗi mùa thu, không phải tuổi thọ của cây.
 E Cây không có hạt mọc được, nên phải nhờ người tách củ và trồng lại.

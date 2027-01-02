@@ -5,12 +5,12 @@ N Officials used quipus to record numbers, such as taxes and populations.
 N Spanish writers reported that some quipus also recorded stories.
 N Scholars can read the numbers.
 N No one today can read the quipus that may contain stories.
-N About a thousand quipus survive.
+N More than a thousand quipus survive.
 Q The student wants to indicate the limits of what scholars currently understand about quipus. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Scholars can read the numbers recorded on quipus but not the stories that some of them may also contain.
 - Scholars know from Spanish writers that some of the Inca Empire's quipus were used for recording stories. || Nêu điều được biết, không nêu giới hạn; "know" cũng mạnh hơn "reported".
 - Officials in the Inca Empire used quipus, or knotted cords, to record numbers such as taxes and populations. || Giới thiệu công dụng, không nói giới hạn hiểu biết.
-- Only about a thousand quipus survive, although they were once used by officials throughout the Inca Empire. || Giới hạn về số lượng còn lại, không phải giới hạn về việc HIỂU.
+- Little more than a thousand quipus survive, although they were once used by officials throughout the Inca Empire. || Giới hạn về số lượng còn lại, không phải giới hạn về việc HIỂU.
 K "Limits of understanding" = ranh giới giữa đọc được và chưa đọc được. Cần cả hai bên ranh giới.
 E Đọc được số, chưa đọc được phần có thể là chuyện kể. Đáp án đúng vạch đúng ranh giới đó.
 #SYN H

@@ -6,11 +6,13 @@ import { addStudentNote } from "@/app/teacher/ielts-actions";
 import { joinClass } from "@/app/student/actions";
 import { emailGraded, emailWork } from "@/lib/andsat/send-work";
 import { classDsat } from "@/lib/andsat/site";
-import { BOOKS, Content, Eng, readItem, SKILLS, skillName } from "@/lib/andsat/engine";
+import { BOOKS, Eng, readItem, SKILLS, skillName } from "@/lib/andsat/engine";
 import { SITE } from "@/lib/mail";
 import { requireAdsat } from "@/lib/andsat/site";
 import { canManage, classRole } from "@/lib/class-access";
 import { isDsat } from "@/lib/class-course";
+import { planOf } from "@/lib/andsat/lesson";
+import { addTasks, dropCourse, giveCourse, setItem, weekTasks, type NewTask } from "@/lib/andsat/course-homework";
 import { fromVn } from "@/lib/schedule";
 import { createAdminClient } from "@/lib/supabase/server";
 import { myStudent, teacherCtx, type TeacherCtx } from "@/lib/teacher-ctx";
@@ -116,24 +118,24 @@ export async function addOldStudents(classId: string, _prev: VState, f: FormData
   return r.error ? { error: "Chưa thêm được. Hãy tải lại trang rồi thử lần nữa." } : { ok: `Đã thêm ${n} em vào lớp.` };
 }
 
-type NewTask = { title: string; item: string; note: string };
-async function addTasks(ctx: TeacherCtx, classId: string, list: NewTask[], due: string | null): Promise<{ ok?: string; error?: string; ids?: string[] }> {
-  const { data: have } = await ctx.supabase.from("assignments").select("title").eq("class_id", classId).eq("ielts_kind", "dsat");
-  const titles = new Set((have ?? []).map((a) => a.title as string));
-  const rows = list.filter((t) => !titles.has(t.title)).map((t) => {
-    const x = readItem(t.item)!;
-    return { class_id: classId, title: t.title.slice(0, 200), instructions: t.note.slice(0, 4000), skill: "reading", max_score: x.max, due_at: due, ielts_kind: "dsat", ielts_item: t.item };
-  });
-  if (!rows.length) return { error: "Các bài này đã giao cho lớp rồi." };
-  const { data: made, error } = await ctx.supabase.from("assignments").insert(rows).select("id");
-  if (error) return { error: /check constraint/.test(error.message) ? "Cơ sở dữ liệu cần bản cập nhật 039 trước khi giao bài ADSAT." : "Chưa giao được bài. Hãy thử lại." };
-  return { ok: `Đã giao ${rows.length} bài. Học sinh thấy ngay ở mục Bài thầy cô giao.`, ids: (made ?? []).map((x) => x.id as string) };
+/** The homework of the whole course at once. Deadlines follow the timetable; without one, they count from the chosen first day. */
+export async function setCourse(classId: string, _prev: VState, f: FormData): Promise<VState> {
+  const ctx = await teacherCtx();
+  const cls = await managed(ctx, classId), course = cls && classDsat(cls);
+  if (!cls || !course) return { error: "Bạn không giao bài được cho lớp này." };
+  const r = await giveCourse(ctx, classId, course, str(f, "start"));
+  refresh();
+  return { ok: r.ok, error: r.error };
 }
-const setItem = (skills: string[], diff: string, n: number) => {
-  const o = { skills, diff, n, seed: 100 + Math.floor(Math.random() * 899_000) };
-  const got = Eng.pick(o).length;
-  return got ? `set:${Eng.codeOf({ ...o, n: got })}` : null;
-};
+
+/** Takes back the weeks' homework that nobody has handed in. */
+export async function takeBackCourse(classId: string): Promise<VState> {
+  const ctx = await teacherCtx();
+  if (!(await managed(ctx, classId))) return { error: "Bạn không sửa được lớp này." };
+  const r = await dropCourse(ctx, classId);
+  refresh();
+  return r;
+}
 
 /** Set work: one week of the class's course, a set on chosen skills, or a test. */
 export async function assignDsat(classId: string, _prev: VState, f: FormData): Promise<VState> {
@@ -154,14 +156,9 @@ export async function assignDsat(classId: string, _prev: VState, f: FormData): P
   const tasks: NewTask[] = [];
   if (mode === "week") {
     const course = classDsat(cls), i = Number(str(f, "week"));
-    const w = (course === "S16" ? Content.COURSE : Content.COURSE15).weeks[i];
+    const w = course && planOf(course)[i];
     if (!w) return { error: "Hãy chọn tuần." };
-    const hard = course === "S16", tag = w.t.split(":")[0];
-    const rw = setItem(w.rw, w.lv, hard ? 10 : 15), m = setItem(w.m, hard ? "X" : w.lv, hard ? 10 : 15), rev = w.rev ? setItem(w.rev, w.lv, 10) : null;
-    if (rw) tasks.push({ title: `${tag} · Reading and Writing: ${w.rw.map(skillName).join(", ")}`, item: rw, note });
-    if (m) tasks.push({ title: `${tag} · Math: ${w.m.map(skillName).join(", ")}`, item: m, note });
-    if (rev) tasks.push({ title: `${tag} · Ôn Math: ${w.rev!.map(skillName).join(", ")}`, item: rev, note });
-    if (w.mock) tasks.push({ title: `${tag} · ${w.mock.startsWith("full") ? "Mock test" : w.mock.startsWith("rw") ? "Reading and Writing" : "Đề Toán"} ${w.mock.split(":")[1]}`, item: w.mock, note });
+    tasks.push(...weekTasks(course, i).map((t) => ({ ...t, note })));
   } else if (mode === "skills") {
     const skills = f.getAll("skill").map(String).filter((s) => SKILLS[s]);
     const diff = str(f, "diff"), n = Number(str(f, "n"));

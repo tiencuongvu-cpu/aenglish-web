@@ -14,11 +14,11 @@ V Bạn cần một tình huống có cái này mà không có cái kia. Đó ch
 ?sat 1 X
 P Males of a small songbird sing from much higher perches in cities than in forests. {a:Biologist Tomas Reyes claims that city males move up because the noise of traffic, which is loudest near the ground, drowns out songs sung from low perches,} {b:and not because the birds are avoiding people on the ground.}
 Q Which finding, if true, would most directly support Reyes's claim?
-- City males that sing from high perches attract more mates than city males that sing from low perches. || Có lợi cho chim, nhưng không cho biết chúng lên cao vì ồn hay vì người.
-- Males in large city parks sing from higher perches than males in forests far from any road. || Chỉ nhắc lại hiện tượng đã biết. Công viên vừa ồn hơn vừa đông hơn rừng.
-- The loudest hours of traffic in the city are also the hours when its sidewalks are most crowded. || Hai nguyên nhân dính vào nhau, nên càng khó phân biệt.
+- City males that sing from high perches attract more mates than city males that sing from low perches. || Có lợi cho chim, nhưng không cho biết chúng lên cao vì ồn hay vì người. || It shows a benefit, not whether noise or people drive the birds up.
+- Males in large city parks sing from higher perches than males in forests far from any road. || Chỉ nhắc lại hiện tượng đã biết. Công viên vừa ồn hơn vừa đông hơn rừng. || This only repeats the known pattern. City parks are both noisier and more crowded than forests.
+- The loudest hours of traffic in the city are also the hours when its sidewalks are most crowded. || Hai nguyên nhân dính vào nhau, nên càng khó phân biệt. || The two causes happen together here, so they are even harder to separate.
 + On holidays, when sidewalks are crowded but roads are nearly empty, city males sing from perches as low as those used in forests.
-X Ngày lễ: đông người nhưng không ồn. Chim xuống thấp. Vậy chúng lên cao vì tiếng ồn, không phải vì người.
+X Ngày lễ: đông người nhưng không ồn. Chim xuống thấp. Vậy chúng lên cao vì tiếng ồn, không phải vì người. || On the holiday there were crowds but no noise, and the birds came down. So noise, not people, sends them up.
 K Tìm đáp án có một nguyên nhân thay đổi, nguyên nhân kia giữ nguyên.
 
 > hl a g
@@ -41,11 +41,11 @@ E Do not attack the fact. Attack the word because. || Đừng tấn công sự k
 ?sat 2 X
 P Painters in the port of Delmare used ultramarine, an expensive blue pigment, until about 1650, {a:when nearly all of them changed to smalt, a cheaper blue made from glass.} {b:A historian argues that they changed because the price of ultramarine rose sharply at that time.}
 Q Which finding, if true, would most seriously weaken the historian's argument?
-- Records show that ultramarine cost twice as much in Delmare in 1655 as it had in 1645. || Cái này ủng hộ luận điểm: giá đúng là có tăng.
+- Records show that ultramarine cost twice as much in Delmare in 1655 as it had in 1645. || Cái này ủng hộ luận điểm: giá đúng là có tăng. || This supports the claim: the price did rise.
 + Delmare painters whose patrons supplied them with ultramarine free of charge changed to smalt at the same time as the others.
-- Paintings made with smalt lose their color faster than paintings made with ultramarine. || Nhược điểm của smalt không cho biết vì sao họ đổi.
-- A few Delmare painters had tried mixing smalt with ultramarine before 1650. || Vài người thử trước đó không phủ nhận được lý do giá tăng.
-X Những họa sĩ không phải trả tiền vẫn đổi cùng lúc. Với họ giá không quan trọng, nên phải có lý do khác.
+- Paintings made with smalt lose their color faster than paintings made with ultramarine. || Nhược điểm của smalt không cho biết vì sao họ đổi. || A weakness of smalt does not tell us why painters switched to it.
+- A few Delmare painters had tried mixing smalt with ultramarine before 1650. || Vài người thử trước đó không phủ nhận được lý do giá tăng. || A few early trials do not rule out price as the reason.
+X Những họa sĩ không phải trả tiền vẫn đổi cùng lúc. Với họ giá không quan trọng, nên phải có lý do khác. || Painters who did not pay for their pigment switched at the same time. Price did not matter to them, so there must be another reason.
 K Tìm nhóm người mà nguyên nhân không tác động tới. Nếu họ vẫn làm y như vậy thì nguyên nhân sai.
 
 > hl a b
@@ -60,6 +60,39 @@ E Choice B. They paid nothing, and they still changed. || Đáp án B: họ khô
 > ch B g
 V Không tốn tiền mà vẫn đổi, thì price đâu còn là lý do nữa.
 R If the effect appears without the cause, the reason is in trouble. || Có kết quả mà không có nguyên nhân thì lý do đó lung lay.
+
+## It takes both
+V Kiểu khó thứ ba: claim nói cần đủ hai điều kiện thì chuyện mới xảy ra.
+N Only when **A** happens and **B** is missing
+E To test this, you need all four cases. || Muốn kiểm tra, cần cả bốn trường hợp.
+T
+ | B missing | B present
+A happens | yes | no
+A does not happen | no | no
+V Vẽ cái bảng hai nhân hai này ra nháp. Chỉ một ô được có kết quả, ba ô kia phải không.
+?sat 3 X
+P Ponds near farms receive phosphorus from fertilizer, yet many of these ponds stay clear all summer. Ecologist Lena Farrow hypothesizes that {a:phosphorus causes algae to spread} {b:only when a pond also lacks the tiny animals, called grazers, that eat algae.}
+Q Which finding, if true, would most directly support Farrow's hypothesis?
+- Ponds without grazers filled with algae whether or not they received phosphorus. || Vậy thì không cần phosphorus. Claim nói phải có cả hai điều kiện. || Then phosphorus would not be needed, but the hypothesis requires both conditions.
++ Ponds that received phosphorus filled with algae if they had no grazers but stayed clear if they had grazers, and ponds that received no phosphorus stayed clear in both cases.
+- Ponds that received the most phosphorus also had the largest numbers of grazers. || Không cho biết algae có lan ra hay không. || It says nothing about whether algae spread.
+- Ponds that had many grazers stayed clear even in summers with heavy fertilizer use. || Đúng một ô trong bảng, nhưng chưa cho thấy điều gì xảy ra khi không có grazers. || This fills only one box of the table. It does not show what happens without grazers.
+X Claim cần hai điều kiện: có phosphorus và thiếu grazers. Chỉ B cho đủ bốn trường hợp, và algae chỉ lan trong đúng một trường hợp. || The hypothesis needs two conditions: phosphorus and no grazers. Only B covers all four cases, with algae in exactly one of them.
+K Vẽ bảng 2 × 2: có hay không có phosphorus, có hay không có grazers.
+
+> hl a b
+V Điều kiện một: có phosphorus.
+> hl b g
+V Điều kiện hai: không có grazers, tức là mấy con vật nhỏ ăn algae, ăn tảo.
+> ch A x
+V Đáp án A làm sập claim luôn, vì không có phosphorus mà tảo vẫn lan.
+> ch C x
+> ch D y
+V Đáp án D mới khó. Nó đúng hướng, nhưng chỉ lấp được một ô. Grazers có thể làm hồ trong, còn không có grazers thì sao? Chưa biết.
+> ch D x
+> ch B g
+E B fills in the whole table. || B lấp đầy cả bảng.
+V Câu dài nhất ở đây lại đúng, vì nó làm nhiều việc nhất. Nhưng đừng chọn theo độ dài, hãy đếm số ô.
 
 ## Recap in English
 N **1.** Name both causes.

@@ -1,0 +1,108 @@
+@id coq-0
+@sk COQ
+@sec R
+@lv 1000
+@t Đọc bảng và biểu đồ cho đúng
+@d Đọc tiêu đề, hàng, cột trước, rồi nối con số với câu văn.
+
+## Đọc bảng theo thứ tự nào?
+T Books borrowed from the school library
+Month | Fiction | Science
+{a:March} | 120 | {b:45}
+April | 90 | 60
+V Dạng này có một bảng hoặc một biểu đồ. Đừng nhìn số ngay. Đọc title, tức là tiêu đề, trước đã.
+E The title tells you what the numbers count. || Tiêu đề cho biết các con số đếm cái gì.
+V Ở đây là số sách mượn từ thư viện. Mỗi hàng là một tháng, mỗi cột là một loại sách.
+? How many science books were borrowed in March?
+- 120 || Đây là sách Fiction, tức là truyện, trong tháng ba. || This is the number of fiction books in March.
+- 60 || Đây là sách Science của tháng tư. || This is the number of science books in April.
++ 45 || Đúng: hàng March, cột Science. || Correct: the March row and the Science column.
+
+> hl a b y
+V Hàng March, cột Science, gặp nhau ở bốn mươi lăm.
+R Title first, then the row, then the column. || Tiêu đề trước, rồi hàng, rồi cột.
+
+## Câu văn cần con số nào?
+N Claim: Students borrowed **more science books** in April **than in March**.
+V Con số chỉ có ích khi nó trả lời đúng câu văn. Câu này nói tháng tư mượn sách khoa học nhiều hơn tháng ba.
+L cần cột **Science**
+L cần cả **April** và **March**
+E More than means you need two numbers. || "Nhiều hơn" nghĩa là cần hai con số.
+V Vậy cần hai con số: sáu mươi và bốn mươi lăm. Đưa một con số thôi thì chưa so được.
+?sat 1 E
+P A student surveyed classmates about how they get to school. {a:She concluded that walking is the most common way to get to school.}
+T How students get to school
+R Way | Number of students
+R Walk | 64
+R Bus | 38
+R Bicycle | 21
+R Car | 17
+Q Which choice best describes data from the table that support the student's conclusion?
+- More students ride the bus than ride a bicycle. || Đúng số (38 > 21), nhưng không nói gì về đi bộ. || The numbers are right (38 > 21), but this says nothing about walking.
+- The smallest number of students come by car. || Đúng, nhưng kết luận nói về cách phổ biến nhất. || True, but the conclusion is about the most common way.
++ More students walk than use any other way of getting to school.
+- A total of 64 students walk or ride the bus. || Sai số: 64 chỉ là số bạn đi bộ. Cộng thêm xe buýt là 102. || The number is wrong: 64 is only the students who walk. With the bus it is 102.
+X Kết luận: đi bộ là phổ biến nhất (the most common). Cần thấy 64 lớn hơn mọi số còn lại. Chỉ C nói điều đó. || The conclusion says walking is the most common way, so 64 must be larger than every other number. Only C says so.
+K Most common nghĩa là nhiều nhất, nên phải so với tất cả các cách kia.
+
+> hl a y
+V Conclusion nói walking là most common, phổ biến nhất.
+> ch A B x
+V A với B đọc đúng bảng, mà không có chữ nào về đi bộ.
+> ch D x
+V D đọc sai bảng. Sáu mươi bốn là riêng số bạn đi bộ thôi.
+E Most common means more than every other way. || Phổ biến nhất nghĩa là nhiều hơn mọi cách khác.
+> ch C g
+
+## Biểu đồ cột
+G x=0..8 y=-1.6..9 plain h=300 alt=Biểu_đồ_cột_số_giờ_nắng
+ln !ax k | 0,0 8,0
+poly !a b fill | 0.6,0 1.8,0 1.8,4 0.6,4
+poly !b b fill | 3.2,0 4.4,0 4.4,7 3.2,7
+poly !c b fill | 5.8,0 7,0 7,5 5.8,5
+tx !a1 k mid | 1.2,0 | May | 0,20
+tx !b1 k mid | 3.8,0 | June | 0,20
+tx !c1 k mid | 6.4,0 | July | 0,20
+tx a2 r mid | 1.2,4 | 4 | 0,-8
+tx b2 r mid | 3.8,7 | 7 | 0,-8
+tx c2 r mid | 6.4,5 | 5 | 0,-8
+
+N Average hours of sunlight a day
+V Biểu đồ cột cũng đọc y như vậy. Title trước, rồi tên từng cột, rồi chiều cao của cột.
+> show a2 b2 c2
+V Tháng năm bốn giờ, tháng sáu bảy giờ, tháng bảy năm giờ. Cột nào cao nhất thì số lớn nhất.
+V Giờ làm câu thứ hai. Câu này bắt bạn điền vào chỗ trống bằng một con số trong bảng.
+?sat 2 M
+P Ms. Ortega tested how fast three kinds of beans sprout. {a:She noticed that warmth made a difference for all three kinds.} {b:For example,} black beans ______
+T Average days until sprouting
+R Kind of bean | At 15°C | At 25°C
+R Black beans | 11 | 6
+R Green beans | 9 | 7
+R White beans | 12 | 8
+Q Which choice most effectively uses data from the table to complete the example?
+- took 11 days to sprout at 15°C, longer than green beans did. || So hai loại đậu ở cùng một nhiệt độ, nên không cho thấy tác dụng của hơi ấm. || This compares two beans at one temperature, so it does not show the effect of warmth.
++ took 11 days to sprout at 15°C but only 6 days at 25°C.
+- sprouted in 6 days at 25°C. || Chỉ có một nhiệt độ, chưa so được. || There is only one temperature, so nothing is compared.
+- took 12 days to sprout at 15°C but only 8 days at 25°C. || Đây là số của white beans, nhầm hàng. || These are the numbers for white beans. The row is wrong.
+X Ý cần minh họa: hơi ấm tạo ra khác biệt. Cần so cùng một loại đậu ở hai nhiệt độ: black beans 11 ngày và 6 ngày. || The example must show that warmth made a difference, so it compares the same bean at two temperatures: 11 days and 6 days for black beans.
+K Warmth là hơi ấm. Muốn thấy tác dụng của nó thì phải có cả hai nhiệt độ.
+
+> hl a y
+V Ý cần ví dụ là warmth, hơi ấm, tạo ra khác biệt. Vậy phải có lúc mát và lúc ấm.
+> ch C x
+V C chỉ có lúc ấm.
+> ch D x
+V D đủ hai lúc, nhưng lấy nhầm hàng của white beans. Luôn dò lại tên hàng nhé.
+> ch A x
+V A so hai loại đậu với nhau, đâu phải so hai nhiệt độ.
+> ch B g
+E Same beans, two temperatures. || Cùng một loại đậu, hai nhiệt độ.
+
+## Recap in English
+N **1.** Read the title first.
+E One. Read the title first. || Đọc tiêu đề trước.
+N **2.** Underline what the sentence says.
+E Two. Underline what the sentence says. || Gạch chân ý của câu văn.
+N **3.** Check the row and the column.
+E Three. Check the row and the column. || Dò lại hàng và cột.
+V Cứ lấy ngón tay dò theo hàng trên màn hình cũng được, không có gì phải ngại.

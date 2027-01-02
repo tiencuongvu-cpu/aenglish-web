@@ -12,12 +12,12 @@ M $\text{total} = \text{mean} \times \text{count}$
 V Bài nào về mean cũng vậy, đổi sang total trước đã.
 ?sat 1 H
 Q The mean score of 50 students on a test was 77. The 20 students in Class A had a mean score of 74. What was the mean score of the other 30 students?
-- $75.5$ || Đây là trung bình của 74 và 77, không phải điểm của nhóm còn lại.
-- $78$ || Bạn cộng thêm chênh lệch một cách áng chừng. Thử lại: $20(74) + 30(78) = 3820$, không phải $3850$.
+- $75.5$ || Đây là trung bình của 74 và 77, không phải điểm của nhóm còn lại. || This is the average of 74 and 77, not the mean of the other group.
+- $78$ || Bạn cộng thêm chênh lệch một cách áng chừng. Thử lại: $20(74) + 30(78) = 3820$, không phải $3850$. || You added the difference by guessing. Check: $20(74) + 30(78) = 3820$, not $3850$.
 + $79$
-- $80$ || Bạn cho rằng 77 nằm chính giữa, nhưng hai nhóm không đông bằng nhau.
-X Tổng điểm cả 50 bạn: $50 \times 77 = 3850$. Tổng của lớp A: $20 \times 74 = 1480$.
-X 30 bạn còn lại: $\dfrac{3850 - 1480}{30} = \dfrac{2370}{30} = 79$.
+- $80$ || Bạn cho rằng 77 nằm chính giữa, nhưng hai nhóm không đông bằng nhau. || You assumed that 77 is exactly halfway, but the groups are not the same size.
+X Tổng điểm cả 50 bạn: $50 \times 77 = 3850$. Tổng của lớp A: $20 \times 74 = 1480$. || The sum for all 50 students is $50 \times 77 = 3850$. The sum for class A is $20 \times 74 = 1480$.
+X 30 bạn còn lại: $\dfrac{3850 - 1480}{30} = \dfrac{2370}{30} = 79$. || For the other 30 students: $\dfrac{3850 - 1480}{30} = \dfrac{2370}{30} = 79$.
 K Đổi trung bình thành tổng, trừ đi, rồi chia lại.
 
 M $50 \times 77 = 3850$
@@ -43,12 +43,12 @@ R 3 | 1 | 7
 R 4 | 2 | 3
 R 5 | 5 | 1
 Q The table shows the daily ratings that two hotels received over 15 days. Which statement correctly compares the two data sets?
-- The means are equal, and the standard deviations are equal. || Cùng khoảng giá trị từ 1 đến 5 không có nghĩa là phân tán giống nhau.
+- The means are equal, and the standard deviations are equal. || Cùng khoảng giá trị từ 1 đến 5 không có nghĩa là phân tán giống nhau. || The same range, 1 to 5, does not mean the same spread.
 + The means are equal, and the standard deviation for Hotel A is greater than that for Hotel B.
-- The means are equal, and the standard deviation for Hotel A is less than that for Hotel B. || Ngược lại: Hotel A dồn ra hai đầu 1 và 5.
-- The mean for Hotel A is greater than that for Hotel B, and the standard deviations are equal. || Cả hai bảng đều đối xứng quanh 3, nên trung bình bằng nhau.
-X Cả hai cột đều đối xứng quanh 3, nên trung bình cùng bằng 3.
-X Hotel A có 10 trong 15 ngày ở mức 1 hoặc 5, xa trung bình. Hotel B dồn vào mức 3. Vậy độ lệch chuẩn của A lớn hơn.
+- The means are equal, and the standard deviation for Hotel A is less than that for Hotel B. || Ngược lại: Hotel A dồn ra hai đầu 1 và 5. || The opposite is true: Hotel A's ratings gather at the ends, 1 and 5.
+- The mean for Hotel A is greater than that for Hotel B, and the standard deviations are equal. || Cả hai bảng đều đối xứng quanh 3, nên trung bình bằng nhau. || Both tables are symmetric around 3, so the means are equal.
+X Cả hai cột đều đối xứng quanh 3, nên trung bình cùng bằng 3. || Both columns are symmetric around 3, so both means are 3.
+X Hotel A có 10 trong 15 ngày ở mức 1 hoặc 5, xa trung bình. Hotel B dồn vào mức 3. Vậy độ lệch chuẩn của A lớn hơn. || Hotel A has 10 of its 15 days at 1 or 5, far from the mean. Hotel B gathers at 3. So Hotel A has the greater standard deviation.
 K Tìm tâm trước, rồi xem dữ liệu dồn vào giữa hay ra hai đầu.
 
 V Cột nào cũng đối xứng quanh số ba, nên mean đều bằng ba.
@@ -65,13 +65,13 @@ V Dạng cuối: đề không cho số nào, chỉ cho mean và median, rồi h�
 E To make one value huge, make the others as small as you can. || Muốn một số thật lớn, hãy ép các số khác thật nhỏ.
 ?sat 3 X
 Q A data set consists of 7 positive integers. The mean of the data set is 10, and the median is 8. What is the greatest possible value of an integer in the data set?
-- $37$ || Bạn ép các số phải khác nhau. Đề không nói như vậy, nên các số được lặp lại.
+- $37$ || Bạn ép các số phải khác nhau. Đề không nói như vậy, nên các số được lặp lại. || You made all the numbers different. The question does not say so, so they may repeat.
 + $43$
-- $57$ || Bạn cho hai số đứng sau trung vị bằng 1. Chúng không thể nhỏ hơn 8.
-- $64$ || Bạn cho cả sáu số còn lại bằng 1, quên mất trung vị là 8.
-X Tổng: $7 \times 10 = 70$. Xếp theo thứ tự, số thứ tư là 8.
-X Ba số đầu nhỏ nhất là $1, 1, 1$. Hai số ngay sau trung vị nhỏ nhất là $8, 8$.
-X Số lớn nhất: $70 - (1 + 1 + 1 + 8 + 8 + 8) = 43$.
+- $57$ || Bạn cho hai số đứng sau trung vị bằng 1. Chúng không thể nhỏ hơn 8. || You made the two numbers after the median 1. They cannot be less than 8.
+- $64$ || Bạn cho cả sáu số còn lại bằng 1, quên mất trung vị là 8. || You made all six other numbers 1 and forgot that the median is 8.
+X Tổng: $7 \times 10 = 70$. Xếp theo thứ tự, số thứ tư là 8. || The sum is $7 \times 10 = 70$. In order, the fourth number is 8.
+X Ba số đầu nhỏ nhất là $1, 1, 1$. Hai số ngay sau trung vị nhỏ nhất là $8, 8$. || The smallest possible first three are $1, 1, 1$. The smallest possible next two are $8, 8$.
+X Số lớn nhất: $70 - (1 + 1 + 1 + 8 + 8 + 8) = 43$. || The greatest number is $70 - (1 + 1 + 1 + 8 + 8 + 8) = 43$.
 K Vẽ bảy ô trống, điền trung vị trước.
 
 M $1,\; 1,\; 1,\; \mathbf{8},\; \_,\; \_,\; ?$
@@ -85,6 +85,31 @@ M $70 - 27 = 43$
 > ch B g
 V Tổng là bảy mươi, trừ hai mươi bảy còn bốn mươi ba.
 C Đề không nói **distinct**, tức là khác nhau, thì các số **được phép lặp lại**.
+
+## Add a constant, multiply by a constant
+L add 5 to all → center **+5**, spread **same**
+L multiply all by 2 → center **×2**, spread **×2**
+V Dạng rất hay ra: cả bộ số cùng cộng hoặc cùng nhân. Mean, median, range và standard deviation đổi ra sao?
+E Adding slides the data. Multiplying stretches it. || Cộng thì trượt cả bộ, nhân thì kéo giãn.
+V Trượt thì khoảng cách giữa các số giữ nguyên, nên spread không đổi.
+?sat 4 X
+Q The temperatures, in degrees Celsius, on 30 days have a mean of 20 and a standard deviation of 4. Each temperature $C$ is converted to degrees Fahrenheit using $F = 1.8C + 32$. Which choice gives the mean and the standard deviation of the 30 temperatures in degrees Fahrenheit?
++ Mean 68, standard deviation 7.2
+- Mean 68, standard deviation 39.2 || Cộng 32 chỉ trượt cả bộ số. Standard deviation không đổi khi cộng. || Adding 32 only slides the data. It does not change the standard deviation.
+- Mean 68, standard deviation 4 || Nhân với 1.8 có kéo giãn khoảng cách giữa các số. || Multiplying by 1.8 does stretch the distances between values.
+- Mean 36, standard deviation 7.2 || Mean phải cộng thêm 32. || The mean must also have 32 added.
+X Mean: $1.8(20) + 32 = 68$. || Mean: $1.8(20) + 32 = 68$.
+X Standard deviation chỉ bị nhân: $1.8(4) = 7.2$. || The standard deviation is only multiplied: $1.8(4) = 7.2$.
+K Phép cộng có làm các số xa nhau hơn không?
+
+V Mean thì đi theo đúng công thức: nhân, rồi cộng.
+M $1.8(20) + 32 = 68$
+> ch D x
+V Còn standard deviation đo độ rải. Cộng ba mươi hai cho tất cả thì các số có xa nhau hơn đâu.
+E So only the multiplication counts. || Chỉ phép nhân có tác dụng.
+M $1.8(4) = 7.2$
+> ch B C x
+> ch A g
 
 ## Recap in English
 N **1.** Work with totals.

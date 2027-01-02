@@ -1,0 +1,84 @@
+@id eqv-0
+@sk EQV
+@sec M
+@lv 1000
+@t Nhân ra và đặt thừa số chung
+@d Gom số hạng đồng dạng, nhân hai ngoặc và phân tích thành nhân tử.
+
+## Same value, different look
+M $2(x + 3)$ and $2x + 6$
+V Hai expression này nhìn khác nhau, mà cho x bằng mấy thì cũng ra cùng kết quả. Người ta gọi là equivalent, tương đương.
+E Equivalent means equal for every value of x. || Tương đương: bằng nhau với mọi x.
+V Trước hết là gom like terms, tức là các số hạng đồng dạng.
+M[a] $5x^2 + 3x + 2x^2 - x = 7x^2 + 2x$
+> hl a y
+V x bình cộng với x bình, x cộng với x. Giống như táo cộng táo, cam cộng cam.
+? Which expression is equivalent to $4x + 3y - x + 2y$?
+- $8xy$ || $x$ và $y$ khác nhau, không gộp được. || $x$ and $y$ are different, so they cannot be combined.
+- $4x + 5y$ || Quên trừ $x$: $4x - x = 3x$. || You forgot $-x$: $4x - x = 3x$.
++ $3x + 5y$ || Đúng: $4x - x = 3x$ và $3y + 2y = 5y$. || Correct: $4x - x = 3x$ and $3y + 2y = 5y$.
+
+## Multiply two parentheses
+M $(x + 2)(x + 5)$
+V Nhân hai ngoặc thì mỗi số hạng ở ngoặc trước phải nhân với từng số hạng ở ngoặc sau. Tổng cộng bốn phép nhân.
+M $x \cdot x + x \cdot 5 + 2 \cdot x + 2 \cdot 5$
+M[a] $x^2 + 7x + 10$
+> hl a g
+E Two plus five is seven. Two times five is ten. || 2 + 5 = 7, và 2 nhân 5 là 10.
+V Thấy quy luật chưa? Số giữa là tổng, số cuối là tích.
+?sat 1 E
+Q Which expression is equivalent to $(x - 3)(x + 8)$?
+- $x^2 - 24$ || Thiếu hai phép nhân ở giữa. || The two middle products are missing.
+- $x^2 - 5x - 24$ || Sai dấu: $-3 + 8 = 5$, không phải $-5$. || The sign is wrong: $-3 + 8$ is 5, not $-5$.
+- $x^2 + 5x + 24$ || $-3$ nhân 8 là $-24$. || $-3$ times 8 is $-24$, not 24.
++ $x^2 + 5x - 24$
+X $x^2 + 8x - 3x - 24$. || Multiply each pair: $x^2 + 8x - 3x - 24$.
+X Gom lại: $x^2 + 5x - 24$. || Combine like terms: $x^2 + 5x - 24$.
+K Tổng của âm ba và tám? Tích của chúng?
+
+M $x^2 + 8x - 3x - 24$
+> ch A x
+V A là nhân đầu với đầu, cuối với cuối, quên hai cái ở giữa. Lỗi này nhiều lắm.
+M $x^2 + 5x - 24$
+> ch B C x
+V B với C sai dấu. Nhớ cầm theo dấu trừ của số ba.
+> ch D g
+
+## Go backward: factoring
+M $6x^2 + 9x$
+V Factoring là đi ngược lại: từ tổng viết thành tích. Tìm cái chung lớn nhất trước.
+E Three goes into both. And x goes into both. || Cả hai chia hết cho 3, và cả hai có x.
+M[a] $3x(2x + 3)$
+> hl a g
+V Nhân ngược lại để check: ba x nhân hai x là sáu x bình, ba x nhân ba là chín x. Chuẩn.
+M $x^2 - 25 = (x - 5)(x + 5)$
+V Còn một mẫu phải thuộc: difference of squares, hiệu hai bình phương.
+R Something squared minus something squared: one minus, one plus. || Hiệu hai bình phương: một ngoặc trừ, một ngoặc cộng.
+?sat 2 M
+Q Which expression is equivalent to $2x^2 - 18$?
+- $2(x - 9)(x + 9)$ || $9 \cdot 9 = 81$. Cần số có bình phương bằng 9, tức là 3. || $9 \cdot 9$ is 81. You need the number whose square is 9, which is 3.
++ $2(x - 3)(x + 3)$
+- $2(x - 3)^2$ || Nhân ra có thêm $-12x$ và dấu cộng 18. || This multiplies out to $2x^2 - 12x + 18$.
+- $(2x - 3)(x + 6)$ || Nhân ra là $2x^2 + 9x - 18$, dư $9x$. || This multiplies out to $2x^2 + 9x - 18$, which has an extra $9x$.
+X Đặt 2 ra ngoài: $2(x^2 - 9)$. || Factor out 2: $2(x^2 - 9)$.
+X $x^2 - 9 = (x - 3)(x + 3)$, nên kết quả là $2(x - 3)(x + 3)$. || $x^2 - 9 = (x - 3)(x + 3)$, so the result is $2(x - 3)(x + 3)$.
+K Có gì chung thì đưa ra ngoài trước.
+
+V Đầu tiên đưa số hai ra ngoài.
+M $2(x^2 - 9)$
+V Trong ngoặc là x bình trừ ba bình.
+M $2(x - 3)(x + 3)$
+> ch A x
+V A viết chín thay vì ba. Chín là ba bình, nên trong ngoặc là ba.
+> ch C D x
+> ch B g
+V Không chắc thì thay x bằng một vào cả đề lẫn đáp án, rồi so hai kết quả.
+
+## Recap in English
+N **1.** Combine like terms only.
+E One. Combine like terms only. || Chỉ gộp số hạng đồng dạng.
+N **2.** Multiply every pair.
+E Two. Multiply every pair. || Nhân đủ mọi cặp.
+N **3.** Take out what is common first.
+E Three. Take out what is common first. || Đưa thừa số chung ra ngoài trước.
+V Biểu thức tương đương thì số nào thay vào cũng bằng nhau. Nhớ điều đó là lúc nào cũng tự kiểm tra được.

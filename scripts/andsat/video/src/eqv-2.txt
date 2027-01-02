@@ -11,9 +11,9 @@ V Đề cho x trừ y, cho x nhân y, rồi hỏi x cộng y. Đừng đi tìm t
 E Use an identity, and stay with the whole expression. || Dùng hằng đẳng thức, giữ nguyên cả biểu thức.
 ?sat 1 H
 Q If $x - y = 5$ and $xy = 14$, what is the value of $(x + y)^2$?
-- $25$ || Đây là $(x - y)^2$.
-- $53$ || Đây là $x^2 + y^2$. Bạn còn thiếu $2xy$.
-- $39$ || Bạn chỉ cộng $xy$ một lần, trong khi cần $4xy$.
+- $25$ || Đây là $(x - y)^2$. || This is $(x - y)^2$.
+- $53$ || Đây là $x^2 + y^2$. Bạn còn thiếu $2xy$. || This is $x^2 + y^2$. The $2xy$ is missing.
+- $39$ || Bạn chỉ cộng $xy$ một lần, trong khi cần $4xy$. || You added $xy$ only once. You need $4xy$.
 + $81$
 X $(x + y)^2 = (x - y)^2 + 4xy = 25 + 56 = 81$.
 K Từ $(x-y)^2$ sang $(x+y)^2$, số hạng giữa đi từ $-2xy$ tới $+2xy$, chênh nhau $4xy$.
@@ -35,10 +35,10 @@ M $(x - 2) \text{ is a factor} \;\Rightarrow\; p(2) = 0$
 ?sat 2 X
 Q The function $p$ is defined by $p(x) = 2x^3 - 5x^2 + kx + 6$, where $k$ is a constant. If $x - 2$ is a factor of $p(x)$, what is the value of $k$?
 + $-1$
-- $1$ || Sai dấu ở bước cuối: $2k = -2$.
-- $2$ || Bạn bỏ quên số hạng $+6$.
-- $-15$ || Bạn thay $x = -2$. Nhân tử $x - 2$ cho nghiệm $x = 2$.
-X $p(2) = 16 - 20 + 2k + 6 = 2 + 2k = 0$, nên $k = -1$.
+- $1$ || Sai dấu ở bước cuối: $2k = -2$. || A sign error in the last step: $2k = -2$.
+- $2$ || Bạn bỏ quên số hạng $+6$. || You left out the $+6$.
+- $-15$ || Bạn thay $x = -2$. Nhân tử $x - 2$ cho nghiệm $x = 2$. || You used $x = -2$. The factor $x - 2$ gives the zero $x = 2$.
+X $p(2) = 16 - 20 + 2k + 6 = 2 + 2k = 0$, nên $k = -1$. || $p(2) = 16 - 20 + 2k + 6 = 2 + 2k = 0$, so $k = -1$.
 K Không cần chia đa thức. Chỉ cần thay nghiệm vào.
 D Vẽ $p(x)$ với thanh trượt $k$, kéo tới khi đồ thị đi qua $(2, 0)$.
 
@@ -57,11 +57,11 @@ V Dạng cuối nhìn đáng sợ hơn thực tế. Mục tiêu là làm numerat
 E Six x is three times two x. || 6x bằng 3 lần 2x.
 ?sat 3 X
 Q The expression $\dfrac{6x + 5}{2x - 1}$ is equivalent to $a + \dfrac{b}{2x - 1}$, where $a$ and $b$ are constants. What is the value of $a + b$?
-- $5$ || Bạn tính $b = 5 - 3 = 2$. Phải cộng bù 3, không phải trừ.
+- $5$ || Bạn tính $b = 5 - 3 = 2$. Phải cộng bù 3, không phải trừ. || You found $b = 5 - 3 = 2$. Add the 3 back instead of subtracting it.
 + $11$
-- $8$ || Đây chỉ là $b$.
-- $24$ || Đây là $ab$.
-X $6x + 5 = 3(2x - 1) + 8$, nên biểu thức bằng $3 + \dfrac{8}{2x - 1}$.
+- $8$ || Đây chỉ là $b$. || This is only $b$.
+- $24$ || Đây là $ab$. || This is $ab$.
+X $6x + 5 = 3(2x - 1) + 8$, nên biểu thức bằng $3 + \dfrac{8}{2x - 1}$. || $6x + 5 = 3(2x - 1) + 8$, so the expression equals $3 + \dfrac{8}{2x - 1}$.
 X $a + b = 3 + 8 = 11$.
 K Viết tử số thành một số lần mẫu số, cộng phần dư.
 D Thay $x = 1$: vế trái bằng 11, vế phải là $a + b$. Ra ngay đáp án.
@@ -77,6 +77,29 @@ E Here is a faster way. Let x equal one. || Có cách nhanh hơn: cho x bằng 1
 M $x = 1:\ \dfrac{6 + 5}{2 - 1} = 11 = a + b$
 V Khi x bằng một, denominator bằng một, nên right side chính là a cộng b. Mười một, năm giây.
 C Đề hỏi [[**a + b**|a cộng b]] thì tìm giá trị x làm biểu thức biến thành đúng [[**a + b**|a cộng b]].
+
+## Square the whole thing
+M $\left(x + \dfrac{1}{x}\right)^2 = x^2 + 2 + \dfrac{1}{x^2}$
+V Mẫu cuối cùng: x cộng một phần x. Bình phương lên, số hạng ở giữa là hai nhân x nhân một phần x, mà x với một phần x triệt tiêu nhau.
+E The middle term is just two. || Số hạng giữa chỉ còn là 2.
+V Nên không cần tìm x. Mà x ở đây xấu lắm, tìm cũng mệt.
+?sat 4 X
+Q If $x + \dfrac{1}{x} = 5$, where $x > 0$, what is the value of $x^2 + \dfrac{1}{x^2}$?
+- $25$ || Bạn bình phương từng phần và quên số hạng giữa. || You squared each part and forgot the middle term.
++ $23$
+- $27$ || Bạn cộng 2 thay vì trừ 2. || You added 2 instead of subtracting it.
+- $10$ || Bạn nhân đôi 5 thay vì bình phương. || You doubled 5 instead of squaring it.
+X Bình phương hai vế: $x^2 + 2 + \dfrac{1}{x^2} = 25$. || Square both sides: $x^2 + 2 + \dfrac{1}{x^2} = 25$.
+X Trừ 2: $x^2 + \dfrac{1}{x^2} = 23$. || Subtract 2: $x^2 + \dfrac{1}{x^2} = 23$.
+K Bình phương cả hai vế, rồi xem thừa ra số nào.
+
+M $x^2 + 2 + \dfrac{1}{x^2} = 25$
+> ch A x
+V Đáp án A là lỗi kinh điển: bình phương của một tổng mà quên số hạng giữa.
+M $x^2 + \dfrac{1}{x^2} = 25 - 2$
+> ch C D x
+> ch B g
+E Twenty-five minus two is twenty-three. || 25 - 2 = 23.
 
 ## Recap in English
 N **1.** Sum and product: use an identity.

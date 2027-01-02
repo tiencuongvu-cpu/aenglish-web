@@ -21,12 +21,12 @@ E The outside angle equals the two far inside angles together. || Góc ngoài b�
 M $\angle ACD = \angle A + \angle B$
 ?sat 1 X
 Q In triangle $ABC$, $AB = AC$. Point $D$ lies on the line through $B$ and $C$ so that $C$ is between $B$ and $D$. The measure of angle $A$ is $(4x)^\circ$ and the measure of angle $ACD$ is $(6x + 10)^\circ$. What is the measure, in degrees, of angle $B$?
-- $20$ || Đây là $x$.
+- $20$ || Đây là $x$. || This is $x$.
 + $50$
-- $80$ || Đây là góc $A$.
-- $130$ || Đây là góc ngoài $ACD$.
-X Góc ngoài: $6x + 10 = 4x + \angle B$, nên $\angle B = 2x + 10$.
-X Tam giác cân nên $\angle C = \angle B$, và $\angle C + \angle ACD = 180^\circ$: $(2x + 10) + (6x + 10) = 180$.
+- $80$ || Đây là góc $A$. || This is angle $A$.
+- $130$ || Đây là góc ngoài $ACD$. || This is the exterior angle $ACD$.
+X Góc ngoài: $6x + 10 = 4x + \angle B$, nên $\angle B = 2x + 10$. || Exterior angle: $6x + 10 = 4x + \angle B$, so $\angle B = 2x + 10$.
+X Tam giác cân nên $\angle C = \angle B$, và $\angle C + \angle ACD = 180^\circ$: $(2x + 10) + (6x + 10) = 180$. || The triangle is isosceles, so $\angle C = \angle B$, and $\angle C + \angle ACD = 180^\circ$: $(2x + 10) + (6x + 10) = 180$.
 X $8x = 160$, $x = 20$, $\angle B = 50^\circ$.
 K Cân cho hai góc bằng nhau. Góc ngoài cho phương trình.
 
@@ -66,10 +66,10 @@ E Compare the small triangle with the big triangle, not with the trapezoid. || S
 ?sat 2 X
 Q In triangle $ABC$, point $D$ lies on $AB$ and point $E$ lies on $AC$ so that $DE$ is parallel to $BC$. The area of triangle $ADE$ is 18, and the area of quadrilateral $DBCE$ is 32. If $AD = 6$, what is the length of $DB$?
 + $4$
-- $8$ || Bạn so tam giác nhỏ với hình thang: $\dfrac{18}{32} = \dfrac{9}{16}$. Hình thang không đồng dạng với tam giác.
-- $10$ || Đây là $AB$, chưa trừ $AD$.
-- $\dfrac{32}{3}$ || Bạn coi độ dài tỉ lệ thẳng với diện tích: $6 \cdot \dfrac{32}{18}$.
-X Diện tích tam giác lớn: $18 + 32 = 50$. Tỉ số diện tích: $\dfrac{18}{50} = \dfrac{9}{25}$, nên tỉ số cạnh là $\dfrac{3}{5}$.
+- $8$ || Bạn so tam giác nhỏ với hình thang: $\dfrac{18}{32} = \dfrac{9}{16}$. Hình thang không đồng dạng với tam giác. || You compared the small triangle with the trapezoid, $\dfrac{18}{32} = \dfrac{9}{16}$. They are not similar.
+- $10$ || Đây là $AB$, chưa trừ $AD$. || This is $AB$. Subtract $AD$.
+- $\dfrac{32}{3}$ || Bạn coi độ dài tỉ lệ thẳng với diện tích: $6 \cdot \dfrac{32}{18}$. || You treated length as proportional to area: $6 \cdot \dfrac{32}{18}$.
+X Diện tích tam giác lớn: $18 + 32 = 50$. Tỉ số diện tích: $\dfrac{18}{50} = \dfrac{9}{25}$, nên tỉ số cạnh là $\dfrac{3}{5}$. || The large triangle has an area of $18 + 32 = 50$. The ratio of areas is $\dfrac{18}{50} = \dfrac{9}{25}$, so the ratio of sides is $\dfrac{3}{5}$.
 X $\dfrac{6}{AB} = \dfrac{3}{5}$, $AB = 10$, $DB = 4$.
 K Diện tích tỉ lệ với bình phương cạnh.
 
@@ -115,12 +115,12 @@ V Dạng cuối là hai tam giác úp vào nhau như cánh bướm.
 E Parallel lines make the two triangles similar. || Hai đường song song làm hai tam giác đồng dạng.
 ?sat 3 X
 Q Line segments $AD$ and $BC$ intersect at point $E$, and $AB$ is parallel to $CD$. If $AB = 8$, $CD = 12$, and $ED$ is 6 units longer than $AE$, what is the length of $AD$?
-- $12$ || Đây là $AE$.
-- $18$ || Đây là $ED$.
-- $24$ || Bạn nhân đôi $AE$, quên rằng $ED$ dài hơn 6 đơn vị.
+- $12$ || Đây là $AE$. || This is $AE$.
+- $18$ || Đây là $ED$. || This is $ED$.
+- $24$ || Bạn nhân đôi $AE$, quên rằng $ED$ dài hơn 6 đơn vị. || You doubled $AE$ and forgot that $ED$ is 6 units longer.
 + $30$
-X Tam giác $ABE$ đồng dạng với tam giác $DCE$: $\dfrac{AE}{ED} = \dfrac{AB}{CD} = \dfrac{8}{12} = \dfrac{2}{3}$.
-X $\dfrac{x}{x + 6} = \dfrac{2}{3}$, nên $x = 12$. $AD = 12 + 18 = 30$.
+X Tam giác $ABE$ đồng dạng với tam giác $DCE$: $\dfrac{AE}{ED} = \dfrac{AB}{CD} = \dfrac{8}{12} = \dfrac{2}{3}$. || Triangle $ABE$ is similar to triangle $DCE$: $\dfrac{AE}{ED} = \dfrac{AB}{CD} = \dfrac{8}{12} = \dfrac{2}{3}$.
+X $\dfrac{x}{x + 6} = \dfrac{2}{3}$, nên $x = 12$. $AD = 12 + 18 = 30$. || $\dfrac{x}{x + 6} = \dfrac{2}{3}$, so $x = 12$ and $AD = 12 + 18 = 30$.
 K A đi với D, B đi với C, vì chúng đối nhau qua E.
 
 G x=-1..13 y=-1.5..11.5 plain h=300 alt=Hai_tam_giác_đối_đỉnh_tại_E
@@ -143,6 +143,46 @@ M $AE = 12,\quad ED = 18$
 > ch A B C x
 > ch D g
 V A D là cả đoạn, nên cộng lại bằng ba mươi.
+
+## Half of everything
+G x=-1..11 y=-1.5..8 plain k=30 alt=Hai_đường_phân_giác_cắt_nhau_tại_I
+poly !t k bold | 0,0 10,0 6,7
+tx !A k mid | 6,7 | A | 0,-8
+tx !B k | 0,0 | B | -16,12
+tx !C k | 10,0 | C | 8,12
+ln b b | 0,0 5.58,2.57
+ln c g | 10,0 5.58,2.57
+pt i r | 5.58,2.57 | I | 4,-10
+
+V Câu này không cho góc B, cũng không cho góc C. Mà vẫn tính được.
+> show b
+> show c
+> show i
+V Hai đường phân giác của góc B và góc C cắt nhau ở I.
+M $B + C = 180 - A$
+M[a] $\dfrac{B}{2} + \dfrac{C}{2} = \dfrac{180 - A}{2}$
+> hl a y
+E You do not need each angle. You need the sum. || Không cần từng góc, chỉ cần tổng.
+?sat 4 X
+Q In triangle $ABC$, the measure of angle $A$ is $50^\circ$. The bisector of angle $B$ and the bisector of angle $C$ intersect at point $I$. What is the measure, in degrees, of angle $BIC$?
+- $65$ || Đây là $\dfrac{B}{2} + \dfrac{C}{2}$. Còn phải lấy 180 trừ đi. || This is $\dfrac{B}{2} + \dfrac{C}{2}$. Subtract it from 180.
+- $130$ || Đây là $B + C$. || This is $B + C$.
+- $100$ || Bạn nhân đôi góc $A$. Quy tắc đó dành cho góc ở tâm của đường tròn. || You doubled angle $A$. That rule is for central angles in a circle.
++ $115$
+X $B + C = 180 - 50 = 130$, nên hai nửa góc cộng lại là 65. || $B + C = 180 - 50 = 130$, so the two half angles add up to 65.
+X Trong tam giác $BIC$: $180 - 65 = 115$. || In triangle $BIC$: $180 - 65 = 115$.
+K Tìm B cộng C, rồi chia đôi.
+
+M $B + C = 180 - 50 = 130$
+> ch B y
+V Đây là cả hai góc. Phân giác thì chia đôi.
+M $130 \div 2 = 65$
+> ch A y
+V Vẫn chưa xong. Sáu mươi lăm là hai góc nhỏ của tam giác B I C, còn đề hỏi góc thứ ba.
+M $180 - 65 = 115$
+> ch A B C x
+> ch D g
+E One hundred fifteen degrees. || 115 độ.
 
 ## Recap in English
 N **1.** Outside angle = two far angles.

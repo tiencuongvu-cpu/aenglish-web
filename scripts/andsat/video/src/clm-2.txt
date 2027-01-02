@@ -12,18 +12,18 @@ chọn người **ngẫu nhiên** | đúng cho cả nhóm lớn
 chia nhóm **ngẫu nhiên** | được nói "gây ra"
 V Chữ random xuất hiện ở hai chỗ khác nhau, mà ý nghĩa thì khác hẳn.
 E Random selection tells you who. Random assignment tells you why. || Chọn ngẫu nhiên cho biết áp dụng cho ai. Chia nhóm ngẫu nhiên cho biết vì sao.
-? Hỏi 500 người được chọn ngẫu nhiên về giấc ngủ và cà phê. Được kết luận gì?
-- Cà phê làm mất ngủ. || Không ai được chia nhóm, nên chưa nói được nguyên nhân.
-+ Hai thứ có liên hệ với nhau trong cả nhóm lớn. || Đúng: chọn ngẫu nhiên nên suy ra được cho nhóm lớn, nhưng chỉ là liên hệ.
+? You ask 500 randomly chosen people about sleep and coffee. What can you conclude?
+- Coffee causes poor sleep. || Không ai được chia nhóm, nên chưa nói được nguyên nhân. || No one was assigned to a group, so we cannot claim a cause.
++ The two are associated in the larger group. || Đúng: chọn ngẫu nhiên nên suy ra được cho nhóm lớn, nhưng chỉ là liên hệ. || Correct: random selection lets us speak for the larger group, but only about an association.
 
 ?sat 1 X
 Q A researcher selected 400 runners at random from all registered runners in a city and asked each runner which type of shoe they wear and how often they had been injured in the past year. Runners who wore cushioned shoes reported fewer injuries than runners who wore flat shoes. Which conclusion is best supported by the study?
-- Cushioned shoes prevent injuries among registered runners in the city. || "Prevent" là nguyên nhân. Người chạy tự chọn giày, không được chia nhóm.
-- Cushioned shoes prevent injuries among runners in all cities. || Sai cả hai: nói nguyên nhân, lại mở rộng ra mọi thành phố.
+- Cushioned shoes prevent injuries among registered runners in the city. || "Prevent" là nguyên nhân. Người chạy tự chọn giày, không được chia nhóm. || "Prevent" claims a cause. The runners chose their own shoes and were not assigned to groups.
+- Cushioned shoes prevent injuries among runners in all cities. || Sai cả hai: nói nguyên nhân, lại mở rộng ra mọi thành phố. || Two mistakes: it claims a cause, and it covers every city.
 + Among registered runners in the city, wearing cushioned shoes is associated with fewer reported injuries.
-- No conclusion can be drawn about registered runners in the city, because only 400 of them were asked. || Mẫu ngẫu nhiên 400 người đủ để suy ra cho nhóm mà mẫu được chọn.
-X Chọn ngẫu nhiên từ người chạy có đăng ký trong thành phố, nên kết luận áp dụng cho nhóm đó.
-X Không chia nhóm ngẫu nhiên, nên chỉ được nói "associated with", không được nói "prevent".
+- No conclusion can be drawn about registered runners in the city, because only 400 of them were asked. || Mẫu ngẫu nhiên 400 người đủ để suy ra cho nhóm mà mẫu được chọn. || A random sample of 400 is enough to speak for the group it came from.
+X Chọn ngẫu nhiên từ người chạy có đăng ký trong thành phố, nên kết luận áp dụng cho nhóm đó. || The sample was chosen at random from registered runners in the city, so the conclusion applies to that group.
+X Không chia nhóm ngẫu nhiên, nên chỉ được nói "associated with", không được nói "prevent". || There were no randomly assigned groups, so we may say "associated with" but not "prevent."
 K Hỏi lần lượt: chọn ngẫu nhiên? chia nhóm ngẫu nhiên?
 
 E Were the runners selected at random? Yes. || Người chạy được chọn ngẫu nhiên không? Có.
@@ -42,11 +42,11 @@ N Goal: show that the fertilizer **causes** taller corn
 E The word cause tells you what is missing. || Chữ "cause" cho biết nghiên cứu còn thiếu gì.
 ?sat 2 X
 Q An agricultural scientist gave a new fertilizer to 40 farmers. Each farmer chose which fields would receive the fertilizer. At the end of the season, the corn in the treated fields was taller than the corn in the untreated fields. Which change to the study would best allow the scientist to conclude that the fertilizer caused the difference in height?
-- Giving the fertilizer to 400 farmers instead of 40 || Nhiều nông dân hơn không sửa được việc họ tự chọn ruộng tốt để bón.
-- Selecting the 40 farmers at random from all farmers in the country || Cách này cho phép suy ra cho cả nước, nhưng chưa nói được nguyên nhân.
-- Measuring the corn twice at the end of the season || Đo kỹ hơn không thay đổi việc ruộng nào được bón.
+- Giving the fertilizer to 400 farmers instead of 40 || Nhiều nông dân hơn không sửa được việc họ tự chọn ruộng tốt để bón. || More farmers do not fix the problem that they chose which fields to treat.
+- Selecting the 40 farmers at random from all farmers in the country || Cách này cho phép suy ra cho cả nước, nhưng chưa nói được nguyên nhân. || This would allow a conclusion about the whole country, but still not about cause.
+- Measuring the corn twice at the end of the season || Đo kỹ hơn không thay đổi việc ruộng nào được bón. || Better measuring does not change which fields were treated.
 + Assigning the fertilizer to fields at random on each farm
-X Nông dân có thể đã bón cho những ruộng vốn đã tốt. Muốn nói phân bón gây ra khác biệt thì phải chia ruộng ngẫu nhiên.
+X Nông dân có thể đã bón cho những ruộng vốn đã tốt. Muốn nói phân bón gây ra khác biệt thì phải chia ruộng ngẫu nhiên. || Farmers may have treated fields that were already good. To show that the fertilizer made the difference, the fields must be assigned at random.
 K Muốn nói "gây ra" thì cần chia nhóm ngẫu nhiên.
 
 V Lỗi ở đâu? Nông dân được tự chọn ruộng. Họ có thể đã chọn sẵn ruộng tốt nhất.
@@ -57,6 +57,31 @@ V Đáp án B là bẫy lớn nhất, vì nó cũng có chữ random. Nhưng đ�
 > ch D g
 E Choice D decides by chance which fields are treated. || Đáp án D để may rủi quyết định ruộng nào được bón.
 C Thấy chữ **random**, hỏi ngay: **chọn** ngẫu nhiên hay **chia nhóm** ngẫu nhiên?
+
+## Another reason is hiding
+V Kiểu thứ ba: đề cho kết quả rồi hỏi điều gì có thể giải thích nó theo cách khác.
+N[a] tea drinkers → fewer colds
+N[b] tea drinkers → **also** sleep more?
+V Bạn thấy chưa? Có thể không phải nhờ trà, mà nhờ ngủ nhiều.
+> hl b y
+E A hidden factor must be linked to both sides. || Yếu tố ẩn phải dính tới cả hai phía.
+?sat 3 X
+Q In a random sample of 500 adults in a city, those who owned a dog walked more steps per day, on average, than those who did not. No one was assigned a dog. Which finding, if true, would offer another explanation for the difference in steps?
+- Some adults who did not own a dog walked more than some adults who did. || Trung bình cao hơn không có nghĩa là ai cũng cao hơn. Đây không phải lời giải thích. || A higher average does not mean that everyone walks more. This explains nothing.
+- The sample included adults from every neighborhood in the city. || Điều này làm mẫu đáng tin hơn, không giải thích sự khác biệt. || This makes the sample more trustworthy but does not explain the difference.
++ Adults in the city who live near parks are both more likely to own a dog and more likely to walk often.
+- Adults who owned two dogs walked about as much as adults who owned one. || Chỉ so sánh trong nhóm có chó, không giải thích khác biệt giữa hai nhóm. || This compares dog owners with one another, not owners with nonowners.
+X Yếu tố ẩn phải dính tới cả hai: có chó và đi bộ nhiều. Sống gần công viên dính tới cả hai, nên nó có thể là lý do thật. || A hidden factor must be linked both to owning a dog and to walking more. Living near a park is linked to both, so it could be the real reason.
+K Tìm đáp án dính tới cả hai: nuôi chó, và đi bộ nhiều.
+
+V Hai phía ở đây là gì? Owning a dog, và walking more.
+E Which choice touches both sides? || Đáp án nào chạm cả hai phía?
+> ch A B x
+V Đáp án A nói về vài người lẻ. B nói về cách lấy mẫu.
+> ch D x
+V Đáp án D chỉ ở trong nhóm có chó.
+> ch C g
+V Đáp án C chạm cả hai. Ở gần công viên thì dễ nuôi chó, mà cũng dễ đi bộ. Vậy chưa chắc con chó là nguyên nhân.
 
 ## Recap in English
 N **1.** Random selection: who.

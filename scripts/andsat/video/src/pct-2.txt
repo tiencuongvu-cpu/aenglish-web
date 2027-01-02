@@ -12,12 +12,12 @@ M $150\%$ **greater than** $y = 2.5y$
 E Of means multiply. Greater than means add to the whole first. || "Of" là nhân. "Greater than" là cộng thêm vào cả phần gốc.
 ?sat 1 X
 Q The positive number $x$ is 150% greater than the number $y$, and $y$ is 40% less than the number $z$. The number $x$ is what percent of $z$?
-- $60\%$ || Bạn lấy $1.5 \times 0.4$: sai cả hai hệ số.
-- $90\%$ || Bạn hiểu "150% greater than" là $1.5y$.
-- $100\%$ || Bạn lấy 40% của $z$ thay vì $z$ giảm 40%.
+- $60\%$ || Bạn lấy $1.5 \times 0.4$: sai cả hai hệ số. || You found $1.5 \times 0.4$. Both multipliers are wrong.
+- $90\%$ || Bạn hiểu "150% greater than" là $1.5y$. || You read "150% greater than" as $1.5y$.
+- $100\%$ || Bạn lấy 40% của $z$ thay vì $z$ giảm 40%. || You used 40% of $z$ instead of $z$ decreased by 40%.
 + $150\%$
-X $x = y + 1.5y = 2.5y$ và $y = z - 0.4z = 0.6z$.
-X $x = 2.5 \times 0.6z = 1.5z$, tức là 150% của $z$.
+X $x = y + 1.5y = 2.5y$ và $y = z - 0.4z = 0.6z$. || $x = y + 1.5y = 2.5y$ and $y = z - 0.4z = 0.6z$.
+X $x = 2.5 \times 0.6z = 1.5z$, tức là 150% của $z$. || $x = 2.5 \times 0.6z = 1.5z$, which is 150% of $z$.
 K Viết từng câu thành một phép nhân rồi mới ghép.
 
 M $x = 2.5y$
@@ -36,12 +36,12 @@ V Dạng hai: giá tăng rồi giảm đúng bằng ngần ấy percent. Có qua
 E No. The second percent is taken from a bigger number. || Không. Phần trăm thứ hai tính trên một số lớn hơn.
 ?sat 2 X
 Q The price of a bicycle was increased by $p\%$ and then the new price was decreased by $p\%$. The final price was 4% less than the original price. What is the value of $p$?
-- $2$ || Bạn chia đôi 4%. Hai lần thay đổi không cộng trừ như vậy.
-- $4$ || Với $p = 4$, giá cuối chỉ giảm $0.16\%$.
+- $2$ || Bạn chia đôi 4%. Hai lần thay đổi không cộng trừ như vậy. || You cut 4% in half. The two changes do not combine that way.
+- $4$ || Với $p = 4$, giá cuối chỉ giảm $0.16\%$. || With $p = 4$, the final price is only $0.16\%$ lower.
 + $20$
-- $40$ || Với $p = 40$, giá cuối là $1.4 \times 0.6 = 0.84$, tức là giảm 16%.
-X Đặt $r = \dfrac{p}{100}$: $(1 + r)(1 - r) = 1 - r^2 = 0.96$.
-X $r^2 = 0.04$, $r = 0.2$, nên $p = 20$.
+- $40$ || Với $p = 40$, giá cuối là $1.4 \times 0.6 = 0.84$, tức là giảm 16%. || With $p = 40$, the final price is $1.4 \times 0.6 = 0.84$ of the original, 16% lower.
+X Đặt $r = \dfrac{p}{100}$: $(1 + r)(1 - r) = 1 - r^2 = 0.96$. || Let $r = \dfrac{p}{100}$: $(1 + r)(1 - r) = 1 - r^2 = 0.96$.
+X $r^2 = 0.04$, $r = 0.2$, nên $p = 20$. || $r^2 = 0.04$ and $r = 0.2$, so $p = 20$.
 K Cho giá gốc là 100 rồi thử đáp án cũng ra ngay.
 
 M $(1 + r)(1 - r) = 0.96$
@@ -62,12 +62,12 @@ V Dạng cuối cho toàn percent, không có con số thật nào.
 E Pretend there are one hundred people. || Cứ cho là có 100 người.
 ?sat 3 X
 Q At a company, 60% of the employees work in sales. Of the employees in sales, 40% work remotely. Of the employees who are not in sales, 20% work remotely. What percent of the employees who work remotely are in sales?
-- $24\%$ || Đây là phần trăm trên toàn công ty, không phải trên nhóm làm từ xa.
-- $32\%$ || Đây là phần trăm nhân viên làm từ xa trên toàn công ty.
-- $40\%$ || Đây là phần trăm làm từ xa trong nhóm sales. Đề hỏi chiều ngược lại.
+- $24\%$ || Đây là phần trăm trên toàn công ty, không phải trên nhóm làm từ xa. || This is the percent of the whole company, not of the remote group.
+- $32\%$ || Đây là phần trăm nhân viên làm từ xa trên toàn công ty. || This is the percent of the whole company that works remotely.
+- $40\%$ || Đây là phần trăm làm từ xa trong nhóm sales. Đề hỏi chiều ngược lại. || This is the percent of the sales group that works remotely. The question asks the reverse.
 + $75\%$
-X Cho 100 người: 60 sales, 40 không sales. Làm từ xa: $24 + 8 = 32$ người.
-X Trong 32 người đó có 24 người sales: $\dfrac{24}{32} = 75\%$.
+X Cho 100 người: 60 sales, 40 không sales. Làm từ xa: $24 + 8 = 32$ người. || Use 100 people: 60 in sales and 40 not. Working remotely: $24 + 8 = 32$ people.
+X Trong 32 người đó có 24 người sales: $\dfrac{24}{32} = 75\%$. || Of those 32 people, 24 are in sales: $\dfrac{24}{32} = 75\%$.
 K Mẫu số nằm sau chữ "of": of the employees who work remotely.
 
 V Sales có sáu mươi người, bốn mươi percent của họ là hai mươi bốn. Nhóm còn lại có tám người.
@@ -84,6 +84,31 @@ M $\dfrac{24}{32} = 75\%$
 > ch D g
 V Hai mươi bốn trên ba mươi hai là bảy mươi lăm percent. Mẫu không phải một trăm nữa đâu.
 C Cụm đứng sau chữ **of** chính là **mẫu số**.
+
+## Mix the percents
+M part $=$ rate $\times$ whole
+V Dạng cuối: trộn hai nhóm có tỉ lệ khác nhau, và hỏi ngược lại kích thước của nhóm.
+E Percents cannot be added. Parts can. || Không cộng phần trăm được, nhưng cộng phần thì được.
+V Viết từng phần bằng số thật, rồi cộng các phần.
+?sat 4 X
+Q In school $A$, 30% of the students play an instrument. In school $B$, 45% of the students play an instrument. In the two schools together, 36% of the students play an instrument. If school $A$ has 240 students, how many students does school $B$ have?
+- $360$ || Bạn đảo ngược tỉ lệ. Tỉ lệ chung 36% gần 30% hơn, nên trường A phải đông hơn. || You reversed the ratio. The overall rate, 36%, is closer to 30%, so school A must be larger.
+- $240$ || Nếu hai trường bằng nhau thì tỉ lệ chung là 37.5%. || Schools of equal size would give 37.5% overall.
+- $400$ || Đây là tổng số học sinh của cả hai trường. || This is the number of students in both schools together.
++ $160$
+X Gọi $b$ là số học sinh trường B: $0.30(240) + 0.45b = 0.36(240 + b)$. || Let $b$ be the number of students in school B: $0.30(240) + 0.45b = 0.36(240 + b)$.
+X $72 + 0.45b = 86.4 + 0.36b$, nên $0.09b = 14.4$ và $b = 160$. || $72 + 0.45b = 86.4 + 0.36b$, so $0.09b = 14.4$ and $b = 160$.
+K Viết số học sinh chơi nhạc cụ theo hai cách.
+
+V Số bạn chơi nhạc của A cộng của B, bằng ba mươi sáu phần trăm của tất cả.
+M $0.30(240) + 0.45b = 0.36(240 + b)$
+M $72 + 0.45b = 86.4 + 0.36b$
+M $0.09b = 14.4$
+E So b is one hundred sixty. || b = 160.
+> ch A x
+V Có cách nhẩm để bắt A. Ba mươi sáu gần ba mươi hơn bốn mươi lăm, nên trường A phải đông hơn. Vậy B dưới hai trăm bốn mươi.
+> ch B C x
+> ch D g
 
 ## Recap in English
 N **1.** Greater than: add the whole.

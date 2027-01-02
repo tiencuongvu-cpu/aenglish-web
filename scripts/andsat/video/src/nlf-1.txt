@@ -1,7 +1,7 @@
 @id nlf-1
 @sk NLF
 @sec M
-@lv 1600
+@lv 1400
 @t Nonlinear functions: đỉnh, chu kỳ và hệ số nhân
 @d Hàm mũ đổi đơn vị thời gian và parabol dựng từ tính đối xứng.
 
@@ -10,21 +10,21 @@ M $P(t) = 800 \,(1.5)^{t/6}$
 V Exponential function có ba con số, mỗi số một việc.
 E Eight hundred is the start. One point five is the multiplier. || 800 là giá trị ban đầu, 1.5 là hệ số nhân.
 V Exponent cho biết bao lâu thì nhân một lần. t chia sáu nghĩa là cứ sáu đơn vị thời gian thì nhân một lần.
-? Nếu $t$ tính bằng giờ, $P$ thay đổi thế nào?
-- Tăng 1.5% mỗi 6 giờ || Nhân với 1.5 là tăng 50%, không phải 1.5%.
-+ Tăng 50% mỗi 6 giờ || Đúng: $1.5 = 1 + 0.5$.
-- Tăng 50% mỗi giờ || Số mũ là $t/6$, nên phải 6 giờ mới nhân một lần.
+? If $t$ is in hours, how does $P$ change?
+- It increases by 1.5% every 6 hours. || Nhân với 1.5 là tăng 50%, không phải 1.5%. || Multiplying by 1.5 is an increase of 50%, not 1.5%.
++ It increases by 50% every 6 hours. || Đúng: $1.5 = 1 + 0.5$. || Correct: $1.5 = 1 + 0.5$.
+- It increases by 50% every hour. || Số mũ là $t/6$, nên phải 6 giờ mới nhân một lần. || The exponent is $t/6$, so it multiplies only once every 6 hours.
 
 R The exponent counts how many times you multiply. || Số mũ đếm số lần nhân.
 V Cứ đọc exponent là số lần nhân, thì câu đổi unit sẽ rất dễ.
 ?sat 1 H
 Q A culture starts with 800 bacteria, and the number of bacteria increases by 50% every 6 hours. Which function gives the number of bacteria $d$ days after the culture starts?
-- $B(d) = 800(1.5)^{\frac{d}{6}}$ || Số mũ này đúng nếu $d$ tính bằng giờ. Ở đây $d$ là ngày.
-- $B(d) = 800(1.5)^{6d}$ || Một ngày có 4 lần 6 giờ, không phải 6 lần.
-- $B(d) = 800(0.5)^{4d}$ || Nhân với 0.5 là giảm một nửa.
+- $B(d) = 800(1.5)^{\frac{d}{6}}$ || Số mũ này đúng nếu $d$ tính bằng giờ. Ở đây $d$ là ngày. || This exponent works if $d$ is in hours. Here $d$ is in days.
+- $B(d) = 800(1.5)^{6d}$ || Một ngày có 4 lần 6 giờ, không phải 6 lần. || One day has 4 periods of 6 hours, not 6.
+- $B(d) = 800(0.5)^{4d}$ || Nhân với 0.5 là giảm một nửa. || Multiplying by 0.5 cuts the number in half.
 + $B(d) = 800(1.5)^{4d}$
-X Tăng 50% là nhân với $1.5$.
-X Một ngày có $24 \div 6 = 4$ lần nhân, nên sau $d$ ngày có $4d$ lần nhân.
+X Tăng 50% là nhân với $1.5$. || An increase of 50% means multiplying by $1.5$.
+X Một ngày có $24 \div 6 = 4$ lần nhân, nên sau $d$ ngày có $4d$ lần nhân. || One day has $24 \div 6 = 4$ multiplications, so $d$ days have $4d$.
 K Hỏi: sau đúng 1 ngày thì đã nhân mấy lần? Thử $d = 1$ vào từng đáp án.
 
 E After one day, how many times do we multiply? || Sau một ngày, ta nhân mấy lần?
@@ -54,12 +54,12 @@ V Axis là x bằng ba, và vertex nằm trên axis đó.
 R Same output, so the vertex is halfway between. || Cùng giá trị thì đỉnh nằm chính giữa.
 ?sat 2 X
 Q The quadratic function $f$ has a minimum value of $-20$. If $f(-2) = 30$ and $f(8) = 30$, what is the value of $f(0)$?
-- $3$ || Đây là hoành độ của đỉnh.
+- $3$ || Đây là hoành độ của đỉnh. || This is the x-coordinate of the vertex.
 + $-2$
-- $18$ || Đây là $2(0-3)^2$, bạn quên trừ 20.
-- $-20$ || Đây là giá trị nhỏ nhất, đạt tại $x = 3$, không phải tại $x = 0$.
-X Đỉnh nằm giữa $-2$ và $8$: $x = 3$. Vậy $f(x) = a(x - 3)^2 - 20$.
-X $f(8) = 25a - 20 = 30$, nên $a = 2$.
+- $18$ || Đây là $2(0-3)^2$, bạn quên trừ 20. || This is $2(0-3)^2$ without subtracting 20.
+- $-20$ || Đây là giá trị nhỏ nhất, đạt tại $x = 3$, không phải tại $x = 0$. || This is the minimum value, at $x = 3$, not at $x = 0$.
+X Đỉnh nằm giữa $-2$ và $8$: $x = 3$. Vậy $f(x) = a(x - 3)^2 - 20$. || The vertex is halfway between $-2$ and $8$: $x = 3$. So $f(x) = a(x - 3)^2 - 20$.
+X $f(8) = 25a - 20 = 30$, nên $a = 2$. || $f(8) = 25a - 20 = 30$, so $a = 2$.
 X $f(0) = 2(9) - 20 = -2$.
 K Có đỉnh rồi thì viết dạng $a(x - h)^2 + k$. Chỉ còn thiếu $a$.
 D Nhập ba điểm $(-2, 30)$, $(3, -20)$, $(8, 30)$ rồi hồi quy bậc hai.

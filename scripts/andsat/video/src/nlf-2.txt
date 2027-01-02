@@ -13,12 +13,12 @@ E Let the clues choose the form. || Để manh mối chọn dạng cho bạn.
 V Nếu đề cho zeros, bạn viết factored form. Nếu đề cho vertex, bạn viết vertex form. Còn chữ a thì tìm sau cùng.
 ?sat 1 X
 Q The quadratic function $f$ has zeros $-3$ and $9$, and its maximum value is $18$. What is the value of $f(5)$?
-- $32$ || Bạn lấy $a = -1$. Giá trị $a$ phải tính từ giá trị lớn nhất.
-- $-16$ || Sai dấu của $a$. Hàm có giá trị lớn nhất thì $a$ âm.
+- $32$ || Bạn lấy $a = -1$. Giá trị $a$ phải tính từ giá trị lớn nhất. || You used $a = -1$. Find $a$ from the maximum value.
+- $-16$ || Sai dấu của $a$. Hàm có giá trị lớn nhất thì $a$ âm. || The sign of $a$ is wrong. A function with a maximum has a negative $a$.
 + $16$
-- $18$ || Đây là giá trị lớn nhất, đạt tại $x = 3$, không phải tại $x = 5$.
-X Đỉnh nằm giữa hai nghiệm: $x = \dfrac{-3 + 9}{2} = 3$.
-X $f(3) = a(6)(-6) = -36a = 18$, nên $a = -\dfrac{1}{2}$.
+- $18$ || Đây là giá trị lớn nhất, đạt tại $x = 3$, không phải tại $x = 5$. || This is the maximum value, at $x = 3$, not at $x = 5$.
+X Đỉnh nằm giữa hai nghiệm: $x = \dfrac{-3 + 9}{2} = 3$. || The vertex is halfway between the zeros: $x = \dfrac{-3 + 9}{2} = 3$.
+X $f(3) = a(6)(-6) = -36a = 18$, nên $a = -\dfrac{1}{2}$. || $f(3) = a(6)(-6) = -36a = 18$, so $a = -\dfrac{1}{2}$.
 X $f(5) = -\dfrac{1}{2}(8)(-4) = 16$.
 K Hai nghiệm cho hoành độ đỉnh, giá trị lớn nhất cho $a$.
 
@@ -41,12 +41,12 @@ V Dạng hai: exponential, mà đề hỏi percent change trong một khoảng t
 E Every four years, multiply by zero point six four. || Cứ 4 năm thì nhân với 0,64.
 ?sat 2 X
 Q The function $P(t) = 12000(0.64)^{\frac{t}{4}}$ models the population of a town $t$ years after 2010. According to the model, by what percent does the population decrease every 2 years?
-- $18\%$ || Bạn chia đôi 36%. Phần trăm của hàm mũ không chia đều theo thời gian.
+- $18\%$ || Bạn chia đôi 36%. Phần trăm của hàm mũ không chia đều theo thời gian. || You cut 36% in half. Exponential change does not split evenly over time.
 + $20\%$
-- $36\%$ || Đây là mức giảm sau 4 năm.
-- $80\%$ || Đây là phần còn lại sau 2 năm, không phải phần giảm.
-X Sau 2 năm, số mũ tăng thêm $\dfrac{2}{4} = \dfrac{1}{2}$.
-X Hệ số nhân: $(0.64)^{1/2} = 0.8$, tức là còn 80%, giảm 20%.
+- $36\%$ || Đây là mức giảm sau 4 năm. || This is the decrease after 4 years.
+- $80\%$ || Đây là phần còn lại sau 2 năm, không phải phần giảm. || This is what is left after 2 years, not the decrease.
+X Sau 2 năm, số mũ tăng thêm $\dfrac{2}{4} = \dfrac{1}{2}$. || In 2 years, the exponent grows by $\dfrac{2}{4} = \dfrac{1}{2}$.
+X Hệ số nhân: $(0.64)^{1/2} = 0.8$, tức là còn 80%, giảm 20%. || The multiplier is $(0.64)^{1/2} = 0.8$: 80% is left, a decrease of 20%.
 K Tìm hệ số nhân của khoảng thời gian mới, rồi mới đổi ra phần trăm.
 D Tính $P(2) \div P(0)$.
 
@@ -67,10 +67,10 @@ M $g(x) = f(x + 3) \;\Rightarrow\; g(0) = f(3)$
 ?sat 3 X
 Q The function $f$ is defined by $f(x) = 5b^x$, where $b$ is a positive constant. The function $g$ is defined by $g(x) = f(x + 3)$, and the graph of $y = g(x)$ in the xy-plane has a y-intercept of $(0, 40)$. What is the value of $f(5)$?
 + $160$
-- $80$ || Đây là $f(4)$.
-- $320$ || Đây là $f(6)$.
-- $1280$ || Đây là $g(5)$, tức là $f(8)$. Đề hỏi $f(5)$.
-X $g(0) = f(3) = 5b^3 = 40$, nên $b^3 = 8$ và $b = 2$.
+- $80$ || Đây là $f(4)$. || This is $f(4)$.
+- $320$ || Đây là $f(6)$. || This is $f(6)$.
+- $1280$ || Đây là $g(5)$, tức là $f(8)$. Đề hỏi $f(5)$. || This is $g(5)$, or $f(8)$. The question asks for $f(5)$.
+X $g(0) = f(3) = 5b^3 = 40$, nên $b^3 = 8$ và $b = 2$. || $g(0) = f(3) = 5b^3 = 40$, so $b^3 = 8$ and $b = 2$.
 X $f(5) = 5 \cdot 2^5 = 160$.
 K Dịch mọi thông tin về $g$ thành thông tin về $f$ trước.
 
@@ -84,6 +84,34 @@ E Now go back to f, not g. || Giờ quay lại f, không phải g.
 > ch A g
 V Đáp án D là g của năm. Bạn nào tính đúng hết mà đọc vội sẽ mất điểm ở đây.
 R Translate everything about g into f first. || Đổi mọi thông tin về g sang f trước.
+
+## Add the letters without finding them
+M $f(x) = ax^2 + bx + c$
+V Đề hay hỏi a cộng b cộng c. Bạn không cần tìm từng chữ một.
+M[a] $f(1) = a + b + c$
+> hl a y
+E Put in one, and the letters add themselves. || Thay x = 1 là các chữ tự cộng lại.
+V Tương tự, f của âm một bằng a trừ b cộng c. Hai cái này nhớ luôn nhé.
+?sat 4 X
+Q The function $f$ is defined by $f(x) = ax^2 + bx + c$, where $a$, $b$, and $c$ are constants. The graph of $y = f(x)$ in the $xy$-plane is a parabola with vertex $(4, -9)$ that intersects the $x$-axis at two points. Which of the following could be the value of $a + b + c$?
+- $-14$ || $f(1)$ phải lớn hơn $-9$, vì $-9$ là giá trị nhỏ nhất. || $f(1)$ must be greater than $-9$, the minimum value.
+- $-12$ || Nhỏ hơn giá trị nhỏ nhất của hàm số. || This is less than the minimum of the function.
++ $-5$
+- $-9$ || Giá trị $-9$ chỉ đạt được tại $x = 4$, không phải tại $x = 1$. || The value $-9$ occurs only at $x = 4$, not at $x = 1$.
+X Đỉnh nằm dưới trục $x$ mà đồ thị cắt trục $x$ hai lần, nên parabol mở lên và $-9$ là giá trị nhỏ nhất. || The vertex is below the $x$-axis and the graph crosses the axis twice, so it opens upward and $-9$ is the minimum.
+X $a + b + c = f(1) > -9$. Chỉ $-5$ thỏa. || $a + b + c = f(1) > -9$. Only $-5$ works.
+K a cộng b cộng c chính là f của mấy?
+
+V Vertex ở âm chín, tức là nằm dưới trục x. Mà đồ thị lại cắt trục x hai lần, vậy nó phải mở lên.
+E So negative nine is the lowest value. || Vậy -9 là giá trị thấp nhất.
+M $a + b + c = f(1) > -9$
+> ch A B x
+V Đáp án A với B thấp hơn cả đáy, không thể được.
+> ch D y
+V Còn D thì bằng đúng âm chín. Nhưng giá trị đó chỉ có ở x bằng bốn, đâu phải ở x bằng một.
+> ch D x
+> ch C g
+V Không biết a, không biết b, không biết c, mà vẫn trả lời được. Gặp chữ could be thì bạn thường làm kiểu này.
 
 ## Recap in English
 N **1.** Let the clues choose the form.

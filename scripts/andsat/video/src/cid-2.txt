@@ -14,11 +14,11 @@ E The right answer is exactly as big as the text. || Đáp án đúng vừa khí
 ?sat 1 X
 P {a:When geologist Hana Brandl mapped the dunes of the Verran coast, she expected the tallest ones to stand where the wind is strongest.} {b:Instead, they stood behind beaches where the wind is moderate but the sand is unusually dry.} {c:Strong wind, she found, moves damp sand poorly, while moderate wind moves dry sand with ease.}
 Q Which choice best states the main idea of the text?
-- Brandl found that the tallest dunes on the Verran coast stand behind beaches with moderate wind. || Đúng nhưng quá hẹp: thiếu lý do, là cát khô.
-- Moderate wind builds taller dunes than strong wind does on coasts around the world. || Quá rộng. Nghiên cứu chỉ nói về bờ biển Verran.
+- Brandl found that the tallest dunes on the Verran coast stand behind beaches with moderate wind. || Đúng nhưng quá hẹp: thiếu lý do, là cát khô. || True but too narrow: the reason, dry sand, is missing.
+- Moderate wind builds taller dunes than strong wind does on coasts around the world. || Quá rộng. Nghiên cứu chỉ nói về bờ biển Verran. || Too broad. The study covers only the Verran coast.
 + On the Verran coast, the dryness of the sand appears to affect the height of dunes more than the strength of the wind does.
-- Wind plays no role in the formation of the dunes of the Verran coast. || Quá mạnh. Gió vừa phải vẫn đưa cát khô đi.
-X Dự đoán là gió mạnh tạo cồn cao. Kết quả: cồn cao ở nơi cát khô. Lý do: gió mạnh khó đẩy cát ẩm. Vậy độ khô quan trọng hơn sức gió, ở Verran.
+- Wind plays no role in the formation of the dunes of the Verran coast. || Quá mạnh. Gió vừa phải vẫn đưa cát khô đi. || Too strong. Moderate wind still moves the dry sand.
+X Dự đoán là gió mạnh tạo cồn cao. Kết quả: cồn cao ở nơi cát khô. Lý do: gió mạnh khó đẩy cát ẩm. Vậy độ khô quan trọng hơn sức gió, ở Verran. || Brandl expected strong wind to build tall dunes, but the tall dunes stand where the sand is dry. So on this coast dryness matters more than the strength of the wind.
 K Ý chính phải chứa được cả câu cuối.
 
 > hl a b
@@ -41,11 +41,11 @@ E In fiction, compare what people say with what they do. || Trong truyện, hãy
 ?sat 2 X
 P Mr. Abel had wound the station clock every Sunday for thirty years, {a:and on the first Sunday after the station closed, he walked there and wound it again.} No train would be late by it now. {b:When his daughter asked where he had been, he said that he had gone to look for his gloves.} {c:They had been in his coat pocket all morning, and he had known it.}
 Q According to the text, what is true about Mr. Abel?
-- He goes back to the station because he has lost his gloves. || Đó là lời ông nói. Găng tay vẫn ở trong túi và ông biết điều đó.
-- He believes that the station will soon open again. || Đoạn văn không nhắc tới hy vọng nào như vậy.
-- He has been asked to take care of the clock after the station closes. || Không ai yêu cầu ông. Ông tự đi.
+- He goes back to the station because he has lost his gloves. || Đó là lời ông nói. Găng tay vẫn ở trong túi và ông biết điều đó. || That is what he says. The gloves are in his pocket, and he knows it.
+- He believes that the station will soon open again. || Đoạn văn không nhắc tới hy vọng nào như vậy. || The text mentions no such hope.
+- He has been asked to take care of the clock after the station closes. || Không ai yêu cầu ông. Ông tự đi. || No one asked him. He goes on his own.
 + He gives his daughter a reason for his walk that is not the real one.
-X Ông nói đi tìm găng tay, nhưng găng tay ở trong túi và ông biết. Vậy lý do ông đưa ra không phải lý do thật.
+X Ông nói đi tìm găng tay, nhưng găng tay ở trong túi và ông biết. Vậy lý do ông đưa ra không phải lý do thật. || He says he is looking for his gloves, but they are in his pocket and he knows it. So the reason he gives is not his real reason.
 K Lời nói và sự thật lệch nhau ở câu cuối.
 
 > hl a b
@@ -60,6 +60,33 @@ E Nobody asks him to go, and nobody says the station will open again. || Không 
 > ch D g
 V Đáp án D không đoán xem ông buồn hay nhớ nghề. Nó chỉ nói đúng cái có trong đoạn.
 C Trong truyện, **cảm xúc** mình đoán ra có thể hợp lý, nhưng đáp án phải dựa vào **câu chữ**.
+
+## What does the speaker really feel?
+V Với thơ và truyện, main idea hay nằm ở chỗ tình cảm thay đổi.
+L start → feeling 1
+L turn → feeling 2
+E Find the line where the feeling changes. || Tìm dòng mà tình cảm đổi hướng.
+V Đáp án đúng phải chứa cả hai tình cảm, không chỉ cái đầu tiên.
+?sat 3 X
+P The following text is adapted from a short story written for this lesson. Nora has come to clear out her late aunt's shop. \n {a:Nora had meant to be quick. She had brought boxes, tape, and a list, and she had told her brother it would take one afternoon.} But {b:every drawer she opened seemed to have been packed for her: the blue buttons she used to sort by size, the ribbon she had once asked for and been refused. By four o'clock the boxes were still flat against the wall, and she had not looked at the list since noon.}
+Q Which choice best states the main idea of the text?
+- Nora is angry that her aunt once refused to give her a ribbon. || Một chi tiết nhỏ, và không có chữ nào nói Nora giận. || This is one small detail, and nothing says that Nora is angry.
+- Nora finds that her aunt's shop holds more goods than one person can pack. || Các thùng còn trống không phải vì quá nhiều đồ, mà vì Nora mải nhớ. || The boxes are empty because Nora is caught up in memories, not because there is too much to pack.
+- Nora is a careful planner who likes to finish her work on time. || Chỉ đúng với nửa đầu, trước chữ But. || This fits only the first half, before "But."
++ Nora plans to do a job efficiently but is slowed by the memories it brings back.
+X Trước "But": Nora muốn làm nhanh, có thùng, có danh sách. Sau "But": từng món đồ kéo Nora về quá khứ, và bốn giờ chiều vẫn chưa gói gì. Chỉ D có cả hai nửa. || Before "But," Nora means to be quick, with boxes and a list. After it, each object recalls the past, and by four nothing is packed. Only D covers both halves.
+K Đoạn văn có chữ But. Hai bên của nó là gì?
+
+> hl a y
+V Ở nửa đầu, Nora chuẩn bị đủ thứ, và định làm xong trong một buổi chiều.
+> hl b g
+V Nửa sau: nút áo, ruy băng, toàn đồ của tuổi thơ. Bốn giờ rồi mà thùng vẫn còn gấp phẳng.
+E The boxes are still flat. She has packed nothing. || Thùng vẫn phẳng: chưa gói được gì.
+> ch C x
+V Đáp án C dừng ở nửa đầu.
+> ch A B x
+V Đáp án B thì gán sai lý do. Không phải vì nhiều đồ quá.
+> ch D g
 
 ## Recap in English
 N **1.** Same size as the text.

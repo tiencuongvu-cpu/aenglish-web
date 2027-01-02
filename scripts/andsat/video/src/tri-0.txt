@@ -1,0 +1,95 @@
+@id tri-0
+@sk TRI
+@sec M
+@lv 1000
+@t Pythagoras và sine, cosine, tangent
+@d Gọi đúng tên ba cạnh, tìm cạnh còn thiếu và nhớ SOH-CAH-TOA.
+
+## The right triangle
+G x=-2..7 y=-1.5..5 plain k=38 alt=Tam_giác_vuông_3_4_5
+poly !t k bold | 0,0 4,0 4,3
+ln !q k | 3.6,0 3.6,0.4 4,0.4
+tx !a b mid | 2,0 | 4 | 0,22
+tx !b g | 4,1.5 | 3 | 10,5
+tx h r | 1.7,1.5 | 5 | -14,-10
+
+V Right triangle là tam giác vuông, có một góc chín mươi độ.
+E The longest side is the hypotenuse. It is across from the right angle. || Cạnh dài nhất là cạnh huyền, đối diện góc vuông.
+M $a^2 + b^2 = c^2$
+V Định lý Pythagoras: bình phương hai cạnh ngắn cộng lại bằng bình phương cạnh huyền.
+M $3^2 + 4^2 = 9 + 16 = 25$
+> show h
+M $c = 5$
+V Căn của hai mươi lăm là năm. Nhớ bước lấy căn cuối cùng nhé.
+R The c is always the hypotenuse. || c luôn là cạnh huyền.
+? A right triangle has legs of length 6 and 8. How long is the hypotenuse?
+- $14$ || Bạn cộng hai cạnh, phải cộng hai bình phương. || You added the sides. Add their squares instead.
+- $100$ || Còn phải lấy căn. || You still need the square root.
++ $10$ || Đúng: $36 + 64 = 100$, căn bằng 10. || Correct: $36 + 64 = 100$, and its square root is 10.
+
+?sat 1 E
+Q A right triangle has a hypotenuse of length 13 and one leg of length 5. What is the length of the other leg?
+- $8$ || Bạn lấy $13 - 5$. || You subtracted the lengths, $13 - 5$.
++ $12$
+- $\sqrt{194}$ || Bạn cộng $169 + 25$. 13 là cạnh huyền nên phải trừ. || You added $169 + 25$. Since 13 is the hypotenuse, subtract.
+- $144$ || Còn phải lấy căn. || You still need the square root.
+X $5^2 + b^2 = 13^2$, nên $b^2 = 169 - 25 = 144$. || $5^2 + b^2 = 13^2$, so $b^2 = 169 - 25 = 144$.
+X $b = 12$. || Take the square root: $b = 12$.
+K 13 là cạnh huyền, nên nó đứng một mình một vế.
+
+V Mười ba là hypotenuse, vậy nó là c.
+M $5^2 + b^2 = 13^2$
+M $b^2 = 169 - 25 = 144$
+> ch C x
+V C cộng lại thay vì trừ, tức là tưởng mười ba là cạnh ngắn.
+M $b = 12$
+> ch A D x
+> ch B g
+E A leg is always shorter than the hypotenuse. || Cạnh góc vuông luôn ngắn hơn cạnh huyền.
+
+## SOH-CAH-TOA
+G x=-2..7 y=-1.5..5 plain k=38 alt=Tam_giác_vuông_với_góc_A
+poly !t k bold | 0,0 4,0 4,3
+ln !q k | 3.6,0 3.6,0.4 4,0.4
+tx !A k | 0,0 | A | -18,6
+tx a b mid | 2,0 | adjacent | 0,22
+tx o g | 4,1.5 | opposite | 10,5
+tx h r end | 1.9,1.6 | hypotenuse | -8,-8
+
+V Giờ đứng ở góc A nhìn ra.
+> show o
+E Opposite means across from the angle. || Opposite là cạnh đối diện góc.
+> show a
+E Adjacent means next to the angle. || Adjacent là cạnh kề góc.
+> show h
+M $\sin A = \dfrac{\text{opposite}}{\text{hypotenuse}}$
+M $\cos A = \dfrac{\text{adjacent}}{\text{hypotenuse}}$
+M $\tan A = \dfrac{\text{opposite}}{\text{adjacent}}$
+V Người Mỹ nhớ bằng ba cụm chữ cái: S O H, C A H, T O A. Chữ S đầu tiên là sine, rồi opposite trên hypotenuse. Hai cụm kia cũng đọc như vậy.
+V Công thức này phòng thi không cho sẵn, nên phải thuộc lòng.
+?sat 2 M
+Q In triangle $KLM$, angle $M$ is a right angle, $KM = 15$, $LM = 8$, and $KL = 17$. What is the value of $\tan K$?
+- $\dfrac{8}{17}$ || Đây là $\sin K$. || This is $\sin K$.
+- $\dfrac{15}{17}$ || Đây là $\cos K$. || This is $\cos K$.
+- $\dfrac{15}{8}$ || Đây là $\tan L$. Đứng ở $K$ thì cạnh đối là 8. || This is $\tan L$. From $K$, the opposite side is 8.
++ $\dfrac{8}{15}$
+X Từ góc $K$: cạnh đối là 8, cạnh kề là 15. || From angle $K$, the opposite side is 8 and the adjacent side is 15.
+X $\tan K = \dfrac{\text{opposite}}{\text{adjacent}} = \dfrac{8}{15}$. || Tangent is opposite over adjacent: $\tan K = \dfrac{8}{15}$.
+K Vẽ tam giác ra nháp trước. Đứng ở K, cạnh nào đối diện?
+
+V Đề không cho hình thì mình tự vẽ. Đứng ở K, cạnh đối diện là tám, cạnh kề là mười lăm, còn mười bảy là hypotenuse.
+E Tangent is opposite over adjacent. || Tang là đối trên kề.
+> ch A B x
+V A với B có mười bảy ở dưới, nên là sine và cosine.
+> ch C x
+V C là đứng nhầm ở góc L.
+> ch D g
+
+## Recap in English
+N **1.** Name the hypotenuse first.
+E One. Name the hypotenuse first. || Gọi tên cạnh huyền trước.
+N **2.** Looking for a leg? Subtract the squares.
+E Two. Looking for a leg? Subtract the squares. || Tìm cạnh góc vuông thì trừ bình phương.
+N **3.** Stand at the angle, then choose the sides.
+E Three. Stand at the angle, then choose the sides. || Đứng ở góc rồi chọn cạnh.
+V Học thuộc luôn mấy bộ ba: ba bốn năm, năm mười hai mười ba, tám mười lăm mười bảy. Gặp hoài đó.

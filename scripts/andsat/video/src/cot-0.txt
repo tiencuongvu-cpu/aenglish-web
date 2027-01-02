@@ -1,0 +1,77 @@
+@id cot-0
+@sk COT
+@sec R
+@lv 1000
+@t Bằng chứng nào đi với ý nào?
+@d Hiểu claim, finding, support và cách kiểm tra một bằng chứng.
+
+## Ba từ phải biết
+N **claim**: điều một người cho là đúng
+N **finding**: kết quả tìm thấy
+N **support**: ủng hộ, làm cho ý đó đáng tin hơn
+V Dạng này có ba từ phải thuộc. Claim là điều một người cho là đúng. Finding là kết quả tìm được. Còn support nghĩa là ủng hộ.
+V Ví dụ bạn nói: con mèo nhà mình rất thích cá. Câu đó là một claim. Vậy bằng chứng nào ủng hộ nó?
+? Which evidence supports the claim "The cat loves fish"?
+- The cat sleeps all day. || Có thể đúng, nhưng không liên quan tới cá. || It may be true, but it has nothing to do with fish.
++ Given both fish and meat, the cat always chooses fish. || Đúng. Nó được chọn, và nó chọn cá. || Correct. The cat had a choice, and it chose fish.
+- Fish is very good for cats. || Bổ hay không thì không cho biết con mèo có thích hay không. || Healthy food is not always food the cat likes.
+
+E Good evidence is about the same thing as the claim. || Bằng chứng tốt nói đúng về điều mà claim nói.
+V Câu thứ ba nghe rất hợp lý, nhưng nói về sức khỏe, không nói về chuyện thích hay không.
+R Support means it makes the claim more likely to be true. || Support nghĩa là làm cho ý đó dễ đúng hơn.
+
+## Cách làm
+N **1.** Gạch chân claim
+N **2.** Hỏi: nếu đúng thì mình sẽ thấy gì?
+N **3.** Chọn finding cho thấy đúng điều đó
+V Mình làm ba bước nhé. Trước hết, gạch chân cái claim. Sau đó tự hỏi: nếu điều này đúng thì mình sẽ thấy gì. Rồi đi tìm đúng cái đó trong đáp án.
+?sat 1 E
+P A gardener believes that {a:tomato plants grow taller when music is played near them.} To find out, she grows two groups of the same kind of tomato plant with the same soil, light, and water, but plays music for only one group.
+Q Which finding, if true, would most directly support the gardener's belief?
+- The gardener enjoyed working in the garden more when music was playing. || Nói về người làm vườn, không nói về chiều cao của cây. || This is about the gardener, not about the height of the plants.
++ After two months, the plants that heard music were 12 centimeters taller on average.
+- Both groups of plants produced red tomatoes. || Hai nhóm giống nhau, và đây là màu quả, không phải chiều cao. || The groups are the same here, and this is about color, not height.
+- Tomato plants need at least six hours of sunlight a day. || Đúng ngoài đời, nhưng không nói gì về âm nhạc. || True in real life, but it says nothing about music.
+X Ý của cô: có nhạc thì cây cao hơn. Vậy phải thấy nhóm nghe nhạc cao hơn nhóm kia. Chỉ B nói điều đó. || She believes that music makes the plants grow taller, so the plants with music must be taller than the others. Only B says so.
+K Hai thứ phải có mặt trong đáp án: âm nhạc và chiều cao.
+
+> hl a y
+V Claim có hai phần: music, và cây cao hơn.
+E If she is right, the plants with music should be taller. || Nếu cô đúng, nhóm có nhạc phải cao hơn.
+> ch B g
+V Đáp án B nói đúng như vậy, có nhạc và có chiều cao.
+> ch A C D x
+V Đáp án D đúng ngoài đời, nhưng chẳng liên quan gì tới nhạc. Đúng mà không liên quan thì vẫn là sai nhé.
+
+## Câu hỏi về quotation
+N **quotation**: một câu trích từ truyện hoặc thơ
+V Kiểu thứ hai đưa ra một nhận xét về nhân vật, rồi hỏi quotation nào, tức là câu trích nào, cho thấy điều đó.
+?sat 2 M
+P "The Winter Coat" is a short story by Nora Ellison. In the story, {a:Ellison shows that the boy Peter is ashamed of being poor:} ______
+Q Which quotation from "The Winter Coat" most effectively illustrates the claim?
+- "Peter's mother sewed late into the night, and the lamp burned low beside her." || Nói về người mẹ, không cho thấy Peter cảm thấy gì. || This is about his mother and does not show how Peter feels.
+- "The coat had belonged to his cousin, and it was warm and heavy." || Cho biết áo là đồ cũ, nhưng không cho thấy Peter xấu hổ. || It shows that the coat is old, but not that Peter is ashamed.
+- "Peter ran all the way to school, for the snow had begun to fall." || Cậu chạy vì tuyết rơi, không phải vì xấu hổ. || He runs because of the snow, not because of shame.
++ "Peter kept one hand over the patch on his sleeve until the teacher looked away."
+X Claim có hai ý: nghèo và xấu hổ. Peter lấy tay che miếng vá, tức là áo vá (nghèo) và không muốn ai thấy (xấu hổ). || The claim has two parts, being poor and being ashamed. Peter hides a patch (poor) because he does not want it seen (ashamed).
+K Ashamed là xấu hổ. Người xấu hổ sẽ làm gì?
+
+> hl a y
+V Claim nói: cậu bé Peter ashamed, tức là xấu hổ, vì nhà nghèo.
+E What does an ashamed person do? He hides something. || Người xấu hổ làm gì? Giấu đi.
+> ch A C x
+V A nói về người mẹ. C thì cậu chạy vì tuyết rơi.
+> ch B x
+V B cho thấy áo cũ, tức là nghèo, nhưng chưa thấy cậu xấu hổ chỗ nào.
+> ch D g
+V D thì cậu lấy tay che miếng vá cho tới khi cô giáo nhìn đi chỗ khác. Vừa có nghèo, vừa có xấu hổ.
+C Claim có mấy ý thì bằng chứng phải **đủ bấy nhiêu ý**.
+
+## Recap in English
+N **1.** Underline the claim.
+E One. Underline the claim. || Gạch chân ý cần chứng minh.
+N **2.** Ask what you should see.
+E Two. Ask what you should see if it is true. || Hỏi nếu đúng thì sẽ thấy gì.
+N **3.** True is not enough.
+E Three. True is not enough. It must fit the claim. || Đúng thôi chưa đủ, phải khớp với claim.
+V Khi phân vân, hỏi: câu này có nói về đúng thứ mà claim đang nói không?

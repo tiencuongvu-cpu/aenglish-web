@@ -13,11 +13,11 @@ E Do not ask what the sentence says. Ask what it does. || Đừng hỏi câu đ�
 ?sat 1 X
 P Ecologist Mara Lindqvist wanted to learn why one species of beach grass survives storms that flatten its neighbors. {a:Its roots, she notes, are neither deeper nor thicker than those of the other grasses.} {b:What differs is the stems,} which bend at a single weak joint and lie flat against the sand until the wind passes. A plant that refuses to bend is torn out of the ground; this one simply waits.
 Q Which choice best describes the function of the second sentence in the text as a whole?
-- It identifies the feature that allows the species to survive storms. || Đó là việc của câu thứ ba, nói về thân cây.
+- It identifies the feature that allows the species to survive storms. || Đó là việc của câu thứ ba, nói về thân cây. || That is the job of the third sentence, which is about the trunk.
 + It rules out an explanation that might otherwise seem likely.
-- It presents a claim that Lindqvist later shows to be mistaken. || Không có chỗ nào cho thấy điều này sai. Rễ đúng là không khác.
-- It describes a way in which the species differs from its neighbors. || Ngược lại, câu này nói rễ giống nhau.
-X Câu 2 nói rễ không khác gì. Như vậy nó loại bỏ cách giải thích dễ nghĩ tới nhất, rễ khỏe hơn, để câu 3 đưa ra lý do thật là thân cây.
+- It presents a claim that Lindqvist later shows to be mistaken. || Không có chỗ nào cho thấy điều này sai. Rễ đúng là không khác. || Nothing shows the claim to be mistaken. The roots really are no different.
+- It describes a way in which the species differs from its neighbors. || Ngược lại, câu này nói rễ giống nhau. || The opposite is true: this sentence says the roots are alike.
+X Câu 2 nói rễ không khác gì. Như vậy nó loại bỏ cách giải thích dễ nghĩ tới nhất, rễ khỏe hơn, để câu 3 đưa ra lý do thật là thân cây. || Sentence 2 says the roots are no different. That rules out the explanation readers would think of first, so sentence 3 can give the real one, the trunk.
 K Đọc câu ngay sau. "What differs is" cho biết câu trước nói về thứ không khác.
 
 > hl a y
@@ -42,10 +42,10 @@ E Find the turn. The purpose is usually right after it. || Tìm chỗ rẽ hư�
 P {a:Critics often describe the late quartets of Ines Calloway as sparse, as if the composer had simply run out of ideas.} {b:But} her notebooks from those years are crowded: for one slow movement of ninety bars, she drafted more than forty versions, and each is shorter than the last. {c:The silence in the finished work, then, was not where she began. It was what she was working toward.}
 Q Which choice best states the main purpose of the text?
 + To use evidence of Calloway's working process to challenge a common view of her late quartets
-- To describe the steps that Calloway followed in composing one slow movement || Quá hẹp. Chi tiết này chỉ là bằng chứng cho ý lớn hơn.
-- To argue that Calloway's late quartets are better than her earlier works || Đoạn văn không so sánh với tác phẩm trước.
-- To explain why critics changed their opinion of Calloway's late quartets || Không có chỗ nào nói giới phê bình đã đổi ý.
-X Mở đầu là quan điểm phổ biến (ít nốt vì cạn ý tưởng). "But" đưa ra sổ nháp làm bằng chứng. Kết luận: sự tĩnh lặng là chủ đích.
+- To describe the steps that Calloway followed in composing one slow movement || Quá hẹp. Chi tiết này chỉ là bằng chứng cho ý lớn hơn. || Too narrow. This detail is only evidence for a larger point.
+- To argue that Calloway's late quartets are better than her earlier works || Đoạn văn không so sánh với tác phẩm trước. || The text does not compare them with earlier works.
+- To explain why critics changed their opinion of Calloway's late quartets || Không có chỗ nào nói giới phê bình đã đổi ý. || The text never says that critics changed their minds.
+X Mở đầu là quan điểm phổ biến (ít nốt vì cạn ý tưởng). "But" đưa ra sổ nháp làm bằng chứng. Kết luận: sự tĩnh lặng là chủ đích. || The text opens with a common view: few notes because ideas ran out. "But" brings in the sketchbooks as evidence, and the conclusion is that the stillness was intended.
 K Quan điểm cũ, bằng chứng, kết luận mới. Đáp án phải có đủ.
 
 > hl a r
@@ -60,6 +60,32 @@ E Choice D changes the story. The critics never change their minds. || Đáp án
 > ch A g
 V Đáp án A có đủ ba phần: quan điểm cũ, bằng chứng, và phản bác.
 C Đáp án chỉ nhắc **một chi tiết** thì quá hẹp, dù chi tiết đó **đúng**.
+
+## When the writer argues with himself
+V Kiểu khó tiếp theo: tác giả nêu một cách hiểu, rồi tự sửa lại cách hiểu đó.
+L it seems → so far, a **first guess**
+L but look closer → the **real point**
+E Ask who believes the sentence, and for how long. || Hỏi xem ai tin câu đó, và tin tới bao giờ.
+V Nếu câu được hỏi nằm trước cú rẽ, việc của nó thường là nêu cái sắp bị sửa.
+?sat 3 X
+P The notebooks of the painter Ines Varga contain hundreds of color samples, each labeled with a date and an hour. {a:It would be easy to take these pages for the records of a cautious planner who settled every choice before touching a canvas.} Yet {b:the dates show that Varga mixed most of the samples after the paintings were finished.} She was not preparing to paint but studying what she had already done.
+Q Which choice best describes the function of the second sentence in the text as a whole?
+- It states the conclusion that the dates in the notebooks support. || Ngược lại: các ngày tháng bác bỏ câu này. || The opposite is true: the dates count against this sentence.
++ It presents an understandable reading of the notebooks that the text goes on to correct.
+- It explains why Varga recorded the hour at which each sample was made. || Câu này không giải thích gì về giờ giấc. || The sentence explains nothing about the hours.
+- It criticizes Varga for planning her paintings too carefully. || Không có lời chê nào, và chuyện lên kế hoạch hóa ra không đúng. || There is no criticism, and the planning turns out not to have happened.
+X "It would be easy to take these pages for ..." nêu cách hiểu dễ mắc. "Yet" mở đầu phần sửa lại: các mẫu màu được pha sau khi vẽ xong. || "It would be easy to take these pages for ..." gives a tempting reading. "Yet" begins the correction: the samples were mixed after the paintings were done.
+K Chữ It would be easy báo hiệu điều gì?
+
+> hl a y
+E It would be easy to think so. That is a warning. || "Dễ mà nghĩ vậy": đó là lời báo trước.
+V Khi tác giả nói dễ mà nghĩ như vậy, thì gần như chắc chắn là sắp bảo nghĩ vậy là sai.
+> hl b g
+V Cú rẽ nằm ở chữ yet này. Những sample đó được pha sau khi tranh đã xong.
+> ch A x
+> ch C D x
+> ch B g
+V Đáp án B mô tả đủ hai phần: một cách hiểu dễ thông cảm, và sau đó bị sửa.
 
 ## Recap in English
 N **1.** Ask what it does.

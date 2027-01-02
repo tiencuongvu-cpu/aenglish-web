@@ -9,10 +9,10 @@
 Q If $5x + 3y = 17$ and $3x + 5y = 23$, what is the value of $x + y$?
 V Phản xạ của mình là giải ra x, rồi giải ra y. Khoan đã. Đề hỏi x cộng y mà.
 E Look at what they ask, then look for a shortcut. || Nhìn xem đề hỏi gì, rồi tìm đường tắt.
-? Bước nhanh nhất là gì?
-- Nhân chéo để khử $x$ || Làm được, nhưng tốn khoảng một phút.
-+ Cộng hai phương trình || Đúng: $8x + 8y = 40$.
-- Trừ hai phương trình || Được $2x - 2y = -6$, tức là $x - y$, không phải $x + y$.
+? What is the fastest first step?
+- Multiply both equations to eliminate $x$ || Làm được, nhưng tốn khoảng một phút. || It works, but it takes about a minute.
++ Add the two equations || Đúng: $8x + 8y = 40$. || Correct: $8x + 8y = 40$.
+- Subtract the two equations || Được $2x - 2y = -6$, tức là $x - y$, không phải $x + y$. || You get $2x - 2y = -6$, which gives $x - y$, not $x + y$.
 
 M $8x + 8y = 40$
 V Cộng thẳng hai equation lại, coefficient đều thành tám.
@@ -35,13 +35,13 @@ V Nếu cả ba ratio bằng nhau thì hai line trùng nhau, và system có infi
 R Same slope, different line: no solution. Same line: infinitely many. || Cùng độ dốc, khác đường: vô nghiệm. Cùng một đường: vô số nghiệm.
 ?sat 1 H
 Q $kx - 6y = 10$ \n $4x - 3y = 7$ \n In the given system of equations, $k$ is a constant. If the system has no solution, what is the value of $k$?
-- $2$ || Đây là tỉ lệ, chưa nhân với 4.
-- $-8$ || Sai dấu: $-6$ chia cho $-3$ là $+2$.
-- $4$ || Cùng hệ số của $x$ nhưng hệ số của $y$ khác nhau, nên hai đường vẫn cắt nhau.
+- $2$ || Đây là tỉ lệ, chưa nhân với 4. || This is the ratio. Multiply it by 4.
+- $-8$ || Sai dấu: $-6$ chia cho $-3$ là $+2$. || The sign is wrong: $-6$ divided by $-3$ is $+2$.
+- $4$ || Cùng hệ số của $x$ nhưng hệ số của $y$ khác nhau, nên hai đường vẫn cắt nhau. || The coefficients of $x$ match but those of $y$ do not, so the lines still cross.
 + $8$
-X Tỉ lệ hệ số của $y$: $\dfrac{-6}{-3} = 2$.
-X Hệ số của $x$ cũng phải theo tỉ lệ đó: $\dfrac{k}{4} = 2$, nên $k = 8$.
-X Hằng số: $\dfrac{10}{7} \ne 2$. Hai đường song song và khác nhau.
+X Tỉ lệ hệ số của $y$: $\dfrac{-6}{-3} = 2$. || The ratio of the coefficients of $y$ is $\dfrac{-6}{-3} = 2$.
+X Hệ số của $x$ cũng phải theo tỉ lệ đó: $\dfrac{k}{4} = 2$, nên $k = 8$. || The coefficients of $x$ must have the same ratio: $\dfrac{k}{4} = 2$, so $k = 8$.
+X Hằng số: $\dfrac{10}{7} \ne 2$. Hai đường song song và khác nhau. || For the constants, $\dfrac{10}{7} \ne 2$. The lines are parallel and different.
 K Tìm tỉ lệ ở cặp đã biết cả hai số trước, tức là cặp của $y$.
 
 E Start with the pair where you know both numbers. || Bắt đầu từ cặp đã biết cả hai số.
@@ -62,12 +62,12 @@ E One equation counts the liquid. The other counts the acid inside it. || Một 
 ?sat 2 X
 Q A chemist mixes a 20% acid solution with a 50% acid solution to make 50 milliliters of a 32% acid solution. How many more milliliters of the 20% solution than of the 50% solution does the chemist use?
 + $10$
-- $20$ || Đây là lượng dung dịch 50%.
-- $30$ || Đây là lượng dung dịch 20%.
-- $50$ || Đây là tổng lượng dung dịch.
-X Gọi $x$ là lượng 20%, $y$ là lượng 50%: $x + y = 50$ và $0.2x + 0.5y = 0.32(50) = 16$.
-X Thay $x = 50 - y$: $10 + 0.3y = 16$, nên $y = 20$ và $x = 30$.
-X Đề hỏi hiệu: $30 - 20 = 10$.
+- $20$ || Đây là lượng dung dịch 50%. || This is the amount of the 50% solution.
+- $30$ || Đây là lượng dung dịch 20%. || This is the amount of the 20% solution.
+- $50$ || Đây là tổng lượng dung dịch. || This is the total amount.
+X Gọi $x$ là lượng 20%, $y$ là lượng 50%: $x + y = 50$ và $0.2x + 0.5y = 0.32(50) = 16$. || Let $x$ be the 20% solution and $y$ the 50% solution: $x + y = 50$ and $0.2x + 0.5y = 0.32(50) = 16$.
+X Thay $x = 50 - y$: $10 + 0.3y = 16$, nên $y = 20$ và $x = 30$. || Substitute $x = 50 - y$: $10 + 0.3y = 16$, so $y = 20$ and $x = 30$.
+X Đề hỏi hiệu: $30 - 20 = 10$. || The question asks for the difference: $30 - 20 = 10$.
 K Đọc kỹ cụm "how many more": đề hỏi hiệu, không hỏi từng lượng.
 D Vẽ $x + y = 50$ và $0.2x + 0.5y = 16$, bấm giao điểm.
 

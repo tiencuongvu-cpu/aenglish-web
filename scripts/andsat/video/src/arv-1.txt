@@ -22,10 +22,10 @@ E Thirteen is the slant height, not the height. || 13 là đường sinh, không
 > show r rt
 > show h ht
 V Height phải đứng thẳng, perpendicular với base. Radius, height và slant height tạo thành một right triangle.
-? Chiều cao của hình nón này là bao nhiêu?
-- $13$ || Đây là đường sinh.
-- $8$ || Không trừ thẳng được, phải dùng định lý Pythagore.
-+ $12$ || Đúng: $\sqrt{13^2 - 5^2} = 12$.
+? What is the height of this cone?
+- $13$ || Đây là đường sinh. || This is the slant height.
+- $8$ || Không trừ thẳng được, phải dùng định lý Pythagore. || You cannot simply subtract. Use the Pythagorean theorem.
++ $12$ || Đúng: $\sqrt{13^2 - 5^2} = 12$. || Correct: $\sqrt{13^2 - 5^2} = 12$.
 
 M $h = \sqrt{13^2 - 5^2} = 12$
 M $V = \dfrac{1}{3}\pi (25)(12) = 100\pi$
@@ -41,11 +41,11 @@ V Phần đáng tiền nhất của bài. Phóng to mọi cạnh lên k lần th
 E Double the sides, and the volume becomes eight times as large. || Cạnh gấp đôi thì thể tích gấp tám.
 ?sat 1 H
 Q Two cones are similar. The height of the smaller cone is $\dfrac{2}{3}$ the height of the larger cone. If the volume of the larger cone is $135\pi$ cubic inches, what is the volume, in cubic inches, of the smaller cone?
-- $90\pi$ || Bạn nhân với $\frac{2}{3}$. Thể tích phải nhân với $\left(\frac{2}{3}\right)^3$.
-- $60\pi$ || Bạn nhân với $\left(\frac{2}{3}\right)^2$, đó là hệ số cho diện tích.
-- $45\pi$ || Bạn chia cho 3.
+- $90\pi$ || Bạn nhân với $\frac{2}{3}$. Thể tích phải nhân với $\left(\frac{2}{3}\right)^3$. || You multiplied by $\frac{2}{3}$. Volume is multiplied by $\left(\frac{2}{3}\right)^3$.
+- $60\pi$ || Bạn nhân với $\left(\frac{2}{3}\right)^2$, đó là hệ số cho diện tích. || You multiplied by $\left(\frac{2}{3}\right)^2$, which is the multiplier for area.
+- $45\pi$ || Bạn chia cho 3. || You divided by 3.
 + $40\pi$
-X Hệ số độ dài: $\dfrac{2}{3}$. Hệ số thể tích: $\left(\dfrac{2}{3}\right)^3 = \dfrac{8}{27}$.
+X Hệ số độ dài: $\dfrac{2}{3}$. Hệ số thể tích: $\left(\dfrac{2}{3}\right)^3 = \dfrac{8}{27}$. || The length multiplier is $\dfrac{2}{3}$, so the volume multiplier is $\left(\dfrac{2}{3}\right)^3 = \dfrac{8}{27}$.
 X $135\pi \times \dfrac{8}{27} = 40\pi$.
 K Similar là đồng dạng. Không cần biết bán kính hay chiều cao.
 
@@ -63,13 +63,13 @@ E Follow the formula. Radius is squared, height is not. || Bám theo công thứ
 M $V = \pi r^2 h$
 ?sat 2 X
 Q The radius of a right circular cylinder is increased by 50%, and its height is decreased by 20%. By what percent does the volume of the cylinder increase?
-- $20\%$ || Bạn quên bình phương bán kính: $1.5 \times 0.8 = 1.2$.
+- $20\%$ || Bạn quên bình phương bán kính: $1.5 \times 0.8 = 1.2$. || You forgot to square the radius: $1.5 \times 0.8 = 1.2$.
 + $80\%$
-- $30\%$ || Bạn lấy $50 - 20$.
-- $125\%$ || Bạn chỉ tính bán kính: $1.5^2 = 2.25$, quên chiều cao.
-X Hệ số bán kính $1.5$, hệ số chiều cao $0.8$.
-X Hệ số thể tích: $1.5^2 \times 0.8 = 2.25 \times 0.8 = 1.8$.
-X Tăng $80\%$.
+- $30\%$ || Bạn lấy $50 - 20$. || You found $50 - 20$.
+- $125\%$ || Bạn chỉ tính bán kính: $1.5^2 = 2.25$, quên chiều cao. || You used only the radius, $1.5^2 = 2.25$, and forgot the height.
+X Hệ số bán kính $1.5$, hệ số chiều cao $0.8$. || The radius multiplier is $1.5$, and the height multiplier is $0.8$.
+X Hệ số thể tích: $1.5^2 \times 0.8 = 2.25 \times 0.8 = 1.8$. || The volume multiplier is $1.5^2 \times 0.8 = 2.25 \times 0.8 = 1.8$.
+X Tăng $80\%$. || The volume increases by $80\%$.
 K Thay mỗi chữ trong công thức bằng hệ số nhân của nó.
 
 M $1.5^2 \times 0.8$

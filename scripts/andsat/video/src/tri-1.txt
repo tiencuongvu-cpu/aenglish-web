@@ -1,7 +1,7 @@
 @id tri-1
 @sk TRI
 @sec M
-@lv 1600
+@lv 1400
 @t Right triangles: sin của góc này là cos của góc kia
 @d Góc phụ nhau, đường cao xuống cạnh huyền và cách tránh nhầm cạnh.
 
@@ -25,10 +25,10 @@ V Đứng ở góc A nhìn ra, opposite side là năm.
 > show a
 V Adjacent side là mười hai.
 M $\sin A = \dfrac{5}{13},\quad \cos A = \dfrac{12}{13}$
-? Vậy $\sin B$ bằng bao nhiêu?
-- $\dfrac{5}{13}$ || Đứng ở $B$, cạnh $5$ là cạnh kề.
-+ $\dfrac{12}{13}$ || Đúng: từ $B$ nhìn ra, cạnh đối là $12$. Và nó bằng $\cos A$.
-- $\dfrac{12}{5}$ || Đây là $\tan B$.
+? What is $\sin B$?
+- $\dfrac{5}{13}$ || Đứng ở $B$, cạnh $5$ là cạnh kề. || From $B$, the side of length $5$ is adjacent.
++ $\dfrac{12}{13}$ || Đúng: từ $B$ nhìn ra, cạnh đối là $12$. Và nó bằng $\cos A$. || Correct: from $B$, the opposite side is $12$. It equals $\cos A$.
+- $\dfrac{12}{5}$ || Đây là $\tan B$. || This is $\tan B$.
 
 E Notice this. Sine of B equals cosine of A. || Để ý nhé: sin B bằng cos A.
 
@@ -38,13 +38,13 @@ V Hai acute angles của right triangle cộng lại bằng chín mươi độ. 
 R If sine equals cosine, the two angles add up to ninety degrees. || Nếu sin góc này bằng cos góc kia (hai góc nhọn), tổng hai góc là 90 độ.
 ?sat 1 H
 Q For acute angles, $\sin(3x + 10)^\circ = \cos(2x + 15)^\circ$. What is the value of $x$?
-- $5$ || Bạn cho hai góc bằng nhau.
+- $5$ || Bạn cho hai góc bằng nhau. || You made the two angles equal.
 + $13$
-- $18$ || Bạn quên hai hằng số 10 và 15: $5x = 90$.
-- $31$ || Bạn dùng tổng $180$ thay vì $90$.
+- $18$ || Bạn quên hai hằng số 10 và 15: $5x = 90$. || You forgot the constants 10 and 15: $5x = 90$.
+- $31$ || Bạn dùng tổng $180$ thay vì $90$. || You used a sum of $180$ instead of $90$.
 X $(3x + 10) + (2x + 15) = 90$.
-X $5x + 25 = 90$, nên $x = 13$.
-X Kiểm tra: $49^\circ + 41^\circ = 90^\circ$.
+X $5x + 25 = 90$, nên $x = 13$. || $5x + 25 = 90$, so $x = 13$.
+X Kiểm tra: $49^\circ + 41^\circ = 90^\circ$. || Check: $49^\circ + 41^\circ = 90^\circ$.
 K sin của một góc bằng cos của góc phụ với nó.
 D Đặt máy ở chế độ độ, vẽ hai vế, xem giao điểm.
 
@@ -81,11 +81,11 @@ V Mà góc B cộng góc A cũng bằng chín mươi độ. Vậy góc ACD bằn
 R Two angles that complete the same angle are equal. || Hai góc cùng phụ với một góc thì bằng nhau.
 ?sat 2 X
 Q In right triangle $ABC$, angle $C$ is the right angle, $AC = 15$, and $BC = 20$. Point $D$ lies on $AB$ so that $CD$ is perpendicular to $AB$. What is the value of $\sin(\angle ACD)$?
-- $\dfrac{4}{5}$ || Đây là $\sin A$, tức là $\cos(\angle ACD)$.
-- $\dfrac{3}{4}$ || Đây là $\tan(\angle ACD)$.
+- $\dfrac{4}{5}$ || Đây là $\sin A$, tức là $\cos(\angle ACD)$. || This is $\sin A$, which equals $\cos(\angle ACD)$.
+- $\dfrac{3}{4}$ || Đây là $\tan(\angle ACD)$. || This is $\tan(\angle ACD)$.
 + $\dfrac{3}{5}$
-- $\dfrac{5}{4}$ || Sin không bao giờ lớn hơn 1.
-X Góc $ACD$ và góc $B$ cùng phụ với góc $A$, nên $\angle ACD = \angle B$.
+- $\dfrac{5}{4}$ || Sin không bao giờ lớn hơn 1. || Sine is never greater than 1.
+X Góc $ACD$ và góc $B$ cùng phụ với góc $A$, nên $\angle ACD = \angle B$. || Angle $ACD$ and angle $B$ both add up to $90^\circ$ with angle $A$, so $\angle ACD = \angle B$.
 X $AB = \sqrt{15^2 + 20^2} = 25$.
 X $\sin B = \dfrac{AC}{AB} = \dfrac{15}{25} = \dfrac{3}{5}$.
 K Đừng tính $CD$. Hãy tìm một góc bằng góc $ACD$ trong tam giác lớn.

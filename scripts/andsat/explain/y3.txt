@@ -1,0 +1,125 @@
+@y3.1 4b27fb
+S Cần MỘT công viên nhận nhiều hơn HẲN năm trước.
+S So 2024 với 2025 trong biểu đồ: Hill từ 120 lên 200, tăng 80 cây.
+S Đáp án C.
+A Lake cũng tăng, nhưng chỉ 5 cây, không hợp với many more. Đáp án á quân.
+B River giảm từ 150 xuống 90.
+D So hai công viên trong cùng một năm.
+M "Many more than the year before": cùng một công viên, hai năm, mức tăng lớn. Ba điều kiện, thiếu một là loại.
+
+@y3.2 b5806a
+S Chỉ sách trẻ em được dời, và "only ONE kind of borrowing would respond".
+S Biểu đồ tính bằng TRĂM: sách trẻ em 18 là 1,800, lên 35 là 3,500. Loại khác gần như đứng yên.
+S Đáp án D có đủ hai vế và đúng đơn vị.
+A Tiểu thuyết nhiều nhất không nói gì về việc dời sách.
+B Hai loại sách trong cùng năm 2023, không thấy thay đổi.
+C Đủ hai vế nhưng quên in hundreds, nói 18 thay vì 1,800. Đáp án á quân.
+M Đọc tên trục trước khi đọc số. Đơn vị in hundreds, in thousands là chỗ đề đặt bẫy.
+
+@y3.3 23bc05
+S Ngày 5 hai khay gần bằng nhau, học sinh vội kết luận. Cô bảo đo TIẾP.
+S Ngày 5: 4 - 3 = 1. Ngày 20: 25 - 12 = 13.
+S Khoảng cách lớn dần, cô đúng: đáp án A.
+B Chính là số liệu khiến học sinh kết luận vội.
+C Cây nào cũng cao lên, không so hai màu đèn. Đáp án á quân vì có nhắc ngày 20.
+D Chỉ một khay đèn xanh dương.
+M Her patience was justified: cần thấy điều MỚI lộ ra về sau. Với hai đường, so KHOẢNG CÁCH lúc đầu và lúc cuối.
+
+@y3.4 3476e3
+S Hệ thống giúp NHIỀU NHẤT vào giờ ĐÔNG nhất.
+S Trưa: 50 - 25 = 25 phút. Tám giờ sáng: 20 - 18 = 2 phút.
+S So hai mức giảm: đáp án B.
+A Chỉ có số sau khi đổi.
+C Cho biết giờ nào đông, chưa nói hệ thống giúp gì.
+D Giờ nào cũng giảm là đúng, nhưng không cho thấy giờ đông giảm nhiều nhất. Đáp án á quân.
+M Helped MOST at X: cần mức giảm ở X và mức giảm ở nơi khác để so. Câu đúng cho mọi giờ thì không chứng minh được chữ most.
+
+@y3.5 e8672d
+S Nhà sử học: xét việc SỞ HỮU, tivi không đẩy radio ra.
+S Cần: tivi tăng MÀ radio không giảm. Tivi từ 10 lên 91, radio 92, 94, 94, 95.
+S Đáp án A.
+B So tivi năm 1965 với radio năm 1950, không biết radio về sau ra sao. Đáp án á quân vì có cả hai thiết bị.
+C Chỉ nói tivi lan nhanh.
+D Chỉ là lúc bắt đầu.
+M X did not displace Y: nhìn Y theo THỜI GIAN khi X tăng. Thiếu đường của Y qua các năm là thiếu bằng chứng.
+
+@y3.6 ad026a
+S Hai việc: vì sao nhiều người TIN đọc lại tốt hơn, và vì sao tin vậy là SAI.
+S Sau 5 phút: 82 so với 74, đọc lại hơn. Sau một tuần: 45 so với 66, đọc lại thua xa.
+S Đáp án B có cả hai thời điểm.
+A Chỉ giải thích vì sao người ta tin.
+C Chỉ cho thấy tin vậy là sai. Đáp án á quân vì con số gây ấn tượng nhất.
+D Có mức giảm 37 và 8, nhưng không nói nhóm nào.
+M BOTH why X AND why Y: đáp án phải có hai nửa. Kết quả đổi chiều theo thời gian thì cần cả hai thời điểm.
+
+@y3.7 b2ec94
+S Học sinh: khách đến Dunmore tăng là nhờ ĐƯỜNG TÀU.
+S Kells giống hệt mà KHÔNG có tàu: từ 38 lên 65 nghìn, tăng ngang Dunmore.
+S Vậy còn nguyên nhân khác: đáp án C.
+A Dunmore nhỉnh hơn một chút từ trước khi có tàu. Đáp án á quân vì có so hai thị trấn.
+B Vẫn chỉ Dunmore, tăng nhanh hơn lại có lợi cho học sinh.
+D Là chính số liệu học sinh đã dùng.
+M Muốn làm yếu X gây ra Y: tìm nơi KHÔNG có X mà vẫn có Y. Thị trấn so sánh được đưa vào đề là để làm việc đó.
+
+@y3.8 146db5
+S Hai phần: màu là dấu hiệu CHÍNH, và mùi quan trọng chủ yếu khi THIẾU màu.
+S Mất màu: 31 - 9 = 22 lượt. Mất mùi: hoa vàng 31 - 29 = 2, hoa xanh 9 - 3 = 6.
+S Đáp án D có đủ ba con số.
+A 29 so với 9 chứng minh màu mạnh hơn mùi, chưa nói mùi có ích khi nào. Đáp án á quân.
+B Chỉ có vế mùi, ở hoa xanh.
+C Cao nhất và thấp nhất thì thuyết nào cũng đoán ra.
+M Hai yếu tố, bốn cột: lấy từng cặp cột chỉ khác MỘT yếu tố mà trừ. Rồi so các hiệu với nhau.
+
+@y3.9 6b48fb
+S Nhà sinh thái so với mức BAN ĐẦU của mỗi hồ, tức là so TỈ LỆ giảm.
+S Finn: 20 - 5 = 15, 15/20 = 75%. Orr: 80 - 45 = 35, 35/80 chưa tới 44%.
+S Đáp án C, có nhận luôn số của quan chức.
+A Giảm một nửa hai lần là đúng, nhưng thiếu hồ Orr để so.
+B 35 so với 15 là lý lẽ của quan chức.
+D Mức CUỐI thấp hơn vì Finn vốn bắt đầu thấp hơn. Đáp án á quân.
+M Judged against the level at which it began: lấy mức giảm CHIA cho mức đầu. Mức giảm, mức cuối và tỉ lệ giảm là ba thứ khác nhau.
+
+@y3.10 135096
+S Câu một nói như chân lý: đàn ông giàu, độc thân thì cần VỢ.
+S Câu hai: chẳng ai biết anh ta nghĩ gì, mà "truth" ấy nằm "in the MINDS of the surrounding families", nhà có con gái.
+S Đó là mong muốn của họ: đáp án B.
+A Cảm nghĩ của anh ta vẫn là little known.
+C Such a man là nói chung, chưa có ai tới, chưa ai cãi nhau.
+D Tin câu một theo nghĩa đen. Câu hai không cho bằng chứng nào về ý muốn của anh ta. Đáp án á quân.
+M Giọng mỉa của Austen: nói quá trang trọng cho một chuyện nhỏ. Hỏi AI tin điều này, và họ được lợi gì.
+
+@y3.11 bdd751
+S Nhóm chữ một: "GRASPING, scraping, clutching, COVETOUS", tức là tham và keo kiệt.
+S Nhóm chữ hai: "SECRET, and self-contained, and SOLITARY as an oyster", tức là khép kín.
+S Đáp án D có cả hai nhóm.
+A Không ai được nói là sợ ông.
+B Vỏ lạnh mà lòng tốt là kiểu nhân vật quen, nhưng đá lửa này chưa từng cho ra generous fire. Đáp án á quân.
+C Grindstone ở đây là bắt người ta làm cật lực, không nói ông nghèo.
+M Văn cổ liệt kê dài: chia tính từ thành NHÓM nghĩa, rồi tìm đáp án phủ hết các nhóm. Đừng dùng điều bạn nhớ về đoạn kết truyện.
+
+@y3.12 2d7a69
+S Jack nói "LOST both my parents": cha mẹ đã mất.
+S Bà đáp mất một người là rủi, mất cả hai "looks like CARELESSNESS", như đánh rơi đồ.
+S Chuyện buồn lớn bị coi như lỗi cư xử: đáp án A.
+B Jack trả lời thẳng, không giấu.
+C Trước đó bà nghĩ gì về anh, đoạn không nói.
+D Misfortune nghe như thông cảm, nhưng nửa sau là lời trách. Đáp án á quân.
+M Chơi chữ với lose: mất người thân và làm mất đồ. Câu hài thường đổi nghĩa ở chữ CUỐI, nên đọc hết câu mới hiểu giọng.
+
+@y3.13 17fe8e
+S Người nói: "Sir, I EXIST!"
+S Vũ trụ: "The FACT has NOT created in me a sense of OBLIGATION".
+S Anh tồn tại, nhưng vũ trụ không nợ anh gì: đáp án A.
+B Người ấy gọi Sir lễ phép, mà câu trả lời lạnh tanh.
+C Đảo chiều: bài nói nghĩa vụ của vũ trụ với người. Đáp án á quân vì có đúng cụm sense of obligation.
+D Vũ trụ gọi đó là fact, tức là công nhận.
+M Với bài thơ đối thoại, hỏi ai NỢ ai. Từ khóa trùng y hệt mà đảo người thì vẫn sai.
+
+@y3.14 9172cc
+S Nhận định có hai mảnh: lo TIỀN BẠC, và vì thế MẤT gắn bó với thiên nhiên.
+S "GETTING and SPENDING" là kiếm và tiêu. "LITTLE we see in NATURE that is ours" là mất gắn bó.
+S Đáp án C đủ hai mảnh.
+A Chỉ tả biển và gió. Đáp án á quân vì nói rõ nhất về thiên nhiên.
+B Ước theo một niềm tin xưa, không nhắc tiền.
+D Các thần biển trong tưởng tượng.
+M Illustrates the claim: gạch từng mảnh của nhận định, rồi tìm chữ cho từng mảnh. Câu thơ đẹp mà thiếu một mảnh là loại.

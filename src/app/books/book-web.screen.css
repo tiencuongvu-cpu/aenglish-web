@@ -38,3 +38,13 @@
   .bkw .bk-ch-no { width: 14mm; height: 14mm; font-size: 17pt; }
   .bkw table { display: block; overflow-x: auto; }
 }
+.bkw .lb-web-subs { list-style: none; margin: 0 0 2mm 14mm; padding: 0; }
+.bkw .lb-web-toc .lb-web-subs a { display: block; padding: 1mm 0; border: 0; font-size: 8.4pt; font-weight: 500; color: var(--ink2); }
+.bkw .lb-web-toc .lb-web-subs a:hover { color: var(--brand); text-decoration: underline; }
+/* Nothing may be wider than the phone: a wide page is shown small and its Contents button slides away. */
+.bkw .bk-visuals { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 860px) {
+  .bkw .bk-part { width: auto; height: auto; min-height: 0; margin: 0; padding: 10mm 6mm; }
+  .bkw .bk-part-title { font-size: 26pt; overflow-wrap: anywhere; }
+  .bkw .cb-vocab { grid-template-columns: minmax(0, 1fr); }
+}

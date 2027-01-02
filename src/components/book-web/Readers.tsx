@@ -5,6 +5,8 @@
  */
 import Link from "next/link";
 import CourseTabs from "@/components/course/CourseTabs";
+import BookToc from "./BookToc";
+import { coreToc, refToc, type Toc, volToc } from "@/lib/book/toc";
 import IeltsTabs from "@/components/ielts/IeltsTabs";
 import type { ReactNode } from "react";
 import { BookAppendices, BookChapter, BookIntro } from "@/components/book/Book";
@@ -37,19 +39,52 @@ import {
 
 /* ---------- shared bits ---------- */
 
-function Shell({ crumbs, children, nav, actions, tabs }: { crumbs: ReactNode; children: ReactNode; nav?: ReactNode; actions?: ReactNode; tabs?: ReactNode }) {
+/** The frame of every book page: tabs on top, the contents beside the page (a button on phones), then the sheet. */
+export function BookFrame({ tabs, toc, children }: { tabs?: ReactNode; toc?: Toc; children: ReactNode }) {
+  const page = <div className="bk px-3">{children}</div>;
   return (
     <main className="bkw py-8 sm:py-10">
       {tabs && <div className="container-x mb-6 max-w-4xl">{tabs}</div>}
-      <div className="bk px-3">
-        <div className="lb-web-top">
-          <p className="lb-web-crumbs">{crumbs}</p>
-          {actions && <div className="lb-web-actions">{actions}</div>}
+      {toc ? (
+        <div className="xl:mx-auto xl:grid xl:max-w-[1230px] xl:grid-cols-[272px_minmax(0,1fr)] xl:gap-5 xl:pl-3">
+          <BookToc key={`${toc.href} ${hereOf(toc)}`} toc={toc} />
+          <div className="min-w-0">{page}</div>
         </div>
-        {children}
-        {nav}
-      </div>
+      ) : (
+        page
+      )}
     </main>
+  );
+}
+
+/** The open page's address, so the list starts afresh on each page. */
+const hereOf = (t: Toc) => t.groups.flatMap((g) => g.items.flatMap((i) => [i, ...(i.subs ?? [])])).find((x) => x.here)?.href;
+
+function Shell({ crumbs, children, nav, actions, tabs, toc }: { crumbs: ReactNode; children: ReactNode; nav?: ReactNode; actions?: ReactNode; tabs?: ReactNode; toc?: Toc }) {
+  return (
+    <BookFrame tabs={tabs} toc={toc}>
+      <div className="lb-web-top">
+        <p className="lb-web-crumbs">{crumbs}</p>
+        {actions && <div className="lb-web-actions">{actions}</div>}
+      </div>
+      {children}
+      {nav}
+    </BookFrame>
+  );
+}
+
+/** The units of a chapter on a book's contents page, each one a link. */
+export function TocSubs({ items }: { items: { href: string; label: string }[] }) {
+  return (
+    <ul className="lb-web-subs">
+      {items.map((x) => (
+        <li key={x.href}>
+          <Link href={x.href} prefetch={false}>
+            {x.label}
+          </Link>
+        </li>
+      ))}
+    </ul>
   );
 }
 
@@ -161,6 +196,7 @@ export function VolChapter({ v, no }: { v: VolBook; no: number }) {
   const info = BOOK_INFO[v];
   return (
     <Shell
+      toc={volToc(v, String(no))}
       tabs={<IeltsTabs active="books" />}
       crumbs={
         <>
@@ -196,6 +232,7 @@ export function VolUnit({ v, no, code }: { v: VolBook; no: number; code: string 
   const href = volUnitHref(v);
   return (
     <Shell
+      toc={volToc(v, String(c.no), u.code)}
       tabs={<IeltsTabs active="books" />}
       crumbs={
         <>
@@ -219,6 +256,7 @@ export function VolAppendices({ v }: { v: VolBook }) {
   const info = BOOK_INFO[v];
   return (
     <Shell
+      toc={volToc(v, "appendices")}
       tabs={<IeltsTabs active="books" />}
       crumbs={
         <>
@@ -321,6 +359,7 @@ export function CoreItemPage({ level, code }: { level: Level; code: string }) {
   const c = coreItemCode(it);
   return (
     <Shell
+      toc={coreToc(level, c)}
       tabs={<CourseTabs active="books" level={level} />}
       crumbs={
         <>
@@ -344,6 +383,7 @@ export function CoreAnswers({ level }: { level: Level }) {
   const items = coreItems(level);
   return (
     <Shell
+      toc={coreToc(level, "answers")}
       tabs={<CourseTabs active="books" level={level} />}
       crumbs={
         <>
@@ -405,11 +445,7 @@ export function RefContents({ b }: { b: RefBook }) {
                   {levelName(lv)}
                 </span>
               </Link>
-              <p className="bk-toc-sub" style={{ margin: "0 0 1mm 14mm" }}>
-                {unitsOf(lv)
-                  .map((u) => (b === "grammar" ? u.grammar.title : u.theme))
-                  .join(" · ")}
-              </p>
+              <TocSubs items={unitsOf(lv).map((u) => ({ href: `${refHref(b, lv)}#${b === "grammar" ? "g" : "v"}-${u.code.toLowerCase()}`, label: b === "grammar" ? u.grammar.title : u.theme }))} />
             </div>
           ))}
           <Link href={refHref(b, back.part)}>
@@ -433,6 +469,7 @@ export function RefPage({ b, part }: { b: RefBook; part: string }) {
   const next = REF_LEVELS[i + 1];
   return (
     <Shell
+      toc={refToc(b, part, back)}
       tabs={<CourseTabs active="books" level={lv} />}
       crumbs={
         <>

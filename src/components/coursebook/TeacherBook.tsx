@@ -13,7 +13,8 @@ import { courseSessions, stageForms, SCALE } from "@/lib/course/assessment";
 import { TARGET } from "@/lib/course/descriptors";
 import { SessionExtras, SessionFormView, StageFormView } from "@/components/course/AssessmentForm";
 import type { CourseCheck, CourseUnit } from "@/lib/course/types";
-import { Cover } from "./CourseBook";
+import { Cover, unitRows } from "./CourseBook";
+import PrintContents from "./PrintContents";
 import { isExamLevel } from "@/lib/course/numbering";
 import { unitLabel } from "@/lib/course/types";
 
@@ -29,6 +30,10 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
   return (
     <div className="bk">
       <Cover level={level} teacher />
+      <PrintContents
+        rows={[{ id: "intro", label: "How to use this teacher's book" }, ...unitRows(level, units.filter((u) => unitGuide(u)), checks, "tg")]}
+        note="Tap a line to go to its page. In the app or a PDF reader, open the contents or bookmarks list to jump to any part of a unit."
+      />
       <section className="bk-chapter bk-newpage" style={{ page: pageName("intro") }}>
         <h2 className="bk-ch-title bk-ch-title-plain" id="intro">How to use this teacher&apos;s book</h2>
         <p>
@@ -68,7 +73,7 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
                   <span>{g.weeks.length > 1 ? `Weeks ${g.weeks[0]}–${g.weeks[g.weeks.length - 1]}` : `Week ${g.weeks[0]}`}</span>
                   <span className="bk-topic">{u.theme}</span>
                 </div>
-                <h4 className="bk-unit-title">{unitLabel(u.no)}: {u.title}</h4>
+                <h4 className="bk-unit-title" data-toc={`${unitLabel(u.no)}: ${u.title}`}>{unitLabel(u.no)}: {u.title}</h4>
               </header>
               <table className="tg-table">
                 <tbody>
@@ -87,7 +92,7 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
                 const ses = sessions.filter((x) => x.code === u.code)[ci];
                 return (
                 <div key={c.title} className="tg-class">
-                  <p className="tg-class-h">{c.title.replace(/^./, (x) => x.toUpperCase())} <span>{ses ? `Week ${ses.week}, ${ses.dayName} · ` : ""}{c.minutes} min</span></p>
+                  <p className="tg-class-h" data-toc={c.title.replace(/^./, (x) => x.toUpperCase())}>{c.title.replace(/^./, (x) => x.toUpperCase())} <span>{ses ? `Week ${ses.week}, ${ses.dayName} · ` : ""}{c.minutes} min</span></p>
                   {ses ? <SessionExtras s={ses} print /> : <p className="tg-aims"><b>Aims:</b> {c.aims.join("; ")}.</p>}
                   <table className="tg-stages">
                     <tbody>
@@ -150,7 +155,7 @@ function CheckGuide({ c }: { c: CourseCheck }) {
           <span className="bk-code">{c.code}</span>
           <span className="bk-topic">{c.covers}</span>
         </div>
-        <h4 className="bk-unit-title">{c.title}</h4>
+        <h4 className="bk-unit-title" data-toc={c.title}>{c.title}</h4>
       </header>
       <p>{g.intro}</p>
       <Panel tone="plan" title="How to run it">

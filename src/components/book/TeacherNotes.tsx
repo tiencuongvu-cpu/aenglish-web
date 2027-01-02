@@ -3,6 +3,7 @@
  * One 90-minute lesson per chapter, three lessons on developing and linking ideas, and where each chapter is taught
  * in the three Academic IELTS courses. Printed by scripts/course-book/build-books-weasy.py (vol "teachers").
  */
+import PrintContents from "@/components/coursebook/PrintContents";
 import { LogoMark } from "@/components/Logo";
 import { bookParts, type Chapter } from "@/lib/book/build";
 import { COURSE_UNITS } from "@/lib/course/units";
@@ -78,7 +79,14 @@ export default function TeacherNotes() {
         <h1>Academic IELTS Writing &amp; Speaking</h1>
         <p className="tn-sub">Teacher&apos;s notes: a 90-minute lesson for every chapter</p>
       </section>
-      <section className="bk-chapter">
+      <PrintContents
+        rows={[
+          { id: "intro", label: "How to use these notes" },
+          ...taught.map((c) => ({ id: `tn-${c.anchor}`, code: String(c.no), label: c.title })),
+          { id: "tn-develop", label: "Developing and linking ideas: three lessons" },
+        ]}
+      />
+      <section className="bk-chapter bk-newpage" id="intro" data-toc="How to use these notes">
         <SecTitle icon="i">How to use these notes</SecTitle>
         <ul className="bk-bullets">
           <li>Each chapter of the book ends with a Chapter workshop: Band 6, 7 and 8 answers to the chapter&apos;s worked question, typical mistakes, a planning frame, a sentence bank and a &apos;Your turn&apos; question. The lessons below use the workshop step by step.</li>
@@ -93,7 +101,7 @@ export default function TeacherNotes() {
         const label = c.kind === "w-type" ? `Writing Task ${c.task} · ${TYPE_LABEL[c.type]}` : c.kind === "p1" ? "Speaking · Part 1" : "Speaking · Parts 2 and 3";
         const where = c.kind === "w-type" ? inCourses(c.type) : [];
         return (
-          <section key={c.anchor} className="bk-avoid tn-lesson">
+          <section key={c.anchor} id={`tn-${c.anchor}`} data-toc={`Chapter ${c.no}: ${c.title}`} className="bk-avoid tn-lesson">
             <p className="tn-h">
               Chapter {c.no} · {c.title}
               <span>{label}</span>
@@ -103,7 +111,7 @@ export default function TeacherNotes() {
           </section>
         );
       })}
-      <section className="bk-chapter bk-newpage">
+      <section className="bk-chapter bk-newpage" id="tn-develop" data-toc="Developing and linking ideas: three lessons">
         <SecTitle icon="⇄">Developing and linking ideas: three lessons</SecTitle>
         <DevelopPlan title="Writing Task 2" focus="paragraph" task="body paragraphs" />
         <DevelopPlan title="Writing Task 1" focus="paragraph" task="Task 1 body paragraphs" />

@@ -9,6 +9,7 @@ import { pageName, Panel } from "@/components/book/parts";
 import type { Level } from "@/lib/course/types";
 import { checkItems, grammarNext, levelName, REF_INFO, REF_LEVELS, unitsOf, vocabNext, wordIndex, type RefBook } from "@/lib/book/reference";
 import { COURSE_BOOK } from "./CourseBook";
+import PrintContents from "./PrintContents";
 import { GrammarRef, VocabList } from "./Unit";
 import { unitLabel } from "@/lib/course/types";
 
@@ -52,7 +53,7 @@ export function GrammarLevel({ level, web = false }: { level: Level; web?: boole
       <LevelHead book="grammar" level={level} />
       {unitsOf(level).map((u) => (
         <div key={u.code} className="cb-ref-unit" id={`g-${u.code.toLowerCase()}`}>
-          <h3 className="bk-h3">
+          <h3 className="bk-h3" data-toc={u.grammar.title}>
             <span className="bk-code">{u.code}</span> {u.grammar.title}
           </h3>
           <p className="cb-ref-from">
@@ -111,7 +112,7 @@ export function VocabLevel({ level, web = false }: { level: Level; web?: boolean
       <LevelHead book="vocabulary" level={level} />
       {unitsOf(level).map((u) => (
         <div key={u.code} className="cb-ref-unit" id={`v-${u.code.toLowerCase()}`}>
-          <h3 className="bk-h3">
+          <h3 className="bk-h3" data-toc={u.theme}>
             <span className="bk-code">{u.code}</span> {u.theme}
           </h3>
           <p className="cb-ref-from">
@@ -195,34 +196,19 @@ export function RefBookPrint({ book }: { book: RefBook }) {
           </p>
         </div>
       </section>
-      <section className="bk-front">
-        <h2 className="bk-front-h" id="contents">
-          Contents
-        </h2>
-        <table className="cb-maptable">
-          <thead>
-            <tr>
-              <th>Level</th>
-              <th>{book === "grammar" ? "Grammar points" : "Topics"}</th>
-            </tr>
-          </thead>
-          <tbody>
-            {levels.map((lv) => (
-              <tr key={lv}>
-                <th>
-                  <span className="cb-map-no">{lv}</span>
-                  {levelName(lv)}
-                </th>
-                <td>
-                  {unitsOf(lv)
-                    .map((u) => (book === "grammar" ? u.grammar.title : u.theme))
-                    .join(" · ")}
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </section>
+      <PrintContents
+        rows={[
+          ...levels.flatMap((lv) => [
+            { id: `${book}-${lv.toLowerCase()}`, code: lv, label: levelName(lv) },
+            ...unitsOf(lv).map((u) => ({
+              id: `${book === "grammar" ? "g" : "v"}-${u.code.toLowerCase()}`,
+              label: book === "grammar" ? u.grammar.title : u.theme,
+              sub: true,
+            })),
+          ]),
+          book === "grammar" ? { id: "grammar-key", label: "Answers to Check yourself" } : { id: "word-index", label: "Index of words A–Z" },
+        ]}
+      />
       {levels.map((lv) => (book === "grammar" ? <GrammarLevel key={lv} level={lv} /> : <VocabLevel key={lv} level={lv} />))}
       {book === "grammar" ? <GrammarKey levels={levels} /> : <WordIndex />}
     </div>

@@ -38,3 +38,6 @@
 /* Task 1 process drawings: print the wide layout, never the phone column. */
 .tv-wide { display: block !important; }
 .tv-narrow { display: none !important; }
+
+/* WeasyPrint draws every dot of a dotted line as its own circle, which made the books about ten times bigger. */
+.cb-items > li, .af-com, .ws-line { border-bottom-style: solid !important; }

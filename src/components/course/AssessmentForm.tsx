@@ -91,7 +91,7 @@ export function StageFormView({ f, print = false }: { f: StageForm; print?: bool
   if (print)
     return (
       <div className="af af-stage">
-        <p className="af-h">{STAGE_NAME[f.stage]}: {f.title} <span>{f.id}</span></p>
+        <p className="af-h" data-toc={`${STAGE_NAME[f.stage]}: ${f.title}`}>{STAGE_NAME[f.stage]}: {f.title} <span>{f.id}</span></p>
         <p className="af-rec"><b>Target:</b> {f.target}</p>
         {f.sections.map((s) => (
           <table key={s.skill} className="af-table">

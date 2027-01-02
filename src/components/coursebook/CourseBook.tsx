@@ -12,7 +12,9 @@ import { lastUnitOf, planOf, UNIT_PARTS, UNIT_PARTS_IELTS } from "@/lib/course/f
 import type { CourseCheck, CourseUnit, Exercise } from "@/lib/course/types";
 import { answersOf, numberedThrough, numberedTitle, startsOf } from "./Exercise";
 import Check from "./Check";
+import PrintContents, { type PrintTocRow } from "./PrintContents";
 import { isExamLevel } from "@/lib/course/numbering";
+import { unitLabel } from "@/lib/course/types";
 import Unit from "./Unit";
 
 export const COURSE_BOOK = {
@@ -176,11 +178,23 @@ export function Cover({ level, homework = false, teacher = false }: { level: str
   );
 }
 
+/** Contents lines of the units with the reviews, test and mock exams after them; `prefix` is the start of the anchors (tg, hw). */
+export function unitRows(level: string, units: CourseUnit[], checks: CourseCheck[], prefix = ""): PrintTocRow[] {
+  return units.flatMap((u) => [
+    { id: `${prefix}${u.code.toLowerCase()}`, code: u.code, label: `${unitLabel(u.no)}: ${u.title}` },
+    ...checksAfter(level, u.no, checks).map((c) => ({ id: `${prefix}${c.code.toLowerCase()}`, code: c.code, label: c.title })),
+  ]);
+}
+
+/** The reviews and tests printed after a unit: Review 1 after Unit 6, the rest after the last unit. */
+const checksAfter = (level: string, no: number, checks: CourseCheck[]) =>
+  checks.filter((c) => (no === 6 && c.code.endsWith("-R1")) || (no === lastUnitOf(level) && !c.code.endsWith("-R1")));
+
 function BookMap({ level, have }: { level: string; have: Set<number> }) {
   const L = planOf(level)!;
   return (
     <section className="bk-front cb-map">
-      <h2 className="bk-front-h" id="contents">
+      <h2 className="bk-front-h" id="map">
         Map of the book
       </h2>
       <table className="cb-maptable">
@@ -199,7 +213,7 @@ function BookMap({ level, have }: { level: string; have: Set<number> }) {
             <tr key={x.no} className={have.has(x.no) ? "cb-have" : ""}>
               <th>
                 <span className="cb-map-no">{x.no}</span>
-                {x.title}
+                {have.has(x.no) ? <a href={`#${level.toLowerCase()}-${String(x.no).padStart(2, "0")}`}>{x.title}</a> : x.title}
                 <span className="cb-map-theme">{x.theme}</span>
               </th>
               <td>{x.grammar}</td>
@@ -359,7 +373,7 @@ export function Back({
         </h2>
         {units.map((u) => (
           <div key={u.code} className="cb-script">
-            <p className="cb-script-head">
+            <p className="cb-script-head" data-toc={`${u.code} ${u.listening.title}`}>
               <span className="bk-code">{u.code}</span> {u.listening.title}
             </p>
             {u.listening.script.map(([who, line], i) => (
@@ -376,7 +390,7 @@ export function Back({
         </h2>
         {units.map((u) => (
           <div key={u.code} className="cb-key">
-            <p className="cb-script-head">
+            <p className="cb-script-head" data-toc={`${u.code} ${u.title}`}>
               <span className="bk-code">{u.code}</span> {u.title}
             </p>
             <div className="cb-key-cols">
@@ -397,7 +411,7 @@ export function Back({
         ))}
         {checks.map((c) => (
           <div key={c.code} className="cb-key">
-            <p className="cb-script-head">
+            <p className="cb-script-head" data-toc={`${c.code} ${c.title}`}>
               <span className="bk-code">{c.code}</span> {c.title}
             </p>
             <div className="cb-key-cols">
@@ -469,20 +483,24 @@ export default function CourseBook({
           </p>
         </div>
       </section>
+      <PrintContents
+        rows={[
+          { id: "map", label: "Map of the book" },
+          { id: "intro", label: "How to use this book" },
+          ...unitRows(level, units, checks),
+          { id: "appx-audio", label: "Audio scripts" },
+          { id: "appx-key", label: "Answer key" },
+        ]}
+        note="Tap a line to go to its page. In the app or a PDF reader, open the contents or bookmarks list to jump to any part of a unit."
+      />
       <BookMap level={level} have={new Set(units.map((u) => u.no))} />
       <HowToUse ielts={isIeltsBook(level)} exam={isExamBook(level)} />
       {units.map((u) => (
         <Fragment key={u.code}>
           <Unit u={u} vn={vn} />
-          {checks
-            .filter(
-              (c) =>
-                (u.no === 6 && c.code.endsWith("-R1")) ||
-                (u.no === lastUnitOf(level) && !c.code.endsWith("-R1")),
-            )
-            .map((c) => (
-              <Check key={c.code} c={c} vn={vn} />
-            ))}
+          {checksAfter(level, u.no, checks).map((c) => (
+            <Check key={c.code} c={c} vn={vn} />
+          ))}
         </Fragment>
       ))}
       <Back units={units} checks={checks} />

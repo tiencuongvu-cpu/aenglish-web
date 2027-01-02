@@ -67,7 +67,7 @@ Q Based on the text, how does the speaker feel about the harvest?
 - He is angry that nobody came to help him with it. || Không nhắc tới người giúp.
 E "overtired" (mệt quá sức) với mùa táo mà "I myself desired" (chính mình đã mong).
 #CID M
-P A seismograph is an instrument that records earthquakes. In the simplest kind, a heavy weight hangs from a frame, and a pen is fixed to the weight. The pen touches a roll of paper. When the ground shakes, the frame and the paper shake with it. The weight is so heavy that it hardly moves at all. The line that the pen draws looks like a record of a pen that is jumping about. In fact, it is the paper that has moved.
+P A seismograph is an instrument that records earthquakes. In the simplest kind, a heavy weight hangs from a frame, and a pen is fixed to the weight. The pen touches a roll of paper. When the ground shakes, the frame and the paper shake with it. The weight is so heavy that it hardly moves at all. The line that the pen draws looks like a record of a pen that is jumping about. In fact, it is the paper that has moved. Newer instruments do the same work without a pen and can feel an earthquake on the other side of the world, but the idea behind them has not changed.
 Q According to the text, why does the pen stay almost still during an earthquake?
 + It is fixed to a weight that is too heavy to move much.
 - It is fixed to the frame, which does not shake. || Khung rung theo mặt đất; bút gắn vào quả NẶNG.
@@ -75,7 +75,7 @@ Q According to the text, why does the pen stay almost still during an earthquake
 - It records only earthquakes that are very weak. || Không nhắc động đất mạnh hay yếu.
 E "a pen is fixed to the weight... so heavy that it hardly moves".
 #COT E
-P A baker noticed that the pretzels in her shop sold better in the afternoon when the door was left open. She thinks that the smell of the pretzels brings people in from the street. She has written down what was sold each day since the spring.
+P A baker noticed that the pretzels in her shop sold better in the afternoon when the door was left open. She thinks that the smell of the pretzels brings people in from the street. She has written down what was sold each day since the spring. Her brother, who keeps the accounts, is not so sure. An open door may bring people in by itself, he says, because they can see that the shop is not closed. He has asked her not to buy a second oven until they know which of the two it is that sells the pretzels.
 Q Which finding, if true, would most directly support the baker's idea?
 + When the door was open but nothing was being baked, she sold no more pretzels than usual.
 - When the door was open, people in the shop said that it was too cold. || Nói về khách ĐÃ vào, không nói vì sao họ vào.
@@ -92,12 +92,13 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 E "marble" và "monuments" (đồ bằng đá) sẽ không sống lâu hơn "this powerful rhyme" (bài thơ này).
 #COQ M
 T Seedlings That Grew from 100 Acorns
+G bar
 R Where the acorns were|After one year|After three years
 R Left on the ground|4|1
 R Buried by jays|31|12
 R Planted by foresters|58|17
 P Jays are birds that bury acorns in the fall and do not find all of them again. A forest service compared this with the work of its own foresters. Planting by hand gave more young oaks, but it also cost a great deal of money, and the birds work for nothing. The service decided to leave the next planting to the jays. In the long run, its report said, the difference was small: ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + after three years, there were 17 seedlings from acorns planted by foresters and 12 from acorns buried by jays.
 - after one year, there were 58 seedlings from acorns planted by foresters and 31 from acorns buried by jays. || Sau MỘT năm chênh lệch lớn, và đó chưa phải "in the long run".
 - after three years, there were 12 seedlings from acorns buried by jays and 1 from acorns left on the ground. || Không có số của người trồng, nên không thấy "the difference".
@@ -112,7 +113,7 @@ Q Which choice most logically completes the text?
 - illnesses that people have as babies. || Trẻ sơ sinh hầu như không có; không nhắc bệnh tật.
 E Đậm vào mùa hè, có ở mặt và tay, không có ở chỗ che kín: do ÁNH NẮNG.
 #INF M
-P A badger's home, which is called a sett, may be used by the same family for more than a hundred years. The animals keep adding tunnels, and the earth that they dig out is pushed into heaps by the entrance. In one English field, archaeologists were not allowed to dig, because the ground was protected. They asked for permission to look through the heaps outside a sett instead. There they found pieces of Roman pottery and a coin. The badgers, without meaning to, had ______
+P A badger's home, which is called a sett, may be used by the same family for more than a hundred years. The animals keep adding tunnels, and the earth that they dig out is pushed into heaps by the entrance. A large heap may weigh as much as a truck. In one English field, archaeologists were not allowed to dig, because the ground was protected. They asked for permission to look through the heaps outside a sett instead. There they found pieces of Roman pottery and a coin. The badgers, without meaning to, had ______
 Q Which choice most logically completes the text?
 + done some of the digging for them.
 - shown them how old the sett was. || Đồ La Mã cho biết tuổi của di tích, không phải tuổi của hang lửng.

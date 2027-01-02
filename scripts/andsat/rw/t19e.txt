@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Earthworms come to the surface after rain because water has filled the holes that they dug. || Đoạn không giải thích điều này.
 E "do not look important... But they are always at work" rồi các ích lợi cho đất.
 #COT M
-P Almost everyone has walked into a room and then stood there wondering why. Psychologist Ines Falk claims that people who walk through a doorway are more likely to forget what they were about to do, and that the walking itself is not the cause.
+P Almost everyone has walked into a room and then stood there wondering why. Psychologist Ines Falk claims that people who walk through a doorway are more likely to forget what they were about to do, and that the walking itself is not the cause. Some of her colleagues are not persuaded. Anyone who has to walk to another room, they say, has had more time to forget, and has probably begun to think about something else along the way. Falk agrees that this must be allowed for, and she has planned her next study with it in mind.
 Q Which finding, if true, would most directly support Falk's claim?
 + People who walked ten meters through a doorway forgot more than people who walked ten meters across one room.
 - People who walked through a doorway forgot less when they had written down what they were about to do. || Ghi ra giấy giúp nhớ, không nói gì về vai trò của cửa.
@@ -92,12 +92,13 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 E "hand in hand" (cùng nhau) và "danced" (ăn mừng) khớp cả hai phần của nhận định.
 #COQ E
 T Books Borrowed From a School Library in One Week
+G bar
 R Kind of book|Printed|Audio
 R Stories|140|60
 R Science|45|15
 R History|20|35
 P Many schools now lend recorded books as well as printed ones. A school librarian expected pupils to choose printed books more often than audiobooks, whatever the subject was. For two of the three kinds of book, she was right. History was the exception: ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + pupils borrowed 35 audiobooks but only 20 printed books.
 - pupils borrowed 45 printed books but only 15 audiobooks. || Đó là sách khoa học.
 - pupils borrowed fewer printed books about history than printed stories. || Đúng nhưng so giữa các loại sách, không so sách in với sách nói.
@@ -112,7 +113,7 @@ Q Which choice most logically completes the text?
 - made more drivers choose streets without bends. || Không có chi tiết nào.
 E Trước kia không thấy nên đi chậm; nay thấy đường trống nên phóng nhanh: bớt cẩn thận.
 #INF M
-P A museum had two paintings of the same bridge. One was signed and dated 1861, and the other had neither a name nor a date. The people who worked there supposed that both had been painted in the same year. Then a visitor who knew the town noticed that in the painting without a date there was a clock on the tower beside the bridge. The clock, she said, had been put up in 1874. The second painting must therefore have been made ______
+P A museum had two paintings of the same bridge. One was signed and dated 1861, and the other had neither a name nor a date. The people who worked there supposed that both had been painted in the same year. The river in both of them was the same shade of green, and the same three boats were tied up beside the same steps. Then a visitor who knew the town noticed that in the painting without a date there was a clock on the tower beside the bridge. The clock, she said, had been put up in 1874. The second painting must therefore have been made ______
 Q Which choice most logically completes the text?
 + later than the first.
 - by someone who had never seen the bridge. || Người vẽ biết cả chiếc đồng hồ trên tháp.

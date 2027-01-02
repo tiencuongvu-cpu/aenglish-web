@@ -34,7 +34,7 @@ P The two brothers have ______ habits. One is asleep by nine and awake before th
 - similar || Ngược với chi tiết.
 E Một người ngủ sớm dậy sớm, một người thức khuya: trái ngược.
 #TSP E
-P Want to know how old a fish is? Look at its ear. Many fish have small stones in their ears that add a thin layer each day and a thicker one each year. By slicing a stone and counting the layers under a microscope, a scientist can tell a fish's age almost exactly. The layers can tell even more than that. They are thick when the fish had plenty to eat and thin when it did not, rather like the rings inside a tree.
+P Want to know how old a fish is? Look at its ear. Many fish have small stones in their ears that add a thin layer each day and a thicker one each year. By slicing a stone and counting the layers under a microscope, a scientist can tell a fish's age almost exactly. The layers can tell even more than that. They are thick when the fish had plenty to eat and thin when it did not, rather like the rings inside a tree. A very small stone, no larger than a grain of rice, may hold the story of ten summers.
 Q Which choice best states the main purpose of the text?
 + To describe a way of finding out the age of a fish
 - To explain how the ears of fish help them to hear || Không nói về nghe.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the researcher's claim?
 - Volunteers' stress levels were higher on weekdays than on weekends, whether or not they had heard any birds. || Không cho thấy tác dụng của tiếng chim.
 E Có đo căng thẳng, có so sánh với im lặng.
 #COT E
-P Poets have often written about cities at night, and some of them find the streets empty and sad. A student is writing about a poem set in a large city between midnight and dawn. Most of the people in it are at work. In the poem, the speaker describes the city as a place that never rests.
+P Poets have often written about cities at night, and some of them find the streets empty and sad. A student is writing about a poem set in a large city between midnight and dawn. Most of the people in it are at work. In the poem, the speaker describes the city as a place that never rests. The student wants to show that this restlessness comes from the people who keep the city going while others sleep, and that the speaker notices them with something like affection.
 Q Which quotation from the poem most effectively illustrates the claim?
 + "At three the trams still sing, at four the bakers wake; / the windows pass their light from hand to hand."
 - "I came here with a suitcase and a name; / the river took no notice of us both." || Nói về người mới đến.
@@ -112,7 +112,7 @@ P In the far north, the sun is low and weak for much of the year, and an animal 
 - grow fur more quickly. || Không có trong bài.
 E Màu đen hút nhiệt nhiều hơn: giúp giữ ấm.
 #INF M
-P When traffic is heavy, the usual answer is to build more space for cars, and the results are often good at first. A town built a new road to shorten the drive to the coast. For the first year, the trip took twenty minutes less. But the faster trip attracted more drivers, and by the third year the road was as crowded as the old one had been. The town's experience suggests that ______
+P When traffic is heavy, the usual answer is to build more space for cars, and the results are often good at first. A town built a new road to shorten the drive to the coast. For the first year, the trip took twenty minutes less. Shops near the beach were delighted, and the mayor was photographed beside the first car of the summer. But the faster trip attracted more drivers, and by the third year the road was as crowded as the old one had been. The town's experience suggests that ______
 + making a road faster can lead more people to use it.
 - fewer people wanted to visit the coast after the third year. || Đường đông hơn chứ không vắng đi.
 - the old road should not have been closed to drivers. || Không nói đường cũ bị đóng.

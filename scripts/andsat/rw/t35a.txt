@@ -43,7 +43,7 @@ Q Which choice best describes the overall structure of the text?
 - It describes a question that the speaker asked and then the answer that he was given. || Câu hỏi nằm ở cuối và không có ai trả lời.
 E Hai khổ song song: "I shot an arrow... I knew not where" / "I breathed a song... I knew not where".
 #TSP M
-P Some plants have found a way to travel without moving. Burdock seeds are covered with tiny hooks that catch in the fur of animals. Coconuts float from one island to another. **The sandbox tree relies on neither animals nor water.** When its fruit is ripe and dry, it bursts with a loud crack and throws its seeds as far as a hundred feet, at more than a hundred miles an hour. People who live near the tree have learned not to stand under it in the dry season.
+P Some plants have found a way to travel without moving. Burdock seeds are covered with tiny hooks that catch in the fur of animals. Coconuts float from one island to another. **The sandbox tree relies on neither animals nor water.** When its fruit is ripe and dry, it bursts with a loud crack and throws its seeds as far as a hundred feet, at more than a hundred miles an hour. People who live near the tree have learned not to stand under it in the dry season. Visitors who have not been told about it sometimes think that somebody has fired a gun.
 Q Which choice best states the function of the bolded sentence in the text as a whole?
 + It introduces a plant whose method differs from those described before it.
 - It gives a reason that the seeds of some plants travel farther than others. || Câu chỉ nói cây này không nhờ động vật hay nước, chưa nói vì sao hạt đi xa.
@@ -76,7 +76,7 @@ Q Based on the text, what did Landsteiner's experiment suggest about the earlier
 - Patients had probably been given their own blood by mistake. || Máu của chính mình thì KHÔNG vón cục, tức là an toàn.
 E Máu khác nhóm trộn vào thì vón; ghép đúng nhóm thì an toàn: trước kia chết vì máu KHÔNG HỢP.
 #COT M
-P Many teachers advise students to study in one quiet place. Psychologist Mirela Fontaine claims that students remember a list of words better if they study it in two different rooms, because each room gives them a separate set of reminders.
+P Many teachers advise students to study in one quiet place. Psychologist Mirela Fontaine claims that students remember a list of words better if they study it in two different rooms, because each room gives them a separate set of reminders. Her own students do not like to hear this. They have favorite chairs, they say, and they lose time when they have to pack up their books and move. She has asked them to try it for one week with lists of words that none of them has seen before, and to write down where they were sitting.
 Q Which finding, if true, would most directly support Fontaine's claim?
 + Students who studied a list once in each of two rooms recalled more words than those who studied it twice in the same room.
 - Students who studied a list in a quiet room recalled more words than those who studied it in a noisy room. || So yên tĩnh với ồn ào, không so một phòng với hai phòng.

@@ -85,7 +85,7 @@ Q Which choice best states the main idea of the text?
 E Đông thì thú ăn thịt ăn không xuể; còn ít mà vẫn đẻ trứng hớ hênh thì hết: cùng một lối sống, lúc lợi, lúc hại.
 K Đáp án nói về ý chính phải gồm cả hai thời kỳ (đông, ít). Bẫy "not hunters but hawks" thay một nguyên nhân bằng nguyên nhân khác, trong khi đoạn CỘNG hai nguyên nhân.
 #COT H
-P Trees in cities are often said to live shorter lives than trees in forests. Ecologist Rosa Imanov doubts that the city itself is to blame. She claims that most of the difference comes from the first few years after planting, when young street trees are often left without water, and that a street tree that gets through those years will live about as long as a forest tree.
+P Trees in cities are often said to live shorter lives than trees in forests. Ecologist Rosa Imanov doubts that the city itself is to blame. She claims that most of the difference comes from the first few years after planting, when young street trees are often left without water, and that a street tree that gets through those years will live about as long as a forest tree. The remedy that she proposes costs very little: a bag of water hung on each trunk for three summers. City officials have been polite about it. They would rather plant a thousand new trees, one of them told her, than look after the thousand planted last year.
 Q Which finding, if true, would most directly support Imanov's claim?
 + Among trees that had reached the age of ten, those on streets and those in forests lived to almost the same average age.
 - Among trees that had been planted in the same year, more of those in forests than of those on streets were alive ten years later. || Chỉ cho thấy cây phố chết nhiều lúc đầu, chưa cho biết cây sống sót thì sao.

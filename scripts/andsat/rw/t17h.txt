@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Chemists have shown that the price of an old violin depends on the amount of oil, resin, and iron that its varnish contains. || "What the varnish explains is the price" là nói mỉa về chuyện quảng cáo.
 E Hai ý: phân tích hóa học thấy vật liệu thường; chuyện bí mật do người buôn đàn tạo ra.
 #COT X
-P Economists have found that employees who eat lunch with their colleagues earn more, ten years later, than those who eat alone. Sociologist Ilse Brandvold rejects the usual inference that shared lunches build useful friendships. In her view, the lunches do nothing at all: outgoing people both seek company at lunch and do well in their careers.
+P Economists have found that employees who eat lunch with their colleagues earn more, ten years later, than those who eat alone. Sociologist Ilse Brandvold rejects the usual inference that shared lunches build useful friendships. In her view, the lunches do nothing at all: outgoing people both seek company at lunch and do well in their careers. The friendships are real enough, she says, but they are no more the cause of the later success than an umbrella is the cause of rain. A firm that hoped to raise wages by building a larger lunchroom would, if she is right, be wasting its money. Nobody has yet been asked to build one.
 Q Which finding, if true, would most seriously weaken Brandvold's view?
 + At a firm that assigned employees to lunch groups at random, those who were assigned to eat with others earned more ten years later than those who were not.
 - At a firm where most employees ate with colleagues, outgoing employees were promoted more often than quiet ones were. || Phù hợp với bà: người cởi mở thành công hơn.
@@ -103,7 +103,7 @@ Q Which choice most effectively uses data from the table to complete the text?
 - the districts cannot be compared, since 4,000 students were tested in Ashby and only 200 were tested in Colne. || Có thể đổi phần trăm ra số học sinh để so.
 E Đổi ra số em: 5% của 4.000 = 200; 30% của 200 = 60. Câu hỏi là số học sinh, không phải điểm phần trăm.
 #INF H
-P The oldest surviving copies of the play all lack its third scene, and editors have long assumed that the scene was added by a later hand. One objection has been overlooked. In the second scene, a servant is sent to fetch a lamp; in the fourth, the lamp is on the table, and a character complains of how long it took to come. In the copies without the third scene, the servant leaves and the lamp appears in the same moment. The complaint makes sense only if ______
+P The oldest surviving copies of the play all lack its third scene, and editors have long assumed that the scene was added by a later hand. One objection has been overlooked. In the second scene, a servant is sent to fetch a lamp; in the fourth, the lamp is on the table, and a character complains of how long it took to come. In the copies without the third scene, the servant leaves and the lamp appears in the same moment. Directors have usually covered the awkwardness with a little music. The complaint makes sense only if ______
 Q Which choice most logically completes the text?
 + something once stood between the two scenes, whether or not it was the scene that we now have.
 - the third scene that we now have was written by the author of the rest of the play. || Đi quá: chỉ chứng minh từng có một khoảng giữa, không chứng minh chính cảnh này là bản gốc.

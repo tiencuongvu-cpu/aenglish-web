@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - People in Alaska today make their bread in the same way as the miners did during the gold rush. || Đoạn nói về cái tên, không nói cách làm bánh ngày nay.
 E Bột chua, rồi tên gọi thợ mỏ, rồi tên gọi người sống lâu năm ở Alaska.
 #COT M
-P Geese that fly in a V are thought to save strength, because each bird gets a lift from the air behind the wing of the bird in front. Biologist Arno Heikkinen claims that the hardest place in the V is therefore the front.
+P Geese that fly in a V are thought to save strength, because each bird gets a lift from the air behind the wing of the bird in front. Biologist Arno Heikkinen claims that the hardest place in the V is therefore the front. The birds cannot tell us whether they agree. They do change places, however. Every so often, the one in front drops back and another moves up to take its turn, and the V goes on as before. People who watch from the ground often count the birds but seldom notice that the leader is no longer the same one.
 Q Which finding, if true, would most directly support Heikkinen's claim?
 + The hearts of birds at the front beat faster than the hearts of the birds that flew behind them.
 - The birds at the front were usually older than the birds that flew behind them. || Tuổi không cho biết chỗ nào mệt hơn.
@@ -92,12 +92,13 @@ Q Which quotation from the play most effectively illustrates the student's claim
 E "what fools these mortals be": con người thật ngốc.
 #COQ E
 T Popcorn Sold at a Cinema on One Day
+G bar
 R Time of show|Small|Medium|Large
 R Morning|42|15|6
 R Afternoon|30|38|21
 R Evening|12|33|47
-P The manager of a cinema wants to know which size of popcorn to have ready before each show. Her table shows that people do not buy the same size all day long. In the morning, most people buy a small box. In the evening, however, the large box sells best: ______
-Q Which choice most effectively uses data from the table to complete the text?
+P The manager of a cinema wants to know which size of popcorn to have ready before each show. Her chart shows that people do not buy the same size all day long. In the morning, most people buy a small box. In the evening, however, the large box sells best: ______
+Q Which choice most effectively uses data from the graph to complete the text?
 + 47 large boxes were sold then, but only 12 small ones.
 - 42 small boxes were sold then, but only 6 large ones. || Đây là buổi sáng.
 - 38 medium boxes were sold then, but only 21 large ones. || Đây là buổi chiều.

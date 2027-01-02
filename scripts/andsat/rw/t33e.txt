@@ -42,7 +42,7 @@ Q Which choice best describes the overall structure of the text?
 - It describes how the speaker learned to add and measure and then how he taught others. || Người nói chỉ ngồi nghe, không dạy ai.
 E Nửa đầu: con số, biểu đồ trong giảng đường. Nửa sau: bỏ ra ngoài, lặng nhìn sao trời.
 #TSP E
-P Jellyfish blooms can cause trouble in unexpected places. In 2013, a power station in Sweden had to be shut down for several days. The station took in seawater to cool its machines, and a huge group of jellyfish had been drawn into the pipes along with it. Workers had to clear the pipes by hand before the station could be started again. Similar events have been reported in Japan, Scotland, and Israel.
+P Jellyfish blooms can cause trouble in unexpected places. In 2013, a power station in Sweden had to be shut down for several days. The station took in seawater to cool its machines, and a huge group of jellyfish had been drawn into the pipes along with it. Workers had to clear the pipes by hand before the station could be started again. Similar events have been reported in Japan, Scotland, and Israel. The animals are soft and weigh very little, but there may be a great many of them, and a pipe does not care what it is blocked with.
 Q Which choice best states the main purpose of the text?
 + To show how jellyfish can interrupt the work of power stations
 - To explain why jellyfish are found only in warm water || Đoạn nhắc Thụy Điển, Scotland và không bàn nước ấm hay lạnh.
@@ -75,7 +75,7 @@ Q According to the text, what did scientists learn about the rock of the Atlanti
 - Most of the rock had come from the coast of South America. || Đá mới sinh ra ở GIỮA đại dương, không từ bờ.
 E "older the farther it lay from that line": càng gần dãy núi càng TRẺ.
 #COT E
-P In many cities, people who ride the same bus every morning never speak to one another. Psychologist Amara Lindqvist claims that riders would like to talk but stay silent because each of them believes that the others do not want to.
+P In many cities, people who ride the same bus every morning never speak to one another. Psychologist Amara Lindqvist claims that riders would like to talk but stay silent because each of them believes that the others do not want to. She began to wonder about it on her own way to work. For two years she had stood beside a man with a cello, and it had never crossed her mind to ask him about it. On the day he moved away, he told her that he had always been sorry that she did not like to talk.
 Q Which finding, if true, would most directly support Lindqvist's claim?
 + On a survey, most riders said that they would enjoy a conversation but that the other riders would not.
 - On a survey, most riders said that they preferred reading to any kind of conversation. || Trái với ý "would like to talk".
@@ -105,7 +105,7 @@ Q Which choice most effectively uses data from the graph to complete the text?
 - traps under trees visited only by birds held 46 seeds on average, while those under trees visited only by bats held 31. || Đọc sai số: 46 là cây mở cho cả hai, 31 là chỉ chim.
 E Muốn so chim với dơi phải đặt hai cột "only" cạnh nhau: 31 và 12.
 #INF E
-P The first people to draw maps of the coast of Antarctica worked from ships. They drew what they could see, which was the edge of the ice. In many places, however, the ice reaches far out over the sea, and the land lies miles behind it. Only when radar could look through the ice were scientists able to draw the edge of the land itself. They found that the earlier maps had, in many places, made the land look ______
+P The first people to draw maps of the coast of Antarctica worked from ships. They drew what they could see, which was the edge of the ice. The work was cold and dangerous, and their maps were used for many years by everyone who came after them. In many places, however, the ice reaches far out over the sea, and the land lies miles behind it. Only when radar could look through the ice were scientists able to draw the edge of the land itself. They found that the earlier maps had, in many places, made the land look ______
 Q Which choice most logically completes the text?
 + larger than it is.
 - colder than it is. || Bản đồ bờ biển không thể hiện nhiệt độ.

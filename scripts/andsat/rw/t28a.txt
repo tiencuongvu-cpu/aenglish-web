@@ -104,12 +104,13 @@ E "Heard melodies are sweet, but those unheard are sweeter": nhạc tưởng tư
 K Nhận định có chữ "above", nên trích dẫn phải có SO SÁNH HƠN giữa cái thật và cái tưởng tượng.
 #COQ X
 T Customers Entering a Shop per Hour, Before and After Its Door Was Changed
+G bar
 R Weather|Swinging door|Revolving door
 R Mild|64|60
 R Cold|41|59
 R Hot|44|58
 P A shop on a windy corner replaced its swinging door with a revolving one, which keeps the air of the street from blowing in. The owner had been warned that people dislike revolving doors, and that some would walk past. When she counted her customers over the next year, she concluded that the warning had been right but that it had not mattered. In mild weather, she reasoned, the door had nothing to offer but the trouble of pushing it. At other times, however, a shop that was comfortable inside was worth the trouble. Her figures bear out both parts of this reasoning: ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + in mild weather the number of customers per hour fell from 64 to 60, but in cold weather it rose from 41 to 59, and in hot weather from 44 to 58.
 - with the revolving door, the number of customers per hour was almost the same in mild, cold, and hot weather, at 60, 59, and 58. || Chỉ có cột cửa xoay; không cho thấy cửa mới làm giảm hay tăng khách.
 - in cold weather the number of customers per hour rose from 41 to 59, and in hot weather it rose from 44 to 58, a gain of 18 and of 14. || Thiếu phần đầu: lời cảnh báo ĐÚNG khi thời tiết dễ chịu.

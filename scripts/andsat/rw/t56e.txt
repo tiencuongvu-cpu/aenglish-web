@@ -93,11 +93,12 @@ E Claim: một mảnh nước KHÁC ("a foreign field") trở thành của nư�
 #COQ H
 P A music teacher believed that students who learned to read notes first and only then touched an instrument would play better in the end. He taught one group in that way and another by ear, and he tested both on the same pieces. His colleague looked at the results and agreed with him only in part. Learning to read first did help, she said, but only with music that the students had not seen before, and ______
 T Average Score out of 100 after One Year
+G bar
 R Task | Notes first | By ear first
 R Playing a new piece from the page | 74 | 51
 R Playing a piece that they had practiced | 80 | 81
 R Playing back a melody that they had heard | 42 | 69
-Q Which choice most effectively uses data from the table to complete the statement?
+Q Which choice most effectively uses data from the graph to complete the statement?
 + on a piece that they had practiced, the two groups scored almost the same, at 80 and 81.
 - on a new piece that was played from the page, the first group scored 74 and the second 51. || Đây là phần "did help" đã nêu ở trước, không phải phần giới hạn "but only".
 - the first group scored higher on a piece that they had practiced than on a new one, at 80 and 74. || So hai bài trong cùng một nhóm, không so hai cách học.

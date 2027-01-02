@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Quicksand can be escaped easily by a person who is strong enough to pull a foot straight out. || Lực ấy bằng lực nhấc một chiếc ô tô.
 E Không nuốt chửng được, nhưng giữ chặt chân cho tới khi thủy triều lên.
 #COT M
-P Seeing somebody yawn can make a person yawn too. Dogs do it, and so do some monkeys, and nobody is quite sure what it is for. Psychologist Ines Carvalho claims that yawns spread more easily between people who are close to each other than between strangers.
+P Seeing somebody yawn can make a person yawn too. Dogs do it, and so do some monkeys, and nobody is quite sure what it is for. Psychologist Ines Carvalho claims that yawns spread more easily between people who are close to each other than between strangers. She became curious about it during a long train journey, when her sister yawned and she at once did the same, while a man across the aisle who had yawned for an hour had had no effect on her. One journey proves nothing, as she is the first to say. She may simply have been looking at her sister more often.
 Q Which finding, if true, would most directly support Carvalho's claim?
 + People who were shown videos of friends and of strangers yawned more often after a friend had yawned.
 - People who were shown videos of strangers yawned more often in the evening than they did in the morning. || So giờ trong ngày, không so thân với lạ.
@@ -105,7 +105,7 @@ Q Which choice most effectively uses data from the graph to complete the text?
 - grass is the coolest of the three surfaces both in the sun and in the shade. || Không nói gì tới nơi nên trồng cây.
 E "where the shade will do the most good" = nơi nhiệt độ GIẢM nhiều nhất: nhựa đường 61 − 37 = 24, cỏ 38 − 28 = 10.
 #INF M
-P Chili peppers burn the tongue, and one might think that the plant would do better if nobody minded eating them. Mice and other small mammals do mind. When they are given peppers that have been bred without the heat, they chew them up, seeds and all, and the seeds never grow. Birds cannot taste the heat at all. They swallow the peppers whole, and the seeds pass through them unharmed and are dropped far away. The heat, then, seems to help the plant by ______
+P Chili peppers burn the tongue, and one might think that the plant would do better if nobody minded eating them. Mice and other small mammals do mind. Offered one of the peppers in the wild, a mouse will take a bite, drop it, and not come back to that plant again. When they are given peppers that have been bred without the heat, they chew them up, seeds and all, and the seeds never grow. Birds cannot taste the heat at all. They swallow the peppers whole, and the seeds pass through them unharmed and are dropped far away. The heat, then, seems to help the plant by ______
 Q Which choice most logically completes the text?
 + keeping away the animals that would destroy its seeds.
 - teaching birds which of the peppers are ready to be eaten. || Chim không nếm được vị cay.

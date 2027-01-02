@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Researchers disagree about whether the lullabies of distant cultures are as similar as they seem to be. || Tranh luận là VÌ SAO giống, không phải có giống hay không.
 E Kết luận của đoạn ở câu cuối: mỗi nơi tự tìm ra điều trẻ chịu nghe, nên giống nhau mà không cần chung gốc.
 #COT H
-P Forty-one circles of stone stand on a dry plain, and the largest could hold a small village. No roof ever covered any of them. Archaeologist Iman Farouk argues that the circles were built as pens for livestock and not, as is often supposed, as places of ceremony.
+P Forty-one circles of stone stand on a dry plain, and the largest could hold a small village. No roof ever covered any of them. Archaeologist Iman Farouk argues that the circles were built as pens for livestock and not, as is often supposed, as places of ceremony. The older explanation has had a long life, he says, partly because it cannot easily be tested. Almost anything that is large, round, and hard to explain has at some time been called a temple. Herders, by contrast, are dull company, and nobody has ever painted them by moonlight.
 Q Which finding, if true, would most directly support Farouk's argument?
 + Soil inside the circles contains far more of the phosphorus left by animal dung than soil just outside them does.
 - The circles stand within a day's walk of a river at which herders are known to have watered their animals. || Gần sông chỉ cho thấy có người chăn nuôi trong vùng, không nói vòng đá để làm gì.
@@ -113,7 +113,7 @@ P Medical students in one study were asked to rate their skill at reading X-rays
 - a tendency of beginners to give the ratings that were expected. || Không có thông tin về việc trả lời cho vừa lòng.
 E Biết nhiều hơn thì thấy rõ chỗ mình chưa giải thích được: thước đo tự đánh giá khắt khe hơn.
 #INF H
-P In a certain valley, terraces built five centuries ago still hold soil on the slopes. When half of the terraced farms were abandoned in the 1960s, geologists expected the walls to fail and the soil to wash into the river. They did fail, but only on farms that lay between other abandoned farms. Where even one neighbor continued to farm, the walls above and below his land mostly stood, for he cleared the drains that all of them shared. The survival of a terrace, it seems, ______
+P In a certain valley, terraces built five centuries ago still hold soil on the slopes. Each is a low wall of fitted stones with a narrow field behind it. When half of the terraced farms were abandoned in the 1960s, geologists expected the walls to fail and the soil to wash into the river. They did fail, but only on farms that lay between other abandoned farms. Where even one neighbor continued to farm, the walls above and below his land mostly stood, for he cleared the drains that all of them shared. The survival of a terrace, it seems, ______
 + depends less on who owns it than on whether anyone nearby maintains the system.
 - depends mainly on the skill of the builders who first laid its walls long ago. || Mọi bức tường cùng thời, cùng tuổi, mà kết cục khác nhau.
 - is assured as long as the slope on which it stands has not been abandoned entirely. || Quá mạnh: tường giữa các trại bỏ hoang vẫn sập dù thung lũng còn người.

@@ -42,7 +42,7 @@ Q Which choice best describes the overall structure of the text?
 - It lists the features of a farm in order to show how much the uncle knows about growing fruit. || Danh sách chỉ làm nền cho sự né tránh.
 E Giọng bán ngựa, không chỉ cánh đồng phía bắc, bị hỏi thì khen hàng rào: ông đang né một điều gì đó.
 #TSP H
-P Economists have long known that people value an object more once they own it. **It is tempting to call this a simple mistake.** Yet owners often know things that buyers cannot: how the coat has worn, where the bicycle sticks. A seller who asks for more than a stranger offers may be pricing that knowledge. Whether this accounts for the whole effect is doubtful, but it surely accounts for some of it.
+P A mug that was worth three dollars in the shop becomes worth six once it has sat for a day on one's own desk. Economists have long known that people value an object more once they own it. **It is tempting to call this a simple mistake.** Yet owners often know things that buyers cannot: how the coat has worn, where the bicycle sticks. A seller who asks for more than a stranger offers may be pricing that knowledge. Whether this accounts for the whole effect is doubtful, but it surely accounts for some of it.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It raises an interpretation that the text goes on to complicate.
 - It states the conclusion that the evidence in the text supports. || Câu sau mở bằng "Yet", tức là không ủng hộ hẳn.
@@ -84,7 +84,7 @@ Q Which finding, if true, would most directly support Castell's argument?
 E Cần phân biệt hai cách giải thích. Cùng những con chim (đeo vòng), tiếng ồn mất đi, cao độ hạ xuống: từng cá thể có điều chỉnh.
 K Khi đề cho hai cách giải thích cạnh tranh, tìm đáp án mà CHỈ một bên tiên đoán được. Đáp án chỉ lặp lại hiện tượng ban đầu luôn là bẫy.
 #COT H
-P For most of the 1840s, people who read the newspapers in one port learned almost every morning of some new robbery or fight beside the docks. Historian Leila Mansour contends that the city's newspapers exaggerated the danger of its waterfront in order to win support for a new police force.
+P For most of the 1840s, people who read the newspapers in one port learned almost every morning of some new robbery or fight beside the docks. Historian Leila Mansour contends that the city's newspapers exaggerated the danger of its waterfront in order to win support for a new police force. Fear was good for business, in her view: a paper that could promise its readers a new crime each morning sold better than one that could not. The stories were also useful to the city's leaders, who had asked for money to pay for policemen and had twice been refused.
 Q Which finding, if true, would most seriously weaken Mansour's claim?
 + Hospital and court records from the same years show rates of waterfront violence at least as high as those the newspapers reported.
 - The newspapers printed more stories about the waterfront in the year before the police force was created than in the year after. || Ủng hộ hoặc trung tính với luận điểm.
@@ -93,20 +93,21 @@ Q Which finding, if true, would most seriously weaken Mansour's claim?
 E Luận điểm đứng trên chữ "exaggerated". Nếu số liệu độc lập cao bằng hoặc hơn báo đăng thì không có phóng đại.
 #COQ H
 T Seed Germination After Five Weeks (percent)
+G bar
 R Treatment|Species A|Species B
 R No treatment|12|58
 R Smoke only|15|57
 R Heat only|14|21
 R Smoke and heat|71|20
 P Two shrub species grow in a region where wildfires are common. A student claims that Species A depends on fire for germination in a way that neither heat nor smoke alone can replace, whereas Species B is harmed by one feature of fire but not by the other. Which data best support the claim?
-Q Which choice best describes data from the table that support the student's claim?
+Q Which choice best describes data from the graph that support the student's claim?
 + Species A reached 71% only with smoke and heat together, while Species B fell from 58% to 21% with heat but stayed at 57% with smoke.
 - Species A had the lowest percentage of any species with no treatment, at 12%, while Species B had the highest percentage, at 58%, under the same conditions. || Chỉ nói khi không xử lý, chưa đụng tới khói và nhiệt.
 - Species A reached 71% with smoke and heat together, while Species B reached only 20%, the lowest percentage recorded for that species. || Thiếu số liệu từng yếu tố riêng, nên chưa chứng minh "neither alone" và "one but not the other".
 - Species B germinated at a higher rate than Species A did with no treatment, with smoke only, and with heat only, but not with both together. || So hai loài với nhau, không tách tác động từng yếu tố.
 E Luận điểm có hai nửa. A: chỉ kết hợp mới lên 71 (riêng lẻ 15 và 14). B: nhiệt làm giảm còn 21, khói thì không (57). Chỉ một đáp án phủ cả hai nửa.
 #INF H
-P In one valley, farmers have for centuries planted potatoes of many varieties in a single field, though a few varieties yield far more than the rest. Agronomists who persuaded some families to plant only the best varieties saw harvests rise for four years. In the fifth year a disease that attacks those varieties destroyed nearly the whole crop, while mixed fields lost about a tenth. The farmers' practice, then, may be best understood as ______
+P In one valley, farmers have for centuries planted potatoes of many varieties in a single field, though a few varieties yield far more than the rest. Visitors who asked why were told only that it had always been done, an answer that the visitors wrote down without much comment. Agronomists who persuaded some families to plant only the best varieties saw harvests rise for four years. In the fifth year a disease that attacks those varieties destroyed nearly the whole crop, while mixed fields lost about a tenth. The farmers' practice, then, may be best understood as ______
 + a way of avoiding ruinous years at the cost of larger harvests in ordinary ones.
 - a tradition that has continued although it no longer serves the farmers' interests. || Năm thứ năm cho thấy nó có ích.
 - a method of discovering which varieties of potato yield the most in a given valley. || Họ đã biết loại nào năng suất cao.

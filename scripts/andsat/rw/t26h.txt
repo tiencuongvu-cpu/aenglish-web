@@ -104,17 +104,18 @@ E "belied with false compare" = bị nói sai đi bằng những so sánh giả 
 K Nhận định cần: lời khen CỦA NGƯỜI KHÁC + KHÔNG THẬT. Chỉ một trích dẫn có từ mang nghĩa dối trá: "belied", "false".
 #COQ X
 T Average Number of Errors in a Page of Typing
+G bar
 R Typist|Quiet room|Noisy room|Noisy room, after two weeks
 R Beginners|14|22|21
 R Experts|3|9|4
 P An office manager moved the typists into a noisy room and was told that the noise had caused more errors. Everyone would get used to it, he replied. After two weeks he announced that he had been right, and he pointed out that the average for the whole office had come down. A clerk who had kept the two groups apart in her records said that he had been right about some of the typists and wrong about others: ______
-Q Which choice most effectively uses data from the table to complete the clerk's statement?
+Q Which choice most effectively uses data from the graph to complete the clerk's statement?
 + the experts, who had made 9 errors a page at first, made only 4 after two weeks, but the beginners, who had made 22, still made 21.
 - the experts made only 4 errors a page after two weeks in the noisy room, but the beginners made 21, which is more than five times as many. || So hai nhóm với nhau, không cho thấy ai ĐÃ QUEN; người mới vốn mắc nhiều lỗi hơn.
 - the beginners made 8 more errors a page in the noisy room than in the quiet one, while the experts made only 6 more. || Nói tác động ban đầu của tiếng ồn, không nói việc quen dần.
 - the experts made 4 errors a page after two weeks, nearly the same as the 3 that they had made in the quiet room. || Chỉ chứng minh phần ông ta ĐÚNG, thiếu nhóm mà ông ta sai.
 E "get used to it" = lỗi giảm từ lúc mới vào phòng ồn tới hai tuần sau. Chuyên gia 9 → 4 (đúng), người mới 22 → 21 (sai).
-K Hai yêu cầu: đúng CỘT (ồn lúc đầu so với sau hai tuần) và đủ HAI nhóm. Mỗi đáp án sai hỏng một trong hai.
+K Hai yêu cầu: đúng MÀU CỘT (ồn lúc đầu so với sau hai tuần) và đủ HAI nhóm. Mỗi đáp án sai hỏng một trong hai.
 #INF X
 P Doctors in one country were asked to report every case of a rare illness of the skin. In the first year there were 40 reports, and in the third there were 400. The newspapers wrote of an epidemic. A statistician looked at the patients rather than the reports. If the illness were spreading, she reasoned, those who had it in the third year should have been, on the whole, people who had only just fallen ill. Most of them had had it for more than ten years. She did not conclude that the doctors were at fault for the alarm. She concluded that ______
 Q Which choice most logically completes the text?

@@ -67,7 +67,7 @@ Q According to the text, what is true about Mr. Bennet?
 - He believes that his wife is wiser than he is. || Đoạn tả bà "mean understanding", không nêu ý ông nghĩ vậy.
 E "The experience of three-and-twenty years had been insufficient to make his wife understand his character": 23 năm vẫn chưa hiểu.
 #CID M
-P Rice farmers in Bali share water that flows down through terraces on the hillsides. For centuries, the farmers have met in small temples to decide when each group will flood its fields. In the 1970s, officials urged farmers to ignore the schedule and plant as often as they could. Insects that had once starved when all the fields were dry together now moved from one wet field to the next, and harvests fell. The old schedule was soon restored.
+P Rice farmers in Bali share water that flows down through terraces on the hillsides. For centuries, the farmers have met in small temples to decide when each group will flood its fields. In the 1970s, officials urged farmers to ignore the schedule and plant as often as they could. Insects that had once starved when all the fields were dry together now moved from one wet field to the next, and harvests fell. The old schedule was soon restored. Nobody since then has proposed a better one, and the meetings in the temples continue.
 Q Which choice best states the main idea of the text?
 + A traditional schedule for sharing water also protected the farmers' crops from insects.
 - Officials persuaded farmers in Bali that insects were the main threat to their harvests. || Lời khuyên của quan chức là trồng nhiều vụ, và chính nó gây ra sâu bọ.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Rice grown on hillsides needs less water than rice that is grown in other kinds of fields. || Không có so sánh này.
 E Lịch tưới cũ làm các ruộng cùng khô nên sâu chết đói; bỏ lịch thì sâu lan và mất mùa.
 #COT E
-P In many species of ants, the members of a nest work together and drive away ants from other nests. How they tell one another apart is not obvious, since all of them look alike. Biologist Karin Lund claims that in one such species, ants recognize members of their own nest by smell.
+P In many species of ants, the members of a nest work together and drive away ants from other nests. How they tell one another apart is not obvious, since all of them look alike. Biologist Karin Lund claims that in one such species, ants recognize members of their own nest by smell. She keeps several nests in glass boxes in her laboratory, and she marks the ants with tiny spots of paint so that she can follow them. To her own eye, she says, an ant without paint could belong to any of the boxes. The ants themselves hardly ever make a mistake.
 Q Which finding, if true, would most directly support Lund's claim?
 + Ants attacked a member of their own nest after it had been washed and rubbed with the scent of another nest.
 - Ants from two different nests were seen searching for food in the same area at the same time of day. || Không cho biết chúng nhận ra nhau ra sao.
@@ -92,19 +92,20 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 E "Sorry I could not travel both": tiếc vì không đi được cả hai.
 #COQ E
 T Average Hours of Sleep per Night in One Study
+G bar
 R Age group|Weeknights|Weekends
 R 10-12|9.1|9.6
 R 13-15|7.8|9.3
 R 16-18|6.9|9.2
 P Researchers recorded how long students of different ages slept. They found that older students slept less than younger students on weeknights but that the difference nearly disappeared on weekends. For instance, students aged 16 to 18 slept an average of ______
-Q Which choice most effectively uses data from the table to complete the example?
+Q Which choice most effectively uses data from the graph to complete the example?
 + 6.9 hours on weeknights, compared with 9.1 for the youngest group, but 9.2 hours on weekends, compared with 9.6.
 - 6.9 hours on weeknights, which was less than the 7.8 hours that students aged 13 to 15 slept on weeknights. || Chỉ có ngày thường, thiếu cuối tuần.
 - 9.2 hours on weekends, which was a good deal more than the 6.9 hours that they slept on weeknights. || Chỉ có một nhóm tuổi, không so với nhóm nhỏ hơn.
 - 9.2 hours on weeknights, compared with 9.6 for the youngest group, but 6.9 hours on weekends, compared with 9.1. || Đảo ngược hai cột.
 E Nhận định so lớn với nhỏ ở CẢ hai loại đêm: ngày thường cách 2,2 giờ, cuối tuần chỉ cách 0,4 giờ.
 #INF M
-P Some birds that live on remote islands show no fear of people. When a visitor walks up to them, they do not fly away. Birds of closely related species on the mainland, where foxes and cats are common, fly off as soon as anyone comes near. The islands where the fearless birds live have never had any large animals that hunt birds. It is likely, therefore, that the island birds ______
+P Some birds that live on remote islands show no fear of people. When a visitor walks up to them, they do not fly away. Sailors used to write home about it with astonishment. Birds of closely related species on the mainland, where foxes and cats are common, fly off as soon as anyone comes near. The islands where the fearless birds live have never had any large animals that hunt birds. It is likely, therefore, that the island birds ______
 Q Which choice most logically completes the text?
 + never needed to develop the habit of fleeing.
 - have learned that people will bring them food. || Không nói tới việc cho ăn.

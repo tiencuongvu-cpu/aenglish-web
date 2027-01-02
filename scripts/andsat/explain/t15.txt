@@ -52,11 +52,11 @@ B Có "the noise of rumors" ở cuối, nhưng ta không biết tin đồn nói 
 C Không có câu nào kể về ngày hôm trước.
 M Văn bản chỉ có hai câu thì cấu trúc thường là hai bước. Tóm mỗi câu bằng ba chữ (quân nghỉ, quân dậy) rồi so với đáp án.
 
-@t15a.7 b59d4a
+@t15a.7 aea09c
 S Câu trước: kỹ sư mổ xem ruột gấu túi wombat.
 S Câu in đậm: họ thấy vách ruột "stretch unevenly, with stiff bands beside soft ones". Đây là điều quan sát được.
 S Câu sau dùng nó để giải thích: chỗ cứng chỗ mềm ép thành mặt phẳng và góc nhọn. Đáp án A.
-B Ứng dụng trong nhà máy là ở câu CUỐI.
+B Ứng dụng trong nhà máy là ở phần CUỐI đoạn.
 C Bài không nói vì sao chọn những con chết trên đường.
 D Điều người ta từng tưởng là wombat tự ép phân thành khối, ở câu hai.
 M Quan sát và giải thích là hai việc khác nhau. "They found that..." là quan sát, còn câu kể nó hoạt động ra sao là giải thích.
@@ -88,7 +88,7 @@ B Không có loài chim biển nào khác để so.
 C Gió nhanh ở lớp TRÊN mới cho tốc độ. Bay sát sóng chỉ là nửa vòng.
 M "The method has one weakness" chia bài làm hai: cách làm và điểm yếu. Đáp án tốt nhắc tới cả hai nửa.
 
-@t15a.11 bd54de
+@t15a.11 722982
 S Castellanos: chuồn chuồn không "merely drift with the wind" mà tự chọn hướng.
 S Muốn tách hai khả năng thì cần ngày gió thổi NGƯỢC hướng bay.
 S A: gió thổi về bắc mà chúng vẫn bay về nam. Trôi theo gió thì không thể như vậy.
@@ -115,7 +115,7 @@ C Sáu cây bị ăn là do LỢN. Đáp án này đọc nhầm cột.
 D Số đúng của Périgord, nhưng thiếu chó để so và bỏ ví dụ Alba.
 M Câu có "yet" nêu điều trái lẽ thường. Số liệu đúng phải giải được điều đó, không phải nhắc lại nó.
 
-@t15a.14 f4cb80
+@t15a.14 98f74f
 S Nhãn cũ: áo của một quý bà Nhật. Endo tìm thấy hai điều không khớp.
 S Một: áo kimono thường may để tháo ra giặt, chiếc này may chặt, tháo là rách lụa. Hai: tay áo theo mốt PARIS khoảng năm 1890.
 S Vậy áo được làm cho người châu Âu mua, không cho phụ nữ ở Nhật: C.
@@ -322,7 +322,7 @@ C Nhà đã xây xong, chỉ nhỏ.
 D Ai biết truyện sẽ nhớ cơn lốc, nhưng đoạn này chưa nhắc tới gió.
 M For giữa câu, sau dấu phẩy, thường là because trong văn cũ. Và chỉ dùng điều có trong đoạn, kể cả khi bạn đã đọc cả truyện.
 
-@t15e.10 f0e7c6
+@t15e.10 979804
 S Réaumur thấy ong bắp cày nhai gỗ làm tổ giấy, gợi ý con người làm giấy từ cây.
 S Ông không thử, và "no one took up his idea during his lifetime".
 S Hơn một thế kỷ sau mới có nhà máy làm vậy. B gom cả ý tưởng lẫn sự chậm trễ.
@@ -331,7 +331,7 @@ C Ông không chế tạo cái máy nào.
 D "No one took up his idea" nghĩa là ông KHÔNG thuyết phục được ai.
 M "During his lifetime... More than a century later": chuyện người đi trước thời đại. Ý chính có hai nửa là nghĩ ra sớm và được dùng muộn.
 
-@t15e.11 384506
+@t15e.11 da5663
 S Weiss: chim tìm hạt nhờ NHỚ chỗ, không nhờ NGỬI.
 S Muốn thử thì bỏ mùi đi: lén lấy hạt ra.
 S C: hạt đã mất mà chim vẫn đào đúng chỗ. Không còn mùi, chỉ còn trí nhớ.
@@ -358,7 +358,7 @@ C Gán 10 cho huỳnh quang và 4 cho LED, lệch một hàng.
 D Thiếu huỳnh quang, nên không thấy "the two" gần nhau.
 M "The two" và "either kind" là đại từ: quay lại tìm đúng tên hai thứ. Bảng có bốn loại nhưng câu chuyện chỉ dùng ba.
 
-@t15e.14 2b9731
+@t15e.14 b7d9a2
 S Chữ rune toàn nét thẳng, và không có nét NGANG.
 S Chúng được khắc lên gỗ. Nét khắc cùng chiều thớ gỗ khó nhìn và dễ làm nứt gỗ.
 S Bỏ nét ngang là để hợp với gỗ: D.
@@ -574,7 +574,7 @@ B Bài không so thời gian hai bên được gọi là hành tinh.
 C Không phải do đo sai. Sao Diêm Vương vẫn như cũ.
 M Câu "What had changed was..." trả lời thẳng cho điều gây thắc mắc. Ví dụ lịch sử ở cuối (Ceres) lặp lại đúng ý đó, nên ý chính phải khớp cả hai.
 
-@t15h.11 d01ada
+@t15h.11 5331ed
 S Amoroso: đọc trước KHÔNG có lỗi. Lỗi ở chỗ chữ của tiếng mới GIỐNG chữ tiếng mẹ đẻ.
 S Muốn thử thì cần người đọc trước, nhưng bằng bảng chữ KHÁC.
 S C: người nói tiếng Anh đọc tiếng Hàn trước mà giọng không nặng hơn người nghe trước. Đọc được tha, bảng chữ bị nghi.
@@ -601,7 +601,7 @@ B Con số đúng, nhưng đây là lý do tờ báo khen.
 D Nói về Maple. Nghi ngờ nhắm vào Linden.
 M Tìm cột nào trong bảng khớp với LÝ DO nghi ngờ. "Leave the program" khớp với "Percent of students who finished", không khớp với cột điểm.
 
-@t15h.14 0cdc0f
+@t15h.14 53d883
 S Thợ đóng sách dùng giấy từ bản thảo cũ để làm cứng bìa.
 S Trong bìa một cuốn in ở Lyon có những dải cắt từ một bài thơ, tưởng chỉ còn một bản ở Prague.
 S Một dải có "four lines that the Prague copy lacks". Vậy bản Prague thiếu: A.

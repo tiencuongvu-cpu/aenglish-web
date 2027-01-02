@@ -55,7 +55,7 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
   const given = plan.map((w) => tasks.some((t) => t.title.startsWith(`${w.t.split(":")[0]} ·`)));
   const nextWeek = Math.min(plan.length - 1, given.lastIndexOf(true) + 1);
   const mockName = (m: string) => readItem(m)?.text.split(":")[0] ?? "";
-  const weeks = plan.map((w) => ({ t: w.t, goal: w.goal, parts: `Giao: ${[...w.rw, ...w.m].map(skillName).join(", ")}${w.mock ? `; ${mockName(w.mock)}` : ""}` }));
+  const weeks = plan.map((w) => ({ t: w.t, goal: w.goal, parts: `Giao: ${[...w.rw, ...w.m].map(skillName).join(", ")}${w.rev ? `; ôn ${w.rev.map(skillName).join(", ")}` : ""}${w.mock ? `; ${mockName(w.mock)}` : ""}` }));
   const domains = new Map<string, { id: string; name: string; vi: string }[]>();
   for (const [s, v] of Object.entries(SKILLS)) domains.set(v[1], [...(domains.get(v[1]) ?? []), { id: s, name: v[2], vi: v[3] }]);
   const mocks = Eng.mocks().map((t) => t.slice(1));

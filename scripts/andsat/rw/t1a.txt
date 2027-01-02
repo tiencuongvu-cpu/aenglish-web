@@ -59,7 +59,7 @@ Q Based on the texts, how would Whitlock and colleagues (Text 2) most likely res
 - They would contend that the jars are not as old as researchers once believed. || Không có thông tin về niên đại.
 E Text 2 đưa hai bằng chứng: có hài cốt quanh hầu hết các chum, không có dấu vết lương thực bên trong. Cả hai bác bỏ giả thuyết trữ đồ và hướng tới mai táng.
 #CID E
-P Bamboo bicycles are built by hand from stalks that have been dried for several months. Because each stalk differs in thickness, no two frames are identical, and builders must adjust their measurements constantly. Riders often mention the smooth feel of the frames, which absorb vibration better than many metal ones do. A frame takes several weeks to finish, and a builder who makes forty in a year is considered fast. Some workshops teach customers to build their own.
+P Bamboo bicycles are built by hand from stalks that have been dried for several months. Because each stalk differs in thickness, no two frames are identical, and builders must adjust their measurements constantly. Riders often mention the smooth feel of the frames, which absorb vibration better than many metal ones do. A frame takes several weeks to finish, and a builder who makes forty in a year is considered fast. Some workshops teach customers to build their own. Visitors who come for a weekend go home with a bicycle and, very often, with a few blisters.
 Q According to the text, why must builders of bamboo bicycles constantly adjust their measurements?
 + The stalks they use vary in thickness.
 - The frames absorb a great deal of vibration. || Đúng theo bài nhưng là lý do người đi xe thích, không phải lý do phải chỉnh số đo.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Children are safer on streets that were designed long ago. || Bài không so sánh độ an toàn.
 E Ý chính phải bao được cả hai phần: vẫn tính giao thông, nhưng thêm đời sống cộng đồng.
 #COT M
-P In the quiet of a forest, a bird can be heard from far away. In a city, a male that wants to attract a mate or warn off a rival has to compete with cars and trucks. Ornithologist Maya Feld hypothesizes that city-dwelling great tits sing at a higher pitch than forest-dwelling ones do in order to be heard over traffic, whose noise is mostly low in pitch.
+P In the quiet of a forest, a bird can be heard from far away. In a city, a male that wants to attract a mate or warn off a rival has to compete with cars and trucks. Ornithologist Maya Feld hypothesizes that city-dwelling great tits sing at a higher pitch than forest-dwelling ones do in order to be heard over traffic, whose noise is mostly low in pitch. She has noticed that the songs she records downtown sound thinner and sharper than those she records in the woods, but she is careful not to make too much of this. Towns differ from forests in many ways, after all, and noise is only one of them.
 Q Which finding, if true, would most directly support Feld's hypothesis?
 + In cities, great tits living beside busy roads sing at a higher pitch than those living in quiet parks do.
 - Great tits in cities begin singing earlier in the morning than great tits in forests do throughout the spring. || Nói về thời gian hát, không nói về cao độ.
@@ -92,13 +92,14 @@ Q Which quotation from "The Orchard Wall" most effectively illustrates the claim
 E Cần đủ hai ý: có bức tường và nó đưa hai người lại gần nhau. Chỉ câu "we meet along its length to mend... friend from friend" có cả hai.
 #COQ M
 T Average Number of Visitors per Day to Four Branches of a Library
+G bar
 R Branch|2019|2024
 R Harbor|310|295
 R Hillside|180|265
 R Northgate|240|238
 R Old Town|205|120
 P A library system extended the opening hours of just one of its branches in 2020. A student claims that the change probably increased attendance at that branch, noting that while attendance at the other three branches stayed about the same or fell, ______
-Q Which choice most effectively uses data from the table to complete the statement?
+Q Which choice most effectively uses data from the graph to complete the statement?
 + attendance at the Hillside branch rose from 180 visitors per day in 2019 to 265 in 2024.
 - the Harbor branch had the most visitors per day in both 2019 and 2024, ahead of the other branches. || Số liệu đúng, nhưng Harbor giảm, không minh họa cho mức tăng.
 - attendance at the Old Town branch fell from 205 visitors per day to 120. || Đúng số liệu nhưng là giảm, ngược với điều cần chứng minh.
@@ -112,7 +113,7 @@ P Honeybees that find a good source of nectar perform a "waggle dance" inside th
 - bees prefer sources of nectar that are close to the hive. || Không có thông tin về khoảng cách.
 E Có bầu trời thì chỉ hướng đúng, không có bầu trời thì hướng ngẫu nhiên. Vậy thông tin từ bầu trời là điều kiện để truyền đạt vị trí.
 #INF H
-P A single word, repeated from one translation to the next, can shape what generations of readers believe about a character. Translations of a certain medieval epic published before 1950 almost always describe its hero as "fearless." The word in the original manuscript, however, appears elsewhere in the period's literature only in descriptions of people who act despite being afraid. If the poem's author used the word in its usual sense, then ______
+P Translators seldom work alone. Each has the versions of earlier translators within reach, and it takes some courage to depart from a phrase that everyone already knows. A single word, repeated from one translation to the next, can shape what generations of readers believe about a character. Translations of a certain medieval epic published before 1950 almost always describe its hero as "fearless." The word in the original manuscript, however, appears elsewhere in the period's literature only in descriptions of people who act despite being afraid. If the poem's author used the word in its usual sense, then ______
 + the early translations misrepresent the hero as lacking an emotion that the author meant him to feel.
 - the author must have been unfamiliar with other literature of the period in which heroes openly express emotion. || Ngược với giả định rằng tác giả dùng nghĩa thông thường.
 - translations published after 1950 are more popular with readers. || Không có thông tin về mức phổ biến.

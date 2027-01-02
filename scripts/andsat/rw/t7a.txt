@@ -60,7 +60,7 @@ Q Based on the texts, the author of Text 2 would most likely say that Text 1's c
 - is correct only if the beavers build dams that have pipes in them. || Ống nước là chi phí THÊM, không phải điều làm rẻ đi.
 E "None of this is free": phải canh chừng, đặt ống, chịu ngập. Text 1 bỏ qua các chi phí này.
 #CID E
-P Suspension bridges made of woven grass once linked the roads of the Inca Empire. One of them, the Q'eswachaka bridge in Peru, still hangs over the Apurímac River. Every June, families from the villages on both banks gather, cut away the old bridge, and in a few days weave a new one from fresh grass. Each family brings its share of the rope. A modern bridge now stands nearby, but the weaving goes on.
+P Suspension bridges made of woven grass once linked the roads of the Inca Empire. One of them, the Q'eswachaka bridge in Peru, still hangs over the Apurímac River. Every June, families from the villages on both banks gather, cut away the old bridge, and in a few days weave a new one from fresh grass. Each family brings its share of the rope. A modern bridge now stands nearby, but the weaving goes on. The grass is twisted into thin cords, the cords are braided into thick cables, and the cables are carried down to the river on people's shoulders. When the work is finished, there is food and music.
 Q According to the text, what happens to the Q'eswachaka bridge each year?
 + It is replaced with a new bridge made of grass.
 - It is moved to a different place along the river. || Cầu vẫn ở chỗ cũ.
@@ -76,7 +76,7 @@ Q Based on the text, what did the narrator learn long after he had tasted the fo
 - That his grandmother had known very well what it was || Bà ném đi vì không biết; đoạn không nói bà biết.
 E "Brought so far and treasured so jealously": gia đình kia rất quý món nấm khô, mà nhiều năm sau người kể mới biết.
 #COT M
-P In pools deep underground, where no light has ever reached, food arrives only when a flood washes it in. Biologist Hana Sato proposes that a species of fish that lives in dark caves lost its eyes over time because eyes are costly: they use energy that the fish, which often go hungry, cannot spare.
+P In pools deep underground, where no light has ever reached, food arrives only when a flood washes it in. Biologist Hana Sato proposes that a species of fish that lives in dark caves lost its eyes over time because eyes are costly: they use energy that the fish, which often go hungry, cannot spare. The idea is an old one, she admits, but it has seldom been tested. Some biologists think that nothing so definite is needed. In a place where eyes are of no use, they say, a fish that is born without them is no worse off than its brothers, and the loss may simply have been left uncorrected.
 Q Which finding, if true, would most directly support Sato's proposal?
 + In a related species that still has eyes, the eyes and the parts of the brain that serve them use a large share of the body's energy.
 - In a related species that still has eyes, the fish live near the surface and find their food mostly by sight and seldom by touch. || Cho thấy mắt có ích ở nơi sáng, không nói về chi phí năng lượng.
@@ -114,7 +114,7 @@ P Rings of a certain blue glass have been found in graves across Scandinavia. Th
 - before any amber had been carried out of Scandinavia. || Không có căn cứ về thứ tự thời gian.
 E Hổ phách rải dọc các con sông giữa hai vùng: hàng hóa đi từng chặng qua người trung gian.
 #INF H
-P Chess players who study with computers now reach the highest rank at a younger age than players did in the past. Yet when masters were shown positions from real games for five seconds and asked to rebuild them from memory, today's young masters did no better than masters had done in the same test fifty years ago. When the pieces were placed at random, both groups did poorly, scarcely better than beginners. Whatever computers have changed, then, they do not seem to have ______
+P Chess players who study with computers now reach the highest rank at a younger age than players did in the past. A strong opponent that never tires is now within reach of any child who owns a telephone. Yet when masters were shown positions from real games for five seconds and asked to rebuild them from memory, today's young masters did no better than masters had done in the same test fifty years ago. When the pieces were placed at random, both groups did poorly, scarcely better than beginners. Whatever computers have changed, then, they do not seem to have ______
 + given players a different kind of memory from the one that masters have always relied on.
 - shortened the time that a talented player needs in order to reach the highest rank. || Trái câu đầu: có rút ngắn.
 - made it easier for beginners to remember positions in which the pieces are arranged at random. || Bài không thử người mới học bằng máy tính.

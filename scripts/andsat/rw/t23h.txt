@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Families planted bitter cassava out of habit, though it took them several days to make it fit to eat. || Đó là điều các cán bộ TƯỞNG.
 E Chất độc là phiền toái khi nấu nhưng cũng là hàng rào giữ ruộng: "Nobody robs a field of the other kind".
 #COT H
-P Why do some people give up on a long line while others stay? Sociologist Amadou Keita claims that people judge a line not only by how long they have still to wait but also by how many others have joined it after them, although those people can do nothing to make the wait shorter.
+P Why do some people give up on a long line while others stay? Sociologist Amadou Keita claims that people judge a line not only by how long they have still to wait but also by how many others have joined it after them, although those people can do nothing to make the wait shorter. The idea came to him in a post office. A woman who had been sighing and looking at her watch turned around, saw that the line now reached the door, and put the watch away. Nothing in front of her had changed. Keita, who was standing just behind her, found that he too had decided to stay.
 Q Which finding, if true, would most directly support Keita's claim?
 + Among people with the same time still to wait, those with many people behind them were less likely to leave than those with few.
 - Among people who had just joined a line, those with many people ahead of them were more likely to leave than those with few. || Người đứng TRƯỚC làm việc chờ dài hơn: đây là lý do thông thường.
@@ -92,13 +92,14 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 E "his father's saying" = thừa hưởng; "will not go behind" = không xét lại điều ở phía sau câu nói.
 #COQ X
 T Average Maize Harvest, by Amount of Fertilizer Used
+G line
 R Fertilizer (kilograms per hectare)|Harvest (tons per hectare)
 R 0|1.9
 R 50|3.3
 R 100|4.1
 R 150|4.4
 P A program gives each farmer in a district 100 kilograms of fertilizer, and the leaflet that comes with it says that this is the right amount for a hectare. Most of the farmers have two hectares. They follow the leaflet, feed one field, and leave the other as it is. An agronomist agrees that a field that receives 100 kilograms gives more than one that receives 50. She argues, nevertheless, that a farmer with two hectares would do better to ignore the leaflet, because ______
-Q Which choice most effectively uses data from the table to complete the agronomist's argument?
+Q Which choice most effectively uses data from the graph to complete the agronomist's argument?
 + 50 kilograms on each hectare would give 6.6 tons in all, while 100 kilograms on one of them and none on the other would give 6.0.
 - 100 kilograms on one hectare would give 4.1 tons, while 50 kilograms on the same hectare would give only 3.3. || Đây là điều bà ĐỒNG Ý với tờ hướng dẫn, chưa tính ruộng thứ hai.
 - 150 kilograms on one hectare would give 4.4 tons, which is more than the 4.1 tons that the farmer would get from 100. || Nông dân chỉ có 100 kg.

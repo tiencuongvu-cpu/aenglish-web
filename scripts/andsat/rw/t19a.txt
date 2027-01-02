@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Birds help banyans to spread from one city to another by dropping their seeds in the branches of trees. || Chỉ là bước đầu của quá trình.
 E Rễ thành thân, thân thêm cành, cành thêm rễ: một cây lan rộng, mất thân đầu vẫn sống.
 #COT M
-P In the mountains, a voice does not carry well from one valley to the next, and families there have long kept sheep and goats. Archaeologist Dilek Aras claims that the clay whistles found in the ruins of a mountain village were used by shepherds to signal to one another and were not toys.
+P In the mountains, a voice does not carry well from one valley to the next, and families there have long kept sheep and goats. Archaeologist Dilek Aras claims that the clay whistles found in the ruins of a mountain village were used by shepherds to signal to one another and were not toys. The whistles are small and nicely made, and the first people to study them had no doubt that they had been given to children. Aras, who grew up in the area, was less sure. Her grandfather had carried something very like one of them in his coat, and nobody had been allowed to play with it.
 Q Which finding, if true, would most directly support Aras's claim?
 + Most of the whistles were found on the slopes where sheep were grazed, and their sound can be heard two kilometers away.
 - Most of the whistles were made of the same clay as the cooking pots that were used in the village. || Chất liệu không nói lên công dụng.
@@ -113,7 +113,7 @@ Q Which choice most logically completes the text?
 - there had been more cars on the road than there were in the second year. || Đoạn không so số xe.
 E Khác biệt duy nhất là hàng rào dẫn tới miệng hầm: năm đầu cóc không được dẫn tới đó.
 #INF H
-P Teachers at a school in Osaka found that pupils who sat in the front row got better marks than those who sat at the back. The head of the school supposed that they heard and saw better there. She had the pupils change places every week for a year, so that each sat at the front as often as at the back. The pupils who had formerly chosen the front row still got the better marks, wherever they were sitting, and nobody's marks went up in the weeks when they sat there. It would seem that ______
+P It is an old belief among parents that a good seat makes a good pupil. Teachers at a school in Osaka found that pupils who sat in the front row got better marks than those who sat at the back. The head of the school supposed that they heard and saw better there. She had the pupils change places every week for a year, so that each sat at the front as often as at the back. The pupils who had formerly chosen the front row still got the better marks, wherever they were sitting, and nobody's marks went up in the weeks when they sat there. It would seem that ______
 Q Which choice most logically completes the text?
 + good pupils had chosen the front row and had not been made good by it.
 - pupils at the back of the room had been unable to hear the teacher well. || Nếu vậy điểm đã đổi khi đổi chỗ.

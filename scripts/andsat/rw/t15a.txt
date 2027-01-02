@@ -42,11 +42,11 @@ Q Which choice best describes the overall structure of the text?
 - It introduces a rumor and then follows the way in which the rumor spreads among the soldiers. || Tin đồn chỉ xuất hiện ở cuối câu, không được kể nội dung hay đường đi.
 E Câu 1: sương tan, đạo quân nằm nghỉ. Câu 2: quân thức dậy, "tremble with eagerness". Từ tĩnh sang háo hức.
 #TSP M
-P Wombats are the only animals known to produce droppings in the shape of cubes. For years, people supposed that the animals pressed the droppings into shape. In 2018, a team of engineers examined the intestines of wombats that had been killed on roads. **They found that the walls of the intestine stretch unevenly, with stiff bands beside soft ones.** As the material moves slowly past these bands, it is squeezed into flat sides and sharp corners. The engineers hope to borrow the method for shaping objects in factories without cutting them.
+P Wombats are the only animals known to produce droppings in the shape of cubes. For years, people supposed that the animals pressed the droppings into shape. In 2018, a team of engineers examined the intestines of wombats that had been killed on roads. **They found that the walls of the intestine stretch unevenly, with stiff bands beside soft ones.** As the material moves slowly past these bands, it is squeezed into flat sides and sharp corners. The engineers hope to borrow the method for shaping objects in factories without cutting them. Until they succeed, it is a trick that only the wombat can perform.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It presents the observation on which the explanation that follows is based.
 - It states the common assumption that the engineers set out to disprove. || Giả định cũ nằm ở câu 2 ("people supposed").
-- It describes a practical use to which the engineers' discovery could be put. || Ứng dụng nằm ở câu cuối.
+- It describes a practical use to which the engineers' discovery could be put. || Ứng dụng nằm ở phần cuối đoạn.
 - It explains why the engineers decided to examine animals killed on roads. || Đoạn không nêu lý do chọn những con này.
 E Câu in đậm nêu điều quan sát được (vách ruột co giãn không đều); câu sau dùng nó để giải thích hình khối.
 #CTC M
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Albatrosses have learned to glide close to the waves, where the wind is slow and flight takes less energy. || Chúng lấy tốc độ từ lớp gió nhanh phía trên; bay sát sóng chỉ là nửa vòng.
 E Ý chính gồm cách bay (khai thác chênh lệch gió) và điểm yếu (lệ thuộc vào nó).
 #COT H
-P Every autumn, thousands of dragonflies are seen flying south along the coast of North America. Ecologist Wen Castellanos claims that these insects do not merely drift with the wind but are truly migrating, that is, traveling in a direction of their own choosing.
+P Every autumn, thousands of dragonflies are seen flying south along the coast of North America. Ecologist Wen Castellanos claims that these insects do not merely drift with the wind but are truly migrating, that is, traveling in a direction of their own choosing. The question has been hard to settle. Dragonflies are light, and a strong wind will carry a light thing a long way whether it wishes to go or not. An observer on the beach who counts the insects as they pass learns how many there are and where they are heading, but not who or what has chosen the direction.
 Q Which finding, if true, would most directly support Castellanos's claim?
 + On days when a light wind blew toward the north, dragonflies along the coast continued to fly south.
 - On days when a strong wind blew toward the south, more dragonflies were counted than on other days. || Hợp với cả giả thuyết trôi theo gió, nên không ủng hộ riêng Castellanos.
@@ -104,7 +104,7 @@ Q Which choice most effectively uses data from the table to complete the example
 - dogs ate 6 of the 11 truffles that they found, leaving only 5. || Đọc nhầm cột: 6 là số lợn ăn.
 E Cần lý do người ta chuộng chó: trừ phần bị ăn, lợn còn 14 − 6 = 8, chó còn 11.
 #INF M
-P A museum in Vienna owns a kimono that was labeled for a century as the clothing of a Japanese noblewoman. Textile curator Haruka Endo recently examined its seams. A kimono is normally sewn so that it can be taken apart, washed as flat pieces of cloth, and sewn together again. This one had been sewn with small, tight stitches that could not be undone without tearing the silk, and its sleeves were cut to a length that was fashionable in Paris around 1890. Endo concluded that the kimono had most likely been ______
+P Labels in museums are sometimes older than the knowledge needed to correct them. A museum in Vienna owns a kimono that was labeled for a century as the clothing of a Japanese noblewoman. Textile curator Haruka Endo recently examined its seams. A kimono is normally sewn so that it can be taken apart, washed as flat pieces of cloth, and sewn together again. This one had been sewn with small, tight stitches that could not be undone without tearing the silk, and its sleeves were cut to a length that was fashionable in Paris around 1890. Endo concluded that the kimono had most likely been ______
 Q Which choice most logically completes the text?
 + made for sale to Europeans and not for a woman in Japan.
 - washed so often that its original stitches had to be replaced. || Đường may này không tháo ra được để giặt; tay áo kiểu Paris cũng không được giải thích.

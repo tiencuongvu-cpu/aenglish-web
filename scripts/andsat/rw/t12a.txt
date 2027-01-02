@@ -93,11 +93,12 @@ E "Mere lapse of time can never make to dawn" (thời gian không đủ) + "to w
 #COQ H
 P Planners in one city measured temperatures on streets with and without trees. Some officials had proposed planting trees only along the hottest streets, those in the business district, where shade was thought to matter most. The measurements persuaded the planners that heat alone was a poor guide to where trees would do the most good: ______
 T Mean Afternoon Temperature (°C)
+G bar
 R District|Streets without trees|Streets with trees
 R Business|39|36
 R Old Town|37|30
 R Riverside|33|31
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + business streets without trees were the hottest (39 degrees), but trees made a difference of only 3 degrees there, compared with 7 in Old Town.
 - streets without trees were hotter than streets with trees in every district, including Riverside, where the two differed by only 2 degrees. || Cho thấy cây luôn có ích, không nói nóng nhất có phải lợi nhất hay không.
 - streets without trees in the business district had a mean temperature of 39 degrees, higher than that of such streets in Old Town or Riverside. || Chỉ xác nhận khu nào nóng nhất, thiếu mức giảm nhờ cây.

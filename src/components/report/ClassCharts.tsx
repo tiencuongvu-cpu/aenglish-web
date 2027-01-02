@@ -20,6 +20,7 @@ const BANDS: [string, number, number][] = [["Below 5", -1, 5], ["5.0–5.5", 5, 
 export default function ClassCharts({ r, toMark }: { r: ClassReport; toMark: number }) {
   const { view, open, back, close } = useReport();
   const [measure, setMeasure] = useState<Measure>("avg");
+  const [teachSkill, setTeachSkill] = useState<"writing" | "speaking">("writing");
   const n = r.students.length;
 
   const d = useMemo(() => {
@@ -295,9 +296,10 @@ export default function ClassCharts({ r, toMark }: { r: ClassReport; toMark: num
   }
 
   const shown = view ? report() : null;
+  const teach = (["writing", "speaking"] as const).filter((k) => d.crits[k].avg);
+  const crit = teach.includes(teachSkill) ? teachSkill : (teach[0] ?? "writing");
   return (
-    <section className="space-y-4" data-live-report>
-      <p className="text-sm text-mute">Press any number, bar, dot or day to open its report.</p>
+    <section className="space-y-3" data-live-report>
       <div className="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-6">
         <Tile label="Class average" value={d.avg == null ? "–" : `${d.avg}%`} sub="of all marked work" onOpen={() => open("marks")} />
         <Tile label="Handed in" value={handed == null ? "–" : `${handed}%`} sub={d.count("missing") ? `${d.count("missing")} missing` : "of tasks past their deadline"} onOpen={() => open(d.count("missing") ? "tasks.missing" : "tasks")} />
@@ -307,7 +309,7 @@ export default function ClassCharts({ r, toMark }: { r: ClassReport; toMark: num
         <Tile label="IELTS Speaking" value={d.speaking == null ? "–" : b1(d.speaking)} sub="class average band" onOpen={() => open("bands.speaking")} />
       </div>
 
-      <div className="grid gap-4 lg:grid-cols-[1.4fr_1fr]">
+      <div className="grid gap-3 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
         <ChartCard
           title="Where each student stands" sub="Each dot is a student. A red mark means work is missing."
           side={
@@ -323,25 +325,31 @@ export default function ClassCharts({ r, toMark }: { r: ClassReport; toMark: num
         </ChartCard>
       </div>
 
-      <div className="grid gap-4 lg:grid-cols-[1.4fr_1fr]">
-        <ChartCard title="Tasks" sub="The newest eight, with the average mark at the end." onOpen={() => open("tasks")}>
+      <div className={`grid gap-3 md:grid-cols-2 ${teach.length ? "xl:grid-cols-[1.25fr_1fr_1fr]" : ""}`}>
+        <ChartCard title="Tasks" sub="The newest four, with the average mark at the end." onOpen={() => open("tasks")}>
           {d.live.length ? (
             <>
-              <ul className="space-y-1">{d.live.slice(0, 8).map(taskRow)}</ul>
+              <ul>{d.live.slice(0, 4).map(taskRow)}</ul>
               <Legend items={STATES.map((k) => [STATE_NAME[k], STATE_HEX[k]])} />
             </>
           ) : <Empty>Nothing is due or handed in yet.</Empty>}
         </ChartCard>
         <ChartCard title="Skills" sub="The class average in each skill." onOpen={() => open("marks")}>{skillBars()}</ChartCard>
+        {teach.length > 0 && (
+          <ChartCard
+            title="What to teach next" onOpen={() => open(`bands.${crit}`)} className="md:col-span-2 xl:col-span-1"
+            side={teach.length > 1 ? (
+              <div className="order-last flex w-full gap-1" role="group" aria-label="Which skill">
+                {teach.map((k) => <button key={k} type="button" aria-pressed={crit === k} onClick={() => setTeachSkill(k)} className={`chip cursor-pointer ${crit === k ? "!bg-ink text-white" : "hover:border-ink"}`}>{SKILL_NAME[k]}</button>)}
+              </div>
+            ) : undefined}
+          >
+            <div key={crit}>{critBars(crit)}</div>
+          </ChartCard>
+        )}
       </div>
 
-      {(d.crits.writing.avg || d.crits.speaking.avg) && (
-        <div className="grid gap-4 lg:grid-cols-2">
-          {(["writing", "speaking"] as const).map((k) => (
-            <ChartCard key={k} title={`What to teach next: ${SKILL_NAME[k]}`} sub={`IELTS criteria, class average (${many(d.crits[k].n, "student")}).`} onOpen={() => open(`bands.${k}`)}>{critBars(k)}</ChartCard>
-          ))}
-        </div>
-      )}
+      <p className="text-xs text-mute">Press any number, bar, dot or day to open its report.</p>
       <Sheet view={view} onBack={back} onClose={close} eyebrow={shown?.eyebrow} title={shown?.title}>{shown?.body}</Sheet>
     </section>
   );

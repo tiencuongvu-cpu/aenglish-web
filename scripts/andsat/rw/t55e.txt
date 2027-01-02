@@ -67,7 +67,7 @@ Q According to the text, what is true about Mr. Cobb?
 - He is worried that the road to Riverboro is too dusty for his horses. || Đường có bụi, nhưng đoạn không nói ông lo về bụi.
 E "favoring the horses" = nương nhẹ cho ngựa; "never losing sight... carried the mail" = VẪN nhớ việc đưa thư.
 #CID M
-P In karst country, where the rock is limestone, rivers have a habit of disappearing. Rain takes up a little acid from the air and the soil, and over thousands of years this weak acid eats holes in the stone. A stream may run along a valley for miles, drop into one of the holes, and come out of a hillside somewhere else. People who wanted to know where a lost river went used to put dye, or even a few marked eels, into the hole and wait by the springs.
+P In karst country, where the rock is limestone, rivers have a habit of disappearing. Rain takes up a little acid from the air and the soil, and over thousands of years this weak acid eats holes in the stone. A stream may run along a valley for miles, drop into one of the holes, and come out of a hillside somewhere else. People who wanted to know where a lost river went used to put dye, or even a few marked eels, into the hole and wait by the springs. The eels, it is said, were sometimes in no hurry to appear.
 Q Which choice best states the main idea of the text?
 + In limestone country, water wears passages in the rock, and rivers may run underground.
 - Limestone is a weak rock, so people who live near it cannot build safely on the hillsides. || Đoạn không nhắc đến nhà cửa hay việc xây dựng an toàn.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Rain in limestone country has more acid in it than rain that falls in any other place. || Đoạn nói nước mưa lấy axit từ không khí và đất, không so với mưa nơi khác.
 E Mưa hơi chua khoét đá → có lỗ và đường ngầm → sông "disappear" rồi chui ra chỗ khác.
 #COT M
-P Every summer evening, the owner of an outdoor café plays music, and she has noticed that her guests eat faster on some evenings than on others. A waiter says that they hurry when it looks like rain. Nutritionist Ravi Menon claims that it is the music: people chew in time with what they hear, so that a quick tune makes for a quick meal.
+P Every summer evening, the owner of an outdoor café plays music, and she has noticed that her guests eat faster on some evenings than on others. A waiter says that they hurry when it looks like rain. Nutritionist Ravi Menon claims that it is the music: people chew in time with what they hear, so that a quick tune makes for a quick meal. The owner does not know whom to believe. She likes her guests to enjoy their meal, but she also likes to have a free table at eight o'clock. For the next month, she has promised to write down three things every evening: what was played, what the sky looked like, and when the plates were empty.
 Q Which finding, if true, would most directly support Menon's claim?
 + On evenings with the same clear weather, guests finished sooner when fast music was played than when slow music was played.
 - On evenings when dark clouds could be seen, guests finished sooner than they did when the sky was clear. || Đây là bằng chứng cho lời của người phục vụ: trời sắp mưa thì ăn vội.
@@ -93,11 +93,12 @@ E Claim cần: tình yêu CỦA CHỒNG ("thy love") + của cải ("mines of go
 #COQ M
 P A dance school wanted to know which of its classes kept their students. It counted how many people joined each class in September and how many were still coming in June. The director had planned to open a second ballet class, since ballet drew the most beginners. After she had looked at the numbers, she decided to open a second taiko drumming class instead, because ______
 T Students in Three Classes
+G bar
 R Class | Joined in September | Still coming in June
 R Ballet | 60 | 21
 R Taiko drumming | 32 | 28
 R Tango | 40 | 18
-Q Which choice most effectively uses data from the table to complete the statement?
+Q Which choice most effectively uses data from the graph to complete the statement?
 + 28 of the 32 people who joined the taiko class were still coming in June, compared with only 21 of the 60 who joined ballet.
 - 32 people joined the taiko class in September, which was fewer than the 40 who joined tango and the 60 who joined ballet. || Số này khiến taiko trông kém hơn, không giải thích vì sao chọn taiko.
 - 60 people joined the ballet class in September, which was more than joined either the tango class or the taiko class. || Đây là lý do cho kế hoạch CŨ (mở thêm ballet), đã bị bỏ.
@@ -112,7 +113,7 @@ Q Which choice most logically completes the text?
 - looking at food for ten minutes makes children less hungry. || Ngược lại: nắp vừa mở, dâu hết ngay lập tức.
 E Hai tuần chỉ khác ở cái nắp và thời gian CHỜ → chính việc chờ làm dâu hấp dẫn hơn.
 #INF M
-P Waterspouts are spinning columns of air and mist that stand over the sea. Sailors of the 1700s thought that the column was sea water being sucked up into a cloud, and some captains fired cannons at it to break it. If they were right, rain from a cloud above a waterspout ought to taste of salt. Sailors who had been caught under such clouds reported that the rain was fresh. Their reports suggest that the water in a waterspout ______
+P Waterspouts are spinning columns of air and mist that stand over the sea. Sailors of the 1700s thought that the column was sea water being sucked up into a cloud, and some captains fired cannons at it to break it. It is hard to blame them. From the deck of a small ship, the thing looked very much like a pipe with the sea going up it. If they were right, rain from a cloud above a waterspout ought to taste of salt. Sailors who had been caught under such clouds reported that the rain was fresh. Their reports suggest that the water in a waterspout ______
 Q Which choice most logically completes the text?
 + comes mostly from the air and not from the sea.
 - loses its salt when it is hit by a cannon. || Lời kể về nước mưa ngọt không liên quan đến việc bắn đại bác.

@@ -42,7 +42,7 @@ Q Which choice best states the main purpose of the text?
 - To advise the reader to keep a robin as a companion at home || Con chim trong lồng làm cả Thiên đường nổi giận.
 E Hạt cát ↔ thế giới, bông hoa ↔ thiên đường, một con chim ↔ cả Thiên đường: cái NHỎ gắn với cái LỚN.
 #TSP M
-P For a long time, maps of the Pacific Ocean showed a great southern continent that no one had seen. Scholars argued that it had to exist, because without it the earth would be too heavy at the top. **In 1768, James Cook was sent out with secret orders to find it.** He sailed for three years, and then for three more. He crossed the places where the continent had been drawn, and there was only water. What he brought home was not a new land. It was a map with a large piece missing.
+P For a long time, maps of the Pacific Ocean showed a great southern continent that no one had seen. Scholars argued that it had to exist, because without it the earth would be too heavy at the top. **In 1768, James Cook was sent out with secret orders to find it.** He sailed for three years, and then for three more. He crossed the places where the continent had been drawn, and there was only water. What he brought home was not a new land. It was a map with a large piece missing. It is not often that a man is praised for finding nothing.
 Q Which choice best states the function of the bolded sentence in the text as a whole?
 + It introduces an attempt to confirm a belief that the rest of the text shows to have been wrong.
 - It introduces an attempt to confirm a belief that the rest of the text shows to have been right. || Ngược: "there was only water".
@@ -75,7 +75,7 @@ Q Based on the text, why did Mercator stretch the top and the bottom of his map?
 - It allowed captains to avoid the coasts of Africa. || Không có chi tiết này.
 E "To make this possible": "this" = đường la bàn thành đường THẲNG để đặt thước.
 #COT M
-P Many teachers let students listen to music while they work, and many students say that it helps them. Education researcher Sanna Virtanen claims that music with words makes it harder to understand what one is reading, because the words of the song and the words of the page compete.
+P Many teachers let students listen to music while they work, and many students say that it helps them. Education researcher Sanna Virtanen claims that music with words makes it harder to understand what one is reading, because the words of the song and the words of the page compete. Her students have told her that she is mistaken. They have always worked with music, they say, and they no longer hear it. That may be so, she answers, but a person who does not notice a noise can still be disturbed by it. Nobody has complained about the piano music that she herself plays while she marks their essays.
 Q Which finding, if true, would most directly support Virtanen's claim?
 + Students who listened to songs while reading understood less than students who listened to the same tunes without the words.
 - Students who listened to songs while reading understood more than students who listened to the same tunes without the words. || Ngược với nhận định.
@@ -113,7 +113,7 @@ Q Which choice most logically completes the text?
 - the museum to hang the picture in a garden. || Không liên quan.
 E Xanh dương + vàng đặt cạnh nhau, đứng xa thấy xanh lá: MẮT người xem tự pha màu.
 #INF H
-P A town had two bakeries. One put a sign in its window that said, "Best Bread in Town." The other, across the street, put up nothing. Sales at the first rose for a week and then fell back to where they had been. Then the second baker had an idea. She cut up a loaf every morning and left the pieces on a plate by her open door. She said nothing about them. Within a month, she had to hire a helper. It is easy to doubt a sign. It is much harder to doubt ______
+P A town had two bakeries. One put a sign in its window that said, "Best Bread in Town." The other, across the street, put up nothing. Sales at the first rose for a week and then fell back to where they had been. He tried a larger sign, and then one with a light in it. Then the second baker had an idea. She cut up a loaf every morning and left the pieces on a plate by her open door. She said nothing about them. Within a month, she had to hire a helper. It is easy to doubt a sign. It is much harder to doubt ______
 Q Which choice most logically completes the text?
 + what one has just tasted.
 - what one's neighbors have said. || Không ai truyền miệng trong đoạn.

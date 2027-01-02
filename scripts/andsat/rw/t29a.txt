@@ -43,7 +43,7 @@ Q Which choice best states the main purpose of the text?
 - To show that the narrator had been eager to travel across the country || Cậu đi vì mất cha mẹ, và chuyến đi dài "interminable".
 E "I first heard of Ántonia on...": hoàn cảnh (mười tuổi, mồ côi, trên đường tới Nebraska) lần đầu nghe tên cô.
 #TSP M
-P There is one parking meter in the town, and it stands in front of the library. The town put it there in 1958 to see whether people would pay. **Nobody has ever gone back to look at the results.** The meter takes coins that the bank will hardly accept now, and a man comes on Fridays to empty it. He has told me that it brings in about four dollars a week. He is paid thirty to come.
+P There is one parking meter in the town, and it stands in front of the library. The town put it there in 1958 to see whether people would pay. **Nobody has ever gone back to look at the results.** The meter takes coins that the bank will hardly accept now, and a man comes on Fridays to empty it. He has told me that it brings in about four dollars a week. He is paid thirty to come. On the last Friday of the month, he told me, he also wipes the glass, so that people can see how much time they have bought.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It helps to explain why an arrangement that makes no sense has lasted.
 - It shows that people in the town have refused to pay for parking. || Cột đồng hồ vẫn thu được bốn đô một tuần.
@@ -76,7 +76,7 @@ Q Which choice best states the main idea of the text?
 - People who snore sleep less well than people who sleep in the next room. || Đoạn không so ai ngủ ngon hơn.
 E "a little", rồi "That is somebody else": không biết mình ngáy và không tin khi được nghe lại.
 #COT M
-P Shopkeepers in one street put out free chairs on the sidewalk. Urban planner Mireille Aubert claims that the chairs bring more business to the shops, since people who have rested go on shopping when they would otherwise have gone home.
+P Shopkeepers in one street put out free chairs on the sidewalk. Urban planner Mireille Aubert claims that the chairs bring more business to the shops, since people who have rested go on shopping when they would otherwise have gone home. The shopkeepers themselves have mixed feelings. Some of them have noticed that the same four people sit there all afternoon with a newspaper and never come in. Others say that they have never been busier. Nobody had counted anything until Aubert sat down on one of the chairs with a notebook on her knee.
 Q Which finding, if true, would most directly support Aubert's claim?
 + People who had sat on the chairs visited twice as many shops afterward as people who had walked by them.
 - People who sat on the chairs said that the chairs were more comfortable than those in the park. || Thoải mái hơn không cho biết họ có mua sắm tiếp hay không.
@@ -93,19 +93,20 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 E "this" là bài thơ: còn người đọc thì bài thơ còn, và nó cho người ấy sự sống.
 #COQ M
 T Visitors to a Tide Pool Who Touched an Animal
+G bar
 R Sign at the pool|Adults|Children
 R No sign|22%|61%
 R "Do not touch"|9%|58%
 R "Touch with one wet finger"|31%|34%
 P A park was worried about the animals in its tide pools, which are easily hurt by being handled. It tried two signs. The first told visitors not to touch. The second told them how to touch gently. A ranger reported that if the park was concerned above all with children, who do most of the harm, then the second sign was the better one. ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + With that sign, 34% of children touched an animal, compared with 58% of those who saw the other.
 - With that sign, 31% of adults touched an animal, compared with 9% of those who saw the other. || Người lớn, và số này cho thấy biển thứ hai KÉM hơn.
 - With no sign at all, 61% of children touched an animal, compared with 22% of adults. || Không so hai tấm biển.
 - With the other sign, 58% of children touched an animal, compared with 61% when there was no sign. || Chỉ cho thấy biển cấm gần như vô ích, chưa nhắc tới biển thứ hai.
 E Cần: trẻ em, so hai biển với nhau: 34% và 58%.
 #INF M
-P Fire hydrants in one city are painted in different colors. A visitor might think that this was done to brighten the streets. But the firefighters can tell you, without looking at a map, which of them to use for a small fire and which for a large one. The blue ones are on wide pipes, and the red ones are on narrow pipes. In winter, when the hydrants are covered by snow, the city sends people out to clear the top of each one first. They do so because the top is ______
+P Fire hydrants in one city are painted in different colors. A visitor might think that this was done to brighten the streets. But the firefighters can tell you, without looking at a map, which of them to use for a small fire and which for a large one. The blue ones are on wide pipes, and the red ones are on narrow pipes. A mistake would cost them several minutes, and they seldom have several minutes to lose. In winter, when the hydrants are covered by snow, the city sends people out to clear the top of each one first. They do so because the top is ______
 Q Which choice most logically completes the text?
 + the part whose color the firefighters need to see.
 - the part that is most easily damaged by the snow. || Không có chi tiết nào về hư hại.

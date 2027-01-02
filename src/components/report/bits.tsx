@@ -4,16 +4,16 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 /** A dashboard card with a chart. The heading opens the full report, like every mark inside. */
-export function ChartCard({ title, sub, onOpen, children, className = "", side }: { title: string; sub?: string; onOpen?: () => void; children: ReactNode; className?: string; side?: ReactNode }) {
+export function ChartCard({ title, sub, onOpen, children, className = "", side, more = "Report" }: { title: string; sub?: string; onOpen?: () => void; children: ReactNode; className?: string; side?: ReactNode; /** the words that open the report */ more?: string }) {
   return (
-    <section className={`card min-w-0 space-y-4 !p-5 ${className}`}>
+    <section className={`card min-w-0 space-y-3 !p-4 ${className}`}>
       <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-2">
-        <div className="min-w-0 flex-1 basis-40">
-          <h3 className="font-display text-lg font-bold">{title}</h3>
-          {sub && <p className="text-sm text-mute">{sub}</p>}
+        <div className="min-w-0 flex-1 basis-32">
+          <h3 className="font-display text-base leading-5 font-bold">{title}</h3>
+          {sub && <p className="mt-0.5 text-xs text-mute">{sub}</p>}
         </div>
         {side}
-        {onOpen && <button type="button" onClick={onOpen} className="btn-soft shrink-0">Full report</button>}
+        {onOpen && <button type="button" onClick={onOpen} className="rp-mark shrink-0 px-1 text-sm font-bold text-brand-600 hover:underline" aria-label={`${title}: ${more}`}>{more} ›</button>}
       </div>
       {children}
     </section>
@@ -22,10 +22,10 @@ export function ChartCard({ title, sub, onOpen, children, className = "", side }
 
 export function Tile({ label, value, sub, onOpen }: { label: string; value: string; sub: string; onOpen: () => void }) {
   return (
-    <button type="button" onClick={onOpen} className="rp-mark group min-w-0 !rounded-2xl border border-line bg-white p-4 text-left transition hover:border-ink">
-      <span className="block text-sm font-bold text-ink-2">{label}</span>
-      <span className="mt-1 block font-display text-3xl font-extrabold">{value}</span>
-      <span className="mt-0.5 block text-xs text-mute">{sub}</span>
+    <button type="button" onClick={onOpen} className="rp-mark group min-w-0 !rounded-xl border border-line bg-white px-3.5 py-2.5 text-left transition hover:border-ink">
+      <span className="block text-xs font-bold text-ink-2">{label}</span>
+      <span className="mt-0.5 block font-display text-2xl leading-7 font-extrabold">{value}</span>
+      <span className="block text-xs text-mute">{sub}</span>
     </button>
   );
 }

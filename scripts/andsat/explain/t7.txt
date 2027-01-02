@@ -63,7 +63,7 @@ A Đường và vườn là thứ bị hại. Text 2 không chia chỗ nào rẻ
 B "No engineer could do as much" là câu của Text 1. Text 2 không nhắc dự án kỹ sư nào.
 D Ống đặt qua đập là một khoản chi THÊM, không phải điều kiện để rẻ.
 M Câu chốt của Text 2 ("None of this is free") chạm đúng chữ cheapest của Text 1. Ghép hai chữ đó là ra quan hệ.
-@t7a.9 333877
+@t7a.9 d34b27
 S Chữ khóa: each year, ứng với "Every June".
 S Các gia đình "cut away the old bridge, and in a few days weave a new one from fresh grass".
 S Cầu cũ được thay bằng cầu cỏ mới.
@@ -79,7 +79,7 @@ A Không có chi tiết nào về việc nhà Shimerda chờ xem người kể c
 B Nấm trông lạ vì được phơi khô, không phải vì hỏng.
 C Bà ném gói đồ đi. Bài không nói bà biết đó là gì.
 M "It was many years before I knew that..." = nhiều năm sau mới biết. Mọi thứ sau that, kể cả mệnh đề which chen vào, đều có thể là đáp án.
-@t7a.11 a02da9
+@t7a.11 f0ed98
 S Ý của Sato: cá mất mắt vì mắt TỐN năng lượng mà cá hay đói.
 S Chữ then chốt là costly. Cần bằng chứng rằng mắt thật sự ngốn nhiều năng lượng.
 S Loài họ hàng còn mắt: mắt và phần não phục vụ mắt dùng một phần lớn năng lượng cơ thể.
@@ -112,7 +112,7 @@ A Thành phần khớp với thủy tinh LÀM ở Ai Cập. Thợ Scandinavia kh
 C Bài không cho thứ tự trước sau giữa thủy tinh và hổ phách.
 D Đi thẳng bằng tàu thì phải để lại ghi chép hay hàng khác. Bài vừa nói không có.
 M Bài nêu điều KHÔNG có (no writings, no other goods) là để loại một khả năng. Ghi khả năng bị loại ra giấy rồi nhìn đáp án.
-@t7a.15 bc1596
+@t7a.15 cc2264
 S Kỳ thủ trẻ ngày nay lên hạng sớm hơn. Đây là điều máy tính ĐÃ đổi.
 S Bài thử trí nhớ: cao thủ trẻ làm "no better than masters had done... fifty years ago", với thế cờ ngẫu nhiên thì cũng kém như nhau.
 S "Whatever computers have changed, then, they do not seem to have": điền điều KHÔNG đổi.
@@ -266,7 +266,7 @@ A Có nhắc wash, salt, season, nhưng không dạy làm thế nào.
 C Không so kimchi nhà làm với kimchi mua.
 D Chỉ có mùa đông. Không có món mùa hè để so.
 M "The best part is...", "what matters most is..." chỉ thẳng vào trọng tâm. Đáp án về mục đích phải chứa điều đó.
-@t7e.7 730fa1
+@t7e.7 41af3c
 S Trước câu in đậm: mèo rơi luôn tiếp đất bằng chân, và điều này "puzzled scientists".
 S Câu in đậm: ảnh chụp tốc độ cao "solved the puzzle".
 S Sau đó là lời giải: mèo gập người, xoay nửa trước và nửa sau ngược chiều nhau.
@@ -299,7 +299,7 @@ A Ông là người nâng đỡ người khác, không dựa vào họ để quy
 B Không có ý giấu mục đích chuyến đi.
 C Ông nói "my resolution is firm". Không bàn chuyện quay về.
 M "I am required to", "will demand", "must" chỉ điều nhân vật phải làm. Đọc cả not only lẫn but vì đáp án gộp hai phần.
-@t7e.11 69dfa5
+@t7e.11 e2c689
 S Ý của nhà khoa học: rùa dùng TỪ TRƯỜNG để tìm đường.
 S Cách thử tốt nhất: đổi từ trường xem rùa có đổi hướng không.
 S Nam châm đổi từ trường quanh bể, rùa quay và bơi hướng mới. Đúng như dự đoán.
@@ -315,14 +315,14 @@ B Bà nói yêu cháu mỗi tối. Là lời nói, trái với luận điểm.
 C Kể chuyện bà mang cái bàn sang nước mới. Không cho thấy tình thương với ai.
 D Bà cãi nhau với radio. Vui, nhưng không liên quan tới cháu.
 M "Through A and not B": câu trích tốt nhất cho thấy CẢ A nhiều lẫn B ít. Chữ only thường đánh dấu phần ít.
-@t7e.13 9823d1
+@t7e.13 b41c3e
 S Trường làm nhà để xe đạp có mái và sửa xe miễn phí.
 S Thay đổi đó phải hiện ra ở số học sinh đi XE ĐẠP, so trước và sau.
 S Năm 2015 là 40, năm 2025 là 150.
 A Chỉ nói xe hơi năm 2025 còn hơn 150 (là 180). Không có so sánh, không có xe đạp.
 B Xe buýt đông nhất là đúng, nhưng năm nào cũng vậy.
 D Xe buýt giảm 20 người. Thay đổi nhỏ và không phải thứ nhà trường tác động vào.
-M "These changes made a real difference": lấy đúng hàng liên quan tới thay đổi, và đúng cặp số trước, sau.
+M "These changes made a real difference": lấy đúng nhóm liên quan tới thay đổi, và đúng cặp số trước, sau.
 @t7e.14 0f2b50
 S Âm thanh cần thứ gì đó (không khí, nước) để truyền. Ánh sáng thì không cần.
 S Giữa Mặt Trời và Trái Đất gần như trống rỗng.
@@ -331,7 +331,7 @@ A Câu đầu nói ta nhìn được các vụ nổ qua kính thiên văn.
 C Ban đêm hay ban ngày thì khoảng không vẫn không truyền âm.
 D Ánh sáng "needs nothing", nên không cần nước để nhìn.
 M Bài nêu hai thứ với hai quy luật. Kết luận áp dụng từng quy luật vào cùng một hoàn cảnh (khoảng không).
-@t7e.15 897b77
+@t7e.15 c0d42a
 S Biển một: rửa tay bảo vệ BẠN. Không tác dụng.
 S Biển hai: rửa tay bảo vệ BỆNH NHÂN. Bác sĩ dùng nhiều xà phòng hơn hẳn.
 S Hai biển chỉ khác ở người được bảo vệ. Vậy họ nghĩ tới bệnh nhân hơn nghĩ tới mình.
@@ -511,7 +511,7 @@ B Chị họ nói quá nhiều về sự hy sinh của mình thì có, nhưng Lu
 C Ngược: trên chuyến đi này chị họ còn tốt hơn thường ngày.
 D Chị họ tự đề nghị nhường. Lucy không xin, và cô không xấu hổ mà không vui.
 M "Felt, or strove to feel": tác giả tự sửa lời giữa câu. Phần sửa mới là sự thật về nhân vật.
-@t7h.10 03644e
+@t7h.10 005d71
 S Câu đầu: công dụng kỳ lạ nhất của tơ nhện lại "proved most practical".
 S Tơ làm vạch ngắm rất tốt: mảnh hơn dây kim loại, không chùng, không đứt.
 S Bị thay "not because it performed better but because no one had to feed it": chỉ vì tiện.
@@ -519,8 +519,8 @@ S Ý chính có hai phần: tốt, và bị bỏ vì sự tiện lợi.
 A Thứ thay thế là kính khắc, không phải sợi khác. Và lý do không phải là nó tốt hơn.
 C Lấy tơ bằng tay khá công phu, nhưng đoạn khen công dụng này thực tế.
 D Dây kim loại không khan hiếm. Nó không đủ mảnh: "finer than any metal wire".
-M "Not because A but because B" ở câu cuối: đáp án lấy A làm lý do là sai. Ở đây A là "performed better".
-@t7h.11 99970e
+M "Not because A but because B" ở gần cuối đoạn: đáp án lấy A làm lý do là sai. Ở đây A là "performed better".
+@t7h.11 b3791b
 S Luận điểm có nhiều điều kiện: chỉ dựa vào GIỌNG; dựa vào độ LÊN XUỐNG của giọng; KHÔNG dựa vào giọng cao hay thấp.
 S Cần người nghe chỉ có băng ghi âm.
 S Giọng lên xuống nhiều được cho là thật thà hơn: khớp điều hai.
@@ -537,15 +537,15 @@ A Nói cô không có ai để dựa vào, quan hệ với bà cô thì hời h�
 B Đáp án á quân: cô tự kiềm chế, tức là giỏi giữ vẻ ngoài. Nhưng không có gì về việc hành động trông như có chủ ý.
 C Nói cô kiệt sức và đầu óc không yên.
 M Ghép từng cụm của luận điểm với câu trích: unplanned moments = simplest acts; serve a purpose = intentions. Ghép đủ thì chọn.
-@t7h.13 196a3e
+@t7h.13 431631
 S Nỗi lo: chọn giống lớn nhanh nên vô tình bỏ mất khả năng chịu axit.
 S Cần cho thấy con trại giống HƠN bây giờ nhưng THUA khi nước axit hơn.
 S Nước hiện nay: trại 78, hoang dã 74. Axit mạnh: trại 22, hoang dã 58.
 S Hai cặp số, đủ cả được lẫn mất.
 A Chỉ có con hoang dã. Không biết con trại giống ra sao.
 B Chỉ có con trại giống. Nó giảm, nhưng biết đâu con hoang dã cũng giảm như vậy.
-D Nói cả hai cùng giảm nên mất điểm khác nhau. Phần "levels lower still" cũng không có trong bảng.
-M Luận điểm "được cái này mất cái kia" cần bảng đảo thứ hạng: bên này thắng ở cột đầu, thua ở cột cuối.
+D Nói cả hai cùng giảm nên mất điểm khác nhau. Phần "levels lower still" cũng không có trong biểu đồ.
+M Luận điểm "được cái này mất cái kia" cần biểu đồ đảo thứ hạng: bên này thắng ở cột đầu, thua ở cột cuối.
 @t7h.14 5833fc
 S Người dân đảo không có từ "blue". Có người kết luận họ không NHÌN thấy màu đó.
 S Nhưng chính du khách ghi lại: vỏ xanh dương nhạt không bao giờ bị lẫn với vỏ xanh lá nhạt.
@@ -555,7 +555,7 @@ A "The same travelers": cùng một nguồn. Người sau chỉ bỏ sót chi ti
 C Xếp riêng trước khi đổi hàng có thể gợi tới giá trị, nhưng bài không nói loại nào quý hơn.
 D Không có dấu hiệu họ giấu từ nào.
 M "Without remarking on it": người ghi không để ý, nhưng đó là bằng chứng then chốt. Hỏi chi tiết ấy bác kết luận nào.
-@t7h.15 a8e225
+@t7h.15 69d836
 S Người quy hoạch nghĩ dốc rộng chở được nhiều người hơn mỗi phút nên sẽ bớt chen.
 S Thực tế chen hơn: trên dốc người ta vượt, dừng, cắt ngang nhau.
 S "Measured one at a time, walkers were faster on the ramp": từng người thì nhanh hơn thật.

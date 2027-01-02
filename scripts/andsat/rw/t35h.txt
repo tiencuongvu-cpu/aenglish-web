@@ -47,7 +47,7 @@ Q Which choice best describes the overall structure of the text?
 E Quy tắc 1: đừng vay, đừng cho vay, mỗi vế có một lý do. "This above all": quy tắc quan trọng hơn, kèm hệ quả ("it must follow").
 K Đếm: "Neither... nor" có hai vế, hai dòng sau "For... And..." ứng với từng vế. Rồi "above all" báo thứ bậc.
 #TSP H
-P Eyeglasses were invented in Italy near the end of the thirteenth century. We know the date within a few years, since a preacher remarked in 1306 that the art was not yet twenty years old and that he had spoken to the man who discovered it. **He did not trouble to give the man's name.** Several cities have since supplied one. Florence put up a monument to a certain Salvino degli Armati, who, as later scholars showed, had been invented as well.
+P Eyeglasses were invented in Italy near the end of the thirteenth century. We know the date within a few years, since a preacher remarked in 1306 that the art was not yet twenty years old and that he had spoken to the man who discovered it. **He did not trouble to give the man's name.** Several cities have since supplied one. Florence put up a monument to a certain Salvino degli Armati, who, as later scholars showed, had been invented as well. The monument has since been taken down, but the name is still to be found in a good many books.
 Q Which choice best states the function of the bolded sentence in the text as a whole?
 + It identifies a gap in the record that later led people to make a false claim.
 - It identifies a gap in the record that later scholars were able to fill. || Các học giả chứng minh cái tên được thêm là BỊA, không tìm ra tên thật.
@@ -82,7 +82,7 @@ Q Which choice best states the main idea of the text?
 E Hai phía đều nói quá: không xóa nghèo, nhưng cũng không vô ích. Câu cuối: tùy ta mong đợi gì.
 K "at once cited by people who had always thought..." + "But": tác giả sửa lưng cả phe chê. Đáp án phải có cả hai nửa.
 #COT X
-P Athletes perform better at home than away. It is usually said that the cheering of the crowd inspires them. Sports scientist Anneke Roos believes that the crowd acts chiefly on the referees, who, without knowing it, give the home team the benefit of the doubt.
+P Athletes perform better at home than away. It is usually said that the cheering of the crowd inspires them. Sports scientist Anneke Roos believes that the crowd acts chiefly on the referees, who, without knowing it, give the home team the benefit of the doubt. She admits that the usual explanation is the one that players themselves prefer. They speak warmly of the noise and say that it gives them wings. But people are not always the best judges of what has helped them, she says, and nobody on a winning team is likely to thank the referee. Travel, which tires the visitors, has been measured and seems to matter very little.
 Q Which finding, if true, would most directly support Roos's explanation over the usual one?
 + In games played without spectators, home teams ran as far and shot as accurately as before, but they were no longer given fewer penalties than visitors.
 - In games played without spectators, home teams won less often than they had won when the same teams had met before large crowds. || Cả hai cách giải thích đều dự đoán điều này.
@@ -101,12 +101,13 @@ E "nor can foot feel, being shod": chân mang giày nên không còn CẢM đư�
 K Bẫy mạnh nhất có "human activity". Claim còn đòi "separated from direct CONTACT": tìm hình ảnh chạm và không chạm.
 #COQ X
 T Average Number of Words Recalled One Week Later (out of 40)
+G bar
 R How students prepared|Recalled one week later|Students' own prediction
 R Read the list four times|14|25
 R Read the list once and tested themselves three times|24|17
 R Read the list once|9|12
 P Most students prepare for an examination by reading their notes again and again. Psychologist Idris Vaughn thinks that they do so because it feels as if it is working. Words that have been read several times come easily to mind, and this ease is mistaken for lasting knowledge, whereas a student who tests himself is made aware at every step of what he does not know. Vaughn's experiment supports the view that the method that gives the most confidence is not the one that deserves it: ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + students who read the list four times expected to recall 25 words and recalled 14, while those who tested themselves expected 17 and recalled 24.
 - students who tested themselves recalled 24 words after a week, while those who read the list four times recalled only 14, and those who read it once recalled 9. || Chỉ cho thấy cách nào TỐT hơn, thiếu sự tự tin.
 - students who read the list four times expected to recall 25 words, while those who tested themselves expected 17, and those who read it once expected 12. || Chỉ có sự tự tin, thiếu kết quả thật.

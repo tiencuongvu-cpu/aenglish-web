@@ -67,7 +67,7 @@ Q According to the text, why is spruce used for the front of a violin?
 - It protects the violin's back. || Không có trong bài.
 E "The front, which must vibrate easily, is usually spruce".
 #CID E
-P When the bus route was cut, Mrs. Adeyemi began driving three neighbors to the market on Saturdays. Soon there were six neighbors and two cars, then a schedule taped to the wall of the laundry room. By spring, the group had a name, a waiting list, and a plan to buy a van. Mrs. Adeyemi still drives on Saturdays. She says that she has never been any good at organizing things, and that she only asked whether anyone needed a ride.
+P When the bus route was cut, Mrs. Adeyemi began driving three neighbors to the market on Saturdays. Soon there were six neighbors and two cars, then a schedule taped to the wall of the laundry room. By spring, the group had a name, a waiting list, and a plan to buy a van. Mrs. Adeyemi still drives on Saturdays. She says that she has never been any good at organizing things, and that she only asked whether anyone needed a ride. Her neighbors, who have heard her say so many times, have stopped arguing and simply hand her the list.
 Q Which choice best states the main idea of the text?
 + One person's small act of help grew into an organized service.
 - Losing a bus route forced many residents to leave the area. || Không ai rời đi.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Buying a van costs less than driving several different cars. || Không nói về chi phí.
 E Chuỗi phát triển: ba người, sáu người, lịch, tên nhóm, kế hoạch mua xe.
 #COT M
-P Every Monday, students in language classes all over the world are given a list of twenty words to learn. Most of the words have been forgotten by the following Monday. A teacher claims that students remember new vocabulary better when they use the words in their own sentences than when they copy definitions.
+P Every Monday, students in language classes all over the world are given a list of twenty words to learn. Most of the words have been forgotten by the following Monday. A teacher claims that students remember new vocabulary better when they use the words in their own sentences than when they copy definitions. Her students are not sure that they agree. Writing a sentence for every word takes most of an evening, they say, and a definition can be copied in a few seconds. She has told them that the time is well spent, and she has promised to find out whether she is right.
 Q Which finding, if true, would most directly support the teacher's claim?
 + A week later, students who had written their own sentences recalled more of the words than students who had copied definitions.
 - Students who wrote their own sentences said that they enjoyed the activity more than they enjoyed copying definitions from a book. || Thích hơn không phải nhớ hơn.
@@ -105,7 +105,7 @@ Q Which choice most effectively uses data from the table to complete the example
 - South has 150 language students, the smallest number of students at any of the four schools. || Thiếu số ngôn ngữ.
 E Cần cặp dữ liệu ngược chiều: ít ngôn ngữ nhất (2) mà nhiều học sinh nhất (240).
 #INF M
-P In the desert, a camel may walk for many days without finding anything fresh to eat or drink. Camels were once thought to store water in their humps. In fact, the humps are made of fat. When food is scarce, a camel's body uses this fat for energy, and the hump grows smaller. A camel with a small, drooping hump, therefore, ______
+P In the desert, a camel may walk for many days without finding anything fresh to eat or drink. Camels were once thought to store water in their humps. The idea appears in many old books, and travelers who had crossed the desert repeated it to people who had not. In fact, the humps are made of fat. When food is scarce, a camel's body uses this fat for energy, and the hump grows smaller. A camel with a small, drooping hump, therefore, ______
 + has probably not been eating enough for some time.
 - has probably just had a great deal of water to drink. || Bướu không chứa nước.
 - must be younger than the other camels in its group. || Không nói về tuổi.

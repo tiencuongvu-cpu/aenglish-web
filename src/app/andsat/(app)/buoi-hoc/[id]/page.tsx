@@ -7,7 +7,7 @@ import NotesEditor from "@/components/notes/NotesEditor";
 import NoteText from "@/components/notes/NoteText";
 import { ATT_VI, timeVi } from "@/lib/andsat/data";
 import { skillName } from "@/lib/andsat/engine";
-import { weekOf } from "@/lib/andsat/lesson";
+import { planOf, weekNo } from "@/lib/andsat/lesson";
 import { A, adsatHome } from "@/lib/andsat/site";
 import { getSessionProfile } from "@/lib/auth";
 import { isDsat, type DsatCourse } from "@/lib/class-course";
@@ -39,7 +39,7 @@ export default async function LessonPage({ params, searchParams }: { params: Pro
   const list = (all ?? []) as { id: string; starts_at: string; topic: string | null }[], at = list.findIndex((s) => s.id === id);
   const prev = list[at - 1], next = list[at + 1];
   const course = (cls?.course ?? cls?.course_request) as string | null;
-  const week = isDsat(course) ? weekOf(course as DsatCourse, list[0]?.starts_at, lesson.starts_at) : null;
+  const week = isDsat(course) ? (planOf(course as DsatCourse)[weekNo(list[0]?.starts_at ?? lesson.starts_at, lesson.starts_at, lesson.topic)] ?? null) : null;
   const until = next?.starts_at ?? new Date(Date.parse(lesson.starts_at) + 8 * 86_400_000).toISOString();
   const { data: homework } = await supabase.from("assignments").select("id, title, due_at").eq("class_id", lesson.class_id).eq("ielts_kind", "dsat").gte("due_at", lesson.starts_at).lte("due_at", until).order("due_at").limit(10);
   const rows = (notes ?? []) as unknown as Note[], mine = rows.find((n) => n.author_id === user.id);

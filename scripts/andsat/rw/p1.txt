@@ -2,15 +2,15 @@
 P Animals that live in very hot places must find ways to avoid overheating. The desert fox's large ears are not only for hearing; they also help the animal ______ heat, keeping its body cool in the afternoon sun.
 + release
 - create || Tạo nhiệt thì cơ thể nóng hơn.
-- ignore || Không giải thích vì sao cơ thể mát.
+- store || Store = tích trữ. Giữ nhiệt lại thì cơ thể nóng lên, trái với "keeping its body cool".
 - measure || Đo nhiệt không làm mát.
 E Kết quả là cơ thể mát, nên tai giúp tỏa nhiệt: release.
 #WIC E
 P After the storm, the village was completely ______: the only road had been washed away, and the phone lines were down. Food and medicine had to be brought in by boat for the next nine days.
 + isolated
 - crowded || Không có chi tiết về đông người.
-- celebrated || Không hợp với hậu quả của bão.
-- modernized || Modernized = được hiện đại hóa. Cơn bão phá đường và điện thoại, tức là ngược lại.
+- deserted || Deserted = bị bỏ hoang. Vẫn có người ở, nên mới phải chở thức ăn và thuốc tới.
+- rebuilt || Rebuilt = được xây lại. Đường và điện thoại đang hỏng, chưa có gì được sửa.
 E Đường duy nhất bị cuốn trôi, điện thoại mất, đồ ăn phải chở bằng thuyền: ngôi làng bị cắt khỏi bên ngoài. Isolated = bị cô lập.
 #WIC M
 P The professor's lectures were famously ______. Students joked that she could begin with Roman roads, pass through beekeeping, and end with the invention of the zipper. Few complained, for each stop on the way turned out to be fascinating in itself.
@@ -34,14 +34,14 @@ P The architect did not want the new wing to compete with the old palace, so she
 - conceal || Mục tiêu không phải che giấu.
 E Không cạnh tranh, không gây chú ý: bổ trợ, làm nền. Complement (bổ sung) khác compliment (khen).
 #WIC H
-P The minister's apology struck many listeners as ______: it was delivered promptly and in the proper form, but it named no mistake and promised no change. A reporter noted that it had taken the minister forty seconds to read.
+P The minister's apology struck many listeners as ______: it was delivered promptly and in the proper form, but it named no mistake and promised no change. A reporter noted that it had taken the minister forty seconds to read. Asked afterward what, exactly, the apology had been for, the minister's office referred the reporter to the text.
 + perfunctory
 - heartfelt || Trái nghĩa: không nêu lỗi, không hứa sửa.
 - belated || Belated = muộn màng, trái với "delivered promptly".
 - incoherent || Đúng hình thức, không rối.
 E Lời xin lỗi đúng lúc, đúng thể thức nhưng không nhận lỗi nào và đọc trong 40 giây. Perfunctory = làm cho có, chiếu lệ.
 #WIC H
-P Rather than treating the myth as a corrupted memory of real events, the anthropologist argued that its purpose should be understood as ______: it was meant to explain why the seasons change, not to report what once happened.
+P Rather than treating the myth as a corrupted memory of real events, the anthropologist argued that its purpose should be understood as ______: it was meant to explain why the seasons change, not to report what once happened. Earlier scholars had spent years looking for the famine that the story was supposed to remember, and she thought that their time had been wasted.
 + explanatory
 - historical || Đây là cách đọc bị bác bỏ.
 - fragmentary || Bài không nói về sự thiếu sót.
@@ -351,6 +351,8 @@ N Water keeps floating panels cooler than panels on land.
 N In one study, floating panels produced 11% more electricity than similar panels on land.
 N Floating panels also reduce evaporation from the water beneath them.
 N Floating panels usually cost more to install than panels on land do.
+N One early floating system was built in Japan in 2007.
+N Shade from floating panels can slow the growth of algae.
 Q The student wants to explain why floating panels can outperform panels on land. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Because water keeps floating panels cooler and heat makes panels less efficient, they can generate more electricity than similar panels on land.
 - In one study, floating solar panels installed on water produced 11% more electricity than similar panels that were installed on land. || Nêu kết quả, không nêu lý do.

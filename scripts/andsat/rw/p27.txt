@@ -1,0 +1,120 @@
+#SYN H
+N The quipu was a device used in the Inca Empire.
+N It consisted of colored cords with knots in them.
+N Officials used quipus to record numbers, such as taxes and populations.
+N Spanish writers reported that some quipus also recorded stories.
+N Scholars can read the numbers.
+N No one today can read the quipus that may contain stories.
+N About a thousand quipus survive.
+Q The student wants to indicate the limits of what scholars currently understand about quipus. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Scholars can read the numbers recorded on quipus but not the stories that some of them may also contain.
+- Scholars know from Spanish writers that some of the Inca Empire's quipus were used for recording stories. || Nêu điều được biết, không nêu giới hạn; "know" cũng mạnh hơn "reported".
+- Officials in the Inca Empire used quipus, or knotted cords, to record numbers such as taxes and populations. || Giới thiệu công dụng, không nói giới hạn hiểu biết.
+- Only about a thousand quipus survive, although they were once used by officials throughout the Inca Empire. || Giới hạn về số lượng còn lại, không phải giới hạn về việc HIỂU.
+K "Limits of understanding" = ranh giới giữa đọc được và chưa đọc được. Cần cả hai bên ranh giới.
+E Đọc được số, chưa đọc được phần có thể là chuyện kể. Đáp án đúng vạch đúng ranh giới đó.
+#SYN H
+N Urban foxes and rural foxes belong to the same species.
+N Biologists measured the skulls of 111 foxes from London and the countryside.
+N Urban foxes had shorter, wider snouts.
+N A short, wide snout gives a stronger bite.
+N Urban foxes eat bones and hard scraps left by people.
+N Rural foxes catch small, fast animals.
+N A long, narrow snout closes more quickly.
+Q The student wants to explain how the difference in snouts suits each group's way of feeding. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Urban foxes' short, wide snouts bite hard enough for bones, while rural foxes' long, narrow ones close fast on quick prey.
+- Urban foxes have shorter, wider snouts than rural foxes do, according to measurements of the skulls of 111 animals. || Chỉ nêu khác biệt, không nối với cách ăn.
+- Urban foxes eat bones and hard scraps left by people, while rural foxes catch animals that are both small and fast. || Chỉ nêu thức ăn, không nối với mõm.
+- Urban foxes' short, wide snouts give them a stronger bite, which suits them better to city life than rural foxes are. || Chỉ có một nhóm; câu hỏi đòi "each group's".
+K "How the difference suits each group": cần 2 nhóm × (hình dạng mõm + tác dụng + thức ăn). Đếm đủ hai cột.
+E Mõm ngắn rộng → cắn mạnh → xương. Mõm dài hẹp → khép nhanh → con mồi nhanh. Chỉ một đáp án nối đủ cho cả hai nhóm.
+#SYN H
+N Sofia Reyes was an interpreter at peace talks between two countries in 1994.
+N The talks were held in Geneva and lasted nineteen days.
+N Each side had brought an interpreter of its own.
+N By the third day, both sides had sent their own interpreters home.
+N From then on, both relied on Reyes alone.
+N Reyes spoke five languages.
+N The treaty was signed in two of them.
+Q The student wants to illustrate the trust that both sides placed in Reyes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ By the third day of the talks, both sides had sent their own interpreters home and were relying on Reyes alone.
+- By the end of the talks, which lasted nineteen days, a treaty had been signed in two of Reyes's five languages. || Nêu kết quả và ngôn ngữ, không cho thấy hai bên tin bà.
+- Reyes, who spoke five languages, was an interpreter at peace talks between two countries in Geneva in 1994. || Giới thiệu bà; giỏi ngoại ngữ chưa phải là được tin.
+- Each of the two sides had brought an interpreter of its own to the talks at which Reyes was to work in 1994. || Ngược lại: mang theo người riêng cho thấy lúc đầu họ CHƯA tin.
+K "Illustrate trust" = cần một HÀNH ĐỘNG của hai bên cho thấy họ tin bà. Người ta chỉ cho phiên dịch riêng về khi không còn thấy cần kiểm tra lại.
+E Hai bên vốn mang người riêng để phòng xa, rồi đến ngày thứ ba thì cho về và chỉ dùng Reyes. Đó là bằng chứng cụ thể, và là của cả hai phía.
+#SYN H
+N Bamboo is a grass, not a tree.
+N Some kinds grow up to 90 centimeters in a day.
+N It can be harvested after 3 to 5 years; most timber trees need 20 years or more.
+N Bamboo regrows from its roots after it is cut.
+N Untreated bamboo rots quickly when it is wet.
+N Treated bamboo can last for decades.
+N Builders in many countries use it for scaffolding.
+Q The student wants to recommend bamboo as a building material while being honest about a drawback. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Bamboo must be treated to keep it from rotting, but it is ready to harvest years sooner than timber and regrows after cutting.
+- Bamboo is ready to harvest in 3 to 5 years and regrows from its roots, whereas most timber trees need 20 years or more to grow. || Chỉ có ưu điểm, thiếu nhược điểm.
+- Bamboo rots quickly when it is wet unless it has been treated, although builders in many countries use it for their scaffolding. || Có nhược điểm, nhưng việc nhiều người dùng không phải lý do khuyên dùng rõ ràng như ưu điểm của chính vật liệu.
+- Bamboo, which is a grass and not a tree, can grow as much as 90 centimeters in one day and can last for decades. || "Can last for decades" bỏ điều kiện đã xử lý, tức là giấu nhược điểm.
+K Hai vế: recommend (ưu điểm thật) + honest about a drawback (phải xử lý chống mục). Đáp án có "can last for decades" nghe rất tốt nhưng giấu điều kiện phải xử lý.
+E Đáp án đúng nói ngay nhược điểm (phải xử lý) rồi nêu hai ưu điểm mạnh: thu hoạch sớm và tự mọc lại.
+#SYN H
+N Euglena is a tiny living thing that consists of a single cell.
+N It lives in ponds and can turn them green.
+N It makes food from sunlight, as plants do.
+N In the dark, it can take in food from the water around it, as animals do.
+N It swims by means of a long, whiplike tail.
+N Early biologists sorted all living things into plants and animals.
+N Today it is placed in neither group.
+Q The student wants to explain why early biologists found Euglena difficult to classify. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Euglena makes food from sunlight, as plants do, but swims and can take in food from the water, as animals do.
+- Euglena was hard for early biologists to classify, and today it is placed among neither the plants nor the animals. || Nói CÓ khó khăn, không giải thích VÌ SAO.
+- Euglena, which consists of only a single cell, lives in ponds and makes food from sunlight, as plants are able to do. || Chỉ có đặc điểm giống thực vật; một phía thì không khó xếp.
+- Euglena can turn ponds green, although it consists of a single cell and swims by means of a long, whiplike tail. || Màu xanh và cái đuôi được nêu nhưng không nối với hai nhóm thực vật, động vật.
+K "Why difficult to classify" = vì nó có đặc điểm của HAI nhóm, trong khi lúc ấy chỉ có hai nhóm. Cần một đặc điểm của mỗi bên.
+E Làm thức ăn từ ánh sáng giống thực vật; bơi và lấy thức ăn từ nước giống động vật. Chỉ đáp án đúng đặt hai phía cạnh nhau và gọi tên từng phía.
+#SYN H
+N Two towns tried to reduce the number of plastic bags used in shops.
+N Town A gave shoppers a 5-cent reward for bringing their own bag.
+N Bag use in Town A fell by 1 percent.
+N Town B charged shoppers 5 cents for each plastic bag.
+N Bag use in Town B fell by 40 percent.
+N The towns are similar in size and income.
+N Economists say that people dislike a loss more than they enjoy an equal gain.
+Q The student wants to use the two towns to illustrate the economists' principle. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Losing 5 cents per bag changed shoppers' behavior far more in Town B than gaining 5 cents did in Town A.
+- Bag use fell by 40 percent in Town B but by only 1 percent in Town A, although the towns are similar in size. || Có kết quả nhưng không nói thị trấn nào THƯỞNG, thị trấn nào PHẠT, nên không minh họa được nguyên tắc.
+- Economists say that people dislike a loss more than they enjoy an equal gain, as the towns A and B had expected. || Các thị trấn không được nói là đã kỳ vọng điều gì, và thiếu kết quả.
+- Shoppers in Town A were given 5 cents for bringing a bag, while shoppers in Town B had to pay 5 cents for one. || Có thưởng và phạt nhưng thiếu kết quả.
+K Nguyên tắc: mất > được. Cần đủ: mất 5 xu (B), được 5 xu (A), và tác động lớn nhỏ khác nhau.
+E Cùng 5 xu, mất thì đổi hành vi mạnh, được thì hầu như không. Chỉ đáp án đúng gắn mất và được với kết quả.
+#SYN H
+N The Franklin tree is a small tree with white flowers.
+N John and William Bartram found it in 1765 beside a river in Georgia.
+N William later returned and collected its seeds.
+N It was last seen growing wild in 1803.
+N No one is certain why it disappeared there.
+N It is now grown in gardens in many countries.
+N Every one of these trees is descended from the Bartrams' seeds.
+Q The student wants to highlight a contrast between the Franklin tree's situation in gardens and its situation in nature. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Though the Franklin tree is grown in gardens in many countries, it has not been seen in the wild since 1803.
+- Though the Franklin tree was found beside a river in 1765, no one is certain why it later disappeared from there. || Chỉ nói về tự nhiên, ở hai thời điểm khác nhau.
+- Though the Franklin tree is grown in many countries, every one of these trees is descended from the Bartrams' seeds. || Chỉ nói về cây trong vườn; tương phản giữa nhiều nơi và một nguồn gốc.
+- Though the Franklin tree is small, its white flowers have made it a favorite of gardeners in many other countries. || Nói về hình dáng; lý do được yêu thích cũng không có trong ghi chú.
+K Hai nơi bắt buộc: gardens và the wild. Mỗi nơi phải có TÌNH TRẠNG của cây: còn hay mất.
+E Trong vườn: còn ở nhiều nước. Ngoài tự nhiên: không ai thấy từ năm 1803. Hai tình trạng trái nhau trong một câu.
+#SYN H
+N Esther Lederberg (1922-2006) was an American scientist who studied bacteria.
+N In 1951, she reported a virus, called lambda, that can hide inside bacteria.
+N Lambda became a basic tool of genetics.
+N With her husband, Joshua, she developed a way of copying colonies of bacteria from one dish to another with a piece of velvet.
+N Joshua Lederberg, George Beadle, and Edward Tatum shared the Nobel Prize in 1958.
+N Joshua Lederberg became head of a department at Stanford.
+N Esther Lederberg was not among the prizewinners.
+Q The student wants to emphasize a contribution to the study of bacteria that did not receive the honor given to others. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Esther Lederberg, who was not among the winners of the 1958 Nobel Prize, had reported the virus lambda, a basic tool of genetics.
+- Joshua Lederberg, who shared the Nobel Prize in 1958, had developed a way of copying colonies of bacteria with a piece of velvet. || Người này ĐÃ được vinh danh; câu còn bỏ mất phần của Esther.
+- Esther Lederberg, who studied bacteria, was married to Joshua Lederberg, who shared the Nobel Prize in 1958 with two others. || Nhắc tới giải nhưng không nêu đóng góp nào của bà.
+- Esther Lederberg, an American scientist who lived from 1922 to 2006, reported in 1951 a virus that can hide inside bacteria. || Có đóng góp nhưng không cho biết nó không được trao giải.
+K Hai mảnh: một đóng góp cụ thể + dấu hiệu không được vinh danh. Mỗi đáp án sai thiếu đúng một mảnh hoặc chọn nhầm người.
+E Đáp án đúng nêu cả hai: virus lambda, thành công cụ cơ bản của di truyền học, và việc bà không có tên trong số người nhận giải.

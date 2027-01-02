@@ -1,0 +1,96 @@
+#INF X
+P A museum wished to know whether its audio guides helped visitors to remember the paintings. It telephoned two hundred people a month after their visit and found that those who had rented a guide remembered twice as many paintings as those who had not. The curator was pleased. The statistician was not: the guides cost money, and a visitor who pays extra to hear about paintings is likely to be one who cares about them already. The telephone survey, she said, had therefore ______
++ left open whether the guides improved memory or were chosen by people with better reason to remember.
+- shown that the guides improved memory only among the people who already cared about paintings. || Khảo sát không tách được nhóm quan tâm và nhóm không quan tâm, nên không thể cho thấy điều này.
+- shown that the guides did nothing for memory and were rented mostly by people who did not need them. || Quá mức: bà nói kết quả chưa chứng minh được, không nói máy vô ích.
+- left open whether visitors who rented a guide had in fact remembered more of the paintings. || Sự khác biệt về trí nhớ là điều ĐÃ đo được; điều chưa rõ là nguyên nhân.
+K Phân biệt ba mức: có khác biệt không (có), vì sao (chưa biết), máy vô ích (chưa biết). Người làm thống kê chỉ phá phần nhân quả.
+E Người thuê máy vốn đã yêu tranh, nên nhớ nhiều hơn có thể do sở thích chứ không do máy. Dữ liệu hợp với cả hai cách giải thích, vì vậy câu hỏi còn bỏ ngỏ.
+#INF X
+P In one district of the old city, every street name of Persian origin lies within four hundred meters of the river, while names from the local language are spread evenly over the whole. Historian Farid Nouri once argued that Persian-speaking merchants had settled along the water. It has since emerged that in 1840 a governor fond of Persian poetry renamed the streets that his boat passed on its way to the palace. If the governor's list is complete, then the pattern on the map ______
++ tells us about one man's route and taste, not about where any merchants had lived.
+- tells us where merchants had lived but not the language that most of them had spoken. || Nếu tên do tổng đốc đặt thì bản đồ không cho biết gì về nơi ở của thương nhân.
+- shows that Persian-speaking merchants had never settled in this district of the city. || Mất bằng chứng không phải là bằng chứng ngược lại: họ vẫn có thể đã sống ở đó.
+- shows that the governor chose streets on which Persian-speaking merchants had settled. || Tiêu chí chọn là đường thuyền đi qua, không phải nơi thương nhân ở.
+K "If the list is complete": mọi tên Ba Tư đều do tổng đốc đặt. Vậy bằng chứng cho thuyết cũ biến mất. Nhưng biến mất bằng chứng khác với chứng minh điều ngược lại: coi chừng chữ "never".
+E Mẫu hình trên bản đồ được giải thích trọn vẹn bằng lộ trình và sở thích của ông. Nó không còn nói gì về thương nhân, dù theo hướng nào.
+#INF X
+P Certain orchids offer no nectar. They only look like flowers that do, and bees, having been fooled once or twice, learn to avoid them. Botanist Silvia Renner observed that such orchids are almost always rarer than the flowers that they resemble, and that where they become common, the number of bees visiting each of them drops. This is not hard to understand. A bee learns to distrust a certain shape in proportion to how often that shape disappoints it, and so the deception ______
++ can succeed only as long as most flowers of that shape are honest.
+- can succeed only as long as bees are unable to learn from experience. || Ong CÓ học ("learn to avoid them"), và trò lừa vẫn có tác dụng khi lan hiếm.
+- will succeed more often as the orchids become more common than before. || Ngược với quan sát: lan nhiều lên thì ong tới ít đi.
+- will fail wherever the orchids grow near the flowers they resemble. || Trò lừa cần có hoa thật gần đó để ong tin hình dáng ấy.
+K Tỉ lệ thất vọng = số lan giả chia tổng số hoa cùng dáng. Trò lừa sống nhờ tỉ lệ đó thấp, tức là đa số hoa dáng ấy phải có mật thật.
+E Ong mất lòng tin theo tỉ lệ bị lừa. Chỉ khi phần lớn hoa cùng hình dáng có mật thì ong mới tiếp tục ghé. Đó là lý do lan giả luôn hiếm hơn hoa thật.
+#INF X
+P The chronicler tells us that no wolves were seen in the kingdom after the year 1290. Later historians repeated this as the date at which the animal disappeared. But the chronicler's abbey received its reports of wolves from a single source, the king's hunters, who were paid a bounty for each one they killed, and a charter shows that the bounty was abolished in 1289. What ended in 1290, then, may have been ______
++ the reporting of wolves and not the wolves themselves.
+- the killing of wolves by the king's hunters and by others. || "By others" không có căn cứ; đoạn nói về nguồn tin bị dứt chứ không kết luận mọi người ngừng giết sói.
+- the keeping of a chronicle at the abbey and its records. || Biên niên sử vẫn viết (chính nó nói sau 1290 không thấy sói).
+- the king's belief that wolves were a danger to the kingdom. || Đoạn không nêu lý do bỏ tiền thưởng.
+K Chuỗi: tiền thưởng → thợ săn báo → tu viện ghi. Bỏ tiền thưởng thì mắt xích báo tin đứt trước, không cần sói biến mất.
+E Năm 1289 bỏ thưởng, năm 1290 hết tin. Sự trùng khớp cho thấy sự im lặng có thể đến từ việc không còn ai được trả tiền để báo, chứ chưa chắc sói đã hết.
+#INF X
+P To see whether plants "hear" the insects that eat them, biologists Heidi Appel and Reginald Cocroft played recordings of a chewing caterpillar to one group of plants, in the absence of any caterpillar. When caterpillars were later placed on these plants, the leaves produced more of a defensive chemical than did leaves that had been kept in silence. Plants played the sound of wind, or of an insect's song that has the same pitch as chewing, showed no such effect. The plants, it appears, ______
++ respond to something in the vibrations of chewing that other, similar vibrations lack.
+- respond to vibrations of any kind so long as their pitch is the same as that of chewing. || Tiếng hát côn trùng cùng cao độ không có tác dụng, nên cao độ thôi là chưa đủ.
+- produce a defensive chemical only when they have first been exposed to recorded chewing. || Đoạn nói lá tiết NHIỀU hơn; cây không nghe ghi âm vẫn có thể tiết một ít.
+- are unable to tell a recording of chewing from the presence of an actual caterpillar. || Chất phòng vệ được đo sau khi có sâu thật; đoạn không so phản ứng với ghi âm và với sâu thật.
+K Hai nhóm đối chứng loại hai cách giải thích: gió (rung bất kỳ) và tiếng hát cùng cao độ (chỉ cần cao độ). Còn lại: một đặc điểm riêng của tiếng nhai.
+E Chỉ tiếng nhai có tác dụng, còn rung khác, kể cả cùng cao độ, thì không. Vậy cây phân biệt được một nét nào đó chỉ có trong tiếng nhai. Ba đáp án kia đều vượt quá hoặc trái với nhóm đối chứng.
+#INF X
+P A publisher sent the same novel to sixty reviewers. Half of the copies carried the author's real name, which was unknown; the other half carried the name of a famous writer who had agreed to the trick. The "famous" copies were called subtle where the others were called unclear, and restrained where the others were called thin. No reviewer, when told of the experiment, believed that the name had affected her own judgment, though nearly all said that it must have affected the others'. What makes the effect so hard to correct, then, is that ______
++ those who are subject to it take themselves to be exceptions.
+- those who are subject to it refuse to believe that it exists. || Gần như tất cả đều TIN hiệu ứng có thật, ở người khác.
+- those who are subject to it have usually read too few novels. || Không có chi tiết nào về việc đọc ít.
+- those who are subject to it admire the writers they are reading. || Chữ "admire" hợp với nhóm tên nổi tiếng, nhưng không giải thích vì sao khó sửa.
+K Câu kết phải dùng chi tiết cuối: không ai nghĩ MÌNH bị ảnh hưởng, ai cũng nghĩ NGƯỜI KHÁC bị. Khó sửa vì sao? Vì không ai thấy mình cần sửa.
+E Người đọc tin hiệu ứng có thật mà cho rằng mình nằm ngoài. Người nghĩ mình là ngoại lệ thì không tự kiểm tra. Đáp án "refuse to believe that it exists" là bẫy vì chỉ đọc nửa đầu câu.
+#INF X
+P Two rivers meet below the town, one brown and one clear, and for several miles they run side by side without mixing. Guides explain that the waters "refuse" to join because one is muddy. Geographer Ilse Brandt measured them. The muddy river is no denser than the clear one when both are at the same temperature; but it rises in glaciers, and is six degrees colder. In late summer, when the clear river is fed by melting snow and the two are equally cold, they mingle within a hundred meters, though the one is as brown as ever. It would seem that ______
++ what keeps the rivers apart is the difference in temperature, not the mud.
+- what keeps the rivers apart is the mud, except when both of them are cold. || Cuối hè vẫn còn bùn mà nước vẫn trộn, và đo được bùn không làm nước nặng hơn đáng kể.
+- what makes the rivers mix in late summer is that the muddy one grows warmer. || Chính dòng trong lạnh đi vì tuyết tan, chứ dòng đục không ấm lên.
+- what makes the rivers mix in late summer is that the clear one turns muddy. || Dòng kia "as brown as ever", còn dòng trong thì không được nói là đục.
+K Giống thí nghiệm tự nhiên: cuối hè, bùn giữ nguyên, chênh lệch nhiệt độ bằng 0, nước trộn. Yếu tố nào thay đổi cùng kết quả thì là nguyên nhân.
+E Khi chênh sáu độ thì tách, khi bằng nhiệt độ thì trộn, trong lúc bùn không đổi. Nguyên nhân là nhiệt độ. Chú ý hai đáp án đổi nhầm chi tiết của mùa hè.
+#INF X
+P Of the letters that the two sisters exchanged over thirty years, only Anna's survive. Her biographers, noting that Anna is forever apologizing for her long silences, have described her as the careless one of the pair. But every letter that we have was written by Anna, and it was kept by Ruth. If Ruth's replies have vanished, it is because Anna did not save them; what Ruth thought of the silences, and how long her own were, ______
++ we have no means of knowing from the letters that remain.
+- we can infer from the apologies that Anna so often makes. || Lời xin lỗi cho biết Anna nghĩ gì về mình, không cho biết Ruth im lặng bao lâu.
+- we could know only if Anna had written more often to Ruth. || Anna viết nhiều hơn cũng không cho ta thư của Ruth; cái thiếu là thư do Anna không giữ.
+- we may suppose was of little interest to either of them. || Anna xin lỗi mãi tức là có quan tâm.
+K Hỏi: bằng chứng về Ruth nằm ở đâu? Trong thư Ruth, mà thư đó mất. Đáp án nào vẫn cố rút ra điều gì về Ruth đều quá tay.
+E Ta chỉ có một phía của cuộc trao đổi. So ai cẩu thả hơn cần cả hai phía. Vì vậy điều đúng duy nhất nói được là: không biết được từ những lá thư còn lại.
+#INF X
+P Some economists hold that people who buy lottery tickets simply do not understand the odds. Sociologist Marta Kowal interviewed three hundred regular buyers and found that most could state the odds quite accurately. She also found that they bought their tickets days before the drawing, seldom at the last minute, and that many delayed for a day or more before looking at the result. People who were paying for a chance to win would have no reason to put off learning whether they had. What Kowal's buyers were paying for, it seems, was ______
++ the time during which winning could still be imagined.
+- the small chance of winning, which they had overestimated. || Họ nói đúng xác suất, và trì hoãn xem kết quả thì không hợp với mục đích thắng.
+- the pleasure of learning whether or not they had won. || Họ hoãn việc biết kết quả; nếu biết là niềm vui thì họ đã xem ngay.
+- the company of other buyers on the day of the drawing. || Không có chi tiết nào về việc tụ họp.
+K Hai hành vi lạ cần một lời giải thích chung: mua SỚM và xem MUỘN. Cả hai kéo dài cùng một khoảng: quãng giữa lúc mua và lúc biết.
+E Mua trước nhiều ngày và hoãn xem kết quả đều làm dài thêm quãng thời gian còn được mơ. Người mua trả tiền cho quãng ấy. Mọi đáp án khác đều vấp phải một trong hai hành vi.
+#INF X
+P A certain beetle is found only on one mountain, above two thousand meters. It was assumed that the beetle needs the cold. Yet when entomologist Kofi Annor raised specimens in his laboratory, they did best at a temperature found much lower on the slope, where no beetle of the kind has ever been collected. What is found there, in great numbers, is a larger beetle that eats the same fungus. Annor does not claim to have proved anything. He suggests only that the beetle may live where it does ______
++ because it is kept out of the places that would suit it better.
+- because the cold there allows it to grow faster than it would elsewhere. || Trái với phòng thí nghiệm: nó phát triển tốt nhất ở nhiệt độ ẤM hơn.
+- because the fungus that it eats grows only above two thousand meters. || Loài lớn ở dưới thấp ăn cùng thứ nấm, nên nấm có ở đó.
+- because it was brought to the mountain by someone collecting beetles. || Không có căn cứ nào trong đoạn.
+K Ba dữ kiện: (1) thích ấm hơn, (2) nơi ấm hơn không có nó, (3) nơi ấm hơn có kẻ ăn cùng thức ăn. Nối (2) và (3).
+E Nơi hợp nhất với nó đã bị loài lớn chiếm. Vậy nó ở trên cao không phải vì cần lạnh mà vì bị lấn khỏi chỗ tốt. Đáp án về cái lạnh giúp nó lớn nhanh chính là giả định cũ, đã bị thí nghiệm bác.
+#INF X
+P The composer left two endings for the quartet. The quiet one is in ink; the loud one, in pencil, is on a separate sheet. Editors have always printed the quiet ending, reasoning that a composer writes out in ink what she has settled on. Recently a cellist noticed that the pencil sheet has been folded to fit an envelope, and that the fold cuts through no note, as though the music had been spaced to allow for it. Someone who takes such care over a sheet in pencil ______
++ may have been writing it not as a draft but for another person to read.
+- may have been writing it before she had settled on the version in ink. || Lập luận cũ của các nhà biên tập; chi tiết chừa chỗ gấp không ủng hộ thứ tự này.
+- must have preferred the loud ending to the one that she wrote in ink. || "Must" quá mạnh; gửi một bản không chứng minh bà thích nó hơn.
+- must have run out of ink at about the time when the quartet was finished. || Chừa chỗ cho nếp gấp không liên quan gì đến mực.
+K Hỏi: chi tiết mới là gì? Nốt nhạc được chừa chỗ để GẤP vào phong bì. Ai chừa chỗ như vậy? Người định gửi đi. Kết luận chỉ đi tới đó.
+E Giả định cũ: bút chì = nháp. Nếp gấp được tính trước cho thấy tờ bút chì được viết để gửi cho ai đó, nên không hẳn là nháp. Kết luận dùng "may", vừa với bằng chứng.
+#INF X
+P Every year the village elects as its headman the person who has given the most away. Visitors admire the custom as a triumph of generosity over greed. Anthropologist Leah Stein, who lived there for two years, noticed that the families who gave the most in one year had the largest fields in the next, since it is the headman who assigns the land. She does not deny that the gifts are real or that they feed the poor. But to describe the givers as indifferent to gain, she writes, is ______
++ to overlook what giving, in that village, is able to bring them.
+- to overlook how little of what they give ever reaches the poor. || Bà công nhận quà tặng có nuôi người nghèo.
+- to assume that they know which of them will be the next headman. || Lời phê nói về lợi ích mà việc cho đem lại, không phải việc biết trước kết quả.
+- to confuse their generosity with that of the visitors themselves. || Khách chỉ ngưỡng mộ, không được tả là hào phóng.
+K Chuỗi: cho nhiều → làm trưởng làng → chia đất → ruộng rộng. Câu "indifferent to gain" bỏ qua mắt xích cuối.
+E Người cho nhiều nhất được quyền chia đất, và năm sau gia đình họ có ruộng lớn nhất. Vậy nói họ không màng lợi là bỏ qua lợi ích mà việc cho mang về. Stein không phủ nhận lòng tốt, chỉ thêm phần bị bỏ sót.

@@ -1,0 +1,120 @@
+#CTC X
+P1 Why do so many languages have a word like "mama" for mother? Linguist Petra Halloran's answer is that the syllable is among the first that an infant can make, and that mothers, hearing it, have always taken it to mean themselves. The word, on this account, was never invented. It was overheard.
+P2 The sound comes early, no doubt. But so does "baba," and in one well-studied language "mama" means father. What infants supply is a sound; who answers to it is settled by the adults, and the adults of different places have settled it differently. An account that explains the syllable has not yet explained the meaning.
+Q Based on the texts, how would the author of Text 2 most likely characterize Halloran's answer?
++ It accounts for where the sound comes from better than for what the sound denotes.
+- It accounts for what the sound denotes better than for where the sound comes from. || Đảo ngược: Text 2 nói "The sound comes early, no doubt", tức là phần âm thì ổn.
+- It is mistaken about which syllables infants are able to pronounce at an early age. || Text 2 đồng ý về việc âm xuất hiện sớm, chỉ thêm rằng "baba" cũng sớm.
+- It is true of most languages but fails to hold for the one in which "mama" means father. || Với tác giả 2, phản ví dụ cho thấy lời giải thích thiếu một bước ở MỌI ngôn ngữ, không phải chỉ sai ở một ngôn ngữ.
+K Text 2 tách hai việc: sound (trẻ cung cấp) và meaning (người lớn định). Câu cuối chia điểm rõ: "explains the syllable" được, "explained the meaning" chưa.
+E Tác giả 2 công nhận phần âm và phủ nhận phần nghĩa. Đáp án phải có cả hai mức: tốt ở chỗ này, thiếu ở chỗ kia. Đáp án về "most languages" hấp dẫn nhưng biến một thiếu sót về lập luận thành chuyện ngoại lệ.
+#CTC X
+P1 The great library at Serrat burned in a single night, and historians have mourned it ever since. I do not think that we should mourn so loudly. What burned had been copied, and the copies had been copied, and scholars who have searched for a work known only from the Serrat catalog have found just four. The fire destroyed a building and a reputation.
+P2 The catalog of Serrat lists what its librarians thought worth listing. Of the letters, the accounts, and the schoolboys' exercises that any library of that age collected without noticing, it says only "sundry papers, nine rooms." I should like to know how many of those had been copied.
+Q Based on the texts, the author of Text 2 would most likely respond to the argument in Text 1 by saying that it
++ counts as lost only the works that someone had thought to record.
+- counts as lost several works that in fact survive in later copies. || Text 2 cho rằng Text 1 đếm THIẾU thứ bị mất, không phải đếm thừa.
+- relies on a catalog that was drawn up after the fire had taken place. || Không chi tiết nào nói catalog được lập sau vụ cháy.
+- overstates how many scholars have searched for the library's works. || Text 2 không bàn số học giả.
+K Câu cuối của Text 2 là câu mỉa dưới dạng câu hỏi: "how many of those had been copied" ngầm đáp: có lẽ không tờ nào. Thứ gì không có tên trong catalog thì không ai biết mà tìm.
+E Text 1 đo mất mát bằng số tác phẩm CHỈ biết qua catalog (bốn). Text 2 chỉ ra chín phòng "sundry papers" không được liệt kê từng cái, nên phép đo đó không thể thấy chúng. Lỗi là chỉ đếm những thứ từng được ghi tên.
+#CTC X
+P1 In the experiment, subjects who held a warm cup judged a stranger to be friendlier than did subjects who held a cold one. The psychologists concluded that our words for affection, such as "warm" and "cold," are not mere figures of speech. The body, they wrote, lends its sensations to our judgments.
+P2 The study of the warm cup has been repeated, with three times as many subjects, by people who hoped that it was true. The effect did not appear. This does not show that bodies never influence judgments; no experiment could show that. It shows that one famous reason for believing so is no longer a reason.
+Q Based on the texts, the author of Text 2 would most likely say that the conclusion reached in Text 1
++ may be true but has lost the support that the experiment seemed to give it.
+- may be true but only of subjects who already hoped that it would be confirmed. || Người "hoped" là các nhà nghiên cứu lặp lại thí nghiệm, không phải người tham gia; và họ vẫn không thấy hiệu ứng.
+- has been shown to be false by a study that included many more subjects. || Text 2 nói rõ "This does not show that bodies never influence judgments".
+- was reasonable, since later failures could not have been foreseen at the time. || Text 2 không đánh giá việc kết luận khi ấy có hợp lý không.
+K Phân biệt hai mệnh đề: "kết luận sai" và "kết luận mất bằng chứng". Text 2 cố tình tách chúng ra. Đáp án nói "shown to be false" là bẫy của người đọc vội.
+E "One famous reason for believing so is no longer a reason": bằng chứng đổ, còn bản thân ý tưởng thì chưa bị chứng minh là sai. Đáp án phải giữ đúng mức độ này.
+#CTC X
+P1 A portrait ought to look like its sitter. I am told that this is a naive opinion, and that the great portraitists gave us not faces but souls. Perhaps. But the sitters paid for faces, their families complained when they did not get them, and no one at the time seems to have sent back a soul.
+P2 We have the faces of the dead only from their portraits. When a visitor to a gallery exclaims, "How like him!" he has nothing with which to compare the picture but the picture. What he admires is that the painted man looks like somebody. That is no small achievement, and it is quite a different one.
+Q Which choice best describes the relationship between the two texts?
++ Text 2 questions whether the quality that Text 1 demands is one that later viewers can detect.
+- Text 2 questions whether the quality that Text 1 demands was one that sitters had cared about. || Text 1 đưa bằng chứng người mẫu có quan tâm, và Text 2 không bàn tới họ; Text 2 nói về khách xem tranh ngày nay.
+- Text 2 argues that the portraits praised in Text 1 were in fact poor likenesses of their sitters. || Text 2 nói ta không thể biết giống hay không, chứ không nói là không giống.
+- Text 2 defends the view, mocked in Text 1, that portraitists ought to depict their sitters' souls. || Text 2 không nhắc đến linh hồn; "looks like somebody" là trông như một người thật nào đó.
+K Text 1: chân dung phải GIỐNG. Text 2: người xem nay lấy gì để so? "Nothing with which to compare the picture but the picture." Vấn đề là kiểm chứng, không phải chê tiêu chuẩn.
+E Text 2 chỉ ra khách xem tranh không thể biết bức tranh có giống người mẫu, họ chỉ thấy nó sống động. Vậy phẩm chất Text 1 đòi hỏi là thứ người đời sau không nhận ra được.
+#CTC X
+P1 Wolves returned to the northern park in 1995, and within fifteen years the willows along its streams had grown tall again. Biologists explained it as a chain: wolves frightened the elk, the elk stopped lingering by the streams, and the willows recovered. It is the most satisfying story in ecology.
+P2 The willows did recover, though not everywhere. They recovered where beavers had raised the water. On streams without beavers, we fenced out every elk for ten years, and the willows inside the fences grew hardly taller than those outside. Elk mattered once. But by the time the wolves came back, the streams had cut down too deep for willow roots to reach them.
+Q Based on the texts, how would the author of Text 2 most likely respond to the biologists' explanation in Text 1?
++ By arguing that keeping elk away is not enough to bring the willows back
+- By arguing that elk had never damaged the willows along the park's streams || "Elk mattered once": Text 2 công nhận nai từng gây hại.
+- By arguing that the elk had continued to linger by the streams despite the wolves || Text 2 không nói về hành vi của nai sau khi sói về; hàng rào đã thay sói để thử điều kiện không có nai.
+- By arguing that the willows had begun to recover before the wolves returned || Không có mốc thời gian nào như vậy trong Text 2.
+K Chuỗi của Text 1 dựa trên mắt xích "nai rời đi thì liễu mọc". Thí nghiệm hàng rào thử đúng mắt xích đó: bỏ hẳn nai mười năm, liễu vẫn thấp. Mắt xích gãy.
+E Rào kín nai mà liễu hầu như không cao hơn, trừ nơi hải ly nâng mực nước. Vậy bớt nai là chưa đủ; cần nước cao. Lời đáp đúng đánh vào mắt xích cụ thể, không chối rằng liễu đã hồi phục.
+#CTC X
+P1 Whoever wishes to understand a law should ask what its authors intended. Words are only the trace that an intention leaves. To read a statute while ignoring what the legislators meant is to study a footprint and take no interest in the foot.
+P2 The statute was voted on by two hundred legislators. Some meant one thing by it, some another; a number, as their letters show, had not read it, and eleven voted for it in exchange for a canal. What they shared was not an intention but a text. If we must have a foot, I should like to know whose.
+Q Based on the texts, the author of Text 2 objects to the approach described in Text 1 mainly on the ground that
++ there may be no single intention for a reader of the statute to recover.
+- there may be too few records to reveal what the legislators had intended. || Ngược lại, có thư từ cho biết họ nghĩ gì; vấn đề là họ nghĩ khác nhau.
+- the legislators' real intentions were too dishonorable to guide a reader. || Chuyện con kênh là một ví dụ cho thấy lý do bỏ phiếu rất khác nhau, không phải lời lên án đạo đức làm căn cứ chính.
+- the words of the statute fail to express what its authors had hoped to say. || Text 2 tin vào văn bản ("What they shared was... a text"), không chê câu chữ.
+K Text 2 lấy lại hình ảnh bàn chân và hỏi "whose". Câu hỏi "của ai" nghĩa là có nhiều người, nhiều ý. Đáp án phải nói về tính SỐ ÍT của "intention".
+E Text 1 coi luật có một ý định phía sau. Text 2 kể hai trăm người với nhiều ý khác nhau, có người còn chưa đọc. Vậy không có một ý định chung nào để tìm lại.
+#CTC X
+P1 Chess masters can glance at a position for five seconds and rebuild it from memory. Beginners place only a handful of pieces. It is natural to infer that masters have extraordinary memories, and that the game attracts or creates people who possess them.
+P2 When the pieces are scattered on the board at random, masters remember them hardly better than beginners do. Shown a position from a real game, a master sees not twenty-five pieces but five or six familiar groups, much as a reader sees words where a child sees letters. Scramble the letters, and the reader is a child again.
+Q Based on the texts, the author of Text 2 would most likely agree with which statement about the masters described in Text 1?
++ Their feat reflects what they have learned to recognize, not how much they can retain.
+- Their feat reflects a powerful memory that improves when positions are more complicated. || Với thế cờ ngẫu nhiên (rất lộn xộn) họ gần như ngang người mới; trí nhớ không mạnh hơn.
+- Their feat would be matched by beginners if the beginners were given more than five seconds. || Text 2 không nói về thời gian; khác biệt là ở nhận ra nhóm quân quen.
+- Their feat is exaggerated, since they recall few of the pieces in positions from real games. || Với thế cờ thật họ nhớ được, nhờ nhìn thành năm sáu nhóm. Text 2 không chối thành tích.
+K Text 2 đưa một phép thử bỏ đi tính quen thuộc (xếp ngẫu nhiên). Bỏ nó thì ưu thế biến mất, vậy ưu thế nằm ở chính nó. So sánh với người đọc chữ nói cùng ý.
+E Cao thủ nhớ tốt vì thấy "năm sáu nhóm quen", giống người lớn thấy từ thay vì chữ cái. Đó là nhận dạng học được, không phải dung lượng trí nhớ khác thường.
+#CTC X
+P1 The historian Aldo Brancati calls the peasants' revolt of 1631 a failure. Its leaders were hanged, its demands were refused, and the tax that had provoked it was collected, in full, the following spring.
+P2 The tax was collected in full in 1632. It was never raised again in the next ninety years, though the crown was at war for fifty of them and raised every other tax it had. Ministers' letters mention the valley as a place where one "does not press." Nothing that the peasants asked for was granted. It is worth distinguishing what a revolt demands from what it teaches.
+Q Based on the texts, the author of Text 2 would most likely say that Brancati's judgment
++ measures the revolt by its stated aims and so misses an effect it had on those in power.
+- measures the revolt by its effect on those in power and so misses what its leaders had asked. || Đảo ngược: Brancati nhìn vào yêu sách bị từ chối, Text 2 mới nhìn vào ảnh hưởng lên triều đình.
+- is mistaken about whether the demands that the peasants made in 1631 were granted or refused. || Text 2 nói rõ "Nothing that the peasants asked for was granted", tức là đồng ý với Brancati.
+- is accurate about the valley but would not hold for other regions in which taxes were raised. || Text 2 không nói tới khởi nghĩa ở vùng khác.
+K Text 2 đồng ý mọi SỰ KIỆN của Text 1 rồi thêm sự kiện mới. Bất đồng nằm ở thước đo. "What a revolt demands / what it teaches" là hai thước đo.
+E Yêu sách không được đáp ứng (Brancati đúng), nhưng suốt chín mươi năm triều đình không dám tăng thuế vùng này. Brancati chỉ đo bằng mục tiêu công khai nên bỏ sót bài học mà kẻ cầm quyền đã nhận.
+#CTC X
+P1 Animals that recognize themselves in a mirror are thought to have some sense of self. Apes, dolphins, and magpies will use the mirror to inspect a mark painted on their own bodies. Dogs will not. Dogs, we must conclude, live without the idea that they are anyone in particular.
+P2 A dog shown a mirror glances at it, sniffs it, and walks off. A dog that is offered samples of urine, its own and those of strangers, lingers over the strangers' and passes quickly over its own, unless a little aniseed has been added to it, when it stops and sniffs for a long time. We had been holding up the wrong mirror.
+Q Based on the texts, the author of Text 2 would most likely say that the reasoning in Text 1 errs by
++ treating failure at a test suited to one sense as the lack of an ability.
+- treating success at a test suited to one sense as proof of intelligence. || Text 2 không bàn về loài đã vượt qua bài gương, và "intelligence" không phải chủ đề; Text 1 nói "sense of self".
+- assuming that dogs fail to notice the mirrors that are placed before them. || Chó có liếc và ngửi gương; cả hai bài đều biết chó thấy gương.
+- assuming that apes, dolphins, and magpies depend on sight more than on smell. || Text 1 không hề nêu giả định này, và Text 2 không nhắc đến ba loài đó.
+K Thí nghiệm aniseed là phiên bản "chấm mực lên người" dành cho mũi: mùi của mình mà có gì lạ thì dừng lại kiểm tra. "The wrong mirror" = sai giác quan.
+E Chó trượt bài gương (mắt) nhưng nhận ra mùi của chính mình đã bị thay đổi. Vậy trượt một bài thi dựa vào thị giác không có nghĩa là không có ý thức về bản thân. Đó là lỗi suy luận của Text 1.
+#CTC X
+P1 Novelists should not explain. When a character slams a door, the reader knows that he is angry, and to add "angrily" is to doubt the reader's wits. All the best modern prose trusts us to infer.
+P2 When a character slams a door, the reader knows that he has slammed a door. He may be angry; the wind may have helped; he may be a man who wishes to be thought angry. A novelist who tells us which is not insulting our wits but making use of them, for now we may ask why he wished it. Inference is a pleasure, but it stops at the first answer.
+Q Based on the texts, the two authors disagree mainly about whether
++ an explanation leaves the reader less to think about.
+- an action such as slamming a door can show an emotion. || Text 2 nói hành động có thể mang nhiều nghĩa, không phủ nhận nó có thể cho thấy cơn giận.
+- readers of modern prose are capable of making inferences. || Cả hai đều cho rằng người đọc suy ra được ("Inference is a pleasure").
+- the best modern novelists have in fact avoided explaining. || Text 2 không tranh cãi tiểu thuyết hiện đại đã làm gì.
+K Với Text 1, giải thích = coi thường trí của người đọc (không còn gì để nghĩ). Với Text 2, giải thích "making use of" trí đó vì mở ra câu hỏi tiếp theo. Tìm trục chung mà hai người đứng hai đầu.
+E Text 1: nói ra là lấy mất phần suy luận. Text 2: nói ra rồi người đọc mới hỏi sâu hơn ("now we may ask why"). Họ bất đồng về việc lời giải thích có làm người đọc bớt phải nghĩ hay không.
+#CTC X
+P1 For centuries the plague was blamed on rats. Their fleas carried it, and where ships brought rats, the sickness followed. Yet the medieval plague crossed Norway faster than any rat is known to travel, and the chronicles, so attentive to omens, never mention the heaps of dead rats that ought to have come first.
+P2 That chroniclers fail to mention dead rats proves little. They fail to mention lice as well, and everyone had lice. People write down what astonishes them. I agree that rats were too slow. It was the silence of the chronicles that convinced my colleagues, though, and it is the speed that ought to have.
+Q Which choice best describes how the author of Text 2 treats the argument in Text 1?
++ She accepts its conclusion while rejecting one of the two reasons given for it.
+- She accepts both of its reasons while rejecting the conclusion drawn from them. || Bà bác lý do "chronicles im lặng" ("proves little") và ĐỒNG Ý với kết luận.
+- She rejects its conclusion because the chronicles fail to mention lice or rats. || "I agree that rats were too slow": bà không bác kết luận. Chuyện chấy rận chỉ dùng để cho thấy im lặng không có nghĩa.
+- She adds a third reason for its conclusion, drawn from the spread of lice. || Chấy rận là ví dụ cho thấy người viết sử bỏ qua điều bình thường, không phải nguyên nhân dịch mà bà đề xuất.
+K Text 1 có hai lý do: tốc độ và sự im lặng. Lập bảng: tốc độ (đồng ý), im lặng (không). Kết luận chuột không phải thủ phạm chính (đồng ý).
+E Bà giữ lý do tốc độ ("it is the speed that ought to have"), bỏ lý do im lặng ("proves little"), và vẫn đi tới cùng kết luận rằng chuột quá chậm.
+#CTC X
+P1 A machine has now composed a fugue that experts could not tell from one by a minor master. The boast is fair, but consider what the machine was given: four hundred fugues by human beings. It has shown that the minor masters were imitating too. It has not shown that anyone can do without the major ones.
+P2 The experts were asked which fugue was the machine's. They were not asked which one they would choose to hear again. I mention it because I have sat through both. They were equally correct. At the second hearing of the human one I began to notice where its composer had been bored, and after that I could not stop listening.
+Q Based on the texts, both authors would most likely agree with which statement?
++ That experts mistook one fugue for the other does not settle how the machine compares with composers.
+- That experts mistook one fugue for the other shows that the machine can equal the best composers. || Text 1 nói chưa ai thay được bậc thầy lớn; Text 2 thấy bản của người vẫn đáng nghe hơn.
+- That the machine studied human fugues makes its own fugue less enjoyable to hear than it would be. || Text 1 nói về dữ liệu đầu vào để bàn về tính nguyên gốc, không về độ hay; Text 2 không nhắc việc học.
+- That the human fugue contains mistakes is what allowed the experts to recognize it as human. || Các chuyên gia KHÔNG phân biệt được, và hai bản "equally correct".
+K Câu hỏi "both would agree": tìm phần chung hẹp nhất. Mỗi người nêu một giới hạn khác nhau của cuộc thử; điểm chung chỉ là "cuộc thử này chưa nói hết".
+E Text 1: cuộc thử chỉ cho thấy máy bắt chước được như người bắt chước. Text 2: cuộc thử không hỏi người ta muốn nghe lại bản nào. Cả hai đều cho rằng việc nhầm lẫn chưa trả lời được máy so với nhạc sĩ ra sao.

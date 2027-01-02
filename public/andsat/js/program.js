@@ -40,7 +40,7 @@ ${day(2, 'Luyện đọc viết', `${auto(k + '.r', `${n} câu về ${names(w.rw
 ${day(3, 'Học Toán', `${box(k + '.b', 'Xem bài học và đọc sách')}<p class="wkls">${lessons(w.m)}</p><p class="wkbs">${books(w.md)}</p>`)}
 ${day(4, 'Luyện Toán', `${auto(k + '.m', `${n} câu về ${names(w.m)}`)}<p class="row">${btn(o, i, 'm', 'Làm bộ Toán', 1)}</p>${last(k, 'm')}${w.rev ? `${auto(k + '.o', `10 câu ôn lại ${names(w.rev)}`)}<p class="row">${btn(o, i, 'o', 'Làm bộ ôn')}</p>${last(k, 'o')}` : ''}`)}
 ${day(5, 'Chốt tuần', `${box(k + '.e', 'Làm lại các câu tới hạn trong <a href="#so-loi">sổ lỗi</a>')}${w.mock ? `${auto(k + '.t', `${w.task}`)}<p class="row"><button class="btn s y" data-do="${mk}" data-k="${mn}">${mk === 'full' ? 'Mở mock test' : mk === 'rw' ? 'Mở đề Reading and Writing' : 'Mở đề Toán'} ${mn}</button></p>` : `${auto(k + '.c', `Kiểm tra cuối tuần: 12 câu, ${mins} phút, đúng từ ${need} câu là đạt`)}<p class="row">${btn(o, i, 'c', 'Làm bài kiểm tra', 1)}</p>${last(k, 'c')}<p class="mu sm">Việc thêm của tuần: ${w.task}.</p>`}`)}
-</ol>${w.voc ? `<div class="wkv">${box(k + '.v', h ? `Ôn từ vựng bài ${w.voc[0]} đến ${w.voc[1]}` : 'Từ vựng, mỗi ngày một bài')}<p class="wkbs"><span class="wkb"><b>Bài</b>${Array.from({ length: w.voc[1] - w.voc[0] + 1 }, (_, j) => w.voc[0] + j).map(u => `<a href="#sach-tv-${two(u + 1)}" aria-label="Từ vựng, bài ${u}">${u}</a>`).join('')}</span></p></div>` : ''}<label class="wkt wka"><input type="checkbox" data-wk="${k}" ${E.D.wk[k] ? 'checked' : ''}><span>Đánh dấu cả tuần đã xong</span></label></details>`;
+</ol>${w.voc ? `<div class="wkv">${box(k + '.v', h ? `Ôn từ vựng bài ${w.voc[0]} đến ${w.voc[1]}` : 'Từ vựng, mỗi ngày một bài')}<p class="wkbs"><span class="wkb"><b>Bài</b>${Array.from({ length: w.voc[1] - w.voc[0] + 1 }, (_, j) => w.voc[0] + j).map(u => `<a href="#tu-vung-${u}" aria-label="Từ vựng, bài ${u}">${u}</a>`).join('')}</span></p></div>` : ''}<label class="wkt wka"><input type="checkbox" data-wk="${k}" ${E.D.wk[k] ? 'checked' : ''}><span>Đánh dấu cả tuần đã xong</span></label></details>`;
 }
 const SEC = 6 * 71 + 6 * 95, mins = Math.round(SEC / 60), need = Math.ceil(12 * PASS);
 const head = (a, n) => `<span class="bar"><i style="width:${a / n * 100}%"></i></span><b>${a}/${n} tuần</b>`;
@@ -58,5 +58,27 @@ document.addEventListener('change', e => { const x = e.target.dataset.wk; if (x 
   const k = x.split('.')[0], id = { a: 15, n: 10 }[k[0]] || 16, w = plan(id)[k.replace(/^[an]/, '')]; sync(id);
   const el = document.querySelector(`[data-wks="${k}"]`), all = document.querySelector(`.wka [data-wk="${k}"]`), top = document.querySelector('.wkp'); if (el) el.innerHTML = state(k, parts(w)); if (all) all.checked = !!E.D.wk[k]; if (top) top.innerHTML = head(plan(id).filter((_, i) => E.D.wk[pre(id) + i]).length, plan(id).length);
 }); });
+const PAGE = { 10: ['nen-tang', 'Chặng nền tảng'], 15: ['khoa-1450', 'Khóa Basic 1450'], 16: ['khoa-1600', 'Khóa Intensive 1600'] };
+const STEP = { a: 'học phần đọc viết', r: 'làm bộ đọc viết', b: 'học phần Toán', m: 'làm bộ Toán', o: 'làm bộ ôn Toán', v: 'học từ vựng', e: 'làm lại câu trong sổ lỗi', t: 'làm đề của tuần', c: 'làm bài kiểm tra cuối tuần' };
+const share = t => { const [a, n] = sum(t); return a / n; }, diag = () => E.D.tests.filter(t => t.kind === 'diag').pop();
+/* the next thing to do in the course this person follows: their class, else the foundation stage once started or advised */
+W.next = () => {
+  const A = root.Access; if (!A.member() || A.staff()) return null; const d = diag();
+  const id = A.course('S16') ? 16 : A.course('S15') ? 15 : Object.keys(E.D.wk).some(k => k[0] === 'n') || (d && share(d) < .5) ? 10 : 0; if (!id) return null; sync(id);
+  const P = pre(id), i = plan(id).findIndex((w, j) => !E.D.wk[P + j]); if (i < 0) return null; const w = plan(id)[i], p = parts(w).find(x => !E.D.wk[`${P}${i}.${x}`]);
+  return { href: '#' + PAGE[id][0], name: PAGE[id][1], week: w.t, step: STEP[p] };
+};
+/* where to start, from the diagnostic: 22 Medium questions, so it can tell "not ready" from "ready", but not 1400 from 1500 */
+W.advice = R => { const x = share(R); return x < .5
+  ? { t: 'Bắt đầu từ chặng nền tảng', d: 'Bạn đúng chưa tới một nửa số câu mức vừa. Bốn tuần tự học miễn phí sẽ giúp phần ngữ pháp, từ vựng và tiếng Anh Toán chắc trước khi vào khóa.', href: '#nen-tang', b: 'Mở chặng nền tảng' }
+  : x < .9 ? { t: 'Bạn hợp với khóa Basic 1450', d: 'Bạn đã có nền. Khóa này đi hết 30 kỹ năng trong 12 tuần. Các kỹ năng sai ở dưới là chỗ cần chú ý nhất.', href: '#khoa-1450', b: 'Xem khóa Basic 1450' }
+  : { t: 'Làm một mock test để chọn khóa', d: 'Bạn làm rất tốt các câu mức vừa. Bài này chưa đủ khó để biết bạn đã tới 1450 chưa. Mock test từ 1450 trở lên thì vào Intensive 1600, dưới mức đó thì học Basic 1450.', href: '#thi-thu', b: 'Mở phòng thi thử' }; };
+/* the courses laid over the weeks left before the test; null when the first of them does not fit */
+W.path = (now, goal, n) => {
+  const link = id => `<a href="#${PAGE[id][0]}">${PAGE[id][1]}</a>`, L = []; let at = 1; const add = (id, k, t) => { if (at + k - 1 > n) return false; L.push([`Tuần ${at} đến ${at + k - 1}`, t || `${link(id)}, học theo từng tuần trong khóa.`]); at += k; return true; };
+  if (now < 1000) { if (!add(10, 4)) return null; if (!add(15, 12)) { if (at <= n) L.push([`Tuần ${at} đến ${n}`, `Các tuần đầu của ${link(15)}. Chưa đủ thời gian đi hết 12 tuần, nên cân nhắc kỳ thi sau.`]); return L; } }
+  else if (now < 1350) { if (!add(15, 12)) return null; } else if (now < 1450) { if (!add(15, 7, `${link(15)}, bắt đầu từ tuần 6. Kỹ năng nào của năm tuần đầu còn yếu thì tự ôn.`)) return null; } else if (!add(16, 8)) return null;
+  if (now < 1450 && goal > 1450) add(16, 8, `${link(16)}, khi mock test đã ổn định từ khoảng 1450. Chưa tới thì ôn lại các kỹ năng yếu của khóa Basic.`); if (at <= n) L.push(at === n ? [`Tuần ${n}`, 'Một mock test trên Bluebook đầu tuần. Ba ngày cuối chỉ ôn sổ lỗi.'] : [`Tuần ${at} đến ${n}`, 'Mỗi tuần một mock test, có ít nhất hai đề trên Bluebook. Ba ngày cuối chỉ ôn sổ lỗi.']); return L;
+};
 root.Program = W;
 })(window);

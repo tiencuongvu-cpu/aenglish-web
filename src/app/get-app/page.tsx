@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
-import { InstallButton, YourDevice } from "@/components/app/InstallHelp";
+import { InstallHere, YourDevice } from "@/components/app/InstallHelp";
 import { ANDROID_APP } from "@/lib/mobile-app";
 
 export const metadata = {
@@ -70,7 +70,7 @@ export default function GetAppPage() {
             <div className="mt-6 border-t border-line pt-5">
               <h3 className="font-extrabold">Would you rather not download a file?</h3>
               <p className="mt-1 text-ink-2">In Chrome, tap <b>⋮</b>, then <b>Add to home screen</b>, then <b>Install</b>. You get the same app.</p>
-              <InstallButton />
+              <InstallHere on="android" />
             </div>
           </section>
 
@@ -80,7 +80,7 @@ export default function GetAppPage() {
             <p className="mt-2 text-ink-2">There is nothing to download. Safari puts the app on your home screen.</p>
             <Steps
               items={[
-                <>Open <b>aenglish.online/get-app</b> in <b>Safari</b>.</>,
+                <>Open <b>aenglish.online/get-app</b> in <b>Safari</b>, not inside Zalo or Facebook.</>,
                 <>Tap <b>Share</b> (the square with an arrow pointing up). If you can&apos;t see it, tap <b>⋯</b> first.</>,
                 <>Scroll down and tap <b>Add to Home Screen</b>. If it isn&apos;t in the list, tap <b>More</b> or <b>View More</b>.</>,
                 <>If you see <b>Open as Web App</b>, keep it on. Tap <b>Add</b>.</>,
@@ -100,17 +100,18 @@ export default function GetAppPage() {
                 <>Click <b>Add</b>, open Aenglish from the Dock and sign in.</>,
               ]}
             />
-            <p className="mt-4 text-sm text-mute">On an older Mac, use Chrome and follow the Windows steps.</p>
+            <InstallHere on="mac" />
+            <p className="mt-4 text-sm text-mute">On an older Mac, open this page in Chrome and press the install button.</p>
           </section>
 
           <section id="windows" className="card-pop scroll-mt-24">
             <p className="eyebrow">Windows and Chromebook</p>
             <h2 className="mt-2 font-display text-2xl font-extrabold">Install it from Chrome or Edge</h2>
-            <InstallButton />
+            <InstallHere on="windows" />
             <Steps
               items={[
-                <>Open <b>aenglish.online/get-app</b> in <b>Chrome</b> or <b>Edge</b>.</>,
-                <>Click the install icon at the right end of the address bar. You can also find it in the browser menu.</>,
+                <>Open <b>aenglish.online/get-app</b> in <b>Chrome</b> or <b>Edge</b> and press the install button.</>,
+                <>No window? In Chrome, click <b>⋮</b>, <b>Cast, save and share</b>, then <b>Install page as app</b>. In Edge, click <b>⋯</b>, <b>More tools</b>, <b>Apps</b>, then <b>Install this site as an app</b>.</>,
                 <>Click <b>Install</b>. Aenglish opens in its own window.</>,
               ]}
             />

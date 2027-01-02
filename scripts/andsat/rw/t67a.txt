@@ -1,0 +1,234 @@
+#WIC E
+P A sugar shack is a small wooden building in the woods, with a wide opening in its roof. In early spring, when the sap of the maple trees has been collected, the door is shut and a fire is lit under a long flat pan. Forty liters of sap are needed for a single liter of syrup. Everything else is water, and it ______ through the roof as a cloud of steam.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ escapes
+- returns || Nước bay đi luôn; không có chi tiết nào nói nó quay lại.
+- searches || Hơi nước không đi tìm gì cả; từ này cần một người hay con vật có mục đích.
+- freezes || Ngược: nước đang sôi trên lửa và bay lên thành hơi.
+E Mái có chỗ hở, nước thành "a cloud of steam" đi qua đó ra ngoài → "escapes".
+#WIC E
+P In an escape room, a group of friends is locked in for one hour and has to find the way out. The clues are hidden in different corners. One person finds a key, another finds a box that has no key, and a third has noticed a number on the wall. A group in which nobody tells the others what he has found is still inside when the hour is over. The game cannot be won by people who do not ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ cooperate
+- compete || Ngược: ai cũng giữ riêng điều mình thấy thì cả nhóm thua.
+- hurry || Có giới hạn một giờ, nhưng đoạn nói nhóm thua vì không nói cho nhau biết, không phải vì chậm.
+- apologize || Không ai trong đoạn làm điều gì cần xin lỗi.
+E Mỗi người giữ một mẩu; phải nói cho nhau biết mới mở được cửa → "cooperate".
+#WIC M
+P In 1920 the psychologist Edward Thorndike asked army officers to give their men separate marks for intelligence, for bearing, for leadership, and for character. The marks turned out to be not very separate. A soldier who stood up straight was also judged to be clever and loyal, and one who stooped was low on every list. One quality that is easily seen, Thorndike concluded, ______ our opinion of those that are not.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ colors
+- corrects || Ngược: điểm số bị kéo lệch đi, không đúng hơn.
+- replaces || Các sĩ quan vẫn có ý kiến về từng phẩm chất; ý kiến ấy chỉ bị ảnh hưởng.
+- postpones || Không có gì bị hoãn lại; điểm được cho ngay.
+E Dáng đứng thẳng làm người ta nghĩ tốt cả về trí tuệ và lòng trung thành → một nét "nhuộm màu" các nét khác → "colors".
+#WIC M
+P The first television remote control without a wire, sold in 1955, was a kind of flashlight. Viewers aimed it at one of the four corners of the set, and a small cell that was sensitive to light turned the sound off or changed the channel. It worked very well in the evening. On a bright afternoon, when the sun fell on the screen, the channels changed by themselves. The cells could not ______ one light from the other.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ distinguish
+- protect || Các ô không che chở thứ gì; chúng chỉ nhận ánh sáng.
+- borrow || Không có việc vay mượn nào giữa hai nguồn sáng.
+- remove || Ô cảm ứng không có việc lấy ánh sáng đi; vấn đề là nó tưởng nắng là đèn.
+E Nắng chiếu vào thì kênh cũng đổi: các ô không phân biệt được nắng với đèn → "distinguish... from".
+#WIC H
+P When a new library or a town hall is begun, a mayor in a clean coat lays the first stone. He taps it with a silver tool, and a photograph is taken. By that day, as a rule, the builders have been digging for months, and the concrete on which everything will stand has long been hard. Nobody would notice any difference in the building if the stone were left out. Its weight is entirely ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ symbolic
+- excessive || Đoạn không nói hòn đá quá nặng; nó nói hòn đá không đỡ gì cả.
+- invisible || Hòn đá được chụp ảnh, ai cũng nhìn thấy; cái thiếu là công dụng.
+- accidental || Lễ đặt đá được sắp đặt cẩn thận, không phải tình cờ.
+E Bỏ hòn đá đi thì tòa nhà không khác gì: nó không đỡ gì, chỉ có ý nghĩa lễ nghi → "symbolic".
+#TSP M
+P The following text is from Kate Chopin's 1893 story "Désirée's Baby." As the day was pleasant, Madame Valmondé drove over to L'Abri to see Désirée and the baby. It made her laugh to think of Désirée with a baby. Why, it seemed but yesterday that Désirée was little more than a baby herself; when Monsieur in riding through the gateway of Valmondé had found her lying asleep in the shadow of the big stone pillar.
+Q Which choice best states the main purpose of the text?
++ To introduce a young mother through the memory of a woman who knew her as a small child
+- To explain why a woman has decided to take a baby away from a mother who is too young for it || Bà chỉ tới thăm và thấy buồn cười; không có ý định nào như thế.
+- To show that a woman regrets having let a child grow up in a house that was not her own || Không có giọng hối tiếc nào: "it made her laugh".
+- To describe the house in which a young mother has been living since she left her parents || L'Abri chỉ được nhắc tên, không được tả.
+E Bà Valmondé đi thăm Désirée, rồi nhớ lúc tìm thấy Désirée còn bé xíu: nhân vật được giới thiệu qua ký ức ấy.
+#TSP M
+P In the nineteenth century, the edges of account books were often decorated with swirling patterns of red, blue, and yellow. Banks, which are not known for their love of color, paid for this gladly. **No two such patterns are ever the same.** A clerk who tore out a page in order to hide a theft left a gap in the design, and a page that had been put in afterward showed up at once as a wrong line in the picture.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It states the fact that made the decoration useful as a protection against dishonest clerks.
+- It explains why banks preferred patterns in several colors to patterns in only one color. || Á quân: có nhắc màu sắc và ngân hàng, nhưng đoạn không so hoa văn nhiều màu với hoa văn một màu.
+- It contrasts the patterns on account books with the ones that were used on other kinds of books. || Không có loại sách nào khác được nhắc tới để so.
+- It complains that the patterns were hard to copy for the workers who had to make them. || Người viết không than phiền, và không nói tới người thợ.
+E Hoa văn không bao giờ lặp lại → không thể thay hay rút trang mà không lộ. Câu in đậm là sự thật làm nền cho công dụng ấy.
+#CTC M
+P1 This year there will be new versions of four films that were perfectly good the first time. I see no excuse for it. The old film has not worn out, and anyone can watch it tonight. A director who has something to say ought to say it in a story of his own.
+P2 Nobody is puzzled when a theater puts on a play that was first acted four hundred years ago. We go in order to see what this actor will do with lines that we know by heart. A story that has been told once has not been used up. Some of the best films ever made were second or third tellings.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that there is "no excuse" for new versions of old films?
++ By pointing out that a story which is already known can be worth telling in another way
+- By agreeing that the old films are better but adding that they are now difficult to find || Text 2 không nói phim cũ hay hơn hay khó tìm; Text 1 còn nói ai cũng xem được.
+- By arguing that directors today have fewer stories of their own than writers once had || Text 2 không so đạo diễn ngày nay với nhà văn ngày xưa.
+- By replying that plays and films are too different from each other to be compared || Ngược: chính tác giả 2 lấy kịch để so với phim.
+E Kịch bốn trăm năm vẫn diễn lại, xem diễn viên này làm gì với lời đã thuộc; chuyện kể rồi chưa phải là hết → kể lại theo cách khác vẫn đáng.
+#CID M
+P In 480 BC, King Xerxes of Persia wished to take an army across the Hellespont, a strip of sea more than a kilometer wide. His engineers anchored hundreds of ships side by side, stretched heavy ropes across them, and laid a road of planks and earth on top. They also built a high fence along each edge. It was not for the soldiers. Horses and cattle that saw the water below them might have refused to go on.
+Q According to the text, why was a fence put along the edges of the bridge?
++ To keep the animals from being frightened by the sight of the sea
+- To keep the soldiers from falling into the sea when the ships moved || Đoạn nói rõ: "It was not for the soldiers".
+- To keep the earth on the road from being washed away by the waves || Sóng và đất không được nhắc tới khi nói về hàng rào.
+- To keep the ships from being seen by the enemy on the other side || Không có chi tiết nào về việc giấu cầu khỏi quân địch.
+E "Horses and cattle that saw the water below them might have refused to go on" → rào che tầm nhìn của con vật.
+#CID M
+P A water buffalo looks like an animal made for hard sun, with its thick black skin and its heavy horns. In fact it suffers from heat more than an ordinary cow does, for it has far fewer sweat glands, and a dark hide takes in warmth. Farmers in Asia who plow with buffaloes start before dawn and stop when the sun is high. The animals then lie down in a pond up to their noses, or in mud, which dries slowly on the skin and keeps them cool for hours.
+Q Which choice best states the main idea of the text?
++ The water buffalo, despite its appearance, is badly equipped for heat and needs water or mud to bear it.
+- The water buffalo is stronger than an ordinary cow and can therefore be used for plowing in the hot sun. || Người nông dân tránh cho trâu cày lúc nắng gắt; đoạn cũng không so sức mạnh.
+- Farmers in Asia begin to plow before dawn because the mud of their fields dries when the sun is high. || Họ làm sớm vì con trâu, không phải vì bùn ruộng khô.
+- The dark skin of the water buffalo protects it from the sun better than the skin of an ordinary cow. || Ngược: da sẫm hút thêm nhiệt.
+E "Looks like... In fact it suffers from heat more": vẻ ngoài đánh lừa; nó chịu nóng kém nên cần nước, bùn.
+#COT M
+P "Ring Out, Wild Bells" is an 1850 poem by Alfred, Lord Tennyson in which the speaker calls on the bells of New Year's Eve. A student claims that the speaker asks the bells to bring fairness between different classes of people.
+Q Which quotation from "Ring Out, Wild Bells" most effectively illustrates the claim?
++ "Ring out the feud of rich and poor, / Ring in redress to all mankind."
+- "Ring out the old, ring in the new, / Ring, happy bells, across the snow: / The year is going, let him go" || Chào năm mới nói chung, chưa nhắc tới giàu nghèo.
+- "Ring out the grief that saps the mind, / For those that here we see no more" || Xin xua đi nỗi buồn vì người đã mất, không nói về công bằng.
+- "The flying cloud, the frosty light: / The year is dying in the night" || Chỉ tả cảnh đêm cuối năm.
+E "The feud of rich and poor" là sự tranh chấp giữa các tầng lớp; "redress to all mankind" là sự đền bù, công bằng cho mọi người.
+#COT M
+P People who walk in the woods are often told that a fire can be started more easily with sticks from a dead branch that still hangs on a tree than with sticks from the ground. Forester Ines Cardoso claims that the height itself has nothing to do with it, and that hanging branches burn better only because they are drier.
+Q Which finding, if true, would most directly support Cardoso's claim?
++ Sticks from the ground that had been dried in an oven caught fire as quickly as sticks from hanging branches.
+- Sticks from high branches caught fire as quickly as sticks from hanging branches that were much nearer to the ground. || So hai độ cao, nhưng không cho biết độ KHÔ có phải lý do hay không.
+- Sticks from the ground took longer to catch fire after a week of rain than they did after a week without any rain. || Mưa làm củi ướt khó cháy thì ai cũng biết; không so củi đất với củi treo khi khô như nhau.
+- Sticks from hanging branches caught fire quickly whether they had come from an oak, a birch, or a pine tree. || Nói về loại cây, không nói về độ khô hay chỗ lấy củi.
+E Làm cho củi dưới đất khô như củi treo thì hết khác biệt → khác biệt chỉ do độ khô.
+#COQ M
+P The note that an organ pipe gives depends on its length, and builders work by a simple rule. Raising a note by one octave means doubling the number of times that the air in the pipe vibrates each second. A visitor asked a builder how much shorter a pipe had to be for this. The builder showed him a graph and said that it had to be cut in half, pointing out that ______
+G line read
+T Vibrations of the air in organ pipes of different lengths
+R Length of pipe|Vibrations per second
+R 0.5 m|344
+R 1 m|172
+R 1.5 m|115
+R 2 m|86
+Q Which choice most effectively uses data from the graph to complete the statement?
++ the air vibrates 86 times a second in a pipe of 2 meters and 172 times in one of 1 meter.
+- the air vibrates 115 times a second in a pipe of 1.5 meters and 172 times in one of 1 meter. || Hai số đúng với biểu đồ, nhưng 1 m không phải một nửa của 1,5 m, và 172 không gấp đôi 115.
+- the air vibrates 344 times a second in the shortest pipe and 86 times in the longest one. || Ống dài gấp bốn, số rung chỉ còn một phần tư: đúng quy luật nhưng là hai quãng tám, không phải một.
+- the air vibrates more than 100 times a second in every pipe that is shorter than 2 meters. || Đúng, nhưng không cho thấy cắt đôi thì số rung gấp đôi.
+E "Cut in half" + "doubling": 2 m → 1 m (một nửa), 86 → 172 (gấp đôi).
+#INF M
+P The vicuña, a small wild relative of the llama, grows some of the finest wool in the world, and it lives so high in the Andes that it cannot easily be farmed. In the time of the Incas, thousands of people joined hands in a great circle and closed in on the herds. The animals were shorn and then let go. In the twentieth century, hunters with guns found it quicker to shoot them, and by the 1960s only a few thousand were left. Today villages hold the great circle again. A vicuña that has been shorn grows its coat back, so that a village that thinks beyond this year ______
+Q Which choice most logically completes the text?
++ has good reason to keep the animal alive.
+- will find it cheaper to hunt with a gun. || Ngược: bắn thì nhanh, nhưng chỉ có len một lần.
+- should move the herds to a lower place. || Đoạn không gợi ý chuyển chúng đi; chúng sống trên cao.
+- needs fewer people to close the circle. || Số người không liên quan tới việc lông mọc lại.
+E Lông mọc lại → con vật sống thì cho len nhiều lần. Ai tính xa hơn năm nay thì nên giữ nó sống.
+#INF H
+P Until the time of the Civil War, American newspapers hardly ever printed the name of the person who had written a story. In 1863 a Union general, Joseph Hooker, was angry about reports that he thought were false and that told the enemy too much. He ordered every reporter who traveled with his army to sign what he wrote. The reporters were not grateful. Today a writer is proud to see his name, called a byline, at the head of a page. In that army, however, it was not an honor but ______
+Q Which choice most logically completes the text?
++ a means of finding out whom to punish.
+- a reward for those who wrote the truth. || Phóng viên "were not grateful", và vị tướng ra lệnh vì giận, không phải để thưởng.
+- a way of selling more copies of a paper. || Đoạn không nhắc tới việc bán báo; lệnh đến từ quân đội, không từ tòa báo.
+- a secret that was kept from the readers. || Ngược: ký tên là để tên được biết.
+E Tướng giận vì tin sai và tin lộ bí mật, bắt phóng viên ký tên → để biết ai viết mà trị. "Not an honor but..." cần điều trái với vinh dự.
+#BOU E
+P Big Ben, strictly speaking, is not the famous clock tower in London but the bell ______ rang for the first time in the summer of 1859 and cracked in the autumn. It was turned a little, so that a lighter hammer could strike it in another place, and it has been slightly out of tune ever since.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ inside it. The bell
+- inside it, the bell || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- inside it the bell || Thiếu dấu thì hai câu đủ dính liền nhau.
+- inside, it the bell || Dấu phẩy đặt sai chỗ, và "it the bell" thành hai chủ ngữ đứng liền nhau.
+E "Big Ben... is not the famous clock tower in London but the bell inside it" và "The bell rang..." là hai câu đủ → dấu chấm.
+#BOU M
+P The Armenian alphabet was made in about the year 405 by a monk named Mesrop ______ wanted his people to be able to read the Bible in their own language. He gave it thirty-six letters. Two more were added in the Middle Ages, and children in Armenia still learn all of them in the order in which he set them down.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ Mashtots, who
+- Mashtots, he || Phần sau thành câu đủ "he wanted...", không nối được chỉ bằng dấu phẩy.
+- Mashtots; who || Sau dấu chấm phẩy phải là câu đủ, mà "who wanted..." chỉ là mệnh đề phụ.
+- Mashtots who, || Dấu phẩy sau "who" cắt nó khỏi động từ "wanted".
+E "who wanted his people to be able to read" bổ sung cho tên riêng → dấu phẩy trước "who".
+#BOU M
+P A roof of straw must be steep, or the rain will soak into it. A thatcher begins at the bottom edge and works upward, laying each bundle so that it covers the top of the one ______ such a roof, if it is well made, sheds water like the feathers of a duck, and the straw underneath is still dry and yellow after thirty years.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ below it;
+- below it, || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- below it || Thiếu dấu thì hai câu đủ dính liền nhau.
+- below; it || Dấu chấm phẩy đặt sai chỗ: phần sau thành "it such a roof... sheds", hai chủ ngữ.
+E "A thatcher begins..." và "such a roof... sheds water" là hai câu đủ gần ý nhau → dấu chấm phẩy sau "it".
+#BOU H
+P In the rock garden of Ryoanji, a temple in Kyoto, fifteen stones stand in a field of white gravel. Wherever a visitor sits on the long wooden ______ can be seen; at least one is always hidden behind another. Nobody knows who designed the garden or what he meant by it, and the monks, when they are asked, suggest that the visitor sit down again.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ porch, only fourteen of them
+- porch only fourteen of them || Mệnh đề mở đầu "Wherever a visitor sits..." cần dấu phẩy trước câu chính.
+- porch; only fourteen of them || Trước dấu chấm phẩy phải là câu đủ, mà "Wherever..." chỉ là mệnh đề phụ.
+- porch, only fourteen of them, || Dấu phẩy thứ hai cắt chủ ngữ khỏi động từ "can be seen".
+E "Wherever a visitor sits on the porch" là mệnh đề mở đầu → dấu phẩy, rồi câu chính "only fourteen of them can be seen".
+#FSS E
+P Gauchos, the horsemen of the plains of Argentina, lived almost entirely on beef. They ate it roasted over a fire, without bread and without plates. Each man held a piece of meat in his teeth and, with a long knife, ______ off a mouthful just in front of his lips. Visitors who tried to copy them were in some danger of losing their noses.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ cut
+- cutting || Câu sẽ thiếu động từ thứ hai nối với "held" bằng "and".
+- has cut || Hiện tại hoàn thành không hợp với chuyện quá khứ "lived", "ate", "held".
+- to cut || "held... and to cut" không song song.
+E "Each man held... and, with a long knife, cut...": hai động từ quá khứ song song → "cut" (quá khứ của cut vẫn là cut).
+#FSS M
+P Lace curtains were made so that people could look out without being looked at. By day they work perfectly, since the street is brighter than the room. In the evening, when the lamps are lit, the rule is turned around. The neighbors on the other side of the street, whose own windows are dark, ______ everything, and the family at the table sees only the curtain.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ see
+- sees || Chủ ngữ là "The neighbors" (số nhiều).
+- seeing || Câu sẽ không có động từ chính được chia.
+- has seen || "Has" đi với chủ ngữ số ít.
+E Bỏ phần chen "whose own windows are dark": "The neighbors... see everything" → số nhiều, hiện tại.
+#FSS M
+P The first zines were typed at kitchen tables in the 1930s by readers of science fiction who had more opinions than any magazine would print. They made a few dozen copies, folded ______ and mailed them to one another. Some of those readers later became famous writers, and their old zines, which cost a nickel, are now sold for hundreds of dollars.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ them,
+- it, || Thay cho "copies" (số nhiều), không dùng "it".
+- themselves, || Người đọc không gấp chính mình; họ gấp các bản in.
+- one, || "Mailed them" ngay sau đó cho thấy tất cả các bản đều được gấp, không phải một bản.
+E Gấp cái gì? "a few dozen copies" (số nhiều) → "them", khớp với "mailed them".
+#TRA E
+P A telegraph boy in London in 1900 had to be fast. He was given a bicycle, a uniform with a belt, and a route, and he was fined if he was late. Most families were not pleased to see him at the door. ______ they were afraid of him, since few people paid for a telegram unless somebody was ill, or worse.
+Q Which choice completes the text with the most logical transition?
++ In fact,
+- For instance, || Câu sau không đưa ví dụ về một gia đình; nó nói mạnh hơn câu trước.
+- However, || Câu sau không trái với "not pleased" mà đi xa hơn cùng hướng.
+- Later, || Không có trình tự thời gian; cả hai câu tả cùng một lúc.
+E "Not pleased" → "afraid": cùng hướng nhưng mạnh hơn → "In fact" (thật ra còn).
+#TRA M
+P A library stamp is a small thing, but it does a great deal of work. It tells the reader when the book is due and the library how often the book has been borrowed. ______ it tells a thief's customers, by the blue circle on page 17, that the book on the table in front of them does not belong to the man who is selling it.
+Q Which choice completes the text with the most logical transition?
++ Finally,
+- Instead, || Ý sau không thay cho ý trước; con dấu làm cả ba việc.
+- Therefore, || Việc báo cho khách của kẻ trộm không phải kết quả của hai việc trước.
+- In contrast, || Ba việc cùng là công dụng của con dấu, không đối lập nhau.
+E Hai việc đầu (báo hạn trả, báo số lượt mượn), rồi việc thứ ba, việc cuối → "Finally".
+#TRA M
+P Rolling pins are among the few tools in a kitchen that have hardly changed in three thousand years. Makers have tried glass ones, which could be filled with ice, and metal ones, and ones with handles that turn. Each was sold as a great improvement. ______ most bakers, if they are allowed to choose, pick up a plain round stick of wood.
+Q Which choice completes the text with the most logical transition?
++ Nevertheless,
+- As a result, || Nhiều kiểu mới không phải lý do để thợ bánh chọn kiểu cũ.
+- Similarly, || Câu sau không kể việc giống thế; nó trái với lời quảng cáo.
+- For example, || Việc thợ bánh chọn gậy gỗ không phải ví dụ cho một cải tiến.
+E Được quảng cáo là cải tiến lớn, nhưng thợ bánh vẫn chọn cây gỗ trơn → "Nevertheless".
+#SYN M
+N A haboob is a wall of dust that is pushed along by the wind in front of a thunderstorm.
+N It can be more than a kilometer high.
+N Haboobs occur in Sudan, in the Middle East, and in the American Southwest.
+N Within a few seconds, a driver may be unable to see the front of his own car.
+N Drivers in Arizona are taught to leave the road, stop, and turn off all their lights.
+N A driver behind them might otherwise follow the lights and hit the parked car.
+Q The student wants to explain why drivers are told to turn off their lights in a haboob. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Drivers who stop beside the road in a haboob are taught to turn off their lights because someone behind them might follow the lights and hit the parked car.
+- A haboob is a wall of dust more than a kilometer high, and drivers in Arizona are taught to leave the road, to stop, and to turn off all the lights of their cars. || Á quân: có lời dặn tắt đèn nhưng không nói VÌ SAO.
+- In a haboob, which is pushed along by the wind in front of a thunderstorm, a driver may be unable within a few seconds to see the front of his own car. || Cho biết bụi dày tới đâu, không nhắc tới việc tắt đèn.
+- Haboobs occur in Sudan and in the Middle East as well as in Arizona, where drivers are taught what they ought to do when one of them reaches the road. || Chỉ nói nơi xảy ra và việc có dạy, không có lý do.
+E "Why... turn off their lights": xe sau có thể đi theo ánh đèn và đâm vào xe đang đỗ.
+#SYN M
+N Red pandas and giant pandas both live in the mountains of Asia and eat mainly bamboo.
+N They are not closely related.
+N The giant panda is a bear.
+N The closest living relatives of the red panda are weasels, raccoons, and skunks.
+N Both animals have a wrist bone that has grown long and is used like a thumb to hold bamboo.
+N Each of them developed this "thumb" separately.
+Q The student wants to emphasize a similarity that the two animals did not get from a common ancestor. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The red panda and the giant panda, which are not closely related, each developed on its own a long wrist bone that is used like a thumb.
+- The red panda and the giant panda both live in the mountains of Asia, where each of them eats mainly bamboo and is able to hold it. || Nêu điểm giống nhưng không nói chúng có được điểm ấy riêng rẽ.
+- The giant panda is a bear, whereas the closest living relatives of the red panda are weasels, raccoons, and skunks, which are not bears. || Nhấn vào sự KHÁC nhau về họ hàng, không nêu điểm giống.
+- The red panda, which is related to weasels and raccoons, has a wrist bone that has grown long and that it uses in order to hold bamboo. || Chỉ nói một con vật nên chưa thành điểm giống.
+E Cần: điểm giống (ngón cái giả) + không do tổ tiên chung ("not closely related", "each developed on its own").

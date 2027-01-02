@@ -1,0 +1,234 @@
+#WIC E
+P A Japanese futon is a thin mattress that is laid on the floor at night. In the morning it is folded and put into a cupboard, and the family eats breakfast in the place where it slept. At noon the same floor may be an office, and in the evening a dining room again. A small apartment seems larger when one room can ______ so many purposes.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ serve
+- forget || Căn phòng không quên điều gì; từ này không đi với "purposes" ở đây.
+- prevent || Ngược: căn phòng làm được nhiều việc chứ không ngăn việc nào.
+- describe || Căn phòng không tả công dụng; nó được dùng cho các công dụng ấy.
+E Một phòng vừa ngủ, vừa ăn, vừa làm việc → nó phục vụ nhiều mục đích → "serve so many purposes".
+#WIC E
+P In many old houses, the front door has a tiny hole with a glass lens in it. A person inside can see the whole doorstep, from the mat to the street. Someone who puts his eye to the other side sees only a spot of light. The lens works in one ______, and that is its whole value.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ direction
+- color || Đoạn không nói tới màu sắc; nó nói nhìn từ trong ra thì thấy, từ ngoài vào thì không.
+- language || Thấu kính không liên quan gì tới ngôn ngữ.
+- season || Không có chi tiết nào về mùa trong năm.
+E Từ trong nhìn ra thấy hết, từ ngoài nhìn vào không thấy gì → chỉ có tác dụng một chiều → "direction".
+#WIC M
+P Twice a day the sea leaves a rock pool behind, and twice a day it comes back. In between, on a summer afternoon, the water in the pool grows as warm as a bath. Some of it dries up, and what is left is much saltier than the sea. An hour later it may rain. Few animals could live with such changes. The crabs and snails of the pool are not strong or fast, but they are wonderfully ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ tolerant
+- colorful || Đoạn không tả màu sắc của chúng.
+- aggressive || Không có chi tiết nào về việc chúng tấn công con khác.
+- rare || Đoạn nói ít con vật chịu được, không nói cua và ốc ở đó hiếm.
+E Nước khi nóng khi mặn khi nhạt mà chúng vẫn sống → chịu đựng được thay đổi → "tolerant".
+#WIC M
+P The Liberty Bell in Philadelphia is famous for a long crack, and the crack is not quite what it seems. The original one was as thin as a hair. Workers in the 1840s, who hoped to make the bell ring again, cut it wider, so that the two edges would not rub against each other. Soon another thin crack appeared, and the bell has been silent since. The wide gap that visitors photograph is not the damage but the ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ repair
+- sound || Cái khe là một chỗ hở nhìn thấy được, không phải âm thanh; chuông nay đã im.
+- proof || Nghe hợp với việc chụp ảnh, nhưng đoạn không bàn việc chứng minh điều gì.
+- signature || Không ai để lại tên mình bằng cái khe ấy.
+E Khe rộng là do thợ cắt ra để chữa vết nứt nhỏ → nó là phần sửa chữa, không phải phần hỏng → "repair".
+#WIC M
+P A baker in medieval England who sold loaves that weighed too little could be fined or beaten. Loaves lose weight in the oven, and no baker could be certain how much. Many therefore put thirteen in the basket of a customer who had paid for twelve. The thirteenth loaf looks like a present. It was, in truth, a form of ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ insurance
+- generosity || Á quân: trông như quà tặng, nhưng "in truth" cho biết lý do thật là sợ bị phạt.
+- advertising || Đoạn không nói thợ bánh muốn kéo thêm khách.
+- punishment || Hình phạt là điều họ tránh, không phải ổ bánh thứ mười ba.
+E Thêm một ổ để chắc chắn đủ cân, khỏi bị phạt → một kiểu phòng xa → "insurance".
+#TSP M
+P The following text is from Walter Scott's 1819 novel Ivanhoe. In that pleasant district of merry England which is watered by the river Don, there extended in ancient times a large forest, covering the greater part of the beautiful hills and valleys which lie between Sheffield and the pleasant town of Doncaster. The remains of this extensive wood are still to be seen at the noble seats of Wentworth, of Warncliffe Park, and around Rotherham.
+Q Which choice best states the main purpose of the text?
++ To set a scene in an attractive landscape of the past and connect it with places that are still known
+- To complain that a forest which once covered beautiful hills and valleys has been cut down by landowners || Có nhắc phần rừng còn sót lại, nhưng không có giọng than phiền và không nói ai chặt.
+- To give travelers directions from one pleasant town to another by way of the houses of noble families || Các địa danh cho biết rừng ở đâu, không phải chỉ đường.
+- To compare the landscape near a river in ancient times with the landscape of another part of England || Chỉ có một vùng; không có vùng nào khác được đem so.
+E "In ancient times a large forest" + "are still to be seen at...": dựng bối cảnh xưa và nối với nơi chốn người đọc còn biết.
+#TSP M
+P Fresh concrete grows hot as it hardens. In a garden path this does not matter. The Hoover Dam, which was finished in 1935, holds enough concrete for a road across the United States. **Left to itself, it would have taken more than a hundred years to cool, and it would have cracked.** The engineers therefore poured it in blocks and laid thin steel pipes inside them. Ice water ran through the pipes, and the whole dam was cool in less than two years.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It states the problem that the method described in the rest of the text was meant to solve.
+- It reports a mistake that the engineers made before they thought of using pipes and ice water. || "Would have": điều này đã không xảy ra, nên không phải lỗi có thật.
+- It explains why concrete that is used for a garden path does not grow hot when it hardens. || Bê tông nào cũng nóng lên; ở lối đi trong vườn thì chỉ là không đáng kể.
+- It shows that the dam was built more slowly than a road across the country would have been. || Con đường được nhắc tới để cho thấy lượng bê tông, không so tốc độ xây.
+E "Would have taken... would have cracked" là nguy cơ; "therefore" mở ra cách giải quyết: đổ từng khối, cho nước đá chạy qua ống.
+#CTC M
+P1 The drawers of our library's card catalog have been sold, and good riddance. To find one book, a reader had to walk to the right cabinet, pull out the right drawer, and turn over two hundred cards. A computer finds the same book in a second. Nobody could prefer the old way who has tried the new one.
+P2 I was looking for a book about bees. Between me and it stood a card for a book about beekeepers in Siberia, and another about the history of wax, and I took all three home. The computer, when I ask for bees, gives me bees. It is never wrong, and it has never once surprised me.
+Q Based on the texts, what would the author of Text 2 most likely say about the last sentence of Text 1?
++ It overlooks a pleasure that came from searching slowly among the cards.
+- It is mistaken, because the computer often fails to find the right book. || Ngược: "It is never wrong".
+- It is true of books about bees but not of books about other subjects. || Ong chỉ là ví dụ; tác giả không chia theo đề tài.
+- It is unfair to the librarians, who had written the cards with great care. || Text 2 không nhắc tới người thủ thư.
+E Tìm ong mà gặp thêm hai cuốn sách bất ngờ; máy tính thì "never once surprised me" → cách cũ có một niềm vui mà Text 1 bỏ qua.
+#CID E
+P Sea lions and seals are easily confused. The simplest way to tell them apart is to look at the sides of the head. A sea lion has small ears that stick out, whereas a seal has only holes. On land the difference is plainer still. A sea lion can turn its back flippers forward and walk on all four, and a seal has to wriggle along on its stomach.
+Q According to the text, how can a sea lion move on land?
++ It can walk by using its front and its back flippers.
+- It can wriggle along on its stomach like a seal. || Đó là cách của hải cẩu (seal), không phải sư tử biển.
+- It can jump forward by pushing with its back flippers alone. || Đoạn nói "on all four", tức là cả bốn chân chèo.
+- It can move only when its head is turned to the side. || Đầu được nhắc tới để xem tai, không liên quan việc đi.
+E "A sea lion can turn its back flippers forward and walk on all four".
+#CID M
+P The tunnel under the English Channel was dug from both ends at once. One team started in France and the other in England, and for three years neither could see the other. On the surface they measured their way with the help of satellites, and below it they steered by lasers. In December 1990 a worker broke through the last of the rock and shook hands with a worker on the other side. After some fifty kilometers, the two halves of the tunnel were less than forty centimeters out of line.
+Q Which choice best states the main idea of the text?
++ Two teams that could not see each other dug toward one another and met with remarkable accuracy.
+- Two teams of workers raced to be the first to reach the middle of the tunnel under the Channel. || Không có cuộc đua nào; hai đội đào để gặp nhau.
+- The tunnel under the Channel took longer to dig than it would have taken if one team had dug it. || Đoạn không so thời gian với cách đào khác.
+- The use of satellites and lasers made it unnecessary for the workers in the tunnel to dig by hand. || Vệ tinh và laser dùng để giữ hướng, không thay cho việc đào.
+E Hai đầu cùng đào, không thấy nhau, mà chỉ lệch chưa tới 40 cm sau 50 km → điều đáng nói là độ chính xác.
+#COT M
+P "Song of the Open Road" is a poem by Walt Whitman in which the speaker sets out on a journey on foot. A student claims that the speaker does not leave his past behind entirely but is glad to take it with him.
+Q Which quotation from "Song of the Open Road" most effectively illustrates the claim?
++ "(Still here I carry my old delicious burdens, / I carry them, men and women, I carry them with me wherever I go"
+- "Afoot and light-hearted I take to the open road, / Healthy, free, the world before me" || Nói về cảm giác tự do phía trước, không nhắc gì tới quá khứ mang theo.
+- "The long brown path before me leading wherever I choose." || Nói về lựa chọn đường đi, không về điều cũ.
+- "Henceforth I ask not good-fortune, I myself am good-fortune, / Henceforth I whimper no more, postpone no more, need nothing" || Ngược hướng: "henceforth... no more" là bỏ lại thói cũ.
+E "I carry my old delicious burdens": mang theo cái cũ; "delicious" cho thấy vui lòng mang.
+#COT M
+P Airports have long moving walkways, and passengers who walk on them reach the gate only a little sooner than passengers who walk on the ordinary floor. Most people blame those who stand still and block the way. Engineer Paolo Ferri claims that the walkers themselves are the cause, because they walk more slowly as soon as the floor begins to carry them.
+Q Which finding, if true, would most directly support Ferri's claim?
++ Passengers who were alone on a moving walkway took fewer steps in a minute than they had taken on the ordinary floor.
+- Passengers on a wide moving walkway, where there was room to pass, reached the gate sooner than passengers on a narrow one. || Ủng hộ cách giải thích kia: người đứng chặn đường làm chậm.
+- Passengers who stood still on a moving walkway reached the gate later than passengers who walked beside it on the floor. || Nói về người đứng yên, trong khi nhận định nói về người ĐI.
+- Passengers who were late for a flight walked more quickly than others did, both on the ordinary floor and on a moving walkway. || Cho thấy người vội đi nhanh, không cho thấy băng chuyền làm người ta đi chậm lại.
+E "Alone": không có ai chặn đường, mà vẫn bước chậm hơn khi lên băng chuyền → chính người đi tự chậm lại.
+#COQ M
+P A town put a clear glass wall beside a busy road to keep the noise out of a park. Within a week the gardeners were finding dead birds under it. An ornithologist advised the town to stick thin white lines on the glass and to leave no gap between them that was wider than a hand. The town tried four kinds of spacing and found that the advice had been sound, since ______
+G bar read
+T Birds that hit the glass wall in a month
+R Space between the lines|Birds
+R no lines|42
+R 40 cm|37
+R 20 cm|24
+R 10 cm|3
+Q Which choice most effectively uses data from the graph to complete the statement?
++ only 3 birds hit the glass when the lines were 10 centimeters apart, compared with 24 when they were 20 centimeters apart.
+- 5 fewer birds hit the glass when there were lines 40 centimeters apart than in the month when there were no lines on it. || Cho thấy vạch thưa ít tác dụng, nhưng chưa cho thấy khoảng hẹp bằng bàn tay thì có tác dụng.
+- 42 birds hit the glass in a single month before the gardeners and the town had done anything to protect them. || Chỉ nêu vấn đề ban đầu, không nói lời khuyên có đúng không.
+- fewer than 40 birds hit the glass in each of the months when there were white lines on it, however far apart they were. || Đúng, nhưng gộp mọi khoảng cách lại nên không nói gì về khoảng cách HẸP.
+E Lời khuyên: khe không rộng hơn bàn tay (khoảng 10 cm). Ở 10 cm chỉ còn 3 con, trong khi rộng gấp đôi vẫn 24 con.
+#INF M
+P "Eeny, meeny, miny, moe," children say, pointing at each of their friends in turn, and the one on whom the last word falls must leave the circle. It feels like chance. But the rhyme always has the same number of beats. A child who starts at a certain place and goes around in a certain direction will always end at the same friend. A child who has noticed this, and who is allowed to choose where to start, ______
+Q Which choice most logically completes the text?
++ can decide who will have to leave.
+- will always be the first to leave. || Người đếm có thể tránh chính mình, vì biết trước vần dừng ở đâu.
+- must make up a rhyme of his own. || Không cần; vần cũ đã đủ để tính trước.
+- cannot know where it will end. || Ngược: số nhịp cố định nên biết được.
+E Số nhịp cố định + chọn được chỗ bắt đầu → chọn được chỗ kết thúc → quyết định ai phải ra.
+#INF M
+P Salmon that return to a river to breed can leap over a small waterfall but not over a dam. Many dams therefore have a fish ladder beside them, a row of pools, each a little higher than the one below it. In the early ladders the water was nearly still, and the fish, which find their way by swimming against the current, gathered at the foot of the dam, where the river rushed out, and did not go near the ladder. Engineers now send a strong stream of water down the lowest pool. They do this so that the salmon ______
+Q Which choice most logically completes the text?
++ will find the place where the ladder begins.
+- will be too tired to leap over the whole dam. || Mục đích là giúp cá qua đập, không phải làm cá mệt.
+- will be carried back to the sea more quickly. || Ngược: cá cần đi lên thượng nguồn để sinh sản.
+- will stay in the lowest pool until they breed. || Chúng phải đi lên các bậc trên, không ở lại bậc thấp nhất.
+E Cá đi ngược dòng chảy mạnh để tìm đường; thang cũ nước gần như đứng nên cá không tìm ra → cho nước mạnh ở bậc dưới cùng để cá tìm thấy lối vào.
+#BOU E
+P Nearly four hundred men worked on Mount Rushmore between 1927 and 1941. They hung in small seats on steel ropes and removed most of the rock with ______ the faces of the four presidents had begun to appear, they used small hammers to make the stone as smooth as a sidewalk. Not one of the workers was killed by a fall.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ dynamite. When
+- dynamite, when || "They hung... removed... with dynamite" và "they used small hammers" là hai câu đủ; dấu phẩy không đủ để ngăn.
+- dynamite when || Thiếu dấu thì mệnh đề "when..." bị kéo về câu trước, và "they used" bị bỏ lơ lửng.
+- dynamite; When || Sau dấu chấm phẩy không viết hoa chữ đầu của một từ thường.
+E Câu một kết thúc ở "dynamite"; câu hai mở bằng mệnh đề "When the faces... had begun to appear" → dấu chấm.
+#BOU M
+P A hydrofoil is a boat with wings under the water. When it leaves the harbor, it sits as low as any other ______ it gathers speed, the wings begin to lift, and the whole body of the boat rises into the air. Only the wings and the propeller are then still in the water, and the waves pass harmlessly underneath.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ boat; as
+- boat, as || Dấu phẩy không đủ để ngăn hai câu đủ "it sits as low as..." và "the wings begin to lift".
+- boat as || Thiếu dấu thì mệnh đề "as it gathers speed" dính vào câu trước, và "the wings begin" bị bỏ lơ lửng.
+- boat as, || Dấu phẩy sau "as" cắt liên từ khỏi mệnh đề của nó, và giữa hai câu đủ vẫn không có dấu nào.
+E "it sits as low as any other boat" là câu đủ; "as it gathers speed, the wings begin to lift" cũng là câu đủ → dấu chấm phẩy.
+#BOU M
+P The Taj Mahal was built by the emperor Shah Jahan as a tomb for his wife. The four thin towers that stand around it, which look perfectly ______ slightly outward. The builders did this on purpose. If one of the towers were ever to come down in an earthquake, it would fall away from the tomb and not onto it.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ straight, lean
+- straight lean || Mệnh đề chen "which look perfectly straight" cần dấu phẩy thứ hai để đóng.
+- straight; lean || Dấu chấm phẩy cắt chủ ngữ "The four thin towers" khỏi động từ "lean".
+- straight, and lean || "and" làm câu mất động từ chính: bỏ mệnh đề chen thì còn "The four thin towers... and lean".
+E Mở bằng dấu phẩy trước "which" thì đóng bằng dấu phẩy sau "straight"; câu trần: "The four thin towers lean slightly outward".
+#BOU M
+P A water wheel can be turned in two ways. In the older kind, the river simply pushes against the bottom of the wheel. In the better kind, water is led over the top and falls into ______ weight of the full buckets pulls the wheel around, and about twice as much of the river's power is put to use.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ buckets: the
+- buckets, the || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- buckets the || Thiếu dấu thì hai câu đủ dính liền nhau.
+- buckets: and the || Dấu hai chấm không đứng ngay trước "and" để nối hai câu đủ.
+E Câu trước đủ; câu sau giải thích cách nước làm bánh xe quay → dấu hai chấm.
+#FSS E
+P The ancient city of Palmyra stood in the Syrian desert, halfway between the Mediterranean Sea and the river Euphrates. It had a spring that never dried up. Merchants who ______ silk and pepper from the East stopped there to water their camels, and the city grew rich by taxing everything that they unloaded, down to each jar of oil.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ brought
+- bring || Hiện tại không hợp với chuyện thời xưa: "stood", "stopped", "grew".
+- bringing || Mệnh đề "who..." cần động từ được chia.
+- will bring || Tương lai không hợp với chuyện quá khứ.
+E Cả đoạn ở quá khứ đơn: "stood", "stopped", "grew rich" → "brought".
+#FSS M
+P Anyone who has worn a poncho in the rain knows that it has one fault. It is a blanket with a hole for the head. It can be a coat by day, a bed by night, and a tent if two sticks can be found. What it cannot do is keep the arms of the person who is wearing ______ dry while he works.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ it
+- them || "Them" sẽ thay cho "the arms", nhưng người ta mặc áo choàng, không mặc cánh tay.
+- one || "One" chỉ một cái poncho bất kỳ, trong khi đoạn đang nói về chính nó.
+- itself || Dùng "itself" khi chủ ngữ và tân ngữ là một; ở đây người mặc là "the person".
+E Người đang mặc cái gì? "A poncho" (số ít) → "it".
+#FSS M
+P Every bunk bed that is sold in the United States must pass a strange test. An inspector tries to push a block of wood, which is about as wide as the body of a small child, through each gap in the rails of the upper bed. If the block goes through, the bed fails. The rule was made after several children ______ feet first through gaps that were too wide for safety and too narrow for their heads.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ had slipped
+- slip || Hiện tại không hợp với việc đã xảy ra trước khi có quy định.
+- will have slipped || Tương lai hoàn thành nói về việc sẽ xong trong tương lai.
+- slipping || Sau "after several children" cần động từ được chia, vì đây là một mệnh đề.
+E "The rule was made after...": việc trượt xảy ra trước việc đặt quy định → quá khứ hoàn thành "had slipped".
+#TRA M
+P At one time, people in London who wished to make a telephone call while they were out had to find a shop that would let them in. The red telephone box changed this. It was warm, dry, and lit all night, and thousands were put up. ______ most of them no longer contain a telephone at all. Villages have bought them for a pound each and turned them into tiny libraries.
+Q Which choice completes the text with the most logical transition?
++ Today,
+- For this reason, || Việc hộp điện thoại ấm, khô không phải lý do khiến nay không còn điện thoại bên trong.
+- In particular, || Câu sau không nêu chi tiết của câu trước mà nói về thời khác.
+- Likewise, || Câu sau không kể việc giống thế; nó kể sự thay đổi.
+E Trước kia: hàng nghìn hộp có điện thoại; bây giờ: phần lớn không còn → "Today".
+#TRA M
+P A beekeeper who is about to open a hive first blows a little smoke into it from a small metal can. The smoke does no harm, and it is gone within a few minutes. In that time the keeper can lift out the honey almost without being stung, for smoke makes the bees calm. ______ it hides the smell with which one bee warns the others of danger.
+Q Which choice completes the text with the most logical transition?
++ Specifically,
+- Nevertheless, || Việc khói che mùi không trái với việc ong bình tĩnh; nó giải thích điều ấy.
+- Previously, || Không có chuyện trước sau theo thời gian.
+- Otherwise, || "Otherwise" nghĩa là "nếu không thì"; câu sau không nêu hậu quả của việc không có khói.
+E Khói làm ong bình tĩnh; cụ thể là nó che mùi báo động → "Specifically".
+#TRA M
+P The engine of an ordinary car burns gasoline, and it needs air in order to do so. An open window brings the driver air as well. The engineers who were asked in 1969 to build a car for the moon could count on neither. There is no air on the moon at all. ______ the car that they built ran on batteries, and its two drivers wore space suits.
+Q Which choice completes the text with the most logical transition?
++ Consequently,
+- Meanwhile, || Câu sau không kể việc xảy ra cùng lúc; nó là hệ quả của việc không có không khí.
+- For instance, || Xe chạy pin không phải là ví dụ cho việc mặt trăng không có không khí.
+- Even so, || Câu sau không trái với câu trước mà theo đó mà ra.
+E Không có không khí → không đốt xăng được, không thở được → vì thế dùng pin và áo vũ trụ → "Consequently".
+#SYN M
+N Peat moss grows on wet land and can be collected and dried.
+N Dried peat moss can hold up to twenty times its own weight in water.
+N In the First World War, doctors ran short of cotton for bandages.
+N Volunteers in Britain and Canada collected peat moss, cleaned it, and sewed it into cloth bags.
+N By 1918 about a million moss bandages a month were sent from Britain to hospitals.
+N The moss also slows the growth of bacteria.
+Q The student wants to explain why peat moss was suited to the treatment of wounds. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Peat moss can hold up to twenty times its own weight in water when it has been dried, and it slows the growth of bacteria.
+- Because doctors ran short of cotton in the First World War, volunteers collected peat moss and sewed it into cloth bags for use as bandages. || Á quân: nói vì sao người ta PHẢI tìm thứ khác, không nói rêu có tính chất gì tốt cho vết thương.
+- By 1918 about a million moss bandages were being sent every month from Britain to the hospitals in which soldiers were treated. || Cho biết số lượng, không cho biết vì sao phù hợp.
+- Peat moss, which grows on wet land, was collected and cleaned by volunteers in Britain and in Canada during the First World War. || Kể ai thu gom, không nói tính chất của rêu.
+E "Suited to the treatment of wounds" cần tính chất: thấm nhiều chất lỏng và làm vi khuẩn mọc chậm.
+#SYN M
+N A mimeograph is a machine that prints copies from a sheet of waxed paper.
+N A typewriter without its ribbon cuts the letters into the wax.
+N Ink is pressed through the cuts onto ordinary paper.
+N Schools, churches, and small clubs bought mimeographs because they were cheap.
+N A printer charged by the page and needed several days.
+N From the 1960s on, photocopiers took the place of mimeographs.
+Q The student wants to contrast the mimeograph with the work of a printer. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A printer charged by the page and needed several days, whereas a club that owned a cheap mimeograph could make its own copies.
+- The mimeograph was cheap enough for schools, churches, and small clubs, but from the 1960s on its place was taken by the photocopier. || So với máy photocopy, không phải với thợ in.
+- A mimeograph prints copies by pressing ink through letters that a typewriter without its ribbon has cut into a sheet of waxed paper. || Chỉ tả cách máy chạy, không so với gì.
+- Schools, churches, and small clubs, which did not have much money, often had to wait several days when they needed copies of a page. || Chỉ nói về thợ in một cách gián tiếp, không nhắc tới máy mimeograph.
+E "Contrast" cần cả hai bên và một từ đối lập: thợ in tính tiền theo trang, chậm; máy mimeograph rẻ, tự làm được.

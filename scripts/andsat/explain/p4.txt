@@ -1,0 +1,341 @@
+@p4.1 003bc7
+S Mở bài nêu VẤN ĐỀ: ban đêm khó biết giờ, đồng hồ nước đóng băng, đồng hồ mặt trời vô dụng.
+S "HOWEVER" báo cách giải: hương bột uốn thành đường dài, cháy đều nên nhìn là biết giờ, còn đổi mùi để khỏi mở mắt.
+S Một cách giải khéo cho một việc thực tế: đáp án B.
+A Mùi hương chỉ là một mẹo thêm ở câu cuối, không có mùi nào được so với mùi nào. Đáp án á quân.
+C Cách xưa được tả là khéo, không được so với đồng hồ ngày nay.
+D Đồng hồ nước và đồng hồ mặt trời chỉ làm nền, không cái nào thay cái nào.
+M Cấu trúc hay gặp: vấn đề, however, giải pháp. Mục đích chính phải nói tới cả hai, không dừng ở một chi tiết.
+
+@p4.2 68cf42
+S Cậu bé được mời đọc thì nói quên kính. Thầy "had seen NO MARK of glasses" trên mũi cậu, tức là biết đó là cái cớ.
+S Thầy không vạch ra, mà tự đọc "until the glasses turned up" và nhờ cậu nhắc nếu đọc nhanh quá.
+S Thầy giữ thể diện cho một điều cậu đang giấu: đáp án C.
+A Hàng ghế cuối bị đồn là rắc rối, nhưng trong cảnh này không ai quậy phá.
+B Thầy không tin cái cớ, chỉ làm như tin. Đáp án á quân nếu bỏ sót chi tiết cái mũi rám nắng.
+D Chuyện kính không có thật, nên không phải lý do.
+M Chi tiết nhỏ kẹp giữa hai dấu phẩy (who had seen no mark...) thường lật nghĩa cả cảnh. Nhân vật NÓI một đằng, BIẾT một nẻo.
+
+@p4.3 8af532
+S Trước câu in đậm: chuyện kể quen thuộc, người đói gặp khoai rẻ và ăn ngay.
+S Câu in đậm: họ "did NOTHING OF THE KIND", phủ nhận hẳn.
+S Sau đó: hai thế kỷ từ chối, và lý do đổi ý thật ra là chiến tranh. Đáp án A.
+B "The people in question" là người ĂN, không phải người viết sử.
+C Concede là nhượng bộ. Bài bác chuyện quen thuộc chứ không bênh. Đáp án á quân vì cấu trúc nhượng bộ rồi phản biện khá quen.
+D Phủ nhận thì làm chuyện kia kém tin đi.
+M Câu ngắn, gắt, đứng giữa hai đoạn dài thường là BẢN LỀ: bác cái trước, mở cái sau.
+
+@p4.4 1d71d7
+S Câu đầu nghe ngược đời: cầu KHÔNG nhúc nhích thì sẽ gãy.
+S Phần giữa giải thích: thép nở ra, co lại, nên kỹ sư chừa khe và đặt con lăn.
+S Cuối bài nhìn lại cú xóc quen thuộc: đó là "the bridge DOING ITS JOB". Đáp án D.
+A Lời phàn nàn nằm ở cuối, và không ai đề nghị bỏ cái khe. Đáp án á quân vì có drivers complain.
+B Không có ngoại lệ nào, và tài xế CÓ nhận ra cú xóc.
+C Không có danh sách giải pháp, cũng không có giá tiền.
+M Câu hỏi cấu trúc: chia bài làm ba khúc, đặt tên từng khúc, rồi so lần lượt với từng động từ trong đáp án. Sai một động từ là loại.
+
+@p4.5 d7fa48
+S Câu đầu: du khách nhặt vỏ ốc mà không nghĩ ai CẦN chúng.
+S Giữa bài: ốc mượn hồn cần vỏ, thiếu vỏ thì phải ở trong nắp chai.
+S Câu cuối khuyên: để lại vài vỏ "costs a visitor nothing". Đáp án A.
+B Nắp chai cho thấy chúng bị dồn vào đường cùng, không phải nhà tốt hơn.
+C Không nói con người dùng vỏ ốc làm gì.
+D Ốc biển tạo vỏ chỉ được nhắc qua. Đáp án á quân vì bài có nói vỏ từ đâu tới.
+M Câu cuối nói nên làm gì thì mục đích là to encourage, to urge. Các câu trước là lý do.
+
+@p4.6 8cf9af
+S Nửa đầu khen: bà trả lời đủ, đúng ngày, "MODELS of attention".
+S Chỗ vênh: người kể "CANNOT read three of them in a row", và mất nhiều năm mới thấy thiếu gì.
+S Câu cuối: bốn mươi năm bà KHÔNG HỎI gì. Chu đáo mà xa cách: đáp án D.
+A Bà trả lời đủ từng câu. Điều bà không làm là HỎI, không phải trả lời. Đáp án á quân rất dễ nhầm.
+B Người mất nhiều năm là để hiểu ra, không phải để viết thư lại.
+C Chỉ đúng nửa đầu. Dừng ở đó thì bỏ mất câu cuối.
+M Bài có giọng khen mà chen một câu khó chịu: mục đích nằm ở chỗ khó chịu ấy. Câu cuối thường gọi tên nó.
+
+@p4.7 0b81fe
+S Text 1 dùng khảo sát: chín trên mười gia đình KHÔNG muốn quay lại.
+S Text 2: cha mẹ phải xoay người trông con ngày thứ Sáu, mà khảo sát "asked ONLY whether they liked the new schedule".
+S Khó khăn có thật nhưng không hiện trong khảo sát: đáp án C.
+A Tiền xăng là ý của Text 1, Text 2 không đụng tới.
+B Họ chỉ không kể ra vì không ai hỏi. Không nói khác với nói dối. Đáp án á quân.
+D Text 2 lo cho phụ huynh, không bàn ý kiến giáo viên.
+M Khi Text 2 chê một khảo sát, xem nó chê ở đâu: người được hỏi, CÂU HỎI, hay cách hiểu kết quả. Ở đây là câu hỏi quá hẹp.
+
+@p4.8 d26188
+S Text 1: MỖI cây trồng xuống là món quà cho tương lai.
+S Text 2: cây non cần tưới, tỉ lệ sống từ 35% tới 94%, khác nhau "almost entirely" ở chỗ có ai được trả tiền để tưới không.
+S Là món quà nếu được chăm: đáp án B.
+A 35% thì không thể gọi là hầu hết. Đáp án á quân nếu chỉ nhớ con số 94%.
+C Text 2 nói cây cần nước, không nói cây không đáng.
+D Mười hai thành phố ấy đều có trồng cây.
+M "Holds only if" = chỉ đúng khi. Text 2 thường không bác hẳn mà thêm ĐIỀU KIỆN cho chữ every ở Text 1.
+
+@p4.9 51188a
+S Việc trong Text 1: tìm ra bản tác giả VIẾT, bỏ các bản khác vì cho là lỗi.
+S Text 2: kịch bản là "a PROPOSAL", diễn viên sửa, tác giả lại sửa tiếp. Bản khác nhau có thể chỉ là "a different TUESDAY".
+S Không có một bản đúng duy nhất để mà tìm: đáp án C.
+A Thêm bản in cũ thì chỉ thêm nhiều phiên bản. Vấn đề nằm ở mục tiêu, không ở thiếu tài liệu. Đáp án á quân.
+B Diễn viên có sửa lời thoại, nhưng không ai đề nghị họ làm nghiên cứu.
+D Không có gì nói việc ấy đã xong.
+M "Rests on the assumption" = dựa trên điều được coi là đúng sẵn. Hỏi: việc này chỉ có nghĩa khi điều gì đúng? Rồi xem Text 2 có phá điều đó không.
+
+@p4.10 7c5d16
+S Text 1: cá nhỏ đi vì THIẾU ĂN.
+S Text 2: lưới bắt cá lớn, cá nhỏ sống sót và đẻ nhiều, nên cả đàn nhỏ dần.
+S Bằng chứng mạnh: nuôi trong bể "UNLIMITED food" mà vẫn nhỏ. Do di truyền vì đánh bắt: đáp án A.
+B Lưới không bắt côn trùng.
+C Text 2 nói thức ăn trong BỂ, không nói hồ có nhiều thức ăn hơn người ta tưởng. Đáp án á quân.
+D Ngược với bài: trong bể chúng vẫn nhỏ.
+M Muốn bác nguyên nhân X, cho thấy bỏ X đi mà kết quả vẫn còn. Ở đây bỏ cái đói, cá vẫn nhỏ.
+
+@p4.11 9bb8bc
+S Text 1: nghiên cứu cho thấy đọc GIẤY tốt hơn màn hình.
+S Text 2: trên màn hình người ta đọc nhanh và lướt. Nhưng khi phải DỪNG mỗi trang viết một câu thì hai bên bằng nhau.
+S Đổi cách đọc thì kết quả đổi: đáp án B.
+A Học sinh thích hay không không được nhắc.
+C Độ dài chương sách cũng không.
+D Text 2 cho thấy màn hình vẫn dùng tốt nếu đọc kỹ. Đáp án á quân nếu chỉ nhớ câu read faster and notice less.
+M Text 2 chỉ ra NGUYÊN NHÂN thật là cách đọc, không phải màn hình. Đáp án đúng nói về nguyên nhân đó.
+
+@p4.12 7dbed7
+S Adan: giúp người lạ là thói quen từ cộng đồng NHỎ. Suy ra người ở nơi nhỏ phải rộng rãi nhất.
+S Text 2: cho nhiều nhất "came NOT from the smallest communities" mà từ nơi hay buôn bán với người ngoài.
+S Kết quả trái với điều Adan chờ: đáp án D.
+A Ông nói thói quen sinh ra ở nơi nhỏ, nên số liệu về nơi nhỏ rất liên quan.
+B Text 2 đặt nơi nhỏ và nơi hay giao thương đối lập nhau.
+C Đúng là họ cho dù không ai biết, nhưng như vậy bỏ qua chuyện AI cho nhiều nhất. Đáp án á quân.
+M Xét bằng chứng với một thuyết: viết ra điều thuyết ấy DỰ ĐOÁN, rồi so với kết quả. Difficult to reconcile = khó dung hòa.
+
+@p4.13 bcd4a7
+S Câu hỏi: hồi nhỏ bà CỐ làm gì?
+S "Trying to work out in what ORDER the pages belonged."
+S Tìm thứ tự đúng của các trang: đáp án A.
+B Người dạy kèm xuất hiện "years later".
+C Lúc ấy công thức "meant NOTHING to her", nên chưa thể giải bài. Đáp án á quân vì các trang đúng là về toán.
+D Giấy do gia đình dán vì thiếu giấy dán tường, bà không thay gì.
+M Câu hỏi có chữ try to thì tìm chữ trying to trong bài. Order ở đây là thứ tự, không phải mệnh lệnh.
+
+@p4.14 80eb46
+S Ý chung: mỗi người gõ một nhịp riêng, gọi là FIST.
+S Nhịp cho biết ai đang gõ, mệt hay ốm, có người yêu nhau, quân đội còn lần theo được đơn vị địch.
+S Nhịp gõ mang tin riêng ngoài lời nhắn: đáp án D.
+A Nhịp khác nhau không làm tin sai.
+B Không so tài của điện tín viên với quân đội.
+C Quân địch nghe ra họ, nhưng bài không nói họ tìm cách giấu. Đáp án á quân vì nghe hợp với thời chiến.
+M Main idea = điều mà MỌI ví dụ cùng cho thấy. Chi tiết cuối (even when the messages themselves could not be read) gần như nói hộ đáp án.
+
+@p4.15 af32d9
+S Tác giả: "The SECOND decision is the harder", tức là quay xuống khi đỉnh đã trong tầm mắt.
+S Vì không có gì để khoe, và phải "value her JUDGMENT more than her STORY".
+S Bỏ câu chuyện thành công để tin phán đoán của mình: đáp án C.
+A "No one to blame" là không đổ được cho ai, không phải nhận lỗi trong kế hoạch. Đáp án á quân.
+B Cô nhìn trời rồi đi xuống, nhưng cái khó không nằm ở thời tiết.
+D Người lên đỉnh một tuần sau chỉ để so sánh, không ai nhường ai.
+M Câu hỏi why: tìm câu có requires, because, hoặc câu kết tổng lại. Đáp án là lời diễn lại của câu đó.
+
+@p4.16 aa34fc
+S Mỗi thế hệ lấy số cá lúc MÌNH bắt đầu làm mốc bình thường.
+S Báo cáo nào cũng "ACCURATE", nhưng mốc tụt dần.
+S Chỉ khi đặt tài liệu cũ cạnh nhau mới thấy mất bao nhiêu: đáp án B.
+A Các thế hệ có mốc khác nhau, nhưng không ai nói điều đó làm cá giảm nhanh hơn.
+C Thực đơn cũ giúp nhìn được chặng DÀI, không phải đếm chính xác hơn. Đáp án á quân.
+D Không ai phóng đại: "No one in the chain is careless or dishonest".
+M Nghịch lý của bài: từng mảnh đều ĐÚNG mà bức tranh chung vẫn SAI. Đáp án đúng phải giữ được cả hai vế.
+
+@p4.17 737144
+S Hỏi băng lấy TỪ ĐÂU.
+S Câu hai: "Workers cut thick blocks FROM THE FROZEN RIVER."
+S Dòng sông đóng băng: đáp án A.
+B Không có nhà máy, người ta cắt băng ngoài trời. Đáp án á quân vì đoán theo lẽ thường thì có thể làm băng bằng máy.
+C Không có ngọn núi nào.
+D Mái nhà cũng không được nhắc.
+M Câu According to the text: tìm đúng câu, đọc đúng chữ from. Đừng trả lời bằng hiểu biết riêng.
+
+@p4.18 63a228
+S Giả thuyết: cá dọn vệ sinh THẬT THÀ hơn khi có cá khác NHÌN.
+S Gian = cắn lớp da khỏe. Cần so lúc có và không có cá khác đứng chờ.
+S Ít cắn da khỏe hơn khi có cá chờ: đáp án B.
+A Cá bị cắn không quay lại: đó là hậu quả, không cho thấy cá dọn vệ sinh đổi cách làm.
+C Đổi theo số ký sinh trùng, không theo việc bị nhìn. Đáp án á quân vì cũng đo số lần cắn da.
+D So màu sắc.
+M Chữ WHEN trong giả thuyết chỉ ra điều phải thay đổi trong thí nghiệm: có người nhìn và không có.
+
+@p4.19 292f8c
+S Luận điểm có hai phần: CHĂM đồ cũ, và GẮN với người từng dùng.
+S Chăm: "OIL the hinge twice a year". Gắn: "My MOTHER'S HAND is in that door".
+S Đáp án D có đủ.
+A Mẹo đi nhẹ cho em bé ngủ, không có người xưa.
+B Mái nhà gắn với năm con sinh ra, nhưng không có việc chăm sóc, cũng không nhắc người từng dùng. Đáp án á quân.
+C Khuyên bỏ bớt đồ, ngược với luận điểm.
+M Câu thơ nói "bàn tay mẹ ở trong cánh cửa" là hình ảnh. Dịch ra ý thường: mẹ từng tra dầu nó, nay còn lại dấu vết.
+
+@p4.20 74d125
+S Luận điểm: KÍNH cửa sổ rẻ khiến người ta lau nhà, KHÔNG phải tôn giáo.
+S Cần giữ tôn giáo như nhau, chỉ khác ở chỗ có kính.
+S Cùng lễ giáo, mà chổi và xà phòng bán chạy trước ở nơi có kính: đáp án C.
+A Nhà giàu có cả kính lẫn người hầu, không biết do kính hay do tiền. Đáp án á quân.
+B Nhiều bài giảng về sạch sẽ hơn là ủng hộ cách giải thích kia.
+D Họ tự nhận nhà mình sạch, không cho thấy kính làm đổi điều gì.
+M X, not Y: cụm "that SHARED the same religious practices" có đó để giữ Y không đổi. Tìm cụm the same trong đáp án.
+
+@p4.21 984f02
+S Luận điểm có hai phần: rời đi TỪ TỪ, và CHỦ ĐỘNG.
+S Chủ động: đồ quý được mang theo. Từ từ: lần sửa nhà cuối cách nhau tới BỐN MƯƠI năm.
+S Đáp án C có cả hai.
+A Lớp tro gợi hỏa hoạn, tức là thảm họa.
+B Đồ quý bỏ lại, bữa ăn chưa kịp ăn: dấu hiệu chạy vội. Đáp án á quân nếu lẫn hai phía.
+D Nói lúc xây, không nói lúc bỏ đi.
+M Với khảo cổ, hãy tưởng tượng: nếu đi vội thì còn lại gì, đi từ từ thì còn lại gì? Rồi mới nhìn đáp án.
+
+@p4.22 ba9f2d
+S Luận điểm: cây mọc VỀ PHÍA ánh sáng. Cần nói hướng.
+S Cái hộp chỉ có MỘT cửa sổ, tức là một hướng sáng.
+S Mọi cây đều cong về phía đó: đáp án B.
+A Lạnh thì ngừng lớn, không nói hướng.
+C Phân bón và số lá, không có ánh sáng.
+D Có nắng và bóng râm, nhưng đo lượng nước, không đo hướng mọc. Đáp án á quân.
+M Chữ toward đòi bằng chứng về HƯỚNG. Có nhắc tới ánh sáng thôi thì chưa đủ.
+
+@p4.23 ccb0e0
+S Hai thuyết: trẻ gắn từ mới với vật NGƯỜI NÓI nhìn, hay với vật CHÍNH TRẺ đang chú ý.
+S Muốn phân biệt thì hai người phải nhìn hai vật KHÁC nhau.
+S Người nói nhìn vào xô, trẻ cầm đồ chơi, trẻ gọi vật trong xô là dax: đáp án D.
+A Trẻ không gắn từ với đồ chơi nào, nên không chọn được thuyết nào.
+B Đo nhớ lâu hay không, không đo từ gắn với vật nào.
+C Cả hai cùng nhìn một món đồ, nên thuyết nào cũng cho cùng kết quả. Đáp án á quân, và chính là lý do băng ghi ở nhà không dùng được.
+M "Support X OVER the alternative": tìm thí nghiệm mà hai thuyết dự đoán KHÁC nhau. Giống nhau thì bỏ.
+
+@p4.24 64375f
+S Khuyến nghị: nơi không tắt được đèn thì thay bằng đèn ĐỎ THẤP.
+S Đèn đỏ thấp ở Shell Bay: 84%. Không đèn ở North Point: 88%.
+S Đèn đỏ gần tốt bằng không đèn: đáp án A.
+B Không đèn là tốt nhất, nhưng lời khuyên dành cho nơi KHÔNG tắt được.
+C Cho thấy đèn trắng có hại, chưa cho thấy nên thay bằng gì. Đáp án á quân.
+D So hai loại đèn trắng với nhau.
+M Bằng chứng cho một khuyến nghị phải có chính THỨ được khuyên dùng (red lights), và một mốc để thấy nó tốt.
+
+@p4.25 cdd22e
+S Người ta tưởng quảng cáo sụp từ 2005 ở MỌI nơi. Nhà nghiên cứu: "NOT universal".
+S Cần một tạp chí TĂNG sau 2005: Lantern, 20 lên 33.
+S Đặt cạnh Harvest đang giảm: đáp án C.
+A Giảm hơn nửa là ví dụ cho điều người ta tưởng.
+B Đúng số, nhưng nói giai đoạn 1990 tới 2005. Đáp án á quân vì có chữ rose.
+D Chỉ so trong một năm.
+M Not universal = có ngoại lệ. Nhớ kiểm cả KHOẢNG THỜI GIAN: luận điểm nói since 2005 thì số phải từ 2005 trở đi.
+
+@p4.26 4d5f65
+S Kết luận: S đáng tiền CHỈ KHI đất ngập nhiều ngày.
+S Không ngập: K 6.4, S 6.1, S còn thua. Ngập 10 ngày: S 5.3, K 1.8, S hơn xa.
+S Cần cả hai cảnh: đáp án D.
+A Chỉ nói đất khô, và 6.4 với 6.1 chưa cho biết lúc ngập thế nào.
+B Sai số: ngập 5 ngày chỉ chênh 0.9, không phải ít nhất hai tấn. Đáp án á quân nếu không trừ thử.
+C So S với chính nó, không so với K.
+M Chữ ONLY tạo hai nửa: có điều kiện thì đáng, không có thì không. Gặp always, at least trong đáp án thì tính lại từng hàng.
+
+@p4.27 f92b54
+S Cần cho thấy MỘT nguyên tắc không hợp cho mọi người.
+S Vậy lý do HÀNG ĐẦU của hai nhóm phải khác nhau.
+S Người lái xe: thời gian 68%. Người đạp xe: an toàn 47%, hơn thời gian 31%. Đáp án B.
+A Hai nhóm cùng chọn thời gian trước, nghe như một nguyên tắc là đủ.
+C Có khác nhau, nhưng cảnh đẹp không phải lý do hàng đầu của nhóm nào. Đáp án á quân.
+D Chỉ nói một nhóm.
+M Trong mỗi cột tìm số LỚN nhất trước. Hai cột có đỉnh ở hai hàng khác nhau là bằng chứng cần tìm.
+
+@p4.28 9a4c6b
+S Nhận xét: gia đình tới chủ yếu CUỐI TUẦN, đo bằng sách THIẾU NHI.
+S Cột Children's: thứ Hai 45, thứ Tư 60, thứ Bảy 140.
+S Đặt thứ Bảy cạnh một ngày thường: đáp án A.
+B So sách trẻ em với sách người lớn trong cùng thứ Hai.
+C Hai ngày đều trong tuần. Đáp án á quân vì đúng cột.
+D Đúng kiểu so thứ Bảy với thứ Hai, nhưng là sách người lớn.
+M Hai điều phải đúng cùng lúc: cột (children's) và cặp ngày (cuối tuần với ngày thường).
+
+@p4.29 427d08
+S Bài hát kẹt trong đầu thường chỉ là một ĐOẠN, "without reaching the end".
+S Nghe TRỌN bài thì hết kẹt.
+S Vậy nó kẹt vì còn dang dở: đáp án B.
+A Nếu nghe nhiều quá là nguyên nhân thì nghe thêm cả bài phải làm nặng hơn. Đáp án á quân.
+C Không ai nói ghét đoạn cuối.
+D Lời và nhạc không được so.
+M Cách CHỮA cho biết NGUYÊN NHÂN: thêm phần kết thì khỏi, vậy bệnh là thiếu phần kết.
+
+@p4.30 17acb9
+S Gắn đèn xanh: cá bắt được như cũ, RÙA mắc lưới giảm hơn 60%.
+S "Turtles SEE green light WELL; the fish... see it POORLY."
+S Rùa thấy đèn nên tránh, cá không thấy rõ nên vẫn vậy: đáp án D.
+A Đèn hút thêm cá thì lượng cá phải tăng. Đáp án á quân vì đó là điều ngư dân mong lúc đầu.
+B Rùa giảm từ khi có ĐÈN, không phải từ khi có lưới.
+C Chỗ ít cá hơn thì cá bắt được phải giảm.
+M Hai kết quả, hai khả năng nhìn: ghép từng cặp. Đáp án đúng giải thích được CẢ con số đổi lẫn con số không đổi.
+
+@p4.31 963252
+S Thị trấn nhiều bác sĩ có nhiều bệnh được GHI hơn.
+S Khám mẫu ngẫu nhiên cả hai nơi: bệnh THẬT "the SAME amount".
+S Bệnh bằng nhau, sổ sách khác nhau, nên khác ở việc phát hiện và ghi lại: đáp án A.
+B Nếu đi khám làm ốm thêm thì mẫu ngẫu nhiên đã phải cao hơn.
+C Không có chuyện bệnh nhân nơi khác tới. Đáp án á quân vì ngoài đời hay xảy ra.
+D Y tá khám hai nơi như nhau, không có lý do nghi họ bỏ sót một nơi.
+M RECORDED khác với có thật. Gặp recorded, reported thì hỏi: số cao vì nhiều việc xảy ra, hay vì nhiều người ghi?
+
+@p4.32 576232
+S Sau 1880: chữ ký đổi góc, nét cọ nghiêng NGƯỢC lại.
+S Thư kể ngã ngựa, và người học việc mới VỤNG VỀ, "a JOKE whose meaning her friends seem to have understood".
+S Tay cũ bị thương, người học việc chính là bàn tay kia: đáp án C.
+A Chán phong cách cũ không giải thích cú ngã hay câu đùa.
+B Các tranh được nói tới vẫn là phong cảnh, không có chân dung.
+D Hiểu apprentice theo nghĩa đen, trong khi bài bảo đó là câu đùa. Đáp án á quân.
+M "Taken together": đáp án phải giải thích ĐỦ mọi manh mối. Lập danh sách manh mối rồi gạch từng cái.
+
+@p4.33 7f9ab3
+S Ý cũ: sọ mềm để hút lực. Video MỚI: sọ gần như không lún, cứng "as the head of a HAMMER".
+S Cứng thì ít mất năng lượng, "MORE goes into the wood".
+S Hợp với việc gõ thật mạnh: đáp án B.
+A Là ý cũ vừa bị bác. Đáp án á quân.
+C Không có gì về mắt.
+D Không có con vật nào khác.
+M Có once thought thì điều sau đó thường SAI. Kết luận lấy từ phần new video trở đi.
+
+@p4.34 bf81cf
+S Mục tiêu: ĐỐI CHIẾU cách THỞ trên cạn của hai loài.
+S Rivulus thở bằng da. Lungfish thở bằng phổi.
+S Có whereas và hai cách thở: đáp án A.
+B Cả hai sống được trên cạn là điểm giống.
+C Chỉ có một loài, nói số ngày.
+D Có while và đủ hai loài, nhưng không nói cách thở. Đáp án á quân.
+M While, whereas chỉ là vỏ. Kiểm phía sau nó có đúng KHÍA CẠNH được hỏi (breathe) không.
+
+@p4.35 10345e
+S Mục tiêu: dân Atacama LẤY NƯỚC thế nào.
+S Các bước: treo lưới trên đồi, sương đọng lại, nước chảy vào bể.
+S Đáp án D kể đủ.
+A Có sương mà chưa có ai thu nước.
+B Chỉ nói khô hạn tới mức nào.
+C Có sương và có dân làng, nhưng dừng trước khi nói cái lưới. Đáp án á quân.
+M How... obtain: cần HÀNH ĐỘNG của người dân. Gạch động từ trong đáp án: hang, collects, runs.
+
+@p4.36 6e7c1c
+S Mục tiêu: chỗ VÊNH giữa CẢM THẤY và LÀM được.
+S Cảm thấy: nhóm một buổi dài tự tin hơn. Làm được: nhóm chia nhỏ được chấm cao hơn.
+S Nối bằng "yet": đáp án C.
+A Chỉ tả cách chia giờ tập.
+B Nói giám khảo đã chấm, không nói ai hơn.
+D Có kết quả chấm rõ ràng, thiếu chuyện học sinh tự tin ra sao. Đáp án á quân.
+M Discrepancy between X and Y: đáp án phải có X, có Y, và cho thấy chúng KHÔNG khớp.
+
+@p4.37 fab30e
+S Mục tiêu: nét RIÊNG trong CÁCH LÀM nhà ở của bà.
+S Bà hỏi người sẽ ở về thói quen và nhu cầu. Ghi chú nói việc đó "UNUSUAL for architects at the time".
+S Đáp án D có cả việc bà làm lẫn sự hiếm hoi.
+A Nói mọi kiến trúc sư đều vậy thì mất nét riêng.
+B Chỗ làm nghề thủ công là một nét hay, nhưng ghi chú không nói nó hiếm. Đáp án á quân.
+C Danh hiệu đầu tiên nói về con người bà, không nói về cách thiết kế.
+M Distinctive = khác người khác. Câu đúng cần so với SỐ ĐÔNG: rarely, unusual, unlike others.
+
+@p4.38 592c21
+S Mục tiêu: baobab sống BAO LÂU.
+S Ghi chú về tuổi: có cây trên 1,000 năm.
+S Đáp án B.
+A Nói về vitamin C trong quả.
+C Có một con số lớn, hàng nghìn lít, nhưng là nước. Đáp án á quân vì cũng có chữ thousands.
+D Giới thiệu chung, không có tuổi.
+M Câu dài, nhiều thông tin chưa chắc đúng hơn. Câu ngắn nhất ở đây lại đúng mục tiêu nhất.

@@ -1,0 +1,224 @@
+#WIC M
+P Grebes are water birds that eat their own feathers. They pull them from their breasts, swallow them, and even feed them to chicks that are only one day old. The feathers form a soft ball in the stomach. Since grebes swallow fish whole, sharp bones could easily cut them from the inside, but the ball catches the bones and holds them until they have grown soft. The feathers seem to ______ the stomach.
++ protect
+- fill || Chúng nằm trong dạ dày thật, nhưng đoạn giải thích chúng chặn xương nhọn, không phải để no bụng.
+- clean || Cục lông giữ xương LẠI cho tới khi mềm, không quét sạch dạ dày.
+- shrink || Không có chi tiết nào về việc dạ dày nhỏ đi.
+E Xương nhọn có thể cắt bên trong → cục lông giữ xương lại → lông BẢO VỆ (protect) dạ dày.
+#WIC M
+P The dipper is a small round bird that hunts where no other songbird does. It walks down a rock into a fast stream, holds the bottom with its strong toes, and goes on walking with the water rushing over its head, turning over stones to look for insects. After half a minute it steps out and shakes itself dry. A person on the bank who had seen only the first part would think that the bird had been ______ by the stream.
++ swept away
+- woken up || Con chim đang đi kiếm ăn, không ngủ.
+- led astray || Con chim đi có chủ ý và người trên bờ thấy nó biến mất trong nước, không phải bị lạc đường.
+- kept waiting || Không có ai hay vật gì phải chờ trong đoạn.
+E Người xem thấy chim nhỏ đi vào dòng nước xiết rồi mất hút → tưởng nó bị CUỐN TRÔI (swept away).
+#WIC H
+P Oil paint allows a painter to change her mind. If a hand is badly drawn, she can scrape it off or cover it, and next week she can cover it again. Watercolor sinks into the paper and stays there. Whatever is put down will show through anything that is laid on top, and a white cloud exists only because the painter had the foresight to leave that part of the sheet alone. Beginners are often given watercolors because they are cheap, but there is hardly a more ______ way to learn.
++ unforgiving
+- expensive || Đoạn nói rõ màu nước rẻ.
+- old-fashioned || Không có chi tiết nào về việc cách này cũ hay mới.
+- colorful || Chỗ khó của màu nước là không sửa được, không phải nhiều màu.
+E Sơn dầu cho sửa; màu nước thì nét nào cũng còn lại → cách học KHÔNG THA lỗi nào (unforgiving).
+#WIC H
+P In the Japanese theater, a man dressed in black from head to foot may walk across the stage in the middle of a scene, take a fan from an actor's hand, and give him a sword. Nobody in the audience believes that the hero is being helped by a ghost. Nobody thinks that the man has made a mistake. He is in full view of a thousand people, who have all agreed, by coming to the theater, not to count him. His invisibility is a matter of ______.
++ convention
+- deception || Không ai bị lừa: khán giả thấy ông rõ ràng, "in full view".
+- costume || Áo đen là dấu hiệu, nhưng ông vẫn bị nhìn thấy; điều làm ông "vô hình" là sự đồng ý của mọi người.
+- luck || Đây là quy tắc ai cũng biết, không phải chuyện may rủi.
+E "who have all agreed... not to count him" → vô hình nhờ một QUY ƯỚC (convention).
+#WIC H
+P Bacteria in a laboratory dish are usually studied as single cells, each of which feeds, divides, and dies by itself. On a wet stone or a tooth, they live otherwise. They build a slimy layer with channels in it that carry food in and waste out. Cells at the edge take the blows of every drug and every enemy, and cells in the middle live quietly and start the layer again if the edge is lost. To describe such a layer by describing one of its cells would be as ______ as to describe a city by describing one of its citizens.
++ inadequate
+- unnecessary || Vấn đề không phải là việc ấy thừa, mà là nó không cho thấy cách các tế bào sống chung.
+- impolite || Phép so sánh với thành phố nói về sự thiếu sót, không nói về lễ độ.
+- difficult || Tả một tế bào hay một người dân thì dễ; chỉ là nó không đủ.
+E Lớp vi khuẩn có kênh, có phân công như thành phố → tả một cá thể thì KHÔNG ĐỦ (inadequate) để hiểu cả lớp.
+#TSP M
+P The following text is from Mark Twain's 1883 book "Life on the Mississippi." When I was a boy, there was but one permanent ambition among my comrades in our village on the west bank of the Mississippi River. That was, to be a steamboatman. We had transient ambitions of other sorts, but they were only transient. When a circus came and went, it left us all burning to become clowns.
+Q Which choice best states the main purpose of the text?
++ To describe a dream that the boys of a village held on to while others came and went
+- To explain why boys who grew up near the river were not allowed to work on steamboats || Đoạn không nói ai bị cấm làm việc trên tàu.
+- To show that the boys of a village were unable to agree about what they wished to become || Ngược lại: có "but one permanent ambition" chung cho cả bọn.
+- To tell how the visit of a circus led a boy to leave his village on the Mississippi River || Gánh xiếc chỉ để lại một ước mơ ngắn; không ai bỏ làng đi.
+E "one permanent ambition" (làm thợ tàu hơi nước) >< "transient ambitions" (làm hề sau khi xem xiếc).
+#TSP H
+P In the 1820s the royal tapestry works in Paris had a problem with its black thread. Customers complained that it looked weak and greenish in certain hangings. The chemist Michel Chevreul, who was in charge of the dyes, compared the thread with the best black from London and Vienna and found nothing wrong with it. **He then began to look not at the black but at what lay beside it.** Next to a deep blue, any black seemed to fade. Chevreul spent the next ten years putting colors side by side, and his book on the subject was read by painters for the rest of the century.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It marks a change in Chevreul's approach that led to the discovery for which he became known to painters.
+- It shows that Chevreul had decided to ignore the complaints that customers had made about the black thread. || Ông vẫn đang đi tìm nguyên nhân của lời phàn nàn, chỉ là tìm ở chỗ khác.
+- It explains how Chevreul proved that the black thread from Paris was weaker than the thread from London. || Ông thấy sợi ở Paris không có lỗi gì.
+- It describes a mistake in method that Chevreul had to correct before his book could be written. || Đổi hướng nhìn là bước đúng, dẫn thẳng tới phát hiện.
+E Trước: xét bản thân sợi đen, không thấy lỗi. In đậm: chuyển sang xét màu BÊN CẠNH. Sau: tìm ra màu cạnh nhau làm đổi nhau.
+#CTC H
+P1 A novelist who puts foreign words on the page owes the reader a list of their meanings at the back. To print a word that most readers cannot understand, and to leave them alone with it, is a kind of rudeness. Communication is the whole purpose of writing.
+P2 My grandmother's kitchen was full of words for which my school friends had no English, and when they came to dinner they managed very well. They saw what was in the bowl. A list of meanings at the back of my novel would tell readers that these words are strangers there. In that kitchen it is the reader who is the guest.
+Q Based on the texts, how would the author of Text 2 most likely respond to the recommendation in Text 1?
++ By saying that the scene itself makes the words clear enough and that a list would misrepresent whose world it is
+- By saying that a list would be useful but that most of the words in question have no exact meaning in English || Tác giả 2 không coi danh sách là có ích; bà cho rằng nó gửi đi một thông điệp sai.
+- By saying that readers who do not understand such words ought to learn the language before they read the novel || Bạn bè của bà không biết tiếng mà vẫn hiểu; bà không đòi ai đi học.
+- By saying that foreign words should be left out of novels unless the story takes place in a foreign country || Bà giữ các từ ấy trong truyện của mình.
+E "They saw what was in the bowl" → cảnh làm rõ nghĩa. "the reader who is the guest" → danh sách sẽ biến chủ nhà thành người lạ.
+#CID M
+P The following text is from Sarah Orne Jewett's 1886 short story "A White Heron." A little girl was driving home her cow, a plodding, dilatory, provoking creature in her behavior, but a valued companion for all that. They were going away from whatever light there was, and striking deep into the woods, but their feet were familiar with the path, and it was no matter whether their eyes could see it or not.
+Q According to the text, why does the darkness not trouble the girl and the cow?
++ They know the path so well that they do not need to see it.
+- They can still see a bright light at the end of the path through the woods. || Họ đang đi "away from whatever light there was".
+- They are walking so slowly that they have time to feel their way. || Con bò chậm chạp thật, nhưng lý do nêu ra là chân đã quen đường.
+- They are used to spending the whole night together in the woods. || Họ đang trên đường về nhà, không ngủ trong rừng.
+E "their feet were familiar with the path, and it was no matter whether their eyes could see it or not".
+#CID H
+P Visitors to old cathedrals sometimes find small signs cut into the stones: an arrow, a star, a pair of crossed lines. They have been explained as prayers and as secret messages. Most of them were bookkeeping. A mason who was paid by the day had no need of a sign. One who was paid by the piece cut his own mark into every block that he finished, and at the end of the week somebody counted. That is why a wall may be covered with marks in one part, built in a year when money was short and work was paid by the block, and have none at all in another.
+Q According to the text, what does the absence of marks in part of a wall most likely show?
++ The masons who cut the stones for that part were paid by the day.
+- The masons who cut the stones for that part were less proud of their work. || Dấu không phải để khoe; nó để đếm công.
+- The stones in that part were cut in a year when there was little money to spend. || Năm thiếu tiền là năm trả theo khối đá, tức là năm CÓ dấu.
+- The stones in that part have been worn smooth by the wind and the rain. || Đoạn không nhắc tới việc đá bị mòn.
+E Trả theo khối → phải khắc dấu để đếm. Trả theo ngày → "had no need of a sign". Không có dấu → trả theo ngày.
+#COT M
+P Blue jays can copy the scream of a hawk so well that even bird-watchers are fooled. Some people think that the jays do it to warn one another that a hawk is near. Biologist Lena Foss claims that the birds use the scream to frighten other birds away from food.
+Q Which finding, if true, would most directly support Foss's claim?
++ Jays usually screamed as they flew toward a feeder that was crowded with other birds, and most of those birds left at once.
+- Jays that had grown up in places with many hawks copied the scream more exactly than jays from places with few hawks. || Cho thấy chim học tiếng ở đâu, không cho thấy dùng để làm gì.
+- Jays often screamed when a hawk was sitting in a tree close by, and other jays then flew up and hid among the leaves. || Ủng hộ cách giải thích kia: kêu để BÁO cho nhau.
+- Jays that had been fed by people every day for a year spent less time looking for food than jays that had not. || Không nói gì tới tiếng kêu.
+E Claim: kêu để đuổi chim khác khỏi thức ăn → kêu đúng lúc bay tới máng ăn đông, và các chim kia bỏ đi.
+#COT H
+P "Meeting at Night" is an 1845 poem by Robert Browning in which a speaker crosses the sea by boat and hurries over the land to meet someone in secret. A student claims that the speaker's own excitement seems to spread to the natural world, as if nature too had been suddenly awakened.
+Q Which quotation from "Meeting at Night" most effectively illustrates the claim?
++ "And the startled little waves that leap / In fiery ringlets from their sleep"
+- "The grey sea and the long black land; / And the yellow half-moon large and low" || Cảnh vật ở đây đứng yên, chưa có gì "bừng tỉnh".
+- "A tap at the pane, the quick sharp scratch / And blue spurt of a lighted match" || Hồi hộp thật, nhưng là tiếng gõ cửa và que diêm, không phải thiên nhiên.
+- "Then a mile of warm sea-scented beach; / Three fields to cross till a farm appears" || Kể quãng đường; thiên nhiên không tỏ ra phấn khích.
+E "nature... suddenly awakened" ↔ sóng "startled", "leap... from their sleep": sóng giật mình tỉnh giấc.
+#COQ H
+P A shop sells two kinds of rope, one made from a plant, hemp, and the other from nylon. The owner hung weights from pieces of each until they broke, first when the ropes were dry and then after they had lain in water for a day. He had always told his customers to buy nylon, because it is the stronger of the two. After the test he said that this was good advice for people who work on land but bad advice for sailors, since ______
+T Weight at Which Each Rope Broke (kilograms)
+R Rope|Dry|Wet
+R Hemp|900|970
+R Nylon|960|840
+Q Which choice most effectively uses data from the table to complete the statement?
++ nylon held 60 kilograms more than hemp when both were dry but 130 kilograms less when both were wet.
+- nylon broke at 840 kilograms after it had lain in water, although it had held 960 kilograms when it was dry. || Chỉ cho thấy nylon yếu đi khi ướt; không so với hemp nên chưa biết thủy thủ nên mua loại nào.
+- hemp held 970 kilograms after it had lain in water for a day, which is 70 more than it had held when it was dry. || Chỉ nói về hemp; thiếu nylon để so.
+- hemp held more weight when it was wet than nylon held when it was dry, and nylon held less when it was wet. || So hai điều kiện khác nhau (ướt với khô), không khớp với người trên bờ hay trên biển.
+E "good advice... on land" = khô: 960 − 900 = 60, nylon hơn. "bad advice for sailors" = ướt: 970 − 840 = 130, nylon kém.
+#INF H
+P A booby, a large seabird, usually lays two eggs, and the second hatches about five days after the first. By then the older chick is strong, and it nearly always pushes the younger one out of the nest. The parents do nothing to stop it. They can find enough fish for only one chick in any case. Yet laying the second egg costs the mother a good deal of energy. In about one nest in five, however, the first egg never hatches or the first chick dies within a day or two. It is likely, then, that the second egg ______
+Q Which choice most logically completes the text?
++ serves as insurance in case the first egg or chick should fail.
+- gives the first chick someone to practice fighting against. || Con thứ hai bị đẩy ra ngay; đoạn không nói con đầu cần luyện đánh nhau.
+- allows the parents to raise two chicks in most years. || Cá chỉ đủ cho một con, và con thứ hai hầu như luôn bị đẩy ra.
+- hatches sooner than the first when fish are hard to find. || Trứng thứ hai nở muộn hơn khoảng năm ngày.
+E Chỉ nuôi được một con, mà trứng đầu hỏng ở một phần năm số tổ → trứng thứ hai là "bảo hiểm".
+#INF H
+P When the moon is a thin crescent, the rest of its face can often be seen shining faintly. This light has made a long trip. It left the sun, struck the earth, and was thrown back to the moon, which sent a little of it back to us. Clouds and ice throw back far more sunlight than oceans and forests do. Astronomers who have measured the dark part of the moon night after night for years have found that its glow becomes slightly stronger and weaker. Since the surface of the moon itself does not change, these measurements can be used to learn ______
+Q Which choice most logically completes the text?
++ how much sunlight the earth is reflecting at different times.
+- how far the moon is from the earth at different times of the month. || Đoạn nối độ sáng với mây và băng trên TRÁI ĐẤT, không với khoảng cách.
+- how much of the surface of the moon is covered by clouds and ice. || Mây và băng trong đoạn là của trái đất; mặt trăng thì "does not change".
+- how much light the sun would send to the moon if there were no earth. || Ánh sáng ở phần tối đến từ trái đất; đoạn không bàn trường hợp không có trái đất.
+E Ánh sáng đi mặt trời → trái đất → mặt trăng → ta. Mặt trăng không đổi, nên cái thay đổi là phần trái đất hắt lại.
+#BOU M
+P The laugh of the kookaburra, a large kingfisher of Australia, has been heard in many films that take place in Africa or South America. No kookaburra has ever lived wild in either place. Directors liked the sound because it was strange and ______ that it was also wrong did not seem to bother them, or the public.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ loud;
+- loud, || Dấu phẩy không nối được hai câu đủ.
+- loud || Hai câu đủ dính nhau, không có dấu ngăn.
+- loud, and, || Dấu phẩy sau "and" tách liên từ khỏi chủ ngữ "that it was also wrong".
+E Câu sau có chủ ngữ là cả mệnh đề "that it was also wrong", động từ "did not seem" → câu đủ, nên cần dấu chấm phẩy.
+#BOU H
+P In the sixteenth century the city of Timbuktu, which then belonged to the Songhai Empire, was famous for its books. Traders who came across the desert brought them along with salt and cloth. A traveler named Leo Africanus, who visited the city around ______ reported that books were sold there at a greater profit than any other goods.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ 1510,
+- 1510 || Mệnh đề chen "who visited the city around 1510" mở bằng dấu phẩy nên phải đóng bằng dấu phẩy.
+- 1510; || Trước dấu chấm phẩy chưa có câu đủ: chủ ngữ "A traveler" chưa có động từ.
+- 1510, he || Thêm "he" thì "A traveler" thành chủ ngữ thừa, không có động từ.
+E "A traveler named Leo Africanus, who visited the city around 1510, reported...": dấu phẩy đóng mệnh đề chen, rồi tới động từ.
+#BOU M
+P A ship used to be steered with a long oar that hung over its right side near the back. Since the oar was in the way there, ships were tied up with their left side against the land. In the twelfth century shipbuilders in Europe began to hang a rudder from the middle of the ______ old words remained, however, and sailors still call the right side "starboard," which means the side for steering.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ stern. The
+- stern, the || Dấu phẩy không nối được hai câu đủ.
+- stern the || Hai câu đủ dính nhau.
+- stern, and, the || Dấu phẩy sau "and" là sai chỗ.
+E "shipbuilders... began to hang a rudder..." và "The old words remained" là hai câu đủ → dấu chấm.
+#BOU H
+P The tambourine is easy to hold and hard to play well. Musicians in southern Italy, where it accompanies a fast dance called the tarantella, make three different sounds with a single turn of the ______ with the thumb, one with the tips of the fingers, and one with the palm. Played in this way, a single tambourine can keep a whole room dancing.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ wrist: one
+- wrist; one || Sau dấu chấm phẩy phải là câu đủ, mà "one with the thumb, one..., and one..." không có động từ.
+- wrist. One || "One with the thumb, one with the tips..., and one with the palm." là một mảnh câu, không có động từ.
+- wrist one || Thiếu dấu trước danh sách.
+E Câu trước đủ nghĩa ("make three different sounds..."), phần sau liệt kê ba âm thanh → dấu hai chấm.
+#FSS M
+P Partridges that live in open fields sleep on the ground in a tight circle, with their tails together and their heads facing out. If a fox comes near, the whole group bursts into the air at once, and the fox does not know which bird to follow. Each of the birds ______ a different direction, and they call to one another later until the group is complete.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ takes
+- take || Chủ ngữ là "Each", số ít; "birds" nằm trong cụm "of the birds".
+- have taken || "have" là số nhiều, không hợp với "Each".
+- taking || V-ing một mình không làm động từ chính.
+E Chủ ngữ "Each (of the birds)" là số ít → "takes".
+#FSS H
+P The words of an opera are written first, as a rule, by a person whose name few listeners could give. Lorenzo Da Ponte wrote the words of three of Mozart's greatest operas. Having lost his position in Vienna and failed in London, ______ He sold groceries, taught Italian, and lived long enough to see one of those operas performed there.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ he moved to the United States in 1805.
+- the United States became his home in 1805. || "Having lost his position..." sẽ bổ nghĩa cho "the United States".
+- his move to the United States came in 1805. || "his move" không mất việc ở Vienna được; người mất việc là ông.
+- it was in 1805 that he moved to the United States. || Cụm phân từ không có danh từ đúng ngay sau dấu phẩy; "it" không phải là ông.
+E Người "lost his position" và "failed" là Da Ponte → chủ ngữ ngay sau dấu phẩy phải là "he".
+#FSS M
+P In the desert of Arizona lie tree trunks made of stone. The trees fell into a river more than 200 million years ago and were buried in mud. Water that carried minerals passed through the wood, and the minerals slowly took the place of the cells. Today a visitor can count the rings of a tree that ______ before there were any flowers.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ died
+- dies || Cây chết từ hơn 200 triệu năm trước, nên không dùng hiện tại.
+- has died || "before there were any flowers" là mốc quá khứ đã chấm dứt, không dùng hiện tại hoàn thành.
+- will die || Tương lai trái với cả đoạn.
+E Mốc "before there were any flowers" ở quá khứ → quá khứ đơn "died".
+#TRA M
+P In summer the ptarmigan, a bird of high mountains, is as brown as the rocks it sits on, and in winter it is as white as the snow. A hawk has trouble seeing it in either season. The difficult time is spring. The snow may disappear in a week, while the bird needs much longer to grow its brown feathers. ______ a white male has been seen rolling in mud until he was as dirty as the ground.
+Q Which choice completes the text with the most logical transition?
++ During those weeks,
+- For this reason alone, || Câu sau kể việc chim làm trong lúc ấy, không kết luận về một lý do duy nhất.
+- In other seasons, || Chim lăn bùn đúng vào lúc khó khăn là mùa xuân, không phải mùa khác.
+- On the contrary, || Câu sau không bác ý trước; nó kể cách chim đối phó.
+E Tuyết tan nhanh, lông nâu mọc chậm → có vài tuần chim trắng trên đất nâu → "During those weeks" nó lăn bùn.
+#TRA M
+P Falconry, the art of hunting with trained birds, began in Asia thousands of years ago. A falcon is never really tamed. It does not love its owner, as a dog may, and it cannot be punished, because a frightened bird simply flies away. ______ the trainer must make sure that coming back to the glove is always worth the bird's while.
+Q Which choice completes the text with the most logical transition?
++ Instead,
+- Nevertheless, || Câu sau không trái với việc không phạt được chim; nó nói cách làm thay vào đó.
+- Similarly, || Thưởng thì khác với phạt, không giống.
+- For example, || Câu sau không phải ví dụ về việc phạt hay về tình yêu của chim.
+E Không thể dựa vào tình cảm hay hình phạt → THAY VÀO ĐÓ phải làm cho việc quay về có lợi: "Instead".
+#TRA H
+P When European sailors brought hibiscus plants home from Asia, gardeners kept them in heated glass houses and were proud if they saw a flower. Each flower opens in the morning and is dead by night, and so little in return for so much coal might have been expected to disappoint them. ______ a healthy plant produces a new flower almost every day for months, and a visitor who came at any time would find it in bloom.
+Q Which choice completes the text with the most logical transition?
++ Taken as a whole, however,
+- For the same reason, || Hoa chóng tàn không phải lý do khiến cây ra hoa suốt nhiều tháng.
+- To put it another way, || Câu sau không nói lại ý hoa chóng tàn; nó nói điều bù lại.
+- As might be expected, || Người ta tưởng sẽ thất vọng, mà câu sau lại là tin vui.
+E Từng BÔNG thì chỉ sống một ngày, nhưng cả CÂY thì nở suốt nhiều tháng → chuyển từ phần sang toàn thể, và ngược ý: "Taken as a whole, however".
+#SYN M
+N A dovecote is a small tower in which pigeons were kept.
+N Its inside walls are covered with hundreds of square holes for nests.
+N In medieval Europe, people ate the young birds.
+N They were a source of fresh meat in months when there was little other meat.
+N The droppings of the birds were spread on fields to help plants grow.
+Q The student wants to show that a dovecote was useful to a farm in more than one way. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The pigeons in a dovecote provided a medieval farm with fresh meat and with droppings that helped its plants to grow.
+- A dovecote, which is a small tower for pigeons, has hundreds of square holes for nests in its inside walls. || Tả hình dáng, không nói ích lợi.
+- In medieval Europe, pigeons that were raised in dovecotes were eaten in the months when there was little other meat. || Chỉ có MỘT ích lợi là thịt.
+- Because dovecotes held hundreds of nests, people in medieval Europe were able to keep a very large number of pigeons. || Nói số lượng chim, chưa nói chim có ích gì.
+E "in more than one way" → phải có ít nhất hai: thịt tươi VÀ phân bón ruộng.
+#SYN H
+N The mbira is an instrument of the Shona people of Zimbabwe that is played with the thumbs.
+N It has metal keys on a wooden board.
+N Players attach shells or bottle caps, which buzz when the keys are struck.
+N Early European visitors described the buzz as a fault in the instrument.
+N Shona musicians consider a mbira without the buzz to be incomplete.
+Q The student wants to show that the early visitors misunderstood something about the mbira. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The buzz that early European visitors took for a fault is made on purpose by shells or bottle caps, and Shona musicians consider a mbira incomplete without it.
+- Early European visitors, who heard the mbira played by the Shona people of Zimbabwe, described the buzz that accompanies the notes as a fault in the instrument. || Nói khách nghĩ gì, không cho thấy họ nghĩ SAI.
+- The mbira, an instrument that is played with the thumbs, has metal keys on a wooden board, to which players attach shells or bottle caps that buzz when the keys are struck. || Giải thích tiếng rè từ đâu ra, không nhắc tới những người khách.
+- Shona musicians, who play the mbira with their thumbs, consider the instrument to be incomplete if it has no shells or bottle caps to make it buzz. || Cho biết người Shona nghĩ gì, nhưng thiếu nhận định của khách nên chưa thành sự hiểu lầm. Đáp án á quân.
+E Hiểu lầm = điều khách nghĩ (lỗi) + sự thật (cố ý, và cần thiết với người Shona).

@@ -1,0 +1,242 @@
+#WIC H
+P Once a year the citizens of ancient Athens could vote to send one man away for ten years. Nobody accused him of anything, and he was given no chance to defend himself, because there was nothing to defend. His house and land remained his, his family could stay in the city, and when the ten years were over he came back with all his rights. The purpose was to remove a person who had grown too powerful before he could do harm, and it would be a mistake to think of ostracism as ______.
++ punitive
+- deliberate || Việc bỏ phiếu hoàn toàn có chủ ý; gọi vậy không phải là nhầm.
+- temporary || Mười năm rồi về, nên nó ĐÚNG là tạm thời; gọi vậy không sai.
+- political || Mục đích là đưa một người quá nhiều quyền lực đi nơi khác, nên đó đúng là việc chính trị.
+E Không buộc tội, giữ nhà đất, về thì đủ quyền → không phải là sự TRỪNG PHẠT (punitive); đó là phòng ngừa.
+#WIC H
+P A student once wrote a string quartet in the manner of Mozart and played it to her teacher without saying whose it was. He listened to the end and said that it could not be by Mozart. She asked him which bar had given her away. None had, he said. In a real quartet there are always three or four bars that nobody would have expected of Mozart, and he had waited for them in vain. What had betrayed her was the piece's ______.
++ consistency
+- carelessness || Thầy nói không có ô nhịp nào làm lộ; bài không có lỗi.
+- originality || Trái lại: bài thiếu những chỗ bất ngờ.
+- brevity || Đoạn không nói bài dài hay ngắn.
+E Bản thật có vài ô nhịp không ai ngờ; bản này thì không, chỗ nào cũng "đúng kiểu Mozart" → lộ vì quá NHẤT QUÁN (consistency).
+#WIC X
+P The narrator of the novel is forever promising to be honest. "I shall hide nothing," he says before the chapter on his marriage, and "The reader shall have it all" before the one on the fire. It takes a while to notice that each promise stands directly in front of a gap. After the third or fourth, a reader who meets the words "to be perfectly frank" stops to ask what is about to be left out. As a means of winning trust, then, these promises are ______.
++ self-defeating
+- superfluous || Thừa thì vô hại; ở đây lời hứa gây hại, vì nó báo cho người đọc biết có điều bị giấu.
+- sincere || Mỗi lời hứa đứng ngay trước một chỗ bỏ trống, nên không thể gọi là thành thật.
+- indispensable || Lời hứa không làm người đọc tin, nên không phải là thứ không thể thiếu để được tin.
+E Hứa để được tin, mà càng hứa người đọc càng nghi → TỰ PHẢN lại mục đích (self-defeating).
+K "As a means of winning trust" cho biết mục đích. Kết quả ngược với mục đích thì mạnh hơn "superfluous" (không có tác dụng).
+#WIC X
+P For a century the microbes now called archaea were filed among the bacteria, and nobody had been careless. Under the best microscope the two look alike: small rods and spheres without a nucleus. In 1977 Carl Woese compared not their shapes but a molecule that every cell contains, and he found archaea to be as distant from bacteria as we are ourselves. The old classification had failed not because anyone had looked badly but because what there was to look at was ______.
++ uninformative
+- inaccurate || Hình dạng nhìn thấy là đúng; không có gì "sai số". Chỉ là nó không cho biết quan hệ họ hàng.
+- unfamiliar || Que và hình cầu nhỏ là thứ các nhà khoa học đã quen suốt một thế kỷ.
+- disputed || Đoạn cho thấy mọi người đồng ý với nhau về điều họ nhìn thấy.
+E Nhìn kỹ, nhìn đúng, mà hình dạng giống nhau không nói lên được khoảng cách họ hàng → thứ nhìn được KHÔNG CHO BIẾT gì (uninformative).
+K "not because anyone had looked badly" loại mọi đáp án đổ lỗi cho việc quan sát. Cái thiếu là thông tin trong chính hình dạng.
+#WIC X
+P Economists like to tell of a pasture that belongs to everyone. Each farmer adds one more cow, since the gain is his and the damage is shared, until there is no grass left. The story is neat, and the villages that really had common pastures would not have recognized themselves in it. They counted every animal, fined the owner of any that was not allowed, and chose a man to count again. Some of these pastures were green for five hundred years. The pasture in the story, which has cows, grass, and greed but not one rule, is a ______ of them.
++ caricature
+- precedent || Câu chuyện không xảy ra trước để các làng làm theo.
+- consequence || Câu chuyện không sinh ra từ các làng ấy, và các làng cũng không giống nó.
+- defense || Câu chuyện làm các làng trông tệ đi, không bênh vực họ.
+E Giữ vài nét (bò, cỏ, lòng tham), bỏ mất nét chính (luật lệ) → bức BIẾM HỌA (caricature) về đồng cỏ chung.
+K "which has cows, grass, and greed but not one rule" mô tả đúng cách vẽ biếm họa: phóng to vài nét, bỏ những nét còn lại.
+#TSP H
+P The following text is from Virginia Woolf's 1915 novel "The Voyage Out." As the streets that lead from the Strand to the Embankment are very narrow, it is better not to walk down them arm-in-arm. If you persist, lawyers' clerks will have to make flying leaps into the mud; young lady typists will have to fidget behind you. In the streets of London where beauty goes unregarded, eccentricity must pay the penalty, and it is better not to be very tall, to wear a long blue cloak, or to beat the air with your left hand.
+Q Which choice best describes the overall structure of the text?
++ It gives what sounds like general advice, which becomes so specific that it seems to describe a particular person.
+- It describes a street in London as it used to be and then contrasts it with the crowded street that it has become. || Không có so sánh xưa và nay; cả đoạn ở hiện tại.
+- It offers practical advice to visitors and then admits that most of them will be too proud to follow it. || "If you persist" chỉ nêu hậu quả; không có lời thừa nhận nào về du khách.
+- It makes a complaint about the manners of office workers and then suggests how they could be improved. || Thư ký và người đánh máy là những người bị cản đường, không phải người bị chê.
+E Câu đầu: lời khuyên chung. Câu cuối: "very tall... a long blue cloak... beat the air with your left hand" → cụ thể tới mức như đang tả một người có thật.
+#TSP X
+P In 1775 William Withering, an English doctor, was asked for his opinion of a secret mixture with which an old woman in Shropshire had cured swollen legs after doctors had failed. He found that it contained some twenty herbs and decided that only one of them, foxglove, could be doing the work. He then spent ten years finding out how much of it to give. **He recorded every patient, including those whom he had made worse.** Histories of medicine used to say that he had discovered the drug. He never said so. What he had discovered was the difference between a cure and a poison, which in the case of foxglove is a few leaves.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It indicates how Withering was able to establish what the text goes on to present as his real discovery.
+- It suggests that Withering's treatment was on the whole less successful than that of the old woman. || Ghi cả người bị nặng thêm là cách làm cẩn thận, không phải bằng chứng rằng ông kém bà cụ.
+- It explains why Withering himself refused to claim that he had been the first to discover the drug. || Ông không nhận vì bà cụ đã dùng trước, không phải vì có bệnh nhân nặng thêm.
+- It supports the claim of earlier historians that Withering deserves the credit for introducing foxglove. || Đoạn văn sửa lại ý kiến ấy, không ủng hộ nó.
+E Phát hiện thật = ranh giới giữa thuốc và độc, tức là LIỀU lượng. Ghi cả ca nặng thêm là cách tìm ra ranh giới đó.
+K Câu in đậm chỉ rõ nghĩa khi đọc tới câu cuối. "Including those whom he had made worse" chính là phía "poison".
+#CTC X
+P1 People who are asked to recall the events of their youth put them in the wrong year, and sometimes in the wrong town. A historian may use such memories to give color to a story whose facts have been established from documents. Where the memory and the document disagree, there is nothing to discuss.
+P2 In 1949 a steelworker in the Italian town of Terni was killed by police during a march against a military alliance. Thirty years later, many of his fellow workers told an interviewer that he had died in 1953, during protests against the loss of two thousand jobs. The papers leave no doubt that they were wrong. They also leave us without any idea of what had mattered most to these men, and it was the mistake that told us.
+Q Based on the texts, how would the author of Text 2 most likely respond to the last sentence of Text 1?
++ By arguing that such a disagreement can itself be evidence of what an event came to mean to people
+- By arguing that documents written by the police should be trusted less than the memories of workers || Text 2 nói giấy tờ "leave no doubt": tác giả tin giấy tờ về ngày tháng.
+- By arguing that the workers' memories were accurate in every respect except the year of the death || Họ nhầm cả lý do của cuộc biểu tình, không chỉ nhầm năm.
+- By arguing that memories should be recorded soon after an event, before they have time to change || Ký ức đã đổi chính là thứ có giá trị với tác giả; ghi sớm thì mất điều ấy.
+E Text 1: lệch nhau thì bỏ ký ức. Text 2: ký ức SAI, nhưng cái sai cho biết điều gì quan trọng nhất với họ (mất việc).
+K Tác giả 2 đồng ý rằng ký ức sai về sự kiện. Điểm khác là: sai rồi vẫn còn điều để nói. Loại đáp án nào bênh ký ức là đúng.
+#CID H
+P The following text is from Joseph Conrad's 1902 novella "Typhoon." Captain MacWhirr, of the steamer Nan-Shan, had a physiognomy that, in the order of material appearances, was the exact counterpart of his mind: it presented no marked characteristics of firmness or stupidity; it had no pronounced characteristics whatever; it was simply ordinary, irresponsive, and unruffled.
+Q According to the text, what is true of Captain MacWhirr's face?
++ It is as unremarkable as the mind that lies behind it.
+- It hides a firmness that his crew discovers only later. || "no marked characteristics of firmness": gương mặt không giấu điều gì, và khớp với trí óc.
+- It makes people who meet him think that he is stupid. || "firmness or stupidity" đều không hiện rõ.
+- It changes very quickly when something has upset him. || Ngược lại: "irresponsive, and unruffled".
+E "the exact counterpart of his mind" + "simply ordinary" → mặt bình thường, và trí óc cũng vậy.
+#CID X
+P For seven hundred years the English treasury kept accounts on sticks. When a man paid in a sum of money, notches were cut across a stick of hazel wood, wide ones for large amounts and narrow ones for small, and the stick was then split down its length through the notches. He took one half and the treasury kept the other. A dishonest man could easily cut another notch in his own half. He could not cut it in the half that lay in London, and no two pieces of wood split alike. In 1834 the old sticks were burned in a stove under the House of Lords, which caught fire, and both Houses of Parliament burned down.
+Q According to the text, what made the sticks a reliable record?
++ Either half could be checked against the other, and a false half would not match.
+- The notches were cut in hazel, a wood that is too hard to be cut again later. || Đoạn nói khắc thêm thì "easily", chỉ là nửa kia không có khấc ấy.
+- The treasury kept the whole of each stick in London and gave out written receipts. || Kho bạc chỉ giữ một nửa; không có biên nhận viết nào được nhắc tới.
+- Each man cut his own notches, so that no one else could know what they meant. || Khấc theo quy ước chung: rộng là số lớn, hẹp là số nhỏ.
+E Khắc thêm vào nửa mình thì nửa ở London không có; làm giả cả nửa kia thì thớ gỗ không khớp ("no two pieces of wood split alike").
+K Có hai cách gian lận và đoạn chặn cả hai. Đáp án đúng gói cả hai: đối chiếu được, và đồ giả không khớp.
+#COT H
+P "Ode on Solitude" is a poem by Alexander Pope, who is said to have written it when he was about twelve years old. It praises a man who lives quietly on his own land. A student claims that by the end of the poem the speaker wants something more extreme than a quiet life, namely, to leave no sign that he ever lived.
+Q Which quotation from "Ode on Solitude" most effectively illustrates the claim?
++ "Steal from the world, and not a stone / Tell where I lie"
+- "Happy the man, whose wish and care / A few paternal acres bound, / Content to breathe his native air, / In his own ground" || Ca ngợi người bằng lòng với mảnh đất của mình: đây là cuộc sống yên tĩnh, chưa phải điều "cực đoan hơn".
+- "Whose trees in summer yield him shade, / In winter fire" || Tả sự đủ đầy ở quê, không nói tới việc biến mất.
+- "Blest, who can unconcern'dly find / Hours, days, and years slide soft away, / In health of body, peace of mind" || Thời gian trôi êm, vẫn là cuộc sống yên tĩnh.
+E "leave no sign that he ever lived" ↔ "not a stone / Tell where I lie": không cả bia mộ.
+#COT X
+P A hamster in a room that is always dark wakes, runs, and sleeps on a schedule of almost exactly twenty-four hours. Skeptics have proposed that the animal is not keeping time at all but is responding to some faint daily signal from outside that we have failed to shut out. Neuroscientist Judith Amsel claims that the schedule is set inside the animal, and by one tiny region of its brain.
+Q Which finding, if true, would most directly support Amsel's claim?
++ When the region was replaced with tissue from a hamster of a rare kind that has a twenty-hour day, the animal began to live by a twenty-hour day.
+- When the region was destroyed, the animal woke, ran, and slept at all hours, although it was healthy in every other way and ate as much as before. || Mất vùng ấy thì mất nhịp, nhưng vùng ấy cũng có thể chỉ là nơi NHẬN tín hiệu từ ngoài.
+- When the dark room was moved from a noisy building to a silent cave, the animal went on waking and sleeping at the same hours as it had before. || Loại được tiếng ồn, nhưng người hoài nghi nói về một tín hiệu ta chưa biết; và không nói gì về vùng não.
+- When several hamsters were kept in the same dark room, the region became active in all of them shortly before the hour at which they woke. || Cùng lúc hoạt động thì hợp với cả hai cách giải thích: đồng hồ trong hoặc tín hiệu chung từ ngoài.
+E Không có tín hiệu nào bên ngoài lặp lại mỗi HAI MƯƠI giờ. Nhịp đi theo mô được ghép → đồng hồ nằm trong vùng não đó.
+K Mọi nhịp 24 giờ đều có thể đổ cho tín hiệu ngoài. Chỉ một nhịp KHÁC 24 giờ, đến cùng với mảnh mô, mới bác được.
+#COQ X
+P Two parties, the Greens and the Blues, competed for the four seats of a town council, one seat for each district. A newspaper complained that the map was unfair. The Greens, it pointed out, had won more votes in the town as a whole than the Blues had, but only one of the four seats. The Blues replied that nobody had stolen a vote, which was true. The trouble was not in the counting but in the way in which the Greens' supporters were spread over the map: ______
+T Votes in Four Districts (thousands)
+R District|Greens|Blues
+R East|9.0|1.0
+R West|4.5|5.5
+R North|4.4|5.6
+R South|4.6|5.4
+Q Which choice most effectively uses data from the table to complete the explanation?
++ in the East they won by 8,000 votes, far more than they needed, while in no other district did they lose by more than 1,200.
+- in the North they received 4,400 votes, fewer than in any of the other districts, and lost to the Blues by 1,200. || Số đúng, nhưng chỉ nói một quận thua; không cho thấy phiếu bị dồn vào một chỗ.
+- in the East they received 9,000 votes, whereas the Blues received no more than 5,600 votes in any district of the town. || So số phiếu cao nhất của hai bên, chưa nói được vì sao nhiều phiếu hơn mà ít ghế hơn: thiếu ba quận thua sát nút.
+- in the West, North, and South together they received 13,500 votes, and the Blues received 16,500 in the same districts. || Giải thích vì sao thua ba ghế, nhưng bỏ quận East, nên không cho thấy phiếu thừa nằm ở đâu.
+E Phân bố phiếu: thừa rất nhiều ở East (9,0 − 1,0 = 8,0), thiếu chút ít ở ba quận kia (1,0; 1,2; 0,8).
+K "the way in which the supporters were spread" cần hai nửa: nơi THỪA phiếu và nơi THIẾU chút ít. Đáp án nào chỉ có một nửa là chưa đủ.
+#INF H
+P In 1917 the British navy was losing ships to submarines every day, and many of its officers opposed the plan to make merchant ships sail in groups of thirty or forty. So large a target, they said, could not be missed. But the ocean is wide, and the crew of a submarine can see only a few miles. A group of forty ships fills so little of the sea that a submarine is hardly more likely to come upon it than upon a single ship. If the forty sailed one by one, on the other hand, a submarine ______
+Q Which choice most logically completes the text?
++ would have forty chances, instead of one, of finding something to attack.
+- would be able to sink all forty of them before it had to return to port. || Đoạn nói về khả năng GẶP tàu, không nói mỗi tàu ngầm đánh chìm được bao nhiêu.
+- would need to travel much farther out to sea in order to come upon any of them. || Ngược lại: tàu rải khắp nơi thì dễ gặp hơn.
+- would see each of them from farther away than it could see the whole group. || Tầm nhìn không đổi: "only a few miles".
+E Một nhóm gần như khó gặp ngang một chiếc → bốn mươi chiếc đi lẻ là bốn mươi cơ hội để bị gặp.
+#INF X
+P When a government mints new coins with less silver in them but calls them equal to the old, people are not fooled for long. They pay with the new coins and keep the old ones, and before many years have passed the old ones are hardly seen in the market. They are in jars under the floor. Most of the coins that archaeologists study come from such jars, whose owners did not live to dig them up, and very few from the mud of the market itself. Anyone who uses the jars to judge what passed from hand to hand in those years is likely to ______
+Q Which choice most logically completes the text?
++ suppose that good silver was a larger part of everyday money than it was.
+- suppose that people had less money in those years than they really did. || Đoạn nói về LOẠI tiền nào được cất, không nói về tổng số tiền.
+- suppose that the new coins were made some years later than they were. || Không có chi tiết nào dẫn tới việc nhầm năm đúc.
+- suppose that the new coins contained more silver than they really did. || Hũ chủ yếu chứa đồng CŨ; nó không làm người ta đánh giá sai lượng bạc trong đồng mới.
+E Người ta tiêu đồng xấu, cất đồng tốt → hũ toàn đồng tốt → ai suy từ hũ ra chợ sẽ tưởng ngoài chợ nhiều bạc tốt hơn thực tế.
+K Mẫu bị lệch: thứ còn lại tới nay chính là thứ KHÔNG được dùng. Hỏi: mẫu thừa cái gì? Thừa bạc tốt.
+#BOU H
+P Among the birds of the cloud forests of Central America is the quetzal, whose green tail feathers may be three feet long. The feathers only look green. They contain a brown pigment, and the color is made by tiny layers that break up the ______ a quetzal that flies from sunlight into shadow seems to change from green to blue and then to brown.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ light;
+- light || Hai câu đủ dính nhau, không có dấu ngăn.
+- light, || Dấu phẩy không nối được hai câu đủ.
+- light, so, || Dấu phẩy sau "so" cắt liên từ khỏi chủ ngữ "a quetzal".
+E "the color is made by tiny layers that break up the light" và "a quetzal... seems to change" là hai câu đủ → dấu chấm phẩy.
+#BOU H
+P Herodotus describes how the merchants of Carthage traded with a people in Africa whose language they did not know. They laid their goods on the beach, went back to their ships, and made smoke. The people of the place came to the beach, put down as much gold as they thought the goods were ______ withdrew. If the merchants found the gold sufficient, they took it and sailed away.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ worth, and
+- worth and, || Dấu phẩy phải đứng trước "and" cuối danh sách, không đứng sau.
+- worth; and || Các việc trong danh sách ngăn nhau bằng dấu phẩy; "withdrew" cũng không thành câu riêng.
+- worth. And || "And withdrew." không có chủ ngữ.
+E Ba việc song song: "came to the beach, put down..., and withdrew" → dấu phẩy trước "and".
+#BOU X
+P Two Greek painters, the story goes, competed to see who could better deceive the eye. Zeuxis painted grapes so real that birds flew down to peck at them. Sure of his victory, he told Parrhasius to draw back the curtain that hung in front of the other ______ was the curtain that Parrhasius had painted. Zeuxis admitted defeat, since he had fooled only birds, whereas Parrhasius had fooled a painter.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ picture. It
+- picture, it || Dấu phẩy không nối được hai câu đủ.
+- picture it || Hai câu đủ dính nhau.
+- picture; which || Sau dấu chấm phẩy phải là câu đủ, mà "which was the curtain..." chỉ là mệnh đề phụ.
+E Câu đầu trọn ở "the other picture". "It was the curtain that Parrhasius had painted" là câu chẻ, đứng riêng → dấu chấm.
+K "Which" trông nối rất êm, nhưng mệnh đề "which" không đứng riêng được sau dấu chấm phẩy. Che phần trước đi, đọc riêng phần sau rồi hỏi: đây có phải một câu không?
+#BOU X
+P Clifford Ashley spent eleven years on a book about knots and described nearly four thousand of them. He learned some from sailors, some from butchers and weavers, and a few from a circus. One knot he ______ he had seen it on an oyster boat, and he could not tell how it was tied until, after many attempts, he made one that looked the same. Later he learned that the knot on the boat had been only a common one.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ invented by mistake:
+- invented, by mistake || Thiếu dấu ngăn trước câu đủ "he had seen it...".
+- invented by mistake, || Dấu phẩy không nối được hai câu đủ.
+- invented: by mistake || Dấu hai chấm tách "by mistake" khỏi "invented", và sau đó câu mới lại dính vào.
+E "One knot he invented by mistake" là câu đủ (tân ngữ đảo lên đầu); phần sau kể nhầm thế nào → dấu hai chấm.
+K Trật tự "One knot he invented" làm nhiều bạn tưởng chưa hết câu. Đổi lại thành "He invented one knot by mistake" là thấy câu đã trọn.
+#FSS H
+P The Arctic ground squirrel sleeps through eight months of winter in a hole in frozen earth, and during that time the temperature of its blood falls below the freezing point of water. Every two or three weeks the squirrel, its heart beating once a minute until then, ______ itself to its summer temperature for a few hours and then grows cold again.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ heats
+- heating || V-ing thì "the squirrel" không có động từ chính; "then grows" cần một động từ song song.
+- to heat || Nguyên mẫu có "to" không làm động từ chính.
+- heat || Chủ ngữ "the squirrel" là số ít; động từ cần "-s" như "grows".
+E Bỏ cụm chen "its heart beating once a minute until then": "the squirrel heats itself... and then grows cold".
+#FSS H
+P Among the peoples of the northwest coast of North America, a chief showed his greatness by giving things away. At a feast called a potlatch, hundreds of blankets, and sometimes canoes, were handed to the guests. Canadian law forbade the potlatch from 1885 to 1951. By the time the ban was lifted, families who had gone on holding the feast in secret ______ it alive for more than sixty years.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ had kept
+- have kept || Mốc "By the time the ban was lifted" nằm trong quá khứ, nên không dùng hiện tại hoàn thành.
+- keep || Câu nói về quá khứ, tới năm 1951.
+- will have kept || Tương lai hoàn thành không hợp với mốc quá khứ "was lifted".
+E "By the time + quá khứ đơn" và "for more than sixty years" → quá khứ hoàn thành "had kept".
+#FSS X
+P A privateer was the captain of a private ship who carried a letter from his government permitting him to attack the ships of its enemies and to keep a share of what he took. Without the letter he was a pirate, and the difference mattered most when he was caught. Captured with his papers in order, ______ Captured without them, he was hanged.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ he was held as a prisoner of war.
+- a prisoner of war was what the enemy held him to be. || "Captured..." sẽ bổ nghĩa cho "a prisoner of war", và câu thành vòng vo; người bị bắt phải là chủ ngữ "he".
+- the enemy held him as a prisoner of war. || Cụm đầu sẽ bổ nghĩa cho "the enemy": kẻ thù bị bắt.
+- his treatment was that of a prisoner of war. || "his treatment" không phải thứ bị bắt.
+E "Captured with his papers in order" phải nói về người bị bắt → chủ ngữ ngay sau dấu phẩy là "he".
+K Câu sau có đúng khuôn này: "Captured without them, he was hanged". Hai câu song song, cùng chủ ngữ.
+#TRA H
+P Many squid that live where the sea is half dark carry rows of small lights along the underside of their bodies. To carry a lamp in the dark seems a poor way to avoid being eaten. But a hunter that waits below sees its prey as a black shape against the faint light from the surface, and the squid matches that light exactly. ______ its lamps do not show where it is but hide it.
+Q Which choice completes the text with the most logical transition?
++ In effect,
+- Even so, || Câu sau không nhượng bộ; nó nói gọn kết quả của việc khớp ánh sáng.
+- In addition, || Đây không phải ý mới được thêm vào.
+- By comparison, || Không có hai vật nào được đem so ở câu sau.
+E Đèn khớp với ánh sáng từ trên → bóng đen biến mất → TRÊN THỰC TẾ đèn để giấu chứ không để lộ: "In effect".
+#TRA H
+P Before there were drugs against tuberculosis, patients were sent to rest for months in clean mountain air. The hospitals built for them had flat roofs to lie on, wide balconies, white walls on which dirt could be seen, and as much glass as the walls would hold. The cure did little good, and in time the hospitals closed. ______ young architects had seen and admired them, and before long healthy people were asking for houses with flat roofs, white walls, and balconies.
+Q Which choice completes the text with the most logical transition?
++ In the meantime, though,
+- For that reason, then, || Kiến trúc sư không khen các tòa nhà vì chúng đóng cửa.
+- In other words, || Câu sau nói chuyện khác hẳn, không nhắc lại việc chữa bệnh thất bại.
+- To be more exact, || Câu sau không nói rõ thêm về cách chữa hay việc đóng cửa.
+E Cách chữa thất bại, bệnh viện đóng cửa, NHƯNG trong lúc chúng còn mở, kiểu nhà đã được người ta học theo → "In the meantime, though".
+#TRA X
+P A mule is the child of a horse and a donkey, and it is stronger than the one and more patient than the other. Breeders have admired this for three thousand years. It can hardly ever have young of its own, however, because the chromosomes that it receives from its parents do not match in number and cannot be sorted into pairs. ______ nobody has ever been able to improve mules as horses have been improved, by choosing the best and breeding from them. Each mule is a beginning and an end.
+Q Which choice completes the text with the most logical transition?
++ Accordingly,
+- Nevertheless, || Việc không cải tiến được la là HỆ QUẢ của việc nó không sinh được; chỗ ngược ý với lời khen đã có "however" ở câu trước.
+- Similarly, || Ngựa thì cải tiến được, la thì không: câu sau nói về khác nhau.
+- Originally, || Đoạn không so lúc đầu với về sau.
+E Không sinh con được → không chọn con tốt nhất để nhân giống được → "Accordingly".
+K Lời khen ở đầu đoạn làm "Nevertheless" nghe xuôi. Chỗ trống chỉ nối với câu NGAY trước, và câu ấy là nguyên nhân.
+#SYN H
+N Some desert frogs of Australia spend the dry season asleep in the ground.
+N A frog may stay there for several years if no rain falls.
+N It lives on water that it stores in its body and under its skin.
+N It sheds layers of skin that harden around it into a cover like a bag.
+N The cover keeps water from escaping.
+N When rain soaks the ground, the frog eats the cover and climbs out.
+Q The student wants to explain how the frogs avoid drying out while they are in the ground. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The frogs store water in their bodies and under their skin, and layers of shed skin harden around them into a cover that keeps the water in.
+- Some desert frogs of Australia, which may have to wait several years for rain, eat the cover that has formed around them and climb out when the ground is wet. || Nói lúc kết thúc giấc ngủ, không nói cách giữ nước.
+- During the dry season, when no rain may fall for several years, some of the frogs that live in the deserts of Australia sleep in the ground. || Nêu hoàn cảnh, không nêu cách tránh khô.
+- The frogs shed layers of skin, which harden into a cover like a bag and are eaten by the frogs as soon as rain has soaked the ground. || Có nhắc cái bọc nhưng không nói nó GIỮ NƯỚC; cũng thiếu phần nước dự trữ.
+E "how... avoid drying out" cần hai phần: có nước DỰ TRỮ, và có bọc da để nước KHÔNG THOÁT ra.
+#SYN X
+N Wampum are beads that were made from shells by Native peoples of northeastern North America.
+N Dutch and English settlers, who had few coins, used wampum as money in the 1600s.
+N Many books describe wampum as "Indian money."
+N Among the Haudenosaunee, belts of wampum recorded agreements, and the patterns helped speakers to recall the exact words.
+N To offer a belt was to show that one's words were true.
+N A belt was kept by a person whose duty it was to know what it said.
+Q The student wants to challenge the description of wampum that is found in many books. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Wampum served as money for settlers who were short of coins, but among the Haudenosaunee, belts of it kept a record of agreements and showed that a speaker's words were true.
+- Wampum, which many books describe as "Indian money," consists of beads that Native peoples of northeastern North America made from shells. || Nhắc lại lời mô tả mà không cãi lại nó.
+- Because the Dutch and English settlers of the 1600s had few coins, they used the shell beads that are called wampum as money in their dealings with one another and with Native peoples. || Nói ai dùng làm tiền, nhưng không cho biết wampum là gì với chính người làm ra nó; nghe còn như ủng hộ cách gọi trong sách.
+- A belt of wampum was kept by a person whose duty it was to know what the belt said, since its patterns helped speakers to recall the exact words of an agreement. || Nói đúng công dụng khác, nhưng không đụng tới chuyện tiền, nên không thành lời phản bác. Đáp án á quân.
+E Phản bác cần hai vế: TIỀN là cách dùng của người định cư; với người Haudenosaunee, nó là bản ghi và lời bảo đảm.
+K "challenge the description" phải nhắc tới điều bị bác (tiền) rồi thay bằng điều đúng. Đáp án á quân chỉ có vế sau.

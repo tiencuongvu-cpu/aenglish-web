@@ -1,0 +1,242 @@
+#WIC H
+P On its first page the novel quotes four lines of verse about a gold hat and names as their author a poet, Thomas Parke D'Invilliers. Readers who have gone looking for his collected works have been disappointed. He appears in one other place, an earlier novel by the same writer, F. Scott Fitzgerald, in which he is a character. The lines are Fitzgerald's own. A quotation at the head of a book usually borrows the authority of someone else, and this one, being ______, borrows it from nobody.
++ spurious
+- obscure || Nhà thơ không phải là ít người biết; ông KHÔNG có thật.
+- unsigned || Câu thơ có ghi tên tác giả, chỉ là tên bịa.
+- irrelevant || Đoạn không nói câu thơ lạc đề; vấn đề là nguồn gốc của nó.
+E Tác giả được trích là nhân vật trong truyện khác, thơ do Fitzgerald tự viết → lời trích GIẢ (spurious).
+#WIC H
+P Dutch painters of the seventeenth century sold pictures of great vases in which tulips, roses, irises, and late summer poppies stood together in perfect bloom. No buyer with a garden can have been deceived, since a tulip is over before the first poppy opens. The painters kept drawers full of studies, one flower to a sheet, which they had made from life in the proper month, and they used the same rose in picture after picture. Every petal is accurate, and every bouquet is ______.
++ a composite
+- a copy || Mỗi bông được vẽ từ hoa thật; bó hoa không chép lại một bó nào có sẵn.
+- an heirloom || Đoạn không nói tới việc truyền lại trong gia đình.
+- an accident || Họa sĩ cố ý ghép hoa từ các bản vẽ cất sẵn.
+E Từng bông vẽ riêng vào đúng tháng rồi ghép lại → bó hoa là thứ GHÉP từ nhiều nguồn (a composite).
+#WIC X
+P The general sent his men across the river at night, and by noon they had won. Historians who call the crossing brilliant point out that the enemy had left the far bank unguarded. So it had, but he did not know it. Those who call it reckless point out that the bridge behind him was about to fall, and he did not know that either. Both judge him by a map that was drawn after the battle. Praise of this kind is no less ______ than blame.
++ anachronistic
+- deserved || Đoạn cho thấy cả khen lẫn chê đều dựa vào điều ông không biết, nên không "xứng đáng" như nhau.
+- influential || Đoạn không nói lời khen hay chê có ảnh hưởng tới ai.
+- contradictory || Khen và chê trái nhau, nhưng câu này nói lỗi CHUNG của cả hai: dùng hiểu biết về sau.
+E "a map that was drawn after the battle": lấy hiểu biết của đời SAU để xét người đời trước → sai thời (anachronistic).
+K "no less... than" đòi một tính chất mà khen và chê cùng có. Tìm câu nói về "Both".
+#WIC X
+P Long before there were people, a virus entered the cells of some small mammal and left its genes there. Most such genes are broken by time and do nothing. One of them had served the virus by making cells join together. In the animal's descendants the same gene now makes cells join into the layer through which a mother feeds her unborn young. The body did not destroy the invader, nor did it simply learn to live with it. It ______ the invader's tool.
++ co-opted
+- neutralized || Gen ấy vẫn hoạt động và làm đúng việc cũ, nên không bị vô hiệu hóa.
+- tolerated || "nor did it simply learn to live with it" loại chính ý này.
+- duplicated || Cơ thể dùng lại chính gen ấy, không làm ra một cái tương tự.
+E Gen của virus từng làm tế bào dính nhau; nay cơ thể dùng nó cho việc của mình → CHIẾM DỤNG (co-opted).
+K "did not destroy... nor did it simply learn to live with it. It ___": hai khả năng đã bị loại ngay trong câu. Từ cần tìm phải nói tới việc SỬ DỤNG.
+#WIC X
+P Pianists who open her score for the first time are inclined to smile. There are pages with six notes on them. The same pianists may be found a month later still practicing those pages. In a crowded piece, they explain, a note that is a little too loud is lost among its neighbors, whereas here it stands alone in a silent room with everyone looking at it. The music is simple in the sense in which a tightrope is simple, and its simplicity is ______.
++ exacting
+- reassuring || Chỉ lúc mới mở bản nhạc họ mới mỉm cười; cả tháng sau vẫn phải tập từng nốt.
+- soothing || Người chơi phải tập cả tháng và lo từng nốt; không có gì thư thái.
+- accidental || Bản nhạc được viết ít nốt có chủ ý; đoạn không gợi ý điều ngược lại.
+E Ít nốt nên mỗi lỗi đều lộ; như đi trên dây → đơn giản mà ĐÒI HỎI rất cao (exacting).
+K Hình ảnh sợi dây: nhìn thì chỉ có một đường thẳng, đi thì không được sai một bước. Từ cần tìm phải giữ cả hai mặt.
+#TSP H
+P The following text is from Oscar Wilde's 1887 short story "The Canterville Ghost." When Mr. Hiram B. Otis, the American Minister, bought Canterville Chase, every one told him he was doing a very foolish thing, as there was no doubt at all that the place was haunted. Indeed, Lord Canterville himself, who was a man of the most punctilious honour, had felt it his duty to mention the fact to Mr. Otis when they came to discuss terms.
+Q Which choice best describes the function of the second sentence in the text as a whole?
++ It strengthens the impression that the haunting is accepted as a fact by showing that even the seller reported it.
+- It raises a doubt about the haunting by showing that the seller had a reason to mislead the man who was buying the house. || Ngược lại: người bán "of the most punctilious honour", và nói ra điều bất lợi cho mình.
+- It explains why Mr. Otis was able to buy the house at a lower price than Lord Canterville had at first asked him to pay. || "discuss terms" là bàn điều khoản; đoạn không nói giá bị giảm.
+- It contrasts the foolish behavior of Mr. Otis with the wise behavior of the people who had advised him not to buy. || Câu hai nói về Lord Canterville, không so sánh ông Otis với ai.
+E Câu 1: ai cũng bảo nhà có ma. "Indeed" + chính người BÁN cũng thấy phải báo → càng được coi là sự thật.
+#TSP X
+P In 1881 the Cuban doctor Carlos Finlay announced that yellow fever is carried by a mosquito, and he named the right one. He let mosquitoes bite patients and then healthy volunteers. Almost none of the volunteers fell ill, and for twenty years his idea was treated as a curiosity. **He had allowed the insects only a few days between the first bite and the second.** When an American team repeated the work in 1900 with mosquitoes that had waited twelve days, the volunteers became sick. The team was careful to say whose idea it had been, and careless newspapers soon forgot.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It accounts for the failure of experiments that were based on an idea that later turned out to be correct.
+- It reveals that Finlay had doubts about his own idea and did not wish to put his volunteers in danger. || Đoạn không nói ông nghi ngờ hay cố ý làm cho an toàn.
+- It supports the opinion that Finlay's idea deserved to be treated as a curiosity for twenty years. || Câu này cho thấy ý tưởng ĐÚNG, chỉ thí nghiệm chưa đúng cách.
+- It introduces the difference between the kind of mosquito that Finlay used and the kind that the American team used. || Ông "named the right one"; khác nhau là THỜI GIAN chờ, không phải loài muỗi.
+E Ý đúng mà thí nghiệm hỏng. Vì sao? Chờ có vài ngày. Nhóm 1900 chờ mười hai ngày thì thành công.
+K Đọc câu in đậm cùng câu ngay sau: "a few days" đối với "twelve days". Câu in đậm là lời giải thích đến muộn cho thất bại kể ở trước.
+#CTC X
+P1 Between 1800 and 1900 the outlines in landscapes painted in London and Paris grew steadily softer and the skies paler. In the same years the smoke above both cities grew thicker, and we have shown that the two changes kept step with each other. These painters have been praised for inventing a new way of seeing. To a large extent they were recording the air.
+P2 That a painter stands in smoke does not tell us why he paints it. The men who exhibited beside these artists, in the same rooms and the same years, breathed the same air and painted every chimney as sharp as a knife. What the smoke offered to all, a few took up.
+Q Based on the texts, how would the author of Text 2 most likely respond to the last sentence of Text 1?
++ By objecting that the air cannot by itself explain a style that other painters in the same place did not adopt
+- By objecting that the air of London and Paris was in fact much clearer at that time than the authors of Text 1 suppose || Text 2 thừa nhận ai cũng "breathed the same air" và khói có thật.
+- By agreeing that the painters recorded what they saw and adding that their rivals would have done the same if they had lived in the city || Các họa sĩ kia sống cùng nơi, cùng năm, mà vẫn vẽ nét sắc.
+- By agreeing that the two changes kept step with each other but denying that there was any smoke in the paintings themselves || Text 2 nói "What the smoke offered... a few took up": khói có trong tranh.
+E Cùng không khí, nhiều họa sĩ vẫn vẽ sắc nét → không khí không đủ để giải thích phong cách; còn có sự LỰA CHỌN.
+K Text 2 không cãi số liệu của Text 1, mà cãi chữ "recording". Dùng nhóm đối chứng: cùng nguyên nhân mà kết quả khác.
+#CID H
+P The following text is from Charles Dickens's 1844 novel "Martin Chuzzlewit." Perhaps there never was a more moral man than Mr Pecksniff: especially in his conversation and correspondence. . . . He was a most exemplary man; fuller of virtuous precept than a copy book. Some people likened him to a direction-post, which is always telling the way to a place, and never goes there: but these were his enemies, the shadows cast by his brightness; that was all.
+Q Based on the text, what do Mr Pecksniff's critics say about him?
++ He tells others how to behave well but does not do so himself.
+- He gives people directions that lead them to the wrong place. || Cột chỉ đường chỉ ĐÚNG đường; điều bị chê là nó không tự đi tới đó.
+- He is so proud of his success that he has made many enemies. || Đoạn không nói ông thành công hay khoe khoang vì thành công.
+- He writes moral letters but is not able to speak as well as he writes. || Ông đạo đức cả trong "conversation and correspondence".
+E "always telling the way to a place, and never goes there": luôn chỉ cho người khác đường tốt mà mình không đi.
+#CID X
+P A tooth is finished in childhood and never rebuilt, whereas bone is taken down and replaced for as long as we live, so that the skeleton of an adult holds nothing much older than its last ten years or so. Both are made from what a person eats and drinks, and water carries the mark of the rocks through which it has run. Suppose that archaeologists in Britain open a grave more than four thousand years old, in which a man was buried with an unusual number of fine objects. His teeth bear the mark of water from the Alps. His bones do not.
+Q Based on the text, what can most reasonably be concluded about the man?
++ He grew up near the Alps and had left the region years before he died.
+- He was brought to Britain from the Alps after his death in order to be buried. || Nếu sống ở vùng Alps tới lúc chết thì XƯƠNG cũng phải mang dấu nước ở đó.
+- He lived in Britain all his life but ate food that had been carried from the Alps. || Răng ghi lại nước uống thời thơ ấu, và đoạn không nhắc tới thức ăn chở từ xa.
+- He was born in Britain and moved to the Alps when he had become an adult. || Ngược: dấu Alps nằm ở răng (tuổi nhỏ), không ở xương (những năm cuối).
+E Răng = tuổi thơ → Alps. Xương = khoảng mười năm cuối → không phải Alps. Vậy ông rời đi từ nhiều năm trước khi mất.
+K Gán đúng đồng hồ cho từng thứ: răng ghi lúc NHỎ, xương ghi lúc CUỐI đời. Đáp án sai đảo hai đồng hồ hoặc bỏ mất một.
+#COT X
+P On the shores of a bay stand hills thirty feet high that are made almost entirely of shells. Since people in the region ate shellfish for thousands of years, the hills have usually been described as heaps of kitchen waste that grew higher meal by meal. Archaeologist Ramona Ortiz claims that one of them was not the remains of meals at all but was built on purpose, as a monument.
+Q Which finding, if true, would most directly support Ortiz's claim about the hill?
++ Most of its shells are worn smooth and pierced by sea worms on the inside, as happens only when a shell has lain empty on the sea floor.
+- It contains several graves, which were dug into the top of the hill about a thousand years after the lowest layers of shells had been put in place. || Mộ đào về SAU cho thấy người ta dùng lại ngọn đồi, không cho thấy lúc đầu nó được xây để làm gì.
+- It stands at a place from which it can be seen by anyone who enters the bay by boat, and most of the other hills cannot be seen from there. || Dễ nhìn thấy thì hợp với đài kỷ niệm, nhưng một đống vỏ sau bữa ăn cũng có thể nằm ở chỗ ấy.
+- Its shells come from the same kinds of animals that are found in heaps of waste beside the houses of villages in the region. || Cùng loài với rác nhà bếp: nghiêng về cách giải thích cũ.
+E Vỏ mòn và thủng ở mặt TRONG → con vật đã chết từ lâu dưới biển, vỏ rỗng mới được nhặt về → không thể là đồ thừa bữa ăn.
+K Claim có hai nửa: KHÔNG phải rác bữa ăn + cố ý xây. Chỉ vỏ rỗng mang về mới bác được nửa đầu; các đáp án khác đều còn hợp với đống rác.
+#COT H
+P "The Garden of Love" is a 1794 poem by William Blake in which a speaker returns to a place where he used to play and finds that a church building now stands there. A student claims that the poem presents religious authority not merely as joyless but as something that actively holds the speaker's own pleasures captive.
+Q Which quotation from "The Garden of Love" most effectively illustrates the claim?
++ "And Priests in black gowns, were walking their rounds, / And binding with briars, my joys & desires"
+- "A Chapel was built in the midst, / Where I used to play on the green" || Nhà nguyện chiếm chỗ chơi cũ, nhưng chưa có gì bị trói giữ.
+- "And the gates of this Chapel were shut, / And 'Thou shalt not' writ over the door" || Cửa đóng và lời cấm: lạnh lẽo, nhưng chưa phải là giam giữ niềm vui của chính người nói.
+- "And I saw it was filled with graves, / And tomb-stones where flowers should be" || Cảnh u ám ("joyless"), đúng nửa mà claim nói là CHƯA đủ.
+E "actively holds... captive" ↔ "binding with briars"; "the speaker's own pleasures" ↔ "my joys & desires"; người làm: "Priests".
+#COQ X
+P Interpreters who translate a speech while it is being given usually work in pairs and change places every ten minutes. An official who wished to save money proposed to employ only one for each speech. He argued that the second interpreter must be there to catch the mistakes of the first, and that a good interpreter does not need to be watched. A study of errors shows that he had misunderstood what the second interpreter is for: ______
+T Errors per 100 Sentences
+R Minutes of the speech|One interpreter|Two taking turns
+R 1–10|4|4
+R 11–20|6|4
+R 21–30|11|5
+R 31–40|19|5
+Q Which choice most effectively uses data from the table to complete the argument?
++ in the first ten minutes a single interpreter made no more errors than a pair did, but by the last ten a single interpreter made 19, and a pair made 5.
+- in every part of the speech after the first ten minutes, a pair of interpreters made fewer errors than a single interpreter did. || Đúng, nhưng vẫn hợp với ý của quan chức (người thứ hai bắt lỗi); thiếu chi tiết mười phút đầu BẰNG nhau.
+- in the last ten minutes of the speech a pair of interpreters made 5 errors in every 100 sentences, one more than they had made in the first ten minutes. || Chỉ nói về làm đôi, không so với làm một mình.
+- in the last ten minutes a single interpreter made 19 errors in every 100 sentences, whereas a pair working in the same ten minutes made only 5. || Cho thấy đôi tốt hơn, nhưng không cho biết vì sao: vẫn có thể là nhờ bắt lỗi cho nhau. Đáp án á quân.
+E Nếu người thứ hai để BẮT LỖI thì ngay mười phút đầu đôi phải ít lỗi hơn. Nhưng 4 = 4. Chênh lệch chỉ xuất hiện khi mệt (19 so với 5) → người thứ hai để NGHỈ thay phiên.
+K Cần con số bác lý do của quan chức: hàng đầu tiên, nơi hai cột bằng nhau. Đáp án nào bỏ hàng ấy thì chưa bác được.
+#INF H
+P A picture that was printed from a block of wood could be printed again a hundred years later from the same block. Beetles like such blocks too. Each beetle leaves a round hole where it comes out, and the hole appears in every later print as a small white circle, because there is nothing there to carry the ink. Holes do not heal. Two prints were made from one block, and neither bears a date. The first shows nine white circles, and the second shows the same nine and fourteen others. It can be concluded that the second print ______
+Q Which choice most logically completes the text?
++ was made some time after the first one was.
+- was made from a better piece of wood. || Cả hai in từ CÙNG một khối gỗ.
+- was made by a less careful printer. || Vòng trắng là do lỗ mọt, không phải do tay nghề.
+- was made about fourteen years after the first. || Đoạn không nói mỗi năm có thêm bao nhiêu lỗ.
+E Lỗ chỉ tăng, không mất. Bản hai có đủ chín lỗ cũ cộng mười bốn lỗ mới → in sau.
+#INF X
+P For two centuries botanists have pressed plants, glued them to paper, and written down where each was found. When a team placed half a million of these records on a map in order to learn where rare plants grow, the map showed thin lines running across the country, with clusters at one end. The lines were roads. The clusters were towns that had a university. In the empty spaces between them almost nothing had been recorded, and it would be tempting to send those who wish to protect rare plants to the roads. Before doing so, however, one would have to rule out the possibility that ______
+Q Which choice most logically completes the text?
++ the map shows where botanists have gone to look rather than where rare plants grow.
+- the plants along the roads were brought there by botanists from the universities. || Đoạn nói về việc GHI CHÉP; không có gì gợi ý rằng họ mang cây tới trồng.
+- the roads were built after most of the plants on the map had been collected. || Các đường kẻ trùng với đường đi, nên người thu thập đã đi theo đường có sẵn.
+- the plants in the empty spaces are of kinds that botanists have already recorded elsewhere. || Dù vậy thì vẫn chưa giải thích vì sao bản đồ có hình con đường.
+E Bản ghi theo đường và quanh trường đại học → có thể chỉ phản ánh chỗ người ta ĐI tìm, không phải chỗ cây mọc.
+K Mẫu bị lệch vì cách thu thập. "almost nothing had been RECORDED" khác với "almost nothing grows".
+#BOU H
+P In the time when books were set by hand, a printer kept his metal letters in two wooden cases, one above the other. Capitals, which were needed less often, lay in the one that was harder to ______ small letters lay in the one below. The cases are gone, but anyone who types a password is still told to use upper and lower case.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ reach; the
+- reach the || Hai câu đủ dính nhau, và "reach the small letters" đọc sai nghĩa.
+- reach, the || Dấu phẩy không nối được hai câu đủ.
+- reach; while the || Sau dấu chấm phẩy, mệnh đề phụ "while the small letters lay..." không đứng thành câu đủ.
+E "Capitals... lay in the one that was harder to reach" và "the small letters lay in the one below" là hai câu đủ → dấu chấm phẩy.
+#BOU H
+P The Moche people, who lived on the dry coast of northern Peru from about the year 100 to the year 800, made clay vessels in the form of human heads. So exact are the faces that scholars have recognized one man at three different ages on more than forty ______ a boy of ten, a young man, and a ruler of about thirty. He has a scar on his lip.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ vessels:
+- vessels; || Sau dấu chấm phẩy phải là câu đủ, mà phần sau chỉ là ba danh từ.
+- vessels. || "A boy of ten, a young man, and a ruler..." đứng riêng là mảnh câu, không có động từ.
+- vessels || Thiếu dấu thì "forty vessels a boy of ten" dính liền, không mở được danh sách.
+E Câu trước đủ; phần sau liệt kê ba hình ảnh của người ấy → dấu hai chấm.
+#BOU X
+P In the nineteenth century most hats were made of felt, and the fur for the felt was first brushed with a solution of mercury, which made the hairs stick together. What caused the hatters of Danbury, Connecticut, to shake so badly that some could no longer sign their ______ the mercury in the steam that rose as the felt was shaped. Doctors had described the illness by 1860. The use of mercury in the trade went on until 1941.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ names was
+- names, was || Không đặt dấu phẩy giữa chủ ngữ (cả mệnh đề "What caused... their names") và động từ "was".
+- names; was || Trước dấu chấm phẩy chưa có câu đủ.
+- names. Was || Phần trước thành mảnh câu không có động từ chính, và phần sau thành câu hỏi thiếu dấu hỏi.
+E Chủ ngữ là cả mệnh đề "What caused the hatters... to shake so badly that some could no longer sign their names"; động từ "was" theo ngay sau.
+K Thử thay cả mệnh đề bằng "This": "This was the mercury in the steam...". Không ai viết "This, was".
+#BOU X
+P A carpenter's saw can be made to sing. The player sits with the handle between the knees, bends the blade into the shape of an S, and draws a bow across its smooth edge; the only part that sounds is the flat place in the middle of the curve. To change the note is to move that ______ to keep the note steady is another matter, and most players hide the difficulty by letting the knee tremble a little.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ place;
+- place, || Dấu phẩy không nối được hai câu đủ.
+- place || Không có dấu, người đọc hiểu nhầm "that place to keep the note steady" là một cụm.
+- place: and || Không đặt dấu hai chấm ngay trước "and" nối hai câu.
+E "To change the note is to move that place" là câu đủ. "to keep the note steady is another matter" cũng là câu đủ, chủ ngữ là cụm "to keep..." → dấu chấm phẩy.
+K Cả hai câu có chủ ngữ là cụm "to + động từ". Tìm hai chữ "is" làm động từ chính thì thấy ngay hai câu.
+#FSS H
+P Castanets are small wooden shells, joined in pairs by a cord, that dancers strike with their fingers. A dancer uses two pairs, which never sound quite the same. The pair with the higher voice, which Spanish dancers call the female, ______ in the hand that plays the quick notes, while the lower pair marks the beat.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ is held
+- are held || Chủ ngữ là "The pair", số ít như "marks" của "the lower pair"; "dancers" nằm trong mệnh đề chen.
+- holding || V-ing một mình không làm động từ chính.
+- holds || Cặp castanet không tự cầm; nó ĐƯỢC cầm.
+E Bỏ mệnh đề chen "which Spanish dancers call the female": "The pair with the higher voice IS HELD in the hand...".
+#FSS X
+P The glaziers of medieval Europe guarded their trade with care. One town's rules, which survive in a copy of 1482, required that every master ______ a finished window to the judges of the guild, that the lead be his own work, and that no glass be bought from a stranger until the other masters had been offered it.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ show
+- shows || Sau "required that" dùng động từ nguyên mẫu (giả định thức), như "be" ở hai vế sau.
+- showed || Giả định thức không đổi theo thì quá khứ, dù "required" ở quá khứ.
+- had shown || Quá khứ hoàn thành không dùng cho điều được yêu cầu phải làm.
+E "required that every master SHOW..., that the lead BE..., and that no glass BE...": ba vế song song, đều nguyên mẫu.
+K Hai chữ "be" ở cuối câu là manh mối: cả danh sách ở giả định thức.
+#FSS H
+P On a wall in the Bronze Age town of Akrotiri, which was buried by a volcano about 3,600 years ago, blue monkeys climb over red rocks. There were no monkeys in Greece. Studying the shape of the tails and the way in which the animals carry them, ______ that the painter was looking at, or had been told about, langurs from India.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ a group of zoologists concluded
+- it was concluded by a group of zoologists || Cụm "Studying..." không có người làm đứng ngay sau: "it" không nghiên cứu được.
+- the conclusion of a group of zoologists was || Kết luận không tự nghiên cứu hình dáng cái đuôi.
+- the monkeys led a group of zoologists to conclude || Câu thành ra lũ khỉ nghiên cứu cái đuôi.
+E "Studying the shape of the tails" → người nghiên cứu phải là chủ ngữ ngay sau dấu phẩy: "a group of zoologists".
+#TRA H
+P Flocks of bright green parakeets now live in the parks of London, far from their home in Africa and India. People enjoy explaining how they got there. Some say that they flew away from a film studio in 1951, and others that a guitarist let a pair of them go in the 1960s. Researchers have gone through old newspapers and mapped every report of a loose parakeet. ______ the birds had been escaping from cages, a few at a time and all over the country, since the 1860s.
+Q Which choice completes the text with the most logical transition?
++ As it turns out,
+- All the same, || Câu sau không nhượng bộ câu trước; nó nêu điều việc tra cứu tìm ra.
+- In that case, || Không có giả thiết nào ở trước để rút ra hệ quả.
+- At that time, || Câu trước nói việc tra báo ngày nay, không nêu một thời điểm trong quá khứ.
+E Chuyện kể → tra cứu → sự thật hóa ra khác: "As it turns out".
+#TRA X
+P Babies cannot shiver. A newborn child who is cold must make heat in some other way, and it does so with a special kind of fat that lies between the shoulders and burns itself to warm the blood. Doctors long believed that this fat disappears as we grow up. Scans made to look for cancer kept showing bright spots in the necks of healthy adults, and the spots were brighter in winter. They were written off for years as tense muscles. ______ a number of patients were scanned again in a warm room, and the spots were gone. Muscles do not behave like that. Fat of this kind does.
+Q Which choice completes the text with the most logical transition?
++ Eventually,
+- Consequently, || Người ta đã yên tâm coi đó là cơ, nên việc chụp lại không phải HỆ QUẢ của lời giải thích ấy.
+- Specifically, || Câu sau không nói rõ hơn về "tense muscles"; nó kể một bước mới làm đổ ý đó.
+- Conversely, || "Conversely" cần hai mệnh đề đảo ngược nhau, mà ở đây là hai bước trong một câu chuyện.
+E "for years" bỏ qua → rồi CUỐI CÙNG có người chụp lại trong phòng ấm: "Eventually".
+K Cả bốn từ đều đứng được về ngữ pháp. Chữ "for years" ngay trước báo một quãng thời gian dài kết thúc.
+#TRA H
+P A cymbal is made from a bronze that contains so much tin that it ought to break like glass when it is struck. Ordinary bronze with that much tin does. In 1623 a metalworker in Istanbul, Avedis Zildjian, was given his freedom by the sultan for cymbals that could be hit hard and would sing. ______ his family has kept the method secret: it is still passed on only to a few of his descendants.
+Q Which choice completes the text with the most logical transition?
++ Ever since,
+- Until then, || Việc giữ bí mật diễn ra SAU năm 1623 và còn kéo dài tới nay, không phải trước đó.
+- By contrast, || Không có hai bên nào trái nhau ở đây.
+- For instance, || Giữ bí mật không phải ví dụ cho việc được trả tự do.
+E "In 1623..." + "has kept... still passed on" → từ đó tới nay: "Ever since".
+#SYN H
+N The cornea is the clear front part of the eye.
+N It is one of the few parts of the body without blood vessels, which would block light.
+N Other parts of the body receive oxygen from the blood.
+N The cornea takes most of its oxygen directly from the air.
+N The first contact lenses were made of glass and could be worn for only a few hours.
+N Modern contact lenses are made of materials through which oxygen can pass.
+Q The student wants to explain why it matters that oxygen can pass through a contact lens. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because it has no blood vessels, the cornea must take most of its oxygen from the air, and a contact lens lies between the two.
+- The first contact lenses, which were made of glass, could be worn for only a few hours, whereas modern ones are made of other materials. || Kể lịch sử kính, không nói vì sao mắt cần oxy đi qua.
+- The cornea, which is the clear front part of the eye, has no blood vessels, because blood vessels would block the light that enters. || Giải thích vì sao không có mạch máu, chưa nối tới oxy hay kính.
+- Oxygen can pass through the materials of which modern contact lenses are made, but it could not pass through glass. || Nhắc lại đặc điểm của kính, không nói vì sao điều đó quan trọng.
+E "why it matters" → nguyên nhân: giác mạc không có máu nuôi, phải lấy oxy từ KHÔNG KHÍ, mà kính nằm chắn ở giữa.
+#SYN X
+N Melatonin is a substance that the brain releases when it is dark.
+N It is often called "the sleep hormone."
+N In people, its level rises in the evening, about two hours before they usually fall asleep.
+N In mice and owls, its level also rises when it is dark.
+N Mice and owls are active at night and sleep during the day.
+N Light in the evening delays the release of melatonin.
+Q The student wants to use a comparison to show that the name "the sleep hormone" is misleading. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Melatonin rises after dark both in people, who are then about to sleep, and in mice and owls, which are then about to become active, so what it signals is night rather than sleep.
+- Melatonin, which is often called "the sleep hormone," rises in the evening about two hours before people usually fall asleep, but light at that time of day can delay its release. || Chỉ nói về người; không có so sánh, và nghe còn hợp với cái tên.
+- Unlike people, who are active during the day, mice and owls are active at night, and they sleep during the hours in which the brains of people release hardly any melatonin at all. || Có so sánh về giờ ngủ, nhưng không nói melatonin của chuột và cú tăng lúc nào, nên chưa bác được cái tên. Đáp án á quân.
+- Since the brain releases melatonin when it is dark in mice and owls as well as in people, it is likely that melatonin helps all of these animals to fall asleep soon after night has come. || Trái với ghi chú: chuột và cú THỨC vào ban đêm.
+E Cùng tăng khi trời tối, mà một bên sắp ngủ, một bên sắp thức → nó báo ĐÊM, không báo giấc ngủ.
+K Phép so sánh phải dùng cùng một thước đo: melatonin tăng lúc tối ở cả hai bên, còn việc ngủ thì trái nhau.

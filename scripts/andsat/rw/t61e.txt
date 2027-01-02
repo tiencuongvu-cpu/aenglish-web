@@ -1,0 +1,227 @@
+#WIC E
+P On a very cold day, mittens keep the hands warmer than gloves do. In a glove, each finger sits alone in its own thin tube and quickly loses its heat to the air. In a mitten, four fingers lie together in one space, where they ______ the heat that each of them gives off.
++ share
+- hide || Hơi ấm không phải thứ để giấu; đoạn giải thích vì sao tay ấm hơn.
+- waste || Nếu phí hơi ấm thì tay phải lạnh hơn, trái với câu đầu.
+- forget || Ngón tay không quên được hơi ấm; từ này không hợp nghĩa.
+E Bốn ngón nằm chung một chỗ → cùng CHIA SẺ (share) hơi ấm nên tay ấm hơn.
+#WIC E
+P When settlers reached the plains of Nebraska in the 1860s, they found grass in every direction and hardly a tree. Since wood was ______, many families cut thick strips of earth and grass out of the ground and piled them up like bricks. A house made in this way was dark inside, and sometimes snakes fell from the ceiling, but it cost almost nothing.
++ scarce
+- heavy || Gỗ nặng hay nhẹ không phải lý do; lý do là hầu như không có cây.
+- useful || Nếu chỉ vì gỗ hữu ích thì họ đã dùng gỗ, không phải cắt đất.
+- plain || Đoạn không nói gỗ trơn hay đẹp; chữ "plains" ở trên là đồng cỏ.
+E "hardly a tree" → gỗ KHAN HIẾM (scarce) nên phải xây nhà bằng đất và cỏ.
+#WIC M
+P A lighthouse cannot be built where the sea is deep and the bottom is soft sand. In such places ships with a great lamp on the mast used to do the work. A lightship had a crew, but it went nowhere. It was held by a heavy anchor in the same spot for months, through every storm, because sailors needed the light to be exactly where their maps said it was. A lightship, in short, was useful only as long as it remained ______.
++ stationary
+- crowded || Số người trên tàu không quyết định tàu có ích hay không.
+- invisible || Ngược lại: thủy thủ cần nhìn thấy ánh đèn của nó.
+- profitable || Đoạn không nói gì về tiền bạc hay lợi nhuận.
+E "went nowhere", "in the same spot", "exactly where their maps said" → có ích khi ĐỨNG YÊN (stationary).
+#WIC M
+P Scratching an insect bite feels good, and for a moment the itch is gone. The reason is that scratching causes a little pain, and the nerves that carry pain quiet the nerves that carry the itch. But the body answers pain by releasing a substance that wakes the itch nerves again, and they are now more active than before. The relief that scratching brings is therefore ______, and the person who scratches most will itch longest.
++ temporary
+- imaginary || Cảm giác dễ chịu là thật, vì dây thần kinh ngứa bị làm dịu thật; chỉ là không lâu.
+- predictable || Có thể đoán trước được, nhưng "therefore" dẫn từ việc ngứa quay lại, nên phải nói về độ dài.
+- complete || Ngứa quay lại mạnh hơn, nên không thể gọi là hết hẳn.
+E "for a moment the itch is gone" rồi ngứa trở lại → dễ chịu TẠM THỜI (temporary).
+#WIC M
+P Many birds come south on nearly the same day every year. Snowy owls do not. In one winter a town in Ohio may see none, and in the next there may be an owl on every second fence post. The owls raise many young in summers when there is plenty to eat in the Arctic, and then large numbers of them spread southward. Bird-watchers who hope to see one must accept that its visits are ______.
++ irregular
+- harmful || Không có chi tiết nào về việc cú gây hại.
+- brief || Đoạn nói về năm có năm không, không nói mỗi lần cú ở lại bao lâu.
+- seasonal || Chim khác cũng tới theo mùa; điểm riêng của cú tuyết là số lượng thay đổi từ năm này qua năm khác.
+E "none" ở mùa đông này, rất nhiều ở mùa sau → các lần tới THẤT THƯỜNG (irregular).
+#TSP M
+P The following text is from O. Henry's 1904 short story "The Cop and the Anthem." On his bench in Madison Square Soapy moved uneasily. When wild geese honk high of nights, and when women without sealskin coats grow kind to their husbands, and when Soapy moves uneasily on his bench in the park, you may know that winter is near at hand.
+Q Which choice best describes the overall structure of the text?
++ It mentions a small movement and then treats it, humorously, as one of the signs of a season.
+- It describes a season of the year and then explains why one man looks forward to its arrival. || Soapy "moved uneasily": không có gì cho thấy ông mong mùa đông.
+- It lists the sounds that can be heard in a park at night and then names the animals that make them. || Chỉ có tiếng ngỗng trời; đoạn không kể các âm thanh trong công viên.
+- It introduces a married couple and then shows how the cold weather has changed their feelings. || Câu về các bà vợ là một dấu hiệu đùa vui, không giới thiệu một cặp vợ chồng nào.
+E Câu 1: Soapy cựa mình. Câu 2: đặt cái cựa mình ấy ngang với ngỗng trời bay, như một dấu hiệu mùa đông sắp tới.
+#TSP M
+P In 1934, William Beebe and Otis Barton climbed into a steel ball less than five feet wide and were let down into the sea near Bermuda on a cable. Through windows three inches thick, Beebe watched the blue light fade to black and saw fish that carried lights of their own. He described them by telephone to a ship above. **No net had ever brought up animals like some of those he named.** A few scientists wondered whether Beebe had really seen them. More than half a mile down, there had been nobody else to look.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It gives a reason that some scientists were not sure whether to believe Beebe.
+- It shows that Beebe and Barton had carried the wrong kind of net on their dive into the sea. || Hai người không mang lưới; "net" là lưới của những chuyến đi biển khác.
+- It explains how the two men were able to see fish in water that no sunlight could reach. || Cá tự mang đèn; điều ấy nằm ở câu trước đó.
+- It gives evidence that the fish near Bermuda were rarer than they had been in earlier years. || Không có so sánh với những năm trước.
+E In đậm: chưa lưới nào bắt được con như thế. Ngay sau: vài nhà khoa học nghi ngờ → đây là lý do của sự nghi ngờ.
+#CTC M
+P1 The paper jacket of a book was meant to be thrown away. It kept the cover clean on the way from the shop, and that was all. Libraries that removed the jackets before putting books on the shelf were quite right. They had bought the book, and the jacket is no part of it.
+P2 On the jackets of old novels we find things that are printed nowhere else: a portrait of the author, a few words that the author wrote about the story, a picture that was chosen to tell readers what kind of book it was. Libraries threw away thousands of them. We can no longer learn how many of those books were first presented to the public.
+Q Based on the texts, how would the author of Text 2 most likely respond to the view of libraries in Text 1?
++ By arguing that the libraries destroyed information about the books that cannot be recovered
+- By pointing out that the libraries kept the jackets but failed to tell readers where they were || Text 2 nói thư viện "threw away thousands of them".
+- By agreeing that the jackets were useless, although some of them had beautiful pictures || Text 2 cho rằng bìa rời có thông tin không nơi nào khác có.
+- By claiming that the jackets protected the books much better than the covers themselves did || Không bài nào so bìa rời với bìa cứng về việc bảo vệ sách.
+E Text 1: bỏ bìa rời là đúng. Text 2: bìa có điều "printed nowhere else", nay không còn biết được → thông tin đã mất.
+#CID E
+P The following text is from W. W. Jacobs's 1902 short story "The Monkey's Paw." Without, the night was cold and wet, but in the small parlour of Laburnam Villa the blinds were drawn and the fire burned brightly. Father and son were at chess, the former, who possessed ideas about the game involving radical changes, putting his king into such sharp and unnecessary perils that it even provoked comment from the white-haired old lady knitting placidly by the fire.
+Q According to the text, what makes the old lady say something?
++ The risky way in which the father is playing chess
+- The noise that the rain and the wind are making outside the house || Đêm "cold and wet", nhưng đó không phải điều khiến bà lên tiếng.
+- The fire, which has nearly gone out while the two men are playing || Ngược lại: "the fire burned brightly".
+- The son's wish to change the rules of the game that they are playing || Người có "ideas about the game" là người cha, không phải con trai.
+E "putting his king into such sharp and unnecessary perils that it even provoked comment from the... old lady" → cách chơi liều của người cha.
+#CID M
+P People who walk on the beaches of northern Europe often pick up a light, dry ball that looks like a piece of sponge. It is a mass of empty egg cases that were made by a large sea snail, the whelk. A single ball may hold two thousand cases, and each case once held hundreds of eggs. Most of those eggs were never meant to hatch. The few young snails that came out first ate the others. Sailors had a use for the empty balls: they washed their hands with them.
+Q According to the text, what happened to most of the eggs in the cases?
++ They became food for a few young snails that had hatched before them.
+- They were washed out of their cases by the sea before they could hatch. || Các vỏ trống dạt vào bờ, nhưng trứng không bị sóng cuốn đi; chúng bị ăn.
+- They were gathered by sailors, who used them for washing their hands. || Thủy thủ dùng khối vỏ TRỐNG, không dùng trứng.
+- They hatched at the same time and left the cases to live in the open sea. || "The few young snails that came out first": chỉ một ít nở.
+E "The few young snails that came out first ate the others" → phần lớn trứng làm thức ăn cho những con nở trước.
+#COT M
+P Mockingbirds sing loudly in the daytime, and in spring some of them go on singing all night. People who are kept awake often blame the street lamps. Biologist Petra Oduya claims that light is not the main reason. Most of the birds that sing at night, she argues, are males that have not yet found a mate.
+Q Which finding, if true, would most directly support Oduya's claim?
++ Males on dark streets and on bright streets sang at night equally often, and nearly all of them stopped once they had a mate.
+- Males that lived beside street lamps began to sing earlier in the morning than males that lived in dark woods far from any town. || Cho thấy ánh đèn CÓ ảnh hưởng, và nói về buổi sáng, không phải ban đêm.
+- Males that sang through the night were able to copy the songs of more kinds of birds than other males could. || Nói về khả năng bắt chước, không nói vì sao hót đêm.
+- Males and females that had a nest together slept in the same tree, usually on a street that had at least one lamp. || Chỉ nói chỗ ngủ, không nói con nào hót đêm.
+E Claim có hai vế: không phải do ĐÈN + do CHƯA CÓ BẠN. Đường tối và sáng hót như nhau; có bạn thì thôi hót → đủ hai vế.
+#COT M
+P "The Stolen Child" is an 1886 poem by William Butler Yeats in which fairies persuade a child to leave home and come away with them. A student claims that the poem also lets the reader feel what the child will lose, by naming the small comforts of an ordinary home.
+Q Which quotation from "The Stolen Child" most effectively illustrates the claim?
++ "He'll hear no more the lowing / Of the calves on the warm hillside / Or the kettle on the hob / Sing peace into his breast"
+- "Come away, O human child! / To the waters and the wild / With a faery, hand in hand" || Đây là lời rủ đi, chưa nói tới điều đứa trẻ sẽ mất.
+- "Where dips the rocky highland / Of Sleuth Wood in the lake, / There lies a leafy island" || Tả nơi ở của tiên, không phải ngôi nhà.
+- "We seek for slumbering trout / And whispering in their ears / Give them unquiet dreams" || Trò nghịch của các nàng tiên, không liên quan tới tổ ấm.
+E "lose" ↔ "He'll hear no more"; "small comforts of an ordinary home" ↔ tiếng bê và ấm nước reo trên bếp.
+#COQ M
+P A bakery sold four kinds of bread and wrote down how many loaves of each were left over at the end of the day on Friday. The owner wanted to throw away less. She decided to bake fewer loaves of only one kind, and she chose the kind with the most loaves left over. She therefore baked fewer loaves of ______
+T Loaves Left Over on Friday
+G bar read
+R Bread | Loaves left over
+R White | 10
+R Rye | 35
+R Corn | 20
+R Oat | 25
+Q Which choice most effectively uses data from the graph to complete the statement?
++ rye bread, of which 35 loaves were left over, 10 more than of oat bread.
+- oat bread, of which 25 loaves were left over, more than of corn bread or white bread. || Số đúng, nhưng 25 chỉ đứng thứ hai, sau bánh mì đen (35).
+- white bread, of which only 10 loaves were left over at the end of the day. || Đây là loại thừa ÍT nhất.
+- corn bread, of which 20 loaves were left over, twice as many as of white bread. || Gấp đôi là đúng, nhưng 20 vẫn ít hơn 25 và 35.
+E "the most loaves left over" → cột cao nhất: Rye, 35; hơn Oat (25) đúng 10.
+#INF M
+P Skunk cabbage blooms so early that its flowers often have to come up through snow. The plant makes heat, and the snow melts in a ring around it. Inside the cup that holds the flowers, the air may be twenty degrees warmer than the air outside. Few insects are flying at that time of year, and those that are out soon grow too cold to move. An insect that crawls into the cup can warm itself, and it leaves with pollen on its body. The heat, then, probably helps the plant ______
+Q Which choice most logically completes the text?
++ by drawing in insects that carry its pollen to other flowers.
+- by keeping insects away until the snow around it has melted. || Ngược lại: hơi ấm là lý do côn trùng bò vào.
+- by making it bloom at the same time as most of the other plants. || Cây nở sớm hơn các cây khác rất nhiều.
+- by drying the pollen so that the cold wind can carry it farther away. || Phấn bám vào côn trùng; đoạn không nói tới gió.
+E Ít côn trùng, trời lạnh → cốc hoa ấm thu hút chúng vào → chúng mang phấn đi: hơi ấm giúp cây thụ phấn.
+#INF M
+P People were given a plain storage box. Half of them received it finished, and the other half received the parts and put it together themselves. All of the boxes were alike when they were done. Each person was then asked how much he or she would pay to keep the box. Those who had built their own offered much more. Since the boxes were the same, the higher offers most likely came from ______
+Q Which choice most logically completes the text?
++ the value that people give to something because they have worked on it.
+- the better quality of the boxes that people put together at home by themselves. || Đoạn nói các hộp "were alike", nên chất lượng không khác.
+- the higher price that the finished boxes would have had in an ordinary shop. || Đoạn không nhắc tới giá ở cửa hàng.
+- the need for a storage box among those who had received only the parts. || Hai nhóm được chia ngẫu nhiên theo nửa; không có gì cho thấy nhóm này cần hộp hơn.
+E Hộp giống nhau, khác nhau duy nhất ở việc TỰ LẮP → giá cao hơn đến từ công sức đã bỏ ra.
+#BOU E
+P Coots are black water birds that often fight over small areas of a pond. Each bird leans back in the water and kicks at the other with its large ______ the loser swims away, the winner shakes its feathers and returns to its nest.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ feet. When
+- feet when || Không có dấu thì "when the loser swims away" bị hiểu là thuộc câu trước, và "the winner shakes" bị dính theo sau dấu phẩy.
+- feet, when || Dấu phẩy không ngăn được hai câu đủ: "Each bird leans..." và "the winner shakes...".
+- feet and when, || Dấu phẩy sau "when" cắt liên từ khỏi mệnh đề của nó.
+E Câu 1 hết ở "feet". Câu 2: "When the loser swims away, the winner shakes..." → dấu chấm.
+#BOU M
+P A hedge maze is a garden of tall green walls in which visitors try to find their way to the center. Many people believe that one should simply keep a hand on the wall and never lift it. This works in some ______ it fails whenever the center is surrounded by a hedge that is not connected to the outer one.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ mazes;
+- mazes, || Dấu phẩy không nối được hai câu đủ.
+- mazes || Thiếu dấu thì hai câu dính vào nhau.
+- mazes, but, || Dấu phẩy sau "but" tách liên từ khỏi chủ ngữ "it" của câu sau.
+E "This works in some mazes" và "it fails whenever..." là hai câu đủ, ý trái nhau → dấu chấm phẩy.
+#BOU M
+P A catamaran is a boat with two narrow bodies that are joined by a deck. The English word comes from Tamil, a language of southern India, in which it means "tied wood." Sailors on that coast used to tie three logs together and ride them through the ______ they trusted these simple rafts more than any boat with sides.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ waves, and
+- waves, || Hai câu đủ chỉ nối bằng dấu phẩy là sai.
+- waves and, || Dấu phẩy phải đứng trước "and", không đứng sau.
+- waves || Thiếu cả dấu lẫn liên từ giữa hai câu đủ.
+E "Sailors... used to tie... and ride" + "they trusted" là hai câu đủ → dấu phẩy + and.
+#BOU M
+P The word "pajamas" has traveled a long way. It comes from two Persian words that mean "leg" and "clothing," and in India it was the name of loose trousers that were worn by day. British travelers of the nineteenth century, who found the trousers ______ them home and wore them to bed.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ comfortable, took
+- comfortable took || Mệnh đề chen mở bằng dấu phẩy trước "who" nên phải đóng bằng dấu phẩy.
+- comfortable. Took || "Took them home" không có chủ ngữ, không đứng thành câu được.
+- comfortable; took || Sau dấu chấm phẩy phải là câu đủ.
+E "British travelers..., who found the trousers comfortable, took them home": dấu phẩy thứ hai đóng mệnh đề chen.
+#FSS E
+P A skua is a strong brown seabird that would rather steal a fish than catch one. It chases other birds through the air until they let go of what they are carrying, and then it dives and ______ the fish before it reaches the water.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ seizes
+- seize || Chủ ngữ là "it", số ít; động từ cần đuôi "-s" như "dives".
+- seizing || Cần song song với "dives", không phải V-ing.
+- seized || Cả đoạn ở hiện tại đơn.
+E "it dives and SEIZES": hai động từ song song, cùng chủ ngữ số ít.
+#FSS M
+P The first machines that recorded sound cut it into a cylinder covered with wax, and every copy had to be recorded separately. A singer who wanted to sell a hundred copies might have to sing the same song a hundred times. In 1887, Emile Berliner showed that sound could be recorded on a flat disc. A disc, unlike a cylinder, ______ quickly and cheaply from a mold.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ could be copied
+- could copy || Đĩa không tự sao chép; nó ĐƯỢC sao chép.
+- copying || Chỉ có V-ing thì câu không có động từ chính.
+- having been copied || Đây là cụm phân từ, không làm động từ chính.
+E Chủ ngữ "A disc" chịu tác động → thể bị động, quá khứ: "could be copied".
+#FSS M
+P Moorhens often raise two families in one summer. The chicks of the first family do not leave when the second one hatches. They stay near the nest and bring food to the new chicks. In ponds where food is hard to find, these young helpers ______ more than half of all the meals that the chicks receive.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ provide
+- provides || Chủ ngữ "these young helpers" là số nhiều; "food" ở trước chỉ là từ gây nhiễu.
+- has provided || "has" là số ít, không hợp với "helpers".
+- providing || V-ing đứng một mình không làm động từ chính.
+E Chủ ngữ: "these young helpers" (số nhiều) → "provide".
+#TRA M
+P Wet wind from the Pacific Ocean blows against the mountains of Washington State. As the air is pushed up the western side, it cools, and its water falls as rain. Some towns there receive a hundred inches a year. ______ by the time the same air comes down the eastern side, it has hardly any water left to drop, and farmers there must bring water to their fields through pipes.
+Q Which choice completes the text with the most logical transition?
++ By contrast,
+- Similarly, || Hai sườn núi khác hẳn nhau: một bên mưa nhiều, một bên khô.
+- In other words, || Câu sau nói về sườn bên kia, không nhắc lại ý trước.
+- For example, || Sườn đông khô không phải ví dụ cho việc mưa nhiều.
+E Sườn tây: mưa rất nhiều. Sườn đông: gần như không có → đối lập: "By contrast".
+#TRA M
+P Tongue twisters are more than a game. When people say "she sells seashells," the parts of the brain that move the lips and the tongue receive orders that are almost the same but not quite, and the orders get in each other's way. ______ speakers make mistakes of a regular kind, such as putting the "sh" of one word at the beginning of the next. Researchers use these mistakes to study how speech is planned.
+Q Which choice completes the text with the most logical transition?
++ As a result,
+- On the other hand, || Lỗi nói không trái với việc các lệnh cản nhau; nó sinh ra từ đó.
+- Before that, || Lỗi xảy ra sau khi các lệnh lẫn vào nhau, không phải trước.
+- In the same way, || Câu sau không đưa ra một trường hợp tương tự.
+E Các lệnh cản nhau (nguyên nhân) → người nói mắc lỗi đều đặn (kết quả): "As a result".
+#TRA M
+P In 1893, Lawrence Hargrave of Australia built a kite in the shape of two open boxes joined by sticks. It was so steady and strong that four of them lifted him sixteen feet into the air. As a flying machine it had one serious fault, which was that nobody could steer it. ______ it was the best thing that anyone had for carrying instruments high above the ground, and weather offices went on using box kites for more than thirty years.
+Q Which choice completes the text with the most logical transition?
++ Even so,
+- Accordingly, || Không lái được không phải lý do để tiếp tục dùng nó.
+- Likewise, || Câu sau không nêu thêm một khuyết điểm giống vậy.
+- To begin with, || Đây không phải ý đầu tiên trong một danh sách.
+E Không lái được (khuyết điểm) NHƯNG vẫn được dùng hơn ba mươi năm → nhượng bộ: "Even so".
+#SYN M
+N Zebra finches are small birds from Australia, and only the males sing.
+N A young male learns his song by listening to an adult, usually his father.
+N He must hear it during his first three months.
+N Males that heard no adult song in those months sang strange songs all their lives.
+N Hearing normal songs later did not help these males.
+Q The student wants to emphasize that a young zebra finch has only a limited time in which to learn his song. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Male zebra finches that hear no adult song in their first three months sing strangely all their lives, even if they hear normal songs later.
+- Among zebra finches, which are small birds that come from Australia, only the males sing, and a young male usually learns his song from his father. || Nói học từ ai, không nói tới giới hạn thời gian.
+- A young male zebra finch learns to sing by listening to the song of an adult during the first months of his life. || Có nhắc mấy tháng đầu, nhưng không cho thấy qua lúc đó thì không học được nữa.
+- Some male zebra finches sing songs that sound strange and do not resemble the songs of other males. || Chỉ nêu hiện tượng, bỏ mất nguyên nhân là lỡ thời gian học.
+E "only a limited time" → phải có cả mốc ba tháng đầu lẫn việc nghe MUỘN thì không còn ích gì.
+#SYN M
+N The height of the tide changes through the month.
+N Twice a month the sun and the moon pull on the sea along the same line, and high tides are higher than usual.
+N These are called spring tides.
+N The name has nothing to do with the season of spring.
+N It comes from an old meaning of the verb "spring," which is "to rise or leap up."
+Q The student wants to correct a mistake that readers might make about the term "spring tide." Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Spring tides are named not for the season, since they come twice every month, but for an old meaning of "spring," which is "to rise or leap up."
+- The height of the tide changes through the month, and the tides that are higher than usual, which come twice in that time, are called spring tides. || Có giải thích thuật ngữ nhưng không nhắc tới chỗ dễ hiểu lầm là mùa xuân.
+- Spring tides happen when the sun and the moon pull on the sea along the same line. || Nói nguyên nhân của thủy triều, không nói về cái tên.
+- The verb "spring" has an old meaning, "to rise or leap up," that is not often used today. || Nói về động từ mà không nối với tên của thủy triều hay với mùa xuân.
+E Lỗi dễ mắc: tưởng "spring" là mùa xuân. Đáp án phải phủ nhận điều đó và đưa ra nghĩa đúng.

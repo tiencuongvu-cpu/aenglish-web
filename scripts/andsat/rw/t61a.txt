@@ -1,0 +1,226 @@
+#WIC E
+P The jacana is a small bird that lives on ponds in hot countries. Its toes are so long that they look as if they belong to a much larger animal. When the bird steps on a floating lily leaf, its toes cover a wide part of the leaf, and no single spot has to carry much weight. In this way the jacana can ______ across a pond without getting wet.
++ walk
+- call || Ngón chân dài không giúp chim kêu to hơn; đoạn nói về việc bước trên lá.
+- look || Đứng bên bờ cũng nhìn sang được; ngón chân dài không dùng để nhìn.
+- swim || Chim đi trên lá nên không ướt, còn bơi thì phải xuống nước.
+E Ngón chân dài chia đều sức nặng trên lá → chim bước trên lá nổi để ĐI (walk) qua ao mà không ướt.
+#WIC E
+P Farmers in the hills of northern England built thousands of miles of stone walls without using any cement. The skill lies in choosing the stones. A builder picks up one stone, turns it over in the hand, and looks for a space that has the same shape. Because each stone is held in place only by the stones around it, a piece that does not ______ well can weaken the whole wall.
++ fit
+- shine || Đá sáng hay tối không ảnh hưởng tới việc bức tường có vững hay không.
+- sell || Đoạn nói về cách xếp đá, không nói tới việc bán đá.
+- burn || Không có chi tiết nào về lửa; tường yếu là vì đá xếp không khít.
+E Người thợ tìm chỗ trống "that has the same shape" → viên đá phải VỪA (fit) thì tường mới chắc.
+#WIC M
+P The whirligig beetle swims on top of the water, half in and half out. Danger can come from a bird above it or from a fish below it, and a beetle with ordinary eyes would have to keep turning its head. The whirligig does not need to. Each of its eyes is divided into two parts, one that looks up into the air and one that looks down into the water, so the beetle can watch both places ______.
++ at once
+- by turns || "By turns" là lần lượt; mắt chia đôi chính là để khỏi phải nhìn lần lượt.
+- from afar || Đoạn nói về nhìn hai phía, không nói về khoảng cách gần hay xa.
+- in secret || Không có chi tiết nào cho thấy con bọ phải giấu việc nó đang nhìn.
+E Mỗi mắt có phần nhìn lên và phần nhìn xuống, không cần quay đầu → xem được hai nơi CÙNG LÚC (at once).
+#WIC M
+P Students who read a chapter four times usually feel sure that they know it. Students who read it once and then try three times to write down what they remember feel much less sure, because they notice every gap. A week later, however, it is the second group that remembers more. The easy feeling that comes from reading a page again is therefore a ______ sign of how much has been learned.
++ misleading
+- welcome || Cảm giác ấy có thể dễ chịu, nhưng câu này kết luận về việc nó báo ĐÚNG hay sai.
+- necessary || Nhóm nhớ nhiều hơn không có cảm giác ấy, nên nó không hề cần thiết.
+- familiar || Nhiều người có cảm giác ấy, nhưng "therefore" dẫn tới điều rút ra từ kết quả, không phải độ quen.
+E Nhóm thấy chắc chắn lại nhớ ÍT hơn → cảm giác dễ dàng là dấu hiệu ĐÁNH LỪA (misleading).
+#WIC H
+P Sociable weavers build one enormous nest of dry grass in which a hundred pairs may live, each in a room of its own. The roof that covers them all belongs to no pair in particular, and a bird that left it to the others would lose nothing for a season or two. Some birds do leave it. Their neighbors chase them away, and when they are allowed back, they are found carrying straw to the roof. Work on the roof, it seems, is not ______.
++ optional
+- exhausting || Đoạn không so sức lực bỏ ra; điều được kể là chim lười thì bị đuổi.
+- shared || Nhiều chim cùng làm mái, nên nói việc ấy "không được chia sẻ" là trái với đoạn.
+- rewarded || Đoạn kể về phạt con không làm, không đủ để nói con làm thì không được gì.
+E Chim bỏ mặc mái chung bị hàng xóm đuổi, khi về thì phải làm → việc ấy không phải TÙY Ý (optional).
+#TSP M
+P The following text is from Mark Twain's 1881 novel "The Prince and the Pauper." In the ancient city of London, on a certain autumn day in the second quarter of the sixteenth century, a boy was born to a poor family of the name of Canty, who did not want him. On the same day another English child was born to a rich family of the name of Tudor, who did want him. All England wanted him too.
+Q Which choice best states the main purpose of the text?
++ To set side by side two births that were met in very different ways
+- To explain why a poor family decided to leave the city of London for good || Gia đình Canty nghèo và không mong đứa bé, nhưng không có chuyện rời London.
+- To show that rich and poor families in England felt the same about children || Ngược lại: một nhà "did not want him", một nhà "did want him".
+- To describe the friendship between two boys who were born on the same day || Hai đứa trẻ mới sinh, chưa hề gặp nhau.
+E "did not want him" và "did want him" đặt cạnh nhau, cùng một ngày → đối chiếu hai lần chào đời.
+#TSP M
+P Anna Atkins studied the plants of the sea, and she was not satisfied with drawings of them. A seaweed can have branches finer than hair, and no artist could copy them all. In 1843 she began to lay the plants themselves on paper that had been treated with iron salts and to leave them in the sun. **The paper turned deep blue, except where a plant had covered it.** What remained was a white shape, exact to the last thread. She filled a book with hundreds of these pictures, and it is often called the first book of photographs.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It describes the change that allowed the plants to leave an accurate picture of themselves.
+- It explains why Atkins preferred to study plants that were blue rather than those of other colors. || Màu xanh là màu của giấy sau khi phơi nắng, không phải màu của cây.
+- It points out a fault in the paper that Atkins had to correct before she could make her book. || Giấy đổi màu chính là điều bà cần, không phải lỗi.
+- It gives an example of a seaweed whose branches were too fine for any artist to draw by hand. || Ý ấy nằm ở câu trước; câu in đậm nói về giấy, không nói về loài rong nào.
+E Trước: đặt cây lên giấy, phơi nắng. In đậm: giấy xanh đi, trừ chỗ cây che. Sau: còn lại hình trắng chính xác từng sợi.
+#CTC M
+P1 Small animals called voles mark their paths through the grass with urine. To us the marks are invisible, but they reflect ultraviolet light. In one experiment, kestrels spent more time above ground with fresh marks when ultraviolet light was shining on it. A hunting kestrel, then, may simply read from the air where the voles are.
+P2 We measured the light that reaches the back of a kestrel's eye. The front of the eye stops nearly all of the ultraviolet light before it gets there. We also measured vole urine on grass. It hardly stood out from the grass around it, even in light that was rich in ultraviolet.
+Q Based on the texts, what would the author of Text 2 most likely say about the explanation in the last sentence of Text 1?
++ It is doubtful, because a kestrel's eyes probably could not pick out the marks.
+- It is correct, because vole urine reflects far more ultraviolet light than grass does. || Text 2 đo được nước tiểu "hardly stood out from the grass".
+- It is doubtful, because voles do not really mark the paths that they use in the grass. || Text 2 không phủ nhận việc chuột đánh dấu đường; họ còn đo chính các dấu ấy.
+- It is incomplete, because kestrels also find voles by listening for them in the grass. || Không bài nào nói tới thính giác của chim.
+E Text 1: chim đọc dấu nhờ tia cực tím. Text 2: mắt chim chặn gần hết tia ấy, và dấu cũng không nổi bật → lời giải thích đáng ngờ.
+#CID M
+P The following text is from Oscar Wilde's 1888 story "The Selfish Giant." Every afternoon, as they were coming from school, the children used to go and play in the Giant's garden. It was a large lovely garden, with soft green grass. Here and there over the grass stood beautiful flowers like stars, and there were twelve peach-trees that in the spring-time broke out into delicate blossoms of pink and pearl, and in the autumn bore rich fruit. The birds sat on the trees and sang so sweetly that the children used to stop their games in order to listen to them.
+Q According to the text, why did the children sometimes stop playing?
++ They wanted to hear the birds in the peach trees.
+- They wanted to pick the fruit that was growing on the trees. || Cây có quả vào mùa thu, nhưng đoạn không nói bọn trẻ ngừng chơi để hái.
+- They were afraid that the Giant would find them in his garden. || Đoạn không cho thấy bọn trẻ sợ hãi.
+- They had to leave the garden in time for their lessons at school. || Chúng tới vườn SAU giờ học, trên đường từ trường về.
+E "sang so sweetly that the children used to stop their games in order to listen to them" → ngừng chơi để nghe chim hót.
+#CID M
+P A dust devil is a thin column of spinning air that lifts dust from hot, dry ground. There are dust devils on Mars too, some of them as tall as mountains, and in 2005 they did scientists a favor. The rover Spirit made its electricity from sunlight, and month after month the red dust that settled on its panels had left it with less power. One morning the panels were suddenly almost clean. Cameras later showed dust devils crossing the plain where the rover stood. A machine that had been expected to last ninety days went on working for six years.
+Q According to the text, how did dust devils most likely help the rover Spirit?
++ By removing dust that had been keeping sunlight from its panels
+- By turning its panels so that they faced the sun for more hours of the day || Gió thổi sạch bụi, không xoay tấm pin.
+- By covering it with a layer of dust that kept it warm at night || Bụi là thứ gây hại: nó làm rover mất dần điện.
+- By spinning small wheels that made electricity when there was no sunlight || Rover làm ra điện từ ánh nắng, không phải từ gió.
+E Bụi phủ làm pin yếu dần → một sáng pin bỗng sạch → về sau thấy lốc bụi đi qua. Lốc bụi đã THỔI SẠCH bụi.
+#COT M
+P Treehoppers are small insects that feed on the stems of plants. A mother often sits on the same stem as her young, and when a wasp comes near them, she hurries over and kicks it away. The young shake their bodies when a wasp lands, and the shaking travels along the stem. Entomologist Carla Mendes claims that it is this shaking, and not the sight or the smell of the wasp, that calls the mother.
+Q Which finding, if true, would most directly support Mendes's claim?
++ When a machine shook the stem in the same way, mothers hurried to their young although there was no wasp on the plant.
+- When a wasp landed near the young on a stem, mothers that were sitting close by reached them sooner than mothers that were farther off. || Ở gần thì tới nhanh hơn, dù mẹ nhận ra bằng rung, mắt hay mũi.
+- When a large wasp landed on a stem, the young shook their bodies more strongly than they did when a smaller wasp landed there. || Chỉ nói con non rung mạnh hay nhẹ, không nói mẹ có tới hay không và vì sao.
+- When mothers were taken away from the stem, wasps carried off many more of the young than they did from other stems. || Cho thấy mẹ bảo vệ con có ích, không cho biết điều gì gọi mẹ tới.
+E Muốn tách riêng sự RUNG: có rung mà không có ong. Mẹ vẫn chạy tới → chính sự rung gọi mẹ.
+#COT M
+P "If—" is a 1910 poem by Rudyard Kipling in which a father tells his son what he must learn to do in order to become a man. A student claims that one of the father's lessons is that neither success nor failure should be taken too seriously.
+Q Which quotation from "If—" most effectively illustrates the claim?
++ "If you can meet with Triumph and Disaster / And treat those two impostors just the same"
+- "If you can talk with crowds and keep your virtue, / Or walk with Kings—nor lose the common touch" || Nói về cách cư xử với người đông và người quyền thế, không nói về thành bại.
+- "If you can fill the unforgiving minute / With sixty seconds' worth of distance run" || Nói về việc dùng hết từng phút.
+- "If you can keep your head when all about you / Are losing theirs and blaming it on you" || Nói về bình tĩnh khi người khác hoảng loạn và đổ lỗi cho mình.
+E "success... failure" ↔ "Triumph and Disaster"; "neither... taken too seriously" ↔ gọi cả hai là "impostors" (kẻ giả danh) và đối xử như nhau.
+#COQ M
+P A zoo wondered whether people would look longer at its animals if the signs asked them something. In four of its houses it added a question to the sign, such as "Can you find the one that is asleep?" and a helper noted how long visitors stayed. Visitors stayed longer in every house after the question was added, but the question did not make the same difference everywhere. It made the greatest difference for ______
+T Average time that visitors stayed (seconds)
+R House|Before the question|After the question
+R Tortoises|20|45
+R Owls|35|50
+R Beetles|15|70
+R Otters|60|80
+Q Which choice most effectively uses data from the table to complete the statement?
++ the beetles, whose visitors stayed 55 seconds longer than before, 70 seconds instead of 15.
+- the otters, whose visitors stayed for an average of 80 seconds after the question had been added. || 80 là thời gian dài nhất, nhưng mức tăng chỉ có 20 giây.
+- the tortoises, for which the average time more than doubled, from 20 seconds to 45 seconds. || Số đúng, nhưng tăng 25 giây vẫn ít hơn nhà bọ cánh cứng (55 giây).
+- the owls, whose visitors stayed only 15 seconds longer after a question was added to the sign. || Đây là mức tăng NHỎ nhất.
+E "greatest difference" = hiệu số lớn nhất: 25, 15, 55, 20 → Beetles.
+#INF M
+P Most small birds in the north raise their young in late spring, when there are plenty of insects. The red crossbill is different. Nests with young birds have been found in snow-covered trees in January. Crossbills do not feed their young insects. They bring them seeds, which they pull out of the cones of spruce trees, and in some years the cones are full of seeds all winter long. It is likely, then, that the time when crossbills nest depends mainly on ______
+Q Which choice most logically completes the text?
++ when there are plenty of seeds.
+- when the snow on the branches begins to melt. || Tổ có chim non đã được thấy "in snow-covered trees in January".
+- when the insects that they eat first appear. || Crossbill "do not feed their young insects".
+- when other small birds have left their nests. || Đoạn không nói crossbill phải chờ chim khác.
+E Chim khác theo mùa côn trùng; crossbill nuôi con bằng HẠT, và hạt có thể đầy suốt mùa đông → thời điểm làm tổ theo hạt.
+#INF H
+P On some summer nights in the far north, thin silver-blue clouds shine in the sky long after the sun has gone down. They make no light of their own. Ordinary clouds, which float a few miles above the ground, are dark at that hour, because the curve of the earth hides the sun from them. The silver clouds appear in the same part of the sky and at the same moment as the dark ones. It follows that the silver clouds ______
+Q Which choice most logically completes the text?
++ must be so much higher than ordinary clouds that sunlight still reaches them.
+- must be made of something that stores sunlight by day and gives it off at night. || Đoạn nói rõ "They make no light of their own"; chúng phải được chiếu sáng ngay lúc đó.
+- must be much closer to the sun's place in the sky than the dark clouds are. || Hai loại mây ở "the same part of the sky", nên không khác nhau về hướng.
+- must be so thin that the light of the stars behind them can pass through. || Ánh sao không giải thích được vì sao mây sáng lên vào mùa hè sau khi mặt trời lặn.
+E Mây không tự sáng + trái đất che nắng khỏi mây thấp + cùng hướng, cùng lúc → chỉ còn khác ĐỘ CAO.
+#BOU E
+P The turnstone is a small bird with a short, strong beak that lives on rocky beaches. It finds its food where other birds do not look. Walking along the shore, it pushes its beak under one stone after ______ it eats whatever tries to run away, from tiny crabs to sand flies.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ another. Then
+- another then || Hai câu đủ chủ ngữ và động từ dính liền nhau, không có dấu ngăn.
+- another, then || Chỉ một dấu phẩy không nối được hai câu độc lập.
+- another and, then || Dấu phẩy đặt sau "and" là sai chỗ.
+E "it pushes its beak..." và "Then it eats..." là hai câu đủ → dùng dấu chấm.
+#BOU M
+P In the 1930s, young people on the island of Trinidad began to make music with empty biscuit tins and pot lids. Later they turned to oil drums and found that they could hammer the top into small curved areas. The instrument that they ______ now played in concert halls around the world.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ created, the steelpan, is
+- created, the steelpan is || Cụm đồng vị mở bằng dấu phẩy thì phải đóng bằng dấu phẩy.
+- created the steelpan, is || Thiếu dấu phẩy mở trước cụm đồng vị "the steelpan".
+- created; the steelpan, is || Trước dấu chấm phẩy chỉ có chủ ngữ, chưa thành câu.
+E "the steelpan" là tên của "the instrument that they created" → cụm đồng vị có dấu phẩy hai bên.
+#BOU M
+P For centuries the waves beat against a cliff on the island of Gozo, near Malta. They cut a cave through the soft rock and then widened it into a great arch that visitors called the Azure Window. The same waves that made the arch went on working, ______ in March 2017, during a storm, it fell into the sea.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ and
+- and, so || Dấu phẩy chen vào giữa "and" và "so", mà hai từ này đi liền nhau.
+- and; || Dấu chấm phẩy không đứng sau "and" khi "and" đang nối hai câu.
+- and: || Dấu hai chấm không đứng sau liên từ "and".
+E Hai câu đủ nối bằng ", and"; sau "and" không cần thêm dấu nào trước "in March 2017".
+#BOU H
+P Visitors to a pottery museum often ask why the jars in which the Romans shipped oil and wine come to a point at the bottom, since such a jar cannot stand on a table. The guide likes to answer with a question of her own. She asks the visitors how they would pack five thousand jars into a ______ then shows them a drawing of the pointed ends pushed between the necks of the jars below.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ ship and
+- ship? And || Câu hỏi gián tiếp sau "asks the visitors how" không dùng dấu hỏi; vế sau cũng không có chủ ngữ.
+- ship, and, || Dấu phẩy sau "and" cắt rời "and" khỏi "then shows" mà không mở cụm chen nào.
+- ship; and || Sau dấu chấm phẩy phải là câu đủ, mà "then shows" không có chủ ngữ riêng.
+E "She asks... and then shows...": một chủ ngữ, hai động từ. Câu hỏi ở dạng gián tiếp nên không có dấu hỏi.
+#FSS E
+P Kittiwakes are gulls that nest on narrow shelves of rock high above the sea. A chick that walked about, as the chicks of other gulls do, would soon fall. Young kittiwakes, which hatch on these dangerous cliffs, ______ almost completely still until they are able to fly.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ stay
+- stays || Chủ ngữ là "Young kittiwakes", số nhiều.
+- staying || Chỉ có V-ing thì câu không có động từ chính.
+- to stay || Động từ nguyên mẫu có "to" không làm động từ chính của câu.
+E Bỏ mệnh đề chen "which hatch on these dangerous cliffs": "Young kittiwakes ... stay".
+#FSS M
+P Most trees that have needles keep them all year. The larch does not. In autumn its needles turn the color of gold, and for a week or two the slopes look as if they were on fire. By the time the first heavy snow arrives, the trees ______ every needle, and their bare branches have little for the snow to rest on.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ have dropped
+- had dropped || Cả đoạn kể chuyện xảy ra hằng năm ở hiện tại; quá khứ hoàn thành không khớp với "arrives".
+- were dropping || Quá khứ tiếp diễn không khớp với "arrives" và "have".
+- would drop || Không có điều kiện giả định hay thói quen trong quá khứ nào ở đây.
+E "By the time + hiện tại đơn" → việc đã xong trước đó dùng hiện tại hoàn thành: "have dropped".
+#FSS M
+P The American goldfinch nests later than almost any other bird in its range. Other birds have raised a family by June, while the goldfinch waits until July, when thistles go to seed. It lines its nest with the soft white threads that carry the seeds on the wind, and it feeds ______ young on the seeds themselves.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ its
+- their || Chủ ngữ là "it" (the goldfinch), số ít, nên không dùng "their".
+- it's || "it's" là "it is", không phải từ chỉ sở hữu.
+- one's || "one's" chỉ người nói chung, không thay cho con chim đã nêu.
+E "It lines its nest... and it feeds ITS young": cùng một con chim, số ít, sở hữu không có dấu phẩy trên.
+#TRA E
+P Many people think that the rough brown sponge in their bathroom, called a loofah, once lived on the floor of the sea. It looks like a sea sponge, and it is full of small holes that hold water. ______ it is the dry inside of a vegetable that grows on a vine, like a cucumber.
+Q Which choice completes the text with the most logical transition?
++ In fact,
+- For example, || Câu sau không đưa ví dụ cho ý trước mà bác nó.
+- As a result, || Việc nó là rau quả không phải kết quả của việc nó trông giống bọt biển.
+- In the same way, || Câu sau trái với điều người ta nghĩ, không giống.
+E Người ta TƯỞNG là từ biển; thật ra là ruột khô của một loại quả → "In fact".
+#TRA M
+P The oilbird of South America sleeps all day in caves so dark that no eye could find the way in them. As it flies, it makes quick clicks and listens for them to come back from the walls. Bats do the same thing. ______ a bat's clicks are too high for us to hear, whereas those of the oilbird fill the cave with noise.
+Q Which choice completes the text with the most logical transition?
++ However,
+- Therefore, || Việc tiếng dơi quá cao không phải kết quả của việc dơi cũng dùng tiếng vang.
+- In other words, || Câu sau đưa ra điểm khác, không nói lại ý trước.
+- For this reason, || Không có quan hệ lý do giữa hai câu.
+E Trước: dơi làm giống chim dầu. Sau: nhưng tiếng của chúng khác nhau → "However".
+#TRA M
+P In the 1930s, rain was washing away the soil of farms across the American South. The government paid farmers to plant kudzu, a vine from Asia whose roots hold the earth in place. Kudzu did hold the soil. It also grew as much as a foot a day and climbed over fences, trees, and empty houses. ______ the government stopped recommending it, and the vine was put on a list of weeds.
+Q Which choice completes the text with the most logical transition?
++ In time,
+- In contrast, || Việc ngừng khuyên trồng là hệ quả tiếp theo, không phải điều trái với nó.
+- For instance, || Câu sau không phải một ví dụ về việc cây bò lên nhà cửa.
+- Until then, || "Until then" nói về thời gian TRƯỚC mốc ấy, mà trước đó chính phủ vẫn đang khuyên trồng.
+E Cây mọc quá nhanh, rồi chính phủ ngừng khuyên trồng: việc tiếp theo trong thời gian → "In time" (dần dần, về sau).
+#SYN M
+N A pangram is a sentence that contains every letter of the alphabet.
+N "The quick brown fox jumps over the lazy dog" is a well-known pangram in English.
+N It has 35 letters.
+N Repair shops typed it to test typewriters.
+N If one key was broken, a letter was missing from the sentence.
+Q The student wants to explain why repair shops found a pangram useful. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Since a pangram contains every letter of the alphabet, typing one tested all of a typewriter's letter keys at once.
+- "The quick brown fox jumps over the lazy dog," which is a well-known pangram in English, is a sentence that has only 35 letters. || Nói câu ấy dài bao nhiêu, không nói vì sao thợ sửa máy cần nó.
+- People who repaired typewriters often typed a well-known sentence about a quick brown fox and a lazy dog. || Nói thợ làm gì, bỏ mất lý do: câu ấy có đủ mọi chữ cái.
+- When one of the keys of a typewriter was broken, the letter on that key could not be typed. || Nói phím hỏng thì sao, không nhắc tới câu có đủ chữ cái.
+E "why... useful" → đặc điểm của câu (đủ mọi chữ cái) + ích lợi (thử mọi phím trong một lần gõ).
+#SYN M
+N Crater Lake is in the state of Oregon.
+N About 7,700 years ago, a volcano called Mount Mazama erupted, and its top fell in.
+N The hole that was left slowly filled with rain and melted snow.
+N No river flows into the lake or out of it.
+N Crater Lake is 1,943 feet deep, which makes it the deepest lake in the United States.
+Q The student wants to describe how Crater Lake was formed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ After an eruption about 7,700 years ago, the top of Mount Mazama fell in, and rain and melted snow filled the hole.
+- At 1,943 feet, Crater Lake, which is in the state of Oregon and has no river flowing out of it, is the deepest lake in the United States. || Nói hồ sâu bao nhiêu, không nói hồ sinh ra thế nào.
+- Mount Mazama was a volcano in Oregon that erupted with great force about 7,700 years ago. || Mới có vụ phun trào, chưa có cái hố và nước.
+- No river flows into Crater Lake, so all of its water comes from the rain and the snow that fall there. || Nói nguồn nước, bỏ mất núi lửa và cái hố.
+E "how... was formed" cần đủ chuỗi: phun trào → đỉnh sụp → hố đầy nước mưa và tuyết tan.

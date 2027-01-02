@@ -7,7 +7,7 @@
  * "rec.", so this part and the charts part can live on one page.
  */
 import { useState, type ReactNode } from "react";
-import { CEFR_ORDER, attendancePct, dm, longDay, many, mean, REGISTER, REGISTER_HEX, seen, type CourseRow, type CourseUnitRow, type Presence, type Records } from "@/lib/report/types";
+import { CEFR_ORDER, attendancePct, dm, longDay, many, mean, REGISTER, REGISTER_HEX, seen, type CourseRow, type Presence, type Records } from "@/lib/report/types";
 import { ChartCard, Facts, Go, Lines, Part, Tile } from "./bits";
 import { Bars, Columns, Empty, Legend, Mark, Split } from "./charts";
 import { Sheet, useReport } from "./Sheet";

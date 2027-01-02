@@ -41,6 +41,8 @@ export function useReport(own = "") {
     const here = history.state as Here;
     const d = now ? (here?.rpDepth ?? 0) + 1 : 1;
     history.pushState({ rpDepth: d, rpRoot: now ? !!here?.rpRoot : true }, "", `#report=${encodeURIComponent(next)}`);
+    // A report that belongs to another section: that section opens with it.
+    if (read(own) !== next) return void window.dispatchEvent(new HashChangeEvent("hashchange"));
     setView(next);
     setDepth(d);
   }, [own]);

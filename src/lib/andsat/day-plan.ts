@@ -102,7 +102,7 @@ export function dayPlan(course: DsatCourse, sessions: Session[], tasks: Task[] =
     const more = { a: drill(A1), b: [...drill(B1), ...drill(A1)] }, old = kit[i - 1]?.lessons.flatMap((l) => l.skills) ?? [];
     [...d1, ...d2].forEach((date, j) => {
       const jobs = plan.get(date) ?? [], big = jobs.some((x) => x.min > 100);
-      const daily: Job[] = big ? [] : [...(w.voc.length ? [{ k: "tu" as const, t: `Từ vựng, bài ${w.voc[j % w.voc.length]}`, href: A(`tu-vung-${w.voc[j % w.voc.length]}`), min: WORDS, step: "v" }] : []), { k: "loi" as const, t: "Sổ lỗi: làm lại câu tới hạn", href: A("so-loi"), min: LOG }];
+      const daily: Job[] = big ? [] : [{ k: "tu" as const, t: "", href: "", min: WORDS }, { k: "loi" as const, t: "Sổ lỗi: làm lại câu tới hạn", href: A("so-loi"), min: LOG }];
       let sum = [...jobs, ...daily].reduce((a, x) => a + x.min, 0);
       const early = d1.includes(date), pool = early ? more.a : more.b, skills = [...(early ? [...A1.skills, ...old] : [...B1.skills, ...A1.skills])].map((x) => x.id), extra: Job[] = [];
       while (!big && !offOn(date, off) && extra.length < 3 && sum + 20 <= cap) {
@@ -121,12 +121,26 @@ export function dayPlan(course: DsatCourse, sessions: Session[], tasks: Task[] =
     const w = kit[h.week];
     if (!w || seen.has(h.date)) continue;
     seen.add(h.date);
-    const l = w.lessons[h.n - 1], u = w.voc.length ? w.voc[(Date.parse(h.date) / 86_400_000) % w.voc.length] : 0;
+    const l = w.lessons[h.n - 1];
     out.push({ date: h.date, week: h.week + 1, items: [
       ...(l?.skills.length ? [{ k: "doc" as const, t: `Xem trước bài học: ${l.skills[0].name}`, href: A(`bai-${l.skills[0].id.toLowerCase()}`), min: 10 }] : []),
-      ...(u ? [{ k: "tu" as const, t: `Từ vựng, bài ${u}`, href: A(`tu-vung-${u}`), min: WORDS }] : []),
+      { k: "tu", t: "", href: "", min: WORDS },
       { k: "loi", t: "Sổ lỗi: làm lại câu tới hạn", href: A("so-loi"), min: LOG },
     ] });
   }
-  return even(out.sort((a, b) => a.date.localeCompare(b.date)), cap);
+  out.sort((a, b) => a.date.localeCompare(b.date));
+  // Vocabulary in order, one unit a day: the units of the week first, then those still waiting; once all are met, from the first one again.
+  const wait: { u: number; i: number }[] = [], met: number[] = [];
+  let at = -1, again = 0;
+  for (const d of out) {
+    while (at < d.week - 1) { at++; wait.push(...kit[at].voc.map((u) => ({ u, i: at }))); }
+    const x = d.items.find((y) => y.k === "tu");
+    if (!x) continue;
+    const n = wait.shift(), u = n?.u ?? met[again++ % met.length];
+    if (!u) { d.items = d.items.filter((y) => y !== x); continue; }
+    if (n) met.push(u);
+    x.t = `${n ? "Từ vựng" : "Ôn từ vựng"}, bài ${u}`; x.href = A(`tu-vung-${u}`);
+    x.done = !!n && !!steps[n.i] && (steps[n.i].endsWith("*") || steps[n.i].includes("v"));
+  }
+  return even(out, cap);
 }

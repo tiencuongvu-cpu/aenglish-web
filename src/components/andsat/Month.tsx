@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import type { PlanDay } from "@/lib/andsat/day-plan";
 import { addDay, DAYS, dm, dow, offOn, type Break } from "@/lib/andsat/timetable";
 
@@ -9,7 +9,7 @@ import { addDay, DAYS, dm, dow, offOn, type Break } from "@/lib/andsat/timetable
 export type Ev = { id: string; date: string; time: string; kind: "hoc" | "han"; t: string; sub?: string; href: string; done?: boolean };
 const KIND: Record<string, string> = { doc: "Đọc", xem: "Xem", lam: "Làm", tu: "Từ vựng", loi: "Ôn lỗi" };
 /** The word in the left column already says read, watch or vocabulary. */
-const bare = (t: string) => t.replace(/^(Đọc|Video|Từ vựng,) /, "").replace(/^b/, "B");
+const bare = (t: string) => t.replace(/^(Đọc|Video|Từ vựng,|Ôn từ vựng,) /, "").replace(/^b/, "B");
 const SHORT = ["T2", "T3", "T4", "T5", "T6", "T7", "CN"];
 const monday = (d: string) => addDay(d, -dow(d));
 const go = (href: string) => (href.startsWith("/andsat/index.html") ? "a" : Link);
@@ -24,6 +24,9 @@ export default function Month({ today, events, days = [], off = [], plan = "Tự
   const mine = on(day), study = days.filter((d) => d.date === day).flatMap((d) => d.items), rest = offOn(day, off), coming = events.filter((e) => e.kind === "hoc" && e.date > day).sort((a, b) => a.date.localeCompare(b.date) || a.time.localeCompare(b.time))[0];
   const turn = (m: string) => { setMonth(m); setDay(m === today.slice(0, 7) ? today : (events.filter((e) => e.date.startsWith(m)).sort((a, b) => a.date.localeCompare(b.date))[0]?.date ?? `${m}-01`)); };
   const pick = (d: string) => { setDay(d); if (!d.startsWith(month)) setMonth(d.slice(0, 7)); };
+  const side = useRef<HTMLElement>(null);
+  // In the long list of a phone the day's work is far below: go there.
+  const show = (d: string) => { pick(d); requestAnimationFrame(() => { if (innerWidth < 1024) side.current?.scrollIntoView({ behavior: "smooth", block: "center" }); }); };
   const sum = study.reduce((a, x) => a + x.min, 0);
   return (
     <div className="grid h-full gap-3 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
@@ -33,7 +36,7 @@ export default function Month({ today, events, days = [], off = [], plan = "Tự
           <details key={w} open={days.some((d) => d.week === w && d.date >= today) && !days.some((d) => d.week < w && d.date >= today)} className="border-t border-line py-2">
             <summary className="cursor-pointer font-bold">Tuần {w}<span className="ml-2 text-sm font-semibold text-mute">{dm(days.find((d) => d.week === w)!.date)} đến {dm(days.findLast((d) => d.week === w)!.date)}</span></summary>
             <ul className="mt-1">{days.filter((d) => d.week === w).map((d) => { const L = on(d.date).filter((e) => e.kind === "hoc"); return (
-              <li key={d.date}><button type="button" onClick={() => pick(d.date)} aria-pressed={d.date === day} className={`grid w-full grid-cols-[5.5rem_1fr] gap-2 rounded-lg px-2 py-1.5 text-left text-sm ${d.date === day ? "bg-brand-50" : "hover:bg-paper-2"}`}>
+              <li key={d.date}><button type="button" onClick={() => show(d.date)} aria-pressed={d.date === day} className={`grid w-full grid-cols-[5.5rem_1fr] gap-2 rounded-lg px-2 py-1.5 text-left text-sm ${d.date === day ? "bg-brand-50" : "hover:bg-paper-2"}`}>
                 <b>{SHORT[dow(d.date)]} {dm(d.date)}</b><span>{L.map((e) => <b key={e.id} className="block">Buổi học {e.time}: {e.t.replace(/^Tuần \d+, buổi \d: /, "")}</b>)}<span className="text-mute">{d.items.filter((x) => !x.more).map((x) => x.t).join("; ")}</span></span>
               </button></li>); })}</ul>
           </details>
@@ -56,7 +59,7 @@ export default function Month({ today, events, days = [], off = [], plan = "Tự
         </div>
         </>}
       </section>
-      <section className="dcd" aria-live="polite">
+      <section ref={side} className="dcd" aria-live="polite">
         <h2>{day === today ? "Hôm nay, " : ""}{day === today ? DAYS[dow(day)].replace(/^./, (x) => x.toLowerCase()) : DAYS[dow(day)]} {dm(day)}{rest ? `, ${rest.name}` : ""}</h2>
         {mine.length > 0 && <ul className="space-y-2">{mine.map((e) => { const L = go(e.href); return <li key={e.id}><L href={e.href} className={`block rounded-xl px-3.5 py-2.5 text-sm hover:underline ${e.kind === "hoc" ? "bg-ink text-white" : "bg-tang-100"}`}><b>{e.kind === "hoc" ? `Buổi học ${e.time}` : e.done ? "Đã nộp" : `Hạn nộp ${e.time}`}</b><span className="block">{e.t}</span>{e.sub && <span className="block opacity-75">{e.sub}</span>}</L></li>; })}</ul>}
         {study.length > 0 && <div className={mine.length ? "mt-4" : ""}>

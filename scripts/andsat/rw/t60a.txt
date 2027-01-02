@@ -112,12 +112,12 @@ Q Which choice most effectively uses data from the table to complete the stateme
 E Toàn bộ khác biệt đến từ khách lần đầu (450 → 372), mà nhóm ấy chỉ là 8% doanh số → về lâu dài tác dụng nhỏ.
 K "Since" đòi một lý do cho "small in the long run". Cần ghép hai cột: ai thay đổi, và họ chiếm bao nhiêu.
 #INF H
-P The impala, an antelope of the African savanna, is often found feeding beside baboons. Baboons watch from the trees and bark when a leopard is near, and impalas have a keener nose and raise the alarm for dangers that the baboons cannot see. Each seems to gain. Yet in the dry season, when green grass is scarce, baboons sometimes kill and eat newborn impalas. Mothers with very young calves are almost never seen near baboons in those months, while impalas without calves stay as close to them as before. This suggests that the impalas ______
+P The impala, an antelope of the African savanna, is often found feeding beside baboons. Baboons watch from the trees and bark when a leopard is near, and impalas have a keener nose and raise the alarm for dangers that the baboons cannot see. Each seems to gain. Baboons, however, sometimes kill and eat newborn impalas. In one study, mothers were almost never seen near baboons in the first weeks after a calf was born, while impalas without calves stayed as close to them as before. This suggests that the impalas ______
 Q Which choice most logically completes the text?
 + weigh the protection that the baboons offer against the danger that they pose.
-- have learned in the dry season to warn baboons only of the dangers that they cannot see. || Đoạn không nói linh dương thay đổi cách báo động theo mùa.
+- have learned to stop warning the baboons of danger once a calf has been born. || Đoạn không nói linh dương mẹ thôi báo động; chúng chỉ đứng xa ra.
 - are unable to tell baboons that have eaten a calf from baboons that have never done so. || Không có chi tiết nào về việc phân biệt từng con khỉ.
-- depend on the baboons more in the dry season than they do when green grass is plentiful. || Con không có con nhỏ thì vẫn ở gần "as before", tức là không phụ thuộc hơn.
+- depend on the baboons more after a calf is born than they do during the rest of the year. || Sau khi sinh, linh dương mẹ tránh xa khỉ, tức là bớt dựa vào khỉ chứ không dựa nhiều hơn.
 E Có con nhỏ (nguy cơ cao) thì tránh, không có con nhỏ (nguy cơ thấp) thì vẫn ở gần → chúng CÂN giữa lợi và hại.
 #INF X
 P Rotifers are animals smaller than a grain of salt, and one large group of them contains no males. The females have been producing daughters without fathers for some forty million years. By every rule this should have ended them. Animals that do not mix their genes with others cannot easily get rid of harmful ones, and they are helpless against a parasite that has once learned how to attack them. But rotifers can be dried to dust and blown away by the wind, and they wake when they are wet. The fungus that kills them cannot survive so long a drying. It may be, then, that the rotifers have done without mates for so long because ______
@@ -173,7 +173,7 @@ P Pluto's largest moon, Charon, is half as wide as Pluto itself. The two keep th
 - an observer would find that Charon never rises or sets. || Người quan sát là người NHÌN, không phải thứ được nhìn thấy.
 E "Seen from that half" (bị động) tả vật ĐƯỢC nhìn → ngay sau dấu phẩy phải là Charon.
 #FSS X
-P Capuchin monkeys in one valley in Brazil crack nuts with stones, and archaeologists have dug up stones that the monkeys' ancestors used three thousand years ago. Not until the layers of soil had been compared ______ that the tools had changed: small stones had given way to large ones, and then to small ones again, as the nuts of the valley changed.
+P Capuchin monkeys at one site in Brazil crack nuts with stones, and archaeologists have dug up stones that the monkeys' ancestors used three thousand years ago. Not until the layers of soil had been compared ______ that the tools had changed: small stones had given way to large ones, and then to slightly smaller ones, perhaps because the monkeys had found other foods to open.
 + did the researchers realize
 - the researchers realized || "Not until..." đứng đầu câu thì mệnh đề chính phải đảo trợ động từ lên trước chủ ngữ.
 - the researchers did realize || Có "did" nhưng chưa đảo: "did" phải đứng trước "the researchers".

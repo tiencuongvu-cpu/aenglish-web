@@ -102,13 +102,13 @@ A Số đúng, 450 cao nhất lúc đầu. Nhưng nó chỉ cho biết tình tr�
 B Số đúng, 420 và 415. Nhóm này gần như không đổi, nên không giải thích được hiệu quả đến từ đâu.
 C Cũng đúng số, nhưng nói khách quen vốn đã chọn món ít calo, chưa nói tới hiệu quả của kế hoạch.
 M Bốn lựa chọn đều đọc đúng bảng. Câu hỏi là số nào trả lời được "since", tức là vì sao hiệu quả nhỏ. Ở đây phải ghép cột thay đổi với cột tỉ trọng.
-@t60a.14 617606
-S Khỉ đầu chó vừa là lính canh (báo động có báo) vừa là mối nguy (mùa khô ăn linh dương con).
-S Mẹ có con nhỏ thì tránh khỉ vào mùa khô. Con không có con nhỏ vẫn ở gần "as before".
-S Cùng một mùa, cùng bầy khỉ, chỉ khác có con hay không. Vậy linh dương cân giữa lợi và hại: đáp án B.
+@t60a.14 6ae3d5
+S Khỉ đầu chó vừa là lính canh (báo động có báo) vừa là mối nguy (có khi ăn linh dương con).
+S Mẹ vừa sinh thì tránh khỉ. Con không có con nhỏ vẫn ở gần "as before".
+S Cùng một lúc, cùng bầy khỉ, chỉ khác có con hay không. Vậy linh dương cân giữa lợi và hại: đáp án B.
 A Linh dương thay đổi chỗ đứng, không phải cách báo động.
 C Đoạn không kể chúng phân biệt từng con khỉ hay không.
-D Con mẹ tránh xa khỉ, con khác ở gần như cũ. Không nhóm nào dựa vào khỉ nhiều hơn.
+D Ngược lại. Sau khi sinh, con mẹ tránh xa khỉ, tức là bớt dựa vào khỉ.
 M So hai nhóm và tìm điểm khác duy nhất (có con nhỏ). Kết luận phải dùng tới điểm khác ấy.
 @t60a.15 ed1f72
 S Không có con đực thì gen không trộn, nên đáng lẽ rotifer bất lực trước một ký sinh trùng "that has once learned how to attack them".
@@ -166,7 +166,7 @@ A Chủ ngữ thành "the sky". Câu muốn tả Charon đứng yên, không ph�
 B Chủ ngữ thành người quan sát. Người ấy đang nhìn, không phải được nhìn.
 C "There" là chủ ngữ giả, không có gì để được nhìn thấy.
 M Gặp cụm mở đầu bằng quá khứ phân từ (Seen, Built, Known), hỏi "cái gì được...?" rồi tìm đúng nó ngay sau dấu phẩy.
-@t60a.22 0f88a1
+@t60a.22 0bd4f0
 S Câu mở bằng "Not until the layers of soil had been compared". Cụm phủ định đứng đầu câu bắt mệnh đề chính đảo ngữ.
 S Đảo ngữ: trợ động từ đứng trước chủ ngữ, did the researchers realize.
 S Về thì: so sánh xong (had been compared) rồi mới nhận ra, nên việc nhận ra ở quá khứ đơn.
@@ -478,12 +478,12 @@ A "Two epochs" chỉ hai cách nghĩ của hai con người. Không có phong t�
 C "It ended... in disruption" là đổ vỡ, không phải làm hòa.
 D Người "born to fly backward" nghe như bị chê. Nhưng "born to" nghĩa là bản tính như vậy, và người kia cũng "could not help" mình. Không ai bị trách.
 M Gom các chữ cùng nghĩa rải trong đoạn. Ba chữ cùng nói "không tránh được" thì ý ấy phải có trong đáp án.
-@t60h.7 b5da2c
-S Trước câu in đậm: Forel so nước hồ với nước trong bồn tắm bị đẩy một cái. Nghe như một cách ví cho dễ hiểu.
+@t60h.7 1c392e
+S Trước câu in đậm: nước hồ lắc như nước trong bồn tắm bị đẩy một cái. Nghe như một cách ví cho dễ hiểu.
 S Sau câu in đậm: bồn tắm không tự chọn nhịp, "its length and depth do". Forel dùng chiều dài và độ sâu của hồ tính ra nhịp, khớp với đồng hồ.
 S Vậy câu in đậm báo rằng phép ví bình dân này đúng cả ở điều quyết định nhịp: đáp án D.
 A Các số đo dài và sâu là của chính Forel. Câu này ủng hộ ông.
-B Forel là người đưa ra phép ví, và ông dùng nó để tính. Không có lúc nào ông không nhận ra.
+B Chính Forel cho thấy hồ lắc như bồn tắm, và ông tính nhịp từ đó. Không có lúc nào ông không nhận ra.
 C Câu in đậm khen. Nguyên nhân đẩy nước được nhắc ở cuối như điều "made no difference to the time".
 M "Better than it looks" gợi hai tầng: vẻ ngoài thì đơn giản, bên trong thì đúng hơn ta tưởng. Đọc hai câu sau để biết nó đúng ở chỗ nào.
 @t60h.8 1ca9d2

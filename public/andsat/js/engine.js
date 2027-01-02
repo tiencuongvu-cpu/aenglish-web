@@ -187,7 +187,7 @@ const codeOf = o => [...o.skills, o.diff, o.n, o.seed, ...((o.v || NOW) > 1 ? ['
 function readCode(s) { const p = String(s).trim().toUpperCase().replace(/^#?(SET-)?/, '').split('-').filter(Boolean); const v = /^V\d+$/.test(p[p.length - 1]) ? +p.pop().slice(1) : 1; if (p.length < 4 || v < 1 || v > NOW) return null; const seed = +p.pop(), n = +p.pop(), diff = p.pop(); if (!Number.isInteger(seed) || seed < 0 || seed > 999999 || !(n > 0 && n <= 40) || !['MIX', 'ALL', 'E', 'M', 'H', 'X', 'HX', 'EM', 'MH'].includes(diff) || !p.length || p.some(x => !CT.SKILLS[x])) return null; return { skills: [...new Set(p)], diff, n, seed, v }; }
 
 /* ---------- saved progress (this browser) ---------- */
-let KEY = 'andsat.v1'; const blank = () => ({ v: 1, name: '', att: {}, log: {}, err: {}, tests: [], cur: null, voc: {}, days: {}, plan: null, off: {}, read: {}, wk: {}, qt: {}, vid: {}, ep: 0, ct: 0, ci: '' });
+let KEY = 'andsat.v1'; const blank = () => ({ v: 1, name: '', att: {}, log: {}, err: {}, tests: [], cur: null, voc: {}, days: {}, plan: null, off: {}, read: {}, wk: {}, qt: {}, vid: {}, sv: {}, myv: {}, ep: 0, ct: 0, ci: '' });
 let D = blank(), okStore = true;
 const load = () => { D = blank(); try { const s = root.localStorage.getItem(KEY); if (s) D = { ...blank(), ...JSON.parse(s) }; } catch (e) { okStore = false; } return D; };
 const save = () => { const c = D.cur ? D.cur.id : ''; if (c || c !== D.ci) { D.ci = c; D.ct = Date.now(); } if (api.onsave) api.onsave(); return put(); };
@@ -197,7 +197,7 @@ const plus = n => { const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.ge
 const STEP = [2, 7, 21];
 /* ans = the answer given, src = where the question was met; a wrong answer keeps both in the error log */
 function record(id, ok, secs, ans, src) {
-  const q = get(id); if (!q) return; const a = D.att[id] || { n: 0, c: 0 }; a.n++; if (ok) a.c++; a.ok = ok; a.t = Date.now(); D.att[id] = a;
+  const q = get(id); if (!q) return; const a = D.att[id] || { n: 0, c: 0 }; a.n++; if (ok) a.c++; a.ok = ok; a.t = Date.now(); if (secs) a.s = Math.round(secs); D.att[id] = a;
   const L = D.log[q.skill] = D.log[q.skill] || []; L.push([ORDER.indexOf(q.d), ok ? 1 : 0, Math.round(secs || 0), Date.now()]); if (L.length > 40) L.shift();
   D.days[day()] = (D.days[day()] || 0) + 1; const e = D.err[id];
   if (!ok) D.err[id] = { cause: e ? e.cause : null, note: e ? e.note : '', box: 0, due: plus(STEP[0]), u: Date.now(), t: e ? e.t : Date.now(), back: e ? (e.back || 0) + 1 : 0, w: ans, src: src ? String(src).slice(0, 80) : e ? e.src : '', sec: Math.round(secs || 0) };
@@ -225,6 +225,7 @@ function merge(a, b) {
   o.att = by(a.att, b.att, (x, y) => { const n = last(x, y); return { ...n, n: Math.max(x.n, y.n), c: Math.max(x.c, y.c) }; });
   o.log = by(a.log, b.log, (x, y) => { const s = new Set(), L = []; [...x, ...y].forEach((r, i) => { const k = r[3] ? r.join() : 'i' + i; if (!s.has(k)) { s.add(k); L.push(r); } }); const old = x.filter(r => !r[3]).length >= y.filter(r => !r[3]).length ? x : y; return [...old.filter(r => !r[3]), ...L.filter(r => r[3]).sort((p, q) => p[3] - q[3])].slice(-40); });
   o.vid = by(a.vid, b.vid, (x, y) => { const n = (y.at || 0) > (x.at || 0) ? y : x; return { ...n, done: x.done || y.done }; });
+  o.sv = by(a.sv, b.sv, last); o.myv = by(a.myv, b.myv, last);
   o.err = by(a.err, b.err, (x, y) => { const n = last(x, y), m = n === x ? y : x; return { ...n, cause: n.cause ?? m.cause, note: n.note || m.note }; });
   const T = {}; [...a.tests, ...b.tests].forEach(t => { T[t.id] = { ...T[t.id], ...t }; }); o.tests = Object.values(T).sort((x, y) => x.date - y.date).slice(-60);
   o.voc = by(a.voc, b.voc, (x, y) => (y.due > x.due ? y : x)); o.days = by(a.days, b.days, Math.max); o.off = by(a.off, b.off, (x, y) => ((y.t || '') >= (x.t || '') ? y : x)); o.read = { ...b.read, ...a.read };

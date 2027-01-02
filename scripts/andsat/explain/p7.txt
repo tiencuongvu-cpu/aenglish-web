@@ -1,0 +1,341 @@
+@p7.1 8e444f
+S Text 1 nói mèo "are HAPPY to spend the day alone".
+S Text 2: nhiều người tin vậy, "BUT in a recent study" mèo ở một mình tám giờ thì quấn chủ hơn, kêu gừ gừ nhiều hơn.
+S Tác giả 2 sẽ đưa bằng chứng rằng mèo nhớ chủ: đáp án B.
+A Đây là điều nhiều chủ nuôi tin, và chữ but cho biết tác giả 2 không theo.
+C Text 2 nói purred MORE, không phải less. Đáp án á quân nếu nhớ lẫn số liệu.
+D Không bài nào so mèo với chó.
+M Tìm câu sau but trong Text 2: đó là quan điểm thật của tác giả. Rồi chuyển nó thành lời đáp cho câu trích ở Text 1.
+
+@p7.2 0681ce
+S Text 1 lập luận: trường NÊN vào học muộn hơn.
+S Text 2 kể một nơi đã làm: ngủ thêm nửa giờ, đi học đều hơn, bớt buồn ngủ.
+S Kết quả ủng hộ lập luận: đáp án C.
+A Text 2 không đưa lời giải thích nào khác.
+B Text 2 kể toàn kết quả tốt, không nêu vấn đề mới. Đáp án á quân.
+D "Attendance IMPROVED", vậy là có tác dụng.
+M Ghi vai từng bài: bài 1 đề nghị, bài 2 kết quả thực tế. Rồi hỏi thuận hay ngược. Ở đây thuận.
+
+@p7.3 f37662
+S Text 1: sảnh "a WASTE of space".
+S Text 2: khách "NEEDS a quiet place", và "the hall gives us one".
+S Họ cãi nhau về việc sảnh có ích hay không: đáp án D.
+A Text 1 nói sảnh không có tranh. Text 2 coi đó là chỗ yên trước khi xem tranh, không cãi. Đáp án á quân.
+B Chỉ Text 1 nhắc huge.
+C Không ai bàn ai được vào.
+M Disagree about: phải tìm được câu của CẢ HAI bài về điều đó, và hai câu trái nhau. Thiếu một bên là loại.
+
+@p7.4 0a5bcf
+S Text 1: "BEGIN with grammar", quy tắc là bộ xương.
+S Text 2: bắt đầu bằng nghe và chép, nhưng quy tắc "are EASIER to understand once there is something for them to explain". Vẫn có ngữ pháp, chỉ để sau.
+S Điểm chung: ngữ pháp có chỗ của nó. Đáp án A.
+B Trái với Text 2, vốn khuyên chép cả cụm.
+C Text 2 nhắc trẻ em nói sớm, nhưng không so tốc độ với người lớn.
+D Chỉ Text 1 nghĩ vậy. Đáp án á quân.
+M Both agree: chọn câu NHẸ nhất mà cả hai chịu được. Câu mạnh (before anything else) thường chỉ đúng với một bài.
+
+@p7.5 13f7a4
+S Text 1: từng có ý tưởng Venus ấm, ẩm, có rừng.
+S Text 2: đo được 475 độ, mây là axit.
+S Số đo cho thấy ý tưởng ấy sai: đáp án C.
+A Text 2 không nói bao nhiêu người tin.
+B Text 2 không nhắc hành tinh khác.
+D Lý do tin (mây dày che bề mặt) nằm ở Text 1. Đáp án á quân vì cả hai bài có mây.
+M Once thought ở bài này + measurement ở bài kia: quan hệ bác bỏ. Kiểm xem chi tiết trong đáp án nằm ở bài NÀO.
+
+@p7.6 da4ca4
+S Text 1: nhạc đường phố làm phố vui, quán đông.
+S Text 2: tôi cũng thích nhạc, "BUT not the same six songs, through a loudspeaker, until ELEVEN at night".
+S Đúng một phần, mà bỏ sót chuyện người ở đó chịu ồn: đáp án D.
+A Text 2 xin có vài quy định.
+B "I enjoy a song AS MUCH AS anyone does".
+C Text 2 không cãi chuyện đám đông. Đáp án á quân vì có chữ mistaken.
+M Yes, but: đồng ý rồi thêm điều bị bỏ sót. Đáp án dạng partly right but leaving out... khớp với giọng này.
+
+@p7.7 b9a6cb
+S Text 1: sọc để trốn sư tử.
+S Text 2: sư tử gần như không thấy sọc. Ruồi thì "landed on striped coats FAR LESS often".
+S Sọc có ích chống côn trùng hơn là chống sư tử: đáp án A.
+B Text 2 không so mắt ruồi với mắt sư tử.
+C Cỏ cao là chi tiết của Text 1, và không ai nói sọc làm dễ bị thấy. Đáp án á quân.
+D Có tác dụng rõ với ruồi.
+M Chữ however giữa Text 2 chia đôi: nửa trước bác Text 1, nửa sau đưa lời giải mới. Đáp án tốt giữ cả hai nửa.
+
+@p7.8 de30d0
+S Text 1: người làm vườn nhổ bồ công anh NGAY.
+S Text 2: đầu xuân ong cần hoa ấy. Chờ "TWO OR THREE WEEKS before pulling them" là giúp ong.
+S Khuyên để đó một thời gian ngắn: đáp án B.
+A Ong cần bông hoa, cắt hoa thì hết thức ăn.
+C Nhổ trước khi ong tới là trái ý.
+D Tác giả chỉ xin chờ, không xin trồng thêm. Đáp án á quân vì cũng tốt cho ong.
+M Lời khuyên phải đúng MỨC của bài. Waits before pulling nghĩa là rồi vẫn nhổ.
+
+@p7.9 b07647
+S Text 1: dân Cahokia chặt cây, gây lũ và bùn.
+S Nếu thế thì đất phải có lớp do lũ. Rankin đào tìm, "She found NONE".
+S Thuyết ấy dự đoán dấu vết mà bà không thấy: đáp án B.
+A Bà không thấy lũ, nên không thể nói thuyết đúng về lũ. Đáp án á quân.
+C Bà đào ngay cạnh gò Cahokia. Không ai nói tới nơi khác.
+D Số dân không bị bàn.
+M Cách khoa học bác một thuyết: nếu thuyết đúng thì phải thấy X, tôi tìm mà không có X. Đáp án viết đúng hình dạng ấy.
+
+@p7.10 629ed8
+S Text 1: truyện trinh thám hay là truyện bày đủ manh mối.
+S Text 2: tôi đọc LẠI, mà "I do NOT do it for the clues". Tôi về vì món súp dở, cơn mưa, cuộc hôn nhân buồn.
+S Tiêu chuẩn manh mối không giải thích được vì sao đáng đọc lại: đáp án D.
+A Tiêu chuẩn ở Text 1 chỉ nói manh mối, không nói nhân vật phụ. Đáp án á quân vì Text 2 có bà chủ trọ.
+B Text 2 không chê nó khó đạt.
+C Không so người đọc xưa và nay.
+M Text 2 không bác Text 1, chỉ nói nó THIẾU. Does not account for = không giải thích được, khác với is wrong.
+
+@p7.11 fdb8de
+S Text 1: não người lớn "makes NO new nerve cells".
+S Text 2: chất đánh dấu chỉ bám tế bào MỚI, và thấy ở tế bào thần kinh người trên bảy mươi.
+S Trái với câu trong sách: đáp án A.
+B Người già vẫn có tế bào mới, nên câu ấy cũng sai với họ. Đáp án á quân.
+C Text 2 không nói vì sao sách từng viết vậy.
+D Phương pháp mới thì có, nhưng kết quả ngược, không xác nhận.
+M Chữ no, never, only, all ở Text 1 rất dễ đổ: một ca trái là đủ. Tìm ca ấy trong Text 2.
+
+@p7.12 c31ae6
+S Text 1: cộng đồng đòi thì cứ trả.
+S Text 2: thực tế có khi BA nhóm cùng đòi, chống nhau. "Give it back" mới chỉ là "the BEGINNING of the work".
+S Lập trường ấy đơn giản hơn thực tế: đáp án C.
+A Không nói cộng đồng từ chối.
+B Không ai hiểu nhầm đồ vật để làm gì.
+D Text 2 kể cái khó của người quản lý, nhưng không kêu bất công cho bảo tàng. Đáp án á quân.
+M As if there were always ONE...: tác giả chê giả định quá gọn. In practice là chỗ đưa thực tế phức tạp vào.
+
+@p7.13 db9f5e
+S Marchetti: thắng suất học hè thì tháng CHÍN điểm cao hơn, vậy là hiệu quả.
+S Text 2: câu hỏi hay là "how LONG they last". Tới tháng BA thì bằng nhau.
+S Nên đo lại về sau trong năm: đáp án A.
+B Tuổi của trẻ không được bàn.
+C Không nhắc môn khác.
+D Bốc thăm là cách chọn tốt, Text 2 không chê. Đáp án á quân vì hay gặp trong câu về nghiên cứu.
+M Lời đề nghị phải chữa đúng điều tác giả 2 LO. Lo về độ bền thì đo muộn hơn, không đổi cách chọn hay đổi môn.
+
+@p7.14 c0ee48
+S Text 1: thơ về sau dài, lan man.
+S Text 2: ai chê thì hãy đọc TO LÊN. "What looks like wandering on the PAGE is pattern to the EAR."
+S Người chê chưa nghe âm của thơ: đáp án D.
+A Text 1 tả kỹ thơ đầu, nên họ đã đọc.
+B Giao hưởng chỉ là phép so của Text 2. Đáp án á quân nếu hiểu sát chữ.
+C Text 1 thích bài NGẮN.
+M Explain the view: hỏi vì sao người kia lại thấy vậy. Tìm điều Text 2 bảo họ nên làm (read aloud), tức là điều họ chưa làm.
+
+@p7.15 7dfafe
+S Text 1: uống hai ba cốc thì ít chết hơn người KHÔNG uống.
+S Text 2: nhóm không uống gồm người đã bỏ cà phê vì bác sĩ dặn, vốn đã YẾU.
+S So với nhóm yếu thì cà phê trông tốt hơn thật: đáp án C.
+A Lỗi ở nhóm không uống, không phải nhóm uống nhiều.
+B 400.000 người là rất nhiều, và Text 2 không chê cỡ mẫu.
+D Text 2 nói về lúc BẮT ĐẦU đếm, không phải lúc kết thúc. Đáp án á quân.
+M Bẫy kinh điển trong so sánh hai nhóm: chúng đã khác nhau sẵn. Hỏi: nhóm đối chứng gồm những ai?
+
+@p7.16 e18df5
+S Quan niệm chung: con kiến nào cũng bận.
+S Text 2: khoảng bốn mươi phần trăm "did almost NOTHING". Bác quan niệm.
+S "THOUGH": bỏ con siêng đi thì vài con rảnh vào thay. Chúng có vai dự bị. Đáp án B.
+A Charbonneau quay phim suốt, nhưng không nói kiến chỉ làm khi bị nhìn. Đáp án á quân.
+C Bốn mươi phần trăm rảnh suốt nhiều tuần thì không thể là con nào cũng bận.
+D Không nói kiến mệt.
+M Đáp án hai vế (challenges... but suggests...) phải khớp hai câu trong bài. Chữ though là chỗ sinh ra vế sau.
+
+@p7.17 b4edde
+S Text 1: bị nhắc rằng đang đọc bản dịch là "the translator has FAILED".
+S Text 2: giữ nguyên chữ chú, cô, anh. Người đọc vấp ở đó "has LEARNED something".
+S Cãi nhau về việc có nên cho người đọc thấy ngôn ngữ gốc không: đáp án A.
+B Không ai nhắc cốt truyện.
+C Text 2 nói tới từ xưng hô, nhưng ĐỂ NGUYÊN chứ không giải thích. Đáp án á quân.
+D Không ai bàn người dịch phải biết mấy thứ tiếng.
+M Nhấc chi tiết của từng bài lên thành nguyên tắc. Reminded that I am reading a translation: tốt hay xấu? Hai bài trả lời trái nhau.
+
+@p7.18 107357
+S Text 1: càng gần lúc thiên thạch rơi, càng ít loài khủng long trong đá, nên chúng đã suy.
+S Text 2: đá tuổi ấy HIẾM. "Where there is LESS ROCK to search, fewer kinds of fossil will be found."
+S Mẫu ấy có thể do ít đá, không do ít khủng long: đáp án C.
+A Rừng trong Text 2 là rừng ngày nay đang phủ lên đá.
+B Towns cũng là thành phố ngày nay. Lỗi không phải tìm sai thị trấn. Đáp án á quân.
+D Text 2 không bàn cái gì giết khủng long.
+M Ít dấu vết chưa chắc là ít con vật. Hỏi: cái giảm là SỰ VẬT hay là khả năng TÌM THẤY nó?
+
+@p7.19 b64e1f
+S Text 1: cầm cốc là cầm "an HOUR of someone's attention".
+S Text 2: bà làm TÁM MƯƠI cái một buổi sáng. Tình yêu nằm ở "the TEN THOUSAND before".
+S Ý dễ thương mà hiểu sai tài nghề từ đâu ra: đáp án D.
+A Bà cười, không giận, và không so với thợ khác.
+B Không nhắc tăng giá.
+C Tám mươi cái một buổi thì không thể mỗi cái một giờ. Đáp án á quân nếu bỏ qua con số.
+M She laughs cho biết giọng: vui, không gay gắt. Đáp án charming... misunderstands giữ cả hai: thiện cảm và sửa lại.
+
+@p7.20 318bbe
+S Text 1: hai mươi bốn loại mứt thì bán ít hơn sáu loại.
+S Text 2: gộp NĂM MƯƠI thí nghiệm thì gần như không có tác dụng. Có cái giảm, có cái tăng.
+S Kết quả mứt không đúng ở mọi nơi: đáp án B.
+A Không ai buộc tội gian dối.
+C Text 2 nói "whether people already knew what they LIKED", nhưng không nói khách mứt ghét mứt. Đáp án á quân.
+D Năm mươi là số thí nghiệm, không phải số loại mứt.
+M Một nghiên cứu lẻ và một bài tổng hợp (review): bài tổng hợp cho biết kết quả lẻ có KHÁI QUÁT được không.
+
+@p7.21 b699b5
+S Text 1: máy giặt cho phụ nữ thêm thời gian.
+S Text 2: có máy thì thay đồ thường hơn. Năm 1965 vẫn gần bằng số giờ năm 1925. "Standards... had RISEN to fill the time."
+S Thời gian tiết kiệm bị việc mới ăn mất: đáp án B.
+A Năm 1925 chỉ để so số giờ.
+C Họ thay đồ THƯỜNG hơn, không phải đồ khó giặt hơn. Đáp án á quân.
+D Không nhắc giá máy.
+M Text 2 không cãi rằng máy tiết kiệm sức. Nó cãi kết luận phía sau: có thêm giờ rảnh. Tìm đúng mắt xích bị bác.
+
+@p7.22 77c63d
+S Text 1: cá voi hát để tìm bạn, chủ yếu mùa sinh sản.
+S Text 2: hát "in EVERY month", cả ở nơi kiếm ăn, có con ở một mình.
+S Quan sát ấy làm lời giải thích hết gọn: đáp án C.
+A Text 2 không nói tới đực hay cái.
+B Trạm nghe cho số liệu MỚI, không phải cách đi tới kết luận ở Text 1. Đáp án á quân.
+D Cùng một loài cá voi lưng gù.
+M Complicate = làm phức tạp thêm, nhẹ hơn disprove. Hát tìm bạn vẫn có thể đúng, chỉ là chưa đủ.
+
+@p7.23 5b3745
+S Text 1: chữa thời trang nhanh bằng cách MUA ÍT. Nhà máy sẽ làm ít đi.
+S Text 2: hãng đốt đồ thừa, cần LUẬT.
+S Cách chữa khác nhau, nhưng cùng cho là làm ra quá nhiều: đáp án A.
+B Text 2 nói "laws that MADE them pay... WOULD change": giả định, chưa có. Đáp án á quân.
+C Chỉ Text 1 tin vào người mua.
+D Không ai nói vải xấu.
+M Hai người cãi về THUỐC thường đồng ý về BỆNH. Câu hỏi agree: tìm căn bệnh chung.
+
+@p7.24 318c4a
+S Text 1: người Viking tới "AROUND the year 1000". Con số áng chừng.
+S Text 2: ba cây gỗ đều bị đốn năm 1021.
+S Từ áng chừng sang chính xác: đáp án D.
+A Một năm đốn cây không cho biết họ ở bao lâu. Đáp án á quân.
+B Vết lưỡi kim loại, thứ dân địa phương không dùng, lại chỉ về phía người Viking.
+C Text 2 không nói vì sao họ bỏ đi.
+M How Text 2 ADDS: hỏi cái mới là gì. Around 1000 so với 1021 là sự khác nhau về độ chính xác.
+
+@p7.25 86a3ce
+S Text 1: đọc lại nhiều lần thì nhớ hơn, khỏi cần chứng minh.
+S Text 2: sau NĂM PHÚT nhóm đọc lại dẫn. Sau MỘT TUẦN họ quên quá nửa, nhóm kia quên rất ít.
+S Lợi hay không tùy LÚC kiểm tra: đáp án D.
+A Thí nghiệm đo nhớ, không đo hiểu.
+B Nhóm đọc lại TỰ TIN hơn, không nghi ngờ hơn.
+C Năm phút sau họ vẫn đang dẫn, tới một tuần mới thua. Đáp án á quân vì cũng nói về thời gian.
+M Có hai mốc đo thì ghi cả hai ra nháp: 5 phút, A thắng. 1 tuần, B thắng. Đáp án nào cũng phải khớp cả hai dòng.
+
+@p7.26 1d1f31
+S Renn chê: bốn mươi người cùng chọn, "everyone's opinion and NO ONE'S VISION".
+S Text 2: bất đồng ấy hiện trên tường. Không một họa sĩ nào "managed to be so HONEST".
+S Điều Renn chê chính là chỗ quý: đáp án C.
+A Không ai sửa, và tác giả không coi là lỗi.
+B Text 2 quy nó cho BẤT ĐỒNG, không cho kích thước bức tranh. Đáp án á quân.
+D Hai cách vẽ cuộc đình công là hai góc nhìn, không phải quên.
+M The feature that Renn criticizes = nhiều ý lẫn lộn. Gọi tên đặc điểm trước, rồi hỏi tác giả 2 dùng chữ KHEN hay CHÊ cho nó.
+
+@p7.27 d00286
+S Text 1: ta thấy tục xưa ghê rợn, đó là bằng chứng ta tiến bộ.
+S Text 2: thời nào cũng chê tổ tiên bằng thước CỦA MÌNH. Người tự vẽ vạch đích chỗ mình đứng "will ALWAYS have won".
+S Có tiến bộ hay không thì vẫn cảm thấy thế: đáp án B.
+A Lỗi là cái thước, không phải chuyện xét người dễ hơn xét mình. Đáp án á quân.
+C Thêm ví dụ vẫn dùng cái thước ấy.
+D Đó là hướng của Text 1.
+M Bằng chứng chỉ có giá trị nếu nó KHÁC đi khi kết luận sai. Ở đây không khác, nên nó không chứng minh được gì.
+
+@p7.28 31331e
+S Fashola: chó Trung Á đa dạng nhất, đa dạng tích dần theo thời gian, nên chúng ở đó lâu nhất.
+S Text 2: điều ấy chỉ đúng khi quần thể "LEFT ALONE". Trung Á là ngã tư buôn bán, "a crossroads collects what it did NOT create".
+S Đa dạng có thể do được mang tới. Ông chưa loại khả năng ấy: đáp án A.
+B Text 2 chấp nhận có đa dạng.
+C Không đòi so giống khác.
+D Thương nhân mang chó tới là ý của Text 2, không phải giả định của Fashola. Đáp án á quân.
+M Cùng một sự kiện, một NGUYÊN NHÂN khác: kiểu phản đối hay gặp nhất. Đồng xu ở nhà ga, không phải ở xưởng đúc, là hình ảnh cho ý này.
+
+@p7.29 7e4287
+S Text 1: hiến pháp dễ sửa thì dân không còn nền tảng.
+S Text 2: sửa hơn trăm lần, mà "EACH amendment sent us BACK to ask what the document was for".
+S Cãi về việc sửa nhiều có làm dân xa hiến pháp không: đáp án A.
+B Chỉ Text 1 nhắc anger.
+C "Never READ" là không ai buồn đọc, không phải viết khó. Đáp án á quân.
+D Khách nước ngoài cười chỉ là chi tiết mở bài.
+M Differ: tìm đề tài mà cả hai có câu rõ ràng. Text 1 hard to change là tốt, Text 2 never touched thành never read.
+
+@p7.30 d99140
+S Thorne: bản thu như hoa ép, cái sống trong nhạc "DIES when it is fixed".
+S Text 2: cái đĩa không đổi ba mươi năm, "I HAVE, and each time it is a DIFFERENT piece".
+S Bản thu cố định vẫn sống nhờ người nghe thay đổi: đáp án B.
+A Có nhắc great halls, nhưng không nói bên nào hay hơn. Đáp án á quân.
+C Text 2 không khen nó giữ chi tiết.
+D Không bàn lỗi khi biểu diễn.
+M Challenge phép so sánh: tìm điều phép so bỏ sót. Thorne nhìn bản nhạc, Text 2 nhìn NGƯỜI NGHE.
+
+@p7.31 fc694b
+S Text 1: sói về, nai sợ, liễu mọc lại. "A SINGLE predator had rebuilt a landscape."
+S Text 2: rào hết nai mà liễu "STILL stayed short" ở nơi mực nước thấp, vì hải ly đã đi.
+S Sự hồi phục còn cần điều kiện khác: đáp án C.
+A Text 2 không đo nai từng ăn bao nhiêu.
+B Hải ly "had left DECADES before", nên không phải do sói. Đáp án á quân.
+D Hải ly giữ nước bằng đập, không ai lẫn chúng với nai.
+M Thí nghiệm bỏ riêng một yếu tố (nai). Kết quả không đổi thì yếu tố ấy chưa đủ. Credits X with Y = coi X là công của Y.
+
+@p7.32 99569b
+S Text 1: sự kiện lớn là bản lề, "the REST is scenery".
+S Text 2: tuần ngục Bastille đổ, người nông dân ghi giá yến mạch, ngựa ốm, mưa. Tin lớn nằm "BETWEEN the oats and the mare".
+S Với người sống lúc ấy, sự kiện lớn không choán hết đời họ: đáp án D.
+A "He was NOT ignorant of the news": ông biết.
+B Không so nhật ký với báo.
+C Giá yến mạch đứng cạnh tin cách mạng, nhưng không câu nào nối hai thứ. Đáp án á quân.
+M Most likely includes X in order to: hỏi X làm gì cho CUỘC CÃI với Text 1. Nhật ký là phản ví dụ.
+
+@p7.33 b7546a
+S Lindqvist khen chế độ ăn vì dân đảo sống quá CHÍN MƯƠI.
+S Text 2: nhiều người sinh MUỘN hơn khai, có người đã mất từ lâu.
+S Nghi chính chuyện sống thọ, tức là điều lời khen muốn giải thích: đáp án A.
+B Ăn cá và rau vẫn có thể tốt. Text 2 chỉ hỏi tuổi có thật không. Đáp án á quân.
+C Thực đơn không bị nghi.
+D Giấy khai sinh được dùng làm chuẩn để kiểm sổ lương hưu.
+M Trước khi hỏi VÌ SAO, hãy hỏi CÓ THẬT KHÔNG. Chữ "before asking what..., one might ask how we KNOW" nói đúng điều này.
+
+@p7.34 3a7882
+S Text 1: thành phố tốt là nơi người lạ tìm đường "WITHOUT ASKING".
+S Text 2: ở phố đánh số, "spoke to almost NO ONE". Ở phố rối, được thợ bánh, nữ sinh, người vác thang dẫn về.
+S Dễ tìm đường thì mất dịp gặp người: đáp án C.
+A Text 2 không so người lạ với dân ở lâu.
+B Phố ngõ ngách mới dễ lạc. Ngược chữ.
+D Hai thành phố khác nhau ở đường sá, không ở to nhỏ. Đáp án á quân.
+M At the cost of = phải trả bằng. Text 2 không chối phố đánh số dễ tìm, chỉ nêu cái giá mà Text 1 không thấy.
+
+@p7.35 b7a1a1
+S Okoro: nên đăng cả thí nghiệm THẤT BẠI để người khác khỏi mất công.
+S Text 2: hỏng có khi chỉ vì ống bẩn. Người trẻ đọc thấy "fails" có thể bỏ cuộc "ONE clean tube SHORT of success".
+S Lo nó làm nản những việc đáng ra thành công: đáp án D.
+A Ống bẩn là lý do hỏng, không phải hậu quả của đề nghị. Đáp án á quân.
+B Lời chê này hợp lý ngoài đời, nhưng không có trong bài.
+C Người trẻ ở đây là người ĐỌC, không phải người mắc lỗi.
+M Most concerned: đọc câu cuối của Text 2, tìm hậu quả xấu nhất được nêu. One... short of = chỉ thiếu một... nữa.
+
+@p7.36 135ef9
+S Triết gia: biết quái vật không có thật thì không sợ thật được.
+S Text 2: đứng trên sàn kính, "You KNOW that it will hold". Vậy mà "your knees do NOT care".
+S Biết an toàn vẫn sợ thật: đáp án B.
+A Chữ pretending có trong bài, nhưng không ai giả gan. Đáp án á quân.
+C Không so sợ nào mạnh hơn.
+D Người ta tin kính chắc, đã thấy người khác đi qua.
+M Ví dụ của Text 2 bẻ đúng tiền đề của Text 1: biết X nên không thể sợ. Viết tiền đề ra, rồi xem ví dụ phá nó ở đâu.
+
+@p7.37 fe605a
+S Text 1: sau 1810 sà lan chở GẤP ĐÔI lúa so với xe trước kia. Nhờ kênh.
+S Text 2: trước 1810 người đánh xe khai ÍT hơn số chở để né thuế. Kênh có cân, không mua chuộc được.
+S Số cũ bị khai thấp, nên mức tăng trông lớn hơn thật: đáp án C.
+A Có thuế theo cân nặng, nhưng không so mức thuế hai bên.
+B "The scale could NOT be bribed". Gian dối ở phía xe, không ở phía kênh. Đáp án á quân.
+D Text 2 chỉ làm yếu con số, không chứng minh làng giàu từ trước.
+M Khi so trước và sau, hỏi: cách ĐO có đổi không? Cách đo đổi thì con số tăng chưa chắc là thật.
+
+@p7.38 fc0390
+S Text 1: sửa MỌI lỗi, học sinh sẽ khá lên.
+S Text 2: trả bài với bốn mươi mốt lỗi. Bài sau toàn câu NĂM CHỮ, "all of them PERFECT".
+S Hết lỗi vì không dám viết gì khó: đáp án B.
+A Câu đúng hết thật, nhưng vì câu quá ngắn. Chi tiết năm chữ là lời mỉa. Đáp án á quân.
+C Cậu đếm từng lỗi, vậy là rất để ý.
+D Cậu khoe con số và vẫn nộp bài kế.
+M Perfect ở đây là khen mỉa. Hỏi: cậu đạt được điều đó bằng CÁCH nào? Cách ấy mới là điều tác giả muốn chỉ ra.

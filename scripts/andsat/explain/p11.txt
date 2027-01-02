@@ -1,0 +1,350 @@
+@p11.1 4bc4bb
+S Hai lớp màu: lông TRÔNG trắng, còn da ĐEN ("black skin under fur").
+S "If a polar bear LOST its fur": bỏ lớp ngoài, chỉ còn da.
+S Da đen nên gấu trông đen: đáp án B.
+A Trắng là màu do lông tạo ra. Lông mất thì màu trắng mất theo. Đáp án á quân vì ta quen nghĩ gấu Bắc Cực màu trắng.
+C Clear (trong suốt) tả từng sợi lông, không tả con gấu.
+D Hollow (rỗng) cũng tả sợi lông, và không phải một màu nhìn thấy được.
+M Câu Inference chỉ dùng dữ kiện trong bài. Hỏi: điều kiện mới (mất lông) bỏ đi cái gì, và còn lại cái gì?
+
+@p11.2 a077f6
+S Hoa thơm "after sunset", ban ngày gần như không mùi, lại dễ thấy trong tối.
+S Quy luật: hoa dồn sức vào "the hours when those visitors are ACTIVE".
+S Hoa dồn sức ban đêm, vậy khách của nó hoạt động ban đêm: đáp án A.
+B Bài chỉ nói một loài lan, không cho biết côn trùng có tránh loài khác không.
+C Không có khứu giác thì mùi thơm vô ích, trong khi hoa lại tỏa mùi để gọi khách.
+D Hoa này màu NHẠT. Đáp án á quân nếu lẫn hoa tối màu với trời tối.
+M Mẫu hay gặp: dữ kiện + quy luật chung = kết luận. Gạch câu quy luật (Flowers usually...), rồi lắp dữ kiện vào.
+
+@p11.3 c7645c
+S Muốn gọi ai thì gọi tới bưu điện, rồi "a child was sent RUNNING to fetch them".
+S Người gọi phải đợi đứa trẻ chạy đi, rồi đợi người kia đi tới.
+S Cuộc gọi bắt đầu rất chậm: đáp án C.
+A Trẻ em chỉ đi gọi người, không phải người gọi điện. Đáp án á quân vì bài có nhắc trẻ em.
+B Nói chuyện ngay ở bưu điện, lại có người đi gọi, thì khó mà giữ kín.
+D Tiền cước không được nhắc tới. Đừng tự thêm.
+M Therefore = hệ quả của việc VỪA tả. Hình dung từng bước của cuộc gọi, hệ quả sẽ hiện ra.
+
+@p11.4 0d8135
+S Quy luật: nước trong bê tông ĐÓNG BĂNG thì nở ra và làm nứt.
+S Ở thành phố này miền NAM lạnh hơn: "falls below freezing many times each winter".
+S Đóng băng nhiều thì nứt nhiều: đáp án D.
+A Miền nam đóng băng nhiều lần mỗi năm, suốt mười năm, khó mà không nứt.
+B Ta quen nghĩ miền bắc lạnh, nhưng bài viết miền bắc "mild" (ôn hòa). Đáp án á quân, và là cái bẫy chính.
+C Nước là thứ gây nứt. Vỉa hè không "cần" nước.
+M Dữ kiện trong bài thắng kiến thức quen thuộc. Gạch rõ nơi nào lạnh, nơi nào ấm trước khi chọn.
+
+@p11.5 67317e
+S Cánh đồng đang mọc đầy BỤI CÂY ("filling up with bushes"). Cần con vật ăn lá và cành.
+S "GOATS reach up for leaves and twigs".
+S Mang dê tới: đáp án B.
+A Trồng thêm cỏ không làm bụi cây bớt đi.
+C Không có con vật nào thì bụi cây càng mọc.
+D Cừu cúi đầu ăn CỎ, không đụng tới bụi cây. Đáp án á quân vì cũng là thả thêm vật nuôi.
+M Hai đối tượng được so sánh: ghi nhanh mỗi con ăn gì (sheep: grass, goats: leaves), rồi ghép với nhu cầu ở câu cuối.
+
+@p11.6 52ccbb
+S Hai ly giống hệt, chỉ khác MÀU đỏ thêm vào.
+S Lượng đường "exactly the SAME", vậy mà người ta thấy ly đỏ ngọt hơn.
+S Điều duy nhất khác là thứ mắt nhìn thấy: đáp án D.
+A Đường bằng nhau nên không thể tạo ra khác biệt. Đáp án á quân vì bình thường đường làm ngọt.
+B Bài không nói hai ly khác hình.
+C Không ai được cho uống nhiều hay ít hơn.
+M Gặp thí nghiệm, hỏi ngay: hai nhóm khác nhau ở ĐÚNG điều gì? Điều đó là nguyên nhân.
+
+@p11.7 410070
+S Trước 1900 đảo "had NO trees", nên gỗ sồi phải từ nơi khác tới.
+S Dầm có lỗ bu lông "like those used in SHIPS".
+S Gỗ tháo từ một con tàu: đáp án A.
+B Đảo không có cây thì không có rừng.
+C Nhà ở đây bằng đá, không giải thích được lỗ bu lông kiểu tàu. Đáp án á quân vì dùng lại gỗ nhà cũ nghe cũng hợp lý.
+D Xưởng bu lông làm đồ sắt, không làm dầm gỗ sồi.
+M Kết luận tốt phải giải thích ĐỦ mọi dấu vết: gỗ từ đâu tới, và vì sao có lỗ bu lông.
+
+@p11.8 177076
+S Tên CON VẬT là tiếng của nông dân. Tên THỊT là tiếng Pháp "spoken by the RULERS".
+S Người cai trị chỉ đặt tên cho phần thịt, tức là họ gặp con vật lúc đã thành món ăn.
+S Đồ ăn trên bàn: đáp án C.
+A Con vật ngoài đồng là thế giới của nông dân, những người gọi cow và pig. Đáp án á quân nếu lẫn hai nhóm người.
+B Không có chữ nào về tiền bạc.
+D Nuôi trong nhà thì họ phải có tên cho con vật, mà tên tiếng Pháp chỉ có ở phần thịt.
+M Hai cột, hai nhóm người: farmers gọi animal, rulers gọi meat. Câu cuối hỏi nhóm nào thì chỉ dùng cột của nhóm đó.
+
+@p11.9 550012
+S Điều mới thêm vào: gương và lời mời "FIND the person who looks most like you".
+S Lời mời ấy bắt khách dò từng gương mặt trong đám đông.
+S Thời gian xem tăng từ 20 giây lên hơn 2 phút vì có việc để TÌM: đáp án B.
+A Nhãn không nhắc tên họa sĩ.
+C Không ai được nói là đã xem tranh nhiều lần.
+D Gương chỉ giúp nhớ mặt mình. Thứ làm khách nhìn TRANH lâu là nhiệm vụ. Đáp án á quân vì gương có thật trong bài.
+M Khi trước và sau khác nhau, xem điều mới thêm LÀM GÌ với người ta, rồi chọn câu nói khái quát việc đó.
+
+@p11.10 111bfb
+S Cá hề "is NOT born immune". Lớp bảo vệ hình thành nhờ chạm đi chạm lại vào hải quỳ.
+S Vài tuần không có hải quỳ là vài tuần không có thứ tạo ra lớp ấy, nên lớp bảo vệ có lẽ mất.
+S Trở lại thì phải làm lại từ đầu: đáp án D.
+A "Always been immune" trái hẳn với câu cá không có sẵn khả năng này.
+B Nó từng tạo được lớp bảo vệ bằng cách chạm nhiều lần, nên lần này cũng làm được.
+C Bài nói hải quỳ bảo vệ cá, câu này đảo ngược vai. Đáp án á quân nếu đọc nhanh.
+M Thứ gì có được NHỜ tiếp xúc thì mất tiếp xúc sẽ mất dần. Chữ therefore probably chỉ đòi điều hợp lý nhất, không đòi chắc chắn.
+
+@p11.11 d142fe
+S Tem ba xu: từ 7/1917 tới 7/1919.
+S Con trai đã về từ cuộc chiến kết thúc 11/1918, nên thư viết sau tháng đó.
+S Hai khoảng giao nhau từ 11/1918 tới 7/1919: đáp án A.
+B Sau 7/1919 giá đã về hai xu, không cần tem ba xu.
+C Trước 7/1917 giá cũng chỉ hai xu, và chiến tranh chưa hết.
+D Tem đúng, nhưng lúc ấy chiến tranh còn tiếp diễn. Đáp án á quân vì thỏa MỘT trong hai manh mối.
+M Nhiều manh mối về thời gian: vẽ một trục, gạch từng khoảng, lấy phần CHUNG. Mỗi đáp án sai thường chỉ thỏa một khoảng.
+
+@p11.12 c1d2da
+S Cả năm chỉ dùng hai lần, nên giá trị không nằm ở việc DÙNG.
+S Hỏi để dành cho dịp nào thì "most could NOT say".
+S Vậy điều họ quý là có một thứ để dành: đáp án C.
+A Nếu gắn với một buổi lễ cụ thể thì họ đã nói được tên dịp ấy. Đáp án á quân vì nghe rất tình cảm.
+B Ăn cùng gia đình cũng là dùng, mà vế đầu đã gạt use ra.
+D Không ai nhắc chuyện bán.
+M "Less in X than in Y": Y phải KHÁC loại với X. Loại ngay các đáp án vẫn là một cách dùng.
+
+@p11.13 af3165
+S Quy luật: trời ấm thì dế kêu NHANH, và quan hệ này "so REGULAR" nên đo được nhiệt độ.
+S Đêm nay nhịp kêu còn một nửa.
+S Kêu chậm thì trời mát hơn: đáp án B.
+A Nhịp là số tiếng kêu theo thời gian, bài nối nó với nhiệt độ chứ không với số con. Đáp án á quân vì có chữ half.
+C Một đêm thì già đi chẳng bao nhiêu, và bài không nói tới tuổi.
+D Thức ăn không được nối với tiếng kêu.
+M Quy luật hai chiều: ấm thì nhanh, nên chậm thì lạnh. Câu cuối thường bắt bạn đi NGƯỢC chiều quy luật.
+
+@p11.14 748210
+S Ở miền núi chi tiết chết đuối lạc lõng: không có nước, dân làng "have NEVER seen the sea".
+S Ở miền biển chi tiết ấy tự nhiên: anh hùng chết trong bão.
+S Chi tiết lạc lõng là dấu vết của nơi gốc, nên bài hát từ biển lên núi: đáp án A.
+B Người chưa từng thấy biển khó tự nghĩ ra cái chết đuối. Đáp án á quân vì chỉ đảo chiều đi.
+C Hai nơi cùng sáng tác riêng mà trùng đúng chi tiết này thì khó tin.
+D Bão nằm trong bản miền biển, và không có ngôi làng nào bị phá.
+M Chi tiết không hợp với nơi đang có nó thường được MANG tới từ nơi nó hợp.
+
+@p11.15 867422
+S Hai nhóm đều cần thêm "EIGHT more purchases": công sức như nhau.
+S Nhóm hai có sẵn hai dấu trên thẻ mười ô, trông như đã đi được một đoạn.
+S Nhóm ấy hoàn thành 34% so với 19%: đáp án D.
+A Số lần phải mua bằng nhau, nên không phải do ít hơn. Đáp án á quân nếu bỏ qua câu Both groups.
+B Không nhóm nào được biết về người khác.
+C Phần thưởng giống nhau: một lần rửa xe miễn phí.
+M Câu "Both groups..." liệt kê thứ GIỐNG nhau, tức là thứ phải loại. Nguyên nhân nằm ở thứ còn khác.
+
+@p11.16 a861dc
+S Bản đồ nông dân: có giếng, mương, tên chủ ruộng, không có khoảng cách.
+S Bản đồ của vua: khoảng cách CHÍNH XÁC, bỏ giếng.
+S Mỗi bên ghi thứ mình cần: đáp án C.
+A Giếng vắng trên bản đồ sau vì người đo không cần ghi. Bài không nói giếng cạn. Đáp án á quân vì nó cũng giải thích được một nửa.
+B Muốn đo chính xác thì phải tới tận nơi.
+D "An hour's walk" chỉ để nói hai chỗ cách xa nhau.
+M Nguyên nhân đúng phải giải thích CẢ HAI khác biệt (giếng và khoảng cách), không chỉ một.
+
+@p11.17 7b0089
+S Cùng một tiếng kêu dùng cho cả diều hâu và chó.
+S Nhưng cách chạy khác nhau: trèo cao hợp để tránh chó, "the WRONG response to a hawk".
+S Vậy tiếng kêu chỉ báo có nguy hiểm, không bảo phải làm gì: đáp án A.
+B Chó "first appears", vượn cáo chưa có thời gian học từ chó.
+C Chó không bay mà vẫn được báo bằng tiếng này. Đáp án á quân nếu chỉ nhớ phần diều hâu.
+D Cả đàn nghe xong đều trèo cao, không thấy con nào phớt lờ.
+M Một tín hiệu cho hai tình huống, hai cách đáp: nghĩa của tín hiệu phải RỘNG, đủ chứa cả hai.
+
+@p11.18 b4fdf5
+S Câu đố: vì sao người viết không nhắc tới nước GIẾNG?
+S Thử với nước cứng: mực "turned PALE and formed lumps". Với rượu thì mực vẫn đẹp.
+S Người viết không biết về khoáng chất nhưng từng thấy nước giếng làm hỏng mực: đáp án C.
+A Bài bàn việc làm mực, không bàn việc uống.
+B Không có gì nói nước giếng hiếm hơn rượu, và thí nghiệm không xét chuyện đó.
+D Mực bị NHẠT đi, không đậm lên. Đáp án á quân vì cũng nói về mực hỏng, nhưng ngược màu.
+M Kết quả thí nghiệm chính là lời giải cho câu đố ở đầu bài. Kiểm chiều: pale hay dark?
+
+@p11.19 b4fe86
+S Giả định cũ: bà thích bản CUỐI nhất ("the LAST version... preferred").
+S Ngôi sao đánh dấu bản bà thích. Mười một trên hai mươi bài, sao nằm ở bản sớm hơn.
+S Vậy giả định bản cuối luôn được quý nhất bị lung lay: đáp án D.
+A Việc bà sửa nhiều lần vẫn đúng, cuốn sổ còn xác nhận.
+B Không học giả nào được nói là đã giả định điều này.
+C Cũng không phải giả định của họ. Đáp án á quân vì có nhắc early drafts.
+M "Wrong to assume that ___": chỗ trống phải là giả định CŨ đã nêu ở đầu bài, không phải phát hiện mới.
+
+@p11.20 417a2d
+S Xương sụn "rots quickly", nên hóa thạch trọn bộ hiếm.
+S Răng rất cứng, mỗi con rụng tới "THIRTY THOUSAND".
+S Thứ còn lại nhiều là răng, nên hiểu biết chủ yếu từ răng: đáp án B.
+A Ba mươi nghìn là số răng, không phải ba mươi năm. Bẫy lặp con số.
+C Bộ xương chính là thứ hiếm khi còn. Đáp án á quân nếu bỏ sót chữ However.
+D Có thể đúng ngoài đời, nhưng hai dữ kiện về xương và răng không dẫn tới đó.
+M "It is not surprising, then" = kết luận gom mọi dữ kiện. Đáp án phải dùng tới CẢ hai dữ kiện.
+
+@p11.21 74d1bd
+S Sự thật: ngồi GẦN BẾP thì ăn vặt nhiều nhất.
+S Họ tự giải thích bằng stress, lỡ bữa trưa, mê sô cô la. "HARDLY ANY mentioned the kitchen."
+S Họ không nhận ra chỗ ngồi tác động tới mình: đáp án D.
+A Họ thừa nhận có ăn, còn nêu lý do nữa.
+B Nghiên cứu đo đồ ăn vặt, không đo hiệu quả làm việc.
+C Họ nhầm về LÝ DO, không phải về số lượng. Đáp án á quân vì đúng là có một sự nhầm.
+M Khi lời người trong cuộc khác với dữ liệu, kết luận thường là họ không nhận ra nguyên nhân thật. Xác định họ sai về điều gì.
+
+@p11.22 f175e1
+S Vật liệu có gờ gom nước tốt, nhưng "NO BETTER than a smooth sheet cooled to the same temperature".
+S Có gờ hay không đều như nhau khi cùng độ lạnh. Gờ không phải thứ quyết định.
+S Nên tập trung giữ bề mặt lạnh: đáp án A.
+B Gờ "may matter LESS", làm to thêm là đi ngược kết luận. Đáp án á quân vì gờ được nhắc suốt bài.
+C Trọng lượng không được so.
+D Sương dày hay mỏng cũng không được so.
+M Hai tấm khác nhau ở gờ mà kết quả bằng nhau: bỏ gờ. Giống nhau ở nhiệt độ: giữ nhiệt độ.
+
+@p11.23 fd474e
+S Người nói thứ tiếng kia phải luôn biết hướng, nên chỉ hướng bắc "EASILY".
+S "WHILE speakers of English" báo sự trái ngược.
+S Trái với dễ dàng là phải đoán: đáp án B.
+A Nhanh hơn thì không còn trái ngược. Đáp án á quân nếu bỏ qua chữ while.
+C Không có lý do gì để họ từ chối trả lời.
+D Left có trong bài nhưng chỉ là ví dụ về từ. Họ không có cớ để luôn chỉ bên trái.
+M While, whereas, but nằm ngay trước chỗ trống: chọn điều NGƯỢC với vế kia, và mức độ vừa phải.
+
+@p11.24 f0b4a6
+S Vé miễn phí: số khách trẻ "BARELY changed". Giá vé không phải trở ngại chính.
+S Thêm xe buýt từ khu xa: số khách "DOUBLED".
+S Gỡ chuyện đi lại thì người ta tới, vậy trở ngại là đường đi: đáp án C.
+A Giờ mở cửa không đổi trong cả hai lần thử.
+B Nếu không thích thì có xe họ cũng chẳng đi.
+D Đã bỏ tiền vé mà gần như không thêm ai. Đáp án á quân vì giá vé là điều ta nghĩ tới đầu tiên.
+M Hai lần thử, mỗi lần gỡ một thứ. Gỡ thứ nào mà kết quả ĐỔI thì thứ đó là trở ngại.
+
+@p11.25 b485b5
+S Loài giấu hạt có vùng não nhớ chỗ lớn hơn loài không giấu.
+S Nhưng chim nuôi nhốt CÙNG loài, "NEVER given seeds to hide", thì vùng ấy vẫn nhỏ.
+S Ngoài loài còn cần việc giấu hạt thật: đáp án D.
+A Các loài họ hàng chỉ để so sánh, chỗ ở của chúng không được xét.
+B Điểm khác là có hạt để giấu hay không, không phải hạt to hay nhỏ. Đáp án á quân vì cũng nhắc tới hạt.
+C Bài không nói chim nuôi nhốt có qua mùa đông hay không.
+M "Not only on X but also on ___": X là loài. Tìm điều khác nhau giữa những con CÙNG loài.
+
+@p11.26 d375d3
+S Bà nói "NEVER planned her plots".
+S Giấy tờ: chín cuốn, chín sơ đồ, làm trước chương một nhiều tháng, ghi trọn kết truyện.
+S Lời nói trái hẳn việc làm, lặp lại với mọi cuốn, nên đó là hình ảnh bà muốn người ta thấy: đáp án A.
+B Câu bà nói rất rõ và được nói với nhiều người phỏng vấn, khó là hiểu lầm.
+C Cả chín cuốn đều có sơ đồ, không chia sớm hay muộn. Đáp án á quân vì nghe có vẻ dung hòa.
+D Bà nói về kết truyện của mình, tức là đã viết truyện rồi.
+M Chữ "EACH of her nine novels" đóng mọi đường lui kiểu chỉ đúng một phần. Hãy gạch các chữ each, every, all.
+
+@p11.27 6bd37e
+S Người già đưa ra dạng học từ nhỏ và "AVOIDED the mixtures that they used at home every day".
+S Lỡ dùng từ mượn thì họ xin lỗi và thay từ cổ. Nhà ngôn ngữ cũng thích như vậy.
+S Sách ghi lại một thứ tiếng sạch hơn tiếng đang nói thật: đáp án C.
+A Sự pha trộn chính là thứ bị giấu, nên không vào sách. Đáp án á quân vì có đúng chữ mixture.
+B Họ học dạng này lúc nhỏ, nhưng người lớn thời ấy cũng nói.
+D Chính họ đã học nó hồi nhỏ.
+M Tìm độ LỆCH giữa cái được ghi và cái có thật. Hỏi: cái gì bị lọc ra? Phần còn lại là đáp án.
+
+@p11.28 e7c822
+S Nêu tên ở thị trấn nhỏ: nộp muộn giảm một nửa. Ở thành phố lớn nhất: "NO effect at all".
+S Chính sách chạy nhờ sự XẤU HỔ. Ở thành phố lớn, đọc tên lên chẳng ai biết là ai.
+S Xấu hổ cần người đọc biết mình: đáp án B.
+A Người cần đọc báo là hàng xóm, và dân thành phố lớn cũng đọc báo. Đáp án á quân vì có liên quan tới tờ báo.
+C Số tờ báo không được nêu là điểm khác.
+D Tiền phạt còn nhỏ mà vẫn có tác dụng, nên số tiền không phải điều quyết định.
+M "The contrast suggests": hỏi hai nơi khác nhau ở đâu, rồi nối chỗ khác ấy với cơ chế (shame).
+
+@p11.29 c703b6
+S Hồ sơ của bà ÍT thư, nhưng hồ sơ người nhận "are FULL of her letters". Bà vẫn làm việc nhiều.
+S Lúc đó bà chạy trốn với "two small suitcases", không có phòng thí nghiệm.
+S Khoảng trống do hoàn cảnh sống: đáp án D.
+A Người giấu công thì không gửi nhiều thư như vậy.
+B Hồ sơ của họ có chính thư bà làm chứng. Đáp án á quân nếu nghĩ hai bộ hồ sơ mâu thuẫn nhau.
+C Không có dấu hiệu sắp xếp nhầm.
+M "Not as X but as ___": đáp án giải thích cùng hiện tượng theo cách KHÁC. Các chi tiết nhỏ (hai va li) được cài vào để làm lý do.
+
+@p11.30 f5c8d8
+S Tiền quyên góp đi theo số PHÚT lên tin tức, không theo số nạn nhân.
+S Tin tức "fell sharply WHENEVER a major sporting event was under way".
+S Xảy ra đúng lúc có sự kiện lớn thì ít lên tin, ít tiền: do thời điểm, đáp án A.
+B Nơi ở của người cho không được nhắc.
+C Số nạn nhân "explained little", nên báo sai số ấy cũng chẳng đổi mấy.
+D Thể thao chiếm thời lượng TIN TỨC, không phải chiếm tiền của người cho. Đáp án á quân vì nhắc đúng sự kiện thể thao.
+M Nối chuỗi: sự kiện thể thao, ít tin, ít tiền. Đáp án phải là đầu chuỗi, không được nhảy tắt một mắt xích.
+
+@p11.31 da49e7
+S Ông thợ mất năm 1737.
+S Vòng gỗ ngoài cùng của mặt đàn mọc năm 1750, và mặt đàn "had NEVER been replaced".
+S Năm 1750 cây còn sống, nên đàn làm sau khi ông mất: đáp án C.
+A Sửa chữa chỉ giải thích được nếu mặt đàn từng bị thay, mà bài đã nói là chưa.
+B Chỉ biết đàn làm KHÔNG SỚM hơn 1750, không biết đúng năm nào. Đáp án á quân.
+D Vân gỗ khớp với cây vùng núi ấy.
+M Vòng ngoài cùng cho mốc SỚM NHẤT. Phân biệt "không thể trước" với "đúng vào năm". Lá thư và nhãn tên là mồi nhử.
+
+@p11.32 16c385
+S Con số trong câu hỏi kéo lệch ước lượng của cả hai nhóm.
+S Người biết số ấy do QUAY BÁNH XE vẫn bị lệch, dù coi bánh xe là vô nghĩa.
+S Vậy không cần tin con số có ý nghĩa mới bị ảnh hưởng: đáp án B.
+A Ai cũng ước lượng được, khả năng ấy không phải thứ được thử.
+C Hai số khác nhau (200 và 5,000) chính là cái tạo ra chênh lệch.
+D Họ đều nghe con số trước, nên bài không cho biết không nghe thì sao. Đáp án á quân vì đây là điều kiện của ảnh hưởng.
+M "Does not depend on ___": tìm điều đã bị BỎ ĐI mà kết quả vẫn còn. Ở đây bị bỏ là niềm tin vào con số.
+
+@p11.33 aa8c48
+S Người nay thấy sách mơ hồ, khó chịu. Người đọc đầu tiên "evidently did NOT".
+S Vì họ "had stood beside a stove since CHILDHOOD": đã biết nấu.
+S Tác giả bỏ qua điều họ đã biết: đáp án A.
+B In lại 17 lần cho thấy sách được ưa chuộng, không giải thích vì sao viết mơ hồ.
+C Không có chữ nào nói người đọc chê sách dài.
+D Bếp khác nhau không làm câu "until it is enough" rõ hơn hay mờ hơn. Đáp án á quân vì có nhắc stove.
+M Lý do phải giải thích đúng HIỆN TƯỢNG: vì sao lời dặn thiếu mà người xưa vẫn dùng tốt. Chỉ có kiến thức sẵn có làm được.
+
+@p11.34 e606d2
+S Cánh câm tránh được ruồi, nhưng muốn có con cái thì phải đợi "near the few that SING".
+S Nhờ vậy chúng hưởng lợi mà không trả giá.
+S Hết con hát thì không còn ai gọi con cái tới, lợi thế mất: đáp án B.
+A Ruồi tìm theo tiếng hát, im lặng hết thì ruồi càng khó tìm.
+C Cánh phẳng không tạo ra tiếng được.
+D Con hát không chỉ là đối thủ mà còn là người dẫn đường. Đáp án á quân nếu chỉ nghĩ tới cạnh tranh.
+M Ai sống NHỜ người khác thì người kia mất là mình thiệt. Tìm câu nói về sự nhờ vả ("profit from a song that they do not pay for").
+
+@p11.35 946c8c
+S Cổ áo kiểu 1600 từng dùng để định tuổi tranh. Nhưng áo có thể "handed down", mặc muộn hơn nhiều năm.
+S Cách xử lý vải vẽ chỉ thấy từ 1625, càng nghi tranh vẽ muộn.
+S Áo chỉ cho mốc sớm nhất: tranh không vẽ TRƯỚC khi có kiểu cổ ấy. Đáp án D.
+A Học giả phản đối đúng việc dùng áo để tính năm chính xác.
+B Người ở TỈNH mới hay mặc áo truyền lại, nên bà đang gợi ý điều ngược lại.
+C Thời điểm cổ áo thành mốt thì vẫn biết, đó là 1600. Đáp án á quân vì nghe như áo không còn giá trị gì.
+M Một vật cũ trong tranh cho biết "không sớm hơn", không cho biết "đúng lúc". Cùng kiểu với vòng gỗ trên cây đàn.
+
+@p11.36 00f286
+S Người nuôi chó đi bộ nhiều hơn. Nhưng "NOBODY is assigned a dog": họ tự chọn.
+S Có thể người ưa đi bộ mới nuôi chó, người ốm thì không nuôi. Hai nhóm vốn đã khác.
+S So CÙNG một người trước và sau khi có chó thì bỏ được khác biệt ấy: đáp án C.
+A So giữa các thành phố vẫn không biết cái nào có trước.
+B Người chọn chó to hay nhỏ vẫn là tự chọn.
+D Người nuôi chó và người nuôi mèo vẫn là hai loại người khác nhau. Đáp án á quân vì có nhóm để so.
+M Khi lỗi là TỰ CHỌN, cách chữa là so người với chính họ, hoặc chia nhóm ngẫu nhiên.
+
+@p11.37 325004
+S Họ xin phóng viên đừng tới "for fear of being COPIED": giấu để giữ công của mình.
+S Vì không báo nào viết, ủy ban nghi máy chưa từng bay và bỏ qua họ.
+S Sự cẩn thận làm mất đúng thứ nó định giữ: đáp án B.
+A Không có ai được nói là đã chép được máy.
+C Báo chí không đăng gì cả, nên không có lời khen nào.
+D Đối thủ lại công khai trước đám đông và được khen. Đáp án á quân vì có chữ secrecy.
+M Ironically = kết quả NGƯỢC với ý định. Viết ra ý định (giữ công), rồi lật lại (mất công).
+
+@p11.38 fe7560
+S Vết xước chạy theo hướng băng đi.
+S Vết đông tây "cuts ACROSS the first", nên nó có SAU vết bắc nam.
+S Băng đi theo trục bắc nam trước, rồi đông tây: đáp án D.
+A Đổi hướng dần thì vết phải cong dần. Ở đây chỉ có hai bộ thẳng cắt nhau.
+B Đúng hai hướng nhưng ngược thứ tự. Đáp án á quân.
+C Đi cùng lúc thì không có bộ nào nằm đè lên bộ kia.
+M Cái cắt ngang luôn TRẺ hơn cái bị cắt. Còn "or the reverse" là vì một vết xước không cho biết băng đi xuôi hay ngược.
+
+@p11.39 9731f0
+S Chỉ còn thư ông viết cho vợ. Thư bà viết thì "he had BURNED them".
+S Nghe một phía nên cuộc hôn nhân trông như một người nói, một người nghe.
+S Ấn tượng ấy do thư nào còn lại, không hẳn do họ trò chuyện thế nào: đáp án A.
+B Không có câu nào cho biết ông nghĩ gì về vợ, và ông nói mình đốt thư vì "respect".
+C Không có dấu hiệu người viết tiểu sử ghét ông.
+D Giữ đúng mấy chữ how the couple conversed nhưng đặt sai vế. Đáp án á quân.
+M Đáp án dạng X RATHER THAN Y: kiểm cả hai vế. X phải là lời giải thích mới, Y là cách hiểu ngây thơ bị nghi ngờ.

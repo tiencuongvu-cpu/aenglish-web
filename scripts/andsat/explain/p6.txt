@@ -1,0 +1,395 @@
+@p6.1 cf12aa
+S Câu 1 nêu hiện tượng: chó lạc "can sometimes find its way home".
+S Câu 2: nhà khoa học gắn máy quay, vòng định vị "TO LEARN HOW".
+S Phần còn lại là điều họ thấy: lần theo mùi, chạy theo trục bắc nam. Mục đích cả đoạn: kể kết quả tìm hiểu cách chó về nhà.
+A Từ trường chỉ là một phỏng đoán ở câu cuối, và đoạn không giải thích vì sao Trái Đất có nó. Đáp án á quân.
+B Hunting dogs chỉ là những con được theo dõi. Không có giống nào được so sánh.
+D Không có lời khuyên cho chủ nuôi.
+M Main purpose phải phủ được CẢ đoạn. Đáp án chỉ khớp với một câu thì quá hẹp.
+
+@p6.2 555321
+S Phần đầu: bà đổ nút áo ra bàn, kể chuyện từng cái.
+S "YEARS LATER", chiếc lọ về tay Tam, và cậu "could still name every one".
+S Chiếc lọ giữ mối dây giữa hai bà cháu: đáp án B.
+A "Could STILL name every one" nghĩa là cậu nhớ hết.
+C Chiếc lọ tới trong một cái hộp, không có cãi vã.
+D Áo cưới, áo thủy thủ là chuyện của mỗi cái nút, không phải cách làm nút. Đáp án á quân.
+M Truyện ngắn: hỏi chi tiết cuối thay đổi hay xác nhận điều gì. Một đồ vật được nhắc ở cả đầu và cuối thường là sợi dây nối người với người.
+
+@p6.3 f536d0
+S Câu đầu nêu vấn đề: cốc giấy "cannot be recycled with ordinary paper".
+S Câu kế nhắc lớp nhựa. Câu in đậm: lớp ấy "stuck so TIGHTLY... that most recycling plants cannot remove it".
+S Vậy nó cho biết VÌ SAO khó tái chế: đáp án D.
+A Các thành phố ở câu sau, và cũng không được gọi tên.
+B "Look simple" ở đầu dễ kéo về đây, nhưng lớp nhựa dính chặt không nói cốc yếu. Đáp án á quân.
+C Không có chi tiết lịch sử nào.
+M Function = câu này LÀM gì cho đoạn. Đọc câu trước và câu sau, rồi gọi tên vai: nêu vấn đề, cho lý do, cho ví dụ, kết luận.
+
+@p6.4 53e57f
+S Một nông dân ghi thời tiết mỗi tối suốt 51 năm, không học khoa học, không đăng gì.
+S "TODAY climate scientists use his notebooks".
+S Thói quen riêng hóa ra có ích không ngờ: đáp án A.
+B Có nhắc climate, nhưng không câu nào nói khí hậu đổi ra sao. Đáp án á quân.
+C Trạm năm 1960 chỉ để cho thấy vì sao trước đó thiếu số liệu.
+D Đoạn khen một người, không so cả hai nghề.
+M Tìm chỗ lật: nobody noticed, rồi TODAY. Mục đích nằm ở sự đối chiếu ấy.
+
+@p6.5 c7aad5
+S Mở bằng câu hỏi: "Do fish sleep?"
+S Giữa là dấu hiệu: nổi một chỗ, thở chậm, phản ứng chậm, hôm sau nghỉ bù.
+S Kết bằng câu trả lời: "that IS sleep". Đáp án B.
+A Chỗ khó ở câu 2 (không có mí mắt) không phải lời phản bác, và không ai rút lại ý.
+C Có chữ definitions ở câu cuối, nhưng không có lịch sử của từ. Đáp án á quân.
+D Không có câu chuyện hay lời cảnh báo.
+M Với câu hỏi về structure, ghi vai từng câu: hỏi, chứng cứ, đáp. Đáp án đúng phải khớp đủ các khúc và đúng THỨ TỰ.
+
+@p6.6 dd79c2
+S Clara dậy một mình, ra vườn. "The whole garden was HERS."
+S Câu in đậm: chim như chờ xem cô sẽ làm gì.
+S Nó đẩy cảm giác làm chủ lên thêm một bậc: đáp án D.
+A Cô ra cửa bếp khi nhà còn ngủ, nhưng không có chữ nào tả sợ. Đáp án á quân.
+B Lý do dậy sớm không được nêu.
+C Câu này nói chim CHỜ, không nói Clara nghe thấy gì.
+M Chữ even (đến cả) cho biết câu này tăng mức của ý ngay trước. Ý trước là gì thì câu này nhấn cái đó.
+
+@p6.7 43efd3
+S "Some BELIEVE that it makes the water boil faster."
+S "IN FACT, salt raises the boiling point": sai rồi.
+S Mục đích là sửa một niềm tin sai: đáp án C.
+A Mì chỉ là bối cảnh, không có cách làm mì.
+B Không có mẹo đun nhanh.
+D Tác giả còn nêu lý do NÊN cho muối: ngon hơn. Đáp án á quân nếu đọc thiếu câu cuối.
+M Khuôn some believe... in fact... luôn phục vụ mục đích sửa hiểu lầm: correct, challenge, dispel a belief.
+
+@p6.8 9e8792
+S Các câu trước: từng con polyp làm một cái cốc nhỏ, con mới xây lên trên.
+S Câu in đậm: "over THOUSANDS of years", thành rạn san hô "visible from SPACE".
+S Từ rất nhỏ và chậm ra rất lớn: đáp án A.
+B "When it dies" có ở câu trước, nhưng không câu nào nói vì sao chết.
+C Garden of stones chỉ là cách ví cả rạn san hô ở câu đầu. Đáp án á quân.
+D Không có loài nào khác được nhắc.
+M Câu cuối đoạn mô tả quá trình thường cho KẾT QUẢ hoặc tầm vóc. Cặp small cups và visible from space làm nổi sự chênh lệch.
+
+@p6.9 10c113
+S Câu đầu: có thư viện nay cho mượn nhiều thứ hơn sách.
+S Tiếp theo là ví dụ (khoan, lều, máy may), lý do, và số lượt mượn.
+S Cả đoạn tả một dịch vụ mới: đáp án B.
+A Có a library card, nhưng không chỉ từng bước mượn. Đáp án á quân.
+C Không đòi thêm tiền mua sách.
+D Khoan được mượn nhiều hơn một cuốn tiểu thuyết là chi tiết vui, không phải lời than.
+M Hỏi GIỌNG: kể, khen, chê, hay khuyên? Đoạn này kể. Loại ngay argue và complain khi không có lời tranh luận hay than phiền.
+
+@p6.10 525780
+S Câu 1: người và thành tựu (ảnh tinh thể tuyết đầu tiên).
+S Câu 2 tới 4: cách làm, số lượng, cái giá.
+S Câu cuối: "scientists STILL consult his images". Đáp án C.
+A Không có niềm tin nào về tuyết bị bác.
+B "Neighbors thought him odd" là điều trái với danh hiệu. Đoạn có kể chuyện đời ông nên dễ nhầm. Đáp án á quân.
+D Kính hiển vi, kho lạnh là cách ông làm được, không phải giải pháp thất bại.
+M Kiểm từng KHÚC của đáp án. Chỉ cần một khúc không có trong đoạn là loại cả câu.
+
+@p6.11 8d54e9
+S Người lái xe CHỜ hỗn loạn, mà "the OPPOSITE has happened".
+S Câu in đậm: không có đèn thì họ chậm lại, nhìn nhau, nhường nhau.
+S Nó giải thích vì sao lại tốt: đáp án A.
+B Tác giả tin kết quả, còn nêu thêm số tai nạn giảm.
+C Không nói chọn ngã tư thế nào.
+D Câu này tả trật tự, ngược với hỗn loạn. Đáp án á quân vì chaos đứng ngay trên.
+M Sau một kết quả bất ngờ, câu kế thường trả lời "vì sao lại thế". Without X, people do Y là cách nêu cơ chế.
+
+@p6.12 2191c6
+S Ông dạy địa lý ba mươi năm, thuộc hết về biển, mà "WITHOUT having seen the sea".
+S Được tặng vé, ông cất vào ngăn bàn, không nhắc tới "until everyone had FORGOTTEN to ask".
+S Ông né việc gặp biển thật: đáp án D.
+A Ông vẽ được bờ biển Chile từ trí nhớ.
+B Ông cảm ơn nồng nhiệt, và món quà rất hợp. Chuyện cất vé dễ làm ta đổ lỗi cho quà. Đáp án á quân.
+C Chuyện của một người, không phải yêu cầu của nghề.
+M Với nhân vật, nhìn HÀNH ĐỘNG cuối, không nhìn lời nói. Hint at báo ý ngầm: tác giả không nói thẳng ông ngại.
+
+@p6.13 05e475
+S Du khách "ASSUME that no one planned them".
+S Hồ sơ "tell ANOTHER story": hội đồng quy định bề rộng, chỗ cong.
+S "What LOOKS like accident was often POLICY": bác giả định. Đáp án B.
+A Không khuyên thành phố ngày nay.
+C Tiền phạt dành cho chủ nhà lấn đường. Chi tiết xe đẩy chỉ giải thích chỗ cong. Đáp án á quân.
+D Du khách thích phố cổ chỉ là câu dẫn vào.
+M Assume, tell another story, looks like... was...: ba dấu hiệu của bài lật một giả định. Chọn challenge an assumption.
+
+@p6.14 371f83
+S Câu 1: voi được đồn là nhớ giỏi, chuyện kể rất nhiều.
+S Câu 2: chuyện kể "are NOT measurements". Chê loại bằng chứng ấy.
+S Câu 3: "To TEST the idea", chuyển sang thí nghiệm. Đáp án D.
+A Kết luận là voi nhận ra khoảng một trăm con khác, ở câu cuối.
+B Không có lý do chọn Kenya.
+C Câu này nói chuyện kể không phải phép đo, không nói chúng bịa ra. Đáp án á quân.
+M Chữ however cho biết câu 2 hãm câu 1 lại. Vai hay gặp: nêu điểm yếu của bằng chứng cũ để mở đường cho bằng chứng mới.
+
+@p6.15 bb3ee3
+S Các mốc nối nhau: mùa hè trữ tinh bột, cuối đông thành đường, trời ấm nhựa chảy, rồi đun thành siro.
+S Đó là một quá trình từ cây tới sản phẩm.
+S Đáp án A.
+B Cần bốn mươi lít nhựa nghe như khó khăn, nhưng chỉ là con số, không ai phải giải quyết. Đáp án á quân.
+C Không có tranh luận.
+D Chỉ có một cách lấy nhựa.
+M Summer, late winter, on days when...: từ chỉ thời gian nối tiếp nhau báo cấu trúc theo trình tự. Tìm đáp án có traces the stages, describes a process.
+
+@p6.16 4c8e0c
+S Ba lời khuyên quen: viết ra, kể bạn bè, tưởng tượng mình thành công.
+S "The LAST of these may do HARM", và thí nghiệm cho thấy người tưởng tượng điểm cao học ÍT hơn.
+S Lời khuyên phản tác dụng: đáp án C.
+A Đoạn không nói về niềm vui khi ĐÃ có điểm. Chữ pleasant là bẫy.
+B Đoạn chê cách tưởng tượng kết quả, không chỉ cách làm. Đáp án á quân.
+D Viết mục tiêu ra không được thử trong nghiên cứu.
+M Backfire = phản tác dụng. Danh sách ba thứ rồi the last of these: đoạn chỉ nói về thứ cuối.
+
+@p6.17 688737
+S Người cha nói về radio như người: con này "stubborn", con kia "spoiled".
+S Câu in đậm: radio không nói nữa, nhưng vẫn đang NGHE.
+S Vẫn là lối nói ấy, đi xa thêm: đáp án A.
+B Người nghe ở đây là chiếc radio.
+C "Stopped talking" là cách nói radio hỏng, nhưng không câu nào nói ông chịu thua. Đáp án á quân.
+D Lời nói ấy cho thấy ông thương chúng hơn.
+M Extend = tiếp và mở rộng ý đã có. Khi câu in đậm cùng giọng với các câu trước, tìm đáp án có extends, reinforces.
+
+@p6.18 1a6553
+S Kỹ sư muốn xét cầu sau năm mươi năm, xem có dễ BẢO TRÌ không.
+S "Beauty is easy to photograph. Maintenance is NOT, and SO it is rarely discussed."
+S Cho lý do vì sao điều quan trọng này bị lờ đi: đáp án D.
+A Không có cây cầu cụ thể nào.
+B Hiểu quá sát chữ photograph. Không ai mời thợ ảnh tới.
+C Câu đối lập vẻ đẹp với bảo trì, không nói cầu đẹp thì dễ bảo trì. Đáp án á quân.
+M Chữ so trong câu in đậm cho luôn quan hệ: không chụp được, NÊN ít ai nói. Đáp án phải giữ quan hệ nhân quả ấy.
+
+@p6.19 27b0d1
+S Cáo tới, chim bố mẹ lê đi như gãy cánh, dụ cáo xa tổ.
+S Dụ đủ xa thì "recovers at once". Chim con nằm im ít khi bị tìm thấy.
+S Cách bảo vệ con: đáp án C.
+A Cáo bị lừa về CÁI CÁNH, không nhầm chim với con khác.
+B Không có chim làm tổ trên cây.
+D "AS THOUGH it were broken": chỉ là giả vờ. Đáp án á quân nếu bỏ sót as though.
+M As though + were: điều không có thật. Hỏi hành vi lạ ấy nhằm gì, câu trả lời chính là mục đích của đoạn.
+
+@p6.20 500631
+S Câu đầu là nhận định chung: phim câm "were NOT silent".
+S Rồi ví dụ: dàn nhạc (ngắn), pianist (dài hơn), benshi (kỹ nhất).
+S Nhận định + ví dụ ngày càng chi tiết: đáp án B.
+A Thiếu tiếng thu sẵn nghe như vấn đề kỹ thuật, nhưng không có phát minh nào được kể. Đáp án á quân.
+C Không so với phim về sau.
+D Benshi là tên một nghề, không phải một người.
+M Đếm số câu dành cho mỗi ví dụ. Cụm with examples of increasing detail chỉ kiểm được khi bạn nhìn độ dài của chúng.
+
+@p6.21 7ecf14
+S Câu trước: "PART of the reason" là mật ong ít nước.
+S Câu in đậm: ong cho "the REST of the reason".
+S Nó nối nguyên nhân một với nguyên nhân hai: đáp án B.
+A Chủ ngữ là bees, không phải người đặt mật vào mộ.
+C Câu này báo sắp có ý mới, không tóm ý cũ. Đáp án á quân.
+D Rest là phần còn lại, tức bổ sung. Không bác nguyên nhân đầu.
+M Câu ngắn nằm giữa hai ý thường là cầu nối. Tìm cặp chữ: part of và the rest of, one và another, first và second.
+
+@p6.22 318065
+S Bà chủ nói mọi người tốt lắm, lặp BA lần, giọng như "reading a notice aloud".
+S Cửa sổ không mở được. Sau cửa có ai khắc một hàng vạch nhỏ.
+S Cảnh vật không khớp lời nói: đáp án A.
+B Lời bà giống đọc thông báo, nhưng không có quy định nào. Đáp án á quân.
+C Không có chữ nào tả nhẹ nhõm. Chi tiết toàn gây lo.
+D Họ vừa gặp nhau.
+M Trong truyện, người viết ít khi nói "đáng ngờ lắm". Gom các chi tiết lạ lại, hỏi chúng cùng gây cảm giác gì.
+
+@p6.23 777593
+S Các điểm chết tụ quanh máy bơm Broad Street. Nhưng "a few did NOT fit".
+S Câu in đậm: những người ấy vẫn cố đi lấy nước ở Broad Street vì thích vị.
+S Ngoại lệ hóa ra lại khớp: đáp án C.
+A Không nói cách vẽ bản đồ.
+B Snow tới thăm các gia đình, nhưng không ai nghi ngờ ông.
+D Có nhắc other pumps, nhưng chỉ một đợt dịch. Đáp án á quân.
+M Account for ở đây = giải thích được. Khuôn: quy luật, vài trường hợp lệch, lời giải cho chỗ lệch. Quy luật mạnh lên.
+
+@p6.24 380d4f
+S "It is EASY to laugh" ở phim dạy trẻ chui gầm bàn.
+S "BUT officials of the time knew" phần lớn người ở xa tâm nổ, nguy hiểm chính là kính vỡ.
+S Vậy chui gầm bàn có lý: đáp án D.
+A Không đề nghị trường ngày nay làm lại. Đáp án á quân, vì đoạn có bênh việc ấy.
+B Không kể trẻ em phản ứng ra sao.
+C Đoạn bênh các quan chức, không buộc tội.
+M It is easy to laugh/criticize... But...: tác giả sắp bênh. Mức bênh vừa phải (had SOME basis) thường là đáp án đúng.
+
+@p6.25 3a33ab
+S Các câu trước: nhện gảy tơ, hỏng thì đổi nhịp, được thì lặp lại.
+S Câu cuối gọi việc ấy là "running EXPERIMENTS", dù não nhỏ hơn hạt anh túc.
+S Một cách nhìn bất ngờ về điều vừa tả: đáp án D.
+A Không có lý do nào về việc thích ăn nhện.
+B Tác giả không nghi ngờ quan sát.
+C Câu cuối không thêm cách săn mới, nó đặt tên cho cách đã kể. Đáp án á quân.
+M In effect = thực chất là. Cụm này báo một lời DIỄN GIẢI, không phải sự kiện mới.
+
+@p6.26 9f2893
+S Thói quen: đọc trang cuối trước.
+S Phản ứng: người mê hồi hộp "are HORRIFIED".
+S Nghiên cứu: biết trước vẫn thấy hay hơn chút. Bênh thói quen. Đáp án B.
+A Hai nhóm được so về độ THÍCH, không phải tốc độ. Đáp án á quân.
+C Không kể thói quen này có từ đâu.
+D Không nói thể loại nào mất người đọc.
+M Cả bốn đáp án cùng khuôn "describes..., then presents findings that...". Chỉ cần so khúc SAU: findings cho thấy điều gì?
+
+@p6.27 0be6a4
+S Đồng hồ chạy nhanh bảy phút, ai cũng quen trừ đi.
+S Sửa cho ĐÚNG thì nửa thị trấn trễ. Hội đồng bỏ phiếu chỉnh SAI lại.
+S Chuyện vui: thói quen chung thắng sự chính xác. Đáp án C.
+A Không nhắc tiền sửa, và giọng không chê.
+B Có tàu hỏa, nhưng hãng tàu không cố làm gì. Đáp án á quân.
+D Thợ sửa xong trong một đêm, không khó.
+M Kết cục ngược đời (bỏ phiếu cho cái sai) là dấu hiệu của chuyện hài. Chọn đáp án giữ được giọng amusing.
+
+@p6.28 b8b3e2
+S Ví dụ: người ta tự tin vẽ xe đạp mà vẽ sai, cả người đạp mỗi ngày.
+S Câu cuối dùng "WE tend to" và "a THING": nói chung, không còn nói riêng xe đạp.
+S Bài học rút từ ví dụ: đáp án A.
+B Nó không kể thêm lỗi vẽ nào. Đáp án á quân vì có chữ mistake.
+C Không khuyên tập vẽ.
+D Không bàn thiết kế xe.
+M Chuyển từ danh từ cụ thể (bicycle, chain) sang chữ chung (we, a thing, it) là dấu hiệu câu kết luận tổng quát.
+
+@p6.29 33144a
+S Câu 1: gọi ngôn ngữ "dying" là mượn hình ảnh sinh học, "and the figure MISLEADS".
+S Thật ra ngôn ngữ mất vì cha mẹ, "often under PRESSURE", chọn nói tiếng khác.
+S Câu in đậm: gọi vậy là "to EXCUSE whoever applied the pressure". Cái hại của phép ẩn dụ: đáp án B.
+A Câu này coi áp lực là nguyên nhân thật, không hạ thấp nó.
+C Parents decide nằm ở câu trước, nhưng câu in đậm chỉ vào NGƯỜI GÂY ÁP LỰC. Đáp án á quân.
+D Không nhường gì cho phép ẩn dụ.
+M To describe this as X is to do Y: gọi như thế tức là làm điều Y. Y xấu thì câu này nêu cái hại của cách gọi.
+
+@p6.30 d2f711
+S Edith mua giá vẽ, cửa sổ trời, bỏ đường, chọn lò sưởi, đọc tiểu sử.
+S Hai năm rồi, "nothing remained BUT TO BEGIN": vẫn chưa vẽ nét nào.
+S Giọng trêu nhẹ: đáp án C.
+A Nỗi khổ là của "the masters", cô chỉ gạch chân.
+B Cô vẫn hăng, chỉ là hăng chuẩn bị. Đáp án á quân.
+D Chưa vẽ thì chưa thành thạo. Chữ thoroughness nghe như khen, nhưng là khen mỉa.
+M Câu kết ngắn lật cả danh sách dài phía trước: kiểu hài của SAT. Đọc danh sách rồi hỏi: việc CHÍNH đã làm chưa?
+
+@p6.31 7bacce
+S Câu đố: con tàu thay từng tấm ván có còn là nó? Nghe như trò chơi.
+S "BUT museums... MUST answer it": thay cánh quạt máy bay hay giữ nguyên.
+S "Case by case, and RARELY to everyone's satisfaction". Đáp án A.
+B Có tranh cãi ở bảo tàng, nhưng tác giả không đứng về bên nào. Đáp án á quân.
+C Không kể câu trả lời nào của triết gia.
+D Tác giả cho thấy câu đố quan trọng, không khuyên bỏ.
+M Ba khúc: trừu tượng, thực tế, không có một lời giải. Khúc CUỐI của đáp án hay sai nhất, nên kiểm nó trước.
+
+@p6.32 cbb925
+S Các sách khác nói về thợ mỏ. Whitcomb "has turned INSTEAD to the laundry bills".
+S Có chị giặt đồ kiếm một tháng bằng thợ mỏ cả năm.
+S "The washtubs... made FORTUNES", dựng nên thị trấn. Đáp án D.
+A Giá giặt cao hơn giá mua áo là chi tiết để thấy nghề giặt có lãi.
+B Đoạn cho thấy họ kiếm khá, không kể nỗi khổ. Đáp án á quân vì nghĩ tới phụ nữ thời ấy dễ nghĩ tới khổ.
+C Thợ mỏ có tìm được vàng, chỉ là được nói tới nhiều quá.
+M Accounts dwell on X; she has turned instead to Y: mục đích là đưa Y, nhóm bị bỏ quên, ra ánh sáng.
+
+@p6.33 eaf6f3
+S Rutherford CHỜ hạt đi xuyên hết. Gần như tất cả đúng thế.
+S Câu in đậm: "a very few came STRAIGHT BACK". Không ai ngờ.
+S "FROM THIS HANDFUL... he concluded": kết luận dựa vào đúng vài hạt ấy. Đáp án A.
+B Cái xác nhận dự đoán là câu TRƯỚC, không phải câu này.
+C Hạt bật lại là phát hiện, không phải lỗi.
+D Nó là ngoại lệ về số lượng, nhưng kết luận lại giải thích chính nó. Đáp án á quân.
+M Tìm chỗ đoạn nhắc lại câu in đậm về sau. This handful trỏ ngược về a very few và cho biết vai của nó.
+
+@p6.34 8b86f8
+S Độc giả chê cái kết "abrupt".
+S Tác giả chỉ ra: chương đầu cũng có cửa đóng, tàu đi. "The book does NOT break off."
+S "It comes ROUND": nó khép vòng. Gói lời đáp của tác giả. Đáp án D.
+A Không nói chương nào viết trước.
+B Comes round nghe như đi vòng, nhưng IT là cuốn sách, không phải nhân vật. Đáp án á quân.
+C Lời chê là cụt ngủn, câu này nói ngược lại.
+M Câu in đậm ngắn: tìm it thay cho gì, rồi đọc câu ngay trước. Does not X. It Y: Y là lời đáp cho X.
+
+@p6.35 12f2ab
+S Sách hướng dẫn đổi chữ: "silence", rồi "reserve", rồi "calm". Cả chương chỉ đổi đúng chỗ này.
+S Dân đảo đổi chăng? "It is LIKELIER that the VISITORS had."
+S Sách là hồ sơ tốt về "the people who BOUGHT it". Đáp án B.
+A "A POOR record of the place": tác giả không cho là chính xác hơn.
+C Đây là điều tác giả nêu ra rồi gạt đi. Đáp án á quân.
+D Giờ phà sai chỉ để thấy người ta không sửa gì khác.
+M One might conclude X. It is likelier Y: tác giả chọn Y. Đáp án khớp với X là bẫy.
+
+@p6.36 fbcec6
+S Bạch tuộc không xương mà tạo được khớp như vai, khuỷu, cổ tay.
+S Hai nhánh tách nhau "more than FIVE HUNDRED MILLION years ago".
+S Cả hai cùng tới cái khuỷu, "suggests that it is a GOOD IDEA": suy ra nó hữu ích. Đáp án C.
+A "Something very like a shoulder": tác giả chấp nhận so sánh.
+B Tác giả cần hai nhóm XA nhau thì lập luận mới mạnh.
+D Nếu thừa hưởng thì không thể nói "both ARRIVED AT". Đáp án á quân.
+M Hai loài xa nhau, cùng một lời giải: bằng chứng rằng lời giải ấy tốt. Chữ suggests báo suy luận (inference).
+
+@p6.37 478884
+S Bữa tối nói chuyện thời tiết, than, hoa hồng. Ai cũng gượng.
+S "Nothing was said about the letter WITH SUCH CARE... THAT" tới đứa nhỏ nhất cũng hiểu.
+S Càng giấu càng lộ: đáp án B.
+A Họ nói chuyện khác, nhưng đầu vẫn nghĩ tới thư. Đáp án á quân.
+C Im lặng "with such care" thì không phải quên.
+D Đứa trẻ không hỏi gì.
+M Khuôn such X that Y nằm vắt qua cả câu dài. Ghép lại: cẩn thận tới mức ai cũng biết. Nghịch lý ấy là mục đích.
+
+@p6.38 a57b5f
+S Múi giờ hứa hết lộn xộn, "and for the RAILWAYS they DID".
+S "For FARMERS they ended NOTHING", lại sinh ra người "late".
+S Thành công ở một nơi, khác hẳn ở nơi kia: đáp án A.
+B Có confusion, nhưng không kể các bước xóa nó.
+C Nông dân không được lợi gì.
+D Nông dân chịu phiền, nhưng đoạn không kể họ chống hay đường sắt ép. Đáp án á quân.
+M For the railways... For farmers...: hai câu đứng cạnh, cùng khuôn, khác kết quả. Đáp án phải có hai settings.
+
+@p6.39 3645ca
+S Xem video, người ta bỏ sót con khỉ đột. Thường coi là bằng chứng ta nhìn kém.
+S "It might as easily be offered as proof of something MORE FLATTERING": tác giả đổi cách nhìn.
+S Câu in đậm: trí óc để ý mọi con khỉ thì không đếm xong gì cả. Bênh sự tập trung. Đáp án D.
+A "They DID it": họ làm đúng lời dặn.
+B Đây là quan điểm THƯỜNG GẶP mà tác giả đang rời khỏi. Đáp án á quân.
+C Không đề nghị sửa thí nghiệm.
+M Flattering = đáng tự hào hơn. Tìm chỗ tác giả đổi hướng rồi xếp câu in đậm vào phe nào.
+
+@p6.40 55b98a
+S Người ta cho rằng bà gần như ngừng sáng tác vì con cái. "That is PART of the truth."
+S "BUT she spent those same years transcribing American folk songs", nghe từng đĩa hàng chục lần.
+S Câu in đậm: bà vẫn đi tìm âm thanh mới, chỉ là "SOMEWHERE ELSE". Nhìn lại quãng bị coi là gián đoạn. Đáp án C.
+A Tác giả công nhận bốn đứa con chiếm thời gian.
+B Không chỗ nào coi dân ca là kém giá trị. Đáp án á quân.
+D Không nói bà học ký âm ra sao.
+M Scholars long blamed... But...: bài đưa cách hiểu mới. Reinterpret = giữ sự kiện, đổi ý nghĩa.
+
+@p6.41 83bd5b
+S Báo đăng thư giận dữ: mặt trời có phải xin phép công ty không.
+S Người ta hay trích "for their COMEDY".
+S "They might ALSO be read as the last protests" của người mất giờ trưa riêng. Đề nghị xem nghiêm túc. Đáp án C.
+A "Owned their own noon" là giọng thông cảm với người viết thư.
+B Tác giả coi họ phản đối thật lòng. Giọng thư hài nên dễ nhầm. Đáp án á quân.
+D Đường sắt chia múi vì sao thì không bàn ở câu này.
+M Often read as X. Might also be read as Y: câu cuối đề nghị một cách đọc khác. Y ở đây là sự mất mát.
+
+@p6.42 06c026
+S Hỏi: máy có biết chán không?
+S Ca thực tế: robot chỉ thích cái mới sẽ đứng mãi trước màn hình nhiễu. Kỹ sư phải dạy nó biết chán.
+S Kết luận chung: chán là công cụ của tò mò. Đáp án B.
+A Không có câu trả lời sai nào từng được tin. Đáp án á quân.
+C Không nêu nhiều đáp án trái nhau.
+D Robot "is NOT malfunctioning", nên không phải chuyện lỗi của kỹ sư.
+M "It appears" ở câu cuối mở kết luận chung. Ba khúc: hỏi, ca cụ thể, bài học.
+
+@p6.43 c2c744
+S Ông chín mươi tuổi, trồng cây óc chó phải mười lăm năm mới có quả.
+S Ông TỰ nói ra con số trước, rồi "goes back to digging, as CHEERFUL as..." người thắng cuộc.
+S Vui với việc mà mình có thể không thấy kết quả: đáp án D.
+A Ai nhắc giống năm năm có quả, ông cảm ơn rồi thôi. Tác giả không khuyên.
+B "Won an argument" chỉ tả vẻ mặt vui. Không ai cãi.
+C Ông biết rõ, còn nói trước. Đáp án á quân nếu tính nhẩm mà quên đọc câu ba.
+M Portray a man who...: cả bốn đáp án tả người, nên kiểm từng vế sau who với chi tiết. Một chi tiết trái là loại.
+
+@p6.44 d5599f
+S Chuyện lạ: đồng hồ thấy mạch đập trong cái KHĂN.
+S Cách máy chạy: chiếu sáng, tìm nhịp trong tín hiệu nhiễu.
+S Nguyên nhân: phần mềm chỉ học trên cổ tay, "had NEVER been taught" rằng có thể không có mạch. Đáp án A.
+B Ánh sáng xanh hoạt động tốt, máu có hút nó. Lỗi ở chỗ khác.
+C Nó được huấn luyện trên cổ tay, nên đoạn không nói nó sai ở đó. Đáp án á quân.
+D Không có bệnh viện nào.
+M Khuôn: hiện tượng lạ, cách máy hoạt động, chỗ hổng. Câu cuối sau chữ BUT giữ lời giải thích thật.

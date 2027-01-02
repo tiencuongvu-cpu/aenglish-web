@@ -23,7 +23,7 @@ E Người đóng thuyền là "Mia and her cousins", số nhiều. Đại từ 
 P The new library has a garden on ______ roof, where visitors can read in the sun. Rainwater runs from the garden into a tank in the basement, where it is stored for use in dry weeks.
 + its
 - it's || It's = it is.
-- their || It's = it is: "on it is roof" không có nghĩa.
+- their || Số nhiều; the library là một thư viện, số ít.
 - its' || Its' không tồn tại trong tiếng Anh; its đã là từ sở hữu rồi.
 E Sở hữu của the library (số ít): its, không có dấu phẩy trên.
 #FSS E

@@ -69,7 +69,12 @@ W.next = () => {
   return { href: '#' + PAGE[id][0], name: PAGE[id][1], week: w.t, step: STEP[p] };
 };
 /* where to start, from the diagnostic: 22 Medium questions, so it can tell "not ready" from "ready", but not 1400 from 1500 */
-W.advice = R => { const x = share(R); return x < .5
+const CLASS = 'Học cùng lớp thì có thầy cô dạy, giao bài, chấm và theo sát từng tuần.';
+W.advice = R => { if (R.total) return R.total < 1000
+  ? { t: 'Nên học chặng nền tảng trước', d: 'Điểm ước lượng của bạn dưới 1000. Bốn tuần tự học miễn phí sẽ giúp phần ngữ pháp, từ vựng và tiếng Anh Toán chắc hơn trước khi vào khóa.', href: '#nen-tang', b: 'Mở chặng nền tảng' }
+  : R.total < 1450 ? { t: 'Điểm này hợp với khóa Basic 1450', d: `Khóa đi hết 30 kỹ năng trong 12 tuần. ${CLASS}`, href: '#khoa-1450', b: 'Xem khóa Basic 1450' }
+  : { t: 'Bạn đã sẵn sàng cho khóa Intensive 1600', d: `Từ mức này, điểm tăng nhờ không mất câu nào ở nhóm khó và cực khó. ${CLASS}`, href: '#khoa-1600', b: 'Xem khóa Intensive 1600' };
+  const x = share(R); return x < .5
   ? { t: 'Bắt đầu từ chặng nền tảng', d: 'Bạn đúng chưa tới một nửa số câu mức vừa. Bốn tuần tự học miễn phí sẽ giúp phần ngữ pháp, từ vựng và tiếng Anh Toán chắc trước khi vào khóa.', href: '#nen-tang', b: 'Mở chặng nền tảng' }
   : x < .9 ? { t: 'Bạn hợp với khóa Basic 1450', d: 'Bạn đã có nền. Khóa này đi hết 30 kỹ năng trong 12 tuần. Các kỹ năng sai ở dưới là chỗ cần chú ý nhất.', href: '#khoa-1450', b: 'Xem khóa Basic 1450' }
   : { t: 'Làm một mock test để chọn khóa', d: 'Bạn làm rất tốt các câu mức vừa. Bài này chưa đủ khó để biết bạn đã tới 1450 chưa. Mock test từ 1450 trở lên thì vào Intensive 1600, dưới mức đó thì học Basic 1450.', href: '#thi-thu', b: 'Mở phòng thi thử' }; };
@@ -80,5 +85,7 @@ W.path = (now, goal, n) => {
   else if (now < 1350) { if (!add(15, 12)) return null; } else if (now < 1450) { if (!add(15, 7, `${link(15)}, bắt đầu từ tuần 6. Kỹ năng nào của năm tuần đầu còn yếu thì tự ôn.`)) return null; } else if (!add(16, 8)) return null;
   if (now < 1450 && goal > 1450) add(16, 8, `${link(16)}, khi mock test đã ổn định từ khoảng 1450. Chưa tới thì ôn lại các kỹ năng yếu của khóa Basic.`); if (at <= n) L.push(at === n ? [`Tuần ${n}`, 'Một mock test trên Bluebook đầu tuần. Ba ngày cuối chỉ ôn sổ lỗi.'] : [`Tuần ${at} đến ${n}`, 'Mỗi tuần một mock test, có ít nhất hai đề trên Bluebook. Ba ngày cuối chỉ ôn sổ lỗi.']); return L;
 };
+/* who still needs the advice: not staff, and not a student whose class already gives the path */
+W.guide = () => { const A = root.Access; return !A.staff() && !(A.member() && (A.course('S15') || A.course('S16'))); };
 root.Program = W;
 })(window);

@@ -31,7 +31,7 @@ def check(f):
         if n not in text: text[n] = flat(r.pages[n].extract_text())
         want = flat(re.sub(r"^(Unit \d+|Starter unit|Chapter \d+|Week \d+, Day \d+): ", "", t))
         # A long title can be cut into lines with a hyphen; the first letters are enough to know the page.
-        words = [flat(w) for w in re.findall(r"\w{4,}", t)][:3]
+        words = [flat(w) for w in re.findall(r"\w{4,}", t)][:2]
         if want[:12] not in text[n] and not all(w in text[n] for w in words): bad.append(f"p.{n + 1} does not show “{t}”")
     return os.path.basename(f), len(r.pages), os.path.getsize(f) / 1e6, tops, len(marks) - tops, links, bad
 

@@ -6,9 +6,11 @@
 | Khi nào | Đo gì | Dùng để |
 | Mỗi buổi | Câu hỏi cuối giờ | Biết ai chưa hiểu, gọi lại ở buổi sau |
 | Mỗi tuần | Số câu đã chữa kỹ, số lỗi tới hạn còn lại | Biết ai đang hụt nhịp |
-| Ba tuần một lần | Mock test | Xem bản đồ kỹ năng, chỉnh kế hoạch |
+| Cuối mỗi tuần không có đề thi thử | Bài kiểm tra 12 câu trên trang, 17 phút, đúng từ 10 câu là đạt | Chưa đạt thì xem lại đúng bài của kỹ năng sai, hôm sau làm lại |
+| Basic 1450: tuần 3 (mock test 1), 6 (đề Reading and Writing 2), 8 (đề Toán 1), 9 (mock test 3), 11 (đề Toán 2), 12 (mock test 4) | Đề thi thử đúng giờ | Xem bản đồ kỹ năng, chỉnh kế hoạch |
+| Intensive 1600: tuần 1 (mock test 5), 4 (mock test 7), 7 (đề Toán 10) | Đề thi thử đúng giờ | Xem bản đồ kỹ năng, chỉnh kế hoạch |
 | Cuối khóa | Đề chính thức trên Bluebook | So với mục tiêu |
-> warn Đừng cho thi thử dày hơn hai tuần một lần trong khóa Basic 1450. Đề mới chỉ đo, không dạy. Tiến bộ đến từ phần chữa.
+> warn Đừng cho thêm đề đầy đủ ngoài lịch này. Đề mới chỉ đo, không dạy. Tiến bộ đến từ phần chữa.
 ## Khi một học sinh đứng yên ba tuần
 1. Xem **thời gian học thật**, không phải thời gian hứa.
 2. Xem sổ lỗi: lỗi mới hay lỗi cũ lặp lại? Lỗi cũ nghĩa là chữa chưa tới.

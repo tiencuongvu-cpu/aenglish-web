@@ -2,6 +2,7 @@
 % part: Phần 5: Vào phòng thi
 % desc: Mỗi ngày 60 phút: học, làm, chữa. Phần chữa quan trọng nhất
 > en One hour a day. Half of it goes to understanding your mistakes. || Mỗi ngày một giờ. Một nửa dành để hiểu lỗi của mình.
+> warn **Kế hoạch này dành cho bạn tự học bằng sách, không theo khóa nào.** Bạn đang học khóa Basic 1450 hoặc chặng nền tảng thì theo chương trình tuần trên trang, vì thứ tự các chương ở đó khác.
 | Tuần | Học | Luyện |
 | 1 | Chương 1 đến 3; Ngữ pháp 1 đến 4 | Bài chẩn đoán, tập tháo câu dài mỗi ngày |
 | 2 | Chương 4, 5; Ngữ pháp 5 đến 8 | 20 câu mỗi dạng, chưa tính giờ |

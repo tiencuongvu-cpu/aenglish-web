@@ -24,12 +24,12 @@ Site: `public/andsat` (static). Open `/andsat`.
 
 ## Math
 
-- `public/andsat/js/mathgen.js`: 378 templates over the 19 math skills. A question is template id + seed (`m.<tpl>.<seed>`, `.s` = typed answer), and the answer is computed, never typed in.
+- `public/andsat/js/mathgen.js`: 467 templates over the 19 math skills. A question is template id + seed (`m.<tpl>.<seed>`, `.s` = typed answer), and the answer is computed, never typed in.
 - New template: `t(id, skill, 'E|M|H|X', k => ({ q, fig, a, w: [[wrong, why], ...], s: [steps], tip, d: desmos, think, spr, ok }))`. Every wrong choice says why it is wrong; `ok` checks the answer a second way; `k.need(...)` retries with other numbers. `MORE` adds a quick method, Desmos method or way of thinking to older templates.
-- Never rename or reuse a template id: saved mistakes and set codes point to it. New templates go at the very end of the list.
+- Never rename or reuse a template id: saved mistakes and set codes point to it. New templates go at the very end of the list. `MathGen.retired` lists templates that new sets (release `RET` in `engine.js` and later) and new mock tests no longer use; old codes and results still need them, so never delete one.
 - `node scripts/andsat/check-math.js` makes 600 questions per template; `check-math.js 0/4` ... `3/4` run a quarter each, side by side.
 
-- Hard sets and worked solutions: `mq/h1.txt` … `h4.txt` hold 4 Hard and 4 Extreme hand-written questions for each skill (`G =expr` in a block draws a figure with `MathGen.figs`); `solved.txt` holds 2 long worked solutions for each skill. `build-mathpath.js` (after `build-rw.js`) checks them and writes `public/andsat/js/mathpath.js`: `MathPath.SK[skill] = { solved, sets }`. `mq/u1.txt` … `u3.txt` hold 4 questions a skill that are harder than the real test (third set, "Bộ vượt đề thật"); `MathPath.LONG` = two 30-question, 50-minute modules made from them. Never change the questions of a set that is live, and keep the order in the `h` files.
+- Hard sets and worked solutions: `mq/h1.txt` … `h4.txt` hold 4 Hard and 4 Extreme hand-written questions for each skill (`G =expr` in a block draws a figure with `MathGen.figs`); `solved.txt` holds 2 long worked solutions for each skill. `build-mathpath.js` (after `build-rw.js`) checks them and writes `public/andsat/js/mathpath.js`: `MathPath.SK[skill] = { solved, sets }`. `mq/u1.txt` … `u3.txt` hold 4 questions a skill that are harder than the real test (third set, "Bộ vượt đề thật"); `MathPath.LONG` = two 30-question, 50-minute modules made from them. The fourth set ("Bộ vượt đề thật 2", `TOP2`) and long modules 3 and 4 (`LONG2`, live as M6 and M7) come from the Extreme templates added in release 5. Never change the questions of a set that is live, and keep the order in the `h` files.
 
 ## Books (`#sach`)
 

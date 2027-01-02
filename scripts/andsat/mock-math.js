@@ -6,7 +6,7 @@
 const fs = require('fs'), path = require('path'), at = p => path.join(__dirname, '../../public/andsat', p), FILE = at('js/engine.js');
 const E = require(FILE), MG = require(at('js/mathgen.js')); E.setRW(JSON.parse(fs.readFileSync(at('../../private/andsat/rw.json'))));
 const { FIRST, PLAN, HARDER, table } = E.mockMath, ORDER = 'EMHX', T = MG.templates, IX = Object.fromEntries(T.map((t, i) => [t.id, i]));
-const by = {}; T.forEach(t => { ((by[t.skill] = by[t.skill] || {})[t.d] = by[t.skill][t.d] || []).push(t); });
+const by = {}; T.filter(t => !MG.retired.has(t.id)).forEach(t => { ((by[t.skill] = by[t.skill] || {})[t.d] = by[t.skill][t.d] || []).push(t); });
 const tpl = id => id.split('.')[1], uses = {}, last = {};
 /* a student meets Module 1 and one of the two second modules, so those count half */
 const count = (n, mods) => mods.forEach((m, i) => m.forEach(id => { uses[id] = (uses[id] || 0) + (i ? .5 : 1); last[id] = n; }));

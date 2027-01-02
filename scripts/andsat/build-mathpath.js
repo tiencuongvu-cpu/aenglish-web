@@ -1,4 +1,4 @@
-/* solved.txt + the h*.txt hard questions -> public/andsat/js/mathpath.js: worked solutions and three fixed question sets for each math skill.
+/* solved.txt + the h*.txt hard questions -> public/andsat/js/mathpath.js: worked solutions and four fixed question sets for each math skill.
    solved.txt block: "@question id = correct answer", R how to read it, W name of a method, s its steps, X a typical wrong attempt, T what to remember.
    A set never changes once live: add a new set after the others instead. Run after build-rw.js. */
 const fs = require('fs'), path = require('path'), at = p => path.join(__dirname, p);
@@ -25,6 +25,11 @@ for (const s of Object.keys(SK)) for (const [d, t] of [['H', 'Bộ câu khó'], 
 /* u1-u3: harder than the real test, one more set for each skill */
 const over = RW.filter(q => /^r\.u[1-3]\./.test(q.id)), of = (L, s) => L.filter(q => q.skill === s).map(q => q.id);
 for (const s of Object.keys(SK)) { const ids = of(over, s); if (ids.length !== 4) err.push(s + ' over ' + ids.length); SK[s].sets.push({ t: 'Bộ vượt đề thật', d: 'X', ids }); }
+/* second set harder than the real test: one question from each of four extreme templates */
+/* picks a seed whose correct answer falls on the letter used least so far, so that the letters stay even */
+const even = (t, seed, c) => { let best = null; for (let s = seed; s < seed + 1200; s += 30) { const a = MG.make(t, s).ans, n = c[a] || 0; if (!best || n < best.n) best = { s, a, n }; } c[best.a] = best.n + 1; return `m.${t}.${best.s}`; }, LT = {};
+const TOP2 = { LE1: 'le1r1 le1r2 le1r3 le1r4', LE2: 'le2r2 le2r3 le2r1 le2qx1', LF: 'lfr2 lfr3 lfr1 lfqx1', SYS: 'syr2 syr3 syr1 syqx1', INQ: 'inr4 inr3 inr1 inr2', EQV: 'eqr3 eqr2 eqr1 eqqx1', NLE: 'ner2 ner1 ner3 neqx1', NLF: 'nfr3 nfr2 nfr1 nfqx1', RAT: 'rar4 rar3 rar6 rar5', PCT: 'pcr4 pcr6 pcr5 pcr3', DAT1: 'dar5 dar6 dar4 dar7', DAT2: 'd2r7 d2r6 d2r4 d2r5', PRB: 'prr1 prr4 prr3 prr2', INFS: 'isr5 isr4 isr3 isr6', CLM: 'clr5 clr4 clr6 clr7', ARV: 'avr4 avr7 avr6 avr5', ANG: 'anr5 anr4 anr6 anr7', TRI: 'trr1 trr3 trr2 trqx1', CIR: 'cirr1 cirr2 cirr3 ciqx1' };
+for (const s of Object.keys(SK)) { const ids = TOP2[s].split(' ').map((t, i) => { const id = `m.${t}.${71 + i}`, q = i % 2 ? MG.make(t, 71 + i, true) : null; return q && q.type === 'spr' ? id + '.s' : even(t, 71 + i, LT); }); if (ids.some(id => { const q = get(id); return !q.ok || q.skill !== s || q.d !== 'X'; })) err.push(s + ' top2'); SK[s].sets.push({ t: 'Bộ vượt đề thật 2', d: 'X', ids }); }
 /* long modules: 30 questions in 50 minutes instead of 22 in 35, with the real test's share of each domain, all harder than the real test */
 const LONG = [0, 1].map(m => {
   const spr = q => q.type === 'spr' ? 1 : 0, X = s => { const by = (a, b) => spr(a) - spr(b), L = of([...over].sort(by), s), H = of([...hand].filter(q => q.d === 'X').sort(by), s); return { L, H }; }, side = s => (Object.keys(SK).indexOf(s) + m) % 2, two = s => [X(s).L[side(s)], X(s).L[side(s) + 2]], one = s => X(s).L[side(s) + 2];
@@ -33,6 +38,14 @@ const LONG = [0, 1].map(m => {
   if (all.length !== 30 || new Set(all).size !== 30) err.push('long ' + all.length);
   return { t: 'Module Toán dài ' + (m + 1), min: 50, ids: all };
 });
+/* long modules 3 and 4: 60 different extreme templates, the same share of each domain, 8 student-produced responses in each */
+const LONG2 = [['le1r1 le1r4 le2r1 le2r2 lfr1 lfqx1 syr1 syr2 inr1 inr3', 'eqr1 eqr2 eqx3 ner1 neqx1 nex1 xa nfr1 nfr2 nfx1 nfx3', 'rar5 pcr3 dar4 d2r5 prr2', 'avr5 anr4 trr1 cirr1'],
+  ['le1r2 le1r3 le2r3 le2qx1 lfr2 lfr3 syr3 syqx1 inr2 inr4', 'eqr3 eqqx1 eqx1 ner2 ner3 nex2 nex3 nfr3 nfqx1 nfx2 xv', 'rar6 pcr5 dar7 isr6 clr7', 'avr6 anr7 trr3 cirr3']].map((G, m) => {
+  const all = G.flatMap(g => { const L = g.split(' '); return L.map((t, i) => [(i * 7 % L.length + .5) / L.length, t]); }).sort((a, b) => a[0] - b[0] || (a[1] < b[1] ? -1 : 1)).map(x => x[1]);
+  let n = 0; const c = {}; const ids = all.map((t, i) => { const seed = 81 + i, can = n < 8 && i % 7 > 2 && MG.make(t, seed, true).type === 'spr'; if (can) n++; return can ? `m.${t}.${seed}.s` : even(t, seed, c); });
+  if (ids.length !== 30 || new Set(all).size !== 30 || n !== 8 || ids.some(id => { const q = get(id); return !q.ok || q.d !== 'X'; })) err.push('long2 ' + ids.length + ' spr ' + n);
+  return { t: 'Module Toán dài ' + (m + 3), min: 50, ids };
+});
 for (const s in SK) if (SK[s].solved.length !== 2) err.push(s + ' solved ' + SK[s].solved.length);
-fs.writeFileSync(at('../../public/andsat/js/mathpath.js'), `/* Written by scripts/andsat/build-mathpath.js: do not edit by hand. */\n(function (root) {\nconst api = { SK: {\n${Object.entries(SK).map(([k, v]) => k + ': ' + JSON.stringify(v)).join(',\n')}\n}, LONG: ${JSON.stringify(LONG)} };\nif (typeof module !== 'undefined') module.exports = api; else root.MathPath = api;\n})(typeof window !== 'undefined' ? window : globalThis);\n`);
+fs.writeFileSync(at('../../public/andsat/js/mathpath.js'), `/* Written by scripts/andsat/build-mathpath.js: do not edit by hand. */\n(function (root) {\nconst api = { SK: {\n${Object.entries(SK).map(([k, v]) => k + ': ' + JSON.stringify(v)).join(',\n')}\n}, LONG: ${JSON.stringify([...LONG, ...LONG2])} };\nif (typeof module !== 'undefined') module.exports = api; else root.MathPath = api;\n})(typeof window !== 'undefined' ? window : globalThis);\n`);
 console.log('worked solutions', Object.values(SK).reduce((a, x) => a + x.solved.length, 0), 'set sizes', Object.values(SK).map(x => x.sets.map(y => y.ids.length).join('+')).join(' ')); console.log(err); if (err.length) process.exitCode = 1;

@@ -13,6 +13,8 @@ const LIST = [
   { k: 'M3', sec: 'M', t: 'Math dài 3', min: 50, ids: book('bm/25-vuot-suc-1') },
   { k: 'M4', sec: 'M', t: 'Math dài 4', min: 50, ids: book('bm/26-vuot-suc-2') },
   { k: 'M5', sec: 'M', t: 'Math dài 5, toàn câu cực khó', min: 50, ids: book('x/19-toan-vuot-suc') },
+  { k: 'M6', sec: 'M', t: 'Math dài 6, toàn câu cực khó', min: 50, ids: MP.LONG[2].ids },
+  { k: 'M7', sec: 'M', t: 'Math dài 7, toàn câu cực khó', min: 50, ids: MP.LONG[3].ids },
 ];
 const out = at('js/long.js'), old = fs.existsSync(out) ? require(out) : [], err = [];
 for (const x of LIST) {

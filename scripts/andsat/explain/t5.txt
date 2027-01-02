@@ -540,7 +540,7 @@ M Hai giả thuyết, hai yếu tố dính nhau: bằng chứng mạnh nhất c�
 @t5h.13 d5850d
 S Ý của nhà sử học: người ta thêm TV "without giving up the old one", tức là radio không giảm.
 S TV: 8% lên 92%. Radio: 80% lên 87%.
-S Cả hai cùng tăng suốt 1950–1965, vậy TV không đẩy radio đi.
+S Cả hai cùng tăng từ 1950 tới 1965, vậy TV không đẩy radio đi.
 B Chỉ có số của năm 1950, trước khi TV phổ biến. Câu "most kept it for years" không đọc được từ biểu đồ.
 C Chỉ nói TV tăng nhanh chậm ra sao. Radio không có mặt.
 D Số đúng, nhưng TV vượt radio nghe như TV đang thay radio, ngược với ý cần chứng minh.

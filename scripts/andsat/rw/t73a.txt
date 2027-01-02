@@ -1,0 +1,233 @@
+#WIC E
+P Between the periods of a hockey game, a machine the size of a small truck drives slowly around the rink. The skaters have left the ice covered with cuts and loose snow. The machine shaves off a thin layer and leaves warm water behind it. By the time the players come back, the water has frozen and the ice is ______ again.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ smooth
+- empty || Người chơi đang quay lại sân; đoạn nói về mặt băng đầy vết cắt, không nói sân vắng hay đông.
+- cracked || Ngược: máy bào đi lớp băng bị cắt nát.
+- warm || Nước ấm đã đóng băng rồi, nên mặt sân không ấm.
+E Mặt băng đầy "cuts and loose snow"; máy bào đi rồi phủ nước cho đông lại → băng phẳng trở lại → "smooth".
+#WIC E
+P A ceiling fan does not make a room any cooler. If you leave it on and go out for the day, the thermometer will show the same number when you come home. What the fan does is to move air across your skin. It is worth having on, then, only while there is somebody in the room to ______ it.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ feel
+- repair || Đoạn không nói quạt bị hỏng, và quạt vẫn quay cả ngày.
+- measure || Nhiệt kế đo thì con số không đổi; cái quạt giúp là cảm giác trên da.
+- borrow || Không có ai mượn quạt trong đoạn; câu chỉ hỏi lúc nào nên bật.
+E Quạt không hạ nhiệt độ, chỉ đưa không khí "across your skin" → có ích khi có người ở đó để thấy mát → "feel".
+#WIC M
+P There was once a way to telephone home without a coin. The operator gave the family the caller's name and asked them whether they would pay for the call. Students soon learned to say that their name was "Arrived Safely Send Socks." The family said that they would not pay, and hung up. They had already had the ______, and it had cost nobody anything.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ news
+- bill || Họ từ chối trả tiền nên không có hóa đơn nào.
+- socks || Á quân: có nhắc tới tất, nhưng đó là thứ con xin gửi, nhà chưa nhận gì.
+- coin || Cuộc gọi này không cần đồng xu nào.
+E "Tên" của người gọi chính là lời nhắn: đã tới nơi, gửi tất. Nhà nghe tên là biết tin → "news".
+#WIC M
+P The actors in silent films had to move their lips, and the directors supposed that it did not matter what came out. But some people in the audience could not hear and had learned to read lips, and they wrote letters. During a famous love scene, they said, the hero had been speaking about his lunch. After that, a careful director gave his actors something suitable to ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ say
+- eat || Bữa trưa là thứ nhân vật nói tới, không phải điều khán giả phàn nàn.
+- wear || Không có chi tiết nào về trang phục.
+- read || Á quân: khán giả đọc môi, còn diễn viên thì nói; lỗi nằm ở lời họ nói ra.
+E Khán giả đọc môi biết diễn viên nói chuyện bữa trưa trong cảnh yêu → đạo diễn phải cho diễn viên lời hợp cảnh để nói → "say".
+#WIC H
+P A dome that is covered with gold leaf looks as if it had been cast from solid metal. It is real gold, and everyone in the city can see it. Yet a thief who climbed up and scraped at it all night would come down with hardly enough to make a ring. What protects the dome is not its height or its guards. It is that so much splendor can be so ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ thin
+- false || Á quân: lớp vàng chỉ như vỏ ngoài, nhưng đoạn nói rõ "It is real gold".
+- bright || Vàng sáng thì càng hấp dẫn kẻ trộm, không bảo vệ được mái vòm.
+- distant || "Not its height": đoạn đã gạt độ cao khỏi lý do.
+E Vàng thật, cạo cả đêm mà "hardly enough to make a ring" → lớp vàng cực mỏng → "thin".
+#TSP M
+P The following text is from E. M. Forster's 1907 novel The Longest Journey. "The cow is there," said Ansell, lighting a match and holding it out over the carpet. No one spoke. He waited till the end of the match fell off. Then he said again, "She is there, the cow. There, now." "You have not proved it," said a voice. "I have proved it to myself."
+Q Which choice best states the main purpose of the text?
++ To present a debate in which one speaker is sure of something that he has not shown to the others
+- To describe the trouble that a farmer has in finding an animal that has wandered away at night || Mọi người ngồi trong phòng có thảm; không có bác nông dân nào đi tìm bò.
+- To show that a group of friends has grown tired of listening to a man who tells the same story every night || "No one spoke" chỉ là im lặng lúc ấy; không có chuyện kể nào lặp lại mỗi tối.
+- To warn the reader that a careless person with a match may set fire to the room in which he is sitting || Que diêm là đạo cụ cho lời tranh luận; đoạn không báo nguy cơ cháy.
+E Ansell khẳng định "The cow is there", người khác đáp "You have not proved it", anh nói "I have proved it to myself" → cuộc tranh luận mà một người tự tin dù chưa chứng minh được cho ai.
+#TSP M
+P Once a year our office has a lunch to which everyone brings a dish. Nobody makes a list. The director says that grown people can be trusted to think of what the others will bring. **Last spring there were eleven bowls of potato salad and not one fork.** She said the same thing again this morning, and I have put a fork in the pocket of my coat.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It reports a result that casts doubt on the director's confidence.
+- It gives the reason why the director has decided to make a list this year. || "She said the same thing again": năm nay vẫn không có danh sách.
+- It shows that the people in the office know very well what their director likes to eat. || Không có chi tiết nào về món giám đốc thích.
+- It explains why the writer will not be coming to the lunch that is planned for this spring. || Ngược: người kể đã cất sẵn cái nĩa để tới ăn.
+E Giám đốc tin mọi người tự biết nghĩ cho nhau; kết quả là mười một bát salad khoai và không có nĩa → thực tế làm lời ấy khó tin.
+#CTC M
+P1 Put a gift receipt in the box. It lets your friend exchange the present without learning what you paid. It tells her that you would rather see her with something she likes than have her pretend to be pleased. There is no kinder piece of paper.
+P2 My brother puts the gift receipt on top, where I see it before I see the present. I know then that he bought it in a hurry. People who have thought about me for a week are sure of what they have chosen. They are sometimes wrong, and I keep what they gave me all my life.
+Q Based on the texts, how would the author of Text 2 most likely respond to the advice in Text 1?
++ By saying that the receipt can be a sign that little thought went into the present
+- By saying that the receipt is useful only when the giver has hidden the price of the present || Text 2 không bàn chuyện giấu giá tiền.
+- By saying that people should exchange a present as soon as they find that they do not like it || Ngược: tác giả giữ cả những món chọn sai suốt đời.
+- By saying that a friend who has thought about a present for a week will always choose the right one || Á quân: người nghĩ kỹ thì "sure", nhưng "They are sometimes wrong".
+E Text 2: thấy tờ giấy là biết "he bought it in a hurry", còn người nghĩ kỹ thì không cần nó → tờ giấy báo hiệu sự thiếu để tâm.
+#CID M
+P When London chose a telephone number for emergencies in 1937, it had to be easy to remember. It also had to work from a street telephone without a coin. The digit 1 was no good, because two wires that touched in the wind could send the same signal. The digit 0 already called the operator. The caller was told to dial 9 three times.
+Q According to the text, why was the digit 1 not used for the emergency number?
++ A signal like it could be sent when no one was calling.
+- It was harder to remember than the other digits on the telephone. || Dễ nhớ là yêu cầu chung; đoạn không nói số 1 khó nhớ.
+- It was the number that people dialed when they wanted the operator. || Số gọi tổng đài là 0, không phải 1.
+- It would have had to be dialed more than three times to reach the police. || Không có chi tiết nào về việc phải quay nhiều lần hơn.
+E "Two wires that touched in the wind could send the same signal" → có tín hiệu số 1 mà không có ai gọi.
+#CID M
+P In the 1990s, engineers from rival companies were looking for a way to join their machines by radio. One of them had been reading about Harald Bluetooth, a king of the tenth century who had joined the Danes into one people. He proposed the name for the time being. Others were supposed to find a better one. The names that they liked best could not be used, and by then the newspapers had begun to write about "Bluetooth."
+Q Which choice best states the main idea of the text?
++ A name that was meant to be used only for a while became the permanent one.
+- A king of the tenth century is better known to engineers than to those who study history. || Một kỹ sư tình cờ đọc về vị vua; đoạn không so ai biết ông nhiều hơn.
+- Rival companies could not agree on a way to join their machines until a name had been found. || Họ bàn cái tên trong lúc làm việc; không có chuyện thiếu tên thì không làm được.
+- Newspapers chose a name for the new system because the engineers had not been able to think of one. || Á quân: báo chí làm cái tên lan ra, nhưng chính một kỹ sư đã đề nghị nó.
+E "For the time being" → tên tạm; tên hay hơn không dùng được, báo chí đã viết "Bluetooth" → tên tạm ở lại luôn.
+#COT M
+P "Song," by John Donne, was published in 1633 and begins with the words "Go and catch a falling star." In it the speaker doubts that a woman can be both beautiful and faithful. A student claims that the speaker is so certain of this that he would not make even the shortest trip to meet such a woman.
+Q Which quotation from "Song" most effectively illustrates the claim?
++ "Yet do not, I would not go, / Though at next door we might meet"
+- "If thou find'st one, let me know, / Such a pilgrimage were sweet" || Ngược: ở hai dòng này anh ta còn nói chuyến đi ấy sẽ ngọt ngào.
+- "Ride ten thousand days and nights, / Till age snow white hairs on thee" || Á quân: có chuyện đi tìm, nhưng là chuyến đi rất dài của người khác.
+- "And find / What wind / Serves to advance an honest mind" || Nói về người ngay thẳng khó tiến thân, không nói tới chuyến đi gặp ai.
+E "The shortest trip" = "at next door"; "would not make" = "I would not go".
+#COT M
+P Parents sometimes worry when a child of four sets a place at the table for a friend whom no one else can see. They fear that the child is lonely. Psychologist Dana Whitlow claims that they have it the wrong way around, and that children who invent a companion are usually those who most enjoy the company of others.
+Q Which finding, if true, would most directly support Whitlow's claim?
++ Children who had an imaginary friend played with more real children, and asked to do so more often, than children who had none.
+- Children who had an imaginary friend spent more hours alone in their rooms than did children of the same age who had none. || Ngược: chi tiết này hợp với nỗi lo của cha mẹ.
+- Children who had an imaginary friend at the age of four had usually forgotten it completely by the time they were eight years old. || Nói người bạn ấy tồn tại bao lâu, không nói đứa trẻ có thích chơi với người khác không.
+- Children who had an imaginary friend could describe its clothes and its voice as clearly as they could those of a real playmate. || Cho thấy trí tưởng tượng rõ nét, chưa nói gì về việc thích có bạn.
+E Whitlow nói trẻ có bạn tưởng tượng là trẻ thích có bạn → cần bằng chứng chúng chơi với bạn thật nhiều hơn và hay đòi chơi hơn.
+#COQ M
+P Passengers who have to leave an airplane in a hurry tend to go out by the door through which they came in, even when there is another one just behind them. A trainer held three practice evacuations. She concluded that it is not enough for the crew to point to the nearest door, and that passengers should be made to look at it: ______
+G bar read
+T Passengers in the back rows who left by the back door (percent)
+R What the crew did|Percent
+R did nothing|31
+R pointed to the door|58
+R had passengers turn and look|84
+Q Which choice most effectively uses data from the graph to complete the statement?
++ 84 percent used the back door after turning to look at it, but only 58 percent did when the crew had just pointed.
+- 58 percent used the back door when the crew had pointed to it, but only 31 percent did when the crew had done nothing. || Á quân: cho thấy chỉ tay có ích, trong khi kết luận là chỉ tay chưa đủ.
+- 31 percent used the back door even though the crew had done nothing to tell them that it was there. || Chỉ có nhóm không được hướng dẫn, không so chỉ tay với quay lại nhìn.
+- 84 percent used the back door after turning to look at it, and so about one passenger in six did not use it. || Chỉ nói về một nhóm; thiếu con số của nhóm chỉ được chỉ tay.
+E "Not enough to point" → so chỉ tay (58) với bắt quay lại nhìn (84).
+#INF M
+P People who traveled alone used to ask a stranger to take their picture. The stranger walked back ten steps, and the tower behind them got into the photograph. Then telephones were given a camera that faces the person who holds it. Nobody had to be asked, but the picture was all nose and chin. Somebody soon put the telephone on a stick. What the stick gives back to the traveler is ______
+Q Which choice most logically completes the text?
++ the distance that the stranger used to supply.
+- the courage to speak to people whom he does not know. || Có gậy rồi thì càng không phải nhờ ai.
+- the chance to see his own face while he takes a picture. || Cái đó do máy ảnh quay mặt vào người cầm đem lại, chưa cần gậy.
+- the memory of the towers that he forgot to photograph. || Không có chi tiết nào về những tháp bị quên.
+E Người lạ "walked back ten steps" nên có cả cái tháp; tự chụp thì "all nose and chin" vì quá gần → cái gậy trả lại khoảng cách.
+#INF H
+P The small round glass in an apartment door lets the person inside see who has knocked. But the hall is usually darker than the room, and to somebody waiting in the hall the glass shines like a little lamp. When an eye comes up to it, the light goes out. People who decide, after a good look, that they would rather not open the door walk away on the tips of their toes. They need not take such care. The caller ______
+Q Which choice most logically completes the text?
++ already knows that there is someone at home.
+- has usually gone away before they reach the door. || Người gọi vẫn đứng ngoài: chính người ấy bị nhìn qua lỗ kính.
+- cannot hear anything that happens behind the door. || Á quân: nghe cũng hợp với "need not take such care", nhưng đoạn nói về thứ người ngoài NHÌN thấy.
+- is as anxious as they are to keep the meeting short. || Không có chi tiết nào về việc người gọi vội.
+E Mắt áp vào thì lỗ kính tối đi, người ngoài thấy ngay → đi nhón chân cũng vô ích vì người gọi đã biết có người ở nhà.
+#BOU E
+P One evening in 1943, a group of women came into a restaurant in the Mexican town of Piedras Negras and found that the cook had gone ______ Anaya, who looked after the tables, put cheese and peppers on some pieces of fried tortilla and heated them. People named Ignacio are often called Nacho.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ home. Ignacio
+- home, Ignacio || Hai câu đủ không nối được chỉ bằng dấu phẩy.
+- home Ignacio || Thiếu dấu thì hai câu đủ chạy liền vào nhau.
+- home, then Ignacio || "Then" không phải liên từ nối câu; vẫn là lỗi nối hai câu bằng dấu phẩy.
+E "...found that the cook had gone home" kết thúc câu một; "Ignacio Anaya... put cheese and peppers..." là câu mới → dấu chấm.
+#BOU M
+P In the 1950s, most dolls were babies, and a girl who played with one had to be its mother. Ruth ______ who had watched her daughter give grown-up lives to dolls made of paper, thought that girls would like to imagine themselves as something else. The men who bought toys for the shops did not agree with her in 1959. The girls did.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ Handler,
+- Handler || Mệnh đề "who had watched..." đã đóng bằng dấu phẩy sau "paper" nên phải mở bằng dấu phẩy.
+- Handler; || Trước dấu chấm phẩy phải là câu đủ, mà "Ruth Handler" mới chỉ là chủ ngữ.
+- Handler: || Trước dấu hai chấm cần một câu đủ; "Ruth Handler" chưa có động từ.
+E Chủ ngữ "Ruth Handler", động từ "thought"; mệnh đề chen giữa cần dấu phẩy ở cả hai đầu.
+#BOU M
+P Students at our school were always losing the little card that allowed them to walk in the halls during a lesson. Our history teacher grew tired of printing new ones. In her garage she found something that nobody could put in a pocket and forget to bring ______ a wooden oar nearly two meters long.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ back:
+- back; || Sau dấu chấm phẩy phải là câu đủ, mà "a wooden oar nearly two meters long" chỉ là cụm danh từ.
+- back || Không có dấu gì thì "bring back a wooden oar" thành ra học sinh quên mang cái mái chèo về.
+- back. It, || Dấu phẩy sau "It" cắt rời chủ ngữ, và câu mới không có động từ.
+E Câu trước đủ nghĩa: cô tìm "something that nobody could... forget to bring back"; phần sau cho biết thứ đó là gì → dấu hai chấm.
+#BOU H
+P An old house may have twenty doors, each with its own lock and its own key. A skeleton key—so called because the greater part of it has been cut ______ open nearly all of them, for what stops a key from turning is usually the metal that it does not need. Locksmiths used to lend such a key only to people whom they knew.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ away—will
+- away, will || Phần chen mở bằng gạch ngang thì phải đóng bằng gạch ngang, không đổi sang dấu phẩy.
+- away will || Thiếu dấu đóng nên phần chen dính vào động từ chính của câu.
+- away; will || Sau dấu chấm phẩy phải là câu đủ, mà "will open..." không có chủ ngữ.
+E "A skeleton key ... will open nearly all of them"; phần "so called because..." chen giữa, mở bằng gạch ngang → đóng bằng gạch ngang.
+#FSS E
+P Cows that feed on a mountain are easily lost in the fog. On some farms every animal wears a bell of a different size. The farmer stands still and listens. The notes of the whole herd, high and low together, ______ her where the animals are and whether one of them is missing.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ tell
+- tells || Chủ ngữ là "The notes" (số nhiều), không phải "the whole herd".
+- telling || Câu sẽ không có động từ chính được chia.
+- has told || "Has" đi với chủ ngữ số ít, mà "notes" là số nhiều.
+E Bỏ "of the whole herd" và "high and low together": "The notes tell her..." → số nhiều, hiện tại.
+#FSS M
+P When a striped pole turns outside a barber's shop, the stripes seem to climb to the top and disappear. Nothing on the pole is climbing. Each bit of paint only goes around and around at the same height. But the eye, which sees no more than a narrow strip of the pole at any moment, ______ the stripes for something that is moving upward.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ mistakes
+- mistake || Chủ ngữ là "the eye" (số ít), không phải "the stripes".
+- mistaking || Câu sẽ không có động từ chính được chia.
+- to mistake || Nguyên thể không làm động từ chính của câu.
+E Bỏ mệnh đề "which sees...": "the eye mistakes the stripes for something..." → số ít, hiện tại.
+#FSS M
+P The woman who looks after the coats at our theater gives each guest a ticket with a number. Now and then somebody loses it. He is then asked to describe his coat, and it is surprising how little he can say. It is black, he tells her. It is made of wool. He believes that there is a glove in one of ______ pockets.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ its
+- it's || "It's" = "it is"; "in one of it is pockets" không có nghĩa.
+- their || Chủ của các túi là "his coat" (số ít).
+- there || "There" chỉ nơi chốn, không chỉ sở hữu.
+E Túi của cái áo khoác ("his coat", "It is black") → sở hữu số ít của vật → "its".
+#TRA E
+P The water company sent a card to every house in our street. The water, it said, would be turned off for a day while the pipes were mended, and everyone should fill a few pots beforehand. The printer had left out the date. ______ we filled our pots every evening for two weeks.
+Q Which choice completes the text with the most logical transition?
++ As a result,
+- For instance, || Câu sau không phải ví dụ; nó là hậu quả của tấm thẻ thiếu ngày.
+- On the contrary, || Câu sau không trái với câu trước, nó bắt nguồn từ câu trước.
+- In the same way, || Không có hai việc nào được so là giống nhau.
+E Thẻ thiếu ngày → không biết hôm nào cắt nước → tối nào cũng phải hứng → "As a result".
+#TRA M
+P A restaurant that sold food to people in their cars wanted to serve each car within three minutes, and a clock at the window kept the time. Drivers whose food was not ready were asked to go and wait beside the trash cans. As soon as they moved, the clock stopped. ______ it was the fastest restaurant in the state.
+Q Which choice completes the text with the most logical transition?
++ On paper,
+- In return, || Tài xế không được gì để đổi lại việc phải đứng chờ.
+- For example, || Câu sau là kết quả tính theo cái đồng hồ, không phải một ví dụ.
+- Even then, || Á quân: gợi ý trái ngược, nhưng việc đồng hồ dừng chính là lý do quán có thành tích ấy chứ không phải trở ngại.
+E Đồng hồ dừng khi xe rời cửa dù khách vẫn phải chờ → chỉ nhanh nhất theo con số ghi lại → "On paper".
+#TRA M
+P The city has promised us a new swimming pool. It was to open in June, and then in August, and now a sign on the fence says "soon." The old pool was filled with earth in March. ______ the children of the neighborhood swim in the fountain outside the city hall, where the mayor can hear them from her desk.
+Q Which choice completes the text with the most logical transition?
++ In the meantime,
+- In other words, || Câu sau kể việc mới, không nói lại ý câu trước.
+- In the first place, || Không có danh sách lý do nào được mở ra.
+- By comparison, || Không có hai thứ nào được so với nhau.
+E Hồ cũ đã lấp, hồ mới chưa mở → trong lúc chờ, trẻ bơi ở đài phun nước → "In the meantime".
+#SYN M
+N Ole Kirk Christiansen was a carpenter in Denmark who began to make wooden toys in 1932.
+N His company sold its first plastic bricks in 1949.
+N Houses that children built with them came apart easily.
+N In 1958 the company put small tubes inside the bricks.
+N The tubes grip the round studs on the brick below.
+N Bricks from 1958 still fit the ones that are sold today.
+Q The student wants to explain what the change made in 1958 accomplished. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Tubes put inside the bricks in 1958 gripped the studs of the brick below, so that what a child built no longer came apart so easily.
+- In 1958 the company, whose founder was a carpenter in Denmark, changed the plastic bricks that it had been selling since 1949. || Nói có thay đổi năm 1958 nhưng không nói nó đem lại điều gì.
+- Although the company is known for its plastic bricks, its founder was a carpenter, and the first toys that he made in 1932 were of wood. || Kể lúc khởi đầu, không nhắc tới thay đổi năm 1958.
+- Bricks that were made in 1958 still fit the ones that are sold today, and a child can build a house with bricks that belonged to a grandparent. || Á quân: có năm 1958, nhưng nói về việc gạch cũ và mới vừa nhau, không nói thay đổi ấy sửa được lỗi gì.
+E Trước: "came apart easily". Năm 1958: ống bên trong bám vào núm của viên dưới → công trình chắc hơn.
+#SYN M
+N A contest for playing the "air guitar" has been held in Oulu, Finland, since 1996.
+N The players move as if they were holding a guitar, but there is none.
+N Each performance lasts for sixty seconds.
+N Judges give marks, as they do in figure skating.
+N Players have come from countries as far away as Japan and Australia.
+N The winner is given a real guitar.
+Q The student wants to point out something amusing about the prize. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In a contest whose players must all do without a guitar, the winner is given a real one.
+- At the contest in Oulu, judges give marks, as they do in figure skating, and the winner is given a guitar. || Á quân: có nhắc giải thưởng, nhưng cái buồn cười nằm ở chỗ người thi vốn không có đàn, câu này bỏ mất.
+- Players come from as far away as Japan and Australia for a performance that lasts for only sixty seconds. || Buồn cười ở chuyến đi dài cho một phút, không phải ở giải thưởng.
+- Players in the contest, which has been held in Oulu since 1996, move as if they were holding a guitar. || Chỉ tả cuộc thi, không nhắc giải thưởng.
+E Giải thưởng là đàn THẬT, trao cho người thắng nhờ giả vờ chơi đàn → đặt hai điều cạnh nhau.

@@ -70,7 +70,7 @@ export default async function TeacherHome() {
     ) },
     { id: "diem", label: "Điểm", value: S.avg ?? "Chưa thi", note: S.avg ? `trung bình ${S.tested} em` : "chưa em nào thi thử", view: "score" },
     { id: "luyen-tap", label: "Luyện tập", value: `${S.week} câu`, note: `${S.active}/${ids.length} em học tuần này`, view: "study" },
-    { id: "ky-nang", label: "Kỹ năng", value: S.weakPct === null ? "Chưa có" : `${S.weakPct}%`, note: S.weakPct === null ? "cần thêm bài làm" : `yếu nhất: ${skillName(S.weak)}`, view: "skill" },
+    { id: "ky-nang", label: "Kỹ năng", value: S.weakPct === null ? "–" : `${S.weakPct}%`, note: S.weakPct === null ? "hiện khi có bài làm" : `yếu nhất: ${skillName(S.weak)}`, view: "skill" },
     { id: "so-loi", label: "Sổ lỗi", value: S.err, note: `${S.due} câu tới hạn`, alert: S.due > 0, view: "err" },
     { id: "bai-moi", label: "Bài mới làm", value: results.filter((r) => r.created_at >= daysAgo(6)).length, note: "trong 7 ngày", body: results.length ? <div className="dcd"><ResultTable list={results.slice(0, 40)} names={names} /></div> : <p>Chưa có bài nào.</p> },
   ];

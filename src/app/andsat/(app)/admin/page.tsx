@@ -26,14 +26,21 @@ export default async function AdminHome() {
   const { supabase, user, profile } = await requireAdsat("admin");
   const count = (role: string, status: string) => supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", role).eq("status", status).then((r) => r.count ?? 0);
   const msgs = (course: boolean) => { const q = supabase.from("messages").select("id", { count: "exact", head: true }).ilike("body", "[ADSAT]%"); return (course ? q.eq("topic", "course").eq("status", "new") : q.neq("topic", "course").eq("handled", false)).then((r) => r.count ?? 0); };
-  const [classes, { ready, map }, every, waitS, waitT, allS, { data: teachers }, regs, mail, report, words] = await Promise.all([
-    dsatClasses(supabase), progressOf(supabase), resultsOf(supabase, null, 1000),
+  // Started together: only what belongs to a class waits for the list of classes, and only the error logs wait for its students.
+  const ofClass = dsatClasses(supabase).then(async (classes) => {
+    const cids = classes.map((c) => c.id);
+    const [[members, errs], ...rest] = await Promise.all([
+      membersOf(supabase, cids).then(async (m) => [m, await errorsOf(supabase, [...new Set(m.map((x) => x.id))])] as const),
+      lessonsOf(supabase, cids, dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, cids), loadFees(supabase, { classIds: cids }), toGrade(supabase, cids),
+    ]);
+    return { classes, members, errs, rest };
+  });
+  const [{ classes, members, errs, rest: [lessons, toMark, fee, own] }, { ready, map }, every, waitS, waitT, allS, { data: teachers }, regs, mail, report, words, asks] = await Promise.all([
+    ofClass, progressOf(supabase), resultsOf(supabase, null, 1000),
     count("student", "pending"), count("teacher", "pending"), count("student", "active"),
     supabase.from("profiles").select("id, full_name").in("role", ["teacher", "admin"]).eq("status", "active").order("full_name"),
-    msgs(true), msgs(false), schoolReport(supabase), getAdsat(),
+    msgs(true), msgs(false), schoolReport(supabase), getAdsat(), askThreads(supabase),
   ]);
-  const cids = classes.map((c) => c.id);
-  const [members, lessons, toMark, fee, own, asks] = await Promise.all([membersOf(supabase, cids), lessonsOf(supabase, cids, dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, cids), loadFees(supabase, { classIds: cids }), toGrade(supabase, cids), askThreads(supabase)]);
   const grade = own.reduce((a, x) => a + x.n, 0);
   const names = new Map(members.map((m) => [m.id, m.full_name]));
   const others = [...new Set(every.map((r) => r.user_id))].filter((x) => !names.has(x));
@@ -44,7 +51,6 @@ export default async function AdminHome() {
   // Tests that teachers and the admin try themselves are not students' work.
   const results = every.filter((r) => names.has(r.user_id));
   const inClass = [...new Set(members.map((m) => m.id))];
-  const errs = await errorsOf(supabase, inClass);
   const quiet = inClass.filter((x) => (week(map.get(x)?.stats).last ?? "") < daysAgo(5));
   const money = emptyTotals(), owes = new Map<string, number>();
   for (const b of fee.bills) { addToTotals(money, b, fee.payments, today()); const t = addToTotals(emptyTotals(), b, fee.payments, today()); if (b.class_id && t.owed) owes.set(b.class_id, (owes.get(b.class_id) ?? 0) + t.owed); }
@@ -93,7 +99,7 @@ export default async function AdminHome() {
     ) },
     { id: "diem", label: "Điểm", value: S.avg ?? "Chưa thi", note: S.avg ? `trung bình ${S.tested} em` : "chưa em nào thi", view: "score" },
     { id: "luyen-tap", label: "Luyện tập", value: `${S.week} câu`, note: `${S.active}/${inClass.length} em tuần này`, view: "study" },
-    { id: "ky-nang", label: "Kỹ năng", value: S.weakPct === null ? "Chưa có" : `${S.weakPct}%`, note: S.weakPct === null ? "cần thêm bài làm" : `yếu nhất: ${skillName(S.weak)}`, view: "skill" },
+    { id: "ky-nang", label: "Kỹ năng", value: S.weakPct === null ? "–" : `${S.weakPct}%`, note: S.weakPct === null ? "hiện khi có bài làm" : `yếu nhất: ${skillName(S.weak)}`, view: "skill" },
     { id: "so-loi", label: "Sổ lỗi", value: S.err, note: `${S.due} câu tới hạn`, view: "err" },
     { id: "thu-tien", label: "Thu tháng này", value: short(got), note: money.owed ? `còn thu ${short(money.owed)}` : "không còn nợ", alert: money.overdueBills > 0, view: "money" },
   ];

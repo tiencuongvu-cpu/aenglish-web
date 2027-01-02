@@ -182,7 +182,7 @@ A "For all that" nghĩa là dù vậy. Câu cuối không trái với kết qu�
 B "In addition" báo một phát hiện mới, mà ở đây vẫn là phát hiện cũ được nói cho dễ hiểu.
 D "Until recently" cần một sự thay đổi theo thời gian.
 M Câu sau dùng hình ảnh so sánh để gói câu trước lại thì chọn nhóm "in effect", "in other words", "in short".
-@t60a.24 544208
+@t60a.24 59671d
 S Kỹ sư thích vỏ sand dollar vì nó chịu tải tốt. Nhưng "Nature did not design it for loads": nó nằm dưới cát, hầu như không phải đỡ gì.
 S Câu sau đưa mục đích thật: các cột làm con vật nặng để dòng nước không lật nó.
 S Khung "không phải A, mà là B": Rather.
@@ -294,12 +294,12 @@ A Nó không dựa vào mắt, nên cỏ lay không phải điều cản trở c
 C Mang mùi tới lũ chuột thì có lý ở ngoài đời, nhưng đoạn không nhắc tới mùi lần nào. Mọi chi tiết đều nói về tai.
 D Không có chi tiết nào nói gió làm cú nhảy thấp đi.
 M Câu suy luận "why most likely": tìm điều cả đoạn nhấn mạnh về con vật (đôi tai), rồi hỏi hoàn cảnh mới làm hỏng điều ấy ra sao.
-@t60e.11 819092
+@t60e.11 92c8c8
 S Nhận định: lúm đồng tiền giúp người khác NHẬN RA nụ cười, và lý do là dễ thấy TỪ XA.
 S Cần so người có lúm với người không có, ở khoảng cách xa, và đo việc nhận ra.
-S C có đủ: đứng cách hai mươi mét, nhận ra người có lúm đang cười nhanh hơn.
-A Chuyện di truyền và lệch hai bên má không cho biết người khác thấy gì.
-B Đếm số lần cười. Nhận định không nói người có lúm cười nhiều hơn.
+S C có đủ: đứng cách hai mươi mét, họ thấy nụ cười trên mặt có lúm sớm hơn.
+A Đếm số lần cười. Nhận định không nói người có lúm cười nhiều hơn.
+B Chuyện di truyền và lệch hai bên má không cho biết người khác thấy gì.
 D Nói người xem thấy họ trẻ và hiền. Đó là ấn tượng, không phải việc nhận ra nụ cười.
 M Ghi công thức của nhận định: X giúp Y trong điều kiện Z. Đáp án đúng phải đo Y trong điều kiện Z.
 @t60e.12 c79f03
@@ -318,7 +318,7 @@ B Số đọc đúng, nhưng 3 con mỗi giờ còn thấp hơn tuần thứ ba.
 C Đúng tuần, đúng số giờ. Nhưng ít giờ quang chưa nói lên tuần đó tốt, vì thiếu số cá voi.
 D Đúng số, nhưng 2 con mỗi giờ là thấp nhất.
 M Gạch chân "Measured by": phần sau nó cho biết phải đọc cột nào. Tìm số lớn nhất của cột ấy rồi mới xem lựa chọn.
-@t60e.14 6f9a98
+@t60e.14 47d826
 S Sán được dạy rằng chỗ gồ ghề có thức ăn. Rồi đầu, cùng bộ não cũ, bị cắt bỏ.
 S Hai tuần sau, với đầu mới và não mới, chúng vẫn tới chỗ gồ ghề sớm hơn những con chưa từng được dạy.
 S Não cũ không còn mà bài học vẫn còn, vậy một phần bài học được giữ ở chỗ khác trong cơ thể: đáp án C.
@@ -342,7 +342,7 @@ A Có dấu phẩy nhưng thiếu "but", nên hai câu đủ bị ghép sai và 
 B Không có dấu, hai câu dính làm một.
 C Dấu phẩy đặt sau "but" là sai chỗ.
 M Chữ "instead" ở cuối vế sau báo hai ý đối nhau, nên liên từ hợp nghĩa là "but".
-@t60e.17 fff09e
+@t60e.17 93b19d
 S Chuỗi ba động từ: laugh, sob, and hiccup. Chuỗi dừng ở hiccup.
 S "Sounds that they had borrowed from the singers" là cụm danh từ gọi tên chung ba thứ ấy.
 S Cụm giải thích thêm như vậy ngăn bằng dấu phẩy: hiccup,
@@ -454,10 +454,10 @@ A Earned = giành được. Họ đã có quyền rồi ("those who have it"), c
 B Shared = chia sẻ. Không ai tìm cách chia quyền cho người khác.
 D Abused = lạm dụng. Họ làm điều ngược lại, cố không dùng quyền.
 M Vế sau chấm phẩy trả lời vế trước: muốn hết quyền thì NGƯỜI KHÁC phải thôi hỏi. Suy ra vế trước nói người nắm quyền không tự làm được việc gì.
-@t60h.4 ed8f19
+@t60h.4 66b6b1
 S Người viết đổi câu hỏi: đừng nghĩ bão ấy sẽ làm gì ta, hãy xem nó đã làm gì họ.
 S Máy hiện đại nhất thời đó "was struck by" cơn bão lớn nhất từng ghi lại. Người đọc chờ một thiệt hại lớn.
-S Thiệt hại chính chỉ là vài tờ giấy cháy và một chuyện hay để kể: casualty, dùng hơi đùa.
+S Thiệt hại chính chỉ là một chồng giấy cháy: casualty, một từ to dùng hơi đùa cho chuyện nhỏ.
 A Novelty = điều mới lạ. Điều lạ nhất là dây chạy không cần ắc quy, không phải tờ giấy cháy.
 C Remedy = cách chữa. Giấy cháy không chữa được gì.
 D Cause = nguyên nhân. Nguyên nhân là mặt trời. Giấy cháy nằm ở phía hậu quả.
@@ -614,7 +614,7 @@ A "In other words" để nói lại ý cũ, mà đây là cách làm khác.
 B Con lớn không đi lùi vì con nhỏ chui đầu vào trước.
 C "At the same time" nhấn hai việc cùng lúc. Điều đáng chú ý ở đây là chúng khác nhau.
 M Hai câu cạnh nhau có hai chủ ngữ cùng loại (young ones, an adult) mà hành động ngược nhau thì chọn từ tương phản.
-@t60h.24 dc3cab
+@t60h.24 d0d18a
 S Người bơi nói cá "attacked them". Nhưng gai chỉ phun "only when something presses on them".
 S Người giẫm lên mới là người gây ra cú chích. Câu cuối sửa cách nói quen miệng cho chính xác.
 S Cụm báo "nói cho đúng ra": Strictly speaking.
@@ -622,7 +622,7 @@ B Câu cuối nói về mọi trường hợp, không phải một ví dụ.
 C "Before long" nghĩa là chẳng bao lâu sau. Hai câu nói về cùng một sự việc, không có trước và sau.
 D "Even so" cần ý ngược với câu ngay trước. Câu cuối lại rút ra từ chính câu ấy.
 M Khi câu cuối nghe như nói ngược đời (người bơi mới là kẻ chích), hỏi nó đang đùa, kết luận, hay sửa lời ai. Ở đây nó sửa lời người bơi.
-@t60h.25 d74da5
+@t60h.25 ded5d3
 S Con mọt gỗ "has no idea where the damp places are".
 S Vậy mà phần lớn luôn ở chỗ ẩm, vì nó đi nhanh ở chỗ khô và chậm lại ở chỗ ẩm.
 S Không biết mà vẫn tới được: All the same (dù vậy).

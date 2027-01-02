@@ -46,7 +46,7 @@ B Câu này đổi cảm xúc ngược lại. "Dread" là nỗi sợ khi chờ m
 C Đoạn không có câu nào đòi thêm giờ chơi. Người kể đang cười chứ không lên tiếng bênh vực.
 D Chỗ sai là "so few workers": đoạn không hề đếm người làm, và sự sạch sẽ này chỉ dành cho một ngày trong tháng.
 M Hỏi mục đích của đoạn văn kể chuyện thì xét hai thứ: nội dung (ngày nhiều việc) và giọng kể (đùa). Đáp án đúng có cả hai.
-@t59a.7 9f2ab6
+@t59a.7 2f3726
 S Câu trước cho biết nhu cầu: mã cần "a mark of its own" để máy tìm ra giữa bao nhiêu chữ và hình trên hộp.
 S Câu in đậm là việc làm: đo phần đen và phần trắng trong tạp chí, tờ rơi.
 S Câu sau cho biết để làm gì: tìm kiểu "that printers used least". Vậy câu in đậm tả công việc đi tìm một dấu không giống gì trong bản in thường.
@@ -118,7 +118,7 @@ B Né bài hát là điều ai cũng nghĩ tới, không lạ chút nào, và vi
 C Nghe vài giây đầu của bài khác là tạo thêm một bài bị bỏ dở, đúng thứ gây ra rắc rối.
 D Hát chậm đoạn đang lặp thì vẫn chưa đi tới hết bài.
 M Câu suy luận dạng lời khuyên: tìm nguyên nhân mà đoạn đưa ra (chưa xong), rồi chọn việc xóa đúng nguyên nhân ấy.
-@t59a.16 da990d
+@t59a.16 da6ec1
 S Trước chỗ trống: "The sun bear is the smallest bear... and it has the longest tongue" đã đủ câu.
 S Sau chỗ trống: "It uses it to reach honey" có chủ ngữ It và động từ uses, cũng đủ câu.
 S Hai câu đủ thì ngăn bằng dấu chấm.
@@ -462,11 +462,11 @@ B Unfamiliar = lạ. Nếu lạ thì anh đã thắc mắc, và sự thật đã
 C Deceitful = dối trá. Anh nghĩ bạn nói ví von, không nghĩ bạn nói dối.
 D Precise = chính xác. Anh cho rằng các câu ấy không có nghĩa đen, tức là không chính xác.
 M Hỏi: vì sao anh không nhận ra? Vì câu nào anh cũng tự hiểu được theo cách của mình. Câu trả lời ấy chính là từ cần điền.
-@t59h.5 b4b5b1
+@t59h.5 fb0727
 S Khoảng một nửa số người không nhận ra người hỏi đường đã bị đổi. Khi được cho biết, nhiều người không tin.
 S Đoạn tách hai thứ: việc bỏ sót, và niềm tin "we would have noticed" (tôi hẳn đã nhận ra).
 S Bỏ sót thì không để lại dấu hiệu nào cho người bỏ sót. Vì vậy bản thân nó không sửa được niềm tin sai: correct.
-A Justify = chứng minh là đúng. Câu này đúng về lý nhưng lạc ý. Đoạn hỏi vì sao niềm tin sai không bao giờ bị phát hiện, không hỏi nó có cơ sở không.
+A Conceal = che giấu. Mọi người nói niềm tin ấy ra khi họ cười và không tin chuyện đổi người. Nó không bị giấu đi, nó chỉ sai mà không ai báo.
 B Outlast = tồn tại lâu hơn. Không có sự so sánh về thời gian.
 D Produce = tạo ra. Đoạn không bàn niềm tin ấy từ đâu mà có.
 M "Nothing in the missing itself can ever ___": đặt mình vào vai người bỏ sót. Lúc ấy bạn có biết mình vừa bỏ sót không?
@@ -582,7 +582,7 @@ A Sau chấm phẩy phải là câu đủ. Mệnh đề "so that" không đứng
 B Dấu phẩy cắt đôi "so that" thành "so, that".
 C Tách bằng dấu chấm thì "So that a dancer..." thành câu thiếu.
 M "So that" là một liên từ hai chữ. Giữ nó liền nhau và để nó dựa vào câu chính.
-@t59h.20 b68947
+@t59h.20 0c2e75
 S Bỏ hết phần bổ nghĩa: "The discovery ... ___ astronomers to ask".
 S Chủ ngữ là "discovery", số ít. Sự việc diễn ra trong quá khứ (1930, sáu mươi hai năm sau).
 S Quá khứ của lead là led.

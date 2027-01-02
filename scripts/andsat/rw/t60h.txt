@@ -21,12 +21,12 @@ P There is an old argument over whether the editors of a dictionary ought to say
 E Họ muốn thôi làm người phán xử mà độc giả vẫn "thanked the editors for allowing it" → quyền uy không thể tự mình TỪ BỎ (resigned).
 K Vế sau dấu chấm phẩy giải nghĩa: muốn hết quyền thì NGƯỜI KHÁC phải thôi hỏi. Vậy vế trước phải nói người có quyền không tự bỏ nó được.
 #WIC X
-P For three days in 1859, the sun threw out so much charged matter that telegraph wires in Europe and America gave shocks to the clerks and set fire to their paper. In several offices the batteries were disconnected, and messages went on passing by the power of the storm alone. People who read of this today are usually told to imagine what such a storm would do to us. It is worth noticing what it did to them. The most advanced machine of the age was struck by the greatest solar storm on record, and the main ______ was a few burned forms and a good story.
+P For three days in 1859, the sun threw out so much charged matter that telegraph wires in Europe and America gave shocks to the clerks and set fire to their paper. In several offices the batteries were disconnected, and messages went on passing by the power of the storm alone. People who read of this today are usually told to imagine what such a storm would do to us. It is worth noticing what it did to them. The most advanced machine of the age was struck by the greatest solar storm on record, and the main ______ was a pile of paper forms.
 + casualty
 - cause || Nguyên nhân là cơn bão mặt trời; giấy cháy là hậu quả.
 - remedy || Giấy cháy không chữa được điều gì; cách xử lý là tháo ắc quy.
 - novelty || Chuyện mới lạ là dây điện báo chạy không cần ắc quy, còn câu này nói về mức thiệt hại.
-E "struck by the greatest solar storm" → tổng kết thiệt hại: THIỆT HẠI chính (casualty) chỉ là vài tờ giấy cháy, và một câu chuyện hay.
+E "struck by the greatest solar storm" → tổng kết thiệt hại: THIỆT HẠI chính (casualty) chỉ là một chồng giấy cháy.
 K Giọng văn hơi giễu: bão lớn nhất, thiệt hại bé xíu. Từ cần điền phải hợp với "struck by" và phải dùng được một cách hài hước cho tờ giấy.
 #WIC X
 P The physicist's memoir is free of false modesty, and freer still of boasting. Where he was right, he says so and passes on. Where he was wrong, he gives the date. His quarrel with a former student, which others have described at length and with relish, is covered in a single sentence, to the effect that the student was the better mathematician and that it took him eleven years to say it. Readers looking for a scandal will feel cheated. Others may find that so ______ a sentence tells them more than the longer accounts have done.
@@ -188,7 +188,7 @@ Q Which choice completes the text with the most logical transition?
 - At the same time, || Điểm chính là hai cách vào khác nhau, không phải hai việc xảy ra cùng lúc.
 E Con nhỏ: đầu vào trước ↔ con lớn: quay lại, đi lùi vào → By contrast.
 #TRA X
-P A stonefish can lie on the sea floor in shallow water for a day without stirring, covered with algae like any other stone. Its back carries thirteen spines, and each has a sac of venom at its base. Swimmers who are stung by it say that it attacked them. The spines are not used in hunting, for which the fish has a quick and enormous mouth, and they discharge only when something presses on them. ______ it is the swimmer who does the stinging.
+P A stonefish can lie on the sea floor in shallow water for a day without stirring, covered with algae like any other stone. Its back carries thirteen spines, and each has its own supply of venom. Swimmers who are stung by it say that it attacked them. The spines are not used in hunting, for which the fish has a quick and enormous mouth, and they discharge only when something presses on them. ______ it is the swimmer who does the stinging.
 Q Which choice completes the text with the most logical transition?
 + Strictly speaking,
 - Even so, || Câu cuối rút ra từ chi tiết gai chỉ phun khi bị ấn, không đi ngược lại chi tiết ấy.
@@ -197,7 +197,7 @@ Q Which choice completes the text with the most logical transition?
 E Người bơi nói "nó tấn công tôi"; thật ra gai chỉ phun khi bị giẫm → nói cho ĐÚNG thì người bơi tự gây ra: Strictly speaking.
 K Câu cuối sửa lại một cách nói quen miệng ("it attacked them") cho chính xác. Nhóm từ nối làm việc đó: strictly speaking, more precisely, in fact.
 #TRA H
-P Woodlice, the small gray creatures found under flowerpots, are related to crabs rather than to insects. They breathe through gills on their back legs, and the gills must be kept damp. In a dry place a woodlouse walks quickly and seldom turns; in a damp place it slows down and wanders in circles. It has no idea where the damp places are. ______ most of the woodlice in a garden are always to be found in them.
+P Woodlice, the small gray creatures found under flowerpots, are related to crabs rather than to insects. They breathe through gills under the back of the body, and the gills must be kept damp. In a dry place a woodlouse walks quickly and seldom turns; in a damp place it slows down and wanders in circles. It has no idea where the damp places are. ______ most of the woodlice in a garden are always to be found in them.
 Q Which choice completes the text with the most logical transition?
 + All the same,
 - In particular, || Câu sau không thu hẹp ý trước vào một trường hợp riêng.

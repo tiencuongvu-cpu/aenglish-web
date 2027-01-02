@@ -189,7 +189,7 @@ Q Which choice completes the text with the most logical transition?
 - Until recently, || Không có sự thay đổi nào theo thời gian giữa trước đây và bây giờ.
 E Kết quả đo: phun tới chỗ đầu SẼ ở đó → nói gọn lại, nó đón đầu như cầu thủ đón bóng: In effect.
 #TRA H
-P Impressed by the strength of its shell, engineers studied the sand dollar, a flat relative of the sea urchin, as a model for light roofs. Its two faces are joined by hundreds of thin pillars, and a load that is placed on one point spreads at once through all of them. Nature did not design it for loads, however. A sand dollar lies buried just below the surface of the sand and has little to carry. ______ the pillars seem to have grown where currents would otherwise lift and flip the animal: they make it heavy.
+P Impressed by the strength of its shell, engineers studied the sand dollar, a flat relative of the sea urchin, as a model for light roofs. Its two faces are joined by hundreds of thin pillars, and a load that is placed on one point spreads at once through all of them. Nature did not design it for loads, however. A sand dollar lies buried just below the surface of the sand and has little to carry. ______ the pillars seem to serve as ballast: they make the animal heavy, so that currents do not lift it and turn it over.
 Q Which choice completes the text with the most logical transition?
 + Rather,
 - Accordingly, || Câu trước phủ nhận một mục đích; câu sau đưa ra mục đích khác, không phải hệ quả của nó.

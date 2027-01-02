@@ -42,7 +42,7 @@ Q Which choice best states the main purpose of the text?
 - To explain how an orphanage has managed to stay perfectly clean with so few workers || Không có chi tiết nào về số người làm hay về cách giữ sạch lâu dài.
 E "Perfectly Awful Day" viết hoa đùa cợt, rồi một loạt "must be" → kể vui về một ngày ai cũng ngán vì quá nhiều việc.
 #TSP M
-P In 1994, Masahiro Hara was asked to make a square code for car parts that a machine could read at once. The machine had to find the code first, among all the words and pictures on a box, and for that the code needed a mark of its own. **Hara and his partner spent weeks measuring the black and white areas in magazines and leaflets.** They were looking for the pattern that printers used least. It turned out to be one black part, one white, three black, one white, and one black. That is why every QR code has a small black square inside a larger frame in three of its corners.
+P In the early 1990s, Masahiro Hara was asked to make a square code for car parts that a machine could read at once. The machine had to find the code first, among all the words and pictures on a box, and for that the code needed a mark of its own. **Hara and his partner spent weeks measuring the black and white areas in magazines and leaflets.** They were looking for the pattern that printers used least. It turned out to be one black part, one white, three black, one white, and one black. That is why every QR code has a small black square inside a larger frame in three of its corners.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It describes work that was done in order to find a mark unlike anything in ordinary print.
 - It explains why a machine was able to read the words on a box more quickly than a person could. || Máy cần tìm ra cái mã giữa chữ và hình, không phải đọc chữ trên hộp.
@@ -122,7 +122,7 @@ Q Which choice most logically completes the text?
 - hum the part that they keep hearing more slowly. || Hát chậm lại đúng đoạn ấy thì bài vẫn chưa tới nốt cuối.
 E Bài bị cắt ngang thì hay quay lại vì trí óc thấy việc chưa xong → muốn hết thì phải HÁT CHO XONG, tới tận nốt cuối.
 #BOU E
-P The sun bear is the smallest bear in the world, and it has the longest ______ uses it to reach honey deep inside a hollow tree. The tongue can be as long as a school ruler. Farmers who grow coconuts are less fond of the bear, because it also eats the hearts of young palm trees.
+P The sun bear is the smallest bear in the world, and it has the longest ______ uses it to reach honey deep inside a hollow tree. The tongue can be almost as long as a school ruler. Farmers who grow coconuts are less fond of the bear, because it also eats the hearts of young palm trees.
 + tongue. It
 - tongue it || Hai câu đủ chủ ngữ và động từ dính vào nhau mà không có dấu nào ngăn.
 - tongue, it || Dấu phẩy một mình không nối được hai câu độc lập.

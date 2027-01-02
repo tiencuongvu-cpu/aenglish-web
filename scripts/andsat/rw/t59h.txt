@@ -32,7 +32,7 @@ K "Not hidden by silence... hidden by words": điều che mắt anh là những 
 P Psychologists once stopped people on a campus to ask for directions. Halfway through the answer, two workers carried a door between the speakers, and behind it the person who had asked was exchanged for another. About half of those who were giving directions went on as before. Told of the exchange, many of them laughed and did not believe it. This is the more interesting result. That we miss a great deal may be forgiven in a busy animal. But we also carry about a belief that we would have noticed, and nothing in the missing itself can ever ______ that belief.
 + correct
 - produce || Câu không hỏi niềm tin ấy từ đâu ra; nó nói vì sao niềm tin sai cứ còn mãi.
-- justify || Bỏ sót đúng là không chứng minh niềm tin ấy, nhưng ý ở đây là không có gì báo cho ta biết mình sai.
+- conceal || Niềm tin "tôi hẳn đã nhận ra" được người ta nói thẳng ra, không có gì bị che giấu; vấn đề là nó sai mà không ai biết.
 - outlast || Đoạn không so việc bỏ sót và niềm tin xem cái nào tồn tại lâu hơn.
 E Đã bỏ sót thì không biết là mình bỏ sót → bản thân sự bỏ sót không thể SỬA (correct) niềm tin "tôi hẳn đã nhận ra".
 K Niềm tin này SAI, và "ever" cho thấy nó không bao giờ bị lung lay từ bên trong. Hỏi: điều gì thường làm với một niềm tin sai? Sửa nó.
@@ -158,7 +158,7 @@ P Listeners who first heard bebop in the 1940s complained that the melody had be
 E "so that" (kết quả) mở một mệnh đề PHỤ thuộc vào câu chính → chỉ cần dấu phẩy trước "so that".
 K Cả ba lựa chọn sai đều có "so that" đúng nghĩa, chỉ khác chỗ đặt dấu. Hỏi: phần sau dấu có đứng một mình được không? "So that..." thì không.
 #FSS H
-P Beyond the orbit of Neptune lies a wide belt of small frozen worlds. Pluto was the first of them to be found, in 1930, and for sixty-two years it seemed to be alone. The discovery of a second object, and of hundreds more in the years that followed, ______ astronomers to ask whether Pluto had ever been a planet at all.
+P Beyond the orbit of Neptune lies a wide belt of small frozen worlds. Pluto was the first of them to be found, in 1930, and for sixty-two years it seemed, apart from its own moon, to be alone. The discovery of a second object, and of hundreds more in the years that followed, ______ astronomers to ask whether Pluto had ever been a planet at all.
 + led
 - leading || Dạng "-ing" làm câu mất động từ chính.
 - have led || Chủ ngữ là "The discovery" (số ít); "of hundreds more" chỉ là phần bổ nghĩa.

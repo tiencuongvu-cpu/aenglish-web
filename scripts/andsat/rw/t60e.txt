@@ -77,7 +77,7 @@ E Nó tìm mồi bằng TAI (chân dài để nâng tai, nghe chuột dưới đ
 #COT M
 P A dimple is a small hollow that some people have in each cheek. In many people it appears only during a smile. Psychologist Renske Aalders claims that dimples help a person's smile to be noticed, because they make it easier to see from a distance that the face has moved.
 Q Which finding, if true, would most directly support Aalders's claim?
-+ From twenty meters away, volunteers could tell that people with dimples were smiling more quickly than they could tell it of people without them.
++ Volunteers who stood twenty meters away noticed a smile sooner on the faces of people with dimples than on the faces of people without them.
 - Volunteers who were shown photographs of twenty faces said that the people with dimples looked younger and kinder than the people without them. || Nói về ấn tượng trẻ và hiền, không nói về việc nhận ra nụ cười từ xa.
 - People who had dimples as small children were found to smile no more often, when they were grown, than people who had never had them. || Nói tần suất cười, không nói người khác có nhận ra nụ cười hay không.
 - Dimples were found to be more common in some families than in others, and they were often deeper in one cheek than in the other cheek. || Nói dimples di truyền và lệch hai bên, không liên quan tới nhận định.
@@ -105,7 +105,7 @@ Q Which choice most effectively uses data from the table to complete the stateme
 - the first, when 60 whales were counted in 30 hours, or 2 per hour. || Số đúng nhưng đây là tuần THẤP nhất theo số con mỗi giờ.
 E Tiêu chí mới: số con mỗi giờ trời quang → cao nhất là tuần thứ hai, 6 con mỗi giờ.
 #INF H
-P A planarian is a flat worm as long as a fingernail. If it is cut in two, each half grows into a whole worm, and the half that had only a tail grows a new head with a new brain. In one experiment, worms were taught that food could be found on a rough surface, which worms usually avoid. Their heads were then cut off. Two weeks later, when new heads had grown, the worms were placed in the same dish. They went to the rough surface sooner than worms that had never been taught. The result suggests that in planarians, ______
+P A planarian is a flat worm as long as a fingernail. If it is cut in two, each half grows into a whole worm, and the half that had only a tail grows a new head with a new brain. In one experiment, worms were taught that food could be found on a rough surface, which worms usually avoid. Their heads were then cut off. Two weeks later, when new heads had grown, the worms were fed once in the same dish and then tested there. They went to the rough surface sooner than worms that had been fed there once in the same way but had never been taught. The result suggests that in planarians, ______
 Q Which choice most logically completes the text?
 + some of what an animal has learned is kept outside the brain.
 - a new brain is able to learn more quickly than an old one. || Con đối chứng cũng có não mà không tới nhanh như vậy; khác biệt là ĐÃ được dạy trước.
@@ -128,7 +128,7 @@ P Macaws gather by the hundreds on certain river banks in Peru to eat clay. For 
 - seeds they eat, || Chỉ có dấu phẩy thì hai mệnh đề độc lập bị nối sai.
 E "it was thought that..." | "recent studies point to salt instead" → hai mệnh đề độc lập trái nhau: dấu phẩy + but.
 #BOU H
-P Klezmer, the dance music of the Jewish villages of Eastern Europe, was carried to New York by musicians who had never learned to read a note. They had learned instead to make a clarinet laugh, sob, and ______ sounds that they had borrowed from the singers in the synagogue, and a wedding without them was hardly thought to be a wedding.
+P Klezmer, the dance music of the Jewish villages of Eastern Europe, was carried to New York by musicians many of whom had learned to play by ear. They could make a clarinet laugh, sob, and ______ sounds that they had borrowed from the singers in the synagogue, and a wedding without them was hardly thought to be a wedding.
 + hiccup,
 - hiccup; || Sau chấm phẩy phải là câu đủ; "sounds that they had borrowed..." chỉ là cụm danh từ.
 - hiccup || Không có dấu thì "hiccup sounds" bị đọc thành một cụm và mất ý "những âm thanh mà...".

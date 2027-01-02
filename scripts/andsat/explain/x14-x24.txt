@@ -1,0 +1,539 @@
+@x14.1 ed30af
+S Nhật ký chê lệnh đuổi nhà, thương người thuê. "Would SEEM to settle the matter": tưởng như đủ để bênh ông.
+S "Yet he signed every order." Viết một đằng, làm một nẻo.
+S Nhật ký không gỡ tội được cho ông: "exculpate".
+A Incriminate = làm cho bị buộc tội. Câu cuối nói nhật ký cho thấy ông hiểu rõ mình ký gì, tức là nó CÓ THỂ buộc tội. Chỗ trống lại cần điều nó KHÔNG làm được. Đáp án á quân vì đúng chủ đề mà ngược chiều.
+C Disparage = chê bai. Ông chê địa chủ, còn tân ngữ ở đây là "him", chính ông.
+D Impersonate = đóng giả người khác. Nhật ký không đóng giả ai.
+M "What it CANNOT do is ______": điền việc mà người ta tưởng nó làm được. Exculpate = ex- (ra khỏi) + culpa (lỗi). Cùng gốc: culprit (thủ phạm), culpable (có lỗi).
+
+@x14.2 ed9f10
+S Người ta kể hai ông trái ngược: một người cần cù, một người bay bổng.
+S Sổ tay cho thấy Osei cũng tính toán đầy trang, Lambert cũng đoán liều. Hai người LÀM giống nhau.
+S Sau dấu hai chấm: "one ADVERTISED his leaps and the other his labor". Khác ở cách tự giới thiệu: "presentational".
+A Generational = thuộc về thế hệ. Không có chi tiết nào về tuổi.
+B Methodological = về phương pháp. Sổ tay cho thấy phương pháp của họ như nhau.
+D Temperamental = về tính khí. Đó chính là cách kể phổ biến đang bị bác. Đáp án á quân.
+M Dấu hai chấm sau chỗ trống là lời định nghĩa. Advertise = khoe ra, tức là chuyện trình bày. Hai từ B và D là hai cách hiểu mà bằng chứng đã loại, nên đọc kỹ câu có "hard to sustain" (khó đứng vững).
+
+@x14.3 fd4cd1
+S Người ta khen sách CỨU các bài hát. Tác giả bảo công ấy nhỏ hơn ta tưởng.
+S Người sưu tầm chỉ "RECORDED" bài đang được hát, và con cháu chưa thấy sách vẫn biết bản hay hơn.
+S Truyền thống còn sống, sách chỉ ghi lại: "document a living one".
+A Supplant = thế chỗ. Con cháu vẫn hát mà không cần sách.
+B Resurrect = làm sống lại. Muốn vậy thì nó phải chết trước, mà đây là "a LIVING one". Nghĩa này gần với rescue, là vế đang bị bác.
+C Embellish = tô điểm thêm. Bản trong sách lại nghèo hơn bản của con cháu.
+M "Did not so much X as Y" = Y đúng hơn X. Y phải khác hẳn X, nên từ nào gần nghĩa với rescue là loại. Document ở đây là động từ.
+
+@x14.4 3d60d2
+S Ferreira thấy thuế làm tàu giảm một phần mười. Phe chống thuế thích trích điều này.
+S Trang sau: tàu bỏ đi chỉ là tàu ghé để tránh phí nơi khác. Không thiệt gì.
+S Bà NHẬN rằng tàu có bỏ đi, mà CHỐI rằng có hại: "concedes... while denying".
+B Belabors = nói dai, nói quá nhiều. Người nhắc hoài là phe chống thuế, không phải bà.
+C Anticipates = đoán trước. Bà báo một con số đã đo.
+D Refutes = bác bỏ. Chính bà tìm ra lượng tàu giảm.
+M Concede X while denying Y là khung quen: nhường một điểm, giữ điểm kia. "An awkward ally for EITHER camp" cho biết mỗi bên được một nửa.
+
+@x14.5 7eb2f8
+S Giám đốc khó chịu khi nghe gọi phát minh là may mắn.
+S Với bà, điều đáng kể là kỹ thuật viên đã học sáu năm mới nhận ra vết đổ khác thường.
+S Chữ "lucky" làm phần ấy biến mất khỏi câu chuyện: "elide" (lược bỏ).
+A Corroborate = xác nhận thêm. Gọi là may thì không xác nhận công của ai.
+B Epitomize = là hình ảnh tiêu biểu. Nếu vậy bà đã không bực.
+D Romanticize = tô hồng. Người ta có thể tô hồng vụ TAI NẠN, nhưng tân ngữ ở đây là "the only part of the story worth telling", tức công sức. Đáp án á quân.
+M Xác định tân ngữ là gì trước khi chọn động từ. "The only part worth telling" = sự chuẩn bị của kỹ thuật viên. Elide cùng họ với elision (sự lược âm).
+
+@x14.6 97e3eb
+S Thư gửi nhà xuất bản: các bài hát chỉ là "trifles". Học giả tin lời ấy thì "have missed the JOKE".
+S Cùng tuần, bà bảo bạn rằng chúng tốn công hơn cả giao hưởng.
+S Khiêm tốn giả vờ: "feigned".
+A Contagious = hay lây. Nhà xuất bản không khiêm theo mà tăng giá gấp đôi.
+C Habitual = theo thói quen. Với bạn thì bà nói ngược hẳn, nên không phải lúc nào cũng vậy.
+D Excessive = quá mức. Quá mức thì vẫn là khiêm tốn THẬT, chỉ nhiều quá. Thư cho bạn cho thấy không thật. Đáp án á quân.
+M At face value = tin đúng mặt chữ. Ai "take at face value" mà bị bảo là nhầm thì lời ấy không thật. Feign = giả vờ.
+
+@x14.7 fc72b3
+S Biên niên sử được tin vì khớp với các nguồn khác.
+S Hóa ra các nguồn ấy "were COPIED from the chronicle itself".
+S Lời chứng không độc lập mà lấy lại từ nguồn kia: "derivative".
+A Circumstantial = gián tiếp, nói về bằng chứng. Nghe hợp với witness và testimony, nhưng bằng chứng gián tiếp vẫn có thể độc lập. Đáp án á quân.
+B Inadvertent = vô tình. Chép cố ý hay vô ý không phải điều đang bàn.
+C Contradictory = trái nhau. Chúng khớp nhau rất tốt.
+M "Not independent but ______": tìm từ trái nghĩa với independent. Derive = bắt nguồn từ. Mười người lặp lời một người thì vẫn là một nhân chứng.
+
+@x14.8 83e0d6
+S Bà ngày càng ít được trích tên. Nhưng ý của bà có mặt trong mọi sách giáo khoa.
+S Bị quên kiểu này "is hard to tell from TRIUMPH": ý thắng tới mức thành của chung.
+S Ý không cần cái tên nữa: tên thành thứ bỏ được, "dispensable".
+B Synonymous = đồng nghĩa với. Người ta dùng ý ấy mà không hề biết tên bà, tức là ngược lại. Từ này cũng cần "with".
+C Illustrious = lừng lẫy. Trái với "cited less each year".
+D Notorious = khét tiếng. Không ai nói xấu bà, và người bị quên thì không thể khét tiếng.
+M "Because her idea NO LONGER NEEDS it" là định nghĩa của dispensable. Trái nghĩa là indispensable (không thể thiếu), từ quen hơn, nhớ từ này qua từ kia.
+
+@x14.9 fff536
+S Người ta tưởng màu xỉn của con mái là chỗ TRỐNG, là không có gì.
+S Nghiên cứu mới: tổ tiên cả hai giới đều rực rỡ, con mái mới là bên "that CHANGED".
+S Vậy màu xỉn là thứ có được về sau: "an acquisition".
+A Aberration = sự lệch lạc. Nó xảy ra ở nhiều nhánh và có ích, không phải ca bất thường.
+C Imitation = sự bắt chước. Con mái đổi vì làm tổ chỗ trống, không bắt chước ai.
+D Impediment = trở ngại. Màu xỉn giúp khó bị thấy.
+M "Not a default BUT an ______": default là có sẵn, trái lại là có thêm về sau. Khó ở chỗ phải coi việc MẤT màu là một thứ thu được.
+
+@x14.10 afa928
+S Người bênh bảo ông thẳng thắn vì nhận nhiều lỗi.
+S Nhưng lỗi nào cũng dễ thương: quá tin người, quá kiên nhẫn. Còn việc đóng biên giới thì chỉ "mentioned in a subordinate clause".
+S Nhận lỗi nhỏ để né lỗi lớn: "evasion".
+A Indiscretion = lỡ miệng. Ông giấu rất kỹ, không lộ gì.
+B Pedantry = câu nệ tiểu tiết. Vấn đề là ông CHỌN lỗi nào để kể, không phải kể quá tỉ mỉ.
+D Contrition = ăn năn. Đó là cách hiểu của người bênh, và đoạn lật tẩy nó. Đáp án á quân.
+M Câu kết nghịch lý: confession lại là evasion. "It takes some pages to notice that" báo sự thật dưới vẻ ngoài, nên từ cần điền trái với vẻ ngoài ấy. Evade = né tránh.
+
+@x14.11 84109b
+S Độ phức tạp "does not disappear; it MOVES": bớt chỗ này thì thêm chỗ kia.
+S Đo từng mặt thì khác nhau nhiều. Đo TỔNG thì sao?
+S "As though every speech community had been issued the SAME budget": tổng ngang nhau, "commensurate".
+B Intelligible = dễ hiểu. Đoạn đo độ phức tạp, không đo việc nghe có hiểu không.
+C Malleable = dễ uốn. "Spend it as it liked" gợi sự linh hoạt, nhưng đó là từng khoản, còn câu này nói về tổng. Đáp án á quân.
+D Idiosyncratic = mỗi thứ một kiểu. Hợp với vế "feature by feature", không hợp với vế đối lại.
+M Hai câu song song "Measured feature by feature... Measured whole..." có kết quả trái nhau: differ enormously đối với ______. Commensurate = tương xứng, cùng gốc với measure (đo).
+
+@x14.12 0a617a
+S Người ta chê bà thiếu nhất quán vì đổi ý.
+S Bà không chối, mà bênh: tranh treo cạnh tranh mới thì trông khác, nên người KHÔNG đổi ý mới đáng lo.
+S Người ta coi là lỗi, với bà là nguyên tắc: "a point of principle".
+A Weakness = điểm yếu. Cùng nghĩa với "lapse", mà câu cần ý trái lại.
+B Point of departure = điểm khởi đầu. Cụm có thật, nhưng ở đây bà không bắt đầu từ việc đổi ý.
+C Point of contention = điểm tranh cãi. Đúng là có tranh cãi, nhưng "TO HER" hỏi bà coi nó là gì. Đáp án á quân vì cụm quá quen tai.
+M "What her accusers took for X was to her Y": Y trái với X. A point of principle = việc thuộc về nguyên tắc, không nhượng bộ được.
+
+@x15.1 567ece
+S Công thức nấu ăn giống luật (câu mệnh lệnh) và giống bản vẽ (tả vật chưa có). Hai phép so sánh.
+S Câu in đậm: điều "NEITHER would recognize" là sự co giãn: đổi chanh lấy giấm vẫn là làm theo.
+S Đó là chỗ hai phép so sánh không với tới: D.
+A Tác giả không rút lại hai điểm giống. Không với tới khác với sai.
+B Ví dụ chanh và giấm cho thấy chỗ KHÁC, nên không làm so sánh khít hơn.
+C Neither vẫn là luật sư và người vẽ. Không có vật so sánh thứ ba.
+M "What neither would recognize" sau "Lawyers would recognize" là khuôn giống rồi khác. Fall short = chưa tới mức, không phải sai hẳn. A bẫy đúng chỗ ấy.
+
+@x15.2 f7afb6
+S Ông yêu chuyện sửa cổng ("real affection"), nhưng mùa nào cũng có cớ: đất mềm, đất cứng, rồi mua bản lề.
+S Mười năm, mười một bộ bản lề, bày ra thuyết minh cho khách. Khách vẫn phải TRÈO qua cổng.
+S Chuẩn bị đã thế chỗ cho việc làm: C.
+A Đất mềm hay cứng là cớ xoay theo mùa, kể cho vui, không phải cái khó thật.
+B Không có dấu hiệu nào là cổng sắp được sửa.
+D Khách phải trèo, nhưng đoạn không kể họ bực.
+M Hài ở đây nằm ở khoảng cách giữa công chuẩn bị và kết quả. Tìm chi tiết cuối (khách trèo cổng) vì tác giả đặt nó ở đó để lật tẩy.
+
+@x15.3 e237d7
+S Câu hỏi: dịch thì có mất gì không? Người ta đáp: có mất.
+S Tanaka hỏi lại: có ai đọc BẢN GỐC mà nắm hết không? Hàng xóm, học giả, cả nhà thơ đều thiếu một phần.
+S Mất mát ấy là của MỌI lần đọc, không riêng bản dịch: B.
+A Ba ví dụ đều về người đọc bản gốc, không về cách dịch bù lại.
+C Bà không khen sự mất mát. Bà chỉ bảo ai cũng có.
+D Ngược lại: không ai trong ba người hiểu trọn.
+M Đáp án viết rất trừu tượng thì thay chữ vào: one thing = bản dịch, a whole class = mọi cách đọc. Thay được trơn tru là đúng.
+
+@x15.4 debf4e
+S Lỗi nhỏ được chấp nhận, lỗi sau so với lỗi trước, không so với thiết kế gốc.
+S "At NO point does anyone decide to be reckless." Câu in đậm mở bằng "Indeed" và nói mạnh thêm: từng quyết định riêng lẻ đều bênh được.
+S Nguy hiểm ở cả chuỗi mà không bước nào sai rõ: A.
+B Chuyện so với lần rò trước đã tả ở câu hai. Câu in đậm không nêu nguyên nhân.
+C Tác giả không trách hội đồng, vì từng bước đúng là hợp lý.
+D Câu cuối nói chuỗi ấy đã đi RẤT xa. Không giảm nhẹ nguy hiểm.
+M Indeed = quả vậy, dùng để tăng ý câu trước. Vậy chức năng là strengthens. Loại ngay weakens và criticizes.
+
+@x15.5 74fd2d
+S Cô giáo chỉ nói "again". Người kể ghét cô sáu năm.
+S Một tối, cô tự đàn, sai, và nói "again" rồi chơi lại từ đầu.
+S "NOBODY else was in the room": cô nói với chính mình. Cô đòi hỏi mình như đòi hỏi học trò: A.
+B Người kể đứng sững vì chữ "again", không vì bản nhạc hay.
+C Em trai chỉ để giải thích vì sao người kể đứng ở hành lang.
+D Không có ai trong phòng, nên cô không nói cho ai nghe.
+M Câu cuối rất ngắn trong hồi ký thường là chìa khóa. Thử bỏ nó đi: thiếu câu ấy thì chữ again có thể là nói với học trò, và cả ý nghĩa mất.
+
+@x15.6 1da98a
+S Bồ câu gây phiền, "NOT to be denied". Nhận.
+S Nhưng chính CON NGƯỜI mang chúng vào thành phố, dùng xong thì thôi cho ăn.
+S Câu cuối ví với khách do mình MỜI. Người than phiền có phần trách nhiệm: B.
+A Tác giả nhận thẳng là có bẩn.
+C Đoạn không nói chúng mất khả năng sống ngoài vách đá.
+D "No longer fed" chỉ kể chuyện đã qua, không đề nghị cho ăn lại.
+M Hình ảnh so sánh ở câu cuối thường gói mục đích. Ai mời khách rồi than khách? Người ấy tự trách mình mới phải.
+
+@x15.7 30f30e
+S Bản câu dài mà sắp đúng thứ tự thì người đọc hiểu việc phải làm tốt hơn.
+S Kết luận dễ vội: câu DÀI rõ hơn. Câu in đậm: ông "is careful NOT to conclude" như vậy.
+S Câu sau đưa kết luận khác: cần biết việc này dẫn tới việc kia. Loại một, mở đường cho cái khác: C.
+A Sách khuyên viết câu NGẮN. Câu này nói về câu dài. Hai ý khác nhau.
+B Ông tin kết quả ("markedly better"). Ông chỉ cẩn thận về cách giải thích.
+D Không có lỗi thí nghiệm nào được nêu.
+M Kết quả và kết luận là hai thứ. "Careful not to conclude" nghĩa là tin kết quả mà không suy vội. Câu đứng ngay sau thường là kết luận thật.
+
+@x15.8 5022c1
+S Cả nhà coi Adela là người KHÔNG nhớ gì. Ý đã chắc.
+S Ở bàn ăn, cô nhắc đúng màu cà vạt của cha vào ngày ông nói tiền vẫn an toàn. Mẹ sững tay cầm lọ muối.
+S Một chi tiết nhỏ làm ý ấy lung lay: có lẽ cô nhớ rất rõ. Đáp án D.
+A Chuyện cà vạt không giải thích vì sao cô hay quên. Nó gợi điều ngược lại.
+B Không ai thôi quý Adela.
+C Cha cười, mẹ sững. Không có cãi nhau nào để dàn xếp.
+M A và D giống nhau nửa đầu, khác ở việc sự việc ấy LÀM gì: account for (giải thích) hay call into question (làm nghi ngờ). Hành động im lặng của mẹ là bằng chứng cho D.
+
+@x15.9 9a1a6d
+S Người ta chê bảo tàng đời thường gom đồ bỏ: vé xe, hộp ngũ cốc.
+S Phiến đất sét từng là BIÊN LAI bán thóc, mảnh gốm là đồ VỨT xuống giếng.
+S Báu vật hôm nay xưa cũng tầm thường như thế: C.
+A Tác giả không trách bảo tàng lớn. Ông mượn đồ của họ làm ví dụ.
+B Người xưa cũng vứt bình nứt. Họ không quý đồ thường hơn.
+D "NO ONE can keep everything": tác giả không bênh việc giữ hết.
+M Ví dụ sau chữ "But consider" dùng để chống lại lời chê vừa nêu. Câu "Time... only made them scarce" nói rõ: đồ vật không đổi, chỉ hiếm đi.
+
+@x15.10 c41a3b
+S Lindqvist ví: sinh vật không ác, chỉ lo ngân sách. Tác giả thấy hay, vẫn dạy.
+S "Lately I have begun to add a CAUTION." Câu in đậm: ngân sách thì có người LẬP, hải ly thì không ngồi tính.
+S Nó chỉ ra chỗ phép ví có thể làm ta hiểu nhầm: B.
+A Không có nhà khoa học thứ hai với phép ví khác.
+C Ngược lại: hải ly không hề tính toán.
+D Tác giả vẫn dùng câu ấy, chỉ dặn thêm. Dặn dò khác với bỏ hẳn. Đáp án á quân.
+M "Add a caution" cho sẵn chức năng của câu kế tiếp. Lead astray = làm lạc hướng. Một phép ví vừa hữu ích vừa có chỗ sai, và B giữ cả hai (helpful, astray).
+
+@x15.11 2baed2
+S Thị trưởng cảm ơn công chúng vì đã KIÊN NHẪN.
+S Bà đáp: bà GIẬN suốt hai năm, họp nào cũng nói, và nhờ một buổi họp ấy mà người ta phát hiện trụ nứt.
+S Cái có ích là sự giận dữ mà lời cảm ơn đã bỏ qua: A.
+B Kỹ sư bàn thứ tự cảm ơn. Bà bàn lý do cảm ơn.
+C Không ai nói cầu nên đóng sớm hơn.
+D Bà không trách ai ích kỷ. Bà chỉ nói mình không hề kiên nhẫn.
+M Recast as = trình bày lại thành. Hỏi: hành vi nào bị bỏ quên, và hóa ra nó làm được gì? A và D đối nhau: useful và selfish, overlooked và praised.
+
+@x15.12 ccbd37
+S Lời bênh quen thuộc: câu bị động là KHIÊM TỐN.
+S Tác giả: không phải. Nói mẫu được lấy lúc bình minh là bảo ai làm cũng được như thế.
+S "The LEAST modest thing": trái hẳn lời bênh quen thuộc, dù cả hai cùng bênh. Đáp án D.
+A "Concedes too much" là chê lời bênh cũ nhường quá nhiều.
+B Ngược lại: câu bị động mời người đọc tự đi kiểm tra, "you may take them too".
+C Tác giả BÊNH câu bị động.
+M Hai người có thể cùng kết luận mà khác lý lẽ. Khi đọc, tách ra: bênh hay chống, và VÌ SAO. Câu in đậm khác ở phần vì sao.
+
+@x16.1 6569d7
+S Halloran: "mama" là âm trẻ nói được sớm nhất, mẹ nghe thì tưởng gọi mình.
+S Text 2: âm thì sớm thật. Nhưng "baba" cũng sớm, và có nơi "mama" là cha.
+S "Explains the SYLLABLE has not yet explained the MEANING": tốt ở phần âm, thiếu ở phần nghĩa. Đáp án D.
+A "The sound comes early, no doubt": ông đồng ý chuyện trẻ nói được gì.
+B Lật ngược hai phần.
+C Ví dụ mama là cha cho thấy lời giải thích thiếu một bước ở mọi nơi, không phải chỉ sai ở một nơi. Đáp án á quân.
+M B và D chỉ đổi chỗ hai vế. Viết ra: được = âm, thiếu = nghĩa. Denote = chỉ nghĩa là gì.
+
+@x16.2 47562e
+S Text 1: đừng tiếc quá, chỉ có BỐN tác phẩm mất hẳn, tính theo danh mục.
+S Text 2: danh mục chỉ ghi thứ đáng ghi. Còn "sundry papers, NINE ROOMS" thì không ghi từng món.
+S Text 1 chỉ đếm thứ có người ghi tên: C.
+A Danh mục do người thư viện lập, không nói lập sau vụ cháy.
+B Text 2 bảo Text 1 đếm THIẾU chỗ mất, không phải đếm thừa.
+D Không ai bàn có bao nhiêu học giả.
+M Cách đo nào cũng có điểm mù. Hỏi: phép đếm này KHÔNG thấy được gì? Thứ không có tên trong danh mục thì không thể bị đếm là mất.
+
+@x16.3 fc3582
+S Text 1: cầm cốc ấm thì thấy người lạ dễ mến, vậy cơ thể ảnh hưởng phán đoán.
+S Text 2: làm lại với gấp ba số người, không thấy.
+S "This does NOT show that bodies never influence judgments." Chỉ mất một lý do để tin. Ý có thể đúng, bằng chứng thì hết: B.
+A Ông không xét hồi ấy kết luận có hợp lý không.
+C Đẩy quá: ông nói rõ thí nghiệm không chứng minh được là sai. Đáp án á quân.
+D Người "hoped that it was true" là các nhà nghiên cứu làm lại, không phải người dự thí nghiệm.
+M Ba mức: đúng, sai, chưa biết. Mất bằng chứng thì về mức CHƯA BIẾT, không nhảy sang sai. Câu cuối của Text 2 giữ đúng mức ấy.
+
+@x16.4 c23f5a
+S Text 1: chân dung phải GIỐNG người mẫu.
+S Text 2: ta chỉ biết mặt người xưa qua chính bức tranh. Khách khen giống mà chẳng có gì để so.
+S Vậy người đời sau không nhận ra được phẩm chất mà Text 1 đòi: A.
+B Ông bảo ta KHÔNG BIẾT giống hay không, không bảo là không giống. Đáp án á quân.
+C Text 2 không nhắc tới linh hồn.
+D Người mẫu có quan tâm chuyện giống, Text 1 đã nói, và Text 2 không cãi.
+M Không kiểm tra được khác với sai. "He has nothing with which to compare the picture but the picture" là lý lẽ về điều ta có thể biết.
+
+@x16.5 ecd72c
+S Text 1: sói về, nai sợ, liễu mọc lại. Một chuỗi.
+S Text 2: rào kín nai MƯỜI năm mà liễu trong rào "grew hardly taller". Chỉ nơi hải ly nâng nước thì liễu mới hồi.
+S Bớt nai chưa đủ: A.
+B Không có mốc nào nói liễu hồi trước khi sói về.
+C Hàng rào thử điều kiện KHÔNG có nai. Ông không nói nai có sợ sói hay không.
+D "Elk mattered ONCE": ngày trước nai có gây hại.
+M Với một chuỗi nhân quả, tìm đúng mắt xích bị đánh. Thử nghiệm bỏ hẳn nai mà liễu không lên, vậy mắt xích bớt nai dẫn tới liễu mọc bị gãy. Not enough = chưa đủ, không phải vô can.
+
+@x16.6 060ea8
+S Text 1: đọc luật phải tìm Ý ĐỊNH của người làm ra nó, như nhìn dấu chân thì nghĩ tới bàn chân.
+S Text 2: hai trăm người, mỗi người một ý, có người chưa đọc, mười một người bỏ phiếu để đổi lấy con kênh.
+S "I should like to know WHOSE": không có một ý định chung nào. Đáp án C.
+A Có thư từ cho biết họ nghĩ gì. Vấn đề không phải thiếu tài liệu.
+B Chuyện con kênh chỉ cho thấy lý do khác nhau, không phải để lên án.
+D Ông tin vào văn bản: đó là thứ duy nhất họ chung.
+M Text 2 mượn lại hình ảnh của Text 1 (bàn chân) để phản bác. Hỏi mượn để nói gì: bàn chân CỦA AI? Tức là có quá nhiều chân.
+
+@x16.7 1840d2
+S Text 1: cao thủ dựng lại thế cờ từ trí nhớ, vậy họ có trí nhớ phi thường.
+S Text 2: xếp quân NGẪU NHIÊN thì họ nhớ "hardly better than beginners".
+S Họ thấy năm sáu NHÓM quen, như người lớn thấy từ chứ không thấy chữ cái. Học nhận ra, không phải nhớ nhiều: B.
+A Với ván thật họ nhớ rất tốt. Ông không chê thành tích.
+C Ông không bàn chuyện thêm giờ.
+D Thế cờ ngẫu nhiên khó hơn mà họ lại kém đi.
+M Cách kiểm tra hay: giữ nguyên số quân, chỉ bỏ sự quen thuộc. Tài biến mất thì tài nằm ở sự quen thuộc. Câu "the reader is a child again" nói đúng điều ấy.
+
+@x16.8 327220
+S Brancati: cuộc nổi dậy THẤT BẠI, vì yêu sách bị từ chối, thuế vẫn thu.
+S Text 2: thuế thu đủ, nhưng chín mươi năm sau không dám TĂNG, và bộ trưởng bảo nơi này thì đừng ép.
+S "What a revolt DEMANDS" khác "what it TEACHES". Brancati đo bằng mục tiêu nên sót tác dụng lên kẻ cầm quyền: D.
+A Ông nhận "Nothing that the peasants asked for was granted".
+B Lật ngược: Brancati nhìn yêu sách, Text 2 mới nhìn tác dụng.
+C Không ai nói tới vùng khác.
+M Hai người đồng ý mọi SỰ VIỆC, chỉ khác THƯỚC ĐO. Thấy câu kết "It is worth distinguishing X from Y" thì X là thước của người kia, Y là thước của tác giả.
+
+@x16.9 b65a14
+S Text 1: chó không soi gương để xem mình, vậy chó không có ý thức về mình.
+S Text 2: chó ngửi lướt mùi của chính nó, nhưng mùi ấy bị THÊM chất lạ thì dừng ngửi lâu. Nó biết mùi mình.
+S "We had been holding up the WRONG mirror": trượt bài thi cho mắt không có nghĩa là thiếu khả năng. Đáp án B.
+A Chó có nhìn và ngửi gương. Nó thấy gương.
+C Text 2 không nhắc khỉ, cá heo hay chim.
+D Ông bàn về việc TRƯỢT, không bàn về việc đậu, và "intelligence" không phải chủ đề.
+M B và D song song: failure và success. Xem bài nói về con vật trượt hay đậu. Bài thi phải hợp với giác quan của con vật được thi.
+
+@x16.10 698b51
+S Text 1: đừng giải thích, nói thêm là lấy mất phần suy ra của người đọc.
+S Text 2: nói rõ lý do rồi, "now we may ask WHY he wished it". Người đọc nghĩ tiếp sâu hơn.
+S Họ cãi: giải thích có làm người đọc BỚT phải nghĩ không? Đáp án C.
+A Text 2 bảo đóng sầm cửa có nhiều nghĩa, không bảo nó không thể tỏ cơn giận.
+B Cả hai tin người đọc suy ra được.
+D Text 2 không cãi tiểu thuyết hiện đại đã làm gì.
+M Điểm bất đồng phải là câu mà người này đáp có, người kia đáp không. Thử C: Text 1 có, Text 2 không. Các câu kia ít nhất một người không trả lời.
+
+@x16.11 0faf70
+S Text 1 bảo không phải chuột, vì hai lý do: chuột CHẬM hơn dịch, và sử KHÔNG nhắc chuột chết.
+S Text 2: "I AGREE that rats were too slow." Giữ kết luận và lý do tốc độ.
+S "Fail to mention... proves LITTLE": bỏ lý do im lặng. Nhận kết luận, bỏ một lý do: A.
+B Chấy rận là ví dụ về điều người ta không buồn ghi, không phải lý do mới.
+C Bà không bác kết luận.
+D Lật ngược: bà nhận kết luận và chỉ nhận một lý do.
+M Tách lập luận thành kết luận và từng lý do, rồi đánh dấu nhận hay bỏ cho từng cái. Một người có thể đồng ý kết luận mà chê lý lẽ.
+
+@x16.12 e00ebd
+S Cả hai bài nói về cuộc thử: chuyên gia không phân biệt được bản của máy.
+S Text 1: chỉ cho thấy bậc thầy nhỏ cũng bắt chước. Text 2: chẳng ai hỏi họ muốn nghe LẠI bản nào.
+S Cả hai đều thấy cuộc thử chưa trả lời được máy so với nhạc sĩ ra sao: D.
+A Text 1 bàn về gốc gác, không bàn hay dở. Text 2 không nhắc chuyện máy học.
+B Text 1 bảo chưa ai thay được bậc thầy LỚN.
+C Chuyên gia KHÔNG nhận ra, và hai bản "equally correct".
+M Câu hỏi "both would agree": đáp án phải được cả hai bài đỡ. Thử từng bài riêng, trượt một bài là loại. Câu đúng thường rộng và dè dặt: "does not settle".
+
+@x17.1 e5eb41
+S Nước ở vòi cổ và ở bếp giống hệt nhau về hóa học. Người dân vẫn thấy ngon hơn.
+S Moro đáp bà không bác vị ngon, bà đã "LOCATED it": nó không nằm trong nước.
+S Biết nó KHÔNG ở đâu, mà không bảo nó không có thật: A.
+B Phép thử cho thấy hai thứ nước như nhau.
+C "By every chemical test, the SAME": không có khác biệt nào, dù nhỏ.
+D "Deceived" là bị lừa. Chính bà cũng ra đó lấy nước, và bà tránh nói như vậy. Đáp án á quân.
+M Chú ý câu trả lời của nhân vật: có bác bỏ không? Bà đổi chữ disprove thành locate. Đáp án đúng giữ đúng khoảng cách giữa hai chữ ấy.
+
+@x17.2 335fb8
+S Ông rộng rãi, mà "had KEPT THE RECEIPTS". Giữ biên lai của lòng tốt.
+S Ai từng nhận mà chỉ gật đầu hờ hững thì biên lai được xếp lên trước.
+S Ông coi họ mắc nợ mình, và theo dõi trong im lặng: C.
+A Ông không cho ai xem, vì nghĩ thế là tầm thường.
+B Không có chữ nào về hối tiếc, và chỉ "some person" gật hờ, không phải tất cả.
+D Ông xếp biên lai lên trước để nhớ, không vì hay quên.
+M Receipt = biên lai, dùng khi có người nợ. Hình ảnh ấy cho biết ông nghĩ về lòng tốt như một khoản cho vay. Loại đáp án có all, never khi bài chỉ nói vài người.
+
+@x17.3 86c654
+S Trí nhớ hay sai. Vậy có nên bỏ hẳn không?
+S Không, vì chính phát hiện ấy cũng do người ta NHỚ rồi ghi lại. Bỏ hết thì bỏ luôn phát hiện.
+S Nên hỏi từng ký ức như hỏi từng nhiệt kế: sai trong điều kiện nào. Kiểm từng cái, không bỏ hết: B.
+A Họ CŨNG nhớ sai, bài không so ai sai nhiều hơn.
+C Tác giả dùng ý này để cho thấy nghi ngờ hết thảy là tự mâu thuẫn, không để chê nghiên cứu.
+D Nhiệt kế là hình ảnh cho cách kiểm tra, không phải mức chính xác.
+M "What the research supports is something LESS exciting" báo kết luận vừa phải. Đáp án đúng có cả hai vế: testing particular, not rejecting in general.
+
+@x17.4 2d6600
+S Con chó sủa, người đưa thư đi. Chó nghĩ mình đuổi được, hai nghìn lần.
+S "The man was leaving IN ANY CASE": đằng nào ông cũng đi.
+S Thành công lặp lại mà hiểu sai nguyên nhân: D.
+A Không có gì về ngại thử điều mới.
+B Chỉ có một người đưa thư. Đây cũng không phải bài dạy chó.
+C Chính khách là câu đùa so sánh, không phải nhận xét riêng về họ. Đáp án á quân.
+M Truyện con vật kiểu ngụ ngôn: tìm điều chung cho cả chó và chính khách. Việc B xảy ra sau việc A hai nghìn lần vẫn chưa chứng minh A gây ra B.
+
+@x17.5 2851d6
+S Mốc hai: lúc thiếu món đó là không xong.
+S Năm 1900 bác sĩ không có điện thoại là "merely OLD-FASHIONED", năm 1930 là "NEGLIGENT" (tắc trách).
+S Đổi ở điều người ta trông đợi nhau: A.
+B Bài không quan tâm nhà phát minh chờ bao lâu.
+C Ngược lại: mốc hai "is the HARDER to establish".
+D Máy đổi ít. Cái đổi là "the meaning of its ABSENCE".
+M Câu cuối trả lời câu hỏi. Từ lạc hậu tới tắc trách là từ chê sở thích sang chê đạo đức, tức là xã hội đã đòi hỏi khác đi.
+
+@x17.6 decb6a
+S Bà Orme dặn: ông ấy la ai cũng la. Chỉ khi ông LỊCH SỰ thì mới phải tìm chỗ khác.
+S Hôm ấy ông mời Thomas ngồi, "very GENTLY".
+S Anh hiểu là sắp bị cho nghỉ, nên dọn bàn: D.
+A Người không đọc lời dặn sẽ nghĩ lịch sự là tin vui. Ở đây nó là điềm xấu. Đáp án á quân.
+B Anh thấy yên lòng khi bị la: "took such COMFORT in it".
+C Bà chỉ nói khi nào cần tìm. Không có dấu hiệu anh đã tìm.
+M Luật của riêng câu chuyện nằm ở câu đầu: la là bình thường, lịch sự là nguy. Đọc mọi chi tiết sau theo luật ấy, không theo lẽ thường.
+
+@x17.7 bf516d
+S Schmidt đi theo ấu trùng nhỏ dần tới biển Sargasso, nơi chúng nhỏ nhất.
+S "He NEVER caught a breeding eel." Chưa ai thấy lươn đẻ.
+S Mà kết luận "is accepted EVERYWHERE". Được tin nhờ bằng chứng gián tiếp: B.
+A Cả thế giới vẫn tin, không ai nghi.
+C Trước đó người ta đã đoán lươn đẻ ngoài biển.
+D Suốt trăm năm không ai thấy, và không ai bận tâm.
+M "The gap" là khoảng trống giữa tin và thấy. Đáp án đúng có cả hai: won acceptance và had not been witnessed. Infer = suy ra, tức là không thấy trực tiếp.
+
+@x17.8 f04990
+S Hồi bé người kể XẤU HỔ vì giọng thứ hai của mẹ.
+S Nay người kể cũng có hai giọng, và con gái hỏi sao nói kiểu đó.
+S Con nhìn người kể đúng như người kể từng nhìn mẹ: C.
+A Không tả giọng của cô con gái.
+B Giọng ấy vừa lộ ra khi cười với anh trai, nên không giấu giỏi hơn.
+D Không có mong muốn nào. Câu chuyện nói về cái giá phải trả.
+M Ba thế hệ đặt cạnh nhau: vai con ngày xưa thành vai mẹ hôm nay. "I know NOW, because" báo sự hiểu ra, và câu hỏi của con là lý do.
+
+@x17.9 98cc67
+S Rừng không bao giờ cho cháy thì củi khô dồn lại.
+S Đám cháy tới sau cùng leo lên ngọn, phá thứ mà nhiều đám nhỏ "would have SPARED".
+S Vì thế kiểm lâm CHỦ ĐỘNG đốt nhỏ. Đáp án C.
+A Họ khác nhau về đốt hay dập, không phải về vì sao cháy.
+B Cây non chen chúc còn giúp lửa leo lên. Mục đích không phải bảo vệ chúng.
+D Khách là người ngạc nhiên khi thấy đốt, không phải người khuyên đốt.
+M Ý chính của bài nhân quả gồm nguyên nhân và hành động. "Foresters THEREFORE set small fires" là chỗ nối hai phần. Câu cuối chỉ là nhận xét thêm.
+
+@x17.10 88701a
+S Vesely: xem cửa SAU mới biết tòa nhà hay.
+S Mặt trước làm cho người mình muốn gây ấn tượng. Mặt sau làm cho người dùng hằng ngày, không ai hỏi họ nghĩ gì.
+S Đo bằng thứ dành cho "those who CANNOT PRAISE him": B.
+A Gần đúng mà sai đối tượng: bà xét điều kiến trúc sư LÀM cho họ, không xét ý kiến của họ. Đáp án á quân.
+C Mặt tiền là thứ bà cho là không đáng tin.
+D Bà không đòi hai mặt giống nhau.
+M Thước đo là hành động của người bị đánh giá. "Will never be ASKED what they think" loại luôn A. Ý này cũng dùng để xét người: cách họ đối xử với kẻ không giúp gì được họ.
+
+@x17.11 a7c30a
+S Ngôi sao nổ, ta gọi là CHẾT.
+S Nhưng oxy ta thở và sắt trong máu sinh ra từ đó và được nó rải ra.
+S Cùng một việc, với sao là hết, với ta là bắt đầu: A.
+B Bài không nhắc ánh sáng đi mất bao lâu. Đúng ngoài đời, không có trong bài.
+C Vụ nổ có thật. Cái tùy chỗ đứng là CÁCH GỌI, không phải hiện tượng. Đáp án á quân.
+D Balogun không chê khán giả. Ông mời họ nhìn từ phía khác.
+M "The LANGUAGE of death is a matter of where one is standing": chủ ngữ là ngôn ngữ, là cách gọi. Where one is standing dùng nghĩa bóng: đứng về phía ngôi sao hay phía chúng ta.
+
+@x17.12 3dd160
+S Hai nhà "did NOT speak". Không ai nhớ rõ vì sao.
+S Nhưng nhà này cháy thì có cỏ khô của nhà kia, nhà kia ốm thì đường được xúc tuyết.
+S Ngoài mặt là giận nhau, bên trong là giúp nhau: D.
+A "Neither matter was MENTIONED. They did not speak."
+B Hai người già kể hai nguyên nhân khác nhau, tức là không nhớ chắc.
+C Họ giúp lặng lẽ. Không có dấu hiệu làm để được khen.
+M Form và substance = hình thức và thực chất. Câu ngắn lặp lại ở cuối giữ nguyên hình thức (không nói), còn việc làm ở giữa cho thấy thực chất đã đổi.
+
+@x18.1 09a571
+S Keita: tiếng huýt sinh ra TỪ lời nói. Ý cũ: huýt có trước.
+S Cần dấu vết cho thấy bên nào bắt chước bên nào.
+S Huýt để TRỐNG đúng chỗ lời nói có âm không huýt được: nó đang cố làm theo lời nói. Đáp án A.
+B Trẻ học cùng lúc không cho biết trong lịch sử cái nào có trước.
+C Huýt nghe xa hơn thì cả hai bên đều chịu.
+D Nhiều nơi có huýt. Cũng không cho biết chiều vay mượn.
+M Muốn biết bản nào chép bản nào thì tìm LỖI hoặc chỗ trống chỉ có nghĩa với bản kia. "Support X OVER Y" thì loại mọi điều hợp với cả hai.
+
+@x18.2 f8c761
+S Nơi nhiều đèn lại nhiều tội phạm. Whelan: đèn được lắp ở nơi VỐN nhiều tội phạm.
+S Cần biết tình hình TRƯỚC khi lắp.
+S B: trước khi có đèn, tội phạm đã cao hơn mức chung.
+A Cao SAU khi lắp thì ai nói đèn gây tội cũng đoán được. Đáp án á quân.
+C Báo thiếu tội là chuyện khác, không nói vì sao chọn chỗ lắp.
+D Thấy an toàn hơn không cho biết tội phạm có trước hay sau.
+M Hai thứ đi cùng nhau, chưa biết cái nào gây ra cái nào: xét cái nào có TRƯỚC. A và B chỉ khác chữ after và before, và đó là cả câu trả lời.
+
+@x18.3 554cbd
+S Oyelaran: Devane không giễu sự giàu, mà giễu việc GIẤU giàu, lúc giả nghèo.
+S Tìm cảnh người giàu làm ra vẻ nghèo rồi thành lố bịch.
+S D: bà đeo găng CŨ NHẤT đi thăm nhà nghèo, mà người đánh xe lại mặc đồ MỚI NHẤT làm lộ.
+A Bà khoe lòng tốt. Đó là phô ra, không phải giấu đi.
+B Mười một cái đồng hồ: giễu sự giàu có, đúng cách đọc đang bị bác.
+C Bà tưởng người nghèo sung sướng hơn. Vô tâm, nhưng không giả nghèo.
+M Nhận định có "never X itself but Y": loại mọi câu chỉ có X. Cả bốn câu đều buồn cười về Lady Brill, nên phải hỏi cười VÌ gì.
+
+@x18.4 199c89
+S Axit tartaric có trong rượu nho, mà cũng có trong ME.
+S Muốn ủng hộ rượu thì phải loại được me.
+S C: màu đỏ có ở nho mà KHÔNG có ở me.
+A Vùng ấy có uống rượu, nhưng cũng có buôn me. Vẫn còn cả hai. Đáp án á quân.
+B Cùng dáng với bình đựng me: nghiêng về me.
+D Nhiều axit hơn cũng không tách được hai bên.
+M Bài tự nêu đối thủ (tamarind) thì bằng chứng phải nhắm vào nó. Dấu hiệu tốt là thứ có ở bên này và không có ở bên kia.
+
+@x18.5 3cae38
+S Mbeki: thu nhập tăng vì ĐỔI NGƯỜI, người khá dọn vào, người nghèo dọn đi.
+S Muốn làm yếu: xét riêng người CŨ.
+S C: dân cũ cũng tăng 31%, bằng mức chung. Vậy không phải do đổi người.
+A Có người bán nhà dọn đi: đúng chuyện Mbeki kể.
+B Làng không có đường thì tăng ít. Con đường có tác dụng, nhưng cả hai thuyết đều nói vậy. Đáp án á quân.
+D Người mới tới khá giả: hợp với Mbeki.
+M Trung bình của một nhóm có thể tăng mà không ai khá lên, chỉ vì người trong nhóm thay đổi. Cách kiểm là theo dõi đúng những người cũ. Khoanh chữ WEAKEN.
+
+@x18.6 f3538d
+S Sobol: Weiss chỉ CHÉP, người soạn là thầy Lenz.
+S Cần dấu vết của người đang chép.
+S D: viết lặp một ô nhịp ngay đầu TRANG MỚI. Lật trang rồi chép lại chỗ vừa chép, lỗi của người chép.
+A Gạch giai điệu cũ, viết cái hay hơn: đó là người đang SÁNG TÁC. Ủng hộ Weiss.
+B Trò ở cạnh thầy thì dùng chung giấy. Không cho biết ai soạn.
+C Giống nhạc Weiss về sau: chống lại Sobol.
+M Phân biệt hai loại dấu vết: lỗi lạc mắt (chép) và sửa ý (soạn). Cả hai đều là chỗ hỏng trên bản viết tay, nhưng nói hai điều ngược nhau.
+
+@x18.7 74ec7a
+S Tate: nhớ lâu vì việc còn DỞ DANG. Người nghi: vì bị ngắt ở chỗ khó, đang CHÚ Ý nhất.
+S Cách tách: giữ nguyên lúc bị ngắt, chỉ xóa sự dở dang bằng cách cho xem lời giải.
+S B: xem lời giải rồi thì không nhớ hơn ai. Hết dở dang thì hết tác dụng, vậy Tate đúng.
+A Ngắt chỗ khó thì nhớ hơn: ủng hộ người nghi.
+C Nhớ được cả tuần. Cho thấy tác dụng bền, chưa cho biết vì đâu.
+D Chú ý hơn: đúng lời người nghi.
+M Muốn biết A hay B gây ra, hãy bỏ A mà giữ B. Kết quả mất thì do A. Ở đây sự chú ý lúc bị ngắt vẫn còn mà trí nhớ tốt hơn đã mất.
+
+@x18.8 c1fba3
+S Ruiz: tiền phạt như phí GIẤY PHÉP, thị trấn thu đều, không định dẹp.
+S Các sử gia khác: thị trấn cố dẹp mà không được.
+S A: tiền phạt được tính SẴN vào thu nhập năm sau. Muốn dẹp thì không ai trông vào khoản ấy.
+B Nhẹ hơn tội trộm thì bên nào cũng chịu.
+C Thợ bánh kêu phạt làm họ khốn đốn: không giống phí rẻ. Chống Ruiz.
+D Ra ba luật liền: giống người đang cố dẹp. Ủng hộ bên kia.
+M Tìm hành động chỉ hợp với một mục đích. "Drawn up IN ADVANCE" và "EXPECTED income" cho thấy họ tính trước là thợ bánh sẽ tiếp tục vi phạm.
+
+@x18.9 2f715d
+S Ý đầu: kiến theo MẶT TRỜI. Ý sau: theo MÙI trên mặt đất.
+S Xoay đĩa cát nửa vòng thì vệt mùi đổi bên, còn mặt trời vẫn vậy.
+S Theo mùi thì sáng sau rẽ PHẢI: D.
+A Trời mây kiến ở nhà: gợi ý mặt trời có vai trò.
+B Bỏ đĩa đi thì mặt trời như cũ, mùi dưới đất cũng có thể như cũ. Hai ý đều đoán rẽ trái.
+C Xoay rồi mà vẫn rẽ trái: không theo mùi, ủng hộ ý ĐẦU. Đáp án á quân.
+M Trước khi đọc đáp án, viết ra mỗi ý đoán điều gì: mùi thì phải, mặt trời thì trái. "Later idea" là ý nào? Đọc nhầm chữ này là chọn C.
+
+@x18.10 6b5c45
+S Adler: hổ phách đi qua NHIỀU lần đổi chác ngắn, làng này sang làng kia.
+S Nếu vậy, mỗi lần đổi lại vỡ hoặc chia nhỏ thêm.
+S A: cỡ trung bình giảm ĐỀU qua từng nhóm làng.
+B Ở miền nam đồng đều thì không cho biết trên đường đã xảy ra gì.
+C Có mảnh ở miền nam to hơn mọi mảnh ở giữa đường: có người mang thẳng. Chống Adler.
+D Thợ miền nam cắt thành hạt: giải thích được mảnh nhỏ mà không cần đổi chác nhiều lần. Làm yếu Adler. Đáp án á quân vì nghe như thông tin thêm.
+M Một quá trình nhiều bước thì để lại dấu ở TỪNG bước. Tìm đáp án có số liệu dọc đường, không chỉ ở điểm cuối.
+
+@x18.11 1a8a11
+S Nhà phê bình: hồi năm ngắn vì viết VỘI. Lund: ngắn là CỐ Ý.
+S Bà cần bằng chứng rằng nó là "the result of LABOR".
+S B: ba bản nháp, mỗi bản hồi năm lại ngắn hơn bản trước. Ông quay lại rút gọn nhiều lần.
+A Các vở trước cũng ngắn ở hồi năm. Có thể là thói quen, chưa cho thấy công sức.
+C Ông chán vở này: ủng hộ chuyện viết vội.
+D Các bản nháp đều dừng trước hồi năm: có vẻ hồi năm viết sau cùng, vội. Cùng mở đầu như B mà nghĩa ngược lại.
+M Câu cuối đoạn nói rõ cần loại bằng chứng nào, đừng bỏ qua. Cắt gọn qua nhiều bản là tốn công, dù kết quả ngắn hơn.
+
+@x18.12 8f2b20
+S Bác sĩ: nhìn CÂY thì mau khỏi. Y tá: phía vườn GẦN trạm, được thăm nhiều hơn.
+S Cách tách: giữ gần trạm, bỏ cảnh vườn.
+S C: cửa sổ bị che thì nằm lâu như phía bãi xe. Vẫn gần trạm mà hết lợi, vậy do cảnh.
+A Thích cảnh không có nghĩa là mau khỏi nhờ cảnh.
+B Được thăm nhiều thì về sớm: ủng hộ y tá.
+D Xếp phòng theo thứ tự đến loại được khả năng người khỏe được phòng đẹp. Tốt, nhưng không tách được cảnh với khoảng cách. Đáp án á quân.
+M Cùng cách nghĩ với câu về trò ghép hình dở dang: bỏ nguyên nhân của bên này mà giữ nguyên nhân của bên kia, rồi xem kết quả còn hay mất.

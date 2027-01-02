@@ -9,7 +9,7 @@ M Not PROTECTION against a spy but ___ THAT one had been there: proof that + câ
 
 @t42a.2 259a87
 S Lời khen: dựng phim hay nhất là khi "NOBODY NOTICED".
-S Vậy lúc trao giải "there was NOTHING to point to".
+S Vậy lúc trao giải "NOTHING to point to".
 S Khen tới mức không ai biết tới nghề: obscurity, đáp án A.
 B Competence = năng lực, họ vốn giỏi sẵn. Lời khen nói họ giỏi, nhưng câu hỏi cái GIÁ phải trả. Đáp án á quân.
 C Arrogance = kiêu căng, không nhắc.
@@ -72,7 +72,7 @@ M Text 2 nêu điều kiện. Tìm chữ because (guessed alone), rồi chọn �
 
 @t42a.9 f643d9
 S Chàng đoán là ác, "ELSE WHY...": vì sao thì hai câu hỏi sau cho biết.
-S "UNREST rather than undisturbed charm" = bất an. "The wish to look again felt as COERCION" = bị ép.
+S "UNREST rather than of undisturbed charm" = bất an. "The wish to look again felt as COERCION" = bị ép.
 S Làm chàng bất an và ép chàng nhìn lại: đáp án B.
 A Chàng không quen cô, không nghe ai kể.
 C "NOT as a longing in which the whole being consents": trái với longs with his whole being. Đáp án á quân.
@@ -656,7 +656,7 @@ D Chỉ phẩy là comma splice. Đáp án á quân.
 M Chủ ngữ có thể là cả mệnh đề that hoặc what. Hai động từ chính: did not trouble, was.
 
 @t42h.20 1eef88
-S "RECOMMENDED that the theater BE repaired, that its name BE kept, and that the seats... ___".
+S "RECOMMENDED that the old theater BE repaired, that its name BE kept, and that the seats... ___".
 S Sau recommend that: động từ nguyên mẫu.
 S Be replaced: đáp án B.
 A Were replaced là quá khứ, hỏng song song.

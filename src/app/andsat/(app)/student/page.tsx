@@ -24,6 +24,14 @@ import { loadPoints } from "@/lib/points-data";
 export const metadata = { title: "Trang của tôi" };
 const NOTE: Record<string, string> = { praise: "Lời khen", advice: "Lời khuyên", reminder: "Nhắc" };
 
+const OPEN: [string, string, string][] = [
+  ["hoc", "Bài học và video", "30 kỹ năng, giảng bằng tiếng Việt, có câu mẫu giải kỹ."],
+  ["kho", "Kho câu hỏi", "Lọc theo kỹ năng, độ khó, câu chưa làm hay làm sai."],
+  ["thi-thu", "Phòng thi thử", "Hai module thích ứng, máy tính đồ thị, điểm ước lượng."],
+  ["sach", "Bộ sách ADSAT", "Đọc trên web hoặc tải PDF."],
+  ["so-loi", "Sổ lỗi", "Câu sai tự vào sổ và hẹn làm lại sau 2, 7, 21 ngày."],
+];
+
 export default async function StudentHome() {
   const { supabase, user, profile } = await requireAdsat("student");
   const [classes, { data: prog, error }, results, { data: com }, { data: notes }, { data: marks }, feeData, parent, words, points] = await Promise.all([
@@ -71,13 +79,14 @@ export default async function StudentHome() {
   const mock = results.some((r) => r.total), moving = Object.keys(steps).length > 0 || (st.read ?? 0) > 0;
   const way = classes.length ? [] : [
     { ok: !!last, t: "Làm bài chẩn đoán", d: "22 câu, 28 phút. Biết ngay kỹ năng nào yếu và nên học từ đâu.", href: "chan-doan", b: "Bắt đầu" },
-    { ok: moving, t: tip && tip.to !== "mock" ? tip.t : "Học theo lộ trình được gợi ý", d: tip && tip.to !== "mock" ? tip.d : "Mỗi bài khoảng 15 phút: bài học, video, rồi 10 câu luyện có chữa từng đáp án.", href: tip && tip.to !== "mock" ? tip.href.slice(1) : "hoc", b: tip && tip.to !== "mock" ? tip.b : "Xem các bài học" },
+    { ok: moving, t: tip && tip.to !== "mock" ? tip.t : "Học theo lộ trình được gợi ý", d: tip && tip.to !== "mock" ? tip.d : "Mỗi kỹ năng có bài học, video và bộ luyện chữa kỹ từng đáp án.", href: tip && tip.to !== "mock" ? tip.href.slice(1) : "hoc", b: tip && tip.to !== "mock" ? tip.b : "Xem các bài học" },
     { ok: mock, t: "Thi thử lần đầu", d: "2 giờ 14 phút, hai module thích ứng như thi thật. Biết điểm ước lượng trên 1600.", href: "thi-thu", b: "Mở phòng thi" },
   ];
+  const active = profile.status === "active";
   const first = way.some((x) => !x.ok), now = way.findIndex((x) => !x.ok), fresh = !last && !todo.length && !due;
   const todoN = todo.length + (due ? 1 : 0) + (first || fresh ? 1 : 0), msgs = (notes ?? []).length + (com ?? []).length;
   const tabs: DeskTab[] = [
-    { id: "viec", label: "Việc hôm nay", value: todoN || "Xong", note: todo.some((t) => t.due_at && Date.parse(t.due_at) < Date.now()) ? "Có bài quá hạn" : todoN ? "việc nên làm" : "không còn việc chờ", alert: todo.some((t) => t.due_at && Date.parse(t.due_at) < Date.now()), body: (
+    { id: "viec", label: "Việc hôm nay", value: active ? todoN || "Xong" : "Chờ duyệt", note: !active ? "xem các bước đầu" : todo.some((t) => t.due_at && Date.parse(t.due_at) < Date.now()) ? "Có bài quá hạn" : todoN ? "việc nên làm" : "không còn việc chờ", alert: todo.some((t) => t.due_at && Date.parse(t.due_at) < Date.now()), body: (
       <div className="dgr" style={{ "--n": 3, ...(parent.state.required ? { gridTemplateRows: "auto minmax(0,1fr)" } : {}) } as React.CSSProperties}>
         {parent.state.required && (
           <section id="phu-huynh" className="dcd" style={{ gridColumn: "1 / -1" }}>
@@ -92,22 +101,25 @@ export default async function StudentHome() {
           </section>
         )}
         <section className="dcd w2">
-          <h2>{fresh && first ? "Ba bước đầu tiên của bạn" : "Làm lần lượt từ trên xuống"}</h2>
+          <h2>{!active ? "Ba bước đầu tiên khi tài khoản được duyệt" : fresh && first ? "Ba bước đầu tiên của bạn" : "Làm lần lượt từ trên xuống"}</h2>
           <ol className="divide-y divide-line">
             {todo.slice(0, 6).map((t) => {
               const late = t.due_at && Date.parse(t.due_at) < Date.now();
               return <li key={t.id} className="flex flex-wrap items-center justify-between gap-3 py-3"><div><b>{t.title}</b><p className={`text-sm ${late ? "font-bold text-rose-500" : "text-mute"}`}>{t.due_at ? `${late ? "Đã quá hạn" : "Hạn"} ${timeVi(t.due_at)}` : "Không có hạn"}</p>{t.instructions && <p className="mt-1 max-w-2xl text-sm whitespace-pre-line">{t.instructions}</p>}</div><a href={t.ielts_item === "own" ? `/andsat/bai-nop/${t.id}` : A(`giao-${t.id}`)} className="btn btn-accent">Làm bài</a></li>;
             })}
             {due > 0 && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><div><b>Làm lại {due} câu trong sổ lỗi</b><p className="text-sm text-mute">Đúng ba lần cách ngày thì câu đó mới tính là đã sửa xong.</p></div><a href={A("so-loi")} className="btn">Mở sổ lỗi</a></li>}
-            {first && way.map((x, i) => <li key={x.t} className="flex flex-wrap items-center justify-between gap-3 py-4"><div className="flex min-w-0 flex-1 basis-64 gap-3"><span aria-hidden="true" className={`grid size-8 shrink-0 place-items-center rounded-full text-sm font-bold ${x.ok ? "bg-brand-600 text-white" : i === now ? "bg-ink text-white" : "bg-paper-2"}`}>{x.ok ? "✓" : i + 1}</span><div><b>{x.t}</b>{x.ok && <span className="ml-2 text-sm font-bold text-brand-700">Đã xong</span>}<p className="text-sm text-mute">{x.d}</p></div></div>{(!x.ok || i === 1) && <a href={A(x.href)} className={i === now ? "btn btn-accent" : "btn-soft"}>{x.b}</a>}</li>)}
+            {first && way.map((x, i) => <li key={x.t} className="flex flex-wrap items-center justify-between gap-3 py-4"><div className="flex min-w-0 flex-1 basis-64 gap-3"><span aria-hidden="true" className={`grid size-8 shrink-0 place-items-center rounded-full text-sm font-bold ${x.ok ? "bg-brand-600 text-white" : i === now ? "bg-ink text-white" : "bg-paper-2"}`}>{x.ok ? "✓" : i + 1}</span><div><b>{x.t}</b>{x.ok && <span className="ml-2 text-sm font-bold text-brand-700">Đã xong</span>}<p className="text-sm text-mute">{x.d}</p></div></div>{active && (!x.ok || i === 1) && <a href={A(x.href)} className={i === now ? "btn btn-accent" : "btn-soft"}>{x.b}</a>}</li>)}
             {!first && !classes.length && tip && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><div className="min-w-0 flex-1 basis-64"><b>{tip.t}</b><p className="text-sm text-mute">{tip.d}</p></div><a href={A(tip.href.slice(1))} className="btn">{tip.b}</a></li>}
             {!first && !(tip && !classes.length) && !todo.length && !due && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><p>{results.length ? "Hết bài giao và sổ lỗi hôm nay đã xong. Học tiếp theo giáo trình." : "Làm bài chẩn đoán để biết nên học kỹ năng nào trước."}</p><a href={A(results.length ? (course === "S16" ? "khoa-1600" : "khoa-1450") : "chan-doan")} className="btn">{results.length ? "Mở giáo trình" : "Làm bài chẩn đoán"}</a></li>}
           </ol>
         </section>
-        <section className="dcd">
+        {!classes.length && !msgs ? <section className="dcd">
+          <h2>{active ? "Tài khoản của bạn mở hết phần tự học" : "Tài khoản được duyệt sẽ mở"}</h2>
+          <ul className="divide-y divide-line [&>li]:py-2.5">{OPEN.map(([h, t, d]) => <li key={h}>{active ? <a href={A(h)} className="font-bold text-brand-700 underline">{t}</a> : <b>{t}</b>}<p className="text-sm text-mute">{d}</p></li>)}</ul>
+        </section> : <section className="dcd">
           <h2>Thầy cô nhắn</h2>
           {msgs ? <ul className="divide-y divide-line [&>li]:py-3">{(notes ?? []).map((n) => <li key={n.id}><p className="text-sm"><b>{NOTE[n.kind] ?? "Nhận xét"}</b> <span className="text-mute">{n.author_name}, {dayVi(n.created_at)}</span></p><p className="mt-2 whitespace-pre-line">{n.body}</p></li>)}{(com ?? []).map((c) => <li key={c.id}><p className="text-sm"><b>Về một câu trong sổ lỗi</b> <span className="text-mute">{c.author_name}, {dayVi(c.created_at)}</span></p><p lang="en" className="mt-2 text-sm text-mute">{questionLine(c.qid)}</p><p className="mt-2 whitespace-pre-line">{c.body}</p><a href={A(`cau-${c.qid}`)} className="mt-2 inline-block text-sm font-bold text-brand-700 underline">Mở câu này</a></li>)}</ul> : <p className="text-mute">Chưa có lời nhắn nào. Nhận xét của thầy cô về bài làm và sổ lỗi hiện ở đây.</p>}
-        </section>
+        </section>}
       </div>
     ) },
     { id: "diem", label: "Điểm", value: sc?.total ?? "Chưa thi", note: goal ? `mục tiêu ${goal}` : "trên 1600", view: "score" },
@@ -117,7 +129,7 @@ export default async function StudentHome() {
     { id: "giao-trinh", label: "Giáo trình", value: at0.end ? "Xong" : `Tuần ${at0.at + 1}/${r0.weeks.length}`, note: at0.stopped ? sayQuiet(me0) : at0.started && !at0.end ? `còn ${at0.left} việc` : sayWhere(me0, r0.weeks).toLowerCase(), alert: at0.stopped, body: <CourseMap courses={road} me /> },
     { id: "lop", label: "Lớp của tôi", value: next ? dayVi(next.starts_at) : classes.length || "Chưa có", note: bills.length ? "có học phí cần đóng" : next ? "buổi học tới" : classes.length ? "lớp đang học" : "có thầy cô dạy và chấm", alert: bills.length > 0, body: (
       <div className="dgr" style={{ "--n": 2 } as React.CSSProperties}>
-        <section className="dcd"><h2>Lớp của tôi</h2><div className="space-y-4">{!classes.length && <div><p>Học cùng lớp, bạn có bài của từng tuần theo khóa, thầy cô dạy, giao bài, chấm và nhận xét từng lỗi.</p><p className="mt-3"><a href="/andsat/dang-ky" className="btn">Đăng ký học cùng lớp</a></p></div>}{classes.map((c) => <div key={c.id}><p className="font-bold">{c.name}</p><p className="text-sm text-mute">{DSAT_COURSES[c.course]}. <Link href={`/andsat/lop/${c.id}`} className="font-bold text-brand-700 underline">Buổi học, tài liệu, bài đã giao</Link></p></div>)}
+        <section className="dcd"><h2>Lớp của tôi</h2><div className="space-y-4">{!classes.length && <div><p>Học cùng lớp, bạn có bài của từng tuần theo khóa, thầy cô dạy, giao bài, chấm và nhận xét từng lỗi.</p><p className="mt-3"><Link href="/andsat/dang-ky" className="btn">Đăng ký học cùng lớp</Link></p></div>}{classes.map((c) => <div key={c.id}><p className="font-bold">{c.name}</p><p className="text-sm text-mute">{DSAT_COURSES[c.course]}. <Link href={`/andsat/lop/${c.id}`} className="font-bold text-brand-700 underline">Buổi học, tài liệu, bài đã giao</Link></p></div>)}
               {next && <p className="rounded-xl bg-lilac-100 px-3 py-2 text-sm"><b>Buổi học tới:</b> {timeVi(next.starts_at)}, {next.minutes} phút{next.topic ? `. ${next.topic}` : ""}. <Link href={`/andsat/buoi-hoc/${next.id}`} className="font-bold underline">Vào trang buổi học</Link></p>}
               {att.length > 0 && <p className="text-sm">Đã đi học {came}/{att.length} buổi.</p>}
               {bills.map((b) => <p key={b.id} className="rounded-xl bg-tang-100 px-3 py-2 text-sm"><b>Học phí {b.period}:</b> còn {vndVi(owed(b, feeData.payments))}{b.due_date ? `, hạn ${dmy(b.due_date)}` : ""}</p>)}
@@ -137,7 +149,7 @@ export default async function StudentHome() {
       <main>
         {(error || profile.status === "pending" || (next && lessonState(next) === "open")) && <div className="mx-auto max-w-[1560px] space-y-3 px-4 pt-4 lg:px-6">
           {error && <NeedsUpdate />}
-          {profile.status === "pending" && <p className="rounded-2xl bg-butter-100 p-4">Tài khoản đang chờ duyệt. Trong lúc chờ, bạn học 30 bài học, xem video và làm bài chẩn đoán. Luyện tập, thi thử và sách mở ngay khi được duyệt.</p>}
+          {profile.status === "pending" && <p className="rounded-2xl bg-butter-100 p-4">Tài khoản đang chờ duyệt. Duyệt xong, bạn nhận được email và mọi phần học mở ngay. Trong lúc chờ, bạn xem được chương trình của hai khóa.</p>}
           {next && lessonState(next) === "open" && <section className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border-2 border-ink bg-lime-100 p-5"><p><b className="block text-lg">Lớp đang mở</b>{next.topic || timeVi(next.starts_at)}</p><Link href={`/andsat/buoi-hoc/${next.id}`} className="btn btn-accent btn-lg">Vào buổi học</Link></section>}
         </div>}
         <Desk title={`Chào ${profile.full_name.split(" ").at(-1)}`} sub={sc && goal && sc.total < goal ? `Còn ${goal - sc.total} điểm tới mục tiêu ${goal}.` : "Bấm một ô để mở báo cáo của mục đó."} actions={<><a href={A("luyen")} className="btn">Luyện tập</a><a href={A("thi-thu")} className="btn-soft">Thi thử</a></>} tabs={tabs} data={bd} />

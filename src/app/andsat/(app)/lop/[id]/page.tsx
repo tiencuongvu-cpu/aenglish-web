@@ -34,7 +34,7 @@ export default async function MyClass({ params }: { params: Promise<{ id: string
     <>
       <AdsatHeader name={profile.full_name} role="student" />
       <main className="container-x space-y-10 py-8 sm:py-10">
-        <div><Link href="/andsat/student" className="text-sm font-bold text-brand-700 hover:underline">Trang của tôi</Link><h1 className="h1 mt-2">{cls.name}</h1><p className="mt-2 text-mute">{DSAT_COURSES[course]}{cls.description ? `. ${cls.description}` : ""}</p></div>
+        <div><Link href="/andsat/student" className="text-sm font-bold text-brand-700 hover:underline">Trang của tôi</Link><h1 className="h1 mt-2">{cls.name}</h1><p className="mt-2 text-mute">{DSAT_COURSES[course]}{cls.description ? `. ${cls.description}` : ""}</p><p className="mt-3"><Link href={`/andsat/bat-dau/${id}`} className="font-bold text-brand-700 underline">Giới thiệu chương trình và cách học</Link></p></div>
         <section>
           <h2 className="h2 text-2xl">Các buổi học</h2>
           {(sessions ?? []).length ? <ul className="card mt-4 divide-y divide-line">{(sessions ?? []).map((s) => {

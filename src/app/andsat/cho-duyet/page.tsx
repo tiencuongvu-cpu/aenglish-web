@@ -14,8 +14,8 @@ export default async function Waiting() {
   const no = profile.status === "rejected";
   return (
     <AuthShell title={no ? "Đăng ký chưa được duyệt" : "Đang chờ duyệt"} lead={no ? "Lần này ADSAT chưa duyệt được tài khoản. Nếu bạn nghĩ có nhầm lẫn, hãy trả lời email ADSAT đã gửi." : "Quản trị sẽ xem hồ sơ và gửi email cho thầy cô. Khi được duyệt, đăng nhập lại để mở lớp và giao bài."}>
-      <p className="mb-6">Trong lúc chờ, bài học, video và bài chẩn đoán vẫn mở cho bạn.</p>
-      <div className="flex flex-wrap gap-3"><a href={A()} className="btn">Xem bài học</a><form action={signOut}><button className="btn-ghost">Đăng xuất</button></form></div>
+      <p className="mb-6">Trong lúc chờ, bạn có thể xem chương trình từng tuần của hai khóa.</p>
+      <div className="flex flex-wrap gap-3"><a href={A("khoa-hoc")} className="btn">Xem hai khóa học</a><form action={signOut}><button className="btn-ghost">Đăng xuất</button></form></div>
     </AuthShell>
   );
 }

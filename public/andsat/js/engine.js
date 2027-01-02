@@ -187,7 +187,7 @@ const codeOf = o => [...o.skills, o.diff, o.n, o.seed, ...((o.v || NOW) > 1 ? ['
 function readCode(s) { const p = String(s).trim().toUpperCase().replace(/^#?(SET-)?/, '').split('-').filter(Boolean); const v = /^V\d+$/.test(p[p.length - 1]) ? +p.pop().slice(1) : 1; if (p.length < 4 || v < 1 || v > NOW) return null; const seed = +p.pop(), n = +p.pop(), diff = p.pop(); if (!Number.isInteger(seed) || seed < 0 || seed > 999999 || !(n > 0 && n <= 40) || !['MIX', 'ALL', 'E', 'M', 'H', 'X', 'HX', 'EM', 'MH'].includes(diff) || !p.length || p.some(x => !CT.SKILLS[x])) return null; return { skills: [...new Set(p)], diff, n, seed, v }; }
 
 /* ---------- saved progress (this browser) ---------- */
-let KEY = 'andsat.v1'; const blank = () => ({ v: 1, name: '', att: {}, log: {}, err: {}, tests: [], cur: null, voc: {}, days: {}, plan: null, off: {}, read: {}, wk: {}, qt: {}, vid: {}, sv: {}, myv: {}, ep: 0, ct: 0, ci: '' });
+let KEY = 'andsat.v1'; const blank = () => ({ v: 1, name: '', att: {}, log: {}, err: {}, tests: [], cur: null, voc: {}, days: {}, plan: null, off: {}, read: {}, wk: {}, qt: {}, vid: {}, sv: {}, myv: {}, wu: {}, ep: 0, ct: 0, ci: '' });
 let D = blank(), okStore = true;
 const load = () => { D = blank(); try { const s = root.localStorage.getItem(KEY); if (s) D = { ...blank(), ...JSON.parse(s) }; } catch (e) { okStore = false; } return D; };
 const save = () => { const c = D.cur ? D.cur.id : ''; if (c || c !== D.ci) { D.ci = c; D.ct = Date.now(); } if (api.onsave) api.onsave(); return put(); };
@@ -229,7 +229,7 @@ function merge(a, b) {
   o.err = by(a.err, b.err, (x, y) => { const n = last(x, y), m = n === x ? y : x; return { ...n, cause: n.cause ?? m.cause, note: n.note || m.note }; });
   const T = {}; [...a.tests, ...b.tests].forEach(t => { T[t.id] = { ...T[t.id], ...t }; }); o.tests = Object.values(T).sort((x, y) => x.date - y.date).slice(-60);
   o.voc = by(a.voc, b.voc, (x, y) => (y.due > x.due ? y : x)); o.days = by(a.days, b.days, Math.max); o.off = by(a.off, b.off, (x, y) => ((y.t || '') >= (x.t || '') ? y : x)); o.read = { ...b.read, ...a.read };
-  o.wk = by(a.wk, b.wk, (x, y) => x || y); o.plan = !a.plan ? b.plan : !b.plan ? a.plan : (a.plan.u || 0) > (b.plan.u || 0) ? a.plan : b.plan;
+  o.wu = by(a.wu, b.wu, Math.max); o.wk = by(a.wk, b.wk, (x, y) => (+y > +x ? y : x || y)); Object.keys(o.wu).forEach(k => { if (o.wu[k] > +o.wk[k]) o.wk[k] = false; }); /* a tick is the time it was made (true in old data); wu = when it was taken off, so the other device does not bring it back */ o.plan = !a.plan ? b.plan : !b.plan ? a.plan : (a.plan.u || 0) > (b.plan.u || 0) ? a.plan : b.plan;
   const c = (a.ct || 0) > (b.ct || 0) ? a : b; o.cur = c.cur; o.ct = c.ct; o.ci = c.ci; if (o.cur && T[o.cur.id]) o.cur = null; return o;
 }
 /* what the error log says, in plain sentences: used on the student's page and on the teacher's. [level, text, skill] */
@@ -249,13 +249,38 @@ function insight(data) {
     const fixed = er.length - open.length; if (fixed) out.push(['good', `Đã sửa xong ${fixed} câu, tức là làm đúng ba lần cách ngày.`]); return out;
   } finally { D = keep; }
 }
+/* ---------- the weeks of a course ----------
+   Steps of a week: a and b lessons, r and m sets, o review set, v vocabulary, e error log, t test or c end-of-week check. Ticks in wk: "a0.r" one step, "a0" the whole week;
+   prefix a = Basic, none = Intensive, n = foundation stage. */
+const PLANS = [['n', CT.COURSE10], ['a', CT.COURSE15], ['', CT.COURSE]], PASSED = .8;
+const parts = w => ['a', 'r', 'b', 'm', ...(w.rev ? ['o'] : []), ...(w.voc ? ['v'] : []), 'e', w.mock ? 't' : 'c'];
+const WK = /^WK:([an]?)(\d+):([rmoc])$/;
+/* finished sets and tests become ticks, with the day they were done; true when something was added to o.wk */
+function ticks(o, P) {
+  const wk = o.wk; let ch = false; const on = (k, t) => { if (!wk[k]) { wk[k] = t || true; ch = true; } };
+  (o.tests || []).forEach(t => { const m = WK.exec(t.key || ''); if (!m || m[1] !== P) return; const [ok, n] = t.mods.reduce((a, x) => [a[0] + x.n, a[1] + x.qs.length], [0, 0]); if (m[3] === 'c' ? ok / n >= PASSED : n >= 8) on(`${P}${m[2]}.${m[3]}`, t.date); });
+  PLANS.find(x => x[0] === P)[1].weeks.forEach((w, i) => { const k = P + i, L = parts(w); if (w.mock) { const [a, b] = w.mock.split(':'), t = (o.tests || []).find(x => x.kind === a && String(x.key) === b); if (t) on(k + '.t', t.date); } if (!wk[k] && L.every(p => wk[`${k}.${p}`])) on(k, Math.max(...L.map(p => +wk[`${k}.${p}`]))); });
+  return ch;
+}
+/* for reports: per started course, the steps done in each week ("*" = the whole week was ticked by hand) and the time of the last one (0 = not known) */
+function courses(d) {
+  const o = {}, raw = d.wk || {}, tests = d.tests || [];
+  for (const [P, K] of PLANS) {
+    const own = k => (/^([an]?)\d/.exec(k) || [])[1] === P, set = tests.filter(t => (WK.exec(t.key || '') || [])[1] === P);
+    if (!set.length && !Object.keys(raw).some(k => raw[k] && own(k) && !k.endsWith('.t'))) continue;
+    const wk = { ...raw }; ticks({ wk, tests }, P);
+    const w = K.weeks.map((x, i) => { const L = parts(x), s = L.filter(p => wk[`${P}${i}.${p}`]).join(''); return wk[P + i] && s.length < L.length ? s + '*' : s; });
+    o[P || 'x'] = { w, t: Math.max(0, ...Object.keys(wk).filter(k => own(k) && !k.endsWith('.t') && +wk[k] > 1).map(k => +wk[k]), ...set.map(t => t.date || 0)) };
+  }
+  return o;
+}
 /* small summary for teachers' and parents' pages; uses a copy, never the open progress */
 function summary(data) {
   const keep = D; D = { ...blank(), ...data }; try {
     const sk = {}; Object.keys(CT.SKILLS).forEach(s => { const m = mastery(s); if (m.n) { const L = D.log[s]; sk[s] = [m.lv, m.p === null ? null : Math.round(m.p * 100), m.n, Math.round(L.reduce((a, x) => a + x[2], 0) / L.length)]; } });
     const er = Object.values(D.err).filter(e => !e.done), cz = {}; er.forEach(e => { if (e.cause !== null && e.cause !== undefined) cz[e.cause] = (cz[e.cause] || 0) + 1; });
     const ds = Object.entries(D.days).sort((a, b) => (a[0] < b[0] ? -1 : 1)); const att = Object.values(D.att);
-    return { sk, fixed: Object.values(D.err).length - er.length, err: er.length, due: er.filter(e => e.due <= day()).length, cz, days: Object.fromEntries(ds.slice(-60)), n: att.reduce((a, x) => a + x.n, 0), c: att.reduce((a, x) => a + x.c, 0), voc: Object.values(D.voc).filter(v => v.box >= 3).length, plan: D.plan, off: D.off, read: Object.keys(D.read).length };
+    return { sk, fixed: Object.values(D.err).length - er.length, err: er.length, due: er.filter(e => e.due <= day()).length, cz, days: Object.fromEntries(ds.slice(-60)), n: att.reduce((a, x) => a + x.n, 0), c: att.reduce((a, x) => a + x.c, 0), voc: Object.values(D.voc).filter(v => v.box >= 3).length, plan: D.plan, off: D.off, read: Object.keys(D.read).length, prog: courses(D) };
   } finally { D = keep; }
 }
 const useKey = k => { KEY = k; return load(); }, drop = k => { try { root.localStorage.removeItem(k); } catch (e) { /* storage blocked */ } };
@@ -266,6 +291,6 @@ function fingerprints() {
   for (let v = 1; v <= NOW; v++) for (const c of ['LE1-LE2-LF-SYS-INQ-MIX-30-7', 'EQV-NLE-NLF-HX-30-8', 'ARV-ANG-TRI-CIR-PRB-ALL-30-9', 'WIC-CID-INF-BOU-TRA-SYN-ALL-30-10']) f('code-' + c + '-V' + v, pick(readCode(c + (v > 1 ? '-V' + v : ''))));
   return o;
 }
-const api = { partOf, split, fill, mockMath: { FIRST: MOCK1, PLAN, HARDER, table: MOCKM }, fingerprints, hardMock, trial, merge, insight, guessed, weeks, summary, useKey, drop, put, onsave: null, isDirty: false, setRW, get, buildMath, start, next, route, score, result, right, parseSpr, sprErr, pick, practice, codeOf, readCode, mocks, count, load, save, record, mastery, LV, due, streak, weakest, day, plus, blank, hash, TB, get D() { return D; }, set D(x) { D = { ...blank(), ...x }; save(); }, set raw(x) { D = { ...blank(), ...x }; put(); }, get ok() { return okStore; }, get RW() { return RW; }, isMock, setOf };
+const api = { parts, ticks, courses, partOf, split, fill, mockMath: { FIRST: MOCK1, PLAN, HARDER, table: MOCKM }, fingerprints, hardMock, trial, merge, insight, guessed, weeks, summary, useKey, drop, put, onsave: null, isDirty: false, setRW, get, buildMath, start, next, route, score, result, right, parseSpr, sprErr, pick, practice, codeOf, readCode, mocks, count, load, save, record, mastery, LV, due, streak, weakest, day, plus, blank, hash, TB, get D() { return D; }, set D(x) { D = { ...blank(), ...x }; save(); }, set raw(x) { D = { ...blank(), ...x }; put(); }, get ok() { return okStore; }, get RW() { return RW; }, isMock, setOf };
 if (typeof module !== 'undefined') module.exports = api; else root.Eng = api;
 })(typeof window !== 'undefined' ? window : globalThis);

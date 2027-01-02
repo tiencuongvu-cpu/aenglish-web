@@ -21,7 +21,7 @@ const VI: [RegExp, string][] = [
   [/Please enter/, "Hãy điền tên đăng nhập và mật khẩu."],
   [/qualifications/, "Hãy kể ngắn về bằng cấp, điểm SAT và kinh nghiệm dạy (ít nhất 20 ký tự)."],
   [/^Application sent/, "Đã gửi hồ sơ. Hãy mở email vừa gửi để xác nhận. ADSAT duyệt xong sẽ báo qua email."],
-  [/^Thank you/, "Đã tạo tài khoản. Hãy mở email ADSAT vừa gửi (xem cả thư rác) và bấm xác nhận. ADSAT duyệt xong là luyện tập, thi thử và sách mở ngay; trong lúc chờ bạn xem được mọi bài học và video."],
+  [/^Thank you/, "Đã tạo tài khoản. Hãy mở email ADSAT vừa gửi (xem cả thư rác) và bấm xác nhận. ADSAT duyệt xong là bài học, video, luyện tập, thi thử và sách đều mở."],
 ];
 const vi = (t: string) => VI.find(([r]) => r.test(t))?.[1] ?? "Chưa thực hiện được. Hãy thử lại.";
 

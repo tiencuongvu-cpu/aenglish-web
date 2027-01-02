@@ -71,6 +71,7 @@ export const FX_ADSAT: FxProfile[] = [
   adsatStudent(7, "bach.adsat", "Ngô Việt Bách"),
   adsatStudent(8, "an.adsat", "Trương Bảo An"),
   { id: "d5000000-0000-4000-8000-000000000009", email: "vy@demo.adsat", username: null, full_name: "Cao Tường Vy", role: "student", status: "pending", bio: "", school: "adsat" },
+  { ...adsatStudent(1, "my.adsat", "Lê Hà My"), id: "d5000000-0000-4000-8000-000000000010" }, // approved, no class, nothing done yet
 ];
 
 export const C1 = "dc000000-0000-4000-8000-000000000001";

@@ -1,0 +1,53 @@
+@g04.1 c5623e
+S Trước: "Sea otters eat sea urchins, which graze on the roots of kelp". Đủ câu.
+S Sau: "where otters have disappeared, whole underwater FORESTS HAVE BEEN reduced". Đủ câu.
+S Câu đủ + câu đủ: chấm phẩy, đáp án A.
+B Thêm which thì thành "which where otters", hỏng ngữ pháp.
+C Không dấu thì hai câu dính nhau.
+D Chỉ có phẩy là comma splice. Đáp án á quân vì where... trông như phần nối thêm về nơi chốn.
+M Vế sau mở bằng where, when, if, by: đọc tiếp tới động từ chính rồi mới quyết.
+
+@g04.2 77323b
+S Câu một: các nhà định cư mang theo chó, gà và "a starchy root called TARO".
+S Câu hai: "PIGS DID NOT ARRIVE until several centuries later".
+S Câu + phẩy + but + câu: đáp án C.
+A Phẩy phải đứng TRƯỚC but. Đáp án á quân.
+B Không đặt chấm phẩy sau liên từ.
+D Chỉ có phẩy, thiếu but: comma splice.
+M For, and, nor, but, or, yet, so nối hai câu đủ thì dấu phẩy đứng ngay trước nó, không bao giờ ngay sau.
+
+@g04.3 5048bf
+S Câu một: "Marie Tharp TURNED thousands of depth soundings into a map of the Atlantic floor".
+S Câu hai: "It SHOWED a deep valley". Có chủ ngữ it, có động từ.
+S Hai câu đủ, tách bằng dấu chấm: đáp án B.
+A Không dấu thì hai câu dính nhau.
+C Có and rồi thì dùng phẩy, không dùng chấm phẩy. Đáp án á quân.
+D Chỉ có phẩy là comma splice.
+M It, they, he, she cũng là chủ ngữ thật. Thấy đại từ + động từ sau chỗ trống là có câu mới.
+
+@g04.4 9b9729
+S Câu một: "The composer finished the score..., when the ovens kept the building WARM".
+S Câu hai: "the MANUSCRIPT still BEARS a dusting" của thứ giống bột mì.
+S Hai câu đủ: chấm phẩy, đáp án D.
+A Câu một đã nhiều phẩy nên thêm một phẩy nữa nghe xuôi tai, nhưng là comma splice. Đáp án á quân.
+B Không dấu thì hai câu dính nhau.
+C Where cần một nơi chốn để nói tiếp, mà bản thảo không nằm trong tòa nhà ấy.
+M Đừng đếm số phẩy, hãy tìm CHỦ NGỮ MỚI. The manuscript là chủ ngữ mới, có động từ bears.
+
+@g04.5 67e7c8
+S "WHETHER the statue was moved to... or... a road" là cả một chủ ngữ. Nó cần động từ: is unclear.
+S Tới đó mới đủ câu. Vế sau "its original foundation now LIES beneath a parking lot" cũng đủ câu.
+S Cần cả is lẫn chấm phẩy: đáp án C.
+A Có is nhưng chỉ dùng phẩy: comma splice. Đáp án á quân.
+B Có chấm phẩy nhưng thiếu is, bên trái chưa phải câu.
+D Being không chia, lại dùng phẩy.
+M Câu này kiểm hai thứ một lúc: động từ và dấu. Xét từng thứ, mỗi thứ loại hai đáp án.
+
+@g04.6 3c06a0
+S Câu một: "Fireflies... may begin the evening flashing at RANDOM".
+S Câu hai: "within an hour, however, THOUSANDS of them ARE blinking in unison".
+S Hai câu đủ: chấm phẩy, đáp án D.
+A Phẩy rồi tới câu đủ là comma splice. Chữ however nằm giữa câu hai nên không nối giúp được. Đáp án á quân.
+B Không dấu thì hai câu dính nhau.
+C So = vì vậy, chọi với however trong cùng câu.
+M However có phẩy hai bên ở GIỮA câu chỉ là chữ chen. Ranh giới hai câu nằm ở chỗ khác, và ranh giới ấy cần chấm phẩy.

@@ -1,0 +1,35 @@
+@g03.1 c3c9cd
+S "BECAUSE the ink... had faded almost completely," là mệnh đề phụ.
+S Sau dấu phẩy phải là câu chính có động từ chia: the conservators ___ it.
+S Photographed: đáp án C.
+A To photograph không chia.
+B Having photographed không chia. Đáp án á quân vì có had ở phía trước nên nghe quen.
+D Photographing không chia, cả câu sẽ không có câu chính.
+M Because + câu, rồi CÂU CHÍNH. Ba đáp án không chia và một đáp án chia: chọn cái chia, nếu chỗ đó chưa có động từ.
+
+@g03.2 a6e2a7
+S "ALTHOUGH the violin maker left no written account of his methods" là mệnh đề phụ.
+S Sau đó là câu chính: "the tool marks... ALLOW researchers...".
+S Phụ trước, chính sau: một dấu phẩy, đáp án B.
+A Đã có although thì không thêm and. Tiếng Việt nói tuy... nhưng, tiếng Anh chỉ dùng một từ. Đáp án á quân.
+C Chấm phẩy cần câu đủ ở bên trái, mà mệnh đề although thì chưa đủ.
+D Chấm câu làm although... đứng lẻ thành mảnh câu.
+M Although, because, when, if, while ở đầu câu: dấu phẩy sau mệnh đề ấy, không and, không but.
+
+@g03.3 b24624
+S Câu chính: "The museum's newest gallery is devoted to objects that ordinary people DISCARDED".
+S Sau đó là mệnh đề because nêu lý do.
+S Because đứng SAU câu chính: nối thẳng, không dấu. Đáp án D.
+A Chấm phẩy cần câu đủ ở bên phải, mà because... chưa đủ.
+B Không đặt hai chấm sau because.
+C Chấm câu để lại "Because no curator..." đứng lẻ. Đáp án á quân vì khi nói ta hay ngắt như vậy.
+M Mệnh đề phụ đứng trước thì có phẩy, đứng sau thì thường không. Đừng bao giờ để because đứng một mình thành câu.
+
+@g03.4 67c469
+S Chủ ngữ: "The architect's PROPOSAL". Gạch phần chen "a material that... distrusted".
+S Còn lại: The proposal ___ after a full-size section survived. Thiếu động từ chính.
+S Đề án ĐƯỢC duyệt: was approved, đáp án A.
+B Approved nghe như đề án tự đi duyệt cái gì. Đáp án á quân vì đúng là một động từ chia.
+C Being approved không chia.
+D Which was approved lại mở mệnh đề phụ, proposal vẫn chưa có động từ.
+M Hai câu hỏi: câu đã có động từ chính chưa, và chủ ngữ LÀM hay ĐƯỢC làm?

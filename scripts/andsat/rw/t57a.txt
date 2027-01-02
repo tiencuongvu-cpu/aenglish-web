@@ -1,0 +1,224 @@
+#WIC E
+P The tarsier is a tiny animal of the forests of Southeast Asia. Each of its eyes is as big as its brain, and it cannot move them from side to side. To look at something behind it, the tarsier keeps its body still and turns its whole head halfway around. An animal that could not do this would be caught easily, because it would never ______ an enemy coming from behind.
++ see
+- follow || Con vật nhỏ này cần biết kẻ thù đang tới, chứ không đi theo sau kẻ thù.
+- help || Không con vật nào muốn giúp kẻ đang định bắt mình.
+- hurt || Đoạn nói về mắt và cách quay đầu để nhìn, không nói về khả năng đánh trả.
+E Mắt không đảo được nên phải quay cả đầu để nhìn ra sau → không quay được thì không NHÌN THẤY (see) kẻ thù.
+#WIC E
+P Before there were elevators in every house, some large homes had a dumbwaiter. It was a small box that went up and down inside the wall on a rope. Cooks in the basement put hot food in the box and pulled the rope, and a minute later the dishes were in the dining room two floors above. Nobody had to ______ heavy plates up the stairs anymore.
++ carry
+- break || Đĩa có thể vỡ trên đường đi, nhưng không ai từng "phải" làm vỡ đĩa cả.
+- wash || Chiếc hộp chở món ăn nóng lên lầu; đoạn không nói gì tới việc rửa bát.
+- buy || Nhà vẫn cần mua đĩa như trước; hộp kéo chỉ thay đổi cách đưa đĩa lên.
+E Hộp kéo dây đưa món ăn từ tầng hầm lên phòng ăn → không ai phải BÊ (carry) đĩa nặng lên cầu thang nữa.
+#WIC M
+P Garden eels live in groups of several hundred on sandy parts of the sea floor. Each one digs a burrow and stays in it for life, with only the front of its body sticking out to catch food that drifts by. From a distance, the group looks like a field of grass moving in the wind. When a diver swims closer, the whole field is suddenly gone. Every eel has ______ into the sand.
++ withdrawn
+- dissolved || Con lươn vẫn còn nguyên, chỉ chui xuống hang; nó không tan ra trong cát.
+- wandered || Mỗi con ở một hang suốt đời, nên nó không lang thang đi đâu cả.
+- stared || Lươn biến mất khỏi tầm mắt; nhìn chằm chằm vào cát không làm chúng biến mất.
+E Thân trước thò ra khỏi hang; khi có người tới gần thì cả đám "suddenly gone" → chúng RÚT vào hang (withdrawn).
+#WIC M
+P The first ice cream cones may have been sold at several places at once. At the World's Fair of 1904 in St. Louis, at least five different sellers later said that the idea had been theirs. Each told nearly the same story: the dishes had run out, and a thin waffle had been rolled up to take their place. The sellers went on arguing for the rest of their lives, and historians who have read all five accounts still regard the question as ______.
++ unsettled
+- unimportant || Các nhà sử học đọc cả năm lời kể, tức là họ có quan tâm tới câu hỏi này.
+- forgotten || Một câu hỏi người ta vẫn đang tìm hiểu thì chưa bị quên.
+- amusing || Câu chuyện có thể buồn cười, nhưng đoạn nhấn vào việc ai cũng nhận phần mình và chưa phân xử được.
+E Năm người cùng nhận là người đầu tiên, cãi nhau cả đời, sử gia "still" → câu hỏi CHƯA NGÃ NGŨ (unsettled).
+#WIC H
+P A hoodoo is a tall, thin column of soft rock with a cap of harder rock on its top. Visitors often suppose that the cap was lifted there by people. In fact, both kinds of rock once lay side by side in layers that covered the whole plain. Rain carried the soft rock away everywhere except under the hard pieces, which worked like umbrellas. The column was not built up, then; it is simply what the rain ______.
++ spared
+- shaped || Mưa có tạo dáng cho cột, nhưng vế này cần đối lại với "carried away": phần mưa không lấy đi.
+- deposited || Mưa cuốn đá đi chứ không mang đá tới bồi thành cột; đó là điều đoạn đang bác bỏ.
+- dissolved || Phần bị mưa hòa tan và cuốn đi chính là phần đã mất, không phải cây cột còn lại.
+E Mưa cuốn đá mềm đi khắp nơi "except under the hard pieces" → cột là phần mưa CHỪA LẠI (spared).
+#TSP M
+P The following text is from Frank Norris's 1899 novel "McTeague." It was Sunday, and, according to his custom on that day, McTeague took his dinner at two in the afternoon at the car conductors' coffee-joint on Polk Street. He had a thick gray soup; heavy, underdone meat, very hot, on a cold plate; two kinds of vegetables; and a sort of suet pudding, full of strong butter and sugar.
+Q Which choice best states the main purpose of the text?
++ To introduce a character by describing a plain meal that he eats every Sunday
+- To explain why a character has decided to stop eating at a certain restaurant || Ăn ở đó là "his custom", thói quen của ông; không có quyết định thôi ăn nào.
+- To compare the food at one restaurant with the food at several others nearby || Chỉ có một quán được nhắc tới, trên phố Polk.
+- To show that a character is too poor to order the meal that he would like || Bữa ăn có súp, thịt, rau và bánh; đoạn không nói ông thiếu tiền hay muốn món khác.
+E "according to his custom" + danh sách món ăn → giới thiệu nhân vật qua một bữa ăn quen thuộc, bình dân.
+#TSP M
+P Silverfish are small gray insects that eat paper, and librarians have always hated them. They like the glue in old bindings most of all. **In 2014, a historian in Leeds thanked one.** It had eaten away the top layer of the cover of a dull book of sermons. Underneath, where a printer had used scrap paper to make the cover thicker, she could read a page of a play that nobody had known to exist.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It introduces a surprising case in which the harm that the insects do turned out to be useful.
+- It gives a reason why librarians have been wrong to think that the insects damage old books. || Con bọ vẫn ăn mất bìa sách; chuyện này không chứng minh chúng vô hại.
+- It describes the method that the historian had planned to use in order to take the cover apart. || Bà không hề sắp đặt việc này; con bọ tự ăn lớp giấy trên.
+- It sums up the kinds of paper and glue that the insects are known to like best. || Sở thích ăn hồ dán nằm ở câu trước, còn câu in đậm nói về lời cảm ơn.
+E Trước: thủ thư ghét mọt. In đậm: có người CẢM ƠN một con. Sau: nhờ nó ăn bìa mà lộ ra trang kịch chưa ai biết.
+#CTC M
+P1 A turnstile at the gate of a subway costs more than it saves. Machines break, guards must be paid, and passengers with suitcases get stuck. A city that took the gates away and simply asked people to pay would find that most of them did, and it could spend the money on trains.
+P2 When our subway took its gates away, the number of passengers who paid fell only a little in the first month. By the end of the second year, it had fallen by a third. People had not become less honest all at once. Each had seen a few others walk in free, and then a few more.
+Q Based on the texts, how would the author of Text 2 most likely respond to the prediction in Text 1?
++ It may hold at first, but fewer people will go on paying as they see others who do not.
+- It is mistaken, because most passengers will stop paying as soon as the gates are gone. || Text 2 nói tháng đầu chỉ giảm "a little"; sự sụt giảm đến từ từ.
+- It is correct, because the money that is saved on guards can be spent on new trains. || Text 2 không nói gì tới tiền tiết kiệm hay tàu mới.
+- It may hold in large cities, but people in small towns are less likely to be honest. || Không có so sánh nào giữa thành phố lớn và thị trấn nhỏ.
+E Text 1 đoán đa số vẫn trả tiền. Text 2: tháng đầu đúng vậy, nhưng hai năm sau giảm một phần ba vì người này nhìn người kia.
+#CID M
+P The following text is from Eleanor H. Porter's 1913 novel "Pollyanna." Miss Polly Harrington entered her kitchen a little hurriedly this June morning. Miss Polly did not usually make hurried movements; she specially prided herself on her repose of manner. But to-day she was hurrying—actually hurrying.
+Q Based on the text, what is unusual about Miss Polly on this June morning?
++ She is moving faster than she normally likes to be seen moving.
+- She is proud of the way in which she has arranged her kitchen. || Bà tự hào về dáng điệu thong thả ("repose of manner"), không phải về căn bếp.
+- She is working in a room that she does not usually care to enter. || Đoạn nói bà vào bếp vội hơn mọi khi, không nói bà hiếm khi vào đó.
+- She is calmer than the people who work for her expect her to be. || Hôm nay bà vội vã, tức là KÉM bình thản hơn mọi ngày.
+E "did not usually make hurried movements... But to-day she was hurrying" → điều lạ là bà vội, trái với vẻ thong thả mà bà tự hào.
+#CID M
+P For more than a hundred years, letters in Paris traveled under the streets. A person who wanted to send a note across the city wrote it on a thin blue form and handed it in at a post office. The clerk rolled it up, put it in a metal case the size of a cup, and dropped it into a pneumatic tube, where air pressure pushed it along at thirty feet a second. A boy on a bicycle took it the last few blocks. The note usually arrived within two hours. The telephone was faster, but it left the receiver with nothing to keep.
+Q According to the text, what was one advantage of a note sent by tube over a telephone call?
++ The person who received it had something to keep.
+- The person who sent it did not have to leave home. || Người gửi phải mang thư tới bưu điện, "handed it in at a post office".
+- It reached the other side of the city more quickly. || Câu cuối nói điện thoại nhanh hơn.
+- It could be longer than most people's conversations. || Độ dài của thư hay cuộc gọi không được nhắc tới.
+E "The telephone was faster, but it left the receiver with nothing to keep" → thư thì giữ lại được.
+#COT M
+P After an assassin bug has eaten an ant, it glues the empty body to its own back, and it may carry twenty of them at a time. Some biologists think that the pile is only food waste that the insect cannot get rid of. Biologist Dario Lentz claims that it protects the bug from jumping spiders, which hunt by sight and do not recognize a pile of ants as something to eat.
+Q Which finding, if true, would most directly support Lentz's claim?
++ Jumping spiders attacked bugs whose ants had been removed much more often than bugs that still carried them.
+- Jumping spiders that had not been fed for several days attacked bugs more quickly than spiders that had been fed did. || Cho thấy nhện đói thì hăng hơn, không so bọ có và không có đống kiến.
+- Assassin bugs that lived near large nests of ants carried more bodies on their backs than bugs that lived elsewhere did. || Nhiều kiến thì mang nhiều; điều này hợp cả với ý "chỉ là rác thức ăn".
+- Assassin bugs that carried many bodies moved more slowly than bugs of the same size that carried only a few. || Nói về bất lợi khi mang nặng, không nói về nhện.
+E Claim: đống kiến BẢO VỆ khỏi nhện săn bằng mắt. Bằng chứng: bỏ đống kiến đi thì bị nhện tấn công nhiều hơn.
+#COT M
+P "The Land of Nod" is an 1885 poem by Robert Louis Stevenson in which a child describes the country that he visits in his dreams. A student claims that, according to the poem, the child is unable to return to that country while he is awake, even if he wishes to.
+Q Which quotation from "The Land of Nod" most effectively illustrates the student's claim?
++ "Try as I like to find the way, / I never can get back by day,"
+- "But every night I go abroad / Afar into the land of Nod." || Kể việc đi MỖI ĐÊM, khi ngủ; nhận định lại nói về lúc thức.
+- "All by myself I have to go, / With none to tell me what to do—" || Nói em đi một mình, không nói em có quay lại được ban ngày hay không.
+- "The strangest things are there for me, / Both things to eat and things to see," || Tả những gì có trong xứ ấy, không nhắc tới việc tìm đường trở lại.
+E Cần HAI ý: muốn quay lại ("Try as I like") và không được khi thức ("never can get back by day").
+#COQ M
+P A school cafeteria wanted students to throw away less fruit. For one month it served whole apples, and for another it served the same apples cut into slices. The cook had expected that students would take more fruit when it was sliced, and they did. What surprised her was how much more of it they ate: of the apples that were taken, ______
+T Apples Taken and Finished by Students in Each Month
+R Form of apple | Taken | Finished | Thrown away unfinished
+R Whole | 400 | 180 | 220
+R Sliced | 480 | 408 | 72
+Q Which choice most effectively uses data from the table to complete the statement?
++ 408 out of 480 were finished when they were sliced, but only 180 out of 400 when they were whole.
+- 480 were taken in the month when they were sliced, compared with 400 in the month when they were whole. || Đây là số táo được LẤY, điều cô đã đoán trước, không phải điều làm cô ngạc nhiên.
+- 220 were thrown away unfinished in the month when they were whole, which was more than half of them. || Chỉ nói về táo nguyên quả; thiếu táo cắt miếng để thấy ăn nhiều hơn.
+- 72 were thrown away unfinished and 408 were finished in the month when the apples were cut into slices. || Chỉ có tháng cắt miếng, không so với tháng để nguyên quả.
+E "How much more of it they ate" → so phần ĂN HẾT của hai tháng: 408/480 so với 180/400.
+#INF M
+P Musk oxen that are attacked by wolves do not run. The adults form a circle with their heads facing out and the calves in the middle, and the wolves, which cannot get past the horns, usually give up. The same habit nearly destroyed the animals in the 1800s. Hunters with rifles found that a herd would stand in its circle, perfectly still, until every ox in it had been shot. A defense that had worked for thousands of years had failed because ______
+Q Which choice most logically completes the text?
++ it protected the herd only from enemies that had to come close.
+- the calves in the middle of the circle were too weak to run away. || Bê con được bảo vệ từ xưa vẫn yếu như vậy; cái mới là khẩu súng bắn từ xa.
+- wolves had learned from the hunters how to break the circle. || Sói vẫn "usually give up"; không có chi tiết nào về sói học theo người.
+- the oxen had forgotten how to form a circle when they were attacked. || Chúng vẫn đứng thành vòng, "perfectly still", và đó chính là lý do bị bắn hết.
+E Vòng tròn chặn được sói vì sói phải lại gần cặp sừng; súng bắn từ xa nên vòng tròn vô dụng.
+#INF H
+P A bakery sells its bread in paper bags, and for years it printed on each bag the hour at which the loaf had been baked. Customers praised the idea. Last spring, the owner stopped printing the hour, and complaints about stale bread fell by half. Nothing else had changed: the ovens, the flour, and the time at which the shop opened were the same as before. The owner has concluded that many customers who used to complain had ______
+Q Which choice most logically completes the text?
++ judged the bread by the hour on the bag and not by its taste.
+- bought their bread later in the day than other customers did. || Giờ mua không đổi sau khi bỏ dòng chữ, nên nó không giải thích vì sao lời phàn nàn giảm.
+- stopped buying bread there once the hour was no longer printed. || Chủ tiệm kết luận về thói quen của người từng phàn nàn; đoạn không nói khách bỏ đi.
+- wanted the bakery to bake its bread more often than it did. || Số lần nướng vẫn vậy mà lời than lại giảm, nên mong muốn này không phải lý do.
+E Bánh không đổi, chỉ mất dòng chữ ghi giờ, mà lời chê "stale" giảm nửa → họ chê vì con SỐ, không vì vị bánh.
+#BOU E
+P Beekeepers in Slovenia paint the front of every hive with a small picture. Some show saints, and others show funny scenes, such as a hunter who is being buried by animals. The pictures are not only for people to look ______ they also help each bee to find the right door when it flies home.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ at;
+- at || Hai mệnh đề độc lập dính vào nhau, thành câu run-on.
+- at, || Chỉ có dấu phẩy giữa hai mệnh đề độc lập là lỗi comma splice.
+- at, when || "When" biến việc giúp ong tìm cửa thành lúc người ta ngắm tranh, sai nghĩa.
+E Hai mệnh đề độc lập, không có liên từ → dấu CHẤM PHẨY.
+#BOU M
+P The kora is a harp of West Africa with twenty-one strings and a body made from half of a large gourd. A player holds it upright and plucks it with the thumbs and first fingers. Toumani ______ family had played the instrument for many generations, recorded a whole album on it at the age of twenty-one.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ Diabaté, whose
+- Diabaté whose || Mệnh đề "whose family..." chỉ thêm thông tin về một tên riêng, nên trước nó phải có dấu phẩy.
+- Diabaté; whose || Dấu chấm phẩy cắt chủ ngữ "Toumani Diabaté" khỏi động từ "recorded".
+- Diabaté, his || "His family had played" thành một câu đủ chen giữa chủ ngữ và động từ.
+E Tên riêng + mệnh đề thêm thông tin: dấu phẩy ở CẢ HAI đầu; dấu đóng đã có sau "generations".
+#BOU M
+P Lillian Gilbreth studied how people move when they work. She filmed cooks in their kitchens and counted their steps. The kitchens that she designed in the 1920s put the stove, the sink, and the shelves close ______ as a result, a cook who had walked forty feet to bake a cake now needed to walk only ten.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ together;
+- together, || Dấu phẩy không nối được hai mệnh đề độc lập; "as a result" là trạng từ, không phải liên từ.
+- together || Không có dấu thì hai câu dính vào nhau ngay trước "as a result".
+- together, and; || Dấu chấm phẩy không đứng sau "and" để tách nó khỏi mệnh đề của nó.
+E "as a result" là trạng từ nối: trước nó cần dấu chấm phẩy, sau nó là dấu phẩy.
+#BOU H
+P Ball lightning has been reported for centuries: a glowing ball, about the size of an orange, that floats through a room and goes out with a bang. Scientists used to doubt the reports. What changed their minds was not another story from a frightened ______ a film made by chance in China in 2012, when a team that was studying ordinary lightning caught one on its cameras.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ witness but
+- witness; but || Sau "but" chỉ là cụm danh từ "a film made by chance", nên không dùng chấm phẩy.
+- witness. But || Tách ra thì phần sau không có động từ chính cho "a film".
+- witness, but, || Hai dấu phẩy coi "but" là từ bỏ đi được, trong khi nó thuộc cặp not... but.
+E Cặp NOT A BUT B: "was not another story... but a film...". Giữa hai phần không có cụm chen nên không cần dấu.
+#FSS E
+P An earwig is a small brown insect with a pair of pincers at the end of its body. Most insects lay their eggs and go away. A mother earwig stays with hers all winter. She ______ each egg again and again to keep it free of mold, and she does not eat until the young have hatched.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ cleans
+- clean || Chủ ngữ "She" là số ít nên động từ hiện tại cần đuôi s.
+- cleaning || "Cleaning" không chia nên câu thiếu động từ chính trước "and she does not eat".
+- to clean || Dạng "to" không làm động từ chính cho "She" được.
+E Chủ ngữ "She" số ít, kể thói quen, song song với "does not eat" → cleans.
+#FSS M
+P Grace Hopper taught mathematics before she joined the Navy and learned to program one of the first computers. Tired of writing every instruction in numbers, ______ Her first version, finished in 1952, turned short words into code that a machine could follow. Many people told her that computers could only do arithmetic.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ she built a program that could do the work for her.
+- a program was built that could do the work for her. || Chủ ngữ là "a program"; chương trình thì không thấy mệt vì phải viết số.
+- it was clear to her that a program could do the work. || "It" là chủ ngữ rỗng; người mệt phải đứng ngay sau dấu phẩy.
+- her work could be done by a program that she built. || Chủ ngữ là "her work", mà công việc không phải là thứ mệt mỏi.
+E "Tired of writing every instruction..." tả NGƯỜI mệt → ngay sau dấu phẩy phải là "she".
+#FSS M
+P Mud volcanoes do not throw out melted rock. Gas deep in the ground pushes cold, wet clay up through a crack, and the clay builds a cone that may be a few inches or several hundred feet high. In Azerbaijan, where there are more than three hundred of them, one of the largest cones ______ up in flames about every twenty years, when a spark lights the gas.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ goes
+- go || Chủ ngữ là "one", số ít; "cones" chỉ nằm trong cụm "of the largest cones".
+- have gone || Cũng là dạng số nhiều, bị kéo theo chữ "cones" đứng ngay trước chỗ trống.
+- going || Không chia nên mệnh đề chính không có động từ.
+E "one of the largest cones" → chủ ngữ là ONE, số ít; việc lặp lại đều đặn → goes.
+#TRA E
+P A gharial is a crocodile with a very long, thin snout. The snout moves quickly through the water, and its hundred small teeth are perfect for holding a slippery fish. They are not strong enough to hold a deer or a cow. ______ a gharial, which may be five meters long, is almost no danger to people.
+Q Which choice completes the text with the most logical transition?
++ For this reason,
+- In addition, || Câu sau không thêm một đặc điểm khác mà nêu hệ quả của hàm răng yếu.
+- For example, || Việc ít nguy hiểm với người không phải là một ví dụ về răng không giữ được con hươu.
+- On the contrary, || Hai câu cùng chiều: răng yếu với mồi lớn thì người cũng ít bị hại.
+E Răng không giữ được con vật lớn → VÌ THẾ gần như không nguy hiểm cho người.
+#TRA M
+P Synchronized swimmers seem to follow the music with their ears, but for much of a routine their heads are under water, where a song from a speaker in the hall is only a dull noise. Pools used for contests therefore have speakers below the surface as well. ______ swimmers do not trust them completely. They count every beat in their heads from the first note to the last, in case the sound should fail.
+Q Which choice completes the text with the most logical transition?
++ Even so,
+- As a result, || Có loa dưới nước thì đáng lẽ họ yên tâm hơn, nên việc vẫn đếm không phải là hệ quả thuận.
+- In other words, || Câu sau không nói lại câu trước; nó kể một việc ngược với điều ta chờ.
+- To begin with, || Không có danh sách lý do nào được mở ra ở đây.
+E Đã có loa dưới nước, DÙ VẬY họ vẫn không tin hẳn và vẫn tự đếm nhịp.
+#TRA M
+P A walk through a lava tube is a walk through the inside of an old river. Melted rock once ran down the side of the volcano in a stream. The top of the stream met the cold air and turned into a hard roof. ______ the rock underneath, kept warm by that roof, went on flowing until the supply ran out and left an empty tunnel.
+Q Which choice completes the text with the most logical transition?
++ Meanwhile,
+- Therefore, || Mái cứng lại không khiến đá bên dưới chảy; đá vốn đang chảy từ trước và vẫn tiếp tục.
+- Similarly, || Hai phần khác nhau: phía trên đông cứng, phía dưới vẫn lỏng.
+- In short, || Câu sau kể thêm một diễn biến mới chứ không tóm tắt.
+E Mặt trên đông lại, CÙNG LÚC ĐÓ phần bên dưới vẫn chảy → Meanwhile.
+#SYN M
+N The ocarina is a small wind instrument, usually made of clay.
+N Clay instruments of this kind were played in Mexico and Central America more than 2,000 years ago.
+N The modern ocarina was invented in Italy around 1853 by Giuseppe Donati, who was seventeen.
+N Older Italian instruments of the same kind could play only a few notes.
+N Donati's could play a full scale.
+Q The student wants to explain how Donati's ocarina improved on older Italian instruments. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Older Italian instruments of its kind could play only a few notes, but Donati's ocarina could play a full scale.
+- Giuseppe Donati was only seventeen when he invented the modern ocarina, a small clay wind instrument, in Italy. || Nói về tuổi và nơi ông phát minh, không nói nhạc cụ tốt hơn ở chỗ nào.
+- Clay wind instruments were played in Mexico and Central America long before the modern ocarina was invented in Italy. || So thời gian với châu Mỹ, không so với nhạc cụ Ý trước đó.
+- The ocarina that Donati invented around 1853 was, like older instruments of its kind, a small wind instrument. || Nêu điểm GIỐNG nhau trong khi đề hỏi điểm cải tiến.
+E "improved on" → cần so cũ và mới: chỉ vài nốt so với cả thang âm.
+#SYN M
+N Mancala is a family of board games in which players move seeds or stones from one hole to the next.
+N In the version called oware, which is played in Ghana, a player may not leave an opponent with nothing to move.
+N In the version called bao, which is played in Tanzania, a player may do so and wins the game by it.
+N Oware boards usually have twelve holes.
+N Bao boards usually have thirty-two holes.
+Q The student wants to contrast the rules of the two games. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A player who leaves an opponent with nothing to move wins a game of bao, but in oware such a move is not allowed.
+- Oware boards usually have only twelve holes, but the boards that are used in Tanzania for bao have thirty-two. || Số lỗ là đặc điểm của BÀN chơi, không phải luật chơi.
+- Players of both oware and bao, which belong to the mancala family, move seeds or stones from one hole to the next. || Nêu điểm chung của hai trò, trong khi đề yêu cầu đối chiếu.
+- Oware, which is played in Ghana, has a rule that a player may not leave an opponent with nothing to move. || Chỉ có luật của một trò; thiếu bao thì chưa thành đối chiếu.
+E "contrast the rules" → cùng một nước đi: bao thì thắng, oware thì bị cấm.

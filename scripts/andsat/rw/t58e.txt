@@ -1,0 +1,224 @@
+#WIC M
+P The first Ferris wheel in our town was brought here on a truck in 1921 and set up in a field behind the church. Nobody had seen anything like it. People stood at the fence for most of the first evening and watched it go around with empty seats. Then the baker's mother, who was eighty-one, paid her ten cents and climbed in. After that, there was a line. Everyone had been waiting for somebody else to be ______.
++ first
+- paid || Bà cụ tự trả mười xu; không ai chờ được trả tiền.
+- careful || Người xem vốn đã quá cẩn thận; họ chờ một người dám thử.
+- late || Không có giờ hẹn nào để mà muộn; mọi người đều đã đứng đó cả buổi tối.
+E Bà cụ trèo lên rồi thì có cả hàng người → ai cũng chờ người khác làm người ĐẦU TIÊN (first).
+#WIC M
+P Jute is a plant whose long stems are soaked in water until the fibers come loose. The fibers are rough and cheap, and for a hundred years most of the world's sacks were made of them. Coffee, sugar, and potatoes crossed the ocean in jute. Nobody thought much about the sacks themselves. They were opened, emptied, and thrown into a corner. Today, when designers make handbags of the same cloth, shoppers run their fingers over it and ask what it is. It has become ______.
++ noticeable
+- cheap || Đay vốn đã rẻ từ trước; đó không phải điều mới xảy ra.
+- useful || Cả trăm năm nay nó vẫn có ích, dùng làm bao tải cho cà phê và đường.
+- empty || Bao tải mới có thể rỗng, còn câu cuối nói về loại vải.
+E Trước: "Nobody thought much about the sacks". Nay người mua sờ và hỏi → vải đã được ĐỂ Ý tới (noticeable).
+#WIC H
+P Every sonar operator learns to listen for what does not belong. A beginner hears the ping, the echo, and a great deal of noise. An operator with ten years of practice hears shrimp, rain, a fishing boat with a bent propeller, and, beneath all of these, something else. He may not be able to say at once what it is. But he knows the sounds of that part of the sea so well that the new one is, to him, as ______ as a stranger in the kitchen.
++ conspicuous
+- welcome || Người lạ trong bếp không hẳn được chào đón; hơn nữa đoạn nói về việc nhận ra, không nói về thích hay ghét.
+- familiar || Ngược hẳn: âm thanh kia là thứ KHÔNG quen giữa những thứ quen.
+- silent || Đó là một âm thanh ông nghe thấy, nên không thể im lặng.
+E Ông thuộc mọi âm thanh ở vùng biển ấy nên âm lạ NỔI BẬT hẳn lên (conspicuous), như người lạ trong bếp nhà mình.
+#WIC H
+P The scrapbooks that my great-aunt left us are full of things that she must have thought we would understand: a ticket stub, a pressed fern, half of a paper napkin. Under each of them she wrote a date and nothing else. She had a clear hand and a good memory, and it can hardly have crossed her mind that the memory was not in the book. To her, every page told a story. To us, the book is a list of answers whose questions have been ______.
++ lost
+- repeated || Không có câu hỏi nào được ghi lại dù chỉ một lần, nên không thể là lặp lại.
+- answered || Câu đã gọi các kỷ vật là "answers"; điều thiếu là câu hỏi, không phải lời đáp.
+- dated || Cái có ghi ngày là từng món đồ, và ngày tháng ấy vẫn còn đủ cả.
+E Bà nhớ chuyện nhưng không ghi: con cháu có "câu trả lời" mà câu hỏi đã MẤT theo bà (lost).
+#WIC H
+P Anyone who has stood in the rain at a busy crossing knows that most of the buttons there do nothing. The lights change when a computer tells them to. City engineers admit this freely, and they have thought of taking the buttons away. But when the buttons were removed from three crossings as a test, more people stepped out against the light. A person who has pressed a button, it seems, is willing to wait for it. The buttons do not control the traffic. They do, however, ______ the pedestrians.
++ restrain
+- endanger || Ngược lại: bỏ nút đi thì người sang đường liều hơn, tức là có nút an toàn hơn.
+- hurry || Ngược chiều: người đã bấm nút thì chịu đứng chờ, nút không thúc ai đi nhanh hơn.
+- count || Không có chi tiết nào cho thấy cái nút đếm số người đã bấm.
+E Bỏ nút thì nhiều người sang bừa; có nút thì họ chịu chờ → nút GIỮ CHÂN người đi bộ (restrain).
+#TSP M
+P In the spring of 1914, the last passenger pigeon on earth sat in a cage in Cincinnati. Her name was Martha. Only fifty years earlier, flocks of her kind had been so large that they hid the sun for hours as they passed. **Visitors threw sand at her to make her move.** She died in September of that year, and her body was frozen in a block of ice and sent by train to Washington, where scientists mounted her with the greatest care and gave her a case of her own.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It shows how little respect was given to an animal that would later be honored.
+- It explains why the last bird of a once common kind was sent away from Cincinnati. || Con chim được gửi đi sau khi chết, không phải vì bị ném cát.
+- It gives an example of the harm that caused flocks of birds to become smaller. || Ném cát vào một con chim trong lồng không phải lý do cả loài biến mất.
+- It suggests that visitors did not believe that the bird they saw was the last one. || Đoạn không cho biết khách tin gì; chỉ kể họ làm gì.
+E In đậm: khách ném cát cho nó nhúc nhích. Sau: chết rồi thì được nâng niu, có tủ kính riêng → câu này cho thấy lúc sống nó bị COI THƯỜNG.
+#TSP H
+P Most of what we know about the moons of Saturn comes from a spacecraft called Cassini, which circled the planet for thirteen years. On one of its passes, it flew through a cloud of water that was spraying from cracks in the ice of a small moon named Enceladus. **It had not been built to do this.** Its instruments could weigh the grains of ice and name some of the chemicals in them, but they could not look for life, since nobody had imagined that there would be any reason to. A later spacecraft will have to ask the question that this one was the first to raise.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It prepares for an account of what a spacecraft could and could not find out.
+- It criticizes the engineers of a spacecraft for having failed to plan its flight with care. || "Nobody had imagined" là lời thông cảm; đoạn không trách ai cẩu thả.
+- It explains why a spacecraft was damaged when it flew through a cloud of water. || Không có chi tiết nào về hư hỏng; tàu còn cân và phân tích được hạt băng.
+- It casts doubt on the claim that water sprays from the surface of a small moon. || Việc nước phun lên được kể như sự thật, và tàu đã bay xuyên qua nó.
+E In đậm: tàu không được chế tạo cho việc này. Câu sau: cân được, đọc được hóa chất, nhưng KHÔNG tìm được sự sống → mở đường cho phần được và chưa được.
+#CTC H
+P1 The moment that decides a job interview is the first one. Studies have found that employers who see only the opening fifteen seconds of a recorded interview, in which the candidate knocks, comes in, and sits down, choose nearly the same people as employers who conduct the whole of it. We should stop pretending that the other forty minutes matter.
+P2 It is true that most interviewers make up their minds early. But what they decide at once and what turns out to be right are not the same thing. When companies ask every candidate the same questions in the same order and score each answer before going on to the next, the people they hire do better at their work. The forty minutes matter a great deal, provided that somebody uses them.
+Q Based on the texts, how would the author of Text 2 most likely respond to the conclusion of Text 1?
++ By saying that it describes how interviews are often conducted but not what they could achieve
+- By saying that it relies on studies in which the employers had too little time to make a choice || Text 2 nhận "It is true that most interviewers make up their minds early", không chê nghiên cứu.
+- By saying that it is correct, since asking the same questions of everyone is a waste of time || Text 2 khen việc hỏi mọi người cùng câu hỏi vì chọn được người làm tốt hơn.
+- By saying that it overlooks the fact that candidates are nervous in the first fifteen seconds || Không đoạn nào nhắc tới sự hồi hộp của người xin việc.
+E Text 2 nhận phần sự thật (quyết sớm) nhưng bác kết luận: bốn mươi phút CÓ giá trị nếu dùng đúng cách.
+#CID M
+P About one in every twenty of the stones that fall to earth from space has come from a single place, an asteroid called Vesta. For a long time this was only a good guess. The stones and the asteroid reflect sunlight in the same unusual way, but nobody could say how pieces of Vesta had got loose. Then, in 2011, a spacecraft went into orbit around it and sent back pictures of its southern end. Most of that end is missing. A hole five hundred kilometers wide shows where something struck Vesta and threw a great part of it into space.
+Q According to the text, what did the pictures from the spacecraft help to explain?
++ How pieces of Vesta had been separated from it
+- Why Vesta reflects sunlight in an unusual way || Cách phản chiếu ánh sáng đã biết từ trước, và ảnh không giải thích điều đó.
+- When the first stones from Vesta reached the earth || Đoạn không cho mốc thời gian nào về lúc đá rơi xuống.
+- How many stones fall to the earth in a single year || "One in every twenty" là tỉ lệ, và nó không đến từ các bức ảnh.
+E "nobody could say how pieces of Vesta had got loose. Then..." → ảnh cho thấy hố va chạm khổng lồ: đá văng ra từ đó.
+#CID H
+P The following text is from William Dean Howells's 1885 novel "The Rise of Silas Lapham." Lapham, who has become rich by selling paint, has just described to an architect the house that he wants to build. The architect was able to conceal the shudder which they must have sent through him. He was skilful, as nearly all architects are, in playing upon that simple instrument Man. He began to touch Colonel Lapham's stops.
+Q Based on the text, how does the architect respond to Lapham's ideas?
++ He hides his dislike of them and sets about changing Lapham's mind.
+- He admits that they trouble him and asks Lapham to find another architect. || Ông GIẤU cái rùng mình ("conceal the shudder"), không thú nhận, cũng không bỏ việc.
+- He is impressed by them and hopes to use them in other houses later on. || "Shudder" là rùng mình vì thấy ghê, không phải vì thán phục.
+- He finds them too simple and adds several costly suggestions of his own. || "Simple" tả con người như một nhạc cụ dễ chơi, không tả ý tưởng của Lapham; đoạn không nhắc tới giá tiền.
+E "conceal the shudder" = giấu sự chê; "playing upon that simple instrument Man... began to touch... stops" = bấm phím như chơi đàn, tức là khéo léo LÁI ý Lapham.
+#COT M
+P The owner of a small cinema has noticed that people who come to the late show leave more rubbish under their seats than people who come in the afternoon. Her brother says that the late crowd is younger and simply has worse manners. She is not so sure. In the afternoon, she says, the lights come up slowly and a boy stands at the door with a large bin. At night the boy has gone home. She claims that people leave their rubbish behind mainly because they see nowhere to put it.
+Q Which finding, if true, would most directly support the owner's claim?
++ When the boy stood at the door with the bin after the late show, the late crowd left no more rubbish than the afternoon crowd.
+- When the late show was a film for children, the audience was younger than usual and left more rubbish than before. || Kết quả này nghiêng về ý của anh trai bà: tuổi trẻ thì bừa hơn.
+- When the lights came up quickly after the afternoon show, people left the cinema sooner and talked less on the way. || Nói về ánh sáng và tốc độ ra về, không đo rác.
+- When the late crowd was asked about the rubbish, most of them said that they had not noticed it under their seats. || Không để ý thấy rác không cho biết vì sao họ bỏ lại.
+E Giữ nguyên khán giả khuya, chỉ thêm THÙNG RÁC mà rác giảm bằng buổi chiều → nguyên nhân là không có chỗ bỏ.
+#COT H
+P Ancient potters in the Andes made jars with two spouts that whistle when water is moved from one side to the other. Some scholars take them for toys or jokes. Archaeologist Ximena Quispe believes that they were played together in ceremonies. A single jar makes a thin, rather sad sound, she says, and nobody would walk far to hear it. But two notes that are almost the same, sounded at once, beat against each other, and listeners feel a throbbing in the ears that seems to come from nowhere.
+Q Which finding, if true, would most directly support Quispe's belief?
++ Jars that were buried in the same grave had been tuned to notes that lay very close to one another, whereas jars from different graves had not.
+- Jars that were buried in graves were decorated with the figures of birds, whereas jars that were found in kitchens had no decoration at all. || Hình chim cho biết cái nào đẹp hơn, không cho biết chúng được thổi cùng nhau.
+- Jars that were found in the same valley made notes of many different kinds, some of them so high that older listeners could hardly hear them. || Nốt khác nhau nhiều thì không tạo ra tiếng rung mà bà mô tả.
+- Jars that whistled were harder to make than plain ones, and potters who could make them were probably paid more for their work. || Khó làm và đắt tiền vẫn hợp với cả đồ chơi lẫn đồ lễ.
+E Ý của bà cần hai nốt GẦN GIỐNG nhau vang cùng lúc → bình chôn chung được chỉnh nốt sát nhau là bằng chứng trực tiếp.
+#COQ H
+P A museum wanted to know whether visitors would rather rent a recorded guide or follow a guide in person. In its first year, the recorded guide was the more popular of the two. The director planned to let the human guides go. Before she did, one of them asked her to look at the figures for people who had come back for a second visit. These visitors, he said, had tried the one and now wanted the other. The figures agreed with him: ______
+T Visitors Who Chose Each Kind of Guide (percent)
+G bar
+R Visit | Recorded guide | Guide in person | No guide
+R First visit | 48 | 21 | 31
+R Second visit | 19 | 52 | 29
+Q Which choice most effectively uses data from the graph to complete the text?
++ the share of visitors who chose a guide in person rose from 21 percent on a first visit to 52 percent on a second, while the recorded guide fell from 48 percent to 19.
+- the recorded guide was chosen by 48 percent of visitors on a first visit, while a guide in person was chosen by only 21 percent of visitors on the same visit. || Đây là con số khiến bà giám đốc muốn cho người hướng dẫn nghỉ, không phải con số ủng hộ anh.
+- the share of visitors who went around with no guide was 31 percent on a first visit and 29 percent on a second, which is almost exactly the same. || Nhóm không dùng hướng dẫn không cho biết khách đổi từ máy sang người.
+- a guide in person was chosen by 52 percent of visitors on a second visit, while 29 percent of visitors on a second visit went around with no guide at all. || Chỉ có lần hai; thiếu lần một nên không thấy khách đã ĐỔI ý.
+E "had tried the one and now wanted the other" là sự đổi chỗ → cần cả hai loại ở cả hai lần: người 21 lên 52, máy 48 xuống 19.
+#INF H
+P A botanist in Chile measured the needles of monkey puzzle trees, which are stiff, sharp, and very unpleasant to touch. There is nothing in those forests today that could reach the upper branches and eat them. Birds do not try, and deer are far too short. The needles are costly for a tree to grow, and a plant does not usually go on paying for a defense that it does not need. But monkey puzzles are an old family. Trees much like them stood in the same region two hundred million years ago, at a time when ______
+Q Which choice most logically completes the text?
++ plant eaters with very long necks were living there.
+- birds had not yet learned to build nests in tall trees. || Chim hôm nay cũng không ăn lá cây này, nên chúng không giải thích được lá nhọn.
+- deer were more common there than they are at present. || Hươu quá thấp, đông tới đâu cũng không với tới cành trên.
+- the needles of the trees were softer than they are today. || Lá mềm thì càng không giải thích được vì sao cây có thứ vũ khí này.
+E Vũ khí tốn kém mà nay không có kẻ thù → hẳn nó có từ thời CÓ con vật với tới cành cao: loài ăn cỏ cổ rất dài.
+#INF H
+P For many years, a hotel gave each of its guests a metal key on a heavy brass tag. Guests complained about the weight, and some of them called it old-fashioned. When the hotel changed to light plastic cards, the complaints stopped. So did something else. Guests who had carried the heavy key had nearly always left it at the desk when they went out, and the clerk had known at a glance which rooms were empty. Nobody leaves a card at the desk. In case of a fire, the manager realized, the clerk would no longer ______
+Q Which choice most logically completes the text?
++ be able to tell who was still in the building.
+- be able to open the doors of the rooms in a hurry. || Đoạn không nói nhân viên mất quyền mở cửa; điều mất là nhìn vào biết phòng trống.
+- have to carry so many heavy keys down the stairs. || Khách mang chìa chứ không phải nhân viên, và đây lại là một điều lợi.
+- hear the complaints that the guests used to make. || Lời phàn nàn đã hết từ trước và không liên quan tới hỏa hoạn.
+E Trước: nhìn chìa treo ở quầy là biết phòng nào TRỐNG. Nay không còn → khi cháy, không biết ai còn bên trong.
+#BOU M
+P Hydrothermal worms live beside cracks in the floor of the ocean where the water is hot enough to melt lead. They have no mouth and no stomach. Bacteria inside their bodies make food for ______ in return, the worms bring the bacteria the chemicals that they need.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ them, and,
+- them and, || Nối hai câu đủ bằng "and" thì cần dấu phẩy trước "and".
+- them, in || Chỉ có dấu phẩy thì hai câu đủ bị dính vào nhau.
+- them and || Nối hai câu đủ mà thiếu dấu phẩy trước "and", lại chỉ có phẩy đóng sau "in return" mà không có phẩy mở.
+E Hai câu đủ: "..., and, in return, the worms bring...". Cụm "in return" chen giữa, có dấu phẩy hai bên.
+#BOU H
+P The painter Paula Modersohn-Becker sold only three pictures in her life. Her husband, who was a painter himself and a much more successful ______ that she would be a great artist one day, and he wrote as much in his diary. She died at the age of thirty-one, and twenty years later a museum was built for her work.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ one, was sure
+- one was sure || Mệnh đề "who was a painter himself..." mở bằng dấu phẩy nên phải đóng lại trước "was sure".
+- one; was sure || Chấm phẩy tách chủ ngữ "Her husband" khỏi động từ "was sure".
+- one, and was sure || "And" làm "was sure" thành một phần của mệnh đề phụ, và "Her husband" mất động từ chính.
+E Lõi câu: "Her husband was sure that...". Cụm "who was... one" chen giữa nên có phẩy mở và phẩy ĐÓNG.
+#BOU M
+P A dog that is shown a toy and told its name can usually learn the word after many repetitions. A border collie called Rico needed only one. He knew the names of two hundred ______ when he was sent to fetch something whose name he had never heard, he brought back the only thing in the room that was new to him.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ toys, and
+- toys, || Chỉ có dấu phẩy thì không nối được hai câu đủ; cần thêm "and".
+- toys and, || Dấu phẩy phải đứng trước "and", không đứng sau nó.
+- toys || Không có dấu câu nào giữa hai câu đủ nên chúng dính liền.
+E "He knew..." và "when he was sent..., he brought..." là hai câu đủ → dấu phẩy cộng "and".
+#BOU H
+P Sign painters of the old school did not measure. They stood back, closed one eye, and began with the middle letter of the longest ______ worked outward from it to both ends. A word that had been begun at the left, they said, always ran out of wall before it ran out of letters.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ word and
+- word, and, || Cụm "worked outward" là động từ thứ hai của cùng chủ ngữ; không có cụm chen nào cần cặp phẩy.
+- word; and || Sau chấm phẩy chỉ còn động từ "worked" không có chủ ngữ, nên không thành câu.
+- word. And || Câu mới "And worked outward" không có chủ ngữ.
+E "began with... and worked outward": hai động từ của một chủ ngữ "They" → chỉ cần "and", không dấu.
+#FSS M
+P Nobody is certain how the ancient city of Caral fed its people. It stood in a dry valley in Peru almost five thousand years ago, and no grain has been found there. The remains of anchovies, which were carried up from the coast in large quantities, ______ that its farmers grew cotton for the nets of fishermen and were paid in fish.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ suggest
+- suggests || Chủ ngữ là "The remains", số nhiều; "coast" và "quantities" chỉ nằm trong mệnh đề chen.
+- suggesting || Không chia nên câu thiếu động từ chính.
+- has suggested || Trợ động từ "has" là số ít, không hợp với "remains".
+E Bỏ mệnh đề giữa hai dấu phẩy: "The remains of anchovies ... suggest that" → số nhiều.
+#FSS H
+P The choreographer asked her dancers to learn the piece without music. For six weeks, they counted under their breath, and when the musicians finally came, several of the dancers complained that they could no longer hear themselves think. The silence, which at first had frightened them, ______ by then a partner that they did not want to lose.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ had become
+- has become || "By then" chỉ một mốc đã qua, nên không dùng hiện tại hoàn thành.
+- becomes || Cả đoạn kể chuyện quá khứ; hiện tại đơn làm lệch thời.
+- becoming || Không chia nên "The silence" không có động từ chính.
+E "by then" = tính tới một mốc trong quá khứ → quá khứ hoàn thành "had become".
+#FSS M
+P A brown dwarf is too large to be called a planet and too small to be called a star. A star shines because its center is hot enough to burn hydrogen, and it can go on doing so for billions of years. A brown dwarf never reaches that heat. It glows a little when it is young, and it spends the rest of ______ life growing cold.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ its
+- their || Thay cho "A brown dwarf", số ít, nên không dùng "their".
+- it's || "It's" nghĩa là "it is", không phải sở hữu.
+- they're || "They're" nghĩa là "they are", không chỉ sở hữu và lại là số nhiều.
+E "it spends the rest of ... life": cuộc đời của chính "a brown dwarf", số ít → sở hữu "its".
+#TRA M
+P Ravens that find a large dead animal do not keep quiet about it. They fly up and call until others come, although each newcomer will eat a part of what the first bird has found. This looks generous. ______ the birds that call are nearly always young ones without a territory, and the older pair that owns the land would drive a single young bird away. A crowd cannot be driven off so easily.
+Q Which choice completes the text with the most logical transition?
++ However,
+- Similarly, || Câu sau không đưa ra một việc tương tự mà lật lại vẻ hào phóng.
+- As a result, || Việc chim gọi bầy là chim non không phải kết quả của vẻ hào phóng.
+- For example, || Câu sau không phải ví dụ về lòng tốt mà cho thấy lý do ích kỷ.
+E "This looks generous" → câu sau cho thấy chúng gọi bầy vì có LỢI cho mình → tương phản: However.
+#TRA M
+P A kitchen scale of the old kind has two pans. You put the flour in one and the weights in the other, and you wait until they hang level. It does not matter how strongly the earth pulls, since it pulls on both sides alike. A modern scale has only a spring, which the flour presses down. ______ it would give a different answer on the moon, and the old one would not.
+Q Which choice completes the text with the most logical transition?
++ For this reason,
+- In other words, || Câu sau không nói lại câu trước mà rút ra một hệ quả mới về mặt trăng.
+- Even so, || Câu sau không trái với điều vừa nói; nó đi theo từ việc cân lò xo phụ thuộc sức hút.
+- Meanwhile, || Hai câu không nói về hai việc xảy ra cùng lúc.
+E Cân lò xo đo lực ép nên phụ thuộc sức hút → VÌ THẾ (For this reason) trên mặt trăng nó cho số khác.
+#TRA H
+P The critics who attended the first night of the opera agreed that it was too long, too loud, and impossible to sing. It was taken off after four performances. The composer, who had borrowed money to put it on, went back to teaching the piano and never wrote another. ______ a single song from the second act was being whistled by delivery boys all over the city, and nobody could have told you where it came from.
+Q Which choice completes the text with the most logical transition?
++ Within a year,
+- For that reason, || Việc ông thôi sáng tác không phải nguyên nhân khiến bài hát nổi tiếng.
+- In the same way, || Số phận của bài hát trái với số phận vở opera chứ không giống.
+- To begin with, || Đây là chuyện xảy ra sau cùng, không phải điểm đầu của một danh sách.
+E Vở diễn bị gỡ, rồi sau đó bài hát lan khắp thành phố: cần cụm chỉ THỜI GIAN trôi qua (Within a year).
+#SYN M
+N Synchronized skating is performed on ice by teams of sixteen skaters.
+N It began in 1956 in Ann Arbor, Michigan.
+N A skating coach named Richard Porter formed the first team to entertain the crowd during breaks in hockey games.
+N The first world championships were held in Minneapolis in 2000.
+Q The student wants to explain why the first synchronized skating team was formed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Richard Porter formed the first synchronized skating team so that the crowd at hockey games would have something to watch during breaks.
+- Synchronized skating, which is performed by teams of sixteen skaters, began in 1956 in Ann Arbor, Michigan. || Cho biết khi nào và ở đâu, chưa cho biết VÌ SAO đội ra đời.
+- Richard Porter, a skating coach, formed a team in 1956, and the first world championships were held in 2000. || Hai mốc thời gian đặt cạnh nhau, không có lý do nào.
+- The first world championships in synchronized skating were held in Minneapolis, more than forty years after the sport began. || Nói về giải vô địch, không nhắc tới mục đích của đội đầu tiên.
+E "why... was formed" → mục đích: giải trí cho khán giả lúc nghỉ giữa trận khúc côn cầu.
+#SYN H
+N Williamina Fleming was born in Scotland in 1857 and moved to Boston with her husband, who soon left her.
+N She found work as a maid in the house of Edward Pickering, the director of the Harvard College Observatory.
+N Pickering hired her to work at the observatory in 1881.
+N She devised a way of sorting stars by the light that they give off and used it to sort more than ten thousand of them.
+N She discovered the Horsehead Nebula on a photograph in 1888.
+Q The student wants to emphasize the contrast between Fleming's first position in Pickering's service and what she later achieved. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Williamina Fleming entered Edward Pickering's service as a maid and went on to sort more than ten thousand stars by a method of her own.
+- Williamina Fleming, who was born in Scotland in 1857, moved to Boston and was hired by the Harvard College Observatory in 1881. || Kể tiểu sử nhưng không có công việc đầu tiên lẫn thành tựu, nên chưa có tương phản.
+- Williamina Fleming sorted more than ten thousand stars by the light that they give off and also discovered the Horsehead Nebula. || Có hai thành tựu mà thiếu nửa kia: bà khởi đầu là người giúp việc.
+- Edward Pickering, the director of the Harvard College Observatory, employed Williamina Fleming as a maid before he hired her to work there. || Có vị trí đầu nhưng chỉ dừng ở việc được nhận vào, chưa nói bà làm được gì.
+E Tương phản cần HAI vế: người giúp việc (đầu) và phân loại hơn mười nghìn ngôi sao bằng cách của riêng bà (sau).

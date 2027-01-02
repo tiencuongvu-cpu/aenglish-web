@@ -11,10 +11,10 @@ N decrease by 20% → **× 0.8**
 V Cả bài hôm nay chỉ có một ý. Mỗi lần tăng hay giảm phần trăm là một phép nhân.
 E An increase of twenty percent means multiply by one point two. || Tăng 20% là nhân với 1.2.
 E A decrease of twenty percent means multiply by zero point eight. || Giảm 20% là nhân với 0.8.
-? Giá tăng 20%, sau đó giảm 20%. So với ban đầu thì sao?
-- Bằng giá ban đầu || Hai lần 20% có gốc khác nhau, nên không bù cho nhau.
-+ Thấp hơn 4% || Đúng: $1.2 \times 0.8 = 0.96$.
-- Cao hơn 4% || $1.2 \times 0.8 = 0.96$, nhỏ hơn 1.
+? A price goes up 20% and then down 20%. How does it compare with the original?
+- It is the same. || Hai lần 20% có gốc khác nhau, nên không bù cho nhau. || The two 20% changes use different bases, so they do not cancel.
++ It is 4% lower. || Đúng: $1.2 \times 0.8 = 0.96$. || Correct: $1.2 \times 0.8 = 0.96$.
+- It is 4% higher. || $1.2 \times 0.8 = 0.96$, nhỏ hơn 1. || $1.2 \times 0.8 = 0.96$, which is less than 1.
 
 V Một phẩy hai nhân không phẩy tám bằng không phẩy chín sáu. Tức là thấp hơn original bốn phần trăm.
 R Never add percents that have different bases. || Đừng bao giờ cộng trừ các phần trăm khác gốc.
@@ -26,12 +26,12 @@ M $\text{original} = \text{final} \div \text{multiplier}$
 E Forward, you multiply. Backward, you divide. || Đi xuôi thì nhân, đi ngược thì chia.
 ?sat 1 H
 Q The price of a jacket was reduced by 15%, and then an 8% sales tax was added to the reduced price. If the final cost was ¤45.90, what was the original price of the jacket?
-- ¤49.35 || Bạn gộp thành giảm 7% rồi chia cho 0.93.
-- ¤54.00 || Bạn quên phần thuế: $45.90 \div 0.85$.
-- ¤42.14 || Bạn nhân với 0.918 thay vì chia.
+- ¤49.35 || Bạn gộp thành giảm 7% rồi chia cho 0.93. || You combined the changes into 7% off and divided by 0.93.
+- ¤54.00 || Bạn quên phần thuế: $45.90 \div 0.85$. || You forgot the tax: $45.90 \div 0.85$.
+- ¤42.14 || Bạn nhân với 0.918 thay vì chia. || You multiplied by 0.918 instead of dividing.
 + ¤50.00
-X Hệ số nhân: $0.85 \times 1.08 = 0.918$.
-X Giá gốc: $45.90 \div 0.918 = 50$.
+X Hệ số nhân: $0.85 \times 1.08 = 0.918$. || The combined multiplier is $0.85 \times 1.08 = 0.918$.
+X Giá gốc: $45.90 \div 0.918 = 50$. || The original price is $45.90 \div 0.918 = 50$.
 K Viết phương trình xuôi: $p \cdot 0.85 \cdot 1.08 = 45.90$, rồi giải.
 D Gõ $45.90/(0.85 \cdot 1.08)$ là xong.
 
@@ -54,12 +54,12 @@ V Khác có một chữ mà hai equation khác hẳn nhau.
 ?sat 2 X
 Q The positive number $x$ is 40% greater than $y$, and $y$ is 25% less than $z$. If $x$ is $p$% greater than $z$, what is the value of $p$?
 + $5$
-- $15$ || Bạn lấy $40 - 25$. Hai phần trăm này có gốc khác nhau.
-- $105$ || $x$ bằng 105% của $z$, tức là lớn hơn $z$ 5%.
-- $65$ || Bạn cộng $40 + 25$.
-X $x = 1.4y$ và $y = 0.75z$.
+- $15$ || Bạn lấy $40 - 25$. Hai phần trăm này có gốc khác nhau. || You found $40 - 25$. The two percents have different bases.
+- $105$ || $x$ bằng 105% của $z$, tức là lớn hơn $z$ 5%. || $x$ is 105% of $z$, which is 5% greater than $z$.
+- $65$ || Bạn cộng $40 + 25$. || You added $40 + 25$.
+X $x = 1.4y$ và $y = 0.75z$. || Write each statement as an equation: $x = 1.4y$ and $y = 0.75z$.
 X $x = 1.4(0.75z) = 1.05z$.
-X $1.05 = 1 + 0.05$, nên $p = 5$.
+X $1.05 = 1 + 0.05$, nên $p = 5$. || $1.05 = 1 + 0.05$, so $p = 5$.
 K Chọn $z = 100$ thì mọi thứ thành số: $y = 75$, $x = 105$.
 
 E Choose one hundred for z. || Cho z bằng 100.

@@ -1,0 +1,82 @@
+@id infs-0
+@sk INFS
+@sec M
+@lv 1000
+@t Mẫu, tổng thể và margin of error
+@d Dùng một nhóm nhỏ để ước lượng cả nhóm lớn.
+
+## Sample and population
+N **Population**: everyone you want to know about
+N **Sample**: the small group you ask
+V Một trường có hai nghìn học sinh. Muốn biết bao nhiêu bạn thích học online mà hỏi hết thì lâu quá.
+V Nên mình hỏi một trăm bạn chọn ngẫu nhiên. Một trăm bạn đó là sample, mẫu. Hai nghìn bạn là population, tổng thể.
+E We use the sample to estimate the population. || Dùng mẫu để ước lượng tổng thể.
+M $\dfrac{40}{100} = 0.40$
+M[a] $0.40 \times 2{,}000 = 800$
+> hl a g
+V Trong mẫu có bốn mươi bạn thích, tức là bốn mươi phần trăm. Cả trường chắc cũng khoảng bốn mươi phần trăm, là tám trăm bạn.
+R Find the percent in the sample, then use it for everyone. || Tìm phần trăm trong mẫu, rồi áp cho cả nhóm.
+? In this example, what is the population?
+- The 100 students who were asked || Đó là mẫu. || That is the sample.
+- The 40 students who like online classes || Đó là một phần của mẫu. || They are only part of the sample.
++ All 2,000 students at the school || Đúng: nhóm mà mình muốn biết. || Correct: this is the group we want to know about.
+
+?sat 1 E
+Q From a shipment of 6,000 light bulbs, 150 bulbs were selected at random and tested. Of these, 3 did not work. Based on this sample, how many bulbs in the shipment are estimated not to work?
+- $3$ || Đây là số bóng hỏng trong mẫu. || This is the number in the sample only.
++ $120$
+- $40$ || Đây là $6{,}000 \div 150$. Còn phải nhân với 3. || This is $6{,}000 \div 150$. Multiply it by 3.
+- $180$ || $3 \div 150$ là 2%, không phải 3%. || $3 \div 150$ is 2%, not 3%.
+X Tỉ lệ hỏng trong mẫu: $\dfrac{3}{150} = 0.02$. || In the sample, $\dfrac{3}{150} = 0.02$ did not work.
+X Cả lô: $0.02 \times 6{,}000 = 120$. || For the shipment: $0.02 \times 6{,}000 = 120$.
+K Mấy phần trăm bóng trong mẫu bị hỏng?
+
+M $\dfrac{3}{150} = 0.02$
+V Hai phần trăm bóng trong mẫu bị hỏng.
+> ch D x
+V D thấy số ba thì lấy luôn ba phần trăm. Phải chia cho một trăm năm mươi chứ.
+M $0.02 \times 6{,}000 = 120$
+> ch A C x
+> ch B g
+E About one hundred twenty bulbs. || Khoảng 120 bóng.
+
+## Margin of error
+G x=34..46 y=-1..1 plain h=130 alt=Khoảng_từ_37_đến_43_phần_trăm
+ln !ax k | 34.5,0 45.5,0
+ln s b bold | 37,0 43,0
+pt !m r | 40,0 | 40% | -14,-12
+tx lo b mid | 37,0 | 37% | 0,28
+tx hi b mid | 43,0 | 43% | 0,28
+
+V Mẫu chỉ là một nhóm nhỏ, nên kết quả không chính xác tuyệt đối. Margin of error là sai số cho phép.
+N 40% with a margin of error of 3%
+> show s lo hi
+V Bốn mươi phần trăm, sai số ba, nghĩa là con số thật chắc nằm đâu đó từ ba mươi bảy tới bốn mươi ba phần trăm.
+E Subtract the margin, then add the margin. || Trừ sai số, rồi cộng sai số.
+V Chữ chắc ở đây là likely, hợp lý, chứ không phải chắc chắn một trăm phần trăm nhé.
+?sat 2 M
+Q Based on a random sample of residents of a city, it is estimated that 62% of all residents own a bicycle, with an associated margin of error of 4%. Which of the following is the most appropriate conclusion?
+- Exactly 62% of all residents own a bicycle. || Mẫu chỉ cho ước lượng, không cho con số chính xác. || A sample gives an estimate, not an exact number.
+- The percent of all residents who own a bicycle is definitely less than 62%. || Con số thật có thể cao hơn hoặc thấp hơn. || The true percent could be higher or lower.
+- It is plausible that between 4% and 62% of all residents own a bicycle. || 4% là sai số, không phải đầu dưới của khoảng. || The 4% is the margin, not the lower end of the range.
++ It is plausible that between 58% and 66% of all residents own a bicycle.
+X $62 - 4 = 58$ và $62 + 4 = 66$. || $62 - 4 = 58$ and $62 + 4 = 66$.
+X Con số thật có khả năng nằm trong khoảng từ 58% tới 66%. || The true percent plausibly lies between 58% and 66%.
+K Trừ 4 và cộng 4.
+
+M $62 - 4 = 58,\quad 62 + 4 = 66$
+V Plausible nghĩa là hợp lý, có thể đúng.
+> ch A B x
+V Đáp án A nói exactly, còn đáp án B nói definitely. Thống kê mà nói chắc như đinh đóng cột là sai liền.
+> ch C x
+> ch D g
+E Look for careful words, like plausible and likely. || Tìm những từ dè dặt như plausible, likely.
+
+## Recap in English
+N **1.** Sample: the small group. Population: everyone.
+E One. The sample is the small group. The population is everyone. || Mẫu là nhóm nhỏ, tổng thể là tất cả.
+N **2.** Use the sample percent for everyone.
+E Two. Use the sample percent for everyone. || Áp phần trăm của mẫu cho tất cả.
+N **3.** Estimate, minus and plus the margin.
+E Three. Take the estimate, then subtract and add the margin. || Lấy ước lượng, trừ và cộng sai số.
+V Dạng này ít phép tính, chủ yếu là hiểu chữ. Nắm được ba từ hôm nay là yên tâm rồi.

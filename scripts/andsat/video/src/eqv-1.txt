@@ -14,10 +14,10 @@ L[b] **Match coefficients**: so hệ số
 V Tool một: thay một số vào đề và vào từng đáp án. Kết quả phải giống nhau.
 > hl b g
 V Tool hai: so coefficient của từng bậc.
-? Để kiểm tra bằng cách thay số, nên chọn $x$ bằng bao nhiêu?
-- $0$ hoặc $1$ || Hai số này làm nhiều đáp án sai cũng trùng nhau, vì $1$ mũ mấy cũng là $1$.
-+ $2$ hoặc $3$ || Đúng: số nhỏ, dễ tính, ít bị trùng ngẫu nhiên.
-- $17$ || Đúng về lý thuyết nhưng tính rất lâu.
+? To check by substituting a number, which $x$ should you choose?
+- $0$ or $1$ || Hai số này làm nhiều đáp án sai cũng trùng nhau, vì $1$ mũ mấy cũng là $1$. || These make many wrong choices match too, because every power of $1$ is $1$.
++ $2$ or $3$ || Đúng: số nhỏ, dễ tính, ít bị trùng ngẫu nhiên. || Correct: small, easy to use, and unlikely to match by chance.
+- $17$ || Đúng về lý thuyết nhưng tính rất lâu. || It would work, but it takes too long.
 
 R Never test with zero or one. || Đừng thử bằng số 0 hoặc số 1.
 
@@ -31,11 +31,11 @@ L Lũy thừa của lũy thừa: **nhân** số mũ
 V Nhân thì cộng exponent, chia thì trừ exponent, còn power của power thì nhân.
 ?sat 1 H
 Q Which expression is equivalent to $\dfrac{\sqrt[3]{x^5}}{\sqrt{x}}$, where $x > 0$?
-- $x^{\frac{13}{6}}$ || Bạn cộng số mũ. Đây là phép chia nên phải trừ.
-- $x^{\frac{10}{3}}$ || Bạn chia hai số mũ cho nhau.
+- $x^{\frac{13}{6}}$ || Bạn cộng số mũ. Đây là phép chia nên phải trừ. || You added the exponents. This is division, so subtract.
+- $x^{\frac{10}{3}}$ || Bạn chia hai số mũ cho nhau. || You divided one exponent by the other.
 + $x^{\frac{7}{6}}$
-- $x^{\frac{1}{10}}$ || Bạn viết $\sqrt[3]{x^5}$ thành $x^{3/5}$: lộn ngược số mũ và bậc của căn.
-X $\sqrt[3]{x^5} = x^{5/3}$ và $\sqrt{x} = x^{1/2}$.
+- $x^{\frac{1}{10}}$ || Bạn viết $\sqrt[3]{x^5}$ thành $x^{3/5}$: lộn ngược số mũ và bậc của căn. || You wrote $\sqrt[3]{x^5}$ as $x^{3/5}$, with the power and the root reversed.
+X $\sqrt[3]{x^5} = x^{5/3}$ và $\sqrt{x} = x^{1/2}$. || $\sqrt[3]{x^5} = x^{5/3}$ and $\sqrt{x} = x^{1/2}$.
 X $\dfrac{5}{3} - \dfrac{1}{2} = \dfrac{10}{6} - \dfrac{3}{6} = \dfrac{7}{6}$.
 K Đổi hết căn thành số mũ trước rồi mới tính.
 D Vẽ đề và từng đáp án: đáp án đúng có đồ thị trùng khít.
@@ -58,12 +58,12 @@ E You do not need every term. You need the right term. || Không cần mọi s�
 ?sat 2 X
 Q The equation $(2x + p)(x^2 + qx + 5) = 2x^3 + 11x^2 + 22x + 15$ is true for all $x$, where $p$ and $q$ are constants. What is the value of $q$?
 + $4$
-- $3$ || Đây là $p$.
-- $\dfrac{11}{2}$ || Bạn cho $2q = 11$, quên rằng $p \cdot x^2$ cũng góp vào hệ số của $x^2$.
-- $7$ || Đây là $p + q$.
-X Hằng số: $5p = 15$, nên $p = 3$.
-X Hệ số của $x^2$: $2q + p = 11$, nên $2q = 8$ và $q = 4$.
-X Kiểm tra hệ số của $x$: $10 + pq = 10 + 12 = 22$. Đúng.
+- $3$ || Đây là $p$. || This is $p$.
+- $\dfrac{11}{2}$ || Bạn cho $2q = 11$, quên rằng $p \cdot x^2$ cũng góp vào hệ số của $x^2$. || You set $2q = 11$ and forgot that $p \cdot x^2$ also adds to the coefficient of $x^2$.
+- $7$ || Đây là $p + q$. || This is $p + q$.
+X Hằng số: $5p = 15$, nên $p = 3$. || Constants: $5p = 15$, so $p = 3$.
+X Hệ số của $x^2$: $2q + p = 11$, nên $2q = 8$ và $q = 4$. || Coefficients of $x^2$: $2q + p = 11$, so $2q = 8$ and $q = 4$.
+X Kiểm tra hệ số của $x$: $10 + pq = 10 + 12 = 22$. Đúng. || Check the coefficient of $x$: $10 + pq = 10 + 12 = 22$. It fits.
 K Bắt đầu từ hằng số, vì nó chỉ có một chữ.
 
 E Start with the constant term. It has only one unknown. || Bắt đầu từ hằng số, vì nó chỉ có một ẩn.

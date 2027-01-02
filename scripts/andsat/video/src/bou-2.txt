@@ -13,11 +13,11 @@ V Subject dài tới đâu cũng vậy. Bạn thấy hụt hơi không có nghĩ
 ?sat 1 X
 P Inspectors had expected the old bridge to fail in the hurricane. {a:What most surprised the engineers who examined it after the} ______ {b:that its oldest cables had held.}
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
-- storm, was || Dấu phẩy chen giữa chủ ngữ dài và động từ was.
-- storm; was || Dấu chấm phẩy cần một câu đầy đủ ở mỗi bên. Vế trước chỉ là chủ ngữ.
+- storm, was || Dấu phẩy chen giữa chủ ngữ dài và động từ was. || The comma separates a long subject from its verb, "was."
+- storm; was || Dấu chấm phẩy cần một câu đầy đủ ở mỗi bên. Vế trước chỉ là chủ ngữ. || A semicolon needs a complete sentence on each side. The left side is only a subject.
 + storm was
-- storm was: || Trước dấu hai chấm phải là câu đầy đủ. "What ... was" chưa đủ nghĩa.
-X Cả cụm "What most surprised the engineers who examined it after the storm" là chủ ngữ của was. Giữa chủ ngữ và động từ không có dấu câu.
+- storm was: || Trước dấu hai chấm phải là câu đầy đủ. "What ... was" chưa đủ nghĩa. || A colon needs a complete sentence before it, and "What ... was" is not complete.
+X Cả cụm "What most surprised the engineers who examined it after the storm" là chủ ngữ của was. Giữa chủ ngữ và động từ không có dấu câu. || The whole phrase "What most surprised the engineers who examined it after the storm" is the subject of "was." No mark goes between a subject and its verb.
 K Thay cả cụm dài bằng "It": It was that its oldest cables had held. Không ai viết "It, was".
 
 > hl a y
@@ -38,11 +38,11 @@ E When the items have commas, separate the items with semicolons. || Khi từng 
 ?sat 2 H
 P The exhibition traces a single trade route through the maps that its captains carried. {a:It brings together charts drawn in Lisbon, Portugal;} {b:Goa,} ______ {c:and Macau, China.}
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
-- India, || Dấu phẩy làm lẫn ranh giới giữa các mục. Mục trước đã được ngăn bằng dấu chấm phẩy.
-- India || Thiếu dấu ngăn giữa hai mục của danh sách.
-- India: || Dấu hai chấm không dùng để ngăn các mục trong danh sách.
+- India, || Dấu phẩy làm lẫn ranh giới giữa các mục. Mục trước đã được ngăn bằng dấu chấm phẩy. || A comma blurs the line between items. The earlier items are separated by a semicolon.
+- India || Thiếu dấu ngăn giữa hai mục của danh sách. || Nothing separates the two items of the list.
+- India: || Dấu hai chấm không dùng để ngăn các mục trong danh sách. || A colon does not separate the items of a list.
 + India;
-X Sau "Portugal" đã dùng dấu chấm phẩy, nên giữa mọi mục đều phải dùng dấu chấm phẩy.
+X Sau "Portugal" đã dùng dấu chấm phẩy, nên giữa mọi mục đều phải dùng dấu chấm phẩy. || A semicolon follows "Portugal," so every item in the list must be separated by a semicolon.
 K Nhìn dấu ngăn đầu tiên, rồi lặp lại đúng dấu đó.
 
 > hl a y
@@ -60,11 +60,11 @@ E One dash in the middle of a sentence is a promise. Look for its partner. || M�
 ?sat 3 X
 P Few plants are as tough as the roof moss of the northern islands. {a:It can survive years without water}{b:—}{c:its cells simply shut} ______ {d:but it dies within weeks when it is buried under soil.}
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
-- down, || Mở bằng dấu gạch ngang thì phải đóng bằng dấu gạch ngang, không phải dấu phẩy.
+- down, || Mở bằng dấu gạch ngang thì phải đóng bằng dấu gạch ngang, không phải dấu phẩy. || A part that opens with a dash must close with a dash, not a comma.
 + down—
-- down; || Dấu chấm phẩy không đóng được phần chen, và không đi trước but ở đây.
-- down || Không có dấu đóng, phần chen dính vào câu chính.
-X "its cells simply shut down" là phần chen vào giữa. Bỏ nó đi: "It can survive years without water but it dies within weeks ..." vẫn là câu chính.
+- down; || Dấu chấm phẩy không đóng được phần chen, và không đi trước but ở đây. || A semicolon cannot close the extra part, and it does not belong before "but" here.
+- down || Không có dấu đóng, phần chen dính vào câu chính. || With no closing mark, the extra part runs into the main sentence.
+X "its cells simply shut down" là phần chen vào giữa. Bỏ nó đi: "It can survive years without water but it dies within weeks ..." vẫn là câu chính. || "its cells simply shut down" is an extra part. Without it, the main sentence still works: "It can survive years without water but it dies within weeks ..."
 K Bỏ thử phần chen. Phần còn lại nối liền được thì cần đủ cặp dấu.
 
 > hl b r
@@ -77,6 +77,34 @@ V Moss sống được nhiều năm không có nước, but nó chết khi bị 
 > ch B g
 V Vậy phần chen phải đóng lại bằng đúng cái dash đã mở nó.
 R Close with the same mark that opened. || Mở bằng dấu nào thì đóng bằng dấu đó.
+
+## A name without commas
+N[a] **Chef** Lan Pham opened a café.
+N[b] **The town's only chef,** Lan Pham**,** opened a café.
+V Thêm một bẫy rất hay ra: tên người đứng sau nghề nghiệp, có cần comma không?
+> hl a y
+V Câu đầu: chef đứng trước tên như một danh hiệu, nên không có dấu gì hết.
+> hl b g
+V Câu sau: the town's only chef đã là một cụm noun đầy đủ, có the đàng hoàng. Cái tên chỉ thêm thông tin, nên có hai comma.
+R A bare job title before a name takes no commas. || Nghề nghiệp đứng trơ trọi trước tên thì không có dấu phẩy.
+?sat 4 X
+P In 2019, over the course of a single summer, {a:ceramic} ______ {b:turned the floor of an abandoned mill into a field of ten thousand clay flowers.}
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
+- artist, Hana Okafor, || Hai dấu phẩy coi tên là phần thêm. Bỏ tên đi còn "ceramic artist turned", thiếu mạo từ nên không đứng được. || The commas treat the name as extra. Without it, "ceramic artist turned" cannot stand, because it has no article.
+- artist Hana Okafor, || Một dấu phẩy tách chủ ngữ khỏi động từ turned. || One comma separates the subject from its verb, "turned."
++ artist Hana Okafor
+- artist, Hana Okafor || Một dấu phẩy tách danh hiệu khỏi tên. || One comma separates the title from the name.
+X "Ceramic artist" không có a hay the, nên nó là danh hiệu gắn liền với tên. Cả cụm "ceramic artist Hana Okafor" là chủ ngữ của turned, không có dấu câu ở giữa. || "Ceramic artist" has no "a" or "the," so it works as a title attached to the name. The whole phrase is the subject of "turned," with no punctuation inside or after it.
+K Thử bỏ tên đi: phần còn lại có thành câu không?
+
+V Làm phép thử: bỏ cái tên đi, đọc lại xem.
+E Ceramic artist turned the floor. Something is missing. || "Ceramic artist turned the floor": thiếu gì đó.
+> ch A x
+V Thiếu a hoặc the. Vậy cái tên không bỏ được, nên không được nhốt trong hai comma.
+> hl b b
+> ch B D x
+V Đáp án B với D mỗi câu có một comma lạc lõng. B còn cắt subject khỏi verb turned.
+> ch C g
 
 ## Recap in English
 N **1.** Long subject? Replace it with **it**.

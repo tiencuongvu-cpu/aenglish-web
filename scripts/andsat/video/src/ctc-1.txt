@@ -1,7 +1,7 @@
 @id ctc-1
 @sk CTC
 @sec R
-@lv 1600
+@lv 1400
 @t Cross-Text Connections: tìm đúng điểm rẽ
 @d Hai tác giả thường chỉ bất đồng ở một mắt xích. Tìm đúng mắt xích đó.
 
@@ -27,10 +27,10 @@ V A là ngủ thêm, B là grades cao hơn.
 E Text two accepts the grades. || Text 2 chấp nhận chuyện điểm cao hơn.
 > hl d r
 V Nhưng mấy trường đổi được giờ học lại cũng là trường có small classes. Biết đâu lớp ít người mới là thứ kéo điểm lên.
-? Tác giả Text 2 nghi ngờ điều gì ở Text 1?
-- Rằng điểm thật sự cao hơn || Text 2 nói rõ điểm có cao hơn: "do go hand in hand".
-+ Rằng ngủ thêm là nguyên nhân || Đúng: có một yếu tố khác, lớp nhỏ, có thể giải thích kết quả.
-- Rằng học sinh cần ngủ đủ || Text 2 không hề bàn chuyện này.
+? What does the author of Text 2 doubt in Text 1?
+- that the scores really were higher || Text 2 nói rõ điểm có cao hơn: "do go hand in hand". || Text 2 accepts this: the two "do go hand in hand."
++ that the extra sleep was the cause || Đúng: có một yếu tố khác, lớp nhỏ, có thể giải thích kết quả. || Correct: another factor, smaller classes, could explain the result.
+- that students need enough sleep || Text 2 không hề bàn chuyện này. || Text 2 never discusses this.
 
 V Đây là kiểu disagree hay gặp nhất: đồng ý với facts, nhưng nghi ngờ cái cause.
 C Thấy Text 2 mở đầu bằng lời **đồng ý**, thì turning point nằm ngay sau chữ **but** hoặc **however**.
@@ -43,11 +43,11 @@ V Tới lượt bạn. Đọc question trước để biết ai đang respond v�
 P1 {a:Honeyguide birds lead people to bees' nests and then feed on the wax that is left behind.} {b:Because young honeyguides are raised by other species and never meet their parents, the behavior must be entirely inborn.}
 P2 {c:Honeyguides are surely born with a tendency to guide.} {d:But field studies show that the birds respond far more often to the particular calls used by local honey hunters than to calls used elsewhere,} {e:a difference that no inborn program could anticipate.}
 Q Based on the texts, how would the author of Text 2 most likely respond to the conclusion presented in Text 1?
-- By denying that honeyguides are raised by birds of other species || Text 2 không nhắc tới chuyện ai nuôi chim non.
-- By agreeing that the guiding behavior can be explained without reference to learning || Ngược lại, Text 2 cho rằng có phần học được từ nơi sống.
-- By arguing that honeyguides guide people only where honey hunters call to them || Text 2 nói chim đáp lại tiếng gọi địa phương thường xuyên hơn, không nói chỉ ở đó mới dẫn đường.
+- By denying that honeyguides are raised by birds of other species || Text 2 không nhắc tới chuyện ai nuôi chim non. || Text 2 does not mention who raises the young birds.
+- By agreeing that the guiding behavior can be explained without reference to learning || Ngược lại, Text 2 cho rằng có phần học được từ nơi sống. || The opposite: Text 2 holds that part of the behavior is learned locally.
+- By arguing that honeyguides guide people only where honey hunters call to them || Text 2 nói chim đáp lại tiếng gọi địa phương thường xuyên hơn, không nói chỉ ở đó mới dẫn đường. || Text 2 says the birds respond more often to the local call, not that they guide only there.
 + By claiming that the behavior is partly inborn but also shaped by experience
-X Text 1 kết luận hành vi hoàn toàn bẩm sinh. Text 2 đồng ý có khuynh hướng bẩm sinh, nhưng việc chim quen với tiếng gọi địa phương cho thấy có học hỏi.
+X Text 1 kết luận hành vi hoàn toàn bẩm sinh. Text 2 đồng ý có khuynh hướng bẩm sinh, nhưng việc chim quen với tiếng gọi địa phương cho thấy có học hỏi. || Text 1 concludes that the behavior is entirely inborn. Text 2 accepts an inborn tendency, but the birds' response to the local call shows that learning also plays a part.
 K Chữ rủi ro nhất trong Text 1 là entirely. Text 2 nhắm đúng vào chữ đó.
 
 > hl b y
@@ -73,10 +73,10 @@ P1 {a:The fall in the island's seabird numbers began in the decade when rats arr
 P2 {d:Removing rats helps, but only where the birds still have something to eat.} {e:Around this island, warming water has driven off the small fish on which the seabirds depend.} {f:Until the fishery recovers, clearing the rats will change little.}
 Q Based on the texts, both authors would most likely agree with which statement?
 + Rats can contribute to the decline of seabird populations.
-- Seabirds will return to the island soon after the rats are removed. || Tác giả Text 2 nói rằng diệt chuột lúc này thay đổi rất ít.
-- Warming water is the main reason the island's seabirds declined. || Text 1 không hề nhắc tới nước ấm lên.
-- The island's fishery should be restored before any other step is taken. || Text 1 cho rằng việc đầu tiên là diệt chuột.
-X Text 1 coi chuột là nguyên nhân. Text 2 cũng nói diệt chuột có ích ở nơi còn thức ăn, tức là chuột có gây hại.
+- Seabirds will return to the island soon after the rats are removed. || Tác giả Text 2 nói rằng diệt chuột lúc này thay đổi rất ít. || The author of Text 2 says that removing the rats now would change little.
+- Warming water is the main reason the island's seabirds declined. || Text 1 không hề nhắc tới nước ấm lên. || Text 1 never mentions warmer water.
+- The island's fishery should be restored before any other step is taken. || Text 1 cho rằng việc đầu tiên là diệt chuột. || Text 1 wants the rats removed first.
+X Text 1 coi chuột là nguyên nhân. Text 2 cũng nói diệt chuột có ích ở nơi còn thức ăn, tức là chuột có gây hại. || Text 1 blames the rats. Text 2 also says that removing rats helps where food remains, so both agree that rats do harm.
 K Với câu hỏi "both agree", mỗi đáp án phải qua được cả hai cửa.
 
 V Mỗi đáp án phải qua hai cửa: author một gật đầu, và author hai cũng gật đầu.

@@ -1,0 +1,76 @@
+@id clm-0
+@sk CLM
+@sec M
+@lv 1000
+@t Khảo sát và thí nghiệm nói được gì?
+@d Chọn ngẫu nhiên, chia nhóm ngẫu nhiên và kết luận được phép.
+
+## Who was asked?
+V Một bạn muốn biết học sinh toàn trường có thích thể thao không, mà lại đứng ở sân bóng để hỏi. Có vấn đề gì không?
+E The people at the field already like sports. || Người ở sân bóng vốn đã thích thể thao.
+V Kết quả chắc chắn bị lệch. Người ta gọi đó là bias, thiên lệch.
+N **Random sample**: everyone has the same chance of being chosen
+V Muốn công bằng thì phải chọn random, ngẫu nhiên: ai cũng có cơ hội như nhau.
+R A random sample can speak for the group it came from. || Mẫu ngẫu nhiên đại diện được cho nhóm mà nó được lấy ra.
+? Which group gives the fairest picture of all students at a school?
+- 50 students in the school library at lunch || Các bạn ở thư viện có thể khác các bạn khác. || Students in the library may be different from the rest.
++ 50 students chosen at random from the full list of students || Đúng: ai cũng có cơ hội được chọn. || Correct: everyone on the list could be chosen.
+- 50 students who answered a poster || Chỉ ai quan tâm mới trả lời. || Only students who care about the topic will answer.
+
+?sat 1 E
+Q A researcher selected 200 residents at random from all residents of Milton and found that 70% of them support building a new park. To which group can this result best be generalized?
+- All residents of the state where Milton is located || Mẫu chỉ lấy ở Milton. || The sample came only from Milton.
+- Only the 200 residents who were selected || Chọn ngẫu nhiên nên nói được rộng hơn mẫu. || Because the selection was random, the result applies beyond the sample.
++ All residents of Milton
+- All people who like parks || Mẫu không lấy từ nhóm này. || The sample was not taken from this group.
+X Mẫu được chọn ngẫu nhiên từ tất cả cư dân Milton, nên kết quả áp dụng cho tất cả cư dân Milton. || The sample was chosen at random from all residents of Milton, so the result applies to all residents of Milton.
+K Mẫu được lấy từ nhóm nào?
+
+V Generalize là suy rộng ra. Suy rộng tới đâu thì nhìn xem mẫu được chọn from đâu.
+E Selected from all residents of Milton. || Chọn từ tất cả cư dân Milton.
+> ch A x
+V Đáp án A thì rộng quá, vì nó nói tới cả tiểu bang.
+> ch B x
+V Còn đáp án B thì lại hẹp quá. Chọn ngẫu nhiên là để nói được cho cả nhóm mà.
+> ch D x
+> ch C g
+
+## Did it cause it?
+N Students who eat breakfast get higher grades.
+V Câu này có nghĩa là ăn sáng làm điểm cao hơn không? Chưa chắc.
+V Có thể bạn nào ăn sáng thì cũng ngủ đủ, cũng có bố mẹ nhắc học. Nhiều thứ xảy ra cùng nhau.
+E Together does not mean because. || Đi cùng nhau không có nghĩa là vì nhau.
+N **Experiment**: put people into groups **at random**, then treat one group differently
+V Muốn nói cái này gây ra cái kia thì phải làm thí nghiệm, và chia nhóm ngẫu nhiên.
+R Random groups let you say "caused". || Chia nhóm ngẫu nhiên mới được nói là "gây ra".
+T
+Random … | You can …
+selection | talk about the whole group
+groups | talk about cause
+V Hai loại random này khác nhau. Chọn người ngẫu nhiên thì nói được cho cả nhóm lớn. Chia nhóm ngẫu nhiên thì nói được nguyên nhân.
+?sat 2 M
+Q A scientist asked 300 adults how many hours they sleep and how often they catch colds. Adults who slept more caught fewer colds. Which conclusion is best supported?
+- Sleeping more causes adults to catch fewer colds. || Chỉ hỏi chứ không chia nhóm ngẫu nhiên, nên không nói được nguyên nhân. || The scientist only asked questions. Without randomly assigned groups, cause cannot be shown.
++ For the adults asked, more sleep was associated with fewer colds.
+- Catching colds causes adults to sleep less. || Cũng là nói nguyên nhân, và cũng không có cơ sở. || This also claims a cause, which the study cannot show.
+- No adult who sleeps enough will catch a cold. || "No adult" quá mạnh. Người ngủ nhiều chỉ bị ít hơn. || "No adult" is too strong. They caught fewer colds, not zero.
+X Đây là khảo sát, không phải thí nghiệm, nên chỉ nói được hai điều đi cùng nhau (associated). || This was a survey, not an experiment, so it shows only that the two things are associated.
+K Nhà khoa học có chia nhóm ngẫu nhiên không?
+
+V Hỏi trước tiên: có chia nhóm không? Không. Ông ấy chỉ asked, tức là hỏi thôi.
+E No random groups, so no cause. || Không chia nhóm ngẫu nhiên thì không nói nguyên nhân.
+> ch A C x
+V A với C đều có chữ causes. Loại cả hai.
+> ch D x
+V D nói không ai bị cảm luôn, quá đà.
+> ch B g
+V Associated with nghĩa là đi cùng với. Nói vậy là vừa đủ.
+
+## Recap in English
+N **1.** Ask how the people were chosen.
+E One. Ask how the people were chosen. || Hỏi người ta được chọn thế nào.
+N **2.** Random selection: talk about the whole group.
+E Two. With random selection, you can talk about the whole group. || Chọn ngẫu nhiên: nói được cho cả nhóm.
+N **3.** Random groups: talk about cause.
+E Three. With random groups, you can talk about cause. || Chia nhóm ngẫu nhiên: nói được nguyên nhân.
+V Từ nay đọc tin kiểu ăn cái này thông minh hơn, bạn sẽ biết hỏi lại rồi đó.

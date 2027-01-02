@@ -21,10 +21,10 @@ V Trên hình có một đường xanh, gọi là line of best fit. Mỗi chấm
 E Pick one dot, and go straight up or down to the line. || Chọn một chấm, rồi đi thẳng lên hoặc xuống tới đường.
 > show r1
 V Chấm này nằm dưới đường. Vậy đường này đoán cao hơn thực tế.
-? Chấm nằm **trên** đường nghĩa là gì?
-+ Giá trị thật lớn hơn giá trị dự đoán. || Đúng. Chấm là giá trị thật, và nó cao hơn đường.
-- Giá trị dự đoán lớn hơn giá trị thật. || Đó là chấm nằm dưới đường.
-- Dữ liệu bị đo sai. || Lệch khỏi đường là chuyện bình thường.
+? What does it mean when a dot is **above** the line?
++ The actual value is greater than the predicted value. || Đúng. Chấm là giá trị thật, và nó cao hơn đường. || Correct. The dot is the actual value, and it is higher than the line.
+- The predicted value is greater than the actual value. || Đó là chấm nằm dưới đường. || That is a dot below the line.
+- The data were measured incorrectly. || Lệch khỏi đường là chuyện bình thường. || It is normal for dots to be off the line.
 
 ?sat 1 H
 T Data and line of best fit y = 1.5x + 2
@@ -37,12 +37,12 @@ R 5 | 9
 R 6 | 12
 R 7 | 11
 Q The table shows 7 data points. An equation of the line of best fit for the data is $y = 1.5x + 2$. For how many of the data points is the y-value predicted by the line greater than the actual y-value?
-- $2$ || Bạn chỉ đếm các điểm lệch rõ nhất. Điểm $x = 2$ và $x = 5$ cũng nằm dưới đường.
-- $3$ || Đây là số điểm nằm trên đường, tức là giá trị thật lớn hơn.
+- $2$ || Bạn chỉ đếm các điểm lệch rõ nhất. Điểm $x = 2$ và $x = 5$ cũng nằm dưới đường. || You counted only the clearest gaps. The points at $x = 2$ and $x = 5$ are also below the line.
+- $3$ || Đây là số điểm nằm trên đường, tức là giá trị thật lớn hơn. || This is the number of points above the line, where the actual value is greater.
 + $4$
-- $7$ || Không phải điểm nào cũng nằm dưới đường.
-X Giá trị dự đoán lần lượt: $3.5, 5, 6.5, 8, 9.5, 11, 12.5$.
-X So với giá trị thật $4, 4, 8, 6, 9, 12, 11$: dự đoán lớn hơn ở $x = 2, 4, 5, 7$. Có 4 điểm.
+- $7$ || Không phải điểm nào cũng nằm dưới đường. || Not every point is below the line.
+X Giá trị dự đoán lần lượt: $3.5, 5, 6.5, 8, 9.5, 11, 12.5$. || The predicted values are $3.5, 5, 6.5, 8, 9.5, 11, 12.5$.
+X So với giá trị thật $4, 4, 8, 6, 9, 12, 11$: dự đoán lớn hơn ở $x = 2, 4, 5, 7$. Có 4 điểm. || Compare with the actual values $4, 4, 8, 6, 9, 12, 11$: the prediction is greater at $x = 2, 4, 5, 7$, which is 4 points.
 K Dự đoán lớn hơn nghĩa là chấm nằm dưới đường.
 D Nhập bảng vào Desmos, vẽ $y = 1.5x + 2$ rồi đếm chấm nằm dưới đường.
 
@@ -69,11 +69,11 @@ V Dạng hai: đề đổi đơn vị của biến, rồi hỏi phương trình 
 E One year is twelve months. So m is twelve t. || Một năm là 12 tháng, nên m = 12t.
 ?sat 2 H
 Q The equation $h = 0.6m + 60$ models the height $h$, in centimeters, of a plant $m$ months after it was moved to a garden. Which equation models the height of the plant, in centimeters, $t$ years after it was moved?
-- $h = 0.05t + 60$ || Bạn chia cho 12. Một năm cây phải cao thêm nhiều hơn một tháng.
-- $h = 0.6t + 60$ || Chỉ đổi tên chữ cái, chưa đổi đơn vị.
+- $h = 0.05t + 60$ || Bạn chia cho 12. Một năm cây phải cao thêm nhiều hơn một tháng. || You divided by 12. In a year the tree must grow more than in a month.
+- $h = 0.6t + 60$ || Chỉ đổi tên chữ cái, chưa đổi đơn vị. || This changes the letter but not the units.
 + $h = 7.2t + 60$
-- $h = 7.2t + 720$ || Chiều cao lúc đầu vẫn là 60 cm, không nhân với 12.
-X $m = 12t$, nên $h = 0.6(12t) + 60 = 7.2t + 60$.
+- $h = 7.2t + 720$ || Chiều cao lúc đầu vẫn là 60 cm, không nhân với 12. || The starting height is still 60 centimeters. Do not multiply it by 12.
+X $m = 12t$, nên $h = 0.6(12t) + 60 = 7.2t + 60$. || $m = 12t$, so $h = 0.6(12t) + 60 = 7.2t + 60$.
 K Thử một năm: $m = 12$ cho $h = 67.2$. Chỉ một đáp án cho $67.2$ khi $t = 1$.
 
 M $h = 0.6(12t) + 60$
@@ -93,12 +93,12 @@ V Dạng cuối là exponential. Sáu giờ gấp bốn, vậy ba giờ gấp m�
 E Two equal steps multiply to four. So each step is two. || Hai bước bằng nhau nhân lại thành 4, nên mỗi bước là 2.
 ?sat 3 X
 Q The population of a bacteria culture grows exponentially. Every 6 hours, the population is multiplied by 4. By what percent does the population increase every 3 hours?
-- $50\%$ || Tăng 50% mỗi 3 giờ thì sau 6 giờ chỉ gấp $1.5^2 = 2.25$ lần.
+- $50\%$ || Tăng 50% mỗi 3 giờ thì sau 6 giờ chỉ gấp $1.5^2 = 2.25$ lần. || With 50% every 3 hours, after 6 hours the number is only $1.5^2 = 2.25$ times as large.
 + $100\%$
-- $150\%$ || Bạn lấy mức tăng 300% của 6 giờ rồi chia đôi. Tăng theo cấp số nhân thì không chia đôi được.
-- $200\%$ || Gấp 2 lần là bằng 200% của số cũ, tức là chỉ tăng thêm 100%.
-X Gọi $r$ là hệ số nhân mỗi 3 giờ: $r^2 = 4$, nên $r = 2$.
-X Gấp 2 lần nghĩa là tăng thêm đúng bằng số ban đầu: tăng $100\%$.
+- $150\%$ || Bạn lấy mức tăng 300% của 6 giờ rồi chia đôi. Tăng theo cấp số nhân thì không chia đôi được. || You cut the 300% increase in half. Exponential growth does not split that way.
+- $200\%$ || Gấp 2 lần là bằng 200% của số cũ, tức là chỉ tăng thêm 100%. || Twice as large is 200% of the old number, which is an increase of only 100%.
+X Gọi $r$ là hệ số nhân mỗi 3 giờ: $r^2 = 4$, nên $r = 2$. || Let $r$ be the multiplier for 3 hours: $r^2 = 4$, so $r = 2$.
+X Gấp 2 lần nghĩa là tăng thêm đúng bằng số ban đầu: tăng $100\%$. || Twice as large means the increase equals the starting number: $100\%$.
 K Hệ số nhân trước, rồi mới đổi sang phần trăm tăng.
 
 M $r \cdot r = 4 \;\Rightarrow\; r = 2$
@@ -109,6 +109,30 @@ E Doubling means an increase of one hundred percent. || Gấp đôi nghĩa là t
 > ch B g
 V Từ một trăm lên hai trăm là tăng thêm một trăm, nên là một trăm percent.
 C Gấp **hai** lần là tăng [[**100%**|một trăm phần trăm]]. Gấp **ba** lần là tăng [[**200%**|hai trăm phần trăm]].
+
+## What the model says at zero
+M $y = a + bx$
+V Dạng cuối là câu hỏi ý nghĩa, nhưng biến x không bắt đầu từ số không thật.
+E Read what x counts, and from when. || Đọc xem x đếm cái gì, và đếm từ lúc nào.
+V Nếu x là số năm sau hai nghìn mười, thì x bằng năm là năm hai nghìn mười lăm.
+?sat 4 X
+Q The equation $y = 2.5x + 31$ gives the line of best fit for the number of bird species $y$ seen in a park $x$ years after 2010, based on yearly counts from 2012 to 2020. Which is the best interpretation of the number 31 in this context?
+- In 2012, 31 species were seen in the park. || Năm 2012 ứng với $x = 2$, không phải $x = 0$, và mô hình cho 36. || The year 2012 is $x = 2$, where the model predicts 36.
+- The number of species increased by 31 each year. || Mức tăng mỗi năm là 2.5. || The yearly increase is 2.5.
++ The model estimates that 31 species could be seen in the park in 2010.
+- Exactly 31 species were seen in the park in 2010. || Không có lần đếm nào năm 2010, và đường best fit chỉ ước lượng. || There was no count in 2010, and a line of best fit only estimates.
+X 31 là giá trị khi $x = 0$, tức là năm 2010. || The number 31 is the value when $x = 0$, which is the year 2010.
+X Đó là ước lượng của mô hình, không phải số đếm thật. || It is an estimate from the model, not an actual count.
+K x bằng 0 là năm nào? Có ai đếm năm đó không?
+
+V Ba mươi mốt là y khi x bằng không. X bằng không là năm nào? Hai nghìn mười.
+> ch A B x
+E Now compare C and D. Only the strength is different. || So C với D: chỉ khác độ mạnh.
+> ch D y
+V Đáp án D nói exactly. Mà dữ liệu bắt đầu từ hai nghìn mười hai, đâu có ai đếm năm hai nghìn mười.
+> ch D x
+> ch C g
+V The model estimates. Chữ này đúng với mọi con số lấy ra từ line of best fit.
 
 ## Recap in English
 N **1.** Below the line: predicted is greater.

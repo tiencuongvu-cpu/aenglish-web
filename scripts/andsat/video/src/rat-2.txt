@@ -12,12 +12,12 @@ E Cubic units convert three times. || Đơn vị khối phải đổi ba lần.
 M $1 \text{ m}^3 = 100^3 \text{ cm}^3 = 1{,}000{,}000 \text{ cm}^3$
 ?sat 1 X
 Q A certain wood has a density of 0.6 gram per cubic centimeter. What is the mass, in kilograms, of a solid cube of this wood with an edge length of 0.5 meter? (1 kilogram = 1,000 grams)
-- $0.075$ || Bạn lấy $0.5^3 \times 0.6$ mà không đổi đơn vị nào.
-- $0.75$ || Bạn đổi mét khối bằng $100^2$ thay vì $100^3$.
+- $0.075$ || Bạn lấy $0.5^3 \times 0.6$ mà không đổi đơn vị nào. || You found $0.5^3 \times 0.6$ without converting any units.
+- $0.75$ || Bạn đổi mét khối bằng $100^2$ thay vì $100^3$. || You converted cubic meters with $100^2$ instead of $100^3$.
 + $75$
-- $75{,}000$ || Đây là số gam, chưa đổi ra kilôgam.
-X Cạnh $0.5$ m $= 50$ cm. Thể tích: $50^3 = 125{,}000$ cm³.
-X Khối lượng: $125{,}000 \times 0.6 = 75{,}000$ gam $= 75$ kg.
+- $75{,}000$ || Đây là số gam, chưa đổi ra kilôgam. || This is in grams, not kilograms.
+X Cạnh $0.5$ m $= 50$ cm. Thể tích: $50^3 = 125{,}000$ cm³. || The edge is $0.5$ meters, or $50$ centimeters. The volume is $50^3 = 125{,}000$ cubic centimeters.
+X Khối lượng: $125{,}000 \times 0.6 = 75{,}000$ gam $= 75$ kg. || The mass is $125{,}000 \times 0.6 = 75{,}000$ grams, or $75$ kilograms.
 K Đổi cạnh trước khi lập phương thì không bao giờ sai.
 
 V Cách an toàn nhất là đổi cạnh trước, rồi mới lập phương.
@@ -38,12 +38,12 @@ V Dạng hai có tới ba đại lượng. Nhân chéo hai cái là quên mất 
 E Find what one machine does in one hour. || Tìm xem một máy làm được bao nhiêu trong một giờ.
 ?sat 2 H
 Q Working at the same constant rate, 8 identical machines produce 240 parts in 5 hours. How many of these machines are needed to produce 540 parts in 6 hours?
-- $6$ || Đây là số sản phẩm một máy làm trong một giờ.
+- $6$ || Đây là số sản phẩm một máy làm trong một giờ. || This is the number of items one machine makes in an hour.
 + $15$
-- $18$ || Bạn chỉ so 540 với 240, quên rằng thời gian đổi từ 5 lên 6 giờ.
-- $90$ || Đây là số sản phẩm cần làm mỗi giờ, chưa phải số máy.
-X Một máy một giờ: $\dfrac{240}{8 \cdot 5} = 6$ sản phẩm.
-X Trong 6 giờ, một máy làm $36$. Cần $540 \div 36 = 15$ máy.
+- $18$ || Bạn chỉ so 540 với 240, quên rằng thời gian đổi từ 5 lên 6 giờ. || You compared only 540 with 240 and missed that the time changed from 5 to 6 hours.
+- $90$ || Đây là số sản phẩm cần làm mỗi giờ, chưa phải số máy. || This is the number of items needed per hour, not the number of machines.
+X Một máy một giờ: $\dfrac{240}{8 \cdot 5} = 6$ sản phẩm. || One machine in one hour makes $\dfrac{240}{8 \cdot 5} = 6$ items.
+X Trong 6 giờ, một máy làm $36$. Cần $540 \div 36 = 15$ máy. || In 6 hours, one machine makes $36$. So $540 \div 36 = 15$ machines are needed.
 K Đưa hết về một máy, một giờ.
 
 M $\dfrac{240}{8 \times 5} = 6$
@@ -62,12 +62,12 @@ V Dạng cuối: một tỉ lệ ban đầu, thêm vào một ít, ra tỉ lệ 
 E Write the real amounts as three k and five k. || Viết lượng thật là 3k và 5k.
 ?sat 3 X
 Q In a paint mixture, the ratio of liters of red paint to liters of blue paint is 3 to 5. After 12 liters of red paint are added to the mixture, the ratio of red paint to blue paint is 4 to 5. How many liters of paint were in the original mixture?
-- $36$ || Đây chỉ là lượng sơn đỏ ban đầu.
-- $60$ || Đây chỉ là lượng sơn xanh.
+- $36$ || Đây chỉ là lượng sơn đỏ ban đầu. || This is only the red paint at the start.
+- $60$ || Đây chỉ là lượng sơn xanh. || This is only the blue paint.
 + $96$
-- $108$ || Đây là tổng sau khi đã thêm 12 lít.
-X Gọi lượng đỏ là $3k$, xanh là $5k$: $\dfrac{3k + 12}{5k} = \dfrac{4}{5}$.
-X $15k + 60 = 20k$, nên $k = 12$. Tổng ban đầu: $8k = 96$.
+- $108$ || Đây là tổng sau khi đã thêm 12 lít. || This is the total after the 12 liters were added.
+X Gọi lượng đỏ là $3k$, xanh là $5k$: $\dfrac{3k + 12}{5k} = \dfrac{4}{5}$. || Let the red be $3k$ and the blue $5k$: $\dfrac{3k + 12}{5k} = \dfrac{4}{5}$.
+X $15k + 60 = 20k$, nên $k = 12$. Tổng ban đầu: $8k = 96$. || $15k + 60 = 20k$, so $k = 12$. The total at the start was $8k = 96$.
 K Sơn xanh không đổi, nên 1 phần đỏ tăng thêm chính là 12 lít.
 
 M $\dfrac{3k + 12}{5k} = \dfrac{4}{5}$
@@ -79,6 +79,34 @@ V Ban đầu có ba cộng năm là tám phần. Tám lần mười hai là chí
 > ch D x
 > ch C g
 C Đọc chữ **original** thật kỹ. Tổng lúc sau là [[**108**|một trăm linh tám]], và nó cũng có trong đáp án.
+
+## The average speed trap
+M speed $= \dfrac{\text{total distance}}{\text{total time}}$
+V Cái bẫy tỉ lệ nổi tiếng nhất là average speed. Đi một tốc độ, về một tốc độ khác.
+E Never average the two speeds. || Đừng bao giờ lấy trung bình hai tốc độ.
+V Lý do là bạn đi chậm lâu hơn, nên tốc độ chậm nặng ký hơn. Luôn quay về tổng quãng đường chia tổng thời gian.
+?sat 4 X
+Q A bus traveled from town $A$ to town $B$ at an average speed of 40 miles per hour and returned along the same road at an average speed of 60 miles per hour. What was the average speed of the bus, in miles per hour, for the whole trip?
+- $50$ || Bạn lấy trung bình hai tốc độ, trong khi thời gian đi và về khác nhau. || You averaged the two speeds, but the two parts took different amounts of time.
++ $48$
+- $52$ || Bạn tính như thể đoạn đi nhanh kéo dài lâu hơn: $0.4(40) + 0.6(60)$. || You weighted the faster part more: $0.4(40) + 0.6(60)$. The slower part takes longer.
+- $24$ || Đây là quãng đường một chiều chia cho tổng thời gian. || This is the one-way distance divided by the total time.
+X Chọn quãng đường một chiều dễ chia: 120 miles. || Choose an easy one-way distance: 120 miles.
+X Thời gian: $\dfrac{120}{40} + \dfrac{120}{60} = 3 + 2 = 5$ giờ. || Time: $\dfrac{120}{40} + \dfrac{120}{60} = 3 + 2 = 5$ hours.
+X Tốc độ trung bình: $\dfrac{240}{5} = 48$. || Average speed: $\dfrac{240}{5} = 48$.
+K Đề không cho quãng đường. Tự chọn một số chia hết cho 40 và 60.
+
+V Đề không cho quãng đường, thì mình tự chọn. Lấy một trăm hai mươi miles cho dễ chia.
+M $120 \div 40 = 3$
+M $120 \div 60 = 2$
+E Three hours out, two hours back. || Đi 3 giờ, về 2 giờ.
+M $240 \div 5 = 48$
+> ch A x
+> ch D x
+V Đáp án D là quên nhân đôi quãng đường. Đi rồi còn phải về.
+> ch C x
+> ch B g
+V Kiểm tra nhanh: đáp án phải gần tốc độ chậm hơn. Bốn mươi tám dưới năm mươi, hợp lý.
 
 ## Recap in English
 N **1.** Convert before you cube.

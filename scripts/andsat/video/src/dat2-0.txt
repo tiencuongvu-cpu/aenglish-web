@@ -1,0 +1,92 @@
+@id dat2-0
+@sk DAT2
+@sec M
+@lv 1000
+@t Đọc scatterplot và line of best fit
+@d Mỗi dấu chấm là gì, đường thẳng nói gì và dùng nó để dự đoán.
+
+## What is one dot?
+G x=0..8 y=0..100 h=340 sx=1 sy=20 lx=1 ly=20 alt=Biểu_đồ_phân_tán_số_giờ_học_và_điểm
+pt !a k | 1,38
+pt !b k | 2,52
+pt !c k | 3,55
+pt d r | 4,70 | (4, 70) | 8,18
+pt !e k | 5,72
+pt !f k | 6,88
+pt !g k | 7,90
+fn l b | 9*x+30
+
+N $x$: hours of study. $y$: test score
+V Scatterplot là biểu đồ phân tán. Mỗi dấu chấm là một người, hay một vật, với hai con số.
+> show d
+V Chấm đỏ này ở bốn và bảy mươi: một bạn học bốn giờ và được bảy mươi điểm.
+E One dot is one student. || Một chấm là một học sinh.
+V Nhìn chung, càng sang phải chấm càng cao. Người ta gọi là positive association, quan hệ thuận.
+? More hours of study go with higher scores. What kind of association is this?
+- Negative || Negative là một cái tăng thì cái kia giảm. || In a negative association, one goes up while the other goes down.
++ Positive || Đúng: cả hai cùng tăng. || Correct: both go up together.
+- No association || Các chấm đi lên rất rõ. || The dots clearly rise from left to right.
+
+> show l
+V Đường xanh là line of best fit, đường đi sát các chấm nhất.
+E The line does not touch every dot. It shows the trend. || Đường này không đi qua mọi chấm. Nó cho thấy xu hướng.
+
+## Use the line to predict
+M $y = 9x + 30$
+N[a] $9$: predicted points gained for each added hour
+N[b] $30$: predicted score for 0 hours
+V Đường thẳng này có slope là chín. Học thêm một giờ thì dự đoán được thêm chín điểm.
+> hl a g
+V Số ba mươi là điểm dự đoán khi không học giờ nào.
+> hl b y
+V Muốn dự đoán cho năm giờ thì thay năm vào x.
+M $9(5) + 30 = 75$
+R Put x into the line to predict y. || Thay x vào phương trình đường thẳng để dự đoán y.
+?sat 1 E
+Q For a group of trees, the line of best fit $y = 0.5x + 2$ models the relationship between the age $x$, in years, and the height $y$, in meters. Based on the line, what is the predicted height, in meters, of a tree that is 12 years old?
+- $6$ || Quên cộng 2. || You forgot to add 2.
+- $14.5$ || Bạn cộng 12, 2 và 0.5. Số 0.5 phải nhân với 12. || You added 12, 2, and 0.5. The 0.5 must be multiplied by 12.
++ $8$
+- $20$ || Bạn cho $y = 12$ rồi tìm $x$. 12 là tuổi, tức là $x$. || You set $y = 12$ and solved for $x$. But 12 is the age, $x$.
+X $x = 12$: $y = 0.5(12) + 2 = 6 + 2 = 8$. || Substitute $x = 12$: $y = 0.5(12) + 2 = 6 + 2 = 8$.
+K 12 là tuổi hay chiều cao?
+
+V Mười hai là tuổi, mà tuổi là x.
+M $0.5(12) + 2 = 8$
+> ch D x
+V D thay mười hai vào y, tức là nhầm tuổi với chiều cao.
+> ch A B x
+> ch C g
+E Eight meters is the predicted height. || Chiều cao dự đoán là 8 mét.
+
+## What does the slope mean?
+V Câu kiểu này rất hay ra: slope nghĩa là gì trong câu chuyện?
+N **For each** increase of 1 in $x$, $y$ increases by the slope, **on average**.
+V Cứ học khuôn này: x tăng một thì y tăng chừng ấy, tính trung bình.
+?sat 2 M
+Q The line of best fit $y = -3x + 84$ models the relationship between the number of hot days $x$ in a month and the number of visitors $y$, in hundreds, to a garden that month. What is the best interpretation of the slope of the line?
++ For each additional hot day, the predicted number of visitors decreases by 300.
+- For each additional hot day, the predicted number of visitors decreases by 3. || $y$ tính bằng trăm, nên 3 là 300 người. || $y$ is in hundreds, so 3 means 300 visitors.
+- For each additional hot day, the predicted number of visitors increases by 300. || Dấu trừ nghĩa là giảm. || The slope is negative, so the number goes down.
+- In a month with no hot days, the predicted number of visitors is 8,400. || Câu này đúng, nhưng là ý nghĩa của tung độ gốc 84. || This is true, but it describes the y-intercept, 84, not the slope.
+X Độ dốc $-3$: $x$ tăng 1 thì $y$ giảm 3. || The slope is $-3$: when $x$ goes up by 1, $y$ goes down by 3.
+X $y$ tính bằng trăm người, nên 3 là 300 người. || $y$ is measured in hundreds, so 3 means 300 visitors.
+K Đọc kỹ đơn vị của y.
+
+V Vì slope là âm ba nên con số này giảm. Vậy mình loại đáp án C.
+> ch C x
+V Nhưng giảm ba gì? Trong đề có một cụm nhỏ: in hundreds, tính bằng trăm.
+E Three hundreds is three hundred visitors. || 3 trăm là 300 người.
+> ch B x
+> ch D x
+V Đáp án D nói đúng sự thật, nhưng đó là con số tám mươi bốn. Còn đề thì hỏi slope.
+> ch A g
+
+## Recap in English
+N **1.** One dot is one person or thing.
+E One. One dot is one person or one thing. || Một chấm là một người hoặc một vật.
+N **2.** Put $x$ into the line to predict $y$.
+E Two. Put x into the line to predict y. || Thay x để dự đoán y.
+N **3.** Slope: the change in $y$ for each 1 in $x$.
+E Three. The slope is the change in y for each one in x. || Độ dốc là thay đổi của y khi x tăng 1.
+V Và luôn đọc tên hai trục với đơn vị trước khi làm bất cứ điều gì khác.

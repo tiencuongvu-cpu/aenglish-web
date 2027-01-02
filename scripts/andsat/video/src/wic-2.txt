@@ -14,11 +14,11 @@ V Mỗi câu sau đây có hai clue. Bạn gạch cả hai trước khi nhìn đ
 ?sat 1 H
 P {a:Though the two striped desert foxes are often mistaken for each other,} their resemblance is ______ {b:genetic tests place them in branches of the family that separated ten million years ago, and each developed its stripes on its own.}
 Q Which choice completes the text with the most logical and precise word or phrase?
-- negligible: || Trái với manh mối 1: hai loài hay bị nhầm, nên giống nhau rất nhiều.
+- negligible: || Trái với manh mối 1: hai loài hay bị nhầm, nên giống nhau rất nhiều. || This goes against clue 1: the two species are often confused, so they look very much alike.
 + superficial:
-- inherited: || Trái với manh mối 2: mỗi loài tự có sọc riêng, không thừa hưởng chung.
-- deliberate: || Loài vật không cố ý trông giống nhau, và đoạn văn không nói gì tới ý định.
-X Nhìn rất giống (manh mối 1) nhưng không cùng nguồn gốc (manh mối 2): giống ở bề ngoài, tức là superficial.
+- inherited: || Trái với manh mối 2: mỗi loài tự có sọc riêng, không thừa hưởng chung. || This goes against clue 2: each species developed its stripes on its own.
+- deliberate: || Loài vật không cố ý trông giống nhau, và đoạn văn không nói gì tới ý định. || Animals do not choose to look alike, and the text says nothing about intention.
+X Nhìn rất giống (manh mối 1) nhưng không cùng nguồn gốc (manh mối 2): giống ở bề ngoài, tức là superficial. || They look alike (clue 1) but the likeness has no shared origin (clue 2), so it is only on the surface: superficial.
 K Đọc hết phần sau dấu hai chấm rồi mới điền.
 
 > hl a y
@@ -44,11 +44,11 @@ E Reticent means unwilling to say much. || Reticent nghĩa là không muốn nó
 ?sat 2 X
 P For a book of nine hundred pages, Senator Ilse Brandt's memoir is strangely ______ about the failed Baltic treaty. {a:It mentions the negotiations once, in a footnote,} {b:although her letters show that she led them for two years and knew every detail.}
 Q Which choice completes the text with the most logical and precise word or phrase?
-- candid || Ngược chiều: candid là nói thẳng, nói hết.
-- ambivalent || Không có dấu hiệu nào cho thấy bà vừa ủng hộ vừa phản đối. Manh mối nói về việc nói ít.
-- mistaken || Đoạn văn không nói bà viết sai, chỉ nói bà viết rất ít.
+- candid || Ngược chiều: candid là nói thẳng, nói hết. || The opposite: a candid person says everything openly.
+- ambivalent || Không có dấu hiệu nào cho thấy bà vừa ủng hộ vừa phản đối. Manh mối nói về việc nói ít. || Nothing shows that she had mixed feelings. The clue is about saying little.
+- mistaken || Đoạn văn không nói bà viết sai, chỉ nói bà viết rất ít. || The text does not say she was wrong, only that she wrote very little.
 + reticent
-X Chín trăm trang mà chỉ một chú thích, dù biết rõ mọi chi tiết: biết mà không nói, tức là reticent.
+X Chín trăm trang mà chỉ một chú thích, dù biết rõ mọi chi tiết: biết mà không nói, tức là reticent. || One footnote in nine hundred pages, although she knew every detail: she knew and did not say. That is reticent.
 K Hỏi: đoạn văn cho bằng chứng về việc nói ít, nói sai, hay phân vân?
 
 > hl a y
@@ -70,10 +70,10 @@ N did **not** abandon ... **but** she did ______ it
 P In the later editions of her history, Ama Osei {a:did not abandon her claim that the canal caused the town's growth,} but she did ______ it, {b:adding that the canal mattered only in the decades when the river was too low for ships.}
 Q Which choice completes the text with the most logical and precise word or phrase?
 + qualify
-- retract || Retract là rút lại, trái với "did not abandon".
-- reiterate || Reiterate là nhắc lại y nguyên, nhưng bà đã thêm một giới hạn.
-- substantiate || Substantiate là đưa thêm bằng chứng. Ở đây bà thu hẹp luận điểm, không chứng minh thêm.
-X Bà giữ luận điểm nhưng thêm điều kiện "chỉ trong những thập niên". Qualify nghĩa là giới hạn một phát biểu.
+- retract || Retract là rút lại, trái với "did not abandon". || To retract is to take back, which goes against "did not abandon."
+- reiterate || Reiterate là nhắc lại y nguyên, nhưng bà đã thêm một giới hạn. || To reiterate is to say the same thing again, but she added a limit.
+- substantiate || Substantiate là đưa thêm bằng chứng. Ở đây bà thu hẹp luận điểm, không chứng minh thêm. || To substantiate is to add proof. Here she narrows the claim instead.
+X Bà giữ luận điểm nhưng thêm điều kiện "chỉ trong những thập niên". Qualify nghĩa là giới hạn một phát biểu. || She keeps the claim but adds a condition about when it holds. To qualify a statement is to limit it.
 K Chữ only cho biết luận điểm bị thu hẹp lại.
 
 > hl a y
@@ -85,6 +85,32 @@ E Only in some decades. The claim is smaller now. || Chỉ trong vài thập ni�
 V Giữ lại, nhưng thêm condition cho nó. Trong academic English, đó là qualify.
 > ch A g
 R To qualify a claim is to limit it. || Qualify một luận điểm là giới hạn nó.
+
+## Between two extremes
+V Kiểu thứ tư là kiểu làm nhiều bạn mất điểm nhất ở mức trên một nghìn năm trăm: đáp án nằm giữa hai cực.
+L clue 1 → not that **low**
+L clue 2 → not that **high**
+E One clue rules out the low end. The other rules out the high end. || Một manh mối chặn đầu dưới, một manh mối chặn đầu trên.
+V Bạn phải giữ cả hai clue cùng lúc. Chỉ nhớ một clue thôi là chọn nhầm một trong hai cực.
+?sat 4 X
+P {a:Far from dismissing} the folk remedies recorded in old village diaries, pharmacologist Teo Almeida treated them as ______: {b:each one, he argued, deserved a careful test before anyone could say whether it worked.}
+- superstitions || Đây là cực dưới. "Far from dismissing" đã loại nó. || This is the low end, and "Far from dismissing" rules it out.
+- certainties || Đây là cực trên. Nếu chắc chắn rồi thì đâu cần thử nghiệm. || This is the high end. A certainty would need no test.
+- curiosities || Curiosity là món lạ để ngắm. Không ai nói món lạ thì đáng được thử nghiệm cẩn thận. || A curiosity is something odd to look at, not something that calls for a careful test.
++ hypotheses
+X Ông không coi thường chúng (clue 1), cũng chưa tin chúng (clue 2): mỗi bài thuốc là một điều cần kiểm chứng, tức là hypothesis. || He neither dismisses them (clue 1) nor accepts them yet (clue 2). Each remedy is something to test, which is a hypothesis.
+K Một thứ vừa không bị coi thường, vừa chưa được tin. Gọi là gì?
+
+> hl a r
+V Far from dismissing nghĩa là hoàn toàn không coi thường. Đầu dưới bị chặn.
+> ch A x
+> hl b g
+V Nhưng phải test rồi mới biết có hiệu quả không. Đầu trên cũng bị chặn.
+> ch B x
+V Curiosities là đáp án á quân. Nó không chê, cũng không tin, nhưng nó chỉ là thứ lạ mắt. Chữ test không ăn khớp với nó.
+> ch C x
+> ch D g
+E Something you take seriously, but have not proved. That is a hypothesis. || Thứ được xem trọng nhưng chưa chứng minh: một giả thuyết.
 
 ## Recap in English
 N **1.** Underline two clues.

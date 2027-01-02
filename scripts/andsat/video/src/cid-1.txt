@@ -1,7 +1,7 @@
 @id cid-1
 @sk CID
 @sec R
-@lv 1600
+@lv 1400
 @t Central Ideas: bao đủ cả đoạn, không rộng hơn
 @d Tìm câu mà mọi câu khác phục vụ, và nhận ra bốn kiểu bẫy của ý chính.
 
@@ -9,10 +9,10 @@
 P {a:Octopus ink is often described as a smokescreen.} {b:But some species release small, thick blobs that hold their shape in the water.} {c:Predators attack the blobs while the octopus slips away.} {d:In these cases, the ink works less as a curtain than as a decoy.}
 V Trong mỗi text có một sentence là boss. Mấy câu khác đều làm việc cho nó.
 E Which sentence do all the others serve? || Câu nào được mọi câu khác phục vụ?
-? Câu nào là câu "ông chủ" của đoạn này?
-- Câu 1 || Câu 1 là quan niệm quen thuộc, được nêu ra để rồi điều chỉnh.
-- Câu 3 || Câu 3 là một chi tiết, làm bằng chứng cho kết luận.
-+ Câu 4 || Đúng: các câu trước đều dẫn tới kết luận này.
+? Which sentence do all the others serve?
+- Sentence 1 || Câu 1 là quan niệm quen thuộc, được nêu ra để rồi điều chỉnh. || Sentence 1 states a familiar belief that the text goes on to adjust.
+- Sentence 3 || Câu 3 là một chi tiết, làm bằng chứng cho kết luận. || Sentence 3 is a detail used as evidence.
++ Sentence 4 || Đúng: các câu trước đều dẫn tới kết luận này. || Correct: the earlier sentences all lead to this conclusion.
 
 > hl d g
 E Less a curtain than a decoy. || Giống mồi nhử hơn là tấm màn che.
@@ -32,11 +32,11 @@ C Đáp án có **nhiều từ copy y chang trong text** thì phải nghi ngờ 
 ?sat 1 H
 P {a:The Inca kept records on knotted cords called quipus, and most scholars have treated the knots as numbers.} {b:In the village of Collata, however, residents preserve cords that their ancestors described as letters about a war.} {c:Those cords use fourteen colors and fibers from six animals, far more variety than counting would require.} {d:While no one can yet read them, the cords give scholars good reason to ask whether some quipus recorded more than quantities.}
 Q Which choice best states the main idea of the text?
-- Scholars have learned to read the letters preserved on quipus in Collata. || Trái với bài: no one can yet read them.
+- Scholars have learned to read the letters preserved on quipus in Collata. || Trái với bài: no one can yet read them. || This contradicts the text: no one can yet read them.
 + Features of certain quipus suggest that not all quipus were purely numerical records.
-- Quipus used fourteen colors and fibers from six animals to record quantities. || Chép từ trong bài nhưng sai ý: sự đa dạng này vượt quá nhu cầu đếm.
-- The Inca relied mainly on written letters to communicate about wars. || Quá rộng: bài chỉ nói về một số sợi dây ở một ngôi làng.
-X Câu cuối là câu chủ: những sợi dây ở Collata cho lý do để hỏi liệu một số quipu có ghi nhiều hơn con số. Đáp án B diễn đạt lại đúng mức độ dè dặt đó.
+- Quipus used fourteen colors and fibers from six animals to record quantities. || Chép từ trong bài nhưng sai ý: sự đa dạng này vượt quá nhu cầu đếm. || It copies words from the text but twists the idea. Such variety is more than counting would need.
+- The Inca relied mainly on written letters to communicate about wars. || Quá rộng: bài chỉ nói về một số sợi dây ở một ngôi làng. || Too broad: the text is about a few cords in one village.
+X Câu cuối là câu chủ: những sợi dây ở Collata cho lý do để hỏi liệu một số quipu có ghi nhiều hơn con số. Đáp án B diễn đạt lại đúng mức độ dè dặt đó. || The last sentence is the main one: the Collata cords give reason to ask whether some quipus recorded more than numbers. Choice B keeps the same careful tone.
 K Câu chủ có chữ some và ask whether. Đáp án đúng cũng phải dè dặt như vậy.
 
 > hl d g
@@ -59,11 +59,11 @@ E According to the text means put your finger on the line. || According to the t
 ?sat 2 X
 P {a:In 1889 the engineer Mira Holloway proposed heating the town's library with water from a hot spring two miles away.} {b:The council admired the plan but doubted that the water would stay warm over such a distance.} {c:Holloway did not argue; she buried a hundred yards of pipe packed in sawdust and invited the council to feel the water at both ends.} {d:The library was warm by the following winter.}
 Q According to the text, why did Holloway bury a hundred yards of pipe?
-- To begin supplying the library with heated water || Đoạn ống này là để trình diễn; thư viện được sưởi vào mùa đông sau đó.
-- To find out whether sawdust would keep water warm || Đáp án á quân. Nhưng cô mời hội đồng tới sờ nước, nghĩa là để thuyết phục họ, không phải để tự tìm hiểu.
-- To show that the spring produced enough water for the town || Hội đồng nghi ngờ về nhiệt độ, không phải lượng nước.
+- To begin supplying the library with heated water || Đoạn ống này là để trình diễn; thư viện được sưởi vào mùa đông sau đó. || This length of pipe was a demonstration. The library was heated the following winter.
+- To find out whether sawdust would keep water warm || Đáp án á quân. Nhưng cô mời hội đồng tới sờ nước, nghĩa là để thuyết phục họ, không phải để tự tìm hiểu. || The second-best choice. But she invited the council to feel the water, so she wanted to convince them, not to find out for herself.
+- To show that the spring produced enough water for the town || Hội đồng nghi ngờ về nhiệt độ, không phải lượng nước. || The council doubted the heat of the water, not the amount.
 + To address the council's concern about heat being lost over distance
-X Hội đồng nghi ngờ nước không giữ được ấm. Holloway không tranh luận mà cho họ sờ nước ở hai đầu ống: hành động này trả lời đúng mối nghi đó.
+X Hội đồng nghi ngờ nước không giữ được ấm. Holloway không tranh luận mà cho họ sờ nước ở hai đầu ống: hành động này trả lời đúng mối nghi đó. || The council doubted that the water would stay warm. Holloway did not argue. She let them feel the water at both ends of the pipe, which answers that exact doubt.
 K Câu trả lời cho why thường nằm ở câu ngay trước hành động.
 
 > hl c y

@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { redirect } from "next/navigation";
 import { AdsatTeach } from "@/components/andsat/AuthForms";
+import Go from "@/components/andsat/Go";
 import AuthShell from "@/components/andsat/AuthShell";
 import { adsatHome } from "@/lib/andsat/site";
 import { getSessionProfile } from "@/lib/auth";
@@ -9,7 +9,7 @@ export const metadata = { title: { absolute: "Đăng ký dạy · ADSAT" }, robo
 
 export default async function TeachPage() {
   const { profile } = await getSessionProfile();
-  if (profile) redirect(adsatHome(profile));
+  if (profile) return <Go to={adsatHome(profile)} />;
   return (
     <AuthShell title="Đăng ký dạy ở ADSAT" lead="Quản trị xem hồ sơ rồi báo qua email. Được duyệt là thầy cô mở lớp và giao bài ngay.">
       <AdsatTeach />

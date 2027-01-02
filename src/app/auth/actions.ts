@@ -14,8 +14,8 @@ import { mailReady, notifyNewStudent, notifyNewTeacher, SITE } from "@/lib/mail"
 import { allow, allowForm, HOUR, MINUTE, visitorIp } from "@/lib/ops/rate-limit";
 import { checkCv, hasCv, saveCv } from "@/lib/teacher-cv";
 
-/** `go`: the browser opens this page itself (ADSAT's forms). A redirect from the action sometimes left the button on
- *  "Đang đăng nhập…" for good: the answer came back, but the router never showed the dashboard. */
+/** `go`: the browser opens this page itself (ADSAT's forms). A redirect from the action sometimes left an empty
+ *  screen or a button on "Đang đăng nhập…" for good (see components/andsat/Go.tsx). */
 export type AuthState = { error?: string; ok?: string; go?: string } | undefined;
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
 

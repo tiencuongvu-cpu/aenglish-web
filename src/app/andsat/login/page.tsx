@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { redirect } from "next/navigation";
 import { AdsatLogin } from "@/components/andsat/AuthForms";
+import Go from "@/components/andsat/Go";
 import AuthShell from "@/components/andsat/AuthShell";
 import { adsatHome } from "@/lib/andsat/site";
 import { getSessionProfile } from "@/lib/auth";
@@ -11,7 +11,7 @@ export const metadata = { title: { absolute: "Đăng nhập · ADSAT" }, robots:
 export default async function AdsatLoginPage({ searchParams }: { searchParams: Promise<{ error?: string }> }) {
   const { error } = await searchParams;
   const { profile } = await getSessionProfile();
-  if (profile) redirect(adsatHome(profile));
+  if (profile) return <Go to={adsatHome(profile)} />;
   return (
     <AuthShell title="Đăng nhập ADSAT" lead="Tiến độ, sổ lỗi và bài thầy cô giao theo bạn trên mọi máy.">
       {error === "link" && <p className="mb-4 rounded-xl bg-rose-100 px-3 py-2 text-sm font-semibold text-rose-500">Link xác nhận đã hết hạn hoặc đã dùng rồi. Nếu chưa đăng nhập được, hãy đăng ký lại bằng chính email đó để nhận link mới.</p>}

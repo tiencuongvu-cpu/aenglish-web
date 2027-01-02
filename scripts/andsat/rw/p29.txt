@@ -1,0 +1,80 @@
+#TSP M
+P The sea cucumber looks like something that the tide has left behind. It is soft, slow, and nearly blind, and it cannot swim away from a hungry crab. **It has, however, a way of surviving that few animals would dare to copy.** When it is seized, it throws out part of its own intestines. These are sticky, and while the crab is busy with them, the sea cucumber creeps away. It does not die of its wound. Within a few weeks the lost organs have grown again, and the animal goes back to swallowing sand, as it did before. Zoologists would like to know how the new organs come to have the same shape as the old ones, since nothing is left inside to serve as a pattern.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It introduces a defense that the sentences after it describe.
+- It sums up the weaknesses that are listed in the sentence before it. || Câu in đậm có "however", tức là quay sang hướng ngược lại.
+- It raises a question that zoologists have been unable to answer. || Câu hỏi chưa có lời đáp nằm ở cuối đoạn: nội tạng mới làm sao có đúng hình cũ.
+- It gives a reason that crabs seldom attack the animal. || Đoạn không hề nói cua ít tấn công. Ngược lại, câu sau tả đúng lúc con vật "is seized".
+E "However, a way of surviving" mở ra, các câu sau tả cụ thể: đó là câu giới thiệu cách tự vệ.
+#TSP M
+P In 1829, a London doctor named Nathaniel Ward put the chrysalis of a moth and some damp earth into a bottle, closed it, and waited for the moth. What caught his eye instead was a small fern. He had tried for years to grow ferns in his garden, and the smoke of the city had killed them all. This one, shut up in its bottle, was doing very well. Ward had larger cases built of wood and glass, and in 1833 he sent two of them, full of plants, on a ship to Australia. The plants arrived alive after months at sea. Before long, such cases were carrying tea from China to India and rubber trees across the world, and whole industries had moved with them.
+Q Which choice best describes the overall structure of the text?
++ It tells how a chance observation led to an invention and then shows how much the invention changed.
+- It describes an experiment that failed and then explains why others who repeated it were more successful. || Ward có thất bại với ferns trong vườn, nhưng đoạn không kể ai khác lặp lại thí nghiệm của ông.
+- It presents a problem faced by sailors and then compares several ways in which doctors tried to solve it. || Thủy thủ chỉ là bên chở hàng. Đoạn cũng chỉ có một giải pháp, không so sánh nhiều cách.
+- It introduces a scientist and then argues that he has been given too much credit for a discovery. || Không có chỗ nào chê hay bớt công của Ward.
+E Tình cờ thấy cây fern trong chai, làm ra hộp kính, rồi hộp kính đưa cả ngành trồng trọt đi khắp nơi.
+#TSP H
+P The following text is adapted from Anthony Trollope's 1855 novel The Warden. Mr. Harding is in charge of the music at Barchester Cathedral. Mr. Harding's warmest admirers cannot say that he was ever an industrious man; the circumstances of his life have not called on him to be so; and yet he can hardly be called an idler. Since his appointment, he has published, with all possible additions of vellum, typography, and gilding, a collection of our ancient church music. He has greatly improved the choir of Barchester, which, under his dominion, now rivals that of any cathedral in England. He has taken something more than his fair share in the cathedral services, and has played the violoncello daily to such audiences as he could collect, or to no audience at all.
+Q Which choice best states the main purpose of the text?
++ To defend a man against a charge of idleness without making great claims for him
+- To praise a man for the hard work by which he rose to an important position || Câu đầu nói ngay rằng ông chưa bao giờ "an industrious man".
+- To criticize a man for neglecting the duties of his position in order to play music || Ông làm "something more than his fair share" trong các buổi lễ, tức là không bỏ bê việc.
+- To explain how a man's love of old music led him to work in a cathedral || Đoạn liệt kê việc ông làm "Since his appointment", tức là sau khi đã nhận chức, không giải thích vì sao ông vào làm.
+E Không chăm chỉ lắm, nhưng cũng không phải kẻ lười: một lời bênh vực có chừng mực.
+#TSP H
+P Honeybees that have found a good patch of flowers return to the hive and dance, and the dance tells other bees which way to fly and how far. Few discoveries about animals have been more admired. In recent years, however, researchers have followed the bees that watch a dance and have found that most of them ignore it and go back to flowers that they already know. **This does not mean that the dance is an ornament.** In a season when flowers are plentiful, a bee loses little by trusting her own memory. In a hungry month, when the old places have failed, a colony whose dances have been scrambled by an experimenter brings home noticeably less food. A map is seldom consulted by someone who is walking to work, and it is not for that reason useless.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It rules out a conclusion that the finding just reported might invite.
+- It states the conclusion that the researchers drew from following the bees. || Các nhà nghiên cứu chỉ được báo là "have found that most of them ignore it".
+- It concedes that an admired discovery has turned out to be mistaken. || Ngược chiều. Câu này giữ lại giá trị của dance, và phần sau cho thấy nó vẫn cần trong "a hungry month".
+- It introduces evidence that casts doubt on the finding just reported. || Tác giả không nghi ngờ rằng đa số ong bỏ qua điệu múa.
+E Đa số ong bỏ qua điệu múa là thật; kết luận "vậy nó vô ích" thì bị câu in đậm gạt đi.
+#TSP H
+P The following text is from E. M. Forster's 1908 novel A Room with a View. Lucy is staying at a small hotel in Italy. A very wet afternoon at the Bertolini permitted her to do the thing she really liked, and after lunch she opened the little draped piano. A few people lingered round and praised her playing, but finding that she made no reply, dispersed to their rooms to write up their diaries or to sleep. **She took no notice of Mr. Emerson looking for his son, nor of Miss Bartlett looking for Miss Lavish, nor of Miss Lavish looking for her cigarette-case.** Like every true performer, she was intoxicated by the mere feel of the notes: they were fingers caressing her own; and by touch, not by sound alone, did she come to her desire.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It sets the small concerns of other people against Lucy's absorption in her playing.
+- It shows that Lucy is annoyed by the interruptions of the people who surround her. || Muốn bực mình thì phải để ý. Câu này nói cô "took no notice", tức là không hề bận tâm tới họ.
+- It hints that Lucy is about to be drawn into the search for a missing person. || Ba cuộc tìm kiếm chỉ là chuyện vặt (con trai, bạn, hộp thuốc lá).
+- It explains why the people who had praised Lucy's playing decided to go to their rooms. || Lý do họ bỏ đi đã nằm ở câu trước: "finding that she made no reply".
+E Mọi người loay hoay tìm đồ, còn Lucy chìm hẳn vào cây đàn: câu in đậm tạo tương phản đó.
+#TSP H
+P Surveys that ask people how satisfied they are with their lives have been criticized on the ground that the answers depend on trifles. In one well-known study, people who had just found a small coin on a copying machine reported being happier with their whole lives than people who had not. The critics conclude that such surveys measure nothing. Yet a bathroom scale that is sometimes a pound too high and sometimes a pound too low is good enough to tell us that a horse is heavier than a dog. Coins, sunshine, and a good breakfast push the answers up and down at random, and among ten thousand people the pushes cancel out. What is left, when one country or one decade is compared with another, is unlikely to be the work of coins.
+Q Which choice best states the main purpose of the text?
++ To argue that a flaw in a method does not ruin it for every use
+- To show that small events have a lasting effect on people's happiness || Tác giả coi chuyện đồng xu là nhiễu, lên xuống "at random".
+- To recommend that surveys about happiness be replaced by a more exact instrument || Cái cân sai một pound vẫn "good enough".
+- To describe an experiment that proved surveys about happiness to be worthless || Đó là kết luận của "the critics". Chữ "Yet" ngay sau đó cho thấy tác giả không đồng ý.
+E Khảo sát có sai số thật, nhưng vẫn dùng được khi so sánh nhóm lớn.
+#TSP H
+P Every American schoolchild has met the Paul Revere of Henry Wadsworth Longfellow's poem, who gallops alone through the night of April 18, 1775, and reaches Concord at two in the morning. The real Revere never got there. He was one of several riders who carried the warning, and a British patrol stopped him on the road; it was a young doctor named Samuel Prescott who reached Concord. Longfellow probably knew this, since Revere's own account had been in print for decades. But he was writing in 1860, with the country on the edge of civil war, and he wanted to remind his readers that one ordinary person could rouse a nation. A crowd of riders would have been more accurate. It would also have been a good deal less useful to him.
+Q Which choice best describes the overall structure of the text?
++ It corrects a famous version of an event and then explains why that version took the form it did.
+- It compares two accounts of an event and then leaves the reader to decide which one is more accurate. || Tác giả không để ngỏ: "The real Revere never got there".
+- It describes a famous event and then argues that its importance to the nation has been exaggerated. || Chuyện bị sửa là ai cưỡi ngựa tới Concord, không phải tầm quan trọng của đêm đó.
+- It points out the errors in a famous poem and then shows how later writers tried to correct them. || Nửa đầu nghe được, nhưng không có "later writers" nào.
+E Nửa đầu sửa lại sự thật về Revere, nửa sau nói vì sao Longfellow chọn kể như thế.
+#TSP X
+P The following text is adapted from Edith Wharton's 1917 novel Summer. Charity lives in the village of North Dormer. She was once taken to see the town of Nettleton. In the course of that incredible day Charity Royall had, for the first and only time, looked into shops with plate-glass fronts, tasted cocoanut pie, and sat in a theatre. This initiation had shown her that North Dormer was a small place, and developed in her a thirst for information that her position as custodian of the village library had previously failed to excite. For a month or two she dipped feverishly and disconnectedly into the dusty volumes of the Hatchard Memorial Library; then the impression of Nettleton began to fade, and she found it easier to take North Dormer as the norm of the universe than to go on reading.
+Q Which choice best states the main purpose of the text?
++ To trace how a glimpse of a larger world stirs a young woman and then loses its hold on her
+- To show how a visit to a town turns a young woman who had been indifferent to books into a reader || Đúng được "a month or two". Câu cuối cho thấy cô bỏ cuộc: dễ hơn là không "go on reading".
+- To suggest that a young woman comes to value her village more after she has seen a larger town || Cô coi North Dormer là "the norm of the universe" vì như thế dễ hơn, không phải vì yêu quý nó.
+- To contrast the pleasures of a town with the dullness of a young woman's work in a village library || Tủ kính và bánh dừa chỉ ở câu đầu. Từ đó trở đi đoạn theo dõi sự thay đổi trong Charity, không so hai nơi.
+E Chuyến đi khơi dậy lòng ham hiểu biết, rồi ấn tượng phai và cô trở lại như cũ.
+#TSP X
+P It is tempting to describe evolution as an engineer. The comparison flatters it. An engineer who finds that a design is poor can put it aside and begin again on a clean sheet, whereas evolution can only alter what is already there, and no alteration may kill its owner. **The nerve that runs from a giraffe's brain to its throat, a distance of some inches, goes down the whole length of the neck, around a vessel near the heart, and back up again.** In the giraffe's fishlike ancestors, which had no neck to speak of, this was the direct road. As necks grew longer, the nerve grew with them, a little at a time, since at no point could it be unhooked and sent round the other way. No engineer would have drawn it. It works, which is all that was ever asked of it.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It offers a case that bears out a contrast drawn in the sentence before it.
+- It offers a case in which a tempting comparison turns out to be accurate. || Phép so sánh "tempting" là tiến hóa giống kỹ sư.
+- It describes a defect that evolution is gradually removing from a species. || Dây thần kinh dài dần theo cổ chứ không ngắn lại.
+- It supplies the evidence from which a species' ancestry was first worked out. || Tổ tiên giống cá được dùng để giải thích dây thần kinh, không phải được suy ra từ nó.
+E Đường vòng của dây thần kinh minh họa rằng tiến hóa chỉ sửa cái có sẵn, không vẽ lại như kỹ sư.
+#TSP X
+P Restorers of old paintings used to fill a damaged area so skillfully that nobody could find it. Many now do something that looks, to a visitor who steps close, like a failure of nerve: they fill the gap with fine parallel strokes of color, which melt into the picture at a distance of two meters and declare themselves at a distance of twenty centimeters. The old method gave the visitor a whole picture and kept quiet about how much of it was old. To leave the gap bare would be honest, but a white patch in the middle of a face is all that anyone will look at, so that it misrepresents the painting in its own way. The strokes are sometimes called a compromise. It would be truer to say that they tell two truths and let the visitor choose the distance at which to hear each one.
+Q Which choice best states the main purpose of the text?
++ To explain how one technique meets two demands that other methods sacrifice to each other
+- To defend a technique that hides damage more completely than older methods were ever able to || Nét vẽ "declare themselves" khi nhìn gần, tức là cố ý để lộ.
+- To concede that a technique is a compromise, though one that few visitors ever notice || Tác giả bác chữ "compromise": "It would be truer to say that they tell two truths".
+- To describe how restorers came to prefer gaps left bare to gaps filled with color || Để trống bị chê vì mảng trắng chiếm hết ánh nhìn.
+E Cách cũ giấu, cách để trống làm lệch; nét song song vừa cho thấy tranh trọn vẹn vừa thành thật.

@@ -1,0 +1,240 @@
+#WIC H
+P The physicist Wolfgang Pauli said of a certain colleague's theory that it was not even wrong. Students repeat the remark as if it were merely rude, and it was rude. But it was also exact. A wrong theory has said something definite, and the world has answered no. We know more than we did before. A theory so vague that no result could ever count against it has taken no such risk, and it leaves us where we were. To call an idea wrong may thus be a kind of ______.
++ compliment
+- insult || Đây là cách học trò hiểu; cả đoạn lật lại: nói "sai" nghĩa là ý tưởng ấy dám nói điều rõ ràng.
+- guess || Đoạn nói thế giới "has answered no", tức là đã kiểm tra chứ không đoán.
+- joke || Lời nhận xét được gọi là "exact", chính xác, nên không phải chuyện đùa.
+E Lý thuyết SAI còn cho ta biết thêm; lý thuyết mơ hồ thì không → được gọi là sai hóa ra là một lời KHEN (compliment).
+#WIC H
+P For years, our choir sang a hymn that had been copied from an old book, and there was one chord in it that made everybody wince. We took it for a mark of the composer's daring. Visitors were told to listen for it. Then a student compared our copy with the original, and it turned out that somebody had written a single note on the wrong line. We now sing the hymn as it was written. It is correct, and a little dull, and I notice that the older members still ______ just before the place where the chord used to be.
++ brace themselves
+- applaud politely || Đây là lúc đang hát, và không có gì để vỗ tay ngay trước một chỗ đã hết chói.
+- lose their place || Họ thuộc bài tới mức còn nhớ chỗ hợp âm cũ, nên không thể lạc.
+- sing more loudly || Đoạn nói họ nhăn mặt vì hợp âm ấy; không có gì gợi ý họ hát to lên.
+E Hợp âm từng làm ai cũng nhăn mặt (wince); nay hết rồi mà người cũ vẫn GỒNG MÌNH chờ nó (brace themselves).
+#WIC X
+P At the place where the nerve leaves each of your eyes, there is a spot that sees nothing. It is not small. At arm's length it would cover a lemon, and hardly anybody has ever noticed it. The other eye, one might suppose, supplies what is missing. But if you shut that eye and look at a striped cloth, there is still no hole in the cloth. The brain has taken the stripes at the edge and carried them across. Lay a coin where the spot falls, and the coin is gone, and there are stripes where it was. Many things hide what lies behind them. The blind spot is peculiar in that it also ______ itself.
++ conceals
+- reveals || Ngược lại: gần như chưa ai từng nhận ra điểm mù của chính mình.
+- moves || Điểm mù nằm cố định ở chỗ dây thần kinh rời mắt; đoạn không nói nó đi đâu.
+- repeats || Các sọc được kéo dài qua chỗ trống, còn bản thân điểm mù thì mỗi mắt chỉ có một.
+E Đồng xu biến mất mà chỗ đó vẫn thấy sọc, không thấy lỗ → điểm mù giấu vật khác VÀ giấu luôn chính nó (conceals).
+K Chữ "also" nối với "hide what lies behind them". Từ cần điền là cùng một việc giấu, nhưng lần này đối tượng là "itself".
+#WIC X
+P It was the custom of the old newspaper to print each morning, on its second page, a short list of the errors that it had made the day before. Rival editors were amused. A paper that admits to four mistakes on Tuesday, they said, invites its readers to wonder about Wednesday. The readers seem to have reasoned otherwise. They had long supposed that every newspaper was full of mistakes, and here was one that could count its own. The list, which ought by rights to have shaken their confidence, was what the confidence ______.
++ rested on
+- resulted in || Đảo chiều nhân quả: bản danh sách sinh ra niềm tin, không phải niềm tin sinh ra danh sách.
+- suffered from || Đây là điều các đối thủ tiên đoán; "seem to have reasoned otherwise" bác nó.
+- did without || Độc giả tin chính vì có danh sách, nên không thể nói là không cần tới nó.
+E Đáng lẽ làm lung lay niềm tin, bản đính chính lại là chỗ niềm tin DỰA VÀO (rested on).
+K Câu "which ought by rights to have shaken..." báo kết quả ngược. Nhưng "resulted in" cũng nghe tích cực: phải hỏi cái nào là nền, cái nào là kết quả.
+#WIC X
+P When New York closed Forty-Second Street for a day in 1990, people expected the worst traffic in the city's history, and the cars around it moved better than usual. The mathematician Dietrich Braess had shown in 1968 how such a thing could be. Every driver takes the road that is quickest for him. A new road may tempt so many that all of them arrive later than they did before it was built, and yet no one of them can save a minute by going back to the old way alone. Nobody has been foolish, and nobody has been misled. It is a trap that is made entirely of ______ choices.
++ sensible
+- careless || Câu ngay trước nói "Nobody has been foolish"; ai cũng tính đường nhanh nhất cho mình.
+- forced || Mỗi người tự chọn con đường nhanh nhất; không ai bắt họ đi đường mới.
+- unpopular || Con đường mới lôi cuốn quá nhiều người, tức là lựa chọn ấy rất được ưa thích.
+E Ai cũng chọn đường nhanh nhất cho mình, "Nobody has been foolish" → cái bẫy gồm toàn lựa chọn HỢP LÝ (sensible).
+K Nghịch lý nằm giữa "trap" và chỗ trống: cái bẫy thường do dại dột, ở đây thì không. Câu ngay trước đã loại dại dột và bị lừa, chỉ còn khôn ngoan.
+#TSP H
+P The following text is from Charlotte Perkins Gilman's 1915 novel "Herland." This is written from memory, unfortunately. If I could have brought with me the material I so carefully prepared, this would be a very different story. Whole books full of notes, carefully copied records, firsthand descriptions, and the pictures—that's the worst loss.
+Q Which choice best states the main purpose of the text?
++ To warn readers that the account to come lacks the evidence that its narrator had gathered
+- To persuade readers that the narrator's memory is better than any written record could be || Người kể tiếc vì PHẢI viết theo trí nhớ: "unfortunately".
+- To explain how the narrator made the notes and pictures on which the account is based || Ghi chép đã mất nên câu chuyện không dựa vào chúng; cách làm cũng không được tả.
+- To suggest that the narrator had been careless with the materials that he collected || Hai lần có chữ "carefully"; đoạn nói mất mát, không nói cẩu thả.
+E "Written from memory, unfortunately", "If I could have brought..." → báo trước rằng câu chuyện THIẾU tài liệu đã thu thập.
+#TSP X
+P There is a kind of apology that makes matters worse, and I had received several from my brother before I understood how it worked. He was sorry, he would write, that I had been upset. **I looked for him in that sentence for a long time.** He had spilled the wine, and lost the letter, and told our mother what I had asked him not to tell; and in each case, when the apology came, there was nobody in it but me. I have kept them all. Read one after another, they are the biography of a remarkably upset woman.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It expresses, as if it were a search, the narrator's recognition that her brother's words leave out his own part.
+- It describes the narrator's effort, after a quarrel, to find out where her brother had gone to live. || "In that sentence" cho biết chị tìm trong CÂU VĂN, không tìm nơi ở.
+- It concedes that the narrator had at first read her brother's apologies with less care than they deserved. || Chị đọc rất kỹ, "for a long time"; lỗi nằm ở lời xin lỗi.
+- It marks the point at which the narrator begins to forgive her brother for the harm that he had done. || Câu cuối mỉa mai cho thấy chị chưa nguôi; không có chỗ nào tha thứ.
+E "Sorry that I had been upset": trong câu không có người GÂY ra lỗi. Câu in đậm nói điều ấy bằng hình ảnh đi tìm người anh trong câu.
+K Câu in đậm là nói bóng. Chỗ giải nghĩa nó nằm ngay sau: "there was nobody in it but me". Nối hai câu rồi mới chọn.
+#CTC X
+P1 Early maps of the sky show the planets moving in circles upon circles, as many as eighty of them, and it is usual to pity the people who drew such things. They had a beautiful simple truth before them, that the earth goes around the sun, and they preferred to add another wheel. Nothing shows better how people will complicate an error sooner than give it up.
+P2 The wheels worked. An astronomer who used them in the year 1400 could say where Mars would stand on a given night about as well as Copernicus could a century and a half later. What he lacked was not courage but a reason to change: the new system, when it came, had wheels of its own and was no better at the one task for which anybody wanted a system. We call the earth's motion simple because we have been told of it since we were five.
+Q Based on the texts, how would the author of Text 2 most likely respond to the view of early astronomers in Text 1?
++ By arguing that they had no practical ground at the time for giving up a system that predicted as well as its rival
+- By arguing that they knew that the earth moved around the sun but lacked the courage to say so in public || Text 2 nói thẳng "not courage"; cũng không bảo họ đã biết sự thật.
+- By arguing that they used far fewer wheels than people who pity them today have been led to believe || Text 2 không cãi về số vòng tròn mà nói chúng có tác dụng.
+- By arguing that they made better predictions than Copernicus and were therefore right to reject his system || Text 2 nói "about as well as", ngang nhau, không nói giỏi hơn hay hệ cũ là đúng.
+E Text 1: cố chấp. Text 2: hệ cũ dự đoán NGANG hệ mới nên họ không có lý do để đổi.
+K Cẩn thận mức độ: "about as well as" và "no better" là ngang nhau. Đáp án nói "better than Copernicus" đẩy quá một bậc.
+#CID H
+P The following text is from Henry James's 1886 novel "The Bostonians." Mrs. Luna is speaking to a visitor about her sister. "Olive will come down in about ten minutes; she told me to tell you that. About ten; that is exactly like Olive. Neither five nor fifteen, and yet not ten exactly, but either nine or eleven. She didn't tell me to say she was glad to see you, because she doesn't know whether she is or not, and she wouldn't for the world expose herself to telling a fib."
+Q Based on the text, what does Mrs. Luna suggest about her sister?
++ She is so careful to say only what is true that she can seem less than welcoming.
+- She is so busy that she cannot tell her visitors when she will be able to see them. || Olive có báo giờ: "about ten minutes"; chữ "about" là vì cẩn thận chứ không vì bận.
+- She has decided that she does not like the visitor but is too polite to tell him so. || Cô ấy "doesn't know whether she is or not", tức là CHƯA biết mình có vui hay không.
+- She often tells small lies to her visitors in order to spare their feelings. || Ngược hẳn: cô "wouldn't for the world expose herself to telling a fib".
+E Không chắc đúng mười phút nên nói "about"; không chắc mình vui nên không nhắn là vui → THẬT THÀ tới mức nghe hơi lạnh nhạt.
+#CID X
+P In the village where I was a schoolteacher, the man who wound the church clock was also the man who rang the bell for fires, and he was deaf. People from the city found this very funny. We did not explain it to them. The clock had to be wound at five every morning, when there was nothing to hear, and the ladder to the bell was one that no one else would climb. As for fires, he could smell smoke before the dogs could. It was only the sound of the thing, which was for the rest of us, that he had to take on trust. Once a year, on his birthday, somebody would go up and tell him that it was still very loud.
+Q Based on the text, what does the narrator suggest about the villagers' attitude toward the man?
++ They saw that his deafness did not matter to his work, and they were gentle about what it kept from him.
+- They laughed at him in private but took care to hide the joke from visitors who came from the city. || Người cười là khách thành phố; dân làng "did not explain it" vì thấy không cần.
+- They would have given the work to someone else if anybody had been willing to rise at five in the morning. || Cái không ai chịu là trèo thang; không có chỗ nào cho thấy họ muốn thay ông.
+- They believed that he could hear the bell but allowed him to go on pretending that he could not. || Ông phải "take on trust" tiếng chuông, tức là điếc thật.
+E Lên dây cót lúc năm giờ, trèo thang, ngửi khói: việc nào cũng không cần tai. Mỗi năm có người lên bảo ông rằng chuông vẫn kêu to → ÂN CẦN.
+K Đáp án có hai vế nên phải có hai bằng chứng: các việc không cần tai (vế một) và câu cuối về ngày sinh nhật (vế hai).
+#COT X
+P "Cliff Klingenhagen" is an 1897 poem by Edwin Arlington Robinson in which the speaker dines with a man who pours out one glass of wine and one of bitter wormwood, drinks the wormwood himself, and gives the wine to his guest. A student claims that the speaker suspects a connection between what he has seen and a contentment that he himself has yet to reach, although he cannot say what the connection is.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "And though I know the fellow, I have spent / Long time a-wondering when I shall be / As happy as Cliff Klingenhagen is."
+- "And when I asked him what the deuce he meant / By doing that, he only looked at me / And smiled, and said it was a way of his." || Có sự khó hiểu và nụ cười, nhưng đây là câu hỏi về việc uống rượu; người kể chưa so hạnh phúc của mình với Cliff.
+- "Cliff took two glasses and filled one with wine / And one with wormwood." || Chỉ kể việc đã xảy ra; không có suy nghĩ nào của người kể.
+- "Cliff Klingenhagen had me in to dine / With him one day; and after soup and meat, / And all the other things there were to eat," || Dựng cảnh bữa ăn, trước cả khi hai cái ly xuất hiện.
+E "a-wondering when I shall be as happy as Cliff" → chưa đạt được hạnh phúc ấy, và còn đang THẮC MẮC sau bữa ăn.
+K Nhận định có ba phần: nghĩ tới điều đã thấy, mong sự mãn nguyện, chưa hiểu. Câu về nụ cười là á quân vì có phần ba mà thiếu phần hai.
+#COT H
+P Bees that find a good patch of flowers return to the hive and dance, and the angle of the dance tells the others in which direction to fly. Entomologist Davor Lukic does not dispute this. He claims, however, that most of the bees that crowd around a dancer learn only that there is food, which they can smell on her, and then go back to places that they already know.
+Q Which finding, if true, would most directly support Lukic's claim?
++ After following a dancer that carried the scent of lavender, most bees flew to lavender that they had visited before, which lay in another direction.
+- After following a dancer that carried the scent of lavender, most bees flew in the direction that the angle of her dance had shown. || Đây là kết quả của cách hiểu thông thường: ong làm theo góc nhảy.
+- After following a dancer that carried no scent at all, most bees remained in the hive and followed another dancer later in the day. || Cho thấy mùi có quan trọng, nhưng không cho biết ong bay tới chỗ quen hay chỗ mới.
+- After following a dancer for a long time, most bees flew faster than bees that had followed her for only a few seconds. || Tốc độ bay không nói gì về hướng hay về chỗ đã biết.
+E Ý của ông có hai phần: học MÙI và về chỗ ĐÃ BIẾT, bỏ qua hướng. Oải hương từng ghé, nằm hướng khác → đủ cả hai.
+#COQ X
+P A city gave free bus passes to some of its teenagers and not to others, by lot, and waited to see whether the passes would improve attendance at school. The mayor announced that they had: among teenagers who used their passes every day, attendance was 96 percent, far above that of teenagers with no pass. The researcher who had run the trial asked her to take the figure out of her speech. Teenagers who go to school every day, she said, naturally use a pass every day. The fair comparison was between everyone who had been offered a pass and everyone who had not, and it showed that ______
+T Attendance at School in One Year
+R Group | Teenagers | Average attendance
+R Offered a pass, used it every day | 300 | 96%
+R Offered a pass, used it sometimes or never | 700 | 86%
+R Offered a pass, all | 1,000 | 89%
+R Not offered a pass | 1,000 | 88%
+Q Which choice most effectively uses data from the table to complete the text?
++ the passes had made little difference, since attendance was 89 percent among all of those who were offered one and 88 percent among those who were not.
+- the passes had made a large difference, since attendance was 96 percent among those who used one every day and 88 percent among those who were not offered one. || Chính là so sánh mà bà xin thị trưởng bỏ đi: nhóm dùng hằng ngày vốn đã chăm.
+- the passes had made attendance worse, since it was 86 percent among those who used one sometimes or never and 88 percent among those who were not offered one. || Cũng chỉ lấy một phần của nhóm được phát; nhóm này vốn ít đi học hơn.
+- the passes had been used by too few teenagers, since 300 of those who were offered one used it every day and 700 used it sometimes or never. || Số đúng nhưng nói về mức dùng thẻ, không so hai nhóm mà bà yêu cầu.
+E "everyone who had been offered" = 89% (1.000 em), "everyone who had not" = 88% → gần như không khác nhau.
+K Mấu chốt là chọn ĐÚNG HAI DÒNG. Nhóm chia theo bốc thăm thì so được; nhóm chia theo mức dùng thẻ thì do các em tự chọn, nên không so được.
+#INF H
+P Two bridges were built over the same river in the same year. The engineers of the first published a long report on everything that had gone wrong: a cracked beam, a flooded foundation, and a crane that fell into the water. The engineers of the second published a page and a half and mentioned no difficulties at all. The ministry, which was looking for someone to build a third, was about to send for the second group. An old inspector objected. He had visited both sites, he said, and had seen a crane in the water at each. The short report, in his opinion, was evidence only that ______
+Q Which choice most logically completes the text?
++ the second group had not written down its troubles.
+- the second group had built its bridge in less time. || Hai cầu xây cùng năm, và độ dài bản báo cáo không đo thời gian thi công.
+- the first group had been less careful with its crane. || Ông thấy cần cẩu rơi ở CẢ hai nơi, nên không nhóm nào cẩn thận hơn.
+- the river was more dangerous at the first of the sites. || Cùng một dòng sông và cùng một tai nạn; không có gì cho thấy nơi này nguy hiểm hơn.
+E Cả hai nơi đều có cần cẩu rơi; chỉ một nhóm GHI LẠI → báo cáo ngắn không có nghĩa là ít sự cố.
+#INF X
+P A parrot in our laboratory was taught to choose the larger of two heaps of seeds, and it did so nine times in ten. A visitor suggested that the bird could count. We tried it with a heap of six large seeds and a heap of eight small ones. It took the six. Another visitor then said that it was judging the size of the heap and not the number in it. So we put the six large seeds under one glass and the eight small ones under another, in rows of the same length. The bird, which had now no larger heap to choose, took neither row more often than the other. If it had been able to count and had merely liked large seeds better, it would ______
+Q Which choice most logically completes the text?
++ have gone on taking the six.
+- have gone on taking the eight. || Nó chưa hề chọn tám hạt lần nào để mà tiếp tục, và ở đây giả định nó thích hạt to.
+- have taken neither more often than the other. || Đó là điều đã thật sự xảy ra; câu này hỏi điều sẽ xảy ra nếu giả định kia ĐÚNG.
+- have needed a longer row in order to choose. || Chiều dài hàng chỉ quan trọng với con chim nhìn kích thước, không phải với con thích hạt to.
+E Giả định: biết đếm và chỉ vì THÍCH hạt to nên lấy sáu. Hạt vẫn to như trước → nó phải tiếp tục lấy sáu hạt. Nó không làm vậy, nên giả định sai.
+K "If it had been able... it would have" là điều TRÁI với sự thật. Bước một: chép giả định. Bước hai: hỏi sắp thành hàng thì có gì đổi với con chim ấy không. Hạt vẫn to, nên không đổi.
+#BOU H
+P Three things are said to have ruined the harbor of Ephesus: the river, which filled it with mud; King Attalus, who ordered its mouth to be ______ and the marble workers, who let their waste fall into it. The sea is now five kilometers away.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ narrowed;
+- narrowed, || Mục đầu ngăn bằng chấm phẩy sau "mud", nên mục hai cũng phải dùng chấm phẩy.
+- narrowed: || Sau đây là mục thứ ba của danh sách, không phải lời giải thích cho mục hai.
+- narrowed || Thiếu dấu thì "King Attalus" và "the marble workers" dính vào nhau, danh sách mất ranh giới.
+E Danh sách ba mục, mỗi mục có phẩy bên trong → ngăn nhau bằng CHẤM PHẨY, theo mẫu "mud;".
+#BOU H
+P When the poet was asked why she had stopped writing, she said that she had not stopped; she had only stopped showing anyone. The notebooks that were found after her death, forty-one of them in a trunk under the ______ her out. They go on without a break to the week in which she died.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ stairs, bear
+- stairs bear || Cụm "forty-one of them in a trunk under the stairs" mở bằng dấu phẩy nên phải đóng lại trước động từ.
+- stairs; bear || Chấm phẩy cắt chủ ngữ "The notebooks" khỏi động từ "bear".
+- stairs, and bear || "And" nối thêm một động từ trong khi "The notebooks" chưa có động từ chính nào trước đó.
+E Lõi câu: "The notebooks ... bear her out". Cụm chen "forty-one of them..." cần cả phẩy mở lẫn phẩy đóng.
+#BOU X
+P What the jury had not been told, and what the judge, who knew it perfectly well, was forbidden by law to tell ______ that the witness had been paid. Two of the jurors said afterward that they had guessed it from her shoes.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ them, was
+- them was || Cụm "and what the judge ... tell them" mở bằng dấu phẩy sau "told" nên phải đóng trước "was".
+- them; was || Chấm phẩy tách chủ ngữ khỏi động từ, nên cả hai phần đều không thành câu.
+- them, it was || Chủ ngữ đã có là "What the jury had not been told"; thêm "it" là thừa chủ ngữ.
+E Chủ ngữ: "What the jury had not been told", thêm cụm chen "and what the judge... tell them,", rồi động từ "was".
+K Trong câu có hai chữ "was": "was forbidden" thuộc về "the judge", còn "was that" mới là động từ chính. Tìm đúng chữ thứ hai rồi đóng dấu phẩy trước nó.
+#BOU X
+P The expedition had planned for cold, hunger, and bears. It had not planned for boredom. By the second month of darkness, the men had read every book on the ship, the captain's book of sermons ______ they had begun, in order to have something new to argue about, to read one another's letters from home.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ included;
+- included, || Chỉ có dấu phẩy giữa hai câu đủ "the men had read" và "they had begun" là lỗi comma splice.
+- included || Không có dấu thì "included they had begun" dính hai câu vào nhau.
+- included, and, || Dấu phẩy sau "and" tách từ nối khỏi chủ ngữ "they" mà không có cụm chen nào ở ngay đó.
+E "the captain's book of sermons included" là cụm thêm vào cuối câu một. Câu hai "they had begun..." là câu đủ → chấm phẩy.
+K Đừng đọc "included" như động từ chính: ở đây nó nghĩa là "kể cả cuốn bài giảng". Nhận ra điều ấy thì thấy ngay câu một kết thúc tại đó.
+#FSS H
+P A magnetar is what is left when a very large star explodes: a ball no wider than a city, which spins and is wrapped in the strongest magnetism known. At half the distance to the moon, one of them could wipe the numbers off a bank card. But such power is soon spent. The magnetism of a magnetar, unlike the fainter fields of most other dead stars, ______ away within about ten thousand years.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ fades
+- fade || "Fields" và "stars" nằm trong cụm so sánh; chủ ngữ là "The magnetism", số ít.
+- fading || Không chia nên "The magnetism" thiếu động từ chính.
+- have faded || Số nhiều, không hợp với chủ ngữ số ít "The magnetism".
+E Bỏ "of a magnetar" và cụm "unlike...": "The magnetism ... fades away" → số ít.
+#FSS X
+P The elevator operators of the old department store were famous for their white gloves and their perfect memories. Replaced by buttons in 1971, ______ Shoppers who had come to the store every week for thirty years wrote to complain that no machine had ever asked after their children.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ they were missed more than the management had expected.
+- the management had not expected that they would be missed. || Theo ngữ pháp thì ban giám đốc bị thay bằng nút bấm.
+- their absence was noticed more than the management had expected. || "Their absence" là sự vắng mặt; sự vắng mặt không bị nút bấm thay thế.
+- there were more complaints than the management had expected. || Sau dấu phẩy là "there", không có ai để cụm "Replaced by buttons" tả.
+E "Replaced by buttons in 1971" tả NHỮNG NGƯỜI ĐIỀU KHIỂN thang máy → chủ ngữ ngay sau dấu phẩy: "they".
+K "Their absence" là bẫy tinh vi: có chữ "their" chỉ đúng người, nhưng chủ ngữ lại là "absence". Luôn hỏi danh từ chính là gì.
+#FSS H
+P Anybody who has tried to fold a map knows that it will go back only one way. The engineer Koryo Miura studied the problem in order to pack large panels into small rockets. In the pattern that bears his name, each of the folds ______ on all of the others, so that the whole sheet opens with one pull at a corner and closes with one push.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ depends
+- depend || Chủ ngữ là "each", số ít; "folds" chỉ nằm sau "of".
+- have depended || Số nhiều, trong khi "each" luôn đi với động từ số ít.
+- depending || Không chia nên mệnh đề chính không có động từ.
+E "each of the folds" → chủ ngữ "each", số ít → "depends".
+#TRA H
+P When the museum found that its most popular painting was a copy, the trustees met in private. One proposed that the picture be taken down that night. Another proposed that it be left where it was and that nothing be said. They argued until two in the morning. ______ they agreed on a third course: they hung a label beside it that told the whole story, and the line to see it grew longer.
+Q Which choice completes the text with the most logical transition?
++ Finally,
+- Likewise, || Giải pháp thứ ba khác với cả hai đề nghị trước, không tương tự chúng.
+- In particular, || Câu sau không phải chi tiết của cuộc cãi mà là kết cục của nó.
+- Even so, || Cuộc tranh cãi dẫn tới thỏa thuận; câu sau không nói điều trái với mong đợi.
+E Cãi nhau tới hai giờ sáng → CUỐI CÙNG (Finally) đồng ý một cách thứ ba.
+#TRA X
+P A friend who repairs violins tells me that he can always hear when one of them has been played by a beginner. I asked him what a beginner does to a violin. Nothing, he said; that is how he knows. An instrument that has been played hard for fifty years has been shaken into tune with itself, and its wood answers at once. One that has been treated with timid care for the same fifty years is as stiff as on the day it was made. ______ it is the violins in the best condition that he is sorriest for.
+Q Which choice completes the text with the most logical transition?
++ Oddly enough, then,
+- On the other hand, || Câu sau không đưa mặt trái mà rút ra điều theo từ lời ông vừa nói.
+- To be fair, || Cụm này mở một lời nhượng bộ cho phía kia; câu sau lại là kết luận.
+- By way of example, || Câu cuối là điều khái quát, không phải một ví dụ riêng.
+E Đàn được giữ kỹ thì cứng đờ → hệ quả nghe ngược đời: ông thương nhất những cây ĐẸP NHẤT. Cần từ vừa kết luận (then) vừa báo sự lạ (Oddly enough).
+K Câu sau vừa THEO từ câu trước vừa nghe NGHỊCH LÝ. Từ nối chỉ có một nửa (tương phản thuần, ví dụ thuần) đều hụt.
+#TRA H
+P The first maps made from satellites were expected to put an end to quarrels about borders. A line that could be seen from space, it was thought, would be a line that nobody could dispute. But a river moves, and a treaty that was signed in 1850 and says "the middle of the river" does not say in which year. ______ the clearer the pictures became, the more exactly each side could show that it was right.
+Q Which choice completes the text with the most logical transition?
++ In fact,
+- Nevertheless, || Câu sau không đi ngược câu về dòng sông; nó đẩy ý ấy đi xa hơn.
+- For instance, || Câu sau là nhận định chung về mọi bức ảnh, không phải một trường hợp cụ thể.
+- Until then, || Không có mốc thời gian nào mà trước đó tình hình khác đi.
+E Ảnh không dứt được cãi nhau; hơn thế, ảnh càng rõ thì mỗi bên càng có lý → câu sau NHẤN MẠNH thêm: In fact.
+#SYN H
+N Rongorongo is a system of signs that was carved on wooden tablets on Easter Island (Rapa Nui).
+N Nobody has been able to read it.
+N Some scholars think that the islanders invented it after they saw Spanish visitors write in 1770.
+N In 2024, researchers reported that the wood of one tablet came from a tree that was cut down in the 1400s.
+N Wood can be kept or can drift in the sea for a long time before it is carved.
+Q The student wants to present the evidence from the wood while pointing out its limitation. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The wood of one rongorongo tablet was cut in the 1400s, long before the Spanish visit, but the signs may have been carved on it much later.
+- The wood of one rongorongo tablet was cut in the 1400s, which proves that the islanders invented the signs before any visitors came. || Có bằng chứng nhưng khẳng định quá mức, trong khi đề đòi nêu HẠN CHẾ của nó.
+- Some scholars think that rongorongo was invented after 1770, when the islanders saw Spanish visitors write, but nobody has been able to read it. || Hạn chế nêu ra là không đọc được chữ; gỗ không được nhắc tới.
+- Wood can be kept for a long time before it is carved, and rongorongo, which nobody can read, was carved on wooden tablets on Easter Island. || Có điều hạn chế về gỗ nhưng thiếu chính bằng chứng: gỗ từ những năm 1400.
+E Cần HAI phần: bằng chứng (gỗ đốn thế kỷ 15, trước khi người Tây Ban Nha tới) + hạn chế (gỗ có thể được KHẮC muộn hơn nhiều).
+#SYN X
+N In 1668, the physician Francesco Redi tested the common belief that rotting meat turns into maggots.
+N He put meat in several jars, left some of them open, and sealed the others. Maggots appeared only in the open jars.
+N Critics replied that the sealed jars had lacked fresh air, which the meat might need in order to change.
+N Redi repeated the test with jars covered by fine cloth, which let in air but kept out flies.
+N No maggots appeared on the meat in the covered jars, and flies laid eggs on the cloth.
+Q The student wants to explain how Redi's second test answered the objection to his first. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because the cloth on Redi's jars let in air and kept out flies, the absence of maggots on the meat could no longer be blamed on a lack of air.
+- Because maggots appeared in the jars that Redi had left open but not in those that he had sealed, critics replied that the sealed jars had lacked fresh air. || Dừng ở thí nghiệm đầu và lời phản bác; chưa có thí nghiệm thứ hai để đáp lại.
+- After covering his jars with fine cloth, Redi found that no maggots appeared on the meat and that flies had laid their eggs on the cloth instead. || Kể đúng kết quả lần hai nhưng không nhắc tới KHÔNG KHÍ, nên người đọc không thấy lời phản bác được giải quyết.
+- Redi, a physician, used both sealed jars and jars covered with cloth in 1668 to test the belief that rotting meat turns into maggots. || Nói ông dùng những gì, không có kết quả và không có lời phản bác nào.
+E Phản bác: bình kín THIẾU KHÔNG KHÍ. Lần hai: vải cho khí vào mà vẫn không có giòi → không thể đổ cho thiếu khí nữa.
+K Đáp án á quân kể trọn kết quả lần hai. Đề lại hỏi "answered the objection", nên câu đúng phải nhắc đúng điều bị phản bác: không khí.

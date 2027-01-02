@@ -1,0 +1,225 @@
+#WIC E
+P A praying mantis catches its food by waiting. It stands on a green stem with its front legs folded, and it is as green as the stem. Flies walk past it, and some even walk over it. Then, in less time than it takes to blink, the legs shoot out and close. The fly never knew that the mantis was there, because the mantis was so well ______.
++ hidden
+- fed || Một con đã no thì không cần bắt ruồi; đoạn nói vì sao con ruồi không nhận ra nó.
+- known || Con ruồi "never knew" có bọ ngựa ở đó, nên từ này ngược với đoạn.
+- trained || Không ai dạy bọ ngựa cả; đoạn chỉ tả màu xanh giống thân cây và sự đứng im.
+E Xanh như thân cây, đứng yên, ruồi bò qua mà không biết → bọ ngựa được GIẤU kỹ (hidden).
+#WIC E
+P Before 1840, sugar was sold in hard blocks as tall as a child, and a cook had to cut pieces off with a heavy tool. Juliana Rad hurt her finger while she was doing this, and she told her husband, who ran a sugar factory. Within three years, he had made a tray with small square holes for wet sugar to dry in. The first sugar cubes were made so that the job would be ______.
++ safer
+- slower || Không ai làm ra một món mới để công việc mất thời gian hơn.
+- sweeter || Đường vẫn ngọt như cũ; chuyện bắt đầu từ ngón tay bị thương.
+- colder || Nhiệt độ không được nhắc tới ở bất cứ câu nào.
+E Bà bị thương ở tay khi chặt đường → viên đường nhỏ ra đời để việc ấy AN TOÀN hơn (safer).
+#WIC M
+P A caddisfly spends the first part of its life on the bottom of a stream, in a tube that it builds from sand, bits of shell, or twigs. In the 1980s, the artist Hubert Duprat took some young caddisflies out of their tubes and put them in water with nothing but flakes of gold and tiny pearls. They did not seem to mind. They picked up the new ______ and built with them as carefully as they had built with sand.
++ materials
+- habits || Thói quen xây ống của chúng vẫn y nguyên; cái đổi là thứ chúng dùng để xây.
+- neighbors || Trong nước chỉ có vàng và ngọc trai, không có con vật nào khác đến ở cùng.
+- skills || Chúng xây "as carefully as" trước, tức là tay nghề không có gì mới.
+E Trước dùng cát, nay chỉ có vàng và ngọc trai → chúng nhặt VẬT LIỆU mới (materials).
+#WIC M
+P Every evening, a dozen ibex walk across the face of a dam in the Italian Alps to lick salt from the stones. The wall is as high as a sixteen-story building and almost as steep as a wall can be. Hikers below hold their breath. But anyone who watches with a good lens sees that an ibex tries each stone with one hoof before it puts any weight there, and that it turns back if the stone moves. What looks like a reckless climb is in fact a very ______ one.
++ cautious
+- rapid || Con vật thử từng hòn đá nên đi chậm; tốc độ không được khen ở đâu cả.
+- unusual || Chúng đi "every evening", nên với chúng đây là việc thường ngày.
+- dangerous || Từ này cùng phía với "reckless", trong khi câu cần một từ đối lại.
+E "What looks like a reckless climb is in fact..." → cần từ TRÁI với liều lĩnh: thử từng viên đá là THẬN TRỌNG (cautious).
+#WIC M
+P When Madam C. J. Walker began to sell hair products in 1905, she went from door to door by herself. Within fifteen years, her company had given work to thousands of women. She did more than hire them. She taught them to keep accounts, held a meeting for them every year, and gave prizes to those who had done the most for their own towns. Many of them later opened shops. She had meant them to be, in the end, ______ of her.
++ independent
+- critical || Không có chi tiết nào cho thấy bà muốn họ chê bai mình.
+- unaware || Họ gặp bà trong các buổi họp mỗi năm, nên không thể không biết tới bà.
+- jealous || Ghen tị không phải điều bà muốn dạy, cũng không khớp với việc trao giải thưởng.
+E Bà dạy họ giữ sổ sách, rồi nhiều người tự mở tiệm → bà muốn họ TỰ ĐỨNG được, không cần bà (independent).
+#TSP M
+P The following text is from Samuel Butler's 1872 novel "Erewhon." If the reader will excuse me, I will say nothing of my antecedents, nor of the circumstances which led me to leave my native country; the narrative would be tedious to him and painful to myself. Suffice it, that when I left home it was with the intention of going to some new colony.
+Q Which choice best states the main purpose of the text?
++ To tell readers that the narrator will not explain why he left his country
+- To describe the country in which the narrator was born and brought up || Ông nói sẽ không kể gì về quê hương và quá khứ của mình.
+- To apologize to readers for a story that the narrator has already told them || "If the reader will excuse me" là lời xin phép KHÔNG kể, chứ chưa có chuyện nào được kể.
+- To persuade readers that they should leave home for a new colony as well || Ông nói về ý định của riêng mình, không khuyên ai đi theo.
+E "I will say nothing of... the circumstances which led me to leave my native country" → mục đích: báo trước là sẽ không giải thích vì sao ra đi.
+#TSP M
+P A diving board is a simple thing, and for decades all of them were made of wood. Wood swells in wet air and cracks in dry air, so two boards at the same pool could throw a diver to two different heights. **Divers brought their own weather reports.** One would touch the board with a bare foot in the morning and change a dive in the afternoon. Aluminum boards, which came into use in the 1950s, ended the guessing and some of the conversation.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It makes the lively point that divers had to judge how the air had changed the board.
+- It explains why pools were closed to divers on days when the air was very wet. || Không hồ bơi nào đóng cửa; người nhảy vẫn nhảy và tự điều chỉnh.
+- It gives an example of a diver who preferred wooden boards to those made of metal. || Câu nói chung về người nhảy cầu, không nói ai thích loại ván nào hơn.
+- It supports the claim that wooden boards were more dangerous than aluminum ones. || Đoạn nói ván gỗ khó đoán, không nói nó gây tai nạn.
+E Trước: gỗ đổi theo độ ẩm. Sau: họ chạm chân thử ván rồi đổi cú nhảy. Câu in đậm nói vui rằng họ phải tự "dự báo thời tiết".
+#CTC M
+P1 Children should not be given pencil sharpeners, a teacher told me. They use them to waste time. A child who does not want to begin a composition will sharpen a pencil until there is nothing left of it. In my class, I sharpen all the pencils myself before the lesson.
+P2 I have watched children sharpen pencils for twenty years. Some of them are wasting time. Others come back from the sharpener and write a whole page without stopping. I think that they had been writing it while they stood there. I do not know how to tell the two kinds apart, so I let them all go.
+Q Based on the texts, what would the author of Text 2 most likely say about the view of the teacher in Text 1?
++ It is true of some children but not of others, who use the time to think.
+- It is true of children who write long compositions but not of those who write short ones. || Text 2 không chia trẻ theo độ dài bài viết.
+- It is false, since children who sharpen their pencils are never trying to waste time. || Text 2 nói thẳng "Some of them are wasting time".
+- It is false, since a teacher can easily tell which children are trying to waste time. || Tác giả 2 nói ngược lại: "I do not know how to tell the two kinds apart".
+E Text 2 nhận một phần ("Some of them are wasting time") rồi thêm phần bị bỏ sót: có em đang nghĩ bài trong lúc gọt bút.
+#CID E
+P The following text is from H. G. Wells's 1905 novel "Kipps." Until he was nearly arrived at adolescence it did not become clear to Kipps how it was that he was under the care of an aunt and uncle instead of having a father and mother like other boys.
+Q According to the text, what did Kipps not understand when he was a small child?
++ Why he was being raised by his aunt and uncle
+- Why other boys did not want to play with him || "Other boys" chỉ được nhắc tới vì họ có cha mẹ.
+- Why his aunt and uncle had no children of their own || Đoạn không cho biết cô chú có con hay không.
+- Why his parents had sent him to a school far from home || Trường học không xuất hiện trong đoạn.
+E "it did not become clear to Kipps how it was that he was under the care of an aunt and uncle" → cậu không hiểu vì sao mình ở với cô chú.
+#CID M
+P In some caves, water that drips from the roof falls into a shallow pool and leaves a little calcite there each time. If a grain of sand is lying in the pool, the calcite covers it, layer after layer, as an oyster covers a grain with pearl. The falling drops also turn the grain over and over, so that the layers are even on every side and the grain never sticks to the floor. The result is a smooth white ball called a cave pearl. If the dripping slows, the ball stops turning and becomes part of the rock.
+Q According to the text, what keeps a cave pearl from sticking to the floor of the pool?
++ The movement caused by water that drips into the pool
+- The smooth layer of sand on which the pearl is lying || Cát là HẠT ở giữa viên ngọc, không phải lớp lót dưới đáy.
+- The weight of the calcite that covers one of its sides || Các lớp "even on every side", không dồn về một bên.
+- The cold air that enters the cave when the dripping slows || Khi nước nhỏ chậm lại thì viên ngọc lại DÍNH vào đá; không khí lạnh không được nhắc tới.
+E "The falling drops also turn the grain over and over, so that... the grain never sticks to the floor."
+#COT M
+P Flying fish leap out of the sea and glide for a hundred meters or more on fins that they hold out like wings. Most people suppose that they do it to escape from larger fish. Oceanographer Lena Okafor agrees that this is one reason, but she claims that they also glide to save energy on long trips, because moving through air is easier than moving through water.
+Q Which finding, if true, would most directly support Okafor's claim?
++ Fish that were traveling far with no larger fish near them glided often and used less energy than they would have used by swimming.
+- Fish that were being chased by larger fish glided farther than fish that were leaping for some other reason. || Ủng hộ lý do chạy trốn, điều ai cũng đã nghĩ.
+- Fish that had small fins stayed in the water longer than fish of the same length that had large fins. || So kích thước vây, không cho biết bay lượn có tiết kiệm sức hay không.
+- Fish that glided at night were drawn to the lights of boats and sometimes landed on their decks. || Ánh đèn là một chuyện khác, không liên quan tới năng lượng.
+E Claim: lượn để TIẾT KIỆM SỨC khi đi xa. Bằng chứng cần có: đường dài, không bị đuổi, tốn ít sức hơn.
+#COT M
+P "The Wayfarer" is an 1899 poem by Stephen Crane about a man who comes upon the road that leads to truth. A student claims that, in the poem, the man gives up the road when he discovers that it will hurt him to follow it.
+Q Which quotation from "The Wayfarer" most effectively illustrates the student's claim?
++ "Later he saw that each weed / Was a singular knife. / 'Well,' he mumbled at last, / 'Doubtless there are other roads.'"
+- "'Ha,' he said, / 'I see that none has passed here / In a long time.'" || Ông nhận ra đường vắng, nhưng chưa thấy nguy hiểm và chưa bỏ đi.
+- "The wayfarer, / Perceiving the pathway to truth, / Was struck with astonishment." || Lúc mới thấy con đường, ông chỉ ngạc nhiên.
+- "It was thickly grown with weeds." || Cỏ dại cho thấy đường ít người đi; chưa có gì làm đau ai.
+E Cần HAI ý: thấy đường gây đau ("each weed / Was a singular knife") và bỏ đường ("there are other roads").
+#COQ M
+P The owner of a small cinema wanted to know whether cheaper tickets on Mondays were worth it. She feared that people who would have come on another day were simply changing to Monday. A friend who looked at her figures for the month before and the month after told her not to worry. The cheaper Mondays had brought in new visitors, he said, since ______
+T Average Number of Visitors per Day
+R Day | Before cheaper Mondays | After cheaper Mondays
+R Monday | 40 | 130
+R Tuesday to Thursday (each day) | 60 | 58
+R Friday to Sunday (each day) | 150 | 151
+Q Which choice most effectively uses data from the table to complete the statement?
++ the number on Mondays rose from 40 to 130, while the numbers on the other days hardly changed.
+- the number on Mondays rose to 130, which was more than twice the number on a Tuesday. || Thứ Hai đông hơn thứ Ba chưa loại được khả năng khách các ngày khác dồn sang.
+- the number on a Friday was 150 before the change, which was higher than on any earlier day of the week. || Chỉ nói về TRƯỚC khi giảm giá, không cho thấy tác dụng của nó.
+- the number on a Tuesday fell from 60 to 58, while the number on a Friday rose from 150 to 151. || Thiếu thứ Hai, nên chưa thấy có khách mới.
+E Nỗi lo: khách chỉ đổi ngày. Muốn gạt đi cần thứ Hai TĂNG mà ngày khác KHÔNG GIẢM.
+#INF M
+P A moray eel opens and shuts its mouth all day long, showing its teeth, and divers used to think that it was threatening them. But morays also do this when they are alone in a tank with no one in front of it. Unlike most fish, a moray has only a small opening behind its head through which water can leave, and it cannot push enough water over its gills just by swimming. It seems likely that the eel opens and shuts its mouth in order to ______
+Q Which choice most logically completes the text?
++ breathe.
+- frighten other animals away. || Nó vẫn làm vậy khi ở một mình, nên đây là ý kiến cũ đang bị bác bỏ.
+- clean its teeth after a meal. || Bài không nhắc tới bữa ăn; manh mối nằm ở nước và mang.
+- show other eels where it is. || Trong bể không có con nào khác mà nó vẫn há miệng.
+E Lỗ thoát nước nhỏ, bơi không đủ đẩy nước qua mang → há ngậm miệng để bơm nước qua mang, tức là THỞ.
+#INF M
+P Two identical boxes of cookies were put on a table in an office, one on each side of a plant. On the first day, somebody took a few cookies from the box on the left. By the end of the week, that box had been emptied, and the one on the right had not been opened. The next week, a researcher opened the box on the right herself and took out a few cookies before anyone came in. This time the box on the right was emptied first. The office workers, it seems, did not prefer one side of the table to the other. They preferred ______
+Q Which choice most logically completes the text?
++ a box from which someone had already taken something.
+- a box that was hidden from other workers by the plant. || Cây ở giữa, hai hộp hai bên như nhau, và hộp được chọn đã đổi bên.
+- a box that contained more cookies than the other one. || Hộp được chọn là hộp đã vơi, tức là có ÍT bánh hơn.
+- a box of a kind that they had not tasted before. || Hai hộp giống hệt nhau, "identical".
+E Tuần một: hộp trái bị mở trước, hết trước. Tuần hai: hộp phải được mở sẵn, hết trước → người ta chọn hộp ĐÃ CÓ NGƯỜI LẤY.
+#BOU E
+P Malachite is a green stone with dark and light bands. People in ancient Egypt ground it into powder and painted it around their eyes. Today it is used mostly for three ______ jewelry, small boxes, and the tops of tables.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ things:
+- things || Không có dấu thì danh sách dính luôn vào "three things".
+- things; || Chấm phẩy cần câu đủ ở sau, mà phía sau chỉ có ba danh từ.
+- things, and || Thêm "and" biến danh sách thành món thứ tư cộng thêm vào "three things".
+E Câu đủ kết thúc bằng "three things" + danh sách đúng ba món → dấu HAI CHẤM.
+#BOU M
+P A springtail is an insect-like animal smaller than a grain of rice. Under its body is a tail held by a hook. When the hook lets ______ the tail snaps against the ground and throws the animal into the air, as far as a hundred times the length of its own body.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ go,
+- go || Mệnh đề phụ "When..." đứng đầu câu phải được ngăn bằng dấu phẩy.
+- go; || Phần trước chỉ là mệnh đề phụ, không đứng một mình được nên không dùng chấm phẩy.
+- go. The || Tách ra thì "When the hook lets go" thành một câu cụt.
+E Mệnh đề WHEN đứng đầu câu + dấu phẩy + mệnh đề chính ("the tail snaps").
+#BOU M
+P Caroline Herschel came to England to sing. Her brother William had a telescope, and before long she was writing down what he saw and then looking for herself. On August 1, ______ she found a comet, the first of eight. The king gave her a salary for her work, so that she became one of the first women in the world to be paid as a scientist.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ 1786,
+- 1786 || Ngày tháng viết "August 1, 1786" đứng đầu câu cần dấu phẩy sau năm.
+- 1786; || "On August 1, 1786" chỉ là cụm trạng ngữ, không phải câu đủ để dùng chấm phẩy.
+- 1786: || Trước dấu hai chấm phải là một câu đủ, mà ở đây chưa có chủ ngữ.
+E Cụm thời gian đầu câu có ngày và năm: dấu phẩy sau năm rồi mới tới chủ ngữ "she".
+#BOU M
+P Faith Ringgold was already a painter when she saw how artists in Nepal and Tibet framed their pictures in cloth. She gave up wooden frames and began to sew borders of cloth around her own work. Her best-known piece, "Tar ______ shows a family having dinner on the roof of a building in Harlem, while a girl lies on a blanket and dreams of flying over the bridge.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ Beach,"
+- Beach" || Cụm tên tác phẩm đã mở bằng dấu phẩy sau "piece" nên phải đóng bằng dấu phẩy.
+- Beach"; || Chấm phẩy cắt chủ ngữ "Her best-known piece" khỏi động từ "shows".
+- Beach," which || Thêm "which" làm "shows" thuộc mệnh đề phụ và câu mất động từ chính.
+E "Her best-known piece, 'Tar Beach,' shows..." → tên tác phẩm là cụm chen, có dấu phẩy ở cả hai đầu.
+#FSS E
+P An oud is a round-backed instrument with a short neck, and musicians from Morocco to Iraq play it. Its neck has no metal bars to show where the fingers should go. A beginner has to listen to every note and ______ the finger a little until the sound is right.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ move
+- moves || Sau "has to", động từ thứ hai nối bằng "and" cũng ở dạng nguyên mẫu như "listen".
+- moving || Dạng -ing không song song với "listen".
+- moved || Dạng quá khứ không đi với "has to".
+E "has to listen ... and move": hai động từ cùng đi sau "has to" nên cùng dạng nguyên mẫu.
+#FSS M
+P Rita Levi-Montalcini lost her post at the University of Turin in 1938 because she was Jewish. She went on with her work in her bedroom, where she studied the nerves of chicken embryos with a microscope and tools made from sewing needles. What she learned there ______ the basis of the discovery for which she received a Nobel Prize in 1986.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ became
+- become || Mệnh đề "What she learned there" là chủ ngữ số ít, và chuyện ở quá khứ nên không dùng "become".
+- becoming || Không chia nên câu không có động từ chính.
+- to become || Dạng "to" cũng không làm động từ chính được.
+E Chủ ngữ là cả mệnh đề "What she learned there"; đoạn kể chuyện quá khứ → became.
+#FSS M
+P A pingo is a hill with a heart of ice. It forms in frozen ground when water below is pushed up, freezes, and lifts the soil above it. Pingos grow only a few inches a year, but in the flat country near the Arctic Ocean, where there ______ few other hills, travelers have used them as landmarks for centuries.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ are
+- is || Chủ ngữ thật đứng sau: "few other hills", số nhiều.
+- has been || Cũng là số ít, không khớp với "hills".
+- being || Mệnh đề "where" cần một động từ chia.
+E Với "there", chủ ngữ nằm SAU động từ: "few other hills" số nhiều → are.
+#TRA M
+P Clothespins look as if they had not changed for two hundred years. The patent office in Washington tells another story. Between 1852 and 1887 alone, it gave out 146 patents for new kinds of clothespin. ______ only one of them, a pair of wooden legs held by a spring, is still found on every clothesline.
+Q Which choice completes the text with the most logical transition?
++ Of all these,
+- For this reason, || Có nhiều bằng sáng chế không phải là lý do khiến chỉ một loại còn lại.
+- In the same way, || Không có hai việc giống nhau; câu sau tách một loại ra khỏi số đông.
+- At that time, || Câu sau nói về hiện nay ("is still found"), không phải về những năm 1852 đến 1887.
+E 146 loại → "only one of them": TRONG TẤT CẢ số đó (Of all these), chỉ một loại còn dùng.
+#TRA M
+P The ocean sunfish is as heavy as a car and nearly as round as a plate. It was long thought to be a lazy animal that drifted wherever the sea carried it, since sailors always saw it lying on its side at the surface. Small cameras fastened to several sunfish have shown something else. ______ they dive hundreds of feet to hunt in cold water, again and again, and come up only to get warm.
+Q Which choice completes the text with the most logical transition?
++ In fact,
+- Likewise, || Câu sau trái với hình ảnh lười biếng trước đó, không giống nó.
+- Otherwise, || "Otherwise" nghĩa là "nếu không thì"; ở đây không có điều kiện nào.
+- As a result, || Việc lặn sâu không phải do camera gây ra; camera chỉ cho thấy nó.
+E Người ta tưởng cá lười trôi dạt; camera cho thấy khác → THỰC RA (In fact) chúng lặn săn mồi liên tục.
+#TRA M
+P Chien-Shiung Wu's experiment of 1957 had to be done at a temperature close to the lowest that is possible. The smallest leak would have ruined it. She and her team took the equipment apart and put it together again many times. ______ at two o'clock one morning in January, they were sure of the result and opened a bottle of wine that somebody had kept in a drawer.
+Q Which choice completes the text with the most logical transition?
++ At last,
+- By contrast, || Hai câu cùng một chuỗi việc, không có hai bên để đối lập.
+- For instance, || Việc ăn mừng không phải là ví dụ cho việc tháo lắp máy.
+- In general, || Câu sau kể một đêm cụ thể, không phải một quy luật chung.
+E Tháo ra lắp lại nhiều lần, rồi một đêm có kết quả chắc chắn → CUỐI CÙNG (At last).
+#SYN M
+N Badlands are areas of soft rock that rain has cut into sharp hills and deep valleys.
+N Farmers find badlands useless because almost nothing grows there.
+N Rain carries away about one inch of rock a year from the badlands of South Dakota.
+N As the rock is carried away, bones that were buried in it come to the surface.
+N Scientists have found fossils of early horses and rhinoceroses there.
+Q The student wants to explain why badlands are useful to scientists who study fossils. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ As rain carries away the soft rock of badlands, bones that were buried in it come to the surface.
+- Badlands are areas in which almost nothing grows, so farmers find them useless for raising food. || Nói vì sao nông dân chê, không nói ích lợi cho nhà khoa học.
+- Scientists have found fossils of early horses and rhinoceroses in the badlands of South Dakota. || Cho biết họ tìm được gì, nhưng chưa giải thích VÌ SAO ở đó dễ tìm.
+- In the badlands of South Dakota, rain has cut the soft rock into sharp hills and deep valleys. || Tả địa hình, không nối với hóa thạch.
+E "explain why... useful" → lý do: mưa cuốn đá đi làm xương lộ ra mặt đất.
+#SYN M
+N A derecho is a windstorm that moves in a straight line for at least 240 miles.
+N A tornado is a column of air that spins.
+N Both can have winds of more than 100 miles an hour.
+N Derechos usually last for several hours.
+N Most tornadoes last for less than ten minutes.
+Q The student wants to emphasize a similarity between derechos and tornadoes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Derechos, like tornadoes, can have winds that blow at more than 100 miles an hour.
+- Derechos move in a straight line for hundreds of miles, whereas tornadoes are columns of air that spin. || "Whereas" nêu điểm KHÁC về cách di chuyển.
+- Most tornadoes last for less than ten minutes, but derechos usually go on for several hours. || Điểm khác về thời gian, trong khi đề hỏi điểm giống.
+- A derecho is a windstorm that moves in a straight line and that usually lasts for several hours. || Chỉ nói về một loại bão, không có gì để so.
+E "similarity" → ghi chú có chữ "Both": gió trên 100 dặm một giờ.

@@ -1,6 +1,6 @@
 /** What ADSAT's dashboards read (Row Level Security decides which rows each person gets). */
 import { classDsat } from "@/lib/andsat/site";
-import type { Stats } from "@/lib/andsat/engine";
+import type { Mistake, Stats } from "@/lib/andsat/engine";
 import type { createClient } from "@/lib/supabase/server";
 import type { DsatCourse } from "@/lib/class-course";
 
@@ -33,6 +33,13 @@ export async function progressOf(supabase: Supa, ids?: string[]): Promise<{ read
   if (ids) q = q.in("user_id", ids);
   const { data, error } = await q.limit(2000);
   return { ready: !error, map: new Map(((data ?? []) as (Saved & { user_id: string })[]).map((r) => [r.user_id, r])) };
+}
+
+/** The whole error log of each student, for the reports. */
+export async function errorsOf(supabase: Supa, ids: string[]): Promise<Map<string, Record<string, Mistake>>> {
+  if (!ids.length) return new Map();
+  const { data } = await supabase.from("andsat_progress").select("user_id, err:data->err").in("user_id", ids);
+  return new Map(((data ?? []) as unknown as { user_id: string; err: Record<string, Mistake> | null }[]).map((r) => [r.user_id, r.err ?? {}]));
 }
 
 export async function resultsOf(supabase: Supa, ids: string[] | null, limit = 300): Promise<Result[]> {

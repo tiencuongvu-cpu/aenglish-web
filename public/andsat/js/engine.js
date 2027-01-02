@@ -142,7 +142,8 @@ function score(mods, hard) {
 function result(S) {
   const R = { id: S.id, kind: S.kind, key: S.key, name: S.name, date: Date.now(), mods: S.mods.map(m => ({ sec: m.sec, title: m.title, qs: m.qs, ans: m.ans, time: m.time, n: count(m) })), rR: S.rR, rM: S.rM };
   const r = S.mods.filter(m => m.sec === 'R'), m = S.mods.filter(m => m.sec === 'M');
-  if (['full', 'rw'].includes(S.kind)) R.rw = score(r, S.rR === 'H'); if (['full', 'math'].includes(S.kind)) R.math = score(m, S.rM === 'H'); if (R.rw && R.math) R.total = R.rw + R.math; return R;
+  if (['full', 'rw'].includes(S.kind)) R.rw = score(r, S.rR === 'H'); if (['full', 'math'].includes(S.kind)) R.math = score(m, S.rM === 'H'); if (R.rw && R.math) R.total = R.rw + R.math; 
+  const sk = R.sk = {}; S.mods.forEach(m => m.qs.forEach(id => { const q = get(id); if (!q) return; const o = sk[q.skill] = sk[q.skill] || [0, 0]; o[1]++; if (right(q, m.ans[id])) o[0]++; })); if (S.was) R.free = 1; return R;
 }
 /* practice sets */
 const poolRW = (sk, D, v) => RW.filter(q => !q.lock && !isMock(q) && (q.v || 1) <= v && sk.includes(q.skill) && D.includes(q.d));

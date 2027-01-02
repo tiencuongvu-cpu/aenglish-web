@@ -13,9 +13,9 @@ export default async function AdminFrame({ children }: { children: React.ReactNo
   return (
     <>
       <AdsatHeader name={profile.full_name} role="admin" />
-      <div className="container-x grid grid-cols-1 gap-6 py-6 sm:py-8 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-10">
+      <div className="container-x adesk grid grid-cols-1 gap-6 py-6 lg:grid-cols-[212px_minmax(0,1fr)] lg:gap-8 lg:py-0">
         <AdsatAdminNav n={{ waiting: waiting ?? 0, messages: msgs ?? 0, regs: regs ?? 0 }} />
-        <main className="min-w-0 space-y-8">{children}</main>
+        <main className="min-w-0 space-y-8 lg:py-6 has-[.desk]:lg:py-0">{children}</main>
       </div>
     </>
   );

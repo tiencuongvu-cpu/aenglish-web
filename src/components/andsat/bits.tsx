@@ -69,7 +69,7 @@ export function ScoreBars({ list, goal }: { list: Result[]; goal?: number }) {
   );
 }
 
-const plain = (s: string) => s.replace(/\$([^$]*)\$/g, "$1").replace(/\\(?:t|d)?frac\{([^}]*)\}\{([^}]*)\}/g, "$1/$2").replace(/\\[a-z]+|[{}]|\*\*/g, "").replace(/\s+/g, " ").trim();
+const plain = (s: string) => s.replace(/\$([^$]*)\$/g, "$1").replace(/\\(?:t|d)?frac\{([^}]*)\}\{([^}]*)\}/g, "$1/$2").replace(/\\[a-z]+|\\(?=[^a-z])|[{}]|\*\*/g, "").replace(/\s+/g, " ").trim();
 export function questionLine(id: string) {
   const q = Eng.get(id) as unknown as { sec: string; q?: string; p?: string; p1?: string; notes?: string[] } | null;
   const t = q ? plain((q.sec === "M" ? q.q : q.p || q.p1 || q.notes?.[0]) ?? "") : "";

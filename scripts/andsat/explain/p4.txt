@@ -162,7 +162,7 @@ M Chữ WHEN trong giả thuyết chỉ ra điều phải thay đổi trong thí
 
 @p4.19 292f8c
 S Luận điểm có hai phần: CHĂM đồ cũ, và GẮN với người từng dùng.
-S Chăm: "OIL the hinge twice a year". Gắn: "My MOTHER'S HAND is in that door".
+S Chăm: "OIL the hinge twice a year". Gắn: "My MOTHER'S HAND" vẫn còn trong cánh cửa ấy.
 S Đáp án D có đủ.
 A Mẹo đi nhẹ cho em bé ngủ, không có người xưa.
 B Mái nhà gắn với năm con sinh ra, nhưng không có việc chăm sóc, cũng không nhắc người từng dùng. Đáp án á quân.

@@ -1,0 +1,71 @@
+@id cid-2
+@sk CID
+@sec R
+@lv 1600
+@t Cực khó: ý chính và ý không nói thẳng
+@d Chọn ý chính vừa khít và đọc một đoạn truyện mà nhân vật nói dối rất khẽ.
+
+## Too narrow, too wide, too strong
+V Câu main idea cực khó cho ba đáp án sai theo ba kiểu rất quen.
+L **too narrow** → chỉ là một chi tiết
+L **too wide** → nói cho cả thế giới
+L **too strong** → thêm chữ no, only, all
+E The right answer is exactly as big as the text. || Đáp án đúng vừa khít với đoạn văn.
+?sat 1 X
+P {a:When geologist Hana Brandl mapped the dunes of the Verran coast, she expected the tallest ones to stand where the wind is strongest.} {b:Instead, they stood behind beaches where the wind is moderate but the sand is unusually dry.} {c:Strong wind, she found, moves damp sand poorly, while moderate wind moves dry sand with ease.}
+Q Which choice best states the main idea of the text?
+- Brandl found that the tallest dunes on the Verran coast stand behind beaches with moderate wind. || Đúng nhưng quá hẹp: thiếu lý do, là cát khô.
+- Moderate wind builds taller dunes than strong wind does on coasts around the world. || Quá rộng. Nghiên cứu chỉ nói về bờ biển Verran.
++ On the Verran coast, the dryness of the sand appears to affect the height of dunes more than the strength of the wind does.
+- Wind plays no role in the formation of the dunes of the Verran coast. || Quá mạnh. Gió vừa phải vẫn đưa cát khô đi.
+X Dự đoán là gió mạnh tạo cồn cao. Kết quả: cồn cao ở nơi cát khô. Lý do: gió mạnh khó đẩy cát ẩm. Vậy độ khô quan trọng hơn sức gió, ở Verran.
+K Ý chính phải chứa được cả câu cuối.
+
+> hl a b
+> hl b y
+V Cô ấy đoán gió mạnh thì cồn cát cao. Kết quả lại khác.
+> hl c g
+E The last sentence gives the reason. Dry sand matters more than strong wind. || Câu cuối cho lý do: cát khô quan trọng hơn gió mạnh.
+> ch A x
+V Đáp án A nói đúng, nhưng bỏ mất chuyện cát khô. Vậy là quá hẹp.
+E Choice B talks about the whole world. Choice D says no role. || Đáp án B nói về cả thế giới. Đáp án D nói gió không có vai trò gì.
+> ch B D x
+> ch C g
+V Đáp án C vừa đủ: đúng nơi, đúng nguyên nhân, và chữ appears rất cẩn thận.
+R Test each answer. Is it bigger or smaller than the text? || Thử từng đáp án: nó to hơn hay nhỏ hơn đoạn văn?
+
+## Read the quiet lie
+N what he **says** ≠ what he **does**
+V Đoạn truyện thì khác. Tác giả không giải thích gì cả, chỉ kể chuyện và để bạn tự nhận ra.
+E In fiction, compare what people say with what they do. || Trong truyện, hãy so lời nói với việc làm.
+?sat 2 X
+P Mr. Abel had wound the station clock every Sunday for thirty years, {a:and on the first Sunday after the station closed, he walked there and wound it again.} No train would be late by it now. {b:When his daughter asked where he had been, he said that he had gone to look for his gloves.} {c:They had been in his coat pocket all morning, and he had known it.}
+Q According to the text, what is true about Mr. Abel?
+- He goes back to the station because he has lost his gloves. || Đó là lời ông nói. Găng tay vẫn ở trong túi và ông biết điều đó.
+- He believes that the station will soon open again. || Đoạn văn không nhắc tới hy vọng nào như vậy.
+- He has been asked to take care of the clock after the station closes. || Không ai yêu cầu ông. Ông tự đi.
++ He gives his daughter a reason for his walk that is not the real one.
+X Ông nói đi tìm găng tay, nhưng găng tay ở trong túi và ông biết. Vậy lý do ông đưa ra không phải lý do thật.
+K Lời nói và sự thật lệch nhau ở câu cuối.
+
+> hl a b
+V Ga đã đóng cửa rồi mà ông vẫn tới lên dây đồng hồ.
+> hl b y
+> hl c r
+E He says he is looking for his gloves. But he knows where they are. || Ông nói đi tìm găng tay. Nhưng ông biết chúng ở đâu.
+> ch A x
+V Đáp án A tin lời ông kể, nên rơi ngay vào bẫy.
+E Nobody asks him to go, and nobody says the station will open again. || Không ai nhờ ông đi, và không ai nói ga sẽ mở lại.
+> ch B C x
+> ch D g
+V Đáp án D không đoán xem ông buồn hay nhớ nghề. Nó chỉ nói đúng cái có trong đoạn.
+C Trong truyện, **cảm xúc** mình đoán ra có thể hợp lý, nhưng đáp án phải dựa vào **câu chữ**.
+
+## Recap in English
+N **1.** Same size as the text.
+E One. The main idea is the same size as the text. || Ý chính to bằng đoạn văn.
+N **2.** Be careful with strong words.
+E Two. Be careful with strong words. || Cẩn thận với từ mạnh.
+N **3.** Words against actions.
+E Three. In fiction, compare words with actions. || Trong truyện, so lời nói với hành động.
+V Đọc văn học tiếng Anh thấy khó thì cứ hỏi ba câu: ai, làm gì, và nói có thật không.

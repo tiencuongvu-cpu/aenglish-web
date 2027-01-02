@@ -11,7 +11,7 @@ const GROUPS: [string, Item[]][] = [
   ["Con người", [["/andsat/admin/people", "Chờ duyệt", "waiting"], ["/andsat/admin/danh-sach", "Danh sách"], ["/andsat/admin/giao-vien", "Giáo viên"], ["/andsat/admin/students", "Tiến độ học sinh"]]],
   ["Lớp và học phí", [["/andsat/admin/classes", "Lớp ADSAT"], ["/andsat/admin/bao-cao", "Báo cáo lớp"], ["/andsat/admin/fees", "Thu, chi"], ["/andsat/admin/uu-dai", "Học phí và ưu đãi"]]],
   ["Học liệu", [["/andsat/admin/bank", "Ngân hàng câu hỏi"], ["/andsat/admin/thong-ke", "Thống kê học liệu"], ["/andsat/index.html#giao-vien", "Ra đề và in phiếu"], ["/andsat/index.html#sach", "Tủ sách"], ["/andsat/index.html#khoa-hoc", "Hai khóa học"], ["/andsat/index.html#de-chinh-thuc", "Đề chính thức"]]],
-  ["Trang web", [["/andsat/admin/noi-dung", "Chữ trên trang"], ["/andsat/admin/email", "Email tự động"]]],
+  ["Trang web", [["/andsat/admin/noi-dung", "Chữ trên trang"], ["/andsat/admin/bang-vang", "Bảng vàng"], ["/andsat/admin/email", "Email tự động"]]],
   ["Hệ thống", [["/andsat/admin/sao-luu", "Sao lưu"], ["/andsat/admin/don-dep", "Dọn dẹp"], ["/andsat/admin/huong-dan", "Hướng dẫn"]]],
 ];
 

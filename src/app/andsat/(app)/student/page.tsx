@@ -12,14 +12,16 @@ import { A, requireAdsat } from "@/lib/andsat/site";
 import { DSAT_COURSES } from "@/lib/class-course";
 import { getAdsat } from "@/lib/andsat/settings";
 import { dmy, owed, vndVi } from "@/lib/fees";
+import { badges } from "@/lib/andsat/awards";
 import { loadFees } from "@/lib/fees-data";
+import { loadPoints } from "@/lib/points-data";
 
 export const metadata = { title: "Trang của tôi" };
 const NOTE: Record<string, string> = { praise: "Lời khen", advice: "Lời khuyên", reminder: "Nhắc" };
 
 export default async function StudentHome() {
   const { supabase, user, profile } = await requireAdsat("student");
-  const [classes, { data: prog, error }, results, { data: com }, { data: notes }, { data: marks }, feeData, parent, words] = await Promise.all([
+  const [classes, { data: prog, error }, results, { data: com }, { data: notes }, { data: marks }, feeData, parent, words, points] = await Promise.all([
     dsatClasses(supabase),
     supabase.from("andsat_progress").select("data, stats").eq("user_id", user.id).maybeSingle(),
     resultsOf(supabase, [user.id], 40),
@@ -29,6 +31,7 @@ export default async function StudentHome() {
     loadFees(supabase, { studentId: user.id }),
     loadParentState(supabase, user.id),
     getAdsat(),
+    loadPoints(supabase),
   ]);
   const cids = classes.map((c) => c.id);
   const none = Promise.resolve({ data: [] as never[] });
@@ -52,6 +55,7 @@ export default async function StudentHome() {
   const w = week(st), sc = latestScore(results), doneToday = st.days?.[today()] ?? 0;
   const due = Object.values(data?.err ?? {}).filter((e) => !e.done && e.due <= today()).length;
   const says = data ? Eng.insight(data).slice(0, 4) : [];
+  const got = badges(st, results, today()).filter((b) => b.got);
   const course = classes[0]?.course ?? "S15";
   const plan = (course === "S16" ? Content.COURSE : Content.COURSE15).weeks;
   return (
@@ -123,6 +127,15 @@ export default async function StudentHome() {
           <a href={A(course === "S16" ? "khoa-1600" : "khoa-1400")} className="btn mt-4">Mở giáo trình</a>
         </section>
         {results.length > 0 && <section><h2 className="h2 text-2xl">Các bài đã làm</h2><div className="card mt-4"><ResultTable list={results.slice(0, 15)} /></div><p className="mt-3"><Link href="/andsat/bai-da-lam" className="font-bold text-brand-700 underline">Xem mọi bài đã làm</Link></p></section>}
+        {profile.status === "active" && (
+          <section>
+            <h2 className="h2 text-2xl">Điểm thưởng và huy hiệu</h2>
+            <div className="card mt-4 flex flex-wrap items-center justify-between gap-4">
+              <p>{points ? <><b className="font-display text-2xl">{points.balance} điểm.</b> </> : ""}{got.length ? `Huy hiệu: ${got.map((b) => b.name).join(", ")}.` : "Học 3 ngày liền là có huy hiệu đầu tiên."}</p>
+              <p className="flex flex-wrap gap-2"><Link href="/andsat/diem-thuong" className="btn">Xem điểm thưởng</Link><Link href="/andsat/ho-so" className="btn-soft">In hồ sơ học tập</Link></p>
+            </div>
+          </section>
+        )}
         <section><h2 className="h2 text-2xl">30 kỹ năng của tôi</h2><div className="card mt-4"><SkillMap sk={st.sk} /></div></section>
       </main>
     </>

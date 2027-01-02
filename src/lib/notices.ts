@@ -79,7 +79,7 @@ const vnDay = (t: number) => new Date(t + 7 * 3600_000).toISOString().slice(0, 1
 const first = (name: string) => name.trim().split(/\s+/).pop() || "there";
 const LIMIT_PER_RUN = 60;
 
-type Person = { id: string; full_name: string; status: string; is_test: boolean; parent_email: string | null };
+type Person = { id: string; full_name: string; status: string; is_test: boolean; parent_email: string | null; school?: string | null };
 
 export function studentFooter() {
   const link = `${SITE}/student?tab=work#email-notices`;
@@ -219,7 +219,7 @@ export async function collectNotices(cfg: NoticeConfig, now = Date.now()): Promi
 
   const ids = [...new Set(raw.map((r) => r.sid))];
   const [{ data: people, error: pErr }, { data: prefs, error: prefErr }, { data: links }, emails] = await Promise.all([
-    db.from("profiles").select("id, full_name, status, is_test, parent_email").in("id", ids).eq("role", "student"),
+    db.from("profiles").select("*").in("id", ids).eq("role", "student"),
     db.from("email_prefs").select("student_id, notices, parent_notices").in("student_id", ids),
     db.from("parent_links").select("student_id, token").in("student_id", ids),
     loadContactEmails(ids),
@@ -239,7 +239,7 @@ export async function collectNotices(cfg: NoticeConfig, now = Date.now()): Promi
     const recipients: ("student" | "parent")[] = r.kind === "report_new" ? ["parent"] : r.kind === "class_soon" ? ["student"] : ["student", "parent"];
     for (const rc of recipients) {
       if (done.has(`${r.kind}|${r.ref}|${r.sid}|${rc}`)) continue;
-      const base = { kind: r.kind, ref: r.ref, studentId: r.sid, student: name, recipient: rc, about: r.about, dsat: r.dsat };
+      const base = { kind: r.kind, ref: r.ref, studentId: r.sid, student: name, recipient: rc, about: r.about, dsat: r.dsat || (r.kind === "report_new" && p.school === "adsat") };
       let skip: string | undefined;
       const to = rc === "student" ? (emails.get(r.sid)?.email ?? null) : (p.parent_email ?? null);
       if (p.is_test) skip = "test account";
@@ -252,7 +252,8 @@ export async function collectNotices(cfg: NoticeConfig, now = Date.now()): Promi
       else if (rc === "student" && pr && pr.notices === false) skip = "student turned them off";
       // Parent copies of late homework only if the parent has a page to look at.
       const footer = rc === "student" ? studentFooter() : parentFooter(tok ?? "");
-      const m = r.dsat ? adsatNotice(r.kind, rc, name, r.detail, tok) : noticeMessage(r.kind, rc, name, r.detail, footer, tok);
+      const dsat = r.dsat || (r.kind === "report_new" && p.school === "adsat");
+      const m = dsat ? adsatNotice(r.kind, rc, name, r.detail, tok) : noticeMessage(r.kind, rc, name, r.detail, footer, tok);
       items.push({ ...base, to, ...m, skip, detail: r.detail, tok } as Notice & { detail: Record<string, string>; tok?: string });
     }
   }

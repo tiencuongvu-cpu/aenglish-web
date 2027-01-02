@@ -1,0 +1,78 @@
+@id coq-2
+@sk COQ
+@sec R
+@lv 1600
+@t Cực khó: bảng số và một claim có hai nửa
+@d Bốn đáp án đều đúng số liệu, nhưng chỉ một đáp án chứng minh đủ claim.
+
+## Four true answers
+L đúng số liệu, sai việc → loại
+L đúng một nửa claim → loại
+L đủ cả hai nửa → chọn
+V Ở mức cực khó, cả bốn đáp án đều đọc đúng bảng. Soi con số không giúp gì nữa.
+E The question is not, is it true? The question is, does it prove the claim? || Câu hỏi không phải là "có đúng không", mà là "có chứng minh claim không".
+V Vậy nên đọc claim trước, và đếm xem nó có mấy nửa.
+?sat 1 X
+P In April, a city museum stopped charging for admission. {a:The director claims that free admission brought in more visitors,} {b:but that nearly all of the increase came from people who live close to the museum.}
+T Average visitors per day
+R Distance from museum | March | May
+R Under 5 km | 120 | 210
+R 5 to 20 km | 90 | 96
+R Over 20 km | 60 | 62
+Q Which choice best describes data from the table that support the director's claim?
+- In May, more visitors came from under 5 km away than from the other two distances combined. || Đúng ($210 > 158$), nhưng chỉ nói về tháng 5, không cho thấy mức tăng.
+- The average number of visitors from 5 to 20 km away rose from 90 to 96 per day. || Có tăng, nhưng đây không phải nhóm ở gần.
+- In March, the museum already had twice as many visitors from under 5 km away as from over 20 km away. || Đúng, nhưng đó là trước khi miễn phí.
++ Visitors from under 5 km away rose from 120 to 210 per day, while visitors from the two other groups together rose by only 8.
+X Claim có hai nửa: tổng số khách tăng, và gần như toàn bộ mức tăng đến từ người ở gần. Nhóm gần tăng 90, hai nhóm kia tăng $6 + 2 = 8$.
+K "Increase" là một sự thay đổi, nên cần cả tháng 3 lẫn tháng 5.
+
+> hl a y
+> hl b b
+V Claim nói về increase, tức là mức tăng. Muốn thấy tăng thì phải có cả tháng ba và tháng năm.
+E Choices A and C each use only one month. || Đáp án A và C mỗi cái chỉ dùng một tháng.
+> ch A C x
+V Đáp án B có tăng đấy, nhưng lại là nhóm ở xa hơn.
+> ch B x
+E Choice D compares the increase near the museum with the increase everywhere else. || Đáp án D so mức tăng ở gần với mức tăng ở mọi nơi khác.
+> ch D g
+V Ở gần tăng chín mươi, còn lại chỉ tăng tám. Đủ cả hai nửa.
+R An increase needs two times. || Muốn nói tăng thì cần hai thời điểm.
+
+## A claim about a condition
+N The effect **depends on** the condition.
+V Dạng hai khó hơn: tác dụng của cái này còn tùy vào cái kia.
+E You need the effect with the condition, and the effect without it. || Cần tác dụng khi có điều kiện, và tác dụng khi không có điều kiện.
+?sat 2 X
+P A team grew tomato plants in wet soil and in dry soil, with and without a new fertilizer. {a:The team concluded that the fertilizer does much more for plants that get enough water than for plants that do not.}
+T Average height after six weeks (cm)
+R Soil | No fertilizer | Fertilizer
+R Wet | 20 | 31
+R Dry | 12 | 13
+Q Which choice best describes data from the table that support the team's conclusion?
+- The tallest plants, which averaged 31 cm, received both water and fertilizer. || Đúng, nhưng có thể chỉ vì nước. Chưa tách được tác dụng của phân bón.
++ Fertilizer was linked to an 11 cm difference in average height in wet soil but only a 1 cm difference in dry soil.
+- Plants in wet soil were taller on average than plants in dry soil, both with and without fertilizer. || Đúng, nhưng đây là tác dụng của nước.
+- In dry soil, plants that received fertilizer averaged 13 cm, compared with 12 cm for plants that did not. || Mới có nửa đất khô, chưa so với đất ướt.
+X Cần so hai khoảng chênh: đất ướt $31 - 20 = 11$, đất khô $13 - 12 = 1$.
+K Tác dụng là một hiệu số. Claim này cần hai hiệu số.
+
+> hl a y
+V Tác dụng của phân bón là một hiệu số. Claim này so hai tác dụng, nên cần tới hai hiệu số.
+E In wet soil, the difference is eleven. In dry soil, it is only one. || Ở đất ướt chênh 11. Ở đất khô chỉ chênh 1.
+> ch D x
+V Đáp án D chỉ có đất khô, mới được một nửa.
+> ch A C x
+V Đáp án A nghe rất thuyết phục, nhưng biết đâu cây cao chỉ nhờ nước.
+> ch B g
+V Đáp án B dùng cả bốn con số trong bảng, gom lại thành hai mức chênh.
+C Claim có chữ **more than** hay **depends on**: đáp án phải **so hai mức chênh**.
+
+## Recap in English
+N **1.** All four may be true.
+E One. All four answers may be true. || Cả bốn đáp án có thể đều đúng.
+N **2.** Change needs two times.
+E Two. A change needs two times. || Sự thay đổi cần hai thời điểm.
+N **3.** An effect is a difference.
+E Three. An effect is a difference between two numbers. || Tác dụng là hiệu của hai con số.
+V Lần sau gặp bảng, hãy đọc claim xong rồi mới được nhìn số nhé.

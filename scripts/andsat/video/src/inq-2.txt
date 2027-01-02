@@ -1,0 +1,109 @@
+@id inq-2
+@sk INQ
+@sec M
+@lv 1600
+@t Cực khó: bất phương trình và miền nghiệm
+@d Giá trị lớn nhất ở góc miền, dấu bị lật ngầm và câu hỏi về góc phần tư.
+
+## The corner decides
+G x=-2..7 y=-6..10 h=380 alt=Miền_nghiệm_giữa_hai_đường
+poly !r y fill | -1,-4 4,1 -0.5,10 -2,10 -2,-5
+ln !a b bold | -0.5,10 7,-5
+ln !b r bold | -2,-5 7,4
+pt c g | 4,1 | (4, 1) | 10,4
+
+V Đây là system of inequalities. Vùng vàng là tất cả nghiệm.
+E The greatest x is at the corner. || Giá trị x lớn nhất nằm ở góc.
+> show c
+V Muốn tìm góc, mình cho hai đường bằng nhau.
+?sat 1 H
+Q The point $(a, b)$ is a solution to the system of inequalities below in the xy-plane. What is the greatest possible value of $a$?
+N $y \le -2x + 9$
+N $y \ge x - 3$
+- $1$ || Đây là tung độ của góc, tức là $b$.
+- $3$ || Đây là chỗ đường $y = x - 3$ cắt trục $x$.
++ $4$
+- $4.5$ || Đây là chỗ đường $y = -2x + 9$ cắt trục $x$. Tại đó $y = 0 < 1.5$, nên sai bất phương trình thứ hai.
+X Cần có một giá trị $y$ nằm giữa: $x - 3 \le -2x + 9$.
+X $3x \le 12$, nên $x \le 4$. Tại $x = 4$, $y = 1$ thỏa cả hai.
+K Giá trị lớn nhất nằm ở giao điểm của hai đường biên.
+
+M $x - 3 \le -2x + 9$
+V Cái dưới phải nhỏ hơn hoặc bằng cái trên. Chuyển vế là ba x nhỏ hơn hoặc bằng mười hai.
+M $x \le 4$
+> ch B D x
+V Ở góc đó y bằng một. Đề hỏi a, tức là x, nên đừng chọn một.
+> ch A x
+> ch C g
+R For a greatest or least value, check the corner. || Tìm giá trị lớn nhất hay nhỏ nhất thì xét góc.
+
+## The hidden flip
+N $ax + 8 < 2$ → nghiệm là $x > 3$
+V Nhìn kỹ nhé: đề cho dấu nhỏ hơn, mà nghiệm lại là lớn hơn.
+E The sign flipped, so we divided by a negative number. || Dấu đã lật. Vậy ta đã chia cho một số âm.
+?sat 2 X
+Q In the inequality $ax + 8 < 2$, $a$ is a constant. The solution to the inequality is $x > 3$. What is the value of $a$?
+- $-\dfrac{10}{3}$ || Bạn cộng 8 với 2 thay vì trừ.
++ $-2$
+- $2$ || Với $a = 2$, nghiệm là $x < -3$.
+- $\dfrac{10}{3}$ || Bạn vừa cộng nhầm 8 vào 2, vừa bỏ quên dấu âm.
+X $ax < -6$. Nghiệm có dấu ngược lại nên $a$ âm, và $x > \dfrac{-6}{a}$.
+X $\dfrac{-6}{a} = 3$, nên $a = -2$. Thử lại: $-2x < -6$ cho $x > 3$.
+K Dấu lật là lời nhắn: hệ số âm.
+
+V Chuyển tám sang, được a x nhỏ hơn âm sáu.
+M $ax < -6$
+> ch C D x
+V Dấu bị lật nên a phải âm. Hai đáp án dương rớt ngay, chưa cần tính gì.
+M $\dfrac{-6}{a} = 3 \;\Rightarrow\; a = -2$
+> ch A x
+> ch B g
+E A flipped sign tells you that a is negative. || Dấu bị lật cho biết a là số âm.
+
+## Which quadrants?
+N I: $x > 0$, $y > 0$
+N II: $x < 0$, $y > 0$
+N III: $x < 0$, $y < 0$
+N IV: $x > 0$, $y < 0$
+V Dạng cuối hỏi miền nghiệm nằm ở góc phần tư nào. Cứ vẽ phác ra là thấy.
+E You only need the signs of x and y. || Bạn chỉ cần biết dấu của x và y.
+?sat 3 X
+Q The solutions to the system of inequalities below are graphed in the xy-plane. Which quadrants contain solutions to the system?
+N $y \ge 2x + 6$
+N $y \le -x - 3$
+- Quadrant III only || Tại $x = -5$, $y$ có thể bằng 1, tức là cũng có nghiệm ở góc phần tư II.
+- Quadrants I and II only || Mọi nghiệm đều có $x \le -3$, nên không có nghiệm nào ở góc phần tư I.
+- Quadrants I, II, and III only || Giao điểm ở $x = -3$, miền nghiệm mở về bên trái, không sang phía $x$ dương.
++ Quadrants II and III only
+X $2x + 6 \le -x - 3$ cho $x \le -3$. Mọi nghiệm nằm bên trái trục $y$.
+X Tại $x = -5$: $-4 \le y \le 2$, có cả $y$ dương lẫn $y$ âm. Vậy là góc phần tư II và III.
+K Tìm khoảng của $x$ trước, rồi thử một giá trị $x$.
+
+G x=-9..5 y=-9..7 h=400 alt=Hai_đường_và_miền_nghiệm_bên_trái
+poly s y fill | -3,0 -9,6 -9,-9 -7.5,-9
+ln !a b bold | -7.5,-9 0.5,7
+ln !b r bold | -9,6 5,-8
+tx !q1 k | 3,4 | I
+tx !q2 k | -4,4 | II
+tx !q3 k | -2.5,-6 | III
+tx !q4 k | 3,-3 | IV
+
+M $2x + 6 \le -x - 3 \;\Rightarrow\; x \le -3$
+> show s
+V Mọi nghiệm đều nằm bên trái âm ba. Vậy bên phải trục y không có gì hết.
+> ch B C x
+E Now test one value. Let x be negative five. || Giờ thử một giá trị: cho x bằng −5.
+M $x = -5:\; -4 \le y \le 2$
+V Ở đó y chạy từ âm bốn tới hai, có cả âm lẫn dương.
+> ch A x
+> ch D g
+V Vậy miền nghiệm nằm ở cả góc phần tư thứ hai và thứ ba.
+
+## Recap in English
+N **1.** Greatest or least: look at the corner.
+E One. For the greatest value, look at the corner. || Tìm giá trị lớn nhất thì nhìn vào góc.
+N **2.** A flipped sign means a negative.
+E Two. A flipped sign means a negative coefficient. || Dấu lật nghĩa là hệ số âm.
+N **3.** Find the range of x, then test.
+E Three. Find the range of x, then test one value. || Tìm khoảng của x rồi thử một giá trị.
+V Hai câu trong bài này chỉ cần phác hình là loại được một nửa đáp án rồi đó.

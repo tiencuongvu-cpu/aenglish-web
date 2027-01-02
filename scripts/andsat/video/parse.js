@@ -33,7 +33,7 @@ function figure(head, items, err) {
     else err('figure item ' + kind);
     h += `<g data-h="${id}"${vis ? '' : ' class="off"'}>${s}</g>`;
   }
-  return `<svg class="vfig" viewBox="-6 -6 ${W + 12} ${H + 12}" role="img" aria-label="${escx(o.alt || 'Hình minh họa').replace(/~/g, ' ')}">${h}</svg>`;
+  return `<svg class="vfig" viewBox="-6 -6 ${W + 12} ${H + 12}" role="img" aria-label="${escx(o.alt || 'Hình minh họa').replace(/[~_]/g, ' ')}">${h}</svg>`;
 }
 function parse(file) {
   const L = fs.readFileSync(file, 'utf8').split(/\r?\n/), M = {}, ev = [], qs = []; let i = 0, lastSat = null;

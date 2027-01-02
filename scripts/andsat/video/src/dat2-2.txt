@@ -1,0 +1,120 @@
+@id dat2-2
+@sk DAT2
+@sec M
+@lv 1600
+@t Cực khó: đọc đường hồi quy và mô hình mũ
+@d Điểm nằm dưới đường nói gì, đổi tháng ra năm và phần trăm tăng của nửa chu kỳ.
+
+## Above the line, below the line
+G x=0..8 y=0..14 h=360 ly=2 sy=2 alt=Biểu_đồ_phân_tán_bảy_điểm_và_đường_hồi_quy
+ln !l b bold | 0,2 8,14
+pt !a k | 1,4
+pt !b k | 2,4
+pt !c k | 3,8
+pt !d k | 4,6
+pt !e k | 5,9
+pt !f k | 6,12
+pt !g k | 7,11
+ln r1 r bold | 4,6 4,8
+
+V Trên hình có một đường xanh, gọi là line of best fit. Mỗi chấm là giá trị thật, còn đường xanh là giá trị dự đoán.
+E Pick one dot, and go straight up or down to the line. || Chọn một chấm, rồi đi thẳng lên hoặc xuống tới đường.
+> show r1
+V Chấm này nằm dưới đường. Vậy đường này đoán cao hơn thực tế.
+? Chấm nằm **trên** đường nghĩa là gì?
++ Giá trị thật lớn hơn giá trị dự đoán. || Đúng. Chấm là giá trị thật, và nó cao hơn đường.
+- Giá trị dự đoán lớn hơn giá trị thật. || Đó là chấm nằm dưới đường.
+- Dữ liệu bị đo sai. || Lệch khỏi đường là chuyện bình thường.
+
+?sat 1 H
+T Data and line of best fit y = 1.5x + 2
+R x | Actual y
+R 1 | 4
+R 2 | 4
+R 3 | 8
+R 4 | 6
+R 5 | 9
+R 6 | 12
+R 7 | 11
+Q The table shows 7 data points. An equation of the line of best fit for the data is $y = 1.5x + 2$. For how many of the data points is the y-value predicted by the line greater than the actual y-value?
+- $2$ || Bạn chỉ đếm các điểm lệch rõ nhất. Điểm $x = 2$ và $x = 5$ cũng nằm dưới đường.
+- $3$ || Đây là số điểm nằm trên đường, tức là giá trị thật lớn hơn.
++ $4$
+- $7$ || Không phải điểm nào cũng nằm dưới đường.
+X Giá trị dự đoán lần lượt: $3.5, 5, 6.5, 8, 9.5, 11, 12.5$.
+X So với giá trị thật $4, 4, 8, 6, 9, 12, 11$: dự đoán lớn hơn ở $x = 2, 4, 5, 7$. Có 4 điểm.
+K Dự đoán lớn hơn nghĩa là chấm nằm dưới đường.
+D Nhập bảng vào Desmos, vẽ $y = 1.5x + 2$ rồi đếm chấm nằm dưới đường.
+
+G x=0..8 y=0..14 h=360 ly=2 sy=2 alt=Các_điểm_nằm_dưới_đường_được_tô_đỏ
+ln !l b bold | 0,2 8,14
+pt !a k | 1,4
+pt b r | 2,4
+pt !c k | 3,8
+pt d r | 4,6
+pt e r | 5,9
+pt !f k | 6,12
+pt g r | 7,11
+
+E Predicted is greater when the dot is below the line. || Dự đoán lớn hơn khi chấm nằm dưới đường.
+> show b d e g
+V Nhập bảng vào Desmos rồi đếm chấm nằm dưới là xong. Có bốn chấm.
+> ch A B D x
+> ch C g
+V Đáp án B đếm ngược, tức là đếm những chấm nằm trên.
+
+## Months or years?
+N $h = 0.6m + 60$, với $m$ tính bằng **tháng**
+V Dạng hai: đề đổi đơn vị của biến, rồi hỏi phương trình mới.
+E One year is twelve months. So m is twelve t. || Một năm là 12 tháng, nên m = 12t.
+?sat 2 H
+Q The equation $h = 0.6m + 60$ models the height $h$, in centimeters, of a plant $m$ months after it was moved to a garden. Which equation models the height of the plant, in centimeters, $t$ years after it was moved?
+- $h = 0.05t + 60$ || Bạn chia cho 12. Một năm cây phải cao thêm nhiều hơn một tháng.
+- $h = 0.6t + 60$ || Chỉ đổi tên chữ cái, chưa đổi đơn vị.
++ $h = 7.2t + 60$
+- $h = 7.2t + 720$ || Chiều cao lúc đầu vẫn là 60 cm, không nhân với 12.
+X $m = 12t$, nên $h = 0.6(12t) + 60 = 7.2t + 60$.
+K Thử một năm: $m = 12$ cho $h = 67.2$. Chỉ một đáp án cho $67.2$ khi $t = 1$.
+
+M $h = 0.6(12t) + 60$
+V Thế mười hai t vào chỗ m. Không phẩy sáu nhân mười hai là bảy phẩy hai.
+M $h = 7.2t + 60$
+> ch A B x
+E The starting height does not change. || Chiều cao ban đầu không đổi.
+> ch D x
+> ch C g
+V Muốn chắc thì thử một năm, tức là mười hai tháng. Hai equation phải ra cùng một con số.
+R Replace the variable, not the numbers around it. || Thay biến, đừng đụng vào các số xung quanh.
+
+## Half of the period
+N **× 4** mỗi **6** giờ
+M $N \xrightarrow{3\text{ giờ}} \;?\; \xrightarrow{3\text{ giờ}} 4N$
+V Dạng cuối là exponential. Sáu giờ gấp bốn, vậy ba giờ gấp mấy?
+E Two equal steps multiply to four. So each step is two. || Hai bước bằng nhau nhân lại thành 4, nên mỗi bước là 2.
+?sat 3 X
+Q The population of a bacteria culture grows exponentially. Every 6 hours, the population is multiplied by 4. By what percent does the population increase every 3 hours?
+- $50\%$ || Tăng 50% mỗi 3 giờ thì sau 6 giờ chỉ gấp $1.5^2 = 2.25$ lần.
++ $100\%$
+- $150\%$ || Bạn lấy mức tăng 300% của 6 giờ rồi chia đôi. Tăng theo cấp số nhân thì không chia đôi được.
+- $200\%$ || Gấp 2 lần là bằng 200% của số cũ, tức là chỉ tăng thêm 100%.
+X Gọi $r$ là hệ số nhân mỗi 3 giờ: $r^2 = 4$, nên $r = 2$.
+X Gấp 2 lần nghĩa là tăng thêm đúng bằng số ban đầu: tăng $100\%$.
+K Hệ số nhân trước, rồi mới đổi sang phần trăm tăng.
+
+M $r \cdot r = 4 \;\Rightarrow\; r = 2$
+> ch A C x
+V Vậy ba giờ thì gấp đôi. Nhưng đề hỏi tăng bao nhiêu phần trăm, nên phải cẩn thận.
+E Doubling means an increase of one hundred percent. || Gấp đôi nghĩa là tăng 100%.
+> ch D x
+> ch B g
+V Từ một trăm lên hai trăm là tăng thêm một trăm, nên là một trăm percent.
+C Gấp **hai** lần là tăng [[**100%**|một trăm phần trăm]]. Gấp **ba** lần là tăng [[**200%**|hai trăm phần trăm]].
+
+## Recap in English
+N **1.** Below the line: predicted is greater.
+E One. Below the line, the prediction is greater. || Dưới đường thì dự đoán lớn hơn.
+N **2.** Replace the variable carefully.
+E Two. Replace the variable, and check one value. || Thay biến rồi thử một giá trị.
+N **3.** Exponential steps multiply.
+E Three. Exponential steps multiply. They do not add. || Bước của hàm mũ thì nhân, không cộng.
+V Nhớ phân biệt multiplied by với increased by, chỗ này mất điểm oan nhiều lắm.

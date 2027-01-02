@@ -61,7 +61,7 @@ function apply(e, live) {
     case 'hl': each(e.id, x => { x.classList.remove('y', 'g', 'r', 'b', 'x', 'u'); if (e.c !== 'off') { x.classList.add(e.c); if (live) { const box = x.closest('.vl,.vr'); if (box) reveal(x, box); } } }); break;
     case 'show': each(e.id, x => { x.classList.remove('off'); if (live) { x.classList.add('go'); const f = x.closest('.vb'); if (f) reveal(f, f.parentNode); } }); break;
     case 'hide': each(e.id, x => x.classList.add('off')); break;
-    case 'ch': each(e.id, x => { x.classList.remove('cx', 'cg', 'cy'); if (e.c !== 'off') x.classList.add('c' + e.c); if (live) reveal(x, x.closest('.vr')); }); break;
+    case 'ch': each(e.id, x => { const box = x.closest('.vr'); if (!box) return; /* a point A in a figure is not choice A */ x.classList.remove('cx', 'cg', 'cy'); if (e.c !== 'off') x.classList.add('c' + e.c); if (live) reveal(x, box); }); break;
     case 'sat': { const q = VD.qs[e.id]; $('.vl').innerHTML = ''; $('.vr').innerHTML = ''; $('.vbd').classList.remove('two2'); $('.vr').scrollTop = $('.vl').scrollTop = 0; if (q.sec === 'R') add(satLeft(q), 'l', live); if (!live && P.ans[e.id] === undefined) P.ans[e.id] = -1; drawSat(e, add('', 'r', live)); chap(); P.from = P.au.currentTime; if (P.ans[e.id] === undefined) { P.wait = e; P.t0 = Date.now(); return true; } break; }
     case 'ask': { if (!live && P.ans[e.key] === undefined) P.ans[e.key] = -1; const d = add('', 'r', live); drawAsk(e, d); if (live) reveal(d, $('.vr')); if (P.ans[e.key] === undefined) { P.wait = e; return true; } break; }
   }

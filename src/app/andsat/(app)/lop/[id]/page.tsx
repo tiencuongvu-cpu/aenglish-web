@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ClassBoard from "@/components/andsat/ClassBoard";
 import Docs from "@/components/andsat/Docs";
 import { classDocs } from "@/lib/andsat/hand-in";
 import { notFound, redirect } from "next/navigation";
@@ -45,7 +46,9 @@ export default async function MyClass({ params }: { params: Promise<{ id: string
           <h2 className="h2 text-2xl">Bài thầy cô giao</h2>
           {(tasks ?? []).length ? <ul className="card mt-4 divide-y divide-line">{(tasks ?? []).map((t) => { const d = done.get(t.id); return <li key={t.id} className="flex flex-wrap items-center justify-between gap-3 py-3"><div><b>{t.title}</b><p className="text-sm text-mute">{t.due_at ? `Hạn ${timeVi(t.due_at)}` : "Không có hạn"}</p></div>{t.ielts_item === "own" ? <Link href={`/andsat/bai-nop/${t.id}`} className={d ? "btn-soft" : "btn"}>{!d ? "Làm bài" : !d.graded_at ? "Đã nộp, chờ chấm" : d.score === null ? "Xem nhận xét" : `${d.score}/${t.max_score}, xem nhận xét`}</Link> : d ? <a href={(d.attempt_path as string | null) ?? A(`giao-${t.id}`)} className="btn-soft">{t.max_score === 10 ? `${d.score ?? 0}/10` : `${d.score ?? 0} điểm`}, xem chữa bài</a> : <a href={A(`giao-${t.id}`)} className="btn">Làm bài</a>}</li>; })}</ul> : <p className="mt-3">Chưa có bài nào.</p>}
         </section>
+        <ClassBoard classId={id} me={user.id} />
         {docs.length > 0 && <section><h2 className="h2 text-2xl">Tài liệu của lớp</h2><div className="card mt-4"><Docs list={docs} /></div></section>}
+        <p><Link href={`/andsat/chung-nhan/${id}`} className="font-bold text-brand-700 underline">Chứng nhận hoàn thành khóa học</Link></p>
       </main>
     </>
   );

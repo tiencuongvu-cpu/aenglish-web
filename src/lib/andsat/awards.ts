@@ -17,7 +17,7 @@ const FAMILIES: Family[] = [
   ["streak", [3, 7, 14, 30, 60], (n) => `${n} ngày liền`, (n) => `Học ${n} ngày liên tục`],
   ["n", [100, 500, 1500, 4000], (n) => `${n} câu`, (n) => `Làm ${n} câu`],
   ["mock", [1, 5, 15, 30], (n) => (n === 1 ? "Mock test đầu tiên" : `${n} mock test`), (n) => `Thi trọn ${n} mock test`],
-  ["score", [1000, 1200, 1400, 1500, 1600], (n) => `Chạm ${n}`, (n) => `Đạt ${n} trong một mock test`],
+  ["score", [1000, 1200, 1450, 1500, 1600], (n) => `Chạm ${n}`, (n) => `Đạt ${n} trong một mock test`],
   ["fixed", [10, 50, 200], (n) => `Sửa xong ${n} lỗi`, (n) => `Làm đúng lại ${n} câu trong sổ lỗi, mỗi câu ba lần cách ngày`],
   ["skill", [3, 10, 20, 30], (n) => `Vững ${n} kỹ năng`, (n) => `Đúng từ 85% ở ${n} kỹ năng, mỗi kỹ năng ít nhất 15 câu`],
 ];

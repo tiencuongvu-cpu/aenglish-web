@@ -90,7 +90,7 @@ export default async function StudentHome() {
               return <li key={t.id} className="flex flex-wrap items-center justify-between gap-3 py-3"><div><b>{t.title}</b><p className={`text-sm ${late ? "font-bold text-rose-500" : "text-mute"}`}>{t.due_at ? `${late ? "Đã quá hạn" : "Hạn"} ${timeVi(t.due_at)}` : "Không có hạn"}</p>{t.instructions && <p className="mt-1 max-w-2xl text-sm whitespace-pre-line">{t.instructions}</p>}</div><a href={t.ielts_item === "own" ? `/andsat/bai-nop/${t.id}` : A(`giao-${t.id}`)} className="btn btn-accent">Làm bài</a></li>;
             })}
             {due > 0 && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><div><b>Làm lại {due} câu trong sổ lỗi</b><p className="text-sm text-mute">Đúng ba lần cách ngày thì câu đó mới tính là đã sửa xong.</p></div><a href={A("so-loi")} className="btn">Mở sổ lỗi</a></li>}
-            {!todo.length && !due && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><p>{results.length ? "Hết bài giao và sổ lỗi hôm nay đã xong. Học tiếp theo giáo trình." : "Làm bài chẩn đoán để biết nên học kỹ năng nào trước."}</p><a href={A(results.length ? (course === "S16" ? "khoa-1600" : "khoa-1400") : "chan-doan")} className="btn">{results.length ? "Mở giáo trình" : "Làm bài chẩn đoán"}</a></li>}
+            {!todo.length && !due && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><p>{results.length ? "Hết bài giao và sổ lỗi hôm nay đã xong. Học tiếp theo giáo trình." : "Làm bài chẩn đoán để biết nên học kỹ năng nào trước."}</p><a href={A(results.length ? (course === "S16" ? "khoa-1600" : "khoa-1450") : "chan-doan")} className="btn">{results.length ? "Mở giáo trình" : "Làm bài chẩn đoán"}</a></li>}
           </ol>
         </section>
 
@@ -124,7 +124,7 @@ export default async function StudentHome() {
         <section>
           <h2 className="h2 text-2xl">Giáo trình {DSAT_COURSES[course]}</h2>
           <ol className="card mt-4 grid gap-x-10 md:grid-cols-2">{plan.map((x) => <li key={x.t} className="border-b border-line py-2.5 text-sm"><b>{x.t}</b><span className="block text-mute">{x.goal}</span></li>)}</ol>
-          <a href={A(course === "S16" ? "khoa-1600" : "khoa-1400")} className="btn mt-4">Mở giáo trình</a>
+          <a href={A(course === "S16" ? "khoa-1600" : "khoa-1450")} className="btn mt-4">Mở giáo trình</a>
         </section>
         {results.length > 0 && <section><h2 className="h2 text-2xl">Các bài đã làm</h2><div className="card mt-4"><ResultTable list={results.slice(0, 15)} /></div><p className="mt-3"><Link href="/andsat/bai-da-lam" className="font-bold text-brand-700 underline">Xem mọi bài đã làm</Link></p></section>}
         {profile.status === "active" && (

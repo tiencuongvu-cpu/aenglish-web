@@ -330,3 +330,47 @@ form[data-busy] button {
 @media (prefers-reduced-motion: reduce) {
   .tv-scene, .tv-bounce, .tv-rise, .tv-chip, .tv-pop, .tv-ticker { animation: none; }
 }
+
+/* Live reports (src/components/report): charts where every mark opens its own report. */
+.rp-tip {
+  @apply pointer-events-none absolute bottom-full left-1/2 z-30 mb-2 w-max max-w-52 -translate-x-1/2 rounded-lg bg-ink px-2.5 py-1.5 text-left text-xs leading-4 font-medium text-white opacity-0 transition-opacity duration-100;
+}
+.rp-tip[data-side="start"] { left: 0; translate: 0; }
+.rp-tip[data-side="end"] { left: auto; right: 0; translate: 0; }
+.rp-mark { @apply relative cursor-pointer rounded-md outline-none focus-visible:outline-3 focus-visible:outline-offset-1 focus-visible:outline-brand-500; }
+.rp-mark:hover, .rp-mark:focus-visible { z-index: 20; }
+.rp-mark:focus-visible > .rp-tip { opacity: 1; }
+@media (hover: hover) {
+  .rp-mark:hover > .rp-tip { opacity: 1; }
+  .rp-mark:hover .rp-fill { filter: brightness(1.12); }
+  .rp-mark:hover .rp-track { background: var(--color-paper-2); }
+}
+.rp-up { transform-origin: bottom; animation: rp-up 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.rp-right { transform-origin: left; animation: rp-right 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.rp-draw { animation: rp-draw 0.8s ease-out both; }
+.rp-pop { animation: rp-pop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.3) both; }
+@keyframes rp-up { from { transform: scaleY(0); } }
+@keyframes rp-right { from { transform: scaleX(0); } }
+@keyframes rp-draw { from { clip-path: inset(-10px 100% -10px 0); } to { clip-path: inset(-10px -10px -10px 0); } }
+@keyframes rp-pop { from { opacity: 0; scale: 0.4; } }
+dialog.rp-sheet {
+  position: fixed;
+  inset: 0 0 0 auto;
+  width: min(100vw, 620px);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+}
+dialog.rp-sheet[open] { animation: rp-in 0.24s ease-out; }
+dialog.rp-sheet::backdrop { background: rgb(18 17 23 / 0.45); }
+@keyframes rp-in { from { transform: translateX(40px); opacity: 0; } }
+@media (max-width: 640px) {
+  dialog.rp-sheet { inset: auto 0 0 0; width: 100vw; height: 94dvh; border-radius: 20px 20px 0 0; }
+  @keyframes rp-in { from { transform: translateY(60px); opacity: 0; } }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rp-up, .rp-right, .rp-draw, .rp-pop, dialog.rp-sheet[open] { animation: none; }
+}

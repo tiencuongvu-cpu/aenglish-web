@@ -10,6 +10,7 @@ import { createAdminClient, type createClient } from "@/lib/supabase/server";
 import { courseOfLevel } from "@/lib/course/catalogue";
 import { billState, owed, teacherPay, vnToday, type Bill, type ClassPay, type Payment, type Payout } from "@/lib/fees";
 import { loadFees, loadPaySplits } from "@/lib/fees-data";
+import { realAuthEmail } from "@/lib/school-accounts";
 
 type Supa = Awaited<ReturnType<typeof createClient>>;
 
@@ -77,7 +78,7 @@ async function signInEmails(): Promise<Map<string, { email: string; last: string
     for (let page = 1; page <= 20; page++) {
       const { data, error } = await admin.auth.admin.listUsers({ page, perPage: 1000 });
       if (error || !data?.users?.length) break;
-      for (const u of data.users) out.set(u.id, { email: u.email ?? "", last: u.last_sign_in_at ?? null });
+      for (const u of data.users) out.set(u.id, { email: realAuthEmail(u.email), last: u.last_sign_in_at ?? null });
       if (data.users.length < 1000) break;
     }
   } catch {

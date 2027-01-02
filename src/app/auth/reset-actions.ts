@@ -10,6 +10,8 @@ import { adsatReset, BRAND } from "@/lib/andsat/mail";
 import { contactEmailOf } from "@/lib/contact-email";
 import { DEMO } from "@/lib/demo/mode";
 import { mailReady, sendMail } from "@/lib/mail";
+import { adsatLogin } from "@/lib/school-accounts";
+import { belongs, type School } from "@/lib/school";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { adsatHome } from "@/lib/andsat/site";
 import { getSessionProfile, homeFor } from "@/lib/auth";
@@ -19,20 +21,32 @@ const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://aenglish.online").rep
 const PER_HOUR = 3;
 const SAME =
   "If that matches an account with an email, we have sent it a link to set a new password. The link works once, within one hour. No email? Check your spam folder, or ask your teacher to set a new password for you.";
-type Result = { ok?: string; error?: string } | undefined;
+type Who = { role: string; school?: School | null };
+type Result = { ok?: string; error?: string; go?: string } | undefined;
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]!);
 
-async function findAccount(v: string): Promise<string | null> {
+/** Each platform finds only its own accounts (the admin belongs to both), so one email can have two passwords. */
+async function findAccount(v: string, school: School): Promise<string | null> {
   const admin = createAdminClient();
   if (!v.includes("@")) {
-    const { data } = await admin.from("profiles").select("id").eq("username", v).maybeSingle();
-    return (data?.id as string | undefined) ?? null;
+    const { data } = await admin.from("profiles").select("*").eq("username", v).maybeSingle();
+    return data && belongs(data as Who, school) ? (data.id as string) : null;
   }
-  const { data: byContact } = await admin.from("profiles").select("id").eq("contact_email", v).limit(1);
-  if (byContact?.[0]?.id) return byContact[0].id as string;
-  const { data: id } = await admin.rpc("auth_user_id_by_email", { e: v });
-  return (id as string | null) ?? null;
+  const signIn = async (e: string) => {
+    const { data: id } = await admin.rpc("auth_user_id_by_email", { e });
+    if (!id) return null;
+    const { data } = await admin.from("profiles").select("*").eq("id", id as string).maybeSingle();
+    return data && belongs(data as Who, school) ? (id as string) : null;
+  };
+  // An ADSAT sign-up with exactly this email comes first.
+  if (school === "adsat") {
+    const own = await signIn(adsatLogin(v));
+    if (own) return own;
+  }
+  const { data: byContact } = await admin.from("profiles").select("*").eq("contact_email", v).limit(20);
+  const hit = (byContact ?? []).find((p) => belongs(p as Who, school));
+  return hit ? (hit.id as string) : signIn(v);
 }
 
 export async function requestPasswordReset(_prev: unknown, formData: FormData): Promise<Result> {
@@ -43,15 +57,14 @@ export async function requestPasswordReset(_prev: unknown, formData: FormData): 
   // Per visitor as well as per account (below), so nobody can use this form to send lots of emails.
   if (!(await allowForm("reset", 10, HOUR))) return { ok: SAME };
   try {
-    const id = await findAccount(v);
+    const id = await findAccount(v, asked ? "adsat" : "aenglish");
     if (!id) return { ok: SAME };
     const admin = createAdminClient();
     const since = new Date(Date.now() - 3600_000).toISOString();
     const { count } = await admin.from("password_reset_log").select("id", { count: "exact", head: true }).eq("user_id", id).gte("sent_at", since);
     if ((count ?? 0) >= PER_HOUR) return { ok: SAME };
     const [{ data: u }, { data: p }] = await Promise.all([admin.auth.admin.getUserById(id), admin.from("profiles").select("*").eq("id", id).maybeSingle()]);
-    // The link and the email are the account's own school's, whichever page it was asked on.
-    const dsat = p?.school && p.role !== "admin" ? p.school === "adsat" : asked;
+    const dsat = asked;
     const authEmail = u?.user?.email ?? null;
     const to = contactEmailOf(p as { contact_email?: string | null } | null, authEmail);
     if (!authEmail || !to || !mailReady()) return { ok: SAME };
@@ -82,5 +95,6 @@ export async function setNewPassword(_prev: unknown, formData: FormData): Promis
   const supabase = await createClient();
   const { error } = await supabase.auth.updateUser({ password });
   if (error) return { error: /same/i.test(error.message) ? "That is your old password. Please choose a new one." : "The password could not be changed. Ask for a new link and try again." };
-  redirect(formData.get("site") === "andsat" ? adsatHome(profile) : `${homeFor(profile)}?password=changed`);
+  if (formData.get("site") === "andsat") return { go: adsatHome(profile) };
+  redirect(`${homeFor(profile)}?password=changed`);
 }

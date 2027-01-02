@@ -491,3 +491,23 @@ export function demoPlanTasks(classId: string, studentId: string) {
   ];
   return { tasks, subs };
 }
+
+/** Reading and Listening tests, so the live charts have bands and question types to show. */
+export function demoTestAttempts(): Row[] {
+  const rows: [student: number, skill: "reading" | "listening", test: number, daysAgo: number, score: number, band: number][] = [
+    [0, "listening", 1, 24, 21, 5.5], [0, "listening", 2, 16, 24, 6], [0, "listening", 3, 6, 28, 6.5],
+    [0, "reading", 1, 20, 20, 5.5], [0, "reading", 2, 11, 25, 6], [0, "reading", 3, 3, 24, 6],
+    [1, "reading", 1, 9, 28, 6.5], [2, "listening", 1, 8, 31, 7],
+  ];
+  return rows.map(([who, skill, test, ago, score, band], i) => {
+    const kinds = skill === "reading" ? ["tfng", "headings", "gap"] : ["gap", "mcq", "map"];
+    const totals = [14, 12, 14];
+    let left = score;
+    const by_type = Object.fromEntries(kinds.map((k, j) => {
+      const right = j === 2 ? Math.min(totals[j], left) : Math.min(totals[j], Math.round((score * totals[j]) / 40) + (j === 0 ? 2 : -1));
+      left -= right;
+      return [k, { right, total: totals[j] }];
+    }));
+    return { id: `d7000000-0000-4000-8000-0000000000${String(i + 1).padStart(2, "0")}`, user_id: students()[who].id, skill, test_id: `${skill}-${String(test).padStart(2, "0")}`, answers: {}, score, total: 40, band, by_type, seconds: 3300, created_at: at(-ago, 20) };
+  });
+}

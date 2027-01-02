@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useEffect } from "react";
 import { requestPasswordReset, setNewPassword } from "@/app/auth/reset-actions";
 
 const Err = ({ t }: { t: string }) => <p role="alert" className="rounded-xl bg-rose-100 px-3 py-2 text-sm font-semibold text-rose-500">{t}</p>;
@@ -19,7 +19,8 @@ export function AskReset() {
 }
 
 export function NewPassword() {
-  const [state, action, busy] = useActionState(setNewPassword, undefined);
+  const [state, action, sending] = useActionState(setNewPassword, undefined), go = state?.go, busy = sending || !!go;
+  useEffect(() => { if (go) location.assign(go); }, [go]);
   const e = state?.error ?? "";
   return (
     <form action={action} className="space-y-4">

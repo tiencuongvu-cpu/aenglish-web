@@ -19,6 +19,6 @@ Nhóm này **cố ý khó hơn** câu khó của đề thật, theo đúng dạn
 `;
 const add = (book, re, t, ids) => { const f = fs.readdirSync(path.join(B, book)).find(f => re.test(f)), p = path.join(B, book, f); let s = fs.readFileSync(p, 'utf8').replace(/^%deep\n## Vượt đề thật\n[\s\S]*?^%end\n/gm, ''); fs.writeFileSync(p, s.replace(/\n*$/, '\n') + box(t, ids)); };
 for (const k of 'WIC TSP CTC CID COT COQ INF TRA SYN'.split(' ')) add('rw', new RegExp(`^\\d+-${k.toLowerCase()}`), 'Không bấm giờ ở lần đầu: làm chậm, và nói được vì sao **từng** đáp án sai.', tail(k, 2));
-for (const k in PATH) add('math', new RegExp(`^\\d+-${k.toLowerCase()}\\.md`), 'Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.', PATH[k].sets.find(s => /vượt/i.test(s.t)).ids);
+const SK = require(P + '/js/content.js').SKILLS; for (const k in PATH) if (SK[k][0] === 'M') add('math', new RegExp(`^\\d+-${k.toLowerCase()}\\.md`), 'Mỗi câu cho mình tối đa 4 phút. Hết giờ thì đọc **dòng đầu** của lời giải rồi tự làm tiếp.', PATH[k].sets.find(s => /vượt/i.test(s.t)).ids);
 add('np', /^16-/, 'Bốn câu ngữ pháp khó nhất kho đề. Bóc lõi câu ra giấy trước khi chọn.', [...tail('BOU', 2), ...tail('FSS', 2)]);
 console.log(n, 'chapters deepened');

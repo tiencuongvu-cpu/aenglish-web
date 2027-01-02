@@ -8,7 +8,7 @@ import { NEWS_2026 } from "@/lib/content/news-2026";
 import { STUDY_TIPS } from "@/lib/content/tips";
 import { NEWS_LESSON_BODY, SAMPLE_POSTS } from "@/lib/content/sample-posts";
 import { demoWritingAttempts } from "./writing";
-import { demoPlanTasks, demoLessonResults, demoLessonWritings, demoLevelChecks, demoPigAnswers, demoPostViews, demoStudyLog, demoWordBank } from "./study";
+import { demoPlanTasks, demoLessonResults, demoLessonWritings, demoLevelChecks, demoPigAnswers, demoPostViews, demoStudyLog, demoTestAttempts, demoWordBank } from "./study";
 import { demoIeltsSubmission, demoIeltsTask, demoNotes, demoSpeakingAttempts, demoSummaries } from "./speaking";
 import {
   FX_ASSIGNMENTS,
@@ -105,6 +105,7 @@ function db(): Record<string, Row[]> {
     pig_pens: demoPens(),
     writing_attempts: demoWritingAttempts().map((r) => ({ teacher_scores: null, ...r })),
     speaking_attempts: demoSpeakingAttempts().map((r) => ({ teacher_scores: null, ...r })),
+    test_attempts: demoTestAttempts(),
     student_notes: demoNotes(),
     progress_summaries: demoSummaries(),
     lesson_results: demoLessonResults(),
@@ -149,7 +150,7 @@ function db(): Record<string, Row[]> {
     // "Join class" (one opens in a few minutes) and the class notebook can be tried.
     ...demoLessons(),
     messages: [
-      { id: "dm000000-0000-4000-8000-0000000000a1", name: "Phạm Hoài", email: "hoai.pham@example.com", phone: "0900 000 222", topic: "course", status: "new", body: "[ADSAT] Đăng ký khóa ADSAT Basic 1400\nNgười học: Phạm Gia Huy\nĐiểm hiện tại: 1180", details: { course: "S15", learner: "Phạm Gia Huy", price: 0 }, handled: false, created_at: iso(-4) },
+      { id: "dm000000-0000-4000-8000-0000000000a1", name: "Phạm Hoài", email: "hoai.pham@example.com", phone: "0900 000 222", topic: "course", status: "new", body: "[ADSAT] Đăng ký khóa ADSAT Basic 1450\nNgười học: Phạm Gia Huy\nĐiểm hiện tại: 1180", details: { course: "S15", learner: "Phạm Gia Huy", price: 0 }, handled: false, created_at: iso(-4) },
       { id: "dm000000-0000-4000-8000-0000000000a2", name: "Lê Thu Hà", email: "ha.le@example.com", topic: "general", body: "[ADSAT] Lớp 1600 học buổi tối nào vậy ạ?", handled: false, created_at: iso(-7) },
       { id: "dm000000-0000-4000-8000-000000000001", name: "Hoàng Thị Lan", email: "lan.parent@example.com", topic: "course", body: "Hello, my son is in grade 8 and got 6/12 on your level check. Is there an A2 or B1 class at the weekend? Thank you.", handled: false, created_at: iso(-5) },
       { id: "dm000000-0000-4000-8000-000000000004", name: "Nguyễn Minh Anh", email: "minhanh.nguyen@example.com", phone: "0900 000 111", topic: "course", status: "new", body: "Course registration: Core English B2 Upper-Intermediate. Evenings suit me best.", details: { kind: "course-registration", course: "b2", courseName: "Core English B2 Upper-Intermediate", price: 3_000_000, offer: 30, registeredAt: iso(-3) }, handled: false, created_at: iso(-3) },
@@ -361,6 +362,7 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
     case "andsat_results":
     case "writing_attempts":
     case "speaking_attempts":
+    case "test_attempts":
       return row.user_id === uid || (me?.role === "teacher" && data.class_members.some((m) => m.student_id === row.user_id && myClasses.includes(m.class_id)));
     case "student_notes":
     case "progress_summaries":

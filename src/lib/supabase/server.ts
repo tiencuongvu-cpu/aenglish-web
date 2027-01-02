@@ -1,16 +1,19 @@
 import { createServerClient } from "@supabase/ssr";
 import { createClient as createPlainClient } from "@supabase/supabase-js";
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { createDemoClient, SERVICE_UID } from "@/lib/demo/client";
 import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
+import { sessionCookie } from "@/lib/school-accounts";
+import { SCHOOL_HEADER, type School } from "@/lib/school-path";
 
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL!;
 const anonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
 
 type CookieStore = Awaited<ReturnType<typeof cookies>>;
 
-function userClient(cookieStore: CookieStore) {
+function userClient(cookieStore: CookieStore, name: string) {
   return createServerClient(url, anonKey, {
+    cookieOptions: { name },
     cookies: {
       getAll() {
         return cookieStore.getAll();
@@ -26,13 +29,17 @@ function userClient(cookieStore: CookieStore) {
   });
 }
 
-/** Supabase client acting as the signed-in user (respects Row Level Security). */
-export async function createClient() {
+/**
+ * Supabase client acting as the signed-in user (respects Row Level Security).
+ * Each platform has its own session cookie. `as`: sign in on this platform, whatever page asks.
+ */
+export async function createClient(as?: School) {
   const cookieStore = await cookies();
   if (DEMO) {
     return createDemoClient(cookieStore.get(DEMO_COOKIE)?.value ?? null) as unknown as ReturnType<typeof userClient>;
   }
-  return userClient(cookieStore);
+  const school: School = as ?? ((await headers()).get(SCHOOL_HEADER) === "adsat" ? "adsat" : "aenglish");
+  return userClient(cookieStore, sessionCookie(cookieStore.getAll().map((c) => c.name), school, !!as));
 }
 
 function serviceClient(serviceKey: string) {

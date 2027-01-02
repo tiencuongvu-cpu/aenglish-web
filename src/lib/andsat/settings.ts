@@ -21,7 +21,7 @@ export type AdsatSettings = {
 };
 export const ADSAT_DEFAULTS: AdsatSettings = {
   news: { text: "", link: "", until: "" },
-  home: { title: "Học Digital SAT để chạm 1400, rồi 1600", lead: "Bài học bằng tiếng Việt, phòng thi thích ứng hai module như thi thật, và mỗi câu đều chỉ rõ vì sao từng đáp án sai." },
+  home: { title: "Học Digital SAT để chạm 1450, rồi 1600", lead: "Bài học bằng tiếng Việt, phòng thi thích ứng hai module như thi thật, và mỗi câu đều chỉ rõ vì sao từng đáp án sai." },
   contact: { hours: "", reply: "ADSAT gọi lại trong một ngày làm việc để xếp lớp và báo học phí." },
   pay: { how: "Đóng trực tiếp cho thầy cô, hoặc hỏi thầy cô số tài khoản để chuyển khoản. Nhớ ghi họ tên học sinh và tên lớp." },
   price: { S15: 0, S16: 0, pct: 0, offer: "", until: "" },

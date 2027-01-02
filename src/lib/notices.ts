@@ -431,11 +431,11 @@ export function sampleNotices(): { subject: string; text: string; html: string }
 
 /** The same for ADSAT classes. */
 export function sampleAdsatNotices(): { subject: string; text: string; html: string }[] {
-  const name = "Nguyễn Minh Anh", hw = { title: "Tuần 3 · Math: Phương trình bậc hai", due: "15/12/2026", cls: "Basic 1400" };
+  const name = "Nguyễn Minh Anh", hw = { title: "Tuần 3 · Math: Phương trình bậc hai", due: "15/12/2026", cls: "Basic 1450" };
   return [
     adsatNotice("homework_late", "student", name, hw),
-    adsatLateList("parent", name, ["Tuần 3 · Math (Basic 1400, hạn 15/12/2026)", "Mock test 2 (Basic 1400, hạn 16/12/2026)"], "sample-link"),
+    adsatLateList("parent", name, ["Tuần 3 · Math (Basic 1450, hạn 15/12/2026)", "Mock test 2 (Basic 1450, hạn 16/12/2026)"], "sample-link"),
     adsatNotice("fee_soon", "parent", name, { period: "January 2027", left: "2,100,000đ", due: "05/01/2027" }, "sample-link"),
-    adsatNotice("class_soon", "student", name, { cls: "Basic 1400", when: "today at 18:30", topic: "Transitions", link: `${SITE}/lesson/sample` }),
+    adsatNotice("class_soon", "student", name, { cls: "Basic 1450", when: "today at 18:30", topic: "Transitions", link: `${SITE}/lesson/sample` }),
   ];
 }

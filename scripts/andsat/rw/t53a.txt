@@ -1,0 +1,216 @@
+#WIC E
+P A chickadee is a bird that weighs less than two small coins, and it does not fly south in winter. On a cold night it lets its own body grow cooler, by as much as ten degrees, so that it will burn less of the fat that it has stored. It still uses nearly all of it. When the sun comes up, the bird has to start eating at once, because it has almost no fat ______.
++ left
+- lost || Chỗ trống nói về mỡ CÒN lại sau một đêm, không phải mỡ đã mất.
+- cooked || Không liên quan đến nấu nướng.
+- hidden || Mỡ nằm trong người chim, không được giấu đi.
+E "uses nearly all of it" → sáng ra gần như không CÒN mỡ (left).
+#WIC E
+P People who work on the top floors of a skyscraper sometimes notice that the water in a glass is moving on a windy day. They may think that something is wrong. In fact the building has been made to bend a little. A tall tower that could not move at all would be more likely to crack in a storm. The small movement that frightens new workers is the very thing that keeps them ______.
++ safe
+- busy || Đoạn không nói về khối lượng công việc.
+- awake || Chuyển động nhẹ làm người ta lo lắng chứ bài không nói gì về chuyện buồn ngủ hay tỉnh táo.
+- warm || Bài nói về tòa nhà uốn theo gió, không có chi tiết nào về nhiệt độ bên trong.
+E Tòa nhà không đung đưa được thì dễ nứt khi bão → chính sự đung đưa giữ cho họ AN TOÀN.
+#WIC M
+P Seat belts were put into American cars for years before most people used them. Drivers said that the belts were uncomfortable, or that they were only going to the store. Posters and television messages explained how many lives the belts could save, and hardly anyone changed. What finally worked was a law. When police officers began to give tickets, the number of people who wore a belt rose quickly. Information alone had not been enough to ______ them.
++ persuade
+- frighten || Đoạn nói về việc đổi thói quen, không nói mục đích là dọa.
+- identify || Cảnh sát không tìm xem họ là ai.
+- reward || Áp phích và quảng cáo chỉ đưa thông tin, không ai được thưởng vì thắt dây an toàn.
+E Thông tin được đưa ra mà "hardly anyone changed" → thông tin không đủ để THUYẾT PHỤC.
+#WIC M
+P The first airplane pilots to carry the mail across the United States had no radio and no lights on the ground. They followed railroad tracks. When the weather was bad, some of them flew so low that they could read the names painted on the stations. The work was dangerous, and many of them were killed. Yet for every job that opened, there were far more young men than the post office could hire. The danger, it seems, did not ______ them.
++ deter
+- escape || "did not escape them" = họ có nhận ra; câu cần nói là họ vẫn không chùn bước.
+- surprise || Đoạn không nói họ có bất ngờ hay không, mà nói họ vẫn xin vào làm.
+- injure || Nhiều người đã chết, nên nguy hiểm có làm hại họ.
+E Nguy hiểm mà vẫn đông người xin việc → nguy hiểm không làm họ CHÙN BƯỚC (deter).
+#WIC H
+P Every old kitchen has a drawer that nobody is proud of. It holds a dead battery, a key that fits nothing, three birthday candles, and the instructions for a machine that was thrown away long ago. People apologize for it to visitors. Yet when historians are lucky enough to find such a drawer, they are delighted. Letters and portraits show a family as it wished to be seen. The drawer was filled by people who were not thinking about being seen at all, and it is, for that reason, unusually ______.
++ candid
+- orderly || Ngăn kéo lộn xộn, ngược hẳn.
+- fashionable || Đồ trong ngăn kéo là pin hết, chìa khóa bỏ đi; không có gì hợp thời để khoe với khách.
+- modern || Đó là ngăn kéo của "every old kitchen", giữ những thứ bị bỏ quên từ lâu.
+E Người ta không nghĩ đến việc bị nhìn khi bỏ đồ vào → ngăn kéo THẲNG THẮN, không tô vẽ.
+#TSP M
+P The following text is from Charlotte Brontë's 1849 novel "Shirley." A curate is a clergyman who assists the priest of a parish. Of late years an abundant shower of curates has fallen upon the north of England: they lie very thick on the hills; every parish has one or more of them; they are young enough to be very active, and ought to be doing a great deal of good.
+Q Which choice best states the main purpose of the text?
++ To remark with humor on how many young clergymen there are in one region
+- To complain that the weather in the north of England has recently been bad || "shower" là mưa... thầy tu, cách nói đùa, không phải mưa thật.
+- To praise the good work that young clergymen have done for their parishes || "ought to be doing" = lẽ ra phải làm, không phải đã làm.
+- To explain why young clergymen prefer to live in the north of England || Không nêu lý do họ đến.
+E Thầy tu "rơi xuống như mưa", "nằm dày trên đồi": giọng HÀI HƯỚC về số lượng quá đông.
+#TSP M
+P A weaver in Indonesia who makes ikat cloth does not print a pattern on it when it is finished. The pattern is there before the cloth is. She ties hundreds of small knots around the threads and puts them in dye, and the color cannot reach the places that are tied. **Then she unties them, and only then does she begin to weave.** As the threads come together on the loom, flowers and birds appear. Their edges are always a little soft, because no two threads line up exactly.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It marks the point at which one stage of a process ends and another begins.
+- It gives the reason that the edges of the pattern are never perfectly sharp. || Lý do là các sợi không khớp hẳn, nằm ở câu cuối.
+- It shows that tying the knots takes more time than weaving the cloth does. || Câu in đậm chỉ cho biết việc nào trước, việc nào sau, không so việc nào tốn nhiều thời gian hơn.
+- It corrects a mistake that weavers often make when they dye the threads. || Không có lỗi nào được nhắc.
+E Trước câu: buộc và nhuộm. Sau câu: dệt. Câu in đậm là BƯỚC CHUYỂN giữa hai giai đoạn.
+#CTC M
+P1 A grocery store that lets customers scan their own food and pay at a machine is doing them a favor. Nobody has to stand behind a person who is counting coins. A customer with three items can be out of the door in a minute, and the store can keep its prices low because it pays fewer workers.
+P2 I timed myself for a month. With three items, I was quicker at the machine. With thirty, I was much slower than any cashier, and twice I had to wait for a worker to come and tell the machine that I was old enough to buy cough medicine. The machine is a good tool for a small basket. My store has now taken out all but two of its cashiers.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in the first sentence of Text 1?
++ By saying that it is true for some purchases and not for others
+- By saying that customers should be paid for the work that they do || Text 2 không đòi trả tiền.
+- By saying that machines are less accurate than cashiers are || Không nói máy tính sai tiền.
+- By saying that stores with machines do not really have lower prices || Text 2 không nhắc đến giá.
+E 3 món: nhanh hơn. 30 món: chậm hơn nhiều → đúng với giỏ nhỏ, KHÔNG đúng với giỏ lớn.
+#CID M
+P The following text is from Anton Chekhov's 1889 short story "The Bet," translated by Constance Garnett. It was a dark autumn night. The old banker was walking up and down his study and remembering how, fifteen years before, he had given a party one autumn evening. There had been many clever men there, and there had been interesting conversations. Among other things they had talked of capital punishment.
+Q According to the text, what is the banker doing?
++ Thinking about an evening that took place many years ago
+- Preparing his study for a party that he is about to give || Bữa tiệc đã qua mười lăm năm.
+- Discussing capital punishment with a group of clever men || Đó là chuyện trong ký ức.
+- Waiting for guests who are late because the night is dark || Không có khách nào sắp đến.
+E "remembering how, fifteen years before, he had given a party" → ông đang NHỚ LẠI.
+#CID M
+P In the 1920s, a doctor who wanted quinine for a patient with malaria could buy it almost only from growers on the island of Java. The medicine comes from the bark of the cinchona tree, which is native to the Andes. Europeans had carried its seeds out of South America in the 1800s, and the trees grew so well on Java that the island came to supply more than nine-tenths of the world's quinine. When Java was captured in 1942, the rest of the world was suddenly cut off, and chemists hurried to find something else that would work.
+Q Which choice best states the main idea of the text?
++ The world came to depend on one place for an important medicine and then lost access to it.
+- Chemists discovered a medicine that treated malaria better than quinine ever had. || Chỉ nói họ vội đi tìm, không nói thuốc mới tốt hơn.
+- The cinchona tree grows better in the Andes, where it is native, than it does on Java. || Ngược lại: trên Java cây mọc rất tốt.
+- Doctors in the 1920s did not know how the medicine that they gave for malaria was made. || Bài không nói bác sĩ thiếu hiểu biết; bài nói họ phải mua thuốc từ một nơi duy nhất.
+E Hơn 9/10 nguồn từ Java → 1942 mất nguồn. Ý chính gồm cả PHỤ THUỘC và MẤT.
+#COT M
+P Many people stop going to the gym a few weeks after the new year. Psychologist Dara Lindgren claims that people are more likely to keep exercising when they have promised a friend to go with them. She does not think that it matters whether the friend is good at sports or whether the two enjoy the same kind of exercise.
+Q Which finding, if true, would most directly support Lindgren's claim?
++ After three months, people who had promised to go with a friend were twice as likely to be exercising as people who had promised only themselves.
+- After three months, people who went to a gym near their homes were more likely to be exercising than people who had to travel a long way. || Nói về khoảng cách, không phải lời hứa với bạn.
+- After three months, most people said that they had enjoyed exercise less than they had expected to when the year began. || Không so sánh có bạn và không có bạn.
+- After three months, people who were good at sports were exercising for more hours each week than people who were not. || Nói về năng lực thể thao.
+E Cần so sánh: CÓ hứa với bạn ↔ KHÔNG, và kết quả là còn tập hay không.
+#COT M
+P Lewis Carroll's 1865 poem about an old man named Father William is a conversation between the old man and a young one. A student claims that the young man thinks that some of Father William's behavior is not fitting for a person of his years. The old man answers every question cheerfully until the end.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "And yet you incessantly stand on your head— / Do you think, at your age, it is right?"
+- "I have answered three questions, and that is enough," / Said his father; "don't give yourself airs!" || Lời của ông già, không phải của chàng trai.
+- "In my youth," Father William replied to his son, / "I feared it might injure the brain;" || Ông già kể chuyện thời trẻ.
+- "You are old, Father William," the young man said, / "And your hair has become very white;" || Chỉ nói ông già, chưa chê hành vi nào.
+E "at your age, it is right?" = ở tuổi cha, làm vậy có ĐÚNG không → thấy không hợp tuổi.
+#COQ M
+P A food truck parks near an office building four days a week. Its owner wanted to know whether rain hurt her sales, and she wrote down how many lunches she sold. She had expected to sell less of everything when it rained. She found that rain did lower her total sales but that it did not lower the sales of every item, since ______
+T Average Lunches Sold per Day
+R Item | Dry days | Rainy days
+R Tacos | 84 | 41
+R Salads | 37 | 12
+R Soup | 18 | 46
+R All items | 139 | 99
+Q Which choice most effectively uses data from the table to complete the statement?
++ she sold 46 bowls of soup on an average rainy day and only 18 on a dry one.
+- she sold 41 tacos on an average rainy day, which was fewer than the 84 on a dry one. || Taco giảm khi mưa, ngược với điều cần chứng minh.
+- she sold 99 lunches in all on an average rainy day and 139 on a dry one. || Đây là phần tổng giảm, đã nói ở vế trước.
+- she sold 46 bowls of soup on an average rainy day, more than the 12 salads. || So hai món trong cùng ngày mưa, không cho biết mưa làm tăng hay giảm.
+E Cần MỘT món bán không giảm khi trời mưa: súp tăng từ 18 lên 46 bát, trong khi tổng số vẫn giảm.
+#INF M
+P A city put a large clock on a bridge that thousands of people cross on foot each morning. It counted down the seconds until the next train left the station on the other side. The city hoped that people would walk a little faster and that fewer of them would miss the train. Those who were close to the station did walk faster. But people who saw, from the far end of the bridge, that they had only thirty seconds left slowed down. They had learned from the clock that ______
+Q Which choice most logically completes the text?
++ it was already too late to catch the train.
+- the train would be more crowded than usual. || Đồng hồ không cho biết tàu đông hay vắng.
+- the station was closer than they had thought. || Nếu gần hơn thì họ phải đi nhanh lên.
+- the trains were leaving later than they used to. || Đồng hồ đếm giờ, không nói tàu trễ.
+E Ở đầu xa cầu mà chỉ còn 30 giây → không kịp nữa, nên khỏi vội.
+#INF H
+P Many kinds of fish are dark on the back and pale on the belly. One explanation is that the coloring hides a fish from two directions: seen from above, a dark back matches the deep water below it, and seen from below, a pale belly matches the bright surface. There is a catfish in Africa that spends much of its time swimming upside down in order to feed at the surface. If the explanation is right, one would expect this catfish to have ______
+Q Which choice most logically completes the text?
++ a belly that is darker than its back.
+- a back that is darker than its belly. || Đó là cá bơi bình thường; con này bơi ngửa nên phải ngược lại.
+- the same pale color over its entire body. || Nhìn từ trên xuống, thân nhạt sẽ nổi trên nền nước tối.
+- a pattern that changes as it grows older. || Giả thuyết không nói gì về tuổi.
+E Bơi ngửa → BỤNG quay lên trên. Mặt quay lên cần tối → bụng tối hơn lưng.
+#BOU E
+P The Navajo Code Talkers were soldiers who sent secret messages by radio in the Second World War. They used a code that was based on their own ______ most outsiders found it impossible to understand. A turtle stood for a tank, and a hummingbird stood for a fighter plane. The code was never broken, and the men were told to keep it secret until 1968.
++ language, and
+- language, || Chỉ dấu phẩy giữa hai câu đầy đủ là lỗi comma splice.
+- language and, || Dấu phẩy phải đứng trước "and", không đứng sau.
+- language || Hai câu dính liền, thiếu dấu.
+E Cả hai vế đều là mệnh đề độc lập ("They used…" và "most outsiders found…") nên cần dấu phẩy + "and".
+#BOU M
+P A water tower does a simple job. Pumps fill the tank at night, when people are asleep and electricity is ______ during the day, when everyone wants a shower or a glass of water at the same moment, the weight of the water in the tank pushes it down through the pipes and up to the kitchens of the town.
++ cheap;
+- cheap, || Hai mệnh đề độc lập chỉ nối bằng dấu phẩy: comma splice.
+- cheap || Hai câu hoàn chỉnh ("Pumps fill…" và "the weight… pushes…") đứng liền nhau mà không có dấu ngăn.
+- cheap, so that || "so that" biến vế sau thành mục đích, mà vế sau kể một việc khác vào ban ngày.
+E Vế trước và vế sau đều đủ chủ ngữ, động từ → dấu chấm phẩy.
+#BOU M
+P Angélica Dass has photographed more than four thousand people in some twenty countries. Behind each face she paints a plain background, and she matches its color to a tiny square of skin from the person's ______ in the finished pictures, which hang side by side in long rows, no one turns out to be simply black or white.
++ nose;
+- nose || Hai câu dính nhau, thiếu dấu.
+- nose, || Chỉ một dấu phẩy không nối được hai câu hoàn chỉnh "she matches…" và "no one turns out…" (comma splice).
+- nose, and, || Dấu phẩy sau "and" thừa và tách sai cụm.
+E Câu 1 kết thúc ở "nose"; "in the finished pictures… no one turns out" là câu độc lập mới → chấm phẩy.
+#BOU H
+P Cheese makers in the Alps used to say that the holes in their cheese came from gas that bacteria give off as the cheese ages. That is ______ the holes, it turns out, do not form just anywhere, but around tiny bits of hay that fall into the milk, and as barns have grown cleaner, the holes have become fewer and smaller.
++ true, but
+- true but, || Dấu phẩy đặt sau "but" là sai chỗ.
+- true, || Nối hai câu độc lập bằng dấu phẩy là comma splice.
+- true but; || Chấm phẩy không đứng sau liên từ.
+E Hai mệnh đề độc lập, vế sau nhượng bộ rồi sửa lại vế trước → dấu phẩy đứng TRƯỚC "but".
+#FSS E
+P A rain gauge is little more than a tube with numbers on its side. It stands in the open, well away from trees and walls, so that nothing can shelter it. Each morning at the same hour, one of the thousands of volunteers who help the weather service ______ the number, writes it down, and empties the tube.
++ reads
+- read || Chủ ngữ là "one", số ít; các động từ sau cũng là "writes", "empties".
+- are reading || Chủ ngữ "one" số ít, không dùng "are".
+- have read || Số nhiều, không hợp với "one".
+E "one of the thousands of volunteers… reads, writes, empties": chủ ngữ là "one".
+#FSS M
+P Driving through the desert in the 1950s, ______ The pumps are gone now, and so is the man who ran them, but the sign still stands beside the road. It is ten meters tall and shaped like a dinosaur, and it can be seen from almost three miles away. People stop to take its picture, and some of them ask where they can buy gas.
++ travelers were glad to see the sign for the last gas station.
+- the sign for the last gas station was a welcome sight to travelers. || "Driving" phải là việc của chủ ngữ, mà tấm biển thì không lái xe qua sa mạc.
+- there was a sign for the last gas station that travelers were glad to see. || "there" không lái xe; cụm đầu câu treo lơ lửng.
+- the last gas station had a sign that travelers were glad to see. || "Driving" phải là việc của chủ ngữ, mà trạm xăng thì không lái xe qua sa mạc.
+E Ai "driving through the desert"? → travelers phải đứng ngay sau dấu phẩy.
+#FSS M
+P Hans Holbein painted the face of almost everyone who mattered at the court of Henry VIII. He worked quickly. A person would sit for him once, perhaps for three hours, and he would make a drawing and ______ notes on it about the color of the eyes and the cloth. The painting itself was done later, in his studio.
++ write
+- writes || Song song với "make" sau "would": động từ nguyên mẫu.
+- wrote || "would make… and wrote" lệch cấu trúc.
+- writing || Sau "would" là hai động từ nguyên mẫu "make… and write"; "writing" không song song với "make".
+E "he would make… and ______" → cả hai động từ theo sau "would": make, write.
+#TRA E
+P A gazelle can run fast, but a cheetah can run faster. If the two ran in a straight line across open ground, the gazelle would be caught almost every time. The gazelle does not run in a straight line. ______ it turns sharply, first one way and then the other, and the heavier cheetah slides past it.
++ Instead,
+- For example, || Không phải ví dụ của câu trước mà là điều nó làm THAY cho chạy thẳng.
+- Likewise, || Không có hai điều giống nhau.
+- Finally, || Không phải bước cuối của một chuỗi.
+E "does not run in a straight line" → THAY VÀO ĐÓ nó rẽ gấp.
+#TRA M
+P A person who loses an arm may be given a prosthetic one that can hold a cup or turn a key. Engineers have worked for decades to make such hands stronger and quicker. Users are glad of that. ______ many of them say that what they miss most is not strength but touch, and that they have to watch the hand every moment to know whether it is holding anything.
++ Still,
+- As a result, || Nhớ xúc giác không phải kết quả của việc tay giả khỏe hơn.
+- In other words, || Câu sau không nói lại câu trước.
+- First, || Đoạn văn không kể các bước theo thứ tự, mà đối lại điều người dùng mừng với điều họ vẫn thiếu.
+E Họ vui vì tay khỏe hơn, TUY VẬY điều họ thiếu nhất lại là cảm giác chạm.
+#TRA M
+P Farmers on the Great Plains used to leave the straw in the field after the wheat was cut. Some of them now bale it and sell it, which brings in a little money each fall. The straw, however, had been holding the soil in place and feeding it as it rotted. ______ a farmer who sells it every year may have to spend more on fertilizer than the straw brought in.
++ Consequently,
+- Similarly, || Không so sánh hai trường hợp giống nhau.
+- For instance, || Không phải ví dụ, mà là hậu quả.
+- Even so, || Câu sau thuận theo câu trước, không trái ngược.
+E Rơm giữ đất và nuôi đất → bán rơm đi thì HẬU QUẢ là tốn thêm phân bón.
+#SYN M
+N The daguerreotype was the first kind of photograph that was widely sold.
+N It was made on a sheet of copper that was coated with silver.
+N Each picture was a single object, and no copies could be printed from it.
+N In the 1840s William Henry Fox Talbot introduced a process that used a paper negative.
+N Any number of pictures could be printed from one of Talbot's negatives.
+Q The student wants to contrast the two processes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A daguerreotype could not be copied, but any number of pictures could be printed from one of Talbot's negatives.
+- The daguerreotype, which was the first kind of photograph that was widely sold, was made on a sheet of copper coated with silver. || Chỉ nói về daguerreotype, không nhắc quy trình của Talbot nên không có gì để đối chiếu.
+- In the 1840s, William Henry Fox Talbot introduced a process for making photographs that used a negative made of paper. || Chỉ nói quy trình của Talbot.
+- Both the daguerreotype and Talbot's paper negative were early ways of making a photograph. || Nêu điểm GIỐNG, không phải khác.
+E "contrast" → cần cả hai và một điểm KHÁC: không sao chép được ↔ in bao nhiêu cũng được.
+#SYN M
+N The lapwing is a bird that nests on open ground.
+N When a fox comes near the nest, an adult may drag one wing as if it were broken.
+N The fox follows the bird, which looks easy to catch.
+N When the fox is far from the nest, the bird flies away.
+N Lapwings eat worms and insects.
+Q The student wants to explain how a lapwing protects its nest from a fox. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ By pretending to have a broken wing, a lapwing leads a fox away from its nest.
+- A lapwing, which eats worms and insects, makes its nest on open ground, where a fox may come near it. || Nói tổ ở đâu, không nói cách bảo vệ.
+- When a fox is far from its nest, a lapwing that has been on the ground flies away. || Thiếu mẹo giả gãy cánh nên không giải thích được.
+- A lapwing that drags one of its wings along the ground looks easy to catch. || Chưa nói điều đó giúp gì cho tổ.
+E Mẹo của chim: giả gãy cánh để cáo đi theo, rồi dẫn cáo ra xa tổ.

@@ -67,15 +67,15 @@ Q Based on the texts, which choice best describes how the author of Text 2 treat
 - She rejects it on the ground that nature is incapable of having any views. || Cô nói con dốc "has views of its own".
 - She rejects it on the ground that gardeners seldom succeed in what they plan. || Cô không bỏ phép so sánh: "If this is an argument, I...".
 K Hỏi hai bước: (1) cô có dùng lại hình ảnh "tranh cãi" không? Có. (2) Dùng để nói điều giống hay khác Text 1? Text 1 muốn thắng, cô thích thua.
-E Giữ phép so sánh, đảo thái độ.
+E Tác giả Text 2 vẫn gọi làm vườn là "an argument", nhưng nói mình "come to enjoy losing it". Phép so sánh được giữ, còn thái độ muốn thắng thì bị đảo ngược.
 #CTC X
 P1 Since the 1970s, wages in the port have risen more slowly than wages inland. Economist Paul Dray attributes the gap to machines: cranes and containers replaced thousands of dockworkers. In 1970, it took a hundred workers a week to empty a ship; by 1990, a dozen could do it in a day. With so many people competing for so few places, he argues, no employer had any need to pay more.
 P2 The port's inland rival automated its rail yard in the same years, and with the same machines. There, too, a hundred workers became a dozen, and there, too, those who had lost their places waited at the gates. Its wages did not lag. What it did not do was close its union hall.
 Q Which choice best describes the reasoning by which Text 2 challenges Dray's explanation?
 + It points to a case in which the supposed cause was present but the effect was not.
 - It points to a case in which the effect was present but the supposed cause was not. || Đảo ngược: ở đối thủ có máy (nguyên nhân) mà lương không tụt (không có kết quả).
-- It shows that the supposed cause and the effect did not occur in the same period. || "In the same years".
-- It shows that the effect was much smaller than Dray's figures had made it appear. || Không bàn độ lớn.
+- It shows that the supposed cause and the effect did not occur in the same period. || Trái với bài: Text 2 nói cảng kia tự động hóa "in the same years".
+- It shows that the effect was much smaller than Dray's figures had made it appear. || Text 2 không bàn khoảng cách lương lớn hay nhỏ, mà đưa ra một nơi lương không tụt.
 K Ghi hai cột cho nơi đối chứng: Máy móc? CÓ. Lương tụt? KHÔNG. Rồi đọc từng đáp án thật chậm vì A và B chỉ khác thứ tự.
 E Có tự động hóa mà lương không tụt thì tự động hóa một mình không đủ giải thích.
 #CTC X

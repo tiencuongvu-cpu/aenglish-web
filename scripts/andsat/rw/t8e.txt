@@ -123,8 +123,8 @@ E Nhạc đổi thì rượu bán ra đổi, mà khách không nhắc tới nh�
 P The Moon has no air and no ______ a footprint left there by an astronaut may last for millions of years. Nothing there can wash it away. The prints of the first visitors, who came in 1969, still look as if they had been made yesterday.
 + rain, so
 - rain so, || Dấu phẩy đặt sai chỗ, phải đứng trước so.
-- rain, || Comma splice.
-- rain || Hai câu dính liền.
+- rain, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- rain || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Hai mệnh đề độc lập nối bằng so: phẩy đứng trước so.
 #BOU E
 P My uncle's favorite things are strong ______ long walks, and books about shipwrecks. He has read some of the books so often that their covers have come off. On Sundays, he likes to have all three at once, with the book open in one hand and the cup in the other.

@@ -15,15 +15,15 @@ E Câu + câu nối bằng liên từ FANBOYS: dấu phẩy + but.
 #BOU M
 P Marie Tharp turned thousands of depth soundings into a map of the Atlantic ______ showed a deep valley running along the crest of an underwater mountain range.
 + floor. It
-- floor, it || Comma splice.
-- floor it || Hai câu dính liền.
+- floor, it || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- floor it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - floor; and it || Đã có "and" thì dùng dấu phẩy, không dùng chấm phẩy trong trường hợp đơn giản này.
 E "It showed a deep valley" là câu đủ, nên phải tách bằng dấu chấm (hoặc chấm phẩy).
 #BOU H
 P The composer finished the score in a rented room above a bakery, working at night, when the ovens kept the building ______ the manuscript still bears a dusting of what appears to be flour.
 + warm;
 - warm, || Trước đó có nhiều dấu phẩy nên thêm một dấu phẩy nghe rất tự nhiên, nhưng "the manuscript still bears" mở ra câu mới: comma splice.
-- warm || Run-on.
+- warm || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - warm, where || "Where" không có nghĩa khi theo sau là "the manuscript still bears"; không có nơi chốn nào được nói tới.
 E Lõi câu một: The composer finished the score... Lõi câu hai: the manuscript still bears a dusting... Hai câu đủ, dùng chấm phẩy.
 #BOU H
@@ -37,6 +37,6 @@ E "Whether A or B is unclear" mới là câu đủ. Câu + câu: chấm phẩy. 
 P Certain species of firefly are famous for flashing together, yet the display is not directed by any leader. It builds gradually as each insect adjusts its timing to that of its neighbors. Fireflies in a single tree may begin the evening flashing at ______ within an hour, however, thousands of them are blinking in unison. The same principle helps engineers coordinate networks of simple sensors.
 + random;
 - random, || Comma splice. "However" nằm giữa mệnh đề sau, không nối được hai mệnh đề.
-- random || Run-on.
+- random || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - random, so || So + however mâu thuẫn, và quan hệ ở đây là tương phản.
 E Câu hai: "within an hour, however, thousands ... are blinking" là câu đủ. Từ "however" chen giữa không thay đổi điều đó.

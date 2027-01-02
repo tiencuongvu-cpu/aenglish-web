@@ -46,7 +46,7 @@ P The new parking rules proved so ______ that the town council had to hold four 
 - unanimous || Nhất trí thì không cần bốn cuộc họp ồn ào.
 - perfunctory || Chiếu lệ, qua loa: không gây ồn ào.
 - lenient || Nhẹ tay; không giải thích được sự ồn ào.
-E Bốn cuộc họp ngày càng ồn: gây tranh cãi.
+E Hội đồng phải họp bốn lần, lần sau ồn hơn lần trước, mới bỏ phiếu được. Contentious = gây tranh cãi.
 #WIC H
 P When the plans for the new railway station were published, several rival architects wrote to the newspapers to denounce them as a costly mistake. Even the architect's ______ grudgingly admitted that the station worked: the crowds they had predicted would clog its narrow stairs never materialized. A year after the opening, one of them was seen showing the building to his students.
 + detractors
@@ -58,8 +58,8 @@ E Họ từng dự đoán điều xấu và giờ miễn cưỡng công nhận: 
 P The arrival of the railway did more than carry goods. It ______ the growth of a dozen towns that had been little more than wells and a post office.
 + stimulated
 - escalated || Escalate dùng cho xung đột, chi phí leo thang; không nói "escalate the growth of towns".
-- curbed || Kìm hãm, ngược chiều.
-- commemorated || Tưởng niệm, sai nghĩa.
+- curbed || Curbed = kìm hãm, trong khi các thị trấn lớn lên nhờ đường sắt.
+- commemorated || Commemorated = tưởng niệm. Đường sắt không tổ chức lễ nhớ ai cả.
 E Từ "wells and a post office" thành thị trấn: kích thích sự phát triển.
 #WIC H
 P Critics worried that subtitles would keep viewers from learning to listen. If anything, the opposite occurred: exposure to subtitled films appears to have ______ comprehension of spoken dialogue.
@@ -74,13 +74,13 @@ P Farmers on the plains often plant rows of trees along the edges of their field
 - preclude || Preclude = ngăn hẳn, trái với "does not stop the wind".
 - replenish || Bổ sung cho đầy, ngược chiều.
 - verify || Xác minh, không hợp nghĩa.
-E "Not stop, but" + "enough to": giảm bớt.
+E "Does not stop the wind, but" cho biết hàng cây chỉ làm gió yếu đi, đủ để đất không bị thổi mất. Diminish = giảm bớt.
 #WIC H
 P The governor's plan was not so much defeated as ______: each committee removed one provision, until what reached her desk no longer required anyone to do anything.
 + attenuated
 - thwarted || Thwarted gần nghĩa defeated, mà câu nói "not so much defeated".
 - galvanized || Thúc đẩy hành động, ngược chiều.
-- promulgated || Ban bố, sai chiều.
+- promulgated || Promulgated = ban hành. Kế hoạch này bị cắt dần chứ không được công bố.
 E "Not so much A as B": B nhẹ hơn A. Mỗi lần cắt một điều: bị làm yếu dần.
 #WIC M
 P Because dunes look like hills, builders have sometimes treated them as if they were equally reliable and have put up houses at their feet. Coastal dunes are anything but ______. A single winter of storms can move one of them the length of a football field. Some of those houses now lie buried to the roof.
@@ -95,14 +95,14 @@ P Popular taste in names is ______: a name shared by three children in every cla
 - entrenched || Ăn sâu, khó đổi: ngược chiều.
 - uniform || Đồng đều, không nói về thay đổi theo thời gian.
 - discerning || Tinh tường, không được câu sau hỗ trợ.
-E Tên thịnh hành rồi biến mất nhanh: hay thay đổi.
+E Một cái tên rất phổ biến có thể, chỉ sau một thế hệ, thành tên của người già. Sở thích như vậy là fickle = hay thay đổi.
 #WIC M
 P The bridge's design has proved remarkably ______. Built for carts, it now carries buses, and inspectors have found no reason to replace a single beam.
 + durable
 - ornate || Trang trí cầu kỳ, không liên quan tới sức chịu.
-- transient || Thoáng qua, ngược chiều.
+- transient || Transient = thoáng qua, trái với một cây cầu chưa phải thay thanh dầm nào.
 - conventional || Thông thường, không giải thích được sự ngạc nhiên.
-E Chở nặng hơn dự tính mà không hỏng: bền.
+E Cầu xây cho xe ngựa, nay chở xe buýt mà chưa phải thay thanh dầm nào. Durable = bền.
 #WIC H
 P Schoolbooks have ______ the notion that medieval sailors feared falling off the edge of the earth, repeating a story that nineteenth-century novelists seem to have invented.
 + perpetuated
@@ -115,8 +115,8 @@ P Linguists who study the mountain region warn against judging how closely two f
 + correspond
 - diverge || Khác nhau: cùng chiều với vế đầu, trong khi "yet" cần ngược chiều.
 - fluctuate || Dao động, không nói về giống hay khác.
-- compete || Cạnh tranh, không hợp.
-E "Yet" đảo chiều: âm khác nhưng ngữ pháp khớp nhau.
+- compete || Compete = cạnh tranh. Hai hệ ngữ pháp ở đây giống nhau, không tranh giành gì.
+E "Yet" đảo chiều: âm nghe khác hẳn, nhưng ngữ pháp thì giống nhau từng chi tiết, như ba ví dụ ở câu cuối. Correspond = khớp nhau.
 #WIC H
 P It is easy to ______ popularity with quality, but the history of the bestseller list, crowded with titles no one now remembers, suggests that the two have little to do with each other.
 + conflate
@@ -127,24 +127,24 @@ E "Easy to..., but ... have little to do with each other": lỗi gộp lẫn hai
 #WIC M
 P The museum's labels are models of ______ writing: a visitor with no background in chemistry can learn in two sentences why the glass is red.
 + lucid
-- cryptic || Khó hiểu, ngược chiều.
+- cryptic || Cryptic = khó hiểu, trong khi khách đọc hai câu là hiểu.
 - technical || Chuyên môn: trái với "no background in chemistry".
 - figurative || Nghĩa bóng, không được hỗ trợ.
-E Người không chuyên hiểu trong hai câu: sáng rõ.
+E Người không biết hóa học chỉ cần đọc hai câu là hiểu vì sao kính có màu đỏ. Lối viết đó là lucid = sáng rõ.
 #WIC H
 P Nothing in the contract mentions the arrangement, and neither partner ever spoke of it in public. It was a ______ understanding, honored for thirty years.
 + tacit
 - nebulous || Mơ hồ: nhưng hai bên giữ đúng suốt 30 năm, vậy họ hiểu rất rõ.
 - contentious || Gây tranh cãi, trái với "honored for thirty years".
 - provisional || Tạm thời, trái với 30 năm.
-E Không viết, không nói, mà ai cũng giữ: ngầm hiểu.
+E Không ghi trong hợp đồng, không ai nói ra, mà cả hai giữ suốt ba mươi năm. Tacit = ngầm hiểu, không nói thành lời.
 #WIC M
 P Most of the company's regional managers filled pages with charts and explanations, hoping to impress the head office. Ines Calloway did not. Her reports were famously ______. One, on a flood that had closed three factories, read in full: "Wet. Reopening Tuesday." Her superiors, who had dozens of reports to read each week, were said to be grateful.
 + terse
-- verbose || Dài dòng, ngược chiều.
+- verbose || Verbose = dài dòng, đúng kiểu của các quản lý khác mà cô không giống.
 - evasive || Né tránh: báo cáo vẫn trả lời đúng điều cần.
 - eloquent || Hùng hồn, không hợp với bốn chữ.
-E Báo cáo chỉ vài chữ: cộc, ngắn gọn.
+E Người khác viết đầy trang, còn cô báo cáo một trận lụt bằng ba chữ "Wet. Reopening Tuesday." Terse = ngắn gọn, cộc lốc.
 #WIC H
 P The minister did not withdraw her statement, but she did ______ it, explaining that it applied only to the northern ports and only in winter.
 + qualify
@@ -156,51 +156,51 @@ E Nghĩa thứ hai của qualify: thêm điều kiện, thu hẹp phạm vi.
 P Asked whether he preferred the city or the farm, the old man seemed genuinely ______, praising the noise of one and the silence of the other in the same breath.
 + ambivalent
 - indifferent || Thờ ơ: nhưng ông khen cả hai, tức là có quan tâm.
-- adamant || Kiên quyết, ngược chiều.
+- adamant || Adamant = kiên quyết, trong khi ông khen cả hai bên và không chọn bên nào.
 - resentful || Oán giận, ngược với praising.
 E Khen cả hai cùng lúc: nửa nọ nửa kia, không phải không quan tâm.
 #WIC H
 P After the explosion, the factory's owners pointed out that the boilers had been officially approved only a month before. Workers who had been present told investigators what that approval had involved. The inspector's visit was ______: he glanced at the boilers from the doorway, signed the form, and was gone before the kettle had boiled. He had not opened a single valve.
 + perfunctory
-- meticulous || Tỉ mỉ, ngược chiều.
+- meticulous || Meticulous = tỉ mỉ, trái với việc chỉ liếc nhìn từ cửa.
 - unannounced || Có thể đúng ngoài đời nhưng chi tiết sau dấu hai chấm không nói tới.
 - cordial || Thân mật, không được hỗ trợ.
-E Nhìn từ cửa, ký, đi: làm cho có.
+E Thanh tra chỉ liếc từ cửa, ký giấy rồi đi, không mở van nào. Perfunctory = làm cho có, chiếu lệ.
 #WIC M
 P The company offered each passenger a free ticket, but the gesture did little to ______ those who had spent the night on the airport floor.
 + placate
 - enthrall || Mê hoặc, không hợp với người đang giận.
 - exasperate || Làm bực thêm: "did little to exasperate" ngược ý.
-- commend || Khen, không hợp.
-E Tặng vé để xoa dịu người giận: placate.
+- commend || Commend = khen ngợi. Hãng bay đền bù cho khách đang bực, không khen họ.
+E Hành khách phải ngủ dưới sàn sân bay, và tấm vé miễn phí là để họ nguôi giận nhưng không mấy tác dụng. Placate = xoa dịu.
 #WIC H
 P What gives the final scene its power is restraint. The mother folds a small coat, puts it in a drawer, and says nothing, and the moment is more ______ than any speech could be.
 + poignant
 - melodramatic || Cường điệu, trái với restraint.
 - serene || Yên bình: bỏ qua nỗi đau trong hình ảnh chiếc áo nhỏ.
 - ambiguous || Không có gợi ý rằng cảnh khó hiểu.
-E Cảm xúc sâu được nén lại: xúc động, chua xót.
+E Người mẹ gấp chiếc áo nhỏ, cất đi và im lặng; sự im lặng đó làm người xem đau lòng hơn mọi lời nói. Poignant = xúc động, chua xót.
 #WIC M
 P During the long winter at the research station, when no supply ship could get through the ice, the mood of the crew depended heavily on the kitchen. Never one to waste a scrap, the ______ cook turned yesterday's rice into today's dumplings and saved the water from both. By the time the ship arrived in spring, the station still had a month of food in store.
 + frugal
-- lavish || Hoang phí, ngược chiều.
+- lavish || Lavish = hoang phí, trái với "never one to waste a scrap".
 - gullible || Cả tin, không liên quan.
 - eccentric || Lập dị: tận dụng đồ ăn không phải lập dị, câu nhấn vào tiết kiệm.
-E "Never one to waste a scrap": tiết kiệm.
+E "Never one to waste a scrap", lấy cơm hôm qua làm bánh hôm nay, tới mùa xuân vẫn còn đồ ăn. Frugal = tiết kiệm.
 #WIC H
 P Reviewers expected the prizewinner to be proud, even difficult. They found instead an ______ woman who asked more questions than she answered and seemed surprised that anyone had read the book.
 + unassuming
 - insular || Khép kín, thiển cận: trái với việc hỏi nhiều.
 - obstinate || Cố chấp, cùng chiều với "difficult".
 - astute || Tinh tường: có thể đúng nhưng không đối lập với proud.
-E "Instead" đối lập với proud, difficult: khiêm nhường.
+E "Instead" cho biết bà trái với proud và difficult: bà hỏi nhiều hơn trả lời và ngạc nhiên khi có người đọc sách mình. Unassuming = khiêm nhường.
 #WIC M
 P The decline of the fishery cannot be ______ to a single cause; warmer water, new nets, and a disease among the young fish all played a part.
 + attributed
 - confined || Confined to = giới hạn trong; "decline confined to a cause" sai nghĩa.
-- opposed || Phản đối, sai nghĩa.
+- opposed || Opposed = phản đối. Không ai phản đối một nguyên nhân ở đây.
 - allocated || Phân bổ nguồn lực, không dùng cho nguyên nhân.
-E Attribute A to B: quy A cho nguyên nhân B.
+E Sau dấu chấm phẩy là ba nguyên nhân cùng góp phần, nên không thể quy sự suy giảm cho một nguyên nhân. Attribute A to B = quy A cho B.
 #WIC H
 P The newly planted orchard has already survived a late frost and an outbreak of beetles, and its owners have done everything that growers can do. Whether the orchard survives is ______ on the rain: if none falls before May, no amount of care will save the younger trees. The older trees, whose roots reach deeper water, are in less danger.
 + contingent
@@ -214,7 +214,7 @@ P The claim that a common dye could double the life of a battery caused great ex
 - calibrate || Hiệu chỉnh dụng cụ, không phải thí nghiệm.
 - refute || Họ làm lại đúng từng bước, chưa có ý định bác bỏ.
 - simplify || "Following the steps exactly" trái với đơn giản hóa.
-E Làm lại đúng quy trình: lặp lại thí nghiệm.
+E Các phòng thí nghiệm muốn tự thấy kết quả nên làm theo đúng các bước đã công bố. Replicate = lặp lại thí nghiệm.
 #WIC H
 P At first the astronomers took the reading for a flaw in the instrument. When a second telescope recorded the same ______, they began to suspect that the star itself was behaving strangely.
 + anomaly
@@ -239,42 +239,42 @@ E Phần "with..." định nghĩa từ cần điền: hai bên cùng có lợi.
 #WIC E
 P Travelers who cross the high plateau often wonder how anyone manages to live there, since nothing but thornbush seems to grow beside the road. Little rain falls on the plateau, and the soil is thin. Yet farmers have coaxed barley from this ______ land for a thousand years. They do so by planting in hollows, where the night dew collects.
 + arid
-- verdant || Xanh tươi, ngược chiều.
+- verdant || Verdant = xanh tươi, trái với ít mưa và đất mỏng.
 - fertile || Màu mỡ, ngược với "soil is thin".
 - remote || Xa xôi: không phải điều được mô tả ở câu một.
-E Ít mưa: khô cằn.
+E Ít mưa, đất mỏng, gần như chỉ có bụi gai, nông dân phải trồng ở chỗ trũng để hứng sương. Arid = khô cằn.
 #WIC H
 P Leather was made with lime, smoke, and animal waste, and towns usually required the workshops to stand at a distance from houses. In this town the rule made little difference. The smell of the tannery did not stay by the river; it ______ the whole quarter, settling into curtains, bread, and hair. Residents claimed that they noticed it only when they returned from a journey.
 + permeated
 - eroded || Xói mòn, dùng cho đất đá hay lòng tin.
-- irrigated || Tưới tiêu.
-- evaded || Né tránh, ngược chiều.
-E Lan và ngấm vào mọi thứ.
+- irrigated || Irrigated = tưới nước. Mùi không tưới nước cho khu phố được.
+- evaded || Evaded = né tránh, trong khi mùi lan vào khắp khu phố.
+E Mùi "did not stay by the river" mà bám vào rèm, bánh mì và tóc. Permeated = lan ra và ngấm vào.
 #WIC M
 P No one alive could read the script until 1952, when an amateur ______ it by noticing that certain signs appeared only at the ends of words.
 + deciphered
-- commemorated || Tưởng niệm.
+- commemorated || Commemorated = tưởng niệm. Người nghiệp dư này đọc được chữ, không tổ chức lễ nhớ.
 - excavated || Khai quật: chữ viết không phải địa điểm.
-- embellished || Thêm thắt.
-E Từ không đọc được tới đọc được: giải mã.
+- embellished || Embellished = thêm thắt cho đẹp, không giúp ai đọc được chữ.
+E "No one alive could read the script until 1952": tới năm đó có người tìm ra quy luật của các ký hiệu. Deciphered = giải mã.
 #WIC H
 P Most historical dramas employ experts to make sure that no costume or tool belongs to the wrong century. This comedy, set in the first century BCE, goes out of its way to ignore them. The film gives its Roman senators wristwatches, an ______ so obvious that viewers assumed, correctly, that the director was joking. In a later scene, one of the senators complains that he is late for his train.
 + anachronism
 - allegory || Truyện ngụ ý, không phải một chi tiết sai thời.
 - artifact || Hiện vật thật của thời xưa, trái nghĩa.
-- inscription || Chữ khắc.
-E Đồng hồ đeo tay ở La Mã: lệch thời đại.
+- inscription || Inscription = chữ khắc, còn thứ bị sai ở đây là đồng hồ đeo tay.
+E Nghị sĩ La Mã thế kỷ thứ nhất trước Công nguyên không thể đeo đồng hồ. Anachronism = thứ đặt sai thời đại.
 #WIC M
 P On paper, the weavers' guild controlled everything from the width of a cloth to the hours at which a loom could be worked. Its records suggest a different reality. The guild had little power to ______ its own rules. Members who broke them were scolded at the yearly dinner and otherwise left alone. By 1750, hardly anyone in the trade bothered to read the rules at all.
 + enforce
 - amend || Sửa đổi: câu sau nói về việc xử phạt, không phải sửa luật.
 - ratify || Phê chuẩn, không liên quan tới người vi phạm.
-- comprehend || Hiểu, không cần "power".
-E Vi phạm mà chỉ bị mắng: không thi hành được.
+- comprehend || Comprehend = hiểu. Hiểu quy định của chính mình thì không cần tới "power".
+E Phường hội có quy định, nhưng ai vi phạm cũng chỉ bị mắng trong bữa tiệc hằng năm. Họ không đủ sức enforce = bắt người khác tuân theo.
 #WIC H
 P The coach's decisions about who would play often seemed ______. She offered no reasons, and players who asked for them were told only that the list was final.
 + arbitrary
 - lenient || Nhẹ tay, không hợp với "the list was final".
 - unanimous || Nhất trí: chỉ có một người quyết.
 - predictable || Nếu đoán được thì không cần hỏi lý do.
-E Không có lý do nào được nêu: tùy tiện.
+E Cô không đưa ra lý do nào và chỉ nói danh sách là cuối cùng, nên quyết định có vẻ arbitrary = tùy tiện.

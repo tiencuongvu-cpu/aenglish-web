@@ -142,7 +142,7 @@ E Chủ ngữ là "The question that the committee must now answer", động t�
 P The new museum has no windows on the street, no columns, and no grand staircase. Its walls are of plain gray metal. Critics called the building a ______ its architect, delighted, had the word carved above the door. It has since become the best-known building in the city.
 + warehouse;
 - warehouse, || Hai mệnh đề độc lập nối bằng phẩy.
-- warehouse || Hai câu dính liền.
+- warehouse || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - warehouse, and, || Thừa dấu phẩy sau and.
 E "Critics called..." và "its architect ... had the word carved" đều độc lập: chấm phẩy.
 #FSS H

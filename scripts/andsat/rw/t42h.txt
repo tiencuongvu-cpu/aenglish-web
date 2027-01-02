@@ -131,7 +131,7 @@ E Hiện tượng có thật, thủy thủ thấy vì họ ở ngoài biển ban
 P Visitors who asked the old professor for the time received a lecture. Of the forty clocks in the professor's house, only one was ever ______ that one, he liked to tell his guests, was right just twice a day, because it had stopped.
 + trusted;
 - trusted, || Dấu phẩy không nối được hai câu độc lập.
-- trusted || Hai câu dính liền.
+- trusted || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - trusted, and, || Dấu phẩy sau "and" cắt liên từ khỏi chủ ngữ "that one".
 E Câu 1: "only one was ever trusted"; câu 2: "that one... was right just twice a day" → dấu chấm phẩy.
 K "that one" là chủ ngữ của câu mới, không phải "that" mở mệnh đề quan hệ. Tìm "was right" để chắc chắn.
@@ -154,7 +154,7 @@ K "writes the historian" cần lời trích làm tân ngữ: không được ng�
 P An expert had been to the house that morning, and he had been as gentle as he could. That the letter was a forgery did not trouble the ______ what troubled him was that it was so much better written than the real ones.
 + collector;
 - collector, || Dấu phẩy không nối được hai câu độc lập.
-- collector || Hai câu dính liền.
+- collector || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - collector, and, || Dấu phẩy thứ hai cắt "and" khỏi mệnh đề của nó.
 E "That the letter was a forgery did not trouble..." là một câu; "what troubled him was..." là câu thứ hai → dấu chấm phẩy.
 #FSS X

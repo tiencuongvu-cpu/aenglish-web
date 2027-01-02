@@ -46,7 +46,7 @@ E "not anything to show more fair", "touching in its majesty": KINH NGẠC trư�
 P A starling in a flock of thousands does not watch the whole flock. Studies of film taken above Rome show that each bird keeps track of about seven neighbors and adjusts its flight to theirs. **That is enough.** When a falcon dives at one edge, the turn that begins there runs from neighbor to neighbor and reaches the far side in less than a second, and the whole flock seems to bend like a single sheet.
 Q Which choice best states the function of the bolded sentence in the text as a whole?
 + It stresses that a simple behavior is sufficient to produce the effect that is described next.
-- It suggests that starlings are unable to keep track of more than seven birds. || "enough" nghĩa là ĐỦ dùng, không nói về giới hạn khả năng.
+- It suggests that starlings are unable to keep track of more than seven birds when they are attacked. || "enough" nghĩa là ĐỦ dùng, không nói về giới hạn khả năng.
 - It indicates that the studies made above Rome do not need to be repeated. || "That" chỉ việc theo dõi bảy con, không chỉ các nghiên cứu.
 - It marks a change from the behavior of starlings to the behavior of falcons. || Chim ưng chỉ là cái cớ để thấy cả đàn rẽ.
 E Chỉ theo bảy con bên cạnh mà ĐỦ để cả đàn lượn như một tấm vải.
@@ -142,7 +142,7 @@ E Mệnh đề "Because..." mở đầu câu, kết ở "heated": dấu phẩy r
 P Wagashi, the small sweets that are served with tea in Japan, are made to suggest the ______ a pink one shaped like a cherry blossom belongs to spring, and a red one shaped like a maple leaf belongs to autumn.
 + season:
 - season, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- season || Hai câu dính liền.
+- season || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - season, such as || "such as" không đi trước một mệnh đề đầy đủ.
 E Câu đầu đầy đủ; câu sau nêu ví dụ cụ thể cho "suggest the season": dấu hai chấm.
 #BOU M

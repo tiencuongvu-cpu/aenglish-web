@@ -141,7 +141,7 @@ P Two kinds of visitor come to the battlefield. The first wants to know where th
 + stood;
 - stood? || Câu hỏi gián tiếp không dùng dấu hỏi.
 - stood, || Dấu phẩy không nối được hai câu độc lập.
-- stood || Hai câu dính liền.
+- stood || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E "wants to know where the general stood" là câu kể; sau đó là câu độc lập thứ hai → dấu chấm phẩy.
 #BOU X
 P Of the two hundred letters that the sisters exchanged during the years when one of them was governing a province and the other was supposed to be ______ one mentions politics, and that one only to say that the roof leaks.
@@ -155,7 +155,7 @@ K Tìm động từ chính: "mentions". Mọi thứ trước "only one" chỉ l�
 P The rules of the silent retreat were printed on a single card, and the last of them gave the most ______ guests were not to write notes to one another about how quiet it was. A box of them is kept in the office, and the monks read it aloud at their summer dinner.
 + trouble:
 - trouble, || Dấu phẩy không nối được hai câu độc lập.
-- trouble || Hai câu dính liền.
+- trouble || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - trouble, which || "which guests were not to write..." không thành mệnh đề đúng.
 E Câu sau nói rõ quy định ấy là gì: dấu hai chấm.
 #FSS X

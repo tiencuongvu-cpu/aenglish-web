@@ -122,7 +122,7 @@ E Cùng cần 10 lần mua, khác biệt duy nhất là hai dấu có sẵn, t�
 P Mount Erebus, in Antarctica, is the southernmost active volcano on ______ crater holds a lake of molten rock that has been bubbling for at least fifty years. Scientists who work there in summer climb to the rim in heavy coats and look down into the heat.
 + Earth. Its
 - Earth, its || Hai mệnh đề độc lập nối bằng dấu phẩy: comma splice.
-- Earth its || Hai câu dính liền.
+- Earth its || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - Earth, and, its || Thừa dấu phẩy sau and.
 E Hai câu đầy đủ ("Mount Erebus... is", "Its crater holds"), tách bằng dấu chấm.
 #BOU M
@@ -133,12 +133,12 @@ P The quipu, a set of knotted cords used by the Inca to keep ______ could record
 - accounts: || Hai chấm cắt chủ ngữ khỏi động từ.
 E "A set of knotted cords... accounts" là phần chèn giải thích quipu, cần phẩy hai đầu.
 #BOU M
-P Until the 1930s, most scientists believed that the middle of the planet was entirely liquid, like the yolk of an egg. Seismologist Inge Lehmann noticed that certain earthquake waves appeared where none should have ______ in 1936 she proposed that Earth's liquid core must contain a solid center.
+P Builders counted the windows of an old school twice, once from the street and once from inside, and got two different numbers. On the third floor, there was a window where none should have ______ when they broke through the wall beside it, they found a classroom that had been closed for a century.
 + been;
-- been, || Comma splice: hai câu đầy đủ.
-- been || Hai câu dính liền.
-- been, which || "Which in 1936 she proposed that..." sai cấu trúc.
-E Trước và sau chỗ trống đều là mệnh đề độc lập, không có liên từ: chấm phẩy.
+- been, || Hai bên đều là câu đủ ("there was a window..." và "they found a classroom..."); chỉ dùng dấu phẩy là comma splice.
+- been || Không có dấu giữa hai câu đủ: hai câu dính liền.
+- been, which || "which... they found a classroom" sai cấu trúc: "which" cần làm chủ ngữ hoặc tân ngữ trong mệnh đề của nó, mà "they found a classroom" đã đủ cả hai.
+E Trước chỗ trống là một câu đủ. Sau chỗ trống là "when..., they found a classroom", cũng là một câu đủ. Không có từ nối: dùng chấm phẩy.
 #BOU H
 P The translator faced a choice familiar to anyone who has carried a poem from one language into ______ keep the rhyme and lose the plainness of the original or keep the plainness and lose the rhyme. In the end she did neither, and she printed two versions side by side on facing pages.
 + another:

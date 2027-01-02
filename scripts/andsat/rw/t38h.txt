@@ -152,7 +152,7 @@ K Hỏi: ai "notes"? "The ship's carpenter". Mọi thứ ở giữa là phần c
 P Tardigrades, animals smaller than a grain of sand, have been frozen, boiled, and sent into space without a ______ of these trials, though, prepares them for being stepped on by a snail. Scientists who admire them tend to leave this out.
 + suit; none
 - suit, none || Dấu phẩy không nối được hai câu độc lập.
-- suit none || Hai câu dính liền.
+- suit none || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - suit; none, || Dấu phẩy sau "none" cắt nó khỏi cụm "of these trials".
 E Hai câu độc lập đối ý ("though"): dấu chấm phẩy.
 #BOU X
@@ -232,7 +232,7 @@ N Scholars once thought that it was a secret Christian sign invented in the thir
 N Scholars do not agree about what one of its words, "arepo," means.
 Q The student wants to show how a discovery ruled out an earlier idea about the Sator Square. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The Sator Square cannot have been invented in the third century, as scholars once thought, since it was found on a wall at Pompeii, which was buried in the year 79.
-- The Sator Square, which was found scratched on a wall at Pompeii, was once thought by scholars to be a secret sign used by Christians. || Có phát hiện và ý cũ nhưng không nói cái này LOẠI TRỪ cái kia.
+- The Sator Square, which consists of five Latin words and was found scratched on a wall at Pompeii, was once thought by scholars to be a secret sign used by Christians. || Có phát hiện và ý cũ nhưng không nói cái này LOẠI TRỪ cái kia.
 - The Sator Square reads the same in four directions, but scholars do not agree about what one of its five Latin words means. || Nói điều còn chưa biết.
 - The Sator Square is more complicated than a palindrome, which reads the same only backward and forward, and was known in the year 79. || Không nhắc ý kiến cũ bị bác.
 E Pompeii bị chôn năm 79 → hình ấy phải có TRƯỚC thế kỷ ba: ý cũ bị loại.

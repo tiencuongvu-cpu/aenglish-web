@@ -13,7 +13,7 @@ P The two sisters disagreed about almost everything, but on one point they were 
 - silent || Họ có ý kiến rõ ràng.
 E "Disagreed about almost everything, but": ở điểm này họ đồng lòng, united.
 #WIC M
-P The following text is adapted from a letter by an imagined nineteenth-century traveler. I had been warned that the innkeeper was a hard man, but he received me with a warmth that quite disarmed me, and I forgot the sharp words that I had been preparing since noon.
+P The following text is adapted from a story told in letters by a traveler. I had been warned that the innkeeper was a hard man, but he received me with a warmth that quite disarmed me, and I forgot the sharp words that I had been preparing since noon.
 Q As used in the text, what does the word "disarmed" most nearly mean?
 + Softened
 - Weakened || Người kể không mất sức, chỉ mất sự gay gắt.
@@ -123,8 +123,8 @@ E Kết quả trí nhớ giống hệt 50 năm trước (tốt với thế cờ 
 #BOU E
 P The museum owns more than nine thousand ______ only two hundred of them can be displayed at a time. The rest are kept in long gray drawers beneath the building. A few that are too fragile to be moved can be seen only in photographs.
 + masks;
-- masks, || Comma splice.
-- masks || Hai câu dính liền.
+- masks, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- masks || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - masks, of which || "Of which only two hundred of them" thừa "of them".
 E Hai mệnh đề độc lập không có liên từ: chấm phẩy.
 #BOU M
@@ -145,7 +145,7 @@ E Mệnh đề "whose measurements... dark matter" cần phẩy hai đầu.
 P Early viewers of the painting asked the same question that visitors ask ______ the woman at the window waiting for someone, or has someone just left? The painter, who was often asked, never answered. Her own notes, which were found after her death, say only that the light was good that day.
 + today: is
 - today, is || Phẩy không đủ để mở một câu hỏi trọn vẹn sau mệnh đề độc lập.
-- today is || Hai câu dính liền.
+- today is || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - today; and is || Thừa and: câu hỏi chính là "the same question", không phải ý thêm.
 E Mệnh đề độc lập + hai chấm + nội dung của câu hỏi.
 #FSS E

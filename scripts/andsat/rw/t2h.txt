@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Karim's explanation?
 - Participants who had done the task before judged it easier than those who had not. || Kinh nghiệm là yếu tố khác.
 E Cơ chế là NHẦM LẪN nguồn gốc của sự vất vả. Khi được chỉ rõ nguồn gốc (do font), họ hết nhầm, và tác động biến mất. Đó là kiểm chứng thẳng vào cơ chế.
 #COT H
-P Between 1700 and 1790, several small harbor towns on the coast grew into large cities. Historians do not agree about where all the new inhabitants came from. Historian Rafael Duarte claims that a port city's population grew in the 1700s primarily because people moved there from the countryside, not because more children were born in the city.
+P Between 1700 and 1790, several small harbor towns on the coast grew into large cities. Historians do not agree about where all the new inhabitants came from. Historian Rafael Duarte claims that the population of one of these cities grew primarily because people moved there from the countryside, not because more children were born in the city.
 Q Which finding, if true, would most directly support Duarte's claim?
 + In most years, burials in the city's records outnumbered baptisms, yet the number of households rose steadily.
 - The city's records list more baptisms in the 1700s than in the 1600s. || Gợi ý sinh nhiều hơn, nghiêng về giải thích đối lập.
@@ -120,17 +120,17 @@ E Bản thật phải có vết mực thấm mặt sau; bản này không có. "
 #BOU H
 P Sailors who never thought of themselves as scientists wrote down the wind, the clouds, and the temperature of the sea several times a day. The archive holds letters, diaries, and ship ______ of these, the logs have proved the most useful to climate scientists.
 + logs;
-- logs, || Comma splice.
-- logs || Run-on.
+- logs, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- logs || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - logs: and || Không dùng hai chấm rồi "and" để nối hai câu.
 E "The archive holds..." và "of these, the logs have proved..." đều độc lập. "Of these" mở đầu câu thứ hai.
 #BOU H
-P Albert Einstein admired her, and physicists still rely on an idea that she proved in 1915, when she was not even allowed to be paid for teaching. Mathematician Emmy Noether's most famous result ______ that every symmetry in the laws of physics corresponds to a quantity that is conserved.
+P Anyone who has tried to comb the hair on a coconut knows that one tuft always stands up. Mathematicians have proved that it must. Applied to weather, their result ______ that if wind blows smoothly over an entire planet, there is always at least one point where the air is perfectly still.
 + shows
-- shows, || Không đặt phẩy giữa động từ và mệnh đề that làm tân ngữ.
-- , shows || Không đặt phẩy giữa chủ ngữ và động từ.
-- shows: || Hai chấm không đứng giữa động từ và tân ngữ.
-E Chủ ngữ + shows + that-clause: liền mạch, không dấu.
+- shows, || Dấu phẩy tách động từ "shows" khỏi mệnh đề "that..." là tân ngữ của chính nó; giữa động từ và tân ngữ không có dấu.
+- , shows || Dấu phẩy này tách chủ ngữ "their result" khỏi động từ "shows". "Applied to weather" đã được đóng bằng dấu phẩy trước đó rồi.
+- shows: || Hai chấm chỉ đứng sau một câu đã trọn nghĩa; "their result shows" còn thiếu tân ngữ nên chưa thể dừng.
+E Tìm khung câu: chủ ngữ "their result" + động từ "shows" + tân ngữ "that if wind blows..., there is...". Ba phần này nối liền nhau nên không có dấu nào chen vào.
 #BOU H
 P Farmers who find the gray patches on their wheat can do little but burn the field, and by then the next field may already be lost. The fungus spreads in one of two ways ______ by releasing spores into the wind or by sending threads through the soil.
 + —either
@@ -141,8 +141,8 @@ E Phần sau chỉ là cụm từ giải thích "two ways". Dấu gạch ngang (
 #BOU H
 P Visitors to the new concert hall stop in front of its north wall, where the bricks end in a ragged line and the steel has been left bare. Critics called the building ______ its architect, who had spent nine years on the design, called it finished.
 + "incomplete";
-- "incomplete", || Comma splice.
-- "incomplete" || Run-on.
+- "incomplete", || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- "incomplete" || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - "incomplete," and, || Dấu phẩy thừa sau and.
 E Hai mệnh đề độc lập đối nhau: Critics called... / its architect... called it finished. Dùng chấm phẩy.
 #FSS H
@@ -160,7 +160,7 @@ P Over the years, the newspaper's pictures had been piled in boxes, and many of 
 - being stored || Mệnh đề that thiếu động từ chia.
 E Recommend / suggest / insist / require + that + S + động từ nguyên thể: "that each photograph be stored".
 #FSS H
-P She studied with a painter for three years and with a chemist for one, and she used to say that she had learned the same thing from both. The influence of the two teachers on her later work ______ in every essay she published after 1950.
+P The essayist studied with a painter for three years and with a chemist for one, and she used to say that she had learned the same thing from both. The influence of the two teachers on her later work ______ in every essay she published after 1950.
 + is evident
 - are evident || Hòa hợp nhầm với teachers.
 - being evident || Câu thiếu động từ chính.

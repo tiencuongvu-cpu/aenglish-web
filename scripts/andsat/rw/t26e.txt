@@ -106,7 +106,7 @@ R Bat|19|1
 P It is easy to think that an animal that is asleep whenever we look at it must sleep a great deal. A visitor to a stable may see the same horse dozing in the morning, at noon, and again at four. But how often an animal goes to sleep tells us little about how long it sleeps. In a study of three animals, for example, ______
 Q Which choice most effectively uses data from the graph to complete the text?
 + the horse took 9 naps but slept for only 3 hours in all, while the bat took 1 and slept for 19.
-- the horse slept for only 3 hours, while the sloth slept for 10 and the bat slept for 19. || Chỉ có tổng số giờ, không có số lần ngủ.
+- the horse slept for only 3 hours in all, while the sloth slept for 10 and the bat slept for as many as 19. || Chỉ có tổng số giờ, không có số lần ngủ.
 - the horse took 9 naps, while the sloth took 4 and the bat took only 1. || Chỉ có số lần, không có tổng số giờ.
 - the sloth took 4 naps and slept for 10 hours, which was more than the horse did. || "more" chỉ đúng với số giờ; và cặp này không rõ bằng cặp ngựa, dơi vì không nêu số lần của ngựa.
 E Cần cả HAI số đo ngược chiều: ngựa nhiều lần nhất mà ít giờ nhất, dơi ít lần nhất mà nhiều giờ nhất.
@@ -210,7 +210,7 @@ N That distance became the official one in 1921.
 Q The student wants to explain why a marathon is 42.195 kilometers long. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The official distance was first run at the London Olympics of 1908, where the race was made 42.195 kilometers long so that it could begin at Windsor Castle.
 - According to legend, a messenger ran from Marathon to Athens, a distance of about 40 kilometers, to announce a victory in 490 BCE. || Giải thích cái TÊN, và cho con số 40, không phải 42,195.
-- The marathon, which is named for a town in Greece, has had an official distance of 42.195 kilometers since 1921. || Cho biết từ khi nào, không cho biết vì sao.
+- The marathon, which is named for a town in Greece from which a messenger is said to have run to Athens, has had an official distance of 42.195 kilometers since 1921. || Cho biết từ khi nào, không cho biết vì sao.
 - The marathon at the London Olympics of 1908 was more than 2 kilometers longer than the distance between Marathon and Athens. || So hai quãng đường, không nêu lý do.
 E "why ... 42.195": để cuộc đua năm 1908 bắt đầu từ lâu đài Windsor.
 #SYN H
@@ -221,7 +221,7 @@ N In both, the covered or tied parts keep their original color.
 N Fine batik can take several months to make.
 Q The student wants to explain a principle that the two techniques share. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Both batik and tie-dye make patterns by keeping the dye away from certain parts of the cloth, whether with wax or with string.
-- Both batik and tie-dye are ways of making patterns on cloth, although fine batik can take several months to make. || Nói chung cả hai tạo hoa văn, không nêu NGUYÊN LÝ.
+- Both batik and tie-dye are ways of making patterns on cloth that leave some of its original color, although fine batik can take several months to make. || Nói chung cả hai tạo hoa văn, không nêu NGUYÊN LÝ.
 - In batik, melted wax is drawn onto the cloth, whereas in tie-dye, the cloth is folded and tied with string. || Nêu điểm KHÁC.
 - In tie-dye, the parts of the cloth that have been tied with string keep their original color when the cloth is dyed. || Chỉ nói một kỹ thuật.
 E Nguyên lý chung: chặn thuốc nhuộm ở vài chỗ để chỗ đó giữ màu gốc.

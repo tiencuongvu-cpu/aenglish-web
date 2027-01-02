@@ -142,7 +142,7 @@ K Tìm dấu có sẵn trước "and a railway ticket": dấu chấm phẩy.
 P Songlines are paths across Australia that are recorded in ______ person who knows the words in their proper order can find the way from one water hole to the next across hundreds of miles of desert. To forget a verse is to lose the road.
 + songs; a
 - songs, a || Dấu phẩy không nối được hai câu độc lập.
-- songs a || Hai câu dính liền.
+- songs a || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - songs; and, a || Dấu phẩy sau "and" là sai.
 E Hai câu độc lập, câu sau nói rõ câu trước: dấu chấm phẩy.
 #BOU X

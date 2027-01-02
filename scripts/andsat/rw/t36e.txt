@@ -126,7 +126,7 @@ P The library of Alexandria is supposed to have been destroyed in a single _____
 + fire, but
 - fire but, || Dấu phẩy phải đứng TRƯỚC "but", không phải sau.
 - fire, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- fire || Hai câu dính liền.
+- fire || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Hai câu độc lập, ý trái nhau: dấu phẩy + but.
 #BOU H
 P Ragtime, which was written down and sold as sheet ______ to be played exactly as it was printed; jazz, which grew out of it, left much of the music to the player. A few of its composers complained when pianists added notes or played too fast.
@@ -140,13 +140,13 @@ P Visitors who try to draw it from memory nearly always fail. Saint Basil's Cath
 + domes, and
 - domes, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - domes and, || Dấu phẩy phải đứng trước "and".
-- domes || Hai câu dính liền.
+- domes || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Hai câu độc lập nối bằng "and": dấu phẩy + and.
 #BOU M
 P Before maps of the wind were drawn, pilots who flew east across the Pacific in the 1940s were sometimes surprised to arrive hours ______ had been carried along by the jet stream, a narrow river of very fast air. Airlines now plan their flights to make use of it.
 + early. They
 - early, they || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- early they || Hai câu dính liền.
+- early they || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - early and, they || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: "...arrive hours early" và "They had been carried along...": tách bằng dấu chấm.
 #FSS M
@@ -211,7 +211,7 @@ N The branches of these trees slope downward, so that snow slides off them.
 N The taiga stretches across Canada, Scandinavia, and Russia.
 Q The student wants to explain how having needles helps trees survive the winter in the taiga. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Because trees cannot take in water while the ground is frozen, it helps them to have needles, which lose less water than broad leaves do.
-- The branches of trees in the taiga slope downward, so that the snow that falls on them in winter slides off. || Nói về CÀNH, không nói về lá kim.
+- The branches of trees in the taiga, such as spruce and pine, slope downward, so that the snow that falls on them in winter slides off. || Nói về CÀNH, không nói về lá kim.
 - The taiga, a cold forest that stretches across Canada, Scandinavia, and Russia, is made up of trees with needles. || Nêu vị trí và loại cây, không giải thích.
 - In winter, the ground in the taiga is frozen, and trees with needles, such as spruce and pine, grow there. || Hai sự việc đứng cạnh nhau; thiếu việc lá kim mất ít nước.
 E Đất đóng băng → không hút được nước → lá kim giữ nước tốt hơn nên sống được.

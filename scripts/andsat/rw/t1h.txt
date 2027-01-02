@@ -126,17 +126,17 @@ P In the spring of last year, the orchestra played abroad for the first time sin
 - Vietnam, Osaka; Japan; || Tách sai cặp Osaka, Japan.
 E Khi từng mục trong danh sách đã có dấu phẩy bên trong, dùng chấm phẩy để ngăn các mục, kể cả trước "and".
 #BOU H
-P At first glance, the bowls made in the village that year are hard to tell apart. They have the same shape and the same gray glaze. What distinguishes the potter's work from that of her contemporaries ______ the deliberate flaw she pressed into the base of each bowl.
+P The two recordings of the song were made in the same studio, by the same five musicians, in the same week. What makes the second so much harder to forget than the first ______ the half second of silence that the singer leaves before the last word.
 + is
-- , is || Không đặt dấu phẩy giữa chủ ngữ và động từ.
-- is: || Không đặt dấu hai chấm giữa động từ và bổ ngữ.
-- is, || Không ngăn động từ với bổ ngữ.
-E Cả cụm "What distinguishes... contemporaries" là chủ ngữ. Giữa chủ ngữ, động từ và bổ ngữ không có dấu câu.
+- , is || Dấu phẩy tách chủ ngữ khỏi động từ. Chủ ngữ tuy dài nhưng vẫn chỉ là chủ ngữ.
+- is: || Hai chấm chỉ đứng sau một câu đã trọn nghĩa; "What makes... is" chưa trọn vì còn thiếu bổ ngữ.
+- is, || Dấu phẩy tách động từ "is" khỏi bổ ngữ "the half second of silence".
+E Cả cụm "What makes the second so much harder to forget than the first" là chủ ngữ. Thử thay bằng "It": "It is the half second of silence". Không có dấu nào trong câu này, nên câu gốc cũng không có.
 #BOU H
 P For thirty years, students learned that the continents had once been joined by bridges of land that later sank into the sea. The theory was elegant, widely taught, and almost certainly ______ by the time its author died, three separate experiments had contradicted it.
 + wrong;
 - wrong, || Comma splice giữa hai mệnh đề độc lập.
-- wrong || Run-on.
+- wrong || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - wrong, and, || Dấu phẩy thừa sau and.
 E Trước: "The theory was... wrong" (độc lập). Sau: "by the time..., three separate experiments had contradicted it" (độc lập). Nối bằng chấm phẩy.
 #BOU H
@@ -147,12 +147,12 @@ P In the 1950s, physicists took it for granted that nature does not distinguish 
 - Wu, 1956 || Mất sở hữu cách.
 E "Wu's 1956 experiment": sở hữu cách + tính từ + danh từ, không có dấu phẩy.
 #FSS H
-P The merchant ship went down in calm weather, and its cargo lay untouched on the seabed for some two thousand years. Divers reached it last summer. Among the items recovered from the wreck ______ a bronze mirror and two sealed jars of olive oil.
+P When the old post office was torn down last year, the workers took its wooden shelves apart with care. A few envelopes had slipped down at the back. Among the letters that had been lying there since 1944 ______ a soldier's proposal of marriage and the answer to it. Neither had ever arrived.
 + were
-- was || Chủ ngữ đứng sau và là hai món, số nhiều.
-- is || Sai số và sai thì.
-- has been || Sai số.
-E Câu đảo ngữ: chủ ngữ thật là "a bronze mirror and two sealed jars", số nhiều. Đảo lại để kiểm tra: "A mirror and two jars were among the items."
+- was || Chủ ngữ là hai bức thư ("a soldier's proposal of marriage and the answer to it"), số nhiều; "was" chỉ hợp với một.
+- is || Sai số (chủ ngữ là hai bức thư) và sai thì: cả đoạn kể chuyện năm ngoái.
+- has been || Sai số: "has" chỉ đi với chủ ngữ số ít.
+E Câu đảo ngữ: cụm "Among the letters..." đứng đầu không phải chủ ngữ. Đảo lại để kiểm tra: "A proposal and the answer to it WERE among the letters."
 #FSS H
 P The portrait was sent to the laboratory to be cleaned, and no one expected to find anything new. Then a technician loosened the wooden frame. The curator explained that the painting, along with several sketches that were found behind its frame, ______ to be displayed for the first time next spring.
 + is
@@ -182,7 +182,7 @@ P Early telescopes blurred the edges of bright objects because glass bends each 
 - In other words, || Câu sau là hành động mới, không diễn đạt lại kết luận.
 E Bỏ thấu kính, dùng gương thay vào đó: Instead.
 #TRA H
-P Some of the chapters are barely a page long, and they often break off in the middle of a conversation. Readers sometimes assume that the novel's short chapters were an artistic choice. ______ the book first appeared in a weekly newspaper, which allowed the author only two columns per issue.
+P Some of the chapters in the novel are barely a page long, and they often break off in the middle of a conversation. Readers sometimes assume that the short chapters were an artistic choice. ______ the book first appeared in a weekly newspaper, which allowed the author only two columns per issue.
 + In reality,
 - As a result, || Việc đăng báo không phải hệ quả của điều người đọc tưởng.
 - Similarly, || Không so sánh hai điều giống nhau.

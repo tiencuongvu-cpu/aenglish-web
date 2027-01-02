@@ -16,7 +16,7 @@ E "Something the soils badly need" tạo ra câu hỏi: đó là gì? Dấu hai 
 P Visitors often remarked that the small gallery on Dock Street never seemed to follow fashion. Its choices were the result of a policy that had not changed in thirty years. The gallery owner had one rule for new ______ hang nothing that you would not want to look at for a year. Several famous paintings were turned away because of it.
 + employees:
 - employees, || Comma splice: phần sau là câu mệnh lệnh đủ ý.
-- employees || Run-on.
+- employees || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - employees that || "Rule for new employees that hang nothing" đổi hẳn nghĩa: nhân viên không treo gì.
 E Dấu hai chấm cũng dẫn vào một câu đủ, miễn câu đó giải thích phần trước. "One rule" → quy tắc là gì.
 #BOU H
@@ -30,7 +30,7 @@ E Động từ "were" cần ngay phần đứng sau nó. Không có dấu nào c
 P The surveyors expected the glacier to have thinned by a meter or two since their last ______ what they found was a drop of eleven.
 + visit;
 - visit: which || "Which what they found" sai cấu trúc.
-- visit, || Comma splice.
+- visit, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - visit— which || Gạch ngang + which + what cũng không tạo thành mệnh đề đúng.
 E Hai câu đủ, quan hệ tương phản ngầm. Chấm phẩy đúng. Đề thi thật không bắt chọn giữa hai dấu cùng đúng; hãy tìm lỗi ở ba đáp án kia.
 #BOU M

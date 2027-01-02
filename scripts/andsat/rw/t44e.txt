@@ -125,7 +125,7 @@ E Chịu đứng chật còn hơn bị bỏ lại: điều họ cần là sự C
 P The funny thing about the town's two hot dog stands is that they belong to the same ______ the brothers who run them, however, have not spoken to each other since 1998. Their mother eats at one on Mondays and at the other on Tuesdays, and she says that both are too salty.
 + family;
 - family, || Dấu phẩy không nối được hai câu độc lập; "however" ở giữa câu sau không phải liên từ.
-- family || Hai câu dính liền.
+- family || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - family, and, || Dấu phẩy sau "and" cắt liên từ khỏi chủ ngữ "the brothers".
 E Hai câu độc lập → dấu chấm phẩy. "however" chen giữa câu thứ hai.
 #BOU H
@@ -146,7 +146,7 @@ E "a household that had let its fire go out" là chủ ngữ liền mạch → k
 P The licorice that is sold in Finland is so salty that visitors often spit it ______ children there, who are given it from the age of two, cannot imagine why. Their grandparents carry it in their pockets. Shops even sell ice cream with the same taste, and it is as black as a shoe.
 + out;
 - out, || Dấu phẩy không nối được hai câu độc lập.
-- out || Hai câu dính liền.
+- out || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - out, while, || Dấu phẩy sau "while" cắt liên từ khỏi chủ ngữ "children".
 E Hai câu độc lập: "visitors often spit it out"; "children there... cannot imagine why".
 #FSS M

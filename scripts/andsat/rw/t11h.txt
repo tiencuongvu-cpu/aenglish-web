@@ -6,7 +6,7 @@ P The two botanists collaborated for thirty years without ever agreeing on a met
 - efficiency || Hiệu quả: hai cách làm trái nhau, không ai nói họ nhanh.
 E Hai cách làm hoàn toàn trái ngược, và "precisely this" chỉ lại điều đó: incompatibility.
 #WIC H
-P The inscriptions were carved on cliffs too high for anyone on the road below to read, and scholars long joked that the king had put them there for that reason. It was once assumed that the ruler's inscriptions, which boast of canals and temples, exaggerated his achievements. Excavation has ______ him. The canals were dug, the temples stand on the plans he describes, and one of them is larger than he claimed.
+P The king's inscriptions were carved on cliffs too high for anyone on the road below to read, and scholars long joked that he had put them there for that reason. They boast of canals and temples, and it was once assumed that they exaggerated his achievements. Excavation has ______ him. The canals were dug, the temples stand on the plans he describes, and one of them is larger than he claimed.
 + vindicated
 - humbled || Làm nhục: ngược.
 - eulogized || Ca tụng: khai quật cho bằng chứng, không đọc điếu văn.
@@ -120,7 +120,7 @@ E Nếu bản gốc của B ghi "slept" thì chỉ cần nhầm l thành w là r
 P In her thesis of 1925, astronomer Cecilia Payne concluded that the stars are made mostly of hydrogen and helium. An older colleague persuaded her to describe the result as almost certainly not ______ four years later, having reached the same conclusion by another method, he published it himself, with a brief acknowledgment of her earlier work.
 + real;
 - real, || Comma splice: hai mệnh đề độc lập nối bằng phẩy.
-- real || Hai câu dính liền.
+- real || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - real: and || Không đặt hai chấm trước "and".
 E Câu một: "An older colleague persuaded her...". Câu hai: "four years later... he published it himself". Hai câu đủ, chấm phẩy.
 #BOU X

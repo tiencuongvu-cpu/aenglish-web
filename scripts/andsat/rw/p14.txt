@@ -8,7 +8,7 @@ E Dốc và bùn là lý do phải mang giày tốt: nguyên nhân, kết quả.
 #TRA E
 P Most owls hunt at night. ______ the burrowing owl is often active in the middle of the day. It can be seen standing beside its nest in open grassland, where it watches for insects and small lizards.
 + By contrast,
-- Therefore, || Không phải kết quả.
+- Therefore, || Cú đào hang hoạt động ban ngày không phải là kết quả của việc đa số cú săn đêm.
 - Likewise, || Báo giống nhau, nhưng ngày trái với đêm.
 - In addition, || Không phải thêm ý cùng chiều.
 E Đa số săn đêm, loài này hoạt động ban ngày: đối lập.
@@ -18,67 +18,67 @@ P The library offers more than books. ______ visitors can borrow bicycles, teles
 - Even so, || Báo nhượng bộ, không hợp.
 - As a result, || Xe đạp không phải kết quả của câu trước.
 - Afterward, || Không có trình tự thời gian.
-E Câu sau liệt kê thứ không phải sách: ví dụ.
+E Câu đầu nói thư viện có nhiều thứ ngoài sách; câu sau kể tên xe đạp, kính thiên văn, nhạc cụ. Đó là ví dụ: For instance.
 #TRA E
 P A good bean soup takes time but very little effort. First, soak the beans in cold water overnight. ______ drain them and cover them with fresh water before cooking. Let them simmer for about an hour, and add salt only at the end.
 + Next,
 - Instead, || Không thay thế bước trước.
-- In contrast, || Không đối lập.
-- In other words, || Không diễn đạt lại.
-E Hai bước nối tiếp trong hướng dẫn: Next.
+- In contrast, || Hai câu là hai bước của cùng một công thức, không trái nhau.
+- In other words, || Để ráo và thay nước là một việc mới, không phải cách nói lại của việc ngâm đậu.
+E Các câu kể từng bước nấu: First, soak... rồi tới drain. Bước nối tiếp thì dùng Next.
 #TRA E
 P In September, few people expected much of the Harbor High basketball team. The team lost its first six games. ______ it went on to win the championship. The coach gave the credit to two younger players who had joined in November.
 + Remarkably,
 - Consequently, || Thua không dẫn tới vô địch.
 - Specifically, || Không phải chi tiết của câu trước.
 - Similarly, || Thua và vô địch không giống nhau.
-E Kết quả trái mong đợi: Remarkably (thật đáng ngạc nhiên).
+E Thua sáu trận đầu mà cuối cùng vô địch: kết quả trái hẳn với điều mọi người chờ đợi. Remarkably = thật đáng ngạc nhiên.
 #TRA E
 P Builders in many countries are turning to bamboo as a material. Bamboo grows quickly and needs little water. ______ it can be harvested without killing the plant. The roots stay alive in the ground, and new stems rise from them the next spring.
 + In addition,
 - On the other hand, || Không đối lập: đều là ưu điểm.
 - As a result, || Không phải hệ quả của việc mọc nhanh.
 - For example, || Đây là một ưu điểm khác, không phải ví dụ.
-E Thêm một ưu điểm nữa: In addition.
+E Câu trước đã nêu hai ưu điểm của tre (mọc nhanh, ít nước); câu này thêm một ưu điểm nữa: In addition.
 #TRA E
 P The old map showed a bridge across the river. ______ when the travelers arrived, they found only a rope and a small boat. The bridge, a farmer told them, had been washed away long before he was born.
 + However,
 - In fact, || Không xác nhận hay nhấn mạnh thêm việc bản đồ có cầu.
-- Accordingly, || Không phải hệ quả.
+- Accordingly, || Việc chỉ thấy dây thừng và thuyền không phải hệ quả của tấm bản đồ.
 - In particular, || Không phải chi tiết của câu trước.
-E Bản đồ có cầu, thực tế không có: đối lập.
+E Bản đồ vẽ một cây cầu, nhưng tới nơi chỉ có dây thừng và chiếc thuyền. Thực tế trái với bản đồ: However.
 #TRA E
 P A tomato plant needs at least six hours of sunlight each day. ______ if you grow one indoors, place it near a sunny window. A plant that gets too little light grows tall and thin and produces few flowers, and without flowers there can be no fruit.
 + So,
-- Still, || Báo nhượng bộ.
+- Still, || Still báo hiệu một ý trái lại, còn lời khuyên này xuất phát thẳng từ nhu cầu nắng.
 - Meanwhile, || Không phải hai việc song song.
 - Conversely, || Không có chiều ngược lại.
-E Cần nắng nên phải đặt gần cửa sổ: kết quả.
+E Cây cần ít nhất sáu giờ nắng, vì thế trồng trong nhà thì phải đặt gần cửa sổ. Lời khuyên là kết quả của sự thật đó: So.
 #TRA E
 P The concert was supposed to begin at seven. The singer's plane was delayed, and the audience waited patiently. ______ at half past nine, she walked onto the stage. Nobody had gone home, and the applause lasted for several minutes.
 + Finally,
-- For example, || Không phải ví dụ.
-- In other words, || Không diễn đạt lại.
+- For example, || Câu sau không minh họa cho câu trước mà kể việc xảy ra tiếp theo.
+- In other words, || Ca sĩ bước ra sân khấu là một việc mới, không phải cách nói lại của việc chờ đợi.
 - Otherwise, || Không có giả định "nếu không".
-E Sau thời gian chờ dài: Finally.
+E Khán giả chờ từ bảy giờ, tới chín rưỡi ca sĩ mới ra. Sau một quãng chờ dài: Finally.
 #TRA M
 P Engineers once believed that heavier bridges were always safer. ______ many of the longest-lasting bridges in the world are surprisingly light. Their designers saved weight wherever they could, since a bridge must hold up not only its traffic but also itself.
 + In reality,
 - For this reason, || Cầu nhẹ bền không phải vì niềm tin kia.
 - Likewise, || Không giống nhau mà trái nhau.
 - To illustrate, || Câu sau bác, không minh họa.
-E Niềm tin cũ, rồi sự thật trái lại: In reality.
+E "Once believed" báo một niềm tin cũ; câu sau cho thấy sự thật trái lại là nhiều cây cầu bền nhất lại nhẹ. In reality = thực ra.
 #TRA M
 P A jellyfish has no brain, no heart, and no bones. ______ it has survived on Earth for more than 500 million years. It lived through the disaster that ended the age of the dinosaurs and through several others that were even worse.
 + Nonetheless,
 - Consequently, || Thiếu não không phải nguyên nhân sống lâu theo mạch câu.
-- For example, || Không phải ví dụ.
-- Likewise, || Không có điểm giống.
-E Thiếu đủ thứ mà vẫn tồn tại: nhượng bộ.
+- For example, || Việc sống sót 500 triệu năm không phải ví dụ cho việc thiếu não, tim và xương.
+- Likewise, || Hai câu không nêu điểm giống nhau mà trái với điều người ta chờ đợi.
+E Không não, không tim, không xương, nghe như khó sống, vậy mà sứa đã tồn tại hơn 500 triệu năm. Quan hệ nhượng bộ: Nonetheless.
 #TRA M
 P The city replaced its old streetlights with LEDs, which use far less electricity. ______ its yearly energy bill fell by nearly two million dollars. The money saved was used to repair sidewalks and to put lights in two parks that had never had any.
 + As a result,
-- On the contrary, || Không bác câu trước.
+- On the contrary, || On the contrary dùng để bác câu trước, nhưng hóa đơn giảm lại hợp với việc dùng ít điện.
 - In comparison, || Không so sánh hai đối tượng.
 - That is, || Hóa đơn giảm là hệ quả, không phải cách nói lại.
 E Dùng ít điện nên hóa đơn giảm: nguyên nhân, kết quả.
@@ -94,13 +94,13 @@ P The book is an account of the emperor's first ten years in power. The author d
 + Instead,
 - For example, || Không phải ví dụ về việc không khẳng định.
 - Moreover, || Bỏ mất quan hệ "không phải A mà là B".
-- Therefore, || Không phải hệ quả.
+- Therefore, || Lập luận của tác giả không phải kết quả rút ra từ điều bà không khẳng định.
 E Câu trước phủ định, câu sau nêu điều đúng thay vào: Instead.
 #TRA M
 P Some plants open their flowers at the same hour each day. The botanist Carl Linnaeus proposed planting several such species in a circle. ______ he suggested, a gardener could tell the time by seeing which were open.
 + In this way,
-- In contrast, || Không đối lập.
-- Nevertheless, || Không có nhượng bộ.
+- In contrast, || Hai câu cùng nói về một ý tưởng, không có gì đối lập.
+- Nevertheless, || Không có ý nào trái với điều người ta chờ đợi, nên không dùng từ nhượng bộ.
 - For instance, || Không phải ví dụ mà là kết quả của cách trồng.
 E "Bằng cách này" người làm vườn biết giờ: câu sau nêu tác dụng của cách trồng.
 #TRA M
@@ -108,20 +108,20 @@ P Olive oil should be kept in a dark bottle, since light causes it to spoil. ___
 + Likewise,
 - In contrast, || Hai lời khuyên cùng loại.
 - As a result, || Lời khuyên hai có lý do riêng (heat).
-- In summary, || Không tóm tắt.
+- In summary, || Câu sau thêm một lời khuyên mới, không tóm tắt điều đã nói.
 E "The same effect": hai yếu tố giống nhau về tác hại.
 #TRA M
 P The poet published only ten poems during her life. ______ she wrote nearly eighteen hundred, most of which were found in a locked chest after her death. The first collection of them was printed four years after she died.
 + In all, though,
 - As a result, || Đăng ít không dẫn tới viết nhiều.
-- For example, || Không phải ví dụ.
+- For example, || 1,800 bài thơ không phải ví dụ cho mười bài đã đăng.
 - Before long, || Không có trình tự thời gian.
 E Đối lập giữa số đăng (10) và tổng số viết (gần 1,800): In all (tổng cộng) + though (nhưng).
 #TRA M
 P Volunteers count the butterflies in the same field on the same day each July. ______ they can compare one year with another. Counting in a different place or season would make it impossible to know whether the number of butterflies had really changed.
 + That way,
-- Even so, || Không có nhượng bộ.
-- By contrast, || Không đối lập.
+- Even so, || Không có gì bất ngờ ở đây: đếm cùng chỗ, cùng ngày thì so được là điều tự nhiên.
+- By contrast, || So được các năm là mục đích của cách đếm, không trái với nó.
 - In other words, || Câu sau nêu mục đích, không nói lại.
 E Cùng ruộng, cùng ngày để so được các năm: That way = nhờ vậy.
 #TRA M
@@ -129,28 +129,28 @@ P Sharks are often described as mindless killers. ______ many species are cautio
 + In truth,
 - Accordingly, || Không thuận theo lời mô tả.
 - In the same way, || Trái ngược chứ không giống.
-- For that reason, || Không phải hệ quả.
-E Lời đồn rồi sự thật: In truth.
+- For that reason, || Cá mập thận trọng không phải là kết quả của việc bị gọi là kẻ giết người.
+E Câu đầu nêu lời đồn ("often described as mindless killers"), câu sau nêu điều có thật trái với nó. In truth = thật ra.
 #TRA M
 P The drug lowered blood pressure in nearly all of the patients. It had, ______ one troubling side effect: a third of them had difficulty sleeping. The company is now testing whether a smaller dose, taken in the morning, would avoid the problem.
 + however,
 - therefore, || Tác dụng phụ không suy ra từ hiệu quả.
 - for example, || Tác dụng phụ không phải ví dụ của hạ huyết áp.
-- in other words, || Không nói lại.
+- in other words, || Tác dụng phụ là thông tin mới, không phải cách nói lại của việc hạ huyết áp.
 E Tốt, nhưng có mặt xấu: đối lập, từ nối chèn giữa câu.
 #TRA M
 P Architects of the period had no computers with which to test their designs. ______ they built small models and hung weights from them. By watching which parts bent first, they learned where a full-sized wall or roof would need to be stronger.
 + Instead,
 - Similarly, || Không so hai thứ giống nhau.
 - Nevertheless, || Bẫy: nghe hợp, nhưng câu sau nêu cách THAY THẾ cho máy tính, không nêu điều bất ngờ xảy ra dù thiếu máy.
-- In conclusion, || Không kết luận.
-E Không có A nên dùng B thay vào: Instead.
+- In conclusion, || Đây mới là cách họ làm, chưa phải lời kết của đoạn văn.
+E Họ không có máy tính để thử thiết kế, nên dùng cách khác thay vào: mô hình nhỏ treo vật nặng. Thay cho thứ không có: Instead.
 #TRA M
 P Tea was at first so costly in England that it was kept in locked boxes. ______ as imports grew and taxes fell, even poor families came to drink it daily. By 1800, the locked tea box had become an ornament.
 + In time,
 - For example, || Không phải ví dụ về sự đắt đỏ.
-- In other words, || Không nói lại.
-- Likewise, || Không giống nhau.
+- In other words, || Trà trở nên phổ biến là một giai đoạn mới, không phải cách nói lại của việc trà từng đắt.
+- Likewise, || Giai đoạn đầu chỉ người giàu có trà, giai đoạn sau nhà nghèo cũng uống: khác nhau, không giống.
 E Lúc đầu đắt, dần dần phổ biến: trình tự thời gian.
 #TRA M
 P Many visitors assume that the garden was left to grow wild. ______ every plant in it was placed according to a drawing that took two years to complete. Its paths curve so that no more than one flower bed can be seen at a time.
@@ -158,7 +158,7 @@ P Many visitors assume that the garden was left to grow wild. ______ every plant
 - As a consequence, || Không phải hệ quả của sự nhầm lẫn.
 - By the same token, || Báo cùng lý lẽ, nhưng ở đây trái nhau.
 - To begin with, || Không mở đầu danh sách.
-E Giả định "mọc hoang" bị bác thẳng: On the contrary.
+E Khách tưởng vườn mọc hoang; sự thật là từng cây được đặt theo bản vẽ. Câu sau bác thẳng giả định: On the contrary.
 #TRA M
 P Wind turbines in the region produce the most power on winter nights. Solar panels, ______ are at their best on summer afternoons, so engineers recommend building both. With the two together, the supply of electricity stays nearly level throughout the year.
 + by contrast,
@@ -172,19 +172,19 @@ P Copper pans heat quickly and evenly, which is why many chefs prefer them. ____
 - For the same reason, || Đắt không phải vì nóng nhanh.
 - In particular, || Không phải chi tiết của ưu điểm.
 - As a result, || Không phải hệ quả của việc nóng đều.
-E Ưu điểm rồi nhược điểm: On the other hand.
+E Câu đầu nêu ưu điểm của chảo đồng (nóng nhanh, đều), câu sau nêu nhược điểm (đắt, phải đánh bóng). Hai mặt của một thứ: On the other hand.
 #TRA M
 P The researchers had expected the mice to avoid the bright side of the cage. ______ the animals spent most of their time there. The team had to consider whether the lamps, which were also a source of warmth, had drawn them there.
 + To their surprise,
-- As predicted, || Trái với dự đoán.
+- As predicted, || Trái với bài: họ dự đoán chuột sẽ tránh phía sáng, và điều ngược lại đã xảy ra.
 - For that purpose, || Không có mục đích nào.
-- In a similar fashion, || Không so sánh.
-E Kết quả trái mong đợi của nhà nghiên cứu.
+- In a similar fashion, || Không có việc thứ hai nào để so giống với việc này.
+E "Had expected the mice to avoid the bright side", nhưng chuột ở đó gần hết thời gian. Kết quả trái mong đợi: To their surprise.
 #TRA H
 P The mapmaker, who disliked boats, never visited the coast that he spent eleven years drawing; he worked entirely from the reports of fishermen, many of whom contradicted one another. ______ his map of it was so accurate that ships relied on it for a century, correcting it in only two places. When a surveyor at last explained the two errors to him, he is said to have asked which of the fishermen had been responsible.
 + All the same,
 - To that end, || Không có mục đích nào ở câu trước.
-- By extension, || Không suy rộng.
+- By extension, || By extension mở rộng một ý sang trường hợp khác; ở đây vẫn là cùng một tấm bản đồ.
 - In that case, || Không có điều kiện giả định.
 E Chưa từng tới mà vẫn chính xác: nhượng bộ. All the same = dù vậy.
 K Với cách làm như vậy, ta chờ một bản đồ sai. Kết quả ngược với điều ta chờ: nhượng bộ.
@@ -199,7 +199,7 @@ E "True, ..." thừa nhận một phần; sau đó lật lại bằng khả năn
 P The composer's critics complained that his symphonies were too long. His admirers answered that they were long in the way that rivers are. ______ no one, on either side, suggested that anything could be cut. The question of length, it seems, had never really been about length. What the one side called waiting, the other called listening, and a shorter symphony would have settled nothing between them.
 + Tellingly,
 - Consequently, || Việc không ai đòi cắt không phải hệ quả của tranh cãi.
-- For instance, || Không phải ví dụ.
+- For instance, || Câu sau là nhận xét về cả hai phe, không phải ví dụ cho lời đáp của người hâm mộ.
 - Alternatively, || Không đưa ra lựa chọn khác.
 E Chi tiết cuối nói lên nhiều điều: cả hai phe đều thấy không bỏ được đoạn nào. Tellingly = điều đáng nói là.
 #TRA H
@@ -214,13 +214,13 @@ P The museum has been praised for lending its paintings to small towns. It shoul
 + Still,
 - Hence, || Câu sau không phải hệ quả của lời khen.
 - Indeed, || Indeed sẽ củng cố lời khen, nhưng câu sau làm giảm nhẹ nó.
-- In other words, || Không nói lại.
+- In other words, || Câu sau hạ bớt lời khen, không nói lại lời khen.
 E Tác giả đồng ý với lời khen rồi hạ bớt: nhượng bộ. Still = tuy vậy.
 #TRA H
 P The two species of finch eat the same seeds, nest in the same trees, and look alike to most observers. ______ biologists long treated them as one. Only when their songs were recorded and compared, in the 1990s, did anyone suspect that there were two. The birds themselves had presumably never been in any doubt. A female of one kind will sit a few meters from a singing male of the other and give no sign that she has heard him.
 + Understandably,
 - Nevertheless, || Giống nhau thì gộp làm một là thuận, không ngược.
-- By comparison, || Không so sánh.
+- By comparison, || Câu sau không so sánh gì thêm mà nêu kết quả của việc hai loài quá giống nhau.
 - Subsequently, || Không có trình tự thời gian.
 E Giống nhau đủ thứ nên bị coi là một loài: dễ hiểu.
 #TRA H
@@ -234,13 +234,13 @@ E Câu sau nêu lý do vì sao giới hạn làm họ tự do hơn: After all = 
 P The company did not say that its cereal prevented colds. It printed, beside a picture of a smiling child, the words "Helps support a healthy immune system." The effect on sales was ______ the same. Shoppers who were later asked what the box had promised answered, in most cases, that it prevented colds. Many of them were certain that they had read the words.
 + nonetheless
 - consequently || Ngược chiều: không nói thẳng mà hiệu quả vẫn như nói.
-- additionally || Không thêm ý.
+- additionally || Additionally thêm một ý cùng chiều, còn ở đây kết quả vẫn giống dù công ty không hề khẳng định.
 - initially || Không có trình tự thời gian.
 E Không khẳng định, nhưng doanh số vẫn tăng y như đã khẳng định: nonetheless.
 #TRA H
 P Ants that find food lay a trail of scent for others to follow. The scent evaporates within minutes. This might appear to be a defect. ______ it ensures that the trail to an empty source soon disappears. An ant that meets an old and a new trail at a fork has no need to remember which is which, for the stronger scent is nearly always the one that was left by ants returning with food.
 + Actually,
-- Likewise, || Không giống nhau.
+- Likewise, || "Defect" và lợi ích trái nhau, nên không dùng từ chỉ sự giống nhau.
 - Furthermore, || Không thêm một khuyết điểm nữa.
 - Eventually, || Không có trình tự thời gian.
 E "Might appear to be a defect", rồi cho thấy đó là ưu điểm: Actually.
@@ -248,14 +248,14 @@ E "Might appear to be a defect", rồi cho thấy đó là ưu điểm: Actually
 P Historians have searched the queen's letters for any mention of the plot and have found none. This proves little. She knew that her letters were being read. ______ she had every reason to leave the matter out. A letter that said nothing about the plot is therefore just what we should expect from a woman who knew nothing of it, and just what we should expect from a woman who knew everything.
 + Accordingly,
 - Even so, || Biết bị đọc trộm thì tránh nhắc là thuận, không ngược.
-- In contrast, || Không đối lập.
-- For example, || Không phải ví dụ.
+- In contrast, || Việc bỏ chuyện đó ra ngoài xuất phát từ chỗ biết thư bị đọc, không trái với nó.
+- For example, || Có lý do để im lặng không phải là ví dụ của việc thư bị đọc.
 E Biết thư bị đọc nên có lý do không viết: kết quả.
 #TRA H
 P Recordings made in the 1930s preserve the voices of singers born before 1850. ______ they let us hear, faintly, how music sounded before anyone could record it. A singer trained in 1870 did not forget her training when, at eighty, she stood before a microphone. Her teachers' teachers were born in the previous century, and something of what they taught, a way of sliding into a note or of lingering before one, was still there to be caught.
 + In a sense, then,
 - Up to that point, || Không nói mốc thời gian.
-- On the contrary, || Không bác câu trước.
+- On the contrary, || Câu sau phát triển ý của câu trước, không bác bỏ nó.
 - At the same time, || Không có hai mặt đối lập hay song song.
 E Rút ra ý nghĩa rộng hơn từ sự việc: "Vậy thì, theo một nghĩa nào đó".
 #TRA H
@@ -270,19 +270,19 @@ P Granite looks permanent, but water, given time, can turn it to sand. Marble is
 + Curiously,
 - Therefore, || Đá yếu không dẫn tới kết luận đất sét bền.
 - In the same vein, || Không cùng mạch: đây là chuyện bất ngờ.
-- In brief, || Không tóm tắt.
+- In brief, || Chi tiết về đất sét là điều mới và bất ngờ, không tóm tắt phần nói về đá.
 E Đá cứng còn mòn, mà thứ còn đọc được lại viết trên đất sét mềm: điều lạ.
 #TRA H
 P Publishing is a business in which patience is seldom rewarded and almost never recorded. The novelist's first four books sold poorly. Her publisher, who believed in her, printed the fifth anyway. ______ the most widely read novel of the century very nearly did not appear. She kept the letter in which he told her of his decision. It contains no praise of the book. It says only that he had already paid for the paper.
 + Thus
 - Regardless, || Câu sau không gạt bỏ câu trước mà tóm ý từ nó.
-- Likewise, || Không so sánh.
+- Likewise, || Câu sau rút ra kết luận từ câu chuyện, không so nó với chuyện khác giống vậy.
 - Specifically, || Không phải chi tiết nhỏ hơn.
 E Bốn cuốn ế, cuốn năm in nhờ niềm tin của một người: như vậy cuốn sách suýt không ra đời.
 #TRA H
 P It is possible to train a dog to detect certain illnesses by smell, and trained dogs are often right. They are also expensive, easily bored, and unable to explain themselves. ______ most hospitals continue to rely on laboratory tests. A machine that is wrong one time in fifty can at least be opened, adjusted, and tested again. A dog that is wrong one time in fifty can only be given another biscuit.
 + For these reasons,
 - In spite of this, || Nhược điểm khiến bệnh viện không dùng chó: thuận chiều.
-- By chance, || Không phải tình cờ.
+- By chance, || Bệnh viện có lý do rõ ràng (đắt, dễ chán, không giải thích được), không phải tình cờ.
 - In the first place, || Không mở đầu danh sách.
 E "Expensive, easily bored, unable to explain": các lý do bệnh viện vẫn dùng xét nghiệm.

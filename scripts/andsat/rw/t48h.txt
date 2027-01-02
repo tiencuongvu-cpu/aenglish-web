@@ -131,7 +131,7 @@ E Mối liên hệ YẾU với kết quả mười năm sau → đừng coi tran
 P Of Leibniz it was said that he knew everything except how to ______ when he died, in 1716, he left some two hundred thousand sheets of paper, and almost no finished books. Scholars have been putting them in order for more than a century and have not yet reached the end.
 + stop;
 - stop, || Dấu phẩy không nối được hai câu độc lập.
-- stop || Hai câu dính liền.
+- stop || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - stop, for, || Dấu phẩy sau "for" sai chỗ.
 E Hai câu độc lập → dấu chấm phẩy.
 #BOU X
@@ -153,7 +153,7 @@ E Hai câu độc lập + "but" → dấu phẩy trước "but".
 P The town's decision to stop ringing the church bell at night had one unexpected ______ people who had slept through it for forty years, now that there was nothing to sleep through, began to wake at two in the morning.
 + effect:
 - effect, || Hai câu độc lập nối bằng dấu phẩy.
-- effect || Hai câu dính liền.
+- effect || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - effect; that || "that people... began to wake" là mệnh đề phụ, không đứng sau dấu chấm phẩy được.
 E Câu sau nói rõ "one unexpected effect" là gì, và là câu độc lập → dấu hai chấm.
 K Tìm động từ chính của câu sau: "people... began to wake". Là câu đủ, giải thích cho "effect" → dấu hai chấm.

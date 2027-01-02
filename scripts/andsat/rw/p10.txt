@@ -11,7 +11,7 @@ Q Which choice most effectively uses data from the table to complete the text?
 - the city receives an average of 210 millimeters of rain. || Đó là số của tháng Một.
 - the city receives more rain than it receives in October. || Tháng Mười 60, tháng Bảy chỉ 12.
 - the city receives about half the rain it receives in April. || Nửa của 95 là khoảng 47, không phải 12.
-E Hàng July: 12 mm, thấp nhất bảng.
+E Người đi muốn tránh mưa, nên cần số mưa của đúng tháng Bảy: hàng July ghi 12 mm, thấp nhất bảng.
 #COQ E
 T Books Borrowed at Hill Street Library
 R Type of book|2015|2025
@@ -23,8 +23,8 @@ Q Which choice most effectively uses data from the table to complete the text?
 + rose from 600 to 1,500.
 - fell from 900 to 350. || Đó là sách du lịch.
 - rose from 350 to 900. || Đảo ngược số của sách du lịch.
-- stayed close to 4,200. || Đó là tiểu thuyết.
-E Hàng Cookbooks: 2015 là 600, 2025 là 1,500.
+- stayed close to 4,200. || 4,200 là số tiểu thuyết (Novels), không phải sách nấu ăn.
+E Câu hỏi về cookbooks, nên chỉ đọc hàng Cookbooks: năm 2015 là 600, năm 2025 là 1,500. Số lượt mượn tăng mạnh.
 #COQ E
 T Time Needed to Travel from Alden to Bray
 R Way of traveling|Minutes
@@ -49,10 +49,10 @@ R Kilimanjaro|Tanzania|5,895
 P Volcanoes are found on every continent, and some of them are among the highest mountains in the countries where they stand. A student preparing a report wants to name the tallest volcano in the table. The student should write about ______
 Q Which choice most effectively uses data from the table to complete the text?
 + Cotopaxi, which is 5,897 meters high.
-- Kilimanjaro, which is 5,895 meters high. || Kém Cotopaxi 2 mét.
-- Mount Fuji, which is 3,776 meters high. || Đứng thứ ba.
-- Mount Etna, which is 3,403 meters high. || Thấp nhất bảng.
-E So 5,897 với 5,895: đọc kỹ chữ số cuối.
+- Kilimanjaro, which is 5,895 meters high. || Kilimanjaro thấp hơn Cotopaxi đúng 2 mét: 5,895 so với 5,897.
+- Mount Fuji, which is 3,776 meters high. || 3,776 mét chỉ đứng thứ ba trong bảng, thấp hơn Cotopaxi và Kilimanjaro.
+- Mount Etna, which is 3,403 meters high. || 3,403 mét là thấp nhất trong bốn ngọn núi.
+E Hai ngọn cao nhất chỉ chênh nhau 2 mét: Cotopaxi 5,897 và Kilimanjaro 5,895. Phải đọc tới chữ số cuối mới thấy Cotopaxi cao hơn.
 #COQ E
 T Students Who Chose Each Club at Marlow School
 R Club|Grade 9|Grade 10
@@ -63,10 +63,10 @@ R Music|30|31
 P Every student at Marlow School joins one club in Grade 9 and may change to a different one in Grade 10. The principal wants to know which club gained the most members between Grade 9 and Grade 10. According to the table, that club is ______
 Q Which choice most effectively uses data from the table to complete the text?
 + robotics, which has 15 students in Grade 9 and 38 in Grade 10.
-- chess, which has 18 students in Grade 9 and 25 in Grade 10. || Chỉ tăng 7.
-- music, which has 30 students in Grade 9 and 31 in Grade 10. || Chỉ tăng 1.
-- drama, which has 40 students in Grade 9 and 22 in Grade 10. || Giảm 18.
-E Tính hiệu: robotics +23, chess +7, music +1, drama −18.
+- chess, which has 18 students in Grade 9 and 25 in Grade 10. || Chess chỉ tăng 7 bạn (18 lên 25), ít hơn robotics.
+- music, which has 30 students in Grade 9 and 31 in Grade 10. || Music chỉ tăng 1 bạn, dù lớp 10 có tới 31 người. Đề hỏi tăng bao nhiêu, không hỏi đông bao nhiêu.
+- drama, which has 40 students in Grade 9 and 22 in Grade 10. || Drama giảm 18 bạn, từ 40 xuống 22. Con số 40 lớn nhất là mồi nhử.
+E "Gained the most" hỏi mức tăng, nên lấy lớp 10 trừ lớp 9: robotics +23, chess +7, music +1, drama −18.
 #COQ E
 T Sleep and Test Scores in One Class
 R Hours of sleep|Average score
@@ -78,9 +78,9 @@ P Many students stay up late to study on the night before an important test. A t
 Q Which choice most effectively uses data from the table to complete the text?
 + had an average score of 83, compared with 61 for those who slept 5.
 - had an average score of 77, compared with 68 for those who slept 6. || 77 là của nhóm ngủ 7 tiếng.
-- had an average score of 61, compared with 83 for those who slept 5. || Đảo hai con số.
-- had an average score of 68, compared with 83 for those who slept 7. || Sai cả hai số.
-E Ngủ 8 tiếng: 83. Ngủ 5 tiếng: 61.
+- had an average score of 61, compared with 83 for those who slept 5. || Đảo hai con số: 61 là điểm của nhóm ngủ 5 tiếng, 83 mới là của nhóm 8 tiếng.
+- had an average score of 68, compared with 83 for those who slept 7. || Cả hai số đều sai hàng: 68 là của nhóm ngủ 6 tiếng, và nhóm 7 tiếng được 77, không phải 83.
+E Lời cô giáo là ngủ nhiều hơn có thể giúp. Hàng 8 tiếng ghi 83, hàng 5 tiếng ghi 61: ngủ nhiều hơn, điểm cao hơn.
 #COQ E
 T Weight of Trash Collected on Four Beaches (Kilograms)
 R Beach|May|September
@@ -92,8 +92,8 @@ P Plastic bottles, bags, and fishing nets wash up on the coast near the town thr
 Q Which choice most effectively uses data from the table to complete the text?
 + Sandy Cove, where the weight fell from 120 kilograms to 45.
 - Pine Beach, where the weight fell from 95 kilograms to 90. || Có giảm nhưng chưa tới một nửa.
-- East Bay, where the weight rose from 60 kilograms to 150. || Tăng, không giảm.
-- Gull Point, where the weight rose from 80 kilograms to 82. || Tăng nhẹ.
+- East Bay, where the weight rose from 60 kilograms to 150. || Ở East Bay rác tăng từ 60 lên 150, ngược với "fallen by more than half".
+- Gull Point, where the weight rose from 80 kilograms to 82. || Ở Gull Point rác tăng nhẹ từ 80 lên 82, không hề giảm.
 E Giảm hơn một nửa: 120 xuống 45 (nửa của 120 là 60).
 #COQ E
 T Languages Spoken at Home by Students in Two Schools
@@ -104,8 +104,8 @@ P Two schools in the same city asked all of their students how many languages th
 Q Which choice most effectively uses data from the table to complete the text?
 + more students speak two or more languages at home than speak only one.
 - more students speak only one language at home than speak two or more. || Đó là Northside (310 so với 190).
-- fewer than 200 students speak two or more languages at home. || Riverside có 280.
-- the number of students who speak one language at home is 310. || 310 là của Northside.
+- fewer than 200 students speak two or more languages at home. || Riverside có 280 học sinh nói từ hai ngôn ngữ, nhiều hơn 200.
+- the number of students who speak one language at home is 310. || Con số 310 là của Northside; Riverside chỉ có 220.
 E Riverside: 280 lớn hơn 220. Northside: 190 nhỏ hơn 310. Đó là điểm khác nhau.
 #COQ M
 T Seeds That Sprouted after Different Treatments (%)
@@ -117,7 +117,7 @@ P Some plants in fire-prone regions produce seeds that sprout only after a fire.
 Q Which choice most effectively uses data from the table to complete the text?
 + 71% of its seeds sprouted after smoke but only 15% after heat, about the same as with no treatment.
 - 71% of its seeds sprouted after smoke, slightly more than the 66% of Species B's seeds that did so. || So hai loài với nhau, không so khói với nhiệt.
-- 15% of its seeds sprouted after heat, whereas 31% of the seeds of Species B sprouted after the same treatment. || Chỉ nói về nhiệt.
+- 15% of its seeds sprouted after heat, whereas 31% of the seeds of Species B sprouted after the same treatment. || Chỉ có số liệu về nhiệt, thiếu hẳn khói, nên không chứng minh được loài A phản ứng với khói.
 - 12% of its seeds sprouted with no treatment, a far smaller share than the 64% of Species B's seeds that did. || Không nhắc tới khói hay nhiệt.
 E Cần đủ ba số của loài A: khói 71, nhiệt 15, không xử lý 12.
 #COQ M
@@ -157,7 +157,7 @@ Q Which choice most effectively uses data from the table to complete the text?
 - free admission brought more visitors to both of the museums than they received when a ticket was required. || Ủng hộ người đề xuất, không phải người đồng nghiệp.
 - the Science Museum had more than twice as many visitors as the Art Museum had on the days that were paid. || 2,400 hơn gấp đôi 1,100: đúng, nhưng không nói tác dụng miễn phí.
 - the Art Museum had 400 more visitors than the Science Museum had on the days when both were free. || Đúng (2,900−2,500) nhưng không so với ngày thu tiền.
-E Art: 2,900−1,100 = 1,800. Science: 2,500−2,400 = 100.
+E Ý của người đồng nghiệp: chỉ một bảo tàng bị giá vé cản khách. Art Museum tăng 2,900 − 1,100 = 1,800 khách, còn Science Museum chỉ tăng 2,500 − 2,400 = 100.
 #COQ M
 T Words Remembered by Participants
 R Group|After 10 minutes|After 1 week
@@ -195,7 +195,7 @@ Q Which choice most effectively uses data from the table to complete the text?
 + the paperback, at $14, sold 9,000 copies, while the e-book, at $10, sold 5,000.
 - the hardcover, at $28, sold 3,000 copies, fewer than either of the other formats. || Hợp với ý "đắt thì bán ít", không bác giả định.
 - the e-book, at $10, sold 5,000 copies, while the hardcover, at $28, sold 3,000. || Rẻ hơn bán nhiều hơn: ủng hộ giả định.
-- the paperback, at $14, cost exactly half of what readers paid for the hardcover. || Chỉ nói giá.
+- the paperback, at $14, cost exactly half of what readers paid for the hardcover. || So giá bìa mềm với bìa cứng, không cho biết loại rẻ nhất bán được bao nhiêu.
 E Phải cho thấy loại rẻ nhất KHÔNG bán nhiều nhất: e-book thua paperback.
 #COQ M
 T Survival of Young Oaks after Five Years (%)
@@ -235,7 +235,7 @@ Q Which choice most effectively uses data from the table to complete the text?
 - Ito and Baum exchanged fewer letters than in the 1920s. || 68 so với 79: đúng, nhưng "one-sided" cần so hai chiều.
 - Ito wrote more letters to Baum than in the 1920s. || Đúng (56 so với 41) nhưng thiếu chiều ngược lại.
 - Baum wrote 38 letters to Ito but received only 41. || Số của thập niên 1920, và chúng gần bằng nhau.
-E One-sided = một chiều: 56 gửi đi, 12 nhận về.
+E One-sided nghĩa là chỉ một bên còn viết. Thập niên 1930, Ito gửi 56 lá thư mà chỉ nhận về 12.
 #COQ M
 T Fuel Used per Passenger on a 500-Kilometer Trip (Liters)
 R Vehicle|Half full|Full
@@ -247,7 +247,7 @@ Q Which choice best uses data from the table to evaluate the analyst's point for
 + an airplane uses more fuel per passenger than a car does even when the airplane is full and the car is half full.
 - an airplane uses less fuel per passenger when it is full than a car does when the car is only half full. || 18 lớn hơn 14, nên sai.
 - an airplane uses twice as much fuel per passenger when it is half full as it does when it is full. || Đúng nhưng không so với ô tô.
-- an airplane uses as much fuel per passenger when it is full as a car does when it is full. || 18 so với 7.
+- an airplane uses as much fuel per passenger when it is full as a car does when it is full. || Sai số liệu: khi đầy, máy bay dùng 18 còn ô tô chỉ dùng 7.
 E So trường hợp thuận lợi nhất cho máy bay (18) với bất lợi nhất cho ô tô (14): máy bay vẫn tốn hơn, tức số liệu KHÔNG ủng hộ nhà phân tích.
 #COQ M
 T Bacteria Remaining on Surfaces after Two Hours (%)
@@ -259,8 +259,8 @@ P Bacteria can survive for hours on the objects that patients and nurses touch m
 Q Which choice most effectively uses data from the table to complete the text?
 + no more than 6% of bacteria remained on copper in either room, while at least 82% remained on steel.
 - no more than 6% of bacteria remained on copper in the dry room, where 79% remained on plastic. || Chỉ một phòng, nên không nói được về điều kiện.
-- fewer bacteria remained on steel in the dry room than remained on it in the humid room. || Không nhắc tới đồng.
-- more bacteria remained on plastic than on any other surface when the room was humid. || Không nhắc tới đồng.
+- fewer bacteria remained on steel in the dry room than remained on it in the humid room. || Chỉ nói về thép; lời nhận xét là về lợi thế của đồng.
+- more bacteria remained on plastic than on any other surface when the room was humid. || So nhựa với các bề mặt khác, chưa cho thấy đồng tốt như nhau ở cả hai phòng.
 E "Does not depend on conditions" cần cả hai phòng: đồng 6 và 4, thép 82 và 88.
 #COQ M
 T Reading Speed and Understanding
@@ -285,8 +285,8 @@ R Air|32
 P On a sunny day, the roof of a building can become far hotter than the air around it, and the rooms below grow hot as well. An architect wants to convince a city that planted roofs do more than white paint to keep buildings cool. She should point out that at noon ______
 Q Which choice most effectively uses data from the table to complete the text?
 + a planted roof is about as cool as the air, while a white roof is 12 degrees warmer than the air.
-- a white roof is 22 degrees cooler than a dark one, although both of them receive the same sunlight. || Ủng hộ sơn trắng.
-- a dark roof is more than twice as warm as the air around it, which makes the building hard to cool. || Chỉ nói mái tối.
+- a white roof is 22 degrees cooler than a dark one, although both of them receive the same sunlight. || Số liệu này khen mái sơn trắng, ngược với điều kiến trúc sư muốn chứng minh.
+- a dark roof is more than twice as warm as the air around it, which makes the building hard to cool. || Chỉ nói mái tối màu nóng ra sao, không so mái trồng cây với mái sơn trắng.
 - a planted roof is 33 degrees cooler than a dark one, which is the hottest of the three kinds of roof. || Đúng (66−33) nhưng so với mái tối, không so với sơn trắng.
 E So cỏ với sơn trắng: 33 gần bằng 32; 44 hơn 12 độ.
 #COQ M
@@ -299,7 +299,7 @@ P For most of the history of cinema, nearly all of the music written for films w
 Q Which choice best describes data from the table that support the scholar's claim?
 + The percentage rose by 16 points in Country B but by only 2 or 3 points in the other two countries.
 - The percentage rose in all three of the countries between the 1990s and the decade that began in 2010. || Đó chính là "xu hướng chung".
-- The percentage was higher in Country C than it was in either of the other two countries in the 1990s. || Trước chính sách.
+- The percentage was higher in Country C than it was in either of the other two countries in the 1990s. || Nói về thập niên 1990, trước chính sách năm 2005, nên không cho thấy tác động của chính sách.
 - The percentage in Country B was 19 in the later period, which means that most films had music by men. || Đúng nhưng không so với nước khác.
 E B: 19−3 = 16. A: 3. C: 2. Nước khác là nhóm đối chứng cho xu hướng chung.
 #COQ H
@@ -355,7 +355,7 @@ Q Which choice most effectively uses data from the table to complete the text?
 + rent took 45% of the average wage there by 2020, compared with 30% in Ashford.
 - rent there was the same in 2010 as it was in Ashford, at $900 for each month. || Điểm xuất phát, chưa cho thấy ai thiệt.
 - wages there rose by $1,200, while in Ashford they rose by only $600 in the same years. || Ủng hộ điều ngược lại.
-- rent in Ashford rose by $180, so that by 2020 it had reached an average of $1,080. || Chỉ nói về Ashford.
+- rent in Ashford rose by $180, so that by 2020 it had reached an average of $1,080. || Chỉ nói tiền thuê ở Ashford, trong khi cần giải thích vì sao người lao động ở Belmar không khá hơn.
 E Belmar: 1,890/4,200 = 45%. Ashford: 1,080/3,600 = 30%. (Còn lại 2,310 so với 2,520.)
 K Câu đầu nhắc giá sinh hoạt. Vậy phải so tiền thuê với lương ở CẢ hai thành phố, chứ không chỉ lương.
 #COQ H
@@ -382,7 +382,7 @@ P Predicting whether a day will be wetter or drier than usual becomes harder the
 Q Which choice most effectively uses data from the table to complete the text?
 + the two models are equally accurate one day ahead, and at fifteen days neither does much better than chance.
 - the traditional model is 84% accurate five days ahead, which is good enough for the needs of most people. || Không bác lời quảng cáo.
-- the machine-learning model is 13 points more accurate than the traditional one when forecasting ten days ahead. || Ủng hộ công ty.
+- the machine-learning model is 13 points more accurate than the traditional one when forecasting ten days ahead. || Con số này ủng hộ lời quảng cáo của công ty, không phải lời phản đối.
 - the machine-learning model becomes less accurate as the number of days ahead increases from one to fifteen. || Đúng với cả hai mô hình.
 E "At every range": 1 ngày là 96 bằng 96; 15 ngày 51 và 52, gần bằng đoán mò.
 K "At every range" sai chỉ cần một khoảng không hơn. Rồi dùng câu trong ngoặc: 50% là đoán mò.
@@ -425,7 +425,7 @@ Q Which choice most effectively uses data from the table to complete the text?
 - 45,000 of the trees that the village groups planted survived, compared with 100,000 in the government project. || Đây là điều cô đã công nhận ở vế trước.
 - the village groups planted 60,000 trees, which is far fewer than the number planted by the government. || Quy mô nhỏ không phải lý do đáng chú ý.
 - the government lost 400,000 trees, which is more than the village groups had planted in the first place. || Chê chính phủ, chưa nói cách làm của làng có gì hay.
-E Tỉ lệ sống: 45/60 = 75%; 100/500 = 20%.
+E Chính phủ có nhiều cây sống hơn, nhưng cách của các làng hiệu quả hơn khi tính tỉ lệ: 45,000/60,000 = 75%, so với 100,000/500,000 = 20%.
 K Bà đã công nhận tổng số. Vậy lý do còn lại phải là TỈ LỆ sống, tự tính từ bảng.
 #COQ H
 T Average Daily Screen Time and Hours of Sleep

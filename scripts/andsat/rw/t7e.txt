@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the scientist's belief?
 - Turtles in the ocean were seen swimming in groups more often in summer than in the winter months. || Không liên quan tới từ trường.
 E Đổi từ trường thì rùa đổi hướng: chúng dùng từ trường để định hướng.
 #COT M
-P A student is writing about "The Long Table," a short story by an imagined writer, Celia Ortega. The student claims that the grandmother in the story shows her love through actions and not through words. The narrator of the story, who is now grown up, remembers the summers that she spent in her grandmother's kitchen.
+P A student is writing about "The Long Table," a short story that one of her classmates has written. The student claims that the grandmother in the story shows her love through actions and not through words. The narrator of the story, who is now grown up, remembers the summers that she spent in her grandmother's kitchen.
 Q Which quotation from "The Long Table" most effectively illustrates the student's claim?
 + "She said only that I looked thin, and then she cooked for three hours and sat across from me until every plate was empty."
 - "She told us each night that she loved us, and she said it so often that my brother could do a perfect imitation of her." || Bà thể hiện bằng lời, ngược ý.
@@ -96,7 +96,7 @@ R Way of traveling|2015|2025
 R Bus|310|290
 R Car|240|180
 R Bicycle|40|150
-P In the past, hardly anyone rode to the school, partly because a bicycle left in the rain was soon covered with rust. A school added covered bicycle racks in 2016 and began offering free repairs. The principal says that these changes made a real difference to the way that students travel. By 2025, ______
+P At one school, hardly anyone used to come by bicycle, partly because a bicycle left in the rain was soon covered with rust. The school added covered bicycle racks in 2016 and began offering free repairs. The principal says that these changes made a real difference to the way that students travel. By 2025, ______
 Q Which choice most effectively uses data from the table to complete the text?
 + the number of students who came by bicycle had risen from 40 to 150.
 - the number of students who came by bus had fallen from 310 to 290. || Thay đổi nhỏ và không trực tiếp về xe đạp.
@@ -121,8 +121,8 @@ E Biển "bảo vệ bạn" vô tác dụng, biển "bảo vệ bệnh nhân" c�
 P The train was three hours ______ nobody on the platform complained, because the station's cat had climbed into the stationmaster's hat and fallen asleep. Someone took a photograph, and it was in the newspaper the next day. The cat still sleeps in the station, and travelers bring it fish.
 + late, but
 - late but || Hai mệnh đề độc lập nối bằng but cần dấu phẩy.
-- late, || Comma splice.
-- late || Hai câu dính liền.
+- late, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- late || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Hai mệnh đề độc lập + but: có dấu phẩy trước but.
 #BOU E
 P Chocolate is made from the seeds of the cacao ______ which grows only in warm, wet places near the equator. Each tree produces enough seeds in a year for only a few dozen bars. The seeds are bitter when they are picked, and they have to be dried and roasted before they taste like chocolate.

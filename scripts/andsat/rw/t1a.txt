@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Feld's hypothesis?
 - Many bird species in cities have larger populations than they did fifty years ago. || Không liên quan tới cao độ tiếng hát.
 E Giả thuyết: cao độ tăng VÌ tiếng xe. Bằng chứng mạnh nhất giữ nguyên yếu tố thành phố, chỉ thay đổi mức tiếng xe, và cho thấy cao độ thay đổi theo.
 #COT M
-P Stone walls divide many old farms, and every spring some of the stones have to be put back. "The Orchard Wall" is a 1911 poem by an imagined writer, E. M. Harrow. In the poem, the speaker presents the wall as something that brings two neighbors together rather than keeping them apart: ______
+P Stone walls divide many old farms, and every spring some of the stones have to be put back. In "The Orchard Wall," a poem printed in a student magazine, the speaker presents the wall as something that brings two neighbors together rather than keeping them apart: ______
 Q Which quotation from "The Orchard Wall" most effectively illustrates the claim?
 + "Each spring we meet along its length to mend / what frost has moved, and part as friend from friend."
 - "The stones are gray, and older than the farm; / the moss upon them keeps the mortar warm." || Chỉ tả bức tường, không có hai người hàng xóm.

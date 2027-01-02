@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/andsat/stamp.js && next build",
     "start": "next start",
     "lint": "eslint",
     "voice": "jiti scripts/audio/export-voice-lines.ts /tmp/voice-lines.json && python3 scripts/audio/render_voice.py /tmp/voice-lines.json public/voice"

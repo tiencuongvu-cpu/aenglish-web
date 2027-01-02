@@ -25,4 +25,4 @@ P The architect's sketches suggest a building far lighter than the one that stan
 - Satisfying the bank that it financed the project, || Đổi nghĩa: làm ngân hàng tin rằng "nó" cấp vốn cho dự án.
 - The bank that financed the project was satisfied, || Câu đủ nối bằng dấu phẩy với câu đủ: comma splice.
 - To satisfy the bank that financed the project; || Cụm mục đích không đứng trước dấu chấm phẩy.
-E Cụm chỉ mục đích + dấu phẩy + câu chính.
+E Phần mở đầu cho biết mục đích: thêm hai tầng để làm gì? "To satisfy the bank", rồi dấu phẩy, rồi tới câu chính "the final design added...".

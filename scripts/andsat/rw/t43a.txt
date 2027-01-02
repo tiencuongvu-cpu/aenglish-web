@@ -125,7 +125,7 @@ E Giấy cói mau hỏng + chỉ chép khi có người cần + tiếng đảo k
 P On this coast, nobody fishes for anchovies during the day. Anchovies are caught at night with bright ______ the small fish swim toward the light, and a net is drawn around them. Some of the crew sleep through the day and eat their breakfast at sunset.
 + lamps:
 - lamps, || Dấu phẩy không nối được hai câu độc lập.
-- lamps || Hai câu dính liền.
+- lamps || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - lamps and, || Dấu phẩy sau "and" cắt liên từ khỏi chủ ngữ "the small fish".
 E Câu sau giải thích cách làm ở câu trước: dấu hai chấm.
 #BOU M
@@ -139,14 +139,14 @@ E "Georgia O'Keeffe, [who painted...], said...": đủ hai dấu phẩy.
 P Few people were surprised when the old ferry was sold for scrap. It had crossed the lake every day for sixty years, and its engine was older than its ______ still, a crowd came down to the water to watch it leave.
 + captain;
 - captain, || Hai câu độc lập, "still" không phải liên từ nối.
-- captain || Hai câu dính liền.
+- captain || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - captain still || Hai câu dính liền, và "still" bị gắn nhầm vào câu trước.
 E "still" là trạng từ nối: trước nó cần dấu chấm phẩy hoặc dấu chấm.
 #BOU M
 P The bridge was designed by a woman who had never been allowed to study ______ she had learned the subject by reading her brother's books at night. Her name was left off the plans at first, and the workers painted it on the underside, where it can be read from a boat.
 + engineering;
 - engineering, || Dấu phẩy không nối được hai câu độc lập.
-- engineering || Hai câu dính liền.
+- engineering || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - engineering, however || Dấu phẩy trước "however" không nối được hai câu, và thiếu dấu sau "however".
 E Hai câu độc lập liền ý: dấu chấm phẩy.
 #FSS E

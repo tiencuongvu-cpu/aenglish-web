@@ -9,6 +9,7 @@ import { skillName } from "@/lib/andsat/engine";
 import TodayLessons from "@/components/andsat/TodayLessons";
 import { addToTotals, emptyTotals, receivedInMonth, vndVi } from "@/lib/fees";
 import { loadFees } from "@/lib/fees-data";
+import { askThreads } from "@/lib/andsat/asks";
 import { dayStart, daysAgo, dsatClasses, errorsOf, lessonsOf, plusDays, today, untaken, lastVi, membersOf, progressOf, resultsOf, week } from "@/lib/andsat/data";
 import { toGrade } from "@/lib/andsat/hand-in";
 import { getAdsat } from "@/lib/andsat/settings";
@@ -32,7 +33,7 @@ export default async function AdminHome() {
     msgs(true), msgs(false), schoolReport(supabase), getAdsat(),
   ]);
   const cids = classes.map((c) => c.id);
-  const [members, lessons, toMark, fee, own] = await Promise.all([membersOf(supabase, cids), lessonsOf(supabase, cids, dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, cids), loadFees(supabase, { classIds: cids }), toGrade(supabase, cids)]);
+  const [members, lessons, toMark, fee, own, asks] = await Promise.all([membersOf(supabase, cids), lessonsOf(supabase, cids, dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, cids), loadFees(supabase, { classIds: cids }), toGrade(supabase, cids), askThreads(supabase)]);
   const grade = own.reduce((a, x) => a + x.n, 0);
   const names = new Map(members.map((m) => [m.id, m.full_name]));
   const others = [...new Set(results.map((r) => r.user_id))].filter((x) => !names.has(x));
@@ -55,6 +56,7 @@ export default async function AdminHome() {
     [money.overdueBills, "khoản học phí quá hạn", "Xem", "fees"],
     [mail, "tin nhắn chưa trả lời", "Trả lời", "messages"],
     [toMark.length, "buổi học chưa điểm danh", "Xem lịch", "calendar"],
+    [asks.filter((t) => t.open).length, "câu học sinh hỏi chờ trả lời", "Trả lời", "/andsat/teacher/hoi-dap"],
     [grade, "bài tự luận chờ chấm", "Chấm bài", "/andsat/teacher/cham-bai"],
     [classes.filter((c) => !c.confirmed).length, "lớp chờ xác nhận khóa", "Xác nhận", "classes"],
     [quiet.length, "học sinh nghỉ học từ 5 ngày", "Xem báo cáo", "bao-cao"],

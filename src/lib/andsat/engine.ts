@@ -122,7 +122,7 @@ export function markResult(raw: unknown): (Marked & { clientId: string; date: nu
 export function cleanProgress(raw: unknown): Progress | null {
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
   const d = raw as Record<string, unknown>;
-  for (const k of ["att", "log", "err", "voc", "days", "off", "read", "wk", "qt"]) if (d[k] !== undefined && (typeof d[k] !== "object" || d[k] === null || Array.isArray(d[k]))) return null;
+  for (const k of ["att", "log", "err", "voc", "days", "off", "read", "wk", "qt", "sv", "myv"]) if (d[k] !== undefined && (typeof d[k] !== "object" || d[k] === null || Array.isArray(d[k]))) return null;
   if (d.tests !== undefined && !Array.isArray(d.tests)) return null;
   return d as Progress;
 }

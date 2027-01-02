@@ -67,4 +67,6 @@ Rules: Vietnamese with the English terms mixed in. Quote the exact words that de
 If a passage or choice is edited later, `build-rw.js` stops and names the explanation to reread and stamp again. `c-why.txt` holds longer short-reasons for the generated file `rw/p3.txt`.
 
 ## The weeks of the two courses
+The free foundation stage (`COURSE10`, page `#nen-tang`, ticks `n0`…) has the same shape; `lm` is the level of its Math sets.
+
 Week data is in `public/andsat/js/content.js` (`COURSE15`, `COURSE`; the comment above them explains each field), drawn by `js/program.js` as five days with ticks. Ticks are kept in `E.D.wk` (`a0` = week 1 of Basic, `a0.r` = its Reading and Writing set); finished sets, the end-of-week check (12 questions, 80% to pass) and mock tests tick themselves. A class task "one week" (`assignDsat`) uses the same skills, review sets and levels. After any change run `node scripts/andsat/check-program.js`, and keep the homework lines in `teacher-lessons.js` in step.

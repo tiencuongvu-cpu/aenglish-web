@@ -123,11 +123,26 @@ const TIPS = [
 ];
 
 /* ADSAT Basic 1450 (class code S15): twelve weeks through all 30 skills. mock: a class task the teacher can set that week ("full:1"). */
+/* The free stage before Basic 1450, for a score under about 1000: self-study, needs only an account. lm = level of the Math sets (few Easy forms a skill, so Medium is mixed in). */
+const COURSE10 = {
+ intro: 'Chặng tự học miễn phí cho bạn đang dưới khoảng 1000 điểm, hoặc còn vướng ngữ pháp, từ vựng và tiếng Anh trong đề Toán. Bốn tuần, mỗi ngày khoảng 45 phút, để vào khóa Basic 1450 không bị hụt.',
+ gate: ['Điểm SAT hoặc PSAT dưới khoảng 1000, hoặc bài chẩn đoán sai quá nửa', 'Đọc một câu tiếng Anh dài còn phải dịch từng chữ', 'Có tài khoản ADSAT, không cần vào lớp'],
+ method: [
+  ['1. Ít mà chắc', 'Mỗi bộ chỉ 10 câu, phần đọc viết bắt đầu từ mức dễ. Làm chậm, hiểu từng câu rồi mới sang câu sau.'],
+  ['2. Đọc to câu tiếng Anh', 'Tìm chủ ngữ và động từ chính trước, rồi đọc to cả câu. Chưa cần dịch.'],
+  ['3. Từ vựng mỗi ngày', 'Mỗi ngày một bài 25 từ. Hôm sau che nghĩa, tự nhớ lại trước khi học bài mới.'],
+  ['4. Chữa ngay', 'Câu nào sai thì đọc lời chữa, rồi nói lại bằng lời của mình vì sao sai.']],
+ weeks: [
+  { t: 'Tuần 1: Lõi của câu', goal: 'Tìm được chủ ngữ và động từ chính; giải phương trình một ẩn không sai dấu', rw: ['BOU'], m: ['LE1'], think: 'Mỗi câu tiếng Anh, dù dài đến đâu, cũng có một chủ ngữ và một động từ chính. Tìm được hai thứ đó là hiểu được nửa câu.', task: 'Gạch chân chủ ngữ và động từ chính của 10 câu trong các đoạn đã làm', rd: 'np:1,2,3 rw:1', md: 'math:1,4', voc: [1, 5], lv: 'E', lm: 'EM' },
+  { t: 'Tuần 2: Tiếng Anh trong đề Toán', goal: 'Dịch được lời văn thành phép tính; nối hai câu đúng dấu', rw: ['BOU', 'WIC'], m: ['LE1', 'RAT'], think: 'Nhiều câu Toán sai vì chưa hiểu đề, không phải vì chưa biết tính. Viết từng cụm từ thành ký hiệu, theo đúng thứ tự trong câu.', task: 'Chép 20 cụm từ Toán tiếng Anh hay quên nhất ra một trang', rd: 'np:4 rw:4', md: 'math:2,12', voc: [6, 10], lv: 'E', lm: 'EM' },
+  { t: 'Tuần 3: Hòa hợp và phần trăm', goal: 'Chọn đúng động từ số ít hay số nhiều; biết phần trăm tính trên số nào', rw: ['FSS', 'CID'], m: ['PCT', 'LF'], think: 'Câu ngữ pháp hỏi động từ thì đi tìm chủ ngữ. Câu phần trăm thì hỏi: phần trăm của cái gì?', task: 'Tóm ý chính của năm đoạn đã làm, mỗi đoạn một câu tiếng Anh ngắn', rd: 'np:9,10 rw:7', md: 'math:13,6', voc: [11, 15], rev: ['LE1'], lv: 'E', lm: 'EM' },
+  { t: 'Tuần 4: Câu dài và đường thẳng', goal: 'Đọc câu dài không bị lạc; vẽ và đọc được đường thẳng trên Desmos', rw: ['TRA', 'CID'], m: ['LE2', 'LF'], think: 'Gặp câu dài thì gấp phần nằm giữa hai dấu phẩy lại, đọc phần lõi trước. Hiểu lõi rồi mới mở phần gấp ra.', task: 'Làm lại bài chẩn đoán và so với lần đầu', rd: 'np:18 rw:2,12', md: 'math:3,5', voc: [16, 20], rev: ['RAT', 'PCT'], lv: 'EM', lm: 'EM' }]
+};
 /* One week: rw and m = skills taught; rev = Math skills met again, so that the four areas come close to their share of the real test; lv = level of the sets
    (letters of E M H X, or MIX); rd and md = book chapters to read, "book:chapter,chapter"; voc = first and last vocabulary unit; mock closes the week in place of the end-of-week check.
    Drawn by js/program.js; the class task "one week of the course" uses the same sets. Keep scripts/andsat/teacher-lessons.js in step. */
 const COURSE15 = {
- intro: 'Khóa nền tảng đầy đủ cho người mới bắt đầu hoặc đang dưới 1450, đích là 1450. Mười hai tuần đi hết 30 kỹ năng, mỗi tuần hai mảng Reading and Writing và Math, ba mock test đầy đủ cùng một đề chính thức trên Bluebook, và sổ lỗi được ôn đều mỗi ngày.',
+ intro: 'Khóa đầy đủ 30 kỹ năng cho người mới bắt đầu hoặc đang dưới 1450, đích là 1450. Mười hai tuần, mỗi tuần hai mảng Reading and Writing và Math, ba mock test đầy đủ cùng một đề chính thức trên Bluebook, và sổ lỗi được ôn đều mỗi ngày.',
  gate: ['Đã làm bài chẩn đoán trên ADSAT', 'Học được khoảng 60 phút mỗi ngày, năm ngày một tuần', 'Chấp nhận làm lại câu sai trước khi làm câu mới'],
  method: [
   ['1. Học', 'Đọc bài học của kỹ năng, tự làm hai câu mẫu trước khi mở lời chữa.'],
@@ -1234,6 +1249,6 @@ const SOURCES = [
  ['TestDaily (Trung Quốc): chiến lược câu sai trên đề máy tính', 'https://www.testdaily.cn/103844/'],
  ['Tân Đông Phương (Trung Quốc): chiến lược cho đề thích ứng', 'https://liuxue.xdf.cn/blog/blog_7772233.shtml'],
  ['Korea Daily (Hàn Quốc): chiến lược nâng điểm SAT', 'https://www.koreadaily.com/article/20260907200055827']];
-const api = { SKILLS, LESSONS, TIPS, COURSE, COURSE15, VOCAB, UNITS, OFFICIAL, DATES, CAUSES, SOURCES };
+const api = { SKILLS, LESSONS, TIPS, COURSE, COURSE10, COURSE15, VOCAB, UNITS, OFFICIAL, DATES, CAUSES, SOURCES };
 if (typeof module !== 'undefined') module.exports = api; else root.Content = api;
 })(typeof window !== 'undefined' ? window : globalThis);

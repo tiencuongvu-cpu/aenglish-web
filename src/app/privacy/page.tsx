@@ -26,7 +26,7 @@ export default function PrivacyPage() {
                 You choose whether your pig appears in the Hall of Fame, with your given name only.
               </li>
               <li>For teachers: the introduction and the CV or documents you send when you apply, and pay records.</li>
-              <li>The same rules apply on ADSAT, our Digital SAT site, which has its own separate accounts.</li>
+              <li>The same rules apply on ADSAT, our Digital SAT site, which has its own separate accounts. There we also keep your error log, the questions and words you save, and the questions you send to your teacher about an exercise. Teachers also see totals for each test question, such as the share of students who got it right, without names.</li>
             </ul>
           ),
         },

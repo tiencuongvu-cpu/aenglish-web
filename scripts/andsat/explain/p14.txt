@@ -1,0 +1,368 @@
+@p14.1 6c1e52
+S Câu trước: đường xuống thác dốc và lầy.
+S Câu sau: người đi bộ NÊN mang giày chắc.
+S Dốc lầy là lý do của lời khuyên: "For this reason".
+A For example = ví dụ. Lời khuyên về giày không phải một kiểu đường lầy. Đáp án á quân.
+C In the meantime = trong lúc đó. Không có hai việc cùng lúc.
+D However = tuy nhiên. Lời khuyên thuận theo tình trạng con đường.
+M Câu sau có should, must, need to: thường là lời khuyên rút từ câu trước. Nghĩ tới for this reason, therefore, so.
+
+@p14.2 316ec3
+S "Most owls hunt at NIGHT."
+S Cú đào hang hoạt động "in the middle of the DAY".
+S Hai nhóm trái giờ nhau: "By contrast".
+A Likewise = tương tự. Cùng là cú, nhưng đêm và ngày thì khác nhau. Đáp án á quân.
+B Therefore = vì vậy. Các loài khác săn đêm không khiến loài này ra ban ngày.
+C In addition = thêm vào đó. Hai ý không cùng chiều.
+M Most X... rồi nêu riêng một con: con ấy GIỐNG số đông thì for example, KHÁC số đông thì by contrast.
+
+@p14.3 469b10
+S Câu trước nói chung: thư viện có nhiều hơn sách.
+S Câu sau kể tên: xe đạp, kính thiên văn, nhạc cụ.
+S "For instance".
+B Even so = dù vậy. Câu sau ủng hộ câu trước.
+C As a result = kết quả là. Cho mượn xe không phải hậu quả, nó chính là phần "more than books". Đáp án á quân.
+D Afterward = sau đó. Không có trình tự.
+M Câu trước hứa "nhiều hơn", câu sau phải cho thấy nhiều hơn là những gì. Đó là việc của for instance.
+
+@p14.4 3b6477
+S "FIRST, soak the beans": bước một.
+S Câu sau: để ráo, đổ nước mới. Bước hai.
+S "Next".
+A In contrast = trái lại. Ngâm rồi để ráo không phải hai ý đối lập.
+B Instead = thay vào đó. Không bỏ bước ngâm. Đáp án á quân vì có chuyện thay nước.
+D In other words = nói cách khác. Đây là việc mới.
+M First ở câu trước là dấu hiệu mạnh nhất: theo sau là next, then, finally.
+
+@p14.5 b34ece
+S Đội thua sáu trận đầu.
+S Cuối cùng VÔ ĐỊCH.
+S Kết quả không ai ngờ: "Remarkably" (đáng kinh ngạc).
+A Consequently = vì vậy. Thua không làm cho vô địch.
+C Specifically = cụ thể là. Chức vô địch không phải chi tiết của sáu trận thua.
+D Similarly = tương tự. Thua và thắng trái nhau.
+M Không có however trong đáp án thì tìm từ khác mang ý bất ngờ: remarkably, surprisingly, strangely. Câu đầu "few people expected much" đã báo trước.
+
+@p14.6 26c68a
+S Câu trước: tre mọc nhanh, cần ít nước. Hai điểm tốt.
+S Câu sau: chặt mà cây không chết. Điểm tốt thứ ba.
+S "In addition".
+B As a result = kết quả là. Cây không chết vì còn rễ sống, không phải vì mọc nhanh. Đáp án á quân.
+C For example = ví dụ. Chặt không chết không phải một kiểu mọc nhanh.
+D On the other hand = mặt khác. Cả ba đều là ưu điểm.
+M Hỏi: câu sau có ý mới cùng loại không? Có thì cộng thêm: in addition, moreover, also.
+
+@p14.7 b6a923
+S Bản đồ: có CẦU.
+S Thực tế: chỉ có dây thừng và thuyền.
+S Trái nhau: "However".
+A Accordingly = theo đó. Theo bản đồ thì phải thấy cầu. Đáp án á quân.
+B Similarly = tương tự. Cái thấy khác cái vẽ.
+D In particular = nói riêng. Dây thừng không phải chi tiết của bản đồ.
+M Kế hoạch, bản đồ, lời hứa, dự đoán ở câu trước + thực tế khác đi ở câu sau: however.
+
+@p14.8 6f5a96
+S Câu trước: cà chua cần ít nhất sáu giờ nắng.
+S Câu sau: trồng trong nhà thì đặt gần cửa sổ.
+S Cần nắng NÊN đặt chỗ có nắng: "So".
+A Conversely = ngược lại. Không có cặp điều kiện nào bị đảo.
+B Meanwhile = trong lúc đó. Không phải hai việc song song.
+C Still = tuy vậy. Trồng trong nhà nghe như trái với cần nắng, nhưng lời khuyên lại giúp cây CÓ nắng. Đáp án á quân.
+M Từ nối tả quan hệ với ý CHÍNH của câu sau. Ý chính là đặt gần cửa sổ, không phải trồng trong nhà.
+
+@p14.9 f1d47d
+S Hẹn bảy giờ, máy bay trễ, khán giả chờ.
+S Chín giờ rưỡi cô bước ra.
+S Sau một hồi chờ: "Finally" (cuối cùng).
+A Otherwise = nếu không thì. Không có điều kiện nào.
+B In other words = nói cách khác. Cô ra sân khấu là chuyện mới.
+C For example = ví dụ. Không minh họa việc chờ.
+M Hai mốc giờ (seven, half past nine) báo trình tự. Finally vừa chỉ bước cuối, vừa chỉ điều được chờ rất lâu.
+
+@p14.10 a1f9f2
+S "Engineers ONCE BELIEVED": niềm tin cũ, cầu nặng thì an toàn.
+S Câu sau: nhiều cây cầu bền nhất lại NHẸ.
+S Sự thật trái với niềm tin: "In reality".
+A For this reason = vì lý do này. Cầu nhẹ không bền nhờ niềm tin sai. Đáp án á quân.
+B Likewise = tương tự. Nặng và nhẹ trái nhau.
+D To illustrate = để minh họa. Ví dụ này bác, không minh họa.
+M Once believed, used to think, long assumed: câu sau hay lật lại bằng in reality, in fact, actually.
+
+@p14.11 9d2a96
+S Sứa không não, không tim, không xương. Nghe như khó sống.
+S Vậy mà tồn tại hơn 500 triệu năm.
+S Trái mong đợi: "Nonetheless".
+A For example = ví dụ. Sống lâu không minh họa việc thiếu não.
+C Likewise = tương tự. Thiếu thốn và bền bỉ không giống nhau.
+D Consequently = vì vậy. Có người đoán nhờ đơn giản nên sống lâu, nhưng đoạn không nói thế. Đáp án á quân.
+M Chỉ dùng quan hệ mà ĐOẠN cho thấy. Muốn nhân quả thì phải có lời giải thích, ở đây chỉ có sự ngạc nhiên.
+
+@p14.12 721c15
+S Đèn LED dùng ÍT điện hơn nhiều.
+S Hóa đơn điện GIẢM gần hai triệu đô.
+S "As a result".
+B In comparison = so sánh với. Không có thành phố thứ hai.
+C On the contrary = trái lại. Hóa đơn giảm là điều ta chờ đợi.
+D That is = nghĩa là. Hóa đơn giảm là tin mới, không phải nói lại. Đáp án á quân.
+M Fell, rose, dropped ở câu sau thường là hậu quả. Thử: vì dùng ít điện, hóa đơn giảm.
+
+@p14.13 e0895e
+S Vẹt rừng học tiếng của ĐÀN.
+S Vẹt nuôi học tiếng của GIA ĐÌNH.
+S Hai trường hợp, một hành vi: "Similarly".
+B Previously = trước đó. Không có trước sau.
+C Therefore = vì vậy. Vẹt nuôi không học vì vẹt rừng học.
+D However = tuy nhiên. Nơi sống khác nhau, nhưng hành vi được nêu thì giống. Đáp án á quân.
+M In the wild... và as a pet... trông như đối lập. Nhìn ĐỘNG TỪ: learns và picks up, cùng nghĩa.
+
+@p14.14 000ff1
+S Câu trước: tác giả "does NOT claim" hoàng đế nhân từ.
+S Câu sau: bà lập luận ông biết TỎ RA nhân từ là có lợi.
+S Không phải A mà là B: "Instead".
+A For example = ví dụ. Lập luận mới không minh họa điều bà không nói.
+C Moreover = hơn nữa. Câu sau thay cho điều bị phủ định, không cộng vào. Đáp án á quân.
+D Therefore = vì vậy. Không khẳng định điều này thì chưa suy ra điều kia.
+M Does not claim... she argues...: cặp phủ định rồi khẳng định. Instead, rather là lựa chọn đầu tiên.
+
+@p14.15 b2768e
+S Câu trước: trồng các loài nở theo giờ thành vòng tròn.
+S Câu sau: nhìn hoa nào nở thì biết GIỜ.
+S Nhờ cách trồng ấy: "In this way".
+A Nevertheless = tuy vậy. Không có gì trái mong đợi.
+B In contrast = trái lại. Cùng một ý tưởng.
+D For instance = ví dụ. Xem giờ là tác dụng của cả vòng hoa, không phải một ví dụ về trồng. Đáp án á quân.
+M Một cách làm + điều nó giúp làm được: in this way, thus, by doing so, that way.
+
+@p14.16 5850b7
+S Lời khuyên một: chai tối, vì ÁNH SÁNG làm hỏng dầu.
+S Lời khuyên hai: để xa bếp, vì NHIỆT có "the same effect".
+S Hai điều giống nhau: "Likewise".
+A As a result = kết quả là. Để xa bếp có lý do riêng (nhiệt), không phải vì cần chai tối. Đáp án á quân.
+B In summary = tóm lại. Câu sau thêm ý mới.
+C In contrast = trái lại. Ánh sáng và nhiệt cùng gây hại.
+M Chữ THE SAME trong câu sau gần như chỉ thẳng tới likewise, similarly.
+
+@p14.17 e368ee
+S Khi sống chỉ ĐĂNG mười bài.
+S Bà VIẾT gần 1.800 bài.
+S Cần vừa tính tổng vừa báo trái ngược: "In all, though" (tính cả thảy thì, tuy vậy).
+B For example = ví dụ. 1.800 bài không phải ví dụ của mười bài.
+C As a result = kết quả là. Đăng ít không làm bà viết nhiều.
+D Before long = chẳng bao lâu. Hợp với kể chuyện theo thời gian, nhưng đây là so hai con số. Đáp án á quân.
+M Chữ though đứng cuối cụm vẫn nghĩa là nhưng. Only ten và nearly eighteen hundred là cặp đối.
+
+@p14.18 442e83
+S Đếm bướm cùng ruộng, cùng ngày mỗi năm.
+S Câu sau: họ so được năm này với năm kia.
+S Nhờ làm vậy: "That way".
+A By contrast = trái lại. So được là mục đích, không trái.
+B Even so = dù vậy. Cùng chỗ cùng ngày mà so được thì không bất ngờ.
+C In other words = nói cách khác. So sánh được là ÍCH LỢI của cách đếm, không phải cách nói lại. Đáp án á quân.
+M Câu cuối nêu chuyện ngược lại (đếm chỗ khác thì không so được). Nó xác nhận quan hệ cách làm và lợi ích.
+
+@p14.19 f16c43
+S "Sharks are OFTEN DESCRIBED as mindless killers": lời người ta nói.
+S Câu sau: nhiều loài thận trọng, có con nhận ra thợ lặn.
+S Sự thật trái lời đồn: "In truth".
+A In the same way = cũng vậy. Hai ý trái nhau.
+B Accordingly = theo đó. Theo lời đồn thì cá mập phải hung dữ.
+D For that reason = vì lý do đó. Bị gọi là sát thủ không làm chúng thận trọng. Đáp án á quân.
+M Often described as, said to be, known as báo lời đồn. In truth, in fact, actually đưa sự thật ra.
+
+@p14.20 c8723e
+S Câu trước: thuốc hạ được huyết áp, tốt.
+S Câu sau: có một tác dụng phụ "TROUBLING".
+S Tốt rồi xấu: "however", chen giữa câu.
+A For example = ví dụ. Khó ngủ không phải ví dụ của huyết áp giảm.
+C In other words = nói cách khác. Khó ngủ là tin mới.
+D Therefore = vì vậy. Khó ngủ do thuốc, nhưng không suy ra từ việc huyết áp giảm. Đáp án á quân.
+M Từ nối nằm giữa hai phẩy vẫn nối với CÂU TRƯỚC. Nhấc nó lên đầu câu rồi đọc: However, it had one troubling side effect.
+
+@p14.21 b000bc
+S Câu trước: kiến trúc sư KHÔNG có máy tính.
+S Câu sau: họ làm mô hình nhỏ, treo vật nặng.
+S Dùng cách này thay cho máy tính: "Instead".
+A Similarly = tương tự. Không có nhóm thứ hai.
+C Nevertheless = tuy vậy. Nghe được, nhưng câu sau nêu thứ THAY THẾ cho máy tính, không nêu một kết quả bất ngờ. Đáp án á quân.
+D In conclusion = kết luận. Đoạn mới bắt đầu kể cách làm.
+M Had no X; they used Y: instead. Had no X; they SUCCEEDED: nevertheless. Xem câu sau nêu cách làm hay thành quả.
+
+@p14.22 6ba72d
+S Lúc đầu trà đắt, phải khóa trong hộp.
+S Hàng nhập tăng, thuế giảm, nhà nghèo cũng uống mỗi ngày.
+S Dần dần theo năm tháng: "In time".
+B In other words = nói cách khác. Hai giai đoạn khác nhau.
+C For example = ví dụ. Trà rẻ không minh họa trà đắt.
+D Likewise = tương tự. Trước và sau trái nhau. Đáp án á quân vì cả hai câu cùng nói về người uống trà.
+M "At first" mở, "in time" khép. Cặp khác: initially, eventually. In time ở đây = theo thời gian, không phải kịp giờ.
+
+@p14.23 3599b1
+S "Visitors ASSUME" vườn mọc hoang.
+S Câu sau: từng cây đặt theo bản vẽ mất hai năm.
+S Bác thẳng giả định: "On the contrary".
+A To begin with = trước hết. Không mở danh sách.
+B By the same token = cũng với lý lẽ ấy. Hai ý trái nhau.
+D As a consequence = hậu quả là. Khách tưởng nhầm không khiến vườn được vẽ. Đáp án á quân.
+M Assume, suppose, imagine + sự thật ngược hẳn: on the contrary. Mọc hoang và theo bản vẽ là hai đầu đối nhau.
+
+@p14.24 5167e5
+S Gió mạnh nhất vào đêm MÙA ĐÔNG.
+S Pin mặt trời mạnh nhất chiều MÙA HÈ.
+S Hai thứ trái mùa: "by contrast".
+A For example = ví dụ. Pin mặt trời không phải một loại tua-bin.
+B Therefore = vì vậy. Pin mạnh mùa hè là do nắng, không do gió. Chữ so phía sau mới là kết quả. Đáp án á quân.
+C In other words = nói cách khác. Đây là thông tin mới.
+M Hai chủ ngữ cùng loại đặt cạnh nhau (wind turbines, solar panels), từ chỉ thời gian trái nhau: by contrast.
+
+@p14.25 d8044c
+S Câu trước: chảo đồng nóng nhanh, đều. Ưu điểm.
+S Câu sau: đắt, phải đánh bóng. Nhược điểm.
+S Hai mặt của một thứ: "On the other hand".
+A In particular = nói riêng. Đắt không phải chi tiết của nóng đều.
+C As a result = kết quả là. Nóng nhanh không làm chảo đắt.
+D For the same reason = cũng vì lẽ ấy. Lý do đầu bếp thích không phải lý do chảo phải đánh bóng. Đáp án á quân.
+M On the other hand = mặt khác, cùng một đối tượng, hai phía. By contrast thì hợp hơn khi so hai đối tượng.
+
+@p14.26 0f25ad
+S Họ "had EXPECTED the mice to AVOID the bright side".
+S Chuột lại ở đó gần hết thời gian.
+S Trái dự đoán: "To their surprise".
+A For that purpose = vì mục đích ấy. Câu trước nêu dự đoán, không nêu mục đích.
+B In a similar fashion = tương tự. Không có thí nghiệm thứ hai.
+D As predicted = đúng như dự đoán. Ngược hẳn. Đáp án á quân nếu đọc lướt chữ avoid.
+M Had expected, had hoped, had planned (quá khứ hoàn thành) thường báo rằng chuyện đã KHÔNG diễn ra như vậy.
+
+@p14.27 bee8bf
+S Ông không hề tới bờ biển, chỉ nghe ngư dân kể, mà họ nói trái nhau. Ta chờ bản đồ sai.
+S Bản đồ lại chính xác tới mức tàu dùng cả thế kỷ.
+S Trái mong đợi: "All the same" (dù vậy).
+A By extension = suy rộng ra. Vẫn là một tấm bản đồ ấy.
+B To that end = nhằm mục đích ấy. Câu trước không nêu mục đích. Đáp án á quân.
+C In that case = nếu vậy thì. Không có giả thiết.
+M All the same không có nghĩa là giống nhau. Nó cùng nhóm với nevertheless, even so, still.
+
+@p14.28 70c127
+S Câu đầu: gọi con này là mù thì "NOT quite right".
+S "TRUE, it cannot form images": nhường một bước.
+S Câu sau: nó phân biệt được sáng tối. Lật lại: "Nevertheless".
+B That is = nghĩa là. Câu trước nói điều không làm được, câu sau nói điều làm được.
+C In the same way = cũng vậy. Hai ý trái nhau.
+D Consequently = vì vậy. Không tạo được hình không khiến nó phân biệt được sáng tối. Đáp án á quân.
+M Khuôn: nêu ý, True/Granted (nhường), rồi however/nevertheless (lấy lại). Thấy True ở đầu câu thì chờ một cú lật.
+
+@p14.29 e44815
+S Phe chê: nhạc dài quá. Phe khen: dài như sông.
+S Câu sau: KHÔNG AI ở cả hai phe đề nghị cắt. Chi tiết này tiết lộ chuyện thật.
+S "Tellingly" (điều đáng nói là).
+A Alternatively = hoặc là. Không đưa lựa chọn khác.
+B For instance = ví dụ. Câu sau nói về cả hai phe, không minh họa phe nào.
+D Consequently = vì vậy. Cãi nhau về độ dài thì đáng ra phải có người đòi cắt. Đáp án á quân.
+M Từ nối có thể là lời BÌNH của tác giả: tellingly, curiously, understandably. Câu kế "had never really been about length" nói ra điều chi tiết ấy tiết lộ.
+
+@p14.30 ef90ef
+S Làng có giếng ít bệnh hơn, nhưng có thể không phải nhờ giếng.
+S Lý do: làng ĐỦ TIỀN đào giếng thì có lẽ cũng đủ tiền ăn ở tốt.
+S Suy đoán + cộng thêm: "presumably also" (có lẽ cũng).
+A For instance never = ví dụ không bao giờ. Làng có tiền mà không bao giờ mua nổi đồ ăn tốt thì vô lý.
+C Nevertheless not = tuy vậy không. Khi đó giếng lại đáng được khen, trái với lập luận. Đáp án á quân.
+D In turn only = đến lượt nó chỉ. Chữ only làm sai nghĩa.
+M Đáp án hai từ: kiểm từng từ. Câu cuối ("villages of equal wealth") cho biết tác giả nghi tiền bạc là nguyên nhân thật.
+
+@p14.31 d5be52
+S "It should be": tác giả ĐỒNG Ý bảo tàng đáng khen.
+S Câu sau: cho mượn gần như không tốn gì, vì thị trấn trả. Hạ bớt lời khen.
+S "Still" (tuy vậy).
+B Indeed = quả vậy. Từ này nâng lời khen lên, mà câu sau hạ xuống. Đáp án á quân.
+C Hence = vì thế. Không tốn tiền không phải hệ quả của lời khen.
+D In other words = nói cách khác. Câu sau là ý mới.
+M Đọc tới hết đoạn để biết THÁI ĐỘ: câu cuối chê giám đốc không nhận ra. Vậy chỗ trống là chỗ giọng đổi chiều.
+
+@p14.32 620145
+S Hai loài sẻ ăn giống, làm tổ giống, trông giống.
+S Các nhà sinh học coi chúng là MỘT loài.
+S Nhầm như vậy dễ hiểu thôi: "Understandably".
+A Subsequently = sau đó. Không kể theo thứ tự thời gian.
+B By comparison = so ra. Câu sau không so gì thêm.
+C Nevertheless = tuy vậy. Giống nhau nên bị gộp thì hợp lý, không trái. Nhiều bạn chọn vì biết sự thật là hai loài. Đáp án á quân.
+M Không có therefore trong đáp án thì understandably, naturally, not surprisingly làm việc tương tự: điều sau là hợp lẽ.
+
+@p14.33 292776
+S Câu trước: nhà thơ theo luật sonnet lại thấy TỰ DO hơn. Nghe lạ.
+S Câu sau cho lý do: khi gì cũng được chọn thì chọn gì cũng như nhau.
+S Nêu lý do cho điều vừa nói: "After all" (xét cho cùng).
+A Despite this = dù vậy. Câu sau ủng hộ câu trước.
+C As a result = kết quả là. Chiều ngược: câu sau là LÝ DO, không phải kết quả. Đáp án á quân.
+D Similarly = tương tự. Chưa có so sánh nào, phép so với sân bóng ở câu sau nữa.
+M Therefore: lý do trước, kết quả sau. After all: điều khẳng định trước, LÝ DO sau. Thử thay bằng because.
+
+@p14.34 bda48d
+S Công ty KHÔNG nói ngũ cốc ngừa cảm, chỉ in câu chữ mập mờ.
+S Người mua vẫn tin là nó ngừa cảm, hiệu quả y như đã nói.
+S Không nói mà vẫn vậy: "nonetheless the same".
+A Additionally = thêm nữa. Không cộng thêm tác dụng nào.
+B Consequently = vì thế. KHÔNG khẳng định thì lẽ ra hiệu quả phải khác. Đáp án á quân.
+D Initially = lúc đầu. Không có lúc sau để đối lại.
+M The same as what? Như thể đã nói thẳng. Điền ý bị ẩn vào rồi mới chọn từ nối.
+
+@p14.35 e8539f
+S "This MIGHT APPEAR to be a defect": trông như nhược điểm.
+S Câu sau: nhờ vậy vệt mùi tới chỗ hết thức ăn tự mất. Là ưu điểm.
+S Sự thật trái vẻ ngoài: "Actually".
+B Furthermore = hơn nữa. Không kể thêm nhược điểm.
+C Likewise = tương tự. Nhược và ưu trái nhau.
+D Eventually = rốt cuộc. Chữ "soon disappears" nói về thời gian, nhưng quan hệ giữa hai câu thì không. Đáp án á quân.
+M Might appear, may seem, at first glance: câu sau lật lại bằng actually, in fact, but.
+
+@p14.36 93f9fc
+S Nữ hoàng BIẾT thư mình bị đọc trộm.
+S Câu sau: bà có đủ lý do để không nhắc âm mưu.
+S Biết nên tránh: "Accordingly" (vì thế).
+A In contrast = trái lại. Hai ý thuận chiều.
+B For example = ví dụ. Tránh nhắc không phải ví dụ của việc bị đọc trộm.
+C Even so = dù vậy. Nếu biết bị đọc mà VẪN viết ra thì mới dùng. Đáp án á quân.
+M Accordingly = theo tình hình đó mà làm. Hợp khi câu trước nêu hoàn cảnh, câu sau nêu cách ứng xử.
+
+@p14.37 b2198f
+S Băng thập niên 1930 giữ giọng người sinh TRƯỚC 1850.
+S Câu sau: nhờ vậy ta nghe được, mờ mờ, âm nhạc trước thời có máy thu.
+S Rút ra ý lớn hơn, nói hơi bóng: "In a sense, then" (vậy thì theo một nghĩa nào đó).
+A At the same time = đồng thời. Không có hai mặt song song.
+B On the contrary = trái lại. Câu sau mở rộng câu trước, không bác.
+D Up to that point = cho tới lúc đó. Đoạn có nhiều mốc năm, nhưng câu sau không dừng ở mốc nào. Đáp án á quân.
+M Chữ then giữa hai phẩy = vậy thì, báo kết luận. In a sense báo đừng hiểu theo nghĩa đen: không ai thu âm năm 1850 cả.
+
+@p14.38 1e5c36
+S Cùng một phim chín mươi phút. Lớp trước bảo phim trẻ con, lớp sau bảo trẻ không xem nổi.
+S Phim không đổi, vậy cái đổi là quan niệm về trẻ con.
+S Suy ra từ bằng chứng: "Evidently" (rõ ràng là).
+A In addition = thêm vào đó. Câu sau là kết luận. Đáp án á quân.
+B Otherwise = nếu không thì. Không có điều kiện.
+C For one thing = trước hết là. Không mở danh sách lý do.
+M Câu ngay trước ("the SAME ninety minutes") là tiền đề. Evidently, clearly, apparently dẫn điều suy ra được từ tiền đề ấy.
+
+@p14.39 dd1837
+S Đá granite, đá cẩm thạch rồi cũng mòn.
+S Chữ khắc cổ nhất còn đọc được lại nằm trên ĐẤT SÉT, thứ mềm.
+S Chuyện lạ: "Curiously".
+B In the same vein = cùng mạch ấy. Đất sét bền hơn đá là chuyện trái chiều.
+C For example = ví dụ. "Cut in NEITHER" nói rõ không phải hai loại đá ấy. Đáp án á quân.
+D In brief = tóm lại. Câu sau có tin mới.
+M Khi câu sau gây ngạc nhiên mà đáp án không có however, tìm trạng từ bình luận: curiously, oddly, surprisingly. Nửa sau đoạn giải thích điều lạ.
+
+@p14.40 62e4e2
+S Bốn cuốn đầu ế. Nhà xuất bản vẫn in cuốn năm vì tin bà.
+S Câu sau: cuốn được đọc nhiều nhất thế kỷ SUÝT không ra đời.
+S Rút ra từ câu chuyện: "Thus" (như vậy).
+A Regardless = bất kể. Câu sau dựa vào câu trước, không gạt nó đi. Đáp án á quân vì hợp với chữ anyway.
+C Likewise = tương tự. Không có chuyện thứ hai để so.
+D Specifically = cụ thể là. Câu sau tổng quát hơn, không chi tiết hơn.
+M Ý bị ẩn: cuốn năm chính là cuốn được đọc nhiều nhất. Nối được hai cái tên ấy thì thấy ngay quan hệ kết luận.
+
+@p14.41 b624c1
+S Chó đánh hơi giỏi, nhưng "expensive, easily bored, and unable to explain themselves".
+S Bệnh viện VẪN dùng xét nghiệm.
+S Vì những điều ấy: "For these reasons".
+A In spite of this = dù vậy. Chỉ hợp nếu nối với câu chó thường đúng. Câu ngay trước lại nêu nhược điểm. Đáp án á quân.
+B By chance = tình cờ. Bệnh viện có lý do rõ.
+D In the first place = trước hết. Không mở danh sách.
+M Từ nối bám vào câu NGAY TRƯỚC. Ba nhược điểm khớp với chữ THESE reasons ở số nhiều.

@@ -19,7 +19,7 @@ export async function GET() {
   const [saved, members, comments] = await Promise.all([
     supabase.from("andsat_progress").select("data").eq("user_id", user.id).maybeSingle(),
     profile.role === "student" ? supabase.from("class_members").select("class_id, classes(name)").eq("student_id", user.id) : Promise.resolve({ data: [] }),
-    supabase.from("andsat_comments").select("id, qid, author_name, body, created_at").eq("student_id", user.id).order("created_at", { ascending: false }).limit(200),
+    supabase.from("andsat_comments").select("id, qid, author_id, author_name, body, created_at").eq("student_id", user.id).order("created_at", { ascending: false }).limit(200),
   ]);
   if (saved.error) return no("Progress can't be read just now.", 503);
   const cls = new Map(((members.data ?? []) as unknown as { class_id: string; classes: { name: string } | null }[]).map((m) => [m.class_id, m.classes?.name ?? ""]));
@@ -29,7 +29,7 @@ export async function GET() {
   const { data: subs } = list.length ? await supabase.from("submissions").select("assignment_id, score, feedback, graded_at").eq("student_id", user.id).in("assignment_id", list.map((a) => a.id)) : { data: [] };
   const by = new Map(((subs ?? []) as { assignment_id: string; score: number | null; feedback: string | null }[]).map((s) => [s.assignment_id, s]));
   const tasks = list.map((a) => ({ id: a.id, title: a.title, note: a.instructions ?? "", due: a.due_at, item: a.ielts_item, cls: cls.get(a.class_id) ?? "", done: by.has(a.id) ? (by.get(a.id)!.score ?? 0) : null, fb: by.get(a.id)?.feedback ?? "" }));
-  return NextResponse.json({ user: { id: user.id, name: profile.full_name, role: profile.role, status: profile.status }, data: saved.data?.data ?? null, tasks, comments: comments.data ?? [] }, { headers: { "Cache-Control": "no-store" } });
+  return NextResponse.json({ user: { id: user.id, name: profile.full_name, role: profile.role, status: profile.status }, data: saved.data?.data ?? null, tasks, comments: (comments.data ?? []).map(({ author_id, ...c }) => (author_id === user.id ? { ...c, mine: 1 } : c)) }, { headers: { "Cache-Control": "no-store" } });
 }
 
 export async function PUT(req: Request) {

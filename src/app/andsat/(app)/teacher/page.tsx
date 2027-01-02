@@ -45,8 +45,8 @@ export default async function TeacherHome() {
       </div>
     ) },
     { id: "lop", label: "Lớp", value: list.length, note: `${ids.length} học sinh`, body: (
-      <div className="space-y-4">
-        <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+      <div className="dgr" style={{ "--n": 5 } as React.CSSProperties}>
+        <div className="w3 grid content-start gap-3 overflow-auto md:grid-cols-2">
           {list.map((c) => {
               const mine = members.filter((m) => m.class_id === c.id);
               const active = mine.filter((m) => week(map.get(m.id)?.stats).n > 0).length;
@@ -62,7 +62,7 @@ export default async function TeacherHome() {
               );
             })}
         </div>
-        <section id="mo-lop" className="dcd max-w-3xl"><h2>Mở lớp mới</h2><NewClassForm action={createDsatClass} /></section>
+        <section id="mo-lop" className="dcd w2"><h2>Mở lớp mới</h2><NewClassForm action={createDsatClass} /></section>
       </div>
     ) },
     { id: "diem", label: "Điểm", value: S.avg ?? "Chưa thi", note: S.avg ? `trung bình ${S.tested} em` : "chưa em nào thi thử", view: "score" },

@@ -10,7 +10,7 @@ const { esc, panel, legend, seg, pick, none, bars, cols, line, heat, grid, split
 const BLUE = '#2643f5', BAD = '#c93a66', GOOD = '#0f7446', DAYS = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'], DIFF = { E: 'Dễ', M: 'Vừa', H: 'Khó', X: 'Cực khó' }, LV = ['Chưa đủ dữ liệu', 'Yếu', 'Đang lên', 'Khá', 'Vững'];
 const dm = d => `${+d.slice(8)}/${+d.slice(5, 7)}`, avg = L => L.length ? Math.round(L.reduce((a, b) => a + b, 0) / L.length) : null, short = n => String(n).trim().split(/\s+/).slice(-2).join(' ');
 const tone = p => p === null || p === undefined ? 'z' : p < 50 ? 'a' : p < 70 ? 'b' : p < 85 ? 'c' : 'd';
-const TONES = '<ul class="clg"><li><i class="ta"></i>Dưới 50%</li><li><i class="tb"></i>50 tới 69%</li><li><i class="tc"></i>70 tới 84%</li><li><i class="td"></i>Từ 85%</li><li><i class="tz"></i>Chưa đủ câu</li></ul>';
+const TONES = '<ul class="clg"><li><i class="to-a"></i>Dưới 50%</li><li><i class="to-b"></i>50 tới 69%</li><li><i class="to-c"></i>70 tới 84%</li><li><i class="to-d"></i>Từ 85%</li><li><i class="to-z"></i>Chưa đủ câu</li></ul>';
 const SRC = [['Bài luyện', null], ['Thi thử', /^(Mock test|Reading and Writing \d|Math test|Bài chẩn đoán|Đề )/], ['Video', /^Video/], ['Sách', /^(Ngữ pháp cho DSAT|Từ vựng 1\.000|Reading & Writing|Math$|Intensive 1600|Bài tập|Chương|\d+\.|Sách)/]];
 const srcOf = s => { const i = SRC.findIndex(x => x[1] && x[1].test(s || '')); return i < 0 ? 0 : i; };
 const count = (L, f) => { const o = {}; L.forEach(x => { const k = f(x); o[k] = (o[k] || 0) + 1; }); return o; };
@@ -19,7 +19,7 @@ const act = (href, t, main) => `<a class="cbt${main ? ' y' : ''}" href="${esc(hr
 /* who the report is about: everyone, one class or one student */
 const scope = (D, S) => D.people.map((p, i) => [p, i]).filter(([p, i]) => (S.who === '' || +S.who === i) && (S.cls === '' || p.cls.includes(+S.cls)));
 const bar0 = (D, S, extra) => { const many = D.people.length > 1; const L = D.people.map((p, i) => [i, p.n, p]).filter(x => S.cls === '' || x[2].cls.includes(+S.cls)); return `<div class="cfl">${many && D.classes.length > 1 ? pick('cls', [['', 'Tất cả lớp'], ...D.classes.map((c, i) => [i, c.n])], S.cls, 'Lớp') : ''}${many ? pick('who', [['', `Tất cả ${L.length} em`], ...L], S.who, 'Học sinh') : ''}${extra || ''}</div>`; };
-const frame = (D, S, top, main, side) => `${D.people.length > 1 || top ? bar0(D, S, top) : ''}<div class="cmain">${main}</div><aside class="cside" aria-live="polite">${side}</aside>`;
+const frame = (D, S, top, main, side) => `${D.people.length > 1 || top ? bar0(D, S, top) : ''}<div class="cmain">${main}</div><div class="cbk" data-k="up"></div><aside class="cside" aria-live="polite"><button type="button" class="cup" data-k="up" data-v="">Đóng</button>${side}</aside>`;
 const who = (D, S) => S.who !== '' ? D.people[+S.who].n : S.cls !== '' ? D.classes[+S.cls].n : D.people.length > 1 ? 'tất cả học sinh' : '';
 /* where a teacher sets work from: the chosen class, or the only one */
 const assign = (D, S, sk) => { if (D.me || !D.classes.length) return ''; const c = S.cls !== '' ? D.classes[+S.cls] : S.who !== '' ? D.classes[D.people[+S.who].cls[0]] : D.classes.length === 1 ? D.classes[0] : null; return c && c.id ? act(`/andsat/teacher/classes/${c.id}?kn=${sk}#giao-bai`, 'Giao bài kỹ năng này', 1) : ''; };
@@ -54,9 +54,9 @@ function skill(D, S) {
   const cur = S.sk || (weakest(D, S) || [Object.keys(D.names)[0]])[0], dp = (p, d) => avg(d.L.map(s => p.sk[s] && p.sk[s][1]).filter(x => typeof x === 'number'));
   /* two domains side by side; each pair gets height by its longer list, so all skills fit one screen */
   const rows = sec => { const L = doms.filter(d => d.sec === sec).map(d => d.L.length), o = []; for (let i = 0; i < L.length; i += 2) o.push(`minmax(0,${Math.max(L[i], L[i + 1] || 0) + .8}fr)`); return o.join(' '); };
-  const map = sec => `<div class="csk" style="--r:${rows(sec)}">${doms.filter(d => d.sec === sec).map(d => `<div><h4>${esc(d.n)}</h4><div>${d.L.map(s => { const x = skillStat(D, S, s); return `<button type="button" data-k="sk" data-v="${s}" aria-pressed="${s === cur}" class="t${tone(x.p)}" data-tip="${esc(`${x.p === null ? 'Chưa đủ câu' : x.p + '%'}|${D.names[s][3]}, ${x.n} câu gần đây`)}"><span>${esc(D.names[s][2])}</span><b>${x.p === null ? '' : x.p + '%'}</b></button>`; }).join('')}</div></div>`).join('')}</div>`;
-  const main = many && S.by === 'p' ? panel('Mỗi em mạnh yếu ở đâu', grid('pd', scope(D, S).map(([p, i]) => ({ v: i, name: p.n, p })), doms.map((d, i) => ({ v: i, name: d.n, d })), (r, c) => { const p = dp(r.p, c.d); return { n: p === null ? '' : p + '%', q: 't' + tone(p), tip: `${p === null ? 'Chưa đủ câu' : p + '%'}|${r.name}, ${c.name}` }; }, 'Học sinh', 'who'), { cls: 'full' })
-    : panel('Reading and Writing', map('R')) + panel('Math', map('M'), { right: TONES });
+  const map = sec => `<div class="csk" style="--r:${rows(sec)}">${doms.filter(d => d.sec === sec).map(d => `<div><h4>${esc(d.n)}</h4><div>${d.L.map(s => { const x = skillStat(D, S, s); return `<button type="button" data-k="sk" data-v="${s}" aria-pressed="${s === cur}" class="to-${tone(x.p)}" data-tip="${esc(`${x.p === null ? 'Chưa đủ câu' : x.p + '%'}|${D.names[s][3]}, ${x.n} câu gần đây`)}"><span>${esc(D.names[s][2])}</span><b>${x.p === null ? '' : x.p + '%'}</b></button>`; }).join('')}</div></div>`).join('')}</div>`;
+  const main = many && S.by === 'p' ? panel('Mỗi em mạnh yếu ở đâu', grid('pd', scope(D, S).map(([p, i]) => ({ v: i, name: p.n, p })), doms.map((d, i) => ({ v: i, name: d.n, d })), (r, c) => { const p = dp(r.p, c.d); return { n: p === null ? '' : p + '%', q: 'to-' + tone(p), tip: `${p === null ? 'Chưa đủ câu' : p + '%'}|${r.name}, ${c.name}` }; }, 'Học sinh', 'who'), { cls: 'full' })
+    : panel('Reading and Writing', map('R'), { right: TONES, cls: 'lgp' }) + panel('Math', map('M'), { right: TONES });
   const x = skillStat(D, S, cur), N = D.names[cur], slow = N[0] === 'M' ? 95 : 71, E = hit(mistakesIn(D, S), { ...blank(), s: cur, st: 'open' }), cz = ranked(count(E.filter(e => e.c >= 0), e => e.c)), low = many ? x.each.filter(e => e[1][1] !== null).sort((a, b) => a[1][1] - b[1][1]).slice(0, 6) : [];
   const side = `<p class="mu">${N[0] === 'M' ? 'Math' : 'Reading and Writing'}, ${esc(N[1])}</p><h3>${esc(N[2])}</h3><p class="mu">${esc(N[3])}</p><p class="cbig">${x.p === null ? '–' : x.p + '%'}<span>${x.p === null ? 'Cần ít nhất 4 câu để tính' : x.lv ? LV[x.lv] : 'trung bình có tính độ khó'}</span></p>${x.n ? meter('Thời gian một câu', x.t, slow * 2, `${x.t} giây`, x.t > slow * 1.25 ? BAD : BLUE) + `<p class="mu">Nhịp thi thật khoảng ${slow} giây. Tính từ ${x.n} câu gần nhất.</p>` : ''}${E.length ? `<h4>${E.length} câu đang phải sửa</h4>${cz.length ? bars('lc', cz.map(([c, n]) => ({ v: c, name: D.causes[c], n })), '') : '<p class="mu">Chưa ghi nguyên nhân câu nào.</p>'}` : ''}${low.length > 1 ? `<h4>Cần kèm trước</h4>${bars('who', low.map(([i, v]) => ({ v: i, name: D.people[i].n, n: v[1], show: v[1] + '%' })), S.who, { max: 100 })}` : ''}<div class="cac">${D.me ? act(`${D.base}#de-${cur.toLowerCase()}-mix-10-${+D.today.replace(/-/g, '') % 9973 + x.n}`, 'Luyện 10 câu', 1) : assign(D, S, cur)}${act(`${D.base}#bai-${cur.toLowerCase()}`, 'Mở bài học')}${E.length ? `<button type="button" class="cbt" data-k="go" data-v="err s ${cur}">Xem câu sai</button>` : ''}</div>`;
   return frame(D, S, many ? seg('by', [['', 'Trung bình'], ['p', 'Từng em']], S.by, 'Cách xem') + (S.by === 'p' ? TONES : '') : '', main, side);
@@ -102,11 +102,17 @@ function money(D, S) {
 
 const VIEW = { err, skill, score, study, money };
 const blank = () => ({ who: '', cls: '', st: 'open', s: '', c: '', d: '', src: '', wk: '', p: '', sk: '', by: '', part: 't', test: '', bd: '', day: '', mon: '' });
-const html = (v, D, S) => `<div class="cv" data-view="${v}">${VIEW[v](D, { ...blank(), ...S })}</div>`;
+const html = (v, D, S) => `<div class="bdv${S && S.up ? ' up' : ''}" data-view="${v}">${VIEW[v](D, { ...blank(), ...S })}</div>`;
 /* what a tap does. fx: {redo(ids), go(view, key, value)} */
+const SHEET = [...DIMS.filter(k => k !== 'st'), 'sk', 'test', 'bd', 'day', 'pday', 'mon'], narrow = () => root.innerWidth < 1024;
 function act1(D, S, k, v, fx) {
+  /* on a phone the report slides up over the charts; on a computer it is always beside them */
+  if (k === 'up') { S.up = ''; return; }
+  const r = act2(D, S, k, v, fx); S.up = r !== false && narrow() && SHEET.includes(k) && (S[k] !== '' || k === 'pday') ? 1 : ''; return r;
+}
+function act2(D, S, k, v, fx) {
   if (k === 'redo') { fx.redo(hit(mistakesIn(D, S), S).filter(x => x.st < 2).sort((a, b) => b.st - a.st || (a.u < b.u ? -1 : 1)).slice(0, 20).map(x => x.i)); return false; }
-  if (k === 'go') { const [w, key, val] = v.split(' '); fx.go(w, { [key]: val, who: S.who, cls: S.cls }); return false; }
+  if (k === 'go') { const [w, key, val] = v.split(' '); fx.go(w, { ...(w === 'err' ? { s: '', c: '', d: '', src: '', wk: '', p: '', st: 'open' } : {}), [key]: val, who: S.who, cls: S.cls }); return false; }
   if (k === 'all') { DIMS.forEach(d => { if (d !== 'st') S[d] = ''; }); return; }
   if (k === 'lc' || k === 'wk1') return false;
   if (k === 'pday') { S.day = v.split(' ')[1]; return; } if (k === 'pd') { S.who = v.split(' ')[0]; return; }

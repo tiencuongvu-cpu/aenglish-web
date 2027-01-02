@@ -21,7 +21,7 @@ function get(id) {
 const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } h ^= h >>> 15; h = Math.imul(h, 2246822507); h ^= h >>> 13; return h >>> 0; };
 /* The bank grows, but a code or a test must keep its questions. BANK[v] = how many math templates release v has;
    a Reading & Writing question added after release 1 carries its release in `v`. Written by scripts/andsat/freeze.js. */
-const BANK = [0, 281, 281, 281, 378, 378], NOW = BANK.length - 1; const TIX = {}; MG.templates.forEach((t, i) => { TIX[t.id] = i; });
+const BANK = [0, 281, 281, 281, 378, 378, 378], NOW = BANK.length - 1; const TIX = {}; MG.templates.forEach((t, i) => { TIX[t.id] = i; });
 const TB = {}; MG.templates.forEach(t => { (TB[t.skill] = TB[t.skill] || []).push(t); });
 const ORDER = 'EMHX';
 /* one math question id for a skill; tries to give a student-produced response when asked */
@@ -138,7 +138,8 @@ function score(mods, hard) {
 function result(S) {
   const R = { id: S.id, kind: S.kind, key: S.key, name: S.name, date: Date.now(), mods: S.mods.map(m => ({ sec: m.sec, title: m.title, qs: m.qs, ans: m.ans, time: m.time, n: count(m) })), rR: S.rR, rM: S.rM };
   const r = S.mods.filter(m => m.sec === 'R'), m = S.mods.filter(m => m.sec === 'M');
-  if (['full', 'rw'].includes(S.kind)) R.rw = score(r, S.rR === 'H'); if (['full', 'math'].includes(S.kind)) R.math = score(m, S.rM === 'H'); if (R.rw && R.math) R.total = R.rw + R.math; return R;
+  if (['full', 'rw'].includes(S.kind)) R.rw = score(r, S.rR === 'H'); if (['full', 'math'].includes(S.kind)) R.math = score(m, S.rM === 'H'); if (R.rw && R.math) R.total = R.rw + R.math; 
+  const sk = R.sk = {}; S.mods.forEach(m => m.qs.forEach(id => { const q = get(id); if (!q) return; const o = sk[q.skill] = sk[q.skill] || [0, 0]; o[1]++; if (right(q, m.ans[id])) o[0]++; })); if (S.was) R.free = 1; return R;
 }
 /* practice sets */
 const poolRW = (sk, D, v) => RW.filter(q => !q.lock && !isMock(q) && (q.v || 1) <= v && sk.includes(q.skill) && D.includes(q.d));

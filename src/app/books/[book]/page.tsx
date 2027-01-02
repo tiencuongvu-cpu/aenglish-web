@@ -5,7 +5,7 @@ import { courseGate, membersGate } from "@/components/MembersOnly";
 import { WritingShell } from "@/components/writing/parts";
 import { Intro } from "@/components/academic-book/AcademicBook";
 import { bookOf, chapterHref } from "@/lib/academic-books/web";
-import { CoreContents, RefContents, VolContents } from "@/components/book-web/Readers";
+import { CoreContents, RefContents, TocSubs, VolContents } from "@/components/book-web/Readers";
 import { REF_INFO, refOf } from "@/lib/book/reference";
 import { BOOK_INFO } from "@/lib/book/files";
 import { bookName, coreLevelOf, isVolBook } from "@/lib/book/web";
@@ -95,9 +95,7 @@ export default async function BookContents({ params }: { params: Promise<{ book:
                         {c.title}
                       </span>
                     </Link>
-                    <p className="bk-toc-sub" style={{ margin: "0 0 1mm 14mm" }}>
-                      {c.units.map((u) => `${u.code} ${u.title}`).join(" · ")}
-                    </p>
+                    <TocSubs items={c.units.map((u) => ({ href: `${chapterHref(o.book, c.no)}${c.body ? `#${u.code.toLowerCase()}` : ""}`, label: `${u.code} ${u.title}` }))} />
                   </div>
                 ))}
               </div>

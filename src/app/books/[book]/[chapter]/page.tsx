@@ -5,7 +5,8 @@ import { courseGate, membersGate } from "@/components/MembersOnly";
 import { WritingShell } from "@/components/writing/parts";
 import { Chapter } from "@/components/academic-book/AcademicBook";
 import { bookOf, chapterHref, chapterNav, chaptersOf } from "@/lib/academic-books/web";
-import { CoreAnswers, CoreItemPage, RefPage, VolAppendices, VolChapter } from "@/components/book-web/Readers";
+import { langToc } from "@/lib/book/toc";
+import { BookFrame, CoreAnswers, CoreItemPage, RefPage, VolAppendices, VolChapter } from "@/components/book-web/Readers";
 import { REF_INFO, REF_LEVELS, refOf } from "@/lib/book/reference";
 import { BOOK_INFO } from "@/lib/book/files";
 import { bookName, coreItemCode, coreItems, coreItemTitle, coreLevelOf, isVolBook, volChapters } from "@/lib/book/web";
@@ -96,11 +97,7 @@ export default async function BookChapter({ params }: P) {
   );
   return (
     <WritingShell>
-      <main className="bkw py-8 sm:py-10">
-        <div className="container-x mb-6 max-w-4xl">
-          <IeltsTabs active="books" />
-        </div>
-        <div className="bk px-3">
+      <BookFrame tabs={<IeltsTabs active="books" />} toc={langToc(o, ref.c.no)}>
           <p className="lb-web-crumbs">
             <Link href="/books">Books</Link> › <Link href={`/books/${o.book}`}>{o.title}</Link> › Part {ref.p.letter} · {ref.p.title}
           </p>
@@ -118,8 +115,7 @@ export default async function BookChapter({ params }: P) {
             </section>
           )}
           {nav}
-        </div>
-      </main>
+      </BookFrame>
     </WritingShell>
   );
 }

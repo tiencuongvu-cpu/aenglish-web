@@ -240,3 +240,22 @@
 .cb-passage p:last-child { margin-bottom: 0 !important; }
 .cb-u { text-decoration: underline; text-decoration-thickness: 0.35mm; text-underline-offset: 0.6mm; }
 .cb-key-ex ol.cb-why li { display: block; margin: 0 0 1.2mm; }
+
+/* Contents page (PrintContents): a link per line; long lists in two columns. */
+.cb-toc a { display: block; padding: 1.25mm 0; font-size: 9.5pt; font-weight: 600; color: var(--ink); text-decoration: none; break-inside: avoid; }
+.cb-toc a::after { content: leader(" . ") target-counter(attr(href url), page); font-weight: 700; color: var(--brand); }
+.cb-toc b { display: inline-block; min-width: 15mm; color: var(--brand); font-size: 8pt; }
+.cb-toc .cb-toc-sub { padding: 0.4mm 0 0.4mm 5mm; font-size: 8pt; font-weight: 500; color: var(--ink2); }
+.cb-toc a:not(.cb-toc-sub):has(+ .cb-toc-sub) { break-after: avoid; }
+.cb-toc-long { columns: 2; column-gap: 9mm; }
+.cb-toc-long a { font-size: 8.6pt; }
+.cb-toc-long b { min-width: 14.5mm; }
+.cb-maptable a { color: inherit; text-decoration: none; }
+
+/* PDF bookmarks (the contents panel of a PDF reader and of the app's file viewer): unit, then every part of it. */
+.bk-root h1, .bk-root h2, .bk-root h3, .bk-root h4 { bookmark-level: none; }
+.bk-root .bk-front-h, .bk-root .bk-ch-title-plain { bookmark-level: 1; }
+.bk-root .bk-unit-title[data-toc] { bookmark-level: 1; bookmark-label: attr(data-toc); }
+.bk-root .bk-h3[data-toc], .bk-root .cb-script-head[data-toc], .bk-root .wb-day-head, .bk-root .tg-class-h, .bk-root .af-h[data-toc] { bookmark-level: 2; bookmark-label: attr(data-toc); }
+.bk-root .bk-unit .bk-sec[data-toc] { bookmark-level: 2; bookmark-label: attr(data-toc); }
+.bk-root .tn section[data-toc] { bookmark-level: 1; bookmark-label: attr(data-toc); }

@@ -116,7 +116,7 @@ export default async function SchedulePage({ params }: { params: Promise<{ id: s
           head={
             <header>
               <h1 className="h1"><Link href="/teacher" className="mr-2 text-mute hover:text-ink" aria-label="Back to my classes">←</Link>{cls.name}: timetable</h1>
-              <p className="max-w-4xl text-sm text-mute">
+              <p className="text-sm text-mute">
                 {coming.length ? <>{over.length} of {lessons.length} lessons finished. Students see the same calendar, and both dashboards remind you of the next lesson.</> : "Set the first day once and the whole course is on the calendar, for you and your students. A class without a timetable works as before."}
                 {course && <> <Link href={`/welcome/${id}`} className="font-bold text-brand-700 underline">See the start page your students get</Link></>}
               </p>

@@ -104,14 +104,14 @@ Mẹo: ba điểm cho đúng một parabol, nên `y1 ~ a x1^2 + b x1 + c` tìm �
 **Đáp án: 13.** Bẫy: 14, do tính cả đầu mút.
 :::
 @drill Trả lời nhanh
-- Rút gọn $\sqrt{48}$ => $4\sqrt{3}$
+- Rút gọn $\sqrt{48}$ => $4\sqrt{3}$ || $48 = 16 \cdot 3$.
 - $f(x) = 2x + 1$, $g(x) = x^2$. $f(g(3))$? => 19 || $g(3) = 9$, rồi $2 \cdot 9 + 1$.
-- Đồ thị $y = f(x + 2)$ so với $y = f(x)$? => Sang trái 2
-- 8% một năm, ghép theo quý. Mỗi quý nhân với? => $1.02$
-- Box plot có $Q_1 = 14$, $Q_3 = 25$. Interquartile range? => 11
-- $\sin\frac{\pi}{6}$? => $\frac{1}{2}$
+- Đồ thị $y = f(x + 2)$ so với $y = f(x)$? => Sang trái 2 || Trong ngoặc thì ngược dấu.
+- 8% một năm, ghép theo quý. Mỗi quý nhân với? => $1.02$ || $1 + \frac{0{,}08}{4}$.
+- Box plot có $Q_1 = 14$, $Q_3 = 25$. Interquartile range? => 11 || $25 - 14$.
+- $\sin\frac{\pi}{6}$? => $\frac{1}{2}$ || Góc 30°: cạnh đối bằng nửa cạnh huyền.
 - Hai cạnh 4 và 9. Cạnh thứ ba bằng 5 được không? => Không || Phải lớn hơn 5.
-- Rút $h$ từ $V = \pi r^2 h$ => $h = \frac{V}{\pi r^2}$
+- Rút $h$ từ $V = \pi r^2 h$ => $h = \frac{V}{\pi r^2}$ || Chia cả hai vế cho $\pi r^2$.
 :::sum Nhớ sau chương này
 - Hàm hợp: từ trong ra ngoài.
 - Trong ngoặc là ngang và **ngược dấu**; ngoài ngoặc là dọc và đúng dấu.

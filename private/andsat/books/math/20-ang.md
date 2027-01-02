@@ -58,10 +58,10 @@ Hai hình hay gặp:
 :::
 %end
 @drill Tìm góc
-- Tam giác cân có góc ở đỉnh 40°. Góc đáy? => 70°
-- Góc ngoài 120°, một góc trong không kề 50°. Góc trong không kề kia? => 70°
-- Hai góc trong cùng phía: $x$ và $3x$. $x$ bằng? => 45°
-- Hai tam giác đồng dạng tỉ số cạnh 2 to 3. Góc tỉ lệ? => Bằng nhau, tỉ lệ 1 to 1
+- Tam giác cân có góc ở đỉnh 40°. Góc đáy? => 70° || $(180 - 40) \div 2$.
+- Góc ngoài 120°, một góc trong không kề 50°. Góc trong không kề kia? => 70° || Góc ngoài bằng tổng hai góc trong không kề: $120 - 50$.
+- Hai góc trong cùng phía: $x$ và $3x$. $x$ bằng? => 45° || Trong cùng phía thì bù nhau: $4x = 180$.
+- Hai tam giác đồng dạng tỉ số cạnh 2 to 3. Góc tỉ lệ? => Bằng nhau, tỉ lệ 1 to 1 || Đồng dạng thì cạnh theo tỉ lệ, góc giữ nguyên.
 @ex r.ma.33
 @ex r.ma.34
 %deep

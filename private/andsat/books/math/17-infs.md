@@ -39,9 +39,9 @@ estimate ± margin of error. Ước lượng 21%, biên 5%: khoảng **plausible
 :::
 %end
 @drill Đúng hay sai?
-- Mẫu ngẫu nhiên 500 cư dân thành phố X cho phép kết luận về mọi thành phố. => Sai
-- Mẫu 1.000 người cho biên nhỏ hơn mẫu 250 người, cùng cách chọn. => Đúng
-- Mean 7,2 giờ, biên 0,3: mean của tổng thể có thể là 7,4. => Đúng
+- Mẫu ngẫu nhiên 500 cư dân thành phố X cho phép kết luận về mọi thành phố. => Sai || Mẫu lấy từ thành phố X nên chỉ nói được về X.
+- Mẫu 1.000 người cho biên nhỏ hơn mẫu 250 người, cùng cách chọn. => Đúng || Cùng cách chọn ngẫu nhiên thì mẫu lớn hơn cho biên nhỏ hơn.
+- Mean 7,2 giờ, biên 0,3: mean của tổng thể có thể là 7,4. => Đúng || Khoảng hợp lý là 6,9 đến 7,5, có chứa 7,4.
 - Mean 7,2 giờ, biên 0,3: không ai ngủ dưới 6,9 giờ. => Sai || Khoảng này nói về mean, không về từng người.
 @ex r.ma.27
 @ex r.ma.28

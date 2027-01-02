@@ -34,9 +34,9 @@ Hỏi người vừa ra khỏi phòng gym về thói quen tập thể dục củ
 :::
 %end
 @drill Kết luận tới đâu?
-- 200 người chọn ngẫu nhiên từ thành phố, hỏi về giấc ngủ và cà phê. => Liên hệ, áp dụng cho cả thành phố
-- 80 tình nguyện viên, bốc thăm ai uống cà phê. => Nguyên nhân, cho người giống các tình nguyện viên
-- 1.000 người trả lời trên một trang web. => Liên hệ, chỉ trong những người đã trả lời
+- 200 người chọn ngẫu nhiên từ thành phố, hỏi về giấc ngủ và cà phê. => Liên hệ, áp dụng cho cả thành phố || Có chọn mẫu ngẫu nhiên, nhưng không ai được chia nhóm.
+- 80 tình nguyện viên, bốc thăm ai uống cà phê. => Nguyên nhân, cho người giống các tình nguyện viên || Có chia nhóm ngẫu nhiên, nhưng người tham gia là tự nguyện.
+- 1.000 người trả lời trên một trang web. => Liên hệ, chỉ trong những người đã trả lời || Người trả lời tự chọn mình; không có chữ random nào.
 @ex r.ma.29
 @ex r.ma.30
 %deep

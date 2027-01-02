@@ -42,10 +42,10 @@ Khi từng mục đã chứa dấu phẩy, ranh giới giữa các mục nâng l
 @drill Xóa dấu thừa hoặc giữ nguyên
 - The committee's final report on the condition of the harbor, was never published. => Bỏ dấu phẩy || Tách chủ ngữ và động từ.
 - The report, never published, sat in a drawer. => Giữ nguyên || Phần chen đủ hai dấu.
-- Researchers believe, that the birds follow rivers. => Bỏ dấu phẩy
-- He collected stamps, coins, and, old keys. => Bỏ dấu phẩy sau and
+- Researchers believe, that the birds follow rivers. => Bỏ dấu phẩy || Không đặt phẩy giữa động từ và mệnh đề *that* đi sau nó.
+- He collected stamps, coins, and, old keys. => Bỏ dấu phẩy sau and || Dấu phẩy đứng **trước** *and*, không đứng sau.
 - What the divers found, astonished the museum. => Bỏ dấu phẩy || What the divers found là chủ ngữ.
-- The guests included Ana Ruiz, a poet; Leo Park, a chemist; and two pilots. => Giữ nguyên
+- The guests included Ana Ruiz, a poet; Leo Park, a chemist; and two pilots. => Giữ nguyên || Trong mỗi mục đã có dấu phẩy, nên giữa các mục dùng chấm phẩy.
 ## Câu mẫu
 @ex r.g07.2
 %deep

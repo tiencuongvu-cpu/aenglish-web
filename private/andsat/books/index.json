@@ -147,7 +147,7 @@
   "d": "Một nghìn từ học thuật chia 40 bài theo chủ đề. Mỗi từ có phiên âm, họ từ, đồng nghĩa, trái nghĩa, collocation và hai câu ví dụ. Có 40 gốc từ và các nhóm từ dễ nhầm.",
   "q": 106,
   "pdf": "adsat-tv.pdf",
-  "mb": 12.6,
+  "mb": 12.7,
   "ch": [
    {
     "n": "01",
@@ -506,11 +506,11 @@
   "t": "Reading & Writing",
   "s": "11 dạng câu hỏi, cách nghĩ và bài luyện",
   "g": "¶",
-  "who": "Sách chính của khóa Basic 1400.",
+  "who": "Sách chính của khóa Basic 1450.",
   "d": "Mỗi dạng câu một chương: dấu hiệu nhận ra, cách nghĩ từng bước, câu mẫu mổ xẻ kỹ, rồi bài luyện từ dễ tới khó.",
-  "q": 145,
+  "q": 164,
   "pdf": "adsat-rw.pdf",
-  "mb": 3.8,
+  "mb": 4.5,
   "ch": [
    {
     "n": "01",
@@ -630,6 +630,20 @@
     "t": "Từ điển đáp án sai",
     "p": "Phần 6: Sổ tay",
     "d": "Mười kiểu đáp án sai lặp lại trong mọi dạng, cách nhận ra và cách gọi tên"
+   },
+   {
+    "n": "18",
+    "f": "18-van-chuong.md",
+    "t": "Văn chương: truyện, thơ và kịch",
+    "p": "Phần 7: Đào sâu",
+    "d": "Đọc câu cổ, câu đảo, giọng mỉa mai; hai bài thơ, một cảnh kịch, hai đoạn truyện mổ từng dòng"
+   },
+   {
+    "n": "19",
+    "f": "19-bieu-do.md",
+    "t": "Đọc biểu đồ cột và biểu đồ đường",
+    "p": "Phần 7: Đào sâu",
+    "d": "Từ hình sang câu: trục, đơn vị, khoảng cách giữa hai đường, và chín câu luyện có biểu đồ"
    }
   ]
  },
@@ -638,7 +652,7 @@
   "t": "Math",
   "s": "19 kỹ năng, từ công thức tới bài khó",
   "g": "x²",
-  "who": "Sách chính của khóa Basic 1400.",
+  "who": "Sách chính của khóa Basic 1450.",
   "d": "Đủ 19 kỹ năng Toán của đề, kèm từ vựng Toán tiếng Anh và cách dùng máy tính đồ thị.",
   "q": 250,
   "pdf": "adsat-math.pdf",
@@ -842,7 +856,7 @@
    {
     "n": "01",
     "f": "01-khoang-cach.md",
-    "t": "From 1400 to 1600",
+    "t": "From 1450 to 1600",
     "p": "Part 1: Tư duy của điểm tuyệt đối",
     "d": "Những điểm cuối không nằm ở kiến thức mới mà ở độ chính xác khi suy nghĩ"
    },
@@ -1311,7 +1325,7 @@
  {
   "id": "gv",
   "t": "Sách giáo viên",
-  "s": "Giáo án khóa Basic 1400 và khóa 1600",
+  "s": "Giáo án khóa Basic 1450 và khóa 1600",
   "g": "GV",
   "who": "Cho thầy cô dạy trực tuyến hoặc tại lớp.",
   "d": "Giáo án từng buổi: mục tiêu, thời lượng, câu hỏi gợi mở có đáp án, lời dẫn, lỗi học sinh sẽ mắc, cách chia trình độ và bài về nhà.",
@@ -1343,85 +1357,85 @@
    {
     "n": "04",
     "f": "04-k1400-tuan-1.md",
-    "t": "Basic 1400, tuần 1: Khởi động",
-    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
+    "t": "Basic 1450, tuần 1: Khởi động",
+    "p": "Phần 2: Khóa Basic 1450, 12 tuần",
     "d": "Words in Context, ranh giới câu, phương trình và hàm bậc nhất"
    },
    {
     "n": "05",
     "f": "05-k1400-tuan-2.md",
-    "t": "Basic 1400, tuần 2: Câu và đường thẳng",
-    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
+    "t": "Basic 1450, tuần 2: Câu và đường thẳng",
+    "p": "Phần 2: Khóa Basic 1450, 12 tuần",
     "d": "Chấm phẩy, hai chấm, ý chính; hệ số góc trong đời thực"
    },
    {
     "n": "06",
     "f": "06-k1400-tuan-3.md",
-    "t": "Basic 1400, tuần 3: Từ nối và hệ phương trình",
-    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
+    "t": "Basic 1450, tuần 3: Từ nối và hệ phương trình",
+    "p": "Phần 2: Khóa Basic 1450, 12 tuần",
     "d": "Transitions, Words in Context mức khó, hệ và bất phương trình"
    },
    {
     "n": "07",
     "f": "07-k1400-tuan-4.md",
-    "t": "Basic 1400, tuần 4: Hòa hợp và biểu thức",
-    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
+    "t": "Basic 1450, tuần 4: Hòa hợp và biểu thức",
+    "p": "Phần 2: Khóa Basic 1450, 12 tuần",
     "d": "Chủ ngữ thật, mục đích đoạn văn, phân tích nhân tử, phần trăm"
    },
    {
     "n": "08",
     "f": "08-k1400-tuan-5.md",
-    "t": "Basic 1400, tuần 5: Tổng hợp ghi chú và tỉ lệ",
-    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
+    "t": "Basic 1450, tuần 5: Tổng hợp ghi chú và tỉ lệ",
+    "p": "Phần 2: Khóa Basic 1450, 12 tuần",
     "d": "Rhetorical Synthesis, đại từ và bổ ngữ, đổi đơn vị"
    },
    {
     "n": "09",
     "f": "09-k1400-tuan-6.md",
-    "t": "Basic 1400, tuần 6: Bằng chứng và phương trình bậc hai",
-    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
+    "t": "Basic 1450, tuần 6: Bằng chứng và phương trình bậc hai",
+    "p": "Phần 2: Khóa Basic 1450, 12 tuần",
     "d": "Command of Evidence, delta, mean và median"
    },
    {
     "n": "10",
     "f": "10-k1400-tuan-7.md",
-    "t": "Basic 1400, tuần 7: Suy luận và hàm số",
-    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
+    "t": "Basic 1450, tuần 7: Suy luận và hàm số",
+    "p": "Phần 2: Khóa Basic 1450, 12 tuần",
     "d": "Inferences, chi tiết trong truyện, parabol và hàm mũ"
    },
    {
     "n": "11",
     "f": "11-k1400-tuan-8.md",
-    "t": "Basic 1400, tuần 8: Hai đoạn văn và hình học",
-    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
+    "t": "Basic 1450, tuần 8: Hai đoạn văn và hình học",
+    "p": "Phần 2: Khóa Basic 1450, 12 tuần",
     "d": "Cross-Text Connections, diện tích, thể tích, đồng dạng"
    },
    {
     "n": "12",
     "f": "12-k1400-tuan-9.md",
-    "t": "Basic 1400, tuần 9: Tam giác, đường tròn",
-    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
+    "t": "Basic 1450, tuần 9: Tam giác, đường tròn",
+    "p": "Phần 2: Khóa Basic 1450, 12 tuần",
     "d": "Ôn Words in Context và Transitions, lượng giác, đường tròn"
    },
    {
     "n": "13",
     "f": "13-k1400-tuan-10.md",
-    "t": "Basic 1400, tuần 10: Xác suất, thống kê",
-    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
+    "t": "Basic 1450, tuần 10: Xác suất, thống kê",
+    "p": "Phần 2: Khóa Basic 1450, 12 tuần",
     "d": "Bằng chứng và suy luận mức khó, xác suất, biên sai số, kết luận nghiên cứu"
    },
    {
     "n": "14",
     "f": "14-k1400-tuan-11.md",
-    "t": "Basic 1400, tuần 11: Trộn đề, tăng tốc",
-    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
+    "t": "Basic 1450, tuần 11: Trộn đề, tăng tốc",
+    "p": "Phần 2: Khóa Basic 1450, 12 tuần",
     "d": "Ngữ pháp và Synthesis không sai câu nào, Toán trộn dạng"
    },
    {
     "n": "15",
     "f": "15-k1400-tuan-12.md",
-    "t": "Basic 1400, tuần 12: Tổng duyệt",
-    "p": "Phần 2: Khóa Basic 1400, 12 tuần",
+    "t": "Basic 1450, tuần 12: Tổng duyệt",
+    "p": "Phần 2: Khóa Basic 1450, 12 tuần",
     "d": "Giữ phong độ, ôn sổ lỗi, chuẩn bị ngày thi"
    },
    {

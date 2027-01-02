@@ -60,10 +60,10 @@ Hỏi lần lượt ba câu, dừng ngay khi có câu trả lời:
 %end
 @drill Che chỗ trống, đặt từ của bạn vào trước
 - Though the instructions looked ______, even a child could follow them. => phức tạp || though: ngược với "trẻ con cũng làm được".
-- The two accounts are ______: each supplies details that the other leaves out. => bổ sung cho nhau (complementary)
+- The two accounts are ______: each supplies details that the other leaves out. => bổ sung cho nhau (complementary) || Clue sau dấu hai chấm: bên này có thứ bên kia thiếu.
 - Far from being ______, the desert supports hundreds of species. => không có sự sống (barren) || far from đảo nghĩa.
 - The mayor's apology did little to ______ the crowd, which grew louder. => làm dịu (placate) || did little to: không làm được.
-- Her early work is ______: only two paintings survive. => còn rất ít (scarce)
+- Her early work is ______: only two paintings survive. => còn rất ít (scarce) || Clue: *only two ... survive*. Chú ý: *scarce* nói về số lượng, không nói về chất lượng.
 ## Câu mẫu
 @ex r.p1.3
 @ex r.p1.6

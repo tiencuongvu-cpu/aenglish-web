@@ -53,9 +53,9 @@ P(không A) $= 1 -$ P(A). Có $\frac{7}{20}$ là green thì $\frac{13}{20}$ là 
 :::
 %end
 @drill Dùng bảng ở trên
-- Chọn một học sinh lớp 11. Xác suất đi xe đạp? => $\frac{18}{48} = \frac{3}{8}$
-- Chọn một người đi xe đạp. Xác suất học lớp 11? => $\frac{18}{30} = \frac{3}{5}$
-- Chọn một học sinh. Xác suất vừa lớp 12 vừa đi xe đạp? => $\frac{12}{80} = \frac{3}{20}$
+- Chọn một học sinh lớp 11. Xác suất đi xe đạp? => $\frac{18}{48} = \frac{3}{8}$ || Mẫu số là 48 học sinh lớp 11.
+- Chọn một người đi xe đạp. Xác suất học lớp 11? => $\frac{18}{30} = \frac{3}{5}$ || Mẫu số là 30 người đi xe đạp. Cùng tử 18 với câu trên, khác mẫu.
+- Chọn một học sinh. Xác suất vừa lớp 12 vừa đi xe đạp? => $\frac{12}{80} = \frac{3}{20}$ || *A student* là chọn từ cả 80 người.
 - Chọn một học sinh. Xác suất lớp 12 **hoặc** đi xe đạp? => $\frac{50}{80} = \frac{5}{8}$ || $32 + 30 - 12$: người lớp 12 đi xe đạp bị đếm hai lần.
 @ex r.ma.25
 @ex r.ma.26

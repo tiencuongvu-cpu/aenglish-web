@@ -50,12 +50,12 @@ Câu mở bằng cụm nơi chốn hoặc there: chủ ngữ đứng sau. Xem l�
 @drill Chọn dạng đúng
 - The sound of the bells (carry / carries) across the valley. => carries || The sound.
 - Neither the players nor the coach (was / were) told. => was || Theo the coach.
-- A number of visitors (has / have) asked about the clock. => have
-- Everyone in the three villages (know / knows) the song. => knows
-- The poet, as well as her editors, (was / were) surprised. => was
+- A number of visitors (has / have) asked about the clock. => have || *A number of* nghĩa là nhiều: số nhiều. *The number of* mới là số ít.
+- Everyone in the three villages (know / knows) the song. => knows || *Everyone* luôn số ít; *villages* nằm trong cụm giới từ.
+- The poet, as well as her editors, (was / were) surprised. => was || *As well as ...* là phần chen, không cộng vào chủ ngữ.
 - There (is / are) in the attic two trunks full of letters. => are || Two trunks.
-- Half of the bread (was / were) gone. => was
-- What the letters reveal (is / are) her doubts. => is
+- Half of the bread (was / were) gone. => was || *Half of* theo danh từ sau nó; *bread* không đếm được.
+- What the letters reveal (is / are) her doubts. => is || Chủ ngữ là cả mệnh đề *What ...*: số ít.
 ## Câu mẫu
 @ex r.g09.5
 %deep

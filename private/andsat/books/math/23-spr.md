@@ -6,7 +6,7 @@ Khoảng một phần tư số câu Math không có đáp án để chọn. Sai 
 ## Quy tắc nhập
 | Kết quả | Nhập | Không nhập |
 | $\frac{7}{2}$ | 7/2 hoặc 3.5 | 3 1/2 (máy đọc thành 31/2) |
-| $\frac{2}{3}$ | 2/3 hoặc .6666 hoặc .6667 | 0.66, .67 (chưa đủ chữ số) |
+| $\frac{2}{3}$ | 2/3, .6666, .6667, 0.666 hoặc 0.667 | 0.66, .67 (chưa đủ chữ số) |
 | $-\frac{1}{3}$ | -1/3 hoặc -.3333 | -.33 |
 | 1.250 đô | 1250 | 1,250 hoặc ký hiệu tiền |
 | 25% (đề hỏi "what percent") | 25 | 25% hoặc 0.25 |
@@ -42,10 +42,10 @@ Câu nào sau 30 giây mà chưa biết bắt đầu từ đâu: đánh dấu, �
 :::
 %end
 @drill Nhập thế nào?
-- $\frac{5}{6}$ => 5/6 hoặc .8333
-- $2\frac{1}{4}$ => 9/4 hoặc 2.25
-- $x = -4$ hoặc $x = 9$, đề hỏi "one possible value" => Một trong hai số
-- Tăng 12%, đề hỏi "by what percent" => 12
+- $\frac{5}{6}$ => 5/6 hoặc .8333 || Số thập phân vô hạn: điền đầy ô, 0.83 là thiếu.
+- $2\frac{1}{4}$ => 9/4 hoặc 2.25 || $2\frac{1}{4} = \frac{9}{4}$. Nhập 2 1/4 thì máy đọc là 21/4.
+- $x = -4$ hoặc $x = 9$, đề hỏi "one possible value" => Một trong hai số || *One possible value*: nhập một số, số nào cũng được tính đúng.
+- Tăng 12%, đề hỏi "by what percent" => 12 || Đề đã nói *percent* thì nhập số 12, không nhập 0.12 hay dấu %.
 %deep
 :::sum Nhớ sau chương này
 - Phân số nhập được thì nhập phân số.

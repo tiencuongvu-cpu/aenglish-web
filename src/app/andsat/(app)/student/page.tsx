@@ -59,7 +59,7 @@ export default async function StudentHome() {
   type T = { id: string; title: string; instructions: string | null; due_at: string | null; class_id: string; ielts_item: string };
   type Se = { id: string; class_id: string; starts_at: string; minutes: number; topic: string | null };
   const done = new Set((subs ?? []).map((x) => x.assignment_id as string));
-  const todo = ((tasks ?? []) as T[]).filter((t) => !done.has(t.id) && isNear(t.due_at));
+  const todo = ((tasks ?? []) as T[]).filter((t) => !done.has(t.id) && isNear(t.due_at)), later = ((tasks ?? []) as T[]).filter((t) => !done.has(t.id) && !isNear(t.due_at)).length;
   const se = (sessions ?? []) as Se[];
   const next = se.filter((x) => Date.parse(x.starts_at) + x.minutes * 60_000 > Date.now()).at(-1);
   const inClass = new Set(se.map((x) => x.id));
@@ -115,6 +115,7 @@ export default async function StudentHome() {
               const late = t.due_at && Date.parse(t.due_at) < Date.now();
               return <li key={t.id} className="flex flex-wrap items-center justify-between gap-3 py-3"><div><b>{t.title}</b><p className={`text-sm ${late ? "font-bold text-rose-500" : "text-mute"}`}>{t.due_at ? `${late ? "Đã quá hạn" : "Hạn"} ${timeVi(t.due_at)}` : "Không có hạn"}</p>{t.instructions && <p className="mt-1 max-w-2xl text-sm whitespace-pre-line">{t.instructions}</p>}</div><a href={t.ielts_item === "own" ? `/andsat/bai-nop/${t.id}` : A(`giao-${t.id}`)} className="btn btn-accent">Làm bài</a></li>;
             })}
+            {later > 0 && active && <li className="py-3 text-sm text-mute">Còn {later} bài của các tuần sau, xem ở mục <a href="#chuong-trinh" className="font-bold text-brand-700 underline">Chương trình</a>.</li>}
             {due > 0 && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><div><b>Làm lại {due} câu trong sổ lỗi</b><p className="text-sm text-mute">Đúng ba lần cách ngày thì câu đó mới tính là đã sửa xong.</p></div><a href={A("so-loi")} className="btn">Mở sổ lỗi</a></li>}
             {first && way.map((x, i) => <li key={x.t} className="flex flex-wrap items-center justify-between gap-3 py-4"><div className="flex min-w-0 flex-1 basis-64 gap-3"><span aria-hidden="true" className={`grid size-8 shrink-0 place-items-center rounded-full text-sm font-bold ${x.ok ? "bg-brand-600 text-white" : i === now ? "bg-ink text-white" : "bg-paper-2"}`}>{x.ok ? "✓" : i + 1}</span><div><b>{x.t}</b>{x.ok && <span className="ml-2 text-sm font-bold text-brand-700">Đã xong</span>}<p className="text-sm text-mute">{x.d}</p></div></div>{active && (!x.ok || i === 1) && <a href={A(x.href)} className={i === now ? "btn btn-accent" : "btn-soft"}>{x.b}</a>}</li>)}
             {!first && !classes.length && tip && <li className="flex flex-wrap items-center justify-between gap-3 py-3"><div className="min-w-0 flex-1 basis-64"><b>{tip.t}</b><p className="text-sm text-mute">{tip.d}</p></div><a href={A(tip.href.slice(1))} className="btn">{tip.b}</a></li>}

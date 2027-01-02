@@ -59,6 +59,7 @@ function dueOf(course: DsatCourse, sessions: Lesson[], start: string) {
 /**
  * Sets every week's homework that the class does not have yet, and moves the deadlines of what it has when the timetable changed.
  * Reading and writing is due at the second lesson of the week, the rest at the first lesson of the week after.
+ * Homework whose deadline has passed is not set.
  * onlyMove: only the deadlines follow the timetable, nothing is set (a teacher may have taken a task away).
  * start = first day, used only for weeks without a lesson on the timetable (default: next Monday).
  */
@@ -76,10 +77,11 @@ export async function giveCourse(ctx: TeacherCtx, classId: string, course: DsatC
   const move = se.length ? all.filter((t) => old.has(t.title) && Date.parse(old.get(t.title)!.due_at ?? "") !== Date.parse(t.due)) : [];
   const moved = await Promise.all(move.map((t) => ctx.supabase.from("assignments").update({ due_at: t.due }).eq("id", old.get(t.title)!.id)));
   if (moved.some((m) => m.error)) return { error: "Chưa dời được hạn nộp. Hãy thử lại." };
-  const fresh = onlyMove ? [] : all.filter((t) => !old.has(t.title)), tail = move.length ? ` Đã dời hạn ${move.length} bài theo lịch học.` : "";
+  // A class that started earlier is not given homework that is already late; its students still find those sets in the programme.
+  const fresh = onlyMove ? [] : all.filter((t) => !old.has(t.title) && Date.parse(t.due) > Date.now()), tail = move.length ? ` Đã dời hạn ${move.length} bài theo lịch học.` : "";
   if (!fresh.length) return { ok: onlyMove ? tail.trim() : `Bài của cả khóa đã giao đủ.${tail}`, ids: [] };
   const r = await addTasks(ctx, classId, fresh, null);
-  return r.error ? r : { ok: `Đã giao ${fresh.length} bài cho ${plan.length} tuần, mỗi bài có hạn nộp.${tail}`, ids: r.ids };
+  return r.error ? r : { ok: `Đã giao ${fresh.length} bài, mỗi bài có hạn nộp.${tail}`, ids: r.ids };
 }
 
 export async function dropCourse(ctx: TeacherCtx, classId: string): Promise<{ ok?: string; error?: string }> {

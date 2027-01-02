@@ -11,7 +11,7 @@ P The following text is from a short story. Tam's grandmother kept a jar of butt
 Q Which choice best states the main purpose of the text?
 + To show how an object connects Tam to his grandmother
 - To explain how buttons for coats and jackets were made || Không nói cách làm nút áo.
-- To suggest that Tam's grandmother worked as a sailor || Chiếc áo thủy thủ chỉ là nguồn của một cái nút.
+- To suggest that Tam has forgotten his grandmother's stories || Ngược lại: nhiều năm sau cậu vẫn kể được tên từng cái nút.
 - To describe a quarrel over who would receive a jar || Không có cuộc cãi vã nào; chiếc lọ đến tay Tam trong một cái hộp.
 E Chiếc lọ nút gắn hai bà cháu; nhiều năm sau Tâm vẫn nhớ từng câu chuyện.
 #TSP E
@@ -19,7 +19,7 @@ P Paper cups look simple, but most cannot be recycled with ordinary paper. A thi
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It explains why recycling paper cups is difficult.
 - It describes how paper cups were first invented. || Không nói về lịch sử.
-- It gives a reason for drinking coffee more slowly. || Đoạn văn không bàn tới việc uống nhanh hay chậm; câu in đậm nói về lớp nhựa.
+- It shows that paper cups are weaker than they look. || Câu in đậm nói lớp nhựa dính rất chặt, không nói chiếc cốc dễ hỏng.
 - It names cities that have solved a common problem. || Việc này ở câu cuối, và không có tên thành phố.
 E Câu 1 nêu vấn đề khó tái chế; câu in đậm nêu lý do: lớp nhựa dính quá chặt.
 #TSP E
@@ -44,7 +44,7 @@ Q Which choice best describes the function of the bolded sentence in the text as
 + It emphasizes how free and important Clara feels.
 - It suggests that Clara is afraid of being discovered. || Không có chi tiết sợ hãi nào.
 - It explains why Clara woke up before everyone else. || Không nêu lý do dậy sớm.
-- It shows that Clara has trained the birds to obey. || "Seemed" chỉ là cảm giác của cô.
+- It shows that Clara hears sounds that others miss. || Chim đang im lặng chờ, và câu này tả cảm giác của Clara, không tả tai cô thính.
 E "The whole garden was hers", rồi đến chim cũng chờ cô: cảm giác được làm chủ.
 #TSP E
 P Many cooks add salt to water before boiling pasta, and some believe that it makes the water boil faster. In fact, salt raises the boiling point slightly, so salted water takes a little longer. The difference is only a few seconds in a normal pot. The real reason to add salt is a simpler one: it makes the pasta taste better.
@@ -68,7 +68,7 @@ Q Which choice best states the main purpose of the text?
 + To describe a service that some libraries have begun to offer
 - To complain that library visitors have stopped reading novels || Câu cuối là chi tiết vui, không phải lời than.
 - To explain how to borrow a tool from a library in the town || Không có hướng dẫn từng bước.
-- To argue that stores charge too much for drills and tents || Không nói tới giá ở cửa hàng.
+- To argue that libraries should spend more on books || Đoạn văn kể một dịch vụ mới với giọng thiện cảm, không đòi thư viện mua thêm sách.
 E Thư viện cho mượn đồ dùng, kèm lý do và ví dụ.
 #TSP M
 P The first photographs of snow crystals were made in the 1880s by a Vermont farmer named Wilson Bentley. He attached a camera to a microscope and worked in an unheated shed, holding his breath so as not to melt his subjects. Over four decades he photographed more than five thousand crystals. The work earned him little money, and his neighbors thought him odd. Scientists still consult his images today.

@@ -1,0 +1,64 @@
+#FSS H
+P The collection of maps that the admiral's widow presented to the city, together with his telescope and a number of his letters, ______ kept for forty years in a cupboard marked "Brooms." A cleaner who was looking for a broom found it in 1961 and had the good sense to tell someone before she put it back.
++ was
+- were || Chủ ngữ là "The collection" (số ít). "Together with..." không làm chủ ngữ thành số nhiều.
+- being || Phân từ không làm động từ chính.
+- have been || Số nhiều, và không khớp với mốc đã kết thúc năm 1961.
+K Gạch bỏ "of maps", mệnh đề that, và cụm "together with...". Còn: "The collection... was kept".
+E Động từ hợp với "collection". Các cụm together with, along with, as well as không cộng thêm vào chủ ngữ.
+#FSS H
+P Trained to detect the faint smell of a disease that attacks beehives, ______ The dogs can check a hundred hives in the time that it takes an inspector to open two, and they have not, so far, been stung often enough to change their minds about the work.
++ dogs are now employed by beekeepers in several countries.
+- beekeepers in several countries now employ dogs. || Cụm mở đầu sẽ bổ nghĩa cho "beekeepers": người nuôi ong không được huấn luyện đánh hơi.
+- the employment of dogs is now common among beekeepers. || Chủ ngữ là "employment": việc tuyển dụng không thể được huấn luyện.
+- several countries now have beekeepers who employ dogs. || Chủ ngữ là "countries".
+K Ai được huấn luyện để ngửi? Chó. Vậy "dogs" phải đứng ngay sau dấu phẩy.
+E Cụm phân từ mở đầu bám vào chủ ngữ của mệnh đề chính. Chỉ đáp án bắt đầu bằng "dogs" là đúng.
+#FSS H
+P The composer Franz Schubert finished a long symphony that musicians in Vienna thought too difficult to play. The score was put away. When it was at last performed, in Leipzig in 1839, its composer was not there to hear it; he ______ more than ten years before the evening on which an audience first learned what it had been missing.
++ had died
+- has died || Hiện tại hoàn thành không đi với mốc quá khứ cụ thể.
+- dies || Hiện tại đơn lệch khỏi mạch kể quá khứ.
+- would have died || "Would have" diễn tả điều không có thật; ông đã thật sự mất.
+K Có hai mốc quá khứ: ông mất (trước) và buổi biểu diễn (sau). Việc trước dùng had + V3.
+E "More than ten years before the evening on which..." đặt cái chết trước một mốc quá khứ khác, nên dùng quá khứ hoàn thành.
+#FSS H
+P Economists sometimes describe a market as if it were a person with moods. Journalists go further: in the financial pages a market can be nervous in the morning, cheerful by noon, and ______ by the time that the newspapers are printed. What it can never be, apparently, is a large number of people buying and selling things.
++ exhausted
+- exhaustedly || Trạng từ; cần tính từ song song với "nervous" và "cheerful" sau "can be".
+- exhaust || Động từ hoặc danh từ, không song song với hai tính từ trước.
+- to be exhausted || Lặp "be" và phá chuỗi tính từ.
+K "Can be A, B, and ______": A = nervous, B = cheerful, đều là tính từ. Mục thứ ba cũng vậy.
+E Ba tính từ song song cùng đi sau "can be": nervous, cheerful, exhausted.
+#FSS H
+P The rules of the chess club require that every member, including those who have won national titles, ______ the chairs at the end of the evening. The rule is said to have been introduced by the caretaker, who was also, for eleven years, the club's champion and who enforced it without exceptions.
++ stack
+- stacks || Sau "require that", động từ ở nguyên mẫu (giả định), kể cả khi chủ ngữ số ít.
+- stacked || Quá khứ biến quy định thành sự việc đã xảy ra.
+- stacking || Phân từ không làm vị ngữ của mệnh đề that.
+K Nhận diện: require that + S + V nguyên mẫu. "Every member" số ít khiến bạn muốn chọn "stacks": đó là bẫy.
+E Thể giả định sau động từ yêu cầu: "require that every member stack the chairs".
+#FSS H
+P The engineers compared the strength of spider silk with ______ of steel wire of the same weight. The silk won easily. They then tried to persuade spiders to produce it in useful quantities and learned why nobody had done so before: spiders that are kept together do not spin, they eat one another.
++ that
+- those || "Strength" là số ít, nên đại từ thay thế phải số ít.
+- it || "It of steel wire" sai: "it" không nhận cụm "of" phía sau.
+- these || Số nhiều, và "these" không dùng để thay danh từ trong phép so sánh này.
+K So sánh "the strength of A with ______ of B". Từ thay cho "the strength" (số ít) có thể đi với "of": that.
+E "That of steel wire" = "the strength of steel wire". Dùng "that" cho danh từ số ít, "those" cho số nhiều.
+#FSS H
+P Scattered across the floor of the cave, where a stream had buried them in fine mud and so protected them from the air, ______ the bones of at least fourteen bears. Some had been gnawed. One, a thigh bone, had been pierced by two round holes that a few archaeologists believe to be the work of a musician.
++ were
+- was || Chủ ngữ đứng sau: "the bones" (số nhiều), không phải "stream", "mud" hay "air".
+- being || Phân từ: câu sẽ không có động từ chính.
+- having been || Cũng là phân từ, không thể làm động từ chính.
+K Câu đảo: "Scattered across the floor... ______ the bones". Lật lại: "The bones were scattered across the floor."
+E Chủ ngữ thật là "the bones of at least fourteen bears", đứng sau động từ. Số nhiều: were.
+#FSS H
+P The city's oldest bakery and its newest stand on opposite corners of the same square. The owners do not speak, but each keeps a careful eye on the other's window, and every morning one of ______ changes the price of bread by a cent or two. The other follows within the hour.
++ them
+- they || "They" là dạng chủ ngữ; sau giới từ "of" phải dùng dạng tân ngữ.
+- their || Tính từ sở hữu cần danh từ theo sau.
+- whom || "One of whom" mở mệnh đề quan hệ, nhưng ở đây đã có "and" nối một mệnh đề độc lập.
+K Sau "of" là tân ngữ. Sau đó kiểm tra whom: trước chỗ trống có "and" + chủ ngữ mới, vậy đây là mệnh đề độc lập, không phải mệnh đề quan hệ.
+E "One of them" = một trong hai người chủ. "Whom" chỉ đúng nếu không có "and": "..., one of whom changes".

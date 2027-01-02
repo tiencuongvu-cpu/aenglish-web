@@ -4,7 +4,7 @@ P2 Divers often see nurse sharks resting on the sea floor. These sharks use musc
 Q Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1?
 + By saying that it is not true of every kind of shark
 - By saying that it is true only of the nurse shark || Ngược: cá mập y tá là ngoại lệ.
-- By saying that sharks do not need water to breathe || Text 2 vẫn nói nước chảy qua mang.
+- By saying that no shark can breathe while lying still || Ngược lại: cá mập y tá nằm yên mà vẫn thở được.
 - By saying that divers often mistake what they see || Tác giả tin lời thợ lặn.
 E "Sharks must swim all the time" quá rộng; cá mập y tá nằm yên vẫn thở được.
 #CTC E
@@ -31,7 +31,7 @@ P2 The honeybee is in no more danger than the chicken. It is a farm animal, and 
 Q Based on the texts, the author of Text 2 would most likely warn readers of Text 1 that keeping hives on roofs could
 + harm the very insects that most need help.
 - lead to a shortage of honey in the countryside. || Text 2 lo ong hoang bị giành hoa, không nhắc tới lượng mật ở nông thôn.
-- put people who live in the building in danger. || Không nói về bị đốt.
+- reduce the number of honeybees in the world. || Ngược lại: nuôi thêm thì ong mật đông thêm. Loài bị hại là ong hoang.
 - cause honeybees to leave farms and go to cities. || Không nói ong di chuyển.
 E Ong mật cạnh tranh hoa với ong hoang, loài mới thật sự nguy cấp.
 #CTC M
@@ -179,7 +179,7 @@ E Con kiến bên chiếc giày khổng lồ: hình ảnh nhỏ bé.
 P On hot days, the body can take in heat from the sun faster than it can get rid of it. Doctors therefore advise people to rest in the shade. Scientists claim that wearing a hat in summer keeps a person's body cooler. The scientists plan to test this claim in a city park.
 Q Which finding, if true, would most directly support the claim?
 + Walkers who wore hats had lower temperatures after an hour in the sun.
-- Walkers who wore hats said that they had bought them for their color. || Cho biết vì sao họ mua mũ, không cho biết cơ thể có mát hơn không.
+- Walkers who wore hats chose shadier paths than the others did. || Nếu người đội mũ còn đi trong bóng râm thì không biết họ mát nhờ mũ hay nhờ bóng râm.
 - Walkers who drank water had more energy at the end of the afternoon. || Nói về uống nước và sức lực, không so người đội mũ với người không đội mũ.
 - Walkers who wore hats walked in the park more often than others did. || Nói về số lần đi.
 E Đo nhiệt độ cơ thể sau khi ra nắng, có mũ và không mũ.
@@ -692,6 +692,8 @@ N Junco sparrows were kept outdoors in a Canadian winter and fed well; they surv
 N Insects and seeds become hard to find in winter.
 N Some birds stop migrating where people put out food.
 N Swallows leave some regions while the weather there is still warm.
+N Many birds return to the same breeding grounds each spring.
+N The distance that birds travel differs a great deal from one species to another.
 Q The student wants to argue that food rather than temperature drives migration. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Well-fed juncos survived a Canadian winter outdoors, and some birds stop migrating where people feed them.
 - Insects and seeds are hard to find in winter, which is also the season when temperatures are at their lowest. || Hai yếu tố lẫn vào nhau, không tách được.
@@ -706,6 +708,8 @@ N Critics called them impossible to construct.
 N Her first major building, a fire station in Germany, was completed in 1993.
 N In 2004 she became the first woman to win the Pritzker Prize.
 N Many of her early designs are known only from her paintings of them.
+N She studied mathematics in Beirut before she studied architecture in London.
+N Her later buildings include an opera house in the Chinese city of Guangzhou.
 Q The student wants to contrast the early reception of Hadid's designs with her later recognition. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Critics once called Hadid's designs impossible to build, yet in 2004 she became the first woman to win the Pritzker Prize.
 - Hadid's designs won competitions for years, and in 2004 she became the first woman to win the Pritzker Prize. || Hai thành công, không có tương phản.
@@ -720,6 +724,8 @@ N The hamburger is nearly the same everywhere.
 N Its price also depends on local wages and rents.
 N These are lower in poorer countries.
 N Taxes on food also differ from one country to another.
+N The comparison has been published regularly since 1986.
+N Many readers like the method because it is easy to understand.
 Q The student wants to identify a weakness of the hamburger method. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + A hamburger may be cheap because local wages and rents are low, not because the currency is undervalued.
 - A hamburger is nearly the same everywhere, so its price can be used to compare the currencies of two countries. || Đây là lý do phương pháp hữu ích, tức là điểm mạnh chứ không phải điểm yếu.
@@ -734,6 +740,8 @@ N In 1939 Howard Florey, Ernst Chain, and Norman Heatley began to work on it at 
 N They treated their first patient in 1941.
 N Newspapers gave most of the credit to Fleming.
 N Fleming, Florey, and Chain shared a Nobel Prize in 1945.
+N Fleming was the one who gave penicillin its name.
+N Heatley was not among the winners of the prize.
 Q The student wants to argue that the public's view of who gave the world penicillin was incomplete. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Newspapers mainly credited Fleming, but it was a team at Oxford that turned his discovery into a treatment.
 - Newspapers mainly credited Fleming, who in 1928 had noticed that a mold had killed the bacteria in a dish. || Củng cố cách nhìn cũ.

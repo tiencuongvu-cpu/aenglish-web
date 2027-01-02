@@ -48,12 +48,12 @@ P By the time we reached the station, the train ______, and the platform was emp
 - will have left || Will have left nói về tương lai, còn cả câu chuyện ở quá khứ (reached, was).
 E Tàu đi TRƯỚC lúc ta tới (quá khứ): quá khứ hoàn thành.
 #FSS E
-P Male bowerbirds build small structures of sticks in order to attract a mate. The ______ nests are easy to spot because the birds decorate them with blue feathers and bits of glass.
+P Male bowerbirds build small structures of sticks in order to attract a mate. The ______ towers are easy to spot because the birds decorate them with blue feathers and bits of glass.
 + birds'
-- bird's || Sở hữu số ít, nhưng sau đó nói "the birds" và "nests".
-- birds || Thiếu dấu sở hữu trước nests.
+- bird's || Sở hữu số ít, nhưng cả hai câu đều nói nhiều con chim: "male bowerbirds", "the birds".
+- birds || Thiếu dấu sở hữu trước towers.
 - birds's || Dạng này sai: số nhiều có s chỉ thêm dấu '.
-E Tổ thuộc về nhiều con chim trống ("Male bowerbirds"), mà danh từ số nhiều đã có s thì chỉ thêm dấu phẩy trên: birds'.
+E Những cái tháp thuộc về nhiều con chim trống ("Male bowerbirds"), mà danh từ số nhiều đã có s thì chỉ thêm dấu phẩy trên: birds'.
 #FSS E
 P My grandmother always makes her fish soup a day before the guests arrive. The soup tastes better today than ______ yesterday. The flavors, she says, need a night to get to know one another.
 + it did

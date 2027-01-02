@@ -11,6 +11,9 @@ Site: `public/andsat` (static). Open `/andsat`.
 - Passages are 25 to 150 words, like the real test (notes count for synthesis). Most conventions and transitions questions run 30 to 45, vocabulary and evidence 40 to 60, reading 60 to 90. The added sentences must not give the answer away or make a second choice right.
 - Hard and Extreme are meant to be harder than the real test (Vu, 31 Dec 2026): sentences with several layers, wrong choices that fit part of the text, and a `K` line on how to think. Extreme passages run 50 to 60 words for conventions and transitions and 80 to 140 for reading, about twice the usual length on the test. Added text must never repeat the wording of the correct answer.
 - To edit a live question, change only its passage, notes, explanation or the wording of a wrong choice. Never change its skill, difficulty, correct answer or order of choices: the build shuffles by the text of the correct answer, and saved answers point to a position. `node scripts/andsat/check-stable.js` compares with main and fails if any of these moved.
+- `p17.txt` to `p27.txt` (8 Hard) and `x14.txt` to `x24.txt` (12 Extreme) hold one skill a file, in the order WIC TSP CTC CID COT COQ INF BOU FSS TRA SYN. With `x3` to `x13` they make the three fixed hard sets on every Reading and Writing skill page (`build-mathpath.js`) and the long modules R4 and R5 (`build-long.js`): never reorder them.
+- Reading and Writing must keep more Hard and Extreme practice questions than Math, counting a math template as one question (Vu, 2 Jan 2027).
+- An explanation must not point to a choice by its place ("the last one"): the build shuffles the choices. Quote its words.
 - `c-hard.txt` holds whole rewritten blocks for `p3` (`#<question number> SKILL D`); they win over the other `c-` files.
 - `c-ctx.txt` holds the extra sentences for `p3` (question number | before | after).
 - All questions are original. No College Board questions, no leaked tests.

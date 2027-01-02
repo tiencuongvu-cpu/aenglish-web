@@ -1,0 +1,108 @@
+#COT X
+P Linguist Amadou Keita proposes that whistled languages, which carry messages across deep valleys, developed from ordinary speech in order to solve a problem of distance. An older view holds that whistling came first and that speech in these communities absorbed some of its patterns. Keita has found that every whistled sentence he recorded can be matched, tone for tone, with a spoken one. His critics have answered that a match, like a handshake, does not show who reached out first.
+Q Which finding, if true, would most effectively support Keita's proposal over the older view?
++ Whistled sentences contain gaps exactly where the spoken ones have sounds that a whistle cannot produce.
+- Whistled sentences are understood at a greater distance than spoken ones are, even when they are equally loud. || Cả hai thuyết đều chấp nhận tiếng huýt đi xa; điều này không cho biết cái nào có trước.
+- Whistled sentences are learned by children at about the same age at which they learn to speak in full sentences. || Học cùng lúc không phân biệt được thứ tự ra đời trong lịch sử.
+- Whistled sentences are used in several communities whose spoken languages are not related to one another. || Cho thấy hiện tượng phổ biến, không cho thấy chiều vay mượn.
+K Cần bằng chứng về CHIỀU, vì sự khớp thì hai bên đều giải thích được. Dấu vết của bản sao là mang theo khuyết điểm do thứ bị sao: chỗ trống đúng nơi tiếng huýt không làm được âm của lời nói.
+E Nếu tiếng huýt có trước, nó không có lý do để chừa chỗ trống cho các âm mà nó không tạo được. Chỗ trống đúng vị trí âm của lời nói chỉ có nghĩa khi tiếng huýt phỏng theo lời nói. Ba đáp án kia đều đúng với cả hai thuyết.
+#COT X
+P A city has found that neighborhoods with more streetlights report more crime. Officials were briefly embarrassed. Criminologist Dara Whelan argues that the lights do not cause crime; rather, the city has tended to install lights where crime was already high. Two council members have proposed to settle the matter by turning off the lights in one district for a year, and residents have made their opinion of this known.
+Q Which finding from the city's existing records, if true, would most directly support Whelan's argument?
++ In neighborhoods where lights were added, crime had been above average before they were installed.
+- In neighborhoods where lights were added, more residents said that they felt safe walking at night. || Cảm giác an toàn không cho biết tội phạm cao có trước hay sau khi lắp đèn.
+- In neighborhoods where lights were added, crime was still above average in the year after they were installed. || Cao SAU khi lắp thì cả hai cách giải thích đều dự đoán được, kể cả "đèn gây tội phạm".
+- In neighborhoods where lights were never added, crime was reported less often than it actually occurred. || Gợi ý vấn đề về báo cáo, không phải ý "lắp đèn ở nơi vốn nhiều tội phạm".
+K Whelan nói về thứ tự thời gian: tội phạm cao TRƯỚC, đèn SAU. Chỉ tìm đáp án có chữ before và có mức tội phạm.
+E Nếu tội phạm đã cao trước khi có đèn thì đèn không phải nguyên nhân; đèn được đặt tới nơi có sẵn vấn đề. Đáp án "vẫn cao sau khi lắp" là bẫy, vì nó không loại được khả năng đèn gây ra.
+#COT X
+P The imagined novelist Clara Devane is usually read as a satirist of the rich. Critic Samuel Oyelaran disagrees. In his view, what Devane mocks is never wealth itself but the effort to conceal it: her comfortable characters become ridiculous, he says, at exactly the moment when they pretend to be poor. He notes that her readers have often laughed without asking at what, and that her first publisher advertised the books as attacks on money.
+Q Which quotation from Devane's work most effectively illustrates Oyelaran's claim?
++ "Lady Brill had put on her oldest gloves to visit the cottages, and was vexed, on arriving, to find that her coachman had worn his newest."
+- "Lady Brill owned eleven clocks, no two of which agreed, and she was accustomed to dine by whichever of them was the most convenient." || Chế giễu sự giàu có lập dị, đúng cách đọc THÔNG THƯỜNG mà Oyelaran bác.
+- "Lady Brill gave a shilling to the blind man at the gate, and then, recollecting that he could not see her, went back and told him who she was." || Chế giễu sự khoe lòng tốt; bà làm lộ mình, không giả nghèo.
+- "Lady Brill held that the poor were happier than the rich, and looked forward to explaining this to them as soon as the roads were dry." || Chế giễu sự vô tâm của người giàu; bà không giả làm người nghèo.
+K Câu nào cũng buồn cười và cũng về bà Brill. Lọc bằng đúng điều kiện của Oyelaran: lúc nhân vật GIẢ NGHÈO.
+E Găng tay cũ nhất mặc để đi thăm khu nhà tranh là cố tỏ ra giản dị; bộ đồ mới của người đánh xe làm lộ ra. Nhân vật lố bịch đúng lúc che giấu sự giàu. Ba câu kia chế người giàu vì lý do khác.
+#COT X
+P Chemist Yuki Arai studies a clay pot, two thousand years old, whose inner surface is coated with a thin film. She believes that the film was left by wine. The pot's owner, a museum, would be pleased if she were right, since it has already printed the label. Arai herself points out that tartaric acid, which she has detected in the film, is found in wine but also in tamarind, a fruit that was traded in the region at the time.
+Q Which finding, if true, would most strongly support Arai's belief?
++ The film contains a red pigment that is present in grapes but not in tamarind.
+- The film contains more tartaric acid than is usually found in pots of its age. || Nhiều hơn hay ít hơn vẫn không phân biệt được rượu với me.
+- The pot has the same shape as others in which traces of tamarind were identified. || Nghiêng về me, tức là chống lại giả thuyết của bà.
+- The pot was found in a region where wine was known to have been drunk at the time. || Cho thấy rượu là có thể, nhưng me cũng được buôn bán ở vùng đó; không loại được đối thủ.
+K Bằng chứng cũ hợp với cả hai. Cần dấu hiệu chỉ có ở MỘT bên. Lọc các đáp án bằng câu hỏi: nếu là me thì điều này có xảy ra không?
+E Sắc tố có ở nho mà không có ở me loại bỏ đúng khả năng mà Arai lo. Đáp án về vùng uống rượu hợp lý về bối cảnh nhưng vẫn để ngỏ khả năng me.
+#COT X
+P Economist Lena Farrow reports that after a village in the hills received its first paved road, the average income of its residents rose by 30 percent in five years. She credits the road with making the villagers richer. Her colleague Isaac Mbeki, who grew up in such a village, suspects a different process: that the road made no one richer but changed who lived there, as people with better-paid jobs in the city moved in and some poorer families sold their houses and moved out.
+Q Which finding, if true, would most seriously weaken Mbeki's explanation?
++ Among residents who had lived in the village since before the road was built, average income rose by 31 percent.
+- Among residents who moved to the village after the road was built, average income was higher than in the city. || Hợp với Mbeki: người mới đến khá giả hơn.
+- Among families who left the village after the road was built, most reported that they had sold their houses at a profit. || Xác nhận có người bán nhà dọn đi, đúng cơ chế của Mbeki.
+- Among villages in the hills that had no paved road, average income rose by less than 5 percent in the same five years. || Cho thấy con đường có liên quan, nhưng cả hai thuyết đều nói con đường gây ra thay đổi; không phân biệt được.
+K Mbeki: thu nhập trung bình tăng vì ĐỔI NGƯỜI. Muốn bác thì nhìn vào những người KHÔNG đổi: dân cũ. Nếu họ cũng giàu lên ngần ấy thì không cần thuyết đổi người.
+E Dân cũ tăng 31%, xấp xỉ mức chung 30%, nên mức tăng không phải do thành phần dân cư thay đổi. So sánh với làng không có đường là bẫy hay: nó ủng hộ vai trò con đường chứ không chống Mbeki.
+#COT X
+P Musicologist Renata Sobol contends that a symphony long attributed to the young Anton Weiss was actually composed by his teacher, Karl Lenz. The manuscript is in Weiss's hand, but Sobol observes that pupils in the period were routinely set to copy their teachers' works. Her opponents reply that a pupil who copies well may also compose well, and that handwriting, at least, is evidence, whereas custom is only a possibility.
+Q Which finding about the manuscript, if true, would most strongly support Sobol's contention?
++ It repeats one measure twice in a row, and the repeated measure stands at the start of a new page.
+- It includes a dozen corrections in which one melody has been crossed out and a better one written above it. || Gạch bỏ giai điệu để thay bằng cái hay hơn là dấu vết SÁNG TÁC: ủng hộ Weiss.
+- It is written on paper from the same mill that supplied the paper for Lenz's letters in that year. || Học trò ở cùng thầy thì dùng cùng giấy; không cho biết ai sáng tác.
+- It resembles the symphonies that Weiss wrote in later life more closely than it does any work by Lenz. || Chống lại Sobol: giống Weiss hơn giống Lenz.
+K Người chép và người sáng tác mắc hai kiểu lỗi khác nhau. Người chép lật trang rồi chép lặp lại ô nhịp vừa chép; người sáng tác thì đổi ý. Tìm lỗi của người CHÉP.
+E Ô nhịp lặp ngay đầu trang mới là lỗi lạc mắt khi sao chép từ bản khác. Nó cho thấy Weiss đang chép một bản có sẵn, hợp với ý rằng tác giả là thầy. Các chỗ sửa giai điệu thì ngược lại: đó là người đang nghĩ nhạc.
+#COT X
+P Psychologist Owen Tate found that people who were interrupted while solving a puzzle later remembered it better than people who had been allowed to finish. He argues that an unfinished task leaves a tension in the mind that keeps its details alive. Skeptics have offered a duller explanation: those who were interrupted may simply have been interrupted at the hardest point, when they were paying the closest attention. Tate concedes that in his first experiment the moment of interruption was left to an assistant.
+Q Which result, if true, would best support Tate's argument against the skeptics' explanation?
++ Interrupted solvers who were then shown the solution remembered the puzzle no better than solvers who had finished it.
+- Interrupted solvers who were stopped at the hardest point remembered the puzzle better than those stopped at an easy one. || Ủng hộ người hoài nghi: điểm khó, tức sự chú ý, mới quan trọng.
+- Interrupted solvers remembered the puzzle better even when they were asked about it a week after the experiment. || Hiệu ứng bền, nhưng chưa biết do căng thẳng hay do chú ý.
+- Interrupted solvers reported having paid closer attention to the puzzle than solvers who had finished it did. || Chính là điều người hoài nghi nói.
+K Hai thuyết: (T) việc DỞ DANG gây nhớ, (S) sự CHÚ Ý lúc bị ngắt gây nhớ. Thiết kế phép thử: giữ nguyên lúc bị ngắt, xóa sự dở dang (cho xem lời giải). Nếu hiệu ứng mất thì T đúng.
+E Cho xem lời giải làm hết dở dang nhưng không đổi được mức chú ý lúc bị ngắt. Trí nhớ tốt hơn biến mất, vậy thứ tạo ra nó là sự dở dang. Nếu S đúng thì họ vẫn phải nhớ hơn.
+#COT X
+P In a study of medieval court records, historian Pilar Ruiz argues that fines for bread sold under weight were not really meant to stop the practice. The same bakers, she observes, were fined the same small sum at every session, year after year. In her view the fines worked as a kind of license: the town collected its money, and the bakers went on selling light loaves. Other historians have pictured a town struggling in vain to enforce its law.
+Q Which finding, if true, would most directly support Ruiz's argument over that of the other historians?
++ The town's yearly budgets, drawn up in advance, list the bakers' fines among its expected income.
+- The town's council passed three new laws against light loaves in the space of a single generation. || Ban hành luật liên tiếp giống một thị trấn đang cố gắng mà không được: hợp với các sử gia khác.
+- The town's bakers complained in several petitions that the fines were ruining their trade. || Nếu tiền phạt làm họ khốn đốn thì nó không giống giấy phép rẻ tiền.
+- The town's records show that fines for light loaves were smaller than those for theft. || Nhẹ hơn tội trộm thì ai cũng đoán được; không cho biết mục đích của tiền phạt.
+K Ruiz nói về Ý ĐỊNH của thị trấn. Bằng chứng mạnh cho ý định là thứ lập ra TRƯỚC: ngân sách dự tính sẵn tiền phạt nghĩa là họ trông chờ vi phạm tiếp diễn.
+E Một thị trấn thật sự muốn chấm dứt bánh thiếu cân sẽ không tính sẵn tiền phạt vào thu nhập năm sau. Đưa vào "expected income" cho thấy tiền phạt là nguồn thu đều đặn, như phí cấp phép.
+#COT X
+P A biologist reports that a species of tropical ant always turns left when it leaves the nest. Her first thought was that the ants were following the Sun. She later came to suspect that they were instead following a scent left by earlier ants, so that the habit belonged to the nest and not to the individual. To decide between the two ideas, she placed a dish of sand over the ground outside one nest, turned it halfway around each day after the ants had gone in, and watched them leave the next morning at the usual hour.
+Q Which result, if true, would most strongly support the biologist's later idea?
++ On mornings after the dish had been turned, most of the ants turned right.
+- On mornings after the dish had been turned, most of the ants turned left. || Mùi đã bị quay ngược mà kiến vẫn rẽ trái: chúng không theo mùi, hợp với thuyết Mặt Trời.
+- On mornings when the sky was overcast, most of the ants stayed in the nest. || Gợi ý Mặt Trời có vai trò, tức là ý ban đầu.
+- On mornings when the dish was removed, most of the ants turned left as before. || Bỏ cát ra thì mùi trên mặt đất bên dưới còn nguyên, và Mặt Trời cũng như cũ: cả hai ý đều dự đoán như vậy.
+K Mường tượng thí nghiệm: vệt mùi nằm trên đĩa cát. Quay nửa vòng thì vệt trước ở bên trái nay sang bên phải. Mặt Trời không đổi. Mỗi thuyết dự đoán gì?
+E Thuyết mùi: kiến đi theo vệt, nay ở bên phải. Thuyết Mặt Trời: vẫn rẽ trái vì giờ ra tổ không đổi. Kết quả rẽ phải chỉ hợp với ý thứ hai của nhà sinh vật học.
+#COT X
+P In her study of ancient trade, Miriam Adler argues that amber reached the southern cities not by a single long journey but by many short exchanges, each village passing it to the next. She draws attention to how the pieces change along the route: those found in the south are, on average, far smaller than those found near the northern coast where amber is gathered. Merchants carrying it the whole way, she says, would have had no reason to break it.
+Q Which additional finding, if true, would most strongly support Adler's argument?
++ The average size of the pieces declines steadily from each group of villages to the next one south.
+- The average size of the pieces found in the south is the same in every city in which they were discovered. || Đồng đều ở miền nam không cho biết điều gì xảy ra TRÊN ĐƯỜNG đi.
+- The pieces found in the south include several that are larger than any found in the villages between. || Mảnh lớn vượt thẳng qua các làng ở giữa gợi ý có người chở đường dài: chống Adler.
+- The pieces found in the south were carved into beads by craftsmen who lived in the southern cities. || Cung cấp cách giải thích KHÁC cho kích thước nhỏ (thợ chạm cắt ra), làm yếu lập luận.
+K Thuyết "chuyền tay từng chặng, mỗi chặng giữ lại một phần" dự đoán một bậc thang giảm dần. Thuyết chở thẳng thì không có bậc thang đó. Coi chừng đáp án đưa nguyên nhân khác.
+E Kích thước giảm đều qua từng nhóm làng đúng là dấu vết của nhiều lần trao đổi ngắn. Đáp án về thợ chạm là bẫy tinh vi: nghe như thêm thông tin về miền nam nhưng lại giải thích được mảnh nhỏ mà không cần chuỗi trao đổi.
+#COT X
+P Critics have long supposed that the imagined playwright Teodor Blum wrote his last comedy in haste, because its fifth act is so short. Scholar Agnes Lund proposes instead that the brevity was deliberate. Blum, she argues, had come to believe that an ending should leave the audience with work to do. It has been objected that a tired man of seventy may also come to believe this, and sooner than most. Lund has looked for evidence that the short act was the result of labor and not of its absence.
+Q Which finding about the play, if true, would most directly provide the evidence that Lund has looked for?
++ Three earlier drafts survive, and the fifth act is shorter in each than in the one before.
+- Three earlier drafts survive, and each of them breaks off before the fifth act begins. || Cho thấy hồi năm viết sau cùng, có thể vội: nghiêng về các nhà phê bình.
+- Blum wrote to a friend that he was weary of the play and hoped never to see it again. || Củng cố ý ông mệt và viết cho xong.
+- Blum's earlier comedies also end with a fifth act that is shorter than the other four. || Có thể cho thấy thói quen, nhưng không cho thấy hồi này là kết quả của công sức.
+K Bà cần bằng chứng về LAO ĐỘNG tạo ra sự ngắn. Lao động để ngắn lại là gì? Cắt dần qua các bản thảo.
+E Nếu bản sau luôn ngắn hơn bản trước thì Blum đã nhiều lần quay lại và rút gọn có chủ ý. Đó đúng là "the result of labor". Đáp án về các hài kịch trước gần đúng nhưng chỉ nói về thói quen.
+#COT X
+P A physician noticed that patients in rooms facing the garden went home, on average, a day sooner than patients in rooms facing the parking lot. He proposed that the sight of trees speeds recovery. A nurse on the same ward offered another account. Rooms on the garden side, she pointed out, are closer to the nurses' station, and patients there are visited more often. The physician has said that he would be glad to be shown which of them is right, and the nurse that she would be surprised if he were.
+Q Which finding, if true, would most strongly support the physician's proposal over the nurse's?
++ Patients on the garden side whose windows were blocked during repairs stayed as long as those facing the parking lot.
+- Patients on the garden side who were visited most often went home sooner than others on that side did. || Ủng hộ cô y tá: số lần thăm mới tạo khác biệt.
+- Patients on the garden side reported that they enjoyed the view from their windows and would miss it. || Thích cảnh vườn không cho thấy cảnh vườn làm mau khỏi.
+- Patients on the garden side had been assigned to their rooms according to the order in which they arrived. || Loại khả năng người khỏe được xếp phòng đẹp, nhưng không phân biệt được cảnh vườn với khoảng cách tới trạm y tá.
+K Cần giữ nguyên yếu tố của y tá (gần trạm) và bỏ yếu tố của bác sĩ (cảnh vườn). Cửa sổ bị che = vẫn gần trạm, hết cảnh. Nếu lợi thế mất thì bác sĩ đúng.
+E Các bệnh nhân ấy vẫn ở gần trạm nhưng không thấy vườn, và không còn về sớm. Vậy thứ tạo ra lợi thế là cảnh vườn. Đáp án về thứ tự xếp phòng là bằng chứng tốt cho một câu hỏi khác.

@@ -2,7 +2,7 @@
 P When the river rose, the farmers had only a few hours to act. They moved the cows to a hill, stacked sandbags along the barn, and carried the seed to an upper floor. Because of this ______ response, almost nothing was lost.
 + rapid
 - reluctant || Reluctant = miễn cưỡng. Nông dân làm ngay, không chần chừ.
-- secret || Secret = bí mật. Không ai giấu giếm gì.
+- gradual || Gradual = từ từ. Họ chỉ có vài giờ, và mọi việc được làm dồn dập.
 - costly || Costly = tốn kém. Đoạn văn không nói tới tiền.
 E Manh mối: "only a few hours to act" và một loạt việc làm liền nhau. Rapid = nhanh chóng.
 #WIC E
@@ -17,26 +17,26 @@ P Sea otters eat sea urchins, and sea urchins eat kelp. Where otters disappear, 
 + preserve
 - observe || Observe = quan sát. Rái cá không "quan sát" rừng tảo.
 - replace || Replace = thay thế. Rái cá không thế chỗ tảo bẹ.
-- darken || Darken = làm tối. Không có manh mối về ánh sáng.
+- shrink || Shrink = làm nhỏ lại. Rái cá ăn bớt nhím biển nên rừng tảo còn nguyên, không nhỏ đi.
 E Rái cá ăn nhím biển, nhím biển ít đi thì tảo còn. Preserve = giữ gìn.
 #WIC E
 P Dr. Osei's instructions to her students were always ______. She never said "add some salt"; she said "add four grams of salt, and stir for ninety seconds." Her students complained at first, but their experiments rarely failed.
 + precise
-- cheerful || Cheerful = vui vẻ. Ví dụ không nói về giọng điệu.
+- vague || Vague = mơ hồ. "Add some salt" mới là mơ hồ, và đó là câu cô không bao giờ nói.
 - brief || Brief = ngắn. Lời dặn thật ra dài hơn "add some salt".
 - surprising || Surprising = gây ngạc nhiên. Không có manh mối.
 E "Four grams", "ninety seconds" là con số chính xác. Precise = chính xác.
 #WIC E
 P Most of the desert's flowers bloom for only a week or two after the spring rain. This ______ display draws thousands of visitors, who hurry to see the colors before they are gone. By May, the valley is brown again.
 + brief
-- artificial || Artificial = nhân tạo. Hoa sa mạc là tự nhiên.
+- gradual || Gradual = từ từ. Đoạn văn nói hoa chóng tàn, không nói hoa nở dần dần.
 - familiar || Familiar = quen thuộc. Không có manh mối.
-- dangerous || Dangerous = nguy hiểm. Du khách vội vì hoa sắp tàn, không phải vì sợ.
+- lasting || Lasting = lâu dài. Trái với "only a week or two" và "before they are gone".
 E "Only a week or two", "before they are gone". Brief = ngắn ngủi.
 #WIC E
 P The twins look alike, but their characters are quite ______. Mai talks to everyone she meets, while Linh can spend a whole party reading in a corner. Teachers who confuse their faces never confuse them for long once the sisters begin to speak.
 + distinct
-- admirable || Admirable = đáng ngưỡng mộ. Câu đang nói khác nhau, không khen.
+- similar || Similar = giống nhau. Chữ but báo rằng tính cách trái với vẻ ngoài: ngoài giống, trong khác.
 - mysterious || Mysterious = bí ẩn. Tính cách hai người được tả rõ.
 - steady || Steady = ổn định. Không khớp với phép so sánh.
 E "Look alike, but" đòi từ trái với giống nhau. Distinct = khác biệt.
@@ -44,15 +44,15 @@ E "Look alike, but" đòi từ trái với giống nhau. Distinct = khác biệt
 P At first, few residents supported the plan for a new park. After walking through a model of it at the library, however, many changed their minds and became ______ about the idea. By the end of the month, more than two hundred of them had signed up to plant its trees.
 + enthusiastic
 - doubtful || Doubtful = nghi ngờ. Đó là thái độ lúc đầu, trước khi đổi ý.
-- forgetful || Forgetful = hay quên. Không liên quan.
-- silent || Silent = im lặng. Không phải mặt trái của "few supported".
+- cautious || Cautious = dè dặt. Hơn hai trăm người đăng ký trồng cây, tức là họ rất nhiệt tình.
+- confused || Confused = bối rối. Xem mô hình xong họ đổi ý và ủng hộ, không phải không hiểu.
 E "However, many changed their minds": từ không ủng hộ sang ủng hộ. Enthusiastic = hào hứng.
 #WIC E
 P Bats do not rely mainly on their eyes when they hunt. They ______ high sounds and listen for the echoes, which tell them where an insect is and how fast it is moving. In complete darkness, a bat can catch an insect no bigger than a grain of rice.
 + emit
 - avoid || Avoid = tránh. Dơi cần âm thanh để săn mồi.
-- count || Count = đếm. Không hợp nghĩa.
-- borrow || Borrow = mượn. Không hợp nghĩa.
+- ignore || Ignore = phớt lờ. Dơi dựa vào chính những âm này để săn mồi.
+- muffle || Muffle = làm nhỏ tiếng. Âm bị làm nhỏ thì khó có tiếng vọng để nghe.
 E Phải phát ra âm thì mới có tiếng vọng. Emit = phát ra.
 #WIC E
 P The first version of the app took ten seconds to open, and users complained. The engineers removed the pictures that no one looked at, and the new version opens at once. The change was small, but its effect was ______.
@@ -65,14 +65,14 @@ E "Small, but" đòi từ trái với nhỏ. Considerable = đáng kể.
 P Before the bridge was built, the two villages were almost completely ______ from each other. A letter sent across the gorge traveled by a mountain road and arrived three days later. Friends who lived within sight of one another might meet only once or twice in a year.
 + isolated
 - protected || Protected = được bảo vệ. Không có mối nguy nào được nhắc tới.
-- descended || Descended = có nguồn gốc từ. Không nói về tổ tiên.
+- distinguished || Distinguished from = được phân biệt với. Đoạn văn nói đi lại khó, không nói hai làng khác nhau ở điểm nào.
 - hidden || Hidden = bị che khuất. Vấn đề là đi lại khó, không phải nhìn không thấy.
 E Thư đi ba ngày mới tới. Isolated = bị cô lập, tách biệt.
 #WIC M
 P Many plants that grow in shade have broad, thin leaves, which catch as much light as possible. In full sun, however, such leaves lose water quickly. A plant that thrives on the forest floor may therefore ______ when a falling tree suddenly exposes it to the sky.
 + wither
 - blossom || Blossom = nở hoa. Trái với "lose water quickly".
-- migrate || Migrate = di cư. Cây không di chuyển.
+- spread || Spread = lan rộng. Cây đang mất nước nhanh thì không mọc lan ra được.
 - compete || Compete = cạnh tranh. Không phải hậu quả của mất nước.
 E "However" và "lose water quickly" báo kết quả xấu. Wither = héo.
 #WIC M
@@ -169,7 +169,7 @@ E Giả định: lốp nhám bám hơn. Kết quả: lốp trơn bám lâu nhấ
 #WIC M
 P The following text is from a novel. Mr. Quang's shop sold everything, but in no order that a stranger could discover. Fishhooks shared a drawer with birthday candles. He himself could ______ any item in seconds, without looking up from his newspaper.
 + locate
-- purchase || Purchase = mua. Ông là người bán.
+- misplace || Misplace = để lạc mất. Trái với ý khen: khách không tìm ra, còn ông thì tìm được ngay.
 - repair || Repair = sửa. Không nói đồ bị hỏng.
 - describe || Describe = mô tả. Đối lập ở đây là khách không tìm được, còn ông thì tìm được.
 E Người lạ không hiểu trật tự, còn ông tìm ra ngay. Locate = tìm thấy vị trí.
@@ -232,7 +232,7 @@ E "Claims to despise, but": thật ra đầy hoài niệm. Suffused with = thấ
 #WIC H
 P Because the chronicle was written by monks whose monastery owed its lands to the king, its praise of him must be read with caution. Its rare criticisms, by contrast, carry particular weight, since the authors had every ______ to leave them out. When such a writer remarks that a certain winter campaign was "not well supplied with bread," a modern historian may safely conclude that the army starved.
 + incentive
-- opportunity || Opportunity = cơ hội. Có cơ hội bỏ ra chưa đủ làm lời chê đáng tin; phải có động cơ.
+- hesitation || Hesitation = sự ngần ngại. Nếu họ ngại bỏ lời chê ra thì việc lời chê còn lại chẳng có gì đặc biệt.
 - obligation || Obligation = nghĩa vụ. Không ai bắt họ bỏ ra, họ chỉ được lợi nếu bỏ.
 - failure || Failure = thất bại. "Every failure to" không có nghĩa ở đây.
 E Tu viện nhận đất của vua nên được lợi khi giấu lời chê; vẫn viết ra thì đáng tin. Incentive = động cơ.

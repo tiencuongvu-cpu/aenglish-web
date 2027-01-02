@@ -124,7 +124,7 @@ const TIPS = [
 
 /* ADSAT Basic 1450 (class code S15): twelve weeks through all 30 skills. mock: a class task the teacher can set that week ("full:1"). */
 const COURSE15 = {
- intro: 'Khóa nền tảng đầy đủ cho người mới bắt đầu hoặc đang dưới 1450, đích là 1450. Mười hai tuần đi hết 30 kỹ năng, mỗi tuần hai mảng Reading and Writing và Math, bốn mock test, và sổ lỗi được ôn đều mỗi ngày.',
+ intro: 'Khóa nền tảng đầy đủ cho người mới bắt đầu hoặc đang dưới 1450, đích là 1450. Mười hai tuần đi hết 30 kỹ năng, mỗi tuần hai mảng Reading and Writing và Math, ba mock test đầy đủ cùng một đề chính thức trên Bluebook, và sổ lỗi được ôn đều mỗi ngày.',
  gate: ['Đã làm bài chẩn đoán trên ADSAT', 'Học được khoảng 60 phút mỗi ngày, năm ngày một tuần', 'Chấp nhận làm lại câu sai trước khi làm câu mới'],
  method: [
   ['1. Học', 'Đọc bài học của kỹ năng, tự làm hai câu mẫu trước khi mở lời chữa.'],
@@ -154,10 +154,10 @@ const COURSE = {
   ['3. Dự đoán', 'Tự nghĩ ra đáp án hoặc bước đầu tiên trước khi nhìn bốn lựa chọn.'],
   ['4. Đối chứng', 'Chọn xong, nói được vì sao BA đáp án kia sai. Chưa nói được là chưa xong.']],
  weeks: [
-  { t: 'Tuần 1: Định vị', goal: 'Biết chính xác mình mất điểm ở đâu', rw: ['WIC', 'INF'], m: ['NLE', 'EQV'], think: 'Ở mức 1450 trở lên, phần lớn câu sai không phải vì không biết. Tuần này chỉ quan sát: mỗi câu sai thuộc loại nào trong sáu nguyên nhân?', task: 'Mock test 1 đúng giờ, chữa trong hai buổi', mock: 'full:1' },
+  { t: 'Tuần 1: Định vị', goal: 'Biết chính xác mình mất điểm ở đâu', rw: ['WIC', 'INF'], m: ['NLE', 'EQV'], think: 'Ở mức 1450 trở lên, phần lớn câu sai không phải vì không biết. Tuần này chỉ quan sát: mỗi câu sai thuộc loại nào trong sáu nguyên nhân?', task: 'Mock test 5 đúng giờ, chữa trong hai buổi', mock: 'full:5' },
   { t: 'Tuần 2: Tham số', goal: 'Không còn sợ câu có k, a, b, c', rw: ['TSP'], m: ['SYS', 'LE1', 'NLE'], think: 'Câu tham số không hỏi "x bằng mấy" mà hỏi "khi nào". Dịch ngay điều kiện: vô nghiệm, một nghiệm, vô số nghiệm thành phương trình của tham số.', task: 'Luyện 20 câu cực khó nhóm Algebra và Advanced Math' },
   { t: 'Tuần 3: Chuỗi lập luận', goal: 'Suy luận và bằng chứng không sai câu nào', rw: ['COT', 'INF', 'COQ'], m: ['DAT1', 'PRB'], think: 'Viết giả thuyết thành mũi tên X → Y. Bằng chứng mạnh nhất vừa ủng hộ mũi tên, vừa chặn mũi tên khác.', task: 'Với mỗi câu, viết một câu giải thích vì sao đáp án á quân thua' },
-  { t: 'Tuần 4: Dấu câu tầng sâu', goal: 'Ngữ pháp đạt 100%', rw: ['BOU', 'FSS'], m: ['NLF', 'LF'], think: 'Câu dài chỉ là câu ngắn có vật cản. Gạch phần chen, tìm chủ ngữ và động từ chính, rồi mới nhìn dấu câu.', task: 'Mock test 2 đúng giờ, chữa trong hai buổi', mock: 'full:2' },
+  { t: 'Tuần 4: Dấu câu tầng sâu', goal: 'Ngữ pháp đạt 100%', rw: ['BOU', 'FSS'], m: ['NLF', 'LF'], think: 'Câu dài chỉ là câu ngắn có vật cản. Gạch phần chen, tìm chủ ngữ và động từ chính, rồi mới nhìn dấu câu.', task: 'Mock test 7 đúng giờ, chữa trong hai buổi', mock: 'full:7' },
   { t: 'Tuần 5: Hình học ghép tầng', goal: 'Nhìn ra tam giác vuông ẩn', rw: ['CTC'], m: ['ARV', 'ANG', 'TRI', 'CIR'], think: 'Câu hình khó là hai câu dễ ghép lại. Tìm đại lượng trung gian: chiều cao, bán kính, cạnh chung.', task: 'Mỗi câu thử hai cách giải, ghi cách ngắn hơn' },
   { t: 'Tuần 6: Giọng văn và văn chương', goal: 'Đọc được mỉa mai, ẩn dụ, nói giảm', rw: ['TSP', 'CID', 'WIC'], m: ['PCT', 'RAT'], think: 'Khi chữ nói một đằng mà chi tiết nói một nẻo, tin vào chi tiết. Hỏi: ai được khen, vào lúc nào, vì cái gì?', task: 'Đọc một truyện ngắn tiếng Anh, viết ba câu tóm giọng văn' },
   { t: 'Tuần 7: Tốc độ có kiểm soát', goal: 'Còn dư 15% thời gian để soát', rw: ['TRA', 'SYN', 'WIC'], m: ['LE2', 'INQ', 'NLF'], think: 'Nhanh hơn nhờ bỏ bước thừa, không nhờ đọc vội. Xem báo cáo thời gian, chọn ba dạng chậm nhất để rút gọn.', task: 'Hai đề Toán liên tiếp, mỗi module kết thúc trước 5 phút', mock: 'math:10' },

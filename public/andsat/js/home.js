@@ -4,7 +4,7 @@
 'use strict';
 const C = root.Content, { esc } = root.Exam, CLOSED = 'andsat.offer.closed';
 const vnd = n => n.toLocaleString('vi-VN') + 'đ', day = s => s.split('-').reverse().map(Number).join('/');
-const LIST = [['1450', 'S15', 'Basic 1450', C.COURSE15, 'Mới bắt đầu, hoặc đang dưới 1450', ['Đủ 30 kỹ năng Reading and Writing và Math', 'Bốn mock test trong khóa', 'Sổ lỗi được ôn đều mỗi ngày']],
+const LIST = [['1450', 'S15', 'Basic 1450', C.COURSE15, 'Mới bắt đầu, hoặc đang dưới 1450', ['Đủ 30 kỹ năng Reading and Writing và Math', 'Ba mock test đầy đủ và một đề trên Bluebook', 'Sổ lỗi được ôn đều mỗi ngày']],
   ['1600', 'S16', 'Intensive 1600', C.COURSE, 'Đã ổn định từ khoảng 1450', ['Câu khó và cực khó mỗi tuần', 'Cách nghĩ cho từng dạng bẫy tinh vi', 'Mười dấu hiệu nhận dạng câu Toán cực khó']]];
 /* the running offer, or null: {pct, offer, until, rows: [[name, price]]} */
 const offerOf = S => { const rows = LIST.map(x => [x, S.price && S.price[x[1]]]).filter(x => x[1] && x[1].pct); return rows.length ? { pct: Math.max(...rows.map(x => x[1].pct)), offer: rows[0][1].offer, until: rows[0][1].until, rows } : null; };

@@ -186,7 +186,10 @@ function mastery(s) { const L = (D.log[s] || []).slice(-20); if (L.length < 4) r
 const LV = ['Chưa đủ dữ liệu', 'Yếu', 'Đang lên', 'Khá', 'Vững'];
 const due = () => Object.entries(D.err).filter(([id, e]) => !e.done && e.due <= day() && get(id)).map(([id]) => id);
 const streak = () => { let n = 0; const d = new Date(); if (!D.days[day(d)]) d.setDate(d.getDate() - 1); while (D.days[day(d)]) { n++; d.setDate(d.getDate() - 1); } return n; };
-const weakest = (sec, n = 3) => Object.keys(CT.SKILLS).filter(s => !sec || CT.SKILLS[s][0] === sec).map(s => ({ s, ...mastery(s) })).sort((a, b) => (a.p === null ? .62 : a.p) - (b.p === null ? .62 : b.p)).slice(0, n);
+/* A skill with one to three answers has no level yet, but those answers already count here (pulled towards .62, the value of a skill never tried),
+   so the diagnostic, one question a skill, really decides what to study first. */
+const early = s => { const L = D.log[s] || []; return (L.reduce((a, x) => a + x[1], 0) + .62 * 3) / (L.length + 3); };
+const weakest = (sec, n = 3) => Object.keys(CT.SKILLS).filter(s => !sec || CT.SKILLS[s][0] === sec).map(s => ({ s, ...mastery(s) })).sort((a, b) => (a.p === null ? early(a.s) : a.p) - (b.p === null ? early(b.s) : b.p)).slice(0, n);
 /* joins two copies of one person's progress (this device and the account), so studying on two devices loses nothing.
    A copy that was wiped on purpose has a higher ep and wins whole. */
 function merge(a, b) {

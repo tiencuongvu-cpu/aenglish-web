@@ -27,7 +27,7 @@ export default async function StudentHome() {
     dsatClasses(supabase),
     supabase.from("andsat_progress").select("data, stats").eq("user_id", user.id).maybeSingle(),
     resultsOf(supabase, [user.id], 120),
-    supabase.from("andsat_comments").select("id, qid, author_name, body, created_at").eq("student_id", user.id).order("created_at", { ascending: false }).limit(5),
+    supabase.from("andsat_comments").select("id, qid, author_name, body, created_at").eq("student_id", user.id).neq("author_id", user.id).order("created_at", { ascending: false }).limit(5),
     supabase.from("student_notes").select("id, kind, body, author_name, created_at").eq("student_id", user.id).order("created_at", { ascending: false }).limit(5),
     supabase.from("attendance").select("status, session_id").eq("student_id", user.id),
     loadFees(supabase, { studentId: user.id }),

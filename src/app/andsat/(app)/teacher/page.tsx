@@ -9,6 +9,7 @@ import { myClasses, lastVi, latestScore, membersOf, errorsOf, progressOf, result
 import { summary } from "@/lib/andsat/summary";
 import { skillName } from "@/lib/andsat/engine";
 import { boardData } from "@/lib/andsat/board-data";
+import { askThreads } from "@/lib/andsat/asks";
 import { toGrade } from "@/lib/andsat/hand-in";
 import { requireAdsat } from "@/lib/andsat/site";
 import { DSAT_COURSES } from "@/lib/class-course";
@@ -25,7 +26,8 @@ export default async function TeacherHome() {
     const [{ map }, results, errs] = await Promise.all([progressOf(supabase, ids), resultsOf(supabase, ids, 600), errorsOf(supabase, ids)]);
     return { members, ids, map, results, errs };
   });
-  const [{ members, ids, map, results, errs }, lessons, toMark, own] = await Promise.all([people, lessonsOf(supabase, cids, dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, cids), toGrade(supabase, cids)]);
+  const [{ members, ids, map, results, errs }, lessons, toMark, own, asks] = await Promise.all([people, lessonsOf(supabase, cids, dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, cids), toGrade(supabase, cids), askThreads(supabase)]);
+  const asked = asks.filter((t) => t.open && ids.includes(t.student)).length;
   const grade = own.reduce((a, x) => a + x.n, 0);
   const cname = new Map(list.map((c) => [c.id, c.name]));
   const names = new Map(members.map((m) => [m.id, m.full_name]));
@@ -33,11 +35,12 @@ export default async function TeacherHome() {
   const late = [...names].map(([id, name]) => ({ id, name, due: map.get(id)?.stats.due ?? 0 })).filter((x) => x.due >= 10).sort((a, b) => b.due - a.due).slice(0, 5);
   const S = summary(ids, map, results);
   const bd = boardData({ people: [...names].map(([id, name]) => ({ id, name, stats: map.get(id)?.stats, err: errs.get(id), classIds: members.filter((m) => m.id === id).map((m) => m.class_id) })), results, classes: list.map((c) => ({ id: c.id, name: c.name })) });
-  const wait = grade + toMark.length, now = lessons.filter((l) => vnDate(l.starts_at) === today()).length;
+  const wait = grade + asked + toMark.length, now = lessons.filter((l) => vnDate(l.starts_at) === today()).length;
   const tabs: DeskTab[] = [
-    { id: "hom-nay", label: "Hôm nay", value: now ? `${now} buổi dạy` : wait || "Trống lịch", note: wait ? `${[grade ? `${grade} bài chờ chấm` : "", toMark.length ? `${toMark.length} buổi chưa điểm danh` : ""].filter(Boolean).join(", ")}` : "không có việc chờ", alert: wait > 0, body: (
+    { id: "hom-nay", label: "Hôm nay", value: now ? `${now} buổi dạy` : wait || "Trống lịch", note: wait ? `${[asked ? `${asked} câu học sinh hỏi` : "", grade ? `${grade} bài chờ chấm` : "", toMark.length ? `${toMark.length} buổi chưa điểm danh` : ""].filter(Boolean).join(", ")}` : "không có việc chờ", alert: wait > 0, body: (
       <div className="dgr" style={{ "--n": 3 } as React.CSSProperties}>
         <div className="dst2 w2">
+          {asked > 0 && <p className="flex flex-wrap items-center justify-between gap-3 self-start rounded-2xl bg-sky-100 px-4 py-3"><b>{asked} câu học sinh hỏi đang chờ trả lời</b><Link href="/andsat/teacher/hoi-dap" className="btn">Trả lời</Link></p>}
           {grade > 0 && <p className="flex flex-wrap items-center justify-between gap-3 self-start rounded-2xl bg-butter-100 px-4 py-3"><b>{grade} bài tự luận đang chờ chấm</b><Link href="/andsat/teacher/cham-bai" className="btn">Chấm bài</Link></p>}
           <TodayLessons lessons={lessons} toMark={toMark} names={cname} />
         </div>
@@ -74,7 +77,7 @@ export default async function TeacherHome() {
   return (
     <>
       <AdsatHeader name={profile.full_name} role={profile.role} />
-      <main><Desk title="Bàn làm việc của giáo viên" sub={list.length ? "Bấm một ô để mở báo cáo, bấm tiếp vào biểu đồ để xem chi tiết." : "Mở lớp đầu tiên ở mục Lớp, rồi thêm học sinh."} actions={<><Link href="/andsat/teacher/calendar" className="btn-soft">Lịch dạy cả tuần</Link><a href="#mo-lop" className="btn">Mở lớp mới</a></>} tabs={tabs} data={bd} /></main>
+      <main><Desk title="Bàn làm việc của giáo viên" sub={list.length ? "Bấm một ô để mở báo cáo, bấm tiếp vào biểu đồ để xem chi tiết." : "Mở lớp đầu tiên ở mục Lớp, rồi thêm học sinh."} actions={<><Link href="/andsat/teacher/so-lieu" className="btn-ghost">Câu nào khó thật</Link><Link href="/andsat/teacher/hoi-dap" className="btn-ghost">Học sinh hỏi</Link><Link href="/andsat/teacher/calendar" className="btn-soft">Lịch dạy cả tuần</Link><a href="#mo-lop" className="btn">Mở lớp mới</a></>} tabs={tabs} data={bd} /></main>
     </>
   );
 }
